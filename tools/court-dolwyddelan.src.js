@@ -220,8 +220,8 @@ function build(K) {
     const [cx, cz] = S2(12.5, 8.3); block(1.0, .55, .6, M.darkwood, cx, yU + .28, cz, RY);
     const [dx, dz] = S2(16.2, 7.6); const td = block(1.0, .04, 1.0, M.darkwood, dx, yU + .03, dz, RY); td.castShadow = false; }
   // a hanging on the north wall: the lions of Gwynedd
-  { const [x, z] = S2((sW + sE) / 2, tN + T / 2 + .03), hm = new THREE.MeshStandardMaterial({ map: K.hanging("#9c1f1a", "#d4a531", "#e8d9a0", "roundel"), roughness: .95, side: THREE.DoubleSide });
-    hm.map.repeat.set(1.6, .9); const m = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 1.8), hm); m.position.set(x, yU + 2.3, z); m.rotation.y = RY + Math.PI; scene.add(m); }
+  { const [x, z] = S2((sW + sE) / 2, tN + T / 2 + .03), hm = new THREE.MeshStandardMaterial({ map: K.gwyneddArms(), roughness: .95, side: THREE.DoubleSide });
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(1.9, 1.8), hm); m.position.set(x, yU + 2.3, z); m.rotation.y = RY + Math.PI; scene.add(m); }
 
   // ----- the forebuilding and its steps -----
   { const [cx, cz] = S2((PORCH.s0 + PORCH.s1) / 2, (PORCH.t0 + PORCH.t1) / 2);

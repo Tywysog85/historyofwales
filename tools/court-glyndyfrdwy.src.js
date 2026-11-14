@@ -61,13 +61,15 @@ const WL = PL - 1.25;              // the water in the moat
 // the moat is 10-15 m wide, widening to about 22 m on the north-east, where it still holds water
 function moatW(x, z) { const lx = x - MP.x, lz = z - MP.z, L = Math.hypot(lx, lz) || 1; return 12 + 9 * smooth(.35, .85, (lx * .71 - lz * .71) / L); }
 const GATE = { x: MP.x, z: MP.z + 18 };   // the gate in the middle of the south side, a bridge over the moat to the road
-const BR = { z0: MP.z + 16.5, z1: MP.z + 31.5, w: 1.5 };
+const BR = { z0: MP.z + 16.5, z1: MP.z + 31.5, w: 1.5, y0: 0, y1: 0, set: false };   // its far end is fitted to the bank in build()
 const onBridge = (x, z) => Math.abs(x - MP.x) < BR.w && z > BR.z0 && z < BR.z1;
+const bridgeY = (z) => BR.y0 + (BR.y1 - BR.y0) * Math.min(1, Math.max(0, (z - BR.z0) / (BR.z1 - BR.z0)));
 
 // ----- the Dee, winding on the valley floor (its course drawn from the shape of the land) -----
 const RIVER = [[-2100, -90], [-1600, -110], [-1300, -260], [-1050, -480], [-800, -540], [-550, -440], [-300, -320], [-120, -195], [60, -150], [250, -122], [500, -90], [800, -30], [1100, 10], [1400, 60], [1700, 150], [2100, 150]];
 const riverD = (x, z) => lineDist(RIVER, x, z);
 const FORD = [205, -121];
+const fordK = (x, z) => 1 - smooth(4, 12, Math.hypot(x - FORD[0], Math.max(0, Math.abs(z - FORD[1]) - 16)));   // 1 along the ford, where the bed is shallow
 // the road along the valley, on the terrace above the river: the old way from Corwen to Llangollen, now the A5
 const ROAD = [[-2050, 110], [-1600, 60], [-1200, 0], [-900, -90], [-600, -160], [-300, -95], [-200, -25], [-112, 25], [0, 52], [112, 74], [220, 118], [300, 160], [500, 200], [700, 215], [1000, 260], [1300, 285], [1700, 300], [2050, 260]];
 // tracks: from the road down to the gate of the house; from the house to the ford and north over the hills towards Ruthin
@@ -103,7 +105,7 @@ function shape(x, z, b) {
   }
   // the river in its bed
   const rd = riverD(x, z);
-  h -= 1.8 * (1 - smooth(9, 22, rd));
+  h -= 1.8 * (1 - smooth(9, 22, rd)) * (1 - .75 * fordK(x, z));   // shallow at the ford, so riders wade only to the fetlock
   // the road and the tracks: worn a little into the ground
   const rr = roadD(x, z); if (rr < 4) h -= .15 * (1 - rr / 4);
   // the park pale: a bank and a ditch outside it
@@ -120,7 +122,7 @@ const loc = (x, z) => [x - MP.x, z - MP.z];
 const inRect = (lx, lz, R0, p = 0) => lx > R0.x0 + p && lx < R0.x1 - p && lz > R0.z0 + p && lz < R0.z1 - p;
 
 function floor(x, z, ground) {
-  if (onBridge(x, z)) return PL + .38;
+  if (onBridge(x, z)) return BR.set ? bridgeY(z) : PL + .38;
   const [lx, lz] = loc(x, z);
   if (inRect(lx, lz, HALL)) return lx < HALL.x0 + 2.2 ? PL + .3 : PL + .03;
   if (inRect(lx, lz, WING)) return PL + .06;
@@ -185,12 +187,24 @@ function build(K) {
     block(4.4, .38, .45, M.oak, GATE.x, PL + 3.9, gz);
     roof(GATE.x, gz, 4.8, 2.0, PL + 4.1, .9, M.slate, 0, .3, M.oak, .2);
   }
-  // ----- the bridge over the moat -----
+  // ----- the bridge over the moat: from the gate to the top of the outer bank, its deck on trestles in the water -----
   {
-    const L = BR.z1 - BR.z0, y = PL + .38;
-    block(BR.w * 2, .18, L, M.boards, MP.x, y - .09, (BR.z0 + BR.z1) / 2);
-    for (let z = BR.z0 + 1.5; z < BR.z1; z += 3) [-1, 1].forEach((s) => { const x = MP.x + s * (BR.w - .1), gy = G(x, z); if (y - gy > .3) cyl(.14, .16, y - gy + .5, M.oak, x, (y + gy) / 2 - .25, z, 7); cyl(.07, .07, 1.1, M.oak, x, y + .55, z, 6); });
-    [-1, 1].forEach((s) => block(.1, .1, L, M.oak, MP.x + s * (BR.w - .1), y + 1.05, (BR.z0 + BR.z1) / 2));
+    let ze = MP.z + 18 + 4; while (ze < MP.z + 40 && G(MP.x, ze) < WL + .45) ze += .25;   // where the far bank comes out of the water
+    BR.z1 = ze + 1.4; BR.y0 = PL + .38; BR.y1 = Math.max(G(MP.x - 1.2, BR.z1), G(MP.x + 1.2, BR.z1)) + .14; BR.set = true;
+    const L = BR.z1 - BR.z0, rise = BR.y1 - BR.y0, run = Math.hypot(L, rise), rx = -Math.atan2(rise, L), zm = (BR.z0 + BR.z1) / 2, ym = (BR.y0 + BR.y1) / 2;
+    block(BR.w * 2, .18, run, M.boards, MP.x, ym - .09, zm).rotation.x = rx;
+    [-1, 1].forEach((s) => block(.24, .2, run, M.oak, MP.x + s * (BR.w - .12), ym - .26, zm).rotation.x = rx);   // the two beams under the deck
+    // trestles standing in the moat, and rail posts on each side, the rail running from the gate to the far end
+    const n = Math.max(2, Math.round(L / 3));
+    for (let i = 0; i <= n; i++) {
+      const z = BR.z0 + .25 + (L - .5) * i / n, y = bridgeY(z);
+      [-1, 1].forEach((s) => {
+        const x = MP.x + s * (BR.w - .12), gy = G(x, z);
+        if (i > 0 && i < n && y - gy > .3) { cyl(.13, .15, y - gy + .6, M.oak, x, (y + gy) / 2 - .3, z, 7); }
+        cyl(.065, .065, 1.12, M.oak, x, y + .56, z, 6);
+      });
+    }
+    [-1, 1].forEach((s) => block(.1, .1, run - .3, M.oak, MP.x + s * (BR.w - .12), ym + 1.08, zm).rotation.x = rx);
   }
   // ----- the water of the moat -----
   {
@@ -294,7 +308,7 @@ function build(K) {
     for (let i = 0; i < RIVER.length - 1; i++) {
       const [x1, z1] = RIVER[i], [x2, z2] = RIVER[i + 1], L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L, n = Math.ceil(L / 8);
       for (let j = 0; j < n; j++) {
-        const x = x1 + ux * L * j / n, z = z1 + uz * L * j / n, wdt = 11, y = Math.max(G(x, z), G(x - uz * 4, z + ux * 4), G(x + uz * 4, z - ux * 4)) + .7;
+        const x = x1 + ux * L * j / n, z = z1 + uz * L * j / n, wdt = 11, y = Math.max(G(x, z), G(x - uz * 4, z + ux * 4), G(x + uz * 4, z - ux * 4)) + .7 - .5 * fordK(x, z);
         Pp.push(x + uz * wdt, y, z - ux * wdt, x - uz * wdt, y, z + ux * wdt);
         if (k) { const a = (k - 1) * 2; I.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); } k++;
       }
@@ -302,7 +316,7 @@ function build(K) {
     const rg = new THREE.BufferGeometry(); rg.setAttribute("position", new THREE.Float32BufferAttribute(Pp, 3)); rg.setIndex(I); rg.computeVertexNormals();
     const wm = new THREE.Mesh(rg, M.water); wm.material.polygonOffset = true; wm.material.polygonOffsetFactor = -2; scene.add(wm);
     // stones of the ford
-    for (let i = 0; i < 9; i++) { const x = FORD[0] + (R() - .5) * 3, z = FORD[1] - 10 + i * 2.4; const st = cyl(.5, .6, .5, M.stone, x, G(x, z) + .75, z, 7); st.castShadow = true; }
+    for (let i = 0; i < 9; i++) { const x = FORD[0] + (R() - .5) * 3, z = FORD[1] - 10 + i * 2.4; const st = cyl(.5, .6, .5, M.stone, x, G(x, z) + .16, z, 7); st.castShadow = true; }
   }
   // ----- the park pale: a fence of cleft oak on the bank -----
   for (let i = 0; i < PARK.length - 1; i++) {
@@ -344,18 +358,41 @@ function build(K) {
     const x = x1 + (x2 - x1) * k - (z2 - z1) / L * off * side, z = z1 + (z2 - z1) * k + (x2 - x1) / L * off * side; if (!okT(x, z) || riverD(x, z) < 13) continue; TR.push([x, z, 7 + R() * 4, 2.6 + R() * 1.4]); }
   trees(TR);
 
-  // ----- the banner of the four lions, gold and red, which Owain bore as Prince of Wales -----
-  const lionTex = tex(256, (c, s) => {
+  // ----- the banner of the four lions, gold and red, which Owain bore as Prince of Wales: quarterly, four lions rampant counterchanged -----
+  // a lion rampant facing left (to dexter), in a box about 100 wide and 120 high centred on 0,0; y runs down
+  function lionRampant(c, cx, cy, k, fg, bg) {
+    c.save(); c.translate(cx + 2 * k, cy - 2 * k); c.scale(k, k); c.fillStyle = fg; c.strokeStyle = fg; c.lineCap = "round"; c.lineJoin = "round";
+    const leg = (pts, w0, w1) => { for (let i = 0; i < pts.length - 1; i++) { const t = i / (pts.length - 1); c.lineWidth = w0 + (w1 - w0) * t; c.beginPath(); c.moveTo(...pts[i]); c.lineTo(...pts[i + 1]); c.stroke(); } };
+    const claws = (x, y, a) => { c.lineWidth = 1.6; for (let i = -1; i <= 1; i++) { const b = a + i * .45; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + Math.cos(b) * 6, y + Math.sin(b) * 6, x + Math.cos(b + .5) * 8, y + Math.sin(b + .5) * 8); c.stroke(); } };
+    // tail: up behind the back in an S, with a tuft
+    c.lineWidth = 4; c.beginPath(); c.moveTo(24, 22); c.bezierCurveTo(48, 20, 46, -2, 34, -10); c.bezierCurveTo(24, -18, 30, -36, 40, -40); c.stroke();
+    c.beginPath(); c.moveTo(38, -38); c.quadraticCurveTo(44, -52, 52, -50); c.quadraticCurveTo(46, -46, 50, -40); c.quadraticCurveTo(44, -42, 46, -34); c.closePath(); c.fill();
+    // body: chest high on the left, haunch low on the right
+    c.beginPath(); c.moveTo(-18, -30); c.bezierCurveTo(-28, -16, -18, 4, -6, 14); c.bezierCurveTo(0, 20, 6, 26, 14, 30); c.bezierCurveTo(26, 34, 32, 24, 28, 14);
+    c.bezierCurveTo(24, 4, 16, -8, 10, -22); c.bezierCurveTo(6, -34, -4, -40, -18, -30); c.fill();
+    // hind legs: the far one standing, the near one raised to strike
+    leg([[16, 22], [12, 40], [22, 50], [12, 58]], 15, 6); claws(10, 58, Math.PI * .85);
+    leg([[4, 18], [-12, 28], [-8, 40], [-22, 44]], 14, 6); claws(-23, 44, Math.PI * .95);
+    // fore legs: both raised, the near one high
+    leg([[-8, -24], [-26, -30], [-36, -46]], 10, 6); claws(-37, -47, -Math.PI * .7);
+    leg([[-14, -12], [-32, -12], [-42, -22]], 9, 5.5); claws(-43, -23, -Math.PI * .8);
+    // mane: locks of hair round the neck and head
+    c.beginPath(); const mx = -12, my = -38;
+    for (let i = 0; i <= 22; i++) { const a = -Math.PI * 1.05 + i / 22 * Math.PI * 1.75, r = i % 2 ? 15 : 23; c.lineTo(mx + Math.cos(a) * r, my + Math.sin(a) * r * 1.1); } c.closePath(); c.fill();
+    // head in profile: skull, muzzle, jaws open, tongue, ear
+    c.beginPath(); c.arc(-17, -44, 11.5, 0, 7); c.fill();
+    c.beginPath(); c.moveTo(-20, -54); c.lineTo(-33, -51); c.quadraticCurveTo(-37, -47, -35, -42); c.lineTo(-24, -40); c.closePath(); c.fill();   // upper jaw
+    c.beginPath(); c.moveTo(-23, -38); c.lineTo(-33, -36); c.quadraticCurveTo(-33, -31, -28, -30); c.lineTo(-18, -32); c.closePath(); c.fill();   // lower jaw
+    c.beginPath(); c.moveTo(-12, -54); c.lineTo(-9, -62); c.lineTo(-4, -53); c.closePath(); c.fill();   // ear
+    c.lineWidth = 2.4; c.beginPath(); c.moveTo(-32, -39); c.quadraticCurveTo(-39, -38, -42, -33); c.stroke();   // tongue
+    c.fillStyle = bg; c.beginPath(); c.arc(-23, -47, 2.1, 0, 7); c.fill();   // eye
+    c.lineWidth = 1.2; c.strokeStyle = bg; c.beginPath(); c.moveTo(-12, -16); c.quadraticCurveTo(-6, -4, 2, 2); c.stroke();   // a line of the near shoulder
+    c.restore();
+  }
+  const lionTex = tex(512, (c, s) => {
     const h = s / 2, cols = ["#d4a531", "#a8241c"];
-    for (let q = 0; q < 4; q++) { const qx = q % 2, qy = q >> 1, bg = cols[(qx + qy) % 2], fg = cols[(qx + qy + 1) % 2]; c.fillStyle = bg; c.fillRect(qx * h, qy * h, h, h);
-      c.save(); c.translate(qx * h + h / 2, qy * h + h / 2); c.scale(h / 100, h / 100); c.fillStyle = fg;
-      // a lion rampant, facing the pole
-      c.beginPath(); c.ellipse(-2, 6, 17, 27, -.35, 0, 7); c.fill();
-      c.beginPath(); c.arc(-12, -28, 13, 0, 7); c.fill();
-      c.lineWidth = 7; c.strokeStyle = fg; c.lineCap = "round";
-      [[-14, -6, -34, -24], [-10, 2, -36, -6], [4, 28, -8, 44], [10, 26, 18, 44]].forEach(([a, b, x2, y2]) => { c.beginPath(); c.moveTo(a, b); c.lineTo(x2, y2); c.stroke(); });
-      c.lineWidth = 5; c.beginPath(); c.moveTo(14, 18); c.quadraticCurveTo(40, 10, 30, -20); c.quadraticCurveTo(26, -32, 36, -36); c.stroke();
-      c.restore(); }
+    for (let q = 0; q < 4; q++) { const qx = q % 2, qy = q >> 1, bg = cols[(qx + qy) % 2], fg = cols[(qx + qy + 1) % 2]; c.fillStyle = bg; c.fillRect(qx * h, qy * h, h, h); lionRampant(c, qx * h + h / 2, qy * h + h / 2, h / 138, fg, bg); }
+    for (let i = 0; i < 9000; i++) { c.fillStyle = `rgba(0,0,0,${Math.random() * .05})`; c.fillRect(Math.random() * s, Math.random() * s, 1, 2); }   // the weave of the cloth
   });
   function banner(x, y, z, ry, size = 1.5, hPole = 4.2) {
     cyl(.05, .06, hPole, M.oak, x, y + hPole / 2, z, 6);
@@ -401,17 +438,17 @@ function build(K) {
   const { walker } = K;
   walker([[-200, -25], [-112, 25], [0, 52], [112, 74], [220, 118]], { tunic: DYE.brown, hose: DYE.grey, hood: DYE.fawn }, 1.0);
   walker([[-150, -20], [-60, 44], [40, 58]], { woman: true, tunic: DYE.weld, veil: DYE.linen }, .9);
-  walker([[MP.x - 28, MP.z - 6], [150, -60], [FORD[0], FORD[1] + 12]], { tunic: DYE.green, hose: DYE.black, cloak: DYE.brown }, 1.2);
+  walker([[MP.x - 28, MP.z - 6], [MP.x - 44, MP.z - 30], [MP.x - 4, MP.z - 66], [150, -60], [FORD[0], FORD[1] + 12]], { tunic: DYE.green, hose: DYE.black, cloak: DYE.brown }, 1.2);
   walker([[X(3.4), Z(-5.4)], [X(3.9), Z(1.9)]], { woman: true, tunic: DYE.rust, veil: 0xd9cfb8 }, .8);
-  walker([[GATE.x + .4, Z(13.5)], [GATE.x + .4, BR.z1 + 7]], { tunic: DYE.fawn, hose: DYE.brown, hood: DYE.green }, 1.0);
+  walker([[GATE.x + .4, Z(13.5)], [GATE.x + .4, BR.z1 + 2], [GATE.x + 6, BR.z1 + 16]], { tunic: DYE.fawn, hose: DYE.brown, hood: DYE.green }, 1.0);
   // a watchman on the old mound
   person(MC.x - 2, MC.z + 1.5, -2.2, { arms: "spear", tunic: DYE.green, hose: DYE.brown, cloak: DYE.fawn, hood: DYE.brown });
   // riders setting out at the ford
-  [[0, 0], [3, 7], [-3, 13]].forEach(([dx, dz], i) => { const x = FORD[0] + dx * .6, z = FORD[1] - 2 - dz; horse(x, z, Math.PI + .15, [0x2b2420, 0x6b3d22, 0x8a6a48][i], true); person(x + .9, z + .4, Math.PI + .15, { arms: i === 1 ? "spear" : "down", tunic: [DYE.madder, DYE.woad, DYE.green][i], hose: DYE.black, cloak: DYE.brown, free: true }); });
+  [[0, 0], [3, 7], [-3, 13]].forEach(([dx, dz], i) => { const x = FORD[0] + dx * .6, z = FORD[1] + 4 + dz; horse(x, z, Math.PI + .15, [0x2b2420, 0x6b3d22, 0x8a6a48][i], true); person(x + .9, z + .4, Math.PI + .15, { arms: i === 1 ? "spear" : "down", tunic: [DYE.madder, DYE.woad, DYE.green][i], hose: DYE.black, cloak: DYE.brown, free: true }); });
   // cattle in the meadows by the river, sheep on the hill, a herdsman
   for (let i = 0; i < 18; i++) { const x = -420 + R() * 260, z = -380 + R() * 140; if (riverD(x, z) < 16 || !sightClear(x, z, 4)) continue; cow(x, z, R() * 6.3); }
   for (let i = 0; i < 40; i++) { const a = R() * 6.3, r = Math.sqrt(R()) * 70; sheep(520 + Math.cos(a) * r * 1.4, -480 + Math.sin(a) * r, R() * 6.3, R()); }
-  person(-300, -330, 1, { tunic: DYE.grey, hose: DYE.brown, cloak: DYE.fawn, hood: DYE.brown, free: true }); hound(-297, -328, .8, 0x2b2420);
+  person(-360, -300, 1, { tunic: DYE.grey, hose: DYE.brown, cloak: DYE.fawn, hood: DYE.brown, free: true }); hound(-357, -298, .8, 0x2b2420);
   // the deer of the park
   function deer(x, z, ry, stag) {
     const B0 = mtxF(x, G(x, z), z, ry), c = new THREE.Color(stag ? 0x7a4c2c : 0x8a5a36), pale = new THREE.Color(0xd8c6a2), dk = new THREE.Color(0x2a221c), put = (g, m, t) => add(g, m, B0.clone(), true, t || c);

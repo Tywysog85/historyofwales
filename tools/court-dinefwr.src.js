@@ -194,6 +194,8 @@ function build(K) {
     // the timber stair up to it, from the north, against the tower
     { const sx = x - r - 1.3;
       for (let i = 0; i < 16; i++) bblock(1.1, .08, .34, M.oak, sx, P + .3 + i * .28, z - 6.4 + i * .36, 0);
+      { const run = 15 * .36 + .5, rise = 15 * .28 + .3, L = Math.hypot(run, rise), rx = -Math.atan2(rise, run);   // the two strings the treads are housed in
+        [-1, 1].forEach((sd) => bblock(.08, .3, L, M.oak, sx + sd * .58, P + .3 + 15 * .28 / 2 - .12, z - 6.4 + 15 * .36 / 2, 0, rx)); }
       [[-6.4, .4], [-3.6, 2.6], [-.6, 4.6], [.4, 4.6]].forEach(([dz, hh]) => { bblock(.18, hh, .18, M.oak, sx - .5, P + hh / 2, z + dz, 0); bblock(.18, hh, .18, M.oak, sx + .5, P + hh / 2, z + dz, 0); });
       bblock(1.6, .14, 1.5, M.boards, sx + .2, P + 4.65, z - .6, 0);
       walls.push([sx, z - 6.6, sx, z + .2, .7, P, P + 5]); }
@@ -225,6 +227,8 @@ function build(K) {
   }
   // a timber stair up to the wall-walk, against the inside of the west curtain
   { for (let i = 0; i < 18; i++) bblock(1.0, .08, .32, M.oak, -17.6 + i * .06, P + .3 + i * .36, -9 + i * .34, .18);
+    { const ry = Math.atan2(.06, .34), run = Math.hypot(.06, .34) * 17 + .45, rise = .36 * 17 + .4, L = Math.hypot(run, rise), rx = -Math.atan2(rise, run), cx = -17.6 + .06 * 8.5, cz = -9 + .34 * 8.5;
+      [-1, 1].forEach((sd) => bblock(.08, .3, L, M.oak, cx + sd * .53 * Math.cos(ry), P + .3 + .36 * 8.5 - .12, cz - sd * .53 * Math.sin(ry), ry, rx)); }
     [[-9, 1], [-5.2, 4.2]].forEach(([z, h]) => bblock(.15, h, .15, M.oak, -17 + (z + 9) * .17, P + h / 2, z, 0)); }
 
   // ----- the passage: from the middle gate, below the keep, to the inner gate -----
