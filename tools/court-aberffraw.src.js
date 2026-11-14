@@ -196,7 +196,8 @@ function build(K) {
     { const [cx, cz] = at((Y.s0 + Y.s1) / 2, (Y.t0 + Y.t1) / 2); roof(cx, cz, len, Y.t1 - Y.t0, wy, 3.6, M.slate, RY, .5, M.rubble, Y.T);
       const f = new THREE.Mesh(new THREE.PlaneGeometry(len - 2 * Y.T - .1, Y.t1 - Y.t0 - 2 * Y.T - .1), M.boards); f.rotation.set(-Math.PI / 2, 0, RY); f.position.set(cx, y0 + .04, cz); f.receiveShadow = true; scene.add(f); }
     // a fireplace in the north gable, the bed, the chest and a stool; a hanging on the wall
-    { const [hx, hz] = at(sn - Y.T / 2 - .4, (Y.t0 + Y.t1) / 2); block(.8, 1.2, 2.0, M.rubble, hx, wy - .2, hz, RY); fire(hx, y0 + .05, hz, .5, 8, 7);
+    { const [hx, hz] = at(sn - Y.T / 2 - .4, (Y.t0 + Y.t1) / 2); block(.8, 1.2, 2.0, M.rubble, hx, wy - .2, hz, RY); block(1.1, .1, 2.0, M.rubble, hx, y0 + .06, hz, RY); fire(hx, y0 + .11, hz, .5, 8, 7);
+      for (const sd of [-1, 1]) { const [jx, jz] = at(sn - Y.T / 2 - .25, (Y.t0 + Y.t1) / 2 + sd * .9), jh = wy - .8 - y0; block(.5, jh, .22, M.rubble, jx, y0 + jh / 2, jz, RY); }   // the hearthstone and the jambs of the fireplace
       const [cx, cz] = at(Y.s1 - .3, (Y.t0 + Y.t1) / 2); block(1.0, 2.2, 1.1, M.rubble, cx, wy + 3.4, cz, RY); smoke(cx, wy + 4.6, cz, 3); }
     { const [x, z] = at(16, 10.6); block(2.0, .45, 1.5, M.oak, x, y0 + .23, z, RY); block(1.9, .2, 1.4, M.red, x, y0 + .55, z, RY); block(.25, 1.2, 1.5, M.oak, ...at(15, 10.6), RY);
       const [kx, kz] = at(21.5, 11.4); block(1.1, .6, .6, M.darkwood, kx, y0 + .3, kz, RY); }

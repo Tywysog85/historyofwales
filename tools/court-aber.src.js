@@ -181,10 +181,10 @@ function build(K) {
   table(-HALL.x + 1.35, 0, 4.4, .85, Math.PI / 2, g0 + .3);   // the prince's table on the dais
   block(.9, .5, .75, M.oak, -HALL.x + .55, g0 + .55, 0); block(.12, 1.7, .85, M.oak, -HALL.x + .2, g0 + 1.15, 0); block(.4, .5, .7, M.red, -HALL.x + .6, g0 + .85, 0);
   const hang = new THREE.Mesh(new THREE.PlaneGeometry(4.6, 2.3), M.green); hang.rotation.y = Math.PI / 2; hang.position.set(-HALL.x + .03, g0 + 2.4, 0); scene.add(hang);
-  { // the three lions of Gwynedd on the hanging: gold on red, quartered
-    const q = (cz, cy2, col) => { const p = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 1.0), col); p.rotation.y = Math.PI / 2; p.position.set(-HALL.x + .05, cy2, cz); scene.add(p); };
-    q(-.6, g0 + 2.9, M.red); q(.6, g0 + 1.9, M.red); q(.6, g0 + 2.9, M.gold); q(-.6, g0 + 1.9, M.gold);
+  { // the arms of Gwynedd on the hanging: four lions passant guardant, gold and red, quartered
+    const p = new THREE.Mesh(new THREE.PlaneGeometry(2.1, 2.0), new THREE.MeshStandardMaterial({ map: K.gwyneddArms(), roughness: .9 })); p.rotation.y = Math.PI / 2; p.position.set(-HALL.x + .05, g0 + 2.4, 0); scene.add(p);
   }
+
   // the letters on the prince's table: parchment, ink and the seal
   const parch = new THREE.MeshStandardMaterial({ color: 0xe9dcb8, roughness: .9 });
   [[-1.4, .1], [-1.0, -.25], [-.45, .15]].forEach(([o, r2]) => { const p = block(.42, .01, .32, parch, -HALL.x + 1.38, g0 + 1.112, o, r2); p.castShadow = false; });
