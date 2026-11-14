@@ -127,6 +127,12 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # Last in the build, so it is at the end of the log: what happened to the quiz leaderboard
+      - name: Quiz leaderboard report
+        if: env.CF_TOKEN != ''
+        run: |
+          echo "Leaderboard address: ${{ steps.lb.outputs.url }}"
+          tail -n 30 wrangler.log 2>/dev/null || true
 
   deploy:
     needs: build
