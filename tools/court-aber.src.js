@@ -299,7 +299,7 @@ function build(K) {
     // the round churchyard
     for (let i = 0; i < 26; i++) { const a1 = i / 26 * Math.PI * 2, a2 = (i + 1) / 26 * Math.PI * 2; if (i === 9) continue; wallSeg(cx + Math.cos(a1) * 20, cz + Math.sin(a1) * 17, cx + Math.cos(a2) * 20, cz + Math.sin(a2) * 17, 1.2, .6, M.stone, G(cx + Math.cos(a1) * 20, cz + Math.sin(a1) * 17) - .2); }
     const yew = [[cx - 12, cz + 8, 9, 4.5], [cx + 13, cz - 8, 8, 4]];
-    trees(yew);
+    trees(yew, undefined, { yew: true });
   }
 
   // ----- the township round the court: the houses of the prince's bondmen, cruck-framed and thatched -----
