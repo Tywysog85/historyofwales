@@ -162,7 +162,7 @@ export function run(host, D, S) {
     gold: new THREE.MeshStandardMaterial({ color: 0xc89a2a, roughness: .45, metalness: .6 }),
     cloth: new THREE.MeshStandardMaterial({ color: 0x2d4a6b, roughness: .95, side: THREE.DoubleSide }),
     glass: new THREE.MeshStandardMaterial({ color: 0x9fb4b8, roughness: .1, metalness: .5, emissive: 0x1d2a2e, emissiveIntensity: .6 }),
-    water: new THREE.MeshStandardMaterial({ color: 0x3b555a, roughness: .1, metalness: .3, transparent: true, opacity: .94 }),
+    water: new THREE.MeshStandardMaterial({ color: 0x2e474b, roughness: .1, metalness: 0, transparent: true, opacity: .93 }),
     leaf: new THREE.MeshStandardMaterial({ color: 0x4f6b36, roughness: 1, flatShading: true }),
     bark: new THREE.MeshStandardMaterial({ color: 0x4b3b2c, roughness: 1 }),
     ember: new THREE.MeshBasicMaterial({ color: 0xff7a2a }),
@@ -170,7 +170,7 @@ export function run(host, D, S) {
     smoke: new THREE.MeshBasicMaterial({ color: 0xcfcfcf, transparent: true, opacity: .22, depthWrite: false }),
     mark: new THREE.MeshStandardMaterial({ color: 0xf2c14e, emissive: 0xc8901a, emissiveIntensity: 1.2, roughness: .3, metalness: .4 }),
   };
-  M.water.userData.water = true; M.water.userData.env = .8;   // ripples moving on it, and the sky in it (see the cloud shadows below)
+  M.water.userData.water = true; M.water.userData.env = .7;   // ripples moving on it, and the sky in it (see the cloud shadows below)
   M.daub = M.lime.clone(); M.daub.userData.ts = 1.5;
   M.rubble = M.stone.clone(); M.rubble.userData.ts = 1.15;   // castle walls: smaller stones, grit and slate rubble   // wattle and daub under limewash, between the timbers of a framed wall
   ["oak", "wood", "darkwood"].forEach((k) => { M[k].userData.ts = 1.3; M[k].userData.grain = true; });
@@ -400,20 +400,75 @@ transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)
     return L;
   }
   // smoke rising from a chimney or a roof
+  // a lion passant guardant: walking to the left, the near fore paw raised, the face turned to look out; about 120 wide, 80 high
+  function lionPassant(c, cx, cy, k, fg, bg) {
+    c.save(); c.translate(cx, cy); c.scale(k, k); c.fillStyle = fg; c.strokeStyle = fg; c.lineCap = "round"; c.lineJoin = "round";
+    const leg = (pts, w0, w1) => { for (let i = 0; i < pts.length - 1; i++) { const t = i / (pts.length - 1); c.lineWidth = w0 + (w1 - w0) * t; c.beginPath(); c.moveTo(...pts[i]); c.lineTo(...pts[i + 1]); c.stroke(); } };
+    const claws = (x, y, a) => { c.lineWidth = 1.6; for (let i = -1; i <= 1; i++) { const b = a + i * .45; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + Math.cos(b) * 6, y + Math.sin(b) * 6, x + Math.cos(b + .5) * 8, y + Math.sin(b + .5) * 8); c.stroke(); } };
+    // tail: up from the rump and forward over the back, ending in a tuft
+    c.lineWidth = 4; c.beginPath(); c.moveTo(34, -4); c.bezierCurveTo(50, -12, 48, -34, 30, -34); c.bezierCurveTo(18, -34, 14, -26, 8, -30); c.stroke();
+    c.beginPath(); c.moveTo(10, -30); c.quadraticCurveTo(-2, -42, -6, -34); c.quadraticCurveTo(0, -34, -4, -26); c.quadraticCurveTo(4, -30, 8, -24); c.closePath(); c.fill();
+    // body: deep chest to the left, narrow waist, rump to the right
+    c.beginPath(); c.moveTo(-34, -12); c.bezierCurveTo(-30, -20, -10, -14, 10, -12); c.bezierCurveTo(26, -12, 38, -12, 38, 0); c.bezierCurveTo(38, 10, 28, 12, 16, 10);
+    c.bezierCurveTo(4, 8, -8, 12, -22, 14); c.bezierCurveTo(-34, 14, -38, 2, -34, -12); c.fill();
+    // legs: hind legs walking, the far fore leg standing, the near fore leg raised
+    leg([[28, 4], [36, 18], [30, 34], [22, 36]], 12, 5.5); claws(20, 36, Math.PI * .95);
+    leg([[18, 6], [12, 20], [16, 34], [8, 36]], 11, 5.5); claws(6, 36, Math.PI * .95);
+    leg([[-22, 6], [-24, 22], [-26, 34], [-34, 36]], 10, 5.5); claws(-36, 36, Math.PI * .95);
+    leg([[-30, 2], [-44, 4], [-48, -6], [-56, -8]], 10, 5.5); claws(-57, -8, Math.PI * 1.05);
+    // mane round the face, the face looking out
+    c.beginPath(); const mx = -34, my = -18;
+    for (let i = 0; i <= 24; i++) { const a = i / 24 * Math.PI * 2, r = i % 2 ? 15 : 21; c.lineTo(mx + Math.cos(a) * r, my + Math.sin(a) * r); } c.closePath(); c.fill();
+    c.fillStyle = bg; c.beginPath(); c.arc(mx, my, 12.5, 0, 7); c.fill();
+    c.fillStyle = fg; c.beginPath(); c.arc(mx, my, 11, 0, 7); c.fill();
+    for (const s of [-1, 1]) { c.beginPath(); c.moveTo(mx + s * 7, my - 10); c.lineTo(mx + s * 12, my - 18); c.lineTo(mx + s * 13, my - 8); c.closePath(); c.fill(); }   // ears
+    c.fillStyle = bg; for (const s of [-1, 1]) { c.beginPath(); c.ellipse(mx + s * 4.5, my - 3, 2.2, 1.6, 0, 0, 7); c.fill(); }   // eyes
+    c.lineWidth = 1.6; c.strokeStyle = bg; c.beginPath(); c.moveTo(mx, my); c.lineTo(mx, my + 4); c.moveTo(mx - 4, my + 6); c.quadraticCurveTo(mx, my + 8.5, mx + 4, my + 6); c.stroke();   // nose and mouth
+    c.beginPath(); c.moveTo(4, -6); c.quadraticCurveTo(14, 0, 24, -2); c.stroke();   // a line of the haunch
+    c.restore();
+  }
+  // the arms of Gwynedd, of Llywelyn and his house: quarterly gold and red, four lions passant guardant, the colours counterchanged
+  function gwyneddArms(size = 512) {
+    return tex(size, (c, s) => {
+      const h = s / 2, cols = ["#d4a531", "#a8241c"];
+      for (let q = 0; q < 4; q++) { const qx = q % 2, qy = q >> 1, bg = cols[(qx + qy) % 2], fg = cols[(qx + qy + 1) % 2]; c.fillStyle = bg; c.fillRect(qx * h, qy * h, h, h); lionPassant(c, qx * h + h / 2 + h * .025, qy * h + h / 2 + h * .015, h / 136, fg, bg); }
+      for (let i = 0; i < size * 18; i++) { c.fillStyle = `rgba(0,0,0,${R() * .06})`; c.fillRect(R() * s, R() * s, 1, 2); }   // the weave
+    });
+  }
+
+  // smoke from a hearth or chimney: soft wisps that rise, spread, drift with the wind and thin out
+  const smokeTex = tex(128, (x, s) => {
+    for (let i = 0; i < 70; i++) {   // many soft blobs make a ragged, cloudy puff
+      const a = R() * 6.3, r = R() * s * .26, px = s / 2 + Math.cos(a) * r, py = s / 2 + Math.sin(a) * r, rr = s * (.08 + R() * .16);
+      const g = x.createRadialGradient(px, py, 0, px, py, rr); g.addColorStop(0, `rgba(255,255,255,${.1 + R() * .12})`); g.addColorStop(1, "rgba(255,255,255,0)");
+      x.fillStyle = g; x.fillRect(0, 0, s, s);
+    }
+    const m = x.createRadialGradient(s / 2, s / 2, s * .2, s / 2, s / 2, s / 2); m.addColorStop(0, "rgba(0,0,0,0)"); m.addColorStop(1, "rgba(0,0,0,1)");
+    x.globalCompositeOperation = "destination-out"; x.fillStyle = m; x.fillRect(0, 0, s, s); x.globalCompositeOperation = "source-over";
+  });
+  smokeTex.wrapS = smokeTex.wrapT = THREE.ClampToEdgeWrapping;
   function smoke(x, y, z, n = 7) {
     if (reduce) return;
-    const g = new THREE.SphereGeometry(1, 8, 6), puffs = [];
-    for (let i = 0; i < n; i++) { const p = new THREE.Mesh(g, M.smoke.clone()); scene.add(p); puffs.push([p, i / n]); }
-    anim.push((t) => puffs.forEach(([p, o]) => { const k = (t * .08 + o) % 1; p.position.set(x + k * 4 + Math.sin(t + o * 9) * .3, y + k * 9, z + k * 1.5); const s = .5 + k * 2.4; p.scale.set(s, s, s); p.material.opacity = .26 * (1 - k); }));
+    const puffs = []; n = Math.round(n * 2.2);
+    for (let i = 0; i < n; i++) {
+      const p = new THREE.Sprite(new THREE.SpriteMaterial({ map: smokeTex, color: 0xb9b6b0, transparent: true, depthWrite: false, opacity: 0, rotation: R() * 6.3 }));
+      scene.add(p); puffs.push([p, i / n, (R() - .5) * .6, .7 + R() * .6]);
+    }
+    anim.push((t) => puffs.forEach(([p, o, sp, sz]) => {
+      const k = (t * .06 + o) % 1;
+      p.position.set(x + k * k * 5 + Math.sin(t * .7 + o * 9) * .35 * k, y + .3 + k * 8, z + k * k * 2 + Math.cos(t * .5 + o * 7) * .3 * k);
+      const s = (.35 + k * 3.2) * sz; p.scale.set(s, s, s); p.material.rotation += sp * .004;
+      p.material.opacity = .5 * Math.min(1, k * 8) * (1 - k) * (1 - k);
+    }));
   }
 
   // ---------- people and animals (from Llys Rhosyr, tools/llys3d.src.js): each piece carries its colour as a tint ----------
   const linenTex = tex(128, (x, s) => { x.fillStyle = "#d8d2c4"; x.fillRect(0, 0, s, s); for (let i = 0; i < s; i += 2) { x.fillStyle = `rgba(255,255,255,${.05 + R() * .06})`; x.fillRect(0, i, s, 1); x.fillStyle = `rgba(0,0,0,${.04 + R() * .05})`; x.fillRect(i, 0, 1, s); } }, [3, 3]);
   const woolTex = tex(128, (x, s) => { x.fillStyle = "#cfc6b2"; x.fillRect(0, 0, s, s); for (let i = 0; i < 900; i++) { const px = R() * s, py = R() * s, r = 1.5 + R() * 3; x.strokeStyle = R() < .5 ? "rgba(255,250,236,.55)" : "rgba(120,108,88,.45)"; x.lineWidth = .8 + R(); x.beginPath(); x.arc(px, py, r, R() * 6, R() * 6 + 3.5); x.stroke(); } });
   const vstd = (o) => new THREE.MeshStandardMaterial(Object.assign({ roughness: .9, vertexColors: true }, o));
-  Object.assign(M, { dress: vstd({ map: linenTex, roughness: .95, side: THREE.DoubleSide }), skin: vstd({ color: 0xc8977a, roughness: .62 }), coat: vstd({ roughness: .72 }), wool: vstd({ map: woolTex, roughness: 1 }),
+  Object.assign(M, { dress: vstd({ map: linenTex, roughness: .95, side: THREE.DoubleSide }), skin: vstd({ roughness: .6 }), coat: vstd({ roughness: .72 }), wool: vstd({ map: woolTex, roughness: 1 }),
     iron: new THREE.MeshStandardMaterial({ color: 0x2b2a28, roughness: .55, metalness: .7 }), glaze: new THREE.MeshStandardMaterial({ color: 0x6f7a35, roughness: .35 }) });
-  const figBuckets = new Map();
+  const figBuckets = new Map(), figs = [];   // figs: where each person and horse stands, for the placement check (api.check)
   let addTo = null;   // while a walker is made, its pieces go to its own buckets
   function add(geo, mat, m4, noShade, tint) {
     if (m4) geo.applyMatrix4(m4);
@@ -463,54 +518,93 @@ transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)
   const DYE = { madder: 0x9a3f2c, woad: 0x4a6690, weld: 0x9c9450, fawn: 0xa6936f, grey: 0x868077, brown: 0x6a5038, green: 0x4d6640, black: 0x35322e, linen: 0xe2dccd, rust: 0x8a5532, plum: 0x5e3a4a };
   const HAIR = [0x2b1f16, 0x3d2a1b, 0x5a3c22, 0x6e5a40, 0x8a7a68, 0x231a14, 0x7a4a26];
   const leather = C3(0x3d2b1e);
+  // A person, about 1.72 m tall, built to the proportions of a real body: legs jointed at hip, knee and ankle, a torso with
+  // waist and chest under the tunic, shoulders the arms grow from, hands, and a face with eyes, brows, nose, mouth and ears.
+  const SKIN = [0xd8a88c, 0xc8977a, 0xb98a6c, 0xe0b49a, 0xc29074];
+  function legGeo(put, sx, yo, hose, boot) {   // one leg, hip at (sx, yo + .92); the walker swings it about the hip
+    put(limb([sx, yo + .93, 0], [sx * 1.02, yo + .5, .018], .086, .058, 12), M.dress, hose);
+    put(ball(.058, sx * 1.02, yo + .5, .018, 1, 1, 1, 12), M.dress, hose);
+    put(limb([sx * 1.02, yo + .5, .018], [sx, yo + .12, -.008], .057, .04, 12), M.dress, hose);
+    put(ball(.058, sx * 1.01, yo + .34, -.018, .95, 1.9, 1, 10), M.dress, hose);   // the calf
+    put(limb([sx, yo + .2, -.006], [sx, yo + .05, 0], .046, .054, 12), M.coat, boot);   // the boot
+    put(ball(.056, sx, yo + .048, .055, .92, .72, 2.05, 12), M.coat, boot);
+  }
   function person(x, z, ry, o = {}) {
     const y0 = o.y != null ? o.y : ground(x, z), B = mtxF(x, y0, z, ry, 0, 0, o.h || 1);
+    if (!addTo) figs.push({ k: o.woman ? "woman" : "man", x, z, y: y0, sit: o.sit || 0 });
     const put = (g, mat, tint) => add(g, mat, B.clone(), false, tint);
     const tun = C3(o.tunic || DYE.fawn), hose = C3(o.hose || DYE.brown), hair = C3(o.hair || HAIR[(R() * HAIR.length) | 0]);
-    const sit = o.sit || 0, dy = sit ? sit - .75 : 0;
+    const skin = C3(SKIN[(R() * SKIN.length) | 0]), dark = C3(0x1c1512), white = C3(0xe6ded0), lip = C3(0x8a4a3e);
+    const sit = o.sit || 0, dy = sit ? sit + .08 - .92 : 0;   // sitting, the hips rest on the seat
     // legs, or a gown to the ground
-    if (o.woman && !sit) put(lathe([[0, .02], [.3, .02], [.27, .3], [.22, .7], [.17, .98], [.2, 1.2], [.21, 1.34], [.16, 1.44], [.07, 1.5], [0, 1.5]]), M.dress, tun);
-    else if (o.noLegs && !sit) { /* a walker's legs are made apart, to swing */ }
-    else {
-      for (const sx of [-.09, .09]) {
-        if (sit) { put(limb([sx, sit + .07, -.02], [sx * 1.1, sit + .08, .44], .1, .08), M.dress, tun); put(limb([sx * 1.1, sit + .05, .44], [sx * 1.1, .08, .47], .062, .052), M.dress, o.woman ? tun : hose); put(boxG(.1, .08, .22, sx * 1.1, .04, .52), M.coat, leather); }
-        else { put(limb([sx, .06, 0], [sx, .62, 0], .052, .066), M.dress, hose); put(boxG(.1, .08, .23, sx, .04, .05), M.coat, leather); }
+    if (o.woman && !sit) {
+      put(lathe([[0, .02], [.27, .02], [.25, .2], [.215, .55], [.185, .85], [.155, 1.0], [.165, 1.1], [.19, 1.22], [.205, 1.32], [.19, 1.4], [.14, 1.46], [.065, 1.5], [0, 1.5]], 18), M.dress, tun);
+      { const gt = new THREE.TorusGeometry(.158, .012, 5, 20); gt.rotateX(Math.PI / 2); gt.scale(1, 1, .74); gt.translate(0, 1.0, 0); put(gt, M.coat, C3(o.girdle || 0x6a4a2a)); }
+    } else if (sit) {
+      for (const sx of [-.095, .095]) {
+        put(limb([sx, sit + .08, -.02], [sx * 1.05, sit + .08, .42], .09, .065, 12), M.dress, o.woman ? tun : hose);
+        put(ball(.064, sx * 1.05, sit + .07, .42, 1, 1, 1, 12), M.dress, o.woman ? tun : hose);
+        put(limb([sx * 1.05, sit + .06, .43], [sx * 1.05, .1, .46], .058, .042, 12), M.dress, o.woman ? tun : hose);
+        put(limb([sx * 1.05, .18, .46], [sx * 1.05, .05, .46], .046, .054, 12), M.coat, leather); put(ball(.056, sx * 1.05, .048, .52, .92, .72, 2.05, 12), M.coat, leather);
+        put(limb([sx * .95, sit + .1, -.02], [sx * 1.15, sit + .02, .5], .1, .12, 12), M.dress, tun);   // the skirt of the tunic over the thigh
       }
-      const body = sit ? [[0, .82], [.21, .82], [.19, .95], [.18, 1.0], [.2, 1.2], [.22, 1.36], [.17, 1.45], [.07, 1.5], [0, 1.5]]
-        : [[0, .5], [.26, .5], [.23, .62], [.2, .85], [.18, 1.0], [.2, 1.2], [.22, 1.36], [.17, 1.45], [.07, 1.5], [0, 1.5]];
-      const g = lathe(body.map(([a, b]) => [a, b + (sit ? dy : 0)])); g.scale(1, 1, .74); put(g, M.dress, tun);
-      if (!o.woman) { const bt = new THREE.TorusGeometry(.185, .018, 5, 16); bt.rotateX(Math.PI / 2); bt.scale(1, 1, .74); bt.translate(0, 1.0 + dy, 0); put(bt, M.coat, leather); }
+    } else if (!o.noLegs) for (const sx of [-.095, .095]) legGeo(put, sx, 0, hose, leather);
+    if (!(o.woman && !sit)) {   // the tunic: a man's to the knee, belted at the waist
+      const prof = sit ? [[0, .9], [.21, .9], [.2, .95], [.17, 1.02], [.19, 1.12], [.215, 1.25], [.22, 1.36], [.2, 1.42], [.15, 1.47], [.065, 1.5], [0, 1.5]]
+        : [[0, .5], [.25, .5], [.24, .58], [.215, .78], [.195, .93], [.172, 1.02], [.19, 1.12], [.215, 1.25], [.22, 1.36], [.2, 1.42], [.15, 1.47], [.065, 1.5], [0, 1.5]];
+      const g = lathe(prof.map(([a, b]) => [a, b + (sit ? dy : 0)]), 18); g.scale(1, 1, .72); put(g, M.dress, tun);
+      if (!o.woman) { const bt = new THREE.TorusGeometry(.175, .02, 6, 20); bt.rotateX(Math.PI / 2); bt.scale(1, 1, .74); bt.translate(0, 1.02 + dy, 0); put(bt, M.coat, leather); put(boxG(.05, .045, .02, 0, 1.02 + dy, .13), M.gold || M.iron); }
     }
-    if (o.woman && sit) { const g = lathe([[0, .82], [.22, .82], [.18, 1.0], [.2, 1.2], [.21, 1.34], [.16, 1.44], [.07, 1.5], [0, 1.5]].map(([a, b]) => [a, b + dy])); g.scale(1, 1, .74); put(g, M.dress, tun); }
-    // arms
-    const arm = (side, el, hd) => { const sh = [side * .2, 1.38 + dy, 0]; put(limb(sh, el, .058, .05), M.dress, tun); put(limb(el, hd, .048, .04), M.dress, tun); put(ball(.045, ...hd), M.skin); };
+    if (o.woman && sit) { const g = lathe([[0, .9], [.2, .9], [.165, 1.0], [.17, 1.1], [.19, 1.22], [.205, 1.32], [.19, 1.4], [.14, 1.46], [.065, 1.5], [0, 1.5]].map(([a, b]) => [a, b + dy]), 18); g.scale(1, 1, .72); put(g, M.dress, tun); }
+    // shoulders and arms: upper arm, elbow, forearm in the sleeve, and a hand
+    const arm = (side, el, hd) => {
+      const sh = [side * .205, 1.385 + dy, 0];
+      put(ball(.072, sh[0] * 1.02, sh[1] + .005, sh[2], 1, .92, .95, 12), M.dress, tun);
+      put(limb(sh, el, .062, .05, 12), M.dress, tun); put(ball(.05, ...el, 1, 1, 1, 10), M.dress, tun);
+      const v = [hd[0] - el[0], hd[1] - el[1], hd[2] - el[2]], L = Math.hypot(...v), u = v.map((c) => c / L), wr = el.map((c, i) => c + u[i] * (L - .055));
+      put(limb(el, wr, .047, .038, 12), M.dress, tun);
+      const hg = new THREE.SphereGeometry(.036, 10, 8); hg.scale(.78, 1.45, .55);   // the hand, along the forearm
+      hg.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, -1, 0), new THREE.Vector3(...u)));
+      hg.translate(wr[0] + u[0] * .045, wr[1] + u[1] * .045, wr[2] + u[2] * .045); put(hg, M.skin, skin);
+      put(ball(.016, wr[0] + u[0] * .03 - side * .012, wr[1] + u[1] * .03, wr[2] + u[2] * .03 + .022, 1, 1.6, 1, 6), M.skin, skin);   // the thumb
+    };
     const pose = o.arms || (sit ? "table" : "down");
     for (const sd of [-1, 1]) {
       if (pose === "table") arm(sd, [sd * .25, .86, .18], [sd * .14, .87, .44]);
       else if (pose === "work") arm(sd, [sd * .25, 1.12 + dy, .16], [sd * .1, 1.0 + dy, .4]);
       else if (pose === "spear") arm(sd, sd > 0 ? [.27, 1.1, .1] : [-.27, 1.1, .08], sd > 0 ? [.3, 1.2, .24] : [-.24, 1.02, .26]);
       else if (pose === "hold" && sd > 0) arm(sd, [.26, 1.1 + dy, .14], [.24, 1.18 + dy, .36]);
-      else arm(sd, [sd * .25, 1.1 + dy, .02], [sd * .25, .86 + dy, .05]);
+      else arm(sd, [sd * .245, 1.1 + dy, -.01], [sd * .25, .84 + dy, .03]);
     }
-    // head
-    put(limb([0, 1.47 + dy, 0], [0, 1.58 + dy, .01], .05, .048), M.skin);
-    put(ball(.1, 0, 1.67 + dy, .015, .92, 1.12, 1), M.skin); put(ball(.024, 0, 1.655 + dy, .108), M.skin);
+    // neck and head: skull, jaw, nose, ears, eyes, brows and mouth
+    const hy = 1.675 + dy;
+    put(limb([0, 1.45 + dy, -.005], [0, 1.6 + dy, .005], .056, .05, 12), M.skin, skin);
+    put(ball(.104, 0, hy + .012, -.004, .9, 1.04, 1.0, 18), M.skin, skin);
+    put(ball(.079, 0, hy - .058, .022, .98, .82, 1.02, 16), M.skin, skin);
+    { const ng = new THREE.ConeGeometry(.02, .05, 8); ng.rotateX(Math.PI / 2 + .35); ng.scale(1, 1, .9); ng.translate(0, hy - .012, .1); put(ng, M.skin, skin); }
+    for (const sx of [-1, 1]) {
+      put(ball(.024, sx * .093, hy - .005, -.004, .45, 1, .8, 8), M.skin, skin);
+      put(ball(.0155, sx * .034, hy + .012, .082, 1, .72, .55, 10), M.coat, white);
+      put(ball(.0085, sx * .034, hy + .012, .089, 1, 1, .6, 8), M.coat, dark);
+      { const bg = new THREE.BoxGeometry(.04, .009, .012); bg.rotateZ(-sx * .12); bg.translate(sx * .035, hy + .036, .091); put(bg, M.coat, o.woman || o.hood ? dark : hair); }
+    }
+    put(boxG(.034, .007, .01, 0, hy - .052, .093), M.coat, lip);
     if (o.woman) {   // a linen veil (a wimple at court), or a hood
-      const v = new THREE.SphereGeometry(.118, 12, 9, Math.PI / 2 + 1.05, Math.PI * 2 - 2.1, 0, 2.3); v.scale(.95, 1.1, 1); v.translate(0, 1.69 + dy, -.005); put(v, M.dress, C3(o.veil || DYE.linen));
-      put(limb([0, 1.62 + dy, -.05], [0, 1.4 + dy, -.1], .1, .17, 10), M.dress, C3(o.veil || DYE.linen));
+      const v = new THREE.SphereGeometry(.12, 16, 10, Math.PI / 2 + 1.05, Math.PI * 2 - 2.1, 0, 2.3); v.scale(.95, 1.1, 1); v.translate(0, hy + .015, -.008); put(v, M.dress, C3(o.veil || DYE.linen));
+      put(limb([0, hy - .05, -.055], [0, 1.4 + dy, -.1], .1, .17, 14), M.dress, C3(o.veil || DYE.linen));
     } else if (o.hood) {
-      const v = new THREE.SphereGeometry(.125, 12, 9, Math.PI / 2 + .95, Math.PI * 2 - 1.9, 0, 2.2); v.scale(.95, 1.1, 1); v.translate(0, 1.69 + dy, -.01); put(v, M.dress, C3(o.hood));
-      put(lathe([[.24, 1.32], [.2, 1.42], [.12, 1.52], [0, 1.55]].map(([a, b]) => [a, b + dy])), M.dress, C3(o.hood));
+      const v = new THREE.SphereGeometry(.127, 16, 10, Math.PI / 2 + .95, Math.PI * 2 - 1.9, 0, 2.2); v.scale(.95, 1.1, 1); v.translate(0, hy + .015, -.012); put(v, M.dress, C3(o.hood));
+      put(lathe([[.25, 1.33], [.21, 1.42], [.12, 1.52], [0, 1.55]].map(([a, b]) => [a, b + dy]), 16), M.dress, C3(o.hood));
     } else {
-      put(new THREE.SphereGeometry(.106, 12, 6, 0, Math.PI * 2, 0, 1.0).scale(.95, 1.1, 1).translate(0, 1.685 + dy, .005), M.coat, hair);
-      const bk = new THREE.SphereGeometry(.108, 12, 8, Math.PI / 2 + .95, Math.PI * 2 - 1.9, 0, 2.0); bk.scale(.95, 1.1, 1); bk.translate(0, 1.685 + dy, 0); put(bk, M.coat, hair);
-      if (o.beard) put(ball(.068, 0, 1.6 + dy, .055, 1, 1.15, .8), M.coat, hair);
+      put(new THREE.SphereGeometry(.108, 16, 7, 0, Math.PI * 2, 0, 1.05).scale(.93, 1.06, 1.02).translate(0, hy + .014, -.004), M.coat, hair);
+      const bk = new THREE.SphereGeometry(.11, 16, 9, Math.PI / 2 + .95, Math.PI * 2 - 1.9, 0, 2.05); bk.scale(.94, 1.08, 1); bk.translate(0, hy + .01, -.006); put(bk, M.coat, hair);
+      if (o.beard) { put(ball(.074, 0, hy - .07, .045, 1.05, 1.05, .82, 14), M.coat, hair); put(boxG(.06, .012, .014, 0, hy - .038, .094), M.coat, hair); }
     }
     if (o.cloak) {   // a cloak, open at the front, pinned at the shoulder
-      const ch = sit ? .72 : 1.02, g = new THREE.CylinderGeometry(.205, sit ? .27 : .33, ch, 16, 1, true, Math.PI * .36, Math.PI * 1.28); g.scale(1, 1, .82); g.translate(0, 1.44 + dy - ch / 2, -.02); put(g, M.dress, C3(o.cloak));
-      put(ball(.025, .16, 1.42 + dy, .1), M.gold);
+      const ch = sit ? .72 : 1.02, g = new THREE.CylinderGeometry(.215, sit ? .28 : .34, ch, 20, 1, true, Math.PI * .36, Math.PI * 1.28); g.scale(1, 1, .82); g.translate(0, 1.45 + dy - ch / 2, -.02); put(g, M.dress, C3(o.cloak));
+      put(ball(.026, .165, 1.43 + dy, .1), M.gold);
     }
-    if (pose === "spear") { put(limb([.3, .02, .27], [.3, 2.35, .27], .02, .018), M.oak); put(limb([.3, 2.35, .27], [.3, 2.58, .27], .03, .002, 5), M.iron); const sg = shieldG.clone(); sg.scale(1.15, 1.15, 1); sg.translate(-.28, 1.0, .2); put(sg, o.shield || M.red); }
+    if (pose === "spear") { put(limb([.3, .02, .27], [.3, 2.35, .27], .02, .018), M.oak); put(limb([.3, 2.35, .27], [.3, 2.58, .27], .03, .002, 5), M.iron); const sg = shieldG.clone(); sg.scale(1.15, 1.15, 1); sg.translate(-.29, 1.0, .2); put(sg, o.shield || M.red); }
     if (pose === "hold" && o.jug) put(jugG.clone().translate(.24, 1.02 + dy, .38), M.glaze);
     if (!o.free) posts.push([x, z, sit ? .26 : .3]);
   }
@@ -521,9 +615,9 @@ transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)
     const grp = new THREE.Group(), mk = (bk, parent) => bk.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const m = new THREE.Mesh(g, mat); m.castShadow = true; parent.add(m); });
     addTo = new Map(); person(0, 0, 0, Object.assign({}, o, { y: 0, free: true, noLegs: true })); mk(addTo, grp);
     const legs = [];
-    if (!o.woman) for (const sx of [-.09, .09]) {
-      addTo = new Map(); add(limb([0, -.56, 0], [0, 0, 0], .052, .066), M.dress, null, false, C3(o.hose || DYE.brown)); add(boxG(.1, .08, .23, 0, -.58, .05), M.coat, null, false, leather);
-      const piv = new THREE.Group(); piv.position.set(sx, .62, 0); mk(addTo, piv); grp.add(piv); legs.push(piv);
+    if (!o.woman) for (const sx of [-.095, .095]) {
+      addTo = new Map(); legGeo((g, mat, tint) => add(g, mat, null, false, tint), 0, -.92, C3(o.hose || DYE.brown), leather);
+      const piv = new THREE.Group(); piv.position.set(sx, .92, 0); mk(addTo, piv); grp.add(piv); legs.push(piv);
     }
     addTo = null;
     const closed = Math.hypot(path[0][0] - path[path.length - 1][0], path[0][1] - path[path.length - 1][1]) < .5, segL = [];
@@ -547,6 +641,7 @@ transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)
   }
   // a horse of the Welsh kind, small and strong (about 14 hands)
   function horse(x, z, ry, coat, saddle) {
+    figs.push({ k: "horse", x, z, y: ground(x, z) });
     const B = mtxF(x, ground(x, z), z, ry), c = C3(coat), dk = C3(0x1e1915), put = (g, m, t) => add(g, m, B.clone(), false, t);
     const bd = new THREE.CapsuleGeometry(.3, .85, 4, 12); bd.rotateX(Math.PI / 2); bd.scale(1, 1.12, 1); bd.translate(0, 1.04, 0); put(bd, M.coat, c);
     put(ball(.3, 0, 1.08, .45, .95, 1.05, 1), M.coat, c); put(ball(.31, 0, 1.07, -.45, 1, 1.02, 1), M.coat, c);
@@ -678,7 +773,7 @@ transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)
   sun.shadow.bias = -.0004; sun.shadow.normalBias = .04;
 
   // ---------- the court ----------
-  const K = { THREE, scene, M, R, tex, hanging, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
+  const K = { THREE, scene, M, R, tex, hanging, gwyneddArms, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
   S.build(K);
   // draw the gathered pieces: one mesh for each material, and one instanced mesh for all the palisade logs
   batch.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const me2 = new THREE.Mesh(g, mat); me2.castShadow = me2.receiveShadow = true; scene.add(me2); });
@@ -1101,7 +1196,21 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
   if (soundOn) startSound();
   setTimeout(() => goStop(0), 400);
   // for making the still pictures (tools/court_stills.js): stand anywhere and look anywhere, or go back to walking
-  const api = { goStop, me, view: (v) => { fixed = v; snapF = true; }, panel: (on) => { panel.hidden = !on; ui.style.display = on ? "" : "none"; showMarks = on; } };
+  // the placement check, for testing: anyone standing in water, floating above the floor or sunk into it, and walkers' ways through water
+  function check() {
+    const wm = []; scene.traverse((o) => { if (o.isMesh && o.material && o.material.userData && o.material.userData.water) wm.push(o); });
+    const rc = new THREE.Raycaster(), dn = new THREE.Vector3(0, -1, 0), wet = (x, z) => { rc.set(new THREE.Vector3(x, 3000, z), dn); const h = rc.intersectObjects(wm, false)[0]; return h ? h.point.y : -1e9; };
+    const blockedAt = (x, z, fy) => (S.blocked && S.blocked(x, z)) || walls.some(([x1, z1, x2, z2, ht, b, t]) => { if (fy + 1.6 < b || fy + .3 > t) return false; const vx = x2 - x1, vz = z2 - z1, L2 = vx * vx + vz * vz || 1, tt = Math.max(0, Math.min(1, ((x - x1) * vx + (z - z1) * vz) / L2)); return Math.hypot(x - x1 - vx * tt, z - z1 - vz * tt) < ht + .05; });
+    const out = [];
+    for (const f of figs) { const fy = floor(f.x, f.z), w = wet(f.x, f.z); if (w - f.y > .12) out.push(["in water", f.k, +f.x.toFixed(1), +f.z.toFixed(1), +(w - f.y).toFixed(2)]); if (!f.sit && Math.abs(f.y - fy) > .2) out.push([f.y > fy ? "floating" : "sunk", f.k, +f.x.toFixed(1), +f.z.toFixed(1), +(f.y - fy).toFixed(2)]); }
+    walkers.forEach((w, i) => { for (let j = 0; j < w.path.length - 1; j++) { const [x1, z1] = w.path[j], [x2, z2] = w.path[j + 1], L = Math.hypot(x2 - x1, z2 - z1); for (let d = 0; d <= L; d += 1) { const x = x1 + (x2 - x1) * d / L, z = z1 + (z2 - z1) * d / L, y = floor(x, z); if (wet(x, z) - y > .12) { out.push(["walker in water", i, +x.toFixed(1), +z.toFixed(1)]); return; } if (blockedAt(x, z, y)) { out.push(["walker through a wall", i, +x.toFixed(1), +z.toFixed(1)]); return; } } } });
+    return out;
+  }
+  function pick(nx, ny) {   // for testing: what is drawn at this point of the picture (-1..1 across, -1..1 up)
+    const rc = new THREE.Raycaster(); rc.setFromCamera(new THREE.Vector2(nx, ny), camera);
+    return rc.intersectObjects(scene.children, true).slice(0, 3).map((h) => ({ d: +h.distance.toFixed(1), p: [h.point.x, h.point.y, h.point.z].map((v) => +v.toFixed(1)), type: h.object.type, geo: h.object.geometry && h.object.geometry.type, mat: Object.keys(M).find((k) => M[k] === h.object.material) || (h.object.material && h.object.material.type), n: h.object.isInstancedMesh ? h.object.count : undefined }));
+  }
+  const api = { goStop, me, check, pick, view: (v) => { fixed = v; snapF = true; }, panel: (on) => { panel.hidden = !on; ui.style.display = on ? "" : "none"; showMarks = on; } };
   host.__court = api;
   return api;
 }

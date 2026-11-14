@@ -14,6 +14,7 @@
    The palisades follow the usual way of timber castles and the artist's reconstruction Ifan shared. Sizes of
    buildings, their heights and the layout of the bailey are imagined. x is east and z is south, in metres, with the
    centre of the motte at 0, 0. */
+import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { run, landHeights, smooth } from "./court3d.src.js";
 import { LAND } from "./court-sycharth-land.js";
 
@@ -320,13 +321,28 @@ function build(K) {
   cyl(.35, .35, .6, M.wood, dx, B_Y + 7, dz, 8);
   for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2; block(.25, .2, .05, M.oak, dx + Math.cos(a) * 2.13, B_Y + 3.6, dz + Math.sin(a) * 2.13, -a + Math.PI / 2); }
   // doves on the dovecot roof, and peacocks in the yard
-  const birdM = new THREE.MeshStandardMaterial({ color: 0xdedbd4, roughness: .9 }), peaM = new THREE.MeshStandardMaterial({ color: 0x1f5a6e, roughness: .6, metalness: .2 }), tailM = new THREE.MeshStandardMaterial({ color: 0x2f6d3c, roughness: .6, side: THREE.DoubleSide });
+  const birdM = new THREE.MeshStandardMaterial({ color: 0xdedbd4, roughness: .9 }), peaM = new THREE.MeshStandardMaterial({ color: 0x1f5a6e, roughness: .6, metalness: .2 }), tailM = new THREE.MeshStandardMaterial({ roughness: .55, side: THREE.DoubleSide, alphaTest: .4, map: K.tex(256, (c, sz) => {
+    // the train: feathers fanning out from the base, each with its eye of blue, bronze and green
+    const cx = sz / 2, cy = sz; c.clearRect(0, 0, sz, sz);
+    for (let i = 0; i <= 40; i++) { const a = Math.PI * (.04 + .92 * i / 40), L = sz * (.42 + .07 * Math.sin(i * 1.7)), ex = cx + Math.cos(a) * L, ey = cy - Math.sin(a) * L;
+      c.strokeStyle = "#5d6b2c"; c.lineWidth = 2; c.beginPath(); c.moveTo(cx, cy); c.lineTo(ex, ey); c.stroke();
+      c.fillStyle = "rgba(60,110,50,.95)"; c.beginPath(); c.ellipse((cx + ex) / 2 + Math.cos(a) * L * .1, (cy + ey) / 2 - Math.sin(a) * L * .1, L * .38, sz * .028, -a, 0, 7); c.fill();
+      [["#2f7a3a", 13], ["#b08a2a", 10], ["#1e6f8a", 7.5], ["#16234a", 4]].forEach(([col, r]) => { c.fillStyle = col; c.beginPath(); c.ellipse(ex, ey, r * sz / 256, r * 1.25 * sz / 256, -a + Math.PI / 2, 0, 7); c.fill(); }); }
+  }) });
   for (let i = 0; i < 5; i++) { const a = R() * 6.3, b = new THREE.Mesh(new THREE.SphereGeometry(.12, 8, 6), birdM); b.scale.set(1.5, 1, 1); b.position.set(dx + Math.cos(a) * 1.3, B_Y + 5.4 + R() * .3, dz + Math.sin(a) * 1.3); scene.add(b); }
   [[SW + .12, 39], [SW - .2, 49]].forEach(([a, r], i) => {
     const x = Math.cos(a) * r, z = Math.sin(a) * r, grp = new THREE.Group(); grp.position.set(x, B_Y, z); grp.rotation.y = i * 2.2; scene.add(grp);
     const body = new THREE.Mesh(new THREE.SphereGeometry(.22, 10, 8), peaM); body.scale.set(1.5, 1, 1); body.position.y = .55; grp.add(body);
     const neck = new THREE.Mesh(new THREE.CylinderGeometry(.04, .06, .45, 6), peaM); neck.position.set(.28, .85, 0); neck.rotation.z = -.3; grp.add(neck);
-    const tail = new THREE.Mesh(new THREE.CircleGeometry(.75, 18, 0, Math.PI), tailM); tail.position.set(-.3, .6, 0); tail.rotation.set(0, Math.PI / 2, 0); if (i) tail.scale.set(1, .35, 1); grp.add(tail);
+    const head = new THREE.Mesh(new THREE.SphereGeometry(.07, 10, 8), peaM); head.position.set(.36, 1.08, 0); grp.add(head);
+    const beak = new THREE.Mesh(new THREE.ConeGeometry(.022, .08, 6), M.oak); beak.rotation.z = -Math.PI / 2; beak.position.set(.45, 1.07, 0); grp.add(beak);
+    for (let k = -1; k <= 1; k++) { const cr = new THREE.Mesh(new THREE.CylinderGeometry(.004, .004, .1, 3), peaM); cr.position.set(.34, 1.17, k * .02); cr.rotation.x = k * .3; grp.add(cr); }   // the crest
+    const tail = new THREE.Mesh(new THREE.PlaneGeometry(1.5, .75).translate(0, .375, 0), tailM); tail.position.set(-.3, .45, 0); tail.rotation.set(0, Math.PI / 2, 0);
+    if (i) {   // the other with its train closed, trailing on the ground behind it
+      tail.geometry = new THREE.ConeGeometry(.16, 1.3, 10); tail.geometry.rotateZ(Math.PI / 2); tail.geometry.scale(1, .35, 1);
+      tail.material = new THREE.MeshStandardMaterial({ color: 0x2f5f34, roughness: .55, metalness: .15 }); tail.rotation.set(0, 0, -.12); tail.position.set(-.9, .4, 0);
+    }
+    grp.add(tail);
     [-.06, .06].forEach((o) => { const l = new THREE.Mesh(new THREE.CylinderGeometry(.015, .015, .45, 4), M.oak); l.position.set(0, .22, o); grp.add(l); });
   });
   for (let i = 0; i < 12; i++) { const l = cyl(.11, .11, 1.4, M.oak, Math.cos(SW + .45) * 50 + (i % 4) * .24, B_Y + .12 + Math.floor(i / 4) * .21, Math.sin(SW + .45) * 50, 7); l.rotation.x = Math.PI / 2; }
@@ -417,10 +433,16 @@ function build(K) {
   const T = [];
   for (let i = 0; i < 6; i++) for (let j = 0; j < 5; j++) T.push([-30 + i * 6 + R() * 1.5, -78 + j * 6 + R() * 1.5, 3.4 + R(), 1.8 + R() * .6]);   // the orchard, north of the motte
   // the vineyard: rows of staked vines on the slope to the north-east
-  const vineM = M.leaves.clone(); vineM.color.set(0xb8d090);
-  for (let r = 0; r < 9; r++) {
-    const z = -75 + r * 3.2;
-    for (let x = 70; x < 104; x += 1.6) { const y = ground(x, z); const v = new THREE.Mesh(new THREE.BoxGeometry(1.5, .9, .5), vineM); v.position.set(x, y + .6, z); scene.add(v); }
+  // each vine a stake with its leafy growth tied along a rail: crossed leaf cards, swaying in the wind like the trees
+  {
+    const vineM = M.leaves.clone(); vineM.color.set(0x9fbf6a); vineM.onBeforeCompile = M.leaves.onBeforeCompile;
+    const q1 = new THREE.PlaneGeometry(1.5, .95); q1.translate(0, .62, 0); const q2 = new THREE.PlaneGeometry(.7, .8); q2.rotateY(Math.PI / 2); q2.translate(0, .6, 0);
+    const vg = mergeGeometries([q1, q2]), spots = [];
+    for (let r = 0; r < 9; r++) { const z = -75 + r * 3.2; for (let x = 70; x < 104; x += 1.6) spots.push([x + (R() - .5) * .2, z + (R() - .5) * .15]); }
+    const vi = new THREE.InstancedMesh(vg, vineM, spots.length), m4 = new THREE.Matrix4(), qq = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0);
+    spots.forEach(([x, z], i) => { const sc = .85 + R() * .3; m4.compose(new THREE.Vector3(x, ground(x, z), z), qq.setFromAxisAngle(up, (R() - .5) * .25), new THREE.Vector3(sc, sc, 1)); vi.setMatrixAt(i, m4); bblock(.05, 1.25, .05, M.oak, x, ground(x, z) + .6, z); });
+    vi.castShadow = vi.receiveShadow = true; scene.add(vi);
+    for (let r = 0; r < 9; r++) { const z = -75 + r * 3.2, y = ground(87, z) + 1.0; bblock(34.5, .025, .025, M.oak, 86.8, y, z); }   // the rail along each row
   }
   // the woods of the deer park on the hill to the east, inside its pale
   for (let i = 0; i < (K.small ? 420 : 900); i++) {
@@ -450,8 +472,8 @@ function build(K) {
     put(limb([0, 1.08, -.48], [0, .95, -.58], .05, .02, 5));
   }
   // the warren: long low pillow mounds where the rabbits were kept
-  const turf = new THREE.MeshStandardMaterial({ color: 0x6d8a42, roughness: 1 });
-  for (let i = 0; i < 4; i++) { const x = 118 + i * 9, z = 40 + (i % 2) * 7, y = ground(x, z); const m = new THREE.Mesh(new THREE.SphereGeometry(1, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), turf); m.scale.set(2, .9, 8); m.position.set(x, y - .1, z); m.receiveShadow = true; scene.add(m); }
+  const turf = new THREE.MeshStandardMaterial({ color: 0x3e5a24, roughness: 1 });   // grass as dark as the field round it
+  for (let i = 0; i < 4; i++) { const x = 118 + i * 9, z = 40 + (i % 2) * 7, y = ground(x, z); const m = new THREE.Mesh(new THREE.SphereGeometry(1, 14, 8, 0, Math.PI * 2, 0, Math.PI / 2), turf); m.scale.set(2.6, .7, 8); m.position.set(x, y - .15, z); m.receiveShadow = true; scene.add(m); }
 
   // the palisade helper: a ring of upright logs round (cx, cz) at radius r, with gaps [angle, half angle]
   function palisade(cx, cz, r, y0, h, ...gaps) {
