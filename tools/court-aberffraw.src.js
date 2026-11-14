@@ -121,6 +121,10 @@ const START = { x: 236, z: 40, yaw: Math.PI / 2 };
 // ---------- the buildings ----------
 function build(K) {
   const { THREE, scene, M, R, block, bblock, cyl, wallLine, wallSeg, roof, trees, fire, smoke, posts, walls, ground, table, bench, person, horse, hound, sheep, cow, goose, framedBox, DYE } = K;
+  // people going about: down the street to the church, from the ford round the court, and in the yard
+  K.walker([[-56, -6], [-82, 18], [-104, 46], [-124, 84], [-134, 106]], { woman: true, tunic: K.DYE.weld, veil: K.DYE.linen }, .9);
+  K.walker([[FORD[0] - 4, FORD[1] + 2], [140, 58], [60, 70], [0, 72], [-48, 56]], { tunic: K.DYE.brown, hose: K.DYE.grey, hood: K.DYE.fawn }, 1.0);
+  K.walker([W(2, 16), W(8, 4), W(15.2, -3)], { tunic: K.DYE.rust, hose: K.DYE.brown }, .9);
   const G = (x, z) => ground(x, z);
   const lowest = (pts) => Math.min(...pts.map(([x, z]) => G(x, z)));
   function sWall(s1, t1, s2, t2, T, mat, layers) {

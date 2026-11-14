@@ -339,7 +339,9 @@ export async function start(host, D) {
     } else if (ny < .5) s *= .74 + .26 * smooth(0, 1.1, y);            // out of doors: damp and splash at the foot of the walls
     return s;
   }
+  let addTo = null;   // while a walker is made, its pieces go to its own buckets, unshaded
   function add(geo, mat, m4, noShade, tint) {
+    if (addTo) noShade = true;
     if (m4) geo.applyMatrix4(m4);
     if (geo.index) geo = geo.toNonIndexed();
     if (!geo.attributes.normal) geo.computeVertexNormals();
@@ -349,8 +351,9 @@ export async function start(host, D) {
     geo.setAttribute("color", new THREE.Float32BufferAttribute(c, 3));
     for (const k of Object.keys(geo.attributes)) if (!["position", "normal", "uv", "color"].includes(k)) geo.deleteAttribute(k);
     geo.clearGroups();
-    if (!buckets.has(mat)) buckets.set(mat, []);
-    buckets.get(mat).push(geo);
+    const bk = addTo || buckets;
+    if (!bk.has(mat)) bk.set(mat, []);
+    bk.get(mat).push(geo);
   }
   const mtx = (x, y, z, ry = 0, rx = 0, rz = 0, s = 1) => new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, rz, "YXZ")), new THREE.Vector3(s, s, s));
   // a box whose texture is laid at true size (ts metres a tile)
@@ -750,7 +753,7 @@ export async function start(host, D) {
     // legs, or a gown to the ground
     if (o.woman && !sit) put(lathe([[0, .02], [.3, .02], [.27, .3], [.22, .7], [.17, .98], [.2, 1.2], [.21, 1.34], [.16, 1.44], [.07, 1.5], [0, 1.5]]), M.cloth, tun);
     else {
-      for (const sx of [-.09, .09]) {
+      if (!(o.noLegs && !sit)) for (const sx of [-.09, .09]) {
         if (sit) { put(limb([sx, sit + .07, -.02], [sx * 1.1, sit + .08, .44], .1, .08), M.cloth, tun); put(limb([sx * 1.1, sit + .05, .44], [sx * 1.1, .08, .47], .062, .052), M.cloth, o.woman ? tun : hose); put(boxG(.1, .08, .22, sx * 1.1, .04, .52), M.coat, leather); }
         else { put(limb([sx, .06, 0], [sx, .62, 0], .052, .066), M.cloth, hose); put(boxG(.1, .08, .23, sx, .04, .05), M.coat, leather); }
       }
@@ -793,6 +796,33 @@ export async function start(host, D) {
     if (!o.free) posts.push([x, z, sit ? .26 : .3]);
   }
   // a horse of the Welsh kind, small and strong (about 14 hands)
+  // a walker: someone going back and forth along a path [[x, z], ...], stopping a moment at each end, legs swinging
+  const walkers = [];
+  function walker(path, o = {}, speed = 1.1) {
+    const grp = new THREE.Group(), mk = (bk, parent) => bk.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const m = new THREE.Mesh(g, mat); m.castShadow = true; parent.add(m); });
+    addTo = new Map(); person(0, 0, 0, Object.assign({}, o, { y: 0, free: true, noLegs: true })); mk(addTo, grp);
+    const legs = [];
+    if (!o.woman) for (const sx of [-.09, .09]) {
+      addTo = new Map(); add(limb([0, -.56, 0], [0, 0, 0], .052, .066), M.cloth, null, true, C3(o.hose || DYE.brown)); add(boxG(.1, .08, .23, 0, -.58, .05), M.coat, null, true, leather);
+      const piv = new THREE.Group(); piv.position.set(sx, .62, 0); mk(addTo, piv); grp.add(piv); legs.push(piv);
+    }
+    addTo = null;
+    const segL = []; let L = 0; for (let i = 0; i < path.length - 1; i++) { const l = Math.hypot(path[i + 1][0] - path[i][0], path[i + 1][1] - path[i][1]); segL.push(l); L += l; }
+    scene.add(grp); walkers.push({ grp, legs, path, segL, L, speed, s: R() * L, dir: 1, wait: 0, ph: R() * 6, ry: 0 });
+  }
+  function moveWalkers(dt) {
+    for (const w of walkers) {
+      if (w.wait > 0) { w.wait -= dt; w.legs.forEach((l) => { l.rotation.x *= .85; }); continue; }
+      w.s += w.dir * w.speed * dt;
+      if (w.s > w.L || w.s < 0) { w.s = Math.max(0, Math.min(w.L, w.s)); w.dir = -w.dir; w.wait = 1.5 + R() * 4; }
+      let s = w.s, i = 0; while (i < w.segL.length - 1 && s > w.segL[i]) { s -= w.segL[i]; i++; }
+      const [x1, z1] = w.path[i], [x2, z2] = w.path[i + 1], k = w.segL[i] ? s / w.segL[i] : 0, x = x1 + (x2 - x1) * k, z = z1 + (z2 - z1) * k;
+      const want = Math.atan2((x2 - x1) * w.dir, (z2 - z1) * w.dir); let d = want - w.ry; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; w.ry += d * Math.min(1, dt * 6);
+      w.ph += dt * w.speed * 5.2;
+      w.grp.position.set(x, ground(x, z) + Math.abs(Math.sin(w.ph)) * .035, z); w.grp.rotation.y = w.ry;
+      w.legs.forEach((l, j) => { l.rotation.x = Math.sin(w.ph + j * Math.PI) * .42; });
+    }
+  }
   function horse(x, z, ry, coat, saddle) {
     const B = mtx(x, ground(x, z), z, ry), c = C3(coat), dk = C3(0x1e1915), put = (g, m, t) => add(g, m, B.clone(), false, t);
     const bd = new THREE.CapsuleGeometry(.3, .85, 4, 12); bd.rotateX(Math.PI / 2); bd.scale(1, 1.12, 1); bd.translate(0, 1.04, 0); put(bd, M.coat, c);
@@ -886,6 +916,9 @@ export async function start(host, D) {
   // the fields: a flock of sheep and their shepherd on the pasture toward the sands, black cattle to the east
   for (let i = 0; i < 46; i++) { const a = R() * 6.3, r = Math.sqrt(R()) * 26; sheep(-82 + Math.cos(a) * r * 1.3, 58 + Math.sin(a) * r, R() * 6.3, R()); }
   person(-70, 46, -.9, { tunic: DYE.grey, hose: DYE.brown, cloak: DYE.fawn, hood: DYE.brown, free: true });
+  // people going about (as on the other courts): in at the gate and across the yard, and out on the fields
+  walker([[42, .4], [24, 1.5], [12, 1]], { tunic: DYE.brown, hose: DYE.grey, hood: DYE.fawn }, .9);
+  walker([[-58, 40], [-90, 58], [-122, 70]], { woman: true, tunic: DYE.weld, veil: 0xd9cfb8 }, .85);
   for (let i = 0; i < 9; i++) cow(98 + R() * 26, -62 + R() * 16, R() * 6.3);
 
   // the banks round the fields: earth faced with stone, grass on top
@@ -1324,6 +1357,14 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     const s = AC.createBufferSource(); s.buffer = b; const g = AC.createGain(); g.gain.value = vol; const f = AC.createBiquadFilter(); f.type = "lowpass"; f.frequency.value = 2600;
     s.connect(f); f.connect(g); g.connect(snd.master); s.start();
   }
+  // a footstep: soft on the grass, a knock on the floor indoors
+  function footstep(ind) {
+    if (!AC || !snd) return;
+    const len = .07 + Math.random() * .04, b = AC.createBuffer(1, Math.ceil(AC.sampleRate * len), AC.sampleRate), d = b.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, ind > .5 ? 5 : 2.2);
+    const s = AC.createBufferSource(); s.buffer = b; const f = AC.createBiquadFilter(); f.type = ind > .5 ? "bandpass" : "lowpass"; f.frequency.value = ind > .5 ? 700 + Math.random() * 300 : 420 + Math.random() * 380; f.Q.value = ind > .5 ? 1.6 : .7;
+    const g = AC.createGain(); g.gain.value = (ind > .5 ? .2 : .15) * (.75 + Math.random() * .4); s.connect(f); f.connect(g); g.connect(snd.master); s.start();
+  }
   function sound(dt) {
     if (!AC || !snd) return;
     const t = AC.currentTime, ind = indoor;
@@ -1488,7 +1529,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
   size(); new ResizeObserver(size).observe(host);
   let visible = true;
   new IntersectionObserver((en) => { visible = en[0].isIntersecting; if (visible) last = performance.now(); }).observe(host);
-  let last = performance.now(), time = 0, indoor = 0, inHall = false, inKitchen = false, slowT = 0, fastT = 0, bob = 0;
+  let last = performance.now(), time = 0, indoor = 0, inHall = false, inKitchen = false, slowT = 0, fastT = 0, bob = 0, lastStep = 0;
   const camPos = new THREE.Vector3(), shadowAt = new THREE.Vector3();
   function frame(now) {
     requestAnimationFrame(frame);
@@ -1556,7 +1597,8 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     fire.intensity = 60 * flk; kfire.intensity = 22 * flk; torchL.intensity = 6 * (1 + Math.sin(time * 13) * .08); brazier.intensity = 9 * (1 + Math.sin(time * 9.3) * .07);
     fire.position.x = hx + Math.sin(time * 7) * .05; fire.position.z = hz + Math.cos(time * 9) * .05;
     emberMat.color.setRGB(1, .3 + Math.sin(time * 3) * .04, .08);
-    fireU.time.value = time; smokeU.time.value = time; seaU.time.value = time; cloudU.time.value = time; windU.time.value = time; shaftU.time.value = time; cloudT.value = time; moveGulls(time);
+    fireU.time.value = time; smokeU.time.value = time; seaU.time.value = time; cloudU.time.value = time; windU.time.value = time; shaftU.time.value = time; cloudT.value = time; moveGulls(time); moveWalkers(dt);
+    { const stepN = Math.floor(bob / Math.PI); if (stepN !== lastStep) { lastStep = stepN; if (moving > .25) footstep(indoor); } }
     dust.rotation.y = Math.sin(time * .05) * .02; dust.position.y = Math.sin(time * .3) * .05;
     marks.forEach((m, i) => { m.rotation.y = time * 1.4 + i; m.position.y = m.userData.y + Math.sin(time * 2 + i) * .06; m.visible = i !== cur || !!fly; });
     sound(dt);

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-14", "Glyndyfrdwy in 3D: where Owain became Prince of Wales", "Glyndyfrdwy mewn 3D: lle daeth Owain yn Dywysog Cymru",
+     "Stand in the Dee valley on 16 September 1400, the day Owain Glyndŵr was proclaimed Prince of Wales: climb Owain Glyndŵr’s Mount, cross the moat into his timber hall, join the gathering under the banner of the four lions, watch riders set out for Ruthin, and see the park that Prince Henry burned in 1403.",
+     "Safwch yn nyffryn Dyfrdwy ar 16 Medi 1400, y diwrnod y cyhoeddwyd Owain Glyndŵr yn Dywysog Cymru: dringwch Fwnt Owain Glyndŵr, croeswch y ffos i’w neuadd bren, ymunwch â’r cynulliad dan faner y pedwar llew, gwyliwch farchogion yn cychwyn am Ruthun, a gwelwch y parc a losgodd y Tywysog Harri yn 1403.",
+     "court-glyndyfrdwy.html"),
     ("2026-11-14", "Aberffraw in 3D: the royal seat of the north", "Aberffraw mewn 3D: llys brenhinol y gogledd",
      "Walk into Aberffraw on Môn as it might have looked about 1230, when Llywelyn the Great was Prince of Aberffraw and Lord of Snowdon: cross the Ffraw at the ford, see the ditch the archaeologists found, sit in the hall, visit St Beuno’s church with its carved arch, stand where Branwen’s wedding feast was held, and look across the water to Eryri and Llŷn.",
      "Cerddwch i mewn i Aberffraw ym Môn fel y gallai fod wedi edrych tua 1230, pan oedd Llywelyn Fawr yn Dywysog Aberffraw ac Arglwydd Eryri: croeswch afon Ffraw wrth y rhyd, gwelwch y ffos a ganfu’r archaeolegwyr, eisteddwch yn y neuadd, ymwelwch ag eglwys Beuno a’i bwa cerfiedig, sefwch lle cynhaliwyd gwledd briodas Branwen, ac edrychwch dros y dŵr at Eryri a Llŷn.",

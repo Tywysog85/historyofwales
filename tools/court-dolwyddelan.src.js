@@ -156,6 +156,9 @@ const START = { x: -92, z: 58, yaw: -Math.PI * .28 };
 // ---------- the buildings ----------
 function build(K) {
   const { THREE, scene, M, R, block, bblock, cyl, wallLine, wallSeg, roof, trees, fire, smoke, posts, anim, ground, table, bench, person, horse, hound, sheep, cow, goose, DYE } = K;
+  // people going about: on the road along the valley, and down the slope to the meadows
+  K.walker([[-250, 120], [-72, 42]], { tunic: K.DYE.brown, hose: K.DYE.grey, hood: K.DYE.fawn }, 1.0);
+  K.walker([[60, -72], [150, 40], [205, 170]], { tunic: K.DYE.green, hose: K.DYE.black, cloak: K.DYE.brown }, 1.1);
   const G = (x, z) => ground(x, z);
   const S2 = (s, t) => W(s, t);
   const lowest = (pts) => Math.min(...pts.map(([x, z]) => G(x, z)));

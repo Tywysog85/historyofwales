@@ -162,7 +162,7 @@ export function run(host, D, S) {
     gold: new THREE.MeshStandardMaterial({ color: 0xc89a2a, roughness: .45, metalness: .6 }),
     cloth: new THREE.MeshStandardMaterial({ color: 0x2d4a6b, roughness: .95, side: THREE.DoubleSide }),
     glass: new THREE.MeshStandardMaterial({ color: 0x9fb4b8, roughness: .1, metalness: .5, emissive: 0x1d2a2e, emissiveIntensity: .6 }),
-    water: new THREE.MeshStandardMaterial({ color: 0x5f7a80, roughness: .12, metalness: .2, transparent: true, opacity: .92 }),
+    water: new THREE.MeshStandardMaterial({ color: 0x3b555a, roughness: .1, metalness: .3, transparent: true, opacity: .94 }),
     leaf: new THREE.MeshStandardMaterial({ color: 0x4f6b36, roughness: 1, flatShading: true }),
     bark: new THREE.MeshStandardMaterial({ color: 0x4b3b2c, roughness: 1 }),
     ember: new THREE.MeshBasicMaterial({ color: 0xff7a2a }),
@@ -170,6 +170,7 @@ export function run(host, D, S) {
     smoke: new THREE.MeshBasicMaterial({ color: 0xcfcfcf, transparent: true, opacity: .22, depthWrite: false }),
     mark: new THREE.MeshStandardMaterial({ color: 0xf2c14e, emissive: 0xc8901a, emissiveIntensity: 1.2, roughness: .3, metalness: .4 }),
   };
+  M.water.userData.water = true; M.water.userData.env = .8;   // ripples moving on it, and the sky in it (see the cloud shadows below)
   M.daub = M.lime.clone(); M.daub.userData.ts = 1.5;
   M.rubble = M.stone.clone(); M.rubble.userData.ts = 1.15;   // castle walls: smaller stones, grit and slate rubble   // wattle and daub under limewash, between the timbers of a framed wall
   ["oak", "wood", "darkwood"].forEach((k) => { M[k].userData.ts = 1.3; M[k].userData.grain = true; });
@@ -192,6 +193,7 @@ export function run(host, D, S) {
   const walls = [];   // [x1, z1, x2, z2, half thickness, bottom, top]: what you bump into
   const posts = [];   // [x, z, radius]
   const anim = [];    // functions (time, dt) run every frame
+  const wT = { value: 0 };   // the wind's clock, shared by the trees, the grass and the water (still when motion is reduced)
   // a box with its texture at true size; a material with grain (oak, boards) has the grain run along each face's longer side
   function boxGeo(w, h, d, mat, ts = 2) {
     const ud = mat.userData || {}; ts = ud.ts || ts;   // a material can set its own tile size in metres
@@ -337,7 +339,17 @@ export function run(host, D, S) {
   });
   leafTex.wrapS = leafTex.wrapT = THREE.ClampToEdgeWrapping;
   M.leaves = new THREE.MeshStandardMaterial({ map: leafTex, alphaTest: .5, side: THREE.DoubleSide, roughness: .85 });
-  M.leaves.onBeforeCompile = noFlip;
+  const LEAF_SWAY = `#include <begin_vertex>
+#ifdef USE_INSTANCING
+vec2 wp = instanceMatrix[3].xz;
+#else
+vec2 wp = vec2(0.);
+#endif
+float wph = wp.x * .043 + wp.y * .061, wy = max(transformed.y + .7, 0.);
+transformed.x += (sin(wtime * 1.1 + wph) * .5 + sin(wtime * 2.3 + wph * 1.9) * .25) * .045 * wy;
+transformed.z += sin(wtime * .9 + wph * 1.3) * .03 * wy;
+transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)) + wph) * .014;`;
+  M.leaves.onBeforeCompile = (sh) => { noFlip(sh); sh.uniforms.wtime = wT; sh.vertexShader = "uniform float wtime;\n" + sh.vertexShader.replace("#include <begin_vertex>", LEAF_SWAY); };
   loader.load(TEX + "leaves" + sfx + ".webp", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; M.leaves.map = t; M.leaves.needsUpdate = true; });
   function crownGeo(nq) {
     const parts = [], v = new THREE.Vector3();
@@ -364,7 +376,7 @@ export function run(host, D, S) {
     list.forEach(([x, z, h, r], i) => {
       const g0 = y(x, z), tw = .5 + r * .1;
       m.compose(new THREE.Vector3(x, g0 - .2, z), q.setFromEuler(e.set(0, R() * 6.3, 0)), new THREE.Vector3(tw, h * .66, tw)); ti.setMatrixAt(i, m);
-      const hue = .2 + R() * .07, lit = .62 + R() * .14;
+      const turn = S.autumn && R() < S.autumn, hue = turn ? .07 + R() * .07 : .2 + R() * .07, lit = turn ? .66 + R() * .12 : .62 + R() * .14;
       for (let k = 0; k < 3; k++) {
         e.set(R() * .4, R() * 6.3, R() * .4); q.setFromEuler(e);
         const s = r * (k ? .62 + R() * .15 : 1), ox = k ? (R() - .5) * r * 1.1 : 0, oz = k ? (R() - .5) * r * 1.1 : 0, oy = k ? h * (.5 + R() * .35) : h * .68;
@@ -402,6 +414,7 @@ export function run(host, D, S) {
   Object.assign(M, { dress: vstd({ map: linenTex, roughness: .95, side: THREE.DoubleSide }), skin: vstd({ color: 0xc8977a, roughness: .62 }), coat: vstd({ roughness: .72 }), wool: vstd({ map: woolTex, roughness: 1 }),
     iron: new THREE.MeshStandardMaterial({ color: 0x2b2a28, roughness: .55, metalness: .7 }), glaze: new THREE.MeshStandardMaterial({ color: 0x6f7a35, roughness: .35 }) });
   const figBuckets = new Map();
+  let addTo = null;   // while a walker is made, its pieces go to its own buckets
   function add(geo, mat, m4, noShade, tint) {
     if (m4) geo.applyMatrix4(m4);
     if (geo.index) geo = geo.toNonIndexed();
@@ -412,8 +425,9 @@ export function run(host, D, S) {
     geo.setAttribute("color", new THREE.Float32BufferAttribute(c, 3));
     for (const k of Object.keys(geo.attributes)) if (!["position", "normal", "uv", "color"].includes(k)) geo.deleteAttribute(k);
     geo.clearGroups();
-    if (!figBuckets.has(mat)) figBuckets.set(mat, []);
-    figBuckets.get(mat).push(geo);
+    const bk = addTo || figBuckets;
+    if (!bk.has(mat)) bk.set(mat, []);
+    bk.get(mat).push(geo);
   }
   const mtxF = (x, y, z, ry = 0, rx = 0, rz = 0, sc = 1) => new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, rz, "YXZ")), new THREE.Vector3(sc, sc, sc));
   const shieldG = (() => { const sh = new THREE.Shape(); sh.moveTo(-.3, .32); sh.lineTo(.3, .32); sh.quadraticCurveTo(.32, -.1, 0, -.42); sh.quadraticCurveTo(-.32, -.1, -.3, .32); return new THREE.ExtrudeGeometry(sh, { depth: .04, bevelEnabled: true, bevelSize: .015, bevelThickness: .015, bevelSegments: 1 }); })();
@@ -456,6 +470,7 @@ export function run(host, D, S) {
     const sit = o.sit || 0, dy = sit ? sit - .75 : 0;
     // legs, or a gown to the ground
     if (o.woman && !sit) put(lathe([[0, .02], [.3, .02], [.27, .3], [.22, .7], [.17, .98], [.2, 1.2], [.21, 1.34], [.16, 1.44], [.07, 1.5], [0, 1.5]]), M.dress, tun);
+    else if (o.noLegs && !sit) { /* a walker's legs are made apart, to swing */ }
     else {
       for (const sx of [-.09, .09]) {
         if (sit) { put(limb([sx, sit + .07, -.02], [sx * 1.1, sit + .08, .44], .1, .08), M.dress, tun); put(limb([sx * 1.1, sit + .05, .44], [sx * 1.1, .08, .47], .062, .052), M.dress, o.woman ? tun : hose); put(boxG(.1, .08, .22, sx * 1.1, .04, .52), M.coat, leather); }
@@ -498,6 +513,37 @@ export function run(host, D, S) {
     if (pose === "spear") { put(limb([.3, .02, .27], [.3, 2.35, .27], .02, .018), M.oak); put(limb([.3, 2.35, .27], [.3, 2.58, .27], .03, .002, 5), M.iron); const sg = shieldG.clone(); sg.scale(1.15, 1.15, 1); sg.translate(-.28, 1.0, .2); put(sg, o.shield || M.red); }
     if (pose === "hold" && o.jug) put(jugG.clone().translate(.24, 1.02 + dy, .38), M.glaze);
     if (!o.free) posts.push([x, z, sit ? .26 : .3]);
+  }
+  // a walker: someone going back and forth along a path [[x, z], ...] (round and round if it ends where it began),
+  // at speed m/s, stopping a moment at each end. The pieces are their own meshes so they can move.
+  const walkers = [];
+  function walker(path, o = {}, speed = 1.1) {
+    const grp = new THREE.Group(), mk = (bk, parent) => bk.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const m = new THREE.Mesh(g, mat); m.castShadow = true; parent.add(m); });
+    addTo = new Map(); person(0, 0, 0, Object.assign({}, o, { y: 0, free: true, noLegs: true })); mk(addTo, grp);
+    const legs = [];
+    if (!o.woman) for (const sx of [-.09, .09]) {
+      addTo = new Map(); add(limb([0, -.56, 0], [0, 0, 0], .052, .066), M.dress, null, false, C3(o.hose || DYE.brown)); add(boxG(.1, .08, .23, 0, -.58, .05), M.coat, null, false, leather);
+      const piv = new THREE.Group(); piv.position.set(sx, .62, 0); mk(addTo, piv); grp.add(piv); legs.push(piv);
+    }
+    addTo = null;
+    const closed = Math.hypot(path[0][0] - path[path.length - 1][0], path[0][1] - path[path.length - 1][1]) < .5, segL = [];
+    let L = 0; for (let i = 0; i < path.length - 1; i++) { const l = Math.hypot(path[i + 1][0] - path[i][0], path[i + 1][1] - path[i][1]); segL.push(l); L += l; }
+    scene.add(grp);
+    walkers.push({ grp, legs, path, segL, L, closed, speed, s: R() * L, dir: 1, wait: 0, ph: R() * 6, ry: 0 });
+  }
+  function moveWalkers(dt) {
+    for (const w of walkers) {
+      if (w.wait > 0) { w.wait -= dt; w.legs.forEach((l) => { l.rotation.x *= .85; }); continue; }
+      w.s += w.dir * w.speed * dt;
+      if (w.closed) w.s = (w.s + w.L) % w.L;
+      else if (w.s > w.L || w.s < 0) { w.s = Math.max(0, Math.min(w.L, w.s)); w.dir = -w.dir; w.wait = 1.5 + R() * 4; }
+      let s = w.s, i = 0; while (i < w.segL.length - 1 && s > w.segL[i]) { s -= w.segL[i]; i++; }
+      const [x1, z1] = w.path[i], [x2, z2] = w.path[i + 1], k = w.segL[i] ? s / w.segL[i] : 0, x = x1 + (x2 - x1) * k, z = z1 + (z2 - z1) * k;
+      const want = Math.atan2((x2 - x1) * w.dir, (z2 - z1) * w.dir); let d = want - w.ry; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; w.ry += d * Math.min(1, dt * 6);
+      w.ph += dt * w.speed * 5.2;
+      w.grp.position.set(x, floor(x, z) + Math.abs(Math.sin(w.ph)) * .035, z); w.grp.rotation.y = w.ry;
+      w.legs.forEach((l, j) => { l.rotation.x = Math.sin(w.ph + j * Math.PI) * .42; });
+    }
   }
   // a horse of the Welsh kind, small and strong (about 14 hands)
   function horse(x, z, ry, coat, saddle) {
@@ -595,9 +641,9 @@ export function run(host, D, S) {
     // the sky
     const sky = new THREE.Mesh(new THREE.SphereGeometry(2400, 32, 16), new THREE.ShaderMaterial({
       side: THREE.BackSide, depthWrite: false, fog: false,
-      uniforms: { top: { value: new THREE.Color(look.top) }, mid: { value: new THREE.Color(look.mid) }, low: { value: new THREE.Color(look.low) } },
+      uniforms: { top: { value: new THREE.Color(look.top) }, mid: { value: new THREE.Color(look.mid) }, low: { value: new THREE.Color(look.low) }, sd: { value: new THREE.Vector3(...look.sun).normalize() } },
       vertexShader: "#include <common>\n#include <logdepthbuf_pars_vertex>\nvarying vec3 v;void main(){v=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);\n#include <logdepthbuf_vertex>\n}",
-      fragmentShader: "#include <logdepthbuf_pars_fragment>\nuniform vec3 top,mid,low;varying vec3 v;void main(){\n#include <logdepthbuf_fragment>\nfloat h=v.y;vec3 c=h>.1?mix(mid,top,smoothstep(.1,.7,h)):mix(low,mid,smoothstep(-.02,.1,h));gl_FragColor=vec4(c,1.);}",
+      fragmentShader: "#include <logdepthbuf_pars_fragment>\nuniform vec3 top,mid,low,sd;varying vec3 v;void main(){\n#include <logdepthbuf_fragment>\nfloat h=v.y;vec3 c=h>.1?mix(mid,top,smoothstep(.1,.7,h)):mix(low,mid,smoothstep(-.02,.1,h));float s=max(dot(normalize(v),sd),0.);c+=vec3(1.,.9,.74)*(pow(s,6.)*.1+pow(s,60.)*.22)+vec3(1.,.97,.9)*smoothstep(.9994,.9998,s)*.9;gl_FragColor=vec4(c,1.);}",
     }));
     sky.renderOrder = -1; scene.add(sky);   // drawn first, so far mountains beyond its sphere (S.far) still show
     // soft light from the whole sky (and the green land below it) on every surface, as Llys Rhosyr has
@@ -616,7 +662,10 @@ export function run(host, D, S) {
     });
     cloudTex.wrapS = cloudTex.wrapT = THREE.ClampToEdgeWrapping;
     const cm = new THREE.MeshBasicMaterial({ map: cloudTex, transparent: true, opacity: .8, depthWrite: false, fog: false });
-    for (let i = 0; i < 26; i++) { const c2 = new THREE.Mesh(new THREE.PlaneGeometry(260 + R() * 260, 160 + R() * 120), cm); c2.rotation.x = Math.PI / 2; c2.rotation.z = R() * 3; const a = R() * 6.3, r = 350 + R() * 900; c2.position.set(Math.cos(a) * r, 260 + R() * 120, Math.sin(a) * r); scene.add(c2); }
+    const clouds = [];
+    for (let i = 0; i < 26; i++) { const c2 = new THREE.Mesh(new THREE.PlaneGeometry(260 + R() * 260, 160 + R() * 120), cm); c2.rotation.x = Math.PI / 2; c2.rotation.z = R() * 3; const a = R() * 6.3, r = 350 + R() * 900; c2.position.set(Math.cos(a) * r, 260 + R() * 120, Math.sin(a) * r); scene.add(c2); clouds.push(c2); }
+    // the clouds drift on the south-west wind, as their shadows do, and come round again
+    if (!reduce) anim.push((t, dt) => clouds.forEach((c2) => { c2.position.x -= dt * 6.5; c2.position.z += dt * 4.5; if (c2.position.x < -1500) c2.position.x += 3000; if (c2.position.z > 1500) c2.position.z -= 3000; }));
   }
 
   // ---------- light ----------
@@ -629,7 +678,7 @@ export function run(host, D, S) {
   sun.shadow.bias = -.0004; sun.shadow.normalBias = .04;
 
   // ---------- the court ----------
-  const K = { THREE, scene, M, R, tex, hanging, add, limb, ball, mtxF, person, horse, hound, sheep, cow, goose, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
+  const K = { THREE, scene, M, R, tex, hanging, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
   S.build(K);
   // draw the gathered pieces: one mesh for each material, and one instanced mesh for all the palisade logs
   batch.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const me2 = new THREE.Mesh(g, mat); me2.castShadow = me2.receiveShadow = true; scene.add(me2); });
@@ -647,7 +696,15 @@ export function run(host, D, S) {
     const ga = S.grassAt || { x: 0, z: 0, r: 80 }, n = small ? 2600 : 8000;
     const col = tex(128, (x, s) => { const gr = x.createLinearGradient(0, s, 0, 0); gr.addColorStop(0, "#5b7431"); gr.addColorStop(1, "#b3c872"); x.fillStyle = gr; x.fillRect(0, 0, s, s); });
     const alpha = tex(128, (x, s) => { x.fillStyle = "#000"; x.fillRect(0, 0, s, s); x.strokeStyle = "#fff"; x.lineCap = "round"; for (let i = 0; i < 26; i++) { const bx = s * (.12 + R() * .76), lean = (R() - .5) * s * .35, h = s * (.45 + R() * .5); x.lineWidth = 2 + R() * 3; x.beginPath(); x.moveTo(bx, s); x.quadraticCurveTo(bx + lean * .3, s - h * .6, bx + lean, s - h); x.stroke(); } }, null, false);
-    const gm = new THREE.MeshStandardMaterial({ map: col, alphaMap: alpha, alphaTest: .5, side: THREE.DoubleSide, roughness: 1 }); gm.onBeforeCompile = noFlip;
+    const gm = new THREE.MeshStandardMaterial({ map: col, alphaMap: alpha, alphaTest: .5, side: THREE.DoubleSide, roughness: 1 });
+    gm.onBeforeCompile = (sh) => { noFlip(sh); sh.uniforms.wtime = wT; sh.vertexShader = "uniform float wtime;\n" + sh.vertexShader.replace("#include <begin_vertex>", `#include <begin_vertex>
+#ifdef USE_INSTANCING
+vec2 gp = instanceMatrix[3].xz;
+#else
+vec2 gp = vec2(0.);
+#endif
+float gph = gp.x * .21 + gp.y * .17, gw = sin(wtime * 1.6 + gph) * .6 + sin(wtime * 3.1 + gph * 2.3) * .3;
+transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gph) * .07 * transformed.y;`); };
     const q1 = new THREE.PlaneGeometry(.55, .42); q1.translate(0, .21, 0); const q2 = q1.clone(); q2.rotateY(Math.PI / 2);
     const P = [...q1.attributes.position.array, ...q2.attributes.position.array], U = [...q1.attributes.uv.array, ...q2.attributes.uv.array], Nn = [...q1.attributes.normal.array, ...q2.attributes.normal.array];
     const I = [...q1.index.array, ...Array.from(q2.index.array, (v) => v + 4)];
@@ -754,6 +811,14 @@ export function run(host, D, S) {
     for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, 3);
     const s = AC.createBufferSource(); s.buffer = b; const f = AC.createBiquadFilter(); f.type = "highpass"; f.frequency.value = 900 + Math.random() * 2500; const g = AC.createGain(); g.gain.value = vol * (.2 + Math.random() * .5);
     s.connect(f); f.connect(g); g.connect(snd.master); s.start();
+  }
+  // a footstep: soft on the grass, a knock on boards and rushes indoors
+  function footstep(ind) {
+    if (!AC || !snd) return;
+    const len = .07 + Math.random() * .04, b = AC.createBuffer(1, Math.ceil(AC.sampleRate * len), AC.sampleRate), d = b.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / d.length, ind > .5 ? 5 : 2.2);
+    const s = AC.createBufferSource(); s.buffer = b; const f = AC.createBiquadFilter(); f.type = ind > .5 ? "bandpass" : "lowpass"; f.frequency.value = ind > .5 ? 700 + Math.random() * 300 : 420 + Math.random() * 380; f.Q.value = ind > .5 ? 1.6 : .7;
+    const g = AC.createGain(); g.gain.value = (ind > .5 ? .2 : .15) * (.75 + Math.random() * .4); s.connect(f); f.connect(g); g.connect(snd.master); s.start();
   }
   function chirp(vol) {   // a small bird, somewhere in the hedges
     const t = AC.currentTime, n = 2 + (Math.random() * 4 | 0), base = 2600 + Math.random() * 1800;
@@ -940,13 +1005,21 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
         if (!m.isMeshStandardMaterial || done.has(m)) continue;
         done.add(m);
         const prev = m.onBeforeCompile, key = prev && prev !== THREE.Material.prototype.onBeforeCompile ? prev.toString() : "";
+        const wet = !!m.userData.water;
         m.onBeforeCompile = (sh, r) => {
           if (key) prev.call(m, sh, r);
           sh.uniforms.ctime = cloudT;
-          sh.fragmentShader = CSH + sh.fragmentShader.replace("#include <lights_fragment_begin>", "float cmask = cloudShade(-vViewPosition), csh = 1. - .72 * cmask;\n" + LB)
+          let fs = sh.fragmentShader;
+          // water: little waves running on it, so the sky and the banks break up in it; fading out with distance
+          if (wet) fs = fs.replace("#include <normal_fragment_maps>", `#include <normal_fragment_maps>
+{ vec3 ww = (vec4(-vViewPosition - viewMatrix[3].xyz, 0.) * viewMatrix).xyz; vec2 g = vec2(0.);
+  for (int i = 0; i < 5; i++) { float fi = float(i), an = fi * 2.13 + .4; vec2 d = vec2(cos(an), sin(an)); float k = .45 + fi * .62; g += d * cos(dot(d, ww.xz) * k + ctime * (1.1 + fi * .37) + fi * 1.7) * (.055 / (1. + fi * .8)); }
+  g *= smoothstep(260., 15., length(vViewPosition));
+  normal = normalize((viewMatrix * vec4(normalize(vec3(-g.x, 1., -g.y)), 0.)).xyz); }`);
+          sh.fragmentShader = CSH + fs.replace("#include <lights_fragment_begin>", "float cmask = cloudShade(-vViewPosition), csh = 1. - .72 * cmask;\n" + LB)
             .replace("#include <aomap_fragment>", "reflectedLight.indirectDiffuse *= 1. - .3 * cmask; reflectedLight.indirectSpecular *= 1. - .3 * cmask;\n#include <aomap_fragment>");
         };
-        m.customProgramCacheKey = () => key + "|cs";
+        m.customProgramCacheKey = () => key + "|cs" + (wet ? "w" : "");
         m.needsUpdate = true;
       }
     });
@@ -958,7 +1031,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
   let visible = true;
   new IntersectionObserver((en) => { visible = en[0].isIntersecting; if (visible) last = performance.now(); }).observe(host);
   let last = performance.now(), time = 0, fixed = null, showMarks = true;
-  let slowT = 0, fastT = 0, bob = 0, indoor = 0;
+  let slowT = 0, fastT = 0, bob = 0, indoor = 0, lastStep = 0;
   const allMats = new Set(); scene.traverse((o) => { if (o.material) (Array.isArray(o.material) ? o.material : [o.material]).forEach((m) => { if (m.isMeshStandardMaterial) allMats.add(m); }); });
   function frame(now) {
     requestAnimationFrame(frame);
@@ -1008,12 +1081,14 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     const inNow = S.indoor ? (S.indoor(fixed ? fixed[0] : me.x, fixed ? fixed[2] : me.z) ? 1 : 0) : 0;
     indoor += (inNow - indoor) * Math.min(1, fixed ? 1 : dt * 2.2);
     renderer.toneMappingExposure = look.exposure * (1 + indoor * .3);
-    const env = 1 - indoor * .75; for (const m of allMats) m.envMapIntensity = env;
+    const env = 1 - indoor * .75; for (const m of allMats) m.envMapIntensity = env * (m.userData.env || 1);
     // the sun's shadows follow the walker, kept to whole shadow pixels so their edges do not swim
     const tx2 = (sr * 2) / sun.shadow.mapSize.x, sx = Math.round((fixed ? fixed[0] : me.x) / tx2) * tx2, sz = Math.round((fixed ? fixed[2] : me.z) / tx2) * tx2;
     sun.position.set(sx + look.sun[0], look.sun[1], sz + look.sun[2]); sun.target.position.set(sx, 0, sz); sun.target.updateMatrixWorld();
     anim.forEach((f) => f(time, dt));
-    cloudT.value = time; if (GN) moveGulls(time);
+    cloudT.value = time; if (!reduce) wT.value = time; if (GN) moveGulls(time); if (walkers.length) moveWalkers(dt);
+    // footsteps, at every stride
+    const stepN = Math.floor(bob / Math.PI); if (stepN !== lastStep) { lastStep = stepN; if (moving > .25) footstep(indoor); }
     marks.forEach((m, i) => { m.rotation.y = time * 1.4 + i; m.position.y = m.userData.y + Math.sin(time * 2 + i) * .06; m.visible = showMarks && (i !== cur || !!fly) && m.position.distanceTo(camera.position) > 4; });
     sound(dt, indoor);
     if ((time * 10 | 0) % 2 === 0) drawPlan();
