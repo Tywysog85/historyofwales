@@ -89,7 +89,7 @@ def save(name, rgb, h, strength):
     """Colour at 1024 (512 for phones), normal map at 512 (256 for phones): the bumps need less detail than the colour."""
     os.makedirs(OUT, exist_ok=True)
     im = Image.fromarray(np.clip(rgb, 0, 255).astype(np.uint8), "RGB")
-    im.save(os.path.join(OUT, f"{name}.webp"), quality=74, method=6)
+    im.save(os.path.join(OUT, f"{name}.webp"), quality=68 if name == "grass" else 74, method=6)
     im.resize((N // 2, N // 2), Image.LANCZOS).save(os.path.join(OUT, f"{name}-s.webp"), quality=74, method=6)
     pool = lambda a: (a[::2, ::2] + a[1::2, ::2] + a[::2, 1::2] + a[1::2, 1::2]) / 4
     h2 = pool(blur(h, 1))
@@ -305,22 +305,41 @@ def rushes():
     save("rushes", rgb, blur(h, 1), 2.2)
 
 
-# ---------- grass: a light, near-grey grass detail to lay over the land's own colours, 2 m per tile ----------
+# ---------- grass: a grass detail to lay over the land's own colours, 2 m per tile: thousands of blades, light where
+# they catch the sun and dark in the gaps between them, a few gone straw-coloured, and the odd clover leaf ----------
 def grass():
     a = fbm(beta=1.2)
     b = fbm(beta=2.4)
-    blades = np.zeros((N, N))
-    for _ in range(9000):
-        x0, y0, L = rng.random() * N, rng.random() * N, 6 + rng.random() * 18
-        a0 = -np.pi / 2 + (rng.random() - .5) * 1.4
-        tt = np.linspace(0, 1, int(L))
+    lum = np.zeros((N, N))
+    warm = np.zeros((N, N))
+    hgt = np.zeros((N, N))
+    for _ in range(42000):
+        x0, y0, L = rng.random() * N, rng.random() * N, 5 + rng.random() * 16
+        a0 = -np.pi / 2 + (rng.random() - .5) * 1.8
+        tt = np.linspace(0, 1, int(L) * 2)
         px = (x0 + np.cos(a0) * L * tt).astype(int) % N
         py = (y0 + np.sin(a0) * L * tt).astype(int) % N
-        blades[py, px] += .6 + rng.random() * .6
-    blades = blur(blades, 1)
-    t = norm01(.45 * a + .35 * b + 1.2 * np.clip(blades, 0, 1.5))
-    rgb = colour(t, [(0, (150, 152, 140)), (.5, (192, 196, 180)), (1, (232, 238, 214))])
-    save("grass", rgb, .3 * b + .9 * blades + .2 * a, 1.6)
+        v = .45 + rng.random() * .55
+        np.maximum.at(lum, (py, px), v * (.55 + .45 * tt))
+        np.maximum.at(hgt, (py, px), tt * v)
+        if rng.random() < .07:
+            np.maximum.at(warm, (py, px), 1.0)
+    for _ in range(120):   # clover
+        cx, cy, r = rng.random() * N, rng.random() * N, 3 + rng.random() * 3
+        for k in range(3):
+            ang = k * 2.1 + rng.random()
+            qx, qy = cx + np.cos(ang) * r, cy + np.sin(ang) * r
+            yy, xx = np.ogrid[-6:7, -6:7]
+            m = (xx ** 2 + yy ** 2) <= r * r
+            iy, ix = (np.arange(-6, 7)[:, None] + int(qy)) % N, (np.arange(-6, 7)[None, :] + int(qx)) % N
+            lum[iy, ix] = np.where(m, np.maximum(lum[iy, ix], .6), lum[iy, ix])
+            hgt[iy, ix] = np.where(m, np.maximum(hgt[iy, ix], .7), hgt[iy, ix])
+    lum = (lum * 2 + blur(lum, 1)) / 3
+    warm = blur(warm, 1)
+    t = np.clip(.18 + .82 * lum + .06 * a + .05 * b, 0, 1)
+    g = 60 + 190 * t
+    rgb = np.stack([g * (1 + .16 * warm), g * (1 + .08 * warm), g * (1 - .22 * warm)], -1)
+    save("grass", rgb, .25 * b + 1.1 * blur(hgt, 1) + .1 * a, 2.4)
 
 
 # ---------- leaves: a cluster of leaves with see-through gaps, for the crowns of the trees ----------

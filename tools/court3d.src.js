@@ -29,6 +29,7 @@
    and copy it to src/static/. Everything is made in code: no models or pictures to download. */
 import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
+import { Tree } from "./vendor/ez-tree/tree.js";
 
 export function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 export const smooth = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -54,6 +55,26 @@ export function run(host, D, S) {
   const reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   const R = rng(S.seed || 1237);
   const look = Object.assign({ fog: 0xc9d1cf, fogNear: 60, fogFar: 900, top: 0x8fa9c2, mid: 0xc6d2d6, low: 0xdfe2dc, sun: [-45, 55, 35], sunI: 2.2, hemi: .8, exposure: 1.0 }, S.look || {});
+
+  // the air: haze that thickens with distance the way real air does (more on the far hills, never a wall), measured
+  // straight out from the eye, and lit warm and bright toward the sun, cooler away from it
+  {
+    const sd = new THREE.Vector3(...look.sun).normalize(), f = (v) => v.toFixed(4), C = THREE.ShaderChunk;
+    C.fog_pars_vertex = "#ifdef USE_FOG\nvarying float vFogDepth; varying vec3 vFogDir;\n#endif";
+    C.fog_vertex = "#ifdef USE_FOG\nvFogDepth = - mvPosition.z; vFogDir = transpose(mat3(viewMatrix)) * mvPosition.xyz;\n#endif";
+    C.fog_pars_fragment = "#ifdef USE_FOG\nuniform vec3 fogColor; varying float vFogDepth; varying vec3 vFogDir;\n#ifdef FOG_EXP2\nuniform float fogDensity;\n#else\nuniform float fogNear; uniform float fogFar;\n#endif\n#endif";
+    C.fog_fragment = `#ifdef USE_FOG
+float fogD = length(vFogDir);
+#ifdef FOG_EXP2
+float fogFactor = 1.0 - exp(- fogDensity * fogDensity * fogD * fogD);
+#else
+float fogFactor = 1.0 - exp(- max(fogD - fogNear, 0.) / max(fogFar - fogNear, 1.) * 1.7);
+#endif
+float fogSun = max(dot(vFogDir / max(fogD, .001), vec3(${f(sd.x)}, ${f(sd.y)}, ${f(sd.z)})), 0.);
+vec3 fogC = fogColor * (.95 + .07 * fogSun) + vec3(1., .88, .7) * pow(fogSun, 8.) * .12;
+gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
+#endif`;
+  }
 
   const canvas = document.createElement("canvas");
   canvas.className = "ll-canvas"; canvas.tabIndex = 0;
@@ -326,8 +347,7 @@ export function run(host, D, S) {
     });
     return grp;
   }
-  // trees: a trunk with three boughs, and crowns of leafy cards (a picture of a cluster of leaves, with gaps you see
-  // the sky through), lit as if each crown were round. list of [x, z, height, crown radius]
+  // leafy cards (a picture of a cluster of leaves), swaying in the wind: used for vines and hedges
   const noFlip = (sh) => { sh.fragmentShader = sh.fragmentShader.replace("#include <normal_fragment_begin>", THREE.ShaderChunk.normal_fragment_begin.replace("normal *= faceDirection;", "")); };
   const leafTex = tex(256, (x, s) => {
     x.clearRect(0, 0, s, s);
@@ -351,41 +371,125 @@ transformed.z += sin(wtime * .9 + wph * 1.3) * .03 * wy;
 transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)) + wph) * .014;`;
   M.leaves.onBeforeCompile = (sh) => { noFlip(sh); sh.uniforms.wtime = wT; sh.vertexShader = "uniform float wtime;\n" + sh.vertexShader.replace("#include <begin_vertex>", LEAF_SWAY); };
   loader.load(TEX + "leaves" + sfx + ".webp", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; M.leaves.map = t; M.leaves.needsUpdate = true; });
-  function crownGeo(nq) {
-    const parts = [], v = new THREE.Vector3();
-    for (let i = 0; i < nq; i++) {
-      const g = new THREE.PlaneGeometry(1.05, 1.05), u = R() * 2 - 1, a = R() * 6.283, sq = Math.sqrt(1 - u * u), rr = .3 + .62 * Math.sqrt(R());
-      g.rotateX(R() * 6.3); g.rotateY(R() * 6.3); g.rotateZ(R() * 6.3); g.translate(sq * Math.cos(a) * rr, u * .8 * rr, sq * Math.sin(a) * rr);
-      const p = g.attributes.position, n = g.attributes.normal;
-      for (let k = 0; k < p.count; k++) { v.set(p.getX(k), p.getY(k) + .25, p.getZ(k)).normalize(); n.setXYZ(k, v.x, v.y, v.z); }
-      parts.push(g);
-    }
-    return mergeGeometries(parts);
+  // trees: real oaks and ashes, and yews, grown with ez-tree (tools/vendor/ez-tree, MIT, Daniel Greenheck): a trunk
+  // that forks into boughs and twigs, with sprays of real leaves on the twigs. Each tree has two forms. Near you it is
+  // the whole tree; further off it is a picture of that same tree, taken once as the page opens, on two crossed cards.
+  // Every few steps the nearest trees swap in. list of [x, z, height, crown radius]; o.yew for churchyard yews
+  const treeList = [];
+  function trees(list, y = (x, z) => ground(x, z), o = {}) {
+    for (const [x, z, h, r] of list) treeList.push([x, y(x, z) - .25, z, h, r, o.yew ? 4 : R() < .3 ? 3 : R() < .25 ? 2 : R() < .5 ? 1 : 0, R() * 6.283]);
   }
-  function trunkGeo() {
-    const parts = [], t = new THREE.CylinderGeometry(.3, .5, 1, 7, 1, true); t.translate(0, .5, 0); parts.push(t);
-    for (let i = 0; i < 3; i++) { const b = new THREE.CylinderGeometry(.1, .22, .55, 5, 1, true); b.translate(0, .27, 0); b.rotateZ(.7 + R() * .3); b.rotateY(i * 2.1 + R()); b.translate(0, .72 + R() * .15, 0); parts.push(b); }
-    parts.forEach((g) => { if (g.index) g.toNonIndexed && 0; });
-    return mergeGeometries(parts.map((g) => g.index ? g.toNonIndexed() : g));
-  }
-  function trees(list, y = (x, z) => ground(x, z)) {
-    if (!list.length) return;
-    const tg = trunkGeo(), cg = crownGeo(small ? 16 : 26);
-    const ti = new THREE.InstancedMesh(tg, M.bark, list.length), ci = new THREE.InstancedMesh(cg, M.leaves, list.length * 3);
-    const m = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), col = new THREE.Color();
-    list.forEach(([x, z, h, r], i) => {
-      const g0 = y(x, z), tw = .5 + r * .1;
-      m.compose(new THREE.Vector3(x, g0 - .2, z), q.setFromEuler(e.set(0, R() * 6.3, 0)), new THREE.Vector3(tw, h * .66, tw)); ti.setMatrixAt(i, m);
-      const turn = S.autumn && R() < S.autumn, hue = turn ? .07 + R() * .07 : .2 + R() * .07, lit = turn ? .66 + R() * .12 : .62 + R() * .14;
-      for (let k = 0; k < 3; k++) {
-        e.set(R() * .4, R() * 6.3, R() * .4); q.setFromEuler(e);
-        const s = r * (k ? .62 + R() * .15 : 1), ox = k ? (R() - .5) * r * 1.1 : 0, oz = k ? (R() - .5) * r * 1.1 : 0, oy = k ? h * (.5 + R() * .35) : h * .68;
-        m.compose(new THREE.Vector3(x + ox, g0 + oy, z + oz), q, new THREE.Vector3(s, s * .82, s)); ci.setMatrixAt(i * 3 + k, m);
-        col.setHSL(hue + (R() - .5) * .02, .35, lit + (R() - .5) * .06); ci.setColorAt(i * 3 + k, col);
-      }
+  function growTrees() {
+    if (!treeList.length) return;
+    const KINDS = [["Oak Medium", 1101, 0], ["Oak Medium", 2202, 0], ["Oak Large", 3303, 0], ["Ash Medium", 4404, 1], ["Bush 1", 5505, 0]];
+    const det = small ? .45 : .6, NEAR_R = small ? 70 : 130, CAP = small ? 60 : 170;
+    // the wind: the whole tree leans and sways from the root, more at the top; the leaves flutter on their own
+    const swayGL = (flutter) => `#include <begin_vertex>
+#ifdef USE_INSTANCING
+vec2 wp = instanceMatrix[3].xz;
+#else
+vec2 wp = vec2(0.);
+#endif
+float wph = wp.x * .043 + wp.y * .061, wy = transformed.y * transformed.y;
+transformed.x += (sin(wtime * 1.1 + wph) * .5 + sin(wtime * 2.3 + wph * 1.9) * .25) * .022 * wy;
+transformed.z += sin(wtime * .9 + wph * 1.3) * .015 * wy;` + (flutter ? `
+transformed += objectNormal * sin(wtime * 6.5 + dot(position, vec3(91., 73., 57.)) + wph) * .0035;` : "");
+    const windy = (m, flutter, flip) => { m.onBeforeCompile = (sh) => { if (flip) noFlip(sh); sh.uniforms.wtime = wT; sh.vertexShader = "uniform float wtime;\n" + sh.vertexShader.replace("#include <begin_vertex>", swayGL(flutter)); }; m.customProgramCacheKey = () => "tree" + flutter + flip; return m; };
+    const barkM = windy(new THREE.MeshStandardMaterial({ color: 0x8a8076, roughness: .95 }), false, false);
+    const leafM = [0, 1].map(() => windy(new THREE.MeshStandardMaterial({ alphaTest: .5, side: THREE.DoubleSide, roughness: .78 }), true, true));
+    const load = (name, srgb) => new Promise((ok) => loader.load(TEX + name + sfx + ".webp", (t) => { t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.anisotropy = aniso; ok(t); }, undefined, () => ok(null)));
+    // grow each kind once, its height made 1 and its trunk at the middle; the leaves lit as if the crown were round
+    const forms = KINDS.map(([preset, seed]) => {
+      const t = new Tree(); t.loadPreset(preset); const op = t.options;
+      op.seed = seed; op.leaves.count = Math.round(op.leaves.count * (small ? .4 : .56)); op.leaves.size *= small ? 1.5 : 1.3;
+      for (const k in op.branch.segments) op.branch.segments[k] = Math.max(3, Math.round(op.branch.segments[k] * det));
+      for (const k in op.branch.sections) op.branch.sections[k] = Math.max(1, Math.round(op.branch.sections[k] * det));
+      t.generate();
+      const bg = t.branchesMesh.geometry, lg = t.leavesMesh.geometry;
+      bg.computeBoundingBox(); lg.computeBoundingBox();
+      const bb = lg.boundingBox.clone().union(bg.boundingBox), H = bb.max.y;
+      bg.scale(1 / H, 1 / H, 1 / H); lg.scale(1 / H, 1 / H, 1 / H); lg.computeBoundingBox();
+      const c = lg.boundingBox.getCenter(new THREE.Vector3()), e = lg.boundingBox.getSize(new THREE.Vector3()).multiplyScalar(.5), p = lg.attributes.position, n = lg.attributes.normal, v = new THREE.Vector3();
+      for (let k = 0; k < p.count; k++) { v.set((p.getX(k) - c.x) / e.x, (p.getY(k) - c.y) / e.y + .35, (p.getZ(k) - c.z) / e.z).normalize(); n.setXYZ(k, v.x, v.y, v.z); }
+      const half = Math.max(.52, Math.max(-bb.min.x, bb.max.x, -bb.min.z, bb.max.z) / H * 1.03);
+      t.branchesMesh.material.dispose(); t.leavesMesh.material.dispose();
+      return { bg, lg, half, cr: (bb.max.x - bb.min.x + bb.max.z - bb.min.z) / 4 / H };
     });
-    ti.castShadow = ci.castShadow = true; ti.receiveShadow = ci.receiveShadow = true;
-    scene.add(ti, ci);
+    // the far form: two crossed cards with the tree's picture, front and side, from one picture sheet for all kinds
+    const CELL = small ? 256 : 512, rows = KINDS.length, rt = new THREE.WebGLRenderTarget(CELL * 2, CELL * rows, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter });
+    // far off, a picture's small copies average its leaves with the gaps between them and the tree would thin away to
+    // nothing: so the further off, the more of each copy counts as leaf
+    const impM = new THREE.MeshStandardMaterial({ map: rt.texture, alphaTest: .42, side: THREE.DoubleSide, roughness: .9 });
+    impM.onBeforeCompile = (sh) => {
+      noFlip(sh); sh.uniforms.wtime = wT; sh.uniforms.tsz = { value: new THREE.Vector2(CELL * 2, CELL * rows) };
+      sh.vertexShader = "uniform float wtime;\n" + sh.vertexShader.replace("#include <begin_vertex>", swayGL(false));
+      sh.fragmentShader = "uniform vec2 tsz;\n" + sh.fragmentShader.replace("#include <alphatest_fragment>", `vec2 tu = vMapUv * tsz; float mipL = max(0., .5 * log2(max(dot(dFdx(tu), dFdx(tu)), dot(dFdy(tu), dFdy(tu)))));
+diffuseColor.a *= 1. + mipL * .28;
+if (diffuseColor.a < alphaTest) discard;`);
+    };
+    impM.customProgramCacheKey = () => "treecard";
+    const impGeo = forms.map((f, k) => {
+      const parts = [0, 1].map((side) => {
+        const g = new THREE.PlaneGeometry(f.half * 2, f.half * 2); g.translate(0, .5, 0); if (side) g.rotateY(Math.PI / 2);
+        const uv = g.attributes.uv, p = g.attributes.position, n = g.attributes.normal;
+        for (let i = 0; i < uv.count; i++) {
+          uv.setXY(i, (side + uv.getX(i)) / 2, (k + uv.getY(i)) / rows);
+          const along = side ? -p.getZ(i) : p.getX(i), nn = new THREE.Vector3(side ? .35 : along / f.half * .5, .9 + (p.getY(i) - .5) * .8, side ? along / f.half * -.5 : .35).normalize(); n.setXYZ(i, nn.x, nn.y, nn.z);
+        }
+        return g;
+      });
+      return mergeGeometries(parts);
+    });
+    // where each tree stands, how big, which way it faces, and its own shade of green
+    const N = treeList.length, mt = new THREE.Matrix4(), q = new THREE.Quaternion(), up = new THREE.Vector3(0, 1, 0), col = new THREE.Color(), zero = new THREE.Matrix4().makeScale(0, 0, 0);
+    const place = (i) => { const [x, y0, z, h, r, k, a] = treeList[i], w = h * Math.min(1.25, Math.max(.8, r / h / forms[k].cr)); return mt.compose(new THREE.Vector3(x, y0, z), q.setFromAxisAngle(up, a), new THREE.Vector3(w, h, w)); };
+    const shade = (i) => { const k = treeList[i][5]; if (k === 4) return col.setRGB(.36 + R() * .05, .46 + R() * .05, .3); if (S.autumn && R() < S.autumn) return col.setRGB(1.05 + R() * .1, .62 + R() * .14, .3); const b = 1.05 + R() * .15; return col.setRGB(b * (.9 + R() * .12), b * (.98 + R() * .08), b * (.8 + R() * .1)); };
+    const shades = treeList.map((t2, i) => shade(i).clone());
+    const count = KINDS.map(() => 0), slot = new Int32Array(N);
+    treeList.forEach((t2, i) => { slot[i] = count[t2[5]]++; });
+    const imp = KINDS.map((x, k) => { if (!count[k]) return null; const m = new THREE.InstancedMesh(impGeo[k], impM, count[k]); m.castShadow = m.receiveShadow = true; m.visible = false; scene.add(m); return m; });
+    treeList.forEach((t2, i) => { const m = imp[t2[5]]; m.setMatrixAt(slot[i], place(i)); m.setColorAt(slot[i], shades[i]); });
+    const nearB = forms.map((f, k) => { const m = new THREE.InstancedMesh(f.bg, barkM, CAP); m.count = 0; m.frustumCulled = false; m.castShadow = m.receiveShadow = true; m.visible = false; scene.add(m); return m; });
+    const nearL = forms.map((f, k) => { const m = new THREE.InstancedMesh(f.lg, leafM[KINDS[k][2]], CAP); m.count = 0; m.frustumCulled = false; m.castShadow = m.receiveShadow = true; m.visible = false; m.setColorAt(0, col.set(0xffffff)); scene.add(m); return m; });
+    // every few steps: the trees within reach become whole trees, and their pictures fold away
+    const near = new Uint8Array(N), was = new Uint8Array(N), last = new THREE.Vector3(1e9, 0, 0);
+    anim.push(() => {
+      const cp = camera.position; if (Math.hypot(cp.x - last.x, cp.z - last.z) < 3 && Math.abs(cp.y - last.y) < 3) return; last.copy(cp);
+      const cand = [];
+      for (let i = 0; i < N; i++) { const t2 = treeList[i], dx = t2[0] - cp.x, dz = t2[2] - cp.z, d2 = dx * dx + dz * dz; if (d2 < NEAR_R * NEAR_R) cand.push([d2, i]); }
+      if (cand.length > CAP) { cand.sort((a, b) => a[0] - b[0]); cand.length = CAP; }
+      was.set(near); near.fill(0); const used = KINDS.map(() => 0);
+      for (const [, i] of cand) { near[i] = 1; const k = treeList[i][5], s = used[k]++; nearB[k].setMatrixAt(s, place(i)); nearL[k].setMatrixAt(s, mt); nearL[k].setColorAt(s, shades[i]); }
+      KINDS.forEach((x, k) => { nearB[k].count = nearL[k].count = used[k]; nearB[k].instanceMatrix.needsUpdate = nearL[k].instanceMatrix.needsUpdate = true; if (nearL[k].instanceColor) nearL[k].instanceColor.needsUpdate = true; });
+      for (let i = 0; i < N; i++) if (near[i] !== was[i]) { const m = imp[treeList[i][5]]; m.setMatrixAt(slot[i], near[i] ? zero : place(i)); m.instanceMatrix.needsUpdate = true; }
+    });
+    // once the bark and leaf pictures have come: dress the near trees, and take the far trees' pictures (their own colours,
+    // unlit: the far cards are lit by the court's own sun and sky, as the near trees are)
+    Promise.all([load("treebark", true), load("treebark_n", false), load("leaf-oak", true), load("leaf-ash", true)]).then(([bark, barkN, oak, ash]) => {
+      if (bark) { bark.wrapS = bark.wrapT = THREE.RepeatWrapping; barkM.map = bark; }
+      if (barkN) { barkN.wrapS = barkN.wrapT = THREE.RepeatWrapping; barkM.normalMap = barkN; }
+      leafM[0].map = oak || leafTex; leafM[1].map = ash || leafTex;
+      [barkM, ...leafM].forEach((m) => { m.needsUpdate = true; });
+      const bs = new THREE.Scene(), bcam = new THREE.OrthographicCamera(-1, 1, 1, -1, .1, 10);
+      const bBark = new THREE.MeshBasicMaterial({ map: bark, color: 0x8a8076 }), bLeaf = [oak || leafTex, ash || leafTex].map((map) => new THREE.MeshBasicMaterial({ map, alphaTest: .5, side: THREE.DoubleSide }));
+      const keep = [renderer.getRenderTarget(), renderer.getClearColor(new THREE.Color()), renderer.getClearAlpha(), renderer.autoClear];
+      renderer.setRenderTarget(rt); renderer.setClearColor(0x3c5a26, 0); renderer.autoClear = false; rt.scissorTest = false; renderer.clear();
+      forms.forEach((f, k) => {
+        const mb = new THREE.Mesh(f.bg, bBark), ml = new THREE.Mesh(f.lg, bLeaf[KINDS[k][2]]); bs.add(mb, ml);
+        Object.assign(bcam, { left: -f.half, right: f.half, bottom: .5 - f.half, top: .5 + f.half }); bcam.updateProjectionMatrix();
+        [0, 1].forEach((side) => {
+          bcam.position.set(side ? 5 : 0, .5, side ? 0 : 5); bcam.lookAt(0, .5, 0);
+          rt.viewport.set(side * CELL, k * CELL, CELL, CELL); rt.scissor.copy(rt.viewport); rt.scissorTest = true;
+          renderer.setRenderTarget(rt); renderer.render(bs, bcam);
+        });
+        bs.remove(mb, ml);
+      });
+      rt.scissorTest = false; rt.viewport.set(0, 0, CELL * 2, CELL * rows);
+      renderer.setRenderTarget(keep[0]); renderer.setClearColor(keep[1], keep[2]); renderer.autoClear = keep[3];
+      bBark.dispose(); bLeaf.forEach((m) => m.dispose());
+      imp.forEach((m) => { if (m) m.visible = true; }); nearB.forEach((m) => { m.visible = true; }); nearL.forEach((m) => { m.visible = true; });
+      api.treesReady = true;
+    });
   }
   // a fire: embers, flames and a flickering light; returns the light
   const fires = [];
@@ -729,6 +833,31 @@ transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)
       const land = new THREE.Mesh(g, landM); land.receiveShadow = true; scene.add(land);
     };
     surf(landM, "grass", { n: .55 });
+    // the ground's own look: the grass picture at two sizes (so it never shows a repeat), patches of rough, mossy, stony
+    // ground (Poly Haven's aerial_grass_rock, CC0) on the steeper slopes and here and there, and slow swells of richer and
+    // paler green across the fields, so no two fields are the same shade
+    const roughT = { value: grassTex };
+    loader.load(TEX + "rough" + sfx + ".webp", (t) => { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; roughT.value = t; });
+    landM.onBeforeCompile = (sh) => {
+      sh.uniforms.tRough = roughT;
+      sh.vertexShader = "varying vec3 vWP; varying float vUp;\n" + sh.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvWP = (modelMatrix * vec4(transformed, 1.)).xyz; vUp = normalize(mat3(modelMatrix) * objectNormal).y;");
+      sh.fragmentShader = `uniform sampler2D tRough; varying vec3 vWP; varying float vUp;
+float lh(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+float ln(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(lh(i), lh(i + vec2(1, 0)), f.x), mix(lh(i + vec2(0, 1)), lh(i + vec2(1, 1)), f.x), f.y); }
+float lf(vec2 p) { return ln(p) * .5 + ln(p * 2.03 + 7.1) * .3 + ln(p * 4.1 + 3.3) * .2; }
+` + sh.fragmentShader.replace("#include <map_fragment>", "").replace("#include <color_fragment>", `{
+  vec2 w = vWP.xz; float dist = length(vWP - cameraPosition);
+  float n1 = lf(w * .011), n2 = lf(w * .043 + 17.), n3 = lf(w * .2 + 5.);
+  vec3 d1 = texture2D(map, w * .5).rgb, d2 = texture2D(map, vec2(w.y, -w.x) * .137 + .37).rgb;
+  vec3 det = mix(mix(d1, d2, .4), vec3(.3), smoothstep(30., 220., dist)) / .3;
+  vec3 c = vColor * mix(vec3(1.), det, .85) * mix(.8, 1.14, n1) * mix(.9, 1.07, n3);
+  c = mix(c, c * vec3(1.1, 1.02, .74), smoothstep(.5, .78, n2) * .55);
+  float green = clamp((vColor.g - max(vColor.r, vColor.b)) * 6., 0., 1.);
+  vec3 r = mix(texture2D(tRough, w * .09).rgb, texture2D(tRough, w * .023 + .5).rgb, .45) * vec3(1.25, 1.3, 1.35);
+  float rk = smoothstep(.55, .85, (1. - vUp) * 3.2 + n2 * .6 + (n1 - .5) * .4) * green * .9;
+  diffuseColor.rgb *= mix(c, r * mix(vec3(1.), vColor * 2.2, .35), rk);
+}`);
+    };
     // more fine pieces, [size, x, z], for a second place worth seeing close (fineMore)
     const fines = (fine ? [[fine, (S.fineAt || [0, 0])[0], (S.fineAt || [0, 0])[1]]] : []).concat(S.fineMore || []);
     piece(size, N, 0, 0, fines.length > 0);
@@ -775,6 +904,7 @@ transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)
   // ---------- the court ----------
   const K = { THREE, scene, M, R, tex, hanging, gwyneddArms, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
   S.build(K);
+  growTrees();
   // draw the gathered pieces: one mesh for each material, and one instanced mesh for all the palisade logs
   batch.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const me2 = new THREE.Mesh(g, mat); me2.castShadow = me2.receiveShadow = true; scene.add(me2); });
   figBuckets.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const fm = new THREE.Mesh(g, mat); fm.castShadow = fm.receiveShadow = true; scene.add(fm); });
@@ -788,9 +918,9 @@ transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)
 
   // ---------- tufts of grass round the court: a colour canvas and a separate black-and-white alpha map, lit alike on both sides ----------
   if (S.grass) {
-    const ga = S.grassAt || { x: 0, z: 0, r: 80 }, n = small ? 2600 : 8000;
-    const col = tex(128, (x, s) => { const gr = x.createLinearGradient(0, s, 0, 0); gr.addColorStop(0, "#5b7431"); gr.addColorStop(1, "#b3c872"); x.fillStyle = gr; x.fillRect(0, 0, s, s); });
-    const alpha = tex(128, (x, s) => { x.fillStyle = "#000"; x.fillRect(0, 0, s, s); x.strokeStyle = "#fff"; x.lineCap = "round"; for (let i = 0; i < 26; i++) { const bx = s * (.12 + R() * .76), lean = (R() - .5) * s * .35, h = s * (.45 + R() * .5); x.lineWidth = 2 + R() * 3; x.beginPath(); x.moveTo(bx, s); x.quadraticCurveTo(bx + lean * .3, s - h * .6, bx + lean, s - h); x.stroke(); } }, null, false);
+    const ga = S.grassAt || { x: 0, z: 0, r: 80 }, n = small ? 4000 : 16000;
+    const col = tex(128, (x, s) => { const gr = x.createLinearGradient(0, s, 0, 0); gr.addColorStop(0, "#4a6228"); gr.addColorStop(.5, "#7a9440"); gr.addColorStop(1, "#b4c46e"); x.fillStyle = gr; x.fillRect(0, 0, s, s); });
+    const alpha = tex(256, (x, s) => { x.fillStyle = "#000"; x.fillRect(0, 0, s, s); x.strokeStyle = "#fff"; x.lineCap = "round"; for (let i = 0; i < 46; i++) { const bx = s * (.1 + R() * .8), lean = (R() - .5) * s * .4, h = s * (.35 + R() * .62); x.lineWidth = 2 + R() * 3.5; x.beginPath(); x.moveTo(bx, s); x.quadraticCurveTo(bx + lean * .3, s - h * .6, bx + lean, s - h); x.stroke(); } }, null, false);
     const gm = new THREE.MeshStandardMaterial({ map: col, alphaMap: alpha, alphaTest: .5, side: THREE.DoubleSide, roughness: 1 });
     gm.onBeforeCompile = (sh) => { noFlip(sh); sh.uniforms.wtime = wT; sh.vertexShader = "uniform float wtime;\n" + sh.vertexShader.replace("#include <begin_vertex>", `#include <begin_vertex>
 #ifdef USE_INSTANCING
@@ -801,7 +931,7 @@ vec2 gp = vec2(0.);
 float gph = gp.x * .21 + gp.y * .17, gw = sin(wtime * 1.6 + gph) * .6 + sin(wtime * 3.1 + gph * 2.3) * .3;
 transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gph) * .07 * transformed.y;`); };
     const q1 = new THREE.PlaneGeometry(.55, .42); q1.translate(0, .21, 0); const q2 = q1.clone(); q2.rotateY(Math.PI / 2);
-    const P = [...q1.attributes.position.array, ...q2.attributes.position.array], U = [...q1.attributes.uv.array, ...q2.attributes.uv.array], Nn = [...q1.attributes.normal.array, ...q2.attributes.normal.array];
+    const P = [...q1.attributes.position.array, ...q2.attributes.position.array], U = [...q1.attributes.uv.array, ...q2.attributes.uv.array], Nn = P.map((v, i) => (i % 3 === 1 ? 1 : 0));   // lit as the ground under them is, from either side
     const I = [...q1.index.array, ...Array.from(q2.index.array, (v) => v + 4)];
     const tg = new THREE.BufferGeometry(); tg.setAttribute("position", new THREE.Float32BufferAttribute(P, 3)); tg.setAttribute("uv", new THREE.Float32BufferAttribute(U, 2)); tg.setAttribute("normal", new THREE.Float32BufferAttribute(Nn, 3)); tg.setIndex(I);
     const inst = new THREE.InstancedMesh(tg, gm, n), m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), c = new THREE.Color(), up = new THREE.Vector3(0, 1, 0);
@@ -809,9 +939,9 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     for (let tries = 0; k < n && tries < n * 4; tries++) {
       const a = R() * Math.PI * 2, r = Math.sqrt(R()) * ga.r, x = ga.x + Math.cos(a) * r, z = ga.z + Math.sin(a) * r;
       if (!S.grass(x, z)) continue;
-      const sc = .7 + R() * .8; q.setFromAxisAngle(up, R() * 6.3);
+      const sc = .55 + R() * .75; q.setFromAxisAngle(up, R() * 6.3);
       m4.compose(new THREE.Vector3(x, ground(x, z) - .03, z), q, new THREE.Vector3(sc, sc * (.8 + R() * .5), sc)); inst.setMatrixAt(k, m4);
-      c.setHSL(.2 + R() * .06, .3 + R() * .15, .6 + R() * .15); inst.setColorAt(k, c); k++;
+      c.setHSL(.2 + R() * .06, .22 + R() * .14, .5 + R() * .14); inst.setColorAt(k, c); k++;
     }
     inst.count = k; inst.receiveShadow = true; scene.add(inst);
   }
