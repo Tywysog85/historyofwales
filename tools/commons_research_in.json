@@ -1,220 +1,324 @@
 {
   "branch": "",
-  "out": "_research/ev-britons",
+  "out": "_research/ev-roman",
   "max": 300,
   "people": [
     {
-      "slug": "banc",
-      "name": "Banc Tynddol sun-disc",
-      "wiki": "Banc_Tynddol_sun-disc",
+      "slug": "claudius",
+      "name": "Claudius invasion of Britain",
+      "wiki": "Roman_conquest_of_Britain",
       "search": [
-        "Banc Tynddol",
-        "Cwmystwyth gold disc",
-        "Cwmystwyth mines"
+        "Claudius Britannia relief Aphrodisias",
+        "Arch of Claudius inscription Britannia",
+        "Claudius coin DE BRITANN"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "orme",
-      "name": "Great Orme mines",
-      "wiki": "Great_Orme_Mines",
+      "slug": "caratacus",
+      "name": "Caratacus",
+      "wiki": "Caratacus",
       "search": [
-        "Great Orme copper mines",
-        "Great Orme Bronze Age mine"
+        "Caratacus before Claudius",
+        "Caer Caradoc Church Stretton hillfort",
+        "Caractacus statue Mansion House"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "cader",
-      "name": "Bryn Cader Faner",
-      "wiki": "Bryn_Cader_Faner",
+      "slug": "deceangli",
+      "name": "Deceangli",
+      "wiki": "Deceangli",
       "search": [
-        "Bryn Cader Faner"
+        "Deceangli lead pig",
+        "Moel Hiraddug",
+        "Penycloddiau hillfort"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "mold",
-      "name": "Mold cape",
-      "wiki": "Mold_cape",
+      "slug": "usk",
+      "name": "Burrium Usk",
+      "wiki": "Burrium",
       "search": [
-        "Mold cape",
-        "Mold gold cape"
+        "Usk Roman fortress",
+        "Usk Monmouthshire river",
+        "Usk Rural Life Museum Roman"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "parys",
-      "name": "Parys Mountain",
-      "wiki": "Parys_Mountain",
+      "slug": "mona",
+      "name": "Roman attack on Anglesey",
+      "wiki": "Menai_Strait",
       "search": [
-        "Parys Mountain",
-        "Mynydd Parys"
+        "Menai Strait Roman crossing",
+        "Tacitus Annals manuscript Medicean",
+        "Druids Mona Romans engraving"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "caergwrle",
-      "name": "Caergwrle bowl",
-      "wiki": "Caergwrle_Bowl",
+      "slug": "boudica",
+      "name": "Boudica",
+      "wiki": "Boudica",
       "search": [
-        "Caergwrle bowl",
-        "Caergwrle Castle"
+        "Boudica statue Westminster",
+        "Boadicea and Her Daughters",
+        "Buddug statue Cardiff City Hall"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "brutus",
-      "name": "Brutus of Troy",
-      "wiki": "Brutus_of_Troy",
+      "slug": "glast",
+      "name": "Glastonbury",
+      "wiki": "Glastonbury_Abbey",
       "search": [
-        "Brutus of Troy manuscript",
-        "Brutus Troy Historia Regum Britanniae",
-        "Brut y Brenhinedd"
+        "Glastonbury Abbey Lady Chapel",
+        "Glastonbury Thorn Wearyall Hill",
+        "Joseph of Arimathea Glastonbury window",
+        "Glastonbury Tor"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "llynfawr",
-      "name": "Llyn Fawr hoard",
-      "wiki": "Llyn_Fawr_Hoard",
+      "slug": "bran",
+      "name": "Bran the Blessed Harlech",
+      "wiki": "Br%C3%A2n_the_Blessed",
       "search": [
-        "Llyn Fawr",
-        "Llyn Fawr cauldron",
-        "Llyn Fawr hoard"
+        "Two Kings statue Harlech",
+        "Bendigeidfran sculpture Harlech",
+        "Harlech Castle rock sea"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "hillfort",
-      "name": "Welsh hillforts",
-      "wiki": "Hillforts_in_Wales",
+      "slug": "caerleon",
+      "name": "Caerleon Roman fortress",
+      "wiki": "Caerleon",
       "search": [
-        "Pen y Crug hillfort",
-        "Foel Drygarn",
-        "Moel y Gaer",
-        "Garn Boduan",
-        "Caer y Tŵr"
+        "Caerleon Roman barracks",
+        "Caerleon Roman baths",
+        "Caerleon amphitheatre aerial",
+        "National Roman Legion Museum"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "henllys",
-      "name": "Castell Henllys",
-      "wiki": "Castell_Henllys",
+      "slug": "frontinus",
+      "name": "Frontinus",
+      "wiki": "Sextus_Julius_Frontinus",
       "search": [
-        "Castell Henllys",
-        "Castell Henllys roundhouse"
+        "Frontinus De aquaeductu",
+        "Sextus Julius Frontinus statue"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "cerrigbach",
-      "name": "Llyn Cerrig Bach",
-      "wiki": "Llyn_Cerrig_Bach",
+      "slug": "agricola",
+      "name": "Agricola",
+      "wiki": "Gnaeus_Julius_Agricola",
       "search": [
-        "Llyn Cerrig Bach",
-        "Llyn Cerrig Bach plaque",
-        "Llyn Cerrig Bach slave chain"
+        "Agricola statue Bath",
+        "Tacitus Agricola manuscript",
+        "Agricola inscription Verulamium"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "trerceiri",
-      "name": "Tre'r Ceiri",
-      "wiki": "Tre%27r_Ceiri",
+      "slug": "segontium",
+      "name": "Segontium",
+      "wiki": "Segontium",
       "search": [
-        "Tre'r Ceiri",
-        "Tre'r Ceiri hut circles",
-        "Yr Eifl Tre'r Ceiri"
+        "Segontium Roman fort Caernarfon",
+        "Segontium mithraeum",
+        "Segontium barracks"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "peoples",
-      "name": "Silures Ordovices",
-      "wiki": "Silures",
+      "slug": "dolaucothi",
+      "name": "Dolaucothi",
+      "wiki": "Dolaucothi_Gold_Mines",
       "search": [
-        "Caerwent Silures inscription",
-        "Ordovices",
-        "Demetae",
-        "Deceangli lead pig"
+        "Dolaucothi gold mines",
+        "Dolaucothi aqueduct",
+        "Pumsaint Roman",
+        "Dolaucothi gold necklace British Museum"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "caswallon",
-      "name": "Cassivellaunus",
-      "wiki": "Cassivellaunus",
+      "slug": "sarnhelen",
+      "name": "Sarn Helen",
+      "wiki": "Sarn_Helen",
       "search": [
-        "Cassivellaunus",
-        "Caswallon",
-        "Caesar invasion of Britain"
+        "Sarn Helen Roman road",
+        "Tomen y Mur",
+        "Sarn Helen Dolwyddelan",
+        "Cefn Caer Pennal"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "caesar",
-      "name": "Caesar Gallic War",
-      "wiki": "Commentarii_de_Bello_Gallico",
+      "slug": "caerwent",
+      "name": "Caerwent",
+      "wiki": "Caerwent",
       "search": [
-        "Commentarii de Bello Gallico manuscript",
-        "Julius Caesar bust",
-        "De Bello Gallico"
+        "Caerwent Roman walls",
+        "Caerwent Roman temple",
+        "Caerwent Paulinus stone",
+        "Caerwent forum basilica"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "druids",
-      "name": "Druids of Anglesey",
-      "wiki": "Druid",
+      "slug": "lucius",
+      "name": "Lucius of Britain",
+      "wiki": "Lucius_of_Britain",
       "search": [
-        "Druids Anglesey",
-        "Druids Mona Tacitus",
-        "Menai Strait Anglesey"
+        "King Lucius window",
+        "Lucius Britain Llandaff",
+        "St Fagans church",
+        "Merthyr Dyfan church"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "gildas",
-      "name": "Gildas De Excidio",
-      "wiki": "Gildas",
+      "slug": "tertullian",
+      "name": "Tertullian",
+      "wiki": "Tertullian",
       "search": [
-        "Gildas De Excidio",
-        "Gildas manuscript",
-        "St Gildas"
+        "Tertullian portrait",
+        "Adversus Judaeos manuscript",
+        "Tertullian engraving"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "cardiff",
+      "name": "Cardiff Castle Roman wall",
+      "wiki": "Cardiff_Castle",
+      "search": [
+        "Cardiff Castle Roman wall",
+        "Cardiff Castle north gate Roman",
+        "Cardiff Castle Roman fort"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "julius",
+      "name": "Julius and Aaron",
+      "wiki": "Julius_and_Aaron",
+      "search": [
+        "Saints Julius and Aaron",
+        "St Julius and Aaron church Newport",
+        "Caerleon St Cadoc church"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "arles",
+      "name": "Council of Arles",
+      "wiki": "Council_of_Arles",
+      "search": [
+        "Council of Arles 314",
+        "Arles Roman Constantine baths",
+        "Constantine the Great York statue"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "caergybi",
+      "name": "Caer Gybi",
+      "wiki": "Holyhead",
+      "search": [
+        "Caer Gybi Roman fort",
+        "St Cybi church Holyhead",
+        "Caer y Twr Holyhead Mountain",
+        "Holyhead Mountain Roman watchtower"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "deisi",
+      "name": "Deisi Dyfed",
+      "wiki": "D%C3%A9isi",
+      "search": [
+        "Vortipor stone Castell Dwyran",
+        "ogham stone Pembrokeshire",
+        "ogham stone Nevern",
+        "Carmarthen museum ogham"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "macsen",
+      "name": "Magnus Maximus",
+      "wiki": "Magnus_Maximus",
+      "search": [
+        "Magnus Maximus solidus",
+        "Magnus Maximus coin",
+        "Macsen Wledig Segontium",
+        "Breuddwyd Macsen"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "patrick",
+      "name": "Saint Patrick",
+      "wiki": "Saint_Patrick",
+      "search": [
+        "Saint Patrick stained glass",
+        "Banwen Saint Patrick",
+        "Slemish mountain",
+        "Saint Patrick Confessio Book of Armagh"
       ],
       "files": [],
       "n": 8,
