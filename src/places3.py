@@ -388,7 +388,7 @@ PEOPLE = {
 
 LINKS = {
  "dinasemrys": [("legend-dragons.html", "The red and the white dragon", "Y ddraig goch a’r ddraig wen")],
- "aberffraw": [("legend-branwen.html", "Branwen daughter of Llŷr", "Branwen ferch Llŷr"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")],
+ "aberffraw": [("court-aberffraw.html", "Walk through Aberffraw in 3D", "Cerdded drwy Aberffraw mewn 3D"), ("legend-branwen.html", "Branwen daughter of Llŷr", "Branwen ferch Llŷr"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")],
  "llysrhosyr": [("llys-rhosyr.html", "Walk through Llys Rhosyr in 3D", "Cerdded drwy Lys Rhosyr mewn 3D")],
  "deganwy": [("legend-taliesin.html", "The tale of Taliesin", "Hanes Taliesin")],
  "dinefwr": [("court-dinefwr.html", "Walk through Dinefwr in 3D", "Cerdded drwy Ddinefwr mewn 3D"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")],

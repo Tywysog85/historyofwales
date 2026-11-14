@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-14", "Aberffraw in 3D: the royal seat of the north", "Aberffraw mewn 3D: llys brenhinol y gogledd",
+     "Walk into Aberffraw on Môn as it might have looked about 1230, when Llywelyn the Great was Prince of Aberffraw and Lord of Snowdon: cross the Ffraw at the ford, see the ditch the archaeologists found, sit in the hall, visit St Beuno’s church with its carved arch, stand where Branwen’s wedding feast was held, and look across the water to Eryri and Llŷn.",
+     "Cerddwch i mewn i Aberffraw ym Môn fel y gallai fod wedi edrych tua 1230, pan oedd Llywelyn Fawr yn Dywysog Aberffraw ac Arglwydd Eryri: croeswch afon Ffraw wrth y rhyd, gwelwch y ffos a ganfu’r archaeolegwyr, eisteddwch yn y neuadd, ymwelwch ag eglwys Beuno a’i bwa cerfiedig, sefwch lle cynhaliwyd gwledd briodas Branwen, ac edrychwch dros y dŵr at Eryri a Llŷn.",
+     "court-aberffraw.html"),
     ("2026-11-14", "Dinefwr in 3D: the seat of the kings of the south", "Dinefwr mewn 3D: llys brenhinoedd y de",
      "Walk into Dinefwr, chief seat of Deheubarth, as it might have looked about 1250: ride along the ridge to the outer gate, cross the rock-cut ditch, pass under the great round keep along the long passage to the inner gate, sit in the hall, look down the Tywi from the top of the keep, and meet the white cattle of the park.",
      "Cerddwch i mewn i Ddinefwr, prif lys Deheubarth, fel y gallai fod wedi edrych tua 1250: marchogwch ar hyd y grib at y porth allanol, croeswch y ffos yn y graig, ewch dan y gorthwr crwn mawr ar hyd y dramwyfa hir at y porth mewnol, eisteddwch yn y neuadd, edrychwch i lawr dyffryn Tywi o ben y gorthwr, a chwrdd â gwartheg gwynion y parc.",

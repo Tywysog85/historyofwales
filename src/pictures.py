@@ -263,6 +263,7 @@ PAGE = {
     "court-aber.html": "g:person-siwan",
     "court-dolwyddelan.html": "g:cast-dolwyddelan",
     "court-dinefwr.html": "g:place-dinefwr",
+    "court-aberffraw.html": "g:place-aberffraw",
     "story-mabinogi.html": "g:trea-red-book",
     # the Mabinogi tale guides (src/mabinogi_tales.py)
     "mabinogi-pwyll.html": "c:Narberth castle pembrokeshire.jpg@50% 55%",

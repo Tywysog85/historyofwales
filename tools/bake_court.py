@@ -53,6 +53,7 @@ def main():
             x = -size / 2 + size * i / (n - 1)
             z = -size / 2 + size * j / (n - 1)
             H[j, i] = height(lat - z / mlat, lon + x / mlon)
+    H = np.maximum(H, -15.0)   # the sea bed: the tiles give deep or missing values offshore, which would overflow the 16-bit store
     base = H.min()
     dm = np.round((H - base) * 10).astype("<u2")
     b64 = base64.b64encode(dm.tobytes()).decode()
