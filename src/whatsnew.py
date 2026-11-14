@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-14", "Roman Wales in full: Caradog, the Silures and the coming of the faith", "Cymru Rufeinig yn llawn: Caradog, y Silwriaid a dyfodiad y ffydd",
+     "All twenty-eight events of Roman Wales now have their own full pages: Caradog’s war, his last stand and his speech in Rome, the Silures who beat a legion, the attack on Môn, Caerleon, Segontium, the gold of Dolaucothi, Sarn Helen, the council of the Silures, Julius and Aaron, Macsen Wledig and the boy Patrick, with sources, pictures and Welsh.",
+     "Mae gan bob un o wyth digwyddiad ar hugain Cymru Rufeinig ei dudalen lawn ei hun bellach: rhyfel Caradog, ei frwydr olaf a’i araith yn Rhufain, y Silwriaid a drechodd leng, yr ymosodiad ar Fôn, Caerllion, Segontium, aur Dolaucothi, Sarn Helen, cyngor y Silwriaid, Iŵl ac Aaron, Macsen Wledig a’r bachgen Padrig, gyda ffynonellau, lluniau a Chymraeg.",
+     "event-caratacus-speaks-in-rome.html"),
     ("2026-11-14", "The age of the Britons in full: gold, copper, hillforts and Druids", "Oes y Brythoniaid yn llawn: aur, copr, bryngaerau a Derwyddon",
      "All seventeen events of the age of the Britons now have their own full pages: the gold sun-disc of Banc Tynddol, the copper mines of the Great Orme and Parys Mountain, the Mold gold cape, the Caergwrle bowl, Brutus of Troy, the first iron at Llyn Fawr, the hillforts of Castell Henllys and Tre’r Ceiri, the treasure of Llyn Cerrig Bach, Caswallon against Caesar, the Druids of Môn and the coming of the faith. Each has photographs, sources beside the facts and its own reading list.",
      "Mae gan bob un o ddigwyddiadau Oes y Brythoniaid ei dudalen lawn ei hun bellach: disg haul aur Banc Tynddol, mwyngloddiau copr y Gogarth a Mynydd Parys, mantell aur yr Wyddgrug, powlen Caergwrle, Brutus o Gaerdroea, yr haearn cyntaf yn Llyn Fawr, bryngaerau Castell Henllys a Thre’r Ceiri, trysor Llyn Cerrig Bach, Caswallon yn erbyn Cesar, Derwyddon Môn a dyfodiad y ffydd. Mae gan bob un luniau, ffynonellau wrth ymyl y ffeithiau a’i restr ddarllen ei hun.",
