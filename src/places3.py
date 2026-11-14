@@ -1238,6 +1238,7 @@ PEOPLE.update({
 })
 
 LINKS.update({
+ "caerdrewyn": [("court-glyndyfrdwy.html", "Walk through Glyndyfrdwy in 3D", "Cerdded drwy Lyndyfrdwy mewn 3D")],
  "tomenymur": [("legend-blodeuwedd.html", "Blodeuwedd", "Blodeuwedd")],
  "segontium": [("legend-macsen.html", "The Dream of Macsen Wledig", "Breuddwyd Macsen Wledig")],
  "caerleon": [("legend-arthur.html", "Arthur", "Arthur")],
@@ -1661,7 +1662,7 @@ PEOPLE.update({
 })
 
 LINKS.update({
- "sycharth": [("court-sycharth.html", "Walk through Sycharth in 3D", "Cerdded drwy Sycharth mewn 3D"), ("story-glyndwr.html", "Owain Glyndŵr", "Owain Glyndŵr"), ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400")],
+ "sycharth": [("court-sycharth.html", "Walk through Sycharth in 3D", "Cerdded drwy Sycharth mewn 3D"), ("court-glyndyfrdwy.html", "Glyndyfrdwy in 3D", "Glyndyfrdwy mewn 3D"), ("story-glyndwr.html", "Owain Glyndŵr", "Owain Glyndŵr"), ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400")],
  "garthcelyn": [("court-aber.html", "Walk through Garth Celyn in 3D", "Cerdded drwy Garth Celyn mewn 3D")],
  "dolwyddelan": [("court-dolwyddelan.html", "Walk through Dolwyddelan in 3D", "Cerdded drwy Ddolwyddelan mewn 3D")],
  "pilleth": [("story-glyndwr.html", "Owain Glyndŵr", "Owain Glyndŵr")],

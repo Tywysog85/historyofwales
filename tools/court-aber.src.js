@@ -133,6 +133,9 @@ function colour(x, z, y, c) {
 // ---------- the buildings ----------
 function build(K) {
   const { THREE, scene, M, R, block, bblock, cyl, wallLine, wallSeg, roof, trees, fire, smoke, posts, anim, ground, table, bench, person, horse, hound, sheep, cow, goose, DYE } = K;
+  // people going about: along the old road to the court gate, and in at the gate
+  K.walker([[-300, 90], [-160, 72], [-60, 58], [-14, 54]], { tunic: K.DYE.brown, hose: K.DYE.grey, hood: K.DYE.fawn }, 1.0);
+  K.walker([[-40, 57], [2, 54], [3, 46]], { woman: true, tunic: K.DYE.rust, veil: K.DYE.linen }, .85);
   const G = (x, z) => ground(x, z);
   const g0 = G(0, 0);
 

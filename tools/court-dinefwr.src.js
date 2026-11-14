@@ -145,6 +145,10 @@ const START = { x: 184, z: -16, yaw: Math.PI / 2 - .1 };
 // ---------- the buildings ----------
 function build(K) {
   const { THREE, scene, M, R, block, bblock, cyl, wallLine, wallSeg, roof, trees, fire, smoke, posts, walls, ground, table, bench, person, horse, hound, sheep, cow, goose, framedBox, logWall, DYE } = K;
+  // people going about: in the town under the castle, on the road from the east, and between the gates
+  K.walker([[180, 2], [125, -40], [60, -66], [10, -92], [-40, -88]], { woman: true, tunic: K.DYE.weld, veil: K.DYE.linen }, .9);
+  K.walker([[600, -40], [300, -8], [180, 2]], { tunic: K.DYE.brown, hose: K.DYE.grey, hood: K.DYE.fawn }, 1.1);
+  K.walker([[OG.x - 3, OG.z], [76, 2], [38, 12], [BR.x1 + .5, BR.z]], { arms: "spear", tunic: K.DYE.madder, hose: K.DYE.black, cloak: K.DYE.woad }, .9);
   const G = (x, z) => ground(x, z);
   const lowest = (pts) => Math.min(...pts.map(([x, z]) => G(x, z)));
   // a round tower or a tapering drum, its stone at true size

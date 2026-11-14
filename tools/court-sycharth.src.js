@@ -137,6 +137,9 @@ function colour(x, z, y, c) {
 // ---------- the buildings ----------
 function build(K) {
   const { THREE, scene, M, R, hanging, add, limb, ball, mtxF, person, horse, hound, sheep, cow, goose, DYE, block, bblock, cyl, wallLine, wallSeg, framed, framedBox, logWall, table, bench, roof, trees, fire, smoke, posts, walls, anim, ground } = K;
+  // people going about: along the lane to the bridge, across the bailey
+  K.walker([[-60, 62], [-80, 90], [-72, 160]], { tunic: K.DYE.brown, hose: K.DYE.grey, hood: K.DYE.fawn }, 1.0);
+  K.walker([[-31, 43], [-36, 39], [-41, 34]], { woman: true, tunic: K.DYE.weld, veil: K.DYE.linen }, .8);
   // close-studded timber framing, the way of the March in Owain's day: oak posts and studs, limewashed daub between them
   M.frame = M.daub;
   const CS = { stud: .5 };
