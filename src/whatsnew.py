@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-14", "The Age of Saints in full: Dewi, Illtud, Badon and the Gododdin", "Oes y Seintiau yn llawn: Dewi, Illtud, Baddon a’r Gododdin",
+     "All thirty-eight events of the Age of Saints now have their own full pages: Garmon’s Alleluia victory, Cunedda and Brychan, Riothamus in Gaul, the school of Illtud, Samson, Cadog, Teilo and Padarn, Arthur at Badon and Camlann, Gildas, the synod of Brefi and the death of Dewi, Maelgwn and the yellow plague, Taliesin, Urien and the Gododdin, the bishops who stood firm against Augustine, Cadwallon, Beuno, Melangell, Gwenfrewi’s well, the Tywyn stone and Offa’s Dyke, with sources, pictures and Welsh.",
+     "Mae gan bob un o ddeunaw digwyddiad ar hugain Oes y Seintiau ei dudalen lawn ei hun bellach: buddugoliaeth Haleliwia Garmon, Cunedda a Brychan, Riothamus yng Ngâl, ysgol Illtud, Samson, Cadog, Teilo a Phadarn, Arthur ym Maddon a Chamlan, Gildas, synod Brefi a marw Dewi, Maelgwn a’r Fad Felen, Taliesin, Urien a’r Gododdin, yr esgobion a safodd yn gadarn yn erbyn Awstin, Cadwallon, Beuno, Melangell, ffynnon Gwenfrewi, carreg Tywyn a Chlawdd Offa, gyda ffynonellau, lluniau a Chymraeg.",
+     "event-death-of-saint-david.html"),
     ("2026-11-14", "Roman Wales in full: Caradog, the Silures and the coming of the faith", "Cymru Rufeinig yn llawn: Caradog, y Silwriaid a dyfodiad y ffydd",
      "All twenty-eight events of Roman Wales now have their own full pages: Caradog’s war, his last stand and his speech in Rome, the Silures who beat a legion, the attack on Môn, Caerleon, Segontium, the gold of Dolaucothi, Sarn Helen, the council of the Silures, Julius and Aaron, Macsen Wledig and the boy Patrick, with sources, pictures and Welsh.",
      "Mae gan bob un o wyth digwyddiad ar hugain Cymru Rufeinig ei dudalen lawn ei hun bellach: rhyfel Caradog, ei frwydr olaf a’i araith yn Rhufain, y Silwriaid a drechodd leng, yr ymosodiad ar Fôn, Caerllion, Segontium, aur Dolaucothi, Sarn Helen, cyngor y Silwriaid, Iŵl ac Aaron, Macsen Wledig a’r bachgen Padrig, gyda ffynonellau, lluniau a Chymraeg.",
