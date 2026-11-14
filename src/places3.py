@@ -391,7 +391,7 @@ LINKS = {
  "aberffraw": [("legend-branwen.html", "Branwen daughter of Llŷr", "Branwen ferch Llŷr"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")],
  "llysrhosyr": [("llys-rhosyr.html", "Walk through Llys Rhosyr in 3D", "Cerdded drwy Lys Rhosyr mewn 3D")],
  "deganwy": [("legend-taliesin.html", "The tale of Taliesin", "Hanes Taliesin")],
- "dinefwr": [("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")],
+ "dinefwr": [("court-dinefwr.html", "Walk through Dinefwr in 3D", "Cerdded drwy Ddinefwr mewn 3D"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")],
 }
 
 
