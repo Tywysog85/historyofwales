@@ -17,8 +17,9 @@ can be linked to, pictures with their credits) and the page gets its own reading
 its short telling from src/events_more.py.
 """
 import event_long_ancient as _ancient
+import event_long_britons as _britons
 
-FILES = [_ancient]
+FILES = [_ancient, _britons]
 
 LONG, CITES = {}, {}
 for _m in FILES:
