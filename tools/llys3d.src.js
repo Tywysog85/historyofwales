@@ -18,6 +18,7 @@
 import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { Sky } from "three/examples/jsm/objects/Sky.js";
+import { Tree } from "./vendor/ez-tree/tree.js";
 
 // where you stand [x, z] and where you look [x, y, z] at each stop (ids match STOPS in src/llys.py)
 const STOPS = {
@@ -75,6 +76,8 @@ export async function start(host, D) {
     files = await Promise.all([loadImg("llys-h.png"), loadTex(`llys-n${SM}.webp`), loadTex(`llys-c${SM}.webp`, true), loadTex(`stone${SM}.webp`, true), loadTex(`stone-n${SM}.webp`)]);
   } catch (e) { host.classList.add("fail"); canvas.remove(); return; }
   const [hImg, landN, landC, stoneC, stoneN] = files;
+  // the trees' bark and leaves (shared with the courts in 3D); the trees go without if they do not come
+  const TS = small ? "-s" : "", treeFiles = await Promise.all([["treebark", 1], ["treebark_n", 0], ["leaf-oak", 1], ["leaf-ash", 1]].map(([f, srgb]) => loadTex(`court/tex/${f}${TS}.webp`, srgb).catch(() => null)));
 
   // the heights, read back from the picture
   const HN = hImg.width, hc = document.createElement("canvas"); hc.width = hc.height = HN;
@@ -1164,34 +1167,47 @@ vec2 p=vW.xz/2600.+vec2(time*.004,time*.002);
     }
     inst.count = n; inst.receiveShadow = true; scene.add(inst);
   }
-  // trees: wind-shaped hawthorn and ash in the hedgerows beyond the court
+  // trees: wind-shaped hawthorn and ash in the hedgerows beyond the court, grown with ez-tree (tools/vendor/ez-tree,
+  // MIT): real trunks and boughs and sprays of leaves, bent north-east by the south-west wind off the sea
+  const treeT = { value: 0 };
   {
-    const [lc, lx3] = cv(128), [la, lax] = cv(128);
-    lx3.fillStyle = "#4d6a2c"; lx3.fillRect(0, 0, 128, 128); lax.fillStyle = "#000"; lax.fillRect(0, 0, 128, 128);
-    for (let i = 0; i < 1500; i++) { const g = 80 + R() * 100, a = R() * 6.28, r = Math.sqrt(R()) * 60, x = 64 + Math.cos(a) * r, y = 64 + Math.sin(a) * r, rx = 3 + R() * 3, ry2 = 1.5 + R() * 2, rot = R() * 3;
-      lx3.fillStyle = `rgb(${g * .58 | 0},${g * .9 | 0},${g * .34 | 0})`; lax.fillStyle = "#fff"; for (const c of [lx3, lax]) { c.beginPath(); c.ellipse(x, y, rx, ry2, rot, 0, 7); c.fill(); } }
-    const lt = tex(lc), lm2 = tex(la, null, false);
-    const leaf = new THREE.MeshStandardMaterial({ map: lt, alphaMap: lm2, alphaTest: .5, side: THREE.DoubleSide, roughness: .9 }); leaf.onBeforeCompile = noFlip;
-    const blob = new THREE.IcosahedronGeometry(1, 2);
-    const fol = [], trunks = [];
+    const [bark, barkN, oakL, ashL] = treeFiles;
     const spots = [[62, -60], [70, -20], [-75, -55], [-85, 20], [-104, 72], [40, 75], [95, 40], [-110, -15], [20, -85], [-30, 90], [120, -40], [-140, -70], [150, 62], [-60, -95], [85, 85], [-96, 44], [58, 98], [130, 70], [-120, 100], [10, 120]];
-    const lean = [Math.cos(THREE.MathUtils.degToRad(SUN[0])) * 0 + .5, .35];   // shaped by the south-west wind: leaning north-east
-    for (const [x, z] of spots) {
-      const y = ground(x, z), s = 2.2 + R() * 2.2, cx = x + lean[0] * s * .45, cz = z - lean[1] * s * .45, cyy = y + s * 1.0;
-      const tg = new THREE.CylinderGeometry(.12 * s / 2.4, .3 * s / 2.4, s * 1.05, 6); tg.translate(0, s * .52, 0); tg.rotateZ(-.28); tg.rotateY(.6); tg.translate(x, y, z); trunks.push(tg);
-      for (let k = 0; k < 12; k++) {
-        const b = blob.clone(), r = s * (.38 + R() * .3), ox = (R() - .35) * s * 1.0, oy = (R() - .35) * s * .75, oz = (R() - .5) * s * 1.0;
-        b.scale(r * 1.1, r * .95, r * 1.1); b.translate(cx + ox, cyy + oy, cz + oz);
-        // normals point out from the middle of the whole crown, so the tree is lit as one soft mass
-        const p = b.attributes.position, nn = new Float32Array(p.count * 3);
-        for (let i = 0; i < p.count; i++) { const v = new THREE.Vector3(p.getX(i) - cx, (p.getY(i) - cyy) * 1.4, p.getZ(i) - cz).normalize(); nn.set([v.x, v.y, v.z], i * 3); }
-        b.setAttribute("normal", new THREE.BufferAttribute(nn, 3)); fol.push(b);
-      }
-    }
-    const fg = mergeGeometries(fol.map((g) => (g.index ? g.toNonIndexed() : g)));
-    const uvA = fg.attributes.uv; for (let i = 0; i < uvA.count; i++) uvA.setXY(i, uvA.getX(i) * 3, uvA.getY(i) * 3);
-    const crowns = new THREE.Mesh(fg, leaf); crowns.castShadow = crowns.receiveShadow = true; scene.add(crowns);
-    const tm = new THREE.Mesh(mergeGeometries(trunks), new THREE.MeshStandardMaterial({ map: oakTex, color: 0x8a8070, roughness: .9 })); tm.castShadow = true; scene.add(tm);
+    const KINDS = [["Ash Medium", 4404, ashL], ["Oak Small", 6606, oakL], ["Oak Medium", 2202, oakL]], det = small ? .45 : .6;
+    const sway = `#include <begin_vertex>
+vec2 wp = instanceMatrix[3].xz; float wph = wp.x * .043 + wp.y * .061, wy = transformed.y * transformed.y;
+transformed.x += (sin(treeT * 1.3 + wph) * .5 + sin(treeT * 2.7 + wph * 1.9) * .25) * .03 * wy;
+transformed.z += sin(treeT * 1.1 + wph * 1.3) * .02 * wy;`;
+    const windy = (m, flutter) => { m.onBeforeCompile = (sh) => { if (flutter) noFlip(sh); sh.uniforms.treeT = treeT; sh.vertexShader = "uniform float treeT;\n" + sh.vertexShader.replace("#include <begin_vertex>", sway + (flutter ? "\ntransformed += objectNormal * sin(treeT * 6.5 + dot(position, vec3(91., 73., 57.)) + wph) * .0035;" : "")); }; m.customProgramCacheKey = () => "tree" + flutter; return m; };
+    if (bark) { bark.wrapS = bark.wrapT = THREE.RepeatWrapping; } if (barkN) { barkN.wrapS = barkN.wrapT = THREE.RepeatWrapping; barkN.colorSpace = THREE.NoColorSpace; }
+    const barkM = windy(new THREE.MeshStandardMaterial({ map: bark, normalMap: barkN, color: 0x8a8076, roughness: .95 }), false);
+    const mats = new Map(), counts = KINDS.map(() => 0), pick = spots.map((p, i) => (i % 5 === 1 ? 2 : i % 2 ? 1 : 0));
+    pick.forEach((k) => counts[k]++);
+    const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), col = new THREE.Color(), used = KINDS.map(() => 0);
+    const meshes = KINDS.map(([preset, seed, leafMap], k) => {
+      if (!counts[k]) return null;
+      const t = new Tree(); t.loadPreset(preset); const op = t.options;
+      op.seed = seed; op.leaves.count = Math.round(op.leaves.count * (small ? .6 : .85)); op.leaves.size *= small ? 1.3 : 1.12;
+      for (const key in op.branch.segments) op.branch.segments[key] = Math.max(3, Math.round(op.branch.segments[key] * det));
+      for (const key in op.branch.sections) op.branch.sections[key] = Math.max(1, Math.round(op.branch.sections[key] * det));
+      op.branch.force.direction = { x: .62, y: .55, z: -.45 }; op.branch.force.strength = .018;   // the wind's lean
+      t.generate();
+      const bg = t.branchesMesh.geometry, lg = t.leavesMesh.geometry; bg.computeBoundingBox(); lg.computeBoundingBox();
+      const H = lg.boundingBox.clone().union(bg.boundingBox).max.y; bg.scale(1 / H, 1 / H, 1 / H); lg.scale(1 / H, 1 / H, 1 / H); lg.computeBoundingBox();
+      const c = lg.boundingBox.getCenter(new THREE.Vector3()), e = lg.boundingBox.getSize(new THREE.Vector3()).multiplyScalar(.5), p = lg.attributes.position, n = lg.attributes.normal, v = new THREE.Vector3();
+      for (let i = 0; i < p.count; i++) { v.set((p.getX(i) - c.x) / e.x, (p.getY(i) - c.y) / e.y + .35, (p.getZ(i) - c.z) / e.z).normalize(); n.setXYZ(i, v.x, v.y, v.z); }
+      t.branchesMesh.material.dispose(); t.leavesMesh.material.dispose();
+      if (!mats.has(leafMap)) mats.set(leafMap, windy(new THREE.MeshStandardMaterial({ map: leafMap, alphaTest: .5, side: THREE.DoubleSide, roughness: .8 }), true));
+      const b = new THREE.InstancedMesh(bg, barkM, counts[k]), l = new THREE.InstancedMesh(lg, mats.get(leafMap), counts[k]);
+      for (const x of [b, l]) { x.castShadow = x.receiveShadow = true; scene.add(x); }
+      return [b, l];
+    });
+    spots.forEach(([x, z], i) => {
+      const k = pick[i], s = 2.2 + R() * 2.2, h = s * (k === 1 ? 1.7 : 2.3), w = h * (k === 1 ? 1.15 : .9), at = used[k]++;
+      m4.compose(new THREE.Vector3(x, ground(x, z) - .2, z), q.setFromAxisAngle(new THREE.Vector3(0, 1, 0), R() * 6.3), new THREE.Vector3(w, h, w));
+      meshes[k][0].setMatrixAt(at, m4); meshes[k][1].setMatrixAt(at, m4);
+      const b2 = 1 + R() * .15; meshes[k][1].setColorAt(at, k === 1 ? col.setRGB(.8 * b2, .9 * b2, .7 * b2) : col.setRGB(b2 * .95, b2, b2 * .85));
+    });
     for (const [x, z] of spots) posts.push([x, z, .5]);
   }
 
@@ -1588,7 +1604,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
   function frame(now) {
     requestAnimationFrame(frame);
     if (!visible || document.hidden) return;
-    const raw = Math.min(.5, (now - last) / 1000), dt = Math.min(.05, raw); last = now; time += dt;
+    const raw = Math.min(.5, (now - last) / 1000), dt = Math.min(.05, raw); last = now; time += dt; treeT.value = time;
     // keep it smooth: lower the resolution if frames are slow, raise it again when there is room
     {
       if (raw > .034) { slowT += raw; fastT = 0; } else if (raw < .019) { fastT += raw; slowT = 0; }
