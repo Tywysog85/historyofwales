@@ -380,18 +380,6 @@ Learnt while expanding Arthur's page (`src/arthur.py`).
 
 `README.md` says what the site is and where things live. `EDITORIAL.md` holds the owner's rules for how it is written. `STYLE.md` says how it looks, and `SOURCES.md` how facts are checked and cited. `TODO.md` lists the open jobs. `SKILLS.md` is this file. The owner wants them kept clean and tidy: when something changes, edit the line that is there instead of adding a new one at the bottom, delete finished jobs from `TODO.md`, and keep the counts in `README.md` true. A nightly task (7pm) tidies all six and removes unused files.
 
-### Adding or splitting an age (November 2026)
-
-The ages are layered: `src/data.py` holds the original four, `src/ages.py` adds Saints and Kings, and `src/ages9.py` adds Roman Wales, Tudor and Stuart Wales and Wales Today. Each layer is applied at the bottom of `data.py`.
-
-To add an age:
-1. Write its `dict` (id, names, span, blurb, two story paragraphs, in English and Welsh) in `src/ages9.py`, and add teacher notes to `TEACH` there.
-2. Put it in the `ERAS = [...]` line at the bottom of `data.py`, and extend `age()` so events move into it by year. Move people and places with the `*_PEOPLE` sets and `PLACE_ERA`.
-3. Give it a colour in `COL` and a picture in `ERA_ART` (`build.py`), the same colour as `--e-<id>` plus a `[data-era="<id>"]` rule in `src/head.html`, and a name in `ERA_NAMES` in `src/static/play.js`.
-4. Update the words that count the ages: the heading in `src/body.html`, the footer column in `build.py` and the "ages" badge in `src/static/site.js`.
-
-With nine posters in a row, a closed poster is too narrow for its title, so closed posters print the title up the side (`writing-mode: vertical-rl` with `text-orientation: sideways`, so apostrophes turn with the letters) and the open one prints it normally.
-
 ### On this day in Welsh history (November 2026)
 
 - The entries live in `src/onthisday.py`, one row each: day (`"MM-DD"`), year (or `None` for a saint's day or custom), kind (`ev`, `born`, `died`, `feast`, `custom`), title and one line in English and Welsh, and a link to a page on the site. Timeline events in `src/data.py` that have a day are added automatically, so never type one twice.
@@ -643,7 +631,7 @@ Learnt while simplifying the home page.
 - Elements whose words a script swaps (`data-cy="..."`) start out in Welsh on the Welsh page.
 
 ### Teacher packs (November 2026)
-- `src/teachpacks.py` makes `pack-<age>.html` for the nine ages, linked from the top of `teachers.html`. The written parts live in `PACKS` (big idea, three enquiry questions, key words as A–Z ids from `src/ref_az.py`, two activities for each of progression steps 2, 3 and 4, and the id of a document from `src/ref_docs.py` to study). The rest (timeline, card sort, people, places, long reads, quiz sheet) comes from the site's own data, so the packs grow with the site.
+- `src/teachpacks.py` makes `pack-<age>.html` for every age, linked from the top of `teachers.html`. The written parts live in `PACKS` (big idea, three enquiry questions, key words as A–Z ids from `src/ref_az.py`, two activities for each of progression steps 2, 3 and 4, and the id of a document from `src/ref_docs.py` to study). The rest (timeline, card sort, people, places, long reads, quiz sheet) comes from the site's own data, so the packs grow with the site.
 - The "what matters" lines are the five Humanities statements of the Curriculum for Wales, put in short. Don't present them as the official wording.
 - Packs print cleanly (A4, about 8 pages): `PRINT_CSS` hides the menu, footer, buttons and the badge pop-ups. To check, render with Playwright's `page.pdf()` and look at the pages with `pdftoppm`.
 
@@ -716,7 +704,7 @@ Learnt while simplifying the home page.
 
 ### Helping a first-time visitor choose where to begin (November 2026)
 - The three "Where to begin" cards sit in the home hero in `src/head.html` (`<nav class="begin">`), styled in `src/v6.css` under "where to begin". The hero's moving scene measures `.begin` (in `src/app.js`, `measure()`) to keep the mountain and stars clear of the words, so keep that class name if the cards change.
-- Section order on the home page is simply the order in `src/body.html`: the nine ages (`#chapters`) first, then `#today`.
+- Section order on the home page is simply the order in `src/body.html`: the ages (`#chapters`) first, then `#today`.
 - Age names always travel with their dates: `spanEn`/`spanCy` from `src/ages9.py`/`data.py`. In Python use a `<span class="m-dates">` (Menu, footer, pager) or `c-dates` (chips); in `app.js` the shared `chips()` filter adds them on the timeline, map and people pages.
 - The home page question for each age is `ERA_Q` in `build.py`; the build stops if an age has no question.
 - On phones (640px and under) the nine posters become one list to choose from, with the question shown and the longer blurb hidden.
@@ -915,12 +903,12 @@ Learnt while writing the Tryweryn long read (`src/tryweryn.py`, `story-tryweryn.
 - **New family trees** go in `src/trees.py` (`COELING` and `DYFNWAL`, from Bonedd Gwŷr y Gogledd). Give early people an `id` of their own (`hn-…`) when the name could clash with someone in another tree: the build stops on a repeated id. `FT_REALM_TREE` in `build.py` links a kings page to its tree.
 - **Linking the kings lists to person pages** without rewriting each `R(...)` line: `NORTH_PAGES` in `src/royal.py` maps a ruler's name to a person page and sets `link` (and `key`) on the matching rows.
 
-### Adding or splitting an age: from nine ages to twelve (November 2026)
+### Adding or splitting an age (November 2026)
 - **Ages are layered.** `src/data.py` builds the first ERAS, then `src/ages.py` (six), `src/ages9.py` (nine) and, at the very end of `data.py`, `src/ages12.py` (twelve) reshape them. `ages12.apply(globals())` runs after every other file has added its events, people and places, so anything any thread adds in an old age id is moved into the right age by its year. To add or split an age next time, do it in `ages12.py` (or a new file called the same way at the end of `data.py`), never by editing hundreds of rows.
 - **Keep the old address as the first half of a split.** `ancient` became the Stone Age and `medieval` stayed the Age of Princes, so `era-ancient.html` and `era-medieval.html` (and every link to them) still work; the new halves got new ids (`britons`, `glyndwr`) and the Age of Revival (`revival`) slots in between `tudor` and `industrial`. `ORDER` in `ages12.py` sets the order of all twelve.
 - **Events move by year** (`event_era()` and `BOUNDS`/`era_of_year()`), so the timeline never jumps back an age: it draws a new age heading every time the age changes, and two events of different ages in the same years made the headings flicker (Industrial / Modern / Industrial). People move by birth year with short lists of exceptions (`STAY_PRINCES`, `TO_REVIVAL`); places by the year in their `year` text; long reads, legends and tales (which carry no year) by `ITEM_TO`, and anything else in `ancient` goes to `britons`. `build.py` uses `era_of_year` for On this day too.
 - **What every new age id needs:** a colour in `COL` (`build.py`) and `--e-<id>` plus a `[data-era="<id>"]` line in `src/head.html`; a drawing in `ERA_ART`; a home-card question in `ERA_Q` (`ages12.ERA_Q`); a picture in `ERA` in `src/pictures.py`; enquiry questions in `TEACH` and a teacher pack in `PACKS` (both in `ages12.py`); a reading list in `ages12.refs()` (it also shows on every person and place page of that age); a search title in `src/seo.py`; and a line in the reading-list groups (`SHELF` in `build.py`). Menus, footer, timeline chips, map filters, the home posters, the quiz sheets, packs and sitemap all read `D.ERAS`, so they follow by themselves.
-- **Twelve posters on the home page** are narrower than nine: the closed poster's Roman numeral is smaller (`.poster .rn` in the hover block of `src/v6.css`) so VIII and XII fit.
+- **Twelve posters on the home page** are narrow: closed posters print the title up the side (`writing-mode: vertical-rl` with `text-orientation: sideways`, so apostrophes turn with the letters) and the open one prints it normally. The closed poster's Roman numeral is smaller (`.poster .rn` in the hover block of `src/v6.css`) so VIII and XII fit.
 - **Games read the age names from the page.** `play.js` used to keep its own list of nine names; it now takes `PLAY.ERAN` from `PLAY_DATA` in `build.py`, and `play.js` carries a `?v=` fingerprint like `site.js`, so a browser never mixes an old script with new ages.
 - **The "Time traveller" badge** in `src/static/site.js` counts age pages read; raise its number (now 12, "XII") when the ages change.
 
