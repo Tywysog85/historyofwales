@@ -45,12 +45,15 @@ jobs:
         if: env.CF_TOKEN != ''
         continue-on-error: true
         run: |
+          set +e   # carry on to the end, so the summary below always says what happened
+          log="$GITHUB_WORKSPACE/wrangler.log"; : > "$log"
           api=https://api.cloudflare.com/client/v4
           auth="Authorization: Bearer $CF_TOKEN"
           acc="$CF_ACCOUNT"
           if [ -z "$acc" ]; then
-            acc=$(curl -s -H "$auth" "$api/accounts" | python3 -c 'import json,sys; print(json.load(sys.stdin)["result"][0]["id"])')
+            acc=$(curl -s -H "$auth" "$api/accounts" | python3 -c 'import json,sys; r=json.load(sys.stdin); print(r["result"][0]["id"] if r.get("result") else "", end=""); [print("Cloudflare:", e.get("message"), file=sys.stderr) for e in r.get("errors", [])]' 2>>"$log")
           fi
+          echo "Account found: ${acc:+yes}" | tee -a "$log"
           # a workers.dev address for the account, made the first time if the account has none yet
           sub=$(curl -s -H "$auth" "$api/accounts/$acc/workers/subdomain" | python3 -c 'import json,sys; print((json.load(sys.stdin).get("result") or {}).get("subdomain") or "")')
           if [ -z "$sub" ]; then
@@ -60,8 +63,8 @@ jobs:
           fi
           python3 src/weeklyquiz.py worker
           cd worker
-          CLOUDFLARE_API_TOKEN="$CF_TOKEN" CLOUDFLARE_ACCOUNT_ID="$acc" npx --yes wrangler@4.150.0 deploy 2>&1 | tee ../wrangler.log
-          url=$(grep -o 'https://[a-z0-9.-]*\.workers\.dev' ../wrangler.log | head -1)
+          CLOUDFLARE_API_TOKEN="$CF_TOKEN" CLOUDFLARE_ACCOUNT_ID="$acc" npx --yes wrangler@4.150.0 deploy 2>&1 | tee -a "$log"
+          url=$(grep -o 'https://[a-z0-9.-]*\.workers\.dev' "$log" | head -1)
           if [ -z "$url" ]; then   # the deploy failed this time: keep using the one already up, if there is one
             sub=$(curl -s -H "$auth" "$api/accounts/$acc/workers/subdomain" | python3 -c 'import json,sys; print((json.load(sys.stdin).get("result") or {}).get("subdomain") or "")')
             if [ -n "$sub" ] && curl -sf "https://historyofwales-quiz.$sub.workers.dev/" > /dev/null; then url="https://historyofwales-quiz.$sub.workers.dev"; fi
@@ -69,7 +72,7 @@ jobs:
           echo "Leaderboard: ${url:-not up}"
           # shown on the run's summary page, so the result can be seen without reading the whole log
           if [ -n "$url" ]; then echo "::notice title=Quiz leaderboard::Up at $url"
-          else echo "::warning title=Quiz leaderboard not up::$(tail -n 25 ../wrangler.log 2>/dev/null | tr -d '\r' | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"; fi
+          else echo "::warning title=Quiz leaderboard not up::$(tail -n 25 "$log" 2>/dev/null | tr -d '\r' | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"; fi
           echo "url=$url" >> "$GITHUB_OUTPUT"
       # The share pictures (cards/) are kept between builds, so only new or changed ones are drawn (see make_cards()).
       - name: Restore the share pictures made last time
