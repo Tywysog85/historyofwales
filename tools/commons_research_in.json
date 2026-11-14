@@ -1,246 +1,246 @@
 {
- "branch": "claude/project-thread-2gd4b7",
- "out": "_research/ev-ancient",
- "max": 300,
- "people": [
-  {
-   "slug": "pont-cave",
-   "name": "Pontnewydd Cave",
-   "wiki": "Pontnewydd_Cave",
-   "search": [
-    "Ogof Bontnewydd",
-    "Pontnewydd Cave"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 8
-  },
-  {
-   "slug": "pont-elwy",
-   "name": "Elwy valley",
-   "wiki": "River_Elwy",
-   "search": [
-    "Afon Elwy Cefn Meiriadog",
-    "River Elwy valley St Asaph"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 3
-  },
-  {
-   "slug": "pont-cefn",
-   "name": "Cefn Caves",
-   "wiki": "",
-   "search": [
-    "Cefn Caves Elwy",
-    "Ogof Cefn Meiriadog"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 0
-  },
-  {
-   "slug": "pont-nean",
-   "name": "Neanderthal",
-   "wiki": "Neanderthal",
-   "search": [
-    "Neanderthal reconstruction model",
-    "Neanderthal child reconstruction"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 0
-  },
-  {
-   "slug": "pont-axe",
-   "name": "Acheulean handaxe",
-   "wiki": "Acheulean",
-   "search": [
-    "Acheulean handaxe",
-    "Pontnewydd handaxe",
-    "Levallois core flake"
-   ],
-   "files": [],
-   "n": 4,
-   "cat": 2
-  },
-  {
-   "slug": "pont-tooth",
-   "name": "Neanderthal teeth",
-   "wiki": "",
-   "search": [
-    "Neanderthal teeth taurodont",
-    "Neanderthal molar",
-    "Krapina teeth"
-   ],
-   "files": [],
-   "n": 4,
-   "cat": 0
-  },
-  {
-   "slug": "paviland",
-   "name": "Red Lady of Paviland",
-   "wiki": "Red_Lady_of_Paviland",
-   "search": [
-    "Paviland cave Gower",
-    "Goat's Hole Paviland",
-    "Red Lady of Paviland"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 6
-  },
-  {
-   "slug": "kendrick",
-   "name": "Kendrick's Cave",
-   "wiki": "Kendrick%27s_Cave",
-   "search": [
-    "Kendrick's Cave Llandudno",
-    "Kendrick's Cave decorated jaw"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 6
-  },
-  {
-   "slug": "ice",
-   "name": "Mesolithic Britain",
-   "wiki": "Mesolithic_Britain",
-   "search": [
-    "Mesolithic Wales",
-    "Star Carr antler headdress",
-    "Irish elk skeleton"
-   ],
-   "files": [],
-   "n": 4,
-   "cat": 3
-  },
-  {
-   "slug": "nab",
-   "name": "The Nab Head",
-   "wiki": "The_Nab_Head",
-   "search": [
-    "Nab Head Pembrokeshire",
-    "Nab Head St Brides"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "goldcliff",
-   "name": "Goldcliff",
-   "wiki": "Goldcliff",
-   "search": [
-    "Goldcliff footprints Mesolithic",
-    "Goldcliff Severn estuary",
-    "Mesolithic footprints Severn"
-   ],
-   "files": [],
-   "n": 5,
-   "cat": 4
-  },
-  {
-   "slug": "farmers",
-   "name": "Neolithic British Isles",
-   "wiki": "Neolithic_British_Isles",
-   "search": [
-    "Neolithic polished axe Wales",
-    "Neolithic pottery Wales",
-    "Neolithic house reconstruction"
-   ],
-   "files": [],
-   "n": 4,
-   "cat": 3
-  },
-  {
-   "slug": "tinkinswood",
-   "name": "Tinkinswood",
-   "wiki": "Tinkinswood_burial_chamber",
-   "search": [
-    "Tinkinswood burial chamber",
-    "Tinkinswood"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 6
-  },
-  {
-   "slug": "pentreifan",
-   "name": "Pentre Ifan",
-   "wiki": "Pentre_Ifan",
-   "search": [
-    "Pentre Ifan cromlech",
-    "Carreg Samson",
-    "Garn Turne"
-   ],
-   "files": [],
-   "n": 5,
-   "cat": 5
-  },
-  {
-   "slug": "graiglwyd",
-   "name": "Graig Lwyd",
-   "wiki": "Graig_Lwyd",
-   "search": [
-    "Graig Lwyd axe",
-    "Penmaenmawr Graig Lwyd",
-    "Graig Lwyd Neolithic axe factory"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "bryncelli",
-   "name": "Bryn Celli Ddu",
-   "wiki": "Bryn_Celli_Ddu",
-   "search": [
-    "Bryn Celli Ddu solstice",
-    "Bryn Celli Ddu pattern stone",
-    "Bryn Celli Ddu"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 6
-  },
-  {
-   "slug": "barclodiad",
-   "name": "Barclodiad y Gawres",
-   "wiki": "Barclodiad_y_Gawres",
-   "search": [
-    "Barclodiad y Gawres",
-    "Barclodiad y Gawres carved stone"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 6
-  },
-  {
-   "slug": "llandygai",
-   "name": "Llandygai henges",
-   "wiki": "Llandygai",
-   "search": [
-    "Llandygai henge",
-    "Llandegai henge Bangor"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 2
-  },
-  {
-   "slug": "preseli",
-   "name": "Preseli bluestones",
-   "wiki": "Stonehenge",
-   "search": [
-    "Carn Menyn",
-    "Carn Goedog",
-    "Preseli Hills bluestone",
-    "Craig Rhos-y-felin"
-   ],
-   "files": [],
-   "n": 5,
-   "cat": 0
-  }
- ]
+  "branch": "",
+  "out": "_research/ev-ancient",
+  "max": 300,
+  "people": [
+    {
+      "slug": "pont-cave",
+      "name": "Pontnewydd Cave",
+      "wiki": "Pontnewydd_Cave",
+      "search": [
+        "Ogof Bontnewydd",
+        "Pontnewydd Cave"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 8
+    },
+    {
+      "slug": "pont-elwy",
+      "name": "Elwy valley",
+      "wiki": "River_Elwy",
+      "search": [
+        "Afon Elwy Cefn Meiriadog",
+        "River Elwy valley St Asaph"
+      ],
+      "files": [],
+      "n": 6,
+      "cat": 3
+    },
+    {
+      "slug": "pont-cefn",
+      "name": "Cefn Caves",
+      "wiki": "",
+      "search": [
+        "Cefn Caves Elwy",
+        "Ogof Cefn Meiriadog"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 0
+    },
+    {
+      "slug": "pont-nean",
+      "name": "Neanderthal",
+      "wiki": "Neanderthal",
+      "search": [
+        "Neanderthal reconstruction model",
+        "Neanderthal child reconstruction"
+      ],
+      "files": [],
+      "n": 6,
+      "cat": 0
+    },
+    {
+      "slug": "pont-axe",
+      "name": "Acheulean handaxe",
+      "wiki": "Acheulean",
+      "search": [
+        "Acheulean handaxe",
+        "Pontnewydd handaxe",
+        "Levallois core flake"
+      ],
+      "files": [],
+      "n": 4,
+      "cat": 2
+    },
+    {
+      "slug": "pont-tooth",
+      "name": "Neanderthal teeth",
+      "wiki": "",
+      "search": [
+        "Neanderthal teeth taurodont",
+        "Neanderthal molar",
+        "Krapina teeth"
+      ],
+      "files": [],
+      "n": 4,
+      "cat": 0
+    },
+    {
+      "slug": "paviland",
+      "name": "Red Lady of Paviland",
+      "wiki": "Red_Lady_of_Paviland",
+      "search": [
+        "Paviland cave Gower",
+        "Goat's Hole Paviland",
+        "Red Lady of Paviland"
+      ],
+      "files": [],
+      "n": 6,
+      "cat": 6
+    },
+    {
+      "slug": "kendrick",
+      "name": "Kendrick's Cave",
+      "wiki": "Kendrick%27s_Cave",
+      "search": [
+        "Kendrick's Cave Llandudno",
+        "Kendrick's Cave decorated jaw"
+      ],
+      "files": [],
+      "n": 6,
+      "cat": 6
+    },
+    {
+      "slug": "ice",
+      "name": "Mesolithic Britain",
+      "wiki": "Mesolithic_Britain",
+      "search": [
+        "Mesolithic Wales",
+        "Star Carr antler headdress",
+        "Irish elk skeleton"
+      ],
+      "files": [],
+      "n": 4,
+      "cat": 3
+    },
+    {
+      "slug": "nab",
+      "name": "The Nab Head",
+      "wiki": "The_Nab_Head",
+      "search": [
+        "Nab Head Pembrokeshire",
+        "Nab Head St Brides"
+      ],
+      "files": [],
+      "n": 6,
+      "cat": 4
+    },
+    {
+      "slug": "goldcliff",
+      "name": "Goldcliff",
+      "wiki": "Goldcliff",
+      "search": [
+        "Goldcliff footprints Mesolithic",
+        "Goldcliff Severn estuary",
+        "Mesolithic footprints Severn"
+      ],
+      "files": [],
+      "n": 5,
+      "cat": 4
+    },
+    {
+      "slug": "farmers",
+      "name": "Neolithic British Isles",
+      "wiki": "Neolithic_British_Isles",
+      "search": [
+        "Neolithic polished axe Wales",
+        "Neolithic pottery Wales",
+        "Neolithic house reconstruction"
+      ],
+      "files": [],
+      "n": 4,
+      "cat": 3
+    },
+    {
+      "slug": "tinkinswood",
+      "name": "Tinkinswood",
+      "wiki": "Tinkinswood_burial_chamber",
+      "search": [
+        "Tinkinswood burial chamber",
+        "Tinkinswood"
+      ],
+      "files": [],
+      "n": 6,
+      "cat": 6
+    },
+    {
+      "slug": "pentreifan",
+      "name": "Pentre Ifan",
+      "wiki": "Pentre_Ifan",
+      "search": [
+        "Pentre Ifan cromlech",
+        "Carreg Samson",
+        "Garn Turne"
+      ],
+      "files": [],
+      "n": 5,
+      "cat": 5
+    },
+    {
+      "slug": "graiglwyd",
+      "name": "Graig Lwyd",
+      "wiki": "Graig_Lwyd",
+      "search": [
+        "Graig Lwyd axe",
+        "Penmaenmawr Graig Lwyd",
+        "Graig Lwyd Neolithic axe factory"
+      ],
+      "files": [],
+      "n": 6,
+      "cat": 4
+    },
+    {
+      "slug": "bryncelli",
+      "name": "Bryn Celli Ddu",
+      "wiki": "Bryn_Celli_Ddu",
+      "search": [
+        "Bryn Celli Ddu solstice",
+        "Bryn Celli Ddu pattern stone",
+        "Bryn Celli Ddu"
+      ],
+      "files": [],
+      "n": 6,
+      "cat": 6
+    },
+    {
+      "slug": "barclodiad",
+      "name": "Barclodiad y Gawres",
+      "wiki": "Barclodiad_y_Gawres",
+      "search": [
+        "Barclodiad y Gawres",
+        "Barclodiad y Gawres carved stone"
+      ],
+      "files": [],
+      "n": 6,
+      "cat": 6
+    },
+    {
+      "slug": "llandygai",
+      "name": "Llandygai henges",
+      "wiki": "Llandygai",
+      "search": [
+        "Llandygai henge",
+        "Llandegai henge Bangor"
+      ],
+      "files": [],
+      "n": 6,
+      "cat": 2
+    },
+    {
+      "slug": "preseli",
+      "name": "Preseli bluestones",
+      "wiki": "Stonehenge",
+      "search": [
+        "Carn Menyn",
+        "Carn Goedog",
+        "Preseli Hills bluestone",
+        "Craig Rhos-y-felin"
+      ],
+      "files": [],
+      "n": 5,
+      "cat": 0
+    }
+  ]
 }

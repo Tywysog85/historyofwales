@@ -1036,6 +1036,15 @@ Every long read can be listened to in English and Welsh. Ifan chose Microsoft's 
 - **Stopping a run:** the make and publish jobs use `!cancelled()`, not `always()`. With `always()` a job carries on even after the run is cancelled (learnt the hard way: a cancelled run went on to read all 41 long reads).
 - Credit line in the player says the reading is by a computer voice (honest to listeners), naming the voice.
 
+### Fuller event pages (14 November 2026)
+Learnt while writing up the Stone Age events (Ifan: "can this be expanded on?" and then "and everything else on the timeline").
+- **One file per age.** `src/event_long_<age>.py` holds `LONG[English event title] = dict(en, cy, figs, refs, dwb, top, top_at)` and `CITES`; add the module to `FILES` in `src/event_long.py`. The title must match `data.py` exactly (the build stops if it does not, and if the English and Welsh have different headings or pictures).
+- **The text uses the long-read codes** (`## heading`, `> quote | source`, `|| left | right`, `!! key`, `[[cite:key]]`), so an event page gets a contents list, linkable headings, pictures with credits and a reading time like a long read. Events not yet written up keep their short telling.
+- **The picture at the top** is `top` (a key in `figs`, or a `src/pictures.py` code such as `g:place-pentreifan`); with no `top` the first figure is used. build.py adds a figure used this way to `PX.EXTRA` and `PX.PAGE`, and the text leaves it out so it is not shown twice. `top_at` ("50% 30%") moves the crop. Events not written up show their place's gallery picture at the top.
+- **Each page gets its own reading list** from `refs` (the `src/refs.py` format), and the page goes on the Books and authors shelf of its age (`_EV_SHELF` in build.py).
+- **Pictures:** look them up per age with `tools/commons_research_in.json` (one entry per event), pick from the contact sheets, then hotlink with `Special:FilePath` and run "Fetch photos" so local copies are kept.
+- **Checking the page on Claude's computer:** Commons is blocked, so a Playwright script can answer `Special:FilePath` requests with the preview tiles from the research run (`page.route`) to see the layout with its pictures.
+
 ## Working together
 
 - Ifan sends a screenshot plus a short note, and each change is made, checked and published within minutes.

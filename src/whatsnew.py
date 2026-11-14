@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-14", "The Stone Age in full: from Pontnewydd to the bluestones", "Oes y Cerrig yn llawn: o Bontnewydd i’r cerrig gleision",
+     "Every Stone Age event on the timeline now has its own full page: the Neanderthal teeth of Pontnewydd cave, about 230,000 years old, the Red Lady of Paviland, the carved bones of Kendrick’s Cave, the beadmakers of Nab Head, the footprints in the Severn mud, the first farmers and their great stone tombs, the axe factory at Graig Lwyd, Bryn Celli Ddu, Barclodiad y Gawres, the henges of Llandygái and the bluestones of Preseli. Each has photographs, sources beside the facts and its own reading list.",
+     "Mae gan bob digwyddiad o Oes y Cerrig ar y llinell amser ei dudalen lawn ei hun bellach: dannedd Neanderthal ogof Pontnewydd, tua 230,000 o flynyddoedd oed, Dynes Goch Pafiland, esgyrn cerfiedig Ogof Kendrick, gwneuthurwyr gleiniau Nab Head, yr olion traed ym mwd Hafren, y ffermwyr cyntaf a’u beddrodau cerrig mawr, ffatri fwyeill Graig Lwyd, Bryn Celli Ddu, Barclodiad y Gawres, henebion Llandygái a cherrig gleision y Preseli. Mae gan bob un luniau, ffynonellau wrth ymyl y ffeithiau a’i restr ddarllen ei hun.",
+     "event-neanderthals-at-pontnewydd.html"),
     ("2026-11-14", "Glyndyfrdwy in 3D: where Owain became Prince of Wales", "Glyndyfrdwy mewn 3D: lle daeth Owain yn Dywysog Cymru",
      "Stand in the Dee valley on 16 September 1400, the day Owain Glyndŵr was proclaimed Prince of Wales: climb Owain Glyndŵr’s Mount, cross the moat into his timber hall, join the gathering under the banner of the four lions, watch riders set out for Ruthin, and see the park that Prince Henry burned in 1403.",
      "Safwch yn nyffryn Dyfrdwy ar 16 Medi 1400, y diwrnod y cyhoeddwyd Owain Glyndŵr yn Dywysog Cymru: dringwch Fwnt Owain Glyndŵr, croeswch y ffos i’w neuadd bren, ymunwch â’r cynulliad dan faner y pedwar llew, gwyliwch farchogion yn cychwyn am Ruthun, a gwelwch y parc a losgodd y Tywysog Harri yn 1403.",
