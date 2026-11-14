@@ -1,577 +1,246 @@
 {
- "branch": "claude/project-thread-6tg1iy",
- "out": "_research/villages",
+ "branch": "claude/project-thread-2gd4b7",
+ "out": "_research/ev-ancient",
  "max": 300,
  "people": [
   {
-   "slug": "newborough",
-   "name": "Newborough",
-   "wiki": "Newborough,_Anglesey",
+   "slug": "pont-cave",
+   "name": "Pontnewydd Cave",
+   "wiki": "Pontnewydd_Cave",
    "search": [
-    "Newborough Isle of Anglesey village"
+    "Ogof Bontnewydd",
+    "Pontnewydd Cave"
    ],
-   "n": 3,
+   "files": [],
+   "n": 8,
+   "cat": 8
+  },
+  {
+   "slug": "pont-elwy",
+   "name": "Elwy valley",
+   "wiki": "River_Elwy",
+   "search": [
+    "Afon Elwy Cefn Meiriadog",
+    "River Elwy valley St Asaph"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 3
+  },
+  {
+   "slug": "pont-cefn",
+   "name": "Cefn Caves",
+   "wiki": "",
+   "search": [
+    "Cefn Caves Elwy",
+    "Ogof Cefn Meiriadog"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 0
+  },
+  {
+   "slug": "pont-nean",
+   "name": "Neanderthal",
+   "wiki": "Neanderthal",
+   "search": [
+    "Neanderthal reconstruction model",
+    "Neanderthal child reconstruction"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 0
+  },
+  {
+   "slug": "pont-axe",
+   "name": "Acheulean handaxe",
+   "wiki": "Acheulean",
+   "search": [
+    "Acheulean handaxe",
+    "Pontnewydd handaxe",
+    "Levallois core flake"
+   ],
+   "files": [],
+   "n": 4,
+   "cat": 2
+  },
+  {
+   "slug": "pont-tooth",
+   "name": "Neanderthal teeth",
+   "wiki": "",
+   "search": [
+    "Neanderthal teeth taurodont",
+    "Neanderthal molar",
+    "Krapina teeth"
+   ],
+   "files": [],
+   "n": 4,
+   "cat": 0
+  },
+  {
+   "slug": "paviland",
+   "name": "Red Lady of Paviland",
+   "wiki": "Red_Lady_of_Paviland",
+   "search": [
+    "Paviland cave Gower",
+    "Goat's Hole Paviland",
+    "Red Lady of Paviland"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 6
+  },
+  {
+   "slug": "kendrick",
+   "name": "Kendrick's Cave",
+   "wiki": "Kendrick%27s_Cave",
+   "search": [
+    "Kendrick's Cave Llandudno",
+    "Kendrick's Cave decorated jaw"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 6
+  },
+  {
+   "slug": "ice",
+   "name": "Mesolithic Britain",
+   "wiki": "Mesolithic_Britain",
+   "search": [
+    "Mesolithic Wales",
+    "Star Carr antler headdress",
+    "Irish elk skeleton"
+   ],
+   "files": [],
+   "n": 4,
+   "cat": 3
+  },
+  {
+   "slug": "nab",
+   "name": "The Nab Head",
+   "wiki": "The_Nab_Head",
+   "search": [
+    "Nab Head Pembrokeshire",
+    "Nab Head St Brides"
+   ],
+   "files": [],
+   "n": 6,
    "cat": 4
   },
   {
-   "slug": "valley",
-   "name": "Valley",
-   "wiki": "Valley,_Anglesey",
+   "slug": "goldcliff",
+   "name": "Goldcliff",
+   "wiki": "Goldcliff",
    "search": [
-    "Valley Isle of Anglesey village"
+    "Goldcliff footprints Mesolithic",
+    "Goldcliff Severn estuary",
+    "Mesolithic footprints Severn"
    ],
-   "n": 3,
+   "files": [],
+   "n": 5,
    "cat": 4
   },
   {
-   "slug": "cemaes",
-   "name": "Cemaes",
-   "wiki": "Cemaes",
+   "slug": "farmers",
+   "name": "Neolithic British Isles",
+   "wiki": "Neolithic_British_Isles",
    "search": [
-    "Cemaes Isle of Anglesey village"
+    "Neolithic polished axe Wales",
+    "Neolithic pottery Wales",
+    "Neolithic house reconstruction"
    ],
-   "n": 3,
+   "files": [],
+   "n": 4,
+   "cat": 3
+  },
+  {
+   "slug": "tinkinswood",
+   "name": "Tinkinswood",
+   "wiki": "Tinkinswood_burial_chamber",
+   "search": [
+    "Tinkinswood burial chamber",
+    "Tinkinswood"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 6
+  },
+  {
+   "slug": "pentreifan",
+   "name": "Pentre Ifan",
+   "wiki": "Pentre_Ifan",
+   "search": [
+    "Pentre Ifan cromlech",
+    "Carreg Samson",
+    "Garn Turne"
+   ],
+   "files": [],
+   "n": 5,
+   "cat": 5
+  },
+  {
+   "slug": "graiglwyd",
+   "name": "Graig Lwyd",
+   "wiki": "Graig_Lwyd",
+   "search": [
+    "Graig Lwyd axe",
+    "Penmaenmawr Graig Lwyd",
+    "Graig Lwyd Neolithic axe factory"
+   ],
+   "files": [],
+   "n": 6,
    "cat": 4
   },
   {
-   "slug": "moelfre",
-   "name": "Moelfre",
-   "wiki": "Moelfre",
+   "slug": "bryncelli",
+   "name": "Bryn Celli Ddu",
+   "wiki": "Bryn_Celli_Ddu",
    "search": [
-    "Moelfre Isle of Anglesey village"
+    "Bryn Celli Ddu solstice",
+    "Bryn Celli Ddu pattern stone",
+    "Bryn Celli Ddu"
    ],
-   "n": 3,
-   "cat": 4
+   "files": [],
+   "n": 6,
+   "cat": 6
   },
   {
-   "slug": "y-felinheli",
-   "name": "Y Felinheli",
-   "wiki": "Y_Felinheli",
+   "slug": "barclodiad",
+   "name": "Barclodiad y Gawres",
+   "wiki": "Barclodiad_y_Gawres",
    "search": [
-    "Y Felinheli Gwynedd village"
+    "Barclodiad y Gawres",
+    "Barclodiad y Gawres carved stone"
    ],
-   "n": 3,
-   "cat": 4
+   "files": [],
+   "n": 6,
+   "cat": 6
   },
   {
-   "slug": "penygroes",
-   "name": "Penygroes",
-   "wiki": "Penygroes",
+   "slug": "llandygai",
+   "name": "Llandygai henges",
+   "wiki": "Llandygai",
    "search": [
-    "Penygroes Gwynedd village"
+    "Llandygai henge",
+    "Llandegai henge Bangor"
    ],
-   "n": 3,
-   "cat": 4
+   "files": [],
+   "n": 6,
+   "cat": 2
   },
   {
-   "slug": "talysarn",
-   "name": "Talysarn",
-   "wiki": "Talysarn",
+   "slug": "preseli",
+   "name": "Preseli bluestones",
+   "wiki": "Stonehenge",
    "search": [
-    "Talysarn Gwynedd village"
+    "Carn Menyn",
+    "Carn Goedog",
+    "Preseli Hills bluestone",
+    "Craig Rhos-y-felin"
    ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "clynnog-fawr",
-   "name": "Clynnog Fawr",
-   "wiki": "Clynnog_Fawr",
-   "search": [
-    "Clynnog Fawr Gwynedd village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "beddgelert",
-   "name": "Beddgelert",
-   "wiki": "Beddgelert",
-   "search": [
-    "Beddgelert Gwynedd village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "dyffryn-ardudwy",
-   "name": "Dyffryn Ardudwy",
-   "wiki": "Dyffryn_Ardudwy",
-   "search": [
-    "Dyffryn Ardudwy Gwynedd village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llanuwchllyn",
-   "name": "Llanuwchllyn",
-   "wiki": "Llanuwchllyn",
-   "search": [
-    "Llanuwchllyn Gwynedd village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "pennal",
-   "name": "Pennal",
-   "wiki": "Pennal",
-   "search": [
-    "Pennal Gwynedd village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "penmachno",
-   "name": "Penmachno",
-   "wiki": "Penmachno",
-   "search": [
-    "Penmachno Conwy village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "ysbyty-ifan",
-   "name": "Ysbyty Ifan",
-   "wiki": "Ysbyty_Ifan",
-   "search": [
-    "Ysbyty Ifan Conwy village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llangernyw",
-   "name": "Llangernyw",
-   "wiki": "Llangernyw",
-   "search": [
-    "Llangernyw Conwy village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "trefriw",
-   "name": "Trefriw",
-   "wiki": "Trefriw",
-   "search": [
-    "Trefriw Conwy village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llansanffraid-glan-conwy",
-   "name": "Llansanffraid Glan Conwy",
-   "wiki": "Llansanffraid_Glan_Conwy",
-   "search": [
-    "Llansanffraid Glan Conwy Conwy village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "dyserth",
-   "name": "Dyserth",
-   "wiki": "Dyserth",
-   "search": [
-    "Dyserth Denbighshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "bodelwyddan",
-   "name": "Bodelwyddan",
-   "wiki": "Bodelwyddan",
-   "search": [
-    "Bodelwyddan Denbighshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "greenfield",
-   "name": "Greenfield",
-   "wiki": "Greenfield,_Flintshire",
-   "search": [
-    "Greenfield Flintshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "guilsfield",
-   "name": "Guilsfield",
-   "wiki": "Guilsfield",
-   "search": [
-    "Guilsfield Powys village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llanymynech",
-   "name": "Llanymynech",
-   "wiki": "Llanymynech",
-   "search": [
-    "Llanymynech Powys village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "abermule",
-   "name": "Abermule",
-   "wiki": "Abermule",
-   "search": [
-    "Abermule Powys village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "tregynon",
-   "name": "Tregynon",
-   "wiki": "Tregynon",
-   "search": [
-    "Tregynon Powys village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llanwddyn",
-   "name": "Llanwddyn",
-   "wiki": "Llanwddyn",
-   "search": [
-    "Llanwddyn Powys village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "meifod",
-   "name": "Meifod",
-   "wiki": "Meifod",
-   "search": [
-    "Meifod Powys village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llanfihangel-yng-ngwynfa",
-   "name": "Llanfihangel-yng-Ngwynfa",
-   "wiki": "Llanfihangel-yng-Ngwynfa",
-   "search": [
-    "Llanfihangel-yng-Ngwynfa Powys village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "borth",
-   "name": "Borth",
-   "wiki": "Borth",
-   "search": [
-    "Borth Ceredigion village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llanddewi-brefi",
-   "name": "Llanddewi Brefi",
-   "wiki": "Llanddewi_Brefi",
-   "search": [
-    "Llanddewi Brefi Ceredigion village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "pontrhydfendigaid",
-   "name": "Pontrhydfendigaid",
-   "wiki": "Pontrhydfendigaid",
-   "search": [
-    "Pontrhydfendigaid Ceredigion village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llangrannog",
-   "name": "Llangrannog",
-   "wiki": "Llangrannog",
-   "search": [
-    "Llangrannog Ceredigion village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llangeitho",
-   "name": "Llangeitho",
-   "wiki": "Llangeitho",
-   "search": [
-    "Llangeitho Ceredigion village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "pencader",
-   "name": "Pencader",
-   "wiki": "Pencader",
-   "search": [
-    "Pencader Carmarthenshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llansteffan",
-   "name": "Llansteffan",
-   "wiki": "Llansteffan",
-   "search": [
-    "Llansteffan Carmarthenshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "myddfai",
-   "name": "Myddfai",
-   "wiki": "Myddfai",
-   "search": [
-    "Myddfai Carmarthenshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "talley",
-   "name": "Talley",
-   "wiki": "Talley",
-   "search": [
-    "Talley Carmarthenshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llanarthne",
-   "name": "Llanarthne",
-   "wiki": "Llanarthney",
-   "search": [
-    "Llanarthne Carmarthenshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "st-dogmaels",
-   "name": "St Dogmaels",
-   "wiki": "St_Dogmaels",
-   "search": [
-    "St Dogmaels Pembrokeshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "nevern",
-   "name": "Nevern",
-   "wiki": "Nevern",
-   "search": [
-    "Nevern Pembrokeshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "manorbier",
-   "name": "Manorbier",
-   "wiki": "Manorbier",
-   "search": [
-    "Manorbier Pembrokeshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "carew",
-   "name": "Carew",
-   "wiki": "Carew,_Pembrokeshire",
-   "search": [
-    "Carew Pembrokeshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "penclawdd",
-   "name": "Penclawdd",
-   "wiki": "Penclawdd",
-   "search": [
-    "Penclawdd Swansea village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "port-eynon",
-   "name": "Port Eynon",
-   "wiki": "Port_Eynon",
-   "search": [
-    "Port Eynon Swansea village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "pontrhydyfen",
-   "name": "Pontrhydyfen",
-   "wiki": "Pontrhydyfen",
-   "search": [
-    "Pontrhydyfen Neath Port Talbot village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "aberdulais",
-   "name": "Aberdulais",
-   "wiki": "Aberdulais",
-   "search": [
-    "Aberdulais Neath Port Talbot village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "kenfig",
-   "name": "Kenfig",
-   "wiki": "Kenfig",
-   "search": [
-    "Kenfig Bridgend village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "dinas-powys",
-   "name": "Dinas Powys",
-   "wiki": "Dinas_Powys",
-   "search": [
-    "Dinas Powys Vale of Glamorgan village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llancarfan",
-   "name": "Llancarfan",
-   "wiki": "Llancarfan",
-   "search": [
-    "Llancarfan Vale of Glamorgan village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "st-donats",
-   "name": "St Donat’s",
-   "wiki": "St_Donat's",
-   "search": [
-    "St Donat’s Vale of Glamorgan village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "tongwynlais",
-   "name": "Tongwynlais",
-   "wiki": "Tongwynlais",
-   "search": [
-    "Tongwynlais Cardiff village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "trehafod",
-   "name": "Trehafod",
-   "wiki": "Trehafod",
-   "search": [
-    "Trehafod Rhondda Cynon Taf village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "gelligaer",
-   "name": "Gelligaer",
-   "wiki": "Gelligaer",
-   "search": [
-    "Gelligaer Caerphilly village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "crumlin",
-   "name": "Crumlin",
-   "wiki": "Crumlin,_Caerphilly",
-   "search": [
-    "Crumlin Caerphilly village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "six-bells",
-   "name": "Six Bells",
-   "wiki": "Six_Bells",
-   "search": [
-    "Six Bells Blaenau Gwent village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llanover",
-   "name": "Llanover",
-   "wiki": "Llanover",
-   "search": [
-    "Llanover Monmouthshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "trellech",
-   "name": "Trellech",
-   "wiki": "Trellech",
-   "search": [
-    "Trellech Monmouthshire village"
-   ],
-   "n": 3,
-   "cat": 4
-  },
-  {
-   "slug": "llanthony",
-   "name": "Llanthony",
-   "wiki": "Llanthony",
-   "search": [
-    "Llanthony Monmouthshire village"
-   ],
-   "n": 3,
-   "cat": 4
+   "files": [],
+   "n": 5,
+   "cat": 0
   }
  ]
 }
