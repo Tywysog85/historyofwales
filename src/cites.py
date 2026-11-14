@@ -1024,6 +1024,8 @@ from courts import CITES as _COURTS  # noqa: E402  (the courts in 3D, src/courts
 S.update(_COURTS)
 from family import CITES as _FAMILY  # noqa: E402  (family history, src/family.py)
 S.update(_FAMILY)
+from event_long import CITES as _EVLONG  # noqa: E402  (the fuller event pages, src/event_long_*.py)
+S.update(_EVLONG)
 
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
 
