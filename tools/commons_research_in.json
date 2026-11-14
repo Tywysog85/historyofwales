@@ -1,369 +1,522 @@
 {
-  "branch": "",
-  "out": "_research/ev-saints",
-  "max": 300,
+  "branch": "claude/project-thread-2gd4b7",
+  "out": "_research/ev-kings",
+  "max": 320,
   "people": [
     {
-      "slug": "rome410",
-      "name": "End of Roman Britain",
-      "wiki": "End_of_Roman_rule_in_Britain",
+      "slug": "surexit",
+      "name": "Early written Welsh",
+      "wiki": "St_Chad_Gospels",
       "search": [
-        "Honorius emperor coin",
-        "Hoxne hoard",
-        "Rescript of Honorius"
+        "St Chad Gospels Surexit",
+        "Lichfield Gospels Welsh marginalia",
+        "Lichfield Cathedral"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "pelagius",
-      "name": "Pelagius",
-      "wiki": "Pelagius",
+      "slug": "merfyn",
+      "name": "Merfyn Frych",
+      "wiki": "Merfyn_Frych",
       "search": [
-        "Pelagius heretic",
-        "Pelagius engraving"
+        "Merfyn Frych",
+        "Isle of Man Celtic cross Maughold",
+        "Llanfaes"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "garmon",
-      "name": "Maes Garmon Alleluia",
-      "wiki": "Alleluia_Victory",
+      "slug": "historia",
+      "name": "History of the Britons",
+      "wiki": "Historia_Brittonum",
       "search": [
-        "Maes Garmon Mold",
-        "Germanus of Auxerre",
-        "Alleluia victory monument Mold",
-        "Llanarmon yn Ial church"
+        "Historia Brittonum manuscript",
+        "Harley 3859",
+        "Nennius"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "patrick2",
-      "name": "Patrick in Ireland",
-      "wiki": "Saint_Patrick",
+      "slug": "rhodri",
+      "name": "Rhodri ap Merfyn",
+      "wiki": "Rhodri_the_Great",
       "search": [
-        "Saul church Downpatrick",
-        "Patrick grave Downpatrick",
-        "Slane hill Patrick",
-        "Croagh Patrick"
+        "Rhodri Mawr",
+        "Rhodri the Great"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "cunedda",
-      "name": "Cunedda",
-      "wiki": "Cunedda",
+      "slug": "eliseg",
+      "name": "Pillar of Eliseg",
+      "wiki": "Pillar_of_Eliseg",
       "search": [
-        "Cunedda",
-        "Manaw Gododdin",
-        "Old North Britons map"
+        "Pillar of Eliseg",
+        "Valle Crucis Eliseg",
+        "Edward Lhuyd Eliseg inscription"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "brychan",
-      "name": "Brychan",
-      "wiki": "Brychan",
+      "slug": "heledd",
+      "name": "Songs of Heledd",
+      "wiki": "Canu_Heledd",
       "search": [
-        "Brychan window St Neot",
-        "Brychan Brycheiniog",
-        "Llanspyddid church"
+        "Canu Heledd",
+        "Pengwern",
+        "Baschurch Berth",
+        "Eglwysau Basa"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "tours",
-      "name": "Council of Tours 461",
-      "wiki": "Council_of_Tours",
+      "slug": "powys",
+      "name": "Rhodri gains Powys",
+      "wiki": "Kingdom_of_Powys",
       "search": [
-        "Saint-Gatien cathedral Tours",
-        "Tours basilica Saint Martin",
-        "Mansuetus bishop"
+        "Cyngen ap Cadell",
+        "Kingdom of Powys map",
+        "Powys medieval"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "riothamus",
-      "name": "Riothamus",
-      "wiki": "Riothamus",
+      "slug": "horm",
+      "name": "Rhodri defeats the Vikings",
+      "wiki": "Rhodri_the_Great",
       "search": [
-        "Bourg-de-Déols",
-        "Déols abbey",
-        "Riothamus"
+        "Viking ship Anglesey",
+        "Llanbedrgoch",
+        "Viking longship replica"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "dyfrig",
-      "name": "Dyfrig",
-      "wiki": "Dubricius",
+      "slug": "seisyllwg",
+      "name": "Rhodri gains Seisyllwg",
+      "wiki": "Seisyllwg",
       "search": [
-        "Saint Dubricius",
-        "Hentland church Dyfrig",
-        "St Dubricius church Porlock",
-        "Moccas church"
+        "Seisyllwg",
+        "Ceredigion coast",
+        "Kingdom of Ceredigion"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "badon",
-      "name": "Badon",
-      "wiki": "Battle_of_Badon",
+      "slug": "rhodrifall",
+      "name": "Rhodri Mawr falls",
+      "wiki": "Rhodri_the_Great",
       "search": [
-        "Liddington Castle",
-        "Solsbury Hill",
-        "Historia Brittonum Arthur battles manuscript"
+        "Rhodri Mawr death",
+        "Mercia Anglo-Saxon"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "samson",
-      "name": "Samson of Dol",
-      "wiki": "Samson_of_Dol",
+      "slug": "conwy881",
+      "name": "Revenge for Rhodri",
+      "wiki": "Anarawd_ap_Rhodri",
       "search": [
-        "Dol cathedral Saint-Samson",
-        "Samson of Dol window",
-        "Saint Samson Dol-de-Bretagne"
+        "Conwy estuary",
+        "Anarawd ap Rhodri",
+        "Battle of the Conwy"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "cadog",
-      "name": "Llancarfan Cadog",
-      "wiki": "Llancarfan",
+      "slug": "asser",
+      "name": "Asser",
+      "wiki": "Asser",
       "search": [
-        "Llancarfan church wall paintings",
-        "St Cadoc church Llancarfan",
-        "Saint Cadoc"
+        "Asser Life of Alfred",
+        "Cotton Otho A XII",
+        "Alfred the Great statue"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "camlann",
-      "name": "Camlann",
-      "wiki": "Battle_of_Camlann",
+      "slug": "ingimund",
+      "name": "Vikings driven from Môn",
+      "wiki": "Ingimundr",
       "search": [
-        "Camlan Dinas Mawddwy",
-        "Annales Cambriae Harley 3859",
-        "Death of Arthur painting"
+        "Ingimund Viking",
+        "Wirral Viking",
+        "Viking sword"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "gildas",
-      "name": "Gildas",
-      "wiki": "Gildas",
+      "slug": "hywelrome",
+      "name": "Hywel goes to Rome",
+      "wiki": "Hywel_Dda",
       "search": [
-        "Saint Gildas de Rhuys abbey",
-        "Gildas statue",
-        "De Excidio Britanniae manuscript"
+        "Hywel Dda",
+        "Old St Peter's Basilica",
+        "Hywel Dda penny"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "brefi",
-      "name": "Llanddewi Brefi",
-      "wiki": "Llanddewi_Brefi",
+      "slug": "armes",
+      "name": "Armes Prydein",
+      "wiki": "Armes_Prydein",
       "search": [
-        "Llanddewi Brefi church",
-        "St David church Llanddewi Brefi",
-        "Llanddewi Brefi village"
+        "Armes Prydein",
+        "Book of Taliesin Armes"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "maelgwn",
-      "name": "Maelgwn Gwynedd",
-      "wiki": "Maelgwn_Gwynedd",
+      "slug": "hywelrules",
+      "name": "Hywel rules most of Wales",
+      "wiki": "Hywel_Dda",
       "search": [
-        "Deganwy castle hill",
-        "Maelgwn Gwynedd",
-        "Llanrhos church"
+        "Hywel Dda penny",
+        "Hywel Dda coin",
+        "Hywel Dda statue"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "teilo",
-      "name": "Teilo",
-      "wiki": "Saint_Teilo",
+      "slug": "laws",
+      "name": "Laws of Hywel Dda",
+      "wiki": "Cyfraith_Hywel",
       "search": [
-        "St Teilo church Llandeilo",
-        "Llandeilo Fawr church",
-        "Llandaff Teilo tomb"
+        "Laws of Hywel Dda manuscript",
+        "Peniarth 28",
+        "Hywel Dda centre Whitland",
+        "Cyfraith Hywel"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "arfderydd",
-      "name": "Arfderydd",
-      "wiki": "Battle_of_Arfderydd",
+      "slug": "hyweldies",
+      "name": "Hywel Dda dies",
+      "wiki": "Hywel_Dda",
       "search": [
-        "Arthuret church",
-        "Liddel Strength",
-        "Myrddin Wyllt"
+        "Whitland Hywel Dda memorial garden",
+        "Hywel Dda centre"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "urien",
-      "name": "Urien Lindisfarne",
-      "wiki": "Urien",
+      "slug": "annales",
+      "name": "Annals of Wales",
+      "wiki": "Annales_Cambriae",
       "search": [
-        "Lindisfarne priory",
-        "Holy Island Lindisfarne causeway",
-        "Lindisfarne castle"
+        "Annales Cambriae",
+        "Harley 3859 Annales",
+        "St Davids Cathedral"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "augustine",
-      "name": "Augustine's Oak",
-      "wiki": "Augustine%27s_Oak",
+      "slug": "morganhen",
+      "name": "Morgan Hen",
+      "wiki": "Morgan_ab_Owain",
       "search": [
-        "Augustine of Canterbury",
-        "Augustine Oak Aust",
-        "Bede Augustine British bishops"
+        "Morgannwg",
+        "Kingdom of Morgannwg",
+        "Margam stones"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "chester",
-      "name": "Battle of Chester",
-      "wiki": "Battle_of_Chester",
+      "slug": "maredudd",
+      "name": "Maredudd ab Owain",
+      "wiki": "Maredudd_ab_Owain",
       "search": [
-        "Bangor-on-Dee church",
-        "Bangor Is-y-coed bridge",
-        "Chester Roman walls"
+        "Maredudd ab Owain",
+        "Dinefwr castle",
+        "Deheubarth"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "cadfan",
-      "name": "Cadfan stone Llangadwaladr",
-      "wiki": "Cadfan_ap_Iago",
+      "slug": "ransom",
+      "name": "Maredudd ransoms his people",
+      "wiki": "Maredudd_ab_Owain",
       "search": [
-        "Llangadwaladr church",
-        "Catamanus stone",
-        "Cadfan stone Llangadwaladr"
+        "Viking slave chain",
+        "Anglesey coast Vikings",
+        "silver penny Anglo-Saxon"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "beuno",
-      "name": "Clynnog Fawr",
-      "wiki": "Clynnog_Fawr",
+      "slug": "abergwili",
+      "name": "Llywelyn ap Seisyll at Abergwili",
+      "wiki": "Llywelyn_ap_Seisyll",
       "search": [
-        "Clynnog Fawr church",
-        "St Beuno church Clynnog",
-        "St Beuno well Clynnog"
+        "Abergwili",
+        "Llywelyn ap Seisyll",
+        "Tywi valley Abergwili"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "tewdrig",
-      "name": "Tewdrig Mathern",
-      "wiki": "Tewdrig",
+      "slug": "rhydygroes",
+      "name": "Victory at Rhyd-y-groes",
+      "wiki": "Battle_of_Rhyd_y_Groes",
       "search": [
-        "Mathern church",
-        "St Tewdric church Mathern",
-        "Mathern Palace"
+        "Rhyd-y-groes Severn",
+        "Forden Severn",
+        "Gruffudd ap Llywelyn"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "cadwallon",
-      "name": "Cadwallon ap Cadfan",
-      "wiki": "Cadwallon_ap_Cadfan",
+      "slug": "leominster",
+      "name": "Victory at Leominster",
+      "wiki": "Gruffydd_ap_Llywelyn",
       "search": [
-        "Cadwallon",
-        "Heavenfield",
-        "Hatfield Chase"
+        "Leominster Priory",
+        "Leominster"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "cadwaladr",
-      "name": "Cadwaladr",
-      "wiki": "Cadwaladr",
+      "slug": "onekings",
+      "name": "One king for all Wales",
+      "wiki": "Gruffydd_ap_Llywelyn",
       "search": [
-        "Cadwaladr window Llangadwaladr",
-        "Cadwaladr",
-        "red dragon Cadwaladr"
+        "Gruffudd ap Llywelyn",
+        "Gruffydd ap Llywelyn statue",
+        "Rhuddlan"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "tywyn",
-      "name": "Tywyn stone",
-      "wiki": "Cadfan_Stone",
+      "slug": "glasbury",
+      "name": "Victory at Glasbury",
+      "wiki": "Battle_of_Glasbury",
       "search": [
-        "Cadfan stone Tywyn",
-        "St Cadfan church Tywyn",
-        "Tywyn inscribed stone"
+        "Glasbury on Wye",
+        "Glasbury bridge",
+        "Hereford Cathedral"
       ],
       "files": [],
       "n": 8,
       "cat": 6
     },
     {
-      "slug": "elfodd",
-      "name": "Elfodd Easter",
-      "wiki": "Elfodd",
+      "slug": "gruffuddfall",
+      "name": "First king of all Wales falls",
+      "wiki": "Gruffydd_ap_Llywelyn",
       "search": [
-        "Bangor cathedral",
-        "Easter computus manuscript",
-        "Elfodd"
+        "Gruffydd ap Llywelyn death",
+        "Harold Godwinson Bayeux",
+        "Gruffudd ap Llywelyn head"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "chepstow",
+      "name": "Normans at Chepstow",
+      "wiki": "Chepstow_Castle",
+      "search": [
+        "Chepstow Castle Great Tower",
+        "Chepstow Castle",
+        "William FitzOsbern"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "bleddyn",
+      "name": "Bleddyn ap Cynfyn",
+      "wiki": "Bleddyn_ap_Cynfyn",
+      "search": [
+        "Bleddyn ap Cynfyn",
+        "Mathrafal",
+        "Powys kings"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "sulien",
+      "name": "Sulien the Wise",
+      "wiki": "Sulien",
+      "search": [
+        "Sulien",
+        "Llanbadarn Fawr church",
+        "Llanbadarn Fawr cross"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "ricemarch",
+      "name": "Ricemarch Psalter",
+      "wiki": "Ricemarch_Psalter",
+      "search": [
+        "Ricemarch Psalter",
+        "Psalter of Rhygyfarch",
+        "Trinity College Dublin Ricemarch"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "mynyddcarn",
+      "name": "Battle of Mynydd Carn",
+      "wiki": "Battle_of_Mynydd_Carn",
+      "search": [
+        "Mynydd Carn",
+        "Gruffudd ap Cynan",
+        "Preseli hills"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "william",
+      "name": "William at St Davids",
+      "wiki": "William_the_Conqueror",
+      "search": [
+        "William the Conqueror",
+        "St Davids Cathedral nave",
+        "St Non's"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "mabinogi",
+      "name": "Four Branches",
+      "wiki": "Four_Branches_of_the_Mabinogi",
+      "search": [
+        "White Book of Rhydderch",
+        "Red Book of Hergest Mabinogion",
+        "Branwen",
+        "Mabinogion illustration"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "llandudoch",
+      "name": "Victory at Llandudoch",
+      "wiki": "St_Dogmaels_Abbey",
+      "search": [
+        "St Dogmaels Abbey",
+        "St Dogmaels",
+        "Llandudoch"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "rhysfall",
+      "name": "Rhys ap Tewdwr falls",
+      "wiki": "Rhys_ap_Tewdwr",
+      "search": [
+        "Rhys ap Tewdwr",
+        "Brecon Castle",
+        "Bernard de Neufmarché"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "rising1094",
+      "name": "Welsh rise against the Normans",
+      "wiki": "Cadwgan_ap_Bleddyn",
+      "search": [
+        "Cadwgan ap Bleddyn",
+        "Aberlleiniog Castle",
+        "Norman motte Wales"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "lifedavid",
+      "name": "Life of Saint David",
+      "wiki": "Rhygyfarch",
+      "search": [
+        "Rhygyfarch",
+        "Life of Saint David manuscript",
+        "Vita Davidis Cotton Vespasian"
+      ],
+      "files": [],
+      "n": 8,
+      "cat": 6
+    },
+    {
+      "slug": "magnus",
+      "name": "Normans leave Môn",
+      "wiki": "Magnus_Barefoot",
+      "search": [
+        "Magnus Barefoot",
+        "Battle of Anglesey Sound",
+        "Menai Strait Aberlleiniog",
+        "Hugh of Montgomery"
       ],
       "files": [],
       "n": 8,
