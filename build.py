@@ -81,6 +81,22 @@ REF.REFS.update(DRU.REFS)
 import oldbooks as OB  # noqa: E402  (the old books of Wales: a page for every book, book-<id>.html)
 REF2.PAGES.update(OB.REFS)
 REF2.PAGES.update(AG12.refs(REF2))  # reading lists for the twelve ages (src/ages12.py)
+import event_long as EVL  # noqa: E402  (the fuller event pages: src/event_long.py)
+EVL.check(D.EVENTS)
+for _t, _x in EVL.LONG.items():  # each written-up event has its own reading list, and its own picture at the top
+    _h = EP.href(next(ev for ev in D.EVENTS if ev[5] == _t))
+    if _x.get("refs"):
+        REF2.PAGES[_h[:-5]] = dict(dwb=list(_x.get("dwb", [])), items=list(_x["refs"]))
+    _top = _x.get("top") or next(iter(_x.get("figs") or {}), None)
+    if _top and _top in (_x.get("figs") or {}):
+        _f = _x["figs"][_top]
+        PX.EXTRA.setdefault(_f[0], (_f[1], _f[2], _f[3], _f[4], _f[5]))
+        PX.PAGE.setdefault(_h, "c:" + _f[0] + (("@" + _x["top_at"]) if _x.get("top_at") else ""))
+    elif _top:
+        PX.PAGE.setdefault(_h, _top)
+for _ev in D.EVENTS:  # any other event page shows its own place's picture at the top, not the stock picture of its age
+    if _ev[10] and "place-" + _ev[10] in GP.GALLERY:
+        PX.PAGE.setdefault(EP.href(_ev), "g:place-" + _ev[10])
 import authors as AU  # noqa: E402  (the authors on the Books and authors page)
 import ylolfa as YLF  # noqa: E402  (Y Lolfa books: the "Y Lolfa" section of the Books and authors page)
 F.STORIES = AD.newest("story", F.STORIES)  # long reads: the newest first everywhere (index, home page)
@@ -1482,6 +1498,9 @@ def page_refs(path):
         rec = PERSON.get(rest) if kind == "person" else PLACE.get(rest)
         era = (rec[1] if kind == "person" else rec["era"]) if rec else None
         return (f"era-{era}", REF_AGE_INTRO) if era and f"era-{era}" in REF2.PAGES else (None, None)
+    if kind == "event":  # an event page without its own list (src/event_long.py) takes its age's
+        ev = next((x for x in D.EVENTS if EP.href(x) == path), None)
+        return (f"era-{ev[0]}", REF_AGE_INTRO) if ev and f"era-{ev[0]}" in REF2.PAGES else (None, None)
     if kind == "town":  # the town pages (src/townpages.py) share the towns list
         return "towns", None
     if kind == "kings":
@@ -1509,6 +1528,11 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
 
 
 next(g for g in SHELF if g[0] == "lit")[3].extend(["writers", "bruts", "book-*"])  # the writers, the Bruts and the old books (src/writers.py, bruts.py, oldbooks.py)
+_EV_SHELF = dict(ancient="britons", britons="britons", roman="britons", saints="kings", kings="kings", medieval="princes", glyndwr="princes",
+                 tudor="tudor", revival="tudor", industrial="industry", modern="modern", today="modern")
+for _ev in D.EVENTS:  # the reading lists of the fuller event pages (src/event_long.py) go on the shelf of their age
+    if _ev[5] in EVL.LONG and EVL.LONG[_ev[5]].get("refs"):
+        next(g for g in SHELF if g[0] == _EV_SHELF.get(_ev[0], "start"))[3].append(EP.href(_ev)[:-5])
 SHELF_ORDER = ["start", "britons", "kings", "saints", "law", "princes", "tudor", "industry", "modern", "lit", "lang", "life"]  # the order on the page: by period, then the themes
 
 
@@ -1529,6 +1553,7 @@ def _shelf_pages():
     out += [(k, f"{k}.html", en, cy) for k, (en, cy) in named.items()]
     out += [(g, "kings.html", "Kings and princes of Wales", "Brenhinoedd a thywysogion Cymru") for g in sorted(set(REF2.KINGS_GROUP.values()))]
     out.append(("saints-llydaw", "saints-llydaw.html", "Saints of Brittany", "Seintiau Llydaw"))
+    out += [(EP.href(ev)[:-5], EP.href(ev), ev[5], ev[6]) for ev in D.EVENTS if ev[5] in EVL.LONG and EVL.LONG[ev[5]].get("refs")]
     return out
 
 
@@ -1710,7 +1735,7 @@ def head_ids(x):
     return out
 
 
-def story_toc(x, ids):
+def story_toc(x, ids, label=("In this long read", "Yn yr erthygl hon")):
     """The compact contents list near the top of a long read: one link per section. Phones show it closed when it is
     long (site.js); a small bar at the foot of the screen then names the section being read and leads back here."""
     if len(ids) < TOC_MIN:
@@ -1722,8 +1747,8 @@ def story_toc(x, ids):
         return (f'<nav class="toc l-{lang}" lang="{lang}" id="contents" aria-label="{h_cy if cy else h_en}"><details open>'
                 f'<summary><b>{h_cy if cy else h_en}</b><small>{n} {"adran" if cy else "sections"} · {x["mins"]} {"munud" if cy else "min"}</small></summary>'
                 f'<ol class="toc-list{" two" if n > 6 else ""}">{lis}</ol></details></nav>')
-    return (one(_heads(x["pEn"]), "en", "In this long read", "Yn yr erthygl hon")
-            + one(_heads(x["pCy"]), "cy", "In this long read", "Yn yr erthygl hon"))
+    return (one(_heads(x["pEn"]), "en", *label)
+            + one(_heads(x["pCy"]), "cy", *label))
 
 
 def story_body(x, ids=None):

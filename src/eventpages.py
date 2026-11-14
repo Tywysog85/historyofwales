@@ -13,6 +13,8 @@ import unicodedata
 
 import data as D
 import events_more as EM
+import event_long as EL
+import evidence as EVID
 
 g = {}  # build.py's helpers (bi, e, page, hero, section ...), filled by setup()
 
@@ -118,6 +120,8 @@ def event_page(i, ev):
     if place:
         meta.append(f'<a href="place-{place["id"]}.html">{bi(place["en"], place["cy"])}</a>')
     meta.append(f'<a href="timeline.html#ev-{i}">{bi("On the timeline", "Ar y llinell amser")}</a>')
+    if ev[0] in EVID.EARLY:  # how we know (src/evidence.py)
+        meta.append(EVID.tag(EVID.event_kind(ev), bi))
     top = '<div class="person-meta">' + "".join(meta) + "</div>"
 
     # a picture: the place's photo, else the first person's
@@ -132,10 +136,19 @@ def event_page(i, ev):
 
     more = EM.MORE.get(ev[5])
     body = g["paras"](more[0], more[1]) if more else ""
+    long = EL.LONG.get(ev[5])
+    if long:  # the full telling (src/event_long_*.py), laid out like a long read
+        topk = long.get("top") or next(iter(long.get("figs") or {}), None)  # the picture at the top of the page is not shown twice
+        x = dict(id=slug, pEn=[a for a in long["en"] if a != f"!! {topk}"], pCy=[a for a in long["cy"] if a != f"!! {topk}"],
+                 figs=long.get("figs") or {}, mins=EL.minutes(long))
+        ids = g["head_ids"](x)
+        body = (f'<p class="byline ev-mins"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span></p>'
+                + g["story_toc"](x, ids, ("On this page", "Ar y dudalen hon")) + g["story_body"](x, ids))
     share = f'<p class="share no-print"><button type="button" class="btn" data-copy="event-{slug}.html">{bi_("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>'
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="timeline.html">{bi_("Timeline", "Llinell amser")}</a> / <a href="era-{eid}.html">{bi_(era["en"], era["cy"])}</a>',
                  era["ill"], date_label(ev), date_label(ev, True), ev[5], ev[6], ev[7], ev[8], art=ERA_ART[eid])
-            + section(top + fig + body + g["further"](f"event:{slug}", ev[11]) + share, top=True))
+            + (section(top + fig + body + g["further"](f"event:{slug}", ev[11]) + share, top=True) if not long else
+               f'<section class="article ev-long"><div class="wrap narrow">{top}{body}{g["further"](f"event:{slug}", ev[11])}{share}</div></section>'))
 
     # long reads that tell this story
     sl = g["story_links"]("events", ev[5])
@@ -161,6 +174,8 @@ def event_page(i, ev):
     yr = g["year_label"](ev)
     title = f"{ev[5]} ({yr}) · History of Wales"
     desc = ev[7] if not more else ev[7] + " " + more[0][0]
+    if long:
+        desc = ev[7] + " " + next(a for a in long["en"] if not a.startswith(("## ", "!! ", "> ", "|| ")))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": f"{ev[5]} ({yr})", "alternativeHeadline": ev[6], "description": ev[7],
           "inLanguage": ["en", "cy"], "about": {"@type": "Thing", "name": ev[5]}}
     if ev[11]:
