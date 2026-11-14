@@ -67,6 +67,9 @@ jobs:
             if [ -n "$sub" ] && curl -sf "https://historyofwales-quiz.$sub.workers.dev/" > /dev/null; then url="https://historyofwales-quiz.$sub.workers.dev"; fi
           fi
           echo "Leaderboard: ${url:-not up}"
+          # shown on the run's summary page, so the result can be seen without reading the whole log
+          if [ -n "$url" ]; then echo "::notice title=Quiz leaderboard::Up at $url"
+          else echo "::warning title=Quiz leaderboard not up::$(tail -n 25 ../wrangler.log 2>/dev/null | tr -d '\r' | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"; fi
           echo "url=$url" >> "$GITHUB_OUTPUT"
       # The share pictures (cards/) are kept between builds, so only new or changed ones are drawn (see make_cards()).
       - name: Restore the share pictures made last time
