@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-14", "Dinefwr in 3D: the seat of the kings of the south", "Dinefwr mewn 3D: llys brenhinoedd y de",
+     "Walk into Dinefwr, chief seat of Deheubarth, as it might have looked about 1250: ride along the ridge to the outer gate, cross the rock-cut ditch, pass under the great round keep along the long passage to the inner gate, sit in the hall, look down the Tywi from the top of the keep, and meet the white cattle of the park.",
+     "Cerddwch i mewn i Ddinefwr, prif lys Deheubarth, fel y gallai fod wedi edrych tua 1250: marchogwch ar hyd y grib at y porth allanol, croeswch y ffos yn y graig, ewch dan y gorthwr crwn mawr ar hyd y dramwyfa hir at y porth mewnol, eisteddwch yn y neuadd, edrychwch i lawr dyffryn Tywi o ben y gorthwr, a chwrdd â gwartheg gwynion y parc.",
+     "court-dinefwr.html"),
     ("2026-11-14", "57 historic villages join the towns", "57 o bentrefi hanesyddol yn ymuno â’r trefi",
      "Villages with a big story now have pages too: Beddgelert and its old priory, Clynnog Fawr and St Beuno, Llanddewi Brefi where Dewi spoke, Pennal and Owain Glyndŵr’s letter to France, Myddfai and its physicians, Llanwddyn under Lake Vyrnwy, Penmachno, Llangernyw’s ancient yew, Talley, Nevern, Trellech, Llanthony and many more. Each has its story, what its name means, the sites and people around it and a photo.",
      "Mae gan bentrefi â stori fawr dudalennau hefyd bellach: Beddgelert a’i hen briordy, Clynnog Fawr a Sant Beuno, Llanddewi Brefi lle siaradodd Dewi, Pennal a llythyr Owain Glyndŵr at Ffrainc, Myddfai a’i meddygon, Llanwddyn o dan Lyn Efyrnwy, Penmachno, ywen hynafol Llangernyw, Talyllychau, Nanhyfer, Tryleg, Llanddewi Nant Hodni a llawer mwy. Mae gan bob un ei stori, ystyr ei enw, y safleoedd a’r bobl o’i gwmpas a llun.",

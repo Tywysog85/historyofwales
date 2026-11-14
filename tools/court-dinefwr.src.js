@@ -1,0 +1,487 @@
+/* Dinefwr: the chief seat of the kings of Deheubarth, on its crag above the Tywi, as it might have looked about 1250,
+   when the castle of the Lord Rhys had been rebuilt in stone by his sons. Built on the shared court engine
+   (tools/court3d.src.js); the words for each stop are in src/courts.py.
+     npx esbuild court-dinefwr.src.js --bundle --minify --format=esm --target=es2020 --outfile=court-dinefwr.js
+   What it rests on (see the page's "How we know"):
+     - Coflein and Cadw (CM 001, SN 61152 21730): the castle on the crest at the west end of a ridge, with cliffs to the
+       west and south falling to the Tywi; two enclosures side by side along the crag, with rock-cut ditches on the
+       three open sides; the inner ward with a high curtain, the outer ward to the east in an upper and a lower terrace,
+       the lower one closed by a bank and ditch;
+     - the great round keep on the east side of the inner ward, about 12 m across, with a battered base and a
+       roll-moulded string course, a door at first-floor level and a basement under a trapdoor, of the 1220s or 1230s
+       (Rhys Gryg), of the same family as Bronllys, Skenfrith and Tretower;
+     - the way in from the outer ward through a middle gate into a long, narrow, high-walled passage below the keep, to
+       the inner gate on the south; the first Welsh gate beside the keep;
+     - timber buildings against the curtain; stables, a smithy and a bakehouse in the outer ward;
+     - the land: real heights round the castle (tools/bake_court.py), the Tywi on its flood plain below.
+   The later buildings (the north tower, the hall block, the gatehouse of Edward's time) are left out, as they were
+   not yet built. The hall and the other buildings in the wards, the people and the beasts are imagined. x is east and
+   z is south, in metres, with the middle of the inner ward near 0, 0. */
+import { run, landHeights, smooth } from "./court3d.src.js";
+import { LAND } from "./court-dinefwr-land.js";
+
+const B = landHeights(LAND);
+const bumpC = (v, c, w) => { const k = Math.max(-1, Math.min(1, (v - c) / w)); return .5 * (1 + Math.cos(Math.PI * k)); };
+const P = 2.5;   // the inner ward
+
+// the crag: the castle's rock runs along a line from the west end of the inner ward to the bank at the east end
+const SEG = [[-2, 1], [114, 3]], RAD = 22.5;
+function sdRock(x, z) {
+  const [x1, z1] = SEG[0], [x2, z2] = SEG[1], vx = x2 - x1, vz = z2 - z1, k = Math.max(0, Math.min(1, ((x - x1) * vx + (z - z1) * vz) / (vx * vx + vz * vz)));
+  return Math.hypot(x - x1 - vx * k, z - z1 - vz * k) - RAD;
+}
+const zMid = (x) => 1 + 2 * (x + 2) / 116;
+// the level of each part: the inner ward, the upper terrace and the lower terrace of the outer ward
+const level = (x) => P - .8 * smooth(24, 36, x) - 1.8 * smooth(70, 80, x);
+// how much a side is cliff: the south and the west, as far as the lower terrace
+const cliffW = (x, z) => Math.max(smooth(zMid(x) + 2, zMid(x) + 10, z) * (1 - smooth(70, 96, x)), smooth(-4, -16, x));
+
+// the keep: a round tower at the south-east angle of the inner ward
+const KP = { x: 14.5, z: 10.5, r: 6.2, base: 7.4, top: 13 };
+// the curtain of the inner ward, a loop from the keep round by the north and back to the keep
+const CURT = [[KP.x, KP.z], [20, 2], [17, -12], [2, -17.5], [-15, -15], [-21, -3], [-17, 10], [1, 17], [KP.x, KP.z]];
+const IG = { x: 5.05, z: 15.05 };   // the inner gate, in the curtain beside the keep
+// the passage: from the middle gate, over the cross ditch, along below the keep to the inner gate
+const PW = [[24.5, 22.3], [.3, 20.3], [1, 17]], PE = [[20, 2], [24.5, 22.3]], MG = 16.3;   // the middle gate, along PE
+const DX = 29.5;   // the rock-cut ditch between the wards
+const BR = { x0: 24.6, x1: 34.6, z: 19, w: 1.3 };
+const OG = { x: 117, z: 3 };   // the outer gate, on the bank
+const HOUSES = [[-44, -74, .1], [-26, -82, -.2], [-8, -76, .3], [10, -84, .15], [-36, -100, .2], [-14, -104, -.1], [6, -108, .05], [470, 60, .4], [-140, 240, .2]];
+
+// the Tywi, from Llandeilo bridge down past the castle's cliffs and away west across its meadows: [x, z]
+const RIVER = [[-3200, 1050], [-2400, 900], [-2000, 700], [-1700, 380], [-1450, 60], [-1200, -180], [-900, -300], [-650, -230], [-450, -60], [-300, 180], [-120, 360], [100, 400], [350, 420], [550, 300], [750, 130], [1000, 40], [1300, -30], [1600, -130], [1900, -240], [2200, -400], [2450, -800], [2650, -1300], [3200, -1800]];
+function riverAt(x) {
+  for (let i = 0; i < RIVER.length - 1; i++) { const [x1, z1] = RIVER[i], [x2, z2] = RIVER[i + 1]; if (x >= x1 && x <= x2) return z1 + (z2 - z1) * (x - x1) / (x2 - x1); }
+  return RIVER[x < 0 ? 0 : RIVER.length - 1][1];
+}
+
+function shape(x, z, b) {
+  let h = b;
+  const d = sdRock(x, z), L = level(x);
+  if (d < 0) h = L + .12 * Math.sin(x * .4) * Math.sin(z * .5) * smooth(36, 44, x);   // the top of the crag, levelled
+  else if (d < 160) {
+    // falling away: in cliffs to the south and west, more gently on the north, where the ditches are
+    const cl = cliffW(x, z), A = 3.5 + 15 * cl, s = .06 + .19 * cl;
+    const prof = L - A * smooth(0, 9, d) - s * Math.max(0, d - 9);
+    let w = 1; if (x > 114) w = 1 - smooth(116, 135, x);
+    h = b + (Math.min(b, prof) - b) * w;
+    h += .9 * Math.sin(x * .31 + z * .17) * Math.sin(z * .23 - x * .11) * cl * smooth(1, 4, d) * (1 - smooth(20, 40, d));   // crags in the cliff
+  }
+  // the rock-cut ditch between the inner and the outer ward
+  h -= 4.6 * bumpC(x, DX, 3.9) * (1 - smooth(22, 32, Math.abs(z - 1)));
+  // the ditch round the north of the inner ward
+  if (x < 32 && x > -30 && z < 0) h -= 3.4 * bumpC(d, 4.5, 3.6) * smooth(-2, -10, z - zMid(x)) * (1 - smooth(-22, -32, x)) * (1 - smooth(26, 33, x));
+  // the bank and ditch at the east end, with the causeway to the outer gate
+  const wz = 1 - smooth(24, 32, Math.abs(z - OG.z));
+  h += (1.4 * bumpC(x, OG.x, 2.6) - 3.2 * bumpC(x, OG.x + 6.5, 3.2) * smooth(2.4, 4.5, Math.abs(z - OG.z))) * wz;
+  // the river in its bed
+  const rd = Math.abs(z - riverAt(x));
+  h -= 1.8 * (1 - smooth(4, 11, rd));
+  return h;
+}
+
+// the way from the east along the ridge, from where the town would grow, and the track down to the meadows
+const ROAD = [[2600, -320], [1800, -170], [1100, -90], [600, -40], [300, -8], [180, 2], [136, 3], [124, 3]];
+const TRACKS = [[[136, 3], [158, 34], [168, 110], [150, 190], [96, 280], [0, 345], [-90, 318]], [[OG.x - 3, OG.z], [76, 2], [38, 12], [BR.x1 + .5, BR.z]], [[180, 2], [125, -40], [60, -66], [10, -92], [-40, -88]]];
+function lineDist(Ln, x, z) {
+  let best = 1e9;
+  for (let i = 0; i < Ln.length - 1; i++) {
+    const [x1, z1] = Ln[i], [x2, z2] = Ln[i + 1], vx = x2 - x1, vz = z2 - z1, k = Math.max(0, Math.min(1, ((x - x1) * vx + (z - z1) * vz) / (vx * vx + vz * vz)));
+    best = Math.min(best, Math.hypot(x - x1 - vx * k, z - z1 - vz * k));
+  }
+  return best;
+}
+const laneDist = (x, z) => Math.min(lineDist(ROAD, x, z), ...TRACKS.map((Ln) => lineDist(Ln, x, z)));
+
+// the hall, of timber on stone footings, along the north curtain; its dais at the west end
+const HL = { x0: -12, x1: 4, z0: -13.25, z1: -5.75, foot: .5, h: 3.1 };
+const DAIS = -9.6;
+
+function onBridge(x, z, ground) {
+  if (Math.abs(z - BR.z) > BR.w || x < BR.x0 || x > BR.x1) return null;
+  const y1 = ground(BR.x1 + .4, BR.z);
+  return P + (y1 - P) * (x - BR.x0) / (BR.x1 - BR.x0) + .12;
+}
+function floor(x, z, ground) {
+  const b = onBridge(x, z, ground); if (b !== null) return b;
+  // on the top of the keep
+  const kr = Math.hypot(x - KP.x, z - KP.z); if (kr < KP.r - .3) return P + KP.top + .05;
+  // the hall: its floor, and the dais at the west end
+  if (x > HL.x0 && x < HL.x1 && z > HL.z0 && z < HL.z1) return x < DAIS ? P + .3 : P + .02;
+  return ground(x, z);
+}
+function blocked(x, z) { return Math.abs(z - riverAt(x)) < 6; }
+function colour(x, z, y, c) {
+  const C = c.constructor, d = sdRock(x, z), cl = cliffW(x, z);
+  if (d < -1) c.lerp(new C(x < 26 ? 0x857a62 : 0x80795a), x < 26 ? .55 : .3);   // the wards, worn by feet and hooves
+  // bare rock in the cliffs and in the ditches
+  if (d > -.5 && d < 30) c.lerp(new C(0x7c776b), .7 * cl * smooth(-.5, 2, d) * (1 - smooth(14, 30, d)));
+  if (Math.abs(x - DX) < 3.6 && Math.abs(z - 1) < 26) c.lerp(new C(0x6e6a5c), .5);
+  if (x < 30 && z < zMid(x) - 20 && d > 1.5 && d < 8) c.lerp(new C(0x6e6a5c), .4);
+  const lane = laneDist(x, z); if (lane < 2.6) c.lerp(new C(0x8a7656), .7 * (1 - lane / 2.6));
+  // the meadows of the Tywi, greener; the hay on the flood plain
+  if (y < -50) c.lerp(new C(0x84a04c), .35);
+  if (y > 60) c.lerp(new C(0x6e6a40), Math.min(.3, (y - 60) / 220));
+}
+
+// stops: where you stand [x, z] and where you look [x, y, z]
+const TOPY = P + KP.top;
+const STOPS = {
+  arrive: [[176, -16], [30, P + 7, 4], 36],
+  outergate: [[135, 3.2], [OG.x - 2, P - .5, OG.z], 56],
+  outer: [[97, -5], [KP.x, P + 9, KP.z], 52],
+  bridge: [[37.2, 19.2], [BR.x0 - 2, P + 2.6, 18.6]],
+  passage: [[21.3, 18.9], [IG.x, P + 2.6, IG.z + .4]],
+  ward: [[3.4, 9.5], [-6, P + 2.4, -8]],
+  keep: [[1.5, 1.5], [KP.x, P + 8, KP.z], 58],
+  hall: [[2.2, -9.4], [-11.5, P + 1.4, -9.5]],
+  top: [[KP.x - 3.7, KP.z + 3.7], [-200, -62, 220], 62],
+  river: [[-185, 262], [10, P + 4, 6], 34],
+  park: [[135, -175], [12, P + 6, 4], 32],
+  today: [[-62, -58], [5, P + 5, 0], 50],
+};
+const START = { x: 184, z: -16, yaw: Math.PI / 2 - .1 };
+
+// ---------- the buildings ----------
+function build(K) {
+  const { THREE, scene, M, R, block, bblock, cyl, wallLine, wallSeg, roof, trees, fire, smoke, posts, walls, ground, table, bench, person, horse, hound, sheep, cow, goose, framedBox, logWall, DYE } = K;
+  const G = (x, z) => ground(x, z);
+  const lowest = (pts) => Math.min(...pts.map(([x, z]) => G(x, z)));
+  // a round tower or a tapering drum, its stone at true size
+  function drum(x, z, r1, r2, y0, h, mat, seg = 30) {
+    const g = new THREE.CylinderGeometry(r2, r1, h, seg, 1, true), uv = g.attributes.uv, ts = (mat.userData && mat.userData.ts) || 2, c = 2 * Math.PI * (r1 + r2) / 2;
+    for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * c / ts, uv.getY(i) * h / ts);
+    const m = new THREE.Mesh(g, mat); m.position.set(x, y0 + h / 2, z); m.castShadow = m.receiveShadow = true; scene.add(m); return m;
+  }
+  // a parapet with merlons along the outer edge of a wall from (x1, z1) to (x2, z2); side 1 or -1 is the outside
+  function parapet(x1, z1, x2, z2, T, y, side) {
+    const L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L, nx = -uz * side, nz = ux * side, o = T / 2 - .27;
+    const a = [x1 + nx * o, z1 + nz * o], b = [x2 + nx * o, z2 + nz * o];
+    wallSeg(a[0], a[1], b[0], b[1], .95, .54, M.rubble, y);
+    const ry = -Math.atan2(uz, ux);
+    for (let d = .7; d < L - .5; d += 2.1) bblock(1.05, .8, .54, M.rubble, a[0] + ux * d, y + 1.35, a[1] + uz * d, ry);
+  }
+  const outSide = (x1, z1, x2, z2, cx, cz) => { const L = Math.hypot(x2 - x1, z2 - z1), nx = -(z2 - z1) / L, nz = (x2 - x1) / L, mx = (x1 + x2) / 2, mz = (z1 + z2) / 2; return (mx + nx - cx) ** 2 + (mz + nz - cz) ** 2 > (mx - cx) ** 2 + (mz - cz) ** 2 ? 1 : -1; };
+  const footOf = (x1, z1, x2, z2, side, off) => { const L = Math.hypot(x2 - x1, z2 - z1), nx = -(z2 - z1) / L * side, nz = (x2 - x1) / L * side; return lowest([0, .25, .5, .75, 1].map((k) => [x1 + (x2 - x1) * k + nx * off, z1 + (z2 - z1) * k + nz * off])) - .8; };
+  const shutter = (x, y, z, w, h, ry) => bblock(w, h, .14, M.darkwood, x, y, z, ry);
+
+  // ----- the great round keep -----
+  {
+    const { x, z, r } = KP, base = lowest([[x + r + 1, z], [x, z + r + 1], [x + r * .7, z + r * .7], [x - r, z]]) - 1.5, yT = P + KP.top;
+    drum(x, z, KP.base, r, base, P + 2.4 - base, M.rubble, 34);                    // the battered base, spreading onto the rock
+    drum(x, z, r, r, P + 2.4, yT - P - 2.4, M.rubble, 34);                         // the drum of the tower
+    { const t = new THREE.Mesh(new THREE.TorusGeometry(r + .04, .14, 6, 48), M.rubble); t.rotation.x = Math.PI / 2; t.position.set(x, P + 2.5, z); t.castShadow = true; scene.add(t); }   // the roll-moulded string course
+    const flatUV = (g, ts) => { const p = g.attributes.position, uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, p.getX(i) / ts, p.getY(i) / ts); return g; };
+    { const top = new THREE.Mesh(flatUV(new THREE.CircleGeometry(r, 34), 2), M.boards); top.rotation.x = -Math.PI / 2; top.position.set(x, yT + .02, z); top.receiveShadow = true; scene.add(top); }
+    // the parapet and its merlons, round the wall-walk
+    drum(x, z, r, r, yT, .95, M.rubble, 34);
+    { const inner = new THREE.Mesh(new THREE.CylinderGeometry(r - .55, r - .55, .95, 34, 1, true), M.rubble); inner.material.side = THREE.DoubleSide; inner.position.set(x, yT + .47, z); scene.add(inner);
+      const cap = new THREE.Mesh(flatUV(new THREE.RingGeometry(r - .55, r, 34), 1.15), M.rubble); cap.rotation.x = -Math.PI / 2; cap.position.set(x, yT + .95, z); scene.add(cap); }
+    for (let i = 0; i < 16; i++) { const a = (i + .5) / 16 * Math.PI * 2; bblock(1.05, .8, .55, M.rubble, x + Math.cos(a) * (r - .27), yT + 1.35, z + Math.sin(a) * (r - .27), -a + Math.PI / 2); }
+    // a low conical roof over the middle, inside the wall-walk
+    { const cn = new THREE.Mesh(new THREE.ConeGeometry(4.0, 2.6, 24, 1, true), M.slate); cn.position.set(x, yT + 1.3, z); cn.castShadow = true; scene.add(cn); posts.push([x, z, 3.9]); }
+    // you cannot walk through it, but you can stand on the wall-walk
+    for (let i = 0; i < 24; i++) { const a0 = i / 24 * 6.283, a1 = (i + 1) / 24 * 6.283; walls.push([x + Math.cos(a0) * (r + .3), z + Math.sin(a0) * (r + .3), x + Math.cos(a1) * (r + .3), z + Math.sin(a1) * (r + .3), .4, base, yT]);
+      walls.push([x + Math.cos(a0) * (r - .35), z + Math.sin(a0) * (r - .35), x + Math.cos(a1) * (r - .35), z + Math.sin(a1) * (r - .35), .2, yT + .1, yT + 2]); }
+    // loops lighting the floors, and the door at first-floor level on the west, facing into the ward
+    [[.4, P + 6.2], [1.6, P + 8.8], [2.6, P + 6.2], [3.6, P + 9.6], [4.6, P + 7.4], [5.4, P + 9.6]].forEach(([a, y]) => shutter(x + Math.cos(a) * (r + .03), y, z + Math.sin(a) * (r + .03), .22, 1.0, -a + Math.PI / 2));
+    { const a = Math.PI * 1.05, dx = x + Math.cos(a) * (r + .04), dz = z + Math.sin(a) * (r + .04); shutter(dx, P + 5.6, dz, 1.1, 2.0, -a + Math.PI / 2);
+      bblock(1.5, .3, .3, M.rubble, dx, P + 6.75, dz, -a + Math.PI / 2); }
+    // the timber stair up to it, from the north, against the tower
+    { const sx = x - r - 1.3;
+      for (let i = 0; i < 16; i++) bblock(1.1, .08, .34, M.oak, sx, P + .3 + i * .28, z - 6.4 + i * .36, 0);
+      [[-6.4, .4], [-3.6, 2.6], [-.6, 4.6], [.4, 4.6]].forEach(([dz, hh]) => { bblock(.18, hh, .18, M.oak, sx - .5, P + hh / 2, z + dz, 0); bblock(.18, hh, .18, M.oak, sx + .5, P + hh / 2, z + dz, 0); });
+      bblock(1.6, .14, 1.5, M.boards, sx + .2, P + 4.65, z - .6, 0);
+      walls.push([sx, z - 6.6, sx, z + .2, .7, P, P + 5]); }
+    // the watch fire's brazier on the top, and a light within
+    const L = new THREE.PointLight(0xffc27a, 1.4, 6, 1.6); L.position.set(x, P + 5.5, z); scene.add(L);
+  }
+
+  // ----- the curtain of the inner ward -----
+  const CUR = { T: 2.0, top: P + 7.2 };
+  for (let i = 0; i < CURT.length - 1; i++) {
+    let [x1, z1] = CURT[i], [x2, z2] = CURT[i + 1]; const L0 = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L0, uz = (z2 - z1) / L0;
+    // the runs that meet the keep start inside its wall; the others run a little into the next, so the corners close
+    if (i === 0) { x1 += ux * (KP.r - .8); z1 += uz * (KP.r - .8); } else { x1 -= ux * .6; z1 -= uz * .6; }
+    if (i === CURT.length - 2) { x2 -= ux * (KP.r - .8); z2 -= uz * (KP.r - .8); } else { x2 += ux * .6; z2 += uz * .6; }
+    const side = outSide(x1, z1, x2, z2, -1, 0), y0 = footOf(x1, z1, x2, z2, side, 1.8), L = Math.hypot(x2 - x1, z2 - z1);
+    const gaps = [];
+    if (i === CURT.length - 2) gaps.push([Math.hypot(IG.x - x1, IG.z - z1), 2.8]);   // the inner gate
+    if (i === 4) gaps.push([L * .55, 1.0]);                                                // a postern on the cliff
+    wallLine(x1, z1, x2, z2, CUR.top - y0, CUR.T, M.rubble, gaps, y0, gaps.length ? (i === 4 ? P + 2.0 - y0 : P + 3.6 - y0) : 0);
+    parapet(x1, z1, x2, z2, CUR.T, CUR.top, side);
+  }
+  // the inner gate: jambs of dressed stone and two oak leaves standing open
+  {
+    const [x1, z1] = CURT[CURT.length - 2], ux = (KP.x - x1), uz = (KP.z - z1), L = Math.hypot(ux, uz), ry = -Math.atan2(uz, ux);
+    const at = (d, o) => [IG.x + ux / L * d - uz / L * o, IG.z + uz / L * d + ux / L * o];
+    [-1, 1].forEach((k) => { const [jx, jz] = at(k * 1.45, 0); bblock(.3, 3.7, 2.1, M.rubble, jx, P + 1.8, jz, ry);
+      const [lx, lz] = at(k * .7, -1.3), leaf = block(.12, 3.2, 1.35, M.boards, lx, P + 1.6, lz, ry + Math.PI / 2 + k * .15); leaf.castShadow = true;
+      for (let j = 0; j < 3; j++) bblock(.06, .12, 1.32, M.iron, lx, P + .5 + j * 1.1, lz, ry + Math.PI / 2 + k * .15); });
+  }
+  // a timber stair up to the wall-walk, against the inside of the west curtain
+  { for (let i = 0; i < 18; i++) bblock(1.0, .08, .32, M.oak, -17.6 + i * .06, P + .3 + i * .36, -9 + i * .34, .18);
+    [[-9, 1], [-5.2, 4.2]].forEach(([z, h]) => bblock(.15, h, .15, M.oak, -17 + (z + 9) * .17, P + h / 2, z, 0)); }
+
+  // ----- the passage: from the middle gate, below the keep, to the inner gate -----
+  {
+    const top = P + 6.4;
+    for (let i = 0; i < PW.length - 1; i++) {
+      const [x1, z1] = PW[i], [x2, z2] = PW[i + 1], side = outSide(x1, z1, x2, z2, 10, 10), y0 = footOf(x1, z1, x2, z2, side, 1.5);
+      wallLine(x1, z1, x2, z2, top - y0, 1.5, M.rubble, [], y0); parapet(x1, z1, x2, z2, 1.5, top, side);
+    }
+    const [x1, z1] = PE[0], [x2, z2] = PE[1], side = outSide(x1, z1, x2, z2, 10, 10), y0 = footOf(x1, z1, x2, z2, side, 1.5);
+    wallLine(x1, z1, x2, z2, top + .6 - y0, 1.8, M.rubble, [[MG, 2.5]], y0, P + 3.3 - y0); parapet(x1, z1, x2, z2, 1.8, top + .6, side);
+    // the middle gate: a gate tower over the way in, its leaves open, and the bridge over the ditch
+    const L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L, gx = x1 + ux * MG, gz = z1 + uz * MG, ry = -Math.atan2(uz, ux);
+    [-1, 1].forEach((k) => { bblock(.5, 3.4, 2.4, M.rubble, gx + ux * k * 1.5, P + 1.7, gz + uz * k * 1.5, ry + Math.PI / 2);
+      const leaf = block(.12, 3.0, 1.2, M.boards, gx + ux * k * .65 - uz * -1.2, P + 1.5, gz + uz * k * .65 + ux * -1.2, ry + Math.PI / 2 * 0 + k * .2); leaf.castShadow = true; });
+    // the bridge: planks on trestles over the rock-cut ditch
+    const n = 6;
+    for (let i = 0; i < n; i++) {
+      const xa = BR.x0 + (BR.x1 - BR.x0) * i / n, xb = BR.x0 + (BR.x1 - BR.x0) * (i + 1) / n, ya = onBridge(xa + .01, BR.z, G), yb = onBridge(xb - .01, BR.z, G), Lb = xb - xa;
+      const dk = block(Lb + .05, .16, BR.w * 2, M.boards, (xa + xb) / 2, (ya + yb) / 2 - .08, BR.z, 0); dk.rotateZ(Math.atan2(yb - ya, Lb));
+      [-1, 1].forEach((k) => { const pz = BR.z + k * (BR.w - .1), gy = G(xa, pz);
+        if (ya - gy > .4) cyl(.15, .17, ya - gy + .5, M.oak, xa, (ya + gy) / 2 - .25, pz, 7);
+        cyl(.06, .06, 1.1, M.oak, xa, ya + .55, pz, 6);
+        const rl = block(Lb + .05, .09, .09, M.oak, (xa + xb) / 2, (ya + yb) / 2 + 1.05, pz, 0); rl.rotateZ(Math.atan2(yb - ya, Lb)); });
+    }
+  }
+
+  // ----- the hall: timber on stone footings, with its hearth in the middle and the dais at the west end -----
+  {
+    const H = HL, cx = (H.x0 + H.x1) / 2, cz = (H.z0 + H.z1) / 2, w = H.x1 - H.x0, d = H.z1 - H.z0, y0 = P + H.foot;
+    const door = [[5, 1.6]];   // in the south wall, near the east end (measured from the east)
+    // the footings: a low stone wall all round, broken at the door
+    [[[H.x0, H.z0], [H.x1, H.z0], []], [[H.x1, H.z0], [H.x1, H.z1], []], [[H.x1, H.z1], [H.x0, H.z1], door], [[H.x0, H.z1], [H.x0, H.z0], []]].forEach(([[a, b], [c, e], g]) => {
+      const yb = lowest([[a, b], [c, e]]) - .4; wallLine(a, b, c, e, y0 - yb, .5, M.rubble, g, yb); });
+    framedBox(cx, cz, w - .2, d - .2, H.h, y0, 0, { gaps: [[], [], door.map(([c, ww]) => [c - .1, ww]), []], lintel: 2.2 - H.foot + .5, brace: true });
+    roof(cx, cz, w, d, y0 + H.h, 4.4, M.thatch, 0, .7, M.daub, .3);
+    // the floor: rushes, and the dais of boards
+    { const f = new THREE.Mesh(new THREE.PlaneGeometry(w - .5, d - .5), M.floor); f.rotation.x = -Math.PI / 2; f.position.set(cx, P + .03, cz); f.receiveShadow = true; scene.add(f);
+      block(DAIS - H.x0 - .25, .3, d - .5, M.boards, (H.x0 + DAIS) / 2 + .1, P + .15, cz, 0).receiveShadow = true; }
+    // the hearth, and the smoke going out by a louvre in the roof
+    { const hx = -2, hz = cz; block(1.9, .14, 1.6, M.rubble, hx, P + .07, hz, 0); fire(hx, P + .14, hz, .95, 22, 12, true); smoke(hx, y0 + H.h + 4.6, hz, 6);
+      block(1.0, .7, 1.0, M.thatch, hx, y0 + H.h + 4.5, hz, 0); posts.push([hx, hz, 1.0]); }
+    // the high table on the dais, across the hall, with its bench behind it; tables down the sides, clear of the hearth and the door
+    { const yd = P + .3; table(-10.5, cz, 4.4, .85, Math.PI / 2, yd); bench(-11.3, cz, 4.0, Math.PI / 2, yd);
+      [[-10.45, cz - 1.3], [-10.5, cz + .2], [-10.55, cz + 1.4]].forEach(([x, z]) => { const c = cyl(.05, .04, .15, M.gold, x, yd + .9, z, 8); c.castShadow = false; });
+      table(-4.3, -11.85, 7.4, .8, 0, P); bench(-4.3, -11.15, 7.0, 0, P); bench(-4.3, -12.6, 7.0, 0, P);
+      table(-6, -7.15, 5.0, .8, 0, P); bench(-6, -7.85, 4.6, 0, P); bench(-6, -6.45, 4.6, 0, P);
+      [[-6.5, -11.8], [-3, -11.9], [-7.4, -7.1], [-4.8, -7.2]].forEach(([x, z]) => cyl(.12, .1, .12, M.wood, x, P + .86, z, 8)); }
+    // a hanging behind the high table
+    { const hm = new THREE.MeshStandardMaterial({ map: K.hanging("#9c1f1a", "#d4a531", "#e8d9a0", "roundel"), roughness: .95, side: THREE.DoubleSide });
+      hm.map.repeat.set(1.8, .9); const m = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 1.8), hm); m.position.set(H.x0 + .25, P + .3 + 2.0, cz); m.rotation.y = Math.PI / 2; scene.add(m); }
+    { const L = new THREE.PointLight(0xffc27a, 2.4, 9, 1.6); L.position.set(-9, P + 2.5, cz); scene.add(L); }
+  }
+
+  // ----- lean-to sheds against the west curtain: the kitchen and its store -----
+  function leanTo(x1, z1, x2, z2, depth, h, side, y) {
+    const L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L, nx = -uz * side, nz = ux * side, o0 = CUR.T / 2, o1 = o0 + depth;
+    for (let d = 0; d <= L + .01; d += L / Math.max(1, Math.round(L / 3))) { const px = x1 + ux * d + nx * o1, pz = z1 + uz * d + nz * o1; bblock(.22, h - .2, .22, M.oak, px, y + (h - .2) / 2, pz, 0); posts.push([px, pz, .15]); }
+    const cx = (x1 + x2) / 2 + nx * (o0 + o1) / 2, cz = (z1 + z2) / 2 + nz * (o0 + o1) / 2, ry = -Math.atan2(uz, ux), pitch = Math.atan2(1.0, depth);
+    const rf = block(L + .4, .14, Math.hypot(depth + .4, 1.0), M.thatch, cx, y + h + .5, cz, ry); rf.rotation.set(0, ry, 0); rf.rotateX(-side * pitch);
+    const rb = block(L + .3, .1, Math.hypot(depth + .3, 1.0), M.boards, cx, y + h + .38, cz, ry); rb.rotation.set(0, ry, 0); rb.rotateX(-side * pitch);
+    return [nx, nz];
+  }
+  {
+    const [a, b] = [CURT[5], CURT[6]], ux = b[0] - a[0], uz = b[1] - a[1];
+    const p = (k) => [a[0] + ux * k, a[1] + uz * k];
+    const side = -outSide(a[0], a[1], b[0], b[1], -1, 0);
+    const [nx, nz] = leanTo(...p(.15), ...p(.8), 3.2, 2.4, side, P);
+    // the kitchen fire and its pots, the woodpile, the casks
+    const [fx, fz] = p(.45); fire(fx + nx * 2.4, P, fz + nz * 2.4, .6, 10, 8); smoke(fx + nx * 2.2, P + 3.2, fz + nz * 2.2, 4);
+    for (let i = 0; i < 4; i++) { const [cx, cz] = p(.68 + i * .025); cyl(.3, .3, .8, M.wood, cx + nx * 2.3, P + .4, cz + nz * 2.3, 10); }
+    for (let i = 0; i < 12; i++) { const [lx, lz] = p(.2 + (i % 4) * .03); const l = cyl(.1, .1, 1.3, M.oak, lx + nx * 1.6, P + .1 + Math.floor(i / 4) * .2, lz + nz * 1.6, 7); l.rotation.set(0, Math.atan2(ux, uz), Math.PI / 2); }
+  }
+  // the bakehouse oven in the north-east corner of the ward, and the well
+  { const ox = 12.5, oz = -9; const oven = new THREE.Mesh(new THREE.SphereGeometry(1.3, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2), M.rubble); oven.position.set(ox, P, oz); oven.castShadow = true; scene.add(oven); posts.push([ox, oz, 1.35]);
+    block(.8, .7, .2, M.darkwood, ox - 1.3, P + .35, oz + .2, Math.PI / 2); smoke(ox, P + 1.4, oz, 3); }
+  { const wx = -4, wz = 5; drum(wx, wz, 1.0, 1.0, P - .3, 1.0, M.rubble, 16); posts.push([wx, wz, 1.05]);
+    [-1, 1].forEach((k) => bblock(.14, 1.6, .14, M.oak, wx + k * .85, P + 1.2, wz, 0)); bblock(1.9, .14, .14, M.oak, wx, P + 2.0, wz, 0); }
+
+  // ----- the outer ward: walls on the upper terrace, a palisade on the bank round the lower; its buildings -----
+  {
+    const zN = (x) => zMid(x) - 21, zS = (x) => zMid(x) + 21;
+    // stone walls round the upper terrace, from the ditch to the step down
+    [[[35, zN(35)], [72, zN(72)], -1], [[35, zS(35)], [72, zS(72)], 1]].forEach(([[x1, z1], [x2, z2], s]) => {
+      const side = outSide(x1, z1, x2, z2, 50, 0), y0 = footOf(x1, z1, x2, z2, side, 1.4), top = level(x1) + 4.2;
+      wallLine(x1, z1, x2, z2, top - y0, 1.4, M.rubble, [], y0); parapet(x1, z1, x2, z2, 1.4, top, side); void s; });
+    // the palisade on the bank round the lower terrace, with the gate on the causeway
+    const Y = (x, z) => G(x, z);
+    logWall(72, zN(72), OG.x - 1.5, zN(OG.x) + 3, 3.4, Y, [], 1);
+    logWall(OG.x - 1.5, zN(OG.x) + 3, OG.x, OG.z, 3.4, Y, [[Math.hypot(OG.x - OG.x + 1.5, OG.z - zN(OG.x) - 3) - 1.6, 3.2]], 1);
+    logWall(OG.x, OG.z, OG.x - 1.5, zS(OG.x) - 3, 3.4, Y, [[1.6, 3.2]], 1);
+    logWall(OG.x - 1.5, zS(OG.x) - 3, 72, zS(72), 3.4, Y, [], -1);
+    // the outer gate: a timber tower over the way in
+    { const gy = G(OG.x, OG.z), y0 = gy + 3.4;
+      [[-1.9, -1.9], [1.9, -1.9], [-1.9, 1.9], [1.9, 1.9]].forEach(([a, b]) => { bblock(.32, 3.6, .32, M.oak, OG.x + a, gy + 1.6, OG.z + b, 0); posts.push([OG.x + a, OG.z + b, .2]); });
+      block(4.4, .22, 4.4, M.boards, OG.x, y0, OG.z, 0);
+      framedBox(OG.x, OG.z, 4.2, 4.2, 2.2, y0 + .1, 0, { mid: false });
+      roof(OG.x, OG.z, 4.2, 4.2, y0 + 2.3, 1.8, M.thatch, Math.PI / 2, .5, M.daub, .2);
+      [-1, 1].forEach((k) => { const leaf = block(.12, 3.0, 1.5, M.boards, OG.x - 2.3, gy + 1.5, OG.z + k * 2.15, k * .6 + Math.PI / 2); leaf.castShadow = true; }); }
+    // the buildings: a stable, a smithy, a bakehouse and a barn, of timber on low stone footings, thatched
+    const shed = (cx, cz, w, d, h, door, o = {}) => {
+      const y = lowest([[cx - w / 2, cz - d / 2], [cx + w / 2, cz - d / 2], [cx - w / 2, cz + d / 2], [cx + w / 2, cz + d / 2]]) + .02;
+      block(w + .3, .55 + (G(cx, cz) - y) + .2, d + .3, M.rubble, cx, y - .1 + (.55 + (G(cx, cz) - y) + .2) / 2 - .1, cz, 0);
+      framedBox(cx, cz, w, d, h, y + .45, 0, { gaps: door, lintel: 2.0, stud: .7 });
+      roof(cx, cz, w, d, y + .45 + h, Math.min(3.4, d * .5), o.mat || M.thatch, 0, .6, M.daub, .3);
+      return y + .45;
+    };
+    shed(88, -13.2, 15, 5.6, 2.6, [[], [], [[3.5, 2.2], [11, 2.2]], []]);             // the stable, its doors on the south
+    shed(51, -13.8, 12, 6, 3.0, [[], [], [[6, 2.6]], []]);                             // the barn and store
+    const ys = shed(104, 13.6, 6.5, 5, 2.5, [[[4.5, 2.0]], [], [], []]);               // the smithy, open to the north
+    { fire(103, ys, 14.2, .6, 12, 9); smoke(103, ys + 5, 13.6, 4); block(.7, .6, .5, M.iron, 101.8, ys + .3, 12.2, 0); block(.4, .7, .4, M.darkwood, 101.8, ys + .35 - .65, 12.2, 0); }
+    const yb = shed(86, 15, 7, 5, 2.4, [[[3.5, 1.6]], [], [], []]);                   // the bakehouse
+    smoke(84.5, yb + 4.6, 15.4, 4);
+    // a horse trough, hay, a cart
+    block(2.4, .5, .6, M.oak, 92, G(92, -8.8) + .25, -8.8, 0);
+    for (let i = 0; i < 3; i++) cyl(.7, .7, 1.1, M.thatch, 74 + i * 1.6, G(74 + i * 1.6, -14) + .55, -14, 12);
+    { const cx = 62, cz = 9, gy = G(cx, cz); block(2.6, .12, 1.4, M.boards, cx, gy + .75, cz, .3); [-1, 1].forEach((k) => { const wh = cyl(.55, .55, .1, M.darkwood, cx - .1 + Math.sin(.3) * k * .8, gy + .55, cz + Math.cos(.3) * k * .8, 14); wh.rotation.set(Math.PI / 2, .3, 0); }); posts.push([cx, cz, 1.4]); }
+  }
+
+  // ----- the crags: bare rock breaking through in the cliffs and the ditches -----
+  {
+    const RK = [], nearStop = (x, z) => Object.values(STOPS).some(([[sx, sz]]) => Math.hypot(x - sx, z - sz) < 8);
+    for (let i = 0; i < 900 && RK.length < (K.small ? 80 : 140); i++) {
+      const x = -60 + R() * 150, z = -50 + R() * 110, d = sdRock(x, z), cl = cliffW(x, z);
+      if (d < 1.5 || d > 26 || cl < .4 || nearStop(x, z) || laneDist(x, z) < 4) continue;
+      RK.push([x, z, .6 + R() * R() * 2.8]);
+    }
+    for (let i = 0; i < 30; i++) { const x = DX + (R() - .5) * 5, z = -20 + R() * 44; if (Math.abs(z - BR.z) < 3) continue; RK.push([x, z, .5 + R() * 1.2]); }
+    const rg = new THREE.DodecahedronGeometry(1, 0), rm = new THREE.MeshStandardMaterial({ color: 0x9c998f, roughness: .95, flatShading: true });
+    const im = new THREE.InstancedMesh(rg, rm, RK.length), m4 = new THREE.Matrix4(), qn = new THREE.Quaternion(), eu = new THREE.Euler(), col = new THREE.Color();
+    RK.forEach(([x, z, k], i) => {
+      m4.compose(new THREE.Vector3(x, G(x, z) - k * .4, z), qn.setFromEuler(eu.set(R() * .6, R() * 6.3, R() * .6)), new THREE.Vector3(k * (1 + R() * .6), k * (.45 + R() * .4), k * (.8 + R() * .5)));
+      im.setMatrixAt(i, m4); col.setHSL(.09 + R() * .04, .07 + R() * .05, .4 + R() * .12); im.setColorAt(i, col);
+    });
+    im.castShadow = im.receiveShadow = true; scene.add(im);
+  }
+
+  // ----- the Welsh town, perhaps on the flat ground north of the castle, and huts on the meadows -----
+  HOUSES.forEach(([x, z, a]) => {
+    const gy = G(x, z);
+    block(6, 1.9, 4, M.rubble, x, gy + .95, z, a);
+    roof(x, z, 6, 4, gy + 1.9, 2.2, M.thatch, a, .45, M.rubble, .4);
+    block(.8, 1.5, .1, M.wood, x + Math.sin(a) * 2.05, gy + .75, z + Math.cos(a) * 2.05, a);
+    posts.push([x, z, 3.2]);
+    if (!K.small) smoke(x, gy + 4, z, 3);
+  });
+
+  // ----- the water: the Tywi -----
+  {
+    const Pp = [], I = [];
+    for (let x = -3200, k = 0; x <= 3200; x += 8, k++) {
+      const z = riverAt(x), y = Math.max(G(x, z - 7), G(x, z - 3.5), G(x, z), G(x, z + 3.5), G(x, z + 7), G(x - 6, z), G(x + 6, z)) + .9;
+      Pp.push(x, y, z - 7, x, y, z + 7);
+      if (k) { const a = (k - 1) * 2; I.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
+    }
+    const rg = new THREE.BufferGeometry(); rg.setAttribute("position", new THREE.Float32BufferAttribute(Pp, 3)); rg.setIndex(I); rg.computeVertexNormals();
+    const wm = new THREE.Mesh(rg, M.water); wm.material.polygonOffset = true; wm.material.polygonOffsetFactor = -2; scene.add(wm);
+  }
+
+  // ----- beyond the surveyed land: the hills going on -----
+  {
+    const half = LAND.size / 2, S3 = 12000, n = 80, g = new THREE.PlaneGeometry(S3, S3, n, n); g.rotateX(-Math.PI / 2);
+    const p = g.attributes.position, col = [], c = new THREE.Color(), grass = new THREE.Color(0x6f8a45), moor = new THREE.Color(0x7a6a42);
+    for (let i = 0; i < p.count; i++) {
+      const x = p.getX(i), z = p.getZ(i);
+      let y;
+      if (Math.abs(x) < half - 1 && Math.abs(z) < half - 1) y = -400;
+      else { const cx = Math.max(-half, Math.min(half, x)), cz = Math.max(-half, Math.min(half, z)), e = G(cx, cz), d = Math.hypot(x - cx, z - cz); y = e + d * .04 * smooth(0, 400, d) + 70 * Math.sin(x * .0013 + 1) * Math.sin(z * .0017 + .4) * smooth(0, 900, d); }
+      p.setY(i, y);
+      c.copy(grass).lerp(moor, Math.min(.6, Math.max(0, (y - 120) / 300)));
+      col.push(c.r, c.g, c.b);
+    }
+    g.setAttribute("color", new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals();
+    scene.add(new THREE.Mesh(g, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 1 })));
+  }
+
+  // ----- trees: woods on the steep sides of the crag, the old oaks of the park standing apart, alders by the river -----
+  // no tree in the way of the castle from the stops that look at it from afar
+  const SIGHT = ["arrive", "park", "today"].map((k) => { const [[sx, sz], [lx, , lz]] = STOPS[k]; return [[sx, sz], [lx, lz]]; });
+  const TR = [], clear = (x, z) => Object.values(STOPS).every(([[sx, sz]]) => Math.hypot(x - sx, z - sz) > 18) && SIGHT.every((Ln) => lineDist(Ln, x, z) > 12);
+  const offRock = (x, z) => sdRock(x, z) > 14 && !(Math.abs(z - zMid(x)) < 12 && x > 110 && x < 260) && HOUSES.every(([hx, hz]) => Math.hypot(x - hx, z - hz) > 10);
+  // the hanging wood on the slopes below the cliffs
+  for (let i = 0; i < (K.small ? 500 : 1000); i++) {
+    const x = -400 + R() * 900, z = -150 + R() * 550, d = sdRock(x, z), y = G(x, z);
+    if (d < 16 || y < -50 || laneDist(x, z) < 5 || !clear(x, z) || !offRock(x, z)) continue;
+    if (cliffW(x, z) < .3 && R() < .85) continue;   // the north side is open park
+    TR.push([x, z, 9 + R() * 8, 3 + R() * 2.4]);
+  }
+  // the park: great oaks standing apart, and woods further off
+  for (let i = 0; i < (K.small ? 260 : 520); i++) {
+    const x = -1600 + R() * 3600, z = -1600 + R() * 1500, y = G(x, z);
+    if (!offRock(x, z) || laneDist(x, z) < 6 || !clear(x, z) || Math.abs(z - riverAt(x)) < 20) continue;
+    const near = Math.hypot(x - 90, z + 150) < 260;
+    if (Math.hypot(x - 90, z + 110) < 70 || Math.hypot(x - 110, z + 140) < 40) continue;
+    if (near && R() < .7) continue;
+    TR.push([x, z, (near ? 13 : 10) + R() * 7, (near ? 4.4 : 3.2) + R() * 2.6]); void y;
+  }
+  for (let i = 0; i < 1400; i++) { const x = -3000 + R() * 6000, z = -2800 + R() * 5600, y = G(x, z); if (y < -40 || Math.hypot(x, z) < 700 || laneDist(x, z) < 8) continue; if (R() < .55) TR.push([x, z, 10 + R() * 8, 3.4 + R() * 2.4]); }
+  for (let i = 0; i < 260; i++) { const x = -2400 + R() * 4800, z = riverAt(x) + (R() < .5 ? -1 : 1) * (10 + R() * 12); if (!clear(x, z)) continue; TR.push([x, z, 7 + R() * 5, 2.6 + R() * 1.8]); }
+  trees(TR);
+
+  // ----- the people of the castle, about 1250, and their beasts -----
+  // the watch at the gates and on the keep
+  person(OG.x - 3.2, OG.z - 2.6, Math.PI / 2 + .3, { arms: "spear", tunic: DYE.madder, hose: DYE.black, cloak: DYE.woad, beard: true });
+  person(OG.x - 3.2, OG.z + 2.4, Math.PI / 2 - .3, { arms: "spear", tunic: DYE.woad, hose: DYE.black, cloak: DYE.green });
+  person(BR.x0 - 1.6, BR.z - 1.4, -Math.PI / 2 + .4, { arms: "spear", tunic: DYE.green, hose: DYE.brown, cloak: DYE.madder, beard: true });
+  person(IG.x + 1.2, IG.z - 2.0, Math.PI * .8, { arms: "spear", tunic: DYE.rust, hose: DYE.black, cloak: DYE.woad });
+  { const a = -.5; person(KP.x + Math.cos(a) * 4.8, KP.z + Math.sin(a) * 4.8, -a - Math.PI / 2, { arms: "spear", tunic: DYE.woad, hose: DYE.black, cloak: DYE.fawn, y: P + KP.top + .05 }); }
+  // the hall: the lord at the high table with his wife and his chief men, the household down the sides, the bard by the dais
+  { const yd = P + .3, cz = (HL.z0 + HL.z1) / 2;
+    person(-11.3, cz - .2, Math.PI / 2, { sit: .47, y: yd, tunic: DYE.madder, hose: DYE.black, cloak: DYE.woad, beard: true, hair: 0x3d2a1b, arms: "table" });
+    person(-11.3, cz + 1.1, Math.PI / 2, { sit: .47, y: yd, woman: true, tunic: DYE.green, veil: DYE.linen });
+    person(-11.3, cz - 1.5, Math.PI / 2, { sit: .47, y: yd, tunic: DYE.plum, hose: DYE.black, beard: true });
+    { const bx = -8.6, bz = cz + 1.9, ry = -Math.PI / 2 - .5, fx = Math.sin(ry), fz = Math.cos(ry);
+      person(bx, bz, ry, { arms: "hold", tunic: DYE.weld, hose: DYE.brown, beard: true, hair: 0x9a9184 });
+      const hx = bx + fx * .32, hz = bz + fz * .32;   // his harp: the pillar, the neck and the soundbox
+      bblock(.05, .8, .05, M.oak, hx + Math.cos(ry) * .14, P + 1.0, hz - Math.sin(ry) * .14, ry, 0, .15);
+      bblock(.05, .05, .42, M.oak, hx, P + 1.38, hz, ry + Math.PI / 2, 0, .3);
+      bblock(.09, .74, .12, M.darkwood, hx - Math.cos(ry) * .12, P + .98, hz + Math.sin(ry) * .12, ry, 0, -.2); }
+    [[-7, -11.15, 0], [-4.5, -11.15, 0], [-2, -12.6, Math.PI], [-6, -12.6, Math.PI], [-7.5, -7.85, Math.PI], [-4.4, -6.45, 0]].forEach(([x, z, ry], i) => person(x, z, ry, { sit: .47, tunic: [DYE.rust, DYE.woad, DYE.green, DYE.fawn, DYE.madder, DYE.brown][i], hose: DYE.black, beard: i % 2 === 0, arms: i % 3 ? "table" : "" }));
+    person(.7, -12.3, -Math.PI / 2, { arms: "work", woman: true, tunic: DYE.weld, veil: DYE.linen });
+    hound(-1, -10.8, 1.2, 0x6a5440, true); }
+  // the ward: the cook at the kitchen, a woman at the well, a man at the oven, hounds and geese
+  person(-16.5, 4.5, -Math.PI / 2 + .3, { arms: "work", tunic: DYE.brown, hose: DYE.grey, hood: DYE.fawn });
+  person(-2.6, 5.4, -1.2, { arms: "work", woman: true, tunic: DYE.woad, veil: 0xd9cfb8 });
+  person(11.0, -7.6, Math.PI * .7, { arms: "work", tunic: DYE.fawn, hose: DYE.brown, beard: true });
+  hound(4, -2, 1, 0x8f7454, true); hound(6, -3.3, -2, 0xd8cdb8);
+  for (let i = 0; i < 6; i++) goose(-12 + R() * 4, 3 + R() * 4, R() * 6.3);
+  // the outer ward: grooms with the horses, the smith, the baker; a rider coming in
+  horse(91, -7.2, Math.PI, 0x6b3d22, true); horse(85, -7.6, Math.PI + .1, 0x2b2420); horse(81, -8.4, Math.PI - .2, 0x9a8a78);
+  person(88.5, -6, .4, { tunic: DYE.fawn, hose: DYE.brown, hood: DYE.green });
+  person(101.5, 11.4, Math.PI * .9, { arms: "work", tunic: DYE.brown, hose: DYE.black, beard: true });
+  person(84, 12, .2, { arms: "work", woman: true, tunic: DYE.rust, veil: DYE.linen });
+  horse(146, 3.5, Math.PI / 2, 0xd8d0c4, true); person(143.5, 1.5, Math.PI / 2, { tunic: DYE.woad, hose: DYE.black, cloak: DYE.madder, free: true });
+  hound(150, 6, Math.PI / 2, 0xd8cdb8);
+  // the park: the white cattle of Dinefwr with their black ears and muzzles, and their herdsman; sheep on the hill
+  for (let i = 0; i < 22; i++) { const a = R() * 6.3, r = Math.sqrt(R()) * 55; cow(88 + Math.cos(a) * r * 1.4, -108 + Math.sin(a) * r, R() * 6.3, 0xe6e1d6, 0x1a1816); }
+  person(118, -124, -1.2, { tunic: DYE.fawn, hose: DYE.brown, cloak: DYE.green, hood: DYE.brown, free: true });
+  for (let i = 0; i < 40; i++) { const a = R() * 6.3, r = Math.sqrt(R()) * 50; sheep(380 + Math.cos(a) * r * 1.5, -330 + Math.sin(a) * r, R() * 6.3, R()); }
+  person(352, -300, -.8, { tunic: DYE.grey, hose: DYE.brown, cloak: DYE.fawn, hood: DYE.brown, free: true });
+  hound(356, -296, -.6, 0x2b2420);
+  // black cattle on the meadows by the river
+  for (let i = 0; i < 12; i++) { const x = -260 + R() * 160, z = riverAt(x) - 40 - R() * 60; cow(x, z, R() * 6.3); }
+}
+
+// inside the hall
+const indoor = (x, z) => x > HL.x0 + .3 && x < HL.x1 - .3 && z > HL.z0 + .3 && z < HL.z1 - .3;
+// tufts of grass everywhere but the wards, the lanes and the river
+const grass = (x, z) => { if (sdRock(x, z) < 0) return false; if (laneDist(x, z) < 2.8 || Math.abs(z - riverAt(x)) < 9) return false; return true; };
+function planExtra(c, P2, k) {
+  // the rock-cut ditches
+  c.strokeStyle = "rgba(110,100,80,.8)"; c.lineWidth = 5 * k;
+  c.beginPath(); { const [a, b] = P2(DX, -22), [e, f] = P2(DX, 24); c.moveTo(a, b); c.lineTo(e, f); } c.stroke();
+  c.beginPath(); { const [a, b] = P2(OG.x + 6.5, -20), [e, f] = P2(OG.x + 6.5, 26); c.moveTo(a, b); c.lineTo(e, f); } c.stroke();
+}
+
+export function start(host, D) {
+  return run(host, D, {
+    STOPS, START, land: LAND, fine: 260, fineAt: [50, 2], shape, floor, blocked, colour, build, bound: 900, seed: 1250, shadow: 90, far: 9000,
+    indoor, grass, grassAt: { x: 50, z: 0, r: 170 }, plan: { x: 48, z: 3, r: 80 }, planExtra, harp: { x: -9, z: -9.5, r: 7 },
+    people: true, birds: { kind: "rook", x: 40, z: -60, r: 420 }, flock: { x: 380, z: -330 }, kennel: { x: 4, z: -2 }, water: (x, z) => Math.abs(z - riverAt(x)),
+    look: { fog: 0xc8d0d2, fogNear: 300, fogFar: 9000, top: 0x7f9fbd, mid: 0xc1ccd4, low: 0xd6dde0, sun: [-35, 58, 40], sunI: 2.1, hemi: .9, exposure: 1.0 },
+  });
+}

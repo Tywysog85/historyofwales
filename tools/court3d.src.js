@@ -546,11 +546,13 @@ export function run(host, D, S) {
     put(ball(.075, 0, graze ? .2 : .74, graze ? .64 : .66, .85, .9, 1.1), M.coat, face); for (const s of [-1, 1]) put(limb([s * .05, graze ? .4 : .78, graze ? .52 : .55], [s * .13, graze ? .38 : .76, graze ? .5 : .52], .022, .01, 4), M.coat, face);
     for (const [lx, lz] of [[-.13, .22], [.13, .22], [-.13, -.24], [.13, -.24]]) put(limb([lx, .35, lz], [lx, .01, lz], .04, .03, 5), M.coat, C3(0x2a2420));
   }
-  function cow(x, z, ry) {
-    const B = mtxF(x, ground(x, z), z, ry), c = C3(0x1f1c1a), put = (g, m, t) => add(g, m, B.clone(), true, t || c);
+  // a cow: black Welsh cattle by default; coat and ear colours for others (the white cattle of Dinefwr have black ears and muzzles)
+  function cow(x, z, ry, coat, ear) {
+    const B = mtxF(x, ground(x, z), z, ry), c = C3(coat || 0x1f1c1a), put = (g, m, t) => add(g, m, B.clone(), true, t || c);
     const bd = new THREE.CapsuleGeometry(.4, 1.0, 4, 12); bd.rotateX(Math.PI / 2); bd.scale(1, 1.08, 1); bd.translate(0, .98, 0); put(bd, M.coat);
     const graze = R() < .5;
     put(limb([0, 1.05, .7], graze ? [0, .45, 1.05] : [0, 1.0, 1.05], .24, .17, 9), M.coat); put(ball(.15, 0, graze ? .35 : .92, graze ? 1.12 : 1.18, .9, 1, 1.25), M.coat);
+    if (ear) { const e = C3(ear), hy = graze ? .45 : 1.02, hz = graze ? 1.04 : 1.1; put(ball(.1, 0, graze ? .3 : .87, graze ? 1.24 : 1.3, .9, .8, .8), M.coat, e); for (const s of [-1, 1]) put(ball(.07, s * .19, hy, hz, 1.3, .6, .5), M.coat, e); }
     for (const s of [-1, 1]) put(limb([s * .1, graze ? .52 : 1.08, graze ? 1.04 : 1.08], [s * .3, graze ? .6 : 1.2, graze ? 1.0 : 1.04], .03, .01, 5), M.coat, C3(0xd6cbb0));
     for (const [lx, lz] of [[-.2, .5], [.2, .5], [-.2, -.52], [.2, -.52]]) put(limb([lx, .8, lz], [lx, .02, lz], .085, .055), M.coat);
     put(limb([0, 1.2, -.85], [0, .45, -.95], .04, .03, 5), M.coat);
