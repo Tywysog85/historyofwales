@@ -5,12 +5,12 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at [historyofwal
 ## What is on it
 
 - **Twelve ages**, from the first people in the caves to Wales today, each with its own page.
-- **A timeline** of 437 events, each with its own page, and a fuller telling of the 41 biggest moments.
-- **A map** of 133 historic places, and a Kingdoms view showing Wales at 13 moments in time.
-- **517 people**, from the Red Lady of Paviland to today, each with a field (kings, poets, scientists, sport and more), and a **Welsh world firsts** page (`firsts.html`).
+- **A timeline** of 444 events, each with its own page, and a fuller telling of the 42 biggest moments.
+- **A map** of 137 historic places, and a Kingdoms view showing Wales at 13 moments in time.
+- **532 people**, from the Red Lady of Paviland to today, each with a field (kings, poets, scientists, sport and more), and a **Welsh world firsts** page (`firsts.html`).
 - **Kings and princes**: every royal line, kingdom by kingdom (12 kingdoms of Wales and 5 of the Old North), and the kings and princes of all Wales.
 - **Saints of Wales**: 68 saints in ten regions, with the 130 llannau and holy places named after them on a map, a llan name decoder and a saints’ calendar.
-- **37 long reads**, 21 legends in five sections, a Mabinogion page with all eleven tales, symbols and traditions.
+- **41 long reads**, 21 legends in five sections, a Mabinogion page with all eleven tales, symbols and traditions.
 - **On this day in Welsh history**: 523 entries covering every day of the year, on the home page and on `onthisday.html`.
 - **Games**: a daily challenge, a quiz, a map game, Welsh names, word pairs and more, plus **Ride with Glyndŵr, 1400** (a story where you choose) and a walk through **Llys Rhosyr in 3D**.
 - **For teachers**: twelve teacher packs for the Curriculum for Wales, one per age.
@@ -97,5 +97,5 @@ Photos are linked from Wikimedia Commons in `src/photos.py`. The gallery's pictu
 - **Learn Welsh** (`welsh.html`) and the word of the day on the home page: words and phrases are in `src/cymraeg.py`.
 - **Pronunciation**: MP3s go in `src/static/audio/` (see the README there). Without them, the play buttons use the device's own voice.
 - **Your journey** (`journey.html`) shows what a visitor has read and the badges they have earned. It is stored only in their browser.
-- **The nine ages**: see "Adding or splitting an age" in `SKILLS.md`.
+- **The twelve ages**: see "Adding or splitting an age" in `SKILLS.md`.
 - **Accuracy**: checking facts against sources is an open job in `TODO.md`.

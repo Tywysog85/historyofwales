@@ -15,7 +15,7 @@ Set once in `:root` at the top of `src/head.html`. Use the names, never a new he
 | `--muted` | #9ba2b0 | Small print, labels |
 | `--dragon`, `--dragon-deep` | #f26a62, #c02c25 | The red of the dragon: highlights, New badges |
 
-Each of the nine ages has its own colour, `--e-<age>` (ancient red ochre, roman pink, saints violet, kings gold, medieval dragon red, tudor teal, industrial slate blue, modern hill green, today orange). An age's pages, cards and timeline dots use its colour and nothing else.
+Each of the twelve ages has its own colour, `--e-<age>` (ancient red ochre, britons bronze green, roman pink, saints violet, kings gold, medieval dragon red, glyndwr poets' purple, tudor teal, revival chapel-window blue, industrial slate blue, modern hill green, today orange). An age's pages, cards and timeline dots use its colour and nothing else.
 
 ## Fonts
 
