@@ -1,295 +1,297 @@
 {
- "branch": "",
- "out": "_research/ev-modern-a",
+ "branch": "claude/project-thread-2gd4b7",
+ "out": "_research/ev-modern-b",
  "max": 300,
  "people": [
   {
-   "slug": "fwelsh",
-   "name": "Freddie Welsh",
-   "wiki": "Freddie_Welsh",
+   "slug": "blitz",
+   "name": "Swansea Blitz",
+   "wiki": "Swansea_Blitz",
    "search": [
-    "Freddie Welsh boxer",
-    "Freddie Welsh Pontypridd",
-    "Freddie Welsh 1914"
+    "Swansea Blitz 1941",
+    "Swansea bomb damage 1941",
+    "Swansea Castle Street 1941"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "novello",
-   "name": "Ivor Novello",
-   "wiki": "Ivor_Novello",
-   "search": [
-    "Ivor Novello",
-    "Ivor Novello statue Cardiff Bay",
-    "Keep the Home Fires Burning sheet music"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "lgpm",
-   "name": "Lloyd George Prime Minister",
-   "wiki": "David_Lloyd_George",
-   "search": [
-    "David Lloyd George 1916",
-    "Lloyd George Prime Minister",
-    "Lloyd George Paris 1919"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "mametz",
-   "name": "Mametz Wood",
-   "wiki": "Battle_of_Mametz_Wood",
-   "search": [
-    "Mametz Wood dragon memorial",
-    "Mametz Wood 1916",
-    "38th Welsh Division"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "heddwyn",
-   "name": "Hedd Wyn",
-   "wiki": "Hedd_Wyn",
-   "search": [
-    "Hedd Wyn",
-    "Yr Ysgwrn",
-    "Hedd Wyn statue Trawsfynydd",
-    "Black chair Hedd Wyn"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "armistice",
-   "name": "Welsh war memorials",
-   "wiki": "Welsh_National_War_Memorial",
-   "search": [
-    "Welsh National War Memorial Cardiff",
-    "war memorial Wales village",
-    "Armistice 1918 Wales"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "church",
-   "name": "Church in Wales",
-   "wiki": "Church_in_Wales",
-   "search": [
-    "Church in Wales 1920",
-    "St Asaph Cathedral",
-    "A. G. Edwards Archbishop of Wales"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "urdd",
-   "name": "Urdd Gobaith Cymru",
-   "wiki": "Urdd_Gobaith_Cymru",
-   "search": [
-    "Ifan ab Owen Edwards",
-    "Urdd Gobaith Cymru",
-    "Urdd Eisteddfod",
-    "Mistar Urdd"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "peace",
-   "name": "Urdd message of peace",
-   "wiki": "Urdd_Gobaith_Cymru",
-   "search": [
-    "Neges Heddwch ac Ewyllys Da",
-    "Gwilym Davies peace message",
-    "Temple of Peace Cardiff"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "bbc",
-   "name": "BBC Cardiff 5WA",
-   "wiki": "BBC_Cymru_Wales",
-   "search": [
-    "BBC Cardiff 1923",
-    "Broadcasting House Llandaff",
-    "BBC Cymru Wales Cardiff"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "petition",
-   "name": "Welsh women's peace petition 1924",
-   "wiki": "Annie_Hughes_Griffiths",
-   "search": [
-    "Annie Hughes Griffiths",
-    "Welsh women peace petition 1924",
-    "Heddwch peace petition chest"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "plaid",
-   "name": "Plaid Cymru founding",
-   "wiki": "Plaid_Cymru",
-   "search": [
-    "Plaid Cymru 1925 Pwllheli",
-    "Saunders Lewis",
-    "Plaid Cymru founders",
-    "H. R. Jones Plaid Cymru"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "strike26",
-   "name": "General Strike 1926 Wales",
-   "wiki": "1926_United_Kingdom_general_strike",
-   "search": [
-    "General Strike 1926 Wales",
-    "miners lockout 1926",
-    "General Strike 1926 soup kitchen"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "cardiffcity",
-   "name": "Cardiff City 1927 FA Cup",
-   "wiki": "1927_FA_Cup_final",
-   "search": [
-    "Cardiff City 1927",
-    "Fred Keenor",
-    "1927 FA Cup Final",
-    "Ninian Park"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "depression",
-   "name": "Depression in south Wales",
-   "wiki": "Great_Depression_in_the_United_Kingdom",
-   "search": [
-    "unemployed Wales 1930s",
-    "Merthyr Tydfil 1930s",
-    "Rhondda 1930s",
-    "Hunger march Wales"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "llangrannog",
-   "name": "Llangrannog Urdd camp",
-   "wiki": "Llangrannog",
-   "search": [
-    "Llangrannog Urdd",
-    "Gwersyll yr Urdd Llangrannog",
-    "Llangrannog beach"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "gresford",
-   "name": "Gresford disaster",
-   "wiki": "Gresford_disaster",
-   "search": [
-    "Gresford disaster memorial",
-    "Gresford Colliery",
-    "Gresford wheel memorial"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "dylan",
-   "name": "Dylan Thomas",
-   "wiki": "Dylan_Thomas",
-   "search": [
-    "Dylan Thomas",
-    "Dylan Thomas birthplace Cwmdonkin Drive",
-    "Dylan Thomas statue Swansea"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "penyberth",
-   "name": "Penyberth",
-   "wiki": "Penyberth",
-   "search": [
-    "Penyberth",
-    "Saunders Lewis Lewis Valentine D J Williams",
-    "Penyberth memorial plaque"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "langpet",
-   "name": "Welsh language petition 1938",
+   "slug": "courts",
+   "name": "Welsh Courts Act",
    "wiki": "Welsh_Courts_Act_1942",
    "search": [
-    "Welsh language petition 1938",
-    "Undeb Cymru Fydd",
-    "Welsh Courts Act 1942"
+    "Caernarfon Crown Court",
+    "Welsh court 1940s",
+    "Law Courts Cardiff"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "evacuees",
-   "name": "Evacuees in Wales",
-   "wiki": "Operation_Pied_Piper",
+   "slug": "dewisant",
+   "name": "Ysgol Gymraeg Dewi Sant Llanelli",
+   "wiki": "Ysgol_Gymraeg_Dewi_Sant,_Llanelli",
    "search": [
-    "evacuees Wales 1939",
-    "evacuee children 1939",
-    "Operation Pied Piper"
+    "Ysgol Dewi Sant Llanelli",
+    "Welsh school Llanelli 1947",
+    "Ysgol Gymraeg Aberystwyth 1939"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "epynt",
-   "name": "Epynt clearance",
-   "wiki": "Epynt_clearance",
+   "slug": "llangollen",
+   "name": "Llangollen International Eisteddfod",
+   "wiki": "Llangollen_International_Musical_Eisteddfod",
    "search": [
-    "Mynydd Epynt",
-    "Capel y Babell Epynt",
-    "Epynt range",
-    "Epynt Way"
+    "Llangollen International Eisteddfod",
+    "Llangollen Eisteddfod 1947",
+    "Llangollen Pavilion"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "nhs",
+   "name": "Aneurin Bevan NHS",
+   "wiki": "Aneurin_Bevan",
+   "search": [
+    "Aneurin Bevan",
+    "Aneurin Bevan statue Cardiff",
+    "Tredegar Medical Aid Society",
+    "Bevan memorial stones Waun-y-Pound"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "cwmbran",
+   "name": "Cwmbran new town",
+   "wiki": "Cwmbran",
+   "search": [
+    "Cwmbran town centre",
+    "Cwmbran 1950s",
+    "Cwmbran Tower"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "abbey",
+   "name": "Abbey Works Port Talbot",
+   "wiki": "Port_Talbot_Steelworks",
+   "search": [
+    "Port Talbot steelworks",
+    "Abbey Works Port Talbot",
+    "Margam steelworks"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "allblacks53",
+   "name": "Wales v New Zealand 1953",
+   "wiki": "Wales_national_rugby_union_team",
+   "search": [
+    "Wales rugby 1953",
+    "Cardiff Arms Park 1950s",
+    "Bleddyn Williams",
+    "Ken Jones rugby"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "milkwood",
+   "name": "Under Milk Wood",
+   "wiki": "Under_Milk_Wood",
+   "search": [
+    "Under Milk Wood",
+    "Laugharne Boathouse",
+    "Richard Burton 1950s",
+    "Llareggub"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "capital",
+   "name": "Cardiff capital 1955",
+   "wiki": "Cardiff",
+   "search": [
+    "Cardiff City Hall dome",
+    "Cardiff 1955",
+    "Cardiff Castle clock tower"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "glanclwyd",
+   "name": "Ysgol Glan Clwyd",
+   "wiki": "Ysgol_Glan_Clwyd",
+   "search": [
+    "Ysgol Glan Clwyd",
+    "Ysgol Glan Clwyd St Asaph",
+    "Rhyl 1950s"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "celyn",
+   "name": "Capel Celyn Tryweryn",
+   "wiki": "Capel_Celyn",
+   "search": [
+    "Capel Celyn",
+    "Llyn Celyn",
+    "Capel Celyn memorial chapel",
+    "Cofiwch Dryweryn"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "liverpool",
+   "name": "Tryweryn march Liverpool",
+   "wiki": "Tryweryn",
+   "search": [
+    "Capel Celyn protest Liverpool 1956",
+    "Tryweryn protest",
+    "Gwynfor Evans"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "worldcup58",
+   "name": "Wales 1958 World Cup",
+   "wiki": "1958_FIFA_World_Cup",
+   "search": [
+    "Wales 1958 World Cup",
+    "John Charles",
+    "Ivor Allchurch",
+    "Jack Kelsey"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "games58",
+   "name": "1958 Empire Games Cardiff",
+   "wiki": "1958_British_Empire_and_Commonwealth_Games",
+   "search": [
+    "1958 British Empire and Commonwealth Games",
+    "Cardiff Arms Park 1958",
+    "Maindy Stadium",
+    "Wales Empire Pool"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "flag",
+   "name": "Flag of Wales",
+   "wiki": "Flag_of_Wales",
+   "search": [
+    "Flag of Wales",
+    "Welsh flag flying",
+    "Y Ddraig Goch flag"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "tynged",
+   "name": "Saunders Lewis Tynged yr Iaith",
+   "wiki": "Tynged_yr_Iaith",
+   "search": [
+    "Saunders Lewis",
+    "Saunders Lewis radio 1962",
+    "Trefor and Eileen Beasley"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "trefechan",
+   "name": "Trefechan Bridge Aberystwyth",
+   "wiki": "Cymdeithas_yr_Iaith_Gymraeg",
+   "search": [
+    "Trefechan Bridge",
+    "Cymdeithas yr Iaith protest",
+    "Trefechan bridge plaque"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "mac",
+   "name": "Tryweryn dam construction",
+   "wiki": "Llyn_Celyn",
+   "search": [
+    "Llyn Celyn dam",
+    "Tryweryn dam construction",
+    "Arenig mountains",
+    "Llyn Celyn"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "welshoffice",
+   "name": "Welsh Office",
+   "wiki": "Welsh_Office",
+   "search": [
+    "Jim Griffiths politician",
+    "Welsh Office Cathays Park",
+    "Crown Building Cardiff"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "tomjones",
+   "name": "Tom Jones singer",
+   "wiki": "Tom_Jones_(singer)",
+   "search": [
+    "Tom Jones singer",
+    "Tom Jones 1965",
+    "Treforest",
+    "Tom Jones Pontypridd"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "fwa",
+   "name": "Free Wales Army Llyn Celyn",
+   "wiki": "Free_Wales_Army",
+   "search": [
+    "Free Wales Army",
+    "Cayo Evans",
+    "Llyn Celyn opening 1965"
    ],
    "files": [],
    "n": 8,
