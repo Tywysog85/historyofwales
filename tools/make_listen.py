@@ -26,7 +26,7 @@ every browser plays, at 32 kbit/s mono: clear speech at about 14 MB an hour.
 Keys (GitHub repository secrets, never in the code): AZURE_SPEECH_KEY and AZURE_SPEECH_REGION for Microsoft;
 ELEVENLABS_API_KEY for ElevenLabs. Kokoro and Piper are free and need none.
 """
-import array, glob, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.request, wave
+import array, glob, http.client, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.request, wave
 from xml.sax.saxutils import escape
 
 import fnmatch  # noqa: E402
@@ -253,8 +253,8 @@ class Azure(Engine):
                     time.sleep(10 * (attempt + 1))
                     continue
                 raise SystemExit(f"Azure said {ex.code}: {ex.read()[:300]!r}")
-            except (urllib.error.URLError, TimeoutError):
-                time.sleep(10 * (attempt + 1))
+            except (urllib.error.URLError, TimeoutError, ConnectionError, http.client.HTTPException):
+                time.sleep(10 * (attempt + 1))  # a dropped connection or an answer cut short: ask again
         raise SystemExit("Azure did not answer after 8 tries")
 
     def section(self, parts):
@@ -366,16 +366,24 @@ def main():
         os.makedirs(out, exist_ok=True)
         req = request()
         js = json.loads(subprocess.run([sys.executable, __file__, "plan", str(n)], capture_output=True, text=True, check=True).stdout)["jobs"][k]
+        failed = []
         for xid, lang in js:
             x, key = by_id[xid], req[lang]
             name = f"{xid}-{lang}.m4a"
             t0 = time.time()
-            secs, marks = render(x, lang, key, os.path.join(out, name))
+            try:
+                secs, marks = render(x, lang, key, os.path.join(out, name))
+            except (Exception, SystemExit) as ex:  # noqa: BLE001  one file failing should not stop the rest of the shard
+                print(f"{name}: FAILED: {ex}", flush=True)
+                failed.append(name)
+                continue
             eng, _, _, shown = VOICES[key]
             entry = {"file": name, "release": release_of(x, lang), "secs": round(secs, 1), "marks": [round(m, 2) for m in marks], "hash": L.words_hash(x, lang),
                      "voice": key, "engine": eng, "voice_name": shown, "bitrate": BITRATE, "bytes": os.path.getsize(os.path.join(out, name))}
             json.dump({"id": xid, "lang": lang, **entry}, open(os.path.join(out, f"{xid}-{lang}.json"), "w"), ensure_ascii=False)
             print(f"{name}: {secs / 60:.1f} min of sound in {(time.time() - t0) / 60:.1f} min, {entry['bytes'] / 1e6:.1f} MB", flush=True)
+        if failed:  # the rest are kept; the next run makes these again
+            raise SystemExit(f"{len(failed)} file(s) failed: {', '.join(failed)}")
         return
     if cmd == "merge":
         m = dict(L.MANIFEST)
