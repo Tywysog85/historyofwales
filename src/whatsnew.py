@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "Modern Wales in full, part three: Aberfan, the fast for S4C and the miners who bought Tower",
+     "Y Gymru Fodern yn llawn, rhan tri: Aberfan, yr ympryd dros S4C a’r glowyr a brynodd y Tŵr",
+     "Twenty-three timeline events from 1966 to 1995 now have full pages with pictures and sources: Aberfan and its Tribunal, Gwynfor Evans’s win at Carmarthen, the Welsh Language Acts of 1967 and 1993, the year of the investiture with MAC, the Abergele Martyrs and the Free Wales Army trial, the 1971 Grand Slam and that try in 1973, the counties with Welsh names, Radio Cymru, Gwynfor’s stand for S4C, the miners’ strike, the castles as World Heritage, Bryn Terfel, Colin Jackson’s world record and the miners who bought Tower.",
+     "Mae gan dri digwyddiad ar hugain o’r llinell amser rhwng 1966 a 1995 dudalennau llawn bellach, gyda lluniau a ffynonellau: Aberfan a’i Thribiwnlys, buddugoliaeth Gwynfor Evans yng Nghaerfyrddin, Deddfau’r Iaith Gymraeg 1967 a 1993, blwyddyn yr Arwisgo gyda MAC, Merthyron Abergele ac achos Byddin Rhyddid Cymru, Camp Lawn 1971 a’r cais yna yn 1973, y siroedd ag enwau Cymraeg, Radio Cymru, safiad Gwynfor dros S4C, streic y glowyr, y cestyll yn Dreftadaeth y Byd, Bryn Terfel, record byd Colin Jackson a’r glowyr a brynodd y Tŵr.",
+     "event-that-try.html"),
     ("2026-11-15", "Modern Wales in full, part two: Bevan’s health service, the march to Liverpool and Tynged yr Iaith",
      "Y Gymru Fodern yn llawn, rhan dau: gwasanaeth iechyd Bevan, yr orymdaith i Lerpwl a Tynged yr Iaith",
      "Twenty-three timeline events from 1941 to 1965 now have full pages with pictures and sources: the Swansea Blitz, the first Welsh-medium schools, the Llangollen Eisteddfod, the NHS, Ken Jones’s try against the All Blacks, Under Milk Wood, Cardiff as capital, the 1958 World Cup and Empire Games, the red dragon flag, Trefechan Bridge, the Welsh Office, Tom Jones, and the drowning of Capel Celyn from the march to Liverpool to the opening of Llyn Celyn.",
