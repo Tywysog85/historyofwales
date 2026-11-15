@@ -261,8 +261,8 @@ CITES.update({
         "Rowland_Heylyn"),
     "tu-llanvaches-wiki": _wiki(
         "Llanvaches",
-        "“The first Independent Church in Wales was founded at Llanvaches in 1638 by William Wroth”, with the help of “the leading Dissenter, Henry Jessey”; Wroth and Walter Cradock had left their church posts in 1638 but kept on preaching; the chapel, built “according to the New England pattern”, was finished in 1639, and “The historic meeting at Llanvaches in November 1639 marked the real beginning of Non-conformity in Wales”.",
-        "Sefydlwyd yr Eglwys Annibynnol gyntaf yng Nghymru yn Llanfaches yn 1638 gan William Wroth, gyda help yr Anghydffurfiwr blaenllaw Henry Jessey; roedd Wroth a Walter Cradock wedi gadael eu swyddi eglwysig yn 1638 ond dal ati i bregethu; gorffennwyd y capel, a godwyd ar batrwm Lloegr Newydd, yn 1639, ac roedd y cyfarfod hanesyddol yn Llanfaches ym mis Tachwedd 1639 yn ddechrau gwirioneddol Anghydffurfiaeth yng Nghymru.",
+        "“The first Independent Church in Wales was founded at Llanvaches in 1638 by William Wroth”, rector there since 1617, with the help of “the leading Dissenter, Henry Jessey”; Wroth and Walter Cradock had left their church posts in 1638 but kept on preaching; the chapel, built “according to the New England pattern”, was finished in 1639, and “The historic meeting at Llanvaches in November 1639 marked the real beginning of Non-conformity in Wales”.",
+        "Sefydlwyd yr Eglwys Annibynnol gyntaf yng Nghymru yn Llanfaches yn 1638 gan William Wroth, rheithor yno er 1617, gyda help yr Anghydffurfiwr blaenllaw Henry Jessey; roedd Wroth a Walter Cradock wedi gadael eu swyddi eglwysig yn 1638 ond dal ati i bregethu; gorffennwyd y capel, a godwyd ar batrwm Lloegr Newydd, yn 1639, ac roedd y cyfarfod hanesyddol yn Llanfaches ym mis Tachwedd 1639 yn ddechrau gwirioneddol Anghydffurfiaeth yng Nghymru.",
         "Llanvaches"),
     "tu-stfagans-wiki": _wiki(
         "Battle of St Fagans",
@@ -291,8 +291,8 @@ CITES.update({
         "Rhys_Prichard"),
     "tu-tract-wiki": _wiki(
         "Welsh Tract",
-        "About 1681 Welsh Quakers “met with William Penn to secure a land grant” of some 40,000 acres, to be a county of its own where they could run their affairs in Welsh; the bounds were set in 1687, but by the 1690s the land had been split between counties and the Tract “never gained self-government”; Lower and Upper Merion, Radnor and Haverford are named for places in Wales, as are Gwynedd, Narberth and Bala Cynwyd, and Bryn Mawr took its name in 1869.",
-        "Tua 1681 cyfarfu Crynwyr Cymreig â William Penn i sicrhau grant o tua 40,000 erw, i fod yn sir ar ei phen ei hun lle gallent drin eu materion yn Gymraeg; gosodwyd y ffiniau yn 1687, ond erbyn y 1690au rhannwyd y tir rhwng siroedd ac ni chafodd y Rhandir hunanlywodraeth erioed; enwyd Lower ac Upper Merion, Radnor a Haverford ar ôl lleoedd yng Nghymru, fel Gwynedd, Narberth a Bala Cynwyd, a chafodd Bryn Mawr ei enw yn 1869.",
+        "About 1681 Welsh Quakers “met with William Penn to secure a land grant” of some 40,000 acres, to be a county of its own where they could run their affairs in Welsh; the agreement was dated 1684 and the bounds were set in 1687, but by the 1690s the land had been split between counties and the Tract “never gained self-government”; Lower and Upper Merion, Radnor and Haverford are named for places in Wales, as are Gwynedd, Narberth and Bala Cynwyd, and Bryn Mawr took its name in 1869.",
+        "Tua 1681 cyfarfu Crynwyr Cymreig â William Penn i sicrhau grant o tua 40,000 erw, i fod yn sir ar ei phen ei hun lle gallent drin eu materion yn Gymraeg; dyddiwyd y cytundeb yn 1684 a gosodwyd y ffiniau yn 1687, ond erbyn y 1690au rhannwyd y tir rhwng siroedd ac ni chafodd y Rhandir hunanlywodraeth erioed; enwyd Lower ac Upper Merion, Radnor a Haverford ar ôl lleoedd yng Nghymru, fel Gwynedd, Narberth a Bala Cynwyd, a chafodd Bryn Mawr ei enw yn 1869.",
         "Welsh_Tract"),
 })
 
@@ -1531,7 +1531,7 @@ LONG["The Welsh Tract"] = dict(
         "|| Land | About 40,000 acres",
         "|| Names they left | Merion, Radnor, Haverford, Bryn Mawr",
         "## A Welsh county in America",
-        "The Welsh hoped for a county of their own, ruled in their own language. The agreement was dated 1684 and the bounds of the Tract were set in 1687, but by the 1690s the land had been divided between counties, and in spite of Welsh appeals it never won self-government.[[cite:tu-tract-wiki]]",
+        "The Welsh hoped for a county of their own, ruled in their own language. The agreement was dated 1684 and the bounds of the Tract were set in 1687, but by the 1690s the land had been divided between counties, and it never won self-government.[[cite:tu-tract-wiki]]",
         "!! merion",
         "## Names on the land",
         "But the Welsh names stayed. Lower and Upper Merion, Radnor and Haverford are named for places in Wales, and so are Gwynedd, Narberth and Bala Cynwyd. Bryn Mawr took its Welsh name in 1869.[[cite:tu-tract-wiki]]",
@@ -1543,7 +1543,7 @@ LONG["The Welsh Tract"] = dict(
         "|| Tir | Tua 40,000 erw",
         "|| Enwau a adawsant | Merion, Radnor, Haverford, Bryn Mawr",
         "## Sir Gymreig yn America",
-        "Gobeithiai’r Cymry am sir eu hunain, wedi’i llywodraethu yn eu hiaith eu hunain. Dyddiwyd y cytundeb yn 1684 a gosodwyd ffiniau’r Rhandir yn 1687, ond erbyn y 1690au rhannwyd y tir rhwng siroedd, ac er gwaethaf apeliadau’r Cymry ni chafodd hunanlywodraeth erioed.[[cite:tu-tract-wiki]]",
+        "Gobeithiai’r Cymry am sir eu hunain, wedi’i llywodraethu yn eu hiaith eu hunain. Dyddiwyd y cytundeb yn 1684 a gosodwyd ffiniau’r Rhandir yn 1687, ond erbyn y 1690au rhannwyd y tir rhwng siroedd ac ni chafodd hunanlywodraeth erioed.[[cite:tu-tract-wiki]]",
         "!! merion",
         "## Enwau ar y tir",
         "Ond arhosodd yr enwau Cymraeg. Enwyd Lower ac Upper Merion, Radnor a Haverford ar ôl lleoedd yng Nghymru, a hefyd Gwynedd, Narberth a Bala Cynwyd. Cafodd Bryn Mawr ei enw Cymraeg yn 1869.[[cite:tu-tract-wiki]]",
