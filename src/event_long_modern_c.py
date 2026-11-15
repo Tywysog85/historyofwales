@@ -609,7 +609,7 @@ LONG["The golden era begins"] = dict(
         "## Pedair buddugoliaeth",
         "Curodd Cymru Loegr 22–6 ar 16 Ionawr, yna’r Alban 19–18 yn Murrayfield ar 6 Chwefror, pan drosodd John Taylor gais hwyr Gerald Davies.[[cite:mc-barryjohn-wiki]]",
         "Syrthiodd Iwerddon 23–9 ar 13 Mawrth, gan ddod â’r Goron Driphlyg, a churwyd Ffrainc 9–5 yn Colombes ar 27 Mawrth i ennill y Gamp Lawn.[[cite:mc-barryjohn-wiki]]",
-        "Hon oedd chweched Camp Lawn Cymru erioed, a’r ail dro ar bymtheg iddi ennill y bencampwriaeth ar ei phen ei hun.[[cite:mc-71-wiki]]",
+        "Hon oedd chweched Gamp Lawn Cymru erioed, a’r ail dro ar bymtheg iddi ennill y bencampwriaeth ar ei phen ei hun.[[cite:mc-71-wiki]]",
         "## Y Brenin",
         "Ganed Barry John yng Nghefneithin yn 1945. Ar daith y Llewod i Seland Newydd yr haf hwnnw sgoriodd 191 o bwyntiau, a galwodd papurau Seland Newydd ef yn “The King”, y Brenin. Ymddeolodd yn 1972, yn ddim ond 27 oed.[[cite:mc-barryjohn-wiki]]",
         "!! statue",

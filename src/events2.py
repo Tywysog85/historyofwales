@@ -15,7 +15,7 @@ EVENTS2 = [
   "Wrth i Oes yr Iâ olaf ddod i ben, mae helwyr yn dilyn ceirw coch, elciaid a cheffylau gwyllt yn ôl i ddyffrynnoedd Cymru.", 0, "", "Mesolithic_Britain"),
  ("ancient", -8000, 1, 0, "", "The beadmakers of Nab Head", "Gwneuthurwyr gleiniau Nab Head",
   "On a Pembrokeshire headland, Middle Stone Age people drill hundreds of tiny shale beads, some of the oldest jewellery made in Wales.",
-  "Ar bentir yn Sir Benfro, mae pobl Oes Ganol y Cerrig yn tyllu cannoedd o leiniau sial bychain, rhai o’r gemwaith hynaf a wnaed yng Nghymru.", 0, "", "The_Nab_Head"),
+  "Ar bentir yn Sir Benfro, mae pobl Oes Ganol y Cerrig yn tyllu cannoedd o leiniau siâl bychain, rhai o’r gemwaith hynaf a wnaed yng Nghymru.", 0, "", "The_Nab_Head"),
  ("ancient", -4000, 1, 0, "", "The first farmers", "Y ffermwyr cyntaf",
   "Farming reaches Wales. People clear the forests, keep cattle and sheep, grow wheat and barley, and make the first pottery.",
   "Mae ffermio’n cyrraedd Cymru. Mae pobl yn clirio’r coedwigoedd, yn cadw gwartheg a defaid, yn tyfu gwenith a haidd, ac yn gwneud y crochenwaith cyntaf.", 0, "", "Neolithic_British_Isles"),

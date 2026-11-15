@@ -128,7 +128,7 @@ CITES = {
     "ta-08-wiki": _wiki(
         "2008 Six Nations Championship",
         "Wales won all five matches, 148 points for and 66 against, for their tenth Grand Slam and nineteenth Triple Crown, under the coach Warren Gatland and the captain Ryan Jones; their win at Twickenham was their first there for 20 years; they conceded only two tries, “the tightest ever defence in the Six Nations”; the Grand Slam was sealed against France in Cardiff on 15 March 2008; Shane Williams scored six tries, was Player of the Championship, and against France scored his 41st try for Wales, a new record.",
-        "Enillodd Cymru bob un o’r pum gêm, 148 o bwyntiau o blaid a 66 yn erbyn, am eu degfed Camp Lawn a’u pedwaredd Goron Driphlyg ar bymtheg, dan yr hyfforddwr Warren Gatland a’r capten Ryan Jones; eu buddugoliaeth yn Twickenham oedd y gyntaf yno ers 20 mlynedd; dim ond dau gais a ildiwyd, yr amddiffyn tynnaf erioed yn y Chwe Gwlad; selwyd y Gamp Lawn yn erbyn Ffrainc yng Nghaerdydd ar 15 Mawrth 2008; sgoriodd Shane Williams chwe chais, ef oedd Chwaraewr y Bencampwriaeth, ac yn erbyn Ffrainc sgoriodd ei 41ain cais dros Gymru, record newydd.",
+        "Enillodd Cymru bob un o’r pum gêm, 148 o bwyntiau o blaid a 66 yn erbyn, am eu degfed Gamp Lawn a’u pedwaredd Goron Driphlyg ar bymtheg, dan yr hyfforddwr Warren Gatland a’r capten Ryan Jones; eu buddugoliaeth yn Twickenham oedd y gyntaf yno ers 20 mlynedd; dim ond dau gais a ildiwyd, yr amddiffyn tynnaf erioed yn y Chwe Gwlad; selwyd y Gamp Lawn yn erbyn Ffrainc yng Nghaerdydd ar 15 Mawrth 2008; sgoriodd Shane Williams chwe chais, ef oedd Chwaraewr y Bencampwriaeth, ac yn erbyn Ffrainc sgoriodd ei 41ain cais dros Gymru, record newydd.",
         "2008_Six_Nations_Championship"),
     "ta-ryder-wiki": _wiki(
         "2010 Ryder Cup",
@@ -450,7 +450,7 @@ LONG["Grand Slam"] = dict(
         "Dechreuodd yr ymgyrch gyda buddugoliaeth 11–9 dros Loegr ar 5 Chwefror, y gyntaf yn eu herbyn ers 1999. Curwyd yr Eidal 38–8 yn Rhufain, Ffrainc 24–18 ym Mharis wedi i Gymru ddod o’r tu ôl, a’r Alban 46–22 yn Murrayfield.[[cite:ta-05-nzherald]][[cite:ta-05-wiki]]",
         "!! westgate",
         "## Y diwrnod olaf",
-        "O flaen torf swnllyd o 74,500 yn Stadiwm y Mileniwm, curodd Cymru Iwerddon 32–20, a Stephen Jones yn sgorio 16 pwynt. Hon oedd eu nawfed Camp Lawn, a daeth gyda’u deunawfed Goron Driphlyg.[[cite:ta-05-nzherald]][[cite:ta-05-wiki]]",
+        "O flaen torf swnllyd o 74,500 yn Stadiwm y Mileniwm, curodd Cymru Iwerddon 32–20, a Stephen Jones yn sgorio 16 pwynt. Hon oedd eu nawfed Gamp Lawn, a daeth gyda’u deunawfed Goron Driphlyg.[[cite:ta-05-nzherald]][[cite:ta-05-wiki]]",
         "## Rygbi â dawn",
         "Enillodd tîm Mike Ruddock hi gyda dawn ymosodol, ac yn yr Alban roedd eu hanner cyntaf yn llawn cyflymder a hwyl.[[cite:ta-05-nzherald]]",
     ],
@@ -537,7 +537,7 @@ LONG["The Senedd building opens"] = dict(
         "Roedd y penseiri am gael adeilad y gallai pobl weld i mewn iddo. Mae’r llawr cyntaf a’r ail ar agor i’r cyhoedd, ac o’r oriel gall unrhyw un edrych i lawr i’r Siambr gron lle mae’r aelodau’n trafod.[[cite:ta-seneddbldg-wiki]]",
         "!! inside",
         "## Wedi’i adeiladu i bara",
-        "Uwchben y siambr mae cwfl yn troi gyda’r gwynt i adael awyr iach i mewn. Mae glaw o’r to’n fflysio’r toiledau, pibellau gan metr i lawr yn tynnu ar wres y ddaear, a boeler yn llosgi pren gwastraff.[[cite:ta-seneddbldg-wiki]]",
+        "Uwchben y siambr mae cwfl yn troi gyda’r gwynt i adael awyr iach i mewn. Mae glaw o’r to’n fflysio’r toiledau, pibellau can metr i lawr yn tynnu ar wres y ddaear, a boeler yn llosgi pren gwastraff.[[cite:ta-seneddbldg-wiki]]",
     ],
     refs=[SENEDD_SITE, JOHNES],
 )

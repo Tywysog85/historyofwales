@@ -158,7 +158,7 @@ CITES.update({
     "rv-cymmrod-wiki": _wiki(
         "Honourable Society of Cymmrodorion",
         "Founded in 1751 “by the brothers Lewis and Richard Morris, natives of Anglesey”, as a social, cultural, literary and philanthropic society, a hub for the Welsh in London; Richard Morris was its first president; the name comes from cynfrodorion, the “earliest natives”, the Welsh as heirs of the ancient Britons; it was revived in 1820 and again in 1873; it published Y Cymmrodor and, since 1897, its Transactions; it is still based in London, with two-thirds of its members in Wales.",
-        "Sefydlwyd yn 1751 gan y brodyr Lewis a Richard Morris o Fôn, yn gymdeithas gymdeithasol, ddiwylliannol, lenyddol a dyngarol, canolfan i’r Cymry yn Llundain; Richard Morris oedd ei llywydd cyntaf; daw’r enw o cynfrodorion, y brodorion cyntaf, y Cymry yn etifeddion yr hen Frythoniaid; fe’i hadfywiwyd yn 1820 ac eto yn 1873; cyhoeddodd Y Cymmrodor ac, er 1897, ei Thrafodion; mae’n dal yn Llundain, gyda dwy ran o dair o’i haelodau yng Nghymru.",
+        "Sefydlwyd yn 1751 gan y brodyr Lewis a Richard Morris o Fôn, yn gymdeithas gymdeithasol, ddiwylliannol, lenyddol a dyngarol, canolfan i’r Cymry yn Llundain; Richard Morris oedd ei llywydd cyntaf; daw’r enw o gynfrodorion, y brodorion cyntaf, y Cymry yn etifeddion yr hen Frythoniaid; fe’i hadfywiwyd yn 1820 ac eto yn 1873; cyhoeddodd Y Cymmrodor ac, er 1897, ei Thrafodion; mae’n dal yn Llundain, gyda dwy ran o dair o’i haelodau yng Nghymru.",
         "Honourable_Society_of_Cymmrodorion"),
     "rv-trefeca-wiki": _wiki(
         "Coleg Trefeca",
@@ -251,8 +251,8 @@ CITES.update({
         "John_Evans_(explorer)"),
     "rv-fishguard-wiki": _wiki(
         "Battle of Fishguard",
-        "From 22 to 24 February 1797 a French force of 1,400 men under Colonel William Tate, 600 of them regular soldiers, landed at Carreg Gwastad Point near Fishguard; many of the irregulars deserted and looted the farms around; Lord Cawdor, captain of the Castlemartin Troop of the Pembroke Yeomanry, took overall command and set up his headquarters at the Royal Oak, where French officers came to treat; Tate accepted unconditional surrender and the French laid down their arms at Goodwick; in 1853 the Pembroke Yeomanry were given the battle honour “Fishguard”, the only British Army battle honour for an action on the mainland; the Last Invasion Tapestry, 100 feet long and sewn by 78 volunteers, was made for the bicentenary in 1997; it is often called the “last invasion of mainland Britain”.",
-        "Rhwng 22 a 24 Chwefror 1797 glaniodd llu Ffrengig o 1,400 o wŷr dan y Cyrnol William Tate, 600 ohonynt yn filwyr rheolaidd, ym Mhen Carreg Gwastad ger Abergwaun; ffodd llawer o’r milwyr afreolaidd ac ysbeilio’r ffermydd o gwmpas; cymerodd yr Arglwydd Cawdor, capten Mintai Castell Martin o Iwmyn Penfro, yr arweiniad a gosod ei bencadlys yn y Royal Oak, lle daeth swyddogion Ffrengig i drafod; derbyniodd Tate ildio diamod a gosododd y Ffrancod eu harfau i lawr yn Wdig; yn 1853 rhoddwyd anrhydedd brwydr “Fishguard” i Iwmyn Penfro, yr unig anrhydedd brwydr gan Fyddin Prydain am frwydr ar y tir mawr; gwnaed Tapestri’r Glaniad Olaf, 100 troedfedd o hyd ac wedi’i bwytho gan 78 o wirfoddolwyr, ar gyfer y daucanmlwyddiant yn 1997; fe’i gelwir yn aml yn “last invasion of mainland Britain”.",
+        "From 22 to 24 February 1797 a French force of 1,400 men under Colonel William Tate, 600 of them regular soldiers, landed at Carreg Wastad Point near Fishguard; many of the irregulars deserted and looted the farms around; Lord Cawdor, captain of the Castlemartin Troop of the Pembroke Yeomanry, took overall command and set up his headquarters at the Royal Oak, where French officers came to treat; Tate accepted unconditional surrender and the French laid down their arms at Goodwick; in 1853 the Pembroke Yeomanry were given the battle honour “Fishguard”, the only British Army battle honour for an action on the mainland; the Last Invasion Tapestry, 100 feet long and sewn by 78 volunteers, was made for the bicentenary in 1997; it is often called the “last invasion of mainland Britain”.",
+        "Rhwng 22 a 24 Chwefror 1797 glaniodd llu Ffrengig o 1,400 o wŷr dan y Cyrnol William Tate, 600 ohonynt yn filwyr rheolaidd, ym Mhen Carreg Wastad ger Abergwaun; ffodd llawer o’r milwyr afreolaidd ac ysbeilio’r ffermydd o gwmpas; cymerodd yr Arglwydd Cawdor, capten Mintai Castell Martin o Iwmyn Penfro, yr arweiniad a gosod ei bencadlys yn y Royal Oak, lle daeth swyddogion Ffrengig i drafod; derbyniodd Tate ildio diamod a gosododd y Ffrancod eu harfau i lawr yn Wdig; yn 1853 rhoddwyd anrhydedd brwydr “Fishguard” i Iwmyn Penfro, yr unig anrhydedd brwydr gan Fyddin Prydain am frwydr ar y tir mawr; gwnaed Tapestri’r Glaniad Olaf, 100 troedfedd o hyd ac wedi’i bwytho gan 78 o wirfoddolwyr, ar gyfer y daucanmlwyddiant yn 1997; fe’i gelwir yn aml yn “last invasion of mainland Britain”.",
         "Battle_of_Fishguard"),
     "rv-jemima-wiki": _wiki(
         "Jemima Nicholas",
@@ -1129,7 +1129,7 @@ LONG["The last invasion of Britain"] = dict(
         'oak': fig('Royal Oak Pub, Fishguard, Wales, UK.JPG', 'Donar Reiskoffer', BY3, 'The Royal Oak, Fishguard, where Lord Cawdor had his headquarters', 'Y Royal Oak, Abergwaun, lle bu pencadlys yr Arglwydd Cawdor', 1600, 1200),
     },
     en=[
-        "On 22 February 1797 a French force of 1,400 men landed at Carreg Gwastad Point near Fishguard. Two days later, on 24 February, they laid down their arms at Goodwick. It is often called the “last invasion of mainland Britain”.[[cite:rv-fishguard-wiki]]",
+        "On 22 February 1797 a French force of 1,400 men landed at Carreg Wastad Point near Fishguard. Two days later, on 24 February, they laid down their arms at Goodwick. It is often called the “last invasion of mainland Britain”.[[cite:rv-fishguard-wiki]]",
         "|| Landed | Carreg Gwastad, 22 February 1797",
         "|| Surrendered | Goodwick, 24 February 1797",
         "|| French force | About 1,400 under Colonel William Tate",
@@ -1145,7 +1145,7 @@ LONG["The last invasion of Britain"] = dict(
         "For the two hundredth year, 78 volunteers sewed the Last Invasion Tapestry, 100 feet long.[[cite:rv-fishguard-wiki]]",
     ],
     cy=[
-        "Ar 22 Chwefror 1797 glaniodd llu Ffrengig o 1,400 o wŷr ym Mhen Carreg Gwastad ger Abergwaun. Ddeuddydd yn ddiweddarach, ar 24 Chwefror, gosodasant eu harfau i lawr yn Wdig. Fe’i gelwir yn aml yn oresgyniad olaf tir mawr Prydain.[[cite:rv-fishguard-wiki]]",
+        "Ar 22 Chwefror 1797 glaniodd llu Ffrengig o 1,400 o wŷr ym Mhen Carreg Wastad ger Abergwaun. Ddeuddydd yn ddiweddarach, ar 24 Chwefror, gosodasant eu harfau i lawr yn Wdig. Fe’i gelwir yn aml yn oresgyniad olaf tir mawr Prydain.[[cite:rv-fishguard-wiki]]",
         "|| Glaniodd | Carreg Gwastad, 22 Chwefror 1797",
         "|| Ildiodd | Wdig, 24 Chwefror 1797",
         "|| Llu Ffrengig | Tua 1,400 dan y Cyrnol William Tate",

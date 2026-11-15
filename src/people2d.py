@@ -51,7 +51,7 @@ PEOPLE = [
    "Cyfansoddwr o Benclawdd ar Benrhyn Gŵyr y mae ei offeren The Armed Man yn un o’r gweithiau a berfformir amlaf gan unrhyw gyfansoddwr byw.",
    ["Karl Jenkins was born in Penclawdd in 1944, where his father was the chapel organist. He played jazz and rock with the band Soft Machine before turning to composing, and his Adiemus brought choral music to millions.",
     "His mass for peace, The Armed Man, was first performed in 2000 and has been sung thousands of times in dozens of countries. He has written music for the Senedd, for royal occasions and for Wales, and was knighted in 2015."],
-   ["Ganed Karl Jenkins ym Mhenclawdd yn 1944, lle roedd ei dad yn organydd y capel. Chwaraeodd jazz a roc gyda’r band Soft Machine cyn troi at gyfansoddi, a daeth ei Adiemus â cherddoriaeth gorawl i filiynau.",
+   ["Ganed Karl Jenkins ym Mhenclawdd yn 1944, lle’r oedd ei dad yn organydd y capel. Chwaraeodd jazz a roc gyda’r band Soft Machine cyn troi at gyfansoddi, a daeth ei Adiemus â cherddoriaeth gorawl i filiynau.",
     "Perfformiwyd ei offeren dros heddwch, The Armed Man, gyntaf yn 2000 ac fe’i canwyd filoedd o weithiau mewn dwsinau o wledydd. Mae wedi ysgrifennu cerddoriaeth i’r Senedd, i achlysuron brenhinol ac i Gymru, ac fe’i hurddwyd yn farchog yn 2015."]),
  P("mary-hopkin", "modern", "born 1950", "Mary Hopkin", "Mary Hopkin", "Those were the days", "Those were the days", "Mary_Hopkin", "music",
    "Folk singer from Pontardawe who sang in Welsh before Paul McCartney signed her, and whose ‘Those Were the Days’ topped the charts in 1968.",
