@@ -1,297 +1,301 @@
 {
  "branch": "",
- "out": "_research/ev-modern-b",
+ "out": "_research/ev-modern-c",
  "max": 300,
  "people": [
   {
-   "slug": "blitz",
-   "name": "Swansea Blitz",
-   "wiki": "Swansea_Blitz",
+   "slug": "aberfan",
+   "name": "Aberfan disaster",
+   "wiki": "Aberfan_disaster",
    "search": [
-    "Swansea Blitz 1941",
-    "Swansea bomb damage 1941",
-    "Swansea Castle Street 1941"
+    "Aberfan memorial garden",
+    "Aberfan cemetery arches",
+    "Aberfan 1966"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "courts",
-   "name": "Welsh Courts Act",
-   "wiki": "Welsh_Courts_Act_1942",
+   "slug": "gwynfor",
+   "name": "Gwynfor Evans",
+   "wiki": "Gwynfor_Evans",
    "search": [
-    "Caernarfon Crown Court",
-    "Welsh court 1940s",
-    "Law Courts Cardiff"
+    "Gwynfor Evans",
+    "Gwynfor Evans Carmarthen 1966",
+    "Carmarthen Guildhall"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "dewisant",
-   "name": "Ysgol Gymraeg Dewi Sant Llanelli",
-   "wiki": "Ysgol_Gymraeg_Dewi_Sant,_Llanelli",
+   "slug": "act67",
+   "name": "Welsh Language Act 1967",
+   "wiki": "Welsh_Language_Act_1967",
    "search": [
-    "Ysgol Dewi Sant Llanelli",
-    "Welsh school Llanelli 1947",
-    "Ysgol Gymraeg Aberystwyth 1939"
+    "Cledwyn Hughes",
+    "Welsh language road sign",
+    "bilingual sign Wales"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "llangollen",
-   "name": "Llangollen International Eisteddfod",
-   "wiki": "Llangollen_International_Musical_Eisteddfod",
+   "slug": "tribunal",
+   "name": "Aberfan Tribunal",
+   "wiki": "Aberfan_Disaster_Tribunal",
    "search": [
-    "Llangollen International Eisteddfod",
-    "Llangollen Eisteddfod 1947",
-    "Llangollen Pavilion"
+    "Edmund Davies judge",
+    "Merthyr Vale colliery",
+    "Aberfan tip"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "nhs",
-   "name": "Aneurin Bevan NHS",
-   "wiki": "Aneurin_Bevan",
+   "slug": "temple",
+   "name": "Temple of Peace Cardiff",
+   "wiki": "Temple_of_Peace,_Cardiff",
    "search": [
-    "Aneurin Bevan",
-    "Aneurin Bevan statue Cardiff",
-    "Tredegar Medical Aid Society",
-    "Bevan memorial stones Waun-y-Pound"
+    "Temple of Peace Cardiff",
+    "Temple of Peace and Health Cathays Park"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "cwmbran",
-   "name": "Cwmbran new town",
-   "wiki": "Cwmbran",
+   "slug": "investiture",
+   "name": "Investiture 1969",
+   "wiki": "Investiture_of_Charles,_Prince_of_Wales",
    "search": [
-    "Cwmbran town centre",
-    "Cwmbran 1950s",
-    "Cwmbran Tower"
+    "Investiture 1969 Caernarfon",
+    "Caernarfon Castle Queen Eleanor's Gate",
+    "Investiture dais Caernarfon"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "abbey",
-   "name": "Abbey Works Port Talbot",
-   "wiki": "Port_Talbot_Steelworks",
+   "slug": "abergele",
+   "name": "Abergele",
+   "wiki": "Abergele",
    "search": [
-    "Port Talbot steelworks",
-    "Abbey Works Port Talbot",
-    "Margam steelworks"
+    "Abergele town centre",
+    "Abergele memorial Alwyn Jones George Taylor",
+    "Abergele church"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "allblacks53",
-   "name": "Wales v New Zealand 1953",
-   "wiki": "Wales_national_rugby_union_team",
-   "search": [
-    "Wales rugby 1953",
-    "Cardiff Arms Park 1950s",
-    "Bleddyn Williams",
-    "Ken Jones rugby"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "milkwood",
-   "name": "Under Milk Wood",
-   "wiki": "Under_Milk_Wood",
-   "search": [
-    "Under Milk Wood",
-    "Laugharne Boathouse",
-    "Richard Burton 1950s",
-    "Llareggub"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "capital",
-   "name": "Cardiff capital 1955",
-   "wiki": "Cardiff",
-   "search": [
-    "Cardiff City Hall dome",
-    "Cardiff 1955",
-    "Cardiff Castle clock tower"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "glanclwyd",
-   "name": "Ysgol Glan Clwyd",
-   "wiki": "Ysgol_Glan_Clwyd",
-   "search": [
-    "Ysgol Glan Clwyd",
-    "Ysgol Glan Clwyd St Asaph",
-    "Rhyl 1950s"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "celyn",
-   "name": "Capel Celyn Tryweryn",
-   "wiki": "Capel_Celyn",
-   "search": [
-    "Capel Celyn",
-    "Llyn Celyn",
-    "Capel Celyn memorial chapel",
-    "Cofiwch Dryweryn"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "liverpool",
-   "name": "Tryweryn march Liverpool",
-   "wiki": "Tryweryn",
-   "search": [
-    "Capel Celyn protest Liverpool 1956",
-    "Tryweryn protest",
-    "Gwynfor Evans"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "worldcup58",
-   "name": "Wales 1958 World Cup",
-   "wiki": "1958_FIFA_World_Cup",
-   "search": [
-    "Wales 1958 World Cup",
-    "John Charles",
-    "Ivor Allchurch",
-    "Jack Kelsey"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "games58",
-   "name": "1958 Empire Games Cardiff",
-   "wiki": "1958_British_Empire_and_Commonwealth_Games",
-   "search": [
-    "1958 British Empire and Commonwealth Games",
-    "Cardiff Arms Park 1958",
-    "Maindy Stadium",
-    "Wales Empire Pool"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "flag",
-   "name": "Flag of Wales",
-   "wiki": "Flag_of_Wales",
-   "search": [
-    "Flag of Wales",
-    "Welsh flag flying",
-    "Y Ddraig Goch flag"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "tynged",
-   "name": "Saunders Lewis Tynged yr Iaith",
-   "wiki": "Tynged_yr_Iaith",
-   "search": [
-    "Saunders Lewis",
-    "Saunders Lewis radio 1962",
-    "Trefor and Eileen Beasley"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "trefechan",
-   "name": "Trefechan Bridge Aberystwyth",
-   "wiki": "Cymdeithas_yr_Iaith_Gymraeg",
-   "search": [
-    "Trefechan Bridge",
-    "Cymdeithas yr Iaith protest",
-    "Trefechan bridge plaque"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "mac",
-   "name": "Tryweryn dam construction",
-   "wiki": "Llyn_Celyn",
-   "search": [
-    "Llyn Celyn dam",
-    "Tryweryn dam construction",
-    "Arenig mountains",
-    "Llyn Celyn"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "welshoffice",
-   "name": "Welsh Office",
-   "wiki": "Welsh_Office",
-   "search": [
-    "Jim Griffiths politician",
-    "Welsh Office Cathays Park",
-    "Crown Building Cardiff"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "tomjones",
-   "name": "Tom Jones singer",
-   "wiki": "Tom_Jones_(singer)",
-   "search": [
-    "Tom Jones singer",
-    "Tom Jones 1965",
-    "Treforest",
-    "Tom Jones Pontypridd"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "fwa",
-   "name": "Free Wales Army Llyn Celyn",
+   "slug": "fwatrial",
+   "name": "Free Wales Army trial",
    "wiki": "Free_Wales_Army",
    "search": [
-    "Free Wales Army",
-    "Cayo Evans",
-    "Llyn Celyn opening 1965"
+    "Swansea Guildhall",
+    "Dennis Coslett",
+    "Julian Cayo Evans"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "jenkins",
+   "name": "John Jenkins MAC",
+   "wiki": "John_Barnard_Jenkins",
+   "search": [
+    "Mold Crown Court",
+    "Mold Shire Hall",
+    "Clywedog dam"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "grandslam71",
+   "name": "1971 Grand Slam",
+   "wiki": "1971_Five_Nations_Championship",
+   "search": [
+    "Barry John rugby",
+    "Gareth Edwards statue",
+    "National Stadium Cardiff Arms Park 1970s"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "thattry",
+   "name": "Barbarians 1973",
+   "wiki": "Gareth_Edwards_(rugby_union)",
+   "search": [
+    "Gareth Edwards rugby",
+    "Gareth Edwards statue St David's Centre",
+    "Phil Bennett"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "counties",
+   "name": "Welsh counties 1974",
+   "wiki": "Local_Government_Act_1972",
+   "search": [
+    "Gwynedd county map",
+    "Powys sign",
+    "Dyfed map 1974"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "radiocymru",
+   "name": "Radio Cymru",
+   "wiki": "BBC_Radio_Cymru",
+   "search": [
+    "BBC Radio Cymru",
+    "Broadcasting House Llandaff",
+    "Hywel Gwynfryn"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "devo79",
+   "name": "1979 referendum",
+   "wiki": "1979_Welsh_devolution_referendum",
+   "search": [
+    "1979 devolution referendum Wales",
+    "Wales Act 1978",
+    "Senedd Cardiff Bay"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "fast80",
+   "name": "Gwynfor Evans 1980",
+   "wiki": "Gwynfor_Evans",
+   "search": [
+    "Gwynfor Evans statue",
+    "Pencarreg transmitter",
+    "Cymdeithas yr Iaith S4C protest"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "s4c",
+   "name": "S4C",
+   "wiki": "S4C",
+   "search": [
+    "S4C headquarters Carmarthen Yr Egin",
+    "S4C Parc Ty Glas",
+    "SuperTed"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "strike84",
+   "name": "Miners strike Wales",
+   "wiki": "UK_miners'_strike_(1984–1985)",
+   "search": [
+    "Miners strike 1984 Wales",
+    "Maerdy colliery",
+    "miners banner Wales"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "unesco",
+   "name": "Castles of Edward in Gwynedd",
+   "wiki": "Castles_and_Town_Walls_of_King_Edward_in_Gwynedd",
+   "search": [
+    "Beaumaris Castle aerial",
+    "Harlech Castle",
+    "Conwy town walls"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "curriculum",
+   "name": "Welsh in schools",
+   "wiki": "Welsh_language",
+   "search": [
+    "Welsh medium school classroom",
+    "Ysgol Gymraeg",
+    "Welsh lesson school"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "terfel",
+   "name": "Bryn Terfel",
+   "wiki": "Bryn_Terfel",
+   "search": [
+    "Bryn Terfel",
+    "Pant Glas Gwynedd",
+    "St David's Hall Cardiff"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "act93",
+   "name": "Welsh Language Act 1993",
+   "wiki": "Welsh_Language_Act_1993",
+   "search": [
+    "Welsh Language Board",
+    "bilingual sign Wales Croeso",
+    "Dafydd Wigley"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "jackson",
+   "name": "Colin Jackson",
+   "wiki": "Colin_Jackson",
+   "search": [
+    "Colin Jackson hurdles",
+    "Colin Jackson",
+    "Stuttgart Gottlieb-Daimler-Stadion 1993"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "tower",
+   "name": "Tower Colliery",
+   "wiki": "Tower_Colliery",
+   "search": [
+    "Tower Colliery",
+    "Tower Colliery Hirwaun",
+    "Tyrone O'Sullivan"
    ],
    "files": [],
    "n": 8,
