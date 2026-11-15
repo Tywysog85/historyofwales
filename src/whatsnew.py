@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "The kings of Wales in full: Cyngen, Idwal Foel, Bleddyn ap Cynfyn and Rhys ap Tewdwr",
+     "Brenhinoedd Cymru yn llawn: Cyngen, Idwal Foel, Bleddyn ap Cynfyn a Rhys ap Tewdwr",
+     "Fuller pages for fourteen people of the Age of Kings, from Elisedd of Powys and Bishop Elfoddw to Morgan Hen, Sulien of Llanbadarn, Iestyn ap Gwrgant and Rhys ap Tewdwr, last king of Deheubarth.",
+     "Tudalennau llawnach i bedwar ar ddeg o bobl Oes y Brenhinoedd, o Elisedd o Bowys a’r Esgob Elfoddw i Forgan Hen, Sulien o Lanbadarn, Iestyn ap Gwrgant a Rhys ap Tewdwr, brenin olaf Deheubarth.",
+     "person-rhys-ap-tewdwr.html"),
     ("2026-11-15", "Riothamus, Gwenddolau and the kings of the Old North in full",
      "Riothamus, Gwenddolau a brenhinoedd yr Hen Ogledd yn llawn",
      "Fuller pages for Riothamus, the king who took twelve thousand Britons to Gaul, for Cynfarch, Eliffer and Gwenddolau of the Old North, and for Ysbaddaden and Luned of the tales.",
