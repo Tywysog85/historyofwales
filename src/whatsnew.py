@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "Wales today in full, part one: the Yes vote, the Senedd and a world first for women",
+     "Cymru heddiw yn llawn, rhan un: yr Ie, y Senedd a’r cyntaf yn y byd i fenywod",
+     "Sixteen timeline events from 1997 to 2011 now have full pages with pictures and sources: the Yes vote of 1997 and Aberfan’s money returned, the Government of Wales Act and the first Assembly election, the Millennium Stadium, the first legislature in the world with as many women as men, the Wales Millennium Centre, the Grand Slams of 2005 and 2008, Liverpool’s apology for Tryweryn, the Senedd building, free prescriptions, Pontcysyllte as World Heritage, the Ryder Cup at Newport, law-making powers and Welsh made official.",
+     "Mae gan un ar bymtheg o ddigwyddiadau’r llinell amser rhwng 1997 a 2011 dudalennau llawn bellach, gyda lluniau a ffynonellau: pleidlais Ie 1997 ac arian Aberfan yn cael ei dalu’n ôl, Deddf Llywodraeth Cymru ac etholiad cyntaf y Cynulliad, Stadiwm y Mileniwm, deddfwrfa gyntaf y byd â chymaint o fenywod â dynion, Canolfan Mileniwm Cymru, Campau Llawn 2005 a 2008, ymddiheuriad Lerpwl am Dryweryn, adeilad y Senedd, presgripsiynau am ddim, Pontcysyllte’n Dreftadaeth y Byd, Cwpan Ryder yng Nghasnewydd, pwerau deddfu a statws swyddogol i’r Gymraeg.",
+     "event-yes-to-devolution.html"),
     ("2026-11-15", "Modern Wales in full, part three: Aberfan, the fast for S4C and the miners who bought Tower",
      "Y Gymru Fodern yn llawn, rhan tri: Aberfan, yr ympryd dros S4C a’r glowyr a brynodd y Tŵr",
      "Twenty-three timeline events from 1966 to 1995 now have full pages with pictures and sources: Aberfan and its Tribunal, Gwynfor Evans’s win at Carmarthen, the Welsh Language Acts of 1967 and 1993, the year of the investiture with MAC, the Abergele Martyrs and the Free Wales Army trial, the 1971 Grand Slam and that try in 1973, the counties with Welsh names, Radio Cymru, Gwynfor’s stand for S4C, the miners’ strike, the castles as World Heritage, Bryn Terfel, Colin Jackson’s world record and the miners who bought Tower.",
