@@ -1,158 +1,250 @@
 {
  "branch": "",
- "out": "_research/ev-revival",
+ "out": "_research/ev-industrial-a",
  "max": 300,
  "people": [
   {
-   "slug": "wynne",
-   "name": "Ellis Wynne",
-   "wiki": "Ellis_Wynne",
+   "slug": "maryjones",
+   "name": "Mary Jones",
+   "wiki": "Mary_Jones_and_her_Bible",
    "search": [
-    "Ellis Wynne Lasynys",
-    "Gweledigaetheu y Bardd Cwsc",
-    "Lasynys Fawr"
+    "Mary Jones Bible",
+    "Mary Jones memorial Llanfihangel-y-Pennant",
+    "Tyn-y-ddol"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "lhuyd",
-   "name": "Edward Lhuyd",
-   "wiki": "Edward_Lhuyd",
+   "slug": "owen",
+   "name": "Robert Owen",
+   "wiki": "Robert_Owen",
    "search": [
-    "Edward Lhuyd",
-    "Archaeologia Britannica",
-    "Lloydia serotina"
+    "Robert Owen",
+    "New Lanark",
+    "Robert Owen Newtown statue"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "theophilus",
-   "name": "Theophilus Evans",
-   "wiki": "Theophilus_Evans",
+   "slug": "trevithick",
+   "name": "Richard Trevithick",
+   "wiki": "Richard_Trevithick",
    "search": [
-    "Theophilus Evans",
-    "Drych y Prif Oesoedd",
-    "Llangamarch church"
+    "Trevithick Penydarren locomotive",
+    "Penydarren tramroad",
+    "Trevithick tunnel Merthyr"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "carter",
-   "name": "Isaac Carter",
-   "wiki": "Isaac_Carter",
+   "slug": "pontcysyllte",
+   "name": "Pontcysyllte Aqueduct",
+   "wiki": "Pontcysyllte_Aqueduct",
    "search": [
-    "Isaac Carter printer",
-    "Adpar",
-    "Newcastle Emlyn"
+    "Pontcysyllte Aqueduct",
+    "Pontcysyllte Aqueduct engraving",
+    "Pontcysyllte narrowboat"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "yale",
-   "name": "Elihu Yale",
-   "wiki": "Elihu_Yale",
+   "slug": "mumbles",
+   "name": "Swansea and Mumbles Railway",
+   "wiki": "Swansea_and_Mumbles_Railway",
    "search": [
-    "Elihu Yale",
-    "Elihu Yale tomb Wrexham",
-    "Plas yn Iâl"
+    "Mumbles Railway",
+    "Oystermouth Railway",
+    "Mumbles train"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "barti",
-   "name": "Bartholomew Roberts",
-   "wiki": "Bartholomew_Roberts",
+   "slug": "methodists",
+   "name": "Calvinistic Methodists",
+   "wiki": "Presbyterian_Church_of_Wales",
    "search": [
-    "Bartholomew Roberts",
-    "Barti Ddu",
-    "Little Newcastle Pembrokeshire"
+    "Calvinistic Methodist chapel Wales",
+    "Bala Methodist",
+    "Llandeilo"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "gjones",
-   "name": "Griffith Jones",
-   "wiki": "Griffith_Jones_(priest)",
+   "slug": "seren",
+   "name": "Seren Gomer",
+   "wiki": "Seren_Gomer",
    "search": [
-    "Griffith Jones Llanddowror",
-    "Llanddowror church",
-    "Welch Piety"
+    "Seren Gomer",
+    "Joseph Harris Gomer",
+    "Seren Gomer 1814"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "harris",
-   "name": "Howell Harris",
-   "wiki": "Howell_Harris",
+   "slug": "pembroke",
+   "name": "Pembroke Dock",
+   "wiki": "Pembroke_Dock",
    "search": [
-    "Howell Harris",
-    "Daniel Rowland Llangeitho",
-    "Llangeitho"
+    "Pembroke Dock dockyard",
+    "Pembroke Dock Martello tower",
+    "Pembroke Dockyard"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "pantycelyn",
-   "name": "William Williams Pantycelyn",
-   "wiki": "William_Williams_Pantycelyn",
+   "slug": "ivybush",
+   "name": "Carmarthen eisteddfod 1819",
+   "wiki": "Gorsedd_Cymru",
    "search": [
-    "William Williams Pantycelyn",
-    "Pantycelyn farmhouse",
-    "Williams Pantycelyn memorial chapel Llandovery"
+    "Ivy Bush Carmarthen",
+    "Gorsedd ceremony",
+    "Gorsedd of Bards"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "lmorris",
-   "name": "Lewis Morris",
-   "wiki": "Lewis_Morris",
+   "slug": "paviland",
+   "name": "Red Lady of Paviland",
+   "wiki": "Red_Lady_of_Paviland",
    "search": [
-    "Lewis Morris cartographer",
-    "Plans of harbours bars bays and roads in St George's Channel",
-    "Morris brothers Anglesey"
+    "Paviland cave",
+    "Goat's Hole Paviland",
+    "Red Lady of Paviland"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "cymmrodorion",
-   "name": "Honourable Society of Cymmrodorion",
-   "wiki": "Honourable_Society_of_Cymmrodorion",
+   "slug": "menai",
+   "name": "Menai Suspension Bridge",
+   "wiki": "Menai_Suspension_Bridge",
    "search": [
-    "Cymmrodorion",
-    "Richard Morris Cymmrodorion"
+    "Menai Suspension Bridge",
+    "Menai Bridge 1826",
+    "Menai Suspension Bridge engraving"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "trefeca",
-   "name": "Trefeca",
-   "wiki": "Coleg_Trefeca",
+   "slug": "copper",
+   "name": "Hafod Copperworks",
+   "wiki": "Hafod_Copperworks",
    "search": [
-    "Trefeca",
-    "Coleg Trefeca",
-    "Howell Harris Trefeca"
+    "Hafod Copperworks",
+    "Swansea copper works",
+    "Morfa copperworks"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "rising",
+   "name": "Merthyr Rising",
+   "wiki": "Merthyr_Rising",
+   "search": [
+    "Merthyr Rising",
+    "Dic Penderyn",
+    "Castle Inn Merthyr"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "cguest",
+   "name": "Lady Charlotte Guest",
+   "wiki": "Lady_Charlotte_Guest",
+   "search": [
+    "Lady Charlotte Guest",
+    "Mabinogion Guest",
+    "Charlotte Guest Mabinogion illustration"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "newport",
+   "name": "Newport Rising",
+   "wiki": "Newport_Rising",
+   "search": [
+    "Newport Rising",
+    "Westgate Hotel Newport",
+    "John Frost Chartist"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "bute",
+   "name": "Bute Docks",
+   "wiki": "Bute_Docks",
+   "search": [
+    "Bute West Dock Cardiff",
+    "Bute Docks Cardiff",
+    "2nd Marquess of Bute"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "taffvale",
+   "name": "Taff Vale Railway",
+   "wiki": "Taff_Vale_Railway",
+   "search": [
+    "Taff Vale Railway",
+    "Taff Vale Railway locomotive",
+    "Quakers Yard viaduct"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "grove",
+   "name": "William Robert Grove",
+   "wiki": "William_Robert_Grove",
+   "search": [
+    "William Robert Grove",
+    "Grove cell",
+    "gas voltaic battery"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "rebecca",
+   "name": "Rebecca Riots",
+   "wiki": "Rebecca_Riots",
+   "search": [
+    "Rebecca Riots",
+    "Rebecca rioters",
+    "Efailwen toll gate"
    ],
    "files": [],
    "n": 8,
@@ -164,139 +256,73 @@
    "wiki": "Dowlais_Ironworks",
    "search": [
     "Dowlais Ironworks",
-    "Dowlais stables",
-    "Dowlais iron works"
+    "Dowlais",
+    "Dowlais Guest Keen"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "cyfarthfa",
-   "name": "Cyfarthfa Ironworks",
-   "wiki": "Cyfarthfa_Ironworks",
+   "slug": "bluebooks",
+   "name": "Treachery of the Blue Books",
+   "wiki": "Treachery_of_the_Blue_Books",
    "search": [
-    "Cyfarthfa Ironworks",
-    "Cyfarthfa Castle",
-    "Cyfarthfa blast furnaces"
+    "Brad y Llyfrau Gleision",
+    "Blue Books 1847 Wales",
+    "Welsh Not"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "parys",
-   "name": "Parys Mountain",
-   "wiki": "Parys_Mountain",
+   "slug": "britannia",
+   "name": "Britannia Bridge",
+   "wiki": "Britannia_Bridge",
    "search": [
-    "Parys Mountain",
-    "Mynydd Parys",
-    "Thomas Williams Copper King"
+    "Britannia Bridge",
+    "Britannia Bridge tubular",
+    "Britannia Bridge lions"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "price",
-   "name": "Richard Price",
-   "wiki": "Richard_Price",
+   "slug": "anthem",
+   "name": "Hen Wlad Fy Nhadau",
+   "wiki": "Hen_Wlad_Fy_Nhadau",
    "search": [
-    "Richard Price philosopher",
-    "Richard Price portrait",
-    "Tynton Llangeinor"
+    "Hen Wlad Fy Nhadau",
+    "Evan James James James memorial Ynysangharad",
+    "Hen Wlad Fy Nhadau manuscript"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "hafod",
-   "name": "Hafod Uchtryd",
-   "wiki": "Hafod_Estate",
+   "slug": "wallace",
+   "name": "Alfred Russel Wallace",
+   "wiki": "Alfred_Russel_Wallace",
    "search": [
-    "Hafod Uchtryd",
-    "Hafod estate Ystwyth",
-    "Thomas Johnes Hafod"
+    "Alfred Russel Wallace",
+    "Alfred Russel Wallace Usk",
+    "Wallace Line"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "charles",
-   "name": "Thomas Charles",
-   "wiki": "Thomas_Charles",
+   "slug": "charter",
+   "name": "Royal Charter",
+   "wiki": "Royal_Charter_(ship)",
    "search": [
-    "Thomas Charles Bala",
-    "Thomas Charles statue Bala",
-    "Mary Jones Bible"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "corwen",
-   "name": "Corwen eisteddfod 1789",
-   "wiki": "Owain_Myfyr",
-   "search": [
-    "Owain Myfyr",
-    "Gwyneddigion",
-    "Corwen 1789 eisteddfod"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "gorsedd",
-   "name": "Gorsedd",
-   "wiki": "Gorsedd_Cymru",
-   "search": [
-    "Iolo Morganwg",
-    "Gorsedd Primrose Hill",
-    "Gorsedd stones"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "canal",
-   "name": "Glamorganshire Canal",
-   "wiki": "Glamorganshire_Canal",
-   "search": [
-    "Glamorganshire Canal",
-    "Glamorganshire Canal Cardiff",
-    "Glamorganshire Canal Merthyr"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "jevans",
-   "name": "John Evans",
-   "wiki": "John_Evans_(explorer)",
-   "search": [
-    "John Evans explorer Waunfawr",
-    "Mandan village",
-    "Evans map Missouri"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "fishguard",
-   "name": "Battle of Fishguard",
-   "wiki": "Battle_of_Fishguard",
-   "search": [
-    "Battle of Fishguard",
-    "Jemima Nicholas",
-    "Carregwastad Point",
-    "Royal Oak Fishguard"
+    "Royal Charter ship",
+    "Royal Charter wreck Moelfre",
+    "Royal Charter memorial Llanallgo"
    ],
    "files": [],
    "n": 8,
