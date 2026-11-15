@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "The Age of Saints in full, part three: Cunedda, Taliesin, Aneirin and the Old North",
+     "Oes y Saint yn llawn, rhan tri: Cunedda, Taliesin, Aneirin a’r Hen Ogledd",
+     "Eighteen more people of the Age of Saints now have full pages with sources beside every claim: Cunedda Wledig and his grandson Cadwallon Lawhir, Emrys Wledig, the poets Talhaearn, Taliesin, Aneirin and Llywarch Hen, the Men of the North Pabo, Rhydderch Hael, Owain ab Urien, Mynyddog Mwynfawr, Clydno Eidyn and Cynon, the kings Brochwel Ysgithrog, Cynan Garwyn and Gwrthefyr, and Cadwallon and Cadwaladr Fendigaid of Gwynedd.",
+     "Mae gan ddeunaw arall o bobl Oes y Saint dudalennau llawn bellach gyda ffynonellau wrth bob honiad: Cunedda Wledig a’i ŵyr Cadwallon Lawhir, Emrys Wledig, y beirdd Talhaearn, Taliesin, Aneirin a Llywarch Hen, Gwŷr y Gogledd Pabo, Rhydderch Hael, Owain ab Urien, Mynyddog Mwynfawr, Clydno Eidyn a Chynon, y brenhinoedd Brochwel Ysgithrog, Cynan Garwyn a Gwrthefyr, a Chadwallon a Chadwaladr Fendigaid o Wynedd.",
+     "person-taliesin.html"),
     ("2026-11-15", "The Druids in the words of every ancient writer",
      "Y Derwyddon yng ngeiriau pob hen awdur",
      "The Druids long read now gathers what seventeen writers of Greece and Rome said in praise of the Druids, from Caesar, Strabo and Diodorus to Dio Chrysostom, Clement of Alexandria, Ausonius and Ammianus Marcellinus, each in their own words, with a new section on why the Druids taught in the oak groves.",
