@@ -1,8 +1,10 @@
-"""Long reads read aloud (Ifan, 14 November 2026: "Make the audio sound good, a real person reading the text").
+"""Long reads and pages read aloud (Ifan, 14 November 2026: "Make the audio sound good, a real person reading the text").
 
 Every long read can be listened to in English and in Welsh. The sound is made ahead of time by tools/make_listen.py on
-GitHub (.github/workflows/listen.yml), kept as files on the repository's "listen" release (so the repository itself
-stays small), and copied into the site at listen/<id>-<lang>.m4a when the site is deployed (deploy.yml).
+GitHub (.github/workflows/listen.yml) and kept as files on the repository's releases ("listen" for the long reads,
+"listen-<kind>-<lang>" for pages), so neither the repository nor the website (GitHub Pages: 1 GB at most) holds them.
+Listeners get them through the site's Cloudflare Worker (worker/src/listen.js); see src_of() below.
+Pages (people, places, towns, events, legends) use the same machinery through page_player(), further down.
 
 This module is shared by the build and the tool, so both read exactly the same words:
 - spoken(x, lang): the long read as it is read aloud, in sections (the opening, then one per "## " heading).
@@ -120,9 +122,30 @@ def _mins(s):
     return max(1, int(round(s / 60)))
 
 
-def player(x, e):
-    """The Listen box for one long read, one copy per language (welshpages.split keeps the page's own). e = html escape."""
+RELEASE_URL = "https://github.com/Tywysog85/historyofwales/releases/download/"
+# The sound is not part of the website (GitHub Pages holds 1 GB at most). It stays on the repository's releases and
+# reaches the reader through the site's Cloudflare Worker (worker/src/index.js, /listen/<release>/<file>), which sends
+# it as audio/mp4 with seeking (Range) allowed. deploy.yml gives the build the Worker's address in LISTEN_URL; without
+# it (a build on a computer) the player uses the release's own address, which plays in most browsers.
+LISTEN_URL = os.environ.get("LISTEN_URL", "").strip().rstrip("/")
+LABELS = {"story": ("Listen to this long read", "Gwrando ar yr erthygl hon"),
+          "page": ("Listen to this page", "Gwrando ar y dudalen hon")}
+
+
+def src_of(m):
+    rel = m.get("release") or "listen"
+    if LISTEN_URL:
+        return f'{LISTEN_URL}/{rel}/{m["file"]}?v={m["hash"]}'
+    return f'{RELEASE_URL}{rel}/{m["file"]}'
+
+
+def player(x, e, kind="story"):
+    """The Listen box for one long read or page, one copy per language (welshpages.split keeps the page's own).
+    e = html escape. A recording with no headings in it (most pages) has no section buttons (ls-flat)."""
     got = MANIFEST.get(x["id"], {})
+    if kind == "page":  # a page whose words have changed since it was recorded shows no box until it is read again
+        got = {k: v for k, v in got.items() if v.get("hash") == words_hash(x, k)}
+    lab_en, lab_cy = LABELS[kind]
     out = ""
     for lang in ("en", "cy"):
         m = got.get(lang)
@@ -132,11 +155,12 @@ def player(x, e):
         who = CREDIT.get(m.get("engine", ""), ("", ""))[1 if cy else 0].replace("{name}", m.get("voice_name", ""))
         marks = ",".join(f"{t:.2f}" for t in m.get("marks", []))
         T = (lambda en, c: c if cy else en)
-        out += (f'<div class="listen l-{lang} no-print" lang="{lang}" data-id="{e(x["id"])}" data-src="listen/{e(m["file"])}?v={e(m["hash"])}" '
+        flat = "" if marks else " ls-flat"
+        out += (f'<div class="listen l-{lang}{flat} no-print" lang="{lang}" data-id="{e(x["id"])}" data-kind="{kind}" data-src="{e(src_of(m))}" '
                 f'data-secs="{m["secs"]:.1f}" data-marks="{marks}" data-title="{e(x["cy"] if cy else x["en"])}">'
-                f'<button type="button" class="ls-go" aria-label="{T("Listen to this long read", "Gwrando ar yr erthygl hon")}">'
+                f'<button type="button" class="ls-go" aria-label="{T(lab_en, lab_cy)}">'
                 f'<svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l11-6.5z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>'
-                f'<div class="ls-txt"><b>{T("Listen to this long read", "Gwrando ar yr erthygl hon")}</b>'
+                f'<div class="ls-txt"><b>{T(lab_en, lab_cy)}</b>'
                 f'<small><span class="ls-len">{_mins(m["secs"])} {T("min", "munud")}</span> · {e(who)}</small></div>'
                 f'<button type="button" class="ls-resume" hidden></button>'
                 f'<div class="ls-more" hidden>'
@@ -155,6 +179,33 @@ def player(x, e):
 
 def has_audio(x):
     return bool(MANIFEST.get(x["id"]))
+
+
+# ---------------------------------------------------------------- every other page
+
+PAGES = {}  # "<kind>-<slug>" -> the same fields as a long read, filled in by build.py as it makes each page
+
+
+def add_page(kind, slug, title_en, title_cy, sum_en, sum_cy, pars_en, pars_cy):
+    """Hand the words of one page (person, place, town, event, legend...) to the Listen machinery, in the long reads'
+    codes ("## " heading, "> " quote, "|| " row, "!! " picture). Returns the page as a long read-like dict, for player()."""
+    x = {"id": f"{kind}-{slug}", "kind": kind, "en": title_en, "cy": title_cy, "sumEn": sum_en or "", "sumCy": sum_cy or "",
+         "pEn": [p for p in pars_en if isinstance(p, str)], "pCy": [p for p in pars_cy if isinstance(p, str)]}
+    PAGES[x["id"]] = x
+    return x
+
+
+def page_player(kind, slug, title_en, title_cy, sum_en, sum_cy, pars_en, pars_cy, e):
+    """add_page() and the Listen box in one: nothing until the page has been recorded with its present words."""
+    return player(add_page(kind, slug, title_en, title_cy, sum_en, sum_cy, pars_en, pars_cy), e, kind="page")
+
+
+def dump_pages(path):
+    """The words of every page, for tools/make_listen.py, which cannot run the build's logic itself: the build writes
+    them to _listen/pages.json and the workflow hands that file on."""
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(PAGES, f, ensure_ascii=False, sort_keys=True)
 
 
 CSS = """
@@ -183,6 +234,12 @@ CSS = """
 .listen .ls-ctl svg { width: 1rem; height: 1rem; fill: currentColor }
 .listen .ls-ctl button:hover, .listen .ls-ctl a:hover { border-color: var(--c, var(--gold)) }
 .listen .ls-ctl .ls-dl { margin-left: auto; color: var(--muted) }
+.listen.ls-flat .ls-prev, .listen.ls-flat .ls-next, .listen.ls-flat .ls-sec { display: none }
+/* the Listen button beside Share at the top of the page (made by listen.js) */
+.share-row .ls-top { margin-right: .5rem }
+.share-row .ls-top svg { fill: currentColor }
+.ls-top .i-pause, .ls-top.playing .i-play { display: none }
+.ls-top.playing .i-pause { display: inline }
 .listen.err .ls-txt small::after { content: " · " attr(data-err) }
 /* a small bar at the foot of the screen while the sound plays and the box is out of sight */
 .ls-mini { position: fixed; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom, 0px)); z-index: 25; width: min(34rem, calc(100vw - 32px)); display: flex; align-items: center; gap: .6rem; padding: .4rem .5rem .4rem .4rem; border-radius: 999px; border: 1px solid var(--line); background: rgba(21,26,37,.95); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); color: var(--ink); font-size: .86rem; animation: fade .3s both }

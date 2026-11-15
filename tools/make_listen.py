@@ -1,4 +1,4 @@
-"""Make the spoken versions of the long reads (src/listen.py explains the whole feature).
+"""Make the spoken versions of the long reads and pages (src/listen.py explains the whole feature).
 
 Runs on GitHub (.github/workflows/listen.yml): Hugging Face, Microsoft and ElevenLabs cannot be reached from Claude's
 cloud computer. The words come from src/listen.py's spoken(), so the sound always matches the page.
@@ -11,7 +11,10 @@ cloud computer. The words come from src/listen.py's spoken(), so the sound alway
 
 Which voice reads each language, and what to make, is set in tools/listen_request.json:
     "en" / "cy":  a key of VOICES below, e.g. "azure:en-GB-RyanNeural" or "piper:gwryw-gogledd-pro"
-    "only":       long-read ids to make again even if nothing changed ([] = only the new and the changed ones)
+    "only":       long-read or page ids to make again even if nothing changed ([] = only the new and the changed ones)
+    "pages":      which pages are read aloud, as patterns: ["event-*", "person-iolo-morganwg"]. Their words come from
+                  _listen/pages.json, which the build writes (LISTEN_PAGES_ONLY=1 python3 build.py makes only that).
+                  Each kind and language has its own release (listen-person-en ...), as a release holds 1000 files.
     "redo":       true makes every file again (after changing the voice)
     "sample":     {"id": "glyndwr", "sections": 2, "voices": [...]} for listening tests, or null
 
@@ -26,6 +29,8 @@ ELEVENLABS_API_KEY for ElevenLabs. Kokoro and Piper are free and need none.
 import array, glob, json, os, re, subprocess, sys, tempfile, time, urllib.error, urllib.request, wave
 from xml.sax.saxutils import escape
 
+import fnmatch  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
 import features as F  # noqa: E402
@@ -34,6 +39,27 @@ sys.path.insert(0, os.path.join(ROOT, "tools"))
 import welsh_words as WW  # noqa: E402
 
 _CY = set()
+PAGES_PATH = os.path.join(ROOT, "_listen", "pages.json")
+try:
+    PAGES = json.load(open(PAGES_PATH, encoding="utf-8"))
+except FileNotFoundError:
+    PAGES = None  # not built: pages are left alone (never dropped from the manifest)
+
+
+def everything():
+    """id -> the long read or page, as spoken() takes it."""
+    out = {x["id"]: x for x in F.STORIES}
+    out.update(PAGES or {})
+    return out
+
+
+def release_of(x, lang):
+    return f'listen-{x["kind"]}-{lang}' if x.get("kind") else "listen"
+
+
+def wanted_pages():
+    pats = request().get("pages") or []
+    return [k for k in sorted(PAGES or {}) if any(fnmatch.fnmatchcase(k, p) for p in pats)]
 
 
 def cy_words():
@@ -305,8 +331,8 @@ def render(x, lang, key, out_path, sections=None):
 
 def jobs():
     """Every (id, lang) whose file is missing, out of date, read by another voice, or asked for again."""
-    req, out = request(), []
-    for x in F.STORIES:
+    req, out, by_id = request(), [], everything()
+    for x in list(F.STORIES) + [by_id[k] for k in wanted_pages()]:
         for lang in ("en", "cy"):
             key = req.get(lang)
             if not key:
@@ -320,7 +346,7 @@ def jobs():
 
 def main():
     cmd = sys.argv[1] if len(sys.argv) > 1 else ""
-    by_id = {x["id"]: x for x in F.STORIES}
+    by_id = everything()
     if cmd == "script":
         for s in L.spoken(by_id[sys.argv[2]], sys.argv[3]):
             print("\n".join(f"[{k}] {t}" for k, t in s["parts"]), end="\n\n")
@@ -346,7 +372,7 @@ def main():
             t0 = time.time()
             secs, marks = render(x, lang, key, os.path.join(out, name))
             eng, _, _, shown = VOICES[key]
-            entry = {"file": name, "secs": round(secs, 1), "marks": [round(m, 2) for m in marks], "hash": L.words_hash(x, lang),
+            entry = {"file": name, "release": release_of(x, lang), "secs": round(secs, 1), "marks": [round(m, 2) for m in marks], "hash": L.words_hash(x, lang),
                      "voice": key, "engine": eng, "voice_name": shown, "bitrate": BITRATE, "bytes": os.path.getsize(os.path.join(out, name))}
             json.dump({"id": xid, "lang": lang, **entry}, open(os.path.join(out, f"{xid}-{lang}.json"), "w"), ensure_ascii=False)
             print(f"{name}: {secs / 60:.1f} min of sound in {(time.time() - t0) / 60:.1f} min, {entry['bytes'] / 1e6:.1f} MB", flush=True)
@@ -356,11 +382,12 @@ def main():
         for p in sorted(glob.glob(os.path.join(sys.argv[2], "*.json"))):
             j = json.load(open(p, encoding="utf-8"))
             m.setdefault(j.pop("id"), {})[j.pop("lang")] = j
-        m = {k: m[k] for k in sorted(m) if k in by_id}  # long reads that no longer exist drop out
+        # long reads and pages that no longer exist drop out (pages only when the build's list of them is here)
+        m = {k: m[k] for k in sorted(m) if k in by_id or (PAGES is None and any(v.get("release") for v in m[k].values()))}
         with open(L.MANIFEST_PATH, "w", encoding="utf-8") as f:
             json.dump(m, f, ensure_ascii=False, indent=1)
             f.write("\n")
-        print(f"src/listen.json: {sum(len(v) for v in m.values())} files for {len(m)} long reads")
+        print(f"src/listen.json: {sum(len(v) for v in m.values())} files for {len(m)} long reads and pages")
         return
     if cmd == "sample":
         out = sys.argv[2]
