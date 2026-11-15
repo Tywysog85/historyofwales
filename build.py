@@ -94,6 +94,11 @@ for _t, _x in EVL.LONG.items():  # each written-up event has its own reading lis
         PX.PAGE.setdefault(_h, "c:" + _f[0] + (("@" + _x["top_at"]) if _x.get("top_at") else ""))
     elif _top:
         PX.PAGE.setdefault(_h, _top)
+import person_long as PRL  # noqa: E402  (the fuller person pages: src/person_long.py)
+PRL.check(D.PEOPLE)
+for _k, _x in PRL.LONG.items():  # each written-up person has their own reading list
+    if _x.get("refs"):
+        REF2.PAGES[f"person-{_k}"] = dict(dwb=list(_x.get("dwb", [])), items=list(_x["refs"]))
 for _ev in D.EVENTS:  # any other event page shows its own place's picture at the top, not the stock picture of its age
     if _ev[10] and "place-" + _ev[10] in GP.GALLERY:
         PX.PAGE.setdefault(EP.href(_ev), "g:place-" + _ev[10])
@@ -1056,6 +1061,9 @@ def person_page(p):
     slug, eid = p[0], p[1]
     era = ERA[eid]
     long_en, long_cy = L.PEOPLE_LONG.get(slug) or D.PEOPLE_EXTRA_LONG[slug]
+    full = PRL.LONG.get(slug)  # the fuller telling (src/person_long_*.py) takes the place of the short one, sound and all
+    if full:
+        long_en, long_cy = full["en"], full["cy"]
     related = [ev for ev in D.EVENTS if p[3] in ev[7] or p[3] in ev[5] or (slug == "dewi-sant" and "Dewi" in ev[7])]
     same = [x for x in D.PEOPLE if x[1] == eid and x[0] != slug][:4]
     idx = D.PEOPLE.index(p)
@@ -1069,6 +1077,11 @@ def person_page(p):
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
     coded = any(a.startswith(("## ", "> ", "|| ")) for a in long_en)
     body = prose_bi(long_en, long_cy, cls="story prose") if coded else paras(long_en, long_cy)
+    if full:  # laid out like a long read
+        x = dict(id=f"person-{slug}", pEn=full["en"], pCy=full["cy"], figs=full.get("figs") or {}, mins=PRL.minutes(full))
+        ids = head_ids(x)
+        body = (f'<p class="byline ev-mins"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span></p>'
+                + story_toc(x, ids, ("On this page", "Ar y dudalen hon")) + story_body(x, ids))
     listen = LSN.page_player("person", slug, p[3], p[4], p[7], p[8], long_en, long_cy, e)   # nothing until it is recorded
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
             + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait", "person-" + slug) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
@@ -1537,6 +1550,9 @@ _EV_SHELF = dict(ancient="britons", britons="britons", roman="britons", saints="
 for _ev in D.EVENTS:  # the reading lists of the fuller event pages (src/event_long.py) go on the shelf of their age
     if _ev[5] in EVL.LONG and EVL.LONG[_ev[5]].get("refs"):
         next(g for g in SHELF if g[0] == _EV_SHELF.get(_ev[0], "start"))[3].append(EP.href(_ev)[:-5])
+for _p in D.PEOPLE:  # and so do those of the fuller person pages (src/person_long.py)
+    if _p[0] in PRL.LONG and PRL.LONG[_p[0]].get("refs"):
+        next(g for g in SHELF if g[0] == _EV_SHELF.get(_p[1], "start"))[3].append(f"person-{_p[0]}")
 SHELF_ORDER = ["start", "britons", "kings", "saints", "law", "princes", "tudor", "industry", "modern", "lit", "lang", "life"]  # the order on the page: by period, then the themes
 
 
@@ -1558,6 +1574,7 @@ def _shelf_pages():
     out += [(g, "kings.html", "Kings and princes of Wales", "Brenhinoedd a thywysogion Cymru") for g in sorted(set(REF2.KINGS_GROUP.values()))]
     out.append(("saints-llydaw", "saints-llydaw.html", "Saints of Brittany", "Seintiau Llydaw"))
     out += [(EP.href(ev)[:-5], EP.href(ev), ev[5], ev[6]) for ev in D.EVENTS if ev[5] in EVL.LONG and EVL.LONG[ev[5]].get("refs")]
+    out += [(f"person-{p[0]}", f"person-{p[0]}.html", p[3], p[4]) for p in D.PEOPLE if p[0] in PRL.LONG and PRL.LONG[p[0]].get("refs")]
     return out
 
 

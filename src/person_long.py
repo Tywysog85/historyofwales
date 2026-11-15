@@ -1,0 +1,59 @@
+"""Fuller person pages (Ifan, 15 November 2026: "I'd like all pages expanded"), the way the timeline events were.
+
+Each age has its own file, person_long_<age>.py, holding:
+
+  LONG[person id, as in data.py] = dict(
+      en=[...], cy=[...],        the text, in the long-read codes: "## heading", "> quote | source", "|| left | right",
+                                  "!! key" for a picture, [[cite:key]] after a full stop (src/cites.py)
+      figs={key: (Commons file, maker, licence, licence link, caption EN, caption CY, width, height)},   optional
+      refs=[reading-list items in the src/refs.py format],   the "Further reading and references" at the foot
+      dwb=[person ids])          optional: Dictionary of Welsh Biography links in the reading list
+  CITES = {key: dict(...)}       the sources for the chips, in the src/cites.py format
+
+When a person is written up here, build.py's person_page() shows this text, laid out like a long read (contents list
+when there are four or more headings, linkable headings, pictures with credits, a reading time), in place of the
+short text from src/long.py or data.py. The person's portrait stays at the top. The sound of the page (src/listen.py)
+reads this text too.
+"""
+import importlib
+
+AGES = ["ancient", "britons", "roman", "saints", "kings", "medieval", "glyndwr", "tudor", "revival", "industrial", "modern", "today"]
+FILES = []
+for _a in AGES:  # person_long_<age>.py, and person_long_<age>_b.py and so on for a big age
+    for _s in ("", "_b", "_c", "_d", "_e", "_f"):
+        try:
+            FILES.append(importlib.import_module(f"person_long_{_a}{_s}"))
+        except ModuleNotFoundError as _err:
+            if _err.name != f"person_long_{_a}{_s}":
+                raise
+
+LONG, CITES = {}, {}
+for _m in FILES:
+    for _k, _v in _m.LONG.items():
+        if _k in LONG:
+            raise SystemExit(f"src/person_long: the person '{_k}' is written up twice")
+        LONG[_k] = _v
+    for _k, _v in getattr(_m, "CITES", {}).items():
+        if _k in CITES:
+            raise SystemExit(f"src/person_long: source key '{_k}' is used twice")
+        CITES[_k] = _v
+
+
+def check(people):
+    """Stop the build if a write-up names a person who is not on the site, or the two languages do not pair up."""
+    ids = {p[0] for p in people}
+    bad = [k for k in LONG if k not in ids]
+    if bad:
+        raise SystemExit("src/person_long: these people are not in data.py: " + ", ".join(bad))
+    for k, x in LONG.items():
+        he = [a for a in x["en"] if a.startswith("## ")]
+        hc = [a for a in x["cy"] if a.startswith("## ")]
+        fe = [a for a in x["en"] if a.startswith("!! ")]
+        fc = [a for a in x["cy"] if a.startswith("!! ")]
+        if len(he) != len(hc) or fe != fc:
+            raise SystemExit(f"src/person_long: '{k}': the English and Welsh must have the same headings and pictures in the same order")
+
+
+def minutes(x):
+    words = sum(len(a.split()) for a in x["en"] if not a.startswith("!! "))
+    return max(1, round(words / 220))
