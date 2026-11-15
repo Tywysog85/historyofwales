@@ -1,0 +1,33 @@
+name: Check the Worker sends the sound
+
+# Asks the site's Cloudflare Worker for a piece of one long read and one page recording (worker/src/listen.js) and
+# shows what came back. Run it from the Actions tab, or by pushing a change to this file on a claude/ branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/listen-worker-check.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          w=https://historyofwales-quiz.historyofwales.workers.dev/listen
+          for f in $(python3 -c "
+          import json
+          m = json.load(open('src/listen.json'))
+          seen = set()
+          for k, v in sorted(m.items()):
+              for lang, e in v.items():
+                  r = e.get('release', 'listen')
+                  if r not in seen:
+                      seen.add(r); print(r + '/' + e['file'])
+          "); do
+            echo "$f: $(curl -s -o /dev/null -r 1000-1999 -w '%{http_code} %{content_type} %{size_download} bytes' "$w/$f")"
+          done
+          echo "download: $(curl -sI "$w/listen/aberfan-cy.m4a?dl=1" | grep -i '^content-disposition' | tr -d '\r')"

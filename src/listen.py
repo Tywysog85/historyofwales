@@ -14,7 +14,7 @@ This module is shared by the build and the tool, so both read exactly the same w
 - player(x): the Listen box under the byline (nothing at all for a long read that has no sound yet).
 The player itself is src/static/listen.js; it loads no sound until the reader presses Play.
 """
-import hashlib, html, json, os, re
+import difflib, hashlib, html, json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MANIFEST_PATH = os.path.join(HERE, "listen.json")
@@ -100,7 +100,43 @@ def spoken(x, lang):
         else:
             secs[-1]["parts"].append(("para", clean(p, lang)))
     secs[-1]["parts"].append(("end", "Diolch am wrando ar Hanes Cymru." if cy else "Thank you for listening to History of Wales."))
+    for sec in secs:
+        sec["parts"] = _no_echo(sec["parts"])
     return secs
+
+
+def _bare(t):
+    return " ".join(re.findall(r"[^\W_]+", t.lower()))
+
+
+def _echoed(q, paras):
+    """True when the whole quote (three words or more), or at least half of it (six words or more), was just read word
+    for word in a paragraph of the same section."""
+    for p in paras:
+        m = difflib.SequenceMatcher(None, q, p, autojunk=False).find_longest_match(0, len(q), 0, len(p))
+        if (m.size == len(q) and m.size >= 3) or (m.size >= 6 and m.size * 2 >= len(q)):
+            return True
+    return False
+
+
+def _no_echo(parts):
+    """A pull-quote that mostly repeats words already read in its section (the page shows the line in the text and again as
+    a big quote) is read once only: the quote and its source line are left out (Ifan, 15 Nov 2026: "this is repeated
+    twice in a row")."""
+    paras = [_bare(t).split() for k, t in parts if k in ("para", "row")]
+    out, skip_cite = [], False
+    for k, t in parts:
+        if k == "quote":
+            skip_cite = _echoed(_bare(t).split(), paras)
+            if skip_cite:
+                continue
+        elif k == "cite" and skip_cite:
+            skip_cite = False
+            continue
+        else:
+            skip_cite = False
+        out.append((k, t))
+    return out
 
 
 def words_hash(x, lang):
