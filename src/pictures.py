@@ -47,6 +47,8 @@ PAGE = {
     "firsts.html": "g:place-pontcysyllte",
     # The Druids long read (src/druids.py)
     "story-druids.html": "g:druid-teaching@50% 30%",
+    # The standing stones of Wales long read (src/stones.py)
+    "story-stones.html": "c:Carew Cross - geograph.org.uk - 6878650.jpg@50% 30%",
     # the princes of Powys and Deheubarth (src/princes4.py)
     "person-gwenwynwyn.html": "g:cast-powis",
     "person-madog-ap-gruffudd-maelor.html": "g:holy-valle-crucis",
@@ -325,6 +327,9 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # the standing stones of Wales (src/stones.py)
+    "Carew Cross - geograph.org.uk - 6878650.jpg": ("Michael Garlick", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
+           "The Carew Cross, raised for Maredudd ab Edwin, king of Deheubarth", "Croes Caeriw, a godwyd i Faredudd ab Edwin, brenin Deheubarth"),
     # the Britons in Brittany (src/brittany.py)
     "Abbaye de Landévennec.jpg": ("Rolf Krahl", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0",
            "The ruins of the abbey of Landévennec, founded by Gwenole", "Adfeilion abaty Landevenneg, a sefydlwyd gan Gwenole"),

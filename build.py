@@ -78,6 +78,8 @@ REF.REFS.update(HO.REFS)
 import druids as DRU  # noqa: E402  (the Druids long read: reading list)
 import related as REL  # noqa: E402  (related reading at the end of every long read)
 REF.REFS.update(DRU.REFS)
+import stones as ST  # noqa: E402  (the standing stones long read: map pins, reading list)
+REF.REFS.update(ST.REFS)
 import oldbooks as OB  # noqa: E402  (the old books of Wales: a page for every book, book-<id>.html)
 REF2.PAGES.update(OB.REFS)
 REF2.PAGES.update(AG12.refs(REF2))  # reading lists for the twelve ages (src/ages12.py)
@@ -912,6 +914,63 @@ def pin_map(places, pre, label):
     return f'<div class="ar-grid"><div class="ar-mapbox">{svg}</div><ol class="ar-list">{items}</ol></div>'
 
 
+OGHAM = [("B", "L", "V", "S", "N"), ("H", "D", "T", "C", "Q"), ("M", "G", "NG", "Z", "R"), ("A", "O", "U", "E", "I")]
+
+
+def ogham_strokes(fam, k, x, y):
+    """The strokes of one ogham letter drawn on a level line at height y, from x: family fam (0 to 3), k strokes (1 to 5).
+    Read as on a stone turned on its side: the first family below the line, the second above, the third across it,
+    the vowels short notches on it. The same drawing as in OGHAM_JS."""
+    out = ""
+    for n in range(k):
+        px = x + n * 7
+        a = {0: (px, y, px, y + 22), 1: (px, y - 22, px, y), 2: (px - 6, y + 22, px + 6, y - 22), 3: (px, y - 6, px, y + 6)}[fam]
+        out += f'<line x1="{a[0]}" y1="{a[1]}" x2="{a[2]}" y2="{a[3]}"/>'
+    return out
+
+
+def ogham_key():
+    """'!! ogham-key' in the standing stones long read (src/stones.py): the twenty letters in their four families."""
+    rows = ""
+    for f, fam in enumerate(OGHAM):
+        y = 34 + f * 84
+        rows += f'<line class="og-stem" x1="8" y1="{y}" x2="432" y2="{y}"/>'
+        for i, L in enumerate(fam):
+            x0 = 40 + i * 84
+            w = i * 7
+            rows += ogham_strokes(f, i + 1, x0 + 14 - w // 2, y)
+            rows += f'<text x="{x0 + 14}" y="{y + 46}">{L}</text>'
+    label = "The ogham alphabet / Yr wyddor ogam"
+    return (f'<figure class="og-fig"><svg class="og-key" viewBox="0 0 440 352" role="img" aria-label="{e(label)}">{rows}</svg>'
+            f'<figcaption>{bi("The twenty letters of ogham in their four families: B, H, M and A. Here the edge of the stone lies level; on a stone the letters climb the edge from the bottom.", "Ugain llythyren ogam yn eu pedwar teulu: B, H, M ac A. Yma mae ymyl y garreg yn wastad; ar garreg mae’r llythrennau’n dringo’r ymyl o’r gwaelod.")}</figcaption></figure>')
+
+
+OGHAM_JS = r"""<script>(function(){if(window.__og)return;window.__og=1;
+var F=[["b","l","v","s","n"],["h","d","t","c","q"],["m","g","ng","z","r"],["a","o","u","e","i"]],M={p:"b",k:"c",w:"v",f:"v",y:"i",j:"i",x:"cs"};
+function find(l){for(var f=0;f<4;f++){var k=F[f].indexOf(l);if(k>=0)return[f,k+1]}return null}
+function list(t){t=t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");var o=[];for(var i=0;i<t.length;i++){var c=t[i];
+if(c==="n"&&t[i+1]==="g"){o.push("ng");i++;continue}if(/[\s\-]/.test(c)){if(o.length&&o[o.length-1]!==" ")o.push(" ");continue}
+c=M[c]||c;for(var j=0;j<c.length;j++)if(find(c[j]))o.push(c[j])}return o}
+function draw(box){var inp=box.querySelector(".og-in"),svg=box.querySelector(".og-out"),say=box.querySelector(".og-say"),l=list(inp.value).slice(0,30),x=14,y=48,s="",t="",said=[];
+l.forEach(function(L){if(L===" "){x+=16;said.push(" ");return}var p=find(L),f=p[0],k=p[1],w=(k-1)*7;
+for(var n=0;n<k;n++){var px=x+n*7,a=f===0?[px,y,px,y+22]:f===1?[px,y-22,px,y]:f===2?[px-6,y+22,px+6,y-22]:[px,y-6,px,y+6];
+s+='<line x1="'+a[0]+'" y1="'+a[1]+'" x2="'+a[2]+'" y2="'+a[3]+'"/>'}
+t+='<text x="'+(x+w/2)+'" y="'+(y+46)+'">'+L.toUpperCase()+'</text>';said.push(L.toUpperCase());x+=w+20});
+var W=Math.max(x,60);svg.setAttribute("viewBox","0 0 "+W+" 104");svg.setAttribute("width",Math.min(W*1.7,760));
+svg.innerHTML='<line class="og-stem" x1="4" y1="'+y+'" x2="'+(W-4)+'" y2="'+y+'"/>'+s+t;say.textContent=said.join("").trim()}
+document.querySelectorAll(".og-box").forEach(function(b){var i=b.querySelector(".og-in");i.addEventListener("input",function(){draw(b)});draw(b)})})()</script>"""
+
+
+def ogham_name():
+    """'!! ogham-name' in the standing stones long read: type a name and see it in ogham (OGHAM_JS draws it)."""
+    return (f'<figure class="og-box"><label class="og-lab"><b>{bi("Write your name in ogham", "Ysgrifennwch eich enw mewn ogam")}</b>'
+            f'<input class="og-in" type="text" value="Cymru" maxlength="30" autocomplete="off" spellcheck="false"></label>'
+            f'<svg class="og-out" viewBox="0 0 200 104" role="img" aria-label="Ogham / Ogam"></svg>'
+            f'<figcaption>{bi("Spelt in ogham as", "Wedi’i sillafu mewn ogam fel")} <b class="og-say"></b>. '
+            f'{bi("Ogham has no P, K, W, F, Y, J or X, so they take the nearest letter: P becomes B, K becomes C, W and F become V, Y and J become I, and X becomes CS. NG is one letter.", "Nid oes gan ogam P, K, W, F, Y, J nac X, felly maent yn cymryd y llythyren agosaf: daw P yn B, K yn C, W ac F yn V, Y a J yn I, ac X yn CS. Un llythyren yw NG.")}'
+            f'</figcaption>{OGHAM_JS}</figure>')
+
+
 north_geo = json.loads(read("geo", "north.json"))  # northern Britain and Wales, from Natural Earth (tools/north_map.py)
 ROUTE_COL = ["#e8b33a", "#7fb8e6", "#8fd18a"]  # the three journeys south on the map of the Old North
 
@@ -1533,7 +1592,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "caradog", "macsen"]),
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "wilson-blackett", "unconquered"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
-    ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "topic-faith"]),
+    ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "documents", "topic-war", "nest", "rhys"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival"]),
@@ -1818,6 +1877,9 @@ def story_page(x, i):
     after = ""  # a section between the article and the pictures
     if x["id"] == "hen-ogledd":  # the map of the Old North goes at '!! map' in the text, its list of places after the article
         x["figs"]["map"], after = north_map()
+    if x["id"] == "stones":  # the map of the stones, the ogham alphabet and the name box (src/stones.py)
+        x["figs"].update({"map": pin_map(ST.PINS, "st", "Map of the standing stones of Wales / Map o feini hirion Cymru"),
+                          "ogham-key": ogham_key(), "ogham-name": ogham_name()})
     if x["id"] == "welsh-revival":  # the census chart goes at '!! chart' in the text (revival_chart())
         x["figs"]["chart"] = revival_chart()
     others = related_ids(x)

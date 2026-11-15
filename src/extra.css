@@ -193,3 +193,16 @@ a.chip { text-decoration: none; color: inherit }
 .fact-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 }
 .fact-actions .chip.solid { background: var(--dragon); border-color: var(--dragon); color: #1a0d0c; font-weight: 600; text-decoration: none }
 .fact-actions .chip.solid:hover { background: #ff8178 }
+
+/* the ogham alphabet and the "write your name in ogham" box (standing stones long read, ogham_key() in build.py) */
+.prose figure.og-fig, .prose figure.og-box { margin: 1.8rem 0; padding: 1.1rem 1.1rem .9rem; border-radius: 14px; background: var(--card); border: 1px solid rgba(255,255,255,.08) }
+.og-key, .og-out { display: block; max-width: 100%; height: auto; margin: 0 auto; stroke: var(--gold); stroke-width: 2.6; stroke-linecap: round }
+.og-key { width: 100%; max-width: 30rem }
+.og-key .og-stem, .og-out .og-stem { stroke: currentColor; stroke-width: 1.6; opacity: .55 }
+.og-key text, .og-out text { fill: currentColor; stroke: none; font: 600 15px/1 inherit; text-anchor: middle }
+.og-lab { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem .9rem; margin-bottom: .9rem }
+.og-in { flex: 1 1 12rem; min-height: 44px; padding: .5rem .8rem; border-radius: 10px; border: 1px solid rgba(255,255,255,.22); background: rgba(0,0,0,.25); color: inherit; font: inherit; font-size: 1.1rem }
+.og-in:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px }
+.og-out { overflow: visible; margin-block: .4rem .8rem }
+.og-say { color: var(--gold); letter-spacing: .06em }
+.og-fig figcaption, .og-box figcaption { margin-top: .6rem; line-height: 1.45; font-size: .92rem }
