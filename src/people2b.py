@@ -158,7 +158,7 @@ PEOPLE = [
     "On 29 December 1888 he exposed a plate on the Andromeda nebula for four hours and revealed, for the first time, its spiral arms. We now know it as a whole galaxy, two and a half million light years away. His Photographs of Stars, Star-clusters and Nebulae won him the gold medal of the Royal Astronomical Society."],
    ["Ganed Isaac Roberts yn y Groes ger Dinbych a symudodd i Lerpwl, lle gwnaeth ei ffortiwn yn adeiladydd. Gwariodd hi ar seryddiaeth, yn adeiladu telesgopau ac yn arloesi â ffotograffiaeth amlygiad hir o awyr y nos.",
     "Ar 29 Rhagfyr 1888 amlygodd blât ar nifwl Andromeda am bedair awr a datgelu, am y tro cyntaf, ei breichiau troellog. Gwyddom heddiw mai galaeth gyfan yw hi, ddwy filiwn a hanner o flynyddoedd goleuni i ffwrdd. Enillodd ei Photographs of Stars, Star-clusters and Nebulae fedal aur y Gymdeithas Seryddol Frenhinol iddo."],
-   first=("world", "The first photograph to show the spiral shape of the Andromeda galaxy, 1888", "Y ffotograff cyntaf i ddangos siâp troellog galaeth Andromeda, 1888", 1888)),
+   first=("world", "The first photograph to show the spiral shape of the Andromeda Galaxy, 1888", "Y ffotograff cyntaf i ddangos siâp troellog galaeth Andromeda, 1888", 1888)),
  P("david-edward-hughes", "industrial", "1831–1900", "David Edward Hughes", "David Edward Hughes", "Inventor of the microphone", "Dyfeisiwr y meicroffon", "David_E._Hughes", "science",
    "Inventor from a Corwen family who built the carbon microphone in 1878 and was the first to send and receive radio waves, in 1879.",
    "Dyfeisiwr o deulu o Gorwen a adeiladodd y meicroffon carbon yn 1878 ac a oedd y cyntaf i anfon a derbyn tonnau radio, yn 1879.",

@@ -102,7 +102,7 @@ OTD = [
   "Joan, Lady of Wales, wife of Llywelyn Fawr, dies at Aber. He founded a friary at Llan-faes in her memory.",
   "Bu farw Siwan, Arglwyddes Cymru, gwraig Llywelyn Fawr, yn Abergwyngregyn. Sefydlodd ef frodordy yn Llan-faes er cof amdani.", "person-siwan.html"),
  ("02-02", 1876, "ev", "The Football Association of Wales", "Cymdeithas Bêl-droed Cymru",
-  "The FAW is founded in Wrexham, the third oldest football association in the world.",
+  "The FAW is founded in Wrexham, the third-oldest football association in the world.",
   "Sefydlir Cymdeithas Bêl-droed Cymru yn Wrecsam, y drydedd gymdeithas bêl-droed hynaf yn y byd.", ""),
  ("02-09", None, "feast", "Saint Teilo’s Day", "Gŵyl Teilo",
   "Teilo, friend of Dewi, founded the church at Llandeilo and is a patron of Llandaff.",

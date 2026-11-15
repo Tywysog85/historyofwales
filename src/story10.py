@@ -44,7 +44,7 @@ STEPS = [
    "Am y tro cyntaf, un brenin oedd yn rheoli’r rhan fwyaf o Gymru. Clywodd Ewrop amdano: dathlwyd buddugoliaeth Rhodri dros y Daniaid yn llys brenin y Ffranciaid."],
   [("person-rhodri-mawr.html", "Rhodri Mawr", "Rhodri Mawr")]),
  ("c945", "c. 942 – 950", "Hywel Dda", "Hywel Dda",
-  ["Rhodri’s grandson Hywel joined the south west into Deheubarth, then added Gwynedd and Powys. He struck his own silver penny and made the pilgrimage to Rome.",
+  ["Rhodri’s grandson Hywel joined the south-west into Deheubarth, then added Gwynedd and Powys. He struck his own silver penny and made the pilgrimage to Rome.",
    "His name is on the laws of Wales, which looked after the poor, gave women rights over property and preferred compensation to revenge. They were used for six hundred years."],
   ["Unodd Hywel, ŵyr Rhodri, y de-orllewin yn Ddeheubarth, yna ychwanegodd Wynedd a Phowys. Bathodd ei geiniog arian ei hun ac aeth ar bererindod i Rufain.",
    "Ei enw ef sydd ar gyfreithiau Cymru, a ofalai am y tlawd, a roddai hawliau i fenywod dros eiddo, ac a ffafriai iawndal yn hytrach na dial. Fe’u defnyddiwyd am chwe chan mlynedd."],

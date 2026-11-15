@@ -330,7 +330,7 @@ FACTS = [
  ("Sir William Grove of Swansea built the first working fuel cell in 1842, the technology that now powers hydrogen vehicles.[[cite:grove-aps,dwb-grove]]",
   "Adeiladodd Syr William Grove o Abertawe y gell danwydd weithredol gyntaf yn 1842, y dechnoleg sydd heddiw’n gyrru cerbydau hydrogen.[[cite:grove-aps,dwb-grove]]",
   "person-william-grove.html"),
- ("Caerphilly Castle is the largest castle in Wales and the second largest in Britain. One of its towers leans further than the Tower of Pisa.[[cite:caerphilly-cadw]]",
+ ("Caerphilly Castle is the largest castle in Wales and the second-largest in Britain. One of its towers leans further than the Tower of Pisa.[[cite:caerphilly-cadw]]",
   "Castell Caerffili yw castell mwyaf Cymru a’r ail fwyaf ym Mhrydain. Mae un o’i dyrau’n gwyro’n fwy na Thŵr Pisa.[[cite:caerphilly-cadw]]",
   "place-caerffili.html"),
  ("The oldest known ceremonial burial in western Europe is the ‘Red Lady’ of Paviland on Gower: in fact a young man, buried about 33,000 years ago.[[cite:paviland-museum,paviland-oumnh]]",

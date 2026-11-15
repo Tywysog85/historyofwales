@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "The Age of Saints in full, part one: Dyfrig, Samson, Seiriol and Maelgwn Gwynedd",
+     "Oes y Saint yn llawn, rhan un: Dyfrig, Samson, Seiriol a Maelgwn Gwynedd",
+     "Twenty people of the Age of Saints now have full pages with sources beside every claim and a reading list: Dwynwen, Patrick, Tathan, Briog, Samson, Cadfan, Carannog, Pol Aurelian, Cadog, Gildas, Brynach, Dyfrig, Dogfael, Gofan, Cennydd, Elli, Tysul and Seiriol, with the kings Maelgwn Gwynedd and his son Rhun Hir.",
+     "Mae gan ugain o bobl Oes y Saint dudalennau llawn bellach, gyda ffynonellau wrth bob honiad a rhestr ddarllen: Dwynwen, Padrig, Tathan, Briog, Samson, Cadfan, Carannog, Pol Aurelian, Cadog, Gildas, Brynach, Dyfrig, Dogfael, Gofan, Cennydd, Elli, Tysul a Seiriol, gyda’r brenhinoedd Maelgwn Gwynedd a’i fab Rhun Hir.",
+     "person-seiriol.html"),
     ("2026-11-15", "The first people in full: the Mabinogi’s heroes, Caratacus, Macsen and the Red Lady",
      "Y bobl gyntaf yn llawn: arwyr y Mabinogi, Caradog, Macsen a’r Ddynes Goch",
      "The thirty-six people of the earliest ages now have full pages with sources beside every claim and a reading list: the Red Lady of Paviland; Beli Mawr, Caswallon, Lludd and Llefelys, Cynfelyn and Brân; Pwyll, Rhiannon, Pryderi, Branwen, Manawydan, Math, Gwydion, Arianrhod, Lleu, Blodeuwedd and all the people of the Four Branches; Caratacus and Buddug; King Lleurwg, Julius and Aaron, Macsen Wledig, Elen of the Hosts, Cynan Meiriadog, Pelagius and Coel Hen.",

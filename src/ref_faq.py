@@ -322,7 +322,7 @@ _MORE = {
     "Ym mis Chwefror 1797 glaniodd llu Ffrengig ger Abergwaun. Daeth y bobl leol allan yn eu herbyn, a daliodd Jemima Nicholas, crydd, ddeuddeg o filwyr â phicfforch. Ildiodd y Ffrancwyr o fewn deuddydd.",
     ["place-fishguard.html", "person-jemima-nicholas.html", "battles.html"]),
   Q("chartists", "What was the Newport Rising?", "Beth oedd Gwrthryfel Casnewydd?",
-    "On 4 November 1839 thousands of Chartists marched on Newport to demand the vote for working men. Soldiers fired from the Westgate Hotel and about twenty were killed. Their leader John Frost was transported to Tasmania; nearly all the Chartists’ demands are now law.",
+    "On 4 November 1839, thousands of Chartists marched on Newport to demand the vote for working men. Soldiers fired from the Westgate Hotel and about twenty were killed. Their leader John Frost was transported to Tasmania; nearly all the Chartists’ demands are now law.",
     "Ar 4 Tachwedd 1839 gorymdeithiodd miloedd o Siartwyr ar Gasnewydd i fynnu’r bleidlais i weithwyr. Taniodd milwyr o Westy’r Westgate a lladdwyd tua ugain. Alltudiwyd eu harweinydd John Frost i Tasmania; mae bron pob un o ofynion y Siartwyr yn gyfraith bellach.",
     ["person-john-frost.html", "place-westgate.html", "battles.html"]),
  ],

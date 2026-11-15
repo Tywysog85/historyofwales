@@ -554,7 +554,7 @@ TERMS = [
    "Cymerodd gweithwyr Merthyr y dref drosodd am ddyddiau, a chodwyd y faner goch am y tro cyntaf ym Mhrydain. Crogwyd Dic Penderyn, ac mae Cymru wedi’i anrhydeddu’n ferthyr byth ers hynny.",
    ["person-dic-penderyn.html", "place-merthyr.html", "battles.html"]),
  A("chartists", "Chartists", "Siartwyr",
-   "The movement for votes for all men and a secret ballot. In 1839 thousands marched on Newport, the largest armed rising in Britain in modern times; its demands are now the law of the land.",
+   "The movement for votes for all men and a secret ballot. In 1839, thousands marched on Newport, the largest armed rising in Britain in modern times; its demands are now the law of the land.",
    "Y mudiad dros bleidlais i bob dyn a phleidlais gudd. Yn 1839 gorymdeithiodd miloedd ar Gasnewydd, y gwrthryfel arfog mwyaf ym Mhrydain yn y cyfnod modern; mae eu gofynion bellach yn gyfraith y wlad.",
    ["person-john-frost.html", "place-westgate.html", "battles.html"]),
  A("rebecca-riots", "Rebecca Riots (1839–1843)", "Helyntion Beca (1839–1843)",
