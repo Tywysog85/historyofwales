@@ -26,8 +26,9 @@ import event_long_glyndwr as _glyndwr
 import event_long_tudor as _tudor
 import event_long_revival as _revival
 import event_long_industrial_a as _industrial_a
+import event_long_industrial_b as _industrial_b
 
-FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _tudor, _revival, _industrial_a]
+FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _tudor, _revival, _industrial_a, _industrial_b]
 
 LONG, CITES = {}, {}
 for _m in FILES:
