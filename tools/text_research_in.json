@@ -1,8 +1,118 @@
 {
- "branch": "",
- "out": "_research/text/next",
+ "branch": "claude/project-thread-qgws5g",
+ "out": "_research/text/saints2",
  "wiki_chars": 9000,
  "page_chars": 9000,
  "cy_chars": 2500,
- "items": []
+ "items": [
+  {
+   "key": "person:caw-o-brydyn",
+   "wiki": "Caw_(Welsh_mythology)"
+  },
+  {
+   "key": "person:elli",
+   "wiki": "Saint_Elli"
+  },
+  {
+   "key": "person:eilian",
+   "wiki": "Saint_Eilian"
+  },
+  {
+   "key": "person:pedrog",
+   "wiki": "Petroc"
+  },
+  {
+   "key": "person:nudd-hael",
+   "wiki": "Nudd_Hael"
+  },
+  {
+   "key": "person:elidir-mwynfawr",
+   "wiki": "Elidir_Mwynfawr"
+  },
+  {
+   "key": "person:asa",
+   "wiki": "Asaph_(saint)"
+  },
+  {
+   "key": "person:ceredig-ap-gwallog",
+   "wiki": "Ceredig_of_Elmet"
+  },
+  {
+   "key": "person:gwallog",
+   "wiki": "Gwallog_ap_Lleënog"
+  },
+  {
+   "key": "person:rhiainfellt",
+   "wiki": "Rhiainfellt"
+  },
+  {
+   "key": "person:rhun-ab-urien",
+   "wiki": "Rhun_ab_Urien"
+  },
+  {
+   "key": "person:llacheu",
+   "wiki": "Llacheu"
+  },
+  {
+   "key": "person:amr",
+   "wiki": "Amr_(son_of_Arthur)"
+  },
+  {
+   "key": "person:gwrhyr",
+   "wiki": "Gwrhyr_Gwalstawd_Ieithoedd"
+  },
+  {
+   "key": "person:menw",
+   "wiki": "Menw"
+  },
+  {
+   "key": "person:tysul",
+   "wiki": "Tysul"
+  },
+  {
+   "key": "person:mordaf-hael",
+   "wiki": "Mordaf_Hael"
+  },
+  {
+   "key": "person:dyfnwal-hen",
+   "wiki": "Dyfnwal_Hen"
+  },
+  {
+   "key": "person:dunod-fawr",
+   "wiki": "Dunod_Fawr"
+  },
+  {
+   "key": "person:onbrawst",
+   "wiki": "Onbrawst"
+  },
+  {
+   "key": "person:madog-ap-uthr",
+   "wiki": "Madog_ap_Uthr"
+  },
+  {
+   "key": "person:eliwlod",
+   "wiki": "Eliwlod"
+  },
+  {
+   "key": "person:gwydre",
+   "wiki": "Gwydre"
+  },
+  {
+   "key": "text:culhwch",
+   "wiki": "Culhwch_and_Olwen",
+   "urls": [
+    "https://www.maryjones.us/ctexts/culhwch.html",
+    "https://www.maryjones.us/ctexts/kilhwch.html"
+   ],
+   "chars": 60000
+  },
+  {
+   "key": "text:bonedd-saint",
+   "wiki": "Bonedd_y_Saint",
+   "urls": [
+    "https://www.maryjones.us/ctexts/bonedd_saint.html"
+   ],
+   "chars": 30000
+  }
+ ]
 }
