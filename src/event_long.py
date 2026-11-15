@@ -22,8 +22,9 @@ import event_long_roman as _roman
 import event_long_saints as _saints
 import event_long_kings as _kings
 import event_long_medieval as _medieval
+import event_long_glyndwr as _glyndwr
 
-FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval]
+FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr]
 
 LONG, CITES = {}, {}
 for _m in FILES:

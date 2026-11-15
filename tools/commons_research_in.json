@@ -1,197 +1,29 @@
 {
  "branch": "",
- "out": "_research/ev-medieval",
- "max": 340,
+ "out": "_research/ev-glyndwr",
+ "max": 300,
  "people": [
   {
-   "slug": "gcynan",
-   "name": "Gruffudd ap Cynan rebuilds Gwynedd",
-   "wiki": "Gruffudd_ap_Cynan",
+   "slug": "rhuddlan",
+   "name": "Statute of Rhuddlan",
+   "wiki": "Statute_of_Rhuddlan",
    "search": [
-    "Gruffudd ap Cynan",
-    "Penmon Priory",
-    "Aberdaron church",
-    "Bangor Cathedral"
+    "Statute of Rhuddlan",
+    "Rhuddlan Castle",
+    "Parliament House Rhuddlan"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "nest",
-   "name": "Nest and Cenarth Bychan",
-   "wiki": "Nest_ferch_Rhys",
+   "slug": "rhysmar",
+   "name": "Rhys ap Maredudd",
+   "wiki": "Rhys_ap_Maredudd",
    "search": [
-    "Nest ferch Rhys",
-    "Cilgerran Castle",
-    "Carew Castle"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "grhys",
-   "name": "Gruffudd ap Rhys comes home",
-   "wiki": "Gruffydd_ap_Rhys",
-   "search": [
-    "Gruffydd ap Rhys",
-    "Narberth Castle",
-    "Llandovery Castle",
-    "Carmarthen Castle"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "llandaf",
-   "name": "Book of Llandaf",
-   "wiki": "Book_of_Llandaff",
-   "search": [
-    "Book of Llandaff",
-    "Liber Landavensis",
-    "Llandaff Cathedral"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "tintern",
-   "name": "Tintern Abbey",
-   "wiki": "Tintern_Abbey",
-   "search": [
-    "Tintern Abbey",
-    "Tintern Abbey Turner"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "gwenllian",
-   "name": "Gwenllian Kidwelly",
-   "wiki": "Gwenllian_ferch_Gruffydd",
-   "search": [
-    "Gwenllian memorial Kidwelly",
-    "Kidwelly Castle",
-    "Maes Gwenllian"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "crugmawr",
-   "name": "Crug Mawr",
-   "wiki": "Battle_of_Crug_Mawr",
-   "search": [
-    "Crug Mawr",
-    "Cardigan Castle",
-    "Teifi Cardigan bridge"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "geoffrey",
-   "name": "History of the Kings of Britain",
-   "wiki": "Historia_Regum_Britanniae",
-   "search": [
-    "Historia Regum Britanniae manuscript",
-    "Geoffrey of Monmouth",
-    "Brut y Brenhinedd"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "owain",
-   "name": "Owain Gwynedd",
-   "wiki": "Owain_Gwynedd",
-   "search": [
-    "Owain Gwynedd",
-    "Owain Gwynedd statue"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "lordrhys",
-   "name": "The Lord Rhys",
-   "wiki": "Rhys_ap_Gruffydd",
-   "search": [
-    "Lord Rhys statue Cardigan",
-    "Rhys ap Gruffydd",
-    "Dinefwr"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "ewloe",
-   "name": "Coed Eulo",
-   "wiki": "Battle_of_Ewloe",
-   "search": [
-    "Ewloe Castle",
-    "Ewloe woods"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "strata",
-   "name": "Strata Florida",
-   "wiki": "Strata_Florida_Abbey",
-   "search": [
-    "Strata Florida Abbey",
-    "Strata Florida doorway",
-    "Ystrad Fflur"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "berwyn",
-   "name": "Henry II turned back",
-   "wiki": "Berwyn_range",
-   "search": [
-    "Berwyn mountains",
-    "Corwen Berwyn",
-    "Henry II of England"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "princeps",
-   "name": "King who became prince",
-   "wiki": "Owain_Gwynedd",
-   "search": [
-    "Louis VII of France",
-    "Owain Gwynedd letter",
-    "Waliarum princeps"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "fitz",
-   "name": "Nest's sons sail for Ireland",
-   "wiki": "Robert_FitzStephen",
-   "search": [
-    "Bannow Bay",
-    "Robert FitzStephen",
-    "Norman invasion of Ireland"
+    "Dryslwyn Castle",
+    "Rhys ap Maredudd",
+    "Newcastle Emlyn Castle"
    ],
    "files": [],
    "n": 8,
@@ -199,175 +31,50 @@
   },
   {
    "slug": "madog",
-   "name": "Madog sails west",
-   "wiki": "Madoc",
+   "name": "Madog ap Llywelyn",
+   "wiki": "Madog_ap_Llywelyn",
    "search": [
-    "Madoc plaque Mobile Alabama",
-    "Rhos-on-Sea Madoc plaque",
-    "Llandrillo yn Rhos"
+    "Madog ap Llywelyn",
+    "Beaumaris Castle",
+    "Caernarfon Castle walls"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "owaindies",
-   "name": "Owain Gwynedd dies",
-   "wiki": "Owain_Gwynedd",
+   "slug": "prince1301",
+   "name": "Edward of Caernarfon Prince of Wales",
+   "wiki": "Edward_II_of_England",
    "search": [
-    "Bangor Cathedral",
-    "Owain Gwynedd grave"
+    "Edward of Caernarfon",
+    "Eagle Tower Caernarfon",
+    "Caernarfon Castle"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "justice",
-   "name": "Justice of South Wales",
-   "wiki": "Rhys_ap_Gruffydd",
+   "slug": "bren",
+   "name": "Llywelyn Bren",
+   "wiki": "Llywelyn_Bren",
    "search": [
-    "Henry II effigy Fontevraud",
-    "Rhys ap Gruffydd"
+    "Llywelyn Bren",
+    "Caerphilly Castle",
+    "Castell Morgraig"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "eisteddfod",
-   "name": "First eisteddfod",
-   "wiki": "Eisteddfod",
+   "slug": "taliesin",
+   "name": "Book of Taliesin",
+   "wiki": "Book_of_Taliesin",
    "search": [
-    "Cardigan Castle",
-    "Eisteddfod 1176 plaque",
-    "Cardigan Castle walls"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "gerald",
-   "name": "Gerald's journey",
-   "wiki": "Gerald_of_Wales",
-   "search": [
-    "Gerald of Wales",
-    "Giraldus Cambrensis",
-    "Manorbier Castle"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "aberconwy",
-   "name": "Llywelyn wins at Aberconwy",
-   "wiki": "Llywelyn_the_Great",
-   "search": [
-    "Llywelyn the Great statue Conwy",
-    "Conwy",
-    "Aberconwy"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "rhysdies",
-   "name": "Lord Rhys dies",
-   "wiki": "Rhys_ap_Gruffydd",
-   "search": [
-    "Lord Rhys effigy St Davids",
-    "St Davids Cathedral effigy"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "siwan",
-   "name": "Llywelyn marries Siwan",
-   "wiki": "Joan,_Lady_of_Wales",
-   "search": [
-    "Joan Lady of Wales coffin",
-    "Siwan Beaumaris",
-    "King John of England"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "llew1212",
-   "name": "Llywelyn strikes back",
-   "wiki": "Llywelyn_the_Great",
-   "search": [
-    "Llywelyn the Great",
-    "Llywelyn Fawr",
-    "Philip II of France"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "magna",
-   "name": "Wales in Magna Carta",
-   "wiki": "Magna_Carta",
-   "search": [
-    "Magna Carta",
-    "Magna Carta 1215 British Library"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "aberdyfi",
-   "name": "Council at Aberdyfi",
-   "wiki": "Aberdyfi",
-   "search": [
-    "Aberdyfi",
-    "Aberdovey estuary"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "worcester",
-   "name": "Llywelyn Fawr supreme",
-   "wiki": "Treaty_of_Worcester",
-   "search": [
-    "Worcester Cathedral",
-    "Llywelyn the Great seal"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "llewdies",
-   "name": "Llywelyn Fawr dies",
-   "wiki": "Llywelyn_the_Great",
-   "search": [
-    "Llywelyn coffin Llanrwst",
-    "Gwydir Chapel Llanrwst",
-    "Maenan Abbey"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "iorwerth",
-   "name": "Book of Iorwerth",
-   "wiki": "Llyfr_Iorwerth",
-   "search": [
-    "Peniarth 29",
-    "Black Book of Chirk",
-    "Welsh law manuscript"
+    "Book of Taliesin",
+    "Llyfr Taliesin"
    ],
    "files": [],
    "n": 8,
@@ -375,189 +82,339 @@
   },
   {
    "slug": "dafydd",
-   "name": "Dafydd Prince of Wales",
-   "wiki": "Dafydd_ap_Llywelyn",
+   "name": "Dafydd ap Gwilym",
+   "wiki": "Dafydd_ap_Gwilym",
    "search": [
-    "Dafydd ap Llywelyn",
-    "Gruffudd ap Llywelyn fall Tower of London",
-    "Matthew Paris Gruffudd"
+    "Dafydd ap Gwilym",
+    "Strata Florida yew",
+    "Brogynin"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "blackbook",
-   "name": "Black Book of Carmarthen",
-   "wiki": "Black_Book_of_Carmarthen",
+   "slug": "stdavids",
+   "name": "Bishop's Palace St Davids",
+   "wiki": "Bishop%27s_Palace,_St_Davids",
    "search": [
-    "Black Book of Carmarthen",
-    "Llyfr Du Caerfyrddin"
+    "Bishop's Palace St Davids",
+    "St Davids Bishop's Palace arcade"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "bryn",
-   "name": "Bryn Derwin",
-   "wiki": "Battle_of_Bryn_Derwin",
+   "slug": "crecy",
+   "name": "Battle of Crecy",
+   "wiki": "Battle_of_Cr%C3%A9cy",
    "search": [
-    "Bryn Derwin",
-    "Bwlch Derwin"
+    "Battle of Crecy",
+    "Welsh archers",
+    "Battle of Crécy Froissart"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "cadfan",
-   "name": "Coed Llathen Cymerau",
-   "wiki": "Battle_of_Cadfan",
+   "slug": "blackdeath",
+   "name": "Black Death Wales",
+   "wiki": "Black_Death_in_Wales",
    "search": [
-    "Coed Llathen",
-    "Tywi valley Llandeilo",
-    "Dryslwyn Castle"
+    "Black Death",
+    "Black Death Wales",
+    "Ieuan Gethin"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "prince1258",
-   "name": "Prince of Wales 1258",
-   "wiki": "Llywelyn_ap_Gruffudd",
+   "slug": "white",
+   "name": "White Book of Rhydderch",
+   "wiki": "White_Book_of_Rhydderch",
    "search": [
-    "Llywelyn ap Gruffudd",
-    "Llywelyn ap Gruffudd statue"
+    "White Book of Rhydderch",
+    "Llyfr Gwyn Rhydderch",
+    "Peniarth 4"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "aneirin",
-   "name": "Book of Aneirin",
-   "wiki": "Book_of_Aneirin",
+   "slug": "lawgoch",
+   "name": "Owain Lawgoch",
+   "wiki": "Owain_Lawgoch",
    "search": [
-    "Book of Aneirin",
-    "Llyfr Aneirin"
+    "Owain Lawgoch",
+    "Mortagne-sur-Gironde",
+    "Owain Lawgoch memorial"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "montgomery",
-   "name": "Treaty of Montgomery",
-   "wiki": "Treaty_of_Montgomery",
+   "slug": "red",
+   "name": "Red Book of Hergest",
+   "wiki": "Red_Book_of_Hergest",
    "search": [
-    "Montgomery Castle",
-    "Rhyd Chwima",
-    "Montgomery Wales"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "aberconwy77",
-   "name": "Treaty of Aberconwy",
-   "wiki": "Treaty_of_Aberconwy",
-   "search": [
-    "Edward I",
-    "Conwy Aberconwy abbey",
-    "Treaty of Aberconwy"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "eleanor",
-   "name": "Llywelyn marries Eleanor",
-   "wiki": "Eleanor_de_Montfort",
-   "search": [
-    "Eleanor de Montfort",
-    "Worcester Cathedral",
-    "Gwenllian ferch Llywelyn Sempringham"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "cilmeri",
-   "name": "Death at Cilmeri",
-   "wiki": "Llywelyn_ap_Gruffudd",
-   "search": [
-    "Cilmeri memorial",
-    "Cilmeri stone",
-    "Llywelyn memorial Cilmeri"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "hawarden",
-   "name": "War of 1282 begins",
-   "wiki": "Hawarden_Castle",
-   "search": [
-    "Hawarden Castle",
-    "Hawarden Old Castle"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "moel",
-   "name": "Moel-y-don",
-   "wiki": "Battle_of_Moel-y-don",
-   "search": [
-    "Moel-y-don",
-    "Menai Strait Moel y Don"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "elegy",
-   "name": "Elegy for Llywelyn",
-   "wiki": "Gruffudd_ab_yr_Ynad_Coch",
-   "search": [
-    "Gruffudd ab yr Ynad Coch",
     "Red Book of Hergest",
-    "Marwnad Llywelyn"
+    "Llyfr Coch Hergest",
+    "Jesus College Oxford MS 111"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "ring",
-   "name": "Edward's ring of iron",
-   "wiki": "Castles_and_Town_Walls_of_King_Edward_in_Gwynedd",
+   "slug": "rising",
+   "name": "Glyndwr's rising",
+   "wiki": "Glynd%C5%B5r_rising",
    "search": [
-    "Caernarfon Castle",
-    "Harlech Castle",
+    "Owain Glyndŵr",
+    "Glyndwr statue Corwen",
+    "Sycharth"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "conwy",
+   "name": "Conwy Castle 1401",
+   "wiki": "Conwy_Castle",
+   "search": [
     "Conwy Castle",
-    "Statute of Rhuddlan"
+    "Conwy Castle aerial"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "dafydd83",
-   "name": "Dafydd fights on",
-   "wiki": "Dafydd_ap_Gruffydd",
+   "slug": "letters",
+   "name": "Glyndwr letter to Scotland",
+   "wiki": "Owain_Glynd%C5%B5r",
    "search": [
-    "Dafydd ap Gruffydd",
-    "Castell y Bere",
-    "Dolbadarn Castle"
+    "Owain Glyndŵr seal",
+    "Robert III of Scotland",
+    "Glyndwr great seal"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "hyddgen",
+   "name": "Battle of Hyddgen",
+   "wiki": "Battle_of_Mynydd_Hyddgen",
+   "search": [
+    "Hyddgen",
+    "Pumlumon",
+    "Plynlimon"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "brynglas",
+   "name": "Battle of Bryn Glas",
+   "wiki": "Battle_of_Bryn_Glas",
+   "search": [
+    "Bryn Glas",
+    "Pilleth",
+    "Pilleth church",
+    "Edmund Mortimer"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "south",
+   "name": "Glyndwr in the south 1403",
+   "wiki": "Owain_Glynd%C5%B5r",
+   "search": [
+    "Dinefwr Castle",
+    "Carmarthen Castle",
+    "Llandovery Castle",
+    "Carreg Cennen"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "mach",
+   "name": "Parliament at Machynlleth",
+   "wiki": "Machynlleth",
+   "search": [
+    "Senedd-dy Owain Glyndwr",
+    "Parliament House Machynlleth",
+    "Machynlleth"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "france",
+   "name": "Treaty with France 1404",
+   "wiki": "Charles_VI_of_France",
+   "search": [
+    "Charles VI of France",
+    "Owain Glyndŵr seal",
+    "Hôtel Saint-Pol"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "harlech",
+   "name": "Harlech and Aberystwyth 1404",
+   "wiki": "Harlech_Castle",
+   "search": [
+    "Harlech Castle",
+    "Aberystwyth Castle"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "tripartite",
+   "name": "Tripartite Indenture",
+   "wiki": "Tripartite_Indenture",
+   "search": [
+    "Tripartite Indenture",
+    "Aberdaron",
+    "Henry Percy Hotspur"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "french",
+   "name": "French landing 1405",
+   "wiki": "Owain_Glynd%C5%B5r",
+   "search": [
+    "Milford Haven",
+    "Woodbury Hill",
+    "Haverfordwest"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "pennal",
+   "name": "Pennal Letter",
+   "wiki": "Pennal_Letter",
+   "search": [
+    "Pennal letter",
+    "Pennal church",
+    "St Peter ad Vincula Pennal"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "never",
+   "name": "Owain disappears",
+   "wiki": "Owain_Glynd%C5%B5r",
+   "search": [
+    "Owain Glyndŵr statue",
+    "Glyndwr Cardiff City Hall",
+    "Monnington Straddel",
+    "Kentchurch Court"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "tudur",
+   "name": "Owain Tudur and Catherine of Valois",
+   "wiki": "Owen_Tudor",
+   "search": [
+    "Owen Tudor",
+    "Catherine of Valois",
+    "Penmynydd",
+    "Plas Penmynydd"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "carm",
+   "name": "Carmarthen eisteddfod 1451",
+   "wiki": "Dafydd_ab_Edmwnd",
+   "search": [
+    "Carmarthen",
+    "Carmarthen Castle",
+    "cynghanedd"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "harri",
+   "name": "Henry Tudor born at Pembroke",
+   "wiki": "Henry_VII_of_England",
+   "search": [
+    "Pembroke Castle",
+    "Henry VII of England",
+    "Henry Tudor"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "siege",
+   "name": "Siege of Harlech",
+   "wiki": "Harlech_Castle",
+   "search": [
+    "Harlech Castle",
+    "Men of Harlech",
+    "Dafydd ap Ieuan ap Einion"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "herbert",
+   "name": "William Herbert Earl of Pembroke",
+   "wiki": "William_Herbert,_1st_Earl_of_Pembroke",
+   "search": [
+    "William Herbert Earl of Pembroke",
+    "Raglan Castle",
+    "Raglan Castle great tower"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "tenby",
+   "name": "Escape from Tenby",
+   "wiki": "Jasper_Tudor",
+   "search": [
+    "Jasper Tudor",
+    "Tenby harbour",
+    "Tenby town walls",
+    "Tenby"
    ],
    "files": [],
    "n": 8,
