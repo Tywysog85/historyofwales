@@ -260,7 +260,7 @@ LONG["rhygyfarch"] = (
   "## Buchedd Dewi",
   "Tua 1095 ysgrifennodd Rhygyfarch Fuchedd Dewi yn Lladin, o’r hen ysgrifeniadau a gafodd, meddai, yn hen lyfrau Tyddewi. Mae’n adrodd am eni Dewi i Non ar y clogwyni mewn storm, am ei addysg dan Bawlinus, am y mynachlogydd a sefydlodd, am ei reol lem a thyner, am y synod yn Llanddewi Brefi lle cododd y tir dan ei draed fel y gallai pawb ei glywed, ac am ei eiriau olaf wrth ei fynachod.",
   "Copïwyd y Fuchedd ledled Prydain a thu hwnt. Dyna’r rheswm y daeth Dewi’n sant i’r Eglwys gyfan, pam y denai ei gysegrfa yn Nhyddewi bererinion o bob rhan o Ewrop, a pham mai’r cyntaf o Fawrth yw diwrnod Cymru.",
-  "## Y galarnad dros Gymru",
+  "## Yr alarnad dros Gymru",
   "Pan dorrodd y Normaniaid i Geredigion yn y 1090au, ysgrifennodd Rhygyfarch alarnad mewn mydr Lladin. Mae’n galaru bod y bobl a’r clerigwyr yn cael eu dirmygu, bod y gyfraith wedi’i thorri a dysg wedi’i thewi, ac mae’n gweddïo dros ei wlad. Dyma’r gerdd brotest fawr gyntaf a ysgrifennwyd yng Nghymru.",
   "Bu farw yn 1099, yn ddim ond dwy a deugain oed. Mae cronicl y tywysogion yn ei alaru fel y doethaf o wŷr dysgedig y Brythoniaid, na fu ei gyffelyb o’i flaen, a Dewi Rhygyfarch y mae Cymru’n dal i’w anrhydeddu bob cyntaf o Fawrth."])
 

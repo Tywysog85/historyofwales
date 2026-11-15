@@ -101,7 +101,7 @@ PAGES["boston"] = dict(people=["hywel-dda", "edward-lhuyd"],
   "Llyfr cyfraith bach yw Llawysgrif Boston, digon bach i gyfreithiwr o Gymro ei gario yn ei boced o lys i lys. Ysgrifennwyd ei brif destun yn ail hanner y bedwaredd ganrif ar ddeg gan gopïydd o dde-orllewin Cymru, ac mae’n dal cyfraith Hywel Dda yn fersiwn Llyfr Blegywryd, cyfraith Dyfed. Ychwanegodd tair llaw arall ato, un ohonynt yn gynnar yn y bymthegfed ganrif, ac ymhlith yr ychwanegiadau mae’r weddi a elwir Emyn Curig.[[cite:nlw-boston-cat]]",
   "## Llyfr Cymraeg yn America",
   "Yn yr ail ganrif ar bymtheg roedd yn eiddo i William Phillips, clerc tref Aberhonddu, ac yna i’w fab, Cofiadur Aberhonddu. Tua 1721 copïodd yr ysgolhaig Moses Williams ef, ac fe’i defnyddiwyd ar gyfer argraffiad mawr William Wotton o gyfreithiau Cymru yn 1730. Yna diflannodd o Gymru.",
-  "Erbyn 1831 roedd yn Boston, yn llyfrgell Cymdeithas Hanes Massachusetts, ac fe’i hailrwymwyd yno mewn cloriau Americanaidd tua 1840. Nid oes neb yn gwybod sut y croesodd yr Iwerydd: gyda gwladfawyr o Gymry yn y ddeunawfed ganrif, yn fwyaf tebyg.",
+  "Erbyn 1831 roedd yn Boston, yn llyfrgell Cymdeithas Hanes Massachusetts, ac fe’i hailrwymwyd yno mewn cloriau Americanaidd tua 1840. Nid oes neb yn gwybod sut y croesodd yr Iwerydd: gydag ymfudwyr o Gymru yn y ddeunawfed ganrif, yn fwyaf tebyg.",
   "## Adref eto",
   "Yn 2012 daeth ar werth yn Sotheby’s yn Llundain, a phrynodd Llyfrgell Genedlaethol Cymru ef am £541,250, gyda chymorth Cronfa Dreftadaeth y Loteri, Cyfeillion y Llyfrgelloedd Cenedlaethol a Llywodraeth Cymru.[[cite:wiki-boston]] Yn y Llyfrgell trwsiwyd ei ddail â memrwn newydd, ffotograffwyd pob tudalen, ac yn 2013 fe’i rhwymwyd eto rhwng cloriau derw. Wedi tua dau gan mlynedd i ffwrdd, daeth cyfraith Hywel adref.",
  ])
@@ -244,7 +244,7 @@ PAGES["talgarth"] = dict(people=["hywel-fychan", "dewi-sant", "dafydd-ap-gwilym"
   "## Beth sydd ynddo",
   "Llyfr o ryddiaith grefyddol Gymraeg ydyw: Ymborth yr Enaid; Buchedd Dewi Sant; Ystoria Bilatus; Ystoria Adda ac Efa; efengylau apocryffaidd; bucheddau saint; a dysgeidiaeth i bobl Gristnogol, llawer ohono’n gyffredin â Llyfr Gwyn Rhydderch a Llyfr Ancr. Ar ei ddail cyntaf, a ysgrifennwyd yn y bymthegfed ganrif, mae achau, trioedd, a cherddi gan Ddafydd ap Gwilym ac Ieuan Dew Brydydd.",
   "## Sut y cafodd ei enw",
-  "Yn 1719 rhoddodd John Powell o Dalgarth, yn sir Frycheiniog, y llyfr i’r ysgolhaig Moses Williams, ac mae ei lythyr, a ysgrifennwyd yn Nhalgarth ar 19 Medi 1719, wedi’i rwymo ar y diwedd o hyd. O Moses Williams daeth, gyda llawysgrifau eraill Llanstephan, i Lyfrgell Genedlaethol Cymru. Gellir gweld pob tudalen ar-lein.",
+  "Yn 1719 rhoddodd John Powell o Dalgarth, yn sir Frycheiniog, y llyfr i’r ysgolhaig Moses Williams, ac mae ei lythyr, a ysgrifennwyd yn Nhalgarth ar 19 Medi 1719, wedi’i rwymo ar y diwedd o hyd. O Moses Williams y daeth, gyda llawysgrifau eraill Llanstephan, i Lyfrgell Genedlaethol Cymru. Gellir gweld pob tudalen ar-lein.",
  ])
 
 PAGES["jesus-20"] = dict(people=["llywelyn-fawr", "rhys-gryg", "cunedda", "brychan"],

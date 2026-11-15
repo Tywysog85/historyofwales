@@ -16,6 +16,7 @@ import re
 import data as D
 import town_long as TL
 import town_wiki as TWW
+from treiglo import yn_lle
 
 g = {}  # build.py's helpers (bi, e, page, hero, section ...), filled by setup()
 ROWS = []   # every town on towns.html (refpages.town_rows)
@@ -210,7 +211,7 @@ def town_page(r, i, rows):
     share = f'<p class="share no-print"><button type="button" class="btn" data-copy="{href(r)}">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>'
     main += section(share + g["further"](f"town:{tid}", TWW.wiki(r["en"]))
                     + f'<div class="pager"><a class="btn" href="towns.html">← {bi("All towns and villages", "Pob tref a phentref")}</a>'
-                    + f'<a class="btn solid" href="towns.html#tw-{g["RP"].slug(la)}">{bi(f"More in {la}", f"Mwy yn {la_cy}")} →</a></div>')
+                    + f'<a class="btn solid" href="towns.html#tw-{g["RP"].slug(la)}">{bi(f"More in {la}", f"Mwy {yn_lle(la_cy)}")} →</a></div>')
 
     title = f"{en_name} ({r['cy']}): history and name" if two else f"{en_name}: history and name"
     desc = f"The history of {en_name}" + (f" ({r['cy']})" if two else "") + f", {la}: what the name means, its story, and the historic places and people nearby. " + r["hEn"]

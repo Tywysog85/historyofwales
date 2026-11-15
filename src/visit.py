@@ -195,7 +195,7 @@ VISIT = {
     # ---------- the other places on the map ----------
     "pontnewydd": V("private", "", "", "outside", note=("The cave is not open to visitors.", "Nid yw’r ogof ar agor i ymwelwyr.")),
     "paviland": V("land", "", "", "open", note=("Reached only at low tide over rough rocks below the Gower cliffs: check the tide times and take great care.", "Dim ond ar drai y gellir ei chyrraedd, dros greigiau garw dan glogwyni Gŵyr: gwiriwch amser y llanw a byddwch yn ofalus iawn.")),
-    "orme": V(("Great Orme Mines", "Mwyngloddiau’r Gogarth"), "", "", "ticket", note=("The mines are on the Great Orme above Llandudno; the tramway stops nearby.", "Mae’r mwyngloddiau ar y Gogarth uwchben Llandudno; mae’r tramffordd yn aros gerllaw.")),
+    "orme": V(("Great Orme Mines", "Mwyngloddiau’r Gogarth"), "", "", "ticket", note=("The mines are on the Great Orme above Llandudno; the tramway stops nearby.", "Mae’r mwyngloddiau ar y Gogarth uwchben Llandudno; mae’r dramffordd yn aros gerllaw.")),
     "stdavids": V(("St Davids Cathedral", "Eglwys Gadeiriol Tyddewi"), "https://stdavidscathedral.org.uk/visit-us", "", "church",
                   also=[("cadw", CADW + "st-davids-bishops-palace", "the Bishop’s Palace next door (paid)", "Llys yr Esgob drws nesaf (tâl)")]),
     "machynlleth": V("town", "", "", "open", note=("Owain Glyndŵr’s Parliament House is on Heol Maengwyn in the town centre.", "Mae Senedd-dy Owain Glyndŵr ar Heol Maengwyn yng nghanol y dref.")),

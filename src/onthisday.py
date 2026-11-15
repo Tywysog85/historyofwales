@@ -932,7 +932,7 @@ OTD += [
   "person-roy-jenkins.html", "otd-roy-jenkins"),
  ("01-07", None, "feast", "Saint Cwyllog", "Santes Cwyllog",
   "Feast day of Cwyllog, who founded the church of Llangwyllog in the heart of Anglesey. Tradition makes her a daughter of Caw.",
-  "Gŵyl Cwyllog, a sefydlodd eglwys Llangwyllog yng nghanol Môn. Yn ôl traddodiad roedd hi’n ferch i Caw.",
+  "Gŵyl Cwyllog, a sefydlodd eglwys Llangwyllog yng nghanol Môn. Yn ôl traddodiad roedd hi’n ferch i Gaw.",
   "person-caw-o-brydyn.html", "otd-cwyllog"),
  ("01-12", 1810, "born", "John Dillwyn Llewelyn", "John Dillwyn Llewelyn",
   "The pioneer photographer is born in Swansea. At Penllergare he was making photographs by 1840, and he helped found the Royal Photographic Society.",

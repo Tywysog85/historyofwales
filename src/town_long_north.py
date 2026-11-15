@@ -229,7 +229,7 @@ LONG = {
     "On the wooded hills above the town stand the hillforts of Castell Cawr and Pen-y-corddyn, built by the Britons in the Iron Age.",
     "Gwrych Castle, with its long line of towers along the hillside, was built from 1810 by Lloyd Hesketh Bamford-Hesketh, and is one of the earliest great castles of the Gothic revival.",
  ], cy=[
-    "Ar y bryniau coediog uwchben y dref saif bryngeiri Castell Cawr a Phen-y-corddyn, a godwyd gan y Brythoniaid yn Oes yr Haearn.",
+    "Ar y bryniau coediog uwchben y dref saif bryngaerau Castell Cawr a Phen-y-corddyn, a godwyd gan y Brythoniaid yn Oes yr Haearn.",
     "Codwyd Castell Gwrych, gyda’i res hir o dyrau ar hyd llethr y bryn, o 1810 ymlaen gan Lloyd Hesketh Bamford-Hesketh, ac mae’n un o’r cestyll mawr cynharaf yn yr adfywiad Gothig.",
  ]),
  "town-colwyn-bay": dict(era="modern", en=[
@@ -257,7 +257,7 @@ LONG = {
     "The Roman road from Canovium at Caerhun to Segontium at Caernarfon crossed the mountains by the pass of Bwlch y Ddeufaen above the village, past two standing stones much older than Rome.",
     "The architect Herbert Luck North built many of the village’s Arts and Crafts houses in the early 1900s.",
  ], cy=[
-    "Croesai’r ffordd Rufeinig o Ganovium yng Nghaerhun i Segontium yng Nghaernarfon y mynyddoedd drwy Fwlch y Ddeufaen uwchben y pentref, heibio i ddwy faen hir llawer hŷn na Rhufain.",
+    "Croesai’r ffordd Rufeinig o Ganovium yng Nghaerhun i Segontium yng Nghaernarfon y mynyddoedd drwy Fwlch y Ddeufaen uwchben y pentref, heibio i ddau faen hir llawer hŷn na Rhufain.",
     "Cododd y pensaer Herbert Luck North lawer o dai Celf a Chrefft y pentref ar ddechrau’r 1900au.",
  ]),
  "town-deganwy": dict(era="kings", en=[

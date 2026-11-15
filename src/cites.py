@@ -231,7 +231,7 @@ S = {
         short=("Historia Brittonum", "Historia Brittonum"),
         t="History of the Britons (Historia Brittonum)", by=("translated by J. A. Giles, Project Gutenberg", "cyfieithiad Saesneg J. A. Giles, Project Gutenberg"),
         note=("The History of the Britons, gathered in Gwynedd about 829, which tells of Brutus and how Britain took its name from him.",
-              "Hanes y Brytaniaid, a gasglwyd yng Ngwynedd tua 829, sy’n adrodd am Brutus a sut y cafodd Prydain ei henw ganddo."),
+              "Hanes y Brythoniaid, a gasglwyd yng Ngwynedd tua 829, sy’n adrodd am Brutus a sut y cafodd Prydain ei henw ganddo."),
         url="https://www.gutenberg.org/ebooks/1972", lang="en"),
     "geoffrey-evans": dict(
         short=("Geoffrey of Monmouth", "Sieffre o Fynwy"),
