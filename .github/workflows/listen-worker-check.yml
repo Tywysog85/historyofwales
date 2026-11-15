@@ -1,12 +1,9 @@
 name: Check the Worker sends the sound
 
 # Asks the site's Cloudflare Worker for a piece of one long read and one page recording (worker/src/listen.js) and
-# shows what came back. Run it from the Actions tab, or by pushing a change to this file on a claude/ branch.
+# shows what came back. Run it by hand from the Actions tab.
 on:
   workflow_dispatch:
-  push:
-    branches: ["claude/**"]
-    paths: [".github/workflows/listen-worker-check.yml"]
 
 permissions:
   contents: read

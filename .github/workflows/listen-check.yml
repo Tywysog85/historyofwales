@@ -1,13 +1,10 @@
 name: Check the long reads read aloud
 
 # A speech recogniser writes down what each spoken long read says, and tools/check_listen.py lines that up against the
-# words of the page, so we know the recording reads every word. Run it by hand from the Actions tab, or by pushing a
-# change to tools/check_listen.py on a claude/ branch. Each shard's findings are in its log and in its artifact.
+# words of the page, so we know the recording reads every word. Run it by hand from the Actions tab (not on pushes:
+# other branches would set it off whenever they merge main). Each shard's findings are in its log and its artifact.
 on:
   workflow_dispatch:
-  push:
-    branches: ["claude/**"]
-    paths: ["tools/check_listen.py"]
 
 permissions:
   contents: read
