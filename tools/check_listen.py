@@ -36,7 +36,7 @@ def main():
         xid, lang = name.rsplit("-", 1)
         m = L.MANIFEST[xid][lang]
         path = os.path.join("/tmp", m["file"])
-        urllib.request.urlretrieve(L.RELEASE_URL + "listen/" + m["file"], path)
+        urllib.request.urlretrieve("https://github.com/Tywysog85/historyofwales/releases/download/listen/" + m["file"], path)
         segs, _ = model.transcribe(path, language=lang, beam_size=1, vad_filter=False)
         heard = words(" ".join(s.text for s in segs))
         text = words(" ".join(t for s in L.spoken(by_id[xid], lang) for _, t in s["parts"]))
