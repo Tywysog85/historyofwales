@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "Arthur’s people in full: Uthr, Gwenhwyfar, Cai, Bedwyr and Myrddin",
+     "Pobl Arthur yn llawn: Uthr, Gwenhwyfar, Cai, Bedwyr a Myrddin",
+     "Twenty-one people of Arthur’s story now have full pages with sources beside every claim: Uthr Bendragon and Eigr, Queen Gwenhwyfar, Medrawd, the warriors Cai, Bedwyr, Gwalchmai and Glewlwyd the porter, Caradog Freichfras and Tegau Eurfron, Culhwch and Olwen, Mabon, Peredur, Geraint and Enid, Myrddin, Gwyn ap Nudd, and Ceridwen, Elffin and Gwyddno Garanhir of the tale of Taliesin.",
+     "Mae gan un ar hugain o bobl stori Arthur dudalennau llawn bellach gyda ffynonellau wrth bob honiad: Uthr Bendragon ac Eigr, y Frenhines Gwenhwyfar, Medrawd, y rhyfelwyr Cai, Bedwyr, Gwalchmai a Glewlwyd y porthor, Caradog Freichfras a Thegau Eurfron, Culhwch ac Olwen, Mabon, Peredur, Geraint ac Enid, Myrddin, Gwyn ap Nudd, a Cheridwen, Elffin a Gwyddno Garanhir o chwedl Taliesin.",
+     "person-gwenhwyfar.html"),
     ("2026-11-15", "The Age of Saints in full, part three: Cunedda, Taliesin, Aneirin and the Old North",
      "Oes y Saint yn llawn, rhan tri: Cunedda, Taliesin, Aneirin a’r Hen Ogledd",
      "Eighteen more people of the Age of Saints now have full pages with sources beside every claim: Cunedda Wledig and his grandson Cadwallon Lawhir, Emrys Wledig, the poets Talhaearn, Taliesin, Aneirin and Llywarch Hen, the Men of the North Pabo, Rhydderch Hael, Owain ab Urien, Mynyddog Mwynfawr, Clydno Eidyn and Cynon, the kings Brochwel Ysgithrog, Cynan Garwyn and Gwrthefyr, and Cadwallon and Cadwaladr Fendigaid of Gwynedd.",
