@@ -1,0 +1,93 @@
+=== ENGLISH WIKIPEDIA: Donald_Davies
+Donald Watts Davies,  (7 June 1924 – 28 May 2000) was a British computer scientist and Internet pioneer who was employed at the National Physical Laboratory (NPL) in the United Kingdom.
+During 1965-1967, he and his team at the NPL invented modern data communications, including packet switching, high-speed routers, layered communication protocols, hierarchical computer networks and the essence of the end-to-end principle, concepts that are used today in computer networks worldwide. He envisioned, in 1966, that there would be a single network for data and telephone communications. Davies proposed and studied a commercial national data network in the United Kingdom and designed and built the first implementation of packet switching in the local-area NPL network in 1969 to demonstrate the technology. Many of the wide-area packet-switched networks built in the late 1960s and 1970s were similar in nearly all respects to his original 1965 design. Davies' work influenced the ARPANET in the United States and the CYCLADES project in France, and was key to the development of the data communications technology used in Internet, which is a network of networks.
+Davies' work was independent of the work of Paul Baran in the United States who had some similar ideas in the early 1960s, and who also provided input to the ARPANET project, after his work was highlighted by Davies' team.
+
+== Early life ==
+Davies was born in Treorchy in the Rhondda Valley, Wales. His father, a clerk at a coalmine, died a few months later, and his mother took Donald and his twin sister back to her home town of Portsmouth, England where he went to school. He attended the Southern Grammar School for Boys.
+He received a BSc degree in physics (1943) at Imperial College London, and then joined the war effort working as an assistant to Klaus Fuchs on the nuclear weapons Tube Alloys project at Birmingham University. He then returned to Imperial taking a first class degree in mathematics (1947); he was also awarded the Lubbock memorial Prize as the outstanding mathematician of his year.
+In 1955, he married Diane Burton; they had a daughter and two sons.
+
+== National Physical Laboratory ==
+
+=== Automatic Computing Engine ===
+From 1947, Davies worked at the National Physical Laboratory (NPL) at Teddington, just outside London, where Alan Turing was designing the Automatic Computing Engine (ACE) computer. Davies spotted mistakes in Turing's seminal 1936 paper On Computable Numbers, much to Turing's annoyance, which were perhaps some of the first programming bugs in existence, even if they were for a theoretical computer, the universal Turing machine. The ACE project was overambitious and floundered, leading to Turing's departure. Davies took over the project and concentrated on delivering the less ambitious Pilot ACE computer, which first worked in May 1950. A commercial spin-off, DEUCE was manufactured by English Electric Computers and became one of the best-selling machines of the 1950s.
+Davies also worked on applications of traffic simulation and machine translation. In the early 1960s, he worked on government technology initiatives designed to stimulate the British computer industry.
+
+=== Packet switching ===
+
+In 1965, Davies became interested in data communications after attending the International Federation for Information Processing (IFIP) Congress in New York City in 1965 and then visiting the Massachusetts Institute of Technology (MIT) where he had a number of conversations about the communication issues involved with time-sharing. After this, he organised a seminar at the NPL with some of the MIT scientists, including J. C. R. Licklider, to discuss Project MAC. Davies saw that a significant problem with the new time-sharing computer systems was the cost of keeping a phone connection open for each user. Davies' key insight came in the realisation that computer network traffic was inherently bursty in nature with periods of silence, compared with relatively constant telephone traffic. He applied the principle of time-sharing to the data communications line as well as the computer to invent the concept of what he called packet switching. In his first paper on the topic, he forecast today's killer app for his new communication service:
+
+The greatest traffic could only come if the public used this means for everyday purposes such as shopping... People sending enquiries and placing orders for goods of all kinds will make up a large section of the traffic... Business use of the telephone may be reduced by the growth of the kind of service we contemplate.
+Davies proposed dividing computer messages into very short messages in fixed format that are routed independently across a network, with differing routes allowed for related packets, which are reassembled at the destination. Davies used the word packet after consulting with a linguist because it was capable of being translated into languages other than English without compromise.
+The following year, he returned to work at the NPL, where he became Superintendent of the Computer Science Division and transformed its computing activity. He designed and proposed a commercial national data network based on packet switching in his 1966 Proposal for the Development of a National Communications Service for On-line Data Processing. This work was the first to describe the concept of high-speed switching nodes, today known as routers as well as interface computers. Davies applied queueing theory to show that there could be a satisfactory response time for a human user. This addressed a key question about the viability of computer networking. In this paper, he predicted there would be a single network for data and telephone communications:
+
+Computer developments in the distant future might result in one type of network being able to carry speech and digital messages efficiently.
+Davies and his team were the first to write communication protocols in a modern data-commutation context in an April 1967 memorandum A Protocol for Use in the NPL Data Communications Network written by Roger Scantlebury and Keith Bartlett.
+His work on packet switching, presented by Scantlebury, initially caught the attention of the developers of the ARPANET, a U.S. Department of Defense (DoD) network, at the Symposium on Operating Systems Principles in October 1967. The proposed network design was based on a hierarchical structure, with local networks communicating with a high level network. To deal with packet permutations (due to dynamically updated route preferences) and datagram losses (unavoidable when fast sources send to a slow destinations), he assumed that error control would be provided by end users of the network, capturing the essence of what came to be known as the end-to-end principle. In Scantlebury's report following the conference, he noted "It would appear that the ideas in the NPL paper at the moment are more advanced than any proposed in the USA". Larry Roberts, of the Advanced Research Projects Agency (ARPA) of the United States Department of Defense (DoD), applied Davies' concepts of packet switching for the ARPANET, which went on to become a predecessor to the Internet. 
+In July 1968, NPL put on a demonstration of real and simulated networks at an event organised by the Real Time Club at the Royal Festival Hall in London. Davies first presented his own ideas on packet switching at a conference in Edinburgh on 5 August 1968.  In 1969, Davies was invited to Japan to lecture on packet switching. He gave a series of nine three-hour lectures, concluding with an intense discussion with around 80 people. 
+During 1968-9, Davies directed the construction of the network, elements of which went live in early 1969, the first implementation of packet switching in the world. The local-area Mark I NPL network, became fully operational in January 1970. It was upgraded to the Mark II in 1973 with a layered protocol architecture, and remained in operation until 1986. The NPL team also carried out simulation work on packet networks, studying datagrams and network congestion in wide-area networks of a scale to facilitate data communications across the United Kingdom. These early years of computer resource sharing were documented in the 1972 film Computer Networks: The Heralds of Resource Sharing. Davies' original ideas influenced other research around the world, including Louis Pouzin's CYCLADES project in France. 
+In a 1978 special edition of the Proceedings of the IEEE on packet switching, Bob Kahn, the guest editor, quoted Davies' reflections on ten years of experience with packet communication networks:
+
+... there are three factors, above all, which critically affect the quality of the network. The most critical factor is our ability to design man-machine interfaces which are convenient and natural for most people to use. A second factor of some importance is the high reliability and availability of the services. They cannot become an integral part of indus
+
+=== WELSH WIKIPEDIA: Donald Watts Davies
+Gwyddonydd cyfrifiadurol o Gymru oedd Donald Watts Davies CBE, FRS (7 Mehefin 1924 - 28 Mai 2000) a oedd yn arloeswr y dull o drosglwyddo data bob yn swp neu bacedi (packet switching). Cafodd ei eni yn Nhreorci yng Nghwm Rhondda, Rhondda Cynon Taf, De Cymru.
+
+== Magwraeth ac addysg ==
+Ganed Donald Davies a Marion Ivey, ei efaill, ar 7 Mehefin 1924 yn Nhreorci, yn fab i John Davies a weithiai fel clerc mewn pwll glo ac a fu farw Gorffennaf 1925, a Hilda (ganed Stebbens) a oedd yn wreiddiol o Portsmouth. Ar farwolaeth ei gŵr, dychwelodd gyda'i phlant i Portsmouth. Mynychodd Donald y Portsmouth Boys' Southern Secondary School ac yna Coleg Gwyddoniaeth a Thechnoleg Ymerodrol Llundain (Coleg Imperial Llundain erbyn heddiw). Roedd hefyd yn Aelod Cyswllt o Goleg Brenhinol Gwyddoniaeth (ARCS) a derbyniodd radd BSc anrhydedd dosbarth 1af mewn Ffiseg yn 1943. Ar ddiwedd y rhyfel, yn 1947, wedi gweithio dan orfodaeth milwrol yn creu'r bom atomig, defnyddiodd y flwyddyn oedd yn weddill o'i Ysgoloriaeth Wladol i gael gradd BSc mewn mathemateg.
+
+== Gwaith ==
+Wedi gadael yr 'Imperial', gweithiodd yn y Labordy Ffiseg Cenedlaethol yn Teddington. O 1947 bu'n gweithio gydag Alan Turing ar gyfrifiadur Pilot ACE gan ddangos fod yna gamgymeriadau ym mhapur 1936 Turing On Computer Numbers. Dyma mae'n debyg y gwallau rhaglennu cyfrifiadurol cyntaf erioed.
+
+=== Methiant ===
+Wedi peth amser yn yr Unol Daleithiau ac India, dychwelodd yn 1955 i'r Labordy Ffisegol Cenedlaethol (NPL) i gynllunio a gwneud cryotronau (darnau switsio a ddefnyddia'r nodwedd o dra-dargludedd i wneud cyfrifiaduron cyflym iawn), ond bu'n aflwyddiannus oherwydd problemau peirianegol. Ymchwiliodd hefyd yn datblygu rhaglenni i gyfieithu Rwseg, ond nid oedd peiriant ar gael i ddarllen y testun, ac felly roedd yn rhatach talu cyfieithydd na gweithio ar y datblygiadau hyn.
+
+=== Cyfnewid pecynnau o ddata ===
+Yn 1965 cyhoeddodd ei waith pwysicaf: datblygodd system a oedd yn galluogi i gyfrifiaduron ddanfon pecynnau o wybodaeth i'w gilydd drwy rwydwaith. Defnyddiwyd ei gynllun gan yr Asiantaeth Cynlluniau Ymchwil Blaengar (The Advanced Research Project Agency) yn yr Unol Daleithiau a'i ymgorffori yn ARPANET. Mae "Packet Switching" (fel y gwyddwn amdano bellach), yn dal yn un o gonglfeini'r Rhyngrwyd a'r we fydeang.
+Daeth yn bennaeth ar NPL Autonomic Division yn 1966 gan weithio ar ddiogelwch rhwydwaith cyfrifiadurol ar ddiwedd y 1970au. Ymddeolodd o'r gwasanaeth sifil yn 1984 a hyd at 1999 bu'n ymgynghorydd dyfeisiau 
+
+=== PAGE: https://biography.wales/article/s8-DAVI-WAT-1924
+DAVIES, DONALD WATTS (1924-2000), pioneer of digital computing, and of packet switching for data communication | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+DAVIES, DONALD WATTS (1924-2000), pioneer of digital computing, and of packet switching for data communication
+Name: Donald Watts Davies
+Date of birth: 1924
+Date of death: 2000
+Gender: Male
+Occupation: pioneer of digital computing, and of packet switching for data communication
+Area of activity: Science and Mathematics
+Author: Mary Auronwy James
+Donald Davies was born 7 June 1924 (with his twin sister Marion Ivey) at Treorchy, Rhondda Valley, Glamorganshire, son of John Davies (a clerk at a coal mine who died in July 1925), and Hilda (née Stebbens, from Portsmouth). The widowed mother returned to Portsmouth with the young twins. Donald went to Portsmouth Boys' Southern Secondary School; the school evacuated to Brockenhurst in 1939. At Imperial College of Science and Technology, London, and as an Associate of the Royal College of Science (ARCS) he graduated BSc (Physics, 1st class honours) in 1943.
+He then had to commence his National Service and was assigned to a group under (Sir) Rudolf E. Peierls at Birmingham, working on the atomic bomb. His supervisor was the notorious Klaus Fuchs, and his duties involved him working at Imperial Chemical Industries (ICI) in Billingham, where a 235U separation plant was being developed. At the end of the war he used the remaining year of his State Scholarship to gain a BSc in Mathematics (1st class honours) in 1947 before obtaining a grant from the Department of Scientific and Industrial Research (DSIR) to work at the National Physical Laboratory (NPL) on the construction and use of the ACE pilot model electronic computer. He made numerous contributions, particularly to electromechanical components for input and output by means of Hollerith (punched) cards.
+In 1954 he was awarded a Harkness Fellowship to study in the United States of America. Unfortunately he chose the Massachusetts Institute of Technology (MIT), and found that he was not allowed to attend to the classified computer work, so he went to India on behalf of the United Nations to investigate a request from the Indian Statistical Institute for funds to buy equipment from the Union of Soviet Socialist Republics (USSR). He returned in 1955 to NPL to work on the design and fabrication of cryotrons, namely, switching elements that exploited superconductivity to build very fast computers, but their efforts foundered on engineering problems. He was also to lead a small team developing progams to translate Russian, but text was not available in machine-readable form at the time, and it cost more to keypunch than translate directly.
+In the 1960s the service for time-sharing on-line to a number of users of a large computer began. He noticed the mismatch between the messages which were at irregular intervals between the user and the machine, and the switched circuits of fixed bandwidth of the telephone network that carried the data. He considered that the kind of network needed would treat its traffic as short messages. He called this 'packet switching' and pioneering work in this field at NPL continued for 10 years.
+He turned to the practical application of cryptography to computer security c.1975. He designed the basic security scheme and was concerned with the tamper-resistant modules for the storage and transport of cryptographic keys. In all he made significant contributions to the mechanization of thought processes, involving translation, retrieval, speech recognition, learning theory, pattern recognition, cybernetics and automated reasoning, and will be most remembered for the simple and eventually compelling idea of packet switching, for which he and his collaborators produced very early a rather complete design. He retired from the scientific civil service in 1984. For the next 15 years he practised as a consultant in security engineering for financial and media industries.
+In 1969 he gave a series of nine three-hour lectures in Japan and received the John Player Award of the British Computer Society for his work on this project. He received many other honours and awards, including the Sir John Lubbock Prize in Mathematics (1946), John von Neumann Society's Award, Budapest (1985), the title of Dist. Fellow of the British Computer Society (1975), and Honorary DSc (Salford 1989). He was appointed CBE in 1983 and elected Fellow of the Royal Society in 1987.
+He published Digital Techniques (1963); with Derek Barber, Communication Networks for Computers (1973) which became a classic; with Barber, Price and Solomonides, Computer Networks and their Protocols (1979), a major contribution in this field; Security for Computer Networks (1984; 1989); and other books and joint papers in various scientific journals.
+He married in 1955 Diane Lucy E. (née Burton) and they had two sons and a daughter. He died 28 May 2000.
+Author
+Dr Mary Auronwy James
+Sources
+Who was who? , 1996-2000
+Biographical Memoirs of Fellows of the Royal Society 2002, Vol. 48, 89-96
+Further Reading
+Wikipedia Article: Donald Davies
+Additional Links
+VIAF: 46859041
+Wikidata: Q1240482
+Published date: 2012-06-06
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+James, M. A., (2012). DAVIES, DONALD WATTS (1924-2000), pioneer of digital computing, and of packet switching for data communication. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s8-DAVI-WAT-1924
+Copy to Clipboard
+-->

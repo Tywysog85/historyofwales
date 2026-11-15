@@ -1,0 +1,129 @@
+=== ENGLISH WIKIPEDIA: David_E._Hughes
+David Edward Hughes (16 May 1830 – 22 January 1900), was a Welsh-American inventor, practical experimenter, and professor of music known for his work on the printing telegraph and the microphone.  He is generally considered to have been born in London but his family moved around that time so he may have been born in Corwen, Wales.
+His family moved to the U.S. while he was a child and he became a professor of music in Kentucky. In 1855 he patented a printing telegraph.  He moved back to London in 1857 and further pursued experimentation and invention, coming up with an improved carbon microphone in 1878.
+In 1879 he identified what seemed to be a new phenomenon during his experiments: electric sparks generated in one device could be heard in a separate portable microphone apparatus he had set up.  It was most probably radio transmissions but this was nine years before electromagnetic radiation was a proven concept and Hughes was convinced by others that his discovery was simply electromagnetic induction.
+
+== Biography ==
+Hughes was born in 1830, the son of a musically talented family hailing originally from Y Bala (the place of birth was either London or Corwen, Denbighshire), and emigrated to the United States at the age of seven.  At only six years old, he is known to have played the harp and english concertina to a very high standard.  At an early age, Hughes developed such musical ability that he is reported to have attracted attention of Herr Hast, an eminent German pianist in America, who procured for him a professorship of music at St. Joseph's College in Bardstown, Kentucky.  Hughes also worked as a practical experimenter, coming up with the printing telegraph in 1855.  He moved back to London in 1857 to sell his invention, and worked on the transmission of sound over wires.  He worked on microphones and the development of the induction balance (later used in metal detectors).  Despite Hughes' facility as an experimenter, he had little mathematical training.  He was a friend of William Henry Preece.
+
+== Printing telegraph ==
+
+In 1855, Hughes designed a printing telegraph system.  In less than two years a number of small telegraph companies, including Western Union in early stages of development, united to form one large corporation — Western Union Telegraph Company — to carry on the business of telegraphy on the Hughes system.  In Europe, the Hughes Telegraph System became an international standard.
+
+== Microphone ==
+
+In 1878 Hughes published his work on the effects of sound on the powered electronic sound pickups, called "transmitters", being developed for telephones. He showed that the change in resistance in carbon telephone transmitters was a result of the interaction between carbon parts instead of the commonly held theory that it was from the compression of the carbon itself. Based on its ability to pick up extremely weak sounds, Hughes referred to it as a "microphone effect" (using a word coined by Charles Wheatstone in 1827 for a mechanical sound amplifier). He conducted a simple demonstration of this principle of loose contact by laying an iron nail across two other nails connected to a battery and galvanometer. His paper was read before the Royal Society of London by Thomas Henry Huxley on May 8, 1878, and his new "microphone" was covered in the July 1 edition of Telegraph Journal and Electrical Review. Hughes published his work during the time that Thomas Edison was working on a carbon telephone transmitter and Emile Berliner was working on a loose-contact transmitter. Both Hughes and Edison may have based their work on Philipp Reis' telephone work. Hughes would refine his microphone design using a series of "carbon pencils" stuck into blocks of carbon to better pick up sound but never patented his work, thinking it should be publicly available for development by others.
+
+== Probable pre-Hertz radio wave detection ==
+
+Hughes seems to have come across the phenomenon of radio waves nine years before they were proven to exist by Heinrich Hertz in 1888. In 1879 while working in London Hughes discovered that a bad contact in a Bell telephone he was using in his experiments seemed to be sparking when he worked on a nearby induction balance. He developed an improved detector to pick up this unknown "extra current" based on his new microphone design and developed a way to interrupt his induction balance via a clockwork mechanism to produce a series of sparks. By trial and error experiments he eventually found he could pick up these "aerial waves" as he carried his telephone device down the street out to a range of 500 yards (460 m).
+On February 20, 1880, he demonstrated his technology to representatives of the Royal Society including Thomas Henry Huxley, Sir George Gabriel Stokes, and William Spottiswoode, then president of the Society. Stokes was convinced the phenomenon Hughes was demonstrating was merely electromagnetic induction, not a type of transmission through the air. Hughes was not a physicist and seems to have accepted Stokes observations and did not pursue the experiments any further.  A connection with Hughes phenomenon and radio waves seems to show up 4 years after Heinrich Hertz's 1888 proof of their existence when Sir William Crookes mentioned in his 1892 Fortnightly Review article on Some Possibilities of Electricity that he had already participated in "wireless telegraphy" by an "identical means" to Hertz, a statement showing Crookes was probably another attendee at Hughes' demonstration.
+Hughes did not publish his findings but did finally mention them in an 1899 letter to The Electrician magazine where he commented that Hertz's experiments were "far more conclusive than mine", and that Marconi's "efforts at demonstration merit the success he has received...[and] the world will be right in placing his name on the highest pinnacle, in relation to aerial electric telegraphy". In the same publication Elihu Thomson put forward a claim that Hughes was really the first to transmit radio.
+Hughes' discovery that his devices, based on a loose contact between a carbon rod and two carbon blocks as well as the metallic granules in a microphone that exhibited unusual properties in the presence of sparks generated in a nearby apparatus, may have anticipated later devices known as coherers. The carbon rod and two carbon blocks, which he would refer to as a "coherer" in 1899 is also similar to devices known as crystal radio detectors.
+
+== The Royal Society ==
+
+Hughes was elected a Fellow of the Royal Society in June 1880, and won their Royal Medal in 1885. After Hughes' death the Hughes Medal was created by the Royal Society in his honour, to be awarded to other scientists "in recognition of an original discovery in the physical sciences, particularly electricity and magnetism or their applications". It included a gift of £1000 and was first awarded in 1902. A listing follows of Hughes Medal recipients:
+
+== Death ==
+Hughes died in London and was buried in a family vault on the outer ring of the Circle of Lebanon at Highgate Cemetery.
+His wife Anna Chadbourne Hughes was buried with him.
+In his will he left the greater part of his property (£473,034) to a trust fund, to be distributed between the four London hospitals, the Middlesex Hospital, the London Hospital, the King's College Hospital and the Charing Cross Hospital. He also left bequests to the Institute of Electrical Engineers, the Société Internationale des Electriciens, the Royal Society, the Académie des Sciences de l'Institut, and to the Royal Institution of Great Britain.
+
+== Awards ==
+The honours Hughes received as an inventor included:
+
+A Grand Gold Medal awarded at the Paris Exhibition, in 1867.
+Royal Society gold Medal in 1885.
+Society of Arts Albert Gold Medal in 1897.
+Chevalier of the Legion of Honour, presented by Napoleon III for his inventions and discoveries in 1860, granting him the title "Commander of the Imperial Order of the Legion of Honour".
+He was also awarded:
+
+The Order of Saints Maurice and Lazarus (Italy)
+The Order of the Iron Crown (Austria) which carried with it the title of Baron (Freiherr)
+The Order of Saint Anne (Russia)
+The Noble Order of Saint Michael (Bavaria)
+Commander of the Imperial Order of the Grand Cross of the Medjidie (Turkey)
+Commander of the Royal and Distinguished Order of Carlos III (Spain)
+The Grand Officer's Star
+Collar of the Royal Order of Takovo (Serbia)
+Officer of the Order of Leopold (Belgium)
+
+== Patents ==
+US patent 14917, David E Hughes, "Telegraph [with alphabetic keyboard and printer]", issued 20 May 1856 
+US patent 22531, David E Hughes, "Duplex Telegraph", issued 4 January 1859 
+US patent 22770, David E Hughes, "Printing Telegraph [with type-wheel]", issued 25 January 1859
+
+=== WELSH WIKIPEDIA: David Edward Hughes
+Gwyddonydd, telynor a dyfeiswr o Gymru oedd David Edward Hughes (16 Mai 1831 – 22 Ionawr 1900) a anwyd yng Nghorwen neu o bosib Llundain. Dyfeisiodd y teledeipiadur (neu'r telegraph) yn 1855 a'r meicroffon yn 1878.
+
+== Magwraeth ac addysg ==
+Ei dad oedd David Hughes o'r Bala a symudodd i Lundain. Gan iddynt symud o le i le, ni wyddys i sicrwydd ai yng Nghorwen ai Llundain y'i ganed. Roedd yn frawd iau i'r telynor Joseph Hughes.
+Ymfudodd gyda'i deulu i dalaith Virginia, U.D.A., pan oedd yn saith oed, a chafodd ei addysg yn S. Joseph's College, Bardstown, Kentucky. Pan oedd yn 19 dyrchafwyd ef yn athro prifysgol mewn cerddoriaeth yn y coleg hwnnw a'r flwyddyn ddilynol cafodd gadair gwyddoniaeth naturiol yno hefyd.
+
+== Gwaith y dyfeisydd ==
+Yn 21 oed dyfeisiodd 'delegraff printio' ag iddo nodweddion creadigol; gadawodd y coleg er mwyn canolbwyntio ar ddyfais a oedd yn cludo llais drwy weiren fetal, a gorffennodd y ddyfais yn 1855, cyn roi patent arni yn 1856. Ceisiodd ei marchnata (gan gynnwys taith i Loegr yn 1857 ac yna i Ffrainc) ond ni chafwyd fawr o ddiddordeb ynddi. Ond yn 1860 prynwyd y ddyfais gan Lywodraeth yr U.D. ac o fewn ychydig flynyddoedd roedd yn cael ei defnyddio drwy Ewrop; daeth y Hughes Telegraph System  hefyd yn safon drwy Ewrop.
+Yn 1879 gwnaeth arbrawf ddiddorol a brofodd fod ymbelydredd electromagnetig yn bodoli, a hynny pan drosglwyddodd signalau radio o un pen i Great Portland Street, Llundain i'r llall. Roedd hyn wyth mlynedd cyn i Heinrich Hertz gael y clod am wneud yr un peth! Roedd hefyd, ugain mlynedd cyn darllediad radio Guglielmo Marconi. Ystyrir (ym myd gwyddoniaeth) fod y methiant o'i gydanabod yn gam mawr.
+
+== Anrhydeddau ==
+
+Mae Hughes yn un o'r gwyddonwyr gyda'r nifer mwyaf o anrhydeddau erioed. Yn eu plith y mae:
+
+Medal Aur Rhwysgfawr (Y Grand Gold Medal) a gyflwynwyd iddo yn y Paris Exhibition, 1867
+Medal Aur y Gymdeithas Frenhinol yn 1885
+Medal Aur Albert gan Gymdeithas Celfyddydau Prydain yn 1897
+Am ddyfeisio'r Teledeipiadur a'r meicroffon cyflwynodd Napoleon III anrhydedd Chevalier of the Legion of Honour  gan ei wneud yn Commander of the Imperial Order of the Legion of Honour.
+Urdd Sant Meurice a Sant Lazare (gan yr Eidal)
+Urdd y Goron Haearn, a'r teitl 'Barwn' (gan Awstria)
+Urdd Santes Ann (Rwsia)
+Urdd Anrhydeddus Sant Michael (Bafaria)
+Cadlywydd Urdd FrenhinolCroes Fawr Medjidie (Twrci)
+Cadlywydd Urddau Carlos III (Sbaen)
+Seren Prif Swyddog Urdd Brenhinol Takovo (Serbia)
+Swyddog ac Urdd Brenhinol Leopold (Gwlad Bel
+
+=== PAGE: https://biography.wales/article/s-HUGH-EDW-1831
+HUGHES, DAVID EDWARD (1829 - 1900), physicist and inventor | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+HUGHES, DAVID EDWARD (1829 - 1900), physicist and inventor
+Name: David Edward Hughes
+Date of birth: 1829
+Date of death: 1900
+Spouse: Anna Merrill Hughes (née Chadbourne)
+Parent: David Hughes
+Gender: Male
+Occupation: physicist and inventor
+Area of activity: Business and Industry; Engineering, Construction, Naval Architecture and Surveying; Science and Mathematics
+Author: Edwin Augustine Owen
+Born 18 June 1829 in London (some authorities contend that he was born in Green y Ddwyryd, near Corwen), son of David Hughes, originally of Bala, afterwards of London. Migrating with the family to Virginia in 1840, he was educated at S. Joseph's College, Bardstown, Kentucky. At 19 years of age he was appointed professor of music at the college, and the next year was given also the chair of natural philosophy. At twenty-one he invented a printing telegraph of his own which had features of great ingenuity. In 1854 he resigned his teaching appointments to devote himself entirely to his invention which he completed and patented in 1855. The following year it was adopted by the American Telegraph Company. The instrument was not favourably received when he brought it to England in 1857, so he proceeded to France, when it was purchased in 1860 by the Government and installed on their lines. Within a few years it was in use all over Europe. The instrument brought him fame and laid the foundation of his wealth. He settled in London in 1875 but he never abandoned his American citizenship. In 1878 he brought out the microphone; this simple instrument caused a remarkable sensation at the time. With the aid of a few rusty nails he could make the tread of a house-fly audible to a large audience. He worked on many other subjects with successful results, and was elected F.R.S. in 1880.
+For many years towards the end of his life Hughes experimented with inductive circuits, and (without knowing it) generated electromagnetic waves which he was able to detect with his 'coherer' at distances of at least 200 yards from the source. Hughes was essentially an experimenter. He produced sensitive instruments from the most crude objects such as common nails, pill-boxes, and sealing-wax. It was said of him that 'he thought with his hands.' He died 22 January 1900 in London.
+His brother, Joseph Tudor Hughes , is separately noticed.
+Authors
+Edwin Augustine Owen , (1887 - 1973)
+Revised by the editorial team, 2023
+Sources
+T. Iorwerth Jones, ' The Contributions of Welshmen to Science ', The Transactions of the Honourable Society of Cymmrodorion , 1932-3, 94
+S. Evershed in Journal of the Institution of Electrical Engineers , 1931, 1245
+Nature , 1900, 325
+Further Reading
+Ivor Hughes, David Ellis Evans, Before we went wireless: David Edward Hughes, FRS, his life, inventions, and discoveries (1829-1900) (Bennington 2011)
+Hughes, David Edward (1829/31–1900) , Oxford Dictionary of National Biography
+Wikipedia Article: David Edward Hughes
+Additional Links
+VIAF: 79390164
+Wikidata: Q366078
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Owen, E. A., (1959). HUGHES, DAVID EDWARD (1829 - 1900), physicist and inventor. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-HUGH-EDW-1831
+Copy to Clipboard
+-->

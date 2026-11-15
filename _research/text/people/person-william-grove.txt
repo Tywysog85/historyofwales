@@ -1,0 +1,105 @@
+=== ENGLISH WIKIPEDIA: William_Robert_Grove
+Sir William Robert Grove, FRS FRSE (11 July 1811 – 1 August 1896) was a Welsh judge and physical scientist. He anticipated the general theory of the conservation of energy, and was a pioneer of fuel cell technology. He invented the Grove voltaic cell.
+
+== Early life ==
+Born in Swansea, Wales, Grove was the only child of John, a magistrate and deputy lieutenant of Glamorgan, and his wife, Anne (née Bevan).
+His early education was in the hands of private tutors, before he attended Brasenose College, Oxford to study classics, though his scientific interests may have been cultivated by mathematician Baden Powell. Otherwise, his taste for science has no clear origin though his circle in Swansea was broadly educated. He graduated in 1832.
+In 1835, he was called to the bar by Lincoln's Inn. In the same year, Grove joined the Royal Institution and was a founder of the Swansea Literary and Philosophical Society, an organisation with which he maintained close links.
+
+== Scientific work ==
+
+In 1829, at the Royal Institution, Grove met Emma Maria Powles.. They married in 1837.
+The couple embarked on a tour of the continent for their honeymoon. This sabbatical offered Grove an opportunity to pursue his scientific interests and resulted in his first scientific paper suggesting some novel constructions for electric cells.
+During 1839, Grove developed a novel form of electric cell, the Grove cell, which used zinc and platinum electrodes exposed to two acids and separated by a porous ceramic pot. Grove announced the latter development to the Académie des Sciences in Paris in 1839. In 1840 Grove invented one of the first incandescent electric lights, which was later perfected by Thomas Edison.
+Later that year, he gave another account of his development at the British Association for the Advancement of Science meeting in Birmingham, where it aroused the interest of Michael Faraday. On Faraday's invitation Grove presented his discoveries at the prestigious Royal Institution Friday Discourse on 13 March 1840.
+Grove's presentation made his reputation, and he was soon proposed for Fellowship of the Royal Society by such distinguished men as William Thomas Brande, William Snow Harris and Charles Wheatstone. Grove also attracted the attention of John Peter Gassiot, a relationship that resulted in Grove's becoming the first professor of experimental philosophy at the London Institution in 1841. Grove's inaugural lecture in 1842 was the first announcement of what Grove called the correlation of physical forces, in modern terms, the conservation of energy.
+
+In 1842, Grove developed the first fuel cell (which he called the gas voltaic battery), which produced electrical energy by combining hydrogen and oxygen, and described it using his correlation theory. In developing the cell and showing that steam could be disassociated into oxygen and hydrogen, and the process reversed, he was the first person to demonstrate the thermal dissociation of molecules into their constituent atoms. The first demonstration of this effect, he gave privately to Faraday, Gassiot and Edward William Brayley, his scientific editor.
+His work also led him to early insights into the nature of ionisation. For observations made in Ref., Grove is credited for the discovery of sputtering.
+In the 1840s, he collaborated with Gassiot at the London Institution on photography and the Daguerreotype and calotype processes. Inspired by his legal practice, he presciently observed:
+
+ It would be vain to attempt specifically to predict what may be the effect of Photography on future generations. A Process by which the most transient actions are rendered permanent, by which facts write their own annals in a language that can never be obsolete, forming documents which prove themselves, – must interweave itself not only with science but with history and legislature. 
+In 1852, he discovered striae, dark bands that occur in electrical breakdown, and investigated their character, presenting his work in an 1858 Bakerian lecture.
+
+== On the Correlation of Physical Forces ==
+
+In 1846, Grove published On The Correlation of Physical Forces in which he anticipated the general theory of the conservation of energy that was more famously put forward in Hermann von Helmholtz' Über die Erhaltung der Kraft (On the Conservation of Force) published the following year. His 1846 Bakerian lecture relied heavily on his theory.
+James Prescott Joule had been energized by his investigations into the mechanical equivalent of heat by comparing the mass of coal consumed in a steam engine with the mass of zinc consumed in a Grove battery in performing a common quantity of mechanical work. Grove was certainly familiar with William Thomson's theoretical analysis of Joule's experimental results and Thomson's immature suggestions of conservation of energy. Thomson's public champion, Peter Guthrie Tait was initially a supporter of Grove's ideas but later dismissed them with some coolness.
+Though Groves's ideas were forerunners of the theory of the conservation of energy, they were qualitative, unlike the quantitative investigations of Joule or Julius Robert von Mayer. His ideas also shaded into broader speculation, such as the nature of Olbers's paradox, which he may have discovered for himself rather than through a direct knowledge.
+
+ ... it is difficult to understand why we get so little light at night from the stellar universe, without assuming that some light is lost in its progress through space – not lost absolutely, for that would be an annihilation of force – but converted into some other mode of motion. 
+Grove also speculated that other forms of energy were yet to be discovered "as far certain as certain can be of any future event."
+
+ The probability is that, if not all, the greater number of physical phenomena are, in one sense correlative, and that, without a duality of conception, the mind cannot form an idea of them: thus motion cannot be perceived or probably imagined without parallax or relative change of position ... in all physical phenomena, the effects produced by motion are all in proportion to the relative motion. ... The question of whether there can be absolute motion, or indeed any absolute isolated force, is purely the metaphysical question of idealism or realism. 
+
+== Royal Society politics ==
+As soon as he became a Fellow of the Royal Society in 1840 Grove was a critic of the Society, deprecating its cronyism and the de facto rule of a few influential Council members. In 1843, he published an anonymous attack on the scientific establishment in Blackwood's Magazine and called for reform. In 1846 Grove was elected to the Council of the Royal Society, and was heavily involved in the campaign to modernise its charter, in addition to campaigning for the public funding of science.
+A charter committee had already been established, and Grove joined it. Groves's fellow campaigners included Gassiot, Leonard Horner and Edward Sabine. Their principal objectives were for the number of new Fellows to be subject to an annual limit, and limitation of the power of nomination to the Council. The reformers' success in 1847 led to the resignation of several key conservatives and the establishment of Grove and his associates with domination of the Council. To celebrate, the reformers founded the Philosophical Club.
+Though the Philosophical Club succeeded in ensuring that William Parsons, 3rd Earl of Rosse was appointed next President, they failed to get Grove appointed as Secretary. Grove continued to campaign for a single home for all the scientific institutions at Burlington House.
+
+== Legal career ==
+From 1846 Grove started to reduce his scientific work in favour of his professional practice at the bar, his young family providing the financial motivation; and in 1853 became a QC. The bar provided him with the opportunity to combine his legal and scientific knowledge, in particular in patent law and in the unsuccessful defence of poisoner William Palmer in 1856. He was especially involved in the photography patent cases of Beard v. Egerton (1845–1849), on behalf of Egerton, and of Talbot v. Laroche (1854). In the latter case Grove appeared for William Fox Talbot in his unsuccessful attempt to assert his calotype patent.
+Grove served on a Royal Commission on patent law and on the Metropolitan Commission of Sewers.
+In 1871 he was made judge of the Court of Common Pleas, and was appointed to the Queen's Bench in 1880. He was to have presided at the Cornwall and Devon winter assizes of 1884, which would have entailed him trying the notorious survival cannibalism case of R v. Dudley and Stephens. However, at the last minute he was substituted by Baron Huddleston, possibly because Huddleston was seen as more reliable in ensuring the guilty verdict that the judiciary required. Grove did sit as one of five judges on the final determination of the case in a divisional court of the Queen's Bench.
+Grove was a careful, painstaking and accu
+
+=== WELSH WIKIPEDIA: William Robert Grove
+Dyfeisydd a ffisegydd o Gymru oedd William Robert Grove (11 Gorffennaf 1811 – 1 Awst 1896). Yn enedigol o Abertawe, ef oedd dyfeisiwr y gell danwydd a gwnaeth lawer o waith ar gadwraeth egni. Roedd hefyd yn gyfreithiwr ac yn farnwr Uchel Lys.
+Astudiodd y clasuron yng Ngholeg y Trwyn Pres, Rhydychen 1829–32, cyn iddo ddod yn gyfreithiwr. Fe'i galwyd i'r bar yn Lincoln's Inn, Llundain, yn 1835. Yn y flwyddyn honno daeth yn aelod o Sefydliad Brenhinol (Royal Institution) yn Llundain, sefydliad ar gyfer addysg wyddonol ac ymchwil, a hefyd daeth yn aelod sefydlu'r Swansea Philosophical and Literary Society (Cymdeithas Athronyddol a Llenyddol Abertawe).
+Ym 1839 dyfeisiodd ffurf newydd o gell drydan, y Gell Grove, a ddefnyddiodd electrodau sinc a phlatinwm a oedd yn agored i ddau asid ac a wahanwyd gan lestr ceramig hydraidd.
+
+Ym 1840 dyfeisiodd un o'r lampiau trydan cyntaf a ddefnyddiodd fỳlb gwynias.
+Yn 1842 lluniodd berthynas rhwng egni mecanyddol, gwres, golau, trydan a magneteg trwy eu trin fel amlygiadau o un "grym" (egni yn nhermau modern). Yn 1846 cyhoeddodd ei ddamcaniaethau yn ei lyfr On the Correlation of Physical Forces. Mae'r cysyniad hwn yn sail i egwyddor cadwraeth egni.
+Yn 1842 creodd y gell danwydd gyntaf, sef batri a gynhyrchodd drydan trwy gyfuno hydrogen ac ocsigen.
+Yn y 1840au chwaraeodd ran bwysig wrth foderneiddio a diwygio'r Gymdeithas Frenhinol.
+Yn ddiweddarach yn y 1840au gwnaeth lai o ymchwil wyddonol a chanolbwyntiodd ar ei yrfa fel bargyfreithiwr. Fe'i penodwyd yn farnwr ym 1871.
+
+== Llyfryddiaeth ==
+William Robert Grove, On the Correlation of Physical Forces (Llundain, 1846)
+Iwan Rhys Morus, William Robert Grove: Victorian Gentleman of Science (Caerdydd: Gwasg Prifysgol Cymru, 2017)
+
+=== PAGE: https://biography.wales/article/s-GROV-ROB-1811
+GROVE, Sir WILLIAM ROBERT (1811 - 1896), scientist and lawyer | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+GROVE, Sir WILLIAM ROBERT (1811 - 1896), scientist and lawyer
+Name: William Robert Grove
+Date of birth: 1811
+Date of death: 1896
+Spouse: May Emma Maria Grove (née Powles)
+Parent: Anne Grove (née Bevan)
+Parent: John Grove
+Gender: Male
+Occupation: scientist and lawyer
+Area of activity: Law; Science and Mathematics
+Author: Griffith Milwyn Griffiths
+Born 11 July 1811 at Swansea, son of John Grove and Anne (formerly Bevan). He entered Brasenose College, Oxford, and graduated B.A. 1832, M.A. 1835. The degree of D.C.L. was conferred upon him in 1875, and that of LL.D., Cambridge, in 1879. In November 1831 he entered Lincoln's Inn, being called to the Bar in November 1835. His natural bent was towards science, and he won considerable repute for his scientific researches. He became a member of the Royal Institution, 1835, a vice-president of that body, 1844; and was elected F.R.S. in 1840. From 1840 to 1847 he held a chair of experimental philosophy in the London Institution. The Royal Society awarded him its medal in 1847. In 1853 he took silk and for some years he worked on the South Wales and Chester circuits. Between 1871 and 1887 he served as a judge; he was knighted in 1872. On his retirement he was made a member of the Privy Council, November 1887. His wife, May Emma Maria, daughter of John Diston Powles, of Summit House, Middlesex, whom he married in 1837, predeceased him in 1879. He himself died in London 1 August 1896.
+Author
+Griffith Milwyn Griffiths
+Sources
+Oxford Dictionary of National Biography (Supp.)
+Further reading
+Colin Matheson, The Glamorgan Historian , 9 (1973), 96-104
+Iwan Rhys Morus, William Robert Grove: Victorian gentleman of science (Cardiff 2017)
+John Wilson, William Wilson, James M. Wilson, William Robert Grove: the lawyer who invented the fuel cell (Metolius Ltd. 2007)
+Swansea blue plaques: William Robert Grove
+Wikipedia Article: William Robert Grove
+Works
+William Robert Grove, On the correlation of physical forces (London 1846)
+Additional Links
+VIAF: 37697176
+Wikidata: Q561117
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Griffiths, G. M., (1959). GROVE, Sir WILLIAM ROBERT (1811 - 1896), scientist and lawyer. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-GROV-ROB-1811
+Copy to Clipboard
+-->

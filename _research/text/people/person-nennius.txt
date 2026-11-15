@@ -1,0 +1,69 @@
+=== ENGLISH WIKIPEDIA: Nennius
+Nennius – or Nemnius or Nemnivus – was a Welsh monk of the 9th century. He has traditionally been credited with authorship of the Historia Brittonum, based on the prologue affixed to that work.
+Nennius was a student of Elvodugus, commonly identified with the bishop Elfodd of Bangor, who convinced British ecclesiastics to accept the Continental dating for Easter, and who died in 809 according to the Annales Cambriae.
+Nennius is believed to have lived in the area made up by Brecknockshire and Radnorshire in present-day Powys, Wales. Thus, he lived outside the Anglo-Saxon kingdoms, isolated by mountains in a rural society. Because of the lack of evidence concerning the life of Nennius, he has become the subject of legend himself. Welsh traditions include Nennius with Elbodug and others said to have escaped the massacre of Welsh monks by Ethelfrid in 613, fleeing to the north.
+
+== Authorship of the Historia Brittonum ==
+
+Nennius was traditionally credited with having written the Historia Brittonum c. 830. The Historia Brittonum was highly influential, becoming a major contributor to the Arthurian legend, in particular for its inclusion of events relevant to debate about the historicity of King Arthur. It also includes the legendary origins of the Picts, Scots, St. Germanus and Vortigern, and documents events associated with the Anglo-Saxon invasion of the 7th century as contributed by a Northumbrian document.
+Evidence suggests that the Historia Brittonum was a compilation of several sources, some of which are named by Nennius, while others are not. Some experts say that this was not the first compiled history of the Britons and that it was largely based on Gildas' De Excidio et Conquestu Britanniae written some three centuries before.   Other sources included a Life of St Germanus and several royal pedigrees.  Most other sources have not survived and therefore cannot be confirmed.  The surviving manuscripts of the Historia Brittonum appear to be redacted from several lost versions: information about Nennius contained in the Prologue and in the Apology differs, the Prologue containing an expanded form of the Apology that is only found in editions copied during the 12th century, leading experts to believe that later versions of the document were altered.  The largest known edition contains seventy-six sections including the Prologue and the Apology.  The work was translated into Irish by Giolla Coemgin in c. 1071 and is the earliest example of the original Historia Brittonum, that includes the author's name, Nennius.
+Originally written as a history of the Britons in an attempt to document a legitimate past, the Historia Brittonum contains stories of legend and superstition alike.  The historical accuracy of the Historia Brittonum is at best questionable, but the document is internally consistent and provides information from and indirectly about Nennius' sources.   Some historians argue that the Historia Brittonum gives good insight into the way 9th century Britons viewed themselves and their past.  Nennius makes several attempts to trace the history of the Britons back to the Romans and Celts through his empirical observations of what he refers to as "The Marvels" or "Wonders of Britain".  These include ruins, landmarks and other aspects of the British countryside that Nennius deems worthy of documentation.  His explanation of the physical landmarks and ruins take on a mystical interpretation despite Nennius being a Christian monk.  Within the writing of Nennius is a sense of nationalist pride attempting to legitimise the people of Britain and embellish the past through legend much as the Romans used the story of Romulus and Remus to legitimise the founding of Rome.  One such example of Nennius stressing legend is in his accounts of Arthur and his twelve battles.  The Historia Brittonum would come to be the basis on which later medieval authors such as Geoffrey of Monmouth would write the Historia Regum Britanniae, one of the early Welsh chronicles and romantic histories of King Arthur. Nennius however never refers to Arthur as a King instead calling him a "Dux Bellorum" who led the kings of Britain in battle, a military commander.
+
+== Debate regarding his life and works ==
+The Prologue, in which Nennius introduces his purpose and means for writing the British History, first appears in a manuscript from the twelfth century.  The prologues of all other manuscripts, though only included marginally, so closely resemble this first prologue that William Newell claims they must be copies. "The preface has evidently been prepared by someone who had before him the completed text of the treatise. It appears in the first instance as a marginal gloss contained in a MS. of the twelfth century;' under ordinary conditions, the chapter would unhesitatingly be set aside as a forgery." He counters Zimmer's argument by reasoning that the Irishman responsible for the "superior" Irish translations might have added his own touches, further claiming that if a Latin version of the Historia had been available in the 12th century, it would have been replicated in that language, not translated.
+David N. Dumville argues that the manuscript tradition and nature of the Prologue in particular fail to substantiate the claim that Nennius was the author of Historia Brittonum.  In his argument against Zimmer, he cites a textual inconsistency in the Irish translation regarding a place called Beulan, concluding that "we must admit to ignorance of the name of [the Historia's] ninth-century author."
+
+== Associated historians and authors ==
+Gildas – Sixth-century historian who lived in South-west Britain.  Wrote De excidio et conquestu Britanniae, which focused largely on the history of Christian Britain but fails to give an in-depth look of the pagan period.
+Bede (the Venerable Bede) – Lived in Northumbria about half a century prior to Nennius. He wrote Historia Ecclesiastica Gentis Anglorum (Ecclesiastical History of the English People) over many years (completed 731 or 732). It includes a geographical description of the British Isles and focuses on the history of the Anglo-Saxon Church from St. Augustine's 597 mission though his preamble covers earlier ages.
+William of Malmesbury – Early twelfth-century historian.  Recorded history of Britain by compiling both Anglo-Saxon and Anglo-Norman traditions.  He was the first historian of England to make use of topography and ancient monuments as historical sources.
+Geoffrey Gaimar – Twelfth-century Norman historian who wrote L'Estoire des Engleis.  It was the first known Romance in vernacular verse written in England.
+
+=== WELSH WIKIPEDIA: Nennius
+Cysylltir Nennius, neu Nemnivus (floruit efallai tua 800), a’r traethawd  Lladin Historia Brittonum, sy’n ffynhonnell bwysig ar gyfer hanes cynnar Cymru.
+
+== Tystiolaeth amdano ==
+Mae cryn dipyn o amheuaeth ai Nennius oedd awdur yr  Historia Brittonum. Mae un teulu o lawysgrifau o’r testun yma  yn ei briodoli i ‘Nennius, gostyngedig was a gweinidog Crist, trwy ras Duw, disgybl Elvodugus’. Credir mai Elfodd (weithiau Elfoddw) oedd Elvodugus; mae cyfeiriadau ato yn yr Annales Cambriae yn perswadio eglwys Cymru i newid eu dull o benderfynu dyddiad y Pasg i gydymffurfio a gweddill yr eglwys Gatholig. Roedd hyn yn 768, ac yn nes ymlaen cyfeirir at farw Elfodd yn  809.  Gellir casglu felly fod y Nennius yma yn ei flodau tua’r flwyddyn 800.
+Yn ôl  David N. Dumville dim ond un teulu o lawysgrifau sy’n priodoli yr Historia Brittonum i Nennius, ac mae’r rhain i gyd yn deillio o lawysgrif o’r 11g, tra nad yw llawysgrifau sy’n deillio o ffynhonnell gynharach yn priodoli’r gwaith i Nennius.
+Mae hefyd gofnod mewn llawysgrif Gymraeg o’r 9g am ysgolhaig o’r enw Nennius a atebodd gyhuddiad ysgolhaig Sacsonaidd nad oedd gan y Brythoniaid ei gwyddor eu hunain trwy ddyfeisio gwyddor yn y fan a’r lle.  Nid oes sicrwydd a yw hwn yr un person â Nennius, disgybl Elfodd.
+
+== Llyfryddiaeth ==
+David N. Dumville, ‘Nennius and the Historia Brittonum’, Studia Celtica, 10/11 (1975/6), 78-95
+Nora K. Chadwick, ‘Early Culture and Learning in North Wales’, Studies in the Early British Church (1958).
+John Owen Jones (gol.), O Lygad y Ffynnon: cyfieithiadau o weithiau haneswyr boreuaf Cymru (Davies ac Evans, Y Bala, 1890)
+John Morris (gol.), Nennius: British History, and The Welsh Annals (Phillimore, Llundain, 1980). Cyfres 'History from the Sources' (Lladin gwreiddiol a chyfieithiad Saesneg)
+
+=== PAGE: https://biography.wales/article/s-NENN-IUS-0800
+NENNIUS (NEMNIUS, NEMNIUUS) (fl. c. A.D. 800), monk and antiquary | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+NENNIUS (NEMNIUS, NEMNIUUS) (fl. c. A.D. 800), monk and antiquary
+Name: Nennius
+Gender: Male
+Occupation: monk and antiquary
+Area of activity: History and Culture; Literature and Writing
+Author: William Hopkin Davies
+Nennius is the traditional author of the early Latin compilation known as the 'Historia Brittonum,' which purports to give an account of British history from the time of Julius Caesar to towards the end of the 7th century A.D. In the preface he describes himself as a disciple of Elvodugus , who died in A.D. 809, with the title of 'chief bishop in the land of Gwynedd.' We may infer that Nennius held the same more cosmopolitan views of Christian practice as his master; but apart from his own disclaimer to any literary or intellectual pretensions, to which his poor latinity and total lack of any critical acumen bear ample witness, virtually nothing further is known of him. It may be that he was a native of the eastern districts of South Wales, as the internal evidence of his work indicates. It is unlikely that the 'Liber Commonei' at Oxford (Bodl. Auct. F. 4. 32) was written by him personally, but a reference in it shows that his name and probably his work were known in A.D. 820. He is also mentioned by name in the 'Psalter of Cashel' by Cormac mac Cuilennain (A.D. 836 - 908). As for the work itself, the 'Historia Brittonum' in its fullest form comprises a preface and seventy-six sections or chapters, which can be grouped conveniently as follows (cf. the Mommsen-Lot text): (a) The Preface; (b) The Six Ages of the World, 1-6; (c) The History proper, § §7-56; (d) The Anglo-Saxon Genealogies, etc., § §57-65; (e) Computations and the twenty-eight Cities of Britain, § 66; (f) The Marvels of Britain, etc., § §67-76. With the exception of the preface all these sections are found together in only one 11th century MS., B.M. Harl. 3859, which also contains the text of the 'Annales Cambriae' and the Welsh Genealogies. In spite of much scholarly criticism the question of the original nature of the 'Historia Brittonum', and the extent of later accretions is still undecided. Broadly speaking, one school holds that most of the present material in the 'Historia Brittonum' was already extant in an earlier anonymous 'Volume of Britain,' which provided the basis for the Nennian and subsequent editions (compare the claims made for the 'Lebor Bretnach,' the 11th century Irish version of Nennius by Gilla Coemain); others find sound reasons for holding that the Preface, most of § §7-56, the section on the Cities of Britain, and some of the Marvels comprised the original work of Nennius himself, c. A.D. 796-800, and that later editors or copyists incorporated other material according to their own special interests. Nennius himself tells us that he has made use of the chronicles of Eusebius, Jerome, Isidore, and Prosper, the annals of the Romans, Irish, and Saxons, and native tradition, including a 'liber beati Germani.' His debt to the 'De Excidio Britanniae' of Gildas for events to c. A.D. 540 is obvious, but the question of his knowledge and use of Bede depends on the view taken of the composition of the 'Historia Brittonum.' Whatever his sources, the resulting compilation is a travesty of sober history, though certain sections, e.g. the genealogies, are of considerable historical importance. The real value of Nennius's work, however, is in the material which it affords for the study of the Arthurian Legend and early Celtic literature and learning in general.
+An English translation was published by A. W. Wade-Evans (1938); also text and translation by John Morris, Historia Brittonum and the Welsh Annals (1980). Important discussions by David N. Dumville are found in his Histories and Pseudo-Histories of the Insular Middle Ages (1990) and contrast P. J. C. Field in Studia Celtica , 30 (1996), 159-65.
+Author
+Professor William Hopkin Davies
+Sources
+Zimmer, Nennius vindicatus. Uber entstehung, geschichte und quellen der Historia Brittonum (Berlin 1893), Berlin, 1893
+F. Lot, Nennius et l'Historia Brittonum Étude critique, suivie d'une édition des diverses versions de ce texte (Paris 1934)
+Theodore Mommsen's in Monumenta Germaniae Historica. Auctores antiquissimi (Berlin 1894), tom. xiii,
+J. E. Lloyd, A History of Wales from the Earliest Times to the Edwardian Conquest (London 1911) , i, 223-6
+Bulletin of the Board of Celtic Studies , xii, 380 ff
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Davies, W. H., (1959). NENNIUS (NEMNIUS, NEMNIUUS) (fl. c. A.D. 800), monk and antiquary. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-NENN-IUS-0800
+Copy to Clipboard
+-->
