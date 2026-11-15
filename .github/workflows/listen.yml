@@ -17,8 +17,10 @@ on:
 permissions:
   contents: write
 
+# one run at a time per branch: other branches set this off when they merge main (the request file changes there),
+# and with one shared group their do-nothing runs pushed out the real one waiting its turn
 concurrency:
-  group: listen
+  group: listen-${{ github.ref_name }}
   cancel-in-progress: false
 
 jobs:
