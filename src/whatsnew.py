@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "The Druids in the words of every ancient writer",
+     "Y Derwyddon yng ngeiriau pob hen awdur",
+     "The Druids long read now gathers what seventeen writers of Greece and Rome said in praise of the Druids, from Caesar, Strabo and Diodorus to Dio Chrysostom, Clement of Alexandria, Ausonius and Ammianus Marcellinus, each in their own words, with a new section on why the Druids taught in the oak groves.",
+     "Mae erthygl y Derwyddon bellach yn casglu’r hyn a ddywedodd dau ar bymtheg o awduron Groeg a Rhufain i ganmol y Derwyddon, o Gesar, Strabo a Diodorus i Dio Chrysostom, Clement o Alecsandria, Ausonius ac Ammianus Marcellinus, pob un yn ei eiriau ei hun, gydag adran newydd ar pam y dysgai’r Derwyddon yn llwyni’r derw.",
+     "story-druids.html"),
     ("2026-11-15", "The Age of Saints in full, part two: Teilo, Gwenfrewi, Tewdrig and Malo",
      "Oes y Saint yn llawn, rhan dau: Teilo, Gwenfrewi, Tewdrig a Malo",
      "Twenty more people of the Age of Saints now have full pages with sources beside every claim: Deiniol, Non, Teilo, Padarn, Cybi, Beuno, Gwenfrewi, Melangell, Euddogwy, Gwynllyw, Gwladys, Cyndeyrn, Asa, Tudno, Tudwal, Gwenole and Malo, with the kings of Arthur’s line, Tewdrig the martyr, Meurig ap Tewdrig and Morgan Mwynfawr.",
