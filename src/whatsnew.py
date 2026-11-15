@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "The first people in full: the Mabinogi’s heroes, Caratacus, Macsen and the Red Lady",
+     "Y bobl gyntaf yn llawn: arwyr y Mabinogi, Caradog, Macsen a’r Ddynes Goch",
+     "The thirty-six people of the earliest ages now have full pages with sources beside every claim and a reading list: the Red Lady of Paviland; Beli Mawr, Caswallon, Lludd and Llefelys, Cynfelyn and Brân; Pwyll, Rhiannon, Pryderi, Branwen, Manawydan, Math, Gwydion, Arianrhod, Lleu, Blodeuwedd and all the people of the Four Branches; Caratacus and Buddug; King Lleurwg, Julius and Aaron, Macsen Wledig, Elen of the Hosts, Cynan Meiriadog, Pelagius and Coel Hen.",
+     "Mae gan un ar bymtheg ar hugain o bobl yr oesoedd cynharaf dudalennau llawn bellach, gyda ffynonellau wrth bob honiad a rhestr ddarllen: Dynes Goch Pafiland; Beli Mawr, Caswallon, Lludd a Llefelys, Cynfelyn a Brân; Pwyll, Rhiannon, Pryderi, Branwen, Manawydan, Math, Gwydion, Arianrhod, Lleu, Blodeuwedd a holl bobl y Pedair Cainc; Caradog a Buddug; y Brenin Lleurwg, Julius ac Aaron, Macsen Wledig, Elen Luyddog, Cynan Meiriadog, Pelagius a Choel Hen.",
+     "person-macsen-wledig.html"),
     ("2026-11-15", "Wales today in full, part two: the Coast Path, the slate landscape and a Cabinet that meets in Welsh",
      "Cymru heddiw yn llawn, rhan dau: Llwybr yr Arfordir, tirwedd y llechi a Chabinet sy’n cwrdd yn Gymraeg",
      "The last nineteen timeline events, from 2012 to 2026, now have full pages with pictures and sources, so every event on the timeline has its own full page: the Wales Coast Path, Swansea’s League Cup, the NATO summit at Newport, the Future Generations Act, Euro 2016, Cymraeg 2050, Geraint Thomas’s Tour, the Grand Slam of 2019, Cofiwch Dryweryn walls across the world, the Senedd’s new name, votes at sixteen, the slate landscape as World Heritage, the World Cup in Qatar, the new Curriculum for Wales, Wales women at the Euros, Epynt remembered, the bigger Senedd, Plaid Cymru’s win and the first Cabinet meeting held in Welsh.",
