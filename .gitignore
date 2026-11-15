@@ -14,3 +14,6 @@ wrangler.log
 
 # the words of every page read aloud, made by the build for tools/make_listen.py
 _listen/
+
+# the English spelling and grammar report (tools/spellcheck/check_english.py)
+_spellcheck/

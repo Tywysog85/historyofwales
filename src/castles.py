@@ -315,7 +315,7 @@ add("Q1774870", "norman", "Gerald of Windsor; rebuilt by William Marshal the you
     "Yn uchel uwchben ceunant afon Teifi. Cipiodd yr Arglwydd Rhys ef yn 1164, a pheintiodd Turner ei dyrau.",
     ["person-yr-arglwydd-rhys.html"])
 add("Q1585849", "norman", "Roger, Bishop of Salisbury", "Roger, Esgob Caersallog", "1106",
-    "In 1136 the princess Gwenllian led a Welsh army against Kidwelly and fell in battle near by, at Maes Gwenllian.",
+    "In 1136 the princess Gwenllian led a Welsh army against Kidwelly and fell in battle nearby, at Maes Gwenllian.",
     "Yn 1136 arweiniodd y dywysoges Gwenllian fyddin Gymreig yn erbyn Cydweli a syrthio mewn brwydr gerllaw, ym Maes Gwenllian.",
     ["person-gwenllian.html"])
 add("Q911714", "norman", "Norman lords; made a Tudor mansion by Sir John Perrot", "Arglwyddi Normanaidd; fe’i gwnaed yn blasty Tuduraidd gan Syr John Perrot", "12th century; 1580s",

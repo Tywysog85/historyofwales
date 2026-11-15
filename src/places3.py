@@ -95,7 +95,7 @@ LONG = {
 
  "aberffraw": (
   ["## The chief court of Gwynedd",
-   "Aberffraw, a village by the sea on the south-west coast of Ynys Môn, was the chief court of the kings of Gwynedd. Gerald of Wales named it as the royal seat of the north, one of the three royal seats of Wales.[[cite:pl-gerald-seats]] Welsh tradition holds that Rhodri Mawr left Aberffraw to his son Anarawd, and Anarawd’s line ruled Gwynedd for the next four hundred years.",
+   "Aberffraw, a village by the sea on the south-west coast of Ynys Môn, was the chief court of the kings of Gwynedd. Gerald of Wales named it the royal seat of the north, one of the three royal seats of Wales.[[cite:pl-gerald-seats]] Welsh tradition holds that Rhodri Mawr left Aberffraw to his son Anarawd, and Anarawd’s line ruled Gwynedd for the next four hundred years.",
    "Here the kings and princes kept their hall, their law court and their household of officers, the steward, the judge, the chief poet and the rest, as the Laws of Hywel Dda describe them. From the 1230s Llywelyn the Great called himself Prince of Aberffraw and Lord of Snowdon, and the name of this small place stood for the whole of Gwynedd.",
    "## In the Mabinogi",
    "In the Second Branch of the Mabinogi, Branwen daughter of Llŷr is married to Matholwch, king of Ireland, at Aberffraw, and the wedding feast is held here in tents, because no house could hold Bendigeidfran.",

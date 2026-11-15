@@ -688,7 +688,7 @@ def pages():
                 f'<a class="btn" href="visit.html?from={e(from_q)}&amp;p={ids}&amp;nf=1">{bi("Change this day", "Newid y diwrnod")} →</a></p>')
         others = sorted((i for i, s in enumerate(S) if i not in route and s["e"] != "outside" and _km(start, (s["lat"], s["lon"])) <= 30),
                         key=lambda i: _km(start, (S[i]["lat"], S[i]["lon"])))[:12]
-        more = "".join(f'<li class="vp-near{" wl-card" if (S[i]["href"] or S[i]["url"]) else ""}"><b>{bi(S[i]["en"], S[i]["cy"])}</b><span>{bi(f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} miles · {ENTRY[S[i]["e"]][0]}", f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} milltir · {ENTRY[S[i]["e"]][1]}")}</span>'
+        more = "".join(f'<li class="vp-near{" wl-card" if (S[i]["href"] or S[i]["url"]) else ""}"><b>{bi(S[i]["en"], S[i]["cy"])}</b><span>{bi(f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} mile{"" if miles(road_km(start, (S[i]["lat"], S[i]["lon"]))) == 1 else "s"} · {ENTRY[S[i]["e"]][0]}", f"{miles(road_km(start, (S[i]["lat"], S[i]["lon"])))} milltir · {ENTRY[S[i]["e"]][1]}")}</span>'
                        + (f'<a class="wl" href="{S[i]["href"]}">{bi(S[i]["en"], S[i]["cy"])}</a>' if S[i]["href"] else
                           f'<a class="wl" href="{e(S[i]["url"])}" target="_blank" rel="noopener">{bi(S[i]["en"], S[i]["cy"])}</a>' if S[i]["url"] else "") + "</li>" for i in others)
         lede_en = f"A day out from {st[0]}: {len(route)} historic places in the best order, with drive times, how to get in, and a map to print."
