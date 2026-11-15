@@ -1,103 +1,197 @@
 {
- "branch": "",
- "out": "_research/ev-tudor",
+ "branch": "claude/project-thread-2gd4b7",
+ "out": "_research/ev-revival",
  "max": 300,
  "people": [
   {
-   "slug": "dale",
-   "name": "Mill Bay Dale",
-   "wiki": "Henry_VII_of_England",
+   "slug": "wynne",
+   "name": "Ellis Wynne",
+   "wiki": "Ellis_Wynne",
    "search": [
-    "Mill Bay Pembrokeshire",
-    "Dale Pembrokeshire",
-    "Henry VII landing Dale"
+    "Ellis Wynne Lasynys",
+    "Gweledigaetheu y Bardd Cwsc",
+    "Lasynys Fawr"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "bosworth",
-   "name": "Battle of Bosworth Field",
-   "wiki": "Battle_of_Bosworth_Field",
+   "slug": "lhuyd",
+   "name": "Edward Lhuyd",
+   "wiki": "Edward_Lhuyd",
    "search": [
-    "Battle of Bosworth",
-    "Bosworth battlefield",
-    "Rhys ap Thomas"
+    "Edward Lhuyd",
+    "Archaeologia Britannica",
+    "Lloydia serotina"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "arthur",
-   "name": "Arthur Prince of Wales",
-   "wiki": "Arthur,_Prince_of_Wales",
+   "slug": "theophilus",
+   "name": "Theophilus Evans",
+   "wiki": "Theophilus_Evans",
    "search": [
-    "Arthur Prince of Wales 1486",
-    "Prince Arthur Tudor portrait"
+    "Theophilus Evans",
+    "Drych y Prif Oesoedd",
+    "Llangamarch church"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "amerike",
-   "name": "Richard Amerike",
-   "wiki": "Richard_Amerike",
+   "slug": "carter",
+   "name": "Isaac Carter",
+   "wiki": "Isaac_Carter",
    "search": [
-    "Richard Amerike",
-    "John Cabot Matthew ship Bristol"
+    "Isaac Carter printer",
+    "Adpar",
+    "Newcastle Emlyn"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "carew",
-   "name": "Carew Castle",
-   "wiki": "Carew_Castle",
+   "slug": "yale",
+   "name": "Elihu Yale",
+   "wiki": "Elihu_Yale",
    "search": [
-    "Carew Castle",
-    "Rhys ap Thomas tomb"
+    "Elihu Yale",
+    "Elihu Yale tomb Wrexham",
+    "Plas yn Iâl"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "caerwys",
-   "name": "Caerwys",
-   "wiki": "Caerwys",
+   "slug": "barti",
+   "name": "Bartholomew Roberts",
+   "wiki": "Bartholomew_Roberts",
    "search": [
-    "Caerwys",
-    "Caerwys eisteddfod"
+    "Bartholomew Roberts",
+    "Barti Ddu",
+    "Little Newcastle Pembrokeshire"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "acts",
-   "name": "Laws in Wales Acts 1535 and 1542",
-   "wiki": "Laws_in_Wales_Acts_1535_and_1542",
+   "slug": "gjones",
+   "name": "Griffith Jones",
+   "wiki": "Griffith_Jones_(priest)",
    "search": [
-    "Laws in Wales Acts",
-    "Act of Union 1536 Wales",
-    "Ludlow Castle"
+    "Griffith Jones Llanddowror",
+    "Llanddowror church",
+    "Welch Piety"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "sessions",
-   "name": "Court of Great Sessions in Wales",
-   "wiki": "Court_of_Great_Sessions_in_Wales",
+   "slug": "harris",
+   "name": "Howell Harris",
+   "wiki": "Howell_Harris",
    "search": [
-    "Court of Great Sessions",
-    "Shire Hall Brecon",
-    "Beaumaris Courthouse"
+    "Howell Harris",
+    "Daniel Rowland Llangeitho",
+    "Llangeitho"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "pantycelyn",
+   "name": "William Williams Pantycelyn",
+   "wiki": "William_Williams_Pantycelyn",
+   "search": [
+    "William Williams Pantycelyn",
+    "Pantycelyn farmhouse",
+    "Williams Pantycelyn memorial chapel Llandovery"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "lmorris",
+   "name": "Lewis Morris",
+   "wiki": "Lewis_Morris",
+   "search": [
+    "Lewis Morris cartographer",
+    "Plans of harbours bars bays and roads in St George's Channel",
+    "Morris brothers Anglesey"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "cymmrodorion",
+   "name": "Honourable Society of Cymmrodorion",
+   "wiki": "Honourable_Society_of_Cymmrodorion",
+   "search": [
+    "Cymmrodorion",
+    "Richard Morris Cymmrodorion"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "trefeca",
+   "name": "Trefeca",
+   "wiki": "Coleg_Trefeca",
+   "search": [
+    "Trefeca",
+    "Coleg Trefeca",
+    "Howell Harris Trefeca"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "dowlais",
+   "name": "Dowlais Ironworks",
+   "wiki": "Dowlais_Ironworks",
+   "search": [
+    "Dowlais Ironworks",
+    "Dowlais stables",
+    "Dowlais iron works"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "cyfarthfa",
+   "name": "Cyfarthfa Ironworks",
+   "wiki": "Cyfarthfa_Ironworks",
+   "search": [
+    "Cyfarthfa Ironworks",
+    "Cyfarthfa Castle",
+    "Cyfarthfa blast furnaces"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "parys",
+   "name": "Parys Mountain",
+   "wiki": "Parys_Mountain",
+   "search": [
+    "Parys Mountain",
+    "Mynydd Parys",
+    "Thomas Williams Copper King"
    ],
    "files": [],
    "n": 8,
@@ -105,348 +199,104 @@
   },
   {
    "slug": "price",
-   "name": "Yny lhyvyr hwnn",
-   "wiki": "Yny_lhyvyr_hwnn",
+   "name": "Richard Price",
+   "wiki": "Richard_Price",
    "search": [
-    "Yny lhyvyr hwnn",
-    "John Price Brecon"
+    "Richard Price philosopher",
+    "Richard Price portrait",
+    "Tynton Llangeinor"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "salesbury",
-   "name": "William Salesbury",
-   "wiki": "William_Salesbury",
+   "slug": "hafod",
+   "name": "Hafod Uchtryd",
+   "wiki": "Hafod_Estate",
    "search": [
-    "William Salesbury",
-    "Salesbury dictionary 1547",
-    "Plas Isa Llanrwst"
+    "Hafod Uchtryd",
+    "Hafod estate Ystwyth",
+    "Thomas Johnes Hafod"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "recorde",
-   "name": "Robert Recorde",
-   "wiki": "Robert_Recorde",
+   "slug": "charles",
+   "name": "Thomas Charles",
+   "wiki": "Thomas_Charles",
    "search": [
-    "Robert Recorde",
-    "Whetstone of Witte equals sign",
-    "Robert Recorde memorial Tenby"
+    "Thomas Charles Bala",
+    "Thomas Charles statue Bala",
+    "Mary Jones Bible"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "twm",
-   "name": "Twm Siôn Cati",
-   "wiki": "Twm_Siôn_Cati",
+   "slug": "corwen",
+   "name": "Corwen eisteddfod 1789",
+   "wiki": "Owain_Myfyr",
    "search": [
-    "Twm Siôn Cati",
-    "Twm Sion Cati cave",
-    "Tregaron"
+    "Owain Myfyr",
+    "Gwyneddigion",
+    "Corwen 1789 eisteddfod"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "act1563",
-   "name": "Welsh Bible Act 1563",
-   "wiki": "Act_for_the_Translating_of_the_Bible_into_the_Welsh_Tongue_1563",
+   "slug": "gorsedd",
+   "name": "Gorsedd",
+   "wiki": "Gorsedd_Cymru",
    "search": [
-    "Welsh Bible Act 1563",
-    "Book of Common Prayer Welsh 1567"
+    "Iolo Morganwg",
+    "Gorsedd Primrose Hill",
+    "Gorsedd stones"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "nt1567",
-   "name": "William Salesbury New Testament",
-   "wiki": "William_Salesbury",
+   "slug": "canal",
+   "name": "Glamorganshire Canal",
+   "wiki": "Glamorganshire_Canal",
    "search": [
-    "Testament Newydd 1567",
-    "Salesbury New Testament",
-    "Richard Davies bishop St Davids"
+    "Glamorganshire Canal",
+    "Glamorganshire Canal Cardiff",
+    "Glamorganshire Canal Merthyr"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "robert",
-   "name": "Gruffydd Robert",
-   "wiki": "Gruffydd_Robert",
+   "slug": "jevans",
+   "name": "John Evans",
+   "wiki": "John_Evans_(explorer)",
    "search": [
-    "Gruffydd Robert",
-    "Dosparth Byrr",
-    "Milan Cathedral"
+    "John Evans explorer Waunfawr",
+    "Mandan village",
+    "Evans map Missouri"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "jesus",
-   "name": "Jesus College Oxford",
-   "wiki": "Jesus_College,_Oxford",
+   "slug": "fishguard",
+   "name": "Battle of Fishguard",
+   "wiki": "Battle_of_Fishguard",
    "search": [
-    "Jesus College Oxford",
-    "Hugh Price Jesus College"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "llwyd",
-   "name": "Humphrey Llwyd",
-   "wiki": "Humphrey_Llwyd",
-   "search": [
-    "Cambriae Typus",
-    "Humphrey Llwyd",
-    "Humphrey Llwyd map Wales"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "gwyn",
-   "name": "Richard Gwyn",
-   "wiki": "Richard_Gwyn",
-   "search": [
-    "Richard Gwyn",
-    "Saint Richard Gwyn",
-    "Wrexham Cathedral"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "aberdulais",
-   "name": "Aberdulais Falls",
-   "wiki": "Aberdulais_Falls",
-   "search": [
-    "Aberdulais Falls",
-    "Aberdulais tin works",
-    "Aberdulais"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "powel",
-   "name": "David Powel",
-   "wiki": "David_Powel",
-   "search": [
-    "Historie of Cambria 1584",
-    "David Powel",
-    "Madoc"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "morgan",
-   "name": "William Morgan Bible",
-   "wiki": "William_Morgan_(bishop)",
-   "search": [
-    "William Morgan Bible 1588",
-    "Tŷ Mawr Wybrnant",
-    "Bishop William Morgan"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "sdrhys",
-   "name": "Siôn Dafydd Rhys",
-   "wiki": "John_Davies_(Siôn_Dafydd_Rhys)",
-   "search": [
-    "Siôn Dafydd Rhys",
-    "Cambrobrytannicae Cymraecaeve linguae institutiones",
-    "Brecon Beacons Brithdir"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "button",
-   "name": "Thomas Button",
-   "wiki": "Thomas_Button",
-   "search": [
-    "Thomas Button",
-    "Hudson Bay",
-    "Nelson River"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "myddelton",
-   "name": "Hugh Myddelton",
-   "wiki": "Hugh_Myddelton",
-   "search": [
-    "Hugh Myddelton",
-    "New River London",
-    "Hugh Myddelton statue Islington"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "parry",
-   "name": "Richard Parry 1620 Bible",
-   "wiki": "Richard_Parry_(bishop)",
-   "search": [
-    "1620 Welsh Bible",
-    "John Davies Mallwyd",
-    "Mallwyd church"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "prys",
-   "name": "Edmwnd Prys",
-   "wiki": "Edmund_Prys",
-   "search": [
-    "Edmwnd Prys",
-    "Edmund Prys",
-    "Maentwrog church"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "beiblbach",
-   "name": "Y Beibl Bach 1630",
-   "wiki": "Welsh_Bible",
-   "search": [
-    "Beibl Bach 1630",
-    "Welsh Bible 1630",
-    "Welsh Bible"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "davies",
-   "name": "John Davies of Mallwyd",
-   "wiki": "John_Davies_(Mallwyd)",
-   "search": [
-    "John Davies Mallwyd",
-    "Dictionarium Duplex",
-    "Mallwyd church"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "llanfaches",
-   "name": "Llanvaches",
-   "wiki": "Llanvaches",
-   "search": [
-    "Llanvaches",
-    "Llanfaches",
-    "William Wroth"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "stfagans",
-   "name": "Battle of St Fagans",
-   "wiki": "Battle_of_St_Fagans",
-   "search": [
-    "Battle of St Fagans",
-    "St Fagans Castle",
-    "St Fagans"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "vaughan",
-   "name": "Henry Vaughan",
-   "wiki": "Henry_Vaughan",
-   "search": [
-    "Henry Vaughan",
-    "Silex Scintillans",
-    "Llansantffraed Henry Vaughan grave"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "llwydm",
-   "name": "Morgan Llwyd",
-   "wiki": "Morgan_Llwyd",
-   "search": [
-    "Morgan Llwyd",
-    "Llyfr y Tri Aderyn",
-    "Cynfal Fawr"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "hmorgan",
-   "name": "Henry Morgan",
-   "wiki": "Henry_Morgan",
-   "search": [
-    "Henry Morgan",
-    "Henry Morgan Panama",
-    "Panama Viejo"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "canwyll",
-   "name": "Rhys Prichard",
-   "wiki": "Rhys_Prichard",
-   "search": [
-    "Rhys Prichard",
-    "Canwyll y Cymry",
-    "Llandovery church"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "tract",
-   "name": "Welsh Tract",
-   "wiki": "Welsh_Tract",
-   "search": [
-    "Welsh Tract",
-    "Merion Friends Meeting House",
-    "Bryn Mawr Pennsylvania",
-    "Radnor Pennsylvania"
+    "Battle of Fishguard",
+    "Jemima Nicholas",
+    "Carregwastad Point",
+    "Royal Oak Fishguard"
    ],
    "files": [],
    "n": 8,
