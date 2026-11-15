@@ -69,7 +69,7 @@ def main():
         parts = []
         try:
             if x.get("wiki"):
-                parts.append(f"=== ENGLISH WIKIPEDIA: {x['wiki']}\n" + wiki("en", urllib.parse.unquote(x["wiki"]).replace("_", " "), wn))
+                parts.append(f"=== ENGLISH WIKIPEDIA: {x['wiki']}\n" + wiki("en", urllib.parse.unquote(x["wiki"]).replace("_", " "), x.get("wiki_chars", wn)))
         except Exception as err:  # noqa: BLE001
             parts.append(f"=== ENGLISH WIKIPEDIA: {x.get('wiki')} FAILED {err}")
         try:
@@ -80,7 +80,7 @@ def main():
         urls = [rec[k] for k in ("dwb", "coflein", "cadw") if rec.get(k)] + list(x.get("urls", []))
         for u in urls:
             try:
-                parts.append(f"=== PAGE: {u}\n" + page_text(u, pn))
+                parts.append(f"=== PAGE: {u}\n" + page_text(u, x.get("chars", pn)))
             except Exception as err:  # noqa: BLE001
                 parts.append(f"=== PAGE: {u} FAILED {err}")
             time.sleep(0.5)
