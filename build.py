@@ -515,6 +515,8 @@ def page(path, title, desc, main_html, era=None, og_type="article", ld=None, act
         main_html += f'<section class="tight page-refs"><div class="wrap narrow">{refs_block(rk, rintro)}</div></section>'
     if path != "404.html":
         main_html += AB.page_info(path, title, first)   # written by, first published, last updated, report a mistake (src/about.py)
+    if 'class="listen ' in main_html and "listen.js" not in extra:   # a page read aloud (src/listen.py)
+        extra += f'<script src="listen.js?v={_static_fp("listen.js")}" defer></script>\n'
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -1067,8 +1069,9 @@ def person_page(p):
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
     coded = any(a.startswith(("## ", "> ", "|| ")) for a in long_en)
     body = prose_bi(long_en, long_cy, cls="story prose") if coded else paras(long_en, long_cy)
+    listen = LSN.page_player("person", slug, p[3], p[4], p[7], p[8], long_en, long_cy, e)   # nothing until it is recorded
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
-            + section(meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait", "person-" + slug) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
+            + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait", "person-" + slug) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
             + PERSON_EXTRA.get(slug, lambda: "")()
             + arthur_circle(slug)
             + mabinogi_circle(slug)
@@ -1174,8 +1177,9 @@ def place_page(pl):
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
     coded = any(a.startswith(("## ", "> ", "|| ")) for a in long_en)
     body = prose_bi(long_en, long_cy, cls="story prose") if coded else paras(long_en, long_cy)
+    listen = LSN.page_player("place", pid, pl["en"], pl["cy"], pl["dEn"], pl["dCy"], long_en, long_cy, e) if long_en else ""
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', pl["ill"], era["en"], era["cy"], pl["en"], pl["cy"], pl["dEn"], pl["dCy"], art=ERA_ART[eid])
-            + section(meta + photo_fig(PH.PLACE_PHOTOS.get(pid), "", "place-" + pid) + body + visit_box(pl) + place_people(pid) + further(f"place:{pid}", pl["src"]), top=True)
+            + section(listen + meta + photo_fig(PH.PLACE_PHOTOS.get(pid), "", "place-" + pid) + body + visit_box(pl) + place_people(pid) + further(f"place:{pid}", pl["src"]), top=True)
             + (section(TN.place_block(pid), "Then and now", "Ddoe a heddiw") if pid in TN.BY_PLACE else "")
             + story_feature("places", pid)
             + (section(f'<ol class="era-events">{"".join(event_li(ev) for ev in related)}</ol>', "What happened here", "Beth ddigwyddodd yma") if related else "")
@@ -1892,10 +1896,17 @@ def legend_credit(art):
             f'<a href="{ph[3]}" rel="noopener license">{ph[2]}</a>, Wikimedia Commons.</p>')
 
 
+def legend_listen(x):
+    """The Listen box of a legend: the tale, then the history behind it (src/listen.py; nothing until it is recorded)."""
+    hl_en, hl_cy = x.get("hLabelEn", "The history behind the legend"), x.get("hLabelCy", "Yr hanes y tu ôl i’r chwedl")
+    return LSN.page_player("legend", x["id"], x["en"], x["cy"], x["sumEn"], x["sumCy"],
+                           list(x["pEn"]) + [f"## {hl_en}", x["hEn"]], list(x["pCy"]) + [f"## {hl_cy}", x["hCy"]], e)
+
+
 def legend_page(x, i):
     nxt = F.LEGENDS[(i + 1) % len(F.LEGENDS)]
     main = (hero(x["era"], f'<a href="index.html">{SITE}</a> / <a href="legends.html">{bi("Legends", "Chwedlau")}</a>', "book", x["place"], x["place"], x["en"], x["cy"], x["sumEn"], x["sumCy"], art=x["art"], photo=True)
-            + f'<section class="article"><div class="wrap narrow">{prose_bi(x["pEn"], x["pCy"], "prose tale")}'
+            + f'<section class="article"><div class="wrap narrow">{legend_listen(x)}{prose_bi(x["pEn"], x["pCy"], "prose tale")}'
               f'<div class="behind"><p class="eyebrow">{bi(x.get("hLabelEn", "The history behind the legend"), x.get("hLabelCy", "Yr hanes y tu ôl i’r chwedl"))}</p><p>{bi(x["hEn"], x["hCy"])}</p></div>'
               + (f'<p class="l-links">' + "".join(f'<a class="btn" href="{h}">{bi(en, cy)} →</a>' for h, en, cy in x["links"]) + '</p>' if x.get("links") else "") +
               f'<p class="byline"><button type="button" class="copy" data-copy="legend-{x["id"]}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>{legend_credit(x["art"])}</div></section>'
@@ -5166,6 +5177,11 @@ def main():
     pages.update(RP.pages(pages.keys()))  # the reference pages: look-it-up desk, A–Z and the rest (src/refpages.py)
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))
+    # the words of every page that can be read aloud, for tools/make_listen.py (src/listen.py)
+    LSN.dump_pages(os.path.join(ROOT, "_listen", "pages.json"))
+    if os.environ.get("LISTEN_PAGES_ONLY") == "1":   # .github/workflows/listen.yml needs only that
+        print(f"_listen/pages.json: {len(LSN.PAGES)} pages")
+        return
     shared_files = shared_assets(pages)
     pages = WP.split(pages, BASE_URL, LANG_BOOT, LANG_TOGGLE, SEO.tidy_title, SEO.tidy_desc)  # English pages and their Welsh twins in cy/
     pages = {name: CITE.render(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # sources beside the claims

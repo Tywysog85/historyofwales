@@ -1,7 +1,8 @@
 name: Long reads read aloud
 
-# Makes the spoken versions of the long reads (tools/make_listen.py, src/listen.py) and keeps them on the repository's
-# "listen" release, so the repository itself stays small; deploy.yml copies them into the site.
+# Makes the spoken versions of the long reads and pages (tools/make_listen.py, src/listen.py) and keeps them on the
+# repository's releases ("listen" for the long reads, "listen-<kind>-<lang>" for pages), so neither the repository nor
+# the website holds them; the site's Cloudflare Worker sends them on to listeners (worker/src/listen.js).
 # Runs when tools/listen_request.json is pushed (on its "branch", or on main), by hand from the Actions tab, and every
 # Sunday morning, when it remakes only the long reads whose words have changed and adds any new ones.
 # Claude's cloud computer cannot reach Hugging Face, Microsoft or ElevenLabs, so this runs here.
@@ -35,6 +36,25 @@ jobs:
         run: |
           want=$(python3 -c "import json; print(json.load(open('tools/listen_request.json')).get('branch') or 'main')")
           if [ "${GITHUB_EVENT_NAME}" != "push" ] || [ "$want" = "${GITHUB_REF_NAME}" ]; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "Request is for '$want', not ${GITHUB_REF_NAME}: nothing to do."; fi
+      - uses: actions/setup-python@v5
+        if: steps.mine.outputs.go == '1'
+        with:
+          python-version: "3.12"
+      # the words of every page, from the build itself (only when pages are asked for in listen_request.json)
+      - name: The pages' words
+        if: steps.mine.outputs.go == '1'
+        run: |
+          if python3 -c "import json,sys; sys.exit(0 if json.load(open('tools/listen_request.json')).get('pages') else 1)"; then
+            pip install pillow
+            LISTEN_PAGES_ONLY=1 CARDS=0 python3 build.py
+          fi
+      - uses: actions/upload-artifact@v4
+        if: steps.mine.outputs.go == '1'
+        with:
+          name: words-pages
+          path: _listen/pages.json
+          if-no-files-found: ignore
+          retention-days: 3
       - name: What needs making
         id: plan
         if: steps.mine.outputs.go == '1'
@@ -87,6 +107,11 @@ jobs:
         shard: ${{ fromJson(needs.plan.outputs.shards) }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: words-pages
+          path: _listen
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -95,7 +120,7 @@ jobs:
           sudo apt-get install -y ffmpeg espeak-ng
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install "kokoro>=0.9" soundfile piper-tts
-      - name: Read this shard's long reads aloud
+      - name: Read this shard's long reads and pages aloud
         env:
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
@@ -121,16 +146,29 @@ jobs:
           pattern: listen-*
           path: listen_out
           merge-multiple: true
-      - name: Put the sound on the "listen" release
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: words-pages
+          path: _listen
+      - name: Put the sound on the releases
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           ls listen_out/*.m4a >/dev/null 2>&1 || { echo "Nothing was made"; exit 0; }
-          gh release view listen >/dev/null 2>&1 || gh release create listen --title "Long reads read aloud" \
-            --notes "The spoken long reads of historyofwales.cymru. Made by tools/make_listen.py; copied into the site by deploy.yml. Please leave this release in place." --latest=false
-          # only files that also have their details (.json), so a half-made file never goes up
-          for j in listen_out/*.json; do f="${j%.json}.m4a"; [ -f "$f" ] && echo "$f"; done > up.txt
-          xargs -a up.txt gh release upload listen --clobber
+          # only files that also have their details (.json), so a half-made file never goes up; each to its release
+          python3 -c "
+          import glob, json, os
+          for j in sorted(glob.glob('listen_out/*.json')):
+              f = j[:-5] + '.m4a'
+              if os.path.exists(f):
+                  print(json.load(open(j)).get('release') or 'listen', f)
+          " > up.txt
+          for rel in $(cut -d' ' -f1 up.txt | sort -u); do
+            gh release view "$rel" >/dev/null 2>&1 || gh release create "$rel" --title "Read aloud: $rel" \
+              --notes "Spoken pages of historyofwales.cymru, made by tools/make_listen.py and sent to listeners by the site's Worker (worker/src/listen.js). Please leave this release in place." --latest=false
+            grep "^$rel " up.txt | cut -d' ' -f2 | xargs gh release upload "$rel" --clobber
+          done
       - name: Save the details in src/listen.json
         run: |
           python3 tools/make_listen.py merge listen_out
@@ -138,6 +176,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/listen.json
           git diff --cached --quiet && exit 0
-          git commit -m "Long reads read aloud: $(ls listen_out/*.json | wc -l) new or remade files"
+          git commit -m "Read aloud: $(ls listen_out/*.json | wc -l) new or remade files"
           for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep 5; done
           exit 1
