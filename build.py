@@ -5020,7 +5020,9 @@ def make_cards(out, jobs):
     if todo:
         import multiprocessing
         n = min(len(todo), os.cpu_count() or 1)
-        if n > 1:
+        # "fork" exists on Linux (the live build) but not on Windows (Ifan's PC copy),
+        # so Windows draws the share pictures one at a time instead.
+        if n > 1 and "fork" in multiprocessing.get_all_start_methods():
             with multiprocessing.get_context("fork").Pool(n) as pool:
                 pool.map(CARDS.render, todo, chunksize=8)
         else:
