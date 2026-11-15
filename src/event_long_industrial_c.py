@@ -140,7 +140,7 @@ CITES = {
     "ic-evan-wiki": _wiki(
         "Evan Roberts (minister)",
         "Born at Loughor on 8 June 1878; he worked in the pits with his father from eleven to twenty-three, then as a blacksmith’s apprentice; in 1904 he went to Newcastle Emlyn to study for the ministry, and at a service by Seth Joshua at Blaenannerch he had the experience that shaped his preaching; his four points were to confess all known sin, put away anything doubtful, obey the Spirit at once and confess Christ in public; in June 1905 he preached to 6,000 people in the open air at Rhosneigr; he died on 29 January 1951 and was buried behind Moriah Chapel, Loughor.",
-        "Ganed yng Nghasllwchwr ar 8 Mehefin 1878; bu’n gweithio yn y pyllau gyda’i dad o un ar ddeg hyd dair ar hugain oed, yna’n brentis gof; yn 1904 aeth i Gastellnewydd Emlyn i baratoi at y weinidogaeth, ac mewn oedfa gan Seth Joshua yn Blaenannerch cafodd y profiad a luniodd ei bregethu; ei bedwar pwynt oedd cyffesu pob pechod hysbys, rhoi heibio bopeth amheus, ufuddhau i’r Ysbryd ar unwaith a chyffesu Crist yn gyhoeddus; ym mis Mehefin 1905 pregethodd i 6,000 o bobl yn yr awyr agored yn Rhosneigr; bu farw ar 29 Ionawr 1951 a’i gladdu y tu ôl i Gapel Moriah, Casllwchwr.",
+        "Ganed yng Nghasllwchwr ar 8 Mehefin 1878; bu’n gweithio yn y pyllau gyda’i dad o un ar ddeg hyd dair ar hugain oed, yna’n brentis gof; yn 1904 aeth i Gastellnewydd Emlyn i baratoi at y weinidogaeth, ac mewn oedfa gan Seth Joshua ym Mlaenannerch cafodd y profiad a luniodd ei bregethu; ei bedwar pwynt oedd cyffesu pob pechod hysbys, rhoi heibio bopeth amheus, ufuddhau i’r Ysbryd ar unwaith a chyffesu Crist yn gyhoeddus; ym mis Mehefin 1905 pregethodd i 6,000 o bobl yn yr awyr agored yn Rhosneigr; bu farw ar 29 Ionawr 1951 a’i gladdu y tu ôl i Gapel Moriah, Casllwchwr.",
         "Evan_Roberts_(minister)"),
     "ic-teddy-wiki": _wiki(
         "Teddy Morgan",
@@ -597,7 +597,7 @@ LONG["The great revival"] = dict(
         "!! moriah",
     ],
     cy=[
-        "Ar ddiwedd 1904 llanwodd diwygiad dan arweiniad Evan Roberts, cyn-löwr 26 oed a oedd yn paratoi at y weinidogaeth, gapeli Cymru. Cyfrifwyd 100,000 o droedigaethau.[[cite:ic-revival-wiki]]",
+        "Ar ddiwedd 1904 llanwodd diwygiad dan arweiniad Evan Roberts, cyn-löwr 26 oed a oedd yn paratoi at y weinidogaeth, gapeli Cymru. Cyfrifwyd 100,000 o dröedigaethau.[[cite:ic-revival-wiki]]",
         "|| Dechreuodd | Diwedd 1904",
         "|| Arweinydd | Evan Roberts o Gasllwchwr",
         "|| Troedigaethau | 100,000 yng Nghymru",

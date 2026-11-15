@@ -118,7 +118,7 @@ CITES = {
         short=("FourFourTwo", "FourFourTwo"), t="Wales 3 Belgium 1: Robson-Kanu, Vokes seal thrilling quarter-final triumph",
         by=("FourFourTwo, 1 July 2016", "FourFourTwo, 1 Gorffennaf 2016"),
         note=("Wales beat Belgium 3–1 on Friday 1 July 2016 at the Stade Pierre-Mauroy in Lille; Radja Nainggolan put Belgium ahead, Ashley Williams headed in Aaron Ramsey’s corner, Hal Robson-Kanu put Wales in front after a Ramsey cross, and Sam Vokes headed the third from Chris Gunter’s cross; it was Wales’s first quarter-final for 58 years, since the 1958 World Cup, and their first semi-final at a major tournament, against Portugal; the manager was Chris Coleman.",
-              "Curodd Cymru Wlad Belg 3–1 ddydd Gwener 1 Gorffennaf 2016 yn y Stade Pierre-Mauroy yn Lille; rhoddodd Radja Nainggolan Wlad Belg ar y blaen, peniodd Ashley Williams gic gornel Aaron Ramsey i’r rhwyd, rhoddodd Hal Robson-Kanu Gymru ar y blaen wedi croesiad gan Ramsey, a pheniodd Sam Vokes y drydedd o groesiad Chris Gunter; hon oedd rownd go-gynderfynol gyntaf Cymru ers 58 mlynedd, ers Cwpan y Byd 1958, a’u rownd gynderfynol gyntaf mewn twrnamaint mawr, yn erbyn Portiwgal; Chris Coleman oedd y rheolwr."),
+              "Curodd Cymru Wlad Belg 3–1 ddydd Gwener 1 Gorffennaf 2016 yn y Stade Pierre-Mauroy yn Lille; rhoddodd Radja Nainggolan Wlad Belg ar y blaen, peniodd Ashley Williams gic gornel Aaron Ramsey i’r rhwyd, rhoddodd Hal Robson-Kanu Gymru ar y blaen wedi croesiad gan Ramsey, a pheniodd Sam Vokes y drydedd o groesiad Chris Gunter; hon oedd rownd gogynderfynol gyntaf Cymru ers 58 mlynedd, ers Cwpan y Byd 1958, a’u rownd gynderfynol gyntaf mewn twrnamaint mawr, yn erbyn Portiwgal; Chris Coleman oedd y rheolwr."),
         url="https://www.fourfourtwo.com/news/wales-3-belgium-1-robson-kanu-vokes-seal-thrilling-quarter-final-triumph", lang="en"),
     "tb-c2050-gov": dict(
         short=("Welsh Government", "Llywodraeth Cymru"), t="Ambitious plans to almost double number of Welsh speakers launched",
@@ -134,7 +134,7 @@ CITES = {
     "tb-19-wiki": _wiki(
         "2019 Six Nations Championship",
         "Wales won all five matches, with 114 points for and 65 against; they began in Paris on 1 February, winning after trailing 16–0 at half-time; they beat England on 23 February before 73,931 in Cardiff, and Ireland 25–7 in Cardiff on 16 March, with Hadleigh Parkes scoring Wales’s fastest try against Ireland; it was Wales’s twelfth Grand Slam, their fourth since 2000, a record, and the third under Warren Gatland, a record for a coach; the captain, Alun Wyn Jones, was Player of the Championship; the win over Scotland was a thirteenth in a row, beating the old record of eleven from 1907–1910.",
-        "Enillodd Cymru bob un o’r pum gêm, gyda 114 o bwyntiau o blaid a 65 yn erbyn; dechreusant ym Mharis ar 1 Chwefror, gan ennill wedi bod 16–0 ar ei hôl hi ar hanner amser; curasant Loegr ar 23 Chwefror o flaen 73,931 yng Nghaerdydd, ac Iwerddon 25–7 yng Nghaerdydd ar 16 Mawrth, a Hadleigh Parkes yn sgorio cais cyflymaf Cymru yn erbyn Iwerddon; hon oedd deuddegfed Camp Lawn Cymru, eu pedwaredd ers 2000, record, a’r drydedd dan Warren Gatland, record i hyfforddwr; y capten, Alun Wyn Jones, oedd Chwaraewr y Bencampwriaeth; y fuddugoliaeth dros yr Alban oedd y drydedd ar ddeg yn olynol, gan guro’r hen record o un ar ddeg o 1907–1910.",
+        "Enillodd Cymru bob un o’r pum gêm, gyda 114 o bwyntiau o blaid a 65 yn erbyn; dechreusant ym Mharis ar 1 Chwefror, gan ennill wedi bod 16–0 ar ei hôl hi ar hanner amser; curasant Loegr ar 23 Chwefror o flaen 73,931 yng Nghaerdydd, ac Iwerddon 25–7 yng Nghaerdydd ar 16 Mawrth, a Hadleigh Parkes yn sgorio cais cyflymaf Cymru yn erbyn Iwerddon; hon oedd deuddegfed Gamp Lawn Cymru, eu pedwaredd ers 2000, record, a’r drydedd dan Warren Gatland, record i hyfforddwr; y capten, Alun Wyn Jones, oedd Chwaraewr y Bencampwriaeth; y fuddugoliaeth dros yr Alban oedd y drydedd ar ddeg yn olynol, gan guro’r hen record o un ar ddeg o 1907–1910.",
         "2019_Six_Nations_Championship"),
     "tb-cofiwch-wiki": _wiki(
         "Cofiwch Dryweryn",
@@ -375,7 +375,7 @@ LONG["Euro 2016"] = dict(
     ],
     cy=[
         "Ar 1 Gorffennaf 2016, yn Lille, curodd Cymru Wlad Belg 3–1 i gyrraedd rownd gynderfynol Pencampwriaeth Ewrop, y rownd gynderfynol gyntaf mewn twrnamaint mawr yn eu hanes.[[cite:tb-euro-442]]",
-        "|| Rownd go-gynderfynol | 1 Gorffennaf 2016, Lille",
+        "|| Rownd gogynderfynol | 1 Gorffennaf 2016, Lille",
         "|| Sgôr | Cymru 3, Gwlad Belg 1",
         "|| Sgorwyr | Williams, Robson-Kanu, Vokes",
         "|| Rheolwr | Chris Coleman",
@@ -383,7 +383,7 @@ LONG["Euro 2016"] = dict(
         "Rhoddodd Radja Nainggolan Wlad Belg ar y blaen. Peniodd Ashley Williams gic gornel Aaron Ramsey i’r rhwyd, rhoddodd Hal Robson-Kanu Gymru ar y blaen wedi croesiad gan Ramsey, a pheniodd Sam Vokes y drydedd o groesiad Chris Gunter.[[cite:tb-euro-442]]",
         "!! parade",
         "## Wedi 58 mlynedd",
-        "Hon oedd rownd go-gynderfynol gyntaf Cymru ers Cwpan y Byd 1958, ac yn y rownd gynderfynol cwrddon nhw â Phortiwgal.[[cite:tb-euro-442]]",
+        "Hon oedd rownd gogynderfynol gyntaf Cymru ers Cwpan y Byd 1958, ac yn y rownd gynderfynol cwrddon nhw â Phortiwgal.[[cite:tb-euro-442]]",
         "Gareth Bale, a ddaeth yn chwaraewr â’r mwyaf o gapiau a’r prif sgoriwr dros Gymru, a arweiniodd y tîm i’r rownd gynderfynol honno.[[cite:otd-bale]]",
     ],
     refs=[RED_DRAGONS, SPORT_WALES],
@@ -488,7 +488,7 @@ LONG["Another Grand Slam"] = dict(
         "The captain, Alun Wyn Jones, was named Player of the Championship, and the win over Scotland was a thirteenth in a row, beating the old record of eleven from 1907 to 1910.[[cite:tb-19-wiki]]",
     ],
     cy=[
-        "Ar 16 Mawrth 2019 curodd Cymru Iwerddon 25–7 yng Nghaerdydd i ennill pob gêm yn y Chwe Gwlad, am eu deuddegfed Camp Lawn.[[cite:tb-19-wiki]]",
+        "Ar 16 Mawrth 2019 curodd Cymru Iwerddon 25–7 yng Nghaerdydd i ennill pob gêm yn y Chwe Gwlad, am eu deuddegfed Gamp Lawn.[[cite:tb-19-wiki]]",
         "|| Enillwyd | Pob un o’r pum gêm",
         "|| Pwyntiau | 114 o blaid, 65 yn erbyn",
         "|| Capten | Alun Wyn Jones",
@@ -498,7 +498,7 @@ LONG["Another Grand Slam"] = dict(
         "Yn erbyn Iwerddon sgoriodd Hadleigh Parkes y cais cyflymaf a sgoriodd Cymru erioed yn eu herbyn.[[cite:tb-19-wiki]]",
         "!! gatland",
         "## Recordiau",
-        "Hon oedd pedwaredd Camp Lawn Cymru ers 2000, record, a’r drydedd dan Warren Gatland, a enillodd ei gyntaf yn 2008. Nid oedd unrhyw hyfforddwr wedi ennill mwy.[[cite:tb-19-wiki]][[cite:ta-08-wiki]]",
+        "Hon oedd pedwaredd Gamp Lawn Cymru ers 2000, record, a’r drydedd dan Warren Gatland, a enillodd ei gyntaf yn 2008. Nid oedd unrhyw hyfforddwr wedi ennill mwy.[[cite:tb-19-wiki]][[cite:ta-08-wiki]]",
         "Enwyd y capten, Alun Wyn Jones, yn Chwaraewr y Bencampwriaeth, a’r fuddugoliaeth dros yr Alban oedd y drydedd ar ddeg yn olynol, gan guro’r hen record o un ar ddeg o 1907 hyd 1910.[[cite:tb-19-wiki]]",
     ],
     refs=[SPORT_WALES, JOHNES],

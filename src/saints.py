@@ -334,7 +334,7 @@ REGIONS = [
   introEn=["The Perfeddwlad, the Middle Country between the rivers Conwy and Dee, was a land of saints as well as a land fought over. Here Cyndeyrn, a Briton of the Old North, founded the monastery of Llanelwy, and Asaph after him gave the cathedral city its English name.",
            "At Holywell, Gwenffrewi’s spring has drawn pilgrims for thirteen centuries without a break, through the Reformation and after. It is often called the Lourdes of Wales, and it is one of the Seven Wonders of Wales."],
   introCy=["Roedd y Berfeddwlad, rhwng afonydd Conwy a Dyfrdwy, yn wlad o saint yn ogystal â gwlad yr ymladdwyd drosti. Yma sefydlodd Cyndeyrn, Brython o’r Hen Ogledd, fynachlog Llanelwy, a rhoddodd Asa ar ei ôl ei enw Saesneg i’r ddinas gadeiriol.",
-           "Yn Nhreffynnon, mae ffynnon Gwenffrewi wedi denu pererinion am dair canrif ar ddeg yn ddi-dor, drwy’r Diwygiad Protestannaidd a wedyn. Fe’i gelwir yn aml yn Lourdes Cymru, ac mae’n un o Saith Rhyfeddod Cymru."],
+           "Yn Nhreffynnon, mae ffynnon Gwenffrewi wedi denu pererinion am dair canrif ar ddeg yn ddi-dor, drwy’r Diwygiad Protestannaidd ac wedyn. Fe’i gelwir yn aml yn Lourdes Cymru, ac mae’n un o Saith Rhyfeddod Cymru."],
   places=["treffynnon", "maenachwyfan"],
   saints=[
    S("cyndeyrn", "Saint Kentigern", "Cyndeyrn Sant", "d. c. 612", (13, 1),

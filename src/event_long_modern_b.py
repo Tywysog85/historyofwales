@@ -108,7 +108,7 @@ CITES = {
     "mb-kenjones-wiki": _wiki(
         "Ken Jones (rugby union, born 1921)",
         "Born in Blaenavon on 30 December 1921; he won a silver medal in the 4 × 100 metres relay at the London Olympics of 1948; he won 44 caps for Wales between 1947 and 1957, and in 1956 became the most-capped player in world rugby; against New Zealand at Cardiff Arms Park on 19 December 1953, Clem Thomas, stopped on the left touchline, cross-kicked, and Jones took the ball on the bounce, went round Ron Jarden and scored with about five minutes left; Gwyn Rowlands converted.",
-        "Ganed ym Mlaenafon ar 30 Rhagfyr 1921; enillodd fedal arian yn y ras gyfnewid 4 × 100 metr yng Ngemau Olympaidd Llundain 1948; enillodd 44 o gapiau dros Gymru rhwng 1947 a 1957, ac yn 1956 daeth y chwaraewr â’r mwyaf o gapiau yn rygbi’r byd; yn erbyn Seland Newydd ar Barc yr Arfau ar 19 Rhagfyr 1953, ciciodd Clem Thomas, wedi’i atal ar yr ystlys chwith, ar draws y cae, a daliodd Jones y bêl ar y bowns, mynd heibio i Ron Jarden a sgorio gyda tua phum munud yn weddill; trosodd Gwyn Rowlands.",
+        "Ganed ym Mlaenafon ar 30 Rhagfyr 1921; enillodd fedal arian yn y ras gyfnewid 4 × 100 metr yng Ngemau Olympaidd Llundain 1948; enillodd 44 o gapiau dros Gymru rhwng 1947 a 1957, ac yn 1956 daeth y chwaraewr â’r mwyaf o gapiau yn rygbi’r byd; yn erbyn Seland Newydd ar Barc yr Arfau ar 19 Rhagfyr 1953, ciciodd Clem Thomas, wedi’i atal ar yr ystlys chwith, ar draws y cae, a daliodd Jones y bêl ar y bowns, mynd heibio i Ron Jarden a sgorio gyda thua phum munud yn weddill; trosodd Gwyn Rowlands.",
         "Ken_Jones_(rugby_union,_born_1921)"),
     "mb-1953-wru": dict(
         short=("Welsh Rugby Union", "Undeb Rygbi Cymru"), t="Wales v New Zealand classics: 1953",

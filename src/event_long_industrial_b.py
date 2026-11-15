@@ -129,7 +129,7 @@ CITES = {
     "ib-edact-wiki": _wiki(
         "Elementary Education Act 1870",
         "Drafted by W. E. Forster and given the royal assent on 9 August 1870; where there were too few schools a school board, elected by the ratepayers, was set up to provide elementary schooling for children of 5 to 12; parents still paid fees, though boards could pay them for poor children; Nonconformists were angered that rates might help Church schools; the Act of 1880 made attendance compulsory to the age of ten, and elementary schooling became free in 1891; the boards were abolished in 1902.",
-        "Fe’i drafftiwyd gan W. E. Forster a chafodd gydsyniad brenhinol ar 9 Awst 1870; lle roedd rhy ychydig o ysgolion sefydlwyd bwrdd ysgol, wedi’i ethol gan y trethdalwyr, i ddarparu addysg elfennol i blant 5 i 12 oed; roedd rhieni’n dal i dalu ffioedd, er y gallai byrddau eu talu dros blant tlawd; roedd yr Anghydffurfwyr yn ddig y gallai’r trethi helpu ysgolion yr Eglwys; gwnaeth Deddf 1880 fynychu’n orfodol hyd ddeg oed, a daeth addysg elfennol yn rhad yn 1891; diddymwyd y byrddau yn 1902.",
+        "Fe’i drafftiwyd gan W. E. Forster a chafodd gydsyniad brenhinol ar 9 Awst 1870; lle’r oedd rhy ychydig o ysgolion sefydlwyd bwrdd ysgol, wedi’i ethol gan y trethdalwyr, i ddarparu addysg elfennol i blant 5 i 12 oed; roedd rhieni’n dal i dalu ffioedd, er y gallai byrddau eu talu dros blant tlawd; roedd yr Anghydffurfwyr yn ddig y gallai’r trethi helpu ysgolion yr Eglwys; gwnaeth Deddf 1880 fynychu’n orfodol hyd ddeg oed, a daeth addysg elfennol yn rhad yn 1891; diddymwyd y byrddau yn 1902.",
         "Elementary_Education_Act_1870"),
     "ib-aber-wiki": _wiki(
         "Aberystwyth University",
@@ -574,7 +574,7 @@ LONG["Little Wonder"] = dict(
         "Adeiladwyd Little Wonder gan George England a’i danfon ym mis Gorffennaf 1869. Fairlie dwbl ydoedd, wedi’i gynllunio gan Robert Francis Fairlie, gyda dwy ffwrnais.[[cite:ib-littlewonder-wiki]]",
         "!! fairlie",
         "## Treialon 1870",
-        "Yn gwylio roedd ail Ddug Sutherland, Comisiynwyr Ymerodrol Rwsia, Comisiynwyr Llywodraeth India a Capten Tyler o’r Bwrdd Masnach.[[cite:ib-littlewonder-wiki,wiki-littlewonder]]",
+        "Yn gwylio roedd ail Ddug Sutherland, Comisiynwyr Ymerodrol Rwsia, Comisiynwyr Llywodraeth India a Chapten Tyler o’r Bwrdd Masnach.[[cite:ib-littlewonder-wiki,wiki-littlewonder]]",
         "Tynnodd Little Wonder 112 o wagenni, 206 tunnell i gyd, ar 12½ milltir yr awr. Prin y gallai’r hen injan Welsh Pony dynnu 26 o wagenni, 73 tunnell, ar 5 milltir yr awr.[[cite:ib-littlewonder-wiki]]",
         "!! thomas",
         "## Lein y daeth y byd i’w gweld",

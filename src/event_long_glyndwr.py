@@ -222,7 +222,7 @@ CITES.update({
     "gl-caeo-wiki": _wiki(
         "Llywelyn ap Gruffudd Fychan",
         "A wealthy landowner of Caeo in Carmarthenshire; in 1401 he led the English army searching for Owain on a long chase through the hills, so that Owain could get away; Henry IV had him put to death at Llandovery on 9 October 1401; Adam of Usk wrote that he “willingly preferred death to treachery”; a stainless steel statue sixteen feet high, by Toby and Gideon Petersen, stands for him at Llandovery, on a base of stone from Caeo.",
-        "Tirfeddiannwr cyfoethog o Gaeo yn sir Gaerfyrddin; yn 1401 arweiniodd y fyddin a chwiliai am Owain ar helfa hir drwy’r bryniau, er mwyn i Owain ddianc; dienyddiwyd ef gan Harri IV yn Llanymddyfri ar 9 Hydref 1401; ysgrifennodd Adda o Frynbuga iddo ddewis angau o’i fodd yn hytrach na brad; mae cerflun dur gwrthstaen un troedfedd ar bymtheg o uchder, gan Toby a Gideon Petersen, yn sefyll iddo yn Llanymddyfri, ar sylfaen o garreg o Gaeo.",
+        "Tirfeddiannwr cyfoethog o Gaeo yn sir Gaerfyrddin; yn 1401 arweiniodd y fyddin a chwiliai am Owain ar helfa hir drwy’r bryniau, er mwyn i Owain ddianc; dienyddiwyd ef gan Harri IV yn Llanymddyfri ar 9 Hydref 1401; ysgrifennodd Adda o Frynbuga iddo ddewis angau o’i fodd yn hytrach na brad; mae cerflun dur gwrthstaen un droedfedd ar bymtheg o uchder, gan Toby a Gideon Petersen, yn sefyll iddo yn Llanymddyfri, ar sylfaen o garreg o Gaeo.",
         "Llywelyn_ap_Gruffydd_Fychan"),
     "gl-brynglas-wiki": _wiki(
         "Battle of Bryn Glas",

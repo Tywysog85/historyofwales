@@ -377,7 +377,7 @@ LONG["Bryn Cader Faner"] = dict(
         "Mae ei henw yn hen ac yn anodd ei ddehongli. Efallai mai ei ystyr yw bryn y gadair, neu’r orsedd, â’r faner.[[cite:cader-wiki]]",
         "## Y bedd yn y canol",
         "Yng nghalon y garnedd roedd cist, blwch carreg i’r meirw. Nododd Edward Lhuyd, yr ysgolhaig mawr o Gymro, gist faen yma tua 1698. Yn ddiweddarach, cloddiodd helwyr trysor dwll dwfn yn y canol a malu’r gist; dim ond darnau o’i slabiau sydd ar ôl, ac ni wyddys beth a gladdwyd ynddi.[[cite:cader-coflein]]",
-        "Dioddefodd y cylch hefyd. Yn 1939 defnyddiodd y fyddin y weun i ymarfer, a difrodwyd meini ar yr ochr ddwyreiniol. Er hynny, mae coron Bryn Cader Faner yn dal i sefyll, fel y gwnaeth am bedair mil o flynyddoedd.[[cite:cader-coflein,cader-wiki]]",
+        "Dioddefodd y cylch hefyd. Yn 1939 defnyddiodd y fyddin y waun i ymarfer, a difrodwyd meini ar yr ochr ddwyreiniol. Er hynny, mae coron Bryn Cader Faner yn dal i sefyll, fel y gwnaeth am bedair mil o flynyddoedd.[[cite:cader-coflein,cader-wiki]]",
         "## Ymweld",
         "Nid oes ffordd at y garnedd. Fe’i cyrhaeddir ar droed ar draws gweundir agored, ac mae’n werth y daith: ar ddiwrnod clir mae’r meini’n sefyll yn erbyn mynyddoedd Eryri a môr Bae Ceredigion.",
     ],
