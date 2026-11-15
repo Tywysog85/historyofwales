@@ -1,328 +1,315 @@
 {
- "branch": "",
- "out": "_research/ev-industrial-a",
+ "branch": "claude/project-thread-2gd4b7",
+ "out": "_research/ev-industrial-b",
  "max": 300,
  "people": [
   {
-   "slug": "maryjones",
-   "name": "Mary Jones",
-   "wiki": "Mary_Jones_and_her_Bible",
+   "slug": "nateist",
+   "name": "National Eisteddfod",
+   "wiki": "National_Eisteddfod_of_Wales",
    "search": [
-    "Mary Jones Bible",
-    "Mary Jones memorial Llanfihangel-y-Pennant",
-    "Tyn-y-ddol"
+    "National Eisteddfod Aberdare 1861",
+    "National Eisteddfod of Wales chair",
+    "Eisteddfod pavilion"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "owen",
-   "name": "Robert Owen",
-   "wiki": "Robert_Owen",
+   "slug": "pryce",
+   "name": "Pryce Pryce-Jones",
+   "wiki": "Pryce_Pryce-Jones",
    "search": [
-    "Robert Owen",
-    "New Lanark",
-    "Robert Owen Newtown statue"
+    "Pryce Pryce-Jones",
+    "Royal Welsh Warehouse Newtown",
+    "Euklisia rug"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "trevithick",
-   "name": "Richard Trevithick",
-   "wiki": "Richard_Trevithick",
+   "slug": "wladfa",
+   "name": "Y Wladfa",
+   "wiki": "Y_Wladfa",
    "search": [
-    "Trevithick Penydarren locomotive",
-    "Penydarren tramroad",
-    "Trevithick tunnel Merthyr"
+    "Mimosa ship Patagonia",
+    "Gaiman Chubut Welsh",
+    "Puerto Madryn Welsh monument"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "pontcysyllte",
-   "name": "Pontcysyllte Aqueduct",
-   "wiki": "Pontcysyllte_Aqueduct",
+   "slug": "ffestiniog",
+   "name": "Ffestiniog Railway",
+   "wiki": "Ffestiniog_Railway",
    "search": [
-    "Pontcysyllte Aqueduct",
-    "Pontcysyllte Aqueduct engraving",
-    "Pontcysyllte narrowboat"
+    "Ffestiniog Railway Princess locomotive",
+    "Ffestiniog Railway 19th century",
+    "Ffestiniog Railway Tan-y-Bwlch"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "mumbles",
-   "name": "Swansea and Mumbles Railway",
-   "wiki": "Swansea_and_Mumbles_Railway",
+   "slug": "richard",
+   "name": "Henry Richard",
+   "wiki": "Henry_Richard",
    "search": [
-    "Mumbles Railway",
-    "Oystermouth Railway",
-    "Mumbles train"
+    "Henry Richard",
+    "Henry Richard statue Tregaron",
+    "Merthyr 1868 election"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "methodists",
-   "name": "Calvinistic Methodists",
-   "wiki": "Presbyterian_Church_of_Wales",
+   "slug": "welshnot",
+   "name": "Welsh Not",
+   "wiki": "Welsh_Not",
    "search": [
-    "Calvinistic Methodist chapel Wales",
-    "Bala Methodist",
-    "Llandeilo"
+    "Welsh Not",
+    "Welsh Not St Fagans",
+    "Victorian schoolroom Wales"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "seren",
-   "name": "Seren Gomer",
-   "wiki": "Seren_Gomer",
+   "slug": "hoggan",
+   "name": "Frances Hoggan",
+   "wiki": "Frances_Hoggan",
    "search": [
-    "Seren Gomer",
-    "Joseph Harris Gomer",
-    "Seren Gomer 1814"
+    "Frances Hoggan",
+    "Frances Hoggan plaque Brecon",
+    "Brecon"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "pembroke",
-   "name": "Pembroke Dock",
-   "wiki": "Pembroke_Dock",
+   "slug": "littlewonder",
+   "name": "Little Wonder",
+   "wiki": "Festiniog_Railway_Little_Wonder",
    "search": [
-    "Pembroke Dock dockyard",
-    "Pembroke Dock Martello tower",
-    "Pembroke Dockyard"
+    "Little Wonder Fairlie",
+    "Double Fairlie Ffestiniog",
+    "Robert Fairlie"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "ivybush",
-   "name": "Carmarthen eisteddfod 1819",
-   "wiki": "Gorsedd_Cymru",
+   "slug": "edact",
+   "name": "Board school Wales",
+   "wiki": "Elementary_Education_Act_1870",
    "search": [
-    "Ivy Bush Carmarthen",
-    "Gorsedd ceremony",
-    "Gorsedd of Bards"
+    "board school Wales",
+    "W. E. Forster",
+    "Victorian school Wales"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "paviland",
-   "name": "Red Lady of Paviland",
-   "wiki": "Red_Lady_of_Paviland",
+   "slug": "aber",
+   "name": "Old College Aberystwyth",
+   "wiki": "Aberystwyth_University",
    "search": [
-    "Paviland cave",
-    "Goat's Hole Paviland",
-    "Red Lady of Paviland"
+    "Old College Aberystwyth",
+    "Thomas Charles Edwards",
+    "University College of Wales Aberystwyth"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "menai",
-   "name": "Menai Suspension Bridge",
-   "wiki": "Menai_Suspension_Bridge",
+   "slug": "parry",
+   "name": "Joseph Parry",
+   "wiki": "Joseph_Parry",
    "search": [
-    "Menai Suspension Bridge",
-    "Menai Bridge 1826",
-    "Menai Suspension Bridge engraving"
+    "Joseph Parry",
+    "Joseph Parry Chapel Row Merthyr",
+    "Joseph Parry statue Merthyr"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "copper",
-   "name": "Hafod Copperworks",
-   "wiki": "Hafod_Copperworks",
+   "slug": "faw",
+   "name": "Football Association of Wales",
+   "wiki": "Football_Association_of_Wales",
    "search": [
-    "Hafod Copperworks",
-    "Swansea copper works",
-    "Morfa copperworks"
+    "Wynnstay Arms Wrexham",
+    "Wales national football team 1876",
+    "Racecourse Ground Wrexham"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "rising",
-   "name": "Merthyr Rising",
-   "wiki": "Merthyr_Rising",
+   "slug": "hughes",
+   "name": "David Edward Hughes",
+   "wiki": "David_E._Hughes",
    "search": [
-    "Merthyr Rising",
-    "Dic Penderyn",
-    "Castle Inn Merthyr"
+    "David Edward Hughes",
+    "Hughes microphone",
+    "Hughes printing telegraph"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "cguest",
-   "name": "Lady Charlotte Guest",
-   "wiki": "Lady_Charlotte_Guest",
+   "slug": "cranogwen",
+   "name": "Cranogwen",
+   "wiki": "Cranogwen",
    "search": [
-    "Lady Charlotte Guest",
-    "Mabinogion Guest",
-    "Charlotte Guest Mabinogion illustration"
+    "Cranogwen",
+    "Cranogwen statue Llangrannog",
+    "Llangrannog"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "newport",
-   "name": "Newport Rising",
-   "wiki": "Newport_Rising",
+   "slug": "tinopolis",
+   "name": "Llanelli tinplate",
+   "wiki": "Llanelli",
    "search": [
-    "Newport Rising",
-    "Westgate Hotel Newport",
-    "John Frost Chartist"
+    "Llanelli tinplate",
+    "Llanelli tinplate works",
+    "Trostre"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "bute",
-   "name": "Bute Docks",
-   "wiki": "Bute_Docks",
+   "slug": "sunday",
+   "name": "Sunday Closing Act",
+   "wiki": "Sunday_Closing_(Wales)_Act_1881",
    "search": [
-    "Bute West Dock Cardiff",
-    "Bute Docks Cardiff",
-    "2nd Marquess of Bute"
+    "Wales public house Victorian",
+    "Temperance Wales",
+    "Sunday Closing Wales"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "taffvale",
-   "name": "Taff Vale Railway",
-   "wiki": "Taff_Vale_Railway",
+   "slug": "wru",
+   "name": "Welsh Rugby Union",
+   "wiki": "Welsh_Rugby_Union",
    "search": [
-    "Taff Vale Railway",
-    "Taff Vale Railway locomotive",
-    "Quakers Yard viaduct"
+    "Castle Hotel Neath",
+    "Wales rugby team 1881",
+    "Welsh rugby 1880s"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "grove",
-   "name": "William Robert Grove",
-   "wiki": "William_Robert_Grove",
+   "slug": "colleges",
+   "name": "Bangor and Cardiff colleges",
+   "wiki": "Bangor_University",
    "search": [
-    "William Robert Grove",
-    "Grove cell",
-    "gas voltaic battery"
+    "Penrhyn Arms Bangor",
+    "Bangor University Main Arts",
+    "Viriamu Jones"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "rebecca",
-   "name": "Rebecca Riots",
-   "wiki": "Rebecca_Riots",
+   "slug": "wprice",
+   "name": "William Price",
+   "wiki": "William_Price_(physician)",
    "search": [
-    "Rebecca Riots",
-    "Rebecca rioters",
-    "Efailwen toll gate"
+    "William Price Llantrisant",
+    "Dr William Price statue",
+    "Llantrisant"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "dowlais",
-   "name": "Dowlais Ironworks",
-   "wiki": "Dowlais_Ironworks",
+   "slug": "did",
+   "name": "Dan Isaac Davies",
+   "wiki": "Dan_Isaac_Davies",
    "search": [
-    "Dowlais Ironworks",
-    "Dowlais",
-    "Dowlais Guest Keen"
+    "Dan Isaac Davies",
+    "Society for the Utilization of the Welsh Language",
+    "Aberdare eisteddfod 1885"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "bluebooks",
-   "name": "Treachery of the Blue Books",
-   "wiki": "Treachery_of_the_Blue_Books",
+   "slug": "cymrufydd",
+   "name": "Cymru Fydd",
+   "wiki": "Cymru_Fydd",
    "search": [
-    "Brad y Llyfrau Gleision",
-    "Blue Books 1847 Wales",
-    "Welsh Not"
+    "Thomas Edward Ellis",
+    "Tom Ellis statue Bala",
+    "Owen Morgan Edwards"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "britannia",
-   "name": "Britannia Bridge",
-   "wiki": "Britannia_Bridge",
+   "slug": "coalex",
+   "name": "Coal Exchange",
+   "wiki": "Coal_Exchange",
    "search": [
-    "Britannia Bridge",
-    "Britannia Bridge tubular",
-    "Britannia Bridge lions"
+    "Coal Exchange Cardiff",
+    "Mount Stuart Square",
+    "Coal Exchange interior"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "anthem",
-   "name": "Hen Wlad Fy Nhadau",
-   "wiki": "Hen_Wlad_Fy_Nhadau",
+   "slug": "intermediate",
+   "name": "County schools",
+   "wiki": "Welsh_Intermediate_Education_Act_1889",
    "search": [
-    "Hen Wlad Fy Nhadau",
-    "Evan James James James memorial Ynysangharad",
-    "Hen Wlad Fy Nhadau manuscript"
+    "county school Wales",
+    "intermediate school Wales",
+    "Lord Aberdare"
    ],
    "files": [],
    "n": 8,
    "cat": 6
   },
   {
-   "slug": "wallace",
-   "name": "Alfred Russel Wallace",
-   "wiki": "Alfred_Russel_Wallace",
+   "slug": "barry",
+   "name": "Barry Docks",
+   "wiki": "Barry_Docks",
    "search": [
-    "Alfred Russel Wallace",
-    "Alfred Russel Wallace Usk",
-    "Wallace Line"
-   ],
-   "files": [],
-   "n": 8,
-   "cat": 6
-  },
-  {
-   "slug": "charter",
-   "name": "Royal Charter",
-   "wiki": "Royal_Charter_(ship)",
-   "search": [
-    "Royal Charter ship",
-    "Royal Charter wreck Moelfre",
-    "Royal Charter memorial Llanallgo"
+    "Barry Docks",
+    "David Davies Llandinam statue",
+    "Barry Dock offices"
    ],
    "files": [],
    "n": 8,
