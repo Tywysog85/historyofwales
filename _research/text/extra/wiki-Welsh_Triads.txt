@@ -1,0 +1,36 @@
+=== ENGLISH WIKIPEDIA: Welsh_Triads
+The Welsh Triads (Welsh: Trioedd Ynys Prydein, "Triads of the Island of Britain") are a group of related texts in medieval manuscripts which preserve fragments of Welsh folklore, mythology and traditional history in groups of three. The triad is a rhetorical form whereby objects are grouped together in threes, with a heading indicating the point of likeness; for example, "Three things not easily restrained, the flow of a torrent, the flight of an arrow, and the tongue of a fool."
+
+== Contents ==
+The texts include references to King Arthur and other semi-historical characters from sub-Roman Britain, mythic figures such as Brân the Blessed, undeniably historical personages such as Alan IV, Duke of Brittany (who is called Alan Fyrgan) and Iron Age characters such as Caswallawn (Cassivellaunus) and Caradoc (Caratacus).
+Some triads simply give a list of three characters with something in common (such as "the three frivolous bards of the island of Britain") while others include substantial narrative explanation. The triad form probably originated amongst the Welsh bards or poets as a mnemonic aid in composing their poems and stories, and later became a rhetorical device of Welsh literature. The Medieval Welsh tale Culhwch and Olwen has many triads embedded in its narrative.
+
+=== Examples ===
+As edited and translated by Rachel Bromwich, two characteristic examples of the Welsh triads are:
+
+36. Teir Gormes a doeth y'r Enys Hon, ac nyt aeth vrun dracheuyn:
+Ỽn o nadunt Kywdaỽt y Corryanyeit, a doethant eman yn oes Caswallawn mab Beli, ac nyt aeth ỽn un onadunt dracheuyn. Ac or Auia pan hanoedynt.
+Eil, Goemes y Gwydyl Fychti. Ac nyt aeth ỽr un onadunt dracheuyn.
+
+Tryded, Gormes y Saesson, a Hors a Hengyst yn benaduryeit arnadunt.
+Three Oppressions that came to this Island, and not one of them went back:
+One of them (was) the people of the Cor(y)aniaid, who came here in the time of Caswallawn son of Beli: and not one of them went back. And they came from Arabia.
+The second Oppression: the Gwyddyl Ffichti. And not one of them went back.
+
+The third Oppression: the Saxons, with Horsa and Hengist as their leaders.
+46. Teir Pryf Uuch Enys Prydein:
+Brech, buwch ỽaelgỽn Gwyned,
+a Thonnllwyt, buwch meibyon Eliffer Godgordỽawr,
+
+a Chornillo, buỽch Llawuroded ỽarỽaỽc.
+Three Principal Cows of the Island of Britain:
+Speckled, cow of Maelgwn Gwynedd,
+and Grey-Skin, cow of the sons of Eliffer of the Great Warband,
+
+and Cornillo, cow of Llawfrodedd the Bearded.
+
+== Earliest surviving collection ==
+The earliest surviving collection of the Welsh Triads is bound in the manuscript Peniarth 16, now at the National Library of Wales, which has been dated to the third quarter of the 13th century and contains 46 of the 96 triads collated by Rachel Bromwich. Other important manuscripts include Peniarth 45 (written about 1275), and the pair White Book of Rhydderch (Welsh: Llyfr Gwyn Rhydderch) and Red Book of Hergest (Welsh: Llyfr Coch Hergest), which share a common version clearly different from the version behind the collections in the Peniarth manuscripts.
+
+== Later collections ==
+The 18th-century Welsh antiquarian Iolo Morganwg compiled a collection of triads, which he claimed to have taken from his own collection of manuscripts. Some of his triads are similar to those found in the medieval manuscripts, but some are unique to Morganwg, and are believed by many to have been of his own invention (although the fragmentary nature of the manuscripts make it difficult to verify if he truly did have unique parts).
