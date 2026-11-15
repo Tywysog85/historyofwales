@@ -67,7 +67,7 @@ PAIRS = [
             "the castle across the dry bed of its lake", "y castell dros wely sych ei lyn"),
        ("Caerphilly Castle and moat - geograph.org.uk - 4499797.jpg", "Gareth James", "CC BY-SA 2.0", BYSA2,
         "the castle across its lake", "y castell dros ei lyn"),
-       ("In the 1890s the great lakes round Caerphilly had long drained away, leaving meadow and a stream. They were flooded again in the 1950s, and the castle stands in its water once more, the second largest castle in Britain.",
+       ("In the 1890s the great lakes round Caerphilly had long drained away, leaving meadow and a stream. They were flooded again in the 1950s, and the castle stands in its water once more, the second-largest castle in Britain.",
         "Yn y 1890au roedd llynnoedd mawr Caerffili wedi hen sychu, gan adael dôl a nant. Cawsant eu llenwi eto yn y 1950au, ac mae’r castell yn sefyll yn ei ddŵr unwaith eto, yr ail gastell mwyaf ym Mhrydain."),
        1.4366),
     _p("rhaglan", "rhaglan", "castles", "Raglan Castle", "Castell Rhaglan",

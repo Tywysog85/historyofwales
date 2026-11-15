@@ -124,8 +124,8 @@ CITES = {
     "mc-try-worldrugby": dict(
         short=("World Rugby", "World Rugby"), t="The 50th anniversary of the greatest try",
         by=("World Rugby, 2023", "World Rugby, 2023"),
-        note=("Barbarians 23, New Zealand 11, at the old Arms Park in Cardiff on Friday 27 January 1973; Phil Bennett began the move with “razor-sharp sidesteps” deep in his own 22, and the ball went through JPR Williams, John Pullin, John Dawes, Tom David and Derek Quinnell to Gareth Edwards; “Eight players, 22 seconds”; Cliff Morgan’s words on the BBC: “if the greatest writer of the written word had written that story no one would have believed it”.",
-              "Y Barbariaid 23, Seland Newydd 11, ar yr hen Barc yr Arfau yng Nghaerdydd ddydd Gwener 27 Ionawr 1973; dechreuodd Phil Bennett y symudiad gyda chamau ochr chwim yn ddwfn yn ei 22 ei hun, ac aeth y bêl drwy JPR Williams, John Pullin, John Dawes, Tom David a Derek Quinnell i Gareth Edwards; wyth chwaraewr, 22 eiliad; geiriau Cliff Morgan ar y BBC: “if the greatest writer of the written word had written that story no one would have believed it”."),
+        note=("Barbarians 23, New Zealand 11, at the old Arms Park in Cardiff on Saturday 27 January 1973; Phil Bennett began the move with “razor-sharp sidesteps” deep in his own 22, and the ball went through JPR Williams, John Pullin, John Dawes, Tom David and Derek Quinnell to Gareth Edwards; “Eight players, 22 seconds”; Cliff Morgan’s words on the BBC: “if the greatest writer of the written word had written that story no one would have believed it”.",
+              "Y Barbariaid 23, Seland Newydd 11, ar yr hen Barc yr Arfau yng Nghaerdydd ddydd Sadwrn 27 Ionawr 1973; dechreuodd Phil Bennett y symudiad gyda chamau ochr chwim yn ddwfn yn ei 22 ei hun, ac aeth y bêl drwy JPR Williams, John Pullin, John Dawes, Tom David a Derek Quinnell i Gareth Edwards; wyth chwaraewr, 22 eiliad; geiriau Cliff Morgan ar y BBC: “if the greatest writer of the written word had written that story no one would have believed it”."),
         url="https://www.world.rugby/news/781076/the-50th-anniversary-of-the-greatest-try", lang="en"),
     "mc-lga-wiki": _wiki(
         "Local Government Act 1972",
@@ -627,7 +627,7 @@ LONG["That try"] = dict(
         'statue': fig("Statue of Gareth Edwards inside the newly opened St David's 2 shopping centre - geograph.org.uk - 1715013.jpg", 'peter clayton', SA2, 'The statue of Gareth Edwards in St David’s, Cardiff', 'Cerflun Gareth Edwards yng Nghanolfan Dewi Sant, Caerdydd', 1660, 2489),
     },
     en=[
-        "On Friday 27 January 1973, at Cardiff Arms Park, Gareth Edwards finished a move for the Barbarians against New Zealand that is still called the greatest try ever scored.[[cite:mc-try-worldrugby]][[cite:mc-edwards-wiki]]",
+        "On Saturday 27 January 1973, at Cardiff Arms Park, Gareth Edwards finished a move for the Barbarians against New Zealand that is still called the greatest try ever scored.[[cite:mc-try-worldrugby]][[cite:mc-edwards-wiki]]",
         "|| Date | 27 January 1973",
         "|| Ground | Cardiff Arms Park",
         "|| Score | Barbarians 23, New Zealand 11",
@@ -643,7 +643,7 @@ LONG["That try"] = dict(
         "!! statue",
     ],
     cy=[
-        "Ddydd Gwener 27 Ionawr 1973, ar Barc yr Arfau yng Nghaerdydd, gorffennodd Gareth Edwards symudiad i’r Barbariaid yn erbyn Seland Newydd a elwir o hyd y cais gorau a sgoriwyd erioed.[[cite:mc-try-worldrugby]][[cite:mc-edwards-wiki]]",
+        "Ddydd Sadwrn 27 Ionawr 1973, ar Barc yr Arfau yng Nghaerdydd, gorffennodd Gareth Edwards symudiad i’r Barbariaid yn erbyn Seland Newydd a elwir o hyd y cais gorau a sgoriwyd erioed.[[cite:mc-try-worldrugby]][[cite:mc-edwards-wiki]]",
         "|| Dyddiad | 27 Ionawr 1973",
         "|| Maes | Parc yr Arfau, Caerdydd",
         "|| Sgôr | Y Barbariaid 23, Seland Newydd 11",

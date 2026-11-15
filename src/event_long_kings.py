@@ -975,7 +975,7 @@ LONG["Maredudd ab Owain"] = dict(
         "|| Grandfather | Hywel Dda",
         "|| Died | About 999",
         "## Master of Gwynedd",
-        "The Chronicle says he defeated Cadwallon and took Môn and Meirionydd, ‘and all the districts of Gwynedd he subdued by extreme craft and cunning’.[[cite:ki-brut-early]]",
+        "The Chronicle says he defeated Cadwallon and took Môn and Meirionnydd, ‘and all the districts of Gwynedd he subdued by extreme craft and cunning’.[[cite:ki-brut-early]]",
         "## Hard years",
         "His were hard years. The Vikings raided Môn again and again, and the Chronicle tells of a great famine in his land. He carried war to the English too, raiding the Mercian lands on the border of Radnor.[[cite:ki-brut-early,ki-maredudd-wiki]]",
         "!! engr",

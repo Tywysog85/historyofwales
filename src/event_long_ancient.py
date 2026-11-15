@@ -869,7 +869,7 @@ LONG["Bryn Celli Ddu"] = dict(
         "## First a henge",
         "Bryn Celli Ddu began not as a tomb but as a henge: a ring of seventeen standing stones inside a ditch about 21 metres across, with a bank outside it.[[cite:bcd-cadw,bcd-wiki]] Burnt human bones were buried by some of the stones. Even earlier, around 4000 BC, people had set a row of five great posts nearby.[[cite:bcd-wiki]]",
         "## Then a passage tomb",
-        "Toward the end of the New Stone Age the stone circle was taken down and a passage tomb was built in its place, of a kind found along the coasts of Ireland and Brittany.[[cite:bcd-cadw]] A long passage leads into a stone chamber with many sides, and in the chamber stands a smooth stone pillar about two metres high.[[cite:bcd-wiki]]",
+        "Towards the end of the New Stone Age the stone circle was taken down and a passage tomb was built in its place, of a kind found along the coasts of Ireland and Brittany.[[cite:bcd-cadw]] A long passage leads into a stone chamber with many sides, and in the chamber stands a smooth stone pillar about two metres high.[[cite:bcd-wiki]]",
         "!! door",
         "## The midsummer sun",
         "The passage points to where the sun rises at midsummer. On that morning, and for some weeks around it, the light runs down the passage and falls on the back of the chamber.[[cite:bcd-cadw,bcd-wiki]] Every year people gather at dawn on the solstice to see it.",

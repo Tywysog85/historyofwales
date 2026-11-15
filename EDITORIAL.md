@@ -13,6 +13,7 @@ A Welsh person anywhere in the world, or anyone with a link to Wales, should fin
 - **Proud and true.** Never invent evidence. Where a point is argued over, give it in the tradition's own words ("Welsh tradition holds", "Owain wrote", "it is told") and leave it there.
 - **Plain words.** Short sentences. No jargon.
 - **Both languages.** Every line of text has an English and a Welsh version.
+- **British English.** colour, centre, travelled, grey, towards; compass points take a hyphen (the north-west, south-east Wales). New English is checked with LanguageTool (see SKILLS.md, "Checking the English with LanguageTool").
 
 ## Standing decisions
 

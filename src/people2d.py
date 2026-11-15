@@ -4,10 +4,10 @@ from people2a import P
 
 PEOPLE = [
  P("ivor-novello", "modern", "1893–1951", "Ivor Novello", "Ivor Novello", "Songwriter and star", "Cyfansoddwr a seren", "Ivor_Novello", "music",
-   "Cardiff-born composer of ‘Keep the Home Fires Burning’, matinee idol and the king of the musical stage. The Ivor Novello Awards bear his name.",
+   "Cardiff-born composer of ‘Keep the Home Fires Burning’, matinée idol and the king of the musical stage. The Ivor Novello Awards bear his name.",
    "Cyfansoddwr ‘Keep the Home Fires Burning’ a aned yng Nghaerdydd, eilun y llwyfan a brenin y sioe gerdd. Mae Gwobrau Ivor Novello yn dwyn ei enw.",
    ["David Ivor Davies was born in Cardiff in 1893, the son of a famous singing teacher, Clara Novello Davies, who ran the Welsh Ladies’ Choir. He wrote ‘Keep the Home Fires Burning’ in 1914, and it became the song of the First World War.",
-    "He became a film star, Britain’s greatest matinee idol, and wrote and starred in a string of romantic musicals such as Glamorous Night and The Dancing Years. The Ivor Novello Awards for songwriting are named in his honour, and his statue stands in Cardiff Bay."],
+    "He became a film star, Britain’s greatest matinée idol, and wrote and starred in a string of romantic musicals such as Glamorous Night and The Dancing Years. The Ivor Novello Awards for songwriting are named in his honour, and his statue stands in Cardiff Bay."],
    ["Ganed David Ivor Davies yng Nghaerdydd yn 1893, yn fab i athrawes ganu enwog, Clara Novello Davies, a arweiniai Gôr Merched Cymru. Ysgrifennodd ‘Keep the Home Fires Burning’ yn 1914, a daeth yn gân y Rhyfel Byd Cyntaf.",
     "Daeth yn seren ffilm, eilun mwyaf llwyfan Prydain, ac ysgrifennu a serennu mewn cyfres o sioeau cerdd rhamantus fel Glamorous Night a The Dancing Years. Enwyd Gwobrau Ivor Novello am gyfansoddi caneuon er anrhydedd iddo, ac mae ei gerflun ym Mae Caerdydd."]),
  P("grace-williams", "modern", "1906–1977", "Grace Williams", "Grace Williams", "Composer of the sea", "Cyfansoddwraig y môr", "Grace_Williams", "music",

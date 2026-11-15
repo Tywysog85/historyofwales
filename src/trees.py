@@ -276,8 +276,8 @@ COELING = T("Coel Hen", "fl. c. 400", ("Forefather of the Men of the North", "Cy
      T("Llywarch Hen", "fl. late 6th century", ("Prince of the North and poet", "Tywysog o’r Gogledd a bardd"),
        ("Cousin of Urien. Welsh tradition holds that he came south to Powys and ended his days at Llanfor.", "Cefnder Urien. Yn ôl traddodiad Cymru, daeth i’r de i Bowys a diweddu ei ddyddiau yn Llanfor."), P("llywarch-hen"), id="hn-llywarch")])])]),
   T("Masgwid Gloff", kids=[
-   T("Lleenog", kids=[
-    T("Gwallog ap Lleenog", "fl. late 6th century", ("King, probably of Elfed", "Brenin, Elfed yn ôl pob tebyg"), ("Fought beside Urien at Lindisfarne and was praised by Taliesin.", "Ymladdodd ochr yn ochr ag Urien yn Lindisfarne ac fe’i canmolwyd gan Daliesin."), P("gwallog"), crown=True)])]),
+   T("Lleënog", kids=[
+    T("Gwallog ap Lleënog", "fl. late 6th century", ("King, probably of Elfed", "Brenin, Elfed yn ôl pob tebyg"), ("Fought beside Urien at Lindisfarne and was praised by Taliesin.", "Ymladdodd ochr yn ochr ag Urien yn Lindisfarne ac fe’i canmolwyd gan Daliesin."), P("gwallog"), crown=True)])]),
   T("Mar ap Ceneu", kids=[
    T("Arthwys ap Mar", kids=[
     T("Pabo Post Prydain", "fl. early 6th century", ("King, Pillar of Britain", "Brenin, Post Prydain"), ("Ended his days at Llanbabo in Môn, where his crowned figure is carved in stone.", "Diweddodd ei ddyddiau yn Llanbabo ym Môn, lle mae ei ddelw goronog wedi’i cherfio mewn carreg."), P("pabo-post-prydain"), crown=True, kids=[
