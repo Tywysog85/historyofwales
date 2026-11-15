@@ -1082,6 +1082,8 @@ Learnt while writing up the Stone Age events (Ifan: "can this be expanded on?" a
 - **Pictures:** look them up per age with `tools/commons_research_in.json` (one entry per event), pick from the contact sheets, then hotlink with `Special:FilePath` and run "Fetch photos" so local copies are kept.
 - **Checking the page on Claude's computer:** Commons is blocked, so a Playwright script can answer `Special:FilePath` requests with the preview tiles from the research run (`page.route`) to see the layout with its pictures.
 
+- **Ogham drawn as SVG, and a "write your name in ogham" box (standing stones long read, November 2026).** Many phones have no Ogham font, so the letters are drawn, not typed: `ogham_strokes()` in build.py draws one letter on a level line (first family below the line, second above, third slanting across, vowels as short notches), `ogham_key()` draws the twenty letters for `!! ogham-key`, and `ogham_name()` is a box with an input whose small inline script (`OGHAM_JS`, classes only, guarded by `window.__og` because the box sits in both language columns before one is stripped) draws the same strokes live. Letters ogham lacks take the nearest sound (P→B, K→C, W/F→V, Y/J→I, X→CS; NG is one letter). Styles are the `.og-*` rules at the end of `src/extra.css`. Any long read can reuse the same three pieces by putting their HTML into `figs` in `story_page()`.
+
 ## Working together
 
 - Ifan sends a screenshot plus a short note, and each change is made, checked and published within minutes.
