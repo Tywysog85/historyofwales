@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "The Age of Saints in full, part two: Teilo, Gwenfrewi, Tewdrig and Malo",
+     "Oes y Saint yn llawn, rhan dau: Teilo, Gwenfrewi, Tewdrig a Malo",
+     "Twenty more people of the Age of Saints now have full pages with sources beside every claim: Deiniol, Non, Teilo, Padarn, Cybi, Beuno, Gwenfrewi, Melangell, Euddogwy, Gwynllyw, Gwladys, Cyndeyrn, Asa, Tudno, Tudwal, Gwenole and Malo, with the kings of Arthur’s line, Tewdrig the martyr, Meurig ap Tewdrig and Morgan Mwynfawr.",
+     "Mae gan ugain arall o bobl Oes y Saint dudalennau llawn bellach gyda ffynonellau wrth bob honiad: Deiniol, Non, Teilo, Padarn, Cybi, Beuno, Gwenfrewi, Melangell, Euddogwy, Gwynllyw, Gwladys, Cyndeyrn, Asa, Tudno, Tudwal, Gwenole a Malo, gyda brenhinoedd llinach Arthur, Tewdrig y merthyr, Meurig ap Tewdrig a Morgan Mwynfawr.",
+     "person-tewdrig.html"),
     ("2026-11-15", "The standing stones of Wales: what the old stones say",
      "Meini hirion Cymru: yr hyn a ddywed yr hen gerrig",
      "A new long read on the meini hirion, the ogham stones and the great crosses: the words carved on more than thirty stones, from Voteporix the Protector and King Cadfan to the first Welsh in stone at Tywyn, with a map, the ogham alphabet and the church or museum where each stone can be seen today.",
