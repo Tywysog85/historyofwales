@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "The standing stones of Wales: what the old stones say",
+     "Meini hirion Cymru: yr hyn a ddywed yr hen gerrig",
+     "A new long read on the meini hirion, the ogham stones and the great crosses: the words carved on more than thirty stones, from Voteporix the Protector and King Cadfan to the first Welsh in stone at Tywyn, with a map, the ogham alphabet and the church or museum where each stone can be seen today.",
+     "Erthygl newydd ar y meini hirion, y cerrig ogam a’r croesau mawr: y geiriau a gerfiwyd ar dros ddeg ar hugain o gerrig, o Voteporix yr Amddiffynnydd a’r Brenin Cadfan i’r Gymraeg gyntaf mewn carreg yn Nhywyn, gyda map, gwyddor ogam a’r eglwys neu’r amgueddfa lle gellir gweld pob carreg heddiw.",
+     "story-stones.html"),
     ("2026-11-15", "The Age of Saints in full, part one: Dyfrig, Samson, Seiriol and Maelgwn Gwynedd",
      "Oes y Saint yn llawn, rhan un: Dyfrig, Samson, Seiriol a Maelgwn Gwynedd",
      "Twenty people of the Age of Saints now have full pages with sources beside every claim and a reading list: Dwynwen, Patrick, Tathan, Briog, Samson, Cadfan, Carannog, Pol Aurelian, Cadog, Gildas, Brynach, Dyfrig, Dogfael, Gofan, Cennydd, Elli, Tysul and Seiriol, with the kings Maelgwn Gwynedd and his son Rhun Hir.",
