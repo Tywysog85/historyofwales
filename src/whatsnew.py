@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "Modern Wales in full, part two: Bevan’s health service, the march to Liverpool and Tynged yr Iaith",
+     "Y Gymru Fodern yn llawn, rhan dau: gwasanaeth iechyd Bevan, yr orymdaith i Lerpwl a Tynged yr Iaith",
+     "Twenty-three timeline events from 1941 to 1965 now have full pages with pictures and sources: the Swansea Blitz, the first Welsh-medium schools, the Llangollen Eisteddfod, the NHS, Ken Jones’s try against the All Blacks, Under Milk Wood, Cardiff as capital, the 1958 World Cup and Empire Games, the red dragon flag, Trefechan Bridge, the Welsh Office, Tom Jones, and the drowning of Capel Celyn from the march to Liverpool to the opening of Llyn Celyn.",
+     "Mae gan dri ar hugain o ddigwyddiadau’r llinell amser, o 1941 hyd 1965, dudalennau llawn gyda lluniau a ffynonellau: Blitz Abertawe, yr ysgolion Cymraeg cyntaf, Eisteddfod Llangollen, y GIG, cais Ken Jones yn erbyn y Crysau Duon, Under Milk Wood, Caerdydd yn brifddinas, Cwpan y Byd a Gemau’r Ymerodraeth 1958, baner y ddraig goch, Pont Trefechan, y Swyddfa Gymreig, Tom Jones, a boddi Capel Celyn o’r orymdaith i Lerpwl hyd agor Llyn Celyn.",
+     "event-the-nhs.html"),
     ("2026-11-15", "Modern Wales in full, part one: Hedd Wyn’s black chair, the Urdd and the clearing of Epynt",
      "Y Gymru Fodern yn llawn, rhan un: cadair ddu Hedd Wyn, yr Urdd a chlirio Epynt",
      "Twenty-three timeline events from 1914 to 1940 now have full pages with pictures and sources: Freddie Welsh, Mametz Wood, the black chair at Birkenhead, the Church in Wales, the Urdd and its message of peace, the women’s peace petition, Plaid Cymru, Cardiff City’s Cup, Gresford, Dylan Thomas, Penyberth, the evacuees and Epynt.",
