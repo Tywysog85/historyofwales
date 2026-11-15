@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "Modern Wales in full, part one: Hedd Wyn’s black chair, the Urdd and the clearing of Epynt",
+     "Y Gymru Fodern yn llawn, rhan un: cadair ddu Hedd Wyn, yr Urdd a chlirio Epynt",
+     "Twenty-three timeline events from 1914 to 1940 now have full pages with pictures and sources: Freddie Welsh, Mametz Wood, the black chair at Birkenhead, the Church in Wales, the Urdd and its message of peace, the women’s peace petition, Plaid Cymru, Cardiff City’s Cup, Gresford, Dylan Thomas, Penyberth, the evacuees and Epynt.",
+     "Mae gan dri ar hugain o ddigwyddiadau’r llinell amser, o 1914 hyd 1940, dudalennau llawn gyda lluniau a ffynonellau: Freddie Welsh, Coed Mametz, y gadair ddu ym Mhenbedw, yr Eglwys yng Nghymru, yr Urdd a’i neges heddwch, deiseb heddwch y menywod, Plaid Cymru, Cwpan Dinas Caerdydd, Gresffordd, Dylan Thomas, Penyberth, y faciwîs ac Epynt.",
+     "event-the-black-chair.html"),
     ("2026-11-15", "Industrial Wales in full, part three: the Fed, the revival and the day Wales beat the All Blacks",
      "Y Gymru Ddiwydiannol yn llawn, rhan tri: y Ffed, y diwygiad a’r diwrnod y curodd Cymru’r Crysau Duon",
      "Twenty more timeline events from 1890 to 1913 now have full pages with pictures and sources: Lloyd George’s eighteen votes, the 1891 census, the University of Wales, Marconi and Preece at Lavernock, the Penrhyn lockout, Evan Roberts, Teddy Morgan’s try, the National Library, the first Grand Slam, Tonypandy, Llanelli, Senghenydd and the peak of coal.",

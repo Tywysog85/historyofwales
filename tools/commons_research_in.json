@@ -1,23 +1,299 @@
-{"branch": "", "out": "_research/ev-industrial-c", "max": 300,
+{
+ "branch": "",
+ "out": "_research/ev-modern-a",
+ "max": 300,
  "people": [
-  {"slug": "lg", "name": "David Lloyd George", "wiki": "David_Lloyd_George", "search": ["David Lloyd George young", "Lloyd George statue Caernarfon", "Lloyd George 1890"], "files": [], "n": 8, "cat": 6},
-  {"slug": "census", "name": "Welsh language census", "wiki": "Welsh_language", "search": ["1891 census Wales", "Welsh language map", "Welsh speakers map"], "files": [], "n": 8, "cat": 6},
-  {"slug": "uw", "name": "University of Wales", "wiki": "University_of_Wales", "search": ["University of Wales Registry Cathays Park", "University of Wales 1893", "University of Wales arms"], "files": [], "n": 8, "cat": 6},
-  {"slug": "marconi", "name": "Marconi Lavernock", "wiki": "William_Preece", "search": ["Lavernock Point Marconi", "Flat Holm", "William Preece"], "files": [], "n": 8, "cat": 6},
-  {"slug": "fed", "name": "South Wales Miners Federation", "wiki": "South_Wales_Miners%27_Federation", "search": ["South Wales Miners Federation banner", "William Abraham Mabon", "Rhondda miners 1900"], "files": [], "n": 8, "cat": 6},
-  {"slug": "bretons", "name": "Gorsedh Breizh", "wiki": "Goursez_Vreizh", "search": ["Gorsedd Cardiff 1899", "Goursez Vreizh", "Breton bards"], "files": [], "n": 8, "cat": 6},
-  {"slug": "penrhyn", "name": "Penrhyn lockout", "wiki": "Penrhyn_Quarry", "search": ["Penrhyn Quarry Bethesda", "Bethesda quarrymen", "Penrhyn strike 1900"], "files": [], "n": 8, "cat": 6},
-  {"slug": "hardie", "name": "Keir Hardie", "wiki": "Keir_Hardie", "search": ["Keir Hardie", "Keir Hardie Merthyr", "Keir Hardie 1900"], "files": [], "n": 8, "cat": 6},
-  {"slug": "revolt", "name": "Welsh revolt", "wiki": "Education_Act_1902", "search": ["Education Act 1902", "Welsh Revolt 1902", "Lloyd George 1902"], "files": [], "n": 8, "cat": 6},
-  {"slug": "revival", "name": "Evan Roberts", "wiki": "1904%E2%80%931905_Welsh_revival", "search": ["Evan Roberts revivalist", "Moriah Chapel Loughor", "Welsh revival 1904"], "files": [], "n": 8, "cat": 6},
-  {"slug": "cheque", "name": "Coal Exchange Cardiff", "wiki": "Coal_Exchange", "search": ["Coal Exchange Cardiff interior", "Coal Exchange trading hall", "Cardiff docks 1900s"], "files": [], "n": 8, "cat": 6},
-  {"slug": "allblacks", "name": "Wales v New Zealand 1905", "wiki": "1905_Wales_versus_New_Zealand_rugby_union_match", "search": ["Wales New Zealand 1905", "Cardiff Arms Park 1905", "Teddy Morgan rugby"], "files": [], "n": 8, "cat": 6},
-  {"slug": "cardiff", "name": "Cardiff city 1905", "wiki": "Cardiff_City_Hall", "search": ["Cardiff City Hall", "Cathays Park Cardiff", "Cardiff City Hall dragon dome"], "files": [], "n": 8, "cat": 6},
-  {"slug": "nlw", "name": "National Library of Wales", "wiki": "National_Library_of_Wales", "search": ["National Library of Wales building", "National Museum Cardiff", "Llyfrgell Genedlaethol Cymru"], "files": [], "n": 8, "cat": 6},
-  {"slug": "slam", "name": "Wales rugby 1908", "wiki": "1908_Home_Nations_Championship", "search": ["Wales rugby 1908", "Wales rugby team 1908", "Wales rugby 1900s"], "files": [], "n": 8, "cat": 6},
-  {"slug": "pensions", "name": "Old age pensions 1909", "wiki": "Old-Age_Pensions_Act_1908", "search": ["old age pension 1909", "Lloyd George Chancellor", "Lloyd George 1908"], "files": [], "n": 8, "cat": 6},
-  {"slug": "tonypandy", "name": "Tonypandy riots", "wiki": "Tonypandy_riots", "search": ["Tonypandy 1910", "Tonypandy riots", "Cambrian Combine strike"], "files": [], "n": 8, "cat": 6},
-  {"slug": "llanelli", "name": "Llanelli riots 1911", "wiki": "Llanelli_riots", "search": ["Llanelli riots 1911", "Llanelli 1911 railway strike", "Llanelli railway station"], "files": [], "n": 8, "cat": 6},
-  {"slug": "senghenydd", "name": "Senghenydd", "wiki": "Senghenydd_colliery_disaster", "search": ["Senghenydd colliery disaster", "Welsh National Mining Memorial", "Universal Colliery Senghenydd"], "files": [], "n": 8, "cat": 6},
-  {"slug": "coalpeak", "name": "South Wales coalfield", "wiki": "South_Wales_Coalfield", "search": ["Rhondda colliery 1900s", "South Wales colliery 1910", "Big Pit Blaenavon"], "files": [], "n": 8, "cat": 6}
- ]}
+  {
+   "slug": "fwelsh",
+   "name": "Freddie Welsh",
+   "wiki": "Freddie_Welsh",
+   "search": [
+    "Freddie Welsh boxer",
+    "Freddie Welsh Pontypridd",
+    "Freddie Welsh 1914"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "novello",
+   "name": "Ivor Novello",
+   "wiki": "Ivor_Novello",
+   "search": [
+    "Ivor Novello",
+    "Ivor Novello statue Cardiff Bay",
+    "Keep the Home Fires Burning sheet music"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "lgpm",
+   "name": "Lloyd George Prime Minister",
+   "wiki": "David_Lloyd_George",
+   "search": [
+    "David Lloyd George 1916",
+    "Lloyd George Prime Minister",
+    "Lloyd George Paris 1919"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "mametz",
+   "name": "Mametz Wood",
+   "wiki": "Battle_of_Mametz_Wood",
+   "search": [
+    "Mametz Wood dragon memorial",
+    "Mametz Wood 1916",
+    "38th Welsh Division"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "heddwyn",
+   "name": "Hedd Wyn",
+   "wiki": "Hedd_Wyn",
+   "search": [
+    "Hedd Wyn",
+    "Yr Ysgwrn",
+    "Hedd Wyn statue Trawsfynydd",
+    "Black chair Hedd Wyn"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "armistice",
+   "name": "Welsh war memorials",
+   "wiki": "Welsh_National_War_Memorial",
+   "search": [
+    "Welsh National War Memorial Cardiff",
+    "war memorial Wales village",
+    "Armistice 1918 Wales"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "church",
+   "name": "Church in Wales",
+   "wiki": "Church_in_Wales",
+   "search": [
+    "Church in Wales 1920",
+    "St Asaph Cathedral",
+    "A. G. Edwards Archbishop of Wales"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "urdd",
+   "name": "Urdd Gobaith Cymru",
+   "wiki": "Urdd_Gobaith_Cymru",
+   "search": [
+    "Ifan ab Owen Edwards",
+    "Urdd Gobaith Cymru",
+    "Urdd Eisteddfod",
+    "Mistar Urdd"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "peace",
+   "name": "Urdd message of peace",
+   "wiki": "Urdd_Gobaith_Cymru",
+   "search": [
+    "Neges Heddwch ac Ewyllys Da",
+    "Gwilym Davies peace message",
+    "Temple of Peace Cardiff"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "bbc",
+   "name": "BBC Cardiff 5WA",
+   "wiki": "BBC_Cymru_Wales",
+   "search": [
+    "BBC Cardiff 1923",
+    "Broadcasting House Llandaff",
+    "BBC Cymru Wales Cardiff"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "petition",
+   "name": "Welsh women's peace petition 1924",
+   "wiki": "Annie_Hughes_Griffiths",
+   "search": [
+    "Annie Hughes Griffiths",
+    "Welsh women peace petition 1924",
+    "Heddwch peace petition chest"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "plaid",
+   "name": "Plaid Cymru founding",
+   "wiki": "Plaid_Cymru",
+   "search": [
+    "Plaid Cymru 1925 Pwllheli",
+    "Saunders Lewis",
+    "Plaid Cymru founders",
+    "H. R. Jones Plaid Cymru"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "strike26",
+   "name": "General Strike 1926 Wales",
+   "wiki": "1926_United_Kingdom_general_strike",
+   "search": [
+    "General Strike 1926 Wales",
+    "miners lockout 1926",
+    "General Strike 1926 soup kitchen"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "cardiffcity",
+   "name": "Cardiff City 1927 FA Cup",
+   "wiki": "1927_FA_Cup_final",
+   "search": [
+    "Cardiff City 1927",
+    "Fred Keenor",
+    "1927 FA Cup Final",
+    "Ninian Park"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "depression",
+   "name": "Depression in south Wales",
+   "wiki": "Great_Depression_in_the_United_Kingdom",
+   "search": [
+    "unemployed Wales 1930s",
+    "Merthyr Tydfil 1930s",
+    "Rhondda 1930s",
+    "Hunger march Wales"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "llangrannog",
+   "name": "Llangrannog Urdd camp",
+   "wiki": "Llangrannog",
+   "search": [
+    "Llangrannog Urdd",
+    "Gwersyll yr Urdd Llangrannog",
+    "Llangrannog beach"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "gresford",
+   "name": "Gresford disaster",
+   "wiki": "Gresford_disaster",
+   "search": [
+    "Gresford disaster memorial",
+    "Gresford Colliery",
+    "Gresford wheel memorial"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "dylan",
+   "name": "Dylan Thomas",
+   "wiki": "Dylan_Thomas",
+   "search": [
+    "Dylan Thomas",
+    "Dylan Thomas birthplace Cwmdonkin Drive",
+    "Dylan Thomas statue Swansea"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "penyberth",
+   "name": "Penyberth",
+   "wiki": "Penyberth",
+   "search": [
+    "Penyberth",
+    "Saunders Lewis Lewis Valentine D J Williams",
+    "Penyberth memorial plaque"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "langpet",
+   "name": "Welsh language petition 1938",
+   "wiki": "Welsh_Courts_Act_1942",
+   "search": [
+    "Welsh language petition 1938",
+    "Undeb Cymru Fydd",
+    "Welsh Courts Act 1942"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "evacuees",
+   "name": "Evacuees in Wales",
+   "wiki": "Operation_Pied_Piper",
+   "search": [
+    "evacuees Wales 1939",
+    "evacuee children 1939",
+    "Operation Pied Piper"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  },
+  {
+   "slug": "epynt",
+   "name": "Epynt clearance",
+   "wiki": "Epynt_clearance",
+   "search": [
+    "Mynydd Epynt",
+    "Capel y Babell Epynt",
+    "Epynt range",
+    "Epynt Way"
+   ],
+   "files": [],
+   "n": 8,
+   "cat": 6
+  }
+ ]
+}

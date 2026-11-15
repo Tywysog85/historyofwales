@@ -28,8 +28,9 @@ import event_long_revival as _revival
 import event_long_industrial_a as _industrial_a
 import event_long_industrial_b as _industrial_b
 import event_long_industrial_c as _industrial_c
+import event_long_modern_a as _modern_a
 
-FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _tudor, _revival, _industrial_a, _industrial_b, _industrial_c]
+FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _tudor, _revival, _industrial_a, _industrial_b, _industrial_c, _modern_a]
 
 LONG, CITES = {}, {}
 for _m in FILES:
