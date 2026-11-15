@@ -346,7 +346,7 @@ REALMS = [
    R(1075, "1075–1081", "Caradog ap Gruffudd", CARADOG_EN, CARADOG_CY),
    R(1081, "c. 1081–1093", "Iestyn ap Gwrgant", "The last king of Morgannwg. His descendants held the hill lordships of Glamorgan for centuries.", "Brenin olaf Morgannwg. Daliodd ei ddisgynyddion arglwyddiaethau bryniau Morgannwg am ganrifoedd.", key=True),
    H("Welsh lords who held on", "Arglwyddi Cymreig a ddaliodd eu tir"),
-   R(1158, "fl. 1158", "Ifor Bach", "Lord of Senghennydd. In 1158 he scaled the walls of Cardiff castle by night and carried off the Earl of Gloucester, with his wife and son, until his rights were restored.",
+   R(1158, "fl. 1158", "Ifor Bach", "Lord of Senghennydd. In 1158 he scaled the walls of Cardiff Castle by night and carried off the Earl of Gloucester, with his wife and son, until his rights were restored.",
      "Arglwydd Senghennydd. Yn 1158 dringodd furiau castell Caerdydd liw nos a chipio Iarll Caerloyw, gyda’i wraig a’i fab, nes cael ei hawliau’n ôl.", key=True),
    R(1160, "d. c. 1208", "Morgan ap Caradog", "Lord of Afan and grandson of Iestyn ap Gwrgant. In 1188 he guided Gerald of Wales and Archbishop Baldwin across the sands of his country.",
      "Arglwydd Afan ac ŵyr Iestyn ap Gwrgant. Yn 1188 tywysodd Gerallt Gymro a’r Archesgob Baldwin ar draws tywod ei wlad."),
@@ -540,7 +540,7 @@ NORTH = [
   places=[],
   rulers=[
    R(540, "fl. c. 540", "Masgwid Gloff"),
-   R(580, "fl. c. 580", "Gwallawg ap Lleenog", "Praised by Taliesin, and one of the kings who fought beside Urien against the Angles.", "Canmolwyd gan Daliesin, ac un o’r brenhinoedd a ymladdodd ochr yn ochr ag Urien yn erbyn yr Eingl.", P("taliesin")),
+   R(580, "fl. c. 580", "Gwallawg ap Lleënog", "Praised by Taliesin, and one of the kings who fought beside Urien against the Angles.", "Canmolwyd gan Daliesin, ac un o’r brenhinoedd a ymladdodd ochr yn ochr ag Urien yn erbyn yr Eingl.", P("taliesin")),
    R(610, "d. c. 617", "Ceredig ap Gwallawg", "The last king of Elfed.", "Brenin olaf Elfed.", key=True),
   ]),
 
@@ -562,7 +562,7 @@ NORTH = [
 NORTH_PAGES = {"Coel Hen": "coel-hen", "Cynfarch ap Meirchion": "cynfarch-oer", "Urien Rheged": "urien-rheged", "Llywarch Hen": "llywarch-hen",
                "Owain ab Urien": "owain-ab-urien", "Rhun ab Urien": "rhun-ab-urien", "Cunedda Wledig": "cunedda", "Clydno Eidyn": "clydno-eidyn",
                "Mynyddog Mwynfawr": "mynyddog-mwynfawr", "Dyfnwal Hen": "dyfnwal-hen", "Rhydderch Hael": "rhydderch-hael", "Owain ap Beli": "owain-ap-beli",
-               "Arthgal ap Dyfnwal": "arthgal", "Owain Foel": "owain-foel", "Gwallawg ap Lleenog": "gwallog", "Ceredig ap Gwallawg": "ceredig-ap-gwallog",
+               "Arthgal ap Dyfnwal": "arthgal", "Owain Foel": "owain-foel", "Gwallawg ap Lleënog": "gwallog", "Ceredig ap Gwallawg": "ceredig-ap-gwallog",
                "Eliffer Gosgorddfawr": "eliffer-gosgorddfawr", "Peredur ab Eliffer": "peredur"}
 for _realm in NORTH:
     for _r in _realm["rulers"]:

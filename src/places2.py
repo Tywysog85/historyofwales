@@ -73,7 +73,7 @@ MORE_PLACES = [
     "Swansea was Copperopolis. By the 1820s the works along the lower Tawe smelted more than half the copper in the world.",
     "Abertawe oedd Copperopolis. Erbyn y 1820au roedd y gweithfeydd ar hyd rhan isaf afon Tawe’n mwyndoddi dros hanner copr y byd."),
  _p("westgate", "Westgate, Newport", "Westgate, Casnewydd", "industrial", 51.588, -2.997, "1839", "stone", "Newport_Rising",
-    "On 4 November 1839 thousands of Chartists marched on the Westgate Hotel to demand the vote. Soldiers shot more than twenty dead. Almost everything they asked for is now law.",
+    "On 4 November 1839, thousands of Chartists marched on the Westgate Hotel to demand the vote. Soldiers shot more than twenty dead. Almost everything they asked for is now law.",
     "Ar 4 Tachwedd 1839 gorymdeithiodd miloedd o Siartwyr at Westy’r Westgate i fynnu’r bleidlais. Saethodd milwyr dros ugain yn farw. Mae bron popeth a fynnent bellach yn gyfraith."),
  _p("tonypandy", "Tonypandy", "Tonypandy", "industrial", 51.622, -3.455, "1910", "wheel", "Tonypandy_riots",
     "In 1910 the miners of the Rhondda struck against the coal owners, and troops were sent into the valley. The Rhondda’s stand became a byword for the courage of working people.",

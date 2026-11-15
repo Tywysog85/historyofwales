@@ -89,7 +89,7 @@ NODES = {
         t=(["Two days later, at dawn, Owain’s men ride into Ruthin, the town of Reginald Grey, while the September fair fills the streets. "
             "By evening the town is theirs, and Grey’s men are shut up behind the castle walls.",
             "Then the host sweeps on, faster than any letter can warn of it: Denbigh, Rhuddlan, Flint, Hawarden, Holt, Oswestry. "
-            "In a single week the whole of the north east knows the name of Owain Glyndŵr."],
+            "In a single week the whole of the north-east knows the name of Owain Glyndŵr."],
            ["Ddeuddydd yn ddiweddarach, gyda’r wawr, mae gwŷr Owain yn marchogaeth i mewn i Ruthun, tref Reginald Grey, tra bo ffair mis Medi’n llenwi’r strydoedd. "
             "Erbyn yr hwyr y dref yw eu heiddo nhw, ac mae gwŷr Grey wedi’u cau y tu ôl i furiau’r castell.",
             "Yna mae’r fyddin yn ysgubo ymlaen, yn gyflymach nag y gall unrhyw lythyr rybuddio amdani: Dinbych, Rhuddlan, y Fflint, Penarlâg, Holt, Croesoswallt. "
@@ -97,7 +97,7 @@ NODES = {
         r=dict(archer=("Your arrows keep the castle gate shut while the host passes through the town.", "Mae eich saethau’n cadw porth y castell ar gau tra bo’r fyddin yn mynd drwy’r dref."),
                bard=("That night by the fire, you make the first verses of a new song.", "Y noson honno wrth y tân, rydych yn llunio penillion cyntaf cân newydd."),
                rider=("You ride ahead of the host, telling every Welsh township that Owain is coming.", "Rydych yn marchogaeth o flaen y fyddin, yn dweud wrth bob trefgordd Gymreig fod Owain yn dod.")),
-        f=("Ruthin was attacked on 18 September 1400, two days after the proclamation. In the week that followed Owain’s men struck the English-held towns of the north east, from Denbigh to Oswestry.",
+        f=("Ruthin was attacked on 18 September 1400, two days after the proclamation. In the week that followed Owain’s men struck the English-held towns of the north-east, from Denbigh to Oswestry.",
            "Ymosodwyd ar Ruthun ar 18 Medi 1400, ddeuddydd wedi’r cyhoeddi. Yn yr wythnos wedyn trawodd gwŷr Owain drefi’r gogledd-ddwyrain a oedd yn nwylo’r Saeson, o Ddinbych i Groesoswallt.",
            ["glyndwrs-rising"]),
         c=[dict(t=("Ride on south with the host, towards the Severn", "Mynd ymlaen tua’r de gyda’r fyddin, at afon Hafren"), to="pool", add=1)]),
@@ -238,7 +238,7 @@ NODES = {
         d=("July 1403", "Gorffennaf 1403"), p=("The Tywi valley and Carmarthen", "Dyffryn Tywi a Chaerfyrddin"), at="carm", y=1403.5,
         t=(["Owain rides south with a great host. In the valley of the Tywi, the old heartland of Deheubarth and of his mother’s people, the country rises to meet him. "
             "Llandovery opens its gates. Llandeilo welcomes him. The castles of Dryslwyn and Newcastle Emlyn are handed over to him.",
-            "Then Owain comes to Carmarthen, the greatest town of the south west, and within days it is his. Wales from the Dee to the Tywi now looks to one prince."],
+            "Then Owain comes to Carmarthen, the greatest town of the south-west, and within days it is his. Wales from the Dee to the Tywi now looks to one prince."],
            ["Mae Owain yn marchogaeth tua’r de gyda byddin fawr. Yn nyffryn Tywi, hen galon Deheubarth a chartref teulu ei fam, mae’r wlad yn codi i’w gyfarfod. "
             "Mae Llanymddyfri’n agor ei phyrth. Mae Llandeilo’n ei groesawu. Mae cestyll Dryslwyn a Chastellnewydd Emlyn yn cael eu rhoi yn ei ddwylo.",
             "Yna daw Owain i Gaerfyrddin, tref fwyaf y de-orllewin, ac o fewn dyddiau mae’n eiddo iddo. Mae Cymru o Ddyfrdwy i Dywi bellach yn edrych at un tywysog."]),

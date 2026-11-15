@@ -960,7 +960,7 @@ BATTLES += [
    [], "o"),
  B("gheluvelt1914", "Gheluvelt", "Gheluvelt", 1914, "31 October 1914 · away", "31 Hydref 1914 · dramor", None, "modern",
    "The 1st South Wales Borderers against the German army", "1af Cyffinwyr De Cymru yn erbyn byddin yr Almaen",
-   "On the most dangerous day of the first battle of Ypres, the South Wales Borderers held on at Gheluvelt chateau until the Worcesters’ counter-attack closed the gap in the line.",
+   "On the most dangerous day of the first battle of Ypres, the South Wales Borderers held on at Gheluvelt Château until the Worcesters’ counter-attack closed the gap in the line.",
    "Ar ddiwrnod mwyaf peryglus brwydr gyntaf Ypres, daliodd Cyffinwyr De Cymru eu tir yn chateau Gheluvelt nes i wrthymosodiad y Worcesters gau’r bwlch yn y llinell.",
    [], "o"),
  B("loos1915", "Loos", "Loos", 1915, "September 1915 · away", "Medi 1915 · dramor", None, "modern",

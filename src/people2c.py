@@ -166,7 +166,7 @@ PEOPLE = [
    ["Ganed John Kyffin Williams yn Llangefni yn 1918. Pan ddaeth epilepsi â’i yrfa yn y fyddin i ben, dywedodd meddyg wrtho am droi at gelf, ac aeth i’r Slade.",
     "Am drigain mlynedd peintiodd fynyddoedd Eryri, ffermydd a ffermwyr Môn a’r arfordir stormus, mewn paent trwchus wedi’i osod â chyllell balet, ac yn 1968 peintiodd Gymry Patagonia. Ef oedd peintiwr mwyaf annwyl Cymru yn ei oes, ac mae Oriel Kyffin Williams yn Oriel Môn, Llangefni, yn cadw cannoedd o’i weithiau."]),
  P("bertrand-russell", "modern", "1872–1970", "Bertrand Russell", "Bertrand Russell", "Philosopher of Trellech and Penrhyndeudraeth", "Athronydd Tryleg a Phenrhyndeudraeth", "Bertrand_Russell", "learning",
-   "Born at Trellech in Monmouthshire, one of the greatest philosophers of the age and a Nobel prize winner, he spent his last years at Penrhyndeudraeth.",
+   "Born at Trellech in Monmouthshire, one of the greatest philosophers of the age and a Nobel Prize winner, he spent his last years at Penrhyndeudraeth.",
    "Ganed yn Nhryleg yn Sir Fynwy; un o athronwyr mwyaf yr oes ac enillydd gwobr Nobel, a dreuliodd ei flynyddoedd olaf ym Mhenrhyndeudraeth.",
    ["Bertrand Russell was born at Ravenscroft, Trellech, in Monmouthshire in 1872. With Alfred North Whitehead he wrote Principia Mathematica, which tried to build all of mathematics on logic, and he was one of the founders of modern philosophy.",
     "He won the Nobel Prize for Literature in 1950, campaigned against war all his life and was the first president of the Campaign for Nuclear Disarmament. He spent his last years at Plas Penrhyn above Porthmadog and died there in 1970, aged ninety-seven."],
