@@ -118,7 +118,7 @@ HUWS = (B, "Daniel Huws", "Medieval Welsh Manuscripts", "University of Wales Pre
 NLW = (W, "National Library of Wales", "Digital collections", "library.wales",
        "Many of the great manuscripts and old books can be read free online.", "Gellir darllen llawer o’r llawysgrifau mawr a’r hen lyfrau ar-lein am ddim.", "https://www.library.wales/")
 BOWEN = (P, "Ivor Bowen (ed.)", "The Statutes of Wales", "T. Fisher Unwin, 1908",
-         "The laws made for Wales from the Statute of Rhuddlan to the Acts of Union and after.", "Y cyfreithiau a wnaed i Gymru o Statud Rhuddlan i’r Deddfau Uno a wedyn.")
+         "The laws made for Wales from the Statute of Rhuddlan to the Acts of Union and after.", "Y cyfreithiau a wnaed i Gymru o Statud Rhuddlan i’r Deddfau Uno ac wedyn.")
 PRYCE_ACTS = (P, "Huw Pryce (ed.)", "The Acts of Welsh Rulers, 1120–1283", "University of Wales Press, 2005",
               "Every surviving charter and letter of the princes of Wales.", "Pob siarter a llythyr sydd wedi goroesi gan dywysogion Cymru.")
 LITTERE = (P, "J. Goronwy Edwards (ed.)", "Littere Wallie", "University of Wales Press, 1940",

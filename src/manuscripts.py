@@ -243,7 +243,7 @@ CITES = {
    "https://archives.library.wales/index.php/llawysgrif-boston-o-gyfreithiau-hywel-dda"),
  "wiki-boston": _c(_WIKI, "NLW MS 24029A (Boston Manuscript)", _WIKI,
    ("Probably taken to America by Welsh settlers in the eighteenth century; bought at Sotheby’s in 2012 by the National Library of Wales for £541,250; conserved, rebound and digitised 2012–13.",
-    "Aeth i America gyda gwladfawyr o Gymry yn y ddeunawfed ganrif yn ôl pob tebyg; prynwyd yn Sotheby’s yn 2012 gan Lyfrgell Genedlaethol Cymru am £541,250; cadwraeth, ailrwymo a digido 2012–13."),
+    "Aeth i America gydag ymfudwyr o Gymru yn y ddeunawfed ganrif yn ôl pob tebyg; prynwyd yn Sotheby’s yn 2012 gan Lyfrgell Genedlaethol Cymru am £541,250; cadwraeth, ailrwymo a digido 2012–13."),
    "https://en.wikipedia.org/wiki/NLW_MS_24029A_(Boston_Manuscript)"),
  "nlw-pen6": _c(_NLWs, "Peniarth MS 6: fragments of Branwen, Manawydan and Geraint", ("National Library of Wales archives catalogue", "catalog archifau Llyfrgell Genedlaethol Cymru"),
    ("Second half of the thirteenth century; 48 pages in four parts, once Hengwrt MSS 540a, 540b and 59; the earliest fragments of Branwen and Manawydan and two fragments of Geraint ap Erbin.",

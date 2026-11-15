@@ -23,6 +23,7 @@ A ready-made day (AREAS) is the plan for a full day from the area's town, with e
 import json
 import math
 import os
+from treiglo import o_lle
 
 g = {}
 
@@ -156,7 +157,7 @@ AREAS = [
      "Môn Mam Cymru: beddrodau hŷn na’r pyramidiau, llysoedd tywysogion Gwynedd a’r olaf o gestyll Edward I.", "brynceliddu", "brynceliddu llysrhosyr beaumaris penmon"),
     ("eryri", "Caernarfon and Eryri", "Caernarfon ac Eryri", ("Caernarfon", "Caernarfon", 53.140, -4.273),
      "The Roman fort of Segontium, the castles of the princes in the mountains, and the slate that roofed the world.",
-     "Caer Rufeinig Segontium, cestyll y tywysogion yn y mynyddoedd, a’r llechi a doiodd y byd.", "dolbadarn", "caernarfon segontium dolbadarn dinorwig"),
+     "Caer Rufeinig Segontium, cestyll y tywysogion yn y mynyddoedd, a’r llechi a roddodd do ar y byd.", "dolbadarn", "caernarfon segontium dolbadarn dinorwig"),
     ("llyn", "Llŷn and Eifionydd", "Llŷn ac Eifionydd", ("Criccieth", "Cricieth", 52.918, -4.233),
      "The pilgrims’ road to Enlli, the hillfort town of Tre’r Ceiri, and Cricieth on its rock above the bay.",
      "Ffordd y pererinion i Enlli, tref fryngaer Tre’r Ceiri, a Chricieth ar ei chraig uwchben y bae.", "cricieth", "cricieth llanystumdwy clynnog trerceiri"),
@@ -691,7 +692,7 @@ def pages():
                        + (f'<a class="wl" href="{S[i]["href"]}">{bi(S[i]["en"], S[i]["cy"])}</a>' if S[i]["href"] else
                           f'<a class="wl" href="{e(S[i]["url"])}" target="_blank" rel="noopener">{bi(S[i]["en"], S[i]["cy"])}</a>' if S[i]["url"] else "") + "</li>" for i in others)
         lede_en = f"A day out from {st[0]}: {len(route)} historic places in the best order, with drive times, how to get in, and a map to print."
-        lede_cy = f"Diwrnod allan o {st[1]}: {len(route)} o leoedd hanesyddol yn y drefn orau, gydag amseroedd gyrru, sut i fynd i mewn, a map i’w argraffu."
+        lede_cy = f"Diwrnod allan {o_lle(st[1])}: {len(route)} o leoedd hanesyddol yn y drefn orau, gydag amseroedd gyrru, sut i fynd i mewn, a map i’w argraffu."
         body = (hero("medieval", f'{crumbs} / <a href="visit.html">{bi("Plan a day out", "Cynllunio diwrnod allan")}</a>', "castle", "A day out", "Diwrnod allan", en, cy, len_, lcy, art="castle")
                 + section(f'<p class="lede">{bi(lede_en, lede_cy)}</p>{day}{acts}<p class="muted vp-small">{bi(NOTE_EN, NOTE_CY)}</p>', top=True)
                 + (section(f'<ul class="vp-nears">{more}</ul>', "More to see nearby", "Mwy i’w weld gerllaw") if more else "")

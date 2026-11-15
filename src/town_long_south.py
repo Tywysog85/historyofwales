@@ -324,7 +324,7 @@ LONG = {
     "Tennyson stayed at the Hanbury Arms while writing his Idylls of the King, and the writer Arthur Machen was born in the town in 1863.",
  ], cy=[
     "Gellir gweld yr amffitheatr, y baddonau a’r unig farics lleng Rufeinig sydd i’w gweld yn Ewrop yn y dref. Gwelodd Gerallt Gymro ei phalasau a’i thyrau Rhufeinig yn dal i sefyll yn 1188.",
-    "Arhosodd Tennyson yn yr Hanbury Arms tra’n ysgrifennu ei Idylls of the King, a ganwyd yr awdur Arthur Machen yn y dref yn 1863.",
+    "Arhosodd Tennyson yn yr Hanbury Arms wrth ysgrifennu ei Idylls of the King, a ganwyd yr awdur Arthur Machen yn y dref yn 1863.",
  ]),
  "town-caerwent": dict(era="roman", en=[
     "A stone found in the village was set up by the council of the Silures, the respublica civitatis Silurum, proof that the Britons of Gwent governed their own town under Rome.",

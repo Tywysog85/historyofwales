@@ -29,7 +29,7 @@ TOWNS = {
   T("Aberffraw", "Aberffraw", "mouth of the river Ffraw", "aber afon Ffraw",
     "The chief court of the kings and princes of Gwynedd, whose rulers were called lords of Aberffraw. Its llys stood here for centuries.",
     "Prif lys brenhinoedd a thywysogion Gwynedd, a elwid yn arglwyddi Aberffraw. Safodd y llys yma am ganrifoedd.", ["place-aberffraw.html", "kings-gwynedd.html"]),
-  T("Llanfairpwllgwyngyll", "Llanfair Pwllgwyngyll", "St Mary’s church in the hollow of the white hazel", "eglwys Fair ym mhant y gyll gwyn",
+  T("Llanfairpwllgwyngyll", "Llanfair Pwllgwyngyll", "St Mary’s church in the hollow of the white hazel", "eglwys Fair ym mhant y cyll gwyn",
     "Its 58-letter long form was made up in the 1860s to draw visitors off the new railway, and it worked. The first Women’s Institute in Britain met here in 1915.",
     "Lluniwyd ei ffurf hir o 58 llythyren yn yr 1860au i ddenu ymwelwyr oddi ar y rheilffordd newydd, a llwyddodd. Cyfarfu Sefydliad y Merched cyntaf ym Mhrydain yma yn 1915.", [], (53.2210, -4.2090)),
   T("Menai Bridge", "Porthaethwy", "the ferry of the Daethwy, an old people of Môn", "porth y Daethwy, hen lwyth ym Môn",

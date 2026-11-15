@@ -201,7 +201,7 @@ LONG = {
    "## Walking there",
    "The hill belongs to the National Trust, and a waymarked path leads up to it from Craflwyn, just outside Beddgelert. The climb is short but steep and rough underfoot."],
   ["## Y tŵr na safai",
-   "Bryn coediog serth yn Nant Gwynant, ger Beddgelert, yw Dinas Emrys. Mae Hanes y Brytaniaid, a ysgrifennwyd yng Ngwynedd tua 829, yn adrodd sut y ceisiodd y Brenin Gwrtheyrn godi caer yma, ond bob nos diflannai’r defnyddiau adeiladu.[[cite:pl-historia-brittonum]]",
+   "Bryn coediog serth yn Nant Gwynant, ger Beddgelert, yw Dinas Emrys. Mae Hanes y Brythoniaid, a ysgrifennwyd yng Ngwynedd tua 829, yn adrodd sut y ceisiodd y Brenin Gwrtheyrn godi caer yma, ond bob nos diflannai’r defnyddiau adeiladu.[[cite:pl-historia-brittonum]]",
    "Dywedodd bachgen o’r enw Emrys wrth y brenin beth oedd dan y bryn: llyn, ac ynddo ddwy ddraig, un goch ac un wen. Pan agorwyd y llyn deffrôdd y dreigiau ac ymladd, ac o’r diwedd gyrrodd y ddraig goch y ddraig wen allan. Dywedodd y bachgen mai pobl Prydain oedd y ddraig goch a’r goresgynwyr oedd y wen, ac y byddent un dydd yn cael eu gyrru allan.[[cite:pl-historia-brittonum]] Bu’r ddraig goch yn arwydd Cymru byth ers hynny.[[cite:pl-nt-dinasemrys]]",
    "## Yr hyn a gafwyd",
    "Pan gloddiodd archaeolegwyr ar y bryn yn y 1900au, cawsant fod pobl wedi byw arno o Oes yr Haearn ymlaen, ac o fewn y lloc cawsant lyn, yn union fel y dywed y stori.[[cite:pl-nt-dinasemrys]] Credir bod sylfaen tŵr carreg ar y copa yn rhan o gastell tywysogion Gwynedd.",
@@ -469,7 +469,7 @@ CITES = dict([
 CITES["pl-historia-brittonum"] = dict(short=("Historia Brittonum", "Historia Brittonum"), t="History of the Britons (Historia Brittonum), chapters 40–42",
     by=("translated by J. A. Giles, Project Gutenberg", "cyfieithiad Saesneg J. A. Giles, Project Gutenberg"),
     note=("The History of the Britons, gathered in Gwynedd about 829: Vortigern’s fortress in Snowdonia, the boy Ambrosius, the pool and the red and white dragons.",
-          "Hanes y Brytaniaid, a gasglwyd yng Ngwynedd tua 829: caer Gwrtheyrn yn Eryri, y bachgen Emrys, y llyn a’r ddraig goch a’r ddraig wen."),
+          "Hanes y Brythoniaid, a gasglwyd yng Ngwynedd tua 829: caer Gwrtheyrn yn Eryri, y bachgen Emrys, y llyn a’r ddraig goch a’r ddraig wen."),
     url="https://www.gutenberg.org/ebooks/1972", lang="en")
 CITES["pl-adam-usk-caeo"] = dict(short=("Adam of Usk", "Adda o Frynbuga"), t="Chronicon Adae de Usk, A.D. 1377–1421",
     by=("Edward Maunde Thompson (ed. and trans.), London, 1904", "Edward Maunde Thompson (gol. a chyf.), Llundain, 1904"),
@@ -583,7 +583,7 @@ LONG.update({
    "For centuries pilgrims walked the length of Llŷn to Aberdaron and crossed to Enlli. In the Middle Ages three pilgrimages to Enlli were counted equal to one to Rome. The ruined tower of the abbey of St Mary still stands near the island’s farmhouses.",
    "The island is cared for by the Bardsey Island Trust. Boats sail from Porth Meudwy near Aberdaron in good weather; you can go for the day or stay in one of the island’s cottages."],
   ["Mae Ynys Enlli ddwy filltir oddi ar ben Llŷn, dros swnt o lanw ffyrnig. Dywedir i Gadfan Sant sefydlu mynachlog yma yn y 500au, ac yn ôl traddodiad Cymru mae ugain mil o saint wedi’u claddu ar yr ynys.",
-   "Am ganrifoedd cerddai pererinion hyd Llŷn i Aberdaron a chroesi i Enlli. Yn yr Oesoedd Canol cyfrifid tair pererindod i Enlli yn gyfwerth ag un i Rufain. Mae tŵr adfeiliedig abaty Santes Fair yn dal i sefyll ger ffermdai’r ynys.",
+   "Am ganrifoedd cerddai pererinion hyd Lŷn i Aberdaron a chroesi i Enlli. Yn yr Oesoedd Canol cyfrifid tair pererindod i Enlli yn gyfwerth ag un i Rufain. Mae tŵr adfeiliedig abaty Santes Fair yn dal i sefyll ger ffermdai’r ynys.",
    "Ymddiriedolaeth Ynys Enlli sy’n gofalu am yr ynys. Mae cychod yn hwylio o Borth Meudwy ger Aberdaron pan fo’r tywydd yn deg; gallwch fynd am y dydd neu aros yn un o fythynnod yr ynys."]),
 
  "treffynnon": (
@@ -737,7 +737,7 @@ LONG.update({
  "llandaf": (
   ["Llandaff Cathedral stands in a hollow by the River Taf in north Cardiff, dedicated to Saints Peter and Paul and to three Welsh saints: Dyfrig, Teilo and Euddogwy.[[cite:pl-wiki-llandaf]] The Book of Llandaf, written in the 1100s, gathers the charters and lives of these saints, and Welsh tradition, as the Book tells it, holds that King Lleurwg sent to Rome in the 100s for teachers of the faith, and that the first church here grew from his time.",
    "The present cathedral was begun in 1120 by Bishop Urban. On 2 January 1941 a German parachute mine blew the roof off the nave; it was rebuilt and back in use by 1958, with Jacob Epstein’s great figure of Christ in Majesty raised above the nave on a concrete arch.[[cite:pl-wiki-llandaf]] It is open daily."],
-  ["Saif Eglwys Gadeiriol Llandaf mewn pant ger afon Taf yng ngogledd Caerdydd, wedi’i chysegru i Bedr a Paul ac i dri sant o Gymru: Dyfrig, Teilo ac Euddogwy.[[cite:pl-wiki-llandaf]] Mae Llyfr Llandaf, a ysgrifennwyd yn y 1100au, yn casglu siarteri a bucheddau’r saint hyn, ac mae traddodiad Cymru, fel yr adroddir yn y Llyfr, yn dal i’r Brenin Lleurwg anfon i Rufain yn y 100au am athrawon y ffydd, ac i’r eglwys gyntaf yma dyfu o’i amser ef.",
+  ["Saif Eglwys Gadeiriol Llandaf mewn pant ger afon Taf yng ngogledd Caerdydd, wedi’i chysegru i Bedr a Phaul ac i dri sant o Gymru: Dyfrig, Teilo ac Euddogwy.[[cite:pl-wiki-llandaf]] Mae Llyfr Llandaf, a ysgrifennwyd yn y 1100au, yn casglu siarteri a bucheddau’r saint hyn, ac mae traddodiad Cymru, fel yr adroddir yn y Llyfr, yn dal i’r Brenin Lleurwg anfon i Rufain yn y 100au am athrawon y ffydd, ac i’r eglwys gyntaf yma dyfu o’i amser ef.",
    "Dechreuwyd yr eglwys gadeiriol bresennol yn 1120 gan yr Esgob Urban. Ar 2 Ionawr 1941 chwythodd ffrwydryn parasiwt Almaenig do corff yr eglwys i ffwrdd; fe’i hailgodwyd ac roedd yn cael ei defnyddio eto erbyn 1958, gyda ffigwr mawr Jacob Epstein o Grist mewn Mawrhydi wedi’i godi uwchben corff yr eglwys ar fwa concrit.[[cite:pl-wiki-llandaf]] Mae ar agor bob dydd."]),
 
  "llanelwy": (
@@ -862,7 +862,7 @@ CITES.update(dict([
        "Mynachlog Deiniol tua 530 ar dir a roddwyd gan Faelgwn Gwynedd; claddwyd Gruffudd ap Cynan ger yr allor fawr yn 1137 ac Owain Gwynedd wrth ei ymyl; adeiladu o’r 1120au, corff yr eglwys o’r 1300au, y tŵr 1532."),
  _wiki("pl-wiki-llandaf", "Llandaff Cathedral", "Llandaff_Cathedral",
        "Dedicated to Saints Peter and Paul and to Dyfrig, Teilo and Euddogwy; the Book of Llandaf of the 1100s; begun under Bishop Urban in 1120; the parachute mine of 2 January 1941; Epstein’s Christ in Majesty; back in use in 1958.",
-       "Wedi’i chysegru i Bedr a Paul ac i Ddyfrig, Teilo ac Euddogwy; Llyfr Llandaf o’r 1100au; dechreuwyd dan yr Esgob Urban yn 1120; ffrwydryn parasiwt 2 Ionawr 1941; Crist mewn Mawrhydi gan Epstein; yn ôl mewn defnydd yn 1958."),
+       "Wedi’i chysegru i Bedr a Phaul ac i Ddyfrig, Teilo ac Euddogwy; Llyfr Llandaf o’r 1100au; dechreuwyd dan yr Esgob Urban yn 1120; ffrwydryn parasiwt 2 Ionawr 1941; Crist mewn Mawrhydi gan Epstein; yn ôl mewn defnydd yn 1958."),
 ]))
 
 # ======================================================================================================
@@ -1220,7 +1220,7 @@ LONG.update({
    "Yn 1942, wrth glirio mawn i estyn rhedfa yn RAF y Fali, cafodd y prif dirmon y cyntaf o fwy na 150 o wrthrychau metel o Oes yr Haearn yng ngwely llyn bach.[[cite:pl-wiki-cerrigbach]]",
    "Roedd yno gleddyfau, pennau gwaywffyn, darnau o darianau, utgorn efydd, teiars wagen, harnais ceffyl, offer gof, crochanau, a chadwyn gaethion haearn â phum cylch gwddf. Dyma’r casgliad pwysicaf o’i fath yng Nghymru, a roddwyd i’r llyn dros gyfnod hir, o tua 300 CC i OC 100.[[cite:pl-wiki-cerrigbach]]",
    "## Môn y derwyddon",
-   "Mae Tacitus yn adrodd sut y croesodd y Rhufeiniaid i Fôn yn OC 60 a chyfarfod y derwyddon ar y lan. Gwelodd Cyril Fox offrymau Llyn Cerrig Bach yn waith yr un ynys derwyddol honno.[[cite:pl-wiki-cerrigbach]]",
+   "Mae Tacitus yn adrodd sut y croesodd y Rhufeiniaid i Fôn yn OC 60 a chyfarfod y derwyddon ar y lan. Gwelodd Cyril Fox offrymau Llyn Cerrig Bach yn waith yr un ynys dderwyddol honno.[[cite:pl-wiki-cerrigbach]]",
    "## Ymweld",
    "Mae’r llyn ger maes awyr y Fali. Mae bron y cyfan o’r darganfyddiadau yn Amgueddfa Genedlaethol Caerdydd, rhan o Amgueddfa Cymru.[[cite:pl-wiki-cerrigbach]]"]),
 })
