@@ -7,7 +7,7 @@ is like "druids-en"; with no names it checks every file in src/listen.json, this
 Uses faster-whisper ("small" model). Its Welsh is weaker than its English, so for Welsh a low score means "listen to
 this part", not "this is missing".
 """
-import difflib, json, os, re, sys, unicodedata, urllib.request
+import difflib, json, os, re, subprocess, sys, unicodedata, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
@@ -27,6 +27,8 @@ def main():
     shard, shards = int(sys.argv[1]), int(sys.argv[2])
     names = sys.argv[3:] or [f"{k}-{lang}" for k in sorted(L.MANIFEST) for lang in ("en", "cy") if lang in L.MANIFEST[k]]
     names = names[shard::shards]
+    global np
+    import numpy as np
     from faster_whisper import WhisperModel
     model = WhisperModel("small", device="cpu", compute_type="int8")
     by_id = {x["id"]: x for x in F.STORIES}
@@ -37,7 +39,11 @@ def main():
         m = L.MANIFEST[xid][lang]
         path = os.path.join("/tmp", m["file"])
         urllib.request.urlretrieve("https://github.com/Tywysog85/historyofwales/releases/download/listen/" + m["file"], path)
-        segs, _ = model.transcribe(path, language=lang, beam_size=1, vad_filter=False)
+        # decoded by ffmpeg here (faster-whisper's own decoder breaks with newer PyAV releases)
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-f", "s16le", "-ac", "1", "-ar", "16000", "-"],
+                             capture_output=True, check=True).stdout
+        audio = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+        segs, _ = model.transcribe(audio, language=lang, beam_size=1, vad_filter=False)
         heard = words(" ".join(s.text for s in segs))
         text = words(" ".join(t for s in L.spoken(by_id[xid], lang) for _, t in s["parts"]))
         sm = difflib.SequenceMatcher(None, text, heard, autojunk=False)
