@@ -15,6 +15,7 @@ import data as D
 import events_more as EM
 import event_long as EL
 import evidence as EVID
+import listen as LSN
 
 g = {}  # build.py's helpers (bi, e, page, hero, section ...), filled by setup()
 
@@ -143,6 +144,7 @@ def event_page(i, ev):
                  figs=long.get("figs") or {}, mins=EL.minutes(long))
         ids = g["head_ids"](x)
         body = (f'<p class="byline ev-mins"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span></p>'
+                + LSN.page_player("event", slug, ev[5], ev[6], ev[7], ev[8], long["en"], long["cy"], g["e"])   # nothing until recorded
                 + g["story_toc"](x, ids, ("On this page", "Ar y dudalen hon")) + g["story_body"](x, ids))
     share = f'<p class="share no-print"><button type="button" class="btn" data-copy="event-{slug}.html">{bi_("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>'
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="timeline.html">{bi_("Timeline", "Llinell amser")}</a> / <a href="era-{eid}.html">{bi_(era["en"], era["cy"])}</a>',

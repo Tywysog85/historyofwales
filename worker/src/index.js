@@ -7,9 +7,12 @@
    src/quiz_weeks.json, so nobody can claim 10/10 without the right answers. Each week has its own small database
    (a Durable Object); it keeps only the nickname, the score, the time, when it was added and the random code the
    visitor's browser made (pid), and deletes itself twelve weeks after the week ends. No IP addresses, names or
-   emails are stored. Nicknames on the list in src/quiz_hidden.json are never shown. */
+   emails are stored. Nicknames on the list in src/quiz_hidden.json are never shown.
+
+   GET  /listen/<release>/<file>.m4a   the spoken long reads and pages (src/listen.js) */
 import { DurableObject } from "cloudflare:workers";
 import GEN from "./gen.json";
+import { listen } from "./listen.js";
 
 const ORIGINS = ["https://historyofwales.cymru", "https://www.historyofwales.cymru", "https://tywysog85.github.io", "http://localhost:8000", "http://127.0.0.1:8000"];
 const HIDDEN = new Set((GEN.hidden || []).map((s) => s.toLowerCase()));
@@ -115,6 +118,7 @@ async function hashed(s) {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    if (url.pathname.startsWith("/listen/")) return listen(req, url);
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: cors(req) });
     const stub = (wk) => env.BOARD.get(env.BOARD.idFromName(wk));
 

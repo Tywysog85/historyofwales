@@ -11,3 +11,6 @@ worker/.wrangler/
 worker/node_modules/
 wrangler.log
 .cache/
+
+# the words of every page read aloud, made by the build for tools/make_listen.py
+_listen/

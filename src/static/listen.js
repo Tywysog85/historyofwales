@@ -1,4 +1,4 @@
-/* Long reads read aloud (src/listen.py makes the Listen box; tools/make_listen.py makes the sound).
+/* Long reads and pages read aloud (src/listen.py makes the Listen box; tools/make_listen.py makes the sound).
    No sound is fetched until the reader presses Play. The place they got to is remembered on this device, so the
    big button carries on from there next time. Speed 0.8× to 2×, jumps of 15 and 30 seconds, section by section
    (the marks are the times each heading starts), a "listen from here" button beside every heading, a small bar at
@@ -36,7 +36,11 @@
   }
   function secAt(t) { var i = 0; for (var k = 0; k < starts.length; k++) if (t + 0.5 >= starts[k]) i = k; return i; }
 
-  var dl = $(".ls-dl"); if (dl) dl.href = box.dataset.src.split("?")[0];  // set here, so the link checker never looks for a file made later
+  var label = go.getAttribute("aria-label");
+  // the download link: set here, so the link checker never looks for a file made later. Through the site's Worker,
+  // ?dl=1 asks for it as a file to keep rather than to play.
+  var dl = $(".ls-dl"), bare = box.dataset.src.split("?")[0];
+  if (dl) dl.href = /^https?:\/\/(?!github\.com)/.test(bare) ? bare + "?dl=1" : bare;
   // section ticks along the bar
   var ticks = $(".ls-ticks");
   if (total && marks.length && ticks) marks.forEach(function (m) { var i = d.createElement("i"); i.style.left = (m / total * 100).toFixed(2) + "%"; ticks.appendChild(i); });
@@ -58,7 +62,16 @@
     audio.addEventListener("timeupdate", tick);
     audio.addEventListener("play", state); audio.addEventListener("pause", state);
     audio.addEventListener("ended", function () { store(KEY, null); state(); });
+    var retried = false;
     audio.addEventListener("error", function () {
+      if (!retried && navigator.onLine !== false) {  // one more try, from the same place, before saying it failed
+        retried = true;
+        var at = audio.currentTime || saved || 0;
+        audio.src = box.dataset.src + (box.dataset.src.indexOf("?") < 0 ? "?" : "&") + "r=1";
+        audio.addEventListener("loadedmetadata", function () { try { audio.currentTime = at; } catch (e) {} }, { once: true });
+        var p = audio.play(); if (p && p.catch) p.catch(function () {});
+        return;
+      }
       box.classList.add("err"); box.querySelector(".ls-txt small").setAttribute("data-err", T("the sound could not be loaded", "methwyd llwytho’r sain"));
     });
     more.hidden = false;
@@ -81,7 +94,8 @@
   function state() {
     var on = audio && !audio.paused;
     box.classList.toggle("playing", !!on);
-    go.setAttribute("aria-label", on ? T("Pause", "Oedi") : T("Listen to this long read", "Gwrando ar yr erthygl hon"));
+    go.setAttribute("aria-label", on ? T("Pause", "Oedi") : label);
+    if (top) { top.classList.toggle("playing", !!on); top.querySelector("span").textContent = on ? T("Pause", "Oedi") : T("Listen", "Gwrando"); top.setAttribute("aria-label", on ? T("Pause", "Oedi") : label); }
     if (mini) { mini.classList.toggle("playing", !!on); mini.querySelector("button").setAttribute("aria-label", on ? T("Pause", "Oedi") : T("Play", "Chwarae")); }
     if (audio) store(KEY, audio.ended ? null : String(Math.floor(audio.currentTime)));
     if ("mediaSession" in navigator) navigator.mediaSession.playbackState = on ? "playing" : "paused";
@@ -100,6 +114,21 @@
   function jump(t) { var a = ensure(); a.currentTime = Math.max(0, Math.min((a.duration || total) - 1, t)); tick(); }
 
   go.addEventListener("click", toggle);
+
+  // a Listen button beside Share at the top of the page, so it is seen straight away (Ifan, 15 November 2026)
+  var top = null, row = d.querySelector(".share-row");
+  if (row) {
+    top = d.createElement("button");
+    top.type = "button"; top.className = "share-btn ls-top";
+    top.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M8 5.5v13l11-6.5z"/><path class="i-pause" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg><span></span>';
+    top.querySelector("span").textContent = T("Listen", "Gwrando");
+    top.setAttribute("aria-label", label);
+    top.addEventListener("click", function () {
+      toggle();
+      if (audio && !audio.paused) box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+    row.insertBefore(top, row.firstChild);
+  }
   resume.addEventListener("click", function () { resume.hidden = true; saved = 0; store(KEY, null); play(0); });
   $(".ls-back").addEventListener("click", function () { jump(audio.currentTime - 15); });
   $(".ls-fwd").addEventListener("click", function () { jump(audio.currentTime + 30); });
@@ -152,7 +181,7 @@
   function session() {
     if (!("mediaSession" in navigator) || !window.MediaMetadata) return;
     var og = d.querySelector('meta[property="og:image"]');
-    navigator.mediaSession.metadata = new MediaMetadata({ title: box.dataset.title, artist: T("History of Wales", "Hanes Cymru"), album: T("Long reads", "Erthyglau"),
+    navigator.mediaSession.metadata = new MediaMetadata({ title: box.dataset.title, artist: T("History of Wales", "Hanes Cymru"), album: box.dataset.kind === "page" ? T("History of Wales", "Hanes Cymru") : T("Long reads", "Erthyglau"),
       artwork: og ? [{ src: og.content, sizes: "1200x630", type: "image/jpeg" }] : [] });
     var h = function (a, f) { try { navigator.mediaSession.setActionHandler(a, f); } catch (e) {} };
     h("play", function () { play(); }); h("pause", function () { audio.pause(); });

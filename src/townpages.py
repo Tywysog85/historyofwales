@@ -16,6 +16,7 @@ import re
 import data as D
 import town_long as TL
 import town_wiki as TWW
+import listen as LSN
 from treiglo import yn_lle
 
 g = {}  # build.py's helpers (bi, e, page, hero, section ...), filled by setup()
@@ -173,7 +174,10 @@ def town_page(r, i, rows):
 
     body = g["paras"](rec["en"], rec["cy"])
     chips = g["RP"].link_chips(r["see"], g["HAVE"]) if r["see"] else ""
-    main = top + section(meta + name_box + body + chips + _map(r), top=True)
+    # read aloud: the name and its meaning, then the page's words (nothing until it is recorded, src/listen.py)
+    mean_en, mean_cy = f'{r["cy"]}: {r["mEn"]}', f'{r["cy"]}: {r["mCy"]}'
+    listen = LSN.page_player("town", tid.removeprefix("town-"), h_en, h_cy, r["hEn"], r["hCy"], [mean_en] + list(rec["en"]), [mean_cy] + list(rec["cy"]), g["e"])
+    main = top + section(listen + meta + name_box + body + chips + _map(r), top=True)
     then_now = g["TN"].place_block(None, page=href(r))  # an old picture beside today's (src/thennow.py)
     if then_now:
         main += section(then_now, "Then and now", "Ddoe a heddiw")

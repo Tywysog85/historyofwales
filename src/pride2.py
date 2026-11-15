@@ -33,8 +33,8 @@ STORIES = [
 
  dict(id="learning", era="saints", art="dolmen", mins=6, people=["illtud", "dewi-sant"],
   en="The oldest schools in Britain", cy="Ysgolion hynaf Prydain",
-  sumEn="Caesar wrote that the learning of the Druids began in Britain and that students crossed the sea to master it. After Rome, Llanilltud Fawr became the oldest centre of learning in Britain.",
-  sumCy="Ysgrifennodd Cesar mai ym Mhrydain y dechreuodd dysg y Derwyddon a bod myfyrwyr yn croesi’r môr i’w meistroli. Wedi Rhufain, daeth Llanilltud Fawr yn ganolfan ddysg hynaf Prydain.",
+  sumEn="Caesar wrote that the learning of the Druids was believed to have begun in Britain and that those who wished to master it crossed the sea to study it here. After Rome, Llanilltud Fawr became the oldest centre of learning in Britain.",
+  sumCy="Ysgrifennodd Cesar y credid mai ym Mhrydain y dechreuodd dysg y Derwyddon a bod y rhai a fynnai ei meistroli yn croesi’r môr i’w hastudio yma. Wedi Rhufain, daeth Llanilltud Fawr yn ganolfan ddysg hynaf Prydain.",
   pEn=["Wales was a land of learning before it was a land of castles. For two thousand years, in one form after another, people have crossed land and sea to study here.",
    "## The schools of the Druids",
    "Our first witness is Julius Caesar. Writing of the Druids in his Gallic War, he says that their teaching is believed to have been found in Britain and carried from there into Gaul, ‘and today those who wish to know it more thoroughly generally travel there to learn it’. Britain, in other words, was the home of Druid learning, and students came over the sea to its schools.",
