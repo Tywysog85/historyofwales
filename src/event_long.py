@@ -32,8 +32,9 @@ import event_long_modern_a as _modern_a
 import event_long_modern_b as _modern_b
 import event_long_modern_c as _modern_c
 import event_long_today_a as _today_a
+import event_long_today_b as _today_b
 
-FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _tudor, _revival, _industrial_a, _industrial_b, _industrial_c, _modern_a, _modern_b, _modern_c, _today_a]
+FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _tudor, _revival, _industrial_a, _industrial_b, _industrial_c, _modern_a, _modern_b, _modern_c, _today_a, _today_b]
 
 LONG, CITES = {}, {}
 for _m in FILES:
