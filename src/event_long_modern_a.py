@@ -627,7 +627,7 @@ LONG["The women’s peace petition"] = dict(
         'plaque': fig('Memorial plaque to Annie Hughes-Griffiths.jpg', 'Rupertmaesglas', SA4, 'The purple plaque to Annie Hughes Griffiths', 'Y plac porffor i Annie Hughes Griffiths', 4096, 3072),
     },
     en=[
-        "In 1923 390,296 women of Wales signed a petition for peace, calling on the women of America to press their country to join the League of Nations. In February 1924 it was carried across the Atlantic in an oak chest.[[cite:ma-petition-dwb,ma-petition-nlw]]",
+        "In 1923, 390,296 women of Wales signed a petition for peace, calling on the women of America to press their country to join the League of Nations. In February 1924 it was carried across the Atlantic in an oak chest.[[cite:ma-petition-dwb,ma-petition-nlw]]",
         "|| Signed by | 390,296 women of Wales",
         "|| Addressed to | The women of America",
         "|| Landed | New York, 11 February 1924",
