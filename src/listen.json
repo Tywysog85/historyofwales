@@ -127,26 +127,26 @@
    "secs": 1565.0,
    "marks": [
     147.89,
-    205.88,
-    314.76,
-    443.33,
-    542.78,
-    579.79,
-    694.19,
-    834.59,
-    1101.6,
-    1169.96,
-    1236.17,
-    1346.3,
-    1394.08,
-    1511.28
+    205.97,
+    314.85,
+    443.42,
+    542.86,
+    579.88,
+    694.28,
+    834.65,
+    1101.65,
+    1170.01,
+    1236.22,
+    1346.35,
+    1394.13,
+    1511.31
    ],
-   "hash": "9f8ac6515c16",
+   "hash": "eb68630f75ab",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 6265938
+   "bytes": 6294776
   },
   "en": {
    "file": "brittany-en.m4a",
@@ -280,29 +280,29 @@
  "caradog": {
   "cy": {
    "file": "caradog-cy.m4a",
-   "secs": 1222.3,
+   "secs": 1222.5,
    "marks": [
     118.44,
     186.49,
     237.03,
-    310.86,
-    410.34,
-    451.4,
-    583.81,
-    638.88,
-    720.66,
-    777.91,
-    944.1,
-    1054.64,
-    1101.74,
-    1167.77
+    310.97,
+    410.44,
+    451.51,
+    583.91,
+    638.99,
+    720.76,
+    778.02,
+    944.28,
+    1054.83,
+    1101.92,
+    1167.95
    ],
-   "hash": "54e6b419bdc1",
+   "hash": "4834870da803",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 4863422
+   "bytes": 4895971
   },
   "en": {
    "file": "caradog-en.m4a",
@@ -488,24 +488,24 @@
  "druids": {
   "cy": {
    "file": "druids-cy.m4a",
-   "secs": 1087.7,
+   "secs": 1087.8,
    "marks": [
     127.31,
     218.04,
     292.22,
     405.79,
-    527.76,
-    635.79,
-    735.07,
-    828.13,
-    960.35
+    527.81,
+    635.87,
+    735.15,
+    828.21,
+    960.42
    ],
-   "hash": "37bb253defab",
+   "hash": "f247ccf2bcd2",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 4303147
+   "bytes": 4341460
   },
   "en": {
    "file": "druids-en.m4a",
@@ -540,18 +540,18 @@
     323.37,
     389.82,
     508.22,
-    568.78,
-    634.43,
-    677.94,
-    743.34,
-    815.38
+    568.71,
+    634.37,
+    677.88,
+    743.27,
+    815.32
    ],
-   "hash": "150dec197c17",
+   "hash": "8ff679d54f19",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3947565
+   "bytes": 3955570
   },
   "en": {
    "file": "epynt-en.m4a",
@@ -616,23 +616,23 @@
  "fwa": {
   "cy": {
    "file": "fwa-cy.m4a",
-   "secs": 577.0,
+   "secs": 577.1,
    "marks": [
     111.21,
     168.44,
-    206.71,
-    239.66,
-    330.74,
-    358.84,
-    449.8,
-    507.55
+    206.79,
+    239.73,
+    330.81,
+    358.92,
+    449.87,
+    507.62
    ],
-   "hash": "86bd5f6f6de9",
+   "hash": "ee124a79d33d",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 2307017
+   "bytes": 2326247
   },
   "en": {
    "file": "fwa-en.m4a",
@@ -696,27 +696,27 @@
  "hen-ogledd": {
   "cy": {
    "file": "hen-ogledd-cy.m4a",
-   "secs": 1081.6,
+   "secs": 1081.7,
    "marks": [
     132.13,
     210.07,
     285.24,
-    378.9,
-    442.91,
-    556.88,
-    616.74,
-    715.43,
-    789.53,
-    872.08,
-    933.62,
-    1001.27
+    379.0,
+    443.01,
+    556.99,
+    616.84,
+    715.54,
+    789.63,
+    872.18,
+    933.72,
+    1001.37
    ],
-   "hash": "695e4437f7da",
+   "hash": "822c8e0ff285",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 4300278
+   "bytes": 4322499
   },
   "en": {
    "file": "hen-ogledd-en.m4a",
@@ -796,29 +796,29 @@
  "industry": {
   "cy": {
    "file": "industry-cy.m4a",
-   "secs": 1314.8,
+   "secs": 1315.6,
    "marks": [
-    127.21,
-    166.05,
-    273.96,
-    328.35,
-    501.34,
-    572.3,
-    667.71,
-    764.53,
-    833.69,
-    955.69,
-    1044.01,
-    1121.32,
-    1210.4,
-    1242.34
+    127.63,
+    166.48,
+    274.38,
+    328.78,
+    501.76,
+    572.72,
+    668.13,
+    764.96,
+    834.11,
+    956.11,
+    1044.44,
+    1121.75,
+    1210.83,
+    1242.76
    ],
-   "hash": "5d71b3667efd",
+   "hash": "0ac6de59ddf2",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 5278115
+   "bytes": 5293684
   },
   "en": {
    "file": "industry-en.m4a",
@@ -1092,25 +1092,25 @@
  "mabinogi": {
   "cy": {
    "file": "mabinogi-cy.m4a",
-   "secs": 1042.0,
+   "secs": 1042.5,
    "marks": [
     164.42,
-    260.75,
-    329.11,
-    433.05,
-    509.48,
-    539.1,
-    621.1,
-    726.7,
-    886.09,
-    944.37
+    261.25,
+    329.61,
+    433.56,
+    509.98,
+    539.61,
+    621.6,
+    727.21,
+    886.59,
+    944.88
    ],
-   "hash": "cdecf882beea",
+   "hash": "1c2522cfe19c",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 4160807
+   "bytes": 4162991
   },
   "en": {
    "file": "mabinogi-en.m4a",
@@ -1182,7 +1182,7 @@
  "macsen": {
   "cy": {
    "file": "macsen-cy.m4a",
-   "secs": 875.7,
+   "secs": 876.0,
    "marks": [
     112.6,
     170.37,
@@ -1191,17 +1191,17 @@
     353.83,
     459.06,
     555.98,
-    609.5,
-    686.59,
-    747.92,
-    823.79
+    609.81,
+    686.9,
+    748.23,
+    824.1
    ],
-   "hash": "055a1d8b52d9",
+   "hash": "b1fd1d509958",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 3495940
+   "bytes": 3508967
   },
   "en": {
    "file": "macsen-en.m4a",
@@ -1278,22 +1278,22 @@
  "nest": {
   "cy": {
    "file": "nest-cy.m4a",
-   "secs": 600.2,
+   "secs": 600.9,
    "marks": [
     99.12,
     157.66,
     220.4,
-    348.66,
-    404.23,
-    487.63,
-    548.09
+    348.75,
+    404.93,
+    488.33,
+    548.78
    ],
-   "hash": "22b484944dd6",
+   "hash": "06727298e84a",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 2394669
+   "bytes": 2404761
   },
   "en": {
    "file": "nest-en.m4a",
@@ -1330,12 +1330,12 @@
     621.92,
     693.11
    ],
-   "hash": "201df6215216",
+   "hash": "56750785afef",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 2909112
+   "bytes": 2913772
   },
   "en": {
    "file": "patrick-en.m4a",
@@ -1474,27 +1474,27 @@
  "tryweryn": {
   "cy": {
    "file": "tryweryn-cy.m4a",
-   "secs": 1179.3,
+   "secs": 1179.1,
    "marks": [
-    130.91,
-    235.2,
-    304.97,
-    380.65,
-    445.34,
-    570.11,
-    668.45,
-    713.64,
-    758.03,
-    839.5,
-    959.9,
-    1073.95
+    130.85,
+    235.13,
+    304.9,
+    380.58,
+    445.28,
+    569.99,
+    668.33,
+    713.52,
+    757.92,
+    839.38,
+    959.78,
+    1073.83
    ],
-   "hash": "1634f55aef34",
+   "hash": "a8adda1f2efc",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 4715626
+   "bytes": 4731630
   },
   "en": {
    "file": "tryweryn-en.m4a",
@@ -1614,22 +1614,22 @@
    "marks": [
     148.93,
     217.81,
-    372.37,
-    416.59,
-    484.07,
-    565.5,
-    648.95,
-    744.1,
-    830.11,
-    899.73,
-    945.19
+    372.38,
+    416.6,
+    484.08,
+    565.51,
+    648.97,
+    744.11,
+    830.12,
+    899.74,
+    945.2
    ],
-   "hash": "3364bd243582",
+   "hash": "a3e0870ac819",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 4020844
+   "bytes": 4027043
   },
   "en": {
    "file": "welsh-revival-en.m4a",
