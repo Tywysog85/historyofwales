@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-15", "Riothamus, Gwenddolau and the kings of the Old North in full",
+     "Riothamus, Gwenddolau a brenhinoedd yr Hen Ogledd yn llawn",
+     "Fuller pages for Riothamus, the king who took twelve thousand Britons to Gaul, for Cynfarch, Eliffer and Gwenddolau of the Old North, and for Ysbaddaden and Luned of the tales.",
+     "Tudalennau llawnach i Riothamus, y brenin a aeth â deuddeng mil o Frythoniaid i Âl, i Gynfarch, Eliffer a Gwenddolau o’r Hen Ogledd, ac i Ysbaddaden a Luned o’r chwedlau.",
+     "person-riothamus.html"),
     ("2026-11-15", "Arthur’s people in full: Uthr, Gwenhwyfar, Cai, Bedwyr and Myrddin",
      "Pobl Arthur yn llawn: Uthr, Gwenhwyfar, Cai, Bedwyr a Myrddin",
      "Twenty-one people of Arthur’s story now have full pages with sources beside every claim: Uthr Bendragon and Eigr, Queen Gwenhwyfar, Medrawd, the warriors Cai, Bedwyr, Gwalchmai and Glewlwyd the porter, Caradog Freichfras and Tegau Eurfron, Culhwch and Olwen, Mabon, Peredur, Geraint and Enid, Myrddin, Gwyn ap Nudd, and Ceridwen, Elffin and Gwyddno Garanhir of the tale of Taliesin.",
