@@ -1,6 +1,23 @@
-{"branch": "", "out": "_research/ev-industrial-b2", "max": 200,
+{"branch": "claude/project-thread-2gd4b7", "out": "_research/ev-industrial-c", "max": 300,
  "people": [
-  {"slug": "tinopolis", "name": "Tinplate", "wiki": "Tinplate", "search": ["Kidwelly Industrial Museum", "tinplate works Wales", "Stradey Park", "Llanelly tinplate", "tinplate workers"], "files": [], "n": 8, "cat": 6},
-  {"slug": "hoggan", "name": "Frances Elizabeth Hoggan", "wiki": "Elizabeth_Garrett_Anderson", "search": ["Frances Elizabeth Hoggan", "Hoggan Brecon plaque", "University of Zurich 19th century", "Elizabeth Garrett Anderson"], "files": [], "n": 8, "cat": 6},
-  {"slug": "faw", "name": "Wales football", "wiki": "Wales_national_football_team", "search": ["Wales national football team 1870s", "Llewelyn Kenrick", "Wales football 19th century", "Wrexham 1870s"], "files": [], "n": 8, "cat": 6}
+  {"slug": "lg", "name": "David Lloyd George", "wiki": "David_Lloyd_George", "search": ["David Lloyd George young", "Lloyd George statue Caernarfon", "Lloyd George 1890"], "files": [], "n": 8, "cat": 6},
+  {"slug": "census", "name": "Welsh language census", "wiki": "Welsh_language", "search": ["1891 census Wales", "Welsh language map", "Welsh speakers map"], "files": [], "n": 8, "cat": 6},
+  {"slug": "uw", "name": "University of Wales", "wiki": "University_of_Wales", "search": ["University of Wales Registry Cathays Park", "University of Wales 1893", "University of Wales arms"], "files": [], "n": 8, "cat": 6},
+  {"slug": "marconi", "name": "Marconi Lavernock", "wiki": "William_Preece", "search": ["Lavernock Point Marconi", "Flat Holm", "William Preece"], "files": [], "n": 8, "cat": 6},
+  {"slug": "fed", "name": "South Wales Miners Federation", "wiki": "South_Wales_Miners%27_Federation", "search": ["South Wales Miners Federation banner", "William Abraham Mabon", "Rhondda miners 1900"], "files": [], "n": 8, "cat": 6},
+  {"slug": "bretons", "name": "Gorsedh Breizh", "wiki": "Goursez_Vreizh", "search": ["Gorsedd Cardiff 1899", "Goursez Vreizh", "Breton bards"], "files": [], "n": 8, "cat": 6},
+  {"slug": "penrhyn", "name": "Penrhyn lockout", "wiki": "Penrhyn_Quarry", "search": ["Penrhyn Quarry Bethesda", "Bethesda quarrymen", "Penrhyn strike 1900"], "files": [], "n": 8, "cat": 6},
+  {"slug": "hardie", "name": "Keir Hardie", "wiki": "Keir_Hardie", "search": ["Keir Hardie", "Keir Hardie Merthyr", "Keir Hardie 1900"], "files": [], "n": 8, "cat": 6},
+  {"slug": "revolt", "name": "Welsh revolt", "wiki": "Education_Act_1902", "search": ["Education Act 1902", "Welsh Revolt 1902", "Lloyd George 1902"], "files": [], "n": 8, "cat": 6},
+  {"slug": "revival", "name": "Evan Roberts", "wiki": "1904%E2%80%931905_Welsh_revival", "search": ["Evan Roberts revivalist", "Moriah Chapel Loughor", "Welsh revival 1904"], "files": [], "n": 8, "cat": 6},
+  {"slug": "cheque", "name": "Coal Exchange Cardiff", "wiki": "Coal_Exchange", "search": ["Coal Exchange Cardiff interior", "Coal Exchange trading hall", "Cardiff docks 1900s"], "files": [], "n": 8, "cat": 6},
+  {"slug": "allblacks", "name": "Wales v New Zealand 1905", "wiki": "1905_Wales_versus_New_Zealand_rugby_union_match", "search": ["Wales New Zealand 1905", "Cardiff Arms Park 1905", "Teddy Morgan rugby"], "files": [], "n": 8, "cat": 6},
+  {"slug": "cardiff", "name": "Cardiff city 1905", "wiki": "Cardiff_City_Hall", "search": ["Cardiff City Hall", "Cathays Park Cardiff", "Cardiff City Hall dragon dome"], "files": [], "n": 8, "cat": 6},
+  {"slug": "nlw", "name": "National Library of Wales", "wiki": "National_Library_of_Wales", "search": ["National Library of Wales building", "National Museum Cardiff", "Llyfrgell Genedlaethol Cymru"], "files": [], "n": 8, "cat": 6},
+  {"slug": "slam", "name": "Wales rugby 1908", "wiki": "1908_Home_Nations_Championship", "search": ["Wales rugby 1908", "Wales rugby team 1908", "Wales rugby 1900s"], "files": [], "n": 8, "cat": 6},
+  {"slug": "pensions", "name": "Old age pensions 1909", "wiki": "Old-Age_Pensions_Act_1908", "search": ["old age pension 1909", "Lloyd George Chancellor", "Lloyd George 1908"], "files": [], "n": 8, "cat": 6},
+  {"slug": "tonypandy", "name": "Tonypandy riots", "wiki": "Tonypandy_riots", "search": ["Tonypandy 1910", "Tonypandy riots", "Cambrian Combine strike"], "files": [], "n": 8, "cat": 6},
+  {"slug": "llanelli", "name": "Llanelli riots 1911", "wiki": "Llanelli_riots", "search": ["Llanelli riots 1911", "Llanelli 1911 railway strike", "Llanelli railway station"], "files": [], "n": 8, "cat": 6},
+  {"slug": "senghenydd", "name": "Senghenydd", "wiki": "Senghenydd_colliery_disaster", "search": ["Senghenydd colliery disaster", "Welsh National Mining Memorial", "Universal Colliery Senghenydd"], "files": [], "n": 8, "cat": 6},
+  {"slug": "coalpeak", "name": "South Wales coalfield", "wiki": "South_Wales_Coalfield", "search": ["Rhondda colliery 1900s", "South Wales colliery 1910", "Big Pit Blaenavon"], "files": [], "n": 8, "cat": 6}
  ]}
