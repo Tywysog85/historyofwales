@@ -32,7 +32,7 @@ const STOPS = {
   fire: [[-37, 30], [0, 14, -3]],
   spade: [[-18, 96], [0, 9, 0]],
 };
-const START = { x: -66, z: 66, yaw: Math.PI * .75 };
+const START = { x: -58, z: 58, yaw: Math.atan2(-14, 14) };   // Ifan: load at stop 1, on the approach looking straight at the bridge and the gate
 
 // ---------- the land ----------
 const B = landHeights(LAND);

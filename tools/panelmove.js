@@ -26,3 +26,13 @@ export function dragPanel(panel, handles, host) {
   });
   addEventListener("resize", () => { if (panel.style.left) place(parseFloat(panel.style.left), parseFloat(panel.style.top)); });
 }
+
+/* When the box is hidden, its small "Show text" tab sits where the box was (Ifan: "have the Show text box over to the
+   right"): by default the CSS puts it in the box's own right-hand corner; if the box has been dragged, the tab takes
+   the box's top right corner. Call this before the box is hidden, while it still has a size. */
+export function tabWhereBox(panel, tab, host) {
+  tab.removeAttribute("style");
+  if (!panel.style.left || !panel.offsetWidth) return;
+  const hr = host.getBoundingClientRect(), pr = panel.getBoundingClientRect();
+  Object.assign(tab.style, { right: Math.max(4, hr.right - pr.right) + "px", top: Math.max(4, pr.top - hr.top) + "px", left: "auto", bottom: "auto", transform: "none" });
+}
