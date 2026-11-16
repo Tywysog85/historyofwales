@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: sudo apt-get install -y ffmpeg
+      - run: sudo apt-get install -y ffmpeg && pip install pillow
       - name: Build, then fetch the recordings
         run: CARDS=0 python3 build.py && python3 tools/fetch_audio.py
       - name: Commit the recordings
