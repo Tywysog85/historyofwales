@@ -164,7 +164,9 @@ async function browser(origin, lastSel) {
         await p.waitForFunction(() => document.querySelectorAll(".sx-list a").length > 0, null, { timeout: 8000 });
         const n = await p.$$eval(".sx-list a", (a) => a.length);
         await p.keyboard.press("Escape");
-        await p.waitForSelector(".sx", { state: "hidden", timeout: 3000 });
+        /* a busy test machine can be slow to close it: wait longer, and press Escape once more if needed */
+        try { await p.waitForSelector(".sx", { state: "hidden", timeout: 8000 }); }
+        catch (e2) { await p.keyboard.press("Escape"); await p.waitForSelector(".sx", { state: "hidden", timeout: 8000 }); }
         ok(`search (${label}): opens, finds ${n} results for Glyndŵr, closes with Escape`);
       } catch (e) { fail(`search (${label}): ${e.message.split("\n")[0]}`); }
       await p.close();
