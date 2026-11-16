@@ -30,9 +30,11 @@
 import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { Tree } from "./vendor/ez-tree/tree.js";
-import { folk } from "./folk/folk3d.js";
+import { nofolk } from "./folk/nofolk.js";   // no people or animals for now (Ifan); folk3d.js is kept for later
 import { softlight } from "./softlight.js";
 import { fireLoop } from "./firesound.js";
+import { flames } from "./flame.js";
+import { harp } from "./harp.js";
 
 export function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 export const smooth = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -84,7 +86,7 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
   canvas.setAttribute("role", "img"); canvas.setAttribute("aria-label", T(D.ui.canvas));
   host.appendChild(canvas);
   let renderer;
-  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: !small, powerPreference: "high-performance", logarithmicDepthBuffer: true }); }
+  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance", logarithmicDepthBuffer: true }); }
   catch (e) { host.classList.add("fail"); canvas.remove(); return; }
   const maxDpr = Math.min(devicePixelRatio || 1, small ? 1.6 : 2);
   let dpr = small ? Math.min(maxDpr, 1.25) : maxDpr;
@@ -96,7 +98,7 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
   renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 
   const scene = new THREE.Scene();
-  const FOLK = folk({ THREE, scene, small, shadows: !small, base: S.folkBase });
+  const FOLK = nofolk();
   scene.fog = new THREE.Fog(look.fog, look.fogNear, look.fogFar);
   const FOV = small ? 68 : 60, camera = new THREE.PerspectiveCamera(FOV, 1, 0.1, S.far || 3000);
   camera.rotation.order = "YXZ";
@@ -191,6 +193,7 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
     leaf: new THREE.MeshStandardMaterial({ color: 0x4f6b36, roughness: 1, flatShading: true }),
     bark: new THREE.MeshStandardMaterial({ color: 0x4b3b2c, roughness: 1 }),
     ember: new THREE.MeshBasicMaterial({ color: 0xff7a2a }),
+    char: new THREE.MeshStandardMaterial({ color: 0x1c130d, emissive: 0x5a1a04, emissiveIntensity: .8, roughness: 1 }),
     flame: new THREE.MeshBasicMaterial({ color: 0xffb347, transparent: true, opacity: .85, blending: THREE.AdditiveBlending, depthWrite: false }),
     smoke: new THREE.MeshBasicMaterial({ color: 0xcfcfcf, transparent: true, opacity: .22, depthWrite: false }),
     mark: new THREE.MeshStandardMaterial({ color: 0xf2c14e, emissive: 0xc8901a, emissiveIntensity: 1.2, roughness: .3, metalness: .4 }),
@@ -497,14 +500,16 @@ if (diffuseColor.a < alphaTest) discard;`);
   }
   // a fire: embers, flames and a flickering light; returns the light
   const fires = [];
+  const FL = flames(THREE, scene, { small });   // the flames, glow and sparks of every fire (tools/flame.js)
   function fire(x, y, z, size = 1, power = 30, dist = 14, shadow = false) {
     fires.push([x, z, power]);
     const em = new THREE.Mesh(new THREE.CircleGeometry(.5 * size, 16), M.ember); em.rotation.x = -Math.PI / 2; em.position.set(x, y + .03, z); scene.add(em);
-    const fl = [];
-    for (let i = 0; i < 4; i++) { const f = new THREE.Mesh(new THREE.ConeGeometry((.14 + R() * .08) * size, (.6 + R() * .3) * size, 7), M.flame); f.position.set(x + (R() - .5) * .35 * size, y + .35 * size, z + (R() - .5) * .35 * size); scene.add(f); fl.push([f, R() * 6]); }
+    FL.add(x, y + .02, z, size);
+    // a few logs burning on the embers
+    for (let i = 0; i < 4; i++) { const lg = new THREE.Mesh(new THREE.CylinderGeometry(.06 * size, .075 * size, .9 * size, 6), M.char); lg.rotation.set(Math.PI / 2 - .2, i * 1.57 + R() * .4, 0, "YXZ"); lg.position.set(x, y + .08 * size, z); scene.add(lg); }
     const L = new THREE.PointLight(0xff8c3a, power, dist, 1.6); L.position.set(x, y + 1, z); scene.add(L);
     if (shadow && !small) { L.castShadow = true; L.shadow.mapSize.set(512, 512); L.shadow.bias = -.002; L.shadow.radius = 3; L.shadow.camera.near = .2; L.shadow.camera.far = dist; }
-    anim.push((t) => { const k = 1 + Math.sin(t * 11) * .08 + Math.sin(t * 23.7) * .06 + (Math.random() - .5) * .08; L.intensity = power * k; fl.forEach(([f, o]) => { f.scale.set(1, .8 + Math.sin(t * 9 + o) * .25 + Math.random() * .1, 1); f.rotation.y = t * 2 + o; }); });
+    let fk = 1; anim.push((t) => { fk += ((1 + Math.sin(t * 7.3) * .07 + Math.sin(t * 13.1 + 1) * .05 + (Math.random() - .5) * .14) - fk) * .35; L.intensity = power * fk; });   // flicker, smoothed so it breathes rather than strobes
     return L;
   }
   // smoke rising from a chimney or a roof
@@ -627,6 +632,7 @@ if (diffuseColor.a < alphaTest) discard;`);
   // People are real bodies now (tools/folk: MakeHuman bodies dressed and moved in Blender), loaded once for all courts.
   // person() keeps its old options; the folk module chooses a body and a movement from them.
   function person(x, z, ry, o = {}) {
+    if (FOLK.none) return FOLK.person();
     const y0 = o.y != null ? o.y : ground(x, z);
     if (!addTo) figs.push({ k: o.woman ? "woman" : "man", x, z, y: y0, sit: o.sit || 0 });
     const p = FOLK.person(x, y0, z, ry, o);
@@ -643,6 +649,7 @@ if (diffuseColor.a < alphaTest) discard;`);
   // at speed m/s, stopping a moment at each end.
   const walkers = [];
   function walker(path, o = {}, speed = 1.1) {
+    if (FOLK.none) return;
     const p = FOLK.person(path[0][0], floor(path[0][0], path[0][1]), path[0][1], 0, Object.assign({}, o, { walk: true }));
     const closed = Math.hypot(path[0][0] - path[path.length - 1][0], path[0][1] - path[path.length - 1][1]) < .5, segL = [];
     let L = 0; for (let i = 0; i < path.length - 1; i++) { const l = Math.hypot(path[i + 1][0] - path[i][0], path[i + 1][1] - path[i][1]); segL.push(l); L += l; }
@@ -668,6 +675,7 @@ if (diffuseColor.a < alphaTest) discard;`);
   // the flocks and herds out on the land are still, drawn together.
   // a horse of the Welsh kind, small and strong (about 14 hands)
   function horse(x, z, ry, coat, saddle) {
+    if (FOLK.none) return;
     const y = ground(x, z);
     figs.push({ k: "horse", x, z, y });
     FOLK.animal("horse", x, y, z, ry, { coat, saddle, live: true });
@@ -675,6 +683,7 @@ if (diffuseColor.a < alphaTest) discard;`);
   }
   // hounds: tall, lean greyhounds and rough-coated hounds; lying by the fire, or standing
   function hound(x, z, ry, coat, lying, y0) {
+    if (FOLK.none) return;
     const y = y0 != null ? y0 : ground(x, z);
     FOLK.animal("hound", x, y, z, ry, { coat, live: true, pose: lying ? "lie" : null });
     if (!lying) posts.push([x, z, .35]);
@@ -748,12 +757,30 @@ float lf(vec2 p) { return ln(p) * .5 + ln(p * 2.03 + 7.1) * .3 + ln(p * 4.1 + 3.
     const fines = (fine ? [[fine, (S.fineAt || [0, 0])[0], (S.fineAt || [0, 0])[1]]] : []).concat(S.fineMore || []);
     piece(size, N, 0, 0, fines.length > 0);
     fines.forEach(([fs, fx, fz], i) => piece(fs, i === 0 && fine ? FN : Math.round(fs / (small ? 2 : 1.4)), fx, fz, false));
-    // the sky
+    // the sky, with its clouds (skyT is the clouds' clock; still when motion is reduced)
+    const skyT = { value: 0 }; if (!reduce) anim.push((t) => { skyT.value = t; });
     const sky = new THREE.Mesh(new THREE.SphereGeometry(2400, 32, 16), new THREE.ShaderMaterial({
       side: THREE.BackSide, depthWrite: false, fog: false,
-      uniforms: { top: { value: new THREE.Color(look.top) }, mid: { value: new THREE.Color(look.mid) }, low: { value: new THREE.Color(look.low) }, sd: { value: new THREE.Vector3(...look.sun).normalize() } },
+      uniforms: { top: { value: new THREE.Color(look.top) }, mid: { value: new THREE.Color(look.mid) }, low: { value: new THREE.Color(look.low) }, sd: { value: new THREE.Vector3(...look.sun).normalize() }, ctime: skyT },
       vertexShader: "#include <common>\n#include <logdepthbuf_pars_vertex>\nvarying vec3 v;void main(){v=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);\n#include <logdepthbuf_vertex>\n}",
-      fragmentShader: "#include <logdepthbuf_pars_fragment>\nuniform vec3 top,mid,low,sd;varying vec3 v;void main(){\n#include <logdepthbuf_fragment>\nfloat h=v.y;vec3 c=h>.1?mix(mid,top,smoothstep(.1,.7,h)):mix(low,mid,smoothstep(-.02,.1,h));float s=max(dot(normalize(v),sd),0.);c+=vec3(1.,.9,.74)*(pow(s,6.)*.1+pow(s,60.)*.22)+vec3(1.,.97,.9)*smoothstep(.9994,.9998,s)*.9;gl_FragColor=vec4(c,1.);}",
+      fragmentShader: `#include <logdepthbuf_pars_fragment>
+uniform vec3 top,mid,low,sd;uniform float ctime;varying vec3 v;
+float kh(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float kn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(kh(i),kh(i+vec2(1,0)),f.x),mix(kh(i+vec2(0,1)),kh(i+vec2(1,1)),f.x),f.y);}
+float kf(vec2 p){float a=.5,r=0.;for(int i=0;i<5;i++){r+=a*kn(p);p=p*2.07+vec2(3.1,1.7);a*=.5;}return r;}
+void main(){
+#include <logdepthbuf_fragment>
+vec3 d=normalize(v);float h=d.y;vec3 c=h>.1?mix(mid,top,smoothstep(.1,.7,h)):mix(low,mid,smoothstep(-.02,.1,h));float s=max(dot(d,sd),0.);
+c+=vec3(1.,.9,.74)*(pow(s,6.)*.1+pow(s,60.)*.22);
+// clouds: a layer of fair-weather cumulus seen from below, drifting on the south-west wind; lit on the sun's side,
+// grey underneath, thinning to haze toward the horizon
+if(h>0.){vec2 q=d.xz/(h+.12)*1.3+ctime*vec2(-.0042,.0029);
+  float n=kf(q),cov=smoothstep(.52,.78,n);
+  float lit=clamp(.55+(n-kf(q+sd.xz*.06))*5.,0.,1.);
+  vec3 cc=mix(vec3(.62,.65,.7),vec3(1.,.98,.94),lit)+vec3(1.,.85,.6)*pow(s,8.)*.25;
+  c=mix(c,cc,cov*.92*smoothstep(.0,.16,h));}
+c+=vec3(1.,.97,.9)*smoothstep(.9994,.9998,s)*.9;
+gl_FragColor=vec4(c,1.);}`,
     }));
     sky.renderOrder = -1; scene.add(sky);   // drawn first, so far mountains beyond its sphere (S.far) still show
     // soft light from the whole sky (and the green land below it) on every surface, as Llys Rhosyr has
@@ -762,7 +789,7 @@ float lf(vec2 p) { return ln(p) * .5 + ln(p * 2.03 + 7.1) * .3 + ln(p * 4.1 + 3.
       const gnd = new THREE.Mesh(new THREE.CircleGeometry(2000, 24), new THREE.MeshBasicMaterial({ color: 0x4d5e36 })); gnd.rotation.x = -Math.PI / 2; gnd.position.y = -40; es.add(gnd);
       const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromScene(es, 0, 1, 3000).texture; pm.dispose();
     } catch (e) { /* the hemisphere light is enough */ }
-    // clouds: soft puffs painted on a canvas, laid flat high up
+    // clouds were soft puffs painted on a canvas, laid flat high up; they are now drawn in the sky itself (above)
     const cloudTex = tex(256, (x, s) => {
       x.clearRect(0, 0, s, s);
       for (let i = 0; i < 14; i++) {
@@ -773,7 +800,7 @@ float lf(vec2 p) { return ln(p) * .5 + ln(p * 2.03 + 7.1) * .3 + ln(p * 4.1 + 3.
     cloudTex.wrapS = cloudTex.wrapT = THREE.ClampToEdgeWrapping;
     const cm = new THREE.MeshBasicMaterial({ map: cloudTex, transparent: true, opacity: .8, depthWrite: false, fog: false });
     const clouds = [];
-    for (let i = 0; i < 26; i++) { const c2 = new THREE.Mesh(new THREE.PlaneGeometry(260 + R() * 260, 160 + R() * 120), cm); c2.rotation.x = Math.PI / 2; c2.rotation.z = R() * 3; const a = R() * 6.3, r = 350 + R() * 900; c2.position.set(Math.cos(a) * r, 260 + R() * 120, Math.sin(a) * r); scene.add(c2); clouds.push(c2); }
+    for (let i = 0; i < 0; i++) { const c2 = new THREE.Mesh(new THREE.PlaneGeometry(260 + R() * 260, 160 + R() * 120), cm); c2.rotation.x = Math.PI / 2; c2.rotation.z = R() * 3; const a = R() * 6.3, r = 350 + R() * 900; c2.position.set(Math.cos(a) * r, 260 + R() * 120, Math.sin(a) * r); scene.add(c2); clouds.push(c2); }
     // the clouds drift on the south-west wind, as their shadows do, and come round again
     if (!reduce) anim.push((t, dt) => clouds.forEach((c2) => { c2.position.x -= dt * 6.5; c2.position.z += dt * 4.5; if (c2.position.x < -1500) c2.position.x += 3000; if (c2.position.z > 1500) c2.position.z -= 3000; }));
   }
@@ -788,7 +815,7 @@ float lf(vec2 p) { return ln(p) * .5 + ln(p * 2.03 + 7.1) * .3 + ln(p * 4.1 + 3.
   sun.shadow.bias = -.0004; sun.shadow.normalBias = .04;
 
   // ---------- the court ----------
-  const K = { THREE, scene, M, R, tex, hanging, gwyneddArms, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, deer, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
+  const K = { noBeasts: !!FOLK.none, THREE, scene, M, R, tex, hanging, gwyneddArms, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, deer, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
   S.build(K);
   growTrees();
   // draw the gathered pieces: one mesh for each material, and one instanced mesh for all the palisade logs
@@ -930,10 +957,10 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; }
     const sr = AC.sampleRate, nb = AC.createBuffer(1, sr * 4, sr), d = nb.getChannelData(0);
     let b0 = 0, b1 = 0, b2 = 0; for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; b0 = .99765 * b0 + w * .099; b1 = .963 * b1 + w * .2965; b2 = .57 * b2 + w * 1.0527; d[i] = (b0 + b1 + b2 + w * .1848) * .2; }
-    const master = AC.createGain(); master.gain.value = .81; master.connect(AC.destination);
+    const master = AC.createGain(); master.gain.value = .65; master.connect(AC.destination);
     const loop = (f, q, type = "bandpass") => { const s = AC.createBufferSource(); s.buffer = nb; s.loop = true; s.playbackRate.value = .5 + Math.random() * .1; const fl2 = AC.createBiquadFilter(); fl2.type = type; fl2.frequency.value = f; fl2.Q.value = q; const g = AC.createGain(); g.gain.value = 0; s.connect(fl2); fl2.connect(g); g.connect(master); s.start(); return { g, f: fl2 }; };
     // the hall's talk: noise shaped by the rise and fall of many voices; a stream where there is water near
-    snd = { wind: loop(500, .6), sea: loop(260, .4, "lowpass"), rumble: loop(180, .7, "lowpass"), talk: [loop(420, 1.4), loop(950, 1.6)], brook: loop(2400, .5), fire: fireLoop(AC, master, new URL("court/fire.mp3", import.meta.url).href), master, crackT: 0, harpT: 2, note: 0, birdT: 3, talkT: 0, larkT: 3, larkOn: 0, callT: 5, bleatT: 5, barkT: 6, songT: 4 };
+    snd = { wind: loop(500, .6), sea: loop(260, .4, "lowpass"), rumble: loop(180, .7, "lowpass"), talk: [loop(420, 1.4), loop(950, 1.6)], brook: loop(2400, .5), fire: fireLoop(AC, master, new URL("court/fire.mp3", import.meta.url).href), harpM: harp(AC, master), master, crackT: 0, harpT: 2, note: 0, birdT: 3, talkT: 0, larkT: 3, larkOn: 0, callT: 5, bleatT: 5, barkT: 6, songT: 4 };
   }
   function crackle(vol) {
     const len = .02 + Math.random() * .05, b = AC.createBuffer(1, Math.ceil(AC.sampleRate * len), AC.sampleRate), d = b.getChannelData(0);
@@ -996,8 +1023,8 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     const wd = S.water ? S.water(me.x, me.z) : 1e9; snd.brook.g.gain.setTargetAtTime(out * clamp(1 - wd / 40, 0, 1) * .16, t, .5);
     // the talk of the household in the hall, rising and falling, with the harp
     const H = S.harp, inHall = H && ind > .5 && Math.hypot(me.x - H.x, me.z - H.z) < H.r;
-    snd.talkT -= dt; if (snd.talkT < 0) { snd.talkT = .1 + Math.random() * .16; const tv = inHall && S.people ? .26 : 0; snd.talk[0].g.gain.setTargetAtTime(tv * (.25 + Math.random() * .75), t, .05); snd.talk[1].g.gain.setTargetAtTime(tv * .45 * Math.random(), t, .04); }
-    if (inHall) { snd.harpT -= dt; if (snd.harpT < 0) { const n = TUNE[snd.note++ % TUNE.length]; const v = clamp(1.2 - Math.hypot(me.x - H.x, me.z - H.z) / H.r, .15, 1) * .45; pluck(SCALE[n], v); if (snd.note % 4 === 1) pluck(SCALE[Math.max(0, n - 4)] / 2, v * .55); snd.harpT = (snd.note % 8 === 0 ? 1.1 : .52) * (1 + (Math.random() - .5) * .08); } }
+    snd.talkT -= dt; if (snd.talkT < 0) { snd.talkT = .1 + Math.random() * .16; const tv = inHall && S.people && !FOLK.none ? .26 : 0; snd.talk[0].g.gain.setTargetAtTime(tv * (.25 + Math.random() * .75), t, .05); snd.talk[1].g.gain.setTargetAtTime(tv * .45 * Math.random(), t, .04); }
+    if (H) snd.harpM.tick(dt, inHall ? clamp(1.2 - Math.hypot(me.x - H.x, me.z - H.z) / H.r, .15, 1) : 0);   // the harper's music (tools/harp.js)
     if (out > .3 && !reduce) {
       // a skylark high over the fields, small birds in the hedges, a blackbird now and then
       snd.larkT -= dt;
@@ -1008,10 +1035,10 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
       snd.callT -= dt;
       if (snd.callT < 0 && S.birds) { const n = 1 + (Math.random() * 3 | 0); for (let i = 0; i < n; i++) setTimeout(() => AC && (S.birds.kind === "rook" ? tone("sawtooth", 560, 380, .26, .03 * out, 900, 2.2) : tone("sawtooth", 760, 1250, .32, .028 * out, 1500, 3)), i * 380); snd.callT = 7 + Math.random() * 12; }
       // the sheep on the pasture
-      if (S.flock) { snd.bleatT -= dt; if (snd.bleatT < 0) { const v = clamp(1.3 - Math.hypot(me.x - S.flock.x, me.z - S.flock.z) / 90, 0, 1) * out; if (v > .02) tone("sawtooth", 290 + Math.random() * 60, 250 + Math.random() * 40, .7, .05 * v, 1000, 2.5, 18); snd.bleatT = 4 + Math.random() * 9; } }
+      if (S.flock && !FOLK.none) { snd.bleatT -= dt; if (snd.bleatT < 0) { const v = clamp(1.3 - Math.hypot(me.x - S.flock.x, me.z - S.flock.z) / 90, 0, 1) * out; if (v > .02) tone("sawtooth", 290 + Math.random() * 60, 250 + Math.random() * 40, .7, .05 * v, 1000, 2.5, 18); snd.bleatT = 4 + Math.random() * 9; } }
     }
     // the hounds
-    if (S.kennel) { snd.barkT -= dt; if (snd.barkT < 0) { const v = clamp(1.2 - Math.hypot(me.x - S.kennel.x, me.z - S.kennel.z) / 60, 0, 1) * (1 - ind * .7); if (v > .03) { const n = 1 + (Math.random() * 3 | 0); for (let i = 0; i < n; i++) setTimeout(() => AC && tone("square", 420, 240, .16, .045 * v, 700, 1.5), i * 260); } snd.barkT = 8 + Math.random() * 16; } }
+    if (S.kennel && !FOLK.none) { snd.barkT -= dt; if (snd.barkT < 0) { const v = clamp(1.2 - Math.hypot(me.x - S.kennel.x, me.z - S.kennel.z) / 60, 0, 1) * (1 - ind * .7); if (v > .03) { const n = 1 + (Math.random() * 3 | 0); for (let i = 0; i < n; i++) setTimeout(() => AC && tone("square", 420, 240, .16, .045 * v, 700, 1.5), i * 260); } snd.barkT = 8 + Math.random() * 16; } }
   }
 
   // ---------- the controls and the panel ----------
@@ -1220,7 +1247,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     const tx2 = (sr * 2) / sun.shadow.mapSize.x, sx = Math.round((fixed ? fixed[0] : me.x) / tx2) * tx2, sz = Math.round((fixed ? fixed[2] : me.z) / tx2) * tx2;
     sun.position.set(sx + look.sun[0], look.sun[1], sz + look.sun[2]); sun.target.position.set(sx, 0, sz); sun.target.updateMatrixWorld();
     anim.forEach((f) => f(time, dt));
-    cloudT.value = time; if (!reduce) wT.value = time; if (GN) moveGulls(time); if (walkers.length) moveWalkers(dt); FOLK.update(dt, camera.position);
+    cloudT.value = time; if (!reduce) wT.value = time; if (GN) moveGulls(time); if (walkers.length) moveWalkers(dt); FOLK.update(dt, camera.position); FL.update(time, renderer);
     // footsteps, at every stride
     const stepN = Math.floor(bob / Math.PI); if (stepN !== lastStep) { lastStep = stepN; if (moving > .25) footstep(indoor); }
     marks.forEach((m, i) => { m.rotation.y = time * 1.4 + i; m.position.y = m.userData.y + Math.sin(time * 2 + i) * .06; m.visible = showMarks && (i !== cur || !!fly) && m.position.distanceTo(camera.position) > 4; });
