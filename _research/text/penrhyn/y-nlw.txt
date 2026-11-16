@@ -1,0 +1,3 @@
+=== PAGE: https://archives.library.wales/index.php/penrhyn-strike FAILED HTTP Error 403: Forbidden
+
+=== PAGE: https://archives.library.wales/index.php/slate-industry-of-north-wales-quarrymens-union FAILED HTTP Error 403: Forbidden
