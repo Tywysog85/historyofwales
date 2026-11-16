@@ -1,6 +1,6 @@
 {
  "branch": "claude/project-thread-akzi9e",
- "out": "_research/person-pics",
+ "out": "_research/person-pics2",
  "max": 400,
  "people": [
   {
@@ -8,873 +8,557 @@
    "name": "Caw o Brydyn",
    "wiki": "Caw_of_Pictland",
    "search": [
-    "Caw of Prydyn"
+    "Llanallgo church",
+    "St Gallgo Llanallgo"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "cadwallon-lawhir",
-   "name": "Cadwallon Lawhir",
-   "wiki": "Cadwallon_Lawhir_ap_Einion",
-   "search": [
-    "Cadwallon Lawhir"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "dyfnwal-hen",
    "name": "Dyfnwal Hen",
    "wiki": "Dyfnwal_Hen",
    "search": [
-    "Dyfnwal Hen"
+    "Dumbarton Rock"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "gwenddolau",
-   "name": "Gwenddolau ap Ceidio",
-   "wiki": "Gwenddoleu_ap_Ceidio",
-   "search": [
-    "Arfderydd",
-    "Liddel Strength"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "clydno-eidyn",
    "name": "Clydno Eidyn",
    "wiki": "Clydno_Eidyn",
    "search": [
-    "Clydno Eidyn"
+    "Castle Rock Edinburgh"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "cynfarch-oer",
-   "name": "Cynfarch Oer",
-   "wiki": "Cynfarch_Oer",
-   "search": [
-    "Cynfarch Oer"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "nudd-hael",
-   "name": "Nudd Hael",
-   "wiki": "Nudd_Hael",
-   "search": [
-    "Nudd Hael"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "mordaf-hael",
-   "name": "Mordaf Hael",
-   "wiki": "Mordaf_Hael",
-   "search": [
-    "Mordaf Hael"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "elidir-mwynfawr",
    "name": "Elidir Mwynfawr",
    "wiki": "Elidir_Mwynfawr",
    "search": [
-    "Elidir Mwynfawr"
+    "Abermenai Point",
+    "Aber Menai"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "eliffer-gosgorddfawr",
-   "name": "Eliffer Gosgorddfawr",
-   "wiki": "Eliffer",
-   "search": [
-    "Eliffer Gosgorddfawr"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "talhaearn",
-   "name": "Talhaearn Tad Awen",
-   "wiki": "Talhaearn_Tad_Awen",
-   "search": [
-    "Talhaearn church"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "dunod-fawr",
-   "name": "Dunod Fawr",
-   "wiki": "Dunod_Fawr",
-   "search": [
-    "Dunod Fawr"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "aneirin",
-   "name": "Aneirin",
-   "wiki": "Aneirin",
-   "search": [
-    "Y Gododdin manuscript",
-    "Book of Aneirin"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "ceredig-ap-gwallog",
    "name": "Ceredig ap Gwallog",
    "wiki": "Ceredig_of_Elmet",
    "search": [
-    "Ceredig ap Gwallog"
+    "Barwick-in-Elmet",
+    "Elmet"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "cynan-garwyn",
-   "name": "Cynan Garwyn",
-   "wiki": "Cynan_Garwyn",
-   "search": [
-    "Cynan Garwyn"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "gwallog",
    "name": "Gwallog ap Lleënog",
    "wiki": "Gwallog_ap_Lleënog",
    "search": [
-    "Gwallog ap Lleënog"
+    "Sherburn in Elmet",
+    "Elmet kingdom"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "rhiainfellt",
    "name": "Rhiainfellt",
    "wiki": "Rhieinmelth",
    "search": [
-    "Rhiainfellt"
+    "Bamburgh Castle"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "owain-ap-beli",
-   "name": "Owain ap Beli",
-   "wiki": "Owen_I_of_Strathclyde",
-   "search": [
-    "Owain ap Beli"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "arthur",
-   "name": "Arthur",
-   "wiki": "Athrwys_ap_Meurig",
-   "search": [
-    "Athrwys ap Meurig",
-    "King Arthur Welsh manuscript"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "meurig-ap-tewdrig",
-   "name": "Meurig ap Tewdrig",
-   "wiki": "Meurig_ap_Tewdrig",
-   "search": [
-    "Meurig ap Tewdrig",
-    "Mathern church"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "onbrawst",
-   "name": "Onbrawst",
-   "wiki": "",
-   "search": [
-    "Onbrawst"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "rhun-ab-urien",
    "name": "Rhun ab Urien",
    "wiki": "Rhun_ab_Urien",
    "search": [
-    "Rhun ab Urien"
+    "Historia Brittonum manuscript",
+    "Harley 3859"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
+  },
+  {
+   "slug": "onbrawst",
+   "name": "Onbrawst",
+   "wiki": "",
+   "search": [
+    "Book of Llandaff",
+    "Liber Landavensis"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 0
   },
   {
    "slug": "madog-ap-uthr",
    "name": "Madog ap Uthr",
    "wiki": "Madoc_ap_Uthyr",
    "search": [
-    "Madog ap Uthr"
+    "Jesus College MS 20",
+    "Red Book of Hergest"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "eliwlod",
    "name": "Eliwlod ap Madog",
    "wiki": "",
    "search": [
-    "Eliwlod ap Madog"
+    "Red Book of Hergest",
+    "Llyfr Coch Hergest"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "llacheu",
    "name": "Llacheu fab Arthur",
    "wiki": "Llacheu",
    "search": [
-    "Llacheu fab Arthur"
+    "Black Book of Carmarthen Pa gur"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "amr",
    "name": "Amr fab Arthur",
    "wiki": "",
    "search": [
-    "Amr fab Arthur"
+    "Gamber Head",
+    "Wormelow Tump"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "caradog-freichfras",
-   "name": "Caradog Freichfras",
-   "wiki": "Caradoc_Vreichvras",
-   "search": [
-    "Caradog Freichfras",
-    "Caerwent"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "tegau-eurfron",
    "name": "Tegau Eurfron",
    "wiki": "Tegau_Eurfron",
    "search": [
-    "Tegau Eurfron"
+    "Caerwent Roman town walls"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
-   "slug": "morgan-mwynfawr",
-   "name": "Morgan Mwynfawr",
-   "wiki": "Morgan_ab_Athrwys",
+   "slug": "caradog-freichfras",
+   "name": "Caradog Freichfras",
+   "wiki": "Caradoc_Vreichvras",
    "search": [
-    "Morgannwg"
+    "Caerwent Roman walls"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
+  },
+  {
+   "slug": "mordaf-hael",
+   "name": "Mordaf Hael",
+   "wiki": "Mordaf_Hael",
+   "search": [
+    "Welsh Triads manuscript",
+    "Trioedd Ynys Prydein"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 0
+  },
+  {
+   "slug": "nudd-hael",
+   "name": "Nudd Hael",
+   "wiki": "Nudd_Hael",
+   "search": [
+    "Hen Ogledd map",
+    "Old North kingdoms map"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 0
+  },
+  {
+   "slug": "eliffer-gosgorddfawr",
+   "name": "Eliffer Gosgorddfawr",
+   "wiki": "Eliffer",
+   "search": [
+    "Arfderydd",
+    "Liddel Strength"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 0
   },
   {
    "slug": "elfoddw",
    "name": "Elfoddw",
    "wiki": "Elfodd",
    "search": [
-    "Elfoddw",
-    "Bangor Cathedral"
+    "Harley 3859 Annales Cambriae",
+    "Annales Cambriae"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
-   "slug": "arthgal",
-   "name": "Arthgal ap Dyfnwal",
-   "wiki": "Arthgal_ap_Dyfnwal",
+   "slug": "morgan-mwynfawr",
+   "name": "Morgan Mwynfawr",
+   "wiki": "Morgan_ab_Athrwys",
    "search": [
-    "Dumbarton Rock"
+    "Llandaff Cathedral"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
-   "slug": "asser",
-   "name": "Asser",
-   "wiki": "Asser",
+   "slug": "cynan-garwyn",
+   "name": "Cynan Garwyn",
+   "wiki": "Cynan_Garwyn",
    "search": [
-    "Asser Life of Alfred manuscript",
-    "St Davids Cathedral"
+    "Mathrafal",
+    "Llyfr Taliesin"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "cadell-ap-rhodri",
-   "name": "Cadell ap Rhodri",
-   "wiki": "Cadell_ap_Rhodri",
-   "search": [
-    "Cadell ap Rhodri"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "morgan-hen",
-   "name": "Morgan Hen",
-   "wiki": "Morgan_Hen_ab_Owain",
-   "search": [
-    "Morgan Hen",
-    "Llandaff"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "owain-ap-hywel",
-   "name": "Owain ap Hywel Dda",
-   "wiki": "Owain_ap_Hywel",
-   "search": [
-    "Annales Cambriae Harley 3859"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "owain-foel",
-   "name": "Owain Foel",
-   "wiki": "Owain_Foel",
-   "search": [
-    "Owain Foel"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "rhys-ap-tewdwr",
-   "name": "Rhys ap Tewdwr",
-   "wiki": "Rhys_ap_Tewdwr",
-   "search": [
-    "Dinefwr Castle",
-    "Rhys ap Tewdwr"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "iestyn-ap-gwrgant",
-   "name": "Iestyn ap Gwrgant",
-   "wiki": "Iestyn_ap_Gwrgant",
-   "search": [
-    "Iestyn ap Gwrgant"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "lifris",
-   "name": "Lifris of Llancarfan",
-   "wiki": "",
-   "search": [
-    "Llancarfan"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "meilyr-brydydd",
-   "name": "Meilyr Brydydd",
-   "wiki": "Meilyr_Brydydd",
-   "search": [
-    "Meilyr Brydydd",
-    "Hendregadredd Manuscript"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "nest",
-   "name": "Nest ferch Rhys",
-   "wiki": "Nest_ferch_Rhys",
-   "search": [
-    "Nest ferch Rhys",
-    "Carew Castle"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "gruffudd-ap-rhys",
-   "name": "Gruffudd ap Rhys",
-   "wiki": "Gruffydd_ap_Rhys",
-   "search": [
-    "Gruffudd ap Rhys",
-    "Dinefwr"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "caradog-llancarfan",
-   "name": "Caradog of Llancarfan",
-   "wiki": "Caradoc_of_Llancarfan",
-   "search": [
-    "Llancarfan church"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "prydydd-y-moch",
-   "name": "Prydydd y Moch",
-   "wiki": "Llywarch_ap_Llywelyn",
-   "search": [
-    "Llywarch ap Llywelyn",
-    "Hendregadredd manuscript"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "maelgwn-ap-rhys",
-   "name": "Maelgwn ap Rhys",
-   "wiki": "Maelgwn_ap_Rhys",
-   "search": [
-    "Strata Florida Abbey"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "siwan",
-   "name": "Joan, Lady of Wales",
-   "wiki": "Joan,_Lady_of_Wales",
-   "search": [
-    "Siwan coffin lid Beaumaris",
-    "Joan Lady of Wales"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "meddygon-myddfai",
-   "name": "Rhiwallon and the Physicians of Myddfai",
-   "wiki": "Physicians_of_Myddfai",
-   "search": [
-    "Physicians of Myddfai manuscript",
-    "Llyn y Fan Fach"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "madog-ap-llywelyn",
-   "name": "Madog ap Llywelyn",
-   "wiki": "Madog_ap_Llywelyn",
-   "search": [
-    "Madog ap Llywelyn",
-    "Penmachno"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "llywelyn-bren",
-   "name": "Llywelyn Bren",
-   "wiki": "Llywelyn_Bren",
-   "search": [
-    "Llywelyn Bren",
-    "Castell Morgraig"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "hywel-y-fwyall",
-   "name": "Sir Hywel ap Gruffudd",
-   "wiki": "Hywel_ap_Gruffudd_(Hywel_y_Fwyall)",
-   "search": [
-    "Criccieth Castle",
-    "Hywel y Fwyall"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "dafydd-ab-edmwnd",
-   "name": "Dafydd ab Edmwnd",
-   "wiki": "Dafydd_ab_Edmwnd",
-   "search": [
-    "Dafydd ab Edmwnd",
-    "Hanmer church"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "gwerful-mechain",
-   "name": "Gwerful Mechain",
-   "wiki": "Gwerful_Mechain",
-   "search": [
-    "Gwerful Mechain",
-    "Llanfechain"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "william-herbert",
-   "name": "William Herbert, Earl of Pembroke",
-   "wiki": "William_Herbert,_1st_Earl_of_Pembroke_(died_1469)",
-   "search": [
-    "William Herbert Earl of Pembroke 1469",
-    "Raglan Castle",
-    "Herbert tomb Abergavenny"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "elis-gruffydd",
    "name": "Elis Gruffydd",
    "wiki": "Elis_Gruffydd",
    "search": [
-    "Elis Gruffydd chronicle"
+    "Elis Gruffydd chronicle",
+    "Calais walls",
+    "Gronant"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "gruffydd-robert",
    "name": "Gruffydd Robert",
    "wiki": "Gruffydd_Robert",
    "search": [
-    "Gruffydd Robert Dosparth Byrr"
+    "Gruffydd Robert Dosbarth Byrr",
+    "Gramadeg Gymraeg Milan 1567",
+    "Milan Cathedral"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "marged-ferch-ifan",
    "name": "Marged ferch Ifan",
    "wiki": "Marged_ferch_Ifan",
    "search": [
-    "Marged ferch Ifan",
-    "Penllyn"
+    "Llyn Padarn",
+    "Penllyn Llanberis"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "isaac-carter",
    "name": "Isaac Carter",
    "wiki": "Isaac_Carter",
    "search": [
-    "Isaac Carter Newcastle Emlyn press"
+    "Isaac Carter printer",
+    "Atpar Adpar",
+    "Newcastle Emlyn bridge"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "ieuan-fardd",
    "name": "Evan Evans",
    "wiki": "Evan_Evans_(poet)",
    "search": [
-    "Evan Evans Ieuan Fardd"
+    "Ieuan Fardd",
+    "Evan Evans 1731 poet",
+    "Lledrod"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "lucy-thomas",
    "name": "Lucy Thomas",
    "wiki": "Lucy_Thomas",
    "search": [
-    "Lucy Thomas coal Waun Wyllt"
+    "Lucy Thomas coal",
+    "Abercanaid",
+    "Waun Wyllt"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "dic-penderyn",
-   "name": "Dic Penderyn",
-   "wiki": "Dic_Penderyn",
-   "search": [
-    "Dic Penderyn plaque",
-    "Merthyr Rising"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "elizabeth-andrews",
    "name": "Elizabeth Andrews",
    "wiki": "Elizabeth_Andrews",
    "search": [
-    "Elizabeth Andrews plaque"
+    "Elizabeth Andrews Labour women",
+    "Hirwaun"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "jim-griffiths",
-   "name": "Jim Griffiths",
-   "wiki": "Jim_Griffiths",
-   "search": [
-    "Jim Griffiths MP"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "kate-roberts",
-   "name": "Kate Roberts",
-   "wiki": "Kate_Roberts_(author)",
-   "search": [
-    "Kate Roberts writer",
-    "Cae'r Gors"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "rhys-davies",
    "name": "Rhys Davies",
    "wiki": "Rhys_Davies",
    "search": [
-    "Rhys Davies writer"
+    "Rhys Davies novelist",
+    "Blaenclydach"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "evan-james-williams",
    "name": "E. J. Williams",
    "wiki": "Evan_James_Williams",
    "search": [
-    "E. J. Williams physicist"
+    "E. J. Williams physicist",
+    "Evan James Williams physicist",
+    "Cwmsychbant",
+    "Llanwenog"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "glyn-jones",
    "name": "Glyn Jones",
    "wiki": "Glyn_Jones_(writer)",
    "search": [
-    "Glyn Jones poet"
+    "Glyn Jones writer",
+    "Glyn Jones poet Merthyr"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "grace-williams",
    "name": "Grace Williams",
    "wiki": "Grace_Williams",
    "search": [
-    "Grace Williams composer"
+    "Grace Williams composer",
+    "Barry Island"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "gwyn-thomas",
    "name": "Gwyn Thomas",
    "wiki": "Gwyn_Thomas_(novelist)",
    "search": [
-    "Gwyn Thomas novelist"
+    "Gwyn Thomas novelist",
+    "Porth Rhondda",
+    "Cymer Rhondda"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "alexander-cordell",
    "name": "Alexander Cordell",
    "wiki": "Alexander_Cordell",
    "search": [
-    "Alexander Cordell"
+    "Alexander Cordell",
+    "Blaenavon Ironworks"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "eileen-beasley",
-   "name": "Eileen Beasley",
-   "wiki": "Eileen_Beasley",
-   "search": [
-    "Eileen Beasley plaque",
-    "Llangennech"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "gwyn-alf-williams",
    "name": "Gwyn Alf Williams",
    "wiki": "Gwyn_Alf_Williams",
    "search": [
-    "Gwyn Alf Williams"
+    "Gwyn Alf Williams",
+    "Dowlais Ironworks"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "cliff-morgan",
    "name": "Cliff Morgan",
    "wiki": "Cliff_Morgan",
    "search": [
-    "Cliff Morgan rugby"
+    "Cliff Morgan rugby",
+    "Cliff Morgan",
+    "Trebanog"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "gillian-clarke",
    "name": "Gillian Clarke",
    "wiki": "Gillian_Clarke",
    "search": [
-    "Gillian Clarke poet"
+    "Gillian Clarke poet",
+    "Gillian Clarke",
+    "Talgarreg"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "margaret-price",
    "name": "Dame Margaret Price",
    "wiki": "Margaret_Price",
    "search": [
-    "Margaret Price soprano"
+    "Margaret Price soprano",
+    "Margaret Price",
+    "Blackwood Caerphilly"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
-  },
-  {
-   "slug": "gareth-edwards",
-   "name": "Sir Gareth Edwards",
-   "wiki": "Gareth_Edwards",
-   "search": [
-    "Gareth Edwards rugby statue"
-   ],
-   "files": [],
-   "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "david-emanuel",
    "name": "David Emanuel",
    "wiki": "David_Emanuel",
    "search": [
-    "David Emanuel designer"
+    "David Emanuel fashion designer",
+    "David Emanuel"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
   },
   {
    "slug": "terry-matthews",
    "name": "Sir Terry Matthews",
    "wiki": "Terry_Matthews",
    "search": [
-    "Terry Matthews Celtic Manor"
+    "Terry Matthews Celtic Manor",
+    "Celtic Manor Resort",
+    "Newbridge-on-Usk"
    ],
    "files": [],
    "n": 6,
-   "cat": 4
+   "cat": 0
+  },
+  {
+   "slug": "eileen-beasley",
+   "name": "Eileen Beasley",
+   "wiki": "Eileen_Beasley",
+   "search": [
+    "Llangennech"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 0
+  },
+  {
+   "slug": "meddygon-myddfai",
+   "name": "Rhiwallon and the Physicians of Myddfai",
+   "wiki": "Physicians_of_Myddfai",
+   "search": [
+    "Llyn y Fan Fach",
+    "Myddfai church",
+    "Physicians of Myddfai"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 0
+  },
+  {
+   "slug": "madog-ap-llywelyn",
+   "name": "Madog ap Llywelyn",
+   "wiki": "Madog_ap_Llywelyn",
+   "search": [
+    "Caernarfon town walls",
+    "Maes Moydog"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 0
+  },
+  {
+   "slug": "iestyn-ap-gwrgant",
+   "name": "Iestyn ap Gwrgant",
+   "wiki": "Iestyn_ap_Gwrgant",
+   "search": [
+    "Morgannwg",
+    "Plas Llanmihangel",
+    "Cardiff Castle keep"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 0
+  },
+  {
+   "slug": "owain-ap-beli",
+   "name": "Owain ap Beli",
+   "wiki": "Owen_I_of_Strathclyde",
+   "search": [
+    "Dumbarton Castle rock"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 0
+  },
+  {
+   "slug": "nest",
+   "name": "Nest ferch Rhys",
+   "wiki": "Nest_ferch_Rhys",
+   "search": [
+    "Carew Castle",
+    "Cilgerran Castle"
+   ],
+   "files": [],
+   "n": 6,
+   "cat": 0
   }
  ]
 }
