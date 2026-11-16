@@ -73,8 +73,7 @@
   "cy": "Ogof Kendrick"
  },
  "event:asser-writes-alfreds-life": {
-  "cy": "Asser",
-  "britannica": "https://www.britannica.com/biography/Asser"
+  "cy": "Asser"
  },
  "event:back-at-the-world-cup": {
   "cy": "Tîm pêl-droed cenedlaethol Cymru"
@@ -86,8 +85,7 @@
   "cy": "Doc y Barri"
  },
  "event:barti-ddu": {
-  "cy": "Bartholomew Roberts",
-  "britannica": "https://www.britannica.com/biography/Bartholomew-Roberts"
+  "cy": "Bartholomew Roberts"
  },
  "event:battle-of-bryn-glas": {
   "cy": "Brwydr Bryn Glas"
@@ -311,7 +309,8 @@
   "britannica": "https://www.britannica.com/topic/De-excidio-et-conquestu-Britanniae"
  },
  "event:glyndwrs-rising": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:grand-slam": {
   "cy": "Pencampwriaeth y Chwe Gwlad 2005"
@@ -403,15 +402,15 @@
   "cy": "Julius ac Aaron"
  },
  "event:justice-of-south-wales": {
-  "cy": "Rhys ap Gruffudd",
-  "britannica": "https://www.britannica.com/biography/Rhys-ap-Gruffudd"
+  "cy": "Rhys ap Gruffudd"
  },
  "event:keep-the-home-fires-burning": {
   "cy": "Ivor Novello",
   "britannica": "https://www.britannica.com/biography/Ivor-Novello"
  },
  "event:keir-hardie-for-merthyr": {
-  "cy": "Keir Hardie"
+  "cy": "Keir Hardie",
+  "britannica": "https://www.britannica.com/biography/J-Keir-Hardie"
  },
  "event:law-making-powers": {
   "cy": "Refferendwm ar bwerau Cynulliad Cenedlaethol Cymru 2011"
@@ -441,12 +440,10 @@
   "cy": "Llywelyn Bren"
  },
  "event:llywelyn-fawr-dies": {
-  "cy": "Llywelyn Fawr",
-  "britannica": "https://www.britannica.com/biography/Llywelyn-ap-Iorwerth"
+  "cy": "Llywelyn Fawr"
  },
  "event:llywelyn-fawr-supreme": {
-  "cy": "Llywelyn Fawr",
-  "britannica": "https://www.britannica.com/biography/Llywelyn-ap-Iorwerth"
+  "cy": "Llywelyn Fawr"
  },
  "event:llywelyn-marries-eleanor": {
   "cy": "Elinor de Montfort"
@@ -455,12 +452,10 @@
   "cy": "Y Dywysoges Siwan"
  },
  "event:llywelyn-strikes-back": {
-  "cy": "Llywelyn Fawr",
-  "britannica": "https://www.britannica.com/biography/Llywelyn-ap-Iorwerth"
+  "cy": "Llywelyn Fawr"
  },
  "event:llywelyn-wins-at-aberconwy": {
-  "cy": "Llywelyn Fawr",
-  "britannica": "https://www.britannica.com/biography/Llywelyn-ap-Iorwerth"
+  "cy": "Llywelyn Fawr"
  },
  "event:mac-strikes-at-tryweryn": {
   "cy": "Mudiad Amddiffyn Cymru"
@@ -501,8 +496,7 @@
   "cy": "Merfyn Frych"
  },
  "event:mon-is-saved-by-boudica": {
-  "cy": "Buddug (Boudica)",
-  "britannica": "https://www.britannica.com/biography/Boudicca"
+  "cy": "Buddug (Boudica)"
  },
  "event:myfanwy": {
   "cy": "Myfanwy"
@@ -541,22 +535,27 @@
   "britannica": "https://www.britannica.com/biography/Gruffudd-ap-Llywelyn"
  },
  "event:owain-gwynedd": {
-  "cy": "Owain Gwynedd"
+  "cy": "Owain Gwynedd",
+  "britannica": "https://www.britannica.com/biography/Owain-Gwynedd"
  },
  "event:owain-gwynedd-dies": {
-  "cy": "Owain Gwynedd"
+  "cy": "Owain Gwynedd",
+  "britannica": "https://www.britannica.com/biography/Owain-Gwynedd"
  },
  "event:owain-is-never-taken": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:owain-lawgoch-sails": {
   "cy": "Owain Lawgoch"
  },
  "event:owain-tudur-and-the-queen": {
-  "cy": "Owain Tudur"
+  "cy": "Owain Tudur",
+  "britannica": "https://www.britannica.com/biography/Owen-Tudor"
  },
  "event:owain-writes-to-scotland-and-ireland": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:padarn-at-llanbadarn-fawr": {
   "cy": "Padarn"
@@ -577,7 +576,8 @@
   "britannica": "https://www.britannica.com/biography/Saint-Patrick"
  },
  "event:pelagius": {
-  "cy": "Pelagius"
+  "cy": "Pelagius",
+  "britannica": "https://www.britannica.com/biography/Pelagius-Christian-theologian"
  },
  "event:pembroke-dock": {
   "cy": "Doc Penfro",
@@ -619,7 +619,8 @@
   "cy": "BBC Radio Cymru"
  },
  "event:rebecca-rides": {
-  "cy": "Helyntion Beca"
+  "cy": "Helyntion Beca",
+  "britannica": "https://www.britannica.com/event/Rebecca-Riots"
  },
  "event:revenge-for-rhodri": {
   "cy": "Anarawd ap Rhodri",
@@ -832,8 +833,7 @@
   "cy": "Gwyneddigion"
  },
  "event:the-council-at-aberdyfi": {
-  "cy": "Llywelyn Fawr",
-  "britannica": "https://www.britannica.com/biography/Llywelyn-ap-Iorwerth"
+  "cy": "Llywelyn Fawr"
  },
  "event:the-council-of-the-silures": {
   "cy": "Caer-went",
@@ -987,7 +987,8 @@
   "britannica": "https://www.britannica.com/topic/Historia-regum-Britanniae"
  },
  "event:the-king-who-became-prince": {
-  "cy": "Owain Gwynedd"
+  "cy": "Owain Gwynedd",
+  "britannica": "https://www.britannica.com/biography/Owain-Gwynedd"
  },
  "event:the-language-petition": {
   "cy": "Deddf Llysoedd Cymreig 1942"
@@ -1011,12 +1012,10 @@
   "cy": "Eisteddfod Ryngwladol Llangollen"
  },
  "event:the-lord-rhys": {
-  "cy": "Rhys ap Gruffudd",
-  "britannica": "https://www.britannica.com/biography/Rhys-ap-Gruffudd"
+  "cy": "Rhys ap Gruffudd"
  },
  "event:the-lord-rhys-dies": {
-  "cy": "Rhys ap Gruffudd",
-  "britannica": "https://www.britannica.com/biography/Rhys-ap-Gruffudd"
+  "cy": "Rhys ap Gruffudd"
  },
  "event:the-mabinogion-in-english": {
   "cy": "Charlotte Guest"
@@ -1068,7 +1067,8 @@
   "coflein": "https://coflein.gov.uk/en/site/34832"
  },
  "event:the-national-eisteddfod": {
-  "cy": "Eisteddfod Genedlaethol Cymru"
+  "cy": "Eisteddfod Genedlaethol Cymru",
+  "britannica": "https://www.britannica.com/topic/National-Eisteddfod-of-Wales"
  },
  "event:the-nato-summit": {
   "cy": "Uwchgynhadledd NATO, 2014"
@@ -1078,8 +1078,7 @@
   "britannica": "https://www.britannica.com/biography/William-Salesbury"
  },
  "event:the-nhs": {
-  "cy": "Aneurin Bevan",
-  "britannica": "https://www.britannica.com/biography/Aneurin-Bevan"
+  "cy": "Aneurin Bevan"
  },
  "event:the-peak-of-coal": {
   "cy": "Maes glo De Cymru"
@@ -1216,8 +1215,7 @@
   "britannica": "https://www.britannica.com/biography/Thomas-Button"
  },
  "event:thomas-charless-schools": {
-  "cy": "Thomas Charles",
-  "britannica": "https://www.britannica.com/biography/Thomas-Charles"
+  "cy": "Thomas Charles"
  },
  "event:tinopolis": {
   "cy": "Llanelli",
@@ -1253,7 +1251,8 @@
   "cy": "Tynged yr Iaith"
  },
  "event:under-milk-wood": {
-  "cy": "Under Milk Wood"
+  "cy": "Under Milk Wood",
+  "britannica": "https://www.britannica.com/topic/Under-Milk-Wood"
  },
  "event:urien-besieges-lindisfarne": {
   "cy": "Urien Rheged"
@@ -1296,7 +1295,8 @@
   "cy": "Elfodd"
  },
  "event:wales-and-france-make-a-treaty": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:wales-at-the-world-cup": {
   "cy": "Cwpan y Byd Pêl-droed 1958"
@@ -1404,18 +1404,15 @@
  "person:aneurin-bevan": {
   "cy": "Aneurin Bevan",
   "dwb": "https://biography.wales/article/s2-BEVA-ANE-1897",
-  "odnb": "https://www.oxforddnb.com/view/article/30740",
-  "britannica": "https://www.britannica.com/biography/Aneurin-Bevan"
+  "odnb": "https://www.oxforddnb.com/view/article/30740"
  },
  "person:ann-griffiths": {
   "cy": "Ann Griffiths",
   "dwb": "https://biography.wales/article/s-GRIF-ANN-1776",
-  "odnb": "https://www.oxforddnb.com/view/article/11614",
-  "britannica": "https://www.britannica.com/biography/Ann-Griffiths"
+  "odnb": "https://www.oxforddnb.com/view/article/11614"
  },
  "person:anthony-hopkins": {
-  "cy": "Anthony Hopkins",
-  "britannica": "https://www.britannica.com/biography/Anthony-Hopkins"
+  "cy": "Anthony Hopkins"
  },
  "person:arawn": {
   "cy": "Arawn"
@@ -1429,14 +1426,12 @@
  "person:asser": {
   "cy": "Asser",
   "dwb": "https://biography.wales/article/s-ASSE-JOH-0909",
-  "odnb": "https://www.oxforddnb.com/view/article/810",
-  "britannica": "https://www.britannica.com/biography/Asser"
+  "odnb": "https://www.oxforddnb.com/view/article/810"
  },
  "person:augustus-john": {
   "cy": "Augustus John",
   "dwb": "https://biography.wales/article/s2-JOHN-EDW-1878",
   "odnb": "https://www.oxforddnb.com/view/article/34196",
-  "britannica": "https://www.britannica.com/biography/Augustus-John",
   "artuk": "https://artuk.org/discover/artists/john-augustus-edwin-18781961"
  },
  "person:bardd-y-brenin": {
@@ -1450,8 +1445,7 @@
  "person:barti-ddu": {
   "cy": "Bartholomew Roberts",
   "dwb": "https://biography.wales/article/s-ROBE-BAR-1682",
-  "odnb": "https://www.oxforddnb.com/view/article/23744",
-  "britannica": "https://www.britannica.com/biography/Bartholomew-Roberts"
+  "odnb": "https://www.oxforddnb.com/view/article/23744"
  },
  "person:bedwyr": {
   "cy": "Bedwyr"
@@ -1461,8 +1455,7 @@
  },
  "person:bertrand-russell": {
   "cy": "Bertrand Russell",
-  "odnb": "https://www.oxforddnb.com/view/article/35875",
-  "britannica": "https://www.britannica.com/biography/Bertrand-Russell"
+  "odnb": "https://www.oxforddnb.com/view/article/35875"
  },
  "person:betsi-cadwaladr": {
   "cy": "Betsi Cadwaladr",
@@ -1484,7 +1477,8 @@
  },
  "person:billy-hughes": {
   "cy": "William Morris Hughes",
-  "odnb": "https://www.oxforddnb.com/view/article/34046"
+  "odnb": "https://www.oxforddnb.com/view/article/34046",
+  "britannica": "https://www.britannica.com/biography/William-Morris-Hughes"
  },
  "person:billy-meredith": {
   "cy": "Billy Meredith",
@@ -1502,7 +1496,8 @@
   "odnb": "https://www.oxforddnb.com/view/article/48537"
  },
  "person:blodeuwedd": {
-  "cy": "Blodeuwedd"
+  "cy": "Blodeuwedd",
+  "britannica": "https://www.britannica.com/topic/Blodeuedd"
  },
  "person:bonnie-tyler": {
   "cy": "Bonnie Tyler"
@@ -1543,8 +1538,7 @@
  },
  "person:buddug": {
   "cy": "Buddug (Boudica)",
-  "odnb": "https://www.oxforddnb.com/view/article/2732",
-  "britannica": "https://www.britannica.com/biography/Boudicca"
+  "odnb": "https://www.oxforddnb.com/view/article/2732"
  },
  "person:cadell-ap-rhodri": {
   "cy": "Cadell ap Rhodri",
@@ -1693,6 +1687,7 @@
  },
  "person:colin-jackson": {
   "cy": "Colin Jackson",
+  "olympedia": "https://www.olympedia.org/athletes/69187",
   "athletics": "https://worldathletics.org/athletes/-/1264"
  },
  "person:cranogwen": {
@@ -1878,8 +1873,7 @@
  "person:donald-davies": {
   "cy": "Donald Watts Davies",
   "dwb": "https://biography.wales/article/s8-DAVI-WAT-1924",
-  "odnb": "https://www.oxforddnb.com/view/article/74127",
-  "britannica": "https://www.britannica.com/biography/Donald-Watts-Davies"
+  "odnb": "https://www.oxforddnb.com/view/article/74127"
  },
  "person:duffy": {
   "cy": "Duffy"
@@ -2052,7 +2046,8 @@
   "cy": "Geraint"
  },
  "person:geraint-thomas": {
-  "cy": "Geraint Thomas"
+  "cy": "Geraint Thomas",
+  "olympedia": "https://www.olympedia.org/athletes/113194"
  },
  "person:gerallt-gymro": {
   "cy": "Gerallt Gymro",
@@ -2301,8 +2296,7 @@
  "person:hywel-ab-owain": {
   "cy": "Hywel ab Owain Gwynedd",
   "dwb": "https://biography.wales/article/s-HYWE-ABO-1170",
-  "odnb": "https://www.oxforddnb.com/view/article/13971",
-  "britannica": "https://www.britannica.com/biography/Hywel-ab-Owain-Gwynedd"
+  "odnb": "https://www.oxforddnb.com/view/article/13971"
  },
  "person:hywel-dda": {
   "cy": "Hywel Dda",
@@ -2634,8 +2628,7 @@
  "person:llywelyn-fawr": {
   "cy": "Llywelyn Fawr",
   "dwb": "https://biography.wales/article/s-LLYW-API-1173",
-  "odnb": "https://www.oxforddnb.com/view/article/16874",
-  "britannica": "https://www.britannica.com/biography/Llywelyn-ap-Iorwerth"
+  "odnb": "https://www.oxforddnb.com/view/article/16874"
  },
  "person:luke-evans": {
   "cy": "Luke Evans"
@@ -2645,6 +2638,7 @@
  },
  "person:lynn-davies": {
   "cy": "Lynn Davies",
+  "olympedia": "https://www.olympedia.org/athletes/69002",
   "athletics": "https://worldathletics.org/athletes/-/5656"
  },
  "person:mabon": {
@@ -2688,8 +2682,7 @@
  },
  "person:malo": {
   "cy": "Malo",
-  "dwb": "https://biography.wales/article/s-MALO-SAN-0550",
-  "britannica": "https://www.britannica.com/biography/Maclou"
+  "dwb": "https://biography.wales/article/s-MALO-SAN-0550"
  },
  "person:manawydan": {
   "cy": "Manawydan"
@@ -2834,6 +2827,9 @@
   "odnb": "https://www.oxforddnb.com/view/article/51402",
   "britannica": "https://www.britannica.com/biography/Mynyddawg-Mwynfawr"
  },
+ "person:myrddin": {
+  "britannica": "https://www.britannica.com/biography/Myrddin-Wyllt"
+ },
  "person:neil-kinnock": {
   "cy": "Neil Kinnock",
   "britannica": "https://www.britannica.com/biography/Neil-Kinnock-Baron-Kinnock-of-Bedwellty"
@@ -2841,7 +2837,8 @@
  "person:nennius": {
   "cy": "Nennius",
   "dwb": "https://biography.wales/article/s-NENN-IUS-0800",
-  "odnb": "https://www.oxforddnb.com/view/article/19892"
+  "odnb": "https://www.oxforddnb.com/view/article/19892",
+  "britannica": "https://www.britannica.com/biography/Nennius"
  },
  "person:nest": {
   "cy": "Nest ferch Rhys ap Tewdwr",
@@ -2852,7 +2849,8 @@
   "cy": "Neville Southall"
  },
  "person:nicole-cooke": {
-  "cy": "Nicole Cooke"
+  "cy": "Nicole Cooke",
+  "olympedia": "https://www.olympedia.org/athletes/103694"
  },
  "person:non": {
   "cy": "Non",
@@ -2866,7 +2864,8 @@
  "person:om-edwards": {
   "cy": "Owen Morgan Edwards",
   "dwb": "https://biography.wales/article/s-EDWA-MOR-1858",
-  "odnb": "https://www.oxforddnb.com/view/article/32984"
+  "odnb": "https://www.oxforddnb.com/view/article/32984",
+  "britannica": "https://www.britannica.com/biography/Owen-Morgan-Edwards"
  },
  "person:owain-ab-urien": {
   "cy": "Owain ab Urien"
@@ -2877,7 +2876,8 @@
  "person:owain-cyfeiliog": {
   "cy": "Owain Cyfeiliog",
   "dwb": "https://biography.wales/article/s-OWAI-CYF-1130",
-  "odnb": "https://www.oxforddnb.com/view/article/20981"
+  "odnb": "https://www.oxforddnb.com/view/article/20981",
+  "britannica": "https://www.britannica.com/biography/Owain-Cyfeiliog"
  },
  "person:owain-foel": {
   "odnb": "https://www.oxforddnb.com/view/article/49381"
@@ -2885,12 +2885,14 @@
  "person:owain-glyndwr": {
   "cy": "Owain Glyn Dŵr",
   "dwb": "https://biography.wales/article/s-OWAI-GLY-1354",
-  "odnb": "https://www.oxforddnb.com/view/article/10816"
+  "odnb": "https://www.oxforddnb.com/view/article/10816",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "person:owain-gwynedd": {
   "cy": "Owain Gwynedd",
   "dwb": "https://biography.wales/article/s-OWAI-GWY-1100",
-  "odnb": "https://www.oxforddnb.com/view/article/20979"
+  "odnb": "https://www.oxforddnb.com/view/article/20979",
+  "britannica": "https://www.britannica.com/biography/Owain-Gwynedd"
  },
  "person:owain-lawgoch": {
   "cy": "Owain Lawgoch",
@@ -2905,7 +2907,8 @@
  "person:owain-tudur": {
   "cy": "Owain Tudur",
   "dwb": "https://biography.wales/article/s-OWAI-TUD-1400",
-  "odnb": "https://www.oxforddnb.com/view/article/27797"
+  "odnb": "https://www.oxforddnb.com/view/article/27797",
+  "britannica": "https://www.britannica.com/biography/Owen-Tudor"
  },
  "person:pabo-post-prydain": {
   "cy": "Pabo Post Prydain",
@@ -2934,7 +2937,8 @@
  },
  "person:pelagius": {
   "cy": "Pelagius",
-  "odnb": "https://www.oxforddnb.com/view/article/21784"
+  "odnb": "https://www.oxforddnb.com/view/article/21784",
+  "britannica": "https://www.britannica.com/biography/Pelagius-Christian-theologian"
  },
  "person:peredur": {
   "cy": "Peredur fab Efrawg",
@@ -2978,8 +2982,7 @@
  "person:r-s-thomas": {
   "cy": "R. S. Thomas",
   "dwb": "https://biography.wales/article/s12-THOM-STU-1913",
-  "odnb": "https://www.oxforddnb.com/view/article/74584",
-  "britannica": "https://www.britannica.com/biography/R-S-Thomas"
+  "odnb": "https://www.oxforddnb.com/view/article/74584"
  },
  "person:r-williams-parry": {
   "cy": "Robert Williams Parry",
@@ -3104,8 +3107,7 @@
  "person:richard-roberts-engineer": {
   "cy": "Richard Roberts (peiriannydd)",
   "dwb": "https://biography.wales/article/s-ROBE-RIC-1789",
-  "odnb": "https://www.oxforddnb.com/view/article/23770",
-  "britannica": "https://www.britannica.com/biography/Richard-Roberts-British-inventor"
+  "odnb": "https://www.oxforddnb.com/view/article/23770"
  },
  "person:richard-wilson": {
   "cy": "Richard Wilson (arlunydd)",
@@ -3237,8 +3239,7 @@
  "person:t-gwynn-jones": {
   "cy": "Thomas Gwynn Jones",
   "dwb": "https://biography.wales/article/s2-JONE-GWY-1871",
-  "odnb": "https://www.oxforddnb.com/view/article/37616",
-  "britannica": "https://www.britannica.com/biography/Thomas-Gwynn-Jones"
+  "odnb": "https://www.oxforddnb.com/view/article/37616"
  },
  "person:t-h-parry-williams": {
   "cy": "T. H. Parry-Williams",
@@ -3312,8 +3313,7 @@
  "person:thomas-charles": {
   "cy": "Thomas Charles",
   "dwb": "https://biography.wales/article/s-CHAR-THO-1755",
-  "odnb": "https://www.oxforddnb.com/view/article/5151",
-  "britannica": "https://www.britannica.com/biography/Thomas-Charles"
+  "odnb": "https://www.oxforddnb.com/view/article/5151"
  },
  "person:thomas-gee": {
   "cy": "Thomas Gee",
@@ -3493,8 +3493,7 @@
  "person:yr-arglwydd-rhys": {
   "cy": "Rhys ap Gruffudd",
   "dwb": "https://biography.wales/article/s-RHYS-APG-1132",
-  "odnb": "https://www.oxforddnb.com/view/article/23464",
-  "britannica": "https://www.britannica.com/biography/Rhys-ap-Gruffudd"
+  "odnb": "https://www.oxforddnb.com/view/article/23464"
  },
  "person:ysbaddaden": {
   "cy": "Ysbaddaden Bencawr"
@@ -3937,6 +3936,7 @@
  },
  "place:stfagans": {
   "cy": "Amgueddfa Werin Cymru",
+  "britannica": "https://www.britannica.com/place/Welsh-Folk-Museum",
   "coflein": "https://coflein.gov.uk/en/site/31920"
  },
  "place:strataflorida": {
@@ -4019,14 +4019,5 @@
  },
  "place:yrysgwrn": {
   "cy": "Hedd Wyn"
- },
- "person:annie-hughes-griffiths": {
-  "dwb": "https://biography.wales/article/s14-ELLI-JAN-1873"
- },
- "person:ernest-jones": {
-  "dwb": "https://biography.wales/article/s2-JONE-ERN-1879"
- },
- "person:gwendoline-margaret-davies": {
-  "dwb": "https://biography.wales/article/s2-DAVI-ELI-1882"
  }
 }
