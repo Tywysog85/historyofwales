@@ -1,14 +1,112 @@
 {
- "branch": "",
- "out": "_research/text/ms3",
+ "branch": "claude/project-thread-0q2gx5",
+ "out": "_research/text/b2x",
  "items": [
   {
-   "key": "mart",
+   "key": "eagle",
+   "urls": [
+    "https://www.maryjones.us/ctexts/eagle-w.html",
+    "https://www.maryjones.us/ctexts/eagle.html"
+   ],
    "raw": [
-    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Martianus%20Capella,%20Cosmography.jpg",
-    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Martianus%20Capella,%20Musica.jpg",
-    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Martianus%20Capella%20grammaire%202.jpg"
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Ymddiddan_Arthur_a'r_Eryr"
+   ]
+  },
+  {
+   "key": "cynddylan",
+   "urls": [
+    "http://www.kmatthews.org.uk/history/marwnad_cynddylan/dyhedd.html"
+   ],
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Marwnad_Cynddylan",
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Cynddylan"
+   ]
+  },
+  {
+   "key": "treasures",
+   "urls": [
+    "https://www.maryjones.us/ctexts/thirteentreasures.html"
+   ],
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Tri_Thlws_ar_Ddeg_Ynys_Prydain"
+   ]
+  },
+  {
+   "key": "knights",
+   "urls": [
+    "https://www.maryjones.us/ctexts/triads4.html"
+   ],
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Pedwar_Marchog_ar_Hugain_Llys_Arthur"
+   ]
+  },
+  {
+   "key": "horses",
+   "urls": [
+    "https://www.maryjones.us/ctexts/bbc08-w.html"
+   ],
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Trioedd_y_Meirch"
+   ]
+  },
+  {
+   "key": "beddau-w",
+   "urls": [
+    "https://www.maryjones.us/ctexts/bbc19-w.html",
+    "https://www.maryjones.us/ctexts/englynion98b.html"
+   ],
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Englynion_y_Beddau"
+   ]
+  },
+  {
+   "key": "cadwallon2",
+   "wiki": "Cadwallon_ap_Cadfan",
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Cadwallon_ap_Cadfan"
+   ]
+  },
+  {
+   "key": "addaon2",
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Addaon",
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Llyfr_Coch_Talgarth"
+   ]
+  },
+  {
+   "key": "clywaid2",
+   "urls": [
+    "https://www.maryjones.us/ctexts/clyweid.html"
+   ],
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Englynion_y_Clywaid"
+   ]
+  },
+  {
+   "key": "melwas2",
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Melwas",
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Gwenhwyfar"
+   ]
+  },
+  {
+   "key": "harleian",
+   "wiki": "Harleian_genealogies"
+  },
+  {
+   "key": "bonedd-saint",
+   "wiki": "Bonedd_y_Saint",
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Bonedd_y_Saint"
+   ]
+  },
+  {
+   "key": "annales",
+   "wiki": "Annales_Cambriae",
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Annales_Cambriae"
    ]
   }
- ]
+ ],
+ "chars": 12000
 }
