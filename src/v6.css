@@ -116,11 +116,7 @@ html.menu-open { overflow: hidden }
 .begin-card .b-t { font: 600 1.06rem/1.2 var(--f-body, inherit) }
 .begin-card .b-s { font-size: .86rem; line-height: 1.4; color: rgba(236,233,225,.78) }
 .begin-card i { position: absolute; right: .9rem; top: .95rem; font-style: normal; font-weight: 700; transition: transform .25s var(--ease, ease) }
-.begin-card.is-main { background: #ece9e1; color: #10131b; border-color: #ece9e1 }
-.begin-card.is-main svg { color: #c8102e }
-.begin-card.is-main .b-s { color: #3a3f4b }
 .begin-card:hover, .begin-card:focus-visible { border-color: rgba(240,201,119,.85); background: rgba(20,25,38,.82); transform: translateY(-2px) }
-.begin-card.is-main:hover, .begin-card.is-main:focus-visible { background: #fff; border-color: #fff }
 .begin-card:hover i, .begin-card:focus-visible i { transform: translateX(3px) }
 @media (max-width: 760px) {
   .begin-row { grid-template-columns: 1fr; gap: .5rem }
@@ -138,19 +134,20 @@ html.menu-open { overflow: hidden }
   .hero .sub p.intro { margin-left: -.6rem; margin-right: -.6rem; padding: .6rem .6rem }
 }
 /* the second and third ways in were see-through over the moor; now they are nearly solid */
-.begin-card:not(.is-main) { background: rgba(11,14,22,.88) }
-.begin-card:not(.is-main):hover, .begin-card:not(.is-main):focus-visible { background: rgba(22,27,40,.94) }
+.begin-card { background: rgba(11,14,22,.88) }
+/* Ifan, 16 November 2026: the twelve ages card is dark like the others, and the "New to Welsh history?" box is the light one */
+.begin-card:hover, .begin-card:focus-visible { background: rgba(22,27,40,.94) }
 .begin-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem 1rem; margin-bottom: .6rem }
 .begin-head .eyebrow { margin: 0 }
-.begin-new { display: inline-flex; align-items: center; gap: .45rem; flex-wrap: wrap; text-decoration: none; color: var(--ink, #ece9e1); font-size: .95rem;
-  background: rgba(10,13,21,.85); border: 1px solid rgba(240,201,119,.6); border-radius: 999px; padding: .4rem .95rem; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+.begin-new { display: inline-flex; align-items: center; gap: .45rem; flex-wrap: wrap; text-decoration: none; color: #10131b; font-size: .95rem;
+  background: #ece9e1; border: 1px solid #ece9e1; border-radius: 999px; padding: .4rem .95rem; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
   transition: border-color .2s, background .2s }
-.begin-new .bn-q { color: rgba(236,233,225,.78) }
-.begin-new b { color: #f0c977; font-weight: 700 }
-.begin-new i { font-style: normal; font-weight: 700; color: #f0c977; transition: transform .25s var(--ease, ease) }
-.begin-new:hover, .begin-new:focus-visible { border-color: #f0c977; background: rgba(22,27,40,.94) }
+.begin-new .bn-q { color: #3a3f4b }
+.begin-new b { color: #a50d26; font-weight: 700 }
+.begin-new i { font-style: normal; font-weight: 700; color: #a50d26; transition: transform .25s var(--ease, ease) }
+.begin-new:hover, .begin-new:focus-visible { border-color: #fff; background: #fff }
 .begin-new:hover i, .begin-new:focus-visible i { transform: translateX(3px) }
-@media (max-width: 640px) { .begin-head { margin-bottom: .5rem } .begin-new { width: 100%; justify-content: space-between; border-radius: 12px; padding: .6rem .8rem; min-height: 44px } .begin-new i { margin-left: auto } }
+@media (max-width: 640px) { .begin-head { margin-bottom: .5rem } .begin-new { width: 100%; justify-content: space-between; border-radius: 12px; padding: .6rem .8rem; min-height: 44px } .begin-new i { margin-left: auto } .begin-new .bn-q { width: 100% } }
 @media (prefers-reduced-motion: reduce) { .begin-new, .begin-new i { transition: none } }
 /* the twelve ages always carry their dates, so a newcomer can tell the Age of Kings (800 – 1100) from the Age of Princes (1100 – 1485) */
 .m-dates, .c-dates { font: 500 .78em var(--f-mono); letter-spacing: .02em; opacity: .72; white-space: nowrap }
