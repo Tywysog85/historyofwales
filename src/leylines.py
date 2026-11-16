@@ -217,7 +217,7 @@ def os_fig(mid, cen, ccy):
     label = cen + "‖" + ccy
     src = f"leys/{mid}.webp"
     return (f'<figure class="ley-os" id="map-{mid}"><a class="ley-box" href="{src}" target="_blank" rel="noopener" '
-            f'title="{_e("Open the map full size‖Agor y map yn llawn")}" style="aspect-ratio:{w}/{h}">'
+            f'title="{_e("Open the map full size‖Agor y map yn llawn")}" style="aspect-ratio:{w}/{h};max-width:{w}px;margin-inline:auto">'
             f'<img src="{src}" width="{w}" height="{h}" alt="{_e(label)}" loading="lazy" decoding="async">'
             f'<svg viewBox="0 0 {w} {h}" aria-hidden="true" preserveAspectRatio="none">{svg}</svg></a>'
             f'<figcaption>{_bi(cen, ccy)} {_bi("Tap the map to open it full size.", "Tapiwch y map i’w agor yn llawn.")} '
