@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Abbeys and castles of the princes, part three", "Abatai a chestyll y tywysogion, rhan tri",
+     "Fuller pages on nine more places of the Age of the Princes: Abbey Cwmhir, Powis Castle, Kidwelly, Valle Crucis, Talley, Basingwerk, Neath Abbey, Llanthony and Cymer, with sources.",
+     "Tudalennau llawnach ar naw lle arall o Oes y Tywysogion: Abaty Cwm-hir, Castell Powys, Cydweli, Glyn y Groes, Talyllychau, Dinas Basing, Abaty Nedd, Llanddewi Nant Hodni a Chymer, gyda ffynonellau.",
+     "place-vallecrucis.html"),
     ("2026-11-16", "Courts and castles of the princes, part two", "Llysoedd a chestyll y tywysogion, rhan dau",
      "Fuller pages for nine more places of the princes: Garth Celyn, where Llywelyn gave his answer of 1282, Llys Rhosyr, Dolwyddelan, Criccieth, Dolforwyn, Dryslwyn, Carreg Cennen, Ewloe and Dinas Brân, home of the story of Myfanwy.",
      "Tudalennau llawnach i naw lle arall o oes y tywysogion: Garth Celyn, lle rhoddodd Llywelyn ei ateb yn 1282, Llys Rhosyr, Dolwyddelan, Cricieth, Dolforwyn, Dryslwyn, Carreg Cennen, Ewloe a Dinas Brân, cartref hanes Myfanwy.",
