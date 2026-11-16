@@ -15,6 +15,7 @@ HUB_CY = [
 
 # Doors to the other pages: link, title EN, CY, line EN, CY, gallery picture id
 DOORS = [
+ ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg", "The early Welsh poems, tales, chronicles and laws, each with a page.", "Y cerddi, y chwedlau, y croniclau a’r cyfreithiau Cymraeg cynnar, pob un â thudalen.", "trea-book-aneirin"),
  ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain", "The memory of the Island of Britain, kept in threes.", "Cof Ynys Prydain, wedi’i gadw fesul tri.", "trea-red-book"),
  ("books.html", "The great books of Wales", "Llyfrau mawr Cymru", "The Black Book, the Red Book, the Books of Aneirin and Taliesin, and the Bible of 1588.", "Y Llyfr Du, y Llyfr Coch, Llyfrau Aneirin a Thaliesin, a Beibl 1588.", "trea-black-book"),
  ("story-brutus.html", "Brutus of Troy", "Brutus o Gaerdroea", "The first king of the Britons, and the Brut that told his story.", "Brenin cyntaf y Brythoniaid, a’r Brut a adroddodd ei hanes.", "person-maelgwn-gwynedd"),

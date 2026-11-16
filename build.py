@@ -1879,7 +1879,7 @@ def bookshelf_page():
                f"{n_auth} o awduron a adroddodd stori Cymru a {total} o lyfrau a hen destunau, o’r Brythoniaid hyd heddiw, wedi’u trefnu fesul cyfnod. Ym mhob cyfnod fe gwrddwch â’r awduron yn gyntaf, ac yna eu llyfrau. O dan lyfr fe welwch dudalennau’r wefan hon sy’n ei ddefnyddio. Gall unrhyw lyfrgell yng Nghymru eu cael i chi.")
     main = (hero("tudor", f'<a href="index.html">{SITE}</a>', "book", "Books and authors", "Llyfrau ac awduron", "Books and authors of Welsh history", "Llyfrau ac awduron hanes Cymru",
                  "The old sources and the historians’ books behind this site, chosen to read next.", "Yr hen ffynonellau a llyfrau’r haneswyr y tu ôl i’r wefan hon, i’w darllen nesaf.", art="book")
-            + section(f'<div class="narrow"><p class="lede">{intro}</p>{bookshelf_old_writers()}<nav class="chips shelf-chips" aria-label="Sections‖Adrannau">{chips}</nav>{body}</div>', top=True))
+            + section(f'<div class="narrow"><p class="lede">{intro}</p><p class="l-links"><a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a></p>{bookshelf_old_writers()}<nav class="chips shelf-chips" aria-label="Sections‖Adrannau">{chips}</nav>{body}</div>', top=True))
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Books and authors of Welsh history", "inLanguage": ["en", "cy"],
           "hasPart": [{"@type": "Book" if it[0] == "b" else "CreativeWork", "name": it[2], "author": it[1]} for v in works.values() for it in v]}
     return page("books-and-authors.html", "Books and authors of Welsh history · History of Wales",
@@ -2424,7 +2424,8 @@ def cynghanedd_box():
 
 
 def literature_page():
-    jump = '<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#{a["id"]}">{bi(a["en"], a["cy"])}</a>' for a in LT.AGES) + '</nav>'
+    jump = ('<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#{a["id"]}">{bi(a["en"], a["cy"])}</a>' for a in LT.AGES)
+            + f'<a class="chip" href="texts.html#later-tales">{bi("Tales written down later", "Chwedlau a ysgrifennwyd yn ddiweddarach")}</a></nav>')
     ages = ""
     for a in LT.AGES:
         people = "".join(lit_person_chip(s) for s in a["people"])
@@ -2548,6 +2549,7 @@ WT_CSS = """
 .wt-item b{display:block;font-family:var(--f-display);font-weight:600;font-size:1.02rem;line-height:1.25}
 .wt-item small{display:block;color:var(--muted);font-style:italic;font-size:.88rem;margin-top:.1rem}
 .wt-intro{max-width:46rem;margin:.2rem 0 0;color:var(--muted)}
+.wt-sub{margin:2.2rem 0 0;font-size:1.35rem}
 .wt-poems{columns:2 20rem;column-gap:2.4rem;margin:1rem 0 0;padding-left:1.6rem}
 .wt-poems li{break-inside:avoid;margin:0 0 .45rem;padding-left:.2rem}
 .wt-poems li b{font-weight:600}
@@ -2580,11 +2582,18 @@ def wt_item(en, cy, page_, era):
 
 
 def texts_page():
-    groups_ = "".join(
+    def grp(g):
+        return (
         f'<section class="tight" id="{g["id"]}" data-era="{g["era"]}"><div class="wrap"><h2 class="sub-h">{bi(g["en"], g["cy"])}</h2>'
         + (f'<p class="wt-intro">{bi(g["introEn"], g["introCy"])}</p>' if g.get("introEn") else "")
-        + f'<div class="wt-grid">{"".join(wt_item(en, cy, p, g["era"]) for en, cy, p in g["items"])}</div></div></section>'
-        for g in WT.GROUPS)
+        + ("".join(f'<h3 class="sub-h wt-sub" id="{sg["id"]}">{bi(sg["en"], sg["cy"])}</h3><p class="wt-intro">{bi(sg["introEn"], sg["introCy"])}</p>'
+                   f'<div class="wt-grid">{"".join(wt_item(en, cy, p, sg["era"]) for en, cy, p in sg["items"])}</div>' for sg in g["subs"]) if g.get("subs")
+           else f'<div class="wt-grid">{"".join(wt_item(en, cy, p, g["era"]) for en, cy, p in g["items"])}</div>')
+        + '</div></section>')
+    main_groups = [g for g in WT.GROUPS if not g.get("subs")]
+    later_groups = [g for g in WT.GROUPS if g.get("subs")]  # the tales written down after 1600 come last, after the old books
+    groups_ = "".join(grp(g) for g in main_groups)
+    later_ = "".join(grp(g) for g in later_groups)
 
     def poem(en, cy, p):
         t = f'<b lang="cy">{e(cy)}</b>'
@@ -2600,24 +2609,26 @@ def texts_page():
     stats = (f'<ul class="wt-stats"><li><b>{n_items}</b>{bi("texts named", "testun wedi’u henwi")}</li>'
              f'<li><b>{n_poems}</b>{bi("single poems and parts of the old books", "cerdd unigol a rhan o’r hen lyfrau")}</li>'
              f'<li><b>{len(WT.TEXTS)}</b>{bi("new pages", "tudalen newydd")}</li></ul>')
-    jump = ('<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#{g["id"]}">{bi(g["en"], g["cy"])}</a>' for g in WT.GROUPS)
-            + f'<a class="chip" href="#poems">{bi("Every poem of the old books", "Pob cerdd o’r hen lyfrau")}</a></nav>')
+    jump = ('<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#{g["id"]}">{bi(g["en"], g["cy"])}</a>' for g in main_groups)
+            + f'<a class="chip" href="#every-poem">{bi("Every poem of the old books", "Pob cerdd o’r hen lyfrau")}</a>'
+            + "".join(f'<a class="chip" href="#{g["id"]}">{bi(g["en"], g["cy"])}</a>' for g in later_groups) + '</nav>')
     intro_en = ["Here are the early Welsh texts gathered on this site so far: the oldest words written in Welsh, the poems of the first poets, the great books that kept them, the tales, the triads, the histories, the laws and the letters of the princes. Each one opens its own page, or the page that tells its story. We began from Mary Jones’s index of 139 Welsh texts, and more are being added: the poets of the princes, the cywyddwyr, the lives of the saints and the law books.",
                 "Further down, every single poem in the Book of Aneirin, the Book of Taliesin, the Black Book of Carmarthen and the Red Book of Hergest is named one by one, in the order the modern editions print them, with every other text in the Red Book."]
     intro_cy = ["Dyma’r testunau Cymraeg cynnar a gasglwyd ar y wefan hon hyd yma: y geiriau hynaf a ysgrifennwyd yn Gymraeg, cerddi’r beirdd cyntaf, y llyfrau mawr a’u cadwodd, y chwedlau, y trioedd, yr hanesion, y cyfreithiau a llythyrau’r tywysogion. Mae pob un yn agor ei dudalen ei hun, neu’r dudalen sy’n adrodd ei hanes. Dechreuon ni o fynegai Mary Jones o 139 o destunau Cymraeg, ac mae rhagor yn cael eu hychwanegu: Beirdd y Tywysogion, y cywyddwyr, bucheddau’r saint a’r llyfrau cyfraith.",
                 "Yn is i lawr, enwir pob cerdd unigol yn Llyfr Aneirin, Llyfr Taliesin, Llyfr Du Caerfyrddin a Llyfr Coch Hergest fesul un, yn y drefn y mae’r golygiadau modern yn eu hargraffu, gyda phob testun arall yn y Llyfr Coch."]
-    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 600–1900", "tua 600–1900",
+    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 600–1600", "tua 600–1600",
                  "The old Welsh texts", "Yr hen destunau Cymraeg",
-                 "Early Welsh poems, tales, chronicles, laws and letters, each with a page: from the Juvencus englynion and the Gododdin to the tales the people of Eryri told Edward Lhuyd.",
-                 "Cerddi, chwedlau, croniclau, cyfreithiau a llythyrau Cymraeg cynnar, pob un â thudalen: o englynion y Juvencus a’r Gododdin i’r straeon a adroddodd pobl Eryri wrth Edward Lhuyd.", art="book", extra=jump)
+                 "Early Welsh poems, tales, chronicles, laws and letters, each with a page: from the Juvencus englynion and the Gododdin to the chronicles of the Tudor age, with the tales written down later in a section of their own.",
+                 "Cerddi, chwedlau, croniclau, cyfreithiau a llythyrau Cymraeg cynnar, pob un â thudalen: o englynion y Juvencus a’r Gododdin i groniclau oes y Tuduriaid, gyda’r chwedlau a ysgrifennwyd yn ddiweddarach mewn adran eu hunain.", art="book", extra=jump)
             + section(paras(intro_en, intro_cy) + stats
                       + f'<p class="l-links"><a class="btn solid" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a> '
                       + f'<a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a> '
                       + f'<a class="btn" href="literature.html">{bi("The literature of Wales", "Llenyddiaeth Cymru")} →</a></p>', top=True)
             + groups_
-            + f'<section class="tight" id="poems"><div class="wrap"><h2 class="sub-h">{bi("Every poem of the old books", "Pob cerdd o’r hen lyfrau")}</h2>'
+            + f'<section class="tight" id="every-poem"><div class="wrap"><h2 class="sub-h">{bi("Every poem of the old books", "Pob cerdd o’r hen lyfrau")}</h2>'
             + f'<p class="wt-intro">{bi("The titles in Welsh are the ones the poems are known by; the English beside them is our own. A title in a link opens the page that tells of the poem.", "Y teitlau Cymraeg yw’r rhai y mae’r cerddi’n cael eu hadnabod wrthynt. Mae teitl sy’n ddolen yn agor y dudalen sy’n sôn am y gerdd.")}</p>'
             + books + '</div></section>'
+            + later_
             + section(f'<div class="pager"><a class="btn" href="literature.html">← {bi("The literature of Wales", "Llenyddiaeth Cymru")}</a><a class="btn solid" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": "The old Welsh texts", "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     return page("texts.html", "The old Welsh texts · History of Wales",
