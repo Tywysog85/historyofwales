@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Daniel Owen, Ceiriog, Cranogwen and the Côr Mawr",
+     "Daniel Owen, Ceiriog, Cranogwen a’r Côr Mawr",
+     "Ten more fuller Industrial Age pages: David Edward Hughes of the microphone, the poets Ceiriog and Islwyn, Hugh Owen Thomas of the Thomas splint, Pryce Pryce-Jones of mail order, Sir William Preece, Caradog of the Côr Mawr, the novelist Daniel Owen, Lewis Jones of Trelew and Cranogwen.",
+     "Deg tudalen lawnach arall o Oes Diwydiant: David Edward Hughes a’r meicroffon, y beirdd Ceiriog ac Islwyn, Hugh Owen Thomas a sblint Thomas, Pryce Pryce-Jones a’r archebu drwy’r post, Syr William Preece, Caradog a’r Côr Mawr, y nofelydd Daniel Owen, Lewis Jones o Drelew a Chranogwen.",
+     "person-daniel-owen.html"),
     ("2026-11-16", "Michael D. Jones, Alfred Russel Wallace and Isaac Roberts",
      "Michael D. Jones, Alfred Russel Wallace ac Isaac Roberts",
      "Ten more fuller Industrial Age pages: John Hughes who founded Yuzovka, Thomas Gee of Denbigh, Lewsyn yr Heliwr of the Merthyr Rising, Sir Hugh Owen, the photographer Mary Dillwyn, David Davies of Llandinam, John Jones the slate-quay astronomer, Michael D. Jones of Y Wladfa, Alfred Russel Wallace and the star photographer Isaac Roberts.",
