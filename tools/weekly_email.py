@@ -235,7 +235,14 @@ def build(today):
     out.append(f'<tr><td style="padding:32px 32px 36px"><div style="height:1px;background:{LINE};font-size:0;line-height:0">&nbsp;</div>'
                f'<p style="margin:18px 0 0;font:400 12px/1.6 {SANS};color:#7d8494">History of Wales · Hanes Cymru · <a href="{SITE}" style="color:#7d8494">historyofwales.cymru</a><br>'
                'You are getting this because you signed up on the website. '
-               '<a href="{{ unsubscribe }}" style="color:#7d8494">Unsubscribe</a> · <a href="{{ mirror }}" style="color:#7d8494">View in your browser</a></p></td></tr>')
+               '<a href="{{ mirror }}" style="color:#7d8494">View in your browser</a> · <a href="{{ mirror }}" style="color:#7d8494">Gweld yn eich porwr</a></p>'
+               # the way out: plain to see, in both languages, at the foot of every email (Brevo also adds a one-click
+               # List-Unsubscribe header itself, so mail apps show their own Unsubscribe button)
+               f'<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:18px;border:1px solid {LINE};border-radius:10px"><tr>'
+               f'<td style="padding:14px 18px;font:400 14px/1.6 {SANS};color:{MUTED}">'
+               f'No longer want these emails? <a href="{{{{ unsubscribe }}}}" style="color:{GOLD};font-weight:700;text-decoration:underline">Unsubscribe</a>, one click and you are off the list.<br>'
+               f'Dim eisiau&rsquo;r e-byst hyn mwyach? <a href="{{{{ unsubscribe }}}}" style="color:{GOLD};font-weight:700;text-decoration:underline">Dad-danysgrifio</a>, un clic ac rydych chi oddi ar y rhestr.'
+               '</td></tr></table></td></tr>')
 
     body = R.rewrite_text("".join(out), None, SITE)   # old page names -> the new addresses
     doc = f'''<!doctype html>
@@ -310,8 +317,9 @@ def quiz_block(today):
               f'<p style="margin:20px 0 0;font:400 14px/1.5 {SANS};color:{MUTED}">And every morning, a new <a href="{SITE}daily.html" style="color:{GOLD}">daily challenge</a>.</p></td></tr></table></td></tr>')
 
 
-def api(path, body, key):
-    req = urllib.request.Request("https://api.brevo.com/v3" + path, data=json.dumps(body).encode(), method="POST",
+def api(path, body, key, method="POST"):
+    data = None if body is None else json.dumps(body).encode()
+    req = urllib.request.Request("https://api.brevo.com/v3" + path, data=data, method=method,
                                  headers={"api-key": key, "Content-Type": "application/json", "Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=30) as r:
         txt = r.read().decode()
@@ -324,11 +332,24 @@ def main():
         today = datetime.date.fromisoformat(sys.argv[1])
     subject, preview, doc = build(today)
     key, lst, sender = (os.environ.get(k, "").strip() for k in ("BREVO_API_KEY", "BREVO_LIST_ID", "BREVO_SENDER"))
+    test_to = os.environ.get("TEST_TO", "").strip()   # set by the workflow's "Send a test" box: one address, never the list
     if not (key and lst and sender):
         out = os.path.join(ROOT, "email-preview.html")
         open(out, "w", encoding="utf-8").write(doc)
         print(subject, f"\n{len(doc) // 1024} KB, written to {out}")
         print("BREVO_API_KEY, BREVO_LIST_ID and BREVO_SENDER are not all set, so nothing was sent.")
+        return
+    if test_to:
+        try:   # a test copy goes only to test_to, then the draft is deleted so it can never be sent to the list
+            made = api("/emailCampaigns", {"name": "TEST " + subject, "subject": "[Test] " + subject,
+                                           "sender": {"name": "History of Wales", "email": sender}, "htmlContent": doc,
+                                           "previewText": preview}, key)
+            api(f"/emailCampaigns/{made['id']}/sendTest", {"emailTo": [test_to]}, key)
+            api(f"/emailCampaigns/{made['id']}", None, key, method="DELETE")
+            print("Brevo sent a test copy to", test_to)
+        except urllib.error.HTTPError as err:
+            print("Brevo refused the test:", err.code, err.read().decode()[:500])
+            sys.exit(1)
         return
     try:
         made = api("/emailCampaigns", {"name": subject, "subject": subject, "sender": {"name": "History of Wales", "email": sender},

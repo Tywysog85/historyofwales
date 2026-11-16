@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: "0 7 * * 1"
   workflow_dispatch:
+    inputs:
+      test_to:
+        description: "Send a test copy only to this address (leave empty to send to the whole list)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -28,3 +33,4 @@ jobs:
           BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
           BREVO_LIST_ID: ${{ vars.BREVO_LIST_ID }}
           BREVO_SENDER: ${{ vars.BREVO_SENDER }}
+          TEST_TO: ${{ inputs.test_to }}
