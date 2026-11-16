@@ -21,6 +21,9 @@ CITES = {
         "A lead tablet about 10 cm square, with two nail holes, found in 1926 in the debris of the northern half of the arena; addressed to Nemesis: “Lady Nemesis, I give thee a cloak and a pair of boots; let him who took them not redeem them (unless) with his own blood”; perhaps left at the shrine of Nemesis by the main entrance.",
         "Llechen blwm tua 10 cm sgwâr, gyda dau dwll hoelen, a gafwyd yn 1926 yn rwbel hanner gogleddol yr arena; wedi’i chyfeirio at Nemesis: “Arglwyddes Nemesis, rhoddaf iti glogyn a phâr o esgidiau; na foed i’r sawl a’u cymerodd eu hadbrynu (oni bai) â’i waed ei hun”; efallai iddi gael ei gadael yng nghysegrfa Nemesis wrth y brif fynedfa.",
         url="https://caerleon.net/history/amphexcav/page10.html"),
+    "e3-tcpaulinus-wiki": wp("Tiberius Claudius Paulinus", "Tiberius_Claudius_Paulinus",
+        "His first known post was legate of the Second Augustan Legion at Caerleon; proconsul of Gallia Narbonensis in 216/217; imperial legate of Gallia Lugdunensis about 218; governor of Britannia Inferior in 220, succeeded by Marius Valerianus by October 221; the Marble of Thorigny in Normandy keeps a letter he wrote to his client Titus Sennius Sollemnis.",
+        "Ei swydd gyntaf hysbys oedd lleng-gadfridog yr Ail Leng Awgwstaidd yng Nghaerllion; proconswl Gallia Narbonensis yn 216/217; lleng-gadfridog ymerodrol Gallia Lugdunensis tua 218; llywodraethwr Britannia Inferior yn 220, a Marius Valerianus wedi’i olynu erbyn Hydref 221; mae Marmor Thorigny yn Normandi’n cadw llythyr a ysgrifennodd at ei gleient Titus Sennius Sollemnis."),
 }
 
 ADD = {}
@@ -333,4 +336,118 @@ ADD["Tertullian: Britons subject to Christ"] = dict(en=[
     "Daeth y drydedd ganrif ag amserau caled. Erlidiodd yr ymerawdwyr Decius a Valerian y Cristnogion, ac efallai mai bryd hynny y bu farw Alban, Julius ac Aaron. Yn 260 gwnaeth yr ymerawdwr Gallienus y ffydd yn gyfreithlon eto a gadael i’r Eglwys ddal eiddo.[[cite:e3-crb-wiki]] Pan ddechreuodd yr erledigaeth waethaf oll dan Diocletian yn 303, ymddengys i Gristnogion Prydain ddioddef llai na’r rhai mewn mannau eraill.[[cite:e3-crb-wiki]] Yn 313 rhoddodd yr ymerawdwyr Cystennin a Licinius ben ar yr erlid ag Edict Milan. Daeth y tri esgob o Brydain a aeth i Arles y flwyddyn wedyn o brif ddinasoedd taleithiau Prydain, arwydd bod Eglwys y Brythoniaid eisoes wedi’i threfnu fesul rhanbarth, gyda’i hesgobion ei hun.[[cite:e3-crb-wiki]]",
     "## Eglwys na ddaeth i ben",
     "Mae esgobion Prydain Rufeinig wedi gadael eu henwau ar arian a phlwm: rhoddwyd dysgl arian fawr a gafwyd ym Mharc Risley gan ‘yr Esgob Exuperius’, ac mae padell halen o blwm o Shavington yn Swydd Gaer yn enwi ‘Viventius, yr esgob’.[[cite:e3-crb-wiki]] Yn nwyrain Prydain ysgubwyd yr Eglwys ymaith am gyfnod gan ddyfodiad y Saeson, ond yng Nghymru parhaodd Eglwys y Brythoniaid yn ddi-dor.[[cite:e3-crb-wiki]]",
+])
+
+ADD["The council of the Silures"] = dict(en=[
+    "## The man they honoured",
+    "Tiberius Claudius Paulinus had a long career. His first known post was command of the Second Augustan Legion at Caerleon. He then governed Gallia Narbonensis, in the south of Gaul, in 216 or 217, and Gallia Lugdunensis, around Lyon, in about 218.[[cite:e3-tcpaulinus-wiki]] In 220 he came back to Britain as governor of Lower Britain, the northern province, and that is why the stone is dated to just before that year.[[cite:e3-tcpaulinus-wiki,ro-rib311]]",
+    "The historian Anthony Birley notes that he is the only governor of Lower Britain recorded outside that province.[[cite:e3-tcpaulinus-wiki]] Another stone, the Marble of Thorigny in Normandy, keeps a letter that he wrote to a friend in Gaul, Titus Sennius Sollemnis.[[cite:e3-tcpaulinus-wiki]] So the man the Silures honoured is remembered on stones on both sides of the sea.",
+    "## The stone itself",
+    "The stone is a pedestal of Bath stone, with panelled sides, made to carry a statue of the man it honoured. When it was dug up on the village green at Caerwent in 1903, it was standing upright on its upturned base, reused in a later Roman platform.[[cite:ro-rib311]] Casts of it can be seen in the National Museum in Cardiff and in Newport Museum.[[cite:ro-rib311]]",
+    "## A canton of their own",
+    "The scholars who publish the Roman inscriptions of Britain translate the last words as ‘by decree of the council, the Canton of the Silurians’.[[cite:ro-rib311]] The Silures had become one of the self-governing cantons of Roman Britain, with their own council meeting in their own town.",
+], cy=[
+    "## Y gŵr a anrhydeddwyd ganddynt",
+    "Bu gyrfa hir gan Tiberius Claudius Paulinus. Ei swydd gyntaf hysbys oedd arwain yr Ail Leng Awgwstaidd yng Nghaerllion. Wedyn bu’n llywodraethu Gallia Narbonensis, yn ne Gâl, yn 216 neu 217, a Gallia Lugdunensis, o gwmpas Lyon, tua 218.[[cite:e3-tcpaulinus-wiki]] Yn 220 daeth yn ôl i Brydain yn llywodraethwr Prydain Isaf, y dalaith ogleddol, a dyna pam y dyddir y garreg i ychydig cyn y flwyddyn honno.[[cite:e3-tcpaulinus-wiki,ro-rib311]]",
+    "Mae’r hanesydd Anthony Birley yn nodi mai ef yw’r unig lywodraethwr Prydain Isaf a gofnodwyd y tu allan i’r dalaith honno.[[cite:e3-tcpaulinus-wiki]] Mae carreg arall, Marmor Thorigny yn Normandi, yn cadw llythyr a ysgrifennodd at gyfaill yng Ngâl, Titus Sennius Sollemnis.[[cite:e3-tcpaulinus-wiki]] Felly cofir y gŵr a anrhydeddodd y Silwriaid ar gerrig ar ddwy ochr y môr.",
+    "## Y garreg ei hun",
+    "Pedestal o garreg Caerfaddon yw’r garreg, gydag ochrau paneli, wedi’i gwneud i gario cerflun o’r gŵr a anrhydeddai. Pan gloddiwyd hi ar lawnt y pentref yng Nghaer-went yn 1903, roedd yn sefyll yn unionsyth ar ei gwaelod a droiwyd wyneb i waered, wedi’i hailddefnyddio mewn llwyfan Rhufeinig diweddarach.[[cite:ro-rib311]] Gellir gweld castiau ohoni yn yr Amgueddfa Genedlaethol yng Nghaerdydd ac yn Amgueddfa Casnewydd.[[cite:ro-rib311]]",
+    "## Canton iddynt eu hunain",
+    "Mae’r ysgolheigion sy’n cyhoeddi arysgrifau Rhufeinig Prydain yn cyfieithu’r geiriau olaf fel ‘trwy ddyfarniad y cyngor, Canton y Silwriaid’.[[cite:ro-rib311]] Roedd y Silwriaid wedi dod yn un o gantonau hunanlywodraethol Prydain Rufeinig, gyda’u cyngor eu hunain yn cyfarfod yn eu tref eu hunain.",
+])
+
+ADD["A fort at Cardiff"] = dict(en=[
+    "## Four forts on one spot",
+    "There was not one Roman fort at Cardiff but four. The first, of about AD 55 to 80, was a large rectangle, much bigger than the castle grounds today, part of the southern border of Roman power during the war against the Silures. When the border moved on, it was replaced in turn by two much smaller forts on the north side of the site.[[cite:ro-cardiff-wiki]]",
+    "The fourth was the great stone fort of the third century. Its odd shape followed the river Taf, which ran along its west side, and in those days the sea came much closer, so that the fort looked straight out over the harbour. It was probably held until at least the end of the fourth century, though no one knows when it was finally left, and there is no sign of anyone living on the site again until the eleventh century.[[cite:ro-cardiff-wiki]]",
+    "## Built on Roman walls",
+    "When the Normans pushed into south Wales, they often built their castles on old Roman sites, which saved a great deal of labour. The castle at Cardiff was raised inside the Roman walls, either by William the Conqueror in about 1081, on his way back from St Davids, or by Robert Fitzhamon in about 1091.[[cite:ro-cardiff-wiki]] Behind those old walls the castle was attacked by the Welsh several times in the twelfth century, and in 1404 it was stormed by the men of Owain Glyndŵr.[[cite:ro-cardiff-wiki]]",
+    "## Shelter in the walls",
+    "The Roman line served the people of Cardiff once more in the Second World War. Air-raid shelters were built inside the castle walls, with room for up to 1,800 people.[[cite:ro-cardiff-wiki]] In 1947 the castle, Roman walls and all, was given to the city of Cardiff.[[cite:ro-cardiff-wiki]]",
+], cy=[
+    "## Pedair caer ar un llecyn",
+    "Nid un gaer Rufeinig oedd yng Nghaerdydd ond pedair. Petryal mawr oedd y gyntaf, o tua 55 i 80 OC, llawer mwy na thir y castell heddiw, yn rhan o ffin ddeheuol grym Rhufain yn ystod y rhyfel yn erbyn y Silwriaid. Pan symudodd y ffin ymlaen, daeth dwy gaer lawer llai ar ochr ogleddol y safle yn ei lle, y naill ar ôl y llall.[[cite:ro-cardiff-wiki]]",
+    "Y bedwaredd oedd y gaer gerrig fawr o’r drydedd ganrif. Dilynai ei ffurf od afon Taf, a redai ar hyd ei hochr orllewinol, a’r adeg honno deuai’r môr yn llawer agosach, fel bod y gaer yn edrych yn syth allan dros yr harbwr. Mae’n debyg iddi gael ei dal hyd ddiwedd y bedwaredd ganrif o leiaf, er na ŵyr neb pryd y’i gadawyd o’r diwedd, ac nid oes arwydd bod neb yn byw ar y safle eto tan yr unfed ganrif ar ddeg.[[cite:ro-cardiff-wiki]]",
+    "## Wedi’i godi ar furiau Rhufeinig",
+    "Pan wthiodd y Normaniaid i dde Cymru, codent eu cestyll yn aml ar hen safleoedd Rhufeinig, a arbedai lawer iawn o lafur. Codwyd y castell yng Nghaerdydd y tu mewn i’r muriau Rhufeinig, naill ai gan Wiliam Goncwerwr tua 1081, ar ei ffordd yn ôl o Dyddewi, neu gan Robert Fitzhamon tua 1091.[[cite:ro-cardiff-wiki]] Y tu ôl i’r hen furiau hynny ymosododd y Cymry ar y castell sawl gwaith yn y ddeuddegfed ganrif, ac yn 1404 fe’i cipiwyd gan wŷr Owain Glyndŵr.[[cite:ro-cardiff-wiki]]",
+    "## Lloches yn y muriau",
+    "Gwasanaethodd y llinell Rufeinig bobl Caerdydd unwaith eto yn yr Ail Ryfel Byd. Codwyd llochesi rhag cyrchoedd awyr y tu mewn i furiau’r castell, gyda lle i hyd at 1,800 o bobl.[[cite:ro-cardiff-wiki]] Yn 1947 rhoddwyd y castell, gyda’i furiau Rhufeinig, i ddinas Caerdydd.[[cite:ro-cardiff-wiki]]",
+])
+
+ADD["Julius and Aaron"] = dict(en=[
+    "## Two names",
+    "Nothing is known of the two men but their deaths for the faith, yet their names say something. Aaron is a Hebrew name, very rare at that time among Jews and Christians alike, and may point to a family of Jewish descent. Julius was one of the commonest names among the soldiers at Caerleon.[[cite:ro-julius-wiki]] The fortress itself was busy in their century, though it fell out of use between about 287 and 296, when the core of the legion was moved to Richborough in Kent.[[cite:ro-julius-wiki]] Bede wrote that with them suffered ‘many others of both sexes throughout the land’.[[cite:ro-julius-wiki]]",
+    "## A church of the martyrs",
+    "Gildas seems to show that the martyrs were already honoured in his own day, and by the ninth century a chapel to them certainly stood near Caerleon.[[cite:ro-julius-wiki]] In the early twelfth century it passed to the new priory at Goldcliff, and by 1142 it was dedicated to Alban as well as to Julius and Aaron. Geoffrey of Monmouth and Gerald of Wales both wrote of the two martyrs too.[[cite:ro-julius-wiki]]",
+    "The historian Jeremy K. Knight judged that what Gildas tells of Julius and Aaron should be taken seriously, as the honest record of what he had received.[[cite:ro-julius-wiki]] Through Gildas, two citizens of Caerleon became the first named martyrs of Wales.",
+], cy=[
+    "## Dau enw",
+    "Ni wyddys dim am y ddau ŵr ond eu marw dros y ffydd, ac eto mae eu henwau’n dweud rhywbeth. Enw Hebraeg yw Aaron, prin iawn yr adeg honno ymhlith Iddewon a Christnogion fel ei gilydd, a gall gyfeirio at deulu o dras Iddewig. Julius oedd un o’r enwau mwyaf cyffredin ymhlith y milwyr yng Nghaerllion.[[cite:ro-julius-wiki]] Roedd y gaer ei hun yn brysur yn eu canrif hwy, er iddi fynd yn segur rhwng tua 287 a 296, pan symudwyd craidd y lleng i Richborough yng Nghaint.[[cite:ro-julius-wiki]] Ysgrifennodd Beda fod ‘llawer eraill o’r ddau ryw drwy’r wlad’ wedi dioddef gyda hwy.[[cite:ro-julius-wiki]]",
+    "## Eglwys y merthyron",
+    "Ymddengys fod Gildas yn dangos bod y merthyron eisoes yn cael eu hanrhydeddu yn ei oes ef, ac erbyn y nawfed ganrif yn sicr safai capel iddynt ger Caerllion.[[cite:ro-julius-wiki]] Yn gynnar yn y ddeuddegfed ganrif aeth i’r priordy newydd yn Goldcliff, ac erbyn 1142 roedd wedi’i gysegru i Alban yn ogystal ag i Julius ac Aaron. Ysgrifennodd Sieffre o Fynwy a Gerallt Gymro ill dau am y ddau ferthyr hefyd.[[cite:ro-julius-wiki]]",
+    "Barnai’r hanesydd Jeremy K. Knight y dylid cymryd yr hyn a ddywed Gildas am Julius ac Aaron o ddifrif, fel cofnod gonest o’r hyn a gafodd.[[cite:ro-julius-wiki]] Trwy Gildas, daeth dau ddinesydd o Gaerllion yn ferthyron enwog cyntaf Cymru.",
+])
+
+ADD["British bishops at Arles"] = dict(en=[
+    "## The council",
+    "The council met a year after the Edict of Milan had made the faith lawful. It was opened by Bishop Marinus of Arles on 1 August 314, while Bishop Chrestus of Syracuse had the emperor’s authority to set its business. It was the forerunner of the great Council of Nicaea, and Saint Augustine of Hippo called it a council of the whole Church.[[cite:ro-arles-wiki]]",
+    "Its decisions shaped the Church that the British bishops took home. Easter was to be kept on the same day throughout the world, rather than each church setting its own. At least three bishops were to take part in making a new bishop. And the teaching of the Donatists, who had split the Church in Africa, was condemned.[[cite:ro-arles-wiki]] Other canons told the clergy to live in the places they served, forbade the baptising again of those who had been baptised outside the Church, and removed any clergy proved to have handed over the holy books in the time of persecution. Christians were also to keep away from the races and the gladiator fights.[[cite:ro-arles-wiki]] For the three Britons it meant a long journey over the sea and down through Gaul to sit among the bishops of the West.",
+    "## The senior bishop",
+    "The list survives only in later copies, the oldest and best of them the Corbie Codex of the sixth or seventh century; another, the Toulouse codex, names his city simply as ‘Colonia’. The historian W. H. C. Frend noted that the priest and deacon came with Adelfius, which suggests that his was the senior see among the three.[[cite:ro-adelfius-wiki]] Adelfius’s name also appears among those who signed the council’s letter to Pope Sylvester.[[cite:ro-adelfius-wiki]]",
+    "In our own time Adelfius has come to life again on the stage, as a character in Oliver Myers’s play Aaron and Julia, set in Roman Caerleon.[[cite:ro-adelfius-wiki]]",
+], cy=[
+    "## Y cyngor",
+    "Cyfarfu’r cyngor flwyddyn wedi i Edict Milan wneud y ffydd yn gyfreithlon. Fe’i hagorwyd gan yr Esgob Marinus o Arles ar 1 Awst 314, tra oedd gan yr Esgob Chrestus o Syracuse awdurdod yr ymerawdwr i osod ei fusnes. Rhagflaenydd Cyngor mawr Nicaea ydoedd, a galwodd Awstin Sant o Hippo ef yn gyngor yr Eglwys gyfan.[[cite:ro-arles-wiki]]",
+    "Lluniodd ei benderfyniadau’r Eglwys a gludodd yr esgobion Prydeinig adref. Roedd y Pasg i’w gadw ar yr un diwrnod drwy’r byd, yn hytrach na bod pob eglwys yn gosod ei dyddiad ei hun. Roedd o leiaf dri esgob i gymryd rhan wrth wneud esgob newydd. A chondemniwyd dysgeidiaeth y Donatiaid, a oedd wedi hollti’r Eglwys yn Affrica.[[cite:ro-arles-wiki]] Dywedai canonau eraill wrth y clerigwyr am fyw yn y lleoedd a wasanaethent, gwaharddent ail-fedyddio’r rhai a fedyddiwyd y tu allan i’r Eglwys, a diswyddent unrhyw glerigwr y profwyd iddo drosglwyddo’r llyfrau sanctaidd yn amser yr erlid. Roedd Cristnogion hefyd i gadw draw o’r rasys ac o ymladdfeydd y gladiatoriaid.[[cite:ro-arles-wiki]] I’r tri Brython golygai daith hir dros y môr ac i lawr trwy Âl i eistedd ymhlith esgobion y Gorllewin.",
+    "## Yr esgob hynaf",
+    "Mae’r rhestr wedi goroesi mewn copïau diweddarach yn unig, a’r hynaf a’r gorau ohonynt yw Codecs Corbie o’r chweched neu’r seithfed ganrif; mae un arall, codecs Toulouse, yn enwi ei ddinas yn syml fel ‘Colonia’. Nododd yr hanesydd W. H. C. Frend fod yr offeiriad a’r diacon wedi dod gydag Adelfius, sy’n awgrymu mai ei esgobaeth ef oedd yr uchaf o’r tair.[[cite:ro-adelfius-wiki]] Mae enw Adelfius hefyd ymhlith y rhai a lofnododd lythyr y cyngor at y Pab Sylfester.[[cite:ro-adelfius-wiki]]",
+    "Yn ein hoes ni mae Adelfius wedi dod yn fyw eto ar y llwyfan, yn gymeriad yn nrama Oliver Myers, Aaron and Julia, a leolir yng Nghaerllion Rufeinig.[[cite:ro-adelfius-wiki]]",
+])
+
+ADD["Caer Gybi"] = dict(en=[
+    "## Herringbone walls",
+    "The walls of the fort are laid in a herringbone pattern, the stones set slanting in rows. The top of the great north-east tower may have been rebuilt in the Middle Ages, and a dig outside the north wall found a building joined to the north-west tower, built in the same way and probably Roman too.[[cite:ro-caergybi-wiki]]",
+    "Rome did not hold the fort for long. Both Caer Gybi and the watch tower on Holyhead Mountain were probably left in about 393, when their soldiers were sent away to face the revolt of Eugenius in Gaul.[[cite:ro-caergybi-wiki]] From then on, the coast of Môn was left to its own people to guard.",
+    "## The saint who would not be king",
+    "Cybi, the saint who made the fort his own, was born of a royal family in Cornwall. His father was Selyf, a warrior prince, and his mother was Saint Gwen, the sister of Saint Non, mother of Dewi.[[cite:ps-cybi-wiki]] He went on pilgrimage to Jerusalem, and when he came home to find his father dead and himself the king, he gently turned the throne down and travelled his land preaching instead, building churches at Duloe and Tregony.[[cite:ps-cybi-wiki]]",
+    "He crossed the Severn Sea to Wales with ten followers. There he founded Llangybi between Usk and Caerleon, and Llangybi in Llŷn beside the healing spring of Ffynnon Gybi, before Maelgwn Gwynedd gave him the fort at Holyhead.[[cite:ps-cybi-wiki]] He was a great friend of Saint Seiriol of Penmon, and he is said to have been at the synod of Llanddewi Brefi. He died on 8 November 555, and the monastery he founded inside the Roman walls made Holyhead one of the holy places of Môn.[[cite:ps-cybi-wiki,ps-seiriol]]",
+], cy=[
+    "## Muriau asgwrn pysgodyn",
+    "Gosodwyd muriau’r gaer ar batrwm asgwrn pysgodyn, y cerrig ar oledd mewn rhesi. Efallai i ben y tŵr gogledd-ddwyreiniol mawr gael ei ailgodi yn yr Oesoedd Canol, a chafodd cloddiad y tu allan i’r mur gogleddol adeilad wedi’i gysylltu â’r tŵr gogledd-orllewinol, wedi’i godi yn yr un modd ac yn Rufeinig hefyd yn ôl pob tebyg.[[cite:ro-caergybi-wiki]]",
+    "Ni ddaliodd Rhufain y gaer yn hir. Mae’n debyg i Gaer Gybi a’r tŵr gwylio ar Fynydd Twr gael eu gadael tua 393, pan anfonwyd eu milwyr i ffwrdd i wynebu gwrthryfel Eugenius yng Ngâl.[[cite:ro-caergybi-wiki]] O hynny ymlaen, gadawyd arfordir Môn i’w phobl ei hun ei warchod.",
+    "## Y sant na fynnai fod yn frenin",
+    "Ganwyd Cybi, y sant a wnaeth y gaer yn eiddo iddo, i deulu brenhinol yng Nghernyw. Ei dad oedd Selyf, tywysog rhyfelgar, a’i fam oedd Santes Gwen, chwaer Santes Non, mam Dewi.[[cite:ps-cybi-wiki]] Aeth ar bererindod i Jerwsalem, a phan ddaeth adref a chael bod ei dad wedi marw ac mai ef oedd y brenin, gwrthododd yr orsedd yn dyner a theithio’i wlad yn pregethu yn hytrach, gan godi eglwysi yn Duloe a Tregony.[[cite:ps-cybi-wiki]]",
+    "Croesodd Fôr Hafren i Gymru gyda deg o ddilynwyr. Yno sefydlodd Langybi rhwng Brynbuga a Chaerllion, a Llangybi yn Llŷn wrth ffynnon iachusol Ffynnon Gybi, cyn i Faelgwn Gwynedd roi’r gaer yng Nghaergybi iddo.[[cite:ps-cybi-wiki]] Roedd yn gyfaill mawr i Sant Seiriol o Benmon, a dywedir iddo fod yn synod Llanddewi Brefi. Bu farw ar 8 Tachwedd 555, a gwnaeth y fynachlog a sefydlodd y tu mewn i’r muriau Rhufeinig Gaergybi yn un o leoedd sanctaidd Môn.[[cite:ps-cybi-wiki,ps-seiriol]]",
+])
+
+ADD["The Déisi in Dyfed"] = dict(en=[
+    "## A people of Munster",
+    "In Ireland the Déisi were a people of the south. One branch of them, the Déisi Muman, ruled a kingdom covering what is now County Waterford and South Tipperary.[[cite:ro-deisi-wiki]] The Irish tale begins with their wanderings: it tells of a sept called the Dál Fiachach Suighe, driven from Tara by their own kinsman, the high king Cormac mac Airt.[[cite:ro-deisi-wiki]]",
+    "In Roman times, many of the Déisi are recorded as settling along the western coasts of Britain, in the lands later called Wales, Cornwall and Devon.[[cite:ro-deisi-wiki]] The scholar Eoin MacNeill noticed that some early names in the family trees of the kings of Munster are carved in ogham in the Déisi country of Waterford, among them Nia Segamain.[[cite:ro-deisi-wiki]]",
+    "## The Protector",
+    "The word Protector on the stone at Castell Dwyran may be a Roman title of honour, given to an ancestor of the king and handed down in his family into the sixth century.[[cite:ro-vortipor-wiki]] Vortiporius ruled a land much like the modern counties of Pembrokeshire and Carmarthenshire, and his stone stood by the church next to a meadow still known as Parc yr Eglwys.[[cite:ro-vortipor-wiki]]",
+], cy=[
+    "## Pobl o Fumu",
+    "Yn Iwerddon pobl o’r de oedd y Déisi. Roedd un gangen ohonynt, y Déisi Muman, yn rheoli teyrnas a gwmpasai’r hyn sydd heddiw’n Swydd Waterford a De Tipperary.[[cite:ro-deisi-wiki]] Mae’r hanes Gwyddelig yn dechrau â’u crwydro: mae’n sôn am lwyth o’r enw’r Dál Fiachach Suighe, a yrrwyd o Tara gan eu perthynas eu hunain, yr uchel frenin Cormac mac Airt.[[cite:ro-deisi-wiki]]",
+    "Yn oes y Rhufeiniaid, cofnodir i lawer o’r Déisi ymsefydlu ar hyd arfordiroedd gorllewinol Prydain, yn y tiroedd a elwid yn ddiweddarach yn Gymru, Cernyw a Dyfnaint.[[cite:ro-deisi-wiki]] Sylwodd yr ysgolhaig Eoin MacNeill fod rhai enwau cynnar yn achau brenhinoedd Mumu wedi’u cerfio mewn ogam yng ngwlad y Déisi yn Waterford, yn eu plith Nia Segamain.[[cite:ro-deisi-wiki]]",
+    "## Yr Amddiffynnydd",
+    "Efallai fod y gair Protector ar y garreg yng Nghastell Dwyran yn deitl anrhydedd Rhufeinig, a roddwyd i un o hynafiaid y brenin ac a drosglwyddwyd yn ei deulu hyd y chweched ganrif.[[cite:ro-vortipor-wiki]] Rheolai Gwerthefyr wlad debyg iawn i siroedd modern Penfro a Chaerfyrddin, a safai ei garreg wrth yr eglwys ger dôl a elwir hyd heddiw yn Barc yr Eglwys.[[cite:ro-vortipor-wiki]]",
+])
+
+ADD["Macsen Wledig"] = dict(en=[
+    "## Soldier of Britain",
+    "Britain was not new to Maximus. In his youth he served in Britain in the army of Theodosius the Elder, alongside the future emperor Theodosius, and in 373 he served under Count Theodosius in Africa.[[cite:ro-maximus-wiki]] The Pillar of Eliseg even names a daughter of his, Sevira, and he appears in the lists of the Fifteen Tribes of Wales.[[cite:ro-maximus-wiki]]",
+    "In recent years archaeologists have found a Roman fort, never recorded before, near Frenni Fawr in the west of Wales, with pottery, roof tiles and coins of the late fourth century. The country around it appears in the medieval stories of Macsen.[[cite:ro-maximus-wiki]]",
+], cy=[
+    "## Milwr Prydain",
+    "Nid oedd Prydain yn newydd i Facsen. Yn ei ieuenctid gwasanaethodd ym Mhrydain ym myddin Theodosius yr Hynaf, ochr yn ochr â’r darpar ymerawdwr Theodosius, ac yn 373 gwasanaethodd dan y Cownt Theodosius yn Affrica.[[cite:ro-maximus-wiki]] Mae Colofn Eliseg hyd yn oed yn enwi merch iddo, Sevira, ac mae’n ymddangos yn rhestrau Pymtheg Llwyth Cymru.[[cite:ro-maximus-wiki]]",
+    "Yn y blynyddoedd diwethaf mae archaeolegwyr wedi dod o hyd i gaer Rufeinig, na chofnodwyd erioed o’r blaen, ger Frenni Fawr yng ngorllewin Cymru, gyda chrochenwaith, teils to a darnau arian o ddiwedd y bedwaredd ganrif. Mae’r wlad o’i chwmpas yn ymddangos yn straeon canoloesol Macsen.[[cite:ro-maximus-wiki]]",
+])
+
+ADD["Patrick taken by Irish raiders"] = dict(en=[
+    "## The fort of Coelbren",
+    "The Roman fort beside Banwen was dug in 1904 and 1905 by Colonel W. Ll. Morgan, who named it Coelbren Fort after the nearby village. The marching camp, the fort and a stretch of the Roman road are all scheduled monuments today.[[cite:ro-banwen-wiki]] The historian J. B. Bury, in his life of Saint Patrick, also named Banwen as Patrick’s probable birthplace.[[cite:ro-banwen-wiki]]",
+], cy=[
+    "## Caer y Coelbren",
+    "Cloddiwyd y gaer Rufeinig ger Banwen yn 1904 a 1905 gan y Cyrnol W. Ll. Morgan, a’i henwodd yn Gaer Coelbren ar ôl y pentref cyfagos. Mae’r gwersyll ymdeithio, y gaer a darn o’r ffordd Rufeinig i gyd yn henebion cofrestredig heddiw.[[cite:ro-banwen-wiki]] Enwodd yr hanesydd J. B. Bury hefyd, yn ei fywgraffiad o Sant Padrig, Fanwen fel man geni tebygol Padrig.[[cite:ro-banwen-wiki]]",
 ])
