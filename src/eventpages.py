@@ -122,7 +122,7 @@ def event_page(i, ev):
         meta.append(f'<a href="place-{place["id"]}.html">{bi(place["en"], place["cy"])}</a>')
     meta.append(f'<a href="timeline.html#ev-{i}">{bi("On the timeline", "Ar y llinell amser")}</a>')
     if ev[0] in EVID.EARLY:  # how we know (src/evidence.py)
-        meta.append(EVID.tag(EVID.event_kind(ev), bi))
+        meta.append(EVID.tag(EVID.event_kind(ev), bi, EVID.event_src(ev)))
     top = '<div class="person-meta">' + "".join(meta) + "</div>"
 
     # a picture: the place's photo, else the first person's
