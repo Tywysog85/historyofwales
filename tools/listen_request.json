@@ -8,7 +8,7 @@
   "id": "welsh-names",
   "sections": 3,
   "voices": [
-   "azure:en-GB-AdaMultilingualNeural+ipa"
+   "azure:en-GB-AdaMultilingualNeural+slow"
   ],
   "text": {
    "title": "Welsh names, read aloud",
@@ -524,6 +524,15 @@
   "place-hendygwyn",
   "place-mathrafal",
   "place-margam",
-  "place-carewcross"
+  "place-carewcross",
+  "place-cardigan",
+  "place-cilmeri",
+  "place-chepstow",
+  "place-tintern",
+  "place-strataflorida",
+  "place-dinefwr",
+  "place-dolbadarn",
+  "place-ybere",
+  "place-caerffili"
  ]
 }
