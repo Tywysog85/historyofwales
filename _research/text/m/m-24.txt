@@ -1,1 +1,0 @@
-=== RAW: https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gwaith%20Sion%20Cent/Yn%20Ymofyn%20yr%20Hen%20Wyr%20Gynt saved

@@ -1,1 +1,0 @@
-=== RAW: https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Moliant%20Syr%20Hywel%20y%20Fwyall saved
