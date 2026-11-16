@@ -119,3 +119,80 @@ def mark(text, cy_words, wrap, wide=False):
         last = b
     out.append(text[last:])
     return "".join(out)
+
+
+# ---- Welsh sounds written out (the "+ipa" voice): each Welsh name given to the voice as IPA, so the voice need not guess
+# Welsh spelling is regular: ll, dd, ch, f/ff, w, y and the stress on the last syllable but one follow fixed rules.
+_CONS = [("ngh", "ŋ̊"), ("mh", "m̥"), ("nh", "n̥"), ("ll", "ɬ"), ("ch", "χ"), ("dd", "ð"), ("ff", "f"), ("ph", "f"), ("th", "θ"),
+         ("rh", "r̥"), ("ng", "ŋ"), ("ts", "tʃ"), ("b", "b"), ("c", "k"), ("d", "d"), ("f", "v"), ("g", "ɡ"), ("h", "h"), ("j", "dʒ"),
+         ("l", "l"), ("m", "m"), ("n", "n"), ("p", "p"), ("r", "r"), ("s", "s"), ("t", "t"), ("k", "k"), ("v", "v"), ("z", "z"), ("x", "ks")]
+_DIPH = [("ae", "aɪ"), ("ai", "aɪ"), ("au", "aɪ"), ("aw", "aʊ"), ("ei", "əɪ"), ("eu", "əɪ"), ("ey", "əɪ"), ("ew", "ɛʊ"), ("iw", "ɪʊ"),
+         ("oe", "ɔɪ"), ("oi", "ɔɪ"), ("ou", "ɔɪ"), ("ow", "ɔʊ"), ("yw", "əʊ"), ("uw", "ɪʊ")]
+_VOW = {"a": "a", "e": "ɛ", "i": "ɪ", "o": "ɔ", "u": "ɪ", "w": "ʊ", "y": "Y", "â": "ɑː", "ê": "eː", "î": "iː", "ô": "oː", "û": "iː",
+        "ŵ": "uː", "ŷ": "iː", "á": "a", "é": "ɛ", "ï": "ɪ", "ë": "ɛ", "ö": "ɔ"}
+_LONG = {"a": "ɑː", "ɛ": "eː", "ɪ": "iː", "ɔ": "oː", "ʊ": "uː", "Y": "iː"}
+VOWELS = "aeiouwyâêîôûŵŷáéïëö"
+FINAL_STRESS = {"cymraeg", "caerdydd", "glyndŵr", "llanrwst", "llandaf", "pontypridd"}
+
+
+def ipa_word(word):
+    """One Welsh word in IPA (for <phoneme alphabet="ipa">), with the stress marked. Returns None for a word it can't read."""
+    w = word.lower().replace("’", "").replace("'", "")
+    if not w or not re.fullmatch(f"[a-z{VOWELS[5:]}]+", w):
+        return None
+    if w in ("y", "yr"):
+        return "ər" if w == "yr" else "ə"
+    w = w.replace("nn", "n").replace("rr", "r")
+    units, i = [], 0  # units: (kind, sound), kind "C" or "V"
+    while i < len(w):
+        rest, prev_v = w[i:], bool(units) and units[-1][0] == "V"
+        nxt = w[i + 1] if i + 1 < len(w) else ""
+        if rest.startswith("si") and len(rest) > 2 and rest[2] in VOWELS:          # siop, Siân: sh
+            units.append(("C", "ʃ")); i += 2; continue
+        if w[i] == "w" and rest != "wy" and nxt and nxt in VOWELS:
+            units.append(("C", "w")); i += 1; continue                            # Gwynedd, Dolwyddelan: a w sound
+        first = not any(kind == "V" for kind, _ in units)
+        if w[i] == "i" and nxt and nxt in "aeouwy" and not rest.startswith("iw") and (prev_v or not units or not first) \
+                and not (units and units[-1][1] == "ɬ"):
+            units.append(("C", "j")); i += 1; continue                            # Iolo, Taliesin: a y sound
+        if rest == "wy":
+            units.append(("V", "ʊɪ")); i += 2; continue                           # Conwy, Deganwy
+        d = next(((g, s) for g, s in _DIPH if rest.startswith(g) and not (g[1] in "wi" and len(rest) > 2 and rest[2] in VOWELS)), None)
+        if d:
+            units.append(("V", d[1])); i += len(d[0]); continue
+        if w[i] in _VOW:
+            units.append(("V", _VOW[w[i]])); i += 1; continue
+        c = next(((g, s) for g, s in _CONS if rest.startswith(g)), None)
+        if not c:
+            return None
+        units.append(("C", c[1])); i += len(c[0])
+    vs = [k for k, (kind, _) in enumerate(units) if kind == "V"]
+    if not vs:
+        return None
+    # y: "ə" in every syllable but the last, where it is a clear "i"
+    for k in vs:
+        if units[k][1] == "Y":
+            units[k] = ("V", "ɪ" if k == vs[-1] else "ə")
+    if len(vs) == 1:  # one syllable: a vowel before one soft consonant, or at the end, is long (tad, Môn, Rhys)
+        k = vs[0]; after = [s for kind, s in units[k + 1:]]
+        if units[k][1] in _LONG and (not after or (len(after) == 1 and after[0] in ("b", "d", "ɡ", "v", "ð", "θ", "χ", "s", "f", "r", "l", "n"))):
+            units[k] = ("V", _LONG[units[k][1]])
+        return "".join(s for _, s in units)
+    stress = vs[-1] if w in FINAL_STRESS else vs[-2]
+    cons = 0  # the consonants just before the stressed vowel; one opens its syllable, or two when the second is r, l, w or y
+    while stress - cons - 1 >= 0 and units[stress - cons - 1][0] == "C":
+        cons += 1
+    take = min(cons, 1)
+    if cons >= 2 and units[stress - 1][1] in ("r", "l", "w", "j") and units[stress - 2][1] in ("b", "d", "ɡ", "k", "p", "t", "v", "f", "θ", "χ"):
+        take = 2
+        if cons >= 3 and units[stress - 3][1] == "s" and units[stress - 2][1] in ("t", "k", "p"):
+            take = 3
+    elif cons >= 2 and units[stress - 2][1] == "s" and units[stress - 1][1] in ("t", "k", "p"):
+        take = 2
+    start = stress - take
+    return "".join(("ˈ" if k == start else "") + s for k, (_, s) in enumerate(units))
+
+
+def ipa_run(run):
+    """A run of Welsh words (already XML-escaped) with each word it can read wrapped in an IPA <phoneme>."""
+    return WORD.sub(lambda m: (f'<phoneme alphabet="ipa" ph="{p}">{m.group(0)}</phoneme>' if (p := ipa_word(m.group(0))) else m.group(0)), run)
