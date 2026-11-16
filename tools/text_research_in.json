@@ -1,39 +1,29 @@
 {
  "branch": "claude/project-thread-qgws5g",
- "out": "_research/glyn2",
+ "out": "_research/glyn3",
  "items": [
   {
    "key": "person:rhydderch-ab-ieuan-llwyd",
-   "wiki": "",
+   "wiki": "White Book of Rhydderch",
    "urls": [
-    "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Rhydderch+Ieuan+Llwyd&format=json&srlimit=8",
-    "https://cy.wikipedia.org/w/api.php?action=query&list=search&srsearch=Rhydderch+ab+Ieuan+Llwyd&format=json&srlimit=8",
-    "https://biography.wales/article/s-RHYD-ABI-1325",
-    "https://biography.wales/article/s-RHYD-ABI-1350",
-    "https://biography.wales/article/s-RHYD-IEU-1325"
+    "https://en.wikipedia.org/wiki/Ieuan_ap_Rhydderch_ab_Ieuan_Llwyd",
+    "https://en.wikipedia.org/wiki/David_Hanmer",
+    "https://cy.wikipedia.org/wiki/Llyfr_Gwyn_Rhydderch",
+    "https://cy.wikipedia.org/wiki/Llywelyn_Fychan_ap_Llywelyn_Goch_ap_Llywelyn_Gaplan",
+    "https://cy.wikipedia.org/wiki/Ieuan_ap_Rhydderch"
    ]
   },
   {
    "key": "person:hywel-fychan",
-   "wiki": "",
+   "wiki": "Red Book of Hergest",
    "urls": [
-    "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Hywel+Fychan+Red+Book+Hergest+scribe&format=json&srlimit=8",
-    "https://cy.wikipedia.org/w/api.php?action=query&list=search&srsearch=Hywel+Fychan+ap+Hywel+Goch&format=json&srlimit=8",
-    "https://biography.wales/article/s-HYWE-FYC-1380",
-    "https://biography.wales/article/s-HYWE-APH-1380"
-   ]
-  },
-  {
-   "key": "person:hopcyn-ap-tomos",
-   "wiki": "",
-   "urls": [
-    "https://biography.wales/article/s-HOPC-APT-1330",
-    "https://biography.wales/article/s-HOPC-APT-1340",
-    "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Hopcyn+ap+Tomas+Ynysforgan&format=json&srlimit=8"
+    "https://en.wikipedia.org/wiki/Englynion_y_Clywaid",
+    "https://cy.wikipedia.org/wiki/Llyfr_Coch_Hergest",
+    "https://cy.wikipedia.org/wiki/Llyfr_Coch_Talgarth"
    ]
   }
  ],
- "wiki_chars": 12000,
- "page_chars": 9000,
+ "wiki_chars": 14000,
+ "page_chars": 7000,
  "redo": true
 }
