@@ -1,21 +1,13 @@
 {
  "branch": "claude/project-thread-0q2gx5",
- "out": "_research/text/ms2",
+ "out": "_research/text/ms3",
  "items": [
-  {
-   "key": "juv",
-   "raw": [
-    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Juvencus%20cryptogram.jpg",
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Cyfeilliog",
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Cambridge%20Juvencus"
-   ]
-  },
   {
    "key": "mart",
    "raw": [
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Martianus%20Capella%20De%20nuptiis%20manuscript",
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Martianus%20Capella%20miniature",
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Martianus%20Capella"
+    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Martianus%20Capella,%20Cosmography.jpg",
+    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Martianus%20Capella,%20Musica.jpg",
+    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Martianus%20Capella%20grammaire%202.jpg"
    ]
   }
  ]
