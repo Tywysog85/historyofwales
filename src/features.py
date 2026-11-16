@@ -390,6 +390,14 @@ assert sorted(_ids) == sorted(_LBY), (sorted(set(_LBY) - set(_ids)), sorted(set(
 LEGEND_GROUPS = [dict(g, items=[_LBY[i] for i in g["ids"]]) for g in _L2.GROUPS]
 LEGENDS = [_LBY[i] for i in _ids]
 LEGENDS_HOME = [_LBY[i] for i in ("dragons", "gelert", "cantre", "llynyfan")]
+# fuller legend pages (src/legend_rich.py): more of the tale, and the history behind it as headed sections with sources
+import legend_rich as _LR
+for _i, _r in _LR.RICH.items():
+    _x = _LBY[_i]
+    assert len(_r.get("addEn", [])) == len(_r.get("addCy", [])) and len(_r["hEn"]) == len(_r["hCy"]), _i
+    _x["pEn"], _x["pCy"] = list(_x["pEn"]) + list(_r.get("addEn", [])), list(_x["pCy"]) + list(_r.get("addCy", []))
+    _x["hRichEn"], _x["hRichCy"] = list(_r["hEn"]), list(_r["hCy"])
+    _x["hEn"], _x["hCy"] = (__import__("re").sub(r"\[\[cite:[^\]]+\]\]", "", _r[k][0]) for k in ("hEn", "hCy"))  # short plain version for anywhere else
 _arthur = dict(_P.ARTHUR, pEn=_P.ARTHUR["pEn"] + _ar["pEn"] + _P.ARTHUR["endEn"], pCy=_P.ARTHUR["pCy"] + _ar["pCy"] + _P.ARTHUR["endCy"])
 for _s in STORIES:
     if _s["id"] == "language":
