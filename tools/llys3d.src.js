@@ -24,6 +24,8 @@ import { softlight } from "./softlight.js";
 import { fireLoop } from "./firesound.js";
 import { flames } from "./flame.js";
 import { harp } from "./harp.js";
+import { pushWall } from "./pushwall.js";
+import { dragPanel } from "./panelmove.js";
 
 // where you stand [x, z] and where you look [x, y, z] at each stop (ids match STOPS in src/llys.py)
 const STOPS = {
@@ -743,7 +745,8 @@ export async function start(host, D) {
     const sh = new THREE.BoxGeometry(2.2, .08, .08); sh.translate(2.3, .55, .35); add(sh, M.oak, cm.clone()); const sh2 = sh.clone(); sh2.translate(0, 0, -.7); add(sh2, M.oak, cm.clone()); posts.push([20, 6, 1.5]); }
   box(1, .7, 1, M.stone, 37.5, .35, 4.5, .1, 1);
   function wattle(pts, h = 1.1) { for (let i = 0; i < pts.length - 1; i++) { const [a, b] = [pts[i], pts[i + 1]]; const L = Math.hypot(b[0] - a[0], b[1] - a[1]); const g = new THREE.BoxGeometry(L, h, .08); g.translate(L / 2, h / 2, 0); const uv = g.attributes.uv; for (let k = 0; k < uv.count; k++) uv.setXY(k, uv.getX(k) * L * 2, uv.getY(k) * h); add(g, M.wattle, mtx(a[0], 0, a[1], -Math.atan2(b[1] - a[1], b[0] - a[0]))); walls.push([a[0], a[1], b[0], b[1], .06]); for (let s = 0; s <= L; s += .6) cyl(.035, .035, h + .15, M.oak, a[0] + (b[0] - a[0]) * s / L, (h + .15) / 2, a[1] + (b[1] - a[1]) * s / L, 5); } }
-  wattle([[30.2, 18], [30.2, 22.5], [36, 22.5], [36, 18.2]]);
+  wattle([[32.5, 22.5], [30.2, 22.5], [30.2, 18]]); wattle([[36, 18.2], [36, 22.5], [33.7, 22.5]]);   // with a gap for the hurdle gate, so you can walk in
+  { const g = new THREE.BoxGeometry(1.15, 1.0, .06); g.translate(.58, .5, 0); add(g, M.wattle, mtx(33.7, 0, 22.5, 1.9)); }   // the gate, swung open into the pen
   wattle([[-36, 18], [-36, 26], [-30, 26]], .95);
 
   // a few cottages of the maerdref, the court's own township, outside the walls; trees and hedges in the fields
@@ -1254,9 +1257,7 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     const r = .32;
     for (let k = 0; k < 2; k++) {
       for (const [x1, z1, x2, z2, ht] of walls) {
-        const vx = x2 - x1, vz = z2 - z1, L2 = vx * vx + vz * vz || 1e-6; const t = clamp(((nx - x1) * vx + (nz - z1) * vz) / L2, 0, 1);
-        const px = x1 + vx * t, pz = z1 + vz * t, ddx = nx - px, ddz = nz - pz, d = Math.hypot(ddx, ddz), min = r + ht;
-        if (d < min && d > 1e-6) { nx = px + ddx / d * min; nz = pz + ddz / d * min; }
+        const o = pushWall(nx, nz, x1, z1, x2, z2, ht, r); if (o) [nx, nz] = o;
       }
       for (const [px, pz, pr] of posts) { const ddx = nx - px, ddz = nz - pz, d = Math.hypot(ddx, ddz), min = r + pr; if (d < min && d > 1e-6) { nx = px + ddx / d * min; nz = pz + ddz / d * min; } }
     }
@@ -1348,7 +1349,8 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   ui.innerHTML = '<div class="ll-panel" hidden><p class="ll-n"></p><h2 tabindex="-1"></h2><div class="ll-txt"></div><p class="ll-src"></p><div class="ll-btns">' +
     '<button type="button" class="btn" data-k="prev">← ' + esc(T(D.ui.prev)) + '</button><button type="button" class="btn solid" data-k="next">' + esc(T(D.ui.next)) + ' →</button>' +
-    '<button type="button" class="ll-x" data-k="close" aria-label="' + esc(T(D.ui.close)) + '">×</button></div></div>' +
+    '</div><span class="ll-grip" title="' + esc(T(D.ui.move)) + '"></span><button type="button" class="ll-hide" data-k="hide">' + esc(T(D.ui.hide)) + ' ▾</button></div>' +
+    '<button type="button" class="ll-tab" data-k="show" hidden></button>' +
     '<div class="ll-bar"><button type="button" class="btn solid" data-k="tour">' + esc(T(D.ui.tour)) + ' →</button>' +
     '<button type="button" class="btn" data-k="snd" aria-pressed="' + soundOn + '"></button>' +
     '<button type="button" class="btn" data-k="fs">' + esc(T(D.ui.fs)) + '</button><span class="ll-help">' + esc(T(coarse ? D.ui.helpTouch : D.ui.help)) + "</span></div>" +
@@ -1358,11 +1360,14 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
   const panel = ui.querySelector(".ll-panel"), stick = ui.querySelector(".ll-stick"), knob = stick.querySelector("i"), fade = ui.querySelector(".ll-fade"), sndB = ui.querySelector('[data-k="snd"]');
   const setSndLabel = () => { sndB.textContent = (soundOn ? "♪ " : "") + T(soundOn ? D.ui.soundOff : D.ui.soundOn); sndB.setAttribute("aria-pressed", soundOn); };
   setSndLabel();
-  let cur = -1, dismissed = -1, fly = null;
+  let cur = -1, dismissed = -1, fly = null, mini = false;   // mini: the text box hidden to a small tab (Ifan)
+  const tab = ui.querySelector(".ll-tab");
+  dragPanel(panel, [panel.querySelector(".ll-grip"), panel.querySelector(".ll-n")], host);
 
   function showStop(i) {
     cur = i; const s = stops[i];
-    panel.hidden = false; panel.scrollTop = 0;
+    panel.hidden = mini; tab.hidden = !mini; panel.scrollTop = 0;
+    tab.textContent = "▴ " + T(D.ui.show) + " · " + T(D.ui.stop).replace("{n}", i + 1).replace("{of}", stops.length);
     panel.querySelector(".ll-n").textContent = T(D.ui.stop).replace("{n}", i + 1).replace("{of}", stops.length);
     panel.querySelector("h2").textContent = T(s.t);
     panel.querySelector(".ll-txt").innerHTML = T(s.p).map((p) => "<p>" + esc(p) + "</p>").join("");
@@ -1388,7 +1393,8 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     const k = b.dataset.k;
     if (k === "tour" || k === "next") goStop(cur + 1);
     else if (k === "prev") goStop(cur - 1);
-    else if (k === "close") { panel.hidden = true; dismissed = cur; canvas.focus({ preventScroll: true }); }
+    else if (k === "hide") { mini = true; panel.hidden = true; tab.hidden = cur < 0; dismissed = cur; tab.focus({ preventScroll: true }); }
+    else if (k === "show") { mini = false; tab.hidden = true; panel.hidden = false; panel.querySelector("h2").focus({ preventScroll: true }); }
     else if (k === "snd") { soundOn = !soundOn; setSndLabel(); if (soundOn) { if (!AC) startSound(); else AC.resume(); } else if (AC) AC.suspend(); }
     else if (k === "fs") { const fs = document.fullscreenElement; if (fs) document.exitFullscreen(); else if (host.requestFullscreen) host.requestFullscreen().catch(() => {}); }
   });
@@ -1564,7 +1570,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
   camera.position.y = 0;
   canvas.focus({ preventScroll: true });
   if (soundOn) startSound();
-  const api = { dem, ground, folk: FOLK, soft, goStop: (i, inst) => goStop(i, inst), renderer, me, view: (x, y, z, lx, ly, lz, fov) => { panel.hidden = true; me.fov = fov || 0; snapF = true; fly = null; me.x = x; me.z = z; me.hy = y; camera.position.y = y; me.yaw = look.yaw = Math.atan2(-(lx - x), -(lz - z)); me.pitch = look.pitch = Math.atan2(ly - y, Math.hypot(lx - x, lz - z)); } };
+  const api = { dbg: { walls, posts, bump: (x, z) => bump(x, z), floor: ground }, dem, ground, folk: FOLK, soft, goStop: (i, inst) => goStop(i, inst), renderer, me, view: (x, y, z, lx, ly, lz, fov) => { panel.hidden = true; me.fov = fov || 0; snapF = true; fly = null; me.x = x; me.z = z; me.hy = y; camera.position.y = y; me.yaw = look.yaw = Math.atan2(-(lx - x), -(lz - z)); me.pitch = look.pitch = Math.atan2(ly - y, Math.hypot(lx - x, lz - z)); } };
   requestAnimationFrame(frame); setTimeout(() => goStop(0), 300);
   window.LLYS3D = api;
   return api;

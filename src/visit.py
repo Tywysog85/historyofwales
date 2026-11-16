@@ -204,6 +204,8 @@ VISIT = {
     "fishguard": V("land", "", "", "open", note=("A memorial stone stands on the headland, on the Pembrokeshire Coast Path.", "Saif carreg goffa ar y pentir, ar Lwybr Arfordir Penfro.")),
     "pontcysyllte": V("town", "", "", "open", note=("Free to walk across on the towpath; boats cross it too.", "Am ddim i’w groesi ar y llwybr tynnu; mae cychod yn ei groesi hefyd.")),
     "merthyr": V("town", "", "", "open"),
+    "penrhyn-quarry": V("private", "", "", "outside", note=("The quarry is still worked and is not open to wander in. See it from the roads above Bethesda; the Great Strike memorial is at Jerusalem Chapel in the town.", "Mae’r chwarel yn dal i weithio ac nid yw’n agored i grwydro ynddi. Gwelwch hi o’r ffyrdd uwchben Bethesda; mae cofeb y Streic Fawr wrth Gapel Jerusalem yn y dref.")),
+    "llechwedd": V(("Llechwedd", "Llechwedd"), "https://www.llechwedd.co.uk/", "", "ticket", note=("Underground tours of the slate mine; check opening times before you go.", "Teithiau dan ddaear yn y gloddfa lechi; gwiriwch yr amseroedd agor cyn mynd.")),
     "dinorwig": V("amg", "https://museum.wales/slate/", "", "free", note=("The National Slate Museum at Llanberis is closed for redevelopment: check before you go.", "Mae Amgueddfa Lechi Cymru yn Llanberis ar gau i’w hailddatblygu: gwiriwch cyn mynd.")),
     "celyn": V("town", "", "", "open", note=("The memorial chapel stands on the shore of Llyn Celyn beside the A4212.", "Saif y capel coffa ar lan Llyn Celyn wrth ymyl yr A4212.")),
     "aberfan": V("town", "", "", "open", note=("The memorial garden and the cemetery are in the village. Please visit quietly.", "Mae’r ardd goffa a’r fynwent yn y pentref. Ymwelwch yn dawel, os gwelwch yn dda.")),

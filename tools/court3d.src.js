@@ -35,6 +35,8 @@ import { softlight } from "./softlight.js";
 import { fireLoop } from "./firesound.js";
 import { flames } from "./flame.js";
 import { harp } from "./harp.js";
+import { pushWall } from "./pushwall.js";
+import { dragPanel } from "./panelmove.js";
 
 export function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 export const smooth = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -512,6 +514,61 @@ if (diffuseColor.a < alphaTest) discard;`);
     let fk = 1; anim.push((t) => { fk += ((1 + Math.sin(t * 7.3) * .07 + Math.sin(t * 13.1 + 1) * .05 + (Math.random() - .5) * .14) - fk) * .35; L.intensity = power * fk; });   // flicker, smoothed so it breathes rather than strobes
     return L;
   }
+  // a house of the township that you can walk into (Ifan: "make it so every building can be walked into"): walls of
+  // limewashed rubble or daub round a floor of rushes laid level on the slope, the door open in the middle of the front
+  // (local +z), a hearth on the floor with its pot, a bed of straw, a bench and a chest. Turned ry like block().
+  // o: w, d (outside), h (eaves above the floor), mat (walls), roofMat, posts (oak corner posts), smoke (chance), ghs
+  const homes = [];   // the footprints of the cottages so far, so that no two stand in each other or on a wall
+  const corners = ([x, z, ry, hw, hd]) => [[-hw, -hd], [hw, -hd], [hw, hd], [-hw, hd]].map(([a, b]) => along(x, z, ry, a, b));
+  function overlaps(A, B) {   // two turned rectangles, by their separating axes
+    const ca = corners(A), cb = corners(B);
+    for (const ry of [A[2], B[2]]) for (const [ux, uz] of [[Math.cos(ry), -Math.sin(ry)], [Math.sin(ry), Math.cos(ry)]]) {
+      const pa = ca.map(([px, pz]) => px * ux + pz * uz), pb = cb.map(([px, pz]) => px * ux + pz * uz);
+      if (Math.max(...pa) < Math.min(...pb) || Math.max(...pb) < Math.min(...pa)) return false;
+    }
+    return true;
+  }
+  function cottage(x, z, ry, o = {}) {
+    const w = o.w || 7, d = o.d || 4.5, h = o.h || 2.1, t = .5, mat = o.mat || M.lime, P = (a, b) => along(x, z, ry, a, b);
+    // room round it, and in front of its door; a house that would stand in another or across a wall is left out
+    { const [fx, fz] = P(0, .9), fp = [fx, fz, ry, w / 2 + .7, d / 2 + 1.6];
+      if (homes.some((hm) => overlaps(hm, fp))) return false;
+      const inFp = (px, pz) => { const dx = px - fx, dz = pz - fz, a = dx * Math.cos(ry) - dz * Math.sin(ry), b = dx * Math.sin(ry) + dz * Math.cos(ry); return Math.abs(a) < fp[3] && Math.abs(b) < fp[4]; };
+      for (const [x1, z1, x2, z2] of walls) { const L = Math.hypot(x2 - x1, z2 - z1), n = Math.max(1, Math.ceil(L / .5)); for (let i = 0; i <= n; i++) if (inFp(x1 + (x2 - x1) * i / n, z1 + (z2 - z1) * i / n)) return false; }
+      homes.push(fp); }
+    const cs = [[-w / 2, -d / 2], [w / 2, -d / 2], [w / 2, d / 2], [-w / 2, d / 2], [0, 0]].map(([a, b]) => { const [px, pz] = P(a, b); return ground(px, pz); });
+    const lo = Math.min(...cs) - .25, fy = Math.max(...cs) + .08, top = fy + h;
+    // the walls, as boxes gathered by material, and what you bump into
+    const wall = (a1, b1, a2, b2, y0, y1) => { const [x1, z1] = P(a1, b1), [x2, z2] = P(a2, b2), L = Math.hypot(x2 - x1, z2 - z1); bblock(L, y1 - y0, t, mat, (x1 + x2) / 2, (y0 + y1) / 2, (z1 + z2) / 2, -Math.atan2(z2 - z1, x2 - x1)); return [x1, z1, x2, z2]; };
+    const solid = (a1, b1, a2, b2) => walls.push([...wall(a1, b1, a2, b2, lo, top), t / 2, lo, top]);
+    const ha = w / 2 - t / 2, hb = d / 2 - t / 2, dw = .5;   // dw: half the door's width
+    solid(-ha - t / 2, -hb, ha + t / 2, -hb); solid(-ha, -hb, -ha, hb); solid(ha, -hb, ha, hb);
+    solid(-ha - t / 2, hb, -dw, hb); solid(dw, hb, ha + t / 2, hb); wall(-dw, hb, dw, hb, fy + 1.8, top);   // the front, with the door
+    if (o.posts) [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(([i, k]) => { const [px, pz] = P(i * (w / 2 - .05), k * (d / 2 - .05)); bblock(.24, top - lo, .24, M.oak, px, (lo + top) / 2, pz, ry); });
+    roof(x, z, w, d, top, o.rh || 2.4, o.roofMat || M.thatch, ry, .5, mat, .35);
+    // the floor: a plinth of rubble where the ground falls away, rushes on top, level so you can walk on it
+    { const [px, pz] = P(0, 0); bblock(w - .1, fy - lo, d - .1, M.stone, px, (lo + fy) / 2 - .01, pz, ry); bblock(w - 2 * t, .03, d - 2 * t, M.floor, px, fy - .005, pz, ry); }
+    flats.push([x, z, ry, w / 2, d / 2, fy]);
+    // steps of stone down from the door to the ground in front (a ramp you walk on), and the door, standing open inside
+    { const gd = ground(...P(0, d / 2 + .4)), n = Math.max(1, Math.ceil((fy - gd) / .22)), rise = (fy - gd) / n;
+      for (let i = 0; i < n; i++) { const [sx, sz] = P(0, d / 2 + .15 + i * .32), top = fy - i * rise; bblock(1.3, Math.max(.05, top - gd + .3), .34, M.stone, sx, (top + gd - .3) / 2, sz, ry); }
+      if (n > 1) { const L = n * .32, [rx, rz] = P(0, d / 2 + L / 2); ramps.push([rx, rz, ry, .65, L / 2, fy, gd + rise * .5]); }
+      const [hx, hz] = P(dw - .06, hb - .5); bblock(.9, 1.75, .06, M.darkwood, hx, fy + .88, hz, ry + 1.75); }
+    // the hearth in the floor at the far end from the bed, its fire low and its pot on a trivet
+    const [fx, fz] = P(-w / 4, 0);
+    for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; bblock(.22, .12, .16, M.stone, fx + Math.cos(a) * .5, fy + .05, fz + Math.sin(a) * .5, -a); }
+    { const em = new THREE.Mesh(new THREE.CircleGeometry(.36, 12), M.ember); em.rotation.x = -Math.PI / 2; em.position.set(fx, fy + .02, fz); scene.add(em); }
+    for (let i = 0; i < 3; i++) bblock(.55, .07, .07, M.char, fx, fy + .06, fz, i * 2.1 + ry);
+    FL.add(fx, fy + .04, fz, .32); fires.push([fx, fz, 6]); rooms.push([x, z, ry, w / 2 - t, d / 2 - t]);
+    [0, 2.1, 4.2].forEach((a) => { const [lx, lz] = [fx + Math.cos(a) * .3, fz + Math.sin(a) * .3]; bblock(.03, .5, .03, M.iron, lx, fy + .25, lz, 0, (Math.cos(a)) * .3, (Math.sin(a)) * -.3); });
+    { const pot = new THREE.Mesh(new THREE.SphereGeometry(.2, 10, 8), M.iron); pot.position.set(fx, fy + .52, fz); pot.scale.y = .8; scene.add(pot); }
+    // a bed of straw under a blanket against the back wall, a chest at its foot, a bench along the back, a stool
+    { const [bx, bz] = P(w / 2 - t - 1.0, -d / 2 + t + .5); bblock(1.9, .32, .95, M.wood, bx, fy + .16, bz, ry); bblock(1.6, .1, .9, M.cloth, bx, fy + .37, bz, ry); const [px, pz] = P(w / 2 - t - .25, -d / 2 + t + .5); bblock(.4, .12, .8, M.floor, px, fy + .38, pz, ry); }
+    { const [cx, cz] = P(w / 2 - t - .35, d / 2 - t - .55); bblock(.55, .45, .9, M.oak, cx, fy + .23, cz, ry); }
+    { const [cx, cz] = P(-w / 4, -d / 2 + t + .25); bench(cx, cz, Math.min(1.6, w * .28), ry, fy); }
+    { const [cx, cz] = P(-w / 4 + .9, .7); bblock(.3, .38, .3, M.wood, cx, fy + .19, cz, ry + .4); }
+    if (!small && R() < (o.smoke == null ? .6 : o.smoke)) smoke(fx, top + (o.rh || 2.4) - .2, fz, 3);
+  }
   // smoke rising from a chimney or a roof
   // a lion passant guardant: walking to the left, the near fore paw raised, the face turned to look out; about 120 wide, 80 high
   function lionPassant(c, cx, cy, k, fg, bg) {
@@ -708,7 +765,15 @@ if (diffuseColor.a < alphaTest) discard;`);
   // ---------- the land ----------
   const base = S.land ? landHeights(S.land, S.landZero || [0, 0]) : () => 0;
   const ground = (x, z) => (S.shape ? S.shape(x, z, base(x, z)) : base(x, z));
-  const floor = S.floor ? (x, z) => S.floor(x, z, ground) : ground;
+  const floor0 = S.floor ? (x, z) => S.floor(x, z, ground) : ground;
+  // flat floors laid inside buildings (cottage() below): [x, z, ry, half length, half depth, height]; you walk on them
+  const flats = [], rooms = [], ramps = [];   // ramps: [x, z, ry, half width, half length, height at the inner end, at the outer]   // rooms: the insides of those buildings, where the eye opens up to the firelight
+  const onFlat = (x, z) => { for (const f of flats) { const dx = x - f[0], dz = z - f[1], a = dx * Math.cos(f[2]) - dz * Math.sin(f[2]), b = dx * Math.sin(f[2]) + dz * Math.cos(f[2]); if (Math.abs(a) < f[3] && Math.abs(b) < f[4]) return f; } return null; };
+  const floor = (x, z) => {
+    const f = flats.length && onFlat(x, z); if (f) return f[5];
+    for (const q of ramps) { const dx = x - q[0], dz = z - q[1], a = dx * Math.cos(q[2]) - dz * Math.sin(q[2]), b = dx * Math.sin(q[2]) + dz * Math.cos(q[2]); if (Math.abs(a) < q[3] && Math.abs(b) < q[4]) return q[5] + (q[6] - q[5]) * (b + q[4]) / (2 * q[4]); }
+    return floor0(x, z);
+  };
   {
     // two pieces: the whole valley, and a finer piece over the court itself so that moats and banks are sharp.
     // Under the fine piece the coarse one is sunk out of sight.
@@ -815,7 +880,7 @@ gl_FragColor=vec4(c,1.);}`,
   sun.shadow.bias = -.0004; sun.shadow.normalBias = .04;
 
   // ---------- the court ----------
-  const K = { noBeasts: !!FOLK.none, THREE, scene, M, R, tex, hanging, gwyneddArms, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, deer, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
+  const K = { noBeasts: !!FOLK.none, THREE, scene, M, R, tex, hanging, gwyneddArms, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, deer, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, cottage, FL, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
   S.build(K);
   growTrees();
   // draw the gathered pieces: one mesh for each material, and one instanced mesh for all the palisade logs
@@ -851,7 +916,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     let k = 0;
     for (let tries = 0; k < n && tries < n * 4; tries++) {
       const a = R() * Math.PI * 2, r = Math.sqrt(R()) * ga.r, x = ga.x + Math.cos(a) * r, z = ga.z + Math.sin(a) * r;
-      if (!S.grass(x, z)) continue;
+      if (!S.grass(x, z) || (flats.length && onFlat(x, z))) continue;
       const sc = .55 + R() * .75; q.setFromAxisAngle(up, R() * 6.3);
       m4.compose(new THREE.Vector3(x, ground(x, z) - .03, z), q, new THREE.Vector3(sc, sc * (.8 + R() * .5), sc)); inst.setMatrixAt(k, m4);
       c.setHSL(.2 + R() * .06, .22 + R() * .14, .5 + R() * .14); inst.setColorAt(k, c); k++;
@@ -867,7 +932,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
       nx0 = cx; nz0 = cz; let m = 0; const i0 = Math.floor((cx - NR) / CELL), j0 = Math.floor((cz - NR) / CELL);
       for (let i = i0; i < i0 + NG; i++) for (let j = j0; j < j0 + NG; j++) {
         const x = (i + hash(i, j, 1)) * CELL, z = (j + hash(i, j, 2)) * CELL, d = Math.hypot(x - cx, z - cz);
-        if (d > NR || !S.grass(x, z)) continue;
+        if (d > NR || !S.grass(x, z) || (flats.length && onFlat(x, z))) continue;
         const sc = (.35 + hash(i, j, 3) * .45) * Math.min(1, (NR - d) / 6 + .25); q.setFromAxisAngle(up, hash(i, j, 4) * 6.3);
         m4.compose(new THREE.Vector3(x, ground(x, z) - .03, z), q, new THREE.Vector3(sc, sc * (.7 + hash(i, j, 5) * .6), sc)); near.setMatrixAt(m, m4);
         c.setHSL(.19 + hash(i, j, 6) * .07, .2 + hash(i, j, 7) * .16, .42 + hash(i, j, 8) * .16); near.setColorAt(m, c); m++;
@@ -923,9 +988,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     for (let k = 0; k < 2; k++) {
       walls.forEach(([x1, z1, x2, z2, ht, b, t]) => {
         if (fy + 1.6 < b || fy + .3 > t) return;   // walls below your feet or above your head do not stop you
-        const vx = x2 - x1, vz = z2 - z1, L2 = vx * vx + vz * vz; let tt = ((nx - x1) * vx + (nz - z1) * vz) / L2; tt = Math.max(0, Math.min(1, tt));
-        const px = x1 + vx * tt, pz = z1 + vz * tt, dx = nx - px, dz = nz - pz, d = Math.hypot(dx, dz), min = r + ht;
-        if (d < min && d > 1e-6) { nx = px + dx / d * min; nz = pz + dz / d * min; }
+        const o = pushWall(nx, nz, x1, z1, x2, z2, ht, r); if (o) [nx, nz] = o;
       });
       posts.forEach(([px, pz, pr]) => { const dx = nx - px, dz = nz - pz, d = Math.hypot(dx, dz), min = r + pr; if (d < min && d > 1e-6) { nx = px + dx / d * min; nz = pz + dz / d * min; } });
     }
@@ -1045,7 +1108,8 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
   const ui = document.createElement("div"); ui.className = "ll-ui";
   ui.innerHTML = '<div class="ll-panel" hidden><p class="ll-n"></p><h2 tabindex="-1"></h2><div class="ll-txt"></div><p class="ll-src"></p><div class="ll-btns">' +
     '<button type="button" class="btn" data-k="prev">← ' + T(D.ui.prev) + '</button><button type="button" class="btn solid" data-k="next">' + T(D.ui.next) + ' →</button>' +
-    '<button type="button" class="ll-x" data-k="close" aria-label="' + T(D.ui.close) + '">×</button></div></div>' +
+    '</div><span class="ll-grip" title="' + T(D.ui.move) + '"></span><button type="button" class="ll-hide" data-k="hide">' + T(D.ui.hide) + ' ▾</button></div>' +
+    '<button type="button" class="ll-tab" data-k="show" hidden></button>' +
     '<div class="ll-bar"><button type="button" class="btn solid" data-k="tour">' + T(D.ui.tour) + ' →</button>' +
     '<button type="button" class="btn" data-k="snd" aria-pressed="true"></button>' +
     '<button type="button" class="btn" data-k="fs">' + T(D.ui.fs) + '</button><span class="ll-help">' + T(small || matchMedia("(pointer: coarse)").matches ? D.ui.helpTouch : D.ui.help) + "</span></div>" +
@@ -1055,12 +1119,15 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
   const panel = ui.querySelector(".ll-panel"), stick = ui.querySelector(".ll-stick"), knob = stick.querySelector("i"), fade = ui.querySelector(".ll-fade"), sndB = ui.querySelector('[data-k="snd"]');
   const setSnd = () => { sndB.textContent = (soundOn ? "♪ " : "") + T(soundOn ? D.ui.soundOff : D.ui.soundOn); sndB.setAttribute("aria-pressed", soundOn); };
   setSnd();
-  let cur = -1, dismissed = -1, fly = null;
+  let cur = -1, dismissed = -1, fly = null, mini = false;   // mini: the text box hidden to a small tab (Ifan)
+  const tab = ui.querySelector(".ll-tab");
+  dragPanel(panel, [panel.querySelector(".ll-grip"), panel.querySelector(".ll-n")], host);
   const esc = (p) => p.replace(/[&<>]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]));
 
   function showStop(i) {
     cur = i; const s = stops[i];
-    panel.hidden = false; panel.scrollTop = 0;
+    panel.hidden = mini; tab.hidden = !mini; panel.scrollTop = 0;
+    tab.textContent = "▴ " + T(D.ui.show) + " · " + T(D.ui.stop).replace("{n}", i + 1).replace("{of}", stops.length);
     panel.querySelector(".ll-n").textContent = T(D.ui.stop).replace("{n}", i + 1).replace("{of}", stops.length);
     panel.querySelector("h2").textContent = T(s.t);
     panel.querySelector(".ll-txt").innerHTML = T(s.p).map((p) => "<p>" + esc(p) + "</p>").join("");
@@ -1085,7 +1152,8 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     const k = b.dataset.k;
     if (k === "tour" || k === "next") goStop(cur + 1);
     else if (k === "prev") goStop(cur - 1);
-    else if (k === "close") { panel.hidden = true; dismissed = cur; canvas.focus({ preventScroll: true }); }
+    else if (k === "hide") { mini = true; panel.hidden = true; tab.hidden = cur < 0; dismissed = cur; tab.focus({ preventScroll: true }); }
+    else if (k === "show") { mini = false; tab.hidden = true; panel.hidden = false; panel.querySelector("h2").focus({ preventScroll: true }); }
     else if (k === "snd") { soundOn = !soundOn; setSnd(); if (soundOn) { if (!AC) startSound(); else AC.resume(); } else if (AC) AC.suspend(); }
     else if (k === "fs") { const fs = document.fullscreenElement; if (fs) document.exitFullscreen(); else if (host.requestFullscreen) host.requestFullscreen().catch(() => {}); }
   });
@@ -1239,7 +1307,8 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
       camera.rotation.set(me.pitch, me.yaw, 0);
     }
     // indoors or out: inside, the eye opens up to the firelight and the sky's light drops away
-    const inNow = S.indoor ? (S.indoor(fixed ? fixed[0] : me.x, fixed ? fixed[2] : me.z) ? 1 : 0) : 0;
+    const ix = fixed ? fixed[0] : me.x, iz = fixed ? fixed[2] : me.z;
+    const inNow = (S.indoor && S.indoor(ix, iz)) || rooms.some((q) => { const dx = ix - q[0], dz = iz - q[1], a = dx * Math.cos(q[2]) - dz * Math.sin(q[2]), b = dx * Math.sin(q[2]) + dz * Math.cos(q[2]); return Math.abs(a) < q[3] && Math.abs(b) < q[4]; }) ? 1 : 0;
     indoor += (inNow - indoor) * Math.min(1, fixed ? 1 : dt * 2.2);
     renderer.toneMappingExposure = look.exposure * (1 + indoor * .3);
     const env = 1 - indoor * .75; for (const m of allMats) m.envMapIntensity = env * (m.userData.env || 1);
@@ -1276,7 +1345,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     const rc = new THREE.Raycaster(); rc.setFromCamera(new THREE.Vector2(nx, ny), camera);
     return rc.intersectObjects(scene.children, true).slice(0, 3).map((h) => ({ d: +h.distance.toFixed(1), p: [h.point.x, h.point.y, h.point.z].map((v) => +v.toFixed(1)), type: h.object.type, geo: h.object.geometry && h.object.geometry.type, mat: Object.keys(M).find((k) => M[k] === h.object.material) || (h.object.material && h.object.material.type), n: h.object.isInstancedMesh ? h.object.count : undefined }));
   }
-  const api = { goStop, me, check, pick, ground: floor, folk: FOLK, soft, view: (v) => { fixed = v; snapF = true; }, panel: (on) => { panel.hidden = !on; ui.style.display = on ? "" : "none"; showMarks = on; } };
+  const api = { dbg: { walls, posts, bump, floor }, goStop, me, check, pick, ground: floor, folk: FOLK, soft, view: (v) => { fixed = v; snapF = true; }, panel: (on) => { panel.hidden = !on; ui.style.display = on ? "" : "none"; showMarks = on; } };
   host.__court = api;
   return api;
 }

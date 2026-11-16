@@ -87,6 +87,8 @@ def main():
         for i, u in enumerate(x.get("raw", [])):  # PDFs and Word files: saved as they are, to be read with pypdf/antiword
             try:
                 ext = re.sub(r"[#?].*$", "", u).rsplit(".", 1)[-1][:4].lower()
+                if not re.fullmatch(r"[a-z0-9]{1,4}", ext):  # an address with no file ending, such as /AnaServer?...
+                    ext = "html"
                 with open(fn[:-4] + f"-{i}.{ext}", "wb") as fh:
                     fh.write(get(u, raw=True))
                 parts.append(f"=== RAW: {u} saved")
