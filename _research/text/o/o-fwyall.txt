@@ -1,0 +1,4 @@
+=== ENGLISH WIKIPEDIA: Hywel_ap_Gruffudd_(Hywel_y_Fwyall)
+
+
+=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Hywel%20y%20Fwyall saved

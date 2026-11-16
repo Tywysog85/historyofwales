@@ -1,0 +1,45 @@
+=== ENGLISH WIKIPEDIA: Gruffudd_Hiraethog
+Gruffudd Hiraethog (died 1564) was a 16th-century Welsh-language poet, born in Llangollen, north-east Wales.
+Gruffudd was one of the foremost poets of the sixteenth century to use the cywydd metre. He was a prolific author and gifted scholar. Though he was member of the medieval guild of poets and a notable upholder of that tradition, he was also closely associated with William Salesbury, Wales' leading Renaissance scholar. He is buried in the vault of the Church of St Collen in Llangollen.
+One of the first Welsh books to be published was Gruffudd's collection of proverbs in 1547, Oll synnwyr pen Kembero ygyd ("The sense of a Welshman's mind collected together").
+
+=== PAGE: https://biography.wales/article/s-GRUF-HIR-1564
+GRUFFUDD HIRAETHOG (died 1564), bard and herald | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+GRUFFUDD HIRAETHOG (died 1564), bard and herald
+Name: Gruffudd Hiraethog
+Date of death: 1564
+Gender: Male
+Occupation: bard and herald
+Area of activity: Poetry; Royalty and Society
+Author: Thomas Parry
+He sang the praises of the gentry of Denbighshire, Anglesey, Caernarvonshire and Merioneth, and is supposed to have been the disciple of Tudur Aled . His licence to go on bardic circuits (which still exists, Reports , i, 1021) was granted in 1545-6 under the hands of James Vaughan , Hugh Lewis and Lewys Morgannwg . He is best known as a bardic teacher; some of the foremost bards of the second half of the 16th century, such as Simwnt Fychan , Wiliam Llŷn , Wiliam Cynwal , Siôn Tudur and Raff ap Robert having been his disciples. Some of these men came into possession of his manuscripts after his death. Gruffudd Hiraethog best exemplifies the interest in heraldry which was characteristic of the bards of his period, and extensive collections of pedigrees made by him still remain such as Peniarth MS 132 , Peniarth MS 133 , Peniarth MS 134 , Peniarth MS 135 , Peniarth MS 136 , Peniarth MS 139i , Peniarth MS 139ii , Peniarth MS 139iii , Peniarth MS 176 . These show that he was able to trace the pedigrees of families all over Wales. The most noteworthy fact about him however is that of all the traditional bards he shows most clearly the influence of the Renaissance, in that he was interested in pursuits other than pedigree-collecting and eulogy-writing in the traditional fashion. He compiled a Welsh dictionary with quotations from the works of the bards to illustrate the meanings ( Peniarth MS 230 ). A collection of proverbs made by him appears in Llanstephan MS 52 . In his preface to this collection he writes appreciatively of the Welsh language and severely criticizes those who neglected it and refused to patronize it. His zeal in this respect is exactly that of the humanists. The collection of proverbs was copied by William Salesbury and published under the title Oll Synnwyr Pen Kembro y gyd (in 1546 or 1547). In 1552 Salesbury translated into Welsh a work on rhetoric, and prefixed the translation with a letter to Gruffudd Hiraethog in which he says: 'You are so anxious [ Salesbury uses the Welsh word hiraethog , thus punning on the bard's name] about the state of the language that you take upon yourself too heavy a burden, by searching high and low for every scrap of tattered manuscript to read and peruse, in order to obtain some help to sustain this language which is beginning to deteriorate.' Salesbury also calls him 'my foremost companion in these pursuits.' In the preface to Oll Synnwyr Pen , Salesbury exhorts Welsh people to appreciate the labours of Gruffudd, who 'is saving the language from eternal extinction.' Edmund Prys , in his bardic contention with Wiliam Cynwal , states that Gruffudd was more learned than any two men together, and classes him with Salesbury . The humanists clearly regarded him as one of themselves. An elegy upon him was written by Wiliam Cynwal , and another, in the form of a dialogue between the living and the dead, by Wiliam Llŷn . It has however been suggested that the latter is a mock elegy and that Gruffudd was alive when it was written.
+Author
+Sir Thomas Parry , (1904 - 1985)
+Sources
+J. Gwenogvryn Evans (ed.), Oll synnwyr pen Kembero ygyd (Bangor 1902)
+Bulletin of the Board of Celtic Studies , ii, 115, viii, 3
+Further Reading
+Wikipedia Article: Gruffudd Hiraethog
+Works
+Barddoniaeth gan hen awdwyr or, Ancient Welsh poetry (Middle Hill Press 1840?)
+Additional Links
+VIAF: 179158348
+Wikidata: Q5611977
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Parry, T., (1959). GRUFFUDD HIRAETHOG (died 1564), bard and herald. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-GRUF-HIR-1564
+Copy to Clipboard
+-->
+
+=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Gruffudd%20Hiraethog saved
