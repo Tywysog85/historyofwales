@@ -125,7 +125,7 @@ PEOPLE = [
     "After he faced cancer himself, he founded the Love Hope Strength Foundation in 2007, which has signed up thousands of stem cell donors through concerts on mountain tops from Everest to Yr Wyddfa. He was a hero of Welsh rock and of the fight against cancer."],
    ["Magwyd Mike Peters ym Mhrestatyn a ffurfiodd The Alarm yn y Rhyl yn 1981. Gyda chaneuon fel 68 Guns a Where Were You Hiding When the Storm Broke, llenwasant stadiymau ym Mhrydain ac America a theithio gydag U2 a Bob Dylan. Yn 1989 rhyddhawyd Change, a hefyd yn Gymraeg fel Newid.",
     "Ar ôl wynebu canser ei hun, sefydlodd Sefydliad Love Hope Strength yn 2007, sydd wedi cofrestru miloedd o roddwyr bôn-gelloedd drwy gyngherddau ar gopaon mynyddoedd o Everest i’r Wyddfa. Roedd yn arwr roc Cymru ac yn y frwydr yn erbyn canser."]),
- P("phil-campbell", "modern", "b. 1961", "Phil Campbell", "Phil Campbell", "Guitarist of Motörhead", "Gitarydd Motörhead", "Phil_Campbell_(musician)", "music",
+ P("phil-campbell", "modern", "1961–2026", "Phil Campbell", "Phil Campbell", "Guitarist of Motörhead", "Gitarydd Motörhead", "Phil_Campbell_(musician)", "music",
    "Pontypridd guitarist who played with Motörhead for over thirty years, and now leads his own band with his three sons.",
    "Gitarydd o Bontypridd a chwaraeodd gyda Motörhead am dros ddeng mlynedd ar hugain, ac sydd bellach yn arwain ei fand ei hun gyda’i dri mab.",
    ["Phil Campbell grew up in Pontypridd and was playing guitar in local bands as a teenager. In 1984 he joined Lemmy’s Motörhead, one of the loudest and most famous rock bands in the world.",
