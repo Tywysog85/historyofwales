@@ -5,7 +5,8 @@ before it went in; chips from other files (gl-*, me-*, ps-*) are shared across t
 """
 from refs import REFS, P, B, BRUT_Y_TYWYSOGYON, JOHN_DAVIES, LAND_OF_MY_FATHERS, R_R_DAVIES_AGE, MABINOGION, ADAM_USK
 from refs2 import LLOYD, ENCYC, HUWS, PARRY, GUIDE, TURVEY, GWYN_WILLIAMS, CONCISE, OXF_VERSE, CLANCY, REVOLT, JOHNSTON, GLANMOR, JBS
-from person_long_common import wp, dwb, src
+from person_long_common import wp, dwb, src, fig, PD, SA2
+from poembox import links as _links
 
 CITES = {}
 
@@ -141,6 +142,17 @@ CITES["pg-dafydd-wiki"] = wp("Dafydd ap Gwilym", "Dafydd_ap_Gwilym",
                             "Yn ôl traddodiad fe’i ganwyd ym Mrogynin ger Penrhyn-coch, ym mhlwyf Llanbadarn Fawr; sonia am fynd i’r eglwys yn Llanbadarn yn Merched Llanbadarn; anogwyd ef gan ei ewythr Llywelyn ap Gwilym, cwnstabl Castell Newydd Emlyn o 1340 hyd 1346, a alwodd Dafydd yn ‘llyfr dwned Dyfed’ gan ysgrifennu ‘ys difai y’m dysgud’; yn Nhywyn ger Aberteifi cyfarfu â Dyddgu, merch Ieuan ap Gruffudd ap Llywelyn; canodd gerdd i Grog Caerfyrddin; bu teulu Ieuan Llwyd o Lyn Aeron yn gyfeillion iddo, ac mae eu Llawysgrif Hendregadredd yn cadw cerddi a all fod yn ei law ei hun; roedd Morfudd yn briod â’r Bwa Bach, masnachwr o Aberystwyth; derbyniodd ei noddwr mawr Ifor ap Llywelyn, Ifor Hael, o Fasaleg ger Casnewydd, ef yn hael; teithiodd i Fangor a Niwbwrch ym Môn, a chanodd Y Don ar Afon Dyfi; mae dau draddodiad am ei fedd, yn Ystrad Fflur, o gerdd Gruffudd Gryg i’r ywen uwch ei ben, ac yn Nhalyllychau, lle dadorchuddiwyd carreg goffa ar 15 Medi 1984; erys tua 150 o gerddi, am serch a natur; mae rhai’n dangos serch cwrtais y trwbadwriaid; dengys ei farddoniaeth ddiwylliant Cymru yn dal ei dir wedi’r goncwest.")
 
 LONG["dafydd-ap-gwilym"] = dict(
+    figs={
+        "llanbadarn": fig("Llanbadarn Fawr Church (gcf00929).jpg", "Unknown artist", PD,
+                          "Llanbadarn Fawr church in a painting of 1895: the church where Dafydd watched the girls of the parish",
+                          "Eglwys Llanbadarn Fawr mewn paentiad o 1895: yr eglwys lle bu Dafydd yn gwylio merched y plwyf", 1200, 1027),
+        "basaleg": fig("Parish church of St Basil the Great, Bassaleg - geograph.org.uk - 2761450.jpg", "John Lord", SA2,
+                       "St Basil’s church at Basaleg, in the parish of Dafydd’s great patron Ifor Hael",
+                       "Eglwys Sant Basil ym Masaleg, ym mhlwyf noddwr mawr Dafydd, Ifor Hael", 4000, 3000),
+        "more": _links([("event-dafydd-ap-gwilym.html", "How Dafydd made his poems", "Sut y lluniodd Dafydd ei gerddi",
+                         "His own lines with their meaning, cynghanedd step by step, the seagull, the wind and the mist, the yew and the manuscripts.",
+                         "Ei linellau ei hun a’u hystyr, y gynghanedd gam wrth gam, yr wylan, y gwynt a’r niwl, yr ywen a’r llawysgrifau.")]),
+    },
     en=[
         "Dafydd ap Gwilym is the greatest poet of medieval Wales and one of the great poets of medieval Europe. Writing in the middle of the fourteenth century, he made the cywydd, a metre of rhyming couplets woven with cynghanedd, the great form of Welsh poetry, and he filled it with love, laughter, birdsong and the green woods. Some 150 of his poems survive.[[cite:pg-dafydd-cy,pg-dafydd-wiki,gl-dafydd-wiki]]",
         "|| Born | About 1315 to 1320, Brogynin, Llanbadarn Fawr",
@@ -151,18 +163,25 @@ LONG["dafydd-ap-gwilym"] = dict(
         "|| Buried | Strata Florida, Welsh tradition holds",
         "## A son of Llanbadarn",
         "Welsh tradition holds that Dafydd was born at Brogynin, near Penrhyn-coch, in the parish of Llanbadarn Fawr near Aberystwyth. His father was Gwilym Gam and his mother Ardudful, both of noble families, his father’s line going back to the poet Cuhelyn Fardd. In his poem Merched Llanbadarn, the Girls of Llanbadarn, he tells of going to church there.[[cite:pg-dafydd-wiki,pg-dafydd-dwb]]",
+        "!! llanbadarn",
         "## ‘Faultlessly you taught me’",
         "Dafydd learnt his art from his uncle Llywelyn ap Gwilym, constable of Newcastle Emlyn from 1340 to 1346, a man of learning whom he called ‘Dyfed’s grammar book’. ‘Ys difai y’m dysgud’, he wrote to him: ‘faultlessly you taught me’. He wrote a poem of praise to his uncle in life and an elegy at his death.[[cite:pg-dafydd-wiki,pg-dafydd-cy]]",
         "## Ifor Hael",
         "His greatest patron was Ifor ap Llywelyn of Basaleg near Newport, whom later ages called Ifor Hael, Ifor the Generous. Dafydd wrote a run of poems in his honour, praising the open-handed welcome of his hall. He was also a friend of the family of Ieuan Llwyd of Glyn Aeron, whose Hendregadredd Manuscript holds poems that may be written in Dafydd’s own hand, and whose son Rhydderch owned the White Book of Rhydderch.[[cite:pg-dafydd-wiki,gl-dafydd-wiki]]",
+        "!! basaleg",
         "## The master of the cywydd",
         "The court poets before him had praised princes in grand and difficult verse. Dafydd mastered the new cywydd and wrote in it with a lively, natural voice about love and nature, subjects new to Welsh poetry. He sends a seagull or the wind as a messenger to the girl he loves. Often something stands in his way: a river, a window, another person, or even a crow croaking above his head.[[cite:pg-dafydd-cy,pg-dafydd-wiki,gl-dafydd-wiki]]",
         "## Morfudd and Dyddgu",
         "Two women fill his love poems. Morfudd was the wife of a merchant of Aberystwyth whom Dafydd called the Bwa Bach, the Little Bow. Dyddgu was the daughter of Ieuan ap Gruffudd ap Llywelyn of Tywyn near Cardigan. Some of the poems show the courtly love of the troubadours of Provence, but many speak with a voice entirely his own, full of wit and often laughing at himself, as in Trafferth mewn Tafarn, his night of trouble in an inn.[[cite:pg-dafydd-wiki,gl-dafydd-wiki]]",
         "## A poet of all Wales",
         "Dafydd knew much of Wales. He wrote a poem to the Rood of Carmarthen, travelled to Bangor, where he praised Hywel, the dean of the cathedral, and to Newborough in Anglesey, and on the way home complained to the wave on the river Dyfi for keeping him from Morfudd. Writing a lifetime after the conquest of 1282, his poems show the culture of Wales holding its own and flourishing.[[cite:pg-dafydd-wiki]]",
+        "## Friends and rivals in verse",
+        "Dafydd was one of a group of poets who took up the new cywydd in the second quarter of the fourteenth century: Madog Benfras, Gruffudd Gryg, Gruffudd ab Adda, Iorwerth ab y Cyriog and Iolo Goch. They shared the same gift for poems of love and nature, but Dafydd’s almost 150 poems far outnumber those of any of his friends.[[cite:pg-dafydd-dwb]]",
+        "Their friendship shows in playful exchanges of verse. The poets even sang mock elegies for each other while they were still alive, and Dafydd mourned Gruffudd Gryg as “Taliesin mawl”, the Taliesin of praise, and “eos gwŷr Môn”, the nightingale of the men of Anglesey.[[cite:pg-dafydd-dwb,dg-p22,dg-gryg]]",
+        "A more serious contest came when Gruffudd Gryg challenged Dafydd’s love poems, full of the high-flown language of courtly love. The two answered each other in a run of cywyddau, four of them by Gruffudd, and still Gruffudd called Dafydd his master: “Disgybl wyf, ef a’m dysgawdd”, “I am his pupil, he taught me”.[[cite:pg-dafydd-dwb,dg-gryg,dg-net-auth]]",
         "## Strata Florida",
         "His fellow poets mourned him in elegies, among them Iolo Goch. Welsh tradition holds that he was buried at Strata Florida, under a yew tree to which the poet Gruffudd Gryg sang a poem, and another tradition places his grave at Talley, where a memorial stone was unveiled in 1984. Thomas Parry’s edition of his work in 1952 set the standard, and he is read and loved in Wales to this day.[[cite:pg-dafydd-wiki,pg-dafydd-cy]]",
+        "!! more",
     ],
     cy=[
         "Dafydd ap Gwilym yw bardd mwyaf Cymru’r Oesoedd Canol ac un o feirdd mawr Ewrop yr Oesoedd Canol. Yn canu yng nghanol y bedwaredd ganrif ar ddeg, gwnaeth y cywydd, mesur o gwpledi odl wedi’u gweu â chynghanedd, yn brif fesur barddoniaeth Gymraeg, a’i lenwi â serch, chwerthin, cân adar a’r coed gleision. Erys tua 150 o’i gerddi.[[cite:pg-dafydd-cy,pg-dafydd-wiki,gl-dafydd-wiki]]",
@@ -174,18 +193,25 @@ LONG["dafydd-ap-gwilym"] = dict(
         "|| Claddwyd | Ystrad Fflur, yn ôl traddodiad Cymreig",
         "## Mab Llanbadarn",
         "Yn ôl traddodiad Cymreig ganwyd Dafydd ym Mrogynin, ger Penrhyn-coch, ym mhlwyf Llanbadarn Fawr ger Aberystwyth. Ei dad oedd Gwilym Gam a’i fam Ardudful, y ddau o deuluoedd bonheddig, a llinach ei dad yn mynd yn ôl at y bardd Cuhelyn Fardd. Yn ei gerdd Merched Llanbadarn mae’n sôn am fynd i’r eglwys yno.[[cite:pg-dafydd-wiki,pg-dafydd-dwb]]",
+        "!! llanbadarn",
         "## ‘Ys difai y’m dysgud’",
         "Dysgodd Dafydd ei grefft gan ei ewythr Llywelyn ap Gwilym, cwnstabl Castell Newydd Emlyn o 1340 hyd 1346, gŵr dysgedig a alwai’n ‘llyfr dwned Dyfed’. ‘Ys difai y’m dysgud’, meddai wrtho. Canodd gerdd fawl i’w ewythr yn ei fywyd a marwnad iddo pan fu farw.[[cite:pg-dafydd-wiki,pg-dafydd-cy]]",
         "## Ifor Hael",
         "Ei noddwr pennaf oedd Ifor ap Llywelyn o Fasaleg ger Casnewydd, a alwyd gan oesoedd diweddarach yn Ifor Hael. Canodd Dafydd gyfres o gerddi er ei anrhydedd, gan ganmol croeso hael ei neuadd. Roedd hefyd yn gyfaill i deulu Ieuan Llwyd o Lyn Aeron, y mae eu Llawysgrif Hendregadredd yn cadw cerddi a all fod yn llaw Dafydd ei hun, ac yr oedd eu mab Rhydderch yn berchen Llyfr Gwyn Rhydderch.[[cite:pg-dafydd-wiki,gl-dafydd-wiki]]",
+        "!! basaleg",
         "## Meistr y cywydd",
         "Roedd beirdd y llys o’i flaen wedi moli tywysogion mewn canu mawreddog ac anodd. Meistrolodd Dafydd y cywydd newydd a chanu ynddo â llais bywiog, naturiol am serch a natur, pynciau newydd i farddoniaeth Gymraeg. Mae’n anfon gwylan neu’r gwynt yn llatai at y ferch a gâr. Yn aml mae rhywbeth yn ei rwystro: afon, ffenestr, person arall, neu hyd yn oed frân yn crawcian uwch ei ben.[[cite:pg-dafydd-cy,pg-dafydd-wiki,gl-dafydd-wiki]]",
         "## Morfudd a Dyddgu",
         "Mae dwy ferch yn llenwi ei gerddi serch. Roedd Morfudd yn wraig i fasnachwr o Aberystwyth a alwai Dafydd yn Fwa Bach. Roedd Dyddgu yn ferch i Ieuan ap Gruffudd ap Llywelyn o Dywyn ger Aberteifi. Mae rhai o’r cerddi’n dangos serch cwrtais trwbadwriaid Profens, ond mae llawer yn siarad â llais cwbl ei hun, yn llawn ffraethineb ac yn aml yn chwerthin am ei ben ei hun, fel yn Trafferth mewn Tafarn.[[cite:pg-dafydd-wiki,gl-dafydd-wiki]]",
         "## Bardd Cymru gyfan",
         "Roedd Dafydd yn adnabod llawer o Gymru. Canodd gerdd i Grog Caerfyrddin, teithiodd i Fangor, lle moliannodd Hywel, deon yr eglwys gadeiriol, ac i Niwbwrch ym Môn, ac ar y ffordd adref cwynodd wrth y don ar afon Dyfi am ei gadw rhag Morfudd. Yn canu oes wedi concwest 1282, mae ei gerddi’n dangos diwylliant Cymru yn dal ei dir ac yn ffynnu.[[cite:pg-dafydd-wiki]]",
+        "## Cyfeillion a gwrthwynebwyr ar gân",
+        "Roedd Dafydd yn un o griw o feirdd a ddechreuodd ganu ar y cywydd newydd yn ail chwarter y bedwaredd ganrif ar ddeg: Madog Benfras, Gruffudd Gryg, Gruffudd ab Adda, Iorwerth ab y Cyriog ac Iolo Goch. Roedd yr un ddawn ganddynt i ganu serch a natur, ond mae bron i 150 o gerddi Dafydd yn llawer mwy na rhai unrhyw un o’i gyfeillion.[[cite:pg-dafydd-dwb]]",
+        "Gwelir eu cyfeillgarwch mewn ymrysonau chwareus. Canai’r beirdd hyd yn oed ffug-farwnadau i’w gilydd tra oeddent yn fyw, a galarodd Dafydd am Ruffudd Gryg fel “Taliesin mawl” ac “eos gwŷr Môn”.[[cite:pg-dafydd-dwb,dg-p22,dg-gryg]]",
+        "Daeth ymryson mwy difrifol pan heriodd Gruffudd Gryg gerddi serch Dafydd, a oedd yn llawn o ieithwedd uchel y serch cwrtais. Atebodd y ddau ei gilydd mewn cyfres o gywyddau, pedwar ohonynt gan Ruffudd, ac eto galwai Gruffudd Ddafydd yn athro iddo: “Disgybl wyf, ef a’m dysgawdd”.[[cite:pg-dafydd-dwb,dg-gryg,dg-net-auth]]",
         "## Ystrad Fflur",
         "Galarodd ei gyd-feirdd amdano mewn marwnadau, Iolo Goch yn eu plith. Yn ôl traddodiad Cymreig claddwyd ef yn Ystrad Fflur, dan ywen y canodd y bardd Gruffudd Gryg gerdd iddi, ac mae traddodiad arall yn rhoi ei fedd yn Nhalyllychau, lle dadorchuddiwyd carreg goffa yn 1984. Gosododd golygiad Thomas Parry o’i waith yn 1952 y safon, ac fe’i darllenir a’i garu yng Nghymru hyd heddiw.[[cite:pg-dafydd-wiki,pg-dafydd-cy]]",
+        "!! more",
     ],
     refs=[PARRY, OXF_VERSE, JOHNSTON, CONCISE],
 )

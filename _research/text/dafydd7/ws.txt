@@ -1,9 +1,0 @@
-=== RAW: https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=Gwaith%20Iolo%20Goch/Englyn%20ar%20Feddfaen%20Dafydd%20ab%20Gwilym saved
-
-=== RAW: https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=Gwaith%20Iolo%20Goch/Marwnad%20Dafydd%20ab%20Gwilym saved
-
-=== RAW: https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=Yr%20Ywen%20Uwchben%20Bedd%20Dafydd saved
-
-=== RAW: https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&page=Gruffudd%20Gryg saved
-
-=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=ywen%20Dafydd&srlimit=30&format=json saved

@@ -1,7 +1,0 @@
-=== RAW: https://dafyddapgwilym.net/introduction/poem_list_eng.php saved
-
-=== RAW: https://dafyddapgwilym.net/introduction/rhestr_cerddi_cym.php saved
-
-=== RAW: https://dafyddapgwilym.net/AnaServer?dafydd+169+poemsMenuEng.anv&x=.htm FAILED [Errno 21] Is a directory: '/home/runner/work/historyofwales/historyofwales/_research/text/dafydd2/dgnet-2.net/'
-
-=== RAW: https://dafyddapgwilym.net/introduction/cynnwys_content_eng.php saved

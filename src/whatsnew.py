@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Dafydd ap Gwilym: how he made his poems", "Dafydd ap Gwilym: sut y lluniodd ei gerddi",
+     "The poet many call Wales’s greatest now has a full page: his life and patrons, the cywydd, cynghanedd shown step by step on his own lines, the seagull, the wind and the mist, and the yew over his grave at Strata Florida.",
+     "Mae gan y bardd y mae llawer yn ei alw’n fardd mwyaf Cymru dudalen lawn bellach: ei fywyd a’i noddwyr, y cywydd, y gynghanedd gam wrth gam ar ei linellau ei hun, yr wylan, y gwynt a’r niwl, a’r ywen uwch ei fedd yn Ystrad Fflur.",
+     "event-dafydd-ap-gwilym.html"),
     ("2026-11-16", "What the names mean", "Ystyr yr enwau",
      "Over a hundred historic places, the old kingdoms and some 150 people now show what their names mean, word by word: Hywel Dda and Owain Glyndŵr, Tre’r Ceiri and Ystrad Fflur, Deheubarth and Rhwng Gwy a Hafren, Taliesin and Blodeuwedd.",
      "Mae dros gant o leoedd hanesyddol, yr hen deyrnasoedd a rhyw 150 o bobl yn dangos ystyr eu henwau bellach, air wrth air: Hywel Dda ac Owain Glyndŵr, Tre’r Ceiri ac Ystrad Fflur, Deheubarth a Rhwng Gwy a Hafren, Taliesin a Blodeuwedd.",
