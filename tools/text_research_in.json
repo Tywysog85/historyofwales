@@ -1,8 +1,151 @@
 {
- "branch": "",
- "out": "_research/text/next",
+ "branch": "claude/project-thread-qgws5g",
+ "out": "_research/text/later",
  "wiki_chars": 9000,
  "page_chars": 9000,
  "cy_chars": 2500,
- "items": []
+ "items": [
+  {
+   "key": "person:lucy-thomas",
+   "wiki": "Lucy Thomas (businesswoman)",
+   "urls": []
+  },
+  {
+   "key": "person:lewsyn-yr-heliwr",
+   "wiki": "Lewsyn yr Heliwr",
+   "urls": []
+  },
+  {
+   "key": "person:lewsyn-yr-heliwr-2",
+   "wiki": "Lewis Lewis (Lewsyn yr Heliwr)",
+   "urls": []
+  },
+  {
+   "key": "person:hugh-owen",
+   "wiki": "Hugh Owen (educationist)",
+   "urls": [
+    "https://biography.wales/article/s-OWEN-HUG-1808"
+   ]
+  },
+  {
+   "key": "person:evan-james",
+   "wiki": "Hen Wlad Fy Nhadau",
+   "urls": [
+    "https://biography.wales/article/s-JAME-EVA-1809"
+   ]
+  },
+  {
+   "key": "person:evan-james-2",
+   "wiki": "Evan James (songwriter)",
+   "urls": []
+  },
+  {
+   "key": "person:llwyd-ap-iwan",
+   "wiki": "Llwyd ap Iwan",
+   "urls": [
+    "https://biography.wales/article/s2-IWAN-LLW-1862",
+    "https://biography.wales/article/s-IWAN-LLW-1862"
+   ]
+  },
+  {
+   "key": "person:stepney-davies",
+   "wiki": "Stepney spare wheel",
+   "urls": []
+  },
+  {
+   "key": "person:edgar-evans",
+   "wiki": "Edgar Evans",
+   "urls": []
+  },
+  {
+   "key": "person:edgar-evans-2",
+   "wiki": "Edgar Evans (sailor)",
+   "urls": []
+  },
+  {
+   "key": "person:annie-hughes-griffiths",
+   "wiki": "Annie Hughes Griffiths",
+   "urls": []
+  },
+  {
+   "key": "person:gwendoline-margaret-davies",
+   "wiki": "Gwendoline and Margaret Davies",
+   "urls": []
+  },
+  {
+   "key": "person:gwendoline-margaret-davies-2",
+   "wiki": "Davies sisters",
+   "urls": []
+  },
+  {
+   "key": "person:ernest-jones",
+   "wiki": "Ernest Jones (psychoanalyst)",
+   "urls": []
+  },
+  {
+   "key": "person:ernest-jones-2",
+   "wiki": "Ernest Jones (neurologist)",
+   "urls": []
+  },
+  {
+   "key": "person:rhys-davies",
+   "wiki": "Rhys Davies (writer)",
+   "urls": []
+  },
+  {
+   "key": "person:rhys-davies-2",
+   "wiki": "Rhys Davies (novelist)",
+   "urls": []
+  },
+  {
+   "key": "person:glyn-jones",
+   "wiki": "Glyn Jones (Welsh writer)",
+   "urls": []
+  },
+  {
+   "key": "person:glyn-jones-2",
+   "wiki": "Glyn Jones (poet)",
+   "urls": []
+  },
+  {
+   "key": "person:alun-lewis",
+   "wiki": "Alun Lewis (poet)",
+   "urls": []
+  },
+  {
+   "key": "person:alun-lewis-2",
+   "wiki": "Alun Lewis (writer)",
+   "urls": []
+  },
+  {
+   "key": "person:gareth-edwards",
+   "wiki": "Gareth Edwards (rugby union)",
+   "urls": []
+  },
+  {
+   "key": "person:gareth-edwards-2",
+   "wiki": "Gareth Edwards (rugby union, born 1947)",
+   "urls": []
+  },
+  {
+   "key": "person:david-emanuel",
+   "wiki": "David Emanuel (fashion designer)",
+   "urls": []
+  },
+  {
+   "key": "person:david-emanuel-2",
+   "wiki": "David and Elizabeth Emanuel",
+   "urls": []
+  },
+  {
+   "key": "person:jade-jones",
+   "wiki": "Jade Jones (taekwondo)",
+   "urls": []
+  },
+  {
+   "key": "person:jade-jones-2",
+   "wiki": "Jade Jones (athlete)",
+   "urls": []
+  }
+ ]
 }
