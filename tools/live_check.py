@@ -12,6 +12,8 @@ SITE = sys.argv[1] if len(sys.argv) > 1 else "_site"
 LIVE = (sys.argv[2] if len(sys.argv) > 2 else "https://historyofwales.cymru").rstrip("/")
 # Pages that change with the date or are made at the moment of the build: a difference there is expected.
 DAILY = {"/", "/cy/", "/en/daily", "/cy/daily", "/en/onthisday", "/cy/onthisday", "/en/today", "/cy/today"}
+# The weekly quiz says more when the live build has the leaderboard address (LEADERBOARD_URL), which this check has not.
+DAILY |= {"/en/weekly-quiz", "/cy/weekly-quiz"}
 
 def words(page):
     m = re.search(r"<main\b.*?</main>", page, re.S)
@@ -53,7 +55,7 @@ same = [r for r in res if r[1] == "same"]
 bad = [r for r in res if r[1] != "same" and r[0] not in DAILY]
 daily = [r for r in res if r[1] != "same" and r[0] in DAILY]
 print(f"{len(pages)} pages built; {len(same)} the same on {LIVE}; {len(bad)} not the same; "
-      f"{len(daily)} daily pages that change by themselves")
+      f"{len(daily)} pages that change by themselves (daily pages, the quiz leaderboard)")
 for a, kind, note in bad[:200]:
     print(f"  {kind}: {a}" + (f"\n      {note}" if note else ""))
 summary = os.environ.get("GITHUB_STEP_SUMMARY")
