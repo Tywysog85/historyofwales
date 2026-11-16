@@ -1,29 +1,8 @@
 {
- "branch": "claude/project-thread-qgws5g",
- "out": "_research/glyn3",
- "items": [
-  {
-   "key": "person:rhydderch-ab-ieuan-llwyd",
-   "wiki": "White Book of Rhydderch",
-   "urls": [
-    "https://en.wikipedia.org/wiki/Ieuan_ap_Rhydderch_ab_Ieuan_Llwyd",
-    "https://en.wikipedia.org/wiki/David_Hanmer",
-    "https://cy.wikipedia.org/wiki/Llyfr_Gwyn_Rhydderch",
-    "https://cy.wikipedia.org/wiki/Llywelyn_Fychan_ap_Llywelyn_Goch_ap_Llywelyn_Gaplan",
-    "https://cy.wikipedia.org/wiki/Ieuan_ap_Rhydderch"
-   ]
-  },
-  {
-   "key": "person:hywel-fychan",
-   "wiki": "Red Book of Hergest",
-   "urls": [
-    "https://en.wikipedia.org/wiki/Englynion_y_Clywaid",
-    "https://cy.wikipedia.org/wiki/Llyfr_Coch_Hergest",
-    "https://cy.wikipedia.org/wiki/Llyfr_Coch_Talgarth"
-   ]
-  }
- ],
- "wiki_chars": 14000,
- "page_chars": 7000,
- "redo": true
+ "branch": "",
+ "out": "_research/text/next",
+ "wiki_chars": 9000,
+ "page_chars": 9000,
+ "cy_chars": 2500,
+ "items": []
 }
