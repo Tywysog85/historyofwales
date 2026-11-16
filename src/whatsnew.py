@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Waldo, Megan Lloyd George, the muon man of Cwmsychbant and The Corn Is Green",
+     "Waldo, Megan Lloyd George, dyn y mwon o Gwmsychbant a The Corn Is Green",
+     "Ten more people of the twentieth century now have full pages with sources: Megan Lloyd George, the first woman MP from Wales, the physicist Evan James Williams, the poets Waldo Williams, Idris Davies and Caradog Prichard, the novelist T. Rowland Hughes, the writer Glyn Jones, the painter Ceri Richards, the playwright Emlyn Williams and the composer Grace Williams.",
+     "Mae gan ddeg arall o bobl yr ugeinfed ganrif dudalennau llawn gyda ffynonellau: Megan Lloyd George, yr AS benywaidd gyntaf o Gymru, y ffisegydd Evan James Williams, y beirdd Waldo Williams, Idris Davies a Charadog Prichard, y nofelydd T. Rowland Hughes, yr awdur Glyn Jones, yr arlunydd Ceri Richards, y dramodydd Emlyn Williams a’r cyfansoddwr Grace Williams.",
+     "person-waldo-williams.html"),
     ("2026-11-16", "Nye Bevan and the NHS, Gwenallt, Iorwerth Peate of St Fagans and Ivor Novello",
      "Nye Bevan a’r GIG, Gwenallt, Iorwerth Peate Sain Ffagan ac Ivor Novello",
      "Ten more people of the twentieth century now have full pages with sources: Aneurin Bevan, who founded the National Health Service, Iorwerth Peate, who gave Wales St Fagans, Sir Ifan ab Owen Edwards of the Urdd, the poets Gwenallt and Cynan, Lewis Valentine of Penyberth, the preacher Martyn Lloyd-Jones, the artist and poet David Jones, the writer Rhys Davies and the songwriter Ivor Novello.",
