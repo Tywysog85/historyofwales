@@ -151,13 +151,17 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     cx.fillStyle = hz; cx.fillRect(0, eb - eh * 0.75, W, eh * 0.85);
     /* where the device can draw it, the mountain and castle are real 3D on their own canvas (tools/land3d.src.js); until that is ready only the sky shows */
     /* the opening is staged: sky and title first, then the words, then the land fades in (never before 1.2 s, so it does not arrive under a half-drawn title), then the dragon flies in */
-    var L3 = window.HCL3 && HCL3.ready && performance.now() > 1200 && FONTS, noLand = L3 || window.HCL3_WANT || (SLOW && !STILL_IMG.failed), STILLP = SLOW && STILL_IMG.land;
+    var L3 = window.HCL3 && HCL3.ready && performance.now() > 1200 && FONTS, noLand = L3 || window.HCL3_WANT || (SLOW && !STILL_IMG.failed);
+    /* the still picture of the same land (about 50 KB on phones) stands in while the 3D files load, and stays under the 3D land
+       until that has finished fading in, so the land never blinks (site audit, November 2026: "a lightweight preview first") */
+    var STILLP = STILL_IMG.land && (SLOW || (window.HCL3_WANT && !(LANDT && t > LANDT + 1700)));
     if (L3 || STILLP) {
       /* the valley mist the mountains rise out of, which also hides the stars below the skyline. It is dark at night and a soft blue
          haze by day: a light grey mist read as a flat grey sheet behind the castle at night (Ifan, 13 Nov 2026), so keep it dark. */
       var vm = cx.createLinearGradient(0, eb - eh * 0.7, 0, H), mistC = mixHex(mixHex(SKY.sky[2], SKY.sky[1], 0.45), mixHex("#262b3d", "#444d68", SKY.sun), 0.7), vc = hex(mistC).join(",");
       vm.addColorStop(0, "rgba(" + vc + ",0)"); vm.addColorStop(0.34, "rgba(" + vc + ",.9)"); vm.addColorStop(0.55, "rgba(" + vc + ",1)"); vm.addColorStop(1, SKY.sky[3]); cx.fillStyle = vm; cx.fillRect(0, eb - eh * 0.7, W, H);
-      if (!L3) drawStillLand(stacked); else {
+      if (STILLP) drawStillLand(stacked);
+      if (L3) {
         if (!FLAG) FLAG = flagArt(); /* the mountains stand close behind the castle (Ifan, 14 Nov 2026): on phones and in phone desktop mode they are drawn 1.2 times bigger and lower, and the moor melts away sooner (fade, metres from the eye) so little flat ground shows between the castle and the mountains */
         var mk = stacked ? 1.2 : 1, mdy = stacked ? 0.1 : 0.02;
         HCL3.frame({ W: W, H: H, sumX: sumX - ew * 0.13, sumY: sumY + ew * (0.15 + mdy), ppm: ew / 2000 * mk, ground: stacked ? { x: W * 0.7, y: eb - eh * 0.07 - sy * 0.04, ppm: Math.min(W * 0.0095, eh * 0.019), tilt: narrow ? 0 : 0.12, fade: narrow ? [450, 1000] : [600, 1300] } : { x: Math.min(W * 0.885, W - H * 0.3) - mouse * 9, y: H * 0.7 - sy * 0.1, ppm: H * 0.0098, tilt: 0.1, fade: [800, 1600] }, castle: true, t: t, sun: SKY.sun, fog: mixHex(SKY.sky[2], SKY.sky[1], 0.45), mist: mistC, flag: FLAG, flagV: FLAGV });
@@ -365,6 +369,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         var di = new Image(); di.onload = function () { STILL_IMG.dragon = di; }; di.src = "dragon-red.webp";
       } else if (gl3 && !lowMem && !(navigator.connection && navigator.connection.saveData)) {
         window.HCD3_WANT = window.HCL3_WANT = 1;
+        var narrowP = Math.min(innerWidth, screen.width) < 1100; STILL_IMG.ref = narrowP ? STILL_REF.p : STILL_REF.w;
+        var lp = new Image(); lp.onload = function () { STILL_IMG.land = lp; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (SKY.sun > 0.5 ? "day" : "night") + ".webp?v=2"; /* the preview: same file and number as the still pictures below */
         var c3 = document.createElement("canvas"); c3.id = "sky3d"; c3.setAttribute("aria-hidden", "true"); cv.after(c3);
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
         /* the 3D scene starts downloading once the page itself has loaded, so the words, fonts and pictures come first on a slow phone */
@@ -565,8 +571,20 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     // (just after midnight, or a page kept open), drop its "Today" label until the real day is drawn below.
     var od0 = $("#today-box .otd-date");
     if (od0 && od0.dataset.md && od0.dataset.md !== mdOf(new Date())) { var lab0 = od0.querySelector(".lab"); if (lab0) lab0.textContent = ""; }
-    fetch("onthisday.json").then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (d) { OTD = d; renderToday(); }).catch(function () {});
+    /* the panel build.py wrote is already today's, so the whole year's list (onthisday.json, about 180 KB) is fetched only when
+       the visitor reaches for another day, or when the written panel is not today's (site audit, November 2026) */
+    var otdWant = null;
+    var loadOTD = function (then) {
+      if (OTD) { if (then) then(); return; }
+      if (then) otdWant = then;
+      if (loadOTD.busy) return; loadOTD.busy = 1;
+      fetch("onthisday.json").then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (d) { OTD = d; var w = otdWant; otdWant = null; if (w) w(); else if (otdStale) renderToday(); }).catch(function () { loadOTD.busy = 0; });
+    };
+    var otdStale = !(od0 && od0.dataset.md === mdOf(new Date()));
+    if (otdStale) loadOTD();
+    ["pointerover", "focusin", "touchstart"].forEach(function (t) { $("#today-box").addEventListener(t, function () { loadOTD(); }, { once: true, passive: true }); });
     $("#today-box").addEventListener("click", function (ev) {
+      if (!OTD && ev.target.closest("[data-otd-day], [data-otd]")) { var tgt = ev.target; loadOTD(function () { tgt.dispatchEvent(new MouseEvent("click", { bubbles: true })); }); return; }
       var w = ev.target.closest("[data-otd-day]"), b = ev.target.closest("[data-otd]"), today = mdOf(new Date());
       if (w) { otdDay = w.dataset.otdDay === today ? null : w.dataset.otdDay; otdAll = false; renderToday(); var f0 = $("#today-box [data-otd-day='" + w.dataset.otdDay + "']"); if (f0) f0.focus(); return; }
       if (!b) return;
@@ -624,7 +642,13 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   }
 
   /* ---------- Evidence labels: archaeology, early chronicle, recorded (src/evidence.py) ---------- */
-  function eviTag(k) { var l = D.EVL && D.EVL[k]; return l ? '<span class="evi" data-k="' + k + '"><span class="vh"> (</span>' + esc(T(l[0], l[1])) + '<span class="vh">)</span></span>' : ""; }
+  /* src: source keys from D.EVSRC / D.PSRC ("hb", or "gildas+ac"), named from D.SRCN after an "early chronicle" label (src/evidence.py tag() writes the same) */
+  function eviTag(k, keys) {
+    var l = D.EVL && D.EVL[k]; if (!l) return "";
+    var src = keys && D.SRCN ? [0, 1].map(function (n) { return keys.split("+").map(function (x) { return (D.SRCN[x] || [])[n] || ""; }).join("; "); }) : null;
+    if (!src) return '<span class="evi" data-k="' + k + '"><span class="vh"> (</span>' + esc(T(l[0], l[1])) + '<span class="vh">)</span></span>';
+    return '<span class="evi" data-k="' + k + '"><span class="vh"> (</span>' + esc(T(l[0], l[1])) + '<span class="vh">:</span></span><span class="evi-src"><span aria-hidden="true">· </span>' + esc(T(src[0], src[1])) + '<span class="vh">)</span></span>';
+  }
 
   /* ---------- Timeline ---------- */
   var tlEra = "all", tlTopic = "", evEls = [], active = -1, shownYear = EVENTS[0][E_Y], yrAnim = null;
@@ -663,7 +687,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (!tlKeep(e, i)) return;
       n++;
       if (e[E_ERA] !== last) { var E = ERA[e[E_ERA]]; html += '<li class="era-head" id="era-' + E.id + '" data-era="' + E.id + '"><span class="eyebrow">' + T(E.spanEn, E.spanCy) + "</span><h3>" + T(E.en, E.cy) + '</h3><button type="button" data-open="' + E.id + '">' + T("Read the chapter", "Darllen y bennod") + "</button></li>"; last = e[E_ERA]; }
-      html += '<li class="ev' + (D.EVS ? " wl-card" : "") + (e[E_KEY] ? " key" : "") + '" id="ev-' + i + '" data-i="' + i + '" data-era="' + e[E_ERA] + '"><time>' + yearLabel(e) + "</time><h4>" + esc(T(e[E_TEN], e[E_TCY])) + eviTag(D.EVK && D.EVK.charAt(i)) + "</h4><p>" + esc(T(e[E_BEN], e[E_BCY])) + '</p><div class="links">' +
+      html += '<li class="ev' + (D.EVS ? " wl-card" : "") + (e[E_KEY] ? " key" : "") + '" id="ev-' + i + '" data-i="' + i + '" data-era="' + e[E_ERA] + '"><time>' + yearLabel(e) + "</time><h4>" + esc(T(e[E_TEN], e[E_TCY])) + eviTag(D.EVK && D.EVK.charAt(i), D.EVSRC && D.EVSRC[i]) + "</h4><p>" + esc(T(e[E_BEN], e[E_BCY])) + '</p><div class="links">' +
         (D.EVS ? '<a class="wl" href="event-' + D.EVS[i] + '.html">' + esc(T(e[E_TEN], e[E_TCY])) + "</a>" : "") +
         (e[E_PLACE] ? '<button type="button" class="maplink" data-map="' + e[E_PLACE] + '"><svg aria-hidden="true"><use href="#i-pin"/></svg>' + T("See it on the map", "Gweld ar y map") + "</button>" : "") + "</div></li>";
     });
@@ -961,7 +985,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var more = $("#people-more"); more.hidden = P_PAGE || pEra !== "all" || pField !== "all"; more.textContent = pAll ? T("Show fewer", "Dangos llai") : T("Show all " + PEOPLE.length + " people", "Dangos pob un o’r " + PEOPLE.length);
     $("#people-grid").innerHTML = list.map(function (p) {
       var name = T(p[3], p[4]), other = lang === "en" ? p[4] : p[3], link = "person-" + p[0] + ".html", ph = D.PPH[p[0]];
-      return '<article class="plaque wl-card" data-era="' + p[1] + '"><div class="top-row"><span class="ava" aria-hidden="true">' + initials(p[3]) + (ph ? '<img src="' + ph + '" alt="" width="96" height="96" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : "") + '</span><div><span class="dates">' + esc(p[2]) + "</span><h3>" + esc(name) + '</h3></div></div><span class="epi">' + esc(T(p[5], p[6])) + (other !== name ? " · " + esc(other) : "") + "</span>" + ((D.PFIRST || {})[p[0]] ? '<span class="first-tag">★ ' + esc(T(D.PFIRST[p[0]][1], D.PFIRST[p[0]][2])) + "</span>" : "") + eviTag((D.PEVK || {})[p[0]] || "r") + "<p>" + esc(T(p[7], p[8])) + '</p><a class="wl" href="' + link + '">' + esc(name) + "</a></article>";
+      return '<article class="plaque wl-card" data-era="' + p[1] + '"><div class="top-row"><span class="ava" aria-hidden="true">' + initials(p[3]) + (ph ? '<img src="' + ph + '" alt="" width="96" height="96" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : "") + '</span><div><span class="dates">' + esc(p[2]) + "</span><h3>" + esc(name) + '</h3></div></div><span class="epi">' + esc(T(p[5], p[6])) + (other !== name ? " · " + esc(other) : "") + "</span>" + ((D.PFIRST || {})[p[0]] ? '<span class="first-tag">★ ' + esc(T(D.PFIRST[p[0]][1], D.PFIRST[p[0]][2])) + "</span>" : "") + eviTag((D.PEVK || {})[p[0]] || "r", D.PSRC && D.PSRC[p[0]]) + "<p>" + esc(T(p[7], p[8])) + '</p><a class="wl" href="' + link + '">' + esc(name) + "</a></article>";
     }).join("");
   }
   $("#people-more").onclick = function () { pAll = !pAll; renderPeople(); if (!pAll) goTo($("#people")); };

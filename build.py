@@ -38,6 +38,7 @@ import places3 as PL3  # noqa: E402  (historic places of importance: their peopl
 import visit as VS  # noqa: E402  (the Visiting box on place pages and the map card, src/visit.py)
 import pictures as PX  # noqa: E402  (a real picture at the top of every page and on its card: src/pictures.py)
 import thumbs as TH  # noqa: E402  (small copies of pictures for the cards: src/thumbs.py)
+import emailpics as EMP  # noqa: E402  (JPEG pictures for the weekly email: src/emailpics.py)
 import panels as PN  # noqa: E402  (picture backgrounds for the plain panels: src/panels.py)
 import thennow as TN  # noqa: E402  (then and now sliders: src/thennow.py, src/static/thennow.js, src/thennow.css)
 PX.check()
@@ -735,7 +736,7 @@ def event_li(ev, k=0, title_link=False):
     links = f'<a class="wl" href="{EP.href(ev)}">{bi(ev[5], ev[6])}</a>'
     title = f'<a href="{EP.href(ev)}">{bi(ev[5], ev[6])}</a>' if title_link else bi(ev[5], ev[6])
     if ev[0] in EVID.EARLY:  # how we know: src/evidence.py
-        title += EVID.tag(EVID.event_kind(ev), bi)
+        title += EVID.tag(EVID.event_kind(ev), bi, EVID.event_src(ev))
     own = event_pic(ev, sl)
     pic = row_pic(own, ERA.get(ev[0], ERA["medieval"])["ill"])
     bg = "" if own else row_bg(theme_bg(f"{ev[5]} | {ev[7]}", zlib.crc32(ev[5].encode())))  # no picture of its own: one behind it
@@ -756,7 +757,7 @@ def plaque_pic(p):
 
 def plaque(p, link=True):
     return (f'<article class="plaque has-pic{" wl-card" if link else ""}" id="{p[0]}" data-era="{p[1]}">{plaque_pic(p)}<span class="dates">{bi(p[2], date_cy(p[2]))}</span><h3>{bi(p[3], p[4])}</h3>'
-            f'<span class="epi">{bi(p[5], p[6])}</span>{EVID.tag(EVID.person_kind(p), bi)}<p>{bi(p[7], p[8])}</p>'
+            f'<span class="epi">{bi(p[5], p[6])}</span>{EVID.tag(EVID.person_kind(p), bi, EVID.person_src(p))}<p>{bi(p[7], p[8])}</p>'
             + (f'<a class="wl" href="person-{p[0]}.html">{bi(p[3], p[4])}</a>' if link else "")
             + '</article>')
 
@@ -1137,7 +1138,7 @@ def person_page(p):
     pager = (f'<a class="btn" href="person-{prev_p[0]}.html">← {bi(prev_p[3], prev_p[4])}</a>' if prev_p else f'<a class="btn" href="era-{eid}.html">← {bi(era["en"], era["cy"])}</a>') + \
             (f'<a class="btn solid" href="person-{next_p[0]}.html">{bi(next_p[3], next_p[4])} →</a>' if next_p else '<a class="btn solid" href="people.html">' + bi("All people", "Pawb") + " →</a>")
     fld = FIELD_LABEL.get(P2.FIELD.get(slug))
-    meta = (f'<div class="person-meta"><span>{bi(p[2], date_cy(p[2]))}</span> {EVID.tag(EVID.person_kind(p), bi)} <span>{bi(p[5], p[6])}</span> <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>'
+    meta = (f'<div class="person-meta"><span>{bi(p[2], date_cy(p[2]))}</span> {EVID.tag(EVID.person_kind(p), bi, EVID.person_src(p))} <span>{bi(p[5], p[6])}</span> <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>'
             + (f' <a href="people.html?field={P2.FIELD[slug]}">{bi(*fld)}</a>' if fld else "") + '</div>' + first_badge(slug))
     rl = realm_links(f"person-{slug}.html") + ft_link_for_person(f"person-{slug}.html") + saints_links(f"person-{slug}.html") + lit_link(slug)
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
@@ -1343,7 +1344,7 @@ def quiz_sheet(era, n=10):
     pick = sorted(pick, key=lambda x: x[5])  # mixed order: alphabetical by title, not by date
     years = sorted(pick, key=lambda x: x[1])
     letters = "ABCDEFGHIJKL"
-    rows = "".join(f'<tr><td>{k + 1}</td><td>{bi(ev[5], ev[6])} {EVID.tag(EVID.event_kind(ev), bi)}</td><td class="blank"></td></tr>' for k, ev in enumerate(pick))
+    rows = "".join(f'<tr><td>{k + 1}</td><td>{bi(ev[5], ev[6])} {EVID.tag(EVID.event_kind(ev), bi, EVID.event_src(ev))}</td><td class="blank"></td></tr>' for k, ev in enumerate(pick))
     bank = " · ".join(f"<b>{letters[k]}</b> {bi(year_label(ev), year_label(ev, True))}" for k, ev in enumerate(years))
     key = ", ".join(f"{k + 1}{letters[years.index(ev)]}" for k, ev in enumerate(pick))
     return (f'<div class="sheet-print"><h3 class="sheet-h">{bi(era["en"], era["cy"])}: {bi("match the event to the date", "parwch y digwyddiad â’r dyddiad")}</h3>'
@@ -4183,6 +4184,9 @@ DATA = dict(
     # the people who are not "recorded", and the words of the labels
     EVK="".join(EVID.event_kind(ev) if ev[0] in EVID.EARLY else "-" for ev in D.EVENTS),
     PEVK={p[0]: EVID.person_kind(p) for p in D.PEOPLE if EVID.person_kind(p) != "r"}, EVL=EVID.LABELS,
+    # the source and date beside an "early chronicle" label (src/evidence.py SOURCES): by event number and by person slug
+    EVSRC={str(i): EVID.event_src_key(ev) for i, ev in enumerate(D.EVENTS) if ev[0] in EVID.EARLY and EVID.event_src_key(ev)},
+    PSRC={p[0]: EVID.person_src_key(p) for p in D.PEOPLE if EVID.person_src_key(p)}, SRCN=EVID.SOURCES,
 )
 # the avatars on the people cards: the small copy (src/thumbs.py), and a picture for people whose page has one
 DATA["PPH"] = {k: TH.thumb(v) for k, v in DATA["PPH"].items()}
@@ -4208,7 +4212,7 @@ def ssr_person(p):
             + f'</span><div><span class="dates">{bi(p[2], date_cy(p[2]))}</span><h3>{bi(p[3], p[4])}</h3></div></div>'
             f'<span class="epi">{bi(p[5], p[6])}{(" · " + e(other)) if other else ""}</span>'
             + (f'<span class="first-tag">★ {bi(first[1], first[2])}</span>' if first else "")
-            + EVID.tag(EVID.person_kind(p), bi)
+            + EVID.tag(EVID.person_kind(p), bi, EVID.person_src(p))
             + f'<p>{bi(p[7], p[8])}</p><a class="wl" href="person-{slug}.html">{bi(p[3], p[4])}</a></article>')
 
 
@@ -4664,11 +4668,12 @@ _pp_hero = (f'<header class="era-hero has-art" id="top" data-era="industrial"><d
             f'<span class="l-cy" lang="cy">{len(D.PEOPLE)} o bobl o bob oes: brenhinoedd a thywysogion, beirdd, seintiau, gwyddonwyr, dyfeiswyr, fforwyr, cantorion, actorion, arwyr y campau a diwygwyr. Mae gan bob un ei dudalen ei hun a dolen y gallwch ei rhannu.</span></p></div></header>')
 people_fragment = app_page("people.html", "Famous Welsh people · History of Wales", f"{len(D.PEOPLE)} famous Welsh people from every age of Welsh history: kings, princes, poets, saints, scientists, inventors, singers and sporting heroes, each with their own page.",
                            _pp_hero, "people_section.html", "people.html", "#people")
-_mp_hero = (f'<header class="era-hero has-art" id="top" data-era="medieval"><div class="hero-art">{A.scene("castle", COL["medieval"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a></p>'
+_mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medieval"><div class="hero-art">{A.scene("castle", COL["medieval"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a></p>'
             '<p class="span" data-cy="Map">Map</p>'
             '<h1 data-cy="Lle digwyddodd">Where it happened</h1>'
-            f'<p class="lede"><span class="l-en" lang="en">{len(D.PLACES)} historic places on one map of Wales. Choose a pin to read the story behind the place, switch to Kingdoms to watch the map of Wales change, or type your town to find the history near you.</span>'
-            f'<span class="l-cy" lang="cy">{len(D.PLACES)} o leoedd hanesyddol ar un map o Gymru. Dewiswch bin i ddarllen y stori y tu ôl i’r lle, newidiwch i’r teyrnasoedd i weld map Cymru’n newid, neu teipiwch eich tref i ganfod yr hanes yn eich ymyl.</span></p>'
+            # phones show only the first sentence (.lede-rest is hidden there), so the town search is reached sooner (site audit, November 2026)
+            f'<p class="lede"><span class="l-en" lang="en">{len(D.PLACES)} historic places on one map of Wales.<span class="lede-rest"> Choose a pin to read the story behind the place, switch to Kingdoms to watch the map of Wales change, or type your town to find the history near you.</span></span>'
+            f'<span class="l-cy" lang="cy">{len(D.PLACES)} o leoedd hanesyddol ar un map o Gymru.<span class="lede-rest"> Dewiswch bin i ddarllen y stori y tu ôl i’r lle, newidiwch i’r teyrnasoedd i weld map Cymru’n newid, neu teipiwch eich tref i ganfod yr hanes yn eich ymyl.</span></span></p>'
             '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a></p></div></header>')
 map_fragment = app_page("map.html", "Map of Wales · History of Wales", f"An interactive map of Welsh history: {len(D.PLACES)} historic places with their stories, the kingdoms of Wales through time, and the history near you.",
                         _mp_hero, "map_section.html", "map.html", "#map")
@@ -5142,6 +5147,28 @@ def _css_braces(css):
         raise SystemExit(f"site.css: {depth} '{{' never closed; look for a missing '}}' in src/*.css")
 
 
+def home_data(data, towns):
+    """The home page's copy of the shared history data (data.js): the same lists, without the long words it never shows.
+    The site audit of November 2026 measured data.js at about 253 KB sent to every home page visitor. The home page writes its
+    people, places and timeline into the HTML itself (the ssr_* functions); app.js there only needs names, dates and links, plus
+    the long words of the twelve featured people, the turning points (the age pop-ups) and the events the daily challenge can
+    pick (year 500 or later, not "c."). Everything else keeps its place in the lists, emptied, so no index moves.
+    Checked by opening the home page with every list watched (SKILLS.md, "A lighter home page")."""
+    d = json.loads(data)
+    feat = set(d.get("FEATURED", []))
+    for p in d.get("PEOPLE", []):
+        if p[0] not in feat and len(p) > 8:
+            p[7] = p[8] = ""
+    for e in d.get("EVENTS", []):
+        if len(e) > 9 and not e[9] and not (e[1] >= 500 and not e[2]):
+            e[7] = e[8] = ""
+    for p in d.get("PLACES", []):  # the place card with these words is on the map page, not the home page
+        p["dEn"] = p["dCy"] = ""
+        p.pop("vis", None)
+    d["PPH"] = {k: v for k, v in d.get("PPH", {}).items() if k in feat}
+    return f"var DATA = {json.dumps(d, ensure_ascii=False, separators=(',', ':'))};\nvar TOWNS = {towns};\n"
+
+
 def shared_assets(pages):
     files = {"sprite.svg": SPRITE}
     # The line drawings (#i-castle and the rest) live in sprite.svg, not in every page. A page used to carry them inline and
@@ -5167,7 +5194,11 @@ def shared_assets(pages):
                 data_js = f"var DATA = {m.group(1)};\nvar TOWNS = {m.group(2)};\n"
                 app_js = m.group(3)
             if data_js == f"var DATA = {m.group(1)};\nvar TOWNS = {m.group(2)};\n" and app_js == m.group(3):
-                text = text[:m.start()] + f'<script src="data.js?v={_fp(data_js)}" defer></script>\n<script src="app.js?v={_fp(app_js)}" defer></script>' + text[m.end():]
+                src = "data.js"
+                if name == "index.html":  # the home page gets a lighter copy (home_data below); its Welsh twin is made from it
+                    files["data-home.js"] = home_data(m.group(1), m.group(2))
+                    src = "data-home.js"
+                text = text[:m.start()] + f'<script src="{src}?v={_fp(files.get(src) or data_js)}" defer></script>\n<script src="app.js?v={_fp(app_js)}" defer></script>' + text[m.end():]
         pages[name] = text
     if data_js is not None:
         files["data.js"] = data_js
@@ -5368,6 +5399,7 @@ def main():
         (shutil.copytree if os.path.isdir(sp) else shutil.copy)(sp, os.path.join(out, f))
     if TH.OK:
         print(f"Made {TH.write(out)} small card pictures")
+    print(f"Made {EMP.write(out, otd_rows(), WN.NEWS, card_pic)} pictures for the weekly email")
     write(os.path.join(out, "welsh.js"), welsh_js())
     write(os.path.join(out, "placenames.js"), placenames_js())
     for name, text in quiz_week_files(pages).items():   # the weekly quiz, a file a week
