@@ -37,6 +37,7 @@ SECTIONS = {
     "topic": ("topics", "pynciau", "topics"),
     "saints": ("saints", "seintiau", "saints"),
     "court": ("courts", "llysoedd", None),
+    "text": ("texts", "testunau", "texts"),
 }
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top

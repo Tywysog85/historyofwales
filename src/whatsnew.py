@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Every old Welsh text, in one place", "Pob hen destun Cymraeg, mewn un lle",
+     "A new page names every early Welsh text and every single poem of the Books of Aneirin and Taliesin, the Black Book and the Red Book, and 33 texts have pages of their own for the first time: the englyn on Padarn’s staff, the stanzas of the months, Arthur and Caledfwlch, King March’s ears, the Welsh tales of Walter Map, and the tales the people of Eryri told Edward Lhuyd.",
+     "Mae tudalen newydd yn enwi pob testun Cymraeg cynnar a phob cerdd unigol yn Llyfrau Aneirin a Thaliesin, y Llyfr Du a’r Llyfr Coch, ac mae gan 33 o destunau eu tudalennau eu hunain am y tro cyntaf: englyn ffon Padarn, englynion y misoedd, Arthur a Chaledfwlch, clustiau March, chwedlau Cymreig Walter Map, a’r straeon a adroddodd pobl Eryri wrth Edward Lhuyd.",
+     "texts.html"),
     ("2026-11-16", "Roman Wales, told in full", "Cymru Rufeinig, yn llawn",
      "Every Roman Wales page on the timeline is now a three-minute read: Penycloddiau, the greatest hillfort in Wales, the Nemesis curse from the Caerleon arena, the snake bracelets of Dolaucothi, Saint Cybi in the fort at Holyhead, and the Silures honouring a governor in their own name.",
      "Mae pob tudalen o Gymru Rufeinig ar y llinell amser yn ddarlleniad tri munud bellach: Pen-y-cloddiau, bryngaer fwyaf Cymru, melltith Nemesis o arena Caerllion, breichledau neidr Dolaucothi, Sant Cybi yn y gaer yng Nghaergybi, a’r Silwriaid yn anrhydeddu llywodraethwr yn eu henw eu hunain.",
