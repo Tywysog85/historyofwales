@@ -38,7 +38,7 @@ import listen as L  # noqa: E402
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 import welsh_words as WW  # noqa: E402
 
-_CY = set()
+_CY, _CY_WIDE = set(), set()
 PAGES_PATH = os.path.join(ROOT, "_listen", "pages.json")
 try:
     PAGES = json.load(open(PAGES_PATH, encoding="utf-8"))
@@ -62,14 +62,21 @@ def wanted_pages():
     return [k for k in sorted(PAGES or {}) if any(fnmatch.fnmatchcase(k, p) for p in pats)]
 
 
-def cy_words():
-    """Every word in the Welsh text of the long reads (for telling the Welsh words in the English text)."""
+def cy_words(wide=False):
+    """Every word in the Welsh text of the long reads (for telling the Welsh words in the English text). wide: the
+    Welsh text of every page as well, less any new word the English text writes in small letters (an English word)."""
     if not _CY:
         for x in F.STORIES:
             for s in L.spoken(x, "cy"):
                 for _, t in s["parts"]:
                     _CY.update(WW.tokens(t))
-    return _CY
+    if wide and not _CY_WIDE:
+        for x in (PAGES or {}).values():
+            _CY_WIDE.update(w for t in x.get("pCy", []) if isinstance(t, str) for w in WW.tokens(t))
+        english = WW.english_words(t for x in list(F.STORIES) + list((PAGES or {}).values()) for t in x.get("pEn", []) if isinstance(t, str))
+        _CY_WIDE.difference_update({w for w in _CY_WIDE if w.lower() in english})
+        _CY_WIDE.update(_CY)
+    return _CY_WIDE if wide else _CY
 
 REQUEST = os.path.join(ROOT, "tools", "listen_request.json")
 UA = "HistoryOfWalesSiteBuilder/1.0 (https://historyofwales.cymru; static site build)"
@@ -85,6 +92,9 @@ VOICES = {
     # the same two multilingual voices told to say each Welsh word and name the Welsh way (tools/welsh_words.py)
     "azure:en-GB-OllieMultilingualNeural+cy": ("azure", "en", "en-GB-OllieMultilingualNeural+cy", "Ollie"),
     "azure:en-GB-AdaMultilingualNeural+cy": ("azure", "en", "en-GB-AdaMultilingualNeural+cy", "Ada"),
+    # +cy2: the same, spotting more Welsh names (tools/welsh_words.py is_welsh_wide); +nia: those names said by Nia
+    "azure:en-GB-AdaMultilingualNeural+cy2": ("azure", "en", "en-GB-AdaMultilingualNeural+cy2", "Ada"),
+    "azure:en-GB-AdaMultilingualNeural+nia": ("azure", "en", "en-GB-AdaMultilingualNeural+nia", "Ada"),
     "azure:cy-GB-AledNeural": ("azure", "cy", "cy-GB-AledNeural", "Aled"),
     "azure:cy-GB-NiaNeural": ("azure", "cy", "cy-GB-NiaNeural", "Nia"),
     # Kokoro (free, Apache 2.0, hexgrad/Kokoro-82M): British English voices, and its best American one for comparison
@@ -216,7 +226,8 @@ class Azure(Engine):
 
     def __init__(self, voice):
         voice, _, mode = voice.partition("+")
-        self.voice, self.lang, self.welsh = voice, voice[:5], mode == "cy"
+        self.voice, self.lang, self.mode = voice, voice[:5], mode
+        self.welsh = mode in ("cy", "cy2", "nia")
         self.key, self.region = os.environ["AZURE_SPEECH_KEY"], os.environ.get("AZURE_SPEECH_REGION", "uksouth")
         self.last = 0.0
 
@@ -226,10 +237,29 @@ class Azure(Engine):
             before, after = PAUSE.get(kind, (0, 0.5))
             if before and i:
                 body += f'<break time="{int(before * 1000)}ms"/>'
-            body += WW.mark(escape(text), cy_words(), lambda run: f'<lang xml:lang="cy-GB">{run}</lang>') if self.welsh else escape(text)
+            if self.mode == "nia":  # each Welsh name in Nia's own Welsh voice; the voices are split out below
+                body += WW.mark(escape(text), cy_words(True), lambda run: f"\x00{run}\x01", wide=True)
+            elif self.welsh:
+                body += WW.mark(escape(text), cy_words(self.mode == "cy2"), lambda run: f'<lang xml:lang="cy-GB">{run}</lang>', wide=self.mode == "cy2")
+            else:
+                body += escape(text)
             if after:
                 body += f'<break time="{int(after * 1000)}ms"/>'
         rate = f"{round((SPEED['azure'] - 1) * 100):+d}%"
+        if self.mode == "nia":
+            segs = []  # [voice, text]; a piece with no words (", ", a pause) joins its neighbour: Azure refuses a voice with nothing to say
+            for chunk in re.split(r"(\x00[^\x01]*\x01)", body):
+                v, t = ("cy-GB-NiaNeural", chunk[1:-1]) if chunk.startswith("\x00") else (self.voice, chunk)
+                if not t:
+                    continue
+                if segs and (segs[-1][0] == v or not re.search(r"\w", re.sub(r"<[^>]+>", "", t))):
+                    segs[-1][1] += t
+                elif segs and not re.search(r"\w", re.sub(r"<[^>]+>", "", segs[-1][1])):
+                    segs[-1] = [v, segs[-1][1] + t]
+                else:
+                    segs.append([v, t])
+            voiced = "".join(f'<voice name="{v}">{t}</voice>' for v, t in segs)
+            return f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{self.lang}">{voiced}</speak>'
         return (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{self.lang}">'
                 f'<voice name="{self.voice}">' + (body if self.welsh else f'<prosody rate="{rate}">{body}</prosody>') + '</voice></speak>')
         # (<lang> is not allowed inside <prosody>, so the Welsh-aware voices keep their own pace)
@@ -257,15 +287,22 @@ class Azure(Engine):
                 time.sleep(10 * (attempt + 1))  # a dropped connection or an answer cut short: ask again
         raise SystemExit("Azure did not answer after 8 tries")
 
+    def cost(self, text):
+        """How much of one request a line takes: its characters, or, when Nia says the Welsh names, its share of the
+        50 voice changes Azure allows in one request (counted as 70 characters each)."""
+        if self.mode != "nia":
+            return len(text)
+        return len(text) + 70 * 2 * len(re.findall("\x00", WW.mark(escape(text), cy_words(True), lambda r: "\x00", wide=True)))
+
     def section(self, parts):
         out, chunk, size = array.array("h"), [], 0
         for p in parts + [None]:
-            if p is None or (chunk and size + len(p[1]) > self.MAX):
+            if p is None or (chunk and size + self.cost(p[1]) > self.MAX):
                 out.extend(self.post(self.ssml(chunk)))
                 chunk, size = [], 0
             if p is not None:
                 chunk.append(p)
-                size += len(p[1])
+                size += self.cost(p[1])
         return out
 
 
@@ -401,7 +438,12 @@ def main():
         out = sys.argv[2]
         os.makedirs(out, exist_ok=True)
         s = request().get("sample") or {}
-        x = by_id[s.get("id", "glyndwr")]
+        if s.get("text"):  # a few lines written for the test: {"en": [...], "cy": [...]}
+            t = s["text"]
+            x = {"id": s.get("id", "sample"), "kind": "sample", "en": t.get("title", "Sample"), "cy": t.get("title", "Sample"),
+                 "sumEn": t["en"][0], "sumCy": (t.get("cy") or t["en"])[0], "pEn": t["en"][1:], "pCy": (t.get("cy") or t["en"])[1:]}
+        else:
+            x = by_id[s.get("id", "glyndwr")]
         if os.environ.get("AZURE_SPEECH_KEY"):  # what Microsoft offers for English and Welsh, to choose from
             region = os.environ.get("AZURE_SPEECH_REGION", "uksouth")
             req = urllib.request.Request(f"https://{region}.tts.speech.microsoft.com/cognitiveservices/voices/list",
