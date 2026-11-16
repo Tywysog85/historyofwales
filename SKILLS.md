@@ -1171,6 +1171,13 @@ For the Merthyr Rising long read (`story-merthyr-rising.html`, `src/merthyr.py`)
 - `.github/workflows/release-check.yml` runs it on every push to a `claude/` branch and every pull request to `main`, and keeps the screenshots for a week (Artifacts, "release-shots", on the run's page). A red cross on a pull request means something is broken; the daily tidy's auto-merge waits for green.
 - It serves the folder as GitHub Pages does (an address without `.html` finds the file; a folder finds `index.html`; anything else gets `404.html` with status 404). A build without `SITE_URL` writes github.io addresses in the sitemap; the check reads them against the shortest (home) address, so either works.
 
+### Poems and cynghanedd on the page (16 November 2026)
+For the Dafydd ap Gwilym event page (`src/event_long_dafydd.py`; Ifan: "how he wrote poetry, examples etc").
+- **`src/poembox.py`** makes ready-made HTML for a page's `figs` (a value that starts with `<` goes in as it is). `poem(title, lines, tr_en, tr_cy, where, url)` shows the Welsh lines with the English, or today's Welsh, beside each one (a line `"…"` is a gap). `cyng(kind, line, pattern, tr, how, where)` takes one line of cynghanedd apart: `{1D}` colours an echoed consonant (same number, same colour), `[ynt]` shades a rhyme, ` / ` marks the pause, and `pattern` (`"1D 2R | 1D 2R"`) is the chain shown under the line. `links()` makes cards to other pages. Its CSS goes in next to `EP.CSS` in build.py. Each box carries both languages, so it works on person pages too.
+- **Translations are our own short versions**; the Welsh text and the poem number come from the Swansea edition, and the credit under each box links to the poem.
+- **Reading dafyddapgwilym.net** (blocked here) goes through the research workflow. A poem's pages are `https://dafyddapgwilym.net/AnaServer?dafydd+<n>+compareEdEng.anv+...` (edited text; `compareParaEng` today's Welsh, `compareSimpleEng` English, `compareNotesEng` notes), and `introduction/poem_list_eng.php` gives every poem's number and address. The text comes back without ŵ, ŷ and â (gwr, cwn, wyr): put them back by hand. `text_research.py` now saves a `raw` address with no file ending as `.html`.
+- **A small SVG from Commons** (a manuscript signature) goes in `src/static/` and onto the page as an `<img>` on a light background. Do not send a black-on-clear SVG through `fetch_photos.py`: it makes WebP with no transparency, so the picture would come out black.
+
 ## Working together
 
 - Ifan sends a screenshot plus a short note, and each change is made, checked and published within minutes.

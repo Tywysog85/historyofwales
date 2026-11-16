@@ -5289,6 +5289,8 @@ TOWNP.setup(globals())
 style += TOWNP.CSS
 EP.setup(globals())
 style += EP.CSS
+import poembox as PB  # noqa: E402  (poems and cynghanedd shown line by line: src/poembox.py, the Dafydd ap Gwilym page)
+style += PB.CSS
 TPK.setup(globals())
 import family as FAM  # noqa: E402  (family history: family-history.html, src/family.py)
 FAM.setup(globals())
