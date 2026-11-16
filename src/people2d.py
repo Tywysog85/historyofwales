@@ -60,7 +60,7 @@ PEOPLE = [
     "He signed her to the Beatles’ Apple label, and her first single, ‘Those Were the Days’, went to number one in Britain in 1968 and sold millions around the world. She represented the United Kingdom at the Eurovision Song Contest in 1970, and has kept singing in Welsh."],
    ["Ganed Mary Hopkin ym Mhontardawe yn 1950 a thyfodd i fyny’n canu yn y capel ac yn recordio caneuon gwerin Cymraeg. Pan enillodd y sioe dalent deledu Opportunity Knocks, soniodd y fodel Twiggy amdani wrth Paul McCartney.",
     "Arwyddodd hi i label Apple y Beatles, ac aeth ei sengl gyntaf, ‘Those Were the Days’, i rif un ym Mhrydain yn 1968 a gwerthu miliynau ledled y byd. Cynrychiolodd y Deyrnas Unedig yng Nghystadleuaeth Cân Eurovision yn 1970, ac mae wedi dal ati i ganu yn Gymraeg."]),
- P("bonnie-tyler", "modern", "born 1951", "Bonnie Tyler", "Bonnie Tyler", "Total Eclipse of the Heart", "Total Eclipse of the Heart", "Bonnie_Tyler", "music",
+ P("bonnie-tyler", "modern", "1951–2026", "Bonnie Tyler", "Bonnie Tyler", "Total Eclipse of the Heart", "Total Eclipse of the Heart", "Bonnie_Tyler", "music",
    "Singer from Skewen with the famous husky voice, whose ‘Total Eclipse of the Heart’ was number one in Britain and America in 1983.",
    "Cantores o Sgiwen â’r llais cryg enwog, yr aeth ei ‘Total Eclipse of the Heart’ i rif un ym Mhrydain ac America yn 1983.",
    ["Gaynor Hopkins was born in Skewen near Neath in 1951 and started singing in the pubs and clubs of south Wales. As Bonnie Tyler she had her first big hit with ‘It’s a Heartache’ in 1977.",

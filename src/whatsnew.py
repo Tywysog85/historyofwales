@@ -8,6 +8,7 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Grav, the King and the Pontardawe girl the Beatles signed", "Grav, y Brenin a merch Pontardawe a arwyddwyd gan y Beatles", "Fuller pages for ten more modern Welsh lives: Barry John, Gareth Edwards, Phil Bennett, J. P. R. Williams, Ray Gravell, Mary Hopkin, Bonnie Tyler, Ron Davies, Ken Follett and Steve Jones, with sources beside each fact.", "Tudalennau llawnach i ddeg arall o fywydau Cymry modern: Barry John, Gareth Edwards, Phil Bennett, J. P. R. Williams, Ray Gravell, Mary Hopkin, Bonnie Tyler, Ron Davies, Ken Follett a Steve Jones, gyda ffynonellau wrth bob ffaith.", "person-ray-gravell.html"),
     ("2026-11-16", "Dafydd Iwan, Max Boyce, Lynn the Leap and the Velvet Underground man from Garnant", "Dafydd Iwan, Max Boyce, Lynn the Leap a gŵr y Velvet Underground o’r Garnant",
      "Fuller pages for ten more modern Welsh lives: Brian Josephson, Margaret Price, Neil Kinnock, Meic Stevens, John Cale, Lynn Davies, Dafydd Wigley, Dafydd Iwan, Max Boyce and Clive Sullivan, with sources beside each fact.",
      "Tudalennau llawnach i ddeg arall o fywydau Cymry modern: Brian Josephson, Margaret Price, Neil Kinnock, Meic Stevens, John Cale, Lynn Davies, Dafydd Wigley, Dafydd Iwan, Max Boyce a Clive Sullivan, gyda ffynonellau wrth bob ffaith.",
