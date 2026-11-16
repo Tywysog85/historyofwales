@@ -1,163 +1,146 @@
 {
  "branch": "claude/project-thread-gyljem",
- "out": "_research/text/slate",
+ "out": "_research/text/slate2",
  "wiki_chars": 14000,
  "page_chars": 12000,
  "cy_chars": 4000,
  "items": [
   {
-   "key": "slate:industry",
+   "key": "s2:industry",
    "wiki": "Slate_industry_in_Wales",
+   "wiki_chars": 90000,
    "urls": []
   },
   {
-   "key": "slate:penrhyn",
-   "wiki": "Penrhyn_Quarry",
+   "key": "s2:llechwedd",
+   "wiki": "Llechwedd_quarry",
    "urls": []
   },
   {
-   "key": "slate:dinorwic",
-   "wiki": "Dinorwic_Quarry",
-   "urls": []
-  },
-  {
-   "key": "slate:llechwedd",
-   "wiki": "Llechwedd",
-   "urls": []
-  },
-  {
-   "key": "slate:oakeley",
+   "key": "s2:oakeley",
    "wiki": "Oakeley_Quarry",
    "urls": []
   },
   {
-   "key": "slate:ffestiniog-rly",
-   "wiki": "Ffestiniog_Railway",
+   "key": "s2:greaves",
+   "wiki": "John_Whitehead_Greaves",
    "urls": []
   },
   {
-   "key": "slate:nwqu",
-   "wiki": "North_Wales_Quarrymen's_Union",
+   "key": "s2:porthmadogships",
+   "wiki": "Western_Ocean_Yacht",
    "urls": []
   },
   {
-   "key": "slate:castle",
-   "wiki": "Penrhyn_Castle",
-   "urls": []
-  },
-  {
-   "key": "slate:pennant",
-   "wiki": "Richard_Pennant,_1st_Baron_Penrhyn",
-   "urls": []
-  },
-  {
-   "key": "slate:lordpenrhyn",
-   "wiki": "George_Douglas-Pennant,_2nd_Baron_Penrhyn",
-   "urls": []
-  },
-  {
-   "key": "slate:parry",
-   "wiki": "W._J._Parry",
+   "key": "s2:caban",
+   "wiki": "",
    "urls": [
-    "https://biography.wales/article/s-PARR-JOH-1842"
+    "https://museum.wales/news/148/Hot-topics-on-the-Caban-agenda/",
+    "https://cy.wikipedia.org/wiki/Caban_(chwarel)",
+    "https://www.llechi.cymru/node/228"
    ]
   },
   {
-   "key": "slate:segontium",
+   "key": "s2:arafon",
+   "wiki": "",
+   "urls": [
+    "https://biography.wales/article/s-WILL-HUG-1848",
+    "https://biography.wales/article/s2-WILL-JON-1863"
+   ]
+  },
+  {
+   "key": "s2:victorianweb",
+   "wiki": "",
+   "urls": [
+    "https://victorianweb.org/places/nwales/4.html"
+   ]
+  },
+  {
+   "key": "s2:ntcastle",
+   "wiki": "",
+   "urls": [
+    "https://www.nationaltrust.org.uk/visit/wales/penrhyn-castle-and-garden/history-of-penrhyn-castle",
+    "https://www.nationaltrust.org.uk/visit/wales/penrhyn-castle-and-garden/the-great-penrhyn-quarry-strike"
+   ]
+  },
+  {
+   "key": "s2:unesco",
+   "wiki": "",
+   "urls": [
+    "https://whc.unesco.org/en/list/1633/",
+    "https://www.llechi.cymru/"
+   ]
+  },
+  {
+   "key": "s2:segontium",
+   "wiki": "",
+   "urls": [
+    "https://cadw.gov.wales/visit/places-to-visit/segontium-roman-fort"
+   ]
+  },
+  {
+   "key": "s2:museum",
+   "wiki": "",
+   "urls": [
+    "https://museum.wales/slate/",
+    "https://museum.wales/slate/about/"
+   ]
+  },
+  {
+   "key": "s2:llechwedd-visit",
+   "wiki": "",
+   "urls": [
+    "https://www.llechwedd.co.uk/"
+   ]
+  },
+  {
+   "key": "s2:pennant-cy",
+   "wiki": "",
+   "urls": [
+    "https://cy.wikipedia.org/wiki/Richard_Pennant",
+    "https://cy.wikipedia.org/wiki/Chwarel_y_Penrhyn",
+    "https://cy.wikipedia.org/wiki/Undeb_Chwarelwyr_Gogledd_Cymru"
+   ]
+  },
+  {
+   "key": "s2:lindsay",
+   "wiki": "",
+   "urls": [
+    "https://www.uwp.co.uk/book/the-north-wales-quarrymen-1874-1922/"
+   ]
+  },
+  {
+   "key": "s2:dwb-gee",
+   "wiki": "",
+   "urls": [
+    "https://biography.wales/article/s-GEE-THO-1815"
+   ]
+  },
+  {
+   "key": "s2:dwb-assheton",
+   "wiki": "",
+   "urls": [
+    "https://biography.wales/article/s-SMIT-ASS-1752",
+    "https://biography.wales/article/s-PENN-RIC-1737"
+   ]
+  },
+  {
+   "key": "s2:aber",
+   "wiki": "History_of_Aberystwyth_University",
+   "urls": []
+  },
+  {
+   "key": "s2:bangor",
+   "wiki": "",
+   "urls": [
+    "https://cy.wikipedia.org/wiki/Prifysgol_Bangor"
+   ]
+  },
+  {
+   "key": "s2:segwiki",
    "wiki": "Segontium",
    "urls": []
-  },
-  {
-   "key": "slate:museum",
-   "wiki": "National_Slate_Museum",
-   "urls": []
-  },
-  {
-   "key": "slate:unesco",
-   "wiki": "Slate_Landscape_of_Northwest_Wales",
-   "urls": [
-    "https://whc.unesco.org/en/list/1633/"
-   ]
-  },
-  {
-   "key": "slate:portpenrhyn",
-   "wiki": "Port_Penrhyn",
-   "urls": []
-  },
-  {
-   "key": "slate:nantlle",
-   "wiki": "Nantlle_Valley",
-   "urls": []
-  },
-  {
-   "key": "slate:corris",
-   "wiki": "Corris_Railway",
-   "urls": []
-  },
-  {
-   "key": "slate:penrhynrly",
-   "wiki": "Penrhyn_Quarry_Railway",
-   "urls": []
-  },
-  {
-   "key": "slate:padarnrly",
-   "wiki": "Padarn_Railway",
-   "urls": []
-  },
-  {
-   "key": "slate:porthmadog",
-   "wiki": "Porthmadog",
-   "urls": []
-  },
-  {
-   "key": "slate:blaenau",
-   "wiki": "Blaenau_Ffestiniog",
-   "urls": []
-  },
-  {
-   "key": "slate:bethesda",
-   "wiki": "Bethesda,_Gwynedd",
-   "urls": []
-  },
-  {
-   "key": "slate:aberystwyth",
-   "wiki": "Aberystwyth_University",
-   "urls": []
-  },
-  {
-   "key": "slate:bangoruni",
-   "wiki": "Bangor_University",
-   "urls": []
-  },
-  {
-   "key": "slate:lockout",
-   "wiki": "Penrhyn_Quarry_strike",
-   "urls": []
-  },
-  {
-   "key": "slate:roofing",
-   "wiki": "Slate",
-   "urls": []
-  },
-  {
-   "key": "slate:welsh-slate-exports",
-   "wiki": "Welsh_slate",
-   "urls": []
-  },
-  {
-   "key": "slate:assheton",
-   "wiki": "Thomas_Assheton_Smith",
-   "urls": []
-  },
-  {
-   "key": "slate:gee",
-   "wiki": "Thomas_Gee_(publisher)",
-   "urls": []
-  },
-  {
-   "key": "slate:fairlie",
-   "wiki": "Robert_Francis_Fairlie",
-   "urls": []
   }
- ]
+ ],
+ "redo": false
 }
