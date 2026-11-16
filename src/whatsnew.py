@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Ruth Jones, Rob Brydon and the first woman to win the Eisteddfod Chair", "Ruth Jones, Rob Brydon a’r fenyw gyntaf i ennill Cadair yr Eisteddfod",
+     "Fuller pages in English and Welsh for eight people of Wales today: Mererid Hopwood, Gwyneth Lewis, Patrick Jones, Rob Brydon, Ruth Jones, Julia Gillard of Barry, Sir Michael Moritz and the designer Ross Lovegrove, with sources beside every claim.",
+     "Tudalennau llawnach yn Gymraeg a Saesneg i wyth o bobl Cymru heddiw: Mererid Hopwood, Gwyneth Lewis, Patrick Jones, Rob Brydon, Ruth Jones, Julia Gillard o’r Barri, Syr Michael Moritz a’r cynllunydd Ross Lovegrove, gyda ffynonellau wrth bob honiad.",
+     "person-mererid-hopwood.html"),
     ("2026-11-16", "Rhodri Morgan, Dafydd Elis-Thomas and the Penclawdd boy who wrote The Armed Man", "Rhodri Morgan, Dafydd Elis-Thomas a bachgen Pen-clawdd a ysgrifennodd The Armed Man",
      "Fuller pages in English and Welsh for ten people of modern Wales, from Raymond Williams and Rowan Williams to Sir Karl Jenkins, Sir Terry Matthews and Mark Drakeford, with sources beside every claim.",
      "Tudalennau llawnach yn Gymraeg a Saesneg i ddeg o bobl y Gymru fodern, o Raymond Williams a Rowan Williams i Syr Karl Jenkins, Syr Terry Matthews a Mark Drakeford, gyda ffynonellau wrth bob honiad.",
