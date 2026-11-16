@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "O. M. Edwards, Tom Ellis, Billy Meredith and the Stepney spare wheel",
+     "O. M. Edwards, Tom Ellis, Billy Meredith ac olwyn sbâr Stepney",
+     "The last ten full life stories of the Industrial Age, in English and Welsh with sources beside every claim: O. M. Edwards and Tom Ellis of Meirionnydd; Evan Roberts of the 1904 Revival; Billy Meredith of Chirk; Edgar Evans of Rhossili, who reached the South Pole with Scott; Elizabeth Phillips Hughes, Sir Robert Jones, Clara Novello Davies, Llwyd ap Iwan of Patagonia and the Llanelli brothers who invented the spare wheel.",
+     "Y deg hanes bywyd llawn olaf o’r Oes Ddiwydiannol, yn Gymraeg ac yn Saesneg gyda ffynonellau wrth bob honiad: O. M. Edwards a Tom Ellis o Feirionnydd; Evan Roberts a Diwygiad 1904; Billy Meredith o’r Waun; Edgar Evans o Rosili, a gyrhaeddodd Begwn y De gyda Scott; Elizabeth Phillips Hughes, Syr Robert Jones, Clara Novello Davies, Llwyd ap Iwan o Batagonia a’r brodyr o Lanelli a ddyfeisiodd yr olwyn sbâr.",
+     "person-om-edwards.html"),
     ("2026-11-16", "Calon Lân’s poet, Emrys ap Iwan and Bill Frost’s flying machine",
      "Bardd Calon Lân, Emrys ap Iwan a pheiriant hedfan Bill Frost",
      "Ten more full life stories from the Industrial Age, in English and Welsh with sources beside every claim: Gwyrosydd, who wrote Calon Lân; Emrys ap Iwan, champion of the Welsh language; Bill Frost of Saundersfoot and his flying machine of 1896; Joseph Parry, Sir John Rhŷs, Sir John Williams, Frances Hoggan, Amy Dillwyn, Sir Samuel Griffith and H. M. Stanley.",
