@@ -1,8 +1,557 @@
 {
- "branch": "",
- "out": "_research/text/next",
- "wiki_chars": 9000,
- "page_chars": 9000,
- "cy_chars": 2500,
- "items": []
+ "branch": "claude/project-thread-qgws5g",
+ "out": "_research/text/places",
+ "wiki_chars": 12000,
+ "page_chars": 8000,
+ "cy_chars": 4000,
+ "items": [
+  {
+   "key": "place:pontnewydd",
+   "wiki": "Pontnewydd_Cave"
+  },
+  {
+   "key": "place:paviland",
+   "wiki": "Red_Lady_of_Paviland"
+  },
+  {
+   "key": "place:pentreifan",
+   "wiki": "Pentre_Ifan"
+  },
+  {
+   "key": "place:orme",
+   "wiki": "Great_Orme_Mines"
+  },
+  {
+   "key": "place:stdavids",
+   "wiki": "St_Davids_Cathedral"
+  },
+  {
+   "key": "place:cardigan",
+   "wiki": "Cardigan_Castle"
+  },
+  {
+   "key": "place:cilmeri",
+   "wiki": "Cilmeri"
+  },
+  {
+   "key": "place:caernarfon",
+   "wiki": "Caernarfon_Castle"
+  },
+  {
+   "key": "place:harlech",
+   "wiki": "Harlech_Castle"
+  },
+  {
+   "key": "place:machynlleth",
+   "wiki": "Machynlleth"
+  },
+  {
+   "key": "place:dale",
+   "wiki": "Henry_VII_of_England"
+  },
+  {
+   "key": "place:llanrhaeadr",
+   "wiki": "Llanrhaeadr-ym-Mochnant"
+  },
+  {
+   "key": "place:fishguard",
+   "wiki": "Battle_of_Fishguard"
+  },
+  {
+   "key": "place:pontcysyllte",
+   "wiki": "Pontcysyllte_Aqueduct"
+  },
+  {
+   "key": "place:merthyr",
+   "wiki": "Merthyr_Tydfil"
+  },
+  {
+   "key": "place:blaenavon",
+   "wiki": "Blaenavon_Industrial_Landscape"
+  },
+  {
+   "key": "place:dinorwig",
+   "wiki": "Slate_Landscape_of_Northwest_Wales"
+  },
+  {
+   "key": "place:celyn",
+   "wiki": "Capel_Celyn"
+  },
+  {
+   "key": "place:aberfan",
+   "wiki": "Aberfan_disaster"
+  },
+  {
+   "key": "place:senedd",
+   "wiki": "Senedd_building"
+  },
+  {
+   "key": "place:brynceliddu",
+   "wiki": "Bryn_Celli_Ddu"
+  },
+  {
+   "key": "place:mold",
+   "wiki": "Mold_cape"
+  },
+  {
+   "key": "place:cerrigbach",
+   "wiki": "Llyn_Cerrig_Bach"
+  },
+  {
+   "key": "place:caerleon",
+   "wiki": "Caerleon"
+  },
+  {
+   "key": "place:dolaucothi",
+   "wiki": "Dolaucothi_Gold_Mines"
+  },
+  {
+   "key": "place:chepstow",
+   "wiki": "Chepstow_Castle"
+  },
+  {
+   "key": "place:tintern",
+   "wiki": "Tintern_Abbey"
+  },
+  {
+   "key": "place:strataflorida",
+   "wiki": "Strata_Florida_Abbey"
+  },
+  {
+   "key": "place:conwy",
+   "wiki": "Conwy_Castle"
+  },
+  {
+   "key": "place:beaumaris",
+   "wiki": "Beaumaris_Castle"
+  },
+  {
+   "key": "place:menai",
+   "wiki": "Menai_Suspension_Bridge"
+  },
+  {
+   "key": "place:stfagans",
+   "wiki": "St_Fagans_National_Museum_of_History"
+  },
+  {
+   "key": "place:library",
+   "wiki": "National_Library_of_Wales"
+  },
+  {
+   "key": "place:epynt",
+   "wiki": "Mynydd_Epynt"
+  },
+  {
+   "key": "place:llangollen",
+   "wiki": "Llangollen_International_Musical_Eisteddfod"
+  },
+  {
+   "key": "place:offasdyke",
+   "wiki": "Offa%27s_Dyke"
+  },
+  {
+   "key": "place:eliseg",
+   "wiki": "Pillar_of_Eliseg"
+  },
+  {
+   "key": "place:maenachwyfan",
+   "wiki": "Maen_Achwyfan_Cross"
+  },
+  {
+   "key": "place:trerceiri",
+   "wiki": "Tre%27r_Ceiri"
+  },
+  {
+   "key": "place:castellhenllys",
+   "wiki": "Castell_Henllys"
+  },
+  {
+   "key": "place:caerwent",
+   "wiki": "Venta_Silurum"
+  },
+  {
+   "key": "place:segontium",
+   "wiki": "Segontium"
+  },
+  {
+   "key": "place:llanilltud",
+   "wiki": "Llantwit_Major"
+  },
+  {
+   "key": "place:enlli",
+   "wiki": "Bardsey_Island"
+  },
+  {
+   "key": "place:treffynnon",
+   "wiki": "St_Winefride%27s_Well"
+  },
+  {
+   "key": "place:aberffraw",
+   "wiki": "Aberffraw"
+  },
+  {
+   "key": "place:hendygwyn",
+   "wiki": "Whitland"
+  },
+  {
+   "key": "place:mathrafal",
+   "wiki": "Mathrafal"
+  },
+  {
+   "key": "place:dinefwr",
+   "wiki": "Dinefwr_Castle"
+  },
+  {
+   "key": "place:dolbadarn",
+   "wiki": "Dolbadarn_Castle"
+  },
+  {
+   "key": "place:ybere",
+   "wiki": "Castell_y_Bere"
+  },
+  {
+   "key": "place:rhuddlan",
+   "wiki": "Rhuddlan_Castle"
+  },
+  {
+   "key": "place:caerffili",
+   "wiki": "Caerphilly_Castle"
+  },
+  {
+   "key": "place:penfro",
+   "wiki": "Pembroke_Castle"
+  },
+  {
+   "key": "place:sycharth",
+   "wiki": "Sycharth"
+  },
+  {
+   "key": "place:rhaglan",
+   "wiki": "Raglan_Castle"
+  },
+  {
+   "key": "place:llanfaches",
+   "wiki": "Llanvaches"
+  },
+  {
+   "key": "place:ybala",
+   "wiki": "Bala,_Gwynedd"
+  },
+  {
+   "key": "place:parys",
+   "wiki": "Parys_Mountain"
+  },
+  {
+   "key": "place:hafod",
+   "wiki": "Hafod_Copperworks"
+  },
+  {
+   "key": "place:westgate",
+   "wiki": "Newport_Rising"
+  },
+  {
+   "key": "place:tonypandy",
+   "wiki": "Tonypandy_riots"
+  },
+  {
+   "key": "place:senghennydd",
+   "wiki": "Senghenydd_colliery_disaster"
+  },
+  {
+   "key": "place:yrysgwrn",
+   "wiki": "Yr_Ysgwrn"
+  },
+  {
+   "key": "place:penyberth",
+   "wiki": "T%C3%A2n_yn_Ll%C5%B7n"
+  },
+  {
+   "key": "place:talacharn",
+   "wiki": "Dylan_Thomas_Boathouse"
+  },
+  {
+   "key": "place:stadiwm",
+   "wiki": "Millennium_Stadium"
+  },
+  {
+   "key": "place:trefflemin",
+   "wiki": "Flemingston"
+  },
+  {
+   "key": "place:garthcelyn",
+   "wiki": "Aber,_Gwynedd"
+  },
+  {
+   "key": "place:dolwyddelan",
+   "wiki": "Dolwyddelan_Castle"
+  },
+  {
+   "key": "place:dinasemrys",
+   "wiki": "Dinas_Emrys"
+  },
+  {
+   "key": "place:llysrhosyr",
+   "wiki": "Llys_Rhosyr"
+  },
+  {
+   "key": "place:cricieth",
+   "wiki": "Criccieth_Castle"
+  },
+  {
+   "key": "place:dolforwyn",
+   "wiki": "Dolforwyn_Castle"
+  },
+  {
+   "key": "place:dryslwyn",
+   "wiki": "Dryslwyn_Castle"
+  },
+  {
+   "key": "place:carregcennen",
+   "wiki": "Carreg_Cennen_Castle"
+  },
+  {
+   "key": "place:ewloe",
+   "wiki": "Ewloe_Castle"
+  },
+  {
+   "key": "place:deganwy",
+   "wiki": "Deganwy_Castle"
+  },
+  {
+   "key": "place:dinasbran",
+   "wiki": "Castell_Dinas_Br%C3%A2n"
+  },
+  {
+   "key": "place:cwmhir",
+   "wiki": "Cwmhir_Abbey"
+  },
+  {
+   "key": "place:powis",
+   "wiki": "Powis_Castle"
+  },
+  {
+   "key": "place:kidwelly",
+   "wiki": "Kidwelly_Castle"
+  },
+  {
+   "key": "place:llanymddyfri",
+   "wiki": "Llywelyn_ap_Gruffydd_Fychan"
+  },
+  {
+   "key": "place:vallecrucis",
+   "wiki": "Valle_Crucis_Abbey"
+  },
+  {
+   "key": "place:penmon",
+   "wiki": "Penmon_Priory"
+  },
+  {
+   "key": "place:talley",
+   "wiki": "Talley_Abbey"
+  },
+  {
+   "key": "place:basingwerk",
+   "wiki": "Basingwerk_Abbey"
+  },
+  {
+   "key": "place:margam",
+   "wiki": "Margam_Stones_Museum"
+  },
+  {
+   "key": "place:stnons",
+   "wiki": "St_Non%27s_Chapel"
+  },
+  {
+   "key": "place:caergybi",
+   "wiki": "Caer_Gybi_(fort)"
+  },
+  {
+   "key": "place:neathabbey",
+   "wiki": "Neath_Abbey"
+  },
+  {
+   "key": "place:llanthony",
+   "wiki": "Llanthony_Priory"
+  },
+  {
+   "key": "place:cymer",
+   "wiki": "Cymer_Abbey"
+  },
+  {
+   "key": "place:nanhyfer",
+   "wiki": "Nevern"
+  },
+  {
+   "key": "place:clynnog",
+   "wiki": "St_Beuno%27s_Church,_Clynnog_Fawr"
+  },
+  {
+   "key": "place:pennantmelangell",
+   "wiki": "Pennant_Melangell"
+  },
+  {
+   "key": "place:llanddewibrefi",
+   "wiki": "Llanddewi_Brefi"
+  },
+  {
+   "key": "place:llancarfan",
+   "wiki": "Llancarfan"
+  },
+  {
+   "key": "place:llanbadarn",
+   "wiki": "St_Padarn%27s_Church,_Llanbadarn_Fawr"
+  },
+  {
+   "key": "place:bangor",
+   "wiki": "Bangor_Cathedral"
+  },
+  {
+   "key": "place:llandaf",
+   "wiki": "Llandaff_Cathedral"
+  },
+  {
+   "key": "place:llanelwy",
+   "wiki": "St_Asaph_Cathedral"
+  },
+  {
+   "key": "place:carewcross",
+   "wiki": "Carew_Cross"
+  },
+  {
+   "key": "place:ygaer",
+   "wiki": "Y_Gaer"
+  },
+  {
+   "key": "place:tomenymur",
+   "wiki": "Tomen_y_Mur"
+  },
+  {
+   "key": "place:moridunum",
+   "wiki": "Moridunum_(Carmarthen)"
+  },
+  {
+   "key": "place:dinlligwy",
+   "wiki": "Din_Lligwy"
+  },
+  {
+   "key": "place:llanmelin",
+   "wiki": "Llanmelin"
+  },
+  {
+   "key": "place:caerytwr",
+   "wiki": "Caer_y_Twr"
+  },
+  {
+   "key": "place:tymawr",
+   "wiki": "Ty_Mawr_Hut_Circles"
+  },
+  {
+   "key": "place:caerdrewyn",
+   "wiki": "Caer_Drewyn"
+  },
+  {
+   "key": "place:barclodiad",
+   "wiki": "Barclodiad_y_Gawres"
+  },
+  {
+   "key": "place:tinkinswood",
+   "wiki": "Tinkinswood"
+  },
+  {
+   "key": "place:maenceti",
+   "wiki": "Arthur%27s_Stone,_Gower"
+  },
+  {
+   "key": "place:parclebreos",
+   "wiki": "Parc_le_Breos_Cwm"
+  },
+  {
+   "key": "place:carregsamson",
+   "wiki": "Carreg_Samson"
+  },
+  {
+   "key": "place:pilleth",
+   "wiki": "Battle_of_Bryn_Glas"
+  },
+  {
+   "key": "place:pennal",
+   "wiki": "Pennal"
+  },
+  {
+   "key": "place:chirk",
+   "wiki": "Chirk_Castle"
+  },
+  {
+   "key": "place:tretower",
+   "wiki": "Tretower_Court"
+  },
+  {
+   "key": "place:plasmawr",
+   "wiki": "Plas_Mawr"
+  },
+  {
+   "key": "place:penmynydd",
+   "wiki": "Penmynydd"
+  },
+  {
+   "key": "place:tymawrwybrnant",
+   "wiki": "Ty_Mawr_Wybrnant"
+  },
+  {
+   "key": "place:erddig",
+   "wiki": "Erddig"
+  },
+  {
+   "key": "place:penrhyn",
+   "wiki": "Penrhyn_Castle"
+  },
+  {
+   "key": "place:bigpit",
+   "wiki": "Big_Pit_National_Coal_Museum"
+  },
+  {
+   "key": "place:llanystumdwy",
+   "wiki": "Lloyd_George_Museum"
+  },
+  {
+   "key": "place:wmc",
+   "wiki": "Wales_Millennium_Centre"
+  },
+  {
+   "key": "place:botanic",
+   "wiki": "National_Botanic_Garden_of_Wales"
+  },
+  {
+   "key": "place:llanfairpwll",
+   "wiki": "Llanfairpwllgwyngyll"
+  },
+  {
+   "key": "place:bethlehem",
+   "wiki": "Bethlehem,_Carmarthenshire"
+  },
+  {
+   "key": "place:penygwryd",
+   "wiki": "Pen-y-Gwryd"
+  },
+  {
+   "key": "place:lavernock",
+   "wiki": "Lavernock"
+  },
+  {
+   "key": "place:trefeca",
+   "wiki": "Trefeca"
+  },
+  {
+   "key": "place:llangeitho",
+   "wiki": "Llangeitho"
+  },
+  {
+   "key": "place:llanddowror",
+   "wiki": "Llanddowror"
+  },
+  {
+   "key": "place:pantycelyn",
+   "wiki": "William_Williams_Pantycelyn"
+  }
+ ]
 }
