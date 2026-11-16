@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Ten old Welsh poems and triads, each with a page", "Deg o hen gerddi a thrioedd Cymraeg, pob un â thudalen",
+     "Ten more old Welsh texts have pages of their own: Arthur and the eagle, Melwas and Gwenhwyfar, the stanzas of ‘Have you heard?’, the stanzas of the graves with the grave of Arthur, the elegy for Cynddylan, the poems of Cadwallon, the counsel of Addaon, the Thirteen Treasures of the Island of Britain, the Triads of the Horses and the twenty-four knights of Arthur’s court.",
+     "Mae gan ddeg hen destun Cymraeg arall eu tudalennau eu hunain: Arthur a’r eryr, Melwas a Gwenhwyfar, Englynion y Clywaid, Englynion y Beddau gyda bedd Arthur, Marwnad Cynddylan, cerddi Cadwallon, Cyssul Addaon, Tri Thlws ar Ddeg Ynys Prydain, Trioedd y Meirch a phedwar marchog ar hugain llys Arthur.",
+     "text-graves.html"),
     ("2026-11-16", "Twelve old Welsh tales, each with a page", "Deuddeg hen chwedl Gymraeg, pob un â thudalen",
      "Twelve more old Welsh texts now have pages of their own: Trystan and Esyllt and the judgement of the leaves, Urien at the Ford of Barking, Saint Collen and Gwyn ap Nudd, Maelgwn’s chair of wings, Rhun’s march to the Forth, the giants of Wales, the oldest animals, the grave of Arthur and Amaethon’s Battle of the Trees.",
      "Mae gan ddeuddeg hen destun Cymraeg arall eu tudalennau eu hunain bellach: Trystan ac Esyllt a barn y dail, Urien wrth Ryd y Gyfarthfa, Sant Collen a Gwyn ap Nudd, cadair adenydd Maelgwn, taith Rhun i’r Gweryd, cewri Cymru, yr anifeiliaid hynaf, bedd Arthur a Chad Goddau Amaethon.",

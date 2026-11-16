@@ -20,13 +20,14 @@ import welshtexts_a as _A
 import welshtexts_b as _B
 import welshtexts_c as _C
 import welshtexts_d as _D
+import welshtexts_e as _E
 import welshtexts_poems as _P
 
-TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS
-PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES}
-FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS}
-CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES}
-REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS}
+TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS
+PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES}
+FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS}
+CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES}
+REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS}
 POEMS = _P.POEMS
 BY_ID = {t["id"]: t for t in TEXTS}
 for _t in TEXTS:
@@ -127,29 +128,29 @@ GROUPS = [
          introCy="Englynion a chanu gwirebol: misoedd y flwyddyn, beddau’r arwyr, arwyddion y tywydd, dywediadau’r doethion.",
          items=[("Peiryan Faban, a poem in the voice of Myrddin", "Peiryan Faban", T("peirian")),
                 ("Coronog Faban, the crowned child", "Coronog Faban", T("coronog")),
-                ("Arthur and the eagle", "Ymddiddan Arthur a’r Eryr", "person-eliwlod"),
+                ("Arthur and the eagle", "Ymddiddan Arthur a’r Eryr", T("eagle")),
                 ("The death of Duran son of Arthur", "Marwnad Duran", T("duran")),
-                ("Melwas and Gwenhwyfar", "Ymddiddan Melwas a Gwenhwyfar", "person-caradog-llancarfan"),
+                ("Melwas and Gwenhwyfar", "Ymddiddan Melwas a Gwenhwyfar", T("melwas")),
                 ("The stanzas of the Battle of the Trees", "Englynion Cad Goddau", T("amaethon")),
-                ("The stanzas of ‘Have you heard?’", "Englynion y Clywaid", "person-hywel-fychan"),
+                ("The stanzas of ‘Have you heard?’", "Englynion y Clywaid", T("clywaid")),
                 ("The stanzas of the months", "Englynion y Misoedd", T("months")),
-                ("The stanzas of the graves", "Englynion y Beddau", "book-black"),
+                ("The stanzas of the graves", "Englynion y Beddau", T("graves")),
                 ("I heard a crane", "Clywais garan", T("crane")),
                 ("The Bidiau", "Y Bidiau", T("bidiau")),
-                ("The death of Cynddylan", "Marwnad Cynddylan", "event-the-songs-of-heledd"),
-                ("In praise of Cadwallon", "Moliant Cadwallon", "person-cadwallon"),
+                ("The death of Cynddylan", "Marwnad Cynddylan", T("cynddylan")),
+                ("In praise of Cadwallon", "Moliant Cadwallon", T("cadwallon")),
                 ("The flood of the Braint", "Gofara Braint", T("braint")),
-                ("The counsel of Addaon", "Cyssul Addaon", "book-talgarth"),
+                ("The counsel of Addaon", "Cyssul Addaon", T("addaon")),
                 ("The signs of the year", "Arwyddion y flwyddyn", T("auguries")),
-                ("The Thirteen Treasures of the Island of Britain", "Tri Thlws ar Ddeg Ynys Prydain", "story-hen-ogledd"),
+                ("The Thirteen Treasures of the Island of Britain", "Tri Thlws ar Ddeg Ynys Prydain", T("treasures")),
                 ("The horn of Brân Galed", "Corn Brân Galed o’r Gogledd", T("branhorn")),
                 ("A charm to Gwyn ap Nudd", "Gweddi i Wyn ap Nudd", T("gwyn"))]),
     dict(id="triads", en="The Triads", cy="Y Trioedd", era="medieval",
-         items=[("The Triads of the Horses", "Trioedd y Meirch", "triads"),
+         items=[("The Triads of the Horses", "Trioedd y Meirch", T("horses")),
                 ("The Triads of the Red Book", "Trioedd y Llyfr Coch", "triads"),
                 ("The Triads of Peniarth 54", "Trioedd Peniarth 54", T("pen54")),
                 ("The Triads of the North", "Trioedd y Gogledd", "story-hen-ogledd"),
-                ("The twenty-four knights of Arthur’s court", "Pedwar marchog ar hugain llys Arthur", "triads"),
+                ("The twenty-four knights of Arthur’s court", "Pedwar marchog ar hugain llys Arthur", T("knights")),
                 ("The triads of music", "Trioedd Cerdd", T("bardic"))]),
     dict(id="poets", en="The first poets", cy="Y beirdd cyntaf", era="saints",
          items=[("Aneirin", "Aneirin", "person-aneirin"),
