@@ -1,0 +1,40 @@
+=== PAGE: https://biography.wales/article/s-HOPC-APT-1330
+HOPCYN ap TOMAS (c. 1330 -after 1403), gentleman | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+HOPCYN ap TOMAS (c. 1330 -after 1403), gentleman
+Name: Hopcyn ap Tomas
+Date of birth: c. 1330
+Date of death: 1403
+Parent: Tomas ab Einion
+Gender: Male
+Occupation: gentleman
+Area of activity: Land Ownership; Royalty and Society
+Author: Griffith John Williams
+living at Ynysdawy in the parish of Llangyfelach, Glamorganshire; son of Tomas ab Einion, i.e. the Einion who, Iolo Morganwg maintained, was Einion Offeiriad . Iolo wove all manner of stories about this family, making Hopcyn a bard and the author of romances, parables, grammars, etc.; what we have here is an attempt to explain the references to Hopcyn which are found in poem by bards of the 14th century ' Llyfr Coch Hergest ' has five awdlau written to him; the contents of these poems show that he was not only one of the chief patrons of the bards in South Wales but also a man who interested himself in their craft and was a collector of Welsh manuscripts. In 1403, when Owain Glyndŵr was at Carmarthen, messengers were sent by the prince to fetch Hopcyn ap Tomas so that he might explain to Owain what light was shed on his fate by the old bardic prophecies. He was regarded as ' Maister of Brut,' i.e. as an authority on the old prophecies. Hopcyn ap Tomas is an excellent example of the cultured Welsh gentleman in the 14th century. In some 19th century works and in Hopkiniaid Morganwg , 1909, it is stated that Hopcyn ap Tomas was a member of the same family as the Hopkins of Llandyfodwg and the neighbouring districts (see Hopkin, Lewis ). There is no foundation for this; Iolo Morganwg was responsible for that theory.
+Author
+Emeritus Professor Griffith John Williams , (1892 - 1963)
+Sources
+Hopkiniaid Morganwg (1909), 1909, 1-15
+G. J. Williams, Traddodiad Llenyddol Morgannwg (1948), 1948, 9-14
+Additional Links
+Wikidata: Q20733177
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Williams, G. J., (1959). HOPCYN ap TOMAS (c. 1330 -after 1403), gentleman. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-HOPC-APT-1330
+Copy to Clipboard
+-->
+
+=== PAGE: https://biography.wales/article/s-HOPC-APT-1340 FAILED HTTP Error 404: Not Found
+
+=== PAGE: https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Hopcyn+ap+Tomas+Ynysforgan&format=json&srlimit=8
+{"batchcomplete":"","query":{"searchinfo":{"totalhits":2},"search":[{"ns":0,"title":"Ynysforgan","pageid":9760501,"size":4763,"wordcount":713,"snippet":"Middle Ages (circa 1330 - 1403) Ynysforgan was the home of Hopcyn ap Tomas ab Einion. This clearly indicates the name Ynysforgan extends back further than the","timestamp":"2026-05-05T09:46:57Z"},{"ns":0,"title":"Red Book of Hergest","pageid":740936,"size":11434,"wordcount":1183,"snippet":"worked for Hopcyn ap Tomas ab Einion (c.\u2009 1330\u20131403) of Ynysforgan , Swansea, and it is possible that the manuscript was compiled for Hopcyn . According","timestamp":"2026-05-28T08:32:52Z"}]}}
