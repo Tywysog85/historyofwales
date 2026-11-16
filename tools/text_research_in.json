@@ -1,138 +1,237 @@
 {
  "branch": "claude/project-thread-nah5er",
- "out": "_research/text/dafydd5",
+ "out": "_research/text/dafydd6",
+ "page_chars": 60000,
  "items": [
   {
-   "key": "basaleg",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+34252+poemEng.anv+topEl=34252"
-   ]
+   "key": "t-wylan",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+93535+compareEdEng.anv+edEl=93535&titleEl=93523",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+93615+compareParaEng.anv+edEl=93535&localEl=93615&titleEl=93523",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+93688+compareSimpleEng.anv+edEl=93535&localEl=93688&titleEl=93523",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+94104+compareNotesEng.anv+edEl=93535&localEl=94104&titleEl=93523"
+   ],
+   "chars": 60000
   },
   {
-   "key": "ifornest",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+41214+poemEng.anv+topEl=41214"
-   ]
+   "key": "t-adfail",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+270317+compareEdEng.anv+edEl=270317&titleEl=270305",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+270430+compareParaEng.anv+edEl=270317&localEl=270430&titleEl=270305",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+270528+compareSimpleEng.anv+edEl=270317&localEl=270528&titleEl=270305",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+271016+compareNotesEng.anv+edEl=270317&localEl=271016&titleEl=270305"
+   ],
+   "chars": 60000
   },
   {
-   "key": "mismai",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+73772+poemEng.anv+topEl=73772"
-   ]
+   "key": "t-basaleg",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+34264+compareEdEng.anv+edEl=34264&titleEl=34252",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+34398+compareParaEng.anv+edEl=34264&localEl=34398&titleEl=34252",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+34526+compareSimpleEng.anv+edEl=34264&localEl=34526&titleEl=34252",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+35399+compareNotesEng.anv+edEl=34264&localEl=35399&titleEl=34252"
+   ],
+   "chars": 60000
   },
   {
-   "key": "haf",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+76555+poemEng.anv+topEl=76555"
-   ]
+   "key": "t-ceiliog",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+100730+compareEdEng.anv+edEl=100730&titleEl=100718",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+100862+compareParaEng.anv+edEl=100730&localEl=100862&titleEl=100718",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+100977+compareSimpleEng.anv+edEl=100730&localEl=100977&titleEl=100718",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+101598+compareNotesEng.anv+edEl=100730&localEl=101598&titleEl=100718"
+   ],
+   "chars": 60000
   },
   {
-   "key": "offeren",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+86895+poemEng.anv+topEl=86895"
-   ]
+   "key": "t-dagrau",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+173525+compareEdEng.anv+edEl=173525&titleEl=173513",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+173644+compareParaEng.anv+edEl=173525&localEl=173644&titleEl=173513",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+173761+compareSimpleEng.anv+edEl=173525&localEl=173761&titleEl=173513",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+174533+compareNotesEng.anv+edEl=173525&localEl=174533&titleEl=173513"
+   ],
+   "chars": 60000
   },
   {
-   "key": "gwynt",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+96308+poemEng.anv+topEl=96308"
-   ]
+   "key": "t-don",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+103497+compareEdEng.anv+edEl=103497&titleEl=103485",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+103611+compareParaEng.anv+edEl=103497&localEl=103611&titleEl=103485",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+103747+compareSimpleEng.anv+edEl=103497&localEl=103747&titleEl=103485",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+104409+compareNotesEng.anv+edEl=103497&localEl=104409&titleEl=103485"
+   ],
+   "chars": 60000
   },
   {
-   "key": "seren",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+102135+poemEng.anv+topEl=102135"
-   ]
+   "key": "t-dyddgu",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+169579+compareEdEng.anv+edEl=169579&titleEl=169567",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+169735+compareParaEng.anv+edEl=169579&localEl=169735&titleEl=169567",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+169864+compareSimpleEng.anv+edEl=169579&localEl=169864&titleEl=169567",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+170310+compareNotesEng.anv+edEl=169579&localEl=170310&titleEl=169567"
+   ],
+   "chars": 60000
   },
   {
-   "key": "don",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+103485+poemEng.anv+topEl=103485"
-   ]
+   "key": "t-gainc",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+176903+compareEdEng.anv+edEl=176903&titleEl=176891",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+177001+compareParaEng.anv+edEl=176903&localEl=177001&titleEl=176891",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+177090+compareSimpleEng.anv+edEl=176903&localEl=177090&titleEl=176891",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+177805+compareNotesEng.anv+edEl=176903&localEl=177805&titleEl=176891"
+   ],
+   "chars": 60000
   },
   {
-   "key": "niwl",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+115316+poemEng.anv+topEl=115316"
-   ]
+   "key": "t-grog",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+184+compareEdEng.anv+edEl=184&titleEl=172",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+1915+compareParaEng.anv+edEl=184&localEl=1915&titleEl=172",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+2359+compareSimpleEng.anv+edEl=184&localEl=2359&titleEl=172",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+3800+compareNotesEng.anv+edEl=184&localEl=3800&titleEl=172"
+   ],
+   "chars": 60000
   },
   {
-   "key": "tafarn",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+145738+poemEng.anv+topEl=145738"
-   ]
+   "key": "t-gryg",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+49542+compareEdEng.anv+edEl=49542&titleEl=49530",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+49710+compareParaEng.anv+edEl=49542&localEl=49710&titleEl=49530",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+49868+compareSimpleEng.anv+edEl=49542&localEl=49868&titleEl=49530",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+51072+compareNotesEng.anv+edEl=49542&localEl=51072&titleEl=49530"
+   ],
+   "chars": 60000
   },
   {
-   "key": "dyddgu",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+169567+poemEng.anv+topEl=169567"
-   ]
+   "key": "t-gwynt",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+96320+compareEdEng.anv+edEl=96320&titleEl=96308",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+96488+compareParaEng.anv+edEl=96320&localEl=96488&titleEl=96308",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+96637+compareSimpleEng.anv+edEl=96320&localEl=96637&titleEl=96308",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+97214+compareNotesEng.anv+edEl=96320&localEl=97214&titleEl=96308"
+   ],
+   "chars": 60000
   },
   {
-   "key": "morfuddhaul",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+213165+poemEng.anv+topEl=213165"
-   ]
+   "key": "t-haf",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+76567+compareEdEng.anv+edEl=76567&titleEl=76555",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+76693+compareParaEng.anv+edEl=76567&localEl=76693&titleEl=76555",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+76812+compareSimpleEng.anv+edEl=76567&localEl=76812&titleEl=76555",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+77799+compareNotesEng.anv+edEl=76567&localEl=77799&titleEl=76555"
+   ],
+   "chars": 60000
   },
   {
-   "key": "llanbadarn",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+252849+poemEng.anv+topEl=252849"
-   ]
+   "key": "t-ifornest",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+41226+compareEdEng.anv+edEl=41226&titleEl=41214",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+41494+compareParaEng.anv+edEl=41226&localEl=41494&titleEl=41214",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+41603+compareSimpleEng.anv+edEl=41226&localEl=41603&titleEl=41214",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+42026+compareNotesEng.anv+edEl=41226&localEl=42026&titleEl=41214"
+   ],
+   "chars": 60000
   },
   {
-   "key": "llywelyn",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+10339+poemEng.anv+topEl=10339"
-   ]
+   "key": "t-llanbadarn",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+252861+compareEdEng.anv+edEl=252861&titleEl=252849",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+252987+compareParaEng.anv+edEl=252861&localEl=252987&titleEl=252849",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+253098+compareSimpleEng.anv+edEl=252861&localEl=253098&titleEl=252849",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+254018+compareNotesEng.anv+edEl=252861&localEl=254018&titleEl=252849"
+   ],
+   "chars": 60000
   },
   {
-   "key": "grog",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+172+poemEng.anv+topEl=172"
-   ]
+   "key": "t-llywelyn",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+10351+compareEdEng.anv+edEl=10351&titleEl=10339",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+10594+compareParaEng.anv+edEl=10351&localEl=10594&titleEl=10339",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+10705+compareSimpleEng.anv+edEl=10351&localEl=10705&titleEl=10339",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+11031+compareNotesEng.anv+edEl=10351&localEl=11031&titleEl=10339"
+   ],
+   "chars": 60000
   },
   {
-   "key": "gryg",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+49530+poemEng.anv+topEl=49530"
-   ]
+   "key": "t-mismai",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+73784+compareEdEng.anv+edEl=73784&titleEl=73772",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+73927+compareParaEng.anv+edEl=73784&localEl=73927&titleEl=73772",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+74054+compareSimpleEng.anv+edEl=73784&localEl=74054&titleEl=73772",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+74672+compareNotesEng.anv+edEl=73784&localEl=74672&titleEl=73772"
+   ],
+   "chars": 60000
   },
   {
-   "key": "adfail",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+270305+poemEng.anv+topEl=270305"
-   ]
+   "key": "t-morfuddhaul",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+213177+compareEdEng.anv+edEl=213177&titleEl=213165",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+213360+compareParaEng.anv+edEl=213177&localEl=213360&titleEl=213165",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+213516+compareSimpleEng.anv+edEl=213177&localEl=213516&titleEl=213165",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+214130+compareNotesEng.anv+edEl=213177&localEl=214130&titleEl=213165"
+   ],
+   "chars": 60000
   },
   {
-   "key": "dagrau",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+173513+poemEng.anv+topEl=173513"
-   ]
+   "key": "t-niwl",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+115328+compareEdEng.anv+edEl=115328&titleEl=115316",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+115468+compareParaEng.anv+edEl=115328&localEl=115468&titleEl=115316",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+115598+compareSimpleEng.anv+edEl=115328&localEl=115598&titleEl=115316",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+116079+compareNotesEng.anv+edEl=115328&localEl=116079&titleEl=115316"
+   ],
+   "chars": 60000
   },
   {
-   "key": "ceiliog",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+100718+poemEng.anv+topEl=100718"
-   ]
+   "key": "t-offeren",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+86907+compareEdEng.anv+edEl=86907&titleEl=86895",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+86997+compareParaEng.anv+edEl=86907&localEl=86997&titleEl=86895",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+87079+compareSimpleEng.anv+edEl=86907&localEl=87079&titleEl=86895",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+87418+compareNotesEng.anv+edEl=86907&localEl=87418&titleEl=86895"
+   ],
+   "chars": 60000
   },
   {
-   "key": "gainc",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+176891+poemEng.anv+topEl=176891"
-   ]
+   "key": "t-seren",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+102147+compareEdEng.anv+edEl=102147&titleEl=102135",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+102264+compareParaEng.anv+edEl=102147&localEl=102264&titleEl=102135",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+102367+compareSimpleEng.anv+edEl=102147&localEl=102367&titleEl=102135",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+102673+compareNotesEng.anv+edEl=102147&localEl=102673&titleEl=102135"
+   ],
+   "chars": 60000
   },
   {
-   "key": "wawr",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+139146+poemEng.anv+topEl=139146"
-   ]
+   "key": "t-tafarn",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+145750+compareEdEng.anv+edEl=145750&titleEl=145738",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+145934+compareParaEng.anv+edEl=145750&localEl=145934&titleEl=145738",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+146104+compareSimpleEng.anv+edEl=145750&localEl=146104&titleEl=145738",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+147007+compareNotesEng.anv+edEl=145750&localEl=147007&titleEl=145738"
+   ],
+   "chars": 60000
   },
   {
-   "key": "ymryson1",
-   "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+53071+poemEng.anv+topEl=53071"
-   ]
+   "key": "t-wawr",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+139158+compareEdEng.anv+edEl=139158&titleEl=139146",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+139320+compareParaEng.anv+edEl=139158&localEl=139320&titleEl=139146",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+139439+compareSimpleEng.anv+edEl=139158&localEl=139439&titleEl=139146",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+139854+compareNotesEng.anv+edEl=139158&localEl=139854&titleEl=139146"
+   ],
+   "chars": 60000
+  },
+  {
+   "key": "t-ymryson1",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+53083+compareEdEng.anv+edEl=53083&titleEl=53071",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+53241+compareParaEng.anv+edEl=53083&localEl=53241&titleEl=53071",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+53382+compareSimpleEng.anv+edEl=53083&localEl=53382&titleEl=53071",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+53897+compareNotesEng.anv+edEl=53083&localEl=53897&titleEl=53071"
+   ],
+   "chars": 60000
   }
  ]
 }
