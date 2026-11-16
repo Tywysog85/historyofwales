@@ -1,8 +1,20 @@
 {
- "branch": "",
- "out": "_research/text/next",
- "wiki_chars": 9000,
- "page_chars": 9000,
- "cy_chars": 2500,
- "items": []
+ "branch": "claude/project-thread-nah5er",
+ "out": "_research/text/dafydd",
+ "wiki_chars": 40000,
+ "page_chars": 30000,
+ "cy_chars": 30000,
+ "items": [
+  {"key": "person:dafydd-ap-gwilym", "wiki": "Dafydd_ap_Gwilym",
+   "raw": ["https://dafyddapgwilym.net/index.php", "https://dafyddapgwilym.net/index_eng.php", "https://www.dafyddapgwilym.net/eng/3win.php"]},
+  {"key": "cywydd", "wiki": "Cywydd", "urls": ["https://cy.wikipedia.org/wiki/Cywydd"]},
+  {"key": "cynghanedd", "wiki": "Cynghanedd", "urls": ["https://cy.wikipedia.org/wiki/Cynghanedd"]},
+  {"key": "dyfalu", "urls": ["https://cy.wikipedia.org/wiki/Dyfalu", "https://cy.wikipedia.org/wiki/Llatai"]},
+  {"key": "ifor-hael", "wiki": "Ifor_Hael", "urls": ["https://cy.wikipedia.org/wiki/Ifor_Hael"]},
+  {"key": "hendregadredd", "wiki": "Hendregadredd_Manuscript", "urls": ["https://cy.wikipedia.org/wiki/Llawysgrif_Hendregadredd"]},
+  {"key": "gruffudd-gryg", "wiki": "Gruffudd_Gryg", "urls": ["https://cy.wikipedia.org/wiki/Gruffudd_Gryg"]},
+  {"key": "poems-cy", "urls": ["https://cy.wikipedia.org/wiki/Trafferth_mewn_Tafarn", "https://cy.wikipedia.org/wiki/Yr_Wylan", "https://cy.wikipedia.org/wiki/Merched_Llanbadarn", "https://cy.wikipedia.org/wiki/Y_Gwynt_(cerdd)", "https://cy.wikipedia.org/wiki/Morfudd_(cariad_Dafydd_ap_Gwilym)", "https://cy.wikipedia.org/wiki/Dyddgu"]},
+  {"key": "wikisource", "raw": ["https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Dafydd%20ap%20Gwilym&srlimit=50&format=json", "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=wylan&srlimit=50&format=json", "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=%22Dafydd%20ab%20Gwilym%22&srlimit=50&format=json", "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=%22Dafydd%20ap%20Gwilym%22&srlimit=50&format=json"]},
+  {"key": "talley-yew", "urls": ["https://en.wikipedia.org/wiki/Talley_Abbey", "https://en.wikipedia.org/wiki/Llywelyn_ap_Gwilym"]}
+ ]
 }
