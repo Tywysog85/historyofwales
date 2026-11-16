@@ -12,10 +12,12 @@
      4. search: the search button opens it, a search finds results, Escape closes it
      5. no script errors on a handful of representative pages
      6. pictures: desktop and phone screenshots of those pages, saved in the shots folder to look over
+     7. sharp pictures: no picture on those pages (and a few with small pictures) is drawn much bigger than it really is
    It prints what it found and exits with 1 if anything failed. .github/workflows/release-check.yml runs it on every
    change; see SKILLS.md, "The release check". */
 const fs = require("fs"), path = require("path"), http = require("http");
 const { chromium } = require("playwright");
+const CP = require("./check_pictures.js");
 
 const SITE = path.resolve(process.argv[2] || "_site");
 const SHOTS = path.resolve(process.argv[3] || "release-shots");
@@ -184,6 +186,14 @@ async function browser(origin, lastSel) {
       }
     }
     ok(`pages: ${PAGES.length} pages open on a computer and a phone; screenshots in ${path.relative(process.cwd(), SHOTS) || SHOTS}`);
+    /* 7. sharp pictures: no picture on these pages drawn bigger than about 1.4 times its real size (tools/check_pictures.js) */
+    {
+      const PICS = [...PAGES.map((x) => x[1]), "/en/people/jade-jones", "/en/people/cynddelw", "/en/events/the-circulating-schools", "/en/ages/medieval", "/en/long-reads/druids"];
+      const rows = (await CP.measure(b, origin, SITE, PICS)).filter((r) => r.d !== undefined);
+      const bad = rows.filter((r) => r.d < 0.7);
+      if (bad.length) bad.slice(0, 8).forEach((r) => fail(`blurry picture: ${r.file} (${r.iw}×${r.ih}) drawn ${r.w}×${r.h} on ${r.view}, ${r.page}`));
+      else ok(`pictures: all ${rows.length} pictures on ${PICS.length} pages are drawn no bigger than they really are (within 1.4 times)`);
+    }
     /* the address of a page that is not there gets the 404 page */
     const p = await b.newPage();
     const r404 = await p.goto(origin + "/person-owain-glyndwr.html");

@@ -43,7 +43,7 @@ def main():
     out = os.path.join(ROOT, cfg["out"])
     os.makedirs(out, exist_ok=True)
     if cfg.get("people"):
-        return people(cfg["people"], out)
+        return people(cfg["people"], out, cfg.get("min_px", 0))
     titles, where = [], {}
     def add(t, why):
         if t not in where:
@@ -136,7 +136,7 @@ def chunks(xs, n):
         yield xs[i:i + n]
 
 
-def people(ppl, out):
+def people(ppl, out, min_px=0):
     from PIL import Image, ImageDraw, ImageFont
     cands = {x["slug"]: [] for x in ppl}
     def add(slug, title, why):
@@ -250,6 +250,8 @@ def people(ppl, out):
             c["free"] = bool(FREE.search(c.get("licence") or "")) and not re.search(r"\bNC\b|\bND\b|non-?commercial|no ?deriv|fair use", c.get("licence") or "", re.I)
             if c.get("missing") or not (c.get("mime") or "").startswith("image/"):
                 continue
+            if min_px and min(c.get("w") or 0, c.get("h") or 0) < min_px:  # "min_px": only pictures big enough to show sharp
+                continue
             keep.append(c)
         cands[s] = keep
         d.text((6, 58), f"{len(keep)} found", fill="#555", font=font)
@@ -262,7 +264,7 @@ def people(ppl, out):
                 row.paste(im, (xo + (T - im.width) // 2, (T - im.height) // 2))
             except Exception as err:  # noqa: BLE001
                 c["thumb_error"] = str(err)
-            lab = f'{n} {"" if c["free"] else "NONFREE "}{(c.get("licence") or "?")[:14]}'
+            lab = f'{n} {"" if c["free"] else "NONFREE "}{(c.get("licence") or "?")[:10]} {c.get("w")}x{c.get("h")}'
             d.rectangle((xo, T + 2, xo + T, T + 24), fill="#fff" if c["free"] else "#fcc")
             d.text((xo + 2, T + 4), lab, fill="black", font=font)
             time.sleep(0.25)

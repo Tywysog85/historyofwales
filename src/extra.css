@@ -259,3 +259,25 @@ a.chip { text-decoration: none; color: inherit }
 .pd-doc figcaption { max-width: 34rem; margin: .8rem auto 0; color: var(--muted); font-size: .92rem; line-height: 1.5 }
 .pd-doc figcaption a { white-space: normal }
 @media (max-width: 520px) { .pd-paper { padding: 1.2rem 1.1rem } .pd-body { text-align: left } }
+
+/* ---------- sharp pictures (Ifan, 16 November 2026; src/sharp.py) ---------- */
+/* A page-top picture too small to fill the band is shown whole, at no more than its real size, in a frame on the right,
+   in front of a soft blurred copy of itself. */
+.hero-art.framed img.hero-blur { filter: blur(26px) saturate(1.15) brightness(.7); transform: scale(1.15) }
+.hero-art .hero-frame { position: absolute; z-index: 1; right: max(1.5rem, calc((100vw - 74rem) / 2)); top: 50%; transform: translateY(-46%);
+  height: min(80%, var(--fh), calc(30vw * var(--r))); width: auto; max-width: none; border-radius: 12px; border: 1px solid rgba(255,255,255,.18);
+  box-shadow: 0 18px 50px rgba(0,0,0,.55); background: #0d1018 }
+@media (max-width: 700px) {
+  .hero-art .hero-frame:not(.framed-phone) { display: none }
+  .hero-art.framed img.hero-blur:not(.framed-phone) { filter: none; transform: none }
+  .hero-art .hero-frame.framed-phone { top: .6rem; right: 1rem; transform: none; height: min(7.2rem, var(--fh), calc(40vw * var(--r))); border-radius: 8px } /* above the words that start lower down the band */
+}
+@media print { .hero-art .hero-frame { display: none } }
+/* Long thin pictures (a line from a manuscript, a signature) are shown whole, not cut into a square and blown up. */
+.photo img.pic-strip, .pq-pic img.pic-strip, .cc-img img.pic-strip, .card-ban img.pic-strip, .art img.pic-strip, .l-card img.pic-strip, .s-card img.pic-strip { object-fit: contain !important; aspect-ratio: auto; background: #0d1018 }
+.photo img.pic-strip { height: auto }
+.pq-pic img.pic-strip, .cc-img img.pic-strip, .card-ban img.pic-strip { height: 100% }
+/* A person card whose only picture is small: shown whole, at its own size or less, on a dark ground (build.py plaque_pic). */
+.pq-pic.pq-small { background: radial-gradient(circle at 50% 40%, #232a3a, #10131b) }
+.pq-pic.pq-small img { object-fit: scale-down !important }
+.plaque.wl-card:hover .pq-pic.pq-small img { transform: none }
