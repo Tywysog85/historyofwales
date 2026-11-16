@@ -210,9 +210,9 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
     loader.load(TEX + name + sfx + ".webp", (t) => { set(t, true); mat.map = t; if (o.tint !== undefined) mat.color.set(o.tint); mat.needsUpdate = true; });
     if (o.normal !== false) loader.load(TEX + name + "_n" + sfx + ".webp", (t) => { set(t, false); mat.normalMap = t; mat.normalScale.set(o.n || 1, o.n || 1); mat.needsUpdate = true; });
   }
-  surf(M.stone, "stone"); surf(M.rubble, "stone", { tint: 0xf2f0ea }); surf(M.lime, "daub", { n: .7 }); surf(M.daub, "daub", { n: .7 }); surf(M.thatch, "thatch"); surf(M.slate, "slate", { n: 1.2, rep: [.4, .4] });   // the photographed slates are small: spread them to about 11 cm courses
+  surf(M.stone, "stone"); surf(M.rubble, "stone", { tint: 0xf2f0ea }); surf(M.lime, "lime", { n: .8, rep: [.5, .5] });   /* limewash brushed over rubble: the stones show through */ surf(M.daub, "daub", { n: .7 }); surf(M.thatch, "thatch"); surf(M.slate, "slate", { n: 1.2, rep: [.4, .4] });   // the photographed slates are small: spread them to about 11 cm courses
   surf(M.wood, "oak", { tint: 0xd8c8b4 }); surf(M.oak, "oak", { tint: 0x9a8a7a }); surf(M.darkwood, "oak", { tint: 0x6e6258 });
-  surf(M.logs, "bark", { tint: 0xc8bcae }); surf(M.boards, "boards", { tint: 0xe0d0bc }); surf(M.floor, "rushes"); surf(M.bark, "bark", { tint: 0xb0a496 });
+  surf(M.logs, "bark", { tint: 0xf4ebe0 }); surf(M.boards, "boards", { tint: 0xe0d0bc }); surf(M.floor, "rushes"); surf(M.bark, "bark", { tint: 0xb0a496 });
 
   // ---------- helpers for the scene ----------
   const walls = [];   // [x1, z1, x2, z2, half thickness, bottom, top]: what you bump into
@@ -795,8 +795,8 @@ float lf(vec2 p) { return ln(p) * .5 + ln(p * 2.03 + 7.1) * .3 + ln(p * 4.1 + 3.
   batch.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const me2 = new THREE.Mesh(g, mat); me2.castShadow = me2.receiveShadow = true; scene.add(me2); });
   figBuckets.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const fm = new THREE.Mesh(g, mat); fm.castShadow = fm.receiveShadow = true; scene.add(fm); });
   if (logs.length) {
-    const lg = new THREE.LatheGeometry([new THREE.Vector2(1, 0), new THREE.Vector2(1, .9), new THREE.Vector2(.55, .955), new THREE.Vector2(.08, 1)], 8);
-    const uv = lg.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setY(i, uv.getY(i) * 1.6);
+    const lg = new THREE.LatheGeometry([new THREE.Vector2(1, 0), new THREE.Vector2(1, .9), new THREE.Vector2(.55, .955), new THREE.Vector2(.08, 1)], 12);
+    const uv = lg.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setY(i, uv.getY(i) * 3.4);   // the bark photograph wraps once round a log, about a metre of it up its height
     const li = new THREE.InstancedMesh(lg, M.logs, logs.length), m4 = new THREE.Matrix4(), e2 = new THREE.Euler(), q2 = new THREE.Quaternion();
     logs.forEach(([x, y, z, r, h], i) => { m4.compose(new THREE.Vector3(x, y, z), q2.setFromEuler(e2.set((R() - .5) * .03, R() * 6.3, (R() - .5) * .03)), new THREE.Vector3(r, h, r)); li.setMatrixAt(i, m4); });
     li.castShadow = li.receiveShadow = true; scene.add(li);
@@ -830,6 +830,24 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
       c.setHSL(.2 + R() * .06, .22 + R() * .14, .5 + R() * .14); inst.setColorAt(k, c); k++;
     }
     inst.count = k; inst.receiveShadow = true; scene.add(inst);
+    // and a thick sward round the walker's feet: tufts on a fixed world grid of 0.55 m cells within 22 m (14 m on phones),
+    // laid again whenever the walker has moved 4 m, smaller towards the edge so it never ends in a line
+    const NR = small ? 14 : 22, CELL = .55, NG = Math.ceil(NR * 2 / CELL), near = new THREE.InstancedMesh(tg, gm, NG * NG);
+    near.receiveShadow = true; near.frustumCulled = false; near.setColorAt(0, c); near.count = 0; scene.add(near);
+    const hash = (i, j, k2) => { const v = Math.sin(i * 127.1 + j * 311.7 + k2 * 74.7) * 43758.5453; return v - Math.floor(v); };
+    let nx0 = 1e9, nz0 = 1e9;
+    const layNear = (cx, cz) => {
+      nx0 = cx; nz0 = cz; let m = 0; const i0 = Math.floor((cx - NR) / CELL), j0 = Math.floor((cz - NR) / CELL);
+      for (let i = i0; i < i0 + NG; i++) for (let j = j0; j < j0 + NG; j++) {
+        const x = (i + hash(i, j, 1)) * CELL, z = (j + hash(i, j, 2)) * CELL, d = Math.hypot(x - cx, z - cz);
+        if (d > NR || !S.grass(x, z)) continue;
+        const sc = (.35 + hash(i, j, 3) * .45) * Math.min(1, (NR - d) / 6 + .25); q.setFromAxisAngle(up, hash(i, j, 4) * 6.3);
+        m4.compose(new THREE.Vector3(x, ground(x, z) - .03, z), q, new THREE.Vector3(sc, sc * (.7 + hash(i, j, 5) * .6), sc)); near.setMatrixAt(m, m4);
+        c.setHSL(.19 + hash(i, j, 6) * .07, .2 + hash(i, j, 7) * .16, .42 + hash(i, j, 8) * .16); near.setColorAt(m, c); m++;
+      }
+      near.count = m; near.instanceMatrix.needsUpdate = true; if (near.instanceColor) near.instanceColor.needsUpdate = true;
+    };
+    anim.push(() => { if (Math.hypot(camera.position.x - nx0, camera.position.z - nz0) > 4) layNear(camera.position.x, camera.position.z); });
   }
 
   // birds wheeling over the court: gulls by the sea, rooks inland (S.birds: { kind, x, z, r }; moved each frame by moveGulls)
