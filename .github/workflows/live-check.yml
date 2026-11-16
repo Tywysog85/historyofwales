@@ -2,6 +2,7 @@ name: Live site check
 
 # Run by hand (Actions tab -> Live site check -> Run workflow) once a deploy has finished. Builds main and compares
 # every page with what historyofwales.cymru serves (tools/live_check.py), to show that everything merged is live.
+# It never runs by itself, and it only fails (and emails) when a page is missing from the live site.
 on:
   workflow_dispatch:
 
