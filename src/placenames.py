@@ -23,7 +23,7 @@ WORDS = [
  ("blaen", "head of a valley, source of a stream", "pen cwm, tarddle"), ("blaenau", "uplands, heads of the valleys", "ucheldir"), ("bod", "dwelling", "trigfan"),
  ("braich", "arm, spur of a hill", "braich, ysgwydd mynydd"), ("bro", "vale, region", "bro"), ("bron", "breast of a hill", "bron bryn"), ("brwyn", "rushes", "brwyn"),
  ("bryn", "hill", "bryn"), ("am", "around, near", "am, o gwmpas"), ("bangor", "a wattled fence, the enclosure of a monastery", "ffens blethedig, clawdd mynachlog"), ("bryniau", "hills", "bryniau"), ("buarth", "farmyard, enclosure", "buarth"), ("bwlch", "pass, gap", "bwlch"),
- ("cadair", "chair, seat", "cadair"), ("cae", "field", "cae"), ("caeau", "fields", "caeau"), ("caer", "fort", "caer"), ("cam", "crooked, winding", "cam"),
+ ("cadair|cader", "chair, seat", "cadair"), ("cae", "field", "cae"), ("caeau", "fields", "caeau"), ("caer", "fort", "caer"), ("cam", "crooked, winding", "cam"),
  ("canol", "middle", "canol"), ("cantref", "a cantref, an old district of a hundred townships", "cantref"), ("capel", "chapel", "capel"),
  ("carn", "cairn, rocky hill", "carn"), ("carnedd", "cairn", "carnedd"), ("carreg", "rock, stone", "carreg"), ("cas", "castle", "castell"), ("castell", "castle", "castell"),
  ("cau", "hollow, enclosed", "cau"), ("cefn", "ridge", "cefn"), ("cellau", "cells, hermits’ huts", "celloedd"), ("celli", "grove", "llwyn"), ("celyn", "holly", "celyn"), ("cerrig", "stones, rocks", "cerrig"),
@@ -32,7 +32,7 @@ WORDS = [
  ("croes", "cross, crossroads", "croes"), ("crug", "mound, cairn", "crug"), ("crwys", "cross", "croes"), ("cul", "narrow", "cul"), ("cwm", "valley", "cwm"),
  ("cwrt", "court, yard", "cwrt"), ("cyll", "hazels", "coed cyll"), ("cymer|cymmer", "confluence, where rivers meet", "cymer"), ("dan", "under, below", "dan"),
  ("dau", "two", "dau"), ("deri", "oaks", "coed derw"), ("derw", "oaks", "coed derw"), ("derwen", "oak", "derwen"), ("din", "fort", "caer"),
- ("dinas", "fort, city", "caer, dinas"), ("diserth", "hermitage", "meudwyfa"), ("dôl", "meadow", "dôl"), ("drws", "door, pass", "drws, bwlch"),
+ ("dinas", "fort, city", "caer, dinas"), ("diserth|dyserth", "hermitage (from the Latin desertum)", "meudwyfa (o’r Lladin desertum)"), ("dôl", "meadow", "dôl"), ("drws", "door, pass", "drws, bwlch"),
  ("du", "black, dark", "du"), ("dwfn", "deep", "dwfn"), ("dŵr", "water", "dŵr"), ("dwy", "two", "dwy"), ("dyffryn", "valley floor", "dyffryn"),
  ("eglwys", "church", "eglwys"), ("eira", "snow", "eira"), ("eithin", "gorse", "eithin"), ("erw", "acre", "erw"), ("esgair", "long ridge", "esgair"),
  ("ffair", "fair", "ffair"), ("ffawydd", "beeches", "ffawydd"), ("ffin", "boundary", "ffin"), ("ffordd", "road", "ffordd"), ("ffos", "ditch", "ffos"),
@@ -43,7 +43,7 @@ WORDS = [
  ("hafn", "ravine", "hafn"), ("hafod", "summer dwelling", "hafod"), ("heli", "salt water", "heli"), ("helyg", "willows", "helyg"), ("hen", "old", "hen"),
  ("hendre|hendref", "winter home, the old homestead", "hendref"), ("heol", "road, street", "heol"), ("hir", "long", "hir"), ("hydd", "stag", "hydd"),
  ("is", "below, lower", "is"), ("isaf", "lowest", "isaf"), ("isel", "low", "isel"), ("llain", "strip of land", "llain"), ("llan", "church, holy enclosure", "eglwys, tir sanctaidd caeedig"),
- ("llanerch", "clearing, glade", "llannerch"), ("llawr", "floor, level ground", "llawr"), ("llech", "slate, flat stone", "llech"), ("llechwedd", "hillside", "llechwedd"),
+ ("llannerch|llanerch", "clearing, glade", "llannerch"), ("llawr", "floor, level ground", "llawr"), ("llech", "slate, flat stone", "llech"), ("llechwedd", "hillside", "llechwedd"),
  ("llethr", "slope", "llethr"), ("llidiart", "gate", "llidiart"), ("llwch", "pool, lake", "llwch, llyn"), ("llwyd", "grey", "llwyd"), ("llwyn", "grove, bush", "llwyn"),
  ("llydan", "wide", "llydan"), ("llyn", "lake", "llyn"), ("llys", "court, royal hall", "llys"), ("maen", "stone", "maen"), ("maenor|maenol", "manor", "maenor"),
  ("maes", "field, open land", "maes"), ("march", "stallion, horse", "march"), ("mawn", "peat", "mawn"), ("mawr", "big, great", "mawr"), ("meini", "stones", "meini"),
@@ -63,12 +63,17 @@ WORDS = [
  ("ych", "ox", "ych"), ("y|yr|r", "the", "y fannod"), ("n", "in (yn, shortened)", "yn (wedi’i dalfyrru)"), ("yn|ym|yng", "in", "yn"), ("ynys", "island, river meadow", "ynys"),
  ("ysbyty", "hospice (of the Knights of St John)", "ysbyty (Marchogion Sant Ioan)"), ("ysgol", "school", "ysgol"), ("ystrad", "vale floor", "llawr dyffryn"),
  ("ystum", "bend in a river", "tro mewn afon"),
+ ("tywyn|towyn", "sand dunes, seashore", "twyni tywod, glan y môr"), ("bae", "bay", "bae"), ("bechan", "small (bychan, said of a feminine word)", "bechan (bychan, gydag enw benywaidd)"),
+ ("bre", "hill (an old word, as in bryn)", "bryn (hen air)"), ("cei", "quay", "cei"), ("pysgod", "fish", "pysgod"), ("perth", "hedge, thicket", "perth, gwrych"),
+ ("doc", "dock", "doc"), ("pum|pump", "five", "pump"), ("sain", "saint (before a saint’s name, from the Norman French)", "sant (o flaen enw sant, o’r Ffrangeg Normanaidd)"),
+ ("rhedynog", "ferny, full of ferns", "llawn rhedyn"), ("duon", "black (du, with many things)", "du (lluosog)"), ("traws", "across", "ar draws"),
+ ("bala", "the outlet of a lake, where a river leaves it", "lle mae afon yn llifo o lyn"), ("poeth", "hot, burnt", "poeth, llosg"),
 ]
 
 # the river, and where a meaning is well agreed, what it means
 RIVERS = [
  ("aeron", "", ""), ("afan|avon", "", ""), ("alaw", "", ""), ("aled", "", ""), ("alun|alyn", "", ""), ("aman|amman", "", ""), ("arth", "", ""),
- ("banwy", "", ""), ("bargod|bargoed", "", ""), ("braint", "", ""), ("brân", "", ""), ("brefi", "", ""), ("cain", "", ""), ("cammarch", "", ""),
+ ("banwy", "", ""), ("bargod|bargoed", "", ""), ("braint", "", ""), ("brân", "", ""), ("carfan", "", ""), ("caron", "", ""), ("miwl|mule", "", ""), ("brefi", "", ""), ("cain", "", ""), ("cammarch", "", ""),
  ("cefni", "", ""), ("cegin", "", ""), ("ceiriog", "", ""), ("cennen", "", ""), ("ceri", "", ""), ("cleddau", "‘sword’", "‘cleddyf’"), ("clwyd", "", ""),
  ("clydach", "", ""), ("clywedog", "", ""), ("colwyn", "", ""), ("conwy|conway", "", ""), ("cothi", "", ""), ("crai", "", ""), ("cych", "", ""),
  ("cynfal", "", ""), ("cynon", "", ""), ("cywyn", "", ""), ("dâr|dare", "", ""), ("daron", "", ""), ("dulais|dulas", "‘black stream’", "‘nant ddu’"),
@@ -122,6 +127,7 @@ SAINTS = [
  ("buallt", "Buellt, ‘cow pasture’ (old cantref)", "Buellt, ‘porfa gwartheg’ (hen gantref)"),
  ("penfro", "Penfro, ‘land’s end’", "Penfro, ‘pen draw’r tir’"), ("gŵyr", "Gŵyr (Gower)", "Gŵyr"),
  ("mechain", "Mechain, an old cantref", "Mechain, hen gantref"), ("eifionydd", "Eifionydd", "Eifionydd"), ("meirion", "Meirion, grandson of Cunedda", "Meirion, ŵyr Cunedda"),
+ ("ardudwy", "Ardudwy, an old cantref between the Mawddach and the Dwyryd", "Ardudwy, hen gantref rhwng y Fawddach a’r Ddwyryd"),
 ]
 
 ENGLISH = [
@@ -141,6 +147,7 @@ ENGLISH = [
  ("ford", "ford", "rhyd"), ("wood", "wood", "coed"), ("forest", "forest", "fforest"), ("hall", "hall", "neuadd"), ("farm", "farm", "fferm"),
  ("field|fields", "field", "cae"), ("brook", "brook", "nant"), ("street", "street", "stryd"), ("colliery", "coal mine", "glofa"), ("docks|dock", "docks", "dociau"),
  ("on", "on", "ar"), ("by", "by, near", "ger"), ("the", "the", "y"), ("in", "in", "yn"), ("of", "of", "o"), ("and", "and", "a"), ("rock", "rock", "craig"),
+ ("sea", "sea", "môr"), ("holy", "holy", "sanctaidd"),
 ]
 
 # English and Norse names of Welsh places, matched only as the whole word: (name, English, Welsh)
