@@ -1,1 +1,0 @@
-=== PAGE: https://www.llechwedd.co.uk/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)>
