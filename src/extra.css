@@ -214,3 +214,28 @@ a.chip { text-decoration: none; color: inherit }
 .arch-list li { border: 1px solid rgba(236,233,225,.14); border-radius: 12px; padding: 1rem 1.1rem; background: rgba(255,255,255,.03) }
 .arch-list b { display: block; margin-bottom: .35rem }
 .arch-list p { margin: 0; color: var(--muted); font-size: .92rem; line-height: 1.5 }
+
+/* story-leys.html: the ley lines long read (src/leylines.py). Old OS maps with the measured line and numbered sites drawn over them */
+.ley-os, .ley-wales { width: min(68rem, calc(100vw - 2rem)); margin: 2rem calc((100% - min(68rem, calc(100vw - 2rem))) / 2) }
+.ley-box { position: relative; display: block; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #e9e3d2 }
+.ley-box img { display: block; width: 100%; height: 100%; object-fit: cover }
+.ley-box svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none }
+.ley-ln { stroke: #c81e1e; stroke-opacity: .85; stroke-linecap: round }
+.ley-ln2 { stroke: #c99a12; stroke-dasharray: 18 10 }
+.ley-lead { stroke: #7a1212 }
+.ley-dot { fill: #7a1212 }
+.ley-pin circle { fill: #c81e1e; stroke: #fff }
+.ley-pin text { fill: #fff; font-family: var(--f-body); font-weight: 700; text-anchor: middle }
+.ley-os figcaption { margin-top: .6rem; color: var(--muted); font-size: .92rem; line-height: 1.5 }
+.ley-os figcaption .cr { display: block; font-size: .8rem; opacity: .8 }
+.ley-sites { margin: 1.2rem 0 2rem; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,.03); scroll-margin-top: 6rem }
+.ley-sum { margin: 0 0 .7rem; font-weight: 700; color: var(--gold) }
+.ley-sites ol { margin: 0; padding-left: 1.6rem; display: grid; gap: .55rem }
+.ley-sites li { line-height: 1.45 }
+.ley-sites li::marker { color: #e2453d; font-weight: 700 }
+.ley-sites .k { color: var(--muted); margin-left: .45rem; font-size: .92rem }
+.ley-sites .g { display: block; font-size: .88rem; color: var(--muted) }
+.ley-sites code { font-family: var(--f-mono); color: var(--ink); letter-spacing: .03em }
+.ley-wales .ley-wl { stroke: #e2453d; stroke-width: 2.6; stroke-linecap: round }
+.ley-wales .ley-wd { fill: var(--gold); stroke: var(--night); stroke-width: 1 }
+.ley-os, .ley-sites, .ley-wales { scroll-margin-top: 6rem }
