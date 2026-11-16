@@ -1,0 +1,3 @@
+=== RAW: https://commons.wikimedia.org/wiki/Special:FilePath/Llofnod%20Dafydd%20ap%20Gwilym.svg saved
+
+=== RAW: https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|size|url&format=json&titles=File%3ALlofnod%20Dafydd%20ap%20Gwilym.svg%7CFile%3AYr%20Haf.gif%7CFile%3AHendregadredd%20Manuscript-small.jpg saved
