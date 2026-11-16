@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Bronze and Iron Age Wales, told in full", "Cymru Oes yr Efydd ac Oes yr Haearn, yn llawn",
+     "Every Bronze Age and Iron Age page on the timeline is now a three-minute read: the ship of the sun on the Caergwrle bowl, the women miners of Parys Mountain, how the houses of Castell Henllys were raised, what Pennant said of Tre’r Ceiri, and the British bishops at Arles in 314.",
+     "Mae pob tudalen o Oes yr Efydd ac Oes yr Haearn ar y llinell amser yn ddarlleniad tri munud bellach: llong yr haul ar fowlen Caergwrle, menywod mwyngloddio Mynydd Parys, sut y codwyd tai Castell Henllys, yr hyn a ddywedodd Pennant am Dre’r Ceiri, a’r esgobion o Brydain yn Arles yn 314.",
+     "event-the-caergwrle-bowl.html"),
     ("2026-11-16", "The Stone Age in Wales, told in full", "Oes y Cerrig yng Nghymru, yn llawn",
      "Every Stone Age page on the timeline is now a three-minute read: the Red Lady’s people, the drowned land of Doggerland, the bead workshop at the Nab Head, the axe makers above Penmaenmawr, how Pentre Ifan was raised, and the people from Preseli buried at Stonehenge.",
      "Mae pob tudalen o Oes y Cerrig ar y llinell amser yn ddarlleniad tri munud bellach: pobl y Ddynes Goch, tir boddedig Doggerland, gweithdy gleiniau’r Nab Head, gwneuthurwyr bwyeill uwchben Penmaenmawr, sut y codwyd Pentre Ifan, a’r bobl o’r Preseli a gladdwyd yng Nghôr y Cewri.",
