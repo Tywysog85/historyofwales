@@ -168,7 +168,7 @@ const START = { x: -40, z: 46, yaw: -Math.PI / 2 + .2 };
 
 // ---------- the buildings ----------
 function build(K) {
-  const { THREE, scene, M, R, tex, hanging, add, limb, ball, mtxF, person, horse, hound, sheep, cow, goose, DYE, block, bblock, cyl, wallLine, framed, framedBox, logWall, table, bench, roof, trees, fire, smoke, posts, anim, ground } = K;
+  const { THREE, scene, M, R, tex, hanging, add, limb, ball, mtxF, person, horse, hound, sheep, cow, goose, deer, DYE, block, bblock, cyl, wallLine, framed, framedBox, logWall, table, bench, roof, trees, fire, smoke, posts, anim, ground } = K;
   const G = (x, z) => ground(x, z);
   const CS = { stud: .5 };
   const X = (lx) => MP.x + lx, Z = (lz) => MP.z + lz;
@@ -450,21 +450,7 @@ function build(K) {
   for (let i = 0; i < 40; i++) { const a = R() * 6.3, r = Math.sqrt(R()) * 70; sheep(520 + Math.cos(a) * r * 1.4, -480 + Math.sin(a) * r, R() * 6.3, R()); }
   person(-360, -300, 1, { tunic: DYE.grey, hose: DYE.brown, cloak: DYE.fawn, hood: DYE.brown, free: true }); hound(-357, -298, .8, 0x2b2420);
   // the deer of the park
-  function deer(x, z, ry, stag) {
-    const B0 = mtxF(x, G(x, z), z, ry), c = new THREE.Color(stag ? 0x7a4c2c : 0x8a5a36), pale = new THREE.Color(0xd8c6a2), dk = new THREE.Color(0x2a221c), put = (g, m, t) => add(g, m, B0.clone(), true, t || c);
-    const graze = R() < .45;
-    put(ball(.3, 0, 1.02, 0, .82, .92, 1.75), M.coat); put(ball(.2, 0, 1.0, -.48, .9, .9, .55), M.coat, pale);
-    const nk = graze ? [0, .5, .86] : [0, 1.55, .66];
-    put(limb([0, 1.12, .42], nk, .12, .08), M.coat); put(ball(.09, nk[0], nk[1] + .02, nk[2] + .1, .75, .8, 1.6), M.coat);
-    put(ball(.03, 0, nk[1] - .02, nk[2] + .25), M.coat, dk);
-    for (const s of [-1, 1]) put(limb([s * .04, nk[1] + .08, nk[2] + .02], [s * .14, nk[1] + .2, nk[2] - .04], .03, .01, 4), M.coat);
-    for (const [lx, lz] of [[-.11, .36], [.11, .36], [-.11, -.4], [.11, -.4]]) put(limb([lx, .9, lz], [lx, .02, lz + (lz < 0 ? -.03 : 0)], .045, .025, 5), M.coat);
-    if (stag && !graze) for (const s of [-1, 1]) { const a = [s * .05, nk[1] + .1, nk[2]], b = [s * .22, nk[1] + .55, nk[2] - .18], e = [s * .3, nk[1] + .85, nk[2] - .05];
-      put(limb(a, b, .025, .018, 5), M.coat, new THREE.Color(0xcbbd9d)); put(limb(b, e, .018, .008, 4), M.coat, new THREE.Color(0xcbbd9d));
-      put(limb([s * .13, nk[1] + .3, nk[2] - .08], [s * .18, nk[1] + .38, nk[2] + .12], .014, .006, 4), M.coat, new THREE.Color(0xcbbd9d));
-      put(limb(b, [s * .36, nk[1] + .6, nk[2] - .3], .014, .006, 4), M.coat, new THREE.Color(0xcbbd9d)); }
-  }
-  for (let i = 0; i < 30; i++) { const a = R() * 6.283, r = Math.sqrt(R()) * 34, x = 235 + Math.cos(a) * r * 1.3, z = 238 + Math.sin(a) * r; if (!inPark(x, z) || !sightClear(x, z, 3)) continue; deer(x, z, R() * 6.3, i % 6 === 0); }
+  for (let i = 0; i < 30; i++) { const a = R() * 6.283, r = Math.sqrt(R()) * 34, x = 235 + Math.cos(a) * r * 1.3, z = 238 + Math.sin(a) * r; if (!inPark(x, z) || !sightClear(x, z, 3)) continue; deer(x, z, R() * 6.3, i % 6 === 0, G(x, z)); }
 }
 
 // inside the hall or the chamber
