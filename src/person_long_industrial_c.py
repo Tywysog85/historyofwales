@@ -6,6 +6,7 @@ before it went in; chips from other files (tu-*, rv-*, gl-*, pg-*, me-*) are sha
 from refs import REFS, P, B, BRUT_Y_TYWYSOGYON, JOHN_DAVIES, LAND_OF_MY_FATHERS, R_R_DAVIES_AGE, MABINOGION
 from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, CONCISE, OXF_VERSE, JOHNSTON, GLANMOR, BOWEN
 from person_long_common import wp, dwb, src
+from merthyr import FIGS as _MF  # the pictures of the Merthyr Rising long read (src/merthyr.py)
 
 CITES = {}
 
@@ -158,6 +159,7 @@ LONG["lewsyn-yr-heliwr"] = dict(
     en=[
         "Lewis Lewis of Penderyn, Lewsyn yr Heliwr, was the leader of the people of Merthyr in the great rising of June 1831, when the ironworkers marched under the red flag for bread and fair wages and held the town for four days. Condemned to death, he was spared because he had saved a constable from the crowd, and was sent to the far side of the world, where he taught his fellow prisoners to read and write.[[cite:pi-lewsyn-rising,pi-lewsyn-cy,pi-lewsyn-dwb]]",
         "|| Christened | 21 March 1793, Penderyn, Breconshire",
+        "|| Also called | Lewsyn Shanco Lewis",
         "|| Work | Haulier, carting coal to the Penderyn limekilns",
         "|| The Rising | Merthyr, 2–7 June 1831",
         "|| Sentence | Death, changed to transportation for life",
@@ -167,14 +169,17 @@ LONG["lewsyn-yr-heliwr"] = dict(
         "Lewis Lewis was christened on 21 March 1793, the son of Jenkin and Margaret Lewis of Blaencadlan in the parish of Penderyn, at the head of the Cynon valley; his father was a butcher. Lewis was a haulier, carting coal from the pits at Llwydcoed to the limekilns at Penderyn, and from his trade came his name, Lewsyn yr Heliwr, which the newspapers of his day turned into Lewis the Huntsman. Welsh was his first language, and he spoke English well too.[[cite:pi-lewsyn-dwb,pi-lewsyn-cy]]",
         "## Hard times in Merthyr",
         "Merthyr Tydfil in 1831 was the largest town in Wales and the iron capital of the world. That spring wages were cut and men laid off, and the debtors’ court was taking the goods of working families who could not pay. Through May the miners and ironworkers took to the streets, calling for reform and for fair pay.[[cite:pi-lewsyn-rising,in-rising-wiki]]",
+        "!! night1825",
+        "## The trunk",
+        "That spring the bailiffs of the Court of Requests, the small-debts court of Merthyr, were allowed to take a trunk belonging to Lewsyn. Within a day a crowd from Hirwaun went to the shopkeeper who had it and took it back, and the trunk became one of the sparks of the Rising.[[cite:mr-iwa,mr-school]]",
         "## Cheese and bread",
-        "On 2 June 1831 the crowd took back the goods that the debtors’ court had seized, crying caws a bara, cheese and bread. The same day, while the ironmasters and magistrates met the High Sheriff at the Castle Inn, Lewsyn led the people there to ask for cheaper bread and better wages.[[cite:pi-lewsyn-rising,pi-lewsyn-dwb,in-rising-wiki]]",
+        "On 2 June 1831 Lewsyn led the crowd to the house of Joseph Coffin, the clerk of the Court of Requests. They carried out his furniture and the court’s books of debts and burned them in the street, and took back the goods the court had seized, crying caws a bara, cheese and bread. When the ironmasters and magistrates met the High Sheriff at the Castle Inn, Lewsyn was at the head of the people who came to ask for cheaper bread and better wages.[[cite:pi-lewsyn-dwb,mr-newgate,pi-lewsyn-rising,in-rising-wiki]]",
         "## Four days under the red flag",
-        "When their demands were refused, the crowd tried to take the soldiers’ muskets, and the Highlanders opened fire. Many were killed, but the soldiers were forced back to Penydarren House and the town was left to the people. Between seven and ten thousand workers marched under a red flag, the first time it was raised in Britain as the banner of working people, and for four days Merthyr was theirs. They turned back a baggage train on the Brecon road, beat off a troop of cavalry and disarmed the Swansea Yeomanry.[[cite:pi-lewsyn-rising,pi-lewsyn-cy,in-rising-wiki]]",
+        "When their demands were refused, Lewsyn called on the crowd to take the soldiers’ muskets, and the Highlanders opened fire. Many were killed, but the soldiers were forced back to Penydarren House and the town was left to the people. Between seven and ten thousand workers marched under a red flag, which is often said to be the first raised in Britain as the banner of working people, and for four days Merthyr was theirs. They turned back a baggage train on the Brecon road, beat off a troop of cavalry and disarmed the Swansea Yeomanry, and the historian Gwyn Alf Williams counted Lewsyn among the leaders of the attack on the soldiers coming from Brecon.[[cite:pi-lewsyn-dwb,pi-lewsyn-rising,pi-lewsyn-cy,in-rising-wiki]]",
         "## Caught at Ystradfellte",
         "By 7 June the soldiers had taken back the town. Lewsyn hid in the hills around Penderyn, but he was found on 7 June in the woods of Hendrebolon, near Ystradfellte. At the Cardiff assizes he and Dic Penderyn were condemned to death.[[cite:pi-lewsyn-dwb,pi-lewsyn-cy]]",
         "## Saved by his own kindness",
-        "Lewsyn’s life was spared. A special constable told the court that in the struggle Lewsyn had shielded him from the crowd, and his sentence was changed to transportation for life. In 1832 he was taken to Australia aboard the convict ship John, and on the long voyage he taught his fellow prisoners to read and write in their own language.[[cite:pi-lewsyn-rising,pi-lewsyn-cy,in-rising-wiki]]",
+        "Lewsyn’s life was spared. He had been condemned for riot and for the destruction of Joseph Coffin’s house and goods, a lesser charge than the wounding of a soldier laid against Dic Penderyn, and a special constable, John Thomas, told how in the struggle Lewsyn had shielded him from the crowd. His sentence was changed to transportation for life. In 1832 he was taken to Australia aboard the convict ship John, and on the long voyage he taught his fellow prisoners to read and write in their own language.[[cite:pi-lewsyn-rising,pi-lewsyn-cy,in-rising-wiki]]",
         "## Port Macquarie",
         "Lewsyn yr Heliwr never saw Wales again. He died on 6 September 1847 at Port Macquarie, on the coast of New South Wales, far from the hills of Penderyn.[[cite:pi-lewsyn-rising,pi-lewsyn-cy,in-rising-wiki]]",
         "## Remembered",
@@ -183,6 +188,7 @@ LONG["lewsyn-yr-heliwr"] = dict(
     cy=[
         "Lewis Lewis o Benderyn, Lewsyn yr Heliwr, oedd arweinydd pobl Merthyr yn y gwrthryfel mawr ym Mehefin 1831, pan orymdeithiodd y gweithwyr haearn dan y faner goch dros fara a chyflog teg a dal y dref am bedwar diwrnod. Wedi’i ddedfrydu i farwolaeth, fe’i harbedwyd am iddo achub cwnstabl rhag y dyrfa, a’i anfon i ben draw’r byd, lle dysgodd ei gyd-garcharorion i ddarllen ac ysgrifennu.[[cite:pi-lewsyn-rising,pi-lewsyn-cy,pi-lewsyn-dwb]]",
         "|| Bedyddiwyd | 21 Mawrth 1793, Penderyn, Brycheiniog",
+        "|| Enw arall | Lewsyn Shanco Lewis",
         "|| Gwaith | Halier, yn cario glo i odynau calch Penderyn",
         "|| Y Gwrthryfel | Merthyr, 2–7 Mehefin 1831",
         "|| Dedfryd | Marwolaeth, a newidiwyd i alltudiaeth am oes",
@@ -192,19 +198,23 @@ LONG["lewsyn-yr-heliwr"] = dict(
         "Bedyddiwyd Lewis Lewis ar 21 Mawrth 1793, mab Jenkin a Margaret Lewis o Flaencadlan ym mhlwyf Penderyn, ym mlaen Cwm Cynon; cigydd oedd ei dad. Halier oedd Lewis, yn cario glo o byllau Llwydcoed i odynau calch Penderyn, ac o’i grefft y daeth ei enw, Lewsyn yr Heliwr, a droes papurau newydd ei ddydd yn Lewis the Huntsman. Cymraeg oedd ei iaith gyntaf, a siaradai Saesneg yn dda hefyd.[[cite:pi-lewsyn-dwb,pi-lewsyn-cy]]",
         "## Amser caled ym Merthyr",
         "Merthyr Tudful yn 1831 oedd tref fwyaf Cymru a phrifddinas haearn y byd. Y gwanwyn hwnnw torrwyd cyflogau a diswyddwyd dynion, ac roedd llys y dyledwyr yn cymryd eiddo teuluoedd gweithwyr na allent dalu. Drwy fis Mai aeth y glowyr a’r gweithwyr haearn i’r strydoedd, gan alw am ddiwygio ac am gyflog teg.[[cite:pi-lewsyn-rising,in-rising-wiki]]",
+        "!! night1825",
+        "## Y gist",
+        "Y gwanwyn hwnnw caniatawyd i feilïaid Llys y Ceisiadau, llys mân ddyledion Merthyr, gymryd cist yn eiddo i Lewsyn. O fewn diwrnod aeth tyrfa o Hirwaun at y siopwr a’i daliai a’i chymryd yn ôl, a daeth y gist yn un o wreichion y Gwrthryfel.[[cite:mr-iwa,mr-school]]",
         "## Caws a bara",
-        "Ar 2 Mehefin 1831 cymerodd y dyrfa’n ôl yr eiddo yr oedd llys y dyledwyr wedi’i gipio, gan weiddi caws a bara. Yr un diwrnod, tra cyfarfu’r meistri haearn a’r ynadon â’r Uchel Siryf yn y Castle Inn, arweiniodd Lewsyn y bobl yno i ofyn am fara rhatach a chyflogau gwell.[[cite:pi-lewsyn-rising,pi-lewsyn-dwb,in-rising-wiki]]",
+        "Ar 2 Mehefin 1831 arweiniodd Lewsyn y dyrfa i dŷ Joseph Coffin, clerc Llys y Ceisiadau. Cariasant ei ddodrefn a llyfrau dyledion y llys allan a’u llosgi yn y stryd, a chymryd yn ôl yr eiddo yr oedd y llys wedi’i gipio, gan weiddi caws a bara. Pan gyfarfu’r meistri haearn a’r ynadon â’r Uchel Siryf yn y Castle Inn, Lewsyn oedd ar flaen y bobl a ddaeth i ofyn am fara rhatach a chyflogau gwell.[[cite:pi-lewsyn-dwb,mr-newgate,pi-lewsyn-rising,in-rising-wiki]]",
         "## Pedwar diwrnod dan y faner goch",
-        "Pan wrthodwyd eu gofynion, ceisiodd y dyrfa gymryd mysgedi’r milwyr, a thaniodd yr Ucheldirwyr. Lladdwyd llawer, ond gorfodwyd y milwyr yn ôl i Dŷ Penydarren a gadawyd y dref i’r bobl. Gorymdeithiodd rhwng saith a deng mil o weithwyr dan faner goch, y tro cyntaf iddi gael ei chodi ym Mhrydain yn faner i’r werin weithiol, ac am bedwar diwrnod eiddynt hwy oedd Merthyr. Troesant drên bagiau’n ôl ar ffordd Aberhonddu, gyrru ymaith fintai o farchfilwyr a diarfogi Iwmyn Abertawe.[[cite:pi-lewsyn-rising,pi-lewsyn-cy,in-rising-wiki]]",
+        "Pan wrthodwyd eu gofynion, galwodd Lewsyn ar y dyrfa i gymryd mysgedi’r milwyr, a thaniodd yr Ucheldirwyr. Lladdwyd llawer, ond gorfodwyd y milwyr yn ôl i Dŷ Penydarren a gadawyd y dref i’r bobl. Gorymdeithiodd rhwng saith a deng mil o weithwyr dan faner goch, y dywedir yn aml mai hi oedd y gyntaf i’w chodi ym Mhrydain yn faner i’r werin weithiol, ac am bedwar diwrnod eiddynt hwy oedd Merthyr. Troesant drên bagiau’n ôl ar ffordd Aberhonddu, gyrru ymaith fintai o farchfilwyr a diarfogi Iwmyn Abertawe, a chyfrifai’r hanesydd Gwyn Alf Williams Lewsyn ymhlith arweinwyr yr ymosodiad ar y milwyr a ddeuai o Aberhonddu.[[cite:pi-lewsyn-dwb,pi-lewsyn-rising,pi-lewsyn-cy,in-rising-wiki]]",
         "## Ei ddal yn Ystradfellte",
         "Erbyn 7 Mehefin roedd y milwyr wedi adennill y dref. Cuddiodd Lewsyn yn y bryniau o gwmpas Penderyn, ond fe’i cafwyd ar 7 Mehefin yng nghoed Hendrebolon, ger Ystradfellte. Ym mrawdlys Caerdydd dedfrydwyd ef a Dic Penderyn i farwolaeth.[[cite:pi-lewsyn-dwb,pi-lewsyn-cy]]",
         "## Ei achub gan ei garedigrwydd ei hun",
-        "Arbedwyd bywyd Lewsyn. Dywedodd cwnstabl arbennig wrth y llys fod Lewsyn, yn yr ymrafael, wedi’i gysgodi rhag y dyrfa, a newidiwyd ei ddedfryd i alltudiaeth am oes. Yn 1832 aed ag ef i Awstralia ar fwrdd y llong garcharorion John, ac ar y fordaith hir dysgodd ei gyd-garcharorion i ddarllen ac ysgrifennu yn eu hiaith eu hunain.[[cite:pi-lewsyn-rising,pi-lewsyn-cy,in-rising-wiki]]",
+        "Arbedwyd bywyd Lewsyn. Fe’i condemniwyd am derfysg ac am ddinistrio tŷ ac eiddo Joseph Coffin, cyhuddiad llai na chlwyfo milwr a osodwyd yn erbyn Dic Penderyn, ac adroddodd cwnstabl arbennig, John Thomas, sut yr oedd Lewsyn, yn yr ymrafael, wedi’i gysgodi rhag y dyrfa. Newidiwyd ei ddedfryd i alltudiaeth am oes. Yn 1832 aed ag ef i Awstralia ar fwrdd y llong garcharorion John, ac ar y fordaith hir dysgodd ei gyd-garcharorion i ddarllen ac ysgrifennu yn eu hiaith eu hunain.[[cite:pi-lewsyn-rising,pi-lewsyn-cy,in-rising-wiki]]",
         "## Port Macquarie",
         "Ni welodd Lewsyn yr Heliwr Gymru byth eto. Bu farw ar 6 Medi 1847 yn Port Macquarie, ar arfordir De Cymru Newydd, ymhell o fryniau Penderyn.[[cite:pi-lewsyn-rising,pi-lewsyn-cy,in-rising-wiki]]",
         "## Cofio",
         "Nid yw Cymru wedi anghofio arweinydd y Gwrthryfel. Yn 1921 enillodd Lewis Davies yn yr Eisteddfod Genedlaethol yng Nghaernarfon gyda nofel o’r enw Lewsyn yr Heliwr, a gyhoeddwyd yn 1922, ac er 2013 cynhelir gŵyl Merthyr Rising yn y dref bob blwyddyn er cof am y dyddiau pan safodd ei phobl gyda’i gilydd dan y faner goch.[[cite:pi-lewsyn-rising]]",
     ],
+    figs={k: _MF[k] for k in ("night1825",)},
     refs=[GWYN_WILLIAMS, JOHN_DAVIES],
 )
 CITES["pi-howen-dwb"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"),
