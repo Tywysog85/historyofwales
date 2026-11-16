@@ -1022,6 +1022,8 @@ from stones import CITES as _STONES  # noqa: E402  (the standing stones of Wales
 S.update(_STONES)
 from leylines import CITES as _LEYS  # noqa: E402  (the ley lines and cairns of Wales, src/leylines.py)
 S.update(_LEYS)
+from penrhyn_dispute import CITES as _PENRHYN  # noqa: E402  (the Penrhyn dispute long read, src/penrhyn_dispute.py)
+S.update(_PENRHYN)
 from ages12 import CITES as _AGES12  # noqa: E402  (the places of the Age of Revival, src/ages12.py)
 S.update(_AGES12)
 from courts import CITES as _COURTS  # noqa: E402  (the courts in 3D, src/courts.py)
