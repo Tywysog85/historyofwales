@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Fourteen old Welsh histories, family lines and books, each with a page", "Pedwar ar ddeg o hen hanesion, achau a llyfrau Cymraeg, pob un â thudalen",
+     "Fourteen more old Welsh texts have pages of their own: the descent of the men of the North, the Harleian genealogies, the descent of the saints, the privilege of Teilo, the Welsh histories of Troy and of Britain, Elis Gruffydd’s chronicle of the six ages, the annals of Owain Glyndŵr, the Seven Sages of Rome, the Holy Grail, the land of Prester John, and Iolo Morganwg’s third series of Triads, Book of Saint Cadog and Poems, Lyric and Pastoral.",
+     "Mae gan bedwar ar ddeg o hen destunau Cymraeg eraill eu tudalennau eu hunain: Bonedd Gwŷr y Gogledd, Achau Harley, Bonedd y Saint, Breint Teilo, hanesion Cymraeg Troea a Phrydain, Cronicl y Chwe Oes Elis Gruffydd, Annales Oweni Glyndwr, Seith Doethon Rufein, Y Seint Greal, Gwlad Ieuan Fendigaid, a thrydedd gyfres Trioedd Iolo Morganwg, Llyfr Sant Catwg a Poems, Lyric and Pastoral.",
+     "text-bonedd.html"),
     ("2026-11-16", "Ten old Welsh poems and triads, each with a page", "Deg o hen gerddi a thrioedd Cymraeg, pob un â thudalen",
      "Ten more old Welsh texts have pages of their own: Arthur and the eagle, Melwas and Gwenhwyfar, the stanzas of ‘Have you heard?’, the stanzas of the graves with the grave of Arthur, the elegy for Cynddylan, the poems of Cadwallon, the counsel of Addaon, the Thirteen Treasures of the Island of Britain, the Triads of the Horses and the twenty-four knights of Arthur’s court.",
      "Mae gan ddeg hen destun Cymraeg arall eu tudalennau eu hunain: Arthur a’r eryr, Melwas a Gwenhwyfar, Englynion y Clywaid, Englynion y Beddau gyda bedd Arthur, Marwnad Cynddylan, cerddi Cadwallon, Cyssul Addaon, Tri Thlws ar Ddeg Ynys Prydain, Trioedd y Meirch a phedwar marchog ar hugain llys Arthur.",
