@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Age of Princes, told in full", "Oes y Tywysogion, yn llawn",
+     "Every Age of Princes page on the timeline is now a three-minute read: the first eisteddfod at Cardigan, the Book of Iorwerth and the worth of a cat, the treaty sealed at Rhyd Chwima, Eleanor de Montfort and the banner hidden on her ship, the granite stone at Cilmeri, the bridge of boats on the Menai, the elegy that asks if we do not see the sea gnawing the land, and Dafydd’s last stand in Eryri.",
+     "Mae pob tudalen o Oes y Tywysogion ar y llinell amser yn ddarlleniad tri munud bellach: yr eisteddfod gyntaf yn Aberteifi, Llyfr Iorwerth a gwerth cath, y cytundeb a seliwyd yn Rhyd Chwima, Eleanor de Montfort a’r faner a guddiwyd ar ei llong, y maen gwenithfaen yng Nghilmeri, y bont gychod ar y Fenai, y farwnad sy’n gofyn oni welwn y môr yn meirwinaw’r tir, a safiad olaf Dafydd yn Eryri.",
+     "event-treaty-of-montgomery.html"),
     ("2026-11-16", "Ten old Welsh poems and triads, each with a page", "Deg o hen gerddi a thrioedd Cymraeg, pob un â thudalen",
      "Ten more old Welsh texts have pages of their own: Arthur and the eagle, Melwas and Gwenhwyfar, the stanzas of ‘Have you heard?’, the stanzas of the graves with the grave of Arthur, the elegy for Cynddylan, the poems of Cadwallon, the counsel of Addaon, the Thirteen Treasures of the Island of Britain, the Triads of the Horses and the twenty-four knights of Arthur’s court.",
      "Mae gan ddeg hen destun Cymraeg arall eu tudalennau eu hunain: Arthur a’r eryr, Melwas a Gwenhwyfar, Englynion y Clywaid, Englynion y Beddau gyda bedd Arthur, Marwnad Cynddylan, cerddi Cadwallon, Cyssul Addaon, Tri Thlws ar Ddeg Ynys Prydain, Trioedd y Meirch a phedwar marchog ar hugain llys Arthur.",
