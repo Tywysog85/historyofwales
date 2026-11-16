@@ -19,6 +19,7 @@ import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { Sky } from "three/examples/jsm/objects/Sky.js";
 import { Tree } from "./vendor/ez-tree/tree.js";
+import { folk } from "./folk/folk3d.js";
 
 // where you stand [x, z] and where you look [x, y, z] at each stop (ids match STOPS in src/llys.py)
 const STOPS = {
@@ -100,6 +101,8 @@ export async function start(host, D) {
   }
 
   const scene = new THREE.Scene();
+  // the people and animals: real bodies made in Blender (tools/folk), shared with the other courts
+  const FOLK = folk({ THREE, scene, small, shadows: true, R });
   const fogCol = new THREE.Color(0x93a7bd);
   scene.fog = new THREE.FogExp2(fogCol, 2.1e-5);
   const camera = new THREE.PerspectiveCamera(small ? 68 : 60, 1, .1, 80000);
@@ -761,187 +764,57 @@ export async function start(host, D) {
   const boxG = (w, h, d, x, y, z) => { const g = new THREE.BoxGeometry(w, h, d); g.translate(x, y, z); return g; };
   const lathe = (pts, seg = 12) => new THREE.LatheGeometry(pts.map(([a, b]) => new THREE.Vector2(a, b)), seg);
   const DYE = { madder: 0x9a3f2c, woad: 0x4a6690, weld: 0x9c9450, fawn: 0xa6936f, grey: 0x868077, brown: 0x6a5038, green: 0x4d6640, black: 0x35322e, linen: 0xe2dccd, rust: 0x8a5532, plum: 0x5e3a4a };
-  const HAIR = [0x2b1f16, 0x3d2a1b, 0x5a3c22, 0x6e5a40, 0x8a7a68, 0x231a14, 0x7a4a26];
-  const leather = C3(0x3d2b1e);
-  // A person, about 1.72 m tall, built to the proportions of a real body: legs jointed at hip, knee and ankle, a torso with
-  // waist and chest under the tunic, shoulders the arms grow from, hands, and a face with eyes, brows, nose, mouth and ears.
-  const SKIN = [0xd8a88c, 0xc8977a, 0xb98a6c, 0xe0b49a, 0xc29074];
-  function legGeo(put, sx, yo, hose, boot) {   // one leg, hip at (sx, yo + .92); the walker swings it about the hip
-    put(limb([sx, yo + .93, 0], [sx * 1.02, yo + .5, .018], .086, .058, 12), M.cloth, hose);
-    put(ball(.058, sx * 1.02, yo + .5, .018, 1, 1, 1, 12), M.cloth, hose);
-    put(limb([sx * 1.02, yo + .5, .018], [sx, yo + .12, -.008], .057, .04, 12), M.cloth, hose);
-    put(ball(.058, sx * 1.01, yo + .34, -.018, .95, 1.9, 1, 10), M.cloth, hose);   // the calf
-    put(limb([sx, yo + .2, -.006], [sx, yo + .05, 0], .046, .054, 12), M.coat, boot);   // the boot
-    put(ball(.056, sx, yo + .048, .055, .92, .72, 2.05, 12), M.coat, boot);
-  }
+  // People and animals are real bodies (tools/folk: MakeHuman bodies dressed and moved in Blender; animals shaped there),
+  // loaded once for all courts. person() keeps its old options; the folk module chooses a body and a movement from them.
   function person(x, z, ry, o = {}) {
-    const y0 = o.y != null ? o.y : ground(x, z), B = mtx(x, y0, z, ry, 0, 0, o.h || 1);
-    const put = (g, mat, tint) => add(g, mat, B.clone(), false, tint);
-    const tun = C3(o.tunic || DYE.fawn), hose = C3(o.hose || DYE.brown), hair = C3(o.hair || HAIR[(R() * HAIR.length) | 0]);
-    const skin = C3(SKIN[(R() * SKIN.length) | 0]), dark = C3(0x1c1512), white = C3(0xe6ded0), lip = C3(0x8a4a3e);
-    const sit = o.sit || 0, dy = sit ? sit + .08 - .92 : 0;   // sitting, the hips rest on the seat
-    // legs, or a gown to the ground
-    if (o.woman && !sit) {
-      put(lathe([[0, .02], [.27, .02], [.25, .2], [.215, .55], [.185, .85], [.155, 1.0], [.165, 1.1], [.19, 1.22], [.205, 1.32], [.19, 1.4], [.14, 1.46], [.065, 1.5], [0, 1.5]], 18), M.cloth, tun);
-      { const gt = new THREE.TorusGeometry(.158, .012, 5, 20); gt.rotateX(Math.PI / 2); gt.scale(1, 1, .74); gt.translate(0, 1.0, 0); put(gt, M.coat, C3(o.girdle || 0x6a4a2a)); }
-    } else if (sit) {
-      for (const sx of [-.095, .095]) {
-        put(limb([sx, sit + .08, -.02], [sx * 1.05, sit + .08, .42], .09, .065, 12), M.cloth, o.woman ? tun : hose);
-        put(ball(.064, sx * 1.05, sit + .07, .42, 1, 1, 1, 12), M.cloth, o.woman ? tun : hose);
-        put(limb([sx * 1.05, sit + .06, .43], [sx * 1.05, .1, .46], .058, .042, 12), M.cloth, o.woman ? tun : hose);
-        put(limb([sx * 1.05, .18, .46], [sx * 1.05, .05, .46], .046, .054, 12), M.coat, leather); put(ball(.056, sx * 1.05, .048, .52, .92, .72, 2.05, 12), M.coat, leather);
-        put(limb([sx * .95, sit + .1, -.02], [sx * 1.15, sit + .02, .5], .1, .12, 12), M.cloth, tun);   // the skirt of the tunic over the thigh
-      }
-    } else if (!o.noLegs) for (const sx of [-.095, .095]) legGeo(put, sx, 0, hose, leather);
-    if (!(o.woman && !sit)) {   // the tunic: a man's to the knee, belted at the waist
-      const prof = sit ? [[0, .9], [.21, .9], [.2, .95], [.17, 1.02], [.19, 1.12], [.215, 1.25], [.22, 1.36], [.2, 1.42], [.15, 1.47], [.065, 1.5], [0, 1.5]]
-        : [[0, .5], [.25, .5], [.24, .58], [.215, .78], [.195, .93], [.172, 1.02], [.19, 1.12], [.215, 1.25], [.22, 1.36], [.2, 1.42], [.15, 1.47], [.065, 1.5], [0, 1.5]];
-      const g = lathe(prof.map(([a, b]) => [a, b + (sit ? dy : 0)]), 18); g.scale(1, 1, .72); put(g, M.cloth, tun);
-      if (!o.woman) { const bt = new THREE.TorusGeometry(.175, .02, 6, 20); bt.rotateX(Math.PI / 2); bt.scale(1, 1, .74); bt.translate(0, 1.02 + dy, 0); put(bt, M.coat, leather); put(boxG(.05, .045, .02, 0, 1.02 + dy, .13), M.gold || M.iron); }
-    }
-    if (o.woman && sit) { const g = lathe([[0, .9], [.2, .9], [.165, 1.0], [.17, 1.1], [.19, 1.22], [.205, 1.32], [.19, 1.4], [.14, 1.46], [.065, 1.5], [0, 1.5]].map(([a, b]) => [a, b + dy]), 18); g.scale(1, 1, .72); put(g, M.cloth, tun); }
-    // shoulders and arms: upper arm, elbow, forearm in the sleeve, and a hand
-    const arm = (side, el, hd) => {
-      const sh = [side * .205, 1.385 + dy, 0];
-      put(ball(.072, sh[0] * 1.02, sh[1] + .005, sh[2], 1, .92, .95, 12), M.cloth, tun);
-      put(limb(sh, el, .062, .05, 12), M.cloth, tun); put(ball(.05, ...el, 1, 1, 1, 10), M.cloth, tun);
-      const v = [hd[0] - el[0], hd[1] - el[1], hd[2] - el[2]], L = Math.hypot(...v), u = v.map((c) => c / L), wr = el.map((c, i) => c + u[i] * (L - .055));
-      put(limb(el, wr, .047, .038, 12), M.cloth, tun);
-      const hg = new THREE.SphereGeometry(.036, 10, 8); hg.scale(.78, 1.45, .55);   // the hand, along the forearm
-      hg.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, -1, 0), new THREE.Vector3(...u)));
-      hg.translate(wr[0] + u[0] * .045, wr[1] + u[1] * .045, wr[2] + u[2] * .045); put(hg, M.skin, skin);
-      put(ball(.016, wr[0] + u[0] * .03 - side * .012, wr[1] + u[1] * .03, wr[2] + u[2] * .03 + .022, 1, 1.6, 1, 6), M.skin, skin);   // the thumb
-    };
-    const pose = o.arms || (sit ? "table" : "down");
-    for (const sd of [-1, 1]) {
-      if (pose === "table") arm(sd, [sd * .25, .86, .18], [sd * .14, .87, .44]);
-      else if (pose === "work") arm(sd, [sd * .25, 1.12 + dy, .16], [sd * .1, 1.0 + dy, .4]);
-      else if (pose === "spear") arm(sd, sd > 0 ? [.27, 1.1, .1] : [-.27, 1.1, .08], sd > 0 ? [.3, 1.2, .24] : [-.24, 1.02, .26]);
-      else if (pose === "hold" && sd > 0) arm(sd, [.26, 1.1 + dy, .14], [.24, 1.18 + dy, .36]);
-      else arm(sd, [sd * .245, 1.1 + dy, -.01], [sd * .25, .84 + dy, .03]);
-    }
-    // neck and head: skull, jaw, nose, ears, eyes, brows and mouth
-    const hy = 1.675 + dy;
-    put(limb([0, 1.45 + dy, -.005], [0, 1.6 + dy, .005], .056, .05, 12), M.skin, skin);
-    put(ball(.104, 0, hy + .012, -.004, .9, 1.04, 1.0, 18), M.skin, skin);
-    put(ball(.079, 0, hy - .058, .022, .98, .82, 1.02, 16), M.skin, skin);
-    { const ng = new THREE.ConeGeometry(.02, .05, 8); ng.rotateX(Math.PI / 2 + .35); ng.scale(1, 1, .9); ng.translate(0, hy - .012, .1); put(ng, M.skin, skin); }
-    for (const sx of [-1, 1]) {
-      put(ball(.024, sx * .093, hy - .005, -.004, .45, 1, .8, 8), M.skin, skin);
-      put(ball(.0155, sx * .034, hy + .012, .082, 1, .72, .55, 10), M.coat, white);
-      put(ball(.0085, sx * .034, hy + .012, .089, 1, 1, .6, 8), M.coat, dark);
-      { const bg = new THREE.BoxGeometry(.04, .009, .012); bg.rotateZ(-sx * .12); bg.translate(sx * .035, hy + .036, .091); put(bg, M.coat, o.woman || o.hood ? dark : hair); }
-    }
-    put(boxG(.034, .007, .01, 0, hy - .052, .093), M.coat, lip);
-    if (o.woman) {   // a linen veil (a wimple at court), or a hood
-      const v = new THREE.SphereGeometry(.12, 16, 10, Math.PI / 2 + 1.05, Math.PI * 2 - 2.1, 0, 2.3); v.scale(.95, 1.1, 1); v.translate(0, hy + .015, -.008); put(v, M.cloth, C3(o.veil || DYE.linen));
-      put(limb([0, hy - .05, -.055], [0, 1.4 + dy, -.1], .1, .17, 14), M.cloth, C3(o.veil || DYE.linen));
-    } else if (o.hood) {
-      const v = new THREE.SphereGeometry(.127, 16, 10, Math.PI / 2 + .95, Math.PI * 2 - 1.9, 0, 2.2); v.scale(.95, 1.1, 1); v.translate(0, hy + .015, -.012); put(v, M.cloth, C3(o.hood));
-      put(lathe([[.25, 1.33], [.21, 1.42], [.12, 1.52], [0, 1.55]].map(([a, b]) => [a, b + dy]), 16), M.cloth, C3(o.hood));
-    } else {
-      put(new THREE.SphereGeometry(.108, 16, 7, 0, Math.PI * 2, 0, 1.05).scale(.93, 1.06, 1.02).translate(0, hy + .014, -.004), M.coat, hair);
-      const bk = new THREE.SphereGeometry(.11, 16, 9, Math.PI / 2 + .95, Math.PI * 2 - 1.9, 0, 2.05); bk.scale(.94, 1.08, 1); bk.translate(0, hy + .01, -.006); put(bk, M.coat, hair);
-      if (o.beard) { put(ball(.074, 0, hy - .07, .045, 1.05, 1.05, .82, 14), M.coat, hair); put(boxG(.06, .012, .014, 0, hy - .038, .094), M.coat, hair); }
-    }
-    if (o.cloak) {   // a cloak, open at the front, pinned at the shoulder
-      const ch = sit ? .72 : 1.02, g = new THREE.CylinderGeometry(.215, sit ? .28 : .34, ch, 20, 1, true, Math.PI * .36, Math.PI * 1.28); g.scale(1, 1, .82); g.translate(0, 1.45 + dy - ch / 2, -.02); put(g, M.cloth, C3(o.cloak));
-      put(ball(.026, .165, 1.43 + dy, .1), M.gold);
-    }
-    if (pose === "spear") { put(limb([.3, .02, .27], [.3, 2.35, .27], .02, .018), M.oak); put(limb([.3, 2.35, .27], [.3, 2.58, .27], .03, .002, 5), M.iron); const sg = shieldG.clone(); sg.scale(1.15, 1.15, 1); sg.translate(-.29, 1.0, .2); put(sg, o.shield || M.red); }
-    if (pose === "hold" && o.jug) put(jugG.clone().translate(.24, 1.02 + dy, .38), M.glaze);
-    if (!o.free) posts.push([x, z, sit ? .26 : .3]);
+    const y0 = o.y != null ? o.y : ground(x, z);
+    const p = FOLK.person(x, y0, z, ry, o);
+    if (!o.free) posts.push([x, z, o.sit ? .26 : .3]);
+    return p;
   }
-  // a horse of the Welsh kind, small and strong (about 14 hands)
-  // a walker: someone going back and forth along a path [[x, z], ...], stopping a moment at each end, legs swinging
+  Object.assign(FOLK.props, {
+    spear: () => { const g = new THREE.Group(); g.add(new THREE.Mesh(limb([0, -1.15, 0], [0, 1.2, 0], .018, .016), M.oak)); g.add(new THREE.Mesh(limb([0, 1.2, 0], [0, 1.43, 0], .028, .002, 5), M.iron)); g.children.forEach((c) => { c.castShadow = true; }); return g; },
+    shield: (mat) => { const g = shieldG.clone(); g.rotateY(Math.PI); const m = new THREE.Mesh(g, mat || M.red); m.castShadow = true; return m; },
+    jug: () => { const m = new THREE.Mesh(jugG.clone().scale(.75, .75, .75).translate(0, -.04, 0), M.glaze); m.castShadow = true; return m; },
+  });
+  // a walker: someone going back and forth along a path [[x, z], ...], stopping a moment at each end
   const walkers = [];
   function walker(path, o = {}, speed = 1.1) {
-    const grp = new THREE.Group(), mk = (bk, parent) => bk.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const m = new THREE.Mesh(g, mat); m.castShadow = true; parent.add(m); });
-    addTo = new Map(); person(0, 0, 0, Object.assign({}, o, { y: 0, free: true, noLegs: true })); mk(addTo, grp);
-    const legs = [];
-    if (!o.woman) for (const sx of [-.095, .095]) {
-      addTo = new Map(); legGeo((g, mat, tint) => add(g, mat, null, true, tint), 0, -.92, C3(o.hose || DYE.brown), leather);
-      const piv = new THREE.Group(); piv.position.set(sx, .92, 0); mk(addTo, piv); grp.add(piv); legs.push(piv);
-    }
-    addTo = null;
+    const p = FOLK.person(path[0][0], ground(path[0][0], path[0][1]), path[0][1], 0, Object.assign({}, o, { walk: true }));
     const segL = []; let L = 0; for (let i = 0; i < path.length - 1; i++) { const l = Math.hypot(path[i + 1][0] - path[i][0], path[i + 1][1] - path[i][1]); segL.push(l); L += l; }
-    scene.add(grp); walkers.push({ grp, legs, path, segL, L, speed, s: R() * L, dir: 1, wait: 0, ph: R() * 6, ry: 0 });
+    walkers.push({ p, path, segL, L, speed, s: R() * L, dir: 1, wait: 0, ry: 0, walking: true });
   }
   function moveWalkers(dt) {
     for (const w of walkers) {
-      if (w.wait > 0) { w.wait -= dt; w.legs.forEach((l) => { l.rotation.x *= .85; }); continue; }
+      const g = w.p.obj; if (!g) continue;
+      if (w.wait > 0) { w.wait -= dt; if (w.walking) { w.walking = false; w.p.play("idle", .4); } continue; }
+      if (!w.walking) { w.walking = true; w.p.play("walk", .3, w.speed / FOLK.WALK_SPEED); }
+      else if (!w.p.cur || w.p.cur.timeScale !== w.speed / FOLK.WALK_SPEED) w.p.play("walk", .3, w.speed / FOLK.WALK_SPEED);
       w.s += w.dir * w.speed * dt;
       if (w.s > w.L || w.s < 0) { w.s = Math.max(0, Math.min(w.L, w.s)); w.dir = -w.dir; w.wait = 1.5 + R() * 4; }
       let s = w.s, i = 0; while (i < w.segL.length - 1 && s > w.segL[i]) { s -= w.segL[i]; i++; }
       const [x1, z1] = w.path[i], [x2, z2] = w.path[i + 1], k = w.segL[i] ? s / w.segL[i] : 0, x = x1 + (x2 - x1) * k, z = z1 + (z2 - z1) * k;
       const want = Math.atan2((x2 - x1) * w.dir, (z2 - z1) * w.dir); let d = want - w.ry; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI; w.ry += d * Math.min(1, dt * 6);
-      w.ph += dt * w.speed * 5.2;
-      w.grp.position.set(x, ground(x, z) + Math.abs(Math.sin(w.ph)) * .035, z); w.grp.rotation.y = w.ry;
-      w.legs.forEach((l, j) => { l.rotation.x = Math.sin(w.ph + j * Math.PI) * .42; });
+      g.position.set(x, ground(x, z), z); g.rotation.y = w.ry;
     }
   }
+  // a horse of the Welsh kind, small and strong (about 14 hands)
   function horse(x, z, ry, coat, saddle) {
-    const B = mtx(x, ground(x, z), z, ry), c = C3(coat), dk = C3(0x1e1915), put = (g, m, t) => add(g, m, B.clone(), false, t);
-    const bd = new THREE.CapsuleGeometry(.3, .85, 4, 12); bd.rotateX(Math.PI / 2); bd.scale(1, 1.12, 1); bd.translate(0, 1.04, 0); put(bd, M.coat, c);
-    put(ball(.3, 0, 1.08, .45, .95, 1.05, 1), M.coat, c); put(ball(.31, 0, 1.07, -.45, 1, 1.02, 1), M.coat, c);
-    put(limb([0, 1.15, .55], [0, 1.58, .88], .21, .13, 9), M.coat, c);
-    put(limb([0, 1.66, .86], [0, 1.36, 1.13], .1, .07, 9), M.coat, c); put(ball(.075, 0, 1.36, 1.13, 1, .9, 1.1), M.coat, C3(0x2a221c));
-    for (const s of [-1, 1]) put(limb([s * .05, 1.7, .84], [s * .06, 1.82, .82], .03, .005, 5), M.coat, c);
-    put(limb([0, 1.28, .5], [0, 1.74, .83], .045, .035, 5), M.coat, dk);
-    for (const [lx, lz] of [[-.15, .48], [.15, .48], [-.15, -.5], [.15, -.5]]) {
-      put(limb([lx, .98, lz], [lx, .5, lz + (lz < 0 ? -.04 : 0)], .085, .055), M.coat, c);
-      put(limb([lx, .5, lz + (lz < 0 ? -.04 : 0)], [lx, .06, lz], .045, .042), M.coat, lz > 0 && coat === 0x6b3d22 ? C3(0x1c1612) : c);
-      put(ball(.055, lx, .04, lz + .01, 1, .7, 1.1), M.coat, dk);
-    }
-    put(limb([0, 1.25, -.78], [0, .58, -.9], .07, .03), M.coat, dk);
-    if (saddle) { put(boxG(.66, .04, .7, 0, 1.36, -.02), M.cloth, C3(DYE.madder)); put(boxG(.5, .12, .56, 0, 1.42, -.02), M.coat, leather); }
+    FOLK.animal("horse", x, ground(x, z), z, ry, { coat, saddle, live: true });
     posts.push([x + Math.sin(ry) * .2, z + Math.cos(ry) * .2, .65]);
   }
-  // hounds: tall, lean greyhounds and a rough-coated hound; lying by the fire, or standing
+  // hounds: tall, lean greyhounds and rough-coated hounds; lying by the fire, or standing
   function hound(x, z, ry, coat, lying, y0) {
-    const B = mtx(x, y0 != null ? y0 : ground(x, z), z, ry), c = C3(coat), put = (g, m) => add(g, m, B.clone(), false, c);
-    if (lying) {
-      const bd = new THREE.CapsuleGeometry(.14, .42, 4, 10); bd.rotateX(Math.PI / 2); bd.scale(1.15, .85, 1); bd.translate(0, .14, 0); put(bd, M.coat);
-      put(limb([-.08, .07, .2], [-.06, .05, .5], .035, .03), M.coat); put(limb([.08, .07, .2], [.06, .05, .5], .035, .03), M.coat);
-      put(ball(.17, .03, .17, -.24, 1.1, .9, 1.1), M.coat); put(ball(.16, 0, .19, .2, 1, 1, 1), M.coat);
-      put(limb([0, .22, .3], [0, .2, .46], .08, .07), M.coat); put(ball(.085, 0, .17, .5, 1, .9, 1.1), M.coat); put(limb([0, .15, .54], [0, .1, .7], .055, .025), M.coat);
-      for (const s of [-1, 1]) put(limb([s * .05, .22, .48], [s * .1, .16, .42], .035, .01, 4), M.coat);
-      put(limb([.05, .12, -.34], [.2, .05, -.6], .03, .015), M.coat);
-      return;
-    }
-    const bd = new THREE.CapsuleGeometry(.13, .42, 4, 10); bd.rotateX(Math.PI / 2); bd.translate(0, .55, 0); put(bd, M.coat);
-    put(ball(.16, 0, .53, .2, .85, 1.15, 1), M.coat);
-    put(limb([0, .6, .3], [0, .8, .42], .075, .06), M.coat); put(limb([0, .82, .4], [0, .74, .62], .07, .028), M.coat);
-    for (const s of [-1, 1]) put(limb([s * .04, .86, .41], [s * .07, .84, .34], .03, .01, 4), M.coat);
-    for (const [lx, lz] of [[-.07, .22], [.07, .22], [-.07, -.25], [.07, -.25]]) put(limb([lx, .52, lz], [lx, .02, lz + (lz < 0 ? -.05 : .02)], .04, .022), M.coat);
-    put(limb([0, .58, -.36], [0, .3, -.58], .025, .012), M.coat);
-    posts.push([x, z, .35]);
+    FOLK.animal("hound", x, y0 != null ? y0 : ground(x, z), z, ry, { coat, live: true, pose: lying ? "lie" : null });
+    if (!lying) posts.push([x, z, .35]);
   }
-  // sheep, white-faced like the Welsh Mountain breed, some grazing with their heads down; and black cattle
+  // sheep, white-faced like the Welsh Mountain breed (a few black ones with dark faces); black cattle; geese
   function sheep(x, z, ry, k) {
-    const B = mtx(x, ground(x, z), z, ry, 0, 0, .9 + R() * .2), fl = C3(k < .12 ? 0x4a3a2c : k < .2 ? 0xa59a88 : 0xf2ecdf), face = C3(k < .12 ? 0x2a211a : 0xb4a58c), put = (g, m, t) => add(g, m, B.clone(), true, t);
-    put(ball(.4, 0, .55, 0, .82, .78, 1.15, 12), M.wool, fl);
-    const graze = R() < .6;
-    put(limb([0, .62, .3], graze ? [0, .42, .5] : [0, .72, .5], .16, .12), M.wool, fl); put(limb(graze ? [0, .42, .5] : [0, .72, .5], graze ? [0, .2, .64] : [0, .74, .66], .085, .055), M.coat, face);
-    put(ball(.075, 0, graze ? .2 : .74, graze ? .64 : .66, .85, .9, 1.1), M.coat, face); for (const s of [-1, 1]) put(limb([s * .05, graze ? .4 : .78, graze ? .52 : .55], [s * .13, graze ? .38 : .76, graze ? .5 : .52], .022, .01, 4), M.coat, face);
-    for (const [lx, lz] of [[-.13, .22], [.13, .22], [-.13, -.24], [.13, -.24]]) put(limb([lx, .35, lz], [lx, .01, lz], .04, .03, 5), M.coat, C3(0x2a2420));
+    const black = k < .12;
+    FOLK.animal("sheep", x, ground(x, z), z, ry, { coat: black ? 0x4a3a2c : k < .2 ? 0xa59a88 : 0xf2ecdf, points: black ? 0x2a211a : null, s: .9 + R() * .2 });
   }
-  function cow(x, z, ry) {
-    const B = mtx(x, ground(x, z), z, ry), c = C3(0x1f1c1a), put = (g, m, t) => add(g, m, B.clone(), true, t || c);
-    const bd = new THREE.CapsuleGeometry(.4, 1.0, 4, 12); bd.rotateX(Math.PI / 2); bd.scale(1, 1.08, 1); bd.translate(0, .98, 0); put(bd, M.coat);
-    const graze = R() < .5;
-    put(limb([0, 1.05, .7], graze ? [0, .45, 1.05] : [0, 1.0, 1.05], .24, .17, 9), M.coat); put(ball(.15, 0, graze ? .35 : .92, graze ? 1.12 : 1.18, .9, 1, 1.25), M.coat);
-    for (const s of [-1, 1]) put(limb([s * .1, graze ? .52 : 1.08, graze ? 1.04 : 1.08], [s * .3, graze ? .6 : 1.2, graze ? 1.0 : 1.04], .03, .01, 5), M.coat, C3(0xd6cbb0));
-    for (const [lx, lz] of [[-.2, .5], [.2, .5], [-.2, -.52], [.2, -.52]]) put(limb([lx, .8, lz], [lx, .02, lz], .085, .055), M.coat);
-    put(limb([0, 1.2, -.85], [0, .45, -.95], .04, .03, 5), M.coat);
-  }
-  function goose(x, z, ry) {
-    const B = mtx(x, ground(x, z), z, ry, 0, 0, .9 + R() * .2), put = (g, m, t) => add(g, m, B.clone(), true, t);
-    const w = C3(R() < .7 ? 0xf2efe6 : 0x9a948a);
-    put(ball(.2, 0, .3, 0, .78, .72, 1.25), M.coat, w); put(limb([0, .36, .18], [0, .62, .25], .05, .04), M.coat, w); put(ball(.055, 0, .65, .27), M.coat, w);
-    put(limb([0, .64, .3], [0, .62, .38], .022, .006, 5), M.coat, C3(0xe08a2a));
-    for (const s of [-1, 1]) put(limb([s * .06, .16, 0], [s * .06, .0, .02], .015, .012, 4), M.coat, C3(0xe08a2a));
-  }
+  function cow(x, z, ry) { FOLK.animal("cow", x, ground(x, z), z, ry, { coat: 0x1f1c1a, s: .95 + R() * .1 }); }
+  function goose(x, z, ry) { FOLK.animal("goose", x, ground(x, z), z, ry, { coat: R() < .7 ? 0xf2efe6 : 0x9a948a, live: true, s: .9 + R() * .2 }); }
 
   // the people of the court
   const tz = hz;
@@ -1667,7 +1540,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     fire.intensity = 60 * flk; kfire.intensity = 22 * flk; torchL.intensity = 6 * (1 + Math.sin(time * 13) * .08); brazier.intensity = 9 * (1 + Math.sin(time * 9.3) * .07);
     fire.position.x = hx + Math.sin(time * 7) * .05; fire.position.z = hz + Math.cos(time * 9) * .05;
     emberMat.color.setRGB(1, .3 + Math.sin(time * 3) * .04, .08);
-    fireU.time.value = time; smokeU.time.value = time; seaU.time.value = time; cloudU.time.value = time; windU.time.value = time; shaftU.time.value = time; cloudT.value = time; moveGulls(time); moveWalkers(dt);
+    fireU.time.value = time; smokeU.time.value = time; seaU.time.value = time; cloudU.time.value = time; windU.time.value = time; shaftU.time.value = time; cloudT.value = time; moveGulls(time); moveWalkers(dt); FOLK.update(dt, camera.position);
     { const stepN = Math.floor(bob / Math.PI); if (stepN !== lastStep) { lastStep = stepN; if (moving > .25) footstep(indoor); } }
     dust.rotation.y = Math.sin(time * .05) * .02; dust.position.y = Math.sin(time * .3) * .05;
     marks.forEach((m, i) => { m.rotation.y = time * 1.4 + i; m.position.y = m.userData.y + Math.sin(time * 2 + i) * .06; m.visible = i !== cur || !!fly; });
@@ -1679,7 +1552,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
   camera.position.y = 0;
   canvas.focus({ preventScroll: true });
   if (soundOn) startSound();
-  const api = { dem, ground, goStop: (i, inst) => goStop(i, inst), renderer, me, view: (x, y, z, lx, ly, lz, fov) => { panel.hidden = true; me.fov = fov || 0; snapF = true; fly = null; me.x = x; me.z = z; me.hy = y; camera.position.y = y; me.yaw = look.yaw = Math.atan2(-(lx - x), -(lz - z)); me.pitch = look.pitch = Math.atan2(ly - y, Math.hypot(lx - x, lz - z)); } };
+  const api = { dem, ground, folk: FOLK, goStop: (i, inst) => goStop(i, inst), renderer, me, view: (x, y, z, lx, ly, lz, fov) => { panel.hidden = true; me.fov = fov || 0; snapF = true; fly = null; me.x = x; me.z = z; me.hy = y; camera.position.y = y; me.yaw = look.yaw = Math.atan2(-(lx - x), -(lz - z)); me.pitch = look.pitch = Math.atan2(ly - y, Math.hypot(lx - x, lz - z)); } };
   requestAnimationFrame(frame); setTimeout(() => goStop(0), 300);
   window.LLYS3D = api;
   return api;
