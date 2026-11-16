@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Nye Bevan and the NHS, Gwenallt, Iorwerth Peate of St Fagans and Ivor Novello",
+     "Nye Bevan a’r GIG, Gwenallt, Iorwerth Peate Sain Ffagan ac Ivor Novello",
+     "Ten more people of the twentieth century now have full pages with sources: Aneurin Bevan, who founded the National Health Service, Iorwerth Peate, who gave Wales St Fagans, Sir Ifan ab Owen Edwards of the Urdd, the poets Gwenallt and Cynan, Lewis Valentine of Penyberth, the preacher Martyn Lloyd-Jones, the artist and poet David Jones, the writer Rhys Davies and the songwriter Ivor Novello.",
+     "Mae gan ddeg arall o bobl yr ugeinfed ganrif dudalennau llawn gyda ffynonellau: Aneurin Bevan, a sefydlodd y Gwasanaeth Iechyd Gwladol, Iorwerth Peate, a roddodd Sain Ffagan i Gymru, Syr Ifan ab Owen Edwards yr Urdd, y beirdd Gwenallt a Chynan, Lewis Valentine Penyberth, y pregethwr Martyn Lloyd-Jones, yr arlunydd a’r bardd David Jones, yr awdur Rhys Davies a’r cyfansoddwr caneuon Ivor Novello.",
+     "person-aneurin-bevan.html"),
     ("2026-11-16", "Hedd Wyn and the Black Chair, Kate Roberts, Saunders Lewis and the Mighty Atom",
      "Hedd Wyn a’r Gadair Ddu, Kate Roberts, Saunders Lewis a’r Mighty Atom",
      "Ten more people of the twentieth century now have full pages with sources: the shepherd poet Hedd Wyn, Kate Roberts of Rhosgadfan, Saunders Lewis of Penyberth and Tynged yr Iaith, Jim Griffiths, Morfydd Llwyn Owen, T. H. Parry-Williams, the weather scientist David Brunt, Lawrence of Arabia from Tremadog, and the boxers Freddie Welsh and Jimmy Wilde.",
