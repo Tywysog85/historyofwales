@@ -1,0 +1,49 @@
+name: Release check
+
+# Before anything goes live: builds the site and runs tools/release_check.js on it (site audit, November 2026).
+# It checks the stylesheet, every link (and that none uses an old address), the English/Welsh buttons, search opening
+# and closing, script errors, and takes desktop and phone screenshots of representative pages. The screenshots are
+# kept with the run for a week ("release-shots" under Artifacts on the run's page). A pull request whose check fails
+# shows a red cross, so the daily tidy's auto-merge waits until it is fixed. See SKILLS.md, "The release check".
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: ["claude/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Build the site
+        run: pip install pillow && python3 build.py > build.log 2>&1 || (tail -n 40 build.log; exit 1)
+        env:
+          CARDS: "0"
+      - name: Install the test browser
+        run: npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
+      - name: Run the release check
+        run: node tools/release_check.js _site release-shots
+      - name: Keep the screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-shots
+          path: release-shots
+          retention-days: 7
+          if-no-files-found: ignore

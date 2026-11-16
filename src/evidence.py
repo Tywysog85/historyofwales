@@ -24,10 +24,10 @@ LABELS = {
 }
 
 KEY_EN = [("archaeology", "known from what has been found in the ground and the monuments that still stand"),
-          ("early chronicle", "handed down in the early chronicles, poems, stories, genealogies and Lives of the saints"),
+          ("early chronicle", "handed down in the early chronicles, poems, stories, genealogies and Lives of the saints (the source and when it was written are named beside the label)"),
           ("recorded", "written down at the time or soon after")]
 KEY_CY = [("archaeoleg", "yr hyn a wyddom o’r hyn a gafwyd yn y ddaear a’r henebion sy’n dal i sefyll"),
-          ("cronicl cynnar", "wedi’i drosglwyddo yn y croniclau cynnar, y cerddi, y storïau, yr achau a bucheddau’r seintiau"),
+          ("cronicl cynnar", "wedi’i drosglwyddo yn y croniclau cynnar, y cerddi, y storïau, yr achau a bucheddau’r seintiau (enwir y ffynhonnell a phryd y’i hysgrifennwyd wrth ymyl y label)"),
           ("wedi’i gofnodi", "wedi’i ysgrifennu ar y pryd neu’n fuan wedyn")]
 
 # The ages where the timeline rows wear a label (before 1100).
@@ -72,6 +72,143 @@ PERSON_CHRONICLE = {"madog"}  # Madog ab Owain Gwynedd
 PERSON_ARCHAEOLOGY = {"red-lady-of-paviland"}
 
 
+# ---------- where an "early chronicle" item comes from, and when it was written (site audit, November 2026) ----------
+# "Early chronicle" covers chronicles, poems, tales, genealogies and Lives of the saints. Beside the label we name the
+# source itself and when it was written (or the date of the oldest book that holds it), so pupils can see how far
+# after the events it was set down. The label words stay Ifan's three; the source line only adds a name and a date.
+# Each name below is a real, datable source. An item with no line here simply shows the label alone.
+SOURCES = {
+    "hb": ("Historia Brittonum, 829", "Historia Brittonum, 829"),
+    "ac": ("Annales Cambriae, 10th century", "Annales Cambriae, y 10fed ganrif"),
+    "gen": ("Welsh genealogies, 10th–13th century", "achau Cymreig, y 10fed–13eg ganrif"),
+    "gildas": ("Gildas, 6th century", "Gildas, y 6ed ganrif"),
+    "bede": ("Bede, 731", "Beda, 731"),
+    "germanus": ("Life of Germanus, c. 480", "Buchedd Garmon, tua 480"),
+    "libpont": ("Liber Pontificalis, 6th century", "Liber Pontificalis, y 6ed ganrif"),
+    "glast": ("the history of Glastonbury, 13th century", "hanes Glastonbury, y 13eg ganrif"),
+    "myv": ("Welsh Triads, Myvyrian Archaiology, 1801", "Trioedd Ynys Prydain, Myvyrian Archaiology, 1801"),
+    "deisi": ("The Expulsion of the Déisi, 8th century", "Diarddel y Déisi, yr 8fed ganrif"),
+    "brychan": ("De Situ Brecheniauc, c. 1200", "De Situ Brecheniauc, tua 1200"),
+    "llandaf": ("Book of Llandaf, c. 1125", "Llyfr Llandaf, tua 1125"),
+    "samson": ("Life of Samson, 7th–8th century", "Buchedd Samson, y 7fed–8fed ganrif"),
+    "cadog": ("Lifris, Life of Cadog, c. 1100", "Lifris, Buchedd Cadog, tua 1100"),
+    "dewi": ("Rhygyfarch, Life of David, c. 1090", "Rhygyfarch, Buchedd Dewi, tua 1090"),
+    "padarn": ("Life of Padarn, c. 1120", "Buchedd Padarn, tua 1120"),
+    "kentigern": ("Jocelyn, Life of Kentigern, c. 1185", "Jocelyn, Buchedd Cyndeyrn, tua 1185"),
+    "adomnan": ("Adomnán, Life of Columba, c. 700", "Adomnán, Buchedd Colum Cille, tua 700"),
+    "taliesin": ("Book of Taliesin, c. 1350", "Llyfr Taliesin, tua 1350"),
+    "aneirin": ("Book of Aneirin, c. 1250", "Llyfr Aneirin, tua 1250"),
+    "blackbook": ("Black Book of Carmarthen, c. 1250", "Llyfr Du Caerfyrddin, tua 1250"),
+    "redbook": ("Red Book of Hergest, c. 1400", "Llyfr Coch Hergest, tua 1400"),
+    "fourbr": ("Four Branches of the Mabinogi, White Book of Rhydderch, c. 1350", "Pedair Cainc y Mabinogi, Llyfr Gwyn Rhydderch, tua 1350"),
+    "culhwch": ("Culhwch and Olwen, White Book of Rhydderch, c. 1350", "Culhwch ac Olwen, Llyfr Gwyn Rhydderch, tua 1350"),
+    "peredur": ("Peredur, White Book of Rhydderch, c. 1350", "Peredur, Llyfr Gwyn Rhydderch, tua 1350"),
+    "geraint": ("Geraint son of Erbin, White Book of Rhydderch, c. 1350", "Geraint fab Erbin, Llyfr Gwyn Rhydderch, tua 1350"),
+    "owain": ("Owain, or the Lady of the Fountain, White Book of Rhydderch, c. 1350", "Owain, neu Iarlles y Ffynnon, Llyfr Gwyn Rhydderch, tua 1350"),
+    "lludd": ("Lludd and Llefelys, White Book of Rhydderch, c. 1350", "Cyfranc Lludd a Llefelys, Llyfr Gwyn Rhydderch, tua 1350"),
+    "macsen": ("The Dream of Macsen Wledig, White Book of Rhydderch, c. 1350", "Breuddwyd Macsen Wledig, Llyfr Gwyn Rhydderch, tua 1350"),
+    "triads": ("Welsh Triads, 13th century", "Trioedd Ynys Prydain, y 13eg ganrif"),
+    "bonedd": ("Bonedd y Saint, 13th century", "Bonedd y Saint, y 13eg ganrif"),
+    "geoffrey": ("Geoffrey of Monmouth, c. 1136", "Sieffre o Fynwy, tua 1136"),
+    "hanestal": ("Elis Gruffydd, Hanes Taliesin, 16th century", "Elis Gruffydd, Hanes Taliesin, yr 16eg ganrif"),
+    "beuno": ("Life of Beuno, 1346", "Buchedd Beuno, 1346"),
+    "gwenfrewi": ("Life of Gwenfrewi, 12th century", "Buchedd Gwenfrewi, y 12fed ganrif"),
+    "melangell": ("Life of Melangell, late Middle Ages", "Buchedd Melangell, diwedd yr Oesoedd Canol"),
+    "paul": ("Wrmonoc, Life of Paul Aurelian, 884", "Wrmonoc, Buchedd Pol Aurelian, 884"),
+    "gwenole": ("Wrdisten, Life of Gwenole, c. 880", "Wrdisten, Buchedd Gwenole, tua 880"),
+    "malo": ("Bili, Life of Malo, 9th century", "Bili, Buchedd Malo, y 9fed ganrif"),
+    "gwynllyw": ("Life of Gwynllyw, c. 1120", "Buchedd Gwynllyw, tua 1120"),
+    "tathan": ("Life of Tathan, 12th century", "Buchedd Tathan, y 12fed ganrif"),
+    "brioc": ("Life of Brioc, 11th century", "Buchedd Brioc, yr 11eg ganrif"),
+    "carannog": ("Life of Carannog, 12th century", "Buchedd Carannog, y 12fed ganrif"),
+    "brynach": ("Life of Brynach, 12th century", "Buchedd Brynach, y 12fed ganrif"),
+    "cybi": ("Life of Cybi, 12th century", "Buchedd Cybi, y 12fed ganrif"),
+    "petroc": ("Life of Pedrog, 12th century", "Buchedd Pedrog, y 12fed ganrif"),
+    "cennydd": ("Life of Cennydd, 14th century", "Buchedd Cennydd, y 14eg ganrif"),
+    "maredudd": ("Maredudd ap Rhys, poem, 15th century", "Maredudd ap Rhys, cerdd, y 15fed ganrif"),
+    "powel": ("David Powel, Historie of Cambria, 1584", "David Powel, Historie of Cambria, 1584"),
+}
+
+# events, by English title (the early-chronicle ones)
+EVENT_SRC = {
+    "Brutus comes to the Island of Britain": "hb", "The faith of Christ reaches Britain": "gildas",
+    "Brân Fendigaid brings the faith from Rome": "myv", "Joseph of Arimathea comes to Ynys Wydrin": "glast",
+    "King Lleurwg sends to Rome": "libpont", "Julius and Aaron": "gildas", "The Déisi in Dyfed": "deisi",
+    "The Alleluia victory": "germanus", "Cunedda comes to Gwynedd": "hb", "Brychan’s kingdom": "brychan",
+    "Saint Dyfrig": "llandaf", "The victory at Badon": ("gildas", "ac"), "The school of Illtud": "samson",
+    "Samson sails to Brittany": "samson", "Cadog at Llancarfan": "cadog", "Camlann": "ac",
+    "The synod at Llanddewi Brefi": "dewi", "Deiniol at Bangor": "ac", "Maelgwn and the yellow plague": "ac",
+    "Padarn at Llanbadarn Fawr": "padarn", "Teilo of Llandeilo": "llandaf", "Llanelwy": "kentigern",
+    "Taliesin sings for Urien": "taliesin", "The battle of Arfderydd": "ac", "Death of Saint David": "ac",
+    "Urien besieges Lindisfarne": "hb", "Y Gododdin": "aneirin", "The bishops of the Britons stand firm": "bede",
+    "Battle of Chester": ("bede", "ac"), "Beuno at Clynnog Fawr": "beuno", "Tewdrig at Tintern": "llandaf",
+    "Cadwallon defeats Northumbria": ("bede", "ac"), "Melangell at Pennant": "melangell",
+    "Gwenfrewi’s well": "gwenfrewi", "Cadwaladr": "ac", "The songs of Heledd": "redbook",
+    "Madog sails west": ("maredudd", "powel"),
+}
+
+# people, by slug (the early-chronicle ones)
+_FOUR = ("pwyll rhiannon pryderi arawn teyrnon cigfa branwen manawydan matholwch efnysien math gwydion gilfaethwy goewin "
+         "arianrhod dylan-ail-don lleu blodeuwedd gronw-pebr llwyd-fab-cil-coed").split()
+_CULHWCH = "gwenhwyfar gwydre gwalchmai culhwch olwen cai bedwyr glewlwyd mabon gwrhyr menw gwyn-ap-nudd ysbaddaden caw-o-brydyn".split()
+PERSON_SRC = dict({s: "fourbr" for s in _FOUR}, **{s: "culhwch" for s in _CULHWCH}, **{
+    "beli-mawr": "gen", "lludd": "lludd", "llefelys": "lludd", "bran-fendigaid": ("fourbr", "myv"),
+    "lleurwg": "libpont", "julius-and-aaron": "gildas", "cynan-meiriadog": "macsen", "coel-hen": "gen", "elen-luyddog": "macsen",
+    "cunedda": "hb", "brychan": "brychan", "dwynwen": "brychan", "emrys-wledig": ("gildas", "hb"),
+    "gwynllyw": "gwynllyw", "gwladys": "gwynllyw", "tathan": "tathan", "briog": "brioc", "gwenole": "gwenole",
+    "carannog": "carannog", "pol": "paul", "cadog": "cadog", "brynach": "brynach", "dyfrig": "llandaf",
+    "rhun-ap-maelgwn": "gen", "dogfael": "bonedd", "tysul": "bonedd", "seiriol": "bonedd", "tudno": "bonedd",
+    "cennydd": "cennydd", "elli": "cadog", "malo": "malo", "pedrog": "petroc", "illtud": "samson",
+    "cadwallon-lawhir": "gen", "pabo-post-prydain": "gen", "dyfnwal-hen": "gen", "gwenddolau": "ac",
+    "deiniol": "ac", "dewi-sant": "dewi", "non": "dewi", "teilo": "llandaf", "padarn": "padarn", "cybi": "cybi",
+    "geraint-fab-erbin": "blackbook", "brochwel-ysgithrog": "gen", "gwrthefyr": "gildas", "clydno-eidyn": "gen",
+    "gwyddno-garanhir": "blackbook", "elffin": "hanestal", "cynon-ap-clydno": "aneirin", "cynfarch-oer": "gen",
+    "nudd-hael": "triads", "mordaf-hael": "triads", "elidir-mwynfawr": "gen", "eliffer-gosgorddfawr": "gen",
+    "talhaearn": "hb", "dunod-fawr": "ac", "aneirin": "hb", "tewdrig": "llandaf", "mynyddog-mwynfawr": "aneirin",
+    "asa": "kentigern", "euddogwy": "llandaf", "cyndeyrn": "kentigern", "rhydderch-hael": "adomnan",
+    "ceredig-ap-gwallog": "ac", "taliesin": "hb", "urien-rheged": "hb", "owain-ab-urien": "taliesin",
+    "myrddin": "blackbook", "cynan-garwyn": "taliesin", "gwallog": "hb", "llywarch-hen": "redbook",
+    "cadwallon": "bede", "beuno": "beuno", "rhiainfellt": "hb", "owain-ap-beli": "aneirin",
+    "arthur": ("hb", "llandaf"), "meurig-ap-tewdrig": "llandaf", "onbrawst": "llandaf", "rhun-ab-urien": "hb",
+    "uthr-bendragon": "taliesin", "eigr": "geoffrey", "madog-ap-uthr": "taliesin", "llacheu": "blackbook",
+    "amr": "hb", "medrawd": "ac", "caradog-freichfras": "triads", "tegau-eurfron": "triads", "peredur": "peredur",
+    "enid": "geraint", "luned": "owain", "ceridwen": "taliesin", "cadwaladr": "ac", "melangell": "melangell",
+    "gwenfrewi": "gwenfrewi", "morgan-mwynfawr": "llandaf", "madog": ("maredudd", "powel"),
+})
+
+
+def _src_text(keys):
+    keys = (keys,) if isinstance(keys, str) else keys
+    return "; ".join(SOURCES[k][0] for k in keys), "; ".join(SOURCES[k][1] for k in keys)
+
+
+def _keys(k):
+    return k if isinstance(k, str) else "+".join(k)
+
+
+def event_src_key(ev):
+    """The same as event_src, as source keys ("hb", or "gildas+ac") for the browser's copy (DATA.EVSRC + DATA.SRCN)."""
+    k = EVENT_SRC.get(ev[5])
+    return _keys(k) if k and event_kind(ev) == "c" else None
+
+
+def person_src_key(p):
+    k = PERSON_SRC.get(p[0])
+    return _keys(k) if k and person_kind(p) == "c" else None
+
+
+def event_src(ev):
+    """(English, Welsh) source line for an early-chronicle event, or None."""
+    k = EVENT_SRC.get(ev[5])
+    return _src_text(k) if k and event_kind(ev) == "c" else None
+
+
+def person_src(p):
+    """(English, Welsh) source line for an early-chronicle person, or None."""
+    k = PERSON_SRC.get(p[0])
+    return _src_text(k) if k and person_kind(p) == "c" else None
+
+
 def event_kind(ev):
     """'a', 'c' or 'r' for an event tuple of data.py."""
     t = ev[5]
@@ -96,11 +233,15 @@ def person_kind(p):
     return PERSON_DEFAULT.get(p[1], "r")
 
 
-def tag(kind, bi):
-    """The small tag, in both languages (bi from build.py)."""
+def tag(kind, bi, src=None):
+    """The small tag, in both languages (bi from build.py). src: the (English, Welsh) source line from event_src/person_src,
+    shown in small letters just after the tag: "early chronicle · Annales Cambriae, 10th century"."""
     en, cy = LABELS[kind]
     # hidden brackets, so a screen reader (or a copy) gives "Pontnewydd (archaeology)", not "Pontnewyddarchaeology"
-    return f'<span class="evi" data-k="{kind}"><span class="vh"> (</span>{bi(en, cy)}<span class="vh">)</span></span>'
+    if not src:
+        return f'<span class="evi" data-k="{kind}"><span class="vh"> (</span>{bi(en, cy)}<span class="vh">)</span></span>'
+    return (f'<span class="evi" data-k="{kind}"><span class="vh"> (</span>{bi(en, cy)}<span class="vh">:</span></span>'
+            f'<span class="evi-src"><span aria-hidden="true">· </span>{bi(*src)}<span class="vh">)</span></span>')
 
 
 def key(bi):
@@ -117,6 +258,9 @@ def check(events, people):
     slugs = {p[0] for p in people}
     bad = [t for t in EVENT_CHRONICLE | EVENT_RECORDED | EVENT_ARCHAEOLOGY if t not in titles]
     bad += [s for s in PERSON_RECORDED | PERSON_CHRONICLE | PERSON_ARCHAEOLOGY if s not in slugs]
+    bad += [t for t in EVENT_SRC if t not in titles] + [s for s in PERSON_SRC if s not in slugs]
+    for k in list(EVENT_SRC.values()) + list(PERSON_SRC.values()):
+        bad += [x for x in ((k,) if isinstance(k, str) else k) if x not in SOURCES]
     if bad:
         raise SystemExit("src/evidence.py names events or people that are not on the site: " + ", ".join(sorted(bad)))
 
@@ -129,6 +273,9 @@ CSS = """
 .evi[data-k="r"] { color: #9fb8d8 }
 .evi-key { font-size: .88rem; color: var(--muted); line-height: 1.8; margin: .4rem 0 1rem }
 .evi-key .evi { margin: 0 .15rem }
+.evi-src { font-size: .74rem; font-weight: 400; font-style: italic; color: var(--muted); margin-left: .35rem; letter-spacing: 0; text-transform: none; line-height: 1.35 }
+.pk-card .evi-src { display: block; text-align: center; margin: .25rem 0 0 }
+.plaque > .evi-src { margin: -.2rem 0 0 }
 h3 .evi, h4 .evi, b + .evi, a + .evi { margin-left: .45rem }
 .plaque > .evi { justify-self: start }
 .person-meta .evi { align-self: center; font-size: .78rem }
@@ -137,6 +284,6 @@ h3 .evi, h4 .evi, b + .evi, a + .evi { margin-left: .45rem }
   .evi { color: #000 !important; border-color: #000 !important }
   .evi[data-k="c"] { border-style: dashed !important }
   .evi[data-k="a"] { border-style: dotted !important }
-  .evi-key { color: #000 !important }
+  .evi-key, .evi-src { color: #000 !important }
 }
 """
