@@ -1,8 +1,11 @@
 {
- "branch": "",
- "out": "_research/text/next",
- "wiki_chars": 9000,
+ "branch": "claude/project-thread-qgws5g",
+ "out": "_research/text/reva",
+ "wiki_chars": 14000,
  "page_chars": 9000,
- "cy_chars": 2500,
- "items": []
+ "cy_chars": 4000,
+ "items": [
+  {"key": "person:goronwy-owen", "wiki": "Goronwy_Owen", "urls": ["https://biography.wales/article/s-OWEN-GOR-1723", "https://cy.wikipedia.org/wiki/Goronwy_Owen"]},
+  {"key": "person:william-jones-orientalist", "wiki": "William_Jones_(philologist)", "urls": ["https://biography.wales/article/s-JONE-WIL-1746", "https://cy.wikipedia.org/wiki/William_Jones_(ieithegydd)"]}
+ ]
 }
