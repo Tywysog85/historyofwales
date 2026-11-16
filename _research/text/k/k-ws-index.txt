@@ -1,0 +1,21 @@
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=allpages&aplimit=500&format=json&apprefix=Gwaith%20Iolo%20Goch/ saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=allpages&aplimit=500&format=json&apprefix=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/ saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=allpages&aplimit=500&format=json&apprefix=Gwaith%20Dafydd%20ap%20Gwilym/ saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=allpages&aplimit=500&format=json&apprefix=Gwaith%20Sion%20Cent/ saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=allpages&aplimit=500&format=json&apprefix=Tudur%20Aled%20%28JMJ%29/ saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=allpages&aplimit=500&format=json&apprefix=Gwaith%20Guto%27r%20Glyn saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=allpages&aplimit=500&format=json&apprefix=Gwaith%20Lewis%20Glyn%20Cothi saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=allpages&aplimit=500&format=json&apprefix=Cywydd saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=allpages&aplimit=500&format=json&apprefix=Gwaith%20Dafydd%20Nanmor saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=allpages&aplimit=500&format=json&apprefix=Gwaith%20Gwerful saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=allpages&aplimit=500&format=json&apprefix=Gwaith%20Gruffudd saved
