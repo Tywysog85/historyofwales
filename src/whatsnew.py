@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Gareth Bale, Lauren Price and the gold post box of Flint", "Gareth Bale, Lauren Price a blwch post aur y Fflint",
+     "Fuller pages in English and Welsh for six more people of Wales today: Charlotte Church, Sam Warburton, Gareth Bale, Taron Egerton, Jade Jones and Lauren Price, with sources beside every claim. Every person of today’s Wales now has a full page.",
+     "Tudalennau llawnach yn Gymraeg a Saesneg i chwech arall o bobl Cymru heddiw: Charlotte Church, Sam Warburton, Gareth Bale, Taron Egerton, Jade Jones a Lauren Price, gyda ffynonellau wrth bob honiad. Mae gan bob un o bobl Cymru heddiw dudalen lawn bellach.",
+     "person-jade-jones.html"),
     ("2026-11-16", "Geraint Thomas, Nicole Cooke and the first Welsh woman on top of Everest", "Geraint Thomas, Nicole Cooke a’r Gymraes gyntaf ar ben Everest",
      "Fuller pages in English and Welsh for six more people of Wales today: David Roberts, Tori James, Nicole Cooke, Duffy, Alun Wyn Jones and Geraint Thomas, with sources beside every claim.",
      "Tudalennau llawnach yn Gymraeg a Saesneg i chwech arall o bobl Cymru heddiw: David Roberts, Tori James, Nicole Cooke, Duffy, Alun Wyn Jones a Geraint Thomas, gyda ffynonellau wrth bob honiad.",
