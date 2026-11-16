@@ -1,87 +1,84 @@
 {
  "branch": "",
- "out": "_research/text/h",
+ "out": "_research/text/o",
  "items": [
   {
-   "key": "h-0",
+   "key": "o-hiraethog",
+   "wiki": "Gruffudd_Hiraethog",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Hirlas%20Owain"
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Gruffudd%20Hiraethog"
+   ],
+   "urls": [
+    "https://biography.wales/article/s-GRUF-HIR-1564"
    ]
   },
   {
-   "key": "h-1",
+   "key": "o-fwyall",
+   "wiki": "Hywel_ap_Gruffudd_(Hywel_y_Fwyall)",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gorhoffedd%20%28Hywel%20ab%20Owain%20Gwynedd%29"
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Hywel%20y%20Fwyall"
    ]
   },
   {
-   "key": "h-2",
+   "key": "o-ithel",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gorhoffedd%20%28Gwalchmai%20ap%20Meilyr%29"
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Ithel%20ap%20Robert"
+   ],
+   "urls": [
+    "https://biography.wales/article/s-ITHE-APR-1350"
    ]
   },
   {
-   "key": "h-3",
+   "key": "o-eos",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Marwnad%20Llywelyn%20ap%20Gruffudd"
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Si%C3%B4n%20Eos"
+   ],
+   "urls": [
+    "https://biography.wales/article/s-SION-EOS-1470"
    ]
   },
   {
-   "key": "h-4",
+   "key": "o-sycharth",
+   "wiki": "Sycharth",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Marwysgafn"
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Sycharth"
    ]
   },
   {
-   "key": "h-5",
-   "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Marwnad%20Gruffudd%20ap%20Cynan"
+   "key": "o-cent",
+   "wiki": "Siôn_Cent",
+   "urls": [
+    "https://biography.wales/article/s-SION-CEN-1400"
    ]
   },
   {
-   "key": "h-6",
-   "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Marunad%20Madawc%20fil%20Maredut"
+   "key": "o-llgoch",
+   "wiki": "Llywelyn_Goch_ap_Meurig_Hen",
+   "urls": [
+    "https://biography.wales/article/s-LLYW-GOC-1350"
    ]
   },
   {
-   "key": "h-7",
-   "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gorhoffedd"
+   "key": "o-nanmor",
+   "wiki": "Dafydd_Nanmor",
+   "urls": [
+    "https://biography.wales/article/s-DAFY-NAN-1450"
    ]
   },
   {
-   "key": "h-8",
-   "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Hanes%20Sir%20F%C3%B4n/Cwmwd%20Malltraeth"
+   "key": "o-iolo",
+   "wiki": "Iolo_Goch",
+   "urls": [
+    "https://biography.wales/article/s-IOLO-GOC-1320"
    ]
   },
   {
-   "key": "h-search",
+   "key": "o-ford",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Gwynfardd%20Dewi",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Mab%20a%27n%20rhodded",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Bleddyn%20Fardd",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Llygad%20G%C5%B5r",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Owain%20Goch",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Prydydd%20y%20Moch",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Dafydd%20Benfras",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Cynddelw%20Brydydd%20Mawr",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Meilyr%20Brydydd",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Gwalchmai",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=intitle%3AMarwnad",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=intitle%3AAwdl"
-   ]
-  },
-  {
-   "key": "h-ensearch",
-   "raw": [
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Hirlas%20Owain",
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Gwalchmai%20Gorhoffedd",
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Llywelyn%20elegy%20Gruffudd%20ab%20yr%20Ynad%20Coch",
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Cynddelw",
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Meilyr"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Nodiadau"
    ]
   }
- ]
+ ],
+ "wiki_chars": 6000,
+ "page_chars": 6000
 }
