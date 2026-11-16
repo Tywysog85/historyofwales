@@ -149,6 +149,7 @@ jobs:
           sparse-checkout: |
             tools/indexnow.py
             src/seo.py
+            src/routes.py
           sparse-checkout-cone-mode: false
       - name: Tell search engines about changed pages
         continue-on-error: true
