@@ -1,0 +1,21 @@
+# Tell Bing and the other IndexNow search engines about every page of the site at once.
+# Use it after the page addresses change (they did on 16 November 2026): Actions -> this workflow -> Run workflow.
+# The normal deploy only sends the pages that changed that day (tools/indexnow.py).
+name: Tell search engines about every page
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools/indexnow.py
+            src/seo.py
+            src/routes.py
+          sparse-checkout-cone-mode: false
+      - name: Send every page to IndexNow
+        run: python3 tools/indexnow.py https://historyofwales.cymru/ --all
