@@ -1,462 +1,462 @@
 {
- "branch": "claude/project-thread-0f41v6",
- "out": "_research/sharp",
- "max": 400,
- "min_px": 480,
+ "branch": "",
+ "out": "_research/ev-today",
+ "max": 300,
  "people": [
   {
-   "slug": "andrew-vicari",
-   "name": "Andrew Vicari",
-   "wiki": "Andrew_Vicari",
+   "slug": "yes97",
+   "name": "1997 Welsh devolution referendum",
+   "wiki": "1997_Welsh_devolution_referendum",
    "search": [
-    "Andrew Vicari"
+    "Ron Davies Welsh Secretary",
+    "Cardiff Bay 1997",
+    "Welsh devolution referendum 1997"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "melangell",
-   "name": "Saint Melangell",
-   "wiki": "Saint_Melangell",
+   "slug": "aberfanmoney",
+   "name": "Aberfan memorial",
+   "wiki": "Aberfan_disaster",
    "search": [
-    "Saint Melangell",
-    "Pennant Melangell shrine",
-    "Saint Melangell window"
+    "Aberfan memorial garden",
+    "Aberfan cemetery",
+    "Aberfan village"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "pryce-pryce-jones",
-   "name": "Sir Pryce Pryce-Jones",
-   "wiki": "Pryce_Pryce-Jones",
+   "slug": "gowa",
+   "name": "Government of Wales Act 1998",
+   "wiki": "Government_of_Wales_Act_1998",
    "search": [
-    "Sir Pryce Pryce-Jones"
+    "Ty Hywel Cardiff",
+    "Crickhowell House Cardiff Bay",
+    "National Assembly for Wales"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "jade-jones",
-   "name": "Jade Jones",
-   "wiki": "Jade_Jones",
+   "slug": "election99",
+   "name": "1999 Assembly election",
+   "wiki": "1999_National_Assembly_for_Wales_election",
    "search": [
-    "Jade Jones"
+    "Alun Michael",
+    "Ty Hywel",
+    "National Assembly for Wales 1999"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "neville-southall",
-   "name": "Neville Southall",
-   "wiki": "Neville_Southall",
+   "slug": "stadium",
+   "name": "Millennium Stadium",
+   "wiki": "Millennium_Stadium",
    "search": [
-    "Neville Southall"
+    "Millennium Stadium Cardiff",
+    "Principality Stadium roof",
+    "Millennium Stadium 1999"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "elli",
-   "name": "Saint Elli",
-   "wiki": "Elli_(saint)",
+   "slug": "women03",
+   "name": "2003 Assembly election women",
+   "wiki": "2003_National_Assembly_for_Wales_election",
    "search": [
-    "Saint Elli",
-    "Saint Elli Llanelli",
-    "St Elli church Llanelli"
+    "Senedd chamber",
+    "National Assembly for Wales siambr",
+    "Rhodri Morgan"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "ken-follett",
-   "name": "Ken Follett",
-   "wiki": "Ken_Follett",
+   "slug": "wmc",
+   "name": "Wales Millennium Centre",
+   "wiki": "Wales_Millennium_Centre",
    "search": [
-    "Ken Follett"
+    "Wales Millennium Centre",
+    "Wales Millennium Centre lettering",
+    "Canolfan Mileniwm Cymru"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "geraint-evans",
-   "name": "Sir Geraint Evans",
-   "wiki": "Geraint_Evans",
+   "slug": "gs05",
+   "name": "2005 Grand Slam",
+   "wiki": "2005_Six_Nations_Championship",
    "search": [
-    "Sir Geraint Evans"
+    "Gethin Jenkins",
+    "Gareth Thomas rugby",
+    "Wales rugby 2005"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "llacheu",
-   "name": "Llacheu fab Arthur",
-   "wiki": "Llacheu",
+   "slug": "liverpool",
+   "name": "Liverpool apology Tryweryn",
+   "wiki": "Tryweryn_flooding",
    "search": [
-    "Llacheu fab Arthur",
-    "Pa gur Black Book of Carmarthen"
+    "Llyn Celyn",
+    "Capel Celyn memorial chapel",
+    "Liverpool Town Hall"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "william-edwards",
-   "name": "William Edwards",
-   "wiki": "William_Edwards_(architect)",
+   "slug": "senedd",
+   "name": "Senedd building",
+   "wiki": "Senedd_building",
    "search": [
-    "William Edwards",
-    "Old Bridge Pontypridd",
-    "Pontypridd old bridge William Edwards"
+    "Senedd building Cardiff Bay",
+    "Senedd interior",
+    "Senedd Richard Rogers"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "blodeuwedd",
-   "name": "Blodeuwedd",
-   "wiki": "Blodeuwedd",
+   "slug": "prescriptions",
+   "name": "Free prescriptions Wales",
+   "wiki": "Prescription_charges",
    "search": [
-    "Blodeuwedd",
-    "Blodeuwedd Christopher Williams painting"
+    "pharmacy Wales",
+    "Fferyllfa",
+    "chemist shop Wales"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "twm-carnabwth",
-   "name": "Twm Carnabwth",
-   "wiki": "Twm_Carnabwth",
+   "slug": "gs08",
+   "name": "2008 Grand Slam",
+   "wiki": "2008_Six_Nations_Championship",
    "search": [
-    "Twm Carnabwth",
-    "Rebecca Riots",
-    "Mynachlog-ddu Twm Carnabwth"
+    "Shane Williams",
+    "Ryan Jones rugby",
+    "Millennium Stadium rugby 2008"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "david-thomas-iron",
-   "name": "David Thomas",
-   "wiki": "David_Thomas_(industrialist)",
+   "slug": "pontcysyllte",
+   "name": "Pontcysyllte Aqueduct",
+   "wiki": "Pontcysyllte_Aqueduct",
    "search": [
-    "David Thomas"
+    "Pontcysyllte Aqueduct",
+    "Llangollen Canal Chirk Aqueduct",
+    "Horseshoe Falls Llangollen"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "ian-rush",
-   "name": "Ian Rush",
-   "wiki": "Ian_Rush",
+   "slug": "ryder",
+   "name": "2010 Ryder Cup",
+   "wiki": "2010_Ryder_Cup",
    "search": [
-    "Ian Rush"
+    "Celtic Manor Twenty Ten course",
+    "Ryder Cup 2010",
+    "Celtic Manor Resort"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "rhun-ab-urien",
-   "name": "Rhun ab Urien",
-   "wiki": "Rhun_ab_Urien",
+   "slug": "ref11",
+   "name": "2011 Welsh devolution referendum",
+   "wiki": "2011_Welsh_devolution_referendum",
    "search": [
-    "Rhun ab Urien",
-    "Urien Rheged"
+    "Senedd debating chamber",
+    "Senedd Cardiff",
+    "Ty Hywel"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "urien-rheged",
-   "name": "Urien Rheged",
-   "wiki": "Urien",
+   "slug": "measure",
+   "name": "Welsh Language Measure 2011",
+   "wiki": "Welsh_Language_(Wales)_Measure_2011",
    "search": [
-    "Urien Rheged",
-    "Urien Rheged",
-    "Harley 3859"
+    "Meri Huws",
+    "Welsh Language Commissioner",
+    "bilingual sign Wales"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "d-j-williams",
-   "name": "D. J. Williams",
-   "wiki": "D._J._Williams_(Welsh_nationalist)",
+   "slug": "coastpath",
+   "name": "Wales Coast Path",
+   "wiki": "Wales_Coast_Path",
    "search": [
-    "D. J. Williams"
+    "Wales Coast Path sign",
+    "Llwybr Arfordir Cymru",
+    "Wales Coast Path"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "matholwch",
-   "name": "Matholwch",
-   "wiki": "Matholwch",
+   "slug": "swansea",
+   "name": "Swansea City League Cup 2013",
+   "wiki": "Swansea_City_A.F.C.",
    "search": [
-    "Matholwch",
-    "Branwen Mabinogion illustration",
-    "Branwen Matholwch"
+    "Liberty Stadium Swansea",
+    "Swansea City 2013",
+    "Swansea.com Stadium"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "brychan",
-   "name": "Brychan Brycheiniog",
-   "wiki": "Brychan",
+   "slug": "nato",
+   "name": "2014 NATO summit Wales",
+   "wiki": "2014_Wales_summit",
    "search": [
-    "Brychan Brycheiniog",
-    "Brychan Brycheiniog window",
-    "Brychan stained glass"
+    "NATO summit Newport 2014",
+    "Celtic Manor NATO",
+    "Wales summit 2014"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "dafydd-iwan",
-   "name": "Dafydd Iwan",
-   "wiki": "Dafydd_Iwan",
+   "slug": "future",
+   "name": "Future Generations Act",
+   "wiki": "Well-being_of_Future_Generations_(Wales)_Act_2015",
    "search": [
-    "Dafydd Iwan"
+    "Sophie Howe",
+    "Senedd Cardiff Bay",
+    "Ty Hywel"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "tori-james",
-   "name": "Tori James",
-   "wiki": "Tori_James",
+   "slug": "euro16",
+   "name": "Wales at Euro 2016",
+   "wiki": "Wales_at_UEFA_Euro_2016",
    "search": [
-    "Tori James"
+    "Gareth Bale Wales",
+    "Wales Euro 2016",
+    "Hal Robson-Kanu"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "gruffudd-ap-llywelyn-fawr",
-   "name": "Gruffudd ap Llywelyn Fawr",
-   "wiki": "Gruffydd_ap_Llywelyn_Fawr",
+   "slug": "cymraeg2050",
+   "name": "Cymraeg 2050",
+   "wiki": "Welsh_language",
    "search": [
-    "Gruffudd ap Llywelyn Fawr",
-    "Gruffudd ap Llywelyn Tower of London fall",
-    "Matthew Paris Gruffudd"
+    "Welsh language sign",
+    "Eisteddfod maes",
+    "Cymraeg sign"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "ysbaddaden",
-   "name": "Ysbaddaden Bencawr",
-   "wiki": "Ysbaddaden",
+   "slug": "geraint",
+   "name": "Geraint Thomas",
+   "wiki": "Geraint_Thomas",
    "search": [
-    "Ysbaddaden Bencawr",
-    "Culhwch and Olwen illustration",
-    "Ysbaddaden"
+    "Geraint Thomas",
+    "Geraint Thomas yellow jersey 2018",
+    "Geraint Thomas Cardiff 2018"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "branwen",
-   "name": "Branwen ferch Llŷr",
-   "wiki": "Branwen",
+   "slug": "gs19",
+   "name": "2019 Grand Slam",
+   "wiki": "2019_Six_Nations_Championship",
    "search": [
-    "Branwen ferch Llŷr",
-    "Branwen Mabinogion illustration",
-    "Branwen statue"
+    "Alun Wyn Jones",
+    "Warren Gatland",
+    "Wales rugby 2019"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "clive-granger",
-   "name": "Sir Clive Granger",
-   "wiki": "Clive_Granger",
+   "slug": "cofiwch",
+   "name": "Cofiwch Dryweryn",
+   "wiki": "Cofiwch_Dryweryn",
    "search": [
-    "Sir Clive Granger"
+    "Cofiwch Dryweryn",
+    "Cofiwch Dryweryn mural",
+    "Cofiwch Dryweryn Llanrhystud"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "dyfrig",
-   "name": "Saint Dyfrig",
-   "wiki": "Dubricius",
+   "slug": "seneddcymru",
+   "name": "Senedd Cymru",
+   "wiki": "Senedd",
    "search": [
-    "Saint Dyfrig",
-    "Saint Dyfrig window",
-    "Dyfrig Llandaff"
+    "Senedd Cymru",
+    "Senedd Cardiff Bay",
+    "Senedd chamber"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "rachel-barrett",
-   "name": "Rachel Barrett",
-   "wiki": "Rachel_Barrett",
+   "slug": "votes16",
+   "name": "2021 Senedd election",
+   "wiki": "2021_Senedd_election",
    "search": [
-    "Rachel Barrett"
+    "polling station Wales",
+    "Senedd election 2021",
+    "Senedd building"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "simon-weston",
-   "name": "Simon Weston",
-   "wiki": "Simon_Weston",
+   "slug": "slate",
+   "name": "Slate landscape of north west Wales",
+   "wiki": "The_Slate_Landscape_of_Northwest_Wales",
    "search": [
-    "Simon Weston"
+    "Dinorwic quarry",
+    "Penrhyn quarry",
+    "Blaenau Ffestiniog slate"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "deiniol",
-   "name": "Saint Deiniol",
-   "wiki": "Deiniol",
+   "slug": "worldcup22",
+   "name": "Wales national football team 2022",
+   "wiki": "Wales_national_football_team",
    "search": [
-    "Saint Deiniol",
-    "Saint Deiniol Bangor Cathedral window"
+    "Wales football team 2022",
+    "Cardiff City Stadium Wales",
+    "Red Wall Wales"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "jpr-williams",
-   "name": "J. P. R. Williams",
-   "wiki": "J._P._R._Williams",
+   "slug": "curriculum",
+   "name": "Curriculum for Wales",
+   "wiki": "Curriculum_for_Wales",
    "search": [
-    "J. P. R. Williams"
+    "Welsh school",
+    "ysgol Gymraeg",
+    "school Wales"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "eleanor-de-montfort",
-   "name": "Eleanor de Montfort",
-   "wiki": "Eleanor_de_Montfort",
+   "slug": "women25",
+   "name": "Wales women's football team",
+   "wiki": "Wales_women%27s_national_football_team",
    "search": [
-    "Eleanor de Montfort",
-    "Eleanor de Montfort Princess of Wales"
+    "Wales women's national football team",
+    "Jess Fishlock",
+    "Sophie Ingle"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "madog",
-   "name": "Madog ab Owain Gwynedd",
-   "wiki": "Madoc",
+   "slug": "epynt",
+   "name": "Epynt clearance",
+   "wiki": "Epynt_clearance",
    "search": [
-    "Madog ab Owain Gwynedd",
-    "Madog ab Owain Gwynedd",
-    "Prince Madoc"
+    "Mynydd Epynt",
+    "Epynt chapel",
+    "Sennybridge training area Epynt"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "clara-novello-davies",
-   "name": "Clara Novello Davies",
-   "wiki": "Clara_Novello_Davies",
+   "slug": "bigger",
+   "name": "2026 Senedd election",
+   "wiki": "2026_Senedd_election",
    "search": [
-    "Clara Novello Davies",
-    "Clara Novello Davies"
+    "Senedd building",
+    "Senedd Siambr",
+    "Senedd Cardiff Bay night"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "malo",
-   "name": "Saint Malo",
-   "wiki": "Saint_Malo_(saint)",
+   "slug": "plaid26",
+   "name": "Rhun ap Iorwerth",
+   "wiki": "2026_Senedd_election",
    "search": [
-    "Saint Malo",
-    "Saint Malo statue",
-    "Saint-Malo Machutus"
+    "Rhun ap Iorwerth",
+    "Plaid Cymru",
+    "Rhun ap Iorwerth 2023"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   },
   {
-   "slug": "ron-davies",
-   "name": "Ron Davies",
-   "wiki": "Ron_Davies_(Welsh_politician)",
+   "slug": "cabinet",
+   "name": "Rhun ap Iorwerth cabinet",
+   "wiki": "Ap_Iorwerth_government",
    "search": [
-    "Ron Davies"
+    "Ty Hywel",
+    "Cathays Park Welsh Government",
+    "Welsh Government building Cardiff"
    ],
    "files": [],
-   "n": 12,
-   "cat": 40
-  },
-  {
-   "slug": "gwenhwyfar",
-   "name": "Gwenhwyfar",
-   "wiki": "Guinevere",
-   "search": [
-    "Gwenhwyfar",
-    "Guinevere painting",
-    "Queen Guinevere"
-   ],
-   "files": [],
-   "n": 12,
-   "cat": 40
-  },
-  {
-   "slug": "macsen-wledig",
-   "name": "Magnus Maximus",
-   "wiki": "Magnus_Maximus",
-   "search": [
-    "Magnus Maximus",
-    "Magnus Maximus coin",
-    "Magnus Maximus solidus"
-   ],
-   "files": [],
-   "n": 12,
-   "cat": 40
-  },
-  {
-   "slug": "william-preece",
-   "name": "Sir William Preece",
-   "wiki": "William_Preece",
-   "search": [
-    "Sir William Preece"
-   ],
-   "files": [],
-   "n": 12,
-   "cat": 40
+   "n": 8,
+   "cat": 6
   }
  ]
 }

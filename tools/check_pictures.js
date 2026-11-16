@@ -1,6 +1,6 @@
 /* Are the pictures sharp? (Ifan, 16 November 2026: "make sure pictures aren't blurry like this one is")
 
-   node tools/check_pictures.js [site folder] [--every N] [--out report.json]
+   node tools/check_pictures.js [site folder] [--every N] [--shard k/n] [--out report.json]
 
    Opens every built page (or every Nth with --every) at phone size and computer size, and for every picture on it works
    out how many of the picture's own pixels are drawn per screen pixel: the biggest copy the page offers (src or srcset),
@@ -99,6 +99,7 @@ if (require.main === module) {
   const args = process.argv.slice(2);
   const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args.splice(i, 2)[1] : d; };
   const every = +opt("--every", 1), outFile = opt("--out", ""), limit = +opt("--limit", 0.75);
+  const [shard, shards] = opt("--shard", "1/1").split("/").map(Number);  // --shard 2/4: the second quarter of the pages, to run several at once
   const SITE = path.resolve(args[0] || "_site");
   const { chromium } = require("playwright");
   const pages = [];
@@ -109,7 +110,7 @@ if (require.main === module) {
       else if (f.endsWith(".html") && !/^google/.test(f)) pages.push("/" + path.relative(SITE, full).split(path.sep).join("/"));
     }
   })(SITE);
-  const chosen = pages.sort().filter((_, i) => i % every === 0);
+  const chosen = pages.sort().filter((_, i) => i % every === 0).filter((_, i) => i % shards === shard - 1);
   const srv = http.createServer((q, r) => {
     const f = path.join(SITE, decodeURIComponent(q.url.split("?")[0]));
     fs.readFile(fs.existsSync(f) && fs.statSync(f).isDirectory() ? path.join(f, "index.html") : f, (e, b) => {
