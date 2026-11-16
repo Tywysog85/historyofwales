@@ -48,6 +48,7 @@ import ages9 as AG9
 import ages12 as AG12  # noqa: E402  (twelve ages: src/ages12.py; data.py has already moved everything)
 import whatsnew as WN  # noqa: E402
 import royal as RY  # noqa: E402
+import realm_rich as RR  # noqa: E402  (fuller kingdom pages: sourced sections after the opening, src/realm_rich.py)
 import trees as TR  # noqa: E402
 import cymraeg as CYM  # noqa: E402
 import saints as SA  # noqa: E402
@@ -2459,7 +2460,7 @@ def book_page(i):
                 + ' ↗</a> ' + btns)
     btns += f' <a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a>' if b["id"] in OB.MSS.HUB else ""
     listen = LSN.page_player("book", b["id"], b["en"], b["cy"], first(b["en_t"]), first(b["cy_t"]), pg["pEn"], pg["pCy"], e)   # nothing until it is recorded
-    body = (f'<section class="article"><div class="wrap narrow">{listen}{where}{alt}'
+    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}{listen}'
             f'{prose_bi(pg["pEn"], pg["pCy"], "story prose", figs=OB.FIGS)}{lit_fig(b.get("pic2"), "lr-fig")}'
             f'<p class="l-links">{btns}</p></div></section>')
     ppl = "".join(lit_person_chip(s) for s in pg.get("people", []))
@@ -3371,13 +3372,20 @@ def saints_btn(realm_id):
     return "".join(f'<a class="btn" href="saints-{x["id"]}.html">{bi("Saints of " + x["en"], "Seintiau " + x["cy"])} →</a>' for x in reg)
 
 
+def realm_listen(r, t_en, t_cy):
+    """The Listen box of a kingdom page: its story (not the list of rulers). Nothing until it is recorded (src/listen.py)."""
+    add = RR.ADD.get(r["id"], {})
+    return LSN.page_player("kings", r["id"], t_en, t_cy, r["subEn"], r["subCy"], list(r["introEn"]) + add.get("en", []), list(r["introCy"]) + add.get("cy", []), e)
+
+
 def realm_page(r, i):
     t_en, t_cy = realm_title(r)
     nxt = RY.REALMS[(i + 1) % len(RY.REALMS)]
     places = [PLACE[p] for p in r["places"] if p in PLACE]
     main = (hero(r["era"], f'<a href="index.html">{SITE}</a> / <a href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")}</a>', "crown",
                  r["span"], cy_dates(r["span"]), t_en, t_cy, r["subEn"], r["subCy"], art=r["art"])
-            + section(NM.realm_box(r["id"], bi) + paras(r["introEn"], r["introCy"]) + ft_link_for_realm(r["id"]), top=True)
+            + section(realm_listen(r, t_en, t_cy) + NM.realm_box(r["id"], bi) + paras(r["introEn"], r["introCy"])
+                      + (prose_bi(RR.ADD[r["id"]]["en"], RR.ADD[r["id"]]["cy"], "story prose") if r["id"] in RR.ADD else "") + ft_link_for_realm(r["id"]), top=True)
             + section(ruler_list(r["rulers"]) + f'<p class="note-box" style="margin-top:2rem">{ROYAL_NOTE}</p>', *(() if r["rulers"][0]["k"] == "h" else ("The rulers, in order", "Y rheolwyr, yn eu trefn")))
             + (section(f'<div class="era-places">{"".join(place_tile(p) for p in places)}</div>', "Places to visit", "Lleoedd i ymweld â nhw") if places else "")
             + section(f'<div class="pager"><a class="btn" href="kings.html">← {bi("All the kings and princes of Wales", "Holl frenhinoedd a thywysogion Cymru")}</a>{saints_btn(r["id"])}'
