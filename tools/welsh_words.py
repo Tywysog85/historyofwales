@@ -41,6 +41,54 @@ def is_welsh(w, cy_words):
         return True
     return base in cy_words and bool(MARK.search(base))
 
+# ---- wider spotting (the "+cy2" and "+nia" voices): every page's Welsh text, more names, and more English names kept English
+# Welsh names that carry none of the spellings above but are still said the Welsh way
+NAMES = set("""Taliesin Ynys Maelgwn Urien Mabinogi Mabinogion Culhwch Olwen Tudur Cadw Plaid Geraint Wledig Hergest Elen Math
+Iorwerth Emrys Goch Pryderi Arfon Angharad Tewdrig Harri Branwen Nest Dowlais Cybi Peredur Siwan Hael Beli Sulien Cai Uthr Seiriol
+Brochwel Trefeca Tegid Bendigeidfran Arberth Teifi Einion Dinas Coch Annwn Preseli Caerwent Brefi Guto Mabon Gronw Dyfrig Tregaron
+Iwan Idwal Ergyng Ifan Dic Arianrhod Catrin Carn Foel Clydno Parys Corwen Catraeth Ceridwen Ithel Meifod Alun Edmwnd Pabo Meilyr
+Eliseg Gryg Dyfnwal Ceredig Penyberth Talgarth Abergele Prydain Canu Aberdaron Ednyfed Glas Mechain Brynach Cadwgan Ynad Fach Tudno
+Epynt Myfyr Prys Iago Matholwch Wlad Mathrafal Abergwili Erbin Tegau Elidir Huw Tudwal Cothi Dyfi Garmon Camlan Camlann Cati Trefor
+Caeo Groes Garanhir Teyrnon Clud Gutun Goewin Fendigaid Faner Carreg Amlwch Gam Peniarth Banwen Ceidio Pengwern Betws Talhaearn
+Modron Elis Dunod Maelor Ioan Prydein Nhadau Tomen Pennal Graig Aeron Gymraeg Cigfa Penmon Bendragon Taf Pentre Cricieth Ogof Hanes
+Aled Wladfa Efnysien Moch Parc Gybi Dulais Tomos Sain Penmachno Elidyr Cerrig Tegeingl Coleg Mordaf Mair Tathan Caergybi Cranogwen
+Maesteg Dyfan Ynysforgan Coraniaid Cuch Gymro Eigr Dogfael Trelew Caer Harlech Glyndwr Garth Pennant""".split())
+# English, Latin and other names that the wider Welsh word list would otherwise catch
+NOT_WELSH_MORE = set("""Europe Europa Ellis Howell Howells Holywell Wynne Wynn Phillips Offa Hollywood Freud Martyn Parry-Williams Siddons
+Pilleth Wynnstay Churchill Cromwell Cassivellaunus Shaw Teddy Hoddinott Russell Saint-Brieuc Brieuc Ellen Gawain Balliol Scintillans
+Cawdor Euclid Sullivan O’Sullivan Williams-Ellis Middleton Beulah Milland Millands Phyllis Willie Galles Hallelujah Mullock Cordell
+Catuvellauni Gill Palladio Palladius Palladium Versailles Halley Wallasey Swallow Freddie Harfleur Mervyn Neufmarché Bunhill Fleur Fleure
+Uffington Callaghan Clifford Jill Ottawa Eurovision Puffin Evelyn Fluellen Meudon Millwall Follett Wallensium Walliarum Gravell Linnaeus
+Hillary Wellingtonia Crawshays Blackwell Ruddock Whitelaw Payn Euklisia Dawes Eugeen Foxhall Worsell Eiffel Sollas Dawson Deutsche
+Todd Suffolk Tatheus Havilland Rolls Rolls-Royce Pro-Chancellor Collins Hawthornden Callixtus Teddington Fernhill Wynford Hell Orpheus
+Wellesz Liddel Liddell Neddie Nellie Milligan Windmill Eubank Ballon Gillard Wellcome Waddington Ludd Willem Eugenius Wallie Hawkwind
+Wollstonecraft Hillhead Woolley Thunderball Willoughby Willughby Gnaeus Crawley Millward Ellis-Nanney Monacellae Dawkins Levallois
+Tertullianus Pullin Quinnell Fothergill Eustace Hallstatt Illogan Rieux Hollande Trafford McDowell Nicholls Gallaher Judd Gallen
+Carolyn Hallé Rieu Dallas Banwell Wyndham Smalls Rowell Keu Kells Tallulah Addams Renshaw Graveure Willis Rosalyn Eunice Macmillan
+Camberwell Holland Metallurgical Petroleum Theseus Follyfoot Tregelles DEUCE Duffy Ballingham Rockefeller Eleuther Kneller Moffat
+Oudoceus Bragg-Williams Weizsäcker-Williams Dufferin Williamsburg Leuven Melvill Millet Montreuil-sur-Mer Gunwalloe Wentloog Sellers
+Whitehall Eddie Amwell Clerkenwell Stellar Gaitskell Sheffield Mellor Illusion Allerton Williamson Nucleus Montreux Jackdaws Bluebell
+Efficiency Guillermo Rawson Zeus Maxwell Cornwell Amadeus Allegheny Hallows Euston Holloway Mitchell Oddbins Redcliffe Maddocks Blundell
+Wade-Dahl-Till Allen Satellite Gruffalo Underhill Frog Southill Gonnelieu Manawatu Tresillian Abdullah Allenby Taillé Buffon Pallas
+Addresses AllMusic Neusel Braddock Samwell Hawkmoor Caswell Affinities Berceuse Giffard Deus Chaworth Vieuxpont Cockerell Tunnicliffe
+Wellington Dodd Gog Sandbach Southall Liddington Hodder Hoddom Peach Geach Bretnach Cainnech""".split())
+STRONG_MORE = re.compile(r"^(?:ff|dd|ngh|mh|nh)[aeiouwyl]", re.I)   # Fflur, Ffestiniog, Nghymru
+MARK_MORE = re.compile(r"(?:[ae]ch|wch|ych)$", re.I)   # Harlech, Culhwch, Gwalchmai's kin
+
+
+def english_words(texts):
+    """Words written in small letters in the English text: ordinary English words (museum, football, will)."""
+    return {w.lower() for t in texts for w in WORD.findall(t) if w[:1].islower()}
+
+
+def is_welsh_wide(w, cy_words):
+    base = re.sub(r"[’'](s|r)?$", "", w)
+    if base in NOT_WELSH_MORE or base in NOT_WELSH or not w[:1].isupper():
+        return False
+    if base in NAMES or STRONG_MORE.search(base):
+        return True
+    return is_welsh(w, cy_words) or (base in cy_words and bool(MARK_MORE.search(base)))
+
 
 WORD = re.compile(r"[A-Za-zÀ-ÿŵŷŴŶ]+(?:[-’'][A-Za-zÀ-ÿŵŷŴŶ]+)*")
 
@@ -49,12 +97,13 @@ def tokens(t):
     return WORD.findall(t)
 
 
-def mark(text, cy_words, wrap):
-    """text with each run of Welsh words passed through wrap(run) (the rest unchanged)."""
+def mark(text, cy_words, wrap, wide=False):
+    """text with each run of Welsh words passed through wrap(run) (the rest unchanged). wide: the wider spotting."""
+    test = is_welsh_wide if wide else is_welsh
     out, last, run = [], 0, None
     spans = []
     for m in WORD.finditer(text):
-        if is_welsh(m.group(0), cy_words):
+        if test(m.group(0), cy_words):
             tail = re.search(r"[’'](s|r)$", m.group(0))   # "Llywelyn’s": the ’s is English, said outside
             spans.append((m.start(), m.end() - (len(tail.group(0)) if tail else 0), bool(tail)))
     # join neighbours ("Owain Glyndŵr", "Pwyll Pendefig Dyfed") so a name is said in one breath
