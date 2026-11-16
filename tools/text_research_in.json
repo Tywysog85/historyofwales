@@ -1,12 +1,29 @@
 {
- "branch": "",
- "out": "_research/text/dafydd9",
+ "branch": "claude/project-thread-0q2gx5",
+ "out": "_research/text/mj",
  "items": [
   {
-   "key": "svg",
+   "key": "mj-live",
    "raw": [
-    "https://commons.wikimedia.org/wiki/Special:FilePath/Llofnod%20Dafydd%20ap%20Gwilym.svg",
-    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|size|url&format=json&titles=File%3ALlofnod%20Dafydd%20ap%20Gwilym.svg%7CFile%3AYr%20Haf.gif%7CFile%3AHendregadredd%20Manuscript-small.jpg"
+    "https://www.maryjones.us/ctexts/index_welsh.html",
+    "https://www.maryjones.us/ctexts/aindex.html"
+   ]
+  },
+  {
+   "key": "mj-arch",
+   "raw": [
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/index_welsh.html",
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/aindex.html",
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/llyfrtaliesin.html",
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/bbcindex.html",
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/windex.html",
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/hindex.html",
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/mabinogion.html",
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/aneurin_index.html",
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/tindex.html",
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/myrddin_index.html",
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/llywarch_index.html",
+    "https://web.archive.org/web/2026id_/https://www.maryjones.us/ctexts/elaeth_index.html"
    ]
   }
  ]
