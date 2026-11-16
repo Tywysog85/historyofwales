@@ -15,6 +15,7 @@ HUB_CY = [
 
 # Doors to the other pages: link, title EN, CY, line EN, CY, gallery picture id
 DOORS = [
+ ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg", "The early Welsh poems, tales, chronicles and laws, each with a page.", "Y cerddi, y chwedlau, y croniclau a’r cyfreithiau Cymraeg cynnar, pob un â thudalen.", "trea-book-aneirin"),
  ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain", "The memory of the Island of Britain, kept in threes.", "Cof Ynys Prydain, wedi’i gadw fesul tri.", "trea-red-book"),
  ("books.html", "The great books of Wales", "Llyfrau mawr Cymru", "The Black Book, the Red Book, the Books of Aneirin and Taliesin, and the Bible of 1588.", "Y Llyfr Du, y Llyfr Coch, Llyfrau Aneirin a Thaliesin, a Beibl 1588.", "trea-black-book"),
  ("story-brutus.html", "Brutus of Troy", "Brutus o Gaerdroea", "The first king of the Britons, and the Brut that told his story.", "Brenin cyntaf y Brythoniaid, a’r Brut a adroddodd ei hanes.", "person-maelgwn-gwynedd"),
@@ -179,7 +180,8 @@ BOOK_GROUPS = [
    en_t="A Latin gospel book that belonged to the church of Teilo at Llandeilo Fawr in the ninth century. In its margins are the earliest written Welsh that survives, among them the Surexit memorandum, the record of a quarrel over land settled peacefully before witnesses. It is now known as the St Chad Gospels.",
    cy_t="Llyfr efengylau Lladin a berthynai i eglwys Teilo yn Llandeilo Fawr yn y nawfed ganrif. Yn ei ymylon mae’r Gymraeg ysgrifenedig hynaf sydd wedi goroesi, yn eu plith y cofnod Surexit, hanes ffrae am dir a setlwyd yn heddychlon o flaen tystion. Fe’i gelwir heddiw yn Efengylau Sant Chad."),
   dict(id="juvencus", en="The Juvencus englynion", cy="Englynion y Juvencus", date="9th century", dateCy="y nawfed ganrif", whereEn="Cambridge University Library", whereCy="Llyfrgell Prifysgol Caergrawnt",
-   pic=None,
+   pic=("Juvencus cryptogram.jpg", "Cambridge University Library, MS Ff.4.42", *PD,
+        "A page of the Juvencus manuscript, with the cryptogram of Bishop Cyfeilliog", "Tudalen o lawysgrif Juvencus, gyda chryptogram yr Esgob Cyfeilliog", 1106, 1425),
    en_t="A copy of a Latin poem on the life of Christ by the Spanish poet Juvencus, written in Wales. Scribes added twelve englynion in Welsh to its margins: three in the voice of a grieving warrior who will not talk or laugh tonight, though his war band is about him, and nine in praise of God. They are the oldest Welsh poetry written down that survives.",
    cy_t="Copi o gerdd Ladin ar fywyd Crist gan y bardd Juvencus o Sbaen, a ysgrifennwyd yng Nghymru. Ychwanegodd copïwyr ddeuddeg englyn Cymraeg at ei ymylon: tri yn llais rhyfelwr galarus na fyn siarad na chwerthin heno, er bod ei osgordd o’i gwmpas, a naw yn moli Duw. Dyma’r farddoniaeth Gymraeg ysgrifenedig hynaf sydd wedi goroesi."),
   dict(id="historia", en="The History of the Britons", cy="Historia Brittonum", date="c. 829; copy c. 1100", dateCy="tua 829; copi tua 1100", whereEn="British Library, London", whereCy="Y Llyfrgell Brydeinig, Llundain",
