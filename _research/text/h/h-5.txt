@@ -1,0 +1,1 @@
+=== RAW: https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Marwnad%20Gruffudd%20ap%20Cynan saved
