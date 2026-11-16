@@ -1,8 +1,24 @@
 {
- "branch": "",
- "out": "_research/text/next",
- "wiki_chars": 9000,
- "page_chars": 9000,
- "cy_chars": 2500,
- "items": []
+ "branch": "claude/project-thread-xmrxfd",
+ "out": "_research/text/penrhyn",
+ "wiki_chars": 30000,
+ "page_chars": 20000,
+ "cy_chars": 12000,
+ "items": [
+  {"key": "event:the-penrhyn-lockout", "wiki": "Penrhyn_Quarry"},
+  {"key": "x:great-strike", "wiki": "Great_Strike_of_Penrhyn"},
+  {"key": "x:penrhyn-lockout", "wiki": "Penrhyn_lockout"},
+  {"key": "x:wjparry", "wiki": "W._J._Parry", "urls": ["https://biography.wales/article/s-PARR-JOH-1842", "https://bywgraffiadur.cymru/article/c-PARR-JOH-1842"]},
+  {"key": "x:nwqu", "wiki": "North_Wales_Quarrymen's_Union"},
+  {"key": "x:lordpenrhyn", "wiki": "George_Douglas-Pennant,_2nd_Baron_Penrhyn"},
+  {"key": "x:bethesda", "wiki": "Bethesda,_Gwynedd"},
+  {"key": "x:chwalfa", "wiki": "Chwalfa"},
+  {"key": "x:slate-industry", "wiki": "Slate_industry_in_Wales"},
+  {"key": "x:dr-daniel", "urls": ["https://biography.wales/article/s2-DANI-RHY-1859", "https://biography.wales/article/s-DANI-DAV-1859"]},
+  {"key": "x:wh-williams", "urls": ["https://biography.wales/article/s-WILL-HUG-1851"]},
+  {"key": "x:henry-jones", "urls": ["https://biography.wales/article/s2-JONE-HEN-1855"]},
+  {"key": "x:pcw", "urls": ["https://www.peoplescollection.wales/discover/query/Penrhyn%20strike", "https://www.peoplescollection.wales/discover/query/bradwr"]},
+  {"key": "x:gwynedd", "urls": ["https://www.gwynedd.llyw.cymru/en/Residents/Leisure-parks-and-events/Archives/Online-exhibitions.aspx", "https://archives.library.wales/index.php/north-wales-quarrymens-union-records"]},
+  {"key": "x:bangor", "urls": ["https://archives.bangor.ac.uk/penrhyn-castle-papers", "https://www.bangor.ac.uk/archives"]}
+ ]
 }
