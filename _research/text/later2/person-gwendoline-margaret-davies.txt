@@ -1,0 +1,67 @@
+=== PAGE: https://en.wikipedia.org/wiki/Gwendoline_and_Margaret_Davies FAILED HTTP Error 404: Not Found
+
+=== PAGE: https://en.wikipedia.org/wiki/Gregynog_Hall
+Coordinates : 52°34′03″N 3°21′08″W ﻿ / ﻿ 52.56750°N 3.35222°W ﻿ / 52.56750; -3.35222
+From Wikipedia, the free encyclopedia
+Building in Tregynon, Wales
+Gregynog Hall Gregynog (pronounced "greh-gun-og")
+[[File:Codex icon map color-base.svg|class=notpageimage noviewer|alt=|link=]]</div>","latitude":"52.56861"},"body":{"extsrc":"{\"type\":\"Feature\",\"geometry\":{\"coordinates\":[-3.35389,52.56861],\"type\":\"Point\"},\"properties\":{\"title\":\"Gregynog Hall\",\"marker-color\":\"5E74F3\"}}"}}'>
+Map credit
+Gregynog Hall
+Location within Wales
+General information
+Location Tregynon, Tregynon, Wales Coordinates 52°34′07″N 03°21′14″W ﻿ / ﻿ 52.56861°N 3.35389°W ﻿ / 52.56861; -3.35389 Elevation 200m
+Gregynog ( Welsh pronunciation: [ ɡrɛˈɡənɔɡ ] ) is a large country mansion in the village of Tregynon , 4 miles (6.4   km) northwest of Newtown in the old county of Montgomeryshire, now Powys in mid Wales . There has been a settlement on the site since the twelfth century. From the fifteenth to the nineteenth century it was the home of the Blayney and Hanbury-Tracy families. In 1960 it was transferred to the University of Wales as a conference and study centre by Margaret Davies , granddaughter of the nineteenth century industrial magnate and philanthropist, David Davies 'Top Sawyer' of Llandinam .
+Grygynnog house, before it was rebuilt in the 1840s The gardens and park surrounding the house are listed at Grade I on the Cadw/ICOMOS Register of Parks and Gardens of Special Historic Interest in Wales .
+History
+[ edit ]
+The original mansion was rebuilt in the 1840s by Charles Hanbury-Tracy, 1st Baron Sudeley . Its concrete cladding, designed to replicate the black-and-white timber-framed architecture of Montgomeryshire farmhouses, is among the earliest examples of concrete use in building in the modern era. The Sudeleys were also pioneers of the use of concrete in the building of new cottages and farmhouses on the Gregynog estate, and many Cadw -listed examples can still be seen in Tregynon and the surrounding countryside. At its largest, the Gregynog estate was over 18,000 acres (73   km 2 ) in extent, but the estate was broken up in 1913, leaving the mansion with 750 acres (3.0   km 2 ) of farms, woodlands and formal gardens. The sunken garden and arboretum are of particular note. [ 1 ] The gardens and park are listed at Grade I on the Cadw/ICOMOS Register of Parks and Gardens of Special Historic Interest in Wales . [ 2 ]
+Gregynog and the Davies sisters
+[ edit ]
+Gregynog Hall built in its present form in the 1840s
+Gregynog was bought by Margaret and her elder sister Gwendoline Davies in 1920 with the intention of establishing a centre of excellence for the arts, crafts and music which would enrich the lives of the people of Wales in the aftermath of World War One . [ 3 ] It became famous for music, fine printing and for the sisters' art collections which they bequeathed to the nation. These can now be seen in the Davies Galleries of the National Museum of Wales, Cardiff. [ 4 ]
+Theirs was one of the most important British collections of French Impressionist and Post-Impressionist painting acquired before 1920. [ 5 ] Their advisor Hugh Blaker was the younger brother of their governess Jane Blaker. [ 6 ] The French collection was only one aspect of their interests – it hung at Gregynog alongside Old Masters, prints by Dürer, Rembrandt and Whistler, Chinese and Islamic ceramics, contemporary hand-made furniture commissioned by the sisters, Welsh vernacular furniture as well as contemporary ceramics and crafts. [ 7 ] Seen as a whole, the sisters' collections are a tribute to the multiplicity and catholicism of their tastes. [ 8 ]
+The Gregynog Music Festival , Wales's oldest surviving classical music festival, was established in 1933 by the Davies sisters, with the advice of their friend and advisor, Sir Henry Walford Davies (later Master of the King's Music). Many famous names are associated with the Gregynog Festivals, including Gustav Holst , Ralph Vaughan Williams , Edward Elgar and Sir Adrian Boult . The Festival is still held at Gregynog every June. In more recent years, leading international artistes have performed at Gregynog, including Benjamin Britten and Peter Pears . [ 9 ] The sisters also established the Gregynog Press , which still exists under the name of Gwasg Gregynog , and is famous for its limited edition hand-printed books with fine bindings and exquisite wood-engraved illustrations. [ 10 ]
+Gregynog is also home to the annual Young Musicians Competition which attracts participants from all over Wales and beyond.
+Photos taken in the 1900s by Percy Benzie Abery
+Gregynog today
+[ edit ]
+Since Margaret Davies's gift of Gregynog to the University of Wales in 1960, the hall has hosted conferences, seminars and summer schools from every academic discipline. The growing understanding of the ecological importance of the grounds, especially the ancient woodlands, has led to their designation in March 2013 as a National Nature Reserve . The training apiary of the Montgomeryshire Beekeepers Association is also situated in the Gregynog grounds.
+The "Gregynog Statistical Conference" has been held annually over Easter at Gregynog Hall since 1965. [ 11 ] Established by Dennis Lindley during his tenure at Aberystwyth, Gregynog Hall has welcomed a number of internationally renowned statisticians, some of which include Henry Daniels , David Cox , Peter Bickel , David Kendall , George Barnard , John Nelder , Brad Efron , Adrian Smith , Peter Donnelly , David Spiegelhalter and Julian Besag . [ 11 ]
+The Hall continues to operate as an historic house conference centre and now wedding venue, offering tourist accommodation for visitors to the gardens and grounds. Welsh fine art auctioneers Rogers Jones & Co opened their permanent regional office at the site in 2024 and have since held Welsh art auctions at the Music Room. Following institutional changes within the University of Wales the future of Gregynog as a national centre for excellence in the arts, education and culture of Wales is soon to be protected by its establishment as an independent charitable trust. [ 12 ]
+The Great Wood and Gregynog Oak
+[ edit ]
+The Grounds are also home to The Great Wood, an ancient oak forest which is part of the National Forest for Wales and a Site of Special Scientific Interest . [ 13 ] The forest is home to many very large and ancient trees, most notably the famous Gregynog Oak which is at least five hundred years old and measures nine meters in width. [ 14 ] [ 15 ]
+Gregynog Hall
+Gregynog Hall
+Gregynog Hall
+Gregynog House
+See also
+[ edit ]
+List of gardens in Wales
+References
+[ edit ]
+↑ Hughes, Glyn Tegai (ed.) Gregynog . Cardiff: University of Wales Press, 1977
+↑ Cadw . "Gregynog (PGW(Po)33(POW))" . National Historic Assets of Wales . Retrieved 6 February 2023 .
+↑ White, Eirene The Ladies of Gregynog . Cardiff: University of Wales Press, 1985
+↑ Ingamells, John The Davies Collection of French Art . Cardiff: National Museum of Wales, 1967
+↑ Sumner, Ann Colour and Light: 50 Impressionist Paintings in the National Museum of Wales Cardiff: National Museum of Wales, 2005
+↑ Meyrick, Robert 'Hugh Blaker: Doing his bit for the Moderns’, Journal of the History of Collections , Vol. 16, No. 2, Oxford University Press, 2004, pp. 173–189
+↑ MacIntyre, Beth Sisters Select: Works of Art on Paper from the Davies Collection , National Museum of Wales, Cardiff 2001
+↑ Fairclough, Oliver, Anne Sumner; Robert Meyrick, et al. Things of Beauty . Cardiff: National Museum of Wales, 2007
+↑ Parrot, Ian The Spiritual Pilgrims . Pembrokeshire: H. G. Walters Ltd., 1968
+↑ Harrop, Dorothy The History of the Gregynog Press . Pinner: Private Libraries Association, 1980
+1 2 "Past Gregynog Statistical Conferences" . University of Warwick. 15 September 2015 . Retrieved 27 October 2015 .
+↑ "Gregynog" . Wales.ac.uk . Retrieved 27 October 2015 .
+↑ Price, Stephen (25 August 2024). "Ancient Gregynog Oak represents Wales in UK Tree of the Year contest" . Nation.Cymru . Retrieved 16 July 2026 .
+↑ "Vote for the Oak" . Gregynog . 9 September 2024 . Retrieved 16 July 2026 .
+↑ "Gregynog | GOV.WALES" . GOV.WALES . Retrieved 16 July 2026 .
+External links
+[ edit ]
+Wikimedia Commons has media related to Gregynog Hall .
+Gregynog
+Gregynog Press
+Aberystwyth University Department of International Politics
+52°34′03″N 3°21′08″W ﻿ / ﻿ 52.56750°N 3.35222°W ﻿ / 52.56750; -3.35222 [[Geographic coordinate system|Coordinates]]: {{#parsoid\u0000fragment:20}}<span class=\"plainlinks nourlexpansion\">[https://geohack.toolforge.org/geohack.php?pagename=Gregynog_Hall&params=52_34_03_N_3_21_08_W_region:GB_type:landmark <span class=\"geo-default\"><span class=\"geo-dms\" title=\"Maps, aerial photos, and other data for this location\"><span class=\"latitude\">52°34′03″N</span> <span class=\"longitude\">3°21′08″W</span></span></span><span class=\"geo-multi-punct\">&#xfeff; / &#xfeff;</span><span class=\"geo-nondefault\"><span class=\"geo-dec
+
+=== PAGE: https://cy.wikipedia.org/wiki/Gwendoline_a_Margaret_Davies FAILED HTTP Error 404: Not Found
