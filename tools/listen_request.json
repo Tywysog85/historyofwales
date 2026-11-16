@@ -1,6 +1,6 @@
 {
  "branch": "claude/project-thread-56vkej",
- "en": "azure:en-GB-AdaMultilingualNeural+cy",
+ "en": "azure:en-GB-AdaMultilingualNeural+cy2",
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
@@ -566,6 +566,29 @@
   "place-ybala",
   "place-trefflemin",
   "place-fishguard",
-  "place-parys"
+  "place-parys",
+  "place-pontcysyllte",
+  "place-merthyr",
+  "place-blaenavon",
+  "place-dinorwig",
+  "place-menai",
+  "place-penrhyn",
+  "place-bigpit",
+  "place-library",
+  "place-hafod",
+  "place-westgate",
+  "place-tonypandy",
+  "place-senghennydd",
+  "place-celyn",
+  "place-aberfan",
+  "place-yrysgwrn",
+  "place-penyberth",
+  "place-llangollen",
+  "place-talacharn",
+  "place-llanystumdwy",
+  "place-senedd",
+  "place-stadiwm",
+  "place-wmc",
+  "place-botanic"
  ]
 }
