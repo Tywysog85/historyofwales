@@ -18,6 +18,8 @@ ALL = ALL + _WRT.PEOPLE  # the writers who recorded early Wales (src/writers.py)
 ALL = ALL + _HO.PEOPLE  # the Men of the North (src/hen_ogledd.py)
 import brittany as _BZH
 ALL = ALL + _BZH.PEOPLE  # Riothamus and Gwenole (src/brittany.py)
+import merthyr as _MRP
+ALL = ALL + _MRP.PEOPLE  # William Crawshay II, the Iron King (src/merthyr.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]

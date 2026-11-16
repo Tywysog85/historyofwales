@@ -48,7 +48,8 @@ RELATED = {
     "industry": ["coal", "firsts", "protest"],
     "coal": ["industry", "aberfan", "protest"],
     "firsts": ["industry", "world", "coal"],
-    "protest": ["industry", "coal", "tryweryn"],
+    "protest": ["merthyr-rising", "industry", "coal", "tryweryn"],
+    "merthyr-rising": ["protest", "industry", "coal"],
     "world": ["madog", "firsts", "industry"],
     # modern Wales
     "aberfan": ["coal", "tryweryn", "industry"],
@@ -113,6 +114,7 @@ STORY_SUBJECTS = {
     "iolo": ["books", "language"],
     "industry": ["industry"],
     "coal": ["industry"],
+    "merthyr-rising": ["industry", "modern"],
     "firsts": ["industry"],
     "world": ["overseas", "industry"],
     "protest": ["modern"],

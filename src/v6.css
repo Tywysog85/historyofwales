@@ -971,6 +971,17 @@ main.home .mh .head { margin-bottom: 1.4rem }
 .nm-route { fill: none; stroke-width: 3.5; stroke-dasharray: 9 7; stroke-linecap: round; opacity: .95 }
 .nm-fig figcaption { color: var(--muted); font-size: .88rem; line-height: 1.5; margin-top: .7rem }
 .nm-fig figcaption a { color: inherit }
+/* the map of Merthyr in 1831 in the Merthyr Rising long read (src/merthyr.py merthyr_map) */
+.mr-fig { margin: 2rem 0; padding: 0 }
+.mr-fig .ar-map { max-width: none; border-radius: 14px; border: 1px solid var(--line) }
+.mr-fig .ar-grid { grid-template-columns: minmax(0, 1fr) }  /* in the narrow column of a long read: the map across, the list below */
+.mr-fig .ar-mapbox { position: static }
+@media (min-width: 700px) { .mr-fig .ar-list { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+.mr-map .mr-road { fill: none; stroke: #8a7a5c; stroke-width: 3; stroke-dasharray: 7 5; stroke-linecap: round; opacity: .8 }
+.mr-map .mr-river { fill: none; stroke: #4f8fc0; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; opacity: .85 }
+.mr-map .mr-lab { fill: #d9cfb8; font: 600 13px var(--f-body); text-anchor: middle; paint-order: stroke; stroke: #232b3c; stroke-width: 4 }
+.mr-map .mr-rl { fill: #8fc3ea; font-style: italic; font-size: 15px }
+.mr-fig figcaption { color: var(--muted); font-size: .88rem; line-height: 1.5; margin-top: .7rem }
 .nm-key { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; list-style: none; padding: 0; margin: 0 0 .5rem; color: var(--ink); font-size: .9rem }
 .nm-key li { display: flex; align-items: center; gap: .45rem }
 .nm-key i { display: inline-block; width: 1.4rem; height: .3rem; border-radius: 2px }

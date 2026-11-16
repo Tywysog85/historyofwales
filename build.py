@@ -83,6 +83,8 @@ import stones as ST  # noqa: E402  (the standing stones long read: map pins, rea
 REF.REFS.update(ST.REFS)
 import leylines as LEY  # noqa: E402  (the ley lines long read: OS maps, measured lines, reading list)
 REF.REFS.update(LEY.REFS)
+import merthyr as MR  # noqa: E402  (Merthyr and the Rising of 1831: the map of the iron town, reading list)
+REF.REFS.update(MR.REFS)
 import oldbooks as OB  # noqa: E402  (the old books of Wales: a page for every book, book-<id>.html)
 REF2.PAGES.update(OB.REFS)
 REF2.PAGES.update(AG12.refs(REF2))  # reading lists for the twelve ages (src/ages12.py)
@@ -1142,7 +1144,7 @@ def person_page(p):
     rl = realm_links(f"person-{slug}.html") + ft_link_for_person(f"person-{slug}.html") + saints_links(f"person-{slug}.html") + lit_link(slug)
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
     coded = any(a.startswith(("## ", "> ", "|| ")) for a in long_en)
-    body = prose_bi(long_en, long_cy, cls="story prose") if coded else paras(long_en, long_cy)
+    body = prose_bi(long_en, long_cy, cls="story prose", figs=(full or {}).get("figs")) if coded else paras(long_en, long_cy)  # a fuller page may have pictures ("!! key" in its figs)
     if full:  # laid out like a long read
         x = dict(id=f"person-{slug}", pEn=full["en"], pCy=full["cy"], figs=full.get("figs") or {}, mins=PRL.minutes(full))
         ids = head_ids(x)
@@ -1631,7 +1633,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "documents", "topic-war", "nest", "rhys"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival"]),
-    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "aberfan", "protest", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
+    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "epynt", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-not", "welsh-revival", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside"]),
@@ -1926,6 +1928,8 @@ def story_page(x, i):
                           "ogham-key": ogham_key(), "ogham-name": ogham_name()})
     if x["id"] == "leys":  # the Wales map of the lines, the OS map of each line and its list of sites (src/leylines.py)
         x["figs"].update(LEY.figs(geo))
+    if x["id"] == "merthyr-rising":  # the map of the iron town of 1831 goes at '!! map' (src/merthyr.py)
+        x["figs"]["map"] = MR.merthyr_map(pin_parts, e, bi)
     if x["id"] == "welsh-revival":  # the census chart goes at '!! chart' in the text (revival_chart())
         x["figs"]["chart"] = revival_chart()
     others = related_ids(x)

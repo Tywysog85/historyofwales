@@ -1,15 +1,8 @@
 {
- "branch": "claude/project-thread-menccr",
- "out": "_research/text/merthyr3",
+ "branch": "",
+ "out": "_research/text/next",
  "wiki_chars": 9000,
- "page_chars": 30000,
- "cy_chars": 3000,
- "items": [
-  {
-   "key": "x3:coords",
-   "urls": [
-    "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&colimit=max&titles=Cyfarthfa_Castle|Cyfarthfa_Ironworks|Dowlais_Ironworks|Penydarren_Ironworks|Plymouth_Ironworks|Ynysfach_Engine_House|Pont-y-Cafnau|Penydarren_House|Merthyr_Tydfil|Hirwaun|Penderyn|Dowlais|Cefn-coed-y-cymmer|Dowlais_Stables|Merthyr_Tydfil_Central_Library|Cardiff_Market|Aberavon|Ystradfellte|Abercanaid|Troedyrhiw|Georgetown,_Merthyr_Tydfil|Penydarren|Twynyrodyn|Heolgerrig|Pentrebach|Brecon"
-   ]
-  }
- ]
+ "page_chars": 9000,
+ "cy_chars": 2500,
+ "items": []
 }
