@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Rhys ap Thomas, Blanche Parry and the first Welsh New Testament", "Rhys ap Thomas, Blanche Parry a’r Testament Newydd Cymraeg cyntaf",
+     "Ten people of Tudor Wales now have full pages with sources beside every claim: Sir Rhys ap Thomas, Henry Tudor, Richard Amerike, the poet Tudur Aled, the soldier and chronicler Elis Gruffydd, Sir John Price and the first Welsh book, Blanche Parry who rocked Elizabeth’s cradle, Robert Recorde and the equals sign, and William Salesbury and Bishop Richard Davies, who gave Wales its New Testament in 1567.",
+     "Mae gan ddeg o bobl Cymru’r Tuduriaid dudalennau llawn bellach, gyda ffynonellau wrth bob honiad: Syr Rhys ap Thomas, Harri Tudur, Richard Amerike, y bardd Tudur Aled, y milwr a’r croniclwr Elis Gruffydd, Syr John Price a’r llyfr Cymraeg cyntaf, Blanche Parry a siglodd grud Elisabeth, Robert Recorde a’r hafalnod, a William Salesbury a’r Esgob Richard Davies, a roddodd ei Destament Newydd i Gymru yn 1567.",
+     "person-rhys-ap-thomas.html"),
     ("2026-11-16", "Owain Tudur, Jasper Tudor and the poets of the Wars of the Roses", "Owain Tudur, Siasbar Tudur a beirdd Rhyfeloedd y Rhosynnau",
      "Eleven more people now have full pages with sources beside every claim: Owain Tudur and Queen Catherine, Jasper Tudor and the escape from Tenby, William Herbert of Raglan, Harry of Monmouth, Catrin Glyndŵr, Llywelyn ap Gruffudd Fychan, and the poets Guto’r Glyn, Lewys Glyn Cothi, Gwerful Mechain, Dafydd ab Edmwnd and Gutun Owain.",
      "Mae gan un ar ddeg o bobl eraill dudalennau llawn bellach, gyda ffynonellau wrth bob honiad: Owain Tudur a’r Frenhines Catrin, Siasbar Tudur a’r ddihangfa o Ddinbych-y-pysgod, Wiliam Herbert o Raglan, Harri o Fynwy, Catrin Glyndŵr, Llywelyn ap Gruffudd Fychan, a’r beirdd Guto’r Glyn, Lewys Glyn Cothi, Gwerful Mechain, Dafydd ab Edmwnd a Gutun Owain.",
