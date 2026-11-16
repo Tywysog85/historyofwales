@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Caerleon, Segontium and the gold of Dolaucothi", "Caerllion, Segontium ac aur Dolaucothi",
+     "Fuller pages in English and Welsh for nine places of Roman Wales: Caerleon, the Dolaucothi gold mines, Caerwent, Segontium, Caer Gybi, Y Gaer, Tomen y Mur, Moridunum and Din Lligwy, with sources beside every claim.",
+     "Tudalennau llawnach yn Gymraeg a Saesneg i naw o leoedd Cymru Rufeinig: Caerllion, mwynfeydd aur Dolaucothi, Caer-went, Segontium, Caer Gybi, Y Gaer, Tomen y Mur, Moridunum a Din Lligwy, gyda ffynonellau wrth bob honiad.",
+     "place-caerleon.html"),
     ("2026-11-16", "The gold cape of Mold, Tre’r Ceiri and the forts of the Britons", "Clogyn aur yr Wyddgrug, Tre’r Ceiri a chaerau’r Brythoniaid",
      "Fuller pages in English and Welsh for eight places of the Britons: the Mold gold cape, Llyn Cerrig Bach, Tre’r Ceiri, Castell Henllys, Llanmelin, Caer y Twr, Tŷ Mawr and Caer Drewyn, with sources beside every claim.",
      "Tudalennau llawnach yn Gymraeg a Saesneg i wyth o leoedd y Brythoniaid: clogyn aur yr Wyddgrug, Llyn Cerrig Bach, Tre’r Ceiri, Castell Henllys, Llanmelin, Caer y Twr, Tŷ Mawr a Chaer Drewyn, gyda ffynonellau wrth bob honiad.",
