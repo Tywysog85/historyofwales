@@ -21,13 +21,14 @@ import welshtexts_b as _B
 import welshtexts_c as _C
 import welshtexts_d as _D
 import welshtexts_e as _E
+import welshtexts_f as _F
 import welshtexts_poems as _P
 
-TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS
-PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES}
-FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS}
-CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES}
-REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS}
+TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS
+PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES}
+FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS}
+CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES}
+REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS}
 POEMS = _P.POEMS
 BY_ID = {t["id"]: t for t in TEXTS}
 for _t in TEXTS:
@@ -47,7 +48,7 @@ GROUPS = [
                 ("The englyn on Padarn’s staff", "Englyn ffon Padarn", T("padarn")),
                 ("Snow on the mountain: an Old Welsh englyn", "Eiry mynydd: englyn Hen Gymraeg", T("eiri")),
                 ("The Surexit memorandum in the St Chad Gospels", "Cofnod Surexit yn Efengylau Teilo", "book-llandeilo"),
-                ("Breint Teilo, the privilege of Teilo", "Breint Teilo", "book-llandaf"),
+                ("Breint Teilo, the privilege of Teilo", "Breint Teilo", T("teilo")),
                 ("The Computus Fragment", "Darn y Cyfrifiadur", "book-computus"),
                 ("The Welsh notes on weights and measures", "Y nodiadau Cymraeg ar bwysau a mesurau", T("demensuris")),
                 ("The Tywyn stone", "Carreg Tywyn", "event-the-tywyn-stone"),
@@ -100,16 +101,16 @@ GROUPS = [
     dict(id="foreign", en="Tales from abroad, told in Welsh", cy="Chwedlau o dramor, yn Gymraeg", era="medieval",
          introEn="The scholars of medieval Wales put the great stories of Europe into Welsh: the Seven Sages, Charlemagne and Roland, the Holy Grail, Bevis, Troilus.",
          introCy="Rhoddodd ysgolheigion Cymru’r Oesoedd Canol storïau mawr Ewrop yn Gymraeg: y Saith Doethion, Siarlymaen a Rolant, y Greal Sanctaidd, Bown, Troelus.",
-         items=[("The Seven Sages of Rome", "Chwedlau Seith Doethon Rufein", "book-jesus-20"),
+         items=[("The Seven Sages of Rome", "Chwedlau Seith Doethon Rufein", T("sages")),
                 ("The Prophecy of the Sibyl", "Proffwydoliaeth Sibli Ddoeth", T("sibyl")),
                 ("The Chronicle of Turpin", "Cronicl Turpin", T("charlemagne") + "#turpin"),
                 ("The Romance of Otuel", "Rhamant Otfel", T("charlemagne") + "#otfel"),
                 ("The Song of Roland", "Cân Rolant", T("charlemagne") + "#rolant"),
                 ("The Pilgrimage of Charlemagne", "Pererindod Siarlymaen", T("charlemagne") + "#pererindod"),
                 ("Amlyn and Amig", "Cymdeithas Amlyn ac Amig", T("amlyn")),
-                ("The Holy Grail", "Y Seint Greal", "story-joseph"),
+                ("The Holy Grail", "Y Seint Greal", T("greal")),
                 ("Bevis of Hampton", "Ystorya Bown de Hamtwn", T("bown")),
-                ("The Land of Prester John", "Gwlad Ieuan Fendigaid", "book-llyfr-ancr"),
+                ("The Land of Prester John", "Gwlad Ieuan Fendigaid", T("prester")),
                 ("Troilus and Cressida", "Troelus a Chresyd", T("troelus"))]),
     dict(id="map", en="The Welsh tales of Walter Map", cy="Chwedlau Cymreig Walter Map", era="medieval",
          introEn="Walter Map, a man of the March who called the Welsh his fellow countrymen, wrote down these tales about 1180 in his Courtiers’ Trifles.",
@@ -161,19 +162,19 @@ GROUPS = [
                 ("Saint Elaeth, king and poet", "Sant Elaeth, brenin a bardd", T("elaeth")),
                 ("Dafydd ap Gwilym", "Dafydd ap Gwilym", "person-dafydd-ap-gwilym")]),
     dict(id="genealogies", en="The family lines", cy="Yr achau", era="kings",
-         items=[("The descent of the men of the North", "Bonedd Gwŷr y Gogledd", "story-hen-ogledd"),
-                ("The Harleian genealogies", "Achau Harley", "book-historia"),
+         items=[("The descent of the men of the North", "Bonedd Gwŷr y Gogledd", T("bonedd")),
+                ("The Harleian genealogies", "Achau Harley", T("harleian")),
                 ("The genealogies of Jesus College 20", "Achau Coleg Iesu 20", "book-jesus-20"),
                 ("The genealogies of Mostyn 117", "Achau Mostyn 117", T("mostyn")),
-                ("The descent of the saints", "Bonedd y Saint", "saints")]),
+                ("The descent of the saints", "Bonedd y Saint", T("saints-descent"))]),
     dict(id="histories", en="The histories", cy="Yr hanesion", era="medieval",
-         items=[("The history of Dares the Phrygian", "Ystorya Dared", "story-brutus"),
+         items=[("The history of Dares the Phrygian", "Ystorya Dared", T("dares")),
                 ("The history of the kings of Britain", "Brut y Brenhinedd", "book-brut-brenhinedd"),
                 ("The chronicle of the princes", "Brut y Tywysogion", "book-brut-tywysogion"),
-                ("The Brut of Tysilio", "Brut Tysilio", "story-bruts"),
+                ("The Brut of Tysilio", "Brut Tysilio", T("tysilio")),
                 ("The history of Gruffudd ap Cynan", "Hanes Gruffudd ap Cynan", "book-peniarth-17"),
                 ("From Vortigern to King John", "O oes Gwrtheyrn hyd y Brenin Ieuan", T("vortigern")),
-                ("Elis Gruffydd’s chronicle of the six ages", "Cronicl y Chwe Oes", "person-elis-gruffydd"),
+                ("Elis Gruffydd’s chronicle of the six ages", "Cronicl y Chwe Oes", T("six-ages")),
                 ("Ystorie Kymru", "Ystorie Kymru", T("ystorie"))]),
     dict(id="law", en="The laws", cy="Y cyfreithiau", era="kings",
          items=[("The laws of Hywel Dda", "Cyfraith Hywel Dda", "laws"),
@@ -182,14 +183,14 @@ GROUPS = [
     dict(id="letters", en="Letters of the princes", cy="Llythyrau’r tywysogion", era="medieval",
          items=[("Llywelyn ab Iorwerth to Stephen de Segrave", "Llywelyn ab Iorwerth at Stephen de Segrave", T("segrave")),
                 ("The Pennal letter", "Llythyr Pennal", "event-the-pennal-letter"),
-                ("Owain Glyndŵr to the king of Scotland", "Owain Glyndŵr at frenin yr Alban", "documents"),
-                ("Owain Glyndŵr to the lords of Ireland", "Owain Glyndŵr at arglwyddi Iwerddon", "documents"),
-                ("The annals of Owain Glyndŵr", "Annales Oweni Glyndwr", "person-owain-glyndwr")]),
+                ("Owain Glyndŵr to the king of Scotland", "Owain Glyndŵr at frenin yr Alban", "event-owain-writes-to-scotland-and-ireland"),
+                ("Owain Glyndŵr to the lords of Ireland", "Owain Glyndŵr at arglwyddi Iwerddon", "event-owain-writes-to-scotland-and-ireland"),
+                ("The annals of Owain Glyndŵr", "Annales Oweni Glyndwr", T("annales-glyndwr"))]),
     dict(id="iolo", en="The work of Iolo Morganwg", cy="Gwaith Iolo Morganwg", era="revival",
-         items=[("The third series of Triads", "Y drydedd gyfres o Drioedd", "triads"),
-                ("The Book of Saint Cadog", "Llyfr Sant Catwg", "story-iolo"),
+         items=[("The third series of Triads", "Y drydedd gyfres o Drioedd", T("third-triads")),
+                ("The Book of Saint Cadog", "Llyfr Sant Catwg", T("cattwg")),
                 ("The Iolo Manuscripts", "Iolo Manuscripts", "story-iolo"),
-                ("Poems, Lyric and Pastoral", "Poems, Lyric and Pastoral", "story-iolo")]),
+                ("Poems, Lyric and Pastoral", "Poems, Lyric and Pastoral", T("iolo-poems"))]),
     dict(id="later-tales", en="Stories written down later", cy="Straeon a ysgrifennwyd yn ddiweddarach", era="revival",
          introEn="Stories the people told for generations, but first written down after 1600.",
          introCy="Straeon a adroddodd y bobl am genedlaethau, ond a ysgrifennwyd gyntaf ar ôl 1600.",
