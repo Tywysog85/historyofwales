@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Roman Wales, told in full", "Cymru Rufeinig, yn llawn",
+     "Every Roman Wales page on the timeline is now a three-minute read: Penycloddiau, the greatest hillfort in Wales, the Nemesis curse from the Caerleon arena, the snake bracelets of Dolaucothi, Saint Cybi in the fort at Holyhead, and the Silures honouring a governor in their own name.",
+     "Mae pob tudalen o Gymru Rufeinig ar y llinell amser yn ddarlleniad tri munud bellach: Pen-y-cloddiau, bryngaer fwyaf Cymru, melltith Nemesis o arena Caerllion, breichledau neidr Dolaucothi, Sant Cybi yn y gaer yng Nghaergybi, a’r Silwriaid yn anrhydeddu llywodraethwr yn eu henw eu hunain.",
+     "event-rome-meets-the-deceangli.html"),
     ("2026-11-16", "Bronze and Iron Age Wales, told in full", "Cymru Oes yr Efydd ac Oes yr Haearn, yn llawn",
      "Every Bronze Age and Iron Age page on the timeline is now a three-minute read: the ship of the sun on the Caergwrle bowl, the women miners of Parys Mountain, how the houses of Castell Henllys were raised, what Pennant said of Tre’r Ceiri, and the British bishops at Arles in 314.",
      "Mae pob tudalen o Oes yr Efydd ac Oes yr Haearn ar y llinell amser yn ddarlleniad tri munud bellach: llong yr haul ar fowlen Caergwrle, menywod mwyngloddio Mynydd Parys, sut y codwyd tai Castell Henllys, yr hyn a ddywedodd Pennant am Dre’r Ceiri, a’r esgobion o Brydain yn Arles yn 314.",
