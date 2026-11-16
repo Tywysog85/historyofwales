@@ -2,7 +2,7 @@
  "branch": "claude/project-thread-qgws5g",
  "out": "_research/text/tudc2",
  "wiki_chars": 45000,
- "page_chars": 12000,
+ "page_chars": 12001,
  "cy_chars": 4000,
  "items": [
   {"key": "person:elihu-yale", "wiki": "Elihu_Yale", "urls": ["https://en.wikipedia.org/wiki/St_Giles%27_Church,_Wrexham", "https://biography.wales/search?query=Yale&lang[]=en"]},
