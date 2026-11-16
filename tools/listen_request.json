@@ -7,6 +7,9 @@
  "sample": null,
  "pages": [
   "event-*",
+  "legend-*",
+  "place-*",
+  "town-*",
   "person-red-lady-of-paviland",
   "person-caswallon",
   "person-beli-mawr",
@@ -141,6 +144,17 @@
   "person-ieuan-ap-sulien",
   "person-bleddyn-ap-cynfyn",
   "person-rhys-ap-tewdwr",
-  "person-iestyn-ap-gwrgant"
+  "person-iestyn-ap-gwrgant",
+  "person-meilyr-brydydd",
+  "person-gruffudd-ap-rhys",
+  "person-nest",
+  "person-caradog-llancarfan",
+  "person-gwenllian",
+  "person-cynddelw",
+  "person-madog-ap-maredudd",
+  "person-hywel-ab-owain",
+  "person-madog",
+  "person-walter-map",
+  "person-yr-arglwydd-rhys"
  ]
 }
