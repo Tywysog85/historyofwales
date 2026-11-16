@@ -1,8 +1,56 @@
 {
- "branch": "",
- "out": "_research/text/next",
- "wiki_chars": 9000,
+ "branch": "claude/project-thread-qgws5g",
+ "out": "_research/glyn",
+ "items": [
+  {
+   "key": "person:rhydderch-ab-ieuan-llwyd",
+   "wiki": "Rhydderch ab Ieuan Llwyd",
+   "urls": [
+    "https://cy.wikipedia.org/wiki/Rhydderch_ab_Ieuan_Llwyd",
+    "https://biography.wales/search?query=Rhydderch+ab+Ieuan+Llwyd&lang%5B%5D=en"
+   ]
+  },
+  {
+   "key": "person:hopcyn-ap-tomos",
+   "wiki": "Hopcyn ap Tomas",
+   "urls": [
+    "https://cy.wikipedia.org/wiki/Hopcyn_ap_Tomas",
+    "https://biography.wales/search?query=Hopcyn+ap+Tomas&lang%5B%5D=en"
+   ]
+  },
+  {
+   "key": "person:hywel-fychan",
+   "wiki": "Hywel Fychan",
+   "urls": [
+    "https://cy.wikipedia.org/wiki/Hywel_Fychan",
+    "https://biography.wales/search?query=Hywel+Fychan+ap+Hywel+Goch&lang%5B%5D=en"
+   ]
+  },
+  {
+   "key": "person:hywel-y-fwyall",
+   "wiki": "Hywel ap Gruffudd",
+   "urls": [
+    "https://en.wikipedia.org/wiki/Hywel_ap_Gruffudd_(Hywel_y_Fwyall)",
+    "https://cy.wikipedia.org/wiki/Hywel_y_Fwyall",
+    "https://biography.wales/search?query=Hywel+ap+Gruffudd+Fwyall&lang%5B%5D=en"
+   ]
+  },
+  {
+   "key": "person:iolo-goch",
+   "wiki": "Iolo Goch",
+   "urls": [
+    "https://biography.wales/search?query=Iolo+Goch&lang%5B%5D=en"
+   ]
+  },
+  {
+   "key": "person:catrin-glyndwr",
+   "wiki": "Catrin ferch Owain Glyndŵr",
+   "urls": [
+    "https://biography.wales/search?query=Catrin+Glyndwr&lang%5B%5D=en"
+   ]
+  }
+ ],
+ "wiki_chars": 12000,
  "page_chars": 9000,
- "cy_chars": 2500,
- "items": []
+ "redo": true
 }
