@@ -22,10 +22,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install Pillow (build.py reads picture sizes with it)
+        run: pip install pillow
       - name: Build the site data
         run: python3 build.py
         env:
           SITE_URL: https://historyofwales.cymru/
+          CARDS: "0"   # the email uses the share pictures already on the live site, so none are drawn here
       - name: Send the email
         run: python3 tools/weekly_email.py
         env:
