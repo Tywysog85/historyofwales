@@ -1,8 +1,11 @@
 {
- "branch": "",
- "out": "_research/text/next",
- "wiki_chars": 9000,
- "page_chars": 9000,
- "cy_chars": 2500,
- "items": []
+"branch": "claude/project-thread-qgws5g",
+"out": "_research/text/tudor",
+"wiki_chars": 9000,
+"page_chars": 9000,
+"cy_chars": 2500,
+"items": [
+{"key": "person:sion-dafydd-rhys", "wiki": "Siôn Dafydd Rhys", "urls": ["https://biography.wales/article/s-RHYS-DAV-1534", "https://cy.wikipedia.org/wiki/Si%C3%B4n_Dafydd_Rhys"]},
+{"key": "person:john-ap-john", "wiki": "John ap John", "urls": ["https://biography.wales/article/s-JOHN-APJ-1625", "https://biography.wales/article/s-APJO-JOH-1625", "https://cy.wikipedia.org/wiki/John_ap_John"]}
+]
 }
