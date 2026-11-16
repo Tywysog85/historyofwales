@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Lady Llanover, Dic Penderyn, Dr William Price and the anthem",
+     "Arglwyddes Llanofer, Dic Penderyn, Dr William Price a’r anthem",
+     "Ten more fuller pages from the Industrial Age: Lucy Thomas of the steam coal trade, David Thomas the ironmaster, Twm Carnabwth the first Rebecca, Dr William Price of Llantrisant, Lady Llanover, Dic Penderyn, Evan and James James of Hen Wlad Fy Nhadau, Sir William Grove of the fuel cell, Henry Richard the Apostle of Peace and Lady Charlotte Guest of the Mabinogion, each with sources beside every claim.",
+     "Deg tudalen lawnach arall o’r Oes Ddiwydiannol: Lucy Thomas a masnach y glo ager, David Thomas y meistr haearn, Twm Carnabwth y Beca gyntaf, Dr William Price o Lantrisant, Arglwyddes Llanofer, Dic Penderyn, Evan a James James a Hen Wlad Fy Nhadau, Syr William Grove a’r gell danwydd, Henry Richard Apostol Heddwch a’r Arglwyddes Charlotte Guest a’r Mabinogion, gyda ffynhonnell wrth bob honiad.",
+     "person-dic-penderyn.html"),
     ("2026-11-16", "Robert Owen, Betsi Cadwaladr, John Frost and Mary Jones",
      "Robert Owen, Betsi Cadwaladr, John Frost a Mari Jones",
      "Ten fuller pages from the Industrial Age: Robert Owen of Newtown, Dic Aberdaron, Mary Jones and her Bible, the Chartist John Frost, Carnhuanawc, the nurse Betsi Cadwaladr, the inventor Richard Roberts, the sculptor John Gibson, David Griffiths of Madagascar and Tegid, each with sources beside every claim.",
