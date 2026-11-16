@@ -678,16 +678,16 @@ SHELF_EXTRA["kings"] += [
     (B, "Gwyn A. Williams", "Excalibur: The Search for Arthur", "BBC Books, 1994",
      "The great Welsh historian goes looking for Arthur, with the BBC series of the same name.", "Yr hanesydd mawr o Gymro yn mynd i chwilio am Arthur, gyda chyfres y BBC o’r un enw.",
      "https://openlibrary.org/books/OL927220M/Excalibur"),
-    (B, "Alan Wilson and Baram Blackett", "Arthur the War King", "1982–83",
+    (B, "Alan Wilson and Baram Blackett", "Arthur the War King", "1982–83; Cymroglyphics digital edition",
      "Arthur as a real king of the Britons of the south-east.", "Arthur fel brenin go iawn ar Frythoniaid y de-ddwyrain.",
-     "https://www.cymroglyphics.com/"),
+     "https://www.cymroglyphics.com/index.php?route=product/product&product_id=111"),
     (B, "Alan Wilson and Baram Blackett", "Arthur and the Charters of the Kings", "1981",
      "The Llandaff charters and the kings of Gwent and Glamorgan.", "Siarteri Llandaf a brenhinoedd Gwent a Morgannwg.",
      "https://www.cymroglyphics.com/"),
     (B, "Alan Wilson and Baram Blackett", "King Arthur, King of Glamorgan and Gwent", "M. T. Byrd, Cardiff, 1981",
      "The case for Athrwys ap Meurig as Arthur, from the authors’ own research.", "Yr achos dros Athrwys ap Meurig fel Arthur, o ymchwil yr awduron eu hunain.",
      "https://www.cymroglyphics.com/"),
-    (B, "Grant Berkley (Alan Wilson and Baram Blackett)", "The King Arthur Conspiracy", "Trafford, 2005–06",
+    (B, "Grant Berkley (Alan Wilson and Baram Blackett)", "The King Arthur Conspiracy", "Trafford, 2005–06; Cymroglyphics edition in two volumes, From Babylon to Britain and From Britain to America",
      "Arthur as a king of the Silures, and why his story was hidden. Written by Wilson and Blackett and published under Grant Berkley’s name.", "Arthur fel brenin y Silwriaid, a pham y cuddiwyd ei hanes. Gwaith Wilson a Blackett, a gyhoeddwyd dan enw Grant Berkley.",
      "https://openlibrary.org/books/OL9563362M/The_King_Arthur_Conspiracy"),
     (B, "Chris Barber and David Pykitt", "Journey to Avalon: The Final Discovery of King Arthur", "Blorenge Books, 1993",
@@ -830,13 +830,13 @@ SHELF_EXTRA["britons"] += [
      "https://pastforward.org/products/the-discovery-of-the-ark-of-the-covenant-9781425124540"),
     (B, "Alan Wilson", "Pyramid: Secrets of an Ancient Marvel", "Cymroglyphics",
      "The Cardiff researcher on the Great Pyramid.", "Yr ymchwilydd o Gaerdydd ar y Pyramid Mawr.",
-     "https://www.cymroglyphics.com/"),
-    (B, "Alan Wilson and Baram Blackett", "The Trojan War of 650 BC", "Trafford, 2009; Cymroglyphics edition with index",
+     "https://www.cymroglyphics.com/index.php?route=product/product&product_id=115"),
+    (B, "Alan Wilson and Baram Blackett", "The Trojan War of 650 BC", "Trafford, 2009; Cymroglyphics second edition with index, edited by K. R. Broadstock, 2020",
      "Their case that the war of Troy was later than the books say, and how the Britons came west from it.", "Eu hachos fod rhyfel Caerdroea’n ddiweddarach nag a ddywed y llyfrau, a sut y daeth y Brythoniaid i’r gorllewin ohono.",
-     "https://www.cymroglyphics.com/"),
-    (B, "Alan Wilson and Baram Blackett", "The Original Odyssey, Part One", "Cymroglyphics, e-book",
+     "https://www.cymroglyphics.com/index.php?route=product/product&product_id=65"),
+    (B, "Alan Wilson and Baram Blackett", "The Original Odyssey, Part One", "Cymroglyphics, e-book, 2022",
      "Their reading of the story of Odysseus.", "Eu darlleniad o stori Odysews.",
-     "https://www.cymroglyphics.com/"),
+     "https://www.cymroglyphics.com/index.php?route=product/product&product_id=98"),
     (B, "Grant Berkley (Alan Wilson and Baram Blackett)", "The Satanic Protocol", "Trafford, 2014",
      "The last of their books published under Grant Berkley’s name.", "Yr olaf o’u llyfrau a gyhoeddwyd dan enw Grant Berkley."),
 ]
@@ -851,18 +851,19 @@ SHELF_EXTRA["kings"] += [
 SHELF_EXTRA["saints"] += [
     (B, "Victor V. Orton", "St Patrick Identified", "A.T.B.",
      "The case for Patrick as a Briton of the south Wales valleys.", "Yr achos dros Badrig fel Brython o gymoedd de Cymru.",
-     "https://www.cymroglyphics.com/"),
-    (B, "Alan Wilson and Baram Blackett", "Where Jesus is Buried", "compiled by K. Ross Broadstock, Cymroglyphics",
+     "https://www.cymroglyphics.com/index.php?route=product/product&product_id=67"),
+    (B, "Alan Wilson and Baram Blackett", "Where Jesus is Buried", "compiled by K. Ross Broadstock, Cymroglyphics, 2021",
      "Their reading of the old Welsh records of the first Christians in Britain.", "Eu darlleniad o hen gofnodion Cymreig am y Cristnogion cyntaf ym Mhrydain.",
-     "https://www.cymroglyphics.com/"),
+     "https://www.cymroglyphics.com/index.php?route=product/product&product_id=73"),
 ]
 SHELF_EXTRA["lang"] += [
     (P, "Thomas Jones", "The British Language in its Lustre, or a Copious Dictionary of Welsh and English", "London, 1688",
      "The Shrewsbury almanac-maker’s Welsh dictionary, made so that ordinary people could read their own tongue.", "Geiriadur Cymraeg gwneuthurwr almanaciau’r Amwythig, a wnaed fel y gallai pobl gyffredin ddarllen eu hiaith eu hunain.",
      "https://leme.library.utoronto.ca/lexicons/587"),
-    (B, "K. R. Broadstock", "Cymroglyphics", "Cymroglyphics, second edition",
-     "The old alphabets of the Britons, and the Coelbren.", "Hen wyddorau’r Brythoniaid, a’r Coelbren.",
-     "https://www.cymroglyphics.com/"),
+    (B, "K. R. Broadstock", "Cymroglyphics", "Cymroglyphics, 2021; second edition",
+     "A guide and dictionary for reading the hieroglyphs of ancient Egypt through the Welsh language, after the work of Wilson and Blackett.",
+     "Canllaw a geiriadur i ddarllen hieroglyffau’r hen Aifft drwy’r iaith Gymraeg, yn dilyn gwaith Wilson a Blackett.",
+     "https://www.cymroglyphics.com/index.php?route=product/product&product_id=61"),
 ]
 SHELF_EXTRA["princes"] += [
     (B, "Jonathan Morgan, illustrated by Robert Macdonald", "The Welsh Warrior Through the Ages", "Cambria, 2016",
@@ -894,3 +895,9 @@ PAGES["family-history"] = L(
      "More than a million pages of Welsh newspapers, 1804–1919, free.", "Mwy na miliwn o dudalennau o bapurau newydd Cymru, 1804–1919, am ddim.",
      "https://newspapers.library.wales/"),
     DWB)
+
+
+# ---------- Cymroglyphics: the shop's books and essays that no list had yet (src/cymroglyphics.py) ----------
+import cymroglyphics as _CG  # noqa: E402
+for _sid, _items in _CG.NEW.items():
+    SHELF_EXTRA[_sid] += _items
