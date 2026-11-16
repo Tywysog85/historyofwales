@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Owain Tudur, Jasper Tudor and the poets of the Wars of the Roses", "Owain Tudur, Siasbar Tudur a beirdd Rhyfeloedd y Rhosynnau",
+     "Eleven more people now have full pages with sources beside every claim: Owain Tudur and Queen Catherine, Jasper Tudor and the escape from Tenby, William Herbert of Raglan, Harry of Monmouth, Catrin Glyndŵr, Llywelyn ap Gruffudd Fychan, and the poets Guto’r Glyn, Lewys Glyn Cothi, Gwerful Mechain, Dafydd ab Edmwnd and Gutun Owain.",
+     "Mae gan un ar ddeg o bobl eraill dudalennau llawn bellach, gyda ffynonellau wrth bob honiad: Owain Tudur a’r Frenhines Catrin, Siasbar Tudur a’r ddihangfa o Ddinbych-y-pysgod, Wiliam Herbert o Raglan, Harri o Fynwy, Catrin Glyndŵr, Llywelyn ap Gruffudd Fychan, a’r beirdd Guto’r Glyn, Lewys Glyn Cothi, Gwerful Mechain, Dafydd ab Edmwnd a Gutun Owain.",
+     "person-owain-tudur.html"),
     ("2026-11-16", "Owain Glyndŵr, Dafydd ap Gwilym and the keepers of the old books",
      "Owain Glyndŵr, Dafydd ap Gwilym a cheidwaid yr hen lyfrau",
      "Fuller pages for eleven people of Glyndŵr’s Wales: Owain Glyndŵr himself, the rebel princes Madog ap Llywelyn and Llywelyn Bren, the poets Dafydd ap Gwilym and Iolo Goch, Rhydderch ab Ieuan Llwyd, Hopcyn ap Tomos and Hywel Fychan who gave us the White Book and the Red Book, Sir Hywel of the Axe, Adam of Usk, and Rhys and Gwilym ap Tudur who took Conwy Castle.",
