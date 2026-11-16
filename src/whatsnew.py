@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Griffith Jones, Howell Harris, Richard Price and the Queen of the Lakes",
+     "Griffith Jones, Hywel Harris, Richard Price a Brenhines y Llynnoedd",
+     "Ten fuller pages from the Age of Revival: Edward Lhuyd, William Jones who named π, Griffith Jones of Llanddowror, Marged ferch Ifan, Parri Ddall the blind harper, Howell Harris of Trefeca, the painter Richard Wilson, William Edwards who bridged the Taff, Richard Price and Thomas Pennant, each with sources beside every claim.",
+     "Deg tudalen lawnach o Oes yr Adfywiad: Edward Lhuyd, William Jones a enwodd π, Griffith Jones, Llanddowror, Marged uch Ifan, Parri Ddall y telynor dall, Hywel Harris o Drefeca, yr arlunydd Richard Wilson, William Edwards a bontiodd afon Taf, Richard Price a Thomas Pennant, a ffynhonnell wrth bob honiad.",
+     "person-griffith-jones.html"),
     ("2026-11-16", "Ellis Wynne, Lewis Morris and Daniel Rowland of Llangeitho", "Ellis Wynne, Lewis Morris a Daniel Rowland Llangeitho",
      "Six more people of early eighteenth-century Wales now have full pages with sources beside every claim: Isaac Carter and the first lasting printing press in Wales, Ellis Wynne and the Visions of the Sleeping Bard, the sea captain Barti Ddu of Casnewydd Bach, Theophilus Evans and his Mirror of the First Ages, Lewis Morris of Anglesey, and Daniel Rowland, the great preacher of Llangeitho.",
      "Mae gan chwech arall o bobl Cymru ddechrau’r ddeunawfed ganrif dudalennau llawn bellach, gyda ffynonellau wrth bob honiad: Isaac Carter a’r wasg argraffu barhaol gyntaf yng Nghymru, Ellis Wynne a Gweledigaetheu y Bardd Cwsc, y capten môr Barti Ddu o Gasnewydd Bach, Theophilus Evans a’i Ddrych y Prif Oesoedd, Lewis Morris o Fôn, a Daniel Rowland, pregethwr mawr Llangeitho.",
