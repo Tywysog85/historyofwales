@@ -19020,14 +19020,14 @@
     53.26,
     87.25,
     110.53,
-    166.28
+    166.25
    ],
-   "hash": "9b13b6958465",
+   "hash": "c823a4017887",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 826364
+   "bytes": 823810
   }
  },
  "person-gwyddno-garanhir": {
@@ -19129,7 +19129,7 @@
   "en": {
    "file": "person-gwyn-ap-nudd-en.m4a",
    "release": "listen-person-en",
-   "secs": 226.6,
+   "secs": 226.5,
    "marks": [
     55.08,
     80.42,
@@ -19138,12 +19138,12 @@
     168.97,
     196.49
    ],
-   "hash": "e02db1542cfc",
+   "hash": "700e8a504c67",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 942642
+   "bytes": 942512
   }
  },
  "person-gwynllyw": {
@@ -21415,21 +21415,21 @@
   "en": {
    "file": "person-uthr-bendragon-en.m4a",
    "release": "listen-person-en",
-   "secs": 241.3,
+   "secs": 241.4,
    "marks": [
     56.04,
     80.24,
     112.76,
     138.53,
-    176.19,
-    204.56
+    176.32,
+    204.7
    ],
-   "hash": "57bd9778ca7f",
+   "hash": "1402ef410b08",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 998613
+   "bytes": 998014
   }
  },
  "person-ysbaddaden": {
@@ -21620,36 +21620,36 @@
   "en": {
    "file": "stones-en.m4a",
    "release": "listen",
-   "secs": 2374.7,
+   "secs": 2374.8,
    "marks": [
     156.93,
     231.86,
     320.57,
-    398.32,
-    460.02,
-    576.48,
-    590.41,
-    684.41,
-    791.88,
-    937.12,
-    1033.06,
-    1227.66,
-    1443.25,
-    1516.99,
-    1617.3,
-    1767.24,
-    1829.79,
-    1937.29,
-    2063.18,
-    2169.3,
-    2313.4
+    398.38,
+    460.07,
+    576.52,
+    590.46,
+    684.46,
+    791.92,
+    937.17,
+    1033.11,
+    1227.71,
+    1443.3,
+    1517.04,
+    1617.35,
+    1767.29,
+    1829.84,
+    1937.36,
+    2063.25,
+    2169.38,
+    2313.47
    ],
-   "hash": "fdbaa0f17ef3",
+   "hash": "a36a84efd598",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 9877238
+   "bytes": 9885641
   }
  },
  "tryweryn": {
