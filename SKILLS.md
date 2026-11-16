@@ -1085,6 +1085,16 @@ Learnt while writing up the Stone Age events (Ifan: "can this be expanded on?" a
 
 - **Ogham drawn as SVG, and a "write your name in ogham" box (standing stones long read, November 2026).** Many phones have no Ogham font, so the letters are drawn, not typed: `ogham_strokes()` in build.py draws one letter on a level line (first family below the line, second above, third slanting across, vowels as short notches), `ogham_key()` draws the twenty letters for `!! ogham-key`, and `ogham_name()` is a box with an input whose small inline script (`OGHAM_JS`, classes only, guarded by `window.__og` because the box sits in both language columns before one is stripped) draws the same strokes live. Letters ogham lacks take the nearest sound (P→B, K→C, W/F→V, Y/J→I, X→CS; NG is one letter). Styles are the `.og-*` rules at the end of `src/extra.css`. Any long read can reuse the same three pieces by putting their HTML into `figs` in `story_page()`.
 
+### The site audit fixes (16 November 2026)
+- **Labels in one language.** An `aria-label`, `title` or `placeholder` that needs both languages is written `English‖Cymraeg` (the ‖ is U+2016). `attr_lang()` in `src/welshpages.py` keeps the English half on the English page and the Welsh half on the `cy/` page (the 404 page, which has no twin, gets "English / Cymraeg"). Never put `bi()` inside an attribute: it writes HTML, which broke three labels. Check with `grep -rl '‖' _site` (should find nothing).
+- **Words that run together.** Screen readers and copy-paste join neighbouring inline elements with no space between them ("230,000years of history"). Put a real space between spans in templates; inside a flex or grid box the space does not show, and after a `display:block` element it collapses. A Playwright check that walks text nodes and flags joins with no block boundary between them found the rest (bylines, quiz score, timeline year, battles list).
+- **Event cards have no "The place →" button.** The whole card opens the event page, which links on to its place (Ifan's whole-card rule; on a place page the button pointed back at itself).
+- **Timeline subjects.** `TLT`/`EVT` in `build.py` reuse the topic guides' patterns (`src/ref_topics.py`) plus castles; `app.js` draws them as pills under the ages. "Turning points" keeps the filled markers.
+- **The timeline's small map.** `TL_MAP` in `build.py` is a `<dialog>` with the Wales outline; `openTlMap()` in `app.js` puts the pin on with `proj()`, so "See it on the map" no longer leaves the timeline.
+- **Quiz.** After each answer a line to take away and a link to the event or person page; "Share your score" uses the Share button code in `site.js` with `data-share-text`.
+- **Event sources.** `further(key, wiki, place)` adds the place's Coflein and Cadw records to an event at that place.
+- **Workflows that run the build need Pillow** (`pip install pillow`): `src/art.py` reads picture sizes.
+
 ## Working together
 
 - Ifan sends a screenshot plus a short note, and each change is made, checked and published within minutes.
