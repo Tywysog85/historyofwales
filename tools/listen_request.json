@@ -4,6 +4,7 @@
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
+ "max_pounds": 15,
  "sample": null,
  "pages": [
   "event-*",
