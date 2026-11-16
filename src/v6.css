@@ -129,6 +129,29 @@ html.menu-open { overflow: hidden }
   .begin-card i { top: 50%; translate: 0 -50% }
 }
 @media (prefers-reduced-motion: reduce) { .begin { animation: none } .begin-card, .begin-card i { transition: none } }
+/* ---------- site audit, November 2026: steadier reading over the moving scene, a shorter opening on phones, and the beginner's overview beside the ways in ---------- */
+/* the introduction sits on its own dark backing, so it reads the same whatever part of the mountains or sky is behind it */
+.hero .sub p.intro { justify-self: start; background: rgba(10,13,21,.8); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border: 1px solid rgba(236,233,225,.1);
+  border-radius: 12px; padding: .7rem .95rem; margin-left: -.95rem; text-shadow: 0 1px 2px rgba(6,8,14,.8) }
+@media (max-width: 640px) {
+  .hero .intro-more { display: none }  /* phones show the first and last sentences of the introduction */
+  .hero .sub p.intro { margin-left: -.6rem; margin-right: -.6rem; padding: .6rem .6rem }
+}
+/* the second and third ways in were see-through over the moor; now they are nearly solid */
+.begin-card:not(.is-main) { background: rgba(11,14,22,.88) }
+.begin-card:not(.is-main):hover, .begin-card:not(.is-main):focus-visible { background: rgba(22,27,40,.94) }
+.begin-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .45rem 1rem; margin-bottom: .6rem }
+.begin-head .eyebrow { margin: 0 }
+.begin-new { display: inline-flex; align-items: center; gap: .45rem; flex-wrap: wrap; text-decoration: none; color: var(--ink, #ece9e1); font-size: .95rem;
+  background: rgba(10,13,21,.85); border: 1px solid rgba(240,201,119,.6); border-radius: 999px; padding: .4rem .95rem; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  transition: border-color .2s, background .2s }
+.begin-new .bn-q { color: rgba(236,233,225,.78) }
+.begin-new b { color: #f0c977; font-weight: 700 }
+.begin-new i { font-style: normal; font-weight: 700; color: #f0c977; transition: transform .25s var(--ease, ease) }
+.begin-new:hover, .begin-new:focus-visible { border-color: #f0c977; background: rgba(22,27,40,.94) }
+.begin-new:hover i, .begin-new:focus-visible i { transform: translateX(3px) }
+@media (max-width: 640px) { .begin-head { margin-bottom: .5rem } .begin-new { width: 100%; justify-content: space-between; border-radius: 12px; padding: .6rem .8rem; min-height: 44px } .begin-new i { margin-left: auto } }
+@media (prefers-reduced-motion: reduce) { .begin-new, .begin-new i { transition: none } }
 /* the twelve ages always carry their dates, so a newcomer can tell the Age of Kings (800 – 1100) from the Age of Princes (1100 – 1485) */
 .m-dates, .c-dates { font: 500 .78em var(--f-mono); letter-spacing: .02em; opacity: .72; white-space: nowrap }
 .menu-group .m-dates { display: block; margin-top: .1rem; font-size: .75rem }
@@ -168,6 +191,11 @@ html.menu-open { overflow: hidden }
 .mq-coal { --mq: url(mq/coal.webp) } .mq-slate { --mq: url(mq/slate.webp) } .mq-song { --mq: url(mq/song.webp) }
 .mq-language { --mq: url(mq/language.webp) } .mq-rebels { --mq: url(mq/rebels.webp) } .mq-legends { --mq: url(mq/legends.webp) }
 .marquee a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px }
+/* site audit, November 2026: the band of moving words under the figures is quieter: smaller words, softer colour, so the ways in above lead */
+.marquee { padding-block: .55rem .5rem }
+.marquee .track { font-size: clamp(1.55rem, 3.6vw, 2.35rem); gap: 1.2rem; opacity: .82 }
+.marquee .track2 { font-size: clamp(1rem, 1.8vw, 1.2rem) }
+.marquee .track2 a { opacity: .62 }
 
 
 /* ---------- today bento ---------- */
@@ -1173,8 +1201,21 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .begin-card .b-s { font-size: .82rem; line-height: 1.35 }
   .hero .ticker .wrap { padding-block: .65rem .85rem }
   .hero .ticker b { font-size: 1.9rem }
-  .marquee { padding-block: .55rem .5rem }
-  .marquee .track { font-size: clamp(2.4rem, 3.3vw, 3rem) }
-  .marquee .track2 { font-size: 1.5rem }
+  .marquee { padding-block: .45rem .4rem }
+  .marquee .track { font-size: 2.2rem }
+  .marquee .track2 { font-size: 1.15rem }
   main.home > #chapters { padding-top: 2rem }
+}
+/* ---------- the map page on phones: a short opening, so "History near you" (Find, Use my location, List the places) shows sooner (site audit, November 2026) ---------- */
+@media (max-width: 640px) {
+  .map-hero.has-art .hero-art { height: 9rem }
+  .map-hero.has-art .wrap { padding-block: 4.6rem .9rem; gap: .45rem }
+  .map-hero .crumbs, .map-hero .span, .map-hero .lede-rest { display: none }
+  .map-hero.has-art h1 { font-size: 2.3rem }
+  .map-hero.has-art .lede { font-size: .95rem; line-height: 1.4 }
+  .map-hero .more-row { margin: .15rem 0 0 }
+  .map-hero .more-row .btn { padding: .45rem .95rem; font-size: .86rem; min-height: 44px }
+  .map-hero .hero-credit { margin-top: .4rem; font-size: .68rem; line-height: 1.35 }
+  .map-hero + main #map.page-top { padding-top: .9rem }
+  .map-hero + main #map .seg { margin-bottom: .7rem }
 }

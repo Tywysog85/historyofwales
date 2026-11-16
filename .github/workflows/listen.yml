@@ -4,12 +4,15 @@ name: Long reads read aloud
 # repository's releases ("listen" for the long reads, "listen-<kind>-<lang>" for pages), so neither the repository nor
 # the website holds them; the site's Cloudflare Worker sends them on to listeners (worker/src/listen.js).
 # Runs when tools/listen_request.json is pushed (on its "branch", or on main), by hand from the Actions tab, and every
-# Sunday morning, when it remakes only the long reads whose words have changed and adds any new ones.
+# Sunday at 12 noon UK time (Ifan, 16 Nov 2026: audio updated once a week while the pages keep growing), when it records
+# every long read and page in the request that is new or whose words have changed.
 # Claude's cloud computer cannot reach Hugging Face, Microsoft or ElevenLabs, so this runs here.
 on:
   workflow_dispatch:
   schedule:
-    - cron: "30 5 * * 0"
+    # 12 noon in the UK: 12:00 UTC in winter (GMT), 11:00 UTC in summer (BST); the "mine" step keeps the right one
+    - cron: "0 12 * * 0"
+    - cron: "0 11 * * 0"
   push:
     branches: ["main", "claude/**"]
     paths: ["tools/listen_request.json"]
@@ -37,7 +40,14 @@ jobs:
         id: mine
         run: |
           want=$(python3 -c "import json; print(json.load(open('tools/listen_request.json')).get('branch') or 'main')")
-          if [ "${GITHUB_EVENT_NAME}" != "push" ] || [ "$want" = "${GITHUB_REF_NAME}" ]; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "Request is for '$want', not ${GITHUB_REF_NAME}: nothing to do."; fi
+          if [ "${GITHUB_EVENT_NAME}" = "schedule" ]; then
+            zone=$(TZ=Europe/London date +%Z)   # GMT or BST
+            if { [ "$zone" = "GMT" ] && [ "${{ github.event.schedule }}" = "0 12 * * 0" ]; } || { [ "$zone" = "BST" ] && [ "${{ github.event.schedule }}" = "0 11 * * 0" ]; }; then
+              echo "go=1" >> "$GITHUB_OUTPUT"
+            else
+              echo "Not 12 noon in the UK ($zone): the other Sunday schedule makes this week's recordings."
+            fi
+          elif [ "${GITHUB_EVENT_NAME}" != "push" ] || [ "$want" = "${GITHUB_REF_NAME}" ]; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "Request is for '$want', not ${GITHUB_REF_NAME}: nothing to do."; fi
       - uses: actions/setup-python@v5
         if: steps.mine.outputs.go == '1'
         with:

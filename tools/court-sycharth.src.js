@@ -57,6 +57,23 @@ function baileyEdge(x, z) {                            // > 0 inside the bailey,
 }
 const POND = { x: 64, z: 76, w: 56, d: 26, a: -.35 };   // the fishpond, below the court to the south-east, with a dam at its lower end
 function pondLocal(x, z) { const c = Math.cos(POND.a), s = Math.sin(POND.a), dx = x - POND.x, dz = z - POND.z; return [dx * c - dz * s, dx * s + dz * c]; }
+// the bridges: [start x, z, start height, end x, z, end height, half width]
+const ax = Math.cos(SW), az = Math.sin(SW);
+const BRIDGES = [
+  [ax * 75, az * 75, .05, ax * (B_OUT - 3.5), az * (B_OUT - 3.5), B_Y + .12, 1.4],          // over the outer moat, landing on the flat of the bailey inside the gate
+  [ax * (B_IN + 4.5), az * (B_IN + 4.5), B_Y + .12, ax * (M_R - .2), az * (M_R - .2), M_TOP + .12, 1.15],   // from the flat of the bailey, over the inner bank and moat, up to the motte
+];
+// how high a bridge's deck is over (x, z), within its half width plus m; null if no bridge is there
+function deckAt(x, z, m = 0) {
+  for (const [x1, z1, y1, x2, z2, y2, w] of BRIDGES) {
+    const vx = x2 - x1, vz = z2 - z1, L2 = vx * vx + vz * vz, t = ((x - x1) * vx + (z - z1) * vz) / L2;
+    if (t < 0 || t > 1) continue;
+    const px = x1 + vx * t, pz = z1 + vz * t;
+    if (Math.hypot(x - px, z - pz) < w + m) return y1 + (y2 - y1) * t;
+  }
+  return null;
+}
+const onBridge = (x, z) => deckAt(x, z);
 function shape(x, z) {
   const r = Math.hypot(x, z);
   let h = valley(x, z);
@@ -75,6 +92,8 @@ function shape(x, z) {
   if (moat > 0) h = Math.min(h, -2.2 * moat + h * (1 - moat));
   // the bailey platform
   if (be > 0) h = Math.max(h, B_Y * smooth(0, 2.5, be));
+  // a cutting under each bridge, so no bank or motte rim comes up through the deck (Ifan's check)
+  const dk = deckAt(x, z, .6); if (dk !== null) h = Math.min(h, dk - .14);
   return h;
 }
 const WATER = -.7;   // the water in the moat
@@ -88,21 +107,6 @@ function laneDist(x, z) {
     best = Math.min(best, Math.hypot(x - x1 - vx * t, z - z1 - vz * t));
   }
   return best;
-}
-// the bridges: [start x, z, start height, end x, z, end height, half width]
-const ax = Math.cos(SW), az = Math.sin(SW);
-const BRIDGES = [
-  [ax * 75, az * 75, .05, ax * (B_OUT - 3.5), az * (B_OUT - 3.5), B_Y + .12, 1.4],          // over the outer moat, landing on the flat of the bailey inside the gate
-  [ax * (B_IN + 4.5), az * (B_IN + 4.5), B_Y + .12, ax * (M_R - .2), az * (M_R - .2), M_TOP + .12, 1.15],   // from the flat of the bailey, over the inner bank and moat, up to the motte
-];
-function onBridge(x, z) {
-  for (const [x1, z1, y1, x2, z2, y2, w] of BRIDGES) {
-    const vx = x2 - x1, vz = z2 - z1, L2 = vx * vx + vz * vz, t = ((x - x1) * vx + (z - z1) * vz) / L2;
-    if (t < 0 || t > 1) continue;
-    const px = x1 + vx * t, pz = z1 + vz * t;
-    if (Math.hypot(x - px, z - pz) < w) return y1 + (y2 - y1) * t;
-  }
-  return null;
 }
 // the house on the motte: an H, a hall between two wings (x from -8.1 to 8.1, z from -7.8 to 1.8)
 const STEP = .85;   // a timber fire-step round the inside of the motte palisade, from which you see over it
@@ -320,7 +324,7 @@ function build(K) {
   const cap = new THREE.Mesh(new THREE.ConeGeometry(2.6, 2.2, 18), M.slate); cap.position.set(dx, B_Y + 5.7, dz); cap.castShadow = true; scene.add(cap);
   cyl(.35, .35, .6, M.wood, dx, B_Y + 7, dz, 8);
   for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2; block(.25, .2, .05, M.oak, dx + Math.cos(a) * 2.13, B_Y + 3.6, dz + Math.sin(a) * 2.13, -a + Math.PI / 2); }
-  // doves on the dovecot roof, and peacocks in the yard
+  // doves on the dovecot roof, and peacocks in the yard (left out while the tours have no people or animals)
   const birdM = new THREE.MeshStandardMaterial({ color: 0xdedbd4, roughness: .9 }), peaM = new THREE.MeshStandardMaterial({ color: 0x1f5a6e, roughness: .6, metalness: .2 }), tailM = new THREE.MeshStandardMaterial({ roughness: .55, side: THREE.DoubleSide, alphaTest: .4, map: K.tex(256, (c, sz) => {
     // the train: feathers fanning out from the base, each with its eye of blue, bronze and green
     const cx = sz / 2, cy = sz; c.clearRect(0, 0, sz, sz);
@@ -329,8 +333,8 @@ function build(K) {
       c.fillStyle = "rgba(60,110,50,.95)"; c.beginPath(); c.ellipse((cx + ex) / 2 + Math.cos(a) * L * .1, (cy + ey) / 2 - Math.sin(a) * L * .1, L * .38, sz * .028, -a, 0, 7); c.fill();
       [["#2f7a3a", 13], ["#b08a2a", 10], ["#1e6f8a", 7.5], ["#16234a", 4]].forEach(([col, r]) => { c.fillStyle = col; c.beginPath(); c.ellipse(ex, ey, r * sz / 256, r * 1.25 * sz / 256, -a + Math.PI / 2, 0, 7); c.fill(); }); }
   }) });
-  for (let i = 0; i < 5; i++) { const a = R() * 6.3, b = new THREE.Mesh(new THREE.SphereGeometry(.12, 8, 6), birdM); b.scale.set(1.5, 1, 1); b.position.set(dx + Math.cos(a) * 1.3, B_Y + 5.4 + R() * .3, dz + Math.sin(a) * 1.3); scene.add(b); }
-  [[SW + .12, 39], [SW - .2, 49]].forEach(([a, r], i) => {
+  if (!K.noBeasts) for (let i = 0; i < 5; i++) { const a = R() * 6.3, b = new THREE.Mesh(new THREE.SphereGeometry(.12, 8, 6), birdM); b.scale.set(1.5, 1, 1); b.position.set(dx + Math.cos(a) * 1.3, B_Y + 5.4 + R() * .3, dz + Math.sin(a) * 1.3); scene.add(b); }
+  if (!K.noBeasts) [[SW + .12, 39], [SW - .2, 49]].forEach(([a, r], i) => {
     const x = Math.cos(a) * r, z = Math.sin(a) * r, grp = new THREE.Group(); grp.position.set(x, B_Y, z); grp.rotation.y = i * 2.2; scene.add(grp);
     const body = new THREE.Mesh(new THREE.SphereGeometry(.22, 10, 8), peaM); body.scale.set(1.5, 1, 1); body.position.y = .55; grp.add(body);
     const neck = new THREE.Mesh(new THREE.CylinderGeometry(.04, .06, .45, 6), peaM); neck.position.set(.28, .85, 0); neck.rotation.z = -.3; grp.add(neck);

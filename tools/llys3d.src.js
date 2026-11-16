@@ -19,9 +19,11 @@ import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { Sky } from "three/examples/jsm/objects/Sky.js";
 import { Tree } from "./vendor/ez-tree/tree.js";
-import { folk } from "./folk/folk3d.js";
+import { nofolk } from "./folk/nofolk.js";   // no people or animals for now (Ifan); folk3d.js is kept for later
 import { softlight } from "./softlight.js";
 import { fireLoop } from "./firesound.js";
+import { flames } from "./flame.js";
+import { harp } from "./harp.js";
 
 // where you stand [x, z] and where you look [x, y, z] at each stop (ids match STOPS in src/llys.py)
 const STOPS = {
@@ -56,7 +58,7 @@ export async function start(host, D) {
   canvas.setAttribute("role", "img"); canvas.setAttribute("aria-label", T(D.ui.canvas));
   host.appendChild(canvas);
   let renderer;
-  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: !small, powerPreference: "high-performance", logarithmicDepthBuffer: true }); }
+  try { renderer = new THREE.WebGLRenderer({ canvas, antialias: true, powerPreference: "high-performance", logarithmicDepthBuffer: true }); }
   catch (e) { host.classList.add("fail"); canvas.remove(); return; }
   const maxDpr = Math.min(devicePixelRatio || 1, small ? 1.6 : 2);
   let dpr = small ? Math.min(maxDpr, 1.25) : maxDpr;
@@ -104,7 +106,7 @@ export async function start(host, D) {
 
   const scene = new THREE.Scene();
   // the people and animals: real bodies made in Blender (tools/folk), shared with the other courts
-  const FOLK = folk({ THREE, scene, small, shadows: true, R });
+  const FOLK = nofolk();
   const fogCol = new THREE.Color(0x93a7bd);
   scene.fog = new THREE.FogExp2(fogCol, 2.1e-5);
   const camera = new THREE.PerspectiveCamera(small ? 68 : 60, 1, .1, 80000);
@@ -623,7 +625,7 @@ export async function start(host, D) {
   for (let i = 0; i < 3; i++) for (const z of postZ) arch(bays[i], z, bays[i + 1], z, plateY);           // along the arcades
   for (const x of bays) {
     arch(x, postZ[0], x, postZ[1], plateY + 1.35, .26, .3);                                              // across the hall
-    box(.28, .3, HB.iz1 - HB.iz0, M.oak, x, plateY + 1.5, hz, 0, 2);                                   // tie beam
+    box(.28, .3, 4.4, M.oak, x, plateY + 1.5, hz, 0, 2);   // a collar on the crown of the arch, short of the rafters (at full width its ends came out through the thatch: Ifan's check)
     for (const s of [-1, 1]) { const g = new THREE.BoxGeometry(.2, .2, 1.9); g.rotateX(s * .55); g.translate(x, plateY - .75, hz + s * 3.7); add(g, M.oak); }   // aisle ties to the wall
     box(.18, HB.ridge - plateY - 2, .18, M.oak, x, (HB.ridge + plateY + 1.4) / 2 - .5, hz, 0, 1);       // king post
   }
@@ -769,6 +771,7 @@ export async function start(host, D) {
   // People and animals are real bodies (tools/folk: MakeHuman bodies dressed and moved in Blender; animals shaped there),
   // loaded once for all courts. person() keeps its old options; the folk module chooses a body and a movement from them.
   function person(x, z, ry, o = {}) {
+    if (FOLK.none) return FOLK.person();
     const y0 = o.y != null ? o.y : ground(x, z);
     const p = FOLK.person(x, y0, z, ry, o);
     if (!o.free) posts.push([x, z, o.sit ? .26 : .3]);
@@ -782,6 +785,7 @@ export async function start(host, D) {
   // a walker: someone going back and forth along a path [[x, z], ...], stopping a moment at each end
   const walkers = [];
   function walker(path, o = {}, speed = 1.1) {
+    if (FOLK.none) return;
     const p = FOLK.person(path[0][0], ground(path[0][0], path[0][1]), path[0][1], 0, Object.assign({}, o, { walk: true }));
     const segL = []; let L = 0; for (let i = 0; i < path.length - 1; i++) { const l = Math.hypot(path[i + 1][0] - path[i][0], path[i + 1][1] - path[i][1]); segL.push(l); L += l; }
     walkers.push({ p, path, segL, L, speed, s: R() * L, dir: 1, wait: 0, ry: 0, walking: true });
@@ -802,11 +806,13 @@ export async function start(host, D) {
   }
   // a horse of the Welsh kind, small and strong (about 14 hands)
   function horse(x, z, ry, coat, saddle) {
+    if (FOLK.none) return;
     FOLK.animal("horse", x, ground(x, z), z, ry, { coat, saddle, live: true });
     posts.push([x + Math.sin(ry) * .2, z + Math.cos(ry) * .2, .65]);
   }
   // hounds: tall, lean greyhounds and rough-coated hounds; lying by the fire, or standing
   function hound(x, z, ry, coat, lying, y0) {
+    if (FOLK.none) return;
     FOLK.animal("hound", x, y0 != null ? y0 : ground(x, z), z, ry, { coat, live: true, pose: lying ? "lie" : null });
     if (!lying) posts.push([x, z, .35]);
   }
@@ -1154,12 +1160,11 @@ vec2 p=vU;float t=time*2.2+vS*31.;
     g.setAttribute("off", new THREE.InstancedBufferAttribute(new Float32Array(list.flat()), 4)); g.instanceCount = list.length;
     const m = new THREE.Mesh(g, mat); m.frustumCulled = false; m.renderOrder = 3; scene.add(m); return m;
   }
-  const fl = [];
-  for (let i = 0; i < 6; i++) fl.push([hx + (R() - .5) * .7, .02, hz + (R() - .5) * .5, .7 + R() * .4]);
-  for (let i = 0; i < 3; i++) fl.push([kfx + (R() - .5) * .4, .02, kfz + (R() - .5) * .4, .45 + R() * .2]);
-  for (const [x, z] of torches) fl.push([x, 3.25, z, .3]);
-  fl.push([-2.4, .66, -19.4, .32]);
-  cards(fl, flameMat);
+  // the flames, their glow and sparks (tools/flame.js, shared with the courts)
+  const FL = flames(THREE, scene, { small });
+  FL.add(hx, .02, hz, 1.15); FL.add(kfx, .02, kfz, .7);
+  for (const [x, z] of torches) FL.add(x, 3.25, z, .34);
+  FL.add(-2.4, .66, -19.4, .36);
   // logs and embers on the hearth
   const emberMat = new THREE.MeshBasicMaterial({ color: 0xff5a1a });
   { const e = new THREE.Mesh(new THREE.CircleGeometry(.8, 20).rotateX(-Math.PI / 2), emberMat); e.scale.set(1.2, 1, 1); e.position.set(hx, .04, hz); scene.add(e);
@@ -1272,11 +1277,11 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; }
     const sr = AC.sampleRate, nb = AC.createBuffer(1, sr * 4, sr), d = nb.getChannelData(0);
     let b0 = 0, b1 = 0, b2 = 0; for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; b0 = .99765 * b0 + w * .099; b1 = .963 * b1 + w * .2965; b2 = .57 * b2 + w * 1.0527; d[i] = (b0 + b1 + b2 + w * .1848) * .2; }
-    const master = AC.createGain(); master.gain.value = .81; master.connect(AC.destination);
+    const master = AC.createGain(); master.gain.value = .65; master.connect(AC.destination);
     const loop = (f, q, type = "bandpass") => { const s = AC.createBufferSource(); s.buffer = nb; s.loop = true; s.playbackRate.value = .5 + Math.random() * .1; const fl2 = AC.createBiquadFilter(); fl2.type = type; fl2.frequency.value = f; fl2.Q.value = q; const g = AC.createGain(); g.gain.value = 0; s.connect(fl2); fl2.connect(g); g.connect(master); s.start(); return { g, f: fl2 }; };
     const wind = loop(500, .6), sea = loop(260, .4, "lowpass"), rumble = loop(180, .7, "lowpass");
     const talk = [loop(420, 1.4), loop(950, 1.6)];   // the hall's talk: noise shaped by the rise and fall of many voices
-    snd = { wind, sea, rumble, fire: fireLoop(AC, master, url("court/fire.mp3")), master, talk, crackT: 0, harpT: 2, note: 0, talkT: 0, larkT: 3, larkOn: 0, gullT: 4, bleatT: 5, barkT: 6 };
+    snd = { wind, sea, rumble, fire: fireLoop(AC, master, url("court/fire.mp3")), harpM: harp(AC, master), master, talk, crackT: 0, harpT: 2, note: 0, talkT: 0, larkT: 3, larkOn: 0, gullT: 4, bleatT: 5, barkT: 6 };
   }
   function crackle(vol) {
     const len = .02 + Math.random() * .05, b = AC.createBuffer(1, Math.ceil(AC.sampleRate * len), AC.sampleRate), d = b.getChannelData(0);
@@ -1323,7 +1328,7 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     snd.rumble.g.gain.setTargetAtTime(rec ? 0 : fireV * .7, t, .3);
     snd.crackT -= dt; if (!rec && snd.crackT < 0 && fireV > .02) { crackle(fireV); snd.crackT = Math.random() * .22; }
     // the talk of the household at the tables, rising and falling
-    snd.talkT -= dt; if (snd.talkT < 0) { snd.talkT = .1 + Math.random() * .16; const tv = inHall ? .3 : 0; snd.talk[0].g.gain.setTargetAtTime(tv * (.25 + Math.random() * .75), t, .05); snd.talk[1].g.gain.setTargetAtTime(tv * .45 * Math.random(), t, .04); }
+    snd.talkT -= dt; if (snd.talkT < 0) { snd.talkT = .1 + Math.random() * .16; const tv = inHall && !FOLK.none ? .3 : 0; snd.talk[0].g.gain.setTargetAtTime(tv * (.25 + Math.random() * .75), t, .05); snd.talk[1].g.gain.setTargetAtTime(tv * .45 * Math.random(), t, .04); }
     // out of doors: a skylark singing high over the fields, gulls, the sheep and the hounds
     const out = 1 - ind;
     if (out > .3) {
@@ -1331,11 +1336,11 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
       if (snd.larkT < 0) { if (snd.larkOn <= 0) { snd.larkOn = 1.5 + Math.random() * 3; } snd.larkOn -= dt; tone("sine", 2600 + Math.random() * 2600, 2600 + Math.random() * 3200, .05 + Math.random() * .06, .022 * out, 0, .7); snd.larkT = snd.larkOn > 0 ? .05 + Math.random() * .09 : 2.5 + Math.random() * 5; }
       snd.gullT -= dt; if (snd.gullT < 0) { const n = 1 + (Math.random() * 3 | 0); for (let i = 0; i < n; i++) setTimeout(() => AC && tone("sawtooth", 760, 1250, .32, .028 * out, 1500, 3), i * 380); snd.gullT = 7 + Math.random() * 12; }
       const dS = Math.hypot(me.x + 82, me.z - 58); snd.bleatT -= dt;
-      if (snd.bleatT < 0) { const v = clamp(1.3 - dS / 90, 0, 1) * out; if (v > .02) tone("sawtooth", 290 + Math.random() * 60, 250 + Math.random() * 40, .7, .05 * v, 1000, 2.5, 18); snd.bleatT = 4 + Math.random() * 9; }
+      if (snd.bleatT < 0) { const v = clamp(1.3 - dS / 90, 0, 1) * out; if (v > .02 && !FOLK.none) tone("sawtooth", 290 + Math.random() * 60, 250 + Math.random() * 40, .7, .05 * v, 1000, 2.5, 18); snd.bleatT = 4 + Math.random() * 9; }
     }
     const dD = Math.hypot(me.x - 33, me.z - 20); snd.barkT -= dt;
-    if (snd.barkT < 0) { const v = clamp(1.2 - dD / 60, 0, 1) * (1 - ind * .7); if (v > .03) { const n = 1 + (Math.random() * 3 | 0); for (let i = 0; i < n; i++) setTimeout(() => AC && tone("square", 420, 240, .16, .045 * v, 700, 1.5), i * 260); } snd.barkT = 8 + Math.random() * 16; }
-    if (inHall) { snd.harpT -= dt; if (snd.harpT < 0) { const n = TUNE[snd.note++ % TUNE.length]; const v = clamp(1.2 - Math.hypot(me.x + 17.3, me.z + 13.6) / 12, .15, 1) * .5; pluck(SCALE[n], v); if (snd.note % 4 === 1) pluck(SCALE[Math.max(0, n - 4)] / 2, v * .55); snd.harpT = (snd.note % 8 === 0 ? 1.1 : .52) * (1 + (Math.random() - .5) * .08); } }
+    if (snd.barkT < 0) { const v = clamp(1.2 - dD / 60, 0, 1) * (1 - ind * .7); if (v > .03 && !FOLK.none) { const n = 1 + (Math.random() * 3 | 0); for (let i = 0; i < n; i++) setTimeout(() => AC && tone("square", 420, 240, .16, .045 * v, 700, 1.5), i * 260); } snd.barkT = 8 + Math.random() * 16; }
+    snd.harpM.tick(dt, inHall ? clamp(1.2 - Math.hypot(me.x + 17.3, me.z + 13.6) / 12, .15, 1) : 0);   // the pencerdd's music (tools/harp.js)
   }
 
   // ---------- the controls, the panel and the plan ----------
@@ -1547,7 +1552,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     fire.intensity = 60 * flk; kfire.intensity = 22 * flk; torchL.intensity = 6 * (1 + Math.sin(time * 13) * .08); brazier.intensity = 9 * (1 + Math.sin(time * 9.3) * .07);
     fire.position.x = hx + Math.sin(time * 7) * .05; fire.position.z = hz + Math.cos(time * 9) * .05;
     emberMat.color.setRGB(1, .3 + Math.sin(time * 3) * .04, .08);
-    fireU.time.value = time; smokeU.time.value = time; seaU.time.value = time; cloudU.time.value = time; windU.time.value = time; shaftU.time.value = time; cloudT.value = time; moveGulls(time); moveWalkers(dt); FOLK.update(dt, camera.position);
+    fireU.time.value = time; smokeU.time.value = time; seaU.time.value = time; cloudU.time.value = time; windU.time.value = time; shaftU.time.value = time; cloudT.value = time; moveGulls(time); moveWalkers(dt); FOLK.update(dt, camera.position); FL.update(time, renderer);
     { const stepN = Math.floor(bob / Math.PI); if (stepN !== lastStep) { lastStep = stepN; if (moving > .25) footstep(indoor); } }
     dust.rotation.y = Math.sin(time * .05) * .02; dust.position.y = Math.sin(time * .3) * .05;
     marks.forEach((m, i) => { m.rotation.y = time * 1.4 + i; m.position.y = m.userData.y + Math.sin(time * 2 + i) * .06; m.visible = i !== cur || !!fly; });
