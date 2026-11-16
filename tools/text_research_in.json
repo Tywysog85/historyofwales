@@ -1,67 +1,8 @@
 {
- "branch": "claude/project-thread-6glp9b",
- "out": "_research/text/leys2",
- "wiki_chars": 12000,
- "page_chars": 40000,
- "cy_chars": 3000,
- "items": [
-  {
-   "key": "ost-meta",
-   "urls": [
-    "https://archive.org/metadata/the-old-straight-track/files",
-    "https://archive.org/metadata/earlybritishtrac00watkuoft/files",
-    "https://archive.org/metadata/leyhuntersmanual0000alfr/files"
-   ]
-  },
-  {
-   "key": "ebt",
-   "urls": [
-    "https://archive.org/download/earlybritishtrac00watkuoft/earlybritishtrac00watkuoft_djvu.txt"
-   ],
-   "chars": 60000
-  },
-  {
-   "key": "bede",
-   "urls": [
-    "https://www.gutenberg.org/cache/epub/38326/pg38326.txt"
-   ],
-   "chars": 200000
-  },
-  {
-   "key": "coords",
-   "urls": [
-    "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=Skirrid%7CArthur%27s+Stone%2C+Herefordshire%7CLongtown+Castle%7CSnodhill+Castle%7CUrishay+Castle%7CHatterrall+Hill%7COldcastle%2C+Monmouthshire%7CBlackwardine%7CYsbyty+Cynfyn%7CLlanwrthwl%7CCorwen%7CRudston+Monolith%7CKnowlton+Church+and+Earthworks%7CSt+Brynach%27s+Church%2C+Nevern&format=json&redirects=1",
-    "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=St+Mael+and+St+Sulien%27s+Church%2C+Corwen%7CChurch+of+St+Mael+and+St+Sulien%7CSt+John+the+Baptist%27s+Church%2C+Ysbyty+Cynfyn%7CPen-y-clawdd%7CClodock%7CLlanthony+Priory%7CCapel-y-ffin%7CSt+Michael%27s+Church%2C+Skirrid&format=json&redirects=1"
-   ]
-  },
-  {
-   "key": "corwen2",
-   "wiki": "St Mael and St Sulien's Church, Corwen"
-  },
-  {
-   "key": "ysbyty2",
-   "wiki": "St John the Baptist's Church, Ysbyty Cynfyn"
-  },
-  {
-   "key": "watkins-cy",
-   "urls": [
-    "https://cy.wikipedia.org/w/api.php?action=query&list=search&srsearch=Alfred%20Watkins&format=json",
-    "https://cy.wikipedia.org/w/api.php?action=query&list=search&srsearch=llinellau%20ley&format=json"
-   ]
-  },
-  {
-   "key": "edwardduke",
-   "wiki": "Edward Duke (antiquarian)"
-  },
-  {
-   "key": "lockyer",
-   "wiki": "Norman Lockyer"
-  },
-  {
-   "key": "hereford-oldstraight",
-   "urls": [
-    "https://www.herefordshire.gov.uk/directory-record/1913/alfred-watkins-collection"
-   ]
-  }
- ]
+ "branch": "",
+ "out": "_research/text/next",
+ "wiki_chars": 9000,
+ "page_chars": 9000,
+ "cy_chars": 2500,
+ "items": []
 }

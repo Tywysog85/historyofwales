@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Lines across the land: the ley lines and cairns of Wales",
+     "Llinellau ar draws y tir: llinellau ley a charneddau Cymru",
+     "A new long read on Alfred Watkins and his leys, the cairns on the skylines of Wales and the churches built on old holy places, with eight lines of cairns, stones, hillforts, mounds and churches measured across Wales and drawn on Watkins’s own Ordnance Survey maps, with a grid reference for every site.",
+     "Erthygl newydd ar Alfred Watkins a’i leys, y carneddau ar orwelion Cymru a’r eglwysi a godwyd ar hen leoedd sanctaidd, gydag wyth llinell o garneddau, meini, bryngaerau, tomenni ac eglwysi wedi’u mesur ar draws Cymru a’u tynnu ar fapiau Arolwg Ordnans Watkins ei hun, gyda chyfeirnod grid pob safle.",
+     "story-leys.html"),
     ("2026-11-16", "Castles of Glyndŵr’s Wales, part one", "Cestyll Cymru Glyndŵr, rhan un",
      "Fuller pages on seven places of the age of Owain Glyndŵr: Harlech, his home and court, Machynlleth, where he was crowned, Conwy, taken by his cousins on Good Friday 1401, and Caernarfon, Beaumaris, Rhuddlan and Pembroke, with sources.",
      "Tudalennau llawnach ar saith lle o oes Owain Glyndŵr: Harlech, ei gartref a’i lys, Machynlleth, lle’i coronwyd, Conwy, a gipiwyd gan ei gefndryd ar Ddydd Gwener y Groglith 1401, a Chaernarfon, Biwmares, Rhuddlan a Phenfro, gyda ffynonellau.",

@@ -42,7 +42,7 @@ KIND = {
     "Cairn": ("cairns", "carneddau"),
     "Cairn Cemetery": ("group of cairns", "mynwent garneddau"),
     "Platform Cairn": ("platform cairn", "carnedd lwyfan"),
-    "Cross": ("cross cut in the rock", "croes wedi’i cherfio yn y graig"),
+    "Cross": ("cross carved in the rock", "croes wedi’i cherfio yn y graig"),
     "Promontory Fort - inland": ("promontory fort", "caer bentir"),
     "Motte": ("castle mound", "tomen castell"),
     "Hillfort": ("hillfort", "bryngaer"),
@@ -123,6 +123,7 @@ LINES = [
         ("RD069", "Bryn y Maen stone row", "Rhes gerrig Bryn y Maen"),
         ("RD109", "Bryn y Maen barrow", "Crug Bryn y Maen")]),
 ]
+LINES.sort(key=lambda x: ["ingli", "ridge", "coast", "elan", "four", "pumlumon", "mon", "hay"].index(x["id"]))  # the order of the text
 for _l in LINES:
     _l["names"] = {s[0]: (s[1], s[2]) for s in _l["sites"]}
     _l["sites"] = [s[0] for s in _l["sites"]]
@@ -168,7 +169,12 @@ def sites_list(lid):
         en, cy = ln["names"][p["sam"]]
         ken, kcy = KIND.get(p["type"], (p["type"].lower(), p["type"].lower()))
         off = p["off"]
-        items += (f'<li><b>{_bi(en, cy)}</b><span class="k">{_bi(ken, kcy)}</span>'
+        if ken.lower() in en.lower():  # "Bryn y Maen stone row" needs no "stone row" after it
+            ken = ""
+        if kcy.lower() in cy.lower():
+            kcy = ""
+        kind = f'<span class="k">{_bi(ken, kcy)}</span>' if ken or kcy else ""
+        items += (f'<li><b>{_bi(en, cy)}</b>{kind}'
                   f'<span class="g"><code>{_e(p["ngr"])}</code> · {_bi(f"{_km(p["km"])} km along", f"{_km(p["km"])} km ar hyd")} · '
                   f'{_bi(f"{off} m from the line", f"{off} m o’r llinell")}</span></li>')
     head = _bi(f"{len(d['pts'])} monuments in {_km(d['km'])} km, every one within {d['maxoff']} metres of one straight line",
@@ -193,20 +199,21 @@ def os_fig(mid, cen, ccy):
     svg = draw(m["pts"], m["ends"], "ley-ln")
     for a in m.get("also", []):
         svg += draw(a["pts"], a["ends"], "ley-ln ley-ln2")
-    seen = []
+    seen, pins = [], ""  # the dots and leads first, then the numbered pins on top of them all
     for i, (x, y) in enumerate(m["pts"], 1):
         if not (-r < x < w + r and -r < y < h + r):
             continue
         tx, ty = x, y
         for px, py in seen:  # a pin that would cover another moves along the line a little
             if (px - tx) ** 2 + (py - ty) ** 2 < (r * 1.9) ** 2:
-                tx, ty = tx + r * 1.4, ty - r * 1.4
+                tx, ty = tx + r * 1.65, ty - r * 1.65
         seen.append((tx, ty))
         if (tx, ty) != (x, y):
             svg += f'<line class="ley-lead" x1="{x:.0f}" y1="{y:.0f}" x2="{tx:.0f}" y2="{ty:.0f}" stroke-width="{r / 6:.1f}"/>'
-        svg += (f'<circle class="ley-dot" cx="{x:.0f}" cy="{y:.0f}" r="{r / 3:.1f}"/>'
-                f'<g class="ley-pin"><circle cx="{tx:.0f}" cy="{ty:.0f}" r="{r:.1f}" stroke-width="{r / 6:.1f}"/>'
+        svg += f'<circle class="ley-dot" cx="{x:.0f}" cy="{y:.0f}" r="{r / 3:.1f}"/>'
+        pins += (f'<g class="ley-pin"><circle cx="{tx:.0f}" cy="{ty:.0f}" r="{r:.1f}" stroke-width="{r / 6:.1f}"/>'
                 f'<text x="{tx:.0f}" y="{ty + r * .36:.0f}" font-size="{r:.0f}">{i}</text></g>')
+    svg += pins
     label = cen + "‖" + ccy
     src = f"leys/{mid}.webp"
     return (f'<figure class="ley-os" id="map-{mid}"><a class="ley-box" href="{src}" target="_blank" rel="noopener" '
@@ -232,7 +239,7 @@ def wales_map(geo):
             x, y = xy(p["lat"], p["lon"])
             svg += f'<circle class="ley-wd" cx="{x:.1f}" cy="{y:.1f}" r="2.6"/>'
         mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2
-        off = {"ingli": (-22, -14), "ridge": (8, 22), "coast": (-6, -22), "four": (16, -16), "elan": (0, 22), "hay": (22, 4), "mon": (0, -22), "pumlumon": (-4, 22)}.get(ln["id"], (0, -20))
+        off = {"ingli": (30, -24), "ridge": (8, 22), "coast": (-34, -16), "four": (16, -16), "elan": (0, 22), "hay": (22, 4), "mon": (0, -22), "pumlumon": (-4, 22)}.get(ln["id"], (0, -20))
         href = f"#map-{ln['id']}" if ln["id"] in DATA["maps"] else f"#sites-{ln['id']}"
         svg += (f'<a href="{href}" class="ar-pin"><circle cx="{mx + off[0]:.0f}" cy="{my + off[1]:.0f}" r="12"/>'
                 f'<text x="{mx + off[0]:.0f}" y="{my + off[1] + 5:.0f}">{i}</text><title>{_e(ln["en"])}</title></a>')
@@ -249,11 +256,11 @@ def figs(geo):
     out = {"wales-map": wales_map(geo)}
     caps = {
         "ingli": ("The Carn Ingli line on the Ordnance Survey map: from the cromlech at Colston, over the cairns of Carn Briw, Carn Llwyd and Carn Ingli, past the pilgrims’ cross at Nevern to the cairn at Penrallt yr Esgob.",
-                  "Llinell Carn Ingli ar fap yr Arolwg Ordnans: o’r gromlech yng Ngholston, dros garneddau Carn Briw, Carn Llwyd a Charn Ingli, heibio i groes y pererinion yn Nanhyfer at y garnedd ym Mhenrallt yr Esgob."),
+                  "Llinell Carn Ingli ar fap yr Arolwg Ordnans: o’r gromlech yn Colston, dros garneddau Carn Briw, Carn Llwyd a Charn Ingli, heibio i groes y pererinion yn Nanhyfer at y garnedd ym Mhenrallt yr Esgob."),
         "ingli-near": ("Closer: Carn Ingli above Newport, its ‘Cairns’ and ‘Circles’ marked on the 1920s map, and the line running on down to the pilgrims’ cross and the camp at Tre-fach.",
                        "Yn nes: Carn Ingli uwchben Trefdraeth, a’i ‘Cairns’ a’i ‘Circles’ ar fap y 1920au, a’r llinell yn rhedeg i lawr at groes y pererinion a’r gwersyll yn Nhre-fach."),
         "ridge": ("The Preseli line: from the castle mound at Hayscastle, through the camp at Sealyham and the cromlech at Colston, along the high ridge over Foel Cwmcerwyn and Carn Menyn, to Crymych.",
-                  "Llinell y Preseli: o domen castell Cas-lai, drwy’r gwersyll yn Sealyham a’r gromlech yng Ngholston, ar hyd y grib uchel dros Foel Cwmcerwyn a Charn Menyn, i Grymych."),
+                  "Llinell y Preseli: o domen castell Cas-lai, drwy’r gwersyll yn Sealyham a’r gromlech yn Colston, ar hyd y grib uchel dros Foel Cwmcerwyn a Charn Menyn, i Grymych."),
         "ridge-near": ("Closer: the line runs along the top of Mynydd Preseli, from the cairns on Foel Cwmcerwyn, the highest point of the hills, to Carn Menyn, the crag of the bluestones.",
                        "Yn nes: mae’r llinell yn rhedeg ar hyd pen Mynydd Preseli, o’r carneddau ar Foel Cwmcerwyn, man uchaf y mynydd, i Garn Menyn, craig y cerrig gleision."),
         "coast": ("The Pencaer line: from the fort of Garn Fechan, past four cromlechi and two standing stones, almost due east to Carreg Coetan Arthur at Newport.",
@@ -271,7 +278,7 @@ def figs(geo):
         "mon-near": ("Closer: the cairns above Cras and Foel Dduarth, and Cefn Maen Amor, where a cairn, a stone circle and Maen Penddu stand together on the line.",
                      "Yn nes: y carneddau uwchlaw Cras a Foel Dduarth, a Chefn Maen Amor, lle saif carnedd, cylch cerrig a Maen Penddu gyda’i gilydd ar y llinell."),
         "hay": ("The Hay line: from the castle mound by St Mary’s church at Hay, south over the cairns of Mynydd Llangors and Cefn Moel to the cairns of Mynydd Llangynidr.",
-                "Llinell y Gelli: o domen y castell ger eglwys y Santes Fair yn y Gelli, tua’r de dros garneddau Mynydd Llangors a Chefn Moel i garneddau Mynydd Llangynidr."),
+                "Llinell y Gelli: o domen y castell ger eglwys y Santes Fair yn y Gelli, tua’r de dros garneddau Mynydd Llan-gors a Chefn Moel i garneddau Mynydd Llangynidr."),
         "four": ("Watkins’s own ley of 1921 from the Four Stones near Walton, in red, and the Elan and Radnor line, in gold, crossing it at Bryn y Maen.",
                  "Ley Watkins ei hun o 1921 o’r Pedwar Maen ger Walton, mewn coch, a llinell Elan a Maesyfed, mewn aur, yn ei chroesi ym Mryn y Maen."),
     }
@@ -311,7 +318,7 @@ FIGS = {
                         "The rocks and stone walls of the top of Carn Ingli",
                         "Creigiau a muriau cerrig pen Carn Ingli", 3872, 2592),
     "pilgrims": _f("Pilgrims' cross, Nevern - geograph.org.uk - 204779.jpg", "ceridwen", _BYSA2,
-                   "The pilgrims’ cross cut into the rock beside the old path into Nevern, where coins are still pushed into the cracks",
+                   "The pilgrims’ cross carved into the rock beside the old path into Nevern, where coins are still pushed into the cracks",
                    "Croes y pererinion wedi’i cherfio yn y graig ger yr hen lwybr i Nanhyfer, lle mae ceiniogau’n dal i gael eu gwthio i’r holltau", 640, 480),
     "goldenroad": _f("On the 'Golden Road' across Mynydd Preseli - geograph.org.uk - 301096.jpg", "Gordon Hatton", _BYSA2,
                      "On the Golden Road, the old way along the top of Mynydd Preseli",
@@ -369,7 +376,7 @@ FIGS = {
                        "Carreg Arthur ar Fryn Dorstone, lle mae llinell Piper o 1882 yn gorffen, ac a gafodd Watkins ar ddwy o’i leys", 6000, 3125),
 }
 
-STORY = dict(id="leys", era="ancient", art="dolmen", mins=30, top="carningli",
+STORY = dict(id="leys", era="britons", art="dolmen", mins=30, top="carningli",
   people=["brynach", "edward-lhuyd"],
   places=["pentreifan", "nanhyfer", "brynceliddu", "carregsamson"],
   events=["The bluestones of Preseli", "Bryn Celli Ddu"],
@@ -378,7 +385,7 @@ STORY = dict(id="leys", era="ancient", art="dolmen", mins=30, top="carningli",
          ("story-christianity.html", "The coming of Christianity to Britain", "Dyfodiad Cristnogaeth i Brydain"),
          ("event-the-bluestones-of-preseli.html", "The bluestones of Preseli", "Cerrig gleision y Preseli"),
          ("place-nanhyfer.html", "Nevern and the cross of Brynach", "Nanhyfer a chroes Brynach"),
-         ("placenames.html", "The place-name decoder: what carn, crug and maen mean", "Datgodiwr enwau lleoedd: ystyr carn, crug a maen"),
+         ("index.html#language", "The place-name decoder: what carn, crug and maen mean", "Datgodiwr enwau lleoedd: ystyr carn, crug a maen"),
          ("map.html", "The map of historic Wales", "Map Cymru hanesyddol")],
   en="Lines across the land: the ley lines and cairns of Wales",
   cy="Llinellau ar draws y tir: llinellau ley a charneddau Cymru",
@@ -462,7 +469,7 @@ CITES = dict([
         url="https://pembrokeshirecoast.wales/about-the-national-park/culture-and-heritage/land-of-legends/newport-and-carn-ingli", lang="en")),
     ("ley-pilgrims", dict(short=("Geograph: the pilgrims’ cross", "Geograph: croes y pererinion"), t="Pilgrims’ cross, Nevern",
         by=("ceridwen, Geograph", "ceridwen, Geograph"),
-        note=("The cross cut in the rock on the Pilgrims’ Way footpath from Newport into Nevern; coins are still pushed into its crevices.",
+        note=("The cross carved in the rock on the Pilgrims’ Way footpath from Newport into Nevern; coins are still pushed into its crevices.",
               "Y groes a gerfiwyd yn y graig ar lwybr y Pererinion o Drefdraeth i Nanhyfer; mae ceiniogau’n dal i gael eu gwthio i’w holltau."),
         url="https://commons.wikimedia.org/wiki/File:Pilgrims%27_cross,_Nevern_-_geograph.org.uk_-_204779.jpg", lang="en")),
     _wp("ley-pumlumon", "Plynlimon", "Pumlumon", "Pumlumon",
