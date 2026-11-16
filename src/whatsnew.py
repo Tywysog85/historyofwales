@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "William Morgan, John Dee and the Welsh Renaissance", "William Morgan, John Dee a Dadeni Cymru",
+     "Ten more people of Tudor Wales now have full pages with sources beside every claim: Bishop William Morgan and the Welsh Bible of 1588, Edmwnd Prys and his psalms, the grammarians Gruffydd Robert and Siôn Dafydd Rhys, Humphrey Llwyd and the first map of Wales, Dr John Dee, Catrin of Berain the Mother of Wales, Twm Siôn Cati, Saint Richard Gwyn and Sir Hugh Myddelton, who gave London its water.",
+     "Mae gan ddeg arall o bobl Cymru’r Tuduriaid dudalennau llawn bellach, gyda ffynonellau wrth bob honiad: yr Esgob William Morgan a Beibl Cymraeg 1588, Edmwnd Prys a’i salmau, y gramadegwyr Gruffydd Robert a Siôn Dafydd Rhys, Humphrey Llwyd a’r map cyntaf o Gymru, Dr John Dee, Catrin o Ferain, Mam Cymru, Twm Siôn Cati, Sant Rhisiart Gwyn a Syr Hugh Myddelton, a roddodd ei ddŵr i Lundain.",
+     "person-william-morgan.html"),
     ("2026-11-16", "Rhys ap Thomas, Blanche Parry and the first Welsh New Testament", "Rhys ap Thomas, Blanche Parry a’r Testament Newydd Cymraeg cyntaf",
      "Ten people of Tudor Wales now have full pages with sources beside every claim: Sir Rhys ap Thomas, Henry Tudor, Richard Amerike, the poet Tudur Aled, the soldier and chronicler Elis Gruffydd, Sir John Price and the first Welsh book, Blanche Parry who rocked Elizabeth’s cradle, Robert Recorde and the equals sign, and William Salesbury and Bishop Richard Davies, who gave Wales its New Testament in 1567.",
      "Mae gan ddeg o bobl Cymru’r Tuduriaid dudalennau llawn bellach, gyda ffynonellau wrth bob honiad: Syr Rhys ap Thomas, Harri Tudur, Richard Amerike, y bardd Tudur Aled, y milwr a’r croniclwr Elis Gruffydd, Syr John Price a’r llyfr Cymraeg cyntaf, Blanche Parry a siglodd grud Elisabeth, Robert Recorde a’r hafalnod, a William Salesbury a’r Esgob Richard Davies, a roddodd ei Destament Newydd i Gymru yn 1567.",
