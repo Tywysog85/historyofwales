@@ -68,7 +68,7 @@ def check(path):
 
 if __name__ == "__main__":
     total = 0
-    for f in sorted(glob.glob(os.path.join(ROOT, "*.html"))):
+    for f in sorted(glob.glob(os.path.join(ROOT, "en" if ROOT == SITE else "", "**", "*.html"), recursive=True)):
         hits = check(f)
         if hits:
             print(f"== {os.path.relpath(f, SITE)}")

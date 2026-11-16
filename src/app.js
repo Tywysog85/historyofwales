@@ -1,4 +1,5 @@
 (function () {
+var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* old page name -> its address (src/routes.py) */
   var D = DATA, ERAS = D.ERAS, EVENTS = D.EVENTS, PLACES = D.PLACES, PEOPLE = D.PEOPLE, MAPC = D.MAPC;
   var WIKI = "https://en.wikipedia.org/wiki/";
   var lang = document.documentElement.classList.contains("cy") ? "cy" : "en";  /* each page is one language: /cy/ pages are Welsh */
@@ -501,11 +502,11 @@
   function goTo(el, block) { if (el) el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: block || "start" }); }
   document.addEventListener("click", function (ev) {
     var o = ev.target.closest("[data-open]"); if (o) { openChapter(o.dataset.open); return; }
-    var j = ev.target.closest("[data-jump]"); if (j) { var id = j.dataset.jump; if (!HAS_TL) { location.href = "timeline.html#era-" + id; return; } closeChapter(); goTo($("#era-" + id)); return; }
+    var j = ev.target.closest("[data-jump]"); if (j) { var id = j.dataset.jump; if (!HAS_TL) { location.href = hcGo("timeline.html#era-" + id); return; } closeChapter(); goTo($("#era-" + id)); return; }
     if (ev.target.closest("[data-close]") && (ev.target.dataset.close || ev.target.closest(".close"))) closeChapter();
-    var m = ev.target.closest("[data-map]"); if (m) { if (!HAS_MAP) { if (openTlMap(m)) return; location.href = "map.html#lle-" + m.dataset.map; return; } setMode("sites"); selectPlace(m.dataset.map); goTo($("#map")); }
+    var m = ev.target.closest("[data-map]"); if (m) { if (!HAS_MAP) { if (openTlMap(m)) return; location.href = hcGo("map.html#lle-" + m.dataset.map); return; } setMode("sites"); selectPlace(m.dataset.map); goTo($("#map")); }
     if (ev.target.closest("[data-tlm-x]") || ev.target.id === "tl-map") { var dl = $("#tl-map"); if (dl && dl.open) dl.close(); }
-    var t = ev.target.closest("[data-tl]"); if (t) { if (!HAS_TL) { location.href = "timeline.html#ev-" + t.dataset.tl; return; } if (tlEra !== "all") setTlEra("all"); goTo($("#ev-" + t.dataset.tl), "center"); }
+    var t = ev.target.closest("[data-tl]"); if (t) { if (!HAS_TL) { location.href = hcGo("timeline.html#ev-" + t.dataset.tl); return; } if (tlEra !== "all") setTlEra("all"); goTo($("#ev-" + t.dataset.tl), "center"); }
     var c = ev.target.closest("[data-copy]"); if (c) copyLink(c);
   });
   function copyLink(btn) {
@@ -522,12 +523,12 @@
     }
   });
   function route() {
-    if (HERO && !HAS_MAP && /^#lle-/.test(location.hash)) { location.replace("map.html" + location.hash); return; }
-    if (HERO && /[?&]field=/.test(location.search)) { location.replace("people.html" + location.search); return; }
+    if (HERO && !HAS_MAP && /^#lle-/.test(location.hash)) { location.replace(hcGo("map.html" + location.hash)); return; }
+    if (HERO && /[?&]field=/.test(location.search)) { location.replace(hcGo("people.html" + location.search)); return; }
     if (HAS_MAP && /^#(kingdoms|teyrnasoedd)$/.test(location.hash)) { setMode("kg"); }
     var m = /^#pennod-(\w+)/.exec(location.hash); if (m && ERA[m[1]]) { openChapter(m[1], false); return; }
     closeChapter();
-    if (HERO && /^#(quiz|game)$/.test(location.hash)) { location.replace("quiz.html" + location.hash); return; }
+    if (HERO && /^#(quiz|game)$/.test(location.hash)) { location.replace(hcGo("quiz.html" + location.hash)); return; }
     var q = /^#(ev-\d+|era-(\w+))$/.exec(location.hash);
     if (q && HAS_TL) { if (q[2] && ERA[q[2]]) { setTlEra(q[2]); } else if (tlEra !== "all") setTlEra("all"); setTimeout(function () { if (q[2]) window.scrollTo(0, 0); else goTo(document.getElementById(q[1]), "center"); }, 60); }
     var p = /^#lle-([\w-]+)/.exec(location.hash); if (p && PLACE[p[1]]) { setMode("sites"); selectPlace(p[1]); setTimeout(function () { goTo($("#map")); }, 50); }
@@ -1273,7 +1274,7 @@
       box.innerHTML = '<p class="eyebrow">' + T("Final score", "Sgôr terfynol") + '</p><p class="q-score">' + s + '/15</p><h3>' + msg + '</h3><div class="game-row"><button type="button" class="btn solid" id="g-again">' + T("Play again", "Chwarae eto") + '</button><button type="button" class="btn" id="g-share">' + T("Copy my score", "Copïo fy sgôr") + "</button></div>";
       $("#g-again").onclick = function () { newGame(); var f = $("#game-box .g-card"); if (f) f.focus(); };
       $("#g-share").onclick = function () {
-        var b = this, txt = T("I scored " + s + "/15 in the Timeline challenge on History of Wales. Can you beat me? ", "Sgoriais " + s + "/15 yn Her y llinell amser ar Hanes Cymru. Allwch chi wneud yn well? ") + "https://historyofwales.cymru/quiz.html#game";
+        var b = this, txt = T("I scored " + s + "/15 in the Timeline challenge on History of Wales. Can you beat me? ", "Sgoriais " + s + "/15 yn Her y llinell amser ar Hanes Cymru. Allwch chi wneud yn well? ") + "https://historyofwales.cymru" + (window.hcRoute ? window.hcRoute("quiz.html#game") : "/");
         try { navigator.clipboard.writeText(txt).then(function () { b.textContent = T("Copied", "Wedi copïo"); }, function () { b.textContent = txt; }); } catch (e) { b.textContent = txt; }
       };
       return;

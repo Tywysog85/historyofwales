@@ -19,7 +19,7 @@ UA = "HistoryOfWalesSiteBuilder/1.0 (https://historyofwales.cymru; static site b
 
 def wanted():
     names = set()
-    for f in glob.glob(os.path.join(ROOT, "_site", "*.html")) + glob.glob(os.path.join(ROOT, "_site", "*.js")) + glob.glob(os.path.join(ROOT, "_site", "*.json")):
+    for f in glob.glob(os.path.join(ROOT, "_site", "**", "*.html"), recursive=True) + glob.glob(os.path.join(ROOT, "_site", "*.js")) + glob.glob(os.path.join(ROOT, "_site", "*.json")):
         for m in re.finditer(r"commons\.wikimedia\.org/wiki/Special:FilePath/([^\"'?\s<>]+)", open(f, encoding="utf-8").read()):
             names.add(urllib.parse.unquote(m.group(1)))
     return sorted(names)

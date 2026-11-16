@@ -47,7 +47,7 @@
       h += '<ol class="g-rows">' + rows + "</ol>";
       if (st.done) {
         var jj = HC() ? HC().load() : { d: {} }, squares = st.g.map(function (g) { return grade(g)[1]; }).join("");
-        var share = T("History of Wales daily challenge #", "Her y dydd Hanes Cymru #") + (dayN + 1) + " · " + (st.win ? st.g.length : "X") + "/" + MAX + "\n" + squares + "\nhttps://historyofwales.cymru/daily.html";
+        var share = T("History of Wales daily challenge #", "Her y dydd Hanes Cymru #") + (dayN + 1) + " · " + (st.win ? st.g.length : "X") + "/" + MAX + "\n" + squares + "\nhttps://historyofwales.cymru" + (window.hcRoute ? window.hcRoute("daily.html") : "/");
         h += '<div class="g-result"><p class="eyebrow">' + (st.win ? T("You got it", "Fe’i cawsoch") : T("The answer", "Yr ateb")) + '</p><p class="g-big">' + ANS + '</p><p class="g-ctx"><b>' + esc(T(ev[2], ev[3])) + ".</b> " + esc(T(ev[5], ev[6])) + "</p>" +
           '<div class="g-stats"><div><b>' + (jj.d.streak || 0) + "</b><span>" + T("Day streak", "Rhediad") + "</span></div><div><b>" + (jj.d.best || 0) + "</b><span>" + T("Best streak", "Rhediad gorau") + "</span></div><div><b>" + (jj.d.wins || 0) + "/" + (jj.d.played || 0) + "</b><span>" + T("Solved", "Datryswyd") + "</span></div></div>" +
           '<p class="g-share">' + esc(share) + '</p><div class="g-row"><button type="button" class="btn solid" id="d-share">' + T("Copy my result", "Copïo fy nghanlyniad") + '</button><a class="btn" href="timeline.html#ev-' + ev[7] + '">' + T("See it on the timeline", "Gweld ar y llinell amser") + ' →</a></div><p class="g-note">' + T("A new challenge appears at midnight. Come back tomorrow to keep your streak.", "Daw her newydd am hanner nos. Dewch yn ôl yfory i gadw’ch rhediad.") + "</p></div>";
@@ -78,7 +78,7 @@
         root.innerHTML = '<p class="eyebrow">' + T("Final score", "Sgôr terfynol") + '</p><p class="g-big">' + s + "<small style=\"font-size:.35em;color:var(--muted)\"> / 500</small></p><h2>" + msg + '</h2><div class="g-row"><button type="button" class="btn solid" id="m-again">' + T("Play again", "Chwarae eto") + '</button><button type="button" class="btn" id="m-share">' + T("Copy my score", "Copïo fy sgôr") + "</button></div>";
         if (s >= 300 && HC()) HC().flag("map300");
         $("#m-again").onclick = function () { newGame(); render(); };
-        var b = $("#m-share"); b.onclick = function () { copy(b, T("I scored " + s + "/500 in Where in Wales? on History of Wales. Can you beat me? ", "Sgoriais " + s + "/500 yn Ble yng Nghymru? ar Hanes Cymru. Allwch chi wneud yn well? ") + "https://historyofwales.cymru/map-game.html"); };
+        var b = $("#m-share"); b.onclick = function () { copy(b, T("I scored " + s + "/500 in Where in Wales? on History of Wales. Can you beat me? ", "Sgoriais " + s + "/500 yn Ble yng Nghymru? ar Hanes Cymru. Allwch chi wneud yn well? ") + "https://historyofwales.cymru" + (window.hcRoute ? window.hcRoute("map-game.html") : "/")); };
         return;
       }
       var q = G.qs[G.r], done = G.guess != null, xy = proj(q[2], q[3]);
@@ -192,7 +192,7 @@
     render = function () {
       if (H.i >= P.HQ.length) {
         var best = null, bn = -1; Object.keys(P.HEROES).forEach(function (k) { var n = H.tally[k] || 0; if (n > bn) { bn = n; best = k; } });
-        var h = P.HEROES[best], share = T("I am " + h[4] + " (“" + h[0] + "”) on History of Wales. Which figure from Welsh history are you? ", "Fi yw " + h[5] + " (“" + h[1] + "”) ar Hanes Cymru. Pa ffigwr o hanes Cymru ydych chi? ") + "https://historyofwales.cymru/hero.html";
+        var h = P.HEROES[best], share = T("I am " + h[4] + " (“" + h[0] + "”) on History of Wales. Which figure from Welsh history are you? ", "Fi yw " + h[5] + " (“" + h[1] + "”) ar Hanes Cymru. Pa ffigwr o hanes Cymru ydych chi? ") + "https://historyofwales.cymru" + (window.hcRoute ? window.hcRoute("hero.html") : "/");
         root.innerHTML = '<div class="g-hero-card"><p class="eyebrow">' + T("You are", "Chi yw") + "</p><h2>" + esc(T(h[4], h[5])) + '</h2><p class="who">' + esc(T(h[0], h[1])) + " · " + esc(h[6]) + '</p><p class="g-ctx">' + esc(T(h[2], h[3])) + '</p></div><div class="g-row"><a class="btn solid" href="person-' + best + '.html">' + T("Read their story", "Darllen eu stori") + ' →</a><button type="button" class="btn" id="h-share">' + T("Copy to share", "Copïo i’w rannu") + '</button><button type="button" class="btn" id="h-again">' + T("Start again", "Dechrau eto") + "</button></div>";
         var b = $("#h-share"); b.onclick = function () { copy(b, share); };
         $("#h-again").onclick = function () { H = { i: 0, tally: {} }; render(); };

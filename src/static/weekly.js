@@ -158,7 +158,7 @@
     }).join("") + "</ol></div>";
   }
   function share(w, st, btn) {
-    var url = location.origin + location.pathname.replace(/[^\/]*$/, "") + "weekly-quiz.html";
+    var url = location.origin + (window.hcRoute ? window.hcRoute("weekly-quiz.html") : "/weekly-quiz.html");
     var txt = T("History of Wales weekly quiz, week ", "Cwis yr wythnos Hanes Cymru, wythnos ") + w.n + ": " + st.score + "/10 " + T("in ", "mewn ") + clock(st.secs) + "\n" + squares(w, st.ans) + "\n";
     if (navigator.share) { navigator.share({ text: txt, url: url }).catch(function () {}); return; }
     try { navigator.clipboard.writeText(txt + url).then(function () { var o = btn.textContent; btn.textContent = T("Copied, ready to paste", "Wedi copïo, yn barod i’w ludo"); setTimeout(function () { btn.textContent = o; }, 2200); }); } catch (e) {}

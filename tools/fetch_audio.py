@@ -54,7 +54,7 @@ def wanted():
     import cymraeg as CYM
     import data as D
     texts = set()
-    for f in glob.glob(os.path.join(ROOT, "_site", "*.html")):
+    for f in glob.glob(os.path.join(ROOT, "_site", "**", "*.html"), recursive=True):
         for m in re.finditer(r'data-hear="([^"]+)"', open(f, encoding="utf-8").read()):
             texts.add(html.unescape(m.group(1)))
     texts.update(w[1] for w in CYM.WORDS)
