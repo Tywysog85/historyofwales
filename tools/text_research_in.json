@@ -1,13 +1,61 @@
 {
  "branch": "",
- "out": "_research/text/dafydd9",
+ "out": "_research/text/mj3",
  "items": [
   {
-   "key": "svg",
+   "key": "segrave2",
+   "urls": [
+    "https://web.archive.org/web/2015/http://vlib.iue.it/carrie/documents/jjcrump/photofra.html",
+    "https://discovery.nationalarchives.gov.uk/details/r/C12205887"
+   ],
+   "wiki": "William de Braose (died 1230)",
+   "chars": 20000
+  },
+  {
+   "key": "troelus2",
    "raw": [
-    "https://commons.wikimedia.org/wiki/Special:FilePath/Llofnod%20Dafydd%20ap%20Gwilym.svg",
-    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|size|url&format=json&titles=File%3ALlofnod%20Dafydd%20ap%20Gwilym.svg%7CFile%3AYr%20Haf.gif%7CFile%3AHendregadredd%20Manuscript-small.jpg"
+    "https://www.library.wales/fileadmin/fileadmin/docs_gwefan/amdanom_ni/cylchgrawn_llgc/cgr_erth_XXXVII_rhif2_2019_1.pdf"
+   ],
+   "urls": [
+    "https://archives.library.wales/index.php/interliwt-troilus-cresida"
    ]
+  },
+  {
+   "key": "ystorie2",
+   "urls": [
+    "https://archivestest.library.wales/index.php/ystorie-kymru",
+    "https://archives.library.wales/index.php/ystorie-kymru"
+   ]
+  },
+  {
+   "key": "bidiau2",
+   "urls": [
+    "https://www.maryjones.us/ctexts/h05w.html",
+    "https://www.maryjones.us/ctexts/h05.html",
+    "https://codecs.vanhamel.nl/Englynion_y_misoedd"
+   ],
+   "chars": 20000
+  },
+  {
+   "key": "charlemagne",
+   "urls": [
+    "https://www.maryjones.us/ctexts/charlemagne-turpin.html",
+    "https://www.maryjones.us/ctexts/charlemagne-otuel.html",
+    "https://www.maryjones.us/ctexts/charlemagne-roland.html",
+    "https://www.maryjones.us/ctexts/charlemagne2.html",
+    "https://www.maryjones.us/ctexts/seven.html",
+    "https://www.maryjones.us/ctexts/presterjohn.html"
+   ],
+   "wiki": "Song of Roland",
+   "chars": 12000
+  },
+  {
+   "key": "mjwelsh",
+   "urls": [
+    "https://www.maryjones.us/ctexts/elaeth_index.html"
+   ],
+   "wiki": "Celtic Literature Collective"
   }
- ]
+ ],
+ "wiki_chars": 8000
 }

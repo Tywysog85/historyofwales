@@ -1046,6 +1046,8 @@ from legend_rich import CITES as _LGRICH  # noqa: E402  (the fuller legend pages
 S.update(_LGRICH)
 from realm_rich import CITES as _RMRICH  # noqa: E402  (the fuller kingdom pages, src/realm_rich.py)
 S.update(_RMRICH)
+from welshtexts import CITES as _WTEXTS  # noqa: E402  (the old Welsh texts, src/welshtexts_*.py)
+S.update(_WTEXTS)
 
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
 

@@ -96,6 +96,9 @@ import slate as SLT  # noqa: E402  (How Welsh Slate Roofed the World: its readin
 REF.REFS.update(SLT.REFS)
 import oldbooks as OB  # noqa: E402  (the old books of Wales: a page for every book, book-<id>.html)
 REF2.PAGES.update(OB.REFS)
+import welshtexts as WT  # noqa: E402  (the old Welsh texts: texts.html and a page for every text that had none, text-<id>.html)
+REF2.PAGES.update(WT.REFS)
+REF2.PAGES.setdefault("texts", REF2.PAGES.get("books"))
 REF2.PAGES.update(AG12.refs(REF2))  # reading lists for the twelve ages (src/ages12.py)
 import event_long as EVL  # noqa: E402  (the fuller event pages: src/event_long.py)
 EVL.check(D.EVENTS)
@@ -1692,7 +1695,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "leys", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "documents", "topic-war", "nest", "rhys"]),
-    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
+    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "texts", "text-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "epynt", "topic-abroad", "topic-sport"]),
@@ -2437,7 +2440,7 @@ def literature_page():
             + f'<style>{LIT_CSS}</style>'
             + section(paras(LT.HUB_EN, LT.HUB_CY) + f'<div class="lit-doors">{"".join(lit_door(d) for d in LT.DOORS)}</div>', top=True)
             + ages
-            + section(f'<div class="pager"><a class="btn" href="triads.html">{bi("The Welsh Triads", "Trioedd Ynys Prydain")} →</a><a class="btn solid" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a></div>'))
+            + section(f'<div class="pager"><a class="btn" href="triads.html">{bi("The Welsh Triads", "Trioedd Ynys Prydain")} →</a><a class="btn" href="texts.html">{bi("Every old Welsh text", "Pob hen destun Cymraeg")} →</a><a class="btn solid" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a></div>'))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": "The literature of Wales", "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     return page("literature.html", "The literature of Wales · History of Wales",
                 "Fourteen centuries of Welsh literature: Taliesin and Aneirin, the Poets of the Princes, Dafydd ap Gwilym and the cywyddwyr, cynghanedd, the 1588 Bible, the hymns and the Eisteddfod, in English and Cymraeg.",
@@ -2469,7 +2472,8 @@ def books_page():
                       + f'<p class="l-links"><a class="btn solid" href="manuscripts.html">{bi("Every medieval Welsh manuscript, oldest first", "Pob llawysgrif Gymraeg ganoloesol, yr hynaf yn gyntaf")} →</a> '
                       + f'<a class="btn" href="story-writers.html">{bi("The writers who recorded early Wales", "Yr awduron a gofnododd Gymru gynnar")} →</a> '
                       + f'<a class="btn" href="story-bruts.html">{bi("The Bruts: the chronicles of Wales", "Y Brutiau: croniclau Cymru")} →</a> '
-                      + f'<a class="btn" href="triads.html">{bi("The Welsh Triads", "Trioedd Ynys Prydain")} →</a></p>', top=True)
+                      + f'<a class="btn" href="triads.html">{bi("The Welsh Triads", "Trioedd Ynys Prydain")} →</a> '
+                      + f'<a class="btn" href="texts.html">{bi("Every old Welsh text and poem", "Pob hen destun a cherdd Gymraeg")} →</a></p>', top=True)
             + groups
             + section(prose_bi(LT.WHERE_EN, LT.WHERE_CY) + f'<p class="l-links"><a class="btn" href="place-library.html">{bi("The National Library of Wales", "Llyfrgell Genedlaethol Cymru")} →</a> '
                       f'<a class="btn" href="https://www.library.wales" rel="noopener">{bi("See the manuscripts online", "Gweld y llawysgrifau ar-lein")} ↗</a></p>')
@@ -2515,6 +2519,9 @@ def book_page(i):
                 + (bi("See every page online", "Gweld pob tudalen ar-lein") if hub[4] == "pages" else bi("The library’s record of it", "Cofnod y llyfrgell ohono"))
                 + ' ↗</a> ' + btns)
     btns += f' <a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a>' if b["id"] in OB.MSS.HUB else ""
+    _wp = next((g for g in WT.POEMS if g["book"] == f'book-{b["id"]}'), None)
+    if _wp:  # every poem in this book, named one by one (src/welshtexts_poems.py)
+        btns = f'<a class="btn solid" href="texts.html#poems-{_wp["id"]}">{bi("Every poem in this book", "Pob cerdd yn y llyfr hwn")} →</a> ' + btns
     listen = LSN.page_player("book", b["id"], b["en"], b["cy"], first(b["en_t"]), first(b["cy_t"]), pg["pEn"], pg["pCy"], e)   # nothing until it is recorded
     body = (f'<section class="article"><div class="wrap narrow">{where}{alt}{listen}'
             f'{prose_bi(pg["pEn"], pg["pCy"], "story prose", figs=OB.FIGS)}{lit_fig(b.get("pic2"), "lr-fig")}'
@@ -2528,6 +2535,126 @@ def book_page(i):
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": b["en"], "description": first(b["en_t"]), "inLanguage": ["en", "cy"],
           "about": {"@type": "Book", "name": b["en"], "alternateName": b["cy"]}, "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
     return page(f'book-{b["id"]}.html', f'{b["en"]} · The old books of Wales · History of Wales', first(b["en_t"]), main, era=era, ld=ld, active="literature.html", track=f'book:{b["id"]}')
+
+
+
+# ---------- the old Welsh texts (src/welshtexts.py): texts.html, every early Welsh text named and linked, and a page for each one that had none ----------
+WT_CSS = """
+.wt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,16.5rem),1fr));gap:.7rem;margin:1rem 0 0}
+.wt-item{display:grid;grid-template-columns:3.6rem 1fr;gap:.75rem;align-items:center;padding:.55rem;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-decoration:none;color:inherit}
+.wt-item:hover b{text-decoration:underline}
+.wt-item .th{width:3.6rem;height:3.6rem;border-radius:calc(var(--r) * .6);overflow:hidden;background:var(--line)}
+.wt-item .th img{width:100%;height:100%;object-fit:cover;display:block}
+.wt-item b{display:block;font-family:var(--f-display);font-weight:600;font-size:1.02rem;line-height:1.25}
+.wt-item small{display:block;color:var(--muted);font-style:italic;font-size:.88rem;margin-top:.1rem}
+.wt-intro{max-width:46rem;margin:.2rem 0 0;color:var(--muted)}
+.wt-poems{columns:2 20rem;column-gap:2.4rem;margin:1rem 0 0;padding-left:1.6rem}
+.wt-poems li{break-inside:avoid;margin:0 0 .45rem;padding-left:.2rem}
+.wt-poems li b{font-weight:600}
+.wt-poems li .tr{color:var(--muted)}
+.wt-book{margin:2.2rem 0 0}.wt-book:first-of-type{margin-top:1rem}
+.wt-book h3{font-family:var(--f-display);font-size:1.35rem;margin:0 0 .2rem}
+.wt-stats{display:flex;flex-wrap:wrap;gap:.6rem 2rem;margin:1.2rem 0 0;padding:0;list-style:none}
+.wt-stats li{font-family:var(--f-mono);font-size:.8rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.wt-stats b{display:block;font-family:var(--f-display);font-size:2.2rem;line-height:1.1;color:var(--gold);letter-spacing:0;text-transform:none}
+"""
+style += WT_CSS
+
+
+def wt_href(page_):
+    """'text-x#part' or 'book-y' -> 'text-x.html#part'."""
+    p, _, frag = page_.partition("#")
+    return f"{p}.html" + (f"#{frag}" if frag else "")
+
+
+def wt_group_of(tid):
+    return next((g for g in WT.GROUPS if any(it[2].split("#")[0] == f"text-{tid}" for it in g["items"])), None)
+
+
+def wt_item(en, cy, page_, era):
+    pic = card_pic(wt_href(page_)) or (PX._parse(PX.ERA[era])["small"], "50% 50%")
+    alt = f'<small class="l-en" lang="cy">{e(cy)}</small><small class="l-cy" lang="en">{e(en)}</small>' if en != cy else ""
+    return (f'<a class="wt-item rv" href="{wt_href(page_)}"><span class="th"><img src="{pic[0]}" alt="" loading="lazy" decoding="async" '
+            f'referrerpolicy="no-referrer" style="object-position:{pic[1]}" onerror="this.remove()"></span>'
+            f'<span><b>{bi(en, cy)}</b>{alt}</span></a>')
+
+
+def texts_page():
+    groups_ = "".join(
+        f'<section class="tight" id="{g["id"]}" data-era="{g["era"]}"><div class="wrap"><h2 class="sub-h">{bi(g["en"], g["cy"])}</h2>'
+        + (f'<p class="wt-intro">{bi(g["introEn"], g["introCy"])}</p>' if g.get("introEn") else "")
+        + f'<div class="wt-grid">{"".join(wt_item(en, cy, p, g["era"]) for en, cy, p in g["items"])}</div></div></section>'
+        for g in WT.GROUPS)
+
+    def poem(en, cy, p):
+        t = f'<b lang="cy">{e(cy)}</b>'
+        if p:
+            t = f'<a href="{wt_href(p)}">{t}</a>'
+        return f'<li>{t}<span class="tr l-en" lang="en"> · {e(en)}</span></li>'
+    books = "".join(
+        f'<div class="wt-book" id="poems-{g["id"]}"><h3><a href="{wt_href(g["book"])}">{bi(g["en"], g["cy"])}</a></h3>'
+        f'<p class="wt-intro">{bi(g["introEn"], g["introCy"])}</p><ol class="wt-poems">{"".join(poem(*it) for it in g["items"])}</ol></div>'
+        for g in WT.POEMS)
+    n_items = len({it[2] + it[0] for g in WT.GROUPS for it in g["items"]})
+    n_poems = sum(len(g["items"]) for g in WT.POEMS)
+    stats = (f'<ul class="wt-stats"><li><b>{n_items}</b>{bi("texts named", "testun wedi’u henwi")}</li>'
+             f'<li><b>{n_poems}</b>{bi("single poems and parts of the old books", "cerdd unigol a rhan o’r hen lyfrau")}</li>'
+             f'<li><b>{len(WT.TEXTS)}</b>{bi("new pages", "tudalen newydd")}</li></ul>')
+    jump = ('<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#{g["id"]}">{bi(g["en"], g["cy"])}</a>' for g in WT.GROUPS)
+            + f'<a class="chip" href="#poems">{bi("Every poem of the old books", "Pob cerdd o’r hen lyfrau")}</a></nav>')
+    intro_en = ["Here is every early Welsh text we know of: the oldest words written in Welsh, the poems of the first poets, the great books that kept them, the tales, the triads, the histories, the laws and the letters of the princes. Each one opens its own page, or the page that tells its story.",
+                "Further down, every single poem in the Book of Aneirin, the Book of Taliesin, the Black Book of Carmarthen and the Red Book of Hergest is named one by one, in the order the modern editions print them, with every other text in the Red Book."]
+    intro_cy = ["Dyma bob testun Cymraeg cynnar a wyddom amdano: y geiriau hynaf a ysgrifennwyd yn Gymraeg, cerddi’r beirdd cyntaf, y llyfrau mawr a’u cadwodd, y chwedlau, y trioedd, yr hanesion, y cyfreithiau a llythyrau’r tywysogion. Mae pob un yn agor ei dudalen ei hun, neu’r dudalen sy’n adrodd ei hanes.",
+                "Yn is i lawr, enwir pob cerdd unigol yn Llyfr Aneirin, Llyfr Taliesin, Llyfr Du Caerfyrddin a Llyfr Coch Hergest fesul un, yn y drefn y mae’r golygiadau modern yn eu hargraffu, gyda phob testun arall yn y Llyfr Coch."]
+    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 600–1900", "tua 600–1900",
+                 "The old Welsh texts", "Yr hen destunau Cymraeg",
+                 "Every early Welsh poem, tale, chronicle, law and letter, each with a page: from the Juvencus englynion and the Gododdin to the tales the people of Eryri told Edward Lhuyd.",
+                 "Pob cerdd, chwedl, cronicl, cyfraith a llythyr Cymraeg cynnar, pob un â thudalen: o englynion y Juvencus a’r Gododdin i’r straeon a adroddodd pobl Eryri wrth Edward Lhuyd.", art="book", extra=jump)
+            + section(paras(intro_en, intro_cy) + stats
+                      + f'<p class="l-links"><a class="btn solid" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a> '
+                      + f'<a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a> '
+                      + f'<a class="btn" href="literature.html">{bi("The literature of Wales", "Llenyddiaeth Cymru")} →</a></p>', top=True)
+            + groups_
+            + f'<section class="tight" id="poems"><div class="wrap"><h2 class="sub-h">{bi("Every poem of the old books", "Pob cerdd o’r hen lyfrau")}</h2>'
+            + f'<p class="wt-intro">{bi("The titles in Welsh are the ones the poems are known by; the English beside them is our own. A title in a link opens the page that tells of the poem.", "Y teitlau Cymraeg yw’r rhai y mae’r cerddi’n cael eu hadnabod wrthynt. Mae teitl sy’n ddolen yn agor y dudalen sy’n sôn am y gerdd.")}</p>'
+            + books + '</div></section>'
+            + section(f'<div class="pager"><a class="btn" href="literature.html">← {bi("The literature of Wales", "Llenyddiaeth Cymru")}</a><a class="btn solid" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a></div>'))
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": "The old Welsh texts", "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
+    return page("texts.html", "The old Welsh texts · History of Wales",
+                "Every early Welsh text in one place: the oldest Welsh writing, the poems of Aneirin, Taliesin, Myrddin and Llywarch Hen named one by one, the Mabinogion and the other tales, the triads, the histories, the laws and the letters of the princes.",
+                main, era="medieval", ld=ld, og_type="website", active="literature.html", track="page:texts")
+
+
+def text_page(i):
+    """One old Welsh text that had no page (src/welshtexts_a.py, _b.py, _c.py): its story, its words, its people."""
+    t = WT.TEXTS[i]
+    pg = WT.PAGES[t["id"]]
+    era = t["era"]
+    g = wt_group_of(t["id"])
+    prev_t = WT.TEXTS[i - 1] if i > 0 else None
+    next_t = WT.TEXTS[i + 1] if i + 1 < len(WT.TEXTS) else None
+    crumbs = (f'<a href="index.html">{SITE}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a> / '
+              f'<a href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")}</a>')
+    alt = f'<p class="byline"><span lang="cy">{e(t["cy"])}</span></p>' if t["cy"] != t["en"] else ""
+    where = (f'<p class="byline"><span>{bi("Kept in", "Fe’i cedwir yn")}: {bi(*t["kept"])}</span>'
+             + (f'<span><a href="texts.html#{g["id"]}">{bi(g["en"], g["cy"])}</a></span>' if g and g["en"] != t["en"] else "") + '</p>')
+    ids = list(pg.get("hids", []))
+    listen = LSN.page_player("text", t["id"], t["en"], t["cy"], t["sumEn"], t["sumCy"], pg["pEn"], pg["pCy"], e)   # nothing until it is recorded
+    btns = " ".join(f'<a class="btn" href="{u}">{bi(a, c)} →</a>' for u, a, c in pg.get("links", []))
+    btns += f' <a class="btn solid" href="texts.html">{bi("Every old Welsh text", "Pob hen destun Cymraeg")} →</a>'
+    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}{listen}'
+            f'<div class="story prose l-en" lang="en">{prose(pg["pEn"], figs=WT.FIGS, hids=ids)}</div>'
+            f'<div class="story prose l-cy" lang="cy">{prose(pg["pCy"], figs=WT.FIGS, hids=ids, cy=True)}</div>'
+            f'<p class="l-links">{btns}</p></div></section>')
+    ppl = "".join(lit_person_chip(s) for s in pg.get("people", []))
+    who = section(f'<div class="ar-circle"><div class="ppl">{ppl}</div></div>', "People of the text", "Pobl y testun") if ppl else ""
+    pager = ((f'<a class="btn" href="text-{prev_t["id"]}.html">← {bi(prev_t["en"], prev_t["cy"])}</a>' if prev_t else f'<a class="btn" href="texts.html">← {bi("The old Welsh texts", "Yr hen destunau Cymraeg")}</a>')
+             + (f'<a class="btn solid" href="text-{next_t["id"]}.html">{bi(next_t["en"], next_t["cy"])} →</a>' if next_t else f'<a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a>'))
+    main = (hero(era, crumbs, "book", t["date"], t["dateCy"], t["en"], t["cy"], t["sumEn"], t["sumCy"], art="book")
+            + body + who + section(f'<div class="pager">{pager}</div>'))
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": t["en"], "description": t["sumEn"], "inLanguage": ["en", "cy"],
+          "about": {"@type": "CreativeWork", "name": t["en"], "alternateName": t["cy"]}, "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
+    return page(f'text-{t["id"]}.html', f'{t["en"]} · The old Welsh texts · History of Wales', t["sumEn"], main, era=era, ld=ld, active="literature.html", track=f'text:{t["id"]}')
 
 
 MS_CSS = """
@@ -5393,6 +5520,15 @@ def main():
     pages["manuscripts.html"] = manuscripts_page()
     for i, (b, _g) in enumerate(ALL_BOOKS):
         pages[f'book-{b["id"]}.html'] = book_page(i)
+    for _t in WT.TEXTS:  # each new text page shows its own picture, or the picture of the page it is part of
+        _ref = PX.for_page(_t["pic"]) if _t["pic"].endswith(".html") else _t["pic"]
+        if not _ref:
+            raise SystemExit(f"text-{_t['id']}: no picture for {_t['pic']} (src/welshtexts_*.py pic=)")
+        PX.PAGE.setdefault(f'text-{_t["id"]}.html', _ref)
+    PX.PAGE.setdefault("texts.html", "g:trea-red-book")
+    pages["texts.html"] = texts_page()
+    for i in range(len(WT.TEXTS)):
+        pages[f'text-{WT.TEXTS[i]["id"]}.html'] = text_page(i)
     pages["books-and-authors.html"] = bookshelf_page()
     pages["further-reading.html"] = reading_page()     # the home page's Show all buttons open these two
     pages["online-sources.html"] = online_page()
