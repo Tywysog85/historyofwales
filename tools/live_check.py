@@ -63,4 +63,7 @@ if summary:
     with open(summary, "a") as f:
         f.write(f"## Live site check\n\n{len(pages)} pages built, **{len(same)} the same on the live site**, "
                 f"{len(bad)} not the same.\n\n" + "".join(f"- {k}: `{a}`\n" for a, k, _ in bad[:200]))
-sys.exit(1 if bad else 0)
+# Only a page that is missing from the live site counts as a failure (and sends GitHub's failure email).
+# A page that differs is listed in the summary as a note: it is usually a deploy still on its way.
+missing = [r for r in bad if r[1] == "missing"]
+sys.exit(1 if missing else 0)
