@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Places of the Tudor age", "Lleoedd oes y Tuduriaid",
+     "Fuller pages on nine places of the Tudor age: Penmynydd, home of the Tudors, Mill Bay near Dale, where Harri Tudur landed in 1485, Raglan, Tŷ Mawr Wybrnant and Llanrhaeadr-ym-Mochnant of William Morgan’s Bible, Llanfaches of the first Independent church in Wales, Plas Mawr, St Fagans and Erddig, with sources.",
+     "Tudalennau llawnach ar naw lle o oes y Tuduriaid: Penmynydd, cartref y Tuduriaid, Mill Bay ger Dale, lle glaniodd Harri Tudur yn 1485, Rhaglan, Tŷ Mawr Wybrnant a Llanrhaeadr-ym-Mochnant Beibl William Morgan, Llanfaches yr eglwys Annibynnol gyntaf yng Nghymru, Plas Mawr, Sain Ffagan ac Erddig, gyda ffynonellau.",
+     "place-penmynydd.html"),
     ("2026-11-16", "Places of Glyndŵr’s Wales, part two", "Lleoedd Cymru Glyndŵr, rhan dau",
      "Fuller pages on six more places of Owain Glyndŵr’s age: Sycharth, his court praised by Iolo Goch, the field of Bryn Glas at Pilleth, Pennal of the Pennal Letter, Llandovery, where Llywelyn ap Gruffudd Fychan gave his life, Chirk and Tretower, with sources.",
      "Tudalennau llawnach ar chwe lle arall o oes Owain Glyndŵr: Sycharth, ei lys a ganmolwyd gan Iolo Goch, maes Bryn Glas ym Mhyllalai, Pennal y Llythyr, Llanymddyfri, lle rhoddodd Llywelyn ap Gruffudd Fychan ei fywyd, y Waun a Thre-tŵr, gyda ffynonellau.",
