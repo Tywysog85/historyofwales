@@ -293,13 +293,7 @@ function build(K) {
   const sightClear = (x, z, m) => SIGHT.every((Ln) => lineDist(Ln, x, z) > m) && Object.values(STOPS).every(([[sx, sz]]) => Math.hypot(x - sx, z - sz) > 14);
   const free = (x, z) => sdP(x, z) > 40 && Math.hypot(x - MC.x, z - MC.z) > 32 && roadD(x, z) > 7 && trackD(x, z) > 5 && riverD(x, z) > 18;
   HOUSES.filter(([x, z]) => free(x, z) && sightClear(x, z, 12) && paleD(x, z) > 8).forEach(([x, z, a]) => {
-    const gy = G(x, z), w = 7 + R() * 3;
-    block(w, 2.2, 4.6, M.daub, x, gy + .9, z, a);
-    for (let k = -1; k <= 1; k += 2) bblock(.22, 2.0, .22, M.oak, x + Math.cos(a) * k * w / 2, gy + 1.0, z - Math.sin(a) * k * w / 2, a);
-    roof(x, z, w, 4.6, gy + 1.9, 2.5, M.thatch, a, .5, M.daub, .4);
-    bblock(.9, 1.6, .1, M.darkwood, x + Math.sin(a) * 2.32, gy + .8, z + Math.cos(a) * 2.32, a);
-    posts.push([x, z, 3.3]);
-    if (!K.small && R() < .5) smoke(x, gy + 4.6, z, 3);
+    K.cottage(x, z, a, { w: 7 + R() * 3, d: 4.6, h: 2.0, rh: 2.5, mat: M.daub, posts: true, smoke: .5 });   // you can walk in: a hearth, a bed, a bench
   });
 
   // ----- the river Dee -----

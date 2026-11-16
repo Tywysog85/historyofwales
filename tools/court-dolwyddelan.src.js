@@ -105,6 +105,7 @@ function floor(x, z, ground) {
   const [s, t] = loc(x, z);
   // in the keep: the great room and the passage through the wall to it; the wall-walks on the east and west walls
   if (s > KP.s0 && s < KP.s1 && t > KP.t0 && t < KP.t1) {
+    if (s < KP.s0 + KP.T + .1 && Math.abs(t - DOOR_T) < .75) return P + KP.up;   // the doorway through the west wall, under the wall-walk
     if (s > 18.7 && s < 19.45 && t > -1.4 && t < 9.9) return P + KP.top + .05;
     if (s > 10.55 && s < 11.3 && t > -1.4 && t < 9.9) return P + KP.top + .05;
     return P + KP.up;
@@ -301,7 +302,7 @@ function build(K) {
   {
     const Q = WT, T2 = Q.T, base = lowest([S2(Q.s0, Q.t0), S2(Q.s0, Q.t1), S2(Q.s0 - 1.5, 0), S2(Q.s1, Q.t0), S2(Q.s1, Q.t1)]) - 1.2;
     const yF = P + Q.up, yTop = P + Q.top, lenT = Q.t1 - Q.t0;
-    { const [cx, cz] = S2((Q.s0 + Q.s1) / 2, 0); block(Q.s1 - Q.s0 + 1, P + .8 - base, lenT + 1, M.rubble, cx, (base + P + .8) / 2, cz, RY).receiveShadow = true; }
+    { const [cx, cz] = S2((Q.s0 + Q.s1) / 2, 0); block(Q.s1 - Q.s0 + 1, P - .01 - base, lenT + 1, M.rubble, cx, (base + P - .01) / 2, cz, RY).receiveShadow = true; }   // its top under the floor, so the store room stands at the height you walk at
     const sw = Q.s0 + T2 / 2, se = Q.s1 - T2 / 2, tn = Q.t0 + T2 / 2, ts = Q.t1 - T2 / 2;
     // the east wall, onto the ward: the door and a window below, a window above
     sWall(se, Q.t0, se, Q.t1, T2, M.rubble, [[P, P + 1, [[8, 1.3]]], [P + 1, yF, [[8, 1.3], [3.2, .8]], 1.2], [yF, yF + 1.1], [yF + 1.1, yTop, [[4, .7], [8.6, .7]], 1.3]]);
@@ -375,12 +376,7 @@ function build(K) {
 
   // ----- the meadows of Ffriddgelli: huts of the herdsmen at their summer pasture, and a hay barn -----
   [[330, 230, .4], [372, 205, .1], [140, 300, -.3]].forEach(([x, z, a]) => {
-    const gy = G(x, z);
-    block(5, 1.8, 3.6, M.rubble, x, gy + .9, z, a);
-    roof(x, z, 5, 3.6, gy + 1.8, 2.0, M.thatch, a, .4, M.rubble, .4);
-    block(.8, 1.5, .1, M.wood, x + Math.sin(a) * 1.85, gy + .75, z + Math.cos(a) * 1.85, a);
-    posts.push([x, z, 2.8]);
-    if (!K.small) smoke(x, gy + 3.6, z, 3);
+    K.cottage(x, z, a, { w: 5.6, d: 3.8, h: 1.95, rh: 2.1, mat: M.rubble, smoke: 1 });   // you can walk in: a hearth, a bed, a bench
   });
 
   // ----- the water: the Lledr -----

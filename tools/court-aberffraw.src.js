@@ -262,12 +262,7 @@ function build(K) {
   const EYE = [STOPS.eryri[0], [STOPS.eryri[0][0] + 360, STOPS.eryri[0][1] + 190]];
   const clearOf = (x, z) => { const [s, t] = loc(x, z); return sdEnc(s, t) > 12 && lineDist(EYE, x, z) > 14 && Math.hypot(x - CH.x - 2, z - CH.z) > 30 && Object.values(STOPS).every(([[sx, sz]]) => Math.hypot(x - sx, z - sz) > 9); };
   HOUSES.filter(([x, z]) => clearOf(x, z)).forEach(([x, z, a]) => {
-    const gy = G(x, z), w = 7 + R() * 3;
-    block(w, 1.7, 4.4, M.lime, x, gy + .85 - .3, z, a);
-    roof(x, z, w, 4.4, gy + 1.4, 2.4, M.thatch, a, .5, M.lime, .5);
-    bblock(.9, 1.5, .1, M.darkwood, x + Math.sin(a) * 2.25, gy + .75, z + Math.cos(a) * 2.25, a);
-    posts.push([x, z, 3.2]);
-    if (!K.small && R() < .5) smoke(x + Math.cos(a) * w * .3, gy + 4, z - Math.sin(a) * w * .3, 3);
+    K.cottage(x, z, a, { w: 7 + R() * 3, d: 4.4, h: 1.95, rh: 2.4, mat: M.lime, smoke: .5 });   // you can walk in: a hearth, a bed, a bench
   });
 
   // ----- the water: the sea in the bay, and the Ffraw -----
