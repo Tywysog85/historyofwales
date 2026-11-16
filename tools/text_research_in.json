@@ -1,167 +1,161 @@
 {
  "branch": "claude/project-thread-0q2gx5",
- "out": "_research/text/m",
+ "out": "_research/text/n",
  "items": [
   {
-   "key": "m-00",
+   "key": "n-00",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Cynnwys"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Rhagair"
    ]
   },
   {
-   "key": "m-01",
+   "key": "n-01",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Rhagair"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Sycharth%2C%20Llys%20Owain%20Glyn%20Dwr"
    ]
   },
   {
-   "key": "m-02",
+   "key": "n-02",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Sycharth%2C%20Llys%20Owain%20Glyn%20Dwr"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Y%20Llafurwr"
    ]
   },
   {
-   "key": "m-03",
+   "key": "n-03",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Y%20Llafurwr"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Lleucu%20Llwyd"
    ]
   },
   {
-   "key": "m-04",
+   "key": "n-04",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Lleucu%20Llwyd"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Si%C3%B4n%20y%20Glyn"
    ]
   },
   {
-   "key": "m-05",
+   "key": "n-05",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Si%C3%B4n%20y%20Glyn"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Gwagedd%20y%20Byd"
    ]
   },
   {
-   "key": "m-06",
+   "key": "n-06",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Gwagedd%20y%20Byd"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/I%20Sion%20Eos%20%28a%20grogwyd%20yn%20y%20Waun%29"
    ]
   },
   {
-   "key": "m-07",
+   "key": "n-07",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/I%20Sion%20Eos%20%28a%20grogwyd%20yn%20y%20Waun%29"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/I%20ofyn%20March"
    ]
   },
   {
-   "key": "m-08",
+   "key": "n-08",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/I%20ofyn%20March"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Marwnad%20Merch%20%28Tudur%20Aled%29"
    ]
   },
   {
-   "key": "m-09",
+   "key": "n-09",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Marwnad%20Merch%20%28Tudur%20Aled%29"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/I%20Wallt%20Llio"
    ]
   },
   {
-   "key": "m-10",
+   "key": "n-10",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/I%20Wallt%20Llio"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Troell%20y%20Gwir"
    ]
   },
   {
-   "key": "m-11",
+   "key": "n-11",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Troell%20y%20Gwir"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Byd%20a%20Bywyd"
    ]
   },
   {
-   "key": "m-12",
+   "key": "n-12",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Byd%20a%20Bywyd"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Merch"
    ]
   },
   {
-   "key": "m-13",
+   "key": "n-13",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Merch"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Claddu%20Ithel%20ap%20Robert"
    ]
   },
   {
-   "key": "m-14",
+   "key": "n-14",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Claddu%20Ithel%20ap%20Robert"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Saeson%20Fflint"
    ]
   },
   {
-   "key": "m-15",
+   "key": "n-15",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Saeson%20Fflint"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Marwnad%20Merch"
    ]
   },
   {
-   "key": "m-16",
+   "key": "n-16",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Marwnad%20Merch"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Ceiliog%20Bronfraith"
    ]
   },
   {
-   "key": "m-17",
+   "key": "n-17",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Y%20Cywyddwyr%20Llyfrau%27r%20Ford%20Gron/Ceiliog%20Bronfraith"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Marwnad%20Dafydd%20ab%20Gwilym"
    ]
   },
   {
-   "key": "m-18",
+   "key": "n-18",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Marwnad%20Dafydd%20ab%20Gwilym"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Moliant%20Syr%20Hywel%20y%20Fwyall"
    ]
   },
   {
-   "key": "m-19",
+   "key": "n-19",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Moliant%20Syr%20Hywel%20y%20Fwyall"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Y%20Llong"
    ]
   },
   {
-   "key": "m-20",
+   "key": "n-20",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Y%20Llong"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Achau%20Owen%20Glyn%20Dwr"
    ]
   },
   {
-   "key": "m-21",
+   "key": "n-21",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Achau%20Owen%20Glyn%20Dwr"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Owen%20Glyn%20Dwr"
    ]
   },
   {
-   "key": "m-22",
+   "key": "n-22",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Owen%20Glyn%20Dwr"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Iolo%20Goch"
    ]
   },
   {
-   "key": "m-23",
+   "key": "n-23",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gwaith%20Iolo%20Goch/Iolo%20Goch"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Gwaith%20Sion%20Cent/Yn%20Ymofyn%20yr%20Hen%20Wyr%20Gynt"
    ]
   },
   {
-   "key": "m-24",
+   "key": "n-24",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gwaith%20Sion%20Cent/Yn%20Ymofyn%20yr%20Hen%20Wyr%20Gynt"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Gwaith%20Sion%20Cent/Sion%20Cent"
    ]
   },
   {
-   "key": "m-25",
+   "key": "n-25",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gwaith%20Sion%20Cent/Sion%20Cent"
-   ]
-  },
-  {
-   "key": "m-26",
-   "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gwaith%20Sion%20Cent/Y%20Beirdd"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=Gwaith%20Sion%20Cent/Y%20Beirdd"
    ]
   }
  ]
