@@ -239,3 +239,23 @@ a.chip { text-decoration: none; color: inherit }
 .ley-wales .ley-wl { stroke: #e2453d; stroke-width: 2.6; stroke-linecap: round }
 .ley-wales .ley-wd { fill: var(--gold); stroke: var(--night); stroke-width: 1 }
 .ley-os, .ley-sites, .ley-wales { scroll-margin-top: 6rem }
+
+/* Slate, solidarity and survival (src/penrhyn_dispute.py): the documents set out as they were printed */
+.pd-doc { margin: 2rem 0 }
+.pd-paper { max-width: 34rem; margin: 0 auto; padding: 1.6rem 1.8rem; background: #f4ecd8; color: #1f1a14;
+  border: 1px solid #d7c9a6; border-radius: 4px; box-shadow: 0 10px 28px rgba(0,0,0,.18), inset 0 0 40px rgba(120,90,40,.12);
+  font-family: Georgia, "Times New Roman", serif; line-height: 1.5 }
+.pd-paper p { margin: 0 0 .7rem }
+.pd-h1 { text-align: center; font-weight: 700; font-size: 1.45rem; letter-spacing: .14em }
+.pd-h2 { text-align: center; font-weight: 700; font-size: 1.05rem; letter-spacing: .22em; border-bottom: 1px solid #b9a77f; padding-bottom: .6rem }
+.pd-body { text-align: justify; hyphens: auto; text-indent: 1.6em }
+.pd-sign { text-align: right; font-weight: 700; letter-spacing: .12em; margin-top: 1.2rem !important }
+.pd-place { font-size: .88rem; font-variant: small-caps; letter-spacing: .04em }
+.pd-list { margin: .4rem 0 0; padding-left: 1.6rem }
+.pd-list li { margin: 0 0 .45rem; padding-left: .2rem }
+.pd-card .pd-paper { max-width: 22rem; text-align: center; padding: 1.8rem 1.2rem; background: #fbf7ec; border: 3px double #1f1a14 }
+.pd-card-s { font-weight: 700; font-size: 1.25rem; letter-spacing: .16em; margin: .2rem 0 !important }
+.pd-card-b { font-weight: 900; font-size: clamp(2.2rem, 9vw, 3.4rem); letter-spacing: .08em; line-height: 1.05; margin: .3rem 0 !important }
+.pd-doc figcaption { max-width: 34rem; margin: .8rem auto 0; color: var(--muted); font-size: .92rem; line-height: 1.5 }
+.pd-doc figcaption a { white-space: normal }
+@media (max-width: 520px) { .pd-paper { padding: 1.2rem 1.1rem } .pd-body { text-align: left } }
