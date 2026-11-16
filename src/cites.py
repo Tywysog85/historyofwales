@@ -1044,6 +1044,8 @@ from town_long import CITES as _TWLONG  # noqa: E402  (the fuller town pages, sr
 S.update(_TWLONG)
 from legend_rich import CITES as _LGRICH  # noqa: E402  (the fuller legend pages, src/legend_rich.py)
 S.update(_LGRICH)
+from realm_rich import CITES as _RMRICH  # noqa: E402  (the fuller kingdom pages, src/realm_rich.py)
+S.update(_RMRICH)
 
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
 

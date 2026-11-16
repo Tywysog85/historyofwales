@@ -160,3 +160,13 @@ PAGES.update(MSS.PAGES)
 FIGS.update({k: v for k, v in MSS.FIGS.items() if k not in FIGS})
 CITES.update({k: v for k, v in MSS.CITES.items() if k not in CITES})
 REFS.update(MSS.REFS)
+
+# fuller pages (src/book_rich.py): new headed sections with sources, before a closing "Read more" section if there is one
+import book_rich as _BR  # noqa: E402
+for _k, _a in _BR.ADD.items():
+    assert len(_a["en"]) == len(_a["cy"]), _k
+    for _lang, _key in (("en", "pEn"), ("cy", "pCy")):
+        _p = list(PAGES[_k][_key])
+        _at = next((i for i, x in enumerate(_p) if x.startswith("## ") and i == max(j for j, y in enumerate(_p) if y.startswith("## ")) and x[3:] in ("Read more", "Darllen mwy", "Darllen rhagor")), len(_p))
+        PAGES[_k][_key] = _p[:_at] + list(_a[_lang]) + _p[_at:]
+CITES.update({k: v for k, v in _BR.CITES.items() if k not in CITES})

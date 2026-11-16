@@ -293,7 +293,7 @@ TOWNS = {
   T("Whitland", "Hendy-gwyn", "the old white house (on the river Taf)", "yr hen dŷ gwyn (ar Daf)",
     "Here, tradition says, Hywel Dda called representatives from every cantref to gather the laws of Wales.",
     "Yma, yn ôl traddodiad, galwodd Hywel Dda gynrychiolwyr o bob cantref i gasglu cyfreithiau Cymru.", ["place-hendygwyn.html", "laws.html"]),
-  T("Llanddowror", "Llanddowror", "church of the waters (dyfrwyr)", "llan y dyfrwyr",
+  T("Llanddowror", "Llanddowror", "the church of the watermen (dyfrwyr)", "llan y dyfrwyr",
     "Griffith Jones ran his circulating schools from here, teaching a nation to read Welsh.",
     "O’r fan hon y rhedodd Griffith Jones ei ysgolion cylchynol, gan ddysgu cenedl i ddarllen Cymraeg.", ["person-griffith-jones.html"], (51.7720, -4.5170)),
   T("Ammanford", "Rhydaman", "the ford on the river Aman", "rhyd ar afon Aman",

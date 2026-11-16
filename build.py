@@ -40,6 +40,7 @@ import pictures as PX  # noqa: E402  (a real picture at the top of every page an
 import thumbs as TH  # noqa: E402  (small copies of pictures for the cards: src/thumbs.py)
 import emailpics as EMP  # noqa: E402  (JPEG pictures for the weekly email: src/emailpics.py)
 import panels as PN  # noqa: E402  (picture backgrounds for the plain panels: src/panels.py)
+import namemeaning as NM  # noqa: E402  (the "What the name means" box: src/namemeaning.py, src/namemeaning_more.py)
 import thennow as TN  # noqa: E402  (then and now sliders: src/thennow.py, src/static/thennow.js, src/thennow.css)
 PX.check()
 L.TEACH.update(AG.TEACH)
@@ -47,6 +48,7 @@ import ages9 as AG9
 import ages12 as AG12  # noqa: E402  (twelve ages: src/ages12.py; data.py has already moved everything)
 import whatsnew as WN  # noqa: E402
 import royal as RY  # noqa: E402
+import realm_rich as RR  # noqa: E402  (fuller kingdom pages: sourced sections after the opening, src/realm_rich.py)
 import trees as TR  # noqa: E402
 import cymraeg as CYM  # noqa: E402
 import saints as SA  # noqa: E402
@@ -1157,7 +1159,7 @@ def person_page(p):
                 + story_toc(x, ids, ("On this page", "Ar y dudalen hon")) + story_body(x, ids))
     listen = LSN.page_player("person", slug, p[3], p[4], p[7], p[8], long_en, long_cy, e)   # nothing until it is recorded
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
-            + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait", "person-" + slug) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
+            + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait", "person-" + slug) + NM.person_box(slug, bi) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
             + PERSON_EXTRA.get(slug, lambda: "")()
             + arthur_circle(slug)
             + mabinogi_circle(slug)
@@ -1265,7 +1267,7 @@ def place_page(pl):
     body = prose_bi(long_en, long_cy, cls="story prose") if coded else paras(long_en, long_cy)
     listen = LSN.page_player("place", pid, pl["en"], pl["cy"], pl["dEn"], pl["dCy"], long_en, long_cy, e) if long_en else ""
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', pl["ill"], era["en"], era["cy"], pl["en"], pl["cy"], pl["dEn"], pl["dCy"], art=ERA_ART[eid])
-            + section(listen + meta + photo_fig(PH.PLACE_PHOTOS.get(pid), "", "place-" + pid) + body + visit_box(pl) + place_people(pid) + further(f"place:{pid}", pl["src"]), top=True)
+            + section(listen + meta + photo_fig(PH.PLACE_PHOTOS.get(pid), "", "place-" + pid) + NM.place_box(pid, bi) + body + visit_box(pl) + place_people(pid) + further(f"place:{pid}", pl["src"]), top=True)
             + (section(TN.place_block(pid), "Then and now", "Ddoe a heddiw") if pid in TN.BY_PLACE else "")
             + story_feature("places", pid)
             + (section(f'<ol class="era-events">{"".join(event_li(ev) for ev in related)}</ol>', "What happened here", "Beth ddigwyddodd yma") if related else "")
@@ -2459,7 +2461,8 @@ def book_page(i):
                 + (bi("See every page online", "Gweld pob tudalen ar-lein") if hub[4] == "pages" else bi("The library’s record of it", "Cofnod y llyfrgell ohono"))
                 + ' ↗</a> ' + btns)
     btns += f' <a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a>' if b["id"] in OB.MSS.HUB else ""
-    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}'
+    listen = LSN.page_player("book", b["id"], b["en"], b["cy"], first(b["en_t"]), first(b["cy_t"]), pg["pEn"], pg["pCy"], e)   # nothing until it is recorded
+    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}{listen}'
             f'{prose_bi(pg["pEn"], pg["pCy"], "story prose", figs=OB.FIGS)}{lit_fig(b.get("pic2"), "lr-fig")}'
             f'<p class="l-links">{btns}</p></div></section>')
     ppl = "".join(lit_person_chip(s) for s in pg.get("people", []))
@@ -3371,13 +3374,20 @@ def saints_btn(realm_id):
     return "".join(f'<a class="btn" href="saints-{x["id"]}.html">{bi("Saints of " + x["en"], "Seintiau " + x["cy"])} →</a>' for x in reg)
 
 
+def realm_listen(r, t_en, t_cy):
+    """The Listen box of a kingdom page: its story (not the list of rulers). Nothing until it is recorded (src/listen.py)."""
+    add = RR.ADD.get(r["id"], {})
+    return LSN.page_player("kings", r["id"], t_en, t_cy, r["subEn"], r["subCy"], list(r["introEn"]) + add.get("en", []), list(r["introCy"]) + add.get("cy", []), e)
+
+
 def realm_page(r, i):
     t_en, t_cy = realm_title(r)
     nxt = RY.REALMS[(i + 1) % len(RY.REALMS)]
     places = [PLACE[p] for p in r["places"] if p in PLACE]
     main = (hero(r["era"], f'<a href="index.html">{SITE}</a> / <a href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")}</a>', "crown",
                  r["span"], cy_dates(r["span"]), t_en, t_cy, r["subEn"], r["subCy"], art=r["art"])
-            + section(paras(r["introEn"], r["introCy"]) + ft_link_for_realm(r["id"]), top=True)
+            + section(realm_listen(r, t_en, t_cy) + NM.realm_box(r["id"], bi) + paras(r["introEn"], r["introCy"])
+                      + (prose_bi(RR.ADD[r["id"]]["en"], RR.ADD[r["id"]]["cy"], "story prose") if r["id"] in RR.ADD else "") + ft_link_for_realm(r["id"]), top=True)
             + section(ruler_list(r["rulers"]) + f'<p class="note-box" style="margin-top:2rem">{ROYAL_NOTE}</p>', *(() if r["rulers"][0]["k"] == "h" else ("The rulers, in order", "Y rheolwyr, yn eu trefn")))
             + (section(f'<div class="era-places">{"".join(place_tile(p) for p in places)}</div>', "Places to visit", "Lleoedd i ymweld â nhw") if places else "")
             + section(f'<div class="pager"><a class="btn" href="kings.html">← {bi("All the kings and princes of Wales", "Holl frenhinoedd a thywysogion Cymru")}</a>{saints_btn(r["id"])}'
@@ -5256,7 +5266,11 @@ def not_found_page():
                       + '<p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" class="btn solid" data-search>' + bi("Search the site", "Chwilio’r wefan") + "</button>"
                       + "".join(f'<a class="btn" href="{h}">{bi(a, b)}</a>' for h, a, b in links) + "</p>", top=True))
     doc = page("404.html", "Page not found · History of Wales", "This page could not be found. Search the history of Wales, or start from the timeline, the people or the map.", main, era="medieval", og_type="website")
-    return doc.replace("<head>\n", f'<head>\n<base href="{base}">\n<meta name="robots" content="noindex">\n', 1)
+    doc = doc.replace("<head>\n", f'<head>\n<base href="{base}">\n<meta name="robots" content="noindex">\n', 1)
+    # The 404 page has no address of its own, so it keeps both languages. A missing /cy/ address opens in Welsh, and a space
+    # between each English/Welsh pair keeps the page source from reading "Skip to contentNeidio i’r cynnwys".
+    doc = doc.replace('try{if(localStorage.getItem("hc-lang")==="cy")', 'try{if(/^\\/cy\\//.test(location.pathname)||localStorage.getItem("hc-lang")==="cy")', 1)
+    return re.sub(r'(</(span|em|strong|p|h1|h2|h3|li)>)(<\2 class="l-cy[^"]*" lang="cy">[^<]*</\2>)(?![:;,.)!?’])', r'\1 \3', doc)
 
 
 import refpages as RP  # noqa: E402  (the reference pages: reference.html, a-z.html ...)

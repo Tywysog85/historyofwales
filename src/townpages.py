@@ -6,7 +6,8 @@ until then it is only a card on towns.html.
 
 Each page gathers what the site already knows about the place, by distance from the town: historic places with pages of
 their own, castles from the castles map, battles, timeline events that name the town, people born or living there, and
-the nearest other towns. The name is decoded word by word by the same decoder as towns.html (src/placenames.js).
+the nearest other towns. The name box (What the name means) comes from src/namemeaning.py: hand-checked word by word,
+or decoded only where the decoder explains every letter.
 
 build.py calls setup(globals()) once, then pages() for the HTML and search_items() for search.json.
 """
@@ -17,6 +18,7 @@ import data as D
 import town_long as TL
 import town_wiki as TWW
 import listen as LSN
+import namemeaning as NM
 from treiglo import yn_lle
 
 g = {}  # build.py's helpers (bi, e, page, hero, section ...), filled by setup()
@@ -165,12 +167,9 @@ def town_page(r, i, rows):
             + (f'<span>{bi("In Welsh", "Yn Gymraeg")}: <b lang="cy">{e(r["cy"])}</b></span>' if two else "")
             + f'<span>{r["lat"]:.3f}° N, {abs(r["lon"]):.3f}° W</span><a href="{osm}" target="_blank" rel="noopener">{bi("Open in a map", "Agor mewn map")} ↗</a></div>')
 
-    # the name, decoded: the meaning in words, then the decoder's word-by-word parts (filled in by the script below)
+    # the name: the meaning in words, then its words one by one, hand-checked or fully decoded (src/namemeaning.py)
     names = [r["cy"]] + ([en_name] if two and not _english_only(r) else [])
-    name_box = (f'<div class="tn-name"><p class="eyebrow">{bi("What the name means", "Ystyr yr enw")}</p>'
-                f'<p class="tn-mean"><b lang="cy">{e(r["cy"])}</b>: {bi(r["mEn"], r["mCy"])}</p>'
-                + "".join(f'<div class="tn-parts" data-tn-name="{e(n)}"></div>' for n in names)
-                + f'<p class="tn-more"><a href="towns.html#tw-in">{bi("Decode any other Welsh place name", "Datgodio unrhyw enw lle arall")} →</a></p></div>')
+    name_box = NM.box(r["cy"], r["mEn"], r["mCy"], bi, names)
 
     # a fuller story (rich=True) uses the long-read format: "## heading", "|| label | value", "> quote | who" and [[cite:key]]
     body = g["prose_bi"](rec["en"], rec["cy"], cls="story") if rec.get("rich") else g["paras"](rec["en"], rec["cy"])
@@ -224,7 +223,7 @@ def town_page(r, i, rows):
           "geo": {"@type": "GeoCoordinates", "latitude": r["lat"], "longitude": r["lon"]},
           "containedInPlace": {"@type": "AdministrativeArea", "name": la}, "sameAs": g["WIKI"] + TWW.wiki(r["en"])}
     return page(href(r), f"{title} · History of Wales", desc, main, era=era, ld=ld, og_type="place", active="reference.html",
-                track=f"town:{tid[5:]}", extra=g["PN_SCRIPT"] + TN_JS + (g["TN_JS"] if then_now else ""))
+                track=f"town:{tid[5:]}", extra=g["TN_JS"] if then_now else "")
 
 
 def _english_only(r):
@@ -257,15 +256,6 @@ def search_items():
     return [dict(k="town", t=r["cy"], c=r["cy"], u=href(r), y=[r["en"].replace(" (Pembrokeshire)", "") if r["en"] != r["cy"] else r["la"], r["laCy"]],
                  b=[r["mEn"].capitalize() + ". " + r["hEn"], r["mCy"].capitalize() + ". " + r["hCy"]], e="saints", a=r["en"]) for r in pages_rows()]
 
-
-# The name's parts, from the shared decoder. Each [data-tn-name] box gets one list of parts.
-TN_JS = r"""<script>(function(){var cy=function(){return document.documentElement.classList.contains("cy")};
-var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
-function run(){var P=window.PN;if(!P)return;[].slice.call(document.querySelectorAll("[data-tn-name]")).forEach(function(box){var n=box.getAttribute("data-tn-name"),r=P.decode(n),c=cy();
-box.innerHTML='<p class="tn-n" lang="cy">'+esc(n)+'</p><div class="tw-words-out">'+r.words.map(function(w){return'<ul class="tw-parts">'+w.map(function(p){var l=P.label(p,c),eng=l.kind==="e"||l.kind==="n";
-return'<li class="'+(l.kind==="u"?"un":eng?"en":"")+'"><b>'+esc(l.t)+"</b><span>"+(eng?"<em>"+(c?"Saesneg":"English")+":</em> ":"")+esc(l.mean)+"</span>"+(l.note?"<small>"+esc(l.note)+"</small>":"")+"</li>"}).join("")+"</ul>"}).join("")+"</div>"})}
-if(window.PN)run();else document.addEventListener("pn:ready",run)})();</script>
-"""
 
 CSS = """
 .tn-name{background:var(--slate);border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.2rem;margin:0 0 1.4rem;max-width:50rem}

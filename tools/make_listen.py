@@ -120,6 +120,8 @@ for _k in list(os.environ.get("LISTEN_EXTRA_VOICES", "").split(",")):  # "eleven
 PAUSE = {"title": (0.3, 0.9), "head": (1.1, 0.6), "para": (0, 0.55), "quote": (0.25, 0.4), "cite": (0, 0.7),
          "row": (0, 0.35), "end": (0.9, 0.6)}
 SPEED = {"kokoro": 0.95, "piper": 1.0, "azure": 0.97, "elevenlabs": 1.0}
+# Azure neural voices: about £12.50 a million characters, counting the SSML tags Azure also bills (Ifan's bill, 16 Nov 2026)
+POUNDS_PER_MILLION = 12.5
 BITRATE = "32k"  # was 40k until 14 Nov 2026; any file made at another rate is remade on the next run (see jobs())
 
 
@@ -400,7 +402,17 @@ def main():
         shards = [[] for _ in range(n)]
         for i, j in enumerate(js):
             shards[i % n if (i // n) % 2 == 0 else n - 1 - i % n].append(j)
-        print(json.dumps({"count": len(js), "shards": [i for i in range(n) if shards[i]], "jobs": shards}))
+        chars = sum(L.chars(by_id[x], lang) for x, lang in js)
+        print(json.dumps({"count": len(js), "chars": chars, "pounds": round(chars / 1e6 * POUNDS_PER_MILLION, 2),
+                          "shards": [i for i in range(n) if shards[i]], "jobs": shards}))
+        return
+    if cmd == "cap":  # stop a run that would cost more than "max_pounds" in listen_request.json (default £15)
+        p = json.load(open(sys.argv[2], encoding="utf-8"))
+        cap = float(request().get("max_pounds", 15))
+        print(f"This run: {p['count']} files, {p['chars']:,} characters, about £{p['pounds']:.2f} (cap £{cap:.0f}).")
+        if p["pounds"] > cap:
+            raise SystemExit(f"STOPPED: about £{p['pounds']:.2f} is over the £{cap:.0f} cap. Nothing was recorded. "
+                             f"To go ahead, raise \"max_pounds\" in tools/listen_request.json for this one run.")
         return
     if cmd == "make":
         k, n, out = int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]
