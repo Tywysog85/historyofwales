@@ -796,7 +796,10 @@ def plaque_pic(p):
     else their age's picture, dimmed, behind their initials, so it is never taken for a likeness."""
     pic = card_pic(f"person-{p[0]}.html")
     if pic:
-        return f'<span class="pq-pic" aria-hidden="true">{pic_img(pic, small=False, w=600, h=400, sizes=PQ_SIZES)}</span>'
+        big = SH.size(SH.big_of(pic[0]) or pic[0])
+        # a picture too small to fill the card (a 131 px photo) is shown whole and sharp on a dark ground, not blown up
+        small = big and min(big[0] / 112, big[1] / 420, big[0] / 282, big[1] / 159) < 0.8
+        return f'<span class="pq-pic{" pq-small" if small else ""}" aria-hidden="true">{pic_img(pic, small=False, w=600, h=400, sizes=PQ_SIZES)}</span>'
     ref = PN.match(f"{p[5]} | {p[7]}")  # what they are known for (a poet, a footballer, a saint ...), else their age's picture
     bg = (theme_bg(f"{p[5]} | {p[7]}"), "50% 40%") if ref else era_pic(p[1])
     return f'<span class="pq-pic is-age" aria-hidden="true">{pic_img(bg)}<b>{e(_initials(p[3]))}</b></span>'

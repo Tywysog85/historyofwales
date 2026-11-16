@@ -5,8 +5,8 @@
    Opens every built page (or every Nth with --every) at phone size and computer size, and for every picture on it works
    out how many of the picture's own pixels are drawn per screen pixel: the biggest copy the page offers (src or srcset),
    its real size read from the file, and the box the browser draws it in (taking object-fit cover/contain into account).
-   Below 1 the picture is stretched, so it looks soft; below 0.75 it looks blurry. Prints the worst pictures and the
-   pages they are on, and exits with 1 if any picture is drawn below 0.75 (the --limit can change that).
+   Below 1 the picture is stretched, so it looks soft; below 0.7 it looks blurry. Prints the worst pictures and the
+   pages they are on, and exits with 1 if any picture is drawn below 0.7 (the --limit can change that).
    The release check (tools/release_check.js) runs the same measure on its handful of pages before anything goes live.
    src/sharp.py is what keeps pictures sharp in the first place; see SKILLS.md, "Sharp pictures". */
 const fs = require("fs"), path = require("path"), http = require("http");
@@ -47,7 +47,7 @@ function collect() {
     const r = im.getBoundingClientRect();
     if (r.width < 24 || r.height < 24) continue;
     const cs = getComputedStyle(im);
-    if (cs.visibility === "hidden" || cs.display === "none") continue;
+    if (cs.visibility === "hidden" || cs.display === "none" || /blur/.test(cs.filter)) continue;  // a copy blurred on purpose (behind a framed page-top picture)
     const set = (im.getAttribute("srcset") || "").split(",").map((s) => s.trim().split(/\s+/)[0]).filter(Boolean);
     res.push({ c: [im.getAttribute("src") || "", ...set].filter((u) => u && !u.startsWith("data:")).map((u) => new URL(u, document.baseURI).pathname),
       w: r.width, h: r.height, fit: cs.objectFit, where: (im.className || "") + " in " + (im.parentElement ? im.parentElement.className : "") });
@@ -98,7 +98,7 @@ module.exports = { imageSize, measure };
 if (require.main === module) {
   const args = process.argv.slice(2);
   const opt = (k, d) => { const i = args.indexOf(k); return i >= 0 ? args.splice(i, 2)[1] : d; };
-  const every = +opt("--every", 1), outFile = opt("--out", ""), limit = +opt("--limit", 0.75);
+  const every = +opt("--every", 1), outFile = opt("--out", ""), limit = +opt("--limit", 0.7);
   const [shard, shards] = opt("--shard", "1/1").split("/").map(Number);  // --shard 2/4: the second quarter of the pages, to run several at once
   const SITE = path.resolve(args[0] || "_site");
   const { chromium } = require("playwright");

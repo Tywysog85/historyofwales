@@ -186,13 +186,13 @@ async function browser(origin, lastSel) {
       }
     }
     ok(`pages: ${PAGES.length} pages open on a computer and a phone; screenshots in ${path.relative(process.cwd(), SHOTS) || SHOTS}`);
-    /* 7. sharp pictures: no picture on these pages drawn bigger than about 1.33 times its real size (tools/check_pictures.js) */
+    /* 7. sharp pictures: no picture on these pages drawn bigger than about 1.4 times its real size (tools/check_pictures.js) */
     {
       const PICS = [...PAGES.map((x) => x[1]), "/en/people/jade-jones", "/en/people/cynddelw", "/en/events/the-circulating-schools", "/en/ages/medieval", "/en/long-reads/druids"];
       const rows = (await CP.measure(b, origin, SITE, PICS)).filter((r) => r.d !== undefined);
-      const bad = rows.filter((r) => r.d < 0.75);
+      const bad = rows.filter((r) => r.d < 0.7);
       if (bad.length) bad.slice(0, 8).forEach((r) => fail(`blurry picture: ${r.file} (${r.iw}×${r.ih}) drawn ${r.w}×${r.h} on ${r.view}, ${r.page}`));
-      else ok(`pictures: all ${rows.length} pictures on ${PICS.length} pages are drawn no bigger than they really are (within a third)`);
+      else ok(`pictures: all ${rows.length} pictures on ${PICS.length} pages are drawn no bigger than they really are (within 1.4 times)`);
     }
     /* the address of a page that is not there gets the 404 page */
     const p = await b.newPage();

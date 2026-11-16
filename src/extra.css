@@ -277,3 +277,7 @@ a.chip { text-decoration: none; color: inherit }
 .photo img.pic-strip, .pq-pic img.pic-strip, .cc-img img.pic-strip, .card-ban img.pic-strip, .art img.pic-strip, .l-card img.pic-strip, .s-card img.pic-strip { object-fit: contain !important; aspect-ratio: auto; background: #0d1018 }
 .photo img.pic-strip { height: auto }
 .pq-pic img.pic-strip, .cc-img img.pic-strip, .card-ban img.pic-strip { height: 100% }
+/* A person card whose only picture is small: shown whole, at its own size or less, on a dark ground (build.py plaque_pic). */
+.pq-pic.pq-small { background: radial-gradient(circle at 50% 40%, #232a3a, #10131b) }
+.pq-pic.pq-small img { object-fit: scale-down !important }
+.plaque.wl-card:hover .pq-pic.pq-small img { transform: none }
