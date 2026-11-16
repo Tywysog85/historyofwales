@@ -49,6 +49,8 @@ PAGE = {
     "story-druids.html": "g:druid-teaching@50% 30%",
     # The standing stones of Wales long read (src/stones.py)
     "story-stones.html": "c:Carew Cross - geograph.org.uk - 6878650.jpg@50% 30%",
+    # The ley lines and cairns of Wales long read (src/leylines.py)
+    "story-leys.html": "c:Preseli Hills H2a.jpg@50% 45%",
     # the princes of Powys and Deheubarth (src/princes4.py)
     "person-gwenwynwyn.html": "g:cast-powis",
     "person-madog-ap-gruffudd-maelor.html": "g:holy-valle-crucis",
@@ -327,6 +329,9 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # the ley lines and cairns of Wales (src/leylines.py)
+    "Preseli Hills H2a.jpg": ("Helge Klaus Rieder", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+           "Carn Ingli above Newport, the mountain of angels", "Carn Ingli uwchben Trefdraeth, mynydd yr angylion"),
     # the standing stones of Wales (src/stones.py)
     "Carew Cross - geograph.org.uk - 6878650.jpg": ("Michael Garlick", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "The Carew Cross, raised for Maredudd ab Edwin, king of Deheubarth", "Croes Caeriw, a godwyd i Faredudd ab Edwin, brenin Deheubarth"),

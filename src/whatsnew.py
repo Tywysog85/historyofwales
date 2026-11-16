@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Lines across the land: the ley lines and cairns of Wales",
+     "Llinellau ar draws y tir: llinellau ley a charneddau Cymru",
+     "A new long read on Alfred Watkins and his leys, the cairns on the skylines of Wales and the churches built on old holy places, with eight lines of cairns, stones, hillforts, mounds and churches measured across Wales and drawn on Watkins’s own Ordnance Survey maps, with a grid reference for every site.",
+     "Erthygl newydd ar Alfred Watkins a’i leys, y carneddau ar orwelion Cymru a’r eglwysi a godwyd ar hen leoedd sanctaidd, gydag wyth llinell o garneddau, meini, bryngaerau, tomenni ac eglwysi wedi’u mesur ar draws Cymru a’u tynnu ar fapiau Arolwg Ordnans Watkins ei hun, gyda chyfeirnod grid pob safle.",
+     "story-leys.html"),
     ("2026-11-16", "Places of the Tudor age", "Lleoedd oes y Tuduriaid",
      "Fuller pages on nine places of the Tudor age: Penmynydd, home of the Tudors, Mill Bay near Dale, where Harri Tudur landed in 1485, Raglan, Tŷ Mawr Wybrnant and Llanrhaeadr-ym-Mochnant of William Morgan’s Bible, Llanfaches of the first Independent church in Wales, Plas Mawr, St Fagans and Erddig, with sources.",
      "Tudalennau llawnach ar naw lle o oes y Tuduriaid: Penmynydd, cartref y Tuduriaid, Mill Bay ger Dale, lle glaniodd Harri Tudur yn 1485, Rhaglan, Tŷ Mawr Wybrnant a Llanrhaeadr-ym-Mochnant Beibl William Morgan, Llanfaches yr eglwys Annibynnol gyntaf yng Nghymru, Plas Mawr, Sain Ffagan ac Erddig, gyda ffynonellau.",
