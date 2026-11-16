@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Lloyd George, Gwen John, Rachel Barrett and the women’s peace appeal",
+     "Lloyd George, Gwen John, Rachel Barrett ac apêl heddwch y menywod",
+     "The first ten full life stories of the Modern age, in English and Welsh with sources beside every claim: David Lloyd George; the historian J. E. Lloyd; Billy Hughes, Australia’s Welsh-speaking prime minister; John Morris-Jones; T. Gwynn Jones and his chair poem on Arthur; W. H. Davies the Super-Tramp; Bertrand Russell of Trellech and Penrhyndeudraeth; the suffragette Rachel Barrett of Carmarthen; the painter Gwen John; and Annie Hughes Griffiths, who carried the peace appeal of 390,296 women of Wales to the President of the United States.",
+     "Y deg stori bywyd lawn gyntaf o’r Oes Fodern, yn Gymraeg ac yn Saesneg gyda ffynonellau wrth bob honiad: David Lloyd George; yr hanesydd J. E. Lloyd; Billy Hughes, prif weinidog Cymraeg Awstralia; John Morris-Jones; T. Gwynn Jones a’i awdl ar Arthur; W. H. Davies y Super-Tramp; Bertrand Russell o Dryleg a Phenrhyndeudraeth; y swffragét Rachel Barrett o Gaerfyrddin; yr arlunydd Gwen John; ac Annie Hughes Griffiths, a gariodd apêl heddwch 390,296 o fenywod Cymru at Arlywydd yr Unol Daleithiau.",
+     "person-annie-hughes-griffiths.html"),
     ("2026-11-16", "O. M. Edwards, Tom Ellis, Billy Meredith and the Stepney spare wheel",
      "O. M. Edwards, Tom Ellis, Billy Meredith ac olwyn sbâr Stepney",
      "The last ten full life stories of the Industrial Age, in English and Welsh with sources beside every claim: O. M. Edwards and Tom Ellis of Meirionnydd; Evan Roberts of the 1904 Revival; Billy Meredith of Chirk; Edgar Evans of Rhossili, who reached the South Pole with Scott; Elizabeth Phillips Hughes, Sir Robert Jones, Clara Novello Davies, Llwyd ap Iwan of Patagonia and the Llanelli brothers who invented the spare wheel.",
