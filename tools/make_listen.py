@@ -396,7 +396,20 @@ def main():
         return
     if cmd == "plan":
         n = int(sys.argv[2])
-        js = jobs()
+        js, left = jobs(), []
+        # a week's reading stops at the cap ("max_pounds"): pages with no sound at all first, then long reads, then
+        # pages whose words changed; each page's English and Welsh go together. The rest waits for next week's run.
+        cap_chars = float(request().get("max_pounds", 15)) / POUNDS_PER_MILLION * 1e6
+        if sum(L.chars(by_id[x], lang) for x, lang in js) > cap_chars:
+            ids = sorted({x for x, _ in js}, key=lambda x: (bool(L.MANIFEST.get(x)), not x in {s["id"] for s in F.STORIES}, x))
+            keep, used = set(), 0
+            for x in ids:
+                c = sum(L.chars(by_id[x], lang) for y, lang in js if y == x)
+                if used + c <= cap_chars:
+                    keep.add(x)
+                    used += c
+            left = [j for j in js if j[0] not in keep]
+            js = [j for j in js if j[0] in keep]
         # the longest first, dealt round the shards so each gets about the same amount of reading
         js.sort(key=lambda j: -L.chars(by_id[j[0]], j[1]))
         shards = [[] for _ in range(n)]
@@ -404,12 +417,14 @@ def main():
             shards[i % n if (i // n) % 2 == 0 else n - 1 - i % n].append(j)
         chars = sum(L.chars(by_id[x], lang) for x, lang in js)
         print(json.dumps({"count": len(js), "chars": chars, "pounds": round(chars / 1e6 * POUNDS_PER_MILLION, 2),
-                          "shards": [i for i in range(n) if shards[i]], "jobs": shards}))
+                          "left_for_next_week": len(left), "shards": [i for i in range(n) if shards[i]], "jobs": shards}))
         return
     if cmd == "cap":  # stop a run that would cost more than "max_pounds" in listen_request.json (default £15)
         p = json.load(open(sys.argv[2], encoding="utf-8"))
         cap = float(request().get("max_pounds", 15))
         print(f"This run: {p['count']} files, {p['chars']:,} characters, about £{p['pounds']:.2f} (cap £{cap:.0f}).")
+        if p.get("left_for_next_week"):
+            print(f"{p['left_for_next_week']} more files are over this week's cap and wait for next Sunday's run.")
         if p["pounds"] > cap:
             raise SystemExit(f"STOPPED: about £{p['pounds']:.2f} is over the £{cap:.0f} cap. Nothing was recorded. "
                              f"To go ahead, raise \"max_pounds\" in tools/listen_request.json for this one run.")
