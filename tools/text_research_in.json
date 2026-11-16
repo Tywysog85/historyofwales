@@ -1,8 +1,12 @@
 {
- "branch": "",
- "out": "_research/text/next",
- "wiki_chars": 9000,
+ "branch": "claude/project-thread-qgws5g",
+ "out": "_research/text/tudd",
+ "wiki_chars": 20000,
  "page_chars": 9000,
- "cy_chars": 2500,
- "items": []
+ "cy_chars": 4000,
+ "items": [
+  {"key": "person:isaac-carter", "wiki": "Isaac_Carter", "urls": ["https://biography.wales/article/s-CART-ISA-1741", "https://cy.wikipedia.org/wiki/Isaac_Carter", "https://biography.wales/search?query=Isaac%20Carter&lang[]=en"]},
+  {"key": "person:daniel-rowland", "wiki": "Daniel_Rowland_(preacher)", "urls": ["https://biography.wales/article/s-ROWL-DAN-1713", "https://cy.wikipedia.org/wiki/Daniel_Rowland", "https://biography.wales/search?query=Daniel%20Rowland&lang[]=en"]},
+  {"key": "person:lewis-morris", "wiki": "Lewis_Morris", "urls": ["https://biography.wales/article/s-MORR-LEW-1701", "https://cy.wikipedia.org/wiki/Lewis_Morris", "https://biography.wales/search?query=Lewis%20Morris&lang[]=en"]}
+ ]
 }
