@@ -1,7 +1,7 @@
 # Slate, solidarity and survival: reading the Penrhyn dispute (story-penrhyn-dispute.html), with the page for
 # William John Parry of Coetmor (person-w-j-parry.html), their sources and their reading list.
-# features.py adds STORY to the long reads; people2.py adds PEOPLE; person_long.py reads LONG from
-# person_long_industrial_g.py; cites.py adds CITES; build.py adds REFS.
+# features.py adds STORY to the long reads; people2.py adds PEOPLE (with the person page text);
+# cites.py adds CITES; build.py adds REFS.
 # Asked for by Ifan, 16 November 2026: "Slate, solidarity and survival: reading the Penrhyn dispute — a substantial
 # companion to my existing Penrhyn lockout page ... an evidence-led companion connecting slate, William John Parry and
 # the 1900–03 dispute through surviving documents." Ifan's own draft (three documents, "Reading the evidence", a
@@ -371,7 +371,7 @@ STORY = dict(
 )
 
 # ---------------------------------------------------------------------------------------------------------------------
-# W. J. Parry: a person on the site (people2a.py format). His full page text is LONG in person_long_industrial_g.py.
+# W. J. Parry: a person on the site (people2a.py format). His page text is the two paragraphs below.
 PEOPLE = [
  _P2A.P("w-j-parry", "industrial", "1842–1927", "William John Parry", "William John Parry", "Champion of the quarrymen", "Pencampwr y chwarelwyr", "W._J._Parry", "politics",
    "The Bethesda accountant who helped found the North Wales Quarrymen’s Union in 1874, its first secretary, and the quarrymen’s champion through the great Penrhyn dispute of 1900 to 1903.",
