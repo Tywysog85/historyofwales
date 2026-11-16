@@ -1,312 +1,34 @@
 {
  "branch": "claude/project-thread-0q2gx5",
- "out": "_research/text/b2",
+ "out": "_research/text/ms",
  "items": [
   {
-   "key": "teilo",
+   "key": "juvencus",
+   "raw": [
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Juvencus%20Cambridge",
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Juvencus%20manuscript",
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Ff.4.42",
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Juvencus%20englynion"
+   ]
+  },
+  {
+   "key": "martianus",
+   "raw": [
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Martianus%20Capella%20Corpus%20Christi%20153",
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Corpus%20Christi%20College%20MS%20153",
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Martianus%20Capella%20manuscript%20Welsh%20glosses"
+   ]
+  },
+  {
+   "key": "chad",
    "urls": [
-    "https://www.maryjones.us/ctexts/teilo2.html"
+    "https://lichfield.ou.edu/",
+    "https://lichfield.as.uky.edu/",
+    "https://www.lichfield-cathedral.org/the-st-chad-gospels"
    ],
-   "wiki": "Book of Llandaff",
-   "chars": 15000
-  },
-  {
-   "key": "trystan",
-   "urls": [
-    "https://www.maryjones.us/ctexts/trystan-w.html",
-    "https://www.maryjones.us/ctexts/trystan.html"
-   ],
-   "wiki": "Ystoria Trystan",
-   "chars": 15000
-  },
-  {
-   "key": "modron",
-   "urls": [
-    "https://www.maryjones.us/ctexts/modron-w.html",
-    "https://www.maryjones.us/ctexts/modron.html"
-   ],
-   "wiki": "Modron",
-   "chars": 10000
-  },
-  {
-   "key": "collen",
-   "urls": [
-    "https://www.maryjones.us/ctexts/collen-w.html",
-    "https://www.maryjones.us/ctexts/collen.html"
-   ],
-   "wiki": "Saint Collen",
-   "chars": 15000
-  },
-  {
-   "key": "myrddin-wyllt",
-   "urls": [
-    "https://www.maryjones.us/ctexts/myrddin_index.html"
-   ],
-   "wiki": "Myrddin Wyllt",
-   "chars": 12000
-  },
-  {
-   "key": "huail",
-   "urls": [
-    "https://www.maryjones.us/ctexts/huail.html"
-   ],
-   "wiki": "Huail mab Caw",
-   "chars": 10000
-  },
-  {
-   "key": "maelgwn",
-   "urls": [
-    "https://www.maryjones.us/ctexts/maelgwn2.html"
-   ],
-   "wiki": "Maelgwn Gwynedd",
-   "chars": 12000
-  },
-  {
-   "key": "arfon",
-   "urls": [
-    "https://www.maryjones.us/ctexts/rhun.html"
-   ],
-   "wiki": "Rhun ap Maelgwn Gwynedd",
-   "chars": 10000
-  },
-  {
-   "key": "dunod",
-   "urls": [
-    "https://www.maryjones.us/ctexts/dionothus.html"
-   ],
-   "wiki": "Dunod Fawr",
-   "chars": 10000
-  },
-  {
-   "key": "iolo-goch",
-   "urls": [
-    "https://www.maryjones.us/ctexts/giants_wales.html"
-   ],
-   "wiki": "Iolo Goch",
-   "chars": 12000
-  },
-  {
-   "key": "animals",
-   "urls": [
-    "https://www.maryjones.us/ctexts/oldest_animals-w.html",
-    "https://www.maryjones.us/ctexts/oldest_animals.html"
-   ],
-   "wiki": "Oldest Animals",
-   "chars": 10000
-  },
-  {
-   "key": "seven-sages",
-   "urls": [
-    "https://www.maryjones.us/ctexts/seven.html"
-   ],
-   "wiki": "Seven Wise Masters",
-   "chars": 12000
-  },
-  {
-   "key": "seint-greal",
-   "wiki": "Y Seint Greal",
-   "urls": [
-    "https://biography.wales/article/s-WILL-ROB-1810"
-   ],
-   "chars": 10000
-  },
-  {
-   "key": "prester-john",
-   "urls": [
-    "https://www.maryjones.us/ctexts/presterjohn.html"
-   ],
-   "wiki": "Prester John",
-   "chars": 10000
-  },
-  {
-   "key": "amaethon",
-   "urls": [
-    "https://www.maryjones.us/ctexts/williams_mark01.htm"
-   ],
-   "wiki": "Amaethon",
-   "chars": 12000
-  },
-  {
-   "key": "eagle",
-   "urls": [
-    "https://www.maryjones.us/ctexts/eryr.html"
-   ],
-   "wiki": "Eliwlod",
-   "chars": 10000
-  },
-  {
-   "key": "melwas",
-   "urls": [
-    "https://www.maryjones.us/ctexts/melwas-w.html",
-    "https://www.maryjones.us/ctexts/melwas2-w.html",
-    "https://www.maryjones.us/ctexts/melwas.html"
-   ],
-   "wiki": "Melwas",
-   "chars": 10000
-  },
-  {
-   "key": "cadgoddau",
-   "urls": [
-    "https://www.maryjones.us/ctexts/cadgoddeu-w.html",
-    "https://www.maryjones.us/ctexts/cadgoddeu.html"
-   ],
-   "wiki": "Cad Goddeu",
-   "chars": 12000
-  },
-  {
-   "key": "clywaid",
-   "urls": [
-    "https://www.maryjones.us/ctexts/clyweid-w.html",
-    "https://www.maryjones.us/ctexts/clyweid.html"
-   ],
-   "chars": 10000
-  },
-  {
-   "key": "beddau",
-   "urls": [
-    "https://www.maryjones.us/ctexts/bbc19.html"
-   ],
-   "wiki": "Englynion y Beddau",
-   "chars": 15000
-  },
-  {
-   "key": "cynddylan",
-   "urls": [
-    "https://www.maryjones.us/ctexts/dyhedd.html"
-   ],
-   "wiki": "Marwnad Cynddylan",
-   "chars": 12000
-  },
-  {
-   "key": "cadwallon",
-   "urls": [
-    "https://www.maryjones.us/ctexts/cadwallon.html"
-   ],
-   "wiki": "Moliant Cadwallon",
-   "chars": 12000
-  },
-  {
-   "key": "addaon",
-   "urls": [
-    "https://www.maryjones.us/ctexts/kyssul_adaon.html"
-   ],
-   "wiki": "Addaon",
-   "chars": 10000
-  },
-  {
-   "key": "treasures",
-   "urls": [
-    "https://www.maryjones.us/ctexts/13treasures.html"
-   ],
-   "wiki": "Thirteen Treasures of the Island of Britain",
-   "chars": 12000
-  },
-  {
-   "key": "horses",
-   "urls": [
-    "https://www.maryjones.us/ctexts/bbc08.html"
-   ],
-   "wiki": "Welsh Triads",
-   "chars": 12000
-  },
-  {
-   "key": "knights",
-   "urls": [
-    "https://www.maryjones.us/ctexts/24knights.html"
-   ],
-   "wiki": "Twenty-four Knights of King Arthur's Court",
-   "chars": 12000
-  },
-  {
-   "key": "bonedd",
-   "urls": [
-    "https://www.maryjones.us/ctexts/bonedd.html"
-   ],
-   "wiki": "Bonedd Gwŷr y Gogledd",
-   "chars": 12000
-  },
-  {
-   "key": "harleian",
-   "urls": [
-    "https://www.maryjones.us/ctexts/harleian.html"
-   ],
-   "wiki": "Harleian genealogies",
-   "chars": 12000
-  },
-  {
-   "key": "bonedd-saint",
-   "urls": [
-    "https://www.maryjones.us/ctexts/bonedd_seint.html"
-   ],
-   "wiki": "Bonedd y Saint",
-   "chars": 12000
-  },
-  {
-   "key": "dares",
-   "urls": [
-    "https://www.maryjones.us/ctexts/dares.html"
-   ],
-   "wiki": "Dares Phrygius",
-   "chars": 10000
-  },
-  {
-   "key": "tysilio",
-   "urls": [
-    "https://www.maryjones.us/ctexts/tysillo.html"
-   ],
-   "wiki": "Brut Tysilio",
-   "chars": 12000
-  },
-  {
-   "key": "six-ages",
-   "urls": [
-    "https://www.maryjones.us/ctexts/elis.html"
-   ],
-   "wiki": "Elis Gruffydd",
-   "chars": 12000
-  },
-  {
-   "key": "glyndwr-letters",
-   "urls": [
-    "https://www.maryjones.us/ctexts/textsadam.htm"
-   ],
-   "wiki": "Owain Glyndŵr",
-   "chars": 15000
-  },
-  {
-   "key": "annales",
-   "urls": [
-    "https://www.maryjones.us/ctexts/owainglyndwr.htm"
-   ],
-   "wiki": "Annales Oweni Glyndwr",
-   "chars": 10000
-  },
-  {
-   "key": "cattwg",
-   "urls": [
-    "https://www.maryjones.us/ctexts/cattwg.html"
-   ],
-   "wiki": "Iolo Manuscripts",
-   "chars": 12000
-  },
-  {
-   "key": "third-triads",
-   "urls": [
-    "https://www.maryjones.us/ctexts/triads3.html"
-   ],
-   "wiki": "Myvyrian Archaiology of Wales",
-   "chars": 12000
-  },
-  {
-   "key": "poems-lyric",
-   "wiki": "Iolo Morganwg",
-   "chars": 12000
-  },
-  {
-   "key": "burial",
-   "wiki": "Glastonbury Abbey",
-   "chars": 6000
+   "raw": [
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=St%20Chad%20Gospels"
+   ]
   }
- ],
- "wiki_chars": 8000
+ ]
 }
