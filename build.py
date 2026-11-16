@@ -2458,7 +2458,8 @@ def book_page(i):
                 + (bi("See every page online", "Gweld pob tudalen ar-lein") if hub[4] == "pages" else bi("The library’s record of it", "Cofnod y llyfrgell ohono"))
                 + ' ↗</a> ' + btns)
     btns += f' <a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a>' if b["id"] in OB.MSS.HUB else ""
-    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}'
+    listen = LSN.page_player("book", b["id"], b["en"], b["cy"], first(b["en_t"]), first(b["cy_t"]), pg["pEn"], pg["pCy"], e)   # nothing until it is recorded
+    body = (f'<section class="article"><div class="wrap narrow">{listen}{where}{alt}'
             f'{prose_bi(pg["pEn"], pg["pCy"], "story prose", figs=OB.FIGS)}{lit_fig(b.get("pic2"), "lr-fig")}'
             f'<p class="l-links">{btns}</p></div></section>')
     ppl = "".join(lit_person_chip(s) for s in pg.get("people", []))
