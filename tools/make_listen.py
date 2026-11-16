@@ -95,6 +95,8 @@ VOICES = {
     # +cy2: the same, spotting more Welsh names (tools/welsh_words.py is_welsh_wide); +nia: those names said by Nia
     "azure:en-GB-AdaMultilingualNeural+cy2": ("azure", "en", "en-GB-AdaMultilingualNeural+cy2", "Ada"),
     "azure:en-GB-AdaMultilingualNeural+nia": ("azure", "en", "en-GB-AdaMultilingualNeural+nia", "Ada"),
+    # +slow: as +cy2, with each Welsh name said a little more slowly
+    "azure:en-GB-AdaMultilingualNeural+slow": ("azure", "en", "en-GB-AdaMultilingualNeural+slow", "Ada"),
     "azure:cy-GB-AledNeural": ("azure", "cy", "cy-GB-AledNeural", "Aled"),
     "azure:cy-GB-NiaNeural": ("azure", "cy", "cy-GB-NiaNeural", "Nia"),
     # Kokoro (free, Apache 2.0, hexgrad/Kokoro-82M): British English voices, and its best American one for comparison
@@ -227,7 +229,7 @@ class Azure(Engine):
     def __init__(self, voice):
         voice, _, mode = voice.partition("+")
         self.voice, self.lang, self.mode = voice, voice[:5], mode
-        self.welsh = mode in ("cy", "cy2", "nia")
+        self.welsh = mode in ("cy", "cy2", "nia", "slow")
         self.key, self.region = os.environ["AZURE_SPEECH_KEY"], os.environ.get("AZURE_SPEECH_REGION", "uksouth")
         self.last = 0.0
 
@@ -239,6 +241,8 @@ class Azure(Engine):
                 body += f'<break time="{int(before * 1000)}ms"/>'
             if self.mode == "nia":  # each Welsh name in Nia's own Welsh voice; the voices are split out below
                 body += WW.mark(escape(text), cy_words(True), lambda run: f"\x00{run}\x01", wide=True)
+            elif self.mode == "slow":
+                body += WW.mark(escape(text), cy_words(True), lambda run: f'<lang xml:lang="cy-GB"><prosody rate="-12%">{run}</prosody></lang>', wide=True)
             elif self.welsh:
                 body += WW.mark(escape(text), cy_words(self.mode == "cy2"), lambda run: f'<lang xml:lang="cy-GB">{run}</lang>', wide=self.mode == "cy2")
             else:
