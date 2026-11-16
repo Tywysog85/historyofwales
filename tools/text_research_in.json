@@ -1,33 +1,21 @@
 {
  "branch": "claude/project-thread-0q2gx5",
- "out": "_research/text/ms",
+ "out": "_research/text/ms2",
  "items": [
   {
-   "key": "juvencus",
+   "key": "juv",
    "raw": [
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Juvencus%20Cambridge",
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Juvencus%20manuscript",
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Ff.4.42",
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Juvencus%20englynion"
+    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Juvencus%20cryptogram.jpg",
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Cyfeilliog",
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Cambridge%20Juvencus"
    ]
   },
   {
-   "key": "martianus",
+   "key": "mart",
    "raw": [
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Martianus%20Capella%20Corpus%20Christi%20153",
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Corpus%20Christi%20College%20MS%20153",
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=Martianus%20Capella%20manuscript%20Welsh%20glosses"
-   ]
-  },
-  {
-   "key": "chad",
-   "urls": [
-    "https://lichfield.ou.edu/",
-    "https://lichfield.as.uky.edu/",
-    "https://www.lichfield-cathedral.org/the-st-chad-gospels"
-   ],
-   "raw": [
-    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=St%20Chad%20Gospels"
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Martianus%20Capella%20De%20nuptiis%20manuscript",
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Martianus%20Capella%20miniature",
+    "https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Martianus%20Capella"
    ]
   }
  ]
