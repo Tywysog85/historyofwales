@@ -1034,6 +1034,8 @@ from person_long import CITES as _PRLONG  # noqa: E402  (the fuller person pages
 S.update(_PRLONG)
 from place_long import CITES as _PLLONG  # noqa: E402  (the fuller place pages, src/place_long_*.py)
 S.update(_PLLONG)
+from town_long import CITES as _TWLONG  # noqa: E402  (the fuller town pages, src/town_rich_*.py)
+S.update(_TWLONG)
 
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
 
