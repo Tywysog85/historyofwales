@@ -1,0 +1,170 @@
+Speech recogniser: techiaith/wav2vec2-xlsr-53-ft-cy-en (error 0.158 on real recordings)
+real recording   'Cymru'                            heard 'cymru'  error 0.00
+real recording   'Cymraeg'                          heard 'cymraeg'  error 0.00
+real recording   'Croeso'                           heard 'croeso'  error 0.00
+real recording   'Diolch'                           heard 'diolch'  error 0.00
+real recording   'Hiraeth'                          heard 'iraedh'  error 0.29
+real recording   'Iechyd da'                        heard 'iechyd da'  error 0.00
+real recording   'Cwtch'                            heard 'cwt'  error 0.40
+real recording   'Eisteddfod'                       heard 'eisteddfod steddfod'  error 0.90
+real recording   'Senedd'                           heard 'senef'  error 0.33
+real recording   'Cofiwch Dryweryn'                 heard 'cofiwch dryweryn'  error 0.00
+Real recordings: average error 0.192
+
+bu_tts:benyw-de-pro          'Cymru'                            heard 'cymru'  error 0.00
+bu_tts:benyw-de-pro          'Cymraeg'                          heard 'acan yr aig'  error 1.00
+bu_tts:benyw-de-pro          'Croeso'                           heard 'croeso'  error 0.00
+bu_tts:benyw-de-pro          'Diolch'                           heard 'tialch'  error 0.33
+bu_tts:benyw-de-pro          'Hiraeth'                          heard 'hiraith'  error 0.14
+bu_tts:benyw-de-pro          'Iechyd da'                        heard 'iechyd da'  error 0.00
+bu_tts:benyw-de-pro          'Cwtch'                            heard 'gwtt'  error 0.60
+bu_tts:benyw-de-pro          'Eisteddfod'                       heard 'eisteddfod'  error 0.00
+bu_tts:benyw-de-pro          'Senedd'                           heard 'siamaf'  error 0.83
+bu_tts:benyw-de-pro          'Cofiwch Dryweryn'                 heard 'cofiwch ti rw meryn'  error 0.38
+bu_tts:benyw-de-pro          'Aberffraw'                        heard 'a derllawn'  error 0.67
+bu_tts:benyw-de-pro          'Cynghanedd'                       heard 'pin hanol'  error 0.60
+bu_tts:benyw-de-pro          'Dinefwr'                          heard 'yn neddwr'  error 0.71
+bu_tts:benyw-de-pro          'Gruffudd ap Cynan'                heard 'geis i ddap cynnan'  error 0.47
+bu_tts:benyw-de-pro          'Gwynedd'                          heard 'pwynef'  error 0.43
+bu_tts:benyw-de-pro          'Llywelyn ap Gruffudd'             heard 'llaweilyn ap griffidd'  error 0.20
+bu_tts:benyw-de-pro          'Morgannwg'                        heard "ma'r cannwg"  error 0.44
+bu_tts:benyw-de-pro          'Owain Glyndŵr'                    heard 'owain gyndwr'  error 0.08
+bu_tts:benyw-de-pro          'Powys'                            heard 'powis'  error 0.20
+bu_tts:benyw-de-pro          'Ynys Môn'                         heard 'yn nis môn'  error 0.38
+== bu_tts:benyw-de-pro: average error 0.373
+
+bu_tts:benyw-gogledd-pro     'Cymru'                            heard 'cymru'  error 0.00
+bu_tts:benyw-gogledd-pro     'Cymraeg'                          heard 'cymraeg'  error 0.00
+bu_tts:benyw-gogledd-pro     'Croeso'                           heard 'croeso'  error 0.00
+bu_tts:benyw-gogledd-pro     'Diolch'                           heard 'diolch'  error 0.00
+bu_tts:benyw-gogledd-pro     'Hiraeth'                          heard 'hiraeth'  error 0.00
+bu_tts:benyw-gogledd-pro     'Iechyd da'                        heard 'iechyd da'  error 0.00
+bu_tts:benyw-gogledd-pro     'Cwtch'                            heard 'cwt'  error 0.40
+bu_tts:benyw-gogledd-pro     'Eisteddfod'                       heard 'eisteddfod'  error 0.00
+bu_tts:benyw-gogledd-pro     'Senedd'                           heard 'senedd'  error 0.00
+bu_tts:benyw-gogledd-pro     'Cofiwch Dryweryn'                 heard 'cofiwch dryweryn'  error 0.00
+bu_tts:benyw-gogledd-pro     'Aberffraw'                        heard 'aberffaw'  error 0.11
+bu_tts:benyw-gogledd-pro     'Cynghanedd'                       heard 'cyn hanedd'  error 0.10
+bu_tts:benyw-gogledd-pro     'Dinefwr'                          heard 'di eu for'  error 0.57
+bu_tts:benyw-gogledd-pro     'Gruffudd ap Cynan'                heard 'pyrethydd apycynnan'  error 0.47
+bu_tts:benyw-gogledd-pro     'Gwynedd'                          heard 'gwynedd'  error 0.00
+bu_tts:benyw-gogledd-pro     'Llywelyn ap Gruffudd'             heard 'llywelyn nap gruffydd'  error 0.10
+bu_tts:benyw-gogledd-pro     'Morgannwg'                        heard 'mor canwg'  error 0.33
+bu_tts:benyw-gogledd-pro     'Owain Glyndŵr'                    heard 'owain flyndo'  error 0.23
+bu_tts:benyw-gogledd-pro     'Powys'                            heard 'powys'  error 0.00
+bu_tts:benyw-gogledd-pro     'Ynys Môn'                         heard 'benys môn'  error 0.25
+== bu_tts:benyw-gogledd-pro: average error 0.128
+
+bu_tts:gwryw-gogledd-pro     'Cymru'                            heard 'cymru'  error 0.00
+bu_tts:gwryw-gogledd-pro     'Cymraeg'                          heard 'cymraeg'  error 0.00
+bu_tts:gwryw-gogledd-pro     'Croeso'                           heard 'croeso'  error 0.00
+bu_tts:gwryw-gogledd-pro     'Diolch'                           heard 'diolch'  error 0.00
+bu_tts:gwryw-gogledd-pro     'Hiraeth'                          heard 'curaeth'  error 0.29
+bu_tts:gwryw-gogledd-pro     'Iechyd da'                        heard 'iechyd da'  error 0.00
+bu_tts:gwryw-gogledd-pro     'Cwtch'                            heard 'cwt'  error 0.40
+bu_tts:gwryw-gogledd-pro     'Eisteddfod'                       heard 'eisteddfod'  error 0.00
+bu_tts:gwryw-gogledd-pro     'Senedd'                           heard 'senef'  error 0.33
+bu_tts:gwryw-gogledd-pro     'Cofiwch Dryweryn'                 heard 'cofiwch drwy wefyn'  error 0.19
+bu_tts:gwryw-gogledd-pro     'Aberffraw'                        heard 'a beffraw'  error 0.22
+bu_tts:gwryw-gogledd-pro     'Cynghanedd'                       heard 'pryn hannedd'  error 0.40
+bu_tts:gwryw-gogledd-pro     'Dinefwr'                          heard 'dunefwr'  error 0.14
+bu_tts:gwryw-gogledd-pro     'Gruffudd ap Cynan'                heard 'cryffydd ap cynan'  error 0.18
+bu_tts:gwryw-gogledd-pro     'Gwynedd'                          heard 'gwynedd'  error 0.00
+bu_tts:gwryw-gogledd-pro     'Llywelyn ap Gruffudd'             heard 'dywelyn ap cruffydd'  error 0.20
+bu_tts:gwryw-gogledd-pro     'Morgannwg'                        heard "o'r canwg"  error 0.56
+bu_tts:gwryw-gogledd-pro     'Owain Glyndŵr'                    heard 'o wain contwr'  error 0.38
+bu_tts:gwryw-gogledd-pro     'Powys'                            heard 'powys'  error 0.00
+bu_tts:gwryw-gogledd-pro     'Ynys Môn'                         heard 'ynys môn'  error 0.00
+== bu_tts:gwryw-gogledd-pro: average error 0.164
+
+bu_tts:gwryw-gogledd-2       'Cymru'                            heard 'cymru'  error 0.00
+bu_tts:gwryw-gogledd-2       'Cymraeg'                          heard 'cymraeg'  error 0.00
+bu_tts:gwryw-gogledd-2       'Croeso'                           heard 'groeso'  error 0.17
+bu_tts:gwryw-gogledd-2       'Diolch'                           heard 'diolch'  error 0.00
+bu_tts:gwryw-gogledd-2       'Hiraeth'                          heard 'cu faeth'  error 0.57
+bu_tts:gwryw-gogledd-2       'Iechyd da'                        heard 'iechyd da'  error 0.00
+bu_tts:gwryw-gogledd-2       'Cwtch'                            heard 'qot'  error 0.80
+bu_tts:gwryw-gogledd-2       'Eisteddfod'                       heard 'eisted y fod'  error 0.30
+bu_tts:gwryw-gogledd-2       'Senedd'                           heard 'senef'  error 0.33
+bu_tts:gwryw-gogledd-2       'Cofiwch Dryweryn'                 heard 'cofiwch dryweryn'  error 0.00
+bu_tts:gwryw-gogledd-2       'Aberffraw'                        heard 'aberfhal'  error 0.33
+bu_tts:gwryw-gogledd-2       'Cynghanedd'                       heard 'cynghanedd'  error 0.00
+bu_tts:gwryw-gogledd-2       'Dinefwr'                          heard 'dynefwr'  error 0.14
+bu_tts:gwryw-gogledd-2       'Gruffudd ap Cynan'                heard 'driffi ddap cynnan'  error 0.35
+bu_tts:gwryw-gogledd-2       'Gwynedd'                          heard 'cwynedd'  error 0.14
+bu_tts:gwryw-gogledd-2       'Llywelyn ap Gruffudd'             heard 'cur oelin apgriffiau'  error 0.55
+bu_tts:gwryw-gogledd-2       'Morgannwg'                        heard 'mor canwb'  error 0.44
+bu_tts:gwryw-gogledd-2       'Owain Glyndŵr'                    heard 'o waun glyndwr'  error 0.15
+bu_tts:gwryw-gogledd-2       'Powys'                            heard 'powys'  error 0.00
+bu_tts:gwryw-gogledd-2       'Ynys Môn'                         heard 'ynys môn'  error 0.00
+== bu_tts:gwryw-gogledd-2: average error 0.215
+
+bu_tts:gwryw-de-1            'Cymru'                            heard 'gymru'  error 0.20
+bu_tts:gwryw-de-1            'Cymraeg'                          heard 'gymraeg'  error 0.14
+bu_tts:gwryw-de-1            'Croeso'                           heard 'croeso'  error 0.00
+bu_tts:gwryw-de-1            'Diolch'                           heard 'diolch'  error 0.00
+bu_tts:gwryw-de-1            'Hiraeth'                          heard 'hiraeth'  error 0.00
+bu_tts:gwryw-de-1            'Iechyd da'                        heard 'iechyd da'  error 0.00
+bu_tts:gwryw-de-1            'Cwtch'                            heard 'gwt'  error 0.60
+bu_tts:gwryw-de-1            'Eisteddfod'                       heard 'eisteddfod'  error 0.00
+bu_tts:gwryw-de-1            'Senedd'                           heard 'senia'  error 0.50
+bu_tts:gwryw-de-1            'Cofiwch Dryweryn'                 heard "coffi yw'ch dryweryn"  error 0.25
+bu_tts:gwryw-de-1            'Aberffraw'                        heard 'a bellaw'  error 0.56
+bu_tts:gwryw-de-1            'Cynghanedd'                       heard 'cynhanner'  error 0.40
+bu_tts:gwryw-de-1            'Dinefwr'                          heard 'dyneiddwr'  error 0.57
+bu_tts:gwryw-de-1            'Gruffudd ap Cynan'                heard 'cellydd ap gnân'  error 0.47
+bu_tts:gwryw-de-1            'Gwynedd'                          heard 'gwynedd'  error 0.00
+bu_tts:gwryw-de-1            'Llywelyn ap Gruffudd'             heard 'llywelyn a griffydd'  error 0.15
+bu_tts:gwryw-de-1            'Morgannwg'                        heard 'marc a nog'  error 0.56
+bu_tts:gwryw-de-1            'Owain Glyndŵr'                    heard 'owaun glyndwr'  error 0.08
+bu_tts:gwryw-de-1            'Powys'                            heard 'powys'  error 0.00
+bu_tts:gwryw-de-1            'Ynys Môn'                         heard 'bennys moan'  error 0.50
+== bu_tts:gwryw-de-1: average error 0.249
+
+bu_tts:gwryw-gogledd-1       'Cymru'                            heard 'cymru'  error 0.00
+bu_tts:gwryw-gogledd-1       'Cymraeg'                          heard 'cymraeg'  error 0.00
+bu_tts:gwryw-gogledd-1       'Croeso'                           heard 'croeso'  error 0.00
+bu_tts:gwryw-gogledd-1       'Diolch'                           heard 'diolch'  error 0.00
+bu_tts:gwryw-gogledd-1       'Hiraeth'                          heard 'heris'  error 0.71
+bu_tts:gwryw-gogledd-1       'Iechyd da'                        heard 'iechyd da'  error 0.00
+bu_tts:gwryw-gogledd-1       'Cwtch'                            heard 'cwnts'  error 0.60
+bu_tts:gwryw-gogledd-1       'Eisteddfod'                       heard 'eistyddfod'  error 0.10
+bu_tts:gwryw-gogledd-1       'Senedd'                           heard 'sienydd'  error 0.33
+bu_tts:gwryw-gogledd-1       'Cofiwch Dryweryn'                 heard 'cofiwdwr weryn'  error 0.31
+bu_tts:gwryw-gogledd-1       'Aberffraw'                        heard 'a beffaw'  error 0.33
+bu_tts:gwryw-gogledd-1       'Cynghanedd'                       heard 'gyfnhannedd'  error 0.40
+bu_tts:gwryw-gogledd-1       'Dinefwr'                          heard "dy'n efor"  error 0.57
+bu_tts:gwryw-gogledd-1       'Gruffudd ap Cynan'                heard 'cerifid ap cyman'  error 0.41
+bu_tts:gwryw-gogledd-1       'Gwynedd'                          heard 'cwyniaeth'  error 0.71
+bu_tts:gwryw-gogledd-1       'Llywelyn ap Gruffudd'             heard 'jywelyn ap cruffi'  error 0.30
+bu_tts:gwryw-gogledd-1       'Morgannwg'                        heard 'mor canwg'  error 0.33
+bu_tts:gwryw-gogledd-1       'Owain Glyndŵr'                    heard 'o wain dyndwr'  error 0.23
+bu_tts:gwryw-gogledd-1       'Powys'                            heard 'cywys'  error 0.40
+bu_tts:gwryw-gogledd-1       'Ynys Môn'                         heard 'ymys môn'  error 0.12
+== bu_tts:gwryw-gogledd-1: average error 0.294
+
+bu_tts:benyw-gogledd-1       'Cymru'                            heard 'cymru'  error 0.00
+bu_tts:benyw-gogledd-1       'Cymraeg'                          heard 'gymraeg'  error 0.14
+bu_tts:benyw-gogledd-1       'Croeso'                           heard 'croeso'  error 0.00
+bu_tts:benyw-gogledd-1       'Diolch'                           heard 'diolch'  error 0.00
+bu_tts:benyw-gogledd-1       'Hiraeth'                          heard 'hiraeth'  error 0.00
+bu_tts:benyw-gogledd-1       'Iechyd da'                        heard 'iechyd da'  error 0.00
+bu_tts:benyw-gogledd-1       'Cwtch'                            heard 'cots'  error 0.60
+bu_tts:benyw-gogledd-1       'Eisteddfod'                       heard 'ri steddfod'  error 0.20
+bu_tts:benyw-gogledd-1       'Senedd'                           heard 'synedd'  error 0.17
+bu_tts:benyw-gogledd-1       'Cofiwch Dryweryn'                 heard 'cofiwch dywering'  error 0.19
+bu_tts:benyw-gogledd-1       'Aberffraw'                        heard 'ondd erffal'  error 0.78
+bu_tts:benyw-gogledd-1       'Cynghanedd'                       heard 'pefhannedd'  error 0.50
+bu_tts:benyw-gogledd-1       'Dinefwr'                          heard 'dineddwr'  error 0.29
+bu_tts:benyw-gogledd-1       'Gruffudd ap Cynan'                heard 'ereiffydd ap cynnan'  error 0.29
+bu_tts:benyw-gogledd-1       'Gwynedd'                          heard 'gweinedd'  error 0.29
+bu_tts:benyw-gogledd-1       'Llywelyn ap Gruffudd'             heard 'llywelyng ap griffydd'  error 0.15
+bu_tts:benyw-gogledd-1       'Morgannwg'                        heard 'ma canw'  error 0.56
+bu_tts:benyw-gogledd-1       'Owain Glyndŵr'                    heard 'owain dylyndor'  error 0.23
+bu_tts:benyw-gogledd-1       'Powys'                            heard 'poweris'  error 0.60
+bu_tts:benyw-gogledd-1       'Ynys Môn'                         heard 'yn ys môn'  error 0.12
+== bu_tts:benyw-gogledd-1: average error 0.255
+
+Ranking: bu_tts:benyw-gogledd-pro 0.128, bu_tts:gwryw-gogledd-pro 0.164, bu_tts:gwryw-gogledd-2 0.215, bu_tts:gwryw-de-1 0.249, bu_tts:benyw-gogledd-1 0.255, bu_tts:gwryw-gogledd-1 0.294, bu_tts:benyw-de-pro 0.373
+
+Chosen voice: bu_tts:benyw-gogledd-pro
