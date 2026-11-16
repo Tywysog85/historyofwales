@@ -1,0 +1,187 @@
+"""Page addresses (Ifan, 16 November 2026): every page lives at a tidy address by language and kind,
+like /en/places/caernarfon and /cy/lleoedd/caernarfon, instead of /place-caernarfon.html and /cy/place-caernarfon.html.
+
+The build still names pages the old way inside (pages["place-caernarfon.html"], links like href="place-caernarfon.html"),
+so nothing else in the build has to know. At the very end relocate() moves each page to its new file and rewrites every
+link that points at a page. The old addresses are gone: there are no forwarding pages (Ifan's choice).
+
+The rule is the same here and in the small script at the top of every page (SHIM), which rewrites the links that the
+page's own scripts make (search results, the map, the quiz...), so both always agree:
+  index.html -> /            cy/index.html -> /cy/
+  people.html -> /en/people/ (a list page is the folder's own page)
+  person-rhys-ap-tewdwr.html -> /en/people/rhys-ap-tewdwr     cy/person-... -> /cy/pobl/rhys-ap-tewdwr
+  timeline.html -> /en/timeline   (a page of its own)
+GitHub Pages serves /en/people/rhys-ap-tewdwr from the file en/people/rhys-ap-tewdwr.html.
+Every page has <base href="/">, so pictures, scripts and data files are found from the top of the site wherever the page is.
+"""
+import html as _html
+import json
+import os
+import re
+
+# prefix of the old name: (English folder, Welsh folder, the list page that is the folder's own page, or None)
+SECTIONS = {
+    "person": ("people", "pobl", "people"),
+    "place": ("places", "lleoedd", None),
+    "event": ("events", "digwyddiadau", None),
+    "town": ("towns", "trefi", "towns"),
+    "book": ("books", "llyfrau", "books"),
+    "story": ("long-reads", "erthyglau", "stories"),
+    "legend": ("legends", "chwedlau", "legends"),
+    "visit": ("visit", "ymweld", "visit"),
+    "trail": ("trails", "llwybrau", "trails"),
+    "kings": ("kings", "brenhinoedd", "kings"),
+    "pack": ("teachers", "athrawon", "teachers"),
+    "mabinogi": ("mabinogion", "mabinogion", "mabinogion"),
+    "era": ("ages", "oesoedd", None),
+    "topic": ("topics", "pynciau", "topics"),
+    "saints": ("saints", "seintiau", "saints"),
+    "court": ("courts", "llysoedd", None),
+}
+INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
+STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top
+
+
+def _parts(name):
+    """'cy/person-x.html' -> ('cy', 'person-x'); None if it is not a page name."""
+    m = re.match(r"^(cy/)?([a-z0-9-]*?)(?:\.html)?$", name)
+    if not m:
+        return None
+    return ("cy" if m.group(1) else "en"), (m.group(2) or "index")
+
+
+def file_for(name):
+    """The file a page is written to, from its old name: 'person-x.html' -> 'en/people/x.html'."""
+    if name in STAY or not name.endswith(".html"):
+        return name
+    lang, base = _parts(name)
+    if base == "index":
+        return "index.html" if lang == "en" else "cy/index.html"
+    if base in INDEX:
+        sec = SECTIONS[INDEX[base]]
+        return f"{lang}/{sec[0 if lang == 'en' else 1]}/index.html"
+    pre, _, rest = base.partition("-")
+    if rest and pre in SECTIONS:
+        sec = SECTIONS[pre]
+        return f"{lang}/{sec[0 if lang == 'en' else 1]}/{rest}.html"
+    return f"{lang}/{base}.html"
+
+
+def url_for(name):
+    """The address a page is reached at, from its old name: 'person-x.html' -> '/en/people/x', 'people.html' -> '/en/people/'."""
+    f = file_for(name)
+    if f.endswith("index.html"):
+        return "/" + f[:-len("index.html")]
+    return "/" + (f[:-5] if f.endswith(".html") else f)
+
+
+def _old_target(v):
+    """An old-style link as written in the built pages -> (old page name, rest '#…' or '?…'), or None.
+    Every page used to have the top of the site as its base (the Welsh ones through <base href="../">)."""
+    m = re.match(r"^(?:\./|/)?((?:cy/)?(?:[a-z0-9-]+\.html)?)([?#].*)?$", v)
+    if not m:
+        return None
+    name, rest = m.group(1), m.group(2) or ""
+    if name in ("", "cy/"):
+        if not v.startswith(("./", "/", "cy/")) and v != "cy/":
+            return None   # "#part" or "?q": stays with the page (the SHIM fixes it on a click)
+        name += "index.html"
+    return name, rest
+
+
+def rewrite(doc, pages, base_url):
+    """Point every link to a page at its new address: attributes, and the site's own full addresses anywhere."""
+    def attr(m):
+        v = _html.unescape(m.group(2))
+        t = _old_target(v)
+        if not t or (pages is not None and t[0] not in pages):
+            return m.group(0)
+        return m.group(1) + _html.escape(url_for(t[0]) + t[1], quote=True) + m.group(3)
+
+    doc = re.sub(r'(\s(?:href|data-copy|data-href|data-link|action|data-share)=")([^"]*)(")', attr, doc)
+
+    def full(m):
+        name = m.group(1) or ""
+        name = name + "index.html" if name in ("", "cy/") else name
+        return base_url.rstrip("/") + url_for(name) if pages is None or name in pages else m.group(0)
+
+    return re.sub(re.escape(base_url) + r"((?:cy/)?(?:[a-z0-9-]+\.html)?)(?![\w./-])", full, doc)
+
+
+def shim():
+    """The script at the top of every page: <base href="/"> needs "#part" links fixed, and links made by the page's
+    scripts (old style, like "event-x.html") are turned into new addresses as soon as they appear."""
+    table = {k: [v[0], v[1]] for k, v in SECTIONS.items()}
+    index = {k: v for k, v in INDEX.items()}
+    return ('<script>(function(){var d=document,P=location.pathname,S=location.search,H=history,rs=H.replaceState,ps=H.pushState,'
+            'L=d.documentElement.lang==="cy"?"cy":"en",T=' + json.dumps(table, separators=(",", ":")) + ',I=' + json.dumps(index, separators=(",", ":")) + ';'
+            'function fx(u){return typeof u==="string"&&u.charAt(0)==="#"?P+S+u:u}'
+            'H.replaceState=function(s,t,u){return rs.call(H,s,t,fx(u))};H.pushState=function(s,t,u){return ps.call(H,s,t,fx(u))};'
+            # R("person-x.html#y") -> "/en/people/x#y"; anything that is not an old page name comes back unchanged
+            'function R(h,l){var m=/^(?:\\.\\/|\\/)?(cy\\/)?([a-z0-9-]+\\.html)?([?#].*)?$/.exec(h||"");if(!m||(!m[1]&&!m[2]&&!/^\\.\\//.test(h)))return h;'
+            'var g=m[1]?"cy":(l||L),b=(m[2]||"index.html").slice(0,-5),r=m[3]||"",k=g==="cy"?1:0,p;'
+            'if(b==="index")p=g==="cy"?"/cy/":"/";else if(I[b])p="/"+g+"/"+T[I[b]][k]+"/";'
+            'else{var i=b.indexOf("-"),x=i>0?b.slice(0,i):"";p=T[x]?"/"+g+"/"+T[x][k]+"/"+b.slice(i+1):"/"+g+"/"+b}return p+r}'
+            'window.hcRoute=R;'
+            'function fa(a){if(a.hasAttribute("hreflang"))return;var h=a.getAttribute("href");if(h==null||h.charAt(0)==="#")return;var n=R(h);if(n!==h)a.setAttribute("href",n)}'
+            'function sc(n){if(n.nodeType!==1)return;if(n.tagName==="A"&&n.hasAttribute("href"))fa(n);if(n.querySelectorAll)[].forEach.call(n.querySelectorAll("a[href]"),fa)}'
+            'try{new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="attributes")sc(m.target);else[].forEach.call(m.addedNodes,sc)})})'
+            '.observe(d.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:["href"]})}catch(e){}'
+            'd.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;fa(a);var h=a.getAttribute("href")||"";'
+            'if(h.charAt(0)==="#"){a.setAttribute("href",P+S+h);return}'
+            'var u=a.href.split("#"),N=function(x){return x.split("#")[0]};'
+            'if(u.length>1&&N(u[0])===N(location.href))a.setAttribute("href",P+S+"#"+u.slice(1).join("#"))},true)})()</script>\n')
+
+
+HEAD = '<base href="/">\n' + shim()
+_CY_HEAD = re.compile(r'<base href="\.\./">\n<script>\(function\(\)\{var P=location\.pathname.*?</script>\n', re.S)
+
+
+def _head(doc):
+    if _CY_HEAD.search(doc):
+        return _CY_HEAD.sub(lambda m: HEAD, doc, count=1)
+    return re.sub(r"(<head\b[^>]*>\n?)", lambda m: m.group(1) + HEAD, doc, count=1)
+
+
+def relocate(pages, base_url):
+    """{old name: html} -> {new file: html}, with every page link pointing at the new addresses."""
+    names = set(pages)
+    out = {}
+    for name, doc in pages.items():
+        if name.endswith(".html") and doc.lstrip().lower().startswith("<!doctype html"):
+            doc = rewrite(_head(doc), names, base_url)
+        out[file_for(name)] = doc
+    assert len(out) == len(pages), "two pages would share one address"
+    return out
+
+
+def rewrite_text(text, pages, base_url):
+    """The site's full addresses in a feed, sitemap or email (pages=None: any old page name)."""
+    return rewrite(text, None if pages is None else set(pages), base_url)
+
+
+_A = re.compile(r'<a\b[^>]*?\shref="([^"]*)"', re.I)
+_SCRIPTS = re.compile(r"<(script|style|template)\b.*?</\1\s*>", re.S | re.I)
+
+
+def check(files, static):
+    """Every link to a page of the site must reach a file: [(file, link)] for the ones that do not."""
+    have = set(files) | set(static)
+    bad = []
+    for f, doc in files.items():
+        if not f.endswith(".html"):
+            continue
+        for h in _A.findall(_SCRIPTS.sub("", doc)):
+            h = _html.unescape(h).split("#")[0].split("?")[0]
+            if not h.startswith("/") or h.startswith("//"):
+                if h and not re.match(r"^[a-z][a-z0-9+.-]*:", h, re.I) and re.search(r"\.html$", h):
+                    bad.append((f, h))   # an old-style page link that was not rewritten
+                continue
+            p = h.lstrip("/")
+            last = p.rsplit("/", 1)[-1]
+            if "." in last and not last.endswith(".html"):
+                continue   # a picture, feed or other file, not a page
+            t = p + "index.html" if (p == "" or p.endswith("/")) else (p if last.endswith(".html") else p + ".html")
+            if t not in have:
+                bad.append((f, h))
+    return bad

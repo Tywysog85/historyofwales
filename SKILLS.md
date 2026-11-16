@@ -76,6 +76,12 @@ This file collects the techniques and lessons from building History of Wales. Ad
 - The other pages use `bi()` in `build.py`, which writes both languages as `.l-en` and `.l-cy` spans that CSS shows or hides.
 - Welsh dates use CC/OC instead of BC/AD.
 
+### Page addresses (16 November 2026)
+- Pages live at tidy addresses by language and kind: `/en/people/rhys-ap-tewdwr`, `/cy/pobl/rhys-ap-tewdwr`, `/en/places/caernarfon`, `/cy/lleoedd/caernarfon`; a list page is its folder's own page (`/en/people/`); other pages are `/en/timeline`, `/cy/timeline`. The home pages stay `/` and `/cy/`. Ifan chose this with **no forwarding pages**: the old `person-….html` addresses are gone.
+- Inside the build nothing changed: pages are still named `person-x.html` and link to each other that way. At the end `src/routes.py` (`relocate()`) moves each page to its file (`en/people/x.html`; GitHub Pages serves it without `.html`) and rewrites every link, canonical, hreflang, sitemap and feed address. The folder names are in `SECTIONS` there.
+- Every page has `<base href="/">`, so pictures and scripts are found from the top of the site. A small script at the top of every page (`routes.shim()`) turns links made by the page's scripts (search results, map cards, quiz) into new addresses as they appear, and fixes `#part` links. In scripts, use `hcRoute("event-x.html")` to get an address (it gives the Welsh one on Welsh pages).
+- The build stops if any link points at an address with no page. Tools that read `_site` must look in sub-folders, and use `routes.file_for()` / `routes.url_for()` for an old name (see `tools/weekly_email.py`, `tools/indexnow.py`). To try the site locally, serve `_site` with a server that adds `.html` to an address without one, as GitHub Pages does.
+
 ### Photos from Wikimedia Commons
 - Link to the image directly with `https://commons.wikimedia.org/wiki/Special:FilePath/<File name>?width=640`, and credit it with a link to the file page.
 - Every photo has a fallback: if it fails to load, the illustration shows instead.

@@ -20,6 +20,7 @@ import towns as TW  # noqa: E402
 import photos as PH  # noqa: E402
 import eventpages as EP  # noqa: E402
 import welshpages as WP  # noqa: E402
+import routes as ROUTES  # noqa: E402  (page addresses like /en/places/caernarfon: src/routes.py)
 import listen as LSN  # noqa: E402  (long reads read aloud: src/listen.py, src/static/listen.js)
 import cites as CITE  # noqa: E402  (sources beside the claims: [[cite:...]] markers, src/cites.py)
 import booklinks as BL  # noqa: E402  (a checked web page for books in the reading lists, src/booklinks.py)
@@ -5329,7 +5330,18 @@ def main():
         print("\n".join("  " + b for b in sorted(set(broken))[:200]))
         if os.environ.get("ALLOW_BROKEN_LINKS") != "1":
             sys.exit(1)
-    for name, text in pages.items():
+    files = ROUTES.relocate(pages, BASE_URL)   # every page to its address, like /en/people/rhys-ap-tewdwr (src/routes.py)
+    sm = ROUTES.rewrite_text(sm, pages, BASE_URL)
+    static = set()
+    for root_, _dirs, fs in os.walk(os.path.join(SRC, "static")):
+        static |= {os.path.relpath(os.path.join(root_, f), os.path.join(SRC, "static")).replace(os.sep, "/") for f in fs}
+    lost = ROUTES.check(files, static | set(shared_files))
+    if lost:
+        print(f"BROKEN LINKS after the move to the new addresses: {len(lost)}")
+        print("\n".join(f"  {f} -> {h}" for f, h in sorted(set(lost))[:200]))
+        if os.environ.get("ALLOW_BROKEN_LINKS") != "1":
+            sys.exit(1)
+    for name, text in files.items():
         write(os.path.join(out, name), text)
     for name, text in shared_files.items():
         write(os.path.join(out, name), text)
@@ -5347,7 +5359,7 @@ def main():
     for name, text in quiz_week_files(pages).items():   # the weekly quiz, a file a week
         write(os.path.join(out, name), text)
     write(os.path.join(out, "onthisday.json"), json.dumps(otd_rows(), ensure_ascii=False, separators=(",", ":")))
-    write(os.path.join(out, "feed.xml"), feed_xml(otd_rows()))
+    write(os.path.join(out, "feed.xml"), ROUTES.rewrite_text(feed_xml(otd_rows()), pages, BASE_URL))
     write(os.path.join(out, "whatsnew.json"), json.dumps(WN.NEWS, ensure_ascii=False))
     write(os.path.join(out, "search.json"), json.dumps(search_index(), ensure_ascii=False, separators=(",", ":")))
     write(os.path.join(out, ".nojekyll"), "")
@@ -5361,7 +5373,7 @@ def main():
         write(os.path.join(a, "index.html"), index_fragment)
         for p in pages:
             if p != "index.html" and "/" not in p:
-                shutil.copy(os.path.join(out, p), os.path.join(a, p))
+                shutil.copy(os.path.join(out, ROUTES.file_for(p)), os.path.join(a, p))
         for f in os.listdir(os.path.join(SRC, "static")):
             if f.endswith((".png", ".svg", ".js")) and f != "sw.js":
                 shutil.copy(os.path.join(SRC, "static", f), os.path.join(a, f))

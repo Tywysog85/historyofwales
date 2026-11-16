@@ -19,6 +19,7 @@ import datetime, html, json, os, sys, urllib.error, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "src"))
+import routes as R  # noqa: E402  (page addresses: src/routes.py)
 SITE = os.environ.get("SITE_URL", "https://historyofwales.cymru/")
 SITE_DIR = os.path.join(ROOT, "_site")
 KIND_ORDER = {"ev": 0, "born": 1, "died": 1, "custom": 2, "feast": 3}
@@ -45,7 +46,7 @@ GREAT_DAYS = {"03-01": ("Saint David’s Day", "person-dewi-sant.html"), "09-16"
 def page_of(link):
     """The page a link points at, without its #part, if it is a page of the site that has a share picture."""
     p = (link or "").split("#")[0]
-    if not p.endswith(".html") or "/" in p or p in ("index.html", "404.html") or not os.path.exists(os.path.join(SITE_DIR, p)):
+    if not p.endswith(".html") or "/" in p or p in ("index.html", "404.html") or not os.path.exists(os.path.join(SITE_DIR, R.file_for(p))):
         return None
     cards = os.path.join(SITE_DIR, "cards")
     if os.path.isdir(cards) and not os.path.exists(os.path.join(cards, p[:-5] + ".jpg")):
@@ -105,11 +106,11 @@ def pick_story(week, days):
         title = great[2] if great and great[0] == r[3] and len(great) > 2 else r[3]
         return {"page": p, "kicker": f"{ERA_NAME.get(r[8], 'Welsh history')} · {when}", "colour": ERA.get(r[8], GOLD),
                 "title": title, "text": r[5]}
-    stories = sorted(f for f in os.listdir(SITE_DIR) if f.startswith("story-") and f.endswith(".html") and page_of(f))
+    stories = sorted(p for p in ("story-" + f for f in os.listdir(os.path.dirname(os.path.join(SITE_DIR, R.file_for("story-x.html")))) if f.endswith(".html") and f != "index.html") if page_of(p))
     if not stories:
         return None
     p = stories[week % len(stories)]
-    src = open(os.path.join(SITE_DIR, p), encoding="utf-8").read()
+    src = open(os.path.join(SITE_DIR, R.file_for(p)), encoding="utf-8").read()
     grab = lambda name: (src.split(f'<meta property="og:{name}" content="', 1)[1].split('"', 1)[0] if f'og:{name}" content="' in src else "")
     title = html.unescape(grab("title")).split(" | ")[0].split(" · ")[0]
     return {"page": p, "kicker": "A long read for the week", "colour": GOLD, "title": title, "text": html.unescape(grab("description"))}
@@ -236,7 +237,7 @@ def build(today):
                'You are getting this because you signed up on the website. '
                '<a href="{{ unsubscribe }}" style="color:#7d8494">Unsubscribe</a> · <a href="{{ mirror }}" style="color:#7d8494">View in your browser</a></p></td></tr>')
 
-    body = "".join(out)
+    body = R.rewrite_text("".join(out), None, SITE)   # old page names -> the new addresses
     doc = f'''<!doctype html>
 <html lang="en" xmlns="http://www.w3.org/1999/xhtml">
 <head>
