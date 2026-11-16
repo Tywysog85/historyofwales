@@ -1,66 +1,14 @@
 {
  "branch": "claude/project-thread-menccr",
- "out": "_research/text/merthyr2",
+ "out": "_research/text/merthyr3",
  "wiki_chars": 9000,
- "page_chars": 16000,
+ "page_chars": 30000,
  "cy_chars": 3000,
  "items": [
   {
-   "key": "x2:cynon",
-   "wiki": "",
+   "key": "x3:coords",
    "urls": [
-    "http://cynonculture.co.uk/wordpress/merthyr-tydfil/lewis-lewis-merthyr-riots-1831/"
-   ]
-  },
-  {
-   "key": "x2:school",
-   "wiki": "",
-   "urls": [
-    "https://schoolhistory.co.uk/industrial/merthyr-rising/"
-   ]
-  },
-  {
-   "key": "x2:newgate",
-   "wiki": "",
-   "urls": [
-    "https://pascalbonenfant.com/18c/newgatecalendar/lewis_lewis_richard_lewis_david_hughes_thomas_vaughan_david_thomas_and_others.html"
-   ]
-  },
-  {
-   "key": "x2:ggat",
-   "wiki": "",
-   "urls": [
-    "https://heneb.org.uk/archive/ggat/cadw/historic_landscape/Merthyr_Tydfil/English/Merthyr_Main.htm",
-    "https://www.ggat.org.uk/cadw/historic_landscape/Merthyr_Tydfil/English/Merthyr_001.htm"
-   ]
-  },
-  {
-   "key": "x2:dwbdic",
-   "wiki": "",
-   "urls": [
-    "https://biography.wales/article/s-LEWI-RIC-1807",
-    "https://bywgraffiadur.cymru/article/s-LEWI-RIC-1807"
-   ]
-  },
-  {
-   "key": "x2:dwbguest",
-   "wiki": "",
-   "urls": [
-    "https://biography.wales/article/s-GUES-JOH-1785"
-   ]
-  },
-  {
-   "key": "x2:teifi",
-   "wiki": "",
-   "urls": [
-    "https://teifidancer-teifidancer.blogspot.com/2019/06/the-merthyr-rising-of-1831.html"
-   ]
-  },
-  {
-   "key": "x2:marxist",
-   "wiki": "",
-   "urls": [
-    "https://marxist.com/the-merthyr-rising-1831-rage-rebellion-and-the-red-flag.htm"
+    "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&format=json&redirects=1&colimit=max&titles=Cyfarthfa_Castle|Cyfarthfa_Ironworks|Dowlais_Ironworks|Penydarren_Ironworks|Plymouth_Ironworks|Ynysfach_Engine_House|Pont-y-Cafnau|Penydarren_House|Merthyr_Tydfil|Hirwaun|Penderyn|Dowlais|Cefn-coed-y-cymmer|Dowlais_Stables|Merthyr_Tydfil_Central_Library|Cardiff_Market|Aberavon|Ystradfellte|Abercanaid|Troedyrhiw|Georgetown,_Merthyr_Tydfil|Penydarren|Twynyrodyn|Heolgerrig|Pentrebach|Brecon"
    ]
   }
  ]
