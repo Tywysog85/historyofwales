@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Shane Williams, Katherine Jenkins and the miner’s son who won at fifty", "Shane Williams, Katherine Jenkins a mab y glöwr a enillodd yn hanner cant",
+     "Fuller pages in English and Welsh for eight more people of Wales today: Julien Macdonald, Joe Calzaghe, Ioan Gruffudd, Kelly Jones, Mark Williams, Shane Williams, Luke Evans and Katherine Jenkins, with sources beside every claim.",
+     "Tudalennau llawnach yn Gymraeg a Saesneg i wyth arall o bobl Cymru heddiw: Julien Macdonald, Joe Calzaghe, Ioan Gruffudd, Kelly Jones, Mark Williams, Shane Williams, Luke Evans a Katherine Jenkins, gyda ffynonellau wrth bob honiad.",
+     "person-mark-williams-snooker.html"),
     ("2026-11-16", "Tanni Grey-Thompson, Michael Sheen and the band that wrote St David’s Day into its contract", "Tanni Grey-Thompson, Michael Sheen a’r band a ysgrifennodd Ddydd Gŵyl Ddewi i’w gytundeb",
      "Fuller pages in English and Welsh for eight more people of Wales today: Eluned Morgan, Carwyn Jones, Tanni Grey-Thompson, Cerys Matthews, Catherine Zeta-Jones, Michael Sheen, James Dean Bradfield and Gruff Rhys, with sources beside every claim.",
      "Tudalennau llawnach yn Gymraeg a Saesneg i wyth arall o bobl Cymru heddiw: Eluned Morgan, Carwyn Jones, Tanni Grey-Thompson, Cerys Matthews, Catherine Zeta-Jones, Michael Sheen, James Dean Bradfield a Gruff Rhys, gyda ffynonellau wrth bob honiad.",
