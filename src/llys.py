@@ -96,7 +96,7 @@ UI = dict(
 )
 
 
-JS_V = "6"   # raise when llys3d.js or the llys-* pictures change, so browsers fetch the new ones
+JS_V = "7"   # raise when llys3d.js or the llys-* pictures change, so browsers fetch the new ones
 
 # Starts the 3D when the visitor presses "Enter the court". Slow connections, data saver, phones with 1 GB of memory or less,
 # and browsers without 3D are offered still pictures of each stop instead (src/static/llys-still-<id>.webp), with a button to
