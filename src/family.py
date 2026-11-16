@@ -370,7 +370,7 @@ def _ext(url, en, cy):
 def page():
     bi, e, section, hero, prose_bi, SITE, PERSON = g["bi"], g["e"], g["section"], g["hero"], g["prose_bi"], g["SITE"], g["PERSON"]
 
-    jump = ('<nav class="chips l-jump" aria-label="Sections / Adrannau">' + "".join(
+    jump = ('<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(
         f'<a class="chip" href="#{h}">{bi(a, b)}</a>' for h, a, b in (
             ("fh-names", "Ap and ferch", "Ap a ferch"), ("fh-surnames", "Surnames", "Cyfenwau"), ("fh-steps", "Step by step", "Gam wrth gam"),
             ("fh-records", "Which records?", "Pa gofnodion?"), ("fh-tips", "Tips", "Cynghorion"), ("fh-back", "Further back", "Ymhellach yn ôl"))) + "</nav>")

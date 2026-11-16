@@ -194,11 +194,11 @@ def az_page(have):
     for c in letters:
         items = ""
         for t in groups[c]:
-            sub = f'<small class="l-en" lang="en">{e(t["cy"])}</small>' if t["cy"] != t["en"] else ""
+            sub = f' <small class="l-en" lang="cy">{e(t["cy"])}</small>' if t["cy"] != t["en"] else ""  # the Welsh word, said in Welsh
             items += (f'<div class="ref-item" id="az-{t["id"]}" data-ref-item><dt>{bi(t["en"], t["cy"])}{g["new_tag"]("az", t["id"])}{sub}</dt>'
                       f'<dd>{bi(t["dEn"], t["dCy"])}{link_chips(t["see"], have)}</dd></div>')
         body += f'<div class="ref-group" id="az-{c}" data-ref-group><h2>{c}</h2><dl class="ref-list">{items}</dl></div>'
-    tools = (f'<div class="ref-tools"><input class="ref-filter" type="search" data-ref-filter placeholder="Find a word… / Chwilio am air…" aria-label="Filter the A–Z / Hidlo’r A–Y" autocomplete="off"></div>'
+    tools = (f'<div class="ref-tools"><input class="ref-filter" type="search" data-ref-filter placeholder="Find a word…‖Chwilio am air…" aria-label="Filter the A–Z‖Hidlo’r A–Y" autocomplete="off"></div>'
              + bar)
     tools = g["just_added"]("az", terms, lambda t: f'#az-{t["id"]}', lambda t: (t["en"], t["cy"])) + tools
     n = len(terms)
@@ -224,7 +224,7 @@ def questions_page(have):
         qs = "".join(f'<details class="ref-q" id="q-{q["id"]}" data-ref-item><summary>{bi(q["qEn"], q["qCy"])}{g["new_tag"]("faq", q["id"])}</summary>'
                      f'<div class="ref-a"><p>{bi(q["aEn"], q["aCy"])}</p>{link_chips(q["see"], have)}</div></details>' for q in gr["qs"])
         body += f'<div class="ref-group" id="qs-{gr["id"]}" data-ref-group><h2 class="ref-gh">{bi(gr["en"], gr["cy"])}</h2>{qs}</div>'
-    tools = (f'<div class="ref-tools"><input class="ref-filter" type="search" data-ref-filter placeholder="Find a question… / Chwilio am gwestiwn…" aria-label="Filter the questions / Hidlo’r cwestiynau" autocomplete="off">'
+    tools = (f'<div class="ref-tools"><input class="ref-filter" type="search" data-ref-filter placeholder="Find a question…‖Chwilio am gwestiwn…" aria-label="Filter the questions‖Hidlo’r cwestiynau" autocomplete="off">'
              f'<button type="button" class="btn" data-ref-open>{bi("Open all", "Agor y cyfan")}</button></div>' + jump)
     allq = [q for gr in FAQ.GROUPS for q in gr["qs"]]
     tools = g["just_added"]("faq", allq, lambda q: f'#q-{q["id"]}', lambda q: (q["qEn"], q["qCy"])) + tools
@@ -347,7 +347,7 @@ def towns_page(have):
                       f"Beth yw ystyr {n} o enwau lleoedd Cymru, a beth ddigwyddodd yno. Neu teipiwch unrhyw enw i’r datgodiwr i weld ystyr ei rannau.", art="cross")
             + g["section"](decoder, top=True)
             + g["section"](f'<div class="tw-top"><div class="tw-mapbox">{towns_map(rows)}</div><div><p>{bi("Tap a dot on the map to jump to that place, or pick a county.", "Tapiwch ddot ar y map i neidio i’r lle hwnnw, neu dewiswch sir.")}</p>{jump}'
-                           f'<input class="ref-filter" type="search" data-ref-filter placeholder="Find a town… / Chwilio am dref…" aria-label="Filter the towns / Hidlo’r trefi" autocomplete="off"></div></div>'
+                           f'<input class="ref-filter" type="search" data-ref-filter placeholder="Find a town…‖Chwilio am dref…" aria-label="Filter the towns‖Hidlo’r trefi" autocomplete="off"></div></div>'
                            + groups + f'<p class="ref-none" data-ref-none hidden>{bi("No town in the list matches. Try the decoder above, which works for any name.", "Does dim tref yn y rhestr yn cyfateb. Rhowch gynnig ar y datgodiwr uchod, sy’n gweithio i unrhyw enw.")}</p>',
                            "The places", "Y lleoedd")
             + g["section"](gloss, "The words in Welsh place names", "Y geiriau mewn enwau lleoedd"))
@@ -410,7 +410,7 @@ def battles_page(have):
     cards = ""
     for b in rows:
         where = "" if b["geo"] else f'<span class="bt-nomap"> · {bi("not on the map", "nid ar y map")}</span>'
-        vs = "".join(f'<span>{bi(*BT.AGAINST[v])}</span>' for v in b["vs"])
+        vs = ", ".join(f'<span>{bi(*BT.AGAINST[v])}</span>' for v in b["vs"])  # a real comma, not a CSS ::before dot, so it is read aloud and copied
         cards += (f'<article class="bt-card bt-{b["win"]}" id="b-{b["id"]}" data-ref-item data-vs="{" ".join(b["vs"])}" style="--c:{g["COL"][b["era"]]}">'
                   f'{g["see_pic"](b["see"], "castle")}<p class="bt-date">{bi(b["dEn"], b["dCy"])} · <span class="bt-k">{bi(*WIN[b["win"]])}</span>{where}{g["new_tag"]("battle", b["id"])}</p>'
                   f'<h3>{bi(b["en"], b["cy"])}</h3><p class="bt-vs"><b>{bi("Against", "Yn erbyn")}:</b> {vs}</p><p class="bt-side">{bi(b["sEn"], b["sCy"])}</p><p>{bi(b["tEn"], b["tCy"])}</p>{link_chips(b["see"], have)}</article>')
@@ -426,9 +426,9 @@ def battles_page(have):
             + g["section"](g["just_added"]("battle", rows, lambda b: f'#b-{b["id"]}', lambda b: ((b["en"], b["cy"]) if b["dEn"] in b["en"] else (f'{b["en"]} ({b["dEn"]})', f'{b["cy"]} ({b["dCy"]})')))
                            + f'<div class="tw-top"><div class="tw-mapbox">{battles_map(rows)}{legend}</div><div>'
                            f'<p>{bi(f"The Normans took England in five years; Wales held out for 216. Here is every battle the chronicles let us name, against Rome, the Saxons, the Vikings, the Normans, the kings of England and more, {nw} of them Welsh victories. Pick who a battle was against below, or tap a cross on the map.", f"Cymerodd y Normaniaid Loegr mewn pum mlynedd; daliodd Cymru allan am 216. Dyma bob brwydr y mae’r croniclau’n gadael i ni ei henwi, yn erbyn Rhufain, y Saeson, y Llychlynwyr, y Normaniaid, brenhinoedd Lloegr a mwy, {nw} ohonynt yn fuddugoliaethau Cymreig. Dewiswch yn erbyn pwy y bu brwydr isod, neu tapiwch groes ar y map.")}</p>'
-                           f'<input class="ref-filter" type="search" data-ref-filter placeholder="Find a battle, a leader or a year… / Chwilio am frwydr, arweinydd neu flwyddyn…" aria-label="Filter the battles / Hidlo’r brwydrau" autocomplete="off">'
+                           f'<input class="ref-filter" type="search" data-ref-filter placeholder="Find a battle, a leader or a year…‖Chwilio am frwydr, arweinydd neu flwyddyn…" aria-label="Filter the battles‖Hidlo’r brwydrau" autocomplete="off">'
                            f'<p style="margin-top:1rem"><a class="btn" href="castles.html">{bi("The castles map", "Map y cestyll")} →</a> <a class="btn" href="story-longbow.html">{bi("The Welsh longbow", "Y bwa hir Cymreig")} →</a></p></div></div>'
-                           f'<h2 class="bt-h">{bi("Who the battles were against", "Yn erbyn pwy y bu’r brwydrau")}</h2><nav class="bt-chips" aria-label="Who the battles were against / Yn erbyn pwy">{chips}</nav>'
+                           f'<h2 class="bt-h">{bi("Who the battles were against", "Yn erbyn pwy y bu’r brwydrau")}</h2><nav class="bt-chips" aria-label="Who the battles were against‖Yn erbyn pwy">{chips}</nav>'
                            f'<div class="bt-list" data-ref-group>{cards}</div><p class="ref-none" data-ref-none hidden>{bi("No battle matches that.", "Does dim brwydr yn cyfateb.")}</p>', top=True))
     return g["page"]("battles.html", "Battles of Wales: a map and list · History of Wales",
                      f"{n} battles of Welsh history on a map, and who each was against: Romans, Saxons, Vikings, Normans, English kings and more. Catraeth, Crug Mawr, Crogen, Cymerau, Cilmeri, Mynydd Hyddgen, Bryn Glas, Bosworth, Fishguard and the Merthyr and Newport risings.",
@@ -456,7 +456,7 @@ BATTLE_CSS = """
 .bt-chips button small{color:var(--muted);font:500 .75rem var(--f-mono);margin-left:.2rem}
 .bt-chips button:hover{border-color:var(--gold,#e8c65a)}
 .bt-chips button[aria-pressed="true"]{background:var(--gold,#e8c65a);border-color:var(--gold,#e8c65a);color:#1a1a1a}.bt-chips button[aria-pressed="true"] small{color:#1a1a1a}
-.bt-vs{font-size:.85rem;color:var(--muted);margin:.25rem 0 0!important}.bt-vs span+span::before{content:" · "}
+.bt-vs{font-size:.85rem;color:var(--muted);margin:.25rem 0 0!important}
 .bt-off{display:none!important}.bt-map .bt-dot.bt-dim{opacity:.12;pointer-events:none}
 """
 VS_JS = r"""<script>(function(){var bs=[].slice.call(document.querySelectorAll(".bt-chips button"));if(!bs.length)return;
@@ -500,8 +500,8 @@ def documents_page(have):
                       f"{n} o ddogfennau a luniodd Gymru, o Gesar ar y Derwyddon i’r Senedd, pob un gyda’i geiriau ei hun, beth a wnaeth a ble i’w chael.", art="book")
             + g["section"](g["just_added"]("doc", rows, lambda d: f'#doc-{d["id"]}', lambda d: ((d["en"], d["cy"]) if d["dEn"] in d["en"] else (f'{d["en"]} ({d["dEn"]})', f'{d["cy"]} ({d["dCy"]})')))
                            + f'<p class="ref-intro">{bi("Where a document’s exact words are known, they are quoted from a published translation. Where they are not, we say what it says in our own words and mark it “in short”. The Laws of Hywel Dda have their own page.", "Lle mae union eiriau dogfen yn hysbys, fe’u dyfynnir o gyfieithiad cyhoeddedig. Lle nad ydynt, rydym yn dweud beth mae’n ei ddweud yn ein geiriau ein hunain ac yn ei nodi’n “yn fyr”. Mae gan Gyfreithiau Hywel Dda eu tudalen eu hunain.")} <a href="laws.html">{bi("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")} →</a></p>'
-                           f'<input class="ref-filter dc-filter" type="search" data-ref-filter placeholder="Find a document, a person or a year… / Chwilio am ddogfen, person neu flwyddyn…" aria-label="Filter the documents / Hidlo’r dogfennau" autocomplete="off">'
-                           f'<nav class="dc-jump" aria-label="Documents / Dogfennau">{jump}</nav>'
+                           f'<input class="ref-filter dc-filter" type="search" data-ref-filter placeholder="Find a document, a person or a year…‖Chwilio am ddogfen, person neu flwyddyn…" aria-label="Filter the documents‖Hidlo’r dogfennau" autocomplete="off">'
+                           f'<nav class="dc-jump" aria-label="Documents‖Dogfennau">{jump}</nav>'
                            f'<div class="bt-list" data-ref-group>{cards}</div><p class="ref-none" data-ref-none hidden>{bi("No document matches that.", "Does dim dogfen yn cyfateb.")}</p>', top=True))
     return g["page"]("documents.html", "Key documents of Welsh history · History of Wales",
                      f"{n} key documents of Welsh history in their own words: the Treaty of Montgomery, Owain Glyndŵr’s Pennal letter, the Acts of Union, the Blue Books, Hen Wlad fy Nhadau, Tynged yr Iaith and more.",
@@ -686,7 +686,7 @@ def maps_page(have):
                       f"{len(stages)} maps of Wales, from the four peoples who faced Rome to the Senedd today: the kingdoms, the princes, the March, the shires and the councils.",
                       f"{len(stages)} o fapiau o Gymru, o’r pedwar llwyth a wynebodd Rufain i’r Senedd heddiw: y teyrnasoedd, y tywysogion, y Mers, y siroedd a’r cynghorau.", art="roman")
             + g["section"](defs + f'<p class="ref-intro">{bi("Scroll down to watch the map of Wales change, or jump to a year. Borders before 1974 are drawn with modern council areas as building blocks, so they are close rather than exact.", "Sgroliwch i lawr i wylio map Cymru’n newid, neu neidiwch i flwyddyn. Mae’r ffiniau cyn 1974 wedi’u llunio gydag ardaloedd cynghorau modern fel blociau adeiladu, felly maent yn agos yn hytrach nag yn union.")}</p>'
-                           f'<nav class="dc-jump mp-jump" aria-label="Maps / Mapiau">{jump}</nav>'
+                           f'<nav class="dc-jump mp-jump" aria-label="Maps‖Mapiau">{jump}</nav>'
                            f'<p><a class="btn" href="map.html">{bi("Play the moving map", "Chwarae’r map symudol")} →</a></p>'
                            f'<div class="mp-list">{cards}</div>', top=True))
     return g["page"]("maps.html", "Maps of Wales through time · History of Wales",
@@ -783,11 +783,11 @@ def sites_page(have):
             f'<ul id="cm-res" class="cm-res" role="listbox" hidden></ul></div>'
             f'<div class="cm-btns"><button type="button" class="btn" id="cm-near">{bi("Sites near me", "Safleoedd yn agos ataf")}</button>'
             f'<button type="button" class="btn ghost" id="cm-rand">{bi("Surprise me", "Synnwch fi")}</button></div>'
-            f'<div class="cm-chips" role="group" aria-label="Kinds of site / Mathau o safle">{chips}</div></div>')
-    mapbox = (f'<div class="cm-wrap">{tool}<div class="cm-map" id="cm-map" tabindex="0" aria-label="Map of the historic sites of Wales / Map o safleoedd hanesyddol Cymru">'
+            f'<div class="cm-chips" role="group" aria-label="Kinds of site‖Mathau o safle">{chips}</div></div>')
+    mapbox = (f'<div class="cm-wrap">{tool}<div class="cm-map" id="cm-map" tabindex="0" aria-label="Map of the historic sites of Wales‖Map o safleoedd hanesyddol Cymru">'
               f'<noscript><p>{bi("The map needs JavaScript. The sites you can visit are listed below.", "Mae angen JavaScript ar y map. Rhestrir y safleoedd y gallwch ymweld â nhw isod.")}</p></noscript>'
-              f'<div class="cm-zoom"><button type="button" id="cm-in" aria-label="Zoom in / Chwyddo i mewn">+</button><button type="button" id="cm-out" aria-label="Zoom out / Chwyddo allan">−</button>'
-              f'<button type="button" id="cm-home" aria-label="Whole of Wales / Cymru gyfan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div>'
+              f'<div class="cm-zoom"><button type="button" id="cm-in" aria-label="Zoom in‖Chwyddo i mewn">+</button><button type="button" id="cm-out" aria-label="Zoom out‖Chwyddo allan">−</button>'
+              f'<button type="button" id="cm-home" aria-label="Whole of Wales‖Cymru gyfan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2"/></svg></button></div>'
               f'<p class="cm-hint" id="cm-hint">{bi("Drag to move, pinch or scroll to zoom, tap a dot", "Llusgwch i symud, pinsiwch neu sgroliwch i chwyddo, tapiwch ddot")}</p></div>'
               f'<div class="cm-side"><div id="cm-card" class="cm-card" aria-live="polite" tabindex="0">'
               f'<p class="eyebrow">{bi(f"{n_all:,} historic sites", f"{n_all:,} o safleoedd hanesyddol")}</p>'

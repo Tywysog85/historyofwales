@@ -238,8 +238,8 @@
     var b = e.target.closest("[data-share]");
     if (!b) { if (pop && !e.target.closest(".share-pop")) close(); return; }
     var can = d.querySelector('link[rel="canonical"]'), url = can ? can.href : location.href.split("#")[0];
-    var title = d.title.replace(/ · History of Wales$/, ""), text = title + " · History of Wales";
-    if (navigator.share) { navigator.share({ title: text, url: url }).catch(function () {}); return; }
+    var title = d.title.replace(/ · History of Wales$/, ""), text = b.dataset.shareText || title + " · History of Wales";
+    if (navigator.share) { navigator.share(b.dataset.shareText ? { title: title, text: text, url: url } : { title: text, url: url }).catch(function () {}); return; }
     if (pop) { close(); return; }
     var u = encodeURIComponent(url), t = encodeURIComponent(text);
     pop = d.createElement("div"); pop.className = "share-pop"; pop.setAttribute("role", "menu");

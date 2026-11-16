@@ -164,6 +164,13 @@ def _outside_scripts(doc, fn):
     return "".join(out)
 
 
+def _word_gaps(doc):
+    """A bold name followed straight by its date or note (<b>Bryn Celli Ddu</b><small>c. 3000 BC</small>) is read by a
+    screen reader, and copied, as one word: "Bryn Celli Dduc. 3000 BC". These sit in block or flex boxes, where a space
+    does not show, so one goes between them (site audit, November 2026)."""
+    return _outside_scripts(doc, lambda t: re.sub(r"</(b|strong)><(small|span)\b", r"</\1> <\2", t))
+
+
 def _home_links(doc):
     """Links to the home page say "./" (the address everyone uses, /), not "index.html": from / a link to index.html#chapters
     loaded the whole page again instead of scrolling to the chapters."""
@@ -176,6 +183,18 @@ def _swap_data_cy(doc):
                   lambda m: f"<{m.group(1)}{m.group(2)}>{m.group(3)}</{m.group(1)}>", doc)
 
 
+# An attribute that must speak one language (aria-label, title, placeholder, alt) is written "English‖Cymraeg" by the
+# build (src: build.py and friends). Each page keeps only its own half, so a screen reader on the English page no longer
+# hears "Search / Chwilio" (site audit, November 2026). Pages with no Welsh twin (404) keep both, as "English / Cymraeg".
+_ATTR_BI = re.compile(r'(\s[\w:-]+=")([^"‖<>]*)‖([^"<>]*)(")')
+
+
+def attr_lang(doc, lang=None):
+    pick = {"en": lambda m: m.group(1) + m.group(2) + m.group(4), "cy": lambda m: m.group(1) + m.group(3) + m.group(4)}.get(
+        lang, lambda m: m.group(1) + m.group(2) + " / " + m.group(3) + m.group(4))
+    return _ATTR_BI.sub(pick, doc) if "‖" in doc else doc
+
+
 def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
     """Return the pages with Welsh twins added under cy/. `pages` maps file name to finished HTML."""
     out = {}
@@ -184,9 +203,9 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
     boot_en, boot_cy = boot, boot.replace('h.classList.add("js");', 'h.classList.add("js","cy");h.lang="cy";')
     for name, doc in pages.items():
         if name.endswith(".html"):
-            doc = _home_links(doc)
+            doc = _word_gaps(_home_links(doc))
         if name in SKIP or "/" in name or not doc.lstrip().lower().startswith("<!doctype html"):
-            out[name] = doc
+            out[name] = attr_lang(doc)
             continue
         en_url, cy_url = base_url + name, base_url + "cy/" + name
         if name == "index.html":
@@ -198,7 +217,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
                f'<link rel="alternate" hreflang="x-default" href="{en_url}">\n')
 
         # English
-        en = _strip_lang(doc, "l-cy")
+        en = attr_lang(_strip_lang(doc, "l-cy"), "en")
         en = re.sub(r'(<link rel="canonical" href="[^"]*">\n)', lambda m: m.group(1) + alt, en, count=1)
         en = en.replace(lang_boot, boot_en + (HOME_PREF if name == "index.html" else ""), 1).replace(lang_js, SWITCH_JS, 1)
         en = _with_switch_js(en.replace(SWITCH_BUTTONS, _switch(en_href, cy_href_from_en, "en"), 1))
@@ -206,7 +225,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         out[name] = en
 
         # Cymraeg
-        cy = _strip_lang(doc, "l-en")
+        cy = attr_lang(_strip_lang(doc, "l-en"), "cy")
         cy = _swap_data_cy(cy)
         h1 = _first(cy, r"<h1\b[^>]*>(.*?)</h1>")
         lede = _first(cy, r'<p class="lede"[^>]*>(.*?)</p>') or _first(cy, r'<main id="main">.*?<p\b[^>]*>(.{80,}?)</p>')

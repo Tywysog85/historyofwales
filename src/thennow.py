@@ -332,7 +332,7 @@ def figure(p, small=False):
     sizes = "(max-width: 960px) 100vw, 60rem"
     img = lambda kind, alt: (f'<img src="thennow/{p["id"]}-{kind}{sfx}.webp" srcset="{srcset(kind)}" sizes="{sizes}" width="{w}" height="{h}" '
                              f'alt="{alt}" loading="lazy" decoding="async">')
-    label = _e(f"{p['en']}: drag to compare {when_en} with today / Llusgwch i gymharu {when_cy} â heddiw")
+    label = _e(f"{p['en']}: drag to compare {when_en} with today‖{p['cy']}: llusgwch i gymharu {when_cy} â heddiw")
     return (f'<figure class="thn" data-thn="{p["id"]}"><div class="thn-stage" style="--ar:{ar:.4f}">'
             + img("now", alt_n)
             + f'<div class="thn-then">{img("then", alt_t)}</div>'
@@ -368,4 +368,4 @@ def page_main(link_of):
         h = f'<a href="{href}">{name}</a>' if href else name
         cards += (f'<article class="thn-card" id="{p["id"]}" data-cat="{p["cat"]}"><h2>{h}</h2>'
                   f'<p class="thn-when">{_bi(_e(p["then"][4]) + " · today", _e(p["then"][5]) + " · heddiw")}</p>{figure(p)}</article>')
-    return (f'<div class="thn-chips" role="toolbar" aria-label="Show / Dangos">{chips}</div><div class="thn-list">{cards}</div>')
+    return (f'<div class="thn-chips" role="toolbar" aria-label="Show‖Dangos">{chips}</div><div class="thn-list">{cards}</div>')

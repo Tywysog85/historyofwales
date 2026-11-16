@@ -61,7 +61,7 @@ CSS = """
 .pinfo .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .8rem 2rem }
 .pinfo p { margin: 0; font: 500 .8rem/1.6 var(--f-mono); letter-spacing: .03em; color: var(--muted) }
 .pinfo .pi-who b { color: var(--ink); font-weight: 600 }
-.pinfo .pi-sep { opacity: .5; margin-inline: .45rem }
+.pinfo .pi-sep { opacity: .5; margin-inline: .2rem }
 .pinfo .pi-links { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem }
 .pinfo a { color: var(--ink); text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--red) 70%, transparent); text-underline-offset: 3px }
 .pinfo a:hover { color: var(--gold) }
@@ -138,7 +138,7 @@ def page_info(path, title, first=None):
     """The author, dates and 'Spotted a mistake?' strip at the foot of a page. first: ISO date first published, or None."""
     en, cy = author()
     t = title.replace(" · History of Wales", "")
-    sep = '<span class="pi-sep" aria-hidden="true">·</span>'
+    sep = ' <span class="pi-sep" aria-hidden="true">·</span> '
     who = f'{bi("Written by", "Ysgrifennwyd gan")} <b>{bi(en, cy)}</b>'
     pub = ""
     if first:

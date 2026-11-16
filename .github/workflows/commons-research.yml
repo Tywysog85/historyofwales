@@ -39,5 +39,5 @@ jobs:
           git add -f _research
           git diff --cached --quiet && exit 0
           git commit -m "Picture research results (tools/commons_research.py)"
-          for i in 1 2 3; do git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep 5; done
+          for i in 1 2 3; do git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep 5; done
           echo "Could not push the results; start the look-up again from the Actions tab."
