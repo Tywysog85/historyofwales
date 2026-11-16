@@ -1,8 +1,163 @@
 {
- "branch": "",
- "out": "_research/text/next",
- "wiki_chars": 9000,
- "page_chars": 9000,
- "cy_chars": 2500,
- "items": []
+ "branch": "claude/project-thread-gyljem",
+ "out": "_research/text/slate",
+ "wiki_chars": 14000,
+ "page_chars": 12000,
+ "cy_chars": 4000,
+ "items": [
+  {
+   "key": "slate:industry",
+   "wiki": "Slate_industry_in_Wales",
+   "urls": []
+  },
+  {
+   "key": "slate:penrhyn",
+   "wiki": "Penrhyn_Quarry",
+   "urls": []
+  },
+  {
+   "key": "slate:dinorwic",
+   "wiki": "Dinorwic_Quarry",
+   "urls": []
+  },
+  {
+   "key": "slate:llechwedd",
+   "wiki": "Llechwedd",
+   "urls": []
+  },
+  {
+   "key": "slate:oakeley",
+   "wiki": "Oakeley_Quarry",
+   "urls": []
+  },
+  {
+   "key": "slate:ffestiniog-rly",
+   "wiki": "Ffestiniog_Railway",
+   "urls": []
+  },
+  {
+   "key": "slate:nwqu",
+   "wiki": "North_Wales_Quarrymen's_Union",
+   "urls": []
+  },
+  {
+   "key": "slate:castle",
+   "wiki": "Penrhyn_Castle",
+   "urls": []
+  },
+  {
+   "key": "slate:pennant",
+   "wiki": "Richard_Pennant,_1st_Baron_Penrhyn",
+   "urls": []
+  },
+  {
+   "key": "slate:lordpenrhyn",
+   "wiki": "George_Douglas-Pennant,_2nd_Baron_Penrhyn",
+   "urls": []
+  },
+  {
+   "key": "slate:parry",
+   "wiki": "W._J._Parry",
+   "urls": [
+    "https://biography.wales/article/s-PARR-JOH-1842"
+   ]
+  },
+  {
+   "key": "slate:segontium",
+   "wiki": "Segontium",
+   "urls": []
+  },
+  {
+   "key": "slate:museum",
+   "wiki": "National_Slate_Museum",
+   "urls": []
+  },
+  {
+   "key": "slate:unesco",
+   "wiki": "Slate_Landscape_of_Northwest_Wales",
+   "urls": [
+    "https://whc.unesco.org/en/list/1633/"
+   ]
+  },
+  {
+   "key": "slate:portpenrhyn",
+   "wiki": "Port_Penrhyn",
+   "urls": []
+  },
+  {
+   "key": "slate:nantlle",
+   "wiki": "Nantlle_Valley",
+   "urls": []
+  },
+  {
+   "key": "slate:corris",
+   "wiki": "Corris_Railway",
+   "urls": []
+  },
+  {
+   "key": "slate:penrhynrly",
+   "wiki": "Penrhyn_Quarry_Railway",
+   "urls": []
+  },
+  {
+   "key": "slate:padarnrly",
+   "wiki": "Padarn_Railway",
+   "urls": []
+  },
+  {
+   "key": "slate:porthmadog",
+   "wiki": "Porthmadog",
+   "urls": []
+  },
+  {
+   "key": "slate:blaenau",
+   "wiki": "Blaenau_Ffestiniog",
+   "urls": []
+  },
+  {
+   "key": "slate:bethesda",
+   "wiki": "Bethesda,_Gwynedd",
+   "urls": []
+  },
+  {
+   "key": "slate:aberystwyth",
+   "wiki": "Aberystwyth_University",
+   "urls": []
+  },
+  {
+   "key": "slate:bangoruni",
+   "wiki": "Bangor_University",
+   "urls": []
+  },
+  {
+   "key": "slate:lockout",
+   "wiki": "Penrhyn_Quarry_strike",
+   "urls": []
+  },
+  {
+   "key": "slate:roofing",
+   "wiki": "Slate",
+   "urls": []
+  },
+  {
+   "key": "slate:welsh-slate-exports",
+   "wiki": "Welsh_slate",
+   "urls": []
+  },
+  {
+   "key": "slate:assheton",
+   "wiki": "Thomas_Assheton_Smith",
+   "urls": []
+  },
+  {
+   "key": "slate:gee",
+   "wiki": "Thomas_Gee_(publisher)",
+   "urls": []
+  },
+  {
+   "key": "slate:fairlie",
+   "wiki": "Robert_Francis_Fairlie",
+   "urls": []
+  }
+ ]
 }
