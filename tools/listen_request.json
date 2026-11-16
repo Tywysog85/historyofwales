@@ -4,22 +4,7 @@
  "cy": "azure:cy-GB-NiaNeural",
  "only": [],
  "redo": false,
- "sample": {
-  "id": "welsh-names",
-  "sections": 3,
-  "voices": [
-   "azure:en-GB-AdaMultilingualNeural+slow"
-  ],
-  "text": {
-   "title": "Welsh names, read aloud",
-   "en": [
-    "A short test of how the English voice says Welsh names.",
-    "Llywelyn ap Gruffudd held his court at Garth Celyn and guarded the pass at Dolwyddelan. Owain Glyndŵr was proclaimed Prince of Wales at Glyndyfrdwy in the year 1400, and the kings of Gwynedd ruled from Aberffraw on Ynys Môn.",
-    "Taliesin sang for Urien of Rheged, and Maelgwn Gwynedd kept his court at Deganwy. In the Mabinogi, Culhwch seeks Olwen, and Pwyll meets Rhiannon at Arberth.",
-    "Pilgrims still walk to Pennant Melangell, Ystrad Fflur and Tyddewi. From Harlech to Pwllheli, and from Machynlleth to Pontypridd, the Eisteddfod has gathered the poets of Cymru, while Cardiff and Swansea keep their English names."
-   ]
-  }
- },
+ "sample": null,
  "pages": [
   "event-*",
   "person-*",
@@ -533,6 +518,15 @@
   "place-dinefwr",
   "place-dolbadarn",
   "place-ybere",
-  "place-caerffili"
+  "place-caerffili",
+  "place-garthcelyn",
+  "place-dolwyddelan",
+  "place-llysrhosyr",
+  "place-cricieth",
+  "place-dolforwyn",
+  "place-dryslwyn",
+  "place-carregcennen",
+  "place-ewloe",
+  "place-dinasbran"
  ]
 }
