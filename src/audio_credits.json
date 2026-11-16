@@ -7,6 +7,14 @@
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
  },
+ "aberffraw": {
+  "text": "Aberffraw",
+  "kind": "voice",
+  "voice": "bu_tts:benyw-gogledd-pro",
+  "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
+  "licence": "CC-BY",
+  "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
  "afon": {
   "text": "afon",
   "kind": "voice",
@@ -464,6 +472,14 @@
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
  },
+ "cynghanedd": {
+  "text": "Cynghanedd",
+  "kind": "voice",
+  "voice": "bu_tts:benyw-gogledd-pro",
+  "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
+  "licence": "CC-BY",
+  "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
  "da-iawn-diolch": {
   "text": "Da iawn, diolch",
   "kind": "voice",
@@ -506,6 +522,14 @@
   "text": "Dim problem",
   "kind": "voice",
   "voice": "bu_tts:gwryw-gogledd-pro",
+  "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
+  "licence": "CC-BY",
+  "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
+ "dinefwr": {
+  "text": "Dinefwr",
+  "kind": "voice",
+  "voice": "bu_tts:benyw-gogledd-pro",
   "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
@@ -734,6 +758,14 @@
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
  },
+ "gruffudd-ap-cynan": {
+  "text": "Gruffudd ap Cynan",
+  "kind": "voice",
+  "voice": "bu_tts:benyw-gogledd-pro",
+  "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
+  "licence": "CC-BY",
+  "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
  "gwaddol": {
   "text": "Gwaddol",
   "kind": "voice",
@@ -769,6 +801,14 @@
   "text": "Gŵyl Dewi",
   "kind": "voice",
   "voice": "bu_tts:gwryw-gogledd-pro",
+  "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
+  "licence": "CC-BY",
+  "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
+ "gwynedd": {
+  "text": "Gwynedd",
+  "kind": "voice",
+  "voice": "bu_tts:benyw-gogledd-pro",
   "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
@@ -911,6 +951,14 @@
   "licence": "CC0",
   "page": "https://commons.wikimedia.org/wiki/File:LL-Q9309_(cym)-OwenBlacker-llys.wav"
  },
+ "llywelyn-ap-gruffudd": {
+  "text": "Llywelyn ap Gruffudd",
+  "kind": "voice",
+  "voice": "bu_tts:benyw-gogledd-pro",
+  "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
+  "licence": "CC-BY",
+  "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
  "mabinogi": {
   "text": "Mabinogi",
   "kind": "voice",
@@ -989,6 +1037,14 @@
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
  },
+ "morgannwg": {
+  "text": "Morgannwg",
+  "kind": "voice",
+  "voice": "bu_tts:benyw-gogledd-pro",
+  "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
+  "licence": "CC-BY",
+  "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
  "mynedfa": {
   "text": "Mynedfa",
   "kind": "voice",
@@ -1061,6 +1117,14 @@
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
  },
+ "owain-glyndwr": {
+  "text": "Owain Glyndŵr",
+  "kind": "voice",
+  "voice": "bu_tts:benyw-gogledd-pro",
+  "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
+  "licence": "CC-BY",
+  "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
  "paned-o-de-plis": {
   "text": "Paned o de, plîs",
   "kind": "voice",
@@ -1112,6 +1176,14 @@
   "text": "Pob lwc",
   "kind": "voice",
   "voice": "bu_tts:gwryw-gogledd-pro",
+  "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
+  "licence": "CC-BY",
+  "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
+ "powys": {
+  "text": "Powys",
+  "kind": "voice",
+  "voice": "bu_tts:benyw-gogledd-pro",
   "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
@@ -1355,6 +1427,14 @@
   "speaker": "Rhodri77",
   "licence": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Cy-ynys.ogg"
+ },
+ "ynys-mon": {
+  "text": "Ynys Môn",
+  "kind": "voice",
+  "voice": "bu_tts:benyw-gogledd-pro",
+  "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
+  "licence": "CC-BY",
+  "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
  },
  "yr-hen-ogledd": {
   "text": "Yr Hen Ogledd",
