@@ -164,7 +164,7 @@ const STOPS = {
   fire: [[MP.x + 52, MP.z - 40], [MP.x, PL + 3, MP.z], 52],
   today: [[MC.x + 34, MC.z + 44], [MC.x, MTOP - 1.5, MC.z], 50],
 };
-const START = { x: -40, z: 46, yaw: -Math.PI / 2 + .2 };
+const START = { x: GATE.x - 1, z: BR.z1 + 7, yaw: Math.atan2(-1, BR.z1 + 7 - MP.z - 10) };   // Ifan: start at the bridge and the gate, stop 1
 
 // ---------- the buildings ----------
 function build(K) {
