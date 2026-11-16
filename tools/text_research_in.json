@@ -1,20 +1,45 @@
 {
  "branch": "claude/project-thread-nah5er",
- "out": "_research/text/dafydd",
+ "out": "_research/text/dafydd2",
  "wiki_chars": 40000,
- "page_chars": 30000,
+ "page_chars": 60000,
  "cy_chars": 30000,
  "items": [
-  {"key": "person:dafydd-ap-gwilym", "wiki": "Dafydd_ap_Gwilym",
-   "raw": ["https://dafyddapgwilym.net/index.php", "https://dafyddapgwilym.net/index_eng.php", "https://www.dafyddapgwilym.net/eng/3win.php"]},
-  {"key": "cywydd", "wiki": "Cywydd", "urls": ["https://cy.wikipedia.org/wiki/Cywydd"]},
-  {"key": "cynghanedd", "wiki": "Cynghanedd", "urls": ["https://cy.wikipedia.org/wiki/Cynghanedd"]},
-  {"key": "dyfalu", "urls": ["https://cy.wikipedia.org/wiki/Dyfalu", "https://cy.wikipedia.org/wiki/Llatai"]},
-  {"key": "ifor-hael", "wiki": "Ifor_Hael", "urls": ["https://cy.wikipedia.org/wiki/Ifor_Hael"]},
-  {"key": "hendregadredd", "wiki": "Hendregadredd_Manuscript", "urls": ["https://cy.wikipedia.org/wiki/Llawysgrif_Hendregadredd"]},
-  {"key": "gruffudd-gryg", "wiki": "Gruffudd_Gryg", "urls": ["https://cy.wikipedia.org/wiki/Gruffudd_Gryg"]},
-  {"key": "poems-cy", "urls": ["https://cy.wikipedia.org/wiki/Trafferth_mewn_Tafarn", "https://cy.wikipedia.org/wiki/Yr_Wylan", "https://cy.wikipedia.org/wiki/Merched_Llanbadarn", "https://cy.wikipedia.org/wiki/Y_Gwynt_(cerdd)", "https://cy.wikipedia.org/wiki/Morfudd_(cariad_Dafydd_ap_Gwilym)", "https://cy.wikipedia.org/wiki/Dyddgu"]},
-  {"key": "wikisource", "raw": ["https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Dafydd%20ap%20Gwilym&srlimit=50&format=json", "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=wylan&srlimit=50&format=json", "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=%22Dafydd%20ab%20Gwilym%22&srlimit=50&format=json", "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=%22Dafydd%20ap%20Gwilym%22&srlimit=50&format=json"]},
-  {"key": "talley-yew", "urls": ["https://en.wikipedia.org/wiki/Talley_Abbey", "https://en.wikipedia.org/wiki/Llywelyn_ap_Gwilym"]}
+  {
+   "key": "dgnet",
+   "raw": [
+    "https://dafyddapgwilym.net/introduction/poem_list_eng.php",
+    "https://dafyddapgwilym.net/introduction/rhestr_cerddi_cym.php",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+169+poemsMenuEng.anv&x=.htm",
+    "https://dafyddapgwilym.net/introduction/cynnwys_content_eng.php"
+   ]
+  },
+  {
+   "key": "wscy",
+   "raw": [
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Gwaith%20Dafydd%20ap%20Gwilym%20%28testun%20cyfansawdd%29&x=.json",
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Dafydd%20ap%20Gwilym%20Detholiad%20o%27i%20Farddoniaeth%20%28testun%20cyfansawdd%29&x=.json",
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Yr%20Wylan&x=.json",
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Gwaith%20Iolo%20Goch/Marwnad%20Dafydd%20ab%20Gwilym&x=.json",
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Gwaith%20Iolo%20Goch/Englyn%20ar%20Feddfaen%20Dafydd%20ab%20Gwilym&x=.json",
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Awdl%20i%20Ifor%20Hael&x=.json",
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Gwaith%20Ieuan%20Brydydd%20Hir/Llys%20Ifor%20Hael&x=.json",
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Cywydd%20Marwnad%20Dafydd%20ap%20Gwilym&x=.json",
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Farwnad%20I%20Lywelyn%20ap%20Gwilym&x=.json",
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Gwaith%20Dafydd%20ap%20Gwilym/Rhagymadrodd&x=.json",
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Enwogion%20Ceredigion/Dafydd%20ab%20Gwilym&x=.json"
+   ]
+  },
+  {
+   "key": "wsen",
+   "raw": [
+    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20the%20Gull&x=.json",
+    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20the%20Wind&x=.json",
+    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Dictionary%20of%20National%20Biography%2C%201885-1900/Ivor%20Hael&x=.json",
+    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=1911%20Encyclop%C3%A6dia%20Britannica/Dafydd%20ab%20Gwilym&x=.json",
+    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20Ivor%20the%20Generous%20%282%29&x=.json",
+    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20Dyddgu&x=.json"
+   ]
+  }
  ]
 }
