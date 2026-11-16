@@ -8,6 +8,7 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "More on the old books of Wales", "Rhagor am hen lyfrau Cymru", "Twenty-two of the old books have new sections with sources: the drawings found under ultraviolet light in the Black Book, the bedroom cupboard where the Hendregadredd Manuscript turned up, Arthur’s twelve battles, the Hengwrt Chaucer and more.", "Mae adrannau newydd gyda ffynonellau gan ddau ar hugain o’r hen lyfrau: y lluniau a gafwyd dan olau uwchfioled yn y Llyfr Du, y cwpwrdd llofft lle daeth Llawysgrif Hendregadredd i’r golwg, deuddeg brwydr Arthur, Chaucer Hengwrt a mwy.", "book-black.html"),
     ("2026-11-16", "What the names mean", "Ystyr yr enwau",
      "Over a hundred historic places, the old kingdoms and some 150 people now show what their names mean, word by word: Hywel Dda and Owain Glyndŵr, Tre’r Ceiri and Ystrad Fflur, Deheubarth and Rhwng Gwy a Hafren, Taliesin and Blodeuwedd.",
      "Mae dros gant o leoedd hanesyddol, yr hen deyrnasoedd a rhyw 150 o bobl yn dangos ystyr eu henwau bellach, air wrth air: Hywel Dda ac Owain Glyndŵr, Tre’r Ceiri ac Ystrad Fflur, Deheubarth a Rhwng Gwy a Hafren, Taliesin a Blodeuwedd.",
