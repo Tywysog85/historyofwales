@@ -1,165 +1,66 @@
 {
  "branch": "claude/project-thread-6glp9b",
- "out": "_research/text/leys",
+ "out": "_research/text/leys2",
  "wiki_chars": 12000,
- "page_chars": 15000,
+ "page_chars": 40000,
  "cy_chars": 3000,
  "items": [
   {
-   "key": "watkins",
-   "wiki": "Alfred Watkins",
+   "key": "ost-meta",
    "urls": [
-    "https://www.gutenberg.org/cache/epub/62302/pg62302.txt"
+    "https://archive.org/metadata/the-old-straight-track/files",
+    "https://archive.org/metadata/earlybritishtrac00watkuoft/files",
+    "https://archive.org/metadata/leyhuntersmanual0000alfr/files"
    ]
   },
   {
-   "key": "leyline",
-   "wiki": "Ley line"
+   "key": "ebt",
+   "urls": [
+    "https://archive.org/download/earlybritishtrac00watkuoft/earlybritishtrac00watkuoft_djvu.txt"
+   ],
+   "chars": 60000
   },
   {
-   "key": "oldstraighttrack",
-   "wiki": "The Old Straight Track",
+   "key": "bede",
    "urls": [
-    "https://archive.org/advancedsearch.php?q=title%3A%28old+straight+track%29&fl%5B%5D=identifier&fl%5B%5D=year&rows=20&output=json",
-    "https://archive.org/advancedsearch.php?q=creator%3A%28watkins%2C+alfred%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=30&output=json"
+    "https://www.gutenberg.org/cache/epub/38326/pg38326.txt"
+   ],
+   "chars": 200000
+  },
+  {
+   "key": "coords",
+   "urls": [
+    "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=Skirrid%7CArthur%27s+Stone%2C+Herefordshire%7CLongtown+Castle%7CSnodhill+Castle%7CUrishay+Castle%7CHatterrall+Hill%7COldcastle%2C+Monmouthshire%7CBlackwardine%7CYsbyty+Cynfyn%7CLlanwrthwl%7CCorwen%7CRudston+Monolith%7CKnowlton+Church+and+Earthworks%7CSt+Brynach%27s+Church%2C+Nevern&format=json&redirects=1",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=coordinates&titles=St+Mael+and+St+Sulien%27s+Church%2C+Corwen%7CChurch+of+St+Mael+and+St+Sulien%7CSt+John+the+Baptist%27s+Church%2C+Ysbyty+Cynfyn%7CPen-y-clawdd%7CClodock%7CLlanthony+Priory%7CCapel-y-ffin%7CSt+Michael%27s+Church%2C+Skirrid&format=json&redirects=1"
    ]
   },
   {
-   "key": "michell",
-   "wiki": "John Michell (writer)"
+   "key": "corwen2",
+   "wiki": "St Mael and St Sulien's Church, Corwen"
   },
   {
-   "key": "devereux",
-   "wiki": "Paul Devereux"
+   "key": "ysbyty2",
+   "wiki": "St John the Baptist's Church, Ysbyty Cynfyn"
   },
   {
-   "key": "mellitus",
-   "wiki": "Mellitus",
+   "key": "watkins-cy",
    "urls": [
-    "https://sourcebooks.fordham.edu/basis/bede-book1.asp"
+    "https://cy.wikipedia.org/w/api.php?action=query&list=search&srsearch=Alfred%20Watkins&format=json",
+    "https://cy.wikipedia.org/w/api.php?action=query&list=search&srsearch=llinellau%20ley&format=json"
    ]
   },
   {
-   "key": "interpretatio",
-   "wiki": "Gregory the Great"
+   "key": "edwardduke",
+   "wiki": "Edward Duke (antiquarian)"
   },
   {
-   "key": "ysbyty",
-   "wiki": "Ysbyty Cynfyn",
+   "key": "lockyer",
+   "wiki": "Norman Lockyer"
+  },
+  {
+   "key": "hereford-oldstraight",
    "urls": [
-    "https://coflein.gov.uk/en/site/304110"
-   ]
-  },
-  {
-   "key": "corwen",
-   "wiki": "Corwen",
-   "urls": [
-    "https://en.wikipedia.org/wiki/Church_of_St_Mael_and_St_Sulien,_Corwen"
-   ]
-  },
-  {
-   "key": "llanwrthwl",
-   "wiki": "Llanwrthwl"
-  },
-  {
-   "key": "rudston",
-   "wiki": "Rudston Monolith"
-  },
-  {
-   "key": "knowlton",
-   "wiki": "Knowlton Church and Earthworks"
-  },
-  {
-   "key": "skirrid",
-   "wiki": "Skirrid"
-  },
-  {
-   "key": "carningli",
-   "wiki": "Carn Ingli"
-  },
-  {
-   "key": "nevern",
-   "wiki": "St Brynach's Church, Nevern"
-  },
-  {
-   "key": "foeldrygarn",
-   "wiki": "Foel Drygarn"
-  },
-  {
-   "key": "preseli",
-   "wiki": "Preseli Mountains"
-  },
-  {
-   "key": "pumlumon",
-   "wiki": "Plynlimon"
-  },
-  {
-   "key": "fourstones",
-   "wiki": "Four Stones, Walton"
-  },
-  {
-   "key": "cerrigduon",
-   "wiki": "Cerrig Duon"
-  },
-  {
-   "key": "parcymeirw",
-   "wiki": "Parc y Meirw"
-  },
-  {
-   "key": "arthursstone",
-   "wiki": "Arthur's Stone, Herefordshire"
-  },
-  {
-   "key": "michaelline",
-   "wiki": "St Michael's ley line"
-  },
-  {
-   "key": "nls",
-   "urls": [
-    "https://maps.nls.uk/copyright.html",
-    "https://maps.nls.uk/os/popular/info.html",
-    "https://maps.nls.uk/os/popular/"
-   ]
-  },
-  {
-   "key": "ospopular",
-   "wiki": "Ordnance Survey",
-   "urls": []
-  },
-  {
-   "key": "llanidan",
-   "wiki": "Llanidan",
-   "urls": [
-    "https://en.wikipedia.org/wiki/St_Nidan%27s_Church,_Llanidan"
-   ]
-  },
-  {
-   "key": "cefnmaenamor",
-   "wiki": "Cefn Coch stone circle",
-   "urls": []
-  },
-  {
-   "key": "thom",
-   "wiki": "Alexander Thom"
-  },
-  {
-   "key": "beacon",
-   "wiki": "Beacon"
-  },
-  {
-   "key": "watkinsplaque",
-   "wiki": "Hereford",
-   "urls": []
-  },
-  {
-   "key": "leyhunter",
-   "wiki": "The Ley Hunter"
-  },
-  {
-   "key": "leycy",
-   "urls": [
-    "https://cy.wikipedia.org/wiki/Llinell_ley",
-    "https://cy.wikipedia.org/wiki/Alfred_Watkins"
+    "https://www.herefordshire.gov.uk/directory-record/1913/alfred-watkins-collection"
    ]
   }
  ]
