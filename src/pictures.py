@@ -15,6 +15,7 @@ from html import escape as _esc
 from urllib.parse import quote as _q
 
 import gallery_photos as GP
+import sharp as SH
 import photos as PH
 import art as A
 import thennow as TN
@@ -567,6 +568,17 @@ def credit(ref):
 
 def hero_img(ref):
     p = _parse(ref)
+    real = SH.size(p["src"])
+    if real:
+        p["w"], p["h"] = real
+    if real and SH.hero_small(*real):
+        # Too small to fill the band without blurring (Ifan, 16 November 2026): shown whole, at no more than its real
+        # size, in a frame on the right, in front of a soft blurred copy of itself that fills the band.
+        SH.SMALL.setdefault(p["src"], (real[0], real[0], "page top, shown framed"))
+        phone = " framed-phone" if real[0] < 390 or real[1] < 240 else ""
+        return (f'<img class="scene photo hero-blur{phone}" src="{p["small"]}" alt="" decoding="async" style="object-fit:cover;object-position:{p["pos"]}">'
+                f'<img class="hero-frame{phone}" src="{p["src"]}" width="{p["w"]}" height="{p["h"]}" alt="" decoding="async" fetchpriority="high" '
+                f'style="--fh:{p["h"]}px;--r:{p["h"] / p["w"]:.4f}">')
     return (f'<img class="scene photo" src="{p["src"]}" srcset="{p["small"]} 600w, {p["src"]} {p["w"]}w" sizes="100vw" '
             f'width="{p["w"]}" height="{p["h"]}" alt="" decoding="async" fetchpriority="high" style="object-fit:cover;object-position:{p["pos"]}">')
 
@@ -599,7 +611,8 @@ def dress(path, era, html):
     ref = for_page(path, era)
     if not ref:
         return html
-    pic = f'<div class="hero-art">{hero_img(ref)}</div>'
+    pic = hero_img(ref)
+    pic = f'<div class="hero-art{" framed" if "hero-frame" in pic else ""}">{pic}</div>'
     if '<div class="hero-art">' in seg:
         seg = _ART.sub(lambda _: pic, seg, count=1)
     else:

@@ -38,6 +38,7 @@ import places3 as PL3  # noqa: E402  (historic places of importance: their peopl
 import visit as VS  # noqa: E402  (the Visiting box on place pages and the map card, src/visit.py)
 import pictures as PX  # noqa: E402  (a real picture at the top of every page and on its card: src/pictures.py)
 import thumbs as TH  # noqa: E402  (small copies of pictures for the cards: src/thumbs.py)
+import sharp as SH  # noqa: E402  (no picture drawn bigger than it really is: src/sharp.py)
 import emailpics as EMP  # noqa: E402  (JPEG pictures for the weekly email: src/emailpics.py)
 import panels as PN  # noqa: E402  (picture backgrounds for the plain panels: src/panels.py)
 import namemeaning as NM  # noqa: E402  (the "What the name means" box: src/namemeaning.py, src/namemeaning_more.py)
@@ -671,7 +672,7 @@ def see_pic(hrefs, ill=None):
 
 def ban_pic(pic):
     """A picture across the top of a card (trails, Mabinogion tales, lesson ideas)."""
-    return f'<span class="card-ban" aria-hidden="true">{pic_img(pic, small=False, w=600, h=340)}</span>' if pic else ""
+    return f'<span class="card-ban" aria-hidden="true">{pic_img(pic, small=False, w=600, h=340, sizes="(max-width: 700px) 92vw, 400px")}</span>' if pic else ""
 
 
 def era_pic(era):
@@ -680,19 +681,52 @@ def era_pic(era):
     return p["small"], p["pos"]
 
 
-def pic_img(pic, small=True, cls="", w=96, h=96):
-    """The <img> of a card picture: the small copy (src/thumbs.py) unless small=False (a wide picture on a card)."""
+def pic_img(pic, small=True, cls="", w=96, h=96, sizes=None):
+    """The <img> of a card picture: the small copy (src/thumbs.py) unless small=False (a wide picture on a card).
+    sizes: how wide the picture is drawn, so a sharp phone screen can take the big copy where the card needs it."""
     src, pos = pic
     src = TH.thumb(src) if small else src
-    return (f'<img{f' class="{cls}"' if cls else ""} src="{e(src)}" alt="" width="{w}" height="{h}" loading="lazy" decoding="async" '
+    st = SH.srcset(src) if sizes and not small else ""
+    if st:
+        sz = SH.size(src)
+        w, h = sz if sz else (w, h)
+        sizes = sizes(w / h) if callable(sizes) else sizes
+        st = f' srcset="{st}" sizes="{sizes}"'
+    return (f'<img{f' class="{cls}"' if cls else ""} src="{e(src)}"{st} alt="" width="{w}" height="{h}" loading="lazy" decoding="async" '
             f'referrerpolicy="no-referrer" style="object-position:{pos}">')
+
+
+# How wide each kind of figure is drawn, for the browser's choice between the 600 px copy and the big one (src/sharp.py).
+FIG_SIZES = {"portrait": "(max-width: 440px) 92vw, 384px", "lr-fig": "(max-width: 780px) 92vw, 720px", "lit": "(max-width: 900px) 92vw, 420px",
+             "": "(max-width: 900px) 92vw, 832px"}
+
+
+def _fig_kind(cls):
+    c = cls.split()
+    return "portrait" if "portrait" in c else "lr-fig" if "lr-fig" in c else "pic2" if "pic2" in c else ""
+
+
+def fig_extra(src, cls, where=""):
+    """srcset, sizes, width, height and (for a small picture) a max-width, for a figure's <img> (src/sharp.py)."""
+    sz = SH.size(src)
+    if not sz:
+        return ""
+    small = src[:-5] + "-s.webp" if src.endswith(".webp") and not src.endswith("-s.webp") else None
+    st = SH.srcset(small, src) if small and SH.size(small) else ""
+    kind = _fig_kind(cls)
+    st = f' srcset="{st}" sizes="{FIG_SIZES.get(kind, FIG_SIZES[""])}"' if st else ""
+    return f'{st} width="{sz[0]}" height="{sz[1]}"{SH.fig_style(src, sz[0], sz[1], kind, where)}'
 
 
 def photo_fig(ph, cls="", gid=None):
     g = GP.GALLERY.get(gid) if gid else None
     if g:  # a checked picture from the gallery, stored on the site, with its full credit
         f, by, lic, licu, wen, wcy, w, h = g
-        return (f'<figure class="photo {cls}"><img src="gallery/{gid}.webp" width="{w}" height="{h}" alt="{e(wen + "‖" + wcy)}" loading="lazy" decoding="async">'
+        big, sml = f"gallery/{gid}.webp", f"gallery/{gid}-s.webp"
+        w, h = SH.size(big) or (w, h)
+        st = SH.srcset(sml, big)
+        st = f' srcset="{st}" sizes="{FIG_SIZES.get(_fig_kind(cls), FIG_SIZES[""])}"' if st else ""
+        return (f'<figure class="photo {cls}"><img src="{big}"{st} width="{w}" height="{h}" alt="{e(wen + "‖" + wcy)}" loading="lazy" decoding="async"{SH.fig_style(big, w, h, _fig_kind(cls), gid)}>'
                 f'<figcaption>{bi(wen, wcy)} · {bi("Picture", "Llun")}: {e(by)}, <a href="{e(licu)}" target="_blank" rel="noopener license">{e(lic)}</a>, '
                 f'<a href="{COMMONS}File:{_q(f, safe="")}" target="_blank" rel="noopener">Wikimedia Commons</a> · <a href="gallery.html">{bi("More in the gallery", "Mwy yn yr oriel")}</a></figcaption></figure>')
     if not ph:
@@ -700,7 +734,7 @@ def photo_fig(ph, cls="", gid=None):
     f, cen, ccy = ph[:3]
     cr = ph[3] if len(ph) > 3 else ""
     cr = bi(cr, cr.replace("Public domain", "Parth cyhoeddus").replace("No known restrictions", "Dim cyfyngiadau hysbys")) if cr else ""
-    return (f'<figure class="photo {cls}"><img src="{photo_url(f)}" alt="{e(cen + "‖" + ccy) if ccy else e(cen)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" '
+    return (f'<figure class="photo {cls}"><img src="{photo_url(f)}"{fig_extra(photo_url(f), cls, f)} alt="{e(cen + "‖" + ccy) if ccy else e(cen)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" '
             f'onerror="this.closest(\'figure\').remove()">'
             f'<figcaption>{bi(cen, ccy)} · <a href="{COMMONS}File:{_q(f, safe="")}" target="_blank" rel="noopener">{bi("Photo: Wikimedia Commons", "Llun: Wikimedia Commons")}</a>{" · " + cr if cr else ""}</figcaption></figure>')
 
@@ -717,7 +751,9 @@ def row_bg(path):
     than a CSS background so the browser only fetches it when the row comes near the screen."""
     if not path:
         return ""
-    return f'<span class="row-bg" aria-hidden="true"><img src="{e(TH.thumb(path))}" alt="" loading="lazy" decoding="async"></span>'
+    st = SH.srcset(path)  # a wide row on a computer needs more than the small card copy (src/sharp.py)
+    st = f' srcset="{e(TH.thumb(path))} 220w, {st}" sizes="100vw"' if st else ""
+    return f'<span class="row-bg" aria-hidden="true"><img src="{e(TH.thumb(path))}"{st} alt="" loading="lazy" decoding="async"></span>'
 
 
 def event_pic(ev, sl=None):
@@ -749,12 +785,18 @@ def event_li(ev, k=0, title_link=False):
             f'<div><h3>{title}</h3><p>{bi(ev[7], ev[8])}</p>{links}</div>{pic}</li>')
 
 
+def PQ_SIZES(ratio):
+    """How wide a person card's picture is drawn: on a phone it fills a strip 7rem wide and about 25rem tall, so a wide
+    picture is drawn much wider than the strip (and needs the big copy on a sharp screen); elsewhere the top of the card."""
+    return f"(max-width: 560px) {round(min(900, max(112, 400 * ratio)))}px, 300px"
+
+
 def plaque_pic(p):
     """The picture at the top of a person's card: their portrait (or the picture src/pictures.py gives their page),
     else their age's picture, dimmed, behind their initials, so it is never taken for a likeness."""
     pic = card_pic(f"person-{p[0]}.html")
     if pic:
-        return f'<span class="pq-pic" aria-hidden="true">{pic_img(pic, small=False, w=600, h=400)}</span>'
+        return f'<span class="pq-pic" aria-hidden="true">{pic_img(pic, small=False, w=600, h=400, sizes=PQ_SIZES)}</span>'
     ref = PN.match(f"{p[5]} | {p[7]}")  # what they are known for (a poet, a footballer, a saint ...), else their age's picture
     bg = (theme_bg(f"{p[5]} | {p[7]}"), "50% 40%") if ref else era_pic(p[1])
     return f'<span class="pq-pic is-age" aria-hidden="true">{pic_img(bg)}<b>{e(_initials(p[3]))}</b></span>'
@@ -2307,7 +2349,7 @@ def lit_fig(pic, cls=""):
         return photo_fig(None, cls, pic)
     f, by, lic, licu, cen, ccy, w, h = pic
     src_ = photo_url(f.replace(" ", "_") if f not in LOCAL_PHOTOS and f.replace(" ", "_") in LOCAL_PHOTOS else f)
-    return (f'<figure class="photo {cls}"><img src="{src_}" width="{w}" height="{h}" alt="{e(cen + "‖" + ccy)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').remove()">'
+    return (f'<figure class="photo {cls}"><img src="{src_}"{fig_extra(src_, cls, f) if SH.size(src_) else f' width="{w}" height="{h}"'} alt="{e(cen + "‖" + ccy)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').remove()">'
             f'<figcaption>{bi(cen, ccy)} · {bi("Picture", "Llun")}: {e(by)}, <a href="{e(licu)}" target="_blank" rel="noopener license">{e(lic)}</a>, '
             f'<a href="{COMMONS}File:{_q(f, safe="")}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>')
 
@@ -4972,6 +5014,8 @@ def castles_page():
 
 def write(path, text):
     text = CITE.strip(text)  # a [[cite:...]] marker that was not turned into a chip never reaches a file
+    if path.endswith(".html"):
+        text = SH.polish(text)  # honest picture sizes, long thin pictures shown whole (src/sharp.py)
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         f.write(text)
@@ -5411,6 +5455,10 @@ def main():
         (shutil.copytree if os.path.isdir(sp) else shutil.copy)(sp, os.path.join(out, f))
     if TH.OK:
         print(f"Made {TH.write(out)} small card pictures")
+    small = SH.report()  # pictures whose only copy is small, shown smaller than their space (src/sharp.py)
+    if small:
+        print(f"Pictures shown smaller than their space because the only copy is small ({len(small)}; a bigger copy would be better):")
+        print("\n".join(small[:40]) + (f"\n  ... and {len(small) - 40} more" if len(small) > 40 else ""))
     print(f"Made {EMP.write(out, otd_rows(), WN.NEWS, card_pic)} pictures for the weekly email")
     write(os.path.join(out, "welsh.js"), welsh_js())
     write(os.path.join(out, "placenames.js"), placenames_js())
