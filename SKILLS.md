@@ -1094,6 +1094,9 @@ Learnt while writing up the Stone Age events (Ifan: "can this be expanded on?" a
 - **Quiz.** After each answer a line to take away and a link to the event or person page; "Share your score" uses the Share button code in `site.js` with `data-share-text`.
 - **Event sources.** `further(key, wiki, place)` adds the place's Coflein and Cadw records to an event at that place.
 - **Workflows that run the build need Pillow** (`pip install pillow`): `src/art.py` reads picture sizes.
+- **Workflows that commit to a branch pull with `--autostash`.** The build rewrites tracked files (for example `src/quiz_weeks.json`), and a plain `git pull --rebase` before the push then stops with "You have unstaged changes".
+- **Every person page has a picture.** For someone with no portrait, use the place, church, castle or manuscript most tied to them (birthplace, seat, grave, the book that keeps their poems) in `PERSON_PHOTOS_MORE` (`src/photos2.py`), with a caption that says why it is there. Find candidates with the people mode of `tools/commons_research.py`, giving each person a `search` list of places as well as their name; then run the photo fetch workflow so the site keeps its own copy. Check with: every `_site/person-*.html` has `class="photo portrait"`.
+- **Picture descriptions in one language.** `photo_fig`, `law_fig` and `lit_fig` write the `alt` as `English‖Cymraeg`, so the `cy/` pages describe pictures in Welsh.
 
 ## Working together
 
