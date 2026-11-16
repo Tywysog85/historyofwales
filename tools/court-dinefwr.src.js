@@ -37,7 +37,8 @@ const level = (x) => P - .8 * smooth(24, 36, x) - 1.8 * smooth(70, 80, x);
 const cliffW = (x, z) => Math.max(smooth(zMid(x) + 2, zMid(x) + 10, z) * (1 - smooth(70, 96, x)), smooth(-4, -16, x));
 
 // the keep: a round tower at the south-east angle of the inner ward
-const KP = { x: 14.5, z: 10.5, r: 6.2, base: 7.4, top: 13 };
+const KP = { x: 14.5, z: 10.5, r: 6.2, base: 7.4, top: 13, rin: 4.0 };
+const KDA = Math.PI * 1.05, KD = [Math.cos(KDA), Math.sin(KDA)], KROOM = 4.72;   // the keep's door faces west into the ward; its room's floor above P
 // the curtain of the inner ward, a loop from the keep round by the north and back to the keep
 const CURT = [[KP.x, KP.z], [20, 2], [17, -12], [2, -17.5], [-15, -15], [-21, -3], [-17, 10], [1, 17], [KP.x, KP.z]];
 const IG = { x: 5.05, z: 15.05 };   // the inner gate, in the curtain beside the keep
@@ -104,8 +105,14 @@ function onBridge(x, z, ground) {
 }
 function floor(x, z, ground) {
   const b = onBridge(x, z, ground); if (b !== null) return b;
-  // on the top of the keep
-  const kr = Math.hypot(x - KP.x, z - KP.z); if (kr < KP.r - .3) return P + KP.top + .05;
+  // the keep (Ifan: "every building can be walked into"): up the timber stair on its west side to the landing, through
+  // the door at first-floor level and into the round room inside; the wall-walk on its top all round
+  const kx = x - KP.x, kz = z - KP.z, kr = Math.hypot(kx, kz), ka = kx * KD[0] + kz * KD[1], kl = -kx * KD[1] + kz * KD[0];
+  if (Math.abs(kx + KP.r + 1.3) < .56 && kz > -6.6 && kz < -1.2) return P + .3 + Math.max(0, Math.min(15, (kz + 6.4) / .36)) * .28 + .04;   // the stair
+  if (Math.abs(kx + KP.r + 1.1) < .8 && Math.abs(kz + .6) < .75) return P + KROOM;                                                    // the landing
+  if (Math.abs(kl) < .65 && ka > KP.rin - .2 && ka < KP.r + .9) return P + KROOM;                                                      // the doorway
+  if (kr < KP.rin) return P + KROOM;                                                                                                   // the room
+  if (kr < KP.r - .3) return P + KP.top + .05;
   // the hall: its floor, and the dais at the west end
   if (x > HL.x0 && x < HL.x1 && z > HL.z0 && z < HL.z1) return x < DAIS ? P + .3 : P + .02;
   return ground(x, z);
@@ -173,7 +180,23 @@ function build(K) {
   {
     const { x, z, r } = KP, base = lowest([[x + r + 1, z], [x, z + r + 1], [x + r * .7, z + r * .7], [x - r, z]]) - 1.5, yT = P + KP.top;
     drum(x, z, KP.base, r, base, P + 2.4 - base, M.rubble, 34);                    // the battered base, spreading onto the rock
-    drum(x, z, r, r, P + 2.4, yT - P - 2.4, M.rubble, 34);                         // the drum of the tower
+    // the drum of the tower, with the doorway left open through it at first-floor level
+    drum(x, z, r, r, P + 2.4, KROOM - 2.4, M.rubble, 34); drum(x, z, r, r, P + KROOM + 2.15, yT - P - KROOM - 2.15, M.rubble, 34);
+    { const th = Math.PI / 2 - KDA, gap = .11, hh = 2.15, g = new THREE.CylinderGeometry(r, r, hh, 34, 1, true, th + gap, Math.PI * 2 - 2 * gap), uv = g.attributes.uv, c = 2 * Math.PI * r, ts = (M.rubble.userData && M.rubble.userData.ts) || 2;
+      for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * c / ts, uv.getY(i) * hh / ts);
+      const m = new THREE.Mesh(g, M.rubble); m.position.set(x, P + KROOM + hh / 2, z); m.castShadow = m.receiveShadow = true; scene.add(m); }
+    // the passage through the wall, and the round room inside: its floor and ceiling of boards, a brazier, a table and benches
+    { const ry = -KDA, mid = (KP.rin + r) / 2, L = r - KP.rin + .1, [mx, mz] = [x + KD[0] * mid, z + KD[1] * mid], nx = -KD[1], nz = KD[0], y = P + KROOM;
+      bblock(L, .2, 1.4, M.boards, mx, y - .1, mz, ry);
+      [-1, 1].forEach((k) => bblock(L, 2.15, .3, M.rubble, mx + nx * k * .8, y + 1.07, mz + nz * k * .8, ry));
+      bblock(L, .3, 1.9, M.rubble, mx, y + 2.3, mz, ry);
+      bblock(.07, 2.0, 1.1, M.darkwood, x + KD[0] * (KP.rin + .35) + nx * .55, y + 1.0, z + KD[1] * (KP.rin + .35) + nz * .55, ry + 1.2);   // the door, open
+      const wg = new THREE.CylinderGeometry(KP.rin, KP.rin, 3.9, 30, 1, true), wuv = wg.attributes.uv, wts = (M.rubble.userData && M.rubble.userData.ts) || 2; for (let i = 0; i < wuv.count; i++) wuv.setXY(i, wuv.getX(i) * 2 * Math.PI * KP.rin / wts, wuv.getY(i) * 3.9 / wts);
+      const wall = new THREE.Mesh(wg, M.rubble.clone()); wall.material.side = THREE.DoubleSide; wall.position.set(x, y + 1.95, z); scene.add(wall);
+      [y + .01, y + 3.9].forEach((yy, i) => { const d = new THREE.Mesh(new THREE.CircleGeometry(KP.rin + .05, 30), M.boards); d.rotation.x = i ? Math.PI / 2 : -Math.PI / 2; d.position.set(x, yy, z); d.receiveShadow = true; scene.add(d); });
+      bblock(.7, .5, .7, M.rubble, x + 1.2, y + .25, z, 0); K.FL.add(x + 1.2, y + .52, z, .4);
+      table(x - 1, z + .2, 2.4, .9, Math.PI / 2, y); bench(x - 1.75, z + .2, 2.2, Math.PI / 2, y); bench(x - .25, z + .2, 2.2, Math.PI / 2, y);
+      bblock(1.0, .5, .55, M.oak, x + .6, y + .25, z + 3.2, .3); }
     { const t = new THREE.Mesh(new THREE.TorusGeometry(r + .04, .14, 6, 48), M.rubble); t.rotation.x = Math.PI / 2; t.position.set(x, P + 2.5, z); t.castShadow = true; scene.add(t); }   // the roll-moulded string course
     const flatUV = (g, ts) => { const p = g.attributes.position, uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, p.getX(i) / ts, p.getY(i) / ts); return g; };
     { const top = new THREE.Mesh(flatUV(new THREE.CircleGeometry(r, 34), 2), M.boards); top.rotation.x = -Math.PI / 2; top.position.set(x, yT + .02, z); top.receiveShadow = true; scene.add(top); }
@@ -183,13 +206,13 @@ function build(K) {
       const cap = new THREE.Mesh(flatUV(new THREE.RingGeometry(r - .55, r, 34), 1.15), M.rubble); cap.rotation.x = -Math.PI / 2; cap.position.set(x, yT + .95, z); scene.add(cap); }
     for (let i = 0; i < 16; i++) { const a = (i + .5) / 16 * Math.PI * 2; bblock(1.05, .8, .55, M.rubble, x + Math.cos(a) * (r - .27), yT + 1.35, z + Math.sin(a) * (r - .27), -a + Math.PI / 2); }
     // a low conical roof over the middle, inside the wall-walk
-    { const cn = new THREE.Mesh(new THREE.ConeGeometry(4.0, 2.6, 24, 1, true), M.slate); cn.position.set(x, yT + 1.3, z); cn.castShadow = true; scene.add(cn); posts.push([x, z, 3.9]); }
+    { const cn = new THREE.Mesh(new THREE.ConeGeometry(4.0, 2.6, 24, 1, true), M.slate); cn.position.set(x, yT + 1.3, z); cn.castShadow = true; scene.add(cn); }
     // you cannot walk through it, but you can stand on the wall-walk
-    for (let i = 0; i < 24; i++) { const a0 = i / 24 * 6.283, a1 = (i + 1) / 24 * 6.283; walls.push([x + Math.cos(a0) * (r + .3), z + Math.sin(a0) * (r + .3), x + Math.cos(a1) * (r + .3), z + Math.sin(a1) * (r + .3), .4, base, yT]);
+    for (let i = 0; i < 24; i++) { const a0 = i / 24 * 6.283, a1 = (i + 1) / 24 * 6.283; if (i !== Math.floor(KDA / 6.283 * 24)) walls.push([x + Math.cos(a0) * (r + .3), z + Math.sin(a0) * (r + .3), x + Math.cos(a1) * (r + .3), z + Math.sin(a1) * (r + .3), .4, base, yT]);
       walls.push([x + Math.cos(a0) * (r - .35), z + Math.sin(a0) * (r - .35), x + Math.cos(a1) * (r - .35), z + Math.sin(a1) * (r - .35), .2, yT + .1, yT + 2]); }
     // loops lighting the floors, and the door at first-floor level on the west, facing into the ward
     [[.4, P + 6.2], [1.6, P + 8.8], [2.6, P + 6.2], [3.6, P + 9.6], [4.6, P + 7.4], [5.4, P + 9.6]].forEach(([a, y]) => shutter(x + Math.cos(a) * (r + .03), y, z + Math.sin(a) * (r + .03), .22, 1.0, -a + Math.PI / 2));
-    { const a = Math.PI * 1.05, dx = x + Math.cos(a) * (r + .04), dz = z + Math.sin(a) * (r + .04); shutter(dx, P + 5.6, dz, 1.1, 2.0, -a + Math.PI / 2);
+    { const a = Math.PI * 1.05, dx = x + Math.cos(a) * (r + .04), dz = z + Math.sin(a) * (r + .04);
       bblock(1.5, .3, .3, M.rubble, dx, P + 6.75, dz, -a + Math.PI / 2); }
     // the timber stair up to it, from the north, against the tower
     { const sx = x - r - 1.3;
@@ -198,7 +221,7 @@ function build(K) {
         [-1, 1].forEach((sd) => bblock(.08, .3, L, M.oak, sx + sd * .58, P + .3 + 15 * .28 / 2 - .12, z - 6.4 + 15 * .36 / 2, 0, rx)); }
       [[-6.4, .4], [-3.6, 2.6], [-.6, 4.6], [.4, 4.6]].forEach(([dz, hh]) => { bblock(.18, hh, .18, M.oak, sx - .5, P + hh / 2, z + dz, 0); bblock(.18, hh, .18, M.oak, sx + .5, P + hh / 2, z + dz, 0); });
       bblock(1.6, .14, 1.5, M.boards, sx + .2, P + 4.65, z - .6, 0);
-      walls.push([sx, z - 6.6, sx, z + .2, .7, P, P + 5]); }
+      }   // the stair and landing are walked on (floor() above)
     // the watch fire's brazier on the top, and a light within
     const L = new THREE.PointLight(0xffc27a, 1.4, 6, 1.6); L.position.set(x, P + 5.5, z); scene.add(L);
   }
@@ -368,12 +391,7 @@ function build(K) {
 
   // ----- the Welsh town, perhaps on the flat ground north of the castle, and huts on the meadows -----
   HOUSES.forEach(([x, z, a]) => {
-    const gy = G(x, z);
-    block(6, 1.9, 4, M.rubble, x, gy + .95, z, a);
-    roof(x, z, 6, 4, gy + 1.9, 2.2, M.thatch, a, .45, M.rubble, .4);
-    block(.8, 1.5, .1, M.wood, x + Math.sin(a) * 2.05, gy + .75, z + Math.cos(a) * 2.05, a);
-    posts.push([x, z, 3.2]);
-    if (!K.small) smoke(x, gy + 4, z, 3);
+    K.cottage(x, z, a, { w: 6, d: 4, h: 1.95, rh: 2.2, mat: M.rubble, smoke: 1 });   // you can walk in: a hearth, a bed, a bench
   });
 
   // ----- the water: the Tywi -----
@@ -475,7 +493,7 @@ function build(K) {
 }
 
 // inside the hall
-const indoor = (x, z) => x > HL.x0 + .3 && x < HL.x1 - .3 && z > HL.z0 + .3 && z < HL.z1 - .3;
+const indoor = (x, z) => (x > HL.x0 + .3 && x < HL.x1 - .3 && z > HL.z0 + .3 && z < HL.z1 - .3) || Math.hypot(x - KP.x, z - KP.z) < KP.rin;
 // tufts of grass everywhere but the wards, the lanes and the river
 const grass = (x, z) => { if (sdRock(x, z) < 0) return false; if (laneDist(x, z) < 2.8 || Math.abs(z - riverAt(x)) < 9) return false; return true; };
 function planExtra(c, P2, k) {

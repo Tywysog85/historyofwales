@@ -291,7 +291,10 @@ function build(K) {
   {
     const cx = -100, cz = -78, gy = G(cx, cz) - .1;
     wallLine(cx - 7, cz - 3, cx + 5, cz - 3, 3.6, .8, M.lime, [], gy); wallLine(cx - 7, cz + 3, cx + 5, cz + 3, 3.6, .8, M.lime, [[3, 1.2]], gy, 2.2);
-    wallLine(cx - 7, cz - 3, cx - 7, cz + 3, 3.6, .8, M.lime, [], gy); wallLine(cx + 5, cz - 3, cx + 5, cz + 3, 3.6, .8, M.lime, [], gy);
+    wallLine(cx - 7, cz - 3, cx - 7, cz + 3, 3.6, .8, M.lime, [], gy); wallLine(cx + 5, cz - 3, cx + 5, cz + 3, 3.6, .8, M.lime, [[3, 2]], gy, 2.9);   // the chancel arch, open to the chancel
+    // inside: the altar under its cloth at the east end of the chancel, and the font by the door
+    block(1.5, 1.0, .8, M.stone, cx + 9.1, gy + .5, cz, Math.PI / 2); block(1.6, .04, .9, M.cloth, cx + 9.05, gy + 1.02, cz, Math.PI / 2);
+    cyl(.45, .3, .9, M.stone, cx + 1.2, gy + .45, cz + 1.6, 12);
     roof(cx - 1, cz, 12, 6, gy + 3.6, 3.4, M.slate, 0, .4, M.lime, .8);
     wallLine(cx + 5, cz - 2.2, cx + 10, cz - 2.2, 3.0, .7, M.lime, [], gy); wallLine(cx + 5, cz + 2.2, cx + 10, cz + 2.2, 3.0, .7, M.lime, [], gy); wallLine(cx + 10, cz - 2.2, cx + 10, cz + 2.2, 3.0, .7, M.lime, [], gy);
     roof(cx + 7.6, cz, 5, 4.4, gy + 3.0, 2.6, M.slate, 0, .35, M.lime, .7);
@@ -304,12 +307,7 @@ function build(K) {
 
   // ----- the township round the court: the houses of the prince's bondmen, cruck-framed and thatched -----
   [[-78, 30, .2], [-96, 6, -.1], [-120, 58, .4], [-70, 96, -.3], [-40, 74, .1], [22, 74, -.2], [-20, 104, .3], [-150, 20, .1], [-60, -62, .5], [-140, -30, -.4], [44, 92, .2], [-8, 142, -.1]].forEach(([x, z, a]) => {
-    const gy = G(x, z);
-    block(7, 2, 4.5, M.lime, x, gy + 1, z, a);
-    roof(x, z, 7, 4.5, gy + 2, 2.6, M.thatch, a, .5, M.lime, .3);
-    block(.9, 1.7, .1, M.wood, x + Math.sin(a) * 2.3, gy + .85, z + Math.cos(a) * 2.3, a);
-    posts.push([x, z, 3.6]);
-    if (!K.small && R() < .6) smoke(x, gy + 4.4, z, 4);
+    K.cottage(x, z, a, { w: 7, d: 4.5, h: 2.1, rh: 2.6, mat: M.lime });   // you can walk in: a hearth, a bed, a bench
   });
 
   // ----- the mill on the river, below the road -----
@@ -341,9 +339,17 @@ function build(K) {
     const cx = PB.x, cz = PB.z, gy = G(cx, cz) - .1;
     const hw = 8, hd = 3.6;
     wallLine(cx - hw, cz - hd, cx + hw, cz - hd, 4.6, .8, M.stone, [], gy); wallLine(cx - hw, cz + hd, cx + hw, cz + hd, 4.6, .8, M.stone, [[hw + 1, 1.3]], gy, 2.3);
-    wallLine(cx - hw, cz - hd, cx - hw, cz + hd, 4.6, .8, M.stone, [], gy); wallLine(cx + hw, cz - hd, cx + hw, cz + hd, 4.6, .8, M.stone, [], gy);
+    wallLine(cx - hw, cz - hd, cx - hw, cz + hd, 4.6, .8, M.stone, [[hd, 1.3]], gy, 2.3); wallLine(cx + hw, cz - hd, cx + hw, cz + hd, 4.6, .8, M.stone, [], gy);
     roof(cx, cz, 2 * hw, 2 * hd, gy + 4.6, 3.6, M.slate, 0, .45, M.stone, .8);
-    cyl(3.3, 3.5, 12, M.stone, cx - hw - 1.6, gy + 6, cz, 18); posts.push([cx - hw - 1.6, cz, 3.5]);
+    // the tower at the west end, hollow, entered through a door from the house: its wall stops where it meets the house
+    { const tx = cx - hw - 1.6, a0 = 2.65, a1 = .49 + Math.PI * 2, tw = new THREE.Mesh(new THREE.CylinderGeometry(3.4, 3.4, 12, 22, 1, true, a0, a1 - a0), M.stone.clone());
+      tw.material.side = THREE.DoubleSide; tw.position.set(tx, gy + 6, cz); tw.castShadow = tw.receiveShadow = true; scene.add(tw);
+      for (let i = 0; i < 16; i++) { const b0 = a0 + (a1 - a0) * i / 16, b1 = a0 + (a1 - a0) * (i + 1) / 16; K.walls.push([tx + Math.sin(b0) * 3.4, cz + Math.cos(b0) * 3.4, tx + Math.sin(b1) * 3.4, cz + Math.cos(b1) * 3.4, .3, gy, gy + 12]); }
+      for (let k = 0; k < 9; k++) bblock(1.1, .06, .06, M.oak, tx - 2.9, gy + .4 + k * .42, cz, Math.PI / 2, 0, 0); [-1, 1].forEach((k) => bblock(.07, 3.9, .07, M.oak, tx - 2.9, gy + 1.9, cz + k * .5, 0, 0, .12));   // a ladder to the floor above
+      bblock(4.6, .12, 4.6, M.boards, tx, gy + 4.2, cz, 0); }
+    // the house inside: its hearth, a table and benches
+    { const fx = cx + 3, fy = G(cx + 3, cz); for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; bblock(.26, .14, .18, M.stone, fx + Math.cos(a) * .6, fy + .05, cz + Math.sin(a) * .6, -a); }
+      K.FL.add(fx, fy + .04, cz, .45); table(cx - 3, cz - 1.6, 3.2, 1, 0, G(cx - 3, cz - 1.6)); bench(cx - 3, cz - .8, 3, 0, G(cx - 3, cz - .8)); bench(cx - 3, cz - 2.5, 3, 0, G(cx - 3, cz - 2.5)); }
     const cap = new THREE.Mesh(new THREE.ConeGeometry(3.7, 3, 18), M.slate); cap.position.set(cx - hw - 1.6, gy + 13.5, cz); cap.castShadow = true; scene.add(cap);
     smoke(cx + 3, gy + 8.6, cz, 4);
   }

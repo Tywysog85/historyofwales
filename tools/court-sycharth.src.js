@@ -300,8 +300,8 @@ function build(K) {
     framed(...a2, ...a3, h, B_Y, [], 2, CS); framed(...a3, ...a4, h, B_Y, [], 2, CS); framed(...a4, ...a1, h, B_Y, [], 2, CS);
     roof(cx, cz, len, dep, B_Y + h, 2.3, M.slate, ry, .5, M.frame, .3);
   };
-  range(54.5, SW - .3, 14, 5.5, 2.8);
-  range(54.5, SW + .3, 14, 5.5, 2.8);
+  range(54.5, SW - .27, 12, 5.5, 2.8);   // clear of the buildings at the ends of the crescent, so their doors are open
+  range(54.5, SW + .27, 12, 5.5, 2.8);
   // along the ends of the crescent
   [[SW - HALF + .1, 1], [SW + HALF - .1, -1]].forEach(([a, s]) => {
     const r = 46, cx = Math.cos(a) * r, cz = Math.sin(a) * r, tx = Math.cos(a + s * Math.PI / 2) * 2.8, tz = Math.sin(a + s * Math.PI / 2) * 2.8;
@@ -319,8 +319,23 @@ function build(K) {
   const wx = Math.cos(SW - .1) * 41, wz = Math.sin(SW - .1) * 41;
   cyl(.8, .85, .8, M.stone, wx, B_Y + .4, wz, 14); posts.push([wx, wz, .9]);
   [-1, 1].forEach((s) => block(.12, 1.6, .12, M.oak, wx + s * .75, B_Y + 1.2, wz)); block(1.7, .12, .12, M.oak, wx, B_Y + 2, wz);
-  const dx = Math.cos(SW - .36) * 44, dz = Math.sin(SW - .36) * 44;
-  cyl(2.1, 2.2, 4.6, M.stone, dx, B_Y + 2.3, dz, 18); posts.push([dx, dz, 2.3]);
+  const dx = Math.cos(SW - .3) * 42, dz = Math.sin(SW - .3) * 42;   // clear of the building at the end of the crescent
+  // the dovecot, hollow, with its door towards the hall: inside, rows of nesting holes in the wall and the potence, the
+  // post in the middle that turns with its ladder so that every nest can be reached
+  { const da = Math.atan2(-dz, -dx), th = Math.PI / 2 - da, gap = .3, hh = 4.6, ts = (M.stone.userData && M.stone.userData.ts) || 2;
+    const g = new THREE.CylinderGeometry(2.15, 2.15, hh, 22, 1, true, th + gap, Math.PI * 2 - 2 * gap), uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * 2 * Math.PI * 2.15 / ts, uv.getY(i) * hh / ts);
+    const tw = new THREE.Mesh(g, M.stone.clone()); tw.material.side = THREE.DoubleSide; tw.position.set(dx, B_Y + hh / 2, dz); tw.castShadow = tw.receiveShadow = true; scene.add(tw);
+    bblock(1.0, hh - 1.9, .45, M.stone, dx + Math.cos(da) * 2.15, B_Y + 1.9 + (hh - 1.9) / 2, dz + Math.sin(da) * 2.15, -da + Math.PI / 2);   // over the door
+    for (let i = 0; i < 18; i++) { const b0 = da + gap + (Math.PI * 2 - 2 * gap) * i / 18, b1 = da + gap + (Math.PI * 2 - 2 * gap) * (i + 1) / 18; walls.push([dx + Math.cos(b0) * 2.15, dz + Math.sin(b0) * 2.15, dx + Math.cos(b1) * 2.15, dz + Math.sin(b1) * 2.15, .15, B_Y - 1, B_Y + hh]); }
+    const hole = new THREE.MeshBasicMaterial({ color: 0x1e1812 });
+    for (let row = 0; row < 7; row++) for (let i = 0; i < 20; i++) { const a = da + gap + .15 + (Math.PI * 2 - 2 * gap - .3) * (i + (row % 2) * .5) / 20; if (row < 2 && Math.abs(Math.sin((a - da) / 2)) < .2) continue;
+      const q = new THREE.Mesh(new THREE.PlaneGeometry(.16, .15), hole); q.position.set(dx + Math.cos(a) * 2.11, B_Y + .7 + row * .5, dz + Math.sin(a) * 2.11); q.lookAt(dx, B_Y + .7 + row * .5, dz); scene.add(q); }
+    cyl(.1, .1, hh, M.oak, dx, B_Y + hh / 2, dz, 8); posts.push([dx, dz, .15]);
+    { const ux = Math.cos(.7), uz = -Math.sin(.7), nx = Math.sin(.7), nz = Math.cos(.7), lx = dx + ux * 1.75, lz = dz + uz * 1.75;
+      [4.2, .3].forEach((y) => bblock(1.8, .1, .1, M.oak, dx + ux * .9, B_Y + y, dz + uz * .9, .7));   // the arms of the potence
+      [-1, 1].forEach((k) => bblock(.06, 4.0, .06, M.oak, lx + nx * k * .22, B_Y + 2.2, lz + nz * k * .22, .7));
+      for (let j = 0; j < 9; j++) bblock(.06, .05, .5, M.oak, lx, B_Y + .5 + j * .42, lz, .7); }
+  }
   const cap = new THREE.Mesh(new THREE.ConeGeometry(2.6, 2.2, 18), M.slate); cap.position.set(dx, B_Y + 5.7, dz); cap.castShadow = true; scene.add(cap);
   cyl(.35, .35, .6, M.wood, dx, B_Y + 7, dz, 8);
   for (let i = 0; i < 6; i++) { const a = i / 6 * Math.PI * 2; block(.25, .2, .05, M.oak, dx + Math.cos(a) * 2.13, B_Y + 3.6, dz + Math.sin(a) * 2.13, -a + Math.PI / 2); }
@@ -425,12 +440,7 @@ function build(K) {
 
   // ----- tenants' houses down the valley: cruck-framed, thatched -----
   [[-70, 170, .3], [-40, 205, -.2], [30, -170, .1], [-95, -150, .5], [-60, -230, -.3], [10, 230, .2]].forEach(([x, z, a]) => {
-    const gy = ground(x, z);
-    block(7, 2, 4.5, M.lime, x, gy + 1, z, a);
-    roof(x, z, 7, 4.5, gy + 2, 2.6, M.thatch, a, .5, M.lime, .3);
-    block(.9, 1.7, .1, M.wood, x + Math.sin(a) * 2.3, gy + .85, z + Math.cos(a) * 2.3, a);
-    posts.push([x, z, 3.6]);
-    if (!K.small) smoke(x, gy + 4.4, z, 4);
+    K.cottage(x, z, a, { w: 7, d: 4.5, h: 2.1, rh: 2.6, mat: M.lime, smoke: 1 });   // you can walk in: a hearth, a bed, a bench
   });
 
   // ----- the orchard, the vineyard, the deer park and its pale, the warren -----
