@@ -1,0 +1,63 @@
+"""Real surfaces for the 3D courts: photographed materials from Poly Haven (CC0), in place of the noise-made ones of
+tools/make_court_textures.py for stone, daub, thatch, slate, oak and boards.
+
+Poly Haven itself is blocked from Claude's cloud computer, so the maps come from a GitHub copy of its library
+(dunkean/magna-urbis, kept in Git LFS, so they are fetched from media.githubusercontent.com). Each colour picture is
+brought to the mean colour of the old one (so the tints in the engine still give the same colours), turned so its grain
+runs the way the engine expects (along x for wood, straw down the picture for thatch), and saved as WebP at full size and
+half size (-s) beside its normal map (_n), in src/static/court/tex/.
+
+    python3 tools/fetch_court_textures.py [name ...]
+"""
+import io, os, sys, urllib.request
+import numpy as np
+from PIL import Image
+
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src", "static", "court", "tex")
+SRC = "https://media.githubusercontent.com/media/dunkean/magna-urbis/HEAD/assets/materials/buildings/"
+CACHE = os.environ.get("TEX_CACHE", "/tmp/claude-0/ph")
+
+# our name: (folder in the library, Poly Haven name, turn the picture a quarter (grain along x), mean linear colour)
+SETS = {
+    "stone": ("wall/polyhaven-stone_wall", "stone_wall", False, (.251, .228, .182)),
+    "daub": ("wall/polyhaven-white_plaster_02", "white_plaster_02", False, (.71, .655, .537)),
+    "thatch": ("roof/polyhaven-thatch_roof_angled", "thatch_roof_angled", False, (.169, .105, .039)),
+    "slate": ("roof/polyhaven-roof_slates_02", "roof_slates_02", False, (.049, .059, .078)),
+    "oak": ("wood/polyhaven-rough_wood", "rough_wood", True, (.143, .085, .04)),
+    "boards": ("ground_built/polyhaven-old_planks_02", "old_planks_02", True, (.145, .081, .035)),
+}
+
+
+def get(folder, fname):
+    path = os.path.join(CACHE, fname)
+    if not os.path.exists(path):
+        os.makedirs(CACHE, exist_ok=True)
+        with urllib.request.urlopen(SRC + folder + "/" + fname) as r: data = r.read()
+        if data.startswith(b"version https://git-lfs"): raise SystemExit("got a Git LFS pointer for " + fname)
+        open(path, "wb").write(data)
+    return Image.open(path)
+
+
+def make(name):
+    folder, ph, turn, mean = SETS[name]
+    col = get(folder, f"{ph}_diff_1k.jpg").convert("RGB")
+    nor = get(folder, f"{ph}_nor_gl_1k.png").convert("RGB")
+    if turn:
+        col = col.rotate(90, expand=True)
+        n = np.asarray(nor.rotate(90, expand=True)).astype(np.float32) / 255
+        # the picture turned a quarter left: the slope across it turns too (x, y) -> (-y, x)
+        n = np.stack([1 - n[..., 1], n[..., 0], n[..., 2]], -1)
+        nor = Image.fromarray((n * 255 + .5).clip(0, 255).astype(np.uint8), "RGB")
+    lin = (np.asarray(col).astype(np.float32) / 255) ** 2.2
+    lin *= np.array(mean, np.float32) / lin.reshape(-1, 3).mean(0)
+    col = Image.fromarray((lin.clip(0, 1) ** (1 / 2.2) * 255 + .5).astype(np.uint8), "RGB")
+    col = col.resize((1024, 1024), Image.LANCZOS); nor = nor.resize((1024, 1024), Image.LANCZOS)
+    col.save(os.path.join(OUT, f"{name}.webp"), quality=74, method=6)
+    col.resize((512, 512), Image.LANCZOS).save(os.path.join(OUT, f"{name}-s.webp"), quality=74, method=6)
+    nor.save(os.path.join(OUT, f"{name}_n.webp"), quality=80, method=6)
+    nor.resize((512, 512), Image.LANCZOS).save(os.path.join(OUT, f"{name}_n-s.webp"), quality=80, method=6)
+    print(name, "from", ph)
+
+
+if __name__ == "__main__":
+    for nm in (sys.argv[1:] or SETS): make(nm)
