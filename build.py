@@ -285,8 +285,11 @@ SOURCES = {
 }
 
 
-def further(key, wiki):
+def further(key, wiki, place=None):
     rec = SOURCE_LINKS.get(key, {})
+    if place:  # an event at a place also points to that place's own national records, Coflein and Cadw (site audit, November 2026)
+        own = SOURCE_LINKS.get(f"place:{place}", {})
+        rec = dict(rec, **{k: own[k] for k in ("coflein", "cadwm", "cadwb") if own.get(k) and not rec.get(k)})
     links = []
     for k, (en, cy, to_cy) in SOURCES.items():
         if rec.get(k):
@@ -1345,6 +1348,32 @@ def quiz_sheet(era, n=10):
             f'<details class="answers-key"><summary>{bi("Answers", "Atebion")}</summary><p>{key}</p></details></div>')
 
 
+# Welsh archives for pupils' own research (site audit, November 2026: sources beyond Wikipedia for the classroom).
+ARCHIVES = [
+    ("https://biography.wales/", "https://bywgraffiadur.cymru/", "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig",
+     "Free lives of thousands of Welsh people, written by historians, in English and Welsh. Our person pages link to it where it has an entry.",
+     "Bywgraffiadau rhad ac am ddim o filoedd o Gymry, gan haneswyr, yn Gymraeg ac yn Saesneg. Mae ein tudalennau pobl yn cysylltu ag ef lle mae ganddo gofnod."),
+    ("https://coflein.gov.uk/", "https://coflein.gov.uk/", "Coflein", "Coflein",
+     "The national record of the historic places of Wales, from the Royal Commission, with plans, aerial photographs and surveys.",
+     "Cofnod cenedlaethol lleoedd hanesyddol Cymru, gan y Comisiwn Brenhinol, gyda chynlluniau, awyrluniau ac arolygon."),
+    ("https://cadw.gov.wales/", "https://cadw.llyw.cymru/", "Cadw", "Cadw",
+     "The Welsh Government’s historic environment service: the castles, abbeys and monuments in its care, with free resources for schools.",
+     "Gwasanaeth amgylchedd hanesyddol Llywodraeth Cymru: y cestyll, yr abatai a’r henebion yn ei ofal, gydag adnoddau am ddim i ysgolion."),
+    ("https://www.peoplescollection.wales/", "https://www.casgliadywerin.cymru/", "People’s Collection Wales", "Casgliad y Werin Cymru",
+     "Photographs, documents, recordings and stories of Wales, shared by museums, archives and the people of Wales.",
+     "Ffotograffau, dogfennau, recordiadau a straeon Cymru, wedi’u rhannu gan amgueddfeydd, archifau a phobl Cymru."),
+    ("https://www.library.wales/", "https://www.llyfrgell.cymru/", "National Library of Wales", "Llyfrgell Genedlaethol Cymru",
+     "The great manuscripts of Wales, old newspapers and maps, many free to read online.",
+     "Llawysgrifau mawr Cymru, hen bapurau newydd a mapiau, llawer ohonynt am ddim i’w darllen ar-lein."),
+]
+
+
+def archives_list():
+    return '<ul class="arch-list">' + "".join(
+        f'<li class="wl-card"><b>{bi(en, cy)}</b><p>{bi(den, dcy)}</p>{_two(uen, ucy, en, cy).replace("<a ", "<a class=\"wl\" ", 1) if uen == ucy else _two(uen, ucy, en, cy).replace("<a class=\"l-en\"", "<a class=\"wl l-en\"").replace("<a class=\"l-cy\"", "<a class=\"wl l-cy\"")}</li>'
+        for uen, ucy, en, cy, den, dcy in ARCHIVES) + "</ul>"
+
+
 def teachers_page():
     blocks = ""
     for i, era in enumerate(D.ERAS):
@@ -1368,6 +1397,8 @@ def teachers_page():
             + section(paras(intro_en, intro_cy), top=True)
             + section(TPK.packs_grid(), "Teacher packs, one for each age", "Pecynnau athrawon, un ar gyfer pob oes")
             + section(f'<div class="lessons">{blocks}</div>', "Lesson ideas", "Syniadau gwersi")
+            + section(f'<p>{bi("For pupils’ own research, these Welsh archives are free and written or checked by specialists. Our pages link to them where they have a record.", "Ar gyfer ymchwil y disgyblion eu hunain, mae’r archifau Cymreig hyn am ddim ac wedi’u hysgrifennu neu eu gwirio gan arbenigwyr. Mae ein tudalennau’n cysylltu â nhw lle mae ganddyn nhw gofnod.")}</p>{archives_list()}',
+                      "Welsh archives to research in", "Archifau Cymreig i ymchwilio ynddynt")
             + section(f'<p class="no-print"><button type="button" class="btn solid" data-print="1">{bi("Print the quiz sheets", "Argraffu’r taflenni cwis")}</button> '
                       f'<span class="muted">{bi("Prints in whichever language is selected. Answers are hidden until opened.", "Yn argraffu yn yr iaith a ddewiswyd. Mae’r atebion yn gudd nes eu hagor.")}</span></p>{sheets}', "Printable quiz sheets", "Taflenni cwis i’w hargraffu")
             + section("<p>" + AB.rbi(f"Spotted a mistake, or have a resource to share? Email {AB.mail_link()}.", f"Wedi gweld camgymeriad, neu am rannu adnodd? Anfonwch e-bost at {AB.mail_link()}.") + "</p>"))

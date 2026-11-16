@@ -149,8 +149,8 @@ def event_page(i, ev):
     share = f'<p class="share no-print"><button type="button" class="btn" data-copy="event-{slug}.html">{bi_("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>'
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="timeline.html">{bi_("Timeline", "Llinell amser")}</a> / <a href="era-{eid}.html">{bi_(era["en"], era["cy"])}</a>',
                  era["ill"], date_label(ev), date_label(ev, True), ev[5], ev[6], ev[7], ev[8], art=ERA_ART[eid])
-            + (section(top + fig + body + g["further"](f"event:{slug}", ev[11]) + share, top=True) if not long else
-               f'<section class="article ev-long"><div class="wrap narrow">{top}{body}{g["further"](f"event:{slug}", ev[11])}{share}</div></section>'))
+            + (section(top + fig + body + g["further"](f"event:{slug}", ev[11], ev[10]) + share, top=True) if not long else
+               f'<section class="article ev-long"><div class="wrap narrow">{top}{body}{g["further"](f"event:{slug}", ev[11], ev[10])}{share}</div></section>'))
 
     # long reads that tell this story
     sl = g["story_links"]("events", ev[5])

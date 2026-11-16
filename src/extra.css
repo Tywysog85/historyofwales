@@ -208,3 +208,9 @@ a.chip { text-decoration: none; color: inherit }
 .og-out { overflow: visible; margin-block: .4rem .8rem }
 .og-say { color: var(--gold); letter-spacing: .06em }
 .og-fig figcaption, .og-box figcaption { margin-top: .6rem; line-height: 1.45; font-size: .92rem }
+
+/* teachers.html: Welsh archives to research in (whole cards are links) */
+.arch-list { list-style: none; padding: 0; margin: 1.2rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); gap: .8rem }
+.arch-list li { border: 1px solid rgba(236,233,225,.14); border-radius: 12px; padding: 1rem 1.1rem; background: rgba(255,255,255,.03) }
+.arch-list b { display: block; margin-bottom: .35rem }
+.arch-list p { margin: 0; color: var(--muted); font-size: .92rem; line-height: 1.5 }
