@@ -1,3 +1,0 @@
-=== PAGE: https://www.maryjones.us/ctexts/bbc08-w.html FAILED HTTP Error 404: Not Found
-
-=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Trioedd_y_Meirch saved
