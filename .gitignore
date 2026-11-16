@@ -17,3 +17,8 @@ _listen/
 
 # the English spelling and grammar report (tools/spellcheck/check_english.py)
 _spellcheck/
+
+# the release check (tools/release_check.js): its screenshots, and the test browser it installs
+release-shots/
+node_modules/
+package-lock.json
