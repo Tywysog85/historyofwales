@@ -1,5 +1,0 @@
-=== ENGLISH WIKIPEDIA: Bleddyn_Fardd
-Bleddyn Fardd (fl. c. 1258 – 1284) was a Welsh-language court poet from Gwynedd.
-Bleddyn is noted for his elegies on the death of Llywelyn ap Gruffudd, Prince of Wales, the texts of which are preserved in the Hendregadredd manuscript.
-
-=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Bleddyn_Fardd saved

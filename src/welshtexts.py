@@ -22,13 +22,14 @@ import welshtexts_c as _C
 import welshtexts_d as _D
 import welshtexts_e as _E
 import welshtexts_f as _F
+import welshtexts_g as _G
 import welshtexts_poems as _P
 
-TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS
-PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES}
-FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS}
-CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES}
-REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS}
+TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS
+PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES}
+FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS}
+CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES}
+REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS}
 POEMS = _P.POEMS
 BY_ID = {t["id"]: t for t in TEXTS}
 for _t in TEXTS:
@@ -161,6 +162,23 @@ GROUPS = [
                 ("The poet of the Juvencus", "Bardd y Juvencus", "book-juvencus"),
                 ("Saint Elaeth, king and poet", "Sant Elaeth, brenin a bardd", T("elaeth")),
                 ("Dafydd ap Gwilym", "Dafydd ap Gwilym", "person-dafydd-ap-gwilym")]),
+    dict(id="princes", en="The Poets of the Princes", cy="Beirdd y Tywysogion", era="medieval",
+         introEn="The court poets who sang for the princes of Gwynedd, Powys and Deheubarth, from Meilyr Brydydd in the days of Gruffudd ap Cynan to the elegies for Llywelyn in 1282.",
+         introCy="Y beirdd llys a ganai i dywysogion Gwynedd, Powys a’r Deheubarth, o Feilyr Brydydd yn oes Gruffudd ap Cynan hyd y marwnadau i Lywelyn yn 1282.",
+         items=[("The Hendregadredd Manuscript", "Llawysgrif Hendregadredd", "book-hendregadredd"),
+                ("Meilyr’s elegy for Gruffudd ap Cynan", "Marwnad Gruffudd ap Cynan", T("meilyr-gruffudd")),
+                ("Meilyr’s deathbed poem", "Marwysgafn Meilyr Brydydd", T("marwysgafn-meilyr")),
+                ("Gwalchmai’s boast", "Gorhoffedd Gwalchmai", T("gorhoffedd-gwalchmai")),
+                ("Hywel ab Owain Gwynedd’s boast", "Gorhoffedd Hywel ab Owain Gwynedd", T("gorhoffedd-hywel")),
+                ("The Hirlas of Owain", "Hirlas Owain", T("hirlas")),
+                ("Cynddelw’s elegy for Madog ap Maredudd", "Marwnad Madog ap Maredudd", T("marwnad-madog")),
+                ("Gwynfardd’s song to Dewi", "Canu i Ddewi", T("canu-dewi")),
+                ("Prydydd y Moch’s songs to Llywelyn the Great", "Canu Prydydd y Moch i Lywelyn Fawr", T("canu-llywelyn")),
+                ("The poems of Dafydd Benfras", "Gwaith Dafydd Benfras", T("benfras")),
+                ("The Birth of Christ, by Madog ap Gwallter", "Geni Crist, gan Madog ap Gwallter", T("geni-crist")),
+                ("Hywel Foel’s poems for Owain Goch", "Awdlau Hywel Foel i Owain Goch", T("owain-goch")),
+                ("Bleddyn Fardd’s elegies for the last princes", "Marwnadau Bleddyn Fardd i’r tywysogion olaf", T("bleddyn")),
+                ("The elegy for Llywelyn ap Gruffudd", "Marwnad Llywelyn ap Gruffudd", T("marwnad-llywelyn"))]),
     dict(id="genealogies", en="The family lines", cy="Yr achau", era="kings",
          items=[("The descent of the men of the North", "Bonedd Gwŷr y Gogledd", T("bonedd")),
                 ("The Harleian genealogies", "Achau Harley", T("harleian")),

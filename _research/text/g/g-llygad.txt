@@ -1,8 +1,0 @@
-=== ENGLISH WIKIPEDIA: Llygad_Gŵr
-Llygad Gŵr (fl. 1268 or 1258 – c. 1293,) was a Welsh-language poet in the court of Llywelyn ap Gruffudd.
-His surviving works are a sequence of five awdlau for Llywelyn and four poems that praise the dynasty of Powys Fadog.
-In his poetry, he envisions Wales as a single united nation with Llywelyn as its head and supreme power: "the true king of Wales". This has been called "the most 'nationalist' poetry in Welsh before the days of Glyn Dwr".
-
-== Sources ==
-
-=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Llygad_Gŵr FAILED 'ascii' codec can't encode character '\u0175' in position 95: ordinal not in range(128)

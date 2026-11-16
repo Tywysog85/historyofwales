@@ -1,6 +1,0 @@
-=== ENGLISH WIKIPEDIA: Phylip_Brydydd
-Phylip Brydydd (fl. c. 1200–25) was a Welsh language court poet.
-Phylip was poet to the court of Rhys Gryg, the Welsh prince who ruled part of the kingdom of Deheubarth.
-Y Prydydd Bychan, who may have been his son, was also a court poet of Deheubarth.
-
-=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Phylip_Brydydd saved

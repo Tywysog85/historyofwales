@@ -1,1 +1,0 @@
-{"batchcomplete":"","query":{"normalized":[{"from":"Llywelyn_Fardd","to":"Llywelyn Fardd"}],"pages":{"30059":{"pageid":30059,"ns":0,"title":"Llywelyn Fardd","extract":"Gallai Llywelyn Fardd gyfeirio at un o ddau fardd Cymreig yn yr Oesoedd Canol:\n\nLlywelyn Fardd I (fl. canol y 12g)\nLlywelyn Fardd II (fl. tua 1215-1280)"}}}}

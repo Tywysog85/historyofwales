@@ -1,5 +1,0 @@
-=== ENGLISH WIKIPEDIA: Gwynfardd_Brycheiniog
-Gwynfardd Brycheiniog (fl. c. 1170–80) was a Welsh-language poet.
-Gwynfardd is noted for his eulogies in praise of Saint David and the Lord Rhys.
-
-=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Gwynfardd_Brycheiniog saved
