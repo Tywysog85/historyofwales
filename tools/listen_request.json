@@ -8,8 +8,6 @@
   "id": "welsh-names",
   "sections": 3,
   "voices": [
-   "azure:en-GB-AdaMultilingualNeural+cy",
-   "azure:en-GB-AdaMultilingualNeural+cy2",
    "azure:en-GB-AdaMultilingualNeural+nia"
   ],
   "text": {

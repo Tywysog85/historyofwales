@@ -247,12 +247,18 @@ class Azure(Engine):
                 body += f'<break time="{int(after * 1000)}ms"/>'
         rate = f"{round((SPEED['azure'] - 1) * 100):+d}%"
         if self.mode == "nia":
-            voiced = ""
+            segs = []  # [voice, text]; a piece with no words (", ", a pause) joins its neighbour: Azure refuses a voice with nothing to say
             for chunk in re.split(r"(\x00[^\x01]*\x01)", body):
-                if chunk.startswith("\x00"):
-                    voiced += f'<voice name="cy-GB-NiaNeural">{chunk[1:-1]}</voice>'
-                elif chunk.strip():
-                    voiced += f'<voice name="{self.voice}">{chunk}</voice>'
+                v, t = ("cy-GB-NiaNeural", chunk[1:-1]) if chunk.startswith("\x00") else (self.voice, chunk)
+                if not t:
+                    continue
+                if segs and (segs[-1][0] == v or not re.search(r"\w", re.sub(r"<[^>]+>", "", t))):
+                    segs[-1][1] += t
+                elif segs and not re.search(r"\w", re.sub(r"<[^>]+>", "", segs[-1][1])):
+                    segs[-1] = [v, segs[-1][1] + t]
+                else:
+                    segs.append([v, t])
+            voiced = "".join(f'<voice name="{v}">{t}</voice>' for v, t in segs)
             return f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{self.lang}">{voiced}</speak>'
         return (f'<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="{self.lang}">'
                 f'<voice name="{self.voice}">' + (body if self.welsh else f'<prosody rate="{rate}">{body}</prosody>') + '</voice></speak>')
@@ -281,15 +287,22 @@ class Azure(Engine):
                 time.sleep(10 * (attempt + 1))  # a dropped connection or an answer cut short: ask again
         raise SystemExit("Azure did not answer after 8 tries")
 
+    def cost(self, text):
+        """How much of one request a line takes: its characters, or, when Nia says the Welsh names, its share of the
+        50 voice changes Azure allows in one request (counted as 70 characters each)."""
+        if self.mode != "nia":
+            return len(text)
+        return len(text) + 70 * 2 * len(re.findall("\x00", WW.mark(escape(text), cy_words(True), lambda r: "\x00", wide=True)))
+
     def section(self, parts):
         out, chunk, size = array.array("h"), [], 0
         for p in parts + [None]:
-            if p is None or (chunk and size + len(p[1]) > self.MAX):
+            if p is None or (chunk and size + self.cost(p[1]) > self.MAX):
                 out.extend(self.post(self.ssml(chunk)))
                 chunk, size = [], 0
             if p is not None:
                 chunk.append(p)
-                size += len(p[1])
+                size += self.cost(p[1])
         return out
 
 
