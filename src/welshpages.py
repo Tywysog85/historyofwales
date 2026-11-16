@@ -164,6 +164,13 @@ def _outside_scripts(doc, fn):
     return "".join(out)
 
 
+def _word_gaps(doc):
+    """A bold name followed straight by its date or note (<b>Bryn Celli Ddu</b><small>c. 3000 BC</small>) is read by a
+    screen reader, and copied, as one word: "Bryn Celli Dduc. 3000 BC". These sit in block or flex boxes, where a space
+    does not show, so one goes between them (site audit, November 2026)."""
+    return _outside_scripts(doc, lambda t: re.sub(r"</(b|strong)><(small|span)\b", r"</\1> <\2", t))
+
+
 def _home_links(doc):
     """Links to the home page say "./" (the address everyone uses, /), not "index.html": from / a link to index.html#chapters
     loaded the whole page again instead of scrolling to the chapters."""
@@ -196,7 +203,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
     boot_en, boot_cy = boot, boot.replace('h.classList.add("js");', 'h.classList.add("js","cy");h.lang="cy";')
     for name, doc in pages.items():
         if name.endswith(".html"):
-            doc = _home_links(doc)
+            doc = _word_gaps(_home_links(doc))
         if name in SKIP or "/" in name or not doc.lstrip().lower().startswith("<!doctype html"):
             out[name] = attr_lang(doc)
             continue

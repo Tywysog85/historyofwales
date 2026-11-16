@@ -623,7 +623,7 @@
   }
 
   /* ---------- Evidence labels: archaeology, early chronicle, recorded (src/evidence.py) ---------- */
-  function eviTag(k) { var l = D.EVL && D.EVL[k]; return l ? '<span class="evi" data-k="' + k + '">' + esc(T(l[0], l[1])) + "</span>" : ""; }
+  function eviTag(k) { var l = D.EVL && D.EVL[k]; return l ? '<span class="evi" data-k="' + k + '"><span class="vh"> (</span>' + esc(T(l[0], l[1])) + '<span class="vh">)</span></span>' : ""; }
 
   /* ---------- Timeline ---------- */
   var tlEra = "all", tlTopic = "", evEls = [], active = -1, shownYear = EVENTS[0][E_Y], yrAnim = null;
