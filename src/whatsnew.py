@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Morgan Llwyd, Henry Vaughan and Sir Henry Morgan", "Morgan Llwyd, Henry Vaughan a Syr Harri Morgan",
+     "Eleven more people of Wales in the 1600s now have full pages with sources beside every claim: the Puritans John Penry and William Wroth, the Vicar Prichard and his Welshman’s Candle, John Davies of Mallwyd, the explorer Sir Thomas Button, the poets George Herbert and Henry Vaughan the Silurist, Morgan Llwyd and his Book of the Three Birds, John ap John the first Welsh Quaker, Sir Henry Morgan of Llanrhymni and Elihu Yale of Plas yn Iâl.",
+     "Mae gan un ar ddeg arall o bobl Cymru’r 1600au dudalennau llawn bellach, gyda ffynonellau wrth bob honiad: y Piwritaniaid John Penry a William Wroth, y Ficer Prichard a’i Ganwyll y Cymry, John Davies o Fallwyd, y fforiwr Syr Thomas Button, y beirdd George Herbert a Henry Vaughan y Silurist, Morgan Llwyd a’i Lyfr y Tri Aderyn, John ap John y Crynwr Cymreig cyntaf, Syr Harri Morgan o Lanrhymni ac Elihu Yale o Blas yn Iâl.",
+     "person-morgan-llwyd.html"),
     ("2026-11-16", "William Morgan, John Dee and the Welsh Renaissance", "William Morgan, John Dee a Dadeni Cymru",
      "Ten more people of Tudor Wales now have full pages with sources beside every claim: Bishop William Morgan and the Welsh Bible of 1588, Edmwnd Prys and his psalms, the grammarians Gruffydd Robert and Siôn Dafydd Rhys, Humphrey Llwyd and the first map of Wales, Dr John Dee, Catrin of Berain the Mother of Wales, Twm Siôn Cati, Saint Richard Gwyn and Sir Hugh Myddelton, who gave London its water.",
      "Mae gan ddeg arall o bobl Cymru’r Tuduriaid dudalennau llawn bellach, gyda ffynonellau wrth bob honiad: yr Esgob William Morgan a Beibl Cymraeg 1588, Edmwnd Prys a’i salmau, y gramadegwyr Gruffydd Robert a Siôn Dafydd Rhys, Humphrey Llwyd a’r map cyntaf o Gymru, Dr John Dee, Catrin o Ferain, Mam Cymru, Twm Siôn Cati, Sant Rhisiart Gwyn a Syr Hugh Myddelton, a roddodd ei ddŵr i Lundain.",
