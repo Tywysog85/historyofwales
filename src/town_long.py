@@ -23,6 +23,25 @@ for _m in ("town_long_north", "town_long_mid", "town_long_south", "village_long_
         assert not _clash, f"{_m}.{_name}: town given twice: {sorted(_clash)}"
         globals()[_name].update(_d)
 
+# the fuller stories (Ifan, 16 November 2026: "expand every page"): town_rich_<region>.py and village_rich_<region>.py hold
+# LONG entries with rich=True in the long-read format (## headings, || facts, [[cite:key]]) and their own CITES. They
+# replace the short story of the same town.
+CITES = {}
+for _m in ("town_rich_north", "town_rich_mid", "town_rich_south", "village_rich_north", "village_rich_mid", "village_rich_south"):
+    try:
+        _mod = __import__(_m)
+    except ModuleNotFoundError as _err:
+        if _err.name != _m:
+            raise
+        continue
+    for _k, _v in _mod.LONG.items():
+        assert _k in LONG, f"{_m}: {_k} is not a town with a page"
+        assert len(_v["en"]) == len(_v["cy"]), f"{_m}: {_k} has {len(_v['en'])} English lines and {len(_v['cy'])} Welsh"
+        LONG[_k] = {**LONG[_k], **_v}
+    for _k, _v in getattr(_mod, "CITES", {}).items():
+        assert _k not in CITES, f"{_m}: source key {_k} used twice"
+        CITES[_k] = _v
+
 # the photo at the top of each town page, picked from Wikimedia Commons (src/town_pics.py)
 import town_pics as _TP  # noqa: E402
 PICS.update({k: v for k, v in _TP.PICS.items() if k not in PICS})
