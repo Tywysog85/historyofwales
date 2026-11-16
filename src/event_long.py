@@ -49,6 +49,31 @@ for _m in FILES:
             raise SystemExit(f"src/event_long: source key '{_k}' is used twice")
         CITES[_k] = _v
 
+# 3-minute pages (Ifan, 16 November 2026: "Get all the timeline pages up to 3 minutes"): more headed sections for each
+# event, kept in src/event_more_<age>.py as ADD[English title] = dict(en=[...], cy=[...]) plus CITES, added after the
+# write-up above (before a closing "Read more" heading, if there is one).
+import importlib as _il, os as _os  # noqa: E402
+MORE = []
+for _age in ("ancient", "britons", "roman", "saints", "kings", "medieval", "glyndwr", "tudor", "revival",
+             "industrial", "industrial_b", "industrial_c", "modern", "modern_b", "modern_c", "today", "today_b"):
+    if _os.path.exists(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), f"event_more_{_age}.py")):
+        MORE.append(_il.import_module(f"event_more_{_age}"))
+for _m in MORE:
+    for _k, _v in _m.CITES.items():
+        if _k in CITES:
+            raise SystemExit(f"src/event_long: source key '{_k}' is used twice")
+        CITES[_k] = _v
+    for _k, _a in _m.ADD.items():
+        if _k not in LONG:
+            raise SystemExit(f"src/{_m.__name__}: '{_k}' has no write-up to add to")
+        if len(_a["en"]) != len(_a["cy"]):
+            raise SystemExit(f"src/{_m.__name__}: '{_k}': English and Welsh have different numbers of lines")
+        for _lang in ("en", "cy"):
+            _p = list(LONG[_k][_lang])
+            _hs = [i for i, x in enumerate(_p) if x.startswith("## ")]
+            _at = _hs[-1] if _hs and _p[_hs[-1]][3:] in ("Read more", "Darllen mwy", "Darllen rhagor", "Find out more", "Dysgu rhagor") else len(_p)
+            LONG[_k] = dict(LONG[_k], **{_lang: _p[:_at] + list(_a[_lang]) + _p[_at:]})
+
 
 def check(events):
     """Stop the build if a write-up names an event that is not on the timeline (its title changed)."""

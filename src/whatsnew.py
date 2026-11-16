@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "The Stone Age in Wales, told in full", "Oes y Cerrig yng Nghymru, yn llawn",
+     "Every Stone Age page on the timeline is now a three-minute read: the Red Lady’s people, the drowned land of Doggerland, the bead workshop at the Nab Head, the axe makers above Penmaenmawr, how Pentre Ifan was raised, and the people from Preseli buried at Stonehenge.",
+     "Mae pob tudalen o Oes y Cerrig ar y llinell amser yn ddarlleniad tri munud bellach: pobl y Ddynes Goch, tir boddedig Doggerland, gweithdy gleiniau’r Nab Head, gwneuthurwyr bwyeill uwchben Penmaenmawr, sut y codwyd Pentre Ifan, a’r bobl o’r Preseli a gladdwyd yng Nghôr y Cewri.",
+     "event-the-bluestones-of-preseli.html"),
     ("2026-11-16", "Dafydd ap Gwilym: how he made his poems", "Dafydd ap Gwilym: sut y lluniodd ei gerddi",
      "The poet many call Wales’s greatest now has a full page: his life and patrons, the cywydd, cynghanedd shown step by step on his own lines, the seagull, the wind and the mist, and the yew over his grave at Strata Florida.",
      "Mae gan y bardd y mae llawer yn ei alw’n fardd mwyaf Cymru dudalen lawn bellach: ei fywyd a’i noddwyr, y cywydd, y gynghanedd gam wrth gam ar ei linellau ei hun, yr wylan, y gwynt a’r niwl, a’r ywen uwch ei fedd yn Ystrad Fflur.",
