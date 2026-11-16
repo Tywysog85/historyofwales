@@ -272,6 +272,7 @@ PAGE = {
     "404.html": "g:land-borth-forest",
     "laws.html": "g:trea-laws-hywel",
     "llys-rhosyr.html": "g:anci-llys-rhosyr",
+    "courts.html": "g:anci-llys-rhosyr",  # every court in 3D on one page
     "court-sycharth.html": "g:place-sycharth",  # the courts in 3D (src/courts.py)
     "court-aber.html": "g:person-siwan",
     "court-dolwyddelan.html": "g:cast-dolwyddelan",
