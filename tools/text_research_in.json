@@ -1,61 +1,14 @@
 {
  "branch": "",
- "out": "_research/text/mj3",
+ "out": "_research/text/ms3",
  "items": [
   {
-   "key": "segrave2",
-   "urls": [
-    "https://web.archive.org/web/2015/http://vlib.iue.it/carrie/documents/jjcrump/photofra.html",
-    "https://discovery.nationalarchives.gov.uk/details/r/C12205887"
-   ],
-   "wiki": "William de Braose (died 1230)",
-   "chars": 20000
-  },
-  {
-   "key": "troelus2",
+   "key": "mart",
    "raw": [
-    "https://www.library.wales/fileadmin/fileadmin/docs_gwefan/amdanom_ni/cylchgrawn_llgc/cgr_erth_XXXVII_rhif2_2019_1.pdf"
-   ],
-   "urls": [
-    "https://archives.library.wales/index.php/interliwt-troilus-cresida"
+    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Martianus%20Capella,%20Cosmography.jpg",
+    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Martianus%20Capella,%20Musica.jpg",
+    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Martianus%20Capella%20grammaire%202.jpg"
    ]
-  },
-  {
-   "key": "ystorie2",
-   "urls": [
-    "https://archivestest.library.wales/index.php/ystorie-kymru",
-    "https://archives.library.wales/index.php/ystorie-kymru"
-   ]
-  },
-  {
-   "key": "bidiau2",
-   "urls": [
-    "https://www.maryjones.us/ctexts/h05w.html",
-    "https://www.maryjones.us/ctexts/h05.html",
-    "https://codecs.vanhamel.nl/Englynion_y_misoedd"
-   ],
-   "chars": 20000
-  },
-  {
-   "key": "charlemagne",
-   "urls": [
-    "https://www.maryjones.us/ctexts/charlemagne-turpin.html",
-    "https://www.maryjones.us/ctexts/charlemagne-otuel.html",
-    "https://www.maryjones.us/ctexts/charlemagne-roland.html",
-    "https://www.maryjones.us/ctexts/charlemagne2.html",
-    "https://www.maryjones.us/ctexts/seven.html",
-    "https://www.maryjones.us/ctexts/presterjohn.html"
-   ],
-   "wiki": "Song of Roland",
-   "chars": 12000
-  },
-  {
-   "key": "mjwelsh",
-   "urls": [
-    "https://www.maryjones.us/ctexts/elaeth_index.html"
-   ],
-   "wiki": "Celtic Literature Collective"
   }
- ],
- "wiki_chars": 8000
+ ]
 }
