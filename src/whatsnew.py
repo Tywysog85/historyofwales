@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Places of the Age of Revival", "Lleoedd Oes y Diwygiad",
+     "Fuller pages on eight places of the 18th-century revival: Llanddowror of Griffith Jones’s circulating schools, Trefeca, Llangeitho and Pantycelyn of the Methodist revival, Bala of Thomas Charles and Mary Jones, Iolo Morganwg’s Trefflemin, Carregwastad, where the French landed in 1797, and Mynydd Parys, the copper mountain, with sources.",
+     "Tudalennau llawnach ar wyth lle o ddiwygiad y 18fed ganrif: Llanddowror ysgolion cylchynol Griffith Jones, Trefeca, Llangeitho a Phantycelyn y diwygiad Methodistaidd, y Bala Thomas Charles a Mary Jones, Trefflemin Iolo Morganwg, Carregwastad, lle glaniodd y Ffrancod yn 1797, a Mynydd Parys, mynydd y copr, gyda ffynonellau.",
+     "place-llanddowror.html"),
     ("2026-11-16", "Lines across the land: the ley lines and cairns of Wales",
      "Llinellau ar draws y tir: llinellau ley a charneddau Cymru",
      "A new long read on Alfred Watkins and his leys, the cairns on the skylines of Wales and the churches built on old holy places, with eight lines of cairns, stones, hillforts, mounds and churches measured across Wales and drawn on Watkins’s own Ordnance Survey maps, with a grid reference for every site.",
