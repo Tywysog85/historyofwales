@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Lady Rhondda, Augustus John, Penyberth’s D. J. Williams and the Davies sisters of Gregynog",
+     "Arglwyddes Rhondda, Augustus John, D. J. Williams Penyberth a chwiorydd Davies Gregynog",
+     "Ten more full life stories of the Modern age, in English and Welsh with sources beside every claim: the painter Augustus John; Ernest Jones of Gowerton, who brought Freud out of Vienna; Sir Thomas Lewis, pioneer of the heart trace; Sir Ifor Williams and Canu Aneirin; Elizabeth Andrews of the Rhondda; Gwendoline and Margaret Davies, who gave their Impressionists to Wales; Lady Rhondda, suffragette and Lusitania survivor; Clough Williams-Ellis of Portmeirion; R. Williams Parry, poet of Yr Haf; and D. J. Williams of Rhydcymerau and Penyberth.",
+     "Deg stori bywyd lawn arall o’r Oes Fodern, yn Gymraeg ac yn Saesneg gyda ffynonellau wrth bob honiad: yr arlunydd Augustus John; Ernest Jones o Dre-gŵyr, a ddaeth â Freud allan o Fienna; Syr Thomas Lewis, arloeswr olrhain curiad y galon; Syr Ifor Williams a Chanu Aneirin; Elizabeth Andrews o’r Rhondda; Gwendoline a Margaret Davies, a roddodd eu lluniau Argraffiadol i Gymru; Arglwyddes Rhondda, swffragét a goroeswr y Lusitania; Clough Williams-Ellis o Bortmeirion; R. Williams Parry, bardd Yr Haf; a D. J. Williams o Rydcymerau a Phenyberth.",
+     "person-lady-rhondda.html"),
     ("2026-11-16", "Lloyd George, Gwen John, Rachel Barrett and the women’s peace appeal",
      "Lloyd George, Gwen John, Rachel Barrett ac apêl heddwch y menywod",
      "The first ten full life stories of the Modern age, in English and Welsh with sources beside every claim: David Lloyd George; the historian J. E. Lloyd; Billy Hughes, Australia’s Welsh-speaking prime minister; John Morris-Jones; T. Gwynn Jones and his chair poem on Arthur; W. H. Davies the Super-Tramp; Bertrand Russell of Trellech and Penrhyndeudraeth; the suffragette Rachel Barrett of Carmarthen; the painter Gwen John; and Annie Hughes Griffiths, who carried the peace appeal of 390,296 women of Wales to the President of the United States.",

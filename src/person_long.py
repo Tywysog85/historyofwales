@@ -20,7 +20,7 @@ import importlib
 AGES = ["ancient", "britons", "roman", "saints", "kings", "medieval", "glyndwr", "tudor", "revival", "industrial", "modern", "today"]
 FILES = []
 for _a in AGES:  # person_long_<age>.py, and person_long_<age>_b.py and so on for a big age
-    for _s in ("", "_b", "_c", "_d", "_e", "_f"):
+    for _s in ("", "_b", "_c", "_d", "_e", "_f", "_g", "_h", "_i", "_j", "_k", "_l", "_m", "_n"):
         try:
             FILES.append(importlib.import_module(f"person_long_{_a}{_s}"))
         except ModuleNotFoundError as _err:
