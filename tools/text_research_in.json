@@ -1,8 +1,16 @@
 {
- "branch": "",
- "out": "_research/text/next",
- "wiki_chars": 9000,
+ "branch": "claude/project-thread-qgws5g",
+ "out": "_research/text/glynb",
+ "wiki_chars": 14000,
  "page_chars": 9000,
  "cy_chars": 2500,
- "items": []
+ "items": [
+  {"key": "x:dafydd-gam", "wiki": "Dafydd_Gam", "urls": ["https://biography.wales/article/s-DAFY-GAM-1415", "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Dafydd%20Gam&format=json&formatversion=2"]},
+  {"key": "x:agincourt", "wiki": "Battle_of_Agincourt", "wiki_chars": 40000},
+  {"key": "x:monmouth-shire-hall", "wiki": "Shire_Hall,_Monmouth", "urls": ["https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Monmouth%20Castle&format=json&formatversion=2"]},
+  {"key": "x:catherine-valois", "wiki": "Catherine_of_Valois"},
+  {"key": "x:fluellen", "wiki": "Fluellen", "urls": ["https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Henry%20V%20Welsh%20archers%20Agincourt&format=json"]},
+  {"key": "x:sion-y-glyn", "urls": ["https://cy.wikipedia.org/w/api.php?action=query&list=search&srsearch=Si%C3%B4n%20y%20Glyn%20Lewys&format=json", "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Marwnad%20Si%C3%B4n%20y%20Glyn&format=json&formatversion=2", "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Lewys%20Glyn%20Cothi%20Si%C3%B4n%20y%20Glyn%20elegy&format=json"]},
+  {"key": "x:guto-herbert", "urls": ["https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=021", "https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=021&first-line=%23&type=translation"]}
+ ]
 }
