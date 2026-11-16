@@ -72,7 +72,7 @@ jobs:
         if: steps.mine.outputs.go == '1'
         run: |
           python3 tools/make_listen.py plan 8 > plan.json
-          cat plan.json
+          python3 tools/make_listen.py cap plan.json   # stops here, before any recording, if the run would cost more than the cap
           echo "count=$(python3 -c "import json; print(json.load(open('plan.json'))['count'])")" >> "$GITHUB_OUTPUT"
           echo "shards=$(python3 -c "import json; print(json.dumps(json.load(open('plan.json'))['shards']))")" >> "$GITHUB_OUTPUT"
           echo "sample=$(python3 -c "import json; print(1 if (json.load(open('tools/listen_request.json')).get('sample') or {}).get('voices') else 0)")" >> "$GITHUB_OUTPUT"
