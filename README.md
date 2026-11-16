@@ -5,12 +5,12 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at [historyofwal
 ## What is on it
 
 - **Twelve ages**, from the first people in the caves to Wales today, each with its own page.
-- **A timeline** of 444 events, each with its own page, and a fuller telling of the 42 biggest moments.
+- **A timeline** of 444 events, each with its own full page, sources and pictures.
 - **A map** of 137 historic places, and a Kingdoms view showing Wales at 13 moments in time.
 - **532 people**, from the Red Lady of Paviland to today, each with a field (kings, poets, scientists, sport and more), and a **Welsh world firsts** page (`firsts.html`).
 - **Kings and princes**: every royal line, kingdom by kingdom (12 kingdoms of Wales and 5 of the Old North), and the kings and princes of all Wales.
 - **Saints of Wales**: 68 saints in ten regions, with the 130 llannau and holy places named after them on a map, a llan name decoder and a saints’ calendar.
-- **41 long reads**, 21 legends in five sections, a Mabinogion page with all eleven tales, symbols and traditions.
+- **42 long reads**, 21 legends in five sections, a Mabinogion page with all eleven tales, symbols and traditions.
 - **On this day in Welsh history**: 523 entries covering every day of the year, on the home page and on `onthisday.html`.
 - **Games**: a daily challenge, a quiz, a map game, Welsh names, word pairs and more, plus **Ride with Glyndŵr, 1400** (a story where you choose) and a walk through **Llys Rhosyr in 3D**.
 - **For teachers**: twelve teacher packs for the Curriculum for Wales, one per age.
@@ -32,7 +32,7 @@ Everything is plain HTML, CSS and JavaScript. There is no framework and nothing 
 | To change | Edit |
 | --- | --- |
 | Events, people, places | `src/data.py`, `src/more.py`, `src/places2.py` (extra items are merged in and sorted by year) |
-| The people added in November 2026, every person’s field, and the Welsh firsts | `src/people2a.py` onwards (`people2b.py`, `people2c.py` …), gathered by `src/people2.py` |
+| The people added in November 2026, every person’s field, and the Welsh firsts | `src/people2a.py` onwards (`people2b.py`, `people2c.py` …), gathered by `src/people2.py`; the fuller person pages are in `src/person_long_<age>.py`, gathered by `src/person_long.py` |
 | The reference pages: Look it up, the A–Z, quick answers, towns, battles, key documents, topic guides, maps through time and the historic sites map | `src/refpages.py` lays them out; the words are in `src/ref_az.py`, `src/ref_faq.py`, `src/ref_towns.py`, `src/ref_battles.py`, `src/ref_docs.py`, `src/ref_topics.py`, `src/ref_maps.py` and `src/ref_sites.py` (data from `tools/sites_fetch.py`) |
 | A history page for every town (`town-<slug>.html`) | `src/townpages.py` lays them out; the stories are in `src/town_long_north.py`, `src/town_long_mid.py` and `src/town_long_south.py`, the photos in `src/town_pics.py`, the extra towns in `src/towns_more.py` |
 | The weekly quiz and its leaderboard | `src/weeklyquiz.py` writes the weeks into `src/quiz_weeks.json`; `src/static/weekly.js` runs the page; `worker/` is the leaderboard (Cloudflare); hide a nickname in `src/quiz_hidden.json` |
@@ -40,7 +40,7 @@ Everything is plain HTML, CSS and JavaScript. There is no framework and nothing 
 | The twelve ages | `src/ages.py`, `src/ages9.py`, `src/ages12.py` (the last word: it moves everything into the right age) |
 | Long reads, legends, symbols, facts | `src/features.py`, `src/legends2.py`, `src/mabinogion.py`, `src/pride.py`, `src/pride2.py`, `src/pride3.py`, `src/hywel.py`, `src/iolo.py`, `src/christianity.py` |
 | The Kingdoms map | `src/kingdoms.py` |
-| A page for every timeline event, and the fuller telling of the big ones | `src/eventpages.py`, `src/events_more.py` |
+| A page for every timeline event, and its full story | `src/eventpages.py` and `src/events_more.py`; the full stories are in `src/event_long_<age>.py`, gathered by `src/event_long.py` |
 | The castles map | `src/castles.py`, `src/castles_data.json`, `src/static/castles.js` |
 | Plan a day out (`visit.html`) and the 18 ready-made days out (`visit-*.html`) | `src/visitplan.py`; the planner in the browser is `src/static/visitplan.js` (check the two agree with `python3 tools/visit_check.py`) |
 | Teacher packs (`pack-*.html`) | `src/teachpacks.py` |
