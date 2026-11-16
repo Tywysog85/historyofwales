@@ -1,0 +1,69 @@
+#!/usr/bin/env python3
+"""Compare every page of a fresh build (_site/) with the live site, page by page.
+
+Run by .github/workflows/live-check.yml (Actions tab -> Live site check -> Run workflow), after a deploy has finished.
+For each .html page it fetches the live address and compares the words inside <main> (scripts, styles and tags left
+out), so it shows whether everything merged into main has really reached historyofwales.cymru.
+    python3 tools/live_check.py [_site] [https://historyofwales.cymru]
+"""
+import concurrent.futures as cf, html, os, re, sys, urllib.request
+
+SITE = sys.argv[1] if len(sys.argv) > 1 else "_site"
+LIVE = (sys.argv[2] if len(sys.argv) > 2 else "https://historyofwales.cymru").rstrip("/")
+# Pages that change with the date or are made at the moment of the build: a difference there is expected.
+DAILY = {"/", "/cy/", "/en/daily", "/cy/daily", "/en/onthisday", "/cy/onthisday", "/en/today", "/cy/today"}
+# The weekly quiz says more when the live build has the leaderboard address (LEADERBOARD_URL), which this check has not.
+DAILY |= {"/en/weekly-quiz", "/cy/weekly-quiz"}
+
+def words(page):
+    m = re.search(r"<main\b.*?</main>", page, re.S)
+    s = m.group(0) if m else page
+    s = re.sub(r"<(script|style|svg)\b.*?</\1>", " ", s, flags=re.S)
+    s = re.sub(r"<[^>]+>", " ", s)
+    return " ".join(html.unescape(s).split())
+
+def address(rel):
+    a = "/" + rel.replace(os.sep, "/")
+    if a.endswith("/index.html"): return a[: -len("index.html")]
+    return a[:-5] if a.endswith(".html") else a
+
+def check(rel):
+    a = address(rel)
+    want = words(open(os.path.join(SITE, rel), encoding="utf-8", errors="replace").read())
+    for attempt in range(3):
+        try:
+            req = urllib.request.Request(LIVE + a, headers={"User-Agent": "history-of-wales-live-check"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                got = words(r.read().decode("utf-8", "replace"))
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 404: return a, "missing", ""
+            err = f"HTTP {e.code}"
+        except Exception as e:  # network hiccup: try again
+            err = str(e)[:80]
+    else:
+        return a, "error", err
+    if got == want: return a, "same", ""
+    i = next((k for k in range(min(len(got), len(want))) if got[k] != want[k]), min(len(got), len(want)))
+    return a, "different", f"built: …{want[max(0, i-40):i+80]}…\n      live:  …{got[max(0, i-40):i+80]}…"
+
+pages = sorted(os.path.relpath(os.path.join(d, f), SITE) for d, _, fs in os.walk(SITE) for f in fs
+               if f.endswith(".html") and f != "404.html" and not f.startswith("google"))
+with cf.ThreadPoolExecutor(16) as ex:
+    res = list(ex.map(check, pages))
+same = [r for r in res if r[1] == "same"]
+bad = [r for r in res if r[1] != "same" and r[0] not in DAILY]
+daily = [r for r in res if r[1] != "same" and r[0] in DAILY]
+print(f"{len(pages)} pages built; {len(same)} the same on {LIVE}; {len(bad)} not the same; "
+      f"{len(daily)} pages that change by themselves (daily pages, the quiz leaderboard)")
+for a, kind, note in bad[:200]:
+    print(f"  {kind}: {a}" + (f"\n      {note}" if note else ""))
+summary = os.environ.get("GITHUB_STEP_SUMMARY")
+if summary:
+    with open(summary, "a") as f:
+        f.write(f"## Live site check\n\n{len(pages)} pages built, **{len(same)} the same on the live site**, "
+                f"{len(bad)} not the same.\n\n" + "".join(f"- {k}: `{a}`\n" for a, k, _ in bad[:200]))
+# Only a page that is missing from the live site counts as a failure (and sends GitHub's failure email).
+# A page that differs is listed in the summary as a note: it is usually a deploy still on its way.
+missing = [r for r in bad if r[1] == "missing"]
+sys.exit(1 if missing else 0)

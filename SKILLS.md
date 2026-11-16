@@ -101,6 +101,15 @@ This file collects the techniques and lessons from building History of Wales. Ad
 - Every page has `<base href="/">`, so pictures and scripts are found from the top of the site. A small script at the top of every page (`routes.shim()`) turns links made by the page's scripts (search results, map cards, quiz) into new addresses as they appear, and fixes `#part` links. In scripts, use `hcRoute("event-x.html")` to get an address (it gives the Welsh one on Welsh pages).
 - The build stops if any link points at an address with no page. Tools that read `_site` must look in sub-folders, and use `routes.file_for()` / `routes.url_for()` for an old name (see `tools/weekly_email.py`, `tools/indexnow.py`). To try the site locally, serve `_site` with a server that adds `.html` to an address without one, as GitHub Pages does.
 
+### Every page easy to find (16 November 2026)
+- Ifan's rule: every page must be easy to find. The build checks it after the move to the new addresses (`findable()` in `src/routes.py`) and **stops** if:
+  - a page has no link in from any other page in its own language (links made by scripts, the sitemap and the EN/CY switch do not count);
+  - a page is more than 4 clicks from the home page (`MAX_CLICKS`);
+  - a section's own list page (`/en/people/`, `/en/towns/`, `/en/texts/`, `/en/courts/`… every `SECTIONS` entry with a list page) is missing from the Menu or the footer.
+- To fix it: link the new page from its section page and a related page or two; a new section's list page goes in `NAV_GROUPS` (the Menu) and the footer lists in `build.py` (search for `explore = [`). `ALLOW_HIDDEN_PAGES=1` lets a test build carry on.
+- Pages that should have no links in (only `404.html` now) go in `FIND_OK`.
+- 16 Nov check of all 3,362 pages: every page was within 3 clicks, but whole sections were missing from the Menu and footer: Towns and villages (240 town pages), the old Welsh texts, Topic guides, Look it up, and the 3D courts, which had no page of their own. The courts now have one, `courts.html` (`/en/courts/`, `/cy/llysoedd/`).
+
 ### Photos from Wikimedia Commons
 - Link to the image directly with `https://commons.wikimedia.org/wiki/Special:FilePath/<File name>?width=640`, and credit it with a link to the file page.
 - Every photo has a fallback: if it fails to load, the illustration shows instead.
@@ -1187,6 +1196,8 @@ For the Merthyr Rising long read (`story-merthyr-rising.html`, `src/merthyr.py`)
 - Run it locally: `python3 build.py` (with `CARDS=0` to skip the share pictures), then `node tools/release_check.js _site release-shots`. It needs Playwright (`npm install --no-save playwright@1.49.1 && npx playwright install chromium`). It exits with 1 and names each problem if anything fails.
 - `.github/workflows/release-check.yml` runs it on every push to a `claude/` branch and every pull request to `main`, and keeps the screenshots for a week (Artifacts, "release-shots", on the run's page). A red cross on a pull request means something is broken; the daily tidy's auto-merge waits for green.
 - It serves the folder as GitHub Pages does (an address without `.html` finds the file; a folder finds `index.html`; anything else gets `404.html` with status 404). A build without `SITE_URL` writes github.io addresses in the sitemap; the check reads them against the shortest (home) address, so either works.
+- The release check does not stop a deploy: `deploy.yml` runs on every push to `main` whatever it says. A failed check only means an email to Ifan. On 16 November ten runs failed only because the search test timed out under the home page's 3D dragon (GitHub's test machines have no graphics card); the search test now uses Owain Glyndŵr's page and waits longer. Keep slow, heavy pages out of timing tests.
+- **Is everything live?** Actions → "Live site check" → Run workflow (`.github/workflows/live-check.yml`, `tools/live_check.py`), once the last deploy has finished. It builds `main` and compares the words in `<main>` of every page with what historyofwales.cymru serves, and lists any page missing or different (the home, daily, On this day, Today and weekly quiz pages change by themselves and are listed apart). It only fails, and so only emails, when a page is missing from the live site; differences are listed as notes. It never runs by itself.
 
 ### Sharp pictures (16 November 2026)
 Ifan: "make sure pictures aren't blurry". A picture looks blurry when it is drawn bigger than it really is (Jade Jones's only Commons photo was 131 × 178 pixels, stretched to 360 wide).

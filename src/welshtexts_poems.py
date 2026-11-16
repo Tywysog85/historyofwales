@@ -178,7 +178,7 @@ POEMS = [
                 ("The dialogue of Myrddin and Taliesin", "Ymddiddan Myrddin a Thaliesin", "person-myrddin"),
                 ("Myrddin and his sister Gwenddydd foretell the kings", "Cyfoesi Myrddin a Gwenddydd ei Chwaer", "person-myrddin"),
                 ("The stanza on Myrddin’s grave", "Bedd Myrddin", "person-myrddin"),
-                ("The story of Myrddin the Wild, told by Elis Gruffydd", "Ystoria Myrddin Wyllt", "person-elis-gruffydd"),
+                ("The story of Myrddin the Wild, told by Elis Gruffydd", "Ystoria Myrddin Wyllt", T("myrddin-wyllt")),
                 ("The Life of Merlin, by Geoffrey of Monmouth", "Vita Merlini, gan Sieffre o Fynwy", "person-geoffrey-of-monmouth")]),
     dict(id="taliesin-more", en="Taliesin in other books", cy="Taliesin mewn llyfrau eraill", book="person-taliesin",
          introEn="Taliesin speaks in poems kept outside his own book too, and the story of his birth was told in Welsh for centuries.",

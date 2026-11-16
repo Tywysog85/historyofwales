@@ -1,0 +1,30 @@
+name: Live site check
+
+# Run by hand (Actions tab -> Live site check -> Run workflow) once a deploy has finished. Builds main and compares
+# every page with what historyofwales.cymru serves (tools/live_check.py), to show that everything merged is live.
+# It never runs by itself, and it only fails (and emails) when a page is missing from the live site.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Build main as the deploy does
+        run: python3 build.py > build.log 2>&1 || (tail -40 build.log; exit 1)
+        env:
+          CARDS: "0"   # share pictures only change the page head, which is not compared
+          GOATCOUNTER: historyofwales
+          SITE_URL: https://historyofwales.cymru/
+          EMAIL_FORM: ${{ vars.EMAIL_FORM }}
+      - name: Compare every page with the live site
+        run: python3 tools/live_check.py _site https://historyofwales.cymru
