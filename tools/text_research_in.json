@@ -1,168 +1,87 @@
 {
  "branch": "claude/project-thread-0q2gx5",
- "out": "_research/text/g",
+ "out": "_research/text/h",
  "items": [
   {
-   "key": "g-hendregadredd",
-   "wiki": "Hendregadredd_Manuscript",
+   "key": "h-0",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Llawysgrif_Hendregadredd"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Hirlas%20Owain"
    ]
   },
   {
-   "key": "g-gogynfeirdd",
-   "wiki": "Gogynfeirdd",
+   "key": "h-1",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Beirdd_y_Tywysogion",
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Gogynfeirdd"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gorhoffedd%20%28Hywel%20ab%20Owain%20Gwynedd%29"
    ]
   },
   {
-   "key": "g-meilyr",
-   "wiki": "Meilyr_Brydydd",
+   "key": "h-2",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Meilyr_Brydydd"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gorhoffedd%20%28Gwalchmai%20ap%20Meilyr%29"
    ]
   },
   {
-   "key": "g-gwalchmai",
-   "wiki": "Gwalchmai_ap_Meilyr",
+   "key": "h-3",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Gwalchmai_ap_Meilyr"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Marwnad%20Llywelyn%20ap%20Gruffudd"
    ]
   },
   {
-   "key": "g-owain-cyfeiliog",
-   "wiki": "Owain_Cyfeiliog",
+   "key": "h-4",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Owain_Cyfeiliog",
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Hirlas_Owain"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Marwysgafn"
    ]
   },
   {
-   "key": "g-hywel",
-   "wiki": "Hywel_ab_Owain_Gwynedd",
+   "key": "h-5",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Hywel_ab_Owain_Gwynedd"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Marwnad%20Gruffudd%20ap%20Cynan"
    ]
   },
   {
-   "key": "g-cynddelw",
-   "wiki": "Cynddelw_Brydydd_Mawr",
+   "key": "h-6",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Cynddelw_Brydydd_Mawr"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Marunad%20Madawc%20fil%20Maredut"
    ]
   },
   {
-   "key": "g-gwynfardd",
-   "wiki": "Gwynfardd_Brycheiniog",
+   "key": "h-7",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Gwynfardd_Brycheiniog"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Gorhoffedd"
    ]
   },
   {
-   "key": "g-prydydd",
-   "wiki": "Llywarch_ap_Llywelyn",
+   "key": "h-8",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Prydydd_y_Moch",
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Llywarch_ap_Llywelyn"
+    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&formatversion=2&page=Hanes%20Sir%20F%C3%B4n/Cwmwd%20Malltraeth"
    ]
   },
   {
-   "key": "g-gruffudd-ynad",
-   "wiki": "Gruffudd_ab_yr_Ynad_Coch",
+   "key": "h-search",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Gruffudd_ab_yr_Ynad_Coch",
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Marwnad_Llywelyn_ap_Gruffudd"
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Gwynfardd%20Dewi",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Mab%20a%27n%20rhodded",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Bleddyn%20Fardd",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Llygad%20G%C5%B5r",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Owain%20Goch",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Prydydd%20y%20Moch",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Dafydd%20Benfras",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Cynddelw%20Brydydd%20Mawr",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Meilyr%20Brydydd",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Gwalchmai",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=intitle%3AMarwnad",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=intitle%3AAwdl"
    ]
   },
   {
-   "key": "g-benfras",
-   "wiki": "Dafydd_Benfras",
+   "key": "h-ensearch",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Dafydd_Benfras"
-   ]
-  },
-  {
-   "key": "g-bleddyn",
-   "wiki": "Bleddyn_Fardd",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Bleddyn_Fardd"
-   ]
-  },
-  {
-   "key": "g-llygad",
-   "wiki": "Llygad_Gŵr",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Llygad_Gŵr"
-   ]
-  },
-  {
-   "key": "g-einion",
-   "wiki": "Einion_ap_Gwalchmai",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Einion_ap_Gwalchmai"
-   ]
-  },
-  {
-   "key": "g-phylip",
-   "wiki": "Phylip_Brydydd",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Phylip_Brydydd"
-   ]
-  },
-  {
-   "key": "g-hywel-foel",
-   "wiki": "Hywel_Foel_ap_Griffri",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Hywel_Foel_ap_Griffri"
-   ]
-  },
-  {
-   "key": "g-elidir",
-   "wiki": "Elidir_Sais",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Elidir_Sais"
-   ]
-  },
-  {
-   "key": "g-llywelyn-fardd",
-   "wiki": "Llywelyn_Fardd",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Llywelyn_Fardd"
-   ]
-  },
-  {
-   "key": "g-madog-gwallter",
-   "wiki": "Madog_ap_Gwallter",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Madog_ap_Gwallter"
-   ]
-  },
-  {
-   "key": "g-gwalchmai-poem",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Gorhoffedd_Gwalchmai",
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Gorhoffedd"
-   ]
-  },
-  {
-   "key": "g-hywel-poem",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Gorhoffedd_Hywel_ab_Owain_Gwynedd"
-   ]
-  },
-  {
-   "key": "g-search",
-   "raw": [
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&srsearch=Gogynfeirdd",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&srsearch=Cynddelw",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&srsearch=Hirlas",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&srsearch=Gorhoffedd",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&srsearch=Llywelyn+ap+Gruffudd+marwnad",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&srsearch=Meilyr"
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Hirlas%20Owain",
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Gwalchmai%20Gorhoffedd",
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Llywelyn%20elegy%20Gruffudd%20ab%20yr%20Ynad%20Coch",
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Cynddelw",
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=40&format=json&srsearch=Meilyr"
    ]
   }
- ],
- "wiki_chars": 12000
+ ]
 }
