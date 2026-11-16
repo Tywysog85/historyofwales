@@ -30,6 +30,13 @@ jobs:
           curl -s -H "$auth" "$api/user/tokens/verify" | python3 -c 'import json,sys; r=json.load(sys.stdin); print("token:", r.get("success"), (r.get("result") or {}).get("status"))'
           echo "pages projects:"; curl -s -H "$auth" "$api/accounts/$acc/pages/projects" | python3 -c 'import json,sys; r=json.load(sys.stdin); print(r.get("success"), r.get("errors"), [p["name"]+" "+p["subdomain"] for p in r.get("result") or []])'
           echo "zones:"; curl -s -H "$auth" "$api/zones" | python3 -c 'import json,sys; r=json.load(sys.stdin); print(r.get("success"), r.get("errors"), [(z["name"], z["status"], z.get("name_servers")) for z in r.get("result") or []])'
+      - name: DNS as the world sees it
+        run: |
+          for t in NS SOA A AAAA MX TXT CAA DS DNSKEY; do echo "== $t"; dig +short historyofwales.cymru $t @1.1.1.1; done
+          for n in www _dmarc brevo1._domainkey brevo2._domainkey _github-pages-challenge-Tywysog85 _domainkey; do echo "== $n"; dig +short $n.historyofwales.cymru ANY @1.1.1.1; dig +short $n.historyofwales.cymru CNAME @1.1.1.1; dig +short $n.historyofwales.cymru TXT @1.1.1.1; done
+          echo "== full answer from 123-reg's own servers"
+          ns=$(dig +short historyofwales.cymru NS @1.1.1.1 | head -1)
+          for n in historyofwales.cymru www.historyofwales.cymru; do dig +noall +answer $n ANY @$ns; done
       - name: Build site
         run: pip install pillow && python3 build.py > build.log 2>&1 || (tail -n 40 build.log; exit 1)
         env:

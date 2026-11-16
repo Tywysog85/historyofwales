@@ -42,13 +42,16 @@ echo "url=$base" >> "${GITHUB_OUTPUT:-/dev/null}"
 
 # What a visitor gets. Each line: address, answer code, where it sends you (if anywhere), how long it may be kept.
 sleep 10
-person=$(cd _site/en/people && ls *.html | grep -v '^index' | head -1); person="${person%.html}"
-pic=$(cd _site && ls photos/*.webp | head -1)
+person=$(cd _site/en/people && ls *.html | grep -v '^index' | sed -n 1p); person="${person%.html}"
+pic=$(cd _site && ls photos/*.webp | sed -n 1p)
 font=$(cd _site && ls fonts/*.woff2 | head -1)
 key=$(cd _site && ls ????????????????????????????????.txt | head -1)
 bad=0
 check() {   # path, the answer code expected
-  r=$(curl -s -o /dev/null -w "%{http_code} %{redirect_url}" -D /tmp/h "$base$1")
+  for try in 1 2 3; do   # a brand-new deployment can answer 5xx for a few seconds
+    r=$(curl -s -o /dev/null -w "%{http_code} %{redirect_url}" -D /tmp/h "$base$1")
+    case "$r" in 5*) sleep 5;; *) break;; esac
+  done
   cc=$(grep -i '^cache-control:' /tmp/h | tr -d '\r' | cut -d' ' -f2-)
   printf '%-48s %s  cache: %s\n' "$1" "$r" "${cc:--}"
   case " $2 " in *" ${r%% *} "*) ;; *) echo "::warning title=Cloudflare Pages check::$1 answered ${r%% *}, expected $2"; bad=1;; esac
@@ -59,7 +62,7 @@ check /en/timeline 200
 check "/en/people/$person" 200
 check /en/people/ 200
 check /cy/pobl/ 200
-check /googleb4b93346f82eac6d.html "200 308"
+check /googleb4b93346f82eac6d.html 200
 check "/$key" 200
 check /robots.txt 200
 check /sitemap.xml 200
