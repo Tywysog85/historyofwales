@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Places of Glyndŵr’s Wales, part two", "Lleoedd Cymru Glyndŵr, rhan dau",
+     "Fuller pages on six more places of Owain Glyndŵr’s age: Sycharth, his court praised by Iolo Goch, the field of Bryn Glas at Pilleth, Pennal of the Pennal Letter, Llandovery, where Llywelyn ap Gruffudd Fychan gave his life, Chirk and Tretower, with sources.",
+     "Tudalennau llawnach ar chwe lle arall o oes Owain Glyndŵr: Sycharth, ei lys a ganmolwyd gan Iolo Goch, maes Bryn Glas ym Mhyllalai, Pennal y Llythyr, Llanymddyfri, lle rhoddodd Llywelyn ap Gruffudd Fychan ei fywyd, y Waun a Thre-tŵr, gyda ffynonellau.",
+     "place-sycharth.html"),
     ("2026-11-16", "Castles of Glyndŵr’s Wales, part one", "Cestyll Cymru Glyndŵr, rhan un",
      "Fuller pages on seven places of the age of Owain Glyndŵr: Harlech, his home and court, Machynlleth, where he was crowned, Conwy, taken by his cousins on Good Friday 1401, and Caernarfon, Beaumaris, Rhuddlan and Pembroke, with sources.",
      "Tudalennau llawnach ar saith lle o oes Owain Glyndŵr: Harlech, ei gartref a’i lys, Machynlleth, lle’i coronwyd, Conwy, a gipiwyd gan ei gefndryd ar Ddydd Gwener y Groglith 1401, a Chaernarfon, Biwmares, Rhuddlan a Phenfro, gyda ffynonellau.",
