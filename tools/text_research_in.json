@@ -1,44 +1,157 @@
 {
  "branch": "claude/project-thread-nah5er",
- "out": "_research/text/dafydd2",
+ "out": "_research/text/dafydd3",
  "wiki_chars": 40000,
- "page_chars": 60000,
+ "page_chars": 40000,
  "cy_chars": 30000,
  "items": [
   {
-   "key": "dgnet",
-   "raw": [
-    "https://dafyddapgwilym.net/introduction/poem_list_eng.php",
-    "https://dafyddapgwilym.net/introduction/rhestr_cerddi_cym.php",
-    "https://dafyddapgwilym.net/AnaServer?dafydd+169+poemsMenuEng.anv&x=.htm",
-    "https://dafyddapgwilym.net/introduction/cynnwys_content_eng.php"
+   "key": "p-basaleg",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+34252+poem.anv+topEl=34252",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+34252+poemEng.anv+topEl=34252"
    ]
   },
   {
-   "key": "wscy",
-   "raw": [
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Gwaith%20Dafydd%20ap%20Gwilym%20%28testun%20cyfansawdd%29&x=.json",
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Dafydd%20ap%20Gwilym%20Detholiad%20o%27i%20Farddoniaeth%20%28testun%20cyfansawdd%29&x=.json",
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Yr%20Wylan&x=.json",
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Gwaith%20Iolo%20Goch/Marwnad%20Dafydd%20ab%20Gwilym&x=.json",
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Gwaith%20Iolo%20Goch/Englyn%20ar%20Feddfaen%20Dafydd%20ab%20Gwilym&x=.json",
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Awdl%20i%20Ifor%20Hael&x=.json",
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Gwaith%20Ieuan%20Brydydd%20Hir/Llys%20Ifor%20Hael&x=.json",
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Cywydd%20Marwnad%20Dafydd%20ap%20Gwilym&x=.json",
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Farwnad%20I%20Lywelyn%20ap%20Gwilym&x=.json",
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Gwaith%20Dafydd%20ap%20Gwilym/Rhagymadrodd&x=.json",
-    "https://cy.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Enwogion%20Ceredigion/Dafydd%20ab%20Gwilym&x=.json"
+   "key": "p-ifornest",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+41214+poem.anv+topEl=41214",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+41214+poemEng.anv+topEl=41214"
    ]
   },
   {
-   "key": "wsen",
-   "raw": [
-    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20the%20Gull&x=.json",
-    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20the%20Wind&x=.json",
-    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Dictionary%20of%20National%20Biography%2C%201885-1900/Ivor%20Hael&x=.json",
-    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=1911%20Encyclop%C3%A6dia%20Britannica/Dafydd%20ab%20Gwilym&x=.json",
-    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20Ivor%20the%20Generous%20%282%29&x=.json",
-    "https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20Dyddgu&x=.json"
+   "key": "p-mismai",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+73772+poem.anv+topEl=73772",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+73772+poemEng.anv+topEl=73772"
+   ]
+  },
+  {
+   "key": "p-haf",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+76555+poem.anv+topEl=76555",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+76555+poemEng.anv+topEl=76555"
+   ]
+  },
+  {
+   "key": "p-offeren",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+86895+poem.anv+topEl=86895",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+86895+poemEng.anv+topEl=86895"
+   ]
+  },
+  {
+   "key": "p-wylan",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+93523+poem.anv+topEl=93523",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+93523+poemEng.anv+topEl=93523"
+   ]
+  },
+  {
+   "key": "p-gwynt",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+96308+poem.anv+topEl=96308",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+96308+poemEng.anv+topEl=96308"
+   ]
+  },
+  {
+   "key": "p-seren",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+102135+poem.anv+topEl=102135",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+102135+poemEng.anv+topEl=102135"
+   ]
+  },
+  {
+   "key": "p-don",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+103485+poem.anv+topEl=103485",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+103485+poemEng.anv+topEl=103485"
+   ]
+  },
+  {
+   "key": "p-niwl",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+115316+poem.anv+topEl=115316",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+115316+poemEng.anv+topEl=115316"
+   ]
+  },
+  {
+   "key": "p-tafarn",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+145738+poem.anv+topEl=145738",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+145738+poemEng.anv+topEl=145738"
+   ]
+  },
+  {
+   "key": "p-dyddgu",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+169567+poem.anv+topEl=169567",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+169567+poemEng.anv+topEl=169567"
+   ]
+  },
+  {
+   "key": "p-morfuddhaul",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+213165+poem.anv+topEl=213165",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+213165+poemEng.anv+topEl=213165"
+   ]
+  },
+  {
+   "key": "p-llanbadarn",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+252849+poem.anv+topEl=252849",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+252849+poemEng.anv+topEl=252849"
+   ]
+  },
+  {
+   "key": "p-llywelyn",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+10339+poem.anv+topEl=10339",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+10339+poemEng.anv+topEl=10339"
+   ]
+  },
+  {
+   "key": "p-grog",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+172+poem.anv+topEl=172",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+172+poemEng.anv+topEl=172"
+   ]
+  },
+  {
+   "key": "p-gryg",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+49530+poem.anv+topEl=49530",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+49530+poemEng.anv+topEl=49530"
+   ]
+  },
+  {
+   "key": "p-adfail",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+270305+poem.anv+topEl=270305",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+270305+poemEng.anv+topEl=270305"
+   ]
+  },
+  {
+   "key": "p-dagrau",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+173513+poem.anv+topEl=173513",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+173513+poemEng.anv+topEl=173513"
+   ]
+  },
+  {
+   "key": "p-ceiliog",
+   "urls": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+100718+poem.anv+topEl=100718",
+    "https://dafyddapgwilym.net/AnaServer?dafydd+100718+poemEng.anv+topEl=100718"
+   ]
+  },
+  {
+   "key": "essays",
+   "urls": [
+    "https://dafyddapgwilym.net/essays/llawysgrifau_manuscripts/index_eng.php",
+    "https://dafyddapgwilym.net/essays/cyddestun_context/index_eng.php",
+    "https://dafyddapgwilym.net/introduction/timPro_Proteam_eng.php",
+    "https://dafyddapgwilym.net/essays/awduraeth_authorship/index_eng.php"
    ]
   }
  ]
