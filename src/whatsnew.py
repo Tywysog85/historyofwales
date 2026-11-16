@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Dafydd Iwan, Max Boyce, Lynn the Leap and the Velvet Underground man from Garnant", "Dafydd Iwan, Max Boyce, Lynn the Leap a gŵr y Velvet Underground o’r Garnant",
+     "Fuller pages for ten more modern Welsh lives: Brian Josephson, Margaret Price, Neil Kinnock, Meic Stevens, John Cale, Lynn Davies, Dafydd Wigley, Dafydd Iwan, Max Boyce and Clive Sullivan, with sources beside each fact.",
+     "Tudalennau llawnach i ddeg arall o fywydau Cymry modern: Brian Josephson, Margaret Price, Neil Kinnock, Meic Stevens, John Cale, Lynn Davies, Dafydd Wigley, Dafydd Iwan, Max Boyce a Clive Sullivan, gyda ffynonellau wrth bob ffaith.",
+     "person-dafydd-iwan.html"),
     ("2026-11-16", "Shirley Bassey, Tom Jones, Ryan Davies and the Anglesey man who invented the breathalyser", "Shirley Bassey, Tom Jones, Ryan Davies a’r gŵr o Fôn a ddyfeisiodd yr anadliedydd",
      "Fuller pages for ten more modern Welsh lives: Sir Clive Granger, William Mathias, Tom Parry Jones, Philip Jones Griffiths, Shirley Bassey, Anthony Hopkins, Gillian Clarke, Ryan Davies, Howard Winstone and Tom Jones, with sources beside each fact.",
      "Tudalennau llawnach i ddeg arall o fywydau Cymry modern: Syr Clive Granger, William Mathias, Tom Parry Jones, Philip Jones Griffiths, Shirley Bassey, Anthony Hopkins, Gillian Clarke, Ryan Davies, Howard Winstone a Tom Jones, gyda ffynonellau wrth bob ffaith.",
