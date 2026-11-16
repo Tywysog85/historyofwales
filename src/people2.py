@@ -22,6 +22,8 @@ import merthyr as _MRP
 ALL = ALL + _MRP.PEOPLE  # William Crawshay II, the Iron King (src/merthyr.py)
 import penrhyn_dispute as _PDS
 ALL = ALL + _PDS.PEOPLE  # William John Parry of Coetmor (src/penrhyn_dispute.py)
+import slate as _SLP
+ALL = ALL + _SLP.PEOPLE  # Richard Pennant, the second Lord Penrhyn and Arafon (src/slate.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]

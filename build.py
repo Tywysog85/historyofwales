@@ -48,6 +48,8 @@ import ages9 as AG9
 import ages12 as AG12  # noqa: E402  (twelve ages: src/ages12.py; data.py has already moved everything)
 import whatsnew as WN  # noqa: E402
 import royal as RY  # noqa: E402
+import trail_rich as TRR  # noqa: E402  (fuller trail pages: the story that joins the stops, src/trail_rich.py)
+import realm_rich as RR  # noqa: E402  (fuller kingdom pages: sourced sections after the opening, src/realm_rich.py)
 import trees as TR  # noqa: E402
 import cymraeg as CYM  # noqa: E402
 import saints as SA  # noqa: E402
@@ -89,6 +91,8 @@ import merthyr as MR  # noqa: E402  (Merthyr and the Rising of 1831: the map of 
 REF.REFS.update(MR.REFS)
 import penrhyn_dispute as PDS  # noqa: E402  (the Penrhyn dispute long read: its documents and reading list)
 REF.REFS.update(PDS.REFS)
+import slate as SLT  # noqa: E402  (How Welsh Slate Roofed the World: its reading list)
+REF.REFS.update(SLT.REFS)
 import oldbooks as OB  # noqa: E402  (the old books of Wales: a page for every book, book-<id>.html)
 REF2.PAGES.update(OB.REFS)
 REF2.PAGES.update(AG12.refs(REF2))  # reading lists for the twelve ages (src/ages12.py)
@@ -1319,10 +1323,18 @@ def trail_item(item):
     return event_li(ev, title_link=True)
 
 
+def trail_listen(t):
+    """The Listen box of a trail: its opening and the story that joins its stops (src/trail_rich.py), not the list of stops."""
+    add = TRR.ADD.get(t["id"], {})
+    return LSN.page_player("trail", t["id"], t["en"], t["cy"], t["introEn"][0], t["introCy"][0],
+                           list(t["introEn"]) + add.get("en", []), list(t["introCy"]) + add.get("cy", []), e)
+
+
 def trail_page(t, i):
     nxt = L.TRAILS[(i + 1) % len(L.TRAILS)]
     main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="trails.html">{bi("Trails", "Llwybrau")}</a>', t["ill"], "Trail", "Llwybr", t["en"], t["cy"], art=TRAIL_ART.get(t["id"], "castle"))
-            + section(paras(t["introEn"], t["introCy"]), top=True)
+            + section(trail_listen(t) + paras(t["introEn"], t["introCy"])
+                      + (prose_bi(TRR.ADD[t["id"]]["en"], TRR.ADD[t["id"]]["cy"], "story prose") if t["id"] in TRR.ADD else ""), top=True)
             + section(f'<ol class="era-events trail">{"".join(trail_item(it) for it in trail_stops(t))}</ol>', "Stops on the trail", "Arosfannau ar y llwybr")
             + section(f'<div class="pager"><a class="btn" href="trails.html">← {bi("All trails", "Pob llwybr")}</a><a class="btn solid" href="trail-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>'))
     return page(f"trail-{t['id']}.html", f'{t["en"]} · History of Wales', t["introEn"][0], main, era="medieval", active="trails.html")
@@ -1637,7 +1649,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "documents", "topic-war", "nest", "rhys"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival"]),
-    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
+    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "epynt", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-not", "welsh-revival", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside"]),
@@ -2458,7 +2470,8 @@ def book_page(i):
                 + (bi("See every page online", "Gweld pob tudalen ar-lein") if hub[4] == "pages" else bi("The library’s record of it", "Cofnod y llyfrgell ohono"))
                 + ' ↗</a> ' + btns)
     btns += f' <a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a>' if b["id"] in OB.MSS.HUB else ""
-    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}'
+    listen = LSN.page_player("book", b["id"], b["en"], b["cy"], first(b["en_t"]), first(b["cy_t"]), pg["pEn"], pg["pCy"], e)   # nothing until it is recorded
+    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}{listen}'
             f'{prose_bi(pg["pEn"], pg["pCy"], "story prose", figs=OB.FIGS)}{lit_fig(b.get("pic2"), "lr-fig")}'
             f'<p class="l-links">{btns}</p></div></section>')
     ppl = "".join(lit_person_chip(s) for s in pg.get("people", []))
@@ -3370,13 +3383,20 @@ def saints_btn(realm_id):
     return "".join(f'<a class="btn" href="saints-{x["id"]}.html">{bi("Saints of " + x["en"], "Seintiau " + x["cy"])} →</a>' for x in reg)
 
 
+def realm_listen(r, t_en, t_cy):
+    """The Listen box of a kingdom page: its story (not the list of rulers). Nothing until it is recorded (src/listen.py)."""
+    add = RR.ADD.get(r["id"], {})
+    return LSN.page_player("kings", r["id"], t_en, t_cy, r["subEn"], r["subCy"], list(r["introEn"]) + add.get("en", []), list(r["introCy"]) + add.get("cy", []), e)
+
+
 def realm_page(r, i):
     t_en, t_cy = realm_title(r)
     nxt = RY.REALMS[(i + 1) % len(RY.REALMS)]
     places = [PLACE[p] for p in r["places"] if p in PLACE]
     main = (hero(r["era"], f'<a href="index.html">{SITE}</a> / <a href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")}</a>', "crown",
                  r["span"], cy_dates(r["span"]), t_en, t_cy, r["subEn"], r["subCy"], art=r["art"])
-            + section(NM.realm_box(r["id"], bi) + paras(r["introEn"], r["introCy"]) + ft_link_for_realm(r["id"]), top=True)
+            + section(realm_listen(r, t_en, t_cy) + NM.realm_box(r["id"], bi) + paras(r["introEn"], r["introCy"])
+                      + (prose_bi(RR.ADD[r["id"]]["en"], RR.ADD[r["id"]]["cy"], "story prose") if r["id"] in RR.ADD else "") + ft_link_for_realm(r["id"]), top=True)
             + section(ruler_list(r["rulers"]) + f'<p class="note-box" style="margin-top:2rem">{ROYAL_NOTE}</p>', *(() if r["rulers"][0]["k"] == "h" else ("The rulers, in order", "Y rheolwyr, yn eu trefn")))
             + (section(f'<div class="era-places">{"".join(place_tile(p) for p in places)}</div>', "Places to visit", "Lleoedd i ymweld â nhw") if places else "")
             + section(f'<div class="pager"><a class="btn" href="kings.html">← {bi("All the kings and princes of Wales", "Holl frenhinoedd a thywysogion Cymru")}</a>{saints_btn(r["id"])}'
@@ -5255,7 +5275,11 @@ def not_found_page():
                       + '<p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" class="btn solid" data-search>' + bi("Search the site", "Chwilio’r wefan") + "</button>"
                       + "".join(f'<a class="btn" href="{h}">{bi(a, b)}</a>' for h, a, b in links) + "</p>", top=True))
     doc = page("404.html", "Page not found · History of Wales", "This page could not be found. Search the history of Wales, or start from the timeline, the people or the map.", main, era="medieval", og_type="website")
-    return doc.replace("<head>\n", f'<head>\n<base href="{base}">\n<meta name="robots" content="noindex">\n', 1)
+    doc = doc.replace("<head>\n", f'<head>\n<base href="{base}">\n<meta name="robots" content="noindex">\n', 1)
+    # The 404 page has no address of its own, so it keeps both languages. A missing /cy/ address opens in Welsh, and a space
+    # between each English/Welsh pair keeps the page source from reading "Skip to contentNeidio i’r cynnwys".
+    doc = doc.replace('try{if(localStorage.getItem("hc-lang")==="cy")', 'try{if(/^\\/cy\\//.test(location.pathname)||localStorage.getItem("hc-lang")==="cy")', 1)
+    return re.sub(r'(</(span|em|strong|p|h1|h2|h3|li)>)(<\2 class="l-cy[^"]*" lang="cy">[^<]*</\2>)(?![:;,.)!?’])', r'\1 \3', doc)
 
 
 import refpages as RP  # noqa: E402  (the reference pages: reference.html, a-z.html ...)

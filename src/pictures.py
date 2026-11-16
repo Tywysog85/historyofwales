@@ -55,6 +55,10 @@ PAGE = {
     "story-merthyr-rising.html": "c:MerthyrTydfilCyfarthfaCastleFrontView.jpg@50% 55%",
     # Slate, solidarity and survival: reading the Penrhyn dispute (src/penrhyn_dispute.py)
     "story-penrhyn-dispute.html": "g:indu-penrhyn-quarry@50% 40%",
+    # How Welsh Slate Roofed the World (src/slate.py): Dinorwig from the air; the two new slate places on the map
+    "story-slate-roofing-the-world.html": "c:Chwarel Dinorwig World Heritage Site, from a drone 02.jpg@50% 50%",
+    "place-penrhyn-quarry.html": "g:indu-penrhyn-quarry",
+    "place-llechwedd.html": "g:indu-llechwedd",
     # the princes of Powys and Deheubarth (src/princes4.py)
     "person-gwenwynwyn.html": "g:cast-powis",
     "person-madog-ap-gruffudd-maelor.html": "g:holy-valle-crucis",
@@ -333,6 +337,10 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # How Welsh Slate Roofed the World (src/slate.py): Dinorwig from the air
+    "Chwarel Dinorwig World Heritage Site, from a drone 02.jpg": ("Llywelyn2000", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The Dinorwig quarry above Llanberis at sunset, seen from a drone in November 2022: its galleries and tips are part of the Slate Landscape World Heritage Site",
+           "Chwarel Dinorwig uwchben Llanberis ar fachlud haul, o ddrôn ym mis Tachwedd 2022: mae ei ponciau a’i thomenni yn rhan o Safle Treftadaeth y Byd Tirwedd Llechi"),
     # Merthyr and the Rising of 1831 (src/merthyr.py): Cyfarthfa Castle
     "MerthyrTydfilCyfarthfaCastleFrontView.jpg": ("Keith Willoughby", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
            "Cyfarthfa Castle, Merthyr Tydfil, built in 1824–25 for the ironmaster William Crawshay II; photographed from the front lawn in June 2009",
