@@ -1768,3 +1768,18 @@ _CITES.S.update(CITES)
 # Mynydd Epynt and the clearing of 1940 (src/epynt.py)
 LINKS["epynt"] = [("story-epynt.html", "Cofiwch Epynt: the clearing of the mountain, 1940", "Cofiwch Epynt: clirio’r mynydd, 1940")]
 PEOPLE["epynt"] = ["john-penry", "iorwerth-peate", "jim-griffiths"]
+
+
+# How Welsh Slate Roofed the World (src/slate.py): the Penrhyn quarry and Llechwedd on the map, and the long read on the
+# pages of the slate places
+import slate as _SLATE
+NEW += [P(*_p) for _p in _SLATE.PLACES]
+_SLATE_LINK = ("story-slate-roofing-the-world.html", "How Welsh Slate Roofed the World – and Why Bethesda Walked Out for Three Years",
+               "Sut y Toeodd Llechi Cymru’r Byd – a Pham y Cerddodd Bethesda Allan am Dair Blynedd")
+for _id in ("dinorwig", "penrhyn"):
+    LINKS[_id] = [_SLATE_LINK] + LINKS.get(_id, [])
+LINKS["penrhyn-quarry"] = [_SLATE_LINK, ("story-penrhyn-dispute.html", "Slate, solidarity and survival: reading the Penrhyn dispute", "Llechi, undod a goroesi: darllen anghydfod y Penrhyn"),
+                           ("town-bethesda.html", "Bethesda", "Bethesda")]
+LINKS["llechwedd"] = [_SLATE_LINK, ("town-blaenau-ffestiniog.html", "Blaenau Ffestiniog", "Blaenau Ffestiniog")]
+PEOPLE["penrhyn-quarry"] = ["richard-pennant", "george-douglas-pennant", "w-j-parry", "arafon", "caradog-prichard"]
+PEOPLE["penrhyn"] = PEOPLE.get("penrhyn", []) + ["richard-pennant", "george-douglas-pennant"]

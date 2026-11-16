@@ -343,3 +343,120 @@ ADD["myvyrian"] = dict(en=[
     "## Stordy i gyfieithwyr",
     "Ychwanegodd argraffiad un gyfrol Thomas Gee yn 1870 fynegai Saesneg, a hyd nes i J. Gwenogvryn Evans argraffu’r llawysgrifau mawr llinell am linell, y Myvyrian oedd y testun y gweithiai’r rhan fwyaf o gyfieithwyr Cymraeg yr Oesoedd Canol ohono.[[cite:bk-myvyrian-wiki]]",
 ])
+
+# ---- batch 3 ----
+CITES["bk-lewys-wiki"] = wp("Lewys Glyn Cothi", "Lewys_Glyn_Cothi",
+    "Born about 1420, perhaps at Pwllcynbyd near Rhydycymerau in the parish of Llanybydder, died around 1490; his own name Llywelyn, his bardic name from the forest of Glyn Cothi; about 230 of his poems survive; among his patrons Jasper Tudor and Henry Tudor, and one of his last poems was to Henry VII after his crowning; he sang to the Vaughans of Hergest; elegy for his son, Marwnad Siôn y Glyn; thought to have written much of the White Book of Hergest, and to have painted the arms of families in Peniarth 109; works edited by E. D. Jones (1953).",
+    "Ganwyd tua 1420, efallai ym Mhwllcynbyd ger Rhydcymerau ym mhlwyf Llanybydder, bu farw tua 1490; Llywelyn oedd ei enw ei hun, a daw ei enw barddol o fforest Glyn Cothi; erys tua 230 o’i gerddi; ymhlith ei noddwyr Siasbar Tudur a Harri Tudur, ac roedd un o’i gerddi olaf i Harri VII wedi ei goroni; canodd i Fychaniaid Hergest; marwnad i’w fab, Marwnad Siôn y Glyn; credir iddo ysgrifennu llawer o Lyfr Gwyn Hergest, a phaentio arfau teuluoedd yn Peniarth 109; golygwyd ei waith gan E. D. Jones (1953).")
+CITES["bk-sulien-wiki"] = wp("Sulien", "Sulien",
+    "Bishop of St Davids 1073–1078 and again from about 1080 to about 1085; died about 1091; linked with the clas, the community of clergy, at Llanbadarn Fawr, which had a name for learning; his son Rhygyfarch wrote the Life of Saint David. With the Wikipedia article on the Ricemarch Psalter: Sulien had studied thirteen years in Ireland.",
+    "Esgob Tyddewi 1073–1078 ac eto o tua 1080 hyd tua 1085; bu farw tua 1091; cysylltir ef â chlas Llanbadarn Fawr, cymuned o glerigwyr ag enw am ddysg; ysgrifennodd ei fab Rhygyfarch Fuchedd Dewi Sant. Gydag erthygl Wikipedia ar Sallwyr Rhygyfarch: bu Sulien yn astudio dair blynedd ar ddeg yn Iwerddon.")
+CITES["bk-rhygyfarch-wiki"] = wp("Rhygyfarch", "Rhygyfarch",
+    "Lived 1057–1099, Ricemarch in Old Welsh; the eldest son of Sulien; wrote the earliest surviving Life of Saint David, in Latin, which became the standard Life and was turned into Welsh in the Middle Ages as Buchedd Dewi; also a Latin poem on the different versions of the Psalter.",
+    "Bu fyw 1057–1099, Ricemarch mewn Hen Gymraeg; mab hynaf Sulien; ysgrifennodd y Fuchedd Dewi gynharaf sydd wedi goroesi, yn Lladin, a ddaeth yn Fuchedd safonol ac a drowyd i’r Gymraeg yn yr Oesoedd Canol fel Buchedd Dewi; hefyd gerdd Ladin ar wahanol fersiynau’r Sallwyr.")
+CITES["bk-hgk-wiki"] = wp("Historia Gruffud vab Kenan", "Historia_Gruffud_vab_Kenan",
+    "The Middle Welsh History is a translation of a Latin life, Vita Griffini Filii Conani, written in the lifetime of Owain Gwynedd; Paul Russell (2004) showed that the Latin text in Peniarth MS 434E is the original; editions by Arthur Jones (1910) and D. Simon Evans, A Mediaeval Prince of Wales (1990).",
+    "Cyfieithiad yw’r Historia Cymraeg Canol o fuchedd Ladin, Vita Griffini Filii Conani, a ysgrifennwyd yn oes Owain Gwynedd; dangosodd Paul Russell (2004) mai’r testun Lladin yn Peniarth 434E yw’r gwreiddiol; argraffiadau gan Arthur Jones (1910) a D. Simon Evans, A Mediaeval Prince of Wales (1990).")
+CITES["bk-bromwich-wiki"] = wp("Rachel Bromwich", "Rachel_Bromwich",
+    "Born 30 July 1915, died at Aberystwyth on 15 December 2010; studied under Ifor Williams at Bangor from 1938; taught at Cambridge from 1945 to 1976; Trioedd Ynys Prydein, first edition 1961, third edition, revised, 2006; D.Litt. of the University of Wales, 1985.",
+    "Ganwyd 30 Gorffennaf 1915, bu farw yn Aberystwyth ar 15 Rhagfyr 2010; astudiodd dan Ifor Williams ym Mangor o 1938; dysgodd yng Nghaergrawnt o 1945 hyd 1976; Trioedd Ynys Prydein, argraffiad cyntaf 1961, trydydd argraffiad, diwygiedig, 2006; D.Litt. Prifysgol Cymru, 1985.")
+CITES["bk-jesus-wiki"] = wp("Jesus College, Oxford", "Jesus_College,_Oxford",
+    "Founded on 27 June 1571 by Elizabeth I at the petition of Hugh Price of Brecon, for ‘certain scholars of Wales’; known as the Welsh college; its manuscripts on deposit at the Bodleian Library since 1886; John Rhys the first holder of its chair in 1877; Meyrick scholarships from a bequest of 1713; Evensong sung in Welsh in the chapel on St David’s Day.",
+    "Sefydlwyd ar 27 Mehefin 1571 gan Elisabeth I ar gais Hugh Price o Aberhonddu, i ‘rai o ysgolheigion Cymru’; fe’i gelwir yn goleg y Cymry; ei lawysgrifau ar adnau yn Llyfrgell Bodley er 1886; John Rhys oedd deiliad cyntaf ei gadair yn 1877; ysgoloriaethau Meyrick o gymynrodd 1713; Gosber yn Gymraeg yn y capel ar Ddydd Gŵyl Dewi.")
+CITES["bk-myddfai-wiki"] = wp("Physicians of Myddfai", "Physicians_of_Myddfai",
+    "Rhiwallon and his sons Cadwgan, Gruffudd and Einion, physicians to Rhys Gryg; the Red Book of Hergest keeps treatises on the humours and on herbs under Rhiwallon’s name; the story of the lady of Llyn y Fan Fach first noted by Richard Fenton on his visit in 1808, and gathered in 1841 by William Rees of Tonn, Llandovery, from three old people of the district; the lady and her husband lived at Esgair Llaethdy, near Myddfai; David Jones, surgeon, died 1719, and his eldest son John Jones, surgeon, died 1739, both remembered on a gravestone in the porch of St Michael’s, Myddfai; in 1971 the Welsh Medical Gazette wrote of Surgeon-Major Edward Hopkins of Carreg Cennen and Dr John Powell of Tenby, both of David Jones’s line.",
+    "Rhiwallon a’i feibion Cadwgan, Gruffudd ac Einion, meddygon i Rys Gryg; ceidw Llyfr Coch Hergest draethodau ar y gwlybyroedd ac ar lysiau dan enw Rhiwallon; nodwyd stori arglwyddes Llyn y Fan Fach gyntaf gan Richard Fenton ar ei ymweliad yn 1808, a’i chasglu yn 1841 gan William Rees o’r Tonn, Llanymddyfri, gan dri hen berson o’r ardal; bu’r arglwyddes a’i gŵr yn byw yn Esgair Llaethdy, ger Myddfai; bu farw David Jones, llawfeddyg, yn 1719, a’i fab hynaf John Jones, llawfeddyg, yn 1739, a chofir y ddau ar garreg fedd ym mhorth Eglwys Sant Mihangel, Myddfai; yn 1971 ysgrifennodd y Welsh Medical Gazette am y Llawfeddyg-Uwchgapten Edward Hopkins o Garreg Cennen a Dr John Powell o Ddinbych-y-pysgod, ill dau o linach David Jones.")
+CITES["bk-hopcyn-dwb"] = src("Dictionary of Welsh Biography", "Y Bywgraffiadur", "Hopcyn ap Tomas (c. 1330 – after 1403), gentleman",
+    "G. J. Williams, Dictionary of Welsh Biography, National Library of Wales (1959)", "G. J. Williams, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru (1959)",
+    "Born about 1330, son of Tomas ab Einion, of Ynysdawy in the parish of Llangyfelach, Glamorgan; one of the chief patrons of the poets of south Wales and a collector of Welsh manuscripts; five awdlau to him are in the Red Book of Hergest; in 1403, when Owain Glyndŵr was at Carmarthen, he sent for Hopcyn to tell him what the old prophecies said of his fortune, for Hopcyn was known as ‘Maister of Brut’.",
+    "Ganwyd tua 1330, mab Tomas ab Einion, o Ynysdawy ym mhlwyf Llangyfelach, Morgannwg; un o brif noddwyr beirdd y de a chasglwr llawysgrifau Cymraeg; mae pum awdl iddo yn Llyfr Coch Hergest; yn 1403, pan oedd Owain Glyndŵr yng Nghaerfyrddin, anfonodd am Hopcyn i ddweud wrtho beth a ddywedai’r hen ddaroganau am ei ffawd, gan mai Hopcyn oedd ‘Maister of Brut’.",
+    url="https://biography.wales/article/s-HOPC-APT-1330")
+CITES["bk-moses-dwb"] = src("Dictionary of Welsh Biography", "Y Bywgraffiadur", "Williams, Moses (1685 – 1742), cleric and scholar",
+    "Geraint Bowen, Dictionary of Welsh Biography, National Library of Wales (1959)", "Geraint Bowen, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru (1959)",
+    "Born 2 March 1685 at Glaslwyn, Cellan, Cardiganshire; Carmarthen grammar school and University College, Oxford (B.A. 1708); assistant to Edward Lhuyd at the Ashmolean Museum, then on the staff of the Bodleian; vicar of Defynnog from 1716; Fellow of the Royal Society 1719; in 1717 a register of all books printed in Welsh, Cofrestr o’r holl lyfrau printjedig; edited the Welsh Bible and Prayer Book of 1718 and the laws of Hywel Dda in 1730; travelled Wales copying manuscripts in the houses of the gentry; with his father Samuel Williams gathered the Llanstephan manuscripts; died at Bridgwater in 1742.",
+    "Ganwyd 2 Mawrth 1685 yng Nglaslwyn, Cellan, Sir Aberteifi; ysgol ramadeg Caerfyrddin a Choleg y Brifysgol, Rhydychen (B.A. 1708); cynorthwyydd i Edward Lhuyd yn Amgueddfa Ashmole, yna ar staff Llyfrgell Bodley; ficer Defynnog o 1716; Cymrawd y Gymdeithas Frenhinol 1719; yn 1717 cofrestr o’r holl lyfrau a argraffwyd yn Gymraeg, Cofrestr o’r holl lyfrau printjedig; golygodd Feibl a Llyfr Gweddi Cymraeg 1718 a chyfreithiau Hywel Dda yn 1730; teithiodd Gymru yn copïo llawysgrifau yn nhai’r boneddigion; gyda’i dad Samuel Williams casglodd lawysgrifau Llansteffan; bu farw yn Bridgwater yn 1742.",
+    url="https://biography.wales/article/s-WILL-MOS-1685")
+
+ADD["lewys-glyn-cothi"] = dict(en=[
+    "## The poet of Glyn Cothi",
+    "Lewys was born about the year 1420, perhaps at Pwllcynbyd, near Rhydcymerau in the parish of Llanybydder. His own name was Llywelyn, and his bardic name came from the forest of Glyn Cothi in Carmarthenshire. About 230 of his poems survive, and their style is fluent and natural.[[cite:bk-lewys-wiki]]",
+    "## A poet of the Tudors",
+    "Among the patrons he sang to were Jasper Tudor and his nephew Henry Tudor, and one of his last poems was written to Henry VII after his crowning. He also sang to the Vaughans of Hergest, and wrote an elegy for his own son, Marwnad Siôn y Glyn. He died around 1490.[[cite:bk-lewys-wiki]]",
+], cy=[
+    "## Bardd Glyn Cothi",
+    "Ganwyd Lewys tua’r flwyddyn 1420, efallai ym Mhwllcynbyd, ger Rhydcymerau ym mhlwyf Llanybydder. Llywelyn oedd ei enw ei hun, a daeth ei enw barddol o fforest Glyn Cothi yn Sir Gaerfyrddin. Erys tua 230 o’i gerddi, ac mae eu harddull yn llithrig a naturiol.[[cite:bk-lewys-wiki]]",
+    "## Bardd y Tuduriaid",
+    "Ymhlith y noddwyr y canodd iddynt roedd Siasbar Tudur a’i nai Harri Tudur, ac ysgrifennwyd un o’i gerddi olaf i Harri VII wedi ei goroni. Canodd hefyd i Fychaniaid Hergest, ac ysgrifennodd farwnad i’w fab ei hun, Marwnad Siôn y Glyn. Bu farw tua 1490.[[cite:bk-lewys-wiki]]",
+])
+
+ADD["gwyn-hergest"] = dict(en=[
+    "## The poet of the house",
+    "Lewys Glyn Cothi, who is thought to have written much of the White Book, sang to the Vaughans of Hergest in his poems. He knew the arms of the noble families as well as their poems: in his own book, Peniarth 109, he painted the coats of arms of the families he praised, and the Book of Arms in the White Book belongs to the same learning.[[cite:bk-lewys-wiki]]",
+], cy=[
+    "## Bardd y tŷ",
+    "Roedd Lewys Glyn Cothi, y credir iddo ysgrifennu llawer o’r Llyfr Gwyn, canodd i Fychaniaid Hergest yn ei gerddi. Roedd yn adnabod arfau’r teuluoedd bonheddig yn ogystal â’u cerddi: yn ei lyfr ei hun, Peniarth 109, paentiodd arfau’r teuluoedd a folai, ac mae’r Llyfr Arfau yn y Llyfr Gwyn yn perthyn i’r un ddysg.[[cite:bk-lewys-wiki]]",
+])
+
+ADD["ricemarch-psalter"] = dict(en=[
+    "## Sulien the teacher",
+    "Sulien, the father of the family, had spent thirteen years studying in Ireland before he came home to teach. The clas of Llanbadarn Fawr, its community of clergy, had a name for learning, and Sulien was twice made bishop of St Davids, from 1073 to 1078 and again from about 1080 to about 1085. He died about 1091, and his school lived on in his sons.[[cite:bk-sulien-wiki]]",
+], cy=[
+    "## Sulien yr athro",
+    "Bu Sulien, tad y teulu, yn astudio dair blynedd ar ddeg yn Iwerddon cyn dod adref i ddysgu. Roedd gan glas Llanbadarn Fawr, ei gymuned o glerigwyr, enw am ddysg, a gwnaed Sulien yn esgob Tyddewi ddwywaith, o 1073 hyd 1078 ac eto o tua 1080 hyd tua 1085. Bu farw tua 1091, a bu ei ysgol fyw yn ei feibion.[[cite:bk-sulien-wiki]]",
+])
+
+ADD["de-trinitate"] = dict(en=[
+    "## Rhygyfarch, the elder brother",
+    "Ieuan’s elder brother Rhygyfarch, Ricemarch in Old Welsh, lived from 1057 to 1099. He wrote the earliest Life of Saint David that survives, in Latin. It became the standard Life of the patron saint of Wales, and in the Middle Ages it was turned into Welsh as Buchedd Dewi. He also wrote a Latin poem on the different versions of the Psalter.[[cite:bk-rhygyfarch-wiki]]",
+], cy=[
+    "## Rhygyfarch, y brawd hŷn",
+    "Bu brawd hŷn Ieuan, Rhygyfarch, Ricemarch mewn Hen Gymraeg, fyw o 1057 hyd 1099. Ysgrifennodd y Fuchedd Dewi gynharaf sydd wedi goroesi, yn Lladin. Daeth yn Fuchedd safonol nawddsant Cymru, ac yn yr Oesoedd Canol fe’i trowyd i’r Gymraeg fel Buchedd Dewi. Ysgrifennodd hefyd gerdd Ladin ar wahanol fersiynau’r Sallwyr.[[cite:bk-rhygyfarch-wiki]]",
+])
+
+ADD["peniarth-17"] = dict(en=[
+    "## First written in Latin",
+    "The Welsh History is a translation. Its first form was a Latin life, Vita Griffini Filii Conani, written while Gruffudd’s son Owain Gwynedd was still alive. In 2004 Paul Russell showed that the Latin text in another National Library book, Peniarth 434E, is that original. The Welsh was edited by Arthur Jones in 1910, and by D. Simon Evans in 1990 as A Mediaeval Prince of Wales.[[cite:bk-hgk-wiki]]",
+], cy=[
+    "## Yn Lladin gyntaf",
+    "Cyfieithiad yw’r Historia Cymraeg. Ei ffurf gyntaf oedd buchedd Ladin, Vita Griffini Filii Conani, a ysgrifennwyd tra oedd Owain Gwynedd, mab Gruffudd, yn fyw. Yn 2004 dangosodd Paul Russell mai’r testun Lladin mewn llyfr arall yn y Llyfrgell Genedlaethol, Peniarth 434E, yw’r gwreiddiol hwnnw. Golygwyd y Gymraeg gan Arthur Jones yn 1910, a chan D. Simon Evans yn 1990 fel A Mediaeval Prince of Wales.[[cite:bk-hgk-wiki]]",
+])
+
+ADD["peniarth-16"] = dict(en=[
+    "## The scholar of the Triads",
+    "The Triads were brought to the world by Rachel Bromwich, born on 30 July 1915. She studied under Ifor Williams at Bangor from 1938 and taught at Cambridge from 1945 to 1976. Her edition, Trioedd Ynys Prydein, first appeared in 1961, and she was still revising it for its third edition in 2006. The University of Wales made her a Doctor of Letters in 1985, and she died at Aberystwyth on 15 December 2010.[[cite:bk-bromwich-wiki]]",
+], cy=[
+    "## Ysgolhaig y Trioedd",
+    "Rachel Bromwich, a anwyd ar 30 Gorffennaf 1915, a ddaeth â’r Trioedd i sylw’r byd. Astudiodd dan Ifor Williams ym Mangor o 1938 a dysgodd yng Nghaergrawnt o 1945 hyd 1976. Ymddangosodd ei hargraffiad, Trioedd Ynys Prydein, gyntaf yn 1961, ac roedd yn dal i’w ddiwygio ar gyfer ei drydydd argraffiad yn 2006. Gwnaeth Prifysgol Cymru hi’n Ddoethur mewn Llên yn 1985, a bu farw yn Aberystwyth ar 15 Rhagfyr 2010.[[cite:bk-bromwich-wiki]]",
+])
+
+ADD["jesus-20"] = dict(en=[
+    "## The Welsh college",
+    "Jesus College was founded on 27 June 1571 by Elizabeth I, at the asking of Hugh Price of Brecon, for ‘certain scholars of Wales’, and it has been known ever since as the Welsh college. Its Meyrick scholarships come from a gift of 1713, and on St David’s Day Evensong is sung in Welsh in its chapel. Its manuscripts have been kept at the Bodleian Library since 1886.[[cite:bk-jesus-wiki]]",
+], cy=[
+    "## Coleg y Cymry",
+    "Sefydlwyd Coleg Iesu ar 27 Mehefin 1571 gan Elisabeth I, ar gais Hugh Price o Aberhonddu, i ‘rai o ysgolheigion Cymru’, ac fe’i gelwir byth er hynny yn goleg y Cymry. Daw ei ysgoloriaethau Meyrick o rodd yn 1713, ac ar Ddydd Gŵyl Dewi cenir y Gosber yn Gymraeg yn ei gapel. Cedwir ei lawysgrifau yn Llyfrgell Bodley er 1886.[[cite:bk-jesus-wiki]]",
+])
+
+ADD["myddfai"] = dict(en=[
+    "## Remembered at Myddfai",
+    "The story of the lady of Llyn y Fan Fach was first noted by Richard Fenton when he visited the parish in 1808, and in 1841 William Rees of Tonn, Llandovery, wrote it down from three old people of the district. In it the lady and her husband made their home at Esgair Llaethdy, near Myddfai. In the porch of St Michael’s church at Myddfai a gravestone still remembers David Jones, surgeon, who died in 1719, and his eldest son John, surgeon, who died in 1739. In 1971 the Welsh Medical Gazette wrote of two later doctors of David Jones’s line, Surgeon-Major Edward Hopkins of Carreg Cennen and Dr John Powell of Tenby.[[cite:bk-myddfai-wiki]]",
+], cy=[
+    "## Cofio ym Myddfai",
+    "Nodwyd stori arglwyddes Llyn y Fan Fach gyntaf gan Richard Fenton pan ymwelodd â’r plwyf yn 1808, ac yn 1841 ysgrifennodd William Rees o’r Tonn, Llanymddyfri, hi i lawr gan dri hen berson o’r ardal. Ynddi bu’r arglwyddes a’i gŵr yn byw yn Esgair Llaethdy, ger Myddfai. Ym mhorth Eglwys Sant Mihangel ym Myddfai mae carreg fedd yn dal i gofio David Jones, llawfeddyg, a fu farw yn 1719, a’i fab hynaf John, llawfeddyg, a fu farw yn 1739. Yn 1971 ysgrifennodd y Welsh Medical Gazette am ddau feddyg diweddarach o linach David Jones, y Llawfeddyg-Uwchgapten Edward Hopkins o Garreg Cennen a Dr John Powell o Ddinbych-y-pysgod.[[cite:bk-myddfai-wiki]]",
+])
+
+ADD["talgarth"] = dict(en=[
+    "## Hopcyn ap Tomas, Master of Brut",
+    "Hopcyn ap Tomas, the patron of the scribe of this book, was born about 1330 and lived at Ynysdawy, in the parish of Llangyfelach in Glamorgan. He was one of the chief patrons of the poets of south Wales and a collector of Welsh books, and five awdlau to him are in the Red Book of Hergest. His knowledge of the old prophecies was so famous that in 1403, when Owain Glyndŵr was at Carmarthen, he sent for Hopcyn, the ‘Maister of Brut’, to tell him what they foretold for him.[[cite:bk-hopcyn-dwb]]",
+], cy=[
+    "## Hopcyn ap Tomas, Meistr y Brut",
+    "Ganwyd Hopcyn ap Tomas, noddwr copïydd y llyfr hwn, tua 1330 a bu’n byw yn Ynysdawy, ym mhlwyf Llangyfelach ym Morgannwg. Roedd yn un o brif noddwyr beirdd y de ac yn gasglwr llyfrau Cymraeg, ac mae pum awdl iddo yn Llyfr Coch Hergest. Roedd ei wybodaeth am yr hen ddaroganau mor enwog nes i Owain Glyndŵr, pan oedd yng Nghaerfyrddin yn 1403, anfon am Hopcyn, ‘Maister of Brut’, i ddweud wrtho beth a ddaroganent iddo.[[cite:bk-hopcyn-dwb]]",
+])
+
+ADD["llanstephan-1"] = dict(en=[
+    "## Moses Williams, the collector",
+    "Moses Williams was born on 2 March 1685 at Glaslwyn, Cellan, in Cardiganshire. After Oxford he worked beside Edward Lhuyd at the Ashmolean Museum and then at the Bodleian Library, became vicar of Defynnog in 1716, and was made a Fellow of the Royal Society in 1719. In 1717 he published Cofrestr, a list of all the books ever printed in Welsh; he edited the Welsh Bible of 1718 and the laws of Hywel Dda in 1730; and he travelled Wales copying the manuscripts in the houses of the gentry. With his father Samuel he gathered the books that are now the Llanstephan manuscripts.[[cite:bk-moses-dwb]]",
+], cy=[
+    "## Moses Williams, y casglwr",
+    "Ganwyd Moses Williams ar 2 Mawrth 1685 yng Nglaslwyn, Cellan, yn Sir Aberteifi. Wedi Rhydychen bu’n gweithio wrth ochr Edward Lhuyd yn Amgueddfa Ashmole ac yna yn Llyfrgell Bodley, daeth yn ficer Defynnog yn 1716, ac fe’i gwnaed yn Gymrawd y Gymdeithas Frenhinol yn 1719. Yn 1717 cyhoeddodd Cofrestr, rhestr o’r holl lyfrau a argraffwyd erioed yn Gymraeg; golygodd Feibl Cymraeg 1718 a chyfreithiau Hywel Dda yn 1730; a theithiodd Gymru yn copïo’r llawysgrifau yn nhai’r boneddigion. Gyda’i dad Samuel casglodd y llyfrau sydd heddiw’n llawysgrifau Llansteffan.[[cite:bk-moses-dwb]]",
+])

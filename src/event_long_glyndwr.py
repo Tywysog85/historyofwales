@@ -516,43 +516,7 @@ LONG["The Book of Taliesin"] = dict(
     refs=[TALIESIN_POEMS, HUWS, GUIDE],
 )
 
-LONG["Dafydd ap Gwilym"] = dict(
-    top="g:person-dafydd-ap-gwilym",
-    figs={
-        "wylan": fig("BL Add. MS 14997.gif", "Unknown scribe", PD,
-                     "Dafydd’s poem Yr Wylan, The Seagull, in a manuscript of about 1500 in the British Library",
-                     "Cerdd Dafydd, Yr Wylan, mewn llawysgrif o tua 1500 yn y Llyfrgell Brydeinig", 1354, 1000),
-    },
-    en=[
-        "Dafydd ap Gwilym is “regarded as one of the leading Welsh poets”, and he stands among the great poets of medieval Europe. He wrote in the first half of the fourteenth century, and his poems of love and nature are still loved today.[[cite:gl-dafydd-wiki]]",
-        "|| Born | Brogynin, Penrhyn-coch, by tradition",
-        "|| Family | Son of Gwilym Gam and Ardudfyl, noble on both sides",
-        "|| Poems | About 170 survive",
-        "## The cywydd",
-        "Dafydd made the cywydd popular, a flowing metre of rhyming couplets bound by cynghanedd. He was the first to use it for praise, and he helped make cynghanedd the music of Welsh verse.[[cite:gl-dafydd-wiki]]",
-        "!! wylan",
-        "## Morfudd, Dyddgu and the seagull",
-        "He wrote to Morfudd and to Dyddgu, of the girls of Llanbadarn church, of a night of trouble in an inn, and of the seagull. The natural world fills his poems.[[cite:gl-dafydd-wiki]]",
-        "## Strata Florida",
-        "Welsh tradition holds that he lies at Strata Florida, and his memorial stands there next to an ancient yew tree.[[cite:gl-dafydd-wiki,me-strata-wiki]]",
-        "!! place-strataflorida",
-    ],
-    cy=[
-        "Ystyrir Dafydd ap Gwilym yn un o brif feirdd Cymru, ac mae’n sefyll ymhlith beirdd mawr Ewrop yr Oesoedd Canol. Canodd yn hanner cyntaf y bedwaredd ganrif ar ddeg, ac mae ei gerddi serch a natur yn annwyl o hyd.[[cite:gl-dafydd-wiki]]",
-        "|| Ganed | Brogynin, Penrhyn-coch, yn ôl traddodiad",
-        "|| Teulu | Mab Gwilym Gam ac Ardudfyl, bonheddig o’r ddeutu",
-        "|| Cerddi | Tua 170 wedi goroesi",
-        "## Y cywydd",
-        "Gwnaeth Dafydd y cywydd yn boblogaidd, mesur llifeiriol o gwpledi odledig wedi’u rhwymo â chynghanedd. Ef oedd y cyntaf i’w ddefnyddio i foli, a helpodd i wneud y gynghanedd yn gerddoriaeth barddoniaeth Gymraeg.[[cite:gl-dafydd-wiki]]",
-        "!! wylan",
-        "## Morfudd, Dyddgu a’r wylan",
-        "Canodd i Forfudd ac i Ddyddgu, i ferched eglwys Llanbadarn, i noson o drafferth mewn tafarn, ac i’r wylan. Mae byd natur yn llenwi ei gerddi.[[cite:gl-dafydd-wiki]]",
-        "## Ystrad Fflur",
-        "Yn ôl traddodiad Cymreig mae’n gorwedd yn Ystrad Fflur, ac mae ei gofeb yno wrth ymyl hen ywen.[[cite:gl-dafydd-wiki,me-strata-wiki]]",
-        "!! place-strataflorida",
-    ],
-    refs=[GWYNETH_THOMAS, DAFYDD_NET, PARRY, JOHNSTON],
-)
+# Dafydd ap Gwilym has a page of his own: src/event_long_dafydd.py
 
 LONG["The Bishop’s Palace at St Davids"] = dict(
     top="g:holy-st-davids-bishops",

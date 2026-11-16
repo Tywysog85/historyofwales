@@ -520,3 +520,8 @@ PERSON_PHOTOS_MORE.update({
 
 # William John Parry of Coetmor (src/penrhyn_dispute.py)
 PERSON_PHOTOS_MORE['w-j-parry'] = ('WJParry.jpg', 'William John Parry of Coetmor, from his book Chwareli a Chwarelwyr (1897)', 'William John Parry, Coetmor, o’i lyfr Chwareli a Chwarelwyr (1897)', 'Public domain')
+
+# The people of the slate long read (src/slate.py)
+PERSON_PHOTOS_MORE['richard-pennant'] = ('Richard_Pennant_Thomson_1790s.jpg', 'Richard Pennant, first Lord Penrhyn, with his dog Crab, painted by Henry Thomson about 1800 (National Trust, Penrhyn Castle)', 'Richard Pennant, Arglwydd Penrhyn cyntaf, gyda’i gi Crab, a beintiwyd gan Henry Thomson tua 1800 (Yr Ymddiriedolaeth Genedlaethol, Castell Penrhyn)', 'Henry Thomson, Public domain')
+PERSON_PHOTOS_MORE['george-douglas-pennant'] = ('Portrait_of_Pennant,_George_S._G._Douglas-,_Second_Baron_Penrhyn_(4674216).jpg', 'George Sholto Douglas-Pennant, later the second Lord Penrhyn, engraved by George J. Stodart about 1875 (National Library of Wales)', 'George Sholto Douglas-Pennant, yr ail Arglwydd Penrhyn wedyn, wedi’i engrafu gan George J. Stodart tua 1875 (Llyfrgell Genedlaethol Cymru)', 'George J. Stodart, Public domain')
+PERSON_PHOTOS_MORE['arafon'] = ('Bethesda-Mine-07367u.jpg', 'The Penrhyn quarry about 1900, where Arafon led the quarrymen in 1896 and in the Great Strike', 'Chwarel y Penrhyn tua 1900, lle arweiniodd Arafon y chwarelwyr yn 1896 ac yn y Streic Fawr', 'Photoglob Zürich, Public domain')

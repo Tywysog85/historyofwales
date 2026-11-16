@@ -720,6 +720,10 @@ EVENTS = sorted(EVENTS + _EPE, key=lambda ev: ev[1])
 from welshnot import EVENTS as _WNE
 EVENTS = sorted(EVENTS + _WNE, key=lambda ev: ev[1])
 
+# ---------- How Welsh Slate Roofed the World (src/slate.py): seven slate milestones ----------
+from slate import EVENTS as _SLE
+EVENTS = sorted(EVENTS + _SLE, key=lambda ev: ev[1])
+
 # ---------- The Druids (src/druids.py) ----------
 from druids import EVENTS as _DRE
 EVENTS = sorted(EVENTS + _DRE, key=lambda ev: ev[1])

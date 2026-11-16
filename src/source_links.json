@@ -4032,5 +4032,11 @@
  "person:w-j-parry": {
   "cy": "William John Parry",
   "dwb": "https://biography.wales/article/s-PARR-JOH-1842"
+ },
+ "person:arafon": {
+  "dwb": "https://biography.wales/article/s-WILL-HUG-1848"
+ },
+ "person:richard-pennant": {
+  "cy": "Richard Pennant"
  }
 }
