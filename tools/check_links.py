@@ -27,7 +27,7 @@ SITE = os.path.join(ROOT, "_site")
 OWN = ("historyofwales.cymru", "tywysog85.github.io", "localhost")
 SKIP_HOSTS = ("fonts.googleapis.com", "fonts.gstatic.com", "gc.zgo.at", "historyofwales.goatcounter.com")
 HREF = re.compile(r'\shref="(https?://[^"#\s]+)(?:#[^"]*)?"')
-UA = "Mozilla/5.0 (compatible; HistoryOfWalesLinkCheck/1.0; +https://historyofwales.cymru/about.html)"
+UA = "Mozilla/5.0 (compatible; HistoryOfWalesLinkCheck/1.0; +https://historyofwales.cymru/en/about)"
 PER_HOST = 3          # requests at once to any one website
 PAUSE = 0.4           # seconds each worker waits after a request to the same website
 TIMEOUT = 25

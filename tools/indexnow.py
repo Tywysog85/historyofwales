@@ -12,6 +12,7 @@ from urllib.parse import urlparse
 
 sys.path.insert(0, __file__.rsplit("/", 2)[0] + "/src")
 from seo import INDEXNOW_KEY, LASTMOD_FILE  # noqa: E402
+import routes  # noqa: E402  (page addresses: src/routes.py)
 
 
 def main():
@@ -28,7 +29,7 @@ def main():
         except Exception as ex:
             print("Could not read the page dates yet:", ex)
         time.sleep(20)
-    urls = sorted(base + ("" if p == "index.html" else p) for p, v in marks.items() if v[1] == today)
+    urls = sorted(base.rstrip("/") + routes.url_for(p) for p, v in marks.items() if v[1] == today)
     if not urls:
         print("No pages changed today; nothing to send.")
         return
