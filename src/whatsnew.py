@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Michael D. Jones, Alfred Russel Wallace and Isaac Roberts",
+     "Michael D. Jones, Alfred Russel Wallace ac Isaac Roberts",
+     "Ten more fuller Industrial Age pages: John Hughes who founded Yuzovka, Thomas Gee of Denbigh, Lewsyn yr Heliwr of the Merthyr Rising, Sir Hugh Owen, the photographer Mary Dillwyn, David Davies of Llandinam, John Jones the slate-quay astronomer, Michael D. Jones of Y Wladfa, Alfred Russel Wallace and the star photographer Isaac Roberts.",
+     "Deg tudalen lawnach arall o Oes Diwydiant: John Hughes a sefydlodd Yuzovka, Thomas Gee o Ddinbych, Lewsyn yr Heliwr o Wrthryfel Merthyr, Syr Hugh Owen, y ffotograffydd Mary Dillwyn, David Davies o Landinam, John Jones y seryddwr o’r cei llechi, Michael D. Jones y Wladfa, Alfred Russel Wallace ac Isaac Roberts, ffotograffydd y sêr.",
+     "person-michael-d-jones.html"),
     ("2026-11-16", "Lady Llanover, Dic Penderyn, Dr William Price and the anthem",
      "Arglwyddes Llanofer, Dic Penderyn, Dr William Price a’r anthem",
      "Ten more fuller pages from the Industrial Age: Lucy Thomas of the steam coal trade, David Thomas the ironmaster, Twm Carnabwth the first Rebecca, Dr William Price of Llantrisant, Lady Llanover, Dic Penderyn, Evan and James James of Hen Wlad Fy Nhadau, Sir William Grove of the fuel cell, Henry Richard the Apostle of Peace and Lady Charlotte Guest of the Mabinogion, each with sources beside every claim.",
