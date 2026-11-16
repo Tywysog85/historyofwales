@@ -1,8 +1,184 @@
 {
- "branch": "",
- "out": "_research/text/next",
+ "branch": "claude/project-thread-menccr",
+ "out": "_research/text/merthyr",
  "wiki_chars": 9000,
  "page_chars": 9000,
- "cy_chars": 2500,
- "items": []
+ "cy_chars": 3000,
+ "items": [
+  {
+   "key": "x:rising",
+   "wiki": "Merthyr_Rising",
+   "urls": [
+    "https://www.iwa.wales/agenda/2022/06/injustice-merthyr-rising/",
+    "https://www.genuki.org.uk/big/wal/Archives/NLWjournals/Merthyr",
+    "https://libcom.org/history/1831-merthyr-rising-dic-penderyn"
+   ],
+   "wiki_chars": 20000
+  },
+  {
+   "key": "x:crawshay2",
+   "wiki": "William_Crawshay_II",
+   "urls": [
+    "https://biography.wales/article/s-CRAW-CYF-1739",
+    "https://www.gracesguide.co.uk/William_Crawshay_(1788-1867)",
+    "https://merthyr-history.com/?p=5244"
+   ],
+   "wiki_chars": 12000
+  },
+  {
+   "key": "x:castle",
+   "wiki": "Cyfarthfa_Castle",
+   "urls": [
+    "https://cyfarthfa.com/",
+    "https://www.coflein.gov.uk/en/site/23270/"
+   ],
+   "wiki_chars": 12000
+  },
+  {
+   "key": "x:cyfarthfa",
+   "wiki": "Cyfarthfa_Ironworks",
+   "urls": [],
+   "wiki_chars": 12000
+  },
+  {
+   "key": "x:dowlais",
+   "wiki": "Dowlais_Ironworks",
+   "urls": [],
+   "wiki_chars": 12000
+  },
+  {
+   "key": "x:penydarren",
+   "wiki": "Penydarren_Ironworks",
+   "urls": [],
+   "wiki_chars": 9000
+  },
+  {
+   "key": "x:plymouth",
+   "wiki": "Plymouth_Ironworks",
+   "urls": [],
+   "wiki_chars": 9000
+  },
+  {
+   "key": "x:guest",
+   "wiki": "Josiah_John_Guest",
+   "urls": [
+    "https://biography.wales/article/s-GUES-JOH-1785"
+   ],
+   "wiki_chars": 9000
+  },
+  {
+   "key": "x:rcrawshay",
+   "wiki": "Richard_Crawshay",
+   "urls": [],
+   "wiki_chars": 9000
+  },
+  {
+   "key": "x:dic",
+   "wiki": "Dic_Penderyn",
+   "urls": [
+    "https://www.historic-uk.com/HistoryUK/HistoryofWales/Dic-Penderyn-Welsh-Martyr/",
+    "https://www.stephenkinnock.co.uk/kinnock-dismayed-at-decision-not-to-grant-a-posthumous-pardon-for-dic-penderyn/",
+    "https://nation.cymru/news/new-petition-launched-to-clear-the-name-of-dic-penderyn",
+    "https://api.parliament.uk/historic-hansard/written-answers/2000/may/08/richard-lewis-pardon",
+    "https://www.parallelparliament.co.uk/debate/2015-10-14/commons/petitions/pardon-for-dic-penderyn"
+   ],
+   "wiki_chars": 14000
+  },
+  {
+   "key": "x:lewsyn",
+   "wiki": "Lewis_Lewis_(Lewsyn_yr_Heliwr)",
+   "urls": [
+    "https://biography.wales/article/s-LEWI-LEW-1793"
+   ],
+   "wiki_chars": 9000
+  },
+  {
+   "key": "x:price",
+   "wiki": "Joseph_Tregelles_Price",
+   "urls": [
+    "https://biography.wales/article/s-PRIC-TRE-1784"
+   ],
+   "wiki_chars": 8000
+  },
+  {
+   "key": "x:courtrequests",
+   "wiki": "Court_of_Requests",
+   "urls": [],
+   "wiki_chars": 5000
+  },
+  {
+   "key": "x:truck",
+   "wiki": "Truck_system",
+   "urls": [],
+   "wiki_chars": 7000
+  },
+  {
+   "key": "x:redflag",
+   "wiki": "Red_flag_(politics)",
+   "urls": [],
+   "wiki_chars": 7000
+  },
+  {
+   "key": "x:merthyr",
+   "wiki": "Merthyr_Tydfil",
+   "urls": [],
+   "wiki_chars": 14000
+  },
+  {
+   "key": "x:penry",
+   "wiki": "Penry_Williams",
+   "urls": [
+    "https://biography.wales/article/s-WILL-PEN-1802"
+   ],
+   "wiki_chars": 6000
+  },
+  {
+   "key": "x:newport",
+   "wiki": "Newport_Rising",
+   "urls": [],
+   "wiki_chars": 8000
+  },
+  {
+   "key": "x:hardie",
+   "wiki": "Keir_Hardie",
+   "urls": [],
+   "wiki_chars": 6000
+  },
+  {
+   "key": "x:ynysfach",
+   "wiki": "Ynysfach_Engine_House",
+   "urls": [],
+   "wiki_chars": 5000
+  },
+  {
+   "key": "x:pontycafnau",
+   "wiki": "Pont-y-Cafnau",
+   "urls": [],
+   "wiki_chars": 5000
+  },
+  {
+   "key": "x:hirwaun",
+   "wiki": "Hirwaun",
+   "urls": [],
+   "wiki_chars": 6000
+  },
+  {
+   "key": "x:castleinn",
+   "wiki": "Castle_Inn,_Merthyr_Tydfil",
+   "urls": [],
+   "wiki_chars": 4000
+  },
+  {
+   "key": "x:93rd",
+   "wiki": "93rd_(Sutherland_Highlanders)_Regiment_of_Foot",
+   "urls": [],
+   "wiki_chars": 6000
+  },
+  {
+   "key": "x:charlotte",
+   "wiki": "Lady_Charlotte_Guest",
+   "urls": [],
+   "wiki_chars": 6000
+  }
+ ]
 }
