@@ -1,0 +1,11 @@
+=== RAW: https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20the%20Gull&x=.json saved
+
+=== RAW: https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20the%20Wind&x=.json saved
+
+=== RAW: https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Dictionary%20of%20National%20Biography%2C%201885-1900/Ivor%20Hael&x=.json saved
+
+=== RAW: https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=1911%20Encyclop%C3%A6dia%20Britannica/Dafydd%20ab%20Gwilym&x=.json saved
+
+=== RAW: https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20Ivor%20the%20Generous%20%282%29&x=.json saved
+
+=== RAW: https://en.wikisource.org/w/api.php?action=parse&prop=wikitext&format=json&page=Translations%20into%20English%20Verse%20from%20the%20Poems%20of%20Davyth%20ap%20Gwilym/To%20Dyddgu&x=.json saved
