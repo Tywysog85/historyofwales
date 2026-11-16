@@ -51,6 +51,8 @@ PAGE = {
     "story-stones.html": "c:Carew Cross - geograph.org.uk - 6878650.jpg@50% 30%",
     # The ley lines and cairns of Wales long read (src/leylines.py)
     "story-leys.html": "c:Preseli Hills H2a.jpg@50% 45%",
+    # Slate, solidarity and survival: reading the Penrhyn dispute (src/penrhyn_dispute.py)
+    "story-penrhyn-dispute.html": "g:indu-penrhyn-quarry@50% 40%",
     # the princes of Powys and Deheubarth (src/princes4.py)
     "person-gwenwynwyn.html": "g:cast-powis",
     "person-madog-ap-gruffudd-maelor.html": "g:holy-valle-crucis",
