@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Owain Glyndŵr, Dafydd ap Gwilym and the keepers of the old books",
+     "Owain Glyndŵr, Dafydd ap Gwilym a cheidwaid yr hen lyfrau",
+     "Fuller pages for eleven people of Glyndŵr’s Wales: Owain Glyndŵr himself, the rebel princes Madog ap Llywelyn and Llywelyn Bren, the poets Dafydd ap Gwilym and Iolo Goch, Rhydderch ab Ieuan Llwyd, Hopcyn ap Tomos and Hywel Fychan who gave us the White Book and the Red Book, Sir Hywel of the Axe, Adam of Usk, and Rhys and Gwilym ap Tudur who took Conwy Castle.",
+     "Tudalennau llawnach i un ar ddeg o bobl Cymru Glyndŵr: Owain Glyndŵr ei hun, y tywysogion gwrthryfelgar Madog ap Llywelyn a Llywelyn Bren, y beirdd Dafydd ap Gwilym ac Iolo Goch, Rhydderch ab Ieuan Llwyd, Hopcyn ap Tomos a Hywel Fychan a roes i ni’r Llyfr Gwyn a’r Llyfr Coch, Syr Hywel y Fwyall, Adda o Frynbuga, a Rhys a Gwilym ap Tudur a gipiodd Gastell Conwy.",
+     "person-owain-glyndwr.html"),
     ("2026-11-16", "Eleanor de Montfort, Ednyfed Fychan and the elegy for Llywelyn",
      "Elinor de Montfort, Ednyfed Fychan a’r farwnad i Lywelyn",
      "Fuller pages for eleven more people of the Age of the Princes: Eleanor de Montfort, Princess of Wales, Ednyfed Fychan, Llywelyn’s steward and forefather of the Tudors, Gruffudd ab yr Ynad Coch and his great elegy, the Physicians of Myddfai, Prydydd y Moch, Rhonabwy’s dream, Gruffudd ap Llywelyn, Gwenwynwyn of Powys, Rhys Gryg, Maelgwn ap Rhys and Madog ap Gruffudd Maelor.",
