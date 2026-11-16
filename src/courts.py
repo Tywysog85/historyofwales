@@ -976,7 +976,7 @@ function esc(t){return t.replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&l
 function pics(){var i=0,st=LLYS.stops,box=document.createElement("div");box.className="ll-ui ll-stills";
 box.innerHTML='<img class="ll-still" alt=""><div class="ll-panel"><p class="ll-n"></p><h2 tabindex="-1"></h2><div class="ll-txt"></div><p class="ll-src"></p><div class="ll-btns"><button type="button" class="btn" data-k="prev">← '+T(LLYS.ui.prev)+'</button><button type="button" class="btn solid" data-k="next">'+T(LLYS.ui.next)+' →</button></div></div>';
 s.appendChild(box);s.classList.add("ready","pics");var im=box.querySelector("img");
-function show(k){i=(k+st.length)%st.length;var q=st[i];im.src="court/"+LLYS.id+"-"+q.id+".webp";im.alt=T(q.t);box.querySelector(".ll-n").textContent=T(LLYS.ui.stop).replace("{n}",i+1).replace("{of}",st.length);
+function show(k){i=(k+st.length)%st.length;var q=st[i];im.src="court/"+LLYS.id+"-"+q.id+".webp"+(q.v?"?v="+q.v:"");im.alt=T(q.t);box.querySelector(".ll-n").textContent=T(LLYS.ui.stop).replace("{n}",i+1).replace("{of}",st.length);
 box.querySelector("h2").textContent=T(q.t);box.querySelector(".ll-txt").innerHTML=T(q.p).map(function(p){return"<p>"+esc(p)+"</p>"}).join("");
 box.querySelector(".ll-src").textContent=q.src?T(LLYS.ui.src)+": "+T(q.src).join(" · "):"";box.querySelector('[data-k="prev"]').disabled=i===0;box.querySelector('[data-k="next"]').textContent=(i===st.length-1?T(LLYS.ui.again):T(LLYS.ui.next))+" →"}
 box.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;show(i+(t.dataset.k==="prev"?-1:1));box.querySelector("h2").focus({preventScroll:true})});show(0)}
@@ -1000,13 +1000,22 @@ def _src_name(k, cy):
     return s["short"][1 if cy else 0]
 
 
+def _still_v(cid, sid):
+    """The still picture's fingerprint, for its ?v= number: pictures are kept by browsers for 30 days, so a new picture
+    under the same name would not be seen without it."""
+    try:
+        return g["_static_fp"](f"court/{cid}-{sid}.webp")
+    except OSError:
+        return ""
+
+
 def page(c):
     bi, section, hero, SITE, e = g["bi"], g["section"], g["hero"], g["SITE"], g["e"]
     cid = c["id"]
     href, en_c, cy_c = c["crumbs"]
     top = hero(c["era"], f'<a href="index.html">{SITE}</a> / <a href="{href}">{bi(en_c, cy_c)}</a> / <a href="play.html">{bi("Play", "Chwarae")}</a>', "book",
                c["eyebrow"][0], c["eyebrow"][1], c["title"][0], c["title"][1], c["sub"][0], c["sub"][1], art="castle")
-    stage = (f'<div class="ll-stage ct" id="ll-stage"><img class="ll-poster" src="court/{cid}-poster.webp" alt="" width="1200" height="675" loading="lazy" decoding="async">'
+    stage = (f'<div class="ll-stage ct" id="ll-stage"><img class="ll-poster" src="court/{cid}-poster.webp?v={_still_v(cid, "poster")}" alt="" width="1200" height="675" loading="lazy" decoding="async">'
              f'<div class="ll-start"><p>{bi("The court is drawn on your device, so it takes a moment to load. On a slow connection, look at it in pictures instead.", "Caiff y llys ei dynnu ar eich dyfais, felly mae’n cymryd eiliad i lwytho. Ar gysylltiad araf, edrychwch arno mewn lluniau yn lle hynny.")}</p>'
              f'<p class="ll-gos"><button type="button" class="btn solid ll-go" id="ll-go">{bi("Enter the court", "Mynd i mewn i’r llys")} →</button> '
              f'<button type="button" class="btn ll-pics" id="ll-pics">{bi("See it in pictures", "Ei weld mewn lluniau")}</button></p></div>'
@@ -1034,7 +1043,7 @@ def page(c):
             + section(f'<ol class="ct-srcs">{srcs}</ol>', "How we know", "Sut y gwyddom")
             + section(other, "More courts in 3D", "Rhagor o lysoedd mewn 3D"))
     data = dict(name=list(c["name"]),
-                stops=[dict(id=s["id"], t=list(s["t"]), p=[[_plain(x) for x in s["p"][0]], [_plain(x) for x in s["p"][1]]],
+                stops=[dict(id=s["id"], v=_still_v(cid, s["id"]), t=list(s["t"]), p=[[_plain(x) for x in s["p"][0]], [_plain(x) for x in s["p"][1]]],
                             src=[[_src_name(k, False) for k in s["src"]], [_src_name(k, True) for k in s["src"]]]) for s in c["stops"]],
                 ui={k: [v[0].replace("{name}", c["name"][0]), v[1].replace("{name}", c["name"][1])] for k, v in UI.items()})
     v = g["_static_fp"](f"court-{cid}.js")
