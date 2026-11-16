@@ -12,13 +12,14 @@ api=https://api.cloudflare.com/client/v4
 auth="Authorization: Bearer $CLOUDFLARE_API_TOKEN"
 acc="$CLOUDFLARE_ACCOUNT_ID"
 
+ok() { python3 -c 'import json,sys; sys.exit(0 if json.load(sys.stdin).get("success") else 1)' 2>/dev/null; }
 info=$(curl -s -H "$auth" "$api/accounts/$acc/pages/projects/$PROJECT")
-if ! echo "$info" | grep -q '"success":true'; then
+if ! echo "$info" | ok; then
   echo "Making the Cloudflare Pages project $PROJECT"
   $W pages project create "$PROJECT" --production-branch main || true
   info=$(curl -s -H "$auth" "$api/accounts/$acc/pages/projects/$PROJECT")
 fi
-if ! echo "$info" | grep -q '"success":true'; then
+if ! echo "$info" | ok; then
   echo "::error title=Cloudflare Pages::Could not find or make the project: $(echo "$info" | head -c 600)"
   exit 1
 fi
