@@ -23,13 +23,14 @@ import welshtexts_d as _D
 import welshtexts_e as _E
 import welshtexts_f as _F
 import welshtexts_g as _G
+import welshtexts_h as _H
 import welshtexts_poems as _P
 
-TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS
-PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES}
-FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS}
-CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES}
-REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS}
+TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS + _H.TEXTS
+PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES, **_H.PAGES}
+FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS}
+CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES}
+REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS}
 POEMS = _P.POEMS
 BY_ID = {t["id"]: t for t in TEXTS}
 for _t in TEXTS:
@@ -179,6 +180,25 @@ GROUPS = [
                 ("Hywel Foel’s poems for Owain Goch", "Awdlau Hywel Foel i Owain Goch", T("owain-goch")),
                 ("Bleddyn Fardd’s elegies for the last princes", "Marwnadau Bleddyn Fardd i’r tywysogion olaf", T("bleddyn")),
                 ("The elegy for Llywelyn ap Gruffudd", "Marwnad Llywelyn ap Gruffudd", T("marwnad-llywelyn"))]),
+    dict(id="cywyddwyr", en="The cywyddwyr, poem by poem", cy="Y cywyddwyr, cerdd wrth gerdd", era="glyndwr",
+         introEn="The Poets of the Nobility, who sang in cywyddau for the Welsh gentry after the princes fell, from Dafydd ap Gwilym and Iolo Goch to the poets of the Tudor age.",
+         introCy="Beirdd yr Uchelwyr, a ganai gywyddau i uchelwyr Cymru wedi cwymp y tywysogion, o Ddafydd ap Gwilym ac Iolo Goch hyd feirdd oes y Tuduriaid.",
+         items=[("Dafydd ap Gwilym and his poems", "Dafydd ap Gwilym a’i gerddi", "event-dafydd-ap-gwilym"),
+                ("Iolo Goch’s Sycharth", "Sycharth, gan Iolo Goch", T("sycharth")),
+                ("Iolo Goch’s poem of Owain Glyndŵr’s lineage", "Achau Owain Glyndŵr, gan Iolo Goch", T("achau-owain")),
+                ("The Ploughman, by Iolo Goch", "Y Llafurwr, gan Iolo Goch", T("llafurwr")),
+                ("Iolo Goch’s elegy for Dafydd ap Gwilym", "Marwnad Dafydd ap Gwilym, gan Iolo Goch", T("marwnad-dafydd")),
+                ("Iolo Goch’s praise of Sir Hywel y Fwyall", "Moliant Syr Hywel y Fwyall, gan Iolo Goch", T("hywel-fwyall")),
+                ("The burial of Ithel ap Robert, by Iolo Goch", "Claddu Ithel ap Robert, gan Iolo Goch", T("claddu-ithel")),
+                ("The elegy for Lleucu Llwyd, by Llywelyn Goch", "Marwnad Lleucu Llwyd, gan Lywelyn Goch", T("lleucu-llwyd")),
+                ("Siôn Cent’s The Vanity of the World", "Gwagedd y Byd, gan Siôn Cent", T("gwagedd")),
+                ("Siôn Cent’s The World and Life", "Byd a Bywyd, gan Siôn Cent", T("byd-a-bywyd")),
+                ("Lewys Glyn Cothi’s lament for his son Siôn", "Marwnad Siôn y Glyn, gan Lewys Glyn Cothi", T("sion-y-glyn")),
+                ("Dafydd ab Edmwnd’s elegy for Siôn Eos", "Marwnad Siôn Eos, gan Dafydd ab Edmwnd", T("sion-eos")),
+                ("Dafydd Nanmor’s poem to Llio’s hair", "I wallt Llio, gan Dafydd Nanmor", T("gwallt-llio")),
+                ("Tudur Aled’s poem asking for a horse", "I ofyn march, gan Tudur Aled", T("gofyn-march")),
+                ("Tudur Aled’s Wheel of Truth", "Troell y Gwir, gan Tudur Aled", T("troell-y-gwir")),
+                ("Gruffudd Hiraethog’s song thrush", "Ceiliog Bronfraith, gan Gruffudd Hiraethog", T("ceiliog-bronfraith"))]),
     dict(id="genealogies", en="The family lines", cy="Yr achau", era="kings",
          items=[("The descent of the men of the North", "Bonedd Gwŷr y Gogledd", T("bonedd")),
                 ("The Harleian genealogies", "Achau Harley", T("harleian")),
