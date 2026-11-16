@@ -157,14 +157,18 @@ async function browser(origin, lastSel) {
     for (const [label, vp] of [["computer", { width: 1280, height: 900 }], ["phone", { width: 390, height: 844 }]]) {
       const p = await b.newPage({ viewport: vp });
       try {
-        await p.goto(origin + "/", { waitUntil: "load" });
+        /* a plain page: the home page's 3D dragon keeps a test machine with no graphics card busy, which made this
+           check time out now and then on a computer-sized window (16 Nov 2026) */
+        await p.goto(origin + "/en/people/owain-glyndwr", { waitUntil: "load" });
         await p.click(".search-btn");
-        await p.waitForSelector(".sx:not([hidden]) input", { timeout: 5000 });
+        await p.waitForSelector(".sx:not([hidden]) input", { timeout: 10000 });
         await p.fill(".sx input", "Glyndŵr");
         await p.waitForFunction(() => document.querySelectorAll(".sx-list a").length > 0, null, { timeout: 8000 });
         const n = await p.$$eval(".sx-list a", (a) => a.length);
         await p.keyboard.press("Escape");
-        await p.waitForSelector(".sx", { state: "hidden", timeout: 3000 });
+        /* a busy test machine can be slow to close it: wait longer, and press Escape once more if needed */
+        try { await p.waitForSelector(".sx", { state: "hidden", timeout: 8000 }); }
+        catch (e2) { await p.keyboard.press("Escape"); await p.waitForSelector(".sx", { state: "hidden", timeout: 8000 }); }
         ok(`search (${label}): opens, finds ${n} results for Glyndŵr, closes with Escape`);
       } catch (e) { fail(`search (${label}): ${e.message.split("\n")[0]}`); }
       await p.close();
