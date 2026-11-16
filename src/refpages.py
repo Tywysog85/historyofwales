@@ -832,6 +832,8 @@ DESK = [  # href, English, Welsh, English line, Welsh line, era colour
     ("sites.html", "Historic sites map", "Map safleoedd hanesyddol", "Hillforts, burial chambers, standing stones, Roman forts, abbeys and holy wells.", "Bryngaerau, cromlechi, meini hirion, caerau Rhufeinig, abatai a ffynhonnau sanctaidd.", "ancient"),
     ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd", "Watch the map of Wales change from the four peoples to today.", "Gwyliwch fap Cymru’n newid o’r pedwar llwyth hyd heddiw.", "roman"),
     ("topics.html", "Topic guides", "Canllawiau pwnc", "Faith, industry, law, music, women, war and the Welsh abroad.", "Ffydd, diwydiant, cyfraith, cerddoriaeth, menywod, rhyfel a’r Cymry ar wasgar.", "industrial"),
+    ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg", "The old Welsh poems, tales, laws and chronicles, each with its own page.", "Yr hen gerddi, chwedlau, cyfreithiau a chroniclau Cymraeg, pob un â’i dudalen ei hun.", "medieval"),
+    ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D", "Walk through the royal halls of medieval Wales.", "Cerddwch drwy neuaddau brenhinol Cymru’r Oesoedd Canol.", "medieval"),
     ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion", "Every ruler of every Welsh kingdom, in order.", "Pob rheolwr ym mhob teyrnas Gymreig, yn eu trefn.", "kings"),
     ("family-trees.html", "Royal family trees", "Coed teulu brenhinol", "From Rhodri Mawr to Harri Tudur.", "O Rhodri Mawr i Harri Tudur.", "kings"),
     ("castles.html", "Castles map", "Map y cestyll", "All 827 castle sites in Wales and who built them.", "Pob un o’r 827 o safleoedd cestyll yng Nghymru a phwy a’u cododd.", "medieval"),

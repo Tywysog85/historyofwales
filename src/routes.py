@@ -36,7 +36,7 @@ SECTIONS = {
     "era": ("ages", "oesoedd", None),
     "topic": ("topics", "pynciau", "topics"),
     "saints": ("saints", "seintiau", "saints"),
-    "court": ("courts", "llysoedd", None),
+    "court": ("courts", "llysoedd", "courts"),
     "text": ("texts", "testunau", "texts"),
 }
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
@@ -186,3 +186,71 @@ def check(files, static):
             if t not in have:
                 bad.append((f, h))
     return bad
+
+
+# ---------- every page easy to find (Ifan, 16 November 2026) ----------
+FIND_OK = {"404.html"}   # pages nobody should link to
+MAX_CLICKS = 4           # the most clicks from the home page (English or Welsh) to any page
+
+
+def _lang(f):
+    return "cy" if f.startswith("cy/") else "en"
+
+
+def _targets(doc, have):
+    out = set()
+    for h in _A.findall(_SCRIPTS.sub("", doc)):
+        h = _html.unescape(h).split("#")[0].split("?")[0]
+        if not h.startswith("/") or h.startswith("//"):
+            continue
+        p = h.lstrip("/")
+        last = p.rsplit("/", 1)[-1]
+        if "." in last and not last.endswith(".html"):
+            continue
+        t = p + "index.html" if (p == "" or p.endswith("/")) else (p if last.endswith(".html") else p + ".html")
+        if t in have:
+            out.add(t)
+    return out
+
+
+def findable(files):
+    """Every page must be easy to reach. Returns a list of problems (empty when all is well):
+    - a page that no other page in its own language links to (links made by scripts, the sitemap and the
+      EN/CY switch do not count, because a reader cannot follow them to find the page);
+    - a page more than MAX_CLICKS clicks from the home page;
+    - a section's own list page (/en/people/, /en/towns/, /en/texts/...) that is not in the Menu or the footer."""
+    have = {f for f in files if f.endswith(".html")}
+    links = {f: _targets(files[f], have) for f in have}
+    into = {f: set() for f in have}
+    for f, ts in links.items():
+        for t in ts:
+            if t != f and _lang(t) == _lang(f):
+                into[t].add(f)
+    probs = []
+    for f in sorted(have - FIND_OK):
+        if not into[f]:
+            probs.append(f"{f}: no page links to it")
+    clicks = {"index.html": 0, "cy/index.html": 0}
+    todo = list(clicks)
+    while todo:
+        nxt = []
+        for f in todo:
+            for t in links.get(f, ()):
+                if t not in clicks:
+                    clicks[t] = clicks[f] + 1
+                    nxt.append(t)
+        todo = nxt
+    for f in sorted(have - FIND_OK):
+        if f in into and into[f] and clicks.get(f, 99) > MAX_CLICKS:
+            probs.append(f"{f}: {'not reachable' if f not in clicks else str(clicks[f]) + ' clicks'} from the home page (most allowed: {MAX_CLICKS})")
+    for home in ("index.html", "cy/index.html"):
+        doc = files.get(home, "")
+        menu = "".join(re.findall(r'<div class="menu" id="menu".*?</ul></div></div>', doc, re.S)) + "".join(re.findall(r"<footer\b.*?</footer>", doc, re.S))
+        inmenu = _targets(menu, have)
+        lang = _lang(home)
+        for sec in SECTIONS.values():
+            if sec[2]:
+                hub = file_for(("cy/" if lang == "cy" else "") + sec[2] + ".html")
+                if hub in have and hub not in inmenu:
+                    probs.append(f"{hub}: a section's list page, but not in the Menu or the footer")
+    return probs
