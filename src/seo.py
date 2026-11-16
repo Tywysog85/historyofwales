@@ -5,7 +5,7 @@ Nothing here needs filling in by hand. Any page made with page() in build.py get
   * structured data (JSON-LD) that tells Google what the page is: the page's own
     data (Person, Place, Article...) plus the site name and a breadcrumb trail,
     read from the "History of Wales / Legends" crumbs shown at the top of the page,
-  * an entry in sitemap.xml with the date the page last really changed, and its pictures.
+  * an entry in the sitemap (sitemap.xml is an index of sitemap-people.xml, sitemap-places.xml...) with the date the page last really changed, and its pictures.
 
 The home page also says, in structured data, that the site is called
 "History of Wales" (Hanes Cymru), so Google can show that name in results.
@@ -268,6 +268,37 @@ def sitemap(base, pages, skip=("404.html",)):
 
 def _x(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+# Search Console shows how many pages of each sitemap are indexed, so the sitemap is split by kind of page
+# (people, places, events...): sitemap.xml is then an index that lists the smaller sitemaps.
+SITEMAP_GROUPS = [("people", ("en/people/", "cy/pobl/")), ("places", ("en/places/", "cy/lleoedd/", "en/courts/", "cy/llysoedd/")),
+                  ("events", ("en/events/", "cy/digwyddiadau/")), ("towns", ("en/towns/", "cy/trefi/")),
+                  ("long-reads", ("en/long-reads/", "cy/erthyglau/")),
+                  ("legends", ("en/legends/", "cy/chwedlau/", "en/mabinogion/", "cy/mabinogion/"))]
+
+
+def split_sitemap(xml, base):
+    """One sitemap with every page -> {file name: text}: sitemap.xml (the index) and sitemap-<kind>.xml for each kind."""
+    head, _, rest = xml.partition("\n")
+    open_tag = re.search(r"<urlset\b[^>]*>", xml).group(0)
+    groups = {}
+    for row in re.findall(r"  <url>.*?</url>\n", xml):
+        path = re.search(r"<loc>([^<]*)</loc>", row).group(1)[len(base):]
+        name = next((g for g, pre in SITEMAP_GROUPS if path.startswith(pre)), "pages")
+        groups.setdefault(name, []).append(row)
+    out, index = {}, []
+    for name in [g for g, _ in SITEMAP_GROUPS] + ["pages"]:
+        rows = groups.get(name)
+        if not rows:
+            continue
+        fname = f"sitemap-{name}.xml"
+        out[fname] = head + "\n" + open_tag + "\n" + "".join(rows) + "</urlset>\n"
+        last = max(re.findall(r"<lastmod>([^<]*)</lastmod>", "".join(rows)) or [""])
+        index.append(f"  <sitemap><loc>{_x(base + fname)}</loc>" + (f"<lastmod>{last}</lastmod>" if last else "") + "</sitemap>\n")
+    out["sitemap.xml"] = (head + '\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                          + "".join(index) + "</sitemapindex>\n")
+    return out
 
 
 def robots(base):
