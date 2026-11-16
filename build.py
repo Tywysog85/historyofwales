@@ -682,7 +682,7 @@ def photo_fig(ph, cls="", gid=None):
     g = GP.GALLERY.get(gid) if gid else None
     if g:  # a checked picture from the gallery, stored on the site, with its full credit
         f, by, lic, licu, wen, wcy, w, h = g
-        return (f'<figure class="photo {cls}"><img src="gallery/{gid}.webp" width="{w}" height="{h}" alt="{e(wen)}" loading="lazy" decoding="async">'
+        return (f'<figure class="photo {cls}"><img src="gallery/{gid}.webp" width="{w}" height="{h}" alt="{e(wen + "‖" + wcy)}" loading="lazy" decoding="async">'
                 f'<figcaption>{bi(wen, wcy)} · {bi("Picture", "Llun")}: {e(by)}, <a href="{e(licu)}" target="_blank" rel="noopener license">{e(lic)}</a>, '
                 f'<a href="{COMMONS}File:{_q(f, safe="")}" target="_blank" rel="noopener">Wikimedia Commons</a> · <a href="gallery.html">{bi("More in the gallery", "Mwy yn yr oriel")}</a></figcaption></figure>')
     if not ph:
@@ -690,7 +690,7 @@ def photo_fig(ph, cls="", gid=None):
     f, cen, ccy = ph[:3]
     cr = ph[3] if len(ph) > 3 else ""
     cr = bi(cr, cr.replace("Public domain", "Parth cyhoeddus").replace("No known restrictions", "Dim cyfyngiadau hysbys")) if cr else ""
-    return (f'<figure class="photo {cls}"><img src="{photo_url(f)}" alt="{e(cen)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" '
+    return (f'<figure class="photo {cls}"><img src="{photo_url(f)}" alt="{e(cen + "‖" + ccy) if ccy else e(cen)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" '
             f'onerror="this.closest(\'figure\').remove()">'
             f'<figcaption>{bi(cen, ccy)} · <a href="{COMMONS}File:{_q(f, safe="")}" target="_blank" rel="noopener">{bi("Photo: Wikimedia Commons", "Llun: Wikimedia Commons")}</a>{" · " + cr if cr else ""}</figcaption></figure>')
 
@@ -2073,7 +2073,7 @@ def mabinogion_page():
 # ---------- the Laws of Hywel Dda (laws.html): text, pictures, worth table, quiz and words in src/laws.py ----------
 def law_fig(key, cls="", w=1200):
     f, by, lic, licu, cen, ccy = LW.FIGS[key]
-    return (f'<figure class="lw-fig {cls}"><img src="{photo_url(f, w)}" alt="{e(cen)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').remove()">'
+    return (f'<figure class="lw-fig {cls}"><img src="{photo_url(f, w)}" alt="{e(cen + "‖" + ccy)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').remove()">'
             f'<figcaption>{bi(cen, ccy)}<span class="lw-cr">{bi("Picture", "Llun")}: {e(by)} · <a href="{licu}" target="_blank" rel="noopener license">{e(lic)}</a> · '
             f'<a href="{COMMONS}File:{_q(f.replace(" ", "_"), safe="")}" target="_blank" rel="noopener">Wikimedia Commons</a></span></figcaption></figure>')
 
@@ -2283,7 +2283,7 @@ def lit_fig(pic, cls=""):
         return photo_fig(None, cls, pic)
     f, by, lic, licu, cen, ccy, w, h = pic
     src_ = photo_url(f.replace(" ", "_") if f not in LOCAL_PHOTOS and f.replace(" ", "_") in LOCAL_PHOTOS else f)
-    return (f'<figure class="photo {cls}"><img src="{src_}" width="{w}" height="{h}" alt="{e(cen)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').remove()">'
+    return (f'<figure class="photo {cls}"><img src="{src_}" width="{w}" height="{h}" alt="{e(cen + "‖" + ccy)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.closest(\'figure\').remove()">'
             f'<figcaption>{bi(cen, ccy)} · {bi("Picture", "Llun")}: {e(by)}, <a href="{e(licu)}" target="_blank" rel="noopener license">{e(lic)}</a>, '
             f'<a href="{COMMONS}File:{_q(f, safe="")}" target="_blank" rel="noopener">Wikimedia Commons</a></figcaption></figure>')
 
