@@ -476,7 +476,7 @@ def main():
         today = datetime.date.fromisoformat(sys.argv[1])
     subject, preview, doc = build(today)
     key, lst, sender = (os.environ.get(k, "").strip() for k in ("BREVO_API_KEY", "BREVO_LIST_ID", "BREVO_SENDER"))
-    test_to = os.environ.get("TEST_TO", "").strip()   # set by the workflow's "Send a test" box: one address, never the list
+    test_to = os.environ.get("TEST_TO", "").strip().lower()   # the workflow's "Send a test" box: one address, never the list (Brevo keeps contacts in small letters and refuses a test to an address with capitals)
     if not (key and lst and sender):
         out = os.path.join(ROOT, "email-preview.html")
         open(out, "w", encoding="utf-8").write(doc)
