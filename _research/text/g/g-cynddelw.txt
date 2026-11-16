@@ -1,0 +1,12 @@
+=== ENGLISH WIKIPEDIA: Cynddelw_Brydydd_Mawr
+Cynddelw Brydydd Mawr ap Trahaearn (Welsh pronunciation: [ˈkənðɛlu ˈbrədɨ̞ð 'mau̯r ap tra'heɨ̯.arn], fl. c. 1155 – 1195) was the court poet of Owain Cyfeiliog, Madog ap Maredudd, Owain Gwynedd, Hywel ab Owain Gwynedd, Rhys ap Gruffudd, and Llywelyn ab Iorwerth. He was the most prominent Welsh poet of the 12th century, noted for his archaising and bombastic style and proud conservatism. He was also likely the teacher of Prydydd y Moch, one of the most important Welsh poets of the thirteenth century.
+
+== Life ==
+Cynddelw's date of birth is unknown, but a pair of lines in his marwysgafn (death-bed poem) may refer to the name of his home parish:
+
+As Cynddelw began his career in Powys, this suggests he was born in Llanfihangel-yng-Ngwynfa, then a part of the cantref of Mechain in the Kingdom of Powys.
+
+== Works cited ==
+Jones, Nerys Ann; Parry Owen, Ann, eds. (1991). Gwaith Cynddelw Brydydd Mawr (in Welsh). Vol. 1. Cardiff: University of Wales Press. ISBN 9780708310861.
+
+=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Cynddelw_Brydydd_Mawr saved
