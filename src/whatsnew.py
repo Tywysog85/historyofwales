@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Courts and castles of the princes, part two", "Llysoedd a chestyll y tywysogion, rhan dau",
+     "Fuller pages for nine more places of the princes: Garth Celyn, where Llywelyn gave his answer of 1282, Llys Rhosyr, Dolwyddelan, Criccieth, Dolforwyn, Dryslwyn, Carreg Cennen, Ewloe and Dinas Brân, home of the story of Myfanwy.",
+     "Tudalennau llawnach i naw lle arall o oes y tywysogion: Garth Celyn, lle rhoddodd Llywelyn ei ateb yn 1282, Llys Rhosyr, Dolwyddelan, Cricieth, Dolforwyn, Dryslwyn, Carreg Cennen, Ewloe a Dinas Brân, cartref hanes Myfanwy.",
+     "place-garthcelyn.html"),
     ("2026-11-16", "Castles and abbeys of the princes, part one", "Cestyll ac abatai’r tywysogion, rhan un",
      "Fuller pages for nine places of the Age of the Princes, from Cardigan, where the Lord Rhys held the first eisteddfod, and Cilmeri, where Llywelyn fell, to Strata Florida, Dinefwr, Dolbadarn, Castell y Bere, Chepstow, Tintern and Caerphilly.",
      "Tudalennau llawnach i naw lle o Oes y Tywysogion, o Aberteifi, lle cynhaliodd yr Arglwydd Rhys yr eisteddfod gyntaf, a Chilmeri, lle syrthiodd Llywelyn, i Ystrad Fflur, Dinefwr, Dolbadarn, Castell y Bere, Cas-gwent, Tyndyrn a Chaerffili.",
