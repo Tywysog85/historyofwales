@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Places of the Age of Revival", "Lleoedd Oes y Diwygiad",
+     "Fuller pages on eight places of the 18th-century revival: Llanddowror of Griffith Jones’s circulating schools, Trefeca, Llangeitho and Pantycelyn of the Methodist revival, Bala of Thomas Charles and Mary Jones, Iolo Morganwg’s Trefflemin, Carregwastad, where the French landed in 1797, and Mynydd Parys, the copper mountain, with sources.",
+     "Tudalennau llawnach ar wyth lle o ddiwygiad y 18fed ganrif: Llanddowror ysgolion cylchynol Griffith Jones, Trefeca, Llangeitho a Phantycelyn y diwygiad Methodistaidd, y Bala Thomas Charles a Mary Jones, Trefflemin Iolo Morganwg, Carregwastad, lle glaniodd y Ffrancod yn 1797, a Mynydd Parys, mynydd y copr, gyda ffynonellau.",
+     "place-llanddowror.html"),
     ("2026-11-16", "Places of the Tudor age", "Lleoedd oes y Tuduriaid",
      "Fuller pages on nine places of the Tudor age: Penmynydd, home of the Tudors, Mill Bay near Dale, where Harri Tudur landed in 1485, Raglan, Tŷ Mawr Wybrnant and Llanrhaeadr-ym-Mochnant of William Morgan’s Bible, Llanfaches of the first Independent church in Wales, Plas Mawr, St Fagans and Erddig, with sources.",
      "Tudalennau llawnach ar naw lle o oes y Tuduriaid: Penmynydd, cartref y Tuduriaid, Mill Bay ger Dale, lle glaniodd Harri Tudur yn 1485, Rhaglan, Tŷ Mawr Wybrnant a Llanrhaeadr-ym-Mochnant Beibl William Morgan, Llanfaches yr eglwys Annibynnol gyntaf yng Nghymru, Plas Mawr, Sain Ffagan ac Erddig, gyda ffynonellau.",
