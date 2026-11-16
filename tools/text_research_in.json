@@ -155,6 +155,12 @@
    "raw": [
     "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Tysilio"
    ]
+  },
+  {
+   "key": "p-rees",
+   "raw": [
+    "https://archive.org/download/livesofthecambro00reesuoft/livesofthecambro00reesuoft_djvu.txt"
+   ]
   }
  ],
  "wiki_chars": 7000,
