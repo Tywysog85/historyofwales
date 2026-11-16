@@ -1,5 +1,0 @@
-=== RAW: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Iolo_Manuscripts saved
-
-=== RAW: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Poems,_Lyrical_and_Pastoral saved
-
-=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Iolo_Morganwg saved

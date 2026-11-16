@@ -1,3 +1,0 @@
-=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Chwedleu_Seith_Doethon_Rufein saved
-
-=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Saith_Doethion_Rhufain saved

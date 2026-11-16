@@ -1,3 +1,0 @@
-=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Braint_Teilo saved
-
-=== RAW: https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Book_of_Llandaff saved

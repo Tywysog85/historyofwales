@@ -1,1 +1,0 @@
-{"batchcomplete":"","query":{"normalized":[{"from":"Poems,_Lyrical_and_Pastoral","to":"Poems, Lyrical and Pastoral"}],"pages":{"-1":{"ns":0,"title":"Poems, Lyrical and Pastoral","missing":""}}}}
