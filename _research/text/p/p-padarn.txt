@@ -1,0 +1,4 @@
+=== ENGLISH WIKIPEDIA: Paternus_of_Wales
+
+
+=== RAW: https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Padarn saved

@@ -1,0 +1,1 @@
+{"batchcomplete":true,"query":{"pages":[{"pageid":28196,"ns":0,"title":"Brynach","extract":"Gallai Brynach gyfeirio at un o sawl person:\n\nBrynach Wyddel, sant a gysylltir â Brycheiniog yn bennaf\nJ. Brynach Davies, llenor a newyddiadurwr"}]}}
