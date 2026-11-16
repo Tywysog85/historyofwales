@@ -74,6 +74,7 @@ jobs:
           if [ -n "$url" ]; then echo "::notice title=Quiz leaderboard::Up at $url"
           else echo "::warning title=Quiz leaderboard not up::$(tail -n 25 "$log" 2>/dev/null | tr -d '\r' | sed 's/%/%25/g' | awk '{printf "%s%%0A", $0}')"; fi
           echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "acc=$acc" >> "$GITHUB_OUTPUT"
       # The long reads and pages read aloud stay on the repository's releases (made by .github/workflows/listen.yml),
       # not in the site, which GitHub Pages limits to 1 GB. The Worker above sends them on as audio/mp4
       # (worker/src/listen.js). If it cannot, the player falls back to the releases' own addresses (src/listen.py).
@@ -127,6 +128,16 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
+      # The same site on Cloudflare Pages (SKILLS.md, "Cloudflare Pages"): it sends only the files that changed, and
+      # _headers (src/static/_headers) lets browsers keep pictures for 30 days. Its run summary lists what the main
+      # addresses answered.
+      - name: Put the site on Cloudflare Pages
+        if: env.CF_TOKEN != '' && github.ref == 'refs/heads/main'
+        continue-on-error: true
+        run: tools/cloudflare_pages.sh main
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ steps.lb.outputs.acc }}
       # Last in the build, so it is at the end of the log: what happened to the quiz leaderboard
       - name: Quiz leaderboard report
         if: env.CF_TOKEN != ''
