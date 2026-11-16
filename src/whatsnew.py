@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Every old Welsh text, in one place", "Pob hen destun Cymraeg, mewn un lle",
+     "A new page names every early Welsh text and every single poem of the Books of Aneirin and Taliesin, the Black Book and the Red Book, and 33 texts have pages of their own for the first time: the englyn on Padarn’s staff, the stanzas of the months, Arthur and Caledfwlch, King March’s ears, the Welsh tales of Walter Map, and the tales the people of Eryri told Edward Lhuyd.",
+     "Mae tudalen newydd yn enwi pob testun Cymraeg cynnar a phob cerdd unigol yn Llyfrau Aneirin a Thaliesin, y Llyfr Du a’r Llyfr Coch, ac mae gan 33 o destunau eu tudalennau eu hunain am y tro cyntaf: englyn ffon Padarn, englynion y misoedd, Arthur a Chaledfwlch, clustiau March, chwedlau Cymreig Walter Map, a’r straeon a adroddodd pobl Eryri wrth Edward Lhuyd.",
+     "texts.html"),
     ("2026-11-16", "Age of Saints, told in full", "Oes y Saint, yn llawn",
      "Every Age of Saints page on the timeline is now a three-minute read: Melangell and the hares of Pennant, the eighth-century reliquary of Gwenfrewi, Cadwallon and Penda in Northumbria, Cadwaladr in the Glyndŵr letter of 1401, the four faces of the Tywyn stone, the Easter of the Britons, and how Offa’s Dyke was laid out with the Welsh kings.",
      "Mae pob tudalen o Oes y Saint ar y llinell amser yn ddarlleniad tri munud bellach: Melangell ac ysgyfarnogod Pennant, creirfa Gwenfrewi o’r wythfed ganrif, Cadwallon a Phenda yn Northumbria, Cadwaladr yn llythyr Glyndŵr yn 1401, pedwar wyneb carreg Tywyn, Pasg y Brythoniaid, a sut y gosodwyd Clawdd Offa gyda brenhinoedd Cymru.",
