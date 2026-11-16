@@ -7,6 +7,7 @@
  "sample": null,
  "pages": [
   "event-*",
+  "person-*",
   "legend-*",
   "place-*",
   "town-*",
