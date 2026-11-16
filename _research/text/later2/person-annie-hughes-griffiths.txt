@@ -1,5 +1,0 @@
-=== PAGE: https://en.wikipedia.org/wiki/Annie_Hughes_Griffiths FAILED HTTP Error 404: Not Found
-
-=== PAGE: https://cy.wikipedia.org/wiki/Annie_Hughes_Griffiths FAILED HTTP Error 404: Not Found
-
-=== PAGE: https://biography.wales/article/s2-GRIF-HUG-1873 FAILED HTTP Error 404: Not Found

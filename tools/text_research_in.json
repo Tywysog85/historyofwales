@@ -1,60 +1,8 @@
 {
- "branch": "claude/project-thread-qgws5g",
- "out": "_research/text/later2",
+ "branch": "",
+ "out": "_research/text/next",
  "wiki_chars": 9000,
  "page_chars": 9000,
  "cy_chars": 2500,
- "items": [
-  {
-   "key": "person:lewsyn-yr-heliwr",
-   "urls": [
-    "https://cy.wikipedia.org/wiki/Lewsyn_yr_Heliwr",
-    "https://en.wikipedia.org/wiki/Lewis_Lewis_(Lewsyn_yr_Heliwr)",
-    "https://en.wikipedia.org/wiki/Merthyr_Rising",
-    "https://biography.wales/article/s-LEWI-LEW-1793"
-   ]
-  },
-  {
-   "key": "person:hugh-owen",
-   "urls": [
-    "https://en.wikipedia.org/wiki/Hugh_Owen_(educationalist)",
-    "https://en.wikipedia.org/wiki/Hugh_Owen_(educationist)",
-    "https://cy.wikipedia.org/wiki/Hugh_Owen_(addysgwr)",
-    "https://biography.wales/article/s-OWEN-HUG-1804"
-   ]
-  },
-  {
-   "key": "person:llwyd-ap-iwan",
-   "urls": [
-    "https://cy.wikipedia.org/wiki/Llwyd_ap_Iwan",
-    "https://en.wikipedia.org/wiki/Llwyd_ap_Iwan",
-    "https://es.wikipedia.org/wiki/Llwyd_ap_Iwan"
-   ]
-  },
-  {
-   "key": "person:stepney-davies",
-   "urls": [
-    "https://en.wikipedia.org/wiki/Stepney_Spare_Wheel",
-    "https://en.wikipedia.org/wiki/Stepney_spare_wheel",
-    "https://cy.wikipedia.org/wiki/Olwyn_Stepney",
-    "https://en.wikipedia.org/wiki/Spare_tire"
-   ]
-  },
-  {
-   "key": "person:annie-hughes-griffiths",
-   "urls": [
-    "https://en.wikipedia.org/wiki/Annie_Hughes_Griffiths",
-    "https://cy.wikipedia.org/wiki/Annie_Hughes_Griffiths",
-    "https://biography.wales/article/s2-GRIF-HUG-1873"
-   ]
-  },
-  {
-   "key": "person:gwendoline-margaret-davies",
-   "urls": [
-    "https://en.wikipedia.org/wiki/Gwendoline_and_Margaret_Davies",
-    "https://en.wikipedia.org/wiki/Gregynog_Hall",
-    "https://cy.wikipedia.org/wiki/Gwendoline_a_Margaret_Davies"
-   ]
-  }
- ]
+ "items": []
 }
