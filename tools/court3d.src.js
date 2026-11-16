@@ -36,7 +36,7 @@ import { fireLoop } from "./firesound.js";
 import { flames } from "./flame.js";
 import { harp } from "./harp.js";
 import { pushWall } from "./pushwall.js";
-import { dragPanel } from "./panelmove.js";
+import { dragPanel, tabWhereBox } from "./panelmove.js";
 
 export function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 export const smooth = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -1020,7 +1020,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; }
     const sr = AC.sampleRate, nb = AC.createBuffer(1, sr * 4, sr), d = nb.getChannelData(0);
     let b0 = 0, b1 = 0, b2 = 0; for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; b0 = .99765 * b0 + w * .099; b1 = .963 * b1 + w * .2965; b2 = .57 * b2 + w * 1.0527; d[i] = (b0 + b1 + b2 + w * .1848) * .2; }
-    const master = AC.createGain(); master.gain.value = .65; master.connect(AC.destination);
+    const master = AC.createGain(); master.gain.value = .585;   // Ifan, 16 Nov: 10% quieter again master.connect(AC.destination);
     const loop = (f, q, type = "bandpass") => { const s = AC.createBufferSource(); s.buffer = nb; s.loop = true; s.playbackRate.value = .5 + Math.random() * .1; const fl2 = AC.createBiquadFilter(); fl2.type = type; fl2.frequency.value = f; fl2.Q.value = q; const g = AC.createGain(); g.gain.value = 0; s.connect(fl2); fl2.connect(g); g.connect(master); s.start(); return { g, f: fl2 }; };
     // the hall's talk: noise shaped by the rise and fall of many voices; a stream where there is water near
     snd = { wind: loop(500, .6), sea: loop(260, .4, "lowpass"), rumble: loop(180, .7, "lowpass"), talk: [loop(420, 1.4), loop(950, 1.6)], brook: loop(2400, .5), fire: fireLoop(AC, master, new URL("court/fire.mp3", import.meta.url).href), harpM: harp(AC, master), master, crackT: 0, harpT: 2, note: 0, birdT: 3, talkT: 0, larkT: 3, larkOn: 0, callT: 5, bleatT: 5, barkT: 6, songT: 4 };
@@ -1152,7 +1152,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     const k = b.dataset.k;
     if (k === "tour" || k === "next") goStop(cur + 1);
     else if (k === "prev") goStop(cur - 1);
-    else if (k === "hide") { mini = true; panel.hidden = true; tab.hidden = cur < 0; dismissed = cur; tab.focus({ preventScroll: true }); }
+    else if (k === "hide") { mini = true; tabWhereBox(panel, tab, host); panel.hidden = true; tab.hidden = cur < 0; dismissed = cur; tab.focus({ preventScroll: true }); }
     else if (k === "show") { mini = false; tab.hidden = true; panel.hidden = false; panel.querySelector("h2").focus({ preventScroll: true }); }
     else if (k === "snd") { soundOn = !soundOn; setSnd(); if (soundOn) { if (!AC) startSound(); else AC.resume(); } else if (AC) AC.suspend(); }
     else if (k === "fs") { const fs = document.fullscreenElement; if (fs) document.exitFullscreen(); else if (host.requestFullscreen) host.requestFullscreen().catch(() => {}); }
