@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "The Lord Rhys, Gwenllian and Madog in full",
+     "Yr Arglwydd Rhys, Gwenllian a Madog yn llawn",
+     "Fuller pages for eleven people of the Age of the Princes: the Lord Rhys and his first eisteddfod, Gwenllian of Kidwelly, Nest, Prince Madog, Madog ap Maredudd of Powys, Hywel ab Owain the poet-king, the poets Meilyr and Cynddelw, and the writers Caradog of Llancarfan and Walter Map.",
+     "Tudalennau llawnach i un ar ddeg o bobl Oes y Tywysogion: yr Arglwydd Rhys a’i eisteddfod gyntaf, Gwenllian o Gydweli, Nest, y Tywysog Madog, Madog ap Maredudd o Bowys, Hywel ab Owain y bardd-frenin, y beirdd Meilyr a Chynddelw, a’r awduron Caradog o Lancarfan a Walter Map.",
+     "person-yr-arglwydd-rhys.html"),
     ("2026-11-15", "The kings of Wales in full: Cyngen, Idwal Foel, Bleddyn ap Cynfyn and Rhys ap Tewdwr",
      "Brenhinoedd Cymru yn llawn: Cyngen, Idwal Foel, Bleddyn ap Cynfyn a Rhys ap Tewdwr",
      "Fuller pages for fourteen people of the Age of Kings, from Elisedd of Powys and Bishop Elfoddw to Morgan Hen, Sulien of Llanbadarn, Iestyn ap Gwrgant and Rhys ap Tewdwr, last king of Deheubarth.",
