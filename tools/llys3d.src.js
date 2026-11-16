@@ -20,6 +20,8 @@ import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js
 import { Sky } from "three/examples/jsm/objects/Sky.js";
 import { Tree } from "./vendor/ez-tree/tree.js";
 import { folk } from "./folk/folk3d.js";
+import { softlight } from "./softlight.js";
+import { fireLoop } from "./firesound.js";
 
 // where you stand [x, z] and where you look [x, y, z] at each stop (ids match STOPS in src/llys.py)
 const STOPS = {
@@ -1262,7 +1264,7 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     return t > 0 && t < 1 && u >= 0 && u <= 1 && ht > .1;
   });
 
-  // ---------- sound: made in the browser (wind, the sea, the fire, the pencerdd's harp) ----------
+  // ---------- sound: made in the browser, but for the fire, which is recorded (wind, the sea, the fire, the pencerdd's harp) ----------
   let AC = null, snd = null, soundOn = true;
   function startSound() {
     if (AC) { if (soundOn && AC.state === "suspended") AC.resume(); return; }
@@ -1270,11 +1272,11 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; }
     const sr = AC.sampleRate, nb = AC.createBuffer(1, sr * 4, sr), d = nb.getChannelData(0);
     let b0 = 0, b1 = 0, b2 = 0; for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; b0 = .99765 * b0 + w * .099; b1 = .963 * b1 + w * .2965; b2 = .57 * b2 + w * 1.0527; d[i] = (b0 + b1 + b2 + w * .1848) * .2; }
-    const master = AC.createGain(); master.gain.value = .9; master.connect(AC.destination);
+    const master = AC.createGain(); master.gain.value = .81; master.connect(AC.destination);
     const loop = (f, q, type = "bandpass") => { const s = AC.createBufferSource(); s.buffer = nb; s.loop = true; s.playbackRate.value = .5 + Math.random() * .1; const fl2 = AC.createBiquadFilter(); fl2.type = type; fl2.frequency.value = f; fl2.Q.value = q; const g = AC.createGain(); g.gain.value = 0; s.connect(fl2); fl2.connect(g); g.connect(master); s.start(); return { g, f: fl2 }; };
     const wind = loop(500, .6), sea = loop(260, .4, "lowpass"), rumble = loop(180, .7, "lowpass");
     const talk = [loop(420, 1.4), loop(950, 1.6)];   // the hall's talk: noise shaped by the rise and fall of many voices
-    snd = { wind, sea, rumble, master, talk, crackT: 0, harpT: 2, note: 0, talkT: 0, larkT: 3, larkOn: 0, gullT: 4, bleatT: 5, barkT: 6 };
+    snd = { wind, sea, rumble, fire: fireLoop(AC, master, url("court/fire.mp3")), master, talk, crackT: 0, harpT: 2, note: 0, talkT: 0, larkT: 3, larkOn: 0, gullT: 4, bleatT: 5, barkT: 6 };
   }
   function crackle(vol) {
     const len = .02 + Math.random() * .05, b = AC.createBuffer(1, Math.ceil(AC.sampleRate * len), AC.sampleRate), d = b.getChannelData(0);
@@ -1316,8 +1318,10 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     snd.wind.g.gain.setTargetAtTime((1 - ind * .8) * (.32 + .18 * Math.sin(t * .23) + .1 * Math.sin(t * .71)), t, .4);
     snd.wind.f.frequency.setTargetAtTime(380 + 160 * Math.sin(t * .17), t, .5);
     snd.sea.g.gain.setTargetAtTime((1 - ind * .7) * (.25 + .15 * Math.sin(t * .45)), t, .5);
-    snd.rumble.g.gain.setTargetAtTime(fireV * .7, t, .3);
-    snd.crackT -= dt; if (snd.crackT < 0 && fireV > .02) { crackle(fireV); snd.crackT = Math.random() * .22; }
+    // the fire: a recording of a real one; the made-up rumble and crackle only until it has loaded
+    const rec = snd.fire.ready; snd.fire.g.gain.setTargetAtTime(fireV * .45, t, .3);
+    snd.rumble.g.gain.setTargetAtTime(rec ? 0 : fireV * .7, t, .3);
+    snd.crackT -= dt; if (!rec && snd.crackT < 0 && fireV > .02) { crackle(fireV); snd.crackT = Math.random() * .22; }
     // the talk of the household at the tables, rising and falling
     snd.talkT -= dt; if (snd.talkT < 0) { snd.talkT = .1 + Math.random() * .16; const tv = inHall ? .3 : 0; snd.talk[0].g.gain.setTargetAtTime(tv * (.25 + Math.random() * .75), t, .05); snd.talk[1].g.gain.setTargetAtTime(tv * .45 * Math.random(), t, .04); }
     // out of doors: a skylark singing high over the fields, gulls, the sheep and the hounds
@@ -1468,7 +1472,9 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
   }
 
   // ---------- the loop ----------
-  function size() { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+  // soft shadow in the corners (ambient occlusion) on larger screens; phones keep the plain renderer
+  const soft = small ? null : softlight({ THREE, renderer, scene, camera });
+  function size() { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); if (soft) soft.size(w, h, dpr); }
   size(); new ResizeObserver(size).observe(host);
   let visible = true;
   new IntersectionObserver((en) => { visible = en[0].isIntersecting; if (visible) last = performance.now(); }).observe(host);
@@ -1481,6 +1487,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     // keep it smooth: lower the resolution if frames are slow, raise it again when there is room
     {
       if (raw > .034) { slowT += raw; fastT = 0; } else if (raw < .019) { fastT += raw; slowT = 0; }
+      if (slowT > 1.2 && soft && soft.on) { soft.off(); slowT = 0; }   // slow frames: first the soft corners go, then the resolution falls
       if (slowT > 1.2 && dpr > .6) { dpr = Math.max(.6, dpr - .15); renderer.setPixelRatio(dpr); size(); slowT = 0; }
       if (fastT > 4 && dpr < maxDpr) { dpr = Math.min(maxDpr, dpr + .1); renderer.setPixelRatio(dpr); size(); fastT = 0; }
     }
@@ -1546,13 +1553,13 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     marks.forEach((m, i) => { m.rotation.y = time * 1.4 + i; m.position.y = m.userData.y + Math.sin(time * 2 + i) * .06; m.visible = i !== cur || !!fly; });
     sound(dt);
     if ((time * 10 | 0) % 2 === 0) drawPlan();
-    renderer.render(scene, camera);
+    if (soft) soft.render(); else renderer.render(scene, camera);
   }
   host.classList.add("ready");
   camera.position.y = 0;
   canvas.focus({ preventScroll: true });
   if (soundOn) startSound();
-  const api = { dem, ground, folk: FOLK, goStop: (i, inst) => goStop(i, inst), renderer, me, view: (x, y, z, lx, ly, lz, fov) => { panel.hidden = true; me.fov = fov || 0; snapF = true; fly = null; me.x = x; me.z = z; me.hy = y; camera.position.y = y; me.yaw = look.yaw = Math.atan2(-(lx - x), -(lz - z)); me.pitch = look.pitch = Math.atan2(ly - y, Math.hypot(lx - x, lz - z)); } };
+  const api = { dem, ground, folk: FOLK, soft, goStop: (i, inst) => goStop(i, inst), renderer, me, view: (x, y, z, lx, ly, lz, fov) => { panel.hidden = true; me.fov = fov || 0; snapF = true; fly = null; me.x = x; me.z = z; me.hy = y; camera.position.y = y; me.yaw = look.yaw = Math.atan2(-(lx - x), -(lz - z)); me.pitch = look.pitch = Math.atan2(ly - y, Math.hypot(lx - x, lz - z)); } };
   requestAnimationFrame(frame); setTimeout(() => goStop(0), 300);
   window.LLYS3D = api;
   return api;

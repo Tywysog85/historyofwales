@@ -92,8 +92,8 @@ function laneDist(x, z) {
 // the bridges: [start x, z, start height, end x, z, end height, half width]
 const ax = Math.cos(SW), az = Math.sin(SW);
 const BRIDGES = [
-  [ax * 75, az * 75, .05, ax * (B_OUT - 1), az * (B_OUT - 1), B_Y + .12, 1.4],          // over the outer moat into the bailey
-  [ax * (B_IN + 1.5), az * (B_IN + 1.5), B_Y + .12, ax * (M_R - .2), az * (M_R - .2), M_TOP + .12, 1.15],   // from the bailey up to the motte
+  [ax * 75, az * 75, .05, ax * (B_OUT - 3.5), az * (B_OUT - 3.5), B_Y + .12, 1.4],          // over the outer moat, landing on the flat of the bailey inside the gate
+  [ax * (B_IN + 4.5), az * (B_IN + 4.5), B_Y + .12, ax * (M_R - .2), az * (M_R - .2), M_TOP + .12, 1.15],   // from the flat of the bailey, over the inner bank and moat, up to the motte
 ];
 function onBridge(x, z) {
   for (const [x1, z1, y1, x2, z2, y2, w] of BRIDGES) {
