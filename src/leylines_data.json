@@ -1,0 +1,1399 @@
+{
+"lines": {
+"ingli": {
+"km": 21.6,
+"maxoff": 40,
+"azimuth": 37.1,
+"ends": [
+[
+51.91492813660744,
+-4.934217531226765
+],
+[
+52.069916631786185,
+-4.744125548759873
+]
+],
+"pts": [
+{
+"sam": "PE025",
+"cadw": "Colston Burial Chamber",
+"type": "Chambered Tomb",
+"lat": 51.91499,
+"lon": -4.93435,
+"ngr": "SM 9828 2812",
+"km": 0.0,
+"off": 11
+},
+{
+"sam": "PE341",
+"cadw": "Marsh Round Barrow",
+"type": "Round Barrow",
+"lat": 51.94079,
+"lon": -4.9022,
+"ngr": "SN 0061 3090",
+"km": 3.62,
+"off": 23
+},
+{
+"sam": "PE544",
+"cadw": "Carn Briw Round Cairn",
+"type": "Round Cairn",
+"lat": 51.99797,
+"lon": -4.83265,
+"ngr": "SN 0563 3707",
+"km": 11.58,
+"off": 4
+},
+{
+"sam": "PE495",
+"cadw": "Carn Llwyd ring cairn",
+"type": "Ring Cairn",
+"lat": 52.00579,
+"lon": -4.82371,
+"ngr": "SN 0628 3791",
+"km": 12.65,
+"off": 40
+},
+{
+"sam": "PE019",
+"cadw": "Carn Ingli Round Barrows",
+"type": "Round Barrow",
+"lat": 52.00685,
+"lon": -4.82139,
+"ngr": "SN 0644 3802",
+"km": 12.84,
+"off": 16
+},
+{
+"sam": "PE161",
+"cadw": "Rock Hewn Cross 220m West of Church",
+"type": "Cross",
+"lat": 52.02524,
+"lon": -4.79857,
+"ngr": "SN 0809 4001",
+"km": 15.41,
+"off": 29
+},
+{
+"sam": "PE353",
+"cadw": "Tre-Fach Camp",
+"type": "Promontory Fort - inland",
+"lat": 52.03242,
+"lon": -4.79053,
+"ngr": "SN 0867 4078",
+"km": 16.38,
+"off": 14
+},
+{
+"sam": "PE386",
+"cadw": "Penrallt yr Esgob Cairn",
+"type": "Round Cairn",
+"lat": 52.0699,
+"lon": -4.74409,
+"ngr": "SN 1201 4483",
+"km": 21.63,
+"off": 3
+}
+]
+},
+"ridge": {
+"km": 29.7,
+"maxoff": 25,
+"azimuth": 71.7,
+"ends": [
+[
+51.889695192117344,
+-5.059726760331137
+],
+[
+51.972657631445905,
+-4.649206422325317
+]
+],
+"pts": [
+{
+"sam": "PE221",
+"cadw": "Castle Mound",
+"type": "Motte",
+"lat": 51.88987,
+"lon": -5.05982,
+"ngr": "SM 8954 2568",
+"km": 0.0,
+"off": 20
+},
+{
+"sam": "PE255",
+"cadw": "Sealyham Quarries Camp",
+"type": "Promontory Fort - inland",
+"lat": 51.90826,
+"lon": -4.96823,
+"ngr": "SM 9592 2746",
+"km": 6.63,
+"off": 8
+},
+{
+"sam": "PE025",
+"cadw": "Colston Burial Chamber",
+"type": "Chambered Tomb",
+"lat": 51.91499,
+"lon": -4.93435,
+"ngr": "SM 9828 2812",
+"km": 9.08,
+"off": 24
+},
+{
+"sam": "PE300",
+"cadw": "Foel Cwm-Cerwyn Round Cairns",
+"type": "Round Cairn",
+"lat": 51.94762,
+"lon": -4.774,
+"ngr": "SN 0945 3131",
+"km": 20.69,
+"off": 0
+},
+{
+"sam": "PE498",
+"cadw": "Carn Menyn chambered cairn",
+"type": "Chambered Tomb",
+"lat": 51.96086,
+"lon": -4.70805,
+"ngr": "SN 1403 3261",
+"km": 25.46,
+"off": 1
+},
+{
+"sam": "PE499",
+"cadw": "Carn Ferched platform cairn",
+"type": "Platform Cairn",
+"lat": 51.96468,
+"lon": -4.69025,
+"ngr": "SN 1527 3299",
+"km": 26.75,
+"off": 25
+},
+{
+"sam": "PE325",
+"cadw": "Round Barrow 270m SW of Crymych Arms",
+"type": "Round Barrow",
+"lat": 51.97255,
+"lon": -4.64915,
+"ngr": "SN 1813 3376",
+"km": 29.71,
+"off": 13
+}
+]
+},
+"coast": {
+"km": 16.0,
+"maxoff": 31,
+"azimuth": 86.2,
+"ends": [
+[
+52.00909738096466,
+-5.060514795157744
+],
+[
+52.01840106208352,
+-4.828180608014146
+]
+],
+"pts": [
+{
+"sam": "PE471",
+"cadw": "Garn Fechan Camp",
+"type": "Hillfort",
+"lat": 52.00896,
+"lon": -5.0605,
+"ngr": "SM 9005 3892",
+"km": 0.0,
+"off": 15
+},
+{
+"sam": "PE032",
+"cadw": "Garn Gilfach Burial Chamber",
+"type": "Chambered Tomb",
+"lat": 52.00983,
+"lon": -5.0483,
+"ngr": "SM 9089 3898",
+"km": 0.84,
+"off": 26
+},
+{
+"sam": "PE518",
+"cadw": "Parc Hen Standing Stone",
+"type": "Standing Stone",
+"lat": 52.01091,
+"lon": -5.01371,
+"ngr": "SM 9327 3900",
+"km": 3.22,
+"off": 11
+},
+{
+"sam": "PE033",
+"cadw": "Pen-Rhiw Burial Chamber",
+"type": "Chambered Tomb",
+"lat": 52.01185,
+"lon": -4.99989,
+"ngr": "SM 9422 3907",
+"km": 4.17,
+"off": 31
+},
+{
+"sam": "PE030",
+"cadw": "Garn Wen Burial Chambers",
+"type": "Chambered Tomb",
+"lat": 52.01167,
+"lon": -4.99093,
+"ngr": "SM 9483 3902",
+"km": 4.79,
+"off": 29
+},
+{
+"sam": "PE503",
+"cadw": "Hendre, Standing Stone 450m NNW of",
+"type": "Standing Stone",
+"lat": 52.01702,
+"lon": -4.85825,
+"ngr": "SN 0396 3925",
+"km": 13.92,
+"off": 23
+},
+{
+"sam": "PE056",
+"cadw": "Carreg Coetan Arthur Chambered Tomb",
+"type": "Chambered Tomb",
+"lat": 52.01859,
+"lon": -4.8282,
+"ngr": "SN 0603 3935",
+"km": 15.99,
+"off": 21
+}
+]
+},
+"elan": {
+"km": 28.8,
+"maxoff": 31,
+"azimuth": 102.7,
+"ends": [
+[
+52.25496575107152,
+-3.605053225211823
+],
+[
+52.197418824081645,
+-3.193755403158455
+]
+],
+"pts": [
+{
+"sam": "RD195",
+"cadw": "Rhos y Gelynnen Stone Row",
+"type": "Stone Row",
+"lat": 52.25492,
+"lon": -3.60507,
+"ngr": "SN 9053 6307",
+"km": 0.0,
+"off": 5
+},
+{
+"sam": "RD194",
+"cadw": "Rhos y Gelynnen Ring Cairn",
+"type": "Ring Cairn",
+"lat": 52.25467,
+"lon": -3.60386,
+"ngr": "SN 9061 6304",
+"km": 0.09,
+"off": 14
+},
+{
+"sam": "BR375",
+"cadw": "Nant y Gro round cairns",
+"type": "Round Cairn",
+"lat": 52.24978,
+"lon": -3.56811,
+"ngr": "SN 9304 6244",
+"km": 2.59,
+"off": 9
+},
+{
+"sam": "BR274",
+"cadw": "Crugian Bach stone circle",
+"type": "Stone Circle",
+"lat": 52.24943,
+"lon": -3.56656,
+"ngr": "SN 9315 6240",
+"km": 2.7,
+"off": 24
+},
+{
+"sam": "BR421",
+"cadw": "Recumbent Standing Stone 100m E of Crugian Bach Stone Circle",
+"type": "Standing Stone",
+"lat": 52.24966,
+"lon": -3.56508,
+"ngr": "SN 9325 6243",
+"km": 2.79,
+"off": 24
+},
+{
+"sam": "BR213",
+"cadw": "Two Round Cairns on y Gamriw",
+"type": "Cairn",
+"lat": 52.24513,
+"lon": -3.53198,
+"ngr": "SN 9550 6187",
+"km": 5.11,
+"off": 30
+},
+{
+"sam": "RD034",
+"cadw": "Gelli Hill Round Barrow",
+"type": "Round Barrow",
+"lat": 52.21542,
+"lon": -3.32028,
+"ngr": "SO 0989 5828",
+"km": 19.94,
+"off": 14
+},
+{
+"sam": "RD069",
+"cadw": "Bryn y Maen Alignment (Four Stones)",
+"type": "Stone Alignment",
+"lat": 52.20311,
+"lon": -3.23596,
+"ngr": "SO 1563 5681",
+"km": 25.86,
+"off": 31
+},
+{
+"sam": "RD109",
+"cadw": "Bryn y Maen Round Barrow",
+"type": "Round Barrow",
+"lat": 52.20351,
+"lon": -3.23544,
+"ngr": "SO 1566 5686",
+"km": 25.89,
+"off": 20
+},
+{
+"sam": "RD242",
+"cadw": "Gilwern Brook round barrow",
+"type": "Round Barrow",
+"lat": 52.19738,
+"lon": -3.19377,
+"ngr": "SO 1850 5613",
+"km": 28.82,
+"off": 4
+}
+]
+},
+"pumlumon": {
+"km": 20.8,
+"maxoff": 36,
+"azimuth": 240.6,
+"ends": [
+[
+52.510812025047585,
+-3.654994205769685
+],
+[
+52.41893316328555,
+-3.9213300368672375
+]
+],
+"pts": [
+{
+"sam": "MG171",
+"cadw": "Barrow Group W of Staylittle",
+"type": "Round Barrow",
+"lat": 52.51084,
+"lon": -3.65502,
+"ngr": "SN 8777 9161",
+"km": 0.0,
+"off": 4
+},
+{
+"sam": "CD037",
+"cadw": "Central Cairn on Pen Plynlimon-Fawr",
+"type": "Round Cairn",
+"lat": 52.46694,
+"lon": -3.78306,
+"ngr": "SN 7896 8693",
+"km": 9.97,
+"off": 18
+},
+{
+"sam": "CD150",
+"cadw": "Southernmost Cairn on Pen Plynlimon-Fawr",
+"type": "Round Cairn",
+"lat": 52.46625,
+"lon": -3.78344,
+"ngr": "SN 7894 8686",
+"km": 10.03,
+"off": 36
+},
+{
+"sam": "CD043",
+"cadw": "Cairn 400m N of Lle'r Neuaddau",
+"type": "Round Cairn",
+"lat": 52.45158,
+"lon": -3.82743,
+"ngr": "SN 7591 8530",
+"km": 13.44,
+"off": 14
+},
+{
+"sam": "CD231",
+"cadw": "Buwch a'r Llo Standing Stones",
+"type": "Standing Stone",
+"lat": 52.43306,
+"lon": -3.88074,
+"ngr": "SN 7223 8333",
+"km": 17.61,
+"off": 6
+},
+{
+"sam": "CD065",
+"cadw": "Carn Dol-Gau",
+"type": "Round Cairn",
+"lat": 52.4267,
+"lon": -3.89894,
+"ngr": "SN 7097 8266",
+"km": 19.03,
+"off": 1
+},
+{
+"sam": "CD056",
+"cadw": "Castell S of Goginan-Fach",
+"type": "Hillfort",
+"lat": 52.41889,
+"lon": -3.92129,
+"ngr": "SN 6943 8183",
+"km": 20.79,
+"off": 6
+}
+]
+},
+"mon": {
+"km": 25.3,
+"maxoff": 30,
+"azimuth": 72.9,
+"ends": [
+[
+53.17777371346148,
+-4.253380281115327
+],
+[
+53.24424303323967,
+-3.891216878265004
+]
+],
+"pts": [
+{
+"sam": "AN054",
+"cadw": "Old Parish Church, Llanidan",
+"type": "Church",
+"lat": 53.17789,
+"lon": -4.25344,
+"ngr": "SH 4949 6690",
+"km": 0.0,
+"off": 14
+},
+{
+"sam": "CN344",
+"cadw": "Cras, cairn to N of",
+"type": "Round Cairn",
+"lat": 53.22101,
+"lon": -4.0178,
+"ngr": "SH 6537 7122",
+"km": 16.46,
+"off": 16
+},
+{
+"sam": "CN345",
+"cadw": "Cras, ring cairn to N of",
+"type": "Ring Cairn",
+"lat": 53.22126,
+"lon": -4.01701,
+"ngr": "SH 6543 7125",
+"km": 16.52,
+"off": 5
+},
+{
+"sam": "CN342",
+"cadw": "Foel Dduarth, cairn to NE of",
+"type": "Round Cairn",
+"lat": 53.22893,
+"lon": -3.97382,
+"ngr": "SH 6833 7202",
+"km": 19.53,
+"off": 28
+},
+{
+"sam": "CN354",
+"cadw": "Cefn Maen Amor cairn",
+"type": "Round Cairn",
+"lat": 53.24438,
+"lon": -3.89202,
+"ngr": "SH 7384 7359",
+"km": 25.25,
+"off": 30
+},
+{
+"sam": "CN355",
+"cadw": "Cefn Maen Amor stone circle",
+"type": "Stone Circle",
+"lat": 53.2443,
+"lon": -3.89161,
+"ngr": "SH 7387 7358",
+"km": 25.27,
+"off": 14
+},
+{
+"sam": "CN126",
+"cadw": "Maen Penddu",
+"type": "Standing Stone",
+"lat": 53.24417,
+"lon": -3.89118,
+"ngr": "SH 7389 7357",
+"km": 25.3,
+"off": 8
+}
+]
+},
+"hay": {
+"km": 28.9,
+"maxoff": 31,
+"azimuth": 200.0,
+"ends": [
+[
+52.07264053706653,
+-3.1297885210667515
+],
+[
+51.827990493701954,
+-3.273326862773383
+]
+],
+"pts": [
+{
+"sam": "BR077",
+"cadw": "Castle Mound near Swan Hotel",
+"type": "Motte",
+"lat": 52.07267,
+"lon": -3.12992,
+"ngr": "SO 2265 4219",
+"km": 0.0,
+"off": 10
+},
+{
+"sam": "BR059",
+"cadw": "Mynydd Llangorse Cairn",
+"type": "Round Cairn",
+"lat": 51.92739,
+"lon": -3.21473,
+"ngr": "SO 1656 2612",
+"km": 17.18,
+"off": 31
+},
+{
+"sam": "BR125",
+"cadw": "Cefn Moel Round Barrows",
+"type": "Round Cairn",
+"lat": 51.90551,
+"lon": -3.22806,
+"ngr": "SO 1561 2370",
+"km": 19.78,
+"off": 2
+},
+{
+"sam": "BR271",
+"cadw": "Bwlch Enclosure",
+"type": "Enclosure - Defensive",
+"lat": 51.89394,
+"lon": -3.23482,
+"ngr": "SO 1512 2243",
+"km": 21.15,
+"off": 2
+},
+{
+"sam": "BR354",
+"cadw": "Carreg Wen Fawr y Rugos cairn cemetery",
+"type": "Cairn Cemetery",
+"lat": 51.84919,
+"lon": -3.26126,
+"ngr": "SO 1321 1748",
+"km": 26.45,
+"off": 20
+},
+{
+"sam": "BR355",
+"cadw": "Carn Caws round cairn",
+"type": "Round Cairn",
+"lat": 51.84278,
+"lon": -3.26471,
+"ngr": "SO 1296 1677",
+"km": 27.2,
+"off": 1
+},
+{
+"sam": "BR322",
+"cadw": "Garn Fawr round cairn",
+"type": "Round Cairn",
+"lat": 51.82798,
+"lon": -3.27328,
+"ngr": "SO 1234 1514",
+"km": 28.95,
+"off": 3
+}
+]
+},
+"four": {
+"km": 10.2,
+"maxoff": 13,
+"azimuth": 245.3,
+"ends": [
+[
+52.24147575245047,
+-3.10112933281687
+],
+[
+52.20321473417124,
+-3.236038900208718
+]
+],
+"pts": [
+{
+"sam": "RD064",
+"cadw": "Standing Stone 400m ENE of Four Stones",
+"type": "Standing Stone",
+"lat": 52.24141,
+"lon": -3.10108,
+"ngr": "SO 2491 6092",
+"km": 0.0,
+"off": 8
+},
+{
+"sam": "RD004",
+"cadw": "The Four Stones",
+"type": "Stone Setting",
+"lat": 52.2402,
+"lon": -3.10593,
+"ngr": "SO 2458 6080",
+"km": 0.36,
+"off": 8
+},
+{
+"sam": "RD069",
+"cadw": "Bryn y Maen Alignment (Four Stones)",
+"type": "Stone Alignment",
+"lat": 52.20311,
+"lon": -3.23596,
+"ngr": "SO 1563 5681",
+"km": 10.15,
+"off": 13
+},
+{
+"sam": "RD109",
+"cadw": "Bryn y Maen Round Barrow",
+"type": "Round Barrow",
+"lat": 52.20351,
+"lon": -3.23544,
+"ngr": "SO 1566 5686",
+"km": 10.1,
+"off": 13
+}
+]
+}
+},
+"maps": {
+"ingli": {
+"line": "ingli",
+"w": 1224,
+"h": 1500,
+"pts": [
+[
+183.0,
+1317.7
+],
+[
+328.0,
+1128.9
+],
+[
+641.8,
+710.2
+],
+[
+682.1,
+652.9
+],
+[
+692.6,
+645.2
+],
+[
+795.5,
+510.4
+],
+[
+831.8,
+457.7
+],
+[
+1041.3,
+182.8
+]
+],
+"ends": [
+[
+183.6,
+1318.1
+],
+[
+1041.1,
+182.7
+]
+],
+"also": [],
+"mpp": 15.22
+},
+"ridge": {
+"line": "ridge",
+"w": 1500,
+"h": 717,
+"pts": [
+[
+168.9,
+548.6
+],
+[
+428.2,
+464.3
+],
+[
+524.1,
+433.4
+],
+[
+978.2,
+283.5
+],
+[
+1164.9,
+222.7
+],
+[
+1215.3,
+205.1
+],
+[
+1331.7,
+169.0
+]
+],
+"ends": [
+[
+169.1,
+549.4
+],
+[
+1331.5,
+168.5
+]
+],
+"also": [],
+"mpp": 24.26
+},
+"coast": {
+"line": "coast",
+"w": 1500,
+"h": 630,
+"pts": [
+[
+185.6,
+353.0
+],
+[
+244.9,
+346.2
+],
+[
+413.0,
+337.6
+],
+[
+480.1,
+330.2
+],
+[
+523.7,
+331.6
+],
+[
+1168.5,
+289.4
+],
+[
+1314.5,
+277.0
+]
+],
+"ends": [
+[
+185.5,
+351.9
+],
+[
+1314.6,
+278.5
+]
+],
+"also": [],
+"mpp": 14.1
+},
+"elan": {
+"line": "elan",
+"w": 1500,
+"h": 630,
+"pts": [
+[
+168.9,
+182.5
+],
+[
+172.3,
+183.6
+],
+[
+273.3,
+206.2
+],
+[
+277.7,
+207.8
+],
+[
+281.9,
+206.8
+],
+[
+375.5,
+227.7
+],
+[
+973.9,
+364.8
+],
+[
+1212.3,
+421.6
+],
+[
+1213.8,
+419.7
+],
+[
+1331.6,
+448.0
+]
+],
+"ends": [
+[
+168.9,
+182.2
+],
+[
+1331.6,
+447.8
+]
+],
+"also": [],
+"mpp": 24.11
+},
+"pumlumon": {
+"line": "pumlumon",
+"w": 1500,
+"h": 1006,
+"pts": [
+[
+1319.4,
+180.9
+],
+[
+772.1,
+489.1
+],
+[
+770.4,
+494.0
+],
+[
+582.4,
+596.9
+],
+[
+354.5,
+726.8
+],
+[
+276.7,
+771.4
+],
+[
+181.1,
+826.1
+]
+],
+"ends": [
+[
+1319.6,
+181.1
+],
+[
+181.0,
+825.8
+]
+],
+"also": [],
+"mpp": 15.85
+},
+"mon": {
+"line": "mon",
+"w": 1500,
+"h": 698,
+"pts": [
+[
+172.0,
+526.5
+],
+[
+924.3,
+296.7
+],
+[
+926.9,
+295.3
+],
+[
+1064.8,
+254.4
+],
+[
+1325.9,
+172.0
+],
+[
+1327.2,
+172.4
+],
+[
+1328.6,
+173.1
+]
+],
+"ends": [
+[
+172.2,
+527.1
+],
+[
+1328.5,
+172.7
+]
+],
+"also": [],
+"mpp": 20.9
+},
+"hay": {
+"line": "hay",
+"w": 758,
+"h": 1500,
+"pts": [
+[
+588.8,
+169.6
+],
+[
+340.8,
+859.7
+],
+[
+301.8,
+963.4
+],
+[
+282.0,
+1018.2
+],
+[
+204.7,
+1230.2
+],
+[
+194.6,
+1260.5
+],
+[
+169.6,
+1330.6
+]
+],
+"ends": [
+[
+589.2,
+169.7
+],
+[
+169.4,
+1330.5
+]
+],
+"also": [],
+"mpp": 23.4
+},
+"ingli-near": {
+"line": "ingli",
+"w": 1300,
+"h": 1018,
+"pts": [
+[
+-1818.1,
+3765.7
+],
+[
+-1195.8,
+2955.8
+],
+[
+150.4,
+1159.3
+],
+[
+323.5,
+913.5
+],
+[
+368.4,
+880.1
+],
+[
+810.1,
+301.8
+],
+[
+965.7,
+75.9
+],
+[
+1864.6,
+-1103.8
+]
+],
+"ends": [
+[
+-1815.5,
+3767.6
+],
+[
+1863.9,
+-1104.3
+]
+],
+"also": [],
+"mpp": 3.55
+},
+"ridge-near": {
+"line": "ridge",
+"w": 1291,
+"h": 612,
+"pts": [
+[
+-3212.2,
+1550.5
+],
+[
+-2145.1,
+1203.2
+],
+[
+-1750.3,
+1076.1
+],
+[
+117.9,
+459.6
+],
+[
+886.2,
+209.3
+],
+[
+1093.6,
+137.1
+],
+[
+1572.5,
+-11.8
+]
+],
+"ends": [
+[
+-3211.1,
+1553.8
+],
+[
+1571.8,
+-13.8
+]
+],
+"also": [],
+"mpp": 5.9
+},
+"elan-near": {
+"line": "elan",
+"w": 1300,
+"h": 603,
+"pts": [
+[
+77.2,
+204.3
+],
+[
+96.4,
+210.8
+],
+[
+661.9,
+337.1
+],
+[
+686.4,
+346.2
+],
+[
+709.8,
+340.2
+],
+[
+1233.4,
+457.3
+],
+[
+4582.2,
+1224.6
+],
+[
+5916.0,
+1542.3
+],
+[
+5924.2,
+1532.0
+],
+[
+6583.3,
+1690.2
+]
+],
+"ends": [
+[
+77.5,
+203.1
+],
+[
+6583.6,
+1689.2
+]
+],
+"also": [],
+"mpp": 4.31
+},
+"pumlumon-near": {
+"line": "pumlumon",
+"w": 1300,
+"h": 750,
+"pts": [
+[
+3629.9,
+-1177.7
+],
+[
+1458.2,
+45.1
+],
+[
+1451.7,
+64.3
+],
+[
+705.6,
+472.7
+],
+[
+-198.6,
+988.0
+],
+[
+-507.3,
+1164.9
+],
+[
+-886.3,
+1382.1
+]
+],
+"ends": [
+[
+3630.3,
+-1176.9
+],
+[
+-887.0,
+1380.9
+]
+],
+"also": [],
+"mpp": 3.99
+},
+"mon-near": {
+"line": "mon",
+"w": 1300,
+"h": 546,
+"pts": [
+[
+-2063.9,
+1094.2
+],
+[
+-22.1,
+470.5
+],
+[
+-15.3,
+466.9
+],
+[
+358.9,
+355.8
+],
+[
+1067.7,
+132.2
+],
+[
+1071.3,
+133.3
+],
+[
+1075.0,
+135.2
+]
+],
+"ends": [
+[
+-2063.4,
+1095.9
+],
+[
+1074.7,
+134.2
+]
+],
+"also": [],
+"mpp": 7.7
+},
+"four": {
+"line": "four",
+"w": 1500,
+"h": 771,
+"pts": [
+[
+1278.5,
+165.9
+],
+[
+1244.1,
+179.9
+],
+[
+320.3,
+610.1
+],
+[
+324.0,
+605.4
+]
+],
+"ends": [
+[
+1278.2,
+165.1
+],
+[
+319.8,
+608.8
+]
+],
+"also": [
+{
+"line": "elan",
+"pts": [
+[
+-2301.9,
+9.1
+],
+[
+-2293.3,
+12.0
+],
+[
+-2039.3,
+68.8
+],
+[
+-2028.3,
+72.8
+],
+[
+-2017.8,
+70.2
+],
+[
+-1782.7,
+122.7
+],
+[
+-278.7,
+467.3
+],
+[
+320.3,
+610.1
+],
+[
+324.0,
+605.4
+],
+[
+620.1,
+676.5
+]
+],
+"ends": [
+[
+-2301.8,
+8.6
+],
+[
+620.2,
+676.0
+]
+]
+}
+],
+"mpp": 9.6
+}
+}
+}

@@ -8,6 +8,23 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Places of the Age of Revival", "Lleoedd Oes y Diwygiad",
+     "Fuller pages on eight places of the 18th-century revival: Llanddowror of Griffith Jones’s circulating schools, Trefeca, Llangeitho and Pantycelyn of the Methodist revival, Bala of Thomas Charles and Mary Jones, Iolo Morganwg’s Trefflemin, Carregwastad, where the French landed in 1797, and Mynydd Parys, the copper mountain, with sources.",
+     "Tudalennau llawnach ar wyth lle o ddiwygiad y 18fed ganrif: Llanddowror ysgolion cylchynol Griffith Jones, Trefeca, Llangeitho a Phantycelyn y diwygiad Methodistaidd, y Bala Thomas Charles a Mary Jones, Trefflemin Iolo Morganwg, Carregwastad, lle glaniodd y Ffrancod yn 1797, a Mynydd Parys, mynydd y copr, gyda ffynonellau.",
+     "place-llanddowror.html"),
+    ("2026-11-16", "Lines across the land: the ley lines and cairns of Wales",
+     "Llinellau ar draws y tir: llinellau ley a charneddau Cymru",
+     "A new long read on Alfred Watkins and his leys, the cairns on the skylines of Wales and the churches built on old holy places, with eight lines of cairns, stones, hillforts, mounds and churches measured across Wales and drawn on Watkins’s own Ordnance Survey maps, with a grid reference for every site.",
+     "Erthygl newydd ar Alfred Watkins a’i leys, y carneddau ar orwelion Cymru a’r eglwysi a godwyd ar hen leoedd sanctaidd, gydag wyth llinell o garneddau, meini, bryngaerau, tomenni ac eglwysi wedi’u mesur ar draws Cymru a’u tynnu ar fapiau Arolwg Ordnans Watkins ei hun, gyda chyfeirnod grid pob safle.",
+     "story-leys.html"),
+    ("2026-11-16", "Places of the Tudor age", "Lleoedd oes y Tuduriaid",
+     "Fuller pages on nine places of the Tudor age: Penmynydd, home of the Tudors, Mill Bay near Dale, where Harri Tudur landed in 1485, Raglan, Tŷ Mawr Wybrnant and Llanrhaeadr-ym-Mochnant of William Morgan’s Bible, Llanfaches of the first Independent church in Wales, Plas Mawr, St Fagans and Erddig, with sources.",
+     "Tudalennau llawnach ar naw lle o oes y Tuduriaid: Penmynydd, cartref y Tuduriaid, Mill Bay ger Dale, lle glaniodd Harri Tudur yn 1485, Rhaglan, Tŷ Mawr Wybrnant a Llanrhaeadr-ym-Mochnant Beibl William Morgan, Llanfaches yr eglwys Annibynnol gyntaf yng Nghymru, Plas Mawr, Sain Ffagan ac Erddig, gyda ffynonellau.",
+     "place-penmynydd.html"),
+    ("2026-11-16", "Places of Glyndŵr’s Wales, part two", "Lleoedd Cymru Glyndŵr, rhan dau",
+     "Fuller pages on six more places of Owain Glyndŵr’s age: Sycharth, his court praised by Iolo Goch, the field of Bryn Glas at Pilleth, Pennal of the Pennal Letter, Llandovery, where Llywelyn ap Gruffudd Fychan gave his life, Chirk and Tretower, with sources.",
+     "Tudalennau llawnach ar chwe lle arall o oes Owain Glyndŵr: Sycharth, ei lys a ganmolwyd gan Iolo Goch, maes Bryn Glas ym Mhyllalai, Pennal y Llythyr, Llanymddyfri, lle rhoddodd Llywelyn ap Gruffudd Fychan ei fywyd, y Waun a Thre-tŵr, gyda ffynonellau.",
+     "place-sycharth.html"),
     ("2026-11-16", "Castles of Glyndŵr’s Wales, part one", "Cestyll Cymru Glyndŵr, rhan un",
      "Fuller pages on seven places of the age of Owain Glyndŵr: Harlech, his home and court, Machynlleth, where he was crowned, Conwy, taken by his cousins on Good Friday 1401, and Caernarfon, Beaumaris, Rhuddlan and Pembroke, with sources.",
      "Tudalennau llawnach ar saith lle o oes Owain Glyndŵr: Harlech, ei gartref a’i lys, Machynlleth, lle’i coronwyd, Conwy, a gipiwyd gan ei gefndryd ar Ddydd Gwener y Groglith 1401, a Chaernarfon, Biwmares, Rhuddlan a Phenfro, gyda ffynonellau.",
