@@ -1,8 +1,11 @@
 {
- "branch": "",
- "out": "_research/text/next",
- "wiki_chars": 9000,
- "page_chars": 9000,
- "cy_chars": 2500,
- "items": []
+ "branch": "claude/project-thread-qgws5g",
+ "out": "_research/text/tudc2",
+ "wiki_chars": 45000,
+ "page_chars": 12000,
+ "cy_chars": 4000,
+ "items": [
+  {"key": "person:elihu-yale", "wiki": "Elihu_Yale", "urls": ["https://en.wikipedia.org/wiki/St_Giles%27_Church,_Wrexham", "https://biography.wales/search?query=Yale&lang[]=en"]},
+  {"key": "person:henry-morgan", "wiki": "Henry_Morgan", "urls": []}
+ ]
 }
