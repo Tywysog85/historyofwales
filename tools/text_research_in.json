@@ -1,12 +1,137 @@
 {
  "branch": "claude/project-thread-nah5er",
- "out": "_research/text/dafydd4",
+ "out": "_research/text/dafydd5",
  "items": [
   {
-   "key": "wylanraw",
+   "key": "basaleg",
    "raw": [
-    "https://dafyddapgwilym.net/AnaServer?dafydd+93523+poem.anv+topEl=93523",
-    "https://dafyddapgwilym.net/AnaServer?dafydd+93523+poemEng.anv+topEl=93523"
+    "https://dafyddapgwilym.net/AnaServer?dafydd+34252+poemEng.anv+topEl=34252"
+   ]
+  },
+  {
+   "key": "ifornest",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+41214+poemEng.anv+topEl=41214"
+   ]
+  },
+  {
+   "key": "mismai",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+73772+poemEng.anv+topEl=73772"
+   ]
+  },
+  {
+   "key": "haf",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+76555+poemEng.anv+topEl=76555"
+   ]
+  },
+  {
+   "key": "offeren",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+86895+poemEng.anv+topEl=86895"
+   ]
+  },
+  {
+   "key": "gwynt",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+96308+poemEng.anv+topEl=96308"
+   ]
+  },
+  {
+   "key": "seren",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+102135+poemEng.anv+topEl=102135"
+   ]
+  },
+  {
+   "key": "don",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+103485+poemEng.anv+topEl=103485"
+   ]
+  },
+  {
+   "key": "niwl",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+115316+poemEng.anv+topEl=115316"
+   ]
+  },
+  {
+   "key": "tafarn",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+145738+poemEng.anv+topEl=145738"
+   ]
+  },
+  {
+   "key": "dyddgu",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+169567+poemEng.anv+topEl=169567"
+   ]
+  },
+  {
+   "key": "morfuddhaul",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+213165+poemEng.anv+topEl=213165"
+   ]
+  },
+  {
+   "key": "llanbadarn",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+252849+poemEng.anv+topEl=252849"
+   ]
+  },
+  {
+   "key": "llywelyn",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+10339+poemEng.anv+topEl=10339"
+   ]
+  },
+  {
+   "key": "grog",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+172+poemEng.anv+topEl=172"
+   ]
+  },
+  {
+   "key": "gryg",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+49530+poemEng.anv+topEl=49530"
+   ]
+  },
+  {
+   "key": "adfail",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+270305+poemEng.anv+topEl=270305"
+   ]
+  },
+  {
+   "key": "dagrau",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+173513+poemEng.anv+topEl=173513"
+   ]
+  },
+  {
+   "key": "ceiliog",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+100718+poemEng.anv+topEl=100718"
+   ]
+  },
+  {
+   "key": "gainc",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+176891+poemEng.anv+topEl=176891"
+   ]
+  },
+  {
+   "key": "wawr",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+139146+poemEng.anv+topEl=139146"
+   ]
+  },
+  {
+   "key": "ymryson1",
+   "raw": [
+    "https://dafyddapgwilym.net/AnaServer?dafydd+53071+poemEng.anv+topEl=53071"
    ]
   }
  ]
