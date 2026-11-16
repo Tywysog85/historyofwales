@@ -51,6 +51,8 @@ PAGE = {
     "story-stones.html": "c:Carew Cross - geograph.org.uk - 6878650.jpg@50% 30%",
     # The ley lines and cairns of Wales long read (src/leylines.py)
     "story-leys.html": "c:Preseli Hills H2a.jpg@50% 45%",
+    # Iron, Power and Protest: Merthyr and the Rising of 1831 (src/merthyr.py)
+    "story-merthyr-rising.html": "c:MerthyrTydfilCyfarthfaCastleFrontView.jpg@50% 55%",
     # Slate, solidarity and survival: reading the Penrhyn dispute (src/penrhyn_dispute.py)
     "story-penrhyn-dispute.html": "g:indu-penrhyn-quarry@50% 40%",
     # the princes of Powys and Deheubarth (src/princes4.py)
@@ -331,6 +333,10 @@ _BY = "https://creativecommons.org/licenses/by/"
 _BYSA = "https://creativecommons.org/licenses/by-sa/"
 _PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 EXTRA = {
+    # Merthyr and the Rising of 1831 (src/merthyr.py): Cyfarthfa Castle
+    "MerthyrTydfilCyfarthfaCastleFrontView.jpg": ("Keith Willoughby", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
+           "Cyfarthfa Castle, Merthyr Tydfil, built in 1824–25 for the ironmaster William Crawshay II; photographed from the front lawn in June 2009",
+           "Castell Cyfarthfa, Merthyr Tudful, a godwyd yn 1824–25 i’r meistr haearn William Crawshay II; llun o’r lawnt flaen ym Mehefin 2009"),
     # the ley lines and cairns of Wales (src/leylines.py)
     "Preseli Hills H2a.jpg": ("Helge Klaus Rieder", "CC0", "https://creativecommons.org/publicdomain/zero/1.0/",
            "Carn Ingli above Newport, the mountain of angels", "Carn Ingli uwchben Trefdraeth, mynydd yr angylion"),

@@ -390,6 +390,14 @@ assert sorted(_ids) == sorted(_LBY), (sorted(set(_LBY) - set(_ids)), sorted(set(
 LEGEND_GROUPS = [dict(g, items=[_LBY[i] for i in g["ids"]]) for g in _L2.GROUPS]
 LEGENDS = [_LBY[i] for i in _ids]
 LEGENDS_HOME = [_LBY[i] for i in ("dragons", "gelert", "cantre", "llynyfan")]
+# fuller legend pages (src/legend_rich.py): more of the tale, and the history behind it as headed sections with sources
+import legend_rich as _LR
+for _i, _r in _LR.RICH.items():
+    _x = _LBY[_i]
+    assert len(_r.get("addEn", [])) == len(_r.get("addCy", [])) and len(_r["hEn"]) == len(_r["hCy"]), _i
+    _x["pEn"], _x["pCy"] = list(_x["pEn"]) + list(_r.get("addEn", [])), list(_x["pCy"]) + list(_r.get("addCy", []))
+    _x["hRichEn"], _x["hRichCy"] = list(_r["hEn"]), list(_r["hCy"])
+    _x["hEn"], _x["hCy"] = (__import__("re").sub(r"\[\[cite:[^\]]+\]\]", "", _r[k][0]) for k in ("hEn", "hCy"))  # short plain version for anywhere else
 _arthur = dict(_P.ARTHUR, pEn=_P.ARTHUR["pEn"] + _ar["pEn"] + _P.ARTHUR["endEn"], pCy=_P.ARTHUR["pCy"] + _ar["pCy"] + _P.ARTHUR["endCy"])
 for _s in STORIES:
     if _s["id"] == "language":
@@ -426,9 +434,10 @@ import brittany as _BZH  # Llydaw: how the Britons made a second Britain (src/br
 import druids as _DRU  # The Druids: when Europe came to Britain to learn (src/druids.py)
 import stones as _STN  # The standing stones of Wales: meini hirion, ogham stones and great crosses (src/stones.py)
 import leylines as _LEY  # Lines across the land: the ley lines and cairns of Wales (src/leylines.py)
+import merthyr as _MR  # Iron, Power and Protest: Merthyr and the Rising of 1831 (src/merthyr.py)
 import penrhyn_dispute as _PDS  # Slate, solidarity and survival: reading the Penrhyn dispute (src/penrhyn_dispute.py)
 import welshrevival as _WRV  # Yma o Hyd: how the Welsh language came back (src/welshrevival.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY] + [_LEY.STORY] + [_PDS.STORY]
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY]
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):
@@ -436,6 +445,9 @@ for _s in STORIES:
 for _s in STORIES:  # the long reads on the language, the Welsh Not and Gwynfor's fast point on to the revival (src/welshrevival.py)
     if _s["id"] in ("language", "revival", "welsh-not", "tryweryn"):
         _s["links"] = [("story-welsh-revival.html", "Yma o Hyd: how the Welsh language came back", "Yma o Hyd: sut y daeth y Gymraeg yn ôl")] + _s.get("links", [])
+for _s in STORIES:  # the Merthyr Rising long read (src/merthyr.py), linked from the long reads on industry, coal and protest
+    if _s["id"] in ("industry", "coal", "protest"):
+        _s["links"] = [("story-merthyr-rising.html", "Iron, Power and Protest: Merthyr and the Rising of 1831", "Haearn, Grym a Phrotest: Merthyr a Gwrthryfel 1831")] + _s.get("links", [])
 for _s in STORIES:  # the industrial revolution long read, linked from the long reads beside it
     if _s["id"] in ("coal", "firsts", "world", "protest"):
         _s["links"] = [("story-industry.html", "How Wales moved the world: the industrial revolution", "Sut y symudodd Cymru’r byd: y chwyldro diwydiannol")] + _s.get("links", [])
