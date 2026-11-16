@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Age of Saints, told in full", "Oes y Saint, yn llawn",
+     "Every Age of Saints page on the timeline is now a three-minute read: Melangell and the hares of Pennant, the eighth-century reliquary of Gwenfrewi, Cadwallon and Penda in Northumbria, Cadwaladr in the Glyndŵr letter of 1401, the four faces of the Tywyn stone, the Easter of the Britons, and how Offa’s Dyke was laid out with the Welsh kings.",
+     "Mae pob tudalen o Oes y Saint ar y llinell amser yn ddarlleniad tri munud bellach: Melangell ac ysgyfarnogod Pennant, creirfa Gwenfrewi o’r wythfed ganrif, Cadwallon a Phenda yn Northumbria, Cadwaladr yn llythyr Glyndŵr yn 1401, pedwar wyneb carreg Tywyn, Pasg y Brythoniaid, a sut y gosodwyd Clawdd Offa gyda brenhinoedd Cymru.",
+     "event-melangell-at-pennant.html"),
     ("2026-11-16", "Roman Wales, told in full", "Cymru Rufeinig, yn llawn",
      "Every Roman Wales page on the timeline is now a three-minute read: Penycloddiau, the greatest hillfort in Wales, the Nemesis curse from the Caerleon arena, the snake bracelets of Dolaucothi, Saint Cybi in the fort at Holyhead, and the Silures honouring a governor in their own name.",
      "Mae pob tudalen o Gymru Rufeinig ar y llinell amser yn ddarlleniad tri munud bellach: Pen-y-cloddiau, bryngaer fwyaf Cymru, melltith Nemesis o arena Caerllion, breichledau neidr Dolaucothi, Sant Cybi yn y gaer yng Nghaergybi, a’r Silwriaid yn anrhydeddu llywodraethwr yn eu henw eu hunain.",
