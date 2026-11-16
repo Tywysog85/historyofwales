@@ -1,5 +1,0 @@
-=== RAW: https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=url|size|extmetadata&format=json&titles=File:Juvencus%20cryptogram.jpg saved
-
-=== RAW: https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Cyfeilliog saved
-
-=== RAW: https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=30&format=json&srsearch=Cambridge%20Juvencus saved

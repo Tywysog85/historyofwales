@@ -8,9 +8,13 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
-    ("2026-11-16", "Every old Welsh text, in one place", "Pob hen destun Cymraeg, mewn un lle",
-     "A new page names every early Welsh text and every single poem of the Books of Aneirin and Taliesin, the Black Book and the Red Book, and 33 texts have pages of their own for the first time: the englyn on Padarn’s staff, the stanzas of the months, Arthur and Caledfwlch, King March’s ears, the Welsh tales of Walter Map, and the tales the people of Eryri told Edward Lhuyd.",
-     "Mae tudalen newydd yn enwi pob testun Cymraeg cynnar a phob cerdd unigol yn Llyfrau Aneirin a Thaliesin, y Llyfr Du a’r Llyfr Coch, ac mae gan 33 o destunau eu tudalennau eu hunain am y tro cyntaf: englyn ffon Padarn, englynion y misoedd, Arthur a Chaledfwlch, clustiau March, chwedlau Cymreig Walter Map, a’r straeon a adroddodd pobl Eryri wrth Edward Lhuyd.",
+    ("2026-11-16", "Twelve old Welsh tales, each with a page", "Deuddeg hen chwedl Gymraeg, pob un â thudalen",
+     "Twelve more old Welsh texts now have pages of their own: Trystan and Esyllt and the judgement of the leaves, Urien at the Ford of Barking, Saint Collen and Gwyn ap Nudd, Maelgwn’s chair of wings, Rhun’s march to the Forth, the giants of Wales, the oldest animals, the grave of Arthur and Amaethon’s Battle of the Trees.",
+     "Mae gan ddeuddeg hen destun Cymraeg arall eu tudalennau eu hunain bellach: Trystan ac Esyllt a barn y dail, Urien wrth Ryd y Gyfarthfa, Sant Collen a Gwyn ap Nudd, cadair adenydd Maelgwn, taith Rhun i’r Gweryd, cewri Cymru, yr anifeiliaid hynaf, bedd Arthur a Chad Goddau Amaethon.",
+     "text-trystan.html"),
+    ("2026-11-16", "The old Welsh texts, in one place", "Yr hen destunau Cymraeg, mewn un lle",
+     "A new page gathers the early Welsh texts and names every single poem of the Books of Aneirin and Taliesin, the Black Book and the Red Book, and 33 texts have pages of their own for the first time: the englyn on Padarn’s staff, the stanzas of the months, Arthur and Caledfwlch, King March’s ears, the Welsh tales of Walter Map, and the tales the people of Eryri told Edward Lhuyd.",
+     "Mae tudalen newydd yn casglu’r testunau Cymraeg cynnar ac yn enwi pob cerdd unigol yn Llyfrau Aneirin a Thaliesin, y Llyfr Du a’r Llyfr Coch, ac mae gan 33 o destunau eu tudalennau eu hunain am y tro cyntaf: englyn ffon Padarn, englynion y misoedd, Arthur a Chaledfwlch, clustiau March, chwedlau Cymreig Walter Map, a’r straeon a adroddodd pobl Eryri wrth Edward Lhuyd.",
      "texts.html"),
     ("2026-11-16", "Age of Saints, told in full", "Oes y Saint, yn llawn",
      "Every Age of Saints page on the timeline is now a three-minute read: Melangell and the hares of Pennant, the eighth-century reliquary of Gwenfrewi, Cadwallon and Penda in Northumbria, Cadwaladr in the Glyndŵr letter of 1401, the four faces of the Tywyn stone, the Easter of the Britons, and how Offa’s Dyke was laid out with the Welsh kings.",

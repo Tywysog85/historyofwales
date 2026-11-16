@@ -428,7 +428,7 @@ EXTRA.update({
 PAGE.update({
     "story-bruts.html": "c:Jesus-College-MS-111 00115 58r (cropped) Brut y Tywysogion.jpg",
     "book-llandeilo.html": "g:trea-st-chad",
-    "book-juvencus.html": "c:Ricemarch Psalter, Psalm 1.JPG@50% 20%",
+    "book-juvencus.html": "c:Juvencus cryptogram.jpg@50% 35%",  # the manuscript itself (Ifan, 16 November 2026)
     "book-historia.html": "c:Catgualart fili' catguolaum obiit.png",
     "book-llandaf.html": "c:Liber Landavensis binding.png",
     "book-black.html": "g:trea-black-book",
@@ -637,7 +637,7 @@ EXTRA.update({f[0]: (f[1], f[2], f[3], f[4], f[5]) for f in _MSS.FIGS.values() i
 PAGE.update({
     "manuscripts.html": "c:" + _MSS.FIGS["llb-king"][0] + "@50% 25%",
     "book-classbook.html": "c:" + _MSS.FIGS["classbook"][0] + "@50% 30%",
-    "book-martianus.html": "g:place-stdavids",
+    "book-martianus.html": "c:Martianus Capella, Cosmography.jpg@50% 30%",  # a real manuscript of the book (Ifan, 16 November 2026)
     "book-computus.html": "c:" + _MSS.FIGS["computus-easter"][0] + "@50% 30%",
     "book-ricemarch-psalter.html": "c:Ricemarch Psalter, Psalm 1.JPG@50% 20%",
     "book-de-trinitate.html": "g:holy-llanbadarn",
@@ -683,3 +683,13 @@ PAGE["story-welsh-revival.html"] = "c:Dafydd Iwan, Caerfyrddin, 2023, Cymdeithas
 # the photo of each town, for its own page (src/town_pics.py, src/townpages.py)
 import town_pics as _TP  # noqa: E402
 EXTRA.update({k: v for k, v in _TP.EXTRA.items() if k not in EXTRA})
+
+# The Juvencus manuscript itself, for its book page and its card (Ifan, 16 November 2026)
+EXTRA["Juvencus cryptogram.jpg"] = ("Cambridge University Library, MS Ff.4.42", "Public domain", _PD,
+    "A page of the Juvencus manuscript, with the cryptogram of Bishop Cyfeilliog, 9th century",
+    "Tudalen o lawysgrif Juvencus, gyda chryptogram yr Esgob Cyfeilliog, y nawfed ganrif")
+
+# Martianus Capella's book in a medieval copy, for its book page and card (Ifan, 16 November 2026)
+EXTRA["Martianus Capella, Cosmography.jpg"] = ("Biblioteca Medicea Laurenziana, Florence, San Marco 190", "Public domain", _PD,
+    "Martianus Capella's book in another medieval copy, 11th century: the plan of the heavens",
+    "Llyfr Martianus Capella mewn copi canoloesol arall, yr 11eg ganrif: cynllun y nefoedd")

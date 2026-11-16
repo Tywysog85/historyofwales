@@ -1,7 +1,0 @@
-=== PAGE: https://lichfield.ou.edu/ FAILED HTTP Error 504: Gateway Time-out
-
-=== PAGE: https://lichfield.as.uky.edu/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'lichfield.as.uky.edu'. (_ssl.c:1081)>
-
-=== PAGE: https://www.lichfield-cathedral.org/the-st-chad-gospels FAILED HTTP Error 403: Forbidden
-
-=== RAW: https://commons.wikimedia.org/w/api.php?action=query&list=search&srnamespace=6&srlimit=40&format=json&srsearch=St%20Chad%20Gospels saved

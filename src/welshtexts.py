@@ -19,13 +19,14 @@ from person_long_common import wp, src  # noqa: F401
 import welshtexts_a as _A
 import welshtexts_b as _B
 import welshtexts_c as _C
+import welshtexts_d as _D
 import welshtexts_poems as _P
 
-TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS
-PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES}
-FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS}
-CITES = {**_A.CITES, **_B.CITES, **_C.CITES}
-REFS = {**_A.REFS, **_B.REFS, **_C.REFS}
+TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS
+PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES}
+FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS}
+CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES}
+REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS}
 POEMS = _P.POEMS
 BY_ID = {t["id"]: t for t in TEXTS}
 for _t in TEXTS:
@@ -77,23 +78,24 @@ GROUPS = [
          introCy="Chwedlau byrrach a gadwyd yn y llawysgrifau wrth ochr y Mabinogion: am Arthur, Taliesin, Maelgwn ac arwyr y Gogledd.",
          items=[("The deceiving of Huan", "Twyll Huan", T("huan")),
                 ("Arthur and Caledfwlch", "Arthur a Chaledfwlch", T("caledfwlch")),
-                ("The burial of Arthur", "Cladedigaeth Arthur", "story-arthur"),
+                ("The grave of Arthur", "Bedd Arthur", T("burial")),
                 ("The Holy Oil", "Yr Olew Bendigaid", T("oil")),
                 ("The Tale of Taliesin", "Hanes Taliesin", "mabinogi-taliesin"),
                 ("King March’s ears", "Clustiau March", T("march")),
-                ("Trystan and Esyllt", "Trystan ac Esyllt", T("lhuyd") + "#trystan"),
-                ("Urien and Modron", "Urien a Modron", "person-mabon"),
-                ("The Life of Collen", "Buchedd Collen", "saints-powys"),
-                ("Myrddin the Wild", "Myrddin Wyllt", "person-myrddin"),
-                ("Arthur and Huail son of Caw", "Arthur a Huail fab Caw", "person-elis-gruffydd"),
-                ("How Maelgwn became king", "Am ddewis brenin", "person-maelgwn-gwynedd"),
-                ("The privileges of Arfon", "Breiniau Arfon", "person-rhun-ap-maelgwn"),
+                ("Trystan and Esyllt", "Trystan ac Esyllt", T("trystan")),
+                ("Urien and Modron", "Urien a Modron", T("modron")),
+                ("The Life of Collen", "Buchedd Collen", T("collen")),
+                ("Myrddin the Wild", "Myrddin Wyllt", T("myrddin-wyllt")),
+                ("Arthur and Huail son of Caw", "Arthur a Huail fab Caw", T("huail")),
+                ("How Maelgwn became king", "Am ddewis brenin", T("maelgwn")),
+                ("The privileges of Arfon", "Breiniau Arfon", T("arfon")),
                 ("The death of Drudwas", "Marwnad Drudwas", T("drudwas")),
                 ("The death of Maelgwn Gwynedd", "Marwolaeth Maelgwn Gwynedd", "event-maelgwn-and-the-yellow-plague"),
                 ("The cause of the battle of Arfderydd", "Achos brwydr Arfderydd", "event-the-battle-of-arfderydd"),
-                ("The answer of Dunod", "Ateb Dunod", "person-dunod-fawr"),
+                ("The answer of Dunod", "Ateb Dunod", T("dunod")),
                 ("Iolo Goch’s speech", "Araith Iolo Goch", "person-iolo-goch"),
-                ("The oldest animals", "Yr Anifeiliaid Hynaf", "mabinogi-culhwch")]),
+                ("The giants of Wales", "Cewri Cymru", T("giants")),
+                ("The oldest animals", "Yr Anifeiliaid Hynaf", T("animals"))]),
     dict(id="foreign", en="Tales from abroad, told in Welsh", cy="Chwedlau o dramor, yn Gymraeg", era="medieval",
          introEn="The scholars of medieval Wales put the great stories of Europe into Welsh: the Seven Sages, Charlemagne and Roland, the Holy Grail, Bevis, Troilus.",
          introCy="Rhoddodd ysgolheigion Cymru’r Oesoedd Canol storïau mawr Ewrop yn Gymraeg: y Saith Doethion, Siarlymaen a Rolant, y Greal Sanctaidd, Bown, Troelus.",
@@ -139,7 +141,7 @@ GROUPS = [
     dict(id="later", en="Stories of the land", cy="Straeon y tir", era="revival",
          items=[("The drowning of Cantre’r Gwaelod", "Boddi Cantre’r Gwaelod", "legend-cantre"),
                 ("The lady of Llyn y Fan Fach and the physicians of Myddfai", "Arglwyddes Llyn y Fan Fach a meddygon Myddfai", "legend-llynyfan"),
-                ("Amaethon son of Dôn and the Battle of the Trees", "Amaethon fab Dôn a Chad Goddau", "book-taliesin")]),
+                ("Amaethon son of Dôn and the Battle of the Trees", "Amaethon fab Dôn a Chad Goddau", T("amaethon"))]),
     dict(id="poems", en="Short poems and wise sayings", cy="Cerddi byrion a dywediadau doeth", era="kings",
          introEn="Englynion and gnomic verse: the months of the year, the graves of the heroes, the signs of the weather, the sayings of the wise.",
          introCy="Englynion a chanu gwirebol: misoedd y flwyddyn, beddau’r arwyr, arwyddion y tywydd, dywediadau’r doethion.",
@@ -148,7 +150,7 @@ GROUPS = [
                 ("Arthur and the eagle", "Ymddiddan Arthur a’r Eryr", "person-eliwlod"),
                 ("The death of Duran son of Arthur", "Marwnad Duran", T("duran")),
                 ("Melwas and Gwenhwyfar", "Ymddiddan Melwas a Gwenhwyfar", "person-caradog-llancarfan"),
-                ("The stanzas of the Battle of the Trees", "Englynion Cad Goddau", "book-taliesin"),
+                ("The stanzas of the Battle of the Trees", "Englynion Cad Goddau", T("amaethon")),
                 ("The stanzas of ‘Have you heard?’", "Englynion y Clywaid", "person-hywel-fychan"),
                 ("The stanzas of the months", "Englynion y Misoedd", T("months")),
                 ("The stanzas of the graves", "Englynion y Beddau", "book-black"),
