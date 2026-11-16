@@ -317,3 +317,7 @@ PEOPLE_LONG.update(_WRT.LONG)
 # ---------- the Men of the North, full-length pages (src/hen_ogledd.py) ----------
 import hen_ogledd as _HO  # noqa: E402
 PEOPLE_LONG.update(_HO.LONG)
+
+# ---------- the fuller place pages (src/place_long.py, src/place_long_*.py); kept last so they take the place of the shorter text ----------
+import place_long as _PLL  # noqa: E402
+PLACE_LONG.update({_k: (_v["en"], _v["cy"]) for _k, _v in _PLL.LONG.items()})

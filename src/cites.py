@@ -1030,6 +1030,8 @@ from event_long import CITES as _EVLONG  # noqa: E402  (the fuller event pages, 
 S.update(_EVLONG)
 from person_long import CITES as _PRLONG  # noqa: E402  (the fuller person pages, src/person_long_*.py)
 S.update(_PRLONG)
+from place_long import CITES as _PLLONG  # noqa: E402  (the fuller place pages, src/place_long_*.py)
+S.update(_PLLONG)
 
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
 
