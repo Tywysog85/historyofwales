@@ -25,7 +25,7 @@ import { fireLoop } from "./firesound.js";
 import { flames } from "./flame.js";
 import { harp } from "./harp.js";
 import { pushWall } from "./pushwall.js";
-import { dragPanel } from "./panelmove.js";
+import { dragPanel, tabWhereBox } from "./panelmove.js";
 
 // where you stand [x, z] and where you look [x, y, z] at each stop (ids match STOPS in src/llys.py)
 const STOPS = {
@@ -1393,7 +1393,7 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     const k = b.dataset.k;
     if (k === "tour" || k === "next") goStop(cur + 1);
     else if (k === "prev") goStop(cur - 1);
-    else if (k === "hide") { mini = true; panel.hidden = true; tab.hidden = cur < 0; dismissed = cur; tab.focus({ preventScroll: true }); }
+    else if (k === "hide") { mini = true; tabWhereBox(panel, tab, host); panel.hidden = true; tab.hidden = cur < 0; dismissed = cur; tab.focus({ preventScroll: true }); }
     else if (k === "show") { mini = false; tab.hidden = true; panel.hidden = false; panel.querySelector("h2").focus({ preventScroll: true }); }
     else if (k === "snd") { soundOn = !soundOn; setSndLabel(); if (soundOn) { if (!AC) startSound(); else AC.resume(); } else if (AC) AC.suspend(); }
     else if (k === "fs") { const fs = document.fullscreenElement; if (fs) document.exitFullscreen(); else if (host.requestFullscreen) host.requestFullscreen().catch(() => {}); }
