@@ -1,110 +1,99 @@
 {
- "branch": "",
- "out": "_research/text/b2x",
+ "branch": "claude/project-thread-0q2gx5",
+ "out": "_research/text/c",
  "items": [
   {
-   "key": "eagle",
+   "key": "c-sages",
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Chwedleu_Seith_Doethon_Rufein",
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Saith_Doethion_Rhufain"
+   ]
+  },
+  {
+   "key": "c-greal",
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Y_Seint_Greal",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Y_Seint_Greal"
+   ]
+  },
+  {
+   "key": "c-prester",
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Ieuan_Fendigaid",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Letter_of_Prester_John"
+   ]
+  },
+  {
+   "key": "c-bonedd",
    "urls": [
-    "https://www.maryjones.us/ctexts/eagle-w.html",
-    "https://www.maryjones.us/ctexts/eagle.html"
+    "https://www.maryjones.us/ctexts/bonedd.html"
    ],
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Ymddiddan_Arthur_a'r_Eryr"
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Bonedd_Gwŷr_y_Gogledd",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Bonedd_Gwŷr_y_Gogledd"
    ]
   },
   {
-   "key": "cynddylan",
-   "urls": [
-    "http://www.kmatthews.org.uk/history/marwnad_cynddylan/dyhedd.html"
-   ],
+   "key": "c-harleian",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Marwnad_Cynddylan",
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Cynddylan"
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Achau_Harley",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Harleian_genealogies"
    ]
   },
   {
-   "key": "treasures",
-   "urls": [
-    "https://www.maryjones.us/ctexts/thirteentreasures.html"
-   ],
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Tri_Thlws_ar_Ddeg_Ynys_Prydain"
-   ]
-  },
-  {
-   "key": "knights",
-   "urls": [
-    "https://www.maryjones.us/ctexts/triads4.html"
-   ],
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Pedwar_Marchog_ar_Hugain_Llys_Arthur"
-   ]
-  },
-  {
-   "key": "horses",
-   "urls": [
-    "https://www.maryjones.us/ctexts/bbc08-w.html"
-   ],
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Trioedd_y_Meirch"
-   ]
-  },
-  {
-   "key": "beddau-w",
-   "urls": [
-    "https://www.maryjones.us/ctexts/bbc19-w.html",
-    "https://www.maryjones.us/ctexts/englynion98b.html"
-   ],
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Englynion_y_Beddau"
-   ]
-  },
-  {
-   "key": "cadwallon2",
-   "wiki": "Cadwallon_ap_Cadfan",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Cadwallon_ap_Cadfan"
-   ]
-  },
-  {
-   "key": "addaon2",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Addaon",
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Llyfr_Coch_Talgarth"
-   ]
-  },
-  {
-   "key": "clywaid2",
-   "urls": [
-    "https://www.maryjones.us/ctexts/clyweid.html"
-   ],
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Englynion_y_Clywaid"
-   ]
-  },
-  {
-   "key": "melwas2",
-   "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Melwas",
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Gwenhwyfar"
-   ]
-  },
-  {
-   "key": "harleian",
-   "wiki": "Harleian_genealogies"
-  },
-  {
-   "key": "bonedd-saint",
-   "wiki": "Bonedd_y_Saint",
+   "key": "c-saints",
    "raw": [
     "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Bonedd_y_Saint"
    ]
   },
   {
-   "key": "annales",
-   "wiki": "Annales_Cambriae",
+   "key": "c-dares",
    "raw": [
-    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Annales_Cambriae"
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Ystorya_Dared",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Dares_Phrygius"
+   ]
+  },
+  {
+   "key": "c-tysilio",
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Brut_Tysilio",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Brut_Tysilio"
+   ]
+  },
+  {
+   "key": "c-sixages",
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Elis_Gruffydd",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Elis_Gruffydd"
+   ]
+  },
+  {
+   "key": "c-glyndwr",
+   "raw": [
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Owain_Glyndŵr",
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Llythyr_Pennal"
+   ]
+  },
+  {
+   "key": "c-annales",
+   "raw": [
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Annales_Oweni_Glyndwr",
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Annales_Oweni_Glyndwr"
+   ]
+  },
+  {
+   "key": "c-teilo",
+   "raw": [
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Braint_Teilo",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Book_of_Llandaff"
+   ]
+  },
+  {
+   "key": "c-iolo",
+   "raw": [
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Iolo_Manuscripts",
+    "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Poems,_Lyrical_and_Pastoral",
+    "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=Iolo_Morganwg"
    ]
   }
  ],
