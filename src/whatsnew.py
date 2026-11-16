@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Robert Owen, Betsi Cadwaladr, John Frost and Mary Jones",
+     "Robert Owen, Betsi Cadwaladr, John Frost a Mari Jones",
+     "Ten fuller pages from the Industrial Age: Robert Owen of Newtown, Dic Aberdaron, Mary Jones and her Bible, the Chartist John Frost, Carnhuanawc, the nurse Betsi Cadwaladr, the inventor Richard Roberts, the sculptor John Gibson, David Griffiths of Madagascar and Tegid, each with sources beside every claim.",
+     "Deg tudalen lawnach o’r Oes Ddiwydiannol: Robert Owen o’r Drenewydd, Dic Aberdaron, Mari Jones a’i Beibl, y Siartydd John Frost, Carnhuanawc, y nyrs Betsi Cadwaladr, y dyfeisiwr Richard Roberts, y cerflunydd John Gibson, David Griffiths o Fadagasgar a Thegid, gyda ffynhonnell wrth bob honiad.",
+     "person-betsi-cadwaladr.html"),
     ("2026-11-16", "Thomas Charles, Ann Griffiths and John Evans on the Missouri",
      "Thomas Charles, Ann Griffiths a John Evans ar y Missouri",
      "Five more fuller pages from the Age of Revival: Thomas Charles of Bala, Morgan John Rhys who founded Cambria in Pennsylvania, the great preacher Christmas Evans, John Evans of Waunfawr who mapped the Missouri, and the hymn-writer Ann Griffiths, each with sources beside every claim.",
