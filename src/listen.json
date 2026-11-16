@@ -19788,6 +19788,46 @@
    "bytes": 888886
   }
  },
+ "person-david-brunt": {
+  "cy": {
+   "file": "person-david-brunt-cy.m4a",
+   "release": "listen-person-cy",
+   "secs": 369.9,
+   "marks": [
+    74.08,
+    123.66,
+    176.62,
+    203.18,
+    266.52,
+    300.59
+   ],
+   "hash": "1337d4e4d068",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 1498940
+  },
+  "en": {
+   "file": "person-david-brunt-en.m4a",
+   "release": "listen-person-en",
+   "secs": 323.9,
+   "marks": [
+    69.39,
+    112.61,
+    158.54,
+    181.24,
+    235.07,
+    264.26
+   ],
+   "hash": "18d66aeeb900",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 1326523
+  }
+ },
  "person-david-davies-llandinam": {
   "cy": {
    "file": "person-david-davies-llandinam-cy.m4a",
@@ -21268,6 +21308,46 @@
    "bytes": 1088661
   }
  },
+ "person-freddie-welsh": {
+  "cy": {
+   "file": "person-freddie-welsh-cy.m4a",
+   "release": "listen-person-cy",
+   "secs": 247.1,
+   "marks": [
+    61.43,
+    90.69,
+    122.77,
+    158.69,
+    201.43,
+    222.31
+   ],
+   "hash": "1b80454c6fa9",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 1005027
+  },
+  "en": {
+   "file": "person-freddie-welsh-en.m4a",
+   "release": "listen-person-en",
+   "secs": 208.8,
+   "marks": [
+    54.01,
+    79.05,
+    104.96,
+    136.84,
+    170.41,
+    187.86
+   ],
+   "hash": "0eeea73b2ad3",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 859581
+  }
+ },
  "person-george-herbert": {
   "cy": {
    "file": "person-george-herbert-cy.m4a",
@@ -22562,6 +22642,50 @@
    "bytes": 998715
   }
  },
+ "person-hedd-wyn": {
+  "cy": {
+   "file": "person-hedd-wyn-cy.m4a",
+   "release": "listen-person-cy",
+   "secs": 373.8,
+   "marks": [
+    68.11,
+    129.38,
+    149.72,
+    183.86,
+    234.7,
+    265.61,
+    298.13,
+    348.45
+   ],
+   "hash": "44633c2ba78e",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 1520819
+  },
+  "en": {
+   "file": "person-hedd-wyn-en.m4a",
+   "release": "listen-person-en",
+   "secs": 334.3,
+   "marks": [
+    61.38,
+    117.26,
+    135.19,
+    167.6,
+    209.81,
+    237.07,
+    266.66,
+    310.99
+   ],
+   "hash": "8132d0a08e17",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 1361997
+  }
+ },
  "person-henry-morgan": {
   "cy": {
    "file": "person-henry-morgan-cy.m4a",
@@ -23568,6 +23692,90 @@
    "bytes": 968876
   }
  },
+ "person-jim-griffiths": {
+  "cy": {
+   "file": "person-jim-griffiths-cy.m4a",
+   "release": "listen-person-cy",
+   "secs": 370.9,
+   "marks": [
+    67.07,
+    113.94,
+    158.25,
+    200.57,
+    238.09,
+    263.67,
+    305.95
+   ],
+   "hash": "f34271f30f83",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 1502986
+  },
+  "en": {
+   "file": "person-jim-griffiths-en.m4a",
+   "release": "listen-person-en",
+   "secs": 324.3,
+   "marks": [
+    63.38,
+    103.72,
+    142.07,
+    177.41,
+    210.04,
+    232.25,
+    267.77
+   ],
+   "hash": "c53b41ad758f",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 1342980
+  }
+ },
+ "person-jimmy-wilde": {
+  "cy": {
+   "file": "person-jimmy-wilde-cy.m4a",
+   "release": "listen-person-cy",
+   "secs": 344.8,
+   "marks": [
+    68.49,
+    107.6,
+    125.6,
+    158.83,
+    211.71,
+    256.98,
+    291.2
+   ],
+   "hash": "63b367bcb18d",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 1395680
+  },
+  "en": {
+   "file": "person-jimmy-wilde-en.m4a",
+   "release": "listen-person-en",
+   "secs": 289.6,
+   "marks": [
+    62.52,
+    96.04,
+    111.6,
+    138.71,
+    182.06,
+    219.26,
+    247.44
+   ],
+   "hash": "65d6b7774ce7",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 1199398
+  }
+ },
  "person-john-ap-john": {
   "cy": {
    "file": "person-john-ap-john-cy.m4a",
@@ -24150,6 +24358,52 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 871488
+  }
+ },
+ "person-kate-roberts": {
+  "cy": {
+   "file": "person-kate-roberts-cy.m4a",
+   "release": "listen-person-cy",
+   "secs": 388.6,
+   "marks": [
+    65.48,
+    116.55,
+    151.07,
+    173.04,
+    201.64,
+    241.3,
+    273.86,
+    336.37,
+    356.68
+   ],
+   "hash": "3363d1e98b16",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 1565195
+  },
+  "en": {
+   "file": "person-kate-roberts-en.m4a",
+   "release": "listen-person-en",
+   "secs": 353.0,
+   "marks": [
+    64.42,
+    117.78,
+    147.85,
+    167.03,
+    192.15,
+    224.47,
+    251.86,
+    309.27,
+    325.64
+   ],
+   "hash": "71549a59631b",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 1443637
   }
  },
  "person-lady-charlotte-guest": {
@@ -25794,6 +26048,50 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 1029264
+  }
+ },
+ "person-morfydd-owen": {
+  "cy": {
+   "file": "person-morfydd-owen-cy.m4a",
+   "release": "listen-person-cy",
+   "secs": 375.0,
+   "marks": [
+    70.58,
+    115.93,
+    144.75,
+    174.05,
+    223.86,
+    273.77,
+    291.06,
+    318.12
+   ],
+   "hash": "dc0b74cc51cf",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 1506778
+  },
+  "en": {
+   "file": "person-morfydd-owen-en.m4a",
+   "release": "listen-person-en",
+   "secs": 319.5,
+   "marks": [
+    64.71,
+    102.81,
+    127.72,
+    151.93,
+    191.2,
+    233.45,
+    248.32,
+    273.24
+   ],
+   "hash": "103068760c1e",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 1322493
   }
  },
  "person-morgan-hen": {
@@ -27882,6 +28180,52 @@
    "bytes": 886764
   }
  },
+ "person-saunders-lewis": {
+  "cy": {
+   "file": "person-saunders-lewis-cy.m4a",
+   "release": "listen-person-cy",
+   "secs": 433.7,
+   "marks": [
+    66.46,
+    114.29,
+    157.58,
+    200.68,
+    228.37,
+    284.87,
+    323.0,
+    370.7,
+    397.29
+   ],
+   "hash": "0e8556bea1e9",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 1745981
+  },
+  "en": {
+   "file": "person-saunders-lewis-en.m4a",
+   "release": "listen-person-en",
+   "secs": 394.9,
+   "marks": [
+    66.79,
+    108.56,
+    146.62,
+    183.85,
+    210.49,
+    258.06,
+    295.54,
+    336.25,
+    363.73
+   ],
+   "hash": "dd63fd265f11",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 1630426
+  }
+ },
  "person-seiriol": {
   "cy": {
    "file": "person-seiriol-cy.m4a",
@@ -28080,6 +28424,50 @@
    "bytes": 783744
   }
  },
+ "person-t-e-lawrence": {
+  "cy": {
+   "file": "person-t-e-lawrence-cy.m4a",
+   "release": "listen-person-cy",
+   "secs": 337.9,
+   "marks": [
+    75.54,
+    103.43,
+    133.86,
+    163.34,
+    195.02,
+    239.83,
+    275.73,
+    310.54
+   ],
+   "hash": "4e48e8bd81dd",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 1363368
+  },
+  "en": {
+   "file": "person-t-e-lawrence-en.m4a",
+   "release": "listen-person-en",
+   "secs": 286.6,
+   "marks": [
+    67.62,
+    90.04,
+    117.33,
+    140.95,
+    168.57,
+    204.66,
+    232.93,
+    262.27
+   ],
+   "hash": "f7c21939d815",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 1183091
+  }
+ },
  "person-t-gwynn-jones": {
   "cy": {
    "file": "person-t-gwynn-jones-cy.m4a",
@@ -28120,6 +28508,50 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 1128729
+  }
+ },
+ "person-t-h-parry-williams": {
+  "cy": {
+   "file": "person-t-h-parry-williams-cy.m4a",
+   "release": "listen-person-cy",
+   "secs": 398.2,
+   "marks": [
+    65.13,
+    121.74,
+    158.94,
+    191.38,
+    251.37,
+    283.9,
+    313.96,
+    367.94
+   ],
+   "hash": "485e96db6571",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 1613231
+  },
+  "en": {
+   "file": "person-t-h-parry-williams-en.m4a",
+   "release": "listen-person-en",
+   "secs": 363.2,
+   "marks": [
+    62.99,
+    115.45,
+    145.91,
+    173.24,
+    221.59,
+    249.89,
+    275.85,
+    337.34
+   ],
+   "hash": "e7643e04bd91",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 1489301
   }
  },
  "person-talhaearn": {
