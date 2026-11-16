@@ -21,6 +21,7 @@ jobs:
       - name: Build main as the deploy does
         run: python3 build.py > build.log 2>&1 || (tail -40 build.log; exit 1)
         env:
+          CARDS: "0"   # share pictures only change the page head, which is not compared
           GOATCOUNTER: historyofwales
           SITE_URL: https://historyofwales.cymru/
           EMAIL_FORM: ${{ vars.EMAIL_FORM }}
