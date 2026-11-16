@@ -6,6 +6,9 @@
  "event:a-bigger-senedd": {
   "cy": "Etholiad Senedd Cymru, 2026"
  },
+ "event:a-bishop-of-the-britons-in-gaul": {
+  "britannica": "https://www.britannica.com/topic/Council-of-Tours"
+ },
  "event:a-fort-at-cardiff": {
   "cy": "Castell Caerdydd",
   "britannica": "https://www.britannica.com/place/Cardiff-Castle",
@@ -151,6 +154,10 @@
   "cy": "Caer-went",
   "coflein": "https://coflein.gov.uk/en/site/33166"
  },
+ "event:caesar-writes-of-the-druids-of-britain": {
+  "cy": "Derwydd",
+  "britannica": "https://www.britannica.com/topic/Druid"
+ },
  "event:camlann": {
   "cy": "Brwydr Camlan"
  },
@@ -179,6 +186,9 @@
   "cy": "Castell Henllys",
   "coflein": "https://coflein.gov.uk/en/site/94989"
  },
+ "event:caswallon-against-caesar": {
+  "cy": "Caswallawn fab Beli"
+ },
  "event:cofiwch-dryweryn-across-wales": {
   "cy": "Cofiwch Dryweryn"
  },
@@ -201,7 +211,8 @@
   "britannica": "https://www.britannica.com/place/Great-Orme"
  },
  "event:counties-with-welsh-names": {
-  "cy": "Deddf Llywodraeth Leol 1972"
+  "cy": "Deddf Llywodraeth Leol 1972",
+  "britannica": "https://www.britannica.com/topic/Local-Government-Act-United-Kingdom-1972-effective-1974"
  },
  "event:cranogwen-edits-y-frythones": {
   "cy": "Sarah Jane Rees (Cranogwen)"
@@ -259,6 +270,9 @@
  },
  "event:edwards-ring-of-iron": {
   "cy": "Cestyll a Muriau Trefi'r Brenin Edward yng Ngwynedd"
+ },
+ "event:epynt-remembered-85-years-on": {
+  "cy": "Chwalfa Epynt"
  },
  "event:escape-from-tenby": {
   "cy": "Siasbar Tudur",
@@ -460,10 +474,12 @@
   "cy": "Madog ap Llywelyn"
  },
  "event:madog-sails-west": {
-  "cy": "Madog ab Owain Gwynedd"
+  "cy": "Madog ab Owain Gwynedd",
+  "britannica": "https://www.britannica.com/topic/Madog-ab-Owain-Gwynedd"
  },
  "event:madogs-voyage-in-print": {
-  "cy": "Madog ab Owain Gwynedd"
+  "cy": "Madog ab Owain Gwynedd",
+  "britannica": "https://www.britannica.com/topic/Madog-ab-Owain-Gwynedd"
  },
  "event:maelgwn-and-the-yellow-plague": {
   "cy": "Maelgwn Gwynedd"
@@ -515,7 +531,8 @@
   "coflein": "https://coflein.gov.uk/en/site/95237"
  },
  "event:offas-dyke": {
-  "cy": "Clawdd Offa"
+  "cy": "Clawdd Offa",
+  "britannica": "https://www.britannica.com/topic/Offas-Dyke"
  },
  "event:offerings-at-llyn-cerrig-bach": {
   "cy": "Llyn Cerrig Bach"
@@ -648,6 +665,9 @@
   "cy": "Richard Price",
   "britannica": "https://www.britannica.com/biography/Richard-Price"
  },
+ "event:riothamus-king-of-the-britons-crosses-to-gaul": {
+  "cy": "Riothamus"
+ },
  "event:robert-owen-at-new-lanark": {
   "cy": "Robert Owen",
   "britannica": "https://www.britannica.com/biography/Robert-Owen"
@@ -754,7 +774,8 @@
   "cy": "Hedd Wyn"
  },
  "event:the-black-death": {
-  "cy": "Pla Du"
+  "cy": "Pla Du",
+  "britannica": "https://www.britannica.com/event/Black-Death"
  },
  "event:the-bluestones-of-preseli": {
   "cy": "Côr y Cewri",
@@ -778,6 +799,9 @@
  "event:the-book-of-the-three-birds": {
   "cy": "Morgan Llwyd",
   "britannica": "https://www.britannica.com/biography/Morgan-Llwyd"
+ },
+ "event:the-bretons-at-the-gorsedd": {
+  "cy": "Goursez Vreizh"
  },
  "event:the-britannia-bridge": {
   "cy": "Pont Britannia",
@@ -899,7 +923,8 @@
   "britannica": "https://www.britannica.com/topic/Yn-y-lhyvyr-hwnn"
  },
  "event:the-first-welsh-dictionary": {
-  "cy": "William Salesbury"
+  "cy": "William Salesbury",
+  "britannica": "https://www.britannica.com/biography/William-Salesbury"
  },
  "event:the-first-welsh-earl": {
   "cy": "William Herbert (gwahaniaethu)"
@@ -984,6 +1009,9 @@
  "event:the-laws-of-hywel-dda": {
   "cy": "Cyfraith Cymru"
  },
+ "event:the-letters-come-to-epynt": {
+  "cy": "Chwalfa Epynt"
+ },
  "event:the-life-of-saint-david": {
   "cy": "Rhygyfarch ap Sulien"
  },
@@ -1055,7 +1083,8 @@
   "cy": "Uwchgynhadledd NATO, 2014"
  },
  "event:the-new-testament-in-welsh": {
-  "cy": "William Salesbury"
+  "cy": "William Salesbury",
+  "britannica": "https://www.britannica.com/biography/William-Salesbury"
  },
  "event:the-nhs": {
   "cy": "Aneurin Bevan",
@@ -1080,7 +1109,8 @@
   "coflein": "https://coflein.gov.uk/en/site/165274"
  },
  "event:the-psalms-in-song": {
-  "cy": "Edmwnd Prys"
+  "cy": "Edmwnd Prys",
+  "britannica": "https://www.britannica.com/biography/Edmwnd-Prys"
  },
  "event:the-red-book-of-hergest": {
   "cy": "Llyfr Coch Hergest",
@@ -1437,6 +1467,9 @@
  "person:bedwyr": {
   "cy": "Bedwyr"
  },
+ "person:beli-mawr": {
+  "cy": "Beli Mawr"
+ },
  "person:bertrand-russell": {
   "cy": "Bertrand Russell",
   "odnb": "https://www.oxforddnb.com/view/article/35875",
@@ -1462,7 +1495,8 @@
  },
  "person:billy-hughes": {
   "cy": "William Morris Hughes",
-  "odnb": "https://www.oxforddnb.com/view/article/34046"
+  "odnb": "https://www.oxforddnb.com/view/article/34046",
+  "britannica": "https://www.britannica.com/biography/William-Morris-Hughes"
  },
  "person:billy-meredith": {
   "cy": "Billy Meredith",
@@ -1626,6 +1660,9 @@
   "odnb": "https://www.oxforddnb.com/view/article/31602",
   "artuk": "https://artuk.org/discover/artists/richards-ceri-giraldus-19031971"
  },
+ "person:ceridwen": {
+  "cy": "Ceridwen"
+ },
  "person:cerys-matthews": {
   "cy": "Cerys Matthews"
  },
@@ -1702,6 +1739,9 @@
   "odnb": "https://www.oxforddnb.com/view/article/51393",
   "britannica": "https://www.britannica.com/biography/Cynan-Garwyn-of-Powys"
  },
+ "person:cynan-meiriadog": {
+  "cy": "Cynan Meiriadog"
+ },
  "person:cynddelw": {
   "cy": "Cynddelw Brydydd Mawr",
   "dwb": "https://biography.wales/article/s-CYND-BRY-1155",
@@ -1713,6 +1753,9 @@
   "dwb": "https://biography.wales/article/s1-CYND-EYR-0518",
   "odnb": "https://www.oxforddnb.com/view/article/15426",
   "britannica": "https://www.britannica.com/biography/Saint-Kentigern"
+ },
+ "person:cynfarch-oer": {
+  "cy": "Rheged"
  },
  "person:cynfelyn": {
   "cy": "Cynfelyn",
@@ -1876,7 +1919,8 @@
  "person:edmwnd-prys": {
   "cy": "Edmwnd Prys",
   "dwb": "https://biography.wales/article/s-PRYS-EDM-1544",
-  "odnb": "https://www.oxforddnb.com/view/article/22856"
+  "odnb": "https://www.oxforddnb.com/view/article/22856",
+  "britannica": "https://www.britannica.com/biography/Edmwnd-Prys"
  },
  "person:ednyfed-fychan": {
   "cy": "Ednyfed Fychan",
@@ -2142,6 +2186,9 @@
  "person:gwenllian-ferch-llywelyn": {
   "cy": "Y Dywysoges Gwenllian"
  },
+ "person:gwenole": {
+  "cy": "Gwenole"
+ },
  "person:gwenwynwyn": {
   "cy": "Gwenwynwyn ab Owain",
   "dwb": "https://biography.wales/article/s-GWEN-WYN-1216",
@@ -2347,7 +2394,8 @@
  "person:islwyn": {
   "cy": "William Thomas (Islwyn)",
   "dwb": "https://biography.wales/article/s-THOM-WIL-1832",
-  "odnb": "https://www.oxforddnb.com/view/article/27247"
+  "odnb": "https://www.oxforddnb.com/view/article/27247",
+  "britannica": "https://www.britannica.com/biography/William-Thomas"
  },
  "person:ivor-allchurch": {
   "cy": "Ivor Allchurch",
@@ -2555,6 +2603,9 @@
   "odnb": "https://www.oxforddnb.com/view/article/16571",
   "britannica": "https://www.britannica.com/biography/Lewis-Glyn-Cothi"
  },
+ "person:llefelys": {
+  "cy": "Cyfranc Lludd a Llefelys"
+ },
  "person:lleu": {
   "cy": "Lleu Llaw Gyffes"
  },
@@ -2566,6 +2617,9 @@
   "dwb": "https://biography.wales/article/s2-LLOY-DAV-1863",
   "odnb": "https://www.oxforddnb.com/view/article/34570",
   "britannica": "https://www.britannica.com/biography/David-Lloyd-George"
+ },
+ "person:lludd": {
+  "cy": "Lludd Llaw Eraint"
  },
  "person:llywarch-hen": {
   "cy": "Llywarch Hen",
@@ -2601,6 +2655,9 @@
  "person:luke-evans": {
   "cy": "Luke Evans"
  },
+ "person:luned": {
+  "cy": "Luned"
+ },
  "person:lynn-davies": {
   "cy": "Lynn Davies",
   "olympedia": "https://www.olympedia.org/athletes/69002",
@@ -2616,7 +2673,8 @@
  },
  "person:madog": {
   "cy": "Madog ab Owain Gwynedd",
-  "odnb": "https://www.oxforddnb.com/view/article/17763"
+  "odnb": "https://www.oxforddnb.com/view/article/17763",
+  "britannica": "https://www.britannica.com/topic/Madog-ab-Owain-Gwynedd"
  },
  "person:madog-ap-gruffudd-maelor": {
   "cy": "Madog ap Gruffudd Maelor",
@@ -2758,6 +2816,9 @@
  "person:mike-peters": {
   "cy": "Mike Peters"
  },
+ "person:mordaf-hael": {
+  "cy": "Y Llyfr Du o'r Waun"
+ },
  "person:morfydd-owen": {
   "cy": "Morfydd Llwyn Owen",
   "dwb": "https://biography.wales/article/s-OWEN-LLW-1891",
@@ -2832,11 +2893,17 @@
  "person:owain-ab-urien": {
   "cy": "Owain ab Urien"
  },
+ "person:owain-ap-beli": {
+  "cy": "Owain I, brenin Ystrad Clud"
+ },
  "person:owain-cyfeiliog": {
   "cy": "Owain Cyfeiliog",
   "dwb": "https://biography.wales/article/s-OWAI-CYF-1130",
   "odnb": "https://www.oxforddnb.com/view/article/20981",
   "britannica": "https://www.britannica.com/biography/Owain-Cyfeiliog"
+ },
+ "person:owain-foel": {
+  "odnb": "https://www.oxforddnb.com/view/article/49381"
  },
  "person:owain-glyndwr": {
   "cy": "Owain Glyn Dŵr",
@@ -2991,6 +3058,9 @@
   "odnb": "https://www.oxforddnb.com/view/article/90000380313",
   "britannica": "https://www.britannica.com/biography/Rhodri-Morgan"
  },
+ "person:rhonabwy": {
+  "cy": "Breuddwyd Rhonabwy"
+ },
  "person:rhun-ap-maelgwn": {
   "cy": "Rhun ap Maelgwn Gwynedd",
   "dwb": "https://biography.wales/article/s-RHUN-APM-0550",
@@ -3072,6 +3142,9 @@
  },
  "person:richey-edwards": {
   "cy": "Richey Edwards"
+ },
+ "person:riothamus": {
+  "cy": "Riothamus"
  },
  "person:roald-dahl": {
   "cy": "Roald Dahl",
@@ -3208,6 +3281,9 @@
   "cy": "Thomas Rowland Hughes",
   "dwb": "https://biography.wales/article/s2-HUGH-ROW-1903",
   "odnb": "https://www.oxforddnb.com/view/article/61276"
+ },
+ "person:talhaearn": {
+  "cy": "Talhaearn Tad Awen"
  },
  "person:taliesin": {
   "cy": "Taliesin",
@@ -3433,7 +3509,8 @@
  "person:william-salesbury": {
   "cy": "William Salesbury",
   "dwb": "https://biography.wales/article/s-SALE-WIL-1520",
-  "odnb": "https://www.oxforddnb.com/view/article/24546"
+  "odnb": "https://www.oxforddnb.com/view/article/24546",
+  "britannica": "https://www.britannica.com/biography/William-Salesbury"
  },
  "person:william-wroth": {
   "dwb": "https://biography.wales/article/s-WROT-WIL-1576",
@@ -3444,6 +3521,9 @@
   "dwb": "https://biography.wales/article/s-RHYS-APG-1132",
   "odnb": "https://www.oxforddnb.com/view/article/23464",
   "britannica": "https://www.britannica.com/biography/Rhys-ap-Gruffudd"
+ },
+ "person:ysbaddaden": {
+  "cy": "Ysbaddaden Bencawr"
  },
  "place:aberfan": {
   "cy": "Trychineb Aberfan"
@@ -3706,6 +3786,9 @@
   "cy": "Llanddewi Brefi",
   "coflein": "https://coflein.gov.uk/en/site/33044"
  },
+ "place:llanddowror": {
+  "cy": "Llanddowror"
+ },
  "place:llanelwy": {
   "cy": "Eglwys Gadeiriol Llanelwy",
   "coflein": "https://coflein.gov.uk/en/site/140540",
@@ -3716,6 +3799,9 @@
  },
  "place:llanfairpwll": {
   "cy": "Llanfair Pwllgwyngyll"
+ },
+ "place:llangeitho": {
+  "cy": "Llangeitho"
  },
  "place:llangollen": {
   "cy": "Eisteddfod Ryngwladol Llangollen"
@@ -3779,11 +3865,16 @@
   "coflein": "https://coflein.gov.uk/en/site/133"
  },
  "place:offasdyke": {
-  "cy": "Clawdd Offa"
+  "cy": "Clawdd Offa",
+  "britannica": "https://www.britannica.com/topic/Offas-Dyke"
  },
  "place:orme": {
   "cy": "Pen y Gogarth",
   "britannica": "https://www.britannica.com/place/Great-Orme"
+ },
+ "place:pantycelyn": {
+  "cy": "William Williams, Pantycelyn",
+  "britannica": "https://www.britannica.com/biography/William-Williams"
  },
  "place:parclebreos": {
   "cy": "Parc le Breos Cwm",
@@ -3907,6 +3998,9 @@
  },
  "place:tonypandy": {
   "cy": "Terfysg Tonypandy"
+ },
+ "place:trefeca": {
+  "cy": "Trefeca"
  },
  "place:trefflemin": {
   "cy": "Trefflemin"

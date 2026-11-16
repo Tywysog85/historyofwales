@@ -99,7 +99,8 @@ def person_kind(p):
 def tag(kind, bi):
     """The small tag, in both languages (bi from build.py)."""
     en, cy = LABELS[kind]
-    return f'<span class="evi" data-k="{kind}">{bi(en, cy)}</span>'
+    # hidden brackets, so a screen reader (or a copy) gives "Pontnewydd (archaeology)", not "Pontnewyddarchaeology"
+    return f'<span class="evi" data-k="{kind}"><span class="vh"> (</span>{bi(en, cy)}<span class="vh">)</span></span>'
 
 
 def key(bi):
