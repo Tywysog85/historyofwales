@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Age of Princes, told in full", "Oes y Tywysogion, yn llawn",
+     "Every Age of Princes page on the timeline is now a three-minute read: the first eisteddfod at Cardigan, the Book of Iorwerth and the worth of a cat, the treaty sealed at Rhyd Chwima, Eleanor de Montfort and the banner hidden on her ship, the granite stone at Cilmeri, the bridge of boats on the Menai, the elegy that asks if we do not see the sea gnawing the land, and Dafydd’s last stand in Eryri.",
+     "Mae pob tudalen o Oes y Tywysogion ar y llinell amser yn ddarlleniad tri munud bellach: yr eisteddfod gyntaf yn Aberteifi, Llyfr Iorwerth a gwerth cath, y cytundeb a seliwyd yn Rhyd Chwima, Eleanor de Montfort a’r faner a guddiwyd ar ei llong, y maen gwenithfaen yng Nghilmeri, y bont gychod ar y Fenai, y farwnad sy’n gofyn oni welwn y môr yn meirwinaw’r tir, a safiad olaf Dafydd yn Eryri.",
+     "event-treaty-of-montgomery.html"),
     ("2026-11-16", "Fourteen old Welsh histories, family lines and books, each with a page", "Pedwar ar ddeg o hen hanesion, achau a llyfrau Cymraeg, pob un â thudalen",
      "Fourteen more old Welsh texts have pages of their own: the descent of the men of the North, the Harleian genealogies, the descent of the saints, the privilege of Teilo, the Welsh histories of Troy and of Britain, Elis Gruffydd’s chronicle of the six ages, the annals of Owain Glyndŵr, the Seven Sages of Rome, the Holy Grail, the land of Prester John, and Iolo Morganwg’s third series of Triads, Book of Saint Cadog and Poems, Lyric and Pastoral.",
      "Mae gan bedwar ar ddeg o hen destunau Cymraeg eraill eu tudalennau eu hunain: Bonedd Gwŷr y Gogledd, Achau Harley, Bonedd y Saint, Breint Teilo, hanesion Cymraeg Troea a Phrydain, Cronicl y Chwe Oes Elis Gruffydd, Annales Oweni Glyndwr, Seith Doethon Rufein, Y Seint Greal, Gwlad Ieuan Fendigaid, a thrydedd gyfres Trioedd Iolo Morganwg, Llyfr Sant Catwg a Poems, Lyric and Pastoral.",
