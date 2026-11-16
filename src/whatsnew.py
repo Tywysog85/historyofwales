@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Ellis Wynne, Lewis Morris and Daniel Rowland of Llangeitho", "Ellis Wynne, Lewis Morris a Daniel Rowland Llangeitho",
+     "Six more people of early eighteenth-century Wales now have full pages with sources beside every claim: Isaac Carter and the first lasting printing press in Wales, Ellis Wynne and the Visions of the Sleeping Bard, the sea captain Barti Ddu of Casnewydd Bach, Theophilus Evans and his Mirror of the First Ages, Lewis Morris of Anglesey, and Daniel Rowland, the great preacher of Llangeitho.",
+     "Mae gan chwech arall o bobl Cymru ddechrau’r ddeunawfed ganrif dudalennau llawn bellach, gyda ffynonellau wrth bob honiad: Isaac Carter a’r wasg argraffu barhaol gyntaf yng Nghymru, Ellis Wynne a Gweledigaetheu y Bardd Cwsc, y capten môr Barti Ddu o Gasnewydd Bach, Theophilus Evans a’i Ddrych y Prif Oesoedd, Lewis Morris o Fôn, a Daniel Rowland, pregethwr mawr Llangeitho.",
+     "person-ellis-wynne.html"),
     ("2026-11-16", "Morgan Llwyd, Henry Vaughan and Sir Henry Morgan", "Morgan Llwyd, Henry Vaughan a Syr Harri Morgan",
      "Eleven more people of Wales in the 1600s now have full pages with sources beside every claim: the Puritans John Penry and William Wroth, the Vicar Prichard and his Welshman’s Candle, John Davies of Mallwyd, the explorer Sir Thomas Button, the poets George Herbert and Henry Vaughan the Silurist, Morgan Llwyd and his Book of the Three Birds, John ap John the first Welsh Quaker, Sir Henry Morgan of Llanrhymni and Elihu Yale of Plas yn Iâl.",
      "Mae gan un ar ddeg arall o bobl Cymru’r 1600au dudalennau llawn bellach, gyda ffynonellau wrth bob honiad: y Piwritaniaid John Penry a William Wroth, y Ficer Prichard a’i Ganwyll y Cymry, John Davies o Fallwyd, y fforiwr Syr Thomas Button, y beirdd George Herbert a Henry Vaughan y Silurist, Morgan Llwyd a’i Lyfr y Tri Aderyn, John ap John y Crynwr Cymreig cyntaf, Syr Harri Morgan o Lanrhymni ac Elihu Yale o Blas yn Iâl.",
