@@ -38514,26 +38514,38 @@
   "cy": {
    "file": "place-carregcennen-cy.m4a",
    "release": "listen-place-cy",
-   "secs": 80.8,
-   "marks": [],
-   "hash": "a2d1695e753a",
+   "secs": 186.5,
+   "marks": [
+    43.61,
+    69.27,
+    104.91,
+    130.97,
+    152.04
+   ],
+   "hash": "86acbcc6d6f3",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 313391
+   "bytes": 759108
   },
   "en": {
    "file": "place-carregcennen-en.m4a",
    "release": "listen-place-en",
-   "secs": 65.6,
-   "marks": [],
-   "hash": "a834adb91d58",
+   "secs": 158.4,
+   "marks": [
+    39.7,
+    61.34,
+    90.6,
+    112.2,
+    129.61
+   ],
+   "hash": "1048e82a4bca",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 273907
+   "bytes": 651555
   }
  },
  "place-carregsamson": {
@@ -38854,26 +38866,38 @@
   "cy": {
    "file": "place-cricieth-cy.m4a",
    "release": "listen-place-cy",
-   "secs": 73.5,
-   "marks": [],
-   "hash": "1ef09c8debc0",
+   "secs": 189.7,
+   "marks": [
+    45.61,
+    69.14,
+    90.26,
+    126.97,
+    153.91
+   ],
+   "hash": "c8ff6e3bec63",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 298531
+   "bytes": 766856
   },
   "en": {
    "file": "place-cricieth-en.m4a",
    "release": "listen-place-en",
-   "secs": 62.8,
-   "marks": [],
-   "hash": "a653a24bafba",
+   "secs": 165.2,
+   "marks": [
+    40.92,
+    62.39,
+    81.09,
+    113.41,
+    136.25
+   ],
+   "hash": "14709e6250eb",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 254796
+   "bytes": 679940
   }
  },
  "place-cwmhir": {
@@ -39004,26 +39028,38 @@
   "cy": {
    "file": "place-dinasbran-cy.m4a",
    "release": "listen-place-cy",
-   "secs": 85.2,
-   "marks": [],
-   "hash": "d2cb57e09d4a",
+   "secs": 179.1,
+   "marks": [
+    42.15,
+    67.21,
+    90.66,
+    126.33,
+    154.21
+   ],
+   "hash": "79228c81d080",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 330323
+   "bytes": 717818
   },
   "en": {
    "file": "place-dinasbran-en.m4a",
    "release": "listen-place-en",
-   "secs": 69.0,
-   "marks": [],
-   "hash": "39cb998c20e0",
+   "secs": 151.9,
+   "marks": [
+    37.83,
+    58.79,
+    79.53,
+    107.7,
+    130.34
+   ],
+   "hash": "f0dfc5f7f2f2",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 282483
+   "bytes": 628042
   }
  },
  "place-dinasemrys": {
@@ -39252,84 +39288,114 @@
   "cy": {
    "file": "place-dolforwyn-cy.m4a",
    "release": "listen-place-cy",
-   "secs": 94.9,
+   "secs": 190.4,
    "marks": [
-    18.54,
-    56.85
+    47.1,
+    76.35,
+    110.6,
+    139.32,
+    153.09
    ],
-   "hash": "62712e0a2d30",
+   "hash": "06d01c066a4e",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 385093
+   "bytes": 773113
   },
   "en": {
    "file": "place-dolforwyn-en.m4a",
    "release": "listen-place-en",
-   "secs": 74.0,
+   "secs": 157.1,
    "marks": [
-    14.26,
-    43.33
+    40.7,
+    64.39,
+    92.91,
+    116.83,
+    128.14
    ],
-   "hash": "7f9e910f254d",
+   "hash": "fdda754a85f1",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 302439
+   "bytes": 645790
   }
  },
  "place-dolwyddelan": {
   "cy": {
    "file": "place-dolwyddelan-cy.m4a",
    "release": "listen-place-cy",
-   "secs": 78.7,
-   "marks": [],
-   "hash": "b9b8451a2de0",
+   "secs": 185.1,
+   "marks": [
+    41.91,
+    63.07,
+    91.86,
+    124.7,
+    152.01
+   ],
+   "hash": "e8f7bdb70a09",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 325303
+   "bytes": 745454
   },
   "en": {
    "file": "place-dolwyddelan-en.m4a",
    "release": "listen-place-en",
-   "secs": 66.8,
-   "marks": [],
-   "hash": "661161363348",
+   "secs": 162.5,
+   "marks": [
+    37.24,
+    60.26,
+    84.88,
+    112.05,
+    135.45
+   ],
+   "hash": "d71945836daf",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 270160
+   "bytes": 665973
   }
  },
  "place-dryslwyn": {
   "cy": {
    "file": "place-dryslwyn-cy.m4a",
    "release": "listen-place-cy",
-   "secs": 75.5,
-   "marks": [],
-   "hash": "f2b10aff2a31",
+   "secs": 157.9,
+   "marks": [
+    46.5,
+    65.8,
+    91.24,
+    120.6,
+    133.61
+   ],
+   "hash": "00a466537945",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 298071
+   "bytes": 633385
   },
   "en": {
    "file": "place-dryslwyn-en.m4a",
    "release": "listen-place-en",
-   "secs": 62.4,
-   "marks": [],
-   "hash": "afbe13a6b8a4",
+   "secs": 133.6,
+   "marks": [
+    40.41,
+    56.6,
+    77.15,
+    102.38,
+    113.24
+   ],
+   "hash": "e3a54efeffff",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 259128
+   "bytes": 545388
   }
  },
  "place-eliseg": {
@@ -39478,26 +39544,36 @@
   "cy": {
    "file": "place-ewloe-cy.m4a",
    "release": "listen-place-cy",
-   "secs": 67.6,
-   "marks": [],
-   "hash": "0b60bd609566",
+   "secs": 136.5,
+   "marks": [
+    38.8,
+    59.7,
+    86.89,
+    111.34
+   ],
+   "hash": "b86d07439e4f",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 264899
+   "bytes": 546321
   },
   "en": {
    "file": "place-ewloe-en.m4a",
    "release": "listen-place-en",
-   "secs": 54.8,
-   "marks": [],
-   "hash": "0a4160187b99",
+   "secs": 118.4,
+   "marks": [
+    35.5,
+    53.79,
+    77.38,
+    97.97
+   ],
+   "hash": "c54216b89154",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 219043
+   "bytes": 478696
   }
  },
  "place-fishguard": {
@@ -39538,34 +39614,38 @@
   "cy": {
    "file": "place-garthcelyn-cy.m4a",
    "release": "listen-place-cy",
-   "secs": 111.5,
+   "secs": 206.6,
    "marks": [
-    15.38,
-    50.01,
-    73.58
+    48.83,
+    69.91,
+    105.44,
+    124.21,
+    165.23
    ],
-   "hash": "c7c5c777102a",
+   "hash": "b4879793b4cd",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 441339
+   "bytes": 823416
   },
   "en": {
    "file": "place-garthcelyn-en.m4a",
    "release": "listen-place-en",
-   "secs": 99.6,
+   "secs": 179.4,
    "marks": [
-    15.15,
-    46.55,
-    65.78
+    46.05,
+    64.2,
+    94.61,
+    110.15,
+    146.39
    ],
-   "hash": "dcd7f722ac9c",
+   "hash": "9fb4fd7d2b0d",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 408112
+   "bytes": 737512
   }
  },
  "place-harlech": {
@@ -40184,34 +40264,38 @@
   "cy": {
    "file": "place-llysrhosyr-cy.m4a",
    "release": "listen-place-cy",
-   "secs": 92.3,
+   "secs": 178.1,
    "marks": [
-    15.13,
-    55.22,
-    67.56
+    47.51,
+    69.84,
+    92.34,
+    124.99,
+    141.96
    ],
-   "hash": "6d994f6f7b42",
+   "hash": "b911dd0ca273",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 360190
+   "bytes": 711799
   },
   "en": {
    "file": "place-llysrhosyr-en.m4a",
    "release": "listen-place-en",
-   "secs": 78.3,
+   "secs": 152.2,
    "marks": [
-    12.51,
-    46.44,
-    57.95
+    42.51,
+    61.91,
+    82.19,
+    107.6,
+    121.06
    ],
-   "hash": "2c44b3f09c00",
+   "hash": "e25397af13b2",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 318541
+   "bytes": 623043
   }
  },
  "place-machynlleth": {
