@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Pentre Ifan, Barclodiad y Gawres and the stones of the first farmers", "Pentre Ifan, Barclodiad y Gawres a meini’r ffermwyr cyntaf",
+     "Fuller pages in English and Welsh for nine places of the Stone Age: Pontnewydd Cave, Paviland, Pentre Ifan, Bryn Celli Ddu, Barclodiad y Gawres, Tinkinswood, Maen Ceti, Parc le Breos and Carreg Samson, with sources beside every claim.",
+     "Tudalennau llawnach yn Gymraeg a Saesneg i naw o leoedd Oes y Cerrig: Ogof Bontnewydd, Paviland, Pentre Ifan, Bryn Celli Ddu, Barclodiad y Gawres, Tinkinswood, Maen Ceti, Parc le Breos a Charreg Samson, gyda ffynonellau wrth bob honiad.",
+     "place-pentreifan.html"),
     ("2026-11-16", "Gareth Bale, Lauren Price and the gold post box of Flint", "Gareth Bale, Lauren Price a blwch post aur y Fflint",
      "Fuller pages in English and Welsh for six more people of Wales today: Charlotte Church, Sam Warburton, Gareth Bale, Taron Egerton, Jade Jones and Lauren Price, with sources beside every claim. Every person of today’s Wales now has a full page.",
      "Tudalennau llawnach yn Gymraeg a Saesneg i chwech arall o bobl Cymru heddiw: Charlotte Church, Sam Warburton, Gareth Bale, Taron Egerton, Jade Jones a Lauren Price, gyda ffynonellau wrth bob honiad. Mae gan bob un o bobl Cymru heddiw dudalen lawn bellach.",
