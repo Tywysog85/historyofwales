@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Age of Kings, told in full", "Oes y Brenhinoedd, yn llawn",
+     "Every Age of Kings page on the timeline is now a three-minute read: the Ricemarch Psalter signed by its makers at Llanbadarn, Gruffudd ap Llywelyn’s queen Ealdgyth, Bleddyn’s law on the size of a homestead, the evening attack at Mynydd Carn, the word Mabinogi, and King Magnus’s arrow in the Menai Strait.",
+     "Mae pob tudalen o Oes y Brenhinoedd ar y llinell amser yn ddarlleniad tri munud bellach: Sallwyr Rhygyfarch wedi’i lofnodi gan ei wneuthurwyr yn Llanbadarn, Ealdgyth brenhines Gruffudd ap Llywelyn, cyfraith Bleddyn ar faint tyddyn, yr ymosodiad gyda’r hwyr ym Mynydd Carn, y gair Mabinogi, a saeth y Brenin Magnus yn y Fenai.",
+     "event-the-ricemarch-psalter.html"),
     ("2026-11-16", "Every old Welsh text, in one place", "Pob hen destun Cymraeg, mewn un lle",
      "A new page names every early Welsh text and every single poem of the Books of Aneirin and Taliesin, the Black Book and the Red Book, and 33 texts have pages of their own for the first time: the englyn on Padarn’s staff, the stanzas of the months, Arthur and Caledfwlch, King March’s ears, the Welsh tales of Walter Map, and the tales the people of Eryri told Edward Lhuyd.",
      "Mae tudalen newydd yn enwi pob testun Cymraeg cynnar a phob cerdd unigol yn Llyfrau Aneirin a Thaliesin, y Llyfr Du a’r Llyfr Coch, ac mae gan 33 o destunau eu tudalennau eu hunain am y tro cyntaf: englyn ffon Padarn, englynion y misoedd, Arthur a Chaledfwlch, clustiau March, chwedlau Cymreig Walter Map, a’r straeon a adroddodd pobl Eryri wrth Edward Lhuyd.",
