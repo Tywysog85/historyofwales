@@ -310,7 +310,8 @@
   "britannica": "https://www.britannica.com/topic/De-excidio-et-conquestu-Britanniae"
  },
  "event:glyndwrs-rising": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:grand-slam": {
   "cy": "Pencampwriaeth y Chwe Gwlad 2005"
@@ -372,6 +373,7 @@
  },
  "event:investiture-at-caernarfon": {
   "cy": "Castell Caernarfon",
+  "britannica": "https://www.britannica.com/place/Caernarfon-Castle",
   "coflein": "https://coflein.gov.uk/en/site/95318"
  },
  "event:iron-at-merthyr": {
@@ -540,22 +542,27 @@
   "britannica": "https://www.britannica.com/biography/Gruffudd-ap-Llywelyn"
  },
  "event:owain-gwynedd": {
-  "cy": "Owain Gwynedd"
+  "cy": "Owain Gwynedd",
+  "britannica": "https://www.britannica.com/biography/Owain-Gwynedd"
  },
  "event:owain-gwynedd-dies": {
-  "cy": "Owain Gwynedd"
+  "cy": "Owain Gwynedd",
+  "britannica": "https://www.britannica.com/biography/Owain-Gwynedd"
  },
  "event:owain-is-never-taken": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:owain-lawgoch-sails": {
   "cy": "Owain Lawgoch"
  },
  "event:owain-tudur-and-the-queen": {
-  "cy": "Owain Tudur"
+  "cy": "Owain Tudur",
+  "britannica": "https://www.britannica.com/biography/Owen-Tudor"
  },
  "event:owain-writes-to-scotland-and-ireland": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:padarn-at-llanbadarn-fawr": {
   "cy": "Padarn"
@@ -576,24 +583,28 @@
   "britannica": "https://www.britannica.com/biography/Saint-Patrick"
  },
  "event:pelagius": {
-  "cy": "Pelagius"
+  "cy": "Pelagius",
+  "britannica": "https://www.britannica.com/biography/Pelagius-Christian-theologian"
  },
  "event:pembroke-dock": {
   "cy": "Doc Penfro",
   "coflein": "https://coflein.gov.uk/en/site/33204"
  },
  "event:plaid-cymru-founded": {
-  "cy": "Plaid Cymru"
+  "cy": "Plaid Cymru",
+  "britannica": "https://www.britannica.com/topic/Plaid-Cymru"
  },
  "event:plaid-cymru-leads-wales": {
   "cy": "Etholiad Senedd Cymru, 2026"
  },
  "event:pontcysyllte-opens": {
   "cy": "Dyfrbont Pontcysyllte",
+  "britannica": "https://www.britannica.com/place/Pontcysyllte-aqueduct",
   "coflein": "https://coflein.gov.uk/en/site/34410"
  },
  "event:pontcysyllte-world-heritage": {
   "cy": "Dyfrbont Pontcysyllte",
+  "britannica": "https://www.britannica.com/place/Pontcysyllte-aqueduct",
   "coflein": "https://coflein.gov.uk/en/site/34410"
  },
  "event:prince-of-wales": {
@@ -815,10 +826,11 @@
   "britannica": "https://www.britannica.com/topic/Church-in-Wales"
  },
  "event:the-circulating-schools": {
-  "cy": "Griffith Jones, Llanddowror"
+  "cy": "Griffith Jones, Llanddowror",
+  "britannica": "https://www.britannica.com/biography/Griffith-Jones"
  },
  "event:the-clearing-of-epynt": {
-  "cy": "Chwalfa Epynt"
+  "cy": "Mynydd Epynt"
  },
  "event:the-coal-exchange-opens": {
   "cy": "Y Gyfnewidfa Lo",
@@ -982,7 +994,8 @@
   "britannica": "https://www.britannica.com/topic/Historia-regum-Britanniae"
  },
  "event:the-king-who-became-prince": {
-  "cy": "Owain Gwynedd"
+  "cy": "Owain Gwynedd",
+  "britannica": "https://www.britannica.com/biography/Owain-Gwynedd"
  },
  "event:the-language-petition": {
   "cy": "Deddf Llysoedd Cymreig 1942"
@@ -1104,7 +1117,8 @@
   "britannica": "https://www.britannica.com/topic/The-Red-Book-of-Hergest"
  },
  "event:the-red-dragon-made-official": {
-  "cy": "Baner Cymru"
+  "cy": "Baner Cymru",
+  "britannica": "https://www.britannica.com/topic/flag-of-Wales"
  },
  "event:the-ricemarch-psalter": {
   "cy": "Sallwyr Rhygyfarch"
@@ -1292,7 +1306,8 @@
   "cy": "Elfodd"
  },
  "event:wales-and-france-make-a-treaty": {
-  "cy": "Owain Glyn Dŵr"
+  "cy": "Owain Glyn Dŵr",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "event:wales-at-the-world-cup": {
   "cy": "Cwpan y Byd Pêl-droed 1958"
@@ -1612,7 +1627,8 @@
  },
  "person:caswallon": {
   "cy": "Caswallawn fab Beli",
-  "odnb": "https://www.oxforddnb.com/view/article/4863"
+  "odnb": "https://www.oxforddnb.com/view/article/4863",
+  "britannica": "https://www.britannica.com/biography/Cassivellaunus"
  },
  "person:catherine-zeta-jones": {
   "cy": "Catherine Zeta-Jones",
@@ -1670,7 +1686,8 @@
  },
  "person:clive-granger": {
   "cy": "Clive Granger",
-  "odnb": "https://www.oxforddnb.com/view/article/101749"
+  "odnb": "https://www.oxforddnb.com/view/article/101749",
+  "britannica": "https://www.britannica.com/biography/Clive-Granger"
  },
  "person:clive-sullivan": {
   "cy": "Clive Sullivan",
@@ -2036,7 +2053,8 @@
   "cy": "George Herbert",
   "dwb": "https://biography.wales/article/s-HERB-GEO-1593",
   "odnb": "https://www.oxforddnb.com/view/article/13025",
-  "britannica": "https://www.britannica.com/biography/George-Herbert"
+  "britannica": "https://www.britannica.com/biography/George-Herbert",
+  "histparl": "https://www.historyofparliamentonline.org/volume/1604-1629/member/herbert-george-1593-1633"
  },
  "person:geraint-evans": {
   "cy": "Geraint Evans (canwr opera)",
@@ -2086,7 +2104,8 @@
  "person:griffith-jones": {
   "cy": "Griffith Jones, Llanddowror",
   "dwb": "https://biography.wales/article/s-JONE-GRI-1683",
-  "odnb": "https://www.oxforddnb.com/view/article/15006"
+  "odnb": "https://www.oxforddnb.com/view/article/15006",
+  "britannica": "https://www.britannica.com/biography/Griffith-Jones"
  },
  "person:gronw-pebr": {
   "cy": "Gronw Pebr"
@@ -2281,7 +2300,7 @@
   "cy": "Hugh Myddelton",
   "odnb": "https://www.oxforddnb.com/view/article/19683",
   "britannica": "https://www.britannica.com/biography/Sir-Hugh-Myddelton-1st-Baronet",
-  "histparl": "http://www.historyofparliamentonline.org/volume/1604-1629/member/myddelton-hugh-1560-1631"
+  "histparl": "https://www.historyofparliamentonline.org/volume/1604-1629/member/myddelton-hugh-1560-1631"
  },
  "person:hugh-owen-thomas": {
   "cy": "Hugh Owen Thomas",
@@ -2292,7 +2311,7 @@
   "cy": "Humphrey Lhuyd",
   "dwb": "https://biography.wales/article/s12-LLWY-HUM-1527",
   "odnb": "https://www.oxforddnb.com/view/article/16867",
-  "histparl": "http://www.historyofparliamentonline.org/volume/1558-1603/member/lloyd-%28lhuyd%29-humphrey-%29-1527-68"
+  "histparl": "https://www.historyofparliamentonline.org/volume/1558-1603/member/lloyd-%28lhuyd%29-humphrey-%29-1527-68"
  },
  "person:hywel-ab-owain": {
   "cy": "Hywel ab Owain Gwynedd",
@@ -2495,7 +2514,7 @@
   "cy": "John Price",
   "dwb": "https://biography.wales/article/s-PRIC-JOH-1502",
   "odnb": "https://www.oxforddnb.com/view/article/22752",
-  "histparl": "http://www.historyofparliamentonline.org/volume/1509-1558/member/price-sir-john-15012-55"
+  "histparl": "https://www.historyofparliamentonline.org/volume/1509-1558/member/price-sir-john-15012-55"
  },
  "person:john-rhys": {
   "cy": "John Rhŷs",
@@ -2835,12 +2854,14 @@
   "britannica": "https://www.britannica.com/biography/Myrddin-Wyllt"
  },
  "person:neil-kinnock": {
-  "cy": "Neil Kinnock"
+  "cy": "Neil Kinnock",
+  "britannica": "https://www.britannica.com/biography/Neil-Kinnock-Baron-Kinnock-of-Bedwellty"
  },
  "person:nennius": {
   "cy": "Nennius",
   "dwb": "https://biography.wales/article/s-NENN-IUS-0800",
-  "odnb": "https://www.oxforddnb.com/view/article/19892"
+  "odnb": "https://www.oxforddnb.com/view/article/19892",
+  "britannica": "https://www.britannica.com/biography/Nennius"
  },
  "person:nest": {
   "cy": "Nest ferch Rhys ap Tewdwr",
@@ -2866,7 +2887,8 @@
  "person:om-edwards": {
   "cy": "Owen Morgan Edwards",
   "dwb": "https://biography.wales/article/s-EDWA-MOR-1858",
-  "odnb": "https://www.oxforddnb.com/view/article/32984"
+  "odnb": "https://www.oxforddnb.com/view/article/32984",
+  "britannica": "https://www.britannica.com/biography/Owen-Morgan-Edwards"
  },
  "person:owain-ab-urien": {
   "cy": "Owain ab Urien"
@@ -2877,7 +2899,8 @@
  "person:owain-cyfeiliog": {
   "cy": "Owain Cyfeiliog",
   "dwb": "https://biography.wales/article/s-OWAI-CYF-1130",
-  "odnb": "https://www.oxforddnb.com/view/article/20981"
+  "odnb": "https://www.oxforddnb.com/view/article/20981",
+  "britannica": "https://www.britannica.com/biography/Owain-Cyfeiliog"
  },
  "person:owain-foel": {
   "odnb": "https://www.oxforddnb.com/view/article/49381"
@@ -2885,12 +2908,14 @@
  "person:owain-glyndwr": {
   "cy": "Owain Glyn Dŵr",
   "dwb": "https://biography.wales/article/s-OWAI-GLY-1354",
-  "odnb": "https://www.oxforddnb.com/view/article/10816"
+  "odnb": "https://www.oxforddnb.com/view/article/10816",
+  "britannica": "https://www.britannica.com/biography/Owain-Glyn-Dwr"
  },
  "person:owain-gwynedd": {
   "cy": "Owain Gwynedd",
   "dwb": "https://biography.wales/article/s-OWAI-GWY-1100",
-  "odnb": "https://www.oxforddnb.com/view/article/20979"
+  "odnb": "https://www.oxforddnb.com/view/article/20979",
+  "britannica": "https://www.britannica.com/biography/Owain-Gwynedd"
  },
  "person:owain-lawgoch": {
   "cy": "Owain Lawgoch",
@@ -2905,7 +2930,8 @@
  "person:owain-tudur": {
   "cy": "Owain Tudur",
   "dwb": "https://biography.wales/article/s-OWAI-TUD-1400",
-  "odnb": "https://www.oxforddnb.com/view/article/27797"
+  "odnb": "https://www.oxforddnb.com/view/article/27797",
+  "britannica": "https://www.britannica.com/biography/Owen-Tudor"
  },
  "person:pabo-post-prydain": {
   "cy": "Pabo Post Prydain",
@@ -2934,7 +2960,8 @@
  },
  "person:pelagius": {
   "cy": "Pelagius",
-  "odnb": "https://www.oxforddnb.com/view/article/21784"
+  "odnb": "https://www.oxforddnb.com/view/article/21784",
+  "britannica": "https://www.britannica.com/biography/Pelagius-Christian-theologian"
  },
  "person:peredur": {
   "cy": "Peredur fab Efrawg",
@@ -3016,7 +3043,8 @@
   "odnb": "https://www.oxforddnb.com/view/article/106753"
  },
  "person:rhiannon": {
-  "cy": "Rhiannon"
+  "cy": "Rhiannon",
+  "britannica": "https://www.britannica.com/topic/Rhiannon"
  },
  "person:rhodri-mawr": {
   "cy": "Rhodri Mawr",
@@ -3340,7 +3368,7 @@
   "cy": "Thomas Williams, Llanidan",
   "dwb": "https://biography.wales/article/s-WILL-THO-1737",
   "odnb": "https://www.oxforddnb.com/view/article/38133",
-  "histparl": "http://www.historyofparliamentonline.org/volume/1790-1820/member/williams-thomas-1737-1802"
+  "histparl": "https://www.historyofparliamentonline.org/volume/1790-1820/member/williams-thomas-1737-1802"
  },
  "person:tom-ellis": {
   "cy": "Thomas Edward Ellis",
@@ -3559,6 +3587,7 @@
  },
  "place:caernarfon": {
   "cy": "Castell Caernarfon",
+  "britannica": "https://www.britannica.com/place/Caernarfon-Castle",
   "coflein": "https://coflein.gov.uk/en/site/95318",
   "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3814"
  },
@@ -3892,6 +3921,7 @@
  },
  "place:pontcysyllte": {
   "cy": "Dyfrbont Pontcysyllte",
+  "britannica": "https://www.britannica.com/place/Pontcysyllte-aqueduct",
   "coflein": "https://coflein.gov.uk/en/site/34410",
   "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1601"
  },
@@ -3994,6 +4024,7 @@
  },
  "place:vallecrucis": {
   "cy": "Abaty Glyn y Groes",
+  "britannica": "https://www.britannica.com/place/Valle-Crucis-Abbey",
   "coflein": "https://coflein.gov.uk/en/site/95205",
   "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19693"
  },
