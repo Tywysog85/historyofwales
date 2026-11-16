@@ -340,16 +340,21 @@ def main():
         print("BREVO_API_KEY, BREVO_LIST_ID and BREVO_SENDER are not all set, so nothing was sent.")
         return
     if test_to:
-        try:   # a test copy goes only to test_to, then the draft is deleted so it can never be sent to the list
+        # a test copy goes only to test_to, then the draft is deleted so it can never be sent to the list.
+        # Brevo only sends tests to addresses that are already contacts in Brevo (on any list).
+        made = None
+        try:
             made = api("/emailCampaigns", {"name": "TEST " + subject, "subject": "[Test] " + subject,
                                            "sender": {"name": "History of Wales", "email": sender}, "htmlContent": doc,
                                            "previewText": preview}, key)
             api(f"/emailCampaigns/{made['id']}/sendTest", {"emailTo": [test_to]}, key)
-            api(f"/emailCampaigns/{made['id']}", None, key, method="DELETE")
             print("Brevo sent a test copy to", test_to)
         except urllib.error.HTTPError as err:
             print("Brevo refused the test:", err.code, err.read().decode()[:500])
             sys.exit(1)
+        finally:
+            if made:
+                api(f"/emailCampaigns/{made['id']}", None, key, method="DELETE")
         return
     try:
         made = api("/emailCampaigns", {"name": subject, "subject": subject, "sender": {"name": "History of Wales", "email": sender},
