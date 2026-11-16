@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Castles of Glyndŵr’s Wales, part one", "Cestyll Cymru Glyndŵr, rhan un",
+     "Fuller pages on seven places of the age of Owain Glyndŵr: Harlech, his home and court, Machynlleth, where he was crowned, Conwy, taken by his cousins on Good Friday 1401, and Caernarfon, Beaumaris, Rhuddlan and Pembroke, with sources.",
+     "Tudalennau llawnach ar saith lle o oes Owain Glyndŵr: Harlech, ei gartref a’i lys, Machynlleth, lle’i coronwyd, Conwy, a gipiwyd gan ei gefndryd ar Ddydd Gwener y Groglith 1401, a Chaernarfon, Biwmares, Rhuddlan a Phenfro, gyda ffynonellau.",
+     "place-harlech.html"),
     ("2026-11-16", "Abbeys and castles of the princes, part three", "Abatai a chestyll y tywysogion, rhan tri",
      "Fuller pages on nine more places of the Age of the Princes: Abbey Cwmhir, Powis Castle, Kidwelly, Valle Crucis, Talley, Basingwerk, Neath Abbey, Llanthony and Cymer, with sources.",
      "Tudalennau llawnach ar naw lle arall o Oes y Tywysogion: Abaty Cwm-hir, Castell Powys, Cydweli, Glyn y Groes, Talyllychau, Dinas Basing, Abaty Nedd, Llanddewi Nant Hodni a Chymer, gyda ffynonellau.",
