@@ -13,6 +13,14 @@ CITES = {
     "e3-anglesey-wiki": wp("Anglesey", "Anglesey",
         "In AD 60 Suetonius Paulinus attacked Môn with his Batavian troops as a surprise vanguard and destroyed the shrine and the sacred groves; Agricola brought the island under Rome in 78; Castell Bryn Gwyn near Llanidan was a Neolithic site that became a hillfort, used until the Roman period; poetic names of the island include Ynys Dywyll for its groves, Ynys y Cedairn for its royal courts, and Gerald of Wales’s Môn Mam Cymru.",
         "Yn 60 OC ymosododd Suetonius Paulinus ar Fôn gyda’i filwyr Batafaidd yn flaenfyddin annisgwyl, a dinistrio’r gysegrfa a’r llwyni sanctaidd; daeth Agricola â’r ynys dan Rufain yn 78; safle Neolithig oedd Castell Bryn Gwyn ger Llanidan a ddaeth yn fryngaer, a ddefnyddiwyd hyd at gyfnod y Rhufeiniaid; ymhlith enwau barddol yr ynys mae Ynys Dywyll am ei llwyni, Ynys y Cedairn am ei llysoedd brenhinol, a Môn Mam Cymru Gerallt Gymro."),
+    "e3-amph-net": src("Caerleon Net", "Caerleon Net", "Excavation of the Amphitheatre", "Caerleon Net, local history", "Caerleon Net, hanes lleol",
+        "Remains of some 75 amphitheatres are known across the Roman Empire, and Caerleon’s is the best preserved in Britain; known from the Middle Ages as King Arthur’s Round Table, a circular earthwork round a deep hollow until 1926; villagers dug into it for building stone; first dug in 1909–10 by the Liverpool Committee for Excavation and Research in Wales and the Marches; in 1926 about 30,000 tons of soil were moved.",
+        "Mae olion tua 75 o amffitheatrau yn hysbys drwy’r Ymerodraeth Rufeinig, ac un Caerllion yw’r gorau ei gyflwr ym Mhrydain; fe’i gelwid ers yr Oesoedd Canol yn Fwrdd Crwn Arthur, gwrthglawdd crwn o gylch pant dwfn hyd 1926; cloddiai’r pentrefwyr iddo am gerrig adeiladu; cloddiwyd gyntaf yn 1909–10 gan Bwyllgor Lerpwl dros Gloddio ac Ymchwil yng Nghymru a’r Gororau; yn 1926 symudwyd tua 30,000 tunnell o bridd.",
+        url="https://www.caerleon.net/history/amphexcav"),
+    "e3-amph-curse": src("Caerleon Net", "Caerleon Net", "The Caerleon Curse", "Caerleon Net, local history", "Caerleon Net, hanes lleol",
+        "A lead tablet about 10 cm square, with two nail holes, found in 1926 in the debris of the northern half of the arena; addressed to Nemesis: “Lady Nemesis, I give thee a cloak and a pair of boots; let him who took them not redeem them (unless) with his own blood”; perhaps left at the shrine of Nemesis by the main entrance.",
+        "Llechen blwm tua 10 cm sgwâr, gyda dau dwll hoelen, a gafwyd yn 1926 yn rwbel hanner gogleddol yr arena; wedi’i chyfeirio at Nemesis: “Arglwyddes Nemesis, rhoddaf iti glogyn a phâr o esgidiau; na foed i’r sawl a’u cymerodd eu hadbrynu (oni bai) â’i waed ei hun”; efallai iddi gael ei gadael yng nghysegrfa Nemesis wrth y brif fynedfa.",
+        url="https://caerleon.net/history/amphexcav/page10.html"),
 }
 
 ADD = {}
@@ -195,4 +203,134 @@ ADD["The fortress at Caerleon"] = dict(en=[
     "Ymhell wedi i’r lleng fynd, roedd Caerllion dan arglwyddi Cymreig. Yn 1155 cydnabuwyd Morgan ab Owain, ŵyr y Brenin Caradog ap Gruffudd, gan Harri II yn arglwydd Caerllion.[[cite:ro-caerleon-wiki]] Yn 1171 ymosododd Iorwerth ab Owain a’i ddau fab ar y dref a llosgi’r castell, ac arhosodd Caerllion yn nwylo’r Cymry nes i William Marshal ei chipio oddi ar Forgan ap Hywel yn 1217.[[cite:ro-caerleon-wiki]]",
     "## Tennyson yn yr Hanbury Arms",
     "Denodd enw Caerllion fel llys Arthur Alfred Tennyson yno. Arhosodd yn yr Hanbury Arms tra ysgrifennai ei Morte d’Arthur, a ddaeth yn rhan o’i Idylls of the King.[[cite:ro-caerleon-wiki]] Ymhell cyn hynny, roedd Sieffre o Fynwy wedi adrodd sut y sefydlodd yr hen frenin Beli y ddinas a’i henwi’n Gaerosg, y gaer ar Wysg, y bwysicaf o’r holl ddinasoedd a gododd.[[cite:ro-caerleon-wiki]]",
+])
+
+ADD["Agricola completes the conquest"] = dict(en=[
+    "## The hammer fighters",
+    "The name of the Ordovices is thought to mean ‘hammer fighters’. It comes from old words for a hammer and for fighting, the same words that gave Welsh gordd, a sledgehammer, and Middle Welsh gwyth.[[cite:ordovices-wiki]] Their lands lay in the north of Wales, between the Silures to the south and the Deceangli to the north-east. The geographer Ptolemy named two of their towns, Branogenium, most likely at Leintwardine, and Mediolanum, though neither has been surely found.[[cite:ordovices-wiki]]",
+    "## A general who knew the island",
+    "Agricola had seen Môn before. Seventeen years earlier, as a young officer, he had served on the staff of Suetonius Paulinus, the governor who first led the legions to the Menai.[[cite:e3-paulinus-wiki]] Now he came back as governor himself to finish what Paulinus had begun.",
+    "## Dinas Dinorwig",
+    "No one knows where Agricola fought the Ordovices. The historian J. E. Lloyd suggested that their name lives on in Dinas Dinorwig, ‘the fort of the Ordovices’, a hillfort that closes in a hectare of land about three kilometres from the Menai Strait.[[cite:ordovices-wiki]] If he was right, the hammer fighters are still remembered on the map of Arfon.",
+], cy=[
+    "## Ymladdwyr y morthwyl",
+    "Credir mai ystyr enw’r Ordoficiaid yw ‘ymladdwyr y morthwyl’. Daw o hen eiriau am forthwyl ac am ymladd, yr un geiriau a roddodd i’r Gymraeg gordd a’r gair Cymraeg Canol gwyth.[[cite:ordovices-wiki]] Roedd eu tiroedd yng ngogledd Cymru, rhwng y Silwriaid i’r de a’r Deceangli i’r gogledd-ddwyrain. Enwodd y daearyddwr Ptolemi ddwy o’u trefi, Branogenium, yn Leintwardine yn fwyaf tebygol, a Mediolanum, er na chafwyd yr un ohonynt i sicrwydd.[[cite:ordovices-wiki]]",
+    "## Cadfridog a adwaenai’r ynys",
+    "Roedd Agricola wedi gweld Môn o’r blaen. Ddwy flynedd ar bymtheg ynghynt, yn swyddog ifanc, bu’n gwasanaethu ar staff Suetonius Paulinus, y llywodraethwr a arweiniodd y llengoedd gyntaf at y Fenai.[[cite:e3-paulinus-wiki]] Yn awr daeth yn ôl yn llywodraethwr ei hun i orffen yr hyn a ddechreuodd Paulinus.",
+    "## Dinas Dinorwig",
+    "Nid oes neb yn gwybod ble ymladdodd Agricola â’r Ordoficiaid. Awgrymodd yr hanesydd J. E. Lloyd fod eu henw’n byw yn Ninas Dinorwig, ‘caer yr Ordoficiaid’, bryngaer sy’n cau hectar o dir tua thri chilometr o’r Fenai.[[cite:ordovices-wiki]] Os oedd yn iawn, cofir ymladdwyr y morthwyl ar fap Arfon o hyd.",
+])
+
+ADD["The fort of Segontium"] = dict(en=[
+    "## The strong place",
+    "The name Segontium comes from the river Seiont, or from a British settlement named after it, and may be translated ‘strong place’. In Old Welsh it was Cair Segeint.[[cite:ro-segontium-wiki]] A Roman road joined it to the legionary fortress at Chester, and from its hill above the estuary it had a fine view of the Menai Strait.[[cite:ro-segontium-wiki]]",
+    "## A fort of stone",
+    "In the first half of the second century its timber defences were rebuilt in stone, and a large courtyard house with its own small bath house was built inside. It may have been the home of an important official, perhaps the man in charge of the mines of the region.[[cite:ro-segontium-wiki]] An inscription on an aqueduct of the time of the emperor Septimius Severus names the First Cohort of the Sunici, first raised among the Sunici of what is now Belgium. In its last centuries the fort’s chief task was to guard the coast of north Wales against raiders from Ireland.[[cite:ro-segontium-wiki]]",
+    "## Remembered by the Britons",
+    "The Historia Brittonum counted Cair Segeint among the 28 cities of Britain. In the eleventh century the Normans raised a motte nearby, and the settlement around it became the beginning of the town of Caernarfon.[[cite:ro-segontium-wiki]] Around the fort a civilian settlement, the temple of Mithras and a cemetery have been found, and the fort has a place in modern novels too, in Mary Stewart’s The Crystal Cave and The Hollow Hills.[[cite:ro-segontium-wiki]]",
+], cy=[
+    "## Y lle cadarn",
+    "Daw’r enw Segontium o afon Seiont, neu o anheddiad Brythonig a enwyd ar ei hôl, a gellir ei gyfieithu’n ‘lle cadarn’. Yn yr Hen Gymraeg Cair Segeint ydoedd.[[cite:ro-segontium-wiki]] Roedd ffordd Rufeinig yn ei chysylltu â’r gaer lengol yng Nghaer, ac o’i bryn uwchben yr aber roedd golwg wych ar y Fenai.[[cite:ro-segontium-wiki]]",
+    "## Caer o gerrig",
+    "Yn hanner cyntaf yr ail ganrif ailgodwyd ei hamddiffynfeydd pren mewn carreg, a chodwyd tŷ cwrt mawr gyda’i faddondy bach ei hun y tu mewn. Efallai mai cartref swyddog pwysig ydoedd, y gŵr a ofalai am fwyngloddiau’r ardal efallai.[[cite:ro-segontium-wiki]] Mae arysgrif ar draphont ddŵr o oes yr ymerawdwr Septimius Severus yn enwi Cohort Cyntaf y Sunici, a godwyd gyntaf ymhlith y Sunici yn yr hyn sydd heddiw’n Wlad Belg. Yn ei chanrifoedd olaf prif waith y gaer oedd gwarchod arfordir gogledd Cymru rhag ysbeilwyr o Iwerddon.[[cite:ro-segontium-wiki]]",
+    "## Yng nghof y Brythoniaid",
+    "Cyfrifodd yr Historia Brittonum Gair Segeint ymhlith 28 dinas Prydain. Yn yr unfed ganrif ar ddeg cododd y Normaniaid domen gerllaw, a daeth y pentref o’i chwmpas yn ddechrau tref Caernarfon.[[cite:ro-segontium-wiki]] O gwmpas y gaer cafwyd pentref sifil, teml Mithras a mynwent, ac mae lle i’r gaer mewn nofelau modern hefyd, yn The Crystal Cave a The Hollow Hills gan Mary Stewart.[[cite:ro-segontium-wiki]]",
+])
+
+ADD["Roman gold at Dolaucothi"] = dict(en=[
+    "## Gold before Rome",
+    "The gold of the Cothi may have been won long before the Romans came. Archaeology suggests that work here may have begun in the Bronze Age, perhaps by washing the gold-bearing gravels of the river.[[cite:ro-dolau-wiki]] Apart from the gold-belt of Dolgellau, these are the only mines for Welsh gold.[[cite:ro-dolau-wiki]]",
+    "The governor Frontinus, who brought the Silures and the Demetae under Rome, set up a web of small forts nine to twelve miles apart, and he probably built the fort at Pumsaint largely to work the gold. Ptolemy’s map names it Luentinum.[[cite:ro-dolau-wiki]]",
+    "## Snake bracelets",
+    "The hoard found here in the eighteenth century included a wheel brooch and snake bracelets, so called because the gold was soft enough to be coiled round the arm. In 1844 the geologist Henry De la Beche found a piece of gold ore on the site, proving that gold was there.[[cite:ro-dolau-wiki]]",
+    "## The soldiers’ mill",
+    "Above the road from Pumsaint to Caeo lies a pool called Melin-y-Milwyr, the soldiers’ mill. It was thought to be modern, until the water fell low in 1970 and pieces of more than a hundred Roman pots were found in it, from the late first century to the end of the fourth. Its name suggests that the Romans may have used water mills here, perhaps to crush the ore.[[cite:ro-dolau-wiki]] The Roman way of washing away the hillside with water, described by Pliny the Elder, was still used in Britain in the nineteenth century.[[cite:ro-dolau-wiki]]",
+], cy=[
+    "## Aur cyn Rhufain",
+    "Efallai fod aur y Cothi wedi’i ennill ymhell cyn i’r Rhufeiniaid ddod. Mae archaeoleg yn awgrymu y gall gwaith yma fod wedi dechrau yn Oes yr Efydd, drwy olchi graean aur yr afon efallai.[[cite:ro-dolau-wiki]] Ar wahân i wregys aur Dolgellau, dyma’r unig fwyngloddiau aur Cymreig.[[cite:ro-dolau-wiki]]",
+    "Cododd y llywodraethwr Frontinus, a ddaeth â’r Silwriaid a’r Demetae dan Rufain, rwydwaith o gaerau bach naw i ddeuddeg milltir oddi wrth ei gilydd, ac mae’n debyg iddo godi’r gaer ym Mhumsaint yn bennaf i weithio’r aur. Mae map Ptolemi’n ei henwi’n Luentinum.[[cite:ro-dolau-wiki]]",
+    "## Breichledau neidr",
+    "Roedd y celc a gafwyd yma yn y ddeunawfed ganrif yn cynnwys tlws olwyn a breichledau neidr, a elwir felly am fod yr aur yn ddigon meddal i’w dorchi am y fraich. Yn 1844 cafodd y daearegwr Henry De la Beche ddarn o fwyn aur ar y safle, gan brofi bod aur yno.[[cite:ro-dolau-wiki]]",
+    "## Melin y milwyr",
+    "Uwchben y ffordd o Bumsaint i Gaeo mae pwll o’r enw Melin-y-Milwyr. Credid ei fod yn fodern, nes i’r dŵr ostwng yn 1970 a chafwyd ynddo ddarnau o fwy na chant o lestri Rhufeinig, o ddiwedd y ganrif gyntaf hyd ddiwedd y bedwaredd. Mae’r enw’n awgrymu efallai i’r Rhufeiniaid ddefnyddio melinau dŵr yma, i falu’r mwyn efallai.[[cite:ro-dolau-wiki]] Roedd y dull Rhufeinig o olchi llethr y bryn ymaith â dŵr, a ddisgrifiwyd gan Pliny yr Hynaf, yn dal i gael ei ddefnyddio ym Mhrydain yn y bedwaredd ganrif ar bymtheg.[[cite:ro-dolau-wiki]]",
+])
+
+ADD["The amphitheatre at Caerleon"] = dict(en=[
+    "## The best in Britain",
+    "Remains of some seventy-five amphitheatres are known across the Roman Empire, and Caerleon’s is the best preserved in Britain.[[cite:e3-amph-net]] It stood outside the west wall of the fortress, where a civilian settlement and a bath house already stood. Its inner walls were plastered white, with red lines painted on to look like fine cut stone.[[cite:ro-amph-cadw]]",
+    "## Boxes and cells",
+    "The central entrances on each side led to private boxes for the officers. In the rooms beneath, gladiators, prisoners or wild animals waited before they were let into the arena.[[cite:ro-amph-cadw]] Over the years it was repaired and changed: new buttresses were added to the outer wall, some entrances were blocked, and the shrine to Nemesis was made in the room under the east box.[[cite:ro-amph-cadw]]",
+    "## A curse for a thief",
+    "In 1926 the diggers found a small tablet of lead, about ten centimetres square, in the debris of the arena. Someone had scratched on it a prayer to the goddess Nemesis: ‘Lady Nemesis, I give thee a cloak and a pair of boots; let him who took them not redeem them unless with his own blood.’[[cite:e3-amph-curse]] Whoever lost his cloak and boots, a soldier or perhaps a gladiator, left the punishment of the thief to the goddess.",
+    "## Stone for the village",
+    "Before the Wheelers came, the people of Caerleon had long dug into the great bank for building stone. The first proper dig was in 1909 and 1910, by the Liverpool Committee for Excavation and Research in Wales and the Marches.[[cite:e3-amph-net]]",
+], cy=[
+    "## Y gorau ym Mhrydain",
+    "Mae olion tua phymtheg a thrigain o amffitheatrau yn hysbys drwy’r Ymerodraeth Rufeinig, ac un Caerllion yw’r gorau ei gyflwr ym Mhrydain.[[cite:e3-amph-net]] Safai y tu allan i fur gorllewinol y gaer, lle’r oedd pentref sifil a baddondy eisoes. Plastrwyd ei muriau mewnol yn wyn, gyda llinellau coch wedi’u paentio arnynt i edrych fel cerrig nadd cain.[[cite:ro-amph-cadw]]",
+    "## Blychau a chelloedd",
+    "Arweiniai’r mynedfeydd canol ar bob ochr at flychau preifat i’r swyddogion. Yn yr ystafelloedd oddi tanynt, arhosai gladiatoriaid, carcharorion neu anifeiliaid gwyllt cyn eu gollwng i’r arena.[[cite:ro-amph-cadw]] Dros y blynyddoedd fe’i hatgyweiriwyd a’i newid: ychwanegwyd bwtresi newydd at y mur allanol, caewyd rhai mynedfeydd, a gwnaed cysegrfa Nemesis yn yr ystafell o dan y blwch dwyreiniol.[[cite:ro-amph-cadw]]",
+    "## Melltith ar leidr",
+    "Yn 1926 cafodd y cloddwyr lechen fach o blwm, tua deg centimetr sgwâr, yn rwbel yr arena. Roedd rhywun wedi crafu arni weddi i’r dduwies Nemesis: ‘Arglwyddes Nemesis, rhoddaf iti glogyn a phâr o esgidiau; na foed i’r sawl a’u cymerodd eu hadbrynu oni bai â’i waed ei hun.’[[cite:e3-amph-curse]] Pwy bynnag a gollodd ei glogyn a’i esgidiau, milwr neu efallai gladiator, gadawodd gosbi’r lleidr i’r dduwies.",
+    "## Cerrig i’r pentref",
+    "Cyn i’r Wheeleriaid ddod, roedd pobl Caerllion wedi hen arfer cloddio i’r clawdd mawr am gerrig adeiladu. Bu’r cloddio iawn cyntaf yn 1909 a 1910, gan Bwyllgor Lerpwl dros Gloddio ac Ymchwil yng Nghymru a’r Gororau.[[cite:e3-amph-net]]",
+])
+
+ADD["Sarn Helen"] = dict(en=[
+    "## Through the heart of Eryri",
+    "In the north the road is thought to have kept to the west bank of the Conwy from Canovium, through Trefriw to Betws-y-Coed, with a branch to the fort of Caer Llugwy near Capel Curig. From there it ran by Dolwyddelan, through Cwm Penamnen and past the high ground of Cwm Penmachno, and on by Llan Ffestiniog to Tomen y Mur.[[cite:ro-sarnhelen-wiki]] Further south it crossed the hills to Aberllefenni, and part of the little Corris Railway may follow its line. In Ceredigion part of the road at Bronant is Roman, and six miles south a long stretch runs through the hamlet of Stag’s Head.[[cite:ro-sarnhelen-wiki]] Scholars still debate its exact course, for some long stretches have been lost.[[cite:ro-sarnhelen-wiki]]",
+    "Its southern end was at Alabum, Llandovery, where the Roman camp stood on Llanfair Hill. In the twelfth century the church of St Mary, Llanfair-ar-y-bryn, was built inside its earthworks.[[cite:ro-sarnhelen-wiki]]",
+    "## The other Sarn Helen",
+    "Another Roman road in the south also carries the name: the road that ran north-east from Nidum, Neath, by Banwen and Ystradfellte, beneath Fan Frynych and over Mynydd Illtud to the fort of Y Gaer near Brecon.[[cite:ro-sarnhelen-wiki]]",
+    "## A road for today",
+    "Sarn Helen is still travelled. The Sarn Helen mountain bike trail, devised in 1996, runs 270 miles from Conwy to Worms Head on Gŵyr. Every May since 1980 runners have raced the Sarn Helen Hill Race from Lampeter.[[cite:ro-sarnhelen-wiki]] The Super Furry Animals named a song after it on their Welsh-language album Mwng, and in 2020 the writer Tom Bullough walked the whole road for his book Sarn Helen.[[cite:ro-sarnhelen-wiki]]",
+], cy=[
+    "## Trwy galon Eryri",
+    "Yn y gogledd credir i’r ffordd gadw at lan orllewinol Conwy o Ganovium, trwy Drefriw i Fetws-y-Coed, gyda changen i gaer Caer Llugwy ger Capel Curig. Oddi yno rhedai heibio Dolwyddelan, trwy Gwm Penamnen a heibio tir uchel Cwm Penmachno, ac ymlaen heibio Llan Ffestiniog i Domen y Mur.[[cite:ro-sarnhelen-wiki]] Ymhellach i’r de croesai’r bryniau i Aberllefenni, ac efallai fod rhan o Reilffordd fach Corris yn dilyn ei llinell. Yng Ngheredigion mae rhan o’r ffordd ym Mronant yn Rufeinig, a chwe milltir i’r de mae darn hir yn rhedeg trwy bentrefan Stag’s Head.[[cite:ro-sarnhelen-wiki]] Mae ysgolheigion yn dal i drafod ei hunion gwrs, gan fod rhai darnau hir wedi’u colli.[[cite:ro-sarnhelen-wiki]]",
+    "Roedd ei phen deheuol yn Alabum, Llanymddyfri, lle safai’r gwersyll Rhufeinig ar Fryn Llanfair. Yn y ddeuddegfed ganrif codwyd eglwys y Santes Fair, Llanfair-ar-y-bryn, y tu mewn i’w gwrthgloddiau.[[cite:ro-sarnhelen-wiki]]",
+    "## Y Sarn Helen arall",
+    "Mae ffordd Rufeinig arall yn y de’n cario’r enw hefyd: y ffordd a redai tua’r gogledd-ddwyrain o Nidum, Castell-nedd, heibio Banwen ac Ystradfellte, o dan Fan Frynych a thros Fynydd Illtud i gaer Y Gaer ger Aberhonddu.[[cite:ro-sarnhelen-wiki]]",
+    "## Ffordd at heddiw",
+    "Teithir Sarn Helen o hyd. Mae llwybr beicio mynydd Sarn Helen, a luniwyd yn 1996, yn rhedeg 270 milltir o Gonwy i Ben Pyrod ar Benrhyn Gŵyr. Bob mis Mai ers 1980 mae rhedwyr wedi rasio Ras Fynydd Sarn Helen o Lambed.[[cite:ro-sarnhelen-wiki]] Enwodd y Super Furry Animals gân ar ei hôl ar eu halbwm Cymraeg Mwng, ac yn 2020 cerddodd yr awdur Tom Bullough y ffordd gyfan ar gyfer ei lyfr Sarn Helen.[[cite:ro-sarnhelen-wiki]]",
+])
+
+ADD["Caerwent, town of the Silures"] = dict(en=[
+    "## One of the markets of Britain",
+    "There was more than one Venta in Roman Britain. The Roman writers called this one Venta Silurum to tell it apart from Venta Belgarum, Winchester, and Venta Icenorum, by Norwich.[[cite:ro-caerwent-wiki]] John Newman went on to say that its walls, in their freedom from later rebuilding, are one of the most perfectly preserved in northern Europe. A dig of 1971 dated one of the many-sided towers on the north-west corner to the middle of the fourth century.[[cite:ro-caerwent-wiki]]",
+    "## After Rome",
+    "Caerwent stood where the road between Gloucester and Caerleon met the road from Shrewsbury, by Monmouth and Trellech, to the sea at Portskewett, and it did not die when Rome left. Brooches and pins of the fifth to the seventh centuries have been found there, and many Christian graves, some lined with stone, from the fourth century to the ninth, around the East Gate and near the church.[[cite:ro-caerwent-wiki]] The Life of Saint Tathan tells that he came up the Severn from Ireland and was welcomed by Caradog, king of Gwent, who let him found a school at Caerwent, where scholars came from every part.[[cite:ps-tathan-wiki]] Some have even suggested that Caerwent may have been the birthplace of Saint Patrick.[[cite:ro-caerwent-wiki]]",
+    "A monastery stood here before the tenth century, and the head of a cross older than the Normans was found in 1992. The church today is dedicated to Saint Stephen and Saint Tathan.[[cite:ro-caerwent-wiki]] On Humphrey Llwyd’s map of Wales of 1573, Cambriae Typus, the village appears as ‘Venta Siluru’ and ‘Caer went’.[[cite:ro-caerwent-wiki,pt-hllwyd-dwb]] The digging goes on: in 2008 Wessex Archaeology worked here for the television programme Time Team, among the homes of the 1,200 people who live in Caerwent today.[[cite:ro-caerwent-wiki]]",
+], cy=[
+    "## Un o farchnadoedd Prydain",
+    "Roedd mwy nag un Venta ym Mhrydain Rufeinig. Galwodd yr awduron Rhufeinig hon yn Venta Silurum i’w gwahaniaethu oddi wrth Venta Belgarum, Caerwynt, a Venta Icenorum, ger Norwich.[[cite:ro-caerwent-wiki]] Aeth John Newman ymlaen i ddweud bod ei muriau, heb eu hailgodi’n ddiweddarach, ymhlith y rhai gorau eu cyflwr yng ngogledd Ewrop. Dyddiodd cloddiad 1971 un o’r tyrau amlochrog ar y gornel ogledd-orllewinol i ganol y bedwaredd ganrif.[[cite:ro-caerwent-wiki]]",
+    "## Wedi Rhufain",
+    "Safai Caer-went lle cyfarfyddai’r ffordd rhwng Caerloyw a Chaerllion â’r ffordd o’r Amwythig, heibio Trefynwy a Thryleg, i’r môr ym Mhorth Sgiwed, ac ni fu farw pan adawodd Rhufain. Cafwyd tlysau a phinnau o’r bumed i’r seithfed ganrif yno, a llawer o feddau Cristnogol, rhai wedi’u leinio â cherrig, o’r bedwaredd ganrif i’r nawfed, o gwmpas y Porth Dwyreiniol ac yn ymyl yr eglwys.[[cite:ro-caerwent-wiki]] Mae Buchedd Sant Tathan yn adrodd iddo ddod i fyny Hafren o Iwerddon a chael croeso gan Garadog, brenin Gwent, a adawodd iddo sefydlu ysgol yng Nghaer-went, lle deuai ysgolheigion o bob rhan.[[cite:ps-tathan-wiki]] Mae rhai hyd yn oed wedi awgrymu mai yng Nghaer-went y ganwyd Sant Padrig.[[cite:ro-caerwent-wiki]]",
+    "Safai mynachlog yma cyn y ddegfed ganrif, a chafwyd pen croes hŷn na’r Normaniaid yn 1992. Mae’r eglwys heddiw wedi’i chysegru i Sant Steffan a Sant Tathan.[[cite:ro-caerwent-wiki]] Ar fap Humphrey Llwyd o Gymru yn 1573, Cambriae Typus, mae’r pentref yn ymddangos fel ‘Venta Siluru’ a ‘Caer went’.[[cite:ro-caerwent-wiki,pt-hllwyd-dwb]] Mae’r cloddio’n parhau: yn 2008 bu Wessex Archaeology yn gweithio yma ar gyfer y rhaglen deledu Time Team, ymhlith cartrefi’r 1,200 o bobl sy’n byw yng Nghaer-went heddiw.[[cite:ro-caerwent-wiki]]",
+])
+
+ADD["King Lleurwg sends to Rome"] = dict(en=[
+    "## Known in Rome",
+    "Lleurwg is unusual among the early kings of the Britons: the oldest record of him comes not from Britain but from Rome itself, in the Book of the Popes, written in 532.[[cite:ro-lucius-wiki]] The British archaeologist David J. Knight, in his book King Lucius of Britain, has argued for accepting him as a ruler of the Britons, as he was long understood to be.[[cite:ro-lucius-wiki]]",
+    "## The first church in London",
+    "London too remembered him. An old tradition holds that King Lucius founded the church of St Peter upon Cornhill, and in 1417 the Mayor of London confirmed that St Peter’s was the first church founded in the city. A tablet in the church, recorded before the Great Fire, began: ‘Lucius the fyrst christen kyng of this lond, then callyd Brytayne, fowndyd the fyrst chyrch in London.’[[cite:ro-lucius-wiki]] A brass plate with the same words still hangs in its vestry.[[cite:ro-lucius-wiki]] Near Cardiff, the holy well of Saint Ffagan, one of the teachers sent to the king, was long thought to heal the falling sickness.[[cite:ro-fagan-wiki]]",
+], cy=[
+    "## Adnabyddus yn Rhufain",
+    "Mae Lleurwg yn anarferol ymhlith brenhinoedd cynnar y Brythoniaid: daw’r cofnod hynaf amdano nid o Brydain ond o Rufain ei hun, yn Llyfr y Pabau, a ysgrifennwyd yn 532.[[cite:ro-lucius-wiki]] Mae’r archaeolegydd Prydeinig David J. Knight, yn ei lyfr King Lucius of Britain, wedi dadlau dros ei dderbyn yn un o reolwyr y Brythoniaid, fel y deellid ers amser maith.[[cite:ro-lucius-wiki]]",
+    "## Yr eglwys gyntaf yn Llundain",
+    "Cofiai Llundain hefyd amdano. Mae hen draddodiad mai’r Brenin Lles a sefydlodd eglwys Sant Pedr ar Cornhill, ac yn 1417 cadarnhaodd Maer Llundain mai eglwys Sant Pedr oedd yr eglwys gyntaf a sefydlwyd yn y ddinas. Roedd llechen yn yr eglwys, a gofnodwyd cyn y Tân Mawr, yn dechrau: ‘Lucius the fyrst christen kyng of this lond, then callyd Brytayne, fowndyd the fyrst chyrch in London.’[[cite:ro-lucius-wiki]] Mae plât pres gyda’r un geiriau yn hongian yn ei festri o hyd.[[cite:ro-lucius-wiki]] Ger Caerdydd, credid ers tro fod ffynnon sanctaidd Sant Ffagan, un o’r athrawon a anfonwyd at y brenin, yn gwella’r clefyd digwydd.[[cite:ro-fagan-wiki]]",
+])
+
+ADD["Tertullian: Britons subject to Christ"] = dict(en=[
+    "## Origen agrees",
+    "Tertullian was not alone. His contemporary Origen, the great Greek scholar of Alexandria, also wrote that the faith had reached Britain.[[cite:e3-crb-wiki]] Two old writers, Pseudo-Hippolytus and Saint Dorotheus of Tyre, named the first bishop in Britain as Aristobulus, and the historian Dorothy Watts has suggested that Christianity came to the island in the later part of the second century, in the very years of Lleurwg and Tertullian.[[cite:e3-crb-wiki]]",
+    "## Through the persecutions",
+    "The third century brought hard times. The emperors Decius and Valerian hunted the Christians, and it may have been then that Alban, Julius and Aaron died. In 260 the emperor Gallienus made the faith lawful again and let the Church hold property.[[cite:e3-crb-wiki]] When the worst persecution of all began under Diocletian in 303, the Christians of Britain seem to have suffered less than those elsewhere.[[cite:e3-crb-wiki]] In 313 the emperors Constantine and Licinius ended the persecution with the Edict of Milan. The three British bishops who went to Arles the next year came from the chief cities of the provinces of Britain, a sign that the Church of the Britons was already organised region by region, with bishops of its own.[[cite:e3-crb-wiki]]",
+    "## A Church that never ended",
+    "Bishops of Roman Britain have left their names on silver and lead: a great silver dish found at Risley Park was given by ‘Bishop Exuperius’, and a lead salt-pan from Shavington in Cheshire names ‘Viventius, the bishop’.[[cite:e3-crb-wiki]] In the east of Britain the Church was swept away for a time by the coming of the Saxons, but in Wales the Church of the Britons lived on without a break.[[cite:e3-crb-wiki]]",
+], cy=[
+    "## Origen yn cytuno",
+    "Nid oedd Tertullian ar ei ben ei hun. Ysgrifennodd ei gyfoeswr Origen, ysgolhaig Groeg mawr Alecsandria, hefyd fod y ffydd wedi cyrraedd Prydain.[[cite:e3-crb-wiki]] Enwodd dau hen awdur, Pseudo-Hippolytus a Sant Dorotheus o Tyrus, yr esgob cyntaf ym Mhrydain yn Aristobwlws, ac mae’r hanesydd Dorothy Watts wedi awgrymu i Gristnogaeth ddod i’r ynys yn rhan olaf yr ail ganrif, yn union yn nyddiau Lleurwg a Tertullian.[[cite:e3-crb-wiki]]",
+    "## Trwy’r erlidiau",
+    "Daeth y drydedd ganrif ag amserau caled. Erlidiodd yr ymerawdwyr Decius a Valerian y Cristnogion, ac efallai mai bryd hynny y bu farw Alban, Julius ac Aaron. Yn 260 gwnaeth yr ymerawdwr Gallienus y ffydd yn gyfreithlon eto a gadael i’r Eglwys ddal eiddo.[[cite:e3-crb-wiki]] Pan ddechreuodd yr erledigaeth waethaf oll dan Diocletian yn 303, ymddengys i Gristnogion Prydain ddioddef llai na’r rhai mewn mannau eraill.[[cite:e3-crb-wiki]] Yn 313 rhoddodd yr ymerawdwyr Cystennin a Licinius ben ar yr erlid ag Edict Milan. Daeth y tri esgob o Brydain a aeth i Arles y flwyddyn wedyn o brif ddinasoedd taleithiau Prydain, arwydd bod Eglwys y Brythoniaid eisoes wedi’i threfnu fesul rhanbarth, gyda’i hesgobion ei hun.[[cite:e3-crb-wiki]]",
+    "## Eglwys na ddaeth i ben",
+    "Mae esgobion Prydain Rufeinig wedi gadael eu henwau ar arian a phlwm: rhoddwyd dysgl arian fawr a gafwyd ym Mharc Risley gan ‘yr Esgob Exuperius’, ac mae padell halen o blwm o Shavington yn Swydd Gaer yn enwi ‘Viventius, yr esgob’.[[cite:e3-crb-wiki]] Yn nwyrain Prydain ysgubwyd yr Eglwys ymaith am gyfnod gan ddyfodiad y Saeson, ond yng Nghymru parhaodd Eglwys y Brythoniaid yn ddi-dor.[[cite:e3-crb-wiki]]",
 ])
