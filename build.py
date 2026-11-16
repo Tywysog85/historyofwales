@@ -5253,7 +5253,11 @@ def not_found_page():
                       + '<p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" class="btn solid" data-search>' + bi("Search the site", "Chwilio’r wefan") + "</button>"
                       + "".join(f'<a class="btn" href="{h}">{bi(a, b)}</a>' for h, a, b in links) + "</p>", top=True))
     doc = page("404.html", "Page not found · History of Wales", "This page could not be found. Search the history of Wales, or start from the timeline, the people or the map.", main, era="medieval", og_type="website")
-    return doc.replace("<head>\n", f'<head>\n<base href="{base}">\n<meta name="robots" content="noindex">\n', 1)
+    doc = doc.replace("<head>\n", f'<head>\n<base href="{base}">\n<meta name="robots" content="noindex">\n', 1)
+    # The 404 page has no address of its own, so it keeps both languages. A missing /cy/ address opens in Welsh, and a space
+    # between each English/Welsh pair keeps the page source from reading "Skip to contentNeidio i’r cynnwys".
+    doc = doc.replace('try{if(localStorage.getItem("hc-lang")==="cy")', 'try{if(/^\\/cy\\//.test(location.pathname)||localStorage.getItem("hc-lang")==="cy")', 1)
+    return re.sub(r'(</(span|em|strong|p|h1|h2|h3|li)>)(<\2 class="l-cy[^"]*" lang="cy">[^<]*</\2>)(?![:;,.)!?’])', r'\1 \3', doc)
 
 
 import refpages as RP  # noqa: E402  (the reference pages: reference.html, a-z.html ...)
