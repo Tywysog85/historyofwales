@@ -1,0 +1,5 @@
+=== PAGE: https://maps.nls.uk/copyright.html FAILED HTTP Error 405: Not Allowed
+
+=== PAGE: https://maps.nls.uk/os/popular/info.html FAILED HTTP Error 405: Not Allowed
+
+=== PAGE: https://maps.nls.uk/os/popular/ FAILED HTTP Error 405: Not Allowed
