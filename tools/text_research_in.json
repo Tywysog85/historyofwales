@@ -1,13 +1,1849 @@
 {
- "branch": "",
- "out": "_research/text/dafydd9",
+ "branch": "claude/project-thread-qgws5g",
+ "out": "_research/text/ev3",
+ "wiki_chars": 16000,
+ "page_chars": 6000,
+ "cy_chars": 0,
  "items": [
   {
-   "key": "svg",
-   "raw": [
-    "https://commons.wikimedia.org/wiki/Special:FilePath/Llofnod%20Dafydd%20ap%20Gwilym.svg",
-    "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata|size|url&format=json&titles=File%3ALlofnod%20Dafydd%20ap%20Gwilym.svg%7CFile%3AYr%20Haf.gif%7CFile%3AHendregadredd%20Manuscript-small.jpg"
-   ]
+   "key": "w:Red_Lady_of_Paviland",
+   "wiki": "Red_Lady_of_Paviland"
+  },
+  {
+   "key": "w:Kendrick_27s_Cave_Decorated_Horse_Jaw",
+   "wiki": "Kendrick%27s_Cave_Decorated_Horse_Jaw"
+  },
+  {
+   "key": "w:Kendrick_27s_Cave",
+   "wiki": "Kendrick%27s_Cave"
+  },
+  {
+   "key": "w:Mesolithic_Britain",
+   "wiki": "Mesolithic_Britain"
+  },
+  {
+   "key": "w:Doggerland",
+   "wiki": "Doggerland"
+  },
+  {
+   "key": "w:Nab_Head",
+   "wiki": "Nab_Head"
+  },
+  {
+   "key": "w:Goldcliff",
+   "wiki": "Goldcliff"
+  },
+  {
+   "key": "w:Tinkinswood",
+   "wiki": "Tinkinswood"
+  },
+  {
+   "key": "w:Pentre_Ifan",
+   "wiki": "Pentre_Ifan"
+  },
+  {
+   "key": "w:Graig_Lwyd",
+   "wiki": "Graig_Lwyd"
+  },
+  {
+   "key": "w:Bryn_Celli_Ddu",
+   "wiki": "Bryn_Celli_Ddu"
+  },
+  {
+   "key": "w:Barclodiad_y_Gawres",
+   "wiki": "Barclodiad_y_Gawres"
+  },
+  {
+   "key": "w:Llandygai",
+   "wiki": "Llandygai"
+  },
+  {
+   "key": "w:Stonehenge",
+   "wiki": "Stonehenge"
+  },
+  {
+   "key": "w:Preseli_Mountains",
+   "wiki": "Preseli_Mountains"
+  },
+  {
+   "key": "w:Banc_Tynddol_sun-disc",
+   "wiki": "Banc_Tynddol_sun-disc"
+  },
+  {
+   "key": "w:Great_Orme_Mines",
+   "wiki": "Great_Orme_Mines"
+  },
+  {
+   "key": "w:Bryn_Cader_Faner",
+   "wiki": "Bryn_Cader_Faner"
+  },
+  {
+   "key": "w:Mold_gold_cape",
+   "wiki": "Mold_gold_cape"
+  },
+  {
+   "key": "w:Parys_Mountain",
+   "wiki": "Parys_Mountain"
+  },
+  {
+   "key": "w:Caergwrle_Bowl",
+   "wiki": "Caergwrle_Bowl"
+  },
+  {
+   "key": "w:Brutus_of_Troy",
+   "wiki": "Brutus_of_Troy"
+  },
+  {
+   "key": "w:Llyn_Fawr",
+   "wiki": "Llyn_Fawr"
+  },
+  {
+   "key": "w:Silures",
+   "wiki": "Silures"
+  },
+  {
+   "key": "w:Ordovices",
+   "wiki": "Ordovices"
+  },
+  {
+   "key": "w:Castell_Henllys",
+   "wiki": "Castell_Henllys"
+  },
+  {
+   "key": "w:Llyn_Cerrig_Bach",
+   "wiki": "Llyn_Cerrig_Bach"
+  },
+  {
+   "key": "w:Tre_27r_Ceiri",
+   "wiki": "Tre%27r_Ceiri"
+  },
+  {
+   "key": "w:Cassivellaunus",
+   "wiki": "Cassivellaunus"
+  },
+  {
+   "key": "w:Druid",
+   "wiki": "Druid"
+  },
+  {
+   "key": "w:Christianity_in_Roman_Britain",
+   "wiki": "Christianity_in_Roman_Britain"
+  },
+  {
+   "key": "w:Caratacus",
+   "wiki": "Caratacus"
+  },
+  {
+   "key": "w:Deceangli",
+   "wiki": "Deceangli"
+  },
+  {
+   "key": "w:Caerleon",
+   "wiki": "Caerleon"
+  },
+  {
+   "key": "w:Burrium",
+   "wiki": "Burrium"
+  },
+  {
+   "key": "w:Br_C3_A2n_the_Blessed",
+   "wiki": "Br%C3%A2n_the_Blessed"
+  },
+  {
+   "key": "w:Gaius_Suetonius_Paulinus",
+   "wiki": "Gaius_Suetonius_Paulinus"
+  },
+  {
+   "key": "w:Anglesey",
+   "wiki": "Anglesey"
+  },
+  {
+   "key": "w:Boudica",
+   "wiki": "Boudica"
+  },
+  {
+   "key": "w:Joseph_of_Arimathea",
+   "wiki": "Joseph_of_Arimathea"
+  },
+  {
+   "key": "w:Glastonbury_Abbey",
+   "wiki": "Glastonbury_Abbey"
+  },
+  {
+   "key": "w:Sextus_Julius_Frontinus",
+   "wiki": "Sextus_Julius_Frontinus"
+  },
+  {
+   "key": "w:Segontium",
+   "wiki": "Segontium"
+  },
+  {
+   "key": "w:The_Dream_of_Macsen_Wledig",
+   "wiki": "The_Dream_of_Macsen_Wledig"
+  },
+  {
+   "key": "w:Magnus_Maximus",
+   "wiki": "Magnus_Maximus"
+  },
+  {
+   "key": "w:Dolaucothi_Gold_Mines",
+   "wiki": "Dolaucothi_Gold_Mines"
+  },
+  {
+   "key": "w:Sarn_Helen",
+   "wiki": "Sarn_Helen"
+  },
+  {
+   "key": "w:Caerwent",
+   "wiki": "Caerwent"
+  },
+  {
+   "key": "w:Lucius_of_Britain",
+   "wiki": "Lucius_of_Britain"
+  },
+  {
+   "key": "w:St_Fagan",
+   "wiki": "St_Fagan"
+  },
+  {
+   "key": "w:Council_of_Arles",
+   "wiki": "Council_of_Arles"
+  },
+  {
+   "key": "w:Cardiff_Castle",
+   "wiki": "Cardiff_Castle"
+  },
+  {
+   "key": "w:Julius_and_Aaron",
+   "wiki": "Julius_and_Aaron"
+  },
+  {
+   "key": "w:Adelfius",
+   "wiki": "Adelfius"
+  },
+  {
+   "key": "w:Caer_Gybi__fort_",
+   "wiki": "Caer_Gybi_(fort)"
+  },
+  {
+   "key": "w:D_C3_A9isi",
+   "wiki": "D%C3%A9isi"
+  },
+  {
+   "key": "w:Vortiporius",
+   "wiki": "Vortiporius"
+  },
+  {
+   "key": "w:Banwen",
+   "wiki": "Banwen"
+  },
+  {
+   "key": "w:End_of_Roman_rule_in_Britain",
+   "wiki": "End_of_Roman_rule_in_Britain"
+  },
+  {
+   "key": "w:Pelagius",
+   "wiki": "Pelagius"
+  },
+  {
+   "key": "w:Germanus_of_Auxerre",
+   "wiki": "Germanus_of_Auxerre"
+  },
+  {
+   "key": "w:Saint_Patrick",
+   "wiki": "Saint_Patrick"
+  },
+  {
+   "key": "w:Cunedda",
+   "wiki": "Cunedda"
+  },
+  {
+   "key": "w:Brychan",
+   "wiki": "Brychan"
+  },
+  {
+   "key": "w:Cadoc",
+   "wiki": "Cadoc"
+  },
+  {
+   "key": "w:Council_of_Tours",
+   "wiki": "Council_of_Tours"
+  },
+  {
+   "key": "w:Riothamus",
+   "wiki": "Riothamus"
+  },
+  {
+   "key": "w:Dubricius",
+   "wiki": "Dubricius"
+  },
+  {
+   "key": "w:Samson_of_Dol",
+   "wiki": "Samson_of_Dol"
+  },
+  {
+   "key": "w:Battle_of_Badon",
+   "wiki": "Battle_of_Badon"
+  },
+  {
+   "key": "w:Illtud",
+   "wiki": "Illtud"
+  },
+  {
+   "key": "w:Gildas",
+   "wiki": "Gildas"
+  },
+  {
+   "key": "w:Llancarfan",
+   "wiki": "Llancarfan"
+  },
+  {
+   "key": "w:Battle_of_Camlann",
+   "wiki": "Battle_of_Camlann"
+  },
+  {
+   "key": "w:De_Excidio_et_Conquestu_Britanniae",
+   "wiki": "De_Excidio_et_Conquestu_Britanniae"
+  },
+  {
+   "key": "w:Llanddewi_Brefi",
+   "wiki": "Llanddewi_Brefi"
+  },
+  {
+   "key": "w:Saint_David",
+   "wiki": "Saint_David"
+  },
+  {
+   "key": "w:Book_of_the_Anchorite_of_Llanddewibrefi",
+   "wiki": "Book_of_the_Anchorite_of_Llanddewibrefi"
+  },
+  {
+   "key": "w:Bangor_Cathedral",
+   "wiki": "Bangor_Cathedral"
+  },
+  {
+   "key": "w:Maelgwn_Gwynedd",
+   "wiki": "Maelgwn_Gwynedd"
+  },
+  {
+   "key": "w:Saint_Paternus",
+   "wiki": "Saint_Paternus"
+  },
+  {
+   "key": "w:Sulien",
+   "wiki": "Sulien"
+  },
+  {
+   "key": "w:Llanbadarn_Fawr__Ceredigion",
+   "wiki": "Llanbadarn_Fawr,_Ceredigion"
+  },
+  {
+   "key": "w:Saint_Teilo",
+   "wiki": "Saint_Teilo"
+  },
+  {
+   "key": "w:Kentigern",
+   "wiki": "Kentigern"
+  },
+  {
+   "key": "w:St_Asaph_Cathedral",
+   "wiki": "St_Asaph_Cathedral"
+  },
+  {
+   "key": "w:Taliesin",
+   "wiki": "Taliesin"
+  },
+  {
+   "key": "w:Urien",
+   "wiki": "Urien"
+  },
+  {
+   "key": "w:Battle_of_Arfderydd",
+   "wiki": "Battle_of_Arfderydd"
+  },
+  {
+   "key": "w:St_Davids",
+   "wiki": "St_Davids"
+  },
+  {
+   "key": "w:Y_Gododdin",
+   "wiki": "Y_Gododdin"
+  },
+  {
+   "key": "w:Augustine_s_Oak",
+   "wiki": "Augustine's_Oak"
+  },
+  {
+   "key": "w:Battle_of_Chester",
+   "wiki": "Battle_of_Chester"
+  },
+  {
+   "key": "w:Names_of_Wales",
+   "wiki": "Names_of_Wales"
+  },
+  {
+   "key": "w:Cadfan_ap_Iago",
+   "wiki": "Cadfan_ap_Iago"
+  },
+  {
+   "key": "w:Beuno",
+   "wiki": "Beuno"
+  },
+  {
+   "key": "w:Clynnog_Fawr",
+   "wiki": "Clynnog_Fawr"
+  },
+  {
+   "key": "w:Tewdrig",
+   "wiki": "Tewdrig"
+  },
+  {
+   "key": "w:Cadwallon_ap_Cadfan",
+   "wiki": "Cadwallon_ap_Cadfan"
+  },
+  {
+   "key": "w:Pennant_Melangell",
+   "wiki": "Pennant_Melangell"
+  },
+  {
+   "key": "w:St_Winefride_27s_Well",
+   "wiki": "St_Winefride%27s_Well"
+  },
+  {
+   "key": "w:Cadwaladr_ap_Cadwallon",
+   "wiki": "Cadwaladr_ap_Cadwallon"
+  },
+  {
+   "key": "w:Cadfan_Stone",
+   "wiki": "Cadfan_Stone"
+  },
+  {
+   "key": "w:Elfodd",
+   "wiki": "Elfodd"
+  },
+  {
+   "key": "w:Offa_27s_Dyke",
+   "wiki": "Offa%27s_Dyke"
+  },
+  {
+   "key": "w:St_Chad_Gospels",
+   "wiki": "St_Chad_Gospels"
+  },
+  {
+   "key": "w:Kingdom_of_Gwynedd",
+   "wiki": "Kingdom_of_Gwynedd"
+  },
+  {
+   "key": "w:Merfyn_Frych",
+   "wiki": "Merfyn_Frych"
+  },
+  {
+   "key": "w:Historia_Brittonum",
+   "wiki": "Historia_Brittonum"
+  },
+  {
+   "key": "w:Annales_Cambriae",
+   "wiki": "Annales_Cambriae"
+  },
+  {
+   "key": "w:Rhodri_the_Great",
+   "wiki": "Rhodri_the_Great"
+  },
+  {
+   "key": "w:Cyngen_ap_Cadell",
+   "wiki": "Cyngen_ap_Cadell"
+  },
+  {
+   "key": "w:Hywel_Dda",
+   "wiki": "Hywel_Dda"
+  },
+  {
+   "key": "w:Pillar_of_Eliseg",
+   "wiki": "Pillar_of_Eliseg"
+  },
+  {
+   "key": "w:Canu_Heledd",
+   "wiki": "Canu_Heledd"
+  },
+  {
+   "key": "w:Seisyllwg",
+   "wiki": "Seisyllwg"
+  },
+  {
+   "key": "w:Anarawd_ap_Rhodri",
+   "wiki": "Anarawd_ap_Rhodri"
+  },
+  {
+   "key": "w:Asser",
+   "wiki": "Asser"
+  },
+  {
+   "key": "w:Ingimundr__tenth_century_",
+   "wiki": "Ingimundr_(tenth_century)"
+  },
+  {
+   "key": "w:Armes_Prydein",
+   "wiki": "Armes_Prydein"
+  },
+  {
+   "key": "w:Cyfraith_Hywel",
+   "wiki": "Cyfraith_Hywel"
+  },
+  {
+   "key": "w:Peniarth_28",
+   "wiki": "Peniarth_28"
+  },
+  {
+   "key": "w:Morgan_Hen",
+   "wiki": "Morgan_Hen"
+  },
+  {
+   "key": "w:Glamorgan",
+   "wiki": "Glamorgan"
+  },
+  {
+   "key": "w:Maredudd_ab_Owain",
+   "wiki": "Maredudd_ab_Owain"
+  },
+  {
+   "key": "w:Llywelyn_ap_Seisyll",
+   "wiki": "Llywelyn_ap_Seisyll"
+  },
+  {
+   "key": "w:Gruffydd_ap_Llywelyn",
+   "wiki": "Gruffydd_ap_Llywelyn"
+  },
+  {
+   "key": "w:Leofgar_of_Hereford",
+   "wiki": "Leofgar_of_Hereford"
+  },
+  {
+   "key": "w:Bleddyn_ap_Cynfyn",
+   "wiki": "Bleddyn_ap_Cynfyn"
+  },
+  {
+   "key": "w:Chepstow_Castle",
+   "wiki": "Chepstow_Castle"
+  },
+  {
+   "key": "w:Ricemarch_Psalter",
+   "wiki": "Ricemarch_Psalter"
+  },
+  {
+   "key": "w:Battle_of_Mynydd_Carn",
+   "wiki": "Battle_of_Mynydd_Carn"
+  },
+  {
+   "key": "w:Rhys_ap_Tewdwr",
+   "wiki": "Rhys_ap_Tewdwr"
+  },
+  {
+   "key": "w:Four_Branches_of_the_Mabinogi",
+   "wiki": "Four_Branches_of_the_Mabinogi"
+  },
+  {
+   "key": "w:Cadwgan_ap_Bleddyn",
+   "wiki": "Cadwgan_ap_Bleddyn"
+  },
+  {
+   "key": "w:Magnus_Barefoot",
+   "wiki": "Magnus_Barefoot"
+  },
+  {
+   "key": "w:Gruffudd_ap_Cynan",
+   "wiki": "Gruffudd_ap_Cynan"
+  },
+  {
+   "key": "w:Nest_ferch_Rhys",
+   "wiki": "Nest_ferch_Rhys"
+  },
+  {
+   "key": "w:Gruffydd_ap_Rhys",
+   "wiki": "Gruffydd_ap_Rhys"
+  },
+  {
+   "key": "w:Book_of_Llandaff",
+   "wiki": "Book_of_Llandaff"
+  },
+  {
+   "key": "w:Tintern_Abbey",
+   "wiki": "Tintern_Abbey"
+  },
+  {
+   "key": "w:Gwenllian_ferch_Gruffydd",
+   "wiki": "Gwenllian_ferch_Gruffydd"
+  },
+  {
+   "key": "w:Battle_of_Crug_Mawr",
+   "wiki": "Battle_of_Crug_Mawr"
+  },
+  {
+   "key": "w:Historia_Regum_Britanniae",
+   "wiki": "Historia_Regum_Britanniae"
+  },
+  {
+   "key": "w:Owain_Gwynedd",
+   "wiki": "Owain_Gwynedd"
+  },
+  {
+   "key": "w:Rhys_ap_Gruffydd",
+   "wiki": "Rhys_ap_Gruffydd"
+  },
+  {
+   "key": "w:Battle_of_Ewloe",
+   "wiki": "Battle_of_Ewloe"
+  },
+  {
+   "key": "w:Strata_Florida_Abbey",
+   "wiki": "Strata_Florida_Abbey"
+  },
+  {
+   "key": "w:Battle_of_Crogen",
+   "wiki": "Battle_of_Crogen"
+  },
+  {
+   "key": "w:Prince_of_Wales",
+   "wiki": "Prince_of_Wales"
+  },
+  {
+   "key": "w:Robert_FitzStephen",
+   "wiki": "Robert_FitzStephen"
+  },
+  {
+   "key": "w:Maurice_FitzGerald__Lord_of_Llanstephan",
+   "wiki": "Maurice_FitzGerald,_Lord_of_Llanstephan"
+  },
+  {
+   "key": "w:Madoc",
+   "wiki": "Madoc"
+  },
+  {
+   "key": "w:Llywelyn_the_Great",
+   "wiki": "Llywelyn_the_Great"
+  },
+  {
+   "key": "w:1176_Cardigan_eisteddfod",
+   "wiki": "1176_Cardigan_eisteddfod"
+  },
+  {
+   "key": "w:Eisteddfod",
+   "wiki": "Eisteddfod"
+  },
+  {
+   "key": "w:Gerald_of_Wales",
+   "wiki": "Gerald_of_Wales"
+  },
+  {
+   "key": "w:Joan__Lady_of_Wales",
+   "wiki": "Joan,_Lady_of_Wales"
+  },
+  {
+   "key": "w:Maelgwn_ap_Rhys",
+   "wiki": "Maelgwn_ap_Rhys"
+  },
+  {
+   "key": "w:Black_Book_of_Chirk",
+   "wiki": "Black_Book_of_Chirk"
+  },
+  {
+   "key": "w:Dafydd_ap_Llywelyn",
+   "wiki": "Dafydd_ap_Llywelyn"
+  },
+  {
+   "key": "w:Black_Book_of_Carmarthen",
+   "wiki": "Black_Book_of_Carmarthen"
+  },
+  {
+   "key": "w:Battle_of_Bryn_Derwin",
+   "wiki": "Battle_of_Bryn_Derwin"
+  },
+  {
+   "key": "w:Battle_of_Cadfan",
+   "wiki": "Battle_of_Cadfan"
+  },
+  {
+   "key": "w:Llywelyn_ap_Gruffudd",
+   "wiki": "Llywelyn_ap_Gruffudd"
+  },
+  {
+   "key": "w:Book_of_Aneirin",
+   "wiki": "Book_of_Aneirin"
+  },
+  {
+   "key": "w:Treaty_of_Montgomery",
+   "wiki": "Treaty_of_Montgomery"
+  },
+  {
+   "key": "w:Treaty_of_Aberconwy",
+   "wiki": "Treaty_of_Aberconwy"
+  },
+  {
+   "key": "w:Eleanor_de_Montfort__Princess_of_Wales",
+   "wiki": "Eleanor_de_Montfort,_Princess_of_Wales"
+  },
+  {
+   "key": "w:Gwenllian_of_Wales",
+   "wiki": "Gwenllian_of_Wales"
+  },
+  {
+   "key": "w:Battle_of_Orewin_Bridge",
+   "wiki": "Battle_of_Orewin_Bridge"
+  },
+  {
+   "key": "w:Dafydd_ap_Gruffydd",
+   "wiki": "Dafydd_ap_Gruffydd"
+  },
+  {
+   "key": "w:Conquest_of_Wales_by_Edward_I",
+   "wiki": "Conquest_of_Wales_by_Edward_I"
+  },
+  {
+   "key": "w:Battle_of_Moel-y-don",
+   "wiki": "Battle_of_Moel-y-don"
+  },
+  {
+   "key": "w:Gruffudd_ab_yr_Ynad_Coch",
+   "wiki": "Gruffudd_ab_yr_Ynad_Coch"
+  },
+  {
+   "key": "w:Castles_and_Town_Walls_of_King_Edward_in_Gwynedd",
+   "wiki": "Castles_and_Town_Walls_of_King_Edward_in_Gwynedd"
+  },
+  {
+   "key": "w:Statute_of_Rhuddlan",
+   "wiki": "Statute_of_Rhuddlan"
+  },
+  {
+   "key": "w:Rhys_ap_Maredudd",
+   "wiki": "Rhys_ap_Maredudd"
+  },
+  {
+   "key": "w:Madog_ap_Llywelyn",
+   "wiki": "Madog_ap_Llywelyn"
+  },
+  {
+   "key": "w:Conwy_Castle",
+   "wiki": "Conwy_Castle"
+  },
+  {
+   "key": "w:Edward_II_of_England",
+   "wiki": "Edward_II_of_England"
+  },
+  {
+   "key": "w:Welsh_Revolt",
+   "wiki": "Welsh_Revolt"
+  },
+  {
+   "key": "w:Llywelyn_Bren",
+   "wiki": "Llywelyn_Bren"
+  },
+  {
+   "key": "w:Book_of_Taliesin",
+   "wiki": "Book_of_Taliesin"
+  },
+  {
+   "key": "w:St_Davids_Bishop_27s_Palace",
+   "wiki": "St_Davids_Bishop%27s_Palace"
+  },
+  {
+   "key": "w:Battle_of_Cr_C3_A9cy",
+   "wiki": "Battle_of_Cr%C3%A9cy"
+  },
+  {
+   "key": "w:Black_Death_in_England",
+   "wiki": "Black_Death_in_England"
+  },
+  {
+   "key": "w:Dafydd_ap_Gwilym",
+   "wiki": "Dafydd_ap_Gwilym"
+  },
+  {
+   "key": "w:White_Book_of_Rhydderch",
+   "wiki": "White_Book_of_Rhydderch"
+  },
+  {
+   "key": "w:Owain_Lawgoch",
+   "wiki": "Owain_Lawgoch"
+  },
+  {
+   "key": "w:Red_Book_of_Hergest",
+   "wiki": "Red_Book_of_Hergest"
+  },
+  {
+   "key": "w:Physicians_of_Myddfai",
+   "wiki": "Physicians_of_Myddfai"
+  },
+  {
+   "key": "w:Owain_Glynd_C5_B5r",
+   "wiki": "Owain_Glynd%C5%B5r"
+  },
+  {
+   "key": "w:Rhys_ap_Tudur",
+   "wiki": "Rhys_ap_Tudur"
+  },
+  {
+   "key": "w:Owen_Tudor",
+   "wiki": "Owen_Tudor"
+  },
+  {
+   "key": "w:Owain_Glynd_r",
+   "wiki": "Owain_Glyndŵr"
+  },
+  {
+   "key": "w:Battle_of_Mynydd_Hyddgen",
+   "wiki": "Battle_of_Mynydd_Hyddgen"
+  },
+  {
+   "key": "w:Llywelyn_ap_Gruffydd_Fychan",
+   "wiki": "Llywelyn_ap_Gruffydd_Fychan"
+  },
+  {
+   "key": "w:Battle_of_Bryn_Glas",
+   "wiki": "Battle_of_Bryn_Glas"
+  },
+  {
+   "key": "w:Dinefwr_Castle",
+   "wiki": "Dinefwr_Castle"
+  },
+  {
+   "key": "w:Machynlleth",
+   "wiki": "Machynlleth"
+  },
+  {
+   "key": "w:Pennal_Letter",
+   "wiki": "Pennal_Letter"
+  },
+  {
+   "key": "w:Harlech_Castle",
+   "wiki": "Harlech_Castle"
+  },
+  {
+   "key": "w:Aberystwyth_Castle",
+   "wiki": "Aberystwyth_Castle"
+  },
+  {
+   "key": "w:Tripartite_Indenture",
+   "wiki": "Tripartite_Indenture"
+  },
+  {
+   "key": "w:Glynd_r_rising",
+   "wiki": "Glyndŵr_rising"
+  },
+  {
+   "key": "w:Mab_Darogan",
+   "wiki": "Mab_Darogan"
+  },
+  {
+   "key": "w:Dafydd_ab_Edmwnd",
+   "wiki": "Dafydd_ab_Edmwnd"
+  },
+  {
+   "key": "w:Henry_VII_of_England",
+   "wiki": "Henry_VII_of_England"
+  },
+  {
+   "key": "w:Men_of_Harlech",
+   "wiki": "Men_of_Harlech"
+  },
+  {
+   "key": "w:William_Herbert__1st_Earl_of_Pembroke__died_1469_",
+   "wiki": "William_Herbert,_1st_Earl_of_Pembroke_(died_1469)"
+  },
+  {
+   "key": "w:Tenby",
+   "wiki": "Tenby"
+  },
+  {
+   "key": "w:Battle_of_Bosworth_Field",
+   "wiki": "Battle_of_Bosworth_Field"
+  },
+  {
+   "key": "w:Rhys_ap_Thomas",
+   "wiki": "Rhys_ap_Thomas"
+  },
+  {
+   "key": "w:Arthur__Prince_of_Wales",
+   "wiki": "Arthur,_Prince_of_Wales"
+  },
+  {
+   "key": "w:Richard_Amerike",
+   "wiki": "Richard_Amerike"
+  },
+  {
+   "key": "w:Carew_Castle",
+   "wiki": "Carew_Castle"
+  },
+  {
+   "key": "w:Caerwys",
+   "wiki": "Caerwys"
+  },
+  {
+   "key": "w:Laws_in_Wales_Acts_1535_and_1542",
+   "wiki": "Laws_in_Wales_Acts_1535_and_1542"
+  },
+  {
+   "key": "w:Court_of_Great_Sessions_in_Wales",
+   "wiki": "Court_of_Great_Sessions_in_Wales"
+  },
+  {
+   "key": "w:Yny_lhyvyr_hwnn",
+   "wiki": "Yny_lhyvyr_hwnn"
+  },
+  {
+   "key": "w:William_Salesbury",
+   "wiki": "William_Salesbury"
+  },
+  {
+   "key": "w:Robert_Recorde",
+   "wiki": "Robert_Recorde"
+  },
+  {
+   "key": "w:Twm_Si_n_Cati",
+   "wiki": "Twm_Siôn_Cati"
+  },
+  {
+   "key": "w:Bible_translations_into_Welsh",
+   "wiki": "Bible_translations_into_Welsh"
+  },
+  {
+   "key": "w:Gruffydd_Robert",
+   "wiki": "Gruffydd_Robert"
+  },
+  {
+   "key": "w:Jesus_College__Oxford",
+   "wiki": "Jesus_College,_Oxford"
+  },
+  {
+   "key": "w:David_Powel",
+   "wiki": "David_Powel"
+  },
+  {
+   "key": "w:Cambriae_Typus",
+   "wiki": "Cambriae_Typus"
+  },
+  {
+   "key": "w:Humphrey_Llwyd",
+   "wiki": "Humphrey_Llwyd"
+  },
+  {
+   "key": "w:Richard_Gwyn",
+   "wiki": "Richard_Gwyn"
+  },
+  {
+   "key": "w:Aberdulais_Falls",
+   "wiki": "Aberdulais_Falls"
+  },
+  {
+   "key": "w:William_Morgan__bishop_",
+   "wiki": "William_Morgan_(bishop)"
+  },
+  {
+   "key": "w:John_Davies__Si_n_Dafydd_Rhys_",
+   "wiki": "John_Davies_(Siôn_Dafydd_Rhys)"
+  },
+  {
+   "key": "w:Si_n_Dafydd_Rhys",
+   "wiki": "Siôn_Dafydd_Rhys"
+  },
+  {
+   "key": "w:Thomas_Button",
+   "wiki": "Thomas_Button"
+  },
+  {
+   "key": "w:Hugh_Myddelton",
+   "wiki": "Hugh_Myddelton"
+  },
+  {
+   "key": "w:Richard_Parry__bishop_",
+   "wiki": "Richard_Parry_(bishop)"
+  },
+  {
+   "key": "w:John_Davies__Mallwyd_",
+   "wiki": "John_Davies_(Mallwyd)"
+  },
+  {
+   "key": "w:Edmund_Prys",
+   "wiki": "Edmund_Prys"
+  },
+  {
+   "key": "w:Rowland_Heylyn",
+   "wiki": "Rowland_Heylyn"
+  },
+  {
+   "key": "w:Llanvaches",
+   "wiki": "Llanvaches"
+  },
+  {
+   "key": "w:Morgan_Llwyd",
+   "wiki": "Morgan_Llwyd"
+  },
+  {
+   "key": "w:Battle_of_St_Fagans",
+   "wiki": "Battle_of_St_Fagans"
+  },
+  {
+   "key": "w:Henry_Vaughan",
+   "wiki": "Henry_Vaughan"
+  },
+  {
+   "key": "w:Henry_Morgan",
+   "wiki": "Henry_Morgan"
+  },
+  {
+   "key": "w:Rhys_Prichard",
+   "wiki": "Rhys_Prichard"
+  },
+  {
+   "key": "w:Welsh_Tract",
+   "wiki": "Welsh_Tract"
+  },
+  {
+   "key": "w:Ellis_Wynne",
+   "wiki": "Ellis_Wynne"
+  },
+  {
+   "key": "w:Edward_Lhuyd",
+   "wiki": "Edward_Lhuyd"
+  },
+  {
+   "key": "w:Theophilus_Evans",
+   "wiki": "Theophilus_Evans"
+  },
+  {
+   "key": "w:Trefhedyn",
+   "wiki": "Trefhedyn"
+  },
+  {
+   "key": "w:Elihu_Yale",
+   "wiki": "Elihu_Yale"
+  },
+  {
+   "key": "w:Bartholomew_Roberts",
+   "wiki": "Bartholomew_Roberts"
+  },
+  {
+   "key": "w:Griffith_Jones__priest_",
+   "wiki": "Griffith_Jones_(priest)"
+  },
+  {
+   "key": "w:Howell_Harris",
+   "wiki": "Howell_Harris"
+  },
+  {
+   "key": "w:William_Williams_Pantycelyn",
+   "wiki": "William_Williams_Pantycelyn"
+  },
+  {
+   "key": "w:Lewis_Morris__1701_E2_80_931765_",
+   "wiki": "Lewis_Morris_(1701%E2%80%931765)"
+  },
+  {
+   "key": "w:Honourable_Society_of_Cymmrodorion",
+   "wiki": "Honourable_Society_of_Cymmrodorion"
+  },
+  {
+   "key": "w:Coleg_Trefeca",
+   "wiki": "Coleg_Trefeca"
+  },
+  {
+   "key": "w:Trefeca",
+   "wiki": "Trefeca"
+  },
+  {
+   "key": "w:Dowlais_Ironworks",
+   "wiki": "Dowlais_Ironworks"
+  },
+  {
+   "key": "w:Merthyr_Tydfil",
+   "wiki": "Merthyr_Tydfil"
+  },
+  {
+   "key": "w:Cyfarthfa_Ironworks",
+   "wiki": "Cyfarthfa_Ironworks"
+  },
+  {
+   "key": "w:Thomas_Williams_of_Llanidan",
+   "wiki": "Thomas_Williams_of_Llanidan"
+  },
+  {
+   "key": "w:Richard_Price",
+   "wiki": "Richard_Price"
+  },
+  {
+   "key": "w:Slate_industry_in_Wales",
+   "wiki": "Slate_industry_in_Wales"
+  },
+  {
+   "key": "w:Penrhyn_Quarry",
+   "wiki": "Penrhyn_Quarry"
+  },
+  {
+   "key": "w:Bethesda__Gwynedd",
+   "wiki": "Bethesda,_Gwynedd"
+  },
+  {
+   "key": "w:Hafod_Uchtryd",
+   "wiki": "Hafod_Uchtryd"
+  },
+  {
+   "key": "w:Thomas_Charles",
+   "wiki": "Thomas_Charles"
+  },
+  {
+   "key": "w:Owain_Myfyr",
+   "wiki": "Owain_Myfyr"
+  },
+  {
+   "key": "w:Gwyneddigion_Society",
+   "wiki": "Gwyneddigion_Society"
+  },
+  {
+   "key": "w:Iolo_Morganwg",
+   "wiki": "Iolo_Morganwg"
+  },
+  {
+   "key": "w:Gorsedd_Cymru",
+   "wiki": "Gorsedd_Cymru"
+  },
+  {
+   "key": "w:Glamorganshire_Canal",
+   "wiki": "Glamorganshire_Canal"
+  },
+  {
+   "key": "w:John_Evans__explorer_",
+   "wiki": "John_Evans_(explorer)"
+  },
+  {
+   "key": "w:Battle_of_Fishguard",
+   "wiki": "Battle_of_Fishguard"
+  },
+  {
+   "key": "w:Jemima_Nicholas",
+   "wiki": "Jemima_Nicholas"
+  },
+  {
+   "key": "w:Mary_Jones_and_her_Bible",
+   "wiki": "Mary_Jones_and_her_Bible"
+  },
+  {
+   "key": "w:Robert_Owen",
+   "wiki": "Robert_Owen"
+  },
+  {
+   "key": "w:Richard_Trevithick",
+   "wiki": "Richard_Trevithick"
+  },
+  {
+   "key": "w:Pontcysyllte_Aqueduct",
+   "wiki": "Pontcysyllte_Aqueduct"
+  },
+  {
+   "key": "w:Swansea_and_Mumbles_Railway",
+   "wiki": "Swansea_and_Mumbles_Railway"
+  },
+  {
+   "key": "w:Presbyterian_Church_of_Wales",
+   "wiki": "Presbyterian_Church_of_Wales"
+  },
+  {
+   "key": "w:Seren_Gomer",
+   "wiki": "Seren_Gomer"
+  },
+  {
+   "key": "w:Pembroke_Dock",
+   "wiki": "Pembroke_Dock"
+  },
+  {
+   "key": "w:Menai_Suspension_Bridge",
+   "wiki": "Menai_Suspension_Bridge"
+  },
+  {
+   "key": "w:Hafod_Copperworks",
+   "wiki": "Hafod_Copperworks"
+  },
+  {
+   "key": "w:Merthyr_Rising",
+   "wiki": "Merthyr_Rising"
+  },
+  {
+   "key": "w:Dic_Penderyn",
+   "wiki": "Dic_Penderyn"
+  },
+  {
+   "key": "w:Ffestiniog_Railway",
+   "wiki": "Ffestiniog_Railway"
+  },
+  {
+   "key": "w:Festiniog_Railway_Little_Wonder",
+   "wiki": "Festiniog_Railway_Little_Wonder"
+  },
+  {
+   "key": "w:Porthmadog",
+   "wiki": "Porthmadog"
+  },
+  {
+   "key": "w:Lady_Charlotte_Guest",
+   "wiki": "Lady_Charlotte_Guest"
+  },
+  {
+   "key": "w:Newport_Rising",
+   "wiki": "Newport_Rising"
+  },
+  {
+   "key": "w:Rebecca_Riots",
+   "wiki": "Rebecca_Riots"
+  },
+  {
+   "key": "w:Bute_Docks",
+   "wiki": "Bute_Docks"
+  },
+  {
+   "key": "w:Taff_Vale_Railway",
+   "wiki": "Taff_Vale_Railway"
+  },
+  {
+   "key": "w:William_Robert_Grove",
+   "wiki": "William_Robert_Grove"
+  },
+  {
+   "key": "w:Treachery_of_the_Blue_Books",
+   "wiki": "Treachery_of_the_Blue_Books"
+  },
+  {
+   "key": "w:Britannia_Bridge",
+   "wiki": "Britannia_Bridge"
+  },
+  {
+   "key": "w:Hen_Wlad_Fy_Nhadau",
+   "wiki": "Hen_Wlad_Fy_Nhadau"
+  },
+  {
+   "key": "w:Alfred_Russel_Wallace",
+   "wiki": "Alfred_Russel_Wallace"
+  },
+  {
+   "key": "w:Royal_Charter__ship_",
+   "wiki": "Royal_Charter_(ship)"
+  },
+  {
+   "key": "w:National_Eisteddfod_of_Wales",
+   "wiki": "National_Eisteddfod_of_Wales"
+  },
+  {
+   "key": "w:Pryce_Pryce-Jones",
+   "wiki": "Pryce_Pryce-Jones"
+  },
+  {
+   "key": "w:Y_Wladfa",
+   "wiki": "Y_Wladfa"
+  },
+  {
+   "key": "w:Henry_Richard",
+   "wiki": "Henry_Richard"
+  },
+  {
+   "key": "w:Welsh_Not",
+   "wiki": "Welsh_Not"
+  },
+  {
+   "key": "w:Frances_Hoggan",
+   "wiki": "Frances_Hoggan"
+  },
+  {
+   "key": "w:Elementary_Education_Act_1870",
+   "wiki": "Elementary_Education_Act_1870"
+  },
+  {
+   "key": "w:Aberystwyth_University",
+   "wiki": "Aberystwyth_University"
+  },
+  {
+   "key": "w:North_Wales_Quarrymen_27s_Union",
+   "wiki": "North_Wales_Quarrymen%27s_Union"
+  },
+  {
+   "key": "w:Joseph_Parry",
+   "wiki": "Joseph_Parry"
+  },
+  {
+   "key": "w:Football_Association_of_Wales",
+   "wiki": "Football_Association_of_Wales"
+  },
+  {
+   "key": "w:David_E__Hughes",
+   "wiki": "David_E._Hughes"
+  },
+  {
+   "key": "w:David_Edward_Hughes",
+   "wiki": "David_Edward_Hughes"
+  },
+  {
+   "key": "w:Cranogwen",
+   "wiki": "Cranogwen"
+  },
+  {
+   "key": "w:Llanelli",
+   "wiki": "Llanelli"
+  },
+  {
+   "key": "w:Sunday_Closing__Wales__Act_1881",
+   "wiki": "Sunday_Closing_(Wales)_Act_1881"
+  },
+  {
+   "key": "w:Welsh_Rugby_Union",
+   "wiki": "Welsh_Rugby_Union"
+  },
+  {
+   "key": "w:Cardiff_University",
+   "wiki": "Cardiff_University"
+  },
+  {
+   "key": "w:Bangor_University",
+   "wiki": "Bangor_University"
+  },
+  {
+   "key": "w:William_Price__physician_",
+   "wiki": "William_Price_(physician)"
+  },
+  {
+   "key": "w:Welsh_Language_Society__1885_",
+   "wiki": "Welsh_Language_Society_(1885)"
+  },
+  {
+   "key": "w:Cymru_Fydd",
+   "wiki": "Cymru_Fydd"
+  },
+  {
+   "key": "w:Coal_Exchange",
+   "wiki": "Coal_Exchange"
+  },
+  {
+   "key": "w:Welsh_Intermediate_Education_Act_1889",
+   "wiki": "Welsh_Intermediate_Education_Act_1889"
+  },
+  {
+   "key": "w:Barry_Docks",
+   "wiki": "Barry_Docks"
+  },
+  {
+   "key": "w:1890_Caernarvon_Boroughs_by-election",
+   "wiki": "1890_Caernarvon_Boroughs_by-election"
+  },
+  {
+   "key": "w:David_Lloyd_George",
+   "wiki": "David_Lloyd_George"
+  },
+  {
+   "key": "w:Welsh_language_census_data",
+   "wiki": "Welsh_language_census_data"
+  },
+  {
+   "key": "w:University_of_Wales",
+   "wiki": "University_of_Wales"
+  },
+  {
+   "key": "w:Lavernock",
+   "wiki": "Lavernock"
+  },
+  {
+   "key": "w:William_Preece",
+   "wiki": "William_Preece"
+  },
+  {
+   "key": "w:William_Henry_Preece",
+   "wiki": "William_Henry_Preece"
+  },
+  {
+   "key": "w:South_Wales_Miners_27_Federation",
+   "wiki": "South_Wales_Miners%27_Federation"
+  },
+  {
+   "key": "w:Dinorwic_Quarry",
+   "wiki": "Dinorwic_Quarry"
+  },
+  {
+   "key": "w:Goursez_Vreizh",
+   "wiki": "Goursez_Vreizh"
+  },
+  {
+   "key": "w:Keir_Hardie",
+   "wiki": "Keir_Hardie"
+  },
+  {
+   "key": "w:Education_Act_1902",
+   "wiki": "Education_Act_1902"
+  },
+  {
+   "key": "w:1904_E2_80_931905_Welsh_revival",
+   "wiki": "1904%E2%80%931905_Welsh_revival"
+  },
+  {
+   "key": "w:Evan_Roberts__minister_",
+   "wiki": "Evan_Roberts_(minister)"
+  },
+  {
+   "key": "w:Teddy_Morgan",
+   "wiki": "Teddy_Morgan"
+  },
+  {
+   "key": "w:City_Hall__Cardiff",
+   "wiki": "City_Hall,_Cardiff"
+  },
+  {
+   "key": "w:Cathays_Park",
+   "wiki": "Cathays_Park"
+  },
+  {
+   "key": "w:National_Library_of_Wales",
+   "wiki": "National_Library_of_Wales"
+  },
+  {
+   "key": "w:Amgueddfa_Cymru__E2_80_93_Museum_Wales",
+   "wiki": "Amgueddfa_Cymru_%E2%80%93_Museum_Wales"
+  },
+  {
+   "key": "w:1908_Home_Nations_Championship",
+   "wiki": "1908_Home_Nations_Championship"
+  },
+  {
+   "key": "w:Old-Age_Pensions_Act_1908",
+   "wiki": "Old-Age_Pensions_Act_1908"
+  },
+  {
+   "key": "w:Tonypandy_riots",
+   "wiki": "Tonypandy_riots"
+  },
+  {
+   "key": "w:Llanelli_riots_of_1911",
+   "wiki": "Llanelli_riots_of_1911"
+  },
+  {
+   "key": "w:Senghenydd_colliery_disaster",
+   "wiki": "Senghenydd_colliery_disaster"
+  },
+  {
+   "key": "w:Coal_industry_in_Wales",
+   "wiki": "Coal_industry_in_Wales"
+  },
+  {
+   "key": "w:South_Wales_Coalfield",
+   "wiki": "South_Wales_Coalfield"
+  },
+  {
+   "key": "w:Freddie_Welsh",
+   "wiki": "Freddie_Welsh"
+  },
+  {
+   "key": "w:Ivor_Novello",
+   "wiki": "Ivor_Novello"
+  },
+  {
+   "key": "w:Mametz_Wood",
+   "wiki": "Mametz_Wood"
+  },
+  {
+   "key": "w:Hedd_Wyn",
+   "wiki": "Hedd_Wyn"
+  },
+  {
+   "key": "w:Armistice_of_11_November_1918",
+   "wiki": "Armistice_of_11_November_1918"
+  },
+  {
+   "key": "w:Welsh_National_War_Memorial",
+   "wiki": "Welsh_National_War_Memorial"
+  },
+  {
+   "key": "w:Welsh_Church_Act_1914",
+   "wiki": "Welsh_Church_Act_1914"
+  },
+  {
+   "key": "w:Church_in_Wales",
+   "wiki": "Church_in_Wales"
+  },
+  {
+   "key": "w:Urdd_Gobaith_Cymru",
+   "wiki": "Urdd_Gobaith_Cymru"
+  },
+  {
+   "key": "w:Urdd_Peace_and_Goodwill_Message",
+   "wiki": "Urdd_Peace_and_Goodwill_Message"
+  },
+  {
+   "key": "w:BBC_Cymru_Wales",
+   "wiki": "BBC_Cymru_Wales"
+  },
+  {
+   "key": "w:Welsh_women_s_peace_petition",
+   "wiki": "Welsh_women's_peace_petition"
+  },
+  {
+   "key": "w:History_of_Plaid_Cymru",
+   "wiki": "History_of_Plaid_Cymru"
+  },
+  {
+   "key": "w:1926_United_Kingdom_general_strike",
+   "wiki": "1926_United_Kingdom_general_strike"
+  },
+  {
+   "key": "w:1927_FA_Cup_final",
+   "wiki": "1927_FA_Cup_final"
+  },
+  {
+   "key": "w:Great_Depression_in_the_United_Kingdom",
+   "wiki": "Great_Depression_in_the_United_Kingdom"
+  },
+  {
+   "key": "w:Llangrannog",
+   "wiki": "Llangrannog"
+  },
+  {
+   "key": "w:Gresford_disaster",
+   "wiki": "Gresford_disaster"
+  },
+  {
+   "key": "w:Dylan_Thomas",
+   "wiki": "Dylan_Thomas"
+  },
+  {
+   "key": "w:Penyberth",
+   "wiki": "Penyberth"
+  },
+  {
+   "key": "w:Welsh_Courts_Act_1942",
+   "wiki": "Welsh_Courts_Act_1942"
+  },
+  {
+   "key": "w:Operation_Pied_Piper",
+   "wiki": "Operation_Pied_Piper"
+  },
+  {
+   "key": "w:Epynt_clearance",
+   "wiki": "Epynt_clearance"
+  },
+  {
+   "key": "w:Mynydd_Epynt",
+   "wiki": "Mynydd_Epynt"
+  },
+  {
+   "key": "w:Sennybridge_Training_Area",
+   "wiki": "Sennybridge_Training_Area"
+  },
+  {
+   "key": "w:Swansea_Blitz",
+   "wiki": "Swansea_Blitz"
+  },
+  {
+   "key": "w:Ysgol_Gymraeg_Dewi_Sant__Llanelli",
+   "wiki": "Ysgol_Gymraeg_Dewi_Sant,_Llanelli"
+  },
+  {
+   "key": "w:History_of_education_in_Wales__1939_present_",
+   "wiki": "History_of_education_in_Wales_(1939–present)"
+  },
+  {
+   "key": "w:Llangollen_International_Musical_Eisteddfod",
+   "wiki": "Llangollen_International_Musical_Eisteddfod"
+  },
+  {
+   "key": "w:Aneurin_Bevan",
+   "wiki": "Aneurin_Bevan"
+  },
+  {
+   "key": "w:Cwmbran",
+   "wiki": "Cwmbran"
+  },
+  {
+   "key": "w:Port_Talbot_Steelworks",
+   "wiki": "Port_Talbot_Steelworks"
+  },
+  {
+   "key": "w:Ken_Jones__rugby_union__born_1921_",
+   "wiki": "Ken_Jones_(rugby_union,_born_1921)"
+  },
+  {
+   "key": "w:Under_Milk_Wood",
+   "wiki": "Under_Milk_Wood"
+  },
+  {
+   "key": "w:Cardiff",
+   "wiki": "Cardiff"
+  },
+  {
+   "key": "w:Ysgol_Glan_Clwyd",
+   "wiki": "Ysgol_Glan_Clwyd"
+  },
+  {
+   "key": "w:Capel_Celyn",
+   "wiki": "Capel_Celyn"
+  },
+  {
+   "key": "w:Tryweryn_flooding",
+   "wiki": "Tryweryn_flooding"
+  },
+  {
+   "key": "w:1958_FIFA_World_Cup",
+   "wiki": "1958_FIFA_World_Cup"
+  },
+  {
+   "key": "w:1958_British_Empire_and_Commonwealth_Games",
+   "wiki": "1958_British_Empire_and_Commonwealth_Games"
+  },
+  {
+   "key": "w:Flag_of_Wales",
+   "wiki": "Flag_of_Wales"
+  },
+  {
+   "key": "w:Tynged_yr_Iaith",
+   "wiki": "Tynged_yr_Iaith"
+  },
+  {
+   "key": "w:Welsh_Language_Society",
+   "wiki": "Welsh_Language_Society"
+  },
+  {
+   "key": "w:Mudiad_Amddiffyn_Cymru",
+   "wiki": "Mudiad_Amddiffyn_Cymru"
+  },
+  {
+   "key": "w:Jim_Griffiths",
+   "wiki": "Jim_Griffiths"
+  },
+  {
+   "key": "w:Welsh_Office",
+   "wiki": "Welsh_Office"
+  },
+  {
+   "key": "w:Llyn_Celyn",
+   "wiki": "Llyn_Celyn"
+  },
+  {
+   "key": "w:It_27s_Not_Unusual",
+   "wiki": "It%27s_Not_Unusual"
+  },
+  {
+   "key": "w:Tom_Jones__singer_",
+   "wiki": "Tom_Jones_(singer)"
+  },
+  {
+   "key": "w:Free_Wales_Army",
+   "wiki": "Free_Wales_Army"
+  },
+  {
+   "key": "w:Aberfan_disaster",
+   "wiki": "Aberfan_disaster"
+  },
+  {
+   "key": "w:1966_Carmarthen_by-election",
+   "wiki": "1966_Carmarthen_by-election"
+  },
+  {
+   "key": "w:Gwynfor_Evans",
+   "wiki": "Gwynfor_Evans"
+  },
+  {
+   "key": "w:Welsh_Language_Act_1967",
+   "wiki": "Welsh_Language_Act_1967"
+  },
+  {
+   "key": "w:Temple_of_Peace__Cardiff",
+   "wiki": "Temple_of_Peace,_Cardiff"
+  },
+  {
+   "key": "w:John_Barnard_Jenkins",
+   "wiki": "John_Barnard_Jenkins"
+  },
+  {
+   "key": "w:Investiture_of_Charles__Prince_of_Wales",
+   "wiki": "Investiture_of_Charles,_Prince_of_Wales"
+  },
+  {
+   "key": "w:Dennis_Coslett",
+   "wiki": "Dennis_Coslett"
+  },
+  {
+   "key": "w:National_Slate_Museum",
+   "wiki": "National_Slate_Museum"
+  },
+  {
+   "key": "w:1971_Five_Nations_Championship",
+   "wiki": "1971_Five_Nations_Championship"
+  },
+  {
+   "key": "w:Barry_John",
+   "wiki": "Barry_John"
+  },
+  {
+   "key": "w:Gareth_Edwards__rugby_union_",
+   "wiki": "Gareth_Edwards_(rugby_union)"
+  },
+  {
+   "key": "w:Local_Government_Act_1972",
+   "wiki": "Local_Government_Act_1972"
+  },
+  {
+   "key": "w:BBC_Radio_Cymru",
+   "wiki": "BBC_Radio_Cymru"
+  },
+  {
+   "key": "w:1979_Welsh_devolution_referendum",
+   "wiki": "1979_Welsh_devolution_referendum"
+  },
+  {
+   "key": "w:Timeline_of_S4C",
+   "wiki": "Timeline_of_S4C"
+  },
+  {
+   "key": "w:S4C",
+   "wiki": "S4C"
+  },
+  {
+   "key": "w:UK_miners_27_strike__1984_E2_80_931985_",
+   "wiki": "UK_miners%27_strike_(1984%E2%80%931985)"
+  },
+  {
+   "key": "w:Welsh_language",
+   "wiki": "Welsh_language"
+  },
+  {
+   "key": "w:Bryn_Terfel",
+   "wiki": "Bryn_Terfel"
+  },
+  {
+   "key": "w:Welsh_Language_Act_1993",
+   "wiki": "Welsh_Language_Act_1993"
+  },
+  {
+   "key": "w:Colin_Jackson",
+   "wiki": "Colin_Jackson"
+  },
+  {
+   "key": "w:Tower_Colliery",
+   "wiki": "Tower_Colliery"
+  },
+  {
+   "key": "w:1997_Welsh_devolution_referendum",
+   "wiki": "1997_Welsh_devolution_referendum"
+  },
+  {
+   "key": "w:Government_of_Wales_Act_1998",
+   "wiki": "Government_of_Wales_Act_1998"
+  },
+  {
+   "key": "w:1999_National_Assembly_for_Wales_election",
+   "wiki": "1999_National_Assembly_for_Wales_election"
+  },
+  {
+   "key": "w:Millennium_Stadium",
+   "wiki": "Millennium_Stadium"
+  },
+  {
+   "key": "w:2003_National_Assembly_for_Wales_election",
+   "wiki": "2003_National_Assembly_for_Wales_election"
+  },
+  {
+   "key": "w:Wales_Millennium_Centre",
+   "wiki": "Wales_Millennium_Centre"
+  },
+  {
+   "key": "w:2005_Six_Nations_Championship",
+   "wiki": "2005_Six_Nations_Championship"
+  },
+  {
+   "key": "w:Senedd_building",
+   "wiki": "Senedd_building"
+  },
+  {
+   "key": "w:Prescription_charges",
+   "wiki": "Prescription_charges"
+  },
+  {
+   "key": "w:2008_Six_Nations_Championship",
+   "wiki": "2008_Six_Nations_Championship"
+  },
+  {
+   "key": "w:2010_Ryder_Cup",
+   "wiki": "2010_Ryder_Cup"
+  },
+  {
+   "key": "w:2011_Welsh_devolution_referendum",
+   "wiki": "2011_Welsh_devolution_referendum"
+  },
+  {
+   "key": "w:Welsh_Language__Wales__Measure_2011",
+   "wiki": "Welsh_Language_(Wales)_Measure_2011"
+  },
+  {
+   "key": "w:Wales_Coast_Path",
+   "wiki": "Wales_Coast_Path"
+  },
+  {
+   "key": "w:Pembrokeshire_Coast_National_Park",
+   "wiki": "Pembrokeshire_Coast_National_Park"
+  },
+  {
+   "key": "w:2013_Football_League_Cup_final",
+   "wiki": "2013_Football_League_Cup_final"
+  },
+  {
+   "key": "w:2014_Wales_summit",
+   "wiki": "2014_Wales_summit"
+  },
+  {
+   "key": "w:Well-being_of_Future_Generations__Wales__Act_2015",
+   "wiki": "Well-being_of_Future_Generations_(Wales)_Act_2015"
+  },
+  {
+   "key": "w:Gareth_Bale",
+   "wiki": "Gareth_Bale"
+  },
+  {
+   "key": "w:Cymraeg_2050",
+   "wiki": "Cymraeg_2050"
+  },
+  {
+   "key": "w:Geraint_Thomas",
+   "wiki": "Geraint_Thomas"
+  },
+  {
+   "key": "w:2019_Six_Nations_Championship",
+   "wiki": "2019_Six_Nations_Championship"
+  },
+  {
+   "key": "w:Cofiwch_Dryweryn",
+   "wiki": "Cofiwch_Dryweryn"
+  },
+  {
+   "key": "w:Senedd",
+   "wiki": "Senedd"
+  },
+  {
+   "key": "w:2021_Senedd_election",
+   "wiki": "2021_Senedd_election"
+  },
+  {
+   "key": "w:The_Slate_Landscape_of_Northwest_Wales",
+   "wiki": "The_Slate_Landscape_of_Northwest_Wales"
+  },
+  {
+   "key": "w:Dafydd_Iwan",
+   "wiki": "Dafydd_Iwan"
+  },
+  {
+   "key": "w:Curriculum_for_Wales",
+   "wiki": "Curriculum_for_Wales"
+  },
+  {
+   "key": "w:Wales_women_27s_national_football_team",
+   "wiki": "Wales_women%27s_national_football_team"
+  },
+  {
+   "key": "w:2026_Senedd_election",
+   "wiki": "2026_Senedd_election"
+  },
+  {
+   "key": "w:Ap_Iorwerth_government",
+   "wiki": "Ap_Iorwerth_government"
   }
  ]
 }
