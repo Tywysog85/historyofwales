@@ -1,0 +1,36 @@
+name: Cloudflare and DNS check
+
+# Run by hand (Actions tab → Cloudflare and DNS check → Run workflow). Shows whether Cloudflare has taken over the
+# domain, what the world's DNS says (site and email records), and which host answers the site. See SKILLS.md,
+# "Cloudflare Pages".
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+    steps:
+      - name: Cloudflare's view of the domain
+        if: env.CF_TOKEN != ''
+        run: |
+          curl -s -H "Authorization: Bearer $CF_TOKEN" "https://api.cloudflare.com/client/v4/zones?name=historyofwales.cymru" | python3 -c 'import json,sys; r=json.load(sys.stdin); [print("zone:", z["name"], "status:", z["status"], "nameservers:", z.get("name_servers"), "activated:", z.get("activated_on")) for z in r.get("result") or []] or print("no zone visible", r.get("errors"))'
+      - name: DNS as the world sees it
+        run: |
+          for r in 1.1.1.1 8.8.8.8; do
+            echo "=== asking $r"
+            for t in NS A AAAA MX TXT; do echo "-- $t"; dig +short historyofwales.cymru $t @$r; done
+            echo "-- www"; dig +short www.historyofwales.cymru @$r
+            echo "-- _dmarc"; dig +short _dmarc.historyofwales.cymru TXT @$r
+            echo "-- brevo1/2 DKIM"; dig +short brevo1._domainkey.historyofwales.cymru CNAME @$r; dig +short brevo2._domainkey.historyofwales.cymru CNAME @$r
+          done
+          echo "=== the .cymru registry's own answer"; dig +noall +authority historyofwales.cymru NS @$(dig +short cymru NS | head -1)
+      - name: Who answers the site
+        run: |
+          for u in https://historyofwales.cymru/ https://www.historyofwales.cymru/ http://historyofwales.cymru/ https://historyofwales.cymru/en/timeline https://historyofwales.cymru/googleb4b93346f82eac6d.html; do
+            echo "=== $u"; curl -s -o /dev/null -D - --max-time 20 "$u" | grep -iE '^(HTTP|server|location|cache-control|cf-ray|x-github-request-id)' || echo "(no answer)"
+          done
