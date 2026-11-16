@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Thomas Charles, Ann Griffiths and John Evans on the Missouri",
+     "Thomas Charles, Ann Griffiths a John Evans ar y Missouri",
+     "Five more fuller pages from the Age of Revival: Thomas Charles of Bala, Morgan John Rhys who founded Cambria in Pennsylvania, the great preacher Christmas Evans, John Evans of Waunfawr who mapped the Missouri, and the hymn-writer Ann Griffiths, each with sources beside every claim.",
+     "Pum tudalen lawnach arall o Oes yr Adfywiad: Thomas Charles o’r Bala, Morgan John Rhys a sefydlodd Cambria ym Mhennsylvania, y pregethwr mawr Christmas Evans, John Evans o’r Waunfawr a fapiodd y Missouri, a’r emynyddes Ann Griffiths, gyda ffynhonnell wrth bob honiad.",
+     "person-ann-griffiths.html"),
     ("2026-11-16", "Goronwy Owen, Twm o'r Nant, Sarah Siddons and the King's Bard",
      "Goronwy Owen, Twm o'r Nant, Sarah Siddons a Bardd y Brenin",
      "Ten more fuller pages from the Age of Revival: Goronwy Owen, Sir William Jones the great linguist, Ieuan Fardd, the copper king Thomas Williams, Twm o'r Nant, Owain Myfyr, the painter Thomas Jones of Pencerrig, Edward Jones Bardd y Brenin, Sarah Siddons and William Owen Pughe, each with sources beside every claim.",
