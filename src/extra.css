@@ -41,6 +41,8 @@ html.cy .l-en, html:not(.cy) .l-cy { display: none !important }
 .answers button:disabled { cursor: default }
 .q-fb { min-height: 1.6em; color: var(--muted) }
 .q-fb b { color: var(--ink) }
+.q-fb .q-learn { display: block; margin-top: .45rem; font-size: .95rem; line-height: 1.5 }
+.q-fb .q-learn a { color: var(--gold); white-space: nowrap }
 .q-score { font-family: var(--f-display); font-size: clamp(4rem, 12vw, 7rem); line-height: .9; color: var(--dragon) }
 
 /* Sources */

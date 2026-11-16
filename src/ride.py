@@ -445,7 +445,7 @@ def data():
 def _map():
     geo = g["geo"]
     dots = "".join(f'<circle class="rd-dot" cx="{x}" cy="{y}" r="5"/>' for x, y in sorted({_xy(a) for a in PLACES}))
-    return (f'<svg class="rd-map" id="rd-map" viewBox="-10 -10 700 691" role="img" aria-label="Map of Wales showing your road / Map o Gymru yn dangos eich taith">'
+    return (f'<svg class="rd-map" id="rd-map" viewBox="-10 -10 700 691" role="img" aria-label="Map of Wales showing your road‖Map o Gymru yn dangos eich taith">'
             f'<path class="land" d="{geo["outline"]}"/>{dots}<polyline id="rd-path" class="rd-path" points=""/>'
             f'<g id="rd-here" class="rd-here" transform="translate(-50,-50)"><circle class="rd-ring" r="16"/><circle r="8"/></g></svg>')
 

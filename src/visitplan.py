@@ -518,7 +518,7 @@ def map_svg(sites, route, start, start_name, town_list):
     cx, cy_ = (x0 + x1) / 2, (y0 + y1) / 2
     vx, vy = cx - w / 2, cy_ - h / 2
     u = w / 100.0   # one hundredth of the width: sizes scale with the view
-    out = [f'<svg class="vp-svg" viewBox="{vx:.1f} {vy:.1f} {w:.1f} {h:.1f}" role="img" aria-label="Map of the day / Map o’r diwrnod" preserveAspectRatio="xMidYMid slice">',
+    out = [f'<svg class="vp-svg" viewBox="{vx:.1f} {vy:.1f} {w:.1f} {h:.1f}" role="img" aria-label="Map of the day‖Map o’r diwrnod" preserveAspectRatio="xMidYMid slice">',
            f'<rect x="{vx - w:.1f}" y="{vy - h:.1f}" width="{w * 3:.1f}" height="{h * 3:.1f}" fill="#121a2a"/>',
            f'<image href="relief-3600.webp" x="0" y="0" width="{W}" height="{H}" preserveAspectRatio="none"/>']
     labels = []

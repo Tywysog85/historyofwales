@@ -485,12 +485,26 @@
     if (/^#pennod-/.test(location.hash)) { try { history.replaceState(null, "", location.pathname + location.search); } catch (er) {} }
     if (lastFocus) { lastFocus.focus(); lastFocus = null; }
   }
+  /* the timeline's small map (build.py TL_MAP): the place's pin on Wales, without leaving the timeline */
+  function openTlMap(btn) {
+    var dl = $("#tl-map"), p = PLACE[btn.dataset.map]; if (!dl || !p || !dl.showModal) return false;
+    var li = btn.closest("[data-i]"), e = li ? EVENTS[+li.dataset.i] : null, xy = proj(p.lat, p.lon);
+    $("#tlm-pin").innerHTML = '<circle class="tlm-ring" cx="' + xy[0].toFixed(1) + '" cy="' + xy[1].toFixed(1) + '" r="22"/><circle class="tlm-dot" cx="' + xy[0].toFixed(1) + '" cy="' + xy[1].toFixed(1) + '" r="9"/>';
+    $("#tlm-yr").textContent = e ? yearLabel(e) + " · " + T(e[E_TEN], e[E_TCY]) : "";
+    $("#tlm-h").textContent = T(p.en, p.cy);
+    $("#tlm-d").textContent = T(p.dEn, p.dCy);
+    $("#tlm-place").href = "place-" + p.id + ".html";
+    $("#tlm-big").href = "map.html#lle-" + p.id;
+    dl.showModal();
+    return true;
+  }
   function goTo(el, block) { if (el) el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: block || "start" }); }
   document.addEventListener("click", function (ev) {
     var o = ev.target.closest("[data-open]"); if (o) { openChapter(o.dataset.open); return; }
     var j = ev.target.closest("[data-jump]"); if (j) { var id = j.dataset.jump; if (!HAS_TL) { location.href = "timeline.html#era-" + id; return; } closeChapter(); goTo($("#era-" + id)); return; }
     if (ev.target.closest("[data-close]") && (ev.target.dataset.close || ev.target.closest(".close"))) closeChapter();
-    var m = ev.target.closest("[data-map]"); if (m) { if (!HAS_MAP) { location.href = "map.html#lle-" + m.dataset.map; return; } setMode("sites"); selectPlace(m.dataset.map); goTo($("#map")); }
+    var m = ev.target.closest("[data-map]"); if (m) { if (!HAS_MAP) { if (openTlMap(m)) return; location.href = "map.html#lle-" + m.dataset.map; return; } setMode("sites"); selectPlace(m.dataset.map); goTo($("#map")); }
+    if (ev.target.closest("[data-tlm-x]") || ev.target.id === "tl-map") { var dl = $("#tl-map"); if (dl && dl.open) dl.close(); }
     var t = ev.target.closest("[data-tl]"); if (t) { if (!HAS_TL) { location.href = "timeline.html#ev-" + t.dataset.tl; return; } if (tlEra !== "all") setTlEra("all"); goTo($("#ev-" + t.dataset.tl), "center"); }
     var c = ev.target.closest("[data-copy]"); if (c) copyLink(c);
   });
@@ -546,6 +560,10 @@
   var HAS_OTD = !!document.getElementById("today-box");
   var WD = [["Sun", "Sul"], ["Mon", "Llun"], ["Tue", "Maw"], ["Wed", "Mer"], ["Thu", "Iau"], ["Fri", "Gwe"], ["Sat", "Sad"]];
   if (HAS_OTD) {
+    // The panel build.py wrote is for the day the site was last built (each morning). If that is not today here
+    // (just after midnight, or a page kept open), drop its "Today" label until the real day is drawn below.
+    var od0 = $("#today-box .otd-date");
+    if (od0 && od0.dataset.md && od0.dataset.md !== mdOf(new Date())) { var lab0 = od0.querySelector(".lab"); if (lab0) lab0.textContent = ""; }
     fetch("onthisday.json").then(function (r) { if (!r.ok) throw r; return r.json(); }).then(function (d) { OTD = d; renderToday(); }).catch(function () {});
     $("#today-box").addEventListener("click", function (ev) {
       var w = ev.target.closest("[data-otd-day]"), b = ev.target.closest("[data-otd]"), today = mdOf(new Date());
@@ -593,7 +611,7 @@
     }
     var pic = (shown.filter(function (r) { return r[9] && r[9].slice(0, 2) !== "i:"; })[0] || [])[9];  // the first real picture, or none
     $("#today-box").innerHTML = '<div class="otd-head">' + (pic ? '<img class="otd-bg" src="' + esc(pic) + '" alt="" decoding="async">' : "") +
-      '<p class="otd-date"><span class="d">' + +day.slice(3) + '</span><span class="m">' + T(MONTHS_EN[m], MONTHS_CY[m]) + '</span><span class="lab">' +
+      '<p class="otd-date"><span class="d">' + +day.slice(3) + '</span> <span class="m">' + T(MONTHS_EN[m], MONTHS_CY[m]) + '</span> <span class="lab">' +
       (isToday ? T("Today", "Heddiw") : '<button type="button" class="otd-back" data-otd="today">' + T("Back to today", "Yn ôl i heddiw") + "</button>") + "</span></p>" +
       '<span class="otd-nav"><button type="button" data-otd="-1" aria-label="' + T("Day before", "Y diwrnod cynt") + '">‹</button><button type="button" data-otd="1" aria-label="' + T("Next day", "Y diwrnod nesaf") + '">›</button></span></div>' +
       '<div class="otd-week" role="group" aria-label="' + T("Choose a day", "Dewiswch ddiwrnod") + '">' + week + "</div>" +
@@ -608,8 +626,23 @@
   function eviTag(k) { var l = D.EVL && D.EVL[k]; return l ? '<span class="evi" data-k="' + k + '">' + esc(T(l[0], l[1])) + "</span>" : ""; }
 
   /* ---------- Timeline ---------- */
-  var tlEra = "all", evEls = [], active = -1, shownYear = EVENTS[0][E_Y], yrAnim = null;
+  var tlEra = "all", tlTopic = "", evEls = [], active = -1, shownYear = EVENTS[0][E_Y], yrAnim = null;
   function setTlEra(v) { tlEra = v; renderTimeline(); }
+  /* subject pills under the ages (site audit, November 2026): "Turning points" keeps the filled markers only;
+     a subject keeps the events its topic guide would list (build.py TLT, EVT). Tap again to show everything. */
+  function tlKeep(e, i) {
+    if (!tlTopic) return true;
+    if (tlTopic === "key") return !!e[E_KEY];
+    var t = +tlTopic; return !!(D.EVT && D.EVT[i] && D.EVT[i].indexOf(t) >= 0);
+  }
+  function topicChips() {
+    var el = $("#tl-topic"); if (!el || !D.TLT) return;
+    var sl = el.scrollLeft, n = function (k) { var c = 0; EVENTS.forEach(function (e, i) { if ((tlEra === "all" || e[E_ERA] === tlEra) && (k === "key" ? e[E_KEY] : D.EVT[i] && D.EVT[i].indexOf(+k) >= 0)) c++; }); return c; };
+    var opts = [["key", T("Turning points", "Trobwyntiau")]].concat(D.TLT.map(function (t, k) { return [String(k), T(t[1], t[2])]; }));
+    el.innerHTML = opts.map(function (o) { var c = n(o[0]); return c || tlTopic === o[0] ? '<button type="button" class="chip tl-subj" data-v="' + o[0] + '" aria-pressed="' + (tlTopic === o[0]) + '">' + esc(o[1]) + ' <span class="c-dates">' + c + "</span></button>" : ""; }).join("");
+    el.onclick = function (ev) { var b = ev.target.closest(".chip"); if (!b) return; tlTopic = tlTopic === b.dataset.v ? "" : b.dataset.v; renderTimeline(); };
+    chipRowKeep(el, sl);
+  }
   function renderTimeline() {
     var counts = {}; EVENTS.forEach(function (e) { counts[e[E_ERA]] = (counts[e[E_ERA]] || 0) + 1; });
     if (!HAS_TL) {
@@ -620,11 +653,13 @@
     var tf = $("#tl-filter"), tsl = tf.scrollLeft;
     chips(tf, tlEra, setTlEra, counts);
     chipRowKeep(tf, tsl);
+    topicChips();
     $("#tl-q").placeholder = T("e.g. 1282, Hywel, Tryweryn", "e.e. 1282, Hywel, Tryweryn");
     if (tlQ) tlFind(false);
     var html = "", last = null, n = 0;
     EVENTS.forEach(function (e, i) {
       if (tlEra !== "all" && e[E_ERA] !== tlEra) return;
+      if (!tlKeep(e, i)) return;
       n++;
       if (e[E_ERA] !== last) { var E = ERA[e[E_ERA]]; html += '<li class="era-head" id="era-' + E.id + '" data-era="' + E.id + '"><span class="eyebrow">' + T(E.spanEn, E.spanCy) + "</span><h3>" + T(E.en, E.cy) + '</h3><button type="button" data-open="' + E.id + '">' + T("Read the chapter", "Darllen y bennod") + "</button></li>"; last = e[E_ERA]; }
       html += '<li class="ev' + (D.EVS ? " wl-card" : "") + (e[E_KEY] ? " key" : "") + '" id="ev-' + i + '" data-i="' + i + '" data-era="' + e[E_ERA] + '"><time>' + yearLabel(e) + "</time><h4>" + esc(T(e[E_TEN], e[E_TCY])) + eviTag(D.EVK && D.EVK.charAt(i)) + "</h4><p>" + esc(T(e[E_BEN], e[E_BCY])) + '</p><div class="links">' +
@@ -699,7 +734,7 @@
   }
   function showYear(e) {
     var to = e[E_Y], from = shownYear, el = $("#dial-yr"), st = null;
-    function paint(v) { var neg = v < 0, a = Math.round(Math.abs(v)); el.innerHTML = (e[E_C] ? '<small style="margin:0 .2em 0 0">c.</small>' : "") + fmt(a) + (neg ? "<small>" + T("BC", "CC") + "</small>" : (a < 1000 ? "<small>" + T("AD", "OC") + "</small>" : "")); }
+    function paint(v) { var neg = v < 0, a = Math.round(Math.abs(v)); el.innerHTML = (e[E_C] ? '<small style="margin:0 .1em 0 0">c. </small>' : "") + fmt(a) + (neg ? "<small> " + T("BC", "CC") + "</small>" : (a < 1000 ? "<small> " + T("AD", "OC") + "</small>" : "")); }  // real spaces, so it reads "c. 230,000 BC" aloud
     if (yrAnim) cancelAnimationFrame(yrAnim);
     if (reduce || from === to) { shownYear = to; paint(to); return; }
     function f(ts) { if (!st) st = ts; var p = Math.min(1, (ts - st) / 550), k = 1 - Math.pow(1 - p, 3); var v = from + (to - from) * k; shownYear = v; paint(v); if (p < 1) yrAnim = requestAnimationFrame(f); else { shownYear = to; paint(to); } }
@@ -1056,7 +1091,7 @@
     if (Q.i >= Q.qs.length) {
       var s = Q.score, msg = s >= 9 ? T("Pencampwr! A true historian.", "Pencampwr! Hanesydd go iawn.") : s >= 6 ? T("Da iawn. Very good.", "Da iawn wir.") : s >= 3 ? T("Not bad. The timeline has every answer.", "Ddim yn ddrwg. Mae pob ateb yn y llinell amser.") : T("Time to explore the timeline and try again.", "Amser i bori drwy’r llinell amser a rhoi cynnig arall.");
       if (window.HC) { if (s >= 8) HC.flag("quiz8"); if (s >= 10) HC.flag("quiz10"); }
-      box.innerHTML = '<p class="eyebrow">' + T("Your score", "Eich sgôr") + '</p><p class="q-score">' + s + "/" + Q.qs.length + '</p><h3>' + msg + '</h3><p><button type="button" class="btn solid" id="q-again">' + T("Play again", "Chwarae eto") + "</button></p>";
+      box.innerHTML = '<p class="eyebrow">' + T("Your score", "Eich sgôr") + '</p><p class="q-score">' + s + "/" + Q.qs.length + '</p><h3>' + msg + '</h3><p><button type="button" class="btn solid" id="q-again">' + T("Play again", "Chwarae eto") + '</button> <button type="button" class="btn" data-share data-share-text="' + esc(T("I scored " + s + "/" + Q.qs.length + " in the History of Wales quiz. Can you beat it?", "Cefais " + s + "/" + Q.qs.length + " yng nghwis Hanes Cymru. Allwch chi wneud yn well?")) + '">' + T("Share your score", "Rhannu eich sgôr") + "</button></p>";
       $("#q-again").onclick = function () { newQuiz(); $("#quiz-box button") && $("#quiz-box button").focus(); };
       return;
     }
@@ -1072,15 +1107,23 @@
       ctx = esc(p[2]) + " · " + esc(T(p[7], p[8]));
       labels = q.opts.map(function (i) { return T(PEOPLE[i][3], PEOPLE[i][4]); });
     }
-    box.innerHTML = '<div class="q-top"><span>' + T("Question", "Cwestiwn") + " " + (Q.i + 1) + " / " + Q.qs.length + "</span><span>" + T("Score", "Sgôr") + " " + Q.score + '</span></div><div class="q-bar"><i style="width:' + (Q.i / Q.qs.length * 100) + '%"></i></div>' +
+    box.innerHTML = '<div class="q-top"><span>' + T("Question", "Cwestiwn") + " " + (Q.i + 1) + " / " + Q.qs.length + "</span> <span>" + T("Score", "Sgôr") + " " + Q.score + '</span></div><div class="q-bar"><i style="width:' + (Q.i / Q.qs.length * 100) + '%"></i></div>' +
       "<h3>" + head + '</h3><p class="q-ctx">' + ctx + '</p><div class="answers">' + labels.map(function (l, i) { return '<button type="button" data-a="' + i + '">' + esc(l) + "</button>"; }).join("") + '</div><p class="q-fb" id="q-fb" aria-live="polite"></p><p><button type="button" class="btn" id="q-next" hidden>' + (Q.i === Q.qs.length - 1 ? T("See my score", "Gweld fy sgôr") : T("Next question", "Cwestiwn nesaf")) + " →</button></p>";
     $$(".answers button", box).forEach(function (b) {
       b.onclick = function () {
         var a = +b.dataset.a, ok = a === q.ans;
         if (ok) Q.score++;
         $$(".answers button", box).forEach(function (x, i) { x.disabled = true; if (i === q.ans) x.classList.add("right"); else if (i === a) x.classList.add("wrong"); });
-        var right = labels[q.ans];
-        $("#q-fb").innerHTML = ok ? "<b>" + T("Correct.", "Cywir.") + "</b>" : T("Not quite. The answer is ", "Dim cweit. Yr ateb yw ") + "<b>" + esc(right) + "</b>.";
+        var right = labels[q.ans], learn;
+        // a line to take away, and the page that tells the rest (site audit, November 2026)
+        if (q.k === "date") {
+          var ev = EVENTS[q.ev];
+          learn = esc(yearLabel(ev)) + ": " + esc(T(ev[E_BEN], ev[E_BCY])) + (D.EVS ? ' <a href="event-' + D.EVS[q.ev] + '.html">' + T("Read about it", "Darllen amdano") + " →</a>" : "");
+        } else {
+          var pp = PEOPLE[q.p];
+          learn = '<a href="person-' + pp[0] + '.html">' + T("The story of ", "Hanes ") + esc(T(pp[3], pp[4])) + " →</a>";  // the clue was already their summary
+        }
+        $("#q-fb").innerHTML = (ok ? "<b>" + T("Correct.", "Cywir.") + "</b>" : T("Not quite. The answer is ", "Dim cweit. Yr ateb yw ") + "<b>" + esc(right) + "</b>.") + ' <span class="q-learn">' + learn + "</span>";
         var n = $("#q-next"); n.hidden = false; n.focus();
         n.onclick = function () { Q.i++; renderQuiz(); var f = $(".answers button", box) || $("#q-again"); if (f) f.focus({ preventScroll: true }); };
       };
@@ -1236,7 +1279,7 @@
       return;
     }
     var sorted = r.cards.slice().sort(function (a, b) { return EVENTS[a][E_Y] - EVENTS[b][E_Y]; });
-    box.innerHTML = '<div class="q-top"><span>' + T("Round", "Rownd") + " " + G.round + " / 3</span><span>" + T("Score", "Sgôr") + " " + G.total + "</span></div>" +
+    box.innerHTML = '<div class="q-top"><span>' + T("Round", "Rownd") + " " + G.round + " / 3</span> <span>" + T("Score", "Sgôr") + " " + G.total + "</span></div>" +
       '<ol class="g-cards">' + r.cards.map(function (i) {
         var e = EVENTS[i], n = r.order.indexOf(i), cls = "g-card";
         if (r.done) cls += sorted.indexOf(i) === n ? " right" : " wrong";
