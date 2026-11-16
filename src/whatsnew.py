@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Calon Lân’s poet, Emrys ap Iwan and Bill Frost’s flying machine",
+     "Bardd Calon Lân, Emrys ap Iwan a pheiriant hedfan Bill Frost",
+     "Ten more full life stories from the Industrial Age, in English and Welsh with sources beside every claim: Gwyrosydd, who wrote Calon Lân; Emrys ap Iwan, champion of the Welsh language; Bill Frost of Saundersfoot and his flying machine of 1896; Joseph Parry, Sir John Rhŷs, Sir John Williams, Frances Hoggan, Amy Dillwyn, Sir Samuel Griffith and H. M. Stanley.",
+     "Deg hanes bywyd llawn arall o’r Oes Ddiwydiannol, yn Gymraeg ac yn Saesneg gyda ffynonellau wrth bob honiad: Gwyrosydd, awdur Calon Lân; Emrys ap Iwan, hyrwyddwr y Gymraeg; Bill Frost o Saundersfoot a’i beiriant hedfan yn 1896; Joseph Parry, Syr John Rhŷs, Syr John Williams, Frances Hoggan, Amy Dillwyn, Syr Samuel Griffith a H. M. Stanley.",
+     "person-daniel-james-gwyrosydd.html"),
     ("2026-11-16", "Daniel Owen, Ceiriog, Cranogwen and the Côr Mawr",
      "Daniel Owen, Ceiriog, Cranogwen a’r Côr Mawr",
      "Ten more fuller Industrial Age pages: David Edward Hughes of the microphone, the poets Ceiriog and Islwyn, Hugh Owen Thomas of the Thomas splint, Pryce Pryce-Jones of mail order, Sir William Preece, Caradog of the Côr Mawr, the novelist Daniel Owen, Lewis Jones of Trelew and Cranogwen.",
