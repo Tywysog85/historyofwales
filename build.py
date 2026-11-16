@@ -81,6 +81,8 @@ import related as REL  # noqa: E402  (related reading at the end of every long r
 REF.REFS.update(DRU.REFS)
 import stones as ST  # noqa: E402  (the standing stones long read: map pins, reading list)
 REF.REFS.update(ST.REFS)
+import leylines as LEY  # noqa: E402  (the ley lines long read: OS maps, measured lines, reading list)
+REF.REFS.update(LEY.REFS)
 import oldbooks as OB  # noqa: E402  (the old books of Wales: a page for every book, book-<id>.html)
 REF2.PAGES.update(OB.REFS)
 REF2.PAGES.update(AG12.refs(REF2))  # reading lists for the twelve ages (src/ages12.py)
@@ -107,6 +109,7 @@ for _ev in D.EVENTS:  # any other event page shows its own place's picture at th
         PX.PAGE.setdefault(EP.href(_ev), "g:place-" + _ev[10])
 import authors as AU  # noqa: E402  (the authors on the Books and authors page)
 import ylolfa as YLF  # noqa: E402  (Y Lolfa books: the "Y Lolfa" section of the Books and authors page)
+import cymroglyphics as CGL  # noqa: E402  (Wilson and Blackett's shop: the "Cymroglyphics" section of the Books and authors page)
 F.STORIES = AD.newest("story", F.STORIES)  # long reads: the newest first everywhere (index, home page)
 L.TEACH.update(AG9.TEACH)
 L.TEACH.update(AG12.TEACH)
@@ -1624,7 +1627,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "caradog", "macsen"]),
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "wilson-blackett", "unconquered"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
-    ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "topic-faith"]),
+    ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "leys", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "documents", "topic-war", "nest", "rhys"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival"]),
@@ -1794,8 +1797,17 @@ def bookshelf_page():
               f'<p class="refs-i">{bi(*YLF.INTRO)}</p><p><a class="btn" href="https://www.ylolfa.com/" target="_blank" rel="noopener">ylolfa.com ↗</a></p>'
               f'<h3>{bi(f"{len(yl)} books from Y Lolfa on this page", f"{len(yl)} o lyfrau’r Lolfa ar y dudalen hon")}</h3><ul>{yl_lis}</ul></section>') if yl else ""
     yl_chip = f'<a class="chip" href="#ylolfa">{bi("Y Lolfa", "Y Lolfa")}</a>' if yl else ""
-    chips = "".join(f'<a class="chip" href="#{sid}">{bi(*heads[sid])}</a>' + (yl_chip if sid == "start" else "") for sid in order if works[sid]) + f'<a class="chip" href="#online">{bi("Online", "Ar-lein")}</a>'
-    body = "".join(shelf_sec(sid) + (yl_sec if sid == "start" else "") for sid in order if works[sid])
+    # Cymroglyphics, the shop of Wilson and Blackett's books (src/cymroglyphics.py): every shelf book it sells, linked to the shop
+    cg = [(sid, it) for sid in order for it in works[sid] if CGL.shop(it[2])]
+    cg_lis = "".join(f'<li><span class="ref-w">{e(it[1])}</span>, <a href="{e(CGL.shop(it[2]))}" target="_blank" rel="noopener"><cite>{e(it[2])}</cite> ↗</a> '
+                     f'{refd(it[3])}<span class="ref-n">{bi(it[4], it[5])}</span>'
+                     f'<span class="ref-on">{bi("On this page:", "Ar y dudalen hon:")} <a href="#{bid(it)}">{bi(*heads[sid])}</a></span></li>' for sid, it in cg)
+    cg_sec = (f'<section class="refs shelf" id="cymroglyphics" aria-labelledby="h-cymroglyphics"><h2 id="h-cymroglyphics">{bi(*CGL.SECTION)}</h2>'
+              f'<p class="refs-i">{bi(*CGL.INTRO)}</p><p><a class="btn" href="https://www.cymroglyphics.com/" target="_blank" rel="noopener">cymroglyphics.com ↗</a></p>'
+              f'<h3>{bi(f"{len(cg)} books from Cymroglyphics on this page", f"{len(cg)} o lyfrau Cymroglyphics ar y dudalen hon")}</h3><ul>{cg_lis}</ul></section>') if cg else ""
+    cg_chip = f'<a class="chip" href="#cymroglyphics">{bi("Cymroglyphics", "Cymroglyphics")}</a>' if cg else ""
+    chips = "".join(f'<a class="chip" href="#{sid}">{bi(*heads[sid])}</a>' + (yl_chip if sid == "start" else "") + (cg_chip if sid == "kings" else "") for sid in order if works[sid]) + f'<a class="chip" href="#online">{bi("Online", "Ar-lein")}</a>'
+    body = "".join(shelf_sec(sid) + (yl_sec if sid == "start" else "") + (cg_sec if sid == "kings" else "") for sid in order if works[sid])
     body += f'<section class="refs shelf" id="online" aria-labelledby="h-online"><h2 id="h-online">{bi("Online", "Ar-lein")}</h2>{group(online)}</section>'
     intro = bi(f"{n_auth} writers who told the story of Wales and {total} books and old texts, from the Britons to today, grouped by period. In each period you meet the authors first, then their books. Under a book you will find the pages of this site that use it. Any library in Wales can find them for you.",
                f"{n_auth} o awduron a adroddodd stori Cymru a {total} o lyfrau a hen destunau, o’r Brythoniaid hyd heddiw, wedi’u trefnu fesul cyfnod. Ym mhob cyfnod fe gwrddwch â’r awduron yn gyntaf, ac yna eu llyfrau. O dan lyfr fe welwch dudalennau’r wefan hon sy’n ei ddefnyddio. Gall unrhyw lyfrgell yng Nghymru eu cael i chi.")
@@ -1912,6 +1924,8 @@ def story_page(x, i):
     if x["id"] == "stones":  # the map of the stones, the ogham alphabet and the name box (src/stones.py)
         x["figs"].update({"map": pin_map(ST.PINS, "st", "Map of the standing stones of Wales‖Map o feini hirion Cymru"),
                           "ogham-key": ogham_key(), "ogham-name": ogham_name()})
+    if x["id"] == "leys":  # the Wales map of the lines, the OS map of each line and its list of sites (src/leylines.py)
+        x["figs"].update(LEY.figs(geo))
     if x["id"] == "welsh-revival":  # the census chart goes at '!! chart' in the text (revival_chart())
         x["figs"]["chart"] = revival_chart()
     others = related_ids(x)

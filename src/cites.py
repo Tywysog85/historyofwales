@@ -1020,6 +1020,8 @@ from druids import CITES as _DRUIDS  # noqa: E402  (the Druids, src/druids.py)
 S.update(_DRUIDS)
 from stones import CITES as _STONES  # noqa: E402  (the standing stones of Wales, src/stones.py)
 S.update(_STONES)
+from leylines import CITES as _LEYS  # noqa: E402  (the ley lines and cairns of Wales, src/leylines.py)
+S.update(_LEYS)
 from ages12 import CITES as _AGES12  # noqa: E402  (the places of the Age of Revival, src/ages12.py)
 S.update(_AGES12)
 from courts import CITES as _COURTS  # noqa: E402  (the courts in 3D, src/courts.py)
@@ -1032,6 +1034,8 @@ from person_long import CITES as _PRLONG  # noqa: E402  (the fuller person pages
 S.update(_PRLONG)
 from place_long import CITES as _PLLONG  # noqa: E402  (the fuller place pages, src/place_long_*.py)
 S.update(_PLLONG)
+from town_long import CITES as _TWLONG  # noqa: E402  (the fuller town pages, src/town_rich_*.py)
+S.update(_TWLONG)
 
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
 
