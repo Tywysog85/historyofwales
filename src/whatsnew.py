@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Hedd Wyn and the Black Chair, Kate Roberts, Saunders Lewis and the Mighty Atom",
+     "Hedd Wyn a’r Gadair Ddu, Kate Roberts, Saunders Lewis a’r Mighty Atom",
+     "Ten more people of the twentieth century now have full pages with sources: the shepherd poet Hedd Wyn, Kate Roberts of Rhosgadfan, Saunders Lewis of Penyberth and Tynged yr Iaith, Jim Griffiths, Morfydd Llwyn Owen, T. H. Parry-Williams, the weather scientist David Brunt, Lawrence of Arabia from Tremadog, and the boxers Freddie Welsh and Jimmy Wilde.",
+     "Mae gan ddeg arall o bobl yr ugeinfed ganrif dudalennau llawn gyda ffynonellau: y bardd o fugail Hedd Wyn, Kate Roberts o Rosgadfan, Saunders Lewis Penyberth a Thynged yr Iaith, Jim Griffiths, Morfydd Llwyn Owen, T. H. Parry-Williams, y gwyddonydd tywydd David Brunt, Lawrence o Arabia o Dremadog, a’r paffwyr Freddie Welsh a Jimmy Wilde.",
+     "person-hedd-wyn.html"),
     ("2026-11-16", "Lady Rhondda, Augustus John, Penyberth’s D. J. Williams and the Davies sisters of Gregynog",
      "Arglwyddes Rhondda, Augustus John, D. J. Williams Penyberth a chwiorydd Davies Gregynog",
      "Ten more full life stories of the Modern age, in English and Welsh with sources beside every claim: the painter Augustus John; Ernest Jones of Gowerton, who brought Freud out of Vienna; Sir Thomas Lewis, pioneer of the heart trace; Sir Ifor Williams and Canu Aneirin; Elizabeth Andrews of the Rhondda; Gwendoline and Margaret Davies, who gave their Impressionists to Wales; Lady Rhondda, suffragette and Lusitania survivor; Clough Williams-Ellis of Portmeirion; R. Williams Parry, poet of Yr Haf; and D. J. Williams of Rhydcymerau and Penyberth.",
