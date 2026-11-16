@@ -53,6 +53,8 @@ PAGE = {
     "story-leys.html": "c:Preseli Hills H2a.jpg@50% 45%",
     # Iron, Power and Protest: Merthyr and the Rising of 1831 (src/merthyr.py)
     "story-merthyr-rising.html": "c:MerthyrTydfilCyfarthfaCastleFrontView.jpg@50% 55%",
+    # Slate, solidarity and survival: reading the Penrhyn dispute (src/penrhyn_dispute.py)
+    "story-penrhyn-dispute.html": "g:indu-penrhyn-quarry@50% 40%",
     # the princes of Powys and Deheubarth (src/princes4.py)
     "person-gwenwynwyn.html": "g:cast-powis",
     "person-madog-ap-gruffudd-maelor.html": "g:holy-valle-crucis",

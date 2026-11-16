@@ -84,6 +84,14 @@ def main():
             except Exception as err:  # noqa: BLE001
                 parts.append(f"=== PAGE: {u} FAILED {err}")
             time.sleep(0.5)
+        for i, u in enumerate(x.get("raw", [])):  # PDFs and Word files: saved as they are, to be read with pypdf/antiword
+            try:
+                ext = re.sub(r"[#?].*$", "", u).rsplit(".", 1)[-1][:4].lower()
+                with open(fn[:-4] + f"-{i}.{ext}", "wb") as fh:
+                    fh.write(get(u, raw=True))
+                parts.append(f"=== RAW: {u} saved")
+            except Exception as err:  # noqa: BLE001
+                parts.append(f"=== RAW: {u} FAILED {err}")
         with open(fn, "w", encoding="utf-8") as fh:
             fh.write("\n\n".join(parts) + "\n")
         print(x["key"], sum(len(p) for p in parts))

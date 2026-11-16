@@ -1024,6 +1024,8 @@ from leylines import CITES as _LEYS  # noqa: E402  (the ley lines and cairns of 
 S.update(_LEYS)
 from merthyr import CITES as _MRC  # noqa: E402  (Merthyr and the Rising of 1831, src/merthyr.py)
 S.update(_MRC)
+from penrhyn_dispute import CITES as _PENRHYN  # noqa: E402  (the Penrhyn dispute long read, src/penrhyn_dispute.py)
+S.update(_PENRHYN)
 from ages12 import CITES as _AGES12  # noqa: E402  (the places of the Age of Revival, src/ages12.py)
 S.update(_AGES12)
 from courts import CITES as _COURTS  # noqa: E402  (the courts in 3D, src/courts.py)

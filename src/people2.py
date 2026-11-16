@@ -20,6 +20,8 @@ import brittany as _BZH
 ALL = ALL + _BZH.PEOPLE  # Riothamus and Gwenole (src/brittany.py)
 import merthyr as _MRP
 ALL = ALL + _MRP.PEOPLE  # William Crawshay II, the Iron King (src/merthyr.py)
+import penrhyn_dispute as _PDS
+ALL = ALL + _PDS.PEOPLE  # William John Parry of Coetmor (src/penrhyn_dispute.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]

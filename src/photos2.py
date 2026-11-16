@@ -517,3 +517,6 @@ PERSON_PHOTOS_MORE.update({
  'david-emanuel': ('Bridgend , Town Scenery - geograph.org.uk - 4153615.jpg', 'Bridgend, the town where David Emanuel was born', 'Pen-y-bont ar Ogwr, y dref lle ganwyd David Emanuel', 'Lewis Clarke, CC BY-SA 2.0'),
  'terry-matthews': ('The Resort Hotel, Celtic Manor Resort.jpg', 'The Celtic Manor at Newport: Terry Matthews was born in the old house here when it was a maternity hospital, and later bought it and built the resort', 'Y Celtic Manor yng Nghasnewydd: ganwyd Terry Matthews yn yr hen dŷ yma pan oedd yn ysbyty mamolaeth, a phrynodd ef yn ddiweddarach ac adeiladu’r gyrchfan', 'Ian Capper, CC BY-SA 2.0'),
 })
+
+# William John Parry of Coetmor (src/penrhyn_dispute.py)
+PERSON_PHOTOS_MORE['w-j-parry'] = ('WJParry.jpg', 'William John Parry of Coetmor, from his book Chwareli a Chwarelwyr (1897)', 'William John Parry, Coetmor, o’i lyfr Chwareli a Chwarelwyr (1897)', 'Public domain')
