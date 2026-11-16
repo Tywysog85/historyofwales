@@ -1020,7 +1020,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; }
     const sr = AC.sampleRate, nb = AC.createBuffer(1, sr * 4, sr), d = nb.getChannelData(0);
     let b0 = 0, b1 = 0, b2 = 0; for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; b0 = .99765 * b0 + w * .099; b1 = .963 * b1 + w * .2965; b2 = .57 * b2 + w * 1.0527; d[i] = (b0 + b1 + b2 + w * .1848) * .2; }
-    const master = AC.createGain(); master.gain.value = .585;   // Ifan, 16 Nov: 10% quieter again master.connect(AC.destination);
+    const master = AC.createGain(); master.gain.value = .44; master.connect(AC.destination);   // Ifan, 16 Nov evening: 25% quieter
     const loop = (f, q, type = "bandpass") => { const s = AC.createBufferSource(); s.buffer = nb; s.loop = true; s.playbackRate.value = .5 + Math.random() * .1; const fl2 = AC.createBiquadFilter(); fl2.type = type; fl2.frequency.value = f; fl2.Q.value = q; const g = AC.createGain(); g.gain.value = 0; s.connect(fl2); fl2.connect(g); g.connect(master); s.start(); return { g, f: fl2 }; };
     // the hall's talk: noise shaped by the rise and fall of many voices; a stream where there is water near
     snd = { wind: loop(500, .6), sea: loop(260, .4, "lowpass"), rumble: loop(180, .7, "lowpass"), talk: [loop(420, 1.4), loop(950, 1.6)], brook: loop(2400, .5), fire: fireLoop(AC, master, new URL("court/fire.mp3", import.meta.url).href), harpM: harp(AC, master), master, crackT: 0, harpT: 2, note: 0, birdT: 3, talkT: 0, larkT: 3, larkOn: 0, callT: 5, bleatT: 5, barkT: 6, songT: 4 };

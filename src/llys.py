@@ -96,7 +96,7 @@ UI = dict(
 )
 
 
-JS_V = "12"   # raise when llys3d.js or the llys-* pictures change, so browsers fetch the new ones
+JS_V = "15"   # raise when llys3d.js or the llys-* pictures change, so browsers fetch the new ones
 
 # Starts the 3D when the visitor presses "Enter the court". Slow connections, data saver, phones with 1 GB of memory or less,
 # and browsers without 3D are offered still pictures of each stop instead (src/static/llys-still-<id>.webp), with a button to
@@ -141,7 +141,7 @@ def page():
     sm = mb(["llys3d.js", "llys-h.png", "llys-n-m.webp", "llys-c-m.webp", "stone-m.webp", "stone-n-m.webp"])
     size_en, size_cy = f"about {big:.1f} MB, {sm:.1f} MB on a phone", f"tua {big:.1f} MB, {sm:.1f} MB ar ffôn"
     stills = all(os.path.exists(os.path.join(st, f"llys-still-{s['id']}.webp")) for s in STOPS)
-    poster = "llys-poster.webp" if os.path.exists(os.path.join(st, "llys-poster.webp")) else "gallery/anci-llys-rhosyr.webp"
+    poster = (f"llys-poster.webp?v={JS_V}" if os.path.exists(os.path.join(st, "llys-poster.webp")) else "gallery/anci-llys-rhosyr.webp")
     stage = (f'<div class="ll-stage ll-rh" id="ll-stage"><img class="ll-poster" src="{poster}" alt="" width="1600" height="900" loading="lazy" decoding="async">'
              f'<div class="ll-start"><p>{bi(f"The court is drawn on your device, so it takes a moment to load ({size_en}). Sound on.", f"Caiff y llys ei dynnu ar eich dyfais, felly mae’n cymryd eiliad i lwytho ({size_cy}). Gyda sain.")}</p>'
              f'<p class="ll-slow-msg">{bi("Your connection looks slow, so here are pictures of the court instead.", "Mae’ch cysylltiad yn edrych yn araf, felly dyma luniau o’r llys yn lle hynny.")}</p>'
