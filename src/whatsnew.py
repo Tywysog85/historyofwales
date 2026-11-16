@@ -8,6 +8,7 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Dylan Thomas, Gwynfor Evans, the radar man from Cockett and the Tonypandy Terror", "Dylan Thomas, Gwynfor Evans, dyn radar y Cocyd a’r Tonypandy Terror", "Fuller pages in English and Welsh, with sources beside every claim, for ten more people of modern Wales: Dylan Thomas, Gwynfor Evans, Edward ‘Taffy’ Bowen of radar and the Parkes dish, Tommy Farr, R. S. Thomas, Vernon Watkins, Ray Milland, Hugh Griffith, Gwyn Thomas and the Ryder Cup captain Dai Rees.", "Tudalennau llawnach yn Gymraeg a Saesneg, gyda ffynonellau wrth bob honiad, i ddeg arall o bobl Cymru fodern: Dylan Thomas, Gwynfor Evans, Edward ‘Taffy’ Bowen y radar a dysgl Parkes, Tommy Farr, R. S. Thomas, Vernon Watkins, Ray Milland, Hugh Griffith, Gwyn Thomas a chapten Cwpan Ryder Dai Rees.", "person-gwynfor-evans.html"),
     ("2026-11-16", "Waldo, Megan Lloyd George, the muon man of Cwmsychbant and The Corn Is Green",
      "Waldo, Megan Lloyd George, dyn y mwon o Gwmsychbant a The Corn Is Green",
      "Ten more people of the twentieth century now have full pages with sources: Megan Lloyd George, the first woman MP from Wales, the physicist Evan James Williams, the poets Waldo Williams, Idris Davies and Caradog Prichard, the novelist T. Rowland Hughes, the writer Glyn Jones, the painter Ceri Richards, the playwright Emlyn Williams and the composer Grace Williams.",
