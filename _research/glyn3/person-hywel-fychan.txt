@@ -1,0 +1,146 @@
+=== ENGLISH WIKIPEDIA: Red Book of Hergest
+The Red Book of Hergest (Welsh: Llyfr Coch Hergest), Oxford, Jesus College, MS 111, is a large vellum manuscript written shortly after 1382, which ranks as one of the most important medieval manuscripts written in the Welsh language. It preserves a collection of Welsh prose and poetry, notably the tales of the Mabinogion and Gogynfeirdd poetry. The manuscript derives its name from the colour of its leather binding and from its association with Hergest Court between the late 15th and early 17th century.
+
+== Compilation ==
+The manuscript was written between about 1382 and 1410. One of the several copyists responsible for the manuscript has been identified as Hywel Fychan fab Hywel Goch of Buellt. He is known to have worked for Hopcyn ap Tomas ab Einion (c.  1330–1403) of Ynysforgan, Swansea, and it is possible that the manuscript was compiled for Hopcyn.
+According to scholar Daniel Huws, it is "by far the heaviest of the medieval books in Welsh, the largest in its dimensions...and the thickest".
+
+== History ==
+The manuscript appears to have been retained by Hopcyn's family until the end of the 15th century, when Hopcyn's grandson Hopcyn ap Rhys was held complicit in the rebellion against King Edward IV and consequently saw much of his property forfeited. The Vaughans of Tretower (Tretŵr), then in Breconshire, obtained it, probably in 1465 on receiving Hopcyn's forfeited possessions. Ownership is suggested by two odes (awdlau), dedicated to Sir Thomas Vaughan (d. 1483) and his sons, which were written into the manuscript by Welsh poet Lewys Glyn Cothi at Tretower. The Red Book soon passed into the possession of the Vaughans of Hergest Court, near Kington in the Welsh Marches. Sir John Price of Brecon reports to have seen the manuscript in 1550, presumably at Hergest. In the late 1560s, William Salesbury found the manuscript in the possession of Sir Henry Sidney at Ludlow, when Siancyn Gwyn of Llanidloes held it on loan from him.
+By the early 17th century, the Red Book had passed to the Mansels of Margam, hence back in Glamorgan. It was possibly brought into the marriage between Henry's granddaughter Catherine Sidney and Sir Lewis Mansel, who is reported to have owned it in 1634. The manuscript was later found in the collection of Thomas Wilkins (d. 1699), a Welsh clergyman and antiquarian, who may have borrowed it from the Mansels without ever returning it. In 1697, Wilkins was visited by Edward Lhuyd who spent some time copying a manuscript which might well have been the Red Book.
+On 17 February 1701, two years after Wilkins' death, his son Thomas Wilkins the Younger of Llanblethian donated the manuscript to Jesus College, Oxford. Internal evidence, a note by the latter Wilkins, suggests that Edward Lhuyd then held the manuscript on loan, but that the college was able to retrieve it only 13 years later, after Lhuyd's death. The college keeps the manuscript on deposit at the Bodleian Library.
+
+== Content ==
+
+The first part of the manuscript contains prose, including the Mabinogion, for which this is one of the manuscript sources, other tales, historical texts (including a Welsh translation of Geoffrey of Monmouth's Historia Regum Britanniae), and various other texts including a series of Triads. The rest of the manuscript contains poetry, especially from the period of court poetry known as Poetry of the Princes (Welsh: Gogynfeirdd or Beirdd y Tywysogion), including the cycles Canu Llywarch Hen, Canu Urien, and Canu Heledd. It contains also poems by Myrddin Wyllt. The Red Book is similar in content to the White Book of Rhydderch, of which it has at times been supposed to be a copy. Both are now thought, however, to descend from a lost common ancestor or ancestors.
+The manuscript also contains a collection of herbal remedies associated with Rhiwallon Feddyg, founder of a medical dynasty that lasted over 500 years – 'The Physicians of Myddfai' from the village of Myddfai just outside Llandovery.
+
+== Influence ==
+Some researchers believe that J. R. R. Tolkien borrowed the title for the Red Book of Westmarch, the imagined legendary source of Tolkien's tales.
+
+=== PAGE: https://en.wikipedia.org/wiki/Englynion_y_Clywaid
+From Wikipedia, the free encyclopedia
+You can help expand this article with text translated from the corresponding article in Welsh . (June 2011) Click [show] for important translation instructions.
+View a machine-translated version of the Welsh article.
+Machine translation, like DeepL or Google Translate , is a useful starting point for translations, but translators must follow the LLM translation guideline , revise errors as necessary and confirm that the translation is accurate, rather than simply copy-pasting machine-translated text into the English Wikipedia.
+Do not translate text that appears unreliable or low-quality. If possible, verify the text with references provided in the foreign-language article.
+You must provide copyright attribution in the edit summary accompanying your translation by providing an interlanguage link to the source of your translation. A model attribution edit summary is Content in this edit is translated from the existing Welsh Wikipedia article at [[:cy:Englynion y Clywaid]]; see its history for attribution.
+You may also add the template {{Translated|cy|Englynion y Clywaid}} to the talk page .
+For more guidance, see Wikipedia:Translation .
+"},"image_size":{"wt":"<!-- custom size for image (defaults to 220px) -->"},"caption":{"wt":"<!-- Image caption\n (should describe the edition used) -->"},"subtitle":{"wt":"<!-- Subtitle or descriptor -->"},"author":{"wt":"Unknown"},"original_title":{"wt":"Englynion y Clywaid"},"original_title_lang":{"wt":"cy"},"translator":{"wt":"<!-- Translator(s), if original not in English -->"},"written":{"wt":"{{circa|1100}}"},"first":{"wt":"<!-- First published in -->"},"illustrator":{"wt":"<!-- Illustrator used consistently throughout\n (where illustrations are a major feature) -->"},"cover_artist":{"wt":"<!-- Cover Artist -->"},"country":{"wt":"Wales"},"language":{"wt":"Welsh"},"series":{"wt":"<!-- Series (if any) -->"},"subject":{"wt":"Welsh proverbs, folklore, and Saints"},"genre":{"wt":"<!-- Genre(/s) (only use for fiction) -->"},"form":{"wt":"[[Englyn]]"},"meter":{"wt":"<!-- Meter: (i.e. iambic pentameter) -->"},"rhyme":{"wt":"<!-- Rhyme scheme: (i.e. ABBA CDDC EFFE GG) -->"},"publisher":{"wt":"<!-- Publisher of main publication\n (prefer 1st edition) -->"},"publication_date":{"wt":"<!-- Date published (1st edition). Use \n {{Start date|YYYY|MM|DD|df=y}}, trimmed as needed. -->"},"publication_date_en":{"wt":"<!-- Published in English (1st English edition) -->"},"media_type":{"wt":"<!-- MMedia type (paperback, hardback) -->"},"lines":{"wt":"<!-- Number of lines in the poem \n (prefer 1st edition) -->"},"pages":{"wt":"<!-- Pages (prefer 1st edition) -->"},"size_weight":{"wt":"<!-- Size and Weight -->"},"isbn":{"wt":"<!-- [[International Standard Book Number|ISBN]] -->"},"oclc":{"wt":"<!-- [[OCLC]] -->"},"preceded_by":{"wt":"<!-- Preceded By\n Title of prior poem in series -->"},"followed_by":{"wt":"<!-- Followed By\n Title of subsequent poem in series -->"},"wikisource":{"wt":"<!-- Title of work if in the public domain and hosted at English Wikisource -->"}},"i":0}}]}'> Poems of the Audition by Unknown Original title Englynion y Clywaid Written c.   1100 Country Wales Language Welsh Subject(s) Welsh proverbs, folklore, and Saints Form Englyn
+Englynion y Clywaid (or Englynion y Clyweit ) is a collection of 73 three-line Welsh stanzas ( englynion ). Each stanza begins with the phrase A glyweist-di a gant...? ("Did you hear what (X) sang?") to introduce a piece of traditional wisdom, a proverb, or advice attributed to a famous historical or mythical figure.
+The date of the poem is uncertain. It was formerly thought to have been written around the 10th century, [ 1 ] but more recently Ifor Williams , as well as other academics, have placed it in the late 12th or early 13th century. [ 2 ]
+The metre for all the stanzas is similar to the englyn milwr ("soldier's englyn ") but differs in its line-lengths; it consists of a line of eight syllables (occasionally nine syllables), followed by two seven-syllable lines (but sometimes 6 or 8 syllables). All the lines of a stanza have the same rhyme.
+The earliest manuscript witnesses are Jesus College MS 3 (c. 1350) and NLW Llanstephan MS 27, the Red Book of Talgarth (c. 1400), the latter almost exclusively in the hand of Hywel Fychan, main scribe of the Red Book of Hergest).
+Style
+[ edit ]
+Each englyn begins with the opening phrase "A glyweist-di a gant...?" ("Did you hear what (X) sang?"), followed by the name of a character from Welsh tradition, or one of the Welsh saints . The answer is in the form of a traditional proverb, most of which are attributed to characters from Welsh folklore, or Welsh and foreign saints. The exceptions are those given in the mouths of animals.
+The selection of Welsh characters includes a number of characters from Culhwch and Olwen , and the work as a whole describes a selection of mythical, historical or semi-historical heroes and Christian saints.
+Example
+[ edit ]
+An example of the stanzas is verse 12 of the poem, which reads as follows (in modern spelling):
+A glyweist-di a gant Cynfarch?
+'Bid dy ysgwyd ar dy farch;
+A'r ni'th barcho di na pharch'
+("Did you hear what Cynfarch sang?
+'Let your shield be on your horse;
+And who does not respect you, do not respect him'.")
+(Cynfarch was a king of Rheged (modern Cumbria) in the 6th century A.D.)
+History
+[ edit ]
+The poem is a reflection of the antiquarian interest of the 13th and 14th centuries when there was a great deal of collecting, composing and recording of proverbial material by learned Welshmen in a spirit which is compared by Kenneth H. Jackson to the antiquarian mindset that later spurred on the editors of The Myvyrian Archaiology of Wales in the early 19th century.
+Other heroes include Llywarch Hen , Heledd , Urien Rheged , Gwenddolau and Geraint fab Erbin . From the world of legends there are characters such as Culhwch , Drystan , and Cadriaith mab Seidi . The author has a particular fondness for South Wales saints, including Idloes, David , Padarn , Gwynllyw and Teilo , which suggests he is a native of South Wales.
+References
+[ edit ]
+↑ Turner, Sharon (1828). The history of the Anglo-Saxons from the earliest period to the Norman conquest . Printed for Longman, Rees, Orme, Brown, and Green. p.   539 . Retrieved 14 June 2011 .
+↑ Edwards, Huw M. (1996). Dafydd ap Gwilym: influences and analogues . Clarendon Press. ISBN   978-0-19-815901-8 . Retrieved 14 June 2011 .
+Retrieved from " https://en.wikipedia.org/w/index.php?title=Englynion_y_Clywaid&oldid=1366805790 "
+Categories : Welsh poetry
+13th-century poems
+Hidden categories: Articles needing translation from Welsh Wikipedia
+Articles containing Welsh-language text
+
+=== PAGE: https://cy.wikipedia.org/wiki/Llyfr_Coch_Hergest
+Oddi ar Wicipedia
+Llyfr Coch Hergest Sgan o Lyfr Coch Hergest gan Lyfrgell Bodley, Prifysgol Rhydychen
+Enghraifft   o: codecs , llawysgrif , gwaith ysgrifenedig   Awdur amryw o awduron   Iaith Cymraeg   Dechrau/Sefydlu 1382   Lleoliad Llyfrgell Bodley   Yn   cynnwys Historia Regum Britanniae , Peniarth 20 , Ystorya de Carolo Magno , Breuddwyd Rhonabwy , Trioedd Ynys Prydain , Pedair Cainc y Mabinogi , Meddygon Myddfai , Amlyn ac Amig , Cyfranc Lludd a Llefelys , Proffwydoliaeth Sibli Ddoeth   Dynodwyr Freebase /M/037d9p   Ffeiliau perthnasol ar Gomin Wicimedia
+Y gyfrol gyfan ar Comin Wicimedia
+Llawysgrif hynafol yn yr iaith Gymraeg , a ysgrifennwyd tua 1382 - 1410 , yw Llyfr Coch Hergest . Mae’n un o brif ffynonellau ar gyfer chwedlau'r Mabinogi a cheir ynddi hefyd sawl testun rhyddiaith Cymraeg Canol arall ac adran bwysig o gerddi. Mae'r gwaith wedi'i osod yn drefnus iawn ac yn cynnwys Rhyddiaith , barddoniaeth , gweithiau brodorol, addasiadau o ieithoedd eraill a chyfieithiadau. [ 1 ]
+Cyfeiriwyd ati fel 'y crynhoad llawysgrif sengl cyfoethocaf o lenyddiaeth Gymraeg yr Oesoedd Canol' (Lewis 1971: 481), 'llyfrgell mewn un gyfrol', ac 'y trymaf o'r llyfrau canoloesol yn Gymraeg o bell ffordd, y mwyaf yn ei ddimensiynau ... a'r mwyaf trwchus' Huws (2000: 82). [ 2 ]
+Roedd Llyfr Gwyn Hergest yn llawysgrif a sgwennwyd yn rhannol gan Lewis Glyn Cothi , ond yn 1810 cafodd ei ddinistrio mewn tân.
+Roedd ym meddiant y brudiwr a noddwr Hopcyn ap Tomas o Ynysforgan ac Ynysdawe ar ddechrau'r 15g . Gwyddys ei fod yn berchen ar Lyfr Coch Hergest gan fod cofnodion ynddo amdano gan y copïydd proffesiynol Hywel Fychan ap Hywel Goch o Fuellt, ac mae'n bosibl mai ar gyfer Hopcyn ap Tomas ab Einion o Ynysforgan yng Nghwm Tawe y lluniwyd y llawysgrif. Ymddengys ei fod wedi gwneud cryn dipyn o waith i Hopcyn a cheir dim llai na phum awdl i Hopcyn yn y Llyfr Coch yn ogystal â gwaith gan: Llywelyn Goch ap Meurig Hen , Dafydd y Coed , Madog Dwygraig , Meurig ab Iorwerth ac Ieuan Llwyd ab y Gargam . Yn ogystal, ceir awdl gan Y Proll i'w fab Tomas ap Hopcyn, yntau'n noddwr beirdd o fri. [ 3 ]
+Daw’r enw am ei bod wedi ei rwymo mewn lledr coch, a’i gysylltiad gyda Phlas Hergest yn Swydd Henffordd . Ymddengys iddo ddod i feddiant John Vaughan o Dre-tŵr yn 1465 ac iddo fynd oddi yno i Hergest. Bu ym meddiant y teulu hyd ddechrau'r 17g a dyna pam y cafodd yr enw. Fe roddwyd y llyfr gan y Parch. Thomas Wilkins i Goleg Yr Iesu, Rhydychen yn 1701 , ac mae ar gadw yn Llyfrgell Bodley, Prifysgol Rhydychen , ac wedi'i ddigideiddio ar drwydded agored.
+Cynnwys
+[ golygu | golygu cod ]
+Ystorya Dared
+Historia Regum Brittaniae ( Brut Sieffre o Fynwy )
+Brut y Tywysogion
+Ystorya de Carolo Magno a chwedlau eraill am Siarlymaen
+Delw y Byd
+Chwedlau Saith Ddoethion Rhufain
+Breuddwyd Rhonabwy
+Detholiad o Drioedd
+Pedair Cainc y Mabinogi
+Pwyll Pendefig Dyfed
+Branwen ferch Llŷr
+Manawydan fab Llŷr
+Math fab Mathonwy
+Ystorya Bown o Hamtwn
+Testunau Meddygon Myddfai
+Amlyn ac Amig
+Testun o un o ramadegau'r beirdd
+Casgliad o ddiharebion Cymraeg
+Testunau gwaith rhai o Feirdd y Tywysogion
+Testunau cerddi eraill, gan rai o feirdd y 14eg ganrif
+Cyfeiriadau
+[ golygu | golygu cod ]
+↑ Gwyddoniadur Cymru ; Gwasg y Brifysgol; 2008; tud.577
+↑ rhyddiaithganoloesol.caerdydd.ac.uk; Archifwyd 2021-07-20 yn y Peiriant Wayback Rhyddiaith Gymraeg 1300 - 1425 Prifysgol Caerdydd; adalwyd 20 Gorffennaf 2021.
+↑ "R. Iestyn Daniel 2002"
+"Llyfr Coch Hergest", yn Cydymaith i Lenyddiaeth Cymru , gol. Meic Stephens (Caerdydd: Gwasg Prifysgol Cymru, 1998)
+Mae gan Wicidestun destun sy'n berthnasol i'r erthygl hon:
+Llyfr Coch Hergest
+Dolenni allanol
+[ golygu | golygu cod ]
+Prifysgol Rhydychen: Delweddau dethol arlein o’r llyfr
+Dyfed Lloyd Evans: Cynnwys, rhannau o’r testun gwreiddiol, rhai trosiadau
+Mary Jones: Cynnwys, rhannau o’r testun, a rhai cyfieithiadau i’r Saesneg
+Awdurdod
+WorldCat
+VIAF : 186044738
+LCCN : n2004105684
+GND : 7574536-7
+Wedi dod o " https://cy.wikipedia.org/w/index.php?title=Llyfr_Coch_Hergest&oldid=15743411 "
+Categorïau : Llawysgrifau Cymreig
+Llenyddiaeth Gymraeg yr Oesoedd Canol
+Llyfrau'r 14eg ganrif
+Rhyddiaith Cymraeg Canol
+Categorïau cudd: Tudalennau gyda meysydd deublyg yn y Nodion
+Erthyglau sy'n defnyddio Nodyn Gwybodlen pethau Wicidata
+Webarchive template wayback links
+Wikipedia articles with VIAF identifiers
+Wikipedia articles with LCCN identifiers
+Wikipedia articles with GND identifiers
+
+=== PAGE: https://cy.wikipedia.org/wiki/Llyfr_Coch_Talgarth
+Oddi ar Wicipedia
+Llyfr Coch Talgarth Enghraifft   o: llawysgrif   Deunydd felwm   Iaith Cymraeg   Dyddiad   cyhoeddi 1400   Perchennog Llyfrgell Genedlaethol Cymru   Prif   bwnc Cristnogaeth   Yn   cynnwys Englynion y Clywaid   Statws   hawlfraint parth cyhoeddus , parth cyhoeddus   Dynodwyr
+Ysgrifennwyd Llyfr Coch Talgarth tua'r flwyddyn 1400. Mae'n cynnwys casgliad o destunau rhyddiaith a barddoniaeth grefyddol Cymraeg Canol a gopîwyd gan ysgrifenwyr Llyfr Coch Hergest . [ 1 ]
+Mae'n bosibl y bu Llyfr Coch Talgarth yn eiddo Hopcyn ap Tomas (fl. tua 1337 - tua 1408) o Ynysdawe . Mewn cerdd gan Dafydd y Coed dywed y bardd iddo weld casgliad llawysgrifau Hopcyn ap Tomas ac yn eu plith roedd copi o'r Elucidarium ; gwyddys mai ysgrifenwyr Llyfr Coch Hergest , a noddwyd gan Hopcyn, a ysgrifennodd y testun o'r Elucidarium sydd yn Llyfr Coch Talgarth, felly mae'n bosibl mai Llyfr Coch Talgarth a welodd y bardd ym mhlasdy ei noddwr. Gwelwyd y llawysgrif gan y bardd Ieuan Llwyd ab y Gargam yn nes ymlaen hefyd. [ 2 ]
+Bu'r llawysgrif ar gadw yn Nhalgarth , Brycheiniog am ganrifoedd wedi'i rhwymo mewn cloriau lledr coch a dyna sut y cafodd y llyfr ei enw. Daeth yn eiddo y casglwr llawysgrifau enwog John Williams ac fe'i trosglwyddwyd ganddo, gyda gweddill Llawysgrifau Llansteffan , i Lyfrgell Genedlaethol Cymru yn 1909. Diogelir Llyfr Coch Talgarth heddiw yn Adran Llawysgrifau Llyfrgell Genedlaethol Cymru lle mae'n cael ei hadnabod fel Llawysgrif Llanstephan 27 .
+Mae'r testunau rhyddiaith a geir yn y Llyfr Coch yn cynnwys yr Elucidarium a chopi o Y Gysegrlan Fuchedd . Ymhlith y cerddi ceir Mab Mair , rhan o Cyssul Addaon ac Englynion y Clywaid .
+Cyfeiriadau
+[ golygu | golygu cod ]
+↑ Clifford Charles-Evans, 'The scribes of the Red Book of Hergest', Cylchgrawn Llyfrgell Genedlaethol Cymru , 21 (1979-80), 245-56.
+↑ J. E. Caerwyn Williams', 'Rhyddiaith Grefyddol Cymraeg Canol (I)', Y Traddodiad Rhyddiaith yn yr Oesau Canol , gol. Geraint Bowen (Gwasg Gomer, 1974), tud. 339.
+Gweler hefyd
+[ golygu | golygu cod ]
+Llawysgrifau Cymreig
+Llawysgrifau Llansteffan
+Wedi dod o " https://cy.wikipedia.org/w/index.php?title=Llyfr_Coch_Talgarth&oldid=14268886 "
+Categorïau : Llawysgrifau Cymreig
+Llawysgrifau yn Llyfrgell Genedlaethol Cymru
+Llyfrau'r 15fed ganrif
+Talgarth
+Categorïau cudd: Tudalennau gyda meysydd deublyg yn y Nodion
+Erthyglau sy'n defnyddio Nodyn Gwybodlen pethau Wicidata
