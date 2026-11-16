@@ -8,6 +8,8 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Bangor, Llandaf and the churches of the saints", "Bangor, Llandaf ac eglwysi’r saint", "Nine more fuller place pages from the Age of the Saints: Nanhyfer, Clynnog Fawr, Pennant Melangell, Llanddewi Brefi, Llancarfan, Llanbadarn Fawr, Bangor, Llandaf and Llanelwy, each with its sources.", "Naw tudalen lle lawnach arall o Oes y Saint: Nanhyfer, Clynnog Fawr, Pennant Melangell, Llanddewi Brefi, Llancarfan, Llanbadarn Fawr, Bangor, Llandaf a Llanelwy, pob un â’i ffynonellau.", "place-bangor.html"),
+    ("2026-11-16", "Holy places of the saints: St Davids to Enlli", "Lleoedd sanctaidd y saint: Tyddewi i Enlli", "Nine fuller place pages from the Age of the Saints: St Davids, Offa’s Dyke, Llanilltud Fawr, Ynys Enlli, Ffynnon Wenffrewi, Dinas Emrys, Degannwy, Penmon and Capel Non, each with its sources.", "Naw tudalen lle lawnach o Oes y Saint: Tyddewi, Clawdd Offa, Llanilltud Fawr, Ynys Enlli, Ffynnon Wenffrewi, Dinas Emrys, Degannwy, Penmon a Chapel Non, pob un â’i ffynonellau.", "place-enlli.html"),
     ("2026-11-16", "Caerleon, Segontium and the gold of Dolaucothi", "Caerllion, Segontium ac aur Dolaucothi",
      "Fuller pages in English and Welsh for nine places of Roman Wales: Caerleon, the Dolaucothi gold mines, Caerwent, Segontium, Caer Gybi, Y Gaer, Tomen y Mur, Moridunum and Din Lligwy, with sources beside every claim.",
      "Tudalennau llawnach yn Gymraeg a Saesneg i naw o leoedd Cymru Rufeinig: Caerllion, mwynfeydd aur Dolaucothi, Caer-went, Segontium, Caer Gybi, Y Gaer, Tomen y Mur, Moridunum a Din Lligwy, gyda ffynonellau wrth bob honiad.",
