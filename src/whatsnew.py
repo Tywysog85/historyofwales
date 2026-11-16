@@ -8,6 +8,11 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-16", "Goronwy Owen, Twm o'r Nant, Sarah Siddons and the King's Bard",
+     "Goronwy Owen, Twm o'r Nant, Sarah Siddons a Bardd y Brenin",
+     "Ten more fuller pages from the Age of Revival: Goronwy Owen, Sir William Jones the great linguist, Ieuan Fardd, the copper king Thomas Williams, Twm o'r Nant, Owain Myfyr, the painter Thomas Jones of Pencerrig, Edward Jones Bardd y Brenin, Sarah Siddons and William Owen Pughe, each with sources beside every claim.",
+     "Deg tudalen lawnach arall o Oes yr Adfywiad: Goronwy Owen, Syr William Jones yr ieithydd mawr, Ieuan Fardd, brenin y copr Thomas Williams, Twm o'r Nant, Owain Myfyr, yr arlunydd Thomas Jones o Bencerrig, Edward Jones Bardd y Brenin, Sarah Siddons a William Owen Pughe, gyda ffynhonnell wrth bob honiad.",
+     "person-goronwy-owen.html"),
     ("2026-11-16", "Griffith Jones, Howell Harris, Richard Price and the Queen of the Lakes",
      "Griffith Jones, Hywel Harris, Richard Price a Brenhines y Llynnoedd",
      "Ten fuller pages from the Age of Revival: Edward Lhuyd, William Jones who named π, Griffith Jones of Llanddowror, Marged ferch Ifan, Parri Ddall the blind harper, Howell Harris of Trefeca, the painter Richard Wilson, William Edwards who bridged the Taff, Richard Price and Thomas Pennant, each with sources beside every claim.",
