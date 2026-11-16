@@ -38,6 +38,7 @@ import places3 as PL3  # noqa: E402  (historic places of importance: their peopl
 import visit as VS  # noqa: E402  (the Visiting box on place pages and the map card, src/visit.py)
 import pictures as PX  # noqa: E402  (a real picture at the top of every page and on its card: src/pictures.py)
 import thumbs as TH  # noqa: E402  (small copies of pictures for the cards: src/thumbs.py)
+import emailpics as EMP  # noqa: E402  (JPEG pictures for the weekly email: src/emailpics.py)
 import panels as PN  # noqa: E402  (picture backgrounds for the plain panels: src/panels.py)
 import thennow as TN  # noqa: E402  (then and now sliders: src/thennow.py, src/static/thennow.js, src/thennow.css)
 PX.check()
@@ -5368,6 +5369,7 @@ def main():
         (shutil.copytree if os.path.isdir(sp) else shutil.copy)(sp, os.path.join(out, f))
     if TH.OK:
         print(f"Made {TH.write(out)} small card pictures")
+    print(f"Made {EMP.write(out, otd_rows(), WN.NEWS, card_pic)} pictures for the weekly email")
     write(os.path.join(out, "welsh.js"), welsh_js())
     write(os.path.join(out, "placenames.js"), placenames_js())
     for name, text in quiz_week_files(pages).items():   # the weekly quiz, a file a week
