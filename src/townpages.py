@@ -172,7 +172,8 @@ def town_page(r, i, rows):
                 + "".join(f'<div class="tn-parts" data-tn-name="{e(n)}"></div>' for n in names)
                 + f'<p class="tn-more"><a href="towns.html#tw-in">{bi("Decode any other Welsh place name", "Datgodio unrhyw enw lle arall")} →</a></p></div>')
 
-    body = g["paras"](rec["en"], rec["cy"])
+    # a fuller story (rich=True) uses the long-read format: "## heading", "|| label | value", "> quote | who" and [[cite:key]]
+    body = g["prose_bi"](rec["en"], rec["cy"], cls="story") if rec.get("rich") else g["paras"](rec["en"], rec["cy"])
     chips = g["RP"].link_chips(r["see"], g["HAVE"]) if r["see"] else ""
     # read aloud: the name and its meaning, then the page's words (nothing until it is recorded, src/listen.py)
     mean_en, mean_cy = f'{r["cy"]}: {r["mEn"]}', f'{r["cy"]}: {r["mCy"]}'

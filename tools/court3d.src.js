@@ -31,6 +31,8 @@ import * as THREE from "three";
 import { mergeGeometries } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { Tree } from "./vendor/ez-tree/tree.js";
 import { folk } from "./folk/folk3d.js";
+import { softlight } from "./softlight.js";
+import { fireLoop } from "./firesound.js";
 
 export function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 export const smooth = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -208,9 +210,9 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
     loader.load(TEX + name + sfx + ".webp", (t) => { set(t, true); mat.map = t; if (o.tint !== undefined) mat.color.set(o.tint); mat.needsUpdate = true; });
     if (o.normal !== false) loader.load(TEX + name + "_n" + sfx + ".webp", (t) => { set(t, false); mat.normalMap = t; mat.normalScale.set(o.n || 1, o.n || 1); mat.needsUpdate = true; });
   }
-  surf(M.stone, "stone"); surf(M.rubble, "stone", { tint: 0xf2f0ea }); surf(M.lime, "daub", { n: .7 }); surf(M.daub, "daub", { n: .7 }); surf(M.thatch, "thatch"); surf(M.slate, "slate", { n: 1.2 });
+  surf(M.stone, "stone"); surf(M.rubble, "stone", { tint: 0xf2f0ea }); surf(M.lime, "lime", { n: .8, rep: [.5, .5] });   /* limewash brushed over rubble: the stones show through */ surf(M.daub, "daub", { n: .7 }); surf(M.thatch, "thatch"); surf(M.slate, "slate", { n: 1.2, rep: [.4, .4] });   // the photographed slates are small: spread them to about 11 cm courses
   surf(M.wood, "oak", { tint: 0xd8c8b4 }); surf(M.oak, "oak", { tint: 0x9a8a7a }); surf(M.darkwood, "oak", { tint: 0x6e6258 });
-  surf(M.logs, "bark", { tint: 0xc8bcae }); surf(M.boards, "boards", { tint: 0xe0d0bc }); surf(M.floor, "rushes"); surf(M.bark, "bark", { tint: 0xb0a496 });
+  surf(M.logs, "bark", { tint: 0xf4ebe0 }); surf(M.boards, "boards", { tint: 0xe0d0bc }); surf(M.floor, "rushes"); surf(M.bark, "bark", { tint: 0xb0a496 });
 
   // ---------- helpers for the scene ----------
   const walls = [];   // [x1, z1, x2, z2, half thickness, bottom, top]: what you bump into
@@ -793,8 +795,8 @@ float lf(vec2 p) { return ln(p) * .5 + ln(p * 2.03 + 7.1) * .3 + ln(p * 4.1 + 3.
   batch.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const me2 = new THREE.Mesh(g, mat); me2.castShadow = me2.receiveShadow = true; scene.add(me2); });
   figBuckets.forEach((list, mat) => { const g = mergeGeometries(list); if (!g) return; const fm = new THREE.Mesh(g, mat); fm.castShadow = fm.receiveShadow = true; scene.add(fm); });
   if (logs.length) {
-    const lg = new THREE.LatheGeometry([new THREE.Vector2(1, 0), new THREE.Vector2(1, .9), new THREE.Vector2(.55, .955), new THREE.Vector2(.08, 1)], 8);
-    const uv = lg.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setY(i, uv.getY(i) * 1.6);
+    const lg = new THREE.LatheGeometry([new THREE.Vector2(1, 0), new THREE.Vector2(1, .9), new THREE.Vector2(.55, .955), new THREE.Vector2(.08, 1)], 12);
+    const uv = lg.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setY(i, uv.getY(i) * 3.4);   // the bark photograph wraps once round a log, about a metre of it up its height
     const li = new THREE.InstancedMesh(lg, M.logs, logs.length), m4 = new THREE.Matrix4(), e2 = new THREE.Euler(), q2 = new THREE.Quaternion();
     logs.forEach(([x, y, z, r, h], i) => { m4.compose(new THREE.Vector3(x, y, z), q2.setFromEuler(e2.set((R() - .5) * .03, R() * 6.3, (R() - .5) * .03)), new THREE.Vector3(r, h, r)); li.setMatrixAt(i, m4); });
     li.castShadow = li.receiveShadow = true; scene.add(li);
@@ -828,6 +830,24 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
       c.setHSL(.2 + R() * .06, .22 + R() * .14, .5 + R() * .14); inst.setColorAt(k, c); k++;
     }
     inst.count = k; inst.receiveShadow = true; scene.add(inst);
+    // and a thick sward round the walker's feet: tufts on a fixed world grid of 0.55 m cells within 22 m (14 m on phones),
+    // laid again whenever the walker has moved 4 m, smaller towards the edge so it never ends in a line
+    const NR = small ? 14 : 22, CELL = .55, NG = Math.ceil(NR * 2 / CELL), near = new THREE.InstancedMesh(tg, gm, NG * NG);
+    near.receiveShadow = true; near.frustumCulled = false; near.setColorAt(0, c); near.count = 0; scene.add(near);
+    const hash = (i, j, k2) => { const v = Math.sin(i * 127.1 + j * 311.7 + k2 * 74.7) * 43758.5453; return v - Math.floor(v); };
+    let nx0 = 1e9, nz0 = 1e9;
+    const layNear = (cx, cz) => {
+      nx0 = cx; nz0 = cz; let m = 0; const i0 = Math.floor((cx - NR) / CELL), j0 = Math.floor((cz - NR) / CELL);
+      for (let i = i0; i < i0 + NG; i++) for (let j = j0; j < j0 + NG; j++) {
+        const x = (i + hash(i, j, 1)) * CELL, z = (j + hash(i, j, 2)) * CELL, d = Math.hypot(x - cx, z - cz);
+        if (d > NR || !S.grass(x, z)) continue;
+        const sc = (.35 + hash(i, j, 3) * .45) * Math.min(1, (NR - d) / 6 + .25); q.setFromAxisAngle(up, hash(i, j, 4) * 6.3);
+        m4.compose(new THREE.Vector3(x, ground(x, z) - .03, z), q, new THREE.Vector3(sc, sc * (.7 + hash(i, j, 5) * .6), sc)); near.setMatrixAt(m, m4);
+        c.setHSL(.19 + hash(i, j, 6) * .07, .2 + hash(i, j, 7) * .16, .42 + hash(i, j, 8) * .16); near.setColorAt(m, c); m++;
+      }
+      near.count = m; near.instanceMatrix.needsUpdate = true; if (near.instanceColor) near.instanceColor.needsUpdate = true;
+    };
+    anim.push(() => { if (Math.hypot(camera.position.x - nx0, camera.position.z - nz0) > 4) layNear(camera.position.x, camera.position.z); });
   }
 
   // birds wheeling over the court: gulls by the sea, rooks inland (S.birds: { kind, x, z, r }; moved each frame by moveGulls)
@@ -901,7 +921,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     return false;
   }
 
-  // ---------- sound: made in the browser (the wind, the sea, birds, the fire, a harp in the hall) ----------
+  // ---------- sound: made in the browser, but for the fire, which is recorded (the wind, the sea, birds, the fire, a harp in the hall) ----------
   let AC = null, snd = null, soundOn = true;
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   function startSound() {
@@ -910,10 +930,10 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; }
     const sr = AC.sampleRate, nb = AC.createBuffer(1, sr * 4, sr), d = nb.getChannelData(0);
     let b0 = 0, b1 = 0, b2 = 0; for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; b0 = .99765 * b0 + w * .099; b1 = .963 * b1 + w * .2965; b2 = .57 * b2 + w * 1.0527; d[i] = (b0 + b1 + b2 + w * .1848) * .2; }
-    const master = AC.createGain(); master.gain.value = .9; master.connect(AC.destination);
+    const master = AC.createGain(); master.gain.value = .81; master.connect(AC.destination);
     const loop = (f, q, type = "bandpass") => { const s = AC.createBufferSource(); s.buffer = nb; s.loop = true; s.playbackRate.value = .5 + Math.random() * .1; const fl2 = AC.createBiquadFilter(); fl2.type = type; fl2.frequency.value = f; fl2.Q.value = q; const g = AC.createGain(); g.gain.value = 0; s.connect(fl2); fl2.connect(g); g.connect(master); s.start(); return { g, f: fl2 }; };
     // the hall's talk: noise shaped by the rise and fall of many voices; a stream where there is water near
-    snd = { wind: loop(500, .6), sea: loop(260, .4, "lowpass"), rumble: loop(180, .7, "lowpass"), talk: [loop(420, 1.4), loop(950, 1.6)], brook: loop(2400, .5), master, crackT: 0, harpT: 2, note: 0, birdT: 3, talkT: 0, larkT: 3, larkOn: 0, callT: 5, bleatT: 5, barkT: 6, songT: 4 };
+    snd = { wind: loop(500, .6), sea: loop(260, .4, "lowpass"), rumble: loop(180, .7, "lowpass"), talk: [loop(420, 1.4), loop(950, 1.6)], brook: loop(2400, .5), fire: fireLoop(AC, master, new URL("court/fire.mp3", import.meta.url).href), master, crackT: 0, harpT: 2, note: 0, birdT: 3, talkT: 0, larkT: 3, larkOn: 0, callT: 5, bleatT: 5, barkT: 6, songT: 4 };
   }
   function crackle(vol) {
     const len = .02 + Math.random() * .05, b = AC.createBuffer(1, Math.ceil(AC.sampleRate * len), AC.sampleRate), d = b.getChannelData(0);
@@ -968,8 +988,10 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     snd.wind.g.gain.setTargetAtTime((1 - ind * .8) * (.3 + .17 * Math.sin(t * .23) + .1 * Math.sin(t * .71)), t, .4);
     snd.wind.f.frequency.setTargetAtTime(380 + 160 * Math.sin(t * .17), t, .5);
     snd.sea.g.gain.setTargetAtTime((S.sea || 0) * (1 - ind * .7) * (.25 + .15 * Math.sin(t * .45)), t, .5);
-    snd.rumble.g.gain.setTargetAtTime(fireV * .6, t, .3);
-    snd.crackT -= dt; if (snd.crackT < 0 && fireV > .02) { crackle(fireV); snd.crackT = Math.random() * .22; }
+    // the fire: a recording of a real one; the made-up rumble and crackle only until it has loaded
+    const rec = snd.fire.ready; snd.fire.g.gain.setTargetAtTime(fireV * .45, t, .3);
+    snd.rumble.g.gain.setTargetAtTime(rec ? 0 : fireV * .6, t, .3);
+    snd.crackT -= dt; if (!rec && snd.crackT < 0 && fireV > .02) { crackle(fireV); snd.crackT = Math.random() * .22; }
     // running water: the stream or the river, when the walker is near it (S.water(x, z) gives the distance to it)
     const wd = S.water ? S.water(me.x, me.z) : 1e9; snd.brook.g.gain.setTargetAtTime(out * clamp(1 - wd / 40, 0, 1) * .16, t, .5);
     // the talk of the household in the hall, rising and falling, with the harp
@@ -1135,7 +1157,9 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
   }
 
   // ---------- the loop ----------
-  function size() { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); }
+  // soft shadow in the corners (ambient occlusion) on larger screens; phones keep the plain renderer
+  const soft = small ? null : softlight({ THREE, renderer, scene, camera });
+  function size() { const w = host.clientWidth, h = host.clientHeight; renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix(); if (soft) soft.size(w, h, dpr); }
   size(); new ResizeObserver(size).observe(host);
   let visible = true;
   new IntersectionObserver((en) => { visible = en[0].isIntersecting; if (visible) last = performance.now(); }).observe(host);
@@ -1148,6 +1172,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     const raw = Math.min(.5, (now - last) / 1000), dt = Math.min(.05, raw); last = now; time += dt;
     // keep it smooth: lower the resolution if frames are slow, raise it again when there is room
     if (raw > .034) { slowT += raw; fastT = 0; } else if (raw < .019) { fastT += raw; slowT = 0; }
+    if (slowT > 1.2 && soft && soft.on) { soft.off(); slowT = 0; }   // slow frames: first the soft corners go, then the resolution falls
     if (slowT > 1.2 && dpr > .6) { dpr = Math.max(.6, dpr - .15); renderer.setPixelRatio(dpr); size(); slowT = 0; }
     if (fastT > 4 && dpr < maxDpr) { dpr = Math.min(maxDpr, dpr + .1); renderer.setPixelRatio(dpr); size(); fastT = 0; }
     let moving = 0;
@@ -1201,7 +1226,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     marks.forEach((m, i) => { m.rotation.y = time * 1.4 + i; m.position.y = m.userData.y + Math.sin(time * 2 + i) * .06; m.visible = showMarks && (i !== cur || !!fly) && m.position.distanceTo(camera.position) > 4; });
     sound(dt, indoor);
     if ((time * 10 | 0) % 2 === 0) drawPlan();
-    renderer.render(scene, camera);
+    if (soft) soft.render(); else renderer.render(scene, camera);
   }
   requestAnimationFrame(frame);
   host.classList.add("ready");
@@ -1224,7 +1249,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     const rc = new THREE.Raycaster(); rc.setFromCamera(new THREE.Vector2(nx, ny), camera);
     return rc.intersectObjects(scene.children, true).slice(0, 3).map((h) => ({ d: +h.distance.toFixed(1), p: [h.point.x, h.point.y, h.point.z].map((v) => +v.toFixed(1)), type: h.object.type, geo: h.object.geometry && h.object.geometry.type, mat: Object.keys(M).find((k) => M[k] === h.object.material) || (h.object.material && h.object.material.type), n: h.object.isInstancedMesh ? h.object.count : undefined }));
   }
-  const api = { goStop, me, check, pick, ground: floor, folk: FOLK, view: (v) => { fixed = v; snapF = true; }, panel: (on) => { panel.hidden = !on; ui.style.display = on ? "" : "none"; showMarks = on; } };
+  const api = { goStop, me, check, pick, ground: floor, folk: FOLK, soft, view: (v) => { fixed = v; snapF = true; }, panel: (on) => { panel.hidden = !on; ui.style.display = on ? "" : "none"; showMarks = on; } };
   host.__court = api;
   return api;
 }

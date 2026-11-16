@@ -389,7 +389,7 @@ REFS = {
         (B, "Alan Wilson and Baram Blackett", "Artorius Rex Discovered", "1986; new edition 2024",
          "Their case for Athrwys ap Meurig as King Arthur.",
          "Eu hachos dros Athrwys ap Meurig fel y Brenin Arthur.",
-         "https://www.cymroglyphics.com/"),
+         "https://www.cymroglyphics.com/index.php?route=product/product&product_id=50"),
         (B, "Adrian Gilbert, Alan Wilson and Baram Blackett", "The Holy Kingdom", "Bantam Press, 1998",
          "The whole case, from Brutus and Macsen to the two Arthurs.",
          "Yr achos cyfan, o Brutus a Macsen i’r ddau Arthur."),

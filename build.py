@@ -38,6 +38,7 @@ import places3 as PL3  # noqa: E402  (historic places of importance: their peopl
 import visit as VS  # noqa: E402  (the Visiting box on place pages and the map card, src/visit.py)
 import pictures as PX  # noqa: E402  (a real picture at the top of every page and on its card: src/pictures.py)
 import thumbs as TH  # noqa: E402  (small copies of pictures for the cards: src/thumbs.py)
+import emailpics as EMP  # noqa: E402  (JPEG pictures for the weekly email: src/emailpics.py)
 import panels as PN  # noqa: E402  (picture backgrounds for the plain panels: src/panels.py)
 import thennow as TN  # noqa: E402  (then and now sliders: src/thennow.py, src/static/thennow.js, src/thennow.css)
 PX.check()
@@ -109,6 +110,7 @@ for _ev in D.EVENTS:  # any other event page shows its own place's picture at th
         PX.PAGE.setdefault(EP.href(_ev), "g:place-" + _ev[10])
 import authors as AU  # noqa: E402  (the authors on the Books and authors page)
 import ylolfa as YLF  # noqa: E402  (Y Lolfa books: the "Y Lolfa" section of the Books and authors page)
+import cymroglyphics as CGL  # noqa: E402  (Wilson and Blackett's shop: the "Cymroglyphics" section of the Books and authors page)
 F.STORIES = AD.newest("story", F.STORIES)  # long reads: the newest first everywhere (index, home page)
 L.TEACH.update(AG9.TEACH)
 L.TEACH.update(AG12.TEACH)
@@ -1796,8 +1798,17 @@ def bookshelf_page():
               f'<p class="refs-i">{bi(*YLF.INTRO)}</p><p><a class="btn" href="https://www.ylolfa.com/" target="_blank" rel="noopener">ylolfa.com ↗</a></p>'
               f'<h3>{bi(f"{len(yl)} books from Y Lolfa on this page", f"{len(yl)} o lyfrau’r Lolfa ar y dudalen hon")}</h3><ul>{yl_lis}</ul></section>') if yl else ""
     yl_chip = f'<a class="chip" href="#ylolfa">{bi("Y Lolfa", "Y Lolfa")}</a>' if yl else ""
-    chips = "".join(f'<a class="chip" href="#{sid}">{bi(*heads[sid])}</a>' + (yl_chip if sid == "start" else "") for sid in order if works[sid]) + f'<a class="chip" href="#online">{bi("Online", "Ar-lein")}</a>'
-    body = "".join(shelf_sec(sid) + (yl_sec if sid == "start" else "") for sid in order if works[sid])
+    # Cymroglyphics, the shop of Wilson and Blackett's books (src/cymroglyphics.py): every shelf book it sells, linked to the shop
+    cg = [(sid, it) for sid in order for it in works[sid] if CGL.shop(it[2])]
+    cg_lis = "".join(f'<li><span class="ref-w">{e(it[1])}</span>, <a href="{e(CGL.shop(it[2]))}" target="_blank" rel="noopener"><cite>{e(it[2])}</cite> ↗</a> '
+                     f'{refd(it[3])}<span class="ref-n">{bi(it[4], it[5])}</span>'
+                     f'<span class="ref-on">{bi("On this page:", "Ar y dudalen hon:")} <a href="#{bid(it)}">{bi(*heads[sid])}</a></span></li>' for sid, it in cg)
+    cg_sec = (f'<section class="refs shelf" id="cymroglyphics" aria-labelledby="h-cymroglyphics"><h2 id="h-cymroglyphics">{bi(*CGL.SECTION)}</h2>'
+              f'<p class="refs-i">{bi(*CGL.INTRO)}</p><p><a class="btn" href="https://www.cymroglyphics.com/" target="_blank" rel="noopener">cymroglyphics.com ↗</a></p>'
+              f'<h3>{bi(f"{len(cg)} books from Cymroglyphics on this page", f"{len(cg)} o lyfrau Cymroglyphics ar y dudalen hon")}</h3><ul>{cg_lis}</ul></section>') if cg else ""
+    cg_chip = f'<a class="chip" href="#cymroglyphics">{bi("Cymroglyphics", "Cymroglyphics")}</a>' if cg else ""
+    chips = "".join(f'<a class="chip" href="#{sid}">{bi(*heads[sid])}</a>' + (yl_chip if sid == "start" else "") + (cg_chip if sid == "kings" else "") for sid in order if works[sid]) + f'<a class="chip" href="#online">{bi("Online", "Ar-lein")}</a>'
+    body = "".join(shelf_sec(sid) + (yl_sec if sid == "start" else "") + (cg_sec if sid == "kings" else "") for sid in order if works[sid])
     body += f'<section class="refs shelf" id="online" aria-labelledby="h-online"><h2 id="h-online">{bi("Online", "Ar-lein")}</h2>{group(online)}</section>'
     intro = bi(f"{n_auth} writers who told the story of Wales and {total} books and old texts, from the Britons to today, grouped by period. In each period you meet the authors first, then their books. Under a book you will find the pages of this site that use it. Any library in Wales can find them for you.",
                f"{n_auth} o awduron a adroddodd stori Cymru a {total} o lyfrau a hen destunau, o’r Brythoniaid hyd heddiw, wedi’u trefnu fesul cyfnod. Ym mhob cyfnod fe gwrddwch â’r awduron yn gyntaf, ac yna eu llyfrau. O dan lyfr fe welwch dudalennau’r wefan hon sy’n ei ddefnyddio. Gall unrhyw lyfrgell yng Nghymru eu cael i chi.")
@@ -5358,6 +5369,7 @@ def main():
         (shutil.copytree if os.path.isdir(sp) else shutil.copy)(sp, os.path.join(out, f))
     if TH.OK:
         print(f"Made {TH.write(out)} small card pictures")
+    print(f"Made {EMP.write(out, otd_rows(), WN.NEWS, card_pic)} pictures for the weekly email")
     write(os.path.join(out, "welsh.js"), welsh_js())
     write(os.path.join(out, "placenames.js"), placenames_js())
     for name, text in quiz_week_files(pages).items():   # the weekly quiz, a file a week
