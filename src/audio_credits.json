@@ -285,6 +285,13 @@
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
  },
+ "ceredigion": {
+  "text": "Ceredigion",
+  "file": "File:Cy-Ceredigion.ogg",
+  "speaker": "Eleri James",
+  "licence": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cy-Ceredigion.ogg"
+ },
  "chwech": {
   "text": "Chwech",
   "file": "File:Cy-Chwech.ogg",
@@ -479,6 +486,13 @@
   "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
+ "deheubarth": {
+  "text": "Deheubarth",
+  "file": "File:Cy-Deheubarth.ogg",
+  "speaker": "Eleri1",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cy-Deheubarth.ogg"
  },
  "dewin": {
   "text": "dewin",
@@ -805,6 +819,13 @@
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
  },
+ "hywel-dda": {
+  "text": "Hywel Dda",
+  "file": "File:Cy-Hywel Dda.ogg",
+  "speaker": "Eleri1",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cy-Hywel_Dda.ogg"
+ },
  "iaith": {
   "text": "iaith",
   "file": "File:Cy-iaith.ogg",
@@ -905,6 +926,13 @@
   "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
+ "machynlleth": {
+  "text": "Machynlleth",
+  "file": "File:LL-Q9309 (cym)-Jason.nlw-Machynlleth.wav",
+  "speaker": "Jason.nlw",
+  "licence": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:LL-Q9309_(cym)-Jason.nlw-Machynlleth.wav"
  },
  "mae-hi-n-braf-heddiw": {
   "text": "Mae hi’n braf heddiw",
@@ -1110,6 +1138,13 @@
   "speaker": "Welsh voice from Bangor University (techiaith), via Piper",
   "licence": "CC-BY",
   "page": "https://huggingface.co/rhasspy/piper-voices/tree/main/cy/cy_GB/bu_tts/medium"
+ },
+ "rhodri-mawr": {
+  "text": "Rhodri Mawr",
+  "file": "File:Cy-Rhodri Mawr.ogg",
+  "speaker": "Eleri James",
+  "licence": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cy-Rhodri_Mawr.ogg"
  },
  "rhyddid": {
   "text": "rhyddid",
