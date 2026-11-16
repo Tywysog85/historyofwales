@@ -1,5 +1,5 @@
 """Real surfaces for the 3D courts: photographed materials from Poly Haven (CC0), in place of the noise-made ones of
-tools/make_court_textures.py for stone, daub, thatch, slate, oak and boards.
+tools/make_court_textures.py for stone, daub, thatch, slate, oak, boards, bark (the palisade logs) and lime (limewashed rubble).
 
 Poly Haven itself is blocked from Claude's cloud computer, so the maps come from a GitHub copy of its library
 (dunkean/magna-urbis, kept in Git LFS, so they are fetched from media.githubusercontent.com). Each colour picture is
@@ -25,7 +25,12 @@ SETS = {
     "slate": ("roof/polyhaven-roof_slates_02", "roof_slates_02", False, (.049, .059, .078)),
     "oak": ("wood/polyhaven-rough_wood", "rough_wood", True, (.143, .085, .04)),
     "boards": ("ground_built/polyhaven-old_planks_02", "old_planks_02", True, (.145, .081, .035)),
+    "bark": ("wood/polyhaven-bark_brown_01", "bark_brown_01", False, (.072, .052, .033)),   # the palisade logs
+    "lime": ("wall/polyhaven-white_plaster_rough_01", "white_plaster_rough_01", False, (.71, .655, .537)),   # limewash over rubble
 }
+# a set whose stones show through: its colour is shaded by the stone picture's light and dark, and the stones' relief
+# is laid under its own (limewash brushed over a rubble wall, as at Garth Celyn and Aberffraw)
+UNDER = {"lime": ("wall/polyhaven-stone_wall", "stone_wall", .28, .8)}   # (folder, name, how much shading, how much relief)
 
 
 def get(folder, fname):
@@ -48,6 +53,17 @@ def make(name):
         # the picture turned a quarter left: the slope across it turns too (x, y) -> (-y, x)
         n = np.stack([1 - n[..., 1], n[..., 0], n[..., 2]], -1)
         nor = Image.fromarray((n * 255 + .5).clip(0, 255).astype(np.uint8), "RGB")
+    if name in UNDER:
+        uf, un, shade, relief = UNDER[name]
+        sc = np.asarray(get(uf, f"{un}_diff_1k.jpg").convert("L").resize(col.size, Image.LANCZOS)).astype(np.float32) / 255
+        sc = (sc / sc.mean()) ** shade
+        c = np.asarray(col).astype(np.float32); c = c.mean(-1, keepdims=True) * .75 + c * .25   # fresh limewash: the plaster's green stains mostly taken out
+        col = Image.fromarray((c * sc[..., None]).clip(0, 255).astype(np.uint8), "RGB")
+        a = np.asarray(nor.resize(col.size, Image.LANCZOS)).astype(np.float32) / 255 * 2 - 1
+        b = np.asarray(get(uf, f"{un}_nor_gl_1k.png").convert("RGB").resize(col.size, Image.LANCZOS)).astype(np.float32) / 255 * 2 - 1
+        v = np.stack([a[..., 0] + b[..., 0] * relief, a[..., 1] + b[..., 1] * relief, a[..., 2] * b[..., 2]], -1)   # slopes added
+        v /= np.linalg.norm(v, axis=-1, keepdims=True)
+        nor = Image.fromarray(((v * .5 + .5) * 255 + .5).clip(0, 255).astype(np.uint8), "RGB")
     lin = (np.asarray(col).astype(np.float32) / 255) ** 2.2
     lin *= np.array(mean, np.float32) / lin.reshape(-1, 3).mean(0)
     col = Image.fromarray((lin.clip(0, 1) ** (1 / 2.2) * 255 + .5).astype(np.uint8), "RGB")
