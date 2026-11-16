@@ -48,6 +48,7 @@ import ages9 as AG9
 import ages12 as AG12  # noqa: E402  (twelve ages: src/ages12.py; data.py has already moved everything)
 import whatsnew as WN  # noqa: E402
 import royal as RY  # noqa: E402
+import trail_rich as TRR  # noqa: E402  (fuller trail pages: the story that joins the stops, src/trail_rich.py)
 import realm_rich as RR  # noqa: E402  (fuller kingdom pages: sourced sections after the opening, src/realm_rich.py)
 import trees as TR  # noqa: E402
 import cymraeg as CYM  # noqa: E402
@@ -1320,10 +1321,18 @@ def trail_item(item):
     return event_li(ev, title_link=True)
 
 
+def trail_listen(t):
+    """The Listen box of a trail: its opening and the story that joins its stops (src/trail_rich.py), not the list of stops."""
+    add = TRR.ADD.get(t["id"], {})
+    return LSN.page_player("trail", t["id"], t["en"], t["cy"], t["introEn"][0], t["introCy"][0],
+                           list(t["introEn"]) + add.get("en", []), list(t["introCy"]) + add.get("cy", []), e)
+
+
 def trail_page(t, i):
     nxt = L.TRAILS[(i + 1) % len(L.TRAILS)]
     main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="trails.html">{bi("Trails", "Llwybrau")}</a>', t["ill"], "Trail", "Llwybr", t["en"], t["cy"], art=TRAIL_ART.get(t["id"], "castle"))
-            + section(paras(t["introEn"], t["introCy"]), top=True)
+            + section(trail_listen(t) + paras(t["introEn"], t["introCy"])
+                      + (prose_bi(TRR.ADD[t["id"]]["en"], TRR.ADD[t["id"]]["cy"], "story prose") if t["id"] in TRR.ADD else ""), top=True)
             + section(f'<ol class="era-events trail">{"".join(trail_item(it) for it in trail_stops(t))}</ol>', "Stops on the trail", "Arosfannau ar y llwybr")
             + section(f'<div class="pager"><a class="btn" href="trails.html">← {bi("All trails", "Pob llwybr")}</a><a class="btn solid" href="trail-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>'))
     return page(f"trail-{t['id']}.html", f'{t["en"]} · History of Wales', t["introEn"][0], main, era="medieval", active="trails.html")
