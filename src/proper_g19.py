@@ -279,3 +279,18 @@ CITES["g19-dwb-ednyfed"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgr
     note=("Ednyfed was seneschal of Gwynedd about 1215–1246 under Llywelyn the Great; from his son Goronwy ab Ednyfed (died 1268) came the Tudors of Penmynydd, through Tudur Hen and Goronwy ap Tudur; the brothers Tudur and Hywel ap Goronwy (both died about 1367) held Trecastell, Erddreiniog and half of Penmynydd; Tudur’s sons were Goronwy of Penmynydd, Ednyfed of Trecastell, Rhys of Erddreiniog, Gwilym of Clorach and Maredudd; Goronwy, Rhys and Gwilym were in the personal following of Richard II; Maredudd, father of Owain Tudur and great-grandfather of Henry VII, was escheator of Anglesey before 1392; the three surviving brothers were prominent supporters of Owain Glyndŵr, and Rhys was executed at Chester in 1412.",
           "Bu Ednyfed yn ddistain Gwynedd tua 1215–1246 dan Lywelyn Fawr; o’i fab Goronwy ab Ednyfed (bu farw 1268) y daeth Tuduriaid Penmynydd, drwy Dudur Hen a Goronwy ap Tudur; roedd y brodyr Tudur a Hywel ap Goronwy (bu farw’r ddau tua 1367) yn dal Trecastell, Erddreiniog a hanner Penmynydd; meibion Tudur oedd Goronwy o Benmynydd, Ednyfed o Drecastell, Rhys o Erddreiniog, Gwilym o Glorach a Maredudd; roedd Goronwy, Rhys a Gwilym yng ngosgordd bersonol Rhisiart II; bu Maredudd, tad Owain Tudur a hen daid Harri VII, yn ddihenydd Môn cyn 1392; roedd y tri brawd a oroesodd ymhlith prif gefnogwyr Owain Glyndŵr, a dienyddiwyd Rhys yng Nghaer yn 1412."),
     url="https://biography.wales/article/s-EDNY-FYC-1246", url_cy="https://bywgraffiadur.cymru/article/c-EDNY-FYC-1246")
+CITES["g19-coflein-tintern"] = dict(short=("Coflein", "Coflein"), t="Tintern Abbey (NPRN 359)",
+    by=("Royal Commission on the Ancient and Historical Monuments of Wales, Coflein", "Comisiwn Brenhinol Henebion Cymru, Coflein"),
+    note=("The land around the monastery was divided into granges and farmed by lay brothers; after the Black Death (1348–49) swept through the country, ‘decimating the monks and the local population alike’, the land had to be tenanted out; the abbey was surrendered in 1536.",
+          "Rhannwyd y tir o gwmpas y fynachlog yn faenorydd a’u ffermio gan frodyr lleyg; wedi i’r Pla Du (1348–49) ysgubo drwy’r wlad, gan ddifa’r mynachod a’r bobl leol fel ei gilydd, bu’n rhaid gosod y tir i denantiaid; ildiwyd yr abaty yn 1536."),
+    url="https://coflein.gov.uk/en/site/359", lang="en")
+CITES["g19-margam-chronology"] = dict(short=("Margam Country Park", "Parc Gwledig Margam"), t="Chronology of Key Events",
+    by=("Margam Country Park, Neath Port Talbot Council", "Parc Gwledig Margam, Cyngor Castell-nedd Port Talbot"),
+    note=("1147: Cistercian abbey founded; 1349: ‘Black Death reduces the monastic community’; 1536: only nine monks remain before the Dissolution; 1537: abbey dissolved.",
+          "1147: sefydlu’r abaty Sistersaidd; 1349: y Pla Du yn lleihau’r gymuned fynachaidd; 1536: dim ond naw mynach ar ôl cyn y Diddymu; 1537: diddymu’r abaty."),
+    url="https://www.margamcountrypark.co.uk/1243", lang="en")
+CITES["g19-hwtc-1349"] = dict(short=("Haverfordwest Town Council", "Cyngor Tref Hwlffordd"), t="About Haverfordwest (timeline)",
+    by=("Haverfordwest Town Council", "Cyngor Tref Hwlffordd"),
+    note=("1349: ‘There was a major loss of population and resulting economic decline following an outbreak of Black Death.’",
+          "1349: collwyd llawer o’r boblogaeth a dilynodd dirywiad economaidd yn sgil achos o’r Pla Du."),
+    url="https://www.haverfordwest-tc.gov.uk/about-haverfordwest/", lang="en")

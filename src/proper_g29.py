@@ -107,3 +107,24 @@ CITES["g29-mj-graves"] = dict(short=("The Stanzas of the Graves", "Englynion y B
     note=("‘The grave of Owain ab Urien in a secluded part of the world, / Under the sod of Llan Morvael; / In Abererch, that of Rhydderch Hael’; also the graves of Gwallawg Hir in Carrawg and of Cynon son of Clydno Eiddyn.",
           "‘Bedd Owain ab Urien ym mhedryollt byd, / dan dywarchen Llanforfael; / yn Abererch, Rhydderch Hael’; hefyd beddau Gwallawg Hir yng Ngharrawg a Chynon fab Clydno Eiddyn."),
     url="https://www.maryjones.us/ctexts/bbc19.html", lang="en")
+
+# ---- Gwenfrewi’s well ----
+CITES["g29-lbs-buchedd-gwenfrewi"] = dict(short=("Buchedd Gwenfrewi", "Buchedd Gwenfrewi"),
+    t="Buchedd Gwenfrewi, from Llanstephan MS. 34 (end of the sixteenth century), printed in The Lives of the British Saints, vol. IV, appendix, pp. 397–423",
+    by=("S. Baring-Gould and John Fisher (London, 1913)", "S. Baring-Gould a John Fisher (Llundain, 1913)"),
+    note=("The Welsh Life of Gwenfrewi: Beuno set her on one of the stones at the well, still lying in its channel and called Maen Beuno, and told her God had given her three gifts, among them that whoever sought deliverance in her name for any just cause would have it at the first, second or third asking; after seven years at the well she went by Deifer at Bodfari and Sadwrn at Henllan to Gwytherin, to the abbot Eleri.",
+          "Buchedd Gymraeg Gwenfrewi: gosododd Beuno hi ar un o’r meini wrth y ffynnon, sydd yno o hyd yn ei gofer ac a elwir Maen Beuno, a dywedodd fod Duw wedi rhoi iddi dri pheth, yn eu plith y câi pwy bynnag a geisiai waredigaeth yn ei henw am unrhyw achos cyfiawn hi y waith gyntaf, yr ail neu’r drydedd; wedi saith mlynedd wrth y ffynnon aeth heibio i Ddeifer ym Modfari a Sadwrn yn Henllan i Wytherin, at yr abad Eleri."),
+    url="https://archive.org/details/livesofbritishsa04bariuoft")
+
+CITES["g29-cadw-426"] = dict(short=("Cadw listed building 426", "Adeilad rhestredig Cadw 426"),
+    t="St Winifride’s Chapel and Well, Holywell (listed building 426, Grade I)",
+    by=("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
+    note=("Built about 1500–10 in place of an earlier church at the well, with Lady Margaret, Countess of Richmond and mother of Henry VII, as benefactor; successive kings were drawn to the well; there were attempts to stop the pilgrims, and the chapel was made a schoolroom in 1723, but by the later 19th century the well flourished again, until a mining accident in 1917 lessened its water; the well basin is star-shaped, under a vault whose central boss is said to show the life of the saint; a major place of pilgrimage, the only shrine in Britain to have survived the Reformation.",
+          "Fe’i codwyd tua 1500–10 yn lle eglwys gynharach wrth y ffynnon, gyda’r Arglwyddes Margaret, Iarlles Richmond a mam Harri VII, yn noddwr; denwyd brenhinoedd y naill ar ôl y llall at y ffynnon; bu ymdrechion i atal y pererinion, a gwnaed y capel yn ysgoldy yn 1723, ond erbyn diwedd y 19eg ganrif roedd y ffynnon yn ffynnu eto, nes i ddamwain mwyngloddio yn 1917 leihau ei dŵr; mae basn y ffynnon ar ffurf seren, dan gromen y dywedir bod ei chnap canol yn dangos buchedd y santes; cyrchfan pererindod fawr, yr unig gysegrfa ym Mhrydain a oroesodd y Diwygiad."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=426", lang="en")
+
+CITES["g29-pcw-archgwenfrewi"] = dict(short=("People’s Collection Wales", "Casgliad y Werin Cymru"), t="Arch Gwenfrewi",
+    by=("People’s Collection Wales", "Casgliad y Werin Cymru"),
+    note=("Arch Gwenfrewi, ‘St Winefride’s reliquary casket’, was a tent-shaped oak chest of the late eighth century, about 11 inches high when whole, once at Gwytherin, where the saint was buried about 635.",
+          "Cist dderw ar ffurf pabell o ddiwedd yr wythfed ganrif oedd Arch Gwenfrewi, creirfa’r santes, tua 11 modfedd o uchder pan oedd yn gyfan, a fu gynt yng Ngwytherin, lle claddwyd y santes tua 635."),
+    url="https://www.peoplescollection.wales/items/43867", url_cy="https://www.casgliadywerin.cymru/items/43867")
