@@ -759,6 +759,10 @@ PAGE["story-copper-kingdom.html"] = "c:" + _COPP.TOP + "@50% 50%"
 import copperopolis as _CPOP
 EXTRA[_CPOP.TOP] = _CPOP.TOP_CREDIT
 PAGE["story-copperopolis.html"] = "c:" + _CPOP.TOP + "@50% 50%"
+# The Welsh longhouse (src/longhouse.py): Cilewent at St Fagans
+import longhouse as _LHP
+EXTRA[_LHP.TOP] = _LHP.TOP_CREDIT
+PAGE["story-welsh-longhouse.html"] = "c:" + _LHP.TOP + "@50% 55%"
 
 # ---------- pages that took their age's picture until 17 November 2026 (Ifan: "every page an appropriate picture") ----------
 # The ready-made days out (src/visitplan.py): each shows the place its area is pictured by; the planner a castle day out.

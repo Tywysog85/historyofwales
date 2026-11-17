@@ -1825,3 +1825,6 @@ LINKS["greenfield"] = [_COPPER_LINK, ("place-basingwerk.html", "Basingwerk Abbey
 LINKS["basingwerk"] = LINKS.get("basingwerk", []) + [("place-greenfield.html", "The Greenfield Valley copper mills, in the same valley", "Melinau copr Maes-glas, yn yr un cwm")]
 PEOPLE["greenfield"] = ["thomas-williams-llanidan", "edward-hughes-kinmel"]
 PEOPLE["parys"] = PEOPLE["parys"] + ["edward-hughes-kinmel"]
+
+# The Welsh longhouse (src/longhouse.py): Cilewent and Hendre'r-ywydd Uchaf stand at St Fagans
+LINKS["stfagans"] = [("story-welsh-longhouse.html", "The Welsh longhouse: people and cattle under one roof", "Y tŷ hir: pobl a gwartheg dan yr un to")] + LINKS.get("stfagans", [])
