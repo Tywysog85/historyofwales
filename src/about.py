@@ -21,7 +21,7 @@ AUTHOR_CY = "Ifan"
 BIO_EN = ""
 BIO_CY = ""
 # How the site is researched (Ifan's words, 12 November 2026), shown under "Who writes it".
-METHOD_EN = "It is researched with the help of AI and checked against real sources. These are the ones the site leans on most:"
+METHOD_EN = "It is researched with the help of AI and checked against real sources. These are the ones the site leans on the most:"
 METHOD_CY = "Caiff ei hymchwilio gyda chymorth deallusrwydd artiffisial (AI) a’i gwirio yn erbyn ffynonellau go iawn. Dyma’r rhai y mae’r wefan yn pwyso arnynt fwyaf:"
 # The sources named under METHOD (Ifan asked for more of them, 13 November 2026). Only sources the site really uses.
 # (heading EN, heading CY, list EN, list CY); a list may hold HTML links.
@@ -127,19 +127,12 @@ def report_href(path="", title=""):
     return "about.html#corrections"
 
 
-def byline_top():
-    """'By ...' for the top of a long read (left out of the page's fingerprint)."""
-    en, cy = author()
-    return (f'{OPEN}<span>{bi("By " + en, "Gan " + cy)}</span>'
-            f'<span>{bi("Updated", "Diweddarwyd")} <time datetime="{LM_ISO}">{bi(LM_EN, LM_CY)}</time></span>{CLOSE}')
-
-
 def page_info(path, title, first=None):
     """The author, dates and 'Spotted a mistake?' strip at the foot of a page. first: ISO date first published, or None."""
     en, cy = author()
     t = title.replace(" · History of Wales", "")
     sep = ' <span class="pi-sep" aria-hidden="true">·</span> '
-    who = f'{bi("Written by", "Ysgrifennwyd gan")} <b>{bi(en, cy)}</b>'
+    who = f'{bi("By", "Gan")} <b>{bi(en, cy)}</b>'
     pub = ""
     if first:
         pub = sep + bi("First published", "Cyhoeddwyd gyntaf") + f' <time datetime="{first}">{bi(g["_news_date"](first), g["_news_date"](first, True))}</time>'

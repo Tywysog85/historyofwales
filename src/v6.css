@@ -189,9 +189,10 @@ html.menu-open { overflow: hidden }
 .mq-language { --mq: url(mq/language.webp) } .mq-rebels { --mq: url(mq/rebels.webp) } .mq-legends { --mq: url(mq/legends.webp) }
 .marquee a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px }
 /* site audit, November 2026: the band of moving words under the figures is quieter: smaller words, softer colour, so the ways in above lead */
-.marquee { padding-block: .55rem .5rem }
-.marquee .track { font-size: clamp(1.55rem, 3.6vw, 2.35rem); gap: 1.2rem; opacity: .82 }
-.marquee .track2 { font-size: clamp(1rem, 1.8vw, 1.2rem) }
+/* made about a fifth bigger again at Ifan's request (17 Nov 2026) */
+.marquee { padding-block: .65rem .6rem }
+.marquee .track { font-size: clamp(1.85rem, 4.3vw, 2.8rem); gap: 1.4rem; opacity: .82 }
+.marquee .track2 { font-size: clamp(1.2rem, 2.15vw, 1.42rem) }
 .marquee .track2 a { opacity: .62 }
 
 
@@ -1198,9 +1199,9 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .begin-card .b-s { font-size: .82rem; line-height: 1.35 }
   .hero .ticker .wrap { padding-block: .65rem .85rem }
   .hero .ticker b { font-size: 1.9rem }
-  .marquee { padding-block: .45rem .4rem }
-  .marquee .track { font-size: 2.2rem }
-  .marquee .track2 { font-size: 1.15rem }
+  .marquee { padding-block: .55rem .5rem }
+  .marquee .track { font-size: 2.65rem }
+  .marquee .track2 { font-size: 1.38rem }
   main.home > #chapters { padding-top: 2rem }
 }
 /* ---------- the map page on phones: a short opening, so "History near you" (Find, Use my location, List the places) shows sooner (site audit, November 2026) ---------- */
@@ -1216,3 +1217,23 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .map-hero + main #map.page-top { padding-top: .9rem }
   .map-hero + main #map .seg { margin-bottom: .7rem }
 }
+
+/* ---------- Search you can't miss (Ifan, 17 Nov 2026) ----------
+   The top bar button says "Search" wherever there is room, and the home, Timeline, People and Map pages have a big
+   search box (search_field() in build.py). Both open the site search in src/static/search.js. */
+.search-btn .sb-l { display: none; font-size: .88rem; font-weight: 500 }
+@media (min-width: 420px) and (max-width: 1119px), (min-width: 1300px) {
+  .search-btn { width: auto; display: inline-flex; align-items: center; gap: .45rem; padding: 0 .95rem 0 .8rem }
+  .search-btn .sb-l { display: inline }
+}
+.sfield { display: flex; align-items: center; gap: .75rem; width: 100%; min-width: 0; max-width: min(40rem, 100%); min-height: 3.3rem; margin: 1.4rem 0 0; padding: .55rem .75rem .55rem 1.1rem;
+  border-radius: 999px; border: 1.5px solid rgba(240,201,119,.6); background: rgba(10,14,24,.74); color: #ece9e1; font: inherit; font-size: 1.04rem; text-align: left;
+  cursor: text; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 10px 30px rgba(0,0,0,.25); transition: border-color .2s, background .2s }
+.sfield svg { width: 1.25rem; height: 1.25rem; flex: none; color: #f0c977 }
+.sfield .sf-ph { flex: 1 1 0; width: 0; min-width: 0; color: rgba(236,233,225,.8); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.sfield kbd { flex: none; font: 500 .75rem var(--f-mono); border: 1px solid rgba(236,233,225,.35); border-radius: 6px; padding: .12rem .5rem; color: rgba(236,233,225,.75); background: none }
+.sfield:hover, .sfield:focus-visible { border-color: #f0c977; background: rgba(20,25,38,.88) }
+.sfield:focus-visible { outline: 2px solid #f0c977; outline-offset: 3px }
+@media (hover: none), (max-width: 640px) { .sfield kbd { display: none } }
+.begin .sfield { margin: 0 0 .75rem; max-width: none }
+@media print { .sfield { display: none } }
