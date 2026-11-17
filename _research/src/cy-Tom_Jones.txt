@@ -1,0 +1,555 @@
+=== SOURCE: https://archive.org/details/overtopback0000jone
+TITLE: Over the top and back : Jones, Tom : Free Download, Borrow, and Streaming : Internet Archive
+Over the top and back
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Over the top and back
+by
+Jones, Tom
+Publication date
+2015
+Topics
+Jones, Tom, 1940- , Singers , Singers -- Wales -- Biography , Wales
+Publisher
+London : Michael Joseph
+Collection
+internetarchivebooks ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.0G
+volumes
+Access-restricted-item
+true
+Addeddate
+2020-06-13 15:04:04
+Boxid
+IA1813707
+Camera
+USB PTP Class Camera
+Collection_set
+printdisabled
+External-identifier
+urn:oclc:record:1176443743
+urn:lcp:overtopback0000jone:lcpdf:0f49f1b4-eede-44b4-8d0f-9111200f3a06
+urn:lcp:overtopback0000jone:epub:0a9cb100-b700-4ce6-8d57-ac8490feda00
+Foldoutcount
+0
+Grant_report
+Arcadia #4281
+Identifier
+overtopback0000jone
+Identifier-ark
+ark:/13960/t0gv4fn3m
+Invoice
+2089
+Isbn
+9780718180683
+0718180682
+Ocr
+tesseract 4.1.1
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_module_version
+0.0.4
+Ocr_parameters
+-l eng
+Old_pallet
+IA18100
+Openlibrary_edition
+OL28256007M
+Openlibrary_work
+OL20867146W
+Page_number_confidence
+96
+Page_number_module_version
+1.0.5
+Pages
+570
+Pdf_module_version
+0.0.19
+Ppi
+300
+Rcs_key
+24143
+Republisher_date
+20200613165525
+Republisher_operator
+associate-carlagane-sarajena@archive.org
+Republisher_time
+743
+Scandate
+20200601043543
+Scanner
+station37.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780718180683
+Source
+removed
+Tts_version
+3.6-initial-119-gda8d7dc
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+77
+Views
+1
+Favorite
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station37.cebu
+on May 30, 2020
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/tomjonescloseup0000elli
+TITLE: Tom Jones : close up : Ellis, Lucy : Free Download, Borrow, and Streaming : Internet Archive
+Tom Jones : close up
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Tom Jones : close up
+by
+Ellis, Lucy
+Publication date
+2000
+Topics
+Jones, Tom, 1940- , Jones, Tom (Sänger) , Singers -- Great Britain -- Biography , Singers , Biografie , Great Britain
+Publisher
+London ; New York : Omnibus
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+950.1M
+x, 390 pages : 24 cm
+Published to coincide with his 60th birthday in June 2000, this biography of Tom Jones features over 70 interviews with childhood companions, celebrity associates, members of his former backing band, "The Squires", and his PR man. It also provides accounts of his various lovers and relationships
+Includes bibliographical references, discography and index
+Access-restricted-item
+true
+Addeddate
+2020-08-22 15:08:56
+Associated-names
+Sutherland, Bryony
+Boxid
+IA1910023
+Camera
+USB PTP Class Camera
+Collection_set
+printdisabled
+External-identifier
+urn:oclc:record:1195036585
+urn:lcp:tomjonescloseup0000elli:lcpdf:cafc93c7-fd30-47aa-94b3-dc415a9a854a
+urn:lcp:tomjonescloseup0000elli:epub:759e7c21-d717-4987-8eda-3a849d1af711
+Foldoutcount
+0
+Grant_report
+Arcadia #4281
+Identifier
+tomjonescloseup0000elli
+Identifier-ark
+ark:/13960/t3pw5m95k
+Invoice
+2089
+Isbn
+0711975493
+9780711975491
+0711986452
+9780711986459
+Ocr
+tesseract 4.1.1
+Ocr_converted
+abbyy-to-hocr 1.1.4
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_module_version
+0.0.12
+Ocr_parameters
+-l eng
+Old_pallet
+IA18239
+Openlibrary_edition
+OL7792764M
+Openlibrary_work
+OL21565861W
+Page_number_confidence
+98
+Page_number_module_version
+1.0.5
+Pages
+432
+Ppi
+300
+Rcs_key
+24143
+Republisher_date
+20200822171444
+Republisher_operator
+associate-ronamye-cabale@archive.org
+Republisher_time
+620
+Scandate
+20200815172744
+Scanner
+station33.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780711975491
+Tts_version
+4.0-initial-155-gbba175a5
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+93
+Previews
+3
+Favorites
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station33.cebu
+on August 12, 2020
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://www.bbc.co.uk/programmes/b00tx499
+TITLE: BBC Radio 4 - Desert Island Discs, Sir Tom Jones
+BBC Radio 4 - Desert Island Discs, Sir Tom Jones
+Close menu
+BBC Radio 4
+Desert Island Discs
+Home
+Episodes
+Podcasts
+Collections
+Articles
+Specials
+About
+FAQs
+Contact Us
+Main content
+Listen now
+Sir Tom Jones
+Desert Island Discs
+Singer Sir Tom Jones joins Kirsty Young to choose eight records he would take with him to a desert island.
+Show more
+Kirsty Young's castaway is the singer Sir Tom Jones.
+In a career spanning fifty years he's sold 150 million albums and his hits have included It's Not Unusual, What's New Pussycat? and Delilah. As a child it was assumed he'd follow in his father's footsteps and become a miner. But he developed TB when he was twelve and doctors warned his parents against sending their only son to the pit; they said his lungs were too weak. Now aged seventy, he has no plans to retire. "Singing's like breathing to me", he says, "my voice drives me, it tells me that I have to do it".
+Producer: Leanne Buckle
+Record: A Whole Lotta Shakin' Goin' On
+Book: The Rise and Fall of the British Empire -Lawrence James
+Luxury: A Bucket and Spade.
+Show less
+Download
+Choose your file
+Higher quality (128kbps)
+Lower quality (64kbps)
+Available now
+43 minutes
+Last on
+Fri 1 Oct 2010
+09:00
+BBC Radio 4
+More episodes
+Previous
+Kathy Burke
+Next
+Johnny Vegas
+See all episodes from Desert Island Discs
+Music Played
+Castaway's Favourite
+Jerry Lee Lewis
+Whole Lotta Shakin' Goin' On
+Jerry Lee Lewis: the EP Collection.
+See for Miles.
+Vaughn Monroe
+Riders in the Sky
+The History of Country Music: The Forties: Vol.1.
+Kenwest.
+Mahalia Jackson
+The Old Rugged Cross
+Mahalia Jackson sings the Best-loved Hymns of Dr Martin Luther King Jr..
+CBS.
+Bill Haley and His Comets
+Rock Around The Clock
+24 Jukebox Hits Of The 50s.
+Black Tulip.
+Spike Jones and His City Slickers
+Der Fuehrer's Face
+The Best of Spike Jones and his City Slickers..
+RCA.
+Aretha Franklin
+I Never Loved A Man (The Way I Love You)
+Aretha Franklin: 30 Greatest Hits.
+Atlantic.
+Big Bill Broonzy
+Black, Brown and White
+Black Brown and White.
+Mercury.
+Humphrey Lyttelton
+Bad Penny Blues
+Time to Remember 1956.
+EMI.
+Book Choice
+The Rise and Fall of the British Empire - Lawrence James
+Luxury Choice
+Bucket and Spade
+Show more
+/
+Show less
+Credits
+Role
+Contributor
+Presenter
+Kirsty Young
+Interviewed Guest
+Tom Jones
+Broadcasts
+Sun 26 Sep 2010
+11:15
+BBC Radio 4
+Fri 1 Oct 2010
+09:00
+BBC Radio 4
+Featured in...
+Archive 2005-2010 — Desert Island Discs
+Guests are invited to choose the eight records they would take to a desert island
+The Desert Island Discs podcast
+Subscribe or download individual episodes.
+Explore all of the Desert Island Discs podcasts
+Listen to over 2,000 programmes
+Click above to browse castaways, from 1942 to today.
+Or use the BBC search to find a castaway. To search, type ‘Desert Island Discs’ plus the castaway’s name.
+Articles
+Read the surprising things we've learned about some stand-out castaways.
+Podcast
+Desert Island Discs
+Castaway guests share the soundtrack of their lives.
+Related Content
+Similar programmes
+By genre:
+Factual > Life Stories
+By format:
+Discussion & Talk
+Schedule
+
+=== SOURCE: https://www.bbc.co.uk/news/articles/cwyn50117g8o
+TITLE: Sir Tom Jones In My Own Words: Dad still down the pit after success - BBC News
+Image source, Getty Images
+Image caption, Sir Tom Jones revealed the anguish he felt knowing his father was still down the pit while his own life was being transformed by fame
+By Amy Mackrill BBC Wales
+Published
+29 October 2025
+When Sir Tom Jones struck gold in 1965 with his first number one, It's Not Unusual, his father was still working down the coal mines of the Rhondda Valley.
+Known as "the miner's son from Pontypridd", Jones's life had moved far from the working men's clubs where he first learned to perform.
+By his mid-20s, Jones had signed a three-record deal with Decca Studios, sharing a label with The Rolling Stones and cutting his first string of hits.
+But the pop star said he never lost sight of home. Appearing in the BBC series, In My Own Words , he revealed the anguish he felt knowing his father was still down the pit while his own life was being transformed by fame.
+Sir Tom Jones says he still loves singing at 83
+Published
+12 June 2023
+Drinks with Tom Jones put Script star in hospital
+Published
+27 May 2024
+The episode is filmed at the first home he bought with his late wife, Linda, in 1966 following his first wave of success.
+Manygate Lane, in Shepperton, Surrey, is 150 miles from Pontypridd, and, at the time, was an estate home to a number of celebrities, but Jones remained grounded in his Welsh roots.
+"I had a new Jaguar, I had a new house, and I went back to Wales, because I would go back whenever I could," he recalled.
+"One Sunday night, I'd been out with my father and when we got home, my mother was cutting sandwiches for him. I said, 'where are you going?' He said, 'I'm going to work, I'm on the night shift.' I said, 'You can't go to work.' And he said, 'I'm a coal miner, that's what I do'.
+"I said, 'but I'm making a lot of money now'. He said, 'yeah, but how long is it going to last?'
+"That was a big deal for me, to get him out of the coal mine - it was a dangerous job."
+In My Own Words
+In an intimate and heartfelt interview, Britain’s biggest voice, Sir Tom Jones, reflects on his extraordinary life and stellar career in song.
+Watch on iPlayer
+Jones eventually gave the Manygate Lane house to his parents but the move did not suit his father, who would sometimes become depressed and be unable to get out of bed.
+"Everything they knew was in Pontypridd."
+Image source, Hulton Archive via Getty Images
+Image caption, Sir Tom Jones with his parents, Thomas and Freda Woodward, in 1969
+Growing up in Pontypridd, Sir Tom's childhood was filled with love and community.
+"I enjoyed my life in south Wales. I liked going to the local club with my father and his brothers and my cousins in Treforest. I couldn't wait to be one of them.
+"It was a great community to come from. You know, the salt of the earth. Coal mining. That's what they were. It was a wonderful experience and I wouldn't change it for the world. There was so much love."
+Though his father worked in the mines, and lots of Welsh boys followed in their father's footsteps as they left school, the 85-year-old said: "I never fancied it because I always wanted to be a pop singer."
+Image source, Getty Images
+Image caption, Tom Jones performing in 2008
+The episode also sees Sir Tom touch on a more light-hearted moment - the instant decision he made to stop dyeing his hair in 2009.
+After watching back a performance he made on Later… with Jools Holland, he recalled thinking, "My God, my hair, it looks dyed.
+"And it looked permed!"
+"And people were saying, 'Tom Jones with his dyed, permed hair'.
+"Well it wasn't permed, but the dye made it look more like that.
+Not wanting to look "false" he let it go grey. And to his surprise, "nobody complained".
+"Everybody said, 'Your hair looks great, Tom'.
+"I said, 'Thank you very much.'"
+In My Own Words - Tom Jones is available on the BBC iPlayer.
+Related topics
+Tom Jones
+Television
+Pontypridd
+Music
+Wales
+More top stories
+PM urged to raise toxic limoncello deaths with Vietnam leader
+Published
+29 October 2025
+Nineteen sick with food poisoning after eating pub carvery
+Published
+28 October 2025
+Iconic cliff horses could be moved over safety fears
+Published
+28 October 2025
+
+=== SOURCE: https://www.walesonline.co.uk/news/wales-news/tom-jones-i-still-love-2125116
+TITLE: Tom Jones 'I still love Linda' | Wales Online
+Tom Jones 'I still love Linda'
+HE’S the legendary snake-hipped singing lothario at whom women threw their underwear, hotel room keys and themselves.
+Add to preferred sources
+News
+Nathan Bevan Senior Reporter
+20:03, 28 Mar 2013 Updated 06:55, 29 Mar 2013
+HE’S the legendary snake-hipped singing lothario at whom women threw their underwear, hotel room keys and themselves.
+‌
+‌
+She is the Valleys girl who shunned the spotlight, stayed at home and shut her doors to the press and her ears to the rumours of her love’s infidelities.
+‌
+Yet, after 52 years together, Tom Jones’ marriage to Linda, remains as rock solid as ever, enduring the sort of storms and scandals that would have seen other glitzy showbiz couplings crash and burn.
+“I’m still in love with Linda today,” revealed the 68-year-old star from Pontypridd who, at the heights of his womanising was reportedly sleeping with up to 250 different girls a year.
+“We’ve gone through thick and thin. I also remember all those times growing up together which is why we will never split – no matter what has happened or what I’ve done.”
+Valleys childhood sweethearts, the pair started dating at 14 after deliberately co-ordinating their errands to the local grocery to be together, eventually tying the knot at 16.
+‌
+Next page: A look at Tom's career
+Next page: A look at Tom's career
+‌
+But as Tom’s career skyrocketed Linda became a virtual recluse, living her life largely alone, but seemingly content, in the pair’s LA mansion, her famous husband a faint presence in her life.
+An unlikely premise for a successful marriage then but, as Tom himself says, as Tom himself, who recently finally acknowledged his true age by ditching the black hair dye to go grey, one that was destined to be.
+‌
+“’We’re both Welsh and both laugh at the same things,” said Tom, who recently finally acknowledged his true age by ditching the black hair dye to go grey. “After the passion in our marriage died down, we became soulmates.
+“Even if I could have foreseen my fame, I still would have married Linda. It gave me more strength and more determination.
+‌
+“If I’d been a single teenager, I would’ve been more flippant. Instead I had to do this singing career not just for me, but for Linda and our son, Mark.”
+Of course, the most infamous example of Tom’s countless kiss and tells, aside from his two-year fling with Mary Wilson of the Supremes, was the 1987 paternity case where model Katherine Berkery insisted Tom was the father of her son Jonathan.
+‌
+He paid out some £50,000, although he always denied being the father until a very recent interview. “It wasn’t something I had planned,” he said. “If I had, I would have done something more than just financially. I was tricked. I fell for the seduction.”
+Still Linda stuck by him though, devout loyalty which Tom honoured with a track off his recent comeback record 24 Hours.
+‌
+The most personal track he’s ever put his name to, The Road was his way of apologising for all those years of humiliation and hurt, the lyrics chronicling how she cried “tears of rain” and been left “shattered on the ground”, but that, ultimately: “The road always returns to you, and my love, it still belongs to you”.
+“As a singer, it was easier to say sorry to Linda through lyrics rather than face to face,” he said.
+‌
+“It was like going into the confessional box and I hope it goes some way to setting the record straight for her.”
+But nothing had prepared Tom for Linda’s reaction the first time he played it to her in private.
+‌
+“She started to cry. Then she said: ‘Hang on, what’s that bit about me being left shattered on the ground?’ So I had to tell her not to take it word for word,” he smiled. Her indignation was self- explanatory though because, while she has privately fumed at her husband’s affairs, she has never once considered herself a long-suffering walkover.
+“Oh, I’ve had more than a few plates and punches thrown at me,” Tom laughed. “But Linda’s simply this naturally quiet person who’s not one for the bling of showbiz.”
+‌
+Explaining her conscious decision to tread the particular path she took, he said, “Sometimes I’ve wished she was with me more often, like when I’m working and when there are those red carpet moments. But she gets nervous, even when someone comes round to the house – it’s just in her make-up.”
+But their union was sealed forever when tragedy struck – Linda becoming infertile after a miscarriage. “After that there was no way I was going to let anything ever affect my family unit,” said Tom.
+Article continues below
+“Working to protect and look after them drove me on.”
+GET MORE FROM US
+Choose Wales Online as a 'Preferred Source' on Google News for quick access to the news you value.
+‌
+Pontypridd
+Tom Jones
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.walesonline.co.uk/news/wales-news/2008/12/14/tom-jones-admits-he-is-father-of-us-singer-91466-22470948/
+https://www.walesonline.co.uk/lifestyle/welsh-homes/8000-semi-6m-bel-air-8631385
+https://www.walesonline.co.uk/lifestyle/showbiz/surprising-reason-behind-how-tom-30931126
+https://www.tomjones.com/
+https://www.dailymail.co.uk/tvshowbiz/article-404951/Tom-Jones-reveals-night-wife-beat-black-blue.html
+https://www.mirror.co.uk/news/uk-news/the-voice-judge-tom-jones-affair-777978
+https://www.starpulse.com/news/index.php/2008/07/09/elvira_was_deflowered_by_tom_jones_neede
+https://www.telegraph.co.uk/news/newstopics/howaboutthat/5490511/Sir-Tom-Jones-is-English.html
+https://golwg360.cymru/newyddion/cymru/220717-gwraig-syr-tom-jones-wedi-marw-o-ganser
+https://www.answers.com/topic/tom-jones-2
+https://www.nndb.com/people/347/000025272/
+https://www.dailymail.co.uk/tvshowbiz/article-1298013/Tom-Jones-70-finally-looks-old-53-year-old-son-stops-dyeing-hair.html
+https://www.telegraph.co.uk/culture/tvandradio/9218515/Tom-Jones-Acting-is-harder-than-I-thought.-I-was-out-of-my-comfort-zone.html
+https://www.sabado.pt/vida/detalhe/charlotte_fura_festas_e_vingadora.html
+https://www.dailymail.co.uk/tvshowbiz/article-1327130/Tom-Joness-illegitimate-child-night-stand-tells-rage-pain.html
+https://www.digitalspy.co.uk/showbiz/a163139/tom-jones-moving-back-to-britain.html
+https://www.express.co.uk/entertainment/books/609200/Over-The-Top-And-Back-The-Autobiography-Sir-Tom-Jones-Leading-Dictator-book-review
+https://web.archive.org/web/20151016072640/http://www.sabado.pt/vida/detalhe/charlotte_fura_festas_e_vingadora.html
+https://web.archive.org/web/20080712184407/http://www.starpulse.com/news/index.php/2008/07/09/elvira_was_deflowered_by_tom_jones_neede
+https://web.archive.org/web/20090904223441/http://www.digitalspy.co.uk/showbiz/a163139/tom-jones-moving-back-to-britain.html
+https://libris.kb.se/auth/224458
+https://ask.bibsys.no/ask/action/result?cmd=&kilde=biblio&cql=bs.autid+%3D+90598748&feltselect=bs.autid
+https://nla.gov.au/anbd.aut-an35313359
+https://id.ndl.go.jp/auth/ndlna/00620896
+https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=js20011212044&CON_LNG=ENG
+https://catalogo.bne.es/uhtbin/authoritybrowse.cgi?action=display&authority_id=XX888213
+https://ci.nii.ac.jp/author/DA16874840?l=en
