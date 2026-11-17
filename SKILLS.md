@@ -470,6 +470,12 @@ Three pages: `literature.html` (the ages of Welsh literature, with a cynghanedd 
 - Phones get their own flight path so the dragon never covers the text.
 - Visitors who turn on "reduce motion", or whose device cannot draw 3D, see the painted mountain, castle and flag dragon instead.
 
+### Lining up the top of the home page on one edge (17 November 2026)
+Ifan asked for the title, the introduction box, "Where to begin", the search box and the three cards to line up.
+- **One column**: the introduction box (`.hero .sub p.intro`) and `.begin` share the same width (`50rem`, or `min(50rem, 56vw)` on screens 1100px and wider), and the box no longer pokes out to the left with a negative margin. The box's edge now sits on the same line as "Cymru" and the cards. Rules at the end of `src/v6.css`.
+- **Card titles the same height with CSS subgrid**: `.begin-row` has two rows, and each `.begin-card` spans both with `grid-template-rows: subgrid`. The title row is then as tall as the tallest title in any card, so every description starts at the same height, whichever language or screen size makes a title wrap. Phones (one card per row) skip it. Browsers without subgrid simply show the old layout.
+- To check alignment, measure edges in Playwright with `getBoundingClientRect()` on `.hero h1 span`, `.hero p.intro`, `.begin` and `.begin-new`, at 390, 840, 1280 and 1600 px wide, in English and on `/cy/`.
+
 ### A sky that follows the real time of day (November 2026)
 
 The home page sky is drawn in `src/app.js`. `sunOverWales()` works out how high the sun is over mid Wales from the clock alone (no location permission, no network), and `setSky()` blends between four palettes in `SKIES` (night, dawn, day, dusk) once a minute. Every colour in the scene reads from `SKY`, so a new palette is one line. To preview one, add `?sky=night`, `?sky=dawn`, `?sky=day` or `?sky=dusk` to the home page address.
@@ -1223,6 +1229,13 @@ For the Dafydd ap Gwilym event page (`src/event_long_dafydd.py`; Ifan: "how he w
 - **Translations are our own short versions**; the Welsh text and the poem number come from the Swansea edition, and the credit under each box links to the poem.
 - **Reading dafyddapgwilym.net** (blocked here) goes through the research workflow. A poem's pages are `https://dafyddapgwilym.net/AnaServer?dafydd+<n>+compareEdEng.anv+...` (edited text; `compareParaEng` today's Welsh, `compareSimpleEng` English, `compareNotesEng` notes), and `introduction/poem_list_eng.php` gives every poem's number and address. The text comes back without ŵ, ŷ and â (gwr, cwn, wyr): put them back by hand. `text_research.py` now saves a `raw` address with no file ending as `.html`.
 - **A small SVG from Commons** (a manuscript signature) goes in `src/static/` and onto the page as an `<img>` on a light background. Do not send a black-on-clear SVG through `fetch_photos.py`: it makes WebP with no transparency, so the picture would come out black.
+
+### Search you can't miss (17 November 2026)
+From the thread "Make the site easier to navigate" (idea 1 of 6, Ifan: "All. Do one at a time").
+- **Top bar.** The search button carries the word "Search" / "Chwilio" (`.sb-l` in `nav()` in `build.py`) wherever it fits: 420–1119 px and from 1300 px. Between 1120 and 1299 px the eight top-bar links leave no room, and under 420 px the menu button would be pushed off, so those widths keep the magnifier alone. Check a new top-bar item at 360, 390, 1120 and 1300 px, in Welsh too ("wedi’u darllen", "Dewislen" are longer).
+- **Big search box.** `search_field()` in `build.py` makes a button that looks like a search box; `__SEARCHFIELD__` puts it in a page (home hero in `src/head.html`, and the Timeline, People and Map heroes). Any element with `data-search` opens the site search. A flex child with `white-space: nowrap` text needs `flex: 1 1 0; width: 0; min-width: 0`, or its full text width stretches the page on phones.
+- **Before anything is typed** (`start()` in `src/static/search.js`): pages looked at recently (`hc-recent` in local storage: address and title of the last 7 pages with an h1, this device only), words to try (`TRY`; a tap fills the box and searches) and links to browse (`BROWSE`). Enter only follows a link once something is typed or a link is highlighted with the arrows.
+- The home opening grew about 65 px on computers; "Twelve ages of Wales" still shows on a 1920x1080 screen.
 
 ## Working together
 

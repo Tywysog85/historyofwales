@@ -1217,3 +1217,36 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .map-hero + main #map.page-top { padding-top: .9rem }
   .map-hero + main #map .seg { margin-bottom: .7rem }
 }
+
+/* ---------- Search you can't miss (Ifan, 17 Nov 2026) ----------
+   The top bar button says "Search" wherever there is room, and the home, Timeline, People and Map pages have a big
+   search box (search_field() in build.py). Both open the site search in src/static/search.js. */
+.search-btn .sb-l { display: none; font-size: .88rem; font-weight: 500 }
+@media (min-width: 420px) and (max-width: 1119px), (min-width: 1300px) {
+  .search-btn { width: auto; display: inline-flex; align-items: center; gap: .45rem; padding: 0 .95rem 0 .8rem }
+  .search-btn .sb-l { display: inline }
+}
+.sfield { display: flex; align-items: center; gap: .75rem; width: 100%; min-width: 0; max-width: min(40rem, 100%); min-height: 3.3rem; margin: 1.4rem 0 0; padding: .55rem .75rem .55rem 1.1rem;
+  border-radius: 999px; border: 1.5px solid rgba(240,201,119,.6); background: rgba(10,14,24,.74); color: #ece9e1; font: inherit; font-size: 1.04rem; text-align: left;
+  cursor: text; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 10px 30px rgba(0,0,0,.25); transition: border-color .2s, background .2s }
+.sfield svg { width: 1.25rem; height: 1.25rem; flex: none; color: #f0c977 }
+.sfield .sf-ph { flex: 1 1 0; width: 0; min-width: 0; color: rgba(236,233,225,.8); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.sfield kbd { flex: none; font: 500 .75rem var(--f-mono); border: 1px solid rgba(236,233,225,.35); border-radius: 6px; padding: .12rem .5rem; color: rgba(236,233,225,.75); background: none }
+.sfield:hover, .sfield:focus-visible { border-color: #f0c977; background: rgba(20,25,38,.88) }
+.sfield:focus-visible { outline: 2px solid #f0c977; outline-offset: 3px }
+@media (hover: none), (max-width: 640px) { .sfield kbd { display: none } }
+.begin .sfield { margin: 0 0 .75rem; max-width: none }
+@media print { .sfield { display: none } }
+
+/* ---------- the top of the home page on one straight edge (Ifan, 17 Nov 2026) ----------
+   The introduction box, the "Where to begin" line, the search box and the three cards share one column: the same left
+   edge as "Cymru" and the two lines under it, and the same right edge as each other. The three card titles share one
+   row, so the descriptions under them all start at the same height. */
+.hero .sub p.intro { justify-self: stretch; margin-left: 0; margin-right: 0; max-width: 50rem }
+@media (min-width: 1100px) { .hero .sub p.intro { max-width: min(50rem, 56vw) } }
+@media (max-width: 640px) { .hero .sub p.intro { margin-left: 0; margin-right: 0; padding-inline: .8rem } }
+.begin-head .begin-new { margin-left: auto }
+@media (min-width: 761px) {
+  .begin-row { grid-template-rows: auto auto; row-gap: .65rem }
+  .begin-card { grid-row: span 2; grid-template-rows: subgrid; row-gap: .25rem }
+}

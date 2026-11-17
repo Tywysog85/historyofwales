@@ -396,6 +396,14 @@ NAV_MORE = [x[:3] for g in NAV_GROUPS for x in g[2]]  # the same links as one fl
 SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
 
 
+def search_field():
+    """The big search box on the home page and the Timeline, People and Map pages (Ifan, 17 Nov 2026: make search
+    impossible to miss). It is a button that looks like a box: a tap opens the site search (src/static/search.js)."""
+    return (f'<button type="button" class="sfield" data-search aria-label="Search the whole site‖Chwilio’r wefan gyfan">{SEARCH_SVG}'
+            f'<span class="sf-ph">{bi("Search people, places, castles, battles, dates…", "Chwilio pobl, lleoedd, cestyll, brwydrau, dyddiadau…")}</span>'
+            '<kbd aria-hidden="true">/</kbd></button>')
+
+
 # ---------- what's new, the email sign-up and the news feed (src/whatsnew.py) ----------
 def _news_date(d, cy=False):
     y, m, dd = (int(x) for x in d.split("-"))
@@ -423,7 +431,7 @@ def follow_box(where):
                 f'<input type="hidden" name="locale" value="en">'
                 f'<button class="btn solid" type="submit">{bi("Sign up", "Ymuno")}</button></div>'
                 f'<p class="f-msg" role="status" aria-live="polite"></p></form>'
-                f'<p class="f-priv">{bi("We use your address only to send this email, and Brevo sends it for us.", "Dim ond i anfon yr e-bost hwn y defnyddiwn eich cyfeiriad, a Brevo sy’n ei anfon ar ein rhan.")} <a href="about.html#privacy">{bi("Privacy", "Preifatrwydd")}</a></p>'
+                f'<p class="f-priv">{bi("I use your address only to send this email, and Brevo sends it for me.", "Dim ond i anfon yr e-bost hwn y defnyddiaf eich cyfeiriad, a Brevo sy’n ei anfon ar fy rhan.")} <a href="about.html#privacy">{bi("Privacy", "Preifatrwydd")}</a></p>'
                 f'<a class="f-more" href="whatsnew.html">{bi("See what’s new on the site", "Gweld beth sy’n newydd ar y wefan")} →</a></div>')
     return (f'<div class="follow follow-{where}"><p class="f-h">{bi("Keep up with the site", "Dilynwch y wefan")}</p>'
             f'<p class="f-sub">{bi("New history is added every week. See what has arrived, or follow the news feed in any feed reader.", "Mae hanes newydd yn cael ei ychwanegu bob wythnos. Gwelwch beth sydd wedi cyrraedd, neu dilynwch y ffrwd newyddion mewn unrhyw ddarllenydd ffrydiau.")}</p>'
@@ -490,7 +498,7 @@ def nav(active="", skip="#main", home=False):
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
             f'<ul class="nav-inline">{main}</ul>' +
             f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: pages you have read‖Eich taith: y tudalennau a ddarllenoch" aria-label="0 pages read: your journey‖Eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" pathLength="100" stroke-dasharray="0 100"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("read", "wedi’u darllen")}</span></a>'
-            f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}</button>'
+            f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span></button>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
             f'<button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</button></div></nav>'
             f'<div class="menu" id="menu" hidden><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
@@ -1266,7 +1274,7 @@ def visit_box(pl):
     rows += f'<div><dt>{bi("Entry", "Mynediad")}</dt><dd>{bi(ent_en, ent_cy)}</dd></div>'
     where = (f'{bi("Postcode", "Cod post")} <b>{e(pc)}</b> · ' if pc else "") + \
         (f'<a href="{directions_url(pl)}" target="_blank" rel="noopener">{bi("Directions", "Cyfarwyddiadau")} ↗</a> · '
-         f'<a href="map.html#lle-{pid}">{bi("On our map", "Ar ein map")} →</a>'
+         f'<a href="map.html#lle-{pid}">{bi("On this site’s map", "Ar fap y wefan hon")} →</a>'
          + (f' · <a href="visit.html?from=s:{pid}">{bi("Plan a day out from here", "Cynllunio diwrnod allan o’r fan hon")} →</a>' if pid not in VP.NOT_A_STOP else ""))
     rows += f'<div><dt>{bi("Getting there", "Cyrraedd")}</dt><dd>{where}</dd></div>'
     note = f'<p class="visit-note">{bi(*v["note"])}</p>' if v.get("note") else ""
@@ -1311,7 +1319,7 @@ def place_page(pl):
     near = sorted([x for x in D.PLACES if x["id"] != pid], key=lambda x: (x["lat"] - pl["lat"]) ** 2 + ((x["lon"] - pl["lon"]) * 0.61) ** 2)[:3]
     osm = f'https://www.openstreetmap.org/?mlat={pl["lat"]}&mlon={pl["lon"]}#map=14/{pl["lat"]}/{pl["lon"]}'
     meta = (f'<div class="person-meta"><span>{e(pl["year"])}</span> <span>{pl["lat"]:.3f}° N, {abs(pl["lon"]):.3f}° W</span> '
-            f'<a href="{osm}" target="_blank" rel="noopener">{bi("Open in a map", "Agor mewn map")} ↗</a> <a href="map.html#lle-{pid}">{bi("On our map", "Ar ein map")} →</a></div>')
+            f'<a href="{osm}" target="_blank" rel="noopener">{bi("Open in a map", "Agor mewn map")} ↗</a> <a href="map.html#lle-{pid}">{bi("On this site’s map", "Ar fap y wefan hon")} →</a></div>')
     rl = realm_links(f"place-{pid}.html") + saints_links(f"place-{pid}.html")
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
     coded = any(a.startswith(("## ", "> ", "|| ")) for a in long_en)
@@ -1423,8 +1431,8 @@ def quiz_sheet(era, n=10):
 # Welsh archives for pupils' own research (site audit, November 2026: sources beyond Wikipedia for the classroom).
 ARCHIVES = [
     ("https://biography.wales/", "https://bywgraffiadur.cymru/", "Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig",
-     "Free lives of thousands of Welsh people, written by historians, in English and Welsh. Our person pages link to it where it has an entry.",
-     "Bywgraffiadau rhad ac am ddim o filoedd o Gymry, gan haneswyr, yn Gymraeg ac yn Saesneg. Mae ein tudalennau pobl yn cysylltu ag ef lle mae ganddo gofnod."),
+     "Free lives of thousands of Welsh people, written by historians, in English and Welsh. The person pages on this site link to it where it has an entry.",
+     "Bywgraffiadau rhad ac am ddim o filoedd o Gymry, gan haneswyr, yn Gymraeg ac yn Saesneg. Mae tudalennau pobl y wefan hon yn cysylltu ag ef lle mae ganddo gofnod."),
     ("https://coflein.gov.uk/", "https://coflein.gov.uk/", "Coflein", "Coflein",
      "The national record of the historic places of Wales, from the Royal Commission, with plans, aerial photographs and surveys.",
      "Cofnod cenedlaethol lleoedd hanesyddol Cymru, gan y Comisiwn Brenhinol, gyda chynlluniau, awyrluniau ac arolygon."),
@@ -1469,7 +1477,7 @@ def teachers_page():
             + section(paras(intro_en, intro_cy), top=True)
             + section(TPK.packs_grid(), "Teacher packs, one for each age", "Pecynnau athrawon, un ar gyfer pob oes")
             + section(f'<div class="lessons">{blocks}</div>', "Lesson ideas", "Syniadau gwersi")
-            + section(f'<p>{bi("For pupils’ own research, these Welsh archives are free and written or checked by specialists. Our pages link to them where they have a record.", "Ar gyfer ymchwil y disgyblion eu hunain, mae’r archifau Cymreig hyn am ddim ac wedi’u hysgrifennu neu eu gwirio gan arbenigwyr. Mae ein tudalennau’n cysylltu â nhw lle mae ganddyn nhw gofnod.")}</p>{archives_list()}',
+            + section(f'<p>{bi("For pupils’ own research, these Welsh archives are free and written or checked by specialists. The pages on this site link to them where they have a record.", "Ar gyfer ymchwil y disgyblion eu hunain, mae’r archifau Cymreig hyn am ddim ac wedi’u hysgrifennu neu eu gwirio gan arbenigwyr. Mae tudalennau’r wefan hon yn cysylltu â nhw lle mae ganddyn nhw gofnod.")}</p>{archives_list()}',
                       "Welsh archives to research in", "Archifau Cymreig i ymchwilio ynddynt")
             + section(f'<p class="no-print"><button type="button" class="btn solid" data-print="1">{bi("Print the quiz sheets", "Argraffu’r taflenni cwis")}</button> '
                       f'<span class="muted">{bi("Prints in whichever language is selected. Answers are hidden until opened.", "Yn argraffu yn yr iaith a ddewiswyd. Mae’r atebion yn gudd nes eu hagor.")}</span></p>{sheets}', "Printable quiz sheets", "Taflenni cwis i’w hargraffu")
@@ -2614,9 +2622,9 @@ def texts_page():
     jump = ('<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#{g["id"]}">{bi(g["en"], g["cy"])}</a>' for g in main_groups)
             + f'<a class="chip" href="#every-poem">{bi("Every poem of the old books", "Pob cerdd o’r hen lyfrau")}</a>'
             + "".join(f'<a class="chip" href="#{g["id"]}">{bi(g["en"], g["cy"])}</a>' for g in later_groups) + '</nav>')
-    intro_en = ["Here are the early Welsh texts gathered on this site so far: the oldest words written in Welsh, the poems of the first poets, the great books that kept them, the tales, the triads, the histories, the laws and the letters of the princes. Each one opens its own page, or the page that tells its story. We began from Mary Jones’s index of 139 Welsh texts, and more are being added: the poets of the princes, the cywyddwyr, the lives of the saints and the law books.",
+    intro_en = ["Here are the early Welsh texts gathered on this site so far: the oldest words written in Welsh, the poems of the first poets, the great books that kept them, the tales, the triads, the histories, the laws and the letters of the princes. Each one opens its own page, or the page that tells its story. I began from Mary Jones’s index of 139 Welsh texts, and more are being added: the poets of the princes, the cywyddwyr, the lives of the saints and the law books.",
                 "Further down, every single poem in the Book of Aneirin, the Book of Taliesin, the Black Book of Carmarthen and the Red Book of Hergest is named one by one, in the order the modern editions print them, with every other text in the Red Book."]
-    intro_cy = ["Dyma’r testunau Cymraeg cynnar a gasglwyd ar y wefan hon hyd yma: y geiriau hynaf a ysgrifennwyd yn Gymraeg, cerddi’r beirdd cyntaf, y llyfrau mawr a’u cadwodd, y chwedlau, y trioedd, yr hanesion, y cyfreithiau a llythyrau’r tywysogion. Mae pob un yn agor ei dudalen ei hun, neu’r dudalen sy’n adrodd ei hanes. Dechreuon ni o fynegai Mary Jones o 139 o destunau Cymraeg, ac mae rhagor yn cael eu hychwanegu: Beirdd y Tywysogion, y cywyddwyr, bucheddau’r saint a’r llyfrau cyfraith.",
+    intro_cy = ["Dyma’r testunau Cymraeg cynnar a gasglwyd ar y wefan hon hyd yma: y geiriau hynaf a ysgrifennwyd yn Gymraeg, cerddi’r beirdd cyntaf, y llyfrau mawr a’u cadwodd, y chwedlau, y trioedd, yr hanesion, y cyfreithiau a llythyrau’r tywysogion. Mae pob un yn agor ei dudalen ei hun, neu’r dudalen sy’n adrodd ei hanes. Dechreuais o fynegai Mary Jones o 139 o destunau Cymraeg, ac mae rhagor yn cael eu hychwanegu: Beirdd y Tywysogion, y cywyddwyr, bucheddau’r saint a’r llyfrau cyfraith.",
                 "Yn is i lawr, enwir pob cerdd unigol yn Llyfr Aneirin, Llyfr Taliesin, Llyfr Du Caerfyrddin a Llyfr Coch Hergest fesul un, yn y drefn y mae’r golygiadau modern yn eu hargraffu, gyda phob testun arall yn y Llyfr Coch."]
     main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 600–1600", "tua 600–1600",
                  "The old Welsh texts", "Yr hen destunau Cymraeg",
@@ -2628,7 +2636,7 @@ def texts_page():
                       + f'<a class="btn" href="literature.html">{bi("The literature of Wales", "Llenyddiaeth Cymru")} →</a></p>', top=True)
             + groups_
             + f'<section class="tight" id="every-poem"><div class="wrap"><h2 class="sub-h">{bi("Every poem of the old books", "Pob cerdd o’r hen lyfrau")}</h2>'
-            + f'<p class="wt-intro">{bi("The titles in Welsh are the ones the poems are known by; the English beside them is our own. A title in a link opens the page that tells of the poem.", "Y teitlau Cymraeg yw’r rhai y mae’r cerddi’n cael eu hadnabod wrthynt. Mae teitl sy’n ddolen yn agor y dudalen sy’n sôn am y gerdd.")}</p>'
+            + f'<p class="wt-intro">{bi("The titles in Welsh are the ones the poems are known by; the English beside them is my own. A title in a link opens the page that tells of the poem.", "Y teitlau Cymraeg yw’r rhai y mae’r cerddi’n cael eu hadnabod wrthynt. Mae teitl sy’n ddolen yn agor y dudalen sy’n sôn am y gerdd.")}</p>'
             + books + '</div></section>'
             + later_
             + section(f'<div class="pager"><a class="btn" href="literature.html">← {bi("The literature of Wales", "Llenyddiaeth Cymru")}</a><a class="btn solid" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a></div>'))
@@ -4322,8 +4330,8 @@ def firsts_page():
     lede = (f'<p class="lede">{bi("For a country of three million people, Wales has given the world a remarkable list of firsts: the equals sign and the symbol π, the fuel cell, the microphone, the first steam locomotive, mail order, packet switching that carries the internet, and the spare wheel. Here they all are, in order, with the people who made them.", "I wlad o dair miliwn o bobl, mae Cymru wedi rhoi rhestr ryfeddol o bethau cyntaf i’r byd: yr hafalnod a’r symbol π, y gell danwydd, y meicroffon, y locomotif stêm cyntaf, archebu drwy’r post, newid pecynnau sy’n cario’r rhyngrwyd, a’r olwyn sbâr. Dyma nhw i gyd, yn eu trefn, gyda’r bobl a’u gwnaeth.")}</p>'
             f'<p class="firsts-count"><span><b>{nw}</b> {bi("world firsts and records", "o bethau cyntaf a recordiau byd")}</span><span><b>{nh}</b> {bi("firsts for Wales, and Welsh firsts abroad", "o bethau cyntaf i Gymru, a Chymry cyntaf dramor")}</span></p>'
             f'<p><a class="go" href="story-firsts.html">{bi("Read the long read: Wales did it first", "Darllen yr erthygl: Cymru oedd y cyntaf")} →</a> &nbsp; <a class="go" href="people.html?field=first">{bi("See them among all the famous Welsh people", "Eu gweld ymhlith holl enwogion Cymru")} →</a></p>')
-    note = bi("Some firsts are firsts for the world, some for Britain, and some are records. Where a claim rests on tradition, as with Madog, we say so. Tap any card to read the full story.",
-              "Mae rhai’n bethau cyntaf i’r byd, rhai i Brydain, a rhai’n recordiau. Lle mae honiad yn dibynnu ar draddodiad, fel gyda Madog, rydym yn dweud hynny. Tapiwch unrhyw gerdyn i ddarllen yr hanes llawn.")
+    note = bi("Some firsts are firsts for the world, some for Britain, and some are records. Where a claim rests on tradition, as with Madog, I say so. Tap any card to read the full story.",
+              "Mae rhai’n bethau cyntaf i’r byd, rhai i Brydain, a rhai’n recordiau. Lle mae honiad yn dibynnu ar draddodiad, fel gyda Madog, rwy’n dweud hynny. Tapiwch unrhyw gerdyn i ddarllen yr hanes llawn.")
     main = (hero("industrial", f'<a href="index.html">{SITE}</a> / <a href="people.html">{bi("People", "Pobl")}</a>', "book", "From c. 410 to today", "O tua 410 hyd heddiw",
                  "Welsh world firsts", "Cymru oedd y cyntaf", "The things Wales and the Welsh gave the world first, and the people who did them.",
                  "Y pethau a roddodd Cymru a’r Cymry i’r byd gyntaf, a’r bobl a’u gwnaeth.", art="terrace")
@@ -4848,7 +4856,7 @@ HERO_NAME = ""
 
 
 def fill(fragment, active="", skip="#chapters", home=False):
-    return (fragment.replace("__NAV__", nav(active, skip, home)).replace("__HERONAME__", HERO_NAME).replace("__FOOTER__", footer()).replace("__AGES__", AGES_HTML).replace("__MARQUEE__", MARQUEE).replace("__MARQUEE2__", MARQUEE2)
+    return (fragment.replace("__NAV__", nav(active, skip, home)).replace("__SEARCHFIELD__", search_field()).replace("__HERONAME__", HERO_NAME).replace("__FOOTER__", footer()).replace("__AGES__", AGES_HTML).replace("__MARQUEE__", MARQUEE).replace("__MARQUEE2__", MARQUEE2)
             .replace("__STORIES__", "".join(story_card(x, k == 0) for k, x in enumerate(home_stories())))
             .replace("__NSTORIES__", str(len(F.STORIES))).replace("__NPEOPLE__", str(len(D.PEOPLE))).replace("__NPLACES__", str(len(D.PLACES)))
             .replace("__NCASTLES_FMT__", f"{N_CASTLES:,}").replace("__NCASTLES__", str(N_CASTLES))
@@ -4886,7 +4894,7 @@ def app_page(path, title, desc, hero_html, section_file, active, skip):
 
 _tl_hero = (f'<header class="era-hero has-art" id="top" data-era="kings"><div class="hero-art">{A.scene("arches", COL["kings"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a></p>'
             '<p class="span" data-cy="230,000 CC – heddiw">230,000 BC – today</p>'
-            '<h1 data-cy="Llinell amser">Timeline</h1><p class="lede" data-cy="Holl hanes Cymru mewn dyddiadau. Sgroliwch drwy’r oesoedd neu dewiswch un.">The whole history of Wales in dates. Scroll through the ages, or pick one.</p></div></header>')
+            '<h1 data-cy="Llinell amser">Timeline</h1><p class="lede" data-cy="Holl hanes Cymru mewn dyddiadau. Sgroliwch drwy’r oesoedd neu dewiswch un.">The whole history of Wales in dates. Scroll through the ages, or pick one.</p>__SEARCHFIELD__</div></header>')
 tl_fragment = app_page("timeline.html", "Timeline · History of Wales", "Every date in the history of Wales, from 230,000 BC to today, in English and Cymraeg.", _tl_hero, "timeline_section.html", "timeline.html", "#timeline")
 # "See it on the map" on the timeline opens a small map over the page, so the reader keeps their place (site audit, November 2026).
 TL_MAP = (f'<dialog class="tl-map" id="tl-map" aria-labelledby="tlm-h"><div class="tlm-in">'
@@ -4904,7 +4912,7 @@ _pp_hero = (f'<header class="era-hero has-art" id="top" data-era="industrial"><d
             '<p class="span" data-cy="O tua 31,000 CC hyd heddiw">From c. 31,000 BC to today</p>'
             '<h1 data-cy="Y rhai a luniodd Gymru">The people who shaped Wales</h1>'
             f'<p class="lede"><span class="l-en" lang="en">{len(D.PEOPLE)} people from every age: kings and princes, poets, saints, scientists, inventors, explorers, singers, actors, sporting heroes and reformers. Each one has a page of their own and a link you can share.</span>'
-            f'<span class="l-cy" lang="cy">{len(D.PEOPLE)} o bobl o bob oes: brenhinoedd a thywysogion, beirdd, seintiau, gwyddonwyr, dyfeiswyr, fforwyr, cantorion, actorion, arwyr y campau a diwygwyr. Mae gan bob un ei dudalen ei hun a dolen y gallwch ei rhannu.</span></p></div></header>')
+            f'<span class="l-cy" lang="cy">{len(D.PEOPLE)} o bobl o bob oes: brenhinoedd a thywysogion, beirdd, seintiau, gwyddonwyr, dyfeiswyr, fforwyr, cantorion, actorion, arwyr y campau a diwygwyr. Mae gan bob un ei dudalen ei hun a dolen y gallwch ei rhannu.</span></p>__SEARCHFIELD__</div></header>')
 people_fragment = app_page("people.html", "Famous Welsh people · History of Wales", f"{len(D.PEOPLE)} famous Welsh people from every age of Welsh history: kings, princes, poets, saints, scientists, inventors, singers and sporting heroes, each with their own page.",
                            _pp_hero, "people_section.html", "people.html", "#people")
 _mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medieval"><div class="hero-art">{A.scene("castle", COL["medieval"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a></p>'
@@ -4913,7 +4921,7 @@ _mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medie
             # phones show only the first sentence (.lede-rest is hidden there), so the town search is reached sooner (site audit, November 2026)
             f'<p class="lede"><span class="l-en" lang="en">{len(D.PLACES)} historic places on one map of Wales.<span class="lede-rest"> Choose a pin to read the story behind the place, switch to Kingdoms to watch the map of Wales change, or type your town to find the history near you.</span></span>'
             f'<span class="l-cy" lang="cy">{len(D.PLACES)} o leoedd hanesyddol ar un map o Gymru.<span class="lede-rest"> Dewiswch bin i ddarllen y stori y tu ôl i’r lle, newidiwch i’r teyrnasoedd i weld map Cymru’n newid, neu teipiwch eich tref i ganfod yr hanes yn eich ymyl.</span></span></p>'
-            '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a></p></div></header>')
+            '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a></p>__SEARCHFIELD__</div></header>')
 map_fragment = app_page("map.html", "Map of Wales · History of Wales", f"An interactive map of Welsh history: {len(D.PLACES)} historic places with their stories, the kingdoms of Wales through time, and the history near you.",
                         _mp_hero, "map_section.html", "map.html", "#map")
 
@@ -5177,10 +5185,10 @@ def castles_page():
 
     intro_en = ["Wales is often called the castle capital of the world. More than six hundred castles were raised here in the Middle Ages, more for its size than in any other country in Europe.",
                 "Some were built to conquer Wales. Many were built by the Welsh to defend it: the princes of Gwynedd, Powys and Deheubarth raised stone castles in their own style, with D-shaped and round towers, on crags that guard the passes into their lands.",
-                "This map shows every castle site we could find in the records, from the great fortresses of Edward I to grassy mounds in a field. Tap a dot to see who built it."]
+                "This map shows every castle site I could find in the records, from the great fortresses of Edward I to grassy mounds in a field. Tap a dot to see who built it."]
     intro_cy = ["Gelwir Cymru’n aml yn brifddinas cestyll y byd. Codwyd mwy na chwe chant o gestyll yma yn yr Oesoedd Canol, mwy am ei maint nag mewn unrhyw wlad arall yn Ewrop.",
                 "Codwyd rhai i goncro Cymru. Codwyd llawer gan y Cymry i’w hamddiffyn: cododd tywysogion Gwynedd, Powys a Deheubarth gestyll carreg yn eu dull eu hunain, gyda thyrau siâp D a thyrau crwn, ar greigiau sy’n gwarchod y bylchau i mewn i’w tiroedd.",
-                "Mae’r map hwn yn dangos pob safle castell y gallem ei ganfod yn y cofnodion, o gaerau mawr Edward I i dwmpathau glaswelltog mewn cae. Tapiwch ddot i weld pwy a’i cododd."]
+                "Mae’r map hwn yn dangos pob safle castell y gallwn ei ganfod yn y cofnodion, o gaerau mawr Edward I i dwmpathau glaswelltog mewn cae. Tapiwch ddot i weld pwy a’i cododd."]
     note = bi("Castle sites come from Wikidata, which draws on the Cadw and Coflein records of Wales (free CC0 data). Builders and stories are written for this site. Some early dates are approximate. Photographs are from Wikimedia Commons; each is credited beside it. Relief from open elevation data (Mapzen Terrarium).",
               "Daw’r safleoedd cestyll o Wikidata, sy’n tynnu ar gofnodion Cadw a Coflein (data rhydd CC0). Ysgrifennwyd yr adeiladwyr a’r straeon ar gyfer y wefan hon. Mae rhai dyddiadau cynnar yn fras. Daw’r ffotograffau o Wikimedia Commons; mae cydnabyddiaeth wrth bob un. Tirwedd o ddata uchder agored (Mapzen Terrarium).")
     main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "castle", f"{n_all} castle sites", f"{n_all} o safleoedd cestyll", "The castles of Wales", "Cestyll Cymru",
