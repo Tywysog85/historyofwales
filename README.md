@@ -72,6 +72,8 @@ python3 -m http.server -d _site 8000   # then open http://localhost:8000
 
 Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages and to Cloudflare Pages. Since 16 November 2026 the address points to Cloudflare (see SKILLS.md, "Cloudflare Pages").
 
+GitHub Actions emails are switched off in Ifan's settings. Only three real problems reach him, as a GitHub issue assigned to him (`tools/tell_ifan.sh`): the website did not go live, a page is missing from the live site, or the weekly email did not go out. Every other workflow always ends as passed (see SKILLS.md, "Emails from GitHub: only real problems").
+
 The site's address is set by `SITE_URL` in the workflow and by `src/static/CNAME`. Changes are made on a branch and published by merging a pull request into `main`.
 
 ## Visitor statistics
