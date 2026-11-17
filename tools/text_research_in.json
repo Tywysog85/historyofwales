@@ -5,63 +5,27 @@
  "page_chars": 60000,
  "items": [
   {
-   "key": "h-b22012515_0001",
+   "key": "w-jme-1",
    "raw": [
-    "https://archive.org/download/b22012515_0001/b22012515_0001_djvu.txt"
+    "https://cy.wikisource.org/w/index.php?title=Mabinogion_J_M_Edwards_Cyf_1_(testun_cyfansawdd)&action=render"
    ]
   },
   {
-   "key": "h-b22012515_0002",
+   "key": "w-jme-2",
    "raw": [
-    "https://archive.org/download/b22012515_0002/b22012515_0002_djvu.txt"
+    "https://cy.wikisource.org/w/index.php?title=Mabinogion_J_M_Edwards_Cyf_2_(testun_cyfansawdd)&action=render"
    ]
   },
   {
-   "key": "h-b22012515_0003",
+   "key": "w-jme-1i",
    "raw": [
-    "https://archive.org/download/b22012515_0003/b22012515_0003_djvu.txt"
+    "https://cy.wikisource.org/w/index.php?title=Mabinogion_J_M_Edwards_Cyf_1&action=render"
    ]
   },
   {
-   "key": "h-b22012515_0006",
+   "key": "w-jme-2i",
    "raw": [
-    "https://archive.org/download/b22012515_0006/b22012515_0006_djvu.txt"
-   ]
-  },
-  {
-   "key": "h-b22012515_0007",
-   "raw": [
-    "https://archive.org/download/b22012515_0007/b22012515_0007_djvu.txt"
-   ]
-  },
-  {
-   "key": "h-mabinogionfroml00mabigoog",
-   "raw": [
-    "https://archive.org/download/mabinogionfroml00mabigoog/mabinogionfroml00mabigoog_djvu.txt"
-   ]
-  },
-  {
-   "key": "h-mabinogionfroml02mabigoog",
-   "raw": [
-    "https://archive.org/download/mabinogionfroml02mabigoog/mabinogionfroml02mabigoog_djvu.txt"
-   ]
-  },
-  {
-   "key": "h-mabinogionfroml04mabigoog",
-   "raw": [
-    "https://archive.org/download/mabinogionfroml04mabigoog/mabinogionfroml04mabigoog_djvu.txt"
-   ]
-  },
-  {
-   "key": "h-mabinogionfromll00unse_0",
-   "raw": [
-    "https://archive.org/download/mabinogionfromll00unse_0/mabinogionfromll00unse_0_djvu.txt"
-   ]
-  },
-  {
-   "key": "h-b22012515_0009",
-   "raw": [
-    "https://archive.org/download/b22012515_0009/b22012515_0009_djvu.txt"
+    "https://cy.wikisource.org/w/index.php?title=Mabinogion_J_M_Edwards_Cyf_2&action=render"
    ]
   }
  ]
