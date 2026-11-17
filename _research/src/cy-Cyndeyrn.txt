@@ -1,0 +1,6 @@
+=== SOURCE: https://bywgraffiadur.cymru/article/c1-CYND-EYR-0518 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://doi.org/10.1093/ref:odnb/15426 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/
