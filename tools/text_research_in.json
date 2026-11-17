@@ -96,6 +96,72 @@
     "https://coflein.gov.uk/en/site/307593",
     "https://www.greatormemines.info/"
    ]
+  },
+  {
+   "key": "o-commodities",
+   "urls": [
+    "https://commoditiesofempire.org.uk/research/research-journeys/copper-ore-an-unlikely-global-commodity/"
+   ]
+  },
+  {
+   "key": "o-token",
+   "urls": [
+    "https://museum.wales/collections/online/object/9d3a9a72-5d76-3914-b672-13522c1ff8f6/18th-century-token-Parys-Mine-Company-penny/"
+   ]
+  },
+  {
+   "key": "o-worldcopper",
+   "urls": [],
+   "raw": [
+    "https://researchonline.ljmu.ac.uk/id/eprint/9526/1/World%20of%20Copper%20REVISION%202.pdf"
+   ]
+  },
+  {
+   "key": "o-chains",
+   "urls": [],
+   "raw": [
+    "https://museum.wales/media/61131/Everywhere-in-Chains--Wales-and-Slavery--eBook--English.pdf"
+   ]
+  },
+  {
+   "key": "o-archives",
+   "urls": [
+    "https://archives.wales/2020/08/23/1585/"
+   ]
+  },
+  {
+   "key": "o-cadw",
+   "urls": [],
+   "raw": [
+    "https://cadw.gov.wales/sites/default/files/2019-05/Hafod%20and%20the%20Lower%20Swansea%20Valley-%20Understanding%20Urban%20Character_0.pdf"
+   ]
+  },
+  {
+   "key": "o-hhv",
+   "urls": [
+    "https://biography.wales/article/s-VIVI-HUS-1821",
+    "https://biography.wales/article/s-PRIC-TRE-1784",
+    "https://biography.wales/article/s1-VIVI-JOH-1785"
+   ]
+  },
+  {
+   "key": "o-burton",
+   "urls": [
+    "https://libguides.swansea.ac.uk/RichardBurtonArchives/Environment"
+   ]
+  },
+  {
+   "key": "o-swanuni",
+   "urls": [
+    "https://www.swansea.ac.uk/research/research-highlights/culture-communication-heritage/welsh-copper/"
+   ]
+  },
+  {
+   "key": "o-cadwgreen",
+   "urls": [],
+   "raw": [
+    "https://cadw.gov.wales/sites/default/files/2022-02/Industrial%20Heritage%20-%20Greenfield%20valley%20resource%20-%20English.pdf"
+   ]
   }
  ]
 }
