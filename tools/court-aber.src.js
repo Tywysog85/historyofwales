@@ -106,7 +106,7 @@ function floor(x, z, ground) {
   // the look-out: its platform, and the stair up its east side
   const mt = level(MD.x, MD.z) + M_H;
   if (Math.abs(x - TW.x) < 1.8 && Math.abs(z - TW.z) < 1.8) return mt + TW.up + .1;
-  if (x > TW.x + 1.65 && x < TW.x + 2.55 && z > TW.z - 1.8 && z < TW.z + 1.9) return mt + TW.up * Math.min(1, Math.max(0, (TW.z + 1.6 - z) / 3.2));
+  if (x > TW.x + 1.65 && x < TW.x + 2.55 && z > TW.z - 1.8 && z < TW.z + 2.1) return mt + TW.up * Math.min(1, Math.max(0, (TW.z + 1.9 - z) / 3.4));
   return y;
 }
 function blocked(x, z) {
@@ -236,10 +236,17 @@ function build(K) {
     const gaps = []; if (z1 === 46 && z2 === 46) gaps.push([Math.abs(3 - x1), 4.2]); if (x1 === -24 && x2 === -24) gaps.push([Math.abs(-2 - z1), 3]);
     if (z1 === -12 && z2 === -12) gaps.push([Math.abs(26 - x1), 3]);
     gaps.sort((a, b) => a[0] - b[0]); let at = 0, ux = (x2 - x1) / L, uz = (z2 - z1) / L;
-    const seg = (a, b) => { for (let d = a; d < b - .1; d += 3) { const e = Math.min(b, d + 3), sx = x1 + ux * d, sz = z1 + uz * d, ex = x1 + ux * e, ez = z1 + uz * e; wallSeg(sx, sz, ex, ez, 1.15, .1, wattle, Math.min(G(sx, sz), G(ex, ez)) - .15); } };
-    gaps.forEach(([c, w]) => { seg(at, c - w / 2); at = c + w / 2; }); seg(at, L);
+    // short hurdles, each standing on the ground under it and sunk well into it, so the fence runs on unbroken over the
+    // ditch by the mound (Ifan: the fence was broken chunks of different heights); a stake at every joint
+    const seg = (a, b) => { for (let d = a; d < b - .1; d += 1.5) { const e = Math.min(b, d + 1.5), sx = x1 + ux * d, sz = z1 + uz * d, ex = x1 + ux * e, ez = z1 + uz * e;
+      const hs = [0, .25, .5, .75, 1].map((f) => G(sx + (ex - sx) * f, sz + (ez - sz) * f)), lo = Math.min(...hs) - .6, top = (hs[0] + hs[4]) / 2 + 1.15;
+      wallSeg(sx, sz, ex, ez, Math.max(top, Math.max(...hs) + .9) - lo, .1, wattle, lo);
+      block(.09, 1.5, .09, M.oak, sx, Math.max(hs[0] + 1.25, top) - .75 + .05, sz); } };
+    gaps.forEach(([c, w]) => { seg(at, c - w / 2); at = c + w / 2;
+      // a stout gatepost either side of every way in, so an opening reads as a gate and not a gap
+      [c - w / 2 - .1, c + w / 2 + .1].forEach((d) => { const x = x1 + ux * d, z = z1 + uz * d; block(.3, 2.6, .3, M.oak, x, G(x, z) + 1.1, z); posts.push([x, z, .2]); }); });
+    seg(at, L);
   }
-  [[1, 46], [5, 46]].forEach(([x, z]) => { block(.3, 2.6, .3, M.oak, x - .1, G(x, z) + 1.2, z); posts.push([x - .1, z, .2]); });
   // the kitchen: a stone building of its own, away from the hall for fear of fire
   const kit = (cx, cz, w, d, h, mat, roofMat, ry, door) => {
     const gy = G(cx, cz) - .05, c = Math.cos(ry), s = Math.sin(ry), P = (a, b) => [cx + a * c + b * s, cz - a * s + b * c];
@@ -273,9 +280,16 @@ function build(K) {
     const tx = TW.x, tz = TW.z;
     [[-1.6, -1.6], [1.6, -1.6], [-1.6, 1.6], [1.6, 1.6]].forEach(([a, b]) => { block(.32, 5.9, .32, M.oak, tx + a, mt + 2.8, tz + b); posts.push([tx + a, tz + b, .25]); });
     block(3.9, .2, 3.9, M.boards, tx, mt + 4.6, tz);
-    [[0, -1.8, 3.6, .12], [0, 1.8, 3.6, .12], [-1.8, 0, .12, 3.6], [1.8, 0, .12, 3.6]].forEach(([a, b, w, d]) => block(w, 1.1, d, M.boards, tx + a, mt + 5.25, tz + b));
-    for (let i = 0; i < 9; i++) { const st = block(.9, .1, .36, M.oak, tx + 2.1, mt + TW.up * i / 8 - .05, tz + 1.6 - i * .4, 0); st.castShadow = false; }
-    [-1, 1].forEach((s2) => { const sr = block(.08, .08, 4.6, M.oak, tx + 2.1 + s2 * .45, mt + TW.up / 2 + .9, tz, 0); sr.rotation.x = Math.atan2(TW.up, 3.2); });
+    // the parapet, open on the east side at the head of the stair
+    [[0, -1.8, 3.6, .12], [0, 1.8, 3.6, .12], [-1.8, 0, .12, 3.6], [1.8, .35, .12, 2.9]].forEach(([a, b, w, d]) => block(w, 1.1, d, M.boards, tx + a, mt + 5.25, tz + b));
+    // the stair up the east side (Ifan: the steps must join the platform and the ground): two strings from the ground
+    // to the platform's edge, the treads set between them, the top tread level with the platform, and a hand rail
+    { const z0 = tz + 1.9, z1 = tz - 1.5, run = z0 - z1, up = TW.up, L = Math.hypot(run, up), ang = Math.atan2(up, run), x0 = tx + 2.1;
+      [-1, 1].forEach((s2) => { const sr = block(.08, .26, L + .3, M.oak, x0 + s2 * .47, mt + up / 2 - .08, (z0 + z1) / 2, 0); sr.rotation.x = ang; });
+      for (let i = 1; i <= 9; i++) { const f = i / 9, st = block(.86, .07, .34, M.oak, x0, mt + up * f - .035, z0 - run * f, 0); st.castShadow = false; }
+      block(.9, .07, .7, M.boards, x0, mt + up - .035, tz - 1.45);   // the landing, onto the platform
+      const hr = block(.07, .07, L, M.oak, x0 + .5, mt + up / 2 + .95, (z0 + z1) / 2, 0); hr.rotation.x = ang;
+      [[z0 - .1, 0], [z1 + .05, up]].forEach(([z, y]) => block(.08, 1.0, .08, M.oak, x0 + .5, mt + y + .45, z)); }
     // a banner of Gwynedd on the tower
     const fx = tx + 1.6, fz = tz + 1.6, pole = cyl(.05, .05, 4, M.oak, fx, mt + 7.4, fz, 6);
     const flag = new THREE.Mesh(new THREE.PlaneGeometry(1.6, 1.1, 8, 1), new THREE.MeshStandardMaterial({ color: 0xa8231c, roughness: .9, side: THREE.DoubleSide }));
@@ -312,11 +326,15 @@ function build(K) {
 
   // ----- the mill on the river, below the road -----
   {
-    const mz = 18, mx = riverAt(mz) - 9, gy = G(mx, mz);
-    wallLine(mx - 3, mz - 2.5, mx + 3, mz - 2.5, 3, .5, M.stone, [], gy - .2); wallLine(mx - 3, mz + 2.5, mx + 3, mz + 2.5, 3, .5, M.stone, [[3, 1.2]], gy - .2, 2.1);
-    wallLine(mx - 3, mz - 2.5, mx - 3, mz + 2.5, 3, .5, M.stone, [], gy - .2); wallLine(mx + 3, mz - 2.5, mx + 3, mz + 2.5, 3, .5, M.stone, [], gy - .2);
+    // the mill stands on the river's edge and its wheel turns in the water (Ifan: the wheel was on the grass)
+    const mz = 18, rx = riverAt(mz), mx = rx - 7.4, gy = G(mx, mz), wy = Math.max(SEA + .05, shape(rx, mz) + .9);
+    const fy = Math.min(G(mx - 3, mz - 2.5), G(mx + 3, mz - 2.5), G(mx - 3, mz + 2.5), G(mx + 3, mz + 2.5), wy) - .4, wh = gy + 2.8 - fy;
+    wallLine(mx - 3, mz - 2.5, mx + 3, mz - 2.5, wh, .5, M.stone, [], fy); wallLine(mx - 3, mz + 2.5, mx + 3, mz + 2.5, wh, .5, M.stone, [[3, 1.2]], fy, gy + 2.1 - fy);
+    wallLine(mx - 3, mz - 2.5, mx - 3, mz + 2.5, wh, .5, M.stone, [], fy); wallLine(mx + 3, mz - 2.5, mx + 3, mz + 2.5, wh, .5, M.stone, [], fy);
     roof(mx, mz, 6.5, 5.5, gy + 2.8, 2.4, M.thatch, 0, .4, M.stone, .5);
-    const wheel = new THREE.Group(); wheel.position.set(mx + 4.2, gy - .3, mz); scene.add(wheel);
+    const wx = rx - 3.1, wyc = wy + 1.45;
+    { const ax = cyl(.13, .13, wx - (mx + 3) + .3, M.oak, (wx + mx + 3) / 2, wyc, mz, 8); ax.rotation.z = Math.PI / 2; }
+    const wheel = new THREE.Group(); wheel.position.set(wx, wyc, mz); scene.add(wheel);
     const rim = new THREE.Mesh(new THREE.TorusGeometry(1.9, .12, 6, 24), M.oak); rim.rotation.y = Math.PI / 2; wheel.add(rim);
     for (let i = 0; i < 12; i++) { const p = new THREE.Mesh(new THREE.BoxGeometry(.7, .1, .45), M.wood); const a = i / 12 * Math.PI * 2; p.position.set(0, Math.sin(a) * 1.9, Math.cos(a) * 1.9); p.rotation.x = -a; wheel.add(p); }
     for (let i = 0; i < 4; i++) { const sp = new THREE.Mesh(new THREE.BoxGeometry(.08, 3.8, .1), M.oak); sp.rotation.x = i * Math.PI / 4; wheel.add(sp); }
