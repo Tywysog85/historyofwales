@@ -696,3 +696,45 @@ CITES["g03-cadw-stclears-townhall"] = dict(short=("Cadw: The Town Hall, St Clear
     note=("On the roadside opposite the church lychgate; converted into a Town Hall in 1848 from the Cross storehouse, presumably a marine warehouse; its painted plaque, with a crest inscribed ‘1848. Town Hall’, shows a wild boar, the ‘Twrch Trwyth’ of the Mabinogion, with the inscription of the Corporation of St Clears; listed Grade II.",
           "Ar ochr y ffordd gyferbyn â chlwyd mynwent yr eglwys; troswyd yn Neuadd y Dref yn 1848 o storfa’r Groes, warws morol yn ôl pob tebyg; mae ei phlac wedi’i baentio, a’i gopa’n dwyn ‘1848. Town Hall’, yn dangos baedd gwyllt, ‘Twrch Trwyth’ y Mabinogion, gydag arysgrif Corfforaeth Sanclêr; rhestredig Gradd II."),
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25481", lang="en")
+
+# Llanybydder
+CITES["g03-nmw-fair-1994"] = dict(short=("Amgueddfa Cymru", "Amgueddfa Cymru"), t="Llanybyther horse fair on the last Thursday of each month is still one of the biggest in the country",
+    by=("David Hurn (photographer), 1994; Amgueddfa Cymru – Museum Wales, NMW A 55903", "David Hurn (ffotograffydd), 1994; Amgueddfa Cymru, NMW A 55903"),
+    note=("A photograph of 1994 by David Hurn, given to Museum Wales in 2017, whose title records that the Llanybydder horse fair, held on the last Thursday of each month, is still one of the biggest in the country.",
+          "Ffotograff o 1994 gan David Hurn, a roddwyd i Amgueddfa Cymru yn 2017, y mae ei deitl yn cofnodi bod ffair geffylau Llanybydder, a gynhelir ar ddydd Iau olaf pob mis, yn dal yn un o’r mwyaf yn y wlad."),
+    url="https://museum.wales/collections/online/object/1e01adaf-b5a7-3caa-93d6-5d63bec79703", lang="en")
+CITES["g03-nmw-sales-1976"] = dict(short=("Amgueddfa Cymru", "Amgueddfa Cymru"), t="Farmers at the Llanybyther Horse Sales. Llanybyther, Wales",
+    by=("David Hurn (photographer), 1976; Amgueddfa Cymru – Museum Wales, NMW A 55852", "David Hurn (ffotograffydd), 1976; Amgueddfa Cymru, NMW A 55852"),
+    note=("A photograph of 1976 by David Hurn of farmers at the Llanybydder horse sales, given to Museum Wales in 2017.",
+          "Ffotograff o 1976 gan David Hurn o ffermwyr yn sêl geffylau Llanybydder, a roddwyd i Amgueddfa Cymru yn 2017."),
+    url="https://museum.wales/collections/online/object/283b48d7-294b-3607-a37a-f81e75f32784", lang="en")
+CITES["g03-coflein-llanybydder-station"] = dict(short=("Coflein", "Coflein"), t="Llanybyther Railway Station, Llanybydder (NPRN 34727)",
+    by=("B. A. Malaws, RCAHMW, 2010", "B. A. Malaws, CBHC, 2010"),
+    note=("Wayside station on the former Manchester and Milford Railway between Pencader Junction and Aberystwyth; this section of line and the station opened in 1866; the station closed in 1965, though the line stayed open for milk traffic until 1973; the main station building and goods shed survive in other uses.",
+          "Gorsaf ar ochr y ffordd ar hen Reilffordd Manceinion ac Aberdaugleddau rhwng Cyffordd Pencader ac Aberystwyth; agorodd y rhan hon o’r lein a’r orsaf yn 1866; caeodd yr orsaf yn 1965, er i’r lein aros ar agor i drafnidiaeth laeth hyd 1973; mae prif adeilad yr orsaf a’r sied nwyddau wedi goroesi at ddefnydd arall."),
+    url="https://coflein.gov.uk/en/site/34727", lang="en")
+CITES["g03-coflein-mmr"] = dict(short=("Coflein", "Coflein"), t="Manchester and Milford Railway; Aberystwyth to Pencader (NPRN 91660)",
+    by=("B. A. Malaws, RCAHMW, 2010", "B. A. Malaws, CBHC, 2010"),
+    note=("The southern section of the Manchester and Milford Railway opened throughout on 12 August 1867 from Pencader Junction to Aberystwyth; it closed in stages between 1964 and 1973.",
+          "Agorodd rhan ddeheuol Rheilffordd Manceinion ac Aberdaugleddau yr holl ffordd ar 12 Awst 1867 o Gyffordd Pencader i Aberystwyth; caeodd fesul cam rhwng 1964 a 1973."),
+    url="https://coflein.gov.uk/en/site/91660", lang="en")
+CITES["g03-coflein-highmead"] = dict(short=("Coflein", "Coflein"), t="Highmead; Highmead Foundation (NPRN 108180)",
+    by=("RCAHMW, Coflein", "CBHC, Coflein"),
+    note=("A large two- to three-storey country mansion in Cardiganshire with a symmetrical four-gabled front and central balcony, and an organ hall with twin hexagonal towers; later a residential home and the Highmead Foundation.",
+          "Plasty gwledig mawr deulawr i dridrawr yn Sir Aberteifi gyda ffasâd cymesur o bedwar talcen a balconi canolog, a neuadd organ gyda dau dŵr hecsagonol; wedyn yn gartref preswyl ac yn Sefydliad Highmead."),
+    url="https://coflein.gov.uk/en/site/108180", lang="en")
+CITES["g03-dwb-dewidywyll"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"), t="JONES, DAVID (1803–1868), ballad-writer and strolling ballad-singer",
+    by=("R. T. Jenkins, Dictionary of Welsh Biography, 1959", "R. T. Jenkins, Y Bywgraffiadur Cymreig, 1959"),
+    note=("Born in 1803 on the estate of Dolau Bach, Llanybydder, son of David Jones, carpenter; blinded by accident, and hence known as ‘Dewi Dywyll’ (‘Blind Davy’), also ‘Dewi Medi’; a very well-known singer throughout Wales; died at Lampeter in 1868; seventy of his ballads survive.",
+          "Ganed yn 1803 ar ystad Dolau Bach, Llanybydder, yn fab i David Jones, saer; collodd ei olwg drwy ddamwain, ac felly’i gelwid yn ‘Dewi Dywyll’, a hefyd yn ‘Dewi Medi’; canwr adnabyddus iawn drwy Gymru; bu farw yn Llanbedr Pont Steffan yn 1868; mae saith deg o’i faledi ar gael."),
+    url="https://biography.wales/article/s-JONE-DAV-1803", lang="en")
+CITES["g03-dwb-gwenogvryn"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"), t="EVANS, JOHN GWENOGVRYN (1852–1930), palaeographer",
+    by=("Evan David Jones, Dictionary of Welsh Biography, 1959", "Evan David Jones, Y Bywgraffiadur Cymreig, 1959"),
+    note=("Born at Ffynnon-felfed, Llanybydder, 20 March 1852; the family moved to Llanwenog, whose name he took as his second name; inspired by John Rhys’s lectures at Oxford, he transcribed the Red Book of Hergest and published a series of ‘diplomatic’ editions of the medieval Welsh texts, among them the Mabinogion from the Red Book, the Black Book of Carmarthen, the Book of Aneirin and the Book of Taliesin.",
+          "Ganed yn Ffynnon-felfed, Llanybydder, 20 Mawrth 1852; symudodd y teulu i Lanwenog, a chymerodd enw’r plwyf hwnnw’n ail enw iddo; wedi’i ysbrydoli gan ddarlithiau John Rhys yn Rhydychen, trawsgrifiodd Lyfr Coch Hergest a chyhoeddi cyfres o argraffiadau ‘diplomatig’ o’r testunau Cymraeg canoloesol, yn eu plith y Mabinogion o’r Llyfr Coch, Llyfr Du Caerfyrddin, Llyfr Aneirin a Llyfr Taliesin."),
+    url="https://biography.wales/article/s-EVAN-GWE-1852", lang="en")
+CITES["g03-blb-llanybydder"] = dict(short=("British Listed Buildings", "British Listed Buildings"), t="Listed Buildings in Llanybydder, Carmarthenshire",
+    by=("British Listed Buildings, from Cadw listing data", "British Listed Buildings, o ddata rhestru Cadw"),
+    note=("The list includes Pont Llanybydder, carrying the B4337 across the River Teifi just west of the town, and the Church of St Peter, in a walled churchyard on the west side of the town beside the cattle market.",
+          "Mae’r rhestr yn cynnwys Pont Llanybydder, sy’n cario’r B4337 dros afon Teifi ychydig i’r gorllewin o’r dref, ac Eglwys San Pedr, mewn mynwent â mur o’i hamgylch ar ochr orllewinol y dref ger y mart."),
+    url="https://britishlistedbuildings.co.uk/wales/llanybydder-carmarthenshire", lang="en")

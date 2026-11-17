@@ -146,3 +146,52 @@ CITES["g21-bbc-northregion"] = dict(short=("BBC Sport", "BBC Sport"), t="WRU con
     note=("The WRU chief executive Roger Lewis said the union was working with north Wales to see if it could set up a development region there, as a fifth Welsh rugby region.",
           "Dywedodd prif weithredwr Undeb Rygbi Cymru, Roger Lewis, fod yr undeb yn gweithio gyda gogledd Cymru i weld a ellid sefydlu rhanbarth datblygu yno, yn bumed rhanbarth rygbi Cymru."),
     url="https://news.bbc.co.uk/sport2/hi/rugby_union/welsh/7562575.stm", lang="en")
+
+# ---- Tinopolis (second round)
+CITES["g21-wo-nicknames"] = dict(short=("WalesOnline", "WalesOnline"), t="The real meanings behind the Welsh nicknames we all use",
+    by=("Christie Bannon, WalesOnline", "Christie Bannon, WalesOnline"),
+    note=("Lyn John of Llanelli Community Heritage gives three ideas for why Llanelli people are called Turks: a Turkish ship that could not be worked at Swansea during a 1920s dock dispute and went to Llanelli instead; the tinplate roller men who wrapped towels round their heads against the sweat, like turbans; and the 4th Welch, many of them Llanelli men, who fought the Turkish army in the Middle East in the First World War.",
+          "Mae Lyn John o Dreftadaeth Gymunedol Llanelli yn rhoi tri syniad pam y gelwir pobl Llanelli yn Turks: llong o Dwrci na ellid ei gweithio yn Abertawe yn ystod anghydfod yn y dociau yn y 1920au ac a aeth i Lanelli yn lle hynny; y rholwyr tunplat a lapiai dywelion am eu pennau rhag y chwys, fel tyrbanau; a’r 4ydd Gatrawd Gymreig, llawer ohonynt o Lanelli, a ymladdodd yn erbyn byddin Twrci yn y Dwyrain Canol yn y Rhyfel Byd Cyntaf."),
+    url="https://www.walesonline.co.uk/lifestyle/fun-stuff/real-meanings-behind-welsh-nicknames-15481156", lang="en")
+CITES["g21-pcw-cockerel"] = dict(short=("People’s Collection Wales", "Casgliad y Werin Cymru"), t="Hand painted cockerel plate and dish, South Wales Pottery, Llanelli, early 20th century (item 9272)",
+    by=("People’s Collection Wales", "Casgliad y Werin Cymru"),
+    note=("A hand-painted cockerel plate and bowl from the South Wales Pottery, Llanelli, said to be the work of Sarah Jane Roberts (1859–1935), ‘Aunty Sal’; the cockerels always face left on a teardrop of ground, with sponge-decorated borders.",
+          "Plât a phowlen â cheiliog wedi’i baentio â llaw o Grochendy De Cymru, Llanelli, a ddywedir eu bod yn waith Sarah Jane Roberts (1859–1935), ‘Anti Sal’; mae’r ceiliogod bob amser yn wynebu i’r chwith ar ddeigryn o dir, gydag ymylon wedi’u haddurno â sbwng."),
+    url="https://www.peoplescollection.wales/items/9272", lang="en")
+CITES["g21-pcw-cockhen"] = dict(short=("People’s Collection Wales", "Casgliad y Werin Cymru"), t="Spill jug with cock and hen pattern, painted at Samuel Shufflebotham’s factory, Llanelli, from 1913 (item 9271)",
+    by=("People’s Collection Wales", "Casgliad y Werin Cymru"),
+    note=("The hand-painted cock and hen was a popular design at the Llanelli factory, sometimes with words such as ‘Bore Da’ coming from the cockerel’s beak; whole tea services were decorated with it.",
+          "Roedd y ceiliog a’r iâr wedi’u paentio â llaw yn gynllun poblogaidd yn ffatri Llanelli, weithiau gyda geiriau fel ‘Bore Da’ yn dod o big y ceiliog; addurnwyd setiau te cyfan ag ef."),
+    url="https://www.peoplescollection.wales/items/9271", lang="en")
+CITES["g21-cadw-stelli"] = dict(short=("Cadw listing", "Rhestru Cadw"), t="Parish Church of St Ellyw, Llanelli (listed building 11888, Grade II*)",
+    by=("Cadw listed building description, as published by British Listed Buildings", "Disgrifiad rhestru Cadw, fel y’i cyhoeddwyd gan British Listed Buildings"),
+    note=("A medieval west tower with the rest rebuilt in 1905–06 by G. F. Bodley; the church has exceptional eighteenth-century monuments to members of the Stepney family and two outstanding windows designed by Sir Edward Burne-Jones and made by Morris and Co. about 1911.",
+          "Tŵr gorllewinol canoloesol a’r gweddill wedi’i ailgodi yn 1905–06 gan G. F. Bodley; mae yn yr eglwys gofebau eithriadol o’r ddeunawfed ganrif i aelodau o deulu Stepney a dwy ffenestr ragorol a gynlluniwyd gan Syr Edward Burne-Jones ac a wnaed gan Morris and Co. tua 1911."),
+    url="https://britishlistedbuildings.co.uk/300011888-parish-church-of-st-ellyw-llanelli", lang="en")
+CITES["g21-pcw-eist1895"] = dict(short=("People’s Collection Wales", "Casgliad y Werin Cymru"), t="Llanelly Eisteddfod Pavilion, 1895 and 1903 (item 29410)",
+    by=("National Library of Wales, on People’s Collection Wales", "Llyfrgell Genedlaethol Cymru, ar Gasgliad y Werin Cymru"),
+    note=("A photograph of the Eisteddfod pavilion at Llanelli; both dates are in the title because the Eisteddfod was held in Llanelli in 1895 and again in 1903.",
+          "Ffotograff o bafiliwn yr Eisteddfod yn Llanelli; mae’r ddau ddyddiad yn y teitl am i’r Eisteddfod gael ei chynnal yn Llanelli yn 1895 ac eto yn 1903."),
+    url="https://www.peoplescollection.wales/items/29410", lang="en")
+CITES["g21-dp-eist2000"] = dict(short=("Daily Post", "Daily Post"), t="National Eisteddfod 2014: Llanelli success in 2000 made this year’s event possible",
+    by=("Daily Post / North Wales Live (31 July 2014)", "Daily Post / North Wales Live (31 Gorffennaf 2014)"),
+    note=("The National Eisteddfod of 2000 at Llanelli, in the Millennium Coastal Park, broke attendance records and awarded all the major prizes, and its success made the return of the Eisteddfod to Llanelli in 2014 possible.",
+          "Torrodd Eisteddfod Genedlaethol 2000 yn Llanelli, ym Mharc Arfordirol y Mileniwm, recordiau presenoldeb a dyfarnwyd yr holl brif wobrau, a’i llwyddiant a wnaeth yn bosibl i’r Eisteddfod ddychwelyd i Lanelli yn 2014."),
+    url="https://www.dailypost.co.uk/whats-on/arts-culture-news/national-eisteddfod-2014-llanelli-success-7543647", lang="en")
+
+# ---- The Welsh Rugby Union (second round)
+CITES["g21-wru-about"] = dict(short=("Welsh Rugby Union", "Undeb Rygbi Cymru"), t="About the WRU: history, presidents and secretaries",
+    by=("Welsh Rugby Union (wru.wales)", "Undeb Rygbi Cymru (wru.wales)"),
+    note=("The union’s own history: rugby came to Wales at Lampeter College under Rugby School rules; the South Wales Football Union was formed at Brecon in September 1875; Richard Mullock chose the first Welsh team to play England at Blackheath on 19 February 1881, and eleven clubs formed the Welsh Rugby Football Union at the Castle Hotel, Neath, on 12 March 1881, with Cyril Chambers as first president and Mullock as honorary secretary and treasurer; the lists of presidents (the Earl of Jersey 1881–85, Sir John Llewellyn 1885–1906, Horace Lyne 1906–47) and secretaries (William Gwynn 1892–96); the Millennium Stadium, built on the Arms Park for the 1999 World Cup, seating 74,500 and ‘an icon of the modern Wales’; Grand Slams since the restructuring of 2003.",
+          "Hanes yr undeb ei hun: daeth rygbi i Gymru yng Ngholeg Llanbedr dan reolau Ysgol Rugby; ffurfiwyd Undeb Pêl-droed De Cymru yn Aberhonddu ym mis Medi 1875; dewisodd Richard Mullock y tîm Cymreig cyntaf i chwarae Lloegr yn Blackheath ar 19 Chwefror 1881, a ffurfiodd un clwb ar ddeg Undeb Rygbi Cymru yng Ngwesty’r Castell, Castell-nedd, ar 12 Mawrth 1881, gyda Cyril Chambers yn llywydd cyntaf a Mullock yn ysgrifennydd a thrysorydd mygedol; rhestrau’r llywyddion (Iarll Jersey 1881–85, Syr John Llewellyn 1885–1906, Horace Lyne 1906–47) a’r ysgrifenyddion (William Gwynn 1892–96); Stadiwm y Mileniwm, a godwyd ar Barc yr Arfau ar gyfer Cwpan y Byd 1999, gyda 74,500 o seddau ac ‘an icon of the modern Wales’; Camp Lawn ers ad-drefnu 2003."),
+    url="https://wru.wales/about-the-wru/", lang="en")
+CITES["g21-neathrfc"] = dict(short=("Neath RFC", "Clwb Rygbi Castell-nedd"), t="WRU founded",
+    by=("Neath RFC (neathrfc.com)", "Clwb Rygbi Castell-nedd (neathrfc.com)"),
+    note=("In 1880 Neath representatives attended a meeting in Swansea on the future organisation of the game in Wales; when the WRU was formed in March 1881 at the Castle Hotel, Neath, Neath were oddly not recorded as present, perhaps because their attendance was taken as read or because they were busy with the Challenge Cup final that day.",
+          "Yn 1880 aeth cynrychiolwyr Castell-nedd i gyfarfod yn Abertawe ar drefnu’r gêm yng Nghymru i’r dyfodol; pan ffurfiwyd yr Undeb ym mis Mawrth 1881 yng Ngwesty’r Castell, Castell-nedd, yn rhyfedd ni chofnodwyd bod Castell-nedd yno, efallai am fod eu presenoldeb yn cael ei gymryd yn ganiataol neu am eu bod yn brysur gyda rownd derfynol y Cwpan Her y diwrnod hwnnw."),
+    url="https://neathrfc.com/?p=16119", lang="en")
+CITES["g21-worldrugby"] = dict(short=("World Rugby", "World Rugby"), t="History of World Rugby",
+    by=("World Rugby (world.rugby)", "World Rugby (world.rugby)"),
+    note=("A disputed try led the unions of Ireland, Scotland and Wales to form the International Rugby Football Board in 1886, a neutral board to agree and govern the laws of the game; the Rugby Football Union joined in 1890; the board became the International Rugby Board in 1998 and World Rugby in 2014.",
+          "Arweiniodd cais dadleuol undebau Iwerddon, yr Alban a Chymru i ffurfio’r Bwrdd Pêl-droed Rygbi Rhyngwladol yn 1886, bwrdd niwtral i gytuno ar ddeddfau’r gêm a’u llywodraethu; ymunodd Undeb Rygbi Lloegr yn 1890; daeth yn Fwrdd Rygbi Rhyngwladol yn 1998 ac yn World Rugby yn 2014."),
+    url="https://www.world.rugby/organisation/about-us/history", lang="en")

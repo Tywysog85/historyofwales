@@ -213,3 +213,38 @@ CITES["g23-cadw-betws-stmary"] = dict(short=("Cadw: St Mary’s, Betws-y-Coed", 
     note=("St Mary’s was built in 1873 at a cost of £5,000 to replace the medieval church of St Michael, which had become too small for the fast-growing parish; it was designed by E. G. Paley and J. H. Austin of Lancaster and built by O. Gethin Jones of Penmachno, and its tower was finished in 1907.",
           "Codwyd Eglwys y Santes Fair yn 1873 am £5,000 yn lle eglwys ganoloesol Sant Mihangel, a oedd wedi mynd yn rhy fach i’r plwyf a dyfai’n gyflym; fe’i cynlluniwyd gan E. G. Paley a J. H. Austin o Lancaster a’i chodi gan O. Gethin Jones o Benmachno, a gorffennwyd ei thŵr yn 1907."),
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=3640", lang="en")
+CITES["g23-lewis-holyhead"] = dict(short=("Lewis, Topographical Dictionary, 1849", "Lewis, Topographical Dictionary, 1849"),
+    t="Holyhead, in A Topographical Dictionary of Wales", by=LEWIS_BY,
+    note=("The Welsh name Caer Gybi means the fortified place of Cybi, from the saint who lived on the small island at the western end of Anglesey called Ynys Gybi; Roman work survives in the churchyard; Holyhead is the chief station for the mails to Dublin; the arch of Mona marble, opened in August 1824, marks George IV’s landing in 1821; the steam packets of the Admiralty and the Holyhead Railway Company cross to Kingstown in about four hours, where the voyage had often taken twenty hours or more.",
+          "Ystyr yr enw Caer Gybi yw lle caerog Cybi, o enw’r sant a fu’n byw ar yr ynys fach ym mhen gorllewinol Môn a elwir Ynys Gybi; mae gwaith Rhufeinig yn aros yn y fynwent; Caergybi yw prif orsaf y post i Ddulyn; mae’r bwa o farmor Môn, a agorwyd ym mis Awst 1824, yn nodi glaniad Siôr IV yn 1821; mae llongau stêm y Morlys a Chwmni Rheilffordd Caergybi yn croesi i Kingstown mewn tua phedair awr, lle cymerai’r fordaith ugain awr neu fwy gynt."),
+    url="https://www.british-history.ac.uk/topographical-dict/wales/pp418-430", lang="en")
+CITES["g23-coflein-breakwater"] = dict(short=("Coflein: Holyhead Breakwater", "Coflein: Morglawdd Caergybi"), t="Holyhead Breakwater (NPRN 41258)",
+    by=("J. Hill and B. A. Malaws, RCAHMW, Coflein", "J. Hill a B. A. Malaws, CBHC, Coflein"),
+    note=("Begun in 1848 and completed in 1873, the breakwater runs some 2.16 km from its landing stage to the lighthouse at its north-east end, enclosing the New Harbour; a railway along it brought stone from the quarries.",
+          "Dechreuwyd y morglawdd yn 1848 a’i orffen yn 1873; mae’n rhedeg tua 2.16 km o’r lanfa i’r goleudy yn ei ben gogledd-ddwyreiniol, gan gau’r Harbwr Newydd; daeth rheilffordd ar ei hyd â cherrig o’r chwareli."),
+    url="https://coflein.gov.uk/en/site/41258", lang="en")
+CITES["g23-cadw-georgeiv"] = dict(short=("Cadw: George IV Arch", "Cadw: Bwa Siôr IV"), t="George IV Arch, Salt Island, Holyhead (listed building 5773, Grade II*)",
+    by=("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
+    note=("Built in 1822–24 by Thomas Harrison of Chester, paid for by public subscription, to mark George IV’s landing at Holyhead on 7 August 1821 on his way to Ireland; a Doric gateway of Mona marble from Red Wharf, with inscriptions in Welsh facing the town and Latin facing the pier.",
+          "Codwyd yn 1822–24 gan Thomas Harrison o Gaer, drwy danysgrifiad cyhoeddus, i nodi glaniad Siôr IV yng Nghaergybi ar 7 Awst 1821 ar ei ffordd i Iwerddon; porth Dorig o farmor Môn o Draeth Coch, gydag arysgrifau yn Gymraeg tua’r dref ac yn Lladin tua’r pier."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5773", lang="en")
+CITES["g23-life-cybi"] = dict(short=("The Life of St Cybi", "Buchedd Cybi"), t="The Life of St. Cybi (Vita Sancti Kebii), versions one and two",
+    by=("From Vitae Sanctorum Britanniae et Genealogiae, ed. A. W. Wade-Evans (1944), on the Celtic Literature Collective (maryjones.us)", "O Vitae Sanctorum Britanniae et Genealogiae, gol. A. W. Wade-Evans (1944), ar y Celtic Literature Collective (maryjones.us)"),
+    note=("Cybi’s father was Salomon son of Erbin son of Gereint; when King Maelgwn, ruler of Gwynedd, hunted a goat to Cybi’s cell, he granted the saint the land the goat ran round, and in the end conveyed his fortress to God and to Cybi as a perpetual alms.",
+          "Tad Cybi oedd Salomon fab Erbin fab Gereint; pan hela’r Brenin Maelgwn, rheolwr Gwynedd, afr hyd at gell Cybi, rhoddodd i’r sant y tir y rhedodd yr afr o’i amgylch, ac yn y diwedd rhoddodd ei gaer i Dduw ac i Gybi yn elusen dragwyddol."),
+    url="https://www.maryjones.us/ctexts/cybi1.html", lang="en")
+CITES["g23-ucheldre"] = dict(short=("Ucheldre Centre", "Canolfan Ucheldre"), t="Canolfan Ucheldre Centre: centre for the performing and visual arts in Anglesey",
+    by=("Ucheldre Centre, Millbank, Holyhead (its own website)", "Canolfan Ucheldre, Millbank, Caergybi (ei gwefan ei hun)"),
+    note=("The Ucheldre in Holyhead is one of the leading arts centres in the country, with dance, exhibitions, film, music, opera, pantomime and theatre, bringing performers of international standing to Anglesey alongside community events.",
+          "Mae’r Ucheldre yng Nghaergybi yn un o brif ganolfannau’r celfyddydau yn y wlad, gyda dawns, arddangosfeydd, ffilm, cerddoriaeth, opera, pantomeim a theatr, gan ddod â pherfformwyr o fri rhyngwladol i Fôn ochr yn ochr â digwyddiadau cymunedol."),
+    url="https://ucheldre.org/", lang="en")
+CITES["g23-cadw-beaumaris-court"] = dict(short=("Cadw: Beaumaris Courthouse", "Cadw: Llys Barn Biwmares"), t="Beaumaris Courthouse (listed building 5581, Grade II*)",
+    by=("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
+    note=("A courthouse built in 1614, with ‘1614’ on a tablet in its gable, standing on Mona Place opposite Beaumaris Castle; enlarged in the early 19th century, when it also served as the County Hall; it remained an assize court until 1971 and is now kept as a museum.",
+          "Llys barn a godwyd yn 1614, gyda ‘1614’ ar lechen yn ei dalcen, yn sefyll ar Mona Place gyferbyn â Chastell Biwmares; fe’i helaethwyd ar ddechrau’r 19eg ganrif, pan oedd hefyd yn Neuadd y Sir; bu’n llys y sesiwn fawr hyd 1971 ac fe’i cedwir bellach yn amgueddfa."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5581", lang="en")
+CITES["g23-lewis-beaumaris"] = dict(short=("Lewis, Topographical Dictionary, 1849", "Lewis, Topographical Dictionary, 1849"),
+    t="Beaumaris, in A Topographical Dictionary of Wales", by=LEWIS_BY,
+    note=("In the last few years the town council has built a fine pier for landing passengers and goods from the steamers; the church has a north aisle called St Mary’s chapel and a south aisle called St Nicholas’, and keeps an alabaster altar-tomb of a knight and his lady brought from the priory of Llanfaes at its dissolution.",
+          "Yn yr ychydig flynyddoedd diwethaf mae’r cyngor tref wedi codi pier gwych i lanio teithwyr a nwyddau o’r llongau stêm; mae gan yr eglwys ystlys ogleddol a elwir capel y Santes Fair ac ystlys ddeheuol a elwir capel Sant Nicolas, ac mae’n cadw beddrod alabastr marchog a’i wraig a ddygwyd o briordy Llan-faes adeg ei ddiddymu."),
+    url="https://www.british-history.ac.uk/topographical-dict/wales/pp68-81", lang="en")
