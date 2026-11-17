@@ -12,6 +12,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
+    continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
     timeout-minutes: 180
     strategy:
       fail-fast: false

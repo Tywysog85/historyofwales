@@ -29,6 +29,7 @@ concurrency:
 jobs:
   plan:
     runs-on: ubuntu-latest
+    continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
     outputs:
       go: ${{ steps.mine.outputs.go }}
       count: ${{ steps.plan.outputs.count }}
@@ -81,6 +82,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.go == '1' && needs.plan.outputs.sample == '1'
     runs-on: ubuntu-latest
+    continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4   # every page's Welsh words, for the wider spotting of Welsh names
@@ -117,6 +119,7 @@ jobs:
     needs: [plan, sample]
     if: ${{ !cancelled() && needs.plan.outputs.go == '1' && needs.plan.outputs.count != '0' && needs.plan.outputs.count != '' }}
     runs-on: ubuntu-latest
+    continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
     timeout-minutes: 300
     strategy:
       fail-fast: false
@@ -156,6 +159,7 @@ jobs:
     needs: [plan, make]
     if: ${{ !cancelled() && needs.plan.outputs.go == '1' && needs.plan.outputs.count != '0' && needs.plan.outputs.count != '' }}
     runs-on: ubuntu-latest
+    continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
