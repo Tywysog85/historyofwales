@@ -1812,7 +1812,16 @@ LINKS["waterfront-museum"] = [_COPPER_LINK, ("place-hafod.html", "The Hafod-Morf
                               ("town-swansea.html", "Swansea", "Abertawe")]
 for _k in ("parys", "hafod", "orme"):
     LINKS[_k] = [_COPPER_LINK] + LINKS.get(_k, [])
+_CPO_LINK = ("story-copperopolis.html", "Copperopolis: wealth, smoke and the wider world", "Copperopolis: cyfoeth, mwg a’r byd ehangach")
+for _k in ("hafod", "parys", "waterfront-museum"):
+    LINKS[_k] = LINKS[_k][:1] + [_CPO_LINK] + LINKS[_k][1:]
 PEOPLE["amlwch-port"] = ["thomas-williams-llanidan", "jonathan-roose"]
 PEOPLE["waterfront-museum"] = ["john-henry-vivian"]
 PEOPLE["parys"] = PEOPLE.get("parys", []) + ["jonathan-roose"]
 PEOPLE["hafod"] = PEOPLE.get("hafod", []) + ["john-henry-vivian"]
+LINKS["greenfield"] = [_COPPER_LINK, ("place-basingwerk.html", "Basingwerk Abbey, in the same valley", "Abaty Dinas Basing, yn yr un cwm"),
+                      ("place-parys.html", "Mynydd Parys, where the copper came from", "Mynydd Parys, o ble y daeth y copr"),
+                      ("event-copper-bolts-for-the-navy.html", "Copper bolts for the navy, 1783", "Bolltau copr i’r llynges, 1783")]
+LINKS["basingwerk"] = LINKS.get("basingwerk", []) + [("place-greenfield.html", "The Greenfield Valley copper mills, in the same valley", "Melinau copr Maes-glas, yn yr un cwm")]
+PEOPLE["greenfield"] = ["thomas-williams-llanidan", "edward-hughes-kinmel"]
+PEOPLE["parys"] = PEOPLE["parys"] + ["edward-hughes-kinmel"]

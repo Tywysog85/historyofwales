@@ -8,6 +8,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Copperopolis: wealth, smoke and the wider world", "Copperopolis: cyfoeth, mwg a’r byd ehangach",
+     "A second copper long read: follow the ore across the oceans to Swansea, Thomas Williams’s petition of 1788, the farmers’ smoke case of 1833 and the rebuilding of the lower Swansea valley from 1961.",
+     "Ail ddarlleniad hir am gopr: dilynwch y mwyn dros y cefnforoedd i Abertawe, deiseb Thomas Williams yn 1788, achos mwg y ffermwyr yn 1833 ac ailadeiladu cwm isaf Tawe o 1961.",
+     "story-copperopolis.html"),
+    ("2026-11-17", "Edward Hughes, Greenfield and the first Swansea copper works", "Edward Hughes, Maes-glas a gwaith copr cyntaf Abertawe",
+     "More for the Copper Kingdom: the curate who owned half of Mynydd Parys, the copper mills of the Greenfield Valley where the navy’s bolts were made, and the first copper works at Swansea in 1717.",
+     "Mwy i Deyrnas y Copr: y curad a oedd yn berchen hanner Mynydd Parys, melinau copr Dyffryn Maes-glas lle y gwnaed bolltau’r llynges, a gwaith copr cyntaf Abertawe yn 1717.",
+     "place-greenfield.html"),
     ("2026-11-17", "The Copper Kingdom", "Teyrnas y Copr",
      "A new long read: how Mynydd Parys on Anglesey became the greatest copper mine on earth and Swansea became Copperopolis, from the Bronze Age miners of the Great Orme to the Great Lode of 1768, Twm Chwarae Teg and the copper-bottomed navy, the Parys pennies and the smoke of the Tawe.",
      "Darlleniad hir newydd: sut y daeth Mynydd Parys ym Môn yn fwynfa gopr fwyaf y ddaear ac Abertawe yn Copperopolis, o fwynwyr Oes yr Efydd ar y Gogarth i Wythïen Fawr 1768, Twm Chwarae Teg a’r llynges â’i gwaelodion copr, ceiniogau Parys a mwg y Tawe.",
