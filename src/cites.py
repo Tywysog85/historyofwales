@@ -1050,6 +1050,8 @@ from realm_rich import CITES as _RMRICH  # noqa: E402  (the fuller kingdom pages
 S.update(_RMRICH)
 from welshtexts import CITES as _WTEXTS  # noqa: E402  (the old Welsh texts, src/welshtexts_*.py)
 S.update(_WTEXTS)
+from battle_long import CITES as _BTLONG  # noqa: E402  (the full battle pages, src/battle_long_*.py)
+S.update(_BTLONG)
 
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
 
