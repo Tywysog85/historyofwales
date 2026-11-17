@@ -386,7 +386,7 @@ NAV_TOP = NAV_MAIN  # Ifan wants the same links along the top bar as in the big 
 NAV_GROUPS = [
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
-    ("Explore", "Archwilio", [("reference.html", "Look it up", "Chwilio’r hanes"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"),
+    ("Explore", "Archwilio", [("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"),
                               ("castles.html", "Castles map", "Map y cestyll"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"),
                               ("trails.html", "Themed trails", "Llwybrau thema"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"),
                               ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn")]),
@@ -398,6 +398,8 @@ NAV_GROUPS = [
 ]
 NAV_MORE = [x[:3] for g in NAV_GROUPS for x in g[2]]  # the same links as one flat list
 SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+TIMELINE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="6" cy="12" r="2.2" fill="currentColor"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><circle cx="18" cy="12" r="2.2" fill="currentColor"/><path d="M6 6v3M12 15v3M18 6v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+MAP_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 4v13.5M15 6.5V20" stroke="currentColor" stroke-width="2"/></svg>'
 
 
 def search_field():
@@ -497,7 +499,16 @@ def nav(active="", skip="#main", home=False):
         return f'<li><a href="{h}"{" class=on aria-current=page" if active == h else ""}>{bi(a, b)} <span class="m-dates">{bi(de, dc)}</span></a></li>'
     main = "".join(li(*x) for x in NAV_TOP)
     big = li("index.html", "Home", "Hafan", 1) + "".join(li(h, a, b, i + 2) for i, (h, a, b) in enumerate(NAV_MAIN))
-    more = "".join(f'<div class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}"><p class="eyebrow">{bi(ge, gc)}</p><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></div>" for ge, gc, links in NAV_GROUPS)
+    # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
+    # On phones site.js folds all but Explore, so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
+    more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}{" mg-keep" if ge == "Explore" else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
+    # Phones get a bar along the bottom with the four things people reach for most: Search, Timeline, Map and Menu.
+    def tab(h, a, b, icon):
+        return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span>{bi(a, b)}</span></a>'
+    tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
+              f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
+              + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) + tab("map.html", "Map", "Map", MAP_SVG) +
+              f'<button type="button" class="tb" data-menu aria-controls="menu" aria-expanded="false"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></button></nav>')
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
             f'<ul class="nav-inline">{main}</ul>' +
@@ -506,7 +517,7 @@ def nav(active="", skip="#main", home=False):
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
             f'<button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</button></div></nav>'
             f'<div class="menu" id="menu" hidden><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
-            f'<p class="menu-note">{bi("230,000 years of history, in English and Cymraeg.", "230,000 o flynyddoedd o hanes, yn Gymraeg ac yn Saesneg.")}</p></div></div></div>')
+            f'<p class="menu-note">{bi("230,000 years of history, in English and Cymraeg.", "230,000 o flynyddoedd o hanes, yn Gymraeg ac yn Saesneg.")}</p></div></div></div>' + tabbar)
 
 
 # Name shown in the copyright line at the bottom of every page.
@@ -522,7 +533,7 @@ def footer():
     eras_col = (f'<details class="fcol" open><summary class="eyebrow">{bi("The twelve ages", "Y deuddeg oes")}</summary><ul>' + "".join(
         f'<li><a href="era-{x["id"]}.html">{bi(x["en"], x["cy"])} <span class="m-dates">{bi(x["spanEn"], x["spanCy"])}</span></a></li>' for x in D.ERAS) + "</ul></details>")
     explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
-               ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Topic guides", "Canllawiau pwnc"),
+               ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Topic guides", "Canllawiau pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
             ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"),
@@ -5268,6 +5279,9 @@ def search_index():
     items.append(dict(k="page", t="Finding your Welsh family", c="Dod o hyd i’ch teulu Cymreig", u="family-history.html", y=["Family history", "Hanes teulu"],
                       b=["Welsh surnames, ap and ferch, and how to trace your Welsh ancestors: census, parish and chapel registers, wills, tithe maps, newspapers", "Cyfenwau Cymreig, ap a ferch, a sut i olrhain eich hynafiaid: cyfrifiad, cofrestri plwyf a chapel, ewyllysiau, mapiau’r degwm, papurau newydd"], e="revival"))
     items.append(dict(k="page", t="For teachers", c="I athrawon", u="teachers.html", y=["", ""], b=["Lesson ideas and printable quizzes", "Syniadau gwersi a chwisiau i’w hargraffu"], e="industrial"))
+    # the old Welsh texts and the old books each have a page of their own (Ifan, 17 Nov 2026: so search and Browse everything find them)
+    items += [dict(k="text", t=t["en"], c=t["cy"], u=f'text-{t["id"]}.html', y=[t["date"], t["dateCy"]], b=[t["sumEn"], t["sumCy"]], e=t["era"]) for t in WT.TEXTS]
+    items += [dict(k="book", t=b["en"], c=b["cy"], u=f'book-{b["id"]}.html', y=[b["date"], b["dateCy"]], b=[b["en_t"], b["cy_t"]], e=b.get("era") or "medieval") for b, _g in ALL_BOOKS]
     return items
 
 
@@ -5748,17 +5762,61 @@ def check_links(pages):
 
 
 # ---------- the page for addresses that do not exist ----------
+# A smarter page not found (Ifan, 17 Nov 2026): the words in the broken address are searched, and the best pages shown
+# straight away, so /en/people/owain-glendower or /castels/harlech still lead somewhere. Folder names and file endings
+# are left out of the search. If every word together finds nothing, each word is searched on its own and the pages
+# that match the most words come first. Uses window.HCsearch from src/static/search.js.
+NOT_FOUND_JS = r"""(function () {
+  var SKIP = {en: 1, cy: 1, html: 1, htm: 1, php: 1, asp: 1, aspx: 1, index: 1, page: 1, pages: 1, www: 1, amp: 1, people: 1, pobl: 1, person: 1, places: 1, place: 1, lleoedd: 1, lle: 1,
+    events: 1, event: 1, digwyddiadau: 1, digwyddiad: 1, "long": 1, reads: 1, read: 1, erthyglau: 1, erthygl: 1, story: 1, stories: 1, ages: 1, age: 1, oesoedd: 1, era: 1, battles: 1, brwydrau: 1,
+    towns: 1, town: 1, trefi: 1, tref: 1, texts: 1, text: 1, testunau: 1, books: 1, book: 1, llyfrau: 1, legends: 1, legend: 1, chwedlau: 1, courts: 1, llysoedd: 1, kings: 1, the: 1, of: 1, and: 1, "in": 1, a: 1, y: 1, yr: 1, ar: 1, o: 1, i: 1};
+  var path = location.pathname; try { path = decodeURIComponent(path); } catch (e) {}
+  var words = path.toLowerCase().replace(/\.[a-z]{2,5}$/, "").split(/[^a-z0-9\u00c0-\u024f]+/).filter(function (w) { return w && !SKIP[w] && (w.length > 1) && !/^\d{1,2}$|^\d{5,}$/.test(w); });
+  var box = document.getElementById("nf-hits");
+  function go() {
+    var S = window.HCsearch; if (!S || !box || !words.length) return;
+    var q = words.join(" ");
+    S.find(q).then(function (r) {
+      if (!r.length && words.length > 1) {   // all the words together found nothing: count how many words each page matches
+        var tally = {}, seen = {};
+        return Promise.all(words.map(function (w) { return S.find(w); })).then(function (lists) {
+          lists.forEach(function (l) { l.slice(0, 20).forEach(function (x, i) { tally[x.u] = (tally[x.u] || 0) + 100 - i; seen[x.u] = x; }); });
+          return Object.keys(tally).sort(function (a, b) { return tally[b] - tally[a]; }).map(function (u) { return seen[u]; });
+        });
+      }
+      return r;
+    }).then(function (r) {
+      var T = S.T, esc = S.esc, had = {};
+      r = (r || []).filter(function (x) { var k = T(x.t, x.c).toLowerCase(); if (had[k]) return false; had[k] = 1; return true; }).slice(0, 8); if (!r.length) return;
+      box.innerHTML = '<p class="lede" style="margin-bottom:.4rem">' + T("Were you looking for one of these?", "Ai un o’r rhain oedd gennych mewn golwg?") + '</p>' +
+        '<p class="nf-q">' + T("Pages that match the words in the address", "Tudalennau sy’n cyfateb i’r geiriau yn y cyfeiriad") + ': <b>' + esc(q) + '</b></p><ul class="nf-list">' +
+        r.map(function (x) { return '<li><a href="' + esc(S.href(x.u)) + '" data-era="' + esc(x.e || "") + '"><span class="nf-k">' + esc(S.kind(x.k)) + (x.y && x.y[0] ? " · " + esc(T(x.y[0], x.y[1])) : "") + '</span><b>' + esc(T(x.t, x.c)) + '</b><span class="nf-b">' + esc(T(x.b[0], x.b[1])) + '</span></a></li>'; }).join("") +
+        '</ul><p style="margin:1rem 0 2.2rem"><button type="button" class="btn" id="nf-more">' + T("See every result for these words", "Gweld pob canlyniad ar gyfer y geiriau hyn") + '</button></p>';
+      box.hidden = false;
+      var jump = document.getElementById("nf-jump");
+      if (jump) { jump.hidden = false; jump.querySelector("button").addEventListener("click", function () { box.scrollIntoView({ behavior: "smooth", block: "start" }); var a = box.querySelector(".nf-list a"); if (a) a.focus({ preventScroll: true }); }); }
+      document.getElementById("nf-more").addEventListener("click", function () { S.open(q); });
+    }, function () {});
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
+})();"""
+NOT_FOUND_CSS = (".nf-jump{margin:1.4rem 0 .4rem}#nf-hits{scroll-margin-top:calc(var(--nav-h,3.6rem) + 1rem)}.nf-q{color:var(--muted);font-size:.92rem;margin:0 0 1rem}.nf-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:.7rem}"
+                 ".nf-list a{display:flex;flex-direction:column;gap:.25rem;height:100%;padding:.85rem 1rem;border:1px solid var(--line);border-radius:14px;background:rgba(21,26,37,.6);text-decoration:none;color:var(--ink);transition:border-color .2s}"
+                 ".nf-list a:hover,.nf-list a:focus-visible{border-color:var(--gold)}.nf-k{font:500 .72rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}"
+                 ".nf-list b{font-family:var(--f-display);font-size:1.15rem;line-height:1.25}.nf-b{font-size:.88rem;line-height:1.45;color:#c9ccd4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}")
 def not_found_page():
     base = re.sub(r"^https?://[^/]+", "", BASE_URL) or "/"
     links = [("timeline.html", "The timeline", "Y llinell amser"), ("people.html", "The people", "Y bobl"), ("map.html", "The map", "Y map"),
              ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("daily.html", "Today’s challenge", "Her heddiw")]
     main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "Page not found", "Heb ddod o hyd i’r dudalen", "This page has wandered off", "Mae’r dudalen hon wedi crwydro",
                  "Like the lost land of Cantre’r Gwaelod, it may be under the sea. The rest of Welsh history is still here.",
-                 "Fel Cantre’r Gwaelod, efallai ei bod o dan y môr. Mae gweddill hanes Cymru yma o hyd.", art="ship")
-            + section('<p class="lede" style="margin-bottom:1.2rem">' + bi("Try a search, or start from one of these:", "Rhowch gynnig ar chwilio, neu dechreuwch o un o’r rhain:") + '</p>'
+                 "Fel Cantre’r Gwaelod, efallai ei bod o dan y môr. Mae gweddill hanes Cymru yma o hyd.", art="ship",
+                 extra='<p class="nf-jump" id="nf-jump" hidden><button type="button" class="btn solid">' + bi("See pages that match this address ↓", "Gweld tudalennau sy’n cyfateb i’r cyfeiriad hwn ↓") + "</button></p>")
+            + section('<div class="nf-hits" id="nf-hits" hidden></div>'
+                      + '<p class="lede" style="margin-bottom:1.2rem">' + bi("Try a search, or start from one of these:", "Rhowch gynnig ar chwilio, neu dechreuwch o un o’r rhain:") + '</p>'
                       + '<p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" class="btn solid" data-search>' + bi("Search the site", "Chwilio’r wefan") + "</button>"
                       + "".join(f'<a class="btn" href="{h}">{bi(a, b)}</a>' for h, a, b in links) + "</p>", top=True))
-    doc = page("404.html", "Page not found · History of Wales", "This page could not be found. Search the history of Wales, or start from the timeline, the people or the map.", main, era="medieval", og_type="website")
+    doc = page("404.html", "Page not found · History of Wales", "This page could not be found. Search the history of Wales, or start from the timeline, the people or the map.", main, era="medieval", og_type="website", extra=f"<script>{NOT_FOUND_JS}</script>")
     doc = doc.replace("<head>\n", f'<head>\n<base href="{base}">\n<meta name="robots" content="noindex">\n', 1)
     # The 404 page has no address of its own, so it keeps both languages. A missing /cy/ address opens in Welsh, and a space
     # between each English/Welsh pair keeps the page source from reading "Skip to contentNeidio i’r cynnwys".
@@ -5768,8 +5826,12 @@ def not_found_page():
 
 import refpages as RP  # noqa: E402  (the reference pages: reference.html, a-z.html ...)
 RP.setup(globals())
+import browse as BZ  # noqa: E402  (Browse everything, A to Z: src/browse.py)
 import townpages as TOWNP  # noqa: E402  (a history page for every town: src/townpages.py, src/town_long*.py)
 TOWNP.setup(globals())
+BZ.setup(globals())
+style += BZ.CSS
+style += NOT_FOUND_CSS
 style += TOWNP.CSS
 EP.setup(globals())
 style += EP.CSS
@@ -5911,6 +5973,8 @@ def main():
     pages.update(BP.pages(pages.keys()))  # a page for every battle (src/battlepages.py)
     pages.update(LIB.pages())  # the old books in full (src/library.py)
     pages = {name: BP.relink(name, text) for name, text in pages.items()}  # links to a battle's card on the list open its own page
+    PX.PAGE.setdefault("browse.html", PX.for_page("reference.html") or "g:trea-red-book")
+    pages["browse.html"] = BZ.page(search_index(), pages)  # Browse everything, A to Z (src/browse.py)
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))
     # the words of every page that can be read aloud, for tools/make_listen.py (src/listen.py)

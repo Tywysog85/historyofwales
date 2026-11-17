@@ -2,12 +2,13 @@ name: Live site check
 
 # Run by hand (Actions tab -> Live site check -> Run workflow) once a deploy has finished. Builds main and compares
 # every page with what historyofwales.cymru serves (tools/live_check.py), to show that everything merged is live.
-# It never runs by itself, and it only fails (and emails) when a page is missing from the live site.
+# It never runs by itself, and it only fails when a page is missing from the live site; then it opens an issue assigned to Ifan (tools/tell_ifan.sh).
 on:
   workflow_dispatch:
 
 permissions:
   contents: read
+  issues: write   # to tell Ifan when a page is missing (last step)
 
 jobs:
   check:
@@ -27,4 +28,16 @@ jobs:
           SITE_URL: https://historyofwales.cymru/
           EMAIL_FORM: ${{ vars.EMAIL_FORM }}
       - name: Compare every page with the live site
-        run: python3 tools/live_check.py _site https://historyofwales.cymru
+        id: compare
+        shell: bash  # with pipefail, so a missing page still fails this step through tee
+        run: python3 tools/live_check.py _site https://historyofwales.cymru 2>&1 | tee live-check.log
+      # The only way a problem reaches Ifan (SKILLS.md, "Emails from GitHub"): an issue assigned to him.
+      - name: Tell Ifan if a page is missing from the live site
+        if: failure() && steps.compare.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          grep "missing" live-check.log > missing.log || true
+          tools/tell_ifan.sh "A page is missing from the live site" \
+            "The live site check found pages that are on the website's list but do not open on historyofwales.cymru. The list is below." \
+            missing.log

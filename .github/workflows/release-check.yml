@@ -3,8 +3,13 @@ name: Release check
 # Before anything goes live: builds the site and runs tools/release_check.js on it (site audit, November 2026).
 # It checks the stylesheet, every link (and that none uses an old address), the English/Welsh buttons, search opening
 # and closing, script errors, and takes desktop and phone screenshots of representative pages. The screenshots are
-# kept with the run for a week ("release-shots" under Artifacts on the run's page). A pull request whose check fails
-# shows a red cross, so the daily tidy's auto-merge waits until it is fixed. See SKILLS.md, "The release check".
+# kept with the run for a week ("release-shots" under Artifacts on the run's page).
+#
+# NEVER ENDS AS "FAILED" (Ifan, 17 November 2026: "stop them for good"). A failed workflow run makes GitHub email
+# Ifan, so every step that can go wrong has continue-on-error and its own time limit, and the run always ends green.
+# Problems are shown instead as yellow warnings on the run, a list on the run's summary page, and a separate
+# "Release check result" tick or cross on the commit/pull request (a commit status, which GitHub never emails
+# about). The daily tidy's auto-merge still waits while that cross is red. See SKILLS.md, "The release check".
 on:
   pull_request:
     branches: [main]
@@ -14,6 +19,7 @@ on:
 
 permissions:
   contents: read
+  statuses: write
 
 concurrency:
   group: release-check-${{ github.ref }}
@@ -22,28 +28,88 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
+    # Longer than the step limits below added up, so the job itself never times out (a timeout would email).
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        continue-on-error: true
       - uses: actions/setup-python@v5
+        continue-on-error: true
         with:
           python-version: "3.12"
       - uses: actions/setup-node@v4
+        continue-on-error: true
         with:
           node-version: "22"
       - name: Build the site
+        id: build
+        continue-on-error: true
+        timeout-minutes: 15
         run: pip install pillow && python3 build.py > build.log 2>&1 || (tail -n 40 build.log; exit 1)
         env:
           CARDS: "0"
       - name: Install the test browser
+        id: browser
+        if: steps.build.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 10
         run: npm install --no-save playwright@1.49.1 && npx playwright install --with-deps chromium
       - name: Run the release check
-        run: node tools/release_check.js _site release-shots
+        id: check
+        if: steps.browser.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 30
+        shell: bash  # with pipefail, so a failed check is still seen through tee
+        run: node tools/release_check.js _site release-shots 2>&1 | tee release-check.log
       - name: Keep the screenshots
         if: always()
+        continue-on-error: true
         uses: actions/upload-artifact@v4
         with:
           name: release-shots
           path: release-shots
           retention-days: 7
           if-no-files-found: ignore
+      - name: Report the result (warnings only, never fails)
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          BUILD: ${{ steps.build.outcome }}
+          BROWSER: ${{ steps.browser.outcome }}
+          CHECK: ${{ steps.check.outcome }}
+        run: |
+          if [ "$BUILD" != "success" ]; then
+            state=failure; msg="The site did not build"
+          elif [ "$BROWSER" != "success" ]; then
+            state=failure; msg="The test browser could not be installed (not a problem with the site)"
+          elif [ "$CHECK" != "success" ]; then
+            state=failure; msg="The release check found problems"
+          else
+            state=success; msg="Every release check passed"
+          fi
+          {
+            echo "## Release check"
+            echo
+            if [ "$state" = success ]; then echo "✅ $msg."; else echo "⚠️ $msg. This is a warning only: nothing was stopped and no email was sent."; fi
+            if [ "$BUILD" != "success" ] && [ -f build.log ]; then
+              echo; echo "Last lines of the build:"; echo '```'; tail -n 40 build.log; echo '```'
+            fi
+            if [ -f release-check.log ] && grep -q "✗" release-check.log; then
+              echo; echo "Problems:"; grep "✗" release-check.log | sed 's/^ *✗ */- /'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ "$state" != success ]; then
+            echo "::warning title=Release check::$msg (see the run's summary)"
+            if [ -f release-check.log ]; then
+              grep "✗" release-check.log | head -n 20 | sed 's/^ *✗ */::warning title=Release check::/' || true
+            fi
+          fi
+          gh api "repos/${{ github.repository }}/statuses/$SHA" \
+            -f state="$state" -f context="Release check result" \
+            -f description="${msg:0:140}" -f target_url="$RUN_URL" > /dev/null \
+            || echo "Could not set the commit status (not a problem)."
+          exit 0
