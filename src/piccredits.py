@@ -1,0 +1,228 @@
+"""Picture credits on every page (copyright check, Ifan, 17 November 2026: "everything on the site is ok to be on the
+site? im not going against copyright?").
+
+Most pictures on the site are shared under Creative Commons licences that ask for the maker and the licence to be
+named wherever the picture is shown. Page-top pictures and pictures in the text already carry their credit, but the
+small pictures on cards and list rows (a person's face on a "related people" card, the home page tiles...) did not.
+add() runs over every finished page and, for each picture from Wikimedia Commons whose credit is not already on that
+page, adds it to a short "Picture credits" list at the foot of the page, just above the footer. page() makes
+picture-credits.html, the full list of every picture kept on the site.
+
+Where the credit comes from, best first:
+  1. the site's own credit line for that picture (gallery, page tops, legends, then and now), checked against Commons;
+  2. src/commons_credits.json, the author and licence Commons itself gives (tools/licence_check.py, run on GitHub);
+  3. otherwise just a link to the picture's page on Commons, which names its author and licence.
+"""
+import html
+import json
+import os
+import re
+from urllib.parse import quote, unquote
+
+_HERE = os.path.dirname(os.path.abspath(__file__))
+COMMONS = "https://commons.wikimedia.org/wiki/File:"
+_PD = "https://creativecommons.org/publicdomain/mark/1.0/"
+
+
+def _n(f):
+    return unquote(f or "").replace("_", " ").strip()
+
+
+def _load():
+    try:
+        return json.load(open(os.path.join(_HERE, "commons_credits.json"), encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+CC = {_n(k): v for k, v in _load().items()}
+LOCAL = {}    # picture on the site ("photos/x", "gallery/y", "legends/z", "thennow/a-then") -> Commons file name
+SITE = {}     # Commons file name -> (by, lic, licu, caption EN, caption CY) from the site's own credit lines
+NOTE = {}     # pictures that are not from Commons: picture -> (credit EN, credit CY)
+
+
+def setup():
+    """Fill LOCAL and SITE from the picture lists. Called once by build.py."""
+    import gallery_photos as GP
+    import photos as PH
+    import pictures as PX
+    import art as A
+    import thennow as TN
+    for loc, (pid, _w, _h) in ((k, v) for k, v in json.load(open(os.path.join(_HERE, "photo_files.json"), encoding="utf-8")).items()):
+        LOCAL["photos/" + pid] = _n(loc)
+    for gid, v in GP.GALLERY.items():
+        LOCAL["gallery/" + gid] = _n(v[0])
+        SITE.setdefault(_n(v[0]), (v[1], v[2], v[3], v[4], v[5]))
+    for key, v in A.LEGEND_PHOTOS.items():
+        LOCAL["legends/" + key] = _n(v[0])
+        SITE.setdefault(_n(v[0]), (v[1], v[2], v[3], v[4], v[5]))
+    for p in TN.PAIRS:
+        for side in ("then", "now"):
+            t = p.get(side)
+            if t:
+                LOCAL[f"thennow/{p['id']}-{side}"] = _n(t[0])
+                SITE.setdefault(_n(t[0]), (t[1], t[2], t[3], p["en"], p["cy"]))
+    for f, v in PX.EXTRA.items():
+        SITE.setdefault(_n(f), (v[0], v[1], v[2], v[3], v[4]))
+    for d in (PH.PLACE_PHOTOS, PH.PERSON_PHOTOS):
+        for v in d.values():
+            if _n(v[0]) not in SITE:
+                SITE[_n(v[0])] = (v[3] if len(v) > 3 else "", "", "", v[1], v[2])
+    # the word strips of the home page are cut from gallery pictures (tools/make_marquee_pictures.py)
+    try:
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("mq", os.path.join(_HERE, "..", "tools", "make_marquee_pictures.py"))
+        src = open(spec.origin, encoding="utf-8").read()
+        for k, g in re.findall(r'"(\w+)": \("gallery/([\w-]+)\.webp"', src):
+            if "gallery/" + g in LOCAL:
+                LOCAL["mq/" + k] = LOCAL["gallery/" + g]
+    except OSError:
+        pass
+    leys = ("Map: Ordnance Survey One-inch Popular Edition (1919–1926), courtesy of the National Library of Scotland, CC BY",
+            "Map: Arolwg Ordnans, One-inch Popular Edition (1919–1926), drwy garedigrwydd Llyfrgell Genedlaethol yr Alban, CC BY")
+    if os.path.isdir(os.path.join(_HERE, "static", "leys")):
+        for f in os.listdir(os.path.join(_HERE, "static", "leys")):
+            NOTE["leys/" + f.rsplit(".", 1)[0]] = leys
+
+
+_IMG = re.compile(r'(?:src|srcset|data-src|data-full|href)="([^"]+)"|url\(["\']?([^"\')]+)')
+_FILE = re.compile(r'commons\.wikimedia\.org/wiki/(?:File|Special:FilePath)[:/]([^"#?<\s]+)')
+
+
+def _key(u):
+    """The picture a src points at, as a LOCAL key, or None."""
+    u = u.split("?")[0].split("#")[0]
+    m = re.search(r'(?:^|/)(photos|gallery|legends|thennow|mq|leys|t)/([^/]+)\.(?:webp|jpg|jpeg|png)$', u)
+    if not m:
+        return None
+    d, name = m.groups()
+    if d == "t":   # a small card copy: t/photos-x.webp is photos/x-s.webp (src/thumbs.py)
+        d, _, name = name.partition("-")
+    name = re.sub(r"-s$", "", name)
+    return f"{d}/{name}"
+
+
+def credit(f):
+    """(by, licence, licence link) for a Commons file: the site's own line where it names a licence, else Commons."""
+    s, c = SITE.get(f), CC.get(f, {})
+    by = (s[0] if s and s[0] else "") or c.get("by", "")
+    lic, licu = (s[1], s[2]) if s and s[1] else (c.get("lic", ""), c.get("licu", ""))
+    if s and s[0] and not s[1] and c.get("lic"):
+        # an old credit with the licence written into it ("Romary, CC BY 2.5"): keep the name, take the licence from Commons
+        by = re.sub(r",?\s*(CC[ -]?BY[^,]*|CC0|Public domain|OGL[^,]*)$", "", by).strip(" ,") or c.get("by", "")
+        lic, licu = c.get("lic", ""), c.get("licu", "")
+    if not licu and lic.lower().startswith("public domain"):
+        licu = _PD
+    by = re.sub(r"\s+", " ", by).strip()
+    if not by and "Wellcome" in f:
+        by = "Wellcome Collection"
+    if len(by) > 140:
+        by = by[:137].rsplit(" ", 1)[0] + "…"
+    return by, lic, licu
+
+
+def _title(f, cy):
+    s = SITE.get(f)
+    if s and (s[4] if cy else s[3]):
+        t = s[4] if cy else s[3]
+    else:
+        t = re.sub(r"\.(jpe?g|png|tiff?|gif|svg|webp)$", "", f, flags=re.I)
+    return t if len(t) <= 110 else t[:107].rsplit(" ", 1)[0] + "…"
+
+
+def line(f, cy=False):
+    e = html.escape
+    by, lic, licu = credit(f)
+    if cy and lic.lower().startswith("public domain"):
+        lic = "Parth cyhoeddus"
+    lic_html = f'<a href="{e(licu)}" target="_blank" rel="noopener license">{e(lic)}</a>' if lic and licu else e(lic)
+    bits = " · ".join(x for x in (e(by), lic_html) if x)
+    return (f'<a href="{COMMONS}{quote(f.replace(" ", "_"), safe="")}" target="_blank" rel="noopener">{e(_title(f, cy))}</a>'
+            + (f" — {bits}" if bits else ""))
+
+
+CSS = (".pic-cr{padding-block:0 2.2rem!important}.pic-cr details{border-top:1px solid var(--line);padding-top:1.2rem}"
+       ".pic-cr summary{cursor:pointer;font:500 .8rem/1.6 var(--f-mono);letter-spacing:.03em;color:var(--muted)}"
+       ".pic-cr ul{margin:.8rem 0 0;padding-left:1.1rem;columns:22rem auto;column-gap:2rem}"
+       ".pic-cr li{font-size:.8rem;line-height:1.5;color:var(--muted);margin:0 0 .35rem;break-inside:avoid}"
+       ".pic-cr a{color:var(--ink)}.pic-cr p{font-size:.8rem;color:var(--muted);margin:.8rem 0 0}")
+
+
+def _credited(f, body, have):
+    """Is this picture's credit already on the page: its Commons link, and its maker and licence where the licence asks for them?"""
+    if f not in have:
+        return False
+    by, lic, _u = credit(f)
+    low = lic.lower()
+    if not lic or low.startswith(("public domain", "cc0", "pdm", "no restrictions", "no known")):
+        return True
+    return (not by or html.escape(by[:24]) in body) and html.escape(lic) in body
+
+
+def add(doc, cy=False):
+    """Add the credits for the pictures on this page that are not credited on it yet, just above the footer."""
+    at = doc.find('<footer class="site-foot"')
+    if at < 0 or "pic-cr" in doc:
+        return doc
+    body = doc[:at]
+    have = {_n(x) for x in _FILE.findall(body)}
+    seen, listed, rows, notes = set(), set(), [], []
+    for a, b in _IMG.findall(body):
+        for part in (a or b).split(","):
+            k = _key(part.strip().split(" ")[0])
+            if not k or k in seen:
+                continue
+            seen.add(k)
+            f = LOCAL.get(k)
+            if f and f not in listed and not _credited(f, body, have):
+                listed.add(f)
+                rows.append(line(f, cy))
+            elif not f and k in NOTE and NOTE[k] not in notes and "National Library of Scotland" not in body and "Llyfrgell Genedlaethol yr Alban" not in body:
+                notes.append(NOTE[k])
+    rows += [html.escape(n[1] if cy else n[0]) for n in notes]
+    if not rows:
+        return doc
+    head = "Cydnabod y lluniau ar y dudalen hon" if cy else "Picture credits for this page"
+    more = ('Gwnaed y lluniau gan y bobl a enwir, ac fe’u defnyddir dan y trwyddedau a ddangosir. '
+            '<a href="picture-credits.html">Pob llun ar y wefan</a>') if cy else (
+           'Each picture belongs to the person named and is used under the licence shown. '
+           '<a href="picture-credits.html">Every picture on the site</a>')
+    block = (f'<section class="tight pic-cr"><style>{CSS}</style><div class="wrap"><details><summary>{head} ({len(rows)})</summary>'
+             f'<ul>{"".join(f"<li>{r}</li>" for r in rows)}</ul><p>{more}</p></details></div></section>\n')
+    i = doc.rfind("</main>", 0, at)
+    i = i if i >= 0 else at
+    return doc[:i] + block + doc[i:]
+
+
+def all_files():
+    return sorted(set(LOCAL.values()), key=lambda f: _title(f, False).lower())
+
+
+def page_main(g):
+    """The main part of picture-credits.html: every picture kept on the site, with its maker and licence."""
+    bi, hero, section = g["bi"], g["hero"], g["section"]
+    files = all_files()
+    rows = "".join(f'<li><span class="l-en" lang="en">{line(f)}</span><span class="l-cy" lang="cy">{line(f, True)}</span></li>' for f in files)
+    intro = bi(f"All {len(files):,} pictures kept on this site, with the person or collection that made each one and the licence it is shared under. "
+               "Almost all come from Wikimedia Commons; each title links to the picture’s page there. The words of this site are shared under CC BY-NC 4.0 (see the foot of any page); "
+               "these pictures keep their own licences, so if you reuse one, credit it as shown here. Anything wrong? Email hello@historyofwales.cymru and it will be put right or taken down straight away.",
+               f"Pob un o’r {len(files):,} llun a gedwir ar y wefan hon, gyda’r person neu’r casgliad a’i gwnaeth a’r drwydded y’i rhennir dani. "
+               "Daw bron pob un o Wikimedia Commons; mae pob teitl yn mynd at dudalen y llun yno. Rhennir geiriau’r wefan dan CC BY-NC 4.0 (gweler troed unrhyw dudalen); "
+               "mae’r lluniau hyn yn cadw eu trwyddedau eu hunain, felly os ailddefnyddiwch un, cydnabyddwch ef fel y dangosir yma. Rhywbeth o’i le? E-bostiwch hello@historyofwales.cymru a chaiff ei gywiro neu ei dynnu i lawr ar unwaith.",
+               "p")
+    other = bi("Other things made by others: fonts Figtree, Gloock and JetBrains Mono (SIL Open Font Licence); three.js (MIT); the dragon of the flag (flag-icons, MIT); "
+               "3D court surfaces and the castle stone from Poly Haven (CC0); soft shadows N8AO (CC0); the fire sound, “Fireplace” by inchadney on Freesound (CC0); "
+               "people’s bodies in the 3D work from MakeHuman (CC0); old Ordnance Survey maps courtesy of the National Library of Scotland (CC BY); "
+               "Cadw’s scheduled monuments under the Open Government Licence v3.0; mountain heights from Mapzen Terrain Tiles (SRTM, EU-DEM and other open data); "
+               "Welsh voice clips from Lingua Libre speakers (CC BY-SA) and Bangor University’s Welsh voice (CC BY); read-aloud audio made with Microsoft Azure voices.",
+               "Pethau eraill a wnaed gan eraill: ffontiau Figtree, Gloock a JetBrains Mono (SIL Open Font Licence); three.js (MIT); draig y faner (flag-icons, MIT); "
+               "arwynebau’r llysoedd 3D a cherrig y castell o Poly Haven (CC0); cysgodion meddal N8AO (CC0); sŵn y tân, “Fireplace” gan inchadney ar Freesound (CC0); "
+               "cyrff pobl yn y gwaith 3D o MakeHuman (CC0); hen fapiau’r Arolwg Ordnans drwy garedigrwydd Llyfrgell Genedlaethol yr Alban (CC BY); "
+               "henebion cofrestredig Cadw dan y Drwydded Llywodraeth Agored v3.0; uchder y mynyddoedd o Mapzen Terrain Tiles (SRTM, EU-DEM a data agored eraill); "
+               "clipiau llais Cymraeg gan siaradwyr Lingua Libre (CC BY-SA) a llais Cymraeg Prifysgol Bangor (CC BY); sain darllen yn uchel a wnaed â lleisiau Microsoft Azure.",
+               "p")
+    css = (f"<style>{CSS}.pc-list{{margin:0;padding-left:1.2rem;columns:24rem auto;column-gap:2.4rem}}"
+           ".pc-list li{font-size:.85rem;line-height:1.5;margin:0 0 .45rem;break-inside:avoid;color:var(--muted)}.pc-list a{color:var(--ink)}</style>")
+    return (hero("modern", f'<a href="index.html">History of Wales</a> / <a href="about.html">{bi("About", "Amdani")}</a>', "", "About this site", "Am y wefan hon",
+                 "Picture credits", "Cydnabod y lluniau")
+            + section(f'{css}<div class="ab-text">{intro}{other}</div><ul class="pc-list">{rows}</ul>'))

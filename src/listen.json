@@ -3076,34 +3076,52 @@
   "cy": {
    "file": "event-dafydd-ap-gwilym-cy.m4a",
    "release": "listen-event-cy",
-   "secs": 86.0,
+   "secs": 990.3,
    "marks": [
-    39.91,
-    57.0,
-    71.94
+    69.71,
+    154.88,
+    218.01,
+    294.78,
+    468.32,
+    580.4,
+    628.88,
+    689.46,
+    739.73,
+    770.62,
+    858.2,
+    926.74
    ],
-   "hash": "a808ff628b81",
+   "hash": "77de0c04dfba",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 341688
+   "bytes": 3979918
   },
   "en": {
    "file": "event-dafydd-ap-gwilym-en.m4a",
    "release": "listen-event-en",
-   "secs": 78.2,
+   "secs": 885.0,
    "marks": [
-    37.19,
-    50.96,
-    64.58
+    67.12,
+    141.71,
+    198.6,
+    272.76,
+    428.34,
+    526.16,
+    567.84,
+    616.94,
+    669.08,
+    697.26,
+    771.35,
+    827.62
    ],
-   "hash": "b236b7f68b71",
+   "hash": "a83d548bec3a",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 317247
+   "bytes": 3643349
   }
  },
  "event-dafydd-fights-on": {
@@ -21220,7 +21238,7 @@
   "cy": {
    "file": "person-dafydd-ap-gwilym-cy.m4a",
    "release": "listen-person-cy",
-   "secs": 264.4,
+   "secs": 328.2,
    "marks": [
     57.45,
     82.8,
@@ -21228,19 +21246,20 @@
     137.6,
     168.25,
     199.56,
-    228.11
+    228.11,
+    291.87
    ],
-   "hash": "4b82a771c7c1",
+   "hash": "2b3a89c72aee",
    "voice": "azure:cy-GB-NiaNeural",
    "engine": "azure",
    "voice_name": "Nia",
    "bitrate": "32k",
-   "bytes": 1066484
+   "bytes": 1322938
   },
   "en": {
    "file": "person-dafydd-ap-gwilym-en.m4a",
    "release": "listen-person-en",
-   "secs": 240.1,
+   "secs": 300.8,
    "marks": [
     52.74,
     77.05,
@@ -21248,14 +21267,15 @@
     128.24,
     156.47,
     184.61,
-    209.24
+    209.24,
+    269.94
    ],
-   "hash": "572a432b2364",
+   "hash": "4b8566ef60f6",
    "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
    "engine": "azure",
    "voice_name": "Ada",
    "bitrate": "32k",
-   "bytes": 985099
+   "bytes": 1232759
   }
  },
  "person-dafydd-ap-llywelyn": {
@@ -43613,6 +43633,62 @@
    "voice_name": "Ada",
    "bitrate": "32k",
    "bytes": 2135293
+  }
+ },
+ "slate-roofing-the-world": {
+  "cy": {
+   "file": "slate-roofing-the-world-cy.m4a",
+   "release": "listen",
+   "secs": 1954.5,
+   "marks": [
+    157.97,
+    312.69,
+    474.39,
+    619.5,
+    776.66,
+    896.29,
+    1048.07,
+    1080.06,
+    1237.45,
+    1398.19,
+    1498.51,
+    1590.44,
+    1727.97,
+    1802.34
+   ],
+   "hash": "e1d5b2bfdac8",
+   "voice": "azure:cy-GB-NiaNeural",
+   "engine": "azure",
+   "voice_name": "Nia",
+   "bitrate": "32k",
+   "bytes": 7991952
+  },
+  "en": {
+   "file": "slate-roofing-the-world-en.m4a",
+   "release": "listen",
+   "secs": 1642.6,
+   "marks": [
+    142.39,
+    269.04,
+    399.31,
+    515.67,
+    643.41,
+    740.21,
+    868.29,
+    896.74,
+    1026.12,
+    1153.29,
+    1234.95,
+    1318.95,
+    1428.49,
+    1492.01
+   ],
+   "hash": "7334a96e32b2",
+   "voice": "azure:en-GB-AdaMultilingualNeural+cy2",
+   "engine": "azure",
+   "voice_name": "Ada",
+   "bitrate": "32k",
+   "bytes": 6840374
   }
  },
  "stones": {
