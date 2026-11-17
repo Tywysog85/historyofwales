@@ -32,6 +32,8 @@ def url(ref, small=False):
 
 def bg_style(ref_or_path, small=False):
     """The style attribute for one panel's own picture (class "pbg")."""
+    if ref_or_path.startswith("http"):  # a Commons picture not yet kept on the site ("Fetch photos" keeps it): no background
+        return ""
     path = ref_or_path if "/" in ref_or_path and ":" not in ref_or_path else url(ref_or_path, small)
     if path and small and not path.startswith("t/"):
         path = TH.thumb(path)
