@@ -3,7 +3,8 @@ like /en/places/caernarfon and /cy/lleoedd/caernarfon, instead of /place-caernar
 
 The build still names pages the old way inside (pages["place-caernarfon.html"], links like href="place-caernarfon.html"),
 so nothing else in the build has to know. At the very end relocate() moves each page to its new file and rewrites every
-link that points at a page. The old addresses are gone: there are no forwarding pages (Ifan's choice).
+link that points at a page. There are no forwarding pages; since 17 November 2026 Cloudflare answers the old addresses
+with a 301 to the new ones (redirects() below, Ifan's choice), until search engines stop asking for them.
 
 The rule is the same here and in the small script at the top of every page (SHIM), which rewrites the links that the
 page's own scripts make (search results, the map, the quiz...), so both always agree:
@@ -262,4 +263,78 @@ def findable(files):
                 hub = file_for(("cy/" if lang == "cy" else "") + sec[2] + ".html")
                 if hub in have and hub not in inmenu:
                     probs.append(f"{hub}: a section's list page, but not in the Menu or the footer")
+    return probs
+
+
+# ---------- old addresses forward to the new ones (Ifan, 17 November 2026) ----------
+# Crawlers and old links (bookmarks, weekly emails sent before 16 November) still ask for /person-x.html and
+# /cy/story-x.html. Cloudflare Pages reads _redirects and answers those with a 301 to the new address. These are not
+# pages: one rule per section covers every person, place, event... Ifan wants them taken out once Google, Bing and the
+# other search engines have stopped asking for the old addresses (SKILLS.md, "Old addresses forward to the new ones").
+# Cloudflare checks _redirects before it looks for a file, so build.py runs check_redirects() to make sure no rule can
+# catch a real file. Limits: 2,000 rules with an exact address and 100 with a :placeholder.
+def redirects(names):
+    """The forwarding rules for _redirects, from the old page names ('person-x.html', 'cy/timeline.html'...)."""
+    rules = []
+    for name in sorted(n for n in names if n.endswith(".html") and n not in STAY):
+        lang, base = _parts(name)
+        pre, _, rest = base.partition("-")
+        if lang == "cy" and base in CY_NAMES:
+            rules.append(f"/{name} {url_for(name)} 301")   # a Welsh name of its own: an exact rule, ahead of the section's
+            continue
+        if base == "index" or (rest and pre in SECTIONS and base not in INDEX):
+            continue   # the home pages stay put; section pages are covered by one rule each, below
+        new = url_for(name)
+        for old in ("/" + name, "/" + name[:-5]):
+            if old not in (new, new.rstrip("/")) and old[1:] != file_for(name):   # still there: Cloudflare finds it itself
+                rules.append(f"{old} {new} 301")
+    for pre, (en, cy, _) in SECTIONS.items():
+        rules.append(f"/{pre}-:slug.html /en/{en}/:slug 301")
+        rules.append(f"/cy/{pre}-:slug.html /cy/{cy}/:slug 301")
+    return rules
+
+
+def _rule_regex(src):
+    """The same pattern Cloudflare makes from a rule (workers-shared rules-engine: * and :name)."""
+    s = "(?P<splat>.*)".join(re.escape(p) for p in src.split("*"))
+    s = re.sub(r":([A-Za-z]\w*)", lambda m: f"(?P<{m.group(1)}>[^/]+)", s)
+    return re.compile("^" + s + "$")
+
+
+def check_redirects(rules, names, served):
+    """Problems with the rules (empty when all is well): a rule that would catch a real file or address, an old
+    address that would land somewhere other than its page, or too many rules for Cloudflare."""
+    parsed = [(r.split()[0], r.split()[1]) for r in rules]
+    static = {s: t for s, t in parsed if "*" not in s and ":" not in s}
+    dynamic = [(_rule_regex(s), t) for s, t in parsed if "*" in s or ":" in s]
+    probs = []
+    if len(static) > 2000 or len(dynamic) > 100:
+        probs.append(f"too many rules: {len(static)} exact (most 2,000), {len(dynamic)} with a placeholder (most 100)")
+
+    def go(path):
+        if path in static:
+            return static[path]
+        for rx, t in dynamic:
+            m = rx.match(path)
+            if m:
+                for k, v in m.groupdict().items():
+                    t = t.replace(":" + k, v)
+                return t
+        return None
+
+    real = set()
+    for f in served:
+        real.add("/" + f)
+        if f.endswith("index.html"):
+            real.add("/" + f[:-len("index.html")])
+        elif f.endswith(".html"):
+            real.add("/" + f[:-5])
+    for p in sorted(real):
+        if go(p) is not None:
+            probs.append(f"{p} is a real file or page, but a rule would send it to {go(p)}")
+    for name in names:
+        if name.endswith(".html") and name not in STAY and _parts(name)[1] != "index" and "/" + name not in real:
+            want, got = url_for(name), go("/" + name)
+            if got != want:
+                probs.append(f"/{name} would go to {got}, not {want}")
     return probs

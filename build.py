@@ -5794,6 +5794,11 @@ def main():
     for f in os.listdir(os.path.join(SRC, "static")):
         sp = os.path.join(SRC, "static", f)
         (shutil.copytree if os.path.isdir(sp) else shutil.copy)(sp, os.path.join(out, f))
+    # Old addresses (/person-x.html, before 16 November 2026) forward to the new ones: rules added under the hand-written
+    # lines of src/static/_redirects, which Cloudflare Pages reads (src/routes.py, redirects()).
+    fwd = ROUTES.redirects(pages)
+    with open(os.path.join(out, "_redirects"), "a", encoding="utf-8") as fh:
+        fh.write("\n# Old page addresses (before 16 November 2026) -> new ones. Made by build.py from src/routes.py.\n" + "\n".join(fwd) + "\n")
     if TH.OK:
         print(f"Made {TH.write(out)} small card pictures")
     small = SH.report()  # pictures whose only copy is small, shown smaller than their space (src/sharp.py)
@@ -5815,6 +5820,14 @@ def main():
         write(os.path.join(out, name), text)
     write(os.path.join(out, SEO.LASTMOD_FILE), json.dumps(marks, separators=(",", ":"), sort_keys=True))
     write(os.path.join(out, SEO.INDEXNOW_KEY + ".txt"), SEO.INDEXNOW_KEY)   # lets Bing know the site is ours (tools/indexnow.py)
+    # Cloudflare looks at _redirects before files, so no forwarding rule may catch a real file or page.
+    served = [os.path.relpath(os.path.join(b, f), out).replace(os.sep, "/") for b, _d, fs in os.walk(out) for f in fs]
+    bad_fwd = ROUTES.check_redirects(fwd, pages, served)
+    if bad_fwd:
+        print(f"FORWARDING RULES WRONG: {len(bad_fwd)} problem(s) in _redirects (src/routes.py, redirects()):")
+        print("\n".join("  " + b for b in bad_fwd[:100]))
+        sys.exit(1)
+    print(f"Old addresses forward to new ones: {len(fwd)} rules in _redirects")
     if "--artifact" in sys.argv:
         a = os.path.join(ROOT, "_artifact")
         shutil.rmtree(a, ignore_errors=True)
