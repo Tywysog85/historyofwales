@@ -1,0 +1,166 @@
+=== PAGE: https://cronfa.swansea.ac.uk/Record/cronfa52632/Details
+Staff View: Oxygen isotope dendrochronology of Llwyn Celyn; One of the oldest houses in Wales
+Cite this
+Text this
+-->
+Export Record
+Export to RefWorks
+Export to EndNoteWeb
+Export to EndNote
+Export to BibTeX
+Add to Book Bag
+Remove from Book Bag
+Journal article
+2096 views 394 downloads
+Oxygen isotope dendrochronology of Llwyn Celyn; One of the oldest houses in Wales
+Danny McCarroll,
+Neil Loader ,
+Daniel Miles,
+Caroline Stanford,
+Richard Suggett,
+Christopher Bronk Ramsey,
+Ross Cook,
+Darren Davies,
+Giles Young
+Dendrochronologia, Volume: 58, Start page: 125653
+Swansea University Authors:
+Danny McCarroll , Neil Loader , Darren Davies , Giles Young
+PDF | Version of Record
+Distributed under the terms of a Creative Commons Attribution 4.0 License (CC-BY).
+Download (3.14MB)
+Check full text
+DOI (Published version): 10.1016/j.dendro.2019.125653
+Abstract
+We report the application of oxygen isotope dendrochronology to date a high-status and remarkably unaltered late medieval hall house on the eastern border of South Wales. The oak timbers have either short and complacent ring series, or very strong growth disturbance, and none were suitable for ring-...
+Full description
+Published in:
+Dendrochronologia
+ISSN:
+1125-7865
+Published:
+Elsevier BV
+2019
+Online Access:
+Check full text
+URI:
+https://cronfa.swan.ac.uk/Record/cronfa52632
+Description
+Staff View
+first_indexed
+2019-11-02T13:12:34Z
+last_indexed
+2020-10-03T03:13:10Z
+id
+cronfa52632
+recordtype
+SURis
+fullrecord
+<?xml version="1.0"?><rfc1807><datestamp>2020-10-02T16:15:52.7218954</datestamp><bib-version>v2</bib-version><id>52632</id><entry>2019-11-02</entry><title>Oxygen isotope dendrochronology of Llwyn Celyn; One of the oldest houses in Wales</title><swanseaauthors><author><sid>6d181d926aaac8932c2bfa8d0e7f6960</sid><ORCID/><firstname>Danny</firstname><surname>McCarroll</surname><name>Danny McCarroll</name><active>true</active><ethesisStudent>false</ethesisStudent></author><author><sid>8267a62100791965d08df6a7842676e6</sid><ORCID>0000-0002-6841-1813</ORCID><firstname>Neil</firstname><surname>Loader</surname><name>Neil Loader</name><active>true</active><ethesisStudent>false</ethesisStudent></author><author><sid>9fa284670cd135b40307d8550bfbb306</sid><ORCID/><firstname>Darren</firstname><surname>Davies</surname><name>Darren Davies</name><active>true</active><ethesisStudent>false</ethesisStudent></author><author><sid>e0c807e6b9b663f1c297feecd2f54c3a</sid><ORCID/><firstname>Giles</firstname><surname>Young</surname><name>Giles Young</name><active>true</active><ethesisStudent>false</ethesisStudent></author></swanseaauthors><date>2019-11-02</date><abstract>We report the application of oxygen isotope dendrochronology to date a high-status and remarkably unaltered late medieval hall house on the eastern border of South Wales. The oak timbers have either short and complacent ring series, or very strong growth disturbance, and none were suitable for ring-width dendrochronology. By using stable oxygen isotopes from the latewood cellulose, rather than ring widths, it was possible to cross-match and date all 14 timber samples and to provide felling dates related to several phases of building. The hall and solar cross-wing were constructed shortly after 1420CE, which is remarkably early. The house was upgraded using timbers felled in the winter of 1695/6CE by ceiling over of the hall and inserting a chimney. A separate small domestic building was added at the same time and the addition of the kitchen is likely to be contemporaneous. A substantial beast house was added a few years before the house was refurbished, emphasising the importance of cattle as the main source of wealth. A small barn with timbers felled in spring 1843 CE was added later. Llwyn Celyn is one of the most important domestic buildings in Wales, but without the new approach none of the phases of its evolution could have been dated precisely. Oxygen isotope dendrochronology has enormous potential for dating timbers that have small numbers of rings and/or show severe growth disturbance and it works well in regions where tree growth is not strongly constrained by climate. The research was generously supported by the Leverhulme Trust, Natural Environment Research Council, Landmark Trust and the UK National Lottery Heritage Fund.</abstract><type>Journal Article</type><journal>Dendrochronologia</journal><volume>58</volume><paginationStart>125653</paginationStart><publisher>Elsevier BV</publisher><issnPrint>1125-7865</issnPrint><keywords>Stable isotopes, Dating, Mediaeval, Medieval, Hall house</keywords><publishedDay>1</publishedDay><publishedMonth>12</publishedMonth><publishedYear>2019</publishedYear><publishedDate>2019-12-01</publishedDate><doi>10.1016/j.dendro.2019.125653</doi><url/><notes/><college>COLLEGE NANME</college><CollegeCode>COLLEGE CODE</CollegeCode><institution>Swansea University</institution><apcterm/><funders>NERC, Leverhulme, UKRI, NE/P011527/1</funders><lastEdited>2020-10-02T16:15:52.7218954</lastEdited><Created>2019-11-02T07:38:46.9955607</Created><path><level id="1">Faculty of Science and Engineering</level><level id="2">School of Biosciences, Geography and Physics - Geography</level></path><authors><author><firstname>Danny</firstname><surname>McCarroll</surname><orcid/><order>1</order></author><author><firstname>Neil</firstname><surname>Loader</surname><orcid>0000-0002-6841-1813</orcid><order>2</order></author><author><firstname>Daniel</firstname><surname>Miles</surname><order>3</order></author><author><firstname>Caroline</firstname><surname>Stanford</surname><order>4</order></author><author><firstname>Richard</firstname><surname>Suggett</surname><order>5</order></author><author><firstname>Christopher Bronk</firstname><surname>Ramsey</surname><order>6</order></author><author><firstname>Ross</firstname><surname>Cook</surname><order>7</order></author><author><firstname>Darren</firstname><surname>Davies</surname><orcid/><order>8</order></author><author><firstname>Giles</firstname><surname>Young</surname><orcid/><order>9</order></author></authors><documents><document><filename>52632__18309__2574893a89854d91868cae17b448ce80.pdf</filename><originalFilename>1-s2.0-S1125786519301493-main.pdf</originalFilename><uploaded>2020-10-02T16:01:21.3879492</uploaded><type>Output</type><contentLength>3287423</contentLength><contentType>application/pdf</contentType><version>Version of Record</version><cronfaStatus>true</cronfaStatus><documentNotes>Distributed under the terms of a Creative Commons Attribution 4.0 License (CC-BY).</documentNotes><copyrightCorrect>true</copyrightCorrect><language>eng</language><licence>https://creativecommons.org/licenses/by/4.0/</licence></document></documents><OutputDurs/></rfc1807>
+spelling
+2020-10-02T16:15:52.7218954 v2 52632 2019-11-02 Oxygen isotope dendrochronology of Llwyn Celyn; One of the oldest houses in Wales 6d181d926aaac8932c2bfa8d0e7f6960 Danny McCarroll Danny McCarroll true false 8267a62100791965d08df6a7842676e6 0000-0002-6841-1813 Neil Loader Neil Loader true false 9fa284670cd135b40307d8550bfbb306 Darren Davies Darren Davies true false e0c807e6b9b663f1c297feecd2f54c3a Giles Young Giles Young true false 2019-11-02 We report the application of oxygen isotope dendrochronology to date a high-status and remarkably unaltered late medieval hall house on the eastern border of South Wales. The oak timbers have either short and complacent ring series, or very strong growth disturbance, and none were suitable for ring-width dendrochronology. By using stable oxygen isotopes from the latewood cellulose, rather than ring widths, it was possible to cross-match and date all 14 timber samples and to provide felling dates related to several phases of building. The hall and solar cross-wing were constructed shortly after 1420CE, which is remarkably early. The house was upgraded using timbers felled in the winter of 1695/6CE by ceiling over of the hall and inserting a chimney. A separate small domestic building was added at the same time and the addition of the kitchen is likely to be contemporaneous. A substantial beast house was added a few years before the house was refurbished, emphasising the importance of cattle as the main source of wealth. A small barn with timbers felled in spring 1843 CE was added later. Llwyn Celyn is one of the most important domestic buildings in Wales, but without the new approach none of the phases of its evolution could have been dated precisely. Oxygen isotope dendrochronology has enormous potential for dating timbers that have small numbers of rings and/or show severe growth disturbance and it works well in regions where tree growth is not strongly constrained by climate. The research was generously supported by the Leverhulme Trust, Natural Environment Research Council, Landmark Trust and the UK National Lottery Heritage Fund. Journal Article Dendrochronologia 58 125653 Elsevier BV 1125-7865 Stable isotopes, Dating, Mediaeval, Medieval, Hall house 1 12 2019 2019-12-01 10.1016/j.dendro.2019.125653 COLLEGE NANME COLLEGE CODE Swansea University NERC, Leverhulme, UKRI, NE/P011527/1 2020-10-02T16:15:52.7218954 2019-11-02T07:38:46.9955607 Faculty of Science and Engineering School of Biosciences, Geography and Physics - Geography Danny McCarroll 1 Neil Loader 0000-0002-6841-1813 2 Daniel Miles 3 Caroline Stanford 4 Richard Suggett 5 Christopher Bronk Ramsey 6 Ross Cook 7 Darren Davies 8 Giles Young 9 52632__18309__2574893a89854d91868cae17b448ce80.pdf 1-s2.0-S1125786519301493-main.pdf 2020-10-02T16:01:21.3879492 Output 3287423 application/pdf Version of Record true Distributed under the terms of a Creative Commons Attribution 4.0 License (CC-BY). true eng https://creativecommons.org/licenses/by/4.0/
+title
+Oxygen isotope dendrochronology of Llwyn Celyn; One of the oldest houses in Wales
+spellingShingle
+Oxygen isotope dendrochronology of Llwyn Celyn; One of the oldest houses in Wales
+Danny McCarroll
+Neil Loader
+Darren Davies
+Giles Young
+title_short
+Oxygen isotope dendrochronology of Llwyn Celyn; One of the oldest houses in Wales
+title_full
+Oxygen isotope dendrochronology of Llwyn Celyn; One of the oldest houses in Wales
+title_fullStr
+Oxygen isotope dendrochronology of Llwyn Celyn; One of the oldest houses in Wales
+title_full_unstemmed
+Oxygen isotope dendrochronology of Llwyn Celyn; One of the oldest houses in Wales
+title_sort
+Oxygen isotope dendrochronology of Llwyn Celyn; One of the oldest houses in Wales
+author_id_str_mv
+6d181d926aaac8932c2bfa8d0e7f6960
+8267a62100791965d08df6a7842676e6
+9fa284670cd135b40307d8550bfbb306
+e0c807e6b9b663f1c297feecd2f54c3a
+author_id_fullname_str_mv
+6d181d926aaac8932c2bfa8d0e7f6960_***_Danny McCarroll
+8267a62100791965d08df6a7842676e6_***_Neil Loader
+9fa284670cd135b40307d8550bfbb306_***_Darren Davies
+e0c807e6b9b663f1c297feecd2f54c3a_***_Giles Young
+author
+Danny McCarroll
+Neil Loader
+Darren Davies
+Giles Young
+author2
+Danny McCarroll
+Neil Loader
+Daniel Miles
+Caroline Stanford
+Richard Suggett
+Christopher Bronk Ramsey
+Ross Cook
+Darren Davies
+Giles Young
+format
+Journal article
+container_title
+Dendrochronologia
+container_volume
+58
+container_start_page
+125653
+publishDate
+2019
+institution
+Swansea University
+issn
+1125-7865
+doi_str_mv
+10.1016/j.dendro.2019.125653
+publisher
+Elsevier BV
+college_str
+Faculty of Science and Engineering
+hierarchytype
+hierarchy_top_id
+facultyofscienceandengineering
+hierarchy_top_title
+Faculty of Science and Engineering
+hierarchy_parent_id
+facultyofscienceandengineering
+hierarchy_parent_title
+Faculty of Science and Engineering
+department_str
+School of Biosciences, Geography and Physics - Geography{{{_:::_}}}Faculty of Science and Engineering{{{_:::_}}}School of Biosciences, Geography and Physics - Geography
+document_store_str
+1
+active_str
+0
+description
+We report the application of oxygen isotope dendrochronology to date a high-status and remarkably unaltered late medieval hall house on the eastern border of South Wales. The oak timbers have either short and complacent ring series, or very stron
+
+=== PAGE: https://www.theartnewspaper.com/2018/12/17/how-pioneering-climate-change-science-dated-one-of-britains-oldest-houses
+Heritage
+news
+How pioneering climate-change science dated one of Britain's oldest houses
+Landmark Trust's restoration finds that oak timber used to build Welsh house was felled in the winters of 1418-19 and 1420-21
+Maev Kennedy
+17 December 2018
+Share
+The Landmark Trust's 200th and most complex building restoration used oxygen isotope analysis to date the oak timber © John Miller/Landmark Trust
+Was the summer of 2018 really a parade of parched weeks of simmering heat? The oak trees still growing on Welsh hillsides will carry the memory deep within their timber, as they do of the summers of torrential rain when a river flowed through the back door of one of the oldest continuously occupied houses in Britain, along the flagstoned hall and out the front door.
+A pioneering dating technique that analyses the stable isotopes of oxygen and carbon locked within the timber, originally from the rain that fell on the living tree, has been used successfully for the first time to date an ancient building. It revealed that Llwyn Celyn, a wonderful and puzzling house in the Black Mountains just restored by the Landmark Trust from a state of near-collapse at a cost of £4.2m, dates from around 1421, more than half a century earlier than had been thought.
+The research has implications for securely dating other buildings where the historical record is patchy or missing and dendrochronology—at its simplest, counting the growth ring a tree adds each year—fails when the sample is unsuitable, as it was at Llwyn Celyn. Instead, at the suggestion of Dan Miles of the Oxford Dendrochronology Laboratory, the sample went to the UK Oak Project, a research partnership between scientists at Swansea University’s Department of Geography and the University of Oxford’s Research Laboratory for Archaeology and the History of Art. The technique, cross-referenced with conventional dendrochronology databases, is creating not just a dating system but a chronology of climate change. The tests revealed that the oak was felled in the winters of 1418-19 and 1420-21, dating the building because the timber would have been used unseasoned soon after it was cut.
+Llywn Celyn before restoration © Paul Highnam
+Llwyn Celyn has been in the highest category of listed building since the 1950s, when an inspector from the Ministry of Works made his way there with a clipboard and realised what a treasure lay within farm outbuildings that were a mere three centuries old. The structure, even then nearing dereliction, was no humble farmhouse but a distinguished house with beautiful panelling and elaborately carved timber door frames: historians believe it must be linked to the once wealthy and magnificent nearby Llanthony Priory, although no records have been traced.
+The last serious modernisation was in the 1700s; the Victorian era introduced some flowery wallpaper, and the 20th century brought electricity only to the corner of the building still inhabited. The house was propped up with emergency scaffolding from the 1990s that was itself in danger of complete collapse when Anna Keay, the director of the Landmark Trust, first saw the building. She described it as “thrilling but absolutely terrifying”.
+The last residents were the farming brothers Trevor and Lyndon Powell, who were born and brought up there and moved out in 2014 into a brand-new house to discover for the first time the joys of central heating.
+The building will now earn an income as a holiday rental to secure its future, like all the Landmark Trust properties. The restoration work, including converting outbuildings into an exhibition space on the site’s history and a bunkhouse for hill walkers, was the Landmark Trust’s 200th project and by far its most complex and expensive. Research continues in the hope that somewhere in some dusty archive a document survives that will tell building historians who built it, and why.
+Subscribe to our daily newsletter
+Subscribe
+Heritage Restoration Science Museums & Heritage Landmark Trust Conservation & Preservation
+Share
+
+=== PAGE: https://www.landmarktrust.org.uk/search-and-book/properties/llwyn-celyn-36081/ FAILED HTTP Error 403: Forbidden
+
+=== RAW: https://jukuri.luke.fi/bitstream/10024/545140/1/McCarroll_et_al_2019.pdf saved

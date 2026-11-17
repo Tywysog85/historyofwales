@@ -1,0 +1,3 @@
+=== PAGE: https://discoveringoldwelshhouses.co.uk/ FAILED <urlopen error [Errno 111] Connection refused>
+
+=== PAGE: https://www.discoveringoldwelshhouses.co.uk/history.html FAILED <urlopen error [Errno 111] Connection refused>

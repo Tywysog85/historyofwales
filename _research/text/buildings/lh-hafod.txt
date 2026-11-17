@@ -1,0 +1,194 @@
+=== PAGE: https://coflein.gov.uk/en/site/301421/
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Hafodygarreg
+Details
+Images
+Related Sites
+Related Archives
+Title Hafodygarreg
+NPRN 301421
+Map Reference SO14SW
+Grid Reference SO1077041510
+Unitary (Local) Authority Powys
+Old County Brecknockshire
+Type Of Site BUILDING
+Period Medieval, Post Medieval
+Loading Map
+Description Hafodygarreg is a stone-built, 2-storey 17th-19th century farmhouse of three units, with a surviving medieval cruck truss to a former hall-house with single-bay hall. This cruck spere-truss partition has elaborate cusped braces to king-stud between cranked collar and tie-beam.
+18th/19th century stone-built farm buildings consist of a parrallel barn range and detached cowhouse range at the lower end forming a 'U' shaped group with the house.
+GA Ward, 05/01/2001.
+[Additional:] Tree-ring dating commissioned by RCAHMW. Felling date of Summer 1402 for the surviving cruck reported in 'Vernacular Architecture', vol. 35 (2004), p. 110. Hafodygarreg is the earliest precisely-dated house in Wales. (R. F. Suggett/RCAHMW/2005)
+Featured as 'the oldest house in Wales' in the series Discovering Welsh Houses filmed by Alfresco and shown on BBC TV Winter 2005. (R.F. Suggett/RCAHMW/Jan. 2006)
+ERWOOD, Hafodygarreg (SO 107 415),
+Additional
+Hafodygarreg has the earliest known cruck-truss in Wales with a felling date of summer 1402 (VA 35 (2004), 110).
+The open-hall house developed into a stone-walled storeyed house of hearth-passage type with fireplace inserted
+against the surviving cruck-truss and a fi replace stair giving access to a new upper storey. Further tree-ring dating shows that the hall ceiling and fireplace were inserted in the mid-1570s. A precise felling date of Winter 1574/5 was obtained.
+Dating reported in Vernacular Architecture, Vol. 41 (2010), pp. 113-14. R. F. Suggett/RCAHMW/October 2010.
+Resources Download Type Source Description pdf RCAHMW Exhibitions Bilingual exhibition panel entitled Dyddio blwyddgylch yng Nghymru; Tree-ring dated buildings in Wales, produced by RCAHMW 2013.
+
+=== PAGE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=611
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+611
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+20/10/1952
+Date of Amendment
+Name of Property
+Hafod
+Address
+Location
+Unitary Authority
+Powys
+Community
+Llansilin
+Town
+Locality
+Rhiwlas
+Easting
+320497
+Northing
+332160
+Street Side
+Location
+Reached by a short lane to the north of the Rhiwlas to Rhydycroesau road.
+Description
+Broad Class
+Domestic
+Period
+History
+Possibly as suggested by Hubbard Hafod is planned on the unit system. The east range is aligned downslope and there is a linked west range aligned along the contour.
+The downslope range at east is a remarkable survival, aisled and probably originally timber-framed. Dendrochronology has proecued a felling date of spring 1432 from the aisle trusses of the hall range. Smith appears to follow North in accepting Baker's bold suggestion of a two bay hall, fully aisled, albeit with a second truss similar to the surviving south one 'conjectured'. Only one bay of the hall is definite, however. It was given an upper floor (C16?) and a large chimney was constructed in what was either the lower end of the hall or its cross passage; it was also shortened considerably (losing service rooms or byre?) and its eaves raised.
+The contour range at left was taken by Baker and North to be the earlier, perhaps on the basis of its 750 mm thick walls, and probably C15, but the manner of joining the two blocks raises the possibility it was secondary. It joins (significantly?) at the dais position of the former. It has been considerably lengthened, probably in the C19.
+Exterior
+A farmhouse in two ranges joining at right angles by means of a low link, both ranges are of two storeys but the west range is about 2 m higher. Local quasi-rubble slate stonework with traces of limewash, slate roofs. Stone end chimney to south of the east range, stone chimney to the west of the (original) west range. C19 continuation of the west range in similar materials.
+The east range has upvc windows to west and a doorway to west with a cambered brick arch. The original (east) part of the west range has two small-pane timber-mullion windows above and one similar mullion and transom window below, with iron casements and glazing bars; doorway at right with four-centred stone arch.
+Interior
+The possibly older of the two ranges, the hall range to the east, has two surviving mediaeval arch-braced trusses both of aisled form with king posts and cambered tie beams. The truss to the south is very decoratively carved including main posts in the form of four colonettes separated by thin keels (resembling the posts of the spere truss of Pen-y-bryn near Talwrn in the same Community). The roof has cusped principals, struts and braces, and the south truss has a king post carved as a cluster of small colonnettes with cap and base. The soffit of the arch-braces of the south truss carries late Gothic (C15/16) pierced tracery. The north truss is more utilitarian but has some cusping; Baker considered it to have incorporated a partition, with doors in the aisle openings each side.
+The early part of the other range, to the west, is square, perhaps C17, and has an upper floor divided into four by heavily moulded main beams and joists. There is a trimmed opening in the north-east corner with a C17 quarter-landing staircase with splat balusters. Fireplace at west with two ovens.
+Reason for designation
+A fine example of a small hall house of high status, with an adjoining secondary house in which important early carpentry also survives; the whole of exceptional character and interest notwithstanding minor alteration.
+Sources
+E Hubbard, Clwyd (Buildings of Wales Series, 1986) p. 243;,
+H Hughes [after A Baker], Old Houses of Llansilin. Archaeologica Cambrensis (1898) 154ff;,
+P Smith, Houses of the Welsh Countryside (1988) Maps 10, 15, 16, 20, 21, 22, 24, 35, 43; pp. 95-7; figs 45, 55, 62;,
+Royal Commission on Historic Monuments, Inventory of Denbighshire (1914) p.155;,
+Welsh Dendrochronology Project, Phase 7, Vernacular Architecture, 34,2003.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== PAGE: https://britishlistedbuildings.co.uk/300025674-hafod-y-garreg-erwood
+Hafod y Garreg, Erwood, Powys
+British Listed Buildings
+History in Structure
+Home
+Wales
+Powys
+Erwood
+Hafod y Garreg
+📢 Please take a minute to read this personal message from the creator of British Listed Buildings
+Hafod y Garreg
+A Grade II* Listed Building in Erwood, Powys
+We don't have any photos of this building yet. Why don't you be the first to send us one?
+Upload Photo »
+Approximate Location Map
+Large Map »
+Coordinates
+Latitude: 52.0648 / 52°3'53"N
+Longitude: -3.3032 / 3°18'11"W
+OS Eastings: 310762
+OS Northings: 241516
+OS Grid: SO107415
+Mapcode National: GBR YS.D595
+Mapcode Global: VH6BF.PCMG
+Plus Code: 9C4R3M7W+WP
+Entry Name: Hafod y Garreg
+Listing Date: 3 August 2001
+Grade: II*
+Source: Cadw
+Source ID: 25674
+Building Class: Domestic
+ID on this website: 300025674
+Location: Situated across field from Penygraig, reached by track from just N of Trericket Mill.
+County: Powys
+Town: Builth Wells
+Community: Erwood (Errwd)
+Community: Erwood
+Locality: Trericket
+Traditional County: Brecknockshire
+Tagged with:
+Building
+History
+House, late C15 probable single bay hall house with early C17 inserted chimney, and floors and roof raised probably in late C18 or early C19. The remarkable late medieval decorated closed truss is smoke-blackened on downhill side but not visible on the uphill side due to the inserted chimney. Marked on the Crickadarn Tithe map of 1842 as a holding of 59 acres (23.88 hectares) owned by John Powell and occupied by Watkin Watkins. The farm was part of the Llangoed Hall estate, until sold and restored in later C20 with new timber windows, new staircase and other alterations.
+Exterior
+House, rubble stone, formerly whitewashed with slate roof and stone stacks, a large square ridge stack towards the right and a smaller right end stack. One and a half storeys, the part to left of ridge stack double fronted with 2 small gables each with 6-pane window and ground floor with 9-pane window each side of half-glazed double door, in late C20 porch-conservatory. Section between chimneys has one similar ground floor 9-pane window. Stone sills, stone lintels, and stone dripstones, apparently renewed. Right end wall has first floor window with stone voussoirs to head and ground floor stone-tiled small lean-to to right of C20 greenhouse. Rear has 9-pane window to left and small window to right.
+Interior
+Entry into central room with massive fireplace to lower end and partially-complete post-and-panel partition to upper end. Small rooms to upper end beyond, former dairies and scullery. Narrow lower end room beyond main chimney, with end fireplace.
+Centre room has massive fireplace some 2m in depth with exceptionally large fireplace lintel. Bread oven within. Door to left with cambered oak lintel chamfered below with ogee point in centre. Remnant of winding stair within. Beam in centre of room is hollow-chamfered on downhill side only and has chamfered square joists between this side and similar beam over fireplace. Rough square joists on uphill side to partition, but it is possible that the partition is not in original site. Post-and-panel partition with an ogee moulding, no longer full width, so missing original end doors. C20 stair in front.
+Lower room has small fireplace with timber lintel and beam in front with hollow chamfer. Upper end small rooms were dairy and pantry, rough beam and square joists.
+First floor has the massive chimney downhill of landing, and in end room is exposed what appears to be a cruck truss of unusual elaboration. Arch-braces to a high collar and a centre post below from which diagonal struts branch out, slightly cusped, and forming with the cusped undersides of the arched braces trefoil heads to the two plastered panels. The elaboration goes further in that the centre post has 2 small bosses or knobs each side and what seem to be arch braces to the foot, presumably off a tie-beam, though not over visible beam below. Heavy smoke blackening. The form of the truss shows that the roof has subsequently had the eaves raised. Corner fireplace with stone voussoirs.
+On other side of chimney door to left of chimney breast to head of former winding stair. The roof in this section has collar trusses with vertical posts beneath feet carrying weight down to tie beams below and rough purlins, late C18 or early C19.
+Reasons for Listing
+Graded II* primarily for the remarkable late medieval closed truss and the fine C17 fireplace.
+External Links
+Wikidata Q17744266
+External links are from the relevant listing authority and, where applicable, Wikidata.
+Wikidata IDs may be related buildings as well as this specific building. If you want to add or update a link, you
+will need to do so by editing the Wikidata entry.
+Recommended Books
+Worcestershire Revised Edition (Buildings of England) (Pevsner Architectural Guides: Buildings of England)
+Harrow on the Hill: A photographic portrayal of listed buildings and structures (Historic Buildings Picture Guides)
+London 1: The City of London: City of London v. 1 (Pevsner Architectural Guides: Buildings of England)
+Yorkshire West Riding: Leeds, Bradford and the North (Pevsner Architectural Guides / Buildings of England)
+Gwent/Monmouthshire (Pevsner Architectural Guides: Buildings of Wales)
+Listed Buildings and Other Heritage Assets
+Other nearby listed buildings
+II
+Barn range at Hafod y Garreg
+Situated across yard to W of the farmhouse at Hafod y Garreg.
+II
+Outbuilding at Hafod y Garreg
+Situated across lower end of yard at Hafod-y-Garreg.
+II
+Barn range at Penygraig
+Situated across the yard to W and at right angles to farmhouse at Penygraig.
+II
+Penygraig
+Situated at top of steep track from Trericket Mill.
+II*
+Trericket Mill
+Situated 3.2 km N of Llyswen village, below the main road at the border between Bronllys and Erwood Communities, and Brecknock and Radnor Districts. Besides the Sgithen Brook.
+II
+Milestone at Keepers' Cottage
+Located at the back of the road verge against the driveway to Keeper's Cottage, close to the parish boundary between Llyswen and Llandefalle parishes
+II
+Dol-wen
+Located above the valley floor, just above the junction with the road from Llanstephen with the road on the left bank of the Wye. The house is on a platform site with the earlier end uphill.
+II
+Church of St Stephen (also known as Steffan and Istyffan)
+Located near the crest of the hill, with extensive views SE over the valley of the Wye, and is set towards the N end of its large ovoid churchyard.
+BritishListedBuildings.co.uk is an independent online resource and is not associated with any government department. All government data published here
+is used under licence. Please do not contact BritishListedBuildings.co.uk for any queries related to any individual listed building,
+planning permission related to listed buildings or the listing process itself.
+British Listed Buildings is a Good Stuff website.
+
+=== RAW: https://www.vag.org.uk/dendro-tables/wales/county/brecknock.pdf saved
