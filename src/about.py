@@ -11,7 +11,6 @@ The settings below are the only things that ever need changing by hand.
 (src/seo.py keeps a fingerprint of every page in seo-lastmod.json) and the date moves on only when the words or
 pictures on that page really change. Menus, styles, the "New" badges and this author line do not count.
 """
-import re
 import urllib.parse
 
 # ---------- settings ----------
@@ -126,43 +125,6 @@ def report_href(path="", title=""):
     if CORRECTIONS_FORM:
         return CORRECTIONS_FORM
     return "about.html#corrections"
-
-
-def byline_top():
-    """'By ...' for the top of a long read (left out of the page's fingerprint)."""
-    en, cy = author()
-    return (f'{OPEN}<span class="by">{bi("By " + en, "Gan " + cy)}</span>'
-            f'<span>{bi("Updated", "Diweddarwyd")} <time datetime="{LM_ISO}">{bi(LM_EN, LM_CY)}</time></span>{CLOSE}')
-
-
-# Pages that get "By Ifan · Updated ..." at the top: every written page (people, events, places, towns,
-# long reads, texts, books, legends, tales, kings, saints, visits, trails, teachers' packs and the big single
-# articles). Menus, lists, maps, games, the 3D tours and the ages/topics hubs do not (they are not written pieces).
-BYLINE_PREFIXES = ("person-", "place-", "event-", "town-", "book-", "story-", "legend-", "mabinogi-",
-                   "kings-", "saints-", "text-", "visit-", "trail-", "pack-")
-BYLINE_PAGES = {"laws.html", "literature.html", "manuscripts.html", "documents.html",
-                "triads.html", "symbols.html", "firsts.html", "family-history.html", "family-trees.html",
-                "welsh.html", "questions.html"}
-
-
-def wants_byline(path):
-    return path.startswith(BYLINE_PREFIXES) or path in BYLINE_PAGES
-
-
-def add_byline(path, html):
-    """Put "By Ifan · Updated ..." at the top of a written page, just under the big title (once only)."""
-    if not wants_byline(path) or 'class="by"' in html:
-        return html
-    tag = '<p class="byline ev-mins">'   # a fuller page already has a "3 minute read" line: the byline joins it
-    i = html.find(tag)
-    if i >= 0:
-        i += len(tag)
-        return html[:i] + byline_top() + html[i:]
-    h = html.find("</header>")
-    m = re.compile(r'<div class="wrap[^"]*">').search(html, h) if h >= 0 else None
-    if not m:
-        return html
-    return html[:m.end()] + f'<p class="byline page-by">{byline_top()}</p>' + html[m.end():]
 
 
 def page_info(path, title, first=None):
