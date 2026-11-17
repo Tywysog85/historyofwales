@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Physicians of Myddfai in full, Welsh and English", "Meddygon Myddfai yn llawn, Cymraeg a Saesneg",
+     "The third book in the library of the old books in full: every cure of Rhiwallon of Myddfai and his sons, physicians to Rhys Gryg, the Welsh of the Red Book of Hergest and of the later book of their descendants beside John Pughe’s English of 1861, with the legend of the Lady of Llyn y Fan.",
+     "Y trydydd llyfr yn llyfrgell yr hen lyfrau yn llawn: pob meddyginiaeth gan Riwallon o Fyddfai a’i feibion, meddygon Rhys Gryg, Cymraeg Llyfr Coch Hergest a llyfr diweddarach eu disgynyddion wrth ochr Saesneg John Pughe o 1861, gyda chwedl Morwyn Llyn y Fan.",
+     "library-meddygon-myddfai.html"),
     ("2026-11-17", "Brut y Tywysogion in full, Welsh and English", "Brut y Tywysogion yn llawn, Cymraeg a Saesneg",
      "The second book in the library of the old books in full: the Chronicle of the Princes, every year from the death of Cadwaladr in 681 to the fall of Llywelyn ap Gruffudd in 1282, the Welsh of the Red Book of Hergest beside John Williams ab Ithel’s English of 1860, in eight parts.",
      "Yr ail lyfr yn llyfrgell yr hen lyfrau yn llawn: Cronicl y Tywysogion, pob blwyddyn o farw Cadwaladr yn 681 hyd gwymp Llywelyn ap Gruffudd yn 1282, Cymraeg Llyfr Coch Hergest wrth ochr Saesneg John Williams ab Ithel o 1860, mewn wyth rhan.",
