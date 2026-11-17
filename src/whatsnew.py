@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Cynddelw Brydydd Mawr, his poems in full", "Cynddelw Brydydd Mawr, ei gerddi yn llawn",
+     "Sixteen poems of Cynddelw Brydydd Mawr, the greatest poet of the 1100s, now have pages of their own, each printed whole in Welsh with a long guide: his songs and elegy for Owain Gwynedd, his contest with Seisyll Bryffwrch for the chair of Powys, his poems to Madog ap Maredudd, his war band and his sons, and the maiden song for Efa, Madog’s daughter.",
+     "Mae gan un ar bymtheg o gerddi Cynddelw Brydydd Mawr, bardd mwyaf y 1100au, eu tudalennau eu hunain bellach, pob un yn gyfan yn Gymraeg gydag arweiniad hir: ei ganeuon a’i farwnad i Owain Gwynedd, ei amryson â Seisyll Bryffwrch am gadair Powys, ei gerddi i Fadog ap Maredudd, ei deulu a’i feibion, a’r rieingerdd i Efa, merch Madog.",
+     "text-rhieingerdd-efa.html"),
     ("2026-11-17", "The History of Gruffudd ap Cynan in full", "Hanes Gruffudd ap Cynan yn llawn",
      "The fourth book in the library of the old books in full: the life of Gruffudd ap Cynan, King of Gwynedd, the only life of a Welsh king written in the Middle Ages, the Welsh of Peniarth MS 17 beside Arthur Jones’s English of 1910.",
      "Y pedwerydd llyfr yn llyfrgell yr hen lyfrau yn llawn: buchedd Gruffudd ap Cynan, brenin Gwynedd, yr unig fuchedd brenin o Gymro a ysgrifennwyd yn yr Oesoedd Canol, Cymraeg Llawysgrif Peniarth 17 wrth ochr Saesneg Arthur Jones o 1910.",
