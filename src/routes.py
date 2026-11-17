@@ -279,6 +279,9 @@ def redirects(names):
     for name in sorted(n for n in names if n.endswith(".html") and n not in STAY):
         lang, base = _parts(name)
         pre, _, rest = base.partition("-")
+        if lang == "cy" and base in CY_NAMES:
+            rules.append(f"/{name} {url_for(name)} 301")   # a Welsh name of its own: an exact rule, ahead of the section's
+            continue
         if base == "index" or (rest and pre in SECTIONS and base not in INDEX):
             continue   # the home pages stay put; section pages are covered by one rule each, below
         new = url_for(name)
