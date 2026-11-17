@@ -49,7 +49,8 @@ RELATED = {
     # industry and the wider world
     "industry": ["coal", "slate-roofing-the-world", "firsts"],
     "silver-and-lead": ["industry", "slate-roofing-the-world", "merthyr-rising"],
-    "copper-kingdom": ["industry", "silver-and-lead", "coal"],
+    "copper-kingdom": ["copperopolis", "industry", "silver-and-lead"],
+    "copperopolis": ["copper-kingdom", "industry", "protest"],
     "coal": ["industry", "aberfan", "protest"],
     "firsts": ["industry", "world", "coal"],
     "protest": ["merthyr-rising", "industry", "coal", "tryweryn"],
@@ -102,6 +103,7 @@ STORY_SUBJECTS = {
     "slate-roofing-the-world": ["industry", "modern"],
     "silver-and-lead": ["industry", "war"],
     "copper-kingdom": ["industry", "britons"],
+    "copperopolis": ["industry", "overseas"],
     "hen-ogledd": ["arthur", "books"],
     "arthur": ["arthur", "kings"],
     "wilson-blackett": ["arthur"],

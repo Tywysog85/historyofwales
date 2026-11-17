@@ -1,16 +1,18 @@
 {
  "branch": "",
- "out": "_research/copperpics3",
+ "out": "_research/copperpics5",
  "per_search": 15,
  "categories": [
-  "Category:National Waterfront Museum",
-  "Category:Manillas"
+  "Category:Greenfield Valley Heritage Park",
+  "Category:Henry Vivian, 1st Baron Swansea",
+  "Category:Battery Works, Greenfield"
  ],
  "searches": [
-  "National Waterfront Museum Swansea filetype:bitmap",
-  "manilla currency filetype:bitmap",
-  "Kilvey Hill Swansea filetype:bitmap",
-  "Great Orme mines tunnel filetype:bitmap"
+  "Greenfield Valley Holywell filetype:bitmap",
+  "Copper works near Holywell Ingleby filetype:bitmap",
+  "Greenfield Holywell mill ruins filetype:bitmap",
+  "Henry Hussey Vivian filetype:bitmap",
+  "Basingwerk Greenfield mill filetype:bitmap"
  ],
  "files": []
 }

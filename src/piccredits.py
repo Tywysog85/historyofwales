@@ -114,6 +114,7 @@ def credit(f):
     if not licu and lic.lower().startswith("public domain"):
         licu = _PD
     by = re.sub(r"\s+", " ", by).strip()
+    by = re.sub(r"^(.{3,}?)\s*\1$", r"\1", by)  # Commons sometimes gives the name twice ("Unknown authorUnknown author")
     if not by and "Wellcome" in f:
         by = "Wellcome Collection"
     if len(by) > 140:

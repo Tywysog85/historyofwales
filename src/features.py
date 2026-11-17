@@ -438,9 +438,10 @@ import merthyr as _MR  # Iron, Power and Protest: Merthyr and the Rising of 1831
 import penrhyn_dispute as _PDS  # Slate, solidarity and survival: reading the Penrhyn dispute (src/penrhyn_dispute.py)
 import slate as _SLT  # How Welsh Slate Roofed the World – and Why Bethesda Walked Out for Three Years (src/slate.py)
 import copper as _CU  # The Copper Kingdom: Anglesey’s red mountain and the furnaces of Swansea (src/copper.py)
+import copperopolis as _CPO  # Copperopolis: wealth, smoke and the wider world (src/copperopolis.py)
 import silver as _SV  # Silver in the hills: the ‘Welsh Potosi’ and the King’s Mint at Aberystwyth (src/silver.py)
 import welshrevival as _WRV  # Yma o Hyd: how the Welsh language came back (src/welshrevival.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY]
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY]
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):
@@ -460,6 +461,9 @@ for _s in STORIES:  # the silver and lead long read (src/silver.py), linked from
 for _s in STORIES:  # the copper long read (src/copper.py), linked from the long reads on industry, coal, slate and silver
     if _s["id"] in ("industry", "coal", "slate-roofing-the-world", "silver-and-lead"):
         _s["links"] = _s.get("links", []) + [("story-copper-kingdom.html", "The Copper Kingdom: Anglesey’s red mountain and the furnaces of Swansea", "Teyrnas y Copr: mynydd coch Môn a ffwrneisi Abertawe")]
+for _s in STORIES:  # the second copper long read (src/copperopolis.py), linked from the Copper Kingdom, industry and coal
+    if _s["id"] in ("copper-kingdom", "industry", "coal"):
+        _s["links"] = [("story-copperopolis.html", "Copperopolis: wealth, smoke and the wider world", "Copperopolis: cyfoeth, mwg a’r byd ehangach")] + _s.get("links", [])
 for _s in STORIES:  # the industrial revolution long read, linked from the long reads beside it
     if _s["id"] in ("coal", "firsts", "world", "protest"):
         _s["links"] = [("story-industry.html", "How Wales moved the world: the industrial revolution", "Sut y symudodd Cymru’r byd: y chwyldro diwydiannol")] + _s.get("links", [])

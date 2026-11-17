@@ -38,6 +38,37 @@ BOOKS = [
               "Y testun Cymraeg fel yr argraffwyd ef gan yr Arglwyddes Charlotte Guest yn The Mabinogion, from the Llyfr Coch o Hergest and other ancient Welsh manuscripts (Llundain a Llanymddyfri, 1838–1849), wedi’i gopïo o Lyfr Coch Hergest (Coleg Iesu, Rhydychen, llsgr. 111) gan John Jones (Tegid)"),
              ("English", "Lady Charlotte Guest’s translation, The Mabinogion (1838–1849; revised one-volume edition, London: Bernard Quaritch, 1877)",
               "Cyfieithiad yr Arglwyddes Charlotte Guest, The Mabinogion (1838–1849; argraffiad diwygiedig mewn un gyfrol, Llundain: Bernard Quaritch, 1877)")]),
+    dict(id="brut-tywysogion", en="Brut y Tywysogion", cy="Brut y Tywysogion", era="medieval", date="681–1282", dateCy="681–1282",
+         about="book-brut-tywysogion.html", pic="book-brut-tywysogion.html", also=["story-bruts.html"],
+         partEn="the chronicle of these years", partCy="cronicl y blynyddoedd hyn",
+         translator="John Williams ab Ithel", translatorCy="John Williams ab Ithel",
+         sumEn="The Chronicle of the Princes in full, year by year from the death of Cadwaladr in 681 to the fall of Llywelyn ap Gruffudd in 1282: the Welsh of the Red Book of Hergest beside John Williams ab Ithel’s English of 1860.",
+         sumCy="Cronicl y Tywysogion yn llawn, flwyddyn wrth flwyddyn o farw Cadwaladr yn 681 hyd gwymp Llywelyn ap Gruffudd yn 1282: Cymraeg Llyfr Coch Hergest wrth ochr Saesneg John Williams ab Ithel o 1860.",
+         introEn=["This is the history of Wales as the Welsh themselves wrote it, every year of it, from the death of Cadwaladr the Blessed, the last king of the Britons to wear the crown of the Island, to the death of Llywelyn ap Gruffudd, Prince of Wales, in 1282. It was kept in Latin by the monks of Wales, above all at Strata Florida, and turned into Welsh about 1300. The Latin is lost; the Welsh survives, and it is some of the finest prose in the language.",
+                  "The Welsh here is the text of the Red Book of Hergest, written down about 1400, as John Williams ab Ithel printed it for the Rolls Series in 1860, the first time the chronicle was printed whole with an English translation. Where the Red Book left words out, ab Ithel added them from other manuscripts, and printed them in square brackets. The English is his own translation, made, as he wrote, “as literal as possible”, so that a reader can follow the Welsh line by line.",
+                  "I have divided the chronicle into eight parts, by the great reigns and risings. Each opens on a page of its own, with the Welsh and the English side by side, and each year marked in both. On a phone, the buttons at the top of each part switch between the two."],
+         introCy=["Dyma hanes Cymru fel yr ysgrifennodd y Cymry eu hunain ef, pob blwyddyn ohono, o farw Cadwaladr Fendigaid, brenin olaf y Brythoniaid i wisgo coron yr Ynys, hyd farw Llywelyn ap Gruffudd, Tywysog Cymru, yn 1282. Fe’i cadwyd yn Lladin gan fynachod Cymru, yn anad unman yn Ystrad Fflur, a’i droi i’r Gymraeg tua 1300. Collwyd y Lladin; erys y Gymraeg, ac mae ymhlith y rhyddiaith orau yn yr iaith.",
+                  "Testun Llyfr Coch Hergest, a ysgrifennwyd tua 1400, yw’r Gymraeg yma, fel yr argraffodd John Williams ab Ithel ef yng nghyfres y Rolls yn 1860, y tro cyntaf i’r cronicl gael ei argraffu’n gyfan gyda chyfieithiad Saesneg. Lle gadawodd y Llyfr Coch eiriau allan, ychwanegodd ab Ithel hwy o lawysgrifau eraill, a’u hargraffu rhwng bachau sgwâr. Ei gyfieithiad ef ei hun yw’r Saesneg, a wnaed, fel yr ysgrifennodd, “mor llythrennol ag sydd modd”, fel y gall darllenydd ddilyn y Gymraeg linell wrth linell.",
+                  "Rhennais y cronicl yn wyth rhan, yn ôl y teyrnasiadau a’r gwrthryfeloedd mawr. Mae pob un yn agor ar dudalen ei hun, gyda’r Gymraeg a’r Saesneg ochr yn ochr, a phob blwyddyn wedi’i nodi yn y ddwy. Ar ffôn, mae’r botymau ar frig pob rhan yn newid rhwng y ddwy."],
+         ed=[("Welsh", "The Welsh text of the Red Book of Hergest (Jesus College, Oxford, MS 111), with words from other manuscripts in square brackets, as printed by John Williams ab Ithel in Brut y Tywysogion; or, The Chronicle of the Princes (Rolls Series, London: Longman, Green, Longman, and Roberts, 1860)",
+              "Testun Cymraeg Llyfr Coch Hergest (Coleg Iesu, Rhydychen, llsgr. 111), gyda geiriau o lawysgrifau eraill rhwng bachau sgwâr, fel yr argraffwyd ef gan John Williams ab Ithel yn Brut y Tywysogion; or, The Chronicle of the Princes (Cyfres y Rolls, Llundain: Longman, Green, Longman, and Roberts, 1860)"),
+             ("English", "John Williams ab Ithel’s translation, in the same volume (1860)",
+              "Cyfieithiad John Williams ab Ithel, yn yr un gyfrol (1860)")]),
+    dict(id="meddygon-myddfai", en="The Physicians of Myddfai", cy="Meddygon Myddfai", era="medieval", date="c. 1240–1743", dateCy="tua 1240–1743",
+         about="book-myddfai.html", pic="book-myddfai.html", partEn="the cures of these sections", partCy="meddyginiaethau’r adrannau hyn",
+         translator="John Pughe", translatorCy="John Pughe",
+         sumEn="Every cure of the Physicians of Myddfai, Rhiwallon and his sons, physicians to Rhys Gryg: the Welsh of the Red Book of Hergest and of the later book of their descendants beside John Pughe’s English of 1861, with the legend of the Lady of Llyn y Fan.",
+         sumCy="Pob meddyginiaeth gan Feddygon Myddfai, Rhiwallon a’i feibion, meddygon Rhys Gryg: Cymraeg Llyfr Coch Hergest a llyfr diweddarach eu disgynyddion wrth ochr Saesneg John Pughe o 1861, gyda chwedl Morwyn Llyn y Fan.",
+         introEn=["Rhiwallon the physician and his three sons, Cadwgan, Gruffudd and Einion, served Rhys Gryg, lord of Dinefwr, in the thirteenth century, and they wrote down their cures so that their skill would not be lost when they were gone. Their family went on healing the sick of Myddfai, at the foot of the Black Mountain, for five hundred years, and the last of them, John Jones, physician of Myddfai, was still practising in the 1700s. No other family in Europe kept a medical tradition so long.",
+                  "Here is the whole of their book as the Welsh Manuscripts Society printed it at Llandovery in 1861. The first part is the oldest: the Welsh of the Red Book of Hergest, written down about 1400, 188 short sections that begin with the head and run through the whole body, with the physician’s fees and the wise sayings of the healer. The second part is far larger, 815 cures said to have been gathered by Hywel the Physician, a descendant of Einion son of Rhiwallon, from the books of the first physicians. It was copied from the book of John Jones in 1743 and again by Iolo Morganwg in 1801, and it is in a later, easier Welsh. The English of both is by John Pughe, a surgeon of Aberdyfi, and the book was edited by John Williams ab Ithel.",
+                  "First comes the legend of the Lady of Llyn y Fan Fach, the fairy bride who rose from the lake and gave her sons their gift of healing, as William Rees of Tonn wrote it down in 1841 and printed it at the front of the book. Each part of the cures opens on a page of its own, the Welsh and the English side by side, every cure numbered as it was printed so the two can be followed together. On a phone, the buttons at the top switch between them. These are the cures of the Middle Ages, printed for their history and their language: they are not advice for anyone to follow today."],
+         introCy=["Bu Rhiwallon feddyg a’i dri mab, Cadwgan, Gruffudd ac Einion, yn gwasanaethu Rhys Gryg, arglwydd Dinefwr, yn y drydedd ganrif ar ddeg, ac ysgrifennwyd eu meddyginiaethau i lawr ganddynt rhag i’w gwybodaeth fynd ar goll ar eu hôl. Aeth eu teulu yn ei flaen i iacháu cleifion Myddfai, wrth droed y Mynydd Du, am bum can mlynedd, ac roedd yr olaf ohonynt, John Jones, meddyg Myddfai, yn dal i feddyginiaethu yn y 1700au. Ni chadwodd yr un teulu arall yn Ewrop draddodiad meddygol cyhyd.",
+                  "Dyma’r llyfr cyfan fel yr argraffodd Cymdeithas Llawysgrifau Cymreig ef yn Llanymddyfri yn 1861. Y rhan gyntaf yw’r hynaf: Cymraeg Llyfr Coch Hergest, a ysgrifennwyd tua 1400, 188 o adrannau byr sy’n dechrau gyda’r pen ac yn rhedeg drwy’r corff cyfan, gyda thâl y meddyg a doethinebau’r iachawr. Mae’r ail ran yn llawer mwy, 815 o feddyginiaethau a gasglwyd, meddir, gan Hywel Feddyg, un o ddisgynyddion Einion fab Rhiwallon, o lyfrau’r meddygon cyntaf. Fe’i copïwyd o lyfr John Jones yn 1743 ac eto gan Iolo Morganwg yn 1801, ac mae mewn Cymraeg diweddarach, haws. Gwaith John Pughe, llawfeddyg o Aberdyfi, yw Saesneg y ddwy ran, a golygwyd y llyfr gan John Williams ab Ithel.",
+                  "Yn gyntaf daw chwedl Morwyn Llyn y Fan Fach, y briodferch o’r tylwyth teg a gododd o’r llyn ac a roddodd eu dawn i iacháu i’w meibion, fel yr ysgrifennodd William Rees o’r Tonn hi i lawr yn 1841 a’i hargraffu ar ddechrau’r llyfr. Mae pob rhan o’r meddyginiaethau yn agor ar dudalen ei hun, y Gymraeg a’r Saesneg ochr yn ochr, a phob meddyginiaeth wedi’i rhifo fel yr argraffwyd hi fel y gellir dilyn y ddwy gyda’i gilydd. Ar ffôn, mae’r botymau ar y brig yn newid rhyngddynt. Meddyginiaethau’r Oesoedd Canol yw’r rhain, wedi’u hargraffu am eu hanes a’u hiaith: nid cyngor i neb ei ddilyn heddiw ydynt."],
+         ed=[("Welsh", "The Physicians of Myddvai; Meddygon Myddfai, from ancient MSS. in the libraries of Jesus College, Oxford, Llanover, and Tonn, edited by John Williams ab Ithel for the Welsh MSS. Society (Llandovery: D. J. Roderic, 1861): part one from the Red Book of Hergest (Jesus College, Oxford, MS 111), part two from Iolo Morganwg’s copy (1801) of the book of John Jones, physician of Myddfai",
+              "The Physicians of Myddvai; Meddygon Myddfai, o hen lawysgrifau yn llyfrgelloedd Coleg Iesu, Rhydychen, Llanofer a’r Tonn, golygwyd gan John Williams ab Ithel i Gymdeithas Llawysgrifau Cymreig (Llanymddyfri: D. J. Roderic, 1861): y rhan gyntaf o Lyfr Coch Hergest (Coleg Iesu, Rhydychen, llsgr. 111), yr ail ran o gopi Iolo Morganwg (1801) o lyfr John Jones, meddyg Myddfai"),
+             ("English", "John Pughe’s translation, in the same volume (1861); the legend of the Lady of Llyn y Fan as written down by William Rees of Tonn in 1841 and printed in the same volume",
+              "Cyfieithiad John Pughe, yn yr un gyfrol (1861); chwedl Morwyn Llyn y Fan fel yr ysgrifennwyd hi gan William Rees o’r Tonn yn 1841 ac a argraffwyd yn yr un gyfrol")]),
 ]
 BY_ID = {b["id"]: b for b in BOOKS}
 
@@ -72,6 +103,20 @@ for _b in BOOKS:
         if _c.get("about"):
             FOR_PAGE.setdefault(_c["about"], (_b, _c))
     FOR_PAGE.setdefault(_b["about"], (_b, None))
+    for _p in _b.get("also", []):
+        FOR_PAGE.setdefault(_p, (_b, None))
+
+
+def read_btn(page):
+    """The solid "Read it in full" button for a page of the site that tells of a book in the library ("" if none)."""
+    hit = FOR_PAGE.get(page)
+    if not hit or page.startswith("mabinogi"):
+        return ""
+    b, c = hit
+    if c:
+        return (f'<a class="btn solid" href="{ch_href(b, c)}">{bi("Read it in full in the library: " + c["en"] + ", from " + b["en"], "Darllen yn llawn yn y llyfrgell: " + c["cy"] + ", o " + b["cy"])} →</a> ')
+    href = f'library-{b["id"]}.html'
+    return (f'<a class="btn solid" href="{href}">{bi("Read " + b["en"] + " in full, the Welsh beside the English", "Darllen " + b["cy"] + " yn llawn, y Gymraeg wrth ochr y Saesneg")} →</a> ')
 
 
 CSS = """
@@ -163,9 +208,9 @@ def hub_page():
                   f'<p class="meta">{bi(b["date"], b["dateCy"])} · {bi(f"{n} parts", f"{n} rhan")} · {bi(f"{w:,} words", f"{w:,} o eiriau")}</p>'
                   f'<p>{bi(b["sumEn"], b["sumCy"])}</p></span></a>')
     intro_en = ["Here the old books of Wales are printed in full: not a summary, not a few lines, but every word, the old Welsh beside the old English translation. They come from editions printed long ago, by the scholars of the nineteenth and early twentieth centuries who first set the manuscripts in type, so they are free for everyone to read.",
-                "More books are being added: the chronicles of the princes, the laws of Hywel Dda, the physicians of Myddfai, the life of Gruffudd ap Cynan, the Book of Llandaf and the lives of the saints. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
+                "More books are being added: Brut y Brenhinedd, the chronicle of the kings, the laws of Hywel Dda, the life of Gruffudd ap Cynan, the Book of Llandaf and the lives of the saints. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
     intro_cy = ["Yma argreffir hen lyfrau Cymru yn llawn: nid crynodeb, nid ychydig linellau, ond pob gair, yr hen Gymraeg wrth ochr yr hen gyfieithiad Saesneg. Daw’r testunau o argraffiadau a gyhoeddwyd amser maith yn ôl, gan ysgolheigion y bedwaredd ganrif ar bymtheg a dechrau’r ugeinfed a osododd y llawysgrifau mewn teip gyntaf, felly maent yn rhydd i bawb eu darllen.",
-                "Mae rhagor o lyfrau ar y ffordd: croniclau’r tywysogion, cyfreithiau Hywel Dda, meddygon Myddfai, buchedd Gruffudd ap Cynan, Llyfr Llandaf a bucheddau’r saint. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
+                "Mae rhagor o lyfrau ar y ffordd: Brut y Brenhinedd, cronicl y brenhinoedd, cyfreithiau Hywel Dda, buchedd Gruffudd ap Cynan, Llyfr Llandaf a bucheddau’r saint. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
     main = (hero("medieval", f'<a href="index.html">{g["SITE"]}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 1050–1600", "tua 1050–1600",
                  "The library: the old books in full", "Y llyfrgell: yr hen lyfrau yn llawn",
                  "The old Welsh books printed whole, the Welsh of the manuscripts beside the old English translations.",

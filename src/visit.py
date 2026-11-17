@@ -225,6 +225,8 @@ VISIT = {
     "hafod": V("town", "", "", "open", note=("Paths run among the ruins of the copperworks by the river Tawe.", "Mae llwybrau’n rhedeg ymysg adfeilion y gwaith copr ger afon Tawe.")),
     "amlwch-port": V("town", "", "LL68 9DB", "open", note=("The harbour, its quays and the old copper bins are open to walk round; the Copper Kingdom museum here closed in 2022, and a new centre is planned on Mynydd Parys.", "Mae’r harbwr, ei geiau a’r hen finiau copr yn agored i gerdded o’u cwmpas; caeodd amgueddfa Teyrnas y Copr yma yn 2022, ac mae canolfan newydd yn cael ei chynllunio ar Fynydd Parys.")),
     "waterfront-museum": V("amg", "https://museum.wales/swansea/", "SA1 3RD", "free"),
+    "greenfield": V(("Greenfield Valley Heritage Park, a charity", "Parc Treftadaeth Dyffryn Maes-glas, elusen"), "https://www.greenfieldvalley.com/", "CH8 7GR", "ticket",
+                    note=("The ruins of the Battery Works and the Meadow Mill are on the woodland walks, between Basingwerk Abbey and Holywell.", "Mae adfeilion y Battery Works a’r Meadow Mill ar y llwybrau drwy’r coed, rhwng Abaty Dinas Basing a Threffynnon.")),
     "westgate": V("town", "", "", "open"),
     "tonypandy": V("town", "", "", "open"),
     "senghennydd": V("town", "", "", "open", note=("The Welsh National Mining Memorial stands in the village.", "Saif Cofeb Genedlaethol Glowyr Cymru yn y pentref.")),

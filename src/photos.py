@@ -90,5 +90,6 @@ PLACE_PHOTOS.update({
 # The places of The Copper Kingdom (src/copper.py)
 PLACE_PHOTOS.update({
  "amlwch-port": ("Amlwch 1890.jpg", "Amlwch and its harbour about 1890, from the National Library of Wales", "Amlwch a’i harbwr tua 1890, o Lyfrgell Genedlaethol Cymru", "National Library of Wales, CC0"),
+ "greenfield": ("Battery Works, Holywell.jpg", "The ruined Battery Works in Greenfield Valley, which made copper sheets and bolts for ships", "Adfeilion y Gwaith Batri yn nyffryn Maes-glas, a wnâi lenni a bolltau copr i longau", "Sojourner in the earth, CC BY-SA 4.0"),
  "waterfront-museum": ("National Waterfront Museum, Swansea - geograph.org.uk - 3954481.jpg", "The National Waterfront Museum on Swansea’s old docks", "Amgueddfa Genedlaethol y Glannau ar hen ddociau Abertawe", "Jaggery, CC BY-SA 2.0"),
 })

@@ -755,6 +755,10 @@ PAGE["story-silver-and-lead.html"] = "c:" + _SILV.TOP + "@50% 50%"
 import copper as _COPP
 EXTRA[_COPP.TOP] = _COPP.TOP_CREDIT
 PAGE["story-copper-kingdom.html"] = "c:" + _COPP.TOP + "@50% 50%"
+# Copperopolis (src/copperopolis.py): the Hafod works on the Tawe, painted by James Harris
+import copperopolis as _CPOP
+EXTRA[_CPOP.TOP] = _CPOP.TOP_CREDIT
+PAGE["story-copperopolis.html"] = "c:" + _CPOP.TOP + "@50% 50%"
 
 # ---------- pages that took their age's picture until 17 November 2026 (Ifan: "every page an appropriate picture") ----------
 # The ready-made days out (src/visitplan.py): each shows the place its area is pictured by; the planner a castle day out.
