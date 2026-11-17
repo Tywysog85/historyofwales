@@ -9,6 +9,7 @@ permissions:
 jobs:
   send:
     runs-on: ubuntu-latest
+    continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
     steps:
       - uses: actions/checkout@v4
         with:

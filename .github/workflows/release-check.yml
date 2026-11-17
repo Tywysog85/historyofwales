@@ -28,6 +28,7 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
+    continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
     # Longer than the step limits below added up, so the job itself never times out (a timeout would email).
     timeout-minutes: 60
     steps:
