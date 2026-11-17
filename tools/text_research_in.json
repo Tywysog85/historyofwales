@@ -1,168 +1,164 @@
 {
-  "branch": "",
-  "out": "_research/text/p",
-  "items": [
-    {
-      "key": "p-search",
-      "raw": [
-        "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&formatversion=2&srsearch=Buchedd",
-        "https://la.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&formatversion=2&srsearch=Vita%20sancti",
-        "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&formatversion=2&srsearch=Cambro-British%20Saints",
-        "https://archive.org/advancedsearch.php?q=title%3A%28Cambro-British+Saints%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json",
-        "https://archive.org/advancedsearch.php?q=title%3A%28Vitae+sanctorum+Britanniae%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json",
-        "https://archive.org/advancedsearch.php?q=title%3A%28Elucidarium%29+AND+title%3A%28Llanddewivrevi%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json"
-      ]
-    },
-    {
-      "key": "p-vesp",
-      "wiki": "Cotton_Vespasian_A_XIV",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Bucheddau%27r%20saint"
-      ]
-    },
-    {
-      "key": "p-rhygyfarch",
-      "wiki": "Rhygyfarch",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Buchedd%20Dewi",
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Rhygyfarch"
-      ]
-    },
-    {
-      "key": "p-ancr",
-      "wiki": "Book_of_the_Anchorite_of_Llanddewibrefi",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Llyfr%20Ancr%20Llanddewibrefi"
-      ]
-    },
-    {
-      "key": "p-beuno",
-      "wiki": "Beuno",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Beuno",
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Buchedd%20Beuno"
-      ]
-    },
-    {
-      "key": "p-gwenfrewi",
-      "wiki": "Saint_Winefride",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Gwenfrewi"
-      ]
-    },
-    {
-      "key": "p-cadog",
-      "wiki": "Lifris",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Cadog",
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Lifris"
-      ]
-    },
-    {
-      "key": "p-illtud",
-      "wiki": "Illtud",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Illtud"
-      ]
-    },
-    {
-      "key": "p-samson",
-      "wiki": "Samson_of_Dol",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Samson"
-      ]
-    },
-    {
-      "key": "p-padarn",
-      "wiki": "Paternus_of_Wales",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Padarn"
-      ]
-    },
-    {
-      "key": "p-carannog",
-      "wiki": "Carantoc",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Carannog"
-      ]
-    },
-    {
-      "key": "p-tathyw",
-      "wiki": "Tathyw",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Tathan"
-      ]
-    },
-    {
-      "key": "p-gwynllyw",
-      "wiki": "Gwynllyw",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Gwynllyw"
-      ]
-    },
-    {
-      "key": "p-cybi",
-      "wiki": "Cybi",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Cybi"
-      ]
-    },
-    {
-      "key": "p-brynach",
-      "wiki": "Brynach",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Brynach"
-      ]
-    },
-    {
-      "key": "p-teilo",
-      "wiki": "Teilo",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Teilo"
-      ]
-    },
-    {
-      "key": "p-dyfrig",
-      "wiki": "Dubricius",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Dyfrig"
-      ]
-    },
-    {
-      "key": "p-euddogwy",
-      "wiki": "Euddogwy",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Euddogwy"
-      ]
-    },
-    {
-      "key": "p-paul",
-      "wiki": "Paul_Aurelian",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Pol%20Aurelian"
-      ]
-    },
-    {
-      "key": "p-curig",
-      "wiki": "Saint_Curig",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Curig"
-      ]
-    },
-    {
-      "key": "p-tysilio",
-      "wiki": "Tysilio",
-      "raw": [
-        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Tysilio"
-      ]
-    },
-    {
-      "key": "p-rees",
-      "raw": [
-        "https://archive.org/download/livesofthecambro00reesuoft/livesofthecambro00reesuoft_djvu.txt"
-      ]
-    }
-  ],
-  "wiki_chars": 7000,
-  "page_chars": 6000
+ "branch": "claude/project-thread-hvpjh7",
+ "out": "_research/text/src1",
+ "wiki_chars": 100,
+ "page_chars": 15000,
+ "cy_chars": 100,
+ "items": [
+  {
+   "key": "d-cadwallon",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-CADW-APC-0591"
+   ]
+  },
+  {
+   "key": "d-gwenwynwyn",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-GWEN-WYN-1216"
+   ]
+  },
+  {
+   "key": "d-madog",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-MADO-APL-1294"
+   ]
+  },
+  {
+   "key": "d-glyndwr",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-OWAI-GLY-1354"
+   ]
+  },
+  {
+   "key": "d-heddwyn",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-EVAN-HUM-1887"
+   ]
+  },
+  {
+   "key": "d-owaintudur",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-OWAI-TUD-1400"
+   ]
+  },
+  {
+   "key": "d-jasper",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-TUDO-SIA-1431"
+   ]
+  },
+  {
+   "key": "d-rhys",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s11-RHYS-APT-1093"
+   ]
+  },
+  {
+   "key": "d-cyfeiliog",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-OWAI-CYF-1130"
+   ]
+  },
+  {
+   "key": "d-owaingwynedd",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-OWAI-GWY-1100"
+   ]
+  },
+  {
+   "key": "d-gruffudd",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-GRUF-APC-1055"
+   ]
+  },
+  {
+   "key": "d-llywelyn",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-LLYW-APG-1200"
+   ]
+  },
+  {
+   "key": "d-guto",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-GUTO-GLY-1440"
+   ]
+  },
+  {
+   "key": "d-johnowen",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-OWEN-JOH-1600"
+   ]
+  },
+  {
+   "key": "d-myddelton",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-MYDD-THO-1586"
+   ]
+  },
+  {
+   "key": "d-huwcae",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-HUWC-LLW-1450"
+   ]
+  },
+  {
+   "key": "d-cynddylan",
+   "chars": 15000,
+   "urls": [
+    "https://biography.wales/article/s-CYND-YLA-0650"
+   ]
+  },
+  {
+   "key": "s-archive",
+   "chars": 30000,
+   "urls": [
+    "https://archive.org/advancedsearch.php?q=title%3A%28ecclesiastical+history%29+AND+creator%3A%28bede%29+AND+mediatype%3Atexts&fl%5B%5D=identifier%2Ctitle%2Cyear&rows=15&output=json",
+    "https://archive.org/advancedsearch.php?q=title%3A%28anglo-saxon+chronicle%29+AND+mediatype%3Atexts+AND+%28ingram+OR+giles%29&fl%5B%5D=identifier%2Ctitle%2Cyear&rows=15&output=json",
+    "https://archive.org/advancedsearch.php?q=title%3A%28memoirs+of+the+civil+war+in+wales%29+AND+mediatype%3Atexts&fl%5B%5D=identifier%2Ctitle%2Cyear&rows=15&output=json",
+    "https://archive.org/advancedsearch.php?q=title%3A%28history+of+wales%29+AND+creator%3A%28lloyd%29+AND+mediatype%3Atexts&fl%5B%5D=identifier%2Ctitle%2Cyear&rows=15&output=json",
+    "https://archive.org/advancedsearch.php?q=title%3A%28lewys+glyn+cothi%29+AND+mediatype%3Atexts&fl%5B%5D=identifier%2Ctitle%2Cyear&rows=15&output=json"
+   ]
+  },
+  {
+   "key": "s-dwbsearch",
+   "chars": 30000,
+   "urls": [
+    "https://biography.wales/search?query=Clenennau&lang%5B%5D=en",
+    "https://biography.wales/search?query=Myddelton&lang%5B%5D=en",
+    "https://biography.wales/search?query=Huw%20Cae%20Llwyd&lang%5B%5D=en",
+    "https://biography.wales/search?query=Cynddylan&lang%5B%5D=en"
+   ]
+  },
+  {
+   "key": "s-gutenberg",
+   "chars": 2000,
+   "urls": [
+    "https://www.gutenberg.org/files/657/657-0.txt",
+    "https://www.gutenberg.org/ebooks/657.txt.utf-8"
+   ]
+  },
+  {
+   "key": "s-gazette",
+   "chars": 20000,
+   "urls": [
+    "https://www.thegazette.co.uk/London/issue/24717/page/3177"
+   ]
+  }
+ ]
 }
