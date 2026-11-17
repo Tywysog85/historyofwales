@@ -94,6 +94,8 @@ import penrhyn_dispute as PDS  # noqa: E402  (the Penrhyn dispute long read: its
 REF.REFS.update(PDS.REFS)
 import slate as SLT  # noqa: E402  (How Welsh Slate Roofed the World: its reading list)
 REF.REFS.update(SLT.REFS)
+import silver as SV  # noqa: E402  (Silver in the hills: its reading list)
+REF.REFS.update(SV.REFS)
 import oldbooks as OB  # noqa: E402  (the old books of Wales: a page for every book, book-<id>.html)
 REF2.PAGES.update(OB.REFS)
 import welshtexts as WT  # noqa: E402  (the old Welsh texts: texts.html and a page for every text that had none, text-<id>.html)
@@ -1819,7 +1821,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "leys", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "texts", "text-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
-    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival"]),
+    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "epynt", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-not", "welsh-revival", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),

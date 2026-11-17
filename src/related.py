@@ -48,6 +48,7 @@ RELATED = {
     "iolo": ["druids", "celts", "writers"],
     # industry and the wider world
     "industry": ["coal", "slate-roofing-the-world", "firsts"],
+    "silver-and-lead": ["industry", "slate-roofing-the-world", "merthyr-rising"],
     "coal": ["industry", "aberfan", "protest"],
     "firsts": ["industry", "world", "coal"],
     "protest": ["merthyr-rising", "industry", "coal", "tryweryn"],
@@ -98,6 +99,7 @@ STORY_SUBJECTS = {
     "leys": ["britons", "faith"],
     "penrhyn-dispute": ["industry", "modern"],
     "slate-roofing-the-world": ["industry", "modern"],
+    "silver-and-lead": ["industry", "war"],
     "hen-ogledd": ["arthur", "books"],
     "arthur": ["arthur", "kings"],
     "wilson-blackett": ["arthur"],

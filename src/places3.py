@@ -1783,3 +1783,19 @@ LINKS["penrhyn-quarry"] = [_SLATE_LINK, ("story-penrhyn-dispute.html", "Slate, s
 LINKS["llechwedd"] = [_SLATE_LINK, ("town-blaenau-ffestiniog.html", "Blaenau Ffestiniog", "Blaenau Ffestiniog")]
 PEOPLE["penrhyn-quarry"] = ["richard-pennant", "george-douglas-pennant", "w-j-parry", "arafon", "caradog-prichard"]
 PEOPLE["penrhyn"] = PEOPLE.get("penrhyn", []) + ["richard-pennant", "george-douglas-pennant"]
+
+
+# Silver in the hills (src/silver.py): Cwmystwyth, Aberystwyth Castle, Dyfi Furnace and Llywernog on the map, and the long
+# read on their pages
+import silver as _SILVER
+NEW += [P(*_p) for _p in _SILVER.PLACES]
+_SILVER_LINK = ("story-silver-and-lead.html", "Silver in the hills: the ‘Welsh Potosi’ and the King’s Mint at Aberystwyth",
+                "Arian yn y bryniau: ‘Potosí Cymru’ a Bathdy’r Brenin yn Aberystwyth")
+LINKS["cwmystwyth"] = [_SILVER_LINK, ("event-the-banc-tynddol-sun-disc.html", "The Banc Tynddol sun-disc", "Disg haul Banc Tynddol")]
+LINKS["aberystwyth-castle"] = [_SILVER_LINK, ("event-the-kings-mint-at-aberystwyth.html", "The King’s Mint at Aberystwyth", "Bathdy’r Brenin yn Aberystwyth"),
+                               ("town-aberystwyth.html", "Aberystwyth", "Aberystwyth")]
+LINKS["dyfi-furnace"] = [_SILVER_LINK, ("town-machynlleth.html", "Machynlleth", "Machynlleth")]
+LINKS["llywernog"] = [_SILVER_LINK]
+PEOPLE["aberystwyth-castle"] = ["thomas-bushell"]
+PEOPLE["cwmystwyth"] = []
+PEOPLE["llywernog"] = ["hugh-myddelton", "carbery-pryse"]
