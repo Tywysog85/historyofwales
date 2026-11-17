@@ -336,7 +336,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     /* fallback (no WebGL, data saver, reduced motion): the dragon of the flag, turned to face the mountain */
     cx.save(); cx.globalAlpha = alpha; cx.translate(x, y); cx.scale(sc, sc); cx.rotate(-0.06);
     if (pow) { cx.save(); cx.translate(198, 22); cx.rotate(0.12); flames(t, pow); cx.restore(); }
-    if (SLOW && !STILL_IMG.failed) { if (STILL_IMG.dragon) cx.drawImage(STILL_IMG.dragon, -20, 25, 300, 113.7); } /* the render of the 3D dragon, already facing the mountain */
+    if (SLOW && !STILL_IMG.failed) { if (STILL_IMG.dragon) cx.drawImage(STILL_IMG.dragon, -10, -6, 280, 175.8); } /* the render of the 3D dragon, already facing the mountain */
     else if (SKYD) { cx.translate(222, 0); cx.scale(-1, 1); cx.drawImage(SKYD, 0, 0, 222, 143.4); }
     cx.restore();
   }
@@ -366,7 +366,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         var narrowS = Math.min(innerWidth, screen.width) < 1100, sky = SKY.sun > 0.5 ? "day" : "night";
         STILL_IMG.ref = narrowS ? STILL_REF.p : STILL_REF.w;
         var li = new Image(); li.onload = function () { STILL_IMG.land = li; }; li.onerror = function () { STILL_IMG.failed = 1; }; li.src = "hero-land-" + (narrowS ? "p" : "w") + "-" + sky + ".webp?v=2"; /* raise v whenever the still pictures are retaken: sw.js serves cached files first */
-        var di = new Image(); di.onload = function () { STILL_IMG.dragon = di; }; di.src = "dragon-red.webp";
+        var di = new Image(); di.onload = function () { STILL_IMG.dragon = di; }; di.src = "dragon-red.webp?v=2";
       } else if (gl3 && !lowMem && !(navigator.connection && navigator.connection.saveData)) {
         window.HCD3_WANT = window.HCL3_WANT = 1;
         var narrowP = Math.min(innerWidth, screen.width) < 1100; STILL_IMG.ref = narrowP ? STILL_REF.p : STILL_REF.w;
@@ -375,7 +375,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
         /* the 3D scene starts downloading once the page itself has loaded, so the words, fonts and pictures come first on a slow phone */
         var go3 = function () {
-          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=9"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
+          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=10"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
           setTimeout(function () { if (!(window.HCD3 && HCD3.ready)) window.HCD3_WANT = 0; if (!(window.HCL3 && HCL3.ready)) { window.HCL3_WANT = 0; cl.remove(); } }, 15000);
         };
         if (document.readyState === "complete") go3(); else window.addEventListener("load", go3, { once: true });

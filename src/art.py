@@ -104,8 +104,8 @@ def _senedd(c):
 
 def _dragons(c):
     # the two dragons are pictures of the 3D dragon, drawn by tools/render_dragons.src.js: never hand-drawn shapes
-    return ('<image href="dragon-red.webp" x="185" y="140" width="230" height="87.2"/>'
-            '<image href="dragon-white.webp" x="425" y="108" width="230" height="119.2"/>') + \
+    return ('<image href="dragon-red.webp?v=2" x="180" y="112" width="220" height="138.1"/>'
+            '<image href="dragon-white.webp?v=2" x="425" y="84" width="210" height="166.1"/>') + \
         f'<g fill="{FRONT}"><path d="M300 440 L360 330 L392 352 L420 318 L452 356 L500 440Z"/><rect x="386" y="300" width="30" height="50"/><rect x="382" y="292" width="8" height="10"/><rect x="397" y="292" width="8" height="10"/><rect x="412" y="292" width="8" height="10"/></g>'
 
 
