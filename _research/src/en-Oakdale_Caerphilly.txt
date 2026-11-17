@@ -1,0 +1,90 @@
+=== SOURCE: https://www.museumwales.ac.uk/en/395/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20081110163813/http://www.museumwales.ac.uk/en/395/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://maps.nls.uk/geo/explore/side-by-side/#zoom=14.9&lat=51.67636&lon=-3.17822&layers=1&right=BingHyb FAILED HTTP Error 405: Not Allowed
+
+=== SOURCE: https://www.oakdalevillage.net/ FAILED <urlopen error [Errno 104] Connection reset by peer>
+
+=== SOURCE: https://ysgolgymraegcwmderwen.co.uk/index.php FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.gsarchive.net/whowaswho/H/HaleGlyn.htm
+TITLE: Glyn Hale
+Glyn Hale
+T HE D'O YLY C ARTE O PERA C OMPANY
+Glyn Hale
+Glyn Hale (a.m.d., 1974-76)
+[Born Oakdale, Monmouthshire, South Wales 1940, died 8 Dec 2023]
+Glyn Hale began his musical career at an early age, working
+as choir accompanist and pianist in a dance band while still in school. After winning a scholarship to the Guildhall
+School of Music, he became a freelance musician, working in small theatres,
+hotels, and concert halls. There
+followed work as a musician on the Cunard liners Queen Mary and Queen
+Elizabeth, then three years in television for BBC and ITV, during which he
+recorded over 500 programs. During this
+time he wrote music for such series as Detective , The Jazz Age ,
+and Nicholas Nickelby.
+Throughout this period he continued to work in theatre and
+cabaret, making his first of many London conducting appearances as musical
+director at the London Palladium for the comedy act Mike & Bernie
+Winters. Some West End shows he
+directed included The Boy Friend (Comedy), The Changeling (Aldwych), "A Patriot for Me" (Haymarket), and Aladdin (Shaftesbury). In the early 1970s he
+toured America as musical director for The Bee Gees.
+Hale then joined the D'Oyly Carte Opera Company, serving as
+assistant musical director from April 1974 to July 1976. While with the Company he married D'Oyly Carte
+chorister Gillian Burrows.
+After leaving the D'Oyly Carte, Hale spent three years as
+musical supervisor for a company producing pantomimes. He then resumed touring again with such
+artists as Tommy Steele, Frankie Howerd, Mike Yarwood, and Gladys Knight and
+the Pips, and served for a while as musical director for Combined Services
+Entertainment. He returned to London as
+assistant musical director and, later, musical director for the Drury Lane
+production of 42nd Street.
+For further details on his life and career, see his web site
+at halefamily.net/glyn .
+H Index | " Who Was Who" Homepage
+Page modified April 26, 2024
+© 2002-24 David Stone
+
+=== SOURCE: https://web.archive.org/web/20070927002521/http://www.arup.com/bridges/project.cfm?pageid=8826 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20081013045840/http://www.caerphilly.org.uk/oakdalecomprehensive/index.html FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://oakdalepartnership.co.uk/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/swales/abercarn/oakdale/
+TITLE: Oakdale Colliery - Northern Mine Research Society
+(opened as https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/swales/abercarn/oakdale/)
+Oakdale Colliery - Northern Mine Research Society
+-->
+No menu assigned!
+Oakdale Colliery
+Oakdale Colliery 1989
+Copyright © Stephen Thomas and used with his kind permission
+Oakdale, Sirhowy Valley (ST 1848 9898)
+Link to map
+Details of Waterloo Colliery can be found here
+By the beginning of the 20th Century, the Tredegar Iron and Coal Company had turned to coal production in a big way, their coal reserves at the northern end of the Sirhowy Valley were rapidly becoming exhausted so they decided to probe the untapped steam coal seams of the Lower and Middle Coal Measures in the central Sirhowy Valley. In 1906 they negotiated for the lease of the mineral rights for the lands between Hollybush and Ynysddu.
+For Oakdale Colliery, 2,700 acres were leased and included the Mynyddislwyn seam which was to be worked for house coal from the Waterloo level, the Brithdir seam which was to be worked from the Waterloo pit and the seams of the Middle and Lower Coal Measures which were to be worked from the North and South Pits.
+They estimated that it would take 680 yards of sinking to hit the main seam to be worked and when the pit was up and running it would produce 2,500 tons of coal a day with manpower of between 3,000 and 3,500 men. The most advanced equipment for winding was ordered from Markham’s works at Broad Oaks Iron Works at Chesterfield. The company formed to run the colliery, the Oakdale Colliery Company was wholly owned by the TIC which would be the parent company and the means of finance. Unusually for those days, no extra shares were sold with the whole operation financed from TIC profits.
+Profits in recent years were: 1901 £124,267.
+1902 – £ 84,691.
+1903 – £ 79,813
+1904 – £ 61,978
+1905 – £ 66,613
+1906 – £ 80,960
+In 1907 they had made a profit of £178,630 and paid out a 10% dividend, but in 1908 the profit was £91,776 with a 5% dividend paid out, this on top of the £50,000 or so set aside for the Oakdale project each year. All management of the new company were to be TIC men including Sir Charles McLaren chairman, the TIC managing director and chief salesman, Wilson Taylor, A.S. Tallis the general manager, Messrs. Scott and Leggett electrical engineers and W.C. Hepburn who was in charge of the sinkings.
+Along with the sinking of the colliery at Oakdale the company built a village on a nearby plateau, which according to a TIC booklet:
+Comprises of some 500 workmen’s houses, each having a bathroom. (by 1946) The village has all the amenities for recreation – Institute, Picture House, playing fields, bowling green and tennis courts etc. The remaining workmen live within a few miles of the colliery and travel by bus.” An article in the Coal News dated September 1950 reported that the colliery was; “sunk in the most beautiful part of the valley the colliery fits into its background. The pit yard is approached by an avenue of trees, and there’s a rose garden designed by the well-known landscape artist, John St. Bodvan Gruffydd. The colliery has one disadvantage: there’s a steep drop from baths to pithead, with more than a hundred steps, and an escalator has been suggested and is under consideration…In 28 years Oakdale has had only one one-day strike – a tribute to management and men.
+The ceremony of cutting the first sod for the site of this colliery was carried out by the wife of Arthur Markham (1866-1916) a TIC Board Member and Liberal MP for Mansfield in Nottinghamshire. It is possible that the colliery was named after his works in Nottingham which was called the Oakdale Engineering Works.
+The sinking was started in 1907 and was completed in 1911 with three shafts being sunk; the North (upcast ventilation) and South (downcast ventilation) pits to the steam coal seams of the Lower and Middle Coal Measures, and the Waterloo Pit to the Brithdir seam of the Upper Coal Measures. The first colliery manager was Major W.C. Hepburn who was replaced in 1913 by David Evans. Hepburn then became the colliery agent until 1927.
+The South Pit was the downcast ventilation shaft and its headgear was 76 feet high to the centre of the sheaves which were 20 feet in diameter. It was of a steel lattice design by Rees and Kirby. The shaft was 21 feet in diameter and sunk to the Upper Rhas Las (Upper Nine-Feet) seam which was found at a depth of 680 yards. Simultaneous decking was used at pit top and bottom with originally double-deck cages carrying two trams each, with each tram carrying 25 cwts of coal. The winding engine on this pit was made by Markham and Company and had 36-inch cylinders with a stroke of seven feet. The drum was semi-conical rising from 17 feet to 27 feet 6 inches diameter (this drum and new brake gear was installed in 1946).
+The North Pit’s headgear was also lattice design and made by Rees and Kirby but was 83 feet high. Initially, it was used mainly to transport men and materials and had single deck carriages. Again the winding engines were by Markham and Company with 36-inch cylinders with a seven feet stroke and 
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://rhiwsyrdafyddschool.wales/
+https://caerphilly.observer/oakdale/
+https://www.caerphilly.gov.uk/caerphillydocs/equalities/place-names-in-caerphilly-county-borough-2014.aspx
+https://www.ysgolgymraegcwmderwen.co.uk/
+https://web.archive.org/web/20241204004458/http://morganwebbeducation.com/profile-a.html
+https://streetmap.co.uk/grid/319300_199000_120
