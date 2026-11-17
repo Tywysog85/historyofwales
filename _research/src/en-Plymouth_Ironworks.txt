@@ -1,0 +1,9 @@
+=== SOURCE: https://www.alangeorge.co.uk/plymouthironworks.htm FAILED <urlopen error [SSL: RECORD_LAYER_FAILURE] record layer failure (_ssl.c:1081)>
+
+=== SOURCE: https://scholar.google.com/scholar?q=%22Plymouth+Ironworks%22 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.google.com/search?as_eq=wikipedia&q=%22Plymouth+Ironworks%22
+https://www.google.com/search?tbm=nws&q=%22Plymouth+Ironworks%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Plymouth+Ironworks%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Plymouth+Ironworks%22+-wikipedia
