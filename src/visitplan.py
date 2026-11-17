@@ -665,7 +665,7 @@ def pages():
                f"Dewiswch o ble rydych chi’n cychwyn a faint o amser sydd gennych, ac fe gynlluniwn ddiwrnod i chi ymhlith {n_all} o gestyll, llysoedd, abatai, beddrodau, caerau Rhufeinig ac amgueddfeydd y gallwch ymweld â nhw: y drefn orau, y daith rhwng pob un, faint o amser i’w dreulio, sut i fynd i mewn, a’r dudalen swyddogol am amseroedd agor. Argraffwch ef, neu agorwch y daith yn eich ap mapiau.")
     main = (hero("medieval", crumbs, "castle", "Plan a visit", "Cynllunio ymweliad", "Plan a day out", "Cynlluniwch ddiwrnod allan",
                  "A day among the castles, courts and holy places of Wales, planned for you.", "Diwrnod ymhlith cestyll, llysoedd a mannau sanctaidd Cymru, wedi’i gynllunio i chi.", art="castle")
-            + section(f'<p class="lede vp-intro">{intro}</p>{form}<p class="muted vp-small">{bi(NOTE_EN, NOTE_CY)}</p>', top=True)
+            + section(f'<h2 class="vh">{bi("Plan your day", "Cynlluniwch eich diwrnod")}</h2><p class="lede vp-intro">{intro}</p>{form}<p class="muted vp-small">{bi(NOTE_EN, NOTE_CY)}</p>', top=True)
             + section(area_cards(), "Ready-made days out", "Diwrnodau allan parod"))
     data = json.dumps(_payload(S, T), ensure_ascii=False, separators=(",", ":"))
     extra = f'<script>var VPD={data};</script>\n<script src="visitplan.js?v={g["_static_fp"]("visitplan.js")}" defer></script>\n'
@@ -694,7 +694,7 @@ def pages():
         lede_en = f"A day out from {st[0]}: {len(route)} historic places in the best order, with drive times, how to get in, and a map to print."
         lede_cy = f"Diwrnod allan {o_lle(st[1])}: {len(route)} o leoedd hanesyddol yn y drefn orau, gydag amseroedd gyrru, sut i fynd i mewn, a map i’w argraffu."
         body = (hero("medieval", f'{crumbs} / <a href="visit.html">{bi("Plan a day out", "Cynllunio diwrnod allan")}</a>', "castle", "A day out", "Diwrnod allan", en, cy, len_, lcy, art="castle")
-                + section(f'<p class="lede">{bi(lede_en, lede_cy)}</p>{day}{acts}<p class="muted vp-small">{bi(NOTE_EN, NOTE_CY)}</p>', top=True)
+                + section(f'<h2 class="vh">{bi("The day, stop by stop", "Y diwrnod, fesul lle")}</h2><p class="lede">{bi(lede_en, lede_cy)}</p>{day}{acts}<p class="muted vp-small">{bi(NOTE_EN, NOTE_CY)}</p>', top=True)
                 + (section(f'<ul class="vp-nears">{more}</ul>', "More to see nearby", "Mwy i’w weld gerllaw") if more else "")
                 + section(area_cards(skip=aid), "More days out", "Mwy o ddiwrnodau allan"))
         ld = {"@context": "https://schema.org", "@type": "TouristTrip", "name": f"A day out in {en}", "description": len_,

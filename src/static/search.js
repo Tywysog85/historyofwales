@@ -4,7 +4,7 @@
   var cy = function () { return document.documentElement.classList.contains("cy"); };
   var T = function (en, c) { return cy() ? c : en; };
   var KIND = { era: ["Age", "Oes"], person: ["Person", "Person"], place: ["Place", "Lle"], event: ["Event", "Digwyddiad"], trail: ["Trail", "Llwybr"], page: ["Page", "Tudalen"], story: ["Long read", "Erthygl"], legend: ["Legend", "Chwedl"],
-    ruler: ["King or prince", "Brenin neu dywysog"], term: ["A–Z", "A–Y"], town: ["Town or village", "Tref neu bentref"], battle: ["Battle", "Brwydr"], doc: ["Document", "Dogfen"], question: ["Question", "Cwestiwn"], site: ["Historic site", "Safle hanesyddol"], topic: ["Topic guide", "Canllaw pwnc"], map: ["Map", "Map"] };
+    ruler: ["King or prince", "Brenin neu dywysog"], term: ["A–Z", "A–Y"], town: ["Town or village", "Tref neu bentref"], battle: ["Battle", "Brwydr"], doc: ["Document", "Dogfen"], question: ["Question", "Cwestiwn"], site: ["Historic site", "Safle hanesyddol"], topic: ["Topic guide", "Canllaw pwnc"], map: ["Map", "Map"], text: ["Old text", "Hen destun"], book: ["Old book", "Hen lyfr"] };
   var norm = function (s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’']/g, "").replace(/-/g, " "); };
   /* Old English spellings and English names, so "Llewellyn", "Glendower" or "Caernarvon" still find the page. Each word also keeps itself. */
   var ALIAS = { llewellyn: "llywelyn", llewelyn: "llywelyn", llewelin: "llywelyn", llywellyn: "llywelyn", llewellin: "llywelyn", glendower: "glyndwr", glendwr: "glyndwr", owen: "owain",
@@ -72,7 +72,7 @@
       vocab = Object.keys(v); data = d; return d;
     });
   }
-  var rank = { person: 0, ruler: 0.5, place: 1, town: 1, battle: 1, term: 1.5, question: 1.5, doc: 1.5, topic: 1.5, era: 2, story: 2, legend: 2, site: 2.5, trail: 3, page: 3, map: 3, event: 4 };
+  var rank = { person: 0, ruler: 0.5, place: 1, town: 1, battle: 1, term: 1.5, question: 1.5, doc: 1.5, topic: 1.5, era: 2, story: 2, legend: 2, site: 2.5, trail: 3, page: 3, map: 3, event: 4, text: 2, book: 2 };
   function score(x, alts) {  // alts: the spellings one query word may take; best one counts
     var best = -1;
     alts.forEach(function (w) {
@@ -122,7 +122,7 @@
   /* Words to try: each one is a search, so a tap fills the box and shows what search can do. */
   var TRY = [["Owain Glyndŵr", "Owain Glyndŵr"], ["Llywelyn", "Llywelyn"], ["Hywel Dda", "Hywel Dda"], ["Arthur", "Arthur"], ["Castles of Wales", "Cestyll Cymru"],
     ["Mabinogion", "Mabinogi"], ["Saint David", "Dewi Sant"], ["Merthyr", "Merthyr"], ["Tryweryn", "Tryweryn"], ["1282", "1282"]];
-  var BROWSE = [["timeline.html", "Timeline", "Llinell amser"], ["people.html", "People", "Pobl"], ["map.html", "Map", "Map"], ["stories.html", "Long reads", "Erthyglau"],
+  var BROWSE = [["browse.html", "Everything, A to Z", "Popeth, A i Y"], ["timeline.html", "Timeline", "Llinell amser"], ["people.html", "People", "Pobl"], ["map.html", "Map", "Map"], ["stories.html", "Long reads", "Erthyglau"],
     ["topics.html", "Topic guides", "Canllawiau pwnc"], ["a-z.html", "A–Z of words", "Geiriau A–Y"], ["towns.html", "Towns and villages", "Trefi a phentrefi"]];
   function start() {
     var here = location.pathname, out = "", r = recent().filter(function (x) { return x.p !== here; }).slice(0, 5);
@@ -206,6 +206,13 @@
     load().then(render, function () { box.querySelector(".sx-list").innerHTML = '<li class="sx-empty">' + T("Search isn’t available offline.", "Nid yw chwilio ar gael all-lein.") + "</li>"; });
   }
   function close() { if (!box || box.hidden) return; box.hidden = true; document.body.style.overflow = ""; shut.forEach(function (el) { el.inert = false; }); shut = []; if (last && last.focus) last.focus(); }
+  /* For other pages' own code, such as the page-not-found page, which searches the words in a broken address (Ifan, 17 Nov 2026). */
+  window.HCsearch = {
+    find: function (q) { return load().then(function () { return search(q); }); },
+    open: function (q) { open(); if (q) box.querySelector("input").value = q; },
+    kind: function (k) { return KIND[k] ? T(KIND[k][0], KIND[k][1]) : ""; },
+    href: href, esc: esc, T: T
+  };
   document.addEventListener("click", function (ev) { if (ev.target.closest("[data-search]")) open(); });
   document.addEventListener("keydown", function (ev) {
     if (ev.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) && !ev.metaKey && !ev.ctrlKey) { ev.preventDefault(); open(); }

@@ -21,6 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write   # to save src/added.json and src/quiz_weeks.json back (below)
+      issues: write     # to tell Ifan when the site did not go live (last step)
     env:
       CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
@@ -132,6 +133,7 @@ jobs:
       # _headers (src/static/_headers) lets browsers keep pictures for 30 days. Its run summary lists what the main
       # addresses answered.
       - name: Put the site on Cloudflare Pages
+        id: cloudflare
         if: env.CF_TOKEN != '' && github.ref == 'refs/heads/main'
         continue-on-error: true
         run: tools/cloudflare_pages.sh main
@@ -144,6 +146,14 @@ jobs:
         run: |
           echo "Leaderboard address: ${{ steps.lb.outputs.url }}"
           tail -n 30 wrangler.log 2>/dev/null || true
+      # The only way a problem reaches Ifan (SKILLS.md, "Emails from GitHub"): an issue assigned to him.
+      - name: Tell Ifan if the site did not go live
+        if: failure() || steps.cloudflare.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tools/tell_ifan.sh "The website did not go live" \
+            "The latest change to the website (or the 04:15 daily rebuild) did not reach historyofwales.cymru. The live site still shows the version before it."
 
   deploy:
     needs: build
