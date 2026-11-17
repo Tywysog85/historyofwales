@@ -42,6 +42,20 @@ const KDA = Math.PI * 1.05, KD = [Math.cos(KDA), Math.sin(KDA)], KROOM = 4.72;  
 // the curtain of the inner ward, a loop from the keep round by the north and back to the keep
 const CURT = [[KP.x, KP.z], [20, 2], [17, -12], [2, -17.5], [-15, -15], [-21, -3], [-17, 10], [1, 17], [KP.x, KP.z]];
 const IG = { x: 5.05, z: 15.05 };   // the inner gate, in the curtain beside the keep
+// the curtain's thickness and the height of its wall-walk; a point d along curtain run i, o in from its middle line
+// towards the ward (whose middle is near -1, 0), and back
+const CW = { T: 2.0, top: P + 7.2 };
+function runFrame(i) {
+  const [x1, z1] = CURT[i], [x2, z2] = CURT[i + 1], L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L;
+  const mx = (x1 + x2) / 2, mz = (z1 + z2) / 2; let nx = -uz, nz = ux;
+  if (Math.hypot(mx + nx + 1, mz + nz) > Math.hypot(mx + 1, mz)) { nx = -nx; nz = -nz; }
+  return { x1, z1, L, ux, uz, nx, nz };
+}
+const onRunD = (i, d, o) => { const f = runFrame(i); return [f.x1 + f.ux * d + f.nx * o, f.z1 + f.uz * d + f.nz * o]; };
+const runAtD = (i, x, z) => { const f = runFrame(i), dx = x - f.x1, dz = z - f.z1; return [dx * f.ux + dz * f.uz, dx * f.nx + dz * f.nz, f.L]; };
+// the timber stair up to the wall-walk, against the inside of the north-west curtain: from d0 (on the ground) to d1 (at
+// the wall-walk), o0 to o1 in from the wall's middle line; a landing at the top, onto the wall
+const DSTAIR = { run: 6, d0: 3.6, d1: 11.8, o0: CW.T / 2 + .05, o1: CW.T / 2 + 1.25, land: 1.3 };
 // the passage: from the middle gate, over the cross ditch, along below the keep to the inner gate
 const PW = [[24.5, 22.3], [.3, 20.3], [1, 17]], PE = [[20, 2], [24.5, 22.3]], MG = 16.3;   // the middle gate, along PE
 const DX = 29.5;   // the rock-cut ditch between the wards
@@ -113,6 +127,10 @@ function floor(x, z, ground) {
   if (Math.abs(kl) < .65 && ka > KP.rin - .2 && ka < KP.r + .9) return P + KROOM;                                                      // the doorway
   if (kr < KP.rin) return P + KROOM;                                                                                                   // the room
   if (kr < KP.r - .3) return P + KP.top + .05;
+  // the timber stair up to the wall-walk, its landing, and the wall-walk along the west and north-west curtain
+  { const S3 = DSTAIR, [d, o] = runAtD(S3.run, x, z);
+    if (o > S3.o0 - .06 && o < S3.o1 && d > S3.d0 && d < S3.d1 + S3.land) return P + (CW.top + .02 - P) * Math.min(1, (d - S3.d0) / (S3.d1 - S3.d0)); }
+  for (const i of [5, 6]) { const [d, o, L] = runAtD(i, x, z); if (o > -.35 && o < CW.T / 2 + .03 && d > -.7 && d < L + .7) return CW.top + .02; }
   // the hall: its floor, and the dais at the west end
   if (x > HL.x0 && x < HL.x1 && z > HL.z0 && z < HL.z1) return x < DAIS ? P + .3 : P + .02;
   return ground(x, z);
@@ -227,7 +245,7 @@ function build(K) {
   }
 
   // ----- the curtain of the inner ward -----
-  const CUR = { T: 2.0, top: P + 7.2 };
+  const CUR = CW;
   for (let i = 0; i < CURT.length - 1; i++) {
     let [x1, z1] = CURT[i], [x2, z2] = CURT[i + 1]; const L0 = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L0, uz = (z2 - z1) / L0;
     // the runs that meet the keep start inside its wall; the others run a little into the next, so the corners close
@@ -244,15 +262,30 @@ function build(K) {
   {
     const [x1, z1] = CURT[CURT.length - 2], ux = (KP.x - x1), uz = (KP.z - z1), L = Math.hypot(ux, uz), ry = -Math.atan2(uz, ux);
     const at = (d, o) => [IG.x + ux / L * d - uz / L * o, IG.z + uz / L * d + ux / L * o];
-    [-1, 1].forEach((k) => { const [jx, jz] = at(k * 1.45, 0); bblock(.3, 3.7, 2.1, M.rubble, jx, P + 1.8, jz, ry);
-      const [lx, lz] = at(k * .7, -1.3), leaf = block(.12, 3.2, 1.35, M.boards, lx, P + 1.6, lz, ry + Math.PI / 2 + k * .15); leaf.castShadow = true;
-      for (let j = 0; j < 3; j++) bblock(.06, .12, 1.32, M.iron, lx, P + .5 + j * 1.1, lz, ry + Math.PI / 2 + k * .15); });
+    [-1, 1].forEach((k) => { const [jx, jz] = at(k * 1.45, 0); bblock(.3, 3.65, 2.1, M.rubble, jx, P + 1.8, jz, ry);
+      // the leaf, swung back flat against the inside of the wall beside the opening, filling the opening's height
+      const [lx, lz] = at(k * (1.4 + .69), -CUR.T / 2 - .08), leaf = block(1.38, 3.5, .12, M.boards, lx, P + 1.8, lz, ry); leaf.castShadow = true;
+      for (let j = 0; j < 3; j++) { const [ix, iz] = at(k * (1.4 + .69), -CUR.T / 2 - .15); bblock(1.3, .12, .04, M.iron, ix, P + .6 + j * 1.2, iz, ry); }
+      const [hx, hz] = at(k * 1.42, -CUR.T / 2 - .1); bblock(.12, 3.5, .12, M.oak, hx, P + 1.8, hz, ry); });
+    [-1, 1].forEach((k) => { const [x, z] = at(0, k * (CUR.T / 2 + .02)); bblock(3.5, .5, .1, M.rubble, x, P + 3.82, z, ry); });
+    { const [x, z] = at(0, 0); bblock(2.9, .08, CUR.T + .02, M.oak, x, P + 3.57, z, ry); }
   }
   // a timber stair up to the wall-walk, against the inside of the west curtain
-  { for (let i = 0; i < 18; i++) bblock(1.0, .08, .32, M.oak, -17.6 + i * .06, P + .3 + i * .36, -9 + i * .34, .18);
-    { const ry = Math.atan2(.06, .34), run = Math.hypot(.06, .34) * 17 + .45, rise = .36 * 17 + .4, L = Math.hypot(run, rise), rx = -Math.atan2(rise, run), cx = -17.6 + .06 * 8.5, cz = -9 + .34 * 8.5;
-      [-1, 1].forEach((sd) => bblock(.08, .3, L, M.oak, cx + sd * .53 * Math.cos(ry), P + .3 + .36 * 8.5 - .12, cz - sd * .53 * Math.sin(ry), ry, rx)); }
-    [[-9, 1], [-5.2, 4.2]].forEach(([z, h]) => bblock(.15, h, .15, M.oak, -17 + (z + 9) * .17, P + h / 2, z, 0)); }
+  // two strings from the ground to a landing at the top of the wall, treads between them, posts under them and a hand
+  // rail on the open side; you can climb it and walk the wall-walk (floor() above)
+  { const S3 = DSTAIR, rise = CW.top - P, run = S3.d1 - S3.d0, n = Math.round(rise / .24), ang = Math.atan2(rise, run);
+    const pt = (d, o) => onRunD(S3.run, d, o), [ax, az] = pt(0, 0), [bx, bz] = pt(1, 0), ry = -Math.atan2(bz - az, bx - ax);
+    const tilted = (w, h, dd, mat, d, o, y) => { const [x, z] = pt(d, o), m = block(w, h, dd, mat, x, y, z, ry); m.rotation.set(0, ry, 0); m.rotateZ(ang); return m; };
+    const yAt = (d) => P + rise * Math.max(0, Math.min(1, (d - S3.d0) / run)), L = Math.hypot(run, rise);
+    [S3.o0 + .05, S3.o1 - .05].forEach((o) => tilted(L + .25, .3, .09, M.oak, (S3.d0 + S3.d1) / 2, o, P + rise / 2 - .12));
+    for (let k = 1; k <= n; k++) { const d = S3.d0 + run * k / (n + 1), [x, z] = pt(d - .04, (S3.o0 + S3.o1) / 2); bblock(.3, .06, S3.o1 - S3.o0 - .06, M.boards, x, yAt(d) - .03, z, ry); }
+    { const [x, z] = pt(S3.d1 + S3.land / 2, (S3.o0 + S3.o1) / 2 - .03); block(S3.land, .12, S3.o1 - S3.o0 + .06, M.boards, x, CW.top - .04, z, ry);
+      const [jx, jz] = pt(S3.d1 + S3.land / 2, S3.o1 - .08); bblock(S3.land, .22, .14, M.oak, jx, CW.top - .2, jz, ry); }
+    [[S3.d1 + S3.land - .09, CW.top - .1], [S3.d1 + .05, CW.top - .1], [S3.d0 + run * .66, yAt(S3.d0 + run * .66) - .3], [S3.d0 + run * .33, yAt(S3.d0 + run * .33) - .3]].forEach(([d, top]) => {
+      const [x, z] = pt(d, S3.o1 - .08); bblock(.16, top - P + .3, .16, M.oak, x, (top + P - .3) / 2, z, ry); posts.push([x, z, .12]); });
+    for (let d = S3.d0 + .25; d < S3.d1 + S3.land; d += 1.6) { const y = yAt(Math.min(d, S3.d1)), [x, z] = pt(d, S3.o1 - .06); bblock(.07, .95, .07, M.oak, x, y + .47, z, ry); }
+    tilted(L - .3, .07, .07, M.oak, (S3.d0 + S3.d1) / 2 + .1, S3.o1 - .06, P + rise / 2 + .95);
+    { const [x, z] = pt(S3.d1 + S3.land / 2, S3.o1 - .06); bblock(S3.land + .1, .07, .07, M.oak, x, CW.top + .95, z, ry); } }
 
   // ----- the passage: from the middle gate, below the keep, to the inner gate -----
   {

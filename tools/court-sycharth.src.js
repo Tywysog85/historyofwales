@@ -162,7 +162,7 @@ function build(K) {
     framed(outer, z0, outer, z1, 3, MT, [], 2.1, CS);
     framed(x0, z0, x1, z0, 3, MT, [], 2.1, CS);
     framed(x0, z1, x1, z1, 3, MT, [[w / 2, 1.2]], 2.1, CS);
-    framed(inner, z0, inner, z1, 3, MT, [[dd / 2 + (hz - zc), 1.3]], 2.1, CS);
+    framed(inner, z0, inner, z1, 3, MT, [[dd / 2 + (hz - zc), 1.3]], 2.4, CS);   // the door into the hall: it opens onto the dais, 0.3 m up, so its head is higher
     framedBox(cx, zc, w + .8, dd + .8, 2.75, MT + 3.16, 0, { stud: .5, mid: false });   // the upper floor, the lofts, jettied out over the lower
     block(w + .9, .22, dd + .9, M.oak, cx, MT + 3.05, zc);                    // the jetty bressumer
     bblock(w - .2, .04, dd - .2, M.boards, cx, MT + 2.92, zc);                // the boards of the loft floor, seen from below, on joists
