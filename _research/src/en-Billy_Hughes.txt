@@ -1,0 +1,261 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/34046 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/in.ernet.dli.2015.206734
+TITLE: Australia During The War : Scott Ernest : Free Download, Borrow, and Streaming : Internet Archive
+Australia During The War
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Australia During The War
+by
+Scott Ernest
+Publication date
+1936
+Topics
+Rashtrapati
+Collection
+digitallibraryindia ; JaiGyan
+Language
+English
+Item Size
+1.5G
+Book Source: Digital Library of India Item 2015.206734
+dc.contributor.author: Scott Ernest
+dc.date.accessioned: 2015-07-09T14:47:58Z
+dc.date.available: 2015-07-09T14:47:58Z
+dc.date.digitalpublicationdate: 2003-12-16
+dc.date.citation: 1936
+dc.identifier: Librarian, Rashtrapati Bhavan
+dc.identifier.barcode: 6010010075885
+dc.identifier.origpath: /data_copy/upload/0075/890
+dc.identifier.copyno: 1
+dc.identifier.uri: http://www.new.dli.ernet.in/handle/2015/206734
+dc.description.scanningcentre: Rashtrapati Bhavan Library
+dc.description.main: 1
+dc.description.tagged: 0
+dc.description.totalpages: 1010
+dc.format.mimetype: application/pdf
+dc.language.iso: English
+dc.publisher.digitalrepublisher: Rashtrapati Bhavan
+dc.publisher: Angus And Robertson Ltd Australia
+dc.rights: Out_of_copyright
+dc.source.library: Rashtrapati Bhavan Library
+dc.subject.classification: Europe
+dc.title: Australia During The War
+dc.rights.holder: Scott Ernest
+Addeddate
+2017-01-18 01:15:06
+Identifier
+in.ernet.dli.2015.206734
+Identifier-ark
+ark:/13960/t1zd35548
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pdf_degraded
+invalid-jp2-headers
+Pdf_module_version
+0.0.25
+Ppi
+600
+Scanner
+Internet Archive Python library 1.2.0.dev4
+plus-circle Add Review
+comment
+Reviews
+1,208
+Views
+3
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+download 1 file
+DAISY download
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+PDF WITH TEXT download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 20 Files
+download 6 Original
+SHOW ALL
+IN COLLECTIONS
+Public Library of India
+JaiGyan: Bharat Ek Khoj
+Uploaded by
+Public Resource
+on January 18, 2017
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/29215771-c0a1-4429-ab3b-9aba2d781b39 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.abc.net.au/tv/rewind/txt/s1168547.htm FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.australianstamp.com/images/large/0010000.jpg FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=;db=HANDBOOK;group=;holdingType=;id=handbook%2Fnewhandbook%2F2008-12-19%2F0068;orderBy=;page=0;query=Plebiscite%20results,%2028%20October%201916;querytype=;rec=6;resCount=Default FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://primeministers.naa.gov.au/primeministers/lyons/in-office.aspx FAILED <urlopen error [Errno -5] No address associated with hostname>
+
+=== SOURCE: https://primeministers.naa.gov.au/primeministers/fadden/in-office.aspx FAILED <urlopen error [Errno -5] No address associated with hostname>
+
+=== SOURCE: https://www.theaustralian.com.au/politics/tuckey-refuses-to-stand-aside/story-e6frgczf-1225710309171 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.aph.gov.au/library/pubs/online/aged1.htm FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://gutenberg.net.au/ebooks15/1500721h/0-dict-biogMu-My.html#munro-ferguson1
+TITLE: Dictionary of Australian Biography Mu-My
+Dictionary of Australian Biography Mu-My
+Project Gutenberg
+Australia
+a
+treasure-trove of literature
+treasure found hidden
+with no evidence of ownership
+BROWSE the site for other works by this author
+(and our other authors) or get HELP Reading, Downloading and Converting files)
+or
+SEARCH the entire site with
+Google Site Search
+Home
+Our FREE ebooks
+Search Site
+Site Map
+Contact Us
+Reading, Downloading and Converting files
+DICTIONARY OF AUSTRALIAN BIOGRAPHY
+PERCIVAL SERLE
+Angus and Robertson--1949
+Mu-My
+Main Page and Index
+of Individuals
+Biographies:
+A Ba
+Be-Bo Br-By
+Ca-Ch Cl-Cu
+D E
+F G
+Ha-He Hi-Hu
+I-K L
+Mc
+Ma-Mo Mu-My N-O
+P-Q R
+Sa-Sp St-Sy
+T-V Wa
+We-Wy X-Z
+^Top of page
+MUELLER, BARON SIR FERDINAND JAKOB HEINRICH VON (1825-1896),
+botanist and explorer,
+son of Frederick Mueller, a commissioner of customs, and his wife Louisa, was born at Rostock, Germany, on 30 June 1825. His family was of Danish origin (C. Daley, information from relatives of von Mueller). Both parents died while he was young, but he was given a good education by his grandparents. Apprenticed to a chemist at 15 he passed the pharmaceutical examinations and studied botany under Professor Nolte at Kiel. He received the degree of doctor of philosophy when he was 21 for a thesis on the Common Shepherd's Purse, and began a collection of the plants of Schleswig-Holstein. He had also been studying for a medical career but in 1847, having been advised to go to a warmer climate, he sailed for Australia with two sisters. He arrived at Adelaide on 18 December 1847 and found employment as a chemist. Shortly afterwards he obtained 20 acres of land not far from Adelaide, but after living on it for a few months returned to his former employment. He contributed a few papers on botanical subjects to German periodicals, and in 1852 sent a paper to the Linnean Society at London on "The Flora of South Australia". In the same year he removed to Melbourne where he was appointed government botanist, and in 1853 made an exploration north east from Melbourne to the then almost unknown Buffalo Ranges. From there Mueller went to the upper reaches of the Goulburn River and across Gippsland to the coast. The neighbourhoods of Port Albert and Wilson's Promontory were explored, and the journey of some 1500 miles was completed along the coast to Melbourne. During this journey large additions were made to the botanical knowledge of Australia. He began making collections of dried specimens, and, getting in touch with Sir William Hooker of Kew, sent him duplicate specimens, thus beginning the correspondence with him and his son that was continued for the remainder of Mueller's life. In November he made another expedition to the north-west of Victoria, going up the Murray to Albury he turned south-east to Omeo along the Tambo River, and easterly to the mouth of the Snowy River. When Mueller reached Melbourne again he had travelled about 2500 miles and had increased the number of known Victorian plants by about a fourth. Towards the end of 1854 he again explored north-eastern Victoria, ascending and naming Mounts Hotham and Latrobe, and adding considerably to the known alpine plants of Australia. He went through many hardships, and though often short of food succeeded in living on the country as few others could have done. On 18 July 1855 he started from Sydney as naturalist to the exploring expedition led by A. A. Gregory (q.v.) to the Northern Territory. The expedition was successful, and Mueller for his part found nearly 800 species new to Australia. He published in this year his Definitions of Rare or Hitherto Undescribed Australian Plants . In 1857 Rostock university gave him the honorary degree of doctor of medicine, and in the same year he was appointed director of the botanical gardens at Melbourne.
+Mueller immediately arranged for the building of what is now known as the national herbarium, and began his account of new plants discovered in Australia, Fragmenta Phytographiae Australiae , which was written in Latin and published by the government of Victoria in 11 volumes between 1858 and 1881. Under Mueller's care the gardens became very popular, large numbers of plants had been planted and labelled, and the contents of the herbarium were continually increasing. Later Mueller's private collection and other gifts were made to it, so that eventually an enormous collection was labelled and housed in it. In 1858 Sir William Hooker was suggesting to Mueller that he should come to England and write a systematic monograph on the Australian flora. Mueller found himself unable to do this and eventually agreed to collaborate in a work of this kind to be undertaken by Mr George Bentham. It had been hoped that this work could have been begun in 1859, but it was not until 1863 that the first volume appeared. Meanwhile Mueller had published in 1860-2 volume I of The Plants Indigenous to the Colony of Victoria , but abandoned this book in favour of the larger work. The title-page of this
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://trove.nla.gov.au/newspaper/article/17768049/1105481
+https://trove.nla.gov.au/newspaper/article/52468150
+https://web.archive.org/web/20081204150320/http://www.vicnet.net.au/~prsa/history/history.htm#Gardiner
+https://trove.nla.gov.au/newspaper/article/17875657
+https://trove.nla.gov.au/newspaper/article/17953284
+https://trove.nla.gov.au/newspaper/article/18283617
+https://web.archive.org/web/20080529000420/http://www.abc.net.au/tv/rewind/txt/s1168547.htm
+https://data.bibliotheken.nl/id/thes/p070569894
+https://adb.anu.edu.au/biography/hughes-william-morris-billy-6761
+https://trove.nla.gov.au/people/867467
+https://snaccooperative.org/ark:/99166/w6dr447f
+https://web.archive.org/web/20120314012958/http://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;adv=;db=HANDBOOK;group=;holdingType=;id=handbook%2Fnewhandbook%2F2008-12-19%2F0068;orderBy=;page=0;query=Plebiscite%20results,%2028%20October%201916;querytype=;rec=6;resCount=Default
+https://web.archive.org/web/20150726211818/http://gutenberg.net.au/ebooks15/1500721h/0-dict-biogMu-My.html#munro-ferguson1
+https://web.archive.org/web/20110926155621/http://primeministers.naa.gov.au/primeministers/lyons/in-office.aspx
+https://web.archive.org/web/20110824011037/http://www.primeministers.naa.gov.au/primeministers/fadden/in-office.aspx
+https://web.archive.org/web/20180703050422/https://trove.nla.gov.au/newspaper/article/17768049/1105481
+https://web.archive.org/web/20180703050419/https://trove.nla.gov.au/newspaper/article/52468150
+https://web.archive.org/web/20180702093228/https://trove.nla.gov.au/newspaper/article/17875657
+https://web.archive.org/web/20180702064526/https://trove.nla.gov.au/newspaper/article/17953284
+https://web.archive.org/web/20180920011009/https://trove.nla.gov.au/newspaper/article/18283617
+https://web.archive.org/web/20100213163430/http://www.australianstamp.com/images/large/0010000.jpg
+https://www.abc.net.au:80/100years/EP2_3.htm
+https://www.parliament.nsw.gov.au/members/formermembers/Pages/former-member-details.aspx?pk=1110
+https://nla.gov.au/nla.news-article15404648
+https://nla.gov.au/nla.news-article18288355
+https://nla.gov.au/nla.news-article91246934
+https://www.smh.com.au/national/65-years-on-sydney-farewells-the-little-digger-20171024-gz75wr.html
+https://parlinfo.aph.gov.au/parlInfo/search/display/display.w3p;query=Id:%22handbook%2Fallmps%2FKWL%22
+https://web.archive.org/web/20170101071337/http://www.abc.net.au/100years/EP2_3.htm
+https://webarchive.nla.gov.au/awa/20040913140000/http://pandora.nla.gov.au/pan/31911/20040914-0000/www.aph.gov.au/library/pubs/online/aged1.htm
+https://www.nfsa.gov.au/tags/billy-hughes
+https://www.theaustralian.com.au/the-great-war/1917-the-most-terrible-year-in-australias-history/news-story/9e5e327a190a864368adf6b2ac6f24cc
+https://canadabayheritage.asn.au/blog/2019/12/16/the-great-air-race-of-1919/
+https://www.australiangeographic.com.au/topics/history-culture/2019/12/flying-far-the-largely-forgotten-1919-england-to-australia-air-race/
+https://trove.nla.gov.au/newspaper/article/155222294
+https://www.greatairrace.com.au/history/
+https://web.archive.org/web/20190309142859/https://www.greatairrace.com.au/history/
+https://www.worldatlas.com/articles/oldest-airlines-in-the-world-that-are-still-operating.html
+https://web.archive.org/web/20190406075028/https://www.worldatlas.com/articles/oldest-airlines-in-the-world-that-are-still-operating.html
+https://www.qantas.com/travel/airlines/history-founders/global/en
+https://web.archive.org/web/20180627062239/https://www.qantas.com/travel/airlines/history-founders/global/en
+https://ci.nii.ac.jp/author/DA14331822?l=en
+https://honours.pmc.gov.au/honours/awards/1065980
+https://web.archive.org/web/20190224001747/https://honours.pmc.gov.au/honours/awards/1065980
+https://www.aspistrategist.org.au/1919-the-triumph-of-billy-hughes/
+https://web.archive.org/web/20220629140401/https://canadabayheritage.asn.au/blog/2019/12/16/the-great-air-race-of-1919/
+https://www.abc.net.au/news/2010-12-07/australia27s_last_brick_of_nationhood/41892
+https://electionspeeches.moadoph.gov.au/speeches/1919-billy-hughes
+https://id.oclc.org/worldcat/entity/E39PBJwMH3mdf7DjKdQcXbxRrq
+https://web.archive.org/web/20201025100828/https://inthecove.com.au/2020/10/03/hughes-park-lane-cove-a-park-for-everyone/
+https://www.nli.org.il/en/authorities/987007273024505171
+https://www.deutsche-biographie.de/118775235.html?language=en
+https://nla.gov.au/nla.news-article155158739
+https://nla.gov.au/nla.news-article155059469
+https://www.vicnet.net.au/~prsa/history/history.htm#Gardiner
+https://content.time.com/time/magazine/article/0,9171,817195,00.html
+https://www.filmink.com.au/forgotten-australian-films-smithy/
+https://openlibrary.org/works/OL1870398A?mode=all
+https://purl.org/pressemappe20/folder/pe/008340
+https://www.naa.gov.au/explore-collection/australias-prime-ministers/william-hughes/before-office
