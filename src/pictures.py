@@ -694,3 +694,8 @@ EXTRA["Juvencus cryptogram.jpg"] = ("Cambridge University Library, MS Ff.4.42", 
 EXTRA["Martianus Capella, Cosmography.jpg"] = ("Biblioteca Medicea Laurenziana, Florence, San Marco 190", "Public domain", _PD,
     "Martianus Capella's book in another medieval copy, 11th century: the plan of the heavens",
     "Llyfr Martianus Capella mewn copi canoloesol arall, yr 11eg ganrif: cynllun y nefoedd")
+
+# Silver in the hills (src/silver.py): an Aberystwyth shilling of Charles I with the feathers and Bushell's open book
+import silver as _SILV
+EXTRA[_SILV.TOP] = _SILV.TOP_CREDIT
+PAGE["story-silver-and-lead.html"] = "c:" + _SILV.TOP + "@50% 50%"

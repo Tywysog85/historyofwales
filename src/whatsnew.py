@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Silver in the hills", "Arian yn y bryniau",
+     "A new long read: four thousand years of silver and lead in the hills of mid Wales, from the Bronze Age miners of Copa Hill to Hugh Myddelton, Thomas Bushell’s King’s Mint in Aberystwyth Castle, Sir Carbery Pryse and ‘the Welsh Potosi’, and the great waterwheels of Llywernog.",
+     "Darlleniad hir newydd: pedair mil o flynyddoedd o arian a phlwm ym mryniau canolbarth Cymru, o fwynwyr Oes yr Efydd ar Copa Hill i Hugh Myddelton, Bathdy’r Brenin Thomas Bushell yng Nghastell Aberystwyth, Syr Carbery Pryse a ‘Photosí Cymru’, ac olwynion dŵr mawr Llywernog.",
+     "story-silver-and-lead.html"),
     ("2026-11-17", "A page for every battle", "Tudalen i bob brwydr",
      "Every battle in Welsh history now has a page of its own, from the Druids on the shore of Môn to Mametz Wood, with four more added: Maes Garmon, Dyrham, Cefn Digoll and Shrewsbury. Six have the full story: Crug Mawr and the bowmen of the south, Mynydd Carn, Crogen, Irfon Bridge (the battle of Orewin Bridge), Bryn Glas and Pwll Melyn.",
      "Mae gan bob brwydr yn hanes Cymru ei thudalen ei hun bellach, o’r Derwyddon ar lan Môn i Goed Mametz, gyda phedair arall wedi’u hychwanegu: Maes Garmon, Dyrham, Cefn Digoll ac Amwythig. Mae’r hanes llawn gan chwech: Crug Mawr a saethwyr y de, Mynydd Carn, Crogen, Pont Irfon (brwydr Orewin Bridge), Bryn Glas a Phwll Melyn.",
