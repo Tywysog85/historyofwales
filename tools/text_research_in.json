@@ -5,117 +5,180 @@
  "page_chars": 60000,
  "items": [
   {
-   "key": "ia-mabinogion",
+   "key": "t-textofmabinogion00evanuoft",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=title%3A%28mabinogion%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/textofmabinogion00evanuoft/textofmabinogion00evanuoft_djvu.txt",
+    "https://archive.org/metadata/textofmabinogion00evanuoft/files"
    ]
   },
   {
-   "key": "ia-redbook",
+   "key": "t-textofmabinogion00rhysiala",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=title%3A%28%22red+book+of+hergest%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/textofmabinogion00rhysiala/textofmabinogion00rhysiala_djvu.txt",
+    "https://archive.org/metadata/textofmabinogion00rhysiala/files"
    ]
   },
   {
-   "key": "ia-brut",
+   "key": "t-pedeirkaineymabinogille",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=title%3A%28brut%29+AND+mediatype%3Atexts+AND+date%3A%5B1700-01-01+TO+1925-12-31%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/pedeirkaineymabinogille/pedeirkaineymabinogille_djvu.txt",
+    "https://archive.org/metadata/pedeirkaineymabinogille/files"
    ]
   },
   {
-   "key": "ia-laws",
+   "key": "t-whitebookofmabin00evan",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=title%3A%28%22ancient+laws%22+wales%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/whitebookofmabin00evan/whitebookofmabin00evan_djvu.txt",
+    "https://archive.org/metadata/whitebookofmabin00evan/files"
    ]
   },
   {
-   "key": "ia-myddfai",
+   "key": "t-TheMabinogionGuest1902",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=%28title%3A%28myddfai%29+OR+title%3A%28myddvai%29%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/TheMabinogionGuest1902/TheMabinogionGuest1902_djvu.txt",
+    "https://archive.org/metadata/TheMabinogionGuest1902/files"
    ]
   },
   {
-   "key": "ia-gruffydd",
+   "key": "t-brutytywysogiono00cara_0",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=%28title%3A%28%22gruffydd+ap+cynan%22%29+OR+title%3A%28%22gruffudd+ap+cynan%22%29+OR+title%3A%28%22griffith+ap+cynan%22%29%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/brutytywysogiono00cara_0/brutytywysogiono00cara_0_djvu.txt",
+    "https://archive.org/metadata/brutytywysogiono00cara_0/files"
    ]
   },
   {
-   "key": "ia-llandaf",
+   "key": "t-textofbrutsfromr00rhys",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=%28title%3A%28%22liber+landavensis%22%29+OR+title%3A%28%22llan+dav%22%29+OR+title%3A%28%22llan+d%C3%A2v%22%29%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/textofbrutsfromr00rhys/textofbrutsfromr00rhys_djvu.txt",
+    "https://archive.org/metadata/textofbrutsfromr00rhys/files"
    ]
   },
   {
-   "key": "ia-saints",
+   "key": "t-bub_gb_4_qi_6p1ZucC",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=%28title%3A%28%22cambro+british+saints%22%29+OR+title%3A%28%22cambro-british+saints%22%29+OR+title%3A%28%22vitae+sanctorum+britanniae%22%29%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/bub_gb_4_qi_6p1ZucC/bub_gb_4_qi_6p1ZucC_djvu.txt",
+    "https://archive.org/metadata/bub_gb_4_qi_6p1ZucC/files"
    ]
   },
   {
-   "key": "ia-myvyrian",
+   "key": "t-bub_gb_zYZCAAAAcAAJ",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=title%3A%28myvyrian%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/bub_gb_zYZCAAAAcAAJ/bub_gb_zYZCAAAAcAAJ_djvu.txt",
+    "https://archive.org/metadata/bub_gb_zYZCAAAAcAAJ/files"
    ]
   },
   {
-   "key": "ia-iolo",
+   "key": "t-ancientlawsinsti0001vari",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=title%3A%28%22iolo+manuscripts%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/ancientlawsinsti0001vari/ancientlawsinsti0001vari_djvu.txt",
+    "https://archive.org/metadata/ancientlawsinsti0001vari/files"
    ]
   },
   {
-   "key": "ia-annales",
+   "key": "t-physiciansmyddv00myddgoog",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=%28title%3A%28%22annales+cambriae%22%29+OR+title%3A%28%22historia+brittonum%22%29+OR+title%3A%28nennius%29%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/physiciansmyddv00myddgoog/physiciansmyddv00myddgoog_djvu.txt",
+    "https://archive.org/metadata/physiciansmyddv00myddgoog/files"
    ]
   },
   {
-   "key": "ia-whitebook",
+   "key": "t-physiciansofmydd00llan",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=title%3A%28%22white+book+mabinogion%22%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/physiciansofmydd00llan/physiciansofmydd00llan_djvu.txt",
+    "https://archive.org/metadata/physiciansofmydd00llan/files"
    ]
   },
   {
-   "key": "ia-elucidarium",
+   "key": "t-cu31924028052482",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=%28title%3A%28elucidarium%29+OR+title%3A%28%22llyfr+ancr%22%29+OR+title%3A%28%22anchorite%22%29%29+AND+mediatype%3Atexts+AND+date%3A%5B1700-01-01+TO+1925-12-31%5D&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/cu31924028052482/cu31924028052482_djvu.txt",
+    "https://archive.org/metadata/cu31924028052482/files"
    ]
   },
   {
-   "key": "ia-evans",
+   "key": "t-textofbookofllan00evan",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=creator%3A%28evans+gwenogvryn%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/textofbookofllan00evan/textofbookofllan00evan_djvu.txt",
+    "https://archive.org/metadata/textofbookofllan00evan/files"
    ]
   },
   {
-   "key": "ia-rhys",
+   "key": "t-liberlandavensi00reesgoog",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=creator%3A%28rhys+john%29+AND+title%3A%28text%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/liberlandavensi00reesgoog/liberlandavensi00reesgoog_djvu.txt",
+    "https://archive.org/metadata/liberlandavensi00reesgoog/files"
    ]
   },
   {
-   "key": "ia-ithel",
+   "key": "t-livesofthecambro00reesuoft",
    "raw": [
-    "https://archive.org/advancedsearch.php?q=creator%3A%28williams+ab+ithel%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&fl%5B%5D=creator&fl%5B%5D=volume&rows=60&output=json"
+    "https://archive.org/download/livesofthecambro00reesuoft/livesofthecambro00reesuoft_djvu.txt",
+    "https://archive.org/metadata/livesofthecambro00reesuoft/files"
    ]
   },
   {
-   "key": "gut-search",
+   "key": "t-elucidariumother00joneuoft",
    "raw": [
-    "https://gutendex.com/books/?search=mabinogion",
-    "https://gutendex.com/books/?search=wales%20ancient",
-    "https://gutendex.com/books/?search=giraldus",
-    "https://gutendex.com/books/?search=welsh"
+    "https://archive.org/download/elucidariumother00joneuoft/elucidariumother00joneuoft_djvu.txt",
+    "https://archive.org/metadata/elucidariumother00joneuoft/files"
    ]
   },
   {
-   "key": "mj-ctexts",
-   "urls": [
-    "https://www.maryjones.us/ctexts/index_welsh.html",
-    "https://www.maryjones.us/ctexts/index.html"
-   ],
-   "chars": 60000
+   "key": "t-thelifeofsaintdavidandother",
+   "raw": [
+    "https://archive.org/download/thelifeofsaintdavidandother/thelifeofsaintdavidandother_djvu.txt",
+    "https://archive.org/metadata/thelifeofsaintdavidandother/files"
+   ]
+  },
+  {
+   "key": "t-ystoryadecarolom00lond",
+   "raw": [
+    "https://archive.org/download/ystoryadecarolom00lond/ystoryadecarolom00lond_djvu.txt",
+    "https://archive.org/metadata/ystoryadecarolom00lond/files"
+   ]
+  },
+  {
+   "key": "t-kymdeithasamlyna00evanuoft",
+   "raw": [
+    "https://archive.org/download/kymdeithasamlyna00evanuoft/kymdeithasamlyna00evanuoft_djvu.txt",
+    "https://archive.org/metadata/kymdeithasamlyna00evanuoft/files"
+   ]
+  },
+  {
+   "key": "t-iolomanuscriptss00willuoft",
+   "raw": [
+    "https://archive.org/download/iolomanuscriptss00willuoft/iolomanuscriptss00willuoft_djvu.txt",
+    "https://archive.org/metadata/iolomanuscriptss00willuoft/files"
+   ]
+  },
+  {
+   "key": "t-annalescambri20will",
+   "raw": [
+    "https://archive.org/download/annalescambri20will/annalescambri20will_djvu.txt",
+    "https://archive.org/metadata/annalescambri20will/files"
+   ]
+  },
+  {
+   "key": "t-b29339364",
+   "raw": [
+    "https://archive.org/download/b29339364/b29339364_djvu.txt",
+    "https://archive.org/metadata/b29339364/files"
+   ]
+  },
+  {
+   "key": "t-myvyrianarchaiol00joneuoft",
+   "raw": [
+    "https://archive.org/download/myvyrianarchaiol00joneuoft/myvyrianarchaiol00joneuoft_djvu.txt",
+    "https://archive.org/metadata/myvyrianarchaiol00joneuoft/files"
+   ]
+  },
+  {
+   "key": "t-gutenberg",
+   "raw": [
+    "https://www.gutenberg.org/cache/epub/5160/pg5160.txt",
+    "https://www.gutenberg.org/cache/epub/1148/pg1148.txt",
+    "https://www.gutenberg.org/cache/epub/1091/pg1091.txt"
+   ]
   }
  ]
 }
