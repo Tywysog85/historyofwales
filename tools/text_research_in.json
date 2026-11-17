@@ -1,48 +1,159 @@
 {
-  "branch": "",
-  "out": "_research/text/ed",
-  "items": [
-    {
-      "key": "ed-fourancientbooks01skenuoft",
-      "raw": [
-        "https://archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-fourancientbooks02skenuoft",
-      "raw": [
-        "https://archive.org/download/fourancientbooks02skenuoft/fourancientbooks02skenuoft_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-facsimiletextofb00evanuoft",
-      "raw": [
-        "https://archive.org/download/facsimiletextofb00evanuoft/facsimiletextofb00evanuoft_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-cu31924068919541",
-      "raw": [
-        "https://archive.org/download/cu31924068919541/cu31924068919541_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-blackbookofcarma00evanuoft",
-      "raw": [
-        "https://archive.org/download/blackbookofcarma00evanuoft/blackbookofcarma00evanuoft_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-poetryinredbooko00evanuoft",
-      "raw": [
-        "https://archive.org/download/poetryinredbooko00evanuoft/poetryinredbooko00evanuoft_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-poetryofgogynfei00anwyuoft",
-      "raw": [
-        "https://archive.org/download/poetryofgogynfei00anwyuoft/poetryofgogynfei00anwyuoft_djvu.txt"
-      ]
-    }
-  ]
+ "branch": "",
+ "out": "_research/text/buildings",
+ "items": [
+  {
+   "key": "lh-cilewent",
+   "urls": [
+    "https://museum.wales/stfagans/buildings/cilewent/",
+    "https://coflein.gov.uk/en/site/81107/",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13859",
+    "https://elanvalleypastandpresent.co.uk/Present/Ciloerwynt.php",
+    "https://museum.wales/collections/online/object/deb8caf7-6468-329f-8e0d-a93060390516",
+    "https://amgueddfa.cymru/sainffagan/adeiladau/cilewent/"
+   ]
+  },
+  {
+   "key": "lh-hendre",
+   "urls": [
+    "https://museum.wales/stfagans/buildings/hendrerywydd/",
+    "https://coflein.gov.uk/en/site/27306/",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13852",
+    "https://museum.wales/blog/496/Finding-Hendrer-Ywydd/"
+   ],
+   "raw": [
+    "https://museum.wales/media/9673/Hendrer_ywydd_Uchaf.en.pdf"
+   ]
+  },
+  {
+   "key": "lh-hafod",
+   "urls": [
+    "https://coflein.gov.uk/en/site/301421/",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=611",
+    "https://britishlistedbuildings.co.uk/300025674-hafod-y-garreg-erwood"
+   ],
+   "raw": [
+    "https://www.vag.org.uk/dendro-tables/wales/county/brecknock.pdf"
+   ]
+  },
+  {
+   "key": "lh-llannerch",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6715",
+    "https://coflein.gov.uk/en/site/25784/?show=all",
+    "https://elanvalley.org.uk/stay/y-beudy",
+    "https://elanvalley.org.uk/stay/hen-dy",
+    "https://www.cpat.org.uk/projects/longer/histland/elan/1131.htm",
+    "https://britishlistedbuildings.co.uk/300006715"
+   ]
+  },
+  {
+   "key": "lh-nannerth",
+   "urls": [
+    "https://www.peoplescollection.wales/story/378146",
+    "https://coflein.gov.uk/en/site/81725/",
+    "https://coflein.gov.uk/en/site/404577/",
+    "https://www.peoplescollection.wales/story/385490"
+   ]
+  },
+  {
+   "key": "lh-cpat",
+   "urls": [
+    "https://www.cpat.org.uk/projects/longer/histland/midwye/mwarchit.htm",
+    "https://cpat.org.uk/projects/longer/histland/elan/evmedi.htm"
+   ],
+   "chars": 20000
+  },
+  {
+   "key": "lh-peate",
+   "urls": [
+    "https://biography.wales/article/s6-PEAT-CYF-1901",
+    "https://bywgraffiadur.cymru/article/s6-PEAT-CYF-1901",
+    "https://www.uwp.co.uk/book/man-myth-and-museum/"
+   ]
+  },
+  {
+   "key": "lh-smith",
+   "urls": [
+    "https://coflein.gov.uk/en/archive/6183449/",
+    "https://coflein.gov.uk/en/archive/6374507/",
+    "https://coflein.gov.uk/en/archive/6374508/",
+    "https://coflein.gov.uk/en/archive/6005156/"
+   ]
+  },
+  {
+   "key": "lh-britnell",
+   "raw": [
+    "https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-3493-1/dissemination/162-2013/07_Arch_Camb_162_Britnell_147-273.pdf"
+   ]
+  },
+  {
+   "key": "lh-stfagans",
+   "urls": [
+    "https://museum.wales/stfagans/thesite/",
+    "https://www.countrylife.co.uk/architecture/how-st-fagans-castle-and-its-gardens-was-gifted-to-the-nation-of-wales-to-host-a-truly-national-folk-collection-234525"
+   ],
+   "chars": 15000
+  },
+  {
+   "key": "lh-odwh",
+   "urls": [
+    "https://discoveringoldwelshhouses.co.uk/",
+    "https://www.discoveringoldwelshhouses.co.uk/history.html"
+   ]
+  },
+  {
+   "key": "b-llwyncelyn",
+   "urls": [
+    "https://cronfa.swansea.ac.uk/Record/cronfa52632/Details",
+    "https://www.theartnewspaper.com/2018/12/17/how-pioneering-climate-change-science-dated-one-of-britains-oldest-houses",
+    "https://www.landmarktrust.org.uk/search-and-book/properties/llwyn-celyn-36081/"
+   ],
+   "raw": [
+    "https://jukuri.luke.fi/bitstream/10024/545140/1/McCarroll_et_al_2019.pdf"
+   ]
+  },
+  {
+   "key": "b-tretower",
+   "urls": [
+    "https://cadw.gov.wales/more-about-tretower-court",
+    "https://cadw.gov.wales/visit/places-to-visit/tretower-court-and-castle?lang=en",
+    "https://spab.org.uk/node/2609"
+   ],
+   "chars": 15000
+  },
+  {
+   "key": "b-llainfadyn",
+   "urls": [
+    "https://museum.wales/stfagans/buildings/llainfadyn/",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13853",
+    "https://celfarycyd.wales/cynfas/article/2337/Unlikely-Neighbours-Llainfadyn-and-Nantwallter/",
+    "https://museum.wales/stfagans/buildings/nantwallter/",
+    "https://snowdonia-society.org.uk/ugly-house/the-history-of-the-ugly-house"
+   ]
+  },
+  {
+   "key": "b-chapels",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8756",
+    "https://coflein.gov.uk/en/site/8238/",
+    "https://museum.wales/stfagans/buildings/penrhiw/"
+   ],
+   "raw": [
+    "https://cms.landmarktrust.org.uk/globalassets/3.-images-and-documents-to-keep/history-sheets/maesyronnen-chapel-history-sheet.pdf"
+   ]
+  },
+  {
+   "key": "b-rhydycar",
+   "urls": [
+    "https://museum.wales/learn/activity/753/Living-at-Rhyd-y-car/",
+    "https://museum.wales/stfagans/buildings/rhydycar/"
+   ],
+   "raw": [
+    "https://museum.wales/media/9677/Rhyd_y_car.en.pdf",
+    "https://cadw.gov.wales/sites/default/files/2019-05/Industrial_Housing_EN_CY_0.pdf"
+   ]
+  }
+ ],
+ "page_chars": 12000
 }

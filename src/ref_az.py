@@ -491,6 +491,10 @@ TERMS = [
    ["battles.html", "person-hedd-wyn.html"]),
 
  # ---------- country life and customs ----------
+ A("longhouse", "Longhouse (tŷ hir)", "Tŷ hir",
+   "The farmhouse of the Welsh uplands, with the family at the upper end and the cattle in the cow-house (beudy) at the lower end, under one roof and sharing one door. Cilewent and Hendre’r-ywydd Uchaf stand at St Fagans.",
+   "Ffermdy ucheldir Cymru, â’r teulu yn y pen uchaf a’r gwartheg yn y beudy yn y pen isaf, dan yr un to ac yn rhannu un drws. Saif Cilewent a Hendre’r-ywydd Uchaf yn Sain Ffagan.",
+   ["story-welsh-longhouse.html", "place-stfagans.html"]),
  A("hafod", "Hafod and hendre", "Hafod a hendre",
    "The summer house (hafod) on the high pasture and the winter home (hendre) in the valley. Families moved their cattle up each May and down each autumn, a way of life that lasted into the 1800s.",
    "Y tŷ haf (hafod) ar y borfa uchel a’r cartref gaeaf (hendre) yn y dyffryn. Symudai teuluoedd eu gwartheg i fyny bob Mai ac i lawr bob hydref, ffordd o fyw a barhaodd hyd yr 1800au.",
