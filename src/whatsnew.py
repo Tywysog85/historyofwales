@@ -8,6 +8,7 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Places of the princes, in full", "Lleoedd y tywysogion, yn llawn", "Twenty-seven castles, courts and abbeys of the age of the princes now have full three-minute pages, from Cilmeri, Dinefwr and Dolwyddelan to Valle Crucis, Strata Florida and Abbey Cwmhir.", "Mae gan saith ar hugain o gestyll, llysoedd ac abatai oes y tywysogion dudalennau tri munud llawn bellach, o Gilmeri, Dinefwr a Dolwyddelan i Lyn y Groes, Ystrad Fflur a Chwm-hir.", "place-cilmeri.html"),
     ("2026-11-17", "Places of the kings, in full", "Lleoedd y brenhinoedd, yn llawn",
      "Seven places of the early kings now have full three-minute pages: Aberffraw, Mathrafal, Hendy-gwyn ar Daf, the Pillar of Eliseg, Maen Achwyfan, the Margam Stones and the Carew Cross. Read of King Cadfan’s stone, Hywel Dda’s journey to Rome, Madog ap Maredudd of Powys and the parish that stood up for the Welsh language in 1773.",
      "Mae gan saith o leoedd y brenhinoedd cynnar dudalennau tri munud llawn bellach: Aberffraw, Mathrafal, Hendy-gwyn ar Daf, Colofn Eliseg, Maen Achwyfan, Meini Margam a Chroes Caeriw. Darllenwch am garreg y Brenin Cadfan, taith Hywel Dda i Rufain, Madog ap Maredudd o Bowys a’r plwyf a safodd dros y Gymraeg yn 1773.",
