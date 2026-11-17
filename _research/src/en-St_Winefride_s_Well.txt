@@ -1,0 +1,838 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=426
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+426
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+26/07/1951
+Date of Amendment
+Name of Property
+St. Winifrides's Chapel & Well
+Address
+Location
+Unitary Authority
+Flintshire
+Community
+Holywell
+Town
+Locality
+Easting
+318508
+Northing
+376269
+Street Side
+Location
+Immediately below the Parish Church. The steeply sloping site is used to best advantage by placing the chapel over the well.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Built ca 1500-10; replaced earlier church at the well which rose up on the site of St Winefride's martyrdom and miraculous restoration to life by her uncle St Beuno. Benefactor was Lady Margaret, Countess of Richmond mother of Henry VII; she died in 1509 having endowed many buildings. There were various attempts to suppress pilgrims, including conversion of the chapel to a schoolroom in 1723. By later C19, however, the well was flourishing again but a mining accident in 1917 reduced the quantity of water.
+The Well Chapel is architecturally a nationally important late Perpendicular building and historically is a major place of pilgrimage, the only shrine in Britain to have survived the Reformation. Successive kings were attracted to St Winefride's and the extra importance that this gave to it contributed to the creation of this remarkable structure. The patronage together with the design quality of the vault over the well and the stellar shape of the central pool suggest that this was probably the work of a Royal Master Mason - compare Henry VII's Chapel, Westminster Abbey (begun 1503); stylistically it is one of the most important ecclesiastical buildings of the period even in European terms. It is further notable for its sculpture (some weathered), in particular the friezes of animals - compare St Mary's Mold built under the same patronage, and in addition it is the most important surviving example of this building-type (chapel over well-pool) - compare Restalrig, Edinburgh.
+Exterior
+Plan form is a rectangular, 3-bay well chamber an unusually large well chapel composed of 4-bay nave, with aisle to 3 eastern bays on N side, and 1-bay apsidal chancel. Coursed stone with crenellated parapet and buttresses; polygonal columnar buttresses at corners (in Tudor manner); low pitched roof. Animal frieze below parapet and, on N side, between the two storeys. The well chamber is open to N; to the centre is the largely stellar-shaped well basin; heavily moulded piers rise from the ends of the triangular refuges to carry the complex tierceron vault enriched to centre by a pendant boss, said to portray the life of St Winefride. Piers were formerly linked by traceried screenwork. Fine bosses and figure sculpture throughout. Later plunge bath outside to N. The chapel (restored 1976) has round-headed windows with ogee lights; S door to 2nd bay. Deeply moulded arcade with figure sculpture and piers with high bases. Canted roof with moulded timbers and arched braces. A complete description is not given for this building as much literature already exists on the subject and it is fully recorded.
+Interior
+Reason for designation
+Listed grade I for its exceptional architectural and historic intrest.
+This building is also a Scheduled Ancient Monument.
+Sources
+C David, "St Winefride's Well, a history and guide", 1984,
+Hubbard, "Clwyd", p 371-2.,
+National Monuments Record.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://archive.org/details/journeysofceliaf0000fien/page/180
+TITLE: The journeys of Celia Fiennes : Fiennes, Celia, 1662-1741 : Free Download, Borrow, and Streaming : Internet Archive
+(opened as https://archive.org/details/journeysofceliaf0000fien)
+The journeys of Celia Fiennes
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The journeys of Celia Fiennes
+by
+Fiennes, Celia, 1662-1741
+Publication date
+1947
+Topics
+England -- Description and travel
+Publisher
+London Cresset Press
+Collection
+trent_university ; internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.3G
+376p
+Notes
+Some pages are cut-off due to tight binding inherent from the book
+Access-restricted-item
+true
+Addeddate
+2019-07-17 09:02:00
+Associated-names
+Morris, Christopher
+Bookplateleaf
+0004
+Boxid
+IA1351702
+Camera
+Sony Alpha-A6300 (Control)
+External-identifier
+urn:oclc:record:1150078883
+urn:lcp:journeysofceliaf0000fien:lcpdf:f8ed51dc-d8fd-4185-85bf-01991814e8ce
+urn:lcp:journeysofceliaf0000fien:epub:3f5c6cee-75c8-4c46-94b6-643c49bdccc8
+Foldoutcount
+0
+Identifier
+journeysofceliaf0000fien
+Identifier-ark
+ark:/13960/t6p05zc1j
+Invoice
+1652
+Ocr_converted
+abbyy-to-hocr 1.1.20
+Ocr_module_version
+0.0.17
+Old_pallet
+IA13036
+Openlibrary_edition
+OL33007600M
+Openlibrary_work
+OL17974170W
+Page_number_confidence
+86
+Page_number_module_version
+1.0.5
+Pages
+436
+Ppi
+300
+Republisher_date
+20190718164513
+Republisher_operator
+associate-famelajean-sipolo@archive.org;associate-jannel-pelayre@archive.org
+Republisher_time
+826
+Scandate
+20190717103438
+Scanner
+station12.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+trent
+Scribe3_search_id
+0116300001066
+Tts_version
+2.1-final-6-g58a4a27
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+631
+Previews
+9
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Trent University Library Donation
+Internet Archive Books
+Uploaded by
+station12.cebu
+on July 17, 2019
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/livesofcambrobri00reesrich/page/515
+TITLE: Lives of the Cambro British saints, of the fifth and immediate succeeding centuries, from ancient Welsh & Latin mss. in the British Museum and elsewhere, with English translations and explanatory notes; : Rees, W. J. (William Jenkins), 1772-1855 : Free Download, Borrow, and Streaming : Internet Archive
+Lives of the Cambro British saints, of the fifth and immediate succeeding centuries, from ancient Welsh & Latin mss. in the British Museum and elsewhere, with English translations and explanatory notes;
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Lives of the Cambro British saints, of the fifth and immediate succeeding centuries, from ancient Welsh & Latin mss. in the British Museum and elsewhere, with English translations and explanatory notes;
+by
+Rees, W. J. (William Jenkins), 1772-1855 ; Wakeman, Thomas
+Publication date
+1853
+Topics
+Saints , Wales -- Church history , Wales -- Biography
+Publisher
+Llandsvery, W. Rees; London, Longman, & Co.; [etc., etc.]
+Collection
+cdl ; americana
+Contributor
+University of California Libraries
+Language
+English ; Latin ; Welsh
+Item Size
+688.8M
+xxiii, [1], [5]-636, 20 p. 26 cm
+A continuation and companion volume to the Liber landavensis. cf. Pref
+"Supplementary notes to the Liber landavensis; by Thomas Wakeman": 20 p. at end
+Addeddate
+2008-08-29 17:48:48
+Associated-names
+Wakeman, Thomas
+Call number
+nrlf_ucb:GLAD-50520556
+Camera
+Canon 5D
+Collection-library
+nrlf_ucb
+Copyright-evidence
+Evidence reported by MarkGraves for item livesofcambrobri00reesrich on August 29, 2008: no visible notice of copyright; stated date is 1853.
+Copyright-evidence-date
+20080829174843
+Copyright-evidence-operator
+MarkGraves
+Copyright-region
+US
+External-identifier
+urn:oclc:record:1048791159
+Foldoutcount
+0
+Identifier
+livesofcambrobri00reesrich
+Identifier-ark
+ark:/13960/t7mp57b5w
+Identifier-bib
+GLAD-50520556
+Lccn
+03017041
+Ocr_converted
+abbyy-to-hocr 1.1.11
+Ocr_module_version
+0.0.14
+Openlibrary_edition
+OL14051856M
+Openlibrary_work
+OL10637380W
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pages
+698
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+500
+Scandate
+20080903033328
+Scanfactors
+5
+Scanner
+scribe5.rich.archive.org
+Scanningcenter
+rich
+Worldcat (source edition)
+2518447
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+6,410
+Views
+1
+Favorite
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 23 Files
+download 10 Original
+SHOW ALL
+IN COLLECTIONS
+California Digital Library
+Uploaded by
+MarkGraves
+on August 29, 2008
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/lifeofsaintwinef00swifuoft/page/n4
+TITLE: The life of Saint Winefride, virgin and martyr : Swift, Thomas : Free Download, Borrow, and Streaming : Internet Archive
+The life of Saint Winefride, virgin and martyr
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The life of Saint Winefride, virgin and martyr
+by
+Swift, Thomas
+Publication date
+1888
+Topics
+Winifred, Saint
+Publisher
+London : Burns and Oates
+Collection
+robarts ; toronto ; university_of_toronto
+Contributor
+Robarts - University of Toronto
+Language
+English
+Item Size
+627.1M
+xi, 110 p., [1] leaf of plates :
+"Based on the acts compiled by the Bollandist Fathers."
+Addeddate
+2006-06-02 17:45:49
+Call number
+ADA-6545
+Copyright-evidence
+Evidence reported by scanner-Liz-Ridolfo for item lifeofsaintwinef00swifuoft on Jun 2, 2006; no visible notice of copyright and date found; stated date is 1888; not published by the US government; Have not checked for notice of renewal in the Copyright renewal records.
+Copyright-evidence-date
+2006-06-02 17:47:55
+Copyright-evidence-operator
+scanner-Liz-Ridolfo
+Copyright-region
+US
+External-identifier
+urn:oclc:record:697981255
+Foldoutcount
+0
+Identifier
+lifeofsaintwinef00swifuoft
+Identifier-ark
+ark:/13960/t4rj5fw9h
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Openlibrary_edition
+OL7194857M
+Openlibrary_work
+OL7900085W
+Page_number_confidence
+91
+Page_number_module_version
+1.0.3
+Pages
+136
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+500
+Scandate
+20060606013249
+Scanner
+uoft6
+Scanningcenter
+uoft
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+2,272
+Views
+3
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+METS download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SCRIBE SCANDATA ZIP download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+SINGLE PAGE PROCESSED JPEG ZIP download
+download 1 file
+SINGLE PAGE RAW JP2 ZIP download
+download 1 file
+TORRENT download
+download 27 Files
+download 12 Original
+SHOW ALL
+IN COLLECTIONS
+University of Toronto - Robarts Library
+University of Toronto
+Uploaded by
+Unknown
+on June 6, 2006
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/livesofbritishsa03bariuoft/page/207
+TITLE: The lives of the British Saints : the Saints of Wales and Cornwall and such Irish Saints as have dedications i n Britain : Baring-Gould, S. (Sabine), 1834-1924 : Free Download, Borrow, and Streaming : Internet Archive
+The lives of the British Saints : the Saints of Wales and Cornwall and such Irish Saints as have dedications i n Britain
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The lives of the British Saints : the Saints of Wales and Cornwall and such Irish Saints as have dedications i n Britain
+by
+Baring-Gould, S. (Sabine), 1834-1924
+Publication date
+1907-1911
+Topics
+Christian saints -- Wales , Christian saints -- England Cornwall (County) , Christian saints -- Ireland , England -- Ecclesiastical history , genealogy
+Publisher
+London : For the honourable Society of Cymmrodorion by C.J. Clark
+Collection
+pimslibrary ; toronto ; university_of_toronto
+Contributor
+PIMS - University of Toronto
+Language
+English
+Volume
+3
+Item Size
+1.3G
+Vol. 1. A-B -- Vol. 2. C-E -- Vol. 3. F-M -- Vol. N-Z
+26 27
+Addeddate
+2007-03-22 18:11:05
+Bookplateleaf
+4
+Call number
+119897-9
+Camera
+1Ds
+Copyright-evidence
+Evidence reported by andrea@archive.org for item livesofbritishsa03bariuoft on March 22, 2007: no visible notice of copyright; stated date is 1911.
+Copyright-evidence-date
+20070322181032
+Copyright-evidence-operator
+andrea@archive.org
+Copyright-region
+US
+External-identifier
+urn:oclc:record:1048788923
+Foldoutcount
+0
+Identifier
+livesofbritishsa03bariuoft
+Identifier-ark
+ark:/13960/t6348jb78
+Lcamid
+319253
+Lccn
+08011526
+Ocr_converted
+abbyy-to-hocr 1.1.11
+Ocr_module_version
+0.0.14
+Page_number_confidence
+97
+Page_number_module_version
+1.0.5
+Pages
+572
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+500
+Rcamid
+332491
+Scandate
+20070322231016
+Scanner
+ias5
+Scanningcenter
+uoft
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+17,966
+Views
+22
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SCRIBE SCANDATA ZIP download
+download 1 file
+SINGLE PAGE LIBRARY JP2 ZIP download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+SINGLE PAGE PURE JP2 ZIP download
+download 1 file
+SINGLE PAGE RAW JP2 ZIP download
+download 1 file
+TORRENT download
+download 27 Files
+download 13 Original
+SHOW ALL
+IN COLLECTIONS
+PIMS - University of Toronto
+University of Toronto
+Uploaded by
+andrea@archive.org
+on March 22, 2007
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/b28767366_0002/page/n4
+TITLE: The history of the parishes of Whiteford, and Holywell : Pennant, Thomas, 1726-1798 : Free Download, Borrow, and Streaming : Internet Archive
+The history of the parishes of Whiteford, and Holywell
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The history of the parishes of Whiteford, and Holywell
+by
+Pennant, Thomas, 1726-1798
+Publication date
+1796
+Topics
+Whitford (Wales) , Holywell (Wales)
+Publisher
+London : B. and J. White
+Collection
+wellcomelibrary ; ukmhl ; medicalheritagelibrary ; europeanlibraries ; medicallibrary
+Contributor
+Wellcome Library
+Language
+English
+Rights
+This work is available under the Creative Commons, Public Domain Mark
+Volume
+Copy 2
+Item Size
+877.3M
+4 unnumbered leaves, 328, that is, 316 pages, xx plates (one folded) (including frontispiece) : (4to)
+Engraved t.-p
+In 2 parts, the second having engraved t.-p.: History of Holywell parish
+Notes
+Copyright is on title page.
+Addeddate
+2023-04-25 04:43:10
+Camera
+Sony Alpha-A6300 (Control)
+Collection_added
+medicallibrary
+External-identifier
+urn:oclc:record:1157757927
+Foldoutcount
+1
+Identifier
+b28767366_0002
+Identifier-ark
+ark:/13960/s28jcppbmmk
+Invoice
+1008
+Ocr
+tesseract 5.3.0-3-g9920
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9056
+Ocr_module_version
+0.0.21
+Ocr_parameters
+-l eng
+Openlibrary_edition
+OL47678243M
+Openlibrary_work
+OL13807332W
+Page-progression
+lr
+Page_number_confidence
+87
+Page_number_module_version
+1.0.5
+Pages
+380
+Pdf_module_version
+0.0.22
+Ppi
+500
+References
+ESTC T113878
+Republisher_date
+20230425061933
+Republisher_operator
+associate-criselyn-alicoben@archive.org
+Republisher_time
+770
+Scandate
+20230417164652
+Scanner
+scribe3.euston.archive.org
+Scanningcenter
+euston
+Tts_version
+5.5-initial-237-gc5cdb0bc
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+396
+Views
+1
+Favorite
+DOWNLOAD OPTIONS
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 29 Files
+download 17 Original
+SHOW ALL
+IN COLLECTIONS
+Wellcome Library
+UK Medical Heritage Library
+Medical Heritage Library
+European Libraries
+Medical Library
+Uploaded by
+Francesca Marchetti
+on April 3, 2023
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://archive.org/details/toursinwales01penn/page/n6
+https://archive.org/details/historyofdiocese00thom/page/466
+https://archaeologydataservice.ac.uk/library/browse/details.xhtml?recordId=3246763&recordType=Journal
+https://doi.org/10.1080%2F0015587X.1994.9715879
+https://doi.org/10.1017%2FS0424208400009359
+https://doi.org/10.1017%2FS0143045900002520
+https://web.archive.org/web/20061230130534/http://spruce.flint.umich.edu/~ellisjs/Seguin.pdf
+https://spruce.flint.umich.edu/~ellisjs/Seguin.pdf
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=426
+https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3436
+https://www.yalejohnson.com/frontend/sda_viewer?n=106841
+https://catholicherald.co.uk/bishops-elevate-st-winefrides-well-to-status-of-national-shrine/
+https://www.stwinefridesshrine.org/
