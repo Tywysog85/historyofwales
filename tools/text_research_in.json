@@ -6,360 +6,103 @@
  "cy_chars": 3000,
  "items": [
   {
-   "key": "b-sources",
+   "key": "p-brut",
    "raw": [
-    "https://www.gutenberg.org/cache/epub/1148/pg1148.txt",
-    "https://archive.org/advancedsearch.php?q=title%3A%28Brut+y+Tywysogion%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json",
-    "https://archive.org/advancedsearch.php?q=title%3A%28Annales+Cambriae%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json",
-    "https://archive.org/advancedsearch.php?q=title%3A%28History+of+Gruffydd+ap+Cynan%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json",
-    "https://archive.org/advancedsearch.php?q=title%3A%28Gesta+Stephani%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json",
-    "https://archive.org/advancedsearch.php?q=title%3A%28Chronicon+Adae+de+Usk%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json",
-    "https://archive.org/advancedsearch.php?q=title%3A%28history+of+Wales%29+AND+creator%3A%28Lloyd%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json"
+    "https://archive.org/download/brutytywysogiono00cara/brutytywysogiono00cara_djvu.txt"
    ]
   },
   {
-   "key": "b-crug_mawr",
-   "wiki": "Battle_of_Crug_Mawr"
+   "key": "p-lloyd2",
+   "raw": [
+    "https://archive.org/download/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
+   ]
   },
   {
-   "key": "b-orewin_bridge",
-   "wiki": "Battle_of_Orewin_Bridge"
+   "key": "p-lloyd1",
+   "raw": [
+    "https://archive.org/download/historyofwalesfr01lloyuoft/historyofwalesfr01lloyuoft_djvu.txt"
+   ]
   },
   {
-   "key": "b-bryn_glas",
-   "wiki": "Battle_of_Bryn_Glas"
+   "key": "p-gruffudd",
+   "raw": [
+    "https://archive.org/download/cu31924028052482/cu31924028052482_djvu.txt"
+   ]
   },
   {
-   "key": "b-crogen",
-   "wiki": "Battle_of_Crogen"
+   "key": "p-usk",
+   "raw": [
+    "https://archive.org/download/chroniconadaedeu00adamuoft/chroniconadaedeu00adamuoft_djvu.txt"
+   ]
   },
   {
-   "key": "b-pwll_melyn",
-   "wiki": "Battle_of_Pwll_Melyn"
+   "key": "p-gerald",
+   "raw": [
+    "https://www.gutenberg.org/files/1148/1148-0.txt",
+    "https://gutenberg.pglaf.org/1/1/4/1148/1148.txt",
+    "https://archive.org/advancedsearch.php?q=title%3A%28itinerary+through+wales%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json",
+    "https://archive.org/advancedsearch.php?q=title%3A%28historical+works+of+giraldus%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json"
+   ]
   },
   {
-   "key": "b-mynydd_carn",
-   "wiki": "Battle_of_Mynydd_Carn"
+   "key": "b2-cadfan",
+   "wiki": "Battle_of_Cadfan"
   },
   {
-   "key": "b-camlann",
-   "wiki": "Battle_of_Camlann"
+   "key": "b2-mametz",
+   "wiki": "Mametz_Wood"
   },
   {
-   "key": "b-chester",
-   "wiki": "Battle_of_Chester"
+   "key": "b2-rhuddlan",
+   "wiki": "Battle_of_Rhuddlan"
   },
   {
-   "key": "b-cymerau",
-   "wiki": "Battle_of_Cymerau"
+   "key": "b2-gwenllian",
+   "wiki": "Gwenllian_ferch_Gruffydd"
   },
   {
-   "key": "b-moel-y-don",
-   "wiki": "Battle_of_Moel-y-don"
+   "key": "b2-welshlongbow",
+   "wiki": "English_longbow"
   },
   {
-   "key": "b-mynydd_hyddgen",
-   "wiki": "Battle_of_Mynydd_Hyddgen"
+   "key": "b2-owain-gwynedd",
+   "wiki": "Owain_Gwynedd"
   },
   {
-   "key": "b-st_fagans",
-   "wiki": "Battle_of_St_Fagans"
+   "key": "b2-gruffudd-ap-cynan",
+   "wiki": "Gruffudd_ap_Cynan"
   },
   {
-   "key": "b-fishguard",
-   "wiki": "Battle_of_Fishguard"
+   "key": "b2-rhys-ap-tewdwr",
+   "wiki": "Rhys_ap_Tewdwr"
   },
   {
-   "key": "b-merthyr_rising",
-   "wiki": "Merthyr_Rising"
+   "key": "b2-trahaearn",
+   "wiki": "Trahaearn_ap_Caradog"
   },
   {
-   "key": "b-newport_rising",
-   "wiki": "Newport_Rising"
+   "key": "b2-rhys-gethin",
+   "wiki": "Rhys_Gethin"
   },
   {
-   "key": "b-hatfield_chase",
-   "wiki": "Battle_of_Hatfield_Chase"
+   "key": "b2-edmund-mortimer",
+   "wiki": "Edmund_Mortimer_(1376–1409)"
   },
   {
-   "key": "b-maes_cogwy",
-   "wiki": "Battle_of_Maes_Cogwy"
+   "key": "b2-gruffudd-ab-owain",
+   "wiki": "Gruffudd_ab_Owain_Glyndŵr"
   },
   {
-   "key": "b-rhuddlan_(796)",
-   "wiki": "Battle_of_Rhuddlan_(796)"
+   "key": "b2-usk-castle",
+   "wiki": "Usk_Castle"
   },
   {
-   "key": "b-cymryd",
-   "wiki": "Battle_of_Cymryd"
+   "key": "b2-pilleth",
+   "wiki": "Pilleth"
   },
   {
-   "key": "b-rhyd-y-groes",
-   "wiki": "Battle_of_Rhyd-y-groes"
-  },
-  {
-   "key": "b-hereford_(1055)",
-   "wiki": "Battle_of_Hereford_(1055)"
-  },
-  {
-   "key": "b-coed_yspwys",
-   "wiki": "Battle_of_Coed_Yspwys"
-  },
-  {
-   "key": "b-aberllech",
-   "wiki": "Battle_of_Aberllech"
-  },
-  {
-   "key": "b-maes_gwenllian",
-   "wiki": "Battle_of_Maes_Gwenllian"
-  },
-  {
-   "key": "b-ewloe",
-   "wiki": "Battle_of_Ewloe"
-  },
-  {
-   "key": "b-bryn_derwin",
-   "wiki": "Battle_of_Bryn_Derwin"
-  },
-  {
-   "key": "b-llandeilo_fawr",
-   "wiki": "Battle_of_Llandeilo_Fawr"
-  },
-  {
-   "key": "b-stalling_down",
-   "wiki": "Battle_of_Stalling_Down"
-  },
-  {
-   "key": "b-woodbury_hill",
-   "wiki": "Battle_of_Woodbury_Hill"
-  },
-  {
-   "key": "b-mortimers_cross",
-   "wiki": "Battle_of_Mortimer's_Cross"
-  },
-  {
-   "key": "b-bosworth_field",
-   "wiki": "Battle_of_Bosworth_Field"
-  },
-  {
-   "key": "b-rorkes_drift",
-   "wiki": "Battle_of_Rorke's_Drift"
-  },
-  {
-   "key": "b-mametz_wood",
-   "wiki": "Battle_of_Mametz_Wood"
-  },
-  {
-   "key": "b-arfderydd",
-   "wiki": "Battle_of_Arfderydd"
-  },
-  {
-   "key": "b-catraeth",
-   "wiki": "Battle_of_Catraeth"
-  },
-  {
-   "key": "b-heavenfield",
-   "wiki": "Battle_of_Heavenfield"
-  },
-  {
-   "key": "b-buttington",
-   "wiki": "Battle_of_Buttington"
-  },
-  {
-   "key": "b-glasbury",
-   "wiki": "Battle_of_Glasbury"
-  },
-  {
-   "key": "b-painscastle",
-   "wiki": "Battle_of_Painscastle"
-  },
-  {
-   "key": "b-maes_moydog",
-   "wiki": "Battle_of_Maes_Moydog"
-  },
-  {
-   "key": "b-campstone_hill",
-   "wiki": "Battle_of_Campstone_Hill"
-  },
-  {
-   "key": "b-grosmont",
-   "wiki": "Battle_of_Grosmont"
-  },
-  {
-   "key": "b-edgecote_moor",
-   "wiki": "Battle_of_Edgecote_Moor"
-  },
-  {
-   "key": "b-montgomery",
-   "wiki": "Battle_of_Montgomery"
-  },
-  {
-   "key": "b-siege_of_pembroke",
-   "wiki": "Siege_of_Pembroke"
-  },
-  {
-   "key": "b-llwchwr",
-   "wiki": "Battle_of_Llwchwr"
-  },
-  {
-   "key": "b-mount_badon",
-   "wiki": "Battle_of_Mount_Badon"
-  },
-  {
-   "key": "b-cefn_digoll",
-   "wiki": "Battle_of_Cefn_Digoll"
-  },
-  {
-   "key": "b-winwaed",
-   "wiki": "Battle_of_Winwaed"
-  },
-  {
-   "key": "b-brecon",
-   "wiki": "Battle_of_Brecon"
-  },
-  {
-   "key": "b-colby_moor",
-   "wiki": "Battle_of_Colby_Moor"
-  },
-  {
-   "key": "b-mold",
-   "wiki": "Battle_of_Mold"
-  },
-  {
-   "key": "b-siege_of_harlech_castle",
-   "wiki": "Siege_of_Harlech_Castle"
-  },
-  {
-   "key": "b-coleshill",
-   "wiki": "Battle_of_Coleshill"
-  },
-  {
-   "key": "b-pentraeth",
-   "wiki": "Battle_of_Pentraeth"
-  },
-  {
-   "key": "b-aberconwy",
-   "wiki": "Battle_of_Aberconwy"
-  },
-  {
-   "key": "b-abergwili",
-   "wiki": "Battle_of_Abergwili"
-  },
-  {
-   "key": "b-pencader",
-   "wiki": "Battle_of_Pencader"
-  },
-  {
-   "key": "b-llandudoch",
-   "wiki": "Battle_of_Llandudoch"
-  },
-  {
-   "key": "b-mechain",
-   "wiki": "Battle_of_Mechain"
-  },
-  {
-   "key": "b-bron_yr_erw",
-   "wiki": "Battle_of_Bron_yr_Erw"
-  },
-  {
-   "key": "b-gwaederw",
-   "wiki": "Battle_of_Gwaederw"
-  },
-  {
-   "key": "b-leominster",
-   "wiki": "Battle_of_Leominster"
-  },
-  {
-   "key": "b-rhuddlan_(1063)",
-   "wiki": "Battle_of_Rhuddlan_(1063)"
-  },
-  {
-   "key": "b-tuthill",
-   "wiki": "Battle_of_Tuthill"
-  },
-  {
-   "key": "b-shrewsbury",
-   "wiki": "Battle_of_Shrewsbury"
-  },
-  {
-   "key": "b-glyndŵr_rising",
-   "wiki": "Glyndŵr_Rising"
-  },
-  {
-   "key": "b-gwen_ystrad",
-   "wiki": "Battle_of_Gwen_Ystrad"
-  },
-  {
-   "key": "b-strathcarron",
-   "wiki": "Battle_of_Strathcarron"
-  },
-  {
-   "key": "b-carno",
-   "wiki": "Battle_of_Carno"
-  },
-  {
-   "key": "b-lincoln_(1141)",
-   "wiki": "Battle_of_Lincoln_(1141)"
-  },
-  {
-   "key": "b-monmouth_(1233)",
-   "wiki": "Battle_of_Monmouth_(1233)"
-  },
-  {
-   "key": "b-siege_of_dryslwyn_castle",
-   "wiki": "Siege_of_Dryslwyn_Castle"
-  },
-  {
-   "key": "b-llangollen",
-   "wiki": "Battle_of_Llangollen"
-  },
-  {
-   "key": "b-banbury",
-   "wiki": "Battle_of_Banbury"
-  },
-  {
-   "key": "b-red_hill",
-   "wiki": "Battle_of_Red_Hill"
-  },
-  {
-   "key": "b-y_dalar_hir",
-   "wiki": "Battle_of_Y_Dalar_Hir"
-  },
-  {
-   "key": "b-highnam",
-   "wiki": "Battle_of_Highnam"
-  },
-  {
-   "key": "b-denbigh_green",
-   "wiki": "Battle_of_Denbigh_Green"
-  },
-  {
-   "key": "b-tonypandy_riots",
-   "wiki": "Tonypandy_riots"
-  },
-  {
-   "key": "b-1911_llanelli_railway_strike",
-   "wiki": "1911_Llanelli_railway_strike"
-  },
-  {
-   "key": "b-rebecca_riots",
-   "wiki": "Rebecca_Riots"
-  },
-  {
-   "key": "b-llywelyn_ap_gruffudd",
-   "wiki": "Llywelyn_ap_Gruffudd"
-  },
-  {
-   "key": "b-owain_lawgoch",
-   "wiki": "Owain_Lawgoch"
-  },
-  {
-   "key": "b-brunanburh",
-   "wiki": "Battle_of_Brunanburh"
-  },
-  {
-   "key": "b-pilckem_ridge",
-   "wiki": "Battle_of_Pilckem_Ridge"
+   "key": "b2-chirk",
+   "wiki": "Chirk_Castle"
   }
  ]
 }
