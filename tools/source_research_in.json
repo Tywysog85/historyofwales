@@ -1,183 +1,107 @@
 {
  "branch": "claude/project-thread-j63wma",
  "out": "_research/need",
- "shards": 4,
+ "shards": 8,
  "read": 0,
  "chars": 250000,
  "threads": 6,
  "items": [
   {
-   "key": "need-g01-four_branches_guest",
+   "key": "need-g02-lp_machynlleth_wiki_gl_mach_wiki",
    "urls": [
-    "https://maryjones.us/ctexts/pwyll.html",
-    "https://www.maryjones.us/ctexts/branwen.html",
-    "https://maryjones.us/ctexts/manawyddan.html",
-    "https://maryjones.us/ctexts/math.html"
+    "https://resource.download.wjec.co.uk/vtc/2023-24/mfw/mfw23-24_8-9/pdf/en/owain-glyndwrs-reign-as-prince-of-wales.pdf",
+    "https://www.bbc.co.uk/wales/history/sites/themes/guide/ch10_part2_revolt_of_owain_glyndwr.shtml",
+    "https://coflein.gov.uk/en/site/32042",
+    "https://www.dyfibiosphere.wales/dyfi-biosphere-wales",
+    "https://eisteddfod.wales/node/5472"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g01-lludd_and_llefelys_guest",
+   "key": "need-g02-tw_brecon_wiki_sa_brychan_wiki_lp_ygaer_wiki",
    "urls": [
-    "https://maryjones.us/ctexts/lludd.html"
+    "https://heneb.org.uk/archive/cpat/ycom/bbnp/brecon.pdf",
+    "https://heneb.org.uk/archive/cpat/ycom/breck/brecon.pdf",
+    "https://www.beacons-npa.gov.uk/wp-content/uploads/Approved-Brecon-Conservation-Area-Appraisal.pdf",
+    "https://coflein.gov.uk/en/site/92001",
+    "https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-3493-1/dissemination/164-2015/05-ArchCamb164-Hankinson_et_al-089-130.pdf",
+    "https://biography.wales/article/s-PRIC-HUG-1495"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g01-four_branches_parker",
+   "key": "need-g02-tw_welshpool_wiki_tw_wllr_wiki",
    "urls": [
-    "https://www.mabinogi.net/pwyll.htm",
-    "https://www.mabinogi.net/branwen.htm",
-    "https://www.mabinogi.net/manawydan.htm",
-    "https://www.mabinogi.net/math.htm"
+    "https://www.peoplescollection.wales/items/466813",
+    "https://coflein.gov.uk/en/site/43037"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g01-guest_mabinogion_with_notes",
+   "key": "need-g02-lp_cilmeri_wiki_tw_builth_wiki",
    "urls": [
-    "https://www.gutenberg.org/cache/epub/5160/pg5160.txt"
+    "https://coflein.gov.uk/en/site/32562",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24484",
+    "https://rwas.wales/the-royal-welsh-celebrates-100-shows/",
+    "https://www.library.wales/news/the-first-royal-welsh-show"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g01-welsh_triads",
+   "key": "need-g02-tw_llandrindod_wiki",
    "urls": [
-    "https://www.maryjones.us/ctexts/triads1.html",
-    "https://www.maryjones.us/ctexts/triads2.html"
+    "https://coflein.gov.uk/media/16/332/cpg336.pdf",
+    "https://coflein.gov.uk/en/site/764"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g01-caesar_gallic_war_v",
+   "key": "need-g02-tw_llanwrtyd_wiki",
    "urls": [
-    "https://fgh.perseids.org/read/latinLit/phi0448/phi001/perseus-eng2/5.9-5.24"
+    "https://powys.moderngov.co.uk/documents/s34726/2012-02-06 Llanwrtyd Wells Conservation Area non designation.pdf"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g01-geoffrey_history",
+   "key": "need-g02-Ceredigion_towns",
    "urls": [
-    "https://archive.org/stream/geoffreyofmonmou00geofuoft/geoffreyofmonmou00geofuoft_djvu.txt"
+    "https://www.ceredigion.gov.uk/media/npucevo1/conservation_area_appraisal_aberystwyth.pdf",
+    "https://www.ceredigion.gov.uk/media/dq2p5ee0/conservation_area_appraisal_cardigan.pdf",
+    "https://heneb.org.uk/wp-content/uploads/2024/11/cardigantown.pdf",
+    "https://www.ceredigion.gov.uk/media/1b0fnomv/conservation_area_appraisal_lampeter_opt.pdf",
+    "https://www.ceredigion.llyw.cymru/media/l2mjrbnv/conservation-area-appraisal-and-management-plan-lampeter.pdf",
+    "https://www.ceredigion.gov.uk/media/x0mnixwx/conservation_area_appraisal_aberaeron.pdf",
+    "https://www.ceredigion.gov.uk/media/kuedt12r/conservation_area_appraisal_new_quay.pdf",
+    "https://www.ceredigion.llyw.cymru/media/5nxbhz10/conservation_area_appraisal_tregaron.pdf",
+    "https://heneb.org.uk/wp-content/uploads/2025/08/EPRN_125663_TREGARON.pdf",
+    "https://www.ceredigion.gov.uk/media/n4ijvdb1/conservation_area_appraisal_llandysul.pdf",
+    "https://www.ceredigion.gov.uk/media/n4rkdhai/conservation_area-appraisal_llanbadarn_fawr.pdf",
+    "https://cadw.gov.wales/sites/default/files/2019-05/Aberystwyth- Understanding Urban Character_0.pdf"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g01-harleian_genealogies",
+   "key": "need-g02-BBNPA_conservation_area_appraisals",
    "urls": [
-    "https://www.maryjones.us/ctexts/harleian.html"
+    "https://www.beacons-npa.gov.uk/wp-content/uploads/Approved-Crickhowell-Conservation-Area-Appraisal.pdf",
+    "https://www.beacons-npa.gov.uk/wp-content/uploads/Approved-Hay-on-Wye-Conservation-Area-Appraisal.pdf",
+    "https://www.beacons-npa.gov.uk/wp-content/uploads/Approved-Talgarth-Conservation-Area-Appraisal.pdf"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g01-welsh_classical_dictionary",
+   "key": "need-g02-cpat_pdfs_AS_TEXT",
    "urls": [
-    "https://www.library.wales/discover-learn/digital-exhibitions/printed-material/a-welsh-classical-dictionary",
-    "https://www.llyfrgell.cymru/fileadmin/docs_gwefan/new_structure/discover/digital_exhibitions/printed_material/welsh_classical_dictionary/01_intro.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g01-book_of_taliesin",
-   "urls": [
-    "https://www.maryjones.us/ctexts/t43.html",
-    "https://www.maryjones.us/ctexts/llyfrtaliesin.html",
-    "https://www.maryjones.us/ctexts/cadgoddeu.html"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g01-caer_arianrhod",
-   "urls": [
-    "https://coflein.gov.uk/en/site/411089"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g01-lydney_nodens",
-   "urls": [
-    "https://historicengland.org.uk/listing/the-list/list-entry/1017373"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g01-rhiannon_song",
-   "urls": [
-    "https://www.loudersound.com/features/the-story-behind-the-song-rhiannon-by-fleetwood-mac"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g01-owl_service",
-   "urls": [
-    "https://sf-encyclopedia.com/entry/garner_alan"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g01-suetonius_caligula_44",
-   "urls": [
-    "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Caligula*.html"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g01-laws_of_hywel_footholder",
-   "urls": [
-    "https://maryjones.us/ctexts/laws_hywel_dda.html"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g01-grassholm",
-   "urls": [
-    "https://www.pembrokeshirecoast.wales/things-to-do/pembrokeshires-islands/grassholm/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g01-cunobelinus",
-   "urls": [
-    "https://www.english-heritage.org.uk/visit/places/lexden-earthworks-and-bluebottle-grove/history/iron-age-kings/",
-    "https://colchesterheritage.co.uk/Monument/MCC7524",
-    "https://artfund.org/supporting-museums/art-weve-helped-buy/artwork/14108/coins-of-king-cunobelin"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g01-culhwch_and_olwen_guest",
-   "urls": [
-    "https://d.lib.rochester.edu/camelot/text/guest-kilwch-and-olwen"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g02-cpat_historic_settlements",
-   "urls": [
-    "https://cpat.org.uk/ycom/mont/mont.htm",
-    "https://cpat.org.uk/ycom/radnor/radnor.htm",
     "https://heneb.org.uk/archive/cpat/ycom/mont/machynlleth.pdf",
     "https://heneb.org.uk/archive/cpat/ycom/mont/welshpool.pdf",
-    "https://cpat.org.uk/ycom/wpool/wplhis.htm",
     "https://heneb.org.uk/archive/cpat/ycom/mont/newtown.pdf",
     "https://heneb.org.uk/archive/cpat/ycom/mont/llanidloes.pdf",
     "https://heneb.org.uk/archive/cpat/ycom/mont/montgomery.pdf",
@@ -185,90 +109,18 @@
     "https://heneb.org.uk/archive/cpat/ycom/mont/llanfaircaereinion.pdf",
     "https://heneb.org.uk/archive/cpat/ycom/mont/llanrhaeadrymmochnant.pdf",
     "https://heneb.org.uk/archive/cpat/ycom/breck/builthwells.pdf",
-    "https://heneb.org.uk/archive/cpat/ycom/breck/llanwrtydwells.pdf",
     "https://heneb.org.uk/archive/cpat/ycom/breck/ystradgynlais.pdf",
     "https://heneb.org.uk/archive/cpat/ycom/bbnp/crickhowell.pdf",
     "https://heneb.org.uk/archive/cpat/ycom/bbnp/talgarth.pdf",
-    "https://heneb.org.uk/archive/cpat/ycom/bbnp/hay.pdf",
     "https://heneb.org.uk/archive/cpat/ycom/radnor/knighton.pdf",
     "https://heneb.org.uk/archive/cpat/ycom/radnor/presteigne.pdf",
-    "https://heneb.org.uk/archive/cpat/ycom/radnor/rhayader.pdf",
-    "https://heneb.org.uk/archive/cpat/ycom/radnor/llandrindodwells.pdf"
+    "https://heneb.org.uk/archive/cpat/ycom/radnor/rhayader.pdf"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g03-pembroke_town",
-   "urls": [
-    "https://cadw.gov.wales/sites/default/files/2019-05/Pembroke-%20Understanding%20Urban%20Character_0.pdf",
-    "https://coflein.gov.uk/en/site/582/details/monkton-priory"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g03-pembroke_Owain_Glyndwr_truce_1405",
-   "urls": [
-    "https://www.owain-glyndwr.wales/word_web_pages/OwainGlyndwrInPembrokeshire.htm",
-    "https://owain-glyndwr.wales/timeline/timeline_1405.html"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g03-Pembrokeshire_towns_Laws_Little_England_beyond_Wales",
-   "urls": [
-    "https://archive.org/stream/b21781023/b21781023_djvu.txt"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g03-rebecca_riots_Efail_wen_1839",
-   "urls": [
-    "https://www.peoplescollection.wales/content/rebecca-riots",
-    "https://stdavids.churchinwales.org.uk/en/about-us/pobl-dewi/pobl-dewi-june-2026/twm-carnabwth-and-rebeccas-daughters/",
-    "https://www.bangor.ac.uk/arts-humanities-and-business/news/why-men-in-19th-century-wales-dressed-as-women-to-protest"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g04-J_E_Lloyd_A_History_of_Wales_vol_II",
-   "urls": [
-    "https://archive.org/stream/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g04-Brut_y_Tywysogion_ab_Ithel_s_Rolls_Series_edition_and_transl",
-   "urls": [
-    "https://archive.org/stream/brutytywysogiono00cara/brutytywysogiono00cara_djvu.txt"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g04-Gerald_of_Wales_Itinerary_and_Description_of_Wales_Everyman",
-   "urls": [
-    "https://archive.org/stream/itinerarythroug00girauoft/itinerarythroug00girauoft_djvu.txt"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g05-lloyd_history_of_wales_vol2",
-   "urls": [
-    "https://archive.org/stream/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt",
-    "https://dn760000.eu.archive.org/0/items/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g05-brut_ithel",
+   "key": "need-g02-brut_maryjones",
    "urls": [
     "https://maryjones.us/ctexts/brut_y_tywysogion.html"
    ],
@@ -276,71 +128,360 @@
    "chars": 250000
   },
   {
-   "key": "need-g05-k4_joan_wiki_k4_llanfaes_wiki",
+   "key": "need-g02-tw_rhayadercastle_wiki_tw_rhayader_wiki",
    "urls": [
-    "https://biography.wales/article/s12-JOAN-TYW-1237",
-    "https://web.archive.org/web/20160423064336/http://www.heneb.co.uk/hlcpenmon/08llanfaes.html",
-    "https://coflein.gov.uk/en/site/270847/"
+    "https://coflein.gov.uk/en/site/94001",
+    "https://history.powys.org.uk/school1/rhayader/elanmenu.shtml"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g05-pm_eleanor_dwb",
+   "key": "need-g02-lp_llanrhaeadr_wiki",
    "urls": [
-    "https://biography.wales/article/s11-ELEA-WRL-1200"
+    "https://heneb.org.uk/archive/cpat/Archive/churches/montgom/101046.htm",
+    "https://heritage.churchinwales.org.uk/church-heritage-record-st-dogfan-llanrhaeadr-yn-mochnant-1639",
+    "https://www.legislation.gov.uk/wsi/2008/584/made?view=plain"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g05-k4_moel_wiki",
+   "key": "need-g02-tw_llanfyllin_wiki_pm_ryan_wiki",
    "urls": [
-    "https://coflein.gov.uk/en/site/404319"
+    "https://coflein.gov.uk/en/site/32044",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8609",
+    "https://www.victoriansociety.org.uk/endangered-buildings/llanfyllin-union-workhouse/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g05-k4_cadfan_wiki",
+   "key": "need-g02-pg_talgarth_cy_tw_talgarth_wiki",
    "urls": [
-    "https://coflein.gov.uk/en/site/404717",
-    "https://coflein.gov.uk/en/site/403587",
-    "https://coflein.gov.uk/media/225/516/664710.pdf"
+    "https://www.library.wales/catalogues-searching/about-our-collections/manuscripts/the-llanstephan-manuscripts",
+    "https://codecs.vanhamel.nl/Llyfr_Coch_Talgarth",
+    "https://talgarthmill.com/watermill.html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g05-k4_bryn_wiki",
+   "key": "need-g02-tw_ystrad_wiki",
    "urls": [
-    "https://coflein.gov.uk/en/site/402322",
-    "https://coflein.gov.uk/media/302/147/664708.pdf"
+    "https://biography.wales/article/s15-HERM-JOS-1911",
+    "https://peoplescollection.wales/sites/default/files/documents/2024/September/Jewish%20Artists%20in%20Wales_Josef%20Herman_Learners.pdf",
+    "https://biography.wales/article/s-PROT-DAN-1866",
+    "https://www.britannica.com/biography/Adelina-Patti"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g05-k4_orewin_wiki_lp_cilmeri_wiki",
+   "key": "need-g02-aberystwyth_college_library",
    "urls": [
-    "https://coflein.gov.uk/en/site/403411/",
-    "https://coflein.gov.uk/en/site/32562/",
-    "https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-3493-1/dissemination/166-2017/07-ArchCamb166_Stephenson_243-252.pdf"
+    "https://biography.wales/article/s-EDWA-CHA-1837",
+    "https://www.aber.ac.uk/en/about-us/history/",
+    "https://www.library.wales/about-nlw/our-history",
+    "https://www.library.wales/about-nlw",
+    "https://www.aberystwythcliffrailway.co.uk/",
+    "https://coflein.gov.uk/en/site/92236/",
+    "https://www.ceredigion.gov.uk/media/xvhkbt1y/aberystwyth-conservation-area-appraisal.pdf"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g07-brut_y_tywysogion",
+   "key": "need-g02-cardigan_town",
    "urls": [
-    "https://maryjones.us/ctexts/brut_y_tywysogion.html",
-    "https://archive.org/stream/brutytywysogiono00cara/brutytywysogiono00cara_djvu.txt"
+    "https://britishlistedbuildings.co.uk/wales/cardigan-ceredigion",
+    "https://www.ceredigion.gov.uk/media/cardigan-conservation-area-appraisal.pdf",
+    "https://eisteddfod.wales/about-us/history",
+    "https://heneb.org.uk/archive/dyfed/cardigantown.pdf"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g07-lloyd_history_of_wales_vol2",
+   "key": "need-g02-gerald_itinerary_BOOK_II_ch3_to_end",
+   "urls": [
+    "https://archive.org/stream/itinerarythroug00girauoft/itinerarythroug00girauoft_djvu.txt"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g02-lampeter",
+   "urls": [
+    "https://www.ceredigion.gov.uk/media/lampeter-conservation-area-appraisal.pdf",
+    "https://heneb.org.uk/archive/dyfed/lampetertown.pdf",
+    "https://senedd.wales/people/elin-jones-ms/",
+    "https://www.uwtsd.ac.uk/lampeter",
+    "https://biography.wales/article/s-BURG-THO-1756"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g02-aberaeron",
+   "urls": [
+    "https://www.ceredigion.gov.uk/media/aberaeron-conservation-area-appraisal.pdf",
+    "https://heneb.org.uk/archive/dyfed/aberaerontown.pdf",
+    "https://www.britishlistedbuildings.co.uk/wales/aberaeron-ceredigion"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-laugharne",
+   "urls": [
+    "https://www.laugharnecorporation.co.uk/2010/10/when-why-and-by-whom-was-laugharne.html",
+    "https://cadw.gov.wales/visit/places-to-visit/laugharne-castle",
+    "https://web.archive.org/web/20131213232238/http://www.bbc.co.uk/wales/arts/sites/dylan-thomas/pages/laugharne.shtml"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-carmarthen",
+   "urls": [
+    "https://coflein.gov.uk/en/site/33058",
+    "https://coflein.gov.uk/en/site/94432",
+    "https://coflein.gov.uk/en/site/303957",
+    "https://www.carmarthentowncouncil.gov.uk/Merlins_Town_4514.aspx",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9435",
+    "https://heritage.churchinwales.org.uk/CHR/ChurchDetails.aspx?id=3499",
+    "https://membersafter1832.historyofparliamentonline.org/members/8579",
+    "https://paperspast.natlib.govt.nz/newspapers/CHP19660716.2.131",
+    "https://www.carmarthenshire.gov.wales/media/q3nhpalj/ccaa-01-carmarthen-town-new-final-issue.pdf"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-mynachlog_ddu_Waldo_memorial_Rhos_Fach",
+   "urls": [
+    "https://coflein.gov.uk/en/site/308733"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-haverfordwest",
+   "urls": [
+    "https://www.haverfordwest-tc.gov.uk/?p=254",
+    "https://www.haverfordwest-tc.gov.uk/about-haverfordwest",
+    "https://archiveshub.ac.uk/search/archives/c2115630-7fde-371f-8f69-9f7a2174046d",
+    "https://cadw.gov.wales/visit/places-to-visit/haverfordwest-priory",
+    "https://www.westerntelegraph.co.uk/news/17218830.new-haverfordwest-school-to-be-named-after-waldo-williams/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-fishguard_town",
+   "urls": [
+    "https://peoplescollection.wales/sites/default/files/FishguardAbergwaun.pdf",
+    "https://www.fishguardgoodwick-tc.gov.wales/?p=3640",
+    "https://www.casgliadywerin.cymru/sites/default/files/FishguardAndTheCunardLineAbergwaunArCunardLine.pdf"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-goodwick",
+   "urls": [
+    "https://coflein.gov.uk/en/site/309558",
+    "https://www.hanesabergwaun.org.uk/people/denys-corbett-wilson-aviator",
+    "https://pembrokeshire-herald.com/64720/great-western-railway-and-the-fishguard-ocean-port-how-wwi-dashed-ambitious-plans-for-fishguard/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-tenby",
+   "urls": [
+    "https://www.repository.cam.ac.uk/handle/1810/274514",
+    "https://centaur.reading.ac.uk/91583",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=26434",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6119",
+    "https://www.caldey-island.co.uk/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-milford_haven",
+   "urls": [
+    "https://heneb.org.uk/archive/dyfed/HLC/milford/area/307.htm",
+    "https://doi.org/10.3828/quaker.15.1.6",
+    "https://api.parliament.uk/historic-hansard/commons/1959/jul/30/industrial-development-milford-haven"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-milford_haven_Henry_Tudor_Mill_Bay_1485",
+   "urls": [
+    "https://www.pembrokeshirecoast.wales/about-the-national-park/culture-and-heritage/land-of-legends/mill-bay/",
+    "https://pembrokeshirecoast.wales/about-the-national-park/history/tudor-pembrokeshire"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-newport_pembs",
+   "urls": [
+    "https://heneb.org.uk/archive/dyfed/HLC/newportandcarningli/newport.htm",
+    "https://coflein.gov.uk/en/site/268069",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13083",
+    "https://pembrokeshirecoast.wales/about-the-national-park/archaeology/old-castle-newport",
+    "https://pembrokeshirecoast.wales/about-the-national-park/culture-and-heritage/land-of-legends/newport-and-carn-ingli",
+    "https://cadw.gov.wales/visit/places-to-visit/carreg-coetan-arthur-burial-chamber",
+    "https://www.nevern-church.org.uk/ancient-modern/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-narberth",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6473",
+    "https://mortimerhistorysociety.org.uk/the-mortimers/mortimer-castles/narberth-castle/",
+    "https://www.narberthfoodfestival.com/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-crymych",
+   "urls": [
+    "https://www.crymych.org.uk/english/hanes.htm",
+    "https://classicfm.com/artists/claire-jones/news/prince-wales-appoints-new-royal-harpist",
+    "https://www.dailypost.co.uk/news/local-news/harpist-play-royal-wedding-2705192"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-pembroke_dock",
+   "urls": [
+    "https://mhpa.co.uk/pembroke/about/port-history",
+    "https://rmg.co.uk/collections/objects/rmgc-object-105342",
+    "https://ice.org.uk/what-is-civil-engineering/infrastructure-projects/pembroke-dockyard",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6448",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14353",
+    "https://www.sunderlandtrust.com/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-neyland",
+   "urls": [
+    "https://neyland.org.uk/history",
+    "https://archives.library.wales/index.php/neyland-also-new-milford-co-pemb",
+    "https://www.neylandhistory.org.uk/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-saundersfoot",
+   "urls": [
+    "https://www.pembrokeshirecoast.wales/wp-content/uploads/2023/01/SAUNDERSFOOT-CA-Final-Oct-22-E.pdf",
+    "https://coflein.gov.uk/en/site/34611/",
+    "https://www.spectator.co.uk/article/welsh-wizard-prang/",
+    "https://www.bbc.co.uk/blogs/waleshistory/2011/10/bill_frost_first_man_to_fly.html"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-llandeilo",
+   "urls": [
+    "https://www.carmarthenshire.gov.wales/media/1229141/llandeilo-ca-appraisal.pdf",
+    "https://coflein.gov.uk/en/site/33067",
+    "https://lichfield.ou.edu/node/8",
+    "https://www.llandeilofawr.org.uk/gospels.htm",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20900",
+    "https://www.nationaltrust.org.uk/visit/wales/dinefwr/the-white-park-cattle",
+    "https://heneb.org.uk/project/llandeilo-roman-forts/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-llandovery",
+   "urls": [
+    "https://coflein.gov.uk/en/site/92853",
+    "https://llandoverytowncouncil.org.uk/council-information/",
+    "https://archiveshub.ac.uk/search/archives/aa8c5a8a-0094-32e3-888c-26829580aaea",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10995",
+    "https://archiveshub.ac.uk/search/archives/2eacd956-44c2-3c87-a1b8-b8f9c2c48110",
+    "https://owain-glyndwr.wales/timeline/timeline_1401.html",
+    "https://archive.org/stream/chroniconadaedeu00adamuoft/chroniconadaedeu00adamuoft_djvu.txt",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=22801",
+    "https://www.hymnologyarchive.com/guide-me-o-thou-great-jehovah"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g03-kidwelly",
+   "urls": [
+    "https://kidwelly.gov.uk/kidwelly-history.html",
+    "https://coflein.gov.uk/en/site/301847/",
+    "https://monasticwales.org/site/6",
+    "https://www.kidwelly.gov.uk/kidwellys-twin-town.html",
+    "https://kidwelly.gov.uk/council-services/kidwelly-quay-and-surrounding-area"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g04-bk_llandaf_wiki",
+   "urls": [
+    "https://www.library.wales/discover/digital-gallery/manuscripts/the-middle-ages/the-book-of-llandaff/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g04-bk_llandaf_wiki",
+   "urls": [
+    "https://resolve-he.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/text-of-the-book-of-llan-dav-reproduced-from-the-gwysaney-manuscript-edited-by-j-gwenogvryn-evans-with-the-cooperation-of-john-rhys-pp-li-428-with-14-plates-facsimile-reprint-national-library-of-wales-1979-10-by-post-1110-the-llandaff-charters-by-wendy-davies-pp-xi-206-with-1-plate-and-1-map-national-library-of-wales-1979-7-by-post-810-an-early-welsh-microcosm-studies-in-the-llandaff-charters-by-wendy-davies-studies-in-history-series-no-9-pp-xi-208-with-15-maps-royal-historical-society-1978-11/F03C9E5DE8AAF2AB63D9350DB1C846F6"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g04-tw_narberth_wiki",
+   "urls": [
+    "https://maryjones.us/ctexts/pwyll.html"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g04-k4_cilgerran_wiki",
+   "urls": [
+    "https://www.nationaltrust.org.uk/visit/wales/cilgerran-castle",
+    "https://www.tate.org.uk/art/artworks/turner-kilgarran-castle-on-the-twyvey-hazy-sunrise-previous-to-a-sultry-day-tw0152"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g04-pm_grhys_wiki",
+   "urls": [
+    "https://archive.org/stream/historyofprinces00bridiala/historyofprinces00bridiala_djvu.txt"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g04-Lloyd_vol_II_PART_2_the_same_file_from_character_250_000_to",
    "urls": [
     "https://archive.org/stream/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
    ],
@@ -348,169 +489,623 @@
    "chars": 250000
   },
   {
-   "key": "need-g07-gerald_itinerary_and_description",
+   "key": "need-g04-Lloyd_vol_II_PART_3_the_same_file_from_character_500_000_to",
    "urls": [
-    "https://www.gutenberg.org/cache/epub/1148/pg1148.txt"
+    "https://archive.org/stream/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g07-me_llandaf_wiki",
+   "key": "need-g04-Lloyd_vol_II_PART_4_the_same_file_from_character_750_000_to",
    "urls": [
-    "https://archives.library.wales/index.php/liber-landavensis-manuscript",
-    "https://archives.library.wales/index.php/liber-landavensis"
+    "https://archive.org/stream/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g07-me_ewloe_wiki",
+   "key": "need-g04-Brut_ab_Ithel_PART_2_the_same_file_from_character_250_000_to",
    "urls": [
-    "https://coflein.gov.uk/en/site/402325",
-    "https://meysyddbrwydro.cymru/wp-content/uploads/2017/02/Coleshill-1157-Border-Archaeology-2009.pdf",
-    "https://news.bbc.co.uk/1/hi/wales/north_east/7210284.stm"
+    "https://archive.org/stream/brutytywysogiono00cara/brutytywysogiono00cara_djvu.txt"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g07-me_moel_wiki",
+   "key": "need-g04-Brut_ab_Ithel_PART_3_the_same_file_from_character_500_000_to",
    "urls": [
-    "https://coflein.gov.uk/en/site/404319"
+    "https://archive.org/stream/brutytywysogiono00cara/brutytywysogiono00cara_djvu.txt"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g07-me_bryn_wiki_me_cadfan_wiki_me_orewin_wiki",
+   "key": "need-g04-Gerald_Everyman_PART_2_the_same_file_from_character_250_000",
    "urls": [
-    "https://coflein.gov.uk/en/site/403587",
-    "https://coflein.gov.uk/en/site/403411",
-    "https://coflein.gov.uk/en/site/402322"
+    "https://archive.org/stream/itinerarythroug00girauoft/itinerarythroug00girauoft_djvu.txt"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-swansea_city_status_3_July_1969",
+   "key": "need-g04-sa_tewdrig_wiki",
    "urls": [
-    "https://www.bbc.co.uk/blogs/wales/entries/0061655b-9c78-39ec-b8e1-368b131ee8ff",
-    "https://www.dylanthomas.com/blog/dylans-swansea-50-years-a-city/"
+    "https://britishlistedbuildings.co.uk/300002040-church-of-st-tewdric-mathern"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-swansea_borough_charters_name_medieval_town",
+   "key": "need-g04-tw_tintern_wiki",
    "urls": [
-    "https://medievalswansea.ac.uk/en/the-story/1306-swansea-charter/index.html",
-    "https://medievalswansea.ac.uk/en/context/development-of-medieval-swansea-1"
+    "https://www.ggat.org.uk/cadw/historic_landscape/wye_valley/english/wyevalley_013.htm",
+    "https://www.ggat.org.uk/cadw/historic_landscape/wye_valley/english/wyevalley_014.htm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-swansea_first_copper_smelter_1717",
+   "key": "need-g04-lp_tintern_cy",
    "urls": [
-    "https://coflein.gov.uk/en/site/34094"
+    "https://biography.wales/article/s-BLAC-JOH-1797"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-tw_porcelain_wiki_Swansea_porcelain_1814_Billingsley_Cambria",
+   "key": "need-g04-lp_kidwelly_cy",
    "urls": [
-    "https://museum.wales/cardiff/art/applied/welsh-pottery-porcelain",
-    "https://museum.wales/collections/online/agent/94f5f321-82b9-3fcb-9a32-7f848c0abb97"
+    "https://www.peoplescollection.wales/sites/default/files/Kidwelly-Cydweli%20a%20Living%20Legacy.pdf",
+    "https://cadw.gov.wales/visit/whats-on/women-through-ages/gwenllian-ferch-gruffudd",
+    "https://coflein.gov.uk/en/site/419373"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-swansea_the_name",
+   "key": "need-g05-lloyd_vol2_PART2",
    "urls": [
-    "https://medievalswansea.ac.uk/en/context/viking-swansea/index.html"
+    "https://archive.org/stream/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-tw_oystermouth_wiki_Oystermouth_Castle_history",
+   "key": "need-g05-brut_ithel_PART2",
    "urls": [
-    "https://coflein.gov.uk/en/site/94508",
-    "https://www.medievalists.net/2011/07/oystermouth-castle-reopens-to-the-public/",
-    "https://www.attractionsmanagement.com/attractions-news/First-phase-of-Swansea-castle-revamp-to-open/269683"
+    "https://maryjones.us/ctexts/brut_y_tywysogion.html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-tw_mumbles_wiki_Mumbles_pier_1898",
+   "key": "need-g05-k4_magna_wiki",
    "urls": [
-    "https://coflein.gov.uk/en/site/34268"
+    "https://www.parliament.uk/about/living-heritage/evolutionofparliament/2015-parliament-in-the-making/2015-historic-anniversaries/magna-carta/magna-carta---wales-scotland-and-ireland/",
+    "https://www.parliament.uk/about/living-heritage/evolutionofparliament/originsofparliament/birthofparliament/overview/magnacarta/magnacartaclauses/",
+    "https://www.nationalarchives.gov.uk/education/medieval/magna-carta/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-tw_mumbles_wiki_Mumbles_lifeboat_since_1866",
+   "key": "need-g05-k4_llewg_wiki",
    "urls": [
-    "https://rnli.org/find-my-nearest/lifeboat-stations/the-mumbles-lifeboat-station/station-history-the-mumbles",
-    "https://lifeboatmagazinearchive.rnli.org/volume/09/95/the-life-boat-stations-of-the-united-kingdom"
+    "https://museum.wales/collections/online/object/b45b34b6-0db4-36d0-b2f4-a15d0745aa04",
+    "https://www.peoplescollection.wales/items/864136"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-pi_eev_wiki_Edgar_Evans",
+   "key": "need-g05-wiki_gwenllian_wales",
    "urls": [
-    "https://biography.wales/article/s12-EVAN-EDG-1876"
+    "https://www.wired-gov.net/wg/wg-news-1.nsf/print/Lost+Welsh+Princess+to+be+reunited+at+last+22092009160747"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-tw_rhossili_wiki_tw_gower_wiki_Rhossili_beach_length_Rhossil",
+   "key": "need-g05-k4_cyfraith_wiki",
    "urls": [
-    "https://www.nationaltrust.org.uk/visit/wales/rhosili-and-south-gower-coast/history-of-rhosili-and-south-gower-coast",
-    "https://heneb.org.uk/hcla/gower/rhossili-down/",
-    "https://cdn.cyfoethnaturiol.cymru/682629/nlca39-gower-description.pdf"
+    "https://archive.org/stream/bub_gb_4_qi_6p1ZucC/bub_gb_4_qi_6p1ZucC_djvu.txt"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-tw_gorseinon_wiki_Gorseinon_history",
+   "key": "need-g05-k4_black_wiki",
    "urls": [
-    "https://gorseinon.wales/",
-    "https://archiveshub.ac.uk/search/archives/56971a35-78d4-3105-a2d2-aef3be4f2147",
-    "https://coflein.gov.uk/en/site/13498",
-    "https://coflein.gov.uk/en/site/9116"
+    "https://archive.org/stream/blackbookofcarma00evanuoft/blackbookofcarma00evanuoft_djvu.txt",
+    "https://www.maryjones.us/ctexts/bbcindex.html",
+    "https://www.cam.ac.uk/research/news/ghosts-from-the-past-brought-back-to-life"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-tw_gorseinon_wiki_D_R_Grenfell_of_Penyrheol_Father_of_the_Ho",
+   "key": "need-g05-tw_carmarthen_wiki",
    "urls": [
-    "https://biography.wales/article/s8-GREN-RHY-1881"
+    "https://www.dyfedarchaeology.org.uk/wp/discovery/projects/carmarthen/",
+    "https://www.carmarthentowncouncil.gov.uk/Merlins_Town_4514.aspx"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-tw_pontarddulais_wiki_Pontarddulais_history",
+   "key": "need-g05-lloyd_vol2_PART1b",
    "urls": [
-    "https://www.pontarddulaistowncouncil.gov.uk/Potted_History_of_Pontarddulais_29025.aspx"
+    "https://archive.org/stream/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g08-tw_pontarddulais_wiki_Pontarddulais_Male_Choir_National_Eist",
+   "key": "need-g05-tw_builth_wiki",
    "urls": [
-    "https://www.pontarddulaismalechoir.com/choir_history.php"
+    "https://coflein.gov.uk/en/site/92025"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g05-me_pow_wiki",
+   "urls": [
+    "https://www.royal.uk/clarencehouse/titles-and-heraldry",
+    "https://cadw.gov.wales/more-about-caernarfon-castle"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-census",
+   "urls": [
+    "https://www.citypopulation.de/en/uk/wales/admin/powys/",
+    "https://www.citypopulation.de/en/uk/wales/admin/ceredigion/",
+    "https://www.citypopulation.de/en/uk/wales/admin/carmarthenshire/",
+    "https://www.citypopulation.de/en/uk/wales/admin/pembrokeshire/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-vl_guilsfield_wiki",
+   "urls": [
+    "https://cpat.org.uk/Archive/churches/montgom/16786.htm",
+    "https://coflein.gov.uk/en/site/301610",
+    "https://historicplacenames.rcahmw.gov.uk/placenames/headname/683b7068-c19d-4d13-a1fc-c345a38e008d",
+    "https://biography.wales/article/s-AELH-AEA-0600"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-vl_llanymynech_wiki",
+   "urls": [
+    "https://hillforts.arch.ox.ac.uk/records/WA0071.html",
+    "https://coflein.gov.uk/en/site/307004",
+    "https://historicengland.org.uk/listing/the-list/list-entry/1021412",
+    "https://www.shropshirewildlifetrust.org.uk/nature-reserves/llanymynech-rocks"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-lp_dolforwyn_wiki",
+   "urls": [
+    "https://coflein.gov.uk/en/site/300392",
+    "https://quod.lib.umich.edu/e/ecco/004889634.0001.002?rgn=full+text;view=reslist;q1=Dolforwyn"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-vl_vyrnwy_wiki",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15621",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15622",
+    "https://coflein.gov.uk/en/site/32442",
+    "https://peoplescollection.wales/node/378358",
+    "https://www.rspb.org.uk/days-out/reserves/lake-vyrnwy"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-vl_meifod_wiki",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=7646",
+    "https://cpat.org.uk/Archive/churches/montgom/montgom.htm (the Meifod church entry in the CPAT Montgomeryshire Churches Survey)",
+    "https://www.cofiadurcahcymru.org.uk/arch/query/page.php?watprn=CPAT6049&dbname=cpat&tbname=core"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-vl_borth_wiki",
+   "urls": [
+    "https://www.biosfferdyfi.org.uk/",
+    "https://rnli.org/find-my-nearest/lifeboat-stations/borth-lifeboat-station",
+    "https://www.borthstationmuseum.co.uk/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-lp_brefi_wiki",
+   "urls": [
+    "https://romaninscriptionsofbritain.org/inscriptions/407",
+    "https://coflein.gov.uk/en/site/303530",
+    "https://archive.org/stream/livesofthecambro00reesuoft/livesofthecambro00reesuoft_djvu.txt (the Life of St David, the synod of Brefi)"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-vl_pontrhyd_wiki",
+   "urls": [
+    "https://biography.wales/article/s2-JAME-JOH-1887"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-vl_llangrannog_wiki",
+   "urls": [
+    "https://historicplacenames.rcahmw.gov.uk/placenames/recordedname/c142a5f2-b864-4532-a059-c4b598ea03c5",
+    "https://www.nationaltrust.org.uk/visit/wales/llangrannog-and-ynys-lochtyn"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-lp_llangeitho_wiki",
+   "urls": [
+    "https://thomascharlesinstitute.com/styled-5/code-4/",
+    "https://research.aber.ac.uk/en/publications/yr-ysbryd-canu-diwygiad-llangeitho-williams-pantycelyn-ar-emyn/",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9917"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-vl_llansteffan_wiki_me_maurice_wiki",
+   "urls": [
+    "https://cadw.gov.wales/visit/places-to-visit/llansteffan-castle",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9404",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9385",
+    "https://llansteffanandllanybri.org/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-pm_myddfai_wiki",
+   "urls": [
+    "https://iiif.wellcomecollection.org/pdf/b21961165"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-lp_talley_wiki",
+   "urls": [
+    "https://www.british-history.ac.uk/topographical-dict/wales (the Talley / Tal-y-Llychau entry)"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-lp_botanic_wiki",
+   "urls": [
+    "https://botanicgarden.wales/garden-areas/great-glasshouse/",
+    "https://eisteddfod.wales/archive/eisteddfod-winners/gold-medal-architecture-winners"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-vl_stdogmaels_wiki",
+   "urls": [
+    "https://cadw.gov.wales/visit/places-to-visit/st-dogmaels-abbey",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13086",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13102",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13096"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-lp_nanhyfer_wiki",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=12746",
+    "https://coflein.gov.uk/en/site/300317",
+    "https://coflein.gov.uk/media/18/612/cpg179.pdf",
+    "https://biography.wales/article/s-OWEN-GEO-1552"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-ley_pilgrims",
+   "urls": [
+    "https://www.geograph.org.uk/photo/204779"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-vl_manorbier_wiki",
+   "urls": [
+    "https://www.gutenberg.org/cache/epub/1148/pg1148.txt",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5975",
+    "https://coflein.gov.uk/en/site/305436"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g06-vl_carew_wiki_tu_carew_wiki",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6038",
+    "https://coflein.gov.uk/en/site/40230",
+    "https://pembrokeshirecoast.wales/carew-castle/carew-castle-history"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g07-lloyd_vol2_part2",
+   "urls": [
+    "https://archive.org/download/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g07-lloyd_vol2_part3",
+   "urls": [
+    "https://archive.org/download/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g07-brut_part2",
+   "urls": [
+    "https://maryjones.us/ctexts/brut_y_tywysogion.html"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g07-gerald_retry",
+   "urls": [
+    "https://www.gutenberg.org/files/1148/1148-h/1148-h.htm",
+    "https://www.gutenberg.org/cache/epub/1092/pg1092.txt"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g07-llandav_text_intro",
+   "urls": [
+    "https://archive.org/stream/cu31924028051559/cu31924028051559_djvu.txt"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_clydach_wiki_Clydach",
+   "urls": [
+    "https://coflein.gov.uk/en/site/301165",
+    "https://coflein.gov.uk/en/site/34376",
+    "https://coflein.gov.uk/en/site/34503",
+    "https://www.swanseacanalsociety.com/swansea-canal-history/",
+    "https://www.visionofbritain.org.uk/unit/10301452/cube/TOT_POP"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_morriston_wiki_Morriston",
+   "urls": [
+    "https://coflein.gov.uk/en/site/19363",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11744",
+    "https://www.morristontabernacl.org/history.php"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_morriston_wiki_Morriston_Orpheus_Choir_1935",
+   "urls": [
+    "https://morristonorpheus.com/75-years-of-song-a-brief-history-of-the-morriston-orpheus-choir"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_morriston_wiki_Morriston_founded_by_the_Morris_family_Cla",
+   "urls": [
+    "https://biography.wales/article/s-MORR-ROB-1768",
+    "https://archiveshub.ac.uk/search/archives/c0032a8a-7c49-3770-b11c-a488e7807ce9"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_loughor_wiki_Loughor_castle_Leucarum_viaduct_town_hall",
+   "urls": [
+    "https://coflein.gov.uk/en/site/13509",
+    "https://coflein.gov.uk/en/site/40511",
+    "https://cadw.gov.wales/visit/places-to-visit/loughor-castle"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_neath_wiki_WRU_founded_Castle_Hotel_Neath_12_March_1881",
+   "urls": [
+    "https://wru.wales/article/140-years-of-the-welsh-rugby-union"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_neath_wiki_National_Eisteddfod_at_Neath_1918_1934_1994",
+   "urls": [
+    "https://web.archive.org/web/20110523030859/http://www.eisteddfod.org.uk/english/content.php?nID=55"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_porcelain_wiki_Swansea_porcelain",
+   "urls": [
+    "https://collections.vam.ac.uk/item/O278759",
+    "https://museum.wales/cardiff/art/applied/welsh-pottery-porcelain"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_gower_wiki_Gower_first_AONB_1956",
+   "urls": [
+    "https://herald.wales/west-wales/swansea/70-years-on-the-peninsula-that-helped-shape-a-national-movement-is-still-setting-the-pace/",
+    "https://www.swansea.gov.uk/aonb?lang=en"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_gorseinon_wiki_Gorseinon_tinplate_works_and_collieries",
+   "urls": [
+    "https://coflein.gov.uk/en/site/418178",
+    "https://coflein.gov.uk/en/archive/6535246/sites",
+    "https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/swales/gorseinon/garngoch-colliery/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_loughor_wiki_Loughor_viaduct",
+   "urls": [
+    "https://coflein.gov.uk/en/site/34728"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_pontarddulais_wiki_Pontarddulais_bridge_over_the_Loughor",
+   "urls": [
+    "https://beta.nationalarchives.gov.uk/catalogue/id/C1957838/",
+    "https://museum.wales/collections/online/object/06a752ed-102b-3fb6-8dcb-50a2820e33ae"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_porttalbot_wiki_Port_Talbot_docks_and_name_copperworks_17",
+   "urls": [
+    "https://coflein.gov.uk/en/site/913949/",
+    "https://coflein.gov.uk/en/site/409888",
+    "https://beta.nationalarchives.gov.uk/catalogue/id/C12761"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-otd_sheen_Michael_Sheen_s_The_Passion_Port_Talbot_Easter_201",
+   "urls": [
+    "https://nation.cymru/feature/revisiting-michael-sheens-groundbreaking-passion-of-port-talbot",
+    "https://www.yorkshirepost.co.uk/news/sheen-returns-home-spend-72-hours-telling-easter-story-1934503"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_pontardawe_wiki_St_Peter_s_Church_Swansea_Canal_Pontardaw",
+   "urls": [
+    "https://coflein.gov.uk/en/site/13411",
+    "https://www.pontardawetowncouncil.gov.wales/St_Peters_Church_49458.aspx"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-pm_mhop_wiki_Mary_Hopkin_born_Pontardawe_1950_Cambrian_recor",
+   "urls": [
+    "https://www.bbc.co.uk/wales/music/sites/mary-hopkin/pages/biography.shtml",
+    "https://www.maryhopkin.com/pages/mhfs-timeline.html"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_britonferry_wiki_Brunel_s_dock_at_Briton_Ferry",
+   "urls": [
+    "https://coflein.gov.uk/en/site/34238",
+    "https://coflein.gov.uk/en/site/34237",
+    "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=312"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_britonferry_wiki_Briton_Ferry_ironworks_Jersey_Park_gazet",
+   "urls": [
+    "https://britishlistedbuildings.co.uk/300023300-briton-ferry-ironworks-engine-house-briton-ferry",
+    "https://parksandgardens.org/places/jersey-park-briton-ferry",
+    "https://visionofbritain.org.uk/place/1139"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_margampark_wiki_Margam_orangery_1793",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=239",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=14170",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=14152",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=14153",
+    "https://www.margamcountrypark.co.uk/1243",
+    "https://www.margamcountrypark.co.uk/1372"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_margampark_wiki_Mynydd_y_Castell_hillfort_Margam",
+   "urls": [
+    "https://archwilio.org.uk/arch/query/page.php?watprn=GGAT00756w&dbname=ggat&tbname=core",
+    "https://archwilio.org.uk/arch/query/page.php?watprn=GGAT00745w&dbname=ggat&tbname=core",
+    "https://archwilio.org.uk/arch/query/page.php?watprn=GGAT00765w&dbname=ggat&tbname=core",
+    "https://archwilio.org.uk/arch/query/page.php?watprn=GGAT02995w&dbname=ggat&tbname=core"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_bridgend_wiki_Bridgend_old_bridge",
+   "urls": [
+    "https://www.coflein.gov.uk/en/site/93036/details/NEWCASTLE+CASTLE,+BRIDGEND/",
+    "https://www.visitbridgend.co.uk/market-town/bridgend/",
+    "https://bridgend.rof.org.uk/",
+    "https://web.archive.org/web/20141218140824/http://www.bracklaordnance.co.uk/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g08-tw_maesteg_wiki_Maesteg_history",
+   "urls": [
+    "https://www.maesteg200.co.uk/history/",
+    "https://www.maesteg200.co.uk/about-us/",
+    "https://www.visitbridgend.co.uk/market-town/maesteg/",
+    "https://libraries.wales/maesteg-town-hall-reopens-to-the-public/",
+    "https://artuk.org/visit/venues/bridgend-county-borough-council-collection-maesteg-town-hall-6977"
    ],
    "wiki": [],
    "chars": 250000
