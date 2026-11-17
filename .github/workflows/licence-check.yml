@@ -1,0 +1,39 @@
+name: Check picture licences on Wikimedia Commons
+
+# Asks Commons for the author and licence of every picture in tools/licence_check_in.json and commits
+# src/commons_credits.json (tools/licence_check.py). Commons is blocked from Claude's cloud computer, so this runs here.
+# It only does anything on the branch named in the file's "branch" field (or when started by hand from the Actions tab),
+# so other branches that merge main never run it. It never fails the run, so nobody gets failure emails.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["tools/licence_check_in.json"]
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Is this check for this branch?
+        id: mine
+        run: |
+          want=$(python3 -c "import json; print(json.load(open('tools/licence_check_in.json')).get('branch', ''))")
+          if [ "${GITHUB_EVENT_NAME}" = "workflow_dispatch" ] || [ "$want" = "${GITHUB_REF_NAME}" ]; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "Check is for '$want', not ${GITHUB_REF_NAME}: nothing to do."; fi
+      - if: steps.mine.outputs.go == '1'
+        continue-on-error: true
+        run: python3 tools/licence_check.py
+      - name: Commit the results
+        if: steps.mine.outputs.go == '1'
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/commons_credits.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Picture credits from Wikimedia Commons (tools/licence_check.py)"
+          for i in 1 2 3; do git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep 5; done
+          echo "Could not push the results; start the check again from the Actions tab."
