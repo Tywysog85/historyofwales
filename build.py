@@ -1191,6 +1191,78 @@ def writers_circle(slug):
     return section(f'<div class="ar-circle"><p class="lede">{lead}</p>{out}<p class="ar-more">{more}</p></div>', "Writers who recorded early Wales", "Awduron a gofnododd Gymru gynnar")
 
 
+
+# ---------- "Lived at the same time" on person pages (Ifan, 17 Nov 2026: navigation idea 2) ----------
+def life_span(dates):
+    """A rough (start, end) of someone's life from their dates line ("1223–1282", "born 1960", "d. 1137", "fl. c. 1350",
+    "fl. late 6th century"), or None for the legendary ones ("Age of Arthur"). Only used to find who lived at the same time."""
+    t = dates.replace("–", "-").replace("AD ", "").strip()
+    bc = " BC" in t
+    t = t.replace(" BC", "")
+    sign = -1 if bc else 1
+    m = re.match(r"^fl\.\s*(early|mid|late)?\s*(\d+)(?:st|nd|rd|th) century$", t)
+    if m:
+        c0 = (int(m.group(2)) - 1) * 100 * sign
+        a, b = {"early": (0, 40), "mid": (30, 70), "late": (60, 100), None: (0, 100)}[m.group(1)]
+        return (c0 + a, c0 + b) if sign > 0 else (c0 - b, c0 - a)
+    m = re.match(r"^(\d+)(?:st|nd|rd|th) century$", t)
+    if m:
+        c0 = (int(m.group(1)) - 1) * 100
+        return (-c0 - 100, -c0) if bc else (c0, c0 + 100)
+    nums = [int(x.replace(",", "")) for x in re.findall(r"\d[\d,]*", t)]
+    if not nums:
+        return None
+    nums = [n * sign for n in nums]
+    if t.startswith("fl."):
+        return (nums[0] - 30, (nums[-1] if len(nums) > 1 else nums[0]) + 20)
+    if t.startswith(("born", "b.")):
+        return (nums[0], min(nums[0] + 85, datetime.date.today().year))
+    if t.startswith("d."):
+        return (nums[0] - 60, nums[0])
+    if len(nums) >= 2:
+        return (nums[0], nums[-1])
+    return (nums[0] - 30, nums[0] + 30)
+
+
+def same_time(p, n=8):
+    """The people whose lives overlapped this person's, nearest in time first, then shown in order of birth with
+    this person among them. Empty for the legendary ones, or when fewer than three are found."""
+    me = life_span(p[2])
+    if not me:
+        return []
+    out = []
+    for x in D.PEOPLE:
+        if x[0] == p[0]:
+            continue
+        sp = life_span(x[2])
+        if not sp or min(me[1], sp[1]) - max(me[0], sp[0]) < 5:
+            continue
+        out.append((abs(sp[0] - me[0]) + abs(sp[1] - me[1]) * 0.5, sp[0], x))
+    out.sort(key=lambda r: r[0])
+    out = [(st, x) for _, st, x in out[:n]]
+    if len(out) < 3:
+        return []
+    out.append((me[0], p))
+    return [x for _, x in sorted(out, key=lambda r: r[0])]
+
+
+def time_chip(x, me=False):
+    slug = x[0]
+    ph = f"gallery/person-{slug}-s.webp" if ("person-" + slug) in GP.GALLERY else (photo_url(PH.PERSON_PHOTOS[slug][0], 240) if slug in PH.PERSON_PHOTOS else "")
+    img = f'<img src="{ph}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' if ph else ""
+    return (f'<a href="person-{slug}.html"{" aria-current=page" if me else ""} data-era="{x[1]}"><span class="ava" aria-hidden="true">{e(x[3][0])}{img}</span>'
+            f'<span class="st-t"><b>{bi(x[3], x[4])}</b><small>{bi(x[2], date_cy(x[2]))}</small></span></a>')
+
+
+def same_time_section(p):
+    row = same_time(p)
+    if not row:
+        return ""
+    lead = bi(f"In order of birth, with {p[3]} among them.", f"Yn nhrefn eu geni, gyda {p[4]} yn eu plith.")
+    return section(f'<div class="same-time"><p class="st-lead">{lead}</p><div class="st-row">{"".join(time_chip(x, x[0] == p[0]) for x in row)}</div></div>',
+                   "Lived at the same time", "Yn fyw yr un pryd")
+
+
 def person_page(p):
     slug, eid = p[0], p[1]
     era = ERA[eid]
@@ -1229,7 +1301,7 @@ def person_page(p):
             + person_places(slug)
             + (section(f'<ol class="era-events">{"".join(event_li(ev) for ev in related)}</ol>', "On the timeline", "Ar y llinell amser") if related else "")
             + set_block(f"person:{slug}")
-            + section(f'<div class="people">{"".join(plaque(x) for x in same)}</div>', "Also in this age", "Hefyd yn yr oes hon")
+            + (same_time_section(p) or section(f'<div class="people">{"".join(plaque(x) for x in same)}</div>', "Also in this age", "Hefyd yn yr oes hon"))
             + section(f'<div class="pager">{pager}</div>'))
     ld = {"@context": "https://schema.org", "@type": "Person", "name": p[3], "alternateName": p[4], "description": p[7]}
     if p[9]:

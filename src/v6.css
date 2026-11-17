@@ -1238,6 +1238,28 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .begin .sfield { margin: 0 0 .75rem; max-width: none }
 @media print { .sfield { display: none } }
 
+/* ---------- Step through time (Ifan, 17 Nov 2026: navigation idea 2) ----------
+   Event pages: the event before and after, at the top (_steps() in src/eventpages.py).
+   Person pages: "Lived at the same time", a row of people in order of birth (same_time_section() in build.py). */
+.ev-steps { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: 0 0 1.4rem }
+.ev-step { display: grid; gap: .2rem; padding: .7rem .95rem; border: 1px solid var(--line); border-radius: 12px; background: var(--slate); color: var(--ink); text-decoration: none; min-width: 0; transition: border-color .2s }
+.ev-step small { font: 500 .72rem var(--f-mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted) }
+.ev-step b { font-weight: 600; font-size: .98rem; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical }
+.ev-step.is-next { text-align: right }
+.ev-step:hover, .ev-step:focus-visible { border-color: var(--c, var(--gold)) }
+@media (max-width: 520px) { .ev-step { padding: .6rem .75rem } .ev-step b { font-size: .9rem } }
+.same-time .st-lead { color: var(--muted); font-size: .92rem; margin: 0 0 .8rem }
+.same-time .st-row { display: flex; flex-wrap: wrap; gap: .55rem }
+.same-time .st-row a { flex: none; display: inline-flex; align-items: center; gap: .6rem; max-width: 17rem; padding: .4rem .95rem .4rem .4rem;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--slate); color: inherit; text-decoration: none }
+.same-time .st-row a:hover, .same-time .st-row a:focus-visible { border-color: var(--c, var(--gold)) }
+.same-time .st-row a[aria-current] { border-color: var(--c, var(--gold)); background: color-mix(in srgb, var(--c, #c9a14a) 22%, var(--slate)) }
+.same-time .ava { width: 2.4rem; height: 2.4rem; font-size: .85rem; flex: none }
+.same-time .st-t { display: grid; min-width: 0; line-height: 1.25 }
+.same-time .st-t b { font-weight: 600; font-size: .93rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.same-time .st-t small { font: 500 .72rem var(--f-mono); color: var(--muted); white-space: nowrap }
+@media (max-width: 520px) { .same-time .st-row a { max-width: 100% } }
+
 /* ---------- the top of the home page on one straight edge (Ifan, 17 Nov 2026) ----------
    The introduction box, the "Where to begin" line, the search box and the three cards share one column: the same left
    edge as "Cymru" and the two lines under it, and the same right edge as each other. The three card titles share one
