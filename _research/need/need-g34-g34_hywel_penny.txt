@@ -1,3 +1,0 @@
-=== SOURCE: https://www.britishmuseum.org/collection/object/C_1917-0104-1 FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://data.fitzmuseum.cam.ac.uk/id/object/274453?format=txt FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'data.fitzmuseum.cam.ac.uk'. (_ssl.c:1081)>

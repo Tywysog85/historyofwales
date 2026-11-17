@@ -1,3 +1,0 @@
-=== SOURCE: https://journals.library.wales/view/1264487/1271085/28 FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://journals.library.wales/view/1264487/1271085/40 FAILED HTTP Error 403: Forbidden

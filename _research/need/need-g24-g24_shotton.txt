@@ -1,5 +1,0 @@
-=== SOURCE: https://coflein.gov.uk/en/site/300212/ FAILED The read operation timed out
-
-=== SOURCE: https://www.deeside.com/history-shotton-steel-works-deeside FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://hansard.parliament.uk/Commons/2021-12-01/debates/shotton-steelworks-125th-anniversary FAILED HTTP Error 403: Forbidden
