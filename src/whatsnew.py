@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Four more battles, in full", "Pedair brwydr arall, yn llawn",
+     "Four more battles now have the full story: Cefn Digoll, where Cadwallon ap Cadfan came home from exile to beat Edwin of Northumbria; Painscastle, where Gwenwynwyn rallied the princes for the ancient bounds of the Welsh; Maes Moydog and Madog ap Llywelyn’s hedge of spears; and Agincourt, where Dafydd Gam fell.",
+     "Mae’r hanes llawn gan bedair brwydr arall bellach: Cefn Digoll, lle daeth Cadwallon ap Cadfan adref o alltudiaeth i drechu Edwin o Northumbria; Castell Paen, lle galwodd Gwenwynwyn y tywysogion i hen derfynau’r Cymry; Maes Meidog a gwrych gwaywffyn Madog ap Llywelyn; ac Agincourt, lle syrthiodd Dafydd Gam.",
+     "battle-maes-moydog.html"),
     ("2026-11-17", "Five more battles, in full", "Pum brwydr arall, yn llawn",
      "Five more battles now have the full story: Mount Badon and Arthur’s twelfth battle, Maes Cogwy and the men of Powys, Mortimer’s Cross and the last words of Owain Tudur, the Welsh heroes of Rorke’s Drift, and Pilckem Ridge, where Hedd Wyn fell before the Black Chair.",
      "Mae’r hanes llawn gan bum brwydr arall bellach: Mynydd Baddon a deuddegfed frwydr Arthur, Maes Cogwy a gwŷr Powys, Croes Mortimer a geiriau olaf Owain Tudur, arwyr Cymreig Rorke’s Drift, a Chefn Pilckem, lle syrthiodd Hedd Wyn cyn y Gadair Ddu.",
