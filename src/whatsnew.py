@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Mabinogion in full, Welsh and English", "Y Mabinogion yn llawn, Cymraeg a Saesneg",
+     "The first book in the new library of the old books in full: every word of the eleven tales of the Mabinogion and the Tale of Taliesin, the Welsh of the Red Book of Hergest beside Lady Charlotte Guest’s English, tale by tale.",
+     "Y llyfr cyntaf yn llyfrgell newydd yr hen lyfrau yn llawn: pob gair o un chwedl ar ddeg y Mabinogion a Hanes Taliesin, Cymraeg Llyfr Coch Hergest wrth ochr Saesneg yr Arglwyddes Charlotte Guest, fesul chwedl.",
+     "library-mabinogion.html"),
     ("2026-11-17", "The Black Book of Carmarthen, poem by poem, in full", "Llyfr Du Caerfyrddin, cerdd wrth gerdd, yn llawn",
      "Twenty-one more poems of the Black Book of Carmarthen, the oldest book written wholly in Welsh, now have pages of their own, each printed in full in the Welsh of the manuscript, most of them beside the English translation D. Silvan Evans made for Skene in 1868: Ysgolan the scholar in black, the morning prayer before the road to Rome, the curse on the tree that took Gwallawg’s eye, the song of Hywel ap Goronwy that names the lands of Wales, two poems of Cynddelw, and the hymn in which all creation blesses God.",
      "Mae gan un ar hugain yn rhagor o gerddi Llyfr Du Caerfyrddin, y llyfr hynaf a ysgrifennwyd yn gyfan gwbl yn Gymraeg, eu tudalennau eu hunain bellach, pob un wedi’i hargraffu’n llawn yng Nghymraeg y llawysgrif, a’r rhan fwyaf wrth ochr y cyfieithiad Saesneg a wnaeth D. Silvan Evans i Skene yn 1868: Ysgolan yr ysgolhaig mewn du, y weddi fore cyn y ffordd i Rufain, y felltith ar y pren a dynnodd lygad Gwallawg, cân Hywel ap Goronwy sy’n enwi tiroedd Cymru, dwy gerdd gan Gynddelw, a’r emyn lle mae’r greadigaeth i gyd yn bendithio Duw.",
