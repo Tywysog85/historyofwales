@@ -398,6 +398,8 @@ NAV_GROUPS = [
 ]
 NAV_MORE = [x[:3] for g in NAV_GROUPS for x in g[2]]  # the same links as one flat list
 SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+TIMELINE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="6" cy="12" r="2.2" fill="currentColor"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><circle cx="18" cy="12" r="2.2" fill="currentColor"/><path d="M6 6v3M12 15v3M18 6v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+MAP_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 4v13.5M15 6.5V20" stroke="currentColor" stroke-width="2"/></svg>'
 
 
 def search_field():
@@ -497,7 +499,16 @@ def nav(active="", skip="#main", home=False):
         return f'<li><a href="{h}"{" class=on aria-current=page" if active == h else ""}>{bi(a, b)} <span class="m-dates">{bi(de, dc)}</span></a></li>'
     main = "".join(li(*x) for x in NAV_TOP)
     big = li("index.html", "Home", "Hafan", 1) + "".join(li(h, a, b, i + 2) for i, (h, a, b) in enumerate(NAV_MAIN))
-    more = "".join(f'<div class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}"><p class="eyebrow">{bi(ge, gc)}</p><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></div>" for ge, gc, links in NAV_GROUPS)
+    # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
+    # On phones site.js folds all but Explore, so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
+    more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}{" mg-keep" if ge == "Explore" else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
+    # Phones get a bar along the bottom with the four things people reach for most: Search, Timeline, Map and Menu.
+    def tab(h, a, b, icon):
+        return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span>{bi(a, b)}</span></a>'
+    tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
+              f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
+              + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) + tab("map.html", "Map", "Map", MAP_SVG) +
+              f'<button type="button" class="tb" data-menu aria-controls="menu" aria-expanded="false"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></button></nav>')
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
             f'<ul class="nav-inline">{main}</ul>' +
@@ -506,7 +517,7 @@ def nav(active="", skip="#main", home=False):
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
             f'<button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</button></div></nav>'
             f'<div class="menu" id="menu" hidden><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
-            f'<p class="menu-note">{bi("230,000 years of history, in English and Cymraeg.", "230,000 o flynyddoedd o hanes, yn Gymraeg ac yn Saesneg.")}</p></div></div></div>')
+            f'<p class="menu-note">{bi("230,000 years of history, in English and Cymraeg.", "230,000 o flynyddoedd o hanes, yn Gymraeg ac yn Saesneg.")}</p></div></div></div>' + tabbar)
 
 
 # Name shown in the copyright line at the bottom of every page.
