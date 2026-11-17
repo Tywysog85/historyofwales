@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Men of the North, in full", "Gwŷr y Gogledd, yn llawn",
+     "Eleven of the Men of the North now have full three-minute pages: Dyfnwal Hen, Nudd Hael, Mordaf Hael, Elidir Mwynfawr, Dunod Fawr, Gwallog, Ceredig of Elfed, Rhiainfellt, Owain son of Beli, Rhun son of Urien and Caw of Prydyn. Read about the Rock of the Clyde, the kingdom of Elfed around Leeds, the gravestone of Pabo Post Prydain at Llanbabo, the queen of Rheged remembered at Durham, the baptism of Edwin, and the churches of Caw’s children in Ynys Môn.",
+     "Mae gan un ar ddeg o Wŷr y Gogledd dudalennau tri munud llawn bellach: Dyfnwal Hen, Nudd Hael, Mordaf Hael, Elidir Mwynfawr, Dunod Fawr, Gwallog, Ceredig o Elfed, Rhiainfellt, Owain fab Beli, Rhun fab Urien a Chaw o Brydyn. Darllenwch am Graig Clud, teyrnas Elfed o gwmpas Leeds, carreg fedd Pabo Post Prydain yn Llanbabo, brenhines Rheged a gofiwyd yn Durham, bedydd Edwin, ac eglwysi plant Caw ym Môn.",
+     "person-rhiainfellt.html"),
     ("2026-11-17", "Pantycelyn, Iolo and Jemima, in full", "Pantycelyn, Iolo a Jemima, yn llawn",
      "Seven more people now have full three-minute pages: William Williams Pantycelyn, Iolo Morganwg, Jemima Nicholas, Lifris of Llancarfan, John Jenkins, Julian Cayo Evans and Dennis Coslett. Read about Pantycelyn’s home and books, Iolo at the Carmarthen Gorsedd of 1819, the night the French landed near Fishguard, the stags of Nant Carfan, and the lives of the three men of MAC and the Free Wales Army.",
      "Mae gan saith yn rhagor o bobl dudalennau tri munud llawn bellach: William Williams Pantycelyn, Iolo Morganwg, Jemima Nicholas, Lifris o Lancarfan, John Jenkins, Julian Cayo Evans a Dennis Coslett. Darllenwch am gartref a llyfrau Pantycelyn, Iolo yng Ngorsedd Caerfyrddin yn 1819, y noson y glaniodd y Ffrancwyr ger Abergwaun, ceirw Nant Carfan, a bywydau tri gŵr MAC a Byddin Rhyddid Cymru.",
