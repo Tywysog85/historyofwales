@@ -1,0 +1,76 @@
+=== SOURCE: https://www.oxforddnb.com/view/printable/8620 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/view/printable/8619 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-8517#odnb-9780198614128-e-8517-div1-d388286e2395 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/churchchroniclem00wood/page/n187 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://archive.org/details/reignedwardiinew00dodd/page/n175 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://archive.org/details/reignedwardiinew00dodd/page/n214 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://archive.org/details/reignedwardiinew00dodd/page/n200 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://archive.org/details/reignedwardiinew00dodd/page/n150 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://archive.org/details/reignedwardiinew00dodd/page/n32 FAILED HTTP Error 404: Not Found
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://archive.org/details/reignedwardiinew00dodd/page/n71
+https://discovery.nationalarchives.gov.uk/details/c/F57319
+https://doi.org/10.1086%2F385826
+https://doi.org/10.2307%2F2852635
+https://doi.org/10.2307%2F4050602
+https://doi.org/10.1093%2Fhwj%2F1999.47.30
+https://doi.org/10.1093%2Fehr%2Fcei329
+https://doi.org/10.2307%2F2901456
+https://doi.org/10.2307%2F2166608
+https://doi.org/10.1017%2Fs0038713400001780
+https://doi.org/10.2307%2F3724989
+https://doi.org/10.1093%2Fehr%2Fcxiii.453.852
+https://doi.org/10.2307%2F3301327
+https://doi.org/10.1093%2Fref:odnb%2F8517
+https://www.journals.uchicago.edu/doi/abs/10.1017/S0038713400001780
+https://www.getty.edu/vow/ULANFullDisplay?find=&role=&nation=&subjectid=500247985
+https://lux.collections.yale.edu/view/person/3a2051e5-15bf-4a6a-874f-cfc89bb821c7
+https://www.bbc.co.uk/history/historic_figures/edward_ii_king.shtml
+https://www.gloucestercathedral.org.uk/index.php?page=edward-ii-tomb
+https://www.the-tls.co.uk/tls/reviews/history/article750063.ece
+https://www.lrb.co.uk/v29/n11/david-carpenter/what-happened-to-edward-ii
+https://www.the-tls.co.uk/tls/reviews/history/article750300.ece
+https://www.gloucestercathedral.org.uk/visit/things-to-do/highlights/edward-ii-tomb.php
+https://api.semanticscholar.org/CorpusID:154858717
+https://api.semanticscholar.org/CorpusID:154602148
+https://api.semanticscholar.org/CorpusID:155958161
+https://api.semanticscholar.org/CorpusID:154988120
+https://openlibrary.org/books/OL7348814M
+https://openlibrary.org/books/OL8976202M
+https://openlibrary.org/books/OL17882067M
+https://pubmed.ncbi.nlm.nih.gov/11623897
+https://openlibrary.org/books/OL10852938M
+https://openlibrary.org/books/OL18287761M
+https://openlibrary.org/books/OL1850113M
+https://www.royal.uk/edward-ii
+https://web.archive.org/web/20200325201619/http://www.the-tls.co.uk/tls/reviews/history/article750063.ece
+https://web.archive.org/web/20140306120611/http://www.gloucestercathedral.org.uk/index.php?page=edward-ii-tomb
+https://web.archive.org/web/20190806171417/https://www.gloucestercathedral.org.uk/visit/things-to-do/highlights/edward-ii-tomb.php
+https://openlibrary.org/works/OL6062043A?mode=all
+https://www.npg.org.uk/collections/search/person.php?LinkID=mp01425
+https://id.oclc.org/worldcat/entity/E39PBJppF3R4CqXtcmrqwVG8md
+https://opac.sbn.it/nome/PUVV239439
+https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=jx20090429001&CON_LNG=ENG
+https://datos.bne.es/resource/XX5874958
+https://data.bibliotheken.nl/id/thes/p070464685
+https://catalogue.nlg.gr/cgi-bin/koha/opac-authoritiesdetail.pl?authid=73721
+https://libris.kb.se/qn245vn83x50b4m
+https://dbn.bn.org.pl/descriptor-details/9810626237805606
+https://www.nli.org.il/en/authorities/987007260628805171
+https://opac.kbr.be/LIBRARY/doc/AUTHORITY/14171787
+https://trove.nla.gov.au/people/814178
+https://www.deutsche-biographie.de/118687875.html?language=en
+https://www.deutsche-digitale-bibliothek.de/person/gnd/118687875
+https://collections.tepapa.govt.nz/agent/66151
+https://wikipedialibrary.wmflabs.org/partners/88/
