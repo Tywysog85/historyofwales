@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Cynddelw Brydydd Mawr, his poems in full", "Cynddelw Brydydd Mawr, ei gerddi yn llawn",
+     "Sixteen poems of Cynddelw Brydydd Mawr, the greatest poet of the 1100s, now have pages of their own, each printed whole in Welsh with a long guide: his songs and elegy for Owain Gwynedd, his contest with Seisyll Bryffwrch for the chair of Powys, his poems to Madog ap Maredudd, his war band and his sons, and the maiden song for Efa, Madog’s daughter.",
+     "Mae gan un ar bymtheg o gerddi Cynddelw Brydydd Mawr, bardd mwyaf y 1100au, eu tudalennau eu hunain bellach, pob un yn gyfan yn Gymraeg gydag arweiniad hir: ei ganeuon a’i farwnad i Owain Gwynedd, ei amryson â Seisyll Bryffwrch am gadair Powys, ei gerddi i Fadog ap Maredudd, ei deulu a’i feibion, a’r rieingerdd i Efa, merch Madog.",
+     "text-rhieingerdd-efa.html"),
     ("2026-11-17", "Meilyr Brydydd and Gwalchmai, every poem in full", "Meilyr Brydydd a Gwalchmai, pob cerdd yn llawn",
      "Every poem of the first two Poets of the Princes is now on the site, each printed whole in the Welsh of the Myvyrian Archaiology with a long guide to who it was for and what it says: Meilyr’s song before the battle of Mynydd Carn, and Gwalchmai’s songs to Owain Gwynedd and his sons, to Madog ap Maredudd of Powys, his dream, and his awdl to Efa.",
      "Mae pob cerdd gan ddau gyntaf Beirdd y Tywysogion ar y wefan bellach, pob un yn gyfan yng Nghymraeg y Myvyrian Archaiology gydag arweiniad hir i bwy y canwyd hi a beth mae’n ei ddweud: awdl Meilyr cyn brwydr Mynydd Carn, a chaneuon Gwalchmai i Owain Gwynedd a’i feibion, i Fadog ap Maredudd o Bowys, ei freuddwyd, a’i awdl i Efa.",
