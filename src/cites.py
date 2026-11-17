@@ -1034,6 +1034,8 @@ from copper import CITES as _COPPER  # noqa: E402  (The Copper Kingdom, src/copp
 S.update(_COPPER)
 from copperopolis import CITES as _COPPEROPOLIS  # noqa: E402  (Copperopolis, src/copperopolis.py)
 S.update(_COPPEROPOLIS)
+from longhouse import CITES as _LONGHOUSE  # noqa: E402  (The Welsh longhouse, src/longhouse.py)
+S.update(_LONGHOUSE)
 from ages12 import CITES as _AGES12  # noqa: E402  (the places of the Age of Revival, src/ages12.py)
 S.update(_AGES12)
 from courts import CITES as _COURTS  # noqa: E402  (the courts in 3D, src/courts.py)

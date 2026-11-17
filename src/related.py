@@ -51,6 +51,7 @@ RELATED = {
     "silver-and-lead": ["industry", "slate-roofing-the-world", "merthyr-rising"],
     "copper-kingdom": ["copperopolis", "industry", "silver-and-lead"],
     "copperopolis": ["copper-kingdom", "industry", "protest"],
+    "welsh-longhouse": ["epynt", "tryweryn", "industry"],
     "coal": ["industry", "aberfan", "protest"],
     "firsts": ["industry", "world", "coal"],
     "protest": ["merthyr-rising", "industry", "coal", "tryweryn"],
@@ -82,6 +83,7 @@ SUBJECTS = [  # (key, English, Welsh), in the order the chips show
     ("overseas", "Wales overseas", "Cymru dros y môr"),
     ("industry", "Industry and work", "Diwydiant a gwaith"),
     ("modern", "Protest and modern Wales", "Protest a’r Gymru fodern"),
+    ("buildings", "Houses and buildings", "Tai ac adeiladau"),
 ]
 
 STORY_SUBJECTS = {
@@ -104,6 +106,7 @@ STORY_SUBJECTS = {
     "silver-and-lead": ["industry", "war"],
     "copper-kingdom": ["industry", "britons"],
     "copperopolis": ["industry", "overseas"],
+    "welsh-longhouse": ["buildings"],
     "hen-ogledd": ["arthur", "books"],
     "arthur": ["arthur", "kings"],
     "wilson-blackett": ["arthur"],
