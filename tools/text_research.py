@@ -44,6 +44,8 @@ def wiki(lang, title, n):
 
 def page_text(url, n):
     s = get(url)
+    if url.split("?")[0].endswith(".txt"):  # plain text (archive.org OCR): stray < and > would eat whole pages
+        return s[:n]
     s = re.sub(r"(?is)<(script|style|nav|header|footer|noscript|svg)\b.*?</\1>", " ", s)
     m = re.search(r"(?is)<main\b.*?</main>", s) or re.search(r"(?is)<article\b.*?</article>", s)
     if m:
