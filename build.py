@@ -528,14 +528,14 @@ def footer():
             ("play.html", "All games", "Pob gêm"), ("journey.html", "Your journey", "Eich taith")]
     yr = datetime.date.today().year
     yrs = "2026" if yr <= 2026 else f"2026–{yr}"
-    # The text is shared under Creative Commons BY-NC 4.0 so schools and teachers may reuse it; photos and the 3D dragon keep their own licences.
+    # The text is shared under Creative Commons BY-NC 4.0 so schools and teachers may reuse it; photos keep their own licences.
     cc = '<a rel="license noopener" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">'  # the copy lines below are HTML, not escaped
     copy_en = (f"© {yrs} {COPYRIGHT_OWNER}. The text of this site is shared under a {cc}Creative Commons Attribution-NonCommercial 4.0 licence (CC BY-NC 4.0)</a>: "
                f"you may copy, print and adapt it for any non-commercial use, such as in schools, as long as you credit {COPYRIGHT_OWNER} and link to the page. "
-               "Photographs and the 3D dragon belong to their own creators and are used under their own licences, shown with each one.")
+               "Photographs belong to their own creators and are used under their own licences, shown with each one.")
     copy_cy = (f"© {yrs} {COPYRIGHT_OWNER_CY}. Rhennir testun y wefan hon dan {cc}drwydded Creative Commons Cydnabyddiaeth-AnFasnachol 4.0 (CC BY-NC 4.0)</a>: "
                f"gallwch ei gopïo, ei argraffu a’i addasu at unrhyw ddefnydd anfasnachol, megis mewn ysgolion, cyn belled â’ch bod yn cydnabod {COPYRIGHT_OWNER_CY} ac yn rhoi dolen i’r dudalen. "
-               "Mae’r ffotograffau a’r ddraig 3D yn eiddo i’w crewyr eu hunain ac fe’u defnyddir dan eu trwyddedau eu hunain, a ddangosir gyda phob un.")
+               "Mae’r ffotograffau yn eiddo i’w crewyr eu hunain ac fe’u defnyddir dan eu trwyddedau eu hunain, a ddangosir gyda phob un.")
     return ('<footer class="site-foot"><div class="wrap"><div class="foot-top"><p class="big">Diolch<span>.</span></p>'
             f'<p class="foot-tag">{bi("Thank you for reading. Wales is a small country with a long memory; this site is a way in.", "Diolch am ddarllen. Gwlad fach â chof hir yw Cymru; ffordd i mewn yw’r wefan hon.")}</p>{follow_box("foot")}</div>'
             f'<div class="foot-cols">{eras_col}{col("Explore", "Archwilio", explore)}{col("Read", "Darllen", read)}{col("Play", "Chwarae", play)}</div>'
@@ -4904,7 +4904,7 @@ _MQ_DAFF = ('<svg class="mq-daff" viewBox="0 0 32 32"><path d="M15 31c.6-6 .8-10
             '<path d="M16 26c-3-1-6-3-7-6 3 0 6 2 7 5" fill="#4f9a4a"/>'
             '<g fill="#f6dc6b">' + "".join(f'<ellipse cx="16" cy="6.2" rx="3.3" ry="5.6" transform="rotate({a} 16 12)"/>' for a in range(0, 360, 60)) + '</g>'
             '<circle cx="16" cy="12" r="4.4" fill="#f2a12c"/><circle cx="16" cy="12" r="2.4" fill="#d9771c"/></svg>')
-_MQ_DRAGON = '<img class="mq-drag" src="mq-dragon.webp" width="180" height="70" alt="" decoding="async">'
+_MQ_DRAGON = '<img class="mq-drag" src="mq-dragon.webp?v=2" width="109" height="90" alt="" decoding="async">'
 
 
 def _mq_sep(i):

@@ -1,5 +1,5 @@
 /* Draws still pictures of the 3D dragon (src/static/draig.glb) for the legend pages: a red one and a white one.
-   Bundle with esbuild, open tools/render_dragons.html beside dragon.glb in headless Chromium and screenshot the canvas
+   Bundle with esbuild, open tools/render_dragons.html beside draig.glb in headless Chromium and screenshot the canvas
    with a see-through background. See SKILLS.md, "Dragon pictures for the legend pages". Query: ?white=1&t=0.3&turn=1.0&tilt=0.1&exp=1.9 */
 import { WebGLRenderer, Scene, OrthographicCamera, HemisphereLight, DirectionalLight, AnimationMixer, Vector3, Box3, SRGBColorSpace, ACESFilmicToneMapping, Color } from "three";
 import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";

@@ -250,7 +250,7 @@ def build(today):
 
     out = []
     # the masthead (src/static/email/head.jpg, drawn by tools/email_header.py) and the issue line
-    out.append(f'<tr><td style="padding:0"><a href="{SITE}"><img src="{ASSET}email/head.jpg" width="600" alt="This week in Welsh history · Yr wythnos hon yn hanes Cymru" '
+    out.append(f'<tr><td style="padding:0"><a href="{SITE}"><img src="{ASSET}email/head.jpg?v=2" width="600" alt="This week in Welsh history · Yr wythnos hon yn hanes Cymru" '
                f'style="display:block;width:100%;max-width:600px;height:auto;border:0;{night_style};color:{INK};font:400 28px {SERIF}"></a></td></tr>')
     out.append(f'<tr><td style="padding:0;background-color:{GOLD}" bgcolor="{GOLD}"><table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"><tr>'
                f'<td class="pad" style="padding:11px 28px;font:700 13px/1.3 {MONO};letter-spacing:.05em;color:{NIGHT}">{e(span.upper())} {end.year}</td>'

@@ -184,7 +184,7 @@ html.menu-open { overflow: hidden }
   .marquee .track a:hover, .marquee .track a:focus-visible { background-image: linear-gradient(rgba(250, 244, 230, .08), rgba(250, 244, 230, .08)), var(--mq) }
 }
 .mq-castles { --mq: url(mq/castles.webp) } .mq-kings { --mq: url(mq/kings.webp) } .mq-poets { --mq: url(mq/poets.webp) }
-.mq-saints { --mq: url(mq/saints.webp) } .mq-princes { --mq: url(mq/princes.webp) } .mq-dragons { --mq: url(mq/dragons.webp) }
+.mq-saints { --mq: url(mq/saints.webp) } .mq-princes { --mq: url(mq/princes.webp) } .mq-dragons { --mq: url(mq/dragons.webp?v=2) }
 .mq-coal { --mq: url(mq/coal.webp) } .mq-slate { --mq: url(mq/slate.webp) } .mq-song { --mq: url(mq/song.webp) }
 .mq-language { --mq: url(mq/language.webp) } .mq-rebels { --mq: url(mq/rebels.webp) } .mq-legends { --mq: url(mq/legends.webp) }
 .marquee a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px }
