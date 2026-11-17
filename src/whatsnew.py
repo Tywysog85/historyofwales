@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Copper Kingdom", "Teyrnas y Copr",
+     "A new long read: how Mynydd Parys on Anglesey became the greatest copper mine on earth and Swansea became Copperopolis, from the Bronze Age miners of the Great Orme to the Great Lode of 1768, Twm Chwarae Teg and the copper-bottomed navy, the Parys pennies and the smoke of the Tawe.",
+     "Darlleniad hir newydd: sut y daeth Mynydd Parys ym Môn yn fwynfa gopr fwyaf y ddaear ac Abertawe yn Copperopolis, o fwynwyr Oes yr Efydd ar y Gogarth i Wythïen Fawr 1768, Twm Chwarae Teg a’r llynges â’i gwaelodion copr, ceiniogau Parys a mwg y Tawe.",
+     "story-copper-kingdom.html"),
     ("2026-11-17", "Five more battles, in full", "Pum brwydr arall, yn llawn",
      "Five more battles now have the full story: Mount Badon and Arthur’s twelfth battle, Maes Cogwy and the men of Powys, Mortimer’s Cross and the last words of Owain Tudur, the Welsh heroes of Rorke’s Drift, and Pilckem Ridge, where Hedd Wyn fell before the Black Chair.",
      "Mae’r hanes llawn gan bum brwydr arall bellach: Mynydd Baddon a deuddegfed frwydr Arthur, Maes Cogwy a gwŷr Powys, Croes Mortimer a geiriau olaf Owain Tudur, arwyr Cymreig Rorke’s Drift, a Chefn Pilckem, lle syrthiodd Hedd Wyn cyn y Gadair Ddu.",

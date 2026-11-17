@@ -1,0 +1,116 @@
+"""More fuller place pages of the Age of Revival (src/place_long.py explains the format): the two places on the map
+from The Copper Kingdom long read (src/copper.py), Amlwch Port and the National Waterfront Museum in Swansea. House rules
+(EDITORIAL.md): nothing negative about the figures of Welsh history; Britons and Cymry. Every source in CITES was read
+before it went in; the cu-*, pg-*, tw-*, lp-* and k8-* chips are shared across the site.
+"""
+from person_long_common import src
+
+CITES = {}
+
+LONG = {}
+
+CITES["cu-graces-parys"] = src("Grace’s Guide", "Grace’s Guide", "Parys Mine Co",
+                               "Grace’s Guide to British Industrial History", "Grace’s Guide to British Industrial History",
+                               "1769: Thomas Williams retained by the Lewis and Hughes families against Sir Nicholas Bayly; 1778: Williams the active partner of the new Parys Mine Company, which set up warehouses, offices, roasting kilns, lime kilns and smelters on the mountain or at Amlwch Port; by 1785 Williams also controlled the Mona mine, and a new pier and quay were built at the port; by 1786 the Parys mine had 31 furnaces; 1811: both mines pass to Lord Uxbridge; 1813: the Ravenhead works in Lancashire closes and smelting starts again at Amlwch; 1899: the Mona and Parys mines join as Mona and Parys Mines Ltd.",
+                               "1769: teuluoedd Lewis a Hughes yn cyflogi Thomas Williams yn erbyn Syr Nicholas Bayly; 1778: Williams yn bartner gweithredol Cwmni Mwynfa Parys newydd, a gododd stordai, swyddfeydd, odynau rhostio, odynau calch a ffwrneisi toddi ar y mynydd neu ym Mhorth Amlwch; erbyn 1785 roedd Williams hefyd yn rheoli mwynfa Mona, a chodwyd pier a cheiau newydd yn y porthladd; erbyn 1786 roedd gan fwynfa Parys 31 o ffwrneisi; 1811: y ddwy fwynfa’n mynd i’r Arglwydd Uxbridge; 1813: gwaith Ravenhead yn Swydd Gaerhirfryn yn cau a thoddi’n ailddechrau yn Amlwch; 1899: mwynfeydd Mona a Pharys yn uno fel Mona and Parys Mines Ltd.",
+                               url="https://www.gracesguide.co.uk/Parys_Mine_Co")
+
+LONG["amlwch-port"] = dict(
+    en=[
+        "Porth Amlwch, Amlwch Port, is the little harbour on the north coast of Ynys Môn from which the copper of Mynydd Parys sailed out to the world. The town is named after it: am, about, and llwch, an old word for an inlet or creek.[[cite:pg-amlwch-wiki,tw-amlwch-wiki]]",
+        "|| A new pier | 1782[[cite:cu-parys-wiki]]",
+        "|| Harbour enlarged by Act of Parliament | 1793[[cite:cu-parys-wiki]]",
+        "|| Smelting begins again at the port | 1813[[cite:cu-graces-parys]]",
+        "|| The railway arrives | 1864[[cite:pg-amlwch-wiki]]",
+        "## A creek in the rock",
+        "Before 1768 the inlet was a narrow creek cut into the rocks of the north coast. Then, on 2 March of that year, the miners of Mynydd Parys, a short way to the south, struck the Great Lode only seven feet down, and the creek became the doorway of the greatest copper mines in Europe.[[cite:cu-parys-wiki,rv-parys-wiki]]",
+        "## The ore ships",
+        "The ore was broken by hand on the mountain by the Copr Ladis, and the best of it was carried down to the harbour and shipped to Swansea or to Lancashire to be smelted, close to the coal that the furnaces needed.[[cite:lp-parys-cy,lp-parys-wiki,cu-lsv-wiki]]",
+        "Thomas Williams’s Parys Mine Company set up warehouses, offices, roasting kilns, lime kilns and smelters on the mountain and at the port. A pier was built in 1782, and by the time Williams also controlled the neighbouring Mona mine, in 1785, the port had a new pier and quay.[[cite:cu-graces-parys,cu-parys-wiki]]",
+        "In 1793 an Act of Parliament allowed the harbour to be enlarged for the ore ships. The work gave the town the long quays that still line the narrow inlet today.[[cite:cu-parys-wiki,pg-amlwch-wiki]]",
+        "## The second town of Wales",
+        "The copper brought people in thousands. By the end of the eighteenth century about ten thousand people lived in Amlwch, which made it, for a time, the second largest town in Wales after Merthyr Tudful.[[cite:tw-amlwch-wiki,pg-amlwch-wiki]]",
+        "The company paid many of its workers in its own coins, the Parys pennies and halfpennies, struck from 1787 to 1793 with the head of a druid, at a time when small change was scarce across Britain.[[cite:cu-parys-wiki]]",
+        "In 1811 both mines passed to Lord Uxbridge, and in 1813, when the company’s works at Ravenhead in Lancashire closed, smelting started again at Amlwch itself.[[cite:cu-graces-parys]]",
+        "## Ships built at Amlwch",
+        "As the copper began to fail in the middle of the nineteenth century, the port found a new trade. From the 1820s shipbuilding grew in the narrow harbour and around the coast of Amlwch Port, and many local people worked at building and repairing ships.[[cite:pg-amlwch-wiki,tw-amlwch-wiki]]",
+        "The railway reached the town in 1864, and in time it took over much of the work that the ships had done. In 1953 the Octel company began to take bromine from sea water at a plant just west of the port, which worked until 2004.[[cite:pg-amlwch-wiki,tw-amlwch-wiki]]",
+        "## The port today",
+        "The restored harbour is a quiet place now, with the Anglesey Coastal Path running past its quays, and a watch tower that holds an exhibition by Geo Môn, the island’s geopark.[[cite:pg-amlwch-wiki]]",
+        "For more than ten years the Copper Kingdom museum filled the old Copper Bin and Sail Loft beside the harbour. It closed in late 2022, after the pandemic and problems with the old buildings, and the trust that ran it is planning a new visitor and learning centre on Mynydd Parys itself.[[cite:cu-copperkingdom]]",
+        "## Visiting",
+        "Walk the quays and the pier at the harbour mouth, then drive or walk the short way south to Mynydd Parys, where a waymarked trail leads round the great red and purple pit of the old mine, with views back down to Amlwch Port.[[cite:lp-parys-wiki,cu-copperkingdom]]",
+    ],
+    cy=[
+        "Porth Amlwch yw’r harbwr bach ar arfordir gogleddol Ynys Môn yr hwyliodd copr Mynydd Parys ohono i’r byd. Ohono y cafodd y dref ei henw: am, a llwch, hen air am gilfach neu gulfor.[[cite:pg-amlwch-wiki,tw-amlwch-wiki]]",
+        "|| Pier newydd | 1782[[cite:cu-parys-wiki]]",
+        "|| Helaethu’r harbwr drwy Ddeddf Seneddol | 1793[[cite:cu-parys-wiki]]",
+        "|| Toddi’n ailddechrau yn y porthladd | 1813[[cite:cu-graces-parys]]",
+        "|| Y rheilffordd yn cyrraedd | 1864[[cite:pg-amlwch-wiki]]",
+        "## Cilfach yn y graig",
+        "Cyn 1768 cilfach gul wedi’i thorri i greigiau’r arfordir gogleddol oedd hi. Yna, ar 2 Mawrth y flwyddyn honno, trawodd mwynwyr Mynydd Parys, ychydig i’r de, ar y Wythïen Fawr ddim ond saith troedfedd i lawr, a daeth y gilfach yn ddrws i fwynfeydd copr mwyaf Ewrop.[[cite:cu-parys-wiki,rv-parys-wiki]]",
+        "## Llongau’r mwyn",
+        "Malwyd y mwyn â llaw ar y mynydd gan y Copr Ladis, a chariwyd y gorau ohono i lawr i’r harbwr a’i anfon i Abertawe neu i Swydd Gaerhirfryn i’w doddi, yn agos at y glo yr oedd ei angen ar y ffwrneisi.[[cite:lp-parys-cy,lp-parys-wiki,cu-lsv-wiki]]",
+        "Cododd Cwmni Mwynfa Parys Thomas Williams stordai, swyddfeydd, odynau rhostio, odynau calch a ffwrneisi toddi ar y mynydd ac yn y porthladd. Codwyd pier yn 1782, ac erbyn i Williams gael rheolaeth hefyd ar fwynfa Mona drws nesaf, yn 1785, roedd gan y porthladd bier a chei newydd.[[cite:cu-graces-parys,cu-parys-wiki]]",
+        "Yn 1793 caniataodd Deddf Seneddol i’r harbwr gael ei helaethu ar gyfer llongau’r mwyn. Rhoddodd y gwaith hwnnw i’r dref y ceiau hir sy’n dal i ymestyn ar hyd y gilfach gul heddiw.[[cite:cu-parys-wiki,pg-amlwch-wiki]]",
+        "## Ail dref Cymru",
+        "Daeth y copr â phobl yn eu miloedd. Erbyn diwedd y ddeunawfed ganrif roedd tua deng mil o bobl yn byw yn Amlwch, ac am gyfnod hi oedd y dref ail fwyaf yng Nghymru ar ôl Merthyr Tudful.[[cite:tw-amlwch-wiki,pg-amlwch-wiki]]",
+        "Talai’r cwmni lawer o’i weithwyr â’i ddarnau arian ei hun, ceiniogau a dimeiau Parys, a fathwyd o 1787 hyd 1793 â phen derwydd arnynt, pan oedd newid mân yn brin drwy Brydain.[[cite:cu-parys-wiki]]",
+        "Yn 1811 aeth y ddwy fwynfa i’r Arglwydd Uxbridge, ac yn 1813, pan gaeodd gwaith y cwmni yn Ravenhead yn Swydd Gaerhirfryn, ailddechreuodd toddi yn Amlwch ei hun.[[cite:cu-graces-parys]]",
+        "## Llongau a adeiladwyd yn Amlwch",
+        "Wrth i’r copr ddechrau pallu yng nghanol y bedwaredd ganrif ar bymtheg, cafodd y porthladd fasnach newydd. O’r 1820au tyfodd adeiladu llongau yn yr harbwr cul ac o gwmpas arfordir Porth Amlwch, a bu llawer o bobl leol yn adeiladu ac yn trwsio llongau.[[cite:pg-amlwch-wiki,tw-amlwch-wiki]]",
+        "Cyrhaeddodd y rheilffordd y dref yn 1864, ac ymhen amser cymerodd hi lawer o’r gwaith a wnâi’r llongau. Yn 1953 dechreuodd cwmni Octel dynnu bromin o ddŵr y môr mewn gwaith ychydig i’r gorllewin o’r porthladd, a fu’n gweithio hyd 2004.[[cite:pg-amlwch-wiki,tw-amlwch-wiki]]",
+        "## Y porthladd heddiw",
+        "Lle tawel yw’r harbwr adferedig erbyn hyn, â Llwybr Arfordir Môn yn mynd heibio i’w geiau, a thŵr gwylio sy’n cadw arddangosfa gan Geo Môn, geoparc yr ynys.[[cite:pg-amlwch-wiki]]",
+        "Am fwy na deng mlynedd roedd amgueddfa Teyrnas y Copr yn yr hen Fin Copr a’r Llofft Hwyliau wrth yr harbwr. Caeodd ddiwedd 2022, wedi’r pandemig a phroblemau gyda’r hen adeiladau, ac mae’r ymddiriedolaeth a’i rhedai’n cynllunio canolfan ymwelwyr a dysgu newydd ar Fynydd Parys ei hun.[[cite:cu-copperkingdom]]",
+        "## Ymweld",
+        "Cerddwch y ceiau a’r pier wrth geg yr harbwr, yna ewch y ffordd fer tua’r de i Fynydd Parys, lle mae llwybr wedi’i arwyddo yn arwain o gwmpas pwll mawr coch a phorffor yr hen fwynfa, â golygfeydd yn ôl i lawr at Borth Amlwch.[[cite:lp-parys-wiki,cu-copperkingdom]]",
+    ],
+)
+
+LONG["waterfront-museum"] = dict(
+    en=[
+        "The National Waterfront Museum stands on the old docks of Swansea, at the mouth of the River Tawe, the river that made the town the copper capital of the world. It tells the story of industry and invention in Wales, and it is free to visit.[[cite:cu-waterfront-wiki,cu-waterfront]]",
+        "|| Opened | October 2005[[cite:cu-waterfront-wiki]]",
+        "|| Part of | Amgueddfa Cymru – Museum Wales[[cite:cu-waterfront-wiki]]",
+        "|| Cost | £33.5 million, £11 million of it from the Heritage Lottery Fund[[cite:cu-waterfront-wiki]]",
+        "|| Address | Oystermouth Road, Maritime Quarter, Swansea SA1 3RD[[cite:cu-waterfront]]",
+        "## Copperopolis on the doorstep",
+        "The museum looks out on the waters that once carried the copper trade. The first copper smelter in the valley was built at Landore in 1717, and by 1800 nine smelters were at work along the Tawe, so that Swansea became known as Copperopolis.[[cite:cu-lsv-wiki]]",
+        "By 1860 the Lower Swansea Valley smelted two-thirds of all the copper ore brought into Britain. The Swansea copper barques sailed out laden with Welsh coal, round Cape Horn to Chile, and came home with ore for the furnaces; the last of them came in from Chile in 1902.[[cite:cu-lsv-wiki,cu-capehorners]]",
+        "## A warehouse and a glass hall",
+        "The building is two buildings in one. A new hall of slate and glass is joined to an old dock warehouse, listed Grade II, which was once the Swansea Industrial and Maritime Museum.[[cite:cu-waterfront-wiki]]",
+        "The building was designed by the architects Wilkinson Eyre, chosen in a competition run by the Royal Institute of British Architects, and its galleries by Land Design Studio. It cost £33.5 million, with money from the Welsh Development Agency and £11 million from the Heritage Lottery Fund, and opened in October 2005.[[cite:cu-waterfront-wiki]]",
+        "## What you will find",
+        "The galleries tell how Wales took part in the Industrial Revolution and how its people kept on inventing, with the real machines and objects of the past set beside touchscreens and films. It was one of the first museums in Britain to give its displays voices in several languages and British Sign Language on all its interactive screens.[[cite:cu-waterfront-wiki]]",
+        "Among its treasures is a full-size working copy of Richard Trevithick’s Penydarren locomotive, which on 21 February 1804 made the first railway journey by a steam locomotive, at Merthyr Tudful. The copy was made in 1981, and several times a year it runs on forty metres of track outside the museum.[[cite:k8-trevithick-wiki]]",
+        "The museum now calls itself Wales’s living museum of the sea, and its exhibition Tides of Treasure runs from June 2026 to June 2027.[[cite:cu-waterfront]]",
+        "## A road on the copper trail",
+        "The museum is part of the European Route of Industrial Heritage, as an anchor point, one of the great sites that tell the story of industry across Europe. Mynydd Parys on Anglesey, whose ore was shipped to Swansea, is an anchor point on the same route.[[cite:cu-waterfront-wiki,lp-parys-wiki,lp-parys-cy]]",
+        "A short way up the river stand the Hafod-Morfa copperworks, where the Vivians smelted copper from 1810 to 1924, with their engine houses and the remains of the rolling mill, so a day in Swansea can follow the copper from the docks to the furnaces.[[cite:in-hafod-wiki,vsb-hafod]]",
+        "## Visiting",
+        "The museum is on Oystermouth Road in the Maritime Quarter of Swansea. Entry is free, and it is open from 10am to 4pm.[[cite:cu-waterfront]]",
+    ],
+    cy=[
+        "Saif Amgueddfa Genedlaethol y Glannau ar hen ddociau Abertawe, wrth geg afon Tawe, yr afon a wnaeth y dref yn brifddinas gopr y byd. Mae’n adrodd hanes diwydiant a dyfeisgarwch yng Nghymru, ac mae am ddim i ymweld â hi.[[cite:cu-waterfront-wiki,cu-waterfront]]",
+        "|| Agorwyd | Hydref 2005[[cite:cu-waterfront-wiki]]",
+        "|| Rhan o | Amgueddfa Cymru[[cite:cu-waterfront-wiki]]",
+        "|| Cost | £33.5 miliwn, £11 miliwn ohono gan Gronfa Dreftadaeth y Loteri[[cite:cu-waterfront-wiki]]",
+        "|| Cyfeiriad | Heol Ystumllwynarth, y Cwarter Morol, Abertawe SA1 3RD[[cite:cu-waterfront]]",
+        "## Copperopolis ar y trothwy",
+        "Mae’r amgueddfa’n edrych allan ar y dyfroedd a gariai fasnach y copr gynt. Codwyd y ffwrnais gopr gyntaf yn y cwm yng Nglandŵr yn 1717, ac erbyn 1800 roedd naw gwaith toddi copr wrthi ar hyd y Tawe, fel y daeth Abertawe’n adnabyddus fel Copperopolis.[[cite:cu-lsv-wiki]]",
+        "Erbyn 1860 roedd Cwm Tawe Isaf yn toddi dwy ran o dair o’r holl fwyn copr a ddeuai i Brydain. Hwyliai barciau copr Abertawe allan yn llawn glo Cymreig, o gwmpas yr Horn i Chile, a dod adref â mwyn i’r ffwrneisi; daeth yr olaf ohonynt i mewn o Chile yn 1902.[[cite:cu-lsv-wiki,cu-capehorners]]",
+        "## Warws a neuadd wydr",
+        "Dau adeilad mewn un yw’r adeilad. Mae neuadd newydd o lechi a gwydr ynghlwm wrth hen warws doc, rhestredig Gradd II, a fu unwaith yn Amgueddfa Ddiwydiannol a Morol Abertawe.[[cite:cu-waterfront-wiki]]",
+        "Cynlluniwyd yr adeilad gan y penseiri Wilkinson Eyre, a ddewiswyd mewn cystadleuaeth a drefnwyd gan Sefydliad Brenhinol Penseiri Prydain, a’i orielau gan Land Design Studio. Costiodd £33.5 miliwn, ag arian gan Awdurdod Datblygu Cymru ac £11 miliwn gan Gronfa Dreftadaeth y Loteri, ac fe’i hagorwyd ym mis Hydref 2005.[[cite:cu-waterfront-wiki]]",
+        "## Beth a welwch chi",
+        "Mae’r orielau’n adrodd sut y cymerodd Cymru ran yn y Chwyldro Diwydiannol a sut y daliodd ei phobl ati i ddyfeisio, â pheiriannau a gwrthrychau go iawn y gorffennol wrth ochr sgriniau cyffwrdd a ffilmiau. Roedd ymhlith yr amgueddfeydd cyntaf ym Mhrydain i roi lleisiau mewn sawl iaith i’w harddangosfeydd ac Iaith Arwyddion Prydain ar ei holl sgriniau rhyngweithiol.[[cite:cu-waterfront-wiki]]",
+        "Ymhlith ei thrysorau mae copi gweithredol maint llawn o locomotif Pen-y-darren Richard Trevithick, a wnaeth ar 21 Chwefror 1804 y daith gyntaf ar reilffordd gan locomotif stêm, ym Merthyr Tudful. Gwnaed y copi yn 1981, a sawl gwaith y flwyddyn mae’n rhedeg ar ddeugain metr o drac y tu allan i’r amgueddfa.[[cite:k8-trevithick-wiki]]",
+        "Mae’r amgueddfa’n galw ei hun bellach yn amgueddfa fyw’r môr yng Nghymru, ac mae ei harddangosfa Tides of Treasure ar agor o fis Mehefin 2026 hyd fis Mehefin 2027.[[cite:cu-waterfront]]",
+        "## Ffordd ar lwybr y copr",
+        "Mae’r amgueddfa’n rhan o Lwybr Treftadaeth Ddiwydiannol Ewrop, fel pwynt angori, un o’r safleoedd mawr sy’n adrodd hanes diwydiant ar draws Ewrop. Mae Mynydd Parys ym Môn, yr anfonwyd ei fwyn i Abertawe, yn bwynt angori ar yr un llwybr.[[cite:cu-waterfront-wiki,lp-parys-wiki,lp-parys-cy]]",
+        "Ychydig i fyny’r afon saif gwaith copr yr Hafod-Morfa, lle bu’r Vivianiaid yn toddi copr o 1810 hyd 1924, â’i dai injan ac olion y felin rolio, fel y gall diwrnod yn Abertawe ddilyn y copr o’r dociau i’r ffwrneisi.[[cite:in-hafod-wiki,vsb-hafod]]",
+        "## Ymweld",
+        "Mae’r amgueddfa ar Heol Ystumllwynarth yng Nghwarter Morol Abertawe. Mae mynediad am ddim, ac mae ar agor o 10am hyd 4pm.[[cite:cu-waterfront]]",
+    ],
+)

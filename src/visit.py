@@ -223,6 +223,8 @@ VISIT = {
     "ybala": V("town", "", "", "open"),
     "parys": V("land", "", "", "open", note=("Waymarked trails cross the copper mountain: keep to the paths.", "Mae llwybrau ag arwyddion yn croesi’r mynydd copr: cadwch at y llwybrau.")),
     "hafod": V("town", "", "", "open", note=("Paths run among the ruins of the copperworks by the river Tawe.", "Mae llwybrau’n rhedeg ymysg adfeilion y gwaith copr ger afon Tawe.")),
+    "amlwch-port": V("town", "", "LL68 9DB", "open", note=("The harbour, its quays and the old copper bins are open to walk round; the Copper Kingdom museum here closed in 2022, and a new centre is planned on Mynydd Parys.", "Mae’r harbwr, ei geiau a’r hen finiau copr yn agored i gerdded o’u cwmpas; caeodd amgueddfa Teyrnas y Copr yma yn 2022, ac mae canolfan newydd yn cael ei chynllunio ar Fynydd Parys.")),
+    "waterfront-museum": V("amg", "https://museum.wales/swansea/", "SA1 3RD", "free"),
     "westgate": V("town", "", "", "open"),
     "tonypandy": V("town", "", "", "open"),
     "senghennydd": V("town", "", "", "open", note=("The Welsh National Mining Memorial stands in the village.", "Saif Cofeb Genedlaethol Glowyr Cymru yn y pentref.")),

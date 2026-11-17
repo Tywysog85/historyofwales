@@ -1030,6 +1030,8 @@ from slate import CITES as _SLATE  # noqa: E402  (How Welsh Slate Roofed the Wor
 S.update(_SLATE)
 from silver import CITES as _SILVER  # noqa: E402  (Silver in the hills, src/silver.py)
 S.update(_SILVER)
+from copper import CITES as _COPPER  # noqa: E402  (The Copper Kingdom, src/copper.py)
+S.update(_COPPER)
 from ages12 import CITES as _AGES12  # noqa: E402  (the places of the Age of Revival, src/ages12.py)
 S.update(_AGES12)
 from courts import CITES as _COURTS  # noqa: E402  (the courts in 3D, src/courts.py)

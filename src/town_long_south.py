@@ -373,7 +373,7 @@ LONG = {
 }
 
 PEOPLE = {
-    "town-swansea": ["llywelyn-fawr"],
+    "town-swansea": ["llywelyn-fawr", "john-henry-vivian"],
     "town-rhossili": ["edgar-evans"],
     "town-loughor": ["evan-roberts"],
     "town-neath": ["alfred-russel-wallace"],

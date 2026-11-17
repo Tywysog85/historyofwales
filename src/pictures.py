@@ -699,3 +699,8 @@ EXTRA["Martianus Capella, Cosmography.jpg"] = ("Biblioteca Medicea Laurenziana, 
 import silver as _SILV
 EXTRA[_SILV.TOP] = _SILV.TOP_CREDIT
 PAGE["story-silver-and-lead.html"] = "c:" + _SILV.TOP + "@50% 50%"
+
+# The Copper Kingdom (src/copper.py): the great pit of the Parys mine about 1790, after Julius Caesar Ibbetson
+import copper as _COPP
+EXTRA[_COPP.TOP] = _COPP.TOP_CREDIT
+PAGE["story-copper-kingdom.html"] = "c:" + _COPP.TOP + "@50% 50%"
