@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Age of Saints, in full", "Oes y Seintiau, yn llawn",
+     "All eighty-five people of the Age of Saints now have three-minute pages: saints such as Padarn, Cadog, Beuno, Melangell, Deiniol and Tudno, kings such as Cadwaladr, Rhydderch Hael and Cynan Garwyn, and the people of Arthur’s court, Eigr, Gwenhwyfar, Olwen, Mabon, Geraint and Enid. There is more on Tintagel, Caerwent, Lochmaben, the drowned forest at Borth and the bells of Aberdyfi.",
+     "Mae gan bob un o’r pump a phedwar ugain o bobl Oes y Seintiau dudalennau tri munud bellach: seintiau fel Padarn, Cadog, Beuno, Melangell, Deiniol a Thudno, brenhinoedd fel Cadwaladr, Rhydderch Hael a Chynan Garwyn, a phobl llys Arthur, Eigr, Gwenhwyfar, Olwen, Mabon, Geraint ac Enid. Mae rhagor am Dintagel, Caer-went, Lochmaben, y goedwig foddedig yn y Borth a chlychau Aberdyfi.",
+     "person-cadwaladr.html"),
     ("2026-11-17", "The first Britons and the Roman age, in full", "Y Brythoniaid cyntaf a’r oes Rufeinig, yn llawn",
      "Twenty-five people from the age of the Britons and the Roman age now have three-minute pages: Caswallon who stood against Caesar, Beli Mawr, Lludd and Llefelys, Arawn and Pwyll, Teyrnon and the foal, Matholwch, Efnysien, Math, Arianrhod, Blodeuwedd and Gronw Pebr, Cynfelyn, Caradog and his speech in Rome, Buddug, Julius and Aaron of Caerleon, Pelagius, Coel Hen and Elen of the Hosts.",
      "Mae gan bump ar hugain o bobl o oes y Brythoniaid a’r oes Rufeinig dudalennau tri munud bellach: Caswallon a safodd yn erbyn Cesar, Beli Mawr, Lludd a Llefelys, Arawn a Phwyll, Teyrnon a’r ebol, Matholwch, Efnysien, Math, Arianrhod, Blodeuwedd a Gronw Pebr, Cynfelyn, Caradog a’i araith yn Rhufain, Buddug, Iŵl ac Aaron o Gaerllion, Pelagius, Coel Hen ac Elen Luyddog.",
