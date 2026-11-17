@@ -1,24 +1,48 @@
 {
- "branch": "claude/project-thread-0q2gx5",
- "out": "_research/text/gog2",
- "items": [
-  {
-   "key": "ed-anwyl2",
-   "raw": [
-    "https://archive.org/download/poetryofgogynfei00jone/poetryofgogynfei00jone_djvu.txt"
-   ]
-  },
-  {
-   "key": "ed-myv1870",
-   "raw": [
-    "https://archive.org/download/myvyrianarchaiol00joneuoft/myvyrianarchaiol00joneuoft_djvu.txt"
-   ]
-  },
-  {
-   "key": "ed-myv1870b",
-   "raw": [
-    "https://archive.org/download/myvyrianarchaiol00jone/myvyrianarchaiol00jone_djvu.txt"
-   ]
-  }
- ]
+  "branch": "",
+  "out": "_research/text/ed",
+  "items": [
+    {
+      "key": "ed-fourancientbooks01skenuoft",
+      "raw": [
+        "https://archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-fourancientbooks02skenuoft",
+      "raw": [
+        "https://archive.org/download/fourancientbooks02skenuoft/fourancientbooks02skenuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-facsimiletextofb00evanuoft",
+      "raw": [
+        "https://archive.org/download/facsimiletextofb00evanuoft/facsimiletextofb00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-cu31924068919541",
+      "raw": [
+        "https://archive.org/download/cu31924068919541/cu31924068919541_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-blackbookofcarma00evanuoft",
+      "raw": [
+        "https://archive.org/download/blackbookofcarma00evanuoft/blackbookofcarma00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-poetryinredbooko00evanuoft",
+      "raw": [
+        "https://archive.org/download/poetryinredbooko00evanuoft/poetryinredbooko00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-poetryofgogynfei00anwyuoft",
+      "raw": [
+        "https://archive.org/download/poetryofgogynfei00anwyuoft/poetryofgogynfei00anwyuoft_djvu.txt"
+      ]
+    }
+  ]
 }

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Meilyr Brydydd and Gwalchmai, every poem in full", "Meilyr Brydydd a Gwalchmai, pob cerdd yn llawn",
+     "Every poem of the first two Poets of the Princes is now on the site, each printed whole in the Welsh of the Myvyrian Archaiology with a long guide to who it was for and what it says: Meilyr’s song before the battle of Mynydd Carn, and Gwalchmai’s songs to Owain Gwynedd and his sons, to Madog ap Maredudd of Powys, his dream, and his awdl to Efa.",
+     "Mae pob cerdd gan ddau gyntaf Beirdd y Tywysogion ar y wefan bellach, pob un yn gyfan yng Nghymraeg y Myvyrian Archaiology gydag arweiniad hir i bwy y canwyd hi a beth mae’n ei ddweud: awdl Meilyr cyn brwydr Mynydd Carn, a chaneuon Gwalchmai i Owain Gwynedd a’i feibion, i Fadog ap Maredudd o Bowys, ei freuddwyd, a’i awdl i Efa.",
+     "text-gwalchmai-tal-moelfre.html"),
     ("2026-11-17", "The poems of the Red Book of Hergest, in full", "Cerddi Llyfr Coch Hergest, yn llawn",
      "Eleven more poems of the Red Book of Hergest now have pages of their own, each printed in full in the Welsh of the manuscript beside the English translation D. Silvan Evans made in 1868: the nature poems of wise sayings, from the first day of winter to the bright ash-tops, the poems of prophecy, from the fleet of Môn to the White Mount thrown open, and the Gosymddaith of Llefoed Wynebglawr, a bard’s provisions for the road through life.",
      "Mae gan un ar ddeg yn rhagor o gerddi Llyfr Coch Hergest eu tudalennau eu hunain bellach, pob un wedi’i hargraffu’n llawn yng Nghymraeg y llawysgrif wrth ochr y cyfieithiad Saesneg a wnaeth D. Silvan Evans yn 1868: y cerddi natur a’u dywediadau doeth, o galan gaeaf i orwyn blaen onn, y cerddi darogan, o lynges Môn i agor y Gwynfryn, a Gosymddaith Llefoed Wynebglawr, lluniaeth y bardd ar ffordd bywyd.",
