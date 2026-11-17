@@ -1,0 +1,7 @@
+=== RAW: https://www.gutenberg.org/files/1148/1148-0.txt FAILED HTTP Error 503: Service Unavailable
+
+=== RAW: https://gutenberg.pglaf.org/1/1/4/1148/1148.txt FAILED HTTP Error 404: Not Found
+
+=== RAW: https://archive.org/advancedsearch.php?q=title%3A%28itinerary+through+wales%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json saved
+
+=== RAW: https://archive.org/advancedsearch.php?q=title%3A%28historical+works+of+giraldus%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json saved
