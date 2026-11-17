@@ -2427,7 +2427,7 @@ def cynghanedd_box():
 
 def literature_page():
     jump = ('<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#{a["id"]}">{bi(a["en"], a["cy"])}</a>' for a in LT.AGES)
-            + f'<a class="chip" href="texts.html#later-tales">{bi("Stories written down later", "Straeon a ysgrifennwyd yn ddiweddarach")}</a></nav>')
+            + '</nav>')
     ages = ""
     for a in LT.AGES:
         people = "".join(lit_person_chip(s) for s in a["people"])
@@ -2620,8 +2620,8 @@ def texts_page():
                 "Yn is i lawr, enwir pob cerdd unigol yn Llyfr Aneirin, Llyfr Taliesin, Llyfr Du Caerfyrddin a Llyfr Coch Hergest fesul un, yn y drefn y mae’r golygiadau modern yn eu hargraffu, gyda phob testun arall yn y Llyfr Coch."]
     main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 600–1600", "tua 600–1600",
                  "The old Welsh texts", "Yr hen destunau Cymraeg",
-                 "Early Welsh poems, tales, chronicles, laws and letters, each with a page: from the Juvencus englynion and the Gododdin to the chronicles of the Tudor age, with the stories written down later in a section of their own.",
-                 "Cerddi, chwedlau, croniclau, cyfreithiau a llythyrau Cymraeg cynnar, pob un â thudalen: o englynion y Juvencus a’r Gododdin i groniclau oes y Tuduriaid, gyda’r straeon a ysgrifennwyd yn ddiweddarach mewn adran eu hunain.", art="book", extra=jump)
+                 "Early Welsh poems, tales, chronicles, laws and letters, each with a page: from the Juvencus englynion and the Gododdin to the chronicles of the Tudor age, with the stories written down after 1600 in a section of their own.",
+                 "Cerddi, chwedlau, croniclau, cyfreithiau a llythyrau Cymraeg cynnar, pob un â thudalen: o englynion y Juvencus a’r Gododdin i groniclau oes y Tuduriaid, gyda’r straeon a ysgrifennwyd ar ôl 1600 mewn adran eu hunain.", art="book", extra=jump)
             + section(paras(intro_en, intro_cy) + stats
                       + f'<p class="l-links"><a class="btn solid" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a> '
                       + f'<a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a> '
