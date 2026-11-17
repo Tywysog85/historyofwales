@@ -1,0 +1,139 @@
+=== SOURCE: https://web.archive.org/web/20070926212224/http://www.cardiff.ac.uk/about/milestones/index.html
+TITLE: Milestones
+Milestones
+68 captures
+13 Aug 2004 - 27 Sep 2026
+Aug
+SEP
+Oct
+26
+2006
+2007
+2008
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20070926212224/http://www.cardiff.ac.uk/about/milestones/index.html
+Skip to content Skip to navigation menu
+Milestones
+The foundation of the University College in Cardiff 1883 prompted a public holiday during which the church bells rang all day, such were the high hopes and expectations that the University generated.
+The journey from the 19th to the 21st century has seen Cardiff transformed from what was once a small provincial university into what is today acknowledged as one of Britain's leading teaching and research universities, and one which is held in high esteem both nationally and internationally.
+During this period there have been huge visible changes, most obviously in the university estate. From humble beginnings in a dilapidated former hospital the University today benefits from a combination of impressive Portland-stone and modern state-of-the-art buildings, mainly located in the elegant civic centre. As the status and reputation of the University has grown, so too have the numbers of students and staff, who are now drawn to Cardiff not just from throughout Britain, but from throughout the world.
+Forerunners
+Cardiff's history, like most of the United Kingdom's large civic universities, has been shaped by the traditions of several institutions.
+The Cardiff Arts and Science Classes began in 1866, developing into the Cardiff Technical College, the Welsh College of Advanced Technology and the University of Wales Institute of Science and Technology (UWIST) and merging with the University in 1988.
+The University College of South Wales and Monmouthshire was founded in 1883, changing its name to University College Cardiff in 1972. It became the University of Wales College of Cardiff upon merger with UWIST in 1988, then University of Wales, Cardiff - but largely being known as Cardiff University, its public name, which became its formal title in 2004.
+The University of Wales College of Medicine, has an equally rich and impressive history, being established as the Welsh National School of Medicine in 1931. It has a long tradition of partnership with Cardiff University leading to the merging of activities in 2004.
+See Also
+Milestones in Welsh Medicine
+About The University University Profile
+Vision and Mission
+Facts and Figures
+Photos & Views
+Cardiff: A Capital City
+Teaching
+Research
+Partnerships
+Milestones Foundation
+Royal visits
+Merger
+Governance and administration
+Who's Who
+Annual Review 2006
+Community & Collaboration
+The Vice-Chancellor's Office
+EXPLORE CARDIFF UNIVERSITY
+HOME
+ABOUT
+EDUCATION
+RESEARCH
+NEWS
+EVENTS
+A-Z
+Back to top
+© Cardiff University 2007
+Accessibility
+Help
+Feedback
+Privacy Policy
+Terms of Use
+A-Z
+
+=== SOURCE: https://statswales.gov.wales/Catalogue/Population-and-Migration/Population/Estimates/Local-Authority/populationestimates-by-localauthority-year
+TITLE: Population estimates by local authority, year, sex and age | StatsWales
+(opened as https://stats.gov.wales/en-GB/82d9faea-b515-41cd-aedb-8f4594f66ce5)
+This dataset can be found in:
+Population estimates by local authority, year, sex and age
+Contents
+View data
+Download data
+Dataset history
+About this dataset
+See what variables and values are shown in your table Variable Visibility Selected values Action
+Year Shown in table All 35 values Change values
+Age Shown in table All 103 values Change values
+Sex Shown in table All 3 values Change values
+Area Shown in table All 37 values Change values
+Data description Shown in table Population Value cannot be changed
+Change the variables shown in the table
+Table
+Link copied to your clipboard
+Copy link to this table Download this table
+Data values Data description Year Age Sex Area
+3,175,181 Population Mid-year 2025 All Ages Persons Wales
+68,607 Population Mid-year 2025 All Ages Persons Isle of Anglesey
+120,295 Population Mid-year 2025 All Ages Persons Gwynedd
+114,421 Population Mid-year 2025 All Ages Persons Conwy
+98,247 Population Mid-year 2025 All Ages Persons Denbighshire
+155,954 Population Mid-year 2025 All Ages Persons Flintshire
+137,977 Population Mid-year 2025 All Ages Persons Wrexham
+134,843 Population Mid-year 2025 All Ages Persons Powys
+72,696 Population Mid-year 2025 All Ages Persons Ceredigion
+125,849 Population Mid-year 2025 All Ages Persons Pembrokeshire
+190,037 Population Mid-year 2025 All Ages Persons Carmarthenshire
+249,429 Population Mid-year 2025 All Ages Persons Swansea
+142,028 Population Mid-year 2025 All Ages Persons Neath Port Talbot
+146,986 Population Mid-year 2025 All Ages Persons Bridgend
+135,362 Population Mid-year 2025 All Ages Persons Vale of Glamorgan
+241,015 Population Mid-year 2025 All Ages Persons Rhondda Cynon Taf
+58,362 Population Mid-year 2025 All Ages Persons Merthyr Tydfil
+176,078 Population Mid-year 2025 All Ages Persons Caerphilly
+67,593 Population Mid-year 2025 All Ages Persons Blaenau Gwent
+93,973 Population Mid-year 2025 All Ages Persons Torfaen
+95,329 Population Mid-year 2025 All Ages Persons Monmouthshire
+168,584 Population Mid-year 2025 All Ages Persons Newport
+381,516 Population Mid-year 2025 All Ages Persons Cardiff
+58,834,812 Population Mid-year 2025 All Ages Persons England
+2,762,746 Population Mid-year 2025 All Ages Persons England- North East
+Showing 1 to 25 of 392,877 rows
+Page 1 of 15716
+Metadata
+The metadata for this dataset is not included when you download the data. You can download this separately. This contains all the information from the 'About this dataset' tab.
+Download metadata
+Next update expected : July 2026
+Updates
+21st August 2026 Mid-2025 population estimates have been published for Wales, England and Scotland. Mid-2022, mid-2023 and mid-2024 population estimates have been revised for Wales. The data for England will be revised in this dataset in the next few weeks.
+25th September 2025 Dataset first published.
+Main information
+Designation Accredited official statistics
+Data provider Office for National Statistics (ONS)
+Data source Mid-year population estimates
+Dataset ID 82d9faea-b515-41cd-aedb-8f4594f66ce5
+Overview
+Summary of dataset and variables This dataset provides population estimates for the local authorities in Wales, the English regions and the UK countries for the period from 1991 onwards by sex and single year of age.
+It should be noted that for mid-2020 there are some definitional changes, particularly affecting the migration components, compared with mid-2019 population estimates data and it is advised users read the Quality and Methodology Information section on the Office for National Statistics website.
+For Wales, England and Northern Ireland, the mid-2021 population estimates are the first population estimates to be based on the 2021 censuses for these countries. For Scotland, the census was moved to 2022. The mid-2022 population estimates are the first population estimates to be based on the 2022 Census for Scotland.
+On 23 November 2023, the data set from 2012 to 2020 for Wales and England were rebased to be consistent with the results of Census 2021. Northern Ireland published rebased 2012 to 2020 data on 29 June 2023. Scotland published rebased 2012 to 2020 data on 9 July 2024.
+On 29 July 2026 estimates for mid-2022, mid-2023 and mid-2024 were revised by the ONS to account for updated estimates of international migration for Wales and England.
+Internal migration estimates for mid-2023 have been produced using a different method to previous years, following a change to the variables available in the Higher Education Statistics Agency data.
+Data collection or calculation The Office for National Statistics (ONS) publish mid-year population estimates for Wales and England as a whole. Further information on how the data are calculated can be found on the ONS' website. A link can be found in the weblink section.
+Statistical quality The Office for National Statistics (ONS) publish mid-year population estimates for Wales and England as a whole. Further information on statistical quality can be found on the ONS' website. A link can be found in the weblink section.
+Related reports Mid-year population estimates for Wales bulletin, Welsh Government
+Mid-year population estimates bulletin, ONS
+Quality and methodology information, ONS
+Mid-year population estimates for Scotland, NRS
+Mid-year population estimates for Northern Ireland, NISRA
+Published by
+Organisation Welsh Government
+Contact email stats.popcensus@gov.wales
