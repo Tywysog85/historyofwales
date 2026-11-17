@@ -3,39 +3,21 @@
  "out": "_research/fulltext",
  "items": [
   {
-   "key": "w-bty-all",
+   "key": "ia-bty2",
    "raw": [
-    "https://cy.wikisource.org/w/index.php?title=Brut_y_Tywysogion_(Ab_Owen_testun_cyfansawdd)&action=render"
+    "https://archive.org/advancedsearch.php?q=title%3A%28tywysogion%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=60&output=json"
    ]
   },
   {
-   "key": "w-bty-i",
+   "key": "ia-bty3",
    "raw": [
-    "https://cy.wikisource.org/w/index.php?title=Brut_y_Tywysogion_(Ab_Owen)&action=render"
+    "https://archive.org/advancedsearch.php?q=title%3A%28%22chronicle+of+the+princes%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=60&output=json"
    ]
   },
   {
-   "key": "w-bty-r",
+   "key": "ia-ithel",
    "raw": [
-    "https://cy.wikisource.org/w/index.php?title=Brut_y_Tywysogion_(Ab_Owen)/Rhagymadrodd&action=render"
-   ]
-  },
-  {
-   "key": "w-laws-i",
-   "raw": [
-    "https://en.wikisource.org/w/index.php?title=The_Laws_of_Howel_the_Good&action=render"
-   ]
-  },
-  {
-   "key": "w-laws-intro",
-   "raw": [
-    "https://en.wikisource.org/w/index.php?title=The_Laws_of_Howel_the_Good/Introduction&action=render"
-   ]
-  },
-  {
-   "key": "w-annals-a",
-   "raw": [
-    "https://en.wikisource.org/w/index.php?title=The_Annals_of_Wales_A&action=render"
+    "https://archive.org/advancedsearch.php?q=creator%3A%28ab+ithel%29+OR+creator%3A%28williams+john+1811-1862%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=60&output=json"
    ]
   }
  ]
