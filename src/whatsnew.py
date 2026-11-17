@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Welsh longhouse", "Y tŷ hir",
+     "A new long read on the tŷ hir, the farmhouse of upland Wales with the family at one end and the cattle at the other: Cilewent and Hendre’r-ywydd Uchaf at St Fagans, Hafodygarreg, the earliest dated house in Wales (1402), and Llannerch-y-cawr in the Elan valley.",
+     "Darlleniad hir newydd am y tŷ hir, ffermdy ucheldir Cymru â’r teulu yn un pen a’r gwartheg yn y llall: Cilewent a Hendre’r-ywydd Uchaf yn Sain Ffagan, Hafodygarreg, y tŷ cynharaf â dyddiad yng Nghymru (1402), a Llannerch-y-cawr yng Nghwm Elan.",
+     "story-welsh-longhouse.html"),
     ("2026-11-17", "Brut y Tywysogion in full, Welsh and English", "Brut y Tywysogion yn llawn, Cymraeg a Saesneg",
      "The second book in the library of the old books in full: the Chronicle of the Princes, every year from the death of Cadwaladr in 681 to the fall of Llywelyn ap Gruffudd in 1282, the Welsh of the Red Book of Hergest beside John Williams ab Ithel’s English of 1860, in eight parts.",
      "Yr ail lyfr yn llyfrgell yr hen lyfrau yn llawn: Cronicl y Tywysogion, pob blwyddyn o farw Cadwaladr yn 681 hyd gwymp Llywelyn ap Gruffudd yn 1282, Cymraeg Llyfr Coch Hergest wrth ochr Saesneg John Williams ab Ithel o 1860, mewn wyth rhan.",

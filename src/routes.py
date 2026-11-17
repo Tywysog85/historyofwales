@@ -49,6 +49,7 @@ CY_NAMES = {
     "story-silver-and-lead": "arian-a-phlwm",
     "story-copper-kingdom": "teyrnas-y-copr",
     "story-copperopolis": "copperopolis",
+    "story-welsh-longhouse": "y-ty-hir",
 }
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top
