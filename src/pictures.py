@@ -771,8 +771,8 @@ PAGE.update({
     "battle-agricola-and-mon.html": "g:place-segontium",
 })
 EXTRA["Prosper Saint-Germain - Germanus of Auxerre against the army of Eocaric during the rebellion of Armorica, 440s.jpg"] = ("Prosper Saint-Germain", "Public domain", _PD,
-    "Germanus of Auxerre, who led the Britons at the Alleluia victory, stands unarmed before an army in Gaul in the 440s: an engraving after Prosper Saint-Germain",
-    "Garmon o Auxerre, a arweiniodd y Brythoniaid ym muddugoliaeth Haleliwia, yn sefyll yn ddiarfog o flaen byddin yng Ngâl yn y 440au: engrafiad ar ôl Prosper Saint-Germain")
+    "Germanus of Auxerre, who led the Britons at the Alleluia victory, faces an army in Gaul in the 440s, in an old engraving",
+    "Garmon o Auxerre, a arweiniodd y Brythoniaid ym muddugoliaeth Haleliwia, yn wynebu byddin yng Ngâl yn y 440au, mewn hen engrafiad")
 PAGE["event-the-alleluia-victory.html"] = "c:Prosper Saint-Germain - Germanus of Auxerre against the army of Eocaric during the rebellion of Armorica, 440s.jpg@50% 40%"
 # Trefeca: Coleg Trefeca, the house where Howell Harris gathered his community, the Teulu
 EXTRA["Coleg Trefeca buildings - geograph.org.uk - 8403921.jpg"] = ("Joseph French", "CC BY-SA 2.0", _BYSA + "2.0",
