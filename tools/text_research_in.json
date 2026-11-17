@@ -1,81 +1,17 @@
 {
  "branch": "claude/project-thread-jex6r3",
- "out": "_research/text/buildings2",
+ "out": "_research/text/buildings3",
  "page_chars": 14000,
  "items": [
   {
-   "key": "c-llwyncelyn",
+   "key": "c-unnos",
    "urls": [
-    "https://coflein.gov.uk/en/site/45109/",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1937",
-    "https://landmarktrust.org.uk/search-and-book/historic-llwyn-celyn/history-of-llwyn-celyn",
-    "https://coflein.gov.uk/cy/safle/45109"
-   ],
-   "raw": [
-    "https://cms.landmarktrust.org.uk/globalassets/3.-images-and-documents-to-keep/history-sheets/llwyn-celyn.pdf",
-    "https://cronfa.swan.ac.uk/Record/cronfa52632/Download/52632__18309__2574893a89854d91868cae17b448ce80.pdf"
-   ]
-  },
-  {
-   "key": "c-tretower",
-   "urls": [
-    "https://coflein.gov.uk/en/site/16305/?show=all",
-    "https://gatehouse-gazetteer.info/Welshsites/83.html",
-    "https://cadw.gov.wales/more-about-tretower-court",
-    "https://cadw.gov.wales/ymweld/llefydd-i-ymweld-ac-ymchwilio/llys-a-chastell-tretwr"
-   ]
-  },
-  {
-   "key": "c-bryndraenog",
-   "urls": [
-    "https://coflein.gov.uk/en/site/81056/?show=all",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8792",
-    "https://heritageofwalesnews.blogspot.com/2010/11/bryndraenog-welsh-gentry-medieval-hall.html"
-   ]
-  },
-  {
-   "key": "c-cottages",
-   "urls": [
-    "https://amgueddfa.cymru/sainffagan/adeiladau/llainfadyn/",
-    "https://amgueddfa.cymru/sainffagan/adeiladau/nantwallter/",
-    "https://newsroom.pembrokeshire.gov.uk/news/grant-funding-secured-to-restore-pembrokeshires-last-surviving-ty-unnos",
-    "https://britishlistedbuildings.co.uk/300083187-penrhos-cottage-maenclochog",
-    "https://coflein.gov.uk/en/site/424471/",
-    "https://www.visitpembrokeshire.com/attraction-listing/penrhos-cottage",
-    "https://museum.wales/stfagans/buildings/llainfadyn/",
-    "https://ribaj.com/buildings/postcard-from-indujah-srikaran-the-ugly-house-ty-hyll"
-   ]
-  },
-  {
-   "key": "c-tyhyll",
-   "urls": [
-    "https://snowdonia-society.org.uk/ugly-house/the-history-of-the-ugly-house",
-    "https://britishlistedbuildings.co.uk/search?q=ty+hyll"
-   ]
-  },
-  {
-   "key": "c-chapels",
-   "urls": [
-    "https://museum.wales/stfagans/buildings/penrhiw_chapel/",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=17385",
-    "https://museum.wales/news/322/Penrhiw-Chapel-at-50/",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11744",
-    "https://www.morristontabernacl.org/history.php",
-    "https://coflein.gov.uk/en/site/8993/?show=all"
-   ],
-   "raw": [
-    "https://cadw.gov.wales/sites/default/files/2019-05/Chapels_in_Wales_EN_CY.pdf"
-   ]
-  },
-  {
-   "key": "c-terraces",
-   "urls": [
-    "https://coflein.gov.uk/en/site/20853/",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15299",
-    "https://amgueddfa.cymru/sainffagan/adeiladau/rhydycar/"
-   ],
-   "raw": [
-    "https://cadw.gov.wales/sites/default/files/2019-05/Blaenavon%20cottages_EN.pdf"
+    "https://bangor.ac.uk/iswe/squatter-settlement-on-newtown-mountain",
+    "https://journals.library.wales/view/1093205/1093441/48",
+    "https://journals.library.wales/view/1093205/1094650/93",
+    "https://coflein.gov.uk/en/site/402595/",
+    "https://coflein.gov.uk/en/site/410446/",
+    "https://heneb.org.uk/hcla/gower/welsh-moor-and-forest-common/"
    ]
   }
  ]
