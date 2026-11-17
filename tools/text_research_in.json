@@ -1,17 +1,10 @@
 {
  "branch": "claude/project-thread-hvpjh7",
- "out": "_research/text/src7",
+ "out": "_research/text/src8",
  "wiki_chars": 100,
  "page_chars": 15000,
  "cy_chars": 100,
  "items": [
-  {
-   "key": "t-38th",
-   "urls": [
-    "https://archive.org/download/hist38thwelshdivision/Hist38thWelshDivision_djvu.txt"
-   ],
-   "chars": 3000000
-  },
   {
    "key": "t-wylieh4-2",
    "urls": [
@@ -20,26 +13,28 @@
    "chars": 3000000
   },
   {
-   "key": "d-mortimer",
+   "key": "h-ysgwrn",
    "urls": [
-    "https://biography.wales/article/s-MORT-EDM-1376",
-    "https://biography.wales/search?query=Mortimer&lang%5B%5D=en"
+    "https://www.yrysgwrn.com/en/",
+    "https://www.yrysgwrn.com/en/hedd-wyn",
+    "https://yrysgwrn.com/en/the-story/"
    ],
-   "chars": 15000
+   "chars": 20000
   },
   {
-   "key": "d-dafyddgam-cy",
+   "key": "n-heddwyn",
    "urls": [
-    "https://bywgraffiadur.cymru/article/c-DAFY-GAM-1415"
+    "https://newspapers.library.wales/search?alt=full&query=%22Hedd+Wyn%22&range%5Bmin%5D=1917&range%5Bmax%5D=1917",
+    "https://papuraunewydd.llyfrgell.cymru/search?query=%22cadair+ddu%22&range%5Bmin%5D=1917&range%5Bmax%5D=1917"
    ],
-   "chars": 15000
+   "chars": 20000
   },
   {
-   "key": "c-pilleth",
+   "key": "h-cwgc",
    "urls": [
-    "https://coflein.gov.uk/en/site/306352/"
+    "https://www.cwgc.org/find-records/find-war-dead/search-results/?Surname=Evans&Forename=Ellis&Initials=&ServiceNum=61117&War=1"
    ],
-   "chars": 100
+   "chars": 15000
   }
  ]
 }
