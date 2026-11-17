@@ -1,78 +1,156 @@
 {
  "branch": "claude/project-thread-hvpjh7",
- "out": "_research/text/src2",
+ "out": "_research/text/src3",
  "wiki_chars": 100,
  "page_chars": 15000,
  "cy_chars": 100,
  "items": [
   {
-   "key": "x-ext0",
-   "chars": 60000,
+   "key": "d-huwcae",
    "urls": [
-    "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=38th+%28Welsh%29+Infantry+Division%7CBattle+of+Agincourt%7CBattle+of+Badon%7CBattle+of+Brecon%7CBattle+of+Bryn+Glas%7CBattle+of+Buttington%7CBattle+of+Cefn+Digoll%7CBattle+of+Crogen%7CBattle+of+Crug+Mawr%7CBattle+of+Heavenfield&ellimit=500&format=json"
-   ]
+    "https://biography.wales/article/s-HUW0-LLW-1431"
+   ],
+   "chars": 15000
   },
   {
-   "key": "x-ext10",
-   "chars": 60000,
+   "key": "d-heddwyn2",
    "urls": [
-    "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Battle+of+Maes+Moydog%7CBattle+of+Maserfield%7CBattle+of+Montgomery%7CBattle+of+Mortimer%27s+Cross%7CBattle+of+Mynydd+Carn%7CBattle+of+Orewin+Bridge%7CBattle+of+Pwll+Melyn%7CBattle+of+Rorke%27s+Drift%7CBattle+of+Shrewsbury%7CBattle+of+Y+Dalar+Hir&ellimit=500&format=json"
-   ]
+    "https://biography.wales/article/s2-JONE-HUM-1867"
+   ],
+   "chars": 15000
   },
   {
-   "key": "x-ext20",
-   "chars": 60000,
+   "key": "d-ivor",
    "urls": [
-    "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Cadwallon+ap+Cadfan%7CCynddylan%7CDafydd+Gam%7CEdmund+Mortimer+%281376%E2%80%931409%29%7CGuto%27r+Glyn%7CGwenwynwyn+ab+Owain%7CHedd+Wyn%7CHenry+Percy+%28Hotspur%29%7CHuw+Cae+Llwyd%7CJasper+Tudor&ellimit=500&format=json"
-   ]
+    "https://biography.wales/article/s8-PHIL-IVO-1861"
+   ],
+   "chars": 15000
   },
   {
-   "key": "x-ext30",
-   "chars": 60000,
+   "key": "c-brynglas",
    "urls": [
-    "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=John+Williams+%28VC%29%7CMadog+ap+Llywelyn%7COwen+Tudor%7CPainscastle+Castle%7CRhys+ap+Tewdwr%7CRobert+Jones+%28VC%29%7CSouth+Wales+Borderers%7CTripartite+Indenture&ellimit=500&format=json"
-   ]
+    "https://coflein.gov.uk/en/site/306352/"
+   ],
+   "chars": 8000
   },
   {
-   "key": "x-ext-people",
-   "chars": 60000,
+   "key": "c-butt",
    "urls": [
-    "https://en.wikipedia.org/w/api.php?action=query&prop=extlinks&titles=Huw+Cae+Llwyd%7CThomas+Myddelton+%28died+1666%29%7CSir+Thomas+Myddelton%7CCynddylan%7CJohn+Williams+%28VC%29%7CRobert+Jones+%28VC%29%7CHedd+Wyn%7C38th+%28Welsh%29+Infantry+Division%7CSouth+Wales+Borderers%7CGuto%27r+Glyn&ellimit=500&format=json"
-   ]
+    "https://coflein.gov.uk/en/site/403400/"
+   ],
+   "chars": 8000
   },
   {
-   "key": "t-gilesbede",
-   "chars": 3000000,
+   "key": "c-crogen1",
    "urls": [
-    "https://archive.org/download/ecclesiasticalhi00bedeuoft/ecclesiasticalhi00bedeuoft_djvu.txt"
-   ]
+    "https://coflein.gov.uk/en/site/412333/"
+   ],
+   "chars": 8000
+  },
+  {
+   "key": "c-crogen2",
+   "urls": [
+    "https://coflein.gov.uk/en/site/410131/"
+   ],
+   "chars": 8000
+  },
+  {
+   "key": "c-crug",
+   "urls": [
+    "https://coflein.gov.uk/en/site/402323/"
+   ],
+   "chars": 8000
+  },
+  {
+   "key": "c-moydog",
+   "urls": [
+    "https://coflein.gov.uk/en/site/403416/"
+   ],
+   "chars": 8000
+  },
+  {
+   "key": "b-mortcross",
+   "urls": [
+    "https://www.battlefieldstrust.com/resource-centre/warsoftheroses/battleview.asp?BattleFieldId=25",
+    "http://web.archive.org/web/2015/http://www.battlefieldstrust.com/resource-centre/warsoftheroses/battleview.asp?BattleFieldId=25"
+   ],
+   "chars": 20000
+  },
+  {
+   "key": "h-bede2",
+   "urls": [
+    "http://web.archive.org/web/2011/http://www.fordham.edu/halsall/basis/bede-book2.html"
+   ],
+   "chars": 200000
+  },
+  {
+   "key": "h-bede3",
+   "urls": [
+    "https://web.archive.org/web/20110513234140/http://www.fordham.edu/halsall/basis/bede-book3.html"
+   ],
+   "chars": 200000
+  },
+  {
+   "key": "h-asc9",
+   "urls": [
+    "https://avalon.law.yale.edu/medieval/ang09.asp"
+   ],
+   "chars": 300000
+  },
+  {
+   "key": "h-usk",
+   "urls": [
+    "https://web.archive.org/web/20120206122358/http://www.deremilitari.org/resources/sources/usk.htm",
+    "https://web.archive.org/web/20110605021438/http://www.deremilitari.org/resources/sources/owainglyndwr.htm"
+   ],
+   "chars": 200000
+  },
+  {
+   "key": "t-lloyd2",
+   "urls": [
+    "https://archive.org/download/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
+   ],
+   "chars": 3000000
+  },
+  {
+   "key": "t-morris",
+   "urls": [
+    "https://archive.org/download/welshwarsofedwar00morr/welshwarsofedwar00morr_djvu.txt"
+   ],
+   "chars": 3000000
+  },
+  {
+   "key": "t-wylie3",
+   "urls": [
+    "https://archive.org/download/reignofhenryfift03wyliuoft/reignofhenryfift03wyliuoft_djvu.txt"
+   ],
+   "chars": 3000000
   },
   {
    "key": "t-phillips1",
-   "chars": 3000000,
    "urls": [
     "https://archive.org/download/memoirsofcivilwa01philiala/memoirsofcivilwa01philiala_djvu.txt"
-   ]
+   ],
+   "chars": 3000000
   },
   {
-   "key": "t-phillips2",
-   "chars": 3000000,
+   "key": "s-search",
    "urls": [
-    "https://archive.org/download/memoirsofcivilwa02philiala/memoirsofcivilwa02philiala_djvu.txt"
-   ]
+    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier%2Ctitle%2Cyear&rows=15&output=json&q=title%3A%28owen+glendower%29+AND+creator%3A%28lloyd%29",
+    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier%2Ctitle%2Cyear&rows=15&output=json&q=title%3A%28henry+the+fourth%29+AND+creator%3A%28wylie%29",
+    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier%2Ctitle%2Cyear&rows=15&output=json&q=title%3A%28brut+y+tywysogion%29",
+    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier%2Ctitle%2Cyear&rows=15&output=json&q=title%3A%28anglo-saxon+chronicle%29+AND+mediatype%3Atexts+AND+date%3A%5B1800-01-01+TO+1925-12-31%5D"
+   ],
+   "chars": 60000
   },
   {
-   "key": "t-lloyd1",
-   "chars": 3000000,
-   "urls": [
-    "https://archive.org/download/historyofwalesfr01lloyuoft/historyofwalesfr01lloyuoft_djvu.txt"
-   ]
-  },
-  {
-   "key": "t-gazette",
+   "key": "t-gaz38",
+   "urls": [],
+   "chars": 1000,
    "raw": [
-    "https://www.thegazette.co.uk/London/issue/24717/page/3177/data.pdf",
-    "https://www.thegazette.co.uk/London/issue/24717/page/3178/data.pdf"
+    "https://www.thegazette.co.uk/London/issue/30284/supplement/9532/data.pdf",
+    "https://www.thegazette.co.uk/London/issue/30284/supplement/9533/data.pdf",
+    "https://www.thegazette.co.uk/London/issue/24992/page/3300/data.pdf"
    ]
   }
  ]
