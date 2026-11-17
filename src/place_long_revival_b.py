@@ -29,7 +29,7 @@ LONG["amlwch-port"] = dict(
         "Thomas Williams’s Parys Mine Company set up warehouses, offices, roasting kilns, lime kilns and smelters on the mountain and at the port. A pier was built in 1782, and by the time Williams also controlled the neighbouring Mona mine, in 1785, the port had a new pier and quay.[[cite:cu-graces-parys,cu-parys-wiki]]",
         "In 1793 an Act of Parliament allowed the harbour to be enlarged for the ore ships. The work gave the town the long quays that still line the narrow inlet today.[[cite:cu-parys-wiki,pg-amlwch-wiki]]",
         "## The second town of Wales",
-        "The copper brought people in thousands. By the end of the eighteenth century about ten thousand people lived in Amlwch, which made it, for a time, the second largest town in Wales after Merthyr Tudful.[[cite:tw-amlwch-wiki,pg-amlwch-wiki]]",
+        "The copper brought people in thousands. By the end of the eighteenth century about ten thousand people lived in Amlwch, which made it, for a time, the second-largest town in Wales after Merthyr Tudful.[[cite:tw-amlwch-wiki,pg-amlwch-wiki]]",
         "The company paid many of its workers in its own coins, the Parys pennies and halfpennies, struck from 1787 to 1793 with the head of a druid, at a time when small change was scarce across Britain.[[cite:cu-parys-wiki]]",
         "In 1811 both mines passed to Lord Uxbridge, and in 1813, when the company’s works at Ravenhead in Lancashire closed, smelting started again at Amlwch itself.[[cite:cu-graces-parys]]",
         "## Ships built at Amlwch",
