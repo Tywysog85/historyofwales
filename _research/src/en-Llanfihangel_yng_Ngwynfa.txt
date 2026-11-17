@@ -1,0 +1,143 @@
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-21011 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://members.parliament.uk/constituency/4517/location FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.anngriffiths.cardiff.ac.uk/bible.html
+TITLE: Cardiff University - Ann Griffiths Digital Website: Bala and the Bible
+Cardiff University - Ann Griffiths Digital Website: Bala and the Bible
+Contents
+Studying
+Ann
+Griffiths
+Digital
+Texts
+Ann
+Griffiths
+Translations
+Copyright
+Project
+Information
+Contacts
+Cymraeg
+(Cartref)
+Library
+Catalogue (Voyager)
+Cardiff
+University
+gwefan
+Ann Griffiths website
+Bala and the Bible:
+Thomas Charles, Ann Griffiths and Mary Jones
+by E. Wyn James
+Who is the most famous Welshwoman in the world?
+If you were to ask that question of passers-by shopping in Cardiff,
+the Welsh capital, the answer would most likely be Shirley Bassey,
+or Catherine Zeta Jones perhaps. That reply would be as good an
+indicator as any of the seismic changes which have occurred in
+Welsh culture over the past hundred years or so, because at the
+end of the Victorian era ‘the most famous Welshwoman in
+the world’ was one of the names given to the late eighteenth-century
+hymn-writer, Ann Griffiths. One might well agree that Ann was
+indeed the undisputed holder of that title in late Victorian times
+were it not for one other candidate, a woman often referred to
+by the Victorians and Edwardians as ‘the little Welsh girl
+without a Bible’. That girl was Mary Jones, whose walk to
+Bala in 1800 to buy a Bible has by today been retold in about
+forty languages, and who can perhaps still be justifiably regarded
+as the most famous Welshwoman in the world, as least in the realms
+of international popular Christian culture.
+Mary
+Jones on her way to Bala in 1800
+Three artist's impressions,
+dating from the late nineteenth century, of Mary Jones on
+her walk to Bala in 1800 to obtain a Bible from Thomas Charles
+(a)
+(b)
+(c)
+(a) From Robert Oliver Rees,
+Mary Jones, Y Gymraes Fechan Heb yr Un Beibl ([1879]),
+and subsequently included in M.E.Ropes, From the Beginning;
+or, The Story of Mary Jones and Her Bible ([1882])
+(b) From David Evans, The Sunday Schools of Wales ([1883]),
+showing Cadair Idris in the background
+(c) From John Morgan Jones and William Morgan, Y Tadau
+Methodistaidd , vol. 2 (1897)
+Both women were relatively unknown until the 1860s,
+in the case of Ann Griffiths, and the 1880s, in the case of Mary
+Jones. 1 However, by the end of
+the nineteenth century both had become national icons, taking
+their place beside two other Welsh ‘women’ who came
+into prominence during that same period, namely ‘the Virtuous
+Maid’ and the ‘Angel on the Hearth’. 2
+Indeed, it would not be far amiss to call Ann Griffiths and Mary
+Jones the two most prominent female ‘saints’ of the
+Liberal, Nonconformist Wales which came into being in the second
+half of the nineteenth century. Our purpose here, however, is
+not to discuss those romantic Victorian and Edwardian images,
+but rather to consider Ann Griffiths and Mary Jones in their own
+period and context, and especially as they relate to their great
+mentor, Thomas Charles of Bala.
+Ann and Mary: comparisons and contrasts
+It is interesting to compare and contrast their lives. Both were
+born in the last quarter of the eighteenth century – Ann
+at the beginning of 1776 and Mary at the end of 1784. There was,
+then, an age gap of only about nine years between them. This is
+in stark contrast to their age at death. Mary’s life stretched
+far into the nineteenth century. She died a blind widow in December
+1864, having just reached her eightieth birthday. Ann Griffiths,
+on the other hand, was a recently-married young woman when she
+died aged 29 in August 1805, following the birth of her only child.
+Both women lived in rural north Wales, and in
+communities which were almost monoglot Welsh-speaking –
+Mary in the parish of Llanfihangel-y-Pennant, fairly close to
+the sea, in the north-western county of Merioneth; Ann in the
+parish of Llanfihangel-yng-Ngwynfa, fairly near the English border,
+in the north-eastern county of Montgomery. 3
+The counties of Merioneth and Montgomery were the main centres
+of the woollen industry in Wales from the middle of the sixteenth
+century to the beginning of the nineteenth, and wool played a
+prominent role in the lives of both Ann and Mary. Mary was the
+daughter of weavers, and she and her husband, Thomas Jones, were
+themselves weavers all their married life. Similarly, the handling
+of wool was one of the main activities in Ann’s daily life.
+Around the time of her death, there was a loom, five spinning
+wheels and about eighty sheep on the family farm, Dolwar Fach. 4
+This throws into focus one major difference between
+Ann and Mary. Mary had a very poor upbringing, raised by her widowed
+mother in a small cottage. She was poor as a child and remained
+poor to the grave. Ann on the other hand was reasonably well-off.
+She was a farmer’s daughter. Although not rich, her father
+was in a fairly easy financial position and played a prominent
+role in local parish life; and when Ann married, she married into
+a quite wealthy family. Her husband, Thomas Griffiths, brought
+with him to Dolwar Fach, on his marriage to Ann, six silver spoons.
+Until then, the kitchenware at Dolwar had been of pewter and wood,
+with no silverwar
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F11614 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F21011 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://lux.collections.yale.edu/view/place/4d1302b6-4562-4cc6-a2ae-77ef973c3b8a FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.llanfihangelcc.org.uk/Llanfihangelncc/Default.aspx FAILED <urlopen error [Errno -3] Temporary failure in name resolution>
+
+=== SOURCE: https://www.llanfihangelcc.org.uk/ FAILED <urlopen error [Errno -3] Temporary failure in name resolution>
+
+=== SOURCE: https://www.neighbourhood.statistics.gov.uk/dissemination/LeadTableView.do?a=7&b=11125879&c=Llanfihangel&d=16&e=16&g=6491094&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1439638954247&enc=1&dsFamilyId=789 FAILED skipped: www.neighbourhood.statistics.gov.uk keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.neighbourhood.statistics.gov.uk/dissemination/LeadTableView.do?a=7&b=11125879&c=Llanfihangel&d=16&e=61&g=6491094&i=1001x1003x1032x1004&o=1&m=0&r=1&s=1439639192106&enc=1&dsFamilyId=2491
+https://www.comisiynyddygymraeg.cymru/English/Assistance/Dataandstatisitcs/Pages/2011CensusresultsbyCommunity.aspx
+https://www.ukcensusdata.com/llanfihangel-w05000318#sthash.sFtHDrHA.dpbs
+https://web.archive.org/web/20150204205249/http://www.llanfihangelcc.org.uk/Llanfihangelncc/Default.aspx
+https://web.archive.org/web/20150204205216/http://www.llanfihangelcc.org.uk/Llanfihangelncc/Local_Information_17680.aspx
+https://www.llanfihangelcc.org.uk/Llanfihangelncc/Local_Information_17680.aspx
+https://id.oclc.org/worldcat/entity/E39PBJqFQyDyfKqmKx9xMmM773
+https://web.archive.org/web/20160304205501/http://www.neighbourhood.statistics.gov.uk/dissemination/LeadTableView.do?a=7&b=11125879&c=Llanfihangel&d=16&e=16&g=6491094&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1439638954247&enc=1&dsFamilyId=789
+https://www.nli.org.il/en/authorities/987007542632305171
+https://wikipedialibrary.wmflabs.org/partners/88/
+https://www.ons.gov.uk/census/maps/choropleth/identity/welsh-language-skills/welsh-skills-all-4b/can-speak-read-or-write-welsh?oa=W00002457
+https://streetmap.co.uk/grid/308000_316000_140
