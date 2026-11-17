@@ -25,7 +25,7 @@ import { fireLoop } from "./firesound.js";
 import { flames } from "./flame.js";
 import { harp } from "./harp.js";
 import { pushWall } from "./pushwall.js";
-import { dragPanel } from "./panelmove.js";
+import { dragPanel, tabWhereBox } from "./panelmove.js";
 
 // where you stand [x, z] and where you look [x, y, z] at each stop (ids match STOPS in src/llys.py)
 const STOPS = {
@@ -1278,7 +1278,7 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; }
     const sr = AC.sampleRate, nb = AC.createBuffer(1, sr * 4, sr), d = nb.getChannelData(0);
     let b0 = 0, b1 = 0, b2 = 0; for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; b0 = .99765 * b0 + w * .099; b1 = .963 * b1 + w * .2965; b2 = .57 * b2 + w * 1.0527; d[i] = (b0 + b1 + b2 + w * .1848) * .2; }
-    const master = AC.createGain(); master.gain.value = .65; master.connect(AC.destination);
+    const master = AC.createGain(); master.gain.value = .15; master.connect(AC.destination);   // Ifan, 17 Nov: still too loud. Ears hear loudness in steps of about 10 dB, so small cuts go unnoticed: this is about half as loud as .44
     const loop = (f, q, type = "bandpass") => { const s = AC.createBufferSource(); s.buffer = nb; s.loop = true; s.playbackRate.value = .5 + Math.random() * .1; const fl2 = AC.createBiquadFilter(); fl2.type = type; fl2.frequency.value = f; fl2.Q.value = q; const g = AC.createGain(); g.gain.value = 0; s.connect(fl2); fl2.connect(g); g.connect(master); s.start(); return { g, f: fl2 }; };
     const wind = loop(500, .6), sea = loop(260, .4, "lowpass"), rumble = loop(180, .7, "lowpass");
     const talk = [loop(420, 1.4), loop(950, 1.6)];   // the hall's talk: noise shaped by the rise and fall of many voices
@@ -1393,7 +1393,7 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     const k = b.dataset.k;
     if (k === "tour" || k === "next") goStop(cur + 1);
     else if (k === "prev") goStop(cur - 1);
-    else if (k === "hide") { mini = true; panel.hidden = true; tab.hidden = cur < 0; dismissed = cur; tab.focus({ preventScroll: true }); }
+    else if (k === "hide") { mini = true; tabWhereBox(panel, tab, host); panel.hidden = true; tab.hidden = cur < 0; dismissed = cur; tab.focus({ preventScroll: true }); }
     else if (k === "show") { mini = false; tab.hidden = true; panel.hidden = false; panel.querySelector("h2").focus({ preventScroll: true }); }
     else if (k === "snd") { soundOn = !soundOn; setSndLabel(); if (soundOn) { if (!AC) startSound(); else AC.resume(); } else if (AC) AC.suspend(); }
     else if (k === "fs") { const fs = document.fullscreenElement; if (fs) document.exitFullscreen(); else if (host.requestFullscreen) host.requestFullscreen().catch(() => {}); }
@@ -1435,7 +1435,7 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     const ddx = e.clientX - drag.x, ddy = e.clientY - drag.y; drag.x = e.clientX; drag.y = e.clientY; drag.moved += Math.abs(ddx) + Math.abs(ddy);
     const k = e.pointerType === "touch" ? .0062 : .0045;
     if (fly) { look.yaw = me.yaw; look.pitch = me.pitch; fly = null; }
-    look.yaw += ddx * k; look.pitch = clamp(look.pitch + ddy * k, -1.25, 1.25);
+    look.yaw -= ddx * k; look.pitch = clamp(look.pitch - ddy * k, -1.25, 1.25);   // drag right to turn right, drag up to look up (turned round at Ifan’s request)
   });
   canvas.addEventListener("pointerup", (e) => {
     if (drag && drag.moved < 6) {

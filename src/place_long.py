@@ -35,3 +35,30 @@ for _m in FILES:
         if _k in CITES:
             raise SystemExit(f"src/place_long: source key '{_k}' is used twice")
         CITES[_k] = _v
+
+# More text for the place pages (Ifan, 17 November 2026: every place page to a 3-minute read). Each place_grow_<group>.py
+# holds GROW[place id] = dict(en=[...], cy=[...]), added after the text above, and its own CITES. A place whose text
+# comes from elsewhere (places3, slate, factplaces ...) is grown in src/long.py, from GROW_REST.
+GROWN = []
+for _g in GROUPS:
+    for _s in ("", "_b", "_c", "_d", "_e", "_f", "_g", "_h"):
+        try:
+            GROWN.append(importlib.import_module(f"place_grow_{_g}{_s}"))
+        except ModuleNotFoundError as _err:
+            if _err.name != f"place_grow_{_g}{_s}":
+                raise
+GROW_REST = {}
+for _m in GROWN:
+    for _k, _v in getattr(_m, "CITES", {}).items():
+        if _k in CITES:
+            raise SystemExit(f"src/{_m.__name__}: source key '{_k}' is used twice")
+        CITES[_k] = _v
+    for _k, _v in _m.GROW.items():
+        if len(_v["en"]) != len(_v["cy"]):
+            raise SystemExit(f"src/{_m.__name__}: '{_k}' has {len(_v['en'])} English lines and {len(_v['cy'])} Welsh")
+        if _k in GROW_REST or (_k in LONG and LONG[_k].get("grown")):
+            raise SystemExit(f"src/{_m.__name__}: the place '{_k}' is grown twice")
+        if _k in LONG:
+            LONG[_k] = dict(en=list(LONG[_k]["en"]) + list(_v["en"]), cy=list(LONG[_k]["cy"]) + list(_v["cy"]), grown=True)
+        else:
+            GROW_REST[_k] = _v

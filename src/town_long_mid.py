@@ -358,7 +358,7 @@ PEOPLE = {
     "town-llanwrtyd-wells": ["theophilus-evans"],
     "town-knighton": ["owain-glyndwr"],
     "town-talgarth": [],
-    "town-aberystwyth": ["owain-glyndwr", "ifan-ab-owen-edwards"],
+    "town-aberystwyth": ["owain-glyndwr", "ifan-ab-owen-edwards", "thomas-bushell", "lewis-morris"],
     "town-cardigan": ["owain-gwynedd"],
     "town-tregaron": ["twm-sion-cati"],
     "town-llanbadarn-fawr": ["rhygyfarch", "ieuan-ap-sulien", "dafydd-ap-gwilym"],

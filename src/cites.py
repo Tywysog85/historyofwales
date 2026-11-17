@@ -1028,6 +1028,8 @@ from penrhyn_dispute import CITES as _PENRHYN  # noqa: E402  (the Penrhyn disput
 S.update(_PENRHYN)
 from slate import CITES as _SLATE  # noqa: E402  (How Welsh Slate Roofed the World, src/slate.py)
 S.update(_SLATE)
+from silver import CITES as _SILVER  # noqa: E402  (Silver in the hills, src/silver.py)
+S.update(_SILVER)
 from ages12 import CITES as _AGES12  # noqa: E402  (the places of the Age of Revival, src/ages12.py)
 S.update(_AGES12)
 from courts import CITES as _COURTS  # noqa: E402  (the courts in 3D, src/courts.py)
@@ -1046,6 +1048,10 @@ from legend_rich import CITES as _LGRICH  # noqa: E402  (the fuller legend pages
 S.update(_LGRICH)
 from realm_rich import CITES as _RMRICH  # noqa: E402  (the fuller kingdom pages, src/realm_rich.py)
 S.update(_RMRICH)
+from welshtexts import CITES as _WTEXTS  # noqa: E402  (the old Welsh texts, src/welshtexts_*.py)
+S.update(_WTEXTS)
+from battle_long import CITES as _BTLONG  # noqa: E402  (the full battle pages, src/battle_long_*.py)
+S.update(_BTLONG)
 
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
 

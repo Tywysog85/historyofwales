@@ -119,6 +119,7 @@ const WING = { x0: -12.8, x1: -7.5, z0: .6, z1: 11.4 };
 const KIT = { x: 3.2, z: -8, w: 6.2, d: 4.4 };
 const STB = { x: -2.6, z: -14.6, w: 5.2, d: 3.4 };
 const loc = (x, z) => [x - MP.x, z - MP.z];
+const BAN = { x: 6.5, z: 13.5 };   // Owain's banner in the courtyard
 const inRect = (lx, lz, R0, p = 0) => lx > R0.x0 + p && lx < R0.x1 - p && lz > R0.z0 + p && lz < R0.z1 - p;
 
 function floor(x, z, ground) {
@@ -157,14 +158,14 @@ const STOPS = {
   moat: [[MP.x - 36, MP.z - 22], [MP.x, PL + 2.5, MP.z - 2], 56],
   gate: [[GATE.x - 1, BR.z1 + 7], [GATE.x, PL + 2.4, MP.z + 10], 58],
   hall: [[MP.x + 6.2, MP.z + 6.2], [MP.x - 7, PL + 1.6, MP.z + 6], 62],
-  proclaim: [[MP.x - 66, MP.z + 26], [MP.x - 68, PL + 1.2, MP.z + 8], 54],
+  proclaim: [[MP.x - 5, MP.z + 12.4], [MP.x + BAN.x, PL + 3.4, MP.z + BAN.z], 58],   // in the courtyard, looking at the banner
   ruthin: [[FORD[0] - 9, FORD[1] + 17], [230, 30, -600], 52],
   dee: [[-40, -150], [-600, -16, -460], 46],
   park: [[300, 330], [MP.x, PL + 1, MP.z], 44],
   fire: [[MP.x + 52, MP.z - 40], [MP.x, PL + 3, MP.z], 52],
   today: [[MC.x + 34, MC.z + 44], [MC.x, MTOP - 1.5, MC.z], 50],
 };
-const START = { x: GATE.x - 1, z: BR.z1 + 7, yaw: Math.atan2(-1, BR.z1 + 7 - MP.z - 10) };   // Ifan: start at the bridge and the gate, stop 1
+const START = { x: 5, z: 58, yaw: Math.atan2(-(MP.x - 5), -(MP.z - 58)) };   // Ifan: start coming down the Dee valley, stop 1 (the bridge and gate are stop 2)
 
 // ---------- the buildings ----------
 function build(K) {
@@ -400,10 +401,12 @@ function build(K) {
 
   // ----- the people, 16 September 1400 -----
   const face = (x, z, tx, tz) => Math.atan2(tx - x, tz - z);   // a person at x, z looking towards tx, tz
+  // Owain's banner stands in the courtyard, east of the path from the gate to the hall (Ifan: "put the flag in the courtyard")
+  banner(X(BAN.x), PL, Z(BAN.z), Math.PI / 2, 1.6, 4.6);
   // the gathering in the field below the house: Owain with his banner, his kin and friends before him
   const OW = [MP.x - 60, MP.z + 14];
   person(OW[0], OW[1], face(OW[0], OW[1], OW[0] - 18, OW[1] + 8), { tunic: DYE.madder, hose: DYE.black, cloak: 0x1f3a6a, beard: true, hair: 0x3d2a1b, free: true });
-  { const bx = OW[0] + 1.6, bz = OW[1] - .8; person(bx, bz, face(bx, bz, OW[0] - 18, OW[1] + 8), { arms: "hold", tunic: DYE.woad, hose: DYE.black, cloak: DYE.madder, free: true }); banner(bx + .25, G(bx, bz), bz + .2, -.9, 1.6, 4.4); }
+  { const bx = OW[0] + 1.6, bz = OW[1] - .8; person(bx, bz, face(bx, bz, OW[0] - 18, OW[1] + 8), { arms: "hold", tunic: DYE.woad, hose: DYE.black, cloak: DYE.madder, free: true }); }
   for (let i = 0; i < 34; i++) {
     const a = -1.0 + R() * 1.9, r = 8 + R() * 13, x = OW[0] - Math.cos(a - .4) * r * 1.2, z = OW[1] + Math.sin(a - .4) * r * .9 + 2;
     if (Math.hypot(x - OW[0], z - OW[1]) < 5) continue;

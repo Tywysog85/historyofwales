@@ -1,0 +1,55 @@
+"""The full write-ups of the battles (Ifan, 17 November 2026: a full page for every battle, major ones first).
+
+Each batch has its own file, battle_long_<x>.py, holding:
+
+  LONG[battle id, as in src/ref_battles.py] = dict(
+      en=[...], cy=[...],        the text, in the long-read codes: "## heading", "> quote | source", "|| left | right",
+                                  "!! key" for a picture, [[cite:key]] after a full stop (src/cites.py)
+      figs={key: (Commons file, maker, licence, licence link, caption EN, caption CY, width, height)},
+      refs=[reading-list items in the src/refs.py format],
+      dwb=[person ids],          optional: Dictionary of Welsh Biography links in the reading list
+      people=[person ids],       optional: people pages to show and link back (they also list the battle)
+      top="key" or "g:..."       optional: the picture behind the title
+      visit=dict(see=(en, cy), access=(en, cy), pc="")   optional: a Visiting box for a battlefield with no place page)
+  CITES = {key: dict(...)}       the sources for the chips, in the src/cites.py format
+
+src/battlepages.py puts the facts at a glance (date, place, who fought, against whom, how it ended) above the text, so
+the write-up starts with the story. Follow EDITORIAL.md: proud, true, sources beside the claims, Arthur is a king,
+Britons not Celts, evidence labels in Ifan's words only.
+"""
+import battle_long_a as _a
+import battle_long_b as _b
+import battle_long_c as _c
+import battle_long_d as _d
+
+FILES = [_a, _b, _c, _d]
+
+LONG, CITES = {}, {}
+for _m in FILES:
+    for _k, _v in _m.LONG.items():
+        if _k in LONG:
+            raise SystemExit(f"src/battle_long: the battle '{_k}' is written up twice")
+        LONG[_k] = _v
+    for _k, _v in getattr(_m, "CITES", {}).items():
+        if _k in CITES:
+            raise SystemExit(f"src/battle_long: source key '{_k}' is used twice")
+        CITES[_k] = _v
+
+
+def check(by_id):
+    """Stop the build if a write-up names a battle that is not on the list, or its English and Welsh do not pair up."""
+    bad = [k for k in LONG if k not in by_id]
+    if bad:
+        raise SystemExit("src/battle_long: these battles are not in src/ref_battles.py: " + ", ".join(bad))
+    for k, x in LONG.items():
+        he = [a for a in x["en"] if a.startswith("## ")]
+        hc = [a for a in x["cy"] if a.startswith("## ")]
+        fe = [a for a in x["en"] if a.startswith("!! ")]
+        fc = [a for a in x["cy"] if a.startswith("!! ")]
+        if len(he) != len(hc) or fe != fc:
+            raise SystemExit(f"src/battle_long: '{k}': the English and Welsh must have the same headings and pictures in the same order")
+
+
+def minutes(x):
+    words = sum(len(a.split()) for a in x["en"] if not a.startswith("!! "))
+    return max(1, round(words / 220))

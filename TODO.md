@@ -5,10 +5,11 @@ Open jobs for History of Wales. Tick a job off by deleting it. Keep this list sh
 ## Waiting on the owner
 
 - **The Coelbren piece.** Waiting for the poem, by a poet older than Iolo Morganwg, that mocks the Coelbren alphabet. Any name, line or photo of a marked stone will do to start.
-- **Lifelike dragon: who made it.** The 3D dragon comes from a kit that says its assets are Creative Commons but does not name the artist or the exact licence. If the artist is found, credit them by name in README.md. If anyone objects, swap the model (see SKILLS.md, "The lifelike dragon in the sky").
 - **Photo check.** The photos of places, people and castles were picked by file name and have not been looked at. Any that are wrong should be swapped. The owner's own photos are welcome.
 
 ## Checking and sources
+
+- **Take out the old-address forwarding** (added 17 November 2026) once fewer than 10 a day ask for the old `.html` addresses (Ifan's rule; about 9,800 a day on 17 November). Checked monthly on the 15th. How to check and how to remove it: `SKILLS.md`, "Old addresses forward to the new ones".
 
 - **Check the new history against sources.** The long reads and new people added in November 2026 were written from general knowledge. Dates, names and quotations should be checked, and sources linked.
 - **More photos.** 461 of the 516 people pages have a picture of their own (November 2026). The 55 left have no free picture on Commons that is certainly them: Ifan's own photos of their graves, plaques or places, or pictures from the National Library of Wales, would fill them.

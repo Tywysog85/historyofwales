@@ -1,0 +1,32 @@
+# Cloudflare Pages reads this file (SKILLS.md, "Cloudflare Pages"). GitHub Pages ignores it.
+# Pages, scripts, styles and data keep Cloudflare's own setting: the browser checks for a newer copy every time,
+# which takes one quick question when nothing has changed.
+# Pictures, 3D models and word sounds: kept for 30 days. To replace one, give the new file a new name,
+# or returning visitors may see the old one for up to a month.
+# Fonts never change: kept for a year.
+# Only one rule may set Cache-Control for any file (Cloudflare joins two matching values together).
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+/*.webp
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/*.jpg
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/*.jpeg
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/*.png
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/*.gif
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/*.svg
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/*.ico
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/*.glb
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/*.mp3
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/fonts/*.woff2
+  Cache-Control: public, max-age=31536000, immutable

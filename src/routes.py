@@ -3,7 +3,8 @@ like /en/places/caernarfon and /cy/lleoedd/caernarfon, instead of /place-caernar
 
 The build still names pages the old way inside (pages["place-caernarfon.html"], links like href="place-caernarfon.html"),
 so nothing else in the build has to know. At the very end relocate() moves each page to its new file and rewrites every
-link that points at a page. The old addresses are gone: there are no forwarding pages (Ifan's choice).
+link that points at a page. There are no forwarding pages; since 17 November 2026 Cloudflare answers the old addresses
+with a 301 to the new ones (redirects() below, Ifan's choice), until search engines stop asking for them.
 
 The rule is the same here and in the small script at the top of every page (SHIM), which rewrites the links that the
 page's own scripts make (search results, the map, the quiz...), so both always agree:
@@ -36,7 +37,15 @@ SECTIONS = {
     "era": ("ages", "oesoedd", None),
     "topic": ("topics", "pynciau", "topics"),
     "saints": ("saints", "seintiau", "saints"),
-    "court": ("courts", "llysoedd", None),
+    "court": ("courts", "llysoedd", "courts"),
+    "text": ("texts", "testunau", "texts"),
+    "battle": ("battles", "brwydrau", None),   # the list stays at /en/battles (battles.html); each battle at /en/battles/<slug>
+}
+# A Welsh page can have a Welsh name of its own (Ifan, 17 November 2026: the silver and lead long read is
+# /cy/erthyglau/arian-a-phlwm). Old name without "cy/" and ".html" -> the Welsh ending. Every other page keeps its
+# English ending in Welsh too. The SHIM below carries the same table, so links made by scripts agree.
+CY_NAMES = {
+    "story-silver-and-lead": "arian-a-phlwm",
 }
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top
@@ -63,6 +72,8 @@ def file_for(name):
     pre, _, rest = base.partition("-")
     if rest and pre in SECTIONS:
         sec = SECTIONS[pre]
+        if lang == "cy" and base in CY_NAMES:
+            rest = CY_NAMES[base]
         return f"{lang}/{sec[0 if lang == 'en' else 1]}/{rest}.html"
     return f"{lang}/{base}.html"
 
@@ -114,14 +125,14 @@ def shim():
     table = {k: [v[0], v[1]] for k, v in SECTIONS.items()}
     index = {k: v for k, v in INDEX.items()}
     return ('<script>(function(){var d=document,P=location.pathname,S=location.search,H=history,rs=H.replaceState,ps=H.pushState,'
-            'L=d.documentElement.lang==="cy"?"cy":"en",T=' + json.dumps(table, separators=(",", ":")) + ',I=' + json.dumps(index, separators=(",", ":")) + ';'
+            'L=d.documentElement.lang==="cy"?"cy":"en",T=' + json.dumps(table, separators=(",", ":")) + ',I=' + json.dumps(index, separators=(",", ":")) + ',W=' + json.dumps(CY_NAMES, separators=(",", ":")) + ';'
             'function fx(u){return typeof u==="string"&&u.charAt(0)==="#"?P+S+u:u}'
             'H.replaceState=function(s,t,u){return rs.call(H,s,t,fx(u))};H.pushState=function(s,t,u){return ps.call(H,s,t,fx(u))};'
             # R("person-x.html#y") -> "/en/people/x#y"; anything that is not an old page name comes back unchanged
             'function R(h,l){var m=/^(?:\\.\\/|\\/)?(cy\\/)?([a-z0-9-]+\\.html)?([?#].*)?$/.exec(h||"");if(!m||(!m[1]&&!m[2]&&!/^\\.\\//.test(h)))return h;'
             'var g=m[1]?"cy":(l||L),b=(m[2]||"index.html").slice(0,-5),r=m[3]||"",k=g==="cy"?1:0,p;'
             'if(b==="index")p=g==="cy"?"/cy/":"/";else if(I[b])p="/"+g+"/"+T[I[b]][k]+"/";'
-            'else{var i=b.indexOf("-"),x=i>0?b.slice(0,i):"";p=T[x]?"/"+g+"/"+T[x][k]+"/"+b.slice(i+1):"/"+g+"/"+b}return p+r}'
+            'else{var i=b.indexOf("-"),x=i>0?b.slice(0,i):"";p=T[x]?"/"+g+"/"+T[x][k]+"/"+(k&&W[b]?W[b]:b.slice(i+1)):"/"+g+"/"+b}return p+r}'
             'window.hcRoute=R;'
             'function fa(a){if(a.hasAttribute("hreflang"))return;var h=a.getAttribute("href");if(h==null||h.charAt(0)==="#")return;var n=R(h);if(n!==h)a.setAttribute("href",n)}'
             'function sc(n){if(n.nodeType!==1)return;if(n.tagName==="A"&&n.hasAttribute("href"))fa(n);if(n.querySelectorAll)[].forEach.call(n.querySelectorAll("a[href]"),fa)}'
@@ -185,3 +196,145 @@ def check(files, static):
             if t not in have:
                 bad.append((f, h))
     return bad
+
+
+# ---------- every page easy to find (Ifan, 16 November 2026) ----------
+FIND_OK = {"404.html"}   # pages nobody should link to
+MAX_CLICKS = 4           # the most clicks from the home page (English or Welsh) to any page
+
+
+def _lang(f):
+    return "cy" if f.startswith("cy/") else "en"
+
+
+def _targets(doc, have):
+    out = set()
+    for h in _A.findall(_SCRIPTS.sub("", doc)):
+        h = _html.unescape(h).split("#")[0].split("?")[0]
+        if not h.startswith("/") or h.startswith("//"):
+            continue
+        p = h.lstrip("/")
+        last = p.rsplit("/", 1)[-1]
+        if "." in last and not last.endswith(".html"):
+            continue
+        t = p + "index.html" if (p == "" or p.endswith("/")) else (p if last.endswith(".html") else p + ".html")
+        if t in have:
+            out.add(t)
+    return out
+
+
+def findable(files):
+    """Every page must be easy to reach. Returns a list of problems (empty when all is well):
+    - a page that no other page in its own language links to (links made by scripts, the sitemap and the
+      EN/CY switch do not count, because a reader cannot follow them to find the page);
+    - a page more than MAX_CLICKS clicks from the home page;
+    - a section's own list page (/en/people/, /en/towns/, /en/texts/...) that is not in the Menu or the footer."""
+    have = {f for f in files if f.endswith(".html")}
+    links = {f: _targets(files[f], have) for f in have}
+    into = {f: set() for f in have}
+    for f, ts in links.items():
+        for t in ts:
+            if t != f and _lang(t) == _lang(f):
+                into[t].add(f)
+    probs = []
+    for f in sorted(have - FIND_OK):
+        if not into[f]:
+            probs.append(f"{f}: no page links to it")
+    clicks = {"index.html": 0, "cy/index.html": 0}
+    todo = list(clicks)
+    while todo:
+        nxt = []
+        for f in todo:
+            for t in links.get(f, ()):
+                if t not in clicks:
+                    clicks[t] = clicks[f] + 1
+                    nxt.append(t)
+        todo = nxt
+    for f in sorted(have - FIND_OK):
+        if f in into and into[f] and clicks.get(f, 99) > MAX_CLICKS:
+            probs.append(f"{f}: {'not reachable' if f not in clicks else str(clicks[f]) + ' clicks'} from the home page (most allowed: {MAX_CLICKS})")
+    for home in ("index.html", "cy/index.html"):
+        doc = files.get(home, "")
+        menu = "".join(re.findall(r'<div class="menu" id="menu".*?</ul></div></div>', doc, re.S)) + "".join(re.findall(r"<footer\b.*?</footer>", doc, re.S))
+        inmenu = _targets(menu, have)
+        lang = _lang(home)
+        for sec in SECTIONS.values():
+            if sec[2]:
+                hub = file_for(("cy/" if lang == "cy" else "") + sec[2] + ".html")
+                if hub in have and hub not in inmenu:
+                    probs.append(f"{hub}: a section's list page, but not in the Menu or the footer")
+    return probs
+
+
+# ---------- old addresses forward to the new ones (Ifan, 17 November 2026) ----------
+# Crawlers and old links (bookmarks, weekly emails sent before 16 November) still ask for /person-x.html and
+# /cy/story-x.html. Cloudflare Pages reads _redirects and answers those with a 301 to the new address. These are not
+# pages: one rule per section covers every person, place, event... Ifan wants them taken out once Google, Bing and the
+# other search engines have stopped asking for the old addresses (SKILLS.md, "Old addresses forward to the new ones").
+# Cloudflare checks _redirects before it looks for a file, so build.py runs check_redirects() to make sure no rule can
+# catch a real file. Limits: 2,000 rules with an exact address and 100 with a :placeholder.
+def redirects(names):
+    """The forwarding rules for _redirects, from the old page names ('person-x.html', 'cy/timeline.html'...)."""
+    rules = []
+    for name in sorted(n for n in names if n.endswith(".html") and n not in STAY):
+        lang, base = _parts(name)
+        pre, _, rest = base.partition("-")
+        if lang == "cy" and base in CY_NAMES:
+            rules.append(f"/{name} {url_for(name)} 301")   # a Welsh name of its own: an exact rule, ahead of the section's
+            continue
+        if base == "index" or (rest and pre in SECTIONS and base not in INDEX):
+            continue   # the home pages stay put; section pages are covered by one rule each, below
+        new = url_for(name)
+        for old in ("/" + name, "/" + name[:-5]):
+            if old not in (new, new.rstrip("/")) and old[1:] != file_for(name):   # still there: Cloudflare finds it itself
+                rules.append(f"{old} {new} 301")
+    for pre, (en, cy, _) in SECTIONS.items():
+        rules.append(f"/{pre}-:slug.html /en/{en}/:slug 301")
+        rules.append(f"/cy/{pre}-:slug.html /cy/{cy}/:slug 301")
+    return rules
+
+
+def _rule_regex(src):
+    """The same pattern Cloudflare makes from a rule (workers-shared rules-engine: * and :name)."""
+    s = "(?P<splat>.*)".join(re.escape(p) for p in src.split("*"))
+    s = re.sub(r":([A-Za-z]\w*)", lambda m: f"(?P<{m.group(1)}>[^/]+)", s)
+    return re.compile("^" + s + "$")
+
+
+def check_redirects(rules, names, served):
+    """Problems with the rules (empty when all is well): a rule that would catch a real file or address, an old
+    address that would land somewhere other than its page, or too many rules for Cloudflare."""
+    parsed = [(r.split()[0], r.split()[1]) for r in rules]
+    static = {s: t for s, t in parsed if "*" not in s and ":" not in s}
+    dynamic = [(_rule_regex(s), t) for s, t in parsed if "*" in s or ":" in s]
+    probs = []
+    if len(static) > 2000 or len(dynamic) > 100:
+        probs.append(f"too many rules: {len(static)} exact (most 2,000), {len(dynamic)} with a placeholder (most 100)")
+
+    def go(path):
+        if path in static:
+            return static[path]
+        for rx, t in dynamic:
+            m = rx.match(path)
+            if m:
+                for k, v in m.groupdict().items():
+                    t = t.replace(":" + k, v)
+                return t
+        return None
+
+    real = set()
+    for f in served:
+        real.add("/" + f)
+        if f.endswith("index.html"):
+            real.add("/" + f[:-len("index.html")])
+        elif f.endswith(".html"):
+            real.add("/" + f[:-5])
+    for p in sorted(real):
+        if go(p) is not None:
+            probs.append(f"{p} is a real file or page, but a rule would send it to {go(p)}")
+    for name in names:
+        if name.endswith(".html") and name not in STAY and _parts(name)[1] != "index" and "/" + name not in real:
+            want, got = url_for(name), go("/" + name)
+            if got != want:
+                probs.append(f"/{name} would go to {got}, not {want}")
+    return probs

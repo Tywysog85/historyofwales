@@ -184,14 +184,15 @@ html.menu-open { overflow: hidden }
   .marquee .track a:hover, .marquee .track a:focus-visible { background-image: linear-gradient(rgba(250, 244, 230, .08), rgba(250, 244, 230, .08)), var(--mq) }
 }
 .mq-castles { --mq: url(mq/castles.webp) } .mq-kings { --mq: url(mq/kings.webp) } .mq-poets { --mq: url(mq/poets.webp) }
-.mq-saints { --mq: url(mq/saints.webp) } .mq-princes { --mq: url(mq/princes.webp) } .mq-dragons { --mq: url(mq/dragons.webp) }
+.mq-saints { --mq: url(mq/saints.webp) } .mq-princes { --mq: url(mq/princes.webp) } .mq-dragons { --mq: url(mq/dragons.webp?v=2) }
 .mq-coal { --mq: url(mq/coal.webp) } .mq-slate { --mq: url(mq/slate.webp) } .mq-song { --mq: url(mq/song.webp) }
 .mq-language { --mq: url(mq/language.webp) } .mq-rebels { --mq: url(mq/rebels.webp) } .mq-legends { --mq: url(mq/legends.webp) }
 .marquee a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px }
 /* site audit, November 2026: the band of moving words under the figures is quieter: smaller words, softer colour, so the ways in above lead */
-.marquee { padding-block: .55rem .5rem }
-.marquee .track { font-size: clamp(1.55rem, 3.6vw, 2.35rem); gap: 1.2rem; opacity: .82 }
-.marquee .track2 { font-size: clamp(1rem, 1.8vw, 1.2rem) }
+/* made about a fifth bigger again at Ifan's request (17 Nov 2026) */
+.marquee { padding-block: .65rem .6rem }
+.marquee .track { font-size: clamp(1.85rem, 4.3vw, 2.8rem); gap: 1.4rem; opacity: .82 }
+.marquee .track2 { font-size: clamp(1.2rem, 2.15vw, 1.42rem) }
 .marquee .track2 a { opacity: .62 }
 
 
@@ -1198,9 +1199,9 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .begin-card .b-s { font-size: .82rem; line-height: 1.35 }
   .hero .ticker .wrap { padding-block: .65rem .85rem }
   .hero .ticker b { font-size: 1.9rem }
-  .marquee { padding-block: .45rem .4rem }
-  .marquee .track { font-size: 2.2rem }
-  .marquee .track2 { font-size: 1.15rem }
+  .marquee { padding-block: .55rem .5rem }
+  .marquee .track { font-size: 2.65rem }
+  .marquee .track2 { font-size: 1.38rem }
   main.home > #chapters { padding-top: 2rem }
 }
 /* ---------- the map page on phones: a short opening, so "History near you" (Find, Use my location, List the places) shows sooner (site audit, November 2026) ---------- */
@@ -1215,4 +1216,59 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .map-hero .hero-credit { margin-top: .4rem; font-size: .68rem; line-height: 1.35 }
   .map-hero + main #map.page-top { padding-top: .9rem }
   .map-hero + main #map .seg { margin-bottom: .7rem }
+}
+
+/* ---------- Search you can't miss (Ifan, 17 Nov 2026) ----------
+   The top bar button says "Search" wherever there is room, and the home, Timeline, People and Map pages have a big
+   search box (search_field() in build.py). Both open the site search in src/static/search.js. */
+.search-btn .sb-l { display: none; font-size: .88rem; font-weight: 500 }
+@media (min-width: 420px) and (max-width: 1119px), (min-width: 1300px) {
+  .search-btn { width: auto; display: inline-flex; align-items: center; gap: .45rem; padding: 0 .95rem 0 .8rem }
+  .search-btn .sb-l { display: inline }
+}
+.sfield { display: flex; align-items: center; gap: .75rem; width: 100%; min-width: 0; max-width: min(40rem, 100%); min-height: 3.3rem; margin: 1.4rem 0 0; padding: .55rem .75rem .55rem 1.1rem;
+  border-radius: 999px; border: 1.5px solid rgba(240,201,119,.6); background: rgba(10,14,24,.74); color: #ece9e1; font: inherit; font-size: 1.04rem; text-align: left;
+  cursor: text; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); box-shadow: 0 10px 30px rgba(0,0,0,.25); transition: border-color .2s, background .2s }
+.sfield svg { width: 1.25rem; height: 1.25rem; flex: none; color: #f0c977 }
+.sfield .sf-ph { flex: 1 1 0; width: 0; min-width: 0; color: rgba(236,233,225,.8); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.sfield kbd { flex: none; font: 500 .75rem var(--f-mono); border: 1px solid rgba(236,233,225,.35); border-radius: 6px; padding: .12rem .5rem; color: rgba(236,233,225,.75); background: none }
+.sfield:hover, .sfield:focus-visible { border-color: #f0c977; background: rgba(20,25,38,.88) }
+.sfield:focus-visible { outline: 2px solid #f0c977; outline-offset: 3px }
+@media (hover: none), (max-width: 640px) { .sfield kbd { display: none } }
+.begin .sfield { margin: 0 0 .75rem; max-width: none }
+@media print { .sfield { display: none } }
+
+/* ---------- Step through time (Ifan, 17 Nov 2026: navigation idea 2) ----------
+   Event pages: the event before and after, at the top (_steps() in src/eventpages.py).
+   Person pages: "Lived at the same time", a row of people in order of birth (same_time_section() in build.py). */
+.ev-steps { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; margin: 0 0 1.4rem }
+.ev-step { display: grid; gap: .2rem; padding: .7rem .95rem; border: 1px solid var(--line); border-radius: 12px; background: var(--slate); color: var(--ink); text-decoration: none; min-width: 0; transition: border-color .2s }
+.ev-step small { font: 500 .72rem var(--f-mono); letter-spacing: .04em; text-transform: uppercase; color: var(--muted) }
+.ev-step b { font-weight: 600; font-size: .98rem; line-height: 1.3; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical }
+.ev-step.is-next { text-align: right }
+.ev-step:hover, .ev-step:focus-visible { border-color: var(--c, var(--gold)) }
+@media (max-width: 520px) { .ev-step { padding: .6rem .75rem } .ev-step b { font-size: .9rem } }
+.same-time .st-lead { color: var(--muted); font-size: .92rem; margin: 0 0 .8rem }
+.same-time .st-row { display: flex; flex-wrap: wrap; gap: .55rem }
+.same-time .st-row a { flex: none; display: inline-flex; align-items: center; gap: .6rem; max-width: 17rem; padding: .4rem .95rem .4rem .4rem;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--slate); color: inherit; text-decoration: none }
+.same-time .st-row a:hover, .same-time .st-row a:focus-visible { border-color: var(--c, var(--gold)) }
+.same-time .st-row a[aria-current] { border-color: var(--c, var(--gold)); background: color-mix(in srgb, var(--c, #c9a14a) 22%, var(--slate)) }
+.same-time .ava { width: 2.4rem; height: 2.4rem; font-size: .85rem; flex: none }
+.same-time .st-t { display: grid; min-width: 0; line-height: 1.25 }
+.same-time .st-t b { font-weight: 600; font-size: .93rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.same-time .st-t small { font: 500 .72rem var(--f-mono); color: var(--muted); white-space: nowrap }
+@media (max-width: 520px) { .same-time .st-row a { max-width: 100% } }
+
+/* ---------- the top of the home page on one straight edge (Ifan, 17 Nov 2026) ----------
+   The introduction box, the "Where to begin" line, the search box and the three cards share one column: the same left
+   edge as "Cymru" and the two lines under it, and the same right edge as each other. The three card titles share one
+   row, so the descriptions under them all start at the same height. */
+.hero .sub p.intro { justify-self: stretch; margin-left: 0; margin-right: 0; max-width: 50rem }
+@media (min-width: 1100px) { .hero .sub p.intro { max-width: min(50rem, 56vw) } }
+@media (max-width: 640px) { .hero .sub p.intro { margin-left: 0; margin-right: 0; padding-inline: .8rem } }
+.begin-head .begin-new { margin-left: auto }
+@media (min-width: 761px) {
+  .begin-row { grid-template-rows: auto auto; row-gap: .65rem }
+  .begin-card { grid-row: span 2; grid-template-rows: subgrid; row-gap: .25rem }
 }

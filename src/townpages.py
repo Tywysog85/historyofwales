@@ -233,7 +233,7 @@ def _english_only(r):
 
 def _place_tile(d, p):
     return (f'<a href="place-{p["id"]}.html" data-era="{p["era"]}">{g["tile_pic"](g["card_pic"](f"place-{p['id']}.html"), p["ill"])}'
-            f'<span><b>{bi(p["en"], p["cy"])}</b><span>{_dist(d)} · {e(p["year"])}</span></span></a>')
+            f'<span><b>{bi(p["en"], p["cy"])}</b><span>{_dist(d)} · {bi(p["year"], g["date_cy"](p["year"]))}</span></span></a>')
 
 
 def _map(r):
@@ -243,6 +243,61 @@ def _map(r):
             f'<svg viewBox="-20 -20 640 711" aria-hidden="true"><path class="land" d="{g["geo"]["outline"]}"/>'
             f'<circle class="h" cx="{x:.1f}" cy="{y:.1f}" r="26"/><circle class="d" cx="{x:.1f}" cy="{y:.1f}" r="9"/></svg>'
             f'<span>{bi("On the map of towns", "Ar fap y trefi")} →</span></a>')
+
+
+# ---------- around here: joining places, events and towns up (Ifan, 17 Nov 2026: navigation idea 3) ----------
+def near_towns(lat, lon, within=12, n=4):
+    """The town pages nearest a spot, nearest first."""
+    out = sorted(((km(lat, lon, r["lat"], r["lon"]), r) for r in pages_rows()), key=lambda x: x[0])
+    return [x for x in out if x[0] <= within][:n]
+
+
+def named_towns(text, n=4):
+    """Town pages whose name (English, Welsh or another form) appears in a piece of text."""
+    return [r for r in pages_rows() if _named(text, _names(r))][:n]
+
+
+def _km(d):
+    return f"{d:.0f} km" if d >= 1 else bi("under 1 km", "llai nag 1 km")
+
+
+def town_items(rows):
+    """Town cards: (distance or None, town row)."""
+    return '<ul class="tn-list">' + "".join(
+        f'<li><a href="{href(r)}"><b>{bi(r["en"].replace(" (Pembrokeshire)", ""), r["cy"])}</b>'
+        f'<small>{bi(r["la"], r["laCy"])}{"" if d is None else " · " + (_km(d) if d >= 1.5 else bi("right here", "yma"))}</small></a></li>'
+        for d, r in rows) + "</ul>"
+
+
+def mini_map(lat, lon, link, en, cy):
+    """A small map of Wales with one spot marked."""
+    x, y = g["RP"].wales_xy(lat, lon)
+    return (f'<a class="tn-map" href="{link}">'
+            f'<svg viewBox="-20 -20 640 711" aria-hidden="true"><path class="land" d="{g["geo"]["outline"]}"/>'
+            f'<circle class="h" cx="{x:.1f}" cy="{y:.1f}" r="26"/><circle class="d" cx="{x:.1f}" cy="{y:.1f}" r="9"/></svg>'
+            f'<span>{bi(en, cy)} →</span></a>')
+
+
+def around(lat, lon, place=None, map_link=None):
+    """For a historic place or an event: the town pages nearest, castles and battles nearby, and a small map."""
+    spot = {"lat": lat, "lon": lon}
+    out = ""
+    towns = near_towns(lat, lon)
+    if towns:
+        out += f'<h3 class="sub-h">{bi("Towns nearby", "Trefi gerllaw")}</h3>' + town_items(towns)
+    castles = near_castles(spot, 10, [(0, place)] if place else [])[:6]
+    if castles:
+        out += (f'<h3 class="sub-h">{bi("Castles nearby", "Cestyll gerllaw")}</h3><ul class="tn-list">' + "".join(
+            f'<li><a href="castles.html#castle-{c["q"]}"><b>{bi(c["en"], c["cy"] or c["en"])}</b><small>{_km(d)}{(" · " + e(c["y"])) if c.get("y") else ""}</small></a></li>'
+            for d, c in castles) + "</ul>")
+    bts = near_battles(spot, 12)[:4]
+    if bts:
+        out += (f'<h3 class="sub-h">{bi("Battles fought nearby", "Brwydrau gerllaw")}</h3><ul class="tn-list">' + "".join(
+            f'<li><a href="battles.html#b-{b["id"]}"><b>{bi(b["en"], b["cy"])}</b><small>{e(str(b["year"]) if b["year"] > 0 else str(-b["year"]) + " BC")} · {_km(d)}</small></a></li>'
+            for d, b in bts) + "</ul>")
+    if map_link:
+        out += mini_map(lat, lon, map_link, "On this site’s map", "Ar fap y wefan hon")
+    return f'<div class="around">{out}</div>' if out else ""
 
 
 def pages(have=()):
@@ -269,6 +324,7 @@ CSS = """
 .tn-list a{display:grid;gap:.15rem;padding:.75rem 1rem;border:1px solid var(--line);border-radius:14px;background:var(--card);color:inherit;text-decoration:none;height:100%;box-sizing:border-box;min-height:44px}
 .tn-list a:hover,.tn-list a:focus-visible{border-color:color-mix(in srgb,var(--gold) 55%,var(--line))}
 .tn-list small{color:var(--muted);font-size:.88rem}
+.around .sub-h{margin:1.8rem 0 .7rem;font-size:1.15rem}.era-places+.around{margin-top:1.8rem}.around .sub-h:first-child{margin-top:0}
 .tn-map{display:flex;align-items:center;gap:1rem;max-width:22rem;margin:1.4rem 0 0;color:inherit;text-decoration:none}
 .tn-map svg{width:7.5rem;height:auto;flex:none}
 .tn-map .land{fill:color-mix(in srgb,var(--gold) 14%,var(--slate));stroke:color-mix(in srgb,var(--gold) 45%,var(--line));stroke-width:2}

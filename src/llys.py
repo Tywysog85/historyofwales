@@ -96,7 +96,7 @@ UI = dict(
 )
 
 
-JS_V = "10"   # raise when llys3d.js or the llys-* pictures change, so browsers fetch the new ones
+JS_V = "18"   # raise when llys3d.js or the llys-* pictures change, so browsers fetch the new ones
 
 # Starts the 3D when the visitor presses "Enter the court". Slow connections, data saver, phones with 1 GB of memory or less,
 # and browsers without 3D are offered still pictures of each stop instead (src/static/llys-still-<id>.webp), with a button to
@@ -141,7 +141,7 @@ def page():
     sm = mb(["llys3d.js", "llys-h.png", "llys-n-m.webp", "llys-c-m.webp", "stone-m.webp", "stone-n-m.webp"])
     size_en, size_cy = f"about {big:.1f} MB, {sm:.1f} MB on a phone", f"tua {big:.1f} MB, {sm:.1f} MB ar ffôn"
     stills = all(os.path.exists(os.path.join(st, f"llys-still-{s['id']}.webp")) for s in STOPS)
-    poster = "llys-poster.webp" if os.path.exists(os.path.join(st, "llys-poster.webp")) else "gallery/anci-llys-rhosyr.webp"
+    poster = (f"llys-poster.webp?v={JS_V}" if os.path.exists(os.path.join(st, "llys-poster.webp")) else "gallery/anci-llys-rhosyr.webp")
     stage = (f'<div class="ll-stage ll-rh" id="ll-stage"><img class="ll-poster" src="{poster}" alt="" width="1600" height="900" loading="lazy" decoding="async">'
              f'<div class="ll-start"><p>{bi(f"The court is drawn on your device, so it takes a moment to load ({size_en}). Sound on.", f"Caiff y llys ei dynnu ar eich dyfais, felly mae’n cymryd eiliad i lwytho ({size_cy}). Gyda sain.")}</p>'
              f'<p class="ll-slow-msg">{bi("Your connection looks slow, so here are pictures of the court instead.", "Mae’ch cysylltiad yn edrych yn araf, felly dyma luniau o’r llys yn lle hynny.")}</p>'
@@ -206,9 +206,10 @@ CSS = """
 .ll-grip::before { content: ""; position: absolute; left: 1rem; right: 1rem; top: .45rem; height: 4px; border-radius: 4px; background: rgba(255,255,255,.38) }
 .ll-ui .ll-n { cursor: grab; touch-action: none; user-select: none; padding-right: 5.5rem }
 .ll-panel.dragging, .ll-panel.dragging .ll-grip, .ll-panel.dragging .ll-n { cursor: grabbing }
-.ll-tab { position: absolute; bottom: .7rem; left: 50%; transform: translateX(-50%); background: rgba(12,15,22,.88); color: #f6f1e6; border: 1px solid color-mix(in srgb, var(--gold) 55%, transparent); border-radius: 999px; padding: .45rem 1rem; font: 600 .85rem var(--f-sans, inherit); cursor: pointer; white-space: nowrap; backdrop-filter: blur(6px) }
+.ll-tab { position: absolute; bottom: .7rem; right: .7rem; background: rgba(12,15,22,.88); color: #f6f1e6; border: 1px solid color-mix(in srgb, var(--gold) 55%, transparent); border-radius: 999px; padding: .45rem 1rem; font: 600 .85rem var(--f-sans, inherit); cursor: pointer; white-space: nowrap; backdrop-filter: blur(6px) }
 .ll-tab:hover, .ll-tab:focus-visible { background: rgba(12,15,22,.97) }
-@media (pointer: coarse) { .ll-tab { bottom: auto; top: 3.3rem } }   /* on touch screens the stick and the plan have the bottom corners */
+@media (pointer: coarse) { .ll-tab { bottom: auto; top: 3.6rem } }   /* on the right, where the text box was (Ifan); on touch screens the box sits at the top */
+@media (max-width: 700px) { .ll-tab { top: 3.3rem } }
 .ll-stick { display: none; position: absolute; left: 1rem; bottom: 1rem; width: 110px; height: 110px; border-radius: 50%; border: 2px solid rgba(255,255,255,.45); background: rgba(8,10,16,.35); touch-action: none }
 .ll-stick i { position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px; border-radius: 50%; background: rgba(242,193,78,.85) }
 @media (pointer: coarse) { .ll-stick { display: block } .ll-panel { bottom: auto; top: 3.6rem; max-height: 40% } .ll-help { display: none } }

@@ -36,7 +36,7 @@ import { fireLoop } from "./firesound.js";
 import { flames } from "./flame.js";
 import { harp } from "./harp.js";
 import { pushWall } from "./pushwall.js";
-import { dragPanel } from "./panelmove.js";
+import { dragPanel, tabWhereBox } from "./panelmove.js";
 
 export function rng(seed) { return function () { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
 export const smooth = (a, b, x) => { const t = Math.max(0, Math.min(1, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
@@ -222,6 +222,7 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
   // ---------- helpers for the scene ----------
   const walls = [];   // [x1, z1, x2, z2, half thickness, bottom, top]: what you bump into
   const posts = [];   // [x, z, radius]
+  const heads = [];   // [x, z, sill, head] of every opening with a lintel: so that check() can find doors too low to walk through
   const anim = [];    // functions (time, dt) run every frame
   const wT = { value: 0 };   // the wind's clock, shared by the trees, the grass and the water (still when motion is reduced)
   // a box with its texture at true size; a material with grain (oak, boards) has the grain run along each face's longer side
@@ -322,7 +323,7 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
     let at = 0;
     gaps.slice().sort((a, b) => a[0] - b[0]).forEach(([c, w]) => {
       if (c - w / 2 > at) wallSeg(x1 + ux * at, z1 + uz * at, x1 + ux * (c - w / 2), z1 + uz * (c - w / 2), h, t, mat, y0);
-      if (lintel) block(w + .1, h - lintel, t, mat, x1 + ux * c, y0 + lintel + (h - lintel) / 2, z1 + uz * c, -Math.atan2(uz, ux));
+      if (lintel) { block(w + .1, h - lintel, t, mat, x1 + ux * c, y0 + lintel + (h - lintel) / 2, z1 + uz * c, -Math.atan2(uz, ux)); heads.push([x1 + ux * c, z1 + uz * c, y0, y0 + lintel]); }
       at = c + w / 2;
     });
     if (L > at) wallSeg(x1 + ux * at, z1 + uz * at, x2, z2, h, t, mat, y0);
@@ -425,7 +426,9 @@ transformed += objectNormal * sin(wtime * 6.5 + dot(position, vec3(91., 73., 57.
       return { bg, lg, half, cr: (bb.max.x - bb.min.x + bb.max.z - bb.min.z) / 4 / H };
     });
     // the far form: two crossed cards with the tree's picture, front and side, from one picture sheet for all kinds
-    const CELL = small ? 256 : 512, rows = KINDS.length, rt = new THREE.WebGLRenderTarget(CELL * 2, CELL * rows, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter });
+    // each picture sits inside its cell with a clear margin round it: the small copies a far card uses blur neighbouring
+    // cells together, and without the margin a strip of the next tree showed as green streaks above the far trees (Ifan)
+    const CELL = small ? 256 : 512, PAD = CELL / 8, PF = PAD / CELL, rows = KINDS.length, rt = new THREE.WebGLRenderTarget(CELL * 2, CELL * rows, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter });
     // far off, a picture's small copies average its leaves with the gaps between them and the tree would thin away to
     // nothing: so the further off, the more of each copy counts as leaf
     const impM = new THREE.MeshStandardMaterial({ map: rt.texture, alphaTest: .42, side: THREE.DoubleSide, roughness: .9 });
@@ -442,7 +445,7 @@ if (diffuseColor.a < alphaTest) discard;`);
         const g = new THREE.PlaneGeometry(f.half * 2, f.half * 2); g.translate(0, .5, 0); if (side) g.rotateY(Math.PI / 2);
         const uv = g.attributes.uv, p = g.attributes.position, n = g.attributes.normal;
         for (let i = 0; i < uv.count; i++) {
-          uv.setXY(i, (side + uv.getX(i)) / 2, (k + uv.getY(i)) / rows);
+          uv.setXY(i, (side + PF + uv.getX(i) * (1 - 2 * PF)) / 2, (k + PF + uv.getY(i) * (1 - 2 * PF)) / rows);
           const along = side ? -p.getZ(i) : p.getX(i), nn = new THREE.Vector3(side ? .35 : along / f.half * .5, .9 + (p.getY(i) - .5) * .8, side ? along / f.half * -.5 : .35).normalize(); n.setXYZ(i, nn.x, nn.y, nn.z);
         }
         return g;
@@ -488,7 +491,7 @@ if (diffuseColor.a < alphaTest) discard;`);
         Object.assign(bcam, { left: -f.half, right: f.half, bottom: .5 - f.half, top: .5 + f.half }); bcam.updateProjectionMatrix();
         [0, 1].forEach((side) => {
           bcam.position.set(side ? 5 : 0, .5, side ? 0 : 5); bcam.lookAt(0, .5, 0);
-          rt.viewport.set(side * CELL, k * CELL, CELL, CELL); rt.scissor.copy(rt.viewport); rt.scissorTest = true;
+          rt.viewport.set(side * CELL + PAD, k * CELL + PAD, CELL - 2 * PAD, CELL - 2 * PAD); rt.scissor.copy(rt.viewport); rt.scissorTest = true;
           renderer.setRenderTarget(rt); renderer.render(bs, bcam);
         });
         bs.remove(mb, ml);
@@ -1020,7 +1023,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; }
     const sr = AC.sampleRate, nb = AC.createBuffer(1, sr * 4, sr), d = nb.getChannelData(0);
     let b0 = 0, b1 = 0, b2 = 0; for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; b0 = .99765 * b0 + w * .099; b1 = .963 * b1 + w * .2965; b2 = .57 * b2 + w * 1.0527; d[i] = (b0 + b1 + b2 + w * .1848) * .2; }
-    const master = AC.createGain(); master.gain.value = .65; master.connect(AC.destination);
+    const master = AC.createGain(); master.gain.value = .15; master.connect(AC.destination);   // Ifan, 17 Nov: still too loud. Ears hear loudness in steps of about 10 dB, so small cuts go unnoticed: this is about half as loud as .44
     const loop = (f, q, type = "bandpass") => { const s = AC.createBufferSource(); s.buffer = nb; s.loop = true; s.playbackRate.value = .5 + Math.random() * .1; const fl2 = AC.createBiquadFilter(); fl2.type = type; fl2.frequency.value = f; fl2.Q.value = q; const g = AC.createGain(); g.gain.value = 0; s.connect(fl2); fl2.connect(g); g.connect(master); s.start(); return { g, f: fl2 }; };
     // the hall's talk: noise shaped by the rise and fall of many voices; a stream where there is water near
     snd = { wind: loop(500, .6), sea: loop(260, .4, "lowpass"), rumble: loop(180, .7, "lowpass"), talk: [loop(420, 1.4), loop(950, 1.6)], brook: loop(2400, .5), fire: fireLoop(AC, master, new URL("court/fire.mp3", import.meta.url).href), harpM: harp(AC, master), master, crackT: 0, harpT: 2, note: 0, birdT: 3, talkT: 0, larkT: 3, larkOn: 0, callT: 5, bleatT: 5, barkT: 6, songT: 4 };
@@ -1152,7 +1155,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     const k = b.dataset.k;
     if (k === "tour" || k === "next") goStop(cur + 1);
     else if (k === "prev") goStop(cur - 1);
-    else if (k === "hide") { mini = true; panel.hidden = true; tab.hidden = cur < 0; dismissed = cur; tab.focus({ preventScroll: true }); }
+    else if (k === "hide") { mini = true; tabWhereBox(panel, tab, host); panel.hidden = true; tab.hidden = cur < 0; dismissed = cur; tab.focus({ preventScroll: true }); }
     else if (k === "show") { mini = false; tab.hidden = true; panel.hidden = false; panel.querySelector("h2").focus({ preventScroll: true }); }
     else if (k === "snd") { soundOn = !soundOn; setSnd(); if (soundOn) { if (!AC) startSound(); else AC.resume(); } else if (AC) AC.suspend(); }
     else if (k === "fs") { const fs = document.fullscreenElement; if (fs) document.exitFullscreen(); else if (host.requestFullscreen) host.requestFullscreen().catch(() => {}); }
@@ -1197,7 +1200,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.x = e.clientX; drag.y = e.clientY; drag.moved += Math.abs(dx) + Math.abs(dy);
     const k = e.pointerType === "touch" ? .006 : .0045;
     if (fly) { look2.yaw = me.yaw; look2.pitch = me.pitch; fly = null; fade.style.opacity = "0"; }
-    look2.yaw += dx * k; look2.pitch = clamp(look2.pitch + dy * k, -1.25, 1.25);
+    look2.yaw -= dx * k; look2.pitch = clamp(look2.pitch - dy * k, -1.25, 1.25);   // drag right to turn right, drag up to look up (turned round at Ifan’s request)
   });
   canvas.addEventListener("pointerup", (e) => {
     if (drag && drag.moved < 6) {
@@ -1338,6 +1341,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     const blockedAt = (x, z, fy) => (S.blocked && S.blocked(x, z)) || walls.some(([x1, z1, x2, z2, ht, b, t]) => { if (fy + 1.6 < b || fy + .3 > t) return false; const vx = x2 - x1, vz = z2 - z1, L2 = vx * vx + vz * vz || 1, tt = Math.max(0, Math.min(1, ((x - x1) * vx + (z - z1) * vz) / L2)); return Math.hypot(x - x1 - vx * tt, z - z1 - vz * tt) < ht + .05; });
     const out = [];
     for (const f of figs) { const fy = floor(f.x, f.z), w = wet(f.x, f.z); if (w - f.y > .12) out.push(["in water", f.k, +f.x.toFixed(1), +f.z.toFixed(1), +(w - f.y).toFixed(2)]); if (!f.sit && Math.abs(f.y - fy) > .2) out.push([f.y > fy ? "floating" : "sunk", f.k, +f.x.toFixed(1), +f.z.toFixed(1), +(f.y - fy).toFixed(2)]); }
+    heads.forEach(([x, z, sill, head]) => { const fy = floor(x, z); if (sill - fy < .5 && head - fy < 1.9 && head - fy > -.3) out.push(["low doorway", +x.toFixed(1), +z.toFixed(1), +(head - fy).toFixed(2)]); });
     walkers.forEach((w, i) => { for (let j = 0; j < w.path.length - 1; j++) { const [x1, z1] = w.path[j], [x2, z2] = w.path[j + 1], L = Math.hypot(x2 - x1, z2 - z1); for (let d = 0; d <= L; d += 1) { const x = x1 + (x2 - x1) * d / L, z = z1 + (z2 - z1) * d / L, y = floor(x, z); if (wet(x, z) - y > .12) { out.push(["walker in water", i, +x.toFixed(1), +z.toFixed(1)]); return; } if (blockedAt(x, z, y)) { out.push(["walker through a wall", i, +x.toFixed(1), +z.toFixed(1)]); return; } } } });
     return out;
   }
