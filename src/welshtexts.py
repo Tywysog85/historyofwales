@@ -24,13 +24,14 @@ import welshtexts_e as _E
 import welshtexts_f as _F
 import welshtexts_g as _G
 import welshtexts_h as _H
+import welshtexts_i as _I
 import welshtexts_poems as _P
 
-TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS + _H.TEXTS
-PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES, **_H.PAGES}
-FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS}
-CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES}
-REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS}
+TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS + _H.TEXTS + _I.TEXTS
+PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES, **_H.PAGES, **_I.PAGES}
+FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS, **_I.FIGS}
+CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES, **_I.CITES}
+REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS, **_I.REFS}
 POEMS = _P.POEMS
 BY_ID = {t["id"]: t for t in TEXTS}
 for _t in TEXTS:
@@ -100,6 +101,23 @@ GROUPS = [
                 ("Iolo Goch’s speech", "Araith Iolo Goch", "person-iolo-goch"),
                 ("The giants of Wales", "Cewri Cymru", T("giants")),
                 ("The oldest animals", "Yr Anifeiliaid Hynaf", T("animals"))]),
+    dict(id="saints-lives", en="The lives of the saints", cy="Bucheddau’r saint", era="saints",
+         introEn="The Lives of the Welsh saints, written in Latin and in Welsh in the Middle Ages: Dewi and Beuno, Gwenfrewi and her well, Cadog, Illtud and their schools, and the saints of the sea coasts.",
+         introCy="Bucheddau’r saint Cymreig, a ysgrifennwyd yn Lladin ac yn Gymraeg yn yr Oesoedd Canol: Dewi a Beuno, Gwenfrewi a’i ffynnon, Cadog, Illtud a’u hysgolion, a saint glannau’r môr.",
+         items=[("The Welsh Life of Dewi", "Buchedd Dewi", T("buchedd-dewi")),
+                ("Rhygyfarch’s Life of Dewi", "Buchedd Dewi gan Rygyfarch", T("vita-davidis")),
+                ("The Welsh Life of Beuno", "Buchedd Beuno", T("buchedd-beuno")),
+                ("The Life of Gwenfrewi", "Buchedd Gwenfrewi", T("vita-gwenfrewi")),
+                ("Lifris’s Life of Cadog", "Buchedd Cadog gan Lifris", T("vita-cadoci")),
+                ("The Life of Gwynllyw", "Buchedd Gwynllyw", T("vita-gwynllyw")),
+                ("The Life of Tathyw", "Buchedd Tathyw", T("vita-tathyw")),
+                ("The Life of Illtud", "Buchedd Illtud", T("vita-illtud")),
+                ("The Life of Padarn", "Buchedd Padarn", T("vita-padarn")),
+                ("The Life of Cybi", "Buchedd Cybi", T("vita-cybi")),
+                ("The Life of Brynach", "Buchedd Brynach", T("vita-brynach")),
+                ("The Life of Carannog", "Buchedd Carannog", T("vita-carannog")),
+                ("The Life of Collen", "Buchedd Collen", T("collen")),
+                ("The descent of the saints", "Bonedd y Saint", T("saints-descent"))]),
     dict(id="foreign", en="Tales from abroad, told in Welsh", cy="Chwedlau o dramor, yn Gymraeg", era="medieval",
          introEn="The scholars of medieval Wales put the great stories of Europe into Welsh: the Seven Sages, Charlemagne and Roland, the Holy Grail, Bevis, Troilus.",
          introCy="Rhoddodd ysgolheigion Cymru’r Oesoedd Canol storïau mawr Ewrop yn Gymraeg: y Saith Doethion, Siarlymaen a Rolant, y Greal Sanctaidd, Bown, Troelus.",
