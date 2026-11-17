@@ -132,7 +132,7 @@ def page_info(path, title, first=None):
     en, cy = author()
     t = title.replace(" · History of Wales", "")
     sep = ' <span class="pi-sep" aria-hidden="true">·</span> '
-    who = f'{bi("Written by", "Ysgrifennwyd gan")} <b>{bi(en, cy)}</b>'
+    who = f'{bi("By", "Gan")} <b>{bi(en, cy)}</b>'
     pub = ""
     if first:
         pub = sep + bi("First published", "Cyhoeddwyd gyntaf") + f' <time datetime="{first}">{bi(g["_news_date"](first), g["_news_date"](first, True))}</time>'
