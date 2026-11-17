@@ -1,0 +1,550 @@
+=== SOURCE: https://hillforts.arch.ox.ac.uk/records/WA0071.html
+TITLE: Atlas of Hillforts:  Llanymynech Hill
+Atlas of Hillforts: Llanymynech Hill
+Atlas of Hillforts of Britain and Ireland
+WA0071 Llanymynech Hill, Montgomeryshire
+LiDAR 1m DTM Hillshade
+Satellite Imagery
+Scroll left/right to view further images.
+HER: Clwyd Powys 50650 (None); Shropshire MSA828
+NMR: SJ 22 SE (92487)
+SM: 100478 (England)
+NGR: SJ264221
+X: 326479 Y: 322138 (OSGB36)
+Summary
+Very large contour hillfort, at c. 57ha one of the largest in Britain. Straddles the England /Wales border where the Afon Vyrnwy, Tanat and Cain reach the Severn plain at Llanymynech. Sides steep so little defence needed, but mineral extraction (important copper source in Iron Age to Roman periods), later quarrying and golf course development have obscured many features. To N, Blodwell Rock (Atlas No 0041). Moderate, low single rampart on S and W, later incorporated into construction of Offa's Dyke, and gaps here modern. On N and E c. 300m of double and triple (in places) ramparts visible. Near middle of N rampart inturned entrance, cut off by later banks and ditches, now damaged, and, now obscured by buildings and gardens. Remains of another entrance on NE side. Two other gaps on S and W, with no inturns, probably modern, and probably more. Golf course in interior and public footpaths over site. Important site for extraction of copper, zinc and lead ores from Iron Age to Roman period, but golf course has obscured many associated features. Pipe trench for reservoir 1981 produced hearth, pit and charcoal, giving C14 dates of 2020 BP (162 BC- AD 53) and 2170 BP (363 BC-119 BC). Copper alloy from layers here showed hillfort in existence before late 2nd century BC, metallurgy subsequently taking place, probably involving ores from Llanymynech itself, with possible production of brass. Also evidence to suggest that ores mined and used for manufacture of bronze weapons and implements from later Bronze Age onwards, and a cave known as the 'Ogof' inside the hillfort probably a Roman mine. Numerous observations on site by CPAT and other bodies from 1970's onwards. Folklore connections with Caratacus. On 1st Ed. OS map (1875).
+Status
+Citizen Science: ✗
+Reliability of Data: Confirmed
+Reliability of Interpretation: Confirmed
+Location
+X: -344171 Y: 6944572 (EPSG: 3857)
+Longitude: -3.0917436816086865 Latitude: 52.79176006007023 (EPSG:4326)
+Country: Wales; England
+Current County or Unitary Authority: Powys; Shropshire
+Historic County: Montgomeryshire; Shropshire
+Current Parish/Community/Council/Townland: Carreghofa; Llanymynech and Pant
+Monument Condition
+Site much damaged by houses, gardens and quarrying. Golf course in interior and public footpaths over site. Past mineral extraction from prehistoric times on part of site, but golf course has obscured many features.
+Condition:
+Extant
+✓
+Cropmark
+✗
+Likely Destroyed
+✓
+Land Use
+Golf course and buildings, scrub and bare rock.
+Current Use:
+Woodland
+✗
+Commercial Forestry Plantation
+✗
+Parkland
+✓
+Pasture (Grazing)
+✗
+Arable
+✗
+Scrub/Bracken
+✓
+Bare Outcrop
+✗
+Heather/Moorland
+✗
+Heath
+✗
+Built-up
+✓
+Coastal Grassland
+✗
+Other
+✓
+Landscape
+Hillfort Type
+Very large contour hillfort, at c. 57ha one of the largest in Britain. Straddles the England /Wales border where the Afon Vyrnwy, Tanat and Cain reach the Severn plain. Sides steep so little defence needed.
+Type:
+Contour Fort
+✓
+Partial Contour Fort
+✗
+Promontory Fort
+✗
+Hillslope Fort
+✗
+Level Terrain Fort
+✗
+Marsh Fort
+✗
+Multiple Enclosure Fort
+✗
+Topographic Position
+Position:
+Hilltop
+✓
+Coastal Promontory
+✗
+Inland Promontory
+✗
+Valley Bottom
+✗
+Knoll/Hillock/Outcrop
+✗
+Ridge
+✗
+Cliff/Plateau-edge/Scarp
+✗
+Hillslope
+✗
+Lowland
+✗
+Spur
+✗
+Dominant Topographic Feature: Hill top
+Aspect:
+North
+✗
+Northeast
+✗
+East
+✗
+Southeast
+✗
+South
+✗
+Southwest
+✗
+West
+✗
+Northwest
+✗
+Level
+✓
+Altitude: 200.0m
+Boundary
+Part of site in Wales (Powys), part in England (Shropshire).
+Boundary Type: National
+Dating Evidence
+Charcoal from pit gave C14 dates of 2020 BP (162 BC-AD 53) and 2170 BP (363 BC-119 BC). Copper alloy from layers showed hillfort in existence before late 2nd century BC. Evidence that ores mined and used for manufacture of bronze weapons and implements from later Bronze Age onwards and cave known as the 'Ogof' inside the hillfort probably a Roman mine. Hoard of 33 coins dating between 30 BC and AD 161 from the Ogof.
+Reliability: B - Medium
+Principal Activity:
+Pre 1200BC
+✗
+1200BC - 800BC
+✗
+800BC - 400BC
+✗
+400BC - AD50
+✓
+AD50 - AD400
+✓
+AD400 - AD 800
+✗
+Post AD800
+✗
+Unknown
+✗
+Other Activity:
+Pre Hillfort:
+None
+Post Hillfort:
+None
+Evidence:
+Artefactual:
+Roman coin hoard.
+C14:
+Charcoal from pit gave dates of 2020 BP (162BC-53AD) and 2170 BP (363BC- 119BC).
+Other:
+Copper alloy from layers showed hillfort in existence before late 2nd century BC.
+Other:
+Evidence to suggest that ores mined and used for manufacture of bronze weapons and implements from later Bronze Age onwards and there is a cave known as the Ogof inside the hillfort probably Roman mine.
+Investigation History
+Finds and antiquarian references from 18th century - no details. On 1st Ed. OS map (1875). CPAT observations during construction of service pipes for new reservoir at site 1981. CPAT trench over middle rampart as part of Severn Trent works 1995. CPAT detailed measured survey of local Llanymynech Heritage Area 2004. Numerous observations and watching briefs by CPAT and other bodies from 1970's onwards.
+Investigations:
+1st Identified Map Depiction (1875):
+OS map.
+Excavation (1981):
+CPAT observations during construction of service pipes.
+Excavation (1995):
+CPAT trench over middle rampart as part of Severn Trent works
+Other (2004):
+CPAT detailed measured survey of Heritage Area 2004.
+1st Identified Written Reference (None):
+References to site - no details.
+1st Identified Written Reference (None):
+Antiquarian references - no details.
+Other (None):
+Numerous observations and watching briefs by CPAT and other bodies.
+Interior Features
+Pipe trench for reservoir 1981 produced hearth, pit and charcoal. Hoard of 33 coins dating between 30 BC and AD 161 from the Ogof. Hollows visible, buts site features much obscured by golf course and uncertain.
+Water Source
+Spring on site.
+Source:
+None
+✗
+Spring
+✓
+Stream
+✗
+Pool
+✗
+Flush
+✗
+Well
+✗
+Other
+✗
+Surface
+Hollows visible, buts site features much obscured by golf course and uncertain.
+Interior Features (Surface):
+No Known Features
+✗
+Round Stone Structures
+✗
+Rectangular Stone Structures
+✗
+Curvilinear Platforms
+✗
+Other Roundhouse Evidence
+✗
+Pits
+✗
+Quarry Hollows
+✗
+Other
+✓
+Excavation
+Pipe trench for reservoir 1981 produced hearth, pit and charcoal.
+Interior Features (Excavation):
+No Known Excavation
+✗
+Pits
+✓
+Postholes
+✗
+Roundhouses
+✗
+Rectangular Structures
+✗
+Roads/Tracks
+✗
+Quarry Hollows
+✗
+Other
+✓
+Nothing Found
+✗
+Geophysics
+None
+Interior Features (Geophysics):
+No Known Geophysics
+✓
+Pits
+✗
+Roundhouses
+✗
+Rectangular Structures
+✗
+Roads/Tracks
+✗
+Quarry Hollows
+✗
+Other
+✗
+Nothing Found
+✗
+Finds
+Pipe trench for reservoir 1981 produced hearth, pit and charcoal. Hoard of 33 coins dating between 30 BC and AD 161 from the Ogof.
+Interior (Finds):
+No Known Finds
+✗
+Pottery
+✗
+Metal
+✗
+Metalworking
+✗
+Human Bones
+✗
+Animal Bones
+✗
+Lithics
+✗
+Environmental
+✓
+Other
+✓
+Aerial
+None
+Interior Features (Aerial):
+APs Not Checked
+✓
+None
+✗
+Roundhouses
+✗
+Rectangular Structures
+✗
+Pits
+✗
+Postholes
+✗
+Roads/Tracks
+✗
+Other
+✗
+Entrances
+Near middle of N rampart inturned entrance, cut off by later banks and ditches, now damaged, and, now obscured by buildings and gardens. Remains of another on NE side. Two other gaps on S and W, with no inturns, probably modern and probably more gaps.
+Total Number of Breaks Through Ramparts:
+5:
+Three gaps on S and W with no inturns probably modern. Probably more but not determined.
+Number of Possible Original Entrances:
+2:
+None
+Guard Chambers: ✗
+Chevaux de Frise: ✗
+Entrances:
+1. In-turned (North):
+Damaged.
+2. Simple Gap (North east):
+Damaged and obscured.
+Enclosing Works
+Moderate, low single rampart on S and W, later incorporated into construction of Offa's Dyke and gaps here modern. On N and E c. 300m of double and triple (in places) ramparts visible. Pipe trench excavation produced loose limestone rubble construction and vertically faced at rear.
+Enclosed Area:
+Area 1:
+57.0ha.
+Total:
+57.0ha.
+Total Footprint Area: Noneha.
+Ramparts
+None
+Multi-period Enclosure System:
+✗
+None
+Ramparts Form a Continuous Circuit:
+✓
+Difficult to ascertain in detail.
+Number of Ramparts:
+NE Quadrant:
+2
+SE Quadrant:
+2
+SW Quadrant:
+1
+NW Quadrant:
+1
+Total:
+2
+Morphology
+Current Morphology:
+Partial Univallate
+✓
+Univallate
+✗
+Partial Bivallate
+✓
+Bivallate
+✗
+Partial Multivallate
+✗
+Multivallate
+✗
+Unknown
+✗
+Detailed Morphology:
+Partial Univallate
+✗
+Univallate
+✗
+Partial Bivallate
+✗
+Bivallate
+✗
+Partial Multivallate
+✗
+Multivallate
+✗
+Surface Evidence
+None
+Enclosing Works (Surface):
+None
+✗
+Earthen Bank
+✓
+Stone Wall
+✗
+Rubble
+✓
+Wall-walk
+✗
+Evidence of Timber
+✗
+Vitrification
+✗
+Other Burning
+✗
+Palisade
+✗
+Counter Scarp Bank
+✗
+Berm
+✗
+Unfinished
+✗
+Other
+✗
+Excavated Evidence
+Pipe trench excavation produced loose limestone rubble construction and vertically faced at rear.
+Enclosing Works (Excavation):
+None
+✗
+Earthen Bank
+✓
+Stone Wall
+✓
+Murus Duplex
+✗
+Timber-framed
+✗
+Timber-laced
+✗
+Vitrification
+✗
+Other Burning
+✗
+Palisade
+✗
+Counter Scarp Bank
+✓
+Berm
+✗
+Unfinished
+✗
+No Known Excavation
+✗
+Other
+✗
+Other
+Gang Working:
+✗
+None
+Ditches:
+✓
+Total number of ditches not defined.
+Number of Ditches: None
+Annex:
+✗
+None
+References
+Barnwell, E. L. 1870. The early antiquities of the county of Montgomeryshire, The Montgomeryshire Collections, 3, 415-52.
+Fox, C. and Hemp, W. J. 1926. Llanymynech and Blodwell Hillforts, Arch Camb, 81, 395-400.
+Jones, N. W., Silvester, R. J. and Britnell, W. J. 2003. Montgomery Canal Conservation Management Strategy. Landscape Archaeology Assessment, Unpublished report, Welshpool: CPAT.
+Jones, N. W., Hankinson, R. and Silvester, R. J. 2012. Llanymynech Hill: Cultural Heritage and Management, Unpublished report, Welshpool: CPAT.
+Musson, C. R. 1981. Llanymynech Hillfort, Arch in Wales, 21, 31.
+Musson, C. 2012. Montgomeryshire hillforts and enclosures from the air, in Britnell, W.J. and Silvester, R.J. (eds) Reflections on the past. Essays in honour of Frances Lynch. Cambrian Archaeological Association, 351-368.
+Musson, C. R. and Northover, J. P. 1989. Llanymynech Hillfort, Powys and Shropshire: observations on construction work 1981, The Montgomeryshire Collections, 77, 15-26.
+Royal Commission on the Ancient and Historical Monuments and Constructions in Wales and Monmouthshire, 1911. An Inventory of the Ancient Monuments in Wales and Monmouthshire, I, County of Montgomery, London: HMSO.
+Links
+Atlas of Hillforts:
+https://experience.arcgis.com/experience/40ccda26452f427a9f081506958e1d81/#data_s=id%3Aacf7b6cc651c4bc1a392992140d959ca-1cbc55d5d6c9413a8e28ea115b03f70f%3A71&widget_23=active_datasource_id:acf7b6cc651c4bc1a392992140d959ca,center:-344171%2C6944572%2C102100,scale:10000,rotation:0
+Wikidata:
+https://www.wikidata.org/entity/Q31061588
+Terms of Use
+This work is licensed under CC BY-SA 4.0 and should be cited as:
+Lock, Gary and Ralston, Ian. 2024. Atlas of Hillforts of Britain and Ireland . Available at: https://hillforts.arch.ox.ac.uk
+Document Version 1.1
+
+=== SOURCE: https://coflein.gov.uk/en/site/307004
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/307004)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Ogof, Llanymynech Hill, Alleged Roman Copper Mine
+Details
+Images
+Related Sites
+Related Archives
+Title Ogof, Llanymynech Hill, Alleged Roman Copper Mine
+NPRN 307004
+Map Reference SJ22SE
+Grid Reference SJ2656022210
+Unitary (Local) Authority Powys
+Old County Montgomeryshire
+Type Of Site COPPER MINE
+Period Roman
+Loading Map
+Description Much RB material has been encountered in copper-workings, comprising chambers, galleries and shafts, including coin hoards and burials, 2nd-4th c. AD.
+(source Os495card; SJ22SE10)
+Recent (1981) excvations on the Llanymynech Hill enclosure defences (Nprn92487, Musson & Northover 1989) indicate metalworking from a local source from c.200BC.
+RCAHMW AP965131/41-3
+J.Wiles 13.11.02
+Resources Download Type Source Description pdf CPAT - Clwyd-Powys Archaeological Trust Reports Clwyd-Powys Archaeological Trust Report No 1407 entitled: 'Llanymynech Ogof: Archaeological Evaluation 2016' prepared by R Hankinson 2016. pdf CPAT - Clwyd-Powys Archaeological Trust Reports Clwyd-Powys Archaeological Trust Report No 1313 entitled: 'Caves of North-East Wales: Archaeological Assessment 2014-2015' prepared by Richard Hankinson 2015. pdf CPAT - Clwyd-Powys Archaeological Trust Reports Clwyd-Powys Archaeological Trust Report No 1320 entitled: 'Walton Basin, Radnorshire: Geophysical Survey and Excavations 2014-15' prepared by Richard Hankinson 2015.
+
+=== SOURCE: https://historicengland.org.uk/listing/the-list/list-entry/1021412 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.shropshirewildlifetrust.org.uk/nature-reserves/llanymynech-rocks
+TITLE: Llanymynech Rocks | Shropshire Wildlife Trust
+Llanymynech Rocks
+Share
+facebook
+email
+whatsapp
+threads
+Shropshire and Beyond
+Llanymynech Rocks
+Butterflies
+Geological interest
+Stunning views
+Old quarries with great botanical treasures.
+Location
+Underhill Lane off the A483
+Llanymynech
+Shropshire
+SY10 9RB
+Know before you go
+Size
+10 hectares
+Entry fee
+No
+Parking information
+There is a small car park located at the end of a narrow lane called Underhill Lane, off the A483 at Pant.
+Grazing animals
+Sheep are present for several months a year.
+Access
+Turn into Underhill Lane off the A483 in Pant and park in the car park.
+Accessibility: Amber
+Rough but surfaced paths lead from the car park to the Nature Reserve, up a slight decline. This surfaced path continues through the reserve to the view point. Further tracks in the Reserve are not surfaced. There are some kissing gates on the site.
+Dogs
+Dogs permitted
+Grazing animals present some of the year.
+When to visit
+Opening times
+Open at all times
+Best time to visit
+April to August
+About the reserve
+From the Welshpool direction, the dramatic cliff face of the quarry confronts you miles before you get to Llanymynech, rising suddenly from the low-lying, flat fields around the Morda and Vyrnwy rivers. The hills here mark the beginning of the Oswestry uplands, a limestone outcrop that continues up into north-east Wales.
+Mining and quarrying on a small scale were carried out here for more than 2000 years, right up until the First World War. Reminders of this ancient industry can be seen in the old stone tramways and a winding house. The old quarries were designated a nature reserve in 1972 and much of it has regenerated as woodland; ash trees twined in wild clematis, or old man’s beard, as it is also known, on account of the smoky wreathes of seed-heads that turn bushes and trees white here in autumn.
+But the greatest botanical treasures are found in the short grassland and old spoil heaps directly beneath the cliff. Bee and pyramidal orchids grow here, along with the bright yellow rock rose and a whole herb garden of aromatic herbs – thyme , marjoram and wild basil. Wild clematis becomes a problem here; only the determined efforts of the Trust’s volunteers and a small flock of Hebridean sheep prevent it smothering the flower-rich swards.
+New glades are being opened up and small-scale felling carried out to open up a corridor of light for butterflies. Pearl-bordered fritillaries , re-introduced on the Welsh side of the reserve have been seen on the Shropshire side. These butterflies need sunlight and violets, food plant of their caterpillars.
+Contact us
+Shropshire WIldlife Trust
+Contact number: 01743 284280
+Contact email: enquiries@shropshirewildlifetrust.org.uk
+Location map
+Paul Brewester
+Christine Corfield
+Danny Beath
+Become a member and support our work
+The vital work we do for nature depends on the support of people who care about the future of Shropshire's wildlife and wild places.
+Become a member

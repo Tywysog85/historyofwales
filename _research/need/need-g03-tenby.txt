@@ -1,0 +1,246 @@
+=== SOURCE: https://www.repository.cam.ac.uk/handle/1810/274514
+TITLE: Adu6yn gaer yssyd: an Early Welsh Poem Revisited
+(opened as https://www.repository.cam.ac.uk/items/3be438b2-4e16-422d-8a3d-eedeed80209e)
+Adu6yn gaer yssyd: an Early Welsh Poem Revisited
+Accepted version
+Peer-reviewed
+Repository URI
+https://www.repository.cam.ac.uk/handle/1810/274514
+Repository DOI
+https://doi.org/10.17863/CAM.11311
+Loading...
+Files
+Accepted version (100.92 KB)
+Type
+Article
+Full item page
+Change log
+Authors
+Russell, Paul https://orcid.org/0000-0002-5460-7903
+Abstract
+The poem, Etmic Dinbych, preserved in the Book of Taliesin is a much anthologized poem about which much has been written – about both the poem itself and its historical context. For a poem that has been so studied a number of issues remain, both textual and contextual. In particular, the extra extra stanza apparently appended to the end of the poem in the Book of Taliesin, a version of which also appears in the Black Book of Carmarthen, remains understudied. This paper provides a new discussion and edition of the poem with special emphasis on the problems presented by the extra stanza for which a new date and context is proposed.
+Description
+Keywords
+Journal Title
+Celtica
+Conference Name
+Journal ISSN
+0069-1399
+Volume Title
+29
+Publisher
+Dublin Institute for Advanced Studies
+Publisher DOI
+Publisher URL
+Rights and licensing
+Except where otherwised noted, this item's license is described as http://www.rioxx.net/licenses/all-rights-reserved
+Collections
+Scholarly Works - English
+
+=== SOURCE: https://centaur.reading.ac.uk/91583
+TITLE: Etmic Dinbych: a ninth-century literary analogy for sixth-century Tintagel - CentAUR
+(opened as https://centaur.reading.ac.uk/91583/)
+Etmic Dinbych: a ninth-century literary analogy for sixth-century Tintagel - CentAUR
+Login
+link to Reading.ac.uk
+Home
+Browse
+Year
+Division
+Author
+Latest additions
+About
+About CentAUR
+Deposit publication
+Policies
+Help
+Contact
+Statistics
+Login
+Home
+Browse
+About
+Statistics
+Login
+Advanced search
+Etmic Dinbych: a ninth-century literary analogy for sixth-century Tintagel
+Download
+Download
+Download
+Text (Permanent Publisher Embargo)
+- Accepted Version
+· Restricted to Repository staff only
+|
+|
+|
+-->
+|
+-->
+Restricted to until
+Available under license:
+-->
+Download All Documents -->
+Advice
+Advice
+Advice
+Please see our End User Agreement .
+It is advisable to refer to the publisher's version if you intend to cite from this work. See Guidance on citing .
+Tools
+Tools
+Tools
+Lists
+Lists
+Lists
+Dark, K. ORCID: https://orcid.org/0000-0001-9116-8068
+(2020)
+Etmic Dinbych: a ninth-century literary analogy for sixth-century Tintagel.
+Cambrian Medieval Celtic Studies, 80.
+ISSN 1353-0089
+Abstract/Summary
+The ninth-century Welsh poem Etmic Dinbych, describing the fortress of the kings of Dyfed at Tenby, is compared with sixth-century activity at Tintagel known from archaeological evidence. Although never previously realised, the analogy is very close and the poetic description of a feast at New Year casts doubt on the claim the Tintagel could only have been used as a court in the Summer. It has also previously gone unrecognised that the poem provides the only description of a ninth-century Welsh court using a hillfort.
+Item Type
+Article
+URI
+https://centaur.reading.ac.uk/id/eprint/91583
+Refereed
+Yes
+Divisions
+Arts, Humanities and Social Science > School of Politics, Economics and International Relations > Economics
+Publisher
+CMCS Publications
+- View on Scopus
+-->
+Download/View statistics
+View download statistics for this item
+-->
+Deposit Details
+Deposit Details
+Deposit Details
+Date Deposited: 07 Jul 2020 13:44 Date item deposited into CentAUR
+Last Modified: 14 Jul 2026 16:32 Date item last modified
+CORE (COnnecting REpositories)
+CORE (COnnecting REpositories)
+CORE (COnnecting REpositories)
+University Staff: Request a correction | Centaur Editors: Update this record
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=26434
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+26434
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+28/03/2002
+Date of Amendment
+Name of Property
+Tenby Town Walls
+Address
+Location
+Unitary Authority
+Pembrokeshire
+Community
+Tenby
+Town
+Tenby
+Locality
+Easting
+213346
+Northing
+200380
+Street Side
+E
+Location
+The walls run W along White Lion Street from corner of Upper Frog St, and then S along South Parade and St Florence Parade to the sea.
+Description
+Broad Class
+Defence
+Period
+History
+Medieval town walls extending the full original length from the cliff above the South Beach, along St Florence Parade and South Parade to the corner at White Lion Street, and thence returning towards the cliff over the North Beach. This short return is shortened by the loss of the Great or Carmarthen Gate (removed 1781), and connecting wall on the site of the Royal Lion Hotel.
+There were also walls around the harbour area and linking to the Castle, now gone. The walls may have been begun under the Marshals, Earls of Pembroke to 1245, replacing an earthen rampart of the late C12, and have been completed after Tenby was sacked in 1260 by Llewelyn ap Gruffydd, the later work for William de Valence, Earl from 1247 to 1291. Much rebuilt in 1457 for Jasper Tudor, at which time the walls were said to have been badly built and maintained, and to require both raising and widening all around for a wall walk. The evidence of raising by some 5' (1.5m) at this time can clearly be seen, and the wall walk was mostly still intact in 1812, but largely removed in the early C19. A fragment survives behind York House, Lower Frog Street. There was a moat along the whole length. Only the Five Arches survives of the town gates. The Belmont Arch was cut through to The Paragon in the 1860s by the Earl of Limerick to give carriage access to Belmont Houses, now the Imperial Hotel.
+Exterior
+Town walls with 6 towers and one large semicircular town gate. Rubble stone with arrow loops and crenellated parapet. Short length along White Lion Street to circular bastion at corner of South Parade and then main long length down to the sea with various towers: semi-circular bastion half-way along South Parade, Five Arches gateway opposite former R C convent, semi-circular bastion opposite the garage at S end of South Parade (the interior infilled by Tower Cottage, Lower Frog Street), square tower on St Florence Parade (backing onto garden of No 4 Frogmore Terrace), semi-circular bastion built up in C19 as round tower on W end of the Imperial Hotel and finally a small battered square tower on the cliff edge.
+Interior
+Reason for designation
+Graded I as one of the most important surviving medieval city walls in Britain. N P Scheduled Ancient Monument Cadw Ref 16/2073/PE007 (PEM) R.
+Sources
+W G Thomas, The Walls of Tenby, Archaeologia Cambrensis, 1993, pp 1-40;,
+Edward Laws, Notes on the fortifications of mediaeval Tenby, Archaeologia Cambrensis, 1896, pp 178-92 and 273-89.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6119
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+6119
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+19/03/1951
+Date of Amendment
+Name of Property
+Laston House
+Address
+Location
+Unitary Authority
+Pembrokeshire
+Community
+Tenby
+Town
+Tenby
+Locality
+Easting
+213656
+Northing
+200550
+Street Side
+N
+Location
+Situated on the N side of Castle Square facing S to St Julian's Street.
+Description
+Broad Class
+Domestic
+Period
+History
+Built in 1806-9 as a public bath house for Sir William Paxton of Middleton Hall, Carmarthenshire, to designs by S P Cockerell of London. When sold on Paxton's death in 1824 the printed sale plans appear to be Cockerell's original design and show the arrangements, then on three levels. The single-storey entrance front had a circular vestibule with tea-room to the right; two bedrooms, housekeeper's store and cupping room to the left; and open-well stairs down to the lower level in the centre. Here three small hot baths each with dressing-room were to the left; the hot-water reservoir was under the vestibule; and kitchen and attendants room were to the right. Further steps down led to a narrow row of 8 dressing rooms with 4 paired exits to the cold baths, curved-ended public baths to the centre ('Ladies' General Bath and Gentlemens' Public Bath') each with 2 small private baths to the outer side, and fronted by a curved-walled reservoir filled from the sea. The baths were damaged by fire in 1809 and repaired 1809-10. They were refitted in 1837, for Captain C C Wells. Alterations to the town baths were advertised in 1877, but in about 1884 they were closed and sold to become a private house. Old photographs show the building used in the late C19 as C S Allen's photographic studio.
+The elevations printed in 1824 suggest that originally the outer windows were intended to be lunettes above the impost band only, but early views do not confirm that they were built like this. Present rear window arrangement does not accord with 1824 floor plans.
+Now subdivided: No 1 Laston House has the upper floor apart from the left bay, No 2, which is mainly in the upper floor of the Assembly Rooms, listed under Pier Hill. Garden Flat occupies the lower floor, while the patio that covers the former cold-baths and reservoir belongs to Lower Deck (also part of the Assembly Rooms building).
+Exterior
+House, former marine baths, painted stucco with slate hipped roof behind parapets, and large stuccoed axial stack on front wall behind porch. Single-storey and basement to Castle Square, two-storey and basement to rear. Five-window elevation to Castle Square with projecting porch in centre and two windows each side. Channelled ground floor up to impost band level, plain stucco above, raised band at cornice level and roughcast parapet above. The stepped plinth, impost band and upper band are in painted tooled stone. Stone also to recessed surround of centre door. Windows and centre doorway in projecting porch are arched in arched recesses. Porch has quadrant curved sides with square windows and flat facade in form of minimal triumphal arch with tall parapet above band with thin upper string course under stepped painted stone blocking course. The parapet is inscribed in Greek letters 'Thalassa kleuzei panta t'anthropon kaka', translated as `The sea cleanses all the evils of men' (Euripides). Doors and windows are all altered. Front C20 double doors with overlight under blind tympanum, plate glass to square windows, plateglass sashes with plain fans to 2 right windows and one to left. Outer left window is replaced with a half-glazed door, to No 2, with 3-pane fanlight. Basement flat has entry down steps from left to inserted door in side of curved projection, and has 2 12-pane sashes under right side windows. Blank right end wall.
+Elevation to the sea, stuccoed, 2 storeys with large late C19 canted oriel window each side on first floor, 12-pane sash between. Ground floor has 2 large 12-pane sashes under left oriel, 2 small 12-pane sashes under centre, and 3 large 12-pane sashes under right oriel. Basement door in centre and louvred opening to left giving onto sea-water reservoir or inlet. Curving terrace in front is infill of the former cold baths and reservoir, but outer retaining wall rebuilt in front of the original in late C20 after storm damage.
+Interior
+Circular vestibule has original plaster ceiling. Later C19 encaustic tile floor. Large room to right, former tea-room, has panelled door and simple cornice. Staircase has been removed.
+Reason for designation
+Graded II* as a Georgian marine bath designed by a leading architect and for the historical importance in the development of Tenby as a resort.
+Sources
+R Fenton, A historical tour through Pembrokeshire, 1810, 1903 ed, p 249;,
+J Dugdale, British Traveller, 4, 1819, p 729;,
+H M Colvin, Biographical Dictionary of British Architects, 1978, p 227;,
+National Museum of Wales, Plans and Prospects, 1975, p 43;,
+The Cambrian, 12/10/1804, 3/5/1806, 27/6/1807, 6/5/1809, 15/7/1809;,
+Carmarthen Journal, 28/7/1810, 20/8/1813, 22/10/1824, 5/6/1835;,
+The Welshman 24/3/1837, 8/11/1839;,
+Pembrokeshire Herald 29/6/1849;,
+Tenby Observer 11/1/1877;,
+R Howells, Tenby Old and New, 1981, p 67.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://www.caldey-island.co.uk/
+TITLE: Home | Caldey Island Online Shop
+(opened as https://www.caldeyislandonlineshop.com/)
+Home | Caldey Island Online Shop
