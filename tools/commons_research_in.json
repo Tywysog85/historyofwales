@@ -1,22 +1,18 @@
 {
  "branch": "claude/project-thread-dzh6rd",
- "out": "_research/copperpics4",
- "per_search": 12,
+ "out": "_research/copperpics5",
+ "per_search": 15,
  "categories": [
-  "Category:Greenfield Valley",
-  "Category:Kinmel Hall",
-  "Category:Henry Hussey Vivian, 1st Baron Swansea",
-  "Category:Lower Swansea Valley",
-  "Category:Landore",
-  "Category:Kilvey Hill"
+  "Category:Greenfield Valley Heritage Park",
+  "Category:Henry Vivian, 1st Baron Swansea",
+  "Category:Battery Works, Greenfield"
  ],
  "searches": [
-  "Greenfield Valley Holywell mill filetype:bitmap",
-  "Edward Hughes Kinmel portrait filetype:bitmap",
-  "Henry Hussey Vivian portrait filetype:bitmap",
-  "Swansea copper works smoke engraving filetype:bitmap",
-  "Hafod copperworks Swansea filetype:bitmap",
-  "Landore copper works filetype:bitmap"
+  "Greenfield Valley Holywell filetype:bitmap",
+  "Copper works near Holywell Ingleby filetype:bitmap",
+  "Greenfield Holywell mill ruins filetype:bitmap",
+  "Henry Hussey Vivian filetype:bitmap",
+  "Basingwerk Greenfield mill filetype:bitmap"
  ],
  "files": []
 }
