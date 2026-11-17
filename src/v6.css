@@ -189,9 +189,10 @@ html.menu-open { overflow: hidden }
 .mq-language { --mq: url(mq/language.webp) } .mq-rebels { --mq: url(mq/rebels.webp) } .mq-legends { --mq: url(mq/legends.webp) }
 .marquee a:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; border-radius: 4px }
 /* site audit, November 2026: the band of moving words under the figures is quieter: smaller words, softer colour, so the ways in above lead */
-.marquee { padding-block: .55rem .5rem }
-.marquee .track { font-size: clamp(1.55rem, 3.6vw, 2.35rem); gap: 1.2rem; opacity: .82 }
-.marquee .track2 { font-size: clamp(1rem, 1.8vw, 1.2rem) }
+/* made about a fifth bigger again at Ifan's request (17 Nov 2026) */
+.marquee { padding-block: .65rem .6rem }
+.marquee .track { font-size: clamp(1.85rem, 4.3vw, 2.8rem); gap: 1.4rem; opacity: .82 }
+.marquee .track2 { font-size: clamp(1.2rem, 2.15vw, 1.42rem) }
 .marquee .track2 a { opacity: .62 }
 
 
@@ -1198,9 +1199,9 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   .begin-card .b-s { font-size: .82rem; line-height: 1.35 }
   .hero .ticker .wrap { padding-block: .65rem .85rem }
   .hero .ticker b { font-size: 1.9rem }
-  .marquee { padding-block: .45rem .4rem }
-  .marquee .track { font-size: 2.2rem }
-  .marquee .track2 { font-size: 1.15rem }
+  .marquee { padding-block: .55rem .5rem }
+  .marquee .track { font-size: 2.65rem }
+  .marquee .track2 { font-size: 1.38rem }
   main.home > #chapters { padding-top: 2rem }
 }
 /* ---------- the map page on phones: a short opening, so "History near you" (Find, Use my location, List the places) shows sooner (site audit, November 2026) ---------- */
