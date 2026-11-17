@@ -1,38 +1,42 @@
 {
  "branch": "claude/project-thread-hvpjh7",
- "out": "_research/text/src8",
+ "out": "_research/text/src9",
  "wiki_chars": 100,
  "page_chars": 15000,
  "cy_chars": 100,
  "items": [
   {
-   "key": "t-wylieh4-2",
+   "key": "s-ids",
    "urls": [
-    "https://archive.org/download/historyofengland02wyliuoft/historyofengland02wyliuoft_djvu.txt"
-   ],
-   "chars": 3000000
-  },
-  {
-   "key": "h-ysgwrn",
-   "urls": [
-    "https://www.yrysgwrn.com/en/",
-    "https://www.yrysgwrn.com/en/hedd-wyn",
-    "https://yrysgwrn.com/en/the-story/"
+    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier&fl%5B%5D=title&rows=40&output=json&q=title%3A%28henry+the+fourth%29+AND+creator%3A%28wylie%29",
+    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier&fl%5B%5D=title&rows=40&output=json&q=title%3A%28canu+llywarch+hen%29",
+    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier&fl%5B%5D=title&rows=40&output=json&q=%22hedd+wyn%22",
+    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier&fl%5B%5D=title&rows=40&output=json&q=title%3A%28owen+glendower%29"
    ],
    "chars": 20000
   },
   {
-   "key": "n-heddwyn",
+   "key": "w-cynddylan",
    "urls": [
-    "https://newspapers.library.wales/search?alt=full&query=%22Hedd+Wyn%22&range%5Bmin%5D=1917&range%5Bmax%5D=1917",
-    "https://papuraunewydd.llyfrgell.cymru/search?query=%22cadair+ddu%22&range%5Bmin%5D=1917&range%5Bmax%5D=1917"
+    "https://cy.wikisource.org/wiki/Marwnad_Cynddylan",
+    "https://cy.wikisource.org/wiki/Canu_Heledd"
    ],
    "chars": 20000
   },
   {
-   "key": "h-cwgc",
+   "key": "h-memorial",
    "urls": [
-    "https://www.cwgc.org/find-records/find-war-dead/search-results/?Surname=Evans&Forename=Ellis&Initials=&ServiceNum=61117&War=1"
+    "https://www.welshmemorialflanders.org/",
+    "https://www.welshmemorialflanders.org/en/"
+   ],
+   "chars": 15000
+  },
+  {
+   "key": "d-cynddylan",
+   "urls": [
+    "https://biography.wales/article/s-CYND-DYL-0600",
+    "https://biography.wales/article/s-HELE-DD-0600",
+    "https://biography.wales/article/s-LLYW-HEN-0500"
    ],
    "chars": 15000
   }
