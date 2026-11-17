@@ -1,3 +1,0 @@
-=== SOURCE: https://www.gutenberg.org/cache/epub/5671/pg5671.txt FAILED HTTP Error 503: Service Unavailable
-
-=== SOURCE: https://www.britannica.com/topic/Gweledigaetheu-y-Bardd-Cwsc FAILED HTTP Error 403: Forbidden
