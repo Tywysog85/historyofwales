@@ -1231,6 +1231,11 @@ From the thread "Make the site easier to navigate" (idea 1 of 6, Ifan: "All. Do 
 - **Before anything is typed** (`start()` in `src/static/search.js`): pages looked at recently (`hc-recent` in local storage: address and title of the last 7 pages with an h1, this device only), words to try (`TRY`; a tap fills the box and searches) and links to browse (`BROWSE`). Enter only follows a link once something is typed or a link is highlighted with the arrows.
 - The home opening grew about 65 px on computers; "Twelve ages of Wales" still shows on a 1920x1080 screen.
 
+### Stepping through time: earlier and later events, who lived at the same time (17 November 2026)
+Idea 2 of 6 from the thread "Make the site easier to navigate".
+- **Event pages** start with two boxes, "← Earlier" and "Later →", each with the date and title of the event just before and after (`_steps()` in `src/eventpages.py`, CSS `.ev-steps` in `src/v6.css`). The first and last events point to the timeline. The buttons at the foot of the page now carry the dates too.
+- **Person pages** end with "Lived at the same time" / "Yn fyw yr un pryd" (`same_time_section()` in `build.py`). `life_span()` turns a dates line into rough years: "1223–1282" as it is, "born 1960" up to today, "d. 1137" the 60 years before, "fl. c. 1350" 30 years before to 20 after, "fl. late 6th century" 560–600. Anyone whose span overlaps by 5 years or more counts; the 8 nearest are shown in order of birth with the person themselves highlighted among them. People with no years ("Age of Arthur", "The Four Branches") keep the old "Also in this age" cards, and so does anyone with fewer than three people of their time.
+
 ## Working together
 
 - Ifan sends a screenshot plus a short note, and each change is made, checked and published within minutes.
