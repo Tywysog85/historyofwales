@@ -23,6 +23,9 @@ def get(url, raw=False):
             req = urllib.request.Request(u, headers={"User-Agent": UA, **({"Range": "bytes=" + rng} if rng else {})})
             with urllib.request.urlopen(req, timeout=45) as r:
                 d = r.read()
+                if rng and len(d) > 1 + int(rng.split("-")[1]) - int(rng.split("-")[0]):   # the server sent the whole file
+                    a, b = (int(v) for v in rng.split("-"))
+                    d = d[a:b + 1]
                 return d if raw else d.decode("utf-8", "replace")
         except Exception as err:  # noqa: BLE001
             last = err
