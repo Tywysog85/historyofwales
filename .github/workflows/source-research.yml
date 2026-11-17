@@ -44,7 +44,12 @@ jobs:
         env:
           SHARD: ${{ matrix.shard }}
           SHARDS: ${{ strategy.job-total }}
-        run: python3 tools/source_research.py
+          COMMIT: "1"
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          pip install -q pypdf || true
+          python3 tools/source_research.py
       - name: Commit the results
         continue-on-error: true
         run: |

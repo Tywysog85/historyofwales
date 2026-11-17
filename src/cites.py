@@ -1081,7 +1081,7 @@ def is_wikipedia(s):
     return "wikipedia.org" in blob or "wikipedia" in str(s.get("short")).lower() or "wicipedia" in blob
 
 
-WIKIPEDIA = sorted(k for k, s in S.items() if is_wikipedia(s))
+WIKIPEDIA = sorted(k for k, s in S.items() if is_wikipedia(s))  # at import; modules such as places3 add more later (build.py counts again)
 
 
 
