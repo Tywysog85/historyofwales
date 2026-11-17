@@ -358,7 +358,7 @@ LONG["Euro 2016"] = dict(
     top="mural",
     figs={
         'mural': fig('Welsh “still here” mural depicting footballer Gareth Bale, Bangor, 2023.jpg', 'Melenn14', CC0, 'A Yma o Hyd mural of Gareth Bale in Bangor, 2023', 'Murlun Yma o Hyd o Gareth Bale ym Mangor, 2023', 3472, 3472),
-        'parade': fig('Gareth Bale Euro 2016 parade.png', 'Jon Candy', SA2, 'Ashley Williams and Gareth Bale at the homecoming in Cardiff, July 2016', 'Ashley Williams a Gareth Bale yn y croeso adref yng Nghaerdydd, Gorffennaf 2016', 525, 788),
+        'parade': fig('Gareth Bale Euro 2016 parade.png', 'Jon Candy', SA2, 'Gareth Bale at the homecoming in Cardiff, July 2016', 'Gareth Bale yn y croeso adref yng Nghaerdydd, Gorffennaf 2016', 525, 788),
     },
     en=[
         "On 1 July 2016, in Lille, Wales beat Belgium 3–1 to reach the semi-finals of the European Championship, the first semi-final of a major tournament in their history.[[cite:tb-euro-442]]",
