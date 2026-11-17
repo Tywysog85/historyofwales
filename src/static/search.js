@@ -206,6 +206,13 @@
     load().then(render, function () { box.querySelector(".sx-list").innerHTML = '<li class="sx-empty">' + T("Search isn’t available offline.", "Nid yw chwilio ar gael all-lein.") + "</li>"; });
   }
   function close() { if (!box || box.hidden) return; box.hidden = true; document.body.style.overflow = ""; shut.forEach(function (el) { el.inert = false; }); shut = []; if (last && last.focus) last.focus(); }
+  /* For other pages' own code, such as the page-not-found page, which searches the words in a broken address (Ifan, 17 Nov 2026). */
+  window.HCsearch = {
+    find: function (q) { return load().then(function () { return search(q); }); },
+    open: function (q) { open(); if (q) box.querySelector("input").value = q; },
+    kind: function (k) { return KIND[k] ? T(KIND[k][0], KIND[k][1]) : ""; },
+    href: href, esc: esc, T: T
+  };
   document.addEventListener("click", function (ev) { if (ev.target.closest("[data-search]")) open(); });
   document.addEventListener("keydown", function (ev) {
     if (ev.key === "/" && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) && !ev.metaKey && !ev.ctrlKey) { ev.preventDefault(); open(); }

@@ -5756,17 +5756,61 @@ def check_links(pages):
 
 
 # ---------- the page for addresses that do not exist ----------
+# A smarter page not found (Ifan, 17 Nov 2026): the words in the broken address are searched, and the best pages shown
+# straight away, so /en/people/owain-glendower or /castels/harlech still lead somewhere. Folder names and file endings
+# are left out of the search. If every word together finds nothing, each word is searched on its own and the pages
+# that match the most words come first. Uses window.HCsearch from src/static/search.js.
+NOT_FOUND_JS = r"""(function () {
+  var SKIP = {en: 1, cy: 1, html: 1, htm: 1, php: 1, asp: 1, aspx: 1, index: 1, page: 1, pages: 1, www: 1, amp: 1, people: 1, pobl: 1, person: 1, places: 1, place: 1, lleoedd: 1, lle: 1,
+    events: 1, event: 1, digwyddiadau: 1, digwyddiad: 1, "long": 1, reads: 1, read: 1, erthyglau: 1, erthygl: 1, story: 1, stories: 1, ages: 1, age: 1, oesoedd: 1, era: 1, battles: 1, brwydrau: 1,
+    towns: 1, town: 1, trefi: 1, tref: 1, texts: 1, text: 1, testunau: 1, books: 1, book: 1, llyfrau: 1, legends: 1, legend: 1, chwedlau: 1, courts: 1, llysoedd: 1, kings: 1, the: 1, of: 1, and: 1, "in": 1, a: 1, y: 1, yr: 1, ar: 1, o: 1, i: 1};
+  var path = location.pathname; try { path = decodeURIComponent(path); } catch (e) {}
+  var words = path.toLowerCase().replace(/\.[a-z]{2,5}$/, "").split(/[^a-z0-9\u00c0-\u024f]+/).filter(function (w) { return w && !SKIP[w] && (w.length > 1) && !/^\d{1,2}$|^\d{5,}$/.test(w); });
+  var box = document.getElementById("nf-hits");
+  function go() {
+    var S = window.HCsearch; if (!S || !box || !words.length) return;
+    var q = words.join(" ");
+    S.find(q).then(function (r) {
+      if (!r.length && words.length > 1) {   // all the words together found nothing: count how many words each page matches
+        var tally = {}, seen = {};
+        return Promise.all(words.map(function (w) { return S.find(w); })).then(function (lists) {
+          lists.forEach(function (l) { l.slice(0, 20).forEach(function (x, i) { tally[x.u] = (tally[x.u] || 0) + 100 - i; seen[x.u] = x; }); });
+          return Object.keys(tally).sort(function (a, b) { return tally[b] - tally[a]; }).map(function (u) { return seen[u]; });
+        });
+      }
+      return r;
+    }).then(function (r) {
+      var T = S.T, esc = S.esc, had = {};
+      r = (r || []).filter(function (x) { var k = T(x.t, x.c).toLowerCase(); if (had[k]) return false; had[k] = 1; return true; }).slice(0, 8); if (!r.length) return;
+      box.innerHTML = '<p class="lede" style="margin-bottom:.4rem">' + T("Were you looking for one of these?", "Ai un o’r rhain oedd gennych mewn golwg?") + '</p>' +
+        '<p class="nf-q">' + T("Pages that match the words in the address", "Tudalennau sy’n cyfateb i’r geiriau yn y cyfeiriad") + ': <b>' + esc(q) + '</b></p><ul class="nf-list">' +
+        r.map(function (x) { return '<li><a href="' + esc(S.href(x.u)) + '" data-era="' + esc(x.e || "") + '"><span class="nf-k">' + esc(S.kind(x.k)) + (x.y && x.y[0] ? " · " + esc(T(x.y[0], x.y[1])) : "") + '</span><b>' + esc(T(x.t, x.c)) + '</b><span class="nf-b">' + esc(T(x.b[0], x.b[1])) + '</span></a></li>'; }).join("") +
+        '</ul><p style="margin:1rem 0 2.2rem"><button type="button" class="btn" id="nf-more">' + T("See every result for these words", "Gweld pob canlyniad ar gyfer y geiriau hyn") + '</button></p>';
+      box.hidden = false;
+      var jump = document.getElementById("nf-jump");
+      if (jump) { jump.hidden = false; jump.querySelector("button").addEventListener("click", function () { box.scrollIntoView({ behavior: "smooth", block: "start" }); var a = box.querySelector(".nf-list a"); if (a) a.focus({ preventScroll: true }); }); }
+      document.getElementById("nf-more").addEventListener("click", function () { S.open(q); });
+    }, function () {});
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
+})();"""
+NOT_FOUND_CSS = (".nf-jump{margin:1.4rem 0 .4rem}#nf-hits{scroll-margin-top:calc(var(--nav-h,3.6rem) + 1rem)}.nf-q{color:var(--muted);font-size:.92rem;margin:0 0 1rem}.nf-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:.7rem}"
+                 ".nf-list a{display:flex;flex-direction:column;gap:.25rem;height:100%;padding:.85rem 1rem;border:1px solid var(--line);border-radius:14px;background:rgba(21,26,37,.6);text-decoration:none;color:var(--ink);transition:border-color .2s}"
+                 ".nf-list a:hover,.nf-list a:focus-visible{border-color:var(--gold)}.nf-k{font:500 .72rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}"
+                 ".nf-list b{font-family:var(--f-display);font-size:1.15rem;line-height:1.25}.nf-b{font-size:.88rem;line-height:1.45;color:#c9ccd4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}")
 def not_found_page():
     base = re.sub(r"^https?://[^/]+", "", BASE_URL) or "/"
     links = [("timeline.html", "The timeline", "Y llinell amser"), ("people.html", "The people", "Y bobl"), ("map.html", "The map", "Y map"),
              ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("daily.html", "Today’s challenge", "Her heddiw")]
     main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "Page not found", "Heb ddod o hyd i’r dudalen", "This page has wandered off", "Mae’r dudalen hon wedi crwydro",
                  "Like the lost land of Cantre’r Gwaelod, it may be under the sea. The rest of Welsh history is still here.",
-                 "Fel Cantre’r Gwaelod, efallai ei bod o dan y môr. Mae gweddill hanes Cymru yma o hyd.", art="ship")
-            + section('<p class="lede" style="margin-bottom:1.2rem">' + bi("Try a search, or start from one of these:", "Rhowch gynnig ar chwilio, neu dechreuwch o un o’r rhain:") + '</p>'
+                 "Fel Cantre’r Gwaelod, efallai ei bod o dan y môr. Mae gweddill hanes Cymru yma o hyd.", art="ship",
+                 extra='<p class="nf-jump" id="nf-jump" hidden><button type="button" class="btn solid">' + bi("See pages that match this address ↓", "Gweld tudalennau sy’n cyfateb i’r cyfeiriad hwn ↓") + "</button></p>")
+            + section('<div class="nf-hits" id="nf-hits" hidden></div>'
+                      + '<p class="lede" style="margin-bottom:1.2rem">' + bi("Try a search, or start from one of these:", "Rhowch gynnig ar chwilio, neu dechreuwch o un o’r rhain:") + '</p>'
                       + '<p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" class="btn solid" data-search>' + bi("Search the site", "Chwilio’r wefan") + "</button>"
                       + "".join(f'<a class="btn" href="{h}">{bi(a, b)}</a>' for h, a, b in links) + "</p>", top=True))
-    doc = page("404.html", "Page not found · History of Wales", "This page could not be found. Search the history of Wales, or start from the timeline, the people or the map.", main, era="medieval", og_type="website")
+    doc = page("404.html", "Page not found · History of Wales", "This page could not be found. Search the history of Wales, or start from the timeline, the people or the map.", main, era="medieval", og_type="website", extra=f"<script>{NOT_FOUND_JS}</script>")
     doc = doc.replace("<head>\n", f'<head>\n<base href="{base}">\n<meta name="robots" content="noindex">\n', 1)
     # The 404 page has no address of its own, so it keeps both languages. A missing /cy/ address opens in Welsh, and a space
     # between each English/Welsh pair keeps the page source from reading "Skip to contentNeidio i’r cynnwys".
@@ -5781,6 +5825,7 @@ import townpages as TOWNP  # noqa: E402  (a history page for every town: src/tow
 TOWNP.setup(globals())
 BZ.setup(globals())
 style += BZ.CSS
+style += NOT_FOUND_CSS
 style += TOWNP.CSS
 EP.setup(globals())
 style += EP.CSS
