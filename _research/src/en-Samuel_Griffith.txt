@@ -1,0 +1,104 @@
+=== SOURCE: https://biography.wales/article/s-GRIF-WAL-1845
+TITLE: GRIFFITH, Sir SAMUEL WALKER (1845 - 1920), judge, etc., in Australia | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-GRIF-WAL-1845.html)
+GRIFFITH, Sir SAMUEL WALKER (1845 - 1920), judge, etc., in Australia | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+GRIFFITH, Sir SAMUEL WALKER (1845 - 1920), judge, etc., in Australia
+Name: Samuel Walker Griffith
+Date of birth: 1845
+Date of death: 1920
+Parent: Mary Griffith (née Walker)
+Parent: Edward Griffith
+Gender: Male
+Occupation: judge
+Area of activity: Law
+Author: John Oliver Stephens
+Born at Merthyr Tydfil 21 June 1845, the son of Edward Griffith, minister of the English Independent church there (1842-5), and Mary, daughter of Peter Walker of Swansea.
+Sailing to Australia (1854) with his family, Edward Griffith later became pastor of the Congregational church in Ipswich, near Brisbane. After a brilliant career at the university of Sydney, Samuel Griffith was admitted, in 1867, as a barrister-at-law of the supreme court of Queensland. In 1872 he entered Parliament, became premier in 1883, and was in the Legislative Assembly for twenty-one years. In 1893 he was appointed chief justice of Queensland. His polemical life centered around two issues, the overthrow of pastoralist oligarchy and the preservation of white Australia, the latter issue being occasioned by the malpractices in the recruiting of ' Kanaka ' or Melanesian labour. His strong advocacy secured the annexation of New Guinea and led to the Queensland Defence Act of 1884.
+In 1887, at the Empire conference in London, he voiced his views on empire unity. In 1891, as chairman of the Sydney convention for the federation of the Australian colonies, he drafted the constitution and until it was made law by the British Parliament, in 1900, he took a most active part in its completion.
+In 1913 he received the degree of LL.D. ' honoris causa ' from the university of Wales. He died 9 August 1920, at ' Merthyr,' his home in Brisbane. The Welsh library of the Brisbane Cymmrodorion is a memorial to him as its first patron.
+Author
+Reverend Professor John Oliver Stephens , (1880 - 1957)
+Sources
+An Australian National Biography (Melbourne 1934)
+The Australian Encyclopaedia (Australia 1926-27)
+Douglas Graham, Macrossan Lecture (Brisbane 1939)
+A. E. Piddington, Worshipful Masters (Sydney 1929)
+J. J. Knight, In the Early Days history and incident of pioneer Queensland (Brisbane 1895), contains an account, with portrait, of his father
+Further Reading
+Wikipedia Article: Samuel Griffith
+Additional Links
+VIAF: 8278374
+Wikidata: Q3471137
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC-RUU/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Stephens, J. O., (1959). GRIFFITH, Sir SAMUEL WALKER (1845 - 1920), judge, etc., in Australia. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-GRIF-WAL-1845
+Copy to Clipboard
+-->
+
+=== SOURCE: https://www.oxforddnb.com/view/article/52445 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/c6ee246b-9e3b-4c26-9292-5fbe7bdfe5d4 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://nla.gov.au/nla.news-article50103131
+TITLE: Making sure you're not a bot!
+(opened as https://trove.nla.gov.au/newspaper/article/50103131)
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+You are seeing this because the administrator of this website has set up Anubis to protect the server against the scourge of AI companies aggressively scraping websites. This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.
+Anubis is a compromise. Anubis uses a Proof-of-Work scheme in the vein of Hashcash, a proposed proof-of-work scheme for reducing email spam. The idea is that at individual scales the additional load is ignorable, but at mass scraper levels it adds up and makes scraping much more expensive.
+Ultimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== SOURCE: https://www.austlii.edu.au/au/legis/qld/consol_act/cc189994/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.gutenberg.net.au/dictbiog/0-dict-biogG.html#griffith1 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://psephos.adam-carr.net/countries/a/australia//constitutions/austconstindex.shtml FAILED <urlopen error [Errno 101] Network is unreachable>
+
+=== SOURCE: https://www.gu.edu.au/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.samuelgriffith.org.au/
+TITLE: The Samuel Griffith Society
+(opened as https://www.samuelgriffith.org/)
+The Samuel Griffith Society
+Menu
+Click here for details about our next conference (Sydney - 2026)
+The Samuel Griffith Society was founded in 1992. The Society aims to undertake and support research into our constitutional arrangements, to encourage and promote widespread debate about the benefits of federalism, and to defend the great virtues of the present Constitution.
+The Samuel Griffith Society holds a major conference each year and other events on an occasional basis. The Society is widely renowned for its prestige and the eminence of its speakers. Persons of all ages and from all disciplines are encouraged to attend our events.
+Click here for more information about our most recent conference (Perth - 2025) and here for our next conference
+-->
+
+=== SOURCE: https://online.brisbane.qld.gov.au/cemeteries/cemeteries_step3.jsp?mapdisplay=139567 FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.yourbrisbanepastandpresent.com/2012/10/santa-barbara-new-farm.html FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://adb.anu.edu.au/biography/griffith-sir-samuel-walker-445
+https://web.archive.org/web/20180224222426/http://www.yourbrisbanepastandpresent.com/2012/10/santa-barbara-new-farm.html
+https://www.hcourt.gov.au/assets/publications/speeches/lecture-series/Anomalous_Occurrences_in_Unusual_Circumstances_HC_Public_Lecture.pdf
+https://data.bibliotheken.nl/id/thes/p075077914
+https://trove.nla.gov.au/people/628601
+https://snaccooperative.org/ark:/99166/w67p9528
+https://www.hcourt.gov.au/artworks/portraits-of-chief-justices/sir-samuel-griffith
+https://web.archive.org/web/20170626213414/http://www.hcourt.gov.au/artworks/portraits-of-chief-justices/sir-samuel-griffith
+https://www.foundingdocs.gov.au/item-did-21-aid-2-pid-31.html
+https://web.archive.org/web/20171005000214/https://www.foundingdocs.gov.au/item-did-21-aid-2-pid-31.html
+https://web.archive.org/web/20190418012934/http://www.hcourt.gov.au/assets/publications/speeches/lecture-series/Anomalous_Occurrences_in_Unusual_Circumstances_HC_Public_Lecture.pdf
+https://web.archive.org/web/20220811080000/https://trove.nla.gov.au/newspaper/article/50103131
+https://www.sclqld.org.au/judicial-papers/judicial-profiles/profiles/swgriffith
+https://id.oclc.org/worldcat/entity/E39PBJx8F9tMvRhTxhkg3kc773
+https://adb.anu.edu.au/biography/drew-william-leworthy-12894
+https://adb.anu.edu.au/biography/mein-charles-stuart-4182
+https://www.deutsche-biographie.de/122809408.html?language=en
