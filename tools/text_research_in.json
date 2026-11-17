@@ -5,64 +5,6 @@
  "page_chars": 60000,
  "items": [
   {
-   "key": "u-TheMabinogionGuest1902",
-   "raw": [
-    "https://archive.org/download/TheMabinogionGuest1902/TheMabinogionGuest1902_djvu.txt"
-   ]
-  },
-  {
-   "key": "u-mabinogionfromwe00schruoft",
-   "raw": [
-    "https://archive.org/download/mabinogionfromwe00schruoft/mabinogionfromwe00schruoft_djvu.txt"
-   ]
-  },
-  {
-   "key": "u-cu31924026877799",
-   "raw": [
-    "https://archive.org/download/cu31924026877799/cu31924026877799_djvu.txt"
-   ]
-  },
-  {
-   "key": "u-textofbrutsfromr00rhys",
-   "raw": [
-    "https://archive.org/download/textofbrutsfromr00rhys/textofbrutsfromr00rhys_djvu.txt"
-   ]
-  },
-  {
-   "key": "u-textofmabinogion00evanuoft",
-   "raw": [
-    "https://archive.org/download/textofmabinogion00evanuoft/textofmabinogion00evanuoft_djvu.txt"
-   ]
-  },
-  {
-   "key": "u-ystoryadecarolom00lond",
-   "raw": [
-    "https://archive.org/download/ystoryadecarolom00lond/ystoryadecarolom00lond_djvu.txt"
-   ]
-  },
-  {
-   "key": "u-mabinogion01schr",
-   "raw": [
-    "https://archive.org/download/mabinogion01schr/mabinogion01schr_djvu.txt"
-   ]
-  },
-  {
-   "key": "u-mabinogion02schr",
-   "raw": [
-    "https://archive.org/download/mabinogion02schr/mabinogion02schr_djvu.txt"
-   ]
-  },
-  {
-   "key": "u-gutenberg",
-   "raw": [
-    "https://gutenberg.pglaf.org/5/1/6/5160/5160-0.txt",
-    "https://aleph.gutenberg.org/5/1/6/5160/5160.txt",
-    "https://www.gutenberg.org/files/5160/5160-0.txt",
-    "https://gutenberg.pglaf.org/1/1/4/1148/1148-0.txt",
-    "https://gutenberg.pglaf.org/1/0/9/1091/1091-0.txt"
-   ]
-  },
-  {
    "key": "ws-search",
    "raw": [
     "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Mabinogi&srlimit=30&format=json&srnamespace=0%7C104",
