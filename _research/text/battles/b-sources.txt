@@ -1,0 +1,13 @@
+=== RAW: https://www.gutenberg.org/cache/epub/1148/pg1148.txt FAILED HTTP Error 503: Service Unavailable
+
+=== RAW: https://archive.org/advancedsearch.php?q=title%3A%28Brut+y+Tywysogion%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json saved
+
+=== RAW: https://archive.org/advancedsearch.php?q=title%3A%28Annales+Cambriae%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json saved
+
+=== RAW: https://archive.org/advancedsearch.php?q=title%3A%28History+of+Gruffydd+ap+Cynan%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json saved
+
+=== RAW: https://archive.org/advancedsearch.php?q=title%3A%28Gesta+Stephani%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json saved
+
+=== RAW: https://archive.org/advancedsearch.php?q=title%3A%28Chronicon+Adae+de+Usk%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json saved
+
+=== RAW: https://archive.org/advancedsearch.php?q=title%3A%28history+of+Wales%29+AND+creator%3A%28Lloyd%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json saved
