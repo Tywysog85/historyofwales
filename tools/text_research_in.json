@@ -5,85 +5,63 @@
  "page_chars": 60000,
  "items": [
   {
-   "key": "ws-search",
+   "key": "h-b22012515_0001",
    "raw": [
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Mabinogi&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Pwyll+Pendefig+Dyfed&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Brut+y+Tywysogion&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Meddygon+Myddfai&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Hanes+Gruffydd+ap+Cynan&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Mabinogion+Guest&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Brut+y+Tywysogion&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Physicians+of+Myddvai&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Ancient+Laws+and+Institutes+of+Wales&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Cambro-British+Saints&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Liber+Landavensis&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Gruffydd+ap+Cynan&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Cyfreithiau+Hywel+Dda&srlimit=30&format=json&srnamespace=0%7C104",
-    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Buchedd+Dewi&srlimit=30&format=json&srnamespace=0%7C104"
+    "https://archive.org/download/b22012515_0001/b22012515_0001_djvu.txt"
    ]
   },
   {
-   "key": "g-bub_gb_eVEEAAAAQAAJ",
+   "key": "h-b22012515_0002",
    "raw": [
-    "https://archive.org/download/bub_gb_eVEEAAAAQAAJ/bub_gb_eVEEAAAAQAAJ_djvu.txt",
-    "https://archive.org/metadata/bub_gb_eVEEAAAAQAAJ/metadata"
+    "https://archive.org/download/b22012515_0002/b22012515_0002_djvu.txt"
    ]
   },
   {
-   "key": "g-mabinogionfroml01mabigoog",
+   "key": "h-b22012515_0003",
    "raw": [
-    "https://archive.org/download/mabinogionfroml01mabigoog/mabinogionfroml01mabigoog_djvu.txt",
-    "https://archive.org/metadata/mabinogionfroml01mabigoog/metadata"
+    "https://archive.org/download/b22012515_0003/b22012515_0003_djvu.txt"
    ]
   },
   {
-   "key": "g-mabinogionfroml03mabigoog",
+   "key": "h-b22012515_0006",
    "raw": [
-    "https://archive.org/download/mabinogionfroml03mabigoog/mabinogionfroml03mabigoog_djvu.txt",
-    "https://archive.org/metadata/mabinogionfroml03mabigoog/metadata"
+    "https://archive.org/download/b22012515_0006/b22012515_0006_djvu.txt"
    ]
   },
   {
-   "key": "g-b22012515_0004",
+   "key": "h-b22012515_0007",
    "raw": [
-    "https://archive.org/download/b22012515_0004/b22012515_0004_djvu.txt",
-    "https://archive.org/metadata/b22012515_0004/metadata"
+    "https://archive.org/download/b22012515_0007/b22012515_0007_djvu.txt"
    ]
   },
   {
-   "key": "g-b22012515_0005",
+   "key": "h-mabinogionfroml00mabigoog",
    "raw": [
-    "https://archive.org/download/b22012515_0005/b22012515_0005_djvu.txt",
-    "https://archive.org/metadata/b22012515_0005/metadata"
+    "https://archive.org/download/mabinogionfroml00mabigoog/mabinogionfroml00mabigoog_djvu.txt"
    ]
   },
   {
-   "key": "g-b22012515_0008",
+   "key": "h-mabinogionfroml02mabigoog",
    "raw": [
-    "https://archive.org/download/b22012515_0008/b22012515_0008_djvu.txt",
-    "https://archive.org/metadata/b22012515_0008/metadata"
+    "https://archive.org/download/mabinogionfroml02mabigoog/mabinogionfroml02mabigoog_djvu.txt"
    ]
   },
   {
-   "key": "g-mabinogionfromll00unse",
+   "key": "h-mabinogionfroml04mabigoog",
    "raw": [
-    "https://archive.org/download/mabinogionfromll00unse/mabinogionfromll00unse_djvu.txt",
-    "https://archive.org/metadata/mabinogionfromll00unse/metadata"
+    "https://archive.org/download/mabinogionfroml04mabigoog/mabinogionfroml04mabigoog_djvu.txt"
    ]
   },
   {
-   "key": "g-10035526bsb",
+   "key": "h-mabinogionfromll00unse_0",
    "raw": [
-    "https://archive.org/download/10035526bsb/10035526bsb_djvu.txt",
-    "https://archive.org/metadata/10035526bsb/metadata"
+    "https://archive.org/download/mabinogionfromll00unse_0/mabinogionfromll00unse_0_djvu.txt"
    ]
   },
   {
-   "key": "g-bub_gb_Ip4CAAAAQAAJ",
+   "key": "h-b22012515_0009",
    "raw": [
-    "https://archive.org/download/bub_gb_Ip4CAAAAQAAJ/bub_gb_Ip4CAAAAQAAJ_djvu.txt",
-    "https://archive.org/metadata/bub_gb_Ip4CAAAAQAAJ/metadata"
+    "https://archive.org/download/b22012515_0009/b22012515_0009_djvu.txt"
    ]
   }
  ]
