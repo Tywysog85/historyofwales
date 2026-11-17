@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The first Britons and the Roman age, in full", "Y Brythoniaid cyntaf a’r oes Rufeinig, yn llawn",
+     "Twenty-five people from the age of the Britons and the Roman age now have three-minute pages: Caswallon who stood against Caesar, Beli Mawr, Lludd and Llefelys, Arawn and Pwyll, Teyrnon and the foal, Matholwch, Efnysien, Math, Arianrhod, Blodeuwedd and Gronw Pebr, Cynfelyn, Caradog and his speech in Rome, Buddug, Julius and Aaron of Caerleon, Pelagius, Coel Hen and Elen of the Hosts.",
+     "Mae gan bump ar hugain o bobl o oes y Brythoniaid a’r oes Rufeinig dudalennau tri munud bellach: Caswallon a safodd yn erbyn Cesar, Beli Mawr, Lludd a Llefelys, Arawn a Phwyll, Teyrnon a’r ebol, Matholwch, Efnysien, Math, Arianrhod, Blodeuwedd a Gronw Pebr, Cynfelyn, Caradog a’i araith yn Rhufain, Buddug, Iŵl ac Aaron o Gaerllion, Pelagius, Coel Hen ac Elen Luyddog.",
+     "person-caratacus.html"),
     ("2026-11-17", "Wales Today, told in full", "Cymru Heddiw, yn llawn",
      "Every page from Wales Today on the timeline is now a three-minute read, all thirty-five of them, so the whole timeline, from the first people to the newest Cabinet, is told in full: the Senedd building, Liverpool’s apology for Tryweryn, the NATO summit, Euro 2016, Geraint Thomas in yellow, three Grand Slams, Cofiwch Dryweryn on walls across the world, votes at sixteen, the slate landscape, the World Cup in Qatar, the women at the Euros, Epynt remembered and a Cabinet that meets in Welsh.",
      "Mae pob tudalen o Gymru Heddiw ar y llinell amser yn ddarlleniad tri munud bellach, pob un o’r tri deg pump, felly mae’r llinell amser gyfan, o’r bobl gyntaf i’r Cabinet newydd, wedi’i hadrodd yn llawn: adeilad y Senedd, ymddiheuriad Lerpwl am Dryweryn, uwchgynhadledd NATO, Ewro 2016, Geraint Thomas yn y crys melyn, tair Camp Lawn, Cofiwch Dryweryn ar waliau ledled y byd, pleidleisiau yn un ar bymtheg, y dirwedd lechi, Cwpan y Byd yn Qatar, y menywod yn yr Ewros, cofio Epynt a Chabinet sy’n cyfarfod yn Gymraeg.",

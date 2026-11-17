@@ -38,6 +38,27 @@ for _m in FILES:
             raise SystemExit(f"src/person_long: source key '{_k}' is used twice")
         CITES[_k] = _v
 
+# More for the shorter person pages (Ifan, 17 November 2026: every person page to a three-minute read), kept in
+# src/person_more_<age>.py (and _b, _c ... for a big age) as ADD[person id] = dict(en=[...], cy=[...]) plus CITES.
+# Each is added after the end of that person's write-up above, in both languages.
+MORE = []
+for _a in AGES:
+    for _s in ("", "_b", "_c", "_d", "_e", "_f", "_g", "_h", "_i", "_j", "_k", "_l", "_m", "_n"):
+        try:
+            MORE.append(importlib.import_module(f"person_more_{_a}{_s}"))
+        except ModuleNotFoundError as _err:
+            if _err.name != f"person_more_{_a}{_s}":
+                raise
+for _m in MORE:
+    for _k, _v in _m.ADD.items():
+        if _k not in LONG:
+            raise SystemExit(f"src/{_m.__name__}: '{_k}' has no write-up in src/person_long_*.py to add to")
+        LONG[_k] = dict(LONG[_k], en=list(LONG[_k]["en"]) + list(_v["en"]), cy=list(LONG[_k]["cy"]) + list(_v["cy"]))
+    for _k, _v in getattr(_m, "CITES", {}).items():
+        if _k in CITES:
+            raise SystemExit(f"src/{_m.__name__}: source key '{_k}' is used twice")
+        CITES[_k] = _v
+
 
 def check(people):
     """Stop the build if a write-up names a person who is not on the site, or the two languages do not pair up."""
