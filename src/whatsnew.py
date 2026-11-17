@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Brut y Tywysogion in full, Welsh and English", "Brut y Tywysogion yn llawn, Cymraeg a Saesneg",
+     "The second book in the library of the old books in full: the Chronicle of the Princes, every year from the death of Cadwaladr in 681 to the fall of Llywelyn ap Gruffudd in 1282, the Welsh of the Red Book of Hergest beside John Williams ab Ithel’s English of 1860, in eight parts.",
+     "Yr ail lyfr yn llyfrgell yr hen lyfrau yn llawn: Cronicl y Tywysogion, pob blwyddyn o farw Cadwaladr yn 681 hyd gwymp Llywelyn ap Gruffudd yn 1282, Cymraeg Llyfr Coch Hergest wrth ochr Saesneg John Williams ab Ithel o 1860, mewn wyth rhan.",
+     "library-brut-tywysogion.html"),
     ("2026-11-17", "The poems of the Red Book of Hergest, in full", "Cerddi Llyfr Coch Hergest, yn llawn",
      "Eleven more poems of the Red Book of Hergest now have pages of their own, each printed in full in the Welsh of the manuscript beside the English translation D. Silvan Evans made in 1868: the nature poems of wise sayings, from the first day of winter to the bright ash-tops, the poems of prophecy, from the fleet of Môn to the White Mount thrown open, and the Gosymddaith of Llefoed Wynebglawr, a bard’s provisions for the road through life.",
      "Mae gan un ar ddeg yn rhagor o gerddi Llyfr Coch Hergest eu tudalennau eu hunain bellach, pob un wedi’i hargraffu’n llawn yng Nghymraeg y llawysgrif wrth ochr y cyfieithiad Saesneg a wnaeth D. Silvan Evans yn 1868: y cerddi natur a’u dywediadau doeth, o galan gaeaf i orwyn blaen onn, y cerddi darogan, o lynges Môn i agor y Gwynfryn, a Gosymddaith Llefoed Wynebglawr, lluniaeth y bardd ar ffordd bywyd.",
