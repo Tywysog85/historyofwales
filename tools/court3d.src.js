@@ -425,7 +425,9 @@ transformed += objectNormal * sin(wtime * 6.5 + dot(position, vec3(91., 73., 57.
       return { bg, lg, half, cr: (bb.max.x - bb.min.x + bb.max.z - bb.min.z) / 4 / H };
     });
     // the far form: two crossed cards with the tree's picture, front and side, from one picture sheet for all kinds
-    const CELL = small ? 256 : 512, rows = KINDS.length, rt = new THREE.WebGLRenderTarget(CELL * 2, CELL * rows, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter });
+    // each picture sits inside its cell with a clear margin round it: the small copies a far card uses blur neighbouring
+    // cells together, and without the margin a strip of the next tree showed as green streaks above the far trees (Ifan)
+    const CELL = small ? 256 : 512, PAD = CELL / 8, PF = PAD / CELL, rows = KINDS.length, rt = new THREE.WebGLRenderTarget(CELL * 2, CELL * rows, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter });
     // far off, a picture's small copies average its leaves with the gaps between them and the tree would thin away to
     // nothing: so the further off, the more of each copy counts as leaf
     const impM = new THREE.MeshStandardMaterial({ map: rt.texture, alphaTest: .42, side: THREE.DoubleSide, roughness: .9 });
@@ -442,7 +444,7 @@ if (diffuseColor.a < alphaTest) discard;`);
         const g = new THREE.PlaneGeometry(f.half * 2, f.half * 2); g.translate(0, .5, 0); if (side) g.rotateY(Math.PI / 2);
         const uv = g.attributes.uv, p = g.attributes.position, n = g.attributes.normal;
         for (let i = 0; i < uv.count; i++) {
-          uv.setXY(i, (side + uv.getX(i)) / 2, (k + uv.getY(i)) / rows);
+          uv.setXY(i, (side + PF + uv.getX(i) * (1 - 2 * PF)) / 2, (k + PF + uv.getY(i) * (1 - 2 * PF)) / rows);
           const along = side ? -p.getZ(i) : p.getX(i), nn = new THREE.Vector3(side ? .35 : along / f.half * .5, .9 + (p.getY(i) - .5) * .8, side ? along / f.half * -.5 : .35).normalize(); n.setXYZ(i, nn.x, nn.y, nn.z);
         }
         return g;
@@ -488,7 +490,7 @@ if (diffuseColor.a < alphaTest) discard;`);
         Object.assign(bcam, { left: -f.half, right: f.half, bottom: .5 - f.half, top: .5 + f.half }); bcam.updateProjectionMatrix();
         [0, 1].forEach((side) => {
           bcam.position.set(side ? 5 : 0, .5, side ? 0 : 5); bcam.lookAt(0, .5, 0);
-          rt.viewport.set(side * CELL, k * CELL, CELL, CELL); rt.scissor.copy(rt.viewport); rt.scissorTest = true;
+          rt.viewport.set(side * CELL + PAD, k * CELL + PAD, CELL - 2 * PAD, CELL - 2 * PAD); rt.scissor.copy(rt.viewport); rt.scissorTest = true;
           renderer.setRenderTarget(rt); renderer.render(bs, bcam);
         });
         bs.remove(mb, ml);
@@ -1020,7 +1022,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; }
     const sr = AC.sampleRate, nb = AC.createBuffer(1, sr * 4, sr), d = nb.getChannelData(0);
     let b0 = 0, b1 = 0, b2 = 0; for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; b0 = .99765 * b0 + w * .099; b1 = .963 * b1 + w * .2965; b2 = .57 * b2 + w * 1.0527; d[i] = (b0 + b1 + b2 + w * .1848) * .2; }
-    const master = AC.createGain(); master.gain.value = .44; master.connect(AC.destination);   // Ifan, 16 Nov evening: 25% quieter
+    const master = AC.createGain(); master.gain.value = .15; master.connect(AC.destination);   // Ifan, 17 Nov: still too loud. Ears hear loudness in steps of about 10 dB, so small cuts go unnoticed: this is about half as loud as .44
     const loop = (f, q, type = "bandpass") => { const s = AC.createBufferSource(); s.buffer = nb; s.loop = true; s.playbackRate.value = .5 + Math.random() * .1; const fl2 = AC.createBiquadFilter(); fl2.type = type; fl2.frequency.value = f; fl2.Q.value = q; const g = AC.createGain(); g.gain.value = 0; s.connect(fl2); fl2.connect(g); g.connect(master); s.start(); return { g, f: fl2 }; };
     // the hall's talk: noise shaped by the rise and fall of many voices; a stream where there is water near
     snd = { wind: loop(500, .6), sea: loop(260, .4, "lowpass"), rumble: loop(180, .7, "lowpass"), talk: [loop(420, 1.4), loop(950, 1.6)], brook: loop(2400, .5), fire: fireLoop(AC, master, new URL("court/fire.mp3", import.meta.url).href), harpM: harp(AC, master), master, crackT: 0, harpT: 2, note: 0, birdT: 3, talkT: 0, larkT: 3, larkOn: 0, callT: 5, bleatT: 5, barkT: 6, songT: 4 };
