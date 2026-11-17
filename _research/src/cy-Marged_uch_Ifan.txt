@@ -1,0 +1,47 @@
+=== SOURCE: https://bywgraffiadur.cymru/article/c-MARG-VCH-1696
+TITLE: MARGED vch IFAN (1696 - 1801?), 'cymeriad' | Y Bywgraffiadur Cymreig
+(opened as https://bywgraffiadur.cymru/article/c-MARG-VCH-1696.html)
+MARGED vch IFAN (1696 - 1801?), 'cymeriad' | Y Bywgraffiadur Cymreig
+Dolen -->
+Argraffu
+Cyfeirnodi
+MARGED vch IFAN (1696 - 1801?), 'cymeriad'
+Enw: Marged vch Ifan
+Dyddiad geni: 1696
+Dyddiad marw: 1801?
+Priod: Rhisiart Morys
+Rhiant: Ifan Powell
+Rhiant: Elizabeth Powell (née Hughes)
+Rhyw: Benyw
+Galwedigaeth: 'cymeriad'
+Maes gweithgaredd: Hanes a Diwylliant
+Awdur: Robert Thomas Jenkins
+Clywir gyntaf amdani yn nyffryn Nantlle ( W. R. Ambrose , Hynafiaethau Nant Nantlle , 59), yn cadw tafarn y Telyrniau gerllaw'r Gelli, ym mlodau gwaith copr Drws-y-coed, tua chanol y 18fed ganrif. Gallai, meddid, wneud telyn a ffidil, a chanu'r naill a'r llall i'w chwsmeriaid a ddawnsiai o'i chwmpas. Wedyn, symudodd i Benllyn ar gwr isaf Llyn Padarn; ei phrif waith yno oedd cludo'r mwyn copr o droed yr Wyddfa mewn cwch i ben isa'r llyn. Ymwelodd Thomas Pennant â'i thŷ yn 1786, ond yr oedd hi oddi cartref ar y pryd. Edrydd Pennant ( Tours in Wales (arg. 1883), ii 320-1) bethau rhyfeddol amdani; cadwai ddwsin neu ragor o gŵn, a daliai fwy o lwynogod mewn blwyddyn nag a ddaliai'r helwriaethau mewn deg; medrai'r hen alawon a chanai hwy ar y ffidil; yr oedd yn saer coed da, a gwnâi ei chychod ei hunan; yn of, ac yn pedoli ei cheffylau; ac yn grydd. Pan oedd yn 70, gallai eto ymaflyd codwm ag undyn. Terfyna Pennant : 'Yn y diwedd rhoes ei llaw i'r mwyaf merchetaidd o'i hedmygwyr' - chwanega'r Athro W. J. Gruffydd ( Hen Atgofion , 88), ar sail traddodiad a glywyd gan ei nain, mai Rhisiart Morys oedd ei enw, a bod Marged wedi rhoi dwy gurfa ofnadwy iddo; ar ôl y gyntaf, fe ddaeth yn ŵr iddi, ar ôl yr ail fe ddaeth yn Fethodist, yn wir 'yn un o arweinwyr pennaf Methodistiaeth y plwyf'; eithr yn ôl W. R. Ambrose (loc. cit.), William ap Rhisiart oedd enw'r gwron hwn. Dywed Ambrose hefyd iddi farw yn 1788, yn 92 oed. Ond yn ôl y Cambrian Travellers Guide (a ddyfynnir gan W. Hobley , Hanes Meth. Arfon , iv, 22), bu farw yn 1801, yn 105 oed - sylwer fod y ddwy stori'n cytuno (ac yn cytuno â Pennant ) ynghylch y flwyddyn y ganed hi. Cyfansoddodd rhyw brydydd o Sais linellau i'w dodi ar garreg ei bedd - gweler hwy yn llyfr Ambrose .
+Awdur
+Yr Athro Emeritus Robert Thomas Jenkins , (1881 - 1969)
+Darllen Pellach
+Sian Lewis, Marged: arwres Eryri (Llanrwst 2010)
+ODNB: Marged ferch Ifan (bap. 1696, d. 1793)
+Isaac Samuel Lloyd, ' Brenhines y Llynnoedd. Marged uch Ifan ,' Y Llenor: cylchgrawn chwarterol dan nawdd cymdeithasau Cymraeg y colegau cenedlaethol , 23 (1944), 40–43
+Dolenni Ychwanegol
+Wikidata: Q10994531
+Dyddiad cyhoeddi: 1953
+Hawlfraint Erthygl: http://rightsstatements.org/page/InC/1.0/
+Dolen -->
+Argraffu
+Cyfeirnodi
+Mae'r Bywgraffiadur Cymreig yn cael ei ddarparu gan Lyfrgell Genedlaethol Cymru a Chanolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru. Mae ar gael am ddim ac nid yw'n derbyn cymorth grant. Byddai cyfraniad ariannol yn ein helpu i gynnal a gwella'r wefan er mwyn i ni fedru parhau i gydnabod Cymry sydd wedi gwneud cyfraniad nodedig i fywyd yng Nghymru a thu hwnt.
+Ewch i'n tudalen codi arian am ragor o wybodaeth.
+Cyfrannu
+Arddull APA
+×
+Jenkins, R. T., (1953). MARGED vch IFAN (1696 - 1801?), 'cymeriad'. Y Bywgraffiadur Cymreig . Adferwyd 2 Maw 2026, o https://bywgraffiadur.cymru/article/c-MARG-VCH-1696
+Copïo i'r clipfwrdd
+-->
+
+=== SOURCE: https://doi.org/10.1093/ref:odnb/62908 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.nantlle.com/hanes-nantlle-baladeulyn.htm#10 FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.nantlle.com'. (_ssl.c:1081)>
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/
