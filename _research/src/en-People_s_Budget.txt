@@ -1,0 +1,812 @@
+=== SOURCE: https://www.library.wales/digital-exhibitions-space/digital-exhibitions/the-life-and-work-of-david-lloyd-george/the-peoples-budget-and-the-welfare-state/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/kingedwardsevent00magn
+TITLE: King Edward the Seventh : Magnus, Philip, Sir, bart : Free Download, Borrow, and Streaming : Internet Archive
+King Edward the Seventh
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+King Edward the Seventh
+by
+Magnus, Philip, Sir, bart
+Publication date
+1975
+Topics
+Edward VII, King of Great Britain, 1841-1910 , Great Britain Edward VII, King of Great Britain - Biographies
+Publisher
+Harmondsworth : Penguin
+Collection
+internetarchivebooks ; printdisabled ; inlibrary
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.3G
+Originally published: London : J. Murray, 1964
+Includes index
+Access-restricted-item
+true
+Addeddate
+2010-01-26 17:52:17
+Boxid
+IA108712
+Boxid_2
+CH116101
+Camera
+Canon EOS 5D Mark II
+City
+Harmondsworth, Eng.
+Donor
+friendsofthesanfranciscopubliclibrary
+Edition
+Repr.
+External-identifier
+urn:oclc:record:1035918883
+urn:lcp:kingedwardsevent00magn:lcpdf:bfbfae20-0ade-4984-9c69-6bdb4a0ee30e
+urn:lcp:kingedwardsevent00magn:epub:5867eea4-c168-4af1-be4e-b400873b7472
+Extramarc
+Columbia University Libraries
+Foldoutcount
+0
+Identifier
+kingedwardsevent00magn
+Identifier-ark
+ark:/13960/t9f48pd1v
+Isbn
+0140026584
+9780140026580
+Ocr
+tesseract 4.1.1
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_module_version
+0.0.4
+Ocr_parameters
+-l eng
+Openlibrary_edition
+OL9300676M
+Openlibrary_work
+OL7967071W
+Page-progression
+lr
+Page_number_confidence
+89
+Page_number_module_version
+1.0.5
+Pages
+680
+Ppi
+643
+Related-external-id
+urn:isbn:0719503450
+urn:oclc:472686384
+urn:oclc:802406508
+Scandate
+20111112040346
+Scanner
+scribe2.shenzhen.archive.org
+Scanningcenter
+shenzhen
+Worldcat (source edition)
+152453487
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+444
+Previews
+14
+Favorites
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+AprilV
+on January 26, 2010
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/bettertimes00lloyrich
+TITLE: Better times; : Lloyd George, David, 1863-1945 : Free Download, Borrow, and Streaming : Internet Archive
+Better times;
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Better times;
+by
+Lloyd George, David, 1863-1945
+Publication date
+[1910]
+Topics
+Taxation -- Great Britain , Finance -- Great Britain , Great Britain -- Politics and government 1901-1910
+Publisher
+London, Hodder & Stoughton; New York, G.H. Doran
+Collection
+cdl ; americana
+Contributor
+University of California Libraries
+Language
+English
+Item Size
+511.4M
+vi, 326 p. 19 cm
+Eighteen selected speeches of Lloyd-George's including his two Budget addresses in the House of Commons (1909 and 1910) and various campaign utterances
+Addeddate
+2007-08-10 22:09:36
+Bookplateleaf
+0005
+Call number
+nrlf_ucb:GLAD-305422
+Camera
+1Ds
+Collection-library
+nrlf_ucb
+Copyright-evidence
+Evidence reported by judyjordan for item bettertimes00lloyrich on August 10, 2007: no visible notice of copyright; stated date is 1910.
+Copyright-evidence-date
+20070810220932
+Copyright-evidence-operator
+judyjordan
+Copyright-region
+US
+External-identifier
+urn:oclc:record:1041663013
+Foldoutcount
+0
+Identifier
+bettertimes00lloyrich
+Identifier-ark
+ark:/13960/t5gb2133x
+Identifier-bib
+GLAD-305422
+Lcamid
+308821
+Lccn
+11002523
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Openlibrary_edition
+OL7086592M
+Openlibrary_work
+OL3870779W
+Page_number_confidence
+97
+Page_number_module_version
+1.0.3
+Pages
+352
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+500
+Rcamid
+330987
+Scandate
+20070814013342
+Scanner
+rich7
+Scanningcenter
+rich
+Worldcat (source edition)
+15556914
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+2,173
+Views
+3
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SCRIBE SCANDATA ZIP download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+SINGLE PAGE RAW JP2 ZIP download
+download 1 file
+TORRENT download
+download 26 Files
+download 11 Original
+SHOW ALL
+IN COLLECTIONS
+California Digital Library
+Uploaded by
+JEModell
+on August 10, 2007
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/bettertimes00lloyrich/page/143
+TITLE: Better times; : Lloyd George, David, 1863-1945 : Free Download, Borrow, and Streaming : Internet Archive
+Better times;
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Better times;
+by
+Lloyd George, David, 1863-1945
+Publication date
+[1910]
+Topics
+Taxation -- Great Britain , Finance -- Great Britain , Great Britain -- Politics and government 1901-1910
+Publisher
+London, Hodder & Stoughton; New York, G.H. Doran
+Collection
+cdl ; americana
+Contributor
+University of California Libraries
+Language
+English
+Item Size
+511.4M
+vi, 326 p. 19 cm
+Eighteen selected speeches of Lloyd-George's including his two Budget addresses in the House of Commons (1909 and 1910) and various campaign utterances
+Addeddate
+2007-08-10 22:09:36
+Bookplateleaf
+0005
+Call number
+nrlf_ucb:GLAD-305422
+Camera
+1Ds
+Collection-library
+nrlf_ucb
+Copyright-evidence
+Evidence reported by judyjordan for item bettertimes00lloyrich on August 10, 2007: no visible notice of copyright; stated date is 1910.
+Copyright-evidence-date
+20070810220932
+Copyright-evidence-operator
+judyjordan
+Copyright-region
+US
+External-identifier
+urn:oclc:record:1041663013
+Foldoutcount
+0
+Identifier
+bettertimes00lloyrich
+Identifier-ark
+ark:/13960/t5gb2133x
+Identifier-bib
+GLAD-305422
+Lcamid
+308821
+Lccn
+11002523
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Openlibrary_edition
+OL7086592M
+Openlibrary_work
+OL3870779W
+Page_number_confidence
+97
+Page_number_module_version
+1.0.3
+Pages
+352
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+500
+Rcamid
+330987
+Scandate
+20070814013342
+Scanner
+rich7
+Scanningcenter
+rich
+Worldcat (source edition)
+15556914
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+2,173
+Views
+3
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SCRIBE SCANDATA ZIP download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+SINGLE PAGE RAW JP2 ZIP download
+download 1 file
+TORRENT download
+download 26 Files
+download 11 Original
+SHOW ALL
+IN COLLECTIONS
+California Digital Library
+Uploaded by
+JEModell
+on August 10, 2007
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/mrlloydgeorge0000raym
+TITLE: Mr. Lloyd George : Raymond, E. T., b. 1872 : Free Download, Borrow, and Streaming : Internet Archive
+Mr. Lloyd George
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Mr. Lloyd George
+by
+Raymond, E. T., b. 1872
+Publication date
+1922
+Topics
+Lloyd George, David, 1863-1945 , World War, 1914-1918 -- Great Britain , Great Britain -- Politics and government -- 20th century
+Publisher
+New York, George H. Doran company
+Collection
+trent_university ; internetarchivebooks
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.0G
+367 p. 23 cm
+Addeddate
+2019-04-12 02:13:53
+Bookplateleaf
+0004
+Boxid
+IA1175021
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+trent
+External-identifier
+urn:oclc:record:1157176150
+Foldoutcount
+0
+Grant_report
+Arcadia
+Identifier
+mrlloydgeorge0000raym
+Identifier-ark
+ark:/13960/t3618mj7v
+Invoice
+1853
+Lccn
+22023382
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Old_pallet
+IA13626
+Openlibrary_edition
+OL6649510M
+Openlibrary_work
+OL1116574W
+Page_number_confidence
+100
+Page_number_module_version
+1.0.3
+Pages
+378
+Ppi
+300
+Republisher_date
+20190415063846
+Republisher_operator
+associate-jessica-tunga@archive.org
+Republisher_time
+531
+Scandate
+20190412031213
+Scanner
+station07.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+trent
+Scribe3_search_id
+0116302164243
+Tts_version
+2.1-final-2-gcbbe5f4
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+617
+Views
+2
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+PNG download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TITLE PAGE DETECTION LOG download
+download 1 file
+TORRENT download
+download 27 Files
+download 14 Original
+SHOW ALL
+IN COLLECTIONS
+Trent University Library Donation
+Internet Archive Books
+Uploaded by
+station07.cebu
+on April 12, 2019
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/mrlloydgeorge0000raym/page/118
+TITLE: Mr. Lloyd George : Raymond, E. T., b. 1872 : Free Download, Borrow, and Streaming : Internet Archive
+Mr. Lloyd George
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Mr. Lloyd George
+by
+Raymond, E. T., b. 1872
+Publication date
+1922
+Topics
+Lloyd George, David, 1863-1945 , World War, 1914-1918 -- Great Britain , Great Britain -- Politics and government -- 20th century
+Publisher
+New York, George H. Doran company
+Collection
+trent_university ; internetarchivebooks
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.0G
+367 p. 23 cm
+Addeddate
+2019-04-12 02:13:53
+Bookplateleaf
+0004
+Boxid
+IA1175021
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+trent
+External-identifier
+urn:oclc:record:1157176150
+Foldoutcount
+0
+Grant_report
+Arcadia
+Identifier
+mrlloydgeorge0000raym
+Identifier-ark
+ark:/13960/t3618mj7v
+Invoice
+1853
+Lccn
+22023382
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Old_pallet
+IA13626
+Openlibrary_edition
+OL6649510M
+Openlibrary_work
+OL1116574W
+Page_number_confidence
+100
+Page_number_module_version
+1.0.3
+Pages
+378
+Ppi
+300
+Republisher_date
+20190415063846
+Republisher_operator
+associate-jessica-tunga@archive.org
+Republisher_time
+531
+Scandate
+20190412031213
+Scanner
+station07.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+trent
+Scribe3_search_id
+0116302164243
+Tts_version
+2.1-final-2-gcbbe5f4
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+617
+Views
+2
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+PNG download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TITLE PAGE DETECTION LOG download
+download 1 file
+TORRENT download
+download 27 Files
+download 14 Original
+SHOW ALL
+IN COLLECTIONS
+Trent University Library Donation
+Internet Archive Books
+Uploaded by
+station07.cebu
+on April 12, 2019
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://archive.org/details/liberalsinpower10000coli/page/n7/mode/2up
+https://archive.org/details/peerspartiespeop0000blew/page/n6/mode/1up
+https://archive.org/details/isbn_9780713455588/page/n6/mode/1up
+https://archive.org/details/lloydgeorgepeopl0000grig_j0a7/page/n4/mode/1up
+https://archive.org/details/mrbalfourspoodle0000unse_l9n6
+https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/enacted
+https://www.legislation.gov.uk/ukpga/Edw7and1Geo5/10/8/contents/enacted
+https://www.legislation.gov.uk/id?title=Finance+(1909%E2%80%9310)+Act+1910
+https://api.parliament.uk/historic-hansard/lords/1910/apr/28/finance-bill-1909-10-1
+https://api.parliament.uk/historic-hansard/commons/1909/apr/29/budget-statement
+https://api.parliament.uk/historic-hansard/bills/finance-bill
+https://web.archive.org/web/20201028041022/http://hansard.millbanksystems.com/search/BUDGET+RESOLUTION?year=1909
+https://web.archive.org/web/20201028012350/http://hansard.millbanksystems.com/search/BUDGET+RESOLUTION?year=1910
+https://doi.org/10.1111/j.1744-540X.2009.00551.x
+https://winstonchurchill.hillsdale.edu/henry-george-land-taxation/
+https://www.liberalhistory.org.uk/wp-content/uploads/2014/10/64_Murray_Peoples_Budget.pdf
+https://liberalhistory.org.uk/history/lloyd-george-on-the-peoples-budget/J.
+https://www.cooperative-individualism.org/murray-bruce_the-politics-of-the-people's-budget-1973-sep.pdf
+https://www.cooperative-individualism.org/gilbert-bentley_david-lloyd-george-land-the-budget-1976-dec.pdf
+https://www.proquest.com/docview/1299020292
