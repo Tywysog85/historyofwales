@@ -334,7 +334,8 @@ def head_tags(title, desc, path, og_type="website", image=None):
          f'<meta property="og:image" content="{BASE_URL}{image or "og.png"}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:image:alt" content="{e(title)}">\n'
          '<meta property="og:locale" content="en_GB">\n<meta property="og:locale:alternate" content="cy_GB">\n'
          f'<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="{BASE_URL}{image or "og.png"}">\n<meta name="twitter:image:alt" content="{e(title)}">\n'
-         f'<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new and on this day" href="{BASE_URL}feed.xml">\n')
+         f'<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new and on this day" href="{BASE_URL}feed.xml">\n'
+         + SEO.verify_tags())   # search engines' ownership codes (SITE_VERIFY in src/seo.py)
     return t
 
 
