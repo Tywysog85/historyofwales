@@ -1299,6 +1299,15 @@ def same_time_section(p):
                    "Lived at the same time", "Yn fyw yr un pryd")
 
 
+def top_dup(slug):
+    """" top-dup" when the person's own portrait is already shown whole at the top of their page (src/pictures.py framed()):
+    the copy in the text is then hidden on a computer, and kept on a phone, where the top shows it only as a backdrop."""
+    path = f"person-{slug}.html"
+    ref = PX.for_page(path)
+    own = ref and ref.split("@")[0] in (f"g:person-{slug}", f"p:{slug}")
+    return " top-dup" if own and PX.framed(path, ref) else ""
+
+
 def person_page(p):
     slug, eid = p[0], p[1]
     era = ERA[eid]
@@ -1326,7 +1335,7 @@ def person_page(p):
                 + story_toc(x, ids, ("On this page", "Ar y dudalen hon")) + story_body(x, ids))
     listen = LSN.page_player("person", slug, p[3], p[4], p[7], p[8], long_en, long_cy, e)   # nothing until it is recorded
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
-            + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait", "person-" + slug) + NM.person_box(slug, bi) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
+            + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait" + top_dup(slug), "person-" + slug) + NM.person_box(slug, bi) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
             + PERSON_EXTRA.get(slug, lambda: "")()
             + arthur_circle(slug)
             + mabinogi_circle(slug)
@@ -5858,6 +5867,7 @@ def main():
     fresh = AD.save()
     if fresh:
         print(f"New on the site, stamped in src/added.json (commit it): {', '.join(fresh[:12])}{' …' if len(fresh) > 12 else ''}")
+    PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     print(f"Built {len(pages)} pages -> {out}")
 
 

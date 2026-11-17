@@ -281,3 +281,9 @@ a.chip { text-decoration: none; color: inherit }
 .pq-pic.pq-small { background: radial-gradient(circle at 50% 40%, #232a3a, #10131b) }
 .pq-pic.pq-small img { object-fit: scale-down !important }
 .plaque.wl-card:hover .pq-pic.pq-small img { transform: none }
+
+/* A person's portrait shown whole at the top of their page (src/pictures.py framed()) is not repeated just below it on a
+   computer; on a phone the top shows it only as a backdrop, so the full copy stays in the text. */
+@media (min-width: 701px) { figure.photo.portrait.top-dup { display: none } }
+/* the words at the top keep clear of a framed picture on the right (it is never wider than 30vw) */
+@media (min-width: 701px) { .era-hero:has(> .hero-art.framed) > .wrap > * { max-width: calc(100% - 30vw - 2.5rem) } }
