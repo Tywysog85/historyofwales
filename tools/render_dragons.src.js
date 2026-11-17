@@ -20,7 +20,7 @@ new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load(q.get("m") || "draig.glb
       if (white && o.material.name !== "eye") { /* the same beast in white: the red is taken out of the skin and the scales keep their light and dark */
         o.material.color = new Color(1, 1, 1); o.material.emissive = new Color(0x05060a);
         o.material.onBeforeCompile = (sh) => { sh.fragmentShader = sh.fragmentShader.replace("#include <color_fragment>", "#include <color_fragment>\n float lum = dot(diffuseColor.rgb, vec3(0.5, 0.4, 0.1)); diffuseColor.rgb = pow(lum, 0.6) * vec3(1.5, 1.47, 1.4);"); };
-      } else if (!white && /skin|wing/.test(o.material.name)) o.material.emissive = new Color(o.material.name === "wing" ? 0x3a0705 : 0x1c0302);
+      } else if (!white && /skin|wing/.test(o.material.name)) o.material.emissive = new Color(o.material.name === "wing" ? 0x560b07 : 0x1c0302);
     }
   });
   const v = new Vector3(), box = new Box3(); let chest = null; m.traverse((o) => { if (o.isBone && /^spine_05/.test(o.name)) chest = o; });

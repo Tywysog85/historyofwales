@@ -1,6 +1,11 @@
 """Pictures for the dragon (tools/dragon/make_dragon.py), drawn with numpy: scales for the body and leathery skin with
-veins for the wings, each a colour picture (pale, so the dragon's own colours, kept on its vertices, show through)
-and a normal map for the light. All of them tile, so they can repeat along the body without a seam."""
+a net of veins for the wings, each a colour picture and a normal map for the light. All of them tile, so they can
+repeat along the body without a seam.
+
+The scales are modelled on the picture Ifan gave (17 November 2026): uneven cobbles of crimson, each a little domed
+and a little different in colour from its neighbours, lit from above, with dark creases between them. The scale
+picture carries the red itself; the dragon's vertices only darken or tint it. The wing picture is pale (the wing's
+red and orange are on its vertices) with dark veins."""
 import os
 
 import numpy as np
@@ -40,54 +45,61 @@ def _noise(scale, octaves=4):
     return out / out.max()
 
 
-def scales():
-    """Overlapping scales in staggered rows, their free edges towards the tail (+v)."""
-    cols, rows = 16, 22
+def _cells(cols, rows, jitter, stretch=1.0):
+    """Uneven cells from scattered points (wrapping round the edges): for every pixel the distance to the nearest
+    point and the next nearest, which point is nearest, and where the pixel sits inside its cell."""
     ys, xs = np.mgrid[0:N, 0:N] / N
     best = np.full((N, N), 9.0)
     second = np.full((N, N), 9.0)
-    ident = np.zeros((N, N))
-    shade = rng.random((rows, cols))
+    ident = np.zeros((N, N), int)
+    ox, oy = np.zeros((N, N)), np.zeros((N, N))
+    k = 0
     for r in range(rows):
         for c in range(cols):
-            cx = (c + 0.5 * (r % 2) + rng.uniform(-0.12, 0.12)) / cols
-            cy = (r + rng.uniform(-0.1, 0.1)) / rows
-            dx = (xs - cx + 0.5) % 1 - 0.5
-            dy = (ys - cy + 0.5) % 1 - 0.5
-            # a scale is wider than long and rounded at its back edge: measure with a stretched, lopsided distance
-            d = np.sqrt((dx * cols) ** 2 * 0.9 + (dy * rows * (1.25 if True else 1)) ** 2 * np.where(dy > 0, 1.0, 0.55))
+            cx = (c + 0.5 * (r % 2) + rng.uniform(-jitter, jitter)) / cols
+            cy = (r + rng.uniform(-jitter, jitter)) / rows
+            dx = ((xs - cx + 0.5) % 1 - 0.5) * cols
+            dy = ((ys - cy + 0.5) % 1 - 0.5) * rows * stretch
+            d = np.sqrt(dx * dx + dy * dy)
             closer = d < best
             second = np.where(closer, best, np.minimum(second, d))
-            ident = np.where(closer, shade[r, c], ident)
+            ident = np.where(closer, k, ident)
+            ox, oy = np.where(closer, dx, ox), np.where(closer, dy, oy)
             best = np.where(closer, d, best)
-    edge = np.clip((second - best) * 3.0, 0, 1)                  # 0 on the crease between two scales
-    dome = np.clip(1 - best * 0.9, 0, 1) ** 0.6
-    h = dome * 0.7 + edge * 0.5 + _noise(24, 3) * 0.08
-    h = _blur(h, 1)
-    lum = 0.70 + 0.22 * dome + 0.08 * (ident - 0.5) + 0.06 * (_noise(8, 3) - 0.5)
-    lum *= 0.55 + 0.45 * np.clip(edge * 2.2, 0, 1)              # dark creases
-    rgb = np.dstack([lum * 1.0, lum * 0.93, lum * 0.88])
-    return (np.clip(rgb, 0, 1) * 255).astype(np.uint8), _normal(h, 3.5)
+            k += 1
+    return best, second, ident, ox, oy, k
+
+
+def scales():
+    """Cobbled scales: uneven, domed, each its own shade of crimson, the free edge of each towards the tail (+v)."""
+    best, second, ident, ox, oy, n = _cells(13, 15, 0.36)
+    edge = np.clip((second - best) * 2.6, 0, 1)                  # 0 on the crease between two scales
+    crease = np.clip(edge * 2.4, 0, 1) ** 0.8
+    dome = np.clip(1 - best * 0.75, 0, 1) ** 0.7
+    tilt = np.clip(0.5 + oy * 0.45, 0, 1)                         # each scale rises towards its back edge
+    h = _blur(dome * 0.55 + crease * 0.55 + tilt * 0.35 * crease + _noise(40, 2) * 0.05, 1)
+    shade = rng.random(n)[ident]                                  # one shade for each scale
+    warm = rng.random(n)[ident]
+    lit = np.clip(0.5 - oy * 0.55 - ox * 0.25, 0, 1) * crease    # painted light: the upper edge of each scale catches it
+    grain = _noise(48, 2)
+    lum = (0.54 + 0.18 * (shade - 0.5) + 0.14 * dome + 0.05 * (grain - 0.5)) * (0.26 + 0.74 * crease)
+    r = lum * 1.0 + 0.14 * lit
+    g = lum * (0.075 + 0.07 * warm) + 0.20 * lit ** 2
+    b = lum * (0.105 - 0.03 * warm) + 0.18 * lit ** 2
+    rgb = np.dstack([r, g, b])
+    return (np.clip(rgb, 0, 1) * 255).astype(np.uint8), _normal(h, 4.5)
 
 
 def wing():
-    """Leathery skin: fine wrinkles, and veins running from the wrist (v = 0) to the trailing edge (v = 1)."""
-    ys, xs = np.mgrid[0:N, 0:N] / N
-    h = _noise(40, 3) * 0.25 + _noise(10, 2) * 0.15
-    vein = np.zeros((N, N))
-    for x0, k in ((0.28, 3), (0.52, 5), (0.76, 7)):
-        path = x0 + 0.035 * np.sin(ys * np.pi * k + x0 * 9) + 0.02 * np.sin(ys * np.pi * 2 * k + 1)
-        d = np.abs(((xs - path + 0.5) % 1) - 0.5)
-        w = 0.010 * (1.2 - ys)
-        vein = np.maximum(vein, np.clip(1 - d / np.maximum(w, 0.003), 0, 1))
-        for y0 in (0.35, 0.6, 0.82):   # branches
-            bx = path + (ys - y0) * 0.35 * (1 if k % 2 else -1)
-            d = np.abs(((xs - bx + 0.5) % 1) - 0.5)
-            m = (ys > y0) & (ys < y0 + 0.25)
-            vein = np.maximum(vein, np.where(m, np.clip(1 - d / 0.006, 0, 1), 0))
-    h = h + vein * 0.6
-    lum = 0.80 + 0.12 * (_noise(16, 3) - 0.5) - 0.32 * vein
-    rgb = np.dstack([lum, lum * 0.9, lum * 0.86])
+    """Leathery skin with a net of veins: big uneven cells, smaller ones inside them, and fine wrinkles."""
+    b1, s1, _, _, _, _ = _cells(5, 6, 0.42)
+    b2, s2, _, _, _, _ = _cells(12, 14, 0.42)
+    v1 = np.clip(1 - (s1 - b1) / 0.055, 0, 1) ** 1.5              # the main veins
+    v2 = np.clip(1 - (s2 - b2) / 0.07, 0, 1) ** 1.5 * 0.55        # the fine net between them
+    vein = np.maximum(v1, v2)
+    h = _noise(40, 3) * 0.20 + _noise(10, 2) * 0.12 + vein * 0.5
+    lum = 0.90 + 0.10 * (_noise(16, 3) - 0.5) - 0.34 * vein + 0.06 * np.clip(b1 * 1.2, 0, 1)
+    rgb = np.dstack([lum, lum * 0.93, lum * 0.90])
     return (np.clip(rgb, 0, 1) * 255).astype(np.uint8), _normal(_blur(h, 1), 2.5)
 
 

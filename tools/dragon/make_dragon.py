@@ -39,6 +39,7 @@ OUT = sys.argv[-1] if sys.argv[-1].endswith(".glb") else "/tmp/dragon.glb"
 TEXDIR = os.path.join(os.path.dirname(os.path.abspath(OUT)), "dragon_tex")
 FPS, CYCLE, CYCLES = 24, 78, (1 if os.environ.get("DRAGON_QUICK") else 4)         # 78 frames a wingbeat (3.25 s), four of them: 13 s, like the old one
 V = Vector
+UVT = 0.62                             # how much skin one copy of the scale picture covers (13 scales across)
 
 
 # ---------------------------------------------------------------- curves and tubes
@@ -126,7 +127,7 @@ def tube(centre, rx, rz, ring=20, cols=None, weights=None, shape=None, cap0=True
                 dx, dz = shape(i, a, dx, dz)
             p = centre[i] + S[i] * dx * rx[i] + U[i] * dz * rz[i]
             verts.append(p)
-            uvs.append((j / ring * uvscale * max(0.15, circ) / 0.35, (vstart + seg[i]) / 0.35 * uvscale))
+            uvs.append((j / ring * uvscale * max(0.15, circ) / UVT, (vstart + seg[i]) / UVT * uvscale))
             cl.append(cols(i, a) if cols else (1, 1, 1, 1))
             ws.append(weights(i) if weights else {})
     faces, fm = [], []
@@ -172,7 +173,7 @@ def unit(v):
     return v / (np.linalg.norm(v) or 1.0)
 
 
-def blade(base, axis, wdir, H, T, cols, weights, sweep=0.0, bend=0.0, p=1.0, closed=False, mat=SKIN, NT=6, NW=3, uvs=0.6):
+def blade(base, axis, wdir, H, T, cols, weights, sweep=0.0, bend=0.0, p=1.0, closed=False, mat=SKIN, NT=4, NW=2, uvs=0.6):
     """A flat pointed fin: the spines down the back, the arrow at the end of the tail and of the tongue. It runs from
     base along axis (whose length is the fin's), is 2 x H wide at its foot along wdir and T thick in the middle.
     sweep pulls the two corners of the foot back to make the barbs of an arrowhead; bend hooks the point over."""
@@ -188,7 +189,7 @@ def blade(base, axis, wdir, H, T, cols, weights, sweep=0.0, bend=0.0, p=1.0, clo
                 th = T * (1 - w * w) * (1 - t) ** 0.6 * (min(1.0, t / 0.2) if closed else 1.0)
                 pos = base + axis * (t - sweep * abs(w) ** 1.5 * (1 - t)) + wdir * (w * H * (1 - t) ** p + bend * L * t * t) + nrm * side * th
                 verts.append(pos)
-                uvl.append(((w * 0.5 + 0.5) * 2 * H / 0.35 * uvs, t * L / 0.35 * uvs))
+                uvl.append(((w * 0.5 + 0.5) * 2 * H / UVT * uvs, t * L / UVT * uvs))
                 cl.append(cols(t, w))
                 ws.append(weights)
         faces = []
@@ -229,9 +230,12 @@ def clamp(t):
 
 
 # ---------------------------------------------------------------- colours (as the screen shows them: the site adds no tint)
-RED = np.array([0.46, 0.012, 0.013])        # the scales
-DARK = np.array([0.17, 0.005, 0.007])       # along the spine, and in the folds
-BELLY = np.array([0.85, 0.150, 0.040])      # the plates down the throat and belly: an orange red
+# The scale picture carries the red itself, so on the scaled skin the colour on a vertex only shades it:
+RED = np.array([1.0, 1.0, 1.0])             # the scales as they are
+DARK = np.array([0.42, 0.36, 0.36])         # shaded: along the spine, and in the folds
+CRIMSON = np.array([0.42, 0.012, 0.014])    # the same red where there is no picture (the plain material)
+MAROON = np.array([0.20, 0.006, 0.008])     # and its shadow
+BELLY = np.array([0.74, 0.070, 0.028])      # the plates down the throat and belly: an orange red
 HORN = np.array([0.36, 0.13, 0.06])         # the two tan horns
 IVORY = np.array([0.85, 0.74, 0.52])        # teeth, and the tips of horns and claws
 CLAW = np.array([0.035, 0.022, 0.015])      # claws: nearly black
@@ -239,14 +243,15 @@ MOUTH = np.array([0.15, 0.012, 0.016])
 TONGUE = np.array([0.40, 0.018, 0.028])
 
 # ---------------------------------------------------------------- the body: back of the skull to the end of the tail
-#            y      z     half-width  half-height    (the neck rises in an S from the chest to the head)
-BODY = [(-1.44, 0.438, 0.130, 0.140), (-1.36, 0.447, 0.150, 0.165), (-1.26, 0.452, 0.160, 0.180), (-1.16, 0.425, 0.166, 0.188),
-        (-1.05, 0.350, 0.172, 0.196), (-0.93, 0.240, 0.182, 0.208), (-0.80, 0.125, 0.198, 0.228), (-0.66, 0.035, 0.225, 0.262),
+#            y      z     half-width  half-height    (the neck stands up in an S from the chest and carries the head high)
+BODY = [(-1.40, 0.795, 0.130, 0.140), (-1.30, 0.805, 0.150, 0.165), (-1.20, 0.800, 0.160, 0.180), (-1.10, 0.750, 0.166, 0.188),
+        (-1.02, 0.640, 0.172, 0.196), (-0.96, 0.480, 0.180, 0.206), (-0.90, 0.300, 0.192, 0.220), (-0.80, 0.140, 0.208, 0.240),
+        (-0.66, 0.035, 0.228, 0.264),
         (-0.48, -0.005, 0.250, 0.292), (-0.28, -0.010, 0.264, 0.304), (-0.08, 0.000, 0.254, 0.282), (0.10, 0.010, 0.234, 0.250),
-        (0.28, 0.020, 0.214, 0.218), (0.50, 0.025, 0.188, 0.184), (0.74, 0.025, 0.160, 0.156), (1.06, 0.020, 0.132, 0.128),
-        (1.46, 0.012, 0.104, 0.100), (1.94, 0.006, 0.078, 0.075), (2.42, 0.003, 0.057, 0.055), (2.82, 0.0, 0.042, 0.041),
-        (3.10, 0.0, 0.031, 0.031)]
-TAIL_END = 3.10
+        (0.28, 0.020, 0.214, 0.218), (0.50, 0.025, 0.188, 0.184), (0.78, 0.025, 0.172, 0.168), (1.16, 0.020, 0.150, 0.146),
+        (1.62, 0.012, 0.126, 0.122), (2.16, 0.006, 0.100, 0.097), (2.70, 0.003, 0.076, 0.074), (3.16, 0.0, 0.058, 0.057),
+        (3.50, 0.0, 0.044, 0.044)]
+TAIL_END = 3.50
 _d = catmull([(0, y, z, rx, rz) for y, z, rx, rz in BODY], 3000)
 _arc = np.r_[0, np.cumsum(np.linalg.norm(np.diff(_d[:, :3], axis=0), axis=1))]
 DS = 0.02                                   # a ring every 2 cm along the body, so that the belly plates come out even
@@ -255,7 +260,7 @@ _b = np.array([[np.interp(s, _arc, _d[:, k]) for k in range(5)] for s in _s])
 NB = len(_b)
 BODYC, BRX, BRZ = _b[:, :3], _b[:, 3], _b[:, 4]
 RING = 28
-PLATE = 5                                   # rings to a belly plate
+PLATE = 7                                   # rings to a belly plate
 
 
 def cz(y):
@@ -268,7 +273,7 @@ def bi(y):
 
 # the head sits at the end of the neck, its nose a little down
 PITCH = math.radians(6)
-HB = np.array([0, -1.36, 0.447])                                      # the back of the skull, where the head turns
+HB = np.array([0, -1.30, 0.805])                                      # the back of the skull, where the head turns
 HF = np.array([0, -math.cos(PITCH), -math.sin(PITCH)])                # forwards along the snout
 HU = np.array([0, -math.sin(PITCH), math.cos(PITCH)])                 # up through the crown
 HX = np.array([1.0, 0, 0])
@@ -294,7 +299,8 @@ def jp(a, b=0.0, c=0.0):
 bone("root", (0, 0, 0), (0, 0, 0.3))
 bone("pelvis", (0, 0.16, cz(0.16)), (0, 0.04, cz(0.04)), "root")
 SP = chain("spine_", [(0, y, cz(y)) for y in (0.04, -0.10, -0.22, -0.34, -0.48, -0.62)], "pelvis")
-_nk = [(0, y, cz(y)) for y in (-0.62, -0.70, -0.78, -0.86, -0.94, -1.02, -1.10, -1.165)] + [tuple(HB - HF * 0.14), tuple(HB - HF * 0.07), tuple(HB)]
+_n0, _n1 = bi(-0.62), bi(-1.12)              # eight joints evenly up the neck (by length, since it stands nearly upright)
+_nk = [tuple(BODYC[int(round(_n0 + (_n1 - _n0) * k / 7))]) for k in range(8)] + [tuple(HB - HF * 0.14), tuple(HB - HF * 0.07), tuple(HB)]
 NK = chain("neck_", _nk, SP[-1])
 bone("head", HB, hp(0.35), NK[-1])
 bone("jaw_01", JH, jp(0.50), "head")                                  # the lower jaw
@@ -302,7 +308,7 @@ bone("jaw_02", hp(0.58, -0.14), hp(0.66, -0.14), "head")              # the mout
 _tail_y = [0.16 + (TAIL_END - 0.16) * (k / 18) ** 1.1 for k in range(19)]
 TL = chain("tail_", [(0, y, cz(y)) for y in _tail_y], "pelvis")
 
-_axis = [("head", -1.40)] + [(n, (BONES[n][0].y + BONES[n][1].y) / 2) for n in reversed(NK)] + \
+_axis = [("head", HB[1] - 0.04)] + [(n, (BONES[n][0].y + BONES[n][1].y) / 2) for n in reversed(NK)] + \
         [(n, (BONES[n][0].y + BONES[n][1].y) / 2) for n in reversed(SP)] + [("pelvis", 0.10)] + \
         [(n, (BONES[n][0].y + BONES[n][1].y) / 2) for n in TL]
 
@@ -330,8 +336,9 @@ def body_col(i, a):
     up = math.cos(a)
     c = mix(RED, DARK, (up - 0.35) / 0.65 * 0.75)
     ph, k = _plates(i)
-    pc = BELLY * (0.62 + 0.42 * ph) * (0.62 if ph == 0 else 1.0)
-    c = mix(c, mix(RED * 0.9, pc, k), (-up - 0.58) / 0.08)
+    if up < -0.60:                                  # the belly: plates (no scale picture there), fading into the tail
+        pc = BELLY * (0.62 + 0.42 * ph) * (0.62 if ph == 0 else 1.0)
+        c = mix(CRIMSON, pc, k) if BODYC[i, 1] < TAIL_END - 0.4 else RED * 0.9
     return (*c, 1.0)
 
 
@@ -340,7 +347,7 @@ def body_shape(i, a, dx, dz):
         dz *= 0.92                                  # a flatter belly
     dz += 0.08 * max(0.0, math.cos(a)) ** 10        # a ridge along the back
     ph, k = _plates(i)
-    g = 1 + 0.075 * ph * k * clamp((-math.cos(a) - 0.50) / 0.15)   # each plate lifts towards its back edge
+    g = 1 + 0.11 * ph * k * clamp((-math.cos(a) - 0.50) / 0.15)   # each plate lifts towards its back edge
     return dx * g, dz * g
 
 
@@ -392,8 +399,6 @@ def head_col(i, a):
     c = c * (1 - 0.85 * math.exp(-((aa - 0.72) / 0.13) ** 2) * math.exp(-((ha - 0.585) / 0.016) ** 2))      # the nostrils
     if ha > 0.06:
         c = mix(c, MOUTH, (-up - 0.30) / 0.12)                           # inside the mouth
-    else:
-        c = mix(c, BELLY * 0.8, (-up - 0.5) / 0.2)
     return (*c, 1.0)
 
 
@@ -423,7 +428,7 @@ def jaw_shape(i, a, dx, dz):
 
 def jaw_col(i, a):
     up = math.cos(a)
-    c = mix(RED * 0.92, BELLY * 0.85, (-up - 0.45) / 0.3)
+    c = RED * 0.94
     c = mix(c, MOUTH, (up - 0.30) / 0.12)
     return (*c, 1.0)
 
@@ -469,6 +474,14 @@ for sx in (1, -1):
         b = hs(a, ang, sx, -0.015)
         d = unit(HF * d[0] + HU * d[1] + X * d[2])
         cone(b, b + d * ln, r * 1.3, _spike, HW, ring=8, bend=tuple(HU * 0.6 - X * 0.3), flat=0.45, up=tuple(HU))
+    for q, ln in ((-34, 0.30), (-20, 0.40), (-6, 0.47), (8, 0.48), (22, 0.44), (36, 0.36)):      # the fan behind the cheek
+        q = math.radians(q)
+        b = hs(0.035, 1.57 - q * 1.5, sx, -0.03)
+        d = unit(-HF * math.cos(q) + HU * math.sin(q) + X * 0.30)
+        blade(b, d * ln, HU * math.cos(q) + HF * math.sin(q), 0.085, 0.014, lambda t, w: _spike(t), HW, bend=0.25, p=0.85, NT=6, NW=2)
+    for a, ang, ln in ((0.30, 0.40, 0.09), (0.24, 0.32, 0.11), (0.16, 0.30, 0.13), (0.09, 0.30, 0.15), (0.28, 0.85, 0.08), (0.10, 0.78, 0.14)):
+        b = hs(a, ang, sx, -0.012)                                        # rows of spikes over the crown
+        cone(b, b + unit(-HF + HU * 0.30 + X * 0.15) * ln, 0.020, _spike, HW, ring=7, flat=0.6, up=tuple(HU), bend=tuple(HU), curve=0.12)
     for a, ang, ln in ((0.00, 2.05, 0.25), (0.07, 2.25, 0.18)):          # from the corner of the jaw
         b = js(a, ang, sx, -0.012)
         cone(b, b + unit(-JF - JU * 0.42 + X * 0.48) * ln, 0.028, _spike, JW, ring=8, bend=tuple(JU * 0.5), flat=0.55, up=tuple(JU))
@@ -513,15 +526,16 @@ for _n in ("head", "jaw_01", "jaw_02"):
 _i = bi(-1.30)
 while _i < NB - 6:
     y = BODYC[_i, 1]
-    step = 4 if y < 0.4 else (5 if y < 2.2 else 6)
-    h = (min(0.04 + 1.0 * BRZ[_i], 0.235) if y < -0.7 else min(0.03 + 0.85 * BRZ[_i], 0.14)) * (0.92 if (_i // step) % 2 else 1.0)
-    b = BODYS.pt(_i, 0.0, -0.02)
-    blade(b, unit(BODYS.U[_i] + BODYS.T[_i] * 0.45) * h * 1.2, BODYS.T[_i], 0.80 * step * DS, 0.012 + 0.07 * h, lambda t, w: _spike(t),
-          body_w(y), bend=0.30, p=1.25)
+    neck = y < -0.72
+    step = 5 if neck else (4 if y < 0.4 else (5 if y < 2.2 else 6))
+    h = (min(0.07 + 1.1 * BRZ[_i], 0.30) if neck else min(0.03 + 0.85 * BRZ[_i], 0.15)) * (0.9 if (_i // step) % 2 else 1.0)
+    b = BODYS.pt(_i, 0.0, -0.03)
+    blade(b, unit(BODYS.U[_i] + BODYS.T[_i] * (0.85 if neck else 0.45)) * h * 1.2, BODYS.T[_i], (1.25 if neck else 0.80) * step * DS,
+          0.012 + 0.07 * h, lambda t, w: _spike(t), body_w(y), bend=0.42 if neck else 0.30, p=0.85 if neck else 1.25)
     _i += step
 # the arrow at the end of the tail
-blade((0, TAIL_END - 0.04, 0), (0, 0.62, 0), (0, 0, 1), 0.225, 0.036, lambda t, w: (*mix(RED, DARK, abs(w) ** 2 * 0.7 + 0.25 * t), 1.0), {TL[-1]: 1.0},
-      sweep=0.36, closed=True, p=0.85, NT=8, NW=4)
+blade((0, TAIL_END - 0.05, 0), (0, 0.82, 0), (0, 0, 1), 0.31, 0.045, lambda t, w: (*mix(RED, DARK, abs(w) ** 2 * 0.7 + 0.25 * t), 1.0), {TL[-1]: 1.0},
+      sweep=0.40, closed=True, p=0.85, NT=8, NW=4)
 
 
 # ---------------------------------------------------------------- four legs, tucked up for flight
@@ -557,18 +571,18 @@ def leg(s, sx, kind, pts, rads, parent, toe_dir, toe_up):
     fu = unit(toe_up - fd * np.dot(toe_up, fd))
     fs = np.cross(fd, fu)
     claw = lambda t: (*mix(CLAW, IVORY * 0.55, t ** 2.5), 1.0)   # noqa: E731
-    for ang, ln in ((-0.55, 0.135), (0.0, 0.155), (0.55, 0.135), (math.pi - 0.5 * sx, 0.085)):
+    for ang, ln in ((-0.55, 0.165), (0.0, 0.19), (0.55, 0.165), (math.pi - 0.5 * sx, 0.10)):
         d = fd * math.cos(ang) + fs * math.sin(ang)
         p0, p1, p2 = end - d * 0.035, end + d * ln * 0.5 + fu * 0.022, end + d * ln - fu * 0.004
         tc = catmull([tuple(p0), tuple(p1), tuple(p2)], 8)
-        tr = np.linspace(0.054, 0.037, 8)
+        tr = np.array([0.056, 0.060, 0.056, 0.050, 0.052, 0.048, 0.042, 0.038])     # knuckles
         tube(tc, tr, tr * 0.9, ring=9, cols=lambda i, a: (*RED * 0.95, 1.0), weights=lambda i: FW, up=tuple(fu), uvscale=0.9, cap1=True)
-        cone(p2 - d * 0.016, p2 + d * 0.125 - fu * 0.090, 0.039, claw, FW, ring=8, bend=tuple(fu + d * 0.5), mat=PLAIN, curve=0.30, up=tuple(fu))
+        cone(p2 - d * 0.018, p2 + d * 0.155 - fu * 0.115, 0.045, claw, FW, ring=8, bend=tuple(fu + d * 0.5), mat=PLAIN, curve=0.30, up=tuple(fu))
     # fins behind the joint
     apex = unit(pts[2] - (pts[1] + pts[3]) / 2)
-    for t, ln in ((0.58, 0.085), (0.66, 0.12), (0.74, 0.085)):
+    for t, ln in ((0.56, 0.12), (0.64, 0.19), (0.72, 0.15), (0.80, 0.10)):
         i = int(t * (N - 1))
-        cone(c[i] + apex * rr[i] * 0.6, c[i] + apex * (rr[i] + ln) + unit(pts[1] - pts[2]) * ln * 0.3, 0.022, _spike, lw(i), ring=7, flat=0.5,
+        cone(c[i] + apex * rr[i] * 0.6, c[i] + apex * (rr[i] + ln) + unit(pts[1] - pts[2]) * ln * 0.3, 0.034, _spike, lw(i), ring=7, flat=0.4,
              up=tuple(unit(pts[2] - pts[1])))
     return names
 
@@ -583,12 +597,14 @@ for sx, s in ((1, "l"), (-1, "r")):
                         [0.130, 0.145, 0.112, 0.082, 0.064, 0.054, 0.056], "pelvis", (0.0, 0.88, -0.48), (0, 0.48, 0.88))
 
 # ---------------------------------------------------------------- the wings
-FINGERS = "ABCDE"
-FINGER_TIPS = {"A": (3.70, -0.62, 0.14), "B": (3.48, 0.52, 0.10), "C": (2.85, 1.42, 0.07), "D": (2.05, 1.95, 0.05), "E": (1.28, 2.12, 0.03)}
-FINGER_BENDS = {"A": (0, -0.12, 0.02), "B": (0, -0.08, 0.03), "C": (-0.04, -0.05, 0.03), "D": (-0.06, -0.03, 0.02), "E": (-0.06, -0.02, 0.02)}
+FINGERS = "ABCDEFG"
+FINGER_TIPS = {"A": (3.75, -0.70, 0.14), "B": (3.82, 0.20, 0.12), "C": (3.42, 1.05, 0.09), "D": (2.78, 1.70, 0.07), "E": (2.08, 2.05, 0.05),
+               "F": (1.48, 2.15, 0.04), "G": (0.98, 2.12, 0.03)}
+FINGER_BENDS = {"A": (0, -0.12, 0.02), "B": (0, -0.09, 0.03), "C": (0, -0.06, 0.03), "D": (-0.04, -0.04, 0.03), "E": (-0.06, -0.03, 0.02),
+                "F": (-0.06, -0.02, 0.02), "G": (-0.05, -0.02, 0.02)}
 SHOULDER, ELBOW, WRIST = (0.15, -0.42, 0.22), (0.92, -0.20, 0.32), (1.62, -0.80, 0.32)
 HIPWEB = (0.17, 0.62, 0.08)
-MEMB0, MEMB1 = np.array([0.44, 0.020, 0.014]), np.array([0.80, 0.130, 0.034])    # the skin of the wing: deep red, glowing orange between the ribs
+MEMB0, MEMB1 = np.array([0.36, 0.012, 0.012]), np.array([0.60, 0.050, 0.022])    # the skin of the wing: deep red, glowing orange between the ribs
 
 
 def mirror(p, sx):
@@ -617,7 +633,7 @@ def wing(sx, s):
             if k < 2 and u > 0.75:
                 return {names[k]: (1 - u) / 0.25, names[k + 1]: (u - 0.75) / 0.25}
             return {names[k]: 1.0}
-        tube(c, rr, rr * 0.85, ring=10, cols=lambda i, a: (*mix(RED * 0.95, DARK * 1.4, i / 39), 1.0), weights=fw, uvscale=0.7)
+        tube(c, rr, rr * 0.85, ring=7, cols=lambda i, a: (*mix(RED * 0.95, DARK * 1.4, i / 39), 1.0), weights=fw, uvscale=0.7)
     # the arm: shoulder, elbow, wrist, with a hooked claw (the thumb) at the wrist
     arm = catmull([tuple(sh), tuple((sh + el) / 2 + np.array([0, 0, 0.03])), tuple(el), tuple((el + wr) / 2 + np.array([0, -0.02, 0.02])), tuple(wr)], 50)
     rr = np.interp(np.linspace(0, 1, 50), [0, 0.15, 0.5, 0.55, 1], [0.095, 0.085, 0.062, 0.064, 0.048])
@@ -636,12 +652,18 @@ def wing(sx, s):
     tube(arm, rr, rr * 0.85, ring=12, cols=lambda i, a: (*mix(RED, DARK, (math.cos(a) - 0.3)), 1.0), weights=aw, uvscale=0.8)
     cone(wr, wr + np.array([sx * 0.06, -0.20, 0.03]), 0.030, lambda t: (*mix(RED * 0.7, IVORY * 0.6, t ** 1.5), 1.0), {f"{s}_hand": 1.0}, ring=8,
          bend=(0, -0.2, -1), curve=0.25)
+    for F in FINGERS:                              # each rib ends in a small dark claw past the edge of the wing
+        c = fingers[F][0]
+        d = unit(c[-1] - c[-4])
+        cone(c[-1] - d * 0.01, c[-1] + d * 0.11, 0.011, lambda t: (*mix(CRIMSON * 0.6, CLAW * 3, t), 1.0), {fingers[F][1][2]: 1.0}, ring=6, mat=PLAIN)
+    for dx, dy, dz, ln in ((0.02, -0.10, 0.10, 0.13), (-0.06, -0.12, 0.05, 0.11)):       # spikes on the wrist
+        cone(wr, wr + np.array([sx * dx, dy, dz]) / np.linalg.norm([dx, dy, dz]) * ln, 0.022, _spike, {f"{s}_hand": 1.0}, ring=7)
     for k, ln in ((14, 0.07), (27, 0.055)):       # a small spike at each knuckle of the leading finger
         b = fingers["A"][0][k]
         cone(b, b + np.array([0, -ln, 0.015]), 0.012, _spike, {fingers["A"][1][min(k // 13, 2)]: 1.0}, ring=6)
 
     # membrane patches between the fingers, and from the last finger to the body
-    NU, NV = 18, 12
+    NU, NV = 13, 8
     order = list(FINGERS)
     LAST = order[-1]
 
@@ -674,7 +696,7 @@ def wing(sx, s):
 
     def memb_col(u, v, near_bone):
         c = mix(MEMB0, MEMB1, math.sin(math.pi * v) ** 0.8 * (0.25 + 0.75 * math.sin(math.pi * min(1.0, u * 1.15)) ** 0.7))
-        c = mix(c, DARK * 1.3, near_bone)
+        c = mix(c, MAROON * 1.3, near_bone)
         return (*c, 1.0)
 
     def grid(pt, wt, ncol, tag):
@@ -750,7 +772,9 @@ def wing(sx, s):
 
     def lastw(u, v):
         top, bot = armw(v), addw((fwts(LAST, 1), 1 - v), (body_w(float(hip[1])), v))
-        return addw((top, 1 - u), (bot, u), (fwts(LAST, u), (1 - v) * (1 - u) * 1.5), (flankw(u), v * 0.8))
+        w = addw((top, 1 - u), (bot, u), (fwts(LAST, u), (1 - v) * (1 - u) * 1.5), (flankw(u), v * 0.8))
+        e = max(0.0, 1 - v / 0.25)                  # along the last finger the skin moves exactly as that finger does, so no gap opens
+        return addw((fwts(LAST, u), e), (w, 1 - e))
     grid(pt, lastw, lambda u, v: memb_col(u, v, max(0.0, 1 - min(v, 1 - v) * 8) * 0.4), float(len(order) - 1))
 
 
@@ -876,6 +900,7 @@ def periodic(keys, p):
 LIFT = [(0.00, 46), (0.16, 47), (0.30, 43), (0.40, 30), (0.47, 0), (0.53, -38), (0.58, -44), (0.66, -32), (0.76, -6), (0.88, 26)]
 FOLD = [(0.00, 0.05), (0.20, 0.10), (0.36, 0.32), (0.44, 0.12), (0.52, 0.0), (0.62, 0.05), (0.74, 0.30), (0.86, 0.30), (0.95, 0.12)]
 HEAD = [(0.00, -3.0), (0.25, 3.0), (0.42, 14.0), (0.55, 28.0), (0.66, 32.0), (0.78, 15.0), (0.90, -1.0)]
+CURL0, CURL, CURL_SIDE = 5, 31.0, 2.2      # from this tail bone on, each bends up by this many degrees, and a little to one side
 BOB = [(0.00, 0.010), (0.30, 0.0), (0.45, -0.025), (0.60, 0.030), (0.80, 0.025)]
 
 
@@ -932,8 +957,10 @@ def animate(arm):
         pb["head"].rotation_quaternion = local(arm, "head", rot((1, 0, 0), 1.5 * math.sin(slow + 0.6)) @ rot((0, 0, 1), 2.5 * math.sin(slow - 2.6)))
         pb["jaw_01"].rotation_quaternion = local(arm, "jaw_01", rot((1, 0, 0), 5.0 * math.sin(slow * 2 + 0.5) - 0.12 * h))
         for k, n in enumerate(TL):
-            amp = 1.4 + 0.12 * k
-            pb[n].rotation_quaternion = local(arm, n, rot((1, 0, 0), 0.8 + amp * math.sin(2 * math.pi * p - 0.9 - k * 0.32)) @ rot((0, 0, 1), (1.0 + 0.16 * k) * math.sin(slow - k * 0.3)))
+            amp = (1.4 + 0.12 * k) * (1.0 if k < CURL0 else 0.45)
+            curl = CURL if k >= CURL0 else (-2.0 if k >= 4 else 1.5)          # the tail curls over in a loop, as on the flag
+            pb[n].rotation_quaternion = local(arm, n, rot((1, 0, 0), curl + amp * math.sin(2 * math.pi * p - 0.9 - k * 0.32)) @
+                                              rot((0, 0, 1), (CURL_SIDE if k >= CURL0 else 0.0) + (1.0 + 0.10 * k) * math.sin(slow - k * 0.3)))
         for b in pb:
             b.keyframe_insert("rotation_quaternion", frame=f)
         pb["pelvis"].keyframe_insert("location", frame=f)
