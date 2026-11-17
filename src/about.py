@@ -21,7 +21,7 @@ AUTHOR_CY = "Ifan"
 BIO_EN = ""
 BIO_CY = ""
 # How the site is researched (Ifan's words, 12 November 2026), shown under "Who writes it".
-METHOD_EN = "It is researched with the help of AI and checked against real sources. These are the ones the site leans on most:"
+METHOD_EN = "It is researched with the help of AI and checked against real sources. These are the ones the site leans on the most:"
 METHOD_CY = "Caiff ei hymchwilio gyda chymorth deallusrwydd artiffisial (AI) a’i gwirio yn erbyn ffynonellau go iawn. Dyma’r rhai y mae’r wefan yn pwyso arnynt fwyaf:"
 # The sources named under METHOD (Ifan asked for more of them, 13 November 2026). Only sources the site really uses.
 # (heading EN, heading CY, list EN, list CY); a list may hold HTML links.
