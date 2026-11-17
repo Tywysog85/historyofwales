@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Age of Kings, in full", "Oes y Brenhinoedd, yn llawn",
+     "All fourteen people of the Age of Kings now have three-minute pages, from Elisedd of Powys and Cyngen, who raised his pillar, to Bleddyn ap Cynfyn and Iestyn ap Gwrgant. Read about the courts and churches they knew: Aberffraw, Dinefwr, Mathrafal, Valle Crucis, Dumbarton Rock and Saint Padarn’s church at Llanbadarn.",
+     "Mae gan bob un o’r pedwar ar ddeg o bobl Oes y Brenhinoedd dudalennau tri munud bellach, o Elisedd o Bowys a Chyngen, a gododd ei biler, hyd at Fleddyn ap Cynfyn ac Iestyn ap Gwrgant. Darllenwch am y llysoedd a’r eglwysi a adwaenent: Aberffraw, Dinefwr, Mathrafal, Glyn y Groes, Craig Dumbarton ac eglwys Padarn yn Llanbadarn.",
+     "person-bleddyn-ap-cynfyn.html"),
     ("2026-11-17", "The Age of Saints, in full", "Oes y Seintiau, yn llawn",
      "All eighty-five people of the Age of Saints now have three-minute pages: saints such as Padarn, Cadog, Beuno, Melangell, Deiniol and Tudno, kings such as Cadwaladr, Rhydderch Hael and Cynan Garwyn, and the people of Arthur’s court, Eigr, Gwenhwyfar, Olwen, Mabon, Geraint and Enid. There is more on Tintagel, Caerwent, Lochmaben, the drowned forest at Borth and the bells of Aberdyfi.",
      "Mae gan bob un o’r pump a phedwar ugain o bobl Oes y Seintiau dudalennau tri munud bellach: seintiau fel Padarn, Cadog, Beuno, Melangell, Deiniol a Thudno, brenhinoedd fel Cadwaladr, Rhydderch Hael a Chynan Garwyn, a phobl llys Arthur, Eigr, Gwenhwyfar, Olwen, Mabon, Geraint ac Enid. Mae rhagor am Dintagel, Caer-went, Lochmaben, y goedwig foddedig yn y Borth a chlychau Aberdyfi.",
