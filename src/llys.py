@@ -88,7 +88,7 @@ UI = dict(
             "Llun 3D o Lys Rhosyr, un o lysoedd brenhinol tywysogion Gwynedd. Mae’r arosfannau isod yn adrodd yr un hanes mewn geiriau."),
     tour=("Next stop", "Yr arhosfan nesaf"), next=("Next", "Nesaf"), prev=("Back", "Yn ôl"), again=("Back to the gate", "Yn ôl i’r porth"),
     close=("Close", "Cau"), hide=("Hide", "Cuddio"), show=("Show text", "Dangos y testun"), move=("Drag to move", "Llusgwch i’w symud"), fs=("Full screen", "Sgrin lawn"), stop=("Stop {n} of {of}", "Arhosfan {n} o {of}"),
-    soundOn=("Sound on", "Sain ymlaen"), soundOff=("Sound off", "Diffodd y sain"), sources=("Sources", "Ffynonellau"),
+    soundOn=("Sound on", "Sain ymlaen"), soundOff=("Sound off", "Diffodd y sain"), vol=("Volume", "Lefel y sain"), sources=("Sources", "Ffynonellau"),
     help=("Walk with W A S D or the arrow keys. Drag to look around. Click a gold marker to go to it.",
           "Cerddwch gyda W A S D neu’r bysellau saeth. Llusgwch i edrych o gwmpas. Cliciwch ar nod aur i fynd ato."),
     helpTouch=("Walk with the circle. Drag to look around. Tap a gold marker to go to it.",
@@ -96,7 +96,7 @@ UI = dict(
 )
 
 
-JS_V = "18"   # raise when llys3d.js or the llys-* pictures change, so browsers fetch the new ones
+JS_V = "19"   # raise when llys3d.js or the llys-* pictures change, so browsers fetch the new ones
 
 # Starts the 3D when the visitor presses "Enter the court". Slow connections, data saver, phones with 1 GB of memory or less,
 # and browsers without 3D are offered still pictures of each stop instead (src/static/llys-still-<id>.webp), with a button to
@@ -189,6 +189,9 @@ CSS = """
 .ll-bar .btn { padding: .45rem .9rem; font-size: .9rem; backdrop-filter: blur(6px) }
 .ll-bar .btn:not(.solid) { background: rgba(12, 14, 20, .66); color: #f6f1e6; border-color: rgba(255, 255, 255, .4); box-shadow: 0 1px 6px rgba(0, 0, 0, .25) }
 .ll-bar .btn:not(.solid):hover { background: rgba(12, 14, 20, .82) }
+.ll-vol { display: inline-flex; align-items: center; gap: .45rem; padding: .32rem .75rem; border-radius: 999px; background: rgba(12, 14, 20, .66); color: #f6f1e6; border: 1px solid rgba(255, 255, 255, .4); font-size: .85rem; backdrop-filter: blur(6px); box-shadow: 0 1px 6px rgba(0, 0, 0, .25) }
+.ll-vol input { width: 6.5rem; accent-color: #f2c14e; margin: 0 }
+@media (max-width: 700px) { .ll-vol { position: absolute; top: calc(100% + .35rem); left: 0; padding: .25rem .6rem; font-size: .75rem } .ll-vol input { width: 7rem } }   /* phones: under the buttons, which fill the row */
 .ll-help { font-size: .82rem; color: #e6dcc8; background: rgba(8,10,16,.6); padding: .3rem .6rem; border-radius: 8px }
 .ll-panel { position: absolute; right: .7rem; bottom: .7rem; width: min(25rem, calc(100% - 1.4rem)); max-height: calc(100% - 5rem); overflow: auto;
   background: rgba(12,15,22,.9); border: 1px solid color-mix(in srgb, var(--gold) 40%, var(--line)); border-radius: 16px; padding: 1rem 1.1rem; backdrop-filter: blur(8px) }
@@ -214,7 +217,7 @@ CSS = """
 .ll-stick i { position: absolute; left: 50%; top: 50%; width: 46px; height: 46px; margin: -23px; border-radius: 50%; background: rgba(242,193,78,.85) }
 @media (pointer: coarse) { .ll-stick { display: block } .ll-panel { bottom: auto; top: 3.6rem; max-height: 40% } .ll-help { display: none } }
 .ll-rh .ll-bar { right: 11rem }
-@media (max-width: 700px) { .ll-rh .ll-bar { right: .7rem; flex-wrap: nowrap; gap: .35rem } .ll-rh .ll-bar .btn { padding: .38rem .62rem; font-size: .8rem; white-space: nowrap } .ll-rh .ll-panel { top: 3.3rem } }
+@media (max-width: 700px) { .ll-rh .ll-bar { right: .7rem; flex-wrap: nowrap; gap: .35rem } .ll-rh .ll-bar .btn { padding: .38rem .62rem; font-size: .8rem; white-space: nowrap } .ll-rh .ll-panel { top: 5.6rem } }
 .ll-note { font-size: .88rem; margin-top: .7rem }
 .ll-go-row { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center }
 .ll-slow-msg { display: none } .ll-stage.slow .ll-slow-msg { display: block }
