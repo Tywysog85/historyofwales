@@ -51,7 +51,14 @@
     ".sx-list a:hover,.sx-list a:focus,.sx-list a[aria-selected=true]{background:var(--slate-2);outline:none}.sx-list a:focus-visible,.sx-close:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}" +
     ".sx-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.sx-list b{font-weight:600}" +
     ".sx-meta{font:500 .72rem var(--f-mono);color:var(--muted);letter-spacing:.04em;text-transform:uppercase}.sx-b{font-size:.9rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}" +
-    ".sx-empty{padding:1.2rem;color:var(--muted)}";
+    ".sx-empty{padding:1.2rem;color:var(--muted)}" +
+    ".sx-sec{padding:.7rem .8rem .3rem}.sx-h{margin:0 0 .5rem;font:500 .72rem var(--f-mono);color:var(--muted);letter-spacing:.06em;text-transform:uppercase}" +
+    ".sx-recent{display:grid;gap:.1rem}.sx-list .sx-recent a{display:block;padding:.5rem .7rem;border-left:3px solid var(--gold,#c9a14a);font-weight:500}" +
+    ".sx-chips,.sx-browse{display:flex;flex-wrap:wrap;gap:.45rem}" +
+    ".sx-chips button{font:inherit;font-size:.92rem;color:var(--ink);background:var(--slate-2);border:1px solid var(--line);border-radius:999px;padding:.4rem .85rem;cursor:pointer}" +
+    ".sx-chips button:hover,.sx-chips button:focus-visible{border-color:var(--ink);outline:none}" +
+    ".sx-list .sx-browse a{display:inline-block;padding:.35rem .1rem;border:0;border-radius:0;font-size:.95rem;color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line);margin-right:.6rem}" +
+    ".sx-list .sx-browse a:hover{background:none;text-decoration-color:var(--ink)}.sx-tip{font-size:.88rem;padding-top:.6rem}";
   var st = document.createElement("style"); st.textContent = css; document.head.appendChild(st);
 
   function load() {
@@ -101,10 +108,38 @@
     if (swapped.length) fixed = swapped.join(", ");
     return run(groups);
   }
+  /* ---------- before anything is typed: recent pages, things to try, and ways to browse (Ifan, 17 Nov 2026) ---------- */
+  var RECENT = "hc-recent";
+  function recent() { try { var r = JSON.parse(localStorage.getItem(RECENT) || "[]"); return Array.isArray(r) ? r : []; } catch (e) { return []; } }
+  /* Remember this page (address and title, on this device only) so it can be offered next time search opens. */
+  (function () {
+    var p = location.pathname, t = String(document.title || "").split(" · ")[0].trim();
+    if (!t || p === "/" || p === "/cy/" || /^\/(cy\/)?(index\.html)?$/.test(p) || /^(Page not found|Heb ddod o hyd)/.test(t) || !document.querySelector("h1")) return;
+    var r = recent().filter(function (x) { return x && x.p !== p; });
+    r.unshift({ p: p, t: t });
+    try { localStorage.setItem(RECENT, JSON.stringify(r.slice(0, 7))); } catch (e) {}
+  })();
+  /* Words to try: each one is a search, so a tap fills the box and shows what search can do. */
+  var TRY = [["Owain Glyndŵr", "Owain Glyndŵr"], ["Llywelyn", "Llywelyn"], ["Hywel Dda", "Hywel Dda"], ["Arthur", "Arthur"], ["Castles of Wales", "Cestyll Cymru"],
+    ["Mabinogion", "Mabinogi"], ["Saint David", "Dewi Sant"], ["Merthyr", "Merthyr"], ["Tryweryn", "Tryweryn"], ["1282", "1282"]];
+  var BROWSE = [["timeline.html", "Timeline", "Llinell amser"], ["people.html", "People", "Pobl"], ["map.html", "Map", "Map"], ["stories.html", "Long reads", "Erthyglau"],
+    ["topics.html", "Topic guides", "Canllawiau pwnc"], ["a-z.html", "A–Z of words", "Geiriau A–Y"], ["towns.html", "Towns and villages", "Trefi a phentrefi"]];
+  function start() {
+    var here = location.pathname, out = "", r = recent().filter(function (x) { return x.p !== here; }).slice(0, 5);
+    if (r.length) out += '<li class="sx-sec"><p class="sx-h">' + T("Pages you looked at recently", "Tudalennau a welsoch yn ddiweddar") + '</p><div class="sx-recent">' +
+      r.map(function (x, i) { return '<a href="' + esc(x.p) + '" id="sx-o' + i + '" role="option" aria-selected="false">' + esc(x.t) + "</a>"; }).join("") + "</div></li>";
+    out += '<li class="sx-sec"><p class="sx-h">' + T("Try searching for", "Rhowch gynnig ar chwilio am") + '</p><div class="sx-chips">' +
+      TRY.map(function (w) { var q = T(w[0], w[1]); return '<button type="button" data-q="' + esc(q) + '">' + esc(q) + "</button>"; }).join("") + "</div></li>";
+    out += '<li class="sx-sec"><p class="sx-h">' + T("Or browse", "Neu bori") + '</p><div class="sx-browse">' +
+      BROWSE.map(function (b) { return '<a href="' + esc(href(b[0])) + '">' + esc(T(b[1], b[2])) + "</a>"; }).join("") + "</div></li>";
+    out += '<li class="sx-empty sx-tip">' + T("Search covers every person, place, castle, town, battle, event, saint and word on the site. Spelling slips, old spellings like ‘Llewellyn’ or ‘Caernarvon’ and Welsh mutations like ‘Nghymru’ all work.",
+      "Mae’r chwilio’n cynnwys pob person, lle, castell, tref, brwydr, digwyddiad, sant a gair ar y wefan. Mae camsillafu, hen sillafiadau fel ‘Llewellyn’ neu ‘Caernarvon’ a threigladau fel ‘Nghymru’ i gyd yn gweithio.") + "</li>";
+    return out;
+  }
   function render() {
     var q = box.querySelector("input").value, list = box.querySelector(".sx-list");
     say(""); active(-1);
-    if (!q.trim()) { list.innerHTML = '<li class="sx-empty">' + T("Search everything on the site: people, kings, saints, castles, towns, battles, words and dates. Try ‘Llewellyn’, ‘1282’, ‘cantref’ or ‘Merthyr’.", "Chwiliwch bopeth ar y wefan: pobl, brenhinoedd, seintiau, cestyll, trefi, brwydrau, geiriau a dyddiadau. Rhowch gynnig ar ‘Llywelyn’, ‘1282’, ‘cantref’ neu ‘Merthyr’.") + "</li>"; return; }
+    if (!q.trim()) { list.innerHTML = start(); return; }
     if (!data) { list.innerHTML = '<li class="sx-empty">' + T("Loading…", "Yn llwytho…") + "</li>"; return; }  // typed before the index arrived: load() renders again
     var r = search(q);
     list.innerHTML = (fixed && r.length ? '<li class="sx-empty">' + T("Showing results for", "Yn dangos canlyniadau ar gyfer") + " <b>" + esc(fixed) + "</b></li>" : "") + (r.length ? r.map(function (x, i) {
@@ -138,7 +173,7 @@
       inp.addEventListener("keydown", function (ev) {
         var links = [].slice.call(box.querySelectorAll(".sx-list a[role=option]")), i = links.findIndex(function (a) { return a.getAttribute("aria-selected") === "true"; });
         if (ev.key === "ArrowDown" || ev.key === "ArrowUp") { ev.preventDefault(); if (!links.length) return; i = (i + (ev.key === "ArrowDown" ? 1 : -1) + links.length) % links.length; active(i); links[i].scrollIntoView({ block: "nearest" }); }
-        if (ev.key === "Enter" && links.length) { ev.preventDefault(); var to = links[Math.max(0, i)].href; close(); location.href = to; }
+        if (ev.key === "Enter" && links.length && (inp.value.trim() || i >= 0)) { ev.preventDefault(); var to = links[Math.max(0, i)].href; close(); location.href = to; }
       });
       /* A result that has focus (reached with Tab): the arrows move between results, and up from the first goes back to the box. */
       box.querySelector(".sx-list").addEventListener("keydown", function (ev) {
@@ -148,7 +183,7 @@
         if (ev.key === "ArrowUp" && i === 0) { box.querySelector("input").focus(); return; }
         var n = links[Math.min(links.length - 1, i + (ev.key === "ArrowDown" ? 1 : -1))]; n.focus(); active(links.indexOf(n));
       });
-      box.addEventListener("click", function (ev) { if (ev.target === box || ev.target.closest(".sx-close")) close(); else if (ev.target.closest(".sx-list a")) setTimeout(close, 0); });
+      box.addEventListener("click", function (ev) { var chip = ev.target.closest("[data-q]"); if (chip) { inp.value = chip.getAttribute("data-q"); inp.focus(); render(); return; } if (ev.target === box || ev.target.closest(".sx-close")) close(); else if (ev.target.closest(".sx-list a")) setTimeout(close, 0); });
       /* Keep keyboard focus inside the search box while it is open: Tab and Shift+Tab go round its own controls. */
       box.addEventListener("keydown", function (ev) {
         if (ev.key === "Escape") { ev.preventDefault(); close(); return; }
