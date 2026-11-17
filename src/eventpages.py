@@ -104,6 +104,17 @@ def _link_list(items):
     return '<ul class="ev-rel">' + "".join(f'<li><a href="{h}">{g["see_pic"]([h])}<b>{bi(en, cy)}</b>{f"<small>{bi(sen, scy)}</small>" if sen else ""}</a></li>' for h, en, cy, sen, scy in items) + "</ul>"
 
 
+def _steps(prev_e, next_e):
+    """The bar at the top of an event page: the event before and the event after, with their dates."""
+    def one(ev, cls, en, cy):
+        if not ev:
+            return f'<a class="ev-step {cls}" href="timeline.html"><small>{bi(en, cy)}</small><b>{bi("The timeline", "Y llinell amser")}</b></a>'
+        return (f'<a class="ev-step {cls}" href="{href(ev)}"><small>{bi(en, cy)} · {bi(date_label(ev), date_label(ev, True))}</small>'
+                f'<b>{bi(ev[5], ev[6])}</b></a>')
+    return ('<nav class="ev-steps no-print" aria-label="Earlier and later events‖Digwyddiadau cynt a diweddarach">'
+            + one(prev_e, "is-prev", "← Earlier", "← Cynt") + one(next_e, "is-next", "Later →", "Wedyn →") + "</nav>")
+
+
 def event_page(i, ev):
     bi_, section, hero, page = g["bi"], g["section"], g["hero"], g["page"]
     ERA, ERA_ART, SITE = g["ERA"], g["ERA_ART"], g["SITE"]
@@ -124,6 +135,9 @@ def event_page(i, ev):
     if ev[0] in EVID.EARLY:  # how we know (src/evidence.py)
         meta.append(EVID.tag(EVID.event_kind(ev), bi, EVID.event_src(ev)))
     top = '<div class="person-meta">' + "".join(meta) + "</div>"
+    # step through time: the event just before and just after, at the top of the page (Ifan, 17 Nov 2026: navigation idea 2)
+    prev_e, next_e = (D.EVENTS[i - 1] if i > 0 else None), (D.EVENTS[i + 1] if i + 1 < len(D.EVENTS) else None)
+    top = _steps(prev_e, next_e) + top
 
     # a picture: the place's photo, else the first person's
     fig = ""
@@ -168,9 +182,8 @@ def event_page(i, ev):
     # just before and just after, on the timeline
     near = D.EVENTS[max(0, i - 2):i] + D.EVENTS[i + 1:i + 3]
     main += section(f'<ol class="era-events">{"".join(g["event_li"](x) for x in near)}</ol>', "Before and after", "Cyn ac wedyn")
-    prev_e, next_e = (D.EVENTS[i - 1] if i > 0 else None), (D.EVENTS[i + 1] if i + 1 < len(D.EVENTS) else None)
-    pager = ((f'<a class="btn" href="{href(prev_e)}">← {bi(prev_e[5], prev_e[6])}</a>' if prev_e else f'<a class="btn" href="timeline.html">← {bi_("The timeline", "Y llinell amser")}</a>')
-             + (f'<a class="btn solid" href="{href(next_e)}">{bi(next_e[5], next_e[6])} →</a>' if next_e else f'<a class="btn solid" href="timeline.html">{bi_("The timeline", "Y llinell amser")} →</a>'))
+    pager = ((f'<a class="btn" href="{href(prev_e)}">← <span class="m-dates">{bi(date_label(prev_e), date_label(prev_e, True))}</span> {bi(prev_e[5], prev_e[6])}</a>' if prev_e else f'<a class="btn" href="timeline.html">← {bi_("The timeline", "Y llinell amser")}</a>')
+             + (f'<a class="btn solid" href="{href(next_e)}"><span class="m-dates">{bi(date_label(next_e), date_label(next_e, True))}</span> {bi(next_e[5], next_e[6])} →</a>' if next_e else f'<a class="btn solid" href="timeline.html">{bi_("The timeline", "Y llinell amser")} →</a>'))
     main += section(f'<div class="pager">{pager}</div>')
 
     yr = g["year_label"](ev)
