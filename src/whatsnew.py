@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Welsh longhouse", "Y tŷ hir",
+     "A new long read on the tŷ hir, the farmhouse of upland Wales with the family at one end and the cattle at the other: Cilewent and Hendre’r-ywydd Uchaf at St Fagans, Hafodygarreg, the earliest dated house in Wales (1402), and Llannerch-y-cawr in the Elan valley.",
+     "Darlleniad hir newydd am y tŷ hir, ffermdy ucheldir Cymru â’r teulu yn un pen a’r gwartheg yn y llall: Cilewent a Hendre’r-ywydd Uchaf yn Sain Ffagan, Hafodygarreg, y tŷ cynharaf â dyddiad yng Nghymru (1402), a Llannerch-y-cawr yng Nghwm Elan.",
+     "story-welsh-longhouse.html"),
     ("2026-11-17", "The Physicians of Myddfai in full, Welsh and English", "Meddygon Myddfai yn llawn, Cymraeg a Saesneg",
      "The third book in the library of the old books in full: every cure of Rhiwallon of Myddfai and his sons, physicians to Rhys Gryg, the Welsh of the Red Book of Hergest and of the later book of their descendants beside John Pughe’s English of 1861, with the legend of the Lady of Llyn y Fan.",
      "Y trydydd llyfr yn llyfrgell yr hen lyfrau yn llawn: pob meddyginiaeth gan Riwallon o Fyddfai a’i feibion, meddygon Rhys Gryg, Cymraeg Llyfr Coch Hergest a llyfr diweddarach eu disgynyddion wrth ochr Saesneg John Pughe o 1861, gyda chwedl Morwyn Llyn y Fan.",

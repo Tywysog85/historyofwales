@@ -1,18 +1,37 @@
 {
  "branch": "",
- "out": "_research/copperpics5",
+ "out": "_research/buildingpics",
  "per_search": 15,
  "categories": [
-  "Category:Greenfield Valley Heritage Park",
-  "Category:Henry Vivian, 1st Baron Swansea",
-  "Category:Battery Works, Greenfield"
+  "Category:Cilewent Farmhouse",
+  "Category:Hendre'r-ywydd Uchaf Farmhouse",
+  "Category:Llainfadyn",
+  "Category:Longhouses in Wales",
+  "Category:Maesyronnen Chapel",
+  "Category:Rhyd-y-car cottages",
+  "Category:Tretower Court",
+  "Category:Llwyn Celyn",
+  "Category:Hafod-y-garreg",
+  "Category:Llannerch-y-cawr",
+  "Category:Cruck buildings in Wales"
  ],
  "searches": [
-  "Greenfield Valley Holywell filetype:bitmap",
-  "Copper works near Holywell Ingleby filetype:bitmap",
-  "Greenfield Holywell mill ruins filetype:bitmap",
-  "Henry Hussey Vivian filetype:bitmap",
-  "Basingwerk Greenfield mill filetype:bitmap"
+  "Cilewent farmhouse filetype:bitmap",
+  "Cilewent cowhouse St Fagans filetype:bitmap",
+  "Hendre'r-ywydd Uchaf filetype:bitmap",
+  "Llanerch y cawr filetype:bitmap",
+  "Llannerch-y-cawr longhouse filetype:bitmap",
+  "Nannerth longhouse filetype:bitmap",
+  "Welsh longhouse filetype:bitmap",
+  "Hafod-y-garreg Erwood filetype:bitmap",
+  "longhouse Radnorshire filetype:bitmap",
+  "cruck truss Wales filetype:bitmap",
+  "Llainfadyn filetype:bitmap",
+  "Maesyronnen filetype:bitmap",
+  "Rhyd-y-car St Fagans filetype:bitmap",
+  "Tretower Court hall filetype:bitmap",
+  "Llwyn Celyn Cwmyoy filetype:bitmap",
+  "Ty Hyll Capel Curig filetype:bitmap"
  ],
  "files": []
 }
