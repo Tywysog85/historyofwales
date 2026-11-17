@@ -1,0 +1,3 @@
+=== RAW: https://archive.org/download/myvyrianarchaiol00joneuoft/myvyrianarchaiol00joneuoft_hocr_pageindex.json.gz saved
+
+=== RAW: https://archive.org/download/myvyrianarchaiol00joneuoft/myvyrianarchaiol00joneuoft_page_numbers.json FAILED <urlopen error _ssl.c:1063: The handshake operation timed out>
