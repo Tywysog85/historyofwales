@@ -1,3 +1,0 @@
-=== PAGE: https://www.gutenberg.org/cache/epub/1521/pg1521.txt FAILED HTTP Error 503: Service Unavailable
-
-=== PAGE: https://www.gutenberg.org/cache/epub/2253/pg2253.txt FAILED HTTP Error 503: Service Unavailable

@@ -160,9 +160,9 @@ LONG["agincourt"] = dict(
         "## Star of Abergavenny",
         "Dafydd’s daughter Gwladys, called ‘Seren y Fenni’, the Star of Abergavenny, married Roger Vaughan, and after his death William ap Thomas of Raglan. Her son was William Herbert, Earl of Pembroke. Dafydd’s descendants took the surname Games, and for two and a half centuries they were leading men of Brycheiniog, at Aberbrân, Newton near Brecon, Tre-gaer, Buckland and Penderyn.[[cite:bt3-gam-dwb]] They were known for their support of the Welsh poets. Huw Cae Llwyd, the poet from Llandderfel who made his home in Brycheiniog, sang the praises of the Gams with the Havards, Vaughans and Herberts, and described a contest of poets at Tretower.[[cite:bt3-gam-wiki,bt5-huwcae-wiki]] A window in Llantilio Crossenny church still names him ‘golden haired knight… killed on the field of Agincourt 1415’.[[cite:bt3-gam-wiki]]",
         "## Davy Gam and the leek",
-        "Shakespeare put ‘Davy Gam, esquire’ in the list of the fallen read to the king in Henry V, and he may have been the model for Fluellen, the Welsh captain of the play.[[cite:bt3-gam-wiki]] In the play Fluellen reminds Henry, the king born at Monmouth, of the leek.",
-        "> The Welshmen did good service in a garden where leeks did grow, wearing leeks in their Monmouth caps, which your Majesty knows, to this hour is an honourable badge of the service. | Fluellen, in Shakespeare’s Henry V",
-        "‘I wear it for a memorable honour’, the king answers, ‘for I am Welsh, you know, good my countryman.’[[cite:bt3-gam-wiki]]",
+        "Shakespeare put ‘Davy Gam, esquire’ among the fallen whose names are read to the king in Henry V (Act 4, Scene 8).[[cite:bt3-henryv]] In the scene before it, Fluellen, the Welsh captain of the play, reminds Henry, the king born at Monmouth, of the leek.[[cite:bt3-henryv]]",
+        "> The Welshmen did good service in a garden where leeks did grow, wearing leeks in their Monmouth caps, which, your Majesty know, to this hour is an honorable badge of the service. | Fluellen, in Shakespeare’s Henry V, Act 4, Scene 7",
+        "‘I wear it for a memorable honor’, the king answers in the play, ‘for I am Welsh, you know, good countryman.’ And Fluellen replies: ‘All the water in Wye cannot wash your Majesty’s Welsh plood out of your pody.’[[cite:bt3-henryv]]",
     ],
     cy=[
         "Ar ddydd Sant Crispin, 25 Hydref 1415, ger pentref Azincourt yng ngogledd Ffrainc, trechodd byddin fechan, flinedig o Loegr farchogion Ffrainc. Saethwyr bwa hir oedd bron i bedwar o bob pump ym myddin Harri V, yn Saeson ac yn Gymry, ac ymhlith y meirw y diwrnod hwnnw roedd Dafydd Gam o Aberhonddu.[[cite:bt3-agin-wiki,bt3-gam-wiki]]",
@@ -177,14 +177,19 @@ LONG["agincourt"] = dict(
         "## Seren y Fenni",
         "Priododd Gwladys, merch Dafydd, a elwid yn ‘Seren y Fenni’, â Roger Vaughan, ac wedi ei farw ef â Wiliam ap Thomas o Raglan. Ei mab hi oedd Wiliam Herbert, Iarll Penfro. Cymerodd disgynyddion Dafydd y cyfenw Games, ac am ddwy ganrif a hanner buont yn wŷr blaenllaw ym Mrycheiniog, yn Aberbrân, Newton ger Aberhonddu, Tre-gaer, Buckland a Phenderyn.[[cite:bt3-gam-dwb]] Roeddent yn adnabyddus am eu nawdd i feirdd Cymru. Canodd Huw Cae Llwyd, y bardd o Landderfel a wnaeth ei gartref ym Mrycheiniog, glodydd y Gemiaid gyda’r Hafardiaid, y Fychaniaid a’r Herbertiaid, a disgrifiodd ymryson beirdd yn Nhretŵr.[[cite:bt3-gam-wiki,bt5-huwcae-wiki]] Mae ffenestr yn eglwys Llantilio Crossenny yn ei enwi o hyd yn ‘farchog euraid ei wallt… a laddwyd ar faes Agincourt 1415’.[[cite:bt3-gam-wiki]]",
         "## Davy Gam a’r genhinen",
-        "Rhoddodd Shakespeare ‘Davy Gam, esquire’ yn rhestr y meirw a ddarllenwyd i’r brenin yn Henry V, ac efallai mai ef oedd patrwm Fluellen, capten Cymreig y ddrama.[[cite:bt3-gam-wiki]] Yn y ddrama mae Fluellen yn atgoffa Harri, y brenin a aned yn Nhrefynwy, am y genhinen.",
-        "> Gwnaeth y Cymry wasanaeth da mewn gardd lle tyfai cennin, yn gwisgo cennin yn eu capiau Mynwy, sydd, fel y gŵyr eich Mawrhydi, hyd heddiw yn fathodyn anrhydeddus o’r gwasanaeth. | Fluellen, yn Henry V Shakespeare",
-        "‘Fe’i gwisgaf er anrhydedd cofiadwy’, ateba’r brenin, ‘oherwydd Cymro wyf, wyddoch chi, fy nghydwladwr da.’[[cite:bt3-gam-wiki]]",
+        "Rhoddodd Shakespeare ‘Davy Gam, esquire’ ymhlith y meirw y darllenir eu henwau i’r brenin yn Henry V (Act 4, Golygfa 8).[[cite:bt3-henryv]] Yn yr olygfa cynt mae Fluellen, capten Cymreig y ddrama, yn atgoffa Harri, y brenin a aned yn Nhrefynwy, am y genhinen.[[cite:bt3-henryv]]",
+        "> Gwnaeth y Cymry wasanaeth da mewn gardd lle tyfai cennin, yn gwisgo cennin yn eu capiau Mynwy, sydd, fel y gŵyr eich Mawrhydi, hyd heddiw yn fathodyn anrhydeddus o’r gwasanaeth. | Fluellen, yn Henry V Shakespeare, Act 4, Golygfa 7",
+        "‘Fe’i gwisgaf er anrhydedd cofiadwy’, ateba’r brenin yn y ddrama, ‘oherwydd Cymro wyf, wyddoch chi, fy nghydwladwr da.’ Ac ateba Fluellen: ‘Ni all holl ddŵr Gwy olchi gwaed Cymreig eich Mawrhydi o’ch corff.’[[cite:bt3-henryv]]",
     ],
 )
 
 
 CITES = {
+    "bt3-henryv": dict(short=("Shakespeare, Henry V", "Shakespeare, Henry V"), t="The Life of King Henry the Fifth, Act 4, Scenes 7 and 8",
+        by=("William Shakespeare, first printed 1600; Folger Shakespeare edition", "William Shakespeare, argraffwyd gyntaf 1600; argraffiad Folger Shakespeare"),
+        note=("Act 4, Scene 7: Fluellen, ‘the Welshmen did good service in a garden where leeks did grow, wearing leeks in their Monmouth caps, which, your Majesty know, to this hour is an honorable badge of the service’; King Henry, ‘I wear it for a memorable honor, / For I am Welsh, you know, good countryman’; Fluellen, ‘All the water in Wye cannot wash your Majesty’s Welsh plood out of your pody’. Act 4, Scene 8: ‘Davy Gam, esquire’ among the English dead.",
+              "Act 4, Golygfa 7: Fluellen ar y Cymry a’u cennin yn eu capiau Mynwy; y Brenin Harri: ‘I wear it for a memorable honor, / For I am Welsh, you know, good countryman’; Fluellen: ‘All the water in Wye cannot wash your Majesty’s Welsh plood out of your pody’. Act 4, Golygfa 8: ‘Davy Gam, esquire’ ymhlith meirw Lloegr."),
+        url="https://www.folger.edu/explore/shakespeares-works/henry-v/read/4/7/", lang="en"),
     "bt3-gam-dwb": _book(("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"), "DAFYDD GAM (died 1415), Welsh warrior",
         "J. E. Lloyd, Dictionary of Welsh Biography, 1959", "J. E. Lloyd, Y Bywgraffiadur Cymreig, 1959",
         "Son of Llywelyn ap Hywel Fychan of Pen-pont; king’s esquire from April 1400; at Pwll Melyn in 1405 according to Walter Bower; ransomed from Glyndŵr in 1412; killed at Agincourt; ‘for two centuries and a half the Games clan were prominent in Brecknock affairs, at Aberbrân, Newton (near Brecon), Tre-gaer, Buckland, and Penderyn’; the last sheriff of the name was Hoo Games of Newton (1657); through his daughter Gwladus forefather of all the Herberts.",
