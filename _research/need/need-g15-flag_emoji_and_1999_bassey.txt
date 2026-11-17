@@ -1,0 +1,822 @@
+=== SOURCE: https://blog.emojipedia.org/emoji-flags-approved-for-england-scotland-wales/
+TITLE: Emoji Flags Approved For England, Scotland, Wales
+Unicode president Mark Davis today announced that flags of England , Scotland , and Wales have been approved as part of the forthcoming Emoji 5.0 standard.
+These are the first three flags approved [1] by the Unicode Technical Committee which make use of Unicode's new regional flag support .
+Above: These flags have been approved by Unicode.
+This new Emoji Tag Sequence functionality allows for a wider range of locations to be supported for flags within Unicode.
+Unicode co-founder and president Mark Davis told Emojipedia:
+With Emoji 5.0 we’ll be able to represent the flags of country subdivisions as emoji — with England, Scotland, and Wales leading the way. Thanks to the many people behind the scenes in the Emoji Subcommittee and Unicode Technical Committee for their perseverance in developing a general mechanism for this.
+This update has been a long time coming, with multiple proposals put forward, and different mechanisms for support being suggested as far back as February 2016.
+Previously, flags of the UK Home Nations haven't been eligible for emoji status, as the relevant ISO standard lists the 🇬🇧 United Kingdom as one single entity.
+Above: Emoji Tag Sequence codes to be used for the new flags.
+Under the new "tag sequence" mechanism, subregion / subdivision [2] flags are possible for the first time within Unicode, and the sequences "gbeng", "gbsct" and "gbwls" have been approved as the first three additions to the standard.
+End-users should see the flags appear for insertion like any other flag emoji on the emoji keyboard, without any of these codes appearing.
+Above: WhatsApp includes these flags already, but using a non-standard implementation which does not work on other platforms.
+Northern Ireland?
+Northern Ireland has no official flag . As such, it was not included in the proposal for emoji flags of England, Scotland, and Wales.
+Above: The Ulster Banner was the flag of Northern Ireland from 1924–1973 and still used for some sporting teams.
+While a sequence for Northern Ireland could be documented by Unicode, the lack of a consistent flag to use would likely leave vendors omitting this.
+If Northern Ireland were to resolve the flags issue , this may help the case for documenting it within the Unicode standard.
+Other Flags?
+Thousands of new flags are now technically possible — but only for valid Unicode subdivisions.
+Unicode provides a list of states, provinces, cantons, and other subdivisions [3] which are now eligible for flag support for the first time.
+These subdivisions include locations such as Texas (USA), Normandy (France), and Catalonia (Spain).
+Above: Examples of flags which are valid under the latest Unicode Emoji 5.0 release.
+To claim full Emoji 5.0 support, vendors would need to include all documented emoji flags (At the time of writing, this is the existing country flags + England, Scotland, Wales).
+The much larger list of subdivisions is a point of reference for other flags that are now possible.
+Popularity
+Emojipedia search data shows the top four missing locale flags to be:
+Scotland
+Wales
+England
+Texas
+These make up the vast majority of demand of flags that don't currently have an emoji representation.
+It's possible that future Unicode releases will add other emoji subdivision flags, if sufficient demand is shown, and a willingness from vendors to support them.
+Release
+A release date has not yet been announced for Emoji 5.0 , though it is expected within the first half of this year.
+In practice, this means users are likely to see support for these flags on iOS and Android [4] devices in the second half of 2017.
+Disclaimer: I was one of the co-authors of the proposal for these flags , with Owen Williams of BBC Wales. ↩︎
+I am using the term subdivision here as it is used within ISO . England, Scotland, and Wales are listed as subdivisions of the UK with a type of "Country" in ISO documentation. ↩︎
+Note: this is currently a draft list, which can be updated in future releases of CLDR . ↩︎
+Windows does not support existing emoji flags (choosing to show a regional indicator pair of letters instead — eg "US" for United States). As such, it's unlikely these new flags would be supported on Windows. Other platforms with custom emoji images such as Facebook or Twitter are likely to add support in a reasonable amount of time. ↩︎
+
+=== SOURCE: https://www.unicode.org/L2/L2016/16180r-eng-scot-wales-flags.pdf
+(a PDF of 15 pages; characters 0 to 250000 of 15009)
+[page 1]
+Flags for Nations of the United Kingdom
+ 
+ 
+Proposal to include Emoji Flags for England, Scotland and Wales
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Jeremy Burge
+ 
+Emojipedia
+ 
+j@emojipedia.org
+ 
+ 
+Owen Williams
+ 
+BBC
+ 
+owen.williams@bbc.co.uk
+ 
+ 
+ 
+ 
+ 
+ 
+Original document 2016-06-10
+ 
+Last revised 2017-01-19
+ 
+ 
+ 
+ 
+1 of 15
+ 
+[page 2]
+Introduction
+ 
+ 
+The 
+​
+United Kingdom of Great Britain and Northern Ireland
+​
+ is comprised of four nations, which each
+ 
+have their own distinct and internationally recognised flags which are not currently available as
+ 
+emoji.
+ 
+ 
+Current flags are represented by region codes in CLDR, which are based on the ISO 3166-1
+ 
+1
+standard. If England, Scotland and Wales had their own ISO 3166-1 codes, they would already be
+ 
+represented.
+ 
+ 
+The flags of England, Scotland and Wales are in widespread use in many international contexts,
+ 
+and these flags are already available as the only exceptions to the Unicode standard within
+ 
+WhatsApp.
+ 
+ 
+We are requesting the addition of emoji flags for the nations of England, Scotland, and Wales.
+ 
+Notes
+ 
+ 
+1.
+The flag of Northern Ireland currently holds no official status, and as such is not proposed
+ 
+for inclusion in this submission.
+ 
+2.
+The terms "nation" and "country" are often used interchangeably to refer to England,
+ 
+Scotland and Wales.
+ 
+ 
+United Kingdom Summary
+ 
+ 
+The United Kingdom of Great Britain and Northern Ireland (UK) is a sovereign state lying off the
+ 
+north-western coast of the European mainland. Comprised of two islands, Britain and the isle of
+ 
+Ireland (of which only the north-eastern part - Northern Ireland - is considered part of the UK).
+ 
+ 
+Four distinct nations make up the UK state; the largest is England, followed by Scotland, Wales
+ 
+and Northern Ireland.
+ 
+History of the United Kingdom
+ 
+ 
+30,000 years in the making, the ‘modern’ history of the islands began with the Brythonic peoples -
+ 
+the forefathers of the Celts. The Roman conquest in 43 AD began the transformation of the islands
+ 
+of Britain and Ireland, subdividing them into separate Kingdoms and fiefdoms. Further conquests,
+ 
+notably in 1066, transformed boundaries and borders into something similar to that we see today.
+ 
+ 
+1
+ISO 3166-1 Standard 
+​
+https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2
+ 
+2 of 15
+ 
+[page 3]
+During the early 1900s, political movements on the isle of Ireland brought about partition, with a
+ 
+large proportion of the island seceding from the UK. Further political movements in the late 1900s
+ 
+devolved certain levels of home-rule government to Scotland, Wales and Northern Ireland - further
+ 
+strengthening their distinctness from their larger neighbour, England.
+ 
+England
+ 
+ 
+With a population of circa 55 million people, England is by far the largest nation within the UK
+ 
+state. Its flag is the Saint George Cross, a red cross on a white background. England’s main
+ 
+language is English, with a number of dialects spoken - particularly on the northern and southern
+ 
+edges.
+ 
+Scotland
+ 
+ 
+With a population of 5 million, Scotland is the second most peopled nation in the UK, but perhaps
+ 
+the most geographically diverse. Scotland’s flag is Saint Andrew’s Cross (informally, the “Saltire”) -
+ 
+a white X on a blue background. Comparable in size to the Czech Republic, Scotland has a
+ 
+powerful government, and in 2014 actively sought to secede from the UK by holding a referendum
+ 
+of citizens. Scots and Scottish Gaelic - both descendants of Brythonic and Celtic languages - is
+ 
+spoken by around 100,000 people.
+ 
+Wales
+ 
+ 
+With a population of 3 million and lying on the western edge of Britain, Wales is a largely
+ 
+mountainous nation. Wales’ flag is Y Ddraig Goch (English: “The Red Dragon”), a red dragon on a
+ 
+green and white field. The Welsh language (a descendant of the Brythonic language) holds official
+ 
+status in the country, and is spoken by an estimated 500,000 people, with a pocket of native
+ 
+speakers also residing in the Patagonia region of Argentina and Chile, South America.
+ 
+Northern Ireland
+ 
+ 
+With a population of 1.8 million people, Northern Ireland (NI) is on the north-eastern edge of the
+ 
+island of Ireland is the UK’s smallest nation, and yet perhaps the most politically diverse given its
+ 
+turbulent history. NI’s flag is the Saint Patrick’s Cross, a red X on a white background. Due to
+ 
+political tensions, this flag has - since 1972 - held no official status.
+ 
+ 
+ 
+3 of 15
+ 
+[page 4]
+Proposal
+ 
+We propose the addition of flags for England, Scotland and Wales as Unicode emoji.
+ 
+Emoji proposed
+ 
+ 
+Name
+ 
+Image (Colour)
+ 
+ISO 3166-2 Code
+ 
+Flag for England
+ 
+ 
+GB-ENG
+ 
+Flag for Scotland
+ 
+ 
+GB-SCT
+ 
+Flag for Wales
+ 
+ 
+GB-WLS
+ 
+ 
+Implementation
+ 
+We are requesting these flags be added to the Unicode Emoji Data Files as the following 
+​
+Flag
+ 
+emoji tag sequences
+​
+:
+ 
+2
+ 
+●
+ǝ
+gbeng
+✦
+ 
+●
+ǝ
+gbsct
+✦
+ 
+●
+ǝ
+gbwls
+✦
+ 
+2
+Flag Emoji Tag Sequences / Proposed TR-51 5.0
+ 
+http://www.unicode.org/reports/tr51/proposed.html#flag-emoji-tag-sequences
+ 
+4 of 15
+ 
+[page 5]
+International Standing
+ 
+Nations of the United Kingdom are frequently represented at international events with individual
+ 
+flags, rather than under the flag of the United Kingdom.
+ 
+2016 UEFA European Championship
+ 
+24 teams
+ competed in the 2016 UEFA European Championship. England, Northern Ireland,
+ 
+3
+Scotland, and Wales each competed in qualifying rounds as distinct teams, rather than under the
+ 
+banner of the United Kingdom.
+ 
+ 
+20 of the 24 competing nations and territories had their own flags available as emoji, with the only
+ 
+exceptions being:
+ 
+ 
+-
+England
+ 
+-
+Scotland
+ 
+-
+Wales
+ 
+-
+Northern Ireland
+ 
+ 
+ 
+Above: Nations competing in the UEFA European Championship 2016
+ 
+ 
+2015 Rugby World Cup
+ 
+With attendance of 2,477,805 people, the Rugby World Cup 2015 had 20 nations competing. Every
+ 
+nation competing had an emoji representation of their flag, with the exceptions of:
+ 
+ 
+-
+England
+ 
+-
+Scotland
+ 
+-
+Wales
+ 
+ 
+3
+2016 UEFA European Championship Teams http://www.uefa.com/uefaeuro/season=2016/teams/index.html
+ 
+5 of 15
+ 
+[page 6]
+ 
+Above: Nations competing in the 2015 Rugby World Cup. Examples of flags of England, Scotland
+ 
+and Wales being used in running text.
+ 
+2014 Commonwealth Games
+ 
+71 nations and territories competed
+ at the 2014 Commonwealth Games in Glasgow. England,
+ 
+4
+Scotland, Wales and Northern Ireland each competed as distinct teams, rather than under the
+ 
+banner of the United Kingdom.
+ 
+ 
+67 of the 71 competing nations and territories have their own flags available as emoji, with the only
+ 
+exceptions being:
+ 
+ 
+-
+England
+ 
+-
+Scotland
+ 
+-
+Wales
+ 
+-
+Northern Ireland
+ 
+ 
+Above: The 2014 Commonwealth Games described “71 nations and territories” competing in the
+ 
+games. All had emoji flag representation except England, Scotland, and Wales, Northern Ireland.
+ 
+ 
+4
+Glasgow 2014 Commonwealth Games Competing Nations http://g2014results.thecgf.com/nations.html
+ 
+6 of 15
+ 
+[page 7]
+ 
+ 
+Above: Medal tally for Commonwealth Games 2014. Examples showing the flags of England,
+ 
+Scotland and Wales in running text.
+ 
+ 
+ 
+7 of 15
+ 
+[page 8]
+Demand
+ 
+ 
+Searches for emoji flags of England, Scotland and Wales are consistently high, and much higher if
+ 
+taking into account popularity of searches for these flags in a non-emoji context.
+ 
+Google Trends
+ 
+ 
+Google Trends shows a considerably higher number of searches for 
+​
+England+emoji
+​
+ when
+ 
+compared to 
+​
+Germany+emoji
+​
+. Germany was chosen as a country for comparison, due to the
+ 
+similar population to England and physical proximity in the world.
+ 
+ 
+Scotland displayed a similar search frequency to Germany throughout 2015 despite a much
+ 
+smaller population.
+ 
+ 
+ 
+ 
+●
+Germany population: 80 million
+ 
+●
+England population: 55 million
+ 
+●
+Scotland population: 5 million
+ 
+●
+Wales population: 3 million
+ 
+Emojipedia
+ 
+Searches on Emojipedia for the flags proposed within this document display direct intent of the
+ 
+searcher to use the emoji searched. This data is for direct searches on Emojipedia.org, as data is
+ 
+not available for flag detail pages of non-existent characters. Data is for June 2016:
+ 
+ 
+●
+England/English: 1,431
+ 
+●
+German/Germany: 928
+ 
+●
+Welsh/Wales: 715
+ 
+●
+Scotland/Scottish: 492
+ 
+8 of 15
+ 
+[page 9]
+ 
+Twitter
+ 
+Demand for these flags is shown daily on Twitter, with multiple tweets every day requesting emoji
+ 
+flags for England, Scotland, and Wales.
+ 
+ 
+ 
+ 
+Above: Searches such as “english flag emoji” “saltire emoji” + “red dragon emoji” are very frequent
+ 
+on Twitter.
+ 
+ 
+Searches using these phrases show 5-100 requests for each flag daily on Twitter alone:
+ 
+ 
+England
+ 
+https://twitter.com/search?f=tweets&vertical=default&q=england%20flag%20emoji
+ 
+https://twitter.com/search?q=english%20flag%20emoji
+ 
+https://twitter.com/search?q=st%20george's%20cross%20emoji
+ 
+ 
+Scotland
+ 
+https://twitter.com/search?q=scotland%20flag%20emoji
+ 
+https://twitter.com/search?q=scottish%20flag%20emoji
+ 
+https://twitter.com/search?q=saltire%20emoji
+ 
+ 
+Wales
+ 
+https://twitter.com/search?q=wales%20flag%20emoji
+ 
+https://twitter.com/search?q=welsh%20flag%20emoji
+ 
+https://twitter.com/search?q=red%20dragon%20emoji
+ 
+ 
+ 
+ 
+9 of 15
+ 
+[page 10]
+Alternatives
+ 
+Use of country flags is common in many forms of communication, and the flags of England,
+ 
+Scotland and Wales often require workarounds due to the lack of appropriate flag emoji.
+ 
+ 
+Many high profile accounts have substituted non-flag emoji characters for these three nations
+ 
+when displayed alongside country flags. Individual flags for England, Scotland, and Wales would
+ 
+resolve this issue.
+ 
+FIFA Women’s World Cup
+ 
+FIFA Women’s World Cup used 
+њ
+ U+1F981 LION FACE emoji to display “England” due to no
+ 
+Flag for England emoji available.
+ 
+ 
+https://twitter.com/FIFAWWC/status/746251804246171648
+ 
+2016/06/24
+ 
+ 
+ 
+Gareth Bale
+ 
+Football Association of Wales player Gareth Bale used 
+ț
+ U+1F432 DRAGON FACE emoji as a
+ 
+substitute for a Welsh Flag emoji when tweeting to his 8 million followers about Wales in the
+ 
+European Championship.
+ 
+ 
+ 
+https://twitter.com/GarethBale11/status/745004799784062977
+ 
+2016/06/20
+ 
+ 
+10 of 15
+ 
+[page 11]
+ 
+ 
+ 
+ 
+ 
+ 
+11 of 15
+ 
+[page 12]
+Media reports
+ 
+There has been a continual, ongoing demand for emoji flags of England, Scotland and Wales
+ 
+which has been documented in the media as far back as 2014.
+​
+ 
+​
+A selection of articles is noted
+ 
+below.
+ 
+ 
+The new batch of emojis is about to appear but there's still no Welsh flag
+ 
+ 
+http://www.walesonline.co.uk/news/wales-news/new-batch-emojis-appear-theres-11416315
+ 
+ 
+England, Wales And Scotland Don't Get Their Own Apple Emoji Flags
+ 
+ 
+ 
+http://www.shortlist.com/tech/england-wales-and-scotland-dont-get-their-own-apple-emoji-flags
+ 
+ 
+Apple fails to release Scotland and Wales flag emoji but does make one for North Korea
+ 
+ 
+ 
+http://www.mirror.co.uk/news/technology-science/technology/apple-fails-release-scotland-wales-64
+87508
+ 
+ 
+There's an emoji flag for Antarctica but not Wales or Scotland. Thanks, Apple
+ 
+ 
+ 
+http://indy100.independent.co.uk/article/theres-an-emoji-flag-for-antarctica-but-not-wales-or-scotlan
+d-thanks-apple--ZJGH2u29cUl
+ 
+ 
+ 
+Footie fans demand Wales flag emoji to cheer on Euro 2016 squad
+ 
+ 
+http://www.dailystar.co.uk/news/latest-news/528064/Euro-2016-footie-fans-demand-Wales-flag-em
+oji
+ 
+ 
+Alex Salmond’s disappointment over another snub for Saltire emoji
+ 
+ 
+Former first minister of Scotland Alex Salmond stated:
+ 
+ 
+“Last year, I wrote to both Apple and the Unicode Consortium, asking them to consider
+ 
+including the Saltire in their next update. I am disappointed that that once again Scotland
+ 
+has been left out, along with our neighbours in England and in also in Wales”
+ 
+ 
+https://www.thecourier.co.uk/fp/news/politics/186042/salmond-calls-for-an-emoji-for-the-saltire/
+ 
+ 
+ 
+12 of 15
+ 
+[page 13]
+Selection Factors
+ 
+Factors for Inclusion
+ 
+Compatibility
+ 
+Flag for England
+​
+ is included in WhatsApp alongside standard Unicode flag characters.
+ 
+ 
+WhatsApp uses the regional indicator pair 
+​
+XE
+​
+ to display this emoji flag which is supported on iOS,
+ 
+Android and Windows versions of WhatsApp.
+ 
+ 
+ 
+When the English flag emoji is viewed outside of the WhatsApp application, it shows as the
+ 
+characters 
+​
+XE
+​
+, creating a compatibility issue.
+ 
+ 
+WhatsApp has over 1 billion monthly active users
+ with access to this emoji flag.
+ 
+5
+ 
+ 
+Above: WhatsApp for Android has the Flag for England on its emoji keyboard (lower right)
+ 
+6
+Expected Usage level
+ 
+Frequency
+ 
+Expected frequency of use for this emoji is very high.
+ 
+ 
+-
+Statistics show a high level of demand for these emojis on Google Trends, Twitter, and
+ 
+Emojipedia
+ 
+-
+Other emoji flags see considerable use, especially during national or international events
+ 
+Multiple usages
+ 
+Flags for these countries may be used in a variety of contexts:
+ 
+ 
+-
+Sporting events
+ 
+5
+ WhatsApp Monthly Users http://venturebeat.com/2016/02/01/whatsapp-passes-1-billion-monthly-active-users/
+ 
+6
+ WhatsApp Android Screenshot https://twitter.com/hashflaglist/status/477238617518407680
+ 
+13 of 15
+ 
+[page 14]
+-
+National days
+ 
+-
+Travel
+ 
+Image distinctiveness
+ 
+-
+All three flags are individually distinct
+ 
+Completeness
+ 
+-
+No other flags see as frequent use in an international context in running text alongside
+ 
+other nation flags
+ 
+Frequently requested
+ 
+Previously shown in this document, these flags are requested frequently in a wide range of places:
+ 
+ 
+-
+Emojipedia top requests 2016
+ 
+-
+Twitter users
+ 
+-
+Media reports
+ 
+-
+High profile individuals and organisations using alternatives to these flags
+ 
+Factors for Exclusion
+ 
+ 
+Overly specific
+ 
+These flags are not overly specific, and will be used by millions of people within each country.
+ 
+Open-ended
+ 
+The flags of England, Scotland, and Wales are some of the most prominent flags that don't have
+ 
+emoji representation. No other non-encoded flags see as frequent use in an international context
+ 
+in running text alongside other nation flags.
+ 
+Already Representable
+ 
+The Flag of United Kingdom represents three countries, but none individually. Attempts to
+ 
+represent these countries with existing emoji characters is not a practical alternative.
+ 
+Logos, brands, UI icons, signage, specific people, deities
+ 
+These flags are not logos, brands, UI icons.
+ 
+Transient
+ 
+These flags are not transient, any more than other country flags implemented using Regional
+ 
+Indicators.
+ 
+ 
+14 of 15
+ 
+[page 15]
+Acknowledgements
+ 
+ 
+Jeremy Burge (Emojipedia) and Owen Williams (BBC Wales) created this proposal.
+ 
+ 
+Mark Davis (Google Inc.) and Peter Edberg (Apple Inc.) created Unicode® Technical Standard #52
+ 
+which outlines the method of supporting subregion flags noted in this document.
+ 
+ 
+Thanks to Joshua Jones who created the flag emoji images of England, Scotland and Wales for
+ 
+Emojipedia.
+ 
+ 
+Thanks also to Mark Davis, James Thomson and Paul Hunt who provided feedback during the
+ 
+creation of this document.
+ 
+ 
+15 of 15
+ 
+
+=== SOURCE: https://royalmint.com/link/f42a20f8533a43689c8f9fe414a662f0.aspx FAILED HTTP Error 404: Not Found

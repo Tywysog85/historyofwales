@@ -1,0 +1,3 @@
+=== SOURCE: https://coflein.gov.uk/en/archive/6488297 FAILED The read operation timed out
+
+=== SOURCE: https://core.ac.uk/download/1883002.pdf FAILED HTTP Error 403: Forbidden

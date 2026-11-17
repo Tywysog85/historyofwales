@@ -1,0 +1,109 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1769
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+1769
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+30/05/1951
+Date of Amendment
+Name of Property
+Parish Church of St Giles
+Address
+Location
+Unitary Authority
+Wrexham
+Community
+Offa
+Town
+Locality
+Easting
+333553
+Northing
+350121
+Street Side
+S
+Location
+In enclosed churchyard, standing at southern boundary of town centre to rear of High Street, prominently sited above and valley of the River Gwenfro.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Parish church, externally principally dating from the late C15, built in several phases culminating in the building of the tower, c1506-1520. Interior incorporates elements of a C14 church, including the arcades. The church was the subject of a series of restorations during the C19 and C20: the first of these was in 1867 to plans of Benjamin Ferrey; further restorations followed in 1894 and again in 1903-4, by HA Prothero.
+Exterior
+West tower, nave with clerestory and 2 aisles with integral west porches, apsidal chancel. Coursed and squared stone with leaded roofs. 6-stage west tower with clasping buttresses, all enriched with blind traceried arcading and quatrefoil bands. Outer and central pilasters and canopied niches carrying statues. 4th and 5th stages have paired ogee windows, mainly blind. Paired ogee lights to bell chamber above. Crocketted pinnacles to parapet, and heavy octagonal angle turrets, all overlaid with blind tracery. Aisles divided into bays by tall buttresses surmounted by crocketted pinnacles; deep moulded arched doorway in NW bay with statue in canopied pinnacles; deep moulded arched doorway in NE bay with statue in canopied niche over. Plainer south porch as western bay of aisle, added and dated 1822. 4-light Perpendicular windows to aisles, and 2-light clerestory windows, but single Decorated window to SE aisle. Perpendicular chancel, hood moulds with fleurons and elaborate corbels to 3 and 4-light windows.
+Interior
+Nave with aisle-less western bay (the ante-nave, added in the C15 remodelling of the church), and Decorated arcade of 6 bays with octagonal piers and double chamfered arches. Cambered trusses to roof with cusped braces and decorated spandrels. Square panelled ceiling, with bosses at principal points and at centre of each truss. Heavy stone corbels between arches, some carrying statues, said to have been added 1867, restoring or replacing those associated with the C14 roof. Hollow chamfered chancel arch carried on corbels with traceried canopy forming lower part of respond, was formerly the east wing, and traces of its tracery survive in the upper section. Pained judgement day over the arch, (uncovered 1867). Low wrought iron chancel screen by the Davies brothers. Chancel with shallow kind post roof; apsidal sanctuary, with richly worked stone sedilia, and reredos by Thomas Graham Jackson, 1914. Statues in canopied niches to either side. Stone effigy of Bishop Bellot, d1596, built into sill of S window. North aisle chapel dedicated and furnished as war memorial chapel, 1919.
+Stained glass: Medallions from 1841 glazing scheme by David Evans in N chancel; E windows, 1914, James Powell and sons; 3 N aisle windows by Tower (dedication dates of 1898, 1910 and 1913); Burne-Jones (removed from the now-demolished church of Saint John in 1988). West tower window: Royal Welsh Fusiliers memorial, Clayton and Bell, 1894. S aisle windows from a series, largely by Tower (1891, 1902, 1920) with one signed by Kempe.
+Monuments: Wall tablet in chancel to Thomas and Arabella Middleton, (d.1754 and 1756), by Roubiliac; other wall tablets in chancel include William Lloyd, (d.1793), by Westmacott N aidle: Ann Fryer, (d 1817), Westmacott; Pulestone family memorials by P M Van Gelder and C Bromfield, and Mary Myddleton, (d.1742), by Roubiliac.
+Reason for designation
+Sources
+A H Dodd, ed, A History of Wrexham, 1957, pp 149-168; Edward Hubbard, Clwyd, Buildings of Wales series, 1986, pp 298-302;,
+J Jones, Wrexham and Thereabouts Eighty Years Ago, 1883, pp4-9;,
+A N Palmer, The History of the Parish Church of Wrexham, 1886;,
+D R Thomas, The History of the Diocese of Saint Asaph, 1913, p 290.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/en/site/162808/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/162808)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+St Giles's Church, Wrexham
+Details
+Images
+Related Sites
+Related Archives
+Title St Giles's Church, Wrexham
+NPRN 162808
+Map Reference SJ35SW
+Grid Reference SJ3355350122
+Unitary (Local) Authority Wrexham
+Old County Denbighshire
+Type Of Site CHURCH
+Period Post Medieval, Medieval
+Loading Map
+Description St Giles church, Wrexham, was built in the late fifteenth or early sixteenth century and was restored in 1867 and again in the twentieth century. The exterior is mostly fifteenth century, culminating in the addition of the tower in between 1506 and 20, although aspects of the interior date from the fourteenth century, including the arcading. It is built of coursed stone with a leaded roof, and consists of an aisled nave with integral west porches and clerestory, chancel and west tower. The cambered truss roof with decorated spandrels dates probably from the fourteenth twentieth century stained glass.
+Source CADW listed buildings database.
+RCAHMW, 9 November 2007.
+Associated sites:
+Tomb of Elihu Yale (NPRN 165081) lies in the churchyard.
+Churchyard gates = NPRN 165222
+Resources Download Type Source Description pdf RCAHMW Exhibitions Exhibition panel entitled Eglwys Sant Silyn, Wrecsam. St Giles's Church, Wrexham, produced by RCAHMW for the National Eisteddfod 2011.
+
+=== SOURCE: https://media.service.gov.wales/news/historic-church-of-st-giles-nears-end-of-essential-conservation-works
+TITLE: Historic Church of St Giles nears end of essential conservation works | Welsh Government News
+-->
+Friday 8 Aug 2025, 14:30
+Historic Church of St Giles nears end of essential conservation works
+Gwaith cadwraeth hanfodol ar Eglwys hanesyddol Sant Silyn bron wedi dod i ben
+Wrexham’s St Giles’ Church is nearing the end of extensive conservation works, securing the historic venue’s future for many years to come.
+St Giles is a Grade I-listed building and one of the finest examples of religious architecture in Wales. Dating from the late 15th century - with elements from an older 14th century church - it was built in several phases with the tower completed in 1506 - 20.
+The church is also local landmark, celebrated as one of the "Seven Wonders of North Wales" in a 19th century rhyme.
+Cadw, the Welsh Government’s historical environment service, has contributed over £167,000 through its Historic Buildings Capital Grant Programme towards the conservation project.
+This grant supported masonry repairs to the south aisle and chancel, re-leading the chancel roof, and renewing rainwater goods with adaptations to more efficiently manage heavy rainfall as part of climate change adaptation measures. The project has also supported two apprentices in stone masonry.
+The Minister for Culture, Jack Sargeant, visited the Church this week to review the improvements and renovations.
+During his visit, the Minister met with Brian Stickels, who recently retired as Vicar's Warden, for a tour of the church and explanation of the conservation works that have been carried out.
+Minister for Culture, Jack Sargeant, said:
+"Our investment through Cadw has truly helped preserve this magnificent, listed building for future generations.
+“The Church of St Giles stands as one of Wales' architectural treasures, and these conservation works not only protect its historic fabric but also demonstrate our commitment to adapting our heritage to meet the challenges of climate change.
+“I'm particularly pleased that this project has provided valuable training opportunities for apprentice stonemasons, ensuring these traditional skills continue to thrive."
