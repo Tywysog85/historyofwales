@@ -245,12 +245,12 @@ PEOPLE += [
 # From the WalesOnline list of the 50 greatest Welsh men and women (2016), and the near misses it names.
 PEOPLE += [
  P("henry-v", "medieval", "1386–1422", "Henry V", "Harri o Fynwy", "The king born at Monmouth", "Y brenin a aned yn Nhrefynwy", "Henry_V_of_England", "rulers",
-   "King of England born at Monmouth Castle, who won the battle of Agincourt in 1415 with an army in which Welsh archers played a famous part.",
-   "Brenin Lloegr a aned yng Nghastell Trefynwy, a enillodd frwydr Agincourt yn 1415 gyda byddin y chwaraeodd saethwyr o Gymru ran enwog ynddi.",
+   "King of England born at Monmouth Castle, who won the battle of Agincourt in 1415 with an army in which Welsh longbowmen played a famous part.",
+   "Brenin Lloegr a aned yng Nghastell Trefynwy, a enillodd frwydr Agincourt yn 1415 gyda byddin y chwaraeodd saethwyr bwa hir o Gymru ran enwog ynddi.",
    ["Henry was born in the gatehouse of Monmouth Castle in 1386, and was known as Harry of Monmouth all his life. He was made Prince of Wales in 1399 and king in 1413.",
-    "In 1415 he invaded France, and at Agincourt his small, tired army won one of the most famous victories of the Middle Ages. Welsh archers and men-at-arms fought in it, among them Dafydd Gam of Brecon. Shakespeare’s Henry V tells his Welsh captain Fluellen: ‘For I am Welsh, you know, good countryman.’ His statue stands in the wall of Monmouth’s Shire Hall."],
+    "In 1415 he invaded France, and at Agincourt his small, tired army won one of the most famous victories of the Middle Ages. Welsh longbowmen and men-at-arms fought in it, among them Dafydd Gam of Brecon. Shakespeare’s Henry V tells his Welsh captain Fluellen: ‘For I am Welsh, you know, good countryman.’ His statue stands in the wall of Monmouth’s Shire Hall."],
    ["Ganed Harri ym mhorthdy Castell Trefynwy yn 1386, ac fe’i hadwaenid fel Harri o Fynwy ar hyd ei oes. Fe’i gwnaed yn Dywysog Cymru yn 1399 ac yn frenin yn 1413.",
-    "Yn 1415 ymosododd ar Ffrainc, ac yn Agincourt enillodd ei fyddin fach flinedig un o fuddugoliaethau enwocaf yr Oesoedd Canol. Ymladdodd saethwyr a milwyr o Gymru ynddi, yn eu plith Dafydd Gam o Aberhonddu. Yn nrama Shakespeare mae Harri V yn dweud wrth ei gapten Cymreig Fluellen: ‘For I am Welsh, you know, good countryman.’ Saif ei gerflun ym mur Neuadd y Sir yn Nhrefynwy."]),
+    "Yn 1415 ymosododd ar Ffrainc, ac yn Agincourt enillodd ei fyddin fach flinedig un o fuddugoliaethau enwocaf yr Oesoedd Canol. Ymladdodd saethwyr bwa hir a milwyr o Gymru ynddi, yn eu plith Dafydd Gam o Aberhonddu. Yn nrama Shakespeare mae Harri V yn dweud wrth ei gapten Cymreig Fluellen: ‘For I am Welsh, you know, good countryman.’ Saif ei gerflun ym mur Neuadd y Sir yn Nhrefynwy."]),
  P("lucy-thomas", "industrial", "1781–1847", "Lucy Thomas", "Lucy Thomas", "Mother of the Welsh steam coal trade", "Mam masnach glo ager Cymru", "Lucy_Thomas", "enterprise",
    "Merthyr widow who ran the Waun Wyllt colliery at Abercanaid and opened the London market to Welsh steam coal.",
    "Gweddw o Ferthyr a redodd lofa Waun Wyllt yn Abercanaid ac a agorodd farchnad Llundain i lo ager Cymru.",

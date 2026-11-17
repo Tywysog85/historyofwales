@@ -176,9 +176,9 @@ LONG = {
     "Canodd y côr i’r Frenhines Fictoria yn Windsor yn 1895, ac mae Neuadd y Parc a’r Dâr, a godwyd gan y glowyr yn yr 1890au, yn dal yn galon cerddoriaeth y dref.",
  ]),
  "town-llantrisant": dict(era="medieval", en=[
-    "Tradition holds that the bowmen of Llantrisant, the Black Army, fought for the Black Prince at Crécy in 1346. Since 1968 the Royal Mint has made the coins of Britain and many other countries just outside the town.",
+    "Tradition holds that the longbowmen of Llantrisant, the Black Army, fought for the Black Prince at Crécy in 1346. Since 1968 the Royal Mint has made the coins of Britain and many other countries just outside the town.",
  ], cy=[
-    "Yn ôl traddodiad ymladdodd saethwyr Llantrisant, y Fyddin Ddu, dros y Tywysog Du yn Crécy yn 1346. Ers 1968 mae’r Bathdy Brenhinol wedi gwneud darnau arian Prydain a llawer o wledydd eraill ychydig y tu allan i’r dref.",
+    "Yn ôl traddodiad ymladdodd saethwyr bwa hir Llantrisant, y Fyddin Ddu, dros y Tywysog Du yn Crécy yn 1346. Ers 1968 mae’r Bathdy Brenhinol wedi gwneud darnau arian Prydain a llawer o wledydd eraill ychydig y tu allan i’r dref.",
  ]),
  "town-senghenydd": dict(era="industrial", en=[
     "The Welsh National Mining Memorial was unveiled here in 2013, a hundred years after the disaster, to remember every miner who died in the pits of Wales.",

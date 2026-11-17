@@ -11,6 +11,7 @@ place and its Visiting box, the people, the timeline event that tells it, and th
 A battle written up in full (src/battle_long_*.py, see src/battle_long.py) is laid out like a long read, with sources
 beside the claims and its own reading list.
 """
+import os
 import re
 import unicodedata
 
@@ -74,7 +75,7 @@ EVENT = {
     "crecy": "Green and white at Crécy", "guernsey": "Owain Lawgoch sails", "hyddgen": "Victory at Hyddgen",
     "conwy1401": "Conwy taken on Good Friday", "brynglas": "Battle of Bryn Glas", "harlech1468": "The siege of Harlech",
     "bosworth": "Victory at Bosworth", "stfagans": "Battle of St Fagans", "fishguard": "The last invasion of Britain",
-    "merthyr": "The Merthyr Rising", "newport": "Newport and Rebecca", "tonypandy": "Tonypandy riots",
+    "merthyr": "The Merthyr Rising", "newport": "Newport and Rebecca", "rebecca": "Newport and Rebecca", "tonypandy": "Tonypandy riots",
     "llanelli1911": "The Llanelli riots", "mametz": "Mametz Wood",
 }
 
@@ -181,6 +182,147 @@ def picture_ref(b):
             return "p:" + p[0]
         except Exception:  # noqa: BLE001  (no kept copy of the portrait)
             continue
+    return stand_in(b)
+
+
+# A picture of the battle itself, for battles with no write-up, place or person picture of their own (mostly battles abroad).
+# (Commons file, author, licence, licence link, caption EN, caption CY, width, height)
+_PD = "https://creativecommons.org/publicdomain/mark/1.0/"
+_CC0 = "https://creativecommons.org/publicdomain/zero/1.0/"
+_RWF = ("Colour of the Royal Welch Fusiliers.jpg", "Jza84", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0",
+        "The colour of the Royal Welch Fusiliers, with its battle honours, in the regiment’s museum at Caernarfon Castle",
+        "Lliw’r Ffiwsilwyr Cymreig Brenhinol, gyda’i anrhydeddau brwydr, yn amgueddfa’r gatrawd yng Nghastell Caernarfon")
+PICS = {
+    "rorkes": ("Alphonse de Neuville - The defence of Rorke's Drift 1879 - Google Art Project.jpg", "Alphonse de Neuville", "Public domain", _PD,
+               "The Defence of Rorke’s Drift, painted by Alphonse de Neuville in 1880 from the accounts of men who were there",
+               "Amddiffyn Rorke’s Drift, a baentiwyd gan Alphonse de Neuville yn 1880 o hanesion gwŷr a fu yno"),
+    "isandlwana1879": ("Unknown artist - Portrait of an Officer in Full Dress, 24th Foot - 1956.307 - Royal Welsh Museum.jpg",
+                       "Unknown artist; Royal Welsh Museum, Brecon", "Public domain", _PD,
+                       "An officer of the 24th Foot in full dress, painted about 1845 (Royal Welsh Museum, Brecon)",
+                       "Swyddog o’r 24ain Gatrawd Droed yn ei lifrai llawn, wedi’i baentio tua 1845 (Amgueddfa’r Cymry Brenhinol, Aberhonddu)"),
+    "namur1695": ("Huchtenburgh Belagerung Namur 1695.jpg", "Jan van Huchtenburgh", "Public domain", _PD,
+                  "The siege of Namur, 1695, painted by Jan van Huchtenburgh", "Gwarchae Namur, 1695, a baentiwyd gan Jan van Huchtenburgh"),
+    "blenheim1704": ("John Wootton (c.1682-1764) - The Battle of Blenheim, 13 August 1704 - NAM. 1975-11-82 - National Army Museum.jpg",
+                     "John Wootton; National Army Museum", "Public domain", _PD,
+                     "The Battle of Blenheim, 13 August 1704, painted by John Wootton about 1743 (National Army Museum)",
+                     "Brwydr Blenheim, 13 Awst 1704, a baentiwyd gan John Wootton tua 1743 (Amgueddfa Genedlaethol y Fyddin)"),
+    "dettingen1743": ("Attributed to David Morier (1705^-70) - The Battle of Dettingen, 1743 - RCIN 404786 - Royal Collection.jpg",
+                      "Attributed to David Morier; Royal Collection", "Public domain", _PD,
+                      "The Battle of Dettingen, 1743, attributed to David Morier (Royal Collection)",
+                      "Brwydr Dettingen, 1743, a briodolir i David Morier (y Casgliad Brenhinol)"),
+    "minden1759": ("Caton-Woodville Battle of Minden 1759.jpeg", "Richard Caton Woodville", "Public domain", _PD,
+                   "British infantry against the French cavalry at Minden, 1759, drawn by Richard Caton Woodville in 1901",
+                   "Gwŷr traed Prydain yn erbyn marchoglu Ffrainc ym Minden, 1759, wedi’i dynnu gan Richard Caton Woodville yn 1901"),
+    "bunkerhill1775": ("Battle of Bunker Hill, John Trumbull.png", "John Trumbull", "Public domain", _PD,
+                       "The Battle of Bunker Hill, 17 June 1775, painted by John Trumbull",
+                       "Brwydr Bunker Hill, 17 Mehefin 1775, a baentiwyd gan John Trumbull"),
+    "corunna1809": ("36 214430~death-of-sir-john-moore-(1761-1809)-january-17th-1809,-from-'the-martial-achievements-of-great-britain-and-her-allies-from-1799-.jpg",
+                    "William Heath; engraved by Thomas Sutherland", "Public domain", _PD,
+                    "The death of Sir John Moore at Corunna, from an aquatint after William Heath published in 1815",
+                    "Marwolaeth Syr John Moore yn Corunna, o acwatint ar ôl William Heath a gyhoeddwyd yn 1815"),
+    "albuera1811": ("MarshmanAlbuera.jpg", "J. Marshman", "Public domain", _PD,
+                    "The 57th Foot fighting in a rainstorm at Albuera, 16 May 1811, painted by J. Marshman about 1889",
+                    "Y 57ain Gatrawd Droed yn ymladd mewn storm o law yn Albuera, 16 Mai 1811, a baentiwyd gan J. Marshman tua 1889"),
+    "waterloo1815": _RWF,
+    "pekin1900": _RWF,
+    "alma1854": ("The battle of the Alma in 1854 (1856), by Horace Vernet.png", "Horace Vernet", "Public domain", _PD,
+                 "The battle of the Alma, 20 September 1854, painted by Horace Vernet in 1856",
+                 "Brwydr yr Alma, 20 Medi 1854, a baentiwyd gan Horace Vernet yn 1856"),
+    "inkerman1854": ("Painting by Alfred Tippinge (7).jpg", "Alfred Tippinge", "Public domain", _PD,
+                     "Captain Alfred Tippinge being carried wounded from the field of Inkerman, painted by Tippinge himself",
+                     "Capten Alfred Tippinge yn cael ei gario’n glwyfedig o faes Inkerman, wedi’i baentio gan Tippinge ei hun"),
+    "redan1855": ("Salient of the Redan. Midnight, Sevastopol, Crimea, 1855, 'The Officers' Portfolio of the Striking Reminiscences of the War, from Drawings, Photographs, and Notes, Taken on the Spot.' (1856). NAM 1004994.jpg",
+                  "Dickinson Brothers, London; National Army Museum", "Public domain", _PD,
+                  "The salient of the Great Redan at midnight, Sevastopol, 1855: a lithograph published in 1856",
+                  "Pigyn y Redan Fawr ganol nos, Sevastopol, 1855: lithograff a gyhoeddwyd yn 1856"),
+    "lucknow1857": ("The Relief of Lucknow, 1857 by Thomas Jones Barker.jpg", "Thomas Jones Barker", "Public domain", _PD,
+                    "The Relief of Lucknow, 1857, painted by Thomas Jones Barker in 1859",
+                    "Rhyddhau Lucknow, 1857, a baentiwyd gan Thomas Jones Barker yn 1859"),
+    "ladysmith1900": ("The Relief of Ladysmith by John Henry Frederick Bacon.jpg", "John Henry Frederick Bacon", "Public domain", _PD,
+                      "The defenders of Ladysmith meet the relief column, 28 February 1900, painted by John Henry Frederick Bacon",
+                      "Amddiffynwyr Ladysmith yn cyfarfod â’r golofn ryddhau, 28 Chwefror 1900, a baentiwyd gan John Henry Frederick Bacon"),
+    "llanidloes": ("Old Market Hall, Llanidloes, Powys.jpg", "Rosser1954", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+                   "The Old Market Hall in Llanidloes, the town the Chartists held for several days in 1839",
+                   "Yr Hen Neuadd Farchnad yn Llanidloes, y dref a ddaliodd y Siartwyr am rai dyddiau yn 1839"),
+    "montgomery1644": ("Ruins of Montgomery Castle, from the Severn.jpeg", "Frederick Calvert", "Public domain", _PD,
+                       "The ruins of Montgomery Castle from the Severn, drawn by Frederick Calvert in 1823",
+                       "Adfeilion Castell Trefaldwyn o Hafren, wedi’u tynnu gan Frederick Calvert yn 1823"),
+    "highnam1643": ("Highnam Court MMB 07.jpg", "mattbuck", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0",
+                    "Highnam Court, near Gloucester. Lord Herbert’s Welsh army camped at Highnam in 1643",
+                    "Highnam Court, ger Caerloyw. Gwersyllodd byddin Gymreig yr Arglwydd Herbert yn Highnam yn 1643"),
+    "denbighgreen": ("Denbigh Castle 02222.jpg", "Thomas Pennant; National Library of Wales", "Public domain", _PD,
+                     "Denbigh Castle, from Thomas Pennant’s Tour in Wales of the 1770s",
+                     "Castell Dinbych, o Daith yng Nghymru Thomas Pennant yn y 1770au"),
+    "tsingtao1914": ("Wn21-19.jpg", "A British illustrated paper, 30 December 1914", "Public domain", _PD,
+                     "A Japanese siege gun gets the order to open fire on Tsingtao, from a British illustrated paper of 30 December 1914",
+                     "Gwn gwarchae Japaneaidd yn cael y gorchymyn i danio ar Tsingtao, o bapur darluniadol Prydeinig, 30 Rhagfyr 1914"),
+    "gheluvelt1914": ("German Machine guns and minenwerfers captured at Gheluvelt in front of a German , Bestanddeelnr 158-1090.jpg",
+                      "Nationaal Archief", "CC0", _CC0,
+                      "German machine guns and trench mortars captured at Gheluvelt, in front of a German pill-box",
+                      "Gynnau peiriant a morterau Almaenig a gipiwyd yn Gheluvelt, o flaen blwch pils Almaenig"),
+    "loos1915": ("British infantry advancing at Loos 25 September 1915.jpg", "A soldier of the London Rifle Brigade", "Public domain", _PD,
+                 "British infantry advancing into the gas cloud at Loos, 25 September 1915",
+                 "Gwŷr traed Prydain yn symud ymlaen i’r cwmwl nwy yn Loos, 25 Medi 1915"),
+    "gallipoli1915": ("Troops landing on 'C' beach, Suvla Bay, 7th August 1915.jpg", "Norman Wilkinson", "Public domain", _PD,
+                      "Troops landing on C Beach, Suvla Bay, painted at Suvla by Norman Wilkinson in August 1915",
+                      "Milwyr yn glanio ar Draeth C, Bae Suvla, a baentiwyd yn Suvla gan Norman Wilkinson ym mis Awst 1915"),
+    "cassino1944": ("Monte Cassino bombing.jpg", "Imperial War Museum", "Public domain", _PD,
+                    "The town of Cassino under smoke during the Allied bombardment of 15 March 1944",
+                    "Tref Cassino dan fwg yn ystod bomio’r Cynghreiriaid ar 15 Mawrth 1944"),
+    "brussels1944": ("The British Army in North-west Europe 1944-45 BU531.jpg", "Sgt Hewitt, No 5 Army Film and Photographic Unit", "Public domain", _PD,
+                     "A Cromwell tank of the 2nd Welsh Guards on the drive into Brussels, 3 September 1944",
+                     "Tanc Cromwell o 2il Fataliwn y Gwarchodlu Cymreig ar y daith i Frwsel, 3 Medi 1944"),
+    "reichswald1945": ("Loading British rockets Reichswald 08-02-1945 IWM BU 1756.jpg", "Sgt Wilkes, No 5 Army Film and Photographic Unit", "Public domain", _PD,
+                       "British troops load rockets for the attack into the Reichswald, 8 February 1945",
+                       "Milwyr Prydeinig yn llwytho rocedi ar gyfer yr ymosodiad i’r Reichswald, 8 Chwefror 1945"),
+}
+
+# Otherwise the picture is a stand-in that suits the battle's time, never the age's own picture (Ifan, 17 Nov 2026: a canal boat
+# stood behind Rorke's Drift): the chronicle that records it, the seal of the prince who fought it, or the memorial to those who fell.
+STAND_IN = [  # (fought before this year, picture code)
+    (410, None),  # Rome's wars: the age picture, Caerleon, is the legion's own fortress
+    (955, "c:Catgualart fili' catguolaum obiit.png"),  # the Welsh Annals
+    (1100, "c:Chronical of the Princes (f.260).jpg"),  # Brut y Tywysogion, Peniarth 20
+    (1283, "c:Jesus-College-MS-111 00115 58r (cropped) Brut y Tywysogion.jpg"),  # the Brut in the Red Book of Hergest
+    (1400, "c:Longbowmen.jpg"),
+    (1416, "c:Seal impression - Owain Glyndŵr Great Seal (Horseback).jpg"),
+    (1485, "c:Longbowmen.jpg"),
+    (1642, None),
+    (1652, "silver"),  # the civil wars: a shilling of the King's mint at Aberystwyth
+    (1914, None),
+    (2100, "c:Welsh National War Memorial, May 2023.jpg"),
+]
+STAND_IN_CREDITS = {
+    "Seal impression - Owain Glyndŵr Great Seal (Horseback).jpg": (
+        "Hogyncymru", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+        "The great seal of Owain Glyndŵr, Prince of Wales, showing him armed and on horseback",
+        "Sêl fawr Owain Glyndŵr, Tywysog Cymru, yn ei ddangos yn arfog ar gefn ei farch"),
+    "Welsh National War Memorial, May 2023.jpg": (
+        "Dominic Nelson", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+        "The Welsh National War Memorial in Cathays Park, Cardiff, unveiled in 1928",
+        "Cofeb Ryfel Genedlaethol Cymru ym Mharc Cathays, Caerdydd, a ddadorchuddiwyd yn 1928"),
+}
+
+
+PICS["driefontein1900"] = ("Welsh National War Memorial, May 2023.jpg",) + STAND_IN_CREDITS["Welsh National War Memorial, May 2023.jpg"]
+
+
+def stand_in(b):
+    """The picture for a battle that has none of its own (see PICS and STAND_IN above)."""
+    PX = g["PX"]
+    f = PICS.get(b["id"])
+    if f:
+        PX.EXTRA.setdefault(f[0], f[1:6])
+        return "c:" + f[0]
+    for top, ref in STAND_IN:
+        if b["year"] < top:
+            if ref == "silver":
+                import silver
+                PX.EXTRA.setdefault(silver.TOP, silver.TOP_CREDIT)
+                return "c:" + silver.TOP
+            if ref and ref[2:] in STAND_IN_CREDITS:
+                PX.EXTRA.setdefault(ref[2:], STAND_IN_CREDITS[ref[2:]])
+            return ref
     return None
 
 
@@ -189,6 +331,8 @@ def register_pictures():
     for b in BT.BATTLES:
         h = href(b["id"])
         r = picture_ref(b)
+        if os.environ.get("BATTLE_PICS"):
+            print("BATTLE_PIC", b["id"], b["year"], r)
         if r:
             g["PX"].PAGE.setdefault(h, r)
         long = BL.LONG.get(b["id"])

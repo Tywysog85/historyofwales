@@ -19,8 +19,10 @@ Britons not Celts, evidence labels in Ifan's words only.
 """
 import battle_long_a as _a
 import battle_long_b as _b
+import battle_long_c as _c
+import battle_long_d as _d
 
-FILES = [_a, _b]
+FILES = [_a, _b, _c, _d]
 
 LONG, CITES = {}, {}
 for _m in FILES:
