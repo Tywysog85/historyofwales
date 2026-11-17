@@ -1,0 +1,178 @@
+=== SOURCE: https://gov.wales/docs/phhs/publications/160205awardsen.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://webarchive.nationalarchives.gov.uk/20180319125655/http://www.hefce.ac.uk/lt/nss/results/2017/ FAILED HTTP Error 405: Not Allowed
+
+=== SOURCE: https://www.aber.ac.uk/en/
+TITLE: Aberystwyth University
+Aberystwyth University
+Discovery Day
+5 December 2026 Come and experience Aberystwyth in person
+Register Now
+University of the Year for Sustainability Good University Guide 2026, The Times & Sunday Times
+Discover what you could study Explore our courses
+Clearing places available Call our Clearing Helpline 0800 121 4080
+Welcome and Induction 2026 Information for new students
+-->
+UCAS Application Deadline: 14 January
+Apply Now
+-->
+Postgraduate Study Fair 25 February 2026
+Register Now
+-->
+Study flexibly and 100% online Find a postgraduate course with AberOnline
+University of the Year for Sustainability
+Good University Guide 2026,
+The Times & The Sunday Times
+-->
+Top in Wales for Student Satisfaction for the 10th year running
+(NSS 2025)
+-->
+Join our webinar: Countdown to the UCAS Deadline
+Register Now
+-->
+Clearing 2026
+Welcome and Induction 2026
+-->
+Study with Us
+Our Subjects
+Prospectus
+Online and Distance Learning
+Information for International Students
+Research
+Course Search
+Browse by subject
+Browse by A-Z
+December
+5
+Discovery Day
+November
+8
+Open Day
+-->
+Undergraduate Studies:
+Browse by subject
+Browse by A-Z
+Foundation Year
+Postgraduate Studies:
+Postgraduate Taught
+Postgraduate Research
+Initial Teacher Training (PGCE)
+-->
+Professional and Executive MBA
+Online and Distance Learning
+Other Study Options
+Online and Distance Learning
+Continuous Professional Development (CPD)
+Lifelong Learning
+Learn Welsh
+English Language
+Not just any University
+View our Awards and Rankings
+University of the Year for Sustainability
+(Good University Guide 2026, The Times and Sunday Times)
+Top 10 in the UK for Teaching Quality
+(Good University Guide 2026, The Times and Sunday Times)
+Top 10 Cheapest UK Cities for Student Accommodation
+(Student Crowd 2026)
+Top in England and Wales for Student Experience
+(Good University Guide 2025, The Times and Sunday Times)
+Top in Wales for Student Satisfaction
+(National Student Survey 2025)
+Top 10 in the UK for Teaching on my Course
+(National Student Survey 2025)
+Top 5 in the UK for Academic Support
+(National Student Survey 2025)
+Welsh University of the Year
+(Good University Guide 2024, The Times and Sunday Times)
+98% of research at Aberystwyth University is of an internationally recognised standard or higher
+(REF 2021)
+AberInnovation
+Arts Centre
+Conferences and Events
+Learn Welsh
+Lifelong Learning
+Music Centre
+Old College
+Sports Centre
+In It, Pennywise the clown is a powerful metaphor for OCD
+Writing in The Conversation, Aisleen Sturrock a postgraduate researcher in our Department of English & Creative Writing, discusses how monsters are often used to represent mental health struggles, in both literature and film.
+New study maps the genetic landscape of bovine TB across Wales
+Bovine tuberculosis is evolving in different ways across different regions in Wales, according to the most detailed analysis of the bacterium conducted to date.
+Prisoner exchanges in Ukraine-Russia war – new study
+How families help prisoners of war and missing soldiers return from the Ukraine-Russia war will be studied by a new project led by Aberystwyth University academics.
+Mystery origin of iconic Stonehenge Altar Stone deepens as search narrows
+The hunt for the source of Stonehenge's mysterious Altar Stone has entered a new phase after scientists rule out several previously proposed locations and move a step closer to identifying its origins.
+
+=== SOURCE: https://www.aber.ac.uk/en/accommodation/types-accommodation/self-catered/cwrt-mawr/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.aber.ac.uk/en/accommodation/types-accommodation/self-catered/rosser/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.aber.ac.uk/en/accommodation/types-accommodation/self-catered/trefloyne/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.aber.ac.uk/en/accommodation/types-accommodation/self-catered/pentre-jane-morgan/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.ecu.ac.uk/equality-charters/athena-swan/athena-swan-members/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.aber.ac.uk/en/sustainability/news/articles/title-158957-en.html FAILED HTTP Error 404: Not Found
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://web.archive.org/web/20160224062535/http://gov.wales/docs/phhs/publications/160205awardsen.pdf
+https://www.aber.ac.uk/en/ibers/
+https://www.aber.ac.uk/en/ibers/facilities/
+https://archives.aber.ac.uk/index.php/university-of-wales-aberystwyth-department-of-physics-2
+https://www.aber.ac.uk/en/iges/about/
+https://www.aber.ac.uk/en/university/history/timelinepart1/
+https://www.aber.ac.uk/en/collegiate-identity/section-01.php
+https://www.senatehouselibrary.ac.uk/our-collections/historic-collections/archives-manuscripts/university-of-london-student-records-1836-1931/
+https://www.aber.ac.uk/interpol/en/welcome/HoDs%20welcome3.htm
+https://web.archive.org/web/20100914105055/http://www.shl.lon.ac.uk/specialcollections/archives/studentrecords.shtml
+https://web.archive.org/web/20070126153310/http://www.aber.ac.uk/en/collegiate-identity/section-01.php
+https://web.archive.org/web/20081205182641/http://www.aber.ac.uk/interpol/en/welcome/HoDs%20welcome3.htm
+https://web.archive.org/web/20100504195557/http://www.aber.ac.uk/en/ibers/
+https://web.archive.org/web/20100323040941/http://www.aber.ac.uk/en/ibers/facilities/
+https://www.aber.ac.uk/en/facts-and-figures/satisfaction/
+https://www.hefce.ac.uk/lt/nss/results/2017/
+https://web.archive.org/web/20160217162730/http://www.aber.ac.uk/en/accommodation/types-accommodation/self-catered/cwrt-mawr/
+https://web.archive.org/web/20150914203830/https://www.aber.ac.uk/en/sustainability/news/articles/title-158957-en.html
+https://web.archive.org/web/20150205201252/https://archives.aber.ac.uk/index.php/university-of-wales-aberystwyth-department-of-physics-2
+https://www.aber.ac.uk/en/lac/
+https://www.aber.ac.uk/en/accommodation/accommodation-options/catered/pantycelyn/
+https://www.aber.ac.uk/en/accommodation/accommodation-options/self-catered/seafront-residences/#facilities-and-services
+https://web.archive.org/web/20210819105905/https://www.aber.ac.uk/en/lac/
+https://web.archive.org/web/20161221095435/https://www.aber.ac.uk/en/university/history/timelinepart1/
+https://web.archive.org/web/20161002014029/http://www.aber.ac.uk/en/iges/about/
+https://web.archive.org/web/20170908015855/http://www.aber.ac.uk/en/accommodation/types-accommodation/self-catered/rosser/
+https://web.archive.org/web/20170927202259/http://www.aber.ac.uk/en/accommodation/types-accommodation/self-catered/trefloyne/
+https://web.archive.org/web/20170927155544/http://www.aber.ac.uk/en/accommodation/types-accommodation/self-catered/pentre-jane-morgan/
+https://web.archive.org/web/20201127181427/https://www.aber.ac.uk/en/accommodation/accommodation-options/self-catered/seafront-residences/#facilities-and-services
+https://aber.ac.uk/en/news/archive/2023/10/title-267160-en.html?bblinkid=272720226&bbemailid=49784128&bbejrid=-1490548171
+https://www.aber.ac.uk/en/media/departmental/corporateinformation/financialaccounts/Annual-Report-2024-25.pdf
+https://www.aber.ac.uk/en/news/archive/2023/10/title-267160-en.html
+https://www.hesa.ac.uk/data-and-analysis/staff/working-in-he
+https://www.hesa.ac.uk/data-and-analysis/students/where-study#provider
+https://www.hesa.ac.uk/data-and-analysis/estates/table-1
+https://aber.ac.uk/
+https://www.aber.ac.uk/en/welcome/your-campus/
+https://www.aber.ac.uk/en/about-us/history/history/
+https://web.archive.org/web/20160224000923/http://www.ecu.ac.uk/equality-charters/athena-swan/athena-swan-members/
+https://doi.org/10.1093%2Fww%2F9780199540884.013.U253953
+https://lux.collections.yale.edu/view/group/33d8f797-ddd7-4c99-8e36-490f62bf624c
+https://www.bbc.co.uk/wales/mid/sites/aberystwyth/pages/uwa_colinmcinnes.shtml
+https://www.bbc.co.uk/news/uk-wales-mid-wales-38325875
+https://web.archive.org/web/20121113183407/http://www.bbc.co.uk/wales/mid/sites/aberystwyth/pages/uwa_colinmcinnes.shtml
+https://www.bbc.co.uk/news/uk-wales-mid-wales-36360705
+https://www.bbc.co.uk/news/uk-wales-mid-wales-42951697
+https://news.bbc.co.uk/2/hi/uk_news/wales/6972832.stm
+https://www.bbc.com/news/uk-wales-mid-wales-42195845
+https://www.theguardian.com/education/ng-interactive/2017/may/16/university-guide-2018-league-table-for-law
+https://www.theguardian.com/education/ng-interactive/2026/sep/12/the-guardian-university-guide-2027-the-rankings
+https://www.aberystwythguide.org.uk/history/to2000.shtml
+https://www.ceredigion.gov.uk/utilities/action/act_download.cfm?mediaid=30306&langtoken=eng
+https://www.ecocampus.co.uk/
+https://www.thelmawards.co.uk/thelma2015/shortlist
+https://www.itv.com/news/wales/2013-07-29/full-list-of-green-flags-parks-in-wales/
+https://peopleandplanet.org/gogreen/greenleague2007/table
+https://peopleandplanet.org/green-league-2012
+https://peopleandplanet.org/green-league-2013
+https://www.thestage.co.uk/news/2013/07/former-phantom-of-the-opera-star-resigns-fellowship-in-protest-over-aberystwyth-arts-centre-suspensions
+https://myglyw.org.uk/index.php?id=4368
