@@ -1,0 +1,50 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4897
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+4897
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+03/04/1951
+Date of Amendment
+Name of Property
+Ty Gwyn with Davey Jones' Locker Cafe
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Barmouth
+Town
+Locality
+Barmouth Harbour
+Easting
+261504
+Northing
+315493
+Street Side
+Location
+Located at right angles with the harbour street and sited against a gentle slope; set back slightly behind modern dwarf rubble walls enclosing a raised patio area.
+Description
+Broad Class
+Commercial
+Period
+History
+`Ty Gwyn yn Bermo' was built in the third quarter C15 by Gryffydd Fychan of Corsygedol, a staunch Lancastrian and one of the principle supporters of Jasper Tudor, Earl of Pembroke. It is described in a cywydd by the famous contemporary poet Tudur Penllyn as `above the salty beach and the foaming white lake of Barmouth below.' Since the C18 antiquarians had tried to locate the building mentioned in the poem, but Pennant already assumed it to have been lost. Despite this, Ty Gwyn is shown on a late C18 map of the harbour area, and it appears prominently in a number of C19 engravings. The building was `rediscovered' some 15 years ago.
+Exterior
+Rectangular first-floor hall block of uncoursed rubble with slate roof; stone coped gables with moulded kneelers, that to the W with a squat end chimney. Vernacular Tudor-arched entrance to lowerfloor of E gable end with deeply recessed modern glazed door. Abovethis, a modern recessed 9-pane sash window. The long S side has raised access to the upper floor; plain entrance with near-flush modern boarded door. 2 small flanking slit-windows. In front of the upper S side is a walled forecourt with stone stepped access at its Wend. This raised forecourt sits on top of a much altered single-storey addition which runs along the whole length; 3 modern 6-pane windows tothe S side of this with, on its E face, set back slightly from the main gable, a modern entrance with boarded door.
+Interior
+7-bay upper hall with chamfered collar trusses arched to the wall plate and tenon purlin construction. 2 trusses, on the N wall, W end are supported on rough stone corbels. (Apparently) contemporary segmentally-arched fireplace to W wall (presently obscured, autumn 1994). Stopped-chamfered ceiling beams to lower (originally service) room, some of which appear to be original. Primitive end fireplace to W, opposite the entrance, with rough segmental arch; hewn rock flanking this to L and R, giving the impression of battering. 2 blocked window embrasures on N wall together with a blocked entrance and, to the R of the fireplace a crude niche; all are probably later. Further blocked window opening in the S wall. There is a rock-cut basement at the E end.
+Reason for designation
+Included at grade II* as a highly important late medieval first-floor hall of historic and literary significance.
+Sources
+P Smith, Houses of the Welsh Countryside, HMSO, 1988, 614. E Jones, A History of Barmouth and its Vicinity,1909, 22.Meirionedd Record Office.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
