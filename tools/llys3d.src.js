@@ -1435,7 +1435,7 @@ float a=(1.-smoothstep(0.,1.,vL))*smoothstep(0.,.08,vL);float e=smoothstep(0.,.2
     const ddx = e.clientX - drag.x, ddy = e.clientY - drag.y; drag.x = e.clientX; drag.y = e.clientY; drag.moved += Math.abs(ddx) + Math.abs(ddy);
     const k = e.pointerType === "touch" ? .0062 : .0045;
     if (fly) { look.yaw = me.yaw; look.pitch = me.pitch; fly = null; }
-    look.yaw += ddx * k; look.pitch = clamp(look.pitch + ddy * k, -1.25, 1.25);
+    look.yaw -= ddx * k; look.pitch = clamp(look.pitch - ddy * k, -1.25, 1.25);   // drag right to turn right, drag up to look up (turned round at Ifan’s request)
   });
   canvas.addEventListener("pointerup", (e) => {
     if (drag && drag.moved < 6) {

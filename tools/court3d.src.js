@@ -222,6 +222,7 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
   // ---------- helpers for the scene ----------
   const walls = [];   // [x1, z1, x2, z2, half thickness, bottom, top]: what you bump into
   const posts = [];   // [x, z, radius]
+  const heads = [];   // [x, z, sill, head] of every opening with a lintel: so that check() can find doors too low to walk through
   const anim = [];    // functions (time, dt) run every frame
   const wT = { value: 0 };   // the wind's clock, shared by the trees, the grass and the water (still when motion is reduced)
   // a box with its texture at true size; a material with grain (oak, boards) has the grain run along each face's longer side
@@ -322,7 +323,7 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
     let at = 0;
     gaps.slice().sort((a, b) => a[0] - b[0]).forEach(([c, w]) => {
       if (c - w / 2 > at) wallSeg(x1 + ux * at, z1 + uz * at, x1 + ux * (c - w / 2), z1 + uz * (c - w / 2), h, t, mat, y0);
-      if (lintel) block(w + .1, h - lintel, t, mat, x1 + ux * c, y0 + lintel + (h - lintel) / 2, z1 + uz * c, -Math.atan2(uz, ux));
+      if (lintel) { block(w + .1, h - lintel, t, mat, x1 + ux * c, y0 + lintel + (h - lintel) / 2, z1 + uz * c, -Math.atan2(uz, ux)); heads.push([x1 + ux * c, z1 + uz * c, y0, y0 + lintel]); }
       at = c + w / 2;
     });
     if (L > at) wallSeg(x1 + ux * at, z1 + uz * at, x2, z2, h, t, mat, y0);
@@ -1199,7 +1200,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     const dx = e.clientX - drag.x, dy = e.clientY - drag.y; drag.x = e.clientX; drag.y = e.clientY; drag.moved += Math.abs(dx) + Math.abs(dy);
     const k = e.pointerType === "touch" ? .006 : .0045;
     if (fly) { look2.yaw = me.yaw; look2.pitch = me.pitch; fly = null; fade.style.opacity = "0"; }
-    look2.yaw += dx * k; look2.pitch = clamp(look2.pitch + dy * k, -1.25, 1.25);
+    look2.yaw -= dx * k; look2.pitch = clamp(look2.pitch - dy * k, -1.25, 1.25);   // drag right to turn right, drag up to look up (turned round at Ifan’s request)
   });
   canvas.addEventListener("pointerup", (e) => {
     if (drag && drag.moved < 6) {
@@ -1340,6 +1341,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     const blockedAt = (x, z, fy) => (S.blocked && S.blocked(x, z)) || walls.some(([x1, z1, x2, z2, ht, b, t]) => { if (fy + 1.6 < b || fy + .3 > t) return false; const vx = x2 - x1, vz = z2 - z1, L2 = vx * vx + vz * vz || 1, tt = Math.max(0, Math.min(1, ((x - x1) * vx + (z - z1) * vz) / L2)); return Math.hypot(x - x1 - vx * tt, z - z1 - vz * tt) < ht + .05; });
     const out = [];
     for (const f of figs) { const fy = floor(f.x, f.z), w = wet(f.x, f.z); if (w - f.y > .12) out.push(["in water", f.k, +f.x.toFixed(1), +f.z.toFixed(1), +(w - f.y).toFixed(2)]); if (!f.sit && Math.abs(f.y - fy) > .2) out.push([f.y > fy ? "floating" : "sunk", f.k, +f.x.toFixed(1), +f.z.toFixed(1), +(f.y - fy).toFixed(2)]); }
+    heads.forEach(([x, z, sill, head]) => { const fy = floor(x, z); if (sill - fy < .5 && head - fy < 1.9 && head - fy > -.3) out.push(["low doorway", +x.toFixed(1), +z.toFixed(1), +(head - fy).toFixed(2)]); });
     walkers.forEach((w, i) => { for (let j = 0; j < w.path.length - 1; j++) { const [x1, z1] = w.path[j], [x2, z2] = w.path[j + 1], L = Math.hypot(x2 - x1, z2 - z1); for (let d = 0; d <= L; d += 1) { const x = x1 + (x2 - x1) * d / L, z = z1 + (z2 - z1) * d / L, y = floor(x, z); if (wet(x, z) - y > .12) { out.push(["walker in water", i, +x.toFixed(1), +z.toFixed(1)]); return; } if (blockedAt(x, z, y)) { out.push(["walker through a wall", i, +x.toFixed(1), +z.toFixed(1)]); return; } } } });
     return out;
   }
