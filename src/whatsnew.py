@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Iron Age and Roman places, in full", "Lleoedd Oes yr Haearn a’r Rhufeiniaid, yn llawn",
+     "Seventeen more places now have full three-minute pages, from the gold cape of Mold and the lake of Llyn Cerrig Bach to Caerllion, Segontium, Caer Gybi and Moridunum. Read how the Silures held out against Rome, how Macsen Wledig became a father of Welsh kings, and how Saint Cybi turned down a crown.",
+     "Mae gan ddau ar bymtheg yn rhagor o leoedd dudalennau tri munud llawn bellach, o glogyn aur yr Wyddgrug a Llyn Cerrig Bach i Gaerllion, Segontium, Caergybi a Moridunum. Darllenwch sut y daliodd y Silwriaid allan yn erbyn Rhufain, sut y daeth Macsen Wledig yn dad i frenhinoedd Cymru, a sut y gwrthododd Sant Cybi goron.",
+     "place-segontium.html"),
     ("2026-11-17", "Stone Age places, in full", "Lleoedd Oes y Cerrig, yn llawn",
      "Nine Stone Age places now have full three-minute pages: Bontnewydd, Paviland, Pentre Ifan, Bryn Celli Ddu, Barclodiad y Gawres, Tinkinswood, Maen Ceti, Parc le Breos and Carreg Samson. Read about the caves of the Elwy, the Preseli bluestones, the greyhound’s kennel at St Lythans and the reindeer carving in Cathole Cave.",
      "Mae gan naw o leoedd Oes y Cerrig dudalennau tri munud llawn bellach: Bontnewydd, Paviland, Pentre Ifan, Bryn Celli Ddu, Barclodiad y Gawres, Tinkinswood, Maen Ceti, Parc le Breos a Charreg Samson. Darllenwch am ogofâu’r Elwy, cerrig gleision y Preselau, Gwâl y Filiast yn Llwyneliddon a’r carw Llychlyn yn Ogof Cathole.",
