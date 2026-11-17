@@ -1828,3 +1828,8 @@ PEOPLE["parys"] = PEOPLE["parys"] + ["edward-hughes-kinmel"]
 
 # The Welsh longhouse (src/longhouse.py): Cilewent and Hendre'r-ywydd Uchaf stand at St Fagans
 LINKS["stfagans"] = [("story-welsh-longhouse.html", "The Welsh longhouse: people and cattle under one roof", "Y tŷ hir: pobl a gwartheg dan yr un to")] + LINKS.get("stfagans", [])
+# The medieval hall-houses and the cottages of Wales (src/hallhouse.py, src/cottages.py)
+LINKS["tretower"] = [("story-hall-houses.html", "Halls of the uchelwyr: the great medieval houses of Wales", "Neuaddau’r uchelwyr: tai mawr canoloesol Cymru")] + LINKS.get("tretower", [])
+LINKS["llanthony"] = [("story-hall-houses.html", "Llwyn Celyn, the hall of 1420 on Llanthony’s lands", "Llwyn Celyn, neuadd 1420 ar dir Llanddewi Nant Hodni")] + LINKS.get("llanthony", [])
+LINKS["stfagans"] = [("story-cottages.html", "Cottages of Wales: Llainfadyn and Nant Wallter", "Bythynnod Cymru: Llainfadyn a Nant Wallter"),
+                     ("topic-buildings.html", "Houses and buildings of Wales", "Tai ac adeiladau Cymru")] + LINKS.get("stfagans", [])

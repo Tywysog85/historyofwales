@@ -8,6 +8,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Halls of the uchelwyr", "Neuaddau’r uchelwyr",
+     "The great medieval halls of the Welsh gentry: Llwyn Celyn, dated by its tree rings to 1420, Bryndraenog, ‘a proud maiden of lime and timber’, and Sir Roger Vaughan’s Tretower Court, where the poets came to feast.",
+     "Neuaddau mawr canoloesol uchelwyr Cymru: Llwyn Celyn, a ddyddiwyd drwy gylchoedd ei goed i 1420, Bryndraenog, ‘morwyn falch o galch a gwŷdd’, a Llys Tretŵr Syr Roger Vaughan, lle deuai’r beirdd i wledda.",
+     "story-hall-houses.html"),
+    ("2026-11-17", "Cottages of Wales and the tŷ unnos", "Bythynnod Cymru a’r tŷ unnos",
+     "The homes of the quarrymen and farmhands of Wales: Llainfadyn of 1762, the clom walls of Nant Wallter, Penrhos, Pembrokeshire’s last tŷ unnos, and Tŷ Hyll, with a new guide to all the houses and buildings on the site.",
+     "Cartrefi chwarelwyr a gweision fferm Cymru: Llainfadyn o 1762, waliau clom Nant Wallter, Penrhos, tŷ unnos olaf Sir Benfro, a Thŷ Hyll, gyda chanllaw newydd i’r holl dai ac adeiladau ar y wefan.",
+     "story-cottages.html"),
     ("2026-11-17", "Cynddelw Brydydd Mawr, his poems in full", "Cynddelw Brydydd Mawr, ei gerddi yn llawn",
      "Sixteen poems of Cynddelw Brydydd Mawr, the greatest poet of the 1100s, now have pages of their own, each printed whole in Welsh with a long guide: his songs and elegy for Owain Gwynedd, his contest with Seisyll Bryffwrch for the chair of Powys, his poems to Madog ap Maredudd, his war band and his sons, and the maiden song for Efa, Madog’s daughter.",
      "Mae gan un ar bymtheg o gerddi Cynddelw Brydydd Mawr, bardd mwyaf y 1100au, eu tudalennau eu hunain bellach, pob un yn gyfan yn Gymraeg gydag arweiniad hir: ei ganeuon a’i farwnad i Owain Gwynedd, ei amryson â Seisyll Bryffwrch am gadair Powys, ei gerddi i Fadog ap Maredudd, ei deulu a’i feibion, a’r rieingerdd i Efa, merch Madog.",
