@@ -1,16 +1,22 @@
 {
- "branch": "",
- "out": "_research/copperpics3",
- "per_search": 15,
+ "branch": "claude/project-thread-dzh6rd",
+ "out": "_research/copperpics4",
+ "per_search": 12,
  "categories": [
-  "Category:National Waterfront Museum",
-  "Category:Manillas"
+  "Category:Greenfield Valley",
+  "Category:Kinmel Hall",
+  "Category:Henry Hussey Vivian, 1st Baron Swansea",
+  "Category:Lower Swansea Valley",
+  "Category:Landore",
+  "Category:Kilvey Hill"
  ],
  "searches": [
-  "National Waterfront Museum Swansea filetype:bitmap",
-  "manilla currency filetype:bitmap",
-  "Kilvey Hill Swansea filetype:bitmap",
-  "Great Orme mines tunnel filetype:bitmap"
+  "Greenfield Valley Holywell mill filetype:bitmap",
+  "Edward Hughes Kinmel portrait filetype:bitmap",
+  "Henry Hussey Vivian portrait filetype:bitmap",
+  "Swansea copper works smoke engraving filetype:bitmap",
+  "Hafod copperworks Swansea filetype:bitmap",
+  "Landore copper works filetype:bitmap"
  ],
  "files": []
 }
