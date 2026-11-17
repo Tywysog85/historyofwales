@@ -1,0 +1,311 @@
+=== SOURCE: https://coflein.gov.uk/en/site/33166 FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://web.archive.org/web/20110517122517/http://www.cpat.org.uk/research/seemed.htm FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.cpat.org.uk/research/seemed.htm FAILED HTTP Error 410: Gone
+
+=== SOURCE: https://web.archive.org/web/20210125023145/http://news.bbc.co.uk/2/hi/uk_news/wales/south_east/7481869.stm FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://news.bbc.co.uk/2/hi/uk_news/wales/south_east/7481869.stm
+TITLE: BBC NEWS | UK | Wales | South East Wales | 'Stylish' Roman life found on dig
+(opened as http://news.bbc.co.uk/2/hi/uk_news/wales/south_east/7481869.stm)
+BBC NEWS | UK | Wales | South East Wales | 'Stylish' Roman life found on dig
+BBC News Updated every minute of every day
+One-Minute World News
+News Front Page
+Africa
+Americas
+Asia-Pacific
+Europe
+Middle East
+South Asia
+UK
+England
+Northern Ireland
+Scotland
+Wales
+UK Politics
+Education
+Magazine
+Business
+Health
+Science & Environment
+Technology
+Entertainment
+Also in the news
+-----------------
+Video and Audio
+-----------------
+Programmes
+Have Your Say
+In Pictures
+Country Profiles
+Special Reports
+Related BBC sites
+Sport
+Weather
+On This Day
+Editors' Blog
+BBC World Service
+Page last updated at 15:48 GMT, Monday, 30 June 2008 16:48 UK
+E-mail this to a friend
+Printable version
+'Stylish' Roman life found on dig
+All the artefacts will go to the National Museum of Wales
+The "stylish" lives of the affluent have been unearthed at one of the "best preserved" Roman towns in Britain by a TV archaeology team.
+A bath house, villa and artefacts including a penknife were found at Caerwent, Monmouthshire by Channel 4's Time Team.
+What are believed to be shop buildings on a Roman high street were also found during the dig by a team of 50.
+Presented by Tony Robinson, the episode will be broadcast early next year.
+The three-day excavation at the Roman site, close to the modern day village, involved Wessex Archaeology and volunteers from the local Chepstow Archaeology Society.
+Seven different trenches were dug up at three different locations, aimed to uncover more about parts of the town which had previously never been excavated.
+A temple, baths and forum in the centre of town and another plot in the north west were discovered.
+Long thin buildings were also found in several places, believed to be shop buildings on the high street.
+'Beautifully preserved'
+In the north of the town, what is believed to be a Roman villa was unearthed which the team believed had painted walls and mosaic on the floor showing that wealthy people lived in the suburbs.
+Nearby, a bath house was discovered, possibly belonging to the villa.
+The penknife's hilt was made out of bone depicting two gladiators fighting was unearthed.
+Other artefacts uncovered included coins, glass, ceramics, human and animal bones, lead patches used for repairing and bits of mosaic.
+Archaeologists will now reinstate the earth and cover up all the walls and all finds will go to the National Museum of Wales and an archaeological report will be published.
+Archaeologist Phil Harding (left) with Tony Robinson during the dig
+Presenter Tony Robinson said it was " real big deal" for the programme to be allowed to dig there "as it's a special heritage site and now a part of the Cadw jewellery box."
+Tom Scott, another member of the team, said: "The site appealed to us as it is one of the best preserved Roman towns in the UK and this was a golden opportunity for us to find out more about it.
+"This type of town, a 'civitas capital' [civilian town and centre of local Roman government] is one of around 15 in the UK. Most of these had later towns built on top so you can't see the town walls, but Caerwent is beautifully preserved," he added.
+"To be able to see the town walls on the south side - up to four metres high - is amazing, definitely the best in the country. This heritage site is extremely important and that's why it is so heavily protected.
+"We've discovered some interesting things and originally we didn't know people lived all over the town - especially in the north west part - but, discovering the villa and bath house, it seems as if they did - and in some style too," Mr Scott said.
+E-mail this to a friend
+Printable version
+Bookmark with:
+Delicious
+Digg
+reddit
+Facebook
+StumbleUpon
+What are these?
+South East Wales
+Find out more about what is going on across the region
+SEE ALSO
+Team excavates Roman 'warehouse'
+16 Jun 08 |
+South East Wales
+Reward wait after Roman coin find
+26 Jul 07 |
+South East Wales
+RELATED INTERNET LINKS
+Time Team
+Cadw
+The BBC is not responsible for the content of external internet sites
+TOP SOUTH EAST WALES STORIES
+Forced marriages 'at record high'
+Stud farm benefits duo caught out
+How a flooded Cardiff would look
+MOST POPULAR STORIES NOW
+SHARED
+READ
+WATCHED/LISTENED
+Tourists flock to 'Jesus's tomb' in Kashmir
+Most popular now, in detail
+SHARED
+READ
+WATCHED/LISTENED
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+Most popular now, in detail
+SHARED
+READ
+WATCHED/LISTENED
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+Indonesia's female 'devil wheel' riders
+BBC News
+BBC News
+BBC News
+Most popular now, in detail
+FEATURES, VIEWS, ANALYSIS
+Ghost town
+Has China's housing bubble burst?
+The guerilla plant
+How the world's oldest clove tree defied an empire
+Walking away
+Why Royal Ballet principal Sergei Polunin quit
+Skip to top
+PRODUCTS & SERVICES
+E-mail news
+Mobiles
+Widgets & Alerts
+News feeds
+Podcasts
+
+=== SOURCE: https://neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11121556&c=Caerwent&d=16&e=62&g=6496577&i=1001x1003x1032x1004&m=0&r=1&s=1428057535997&enc=1 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.geograph.org.uk/photo/100659
+TITLE: Caerwent church © Iain Macaulay :: Geograph Britain and Ireland
+Caerwent church © Iain Macaulay :: Geograph Britain and Ireland
+Geograph - photograph every grid square
+2005
+ST4690 : Caerwent church
+taken 21 years ago , near to Caerwent , Monmouthshire/Sir Fynwy, Wales
+Caerwent church
+Looking S from position
+© Copyright Iain Macaulay and
+licensed for reuse under this Creative Commons Licence .
+Licensing
+Download
+Share...
+Share this photo via Twitter
+Share this photo via Bluesky
+Share this photo via Mastodon
+Share this photo via Facebook
+Share this photo via Pinterest
+Share this photo via Flipboard
+Share this photo via email/e-card
+Grab a Stamped/Watermarked Image
+Mark
+👍🏻
+Like Image
+👍🏻
+Like Description
+Update Information
+Contact Contributor
+Category:
+Church
+This photo is linked from:
+Automatic Clusters :
+· Caerwent Church [33]
+·
+TIP: Click the map for more Large scale mapping
+Grid Square
+ST4690 , 196 images ( more nearby
+🔍 )
+Photographer
+Iain Macaulay ( more nearby )
+Date Taken
+Monday, 19 December, 2005 ( more nearby )
+Submitted
+Wednesday, 4 January, 2006
+Subject Location
+OSGB36:
+ST 468 905
+Copy
+[100m precision]
+WGS84: 51:36.6541N 2:46.1112W
+Copy
+Camera Location
+OSGB36:
+ST 468 905
+Copy
+View Direction
+SOUTH (about 180 degrees)
+NW
+N
+NE
+W
+Go
+E
+SW
+S
+SE
+Discuss ST4690
+View this location on ...
+Geograph Coverage Map (includes OSM etc)
+Geograph Links Page
+Open in Google Maps
+Navigate to location with Google Maps
+Open in Google Earth Pro
+Open in Google Earth for Web
+Open in Bing Maps
+Navigate with Google Maps
+Lookup nearest Postcode
+Image classification (about) :
+Geograph (First for ST4690)
+· First in 5 Years (TPoint) (about)
+This page has been viewed about 1820 times
+☰
+Home
+View
+Search
+Marked Images
+Maps
+Browser
+Explore
+Showcase
+New Images
+Collections
+Interact
+Games
+Discussions
+Blog
+Contributors
+Submit
+Statistics
+Leaderboards
+General
+FAQ
+Help Pages
+Sitemap
+Contact Us
+Support Us
+sponsored by
+🔍︎
+You are not logged in
+|
+login
+|
+register
+Page updated at 19:48
+Report a Concern
+|
+Cookies
+|
+Credits
+|
+Terms of Service
+|
+Get Involved
+
+=== SOURCE: https://web.archive.org/web/20080605171647/http://www.caerwentcom.com/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://blogs.coventrytelegraph.net/thegeekfiles/2010/07/captain-america-to-film-war-sc.html FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://web.archive.org/web/20100709013701/http://blogs.coventrytelegraph.net/thegeekfiles/2010/07/captain-america-to-film-war-sc.html FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.nomisweb.co.uk/reports/localarea?compare=W37000371
+TITLE: Custom report - Nomis - Official Census and Labour Market Statistics
+Custom report - Nomis - Official Census and Labour Market Statistics
+Cookie Consent
+We use cookies to ensure you get the best experience on our website and to remember if you've accepted cookies.
+Accept Cookies
+Decline Cookies
+View cookie policy
+Thanks for confirming your cookie preference. You can view or change your cookie settings at any time.
+Skip to content
+Skip to accessibility help
+nomis
+official census and labour market statistics
+Menu
+Settings
+Please wait...
+Custom report
+Search for your area
+Please wait...
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.scribd.com/document/14675495/Caerwent-Monmouthshire
+https://moviemaps.org/episodes/ul
+https://ancientmonuments.uk/128491-caerwent-roman-city-caerwent#.YxWmhMp1ihA
+https://web.archive.org/web/20110715200733/http://www.roman-sites.com/wales/caerwent/caerwent.htm
+https://id.oclc.org/worldcat/entity/E39PBJcKHJxXBVXj3JDGgc8pyd
+https://www.nli.org.il/en/authorities/987007473864805171
+https://web.archive.org/web/20150406183007/https://neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11121556&c=Caerwent&d=16&e=62&g=6496577&i=1001x1003x1032x1004&m=0&r=1&s=1428057535997&enc=1
+https://streetmap.co.uk/grid/347000_190500_120
