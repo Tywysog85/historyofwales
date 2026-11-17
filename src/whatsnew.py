@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Cynddelw’s poems to the Lord Rhys, Tysilio and God", "Cerddi Cynddelw i’r Arglwydd Rhys, Tysilio a Duw",
+     "Thirty-two more poems of Cynddelw Brydydd Mawr now have pages of their own, each printed whole in Welsh with a long guide: his songs to the Lord Rhys and Owain Cyfeiliog, the young Llywelyn ab Iorwerth and Gwenwynwyn, his song to Saint Tysilio, the privileges of the men of Powys, his lament for his own son, and his deathbed poem to God.",
+     "Mae gan dri deg dau yn rhagor o gerddi Cynddelw Brydydd Mawr eu tudalennau eu hunain bellach, pob un yn gyfan yn Gymraeg gydag arweiniad hir: ei ganeuon i’r Arglwydd Rhys ac Owain Cyfeiliog, i Lywelyn ab Iorwerth ifanc ac i Wenwynwyn, Canu Tysilio, Breiniau Gwŷr Powys, ei alar am ei fab ei hun, a’i farwysgafn i Dduw.",
+     "text-breiniau-gwyr-powys.html"),
     ("2026-11-17", "Cynddelw Brydydd Mawr, his poems in full", "Cynddelw Brydydd Mawr, ei gerddi yn llawn",
      "Sixteen poems of Cynddelw Brydydd Mawr, the greatest poet of the 1100s, now have pages of their own, each printed whole in Welsh with a long guide: his songs and elegy for Owain Gwynedd, his contest with Seisyll Bryffwrch for the chair of Powys, his poems to Madog ap Maredudd, his war band and his sons, and the maiden song for Efa, Madog’s daughter.",
      "Mae gan un ar bymtheg o gerddi Cynddelw Brydydd Mawr, bardd mwyaf y 1100au, eu tudalennau eu hunain bellach, pob un yn gyfan yn Gymraeg gydag arweiniad hir: ei ganeuon a’i farwnad i Owain Gwynedd, ei amryson â Seisyll Bryffwrch am gadair Powys, ei gerddi i Fadog ap Maredudd, ei deulu a’i feibion, a’r rieingerdd i Efa, merch Madog.",
