@@ -484,5 +484,5 @@ WORDS = [
  ("Cwmwd", "a commote, half a cantref", "hanner cantref", "KOO-mood"),
 ]
 
-SOURCES_EN = "Sources: the lawbooks in translation (Aneurin Owen, Ancient Laws and Institutes of Wales, 1841; Dafydd Jenkins, The Law of Hywel Dda, 1986); the Dictionary of Welsh Biography (Blegywryd); the National Library of Wales; the Hywel Dda Centre, Whitland. Values differ a little from one lawbook to another; we give one version."
-SOURCES_CY = "Ffynonellau: y llyfrau cyfraith mewn cyfieithiad (Aneurin Owen, Ancient Laws and Institutes of Wales, 1841; Dafydd Jenkins, The Law of Hywel Dda, 1986); y Bywgraffiadur Cymreig (Blegywryd); Llyfrgell Genedlaethol Cymru; Canolfan Hywel Dda, Hendy-gwyn. Mae’r gwerthoedd yn amrywio ychydig o un llyfr cyfraith i’r llall; rhoddwn un fersiwn."
+SOURCES_EN = "Sources: the lawbooks in translation (Aneurin Owen, Ancient Laws and Institutes of Wales, 1841; Dafydd Jenkins, The Law of Hywel Dda, 1986); the Dictionary of Welsh Biography (Blegywryd); the National Library of Wales; the Hywel Dda Centre, Whitland. Values differ a little from one lawbook to another; I give one version."
+SOURCES_CY = "Ffynonellau: y llyfrau cyfraith mewn cyfieithiad (Aneurin Owen, Ancient Laws and Institutes of Wales, 1841; Dafydd Jenkins, The Law of Hywel Dda, 1986); y Bywgraffiadur Cymreig (Blegywryd); Llyfrgell Genedlaethol Cymru; Canolfan Hywel Dda, Hendy-gwyn. Mae’r gwerthoedd yn amrywio ychydig o un llyfr cyfraith i’r llall; rhoddaf un fersiwn."
