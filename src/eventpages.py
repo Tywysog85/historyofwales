@@ -170,8 +170,14 @@ def event_page(i, ev):
     sl = g["story_links"]("events", ev[5])
     if sl:
         main += section(_link_list([(f"story-{x['id']}.html", x["en"], x["cy"], x["sumEn"], x["sumCy"]) for x in sl]), "Read the long read", "Darllen yr erthygl")
-    if place:
-        main += section(f'<div class="era-places">{g["place_tile"](place)}</div>', "Where it happened", "Lle digwyddodd")
+    TOWNP = g["TOWNP"]
+    if place:  # the place, then the towns, castles and battles around it (Ifan, 17 Nov 2026: join places up)
+        main += section(f'<div class="era-places">{g["place_tile"](place)}</div>' + TOWNP.around(place["lat"], place["lon"], place, f"map.html#lle-{place['id']}"),
+                        "Where it happened", "Lle digwyddodd")
+    else:
+        towns = TOWNP.named_towns(ev[5] + " " + ev[7])
+        if towns:
+            main += section(TOWNP.town_items([(None, r) for r in towns]), "Towns in this story", "Trefi yn y stori hon")
     if people:
         main += section(f'<div class="people">{"".join(g["plaque"](p) for p in people)}</div>', "The people", "Y bobl")
     rel = [(f"battles.html#b-{b['id']}", b["en"], b["cy"], b["dEn"], b["dCy"]) for b in _battles(ev)]

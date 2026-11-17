@@ -1,4 +1,5 @@
 # Cloudflare Pages reads this file (SKILLS.md, "Cloudflare Pages"). GitHub Pages ignores it.
-# No forwarding pages for old addresses (Ifan's choice). This one line only keeps Google's verification file at its
+# No forwarding pages for old addresses (Ifan's choice). These lines only keep Google's and Yandex's verification files at their
 # exact address with a straight answer (Cloudflare would otherwise send /x.html on to /x first).
 /googleb4b93346f82eac6d.html /googleb4b93346f82eac6d 200
+/yandex_3e8cc9c1dbdb13bf.html /yandex_3e8cc9c1dbdb13bf 200

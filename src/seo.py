@@ -16,8 +16,17 @@ SITE_EN = "History of Wales"
 SITE_CY = "Hanes Cymru"
 SUFFIX = " · History of Wales"
 INDEXNOW_KEY = "0f018dbe52162810deccbb68ce860fd8"   # public by design: the key file sits at the site root
+# Search engines' "prove this site is yours" codes, added as <meta name="..." content="..."> to every page.
+# To add one: paste the code the search engine shows (only the part inside content="...") after its name.
+SITE_VERIFY = {
+    "yandex-verification": "3e8cc9c1dbdb13bf",   # Yandex Webmaster (webmaster.yandex.com); verified by the file src/static/yandex_3e8cc9c1dbdb13bf.html too
+}
 LASTMOD_FILE = "seo-lastmod.json"                    # page -> [content fingerprint, date it last changed]
 AUTHOR = None   # the author's name (set by build.py from src/about.py); None: articles are credited to the site
+
+
+def verify_tags():
+    return "".join(f'<meta name="{k}" content="{html.escape(v)}">\n' for k, v in SITE_VERIFY.items() if v.strip())
 
 
 def _strip(s):
