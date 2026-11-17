@@ -1,0 +1,22 @@
+=== SOURCE: https://ads.ahds.ac.uk/catalogue/adsdata/cbaresrep/pdf/009/00906006.pdf FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://web.archive.org/web/20120306041245/http://www.museumwales.ac.uk/en/2351/ FAILED <urlopen error timed out>
+
+=== SOURCE: https://web.archive.org/web/20061203055329/http://ads.ahds.ac.uk/catalogue/adsdata/cbaresrep/pdf/009/00906006.pdf FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.ccw.gov.uk/landscape--wildlife/protecting-our-landscape/special-landscapes--sites/protected-landscapes/sssis/sssi-sites/craig-y-llyn.aspx FAILED <urlopen error [Errno -5] No address associated with hostname>
+
+=== SOURCE: https://web.archive.org/web/20141214233622/http://www.ccw.gov.uk/landscape--wildlife/protecting-our-landscape/special-landscapes--sites/protected-landscapes/sssis/sssi-sites/craig-y-llyn.aspx FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.geograph.org.uk/search.php?i=2631479 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20061127233859/http://www.gtj.org.uk/en/item1/25824 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20070920195504/http://www.gtj.org.uk/en/item1/18520 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://website.hirwaunhistorical.org.uk/history/lyn-fawr-hoard/ FAILED <urlopen error [Errno 101] Network is unreachable>
+
+=== SOURCE: https://corporate.dwrcymru.com/-/media/Project/Files/Page-Documents/Corporate/Library/PR19-Reports/Supporting-Details/58C-Raw-Water-Distribution-WSH.ashx FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.derelictplaces.co.uk/threads/llyn-fawr-tunnel.5616/
