@@ -55,7 +55,7 @@ for _m in FILES:
 import importlib as _il, os as _os  # noqa: E402
 MORE = []
 for _age in ("ancient", "britons", "roman", "saints", "kings", "medieval", "glyndwr", "tudor", "revival",
-             "industrial", "industrial_b", "industrial_c", "modern", "modern_b", "modern_c", "today", "today_b"):
+             "industrial", "industrial_b", "industrial_c", "industrial_d", "modern", "modern_b", "modern_c", "today", "today_b"):
     if _os.path.exists(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), f"event_more_{_age}.py")):
         MORE.append(_il.import_module(f"event_more_{_age}"))
 for _m in MORE:
