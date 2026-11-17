@@ -1,3 +1,0 @@
-=== SOURCE: https://www.cadw.wales.gov.uk/default.asp?id=6&lang=we&PlaceId=67 FAILED <urlopen error [Errno -2] Name or service not known>
-
-=== SOURCE: https://web.archive.org/web/20070822053624/http://www.cadw.wales.gov.uk/default.asp?id=6&lang=we&PlaceId=67 FAILED <urlopen error timed out>

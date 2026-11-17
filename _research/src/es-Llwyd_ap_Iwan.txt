@@ -1,9 +1,0 @@
-=== SOURCE: https://webs.advance.com.ar/gavirati/GaleriaPersonajes/ApiwanFenix.htm FAILED <urlopen error timed out>
-
-=== SOURCE: https://www.vistasdelvalle.com.ar/pdf/programa-24-02-2012.pdf FAILED HTTP Error 404: Not Found
-
-=== SOURCE: https://web.archive.org/web/20120910082613/http://webs.advance.com.ar/gavirati/GaleriaPersonajes/Bitapiwan.htm FAILED skipped: web.archive.org keeps failing
-
-=== SOURCE: https://web.archive.org/web/20160304191149/http://www.vistasdelvalle.com.ar/pdf/programa-24-02-2012.pdf FAILED skipped: web.archive.org keeps failing
-
-=== SOURCE: https://web.archive.org/web/20120118234115/http://webs.advance.com.ar/gavirati/GaleriaPersonajes/ApiwanFenix.htm FAILED skipped: web.archive.org keeps failing

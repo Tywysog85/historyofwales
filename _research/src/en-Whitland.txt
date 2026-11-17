@@ -1,3 +1,0 @@
-=== SOURCE: https://coflein.gov.uk/en/site/462 FAILED HTTP Error 403: Forbidden
-
-=== (could not list the links cited by https://en.wikipedia.org/wiki/Whitland: HTTP Error 429: Too Many Requests)

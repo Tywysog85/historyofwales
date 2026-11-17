@@ -5679,12 +5679,13 @@ def no_new_wikipedia():
     the live site always builds: replace it with a proper source before publishing)."""
     p = os.path.join(ROOT, "tools", "wikipedia_left.txt")
     left = {ln.strip() for ln in open(p, encoding="utf-8") if ln.strip() and not ln.startswith("#")} if os.path.exists(p) else set()
-    new = [k for k in CITE.WIKIPEDIA if k not in left]
+    wiki = sorted(k for k, s in CITE.S.items() if CITE.is_wikipedia(s))  # now, after every module has added its sources
+    new = [k for k in wiki if k not in left]
     if new:
         print(f"WARNING: {len(new)} new source(s) point at Wikipedia, which this site never cites: {', '.join(new[:20])}. "
               "Use a proper source instead (EDITORIAL.md \"No Wikipedia\").")
-    if CITE.WIKIPEDIA:
-        print(f"Wikipedia: {len(CITE.WIKIPEDIA)} old source chips still to replace (tools/wikipedia_left.txt).")
+    if wiki:
+        print(f"Wikipedia: {len(wiki)} old source chips still to replace (tools/wikipedia_left.txt).")
 
 
 def main():

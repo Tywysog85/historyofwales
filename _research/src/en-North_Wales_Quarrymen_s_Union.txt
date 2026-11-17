@@ -1,6 +1,0 @@
-=== SOURCE: https://lux.collections.yale.edu/view/group/c4673cc2-c77b-442e-abbe-50ac6bc148dd FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://www.nli.org.il/en/authorities/987007360447705171 FAILED HTTP Error 403: Forbidden
-
-=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
-https://wrap.warwick.ac.uk/2465/1/WRAP_THESIS_Jones_1975.pdf
