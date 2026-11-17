@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Age of Revival and the industrial age, in full", "Oes yr Adfywiad a’r oes ddiwydiannol, yn llawn",
+     "All ninety people of the Age of Revival and the industrial age now have three-minute pages, among them Edward Lhuyd, Griffith Jones, Marged ferch Ifan, Parri Ddall, Dic Aberdaron, Lucy Thomas, Twm Carnabwth, Caradog and Arafon. There is more on the places they knew: the Ashmolean, Llanddowror, Llyn Padarn, Aberdaron, Llyn Tegid, Mynachlog-ddu, Penllergaer, Saundersfoot, Bethesda and the Penrhyn quarry.",
+     "Mae gan bob un o’r naw deg o bobl Oes yr Adfywiad a’r oes ddiwydiannol dudalennau tri munud bellach, yn eu plith Edward Lhuyd, Griffith Jones, Marged ferch Ifan, Parri Ddall, Dic Aberdaron, Lucy Thomas, Twm Carnabwth, Caradog ac Arafon. Mae rhagor am y lleoedd a adwaenent: yr Ashmolean, Llanddowror, Llyn Padarn, Aberdaron, Llyn Tegid, Mynachlog-ddu, Penllergaer, Saundersfoot, Bethesda a chwarel y Penrhyn.",
+     "person-marged-ferch-ifan.html"),
     ("2026-11-17", "The Tudor and Stuart age, in full", "Oes y Tuduriaid a’r Stiwartiaid, yn llawn",
      "Every person of the Tudor and Stuart age now has a three-minute page, among them Edmwnd Prys, John Davies of Mallwyd, Rhys Prichard, Henry Vaughan, Ellis Wynne and Barti Ddu. There is more on the places they knew: Milan Cathedral, Llanidloes, Maentwrog, Llanymddyfri, Mallwyd, Tretower Court, Montgomery Castle and St Peter’s, Carmarthen.",
      "Mae gan bob un o bobl oes y Tuduriaid a’r Stiwartiaid dudalen tri munud bellach, yn eu plith Edmwnd Prys, John Davies o Fallwyd, Rhys Prichard, Henry Vaughan, Ellis Wynne a Barti Ddu. Mae rhagor am y lleoedd a adwaenent: eglwys gadeiriol Milan, Llanidloes, Maentwrog, Llanymddyfri, Mallwyd, Llys Tre-tŵr, Castell Trefaldwyn ac eglwys San Pedr, Caerfyrddin.",
