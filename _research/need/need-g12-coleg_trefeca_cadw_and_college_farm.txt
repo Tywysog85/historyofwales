@@ -1,0 +1,383 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6637
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+6637
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+28/09/1961
+Date of Amendment
+Name of Property
+Coleg Trefeca
+Address
+Location
+Unitary Authority
+Powys
+Community
+Talgarth
+Town
+Locality
+Trefeca
+Easting
+314398
+Northing
+232142
+Street Side
+E
+Location
+Located on a minor lane to Cefn mawr, the main building facing NE. Also known as Trefeca Fach.
+Description
+Broad Class
+Domestic
+Period
+History
+The farm of Trevecka fawr was the home of Howel Harris, (1714 - 1773) who was schooled in Talgarth, and at the dissenting academy at Llwyn-llwyd. As a result of an overwhelming spiritual experience at Talgarth in 1735 under the influence of the Rev. Pryce Davies, he was converted to missionary work. He set up at Trevecka fach his 'teulu' as a model of Christian life and co-operation, and began a life dedicated to preaching in Wales, setting up further 'seiat', the first being at Y Wernos, Llandyfalle. His success drew the attention of John Wesley, whom he met in Bristol in 1739 and agreed separate areas of prozletising, and also of Selina Hastings, the Countess of Huntingdon, whose influence on Harris from late 1739 was significant to his further work. He drew many supporters and followers, including George Whitefield (from 1739), William Williams, Pantycelyn, teacher at Llwyn llwyd, and Peter Williams. Harris and Daniel Rowlands underwent a public schism at Llandiloes in 1750, partly due to Harris being inspired by the Moravians after a visit to Fulbeck, and he returned home to Trefeca.
+He received a donation from Madam Sidney Griffith of Cefnamlwch of ú900 in 1752 for the enlargement of the house, and for the building of community buildings, a chapel, infirmary, bathhouse, dovecote and a fishpond. Building apparently commenced forthwith in a Kentian 'Modern Gothick style', then being newly promoted by Sanderson Miller at Lacock, and by Bateman, under the influence of Walpole, at Shobdon, Herefordshire, although further enlightenment on Harris's choice of style has not survived (Alwyn Lloyd claims that Harris acted as his own architect). Harris's influence in the world of dissenting protestantism continued however, and Wesley visited Trefeca in 1756, 1763 and 1769. Harris, with his brother Joseph, also became involved in agriculture, founding the first agricultural society in the Principality in 1754 [Society for the Improvement of Agriculture in Breconshire], and established a printing press at Trefeca in 1758. This continued to operate until 1806, printing inter alia the John Canne Bible in 1790. Harris also established, in 1756, a school for woollen manufacture with 8 looms. At one time there were 120 people resident, plying up to 60 crafts and trades.
+The property was bought in 1838 as a Theological College (Calvanistic Methodist) which commenced activities in 1842, and closed in 1906, having built the present chapel. The present college in now the Lay Training Centre for the Presbyterian Church of Wales.
+Exterior
+The main building has four phases, the pre-1752 farmhouse, which is not now discernable, the 1752 to 1759 Gothick phase, modifications by the Calvanistic College in the mid C19, and further alterations of c1910-20.
+Main building of 1752-1759, pebbledashed and colourwashed rubble, with slate roofs. Central low gabled block containing the entrance hall flanked by forward wings, the W wing doubled. Central tall Gothic panelled door with overlight approached by steps, flanked by sash windows, originally with tracery, now sash, all within stone framed openings with pointed gothick heads and hood mouldings all at the same level. Above a stone scroll reading INITIUM SAPIENTIAE TIMOR DOMINI, above which the initials TC (Trevecka College) in a stone shield.
+The left, SE, wing is articulated by tall corner and one centre turrets rising originally 3 storeys to a crenellated parapet, now reduced to a single storey with gable over a basement. The right wing is further brought forward, also having corner turrets and gable, and retains its original triple ogee-headed windows with intersecting glazing bars, the upper ones modified. The outer wing is also gabled. The rear elevation, now recessed behind additions, also has corner turrets. The clock tower was added in 1754, the clock now removed to the site museum. In the SW corner; - an 'L'-shaped block, pebbledashed with sprocketed and hipped slate roof and strong dentilled pulvinated cornice, with, on the upper floor, corner Venetian windows flanked by pilasters, possibly later C18 work, but much repaired. Other windows 6 and 12-paned sashes. Two small dormers and brick stacks. The NW front has a 2-storey canted bay, and recessed centre, the round headed door now converted to a window, with the clock tower, set back, above.
+Interior
+Entrance hall remodelled c1913, has a high boarded ceiling with painted decoration, and stair splitting level to teaching areas on an upper floor and to the earlier building, now Warden's accommodation, below. This has the small 'Lady Huntingdon's Dining Room', with octagonal patterned moulded plaster ceiling, the central Eye of God missing, modillion cornices and panelled fireplace wall with scrolls to an open pediment, all in oak in a Gothick style, and originally hinged forward to form a working carrel. The present dining room has a more classical plaster ceiling, with egg and dart cornice, and fireplace originally with a painted classical corniced attic, now removed to the museum. Panelled doors. On the floor above, a good fireplace with eared architrave and decoration, and other C18 detail, all on a small scale. Other sections of the interior result from the mid C19 and later alterations.
+Reason for designation
+Listed Grade II* for the remarkable survival of Gothick work, for the exceptional interior rooms, and on account of its celebrated historical associations with the early history of nonconformism.
+Sources
+Hughes, H.J. Life of Howel Harris. (1892);,
+Nuttall, G.F. Howel Harris, 1714-1773. University of Wales (1965);,
+Jones, M.H. The Trefeca Letters (1932);,
+Haslam, R. 'Buildings of Wales' series Powys. (1979) 376-7;,
+Alwyn Lloyd, T. 'The Georgian Period in Welsh Building' Archaeologica Cambrensis CVI (1957) 90 - 101.,
+Also see line engraving c.1830 in National Museum of Wales (Reg 93), and another of 1824 (2102).,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6651
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+6651
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+28/02/1952
+Date of Amendment
+Name of Property
+Trefeca College Farmhouse (Trefeca Isaf)
+Address
+Location
+Unitary Authority
+Powys
+Community
+Talgarth
+Town
+Locality
+Trefeca
+Easting
+314451
+Northing
+232512
+Street Side
+W
+Location
+Located outside and beyond the N end of the hamlet of Trefeca, on the W side of the road and behind a walled front garden.
+Description
+Broad Class
+Education
+Period
+History
+Built originally in 1576, and leased to the Countess of Huntingdon in 1764 to establish a training college for dissenting protestantism, the college opening in 1768, at the inauguration of which George Whitefield preached. Closed down when lease expired in 1791/8, and the college moved to Cheshunt, the building then reverting to a farmhouse. Whitefield broke away to found the Calvanistic Methodists in or before 1741, although the Countess remained faithful to the original austere approach.
+The Countess was a niece of Lady Fanny Shirley of Twickenham, a friend of Horace Walpole, and would seemingly be acquainted with the more archaeologically correct form of the gothic style promoted by him through William Robinson at Strawberry Hill. Haslam suggests that the gothic style is directly connected with that of Lady Huntingdon's Chapel at Bath of 1765 and indeed of her own house, and may be by the same unidentified architect. The style is more correctly gothic than Harris's work of 12 years earlier, although has still not departed far from symmetry.
+Exterior
+Large farmhouse of the late C16, much altered in the mid C18. Rubble sandstone, with slate roofs, hipped at the S end. Two storeys, with a 2-storey and attic cross wing at the N end, and a matching 2-storey and attic porch set in the angle. Large C18 wing to the rear. The porch has an open-fronted moulded Tudor arch, with a door into the cross wing, and the main door to the house, counter-boarded and studded within a bracket-moulded stone doorcase. Porch altered in C18 when the small window to the S blocked and replaced by a seated alcove, and the ceiling given a plaster dome. Stone tiled floor. Inset above the door, a sandstone slab with moulded margin and 4 angels displaying shields in the four quadrants of a circle. Recorded as having the inscribed date 1576. The first floor chamber has a C20 two-light window, and a lunette in the gable.
+The N cross wing, probably originally parlour with kitchen to rear, has C20 transomed timber windows, and a lunette window in the gable, matching that of the porch. A stone stack in the front corner of the room projects slightly, making the gable off-centre.
+The main range is stuccoed, formerly with Gothick ogee headed windows, now with 4-light C19 sashes, although two have been replaced with 3-light ogee-headed windows with intersecting tracery reflecting the original C18 form. A large forced vehicle opening to the former hall on the ground floor of the end bay. The end elevation has similar replica windows. To the rear, the cross-passage door, now a C20 replacement, and immediately N, a low round-headed door with giant rounded lintel stones. Above the door, a 3 x 5 light high C17 window. Against the rear wing, triple ogee window, and a single one above, with the intersecting glazing bars replaced. A similar triple window survives further S beyond the rear wing. Rear service wing, of 1768-72, has 5 and 6-light reset transomed windows, mostly blocked.
+Interior
+Cross passage from front door, with hall, later the college Chapel, beyond screen to the left, and parlours to right. Stack on rear wall, with fireplace and oven to kitchen in rear wing. Stair to upper floor. Cellar under front parlour.
+Reason for designation
+Included at Grade II* for the survival of early fabric, and for the importance of the Countess of Huntingdon's College to the history of non-conformity in Wales.
+Sources
+Haslam, R. 'Buildings of Wales' series. Powys (1979), 377-8.,
+Jones, S R & Smith, J T 'Houses of Breconshire' Brycheiniog X (1964) 90-93 and fig 11 (plan).,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/media/16/593/cpg324.pdf
+(a PDF of 6 pages; characters 0 to 250000 of 16124)
+[page 1]
+ 
+ 1 
+CADW/ICOMOS REGISTER OF LANDSCAPES, PARKS AND GARDENS OF 
+SPECIAL HISTORIC INTEREST IN WALES 
+ 
+ REGISTER ENTRY 
+ 
+Trevecca-fawr (Trefecca Fawr). 
+ 
+Ref No PGW (Po) 8 (POW) 
+ 
+OS Map 161 
+ 
+Grid Ref SO 143317 
+ 
+Former County Powys 
+ 
+Unitary Authority Powys 
+ 
+District Brecknock 
+ 
+Community Council Talgarth 
+ 
+Designations Listed Building: Grade I, National Park: Brecon 
+Beacons, Scheduled Ancient Monument: 
+17/2099/BR087(POW). 
+ 
+Site Evaluation Grade II 
+ 
+Primary reasons for grading Important seventeenth-century gentry 
+house with improved utilitarian grounds 
+including fishponds, c. 1600, with remains of an 
+ornamental layout and relict orchards. In 
+addition there is an early twentieth-century stone 
+paved terrace formal garden in Arts-and-Crafts 
+style. 
+ 
+Type of Site Seventeenth-century gentry house with later 
+formal garden; fishponds; relict orchards. 
+ 
+Main Phases of Construction House, fishponds and orchards c. 1650, formal 
+garden c. 1920. 
+SITE DESCRIPTION 
+ 
+Trevecca-fawr, or lower Trefecca, stands back and above the B 4560 road about 4 km south-
+west of Talgarth and about 1/2km south-west of the small hamlet of Trefeca on a small lane 
+about 100m from the road. It is set on a level terrace below a hill, in rolling pasture, which 
+descends to the west. The house appears exposed on the south and west from the road below 
+to the south-west. A small gravelled forecourt lies on the north front of the house. 
+[page 2]
+ 
+ 2 
+ 
+The large U-fronted, two-storey house is built of sandstone rubble with a high-pitched slate 
+roof. Two wings on the north entrance front stand proud of a two-bay hall with an arched 
+stone doorway, set with a timber door, which is ornamented with an armorial relief above, 
+displaying the arms of the local landowning Gwynne family, with 20 quarterings, who bought 
+the house in the early 1900s. The fenestration on the north face of the wings is irregular, 
+with six moulded transomed windows on the east and four on the west. On the west of the 
+west wing there is a shallow extension set with two large stone stacks. On the east of the 
+house there is a single-storey service building attached to the main house. Inside the house 
+seventeenth- and eighteenth- century interiors survive, which include some of the finest small 
+scale plaster ceilings in Wales. 
+ 
+The site, described as a ‘moated site', in the Scheduled Ancient Monument entry, is believed 
+to have an ancient history, probably with monastic origins. Haslam believes that the house 
+has medieval, possibly religious, foundations and was built around at least two fish ponds; 
+stone taken from this original building being used in the present house. A stone inscribed 
+with the date 1176 was apparently found in the fabric of the house in the late nineteenth 
+century. However, no archive or archaeological evidence has been found to support this. 
+What is clear is that there was a hall house on the site of the present house by about 1650, 
+possibly for the Barber family from Brecon. In the mid seventeenth century, Rebecca Prosser, 
+who was a powerful local landowner, is known to have been in residence and it is her house 
+that constitutes the central block of the present house. 
+ 
+During the later seventeenth and eighteenth centuries the house was gradually extended to the 
+north, probably by Thomas Harris of Tregunter, a cousin of the Prosser family and the 
+subsequent owner. His brother Howel Harris was the Methodist preacher who established a 
+religious Trevecca College in the hamlet. Thomas Harris let the house to his brother's patron, 
+Selina, dowager Countess of Huntingdon, who, according to Theophilus Jones 'repaired and 
+appropriated (the house) in her time'. 
+In the early part of the nineteenth century the house was used as accommodation for the 
+college but in 1842 the small estate appears to have been lost in a notorious night of gambling 
+which also saw the Williamses of Old Gwernyfed, Velindre, lose neighbouring Llangoed 
+Castle to the MacNamara family. However, it is unclear if the Harrises were still the owners 
+at this point. By 1900 the house was bought by a member of the Gwynne family, who were 
+related to the Gwynne-Holford family of Buckland Hall, Bwlch. A formal terraced garden, 
+using stone tiles from the roof of the house, was laid out along the west front, which they 
+extended. The Gwynnes sold in about 1930 and the house and immediate grounds have 
+subsequently passed through several hands until the present owners bought the site in late 
+1996. 
+ 
+To the south-east of the house and connected to the south formal garden boundary there is a 
+simple rubble stone, tiled building which faces east. This is a double garage with a small 
+service flat above. It appears that the building was originally part of the farm complex which 
+lay to the south of the house and was built in c. 1888, possibly earlier. The garages are 
+believed to date from the time of the Gwynnes between about 1900-30. 
+ 
+To the north of the garage, and linking them to the south wall of the formal garden, there are 
+[page 3]
+ 
+ 3 
+two small, stone paved enclosures which appear to have been animal or fowl pens. These 
+were later converted into a small greenhouse, which has since been lost. 
+ 
+To the west of the garage there is a small hardcore yard which is enclosed on the west and 
+east by two modern timber stable blocks. A simple timber fence encloses the area on the 
+south, separating it from the paddock beyond. These stables appear to date from about 1980. 
+ 
+ 
+According to a tithe map of 1842 and the Ordnance Survey maps of 1825 and 1888 the area 
+to the south and south-east of the house contained various buildings which were probably 
+agricultural. The north wall of a barn still comprises part of the south garden wall. It is 
+unclear when the majority of these buildings were lost but most were standing as late as 1903. 
+ 
+The formal gardens of Trevecca-fawr lie to the west of the house but land to the north, which 
+contains the fishponds, also appears to have been ornamented at some period. This land, 
+together with the land to the west and south of the house and garden appears to be utilitarian 
+in origin and contains features which may date back to the medieval period. None of this 
+land beyond the garden boundary was, however, considered to be park. 
+ 
+A pair of wrought iron gates, which are set into a low dry-stone wall, leads into the garden on 
+the north-west of the house. A grass path leads west from the gates for about 10m through a 
+grass area, which appears to be a former 'wild' or 'informal' garden, enclosed on the south by a 
+second low dry-stone wall and on the north by the south hedge of the lane. To the north and 
+south of the path mature prunus trees, flowering shrubs and spring bulbs grow in the grass. 
+There is no formal boundary at the west end of the path, it continues out into the old orchard 
+area which slopes down to the west to the road. In the north-east corner of this area there is a 
+mature perry tree and to the west of the path a few apple trees, marking the relict orchard, also 
+survive. A new area of orchard has been recently planted to the south-west, north of a new 
+vegetable garden. 
+ 
+The gateway in the wall on the south of this area leads through on to the second of three wide, 
+randomly paved terraces which descend from the west side of the house. These terraces are 
+enclosed on the west by a low capped dry-stone wall. Near the gate four mature dwarf 
+Japanese maples grow in planting holes in the terrace. The terraces are mainly planted with 
+drought resistant plants which include lavender, but some azaleas also grow here. 
+ 
+The terraces continue around the south front of the house, where two descend to the west. On 
+the south this area is enclosed by part of the north wall of an old barn. Below this wall there 
+is a narrow stone-edged raised bed containing spring bulbs. Climbers grow against the walls. 
+ A Virginia creeper or hydrangea grows against the south-east corner of the house. 
+ 
+At the east end of the south terraces the paving continues around into a small paved 
+courtyard enclosed by walls. A small square dipping pool is set against the wall in the north-
+east corner. On the south side is the north wall of an old pigsty or fowl house which stands 
+about 1.5m high. Two square holes have been knocked through this wall. During the early 
+1900s a greenhouse was sited on the south side of this wall, vines being planted on the north, 
+trained through the holes. 
+[page 4]
+ 
+ 4 
+ 
+Near the south-east corner of the west terraces there is a gap in the enclosing west wall which 
+leads through on to a wide rectangular lawn, which lies north/south, enclosed on the north 
+and west by a dry-stone wall. Two gateways in these walls lead into this area on the north 
+and west, the north having no gate, the west, a small iron gate. The west gate leads through to 
+the new vegetable garden. A large weeping willow grows in the north-west corner of the 
+lawn. 
+ 
+This lawn was the site of a tennis court. A raised bank runs along its southern end, planted up 
+with a screen of Lawson cypress and flowering shrubs. To the south, beyond the terrace gap, 
+the lawn is enclosed by a continuation of the old barn wall. This wall is more substantial than 
+the others on site; it is wider and mortared and appears to be much older, perhaps an original 
+wall of the old barn/fold yard, which lay beyond to the east. From the terrace gap a wide 
+stone-edged bed, planted up with mature prunus, runs along the west side of this wall for 
+about 10m. 
+ 
+On the north front of the house the forecourt and drive are bordered in tree and shrub planted 
+grass. Opposite the north of the house a 1.2m high dry-stone wall runs along for about 30m. 
+In the centre of the wall is a pair of ornamental iron gates. These gates lead into a paddock 
+which covers an area of about 2 acres. A path running north from the gates towards the north 
+pond is visible in the turf. The ground slopes down to the south-west. In the paddock there 
+are various earthworks grouped about two rectangular fishponds which lie to the north and 
+west of the gate. The earthworks include raised banks and two flat rectangular terraces. Both 
+of the ponds contain islands, but only the northern pond presently contains water. A short 
+length of timber decking connects the bank to the small, square grass island in the centre of 
+the north pond. Nearby on the bank stands the base of a small stone pier. In the west pond 
+there is a similar small square island which is connected on the east by a short causeway 
+which dips down in the centre. On the centre of the island a grit-stone has been set into the 
+ground to mark the position of a lost dovecote. The ponds are fed by a stream which enters 
+the site on the south-east and runs along the east boundary before issuing into the north pond. 
+ 
+ 
+Outside the paddock, to the north-east of the house, in the corner created by the east end of 
+the fishpond paddock wall, there is a small, single-storey pantiled stone building which 
+appears to have been a store or garden shed. The stream, which feeds the fishponds, runs 
+from the south, behind this building, before continuing into the field along the east boundary. 
+ A strip of grass, which separates the stream from the drive, continues south from this 
+building to the garage. 
+ 
+The early history of the gardens is unclear but it seems that the land around the house, despite 
+the sophisticated additions to the house in the seventeenth century, retained an 
+agricultural/utilitarian character with outbuildings and orchards. There is no evidence to 
+suggest that any formal garden was laid out at this time in the immediate vicinity of the 
+house. The only possible area that may have been developed as a sort of pleasure ground is 
+that of the fishponds which may have been 'appropriated' by Selina in the eighteenth century, 
+but there is no evidence to suggest that Howel Harris's eccentric and eclectic gardens, which 
+included a Gothic arch and a Corinthian capital, laid out around his equally architecturally 
+[page 5]
+ 
+ 5 
+eccentric college, spread to this adjacent site 
+ 
+By 1842 a drive, or walk, had been created across the fishpond area, running to the west of 
+the ponds, which linked the house with the college to the north. The earthworks around the 
+ponds suggest that a raised walk did run from the present gates to the north pond, creating an 
+axis off-centre with the house. The 1825 25 in. Ordnance Survey map and the tithe map 
+clearly record the two ponds, and the eastern channel, but it do not record an island or 
+dovecote in the south-western pond or give any indication to the purpose of the level terrace 
+to the north-west. The dates of these features remain unclear. Confusingly the Ordnance 
+Survey maps of 1886 and 1903 record the earthworks around the ponds but no water. As 
+there is no record to suggest that the ponds were filled in during this period, it is assumed that 
+they have been omitted due to the scale of the maps. 
+By 1886 an enclosure had been established to the west of the house outside of the farm 
+complex. A building, probably a barn, was sited here until at least 1903 on the area which 
+became the formal terraced garden. Two further barns, or ranges of farm buildings, lay to the 
+south of the house. 
+ 
+The main remodelling of the south and west area is attributed to the Gwynnes, who 
+dismantled the barns in the early years of this century. Between about 1903 and about 1930 
+they laid out the formal stone-paved terraced garden, wild garden and tennis court to the west. 
+ The paved terraces and their planting reflect the Arts-and-Crafts style popular during that 
+period but it is unknown whether any noted garden designer was involved in their 
+construction. The family also had a house in Malta and most of the ironwork around the site 
+was brought from there during this time. 
+ 
+No significant changes are believed to have been carried out in the garden from the time of 
+the Gwynnes; the gardens have gradually declined to their present condition. 
+ 
+There is no record to suggest that a walled kitchen garden was ever built at Trevecca-fawr. 
+A productive garden would probably have been maintained on the site but its location is 
+unknown. The present owners have recently established a small vegetable garden to the west 
+of the formal garden within the old orchard site. 
+ 
+From at least 1825, and possibly since the medieval period, large orchards of apples and pears 
+were established at Trevecca-fawr. At their height in the mid 1800s the appear to have 
+covered at least 10 acres of ground and, according to Theophilus Jones, were known for their 
+Golden Pippin apples, which date from at least 1629. On the Ordnance Survey map of 1825, 
+and on a tithe of 1842, orchards were recorded to the west of the garden and to the west of the 
+fish ponds. It is understood that a third orchard ran from the west of the road down to the 
+banks of a small stream, the Nant yr Eiddil but no evidence has been found to support this. 
+The orchards to the west of the fishponds appears to have been grubbed up by the late 
+nineteenth century but that to the west of the house was retained well into this century. No 
+real trace of the orchards outside the garden survives, apart from undulations in the ground, 
+but a few trees, including a perry pear and some apples do survive to the garden to the south 
+of the access lane and in the hedge along the south-west of the site. These trees appear to 
+date from about 1900-20 and are, therefore, probably replantings. A new orchard is being 
+replanted in this area. 
+[page 6]
+ 
+ 6 
+ 
+ 
+Sources 
+ 
+Primary Tithe map, 1842. National Library of Wales. 
+ 
+Secondary Haslam, R., The Buildings of Powys (1979), p. 378, Pl 64. 
+Jones, T., The History of Brecknock (1909, Glanusk edn), pp. 47-48. 
+Lewis, S., Topographical Dictionary of Wales (1842) 
+Morgan, J. and Richards, A., The Book of Apples ( 1993), p.213 
+Whittle, E., The Historic Gardens of Wales (1992), p. 49 
