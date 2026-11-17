@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Meilyr Brydydd and Gwalchmai, every poem in full", "Meilyr Brydydd a Gwalchmai, pob cerdd yn llawn",
+     "Every poem of the first two Poets of the Princes is now on the site, each printed whole in the Welsh of the Myvyrian Archaiology with a long guide to who it was for and what it says: Meilyr’s song before the battle of Mynydd Carn, and Gwalchmai’s songs to Owain Gwynedd and his sons, to Madog ap Maredudd of Powys, his dream, and his awdl to Efa.",
+     "Mae pob cerdd gan ddau gyntaf Beirdd y Tywysogion ar y wefan bellach, pob un yn gyfan yng Nghymraeg y Myvyrian Archaiology gydag arweiniad hir i bwy y canwyd hi a beth mae’n ei ddweud: awdl Meilyr cyn brwydr Mynydd Carn, a chaneuon Gwalchmai i Owain Gwynedd a’i feibion, i Fadog ap Maredudd o Bowys, ei freuddwyd, a’i awdl i Efa.",
+     "text-gwalchmai-tal-moelfre.html"),
     ("2026-11-17", "Brut y Tywysogion in full, Welsh and English", "Brut y Tywysogion yn llawn, Cymraeg a Saesneg",
      "The second book in the library of the old books in full: the Chronicle of the Princes, every year from the death of Cadwaladr in 681 to the fall of Llywelyn ap Gruffudd in 1282, the Welsh of the Red Book of Hergest beside John Williams ab Ithel’s English of 1860, in eight parts.",
      "Yr ail lyfr yn llyfrgell yr hen lyfrau yn llawn: Cronicl y Tywysogion, pob blwyddyn o farw Cadwaladr yn 681 hyd gwymp Llywelyn ap Gruffudd yn 1282, Cymraeg Llyfr Coch Hergest wrth ochr Saesneg John Williams ab Ithel o 1860, mewn wyth rhan.",
