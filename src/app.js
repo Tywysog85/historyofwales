@@ -787,7 +787,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       setActive(best);
       var secs = ["chapters", "stories", "map", "people", "legends", "language", "play", "sources"], cur = null;
       secs.forEach(function (s) { var el = document.getElementById(s); if (!el) return; var r = el.getBoundingClientRect(); if (r.top < window.innerHeight * 0.4) cur = s; });
-      if (HERO) $$(".nav-inline a").forEach(function (a) { var h = a.getAttribute("href") || ""; a.classList.toggle("on", /^(\.\/|cy\/|index\.html)?#/.test(h) && h.split("#")[1] === cur); });  // home links are ./#x in English, cy/#x in Welsh
+      if (HERO) $$(".nav-inline a").forEach(function (a) { var h = a.getAttribute("href") || ""; a.classList.toggle("on", /^\/?(\.\/|cy\/|index\.html)?#/.test(h) && h.split("#")[1] === cur); });  // home links are ./#x in English, cy/#x in Welsh
     });
   }
   window.addEventListener("scroll", onScroll, { passive: true });
@@ -1116,7 +1116,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     if (Q.i >= Q.qs.length) {
       var s = Q.score, msg = s >= 9 ? T("Pencampwr! A true historian.", "Pencampwr! Hanesydd go iawn.") : s >= 6 ? T("Da iawn. Very good.", "Da iawn wir.") : s >= 3 ? T("Not bad. The timeline has every answer.", "Ddim yn ddrwg. Mae pob ateb yn y llinell amser.") : T("Time to explore the timeline and try again.", "Amser i bori drwy’r llinell amser a rhoi cynnig arall.");
       if (window.HC) { if (s >= 8) HC.flag("quiz8"); if (s >= 10) HC.flag("quiz10"); }
-      box.innerHTML = '<p class="eyebrow">' + T("Your score", "Eich sgôr") + '</p><p class="q-score">' + s + "/" + Q.qs.length + '</p><h3>' + msg + '</h3><p><button type="button" class="btn solid" id="q-again">' + T("Play again", "Chwarae eto") + '</button> <button type="button" class="btn" data-share data-share-text="' + esc(T("I scored " + s + "/" + Q.qs.length + " in the History of Wales quiz. Can you beat it?", "Cefais " + s + "/" + Q.qs.length + " yng nghwis Hanes Cymru. Allwch chi wneud yn well?")) + '">' + T("Share your score", "Rhannu eich sgôr") + "</button></p>";
+      box.innerHTML = '<p class="eyebrow">' + T("Your score", "Eich sgôr") + '</p><p class="q-score">' + s + "/" + Q.qs.length + '</p><h2>' + msg + '</h2><p><button type="button" class="btn solid" id="q-again">' + T("Play again", "Chwarae eto") + '</button> <button type="button" class="btn" data-share data-share-text="' + esc(T("I scored " + s + "/" + Q.qs.length + " in the History of Wales quiz. Can you beat it?", "Cefais " + s + "/" + Q.qs.length + " yng nghwis Hanes Cymru. Allwch chi wneud yn well?")) + '">' + T("Share your score", "Rhannu eich sgôr") + "</button></p>";
       $("#q-again").onclick = function () { newQuiz(); $("#quiz-box button") && $("#quiz-box button").focus(); };
       return;
     }
@@ -1133,7 +1133,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       labels = q.opts.map(function (i) { return T(PEOPLE[i][3], PEOPLE[i][4]); });
     }
     box.innerHTML = '<div class="q-top"><span>' + T("Question", "Cwestiwn") + " " + (Q.i + 1) + " / " + Q.qs.length + "</span> <span>" + T("Score", "Sgôr") + " " + Q.score + '</span></div><div class="q-bar"><i style="width:' + (Q.i / Q.qs.length * 100) + '%"></i></div>' +
-      "<h3>" + head + '</h3><p class="q-ctx">' + ctx + '</p><div class="answers">' + labels.map(function (l, i) { return '<button type="button" data-a="' + i + '">' + esc(l) + "</button>"; }).join("") + '</div><p class="q-fb" id="q-fb" aria-live="polite"></p><p><button type="button" class="btn" id="q-next" hidden>' + (Q.i === Q.qs.length - 1 ? T("See my score", "Gweld fy sgôr") : T("Next question", "Cwestiwn nesaf")) + " →</button></p>";
+      "<h2>" + head + '</h2><p class="q-ctx">' + ctx + '</p><div class="answers">' + labels.map(function (l, i) { return '<button type="button" data-a="' + i + '">' + esc(l) + "</button>"; }).join("") + '</div><p class="q-fb" id="q-fb" aria-live="polite"></p><p><button type="button" class="btn" id="q-next" hidden>' + (Q.i === Q.qs.length - 1 ? T("See my score", "Gweld fy sgôr") : T("Next question", "Cwestiwn nesaf")) + " →</button></p>";
     $$(".answers button", box).forEach(function (b) {
       b.onclick = function () {
         var a = +b.dataset.a, ok = a === q.ans;

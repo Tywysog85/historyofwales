@@ -8,7 +8,7 @@
 const PAGES = "history-of-wales-v7";
 const FILES = "history-of-wales-files-1";
 const MAX_FILES = 600; // oldest files are dropped past this, so the cache never grows without end
-const ASSET = /\.(?:webp|jpe?g|png|gif|svg|ico|glb|woff2?|css|js|webmanifest)$/i;
+const ASSET = /\.(?:webp|jpe?g|png|gif|svg|ico|glb|gz|woff2?|css|js|webmanifest)$/i;
 
 self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(PAGES).then((c) => c.addAll(["./", "./index.html"]))); });
 self.addEventListener("activate", (e) => {
