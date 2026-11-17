@@ -5,12 +5,12 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at [historyofwal
 ## What is on it
 
 - **Twelve ages**, from the first people in the caves to Wales today, each with its own page.
-- **A timeline** of 451 events, each with its own full page, sources and pictures.
-- **A map** of 139 historic places, and a Kingdoms view showing Wales at 13 moments in time.
-- **537 people**, from the Red Lady of Paviland to today, each with a field (kings, poets, scientists, sport and more), and a **Welsh world firsts** page (`firsts.html`).
+- **A timeline** of 453 events, each with its own full page, sources and pictures.
+- **A map** of 143 historic places, and a Kingdoms view showing Wales at 13 moments in time.
+- **539 people**, from the Red Lady of Paviland to today, each with a field (kings, poets, scientists, sport and more), and a **Welsh world firsts** page (`firsts.html`).
 - **Kings and princes**: every royal line, kingdom by kingdom (12 kingdoms of Wales and 5 of the Old North), and the kings and princes of all Wales.
 - **Saints of Wales**: 68 saints in ten regions, with the 130 llannau and holy places named after them on a map, a llan name decoder and a saints’ calendar.
-- **46 long reads**, 21 legends in five sections, a Mabinogion page with all eleven tales, symbols and traditions.
+- **47 long reads**, 21 legends in five sections, a Mabinogion page with all eleven tales, symbols and traditions.
 - **On this day in Welsh history**: 523 entries covering every day of the year, on the home page and on `onthisday.html`.
 - **Games**: a daily challenge, a quiz, a map game, Welsh names, word pairs and more, plus **Ride with Glyndŵr, 1400** (a story where you choose) and a walk through **Llys Rhosyr in 3D**.
 - **For teachers**: twelve teacher packs for the Curriculum for Wales, one per age.
@@ -70,7 +70,7 @@ python3 -m http.server -d _site 8000   # then open http://localhost:8000
 
 ## Publishing
 
-Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages.
+Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages and to Cloudflare Pages. Since 16 November 2026 the address points to Cloudflare (see SKILLS.md, "Cloudflare Pages").
 
 The site's address is set by `SITE_URL` in the workflow and by `src/static/CNAME`. Changes are made on a branch and published by merging a pull request into `main`.
 
@@ -85,7 +85,7 @@ Photos are linked from Wikimedia Commons in `src/photos.py`. The gallery's pictu
 ## Credits for artwork
 
 - **Dragon of the flag** (castle flag, and the stand-in sky dragon): vector artwork from the [flag-icons](https://github.com/lipis/flag-icons) project, MIT licence, copyright (c) 2013 Panayiotis Lipiridis.
-- **Lifelike dragon** (`src/static/draig.glb`): the site's own, built from nothing in code by `tools/dragon/make_dragon.py` (Blender) from a picture Ifan gave of the dragon he wanted, with scale and wing-skin pictures drawn by `tools/dragon/textures.py`. Nothing in it is borrowed. The red and white dragon pictures (`dragon-red.webp`, `dragon-white.webp`) are renders of it.
+- **Lifelike dragon** (`src/static/draig.glb`): the site's own, built from nothing in code by `tools/dragon/make_dragon.py` (Blender) from a picture Ifan gave of the dragon wanted, with scale and wing-skin pictures drawn by `tools/dragon/textures.py`. Nothing in it is borrowed. The red and white dragon pictures (`dragon-red.webp`, `dragon-white.webp`) are renders of it.
 - **People in the 3D courts** (`src/static/court/folk/people.glb`): bodies, skin textures, eyes, eyebrows, eyelashes, beards and hair from [MakeHuman](http://www.makehumancommunity.org) (base mesh, targets and proxies; MakeHuman shares all its core assets under CC0, see [its licence page](https://static.makehumancommunity.org/about/license.html), though the old file headers in the npm copy still name the AGPL), read from the `makehuman-data` npm package; the clothes, skeleton and movements are made in `tools/folk/make_people.py`. Animals (`animals.glb`) are made from scratch in `tools/folk/make_animals.py`.
 - **Buildings in the 3D courts** (`src/static/court/tex/stone*`, `daub*`, `lime*`, `thatch*`, `slate*`, `oak*`, `boards*`, `bark*`): photographed materials "Stone Wall", "White Plaster 02", "Thatch Roof Angled", "Roof Slates 02", "Rough Wood", "Old Planks 02", "Bark Brown 01" (the palisade logs) and "White Plaster Rough 01" (limewash, laid over "Stone Wall") from [Poly Haven](https://polyhaven.com), CC0; recoloured and resized by `tools/fetch_court_textures.py`.
 - **Soft shadows in the 3D courts**: [N8AO](https://github.com/N8python/n8ao) by N8python, CC0 (`tools/vendor/n8ao`).
