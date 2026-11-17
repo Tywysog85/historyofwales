@@ -280,16 +280,15 @@ PICS = {
 # Otherwise the picture is a stand-in that suits the battle's time, never the age's own picture (Ifan, 17 Nov 2026: a canal boat
 # stood behind Rorke's Drift): the chronicle that records it, the seal of the prince who fought it, or the memorial to those who fell.
 STAND_IN = [  # (fought before this year, picture code)
-    (410, None),  # Rome's wars: the age picture, Caerleon, is the legion's own fortress
+    (410, "g:place-caerleon"),  # Rome's wars: Caerleon, the legion's own fortress
     (955, "c:Catgualart fili' catguolaum obiit.png"),  # the Welsh Annals
     (1100, "c:Chronical of the Princes (f.260).jpg"),  # Brut y Tywysogion, Peniarth 20
     (1283, "c:Jesus-College-MS-111 00115 58r (cropped) Brut y Tywysogion.jpg"),  # the Brut in the Red Book of Hergest
     (1400, "c:Longbowmen.jpg"),
     (1416, "c:Seal impression - Owain Glyndŵr Great Seal (Horseback).jpg"),
     (1485, "c:Longbowmen.jpg"),
-    (1642, None),
-    (1652, "silver"),  # the civil wars: a shilling of the King's mint at Aberystwyth
-    (1914, None),
+    (1652, "silver"),  # Tudors, Stuarts and the civil wars: a shilling of the King's mint at Aberystwyth
+    (1914, "c:" + _RWF[0]),  # wars abroad: the colour of the Royal Welch Fusiliers (most have their own picture in PICS)
     (2100, "c:Welsh National War Memorial, May 2023.jpg"),
 ]
 STAND_IN_CREDITS = {
@@ -320,6 +319,8 @@ def stand_in(b):
                 import silver
                 PX.EXTRA.setdefault(silver.TOP, silver.TOP_CREDIT)
                 return "c:" + silver.TOP
+            if ref == "c:" + _RWF[0]:
+                PX.EXTRA.setdefault(_RWF[0], _RWF[1:6])
             if ref and ref[2:] in STAND_IN_CREDITS:
                 PX.EXTRA.setdefault(ref[2:], STAND_IN_CREDITS[ref[2:]])
             return ref
