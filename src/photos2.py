@@ -149,7 +149,7 @@ PERSON_PHOTOS_MORE = {
  'bonnie-tyler': ('Bonnie_Tyler_in_Moscow,_6_May_1997_(cropped2).jpg', 'Bonnie Tyler', 'Bonnie Tyler', 'Nadir Chanyshev, CC BY-SA 3.0'),
  'ian-woosnam': ('Ian_Woosnam_at_Royal_Troon_cropped.jpg', 'Ian Woosnam', 'Ian Woosnam', 'Steven Withers, CC BY 2.0'),
  'neville-southall': ('Neville Southall.jpg', 'Neville Southall', 'Neville Southall', 'Toffee TV, CC BY 3.0'),
- 'ian-rush': ('Ian Rush, Wales Team, 1988 (1).jpg', 'Ian Rush with the Wales team, 1988', 'Ian Rush gyda thîm Cymru, 1988', 'Rob Croes for Anefo, CC BY 4.0'),
+ 'ian-rush': ('Ian Rush, Wales Team, 1988 (1).jpg', 'Ian Rush in 1988, when he was playing for Wales', 'Ian Rush yn 1988, pan oedd yn chwarae i Gymru', 'Rob Croes for Anefo, CC BY 4.0'),
  'bryn-terfel': ('Bryn_Terfel_in_Stockholm_2013-22.jpg', 'Sir Bryn Terfel', 'Syr Bryn Terfel', 'Frankie Fouganthin, CC BY-SA 4.0'),
  'colin-jackson': ('Athletissima_2012_-_Colin_Jackson.jpg', 'Colin Jackson', 'Colin Jackson', 'Ludovic Péron, CC BY-SA 3.0'),
  'rhodri-morgan': ('Rhodri_Morgan_(53965394061)_(cropped).jpg', 'Rhodri Morgan', 'Rhodri Morgan', 'Senedd Cymru / Welsh Parliament, CC BY 2.0'),
