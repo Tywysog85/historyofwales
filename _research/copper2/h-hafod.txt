@@ -1,0 +1,136 @@
+=== PAGE: https://coflein.gov.uk/en/site/33760
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Talachddu Copper Mine
+Details
+Images
+Related Sites
+Related Archives
+Title Talachddu Copper Mine
+NPRN 33760
+Map Reference SO03SE
+Grid Reference SO0850034200
+Unitary (Local) Authority Powys
+Old County Brecknockshire
+Type Of Site COPPER MINE
+Period Unknown
+Loading Map
+Description Red sandstone shaft; dumps, 17th or 18th century.
+
+=== PAGE: https://coflein.gov.uk/en/site/405898
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+National Waterfront Museum, Swansea
+Details
+Images
+Related Sites
+Related Archives
+Title National Waterfront Museum, Swansea
+NPRN 405898
+Map Reference SS69SE
+Grid Reference SS6586092640
+Unitary (Local) Authority Swansea
+Old County Glamorgan
+Type Of Site MUSEUM
+Period Modern, 21st Century
+Loading Map
+Description 'The National Waterfront Museum is housed in a magnificent building that elegantly combines old and new architecture. There are three elements to the building: a former dockside warehouse, originally built in 1901 [nprn 183], a suite of new exhibition galleries, a little to the north of the warehouse, facing Oystermouth Road, and a central foyer that connects the two main buildings. The latter two structures were designed by Wilkinson Eyre Architects and built between 2002 and 2004.'
+Source: National Museum of Wales website, 06 March 2007.
+RCAHMW, 06 March 2007.
+
+=== PAGE: https://coflein.gov.uk/en/site/183
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Coast Lines Warehouse;Swansea Industrial and Maritime Museum;National Waterfront Museum, Swansea
+Details
+Images
+Related Sites
+Related Archives
+Title Coast Lines Warehouse;Swansea Industrial and Maritime Museum;National Waterfront Museum, Swansea
+NPRN 183
+Map Reference SS69SE
+Grid Reference SS6588892622
+Unitary (Local) Authority Swansea
+Old County Glamorgan
+Type Of Site WAREHOUSE
+Period 20th Century, Modern, Post Medieval
+Loading Map
+Description The former Coast Lines warehouse stands on the north quayside of South Dock (NPRN 300028); erected in 1901, it is a long two-storey red-brick building under pitched slate roofs. The interior retains its open-boarded roof with lightweight metal trusses and the main floor is of fireproof construction with cross-girders on central lattice stanchions, with shallow segmental plates between. Latterly the home of Swansea's Maritime and Industrial Museum, it has been refurbished as part of the National Waterfront Museum (NPRN 405898).
+B.A.Malaws, RCAHMW, 29 November 2010.
+
+=== PAGE: https://wilkinsoneyre.com/projects/national-waterfront-museum-swansea
+National Waterfront Museum Swansea | WilkinsonEyre
+5
+}"
+@close-menu="menuOpen = false"
+@scroll.window="scrolled = window.pageYOffset > 5"
+x-cloak
+>
+checkHash());
+document.addEventListener('livewire:navigated', () => {
+setTimeout(() => checkHash(), 100);
+});
+window.addEventListener('popstate', () => {
+setTimeout(() => checkHash(), 100);
+});
+"
+class="fixed right-[15px] top-[30px] z-20 flex gap-2.5 lg:right-[30px] lg:top-[40px]"
+>
+中文
+{ $refs.searchInput.focus() });
+"
+>
+National Waterfront Museum Swansea
+ul]:bullet-list hover:[&>p>a]:text-vitality-green">
+The National Waterfront Museum at Swansea tells the story of industry and innovation in Wales, now and over the last 300 years.
+Location
+Swansea, United Kingdom
+Year
+2005
+Experience
+Cultural
+Awards
+RIBA Award 2006
+Regeneration Award; Best Design-Led Regeneration Project 2006
+Civic Trust Award 2006
+ul]:bullet-list hover:[&>p>a]:text-vitality-green">
+Forming a focus for the regeneration of Swansea's Maritime Quarter , this scheme includes the renovation of an existing Grade II listed warehouse building and the creation of new galleries to house objects telling the story of Wales' industrial and maritime past. There is a powerful narrative to the design, which is inspired by the unique history and context of the site.
+ul]:bullet-list hover:[&>p>a]:text-vitality-green">
+The curves of old railway tracks running across the site offered a strong sense of movement, and their lines have informed the plan of the new building and landscaping. The new gallery spaces have clear connections to the refurbished museum space, enabling the scheme to be viewed as a single entity. However, they have a strong identity of their own, with the striking use of Welsh slate in a series of overlapping wall planes.
+Related
+Science Museum
+WilkinsonEyre’s long association with the UK’S Science Museum began with the Challenge of Materials Gallery in 1997, dedicated to the diversity of materials and their uses.
+Mary Rose Museum
+WilkinsonEyre was commissioned to design a museum to permanently house and display the wreck of Henry VIII’s favourite warship to the public.
+Wellcome Collection
+Wellcome Trust launched Wellcome Collection in 2007, based in the Trust’s former 1930s headquarters in central London, providing a forum for the public to explore the connections between medicine, life and art.
