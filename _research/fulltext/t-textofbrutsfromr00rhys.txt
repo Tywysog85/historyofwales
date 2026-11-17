@@ -1,0 +1,3 @@
+=== RAW: https://archive.org/download/textofbrutsfromr00rhys/textofbrutsfromr00rhys_djvu.txt FAILED <urlopen error _ssl.c:1063: The handshake operation timed out>
+
+=== RAW: https://archive.org/metadata/textofbrutsfromr00rhys/files saved
