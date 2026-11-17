@@ -1,0 +1,558 @@
+=== SOURCE: https://www.historyofparliamentonline.org/volume/1509-1558/constituencies/brecon-boroughs FAILED HTTP Error 401: Unauthorized
+
+=== SOURCE: https://archive.org/details/welshcastlesguid0000pett
+TITLE: Welsh castles : a guide by counties : Pettifer, Adrian, 1959- : Free Download, Borrow, and Streaming : Internet Archive
+Welsh castles : a guide by counties
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Welsh castles : a guide by counties
+by
+Pettifer, Adrian, 1959-
+Publication date
+2000
+Topics
+Castles -- Wales -- Guidebooks , Châteaux -- Pays de Galles -- Guides , Castles , Kastelen , Châteaux -- Grande-Bretagne -- Pays-de-Galles -- Guides , Châteaux forts -- Grande-Bretagne -- Pays de Galles (GB) -- Moyen âge -- Guides , Wales -- Guidebooks , Pays de Galles -- Guides , Wales , Chateaux -- Pays de Galles -- Guides , Chateaux -- Grande-Bretagne -- Pays-de-Galles -- Guides , Chateaux forts -- Grande-Bretagne -- Pays de Galles (GB) -- Moyen age -- Guides
+Publisher
+Woodbridge [England] ; Rochester, NY : Boydell Press
+Collection
+internetarchivebooks ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+532.6M
+xxiii, 212 pages, 16 pages of plates : 24 cm
+"This book provides a brief account of every surviving Welsh castle. It ranges in time from the impressive earthworks raised by the first Norman invaders to the castle-palaces of the later middle ages." "Entries are grouped in county order. An introduction provides the historical context and there is a detailed glossary."--Jacket
+Includes bibliographical references (pages 203-204) and index
+Notes
+Inherent obscured text on front cover due to sticker
+Access-restricted-item
+true
+Addeddate
+2020-01-08 23:55:00
+Boxid
+IA1757616
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+printdisabled
+External-identifier
+urn:oclc:record:1151789028
+urn:lcp:welshcastlesguid0000pett:epub:02ebc639-39e0-4218-92e1-6d086225f047
+urn:lcp:welshcastlesguid0000pett:lcpdf:7fbd1e2e-9386-4244-8b38-d82ba8dd47b1
+Foldoutcount
+0
+Identifier
+welshcastlesguid0000pett
+Identifier-ark
+ark:/13960/t5kb1dv7t
+Invoice
+1652
+Isbn
+0851157785
+9780851157788
+Lccn
+00026130
+Noindex
+true
+Ocr
+tesseract 4.1.1
+Ocr_converted
+abbyy-to-hocr 1.1.4
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_module_version
+0.0.12
+Ocr_parameters
+-l eng
+Old_pallet
+IA17342
+Openlibrary_edition
+OL6780351M
+Openlibrary_work
+OL2932068W
+Page_number_confidence
+92
+Page_number_module_version
+1.0.5
+Pages
+250
+Ppi
+300
+Republisher_date
+20200107132600
+Republisher_operator
+associate-maryrose-estose@archive.org
+Republisher_time
+353
+Scandate
+20200103145052
+Scanner
+station15.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780851157788
+Source
+removedNEL
+Tts_version
+3.2-rc-2-g0d7c1ed
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+60
+Views
+2
+Favorites
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station15.cebu
+on January 3, 2020
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/encyclopediaofbr0000chri
+TITLE: Encyclopedia of British Railway Companies : Christopher Awdry : Free Download, Borrow, and Streaming : Internet Archive
+Encyclopedia of British Railway Companies
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Encyclopedia of British Railway Companies
+by
+Christopher Awdry
+Publication date
+1990
+Publisher
+Guild Publishing
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+928.2M
+Notes
+Cut-off text on pages 246-279 due text runs into the gutter.
+Access-restricted-item
+true
+Addeddate
+2022-07-06 11:01:08
+Autocrop_version
+0.0.14_books-20220331-0.2
+Bookplateleaf
+0004
+Boxid
+IA40592303
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+printdisabled
+External-identifier
+urn:lcp:encyclopediaofbr0000chri:lcpdf:96a9b7e8-e5e3-4a2b-b703-da43473b9da2
+urn:lcp:encyclopediaofbr0000chri:epub:08dd0a9f-120e-465e-ab94-7615918a720a
+Foldoutcount
+0
+Identifier
+encyclopediaofbr0000chri
+Identifier-ark
+ark:/13960/s2w3w91q4zw
+Invoice
+1652
+Ocr
+tesseract 5.1.0-1-ge935
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.7143
+Ocr_module_version
+0.0.16
+Ocr_parameters
+-l eng
+Old_pallet
+IA-NS-2000655
+Openlibrary_edition
+OL58824224M
+Openlibrary_work
+OL43191848W
+Page_number_confidence
+95
+Page_number_module_version
+1.0.5
+Pages
+298
+Pdf_module_version
+0.0.18
+Ppi
+360
+Rcs_key
+24143
+Republisher_date
+20220706152117
+Republisher_operator
+associate-chaime-cadilig@archive.org;associate-ritzell-pardillo@archive.org
+Republisher_time
+614
+Scandate
+20220701145506
+Scanner
+station28.cebu.archive.org
+Scanningcenter
+cebu
+Sent_to_scribe
+station28.cebu.archive.org
+Tts_version
+5.2-initial-90-g3e70aadf
+Show More
+Show Less
+plus-circle Add Review
+comment
+Reviews
+305
+Previews
+9
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station28.cebu
+on July 1, 2022
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/statutesunitedk35britgoog/page/458/mode/2up?q=coventry
+TITLE: The statutes of the United Kingdom of Great Britain and Ireland [1807-1868/69] : Great Britain : Free Download, Borrow, and Streaming : Internet Archive
+The statutes of the United Kingdom of Great Britain and Ireland [1807-1868/69]
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The statutes of the United Kingdom of Great Britain and Ireland [1807-1868/69]
+by
+Great Britain
+Publication date
+1807
+Topics
+Great Britain , Great Britain
+Publisher
+London, His Majesty's statute and law printers
+Collection
+americana
+Book from the collections of
+unknown library
+Language
+English
+Item Size
+361.4M
+Book digitized by Google and uploaded to the Internet Archive by user tpb.
+63 volumes 22 cm
+1830-55, printed by His Majesty's printers; 1856-69, by G.E. Eyre and W. Spottiswoode, printers to the Queen
+Continues, with volume numbering 47-109 on binder's title, The statutes at large from Magna charta ... by Danby Pickering
+Vols. 98-109 edited by G.K. Rickards
+Notes
+Publisher varies: 1830-1855, printed by His Majesty's printers; 1856-1869, by G.E. Eyre and W. Spottiswoode, printers to the Queen.
+Addeddate
+2009-05-17 21:19:01
+Associated-names
+Rickards, George K. (George Kettilby), Sir, 1812-1889, editor
+Copyright-region
+US
+Foldoutcount
+0
+Identifier
+statutesunitedk35britgoog
+Identifier-ark
+ark:/13960/t1rf64p27
+Lccn
+44039730
+Ocr
+ABBYY FineReader 8.0
+Ocr_converted
+abbyy-to-hocr 1.1.11
+Ocr_module_version
+0.0.14
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pages
+579
+Pdf_degraded
+invalid-jp2-headers
+Pdf_module_version
+0.0.25
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+600
+Scanner
+google
+Source
+http://books.google.com/books?id=ta8uAAAAIAAJ&oe=UTF-8
+Worldcat (source edition)
+4814919
+Year
+1835
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+1,508
+Views
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+PDF WITH TEXT download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 23 Files
+download 9 Original
+SHOW ALL
+IN COLLECTIONS
+Uploaded by
+Unknown
+on May 17, 2009
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://www.legislation.gov.uk/ukpga/Geo5/11-12/55/enacted
+TITLE: Railways Act 1921
+Railways Act 1921
+Skip to main content
+Skip to navigation
+legislation.gov.uk
+https://www.nationalarchives.gov.uk Cymraeg
+Home
+Explore our collections
+Research tools
+Help and guidance
+What's new
+About us
+Search Legislation
+Railways Act 1921
+You are here:
+UK Public General Acts
+1921 c. 55
+Whole
+Act
+Table of Contents
+Content
+More Resources
+Previous
+Next
+Plain View
+Print Options
+What Version
+Latest available (Revised)
+Original (As enacted)
+Opening Options
+Open whole Act
+Open Act without Schedules
+Open Schedules only
+More Resources
+Original: King's Printer Version
+View more
+Status:
+This is the original version (as it was originally enacted).
+Railways Act 1921
+1921 CHAPTER 55
+An Act to provide for the reorganisation and further regulation of Railways and the discharge of liabilities arising in connection with the possession of Railways, and otherwise to amend the Law relating to Railways, and to extend the duration of the Rates Advisory Committee.
+[19th August 1921.]
+Be it enacted by the King's most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:—
+PART I Reorganisation of Railway System.
+1 Grouping of railways.
+(1) With a view to the reorganisation and more efficient and economical working of the railway system of Great Britain railways shall be formed into groups in accordance with the provisions of this Act, and the principal railway companies in each group shall be amalgamated, and other companies absorbed in manner provided by this Act.
+(2) The groups to be formed shall be those specified in the first column of the First Schedule to this Act, and as respects the several groups the railway companies to be amalgamated (in this Act referred to as " constituent companies") shall be those set out in relation to each group in the second column of that schedule, and the companies to be absorbed (in this Act referred to as " subsidiary companies ") shall be those set out in relation to each group in the third column of that schedule, and the companies constituted by such amalgamation are in this Act referred to as amalgamated companies :
+2 Preparation and settlement of amalgamation schemes.
+(1) The constituent companies in any group may on or before the first day of January, nineteen hundred and twenty-three, submit to the Minister of Transport (hereinafter referred to as " the Minister ") an amalgamation scheme framed in accordance with the provisions of this Act which has been agreed to by all those companies.
+(2) The Minister shall refer to the amalgamation tribunal hereinafter constituted any scheme so submitted to him, and the tribunal, unless it appears to them that the scheme does not conform with the requirements of this Act or that the provisions of this Act relating to the procedure preliminary to the submission of an agreed scheme have not been complied with, shall confirm the scheme.
+(3) If the constituent companies in any group fail to submit an agreed amalgamation scheme framed in accordance with the provisions of this Act on or before the said date, a scheme for the amalgamation of the constituent companies in that group shall be prepared and settled in accordance with this Act by the amalgamation tribunal.
+3 Provisions to be contained in amalgamation schemes.
+(1) An amalgamation scheme under this Act—
+(a) shall provide for the incorporation of the amalgamated company under an appropriate name, with power to hold land for the purposes of the company, and make such provisions as appear necessary or expedient with regard to the share and loan capital of the amalgamated company and the vesting of the property, rights, powers, duties, and liabilities, whether statutory or otherwise, of the constituent companies ; and
+(b) shall provide generally as to the terms and conditions of amalgamation and for the winding-up of the constituent companies, including the allocation to holders of securities of the constituent companies in substitution therefor and in satisfaction of all claims arising thereunder, of such securities of the amalgamated company, and of such amounts, as may be specified in the scheme; and
+(c) shall incorporate Part V. of the [26 & 27 Vict. c. 92.] Railways Clauses Act, 1863, subject to the provisions of this Act; and may incorporate with or without modification any of the provisions of the [8 & 9 Vict. c. 16.] Companies Clauses Consolidation Act, 1845, and the Acts amending that Act, and such modifications may provide that any committees appointed under section ninety-five of the Companies Clauses Consolidation Act, 1845, may comprise persons who, though not directors of the company, are proprietors and possess such other qualifications (if any) as may be provided by the scheme; and
+(d) shall give effect to the provisions contained in the Second Schedule to this Act with respect to the direction of the amalgamated company, and may, with the consent of the
+
+=== SOURCE: https://www.cpat.org.uk/educate/guides/brecgaer/brecgaer.htm FAILED HTTP Error 410: Gone
+
+=== SOURCE: https://www.bbc.co.uk/news/uk-wales-mid-wales-18721033
+TITLE: Christ College Brecon in £5m anniversary investment boost - BBC News
+Image caption, An architect's impression of the planned memorial hall at Christ College, Brecon
+One of Wales' oldest schools is embarking on an investment programme worth about £5m to mark its 475th anniversary in 2016.
+Among the major plans for Christ College, Brecon, which educates children from aged 11, is the creation of a junior school.
+It would also like to build a community hall, an indoor tennis academy and renovate its historic chapel.
+It comes as another independent school is facing money problems.
+Last week, the latest reported accounts published by the Charity Commission showed that Llandovery College in Carmarthenshire had debts of more than £2m.
+Parents of pupils have since backed a rescue plan to overcome the issue which threatens its future.
+Among the plans for Christ College is a £2m memorial hall, which could be used for school events, performances and conferences, and would be available for the wider community to use.
+At the same time, Christ College has announced that planning is under way to establish a junior school.
+Head of Christ College Emma Taylor said: "For many years Christ College has considered opening a junior school, or junior section.
+"Earlier this year the school commissioned some market research into the feasibility of extending our teaching range below the age of 11, and the feedback from this research, as well as the changing nature and shape of the school over time, has encouraged us to make a decision in principle to go ahead and develop plans for teaching junior forms."
+Anne Boleyn
+About the anniversary, she added: "With our 475th anniversary on the horizon, we have given a huge amount of thought to what we want our school to represent for future generations, and are proud and excited to announce this ambitious scheme to put in place a number of major developments over the next five years."
+Christ College said it had submitted plans for the memorial hall with Brecon Beacons National Park.
+The school has launched a 475th Anniversary Campaign to help fund the various schemes.
+Christ College was founded by a royal charter from King Henry VIII in 1541.
+It is on the site of a Dominican friary dissolved by the king after the pope refused to annul his marriage to Catherine of Aragon so he would be free to marry Anne Boleyn.
+More on this story
+Parents back college rescue plan
+Published
+2 July 2012
+Related internet links
+Christ College Brecon
+The BBC is not responsible for the content of external sites.
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://lux.collections.yale.edu/view/place/ad634053-760a-4c09-b4e8-be1cff88195e
+https://history.powys.org.uk/school1/brecon/stations.shtml
+https://www.neighbourhood.statistics.gov.uk/dissemination/viewFullDataset.do?instanceSelection=03070&productId=779&$ph=60_61&datasetInstanceId=3070&startColumn=1&numberOfColumns=8&containerAreaId=790565
+https://www.army.mod.uk/brigade_of_gurkhas/brigade_units/gurkha_demonstration_companies/brecon/
+https://www.army.mod.uk/5div/organisation/160_wales_brigade/
+https://www.tate.org.uk/art/artworks/turner-brecon-bridge-tw0616
+https://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11121126&c=brecon+community&d=16&e=62&g=6491238&i=1001x1003x1032x1004&m=0&r=1&s=1447518271693&enc=1
+https://web.archive.org/web/20041118175217/http://www.army.mod.uk/brigade_of_gurkhas/brigade_units/gurkha_demonstration_companies/brecon/
+https://web.archive.org/web/20100126015030/http://www.brecontown.co.uk/intro.htm
+https://www.brecon-radnor.co.uk/article.cfm?id=107519&headline=First+mixed-race+mayor+elected+by+Brecon+Town+Council&sectionIs=news&searchyear=2018
+https://www.gatehouse-gazetteer.info/Welshsites/23.html
+https://brecontowncouncil.org.uk/
+https://web.archive.org/web/20151117040518/http://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11121126&c=brecon+community&d=16&e=62&g=6491238&i=1001x1003x1032x1004&m=0&r=1&s=1447518271693&enc=1
+https://web.archive.org/web/20110613032101/http://www.neighbourhood.statistics.gov.uk/dissemination/viewFullDataset.do?instanceSelection=03070&productId=779&$ph=60_61&datasetInstanceId=3070&startColumn=1&numberOfColumns=8&containerAreaId=790565
+https://www.earlybritishkingdoms.com/bios/brychbbg.html
+https://historypoints.org/index.php?page=geralds-journey-through-wales-in-1188
+https://www.crockford.org.uk/places/27973/swansea-and-brecon
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=6945
+https://www.monmouthshire.gov.uk/wp-content/uploads/2014/02/FR20_Implementation_-_Wales_Summary1.pdf
+https://www.breconbeacons.org/discover/getting-here
+https://www.theatrestrust.org.uk/resources/theatres/show/1299-theatr-brycheiniog
+https://eisteddfod.wales/about-us/past-locations
+https://www.welshnot.com/the-bells-of-rhymney/
+https://www.musicatoxford.com/brecon-baroque-festival/
+https://openlibrary.org/books/OL11956311M
+https://web.archive.org/web/20190327090454/https://eisteddfod.wales/about-us/past-locations
+https://www.collinsdictionary.com/dictionary/english/Brecon
+https://www.stmarysbrecon.org.uk/bellringing
+https://www.stmarysbrecon.org.uk/history
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=7015
+https://www.brh.org.uk/site/pamphleteer/voyage-of-despair/
+https://brecontowncouncil.org.uk/wp-content/uploads/2020/10/DRAFT-Council-Minutes-28-September-2020.pdf
+https://www.brecon-radnor.co.uk/news/controversial-plaque-commemorating-brecons-links-to-slave-trader-is-removed-ahead-of-review-82586
+https://www.herefordtimes.com/news/18512165.slave-traders-town-centre-plaque-stripped-wall-brecon/
+https://visionofbritain.org.uk/unit/10009352#tab02
+https://www.nli.org.il/en/authorities/987007552820405171
+https://web.archive.org/web/20140421051041/http://www.monmouthshire.gov.uk/wp-content/uploads/2014/02/FR20_Implementation_-_Wales_Summary1.pdf
+https://streetmap.co.uk/grid/304500_228500_120
+https://www.stmichaelsrcbrecon.org.uk/history-2/history-of-st-michaels-church/
+https://bustimes.org/services/40b-brecon-brecon
+https://www.railwaysarchive.co.uk/docsummary.php?docID=13
