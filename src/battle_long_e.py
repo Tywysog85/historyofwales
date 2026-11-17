@@ -1,15 +1,12 @@
 """Battle write-ups, batch 5 (17 November 2026): Cadwallon's last battle (Heavenfield, 634), Buttington (893), Rhys ap
 Tewdwr's last battle (Brecon, 1093) and Shrewsbury (1403). See src/battle_long.py for the format.
 
-All rest on the Wikipedia articles named in CITES, which quote Bede, the Welsh Annals, the Anglo-Saxon Chronicle and Brut y
-Tywysogion. Bede's hostile words on Cadwallon are left out (EDITORIAL.md: positive passages only). The Brecon roll of
+All rest on the primary texts and histories named in CITES: Bede, the Welsh Annals, the Anglo-Saxon Chronicle, Brut y
+Tywysogion, J. E. Lloyd (1911), J. H. Wylie (1884), Coflein and the Dictionary of Welsh Biography. Bede's hostile words on Cadwallon are left out (EDITORIAL.md: positive passages only). The Brecon roll of
 Bernard's twelve knights is a later Brecon pedigree and is not used.
 """
 
 
-def _wiki(t, note_en, note_cy, slug):
-    return dict(short=("Wikipedia", "Wikipedia"), t=t, by=("Wikipedia", "Wikipedia"), note=(note_en, note_cy),
-                url="https://en.wikipedia.org/wiki/" + slug, lang="en")
 
 
 LONG = {}

@@ -2,7 +2,9 @@
 that had no full page anywhere on the site. See src/battle_long.py for the format.
 
 Painscastle quotes Brut y Tywysogion in John Williams ab Ithel's translation (1860) and J. E. Lloyd (1911); Maes Moydog
-quotes Nicholas Trevet as given in Wikipedia; Agincourt quotes Shakespeare's Henry V. Bede's hostile lines on Cadwallon
+quotes Nicholas Trevet in J. E. Morris's translation (1901), with Coflein and the Dictionary of Welsh Biography; Agincourt
+rests on Wylie and Waugh's Reign of Henry the Fifth (1919) and the Dictionary of Welsh Biography, and quotes Shakespeare's
+Henry V. Bede's hostile lines on Cadwallon
 are left out (EDITORIAL.md: positive passages only).
 """
 from battle_long_a import BRUT, WARNER, COFLEIN_BATTLES, BRUT_URL, LLOYD2_URL, _book

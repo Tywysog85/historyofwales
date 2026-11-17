@@ -3,8 +3,9 @@ Bryn Glas and Pwll Melyn. See src/battle_long.py for the format.
 
 Every quotation was read in the named translation before it went in: Brut y Tywysogion in John Williams ab Ithel's
 translation (Rolls Series, 1860), Gerald of Wales in Sir Richard Colt Hoare's translation (Everyman, 1908), the Life of
-Gruffudd ap Cynan in Arthur Jones's translation (1910), Adam of Usk in E. Maunde Thompson's translation (1904) and
-J. E. Lloyd's History of Wales (1911). The longbow at Crug Mawr is told as what some writers hold, because no chronicle
+Gruffudd ap Cynan in Arthur Jones's translation (1910), Adam of Usk in E. Maunde Thompson's translation (1904),
+J. E. Lloyd's History of Wales (1911), J. E. Morris's Welsh Wars of Edward I (1901), J. H. Wylie's Henry the Fourth (1884–1894),
+Coflein and the Dictionary of Welsh Biography. The longbow at Crug Mawr is told as what some writers hold, because no chronicle
 of 1136 names the weapons (Ifan asked for the Welsh longbowmen; EDITORIAL.md: proud and true).
 """
 from refs import P, B, W
@@ -19,9 +20,6 @@ def fig(f, by, lic, en, cy, w, h):
     return (f, by, lic[0], lic[1], en, cy, w, h)
 
 
-def _wiki(t, note_en, note_cy, slug):
-    return dict(short=("Wikipedia", "Wikipedia"), t=t, by=("Wikipedia", "Wikipedia"), note=(note_en, note_cy),
-                url="https://en.wikipedia.org/wiki/" + slug, lang="en")
 
 
 def _book(short, t, by_en, by_cy, note_en, note_cy, url):

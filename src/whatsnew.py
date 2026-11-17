@@ -11,7 +11,7 @@ NEWS = [
     ("2026-11-17", "Four more battles, from Heavenfield to Shrewsbury", "Pedair brwydr arall, o Gantscaul i Amwythig",
      "Four more battles now have the full story: Cadwallon’s last battle by the Roman Wall, which the Welsh Annals call Cantscaul; Buttington, where the Welsh and English starved out a Viking army; Rhys ap Tewdwr’s last battle at Brecon; and Shrewsbury, where Owain Glyndŵr’s ally Harry Hotspur fell.",
      "Mae’r hanes llawn gan bedair brwydr arall bellach: brwydr olaf Cadwallon wrth Fur Rhufain, a eilw Annales Cambriae yn Gantscaul; Tal-y-bont, lle newynodd y Cymry a’r Saeson fyddin o Lychlynwyr; brwydr olaf Rhys ap Tewdwr yn Aberhonddu; ac Amwythig, lle syrthiodd Harri Hotspur, cynghreiriad Owain Glyndŵr.",
-     "battle-shrewsbury.html"),
+     "battle-shrewsbury-1403.html"),
     ("2026-11-17", "Two Civil War battles, in full", "Dwy frwydr o’r Rhyfel Cartref, yn llawn",
      "Two battles of the Civil War in Wales now have the full story: Montgomery, where eight thousand men fought below the castle in 1644, and Y Dalar Hir on the shore of the Menai, where Sir John Owen of Clenennau made the last stand for the king in Gwynedd.",
      "Mae’r hanes llawn gan ddwy frwydr o’r Rhyfel Cartref yng Nghymru bellach: Trefaldwyn, lle ymladdodd wyth mil o wŷr islaw’r castell yn 1644, a’r Dalar Hir ar lan y Fenai, lle safodd Syr John Owen o Glenennau dros y brenin am y tro olaf yng Ngwynedd.",
