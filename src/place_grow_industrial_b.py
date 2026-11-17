@@ -1,0 +1,202 @@
+"""More text for the place pages of the Industrial Age, second part (3-minute pages, Ifan, 17 November 2026: "places").
+GROW[place id] = the new text, added after the text in src/place_long*.py. Loaded by src/place_long.py."""
+from person_long_common import wp
+
+CITES = {}
+GROW = {}
+
+CITES["pg-westgatehotel-wiki"] = wp("Westgate Hotel", "Westgate_Hotel",
+    "The Westgate Hotel, Newport, a Grade II listed building; the site was reclaimed after the town’s west gate was demolished, and a hotel was built there in 1779 on the site of a 15th-century house; substantially rebuilt in 1884 to the design of the local architect E. A. Lansdowne, in the French Renaissance style, keeping the original entrance pillars; the three statues in front of the hotel by Christopher Kelly, installed in 1991, are titled ‘Union, Prudence, Energy’; the Manic Street Preachers’ song ‘The View from Stow Hill’ (2014) reflects the rising.",
+    "Gwesty’r Westgate, Casnewydd, adeilad rhestredig Gradd II; adenillwyd y safle wedi dymchwel porth gorllewinol y dref, a chodwyd gwesty yno yn 1779 ar safle tŷ o’r 15fed ganrif; fe’i hailgodwyd i raddau helaeth yn 1884 i gynllun y pensaer lleol E. A. Lansdowne, yn null y Dadeni Ffrengig, gan gadw’r pileri mynediad gwreiddiol; teitl y tri cherflun o flaen y gwesty gan Christopher Kelly, a osodwyd yn 1991, yw ‘Undeb, Pwyll, Egni’ (‘Union, Prudence, Energy’); mae cân y Manic Street Preachers ‘The View from Stow Hill’ (2014) yn adlewyrchu’r gwrthryfel.")
+CITES["pg-newportrising-wiki"] = wp("Newport Rising", "Newport_Rising",
+    "The Newport Rising, Monday 4 November 1839; heavy rain delayed the Chartists, and many spent the night of Sunday 3 November mostly out of doors in the rain; Henry Vincent had been arrested earlier and held in the gaol at Monmouth, and his conviction on 2 August 1839 helped bring about the rising; the leaders were tried and sentenced at the Shire Hall in Monmouth in 1840; Frost, Zephaniah Williams and William Jones were sentenced to death, and the sentences were later commuted to transportation for life.",
+    "Gwrthryfel Casnewydd, dydd Llun 4 Tachwedd 1839; daliodd glaw trwm y Siartwyr yn ôl, a threuliodd llawer noson Sul 3 Tachwedd yn yr awyr agored yn y glaw gan mwyaf; roedd Henry Vincent wedi’i arestio’n gynharach a’i ddal yng ngharchar Trefynwy, a helpodd ei gollfarnu ar 2 Awst 1839 i ysgogi’r gwrthryfel; rhoddwyd yr arweinwyr ar brawf a’u dedfrydu yn Neuadd y Sir, Trefynwy, yn 1840; dedfrydwyd Frost, Zephaniah Williams a William Jones i farwolaeth, a newidiwyd y dedfrydau wedyn yn alltudiaeth am oes.")
+CITES["pg-johnfrost-wiki"] = wp("John Frost (Chartist)", "John_Frost_(Chartist)",
+    "John Frost, born in Newport on 25 May 1784; he returned to Newport in 1806 to start his own tailoring business; elected a delegate to the Chartist Convention in 1838; sentenced after his trial at Monmouth in 1840, the sentence commuted to transportation for life; in Van Diemen’s Land he taught school in various places for almost eight years; a conditional pardon on 27 June 1854, after which he sailed to the United States with his daughter Catherine and lectured there; an unconditional pardon in 1856, and he arrived at Bristol on 12 July 1856; he died at Stapleton, Bristol, on 27 July 1877, aged 93, and was buried at Horfield; his lost grave was found again in the 1980s and a new headstone was unveiled by Neil Kinnock.",
+    "John Frost, a aned yng Nghasnewydd ar 25 Mai 1784; dychwelodd i Gasnewydd yn 1806 i sefydlu ei fusnes teilwra ei hun; fe’i hetholwyd yn gynrychiolydd i Gonfensiwn y Siartwyr yn 1838; fe’i dedfrydwyd wedi ei brawf yn Nhrefynwy yn 1840, a’r ddedfryd wedi’i newid yn alltudiaeth am oes; yn Van Diemen’s Land bu’n cadw ysgol mewn gwahanol leoedd am bron wyth mlynedd; pardwn amodol ar 27 Mehefin 1854, ac wedi hynny hwyliodd i’r Unol Daleithiau gyda’i ferch Catherine a darlithio yno; pardwn diamod yn 1856, a chyrhaeddodd Fryste ar 12 Gorffennaf 1856; bu farw yn Stapleton, Bryste, ar 27 Gorffennaf 1877, yn 93 oed, a’i gladdu yn Horfield; cafwyd hyd i’w fedd coll eto yn y 1980au a dadorchuddiwyd carreg fedd newydd gan Neil Kinnock.")
+
+GROW["westgate"] = dict(en=[
+    "## The inn at the west gate",
+    "The Westgate stands where Newport’s old west gate once stood. A hotel was first built here in 1779, on the site of a house of the 15th century, and in 1884 it was rebuilt in the French Renaissance style to the design of the local architect E. A. Lansdowne, keeping its old entrance pillars.[[cite:pg-westgatehotel-wiki]]",
+    "## A night in the rain",
+    "Heavy rain held the marchers back, and many of them spent the night of Sunday 3 November out of doors. The Chartist Henry Vincent had been convicted on 2 August 1839 and was held in the gaol at Monmouth, and his imprisonment helped to bring about the rising.[[cite:pg-newportrising-wiki]]",
+    "## Trial at Monmouth",
+    "In 1840 Frost, Zephaniah Williams and William Jones were tried at the Shire Hall in Monmouth and sentenced to death, and the sentences were changed to transportation for life.[[cite:pg-newportrising-wiki,pg-johnfrost-wiki]]",
+    "## Frost’s long road home",
+    "John Frost was born on 25 May 1784, set up his own tailoring business in Newport in 1806, and in 1838 was elected a delegate to the Chartist Convention. In Van Diemen’s Land he taught school for almost eight years, and after a conditional pardon in 1854 he sailed to the United States with his daughter Catherine and lectured there.[[cite:pg-johnfrost-wiki]]",
+    "He landed at Bristol on 12 July 1856, and he died at Stapleton, near Bristol, on 27 July 1877, aged 93. His lost grave at Horfield was found again in the 1980s, and Neil Kinnock unveiled a new headstone.[[cite:pg-johnfrost-wiki]]",
+    "## Union, Prudence, Energy",
+    "Christopher Kelly’s three statues in front of the hotel are called Union, Prudence and Energy. In 2014 the Manic Street Preachers remembered the rising in their song The View from Stow Hill.[[cite:pg-westgatehotel-wiki]]",
+], cy=[
+    "## Y dafarn wrth y porth gorllewinol",
+    "Saif y Westgate lle safai hen borth gorllewinol Casnewydd gynt. Codwyd gwesty yma gyntaf yn 1779, ar safle tŷ o’r 15fed ganrif, ac yn 1884 fe’i hailgodwyd yn null y Dadeni Ffrengig i gynllun y pensaer lleol E. A. Lansdowne, gan gadw ei hen bileri mynediad.[[cite:pg-westgatehotel-wiki]]",
+    "## Noson yn y glaw",
+    "Daliodd glaw trwm y gorymdeithwyr yn ôl, a threuliodd llawer ohonynt noson Sul 3 Tachwedd yn yr awyr agored. Roedd y Siartydd Henry Vincent wedi’i gollfarnu ar 2 Awst 1839 a’i ddal yng ngharchar Trefynwy, a helpodd ei garcharu i ysgogi’r gwrthryfel.[[cite:pg-newportrising-wiki]]",
+    "## Prawf yn Nhrefynwy",
+    "Yn 1840 rhoddwyd Frost, Zephaniah Williams a William Jones ar brawf yn Neuadd y Sir, Trefynwy, a’u dedfrydu i farwolaeth, a newidiwyd y dedfrydau’n alltudiaeth am oes.[[cite:pg-newportrising-wiki,pg-johnfrost-wiki]]",
+    "## Ffordd hir Frost adref",
+    "Ganed John Frost ar 25 Mai 1784, sefydlodd ei fusnes teilwra ei hun yng Nghasnewydd yn 1806, ac yn 1838 fe’i hetholwyd yn gynrychiolydd i Gonfensiwn y Siartwyr. Yn Van Diemen’s Land bu’n cadw ysgol am bron wyth mlynedd, ac wedi pardwn amodol yn 1854 hwyliodd i’r Unol Daleithiau gyda’i ferch Catherine a darlithio yno.[[cite:pg-johnfrost-wiki]]",
+    "Glaniodd ym Mryste ar 12 Gorffennaf 1856, a bu farw yn Stapleton, ger Bryste, ar 27 Gorffennaf 1877, yn 93 oed. Cafwyd hyd i’w fedd coll yn Horfield eto yn y 1980au, a dadorchuddiodd Neil Kinnock garreg fedd newydd.[[cite:pg-johnfrost-wiki]]",
+    "## Undeb, Pwyll, Egni",
+    "Enw tri cherflun Christopher Kelly o flaen y gwesty yw Undeb, Pwyll ac Egni. Yn 2014 cofiodd y Manic Street Preachers y gwrthryfel yn eu cân The View from Stow Hill.[[cite:pg-westgatehotel-wiki]]",
+])
+
+CITES["pg-tonypandytown-wiki"] = wp("Tonypandy", "Tonypandy",
+    "Tonypandy, in the Rhondda Fawr valley, in Rhondda Cynon Taf and historic Glamorgan; the name is usually given as ‘fulling mill lea’, and the regional library service says it refers to a fulling mill set up there in 1838; 3,560 people in the 2021 census; Hen Dre’r Gelli, an Iron Age settlement, lies on the slopes of Mynydd y Gelli with several Bronze Age cairns; Ynysygrug, a motte and bailey of about the 12th or early 13th century, mostly destroyed by railway works in the 19th century; the Taff Vale Railway reached Treherbert and Maerdy in 1856, and Tonypandy station is on the Rhondda Line; the Town Hall was built as a theatre in 1892; on 11 June 1936, in the Battle of De Winton Field, between 5,000 and 6,000 anti-fascist demonstrators stopped a British Union of Fascists rally, which ended after thirty minutes; the Athletic Ground (‘the Mid’) hosted the first Wales v England rugby league international on 20 April 1908; Mid Rhondda F.C., formed in 1912, won the Southern League Second Division in 1919–20; its notable people include the Welsh rugby captain Willie Llewellyn, the writer Rhys Davies, the actors Donald and Glyn Houston, the boxer Tommy Farr, ‘the Tonypandy Terror’, who trained there, and Harry Dobson (1907–1938), a miner and International Brigades volunteer killed in the Spanish Civil War; George Thomas, 1st Viscount Tonypandy, was educated at Tonypandy Grammar School.",
+    "Tonypandy, yng nghwm Rhondda Fawr, yn Rhondda Cynon Taf a hen sir Forgannwg; esbonnir yr enw fel arfer fel ‘ton y pandy’, a dywed y gwasanaeth llyfrgell rhanbarthol ei fod yn cyfeirio at bandy a sefydlwyd yno yn 1838; 3,560 o bobl yng nghyfrifiad 2021; mae Hen Dre’r Gelli, anheddiad o Oes yr Haearn, ar lethrau Mynydd y Gelli gyda sawl carnedd o Oes yr Efydd; Ynysygrug, mwnt a beili o tua’r 12fed ganrif neu ddechrau’r 13eg, a ddinistriwyd gan mwyaf gan waith rheilffordd yn y 19eg ganrif; cyrhaeddodd Rheilffordd Dyffryn Taf Dreherbert a’r Maerdy yn 1856, ac mae gorsaf Tonypandy ar Reilffordd y Rhondda; codwyd Neuadd y Dref fel theatr yn 1892; ar 11 Mehefin 1936, ym Mrwydr Cae De Winton, rhwystrodd rhwng 5,000 a 6,000 o wrth-ffasgwyr rali Undeb Ffasgwyr Prydain, a ddaeth i ben wedi deng munud ar hugain; cynhaliodd y Maes Athletau (‘y Mid’) y gêm rygbi’r gynghrair ryngwladol gyntaf rhwng Cymru a Lloegr ar 20 Ebrill 1908; enillodd Mid Rhondda F.C., a ffurfiwyd yn 1912, Ail Adran Cynghrair y De yn 1919–20; ymhlith ei phobl nodedig mae capten rygbi Cymru Willie Llewellyn, yr awdur Rhys Davies, yr actorion Donald a Glyn Houston, y paffiwr Tommy Farr, ‘the Tonypandy Terror’, a hyfforddai yno, a Harry Dobson (1907–1938), glöwr a gwirfoddolwr yn y Brigadau Rhyngwladol a laddwyd yn Rhyfel Cartref Sbaen; addysgwyd George Thomas, Is-iarll cyntaf Tonypandy, yn Ysgol Ramadeg Tonypandy.")
+
+GROW["tonypandy"] = dict(en=[
+    "## The fulling mill",
+    "The name is usually explained as the lea of the fulling mill, a mill where woollen cloth was fulled, and the regional library service says the mill was set up in 1838. Tonypandy lies in the valley of the Rhondda Fawr, in the old county of Glamorgan, and in 2021 it had 3,560 people.[[cite:pg-tonypandytown-wiki]]",
+    "## Before the coal",
+    "On the slopes of Mynydd y Gelli lie Hen Dre’r Gelli, a settlement of the Iron Age, and several cairns of the Bronze Age. Ynysygrug, a motte and bailey of the 12th or early 13th century, stood here too, though most of it was lost to railway works in the 19th century.[[cite:pg-tonypandytown-wiki]]",
+    "## A railway and a theatre",
+    "The Taff Vale Railway reached Treherbert and Maerdy in 1856, and Tonypandy station is on the Rhondda Line today. The Town Hall was built as a theatre in 1892.[[cite:pg-tonypandytown-wiki]]",
+    "## The first rugby league international",
+    "On 20 April 1908 the Athletic Ground, known as the Mid, hosted the first rugby league international between Wales and England. Mid Rhondda F.C. was formed in 1912 and won the Second Division of the Southern League in 1919–20.[[cite:pg-tonypandytown-wiki]]",
+    "## De Winton Field, 1936",
+    "On 11 June 1936 between 5,000 and 6,000 people stood together on De Winton Field and stopped a rally of the British Union of Fascists, which was over within thirty minutes.[[cite:pg-tonypandytown-wiki]]",
+    "## People of Tonypandy",
+    "Among the people of Tonypandy are Willie Llewellyn, who captained Wales at rugby, the writer Rhys Davies, the actors Donald and Glyn Houston and the boxer Tommy Farr, the Tonypandy Terror, who trained here. Harry Dobson, a miner of the town, gave his life with the International Brigades in the Spanish Civil War in 1938, and George Thomas, later Viscount Tonypandy, went to Tonypandy Grammar School.[[cite:pg-tonypandytown-wiki]]",
+], cy=[
+    "## Y pandy",
+    "Esbonnir yr enw fel arfer fel ton y pandy, melin lle pennid brethyn gwlân, a dywed y gwasanaeth llyfrgell rhanbarthol i’r pandy gael ei sefydlu yn 1838. Saif Tonypandy yng nghwm Rhondda Fawr, yn hen sir Forgannwg, ac yn 2021 roedd ganddi 3,560 o bobl.[[cite:pg-tonypandytown-wiki]]",
+    "## Cyn y glo",
+    "Ar lethrau Mynydd y Gelli mae Hen Dre’r Gelli, anheddiad o Oes yr Haearn, a sawl carnedd o Oes yr Efydd. Safai Ynysygrug, mwnt a beili o’r 12fed ganrif neu ddechrau’r 13eg, yma hefyd, er i’r rhan fwyaf ohono gael ei golli i waith rheilffordd yn y 19eg ganrif.[[cite:pg-tonypandytown-wiki]]",
+    "## Rheilffordd a theatr",
+    "Cyrhaeddodd Rheilffordd Dyffryn Taf Dreherbert a’r Maerdy yn 1856, ac mae gorsaf Tonypandy ar Reilffordd y Rhondda heddiw. Codwyd Neuadd y Dref fel theatr yn 1892.[[cite:pg-tonypandytown-wiki]]",
+    "## Y gêm rygbi’r gynghrair ryngwladol gyntaf",
+    "Ar 20 Ebrill 1908 cynhaliodd y Maes Athletau, a elwid y Mid, y gêm rygbi’r gynghrair ryngwladol gyntaf rhwng Cymru a Lloegr. Ffurfiwyd Mid Rhondda F.C. yn 1912 ac enillodd Ail Adran Cynghrair y De yn 1919–20.[[cite:pg-tonypandytown-wiki]]",
+    "## Cae De Winton, 1936",
+    "Ar 11 Mehefin 1936 safodd rhwng 5,000 a 6,000 o bobl gyda’i gilydd ar Gae De Winton a rhwystro rali Undeb Ffasgwyr Prydain, a oedd ar ben o fewn deng munud ar hugain.[[cite:pg-tonypandytown-wiki]]",
+    "## Pobl Tonypandy",
+    "Ymhlith pobl Tonypandy mae Willie Llewellyn, a fu’n gapten ar Gymru ar y maes rygbi, yr awdur Rhys Davies, yr actorion Donald a Glyn Houston a’r paffiwr Tommy Farr, the Tonypandy Terror, a hyfforddai yma. Rhoddodd Harry Dobson, glöwr o’r dref, ei fywyd gyda’r Brigadau Rhyngwladol yn Rhyfel Cartref Sbaen yn 1938, ac aeth George Thomas, Is-iarll Tonypandy wedyn, i Ysgol Ramadeg Tonypandy.[[cite:pg-tonypandytown-wiki]]",
+])
+
+CITES["pg-senghdisaster-wiki"] = wp("Senghenydd colliery disaster", "Senghenydd_colliery_disaster",
+    "The Senghenydd colliery disaster; on 24 May 1901 three underground explosions at the Universal Colliery killed 81 men; the colliery belonged to Lewis Merthyr Consolidated Collieries, developed by William Thomas Lewis; its two shafts, Lancaster and York, were each 1,950 feet deep; on 14 October 1913, 950 men went down between 5.10 and 6.00 am for a shift due to end at 2 pm; the explosion came just after 8 am, in the west side of the workings; about 450 men from the east side were unharmed; 432 died on 14 October and seven more later in hospital or at home; 205 women were widowed and 542 children lost their fathers; sixty of the dead were under 20, and eight were 14 years old; the King sent £500, a display of the royal wedding presents, at a shilling entry, raised £1,200, and the Mansion House Fund raised more than £3,000 on its first day; the Welsh national memorial, a bronze by Les Johnson, was unveiled on 14 October 2013 by Carwyn Jones, funded by the Aber Valley Heritage Group, with patron Roy Noble, and matched by the Welsh Government; in March 2024 the Welsh National and Universal Mining Disaster Memorial Garden was added to the Cadw/ICOMOS Register of Parks and Gardens of Special Historic Interest in Wales.",
+    "Trychineb glofa Senghennydd; ar 24 Mai 1901 lladdodd tri ffrwydrad dan ddaear yng Nglofa’r Universal 81 o ddynion; roedd y lofa’n eiddo i Lewis Merthyr Consolidated Collieries, a ddatblygwyd gan William Thomas Lewis; roedd ei dwy siafft, Lancaster ac York, yn 1,950 troedfedd o ddyfnder yr un; ar 14 Hydref 1913 aeth 950 o ddynion i lawr rhwng 5.10 a 6.00 y bore ar gyfer shifft i orffen am 2 y prynhawn; daeth y ffrwydrad ychydig wedi 8 y bore, yn ochr orllewinol y gweithfeydd; ni chafodd tua 450 o ddynion o’r ochr ddwyreiniol niwed; bu farw 432 ar 14 Hydref a saith arall wedyn yn yr ysbyty neu gartref; gwnaed 205 o wragedd yn weddwon a chollodd 542 o blant eu tadau; roedd trigain o’r meirw dan 20 oed, ac wyth yn 14 oed; anfonodd y Brenin £500, codwyd £1,200 gan arddangosfa o anrhegion priodas y brenin a’r frenhines, swllt am fynediad, a chododd Cronfa Mansion House dros £3,000 ar ei diwrnod cyntaf; dadorchuddiwyd cofeb genedlaethol Cymru, efydd gan Les Johnson, ar 14 Hydref 2013 gan Carwyn Jones, a’i hariannu gan Grŵp Treftadaeth Cwm Aber, gyda Roy Noble yn noddwr, a’i chyfateb gan Lywodraeth Cymru; ym Mawrth 2024 ychwanegwyd Gardd Goffa Genedlaethol Cymru a Thrychineb yr Universal at Gofrestr Cadw/ICOMOS o Barciau a Gerddi o Ddiddordeb Hanesyddol Arbennig yng Nghymru.")
+
+GROW["senghennydd"] = dict(en=[
+    "## The first explosion, 1901",
+    "Senghennydd had known loss before. On 24 May 1901 three explosions underground at the Universal Colliery took the lives of 81 men.[[cite:pg-senghdisaster-wiki]]",
+    "## Lancaster and York",
+    "The colliery belonged to Lewis Merthyr Consolidated Collieries, developed by William Thomas Lewis, and the pit had two shafts, Lancaster and York, each 1,950 feet deep. On the morning of 14 October 1913, 950 men went down between ten past five and six o’clock, for a shift that was to end at two in the afternoon.[[cite:pg-senghdisaster-wiki]]",
+    "The explosion came just after eight o’clock, in the west side of the workings. About 450 men working in the east side came out unharmed. 432 men died on the day itself, and seven more later, in hospital or at home.[[cite:pg-senghdisaster-wiki]]",
+    "## A valley in mourning",
+    "The disaster left 205 widows and 542 children without a father. Sixty of the dead were under twenty, and eight of them were boys of fourteen.[[cite:pg-senghdisaster-wiki]]",
+    "## Help from all over Britain",
+    "The King sent £500, a display of the royal wedding presents raised £1,200 at a shilling a visit, and the Mansion House Fund raised more than £3,000 on its very first day.[[cite:pg-senghdisaster-wiki]]",
+    "## The memorial garden",
+    "The national memorial was unveiled by the First Minister, Carwyn Jones, and paid for by the Aber Valley Heritage Group, with the broadcaster Roy Noble as its patron, with matching money from the Welsh Government. In March 2024 the Welsh National and Universal Mining Disaster Memorial Garden was added to the register of parks and gardens of special historic interest in Wales.[[cite:pg-senghdisaster-wiki]]",
+], cy=[
+    "## Y ffrwydrad cyntaf, 1901",
+    "Roedd Senghennydd wedi profi colled o’r blaen. Ar 24 Mai 1901 cymerodd tri ffrwydrad dan ddaear yng Nglofa’r Universal fywydau 81 o ddynion.[[cite:pg-senghdisaster-wiki]]",
+    "## Lancaster ac York",
+    "Roedd y lofa’n eiddo i Lewis Merthyr Consolidated Collieries, a ddatblygwyd gan William Thomas Lewis, ac roedd gan y pwll ddwy siafft, Lancaster ac York, pob un yn 1,950 troedfedd o ddyfnder. Fore 14 Hydref 1913 aeth 950 o ddynion i lawr rhwng deng munud wedi pump a chwech o’r gloch, ar gyfer shifft a oedd i orffen am ddau y prynhawn.[[cite:pg-senghdisaster-wiki]]",
+    "Daeth y ffrwydrad ychydig wedi wyth o’r gloch, yn ochr orllewinol y gweithfeydd. Daeth tua 450 o ddynion a weithiai yn yr ochr ddwyreiniol allan heb niwed. Bu farw 432 o ddynion ar y dydd ei hun, a saith arall wedyn, yn yr ysbyty neu gartref.[[cite:pg-senghdisaster-wiki]]",
+    "## Cwm mewn galar",
+    "Gadawodd y trychineb 205 o weddwon a 542 o blant heb dad. Roedd trigain o’r meirw dan ugain oed, ac wyth ohonynt yn fechgyn pedair ar ddeg.[[cite:pg-senghdisaster-wiki]]",
+    "## Help o bob rhan o Brydain",
+    "Anfonodd y Brenin £500, codwyd £1,200 gan arddangosfa o anrhegion priodas y brenin a’r frenhines, swllt am bob ymweliad, a chododd Cronfa Mansion House dros £3,000 ar ei diwrnod cyntaf un.[[cite:pg-senghdisaster-wiki]]",
+    "## Yr ardd goffa",
+    "Dadorchuddiwyd y gofeb genedlaethol gan y Prif Weinidog, Carwyn Jones, a thalwyd amdani gan Grŵp Treftadaeth Cwm Aber, gyda’r darlledwr Roy Noble yn noddwr, ac arian cyfatebol gan Lywodraeth Cymru. Ym Mawrth 2024 ychwanegwyd Gardd Goffa Genedlaethol Cymru a Thrychineb yr Universal at gofrestr parciau a gerddi o ddiddordeb hanesyddol arbennig yng Nghymru.[[cite:pg-senghdisaster-wiki]]",
+])
+
+CITES["pg-penrhyncastle-wiki"] = wp("Penrhyn Castle", "Penrhyn_Castle",
+    "Penrhyn Castle, rebuilt by Thomas Hopper as a Neo-Norman castle, finished in 1837; Cadw estimates it cost the Pennant family about £150,000; it is more than 440 ft long, and its seventy roofs cover over an acre; the double-height Grand Hall, the central junction of the house, has stained glass by Thomas Willement; the keep was modelled on Hedingham Castle in Essex and held family suites on four main floors; the Grand Staircase rises the full height of the house and took over ten years to build; the Penrhyn Castle Railway Museum opened in the stable block in 1951, its first locomotive Charles, one of three remaining steam locomotives of the Penrhyn Quarry Railway, and it closed in 2024; the gardens are in the Victorian style, with specimen trees and rhododendrons, and an underground reservoir of the 1840s holds 200,000 gallons; in 1951 the castle and 40,000 acres were accepted by the Treasury in lieu of death duties and passed to the National Trust; in the Second World War many pictures from the National Gallery were stored at the castle, safe from the Blitz; the collection includes works by Canaletto, Richard Wilson, Carl Haag, Perino del Vaga and Bonifazio Veronese.",
+    "Castell Penrhyn, a ailgodwyd gan Thomas Hopper yn gastell Neo-Normanaidd, a orffennwyd yn 1837; amcangyfrifa Cadw iddo gostio tua £150,000 i deulu Pennant; mae dros 440 troedfedd o hyd, ac mae ei saith deg o doeau’n gorchuddio dros erw; mae gan y Neuadd Fawr, sy’n ddau lawr o uchder ac yn ganolbwynt y tŷ, wydr lliw gan Thomas Willement; modelwyd y gorthwr ar Gastell Hedingham yn Essex a daliai ystafelloedd y teulu ar bedwar prif lawr; mae’r Grisiau Mawr yn codi i holl uchder y tŷ a chymerodd dros ddeng mlynedd i’w hadeiladu; agorodd Amgueddfa Reilffordd Castell Penrhyn yn y stablau yn 1951, a’i hinjan gyntaf oedd Charles, un o’r tair injan stêm olaf o Reilffordd Chwarel y Penrhyn, a chaeodd yn 2024; mae’r gerddi yn null Oes Fictoria, gyda choed arbennig a rhododendronau, ac mae cronfa danddaearol o’r 1840au yn dal 200,000 galwyn; yn 1951 derbyniodd y Trysorlys y castell a 40,000 erw yn lle treth marwolaeth a’u trosglwyddo i’r Ymddiriedolaeth Genedlaethol; yn yr Ail Ryfel Byd cadwyd llawer o luniau’r Oriel Genedlaethol yn y castell, yn ddiogel rhag y Blitz; mae’r casgliad yn cynnwys gwaith gan Canaletto, Richard Wilson, Carl Haag, Perino del Vaga a Bonifazio Veronese.")
+
+GROW["penrhyn"] = dict(en=[
+    "## A keep from Essex",
+    "Hopper’s castle, finished in 1837, is more than 440 feet long, and its seventy roofs cover more than an acre. The great keep, modelled on Hedingham Castle in Essex, held the family’s rooms on four main floors, and the Grand Staircase, rising the full height of the house, took more than ten years to build.[[cite:pg-penrhyncastle-wiki]]",
+    "Cadw puts the cost to the Pennant family at about £150,000. The Grand Hall, two storeys high and the meeting point of the whole house, has stained glass by Thomas Willement.[[cite:pg-penrhyncastle-wiki]]",
+    "## Pictures from London",
+    "In the Second World War many paintings of the National Gallery were stored at Penrhyn, safe from the Blitz. Besides Canaletto, the collection here has works by the Welsh painter Richard Wilson, Carl Haag, Perino del Vaga and Bonifazio Veronese.[[cite:pg-penrhyncastle-wiki]]",
+    "## The railway museum",
+    "In 1951 a railway museum opened in the stable block. Its first engine was Charles, one of the last three steam engines of the Penrhyn Quarry Railway, and the museum stayed open until 2024.[[cite:pg-penrhyncastle-wiki]]",
+    "## The gardens",
+    "The gardens are laid out in the Victorian style, with specimen trees and rhododendrons, and beneath them an underground reservoir of the 1840s holds 200,000 gallons of water. In 1951 the castle and 40,000 acres were accepted by the Treasury in place of death duties and passed to the National Trust.[[cite:pg-penrhyncastle-wiki]]",
+], cy=[
+    "## Gorthwr o Essex",
+    "Mae castell Hopper, a orffennwyd yn 1837, dros 440 troedfedd o hyd, ac mae ei saith deg o doeau’n gorchuddio mwy nag erw. Daliai’r gorthwr mawr, a fodelwyd ar Gastell Hedingham yn Essex, ystafelloedd y teulu ar bedwar prif lawr, a chymerodd y Grisiau Mawr, sy’n codi i holl uchder y tŷ, dros ddeng mlynedd i’w hadeiladu.[[cite:pg-penrhyncastle-wiki]]",
+    "Amcangyfrifa Cadw i’r gost i deulu Pennant fod tua £150,000. Mae gan y Neuadd Fawr, sy’n ddau lawr o uchder ac yn fan cyfarfod y tŷ cyfan, wydr lliw gan Thomas Willement.[[cite:pg-penrhyncastle-wiki]]",
+    "## Lluniau o Lundain",
+    "Yn yr Ail Ryfel Byd cadwyd llawer o luniau’r Oriel Genedlaethol ym Mhenrhyn, yn ddiogel rhag y Blitz. Yn ogystal â Canaletto, mae gan y casgliad yma waith gan yr arlunydd Cymreig Richard Wilson, Carl Haag, Perino del Vaga a Bonifazio Veronese.[[cite:pg-penrhyncastle-wiki]]",
+    "## Yr amgueddfa reilffordd",
+    "Yn 1951 agorodd amgueddfa reilffordd yn y stablau. Ei hinjan gyntaf oedd Charles, un o’r tair injan stêm olaf o Reilffordd Chwarel y Penrhyn, a bu’r amgueddfa ar agor hyd 2024.[[cite:pg-penrhyncastle-wiki]]",
+    "## Y gerddi",
+    "Mae’r gerddi wedi’u gosod yn null Oes Fictoria, gyda choed arbennig a rhododendronau, ac oddi tanynt mae cronfa danddaearol o’r 1840au yn dal 200,000 galwyn o ddŵr. Yn 1951 derbyniodd y Trysorlys y castell a 40,000 erw yn lle treth marwolaeth a’u trosglwyddo i’r Ymddiriedolaeth Genedlaethol.[[cite:pg-penrhyncastle-wiki]]",
+])
+
+CITES["pg-bigpitmuseum-wiki"] = wp("Big Pit National Coal Museum", "Big_Pit_National_Coal_Museum",
+    "Big Pit National Coal Museum; the pit closed on 2 February 1980 with the loss of more than 250 jobs; Torfaen Borough Council bought the site for £1, and the first development cost £1.5 million; it opened to visitors as a charitable trust, the Big Pit (Blaenavon) Trust, creating 71 jobs; the first target was 100,000 visitors a year in the first five years; fewer than 100,000 visitors in its first year, and 120,000 in 1992; the Heritage Lottery Fund gave more than £5 million in January 2000; free to enter from 2001; 150,176 visitors in 2017; the underground tour lasts about 50 minutes; visitors wear a plastic hard hat, a safety lamp and a battery pack of 5 kg on a belt, and carry a rebreather that filters foul air for about an hour; anything with dry-cell batteries, from watches to mobile phones, must be handed in before the tour; at its peak output exceeded 250,000 tons a year; mining apprentices were taken on in 2011; Big Pit Halt, on the heritage railway, was officially opened on 6 April 2012, the line having opened on 16 September 2011; the museum was redeveloped in 2003; the powder house, saw mill, office and electrical workshop were listed Grade II on 2 September 1995.",
+    "Amgueddfa Lofaol Genedlaethol y Pwll Mawr; caeodd y pwll ar 2 Chwefror 1980 gan golli dros 250 o swyddi; prynodd Cyngor Bwrdeistref Torfaen y safle am £1, a chostiodd y datblygiad cyntaf £1.5 miliwn; agorodd i ymwelwyr fel ymddiriedolaeth elusennol, Ymddiriedolaeth y Pwll Mawr (Blaenafon), gan greu 71 o swyddi; y targed cyntaf oedd 100,000 o ymwelwyr y flwyddyn yn y pum mlynedd gyntaf; llai na 100,000 o ymwelwyr yn ei blwyddyn gyntaf, a 120,000 yn 1992; rhoddodd Cronfa Dreftadaeth y Loteri dros £5 miliwn yn Ionawr 2000; mynediad am ddim o 2001; 150,176 o ymwelwyr yn 2017; mae’r daith danddaearol yn para tua 50 munud; mae ymwelwyr yn gwisgo het galed blastig, lamp ddiogelwch a phecyn batri 5 kg ar wregys, ac yn cario ailanadlydd sy’n hidlo aer drwg am tua awr; rhaid rhoi popeth â batris celloedd sych, o watsys i ffonau symudol, i mewn cyn y daith; ar ei anterth roedd yr allbwn dros 250,000 tunnell y flwyddyn; cymerwyd prentisiaid glofaol yn 2011; agorwyd Arhosfa’r Pwll Mawr, ar y rheilffordd dreftadaeth, yn swyddogol ar 6 Ebrill 2012, wedi i’r lein agor ar 16 Medi 2011; ailddatblygwyd yr amgueddfa yn 2003; rhestrwyd y tŷ powdr, y felin lifio, y swyddfa a’r gweithdy trydanol yn Radd II ar 2 Medi 1995.")
+
+GROW["bigpit"] = dict(en=[
+    "## Dressed like a miner",
+    "The underground tour lasts about 50 minutes. Every visitor wears a hard hat, a safety lamp and a battery pack of 5 kilograms on a belt, and carries a rebreather that would filter foul air for about an hour.[[cite:pg-bigpitmuseum-wiki]]",
+    "Nothing with a dry-cell battery may go underground, from a watch to a mobile phone, and everything of the kind is handed in before the tour begins.[[cite:pg-bigpitmuseum-wiki]]",
+    "## Coal by the quarter million",
+    "At its height the pit raised more than 250,000 tons of coal a year. When it closed, more than 250 jobs went with it.[[cite:pg-bigpitmuseum-wiki]]",
+    "## A pit bought for a pound",
+    "Torfaen Borough Council bought the site for £1, and the first work to make it a museum cost £1.5 million. It opened to visitors as the Big Pit (Blaenavon) Trust, a charity, and gave work to 71 people.[[cite:pg-bigpitmuseum-wiki]]",
+    "The first plan was for 100,000 visitors a year in the first five years; fewer than that came in the first year, and 120,000 in 1992. In January 2000 the Heritage Lottery Fund gave more than £5 million, entry has been free since 2001, and in 2017 the museum welcomed 150,176 visitors.[[cite:pg-bigpitmuseum-wiki]]",
+    "## Apprentices and a station",
+    "In 2011 the museum took on mining apprentices of its own, and on 6 April 2012 Big Pit Halt, a station on the heritage railway, was officially opened, the line there having opened on 16 September 2011. The museum itself was redeveloped in 2003. The powder house, saw mill, office and electrical workshop have been listed Grade II since 2 September 1995.[[cite:pg-bigpitmuseum-wiki]]",
+], cy=[
+    "## Wedi’u gwisgo fel glowyr",
+    "Mae’r daith danddaearol yn para tua 50 munud. Mae pob ymwelydd yn gwisgo het galed, lamp ddiogelwch a phecyn batri 5 cilogram ar wregys, ac yn cario ailanadlydd a fyddai’n hidlo aer drwg am tua awr.[[cite:pg-bigpitmuseum-wiki]]",
+    "Ni chaiff dim â batri cell sych fynd dan ddaear, o watsh i ffôn symudol, a rhoddir popeth o’r fath i mewn cyn i’r daith ddechrau.[[cite:pg-bigpitmuseum-wiki]]",
+    "## Glo fesul chwarter miliwn",
+    "Ar ei anterth codai’r pwll dros 250,000 tunnell o lo y flwyddyn. Pan gaeodd, aeth dros 250 o swyddi gydag ef.[[cite:pg-bigpitmuseum-wiki]]",
+    "## Pwll a brynwyd am bunt",
+    "Prynodd Cyngor Bwrdeistref Torfaen y safle am £1, a chostiodd y gwaith cyntaf i’w wneud yn amgueddfa £1.5 miliwn. Agorodd i ymwelwyr fel Ymddiriedolaeth y Pwll Mawr (Blaenafon), elusen, a rhoddodd waith i 71 o bobl.[[cite:pg-bigpitmuseum-wiki]]",
+    "Y cynllun cyntaf oedd 100,000 o ymwelwyr y flwyddyn yn y pum mlynedd gyntaf; daeth llai na hynny yn y flwyddyn gyntaf, a 120,000 yn 1992. Yn Ionawr 2000 rhoddodd Cronfa Dreftadaeth y Loteri dros £5 miliwn, mae mynediad wedi bod am ddim ers 2001, ac yn 2017 croesawodd yr amgueddfa 150,176 o ymwelwyr.[[cite:pg-bigpitmuseum-wiki]]",
+    "## Prentisiaid a gorsaf",
+    "Yn 2011 cymerodd yr amgueddfa ei phrentisiaid glofaol ei hun, ac ar 6 Ebrill 2012 agorwyd Arhosfa’r Pwll Mawr, gorsaf ar y rheilffordd dreftadaeth, yn swyddogol, wedi i’r lein yno agor ar 16 Medi 2011. Ailddatblygwyd yr amgueddfa ei hun yn 2003. Mae’r tŷ powdr, y felin lifio, y swyddfa a’r gweithdy trydanol wedi’u rhestru’n Radd II ers 2 Medi 1995.[[cite:pg-bigpitmuseum-wiki]]",
+])
+
+CITES["pg-llanfairvillage-wiki"] = wp("Llanfairpwllgwyngyll", "Llanfairpwllgwyngyll",
+    "Llanfairpwllgwyngyll, Anglesey, the sixth largest settlement on the island; 3,107 people at the 2011 census, 71% of whom could speak Welsh; about 200,000 visitors a year; the area has been settled since the Neolithic (4000–2000 BC); the tenants of Pwllgwyngyll held 9 bovates of land from the Bishop of Bangor; the parish had about 80 people in 1563 and 385 by 1801; the medieval church, dedicated to Mary, had an unusual semi-circular apse and was later replaced by a Victorian church; Sir John Morris-Jones said a local tailor invented the long name but never revealed his name; its notable people include the painter Sir Kyffin Williams, the nationalist John L. Williams, the singer Elin Fflur and the soprano and harpist Siobhan Owen, and the actor Taron Egerton went to school in the town.",
+    "Llanfairpwllgwyngyll, Ynys Môn, y chweched anheddiad mwyaf ar yr ynys; 3,107 o bobl yng nghyfrifiad 2011, a 71% ohonynt yn gallu siarad Cymraeg; tua 200,000 o ymwelwyr y flwyddyn; bu pobl yn byw yn yr ardal ers Oes Newydd y Cerrig (4000–2000 CC); daliai tenantiaid Pwllgwyngyll 9 bwfed o dir gan Esgob Bangor; roedd gan y plwyf tua 80 o bobl yn 1563 a 385 erbyn 1801; roedd gan yr eglwys ganoloesol, a gysegrwyd i Fair, gangell hanner crwn anarferol, a disodlwyd hi’n ddiweddarach gan eglwys Fictoraidd; dywedodd Syr John Morris-Jones mai teiliwr lleol a ddyfeisiodd yr enw hir ond na ddatgelodd erioed ei enw; ymhlith ei phobl nodedig mae’r arlunydd Syr Kyffin Williams, y cenedlaetholwr John L. Williams, y gantores Elin Fflur a’r soprano a’r delynores Siobhan Owen, ac aeth yr actor Taron Egerton i’r ysgol yn y dref.")
+
+GROW["llanfairpwll"] = dict(en=[
+    "## A village of Môn",
+    "Llanfairpwll, the sixth largest place on Ynys Môn, had 3,107 people in 2011, and 71 per cent of them could speak Welsh. Some 200,000 visitors come every year, and people have lived here since the Neolithic, between 4000 and 2000 BC.[[cite:pg-llanfairvillage-wiki]]",
+    "## The bishop’s tenants",
+    "In the Middle Ages the tenants of Pwllgwyngyll held nine bovates of land from the Bishop of Bangor. The parish had about 80 people in 1563 and 385 by 1801.[[cite:pg-llanfairvillage-wiki]]",
+    "## The church of Mary",
+    "The medieval church of Mary had an unusual rounded apse at its east end, and it was later replaced by a Victorian church.[[cite:pg-llanfairvillage-wiki]]",
+    "## A tailor’s secret",
+    "Sir John Morris-Jones said that the long name was made up by a local tailor, who never let his own name be known.[[cite:pg-llanfairvillage-wiki]]",
+    "## People of Llanfairpwll",
+    "Among the people of the village are the painter Sir Kyffin Williams, the nationalist John L. Williams, the singer Elin Fflur and the soprano and harpist Siobhan Owen, and the actor Taron Egerton went to school here.[[cite:pg-llanfairvillage-wiki]]",
+], cy=[
+    "## Pentref ym Môn",
+    "Roedd gan Lanfairpwll, y chweched lle mwyaf ar Ynys Môn, 3,107 o bobl yn 2011, a gallai 71 y cant ohonynt siarad Cymraeg. Daw tua 200,000 o ymwelwyr bob blwyddyn, a bu pobl yn byw yma ers Oes Newydd y Cerrig, rhwng 4000 a 2000 CC.[[cite:pg-llanfairvillage-wiki]]",
+    "## Tenantiaid yr esgob",
+    "Yn yr Oesoedd Canol daliai tenantiaid Pwllgwyngyll naw bwfed o dir gan Esgob Bangor. Roedd gan y plwyf tua 80 o bobl yn 1563 a 385 erbyn 1801.[[cite:pg-llanfairvillage-wiki]]",
+    "## Eglwys Fair",
+    "Roedd gan eglwys ganoloesol Mair gangell gron anarferol yn ei phen dwyreiniol, a disodlwyd hi’n ddiweddarach gan eglwys Fictoraidd.[[cite:pg-llanfairvillage-wiki]]",
+    "## Cyfrinach y teiliwr",
+    "Dywedodd Syr John Morris-Jones mai teiliwr lleol a luniodd yr enw hir, ac na adawodd i neb wybod ei enw ei hun.[[cite:pg-llanfairvillage-wiki]]",
+    "## Pobl Llanfairpwll",
+    "Ymhlith pobl y pentref mae’r arlunydd Syr Kyffin Williams, y cenedlaetholwr John L. Williams, y gantores Elin Fflur a’r soprano a’r delynores Siobhan Owen, ac aeth yr actor Taron Egerton i’r ysgol yma.[[cite:pg-llanfairvillage-wiki]]",
+])
+
+CITES["pg-flatholm-wiki"] = wp("Flat Holm", "Flat_Holm",
+    "Flat Holm, an island of 35 hectares in the Bristol Channel, part of Wales and of the City and County of Cardiff; the English name ‘holm’ comes from Old Norse, an island in an estuary; Saint Cadoc used it as a retreat in the 5th–6th century and lived there as a hermit for seven years; in 1067 Gytha Thorkelsdóttir, mother of Harold II, stayed on the island before going on to St Omer; a Trinity House lighthouse replaced an earlier one in 1737; fortifications were completed in 1869; Cardiff Corporation built a cholera sanatorium there in 1896, which closed in 1935; a Site of Special Scientific Interest since 1972; over 4,000 pairs of lesser black-backed gulls; one of only five places in the UK where the wild leek is found.",
+    "Ynys Echni, ynys o 35 hectar ym Môr Hafren, rhan o Gymru ac o Ddinas a Sir Caerdydd; daw’r enw Saesneg ‘holm’ o’r Hen Norseg, ynys mewn aber; defnyddiodd Sant Cadog hi’n encil yn y 5ed–6ed ganrif a bu’n byw yno fel meudwy am saith mlynedd; yn 1067 arhosodd Gytha Thorkelsdóttir, mam Harold II, ar yr ynys cyn mynd ymlaen i St Omer; disodlodd goleudy Trinity House un cynharach yn 1737; gorffennwyd amddiffynfeydd yn 1869; cododd Corfforaeth Caerdydd ysbyty colera yno yn 1896, a gaeodd yn 1935; Safle o Ddiddordeb Gwyddonol Arbennig ers 1972; dros 4,000 o barau o wylanod cefnddu lleiaf; un o bum lle yn unig yn y Deyrnas Unedig lle ceir y genhinen wyllt.")
+
+GROW["lavernock"] = dict(en=[
+    "## Flat Holm",
+    "Flat Holm, the island that answered Marconi, covers 35 hectares and is part of Wales, in the city of Cardiff. Its English name holm comes from Old Norse, an island in an estuary, and in the 5th or 6th century Saint Cadog lived there as a hermit for seven years.[[cite:pg-flatholm-wiki]]",
+    "Gytha, the mother of King Harold, stayed on the island in 1067 before going on to St Omer. A lighthouse has stood there since 1737, gun batteries were finished in 1869, and from 1896 to 1935 Cardiff kept a hospital for cholera on the island.[[cite:pg-flatholm-wiki]]",
+    "Since 1972 the island has been a Site of Special Scientific Interest. More than 4,000 pairs of lesser black-backed gulls nest there, and it is one of only five places in the United Kingdom where the wild leek grows.[[cite:pg-flatholm-wiki]]",
+], cy=[
+    "## Ynys Echni",
+    "Mae Ynys Echni, yr ynys a atebodd Marconi, yn 35 hectar ac yn rhan o Gymru, yn ninas Caerdydd. Daw ei henw Saesneg holm o’r Hen Norseg, ynys mewn aber, ac yn y 5ed neu’r 6ed ganrif bu Sant Cadog yn byw yno fel meudwy am saith mlynedd.[[cite:pg-flatholm-wiki]]",
+    "Arhosodd Gytha, mam y Brenin Harold, ar yr ynys yn 1067 cyn mynd ymlaen i St Omer. Mae goleudy wedi sefyll yno ers 1737, gorffennwyd batrïau gynnau yn 1869, ac o 1896 hyd 1935 cadwai Caerdydd ysbyty colera ar yr ynys.[[cite:pg-flatholm-wiki]]",
+    "Er 1972 mae’r ynys yn Safle o Ddiddordeb Gwyddonol Arbennig. Mae dros 4,000 o barau o wylanod cefnddu lleiaf yn nythu yno, ac mae’n un o bum lle yn unig yn y Deyrnas Unedig lle mae’r genhinen wyllt yn tyfu.[[cite:pg-flatholm-wiki]]",
+])
