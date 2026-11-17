@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Industrial age, told in full", "Yr Oes Ddiwydiannol, yn llawn",
+     "Every page from the Industrial age on the timeline is now a three-minute read, all seventy-three of them: Mary Jones’s walk, Pontcysyllte, the Merthyr Rising, Rebecca, the Blue Books, Hen Wlad Fy Nhadau, Y Wladfa, the Welsh Not, the quarrymen’s union and the Penrhyn lockout, the Fed, the great revival, Wales beating the All Blacks, the National Library and Museum, the first Grand Slam, Tonypandy, Llanelli 1911, Senghenydd and the peak of coal.",
+     "Mae pob tudalen o’r Oes Ddiwydiannol ar y llinell amser yn ddarlleniad tri munud bellach, pob un o’r saith deg tri: taith Mary Jones, Pontcysyllte, Gwrthryfel Merthyr, Rebeca, y Llyfrau Gleision, Hen Wlad Fy Nhadau, Y Wladfa, y Welsh Not, undeb y chwarelwyr a chloi allan y Penrhyn, y Ffed, y diwygiad mawr, Cymru’n curo’r Crysau Duon, y Llyfrgell a’r Amgueddfa Genedlaethol, y Gamp Lawn gyntaf, Tonypandy, Llanelli 1911, Senghennydd ac uchafbwynt y glo.",
+     "event-the-merthyr-rising.html"),
     ("2026-11-17", "The Age of Revival, told in full", "Oes yr Adfywiad, yn llawn",
      "Every page from the Age of Revival on the timeline is now a three-minute read: Ellis Wynne’s Sleeping Bard, Barti Ddu, Griffith Jones’s circulating schools, Howell Harris at Trefeca, the ironworks of Merthyr and Dowlais, Thomas Johnes at Hafod, Thomas Charles’s schools, the Corwen eisteddfod, Iolo Morganwg’s first Gorsedd, the Glamorganshire Canal, John Evans among the Mandan, and the women in red shawls at Fishguard.",
      "Mae pob tudalen o Oes yr Adfywiad ar y llinell amser yn ddarlleniad tri munud bellach: Gweledigaetheu y Bardd Cwsc Ellis Wynne, Barti Ddu, ysgolion cylchynol Griffith Jones, Howell Harris yn Nhrefeca, gweithfeydd haearn Merthyr a Dowlais, Thomas Johnes yn yr Hafod, ysgolion Thomas Charles, eisteddfod Corwen, Gorsedd gyntaf Iolo Morganwg, Camlas Morgannwg, John Evans ymhlith y Mandan, a’r gwragedd mewn siolau coch yn Abergwaun.",
