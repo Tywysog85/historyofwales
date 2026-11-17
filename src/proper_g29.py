@@ -54,3 +54,37 @@ CITES["g29-triads-pen54"] = dict(short=("The Welsh Triads", "Trioedd Ynys Prydai
     note=("Triad 7, the Three Bull-Princes of the Island of Prydain: Elmwr son of Cadeir, Cynhafal son of Argat and Afaon son of Taliesin, ‘three sons of bards’; triad 30, the Three Atrocious Assassinations: Eidyn son of Einygan, who slew Aneirin Gwawdrud, ‘the supreme of bards’, Llawgat Trumbargawt, who slew Afaon son of Taliesin, and Llovan Llawdino, who slew Urien son of Cynfarch.",
           "Triawd 7, Tri Tharw Unben Ynys Prydain: Elmwr fab Cadeir, Cynhafal fab Argad ac Afaon fab Taliesin, ‘tri meib beirdd’; triawd 30, y Tri Anfad Gyflafan: Eidyn fab Einygan a laddodd Aneirin Gwawdrydd, ‘mechdeyrn beirdd’, Llawgad Trwm Bargawd a laddodd Afaon fab Taliesin, a Llofan Llaw Ddifro a laddodd Urien fab Cynfarch."),
     url="https://www.maryjones.us/ctexts/triads2.html", lang="en")
+
+# ---- Wales accepts the Roman Easter ----
+CITES["g29-rees-cybi"] = dict(short=("The Life of Saint Cybi", "Buchedd Cybi"),
+    t="Lives of the Cambro British Saints: the Life of Saint Cybi, pp. 495–501",
+    by=("W. J. Rees (ed. and trans.), Lives of the Cambro British Saints (Llandovery, 1853)", "W. J. Rees (gol. a chyf.), Lives of the Cambro British Saints (Llanymddyfri, 1853)"),
+    note=("Back in Cornwall after his years with Hilary of Poitiers, Cybi was asked whether he would be king of the Cornishmen, ‘but he would not accept the power of the present world’; later, when King Maelgwn, who reigned over the provinces of North Wales, hunted a goat to Cybi’s cottage and the two contended, the king ‘could not resist the servant of God’ and ‘granted his castle to Almighty God, and holy Cybi, as an offering of perpetual alms’; there Cybi died on the sixth of the Ides of November.",
+          "Yn ôl yng Nghernyw wedi ei flynyddoedd gyda Hilari o Poitiers, gofynnwyd i Gybi a fyddai’n frenin ar y Cernywiaid, ‘ond ni fynnai dderbyn awdurdod y byd presennol’; yn ddiweddarach, pan hela’r Brenin Maelgwn, a deyrnasai ar daleithiau Gogledd Cymru, afr at gaban Cybi ac i’r ddau ymryson, ‘ni allai wrthsefyll gwas Duw’ a ‘rhoddodd ei gaer i Dduw Hollalluog a Chybi sanctaidd, yn rhodd o elusen dragwyddol’; yno y bu Cybi farw ar y chweched o Idau Tachwedd."),
+    url="https://archive.org/stream/livesofthecambro00reesuoft/livesofthecambro00reesuoft_djvu.txt", lang="en")
+
+CITES["g29-bbc-eglwysybedd"] = dict(short=("BBC News, 2024", "BBC News, 2024"), t="Anglesey: Roman and medieval past unearthed in churchyard dig",
+    by=("Dale Spridgeon, Local Democracy Reporting Service, BBC News, 22 June 2024", "Dale Spridgeon, Local Democracy Reporting Service, BBC News, 22 Mehefin 2024"),
+    note=("Digging at Eglwys y Bedd in St Cybi’s churchyard, Holyhead: Heneb’s archaeologist said the Roman fort was built to defend the island from attacks by sea, probably from Ireland, in the late third to early fourth century, that Cybi is thought to have founded a community of monks there in the sixth century, and that Eglwys y Bedd is thought to mark his original burial place.",
+          "Cloddio yn Eglwys y Bedd ym mynwent Sant Cybi, Caergybi: dywedodd archaeolegydd Heneb mai i amddiffyn yr ynys rhag ymosodiadau o’r môr, o Iwerddon yn ôl pob tebyg, y codwyd y gaer Rufeinig ar ddiwedd y drydedd ganrif neu ddechrau’r bedwaredd, y credir i Gybi sefydlu cymuned o fynachod yno yn y chweched ganrif, ac y credir bod Eglwys y Bedd yn nodi ei fan claddu gwreiddiol."),
+    url="https://www.bbc.co.uk/news/articles/cpvvgqevdxlo", lang="en")
+
+CITES["g29-lloyd-merfyn"] = dict(short=("J. E. Lloyd, History of Wales", "J. E. Lloyd, History of Wales"),
+    t="A History of Wales from the Earliest Times to the Edwardian Conquest, vol. I, chapter X, §2, p. 323 and note 12",
+    by=("John Edward Lloyd (London, 1911)", "John Edward Lloyd (Llundain, 1911)"),
+    note=("On the death of Hywel ap Rhodri Molwynog in 825 Merfyn Frych took the throne of Gwynedd and the royal seat of Aberffraw; Lloyd’s note: ‘Merfyn is the “Mermini regis” of Hist. Britt. c. 16’.",
+          "Ar farw Hywel ap Rhodri Molwynog yn 825 cipiodd Merfyn Frych orsedd Gwynedd a llys brenhinol Aberffraw; nodyn Lloyd: ‘Merfyn yw “Mermini regis” Hist. Britt. c. 16’."),
+    url="https://archive.org/details/historyofwalesfr01lloyuoft", lang="en")
+
+# ---- Offa’s Dyke ----
+CITES["g29-bbc-coastpath"] = dict(short=("BBC News, 2012", "BBC News, 2012"), t="Wales Coast Path officially opens with events in Cardiff, Aberystwyth and Flint",
+    by=("BBC News, 5 May 2012", "BBC News, 5 Mai 2012"),
+    note=("‘The world’s first coastal path to cover an entire country’ was opened in Wales; it runs 870 miles (1,400 km) from the mouth of the Dee in Flintshire to Chepstow, and links with the Offa’s Dyke Path to make a route of 1,030 miles (1,660 km) around the whole of Wales.",
+          "Agorwyd ‘llwybr arfordir cyntaf y byd i gwmpasu gwlad gyfan’ yng Nghymru; mae’n rhedeg 870 milltir (1,400 km) o aber Dyfrdwy yn Sir y Fflint hyd Gas-gwent, ac yn cysylltu â Llwybr Clawdd Offa i wneud llwybr o 1,030 milltir (1,660 km) o gwmpas Cymru gyfan."),
+    url="https://www.bbc.co.uk/news/uk-wales-17968524", lang="en")
+
+CITES["g29-walesonline-lonelyplanet"] = dict(short=("WalesOnline", "WalesOnline"), t="Wales’ coastline named ‘the greatest region on Earth in 2012’ by traveller’s bible Lonely Planet",
+    by=("WalesOnline", "WalesOnline"),
+    note=("Lonely Planet’s Best in Travel 2012, which picks ten countries, ten regions and ten cities, put the coast of Wales in top spot as ‘the greatest region on Earth to visit in 2012’, because Wales was to become the first country with a footpath along its entire coastline.",
+          "Rhoddodd Best in Travel 2012 Lonely Planet, sy’n dewis deg gwlad, deg rhanbarth a deg dinas, arfordir Cymru ar y brig fel ‘y rhanbarth gorau ar y Ddaear i ymweld ag ef yn 2012’, am fod Cymru ar fin bod y wlad gyntaf â llwybr troed ar hyd ei harfordir cyfan."),
+    url="https://www.walesonline.co.uk/news/wales-news/wales-coastline-named-the-greatest-1807621", lang="en")
