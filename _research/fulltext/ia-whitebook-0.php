@@ -1,0 +1,1 @@
+{"responseHeader":{"status":0,"QTime":46,"params":{"query":"title:&quot;white book mabinogion&quot; AND mediatype:texts","qin":"title:(&quot;white book mabinogion&quot;) AND mediatype:texts","fields":"identifier,title,date,creator,volume","wt":"json","rows":60,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}

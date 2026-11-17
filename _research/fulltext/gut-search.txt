@@ -1,0 +1,7 @@
+=== RAW: https://gutendex.com/books/?search=mabinogion FAILED The read operation timed out
+
+=== RAW: https://gutendex.com/books/?search=wales%20ancient FAILED The read operation timed out
+
+=== RAW: https://gutendex.com/books/?search=giraldus FAILED The read operation timed out
+
+=== RAW: https://gutendex.com/books/?search=welsh FAILED The read operation timed out
