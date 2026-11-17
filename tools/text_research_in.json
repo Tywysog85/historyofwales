@@ -1,115 +1,74 @@
 {
  "branch": "claude/project-thread-hvpjh7",
- "out": "_research/text/src5",
+ "out": "_research/text/src6",
  "wiki_chars": 100,
  "page_chars": 15000,
  "cy_chars": 100,
  "items": [
   {
-   "key": "t-lloyd1",
-   "urls": [
-    "https://archive.org/download/historyofwalesfr01lloyuoft/historyofwalesfr01lloyuoft_djvu.txt"
-   ],
-   "chars": 3000000
-  },
-  {
-   "key": "t-lloyd2",
-   "urls": [
-    "https://archive.org/download/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
-   ],
-   "chars": 3000000
-  },
-  {
-   "key": "t-phillips2",
-   "urls": [
-    "https://archive.org/download/memoirsofcivilwa02philiala/memoirsofcivilwa02philiala_djvu.txt"
-   ],
-   "chars": 3000000
-  },
-  {
-   "key": "t-phillips1",
-   "urls": [
-    "https://archive.org/download/memoirscivilwar00philgoog/memoirscivilwar00philgoog_djvu.txt"
-   ],
-   "chars": 3000000
-  },
-  {
-   "key": "t-morris",
-   "urls": [
-    "https://archive.org/download/welshwarsofedwar00morr/welshwarsofedwar00morr_djvu.txt"
-   ],
-   "chars": 3000000
-  },
-  {
-   "key": "t-evans",
-   "urls": [
-    "https://archive.org/download/waleswarsofroses00evanuoft/waleswarsofroses00evanuoft_djvu.txt"
-   ],
-   "chars": 3000000
-  },
-  {
    "key": "t-38th",
    "urls": [
-    "https://archive.org/download/hist38thwelshdivision/hist38thwelshdivision_djvu.txt"
+    "https://archive.org/download/hist38thwelshdivision/A%20History%20of%20the%2038th%20%28Welsh%29%20Division%20%5B1920%2C%20British%20Army%5D_djvu.txt",
+    "https://archive.org/advancedsearch.php?q=identifier%3Ahist38thwelshdivision&fl%5B%5D=identifier&output=json",
+    "https://archive.org/metadata/hist38thwelshdivision/files"
    ],
    "chars": 3000000
   },
   {
-   "key": "t-24th",
+   "key": "t-nicolas",
    "urls": [
-    "https://archive.org/download/historicalrecor00symogoog/historicalrecor00symogoog_djvu.txt"
+    "https://archive.org/download/historyofbattleo00nico/historyofbattleo00nico_djvu.txt"
    ],
    "chars": 3000000
   },
   {
-   "key": "t-bedeasc",
+   "key": "t-wyliehv2",
    "urls": [
-    "https://archive.org/download/bedesecclesiasti00bede/bedesecclesiasti00bede_djvu.txt"
+    "https://archive.org/download/reignofhenryfift02wyliuoft/reignofhenryfift02wyliuoft_djvu.txt"
    ],
    "chars": 3000000
   },
   {
-   "key": "t-gregory",
+   "key": "t-wylieh4-2",
    "urls": [
-    "https://archive.org/download/historicalcolle01greggoog/historicalcolle01greggoog_djvu.txt"
+    "https://archive.org/download/historyofengland02wyliuoft/historyofengland02wyliuoft_djvu.txt"
    ],
    "chars": 3000000
   },
   {
-   "key": "t-brut",
+   "key": "d-gam",
    "urls": [
-    "https://archive.org/download/brutytywysogiono00cara/brutytywysogiono00cara_djvu.txt"
+    "https://biography.wales/article/s-DAFY-GAM-1415"
    ],
-   "chars": 3000000
+   "chars": 15000
   },
   {
-   "key": "t-colenso",
+   "key": "d-herbert",
    "urls": [
-    "https://archive.org/download/historyofzuluwar00colerich/historyofzuluwar00colerich_djvu.txt"
+    "https://biography.wales/article/s-HERB-EDW-1583"
    ],
-   "chars": 3000000
+   "chars": 15000
   },
   {
-   "key": "t-wylie1",
+   "key": "h-annales",
    "urls": [
-    "https://archive.org/download/historyofengland01wyliuoft/historyofengland01wyliuoft_djvu.txt"
-   ],
-   "chars": 3000000
-  },
-  {
-   "key": "t-annales",
-   "urls": [
-    "https://archive.org/download/annalescambri20will/annalescambri20will_djvu.txt"
-   ],
-   "chars": 3000000
-  },
-  {
-   "key": "m-rrw",
-   "urls": [
-    "https://web.archive.org/web/20060115053803/http://www.rrw.org.uk/museums/brecon/fact_sheets/18.htm",
-    "https://web.archive.org/web/20120323111043/http://www.rrw.org.uk/museums/brecon/faq.htm"
+    "https://sourcebooks.fordham.edu/source/annalescambriae.asp"
    ],
    "chars": 60000
+  },
+  {
+   "key": "h-bede3live",
+   "urls": [
+    "https://sourcebooks.fordham.edu/basis/bede-book3.asp"
+   ],
+   "chars": 3000
+  },
+  {
+   "key": "h-bede2live",
+   "urls": [
+    "https://sourcebooks.fordham.edu/basis/bede-book2.asp"
+   ],
+   "chars": 200000
   }
  ]
 }
