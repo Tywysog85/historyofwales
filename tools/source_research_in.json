@@ -2,27 +2,16 @@
  "branch": "claude/project-thread-hvpjh7",
  "out": "_research/src",
  "shards": 1,
- "read": 8,
+ "read": 0,
  "chars": 6000,
  "items": [
   {
-   "key": "en-Cilmeri",
-   "wiki": [
-    "https://en.wikipedia.org/wiki/Cilmeri"
-   ],
+   "key": "iwm-61220",
+   "wiki": [],
    "urls": [
-    "https://britishlistedbuildings.co.uk/search?q=Llywelyn+memorial+Cilmeri",
-    "https://britishlistedbuildings.co.uk/wales/powys/llanganten",
-    "https://coflein.gov.uk/en/search/?term=Cilmeri",
-    "https://www.google.com/search?q=coflein+Llywelyn+memorial+Cilmeri"
+    "https://memorials.iwm.org.uk/memorial/61220",
+    "https://web.archive.org/web/2017/http://www.cilmeri.org/eng/?page_id=4"
    ]
-  },
-  {
-   "key": "cy-Cilmeri",
-   "wiki": [
-    "https://cy.wikipedia.org/wiki/Cilmeri"
-   ],
-   "urls": []
   }
  ]
 }
