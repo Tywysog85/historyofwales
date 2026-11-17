@@ -91,14 +91,45 @@ const laneDist = (x, z) => Math.min(lineDist(ROAD, x, z), ...TRACKS.map((L) => l
 const KP = { s0: 10, s1: 20, t0: -2, t1: 10.5, T: 2, up: 3.6, top: 10 };
 const STAIR = { s0: 8.2, s1: 9.8, t0: -1.2, t1: 6 }, PORCH = { s0: 7.2, s1: 10, t0: 6, t1: 10.2 };
 const DOOR_T = 7.5;
+// the curtain wall: its line along the edge of the rock (in s, t), its thickness and the height of its wall-walk
+const CUR = { T: 1.8, top: P + 5.2 };
+const NORTH = [[20, -2], [17, -10], [4, -13.5], [-12, -12.5], [-20, -6]], SOUTH = [[-20, 6], [-17, 11], [-4, 13.5], [10, 10.5]];
+// a point d along the north curtain's run i, o in from its middle line towards the ward
+function onRun(i, d, o) {
+  const [s1, t1] = NORTH[i], [s2, t2] = NORTH[i + 1], L = Math.hypot(s2 - s1, t2 - t1), us = (s2 - s1) / L, ut = (t2 - t1) / L;
+  return [s1 + us * d + ut * o, t1 + ut * d - us * o];
+}
+// where (s, t) is against run i: [d along it, o in from its middle line towards the ward]
+function runAt(i, s, t) {
+  const [s1, t1] = NORTH[i], [s2, t2] = NORTH[i + 1], L = Math.hypot(s2 - s1, t2 - t1), us = (s2 - s1) / L, ut = (t2 - t1) / L;
+  return [(s - s1) * us + (t - t1) * ut, (s - s1) * ut - (t - t1) * us, L];
+}
+// the timber stair up to the wall-walk, against the inside of the north curtain's third run: from d0 (on the ground)
+// to d1 (at the wall-walk), o0 to o1 in from the wall's middle line; then a landing at the top, onto the wall
+const WSTAIR = { run: 2, d0: 5.4, d1: 12.0, o0: CUR.T / 2 + .05, o1: CUR.T / 2 + 1.25, land: 1.3 };
 // the west tower, s -26.5 to -15.5, t -6 to 6
 const WT = { s0: -26.5, s1: -15.5, t0: -6, t1: 6, T: 1.8, up: 3.8, top: 8.4 };
 
+// the bridge deck: level with the gate's sill at the wall, a straight run down over the ditch to the far bank, and
+// never lower than the rock under it (it rests on the rock where the rock comes up to it). Heights of its top, every
+// 0.8 m, worked out once from the ground
+const brPt = (q, r) => W(GATE[0] + N[0] * q - N[1] * r, GATE[1] + N[1] * q + N[0] * r);
+let DECK = null;
+function deck(ground) {
+  if (DECK) return DECK;
+  const n = Math.round((BR.q1 - BR.q0) / .8), [ex, ez] = brPt(BR.q1, 0), y0 = P + .12, y1 = ground(ex, ez) + .12, ys = [];
+  for (let i = 0; i <= n; i++) {
+    const q = BR.q0 + (BR.q1 - BR.q0) * i / n; let g = -1e9;
+    for (const r of [-BR.w, -BR.w / 2, 0, BR.w / 2, BR.w]) for (const dq of [-.45, 0, .45]) { const [x, z] = brPt(Math.min(BR.q1, Math.max(BR.q0, q + dq)), r); g = Math.max(g, ground(x, z)); }
+    ys.push(Math.max(y0 + (y1 - y0) * i / n, g + .1));
+  }
+  return (DECK = { n, ys });
+}
 function onBridge(x, z, ground) {
   const [s, t] = loc(x, z), [q, r] = gq(s, t);
   if (Math.abs(r) > BR.w || q < BR.q0 || q > BR.q1) return null;
-  const [ex, ez] = W(GATE[0] + N[0] * BR.q1, GATE[1] + N[1] * BR.q1), y1 = ground(ex, ez), k = (q - BR.q0) / (BR.q1 - BR.q0);
-  return P + (y1 - P) * k * k + .12;
+  const { n, ys } = deck(ground), f = (q - BR.q0) / (BR.q1 - BR.q0) * n, i = Math.min(n - 1, Math.floor(f));
+  return ys[i] + (ys[i + 1] - ys[i]) * (f - i);
 }
 function floor(x, z, ground) {
   const b = onBridge(x, z, ground); if (b !== null) return b;
@@ -106,13 +137,17 @@ function floor(x, z, ground) {
   // in the keep: the great room and the passage through the wall to it; the wall-walks on the east and west walls
   if (s > KP.s0 && s < KP.s1 && t > KP.t0 && t < KP.t1) {
     if (s < KP.s0 + KP.T + .1 && Math.abs(t - DOOR_T) < .75) return P + KP.up;   // the doorway through the west wall, under the wall-walk
-    if (s > 18.7 && s < 19.45 && t > -1.4 && t < 9.9) return P + KP.top + .05;
+    if (s > 18.7 && s < 19.45 && t > -.3 && t < 9.9) return P + KP.top + .05;
     if (s > 10.55 && s < 11.3 && t > -1.4 && t < 9.9) return P + KP.top + .05;
     return P + KP.up;
   }
   // the porch of the forebuilding, and the steps up to it
   if (s > 7.9 && s < PORCH.s1 && t > PORCH.t0 && t < 9.5) return P + KP.up;
   if (s > STAIR.s0 && s < STAIR.s1 && t > STAIR.t0 && t <= PORCH.t0) return P + KP.up * Math.max(0, Math.min(1, (t - STAIR.t0) / (PORCH.t0 - STAIR.t0)));
+  // the timber stair up to the north wall-walk, its landing, and the wall-walk itself along the north curtain
+  { const S3 = WSTAIR, [d, o] = runAt(S3.run, s, t);
+    if (o > S3.o0 - .06 && o < S3.o1 && d > S3.d0 && d < S3.d1 + S3.land) return P + (CUR.top + .02 - P) * Math.min(1, (d - S3.d0) / (S3.d1 - S3.d0)); }
+  for (let i = 1; i < 4; i++) { const [d, o, L] = runAt(i, s, t); if (o > -.45 && o < CUR.T / 2 + .03 && d > (i === 1 ? 3.4 : -.7) && d < L + .7) return CUR.top + .02; }
   return ground(x, z);
 }
 function blocked(x, z) { return Math.abs(z - riverAt(x)) < 4; }
@@ -146,7 +181,7 @@ const STOPS = {
   westtower: [W(-6, 3), [W(-15.5, -1)[0], P + 4.4, W(-15.5, -1)[1]]],
   steps: [W(4.6, -4.8), [W(9, 6.4)[0], P + 3.4, W(9, 6.4)[1]]],
   hall: [W(12.8, 6.6), [W(17.6, 2.2)[0], P + KP.up + 1.2, W(17.6, 2.2)[1]]],
-  top: [W(19.05, 2.9), [TM.x, T0 + 2, TM.z], 46],
+  top: [W(18.95, 9.85), [TM.x, T0 + 2, TM.z], 46],   // at the south end of the east wall-walk, looking out through the corner gap to Tomen Castell
   tomen: [[TM.x + 34, TM.z + 30], [TM.x, T0 + 4, TM.z], 48],
   pass: [[42, -88], [-1780, 560, -2300], 34],
   siege: [[-30, -62], [W(4, 0)[0], P + 5, W(4, 0)[1]], 52],
@@ -170,12 +205,24 @@ function build(K) {
     layers.forEach(([y0, y1, gaps, lintel]) => wallLine(x1, z1, x2, z2, y1 - y0, T, mat, gaps || [], y0, lintel || 0));
   }
   // a parapet along the outer edge of a wall top, with merlons
-  function parapet(s1, t1, s2, t2, T, y, side) {
+  function parapet(s1, t1, s2, t2, T, y, side, ph = .7) {   // ph: where along it the first merlon stands
     const L = Math.hypot(s2 - s1, t2 - t1), us = (s2 - s1) / L, ut = (t2 - t1) / L, ns = -ut * side, nt = us * side, o = T / 2 - .27;
     const [x1, z1] = S2(s1 + ns * o, t1 + nt * o), [x2, z2] = S2(s2 + ns * o, t2 + nt * o);
     wallSeg(x1, z1, x2, z2, .95, .54, M.rubble, y);
     const ry = -Math.atan2(z2 - z1, x2 - x1);
-    for (let d = .7; d < L - .5; d += 2.1) bblock(1.05, .8, .54, M.rubble, x1 + (x2 - x1) * d / L, y + 1.35, z1 + (z2 - z1) * d / L, ry);
+    for (let d = ph; d < L - .5; d += 2.1) bblock(1.05, .8, .54, M.rubble, x1 + (x2 - x1) * d / L, y + 1.35, z1 + (z2 - z1) * d / L, ry);
+  }
+  // a wall running along t at s, from t0 to t1, w thick, from yb up to a top that slopes from y0 (at t0) to y1 (at t1):
+  // the side wall of a flight of steps, in one piece
+  function slopeWall(s, t0, t1, w, yb, y0, y1, mat) {
+    const d = t1 - t0, g = new THREE.BoxGeometry(w, 1, d), p = g.attributes.position, nm = g.attributes.normal, uv = g.attributes.uv, ts = 1.15;
+    for (let i = 0; i < p.count; i++) {
+      const lz = p.getZ(i), lx = p.getX(i), y = p.getY(i) > 0 ? y0 + (y1 - y0) * (lz + d / 2) / d : yb; p.setY(i, y);
+      const side = Math.abs(nm.getX(i)) > .5, flat = Math.abs(nm.getY(i)) > .5;
+      uv.setXY(i, (side ? lz : lx) / ts, (flat ? lz : y) / ts);
+    }
+    g.computeVertexNormals();
+    const [x, z] = S2(s, (t0 + t1) / 2), m = new THREE.Mesh(g, mat); m.position.set(x, 0, z); m.rotation.y = RY; m.castShadow = m.receiveShadow = true; scene.add(m);
   }
   // a dark opening in a wall face: shutters, an arrow loop
   const shutter = (s, t, y, w, h, ry) => { const [x, z] = S2(s, t); bblock(w, h, .14, M.darkwood, x, y, z, ry); };
@@ -200,8 +247,10 @@ function build(K) {
   // narrow loops lighting the basement
   [[K0.s1 + .02, 3], [K0.s1 + .02, 7], [K0.s0 - .02, 1.5]].forEach(([s, t]) => shutter(s, t, P + 1.6, .14, .8, RY + Math.PI / 2));
   // the wall-walks behind the parapets of the east and west walls; the roof between the gables
-  parapet(K0.s1, K0.t0, K0.s1, K0.t1, T, yT, 1); parapet(K0.s0, K0.t1, K0.s0, K0.t0, T, yT, 1);
-  { const [cx, cz] = S2((K0.s0 + K0.s1) / 2, (K0.t0 + K0.t1) / 2); roof(cx, cz, lenT - T, K0.s1 - K0.s0 - 2 * T + 1.3, yT, 4.3, M.slate, RY - Math.PI / 2, .05, M.rubble, T); }
+  // battlements along the outer edge of all four walls, meeting at the corners; the roof's gables rise from the inner
+  // part of the north and south walls, just behind the battlements, so the roof sits down inside them
+  parapet(sE, K0.t0, sE, K0.t1, T, yT, -1); parapet(sW, K0.t1, sW, K0.t0, T, yT, -1); parapet(K0.s0, tN, K0.s1, tN, T, yT, -1); parapet(K0.s1, tS, K0.s0, tS, T, yT, -1, 1.6);   // a gap at the south-east corner, to look out from the top to Tomen Castell
+  { const gt = T - .54, [cx, cz] = S2((K0.s0 + K0.s1) / 2, (K0.t0 + K0.t1) / 2); roof(cx, cz, lenT - 2 * T + gt, K0.s1 - K0.s0 - 2 * T + 1.3, yT, 4.3, M.slate, RY - Math.PI / 2, .05, M.rubble, gt); }
   // the great room: a boarded floor, the fireplace in the east wall with its 13th-century back, the table and the bed
   { const [cx, cz] = S2((sW + sE) / 2, (tN + tS) / 2); const f = block(sE - sW - T, .2, tS - tN - T, M.boards, cx, yU - .1, cz, RY); f.receiveShadow = true;
     const fm = new THREE.Mesh(new THREE.PlaneGeometry(sE - sW - T - .1, tS - tN - T - .1), M.floor); fm.rotation.set(-Math.PI / 2, 0, RY); fm.position.set(cx, yU + .015, cz); fm.receiveShadow = true; scene.add(fm); }
@@ -234,20 +283,21 @@ function build(K) {
     roof(cx, cz, PORCH.t1 - PORCH.t0 + .2, PORCH.s1 - PORCH.s0 + .2, yU + 3.0, 1.4, M.slate, RY - Math.PI / 2, .2, M.rubble, .4);
     // the drawbridge at the head of the steps, let down, and its pit below
     const [dx, dz] = S2(9, PORCH.t0 + .05); const db = block(1.5, .14, 1.6, M.boards, dx, yU - .02, dz, RY); db.castShadow = true;
-    // the steps: stone, each on its own footing
-    const n = 15;
+    // the steps: one flight of stone, built solid from the rock up, each step resting on the one below, running on up
+    // to the drawbridge; the stair's height at t is the same as the floor you walk on
+    const up = (t) => P + KP.up * Math.max(0, Math.min(1, (t - STAIR.t0) / (PORCH.t0 - STAIR.t0)));
+    const sb = lowest([S2(STAIR.s0, STAIR.t0), S2(STAIR.s1, STAIR.t0), S2(STAIR.s0, PORCH.t0), S2(STAIR.s1, PORCH.t0)]) - .4;
+    const n = 16, tEnd = PORCH.t0 - .75;
     for (let i = 0; i < n; i++) {
-      const t0 = STAIR.t0 + (PORCH.t0 - .8 - STAIR.t0) * i / n, t1 = STAIR.t0 + (PORCH.t0 - .8 - STAIR.t0) * (i + 1) / n, y = P + (KP.up) * (i + 1) / (n + 1);
-      const [x, z] = S2((STAIR.s0 + STAIR.s1) / 2, (t0 + t1) / 2); bblock(STAIR.s1 - STAIR.s0, y - P + .2, t1 - t0 + .02, M.rubble, x, P - .2 + (y - P + .2) / 2, z, RY);
+      const t0 = STAIR.t0 + (tEnd - STAIR.t0) * i / n, t1 = STAIR.t0 + (tEnd - STAIR.t0) * (i + 1) / n, y = up(t1);
+      const [x, z] = S2((STAIR.s0 + STAIR.s1) / 2, (t0 + t1) / 2); block(STAIR.s1 - STAIR.s0, y - sb, t1 - t0 + .03, M.rubble, x, (y + sb) / 2, z, RY);
     }
-    // the outer side of the steps, a low wall
-    const [ax, az] = S2(STAIR.s0 - .15, STAIR.t0), [bx, bz] = S2(STAIR.s0 - .15, PORCH.t0);
-    for (let i = 0; i < 6; i++) { const k0 = i / 6, k1 = (i + 1) / 6, y = P + KP.up * k1; wallSeg(ax + (bx - ax) * k0, az + (bz - az) * k0, ax + (bx - ax) * k1, az + (bz - az) * k1, .8, .3, M.rubble, y - .2, false); }
+    { const [x, z] = S2((STAIR.s0 + STAIR.s1) / 2, (tEnd + PORCH.t0) / 2); block(STAIR.s1 - STAIR.s0, yU - .14 - sb, PORCH.t0 - tEnd + .03, M.rubble, x, (yU - .14 + sb) / 2, z, RY); }
+    // the outer side of the steps: a wall from the rock up, its top sloping with the steps, .85 m above them
+    slopeWall(STAIR.s0 - .16, STAIR.t0 - .1, PORCH.t0 + .02, .34, sb, up(STAIR.t0) + .55, yU + .85, M.rubble);
   }
 
   // ----- the curtain wall, following the edge of the rock -----
-  const CUR = { T: 1.8, top: P + 5.2 };
-  const NORTH = [[20, -2], [17, -10], [4, -13.5], [-12, -12.5], [-20, -6]], SOUTH = [[-20, 6], [-17, 11], [-4, 13.5], [10, 10.5]];
   const centre = [-3, 0];
   [NORTH, SOUTH].forEach((line) => {
     for (let i = 0; i < line.length - 1; i++) {
@@ -262,21 +312,40 @@ function build(K) {
       // extend each run a little into the next, so the corners close
       const e1 = i === 0 ? 0 : .6, e2 = i === line.length - 2 ? 0 : .6;
       const a = [s1 - (s2 - s1) / L * e1, t1 - (t2 - t1) / L * e1], b = [s2 + (s2 - s1) / L * e2, t2 + (t2 - t1) / L * e2];
-      sWall(a[0], a[1], b[0], b[1], CUR.T, M.rubble, [[y0, CUR.top, gaps.map(([d, w]) => [d + e1, w]), gaps.length ? (line === NORTH && i === 0 ? P + 3.4 - y0 : P + 2.0 - y0) : 0]]);
+      sWall(a[0], a[1], b[0], b[1], CUR.T, M.rubble, [[y0, CUR.top, gaps.map(([d, w]) => [d + e1, w]), gaps.length ? (line === NORTH && i === 0 ? P + 3.4 - y0 : P + 2.4 - y0) : 0]]);
       parapet(a[0], a[1], b[0], b[1], CUR.T, CUR.top, side);
     }
   });
   // the gate: an arch of dressed stone and two oak leaves standing open; the postern's small door
   { const [s1, t1] = NORTH[0], [s2, t2] = NORTH[1], L = Math.hypot(s2 - s1, t2 - t1), ry = -Math.atan2(S2(s2, t2)[1] - S2(s1, t1)[1], S2(s2, t2)[0] - S2(s1, t1)[0]);
     const at = (d, o) => S2(s1 + (s2 - s1) * d / L - (t2 - t1) / L * o, t1 + (t2 - t1) * d / L + (s2 - s1) / L * o);
-    [-1, 1].forEach((k) => { const [jx, jz] = at(4.3 + k * 1.45, 0); bblock(.3, 3.5, 1.9, M.rubble, jx, P + 1.7, jz, ry);
-      const [lx, lz] = at(4.3 + k * 1.4 * .5, -1.35), leaf = block(.12, 3.0, 1.35, M.boards, lx, P + 1.55, lz, ry + Math.PI / 2 + k * .15); leaf.castShadow = true;
-      for (let j = 0; j < 3; j++) bblock(.06, .12, 1.32, M.iron, lx, P + .5 + j * 1.05, lz, ry + Math.PI / 2 + k * .15); });
+    [-1, 1].forEach((k) => { const [jx, jz] = at(4.3 + k * 1.45, 0); bblock(.3, 3.45, 1.9, M.rubble, jx, P + 1.7, jz, ry);
+      // the leaf, swung back flat against the inside of the wall beside the opening, filling the opening's height
+      const [lx, lz] = at(4.3 + k * (1.4 + .69), -CUR.T / 2 - .08), leaf = block(1.38, 3.3, .12, M.boards, lx, P + 1.7, lz, ry); leaf.castShadow = true;
+      for (let j = 0; j < 3; j++) { const [ix, iz] = at(4.3 + k * (1.4 + .69), -CUR.T / 2 - .15); bblock(1.3, .12, .04, M.iron, ix, P + .55 + j * 1.15, iz, ry); }
+      const [hx, hz] = at(4.3 + k * 1.42, -CUR.T / 2 - .1); bblock(.12, 3.3, .12, M.oak, hx, P + 1.7, hz, ry); });
+    // the lintel: a dressed beam of stone over the opening on each face, and its underside
+    [-1, 1].forEach((k) => { const [x, z] = at(4.3, k * (CUR.T / 2 + .02)); bblock(3.5, .5, .1, M.rubble, x, P + 3.62, z, ry); });
+    { const [x, z] = at(4.3, 0); bblock(2.9, .08, CUR.T + .02, M.oak, x, P + 3.37, z, ry); }
   }
-  // a timber stair up to the wall-walk, against the inside of the north wall
-  { const [s1, t1] = NORTH[2], [s2, t2] = NORTH[3];
-    for (let i = 0; i < 16; i++) { const k = .3 + i * .024, s = s1 + (s2 - s1) * k, t = t1 + (t2 - t1) * k + 1.55, [x, z] = S2(s, t); bblock(.32, .08, 1.0, M.oak, x, P + .3 + i * .31, z, RY + .07); }
-    [[.3, 1.9], [.66, 1.9]].forEach(([k, o]) => { const [x, z] = S2(s1 + (s2 - s1) * k, t1 + (t2 - t1) * k + o); const h = P + .3 + (k - .3) / .024 * .31; bblock(.14, h - P + .4, .14, M.oak, x, P + (h - P + .4) / 2 - .2, z, RY); });
+  // a timber stair up to the wall-walk, against the inside of the north wall: two strings from the ground to a landing
+  // at the top of the wall, treads between them, posts under them and a hand rail on the open side
+  { const S3 = WSTAIR, rise = CUR.top - P, run = S3.d1 - S3.d0, n = Math.round(rise / .24), ang = Math.atan2(rise, run);
+    const pt = (d, o) => S2(...onRun(S3.run, d, o)), [ax, az] = pt(0, 0), [bx, bz] = pt(1, 0), ry = -Math.atan2(bz - az, bx - ax);
+    const tilted = (w, h, dd, mat, d, o, y) => { const [x, z] = pt(d, o), m = block(w, h, dd, mat, x, y, z, ry); m.rotation.set(0, ry, 0); m.rotateZ(ang); return m; };
+    const yAt = (d) => P + rise * Math.max(0, Math.min(1, (d - S3.d0) / run));
+    const L = Math.hypot(run, rise);
+    [S3.o0 + .05, S3.o1 - .05].forEach((o) => tilted(L + .25, .3, .09, M.oak, (S3.d0 + S3.d1) / 2, o, P + rise / 2 - .12));
+    for (let k = 1; k <= n; k++) { const d = S3.d0 + run * k / (n + 1), [x, z] = pt(d - .04, (S3.o0 + S3.o1) / 2); bblock(.3, .06, S3.o1 - S3.o0 - .06, M.boards, x, yAt(d) - .03, z, ry); }
+    // the landing at the top, on the wall's edge, and the posts that carry it and the strings
+    { const [x, z] = pt(S3.d1 + S3.land / 2, (S3.o0 + S3.o1) / 2 - .03); block(S3.land, .12, S3.o1 - S3.o0 + .06, M.boards, x, CUR.top - .04, z, ry);
+      const [jx, jz] = pt(S3.d1 + S3.land / 2, S3.o1 - .08); bblock(S3.land, .22, .14, M.oak, jx, CUR.top - .2, jz, ry); }
+    [[S3.d1 + S3.land - .09, CUR.top - .1], [S3.d1 + .05, CUR.top - .1], [S3.d0 + run * .62, yAt(S3.d0 + run * .62) - .3], [S3.d0 + run * .3, yAt(S3.d0 + run * .3) - .3]].forEach(([d, top]) => {
+      const [x, z] = pt(d, S3.o1 - .08); bblock(.16, top - P + .3, .16, M.oak, x, (top + P - .3) / 2, z, ry); posts.push([x, z, .12]); });
+    // the hand rail on the open side, up the stair and along the landing
+    for (let d = S3.d0 + .25; d < S3.d1 + S3.land; d += 1.6) { const y = yAt(Math.min(d, S3.d1)), [x, z] = pt(d, S3.o1 - .06); bblock(.07, .95, .07, M.oak, x, y + .47, z, ry); }
+    tilted(L - .3, .07, .07, M.oak, (S3.d0 + S3.d1) / 2 + .1, S3.o1 - .06, P + rise / 2 + .95);
+    { const [x, z] = pt(S3.d1 + S3.land / 2, S3.o1 - .06); bblock(S3.land + .1, .07, .07, M.oak, x, CUR.top + .95, z, ry); }
   }
   // the oven in the southern corner, between the keep and the curtain, and a kitchen against the curtain beside it
   const OV = S2(5.2, 10.4);
@@ -294,7 +363,7 @@ function build(K) {
   }
   const [kns, knt] = leanTo(-4, 13.5 - .1, 3.5, 11.9, 3.0, 2.3, -1);
   { const [x, z] = S2(-.5 + kns * 2, 12.6 + knt * 2); block(1.2, .8, .9, M.wood, x, P + .4, z, RY); for (let i = 0; i < 4; i++) { const [bx, bz] = S2(-3 + i * .8 + kns * 1.6, 13.1 + knt * 1.6); cyl(.3, .3, .8, M.wood, bx, P + .4, bz, 10); } }
-  leanTo(4, -13.5, -8, -12.75, 3.4, 2.4, -1);
+  leanTo(4, -13.5, ...onRun(2, 4.3, 0), 3.4, 2.4, -1);   // the stable, ending short of the stair to the wall-walk
   // firewood stacked by the kitchen; a mounting block; a well-trough
   for (let i = 0; i < 12; i++) { const [x, z] = S2(-6.5 + (i % 4) * .25, 10.6); const l = cyl(.1, .1, 1.3, M.oak, x, P + .1 + Math.floor(i / 4) * .2, z, 7); l.rotation.set(0, RY, Math.PI / 2); }
 
@@ -309,7 +378,7 @@ function build(K) {
     sWall(sw, Q.t0, sw, Q.t1, T2, M.rubble, [[base, yF + 1.1], [yF + 1.1, yTop, [[lenT / 2, .6]], 1.3]]);
     sWall(sw + T2 / 2, tn, se - T2 / 2, tn, T2, M.rubble, [[base, yTop]]);
     sWall(sw + T2 / 2, ts, se - T2 / 2, ts, T2, M.rubble, [[base, yF + 1.1], [yF + 1.1, yTop, [[3.6, .6]], 1.3]]);
-    parapet(Q.s0, Q.t0, Q.s1, Q.t0, T2, yTop, -1); parapet(Q.s1, Q.t1, Q.s0, Q.t1, T2, yTop, -1);
+    parapet(Q.s0, tn, Q.s1, tn, T2, yTop, -1); parapet(Q.s1, ts, Q.s0, ts, T2, yTop, -1);   // on the wall's middle line: the battlements stand on its outer edge
     { const [cx, cz] = S2((Q.s0 + Q.s1) / 2, 0); roof(cx, cz, Q.s1 - Q.s0 - T2, lenT - 2 * T2 + 1.3, yTop, 3.9, M.slate, RY, .05, M.rubble, T2); }
     // the upper floor, and the hooded fireplace
     { const [cx, cz] = S2((sw + se) / 2, 0); block(se - sw - T2, .22, ts - tn - T2, M.boards, cx, yF - .11, cz, RY); }
@@ -324,20 +393,22 @@ function build(K) {
 
   // ----- the bridge over the north-east ditch -----
   {
-    const q0 = BR.q0, q1 = BR.q1, n = Math.round((q1 - q0) / 1.6), [bs, bt] = GATE;
-    const pt = (q, r) => W(bs + N[0] * q - N[1] * r, bt + N[1] * q + N[0] * r);
+    const q0 = BR.q0, q1 = BR.q1, { n, ys } = deck(G), pt = brPt;
     const ry = -Math.atan2(pt(1, 0)[1] - pt(0, 0)[1], pt(1, 0)[0] - pt(0, 0)[0]);
     for (let i = 0; i < n; i++) {
       const qa = q0 + (q1 - q0) * i / n, qb = q0 + (q1 - q0) * (i + 1) / n, [ax, az] = pt(qa, 0), [bx, bz] = pt(qb, 0);
-      const ya = onBridge(ax, az, G), yb = onBridge(bx, bz, G), L = Math.hypot(bx - ax, bz - az);
-      const d = block(L + .05, .16, BR.w * 2, M.boards, (ax + bx) / 2, (ya + yb) / 2 - .08, (az + bz) / 2, ry); d.rotation.set(0, ry, 0); d.rotateZ(Math.atan2(yb - ya, L));
+      const ya = ys[i], yb = ys[i + 1], L = Math.hypot(bx - ax, bz - az);
+      const d = block(L + .04, .16, BR.w * 2, M.boards, (ax + bx) / 2, (ya + yb) / 2 - .08, (az + bz) / 2, ry); d.rotation.set(0, ry, 0); d.rotateZ(Math.atan2(yb - ya, L));
       [-1, 1].forEach((k) => {
         const [px, pz] = pt(qa, k * (BR.w - .1)), gy = G(px, pz);
-        if (ya - gy > .4) cyl(.14, .16, ya - gy + .5, M.oak, px, (ya + gy) / 2 - .25, pz, 7);
-        cyl(.06, .06, 1.1, M.oak, px, ya + .55, pz, 6);
-        const [rx, rz] = pt((qa + qb) / 2, k * (BR.w - .1)), rl = block(L + .05, .09, .09, M.oak, rx, (ya + yb) / 2 + 1.05, rz, ry); rl.rotation.set(0, ry, 0); rl.rotateZ(Math.atan2(yb - ya, L));
+        if (ya - gy > .3) cyl(.14, .16, ya - gy + .6, M.oak, px, (ya + gy) / 2 - .3, pz, 7);   // the trestle legs, into the rock
+        if (i % 2 === 0) cyl(.06, .06, 1.12, M.oak, px, ya + .54, pz, 6);
+        const [rx, rz] = pt((qa + qb) / 2, k * (BR.w - .1)), rl = block(L + .04, .09, .09, M.oak, rx, (ya + yb) / 2 + 1.05, rz, ry); rl.rotation.set(0, ry, 0); rl.rotateZ(Math.atan2(yb - ya, L));
       });
     }
+    // the last rail posts, and a stone sill under each end of the bridge, set into the ground
+    [-1, 1].forEach((k) => { const [px, pz] = pt(q1, k * (BR.w - .1)); cyl(.06, .06, 1.12, M.oak, px, ys[n] + .54, pz, 6); });
+    [[q0 + .25, ys[0]], [q1 - .2, ys[n]]].forEach(([q, y]) => { const [x, z] = pt(q, 0), g = Math.min(G(...pt(q, -BR.w)), G(...pt(q, BR.w)), G(x, z)); bblock(.9, y - .16 - g + .5, BR.w * 2 + .5, M.rubble, x, (y - .16 + g - .5) / 2, z, ry); });
   }
 
   // ----- Tomen Castell: the older tower on its rock, already old -----
@@ -347,7 +418,7 @@ function build(K) {
     const tops = [6.5, 5.2, 7.2, 4.4];
     [[[-hw, -hd + T3 / 2], [hw, -hd + T3 / 2]], [[hw - T3 / 2, -hd], [hw - T3 / 2, hd]], [[hw, hd - T3 / 2], [-hw, hd - T3 / 2]], [[-hw + T3 / 2, hd], [-hw + T3 / 2, -hd]]].forEach(([a, b], i) => {
       const [x1, z1] = Pt(...a), [x2, z2] = Pt(...b);
-      wallLine(x1, z1, x2, z2, tops[i] + 1.5, T3, M.rubble, i === 2 ? [[5, 1.2]] : [], ty - 1.5, i === 2 ? 3.5 : 0);
+      wallLine(x1, z1, x2, z2, tops[i] + 1.5, T3, M.rubble, i === 2 ? [[5, 1.5]] : [], ty - 1.5, i === 2 ? 4.7 : 0);   // the door: its head 2.9 m above the floor
       // the broken top of the wall
       for (let k = 0; k < 4; k++) { const f = .15 + k * .22, h = .4 + R() * 1.2; bblock(1.6 + R(), h, T3 - .2, M.rubble, x1 + (x2 - x1) * f, ty + tops[i] + h / 2 - .1, z1 + (z2 - z1) * f, -Math.atan2(z2 - z1, x2 - x1)); }
     });
