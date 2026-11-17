@@ -321,3 +321,7 @@ PEOPLE_LONG.update(_HO.LONG)
 # ---------- the fuller place pages (src/place_long.py, src/place_long_*.py); kept last so they take the place of the shorter text ----------
 import place_long as _PLL  # noqa: E402
 PLACE_LONG.update({_k: (_v["en"], _v["cy"]) for _k, _v in _PLL.LONG.items()})
+for _k, _v in _PLL.GROW_REST.items():  # more text for places whose text comes from elsewhere (src/place_grow_*.py)
+    if _k not in PLACE_LONG:
+        raise SystemExit(f"src/place_long: '{_k}' is grown but has no text to grow")
+    PLACE_LONG[_k] = (list(PLACE_LONG[_k][0]) + list(_v["en"]), list(PLACE_LONG[_k][1]) + list(_v["cy"]))
