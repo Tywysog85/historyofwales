@@ -19,7 +19,7 @@ INDEXNOW_KEY = "0f018dbe52162810deccbb68ce860fd8"   # public by design: the key 
 # Search engines' "prove this site is yours" codes, added as <meta name="..." content="..."> to every page.
 # To add one: paste the code the search engine shows (only the part inside content="...") after its name.
 SITE_VERIFY = {
-    "yandex-verification": "",   # Yandex Webmaster (webmaster.yandex.com): Add site -> Meta tag
+    "yandex-verification": "3e8cc9c1dbdb13bf",   # Yandex Webmaster (webmaster.yandex.com); verified by the file src/static/yandex_3e8cc9c1dbdb13bf.html too
 }
 LASTMOD_FILE = "seo-lastmod.json"                    # page -> [content fingerprint, date it last changed]
 AUTHOR = None   # the author's name (set by build.py from src/about.py); None: articles are credited to the site

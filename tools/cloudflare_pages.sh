@@ -63,6 +63,7 @@ check "/en/people/$person" 200
 check /en/people/ 200
 check /cy/pobl/ 200
 check /googleb4b93346f82eac6d.html 200
+check /yandex_3e8cc9c1dbdb13bf.html 200
 check "/$key" 200
 check /robots.txt 200
 check /sitemap.xml 200
