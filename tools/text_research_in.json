@@ -6,103 +6,17 @@
  "cy_chars": 3000,
  "items": [
   {
-   "key": "p-brut",
+   "key": "p3-gerald",
    "raw": [
-    "https://archive.org/download/brutytywysogiono00cara/brutytywysogiono00cara_djvu.txt"
+    "https://archive.org/download/itinerarythroug00girauoft/itinerarythroug00girauoft_djvu.txt"
    ]
   },
   {
-   "key": "p-lloyd2",
+   "key": "p3-usk",
    "raw": [
-    "https://archive.org/download/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
+    "https://archive.org/download/chroniconadaedeu00adamuoft/chroniconadaedeu00adamuoft_djvu.txt",
+    "https://archive.org/download/cu31924019886286/cu31924019886286_djvu.txt"
    ]
-  },
-  {
-   "key": "p-lloyd1",
-   "raw": [
-    "https://archive.org/download/historyofwalesfr01lloyuoft/historyofwalesfr01lloyuoft_djvu.txt"
-   ]
-  },
-  {
-   "key": "p-gruffudd",
-   "raw": [
-    "https://archive.org/download/cu31924028052482/cu31924028052482_djvu.txt"
-   ]
-  },
-  {
-   "key": "p-usk",
-   "raw": [
-    "https://archive.org/download/chroniconadaedeu00adamuoft/chroniconadaedeu00adamuoft_djvu.txt"
-   ]
-  },
-  {
-   "key": "p-gerald",
-   "raw": [
-    "https://www.gutenberg.org/files/1148/1148-0.txt",
-    "https://gutenberg.pglaf.org/1/1/4/1148/1148.txt",
-    "https://archive.org/advancedsearch.php?q=title%3A%28itinerary+through+wales%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json",
-    "https://archive.org/advancedsearch.php?q=title%3A%28historical+works+of+giraldus%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json"
-   ]
-  },
-  {
-   "key": "b2-cadfan",
-   "wiki": "Battle_of_Cadfan"
-  },
-  {
-   "key": "b2-mametz",
-   "wiki": "Mametz_Wood"
-  },
-  {
-   "key": "b2-rhuddlan",
-   "wiki": "Battle_of_Rhuddlan"
-  },
-  {
-   "key": "b2-gwenllian",
-   "wiki": "Gwenllian_ferch_Gruffydd"
-  },
-  {
-   "key": "b2-welshlongbow",
-   "wiki": "English_longbow"
-  },
-  {
-   "key": "b2-owain-gwynedd",
-   "wiki": "Owain_Gwynedd"
-  },
-  {
-   "key": "b2-gruffudd-ap-cynan",
-   "wiki": "Gruffudd_ap_Cynan"
-  },
-  {
-   "key": "b2-rhys-ap-tewdwr",
-   "wiki": "Rhys_ap_Tewdwr"
-  },
-  {
-   "key": "b2-trahaearn",
-   "wiki": "Trahaearn_ap_Caradog"
-  },
-  {
-   "key": "b2-rhys-gethin",
-   "wiki": "Rhys_Gethin"
-  },
-  {
-   "key": "b2-edmund-mortimer",
-   "wiki": "Edmund_Mortimer_(1376–1409)"
-  },
-  {
-   "key": "b2-gruffudd-ab-owain",
-   "wiki": "Gruffudd_ab_Owain_Glyndŵr"
-  },
-  {
-   "key": "b2-usk-castle",
-   "wiki": "Usk_Castle"
-  },
-  {
-   "key": "b2-pilleth",
-   "wiki": "Pilleth"
-  },
-  {
-   "key": "b2-chirk",
-   "wiki": "Chirk_Castle"
   }
  ]
 }
