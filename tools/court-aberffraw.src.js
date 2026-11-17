@@ -249,7 +249,7 @@ function build(K) {
       for (let i = 0; i < 9; i++) { const a = i / 8 * Math.PI, b = new THREE.Mesh(new THREE.SphereGeometry(.11, 8, 6), M.stone); b.position.set(ax - .1, y0 + 2.6 + Math.sin(a) * 1.13, CH.z + Math.cos(a) * 1.13); scene.add(b); }
       [-1, 1].forEach((k) => bblock(.3, 2.6, .3, M.stone, ax, y0 + 1.3, CH.z + k * .95, 0)); bblock(.1, 2.5, 1.6, M.darkwood, N.x0 + .2, y0 + 1.25, CH.z, 0); }
     // the churchyard wall, round, and the stones of the graves
-    const rr = 24; for (let i = 0; i < 28; i++) { const a0 = i / 28 * 6.283, a1 = (i + 1) / 28 * 6.283; if (i === 13 || i === 0) continue; const x1 = CH.x + 2 + Math.cos(a0) * rr, z1 = CH.z + Math.sin(a0) * rr, x2 = CH.x + 2 + Math.cos(a1) * rr, z2 = CH.z + Math.sin(a1) * rr; wallSeg(x1, z1, x2, z2, 1.2, .7, M.rubble, Math.min(G(x1, z1), G(x2, z2)) - .2); }
+    const rr = 24; for (let i = 0; i < 28; i++) { const a0 = i / 28 * 6.283, a1 = (i + 1) / 28 * 6.283; if (i === 13 || i === 0) continue; const x1 = CH.x + 2 + Math.cos(a0) * rr, z1 = CH.z + Math.sin(a0) * rr, x2 = CH.x + 2 + Math.cos(a1) * rr, z2 = CH.z + Math.sin(a1) * rr; const g1 = G(x1, z1), g2 = G(x2, z2), lo = Math.min(g1, g2) - .5; wallSeg(x1, z1, x2, z2, (g1 + g2) / 2 + 1.2 - lo, .7, M.rubble, lo); }   // sunk into the ground, so no gap shows under it on a slope
     for (let i = 0; i < 26; i++) { const a = R() * 6.283, r = 9 + R() * 12, x = CH.x + 2 + Math.cos(a) * r, z = CH.z + Math.sin(a) * r; if (Math.abs(z - CH.z) < 2.5 && x < CH.x) continue; bblock(.5, .7 + R() * .3, .12, M.stone, x, G(x, z) + .3, z, R() * .3); }
   }
 
