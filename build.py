@@ -1342,6 +1342,8 @@ def person_page(p):
             + (f' <a href="people.html?field={P2.FIELD[slug]}">{bi(*fld)}</a>' if fld else "") + '</div>' + first_badge(slug))
     rl = realm_links(f"person-{slug}.html") + ft_link_for_person(f"person-{slug}.html") + saints_links(f"person-{slug}.html") + lit_link(slug)
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
+    lib_btn = LIB.read_btn(f"person-{slug}.html")   # a life of this person printed in full in the library (src/library.py)
+    meta += f'<p class="l-links">{lib_btn}</p>' if lib_btn else ""
     coded = any(a.startswith(("## ", "> ", "|| ")) for a in long_en)
     body = prose_bi(long_en, long_cy, cls="story prose", figs=(full or {}).get("figs")) if coded else paras(long_en, long_cy)  # a fuller page may have pictures ("!! key" in its figs)
     if full:  # laid out like a long read
