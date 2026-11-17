@@ -1,0 +1,94 @@
+=== SOURCE: https://coflein.gov.uk/en/site/301165/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/301165)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Mond Nickel Works, Clydach, Swansea
+Details
+Images
+Related Sites
+Related Archives
+Title Mond Nickel Works, Clydach, Swansea
+NPRN 301165
+Map Reference SN60SE
+Grid Reference SN6960001350
+Unitary (Local) Authority Swansea
+Old County Glamorgan
+Type Of Site SMELTING WORKS
+Period Post Medieval, 19th Century
+Loading Map
+Description Mond Nickel Works, Clydach were established in 1902 by the Mond Nickel Co to refine nickel matte from Canada by means of the nickel carbonyl process. This was devised by Sir Ludwig Mond (1839-1909) and involved the use of carbon monoxide. Ownership passed to INCO in 1928 and the company's successor, Vale, still operates the plant. 'The Mond' is the last nonferrous works in the Swansea valley and occupies an extensive site between the canal and the River Tawe. The main frontage is a modest two-storey block built of red brick with round-headed openings. Opposite the main entrance, in a paved enclosure, there is a statue of Sir Ludwig Mond.
+Gasholders were marked on OS maps from 1969 to present. The gasholder are Wiggins type dry gasholder, the first being built in 1958 and the last in 1970. The gasholders are used to store gases used in the nickel refining process.
+Sources:
+Site entry from "A Guide to the Industrial Archaeology of the Swansea Region", Association for Industrial Archaeology, 2nd Edition, 1989
+Site entry by Stephen Hughes for Buildings of Glamorgan, John Newman, 1995
+RCAHMW, 8 September 2011.
+
+=== SOURCE: https://ui.adsabs.harvard.edu/abs/2001ScTEn.278...45T FAILED HTTP Error 405: Not Allowed
+
+=== SOURCE: https://web.archive.org/web/20070704164246/http://home.clara.net/tirbach/HelpPagepearlsSwansea4.html#Economic
+TITLE: Swansea and its hinterland [4]
+Swansea and its hinterland [4]
+31 captures
+23 Nov 2001 - 08 Aug 2024
+Jun
+JUL
+Aug
+04
+2006
+2007
+2008
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20070704164246/http://home.clara.net:80/tirbach/HelpPagepearlsSwansea4.html
+Swansea and its hinterland ... [4]
+Economic Development of Swansea and of the Swansea District to 1921
+Economic Development of Swansea and of the Swansea District to 1921
+This is a series of substantial extracts from "The Economic Development of Swansea and of the Swansea District to 1921". By D Trevor Williams. University College of Swansea ; Pamphlet 4. 1940 .
+After the initial general introduction I will generally confine extracts to factual data and will try not to duplicate subjects existing already on Swansea, its Port and Trade and their Development
+There is a list of Contents of this book on Gareth's Help Page
+Preface ;
+"The economic development of the Swansea District reflects the interplay of a number of factors; there are periods of slow and gradual progress, of stagnation and retardation, and times of remarkable industrial acceleration and progressive expansion. In the following account, an attempt has been made to trace the stages in the economic history of Swansea and its geographic hinterland, to recognise and assess the contribution of complex factors --natural resources and human effort, native and external
+to the region--and to furnish evidence and documentation in so far as the prescribed limits of this publication would allow.
+There is a lack of suitable material for the period before AD 1400. Progress was gradual and intermittent during the C15 and C16 when, although coal-mining , the smelting of mineral ores, and some amount of maritime trade had been established, the region must have remained largely self sufficing and agricultural in character. The foundations of metallurgical industries were well and truly laid in the C18, and were accompanied by extensive exploitation of the coal reserves of the entire region. Maritime trade
+expanded. Adjustments were necessary to cope with the industrial revolution rapidly taking place ; harbour improvements, new modes of transport by road, canal, and rail resulted ; suitable locations were found for new works ; factories were reconstructed to deal with changing industries, copper, lead, zinc, iron, steel, and tinplates ; the influx of capital and labour had far reaching effects upon settlement, housing, social and cultural amenities etc.
+The author regrets that he has not been able to deal more fully with the lives of those "big men" of industry and inventive skill to whose initial efforts and courage, sometimes unrewarded financially, a great deal of the industrial prosperity of the region during the past 150 years is due. Economic conditions are not static but, given a favourable geographical location, a wealth of natural resources, and a virile and adaptable people, the adjustments and readjustments, which have to be made to meet
+changing conditions, are always possible.
+The lessons and experiences of the past enlighten the present ; even wars reveal errors and maladjustments, and may teach the urgent need for decentralization and redistribution of industries unfavourably located under modern state and world conditions.............."
+[Based on The Economic Development of Swansea and of the Swansea District to 1921. By D Trevor Williams. University College of Swansea Pamphlet 4. 1940 Gareth]
+Pre C19 Developments
+The military conquests of South Wales from the close of the C11 onwards had resulted in the creation of several lordships-marcher directly related to the many strategic castles. Swansea became the chief borough town in the lordship of Gower whose limits were, broadly the rivers Loughor and Tawe on west and east, the Bristol Channel on the south, and the Cathan, Twrch and Amman rivers on the north. East of the lower Tawe was the lordship of Kilvey.
+Swansea became a regional frontier town. It commanded the most vulnerable approach from the east and north into the peninsula of Gower ; it controlled the ferry route across the Tawe; and was situated upon the boundary of two distinct and contrasting regions both agriculturally and humanly at this period.
+Early
+shipping ;
+During the years 1709-12 the following Swansea ships are recorded in the port books
+Mary and Susannah-40 tons
+John and Mary-72 tons
+Mary and Ann-56 tons
+Philip and Mary-56 tons
+John and Sarah-60 tons
+William-84 tons
+Peace of Swansea-87 tons
+Their captains bore the familiar Welsh names of Harry, Bevan, Maddocks, and Vaughan.
+The total tonnage of coasting vessels belonging to the port of Swansea in 1709 was 2148 tons.
+The colliers trading in the Bristol Channel ports generally carried additional cargoes of pastoral products including live animals, wool, stockings, hats, gloves, bacon, butter, oatmeal etc.
+Some extracts from the Bridgwater [SOM] port book illustrates this;
+11 June 1682, landed from a Swansea boat;- 
+
+=== SOURCE: https://www.swanseamuseum.co.uk/whats-on/past-exhibitions/copperopolis FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.swanseamuseum.co.uk'. (_ssl.c:1081)>
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://doi.org/10.1016%2Fs0048-9697(00)00887-1
+https://pubmed.ncbi.nlm.nih.gov/11669276
