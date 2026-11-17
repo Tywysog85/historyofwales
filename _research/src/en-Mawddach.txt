@@ -1,0 +1,273 @@
+=== SOURCE: https://www.cyclingnorthwales.co.uk/pages/rte_mawddach.htm
+TITLE: Mawddach Trail Circular Cycle Ride from Penmaenpool
+Mawddach Trail Circular Cycle Ride from Penmaenpool
+Home
+Rides
+& Routes
+News
+Cycle Life
+Gallery
+1887
+Sketchbook
+New pages
+CTC
+Links
+Site Map
+Contac t
+Back to On road
+Routes Off road
+Routes
+Mawddach Trail Circular
+Cycle Ride from Penmaenpool
+(If
+preferred the ride can be started from Dolgellau )
+This must be one of the best short cycle rides
+in Wales combining spectacular mountain and coastal scenery and with a totally unspoilt estuary trail.
+Most people 'do' the justly famous Mawddach Trail by cycling there and back from
+Dolgellau to Barmouth. This ride adds a new dimension by cycling most of the
+outward leg on a quiet mountain lane under the beetling crags of Cadair Idris, passing the lovely
+Cregennen Lakes and offering a
+stunning view of the coast from on high. The long 900 foot ascent is all
+in the first third of the ride and is never very steep (except perhaps briefly
+just after the lakes) and is in any case interspersed with more level
+sections.
+The
+descent, however, after the Cregennen Lakes is very steep and has several
+hairpin bends and so it is essential to take care and ensure that brakes are in
+good condition.
+John Ruskin said that only one other journey in the world had views to compare
+with the one from Dolgellau to Barmouth, and that was the journey from Barmouth
+to Dolgellau.
+Route: Penmaenpool
+- Dolgellau - Cregennen Lakes - Arthog - Barmouth - Penmaenpool Map: OS 50,000
+Landranger No. 124 Porthmadog & Dolgellau. Photos of the ride
+Distance:
+22 miles
+Ascent:
+900 ft. (240 m.) The gradients are moderate with a brief steep ascent after
+the lakes.
+Start:
+Penmaenpool RSPB centre (free parking) Grid Ref: 695184 or alternatively one
+can start from the long stay car park (�3.50) at Dolgellau (Grid Ref: 175178) which
+is close to the short stay car park through which the ride goes.
+The Ride
+From
+the car park at Penmaenpool follow the Mawddach Trail to Dolgellau.
+At
+Dolgellau go through the car park and Turn Right on to the road
+Follow
+the Town Centre signs
+Turn
+Right at T Junction and follow the Barmouth (A493) signs
+Near
+outskirts of town Fork Left signposted Cader Idris & Nat. Cycle Rte. 8 and
+start the long ascent - the views become steadily more and more impressive
+After
+6 miles Turn Right signposted Llynnau Cregennen Lakes
+Pause
+to admire the Lakes and after a final short steepish ascent pause again to drink
+in the stunning coastal views before starting the dramatic descent. Take care as
+it is steep with narrow hairpin bends.
+Turn
+Left at the A493 and enter Arthog
+After
+a third of a mile Turn First Right by a green corrugated shed
+After
+a quarter of a mile Turn Left on to the Mawddach Trail
+Follow
+the trail and eventually cross estuary by causeway and toll bridge (toll - �1
+return)
+Turn
+Left at main road in Barmouth (Take care, this is a rather abrupt junction on a
+steep little hill - it is safest to dismount.)
+Turn
+First Left at the harbour and follow the road round to the main seafront
+After
+visiting Barmouth return to the start of the Mawddach trail taking great care
+with the Right Turn down to the toll bridge.
+Follow
+the trail along the estuary back to the starting point at Penmaenpool
+Points of Interest
+The
+Mawddach Trail runs for 9 miles from Dolgellau to Barmouth along a disused
+railway track beside the beautiful estuary of the river
+Mawddach. The far side of the river is dominated by the shapely Rhinog hills. The track surface is mostly compacted rather than tar macadam but is
+easy to cycle on. There are occasional picnic areas and viewpoints and little
+nature reserves. See also our page Mawddach
+Trail Cycleway
+Dolgellau
+is an old stone-built town full of character and dominated by the towering
+Cadair Idris.
+Barmouth
+is a popular holiday resort surrounded by hills and with great expanses of sand.
+It is reached by crossing the estuary via the long causeway and bridge, vantage
+points that provide one of the highlights of the ride.
+The
+Cregennen Lakes (National Trust) are delightful mountain tarns with an air
+of remoteness and tranquillity.
+Plas Gwyn
+- holiday cottage conveniently close to the Mawddach Trail and
+the owner is a keen cyclist!
+Sunray Guest House ,
+Barmouth, offers accommodation with secure cycle parking
+Sunnysands Caravan Park near Barmouth offers caravan hire and touring
+pitches
+Photos of the ride
+Back
+to On road Routes
+Off road
+Routes
+Top
+
+=== SOURCE: https://www.grahamhall.org/mawddach/index.html
+TITLE: An Integrated Meteorological / Hydrological Model for the Mawddach Catchment
+An Integrated Meteorological / Hydrological Model for the Mawddach Catchment
+Preface
+Acknowledgements
+Mawddach-Wnion catchment location map
+Publications related to the project
+1. Introduction
+1.1 Objectives of the study
+Flooding in the Mawddach and Wnion catchments
+Hypotheses
+Synopsis of chapters
+References
+1.2 The Study Area
+Geology
+Geomorphology
+Soils
+Vegetation
+Industrial development
+Summary
+References
+2. Meteorology
+2.1 Meteorological Principles
+Theories of midlatitude cyclone structure
+Orographic effects on rainfall
+Convective storms
+Summary
+References
+2.2 Rainfall in the Mawddach catchment
+Rainfall monitoring
+Classification of rainfall patterns
+The extended rainfall period of February 2004
+July 2001 exceptional rainfall event
+Summary
+References
+2.3 Meteorological modelling
+Using atmospheric soundings
+Summary
+References
+2.4 The MM5 modelling system
+Configuring and running the MM5 model
+Frontal rainfall events
+Statistical analysis
+Rainfall radar
+Optimisation of MM5 models using a neural network
+Structure of frontal events
+Squall line convection
+Summary
+References
+3. Catchment Hydrology
+3.1 Hydrological modelling systems
+Summary
+References
+3.2 Hillslope hydrology
+Subcatchments and river reaches
+River channel surveying
+Hydrograph recording
+Soil shallow stormflow
+Watershed Modelling System
+Results of model runs
+Summary
+References
+3.3 Sediment movement
+Sediment accumulation around Dolgellau
+Approaches to sediment modelling
+GSTARS sediment models for the Mawddach catchment
+Summary
+References
+3.4 River and floodplain processes
+Dolgellau flood modelling
+Effects of floodplain forestry on water flow
+Calibration of floodplain forestry models
+Simulation of floodplain forestry schemes for the Wnion valley
+River-groundwater interactions
+Afon Wen groundwater model
+Summary
+References
+3.5 Peat blanket bogs
+Hydrology of blanket bogs
+Blanket peat in the Mawddach catchment
+Waen y Griafolen case study
+Waen y Griafolen groundwater model
+Summary
+References
+3.6 The Mawddach estuary
+Tidal flows in the estuary
+Estuary hydrological modelling
+Upper basin model
+Sediment modelling
+Summary
+References
+4. Integrated catchment modelling
+4.1 Integrated meteorological-hydrological models
+Requirements for a Mawddach integrated model
+Mathematical basis for the hillslope model
+Summary
+References
+4.2 Developing the Mawddach hillslope model
+Creating an initialisation file
+Running the hillslope program
+Summary
+References
+4.3 Validation of the hillslope model
+Validation for runoff monitoring sites
+Channel routing
+Waen y Griafolen blanket bog model
+Summary
+References
+4.4 Results of runs of the integrated model
+Configuration for distributed processing
+Frontal storms of February 2004
+Convective storm of July 2001
+Summary
+References
+5. Discussion
+5.1 Meteorology
+Rainfall forecasting
+Meteorological modelling
+Future developments in meteorological modelling
+References
+5.2 Hydrology
+Hillslope runoff
+River flows
+Groundwater effects
+Peat blanket bogs
+Floodplain overbank discharge
+River sediment
+Tidal estuary
+5.3 Catchment modelling
+6. Conclusions and Recommendations
+Appendices
+A: User guide for the Hillslope Model
+B: Subcatchment descriptions
+C: Hydrograph site calibration
+Full list of references
+
+=== SOURCE: https://www.mawddachtrail.co.uk/
+TITLE: The Mawddach Trail
+(opened as https://mawddachtrail.co.uk/)
+The Mawddach Trail
+The Mawddach Trail footpath walk and cycle route winds for 9.5 miles (15km) along the disused railway track on the southern edge of the spectacular Mawddach estuary. Whilst the trail can be joined at several points it starts at the picturesque market town of Dolgellau and finishes by crossing the iconic railway bridge over the mouth of the estuary into Barmouth.
+Barmouth Railway Bridge
+The Mawddach Trail is a stunning multi-use path following the old disused railway line along the edge of the beautiful Mawddach estuary in Southern Snowdonia. The almost exclusively traffic–free route, which is owned by the Snowdonia National Park, is clearly marked and can be easily followed. It is essentially flat, has a fairly even surface and for most of its length is at least 3 metres wide, and as such it is suitable for walkers, cyclists and wheelchair users.
+The trail stretches for fifteen kilometres (nine and a half miles) between Dolgellau (starting at the car park besides the bridge) and Barmouth and can be joined at several points, including Pont y Wernddu, Penmaenpool/Taicynhaeaf, Arthog and Morfa Mawddach.
+Bus services run on either side of the estuary, and there are train stations at Morfa Mawddach and Barmouth. It is not, however, without its challenges, albeit small ones. There is a narrow footbridge with a steep up-ramp between Dolgellau and Pont y Wernddu, which may present a hazard for wheelchair and trike users, and the National Park suggests that such users join the trail at the Pont y Wernddu car park. Equally, the exit from Barmouth Toll Bridge to the busy A496 is very steep and joins the road on a blind corner with no footpath. Everyone needs to take care here.
+In return for these small inconveniences, you get access to one of the most spectacular Railway Walks that Britain has to offer. There are stunning views across to Diffwys and the Rhinogs, and up the estuary to Y Garn and the Arans beyond Dolgellau. Pretty much the whole of the estuary is listed as a site of special scientific interest, there are two RSPB reserves (Taicynhaeaf and Arthog), and a whole host of historical sites to ponder over as you make your way through this beautiful landscape.
+To find out more about the social, industrial and natural history of the estuary, why not buy a detailed guide to the Mawddach Trail
+The Mawddach Trail | Mawddach Trail Guidebook | Bike Rental
+
+=== SOURCE: https://web.archive.org/web/20060501093725/http://www.gtj.org.uk/blowup.php?lang=en&id=389&t=1 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.nli.org.il/en/authorities/987007549099405171 FAILED HTTP Error 403: Forbidden
