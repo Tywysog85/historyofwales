@@ -94,3 +94,25 @@ GROW["rhygyfarch"] = dict(en=[
     "## Ei fab Sulien",
     "Ei unig athro, meddid, oedd ei dad ei hun. Gadawodd Rhygyfarch fab, a enwyd yn Sulien ar ôl ei daid, a fagwyd gan glerigwyr Llanbadarn Fawr ac a ddaeth yn adnabyddus yno fel athro yn ei hawl ei hun. Bu farw’r Sulien iau yn 1146.[[cite:k3-rhyg2-dwb]]",
 ])
+
+GROW["lifris"] = dict(en=[
+    "## The book and its copy",
+    "Lifris’s Life of Cadog is the longest and most important of the lives in the great book of saints known as Cotton Vespasian A. xiv. It was copied by at least nine scribes in the last third of the twelfth century, most likely in the Benedictine priory of Monmouth, and the Welsh scholar Sir John Price later wrote his notes in it.[[cite:ps-cadog,saints-vesp]]",
+    "## The saint of the stags",
+    "The story of Cadog tells how his uncle, King Pawl of Penychen, gave him a valley where a white boar had shown him the place. Two stags came out of the forest to help drag the timber for his church, and so the stream was called Nant Carfan, the stream of the stags. Before that, the name may have been Nant Carw-fan, from carw, a deer, as other streams were named after swift animals. There Cadog built a monastery, a college and a hospital.[[cite:ps-cadog-wiki,lp-llancarfan-cy]]",
+    "As a boy he was sent to learn from Tathyw at Caerwent, and later he studied for three years in Ireland and with Bachan of Italy. Churches in Cornwall, Brittany, Dyfed and Scotland were founded in his name. In Brittany he settled on an island in the river Etel, still called L’Île de Cado, and some thirty Breton places carry his name.[[cite:sa-cadog-wiki,ps-cadog-wiki]]",
+    "The Triads name him with Illtud and Peredur as one of the three keepers of the Grail, and as Cattwg Ddoeth, Cadog the Wise, his sayings were gathered into the Myvyrian Archaiology.[[cite:ps-cadog-wiki]]",
+    "## Llancarfan",
+    "Llancarfan, in the Vale of Glamorgan between Cowbridge and Barry, was a great centre of learning in early Wales. By tradition the gospel book of Gildas was kept there, and in the church is a stone with a Latin inscription of the eleventh or early twelfth century. Viking raiders plundered the clas in 988, and when the Normans took Morgannwg, Llancarfan was given to St Peter’s Abbey in Gloucester.[[cite:lp-llancarfan-cy]]",
+    "In the twelfth century Caradog of Llancarfan, who lived in the time of Geoffrey of Monmouth, wrote another Life of Cadog, and in his too Arthur plays a great part. In the church today, wall paintings of the fifteenth century, found under the whitewash in 2008, include one of only three pictures of Saint George in the churches of Wales.[[cite:pm-caradog-wiki,pxs-ell-llc]]",
+], cy=[
+    "## Y llyfr a’i gopi",
+    "Buchedd Cadog gan Lifris yw’r hwyaf a’r bwysicaf o’r bucheddau yn y llyfr mawr o saint a elwir Cotton Vespasian A. xiv. Fe’i copïwyd gan o leiaf naw ysgrifydd yn nhraean olaf y ddeuddegfed ganrif, ym mhriordy Benedictaidd Trefynwy yn ôl pob tebyg, ac ysgrifennodd yr ysgolhaig o Gymro Syr John Prys ei nodiadau ynddo wedyn.[[cite:ps-cadog,saints-vesp]]",
+    "## Sant y ceirw",
+    "Mae stori Cadog yn adrodd sut y rhoddodd ei ewythr, y Brenin Pawl o Benychen, ddyffryn iddo lle’r oedd baedd gwyn wedi dangos y fan iddo. Daeth dau garw allan o’r goedwig i helpu i lusgo’r coed ar gyfer ei eglwys, ac felly galwyd y nant yn Nant Carfan, nant y ceirw. Cyn hynny, efallai mai Nant Carw-fan oedd yr enw, o’r gair carw, fel yr enwyd nentydd eraill ar ôl anifeiliaid chwim. Yno cododd Cadog fynachlog, coleg ac ysbyty.[[cite:ps-cadog-wiki,lp-llancarfan-cy]]",
+    "Yn fachgen fe’i hanfonwyd i ddysgu gan Tathyw yng Nghaer-went, ac yn ddiweddarach astudiodd am dair blynedd yn Iwerddon a chyda Bachan o’r Eidal. Sefydlwyd eglwysi yn ei enw yng Nghernyw, Llydaw, Dyfed a’r Alban. Yn Llydaw ymsefydlodd ar ynys yn afon Etel, a elwir o hyd yn L’Île de Cado, ac mae tua deg ar hugain o leoedd yn Llydaw yn cario’i enw.[[cite:sa-cadog-wiki,ps-cadog-wiki]]",
+    "Mae’r Trioedd yn ei enwi gydag Illtud a Pheredur yn un o dri cheidwad y Greal, ac fel Cattwg Ddoeth casglwyd ei ddywediadau i’r Myvyrian Archaiology.[[cite:ps-cadog-wiki]]",
+    "## Llancarfan",
+    "Roedd Llancarfan, ym Mro Morgannwg rhwng y Bont-faen a’r Barri, yn ganolfan dysg fawr yng Nghymru gynnar. Yn ôl traddodiad cedwid llyfr efengylau Gildas yno, ac yn yr eglwys mae carreg ag arysgrif Ladin o’r unfed ganrif ar ddeg neu ddechrau’r ddeuddegfed. Anrheithiwyd y clas gan Lychlynwyr yn 988, a phan gipiodd y Normaniaid Forgannwg, rhoddwyd Llancarfan i Abaty Sant Pedr yng Nghaerloyw.[[cite:lp-llancarfan-cy]]",
+    "Yn y ddeuddegfed ganrif ysgrifennodd Caradog o Lancarfan, a oedd yn byw yn oes Sieffre o Fynwy, Fuchedd arall i Gadog, ac yn honno hefyd mae gan Arthur ran fawr. Yn yr eglwys heddiw, mae’r paentiadau wal o’r bymthegfed ganrif, a ddarganfuwyd dan y gwyngalch yn 2008, yn cynnwys un o ddim ond tri llun o Sant Siôr yn eglwysi Cymru.[[cite:pm-caradog-wiki,pxs-ell-llc]]",
+])
