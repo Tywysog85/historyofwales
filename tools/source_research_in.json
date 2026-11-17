@@ -1,7 +1,7 @@
 {
  "branch": "claude/project-thread-j63wma",
  "out": "_research/need",
- "shards": 10,
+ "shards": 3,
  "read": 0,
  "chars": 250000,
  "threads": 6,
@@ -71,1582 +71,202 @@
    "chars": 250000
   },
   {
-   "key": "need-g15-flag_emoji_and_1999_bassey",
+   "key": "need-g31-g31_conwy_1401",
    "urls": [
-    "https://blog.emojipedia.org/emoji-flags-approved-for-england-scotland-wales/",
-    "https://www.unicode.org/L2/L2016/16180r-eng-scot-wales-flags.pdf",
-    "https://royalmint.com/link/f42a20f8533a43689c8f9fe414a662f0.aspx"
+    "https://owain-glyndwr.wales/timeline/timeline_1401.html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g17-tx_llywydd_wiki_Elis_Thomas_first_Presiding_Officer_1999_201",
+   "key": "need-g31-g31_hyddgen_memorial",
    "urls": [
-    "https://senedd.wales/senedd-now/news/tribute-to-lord-dafydd-elis-thomas/",
-    "https://nation.cymru/news/tributes-paid-to-lord-elis-thomas-first-presiding-officer-of-the-welsh-assembly/"
+    "https://coflein.gov.uk/en/site/303679/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g18-tx_apg_wiki_Cabinet_named_13_May_2026_portfolios_deputy_mini",
+   "key": "need-g32-g32_methodists_1811",
    "urls": [
-    "https://www.gov.wales/first-minister-rhun-ap-iorwerth-appoints-his-ministerial-team",
-    "https://www.gov.wales/written-statement-first-minister-announces-ministerial-team",
-    "https://nation.cymru/news/meet-the-new-welsh-government-cabinet-whos-in-and-what-are-their-roles/"
+    "https://victorianweb.org/religion/morgan2.html",
+    "https://pcusa.org/news-storytelling/blogs/historical-society-blog/seiats-gymanvas-and-mergers-how-welsh-calvinistic-methodists-became-presbyterians",
+    "https://evangelical-times.org/welsh-calvinistic-methodism-a-denomination-and-a-declaration"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g18-tx_gt2_wiki_Whitchurch_High_School_Maindy_Flyers_Luke_Rowe_j",
+   "key": "need-g32-g32_redlady_loan",
    "urls": [
-    "https://www.cyclingweekly.com/news/21-things-you-didnt-know-about-geraint-thomas",
-    "https://road.cc/content/news/245851-cardiff-paris-geraint-thomass-journey-yellow-jersey",
-    "https://africa.espn.com/olympics/story/_/id/24254384/the-welsh-high-school-breeds-champions-including-geraint-thomas-2018-tour-de-france-winner"
+    "https://web.archive.org/web/2008/https://museum.wales/news/404/Origins-in-search-of-Early-Wales/",
+    "https://web.archive.org/web/2008/http://www.museumwales.ac.uk/en/news/?article_id=404"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g19-g19_black_death_bbc",
+   "key": "need-g32-g32_menai_coin",
    "urls": [
-    "https://www.bbc.co.uk/history/british/middle_ages/black_01.shtml",
-    "https://www.bbc.co.uk/history/british/middle_ages/black_impact_01.shtml",
-    "https://www.bbc.co.uk/bitesize/guides/zfkt6g8/revision/6"
+    "https://ssgbt.adlibhosting.com/ais6/Details/museum/21941"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g19-g19_lawgoch_cymmrodorion",
+   "key": "need-g32-g32_penderyn_hafod",
    "urls": [
-    "https://archive.org/stream/transactionsofho00hono/transactionsofho00hono_djvu.txt"
+    "https://www.penderyn.wales/?p=53306",
+    "https://www.penderyn.wales/?p=53297",
+    "https://www.visitswanseabay.com/listings/penderyn-swansea-copperworks-distillery/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g20-g20_placenames",
+   "key": "need-g32-g32_peoples_charter",
    "urls": [
-    "https://www.pembrokeshirecoast.wales/about-the-national-park/culture-and-heritage/place-names/",
-    "https://tenbytowncouncil.co.uk/tenby-town/",
-    "https://web.archive.org/web/20110604221011/http://www.bbc.co.uk/wales/whatsinaname/sites/placenames/pages/milfordhaven.shtml"
+    "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/chartists/overview/peoplescharter/",
+    "https://www.nationalarchives.gov.uk/education/resources/chartists/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g20-g20_menharlech_song",
+   "key": "need-g32-g32_cardiff_barrage",
    "urls": [
-    "https://www.classical-music.com/features/works/welsh-songs/",
-    "https://www.army.mod.uk/learn-and-explore/about-the-army/corps-regiments-and-units/infantry/royal-welsh/regimental-band-and-corps-of-drums-of-the-royal-welsh"
+    "https://www.cardiffharbour.com/barrage-story/",
+    "https://www.ice.org.uk/what-is-civil-engineering/infrastructure-projects/cardiff-bay-barrage"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_bbc_canrif_bala",
+   "key": "need-g32-g32_taffvale",
    "urls": [
-    "https://www.bbc.co.uk/cymru/canrif/1967.shtml",
-    "https://www.bbc.co.uk/cymru/canrif/1997.shtml",
-    "https://www.iaith.cymru/en/projects/language-planning-wales/bala-national-eisteddfod-2009"
+    "https://www.gracesguide.co.uk/Taff_Vale_Railway",
+    "https://www.legislation.gov.uk/ukpga/Geo5/11-12/55/schedule/FIRST/enacted"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_pwllheli_eisteddfod",
+   "key": "need-g32-g32_grove_aps",
    "urls": [
-    "https://www.bbc.co.uk/cymru/canrif/1955.shtml",
-    "https://www.gwynedd.llyw.cymru/en/Council/News/Press-releases/Awst-2023/Trefniadau-ffyrdd-a-theithio-ar-gyfer-Eisteddfod-Genedlaethol-Ll%c5%b7n-ac-Eifionydd.aspx"
+    "https://www.aps.org/publications/apsnews/201909/history.cfm",
+    "https://www.aps.org/archives/publications/apsnews/201909/history.cfm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_hafan",
+   "key": "need-g32-g32_rebecca_bolgoed",
    "urls": [
-    "https://www.hafanpwllheli.co.uk/"
+    "https://web.archive.org/web/2010/http://www.bbc.co.uk/wales/southwest/sites/pontarddulais/pages/rebecca_riots1.shtml",
+    "https://web.archive.org/web/2010/http://www.bbc.co.uk/wales/southwest/sites/pontarddulais/pages/rebecca_riots2.shtml"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_cadw_cob_lawrence",
+   "key": "need-g32-g32_bluebooks",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=85406",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4437",
-    "https://coflein.gov.uk/en/site/17044"
+    "https://www.library.wales/discover/digital-gallery/printed-material/the-blue-books-of-1847/",
+    "https://biography.wales/article/s-JONE-EVA-1820",
+    "https://biography.wales/article/s-DERF-JON-1824"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_bethesda_coop",
+   "key": "need-g32-g32_bluebooks_williams",
    "urls": [
-    "https://calmview.bangor.ac.uk/CalmView/rdf/catalog/PFA/15/7/2/61"
+    "https://biography.wales/article/s-WILL-WIL-1788"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_coflein_dinorwig_power",
+   "key": "need-g32-g32_britannia_cadw",
    "urls": [
-    "https://coflein.gov.uk/en/site/408885/",
-    "https://www.geolsoc.org.uk/GeositesDinorwig"
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5488",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19674",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18907"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_cricieth_visit",
+   "key": "need-g32-g32_britannia_clark",
    "urls": [
-    "https://cadw.gov.wales/visit/places-to-visit/criccieth-castle",
-    "https://cadw.gov.wales/more-about-criccieth-castle"
+    "https://archive.org/stream/generaldescript00stepgoog/generaldescript00stepgoog_djvu.txt",
+    "https://www.gracesguide.co.uk/Britannia_Bridge"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_aberdyfi_more",
+   "key": "need-g32-g32_wallace_neath",
    "urls": [
-    "https://web.archive.org/web/20140626031911/http://www.outwardbound.net/about-us/history/the-birth-of-outward-bound/",
-    "https://rnli.org/find-my-nearest/lifeboat-stations/aberdovey-lifeboat-station",
-    "https://www.aberdyfi.org/"
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11779",
+    "https://coflein.gov.uk/en/site/18327"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_trawsfynydd_lake",
+   "key": "need-g32-g32_wallace_ternate",
    "urls": [
-    "https://coflein.gov.uk/en/site/33605",
-    "https://coflein.gov.uk/cy/safle/415006"
+    "https://people.wku.edu/charles.smith/wallace/S043.htm",
+    "https://www.darwinproject.ac.uk/letter/DCP-LETT-2285.xml"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_castell_deudraeth",
+   "key": "need-g32-g32_wallace_malay_abbey",
    "urls": [
-    "https://coflein.gov.uk/en/site/3029",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4841",
-    "https://portmeirion.wales/about/clough-williams-ellis"
+    "https://www.gutenberg.org/cache/epub/2530/pg2530.txt",
+    "https://www.westminster-abbey.org/abbey-commemorations/commemorations/alfred-russel-wallace"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_llandudno_tudno",
+   "key": "need-g32-g32_charter_metoffice",
    "urls": [
-    "https://llandudno-parish.org.uk/wordpress/st-tudnos-church/history-of-st-tudnos",
-    "https://coflein.gov.uk/en/site/43814"
+    "https://www.metoffice.gov.uk/about-us/who/our-history/the-royal-charter-gale",
+    "https://www.metoffice.gov.uk/research/library-and-archive/archive-hidden-treasures/royal-charter",
+    "https://www.metoffice.gov.uk/research/library-and-archive/archive-hidden-treasures/robert-fitzroy"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_llanrwst",
+   "key": "need-g32-g32_charter_dickens_coflein",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3612",
-    "https://biography.wales/article/s-WYNN-GWY-1300",
-    "https://coflein.gov.uk/en/site/16919"
+    "https://www.gutenberg.org/cache/epub/914/pg914.txt",
+    "https://coflein.gov.uk/en/site/426",
+    "https://coflein.gov.uk/en/site/310254"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_abergele_hillforts",
+   "key": "need-g33-g33_evan_fourpoints",
    "urls": [
-    "https://coflein.gov.uk/en/site/94799",
-    "https://coflein.gov.uk/en/site/303624?show=all"
+    "https://resources.hwb.gov.wales/VTC/2010-11/history/history-5/WelshQuizFactFiles/FactFiles1850-1950/Fact%20file%20Evan%20John%20Roberts.doc",
+    "https://christianhistoryinstitute.org/dailystory/permalink/evan-roberts-the-coal-miner-who-led-the-welsh-revival"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g23-g23_talyllyn_official",
+   "key": "need-g35-g35_milkwood_prize_film",
    "urls": [
-    "https://www.talyllyn.co.uk/about/history",
-    "https://www.talyllyn.co.uk/about/history/part6/",
-    "https://www.talyllyn.co.uk/?p=391"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_corbett_tywyn",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4643"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_portmeirion",
-   "urls": [
-    "https://portmeirion.wales/about/history-of-portmeirion"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_cooke_explosives",
-   "urls": [
-    "https://coflein.gov.uk/en/site/85184",
-    "https://www.itv.com/news/wales/2023-04-14/inside-the-quiet-nature-reserve-with-an-explosive-past"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_russell_penrhyn",
-   "urls": [
-    "https://mathshistory.st-andrews.ac.uk/Gaz/Penrhyndeudraeth/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_llandudno_pier",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3641"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_orme_tramway",
-   "urls": [
-    "https://greatormetramway.co.uk/en/history"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_alice_llandudno",
-   "urls": [
-    "https://www.dailypost.co.uk/news/north-wales-news/its-end-alices-house-llandudno-2806830"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_cadw_sttudno",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5797"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_barmouth_bridge",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5207"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_barmouth_tygwyn",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4897"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_aberdaron_hywyn",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4225"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_aberdaron_gegin",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4229"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_aberdyfi_outwardbound",
-   "urls": [
-    "https://www.outwardbound.org.uk/about-us/",
-    "https://www.outwardbound.org.uk/blog/how-important-is-heritage"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_aberdyfi_rnli",
-   "urls": [
-    "https://rnli.org/find-my-nearest/lifeboat-stations/aberdovey-lifeboat-station/station-history-aberdovey"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_nefyn_maritime",
-   "urls": [
-    "https://llyn-maritime-museum.co.uk/eng/nefyn.html",
-    "https://llyn-maritime-museum.co.uk/eng/about-us.html",
-    "https://www.llyn-maritime-museum.co.uk/eng/downloads/130614-nefyn-eng.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_turner_criccieth",
-   "urls": [
-    "https://www.tate.org.uk/art/artworks/turner-criccieth-castle-d25293",
-    "https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-criccieth-castle-r1144248"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_llanrwst_pontfawr",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3612"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_tuhwntirbont",
-   "urls": [
-    "https://www.tuhwntirbont.co.uk/history",
-    "https://coflein.gov.uk/en/site/16919"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_betws_stmichael",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3229"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_abergele_castellcawr",
-   "urls": [
-    "https://coflein.gov.uk/en/site/94799"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_bala_tegid",
-   "urls": [
-    "https://eryri.gov.wales/visit/llyn-tegid/",
-    "https://coflein.gov.uk/en/site/407940",
-    "https://rsis.ramsar.org/ris/535"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_holyhead_breakwater",
-   "urls": [
-    "https://www.anglesey.gov.wales/en/Residents/Countryside/Holyhead-Breakwater-Country-Park.aspx",
-    "https://holyheadtowncouncil.com/heritage-trail"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_dolgellau_gold_2",
-   "urls": [
-    "https://www.clogau.co.uk/pages/about-us",
-    "https://itv.com/news/wales/2022-01-14/could-miners-be-about-to-uncover-missed-nuggets-of-royal-welsh-gold"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_conwy_llywelynhall",
-   "urls": [
-    "https://coflein.gov.uk/en/site/303129",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3233"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g23-g23_beaumaris_church",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5620"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g24-g24_chirk",
-   "urls": [
-    "https://biography.wales/article/s2-SCOT-EVE-1880",
-    "https://maryjones.us/jce/chirk.html"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g24-g24_hawarden_library",
-   "urls": [
-    "https://www.gladstoneslibrary.org/about/the-history-of-the-library",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15025"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g24-g24_ruthin_houses",
-   "urls": [
-    "https://coflein.gov.uk/en/site/27555",
-    "https://peoplescollection.wales/story/1922801"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g24-g24_mold",
-   "urls": [
-    "https://www.britishmuseum.org/collection/object/H_1836-0902-1",
-    "https://coflein.gov.uk/en/site/410276/",
-    "https://www.peoplescollection.wales/discover/query/mold%20eisteddfod%201873"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g24-g24_wrexham_city",
-   "urls": [
-    "https://news.wrexham.gov.uk/wrexham-becomes-waless-seventh-city/",
-    "https://www.royal.uk/king-and-queen-consort-visit-wrexham"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g24-g24_stasaph_cathedral",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1461",
-    "https://stasaphcathedral.wales/cathedral/the-cathedrals-history/",
-    "https://heritage.churchinwales.org.uk/en/church-heritage-record-cathedral-ss-asaph-and-cyndeyrn-st-asaph-1835"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g24-g24_flint_census",
-   "urls": [
-    "https://www.flintshire.gov.uk/en/Resident/Council-and-Democracy/Census-2021.aspx"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g24-g24_wrexham_stgiles",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1769",
-    "https://coflein.gov.uk/en/site/162808/",
-    "https://media.service.gov.wales/news/historic-church-of-st-giles-nears-end-of-essential-conservation-works"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g24-g24_minera",
-   "urls": [
-    "https://www.wrexhamheritage.wales/minera-lead-mines/",
-    "https://www.nmrs.org.uk/wp-content/uploads/2016/08/bm15.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g24-g24_dwb_simwnt",
-   "urls": [
-    "https://biography.wales/article/s-SIMW-FYC-1530"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g24-g24_ruabon_terracotta",
-   "urls": [
-    "https://senedd.wales/visit/our-estate/the-pierhead/history-of-the-pierhead/",
-    "https://news.wrexham.gov.uk/welcome-to-terracottapolis-our-new-exhibition",
-    "https://www.typawb.wales/terracottapolis-local-history/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g26-g26_bosworth_battlefield",
-   "urls": [
-    "https://historicengland.org.uk/listing/the-list/list-entry/1000004?section=official-list-entry",
-    "https://www.theguardian.com/science/2009/oct/28/battle-bosworth-dig-leicestershire",
-    "https://web.archive.org/web/20210308130200/https://www.bosworthbattlefield.org.uk/site-history/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g26-g26_prince_arthur",
-   "urls": [
-    "https://worcestercathedral.org.uk/heritage/prince-arthur",
-    "https://churchmonumentssociety.org/?p=7223",
-    "https://www.theartnewspaper.com/2002/06/01/the-re-enactment-of-prince-arthurs-1502-obsequies-directed-by-a-vanda-expert-and-the-gladiator-props-man"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g26-g26_richard_amerike",
-   "urls": [
-    "https://museums.bristol.gov.uk/narratives.php?irn=2372",
-    "https://www.bbc.co.uk/bristol/content/features/2002/04/29/amerike.shtml",
-    "https://bristol.ac.uk/media-library/sites/history/documents/Cabot%20sample.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g26-g26_caerwys",
-   "urls": [
-    "https://legis.state.pa.us/cfdocs/legis/SpeakerBios/SpeakerBio.cfm?id=139",
-    "https://journals.library.wales/view/1218518/1218519/56",
-    "https://biography.wales/article/s-LLWY-ANG-1780"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g26-g26_jesus_college",
-   "urls": [
-    "https://www.british-history.ac.uk/vch/oxon/vol3/pp264-279",
-    "https://www.jesus.ox.ac.uk/our-community/about-us"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g26-g26_tudur_aled_DWB",
-   "urls": [
-    "https://biography.wales/article/s-TUDU-ALE-1480",
-    "https://bywgraffiadur.cymru/article/c-TUDU-ALE-1480"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g26-g26_beaumaris_courthouse_1614",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5581",
-    "https://coflein.gov.uk/en/site/23134"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g26-g26_prince_arthur_2_Bacon_History_of_Henry_VII",
-   "urls": [
-    "https://archive.org/stream/baconshistoryre00lumbgoog/baconshistoryre00lumbgoog_djvu.txt"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g27-g27_aberdulais",
-   "urls": [
-    "https://www.nationaltrust.org.uk/visit/wales/aberdulais/history-of-aberdulais",
-    "https://www.nationaltrust.org.uk/aberdulais-tin-works-and-waterfall/features/the-waterwheel-at-aberdulais",
-    "https://www.nationaltrust.org.uk/visit/wales/aberdulais"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g27-g27_powel_and_madog",
-   "urls": [
-    "https://biography.wales/article/s-POWE-DAV-1540",
-    "https://biography.wales/article/s-MADO-OWA-1150"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g27-g27_welsh_bible",
-   "urls": [
-    "https://www.library.wales/discover-learn/digital-exhibitions/books/religious-publications/y-beibl-cyssegr-lan-sef-yr-hen-destament-ar-newydd",
-    "https://www.library.wales/discover-learn/digital-exhibitions/books/religious-publications/y-bibl-cyssegr-lan-sef-yr-hen-destament-ar-newydd",
-    "https://www.library.wales/visit/things-to-do/beibl-i-bawb"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g27-g27_rowland_vaughan_of_caer_gai",
-   "urls": [
-    "https://biography.wales/article/s-VAUG-ROW-1590"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g27-g27_heylyn_shrewsbury_and_ironmongers",
-   "urls": [
-    "https://archive.org/stream/annalsofshrewsbu00fishrich/annalsofshrewsbu00fishrich_djvu.txt",
-    "https://archive.org/stream/briefhistoryofwo00nobl/briefhistoryofwo00nobl_djvu.txt"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g27-g27_st_asaph_bible_and_henry_lewis_spelling",
-   "urls": [
-    "https://www.churchinwales.org.uk/en/news-and-events/historic-royal-maundy-service-takes-place-at-st-asaph-cathedral/",
-    "https://biography.wales/article/s2-LEWI-HEN-1889",
-    "https://biblesociety.org.uk/explore-the-bible/read/cym/BWM/Ps/intro"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g27-g27_morgan_llwyd_books_and_memory",
-   "urls": [
-    "https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/early-modern-period/morgan-llwyd",
-    "https://biography.wales/article/s2-WILL-WIL-1875",
-    "https://www.peoplescollection.wales/items/1566286"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g27-g27_powel_historie_1584_text",
-   "urls": [
-    "https://quod.lib.umich.edu/cgi/t/text/text-idx?c=eebo;cc=eebo;idno=A17946.0001.001;q1=Madoc;rgn=div1;view=reslist;type=simple",
-    "https://quod.lib.umich.edu/e/eebo/A17946.0001.001?view=toc",
-    "https://ota.bodleian.ox.ac.uk/repository/xmlui/handle/20.500.12024/A17946"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_constantius_life_of_germanus_full_page_and_catholic_ency",
-   "urls": [
-    "https://www.vortigernstudies.org.uk/artsou/constex.htm",
-    "https://www.newadvent.org/cathen/06472b.htm",
-    "https://www.newadvent.org/cathen/06413f.htm"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_sidonius_letters_book_III",
-   "urls": [
-    "https://www.tertullian.org/fathers/sidonius_letters_03_book3.htm",
-    "https://maryjones.us/ctexts/jordanes.html",
-    "https://sourcebooks.fordham.edu/basis/gregory-hist.asp"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_gildas_ruin_of_britain_full",
-   "urls": [
-    "https://www.tertullian.org/fathers/gildas_02_ruin_of_britain.htm"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_2_part_1",
-   "urls": [
-    "https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_3_part_4",
-   "urls": [
-    "https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt#from=750000"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_4_part_3",
-   "urls": [
-    "https://archive.org/stream/livesofbritishsa04bariuoft/livesofbritishsa04bariuoft_djvu.txt#from=500000"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_dwb_bernard_bishop_of_st_davids_and_dwb_giraldus",
-   "urls": [
-    "https://biography.wales/article/s-BERN-ARD-1148",
-    "https://biography.wales/article/s-GIRA-CAM-1146"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_2_part_3",
-   "urls": [
-    "https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt#from=500000"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_geoffrey_vita_merlini",
-   "urls": [
-    "https://www.sacred-texts.com/neu/eng/vm/vmeng.htm"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_life_of_teilo_from_the_book_of_llandaf_Cult_of_Saints_in",
-   "urls": [
-    "https://saints.wales/wp-content/uploads/2023/01/TeliauiLL.pdf",
-    "https://saints.wales/wp-content/uploads/2023/01/TeliauiVesp.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_liber_landavensis_rees_1840_with_english_translation",
-   "urls": [
-    "https://archive.org/stream/liberlandavensi00reesgoog/liberlandavensi00reesgoog_djvu.txt#from=500000"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_teilo_skull",
-   "urls": [
-    "https://www.llandaffcathedral.org.uk/chapels/",
-    "https://saints.wales/?p=1214"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g28-g28_samson_flail",
-   "urls": [
-    "https://coflein.gov.uk/en/archive/6488297",
-    "https://core.ac.uk/download/1883002.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g29-g29_catholic_enc_kentigern",
-   "urls": [
-    "https://www.newadvent.org/cathen/08620a.htm"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g29-g29_lloyd_vol1_from250000",
-   "urls": [
-    "https://archive.org/stream/historyofwalesfr01lloyuoft/historyofwalesfr01lloyuoft_djvu.txt#from=250000"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g29-g29_bede_book3_full",
-   "urls": [
-    "https://sourcebooks.fordham.edu/basis/bede-book3.asp"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g29-g29_lbs_vol4_from600000_tewdrig",
-   "urls": [
-    "https://archive.org/stream/livesofbritishsa04bariuoft/livesofbritishsa04bariuoft_djvu.txt#from=600000"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g29-g29_offas_dyke_association_recording",
-   "urls": [
-    "https://offasdyke.org.uk/offas-dyke-association/offas-dyke-centre/display-panel-14"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g29-g29_vita_merlini_full",
-   "urls": [
-    "https://www.asnc.cam.ac.uk/research/latin-arthur/texts/text-one/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g29-g29_lbs_vol1_from400000_asaph_beuno",
-   "urls": [
-    "https://archive.org/stream/livesofbritishsa01bariuoft/livesofbritishsa01bariuoft_djvu.txt#from=400000"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g29-g29_lbs_vol3_from1100000_melangell",
-   "urls": [
-    "https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt#from=1100000"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g29-g29_tywyn_stone_coflein_cisp",
-   "urls": [
-    "https://coflein.gov.uk/en/site/302689/details/cadfan-stone-st-cadfans-church-tywyn",
-    "https://www.ucl.ac.uk/archaeology/cisp/database/stone/twyn1_2.html",
-    "https://www.peoplescollection.wales/content/early-stone-inscriptions-and-their-languages"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g29-g29_culhwch_guest_gutenberg",
-   "urls": [
-    "https://www.gutenberg.org/cache/epub/5160/pg5160.txt"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g30-g30_aberfan_hansard1967_full",
-   "urls": [
-    "https://api.parliament.uk/historic-hansard/commons/1967/oct/26/aberfan-disaster"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g30-g30_aberfan_queen_itv2015",
-   "urls": [
-    "https://itv.com/news/2015-09-08/how-the-queen-kept-her-promise-to-comfort-the-families-of-the-aberfan-tragedy"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g30-g30_aberfan_nansi",
-   "urls": [
-    "https://morningstaronline.co.uk/node/96013",
-    "https://www.itv.com/news/wales/topic/aberfan"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g30-g30_book_hendregadredd",
-   "urls": [
-    "https://archives.library.wales/index.php/llawysgrif-hendregadredd-2",
-    "https://archiveshub.ac.uk/search/archives/8a60bdf6-67ab-311b-8907-2492faf9faf8"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g30-g30_book_juvencus",
-   "urls": [
-    "https://specialcollections-blog.lib.cam.ac.uk/?p=9855",
-    "https://cudl.lib.cam.ac.uk/view/MS-FF-00004-00042"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g30-g30_book_hengwrt_chaucer",
-   "urls": [
-    "https://archives.library.wales/index.php/hengwrt-chaucer"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g30-g30_book_brut_bren_print",
-   "urls": [
-    "https://biography.wales/article/s1-ROBE-PET-1760",
-    "https://biography.wales/article/s2-LEWI-HEN-1889"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g30-g30_book_jesus_welsh",
-   "urls": [
-    "https://web.archive.org/web/20080715163303/http://www.jesus.ox.ac.uk/history/welsh.php"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g30-g30_book_myddfai",
-   "urls": [
-    "https://www.genuki.org.uk/big/wal/CMN/Mothvey/Myddfaisnips1"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g31-g31_cader_coflein",
-   "urls": [
-    "https://coflein.gov.uk/en/site/302869"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g31-g31_mold_returns",
-   "urls": [
-    "http://news.bbc.co.uk/2/hi/uk_news/wales/1780327.stm",
-    "https://www.bbc.com/news/uk-wales-61082954",
-    "https://web.archive.org/web/20220916230416/https://www.thenational.wales/news/20075559.call-british-museum-return-mold-gold-cape/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g31-g31_llynfawr_museum",
-   "urls": [
-    "https://museum.wales/collections/online/object/67fac2d9-634f-3388-8ca9-58edb2373764",
-    "https://web.archive.org/web/20120306041245/http://www.museumwales.ac.uk/en/2351/",
-    "https://cynonvalleymuseum.wales/2021/11/20/the-iron-age-llyn-fawr-hoard/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g31-g31_cerrigbach_find",
-   "urls": [
-    "https://aberconwyhistoricalsociety.yolasite.com/Llyn-Cerrig-Bach.php",
-    "https://cambridge.org/core/journals/antiquity/article/find-of-the-early-iron-age-from-llyn-cerrig-bach-anglesey/8C149DBCE1EA6625A0924D1972B77D4C"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g31-g31_ordovician",
-   "urls": [
-    "https://www.britannica.com/science/Ordovician-Period"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g31-g31_dg_craft",
-   "urls": [
-    "https://dafyddapgwilym.net/essays/crefft_craft/index_eng.php",
-    "https://dafyddapgwilym.net/docs/Tabl%20Cynghanedd%20(Cytseiniol).pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g31-g31_dg_manuscripts",
-   "urls": [
-    "https://dafyddapgwilym.net/docs/The%20Manuscript%20Tradition.pdf",
-    "https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-middle-ages/hendregadredd-manuscript"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g31-g31_clywed_cynghanedd",
-   "urls": [
-    "https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/02.html",
-    "https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/03.html",
-    "https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/04.html"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g31-g31_clywed_cynghanedd_2",
-   "urls": [
-    "https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/05.html",
-    "https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/01.html",
-    "https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/cynnwys.html"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g31-g31_bren_surrender",
-   "urls": [
-    "https://coflein.gov.uk/en/site/417551",
-    "https://www.owain-glyndwr.wales/timeline-medieval_wales/mw_the_statute.html"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g31-g31_crecy_froissart",
-   "urls": [
-    "https://sourcebooks.web.fordham.edu/source/froissart1.asp",
-    "https://www.gutenberg.org/ebooks/13674"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_eisteddfod_nlw_history",
-   "urls": [
-    "https://www.library.wales/discover-learn/education/learning-resources/the-national-eisteddfod-of-wales/history-of-the-national-eisteddfod"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_eisteddfod_museum_national",
-   "urls": [
-    "https://museum.wales/collections/eisteddfodau/national/",
-    "https://museum.wales/curatorial/social-cultural-history/online-collections/what-is-the-eisteddfod"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_nlw_about",
-   "urls": [
-    "https://www.library.wales/about-nlw/about-us/about-us",
-    "https://www.library.wales/librarybuilding/historyofthebuilding"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_wru_grandslam_1908",
-   "urls": [
-    "https://www.wru.wales/2005/03/wales-grand-slam-history",
-    "https://wru.wales/?p=12587"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_goursez_breton",
-   "urls": [
-    "https://www.shabretagne.com/scripts/files/63cfbad540a8b4.56231584/2013_15.pdf",
-    "https://le-grib.com/wp-content/uploads/2013/11/Taldir.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_ffestiniog_revival",
-   "urls": [
-    "https://festrail.co.uk/?p=17092",
-    "https://narrowgaugerailwaymuseum.org.uk/festiniog-railway/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_fed_richards",
-   "urls": [
-    "https://biography.wales/article/s3-RICH-THO-1859",
-    "https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/swales/the-trade-unions/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_johnes_welshnot_book",
-   "urls": [
-    "https://cronfa.swan.ac.uk/Record/cronfa66039/Download/66039__32689__ff0a59a8915242809e67acd6d65a1cc9.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_littlewonder_1870_press",
-   "urls": [
-    "https://paperspast.natlib.govt.nz/newspapers/ESD18700601.2.13",
-    "https://newspapers.library.wales/view/3850659/3850662/17"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_edact1870",
-   "urls": [
-    "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/school/overview/1870educationact/",
-    "https://www.educationengland.org.uk/documents/acts/1870-elementary-education-act.html"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_uw_history",
-   "urls": [
-    "https://www.wales.ac.uk/about-us/history-university-wales",
-    "https://archives.library.wales/index.php/university-of-wales-archive",
-    "https://wonkhe.com/blogs/higher-education-postcard-university-of-wales"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_aber_tcedwards",
-   "urls": [
-    "https://biography.wales/article/s-EDWA-CHA-1837",
-    "https://web.archive.org/web/20170329143516/https://www.aber.ac.uk/en/about-us/history/timelinepart1/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_parry_myfanwy",
-   "urls": [
-    "https://www.tycerdd.org/cotm-joseph-parry",
-    "https://www.josephparry.org/parryascomposer.htm",
-    "https://www.merthyr.gov.uk/resident/leisure-parks-and-culture/museums-galleries-and-joseph-parrys-cottage/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_faw_founding",
-   "urls": [
-    "https://www.wrexhamheritage.wales/football-association-of-wales/",
-    "https://welsh-sports-hall-of-fame.wales/on%20these%20days/faw-is-born-in-wrexham",
-    "https://nation.cymru/sport/here-be-dragons-how-the-football-association-of-wales-was-founded"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_wladfa_learners",
-   "urls": [
-    "https://wales.britishcouncil.org/en/about/press/pandemic-takes-welsh-language-online-patagonia",
-    "https://wales.britishcouncil.org/sites/default/files/welsh_language_project_report_2019-20.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_wladfa_trelew",
-   "urls": [
-    "https://peoplescollection.wales/items/14092",
-    "https://dailypost.co.uk/whats-on/arts-culture-news/founder-south-american-city-honoured-15884760"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_hughes_rs",
-   "urls": [
-    "https://earlyradiohistory.us/1899fah.htm",
-    "https://royalsociety.org/medals-and-prizes/hughes-medal/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_cranogwen_cy",
-   "urls": [
-    "https://bywgraffiadur.cymru/article/c-REES-JAN-1839"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_sunday_1881_act",
-   "urls": [
-    "https://www.legislation.gov.uk/ukpga/Vict/44-45/61/enacted",
-    "https://www.legislation.gov.uk/ukpga/Vict/44-45/61/pdfs/ukpga_18810061_en.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_cardiff_college_1883",
-   "urls": [
-    "https://blogs.cardiff.ac.uk/cuarm/cardiff-university-a-patchwork-of-predecessors",
-    "https://archiveshub.ac.uk/search/archives/683e6c80-c0d4-383b-bd8e-31268c529b8b",
-    "https://blogs.cardiff.ac.uk/alumni/?p=3994"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_wprice_statue_rct",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=87767",
-    "https://www.rctcbc.gov.uk/EN/Tourism/Thingstodo/HistoryandHeritage/MythsLegendsHeroesStories/Nudismandcremation.aspx"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_barry_docks",
-   "urls": [
-    "https://coflein.gov.uk/en/site/704005",
-    "https://gracesguide.co.uk/Barry_Dock",
-    "https://www.barry.cymru/?p=3731"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g33-g33_edact1902",
-   "urls": [
-    "https://web.archive.org/web/2020/https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/school/overview/reform1902-14/",
-    "https://www.legislation.gov.uk/ukpga/Edw7/2/42/pdfs/ukpga_19020042_en.pdf",
-    "https://api.parliament.uk/historic-hansard/lords/1904/aug/11/education-local-authority-default-bill"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_slate_museum_industry",
-   "urls": [
-    "https://museum.wales/curatorial/industry/slate-industry/",
-    "https://museum.wales/media/38948/Info-Slate.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_slate_guidebook_archived",
-   "urls": [
-    "https://web.archive.org/web/2013/http://www.museumwales.ac.uk/en/424/",
-    "https://web.archive.org/web/2013/http://www.museumwales.ac.uk/en/425/",
-    "https://web.archive.org/web/2013/http://www.museumwales.ac.uk/en/427/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_slate_tax_currentarchaeology",
-   "urls": [
-    "https://the-past.com/feature/welsh-slate-chiselling-through-time/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_penrhyn_pennant_williams",
-   "urls": [
-    "https://biography.wales/article/s-WILL-WIL-1738",
-    "https://lbs.ucl.ac.uk/lbs/person/view/2146643723",
-    "https://nationaltrust.org.uk/penrhyn-castle/features/a-brief-history-of-penrhyn-castle"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_ffestiniog_heneb_history",
-   "urls": [
-    "https://web.archive.org/web/20121018111405/http://www.heneb.co.uk/ffestiniogcharacter/ffeshisteng.html",
-    "https://web.archive.org/web/20121018111424/http://www.heneb.co.uk/ffestiniogcharacter/ffestlanengfol10.html",
-    "https://www.festrail.co.uk/?p=14945"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_llechi_ffestiniog_full",
-   "urls": [
-    "https://www.llechi.cymru/slateareas/ffestiniog",
-    "https://www.llechi.cymru/slateareas/ogwenvalley"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_nwqu_archives",
-   "urls": [
-    "https://archiveshub.jisc.ac.uk/data/gb219-x/nwqu",
-    "https://archiveshub.jisc.ac.uk/data/gb152-nwq",
-    "https://archiveshub.ac.uk/search/archives/6b7e3a0f-071e-33ee-b2b5-8387351f5e12"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_hywel_penny",
-   "urls": [
-    "https://www.britishmuseum.org/collection/object/C_1917-0104-1",
-    "https://data.fitzmuseum.cam.ac.uk/id/object/274453?format=txt"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_asc_11th_century_leofgar_1056_gruffudd_1063",
-   "urls": [
-    "https://avalon.law.yale.edu/medieval/ang11.asp"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_fragmentary_annals_ingimund",
-   "urls": [
-    "https://celt.ucc.ie/published/T100017.html"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_bamberg_cryptogram",
-   "urls": [
-    "https://codecs.vanhamel.nl/Bamberg_cryptogram",
-    "https://pressto.amu.edu.pl/index.php/scp/article/download/scp-2020-0004/30210/74547"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g34-g34_lloyd_vol1_part2_note_on_harleian_3859",
-   "urls": [
-    "https://archive.org/stream/historyofwalesfr01lloyuoft/historyofwalesfr01lloyuoft_djvu.txt#from=250000"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_mametz_memorial",
-   "urls": [
-    "https://royalwelshmuseum.wales/?p=5479",
-    "https://www.peoplescollection.wales/story/378126",
-    "https://portal.sds.ox.ac.uk/articles/online_resource/68539_Welsh_Dragon_Memorial/25806769"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_blackchair_maker",
-   "urls": [
-    "https://www.cambrian-news.co.uk/news/gwynedd-museum-displays-rediscovered-national-eisteddfod-chair-by-belgian-refugee-910973",
-    "https://eryri.gov.wales/?p=44580",
-    "https://museum.wales/articles/1360/Bardd-Cymraeg-yn-cwympo-yn-Flanders/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_warmem",
-   "urls": [
-    "https://museum.wales/blog/1968/Welsh-National-War-Memorial/",
-    "https://www.warmemorialsonline.org.uk/memorial/116638/",
-    "https://memorials.iwm.org.uk/memorial/6640"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_disestablishment",
-   "urls": [
-    "https://www.legalwales.org/downloads/dalithoedd-a-sgyrsiau-eraill-archive/diseatablishment-a-hundred-years-on-rev-prof-thomas-glyn-watkin-qc.pdf",
-    "https://law.gov.wales/ecclesiastical-law-and-church-wales",
-    "https://www.swanseaandbrecon.churchinwales.org.uk/history-of-the-diocese",
-    "https://www.churchtimes.co.uk/articles/2020/15-may/features/features/church-in-wales-separated-but-not-cut-off-from-old-privileges"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_urdd_eisteddfod_centres",
-   "urls": [
-    "https://www.urdd.cymru/en/eisteddfod/what-eisteddfod",
-    "http://news.bbc.co.uk/2/hi/uk_news/wales/4591433.stm",
-    "https://www.urdd.cymru/en/residential-centres/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_peace_message",
-   "urls": [
-    "https://urdd.cymru/?p=2953",
-    "https://hwb.gov.wales/api/storage/09321fd1-9eb8-4bd4-8096-cc029b3393f5/5.Casestudy5-MessageofPeaceandGoodwill.pdf",
-    "https://www.wcia.org.uk/?p=26156"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_strike_slogan",
-   "urls": [
-    "https://heritagecalling.com/2021/04/22/britain-brought-to-a-standstill-the-general-strike-of-1926/",
-    "https://agor.org.uk/cwm/themes/events/general_strike.asp",
-    "https://www.peoplescollection.wales/story/2019336"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_gresford",
-   "urls": [
-    "https://coflein.gov.uk/en/site/407803",
-    "https://www.southtyneside.gov.uk/article/9992/Robert-Saint-Blue-Plaques",
-    "https://www.peoplescollection.wales/items/25839"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_penyberth",
-   "urls": [
-    "https://www.peoplescollection.wales/story/378207",
-    "https://nation.cymru/feature/welsh-government-urged-to-teach-pupils-more-about-historic-arson-attack-on-bombing-school/",
-    "https://airminded.org/2009/08/17/the-fire-in-lln-1936"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_evac_titmuss",
-   "urls": [
-    "https://ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-7.html",
-    "https://ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-8.html"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_welsh_medium_growth",
-   "urls": [
-    "https://archive.org/stream/geraint-h.-jenkins-mari-a.-williams-lets-do-our-best-for-the-ancient-tongue-the-/geraint-h.-jenkins-mari-a.-williams-lets-do-our-best-for-the-ancient-tongue-the-_djvu.txt",
-    "https://api.parliament.uk/historic-hansard/written_answers/1988/apr/22/welsh-language",
-    "https://www.estyn.gov.wales/system/files/2020-08/Ysgol%2520Gymraeg%2520Dewi%2520Sant%2520en.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_llangollen_today",
-   "urls": [
-    "https://international-eisteddfod.co.uk/?p=10",
-    "https://www.limearchive.org.uk/?p=14766",
-    "https://www.northeastwales.wales/?p=8587"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_nhs_parkhospital",
-   "urls": [
-    "https://www.bbc.co.uk/manchester/content/articles/2008/07/03/nhs60_trafford_general_hospital_feature.shtml"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_bevan_statue",
-   "urls": [
-    "https://artuk.org/discover/artworks/aneurin-bevan-18971960-301971",
-    "https://nation.cymru/news/call-for-more-prominent-home-for-statue-of-welsh-political-giant/",
-    "https://heritage.humanists.uk/object/robert-thomas-statue-of-nye-bevan/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_cwmbran_newtown",
-   "urls": [
-    "https://www.cwmbran.gov.uk/in-and-around-cwmbran/cwmbrans-history/history-of-cwmbran-new-town/",
-    "https://coflein.gov.uk/en/site/301475"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g35-g35_abbey_2024",
-   "urls": [
-    "https://itv.com/news/wales/2024-09-30/steelmaking-in-wales-ends-for-now-as-port-talbot-plant-closes-final-furnace",
-    "https://www.expressandstar.com/uk-news/end-of-an-era-as-last-blast-furnace-shuts-down-at-port-talbot-steelworks-5759919",
-    "https://www.thechemicalengineer.com/news/poignant-day-for-the-british-steel-industry-as-port-talbot-s-last-blast-furnace-closes/"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g36-g36_temple_opening_1938",
-   "urls": [
-    "https://www.iwa.wales/agenda/2022/08/a-new-mecca-the-temple-of-peace/",
-    "https://www.wcia.org.uk/?p=4440",
-    "https://www.wcia.org.uk/?p=4434"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g36-g36_temple_bomb_1967",
-   "urls": [
-    "https://web.archive.org/web/2024/https://www.wcia.org.uk/?p=45986",
-    "https://peoplescollection.wales/sites/default/files/The%20_Great%20and%20the%20Good__%20The%20Opening%20of%20Wales_%20Temple%20of%20Peace.pdf"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g36-g36_carmarthen_1966_result",
-   "urls": [
-    "https://membersafter1832.historyofparliamentonline.org/constituencies/1577",
-    "https://api.parliament.uk/uk-general-elections/elections/18137",
-    "https://paperspast.natlib.govt.nz/newspapers/CHP19660716.2.131"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g36-g36_miners_strike_south_wales",
-   "urls": [
-    "https://www.itv.com/news/wales/story/2014-02-28/miners-strike-30th-anniversary",
-    "https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/swales/1984-85-miners-strike-in-south-wales/",
-    "https://glamarchives.gov.uk/blood/strike"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g36-g36_lga1972_counties",
-   "urls": [
-    "https://www.legislation.gov.uk/ukpga/1972/70/section/20/enacted",
-    "https://www.legislation.gov.uk/ukpga/1972/70/schedule/4/enacted",
-    "https://www.legislation.gov.uk/ukpga/1972/70/section/269/enacted"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g36-g36_wla1993_enacted",
-   "urls": [
-    "https://www.legislation.gov.uk/ukpga/1993/38/enacted"
-   ],
-   "wiki": [],
-   "chars": 250000
-  },
-  {
-   "key": "need-g36-g36_castles_cadw",
-   "urls": [
-    "https://cadw.gov.wales/about-us",
-    "https://cadw.gov.wales/advice-support/cymru-historic-environment/world-heritage-sites/castles-and-town-walls-king-edward-gwynedd"
+    "https://web.archive.org/web/20120303114656/http://www.prixitalia.rai.it/2008/pdf/vincitori_edizionipassate_en.pdf",
+    "https://www.walesartsreview.org/t-james-jones-on-dylan-thomas/",
+    "https://web.archive.org/web/20160527111015/http://www.bfi.org.uk/films-tv-people/4ce2b6b96335f"
    ],
    "wiki": [],
    "chars": 250000
