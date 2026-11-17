@@ -9,6 +9,8 @@ Open jobs for History of Wales. Tick a job off by deleting it. Keep this list sh
 
 ## Checking and sources
 
+- **Take out the old-address forwarding** (added 17 November 2026) once Google, Bing and the other search engines stop asking for the old `.html` addresses. How to check and how to remove it: `SKILLS.md`, "Old addresses forward to the new ones".
+
 - **Check the new history against sources.** The long reads and new people added in November 2026 were written from general knowledge. Dates, names and quotations should be checked, and sources linked.
 - **More photos.** 461 of the 516 people pages have a picture of their own (November 2026). The 55 left have no free picture on Commons that is certainly them: Ifan's own photos of their graves, plaques or places, or pictures from the National Library of Wales, would fill them.
 - **Real recordings for the word buttons.** The words of the day, the phrases on `welsh.html` and the home page words use the device's own voice for now. MP3 files go in `src/static/audio/` (naming rules in `SKILLS.md`, "Welsh word of the day"). Own recordings, or free ones from Lingua Libre on Wikimedia Commons with credits.
