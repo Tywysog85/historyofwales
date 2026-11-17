@@ -1,165 +1,100 @@
 {
- "branch": "",
- "out": "_research/copper",
- "wiki_chars": 14000,
+ "branch": "claude/project-thread-dzh6rd",
+ "out": "_research/copper2",
+ "wiki_chars": 0,
  "page_chars": 9000,
  "items": [
   {
-   "key": "c-parys",
-   "wiki": "Parys_Mountain",
+   "key": "h-hughes",
    "urls": [
-    "https://parysmountain.co.uk/time-line/",
-    "https://parysmountain.co.uk/roose/",
+    "https://biography.wales/article/s-HUGH-ROB-1827",
+    "https://biography.wales/article/s-HUGH-MIC-1752",
+    "https://aboutkinmelhall.com/node/82",
+    "https://www.kinmel-estate.co.uk/history",
+    "https://amlwchhistory.co.uk/?p=1009",
+    "https://parysmountain.co.uk/mine-managers/",
+    "https://www.historyofparliamentonline.org/volume/1790-1820/member/hughes-william-lewis-1767-1852"
+   ]
+  },
+  {
+   "key": "h-williams",
+   "urls": [
+    "https://www.historyofparliamentonline.org/volume/1790-1820/member/williams-thomas-1737-1802",
+    "https://writingindustry.leeds.ac.uk/essays/copper-iron-wales-and-slavery/",
+    "https://coflein.gov.uk/en/site/40437"
+   ]
+  },
+  {
+   "key": "h-vivian",
+   "urls": [
+    "https://membersafter1832.historyofparliamentonline.org/members/7313",
+    "https://api.parliament.uk/historic-hansard/people/mr-john-vivian-1"
+   ]
+  },
+  {
+   "key": "h-lane",
+   "urls": [
+    "https://coflein.gov.uk/en/site/34094",
+    "https://gracesguide.co.uk/Landore_Copper_Works",
+    "https://www.genuki.org.uk/big/wal/GLA/Llangyfelach/Landore",
+    "https://www.gracesguide.co.uk/White_Rock_Copper_Works"
+   ]
+  },
+  {
+   "key": "h-greenfield",
+   "urls": [
+    "https://coflein.gov.uk/en/site/41173/",
+    "https://coflein.gov.uk/en/site/40437",
+    "https://www.greenfieldvalley.com/"
+   ]
+  },
+  {
+   "key": "h-parys",
+   "urls": [
+    "https://coflein.gov.uk/en/site/33752",
+    "https://coflein.gov.uk/en/site/300166",
+    "https://coflein.gov.uk/en/site/300167",
+    "https://parysmountain.co.uk/history/",
+    "https://parysmountain.co.uk/time-line/"
+   ]
+  },
+  {
+   "key": "h-amlwch",
+   "urls": [
+    "https://coflein.gov.uk/en/site/33758",
+    "https://amlwchhistory.co.uk/"
+   ]
+  },
+  {
+   "key": "h-hafod",
+   "urls": [
+    "https://coflein.gov.uk/en/site/33760",
+    "https://coflein.gov.uk/en/site/405898",
+    "https://coflein.gov.uk/en/site/183",
+    "https://wilkinsoneyre.com/projects/national-waterfront-museum-swansea"
+   ]
+  },
+  {
+   "key": "h-sheathing",
+   "urls": [
     "https://parysmountain.co.uk/bolts/",
-    "https://parysmountain.co.uk/open-cast/",
-    "https://parysmountain.co.uk/history/"
+    "https://www.copper.org/education/history/60centuries/industrial_age/copperand.php",
+    "https://navalmarinearchive.com/research/docs/copper_sheathing.html"
    ]
   },
   {
-   "key": "c-williams",
-   "wiki": "Thomas_Williams_of_Llanidan",
+   "key": "h-manilla",
    "urls": [
-    "https://biography.wales/article/s-WILL-THO-1737",
-    "https://www.gracesguide.co.uk/Thomas_Williams_(1737-1802)",
-    "https://writingindustry.leeds.ac.uk/essays/greenfield-valley-an-industrial-landscape/",
-    "https://parysmountain.co.uk/manufacturing/"
+    "https://museum.wales/collections/online/object/16c9dc37-a8db-3559-84d4-1bfe822ad821",
+    "https://www.britishmuseum.org/collection/object/E_Af1979-01-2362",
+    "https://collections.vam.ac.uk/item/O1260802/manilla"
    ]
   },
   {
-   "key": "c-vivian",
-   "wiki": "John_Henry_Vivian",
+   "key": "h-orme",
    "urls": [
-    "https://biography.wales/article/s-VIVI-JOH-1785",
-    "https://historytoday.com/node/45756"
-   ]
-  },
-  {
-   "key": "c-hafod",
-   "wiki": "Hafod_Copperworks",
-   "urls": [
-    "https://www.visitswanseabay.com/blog/post/discover-with-jo-hafod-copperworks/",
-    "https://coflein.gov.uk/en/site/33760/"
-   ]
-  },
-  {
-   "key": "c-swansea-copper",
-   "wiki": "Copper_industry_in_Swansea",
-   "urls": [
-    "https://www.environmentandsociety.org/mml/environmental-impact-industrialisation-south-wales-nineteenth-century-copper-smoke-and-llanelli"
-   ]
-  },
-  {
-   "key": "c-lsv",
-   "wiki": "Lower_Swansea_Valley",
-   "urls": []
-  },
-  {
-   "key": "c-sheathing",
-   "wiki": "Copper_sheathing",
-   "urls": []
-  },
-  {
-   "key": "c-tokens",
-   "wiki": "Parys_Mine_Company",
-   "urls": [
-    "https://www.gracesguide.co.uk/Parys_Mine_Co"
-   ]
-  },
-  {
-   "key": "c-amlwch",
-   "wiki": "Amlwch",
-   "urls": [
-    "https://www.copperkingdom.co.uk/",
-    "https://www.copperkingdom.co.uk/visit/"
-   ]
-  },
-  {
-   "key": "c-amlwchport",
-   "wiki": "Amlwch_Port",
-   "urls": []
-  },
-  {
-   "key": "c-orme",
-   "wiki": "Great_Orme_Mines",
-   "urls": [
+    "https://coflein.gov.uk/en/site/307593",
     "https://www.greatormemines.info/"
-   ]
-  },
-  {
-   "key": "c-manilla",
-   "wiki": "Manilla_(money)",
-   "urls": []
-  },
-  {
-   "key": "c-hughes",
-   "wiki": "Edward_Hughes_(MP)",
-   "urls": [
-    "https://biography.wales/article/s-HUGH-KIN-1700"
-   ]
-  },
-  {
-   "key": "c-bayly",
-   "wiki": "Nicholas_Bayly",
-   "urls": []
-  },
-  {
-   "key": "c-waterfront",
-   "wiki": "National_Waterfront_Museum",
-   "urls": [
-    "https://museum.wales/swansea/"
-   ]
-  },
-  {
-   "key": "c-capehorners",
-   "wiki": "Cape_Horners",
-   "urls": []
-  },
-  {
-   "key": "c-landore",
-   "wiki": "Landore",
-   "urls": []
-  },
-  {
-   "key": "c-copperwelsh",
-   "wiki": "Welsh_method",
-   "urls": []
-  },
-  {
-   "key": "c-faraday",
-   "wiki": "Michael_Faraday",
-   "urls": []
-  },
-  {
-   "key": "c-smith",
-   "wiki": "John_Warwick_Smith",
-   "urls": []
-  },
-  {
-   "key": "c-pennant",
-   "wiki": "A_Tour_in_Wales",
-   "urls": []
-  },
-  {
-   "key": "c-slavewales",
-   "wiki": "Wales_and_the_Atlantic_slave_trade",
-   "urls": []
-  },
-  {
-   "key": "c-morfa",
-   "wiki": "Morfa_Copperworks",
-   "urls": []
-  },
-  {
-   "key": "c-white-rock",
-   "wiki": "White_Rock_Copperworks",
-   "urls": []
-  },
-  {
-   "key": "c-search",
-   "raw": [
-    "https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=20&format=json&formatversion=2&srsearch=copper%20smoke%20Swansea%201833",
-    "https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=20&format=json&formatversion=2&srsearch=Swansea%20copper%20smelting%20Copperopolis",
-    "https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=20&format=json&formatversion=2&srsearch=Jonathan%20Roose%20Parys"
    ]
   }
  ]
