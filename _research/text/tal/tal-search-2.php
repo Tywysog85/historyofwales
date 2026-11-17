@@ -1,1 +1,0 @@
-{"responseHeader":{"status":0,"QTime":46,"params":{"query":"title:(poetry red book hergest)","qin":"title:(poetry red book hergest)","fields":"identifier,title","wt":"json","rows":30,"start":0}},"response":{"numFound":1,"start":0,"docs":[{"identifier":"poetryinredbooko00evanuoft","title":"The poetry in the Red book of Hergest, reproduced & edited by J. Gwenogvryn Evans"}]}}
