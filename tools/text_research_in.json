@@ -1,166 +1,48 @@
 {
- "branch": "",
- "out": "_research/copper",
- "wiki_chars": 14000,
- "page_chars": 9000,
- "items": [
-  {
-   "key": "c-parys",
-   "wiki": "Parys_Mountain",
-   "urls": [
-    "https://parysmountain.co.uk/time-line/",
-    "https://parysmountain.co.uk/roose/",
-    "https://parysmountain.co.uk/bolts/",
-    "https://parysmountain.co.uk/open-cast/",
-    "https://parysmountain.co.uk/history/"
-   ]
-  },
-  {
-   "key": "c-williams",
-   "wiki": "Thomas_Williams_of_Llanidan",
-   "urls": [
-    "https://biography.wales/article/s-WILL-THO-1737",
-    "https://www.gracesguide.co.uk/Thomas_Williams_(1737-1802)",
-    "https://writingindustry.leeds.ac.uk/essays/greenfield-valley-an-industrial-landscape/",
-    "https://parysmountain.co.uk/manufacturing/"
-   ]
-  },
-  {
-   "key": "c-vivian",
-   "wiki": "John_Henry_Vivian",
-   "urls": [
-    "https://biography.wales/article/s-VIVI-JOH-1785",
-    "https://historytoday.com/node/45756"
-   ]
-  },
-  {
-   "key": "c-hafod",
-   "wiki": "Hafod_Copperworks",
-   "urls": [
-    "https://www.visitswanseabay.com/blog/post/discover-with-jo-hafod-copperworks/",
-    "https://coflein.gov.uk/en/site/33760/"
-   ]
-  },
-  {
-   "key": "c-swansea-copper",
-   "wiki": "Copper_industry_in_Swansea",
-   "urls": [
-    "https://www.environmentandsociety.org/mml/environmental-impact-industrialisation-south-wales-nineteenth-century-copper-smoke-and-llanelli"
-   ]
-  },
-  {
-   "key": "c-lsv",
-   "wiki": "Lower_Swansea_Valley",
-   "urls": []
-  },
-  {
-   "key": "c-sheathing",
-   "wiki": "Copper_sheathing",
-   "urls": []
-  },
-  {
-   "key": "c-tokens",
-   "wiki": "Parys_Mine_Company",
-   "urls": [
-    "https://www.gracesguide.co.uk/Parys_Mine_Co"
-   ]
-  },
-  {
-   "key": "c-amlwch",
-   "wiki": "Amlwch",
-   "urls": [
-    "https://www.copperkingdom.co.uk/",
-    "https://www.copperkingdom.co.uk/visit/"
-   ]
-  },
-  {
-   "key": "c-amlwchport",
-   "wiki": "Amlwch_Port",
-   "urls": []
-  },
-  {
-   "key": "c-orme",
-   "wiki": "Great_Orme_Mines",
-   "urls": [
-    "https://www.greatormemines.info/"
-   ]
-  },
-  {
-   "key": "c-manilla",
-   "wiki": "Manilla_(money)",
-   "urls": []
-  },
-  {
-   "key": "c-hughes",
-   "wiki": "Edward_Hughes_(MP)",
-   "urls": [
-    "https://biography.wales/article/s-HUGH-KIN-1700"
-   ]
-  },
-  {
-   "key": "c-bayly",
-   "wiki": "Nicholas_Bayly",
-   "urls": []
-  },
-  {
-   "key": "c-waterfront",
-   "wiki": "National_Waterfront_Museum",
-   "urls": [
-    "https://museum.wales/swansea/"
-   ]
-  },
-  {
-   "key": "c-capehorners",
-   "wiki": "Cape_Horners",
-   "urls": []
-  },
-  {
-   "key": "c-landore",
-   "wiki": "Landore",
-   "urls": []
-  },
-  {
-   "key": "c-copperwelsh",
-   "wiki": "Welsh_method",
-   "urls": []
-  },
-  {
-   "key": "c-faraday",
-   "wiki": "Michael_Faraday",
-   "urls": []
-  },
-  {
-   "key": "c-smith",
-   "wiki": "John_Warwick_Smith",
-   "urls": []
-  },
-  {
-   "key": "c-pennant",
-   "wiki": "A_Tour_in_Wales",
-   "urls": []
-  },
-  {
-   "key": "c-slavewales",
-   "wiki": "Wales_and_the_Atlantic_slave_trade",
-   "urls": []
-  },
-  {
-   "key": "c-morfa",
-   "wiki": "Morfa_Copperworks",
-   "urls": []
-  },
-  {
-   "key": "c-white-rock",
-   "wiki": "White_Rock_Copperworks",
-   "urls": []
-  },
-  {
-   "key": "c-search",
-   "raw": [
-    "https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=20&format=json&formatversion=2&srsearch=copper%20smoke%20Swansea%201833",
-    "https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=20&format=json&formatversion=2&srsearch=Swansea%20copper%20smelting%20Copperopolis",
-    "https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=20&format=json&formatversion=2&srsearch=Jonathan%20Roose%20Parys"
-   ]
-  }
- ]
+  "branch": "",
+  "out": "_research/text/ed",
+  "items": [
+    {
+      "key": "ed-fourancientbooks01skenuoft",
+      "raw": [
+        "https://archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-fourancientbooks02skenuoft",
+      "raw": [
+        "https://archive.org/download/fourancientbooks02skenuoft/fourancientbooks02skenuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-facsimiletextofb00evanuoft",
+      "raw": [
+        "https://archive.org/download/facsimiletextofb00evanuoft/facsimiletextofb00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-cu31924068919541",
+      "raw": [
+        "https://archive.org/download/cu31924068919541/cu31924068919541_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-blackbookofcarma00evanuoft",
+      "raw": [
+        "https://archive.org/download/blackbookofcarma00evanuoft/blackbookofcarma00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-poetryinredbooko00evanuoft",
+      "raw": [
+        "https://archive.org/download/poetryinredbooko00evanuoft/poetryinredbooko00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-poetryofgogynfei00anwyuoft",
+      "raw": [
+        "https://archive.org/download/poetryofgogynfei00anwyuoft/poetryofgogynfei00anwyuoft_djvu.txt"
+      ]
+    }
+  ]
 }

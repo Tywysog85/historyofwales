@@ -13,6 +13,7 @@ translation and `tr_cy` the same in today's Welsh, one line for each line (the b
 cyng(kind, line, pattern, tr, how, where): `line` is marked up: {text} is a sounded consonant that is echoed (they are
 coloured in order, so the first echo and its answer share a colour: write the number first, {1D}), [text] is a rhyme,
 and " / " is a break in the line. `pattern` is the consonant chain to show under the line, e.g. "D R N F L H".
+@media print { .prose figure.pf { break-inside: auto } }
 """
 import html as _h
 import re
@@ -77,6 +78,21 @@ def links(items):
         f'<a class="pb-link" href="{_e(h)}">{_bi(a, b, "b")}{_bi(c, d, "small")}</a>' for h, a, b, c, d in items) + "</div>")
 
 
+def full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then an old English translation", "Y gerdd gyfan: y Gymraeg, yna hen gyfieithiad Saesneg"),
+         labels=(("The Welsh", "Y Gymraeg"), ("English", "Saesneg"))):
+    """A whole poem printed in full: the Welsh in one column and an old English translation in the other (side by side on a
+    computer, one under the other on a phone). The lines are not paired, because an old translation does not always keep
+    the poet's lines. Both columns show on the English and the Welsh page. title, where, key and labels are (en, cy) pairs."""
+    w = "".join(f"<span>{_e(x)}</span>" for x in lines)
+    t = "".join(f"<span>{_e(x)}</span>" for x in tr)
+    src = (f'<a href="{_e(url)}" target="_blank" rel="noopener">{_bi(where[0], where[1])}</a>' if url else _bi(where[0], where[1]))
+    return (f'<figure class="pb pf">{_bi(title[0], title[1], "p", "pb-h")}'
+            f'<p class="pb-key" aria-hidden="true">{_bi(key[0], key[1])}</p>'
+            f'<div class="pf-cols"><div class="pf-col"><p class="pf-lab">{_bi(*labels[0])}</p><p class="pf-o" lang="cy">{w}</p></div>'
+            f'<div class="pf-col"><p class="pf-lab">{_bi(*labels[1])}</p><p class="pf-t" lang="en">{t}</p></div></div>'
+            f'<figcaption class="pb-src">{src}</figcaption></figure>')
+
+
 CSS = """
 /* poems and cynghanedd on the page (src/poembox.py) */
 .prose figure.pb { margin: 2rem 0; padding: 1.2rem 1.3rem 1rem; border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: 14px; background: color-mix(in srgb, var(--card, #151a25) 70%, transparent) }
@@ -106,5 +122,12 @@ CSS = """
 .pb-link { display: grid; gap: .3rem; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: 14px; background: var(--card, #151a25); color: inherit; text-decoration: none }
 .pb-link:hover, .pb-link:focus-visible { border-color: color-mix(in srgb, var(--gold) 55%, var(--line)) }
 .pb-link b { font-weight: 600; color: var(--ink) } .pb-link small { color: var(--muted); font-size: .9rem; line-height: 1.45 }
+.pf-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; align-items: start }
+.prose .pf-lab { margin: 0 0 .5rem; font: 500 .72rem var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--gold) }
+.prose .pf-o, .prose .pf-t { margin: 0; display: grid; gap: .3rem }
+.pf-o span { font-family: var(--f-display); font-size: 1.05rem; line-height: 1.35; color: var(--ink) }
+.pf-t span { font-size: .95rem; line-height: 1.4; color: var(--muted) }
+@media (max-width: 640px) { .pf-cols { grid-template-columns: 1fr } }
 @media print { .prose figure.pb, .prose figure.cg { break-inside: avoid; background: none } .cg-c1, .cg-c2, .cg-c3, .cg-c4, .cg-c5, .cg-c6, .cg-c7 { color: #111 } }
+@media print { .prose figure.pf { break-inside: auto } }
 """
