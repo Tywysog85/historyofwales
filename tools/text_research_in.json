@@ -1,41 +1,38 @@
 {
  "branch": "claude/project-thread-hvpjh7",
- "out": "_research/text/battles6",
- "wiki_chars": 24000,
- "page_chars": 20000,
+ "out": "_research/text/games",
+ "wiki_chars": 12000,
+ "page_chars": 12000,
  "cy_chars": 3000,
  "items": [
   {
-   "key": "b6-shrewsbury",
-   "wiki": "Battle of Shrewsbury"
+   "key": "g-gam",
+   "wiki": "Dafydd Gam",
+   "urls": [
+    "https://biography.wales/search?query=Games&lang%5B%5D=en",
+    "https://biography.wales/article/s-GAME-NEW-1400",
+    "https://biography.wales/article/s-DAFY-GAM-1415",
+    "https://www.google.com/search?q=Games+family+Newton+Brecon+poets"
+   ]
   },
   {
-   "key": "b6-llandeilo",
-   "wiki": "Battle of Llandeilo Fawr"
+   "key": "g-games",
+   "wiki": "Games family",
+   "urls": [
+    "https://bywgraffiadur.cymru/search?query=Games&lang%5B%5D=cy"
+   ]
   },
   {
-   "key": "b6-heavenfield",
-   "wiki": "Battle of Heavenfield"
+   "key": "g-huwcae",
+   "wiki": "Huw Cae Llwyd"
   },
   {
-   "key": "b6-buttington",
-   "wiki": "Battle of Buttington"
+   "key": "g-hywel",
+   "wiki": "Hywel Dafi"
   },
   {
-   "key": "b6-brecon",
-   "wiki": "Battle of Brecon"
-  },
-  {
-   "key": "b6-edgecote",
-   "wiki": "Battle of Edgecote Moor"
-  },
-  {
-   "key": "b6-rhystewdwr",
-   "wiki": "Rhys ap Tewdwr"
-  },
-  {
-   "key": "b6-oswald",
-   "wiki": "Oswald of Northumbria"
+   "key": "g-lewys",
+   "wiki": "Lewys Glyn Cothi"
   }
  ]
 }

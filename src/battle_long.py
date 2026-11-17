@@ -21,8 +21,9 @@ import battle_long_a as _a
 import battle_long_b as _b
 import battle_long_c as _c
 import battle_long_d as _d
+import battle_long_e as _e
 
-FILES = [_a, _b, _c, _d]
+FILES = [_a, _b, _c, _d, _e]
 
 LONG, CITES = {}, {}
 for _m in FILES:
