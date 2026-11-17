@@ -1055,6 +1055,20 @@ S.update(_BTLONG)
 
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
 
+# ---------- no Wikipedia (Ifan, 17 November 2026: "replace Wikipedia everywhere with proper sources") ----------
+# Wikipedia is never a source on this site. The chips still citing it are being replaced batch by batch; their keys are
+# listed in tools/wikipedia_left.txt. build.py stops the build if any OTHER source points at Wikipedia, so no new page
+# can cite it. When you replace one, take its key off that list too (python3 tools/wikipedia_left.py rewrites it).
+def is_wikipedia(s):
+    """True when a source entry points at Wikipedia (any language) or calls itself Wikipedia/Wicipedia."""
+    blob = " ".join(str(s.get(f)) for f in ("url", "url_cy", "short", "by", "t")).lower()
+    return "wikipedia.org" in blob or "wikipedia" in str(s.get("short")).lower() or "wicipedia" in blob
+
+
+WIKIPEDIA = sorted(k for k, s in S.items() if is_wikipedia(s))
+
+
+
 # where a chip can never go: raw text elements, and inside anything that is itself a link or a control
 _TOKEN = re.compile(r"(<(script|style|title|textarea|template)\b.*?</\2\s*>|<!--.*?-->|<[^>]*>)", re.S | re.I)
 _OPEN = re.compile(r"<(a|button|summary|option|select|label)[\s>]", re.I)

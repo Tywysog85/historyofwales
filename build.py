@@ -277,7 +277,7 @@ def src(s):
     return f'<a class="src" href="{WIKI}{s}" target="_blank" rel="noopener">{bi("Source", "Ffynhonnell")} ↗<span class="sr-only"> (Wikipedia)</span></a>' if s else ""
 
 
-# ---------- read further: the Dictionary of Welsh Biography, Coflein and Welsh Wikipedia (tools/fetch_sources.py) ----------
+# ---------- read further: the Dictionary of Welsh Biography, Coflein, Cadw and the Oxford DNB (tools/fetch_sources.py) ----------
 SOURCE_LINKS = json.loads(read("source_links.json")) if os.path.exists(os.path.join(SRC, "source_links.json")) else {}
 
 
@@ -289,7 +289,7 @@ def _two(href_en, href_cy, en, cy):
             f'<a class="l-cy" lang="cy" href="{e(href_cy)}" target="_blank" rel="noopener">{e(cy)} ↗</a>')
 
 
-# The sources tools/fetch_sources.py finds for a person, place or event, in the order they are shown (Wikipedia comes last).
+# The sources tools/fetch_sources.py finds for a person, place or event, in the order they are shown (never Wikipedia).
 # key: (English name, Welsh name, how to make the Welsh-language address, or None to use the same one)
 SOURCES = {
     "dwb": ("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig", lambda u: u.replace("://biography.wales/", "://bywgraffiadur.cymru/")),
@@ -316,9 +316,7 @@ def further(key, wiki, place=None):
         if rec.get(k):
             u = rec[k]
             links.append(_two(u, to_cy(u) if to_cy else u, en, cy))
-    if wiki:
-        cyw = f'https://cy.wikipedia.org/wiki/{_q(rec["cy"].replace(" ", "_"), safe="")}' if rec.get("cy") else WIKI + wiki
-        links.append(_two(WIKI + wiki, cyw, "Wikipedia", "Wicipedia" if rec.get("cy") else "Wikipedia (Saesneg)"))
+    # No Wikipedia button: Ifan asked for proper sources only (November 2026, EDITORIAL.md "No Wikipedia").
     if not links:
         return ""
     return f'<div class="further no-print"><p class="eyebrow">{bi("Sources and further reading", "Ffynonellau a darllen pellach")}</p><p>{"".join(links)}</p></div>'
@@ -543,7 +541,7 @@ def footer():
             f'<p class="foot-tag">{bi("Thank you for reading. Wales is a small country with a long memory; this site is a way in.", "Diolch am ddarllen. Gwlad fach â chof hir yw Cymru; ffordd i mewn yw’r wefan hon.")}</p>{follow_box("foot")}</div>'
             f'<div class="foot-cols">{eras_col}{col("Explore", "Archwilio", explore)}{col("Read", "Darllen", read)}{col("Play", "Chwarae", play)}</div>'
             f'<div class="foot-base"><span>{bi("History of Wales · Hanes Cymru", "Hanes Cymru · History of Wales")}</span>'
-            f'<span>{bi("Event links go to Wikipedia, which lists academic sources. Dates marked c. are approximate. Original illustrations; photographs from Wikimedia Commons, credited on each page.", "Mae dolenni’r digwyddiadau’n mynd i Wicipedia, sy’n rhestru ffynonellau academaidd. Dyddiadau bras yw’r rhai a nodir c. Darluniau gwreiddiol; ffotograffau o Wikimedia Commons, gyda chydnabyddiaeth ar bob tudalen.")}</span></div><p class="foot-copy"><span class="l-en" lang="en">{copy_en}</span><span class="l-cy" lang="cy">{copy_cy}</span></p></div></footer>'
+            f'<span>{bi("Sources are shown beside the claims they back and listed at the foot of each page. Dates marked c. are approximate. Original illustrations; photographs from Wikimedia Commons, credited on each page.", "Dangosir y ffynonellau wrth ymyl yr honiadau a gefnogant a’u rhestru ar waelod pob tudalen. Dyddiadau bras yw’r rhai a nodir c. Darluniau gwreiddiol; ffotograffau o Wikimedia Commons, gyda chydnabyddiaeth ar bob tudalen.")}</span></div><p class="foot-copy"><span class="l-en" lang="en">{copy_en}</span><span class="l-cy" lang="cy">{copy_cy}</span></p></div></footer>'
             f'<button type="button" class="to-top" id="to-top" aria-label="Back to top‖Yn ôl i’r brig" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>')
 
 
@@ -5664,7 +5662,21 @@ style += VS.CSS
 style += RP.REF_CSS + RP.TOWN_CSS + RP.BATTLE_CSS + RP.DOC_CSS + RP.TOPIC_CSS + RP.MAP_CSS
 
 
+def no_new_wikipedia():
+    """Wikipedia is never a source (EDITORIAL.md "No Wikipedia"). The old chips still being replaced are listed in
+    tools/wikipedia_left.txt; any other source pointing at Wikipedia stops the build."""
+    p = os.path.join(ROOT, "tools", "wikipedia_left.txt")
+    left = {ln.strip() for ln in open(p, encoding="utf-8") if ln.strip() and not ln.startswith("#")} if os.path.exists(p) else set()
+    new = [k for k in CITE.WIKIPEDIA if k not in left]
+    if new:
+        raise SystemExit(f"cites: {len(new)} source(s) point at Wikipedia, which this site never cites: {', '.join(new[:12])}. "
+                         "Use a proper source instead (EDITORIAL.md \"No Wikipedia\").")
+    if CITE.WIKIPEDIA:
+        print(f"Wikipedia: {len(CITE.WIKIPEDIA)} old source chips still to replace (tools/wikipedia_left.txt).")
+
+
 def main():
+    no_new_wikipedia()
     out = os.path.join(ROOT, "_site")
     shutil.rmtree(out, ignore_errors=True)
     pages = {"index.html": wrap_doc(index_fragment), "timeline.html": wrap_doc(tl_fragment), "quiz.html": wrap_doc(quiz_fragment),

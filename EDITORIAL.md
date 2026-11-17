@@ -62,6 +62,17 @@ Ifan asked on 12 November 2026 for the source to sit right beside the claim it s
 - Traditions (Arthur as Athrwys, Madog, Brutus) are cited to their own sources: the Book of Llandaff, The Historie of Cambria (1584), the Historia Brittonum, Geoffrey, Adam of Usk, and the books that make the tradition's case. No debunking sources and no debunking words.
 - Put the marker in the English and the Welsh sentence alike.
 
+## No Wikipedia
+
+Ifan, 17 November 2026: "replace Wikipedia everywhere with proper sources". Wikipedia (English or Welsh) is never a source on this site, not in a chip, a reading list or a "Sources and further reading" box. Use proper sources instead:
+
+- the old texts themselves: Brut y Tywysogion, Annales Cambriae, the Historia Brittonum, Gildas, Gerald of Wales, the Lives of the saints, the Mabinogion, the laws, charters and letters;
+- the Dictionary of Welsh Biography and the Oxford Dictionary of National Biography for people; Coflein, Cadw and Historic Place Names for places;
+- the National Library of Wales, National Museum Wales, Welsh Journals and Welsh Newspapers, archives, Hansard, official reports and Acts;
+- peer-reviewed papers and the standard books by historians.
+
+Wikipedia can still help find those sources, but cite the source itself, after opening it and checking it says what the sentence says. If no proper source backs a sentence, reword it to what the sources do say, or take it out, and tell Ifan. The build stops on any new Wikipedia source (`no_new_wikipedia()` in build.py); the old ones still being replaced are listed in `tools/wikipedia_left.txt`.
+
 ## Author, dates and corrections
 
 Ifan asked on 12 November 2026 that readers can see who writes the site and how fresh each page is.
