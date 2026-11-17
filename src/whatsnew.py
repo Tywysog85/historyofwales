@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Places of the kings, in full", "Lleoedd y brenhinoedd, yn llawn",
+     "Seven places of the early kings now have full three-minute pages: Aberffraw, Mathrafal, Hendy-gwyn ar Daf, the Pillar of Eliseg, Maen Achwyfan, the Margam Stones and the Carew Cross. Read of King Cadfan’s stone, Hywel Dda’s journey to Rome, Madog ap Maredudd of Powys and the parish that stood up for the Welsh language in 1773.",
+     "Mae gan saith o leoedd y brenhinoedd cynnar dudalennau tri munud llawn bellach: Aberffraw, Mathrafal, Hendy-gwyn ar Daf, Colofn Eliseg, Maen Achwyfan, Meini Margam a Chroes Caeriw. Darllenwch am garreg y Brenin Cadfan, taith Hywel Dda i Rufain, Madog ap Maredudd o Bowys a’r plwyf a safodd dros y Gymraeg yn 1773.",
+     "place-aberffraw.html"),
     ("2026-11-17", "Places of the saints, in full", "Lleoedd y saint, yn llawn",
      "Eighteen places of the age of the saints now have full three-minute pages, from St Davids, Capel Non and Llanddewi Brefi to Bangor, Llandaf, Llanelwy, Enlli and Pennant Melangell. Read Dewi’s last words, the story of Melangell’s lambs, the white ox of Gwynllyw and the Book of Llandaf.",
      "Mae gan ddeunaw o leoedd oes y saint dudalennau tri munud llawn bellach, o Dyddewi, Capel Non a Llanddewi Brefi i Fangor, Llandaf, Llanelwy, Enlli a Phennant Melangell. Darllenwch eiriau olaf Dewi, hanes Ŵyn Melangell, ych gwyn Gwynllyw a Llyfr Llandaf.",
