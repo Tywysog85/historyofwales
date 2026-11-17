@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The poems of the Red Book of Hergest, in full", "Cerddi Llyfr Coch Hergest, yn llawn",
+     "Eleven more poems of the Red Book of Hergest now have pages of their own, each printed in full in the Welsh of the manuscript beside the English translation D. Silvan Evans made in 1868: the nature poems of wise sayings, from the first day of winter to the bright ash-tops, the poems of prophecy, from the fleet of Môn to the White Mount thrown open, and the Gosymddaith of Llefoed Wynebglawr, a bard’s provisions for the road through life.",
+     "Mae gan un ar ddeg yn rhagor o gerddi Llyfr Coch Hergest eu tudalennau eu hunain bellach, pob un wedi’i hargraffu’n llawn yng Nghymraeg y llawysgrif wrth ochr y cyfieithiad Saesneg a wnaeth D. Silvan Evans yn 1868: y cerddi natur a’u dywediadau doeth, o galan gaeaf i orwyn blaen onn, y cerddi darogan, o lynges Môn i agor y Gwynfryn, a Gosymddaith Llefoed Wynebglawr, lluniaeth y bardd ar ffordd bywyd.",
+     "text-gorwyn-blaen-onn.html"),
     ("2026-11-17", "The Mabinogion in full, Welsh and English", "Y Mabinogion yn llawn, Cymraeg a Saesneg",
      "The first book in the new library of the old books in full: every word of the eleven tales of the Mabinogion and the Tale of Taliesin, the Welsh of the Red Book of Hergest beside Lady Charlotte Guest’s English, tale by tale.",
      "Y llyfr cyntaf yn llyfrgell newydd yr hen lyfrau yn llawn: pob gair o un chwedl ar ddeg y Mabinogion a Hanes Taliesin, Cymraeg Llyfr Coch Hergest wrth ochr Saesneg yr Arglwyddes Charlotte Guest, fesul chwedl.",
