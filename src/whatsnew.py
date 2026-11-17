@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Places of the saints, in full", "Lleoedd y saint, yn llawn",
+     "Eighteen places of the age of the saints now have full three-minute pages, from St Davids, Capel Non and Llanddewi Brefi to Bangor, Llandaf, Llanelwy, Enlli and Pennant Melangell. Read Dewi’s last words, the story of Melangell’s lambs, the white ox of Gwynllyw and the Book of Llandaf.",
+     "Mae gan ddeunaw o leoedd oes y saint dudalennau tri munud llawn bellach, o Dyddewi, Capel Non a Llanddewi Brefi i Fangor, Llandaf, Llanelwy, Enlli a Phennant Melangell. Darllenwch eiriau olaf Dewi, hanes Ŵyn Melangell, ych gwyn Gwynllyw a Llyfr Llandaf.",
+     "place-llanddewibrefi.html"),
     ("2026-11-17", "Iron Age and Roman places, in full", "Lleoedd Oes yr Haearn a’r Rhufeiniaid, yn llawn",
      "Seventeen more places now have full three-minute pages, from the gold cape of Mold and the lake of Llyn Cerrig Bach to Caerllion, Segontium, Caer Gybi and Moridunum. Read how the Silures held out against Rome, how Macsen Wledig became a father of Welsh kings, and how Saint Cybi turned down a crown.",
      "Mae gan ddau ar bymtheg yn rhagor o leoedd dudalennau tri munud llawn bellach, o glogyn aur yr Wyddgrug a Llyn Cerrig Bach i Gaerllion, Segontium, Caergybi a Moridunum. Darllenwch sut y daliodd y Silwriaid allan yn erbyn Rhufain, sut y daeth Macsen Wledig yn dad i frenhinoedd Cymru, a sut y gwrthododd Sant Cybi goron.",
