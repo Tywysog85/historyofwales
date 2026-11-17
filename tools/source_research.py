@@ -49,7 +49,7 @@ def get(url, raw=False, tries=1, timeout=15):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,*/*"})
             with urllib.request.urlopen(req, timeout=timeout) as r:
-                d = r.read(3_000_000)
+                d = r.read(8_000_000)
                 ct = r.headers.get("Content-Type", "")
                 return d if raw else (d.decode("utf-8", "replace"), ct, r.geturl())
         except urllib.error.HTTPError as err:
@@ -65,10 +65,27 @@ def get(url, raw=False, tries=1, timeout=15):
     raise last
 
 
+def pdf_text(url, start, n):
+    """The text of a PDF (needs pypdf, installed by the workflow)."""
+    import io
+    from pypdf import PdfReader
+    d = get(url, raw=True)
+    r = PdfReader(io.BytesIO(d))
+    s = "\n".join(f"[page {i + 1}]\n" + (p.extract_text() or "") for i, p in enumerate(r.pages))
+    s = re.sub(r"[ \t]+", " ", s)
+    return f"(a PDF of {len(r.pages)} pages; characters {start} to {start + n} of {len(s)})\n" + s[start:start + n]
+
+
 def page_text(url, n):
+    start = 0
+    m = re.search(r"#from=(\d+)$", url)
+    if m:  # a later part of a long text: "<address>#from=250000"
+        start, url = int(m.group(1)), url[:m.start()]
+    if url.lower().split("?")[0].endswith(".pdf"):
+        return pdf_text(url, start, n)
     s, ct, final = get(url)
-    if "pdf" in ct.lower() or url.lower().endswith(".pdf"):
-        return f"(a PDF: {final})"
+    if "pdf" in ct.lower():
+        return pdf_text(url, start, n)
     s = re.sub(r"(?is)<(script|style|nav|header|footer|noscript|svg|form|aside)\b.*?</\1>", " ", s)
     title = re.search(r"(?is)<title[^>]*>(.*?)</title>", s)
     m = re.search(r"(?is)<main\b.*?</main>", s) or re.search(r"(?is)<article\b.*?</article>", s)
@@ -81,7 +98,7 @@ def page_text(url, n):
     head = ("TITLE: " + html.unescape(re.sub(r"\s+", " ", title.group(1))).strip() + "\n") if title else ""
     if final != url:
         head += f"(opened as {final})\n"
-    return head + s[:n]
+    return head + (f"(characters {start} to {start + n} of {len(s)})\n" if start or len(s) > n else "") + s[start:start + n]
 
 
 def extlinks(article):
