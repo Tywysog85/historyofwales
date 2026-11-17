@@ -1,0 +1,53 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4229
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+4229
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+19/10/1971
+Date of Amendment
+Name of Property
+Y Gegin Fawr
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Aberdaron
+Town
+Pwllheli
+Locality
+Aberdaron
+Easting
+217257
+Northing
+326412
+Street Side
+Location
+Situated in the centre of Aberdaron, opposite the Ship Inn.
+Description
+Broad Class
+Domestic
+Period
+History
+Probably C17, house, now cafe, traditionally the gathering point for pilgrims to Bardsey in the medieval period. Said to have been restored in C20 by Sir Clough Williams-Ellis. Marked on 1844 Tithe map as one of a number of 'poor cottages' owned by the Nanhoron estate, occupied by Evan Williams.
+Exterior
+House, whitewashed rubble stone with renewed roof of small greenish slates and squat whitewashed stone end stacks with dripstones, larger stack to right. One and a half storeys, double-fronted, offset to left. Two 4-pane sashes above eaves in stone dormers with slated slightly pitched roofs and slated sides. Two ground floor windows, boarded to left, small 16-pane sash right, and centre C20 glazed door. Flat-roofed outbuilding to left with ground floor door and outside stone steps to C20 loft door.
+Interior
+Altered, but wide fireplace at right end remains, with recess possibly for winding stair adjacent.
+Reason for designation
+Included as a good vernacular village house of the C17 with traditional connection to the medieval pilgrimages to Bardsey.
+Sources
+RCAHM, Caernarvonshire, 3, 1964, p6;,
+National Library of Wales, Aberdaron Tithe Map, 1844;,
+Clough Williams-Ellis, Architect Errant, 1991.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
