@@ -247,7 +247,7 @@ PICS = {
     "montgomery1644": ("Ruins of Montgomery Castle, from the Severn.jpeg", "Frederick Calvert", "Public domain", _PD,
                        "The ruins of Montgomery Castle from the Severn, drawn by Frederick Calvert in 1823",
                        "Adfeilion Castell Trefaldwyn o Hafren, wedi’u tynnu gan Frederick Calvert yn 1823"),
-    "highnam1643": ("Highnam Court MMB 09.jpg", "mattbuck", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0",
+    "highnam1643": ("Highnam Court MMB 07.jpg", "mattbuck", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0",
                     "Highnam Court, near Gloucester. Lord Herbert’s Welsh army camped at Highnam in 1643",
                     "Highnam Court, ger Caerloyw. Gwersyllodd byddin Gymreig yr Arglwydd Herbert yn Highnam yn 1643"),
     "denbighgreen": ("Denbigh Castle 02222.jpg", "Thomas Pennant; National Library of Wales", "Public domain", _PD,
