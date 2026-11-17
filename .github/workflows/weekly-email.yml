@@ -13,6 +13,7 @@ on:
 
 permissions:
   contents: read
+  issues: write   # to tell Ifan when the email did not go out (last step)
 
 jobs:
   send:
@@ -37,3 +38,11 @@ jobs:
           BREVO_LIST_ID: ${{ vars.BREVO_LIST_ID }}
           BREVO_SENDER: ${{ vars.BREVO_SENDER }}
           TEST_TO: ${{ inputs.test_to }}
+      # The only way a problem reaches Ifan (SKILLS.md, "Emails from GitHub"): an issue assigned to him.
+      - name: Tell Ifan if the weekly email did not go out
+        if: failure() && !inputs.test_to
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tools/tell_ifan.sh "The weekly email did not go out" \
+            "This week's email to subscribers was not sent."
