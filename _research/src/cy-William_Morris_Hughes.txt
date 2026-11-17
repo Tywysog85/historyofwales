@@ -1,0 +1,118 @@
+=== SOURCE: https://doi.org/10.1093/ref:odnb/34046 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.bbc.co.uk/cymru/gogleddorllewin/enwogion/bywydcyhoeddus/pages/wmorrishughes.shtml
+TITLE: BBC - Gogledd Orllewin - William Morris Hughes Awstralia
+BBC - Gogledd Orllewin - William Morris Hughes Awstralia
+Skip to main content
+Access keys help
+Mae’r dudalen yma wedi cael ei harchifo ac nid yw’n cael ei diweddaru bellach.
+Mwy am dudalennau sydd wedi eu harchifo.
+LLUN
+17eg Tachwedd 2014
+Hygyrchedd
+Geiriau Yn Unig
+BBC Homepage
+BBC Cymru
+BBC Lleol
+»
+Gogledd Orllewin
+Newyddion Lleol
+Chwaraeon
+Tywydd / Teithio
+Digwyddiadau
+Papurau Bro
+Cerddoriaeth
+Oriel yr Enwogion
+Trefi a Phentrefi
+Awyr Agored
+Hanes
+Lluniau
+Gwefannau lleol
+Eich Llais Chi
+OFF / I FFWRDD
+»
+Turn ON
+Troi YMLAEN
+»
+What is VOCAB? Beth yw GEIRFA?
+Ymateb
+Cymorth
+Wedi mwynhau'r ddalen hon?
+Anfonwch hyn at gyfaill!
+William Morris Hughes
+Ganwyd:
+25 Medi 1862 ym Mhimlico, Llundain
+Magwyd:
+Llandudno
+Addysg:
+Ysgol Gynradd Ffordd Cwlach, Llandudno, St Stephen's School, Llundain
+Prif weinidog Awstralia yn ystod y Rhyfel Byd Cyntaf.
+William Morris Hughes oedd y prif weinidog amlwg cyntaf o Awstralia ar y llwyfan rhyngwladol a hynny'n arbennig yn ystod y Rhyfel Byd Cyntaf.
+Fel y nodwyd eisoes, ganwyd ef yn Llundain ond treuliodd flynyddoedd ei blentyndod yn Llandudno. Mae ei hen ysgol bellach yn dŷ preifat ond gosodwyd arwydd ar y tŷ i nodi safle'r hen ysgol.
+Symudodd i Lundain yn 1872 a gweithio fel disgybl-athro yno yn 1874. Yna yn 1884, ymfudodd i Awstralia a chwrdd â'i ddarpar-briod, Elizabeth Cutts. Fe gafon nhw chwech o blant - Ethel, William, Lily, Dolly, Ernest a Charles.
+Bu farw Elizabeth yn 1906 ond yn 1911 fe ail-briododd William â Mary Ethel Campbell ar 26 Mehefin yn Eglwys Crist, De Yarra Melbourne. Fe gawson nhw un ferch, Helen.
+Etholwyd William Morris Hughes yn aelod o Dŷ Cynrychiolwyr Awstralia yn 1901 ac mae'n dal y record am y gwasanaeth hiraf yno sef dros hanner can mlynedd!
+Etholwyd ef yn Brif Weinidog Awstralia yn 1915 ac roedd o'n amlwg o blaid y rhyfel yn Ewrop. Flwyddyn yn ddiweddarach, fe deithiodd i Brydain ac i Ffrainc i weld milwyr Awstralia a fo oedd y prif weinidog cyntaf i gynrychioli Awstralia dramor. Dychwelodd i Ewrop yn 1919 i gymryd rhan yn nhrafodaethau heddwch Versailles.
+Fe fu'n brif weinidog am saith mlynedd tan 1922 ac yn Gynrychiolydd tan ei farwolaeth yn Sydney ar 28 Hydref 1952.
+Roedd yn cydoesi â Lloyd George ac yn ôl rhai, roedd y ddau yn anfon negeseuon Morse at ei gilydd yn Gymraeg yn ystod y rhyfel er mwyn eu cadw'n gyfrinach.
+Oriel yr Enwogion
+Adloniant
+Arloeswyr
+Bywyd Cyhoeddus
+Chwaraeon
+Llên
+Y Celfyddydau
+Adar Brith
+William Morris Hughes a neges Marconi
+Lloyd George
+About the BBC | Help | Terms of Use | Privacy & Cookies Policy
+
+=== SOURCE: https://primeministers.naa.gov.au/meetpm.asp?pmId=8&pageName=wife FAILED <urlopen error [Errno -5] No address associated with hostname>
+
+=== SOURCE: https://primeministers.naa.gov.au/meetpm.asp?pmId=8&pageName=inoffice#4 FAILED <urlopen error [Errno -5] No address associated with hostname>
+
+=== SOURCE: https://ci.nii.ac.jp/author/DA14331822?l=en
+TITLE: CiNii Books Author - Hughes, William Morris
+CiNii Books Author - Hughes, William Morris
+Book & Journal
+Author
+Content
+Additional updates to integrate CiNii Books functionality
+Hughes, William Morris
+ID:DA14331822
+Alias Name
+Hughes, W. M. (William Morris)
+Hughes, William Morris
+Hughes, Billy
+Search authors sharing the same name
+Search Results 1-7 of 7
+Search this author
+VIAF
+KAKEN — Researchers
+J-GLOBAL
+researchmap
+Google Scholar
+Google
+Yahoo! JAPAN
+Related Authors
+MacGill, Patrick
+Dillon, Emile Joseph
+Murdoch, Keith Arthur, Sir
+Lloyd George, David
+Page Top
+
+=== SOURCE: https://web.archive.org/web/20090515072020/http://primeministers.naa.gov.au/meetpm.asp?pmId=8&pageName=inoffice#4 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://nla.gov.au/anbd.aut-an35212295
+TITLE: Making sure you're not a bot!
+(opened as https://trove.nla.gov.au/search/category/people?keyword=entityId%3A%22anbd.aut-an35212295%22)
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+You are seeing this because the administrator of this website has set up Anubis to protect the server against the scourge of AI companies aggressively scraping websites. This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.
+Anubis is a compromise. Anubis uses a Proof-of-Work scheme in the vein of Hashcash, a proposed proof-of-work scheme for reducing email spam. The idea is that at individual scales the additional load is ignorable, but at mass scraper levels it adds up and makes scraping much more expensive.
+Ultimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/
