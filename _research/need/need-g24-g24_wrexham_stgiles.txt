@@ -53,7 +53,42 @@ D R Thomas, The History of the Diocese of Saint Asaph, 1913, p 290.,
 Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
 Export
 
-=== SOURCE: https://coflein.gov.uk/en/site/162808/ FAILED HTTP Error 403: Forbidden
+=== SOURCE: https://coflein.gov.uk/en/site/162808/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/162808)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+St Giles's Church, Wrexham
+Details
+Images
+Related Sites
+Related Archives
+Title St Giles's Church, Wrexham
+NPRN 162808
+Map Reference SJ35SW
+Grid Reference SJ3355350122
+Unitary (Local) Authority Wrexham
+Old County Denbighshire
+Type Of Site CHURCH
+Period Post Medieval, Medieval
+Loading Map
+Description St Giles church, Wrexham, was built in the late fifteenth or early sixteenth century and was restored in 1867 and again in the twentieth century. The exterior is mostly fifteenth century, culminating in the addition of the tower in between 1506 and 20, although aspects of the interior date from the fourteenth century, including the arcading. It is built of coursed stone with a leaded roof, and consists of an aisled nave with integral west porches and clerestory, chancel and west tower. The cambered truss roof with decorated spandrels dates probably from the fourteenth twentieth century stained glass.
+Source CADW listed buildings database.
+RCAHMW, 9 November 2007.
+Associated sites:
+Tomb of Elihu Yale (NPRN 165081) lies in the churchyard.
+Churchyard gates = NPRN 165222
+Resources Download Type Source Description pdf RCAHMW Exhibitions Exhibition panel entitled Eglwys Sant Silyn, Wrecsam. St Giles's Church, Wrexham, produced by RCAHMW for the National Eisteddfod 2011.
 
 === SOURCE: https://media.service.gov.wales/news/historic-church-of-st-giles-nears-end-of-essential-conservation-works
 TITLE: Historic Church of St Giles nears end of essential conservation works | Welsh Government News
