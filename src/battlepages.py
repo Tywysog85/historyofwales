@@ -20,7 +20,7 @@ import battle_long as BL
 g = {}  # build.py's helpers, filled by setup()
 
 # A battle's page name comes from its English name. A battle renamed later keeps its old page name here.
-KEEP_SLUG = {}
+KEEP_SLUG = {"cefndigoll": "cefn-digoll", "maesgarmon": "maes-garmon"}  # shorter addresses than the full names give
 
 
 def _slugify(s):
