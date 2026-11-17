@@ -1055,7 +1055,35 @@ S.update(_WTEXTS)
 from battle_long import CITES as _BTLONG  # noqa: E402  (the full battle pages, src/battle_long_*.py)
 S.update(_BTLONG)
 
+
+def _proper():
+    """The proper sources that replaced the old Wikipedia chips: src/proper_<group>.py, each with its own CITES."""
+    import glob as _glob, importlib as _il, os as _os
+    for f in sorted(_glob.glob(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "proper_*.py"))):
+        new = _il.import_module(_os.path.basename(f)[:-3]).CITES
+        clash = sorted(set(new) & set(S))
+        if clash:
+            raise SystemExit(f"cites: {_os.path.basename(f)} reuses source keys already taken: {clash[:10]}")
+        S.update(new)
+
+
+_proper()
+
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
+
+# ---------- no Wikipedia (Ifan, 17 November 2026: "replace Wikipedia everywhere with proper sources") ----------
+# Wikipedia is never a source on this site. The chips still citing it are being replaced batch by batch; their keys are
+# listed in tools/wikipedia_left.txt. build.py warns, naming it, if any OTHER source points at Wikipedia: a new page
+# must never cite it. When you replace one, take its key off that list too (python3 tools/wikipedia_left.py rewrites it).
+def is_wikipedia(s):
+    """True when a source entry points at Wikipedia (any language) or calls itself Wikipedia/Wicipedia."""
+    blob = " ".join(str(s.get(f)) for f in ("url", "url_cy", "short", "by", "t")).lower()
+    return "wikipedia.org" in blob or "wikipedia" in str(s.get("short")).lower() or "wicipedia" in blob
+
+
+WIKIPEDIA = sorted(k for k, s in S.items() if is_wikipedia(s))
+
+
 
 # where a chip can never go: raw text elements, and inside anything that is itself a link or a control
 _TOKEN = re.compile(r"(<(script|style|title|textarea|template)\b.*?</\2\s*>|<!--.*?-->|<[^>]*>)", re.S | re.I)

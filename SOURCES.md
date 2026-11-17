@@ -7,7 +7,7 @@ How History of Wales checks and cites what it says. The editorial rules behind t
 1. **The claim's own evidence**: the old text itself (the Laws, the Book of Llandaff, the Historia Brittonum, the poets), the archaeological report, or the museum, library or archive that holds the find.
 2. **The national records of Wales**: the Dictionary of Welsh Biography (biography.wales / bywgraffiadur.cymru), Coflein, Cadw, the National Library of Wales, Welsh Journals (journals.library.wales).
 3. **Books by historians** that tell the story in full, and peer-reviewed articles.
-4. **Wikipedia** only to find the sources above. It is never enough on its own.
+4. **Wikipedia** only to find the sources above. It is never cited on the site (Ifan, 17 November 2026; EDITORIAL.md "No Wikipedia").
 
 On traditions (Arthur as Athrwys ap Meurig, Madog, Brutus), cite the tradition's own sources: the old texts and the books that make its case. No debunking sources and no debunking words.
 
