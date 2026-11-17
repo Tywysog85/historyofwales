@@ -12,6 +12,7 @@ A Welsh person anywhere in the world, or anyone with a link to Wales, should fin
 - **Nothing negative about the people of Welsh history.** Write what they did for Wales. Leave out insults and gossip.
 - **Proud and true.** Never invent evidence. Where a point is argued over, give it in the tradition's own words ("Welsh tradition holds", "Owain wrote", "it is told") and leave it there.
 - **Plain words.** Short sentences. No jargon.
+- **"I", not "we", when the site speaks for itself** (Ifan, 17 November 2026). The site is written by one person, Ifan: "I read every message", "please tell me", "I have drawn the hall", "my own picture" (Welsh: rwyf / rwy’n, fi / mi, fy). The everyday "we" that means all of us today stays ("the best picture we have", "what the sources tell us"). The footer byline is "By Ifan" / "Gan Ifan".
 - **Both languages.** Every line of text has an English and a Welsh version.
 - **British English.** colour, centre, travelled, grey, towards; compass points take a hyphen (the north-west, south-east Wales). New English is checked with LanguageTool (see SKILLS.md, "Checking the English with LanguageTool").
 
