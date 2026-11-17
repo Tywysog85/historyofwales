@@ -61,6 +61,88 @@
     "https://gutenberg.pglaf.org/1/1/4/1148/1148-0.txt",
     "https://gutenberg.pglaf.org/1/0/9/1091/1091-0.txt"
    ]
+  },
+  {
+   "key": "ws-search",
+   "raw": [
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Mabinogi&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Pwyll+Pendefig+Dyfed&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Brut+y+Tywysogion&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Meddygon+Myddfai&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Hanes+Gruffydd+ap+Cynan&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Mabinogion+Guest&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Brut+y+Tywysogion&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Physicians+of+Myddvai&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Ancient+Laws+and+Institutes+of+Wales&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Cambro-British+Saints&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Liber+Landavensis&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://en.wikisource.org/w/api.php?action=query&list=search&srsearch=Gruffydd+ap+Cynan&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Cyfreithiau+Hywel+Dda&srlimit=30&format=json&srnamespace=0%7C104",
+    "https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Buchedd+Dewi&srlimit=30&format=json&srnamespace=0%7C104"
+   ]
+  },
+  {
+   "key": "g-bub_gb_eVEEAAAAQAAJ",
+   "raw": [
+    "https://archive.org/download/bub_gb_eVEEAAAAQAAJ/bub_gb_eVEEAAAAQAAJ_djvu.txt",
+    "https://archive.org/metadata/bub_gb_eVEEAAAAQAAJ/metadata"
+   ]
+  },
+  {
+   "key": "g-mabinogionfroml01mabigoog",
+   "raw": [
+    "https://archive.org/download/mabinogionfroml01mabigoog/mabinogionfroml01mabigoog_djvu.txt",
+    "https://archive.org/metadata/mabinogionfroml01mabigoog/metadata"
+   ]
+  },
+  {
+   "key": "g-mabinogionfroml03mabigoog",
+   "raw": [
+    "https://archive.org/download/mabinogionfroml03mabigoog/mabinogionfroml03mabigoog_djvu.txt",
+    "https://archive.org/metadata/mabinogionfroml03mabigoog/metadata"
+   ]
+  },
+  {
+   "key": "g-b22012515_0004",
+   "raw": [
+    "https://archive.org/download/b22012515_0004/b22012515_0004_djvu.txt",
+    "https://archive.org/metadata/b22012515_0004/metadata"
+   ]
+  },
+  {
+   "key": "g-b22012515_0005",
+   "raw": [
+    "https://archive.org/download/b22012515_0005/b22012515_0005_djvu.txt",
+    "https://archive.org/metadata/b22012515_0005/metadata"
+   ]
+  },
+  {
+   "key": "g-b22012515_0008",
+   "raw": [
+    "https://archive.org/download/b22012515_0008/b22012515_0008_djvu.txt",
+    "https://archive.org/metadata/b22012515_0008/metadata"
+   ]
+  },
+  {
+   "key": "g-mabinogionfromll00unse",
+   "raw": [
+    "https://archive.org/download/mabinogionfromll00unse/mabinogionfromll00unse_djvu.txt",
+    "https://archive.org/metadata/mabinogionfromll00unse/metadata"
+   ]
+  },
+  {
+   "key": "g-10035526bsb",
+   "raw": [
+    "https://archive.org/download/10035526bsb/10035526bsb_djvu.txt",
+    "https://archive.org/metadata/10035526bsb/metadata"
+   ]
+  },
+  {
+   "key": "g-bub_gb_Ip4CAAAAQAAJ",
+   "raw": [
+    "https://archive.org/download/bub_gb_Ip4CAAAAQAAJ/bub_gb_Ip4CAAAAQAAJ_djvu.txt",
+    "https://archive.org/metadata/bub_gb_Ip4CAAAAQAAJ/metadata"
+   ]
   }
  ]
 }
