@@ -1,0 +1,58 @@
+=== SOURCE: https://coflein.gov.uk/en/site/95532/details/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://coflein.gov.uk/en/site/275604/details/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://coflein.gov.uk/en/site/402228/details/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://coflein.gov.uk/en/site/302483/details/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://coflein.gov.uk/en/site/302510/details/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://coflein.gov.uk/en/site/302509/details/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://coflein.gov.uk/en/site/302484/details/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://coflein.gov.uk/en/site/406616/details/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://coflein.gov.uk/en/site/95541/details/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://coflein.gov.uk/en/site/302466/details/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://coflein.gov.uk/en/site/400740/details/
+https://coflein.gov.uk/en/site/400746/details/
+https://coflein.gov.uk/en/site/400747/details/
+https://coflein.gov.uk/en/site/11544/details/
+https://coflein.gov.uk/en/site/32151/details/
+https://coflein.gov.uk/en/site/406352/details/
+https://historicwales.gov.uk/#zoom=5&lat=386365.54829&lon=252349.33773&layers=BFFFFTFFFTTT
+https://historicwales.gov.uk/
+https://www.estyn.gov.wales/provider/6602145
+https://www.dailypost.co.uk/news/north-wales-news/jennifer-ellison-rescue-rnli-called-5765894
+https://www.neighbourhood.statistics.gov.uk/dissemination/viewFullDataset.do?instanceSelection=03070&productId=779&$ph=60_61&datasetInstanceId=3070&startColumn=1&numberOfColumns=8&containerAreaId=790559
+https://rnli.org/findmynearest/station/Pages/Moelfre-Lifeboat-Station.aspx
+https://www.theangleseyedge.co.uk/activities-places-of-interest/places-of-interest/448-Moelfre-Seawatch-Centre
+https://www.geograph.org.uk/search.php?i=3559090
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT2125&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT3594&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT2115&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT2127&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT3595&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT3611&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT2131&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT2117&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT2132&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT1552&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT5524&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT8104&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT2202&dbname=gat&tbname=core
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT7228&dbname=gat&tbname=core
+https://www.nomisweb.co.uk/reports/localarea?compare=W37000099
+https://web.archive.org/web/20161013000502/http://www.theangleseyedge.co.uk/activities-places-of-interest/places-of-interest/448-Moelfre-Seawatch-Centre
+https://www.nli.org.il/en/authorities/987007550329105171
+https://www.moelfre.org/wildlife_nature.htm
+https://www.moelfre.org/moelfre_places_of_worship.htm
+https://www.moelfre.org/moelfre_community_school.htm
+https://www.moelfre.org/aled_eames_memorial_lecture.htm
+https://www.moelfre.org/map.htm#
+https://streetmap.co.uk/grid/251000_386000_140
