@@ -1,83 +1,48 @@
 {
- "branch": "claude/project-thread-0q2gx5",
- "out": "_research/text/rb",
- "items": [
-  {
-   "key": "rb-05",
-   "raw": [
-    "https://www.maryjones.us/ctexts/h05w.html",
-    "https://www.maryjones.us/ctexts/h05.html"
-   ]
-  },
-  {
-   "key": "rb-06",
-   "raw": [
-    "https://www.maryjones.us/ctexts/h06w.html",
-    "https://www.maryjones.us/ctexts/h06.html"
-   ]
-  },
-  {
-   "key": "rb-07",
-   "raw": [
-    "https://www.maryjones.us/ctexts/h07w.html",
-    "https://www.maryjones.us/ctexts/h07.html"
-   ]
-  },
-  {
-   "key": "rb-08",
-   "raw": [
-    "https://www.maryjones.us/ctexts/h08w.html",
-    "https://www.maryjones.us/ctexts/h08.html"
-   ]
-  },
-  {
-   "key": "rb-09",
-   "raw": [
-    "https://www.maryjones.us/ctexts/h09w.html",
-    "https://www.maryjones.us/ctexts/h09.html"
-   ]
-  },
-  {
-   "key": "rb-18",
-   "raw": [
-    "https://www.maryjones.us/ctexts/h18w.html",
-    "https://www.maryjones.us/ctexts/h18.html"
-   ]
-  },
-  {
-   "key": "rb-19",
-   "raw": [
-    "https://www.maryjones.us/ctexts/h19w.html",
-    "https://www.maryjones.us/ctexts/h19.html"
-   ]
-  },
-  {
-   "key": "rb-20",
-   "raw": [
-    "https://www.maryjones.us/ctexts/h20w.html",
-    "https://www.maryjones.us/ctexts/h20.html"
-   ]
-  },
-  {
-   "key": "rb-21",
-   "raw": [
-    "https://www.maryjones.us/ctexts/h21w.html",
-    "https://www.maryjones.us/ctexts/h21.html"
-   ]
-  },
-  {
-   "key": "rb-22",
-   "raw": [
-    "https://www.maryjones.us/ctexts/h22w.html",
-    "https://www.maryjones.us/ctexts/h22.html"
-   ]
-  },
-  {
-   "key": "rb-24",
-   "raw": [
-    "https://www.maryjones.us/ctexts/h24w.html",
-    "https://www.maryjones.us/ctexts/h24.html"
-   ]
-  }
- ]
+  "branch": "",
+  "out": "_research/text/ed",
+  "items": [
+    {
+      "key": "ed-fourancientbooks01skenuoft",
+      "raw": [
+        "https://archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-fourancientbooks02skenuoft",
+      "raw": [
+        "https://archive.org/download/fourancientbooks02skenuoft/fourancientbooks02skenuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-facsimiletextofb00evanuoft",
+      "raw": [
+        "https://archive.org/download/facsimiletextofb00evanuoft/facsimiletextofb00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-cu31924068919541",
+      "raw": [
+        "https://archive.org/download/cu31924068919541/cu31924068919541_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-blackbookofcarma00evanuoft",
+      "raw": [
+        "https://archive.org/download/blackbookofcarma00evanuoft/blackbookofcarma00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-poetryinredbooko00evanuoft",
+      "raw": [
+        "https://archive.org/download/poetryinredbooko00evanuoft/poetryinredbooko00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-poetryofgogynfei00anwyuoft",
+      "raw": [
+        "https://archive.org/download/poetryofgogynfei00anwyuoft/poetryofgogynfei00anwyuoft_djvu.txt"
+      ]
+    }
+  ]
 }
