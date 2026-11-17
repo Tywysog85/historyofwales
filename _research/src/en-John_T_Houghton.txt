@@ -1,0 +1,77 @@
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://publications.parliament.uk/pa/cm199900/cmselect/cmsctech/285/0031504.htm FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.st-edmunds.cam.ac.uk/faraday/Advisory.php?UID=17 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20071210053233/http://www.st-edmunds.cam.ac.uk/faraday/Advisory.php?UID=17 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20041101173025/http://www.st-edmunds.cam.ac.uk/cis/houghton/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.jesus.ox.ac.uk/about-jesus-college/news/2020/april/sir-john-houghton-cbe-frs-flsw FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20200518193352/https://www.jesus.ox.ac.uk/about-jesus-college/news/2020/april/sir-john-houghton-cbe-frs-flsw FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://doi.org/10.1002%2Fwea.2566 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1098%2Frsbm.2022.0014 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fodnb%2F9780198614128.013.90000381639 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.lib.uci.edu/online/fellows/houghton.html
+https://ui.adsabs.harvard.edu/abs/2015Wthr...70..345.
+https://lux.collections.yale.edu/view/person/d5ae06ae-7e2b-441f-82a0-a58d4985f38e
+https://www.bbc.co.uk/news/uk-wales-52325374
+https://news.bbc.co.uk/1/hi/wales/north_west/4617056.stm
+https://www.theguardian.com/life/opinion/story/0,,1284281,00.html
+https://www.theguardian.com/politics/2003/jul/28/environment.greenpolitics
+https://www.independent.co.uk/environment/climate-change/fabricated-quote-used-to-discredit-climate-scientist-1894552.html
+https://www.jri.org.uk/index.php?option=com_content&task=view&id=112&Itemid=83
+https://www.jri.org.uk/brief/christianchallenge.htm
+https://www.consejoculturalmundial.org/winners-science-sirjohnhoughton.php
+https://john-adams.co.uk/wp-content/uploads/2010/02/houghton-and-god.pdf
+https://web.archive.org/web/20131029233107/http://www.consejoculturalmundial.org/winners-science-sirjohnhoughton.php
+https://id.ndl.go.jp/auth/ndlna/00443815
+https://www.newscientist.com/article/mg20627606.300-living-in-denial-unleashing-a-lie.html
+https://www.japanprize.jp/en/prize_prof_2006_houghton.html
+https://www.consejoculturalmundial.org/winners/winners-of-the-world-award-of-science/prof-sir-john-houghton/
+https://web.archive.org/web/20061107115302/http://www.jri.org.uk/brief/christianchallenge.htm
+https://www.telegraph.co.uk/comment/columnists/christopherbooker/7280369/What-the-weatherman-never-said.html
+https://www.telegraph.co.uk/comment/letters/7944874/Trident-shouldnt-lead-to-more-defence-cuts.html
+https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=stk2008428744&CON_LNG=ENG
+https://data.bibliotheken.nl/id/thes/p072243139
+https://trove.nla.gov.au/people/839545
+https://web.archive.org/web/20110716210643/http://www.jri.org.uk/resource/climatechangeoverview.htm
+https://rmets.onlinelibrary.wiley.com/doi/pdf/10.1002/wea.2566
+https://weather.com/news/climate/news/2020-04-16-climate-scientist-founding-ipcc-editor-sir-john-houghton-dies
+https://ci.nii.ac.jp/author/DA00758410?l=en
+https://www.jri.org.uk/news/Critique_Channel4_Global_Warming_Swindle.pdf
+https://www.biblicalstudies.org.uk/pdf/ft/ns/39.pdf
+https://www.washingtonpost.com/local/obituaries/john-houghton-renowned-climate-scientist-who-led-ipcc-reports-dies-of-coronavirus-at-88/2020/04/20/c6b6819c-81ab-11ea-a3ee-13e1ae0a3571_story.html
+https://www.rmets.org/sites/default/files/2019-04/awards_history_0.pdf
+https://www.rmets.org/news/our-thoughts
+https://www.iop.org/about/awards/gold/glazebrook/medallists/page_38439.html
+https://www.rhyljournal.co.uk/news/15720012.three-icons-of-rhyl-unveiled-at-entrance-to-harbour-bridge/
+https://www.iop.org/about/awards/subject/appleton/appleton-medallists/page_38521.html
+https://www.ae-info.org/ae/Member/Houghton_John
+https://www.learnedsociety.wales/founding-fellows/
+https://www.churchtimes.co.uk/articles/2020/8-may/gazette/obituaries/obituary-sir-john-houghton
+https://www.scopus.com/authid/detail.uri?authorId=7201365003
+https://cantic.bnc.cat/registre/981058514181606706
+https://lod.nl.go.kr/resource/KAC199612869
+https://api.semanticscholar.org/CorpusID:250458991
+https://opac.kbr.be/LIBRARY/doc/AUTHORITY/13960256
+https://libris.kb.se/20dgbv7l57dsd12
+https://web.archive.org/web/20190805200016/http://www.jri.org.uk/news/Critique_Channel4_Global_Warming_Swindle.pdf
+https://dbn.bn.org.pl/descriptor-details/9810663673305606
+https://wmo.int/international-meteorological-organization-imo-prize
+https://id.oclc.org/worldcat/entity/E39PBJwRYxTfQQwTTfrbQKwQv3
+https://kopkatalogs.lv/F?func=direct&local_base=lnc10&doc_number=000019902&P_CON_LNG=ENG
+https://www.deutsche-digitale-bibliothek.de/person/gnd/124339093
+https://www.nli.org.il/en/authorities/987007430588505171
+https://datos.bne.es/resource/XX842788
+https://wikipedialibrary.wmflabs.org/partners/88/
+https://openlibrary.org/works/OL4776583A?mode=all
+https://www.librarything.com/author/houghtonjohn-1
+https://opac.sbn.it/nome/SBLV294409

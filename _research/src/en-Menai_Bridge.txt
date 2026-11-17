@@ -1,0 +1,321 @@
+=== SOURCE: https://coflein.gov.uk/en/site/240476
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/240476)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Porthaethwy Ferry Crossing (Main Crossing), Menai Straits
+Details
+Images
+Related Sites
+Related Archives
+Title Porthaethwy Ferry Crossing (Main Crossing), Menai Straits
+NPRN 240476
+Map Reference SH57SE
+Grid Reference SH5586871550
+Unitary (Local) Authority Maritime
+Old County Maritime
+Type Of Site FERRY CROSSING
+Period Medieval
+Loading Map
+Description The Porthaethwy Ferry is first referred to in 1193, in a poem by Prydydd y Moch in praise of Llywelyn ap Iorwerth. The context is the crossing of an armed force (swimming its horses) at `Porth Aethwy?. In 1294, a Crown survey valued the revenue of the Porthaethwy Ferry at £2 13s 4d. The next survey in 1352, showed a increase in the assessment to 90s - 45s to the King and the remaining 45s to the free tenants. Through the auspices of the Sherrif, the Crown paid half of the cost of running the ferryboats. Fourteenth century accounts include entries for; `half a boat? bought: 6s. Out of 12s; total for pitch and tallow, 1s.4d; four days carpenter's work and other costs for ropes, oars, hurdles under the feet of animals, to protect the boats, and quantities of iron nails. As part of the rent for their burgage plots, it is likely that the tenants near the ferry landings also worked the ferry. At the time of the Llantysilio parish Enclosure Award in 1827, land reserved for the Crown with regard to the ferry included the straits off Porthaethwy, from Carreg yr Halen to Porth Daniel. Llanding places were also claimed - at Porthaethwy below the Cambria Hotel on the Anglesey side, and at Treborth and Borth (below Bodlondeb) on the mainland. The main Porthaethwy ferry crossing was worked from a pier 175m northeast of Ynys y Moch (the island which us used for main pier of the suspension bridge) to a rocky shelf below the 19th century house called Bodlondeb on the mainland (a distance of 300m). Two other routes were worked - from Careg yr Halen to Treborth Mill (see NPRN 240475) and from the landing stage at Porth y Wrach on Anglesey to the George Hotel on the mainland (see NPRN 240477)
+Sources include:
+Davies, H R, 1942, A review of the records of the Conway and Menai Ferries, pg41
+Gwynedd Archaeological Trust, 2006, Crossing the Straits, pg14
+
+=== SOURCE: https://www.legislation.gov.uk/ukla/Vict/42-43/208/contents/enacted
+TITLE: Llandisilio Commissioners Act 1879
+Llandisilio Commissioners Act 1879
+Skip to main content
+Skip to navigation
+legislation.gov.uk
+https://www.nationalarchives.gov.uk Cymraeg
+Home
+Explore our collections
+Research tools
+Help and guidance
+What's new
+About us
+Search Legislation
+Llandisilio Commissioners Act 1879
+You are here:
+UK Local Acts
+1879 c. ccviii (Regnal. 42_and_43_Vict)
+Table of contents
+Table of Contents
+Content
+More Resources
+Plain View
+Print Options
+What Version
+Latest available (Revised)
+Original (As enacted)
+More Resources
+Original: King's Printer Version
+View more
+Status:
+This item of legislation is only available to download and view as PDF.
+View PDF
+Back to top
+Options/Help
+Print Options
+Print Table of Contents
+PDF
+table of contents
+Web page table of contents
+Print The Whole
+Act
+PDF The Whole
+Act
+Web page The Whole
+Act
+Legislation is available in different versions:
+Latest Available (revised): The latest available updated version of the legislation incorporating changes made by subsequent legislation and applied by our editorial team. Changes we have not yet applied to the text, can be found in the ‘Changes to Legislation’ area.
+Original (As Enacted or Made): The original version of the legislation as it stood when it was enacted or made. No changes have been applied to the text.
+More Resources
+Access essential accompanying documents and information for this legislation item from this tab. Dependent on the legislation item being viewed this may include:
+the original print PDF of the as enacted version that was used for the print copy
+lists of changes made by and/or affecting this legislation item
+confers power and blanket amendment details
+all formats of all associated documents
+correction slips
+links to related legislation and further information resources
+More Resources
+Use this menu to access essential accompanying documents and information for this legislation item. Dependent on the legislation item being viewed this may include:
+the original print PDF of the as enacted version that was used for the print copy
+correction slips
+Click 'View More' or select 'More Resources' tab for additional information including:
+lists of changes made by and/or affecting this legislation item
+confers power and blanket amendment details
+all formats of all associated documents
+links to related legislation and further information resources
+New site design
+Help
+About us
+Site map
+Accessibility
+Contact us
+Privacy notice
+Cookies
+Fair use policy
+All content is available under the Open Government Licence v3.0 except where otherwise stated . This site additionally contains content derived from EUR-Lex, reused under the terms of the Commission Decision 2011/833/EU on the reuse of documents from the EU institutions. For more information see the EUR-Lex public statement on re-use .
+© Crown and database right
+
+=== SOURCE: https://lle.gov.wales/map#m=-4.14478,53.22809,15&b=europa&l=2;
+TITLE: Lle Geo-Portal Decommissioned | DataMapWales
+(opened as https://datamap.gov.wales/info/lle-decommissioned)
+﻿
+Lle Geo-Portal Decommissioned | DataMapWales
+×
+You are using an outdated browser that is not supported by GeoNode.
+Please use a modern browser like Mozilla Firefox, Google Chrome or Safari.
+Lle Geo-Portal Decommissioned
+The Lle Geo-portal was decommissioned on February 28, 2023. All data and maps have been migrated to DataMapWales .
+Note on embedded service links
+If you currently have Lle service links embedded into any GIS applications, these will need to be updated to DataMapWales service links. To do so, please:
+1. From the DataMapWales homepage, click Data Catalogue or, if you know the name of the resource you require, enter this into the search tool on the homepage.
+2. Once you have found the resource you required in the data catalogue, click on its title.
+3. On the resource's catalogue page, find the Use this data in another application section, and copy the WMS or WFS endpoint link by clicking on the appropriate text.
+4. You can then paste the endpoint link into your GIS application of choice.
+
+=== SOURCE: https://www.bangor.ac.uk/oceansciences/
+TITLE: School of Ocean Sciences | Bangor University
+(opened as https://www.bangor.ac.uk/sos)
+School of Ocean Sciences
+On this page:
+About the School
+Make a difference (video)
+Our courses
+Equality, diversity and inclusion
+Our research
+Our staff
+Our facilities
+Alumni Association
+Share this page:
+Twitter
+Facebook
+LinkedIn
+Welcome from Professor Stuart Jenkins, Head of School
+About the School
+Welcome to the School of Ocean Sciences, one of Europe's largest university centres for marine science research and education.
+Located on the shores of the Menai Strait in North Wales, we are a multidisciplinary community of researchers, educators and students working to understand and address the challenges facing our oceans and coasts. Through world-leading research, innovative teaching and strong partnerships, we are helping to shape a more sustainable future for the marine environment.
+Whether you are considering studying with us, collaborating with us, or simply learning more about our work, I invite you to explore all that the School of Ocean Sciences has to offer.
+LATEST SCHOOL NEWS
+10 November 2026
+Bangor University research helps deliver global coral reef assessment presented at COP
+15 October 2026
+Marine heatwave triggers hidden phytoplankton response beneath the North Sea
+28 September 2026
+Native oyster restoration in Milford Haven: a vital step for our coastal future
+Go on to make a difference
+Turn your passion for the environment into action to change the future.
+×
+[0:02] In the words of Sir David Attenborough
+[0:04] we are facing the man-made disaster of global scale.
+[0:16] Climate change, habitat loss, pollution and falling insect numbers
+[0:18] threatening the collapse of civilizations
+[0:19] and the extinction of much of the
+[0:22] natural world. Plastic pollution in every
+[0:26] river and ocean contaminate our food and
+[0:28] kill hundreds of thousands of sea birds
+[0:30] and animals every year. Greenhouse gas
+[0:36] emissions are rising in the last 30
+[0:39] years we've lost rainforest areas the
+[0:41] size of South Africa which are vital for
+[0:44] trapping and storing excess carbon. But,
+[0:49] it doesn't have to be like this...
+[0:55] With the right knowledge we can make a
+[0:58] difference. With the right research we
+[1:01] can plan another future for our planet
+[1:03] and, at Bangor University you can play
+[1:06] your part in doing just that. By studying
+[1:09] the potential of waves and tides, for
+[1:11] offshore renewable energy aboard our
+[1:13] university research vessel....
+[1:15] By researching honeybee behaviour and
+[1:17] habitat restoration techniques at our
+[1:19] university farm and reintroducing native
+[1:22] species to improve pollination... By using
+[1:25] Internet connected devices to guide
+[1:27] action on air pollution and emissions,
+[1:29] nitrate levels, soil quality and solar
+[1:32] energy. That's why I chose to study at
+[1:36] School of Ocean Sciences. of Natural
+[1:38] Sciences, of Computer Science and
+[1:41] Electronic Engineering. At Bangor
+[1:44] University in north Wales,
+[1:50] discover more about living and learning
+[1:53] between the sea and the mountains.
+[1:55] Register for our open days today, and go
+[1:59] on to make a difference.
+Our courses
+Marine Biology Ocean Sciences
+Marine Biology Ocean Science
+Marine Biology Ocean Sciences
+Equality, diversity and inclusion
+The School of Ocean Sciences is committed to promoting and enhancing equality, diversity, and inclusion.
+Learn more
+RESEARCH AND IMPACT
+Our research is marked by an interdisciplinary approach, which is vital to tackle the world’s most pressing and complex challenges, including global environmental change, biodiversity loss, soil degradation, and unsustainable use of natural resources and energy.
+Research Grant Awards
+RESEARCH AREAS
+Our academics and students are involved in research projects around the world. Their discoveries are helping shape government policies and changing the very way we think about the most important topics of the day.
+Biodiversity, Conservation and the Habitat
+Ocean and Changing Climate
+Sustainable Ocean
+Human Ocean
+Our staff
+Our staff are leaders in their field and are conducting research which has a global impact.
+Learn more about our staff
+Facilities
+From inshore and seagoing research vessels to state-of-the-art laboratories, systems and software, the School of Ocean Sciences has all the support facilities needed for teaching and research.
+Learn more
+Research Vessel Prince Madog
+Used by Bangor University and other UK universities, our research vessel allows up to 10 scientists and 20 students at a time to study the biology, chemistry, geology and physics of our seas.
+Learn more
+OPPORTUNITIES TO JOIN US
+School of Ocean Sciences Alumni Association (SOSA)
+More information
+Scholarships and bursaries
+More information
+Jobs and opportunities
+More information
+School of Ocean Sciences, Menai Bridge LL59 5AB
+How to find us
+School of Ocean Sciences, Menai Bridge LL59 5AB
++44 (0)1248 351151
+oceansciences@bangor.ac.uk
+
+=== SOURCE: https://archiveshub.jisc.ac.uk/search/archives/33e83631-3be3-3679-b201-c333735dca4a FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.bangor.ac.uk/oceansciences/about/facilities/madog/index.php.en
+TITLE: The RV Prince Madog | Bangor University
+(opened as https://www.bangor.ac.uk/sos/the-rv-prince-madog)
+The RV Prince Madog
+Share this page:
+Twitter
+Facebook
+LinkedIn
+The Prince Madog is a state-of-the-art, purpose-built research vessel commissioned by Bangor University using a £3.5 million Joint Infrastructure Fund grant. The vessel is managed and operated by O.S.Energy , delivered and in service since July 2001.
+The Prince Madog enables the UK's marine scientists to study the biology, chemistry, geology and physics of our seas. Designed to take up to ten scientists and 20 students. The School of Ocean Sciences, Bangor and other university departments in the UK also use the vessel as a teaching platform, training the next generation of marine scientists.
+The Prince Madog conducted the multibeam surveys which revealed this and other wreck sites.
+Research Vessel "Prince Madog" berthed at Menai Bridge pier outside the School of Ocean Sciences. Credit: Bangor University
+The Prince Madog in London
+On the sea with the Prince Madog research vessel
+Journey home at the end of the day.
+Bringing the grab onboard during a teaching trip.
+About Prince Madog
+Build Number 3485
+Gross Tonnes 390 tonnes
+Length Overall 34.9m
+Breadth Moulded 8.5m
+Draft max 3.5m
+Endurance 10 days between ports
+Scientific Berths 10
+Crew 8
+Constructed Visser, 2001
+Design Speed 10.5 knots
+Actual Speed 12 knots
+Propulsion 1080kW
+Bow Thruster 150kW
+See more about the Prince Madog on the O.S.Energy website .
+Reson 7125 dual frequency (200 kHz and 400 kHz) SeaBat Multi-beam system.
+Teledyne RD Instruments (RDI) Acoustic Doppler Current Profiling system 300 kHz
+Simrad HPR-410P Hydroacoustic Positioning reference system
+Simrad EK60 Scientific echosounder 120kHz and 38kHz split beam transducers
+Underway sampling and meteorological package
+Water purification system
+Walker Marine Aquaprobe speedlog
+Trimble DGPS 12 channel receiver
+Scientific Fridge and Freezer
+Seabird SBE 911plus CTD with SBE32 water sampler
+CTD cable
+1000m Hydrographic winch
+According to Welsh legend, Madog was one of the sons of Owain, Prince of Gwynedd (North Wales). On the death of his father in 1170, Madog is supposed to have set sail with a shipload of companions on a westward course. He is reputed to have reached America, left some of his party, returned to Wales for additional compatriots, and repeated the crossing of the Atlantic. As a result of this story the belief grew up that somewhere in North America there existed a tribe of white Indians who spoke perfect Welsh, produced supposedly by the inter-marriage of the original Welsh seafarers and indigenous inhabitants as in Patagonia today.
+As for Madog himself, there is no historical proof of his existence. A medieval poem refers to Madog ab Owain Gwynedd as a sailor; and, quite probably, the Welsh Tudors used the story for propaganda purposes to challenge Spanish claims to the New World. Romantically, however, and particularly in view of the maritime traditions of North Wales, it is perhaps fitting that this research vessel should bear the name of Madog, the legendary marine explorer of an earlier age.
+Welsh Princes article in Ships Monthly
+The former RV 'Prince Madog ' (a little history)
+Telephone +44 (0)1248 382902
+Satellite phone: 00870 323523411
+Cruises
+Booking the Prince Madog (requires login)
+Other links
+NERC's Research ships page
+UK National Tide Gauge Network
+Where is the Prince Madog?
+Follow the Prince Madog's adventures and see where Bangor University's research vessel is located at this moment in time.
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.heneb.co.uk/cadwprojs/cadwreview2006/menaistraits06.html
+https://www.bbc.co.uk/news/uk-wales-north-west-wales-35186881
+https://www.bbc.co.uk/news/uk-wales-north-west-wales-35247888
+https://www.bbc.co.uk/news/uk-wales-north-west-wales-28488725
+https://www.bbc.com/news/uk-wales-35186886
+https://www.neighbourhood.statistics.gov.uk/dissemination/viewFullDataset.do?instanceSelection=03070&productId=779&$ph=60_61&datasetInstanceId=3070&startColumn=1&numberOfColumns=8&containerAreaId=790559
+https://www.borth.anglesey.sch.uk/
+https://www.anglesey.gov.uk/leisure/records-and-archives/archives-document-of-the-month/archives-document-of-the-month-march-2013/119401.article
+https://web.archive.org/web/20100121050444/http://menaibridge.org/
+https://www.geograph.org.uk/search.php?i=3571951
+https://www.google.com/search?as_eq=wikipedia&q=%22Menai+Bridge%22
+https://www.google.com/search?tbm=nws&q=%22Menai+Bridge%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Menai+Bridge%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Menai+Bridge%22+-wikipedia
+https://scholar.google.com/scholar?q=%22Menai+Bridge%22
+https://gb.geoview.info/carregyrhalen,162119274w
+https://historypoints.org/index.php?page=belgian-promenade-menai-bridge
+https://www.nomisweb.co.uk/sources/census_2011_ks/report?compare=W37000348
+https://www.menaibridgetowncouncil.co.uk/contact/
+https://visionofbritain.org.uk/unit/10150565
+https://visionofbritain.org.uk/unit/12827738#tab02
+https://menaibridges.co.uk/history/local-area/hms-clio/
+https://www.menaibridges.co.uk/
+https://streetmap.co.uk/grid/255500_372500_120
