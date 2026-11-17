@@ -959,7 +959,7 @@ BY_ID = {c["id"]: c for c in COURTS}
 UI = dict(
     canvas=("A 3D picture of {name}. The stops below tell the same story in words.", "Llun 3D o {name}. Mae’r arosfannau isod yn adrodd yr un hanes mewn geiriau."),
     tour=("Next stop", "Yr arhosfan nesaf"), next=("Next", "Nesaf"), prev=("Back", "Yn ôl"), again=("Back to the start", "Yn ôl i’r dechrau"),
-    close=("Close", "Cau"), hide=("Hide", "Cuddio"), show=("Show text", "Dangos y testun"), move=("Drag to move", "Llusgwch i’w symud"), fs=("Full screen", "Sgrin lawn"), soundOn=("Sound on", "Sain ymlaen"), soundOff=("Sound off", "Diffodd y sain"), stop=("Stop {n} of {of}", "Arhosfan {n} o {of}"), src=("Sources", "Ffynonellau"),
+    close=("Close", "Cau"), hide=("Hide", "Cuddio"), show=("Show text", "Dangos y testun"), move=("Drag to move", "Llusgwch i’w symud"), fs=("Full screen", "Sgrin lawn"), soundOn=("Sound on", "Sain ymlaen"), soundOff=("Sound off", "Diffodd y sain"), vol=("Volume", "Lefel y sain"), stop=("Stop {n} of {of}", "Arhosfan {n} o {of}"), src=("Sources", "Ffynonellau"),
     help=("Walk with W A S D or the arrow keys. Drag to look around. Click a gold marker to go to it.",
           "Cerddwch gyda W A S D neu’r bysellau saeth. Llusgwch i edrych o gwmpas. Cliciwch ar nod aur i fynd ato."),
     helpTouch=("Walk with the circle. Drag to look around. Tap a gold marker to go to it.",
@@ -1062,7 +1062,7 @@ CSS = """
 .ct .ll-bar { right: 11rem }
 .ct .ll-panel { max-height: calc(100% - 9.6rem) }
 @media (pointer: coarse) and (min-width: 701px) { .ct .ll-panel { top: 8.8rem; max-height: calc(100% - 9.6rem) } .ct .ll-tab { top: 8.8rem } }
-@media (max-width: 700px) { .ct .ll-bar { right: .7rem; flex-wrap: nowrap; gap: .35rem } .ct .ll-bar .btn { padding: .38rem .62rem; font-size: .8rem; white-space: nowrap } .ct .ll-panel { top: 3.3rem } }
+@media (max-width: 700px) { .ct .ll-bar { right: .7rem; flex-wrap: nowrap; gap: .35rem } .ct .ll-bar .btn { padding: .38rem .62rem; font-size: .8rem; white-space: nowrap } .ct .ll-panel { top: 5.6rem } }
 .ct-known { display: grid; gap: .7rem; padding-left: 1.2rem; max-width: 52rem }
 .ct-known li { line-height: 1.6 }
 .ct-srcs { display: grid; gap: .8rem; padding-left: 1.4rem; max-width: 56rem; font-size: .95rem; line-height: 1.55 }

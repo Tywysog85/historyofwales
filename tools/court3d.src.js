@@ -1016,6 +1016,11 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
 
   // ---------- sound: made in the browser, but for the fire, which is recorded (the wind, the sea, birds, the fire, a harp in the hall) ----------
   let AC = null, snd = null, soundOn = true;
+  // the loudness, set with the slider by the Sound button and remembered on this device (Ifan, 17 Nov: cuts in the code
+  // were not heard as quieter, so the visitor sets it). The slider's square is the gain: 30 (the first setting) gives .045,
+  // a quarter of the loudness that .15 had to the ear
+  let vol = 30; try { const v = localStorage.getItem("hw3d-vol"); if (v !== null && v !== "" && !isNaN(+v)) vol = Math.max(0, Math.min(100, +v)); } catch (e) { /* no storage: the default */ }
+  const volGain = () => .5 * (vol / 100) ** 2;
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   function startSound() {
     if (AC) { if (soundOn && AC.state === "suspended") AC.resume(); return; }
@@ -1023,7 +1028,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return; }
     const sr = AC.sampleRate, nb = AC.createBuffer(1, sr * 4, sr), d = nb.getChannelData(0);
     let b0 = 0, b1 = 0, b2 = 0; for (let i = 0; i < d.length; i++) { const w = Math.random() * 2 - 1; b0 = .99765 * b0 + w * .099; b1 = .963 * b1 + w * .2965; b2 = .57 * b2 + w * 1.0527; d[i] = (b0 + b1 + b2 + w * .1848) * .2; }
-    const master = AC.createGain(); master.gain.value = .15; master.connect(AC.destination);   // Ifan, 17 Nov: still too loud. Ears hear loudness in steps of about 10 dB, so small cuts go unnoticed: this is about half as loud as .44
+    const master = AC.createGain(); master.gain.value = volGain(); master.connect(AC.destination);
     const loop = (f, q, type = "bandpass") => { const s = AC.createBufferSource(); s.buffer = nb; s.loop = true; s.playbackRate.value = .5 + Math.random() * .1; const fl2 = AC.createBiquadFilter(); fl2.type = type; fl2.frequency.value = f; fl2.Q.value = q; const g = AC.createGain(); g.gain.value = 0; s.connect(fl2); fl2.connect(g); g.connect(master); s.start(); return { g, f: fl2 }; };
     // the hall's talk: noise shaped by the rise and fall of many voices; a stream where there is water near
     snd = { wind: loop(500, .6), sea: loop(260, .4, "lowpass"), rumble: loop(180, .7, "lowpass"), talk: [loop(420, 1.4), loop(950, 1.6)], brook: loop(2400, .5), fire: fireLoop(AC, master, new URL("court/fire.mp3", import.meta.url).href), harpM: harp(AC, master), master, crackT: 0, harpT: 2, note: 0, birdT: 3, talkT: 0, larkT: 3, larkOn: 0, callT: 5, bleatT: 5, barkT: 6, songT: 4 };
@@ -1115,11 +1120,16 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
     '<button type="button" class="ll-tab" data-k="show" hidden></button>' +
     '<div class="ll-bar"><button type="button" class="btn solid" data-k="tour">' + T(D.ui.tour) + ' →</button>' +
     '<button type="button" class="btn" data-k="snd" aria-pressed="true"></button>' +
+    '<label class="ll-vol"><span>' + T(D.ui.vol) + '</span><input type="range" min="0" max="100" step="5" value="' + vol + '" aria-label="' + T(D.ui.vol) + '"></label>' +
     '<button type="button" class="btn" data-k="fs">' + T(D.ui.fs) + '</button><span class="ll-help">' + T(small || matchMedia("(pointer: coarse)").matches ? D.ui.helpTouch : D.ui.help) + "</span></div>" +
     (S.plan ? '<canvas class="ll-plan" width="200" height="160" aria-hidden="true"></canvas>' : "") +
     '<div class="ll-stick" aria-hidden="true"><i></i></div><div class="ll-fade"></div>';
   host.appendChild(ui);
   const panel = ui.querySelector(".ll-panel"), stick = ui.querySelector(".ll-stick"), knob = stick.querySelector("i"), fade = ui.querySelector(".ll-fade"), sndB = ui.querySelector('[data-k="snd"]');
+  ui.querySelector(".ll-vol input").addEventListener("input", (e) => {
+    vol = +e.target.value; try { localStorage.setItem("hw3d-vol", String(vol)); } catch (er) { /* not remembered */ }
+    if (!AC) startSound(); else if (snd) snd.master.gain.setTargetAtTime(volGain(), AC.currentTime, .03);
+  });
   const setSnd = () => { sndB.textContent = (soundOn ? "♪ " : "") + T(soundOn ? D.ui.soundOff : D.ui.soundOn); sndB.setAttribute("aria-pressed", soundOn); };
   setSnd();
   let cur = -1, dismissed = -1, fly = null, mini = false;   // mini: the text box hidden to a small tab (Ifan)
