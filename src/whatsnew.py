@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Kings and princes, in full", "Brenhinoedd a thywysogion, yn llawn",
+     "Twenty-seven more people now have full three-minute pages, among them Brychan, Urien Rheged, Merfyn Frych, Anarawd, Owain ap Hywel, Maredudd ab Owain, Asser, Rhygyfarch, Dafydd ap Llywelyn, Dafydd ap Gruffudd and Gwenllian, Princess of Wales. There is more on Brychan’s children in Cornwall, the land of Rheged, Merfyn’s war with Mercia, the court of Dinefwr, the lost book of Asser and the court at Aber where Gwenllian was born.",
+     "Mae gan saith ar hugain yn rhagor o bobl dudalennau tri munud llawn bellach, yn eu plith Brychan, Urien Rheged, Merfyn Frych, Anarawd, Owain ap Hywel, Maredudd ab Owain, Asser, Rhygyfarch, Dafydd ap Llywelyn, Dafydd ap Gruffudd a Gwenllian, Tywysoges Cymru. Mae rhagor am blant Brychan yng Nghernyw, gwlad Rheged, rhyfel Merfyn â Mersia, llys Dinefwr, llyfr coll Asser a’r llys yn Aber lle ganwyd Gwenllian.",
+     "person-gwenllian-ferch-llywelyn.html"),
     ("2026-11-17", "Wales today, in full", "Cymru heddiw, yn llawn",
      "All forty-four people of Wales today now have three-minute pages, among them Rhodri Morgan, Eluned Morgan, Tanni Grey-Thompson, Catherine Zeta-Jones, Michael Sheen, Gruff Rhys, Katherine Jenkins, Gareth Bale, Jade Jones and Lauren Price. There is more on the places they knew: Ely, Trefin, Treboeth, Rachub, Glanamman, Flint, Nefyn and Bargoed, and on Atlantic College, the Millennium Stadium, Y Wladfa and the Lonsdale Belt.",
      "Mae gan bob un o’r pedwar deg pedwar o bobl Cymru heddiw dudalennau tri munud bellach, yn eu plith Rhodri Morgan, Eluned Morgan, Tanni Grey-Thompson, Catherine Zeta-Jones, Michael Sheen, Gruff Rhys, Katherine Jenkins, Gareth Bale, Jade Jones a Lauren Price. Mae rhagor am y lleoedd a adwaenent: Trelái, Trefin, Treboeth, Rachub, Glanaman, y Fflint, Nefyn a Bargod, ac am Goleg yr Iwerydd, Stadiwm y Mileniwm, y Wladfa a Gwregys Lonsdale.",

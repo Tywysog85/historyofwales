@@ -114,6 +114,7 @@ for _t, _x in EVL.LONG.items():  # each written-up event has its own reading lis
     elif _top:
         PX.PAGE.setdefault(_h, _top)
 import person_long as PRL  # noqa: E402  (the fuller person pages: src/person_long.py)
+PRL.grow(lambda k: L.PEOPLE_LONG.get(k) or D.PEOPLE_EXTRA_LONG.get(k))  # the people written up in src/person_grow_*.py
 PRL.check(D.PEOPLE)
 for _k, _x in PRL.LONG.items():  # each written-up person has their own reading list
     if _x.get("refs"):
