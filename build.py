@@ -5884,7 +5884,10 @@ def main():
     fresh = AD.save()
     if fresh:
         print(f"New on the site, stamped in src/added.json (commit it): {', '.join(fresh[:12])}{' …' if len(fresh) > 12 else ''}")
-    PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
+    if os.environ.get("FETCHING_PHOTOS") == "1" and PX.MISSING:  # fetch-photos.yml: the new page's picture is what it is fetching
+        print("Pages still waiting for their picture (fetching now): " + ", ".join(sorted(set(PX.MISSING))))
+    else:
+        PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     print(f"Built {len(pages)} pages -> {out}")
 
 
