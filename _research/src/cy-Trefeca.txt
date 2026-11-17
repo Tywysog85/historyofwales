@@ -1,0 +1,35 @@
+=== SOURCE: https://llyw.cymru/rhestr-o-enwau-lleoedd-safonol-cymru
+TITLE: Adnoddau eraill: Enwau lleoedd yng Nghymru a'r Deyrnas Unedig | LLYW.CYMRU
+(opened as https://www.llyw.cymru/bydtermcymru/enwau-lleoedd-yng-nghymru)
+Cyhoeddir y rhestrau hyn er hwylustod i’r rheini a fyddai’n elwa o gael casgliadau o wahanol fathau o enwau lleoedd yng Nghymru. Gallwch ychwanegu’r ffeiliau CSV hyn at gronfeydd termau mewn systemau cof cyfieithu.
+Gallwch hefyd weld yr holl enwau sydd yn y rhestrau hyn, a’u data ategol, yng nghronfa dermau TermCymru.
+Rhyddheir yr holl adnoddau hyn o dan y Drwydded Llywodraeth Agored (OGL).
+Rhestrau Comisiynydd y Gymraeg
+Comisiynydd y Gymraeg sy’n gyfrifol am argymell ffurfiau safonol enwau lleoedd Cymru, ac mae'n cyhoeddi Rhestr o Enwau Lleoedd Safonol Cymru.
+Ewch draw i wefan y Comisiynydd i gael gafael ar y fersiwn ddiweddaraf ar y Rhestr. Yno hefyd cewch gopi o’r canllawiau safoni cenedlaethol sy’n sail i’r ffurfiau yn y Rhestr.
+Ar wefan y Comisiynydd hefyd, cewch restr o'r enwau a safonwyd ar gyfer siroedd Lloegr.
+Enwau wardiau etholiadol Cymru
+Rhestr o enwau swyddogol holl wardiau etholiadol Cymru, yn y ddwy iaith.
+Pennwyd y 762 o enwau hyn yn gyfreithiol gan Lywodraeth Cymru mewn cyfres o Orchmynion Trefniadau Etholiadol a wnaed yn 2021.
+Sylwch nad yw’r enwau yn y rhestr hon o reidrwydd yn adlewyrchu’r ffurfiau safonol ar enwau unrhyw aneddiadau sy’n rhannu’r un enw, nac o reidrwydd yn adlewyrchu’r ffurfiau swyddogol ar enwau unrhyw gymunedau sy’n rhannu’r un enw. Am y ffurfiau safonol ar enwau aneddiadau, trowch at Restr o Enwau Lleoedd Safonol Cymru.
+Dyma’r colofnau sydd yn y ffeil CSV hon: Awdurdod lleol; Enw Saesneg; Enw Cymraeg.
+Edrychwch ar fersiwn ar-lein o'r rhestr .
+Edrychwch ar fersiwn ar-lein o restr o'r Gorchmynion Trefniadau Etholiadol , a dolenni iddynt.
+Enwau henebion yng ngofal Cadw
+Rhestr o enwau dwyieithog safonol yr henebion sydd yng ngofal Cadw. Dyma'r enwau a ddefnyddir yn swyddogol gan Cadw yn Gymraeg a Saesneg.
+Mae'r enwau hyn yn ffrwyth gwaith safoni a gynhaliwyd gan Banel Safoni Enwau Lleoedd Comisiynydd y Gymraeg, mewn ymgynghoriad â Cadw.
+Dyma’r colofnau sydd yn y ffeil CSV hon: Enw a ddefnyddir yn Gymraeg; Enw a ddefnyddir yn Saesneg
+Edrychwch ar fersiwn ar-lein o'r rhestr.
+Dogfennau
+Enwau wardiau etholiadol – Electoral ward names ,
+math o ffeil: csv, maint ffeil: 37 KB
+37 KB
+Enwau henebion Cadw - Cadw monument names ,
+math o ffeil: csv, maint ffeil: 5 KB
+5 KB
+Cyhoeddwyd gyntaf
+5 Mai 2021
+Diweddarwyd ddiwethaf
+26 Ionawr 2026
+
+=== SOURCE: https://www.britishplacenames.uk/trefecca-powys-so142320#.YWC27C8w2G8 FAILED HTTP Error 403: Forbidden
