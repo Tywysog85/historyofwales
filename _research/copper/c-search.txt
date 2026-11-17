@@ -1,0 +1,5 @@
+=== RAW: https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=20&format=json&formatversion=2&srsearch=copper%20smoke%20Swansea%201833 saved
+
+=== RAW: https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=20&format=json&formatversion=2&srsearch=Swansea%20copper%20smelting%20Copperopolis saved
+
+=== RAW: https://en.wikipedia.org/w/api.php?action=query&list=search&srlimit=20&format=json&formatversion=2&srsearch=Jonathan%20Roose%20Parys saved
