@@ -1,0 +1,35 @@
+=== SOURCE: https://coflein.gov.uk/en/site/32990 FAILED The read operation timed out
+
+=== SOURCE: https://coflein.gov.uk/en/site/41258
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/41258)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Holyhead Breakwater
+Details
+Images
+Related Sites
+Related Archives
+Title Holyhead Breakwater
+NPRN 41258
+Map Reference SH28SW
+Grid Reference SH2405084150
+Unitary (Local) Authority Isle of Anglesey
+Old County Anglesey
+Type Of Site BREAKWATER
+Period Post Medieval, 19th Century
+Loading Map
+Description Begun in 1848 and completed in 1873, the breakwater starts at the southwest end with an extended and consolidated rocky headland of rubble fill with massive squared blocks to the outer revetments forming a wharf and incorporating a masonry landing stage. A narrower pier runs some 2.16km from this point to the lighthouse (NPRN 41259) at the northeast end of the breakwater, enclosing the New Harbour. A railway (nprn 422647) ran along the breakwater to bring stone from the quarries (nprn 310333) for construction and maintenance.
+(Sources include CADW listing description)
+J Hill 19/02/2004 & B.A.Malaws, RCAHMW, 06 April 2018.
+Resources Download Type Source Description pdf GATP - Gwynedd Archaeological Trust Projects Archive Gwynedd Archaeological Trust report no 1355, entitled "Holyhead Breakwater. Level 4 Buildng Record" prepared for YGC by Rob Evans and Neil McGuinness, January 2017. x-msaccess GATP - Gwynedd Archaeological Trust Projects Archive MS Access database recording photo data from a Level 4 Building Record carried out at Holyhead Breakwater (GAT project code G2489). Produced by Gwynedd Archaeological Trust, 2016-2017. msword GATP - Gwynedd Archaeological Trust Projects Archive Text-only, draft report "Holyhead Breakwater. Level 4 Buildng Record" prepared for YGC by Rob Evans and Neil McGuinness, January 2017.
