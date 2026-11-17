@@ -1,0 +1,22 @@
+=== SOURCE: https://www.britarch.ac.uk/ba/ba49/ba49news.html FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.britarch.ac.uk/ba/ba97/news.shtml FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://web.archive.org/web/20120719163319/http://www.britarch.ac.uk/ba/ba49/ba49news.html FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20120419154117/http://www.britarch.ac.uk/ba/ba97/news.shtml FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://historicengland.org.uk/listing/the-list/list-entry/1014899?section=official-list-entry FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.wansdyke21.org.uk/wansdyke/wanart/nurse2.htm FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)>
+
+=== SOURCE: https://www.kmatthews.org.uk/arthuriana/wats_dyke.html FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.kmatthews.org.uk'. (_ssl.c:1081)>
+
+=== SOURCE: https://www.geograph.org.uk/search.php?i=3171934 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.watsdykeway.com/ FAILED <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)>
+
+=== SOURCE: https://revistas.jasarqueologia.es/index.php/odjournal/article/view/250 FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)>
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://web.archive.org/web/20220901172544/https://www.watsdykeway.com/
