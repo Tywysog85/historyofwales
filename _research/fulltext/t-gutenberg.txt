@@ -1,5 +1,0 @@
-=== RAW: https://www.gutenberg.org/cache/epub/5160/pg5160.txt FAILED HTTP Error 503: Service Unavailable
-
-=== RAW: https://www.gutenberg.org/cache/epub/1148/pg1148.txt FAILED HTTP Error 503: Service Unavailable
-
-=== RAW: https://www.gutenberg.org/cache/epub/1091/pg1091.txt FAILED HTTP Error 503: Service Unavailable

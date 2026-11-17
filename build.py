@@ -391,7 +391,7 @@ NAV_GROUPS = [
                               ("trails.html", "Themed trails", "Llwybrau thema"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"),
                               ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn")]),
     ("Read", "Darllen", [("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"),
-                         ("literature.html", "Literature and old books", "Llên a hen lyfrau"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
+                         ("literature.html", "Literature and old books", "Llên a hen lyfrau"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
                          ("books-and-authors.html", "Books and authors", "Llyfrau ac awduron"), ("whatsnew.html", "What’s new", "Beth sy’n newydd")]),
     ("Cymraeg", "Cymraeg", [("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]),
     ("You", "Chi", [("journey.html", "Your journey", "Eich taith"), ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("about.html", "About this site", "Am y wefan hon")]),
@@ -524,7 +524,7 @@ def footer():
     explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
                ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Topic guides", "Canllawiau pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
-    read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
+    read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
             ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"),
             ("about.html", "About this site", "Am y wefan hon"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau"), ("about.html#corrections", "Report a mistake", "Rhoi gwybod am gamgymeriad")]
     play = [("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quiz", "Cwis"), ("map-game.html", "Where in Wales?", "Ble yng Nghymru?"), ("names.html", "Welsh names", "Enwau Cymraeg"),
@@ -1185,6 +1185,9 @@ def tale_page(t, i):
         lg = LEGEND.get(t["legend"][7:-5])
         if lg:
             links += f'<a class="btn solid" href="{t["legend"]}">{bi("Read the tale retold: " + lg["en"], "Darllen y chwedl: " + lg["cy"])} →</a> '
+    full = LIB.FOR_PAGE.get(f'mabinogi-{t["id"]}.html')
+    if full and full[1]:   # the whole tale, the Welsh beside Lady Charlotte Guest's English (src/library.py)
+        links = f'<a class="btn solid" href="{LIB.ch_href(*full)}">{bi("Read the whole tale, the Welsh beside the English", "Darllen y chwedl gyfan, y Gymraeg wrth ochr y Saesneg")} →</a> ' + links.replace("btn solid", "btn")
     links += (f'<a class="btn" href="story-mabinogi.html">{bi("The books that kept the tales", "Y llyfrau a gadwodd y chwedlau")} →</a> '
               f'<a class="btn" href="mabinogion.html">{bi("All the tales", "Pob chwedl")} →</a>')
     body = (f'<section class="article"><div class="wrap narrow"><p class="byline"><span>{bi(grp[1], grp[2])}</span></p>'
@@ -1851,7 +1854,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "leys", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys"]),
-    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "texts", "text-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
+    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "epynt", "topic-abroad", "topic-sport"]),
@@ -2067,7 +2070,7 @@ def bookshelf_page():
                 'if(M[k]!=null)location.replace(hcRoute("books-and-authors-"+S[M[k]]+".html")+(S[M[k]]===h?"":"#"+h))})()</script>')
     main = (hero("tudor", crumbs, "book", "Books and authors", "Llyfrau ac awduron", "Books and authors of Welsh history", "Llyfrau ac awduron hanes Cymru",
                  "The old sources and the historians’ books behind this site, chosen to read next.", "Yr hen ffynonellau a llyfrau’r haneswyr y tu ôl i’r wefan hon, i’w darllen nesaf.", art="book")
-            + section(f'<div class="narrow"><p class="lede">{intro}</p>{chips()}<p class="l-links"><a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a></p>{bookshelf_old_writers()}{yl_sec}{cg_sec}</div>{find_old}', top=True))
+            + section(f'<div class="narrow"><p class="lede">{intro}</p>{chips()}<p class="l-links"><a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a> <a class="btn" href="library.html">{bi("The old books in full", "Yr hen lyfrau yn llawn")} →</a></p>{bookshelf_old_writers()}{yl_sec}{cg_sec}</div>{find_old}', top=True))
     out = {"books-and-authors.html": page("books-and-authors.html", "Books and authors of Welsh history · History of Wales",
                 f"Every book and old source in the reading lists of History of Wales, {total} in all, from John Davies and R. R. Davies to the Mabinogion and the laws of Hywel Dda.", main, era="tudor",
                 ld=ld_for("Books and authors of Welsh history", [it for v in works.values() for it in v]), track="books-and-authors")}
@@ -2348,7 +2351,8 @@ def mabinogion_page():
                  "The great tales of medieval Wales: the Four Branches of the Mabinogi, the native tales and the three romances, kept for six hundred years in the White Book and the Red Book.",
                  "Chwedlau mawr Cymru’r Oesoedd Canol: Pedair Cainc y Mabinogi, y chwedlau brodorol a’r tair rhamant, a gadwyd am chwe chan mlynedd yn y Llyfr Gwyn a’r Llyfr Coch.", art="book", extra=jump)
             + f'<section class="article"><div class="wrap narrow">{prose_bi(MB.INTRO_EN, MB.INTRO_CY)}'
-              f'<p class="l-links"><a class="btn solid" href="story-mabinogi.html">{bi("Long read: the books that kept the tales, and the woman who translated them", "Erthygl: y llyfrau a gadwodd y chwedlau, a’r wraig a’u cyfieithodd")} →</a> '
+              f'<p class="l-links"><a class="btn solid" href="library-mabinogion.html">{bi("Read every tale in full, the Welsh beside the English", "Darllen pob chwedl yn llawn, y Gymraeg wrth ochr y Saesneg")} →</a> '
+              f'<a class="btn" href="story-mabinogi.html">{bi("Long read: the books that kept the tales, and the woman who translated them", "Erthygl: y llyfrau a gadwodd y chwedlau, a’r wraig a’u cyfieithodd")} →</a> '
               f'<a class="btn" href="person-arthur.html">{bi("Arthur, King of the Britons", "Arthur, Brenin y Brythoniaid")} →</a> '
               f'<a class="btn" href="books.html#white">{bi("The White Book and the Red Book", "Y Llyfr Gwyn a’r Llyfr Coch")} →</a> '
               f'<a class="btn" href="triads.html">{bi("The Welsh Triads", "Trioedd Ynys Prydain")} →</a></p></div></section>'
@@ -2680,7 +2684,8 @@ def books_page():
                       + f'<a class="btn" href="story-writers.html">{bi("The writers who recorded early Wales", "Yr awduron a gofnododd Gymru gynnar")} →</a> '
                       + f'<a class="btn" href="story-bruts.html">{bi("The Bruts: the chronicles of Wales", "Y Brutiau: croniclau Cymru")} →</a> '
                       + f'<a class="btn" href="triads.html">{bi("The Welsh Triads", "Trioedd Ynys Prydain")} →</a> '
-                      + f'<a class="btn" href="texts.html">{bi("The old Welsh texts and poems", "Yr hen destunau a cherddi Cymraeg")} →</a></p>', top=True)
+                      + f'<a class="btn" href="texts.html">{bi("The old Welsh texts and poems", "Yr hen destunau a cherddi Cymraeg")} →</a> '
+                      + f'<a class="btn" href="library.html">{bi("The old books in full, Welsh and English", "Yr hen lyfrau yn llawn, Cymraeg a Saesneg")} →</a></p>', top=True)
             + groups
             + section(prose_bi(LT.WHERE_EN, LT.WHERE_CY) + f'<p class="l-links"><a class="btn" href="place-library.html">{bi("The National Library of Wales", "Llyfrgell Genedlaethol Cymru")} →</a> '
                       f'<a class="btn" href="https://www.library.wales" rel="noopener">{bi("See the manuscripts online", "Gweld y llawysgrifau ar-lein")} ↗</a></p>')
@@ -2827,7 +2832,8 @@ def texts_page():
                  "Early Welsh poems, tales, chronicles, laws and letters, each with a page: from the Juvencus englynion and the Gododdin to the chronicles of the Tudor age, with the stories written down after 1600 in a section of their own.",
                  "Cerddi, chwedlau, croniclau, cyfreithiau a llythyrau Cymraeg cynnar, pob un â thudalen: o englynion y Juvencus a’r Gododdin i groniclau oes y Tuduriaid, gyda’r straeon a ysgrifennwyd ar ôl 1600 mewn adran eu hunain.", art="book", extra=jump)
             + section(paras(intro_en, intro_cy) + stats
-                      + f'<p class="l-links"><a class="btn solid" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a> '
+                      + f'<p class="l-links"><a class="btn solid" href="library.html">{bi("The old books in full, the Welsh beside the English", "Yr hen lyfrau yn llawn, y Gymraeg wrth ochr y Saesneg")} →</a> '
+                      + f'<a class="btn" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a> '
                       + f'<a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a> '
                       + f'<a class="btn" href="literature.html">{bi("The literature of Wales", "Llenyddiaeth Cymru")} →</a></p>', top=True)
             + groups_
@@ -5769,6 +5775,10 @@ EP.setup(globals())
 style += EP.CSS
 import battlepages as BP  # noqa: E402  (a page for every battle: battle-<slug>.html, src/battlepages.py, src/battle_long_*.py)
 BP.setup(globals())
+import library as LIB  # noqa: E402  (the old books printed in full: library.html, library-<book>.html, library-<book>-<part>.html)
+LIB.setup(globals())
+LIB.register_pictures()
+style += LIB.CSS
 BP.register_pictures()
 style += BP.CSS
 import poembox as PB  # noqa: E402  (poems and cynghanedd shown line by line: src/poembox.py, the Dafydd ap Gwilym page)
@@ -5899,6 +5909,7 @@ def main():
     pages.update(TOWNP.pages(pages.keys()))  # a history page for every town and village (src/townpages.py)
     pages.update(RP.pages(pages.keys()))  # the reference pages: look-it-up desk, A–Z and the rest (src/refpages.py)
     pages.update(BP.pages(pages.keys()))  # a page for every battle (src/battlepages.py)
+    pages.update(LIB.pages())  # the old books in full (src/library.py)
     pages = {name: BP.relink(name, text) for name, text in pages.items()}  # links to a battle's card on the list open its own page
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))

@@ -1,0 +1,262 @@
+"""The library: the old Welsh books printed in full, the old Welsh beside the old English translation.
+
+Ifan asked (17 November 2026): "add all the old books, all the old manuscripts", in full, "as long as we use the old
+printed editions": the medieval Welsh belongs to nobody, and editions printed before about 1925 are out of copyright,
+so their Welsh texts and their old English translations can be printed whole, with credit.
+
+  library.html                      the hub: every book, with its chapters        /en/library/   /cy/llyfrgell/
+  library-<book>.html               one book: what it is, the editions, contents  /en/library/<book>
+  library-<book>-<chapter>.html     one chapter, Welsh beside English             /en/library/<book>-<chapter>
+
+The words themselves are in src/library_texts/<book>.json, made from the old editions by tools/library_make.py:
+  {"chapters": [{"id", "en", "cy", "welsh": [paragraph, ...], "english": [paragraph, ...]}, ...]}
+A chapter may have only one of "welsh" and "english" (a Latin life has its English only, for instance).
+Each book's entry in BOOKS below names the editions the words come from; every page credits them.
+The pages use only the old printed editions, never a modern (copyright) one. EDITORIAL.md applies to everything
+written here (the introductions); the old texts themselves are printed as they were printed.
+"""
+import json
+import os
+
+_HERE = os.path.dirname(os.path.abspath(__file__))
+g = {}
+
+# One entry per book. ed: the editions, as (what, English credit, Welsh credit). about: the site's own page about the
+# book or tale, if any. pic: the page whose picture the book's pages share. era: the age the book belongs to.
+BOOKS = [
+    dict(id="mabinogion", en="The Mabinogion", cy="Y Mabinogion", era="medieval", date="c. 1050–1400", dateCy="tua 1050–1400",
+         about="mabinogion.html", pic="book-red.html", partEn="the whole tale", partCy="y chwedl gyfan",
+         sumEn="The eleven tales of the Mabinogion and the Tale of Taliesin, in full: the Welsh of the White Book of Rhydderch and the Red Book of Hergest beside Lady Charlotte Guest’s English.",
+         sumCy="Un chwedl ar ddeg y Mabinogion a Hanes Taliesin yn llawn: Cymraeg Llyfr Gwyn Rhydderch a Llyfr Coch Hergest wrth ochr Saesneg yr Arglwyddes Charlotte Guest.",
+         introEn=["These are the tales of the Mabinogion, every word of them, as the old books keep them. The Welsh is the Welsh of the medieval manuscripts, mostly the Red Book of Hergest, written down about 1400, as Lady Charlotte Guest printed it beside her translation between 1838 and 1849. The English is her translation, the first in English, which brought the tales to the whole world.",
+                  "Lady Charlotte Guest learnt Welsh after she came to Dowlais as the wife of the ironmaster John Guest, and she worked on the tales with the help of the scholars of the Abergavenny Cymreigyddion, above all John Jones (Tegid), who copied the Welsh for her from the Red Book in Jesus College, Oxford. Her English is a Victorian English, stately and a little old-fashioned even in her own day, and in a few places she chose gentler words for her readers. It is still the translation that made the Mabinogion famous. The Tale of Taliesin, which she added to the eleven, she printed from a later manuscript in the collection of Iolo Morganwg.",
+                  "Each tale opens on a page of its own, with the Welsh and the English side by side. On a phone, the buttons at the top of each tale switch between the two."],
+         introCy=["Dyma chwedlau’r Mabinogion, pob gair ohonynt, fel y mae’r hen lyfrau yn eu cadw. Cymraeg y llawysgrifau canoloesol yw’r Gymraeg, yn bennaf Llyfr Coch Hergest a ysgrifennwyd tua 1400, fel yr argraffodd yr Arglwyddes Charlotte Guest hi wrth ochr ei chyfieithiad rhwng 1838 a 1849. Ei chyfieithiad hi yw’r Saesneg, y cyntaf yn Saesneg, a ddaeth â’r chwedlau i’r byd i gyd.",
+                  "Dysgodd yr Arglwyddes Charlotte Guest Gymraeg ar ôl dod i Ddowlais yn wraig i’r meistr haearn John Guest, a gweithiodd ar y chwedlau gyda chymorth ysgolheigion Cymreigyddion y Fenni, yn anad neb John Jones (Tegid), a gopïodd y Gymraeg iddi o’r Llyfr Coch yng Ngholeg Iesu, Rhydychen. Saesneg Fictoraidd yw ei Saesneg, urddasol ac ychydig yn hen ffasiwn hyd yn oed yn ei dydd ei hun, ac mewn ambell fan dewisodd eiriau tynerach i’w darllenwyr. Hwn yw’r cyfieithiad a wnaeth y Mabinogion yn enwog o hyd. Hanes Taliesin, a ychwanegodd hi at yr un ar ddeg, a argraffodd o lawysgrif ddiweddarach yng nghasgliad Iolo Morganwg.",
+                  "Mae pob chwedl yn agor ar dudalen ei hun, gyda’r Gymraeg a’r Saesneg ochr yn ochr. Ar ffôn, mae’r botymau ar frig pob chwedl yn newid rhwng y ddwy."],
+         ed=[("Welsh", "The Welsh text as printed by Lady Charlotte Guest in The Mabinogion, from the Llyfr Coch o Hergest and other ancient Welsh manuscripts (London and Llandovery, 1838–1849), copied from the Red Book of Hergest (Jesus College, Oxford, MS 111) by John Jones (Tegid)",
+              "Y testun Cymraeg fel yr argraffwyd ef gan yr Arglwyddes Charlotte Guest yn The Mabinogion, from the Llyfr Coch o Hergest and other ancient Welsh manuscripts (Llundain a Llanymddyfri, 1838–1849), wedi’i gopïo o Lyfr Coch Hergest (Coleg Iesu, Rhydychen, llsgr. 111) gan John Jones (Tegid)"),
+             ("English", "Lady Charlotte Guest’s translation, The Mabinogion (1838–1849; revised one-volume edition, London: Bernard Quaritch, 1877)",
+              "Cyfieithiad yr Arglwyddes Charlotte Guest, The Mabinogion (1838–1849; argraffiad diwygiedig mewn un gyfrol, Llundain: Bernard Quaritch, 1877)")]),
+]
+BY_ID = {b["id"]: b for b in BOOKS}
+
+
+def _load(bid):
+    fn = os.path.join(_HERE, "library_texts", bid + ".json")
+    if not os.path.exists(fn):
+        return []
+    return json.load(open(fn, encoding="utf-8"))["chapters"]
+
+
+for _b in BOOKS:
+    _b["chapters"] = _load(_b["id"])
+BOOKS = [b for b in BOOKS if b["chapters"]]   # a book shows only once its words are in
+for _b in BOOKS:
+    for _c in _b["chapters"]:
+        assert _c.get("welsh") or _c.get("english"), f"library: {_b['id']}/{_c['id']} has no words"
+
+
+def ch_href(b, c):
+    return f'library-{b["id"]}-{c["id"]}.html'
+
+
+def words(c):
+    return sum(len(p.split()) for p in c.get("welsh", []) + c.get("english", []))
+
+
+# the chapter of a book that a page of the site tells of: {"mabinogi-pwyll.html": (book, chapter)}, for "Read it in full" links
+FOR_PAGE = {}
+for _b in BOOKS:
+    for _c in _b["chapters"]:
+        if _c.get("about"):
+            FOR_PAGE.setdefault(_c["about"], (_b, _c))
+    FOR_PAGE.setdefault(_b["about"], (_b, None))
+
+
+CSS = """
+.lib-books{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,22rem),1fr));gap:1rem;margin:1.2rem 0 0}
+.lib-book{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow:hidden;text-decoration:none;color:inherit}
+.lib-book .th{aspect-ratio:16/7;background:var(--line);overflow:hidden}.lib-book .th img{width:100%;height:100%;object-fit:cover;display:block}
+.lib-book .tx{padding:.9rem 1rem 1rem}.lib-book h3{font-family:var(--f-display);font-size:1.3rem;margin:0 0 .15rem}.lib-book:hover h3{text-decoration:underline}
+.lib-book .meta{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0 0 .45rem}
+.lib-book p{margin:0;color:var(--muted)}
+.lib-toc{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.5rem}
+.lib-toc a{display:grid;grid-template-columns:2.4rem 1fr auto;gap:.8rem;align-items:baseline;padding:.7rem .9rem;border:1px solid var(--line);border-radius:var(--r);background:var(--card);text-decoration:none;color:inherit}
+.lib-toc a:hover b{text-decoration:underline}
+.lib-toc .n{font-family:var(--f-mono);color:var(--gold);font-size:.85rem}
+.lib-toc b{font-family:var(--f-display);font-weight:600;font-size:1.08rem}.lib-toc small{display:block;color:var(--muted);font-style:italic}
+.lib-toc .w{font-family:var(--f-mono);font-size:.72rem;color:var(--muted);white-space:nowrap}
+.lib-ed{margin:1.4rem 0 0;padding:1rem 1.1rem;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--r);background:var(--card);font-size:.93rem}
+.lib-ed h3{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 .5rem}
+.lib-ed p{margin:.3rem 0}
+.lib-switch{display:none;gap:.4rem;margin:0 0 1rem;flex-wrap:wrap}
+.lib-switch button{font:500 .85rem var(--f-mono);padding:.4rem .9rem;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.lib-switch button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#111}
+.lib-cols{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:start;margin-top:1.6rem}
+.lib-col .verse{padding-left:1.2rem;border-left:3px solid var(--line,#ddd)}
+.lib-cols.one{grid-template-columns:minmax(0,46rem)}
+.lib-col h2{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 .9rem;padding-bottom:.5rem;border-bottom:1px solid var(--line)}
+.lib-col p{margin:0 0 1em;line-height:1.75;font-size:1.04rem}
+.lib-col.cym p{font-family:var(--f-body)}
+.lib-col h3{font-family:var(--f-display);font-size:1.2rem;margin:1.6rem 0 .6rem}
+@media (max-width:900px){
+ .js .lib-switch{display:flex}
+ .lib-cols{grid-template-columns:minmax(0,1fr);gap:1.6rem}
+ .js .lib-cols[data-show="cy"] .lib-col.eng,.js .lib-cols[data-show="en"] .lib-col.cym{display:none}
+}
+"""
+
+SWITCH_JS = """<script>(function(){var c=document.querySelector(".lib-cols");if(!c)return;var b=document.querySelectorAll(".lib-switch button");
+function s(v){c.setAttribute("data-show",v);b.forEach(function(x){x.setAttribute("aria-pressed",x.getAttribute("data-v")===v)});try{localStorage.setItem("hc-lib",v)}catch(e){}}
+var v=null;try{v=localStorage.getItem("hc-lib")}catch(e){}if(!v)v=document.documentElement.classList.contains("cy")?"cy":"en";
+b.forEach(function(x){x.onclick=function(){s(x.getAttribute("data-v"))}});s(v)})()</script>"""
+
+
+def setup(build_globals):
+    g.update(build_globals)
+
+
+def bi(en, cy, *a, **k):
+    return g["bi"](en, cy, *a, **k)
+
+
+def e(s):
+    return g["e"](s)
+
+
+def register_pictures():
+    """Every page of a book shares the picture of the page named in its pic=."""
+    PX = g["PX"]
+    for b in BOOKS:
+        ref = PX.for_page(b["pic"]) or PX.PAGE.get(b["pic"])
+        if not ref:
+            raise SystemExit(f"library: no picture for {b['id']} (pic={b['pic']}, src/library.py)")
+        PX.PAGE.setdefault(f'library-{b["id"]}.html', ref)
+        for c in b["chapters"]:
+            PX.PAGE.setdefault(ch_href(b, c), (PX.for_page(c["about"]) if c.get("about") else None) or ref)
+    PX.PAGE.setdefault("library.html", PX.for_page(BOOKS[0]["pic"]) if BOOKS else "g:trea-red-book")
+
+
+def editions(b):
+    rows = "".join(f'<p><b>{bi(w, {"Welsh": "Cymraeg", "English": "Saesneg", "Latin": "Lladin"}.get(w, w))}:</b> {bi(en, cy)}</p>' for w, en, cy in b["ed"])
+    return (f'<div class="lib-ed"><h3>{bi("Where these words come from", "O ble daw’r geiriau hyn")}</h3>{rows}'
+            f'<p>{bi("Both were printed long ago and are out of copyright. They are printed here as they were printed then, old spellings and all; the introductions are my own.", "Argraffwyd y ddau amser maith yn ôl ac maent y tu hwnt i hawlfraint. Fe’u hargreffir yma fel yr argraffwyd hwy bryd hynny, gyda’r hen sillafu a’r cyfan; fy rhai i yw’r cyflwyniadau.")}</p></div>')
+
+
+def crumbs(b=None):
+    s = f'<a href="index.html">{g["SITE"]}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a> / <a href="library.html">{bi("The library", "Y llyfrgell")}</a>'
+    if b:
+        s += f' / <a href="library-{b["id"]}.html">{bi(b["en"], b["cy"])}</a>'
+    return s
+
+
+def hub_page():
+    hero, section, page, card_pic = g["hero"], g["section"], g["page"], g["card_pic"]
+    cards = ""
+    for b in BOOKS:
+        pic = card_pic(f'library-{b["id"]}.html') or card_pic(b["pic"])
+        img = f'<img src="{pic[0]}" alt="" loading="lazy" decoding="async" style="object-position:{pic[1]}" onerror="this.remove()">' if pic else ""
+        n = len(b["chapters"])
+        w = sum(words(c) for c in b["chapters"])
+        cards += (f'<a class="lib-book" href="library-{b["id"]}.html"><span class="th">{img}</span><span class="tx"><h3>{bi(b["en"], b["cy"])}</h3>'
+                  f'<p class="meta">{bi(b["date"], b["dateCy"])} · {bi(f"{n} parts", f"{n} rhan")} · {bi(f"{w:,} words", f"{w:,} o eiriau")}</p>'
+                  f'<p>{bi(b["sumEn"], b["sumCy"])}</p></span></a>')
+    intro_en = ["Here the old books of Wales are printed in full: not a summary, not a few lines, but every word, the old Welsh beside the old English translation. They come from editions printed long ago, by the scholars of the nineteenth and early twentieth centuries who first set the manuscripts in type, so they are free for everyone to read.",
+                "More books are being added: the chronicles of the princes, the laws of Hywel Dda, the physicians of Myddfai, the life of Gruffudd ap Cynan, the Book of Llandaf and the lives of the saints. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
+    intro_cy = ["Yma argreffir hen lyfrau Cymru yn llawn: nid crynodeb, nid ychydig linellau, ond pob gair, yr hen Gymraeg wrth ochr yr hen gyfieithiad Saesneg. Daw’r testunau o argraffiadau a gyhoeddwyd amser maith yn ôl, gan ysgolheigion y bedwaredd ganrif ar bymtheg a dechrau’r ugeinfed a osododd y llawysgrifau mewn teip gyntaf, felly maent yn rhydd i bawb eu darllen.",
+                "Mae rhagor o lyfrau ar y ffordd: croniclau’r tywysogion, cyfreithiau Hywel Dda, meddygon Myddfai, buchedd Gruffudd ap Cynan, Llyfr Llandaf a bucheddau’r saint. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
+    main = (hero("medieval", f'<a href="index.html">{g["SITE"]}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 1050–1600", "tua 1050–1600",
+                 "The library: the old books in full", "Y llyfrgell: yr hen lyfrau yn llawn",
+                 "The old Welsh books printed whole, the Welsh of the manuscripts beside the old English translations.",
+                 "Yr hen lyfrau Cymraeg wedi’u hargraffu’n gyfan, Cymraeg y llawysgrifau wrth ochr yr hen gyfieithiadau Saesneg.", art="book")
+            + section(g["paras"](intro_en, intro_cy) + f'<div class="lib-books">{cards}</div>'
+                      + f'<p class="l-links"><a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a> '
+                      + f'<a class="btn" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a> '
+                      + f'<a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a></p>', top=True))
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "headline": "The library: the old books of Wales in full", "inLanguage": ["en", "cy"]}
+    return g["page"]("library.html", "The library: the old Welsh books in full · History of Wales",
+                     "The old books of Wales printed in full, the medieval Welsh beside the old English translations: the Mabinogion and more.",
+                     main, era="medieval", ld=ld, og_type="website", active="literature.html", track="page:library")
+
+
+def book_page(i):
+    b = BOOKS[i]
+    hero, section = g["hero"], g["section"]
+    toc = "".join(
+        f'<li><a href="{ch_href(b, c)}"><span class="n">{k:02d}</span><span><b lang="cy">{e(c["cy"])}</b><small lang="en">{e(c["en"])}</small></span>'
+        f'<span class="w">{bi(f"{words(c):,} words", f"{words(c):,} o eiriau")}</span></a></li>'
+        for k, c in enumerate(b["chapters"], 1))
+    about = f'<a class="btn" href="{b["about"]}">{bi("About " + b["en"], "Am " + b["cy"])} →</a> ' if b.get("about") else ""
+    first = b["chapters"][0]
+    body = section(g["paras"](b["introEn"], b["introCy"])
+                   + f'<p class="l-links"><a class="btn solid" href="{ch_href(b, first)}">{bi("Start reading: " + first["en"], "Dechrau darllen: " + first["cy"])} →</a> {about}</p>'
+                   + editions(b), top=True)
+    contents = section(f'<ol class="lib-toc">{toc}</ol>', "Contents", "Cynnwys")
+    prev_b, next_b = (BOOKS[i - 1] if i > 0 else None), (BOOKS[i + 1] if i + 1 < len(BOOKS) else None)
+    pager = ((f'<a class="btn" href="library-{prev_b["id"]}.html">← {bi(prev_b["en"], prev_b["cy"])}</a>' if prev_b else f'<a class="btn" href="library.html">← {bi("The library", "Y llyfrgell")}</a>')
+             + (f'<a class="btn solid" href="library-{next_b["id"]}.html">{bi(next_b["en"], next_b["cy"])} →</a>' if next_b else f'<a class="btn solid" href="library.html">{bi("The library", "Y llyfrgell")} →</a>'))
+    main = (hero(b["era"], crumbs(), "book", b["date"], b["dateCy"], b["en"] + " in full", b["cy"] + " yn llawn", b["sumEn"], b["sumCy"], art="book")
+            + body + contents + section(f'<div class="pager">{pager}</div>'))
+    ld = {"@context": "https://schema.org", "@type": "Book", "name": b["en"], "alternateName": b["cy"], "inLanguage": ["cy", "en"], "description": b["sumEn"]}
+    return g["page"](f'library-{b["id"]}.html', f'{b["en"]} in full, Welsh and English · History of Wales', b["sumEn"], main, era=b["era"], ld=ld, active="literature.html", track=f'library:{b["id"]}')
+
+
+def _paras(ps):
+    out = ""
+    for p in ps:
+        if p.startswith("## "):
+            out += f"<h3>{e(p[3:])}</h3>"
+        elif "\n" in p:   # a poem: its lines kept
+            out += f'<p class="verse">{"<br>".join(e(x) for x in p.split(chr(10)))}</p>'
+        else:
+            out += f"<p>{e(p)}</p>"
+    return out
+
+
+def chapter_page(b, k):
+    c = b["chapters"][k]
+    hero, section = g["hero"], g["section"]
+    cym, eng = c.get("welsh", []), c.get("english", [])
+    lab_cy = c.get("labCy") or b.get("labCy") or ("The Welsh", "Y Gymraeg")
+    lab_en = c.get("labEn") or b.get("labEn") or ("The English of " + b.get("translator", "Lady Charlotte Guest"), "Saesneg " + b.get("translatorCy", "yr Arglwyddes Charlotte Guest"))
+    cols = ""
+    if cym:
+        cols += f'<div class="lib-col cym" lang="cy"><h2>{bi(*lab_cy)}</h2>{_paras(cym)}</div>'
+    if eng:
+        cols += f'<div class="lib-col eng" lang="en"><h2>{bi(*lab_en)}</h2>{_paras(eng)}</div>'
+    switch = ""
+    if cym and eng:
+        switch = (f'<div class="lib-switch" role="group" aria-label="Show‖Dangos"><button type="button" data-v="cy" aria-pressed="false">{bi("Welsh", "Cymraeg")}</button>'
+                  f'<button type="button" data-v="en" aria-pressed="false">{bi("English", "Saesneg")}</button></div>')
+    about = f'<a class="btn" href="{c["about"]}">{bi("About this tale", "Am y chwedl hon")} →</a> ' if c.get("about") else ""
+    note = (f'<p class="byline"><span>{bi(b["en"], b["cy"])} · {bi(f"part {k + 1} of {len(b["chapters"])}", f"rhan {k + 1} o {len(b["chapters"])}")}</span>'
+            f'<span>{bi(f"{words(c):,} words", f"{words(c):,} o eiriau")}</span></p>')
+    body = (f'<section class="article"><div class="wrap">{note}<p class="l-links">{about}<a class="btn" href="library-{b["id"]}.html">{bi("Contents", "Cynnwys")} →</a></p>'
+            f'{switch}<div class="lib-cols{"" if cym and eng else " one"}">{cols}</div>{editions(b)}</div></section>')
+    chs = b["chapters"]
+    prev_c, next_c = (chs[k - 1] if k > 0 else None), (chs[k + 1] if k + 1 < len(chs) else None)
+    pager = ((f'<a class="btn" href="{ch_href(b, prev_c)}">← {bi(prev_c["en"], prev_c["cy"])}</a>' if prev_c else f'<a class="btn" href="library-{b["id"]}.html">← {bi(b["en"], b["cy"])}</a>')
+             + (f'<a class="btn solid" href="{ch_href(b, next_c)}">{bi(next_c["en"], next_c["cy"])} →</a>' if next_c else f'<a class="btn solid" href="library.html">{bi("The library", "Y llyfrgell")} →</a>'))
+    part_en, part_cy = b.get("partEn", "the whole text"), b.get("partCy", "y testun cyfan")
+    sub_en = c.get("sumEn") or f'{c["en"]}: {part_en}, the Welsh beside the English, from {b["en"]}.'
+    sub_cy = c.get("sumCy") or f'{c["cy"]}: {part_cy}, y Gymraeg wrth ochr y Saesneg, o {b["cy"]}.'
+    main = (hero(b["era"], crumbs(b), "book", bi_plain(b["en"]), b["cy"], c["cy"], c["cy"], sub_en, sub_cy, art="book")
+            + body + section(f'<div class="pager">{pager}</div>'))
+    ld = {"@context": "https://schema.org", "@type": "Chapter", "name": c["cy"], "alternateName": c["en"], "inLanguage": ["cy", "en"],
+          "isPartOf": {"@type": "Book", "name": b["en"], "alternateName": b["cy"]}}
+    return g["page"](ch_href(b, c), f'{c["cy"]} ({c["en"]}) in full · {b["en"]} · History of Wales', sub_en, main, era=b["era"], ld=ld, active="literature.html",
+                     track=f'library:{b["id"]}:{c["id"]}', extra=SWITCH_JS if switch else "")
+
+
+def bi_plain(s):
+    return s
+
+
+def pages():
+    out = {"library.html": hub_page()}
+    for i, b in enumerate(BOOKS):
+        out[f'library-{b["id"]}.html'] = book_page(i)
+        for k in range(len(b["chapters"])):
+            out[ch_href(b, b["chapters"][k])] = chapter_page(b, k)
+    return out

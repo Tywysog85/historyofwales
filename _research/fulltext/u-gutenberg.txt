@@ -1,9 +1,0 @@
-=== RAW: https://gutenberg.pglaf.org/5/1/6/5160/5160-0.txt saved
-
-=== RAW: https://aleph.gutenberg.org/5/1/6/5160/5160.txt FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'aleph.gutenberg.org'. (_ssl.c:1081)>
-
-=== RAW: https://www.gutenberg.org/files/5160/5160-0.txt FAILED HTTP Error 503: Service Unavailable
-
-=== RAW: https://gutenberg.pglaf.org/1/1/4/1148/1148-0.txt saved
-
-=== RAW: https://gutenberg.pglaf.org/1/0/9/1091/1091-0.txt saved

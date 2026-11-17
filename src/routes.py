@@ -39,7 +39,8 @@ SECTIONS = {
     "saints": ("saints", "seintiau", "saints"),
     "court": ("courts", "llysoedd", "courts"),
     "text": ("texts", "testunau", "texts"),
-    "battle": ("battles", "brwydrau", None),   # the list stays at /en/battles (battles.html); each battle at /en/battles/<slug>
+    "battle": ("battles", "brwydrau", None),
+    "library": ("library", "llyfrgell", "library"),   # the old books in full (src/library.py): /en/library/, /en/library/mabinogion-pwyll   # the list stays at /en/battles (battles.html); each battle at /en/battles/<slug>
 }
 # A Welsh page can have a Welsh name of its own (Ifan, 17 November 2026: the silver and lead long read is
 # /cy/erthyglau/arian-a-phlwm). Old name without "cy/" and ".html" -> the Welsh ending. Every other page keeps its

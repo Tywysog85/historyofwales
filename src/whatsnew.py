@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Mabinogion in full, Welsh and English", "Y Mabinogion yn llawn, Cymraeg a Saesneg",
+     "The first book in the new library of the old books in full: every word of the eleven tales of the Mabinogion and the Tale of Taliesin, the Welsh of the Red Book of Hergest beside Lady Charlotte Guest’s English, tale by tale.",
+     "Y llyfr cyntaf yn llyfrgell newydd yr hen lyfrau yn llawn: pob gair o un chwedl ar ddeg y Mabinogion a Hanes Taliesin, Cymraeg Llyfr Coch Hergest wrth ochr Saesneg yr Arglwyddes Charlotte Guest, fesul chwedl.",
+     "library-mabinogion.html"),
     ("2026-11-17", "The Copper Kingdom", "Teyrnas y Copr",
      "A new long read: how Mynydd Parys on Anglesey became the greatest copper mine on earth and Swansea became Copperopolis, from the Bronze Age miners of the Great Orme to the Great Lode of 1768, Twm Chwarae Teg and the copper-bottomed navy, the Parys pennies and the smoke of the Tawe.",
      "Darlleniad hir newydd: sut y daeth Mynydd Parys ym Môn yn fwynfa gopr fwyaf y ddaear ac Abertawe yn Copperopolis, o fwynwyr Oes yr Efydd ar y Gogarth i Wythïen Fawr 1768, Twm Chwarae Teg a’r llynges â’i gwaelodion copr, ceiniogau Parys a mwg y Tawe.",
