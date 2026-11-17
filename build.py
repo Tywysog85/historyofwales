@@ -2323,10 +2323,12 @@ def legend_listen(x):
 
 def legend_page(x, i):
     nxt = F.LEGENDS[(i + 1) % len(F.LEGENDS)]
+    full = LIB.read_btn(f'legend-{x["id"]}.html')   # the old telling, printed in full in the library (src/library.py)
     behind = prose_bi(x["hRichEn"], x["hRichCy"]) if x.get("hRichEn") else f'<p>{bi(x["hEn"], x["hCy"])}</p>'
     main = (hero(x["era"], f'<a href="index.html">{SITE}</a> / <a href="legends.html">{bi("Legends", "Chwedlau")}</a>', "book", x["place"], x["place"], x["en"], x["cy"], x["sumEn"], x["sumCy"], art=x["art"], photo=True)
             + f'<section class="article"><div class="wrap narrow">{legend_listen(x)}{prose_bi(x["pEn"], x["pCy"], "prose tale")}'
               f'<div class="behind"><p class="eyebrow">{bi(x.get("hLabelEn", "The history behind the legend"), x.get("hLabelCy", "Yr hanes y tu ôl i’r chwedl"))}</p>{behind}</div>'
+              + (f'<p class="l-links">{full}</p>' if full else "")
               + (f'<p class="l-links">' + "".join(f'<a class="btn" href="{h}">{bi(en, cy)} →</a>' for h, en, cy in x["links"]) + '</p>' if x.get("links") else "") +
               f'<p class="byline"><button type="button" class="copy" data-copy="legend-{x["id"]}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>{legend_credit(x["art"])}</div></section>'
             + set_block(f"legend:{x['id']}")
