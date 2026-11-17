@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The lawbooks of Hywel Dda", "Llyfrau cyfraith Hywel Dda",
+     "Nine new pages on the lawbooks of medieval Wales, with lines from the Welsh and the Latin and our own translations: the Book of Cyfnerth, the Book of Iorwerth from Gwynedd, the Book of Blegywryd from Deheubarth, the Book of Colan and its cases, the Latin lawbooks, the Judges’ Test Book, the worth of wild and tame animals, the law of women, and the later law collections with the old law of the cat.",
+     "Naw tudalen newydd ar lyfrau cyfraith Cymru’r Oesoedd Canol, gyda llinellau o’r Gymraeg a’r Lladin a’n cyfieithiadau ein hunain: Llyfr Cyfnerth, Llyfr Iorwerth o Wynedd, Llyfr Blegywryd o Ddeheubarth, Llyfr Colan a’i achosion, y llyfrau cyfraith Lladin, Llyfr Prawf Ynad, gwerth anifeiliaid gwyllt a dof, cyfraith y gwragedd, a’r casgliadau cyfraith diweddarach gyda hen gyfraith y gath.",
+     "text-llyfr-iorwerth.html"),
     ("2026-11-17", "Tudor and Stuart Wales, told in full", "Cymru’r Tuduriaid a’r Stiwartiaid, yn llawn",
      "Every Tudor and Stuart Wales page on the timeline is now a three-minute read: Harri Tudur’s road to Bosworth, the Caerwys eisteddfod, the first Welsh book, Robert Recorde’s equals sign, William Morgan’s Welsh Bible and Y Beibl Bach, Humphrey Llwyd’s map of Wales, Thomas Button in Hudson Bay, the first chapel at Llanfaches, Henry Vaughan’s Silex Scintillans, Morgan Llwyd’s Book of the Three Birds, Henry Morgan at Panama, Canwyll y Cymry and the Welsh Tract in Pennsylvania.",
      "Mae pob tudalen o Gymru’r Tuduriaid a’r Stiwartiaid ar y llinell amser yn ddarlleniad tri munud bellach: taith Harri Tudur i Bosworth, eisteddfod Caerwys, y llyfr Cymraeg cyntaf, hafalnod Robert Recorde, Beibl Cymraeg William Morgan a’r Beibl Bach, map Humphrey Llwyd o Gymru, Thomas Button ym Mae Hudson, y capel cyntaf yn Llanfaches, Silex Scintillans Henry Vaughan, Llyfr y Tri Aderyn Morgan Llwyd, Harri Morgan yn Panama, Canwyll y Cymry a’r Tir Cymreig yn Pennsylvania.",

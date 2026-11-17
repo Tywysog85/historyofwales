@@ -25,13 +25,14 @@ import welshtexts_f as _F
 import welshtexts_g as _G
 import welshtexts_h as _H
 import welshtexts_i as _I
+import welshtexts_j as _J
 import welshtexts_poems as _P
 
-TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS + _H.TEXTS + _I.TEXTS
-PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES, **_H.PAGES, **_I.PAGES}
-FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS, **_I.FIGS}
-CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES, **_I.CITES}
-REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS, **_I.REFS}
+TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS + _H.TEXTS + _I.TEXTS + _J.TEXTS
+PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES, **_H.PAGES, **_I.PAGES, **_J.PAGES}
+FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS, **_I.FIGS, **_J.FIGS}
+CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES, **_I.CITES, **_J.CITES}
+REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS, **_I.REFS, **_J.REFS}
 POEMS = _P.POEMS
 BY_ID = {t["id"]: t for t in TEXTS}
 for _t in TEXTS:
@@ -233,7 +234,18 @@ GROUPS = [
                 ("Elis Gruffydd’s chronicle of the six ages", "Cronicl y Chwe Oes", T("six-ages")),
                 ("Ystorie Kymru", "Ystorie Kymru", T("ystorie"))]),
     dict(id="law", en="The laws", cy="Y cyfreithiau", era="kings",
+         introEn="The law of Hywel Dda lived on in the lawbooks of Gwynedd, Deheubarth and Gwent, in Welsh and in Latin, copied and added to by the lawyers of Wales for three hundred years.",
+         introCy="Bu cyfraith Hywel Dda fyw yn llyfrau cyfraith Gwynedd, Deheubarth a Gwent, yn Gymraeg ac yn Lladin, wedi’u copïo a’u helaethu gan gyfreithwyr Cymru am dri chan mlynedd.",
          items=[("The laws of Hywel Dda", "Cyfraith Hywel Dda", "laws"),
+                ("The Book of Cyfnerth", "Llyfr Cyfnerth", T("llyfr-cyfnerth")),
+                ("The Book of Iorwerth", "Llyfr Iorwerth", T("llyfr-iorwerth")),
+                ("The Book of Blegywryd", "Llyfr Blegywryd", T("llyfr-blegywryd")),
+                ("The Book of Colan", "Llyfr Colan", T("llyfr-colan")),
+                ("The Latin lawbooks", "Y llyfrau cyfraith Lladin", T("leges-wallicae")),
+                ("The Judges’ Test Book", "Llyfr Prawf Ynad", T("llyfr-prawf")),
+                ("The worth of wild and tame", "Gwerth gwyllt a dof", T("gwerth-gwyllt-a-dof")),
+                ("The law of women", "Cyfraith y gwragedd", T("cyfraith-y-gwragedd")),
+                ("The later law collections", "Y casgliadau cyfraith diweddarach", T("hen-gyfreithiau")),
                 ("The Laws in Wales Act of 1535", "Deddf Cyfreithiau yng Nghymru 1535", "event-the-laws-in-wales-acts"),
                 ("The Laws in Wales Act of 1542", "Deddf Cyfreithiau yng Nghymru 1542", "event-the-laws-in-wales-acts")]),
     dict(id="letters", en="Letters of the princes", cy="Llythyrau’r tywysogion", era="medieval",
