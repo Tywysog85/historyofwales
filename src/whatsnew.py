@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Pantycelyn, Iolo and Jemima, in full", "Pantycelyn, Iolo a Jemima, yn llawn",
+     "Seven more people now have full three-minute pages: William Williams Pantycelyn, Iolo Morganwg, Jemima Nicholas, Lifris of Llancarfan, John Jenkins, Julian Cayo Evans and Dennis Coslett. Read about Pantycelyn’s home and books, Iolo at the Carmarthen Gorsedd of 1819, the night the French landed near Fishguard, the stags of Nant Carfan, and the lives of the three men of MAC and the Free Wales Army.",
+     "Mae gan saith yn rhagor o bobl dudalennau tri munud llawn bellach: William Williams Pantycelyn, Iolo Morganwg, Jemima Nicholas, Lifris o Lancarfan, John Jenkins, Julian Cayo Evans a Dennis Coslett. Darllenwch am gartref a llyfrau Pantycelyn, Iolo yng Ngorsedd Caerfyrddin yn 1819, y noson y glaniodd y Ffrancwyr ger Abergwaun, ceirw Nant Carfan, a bywydau tri gŵr MAC a Byddin Rhyddid Cymru.",
+     "person-jemima-nicholas.html"),
     ("2026-11-17", "Kings and princes, in full", "Brenhinoedd a thywysogion, yn llawn",
      "Twenty-seven more people now have full three-minute pages, among them Brychan, Urien Rheged, Merfyn Frych, Anarawd, Owain ap Hywel, Maredudd ab Owain, Asser, Rhygyfarch, Dafydd ap Llywelyn, Dafydd ap Gruffudd and Gwenllian, Princess of Wales. There is more on Brychan’s children in Cornwall, the land of Rheged, Merfyn’s war with Mercia, the court of Dinefwr, the lost book of Asser and the court at Aber where Gwenllian was born.",
      "Mae gan saith ar hugain yn rhagor o bobl dudalennau tri munud llawn bellach, yn eu plith Brychan, Urien Rheged, Merfyn Frych, Anarawd, Owain ap Hywel, Maredudd ab Owain, Asser, Rhygyfarch, Dafydd ap Llywelyn, Dafydd ap Gruffudd a Gwenllian, Tywysoges Cymru. Mae rhagor am blant Brychan yng Nghernyw, gwlad Rheged, rhyfel Merfyn â Mersia, llys Dinefwr, llyfr coll Asser a’r llys yn Aber lle ganwyd Gwenllian.",
