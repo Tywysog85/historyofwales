@@ -1,47 +1,153 @@
 {
-  "branch": "",
-  "out": "_research/text/ed",
+  "branch": "claude/project-thread-0q2gx5",
+  "out": "_research/text/bb",
   "items": [
     {
-      "key": "ed-fourancientbooks01skenuoft",
+      "key": "bb-02",
       "raw": [
-        "https://archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt"
+        "https://www.maryjones.us/ctexts/bbc02w.html",
+        "https://www.maryjones.us/ctexts/bbc02.html"
       ]
     },
     {
-      "key": "ed-fourancientbooks02skenuoft",
+      "key": "bb-03",
       "raw": [
-        "https://archive.org/download/fourancientbooks02skenuoft/fourancientbooks02skenuoft_djvu.txt"
+        "https://www.maryjones.us/ctexts/bbc03w.html",
+        "https://www.maryjones.us/ctexts/bbc03.html"
       ]
     },
     {
-      "key": "ed-facsimiletextofb00evanuoft",
+      "key": "bb-04",
       "raw": [
-        "https://archive.org/download/facsimiletextofb00evanuoft/facsimiletextofb00evanuoft_djvu.txt"
+        "https://www.maryjones.us/ctexts/bbc04w.html",
+        "https://www.maryjones.us/ctexts/bbc04.html"
       ]
     },
     {
-      "key": "ed-cu31924068919541",
+      "key": "bb-05",
       "raw": [
-        "https://archive.org/download/cu31924068919541/cu31924068919541_djvu.txt"
+        "https://www.maryjones.us/ctexts/bbc05w.html",
+        "https://www.maryjones.us/ctexts/bbc05.html"
       ]
     },
     {
-      "key": "ed-blackbookofcarma00evanuoft",
+      "key": "bb-06",
       "raw": [
-        "https://archive.org/download/blackbookofcarma00evanuoft/blackbookofcarma00evanuoft_djvu.txt"
+        "https://www.maryjones.us/ctexts/bbc06w.html",
+        "https://www.maryjones.us/ctexts/bbc06.html"
       ]
     },
     {
-      "key": "ed-poetryinredbooko00evanuoft",
+      "key": "bb-07",
       "raw": [
-        "https://archive.org/download/poetryinredbooko00evanuoft/poetryinredbooko00evanuoft_djvu.txt"
+        "https://www.maryjones.us/ctexts/bbc07w.html",
+        "https://www.maryjones.us/ctexts/bbc07.html"
       ]
     },
     {
-      "key": "ed-poetryofgogynfei00anwyuoft",
+      "key": "bb-09",
       "raw": [
-        "https://archive.org/download/poetryofgogynfei00anwyuoft/poetryofgogynfei00anwyuoft_djvu.txt"
+        "https://www.maryjones.us/ctexts/bbc09w.html",
+        "https://www.maryjones.us/ctexts/bbc09.html"
+      ]
+    },
+    {
+      "key": "bb-10",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc10w.html",
+        "https://www.maryjones.us/ctexts/bbc10.html"
+      ]
+    },
+    {
+      "key": "bb-11",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc11w.html",
+        "https://www.maryjones.us/ctexts/bbc11.html"
+      ]
+    },
+    {
+      "key": "bb-12",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc12w.html",
+        "https://www.maryjones.us/ctexts/bbc12.html"
+      ]
+    },
+    {
+      "key": "bb-13",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc13w.html",
+        "https://www.maryjones.us/ctexts/bbc13.html"
+      ]
+    },
+    {
+      "key": "bb-15",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc15w.html",
+        "https://www.maryjones.us/ctexts/bbc15.html"
+      ]
+    },
+    {
+      "key": "bb-23",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc23w.html",
+        "https://www.maryjones.us/ctexts/bbc23.html"
+      ]
+    },
+    {
+      "key": "bb-24",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc24w.html",
+        "https://www.maryjones.us/ctexts/bbc24.html"
+      ]
+    },
+    {
+      "key": "bb-25",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc25w.html",
+        "https://www.maryjones.us/ctexts/bbc25.html"
+      ]
+    },
+    {
+      "key": "bb-26",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc26w.html",
+        "https://www.maryjones.us/ctexts/bbc26.html"
+      ]
+    },
+    {
+      "key": "bb-27",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc27w.html",
+        "https://www.maryjones.us/ctexts/bbc27.html"
+      ]
+    },
+    {
+      "key": "bb-28",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc28w.html",
+        "https://www.maryjones.us/ctexts/bbc28.html"
+      ]
+    },
+    {
+      "key": "bb-29",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc29w.html",
+        "https://www.maryjones.us/ctexts/bbc29.html"
+      ]
+    },
+    {
+      "key": "bb-32",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc32w.html",
+        "https://www.maryjones.us/ctexts/bbc32.html"
+      ]
+    },
+    {
+      "key": "bb-34",
+      "raw": [
+        "https://www.maryjones.us/ctexts/bbc34w.html",
+        "https://www.maryjones.us/ctexts/bbc34a.html",
+        "https://www.maryjones.us/ctexts/bbc34b.html"
       ]
     }
   ]
