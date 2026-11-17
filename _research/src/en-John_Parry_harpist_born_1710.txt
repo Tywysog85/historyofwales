@@ -1,0 +1,180 @@
+=== SOURCE: https://biography.wales/article/s-PARR-JOH-1710
+TITLE: PARRY, JOHN ('The Blind Harpist'; 1710? - 1782), of Ruabon harpist and publisher of music | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-PARR-JOH-1710.html)
+PARRY, JOHN ('The Blind Harpist'; 1710? - 1782), of Ruabon harpist and publisher of music | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+PARRY, JOHN ('The Blind Harpist'; 1710? - 1782), of Ruabon harpist and publisher of music
+Name: John Parry
+Pseudonym: The Blind Harpist
+Date of birth: 1710?
+Date of death: 1782
+Child: William Parry
+Gender: Male
+Occupation: harpist and publisher of music
+Area of activity: Music; Performing Arts
+Author: Robert David Griffith
+Born at Bryn Cynan, near Nevin, Caernarfonshire, c. 1710. Thomas Price (Carnhuanawc) says that his harp teacher was Robert Parry, Llanllyfni, Caernarfonshire; Edward Jones (Bardd y Brenin) says that he received lessons from Stephen Shôn Jones, Penrhyndeudraeth. He became one of the best harpists in the kingdom and took part at concerts given in London, Cambridge, Oxford, and Dublin. He was family harpist at Wynnstay, Denbighshire, the home of the Williams Wynn family .
+His greatest service to Wales was rendered by his three publications: (a) Antient British Music , 1742 (in the preparation of this work he was assisted by Evan Williams (born 1706); (b) A Collection of Welsh, English, and Scotch Airs , 1761; and (c) British Harmony, being a Collection of Antient Welsh Airs , 1781.
+He died in 1782 - in November according to the Gentleman's Magazine , but in October according to Edward Jones ( Musical and Poetical Relics … ). It is believed that he was buried in Ruabon churchyard.
+Author
+Robert David Griffith , (1877 - 1958)
+Sources
+Oxford Dictionary of National Biography
+R. Griffith, Llyfr Cerdd Dannau (Caernarfon 1913)
+M. O. Jones, Bywgraffiaeth Cerddorion Cymreig (1890)
+Groves, Groves' Dictionary of Music and Musicians (1940)
+J. Lloyd Williams, Y tri thelynor arloeswyr cerddorol Cymru yn y ddeunawfed ganrif (1945)
+Y Cerddor , September 1889
+Further Reading
+Ann Griffiths, 'John Parry, Parry Ddall', Gregynog Festival Programme, 2010
+Wikipedia Article: John Parry Ddall
+Works
+John Parry and Evan Williams, Antient British music (London 1742)
+John Parry, A collection of Welsh, English & Scotch airs with new variations also four lessons for the harp or harpsichord (London 1761)
+John Parry, British harmony: being a collection of antient Welsh airs (Ruabon 1781)
+Additional Links
+VIAF: 62800193
+Wikidata: Q6251987
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC-RUU/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Griffith, R. D., (1959). PARRY, JOHN ('The Blind Harpist'; 1710? - 1782), of Ruabon harpist and publisher of music. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-PARR-JOH-1710
+Copy to Clipboard
+-->
+
+=== SOURCE: https://www.oxforddnb.com/view/article/21420 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/32628d80-6c53-4062-8a88-9bb253ea70ae FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.britishnewspaperarchive.co.uk/viewer/bl/0000073/17821123/007/0003 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://data.bibliotheken.nl/id/thes/p168877538
+TITLE: Parry, John (ca. 1710-1782) - KB-data - KB - KB, nationale bibliotheek
+(opened as https://data.bibliotheken.nl/KB/Production/browser?resource=http%3A%2F%2Fdata.bibliotheken.nl%2Fid%2Fthes%2Fp168877538)
+Parry, John (ca. 1710-1782)
+Parry, John (ca. 1710-1782)
+Person
+http://data.bibliotheken.nl/id/thes/p168877538
+Incoming statements Outgoing statements
+[ ...53c ]
+mainEntity
+Parry, John (ca. 1710-1782)
+Person
+http://data.bibliotheken.nl/id/thes/p168877538
+birthDate
+ca. 1710
+deathDate
+1782
+description
+harpist, componist uit Wales
+familyName
+Parry
+givenName
+John
+mainEntityOfPage
+[ ...53c ]
+name
+John Parry
+sameAs
+62800193
+Q6251987
+0000000119505031
+type
+Person
+label
+Parry, John (ca. 1710-1782)
+
+=== SOURCE: https://authority.bibsys.no/authority/rest/authorities/html/14050424
+Field Value System control number 14050424
+autid x14050424
+handle http://hdl.handle.net/11250/1535552
+scn 14050424
+viaf https://viaf.org/viaf/62800193
+isni https://isni.org/isni/0000000119505031
+Status kat2
+Authority type PERSON
+Created date Tue Sep 16 00:00:00 CEST 2014
+Last update date Wed May 08 07:30:31 CEST 2024
+Deleted false
+Personal name Parry, John
+Dates associated with a name 1710-1782
+
+=== SOURCE: https://opac.sbn.it/nome/SBNV031188
+TITLE: Risultati Autori - OPAC SBN
+(opened as https://opac.sbn.it/risultati-autori/-/opac-autori/detail/SBNV031188)
+Risultati Autori - OPAC SBN
+Top Menù
+Stai utilizzando un browser obsoleto . Per favore aggiorna il tuo browser per migliorare la tua esperienza.
+Stai utilizzando un browser obsoleto . Per favore aggiorna il tuo browser per migliorare la tua esperienza.
+Briciole di pane
+Ricerca Autori
+Footer
+ICCU
+Istituto Centrale per il Catalogo Unico
+Delle Biblioteche Italiane
+Viale Castro Pretorio, 105
+00185 ROMA
+Telefono: +39 06/4989424 +39 06/49210425
+Posta Elettronica Certificata (PEC): ic-cu@pec.cultura.gov.it
+E-mail del servizio: ic-cu.opacsbn@cultura.gov.it
+Via del Collegio Romano, 27
+00186 Roma
+Numero Verde: 800 99 11 99
+URP: +39 06/6723 2101 - 2022 - 2970
+Centralino MIC: +39 06/67231
+arrow_upward
+settings
+
+=== SOURCE: https://www.deutsche-biographie.de/1011535599.html?language=en
+TITLE: Deutsche Biographie - Parry, John
+Overview
+NDB
+ADB
+NDB -online
+Biographies
+Literature
+Citation
+Parry, John
+Dates of Life
+1710
+–
+1782
+Authority Data
+GND: 1011535599
+|
+GND-Explorer
+|
+OGND
+|
+VIAF
+Alternate Names
+Parry, John
+Parry, John
+Linked Services
+Biographical Dictionaries
+Oxford Biography Index (eingestellt) [1995-]
+Literature
+Katalog des Bibliotheksverbundes Bayern (BVB)
+Thesaurus des Consortium of European Research Libraries (CERL)
+Normdateneintrag des Südwestdeutschen Bibliotheksverbundes (SWB)
+Österreichischer Bibliothekenverbund (OBV)
+* musiconn - Für vernetzte Musikwissenschaft
+* Internationales Quellenlexikon der Musik (RISM)
+Relations
+Citation
+Parry, John, Index entry in: Deutsche Biographie, https://www.deutsche-biographie.de/gnd1011535599.html#indexcontent [17.11.2026].
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://hdl.handle.net/10107/4675640
+https://hdl.handle.net/10107%2F4675640
+https://id.oclc.org/worldcat/entity/E39PBJdctdvwJB96pxqtm7GbVC
+https://rism.online/people/30006709
