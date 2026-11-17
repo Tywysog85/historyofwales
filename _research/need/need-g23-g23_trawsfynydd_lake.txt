@@ -1,34 +1,4 @@
-=== SOURCE: https://coflein.gov.uk/en/site/33605
-TITLE: English – Coflein
-(opened as https://coflein.gov.uk/en/sites/33605)
-English – Coflein
-Cymraeg
-Accessibility
-Home
-About
-Search
-Galleries
-Map
-Help
-Contact / Order
-Site Record
-Search Results
-Maentwrog Hydro Electric Power Station
-Details
-Images
-Related Sites
-Related Archives
-Title Maentwrog Hydro Electric Power Station
-NPRN 33605
-Map Reference SH63NE
-Grid Reference SH6541039520
-Unitary (Local) Authority Gwynedd
-Old County Merioneth
-Type Of Site HYDROELECTRIC POWER STATION
-Period Modern, 20th Century
-Loading Map
-Description Constructed in 1928 by Sir Alexander Gibb and Partners for the North Wales Power Co. Ltd., the Maentwrog station was powered by a hydro-electric scheme which included dams at Maentwrog, Trawsfynydd and Gyfynys.
-G.M. Edwards, RCAHMW, 03/05/2007.
+=== SOURCE: https://coflein.gov.uk/en/site/33605 FAILED The read operation timed out
 
 === SOURCE: https://coflein.gov.uk/cy/safle/415006
 TITLE: Cymraeg – Coflein

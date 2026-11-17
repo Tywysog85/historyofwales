@@ -1,0 +1,5 @@
+=== SOURCE: https://blogs.cardiff.ac.uk/cuarm/cardiff-university-a-patchwork-of-predecessors FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archiveshub.ac.uk/search/archives/683e6c80-c0d4-383b-bd8e-31268c529b8b FAILED <urlopen error timed out>
+
+=== SOURCE: https://blogs.cardiff.ac.uk/alumni/?p=3994 FAILED HTTP Error 403: Forbidden
