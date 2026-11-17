@@ -536,7 +536,7 @@ def footer():
 
 
 def page(path, title, desc, main_html, era=None, og_type="article", ld=None, active="", track="", extra=""):
-    main_html = PX.dress(path, era, main_html)
+    main_html = AB.add_byline(path, PX.dress(path, era, main_html))   # "By Ifan · Updated ..." under the title of every written page
     card = card_for(path, title, desc, era)
     first = first_published(path)
     ld_html = SEO.ld_script(SEO.page_ld(BASE_URL, path, title, desc, og_type, ld, main_html, card, published=first))
