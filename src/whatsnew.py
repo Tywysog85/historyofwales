@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "A page for every battle", "Tudalen i bob brwydr",
+     "Every battle in Welsh history now has a page of its own, from the Druids on the shore of Môn to Mametz Wood, with four more added: Maes Garmon, Dyrham, Cefn Digoll and Shrewsbury. Six have the full story: Crug Mawr and the bowmen of the south, Mynydd Carn, Crogen, Irfon Bridge (the battle of Orewin Bridge), Bryn Glas and Pwll Melyn.",
+     "Mae gan bob brwydr yn hanes Cymru ei thudalen ei hun bellach, o’r Derwyddon ar lan Môn i Goed Mametz, gyda phedair arall wedi’u hychwanegu: Maes Garmon, Dyrham, Cefn Digoll ac Amwythig. Mae’r hanes llawn gan chwech: Crug Mawr a saethwyr y de, Mynydd Carn, Crogen, Pont Irfon (brwydr Orewin Bridge), Bryn Glas a Phwll Melyn.",
+     "battle-crug-mawr.html"),
     ("2026-11-17", "Places of the princes, in full", "Lleoedd y tywysogion, yn llawn", "Twenty-seven castles, courts and abbeys of the age of the princes now have full three-minute pages, from Cilmeri, Dinefwr and Dolwyddelan to Valle Crucis, Strata Florida and Abbey Cwmhir.", "Mae gan saith ar hugain o gestyll, llysoedd ac abatai oes y tywysogion dudalennau tri munud llawn bellach, o Gilmeri, Dinefwr a Dolwyddelan i Lyn y Groes, Ystrad Fflur a Chwm-hir.", "place-cilmeri.html"),
     ("2026-11-17", "Places of the kings, in full", "Lleoedd y brenhinoedd, yn llawn",
      "Seven places of the early kings now have full three-minute pages: Aberffraw, Mathrafal, Hendy-gwyn ar Daf, the Pillar of Eliseg, Maen Achwyfan, the Margam Stones and the Carew Cross. Read of King Cadfan’s stone, Hywel Dda’s journey to Rome, Madog ap Maredudd of Powys and the parish that stood up for the Welsh language in 1773.",

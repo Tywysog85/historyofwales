@@ -1,1 +1,0 @@
-{"responseHeader":{"status":0,"QTime":37,"params":{"query":"title:(History of Gruffydd ap Cynan)","qin":"title:(History of Gruffydd ap Cynan)","fields":"identifier,title,year","wt":"json","rows":30,"start":0}},"response":{"numFound":1,"start":0,"docs":[{"identifier":"cu31924028052482","title":"The history of Gruffydd ap Cynan; the Welsh text","year":1910}]}}
