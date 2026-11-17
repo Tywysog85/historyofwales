@@ -1,0 +1,105 @@
+=== PAGE: https://coflein.gov.uk/en/site/20853/
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Stack Square, Blaenavon
+Details
+Images
+Related Sites
+Related Archives
+Title Stack Square, Blaenavon
+NPRN 20853
+Map Reference SO20NW
+Grid Reference SO2499609227
+Unitary (Local) Authority Torfaen
+Old County Monmouthshire
+Type Of Site WORKERS HOUSING
+Period Post Medieval
+Loading Map
+Description 1. Blaenavon Ironworks began production in 1789 and Stack Square was built between 1789-92 to house part of its workforce. It is a U-shaped block of which the south row is known as Engine Row, with a truck shop at the south-west corner. It was originally known as Shop Square but acquired its more recent name when a boiler stack was built in the middle of the square in 1853.
+The 2 rows that make up Stack Square incorporate houses of different sizes and status. The east row comprises 5 single-fronted 2-storey houses in reflected pairs, of rubble stone and slate roof. Windows have brick segmental heads and restored 4-pane horned sash windows. At the left end is a lintelled doorway to a separate unit in the angle between the east and north rows, which has a now roofless 2-storey lean-to at the rear. The north row (similar to Engine Row) comprises 4 double-fronted houses of rubble stone and slate roof with later brick stacks. Openings in the lower storey have brick segmental heads replaced small-pane glazing, and all formerly had split boarded doors. Upper-storey windows are beneath the wall plate.
+At the rear of the north row is a passage retaining original stone steps at the east end. It has arches across the passage providing buttressing to a retaining wall behind the house. 3 of the house have steps down to narrow back doors, while the north end house has only a small-pane window in the lower storey. The upper storey has a single replaced small-pane window in each house. The rear of the east row has a 2-light replaced casement in the upper storey of each house. The house at the north end has a blocked doorway inserted at intermediate level, while the remainder have segmental-headed 2-light lower storey windows and the house 2nd from the south has an inserted back door. The east row has 2-unit interiors. In the north row the first floors and wooden stairs have been removed, but original fireplaces are retained.
+Additional information in Jeremy Lowe database of workers housing, ref 71, 82, 81
+R Hayman, Hayman & Horton, 10/12/2002
+2. Stack Square was photographed during Royal Commission aerial reconnaissance during filming of the BBC Wales documentary 'Coal House' on 10th October 2008, yielding aerial images showing the square set-dressed as it might have appeared during the Second World War.
+T. Driver, RCAHMW, 3rd September 2009
+Resources Download Type Source Description pdf AWP - Archaeology Wales Project Archives Report entitled "Stack Cottages, Blaenafon Iron Works, Archaeological Evaluation" carried out by Iestyn Jones of Archaeology Wales, prepared for Cadw. Report No 1032, dated September 2011.
+
+=== PAGE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15299
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+15299
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+09/02/1995
+Date of Amendment
+Name of Property
+Stack Square
+Address
+Location
+Unitary Authority
+Torfaen
+Community
+Blaenavon
+Town
+Locality
+Blaenafon Ironworks
+Easting
+325005
+Northing
+209215
+Street Side
+Location
+Situated to the east side of the site.
+Description
+Broad Class
+Domestic
+Period
+History
+Built between 1789 and 1792, these buildings housed key workers, the company store, the counting house and possibly the manager's house, all relating to the ironworks. The design of its door and window heads are characteristic of the industrial West Midlands. It is a very rare example of the first phase of Welsh industrial workers' housing, extensive recent restoration.
+Exterior
+Buildings form three sides of a square around the ruined base of the 1860 engine house chimney stack. The south range is called Engine Row. Construction is of rubble stone outer walls, with red brick door and window heads. Windows have stone sills and iron frames. North and south ranges restored in original style. East range currently undergoing reconstruction.
+The north range and Engine Row each comprise a terrace of four houses; the east range had five houses and the company shop. Frontages of the north and south ranges have a centrally positioned stable door, two windows to the ground floor and two to the first floor. East range houses are narrower with a single window to each floor. At the south corner, the company shop, has three storeys. The south gable has a door and a single window to each floor. The pitched roofs are of slate. Brick chimney stacks in the house partitions. Two cat slide extensions to rear of Engine Row.
+Interior
+The houses are arranged in pairs, with fireplace and chimney in the end walls. Partitions of oak framing and brick. Each house had a conventional plan with two rooms to each floor and a larder on the ground floor. The corner staircase gives access to two bedrooms on the first floor. In Engine Row, the layout of the two western houses has been reconstructed. The house nearest the ironworks yard incorporates a small bread oven in the corner of the fireplace. The two eastern houses hold a Museum display.
+Reason for designation
+Listed for its special interest as early industrial housing.
+Part of Scheduled Ancient Monument Mm 200.
+Group value with other listed items at Blaenavon Ironworks.
+Sources
+J K Knight, Blaenavon Ironworks: A Bicentennial Guide, Cardiff: Cadw 1989.,
+J Lowe, Welsh Industrial Workers' Housing 1775-1875, Cardiff: Welsh School of Architecture 1989.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== PAGE: https://amgueddfa.cymru/sainffagan/adeiladau/rhydycar/
+Hafan
+>
+Ein Hamgueddfeydd
+>
+Sain Ffagan Amgueddfa Werin Cymru
+>
+Beth Sydd Yma
+>
+Y Safle
+>
+Tai Teras Rhyd-y-car
+Tai Teras Rhyd-y-car
+
+=== RAW: https://cadw.gov.wales/sites/default/files/2019-05/Blaenavon%20cottages_EN.pdf saved
