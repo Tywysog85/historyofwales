@@ -1,1 +1,0 @@
-{"batchcomplete":true,"query":{"pages":[{"pageid":21860,"ns":0,"title":"Samson","extract":"Gall Samson gyfeirio at:\n\nSamson, y cymeriad yn y Beibl, oedd yn enwog am ei gryfder.\nSamson, mynach Cymreig a ordeiniwyd yn esgob yn Llydaw yn nechrau'r 6ed ganrif; adwaenir hefyd fel Samson o Dol.\nGweler hefyd:\n\nCarreg Samson, cromlech yn Sir Benfro"}]}}

@@ -1,1 +1,0 @@
-{"responseHeader":{"status":0,"QTime":29,"params":{"query":"title:Elucidarium AND title:Llanddewivrevi","qin":"title:(Elucidarium) AND title:(Llanddewivrevi)","fields":"identifier,title","wt":"json","rows":20,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}
