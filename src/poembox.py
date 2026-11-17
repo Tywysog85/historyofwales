@@ -82,14 +82,18 @@ def full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then 
          labels=(("The Welsh", "Y Gymraeg"), ("English", "Saesneg"))):
     """A whole poem printed in full: the Welsh in one column and an old English translation in the other (side by side on a
     computer, one under the other on a phone). The lines are not paired, because an old translation does not always keep
-    the poet's lines. Both columns show on the English and the Welsh page. title, where, key and labels are (en, cy) pairs."""
+    the poet's lines. Both columns show on the English and the Welsh page. title, where, key and labels are (en, cy) pairs.
+    With no translation (tr empty) the Welsh stands alone in one column."""
+    if not tr and key[0].startswith("The whole poem: the Welsh, then"):
+        key = ("The whole poem in Welsh", "Y gerdd gyfan yn Gymraeg")
     w = "".join(f"<span>{_e(x)}</span>" for x in lines)
     t = "".join(f"<span>{_e(x)}</span>" for x in tr)
     src = (f'<a href="{_e(url)}" target="_blank" rel="noopener">{_bi(where[0], where[1])}</a>' if url else _bi(where[0], where[1]))
+    second = (f'<div class="pf-col"><p class="pf-lab">{_bi(*labels[1])}</p><p class="pf-t" lang="en">{t}</p></div>' if tr else '')
     return (f'<figure class="pb pf">{_bi(title[0], title[1], "p", "pb-h")}'
             f'<p class="pb-key" aria-hidden="true">{_bi(key[0], key[1])}</p>'
-            f'<div class="pf-cols"><div class="pf-col"><p class="pf-lab">{_bi(*labels[0])}</p><p class="pf-o" lang="cy">{w}</p></div>'
-            f'<div class="pf-col"><p class="pf-lab">{_bi(*labels[1])}</p><p class="pf-t" lang="en">{t}</p></div></div>'
+            f'<div class="pf-cols{"" if tr else " pf-one"}"><div class="pf-col"><p class="pf-lab">{_bi(*labels[0])}</p><p class="pf-o" lang="cy">{w}</p></div>'
+            f'{second}</div>'
             f'<figcaption class="pb-src">{src}</figcaption></figure>')
 
 
@@ -123,6 +127,7 @@ CSS = """
 .pb-link:hover, .pb-link:focus-visible { border-color: color-mix(in srgb, var(--gold) 55%, var(--line)) }
 .pb-link b { font-weight: 600; color: var(--ink) } .pb-link small { color: var(--muted); font-size: .9rem; line-height: 1.45 }
 .pf-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; align-items: start }
+.pf-cols.pf-one { grid-template-columns: 1fr }
 .prose .pf-lab { margin: 0 0 .5rem; font: 500 .72rem var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--gold) }
 .prose .pf-o, .prose .pf-t { margin: 0; display: grid; gap: .3rem }
 .pf-o span { font-family: var(--f-display); font-size: 1.05rem; line-height: 1.35; color: var(--ink) }
