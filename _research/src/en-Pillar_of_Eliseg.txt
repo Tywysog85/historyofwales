@@ -1,0 +1,420 @@
+=== SOURCE: https://coflein.gov.uk/en/site/165274 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19678
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+19678
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+07/06/1963
+Date of Amendment
+Name of Property
+Pillar of Eliseg
+Address
+Location
+Unitary Authority
+Denbighshire
+Community
+Llantysilio
+Town
+Llangollen
+Locality
+Valle Crucis
+Easting
+320272
+Northing
+344528
+Street Side
+E
+Location
+The pillar is raised on a tumulus, approximately 50m from the road, and 400m N of Valle Crucis Abbey
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+The cross was set up in the C9 by Cyngen, 808-854 AD, last king of Powys in honour of his great grandfather, Eliseg, who had enlarged the kingdom by taking land occupied by the English. The presence of this outstanding cross here indicates the presence of a royal estate in this valley. The mound on which it stands could well be his burial place as excavation prior to the re-erection of the cross in 1780 revealed a burial cist, but this could equally be a prehistoric tumulus. The recording of the inscription by Edward Llwyd in the late C17 has been fundamental to any understanding of the early history of the Kingdom of Powys.
+Exterior
+The base section of a sandstone 'round-shaft' cross, approximately 2.41m high, the upper part broken and lost after being thrown down in the Civil War, set in a socket on a large flat base, approximately 1.65m x 1.65 m x 0.42m thick. The cross was inscribed with a long text of 31 lines in round half-uncial script, and was most fortunately recorded by Edward Llwyd in 1696. It is now almost invisible, and has an added inscription on the opposite, NE, face recording the re-setting up in 1780, by T Lloyd de Trevor.
+Interior
+Reason for designation
+Included at Grade I as a very important cultural icon in the history of Wales, and of the greatest significance as an early Celtic cross, unusually fully inscribed, illuminating the early history of the kingdom of Powys.
+Scheduled Ancient Monument
+Sources
+Hubbard E, Clwyd, Buildings of Wales series, 1986, p297;,
+Knight J K, 'The Pillar of Eliseg' in Valle Crucis Abbey, CADW Guide, revised 1995;,
+Nash Williams V E, The Early Christian Monuments of Wales, 1950, pp123-125 and Pls XXXV-XXXVI (quoting the full text);,
+Pennant T, Tour in Wales, 1778, with line engraving, and Vol II, 1810, pp7-10 and Pl XIX;,
+RCAHMW Inventory, Volume IV County of Denbighshire, 1914, p159;,
+Various by Cary after D Parker, Gentleman's Magazine 1808, A Clint (1838), and J Parry, 1839, and others.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://www.ucl.ac.uk/archaeology/research/landscapes-governance/assembly-sites-wales/pillar-eliseg
+TITLE: The Pillar of Eliseg | UCL Faculty of Social & Historical Sciences
+(opened as https://www.ucl.ac.uk/social-historical-sciences/archaeology/research/research-directory/power-and-difference/landscapes-governance-0/assembly-sites-wales/pillar-eliseg)
+The Pillar of Eliseg
+The Pillar of Eliseg stands on an Early Bronze Age burial
+cairn prominently located at the end of a glacial ridge in the valley of the
+Nant Eliseg, near the abbey of Valle Crucis, Llangollen, Denbighshire. It marks
+an important route-way linking the Dee valley to the Vale of Clwyd via the
+Bwlch yr Oernant Pass.
+The pillar is a fragmentary cross on which there was once a
+lengthy Latin inscription which was recorded in 1696 by the Welsh antiquarian,
+Edward Lhuyd. The inscription shows that the cross was erected by Concenn, ruler
+of Powys (d AD 854) to honour his great grandfather, Eliseg, who had expelled
+the Anglo-Saxons from this part of Powys. It was intended to be read out loud
+and was an important piece of public propaganda erected at a time when the
+kingdom of Powys was severely under threat.
+The location of the cross, its reuse of a prehistoric burial
+monument and the overall wording of the inscription, which also links it with
+the Roman past, suggest that it was sited in a place of assembly and/or an
+inauguration place of the rulers of Powys in the late eighth and early ninth
+centuries.
+Visit project website here
+N. Edwards
+2009: Rethinking the pillar of Eliseg. Antiquaries
+Journal 89, 143-77
+Contents
+Summary
+Studying assembly places
+Recording Meeting-places
+Guide to Completing the Proforma
+Place-names and assembly sites
+The team
+Events - Conference 2011
+Publications and Papers
+Electronic Anderson
+News
+Assembly Sites of Wales
+Project home
+
+=== SOURCE: https://www.bbc.com/news/uk-wales-north-east-wales-14774061
+TITLE: Archaeologists dig at Pillar of Eliseg near Llangollen - BBC News
+Image caption, Professor Nancy Edwards said last year excavations focussed on the mound which was identified as an early Bronze Age cairn
+Archaeologists are launching a new dig to try to unearth the secrets of a 9th Century stone monument on a prehistoric mound.
+Bangor and Chester university experts will begin excavations at the Pillar of Eliseg near Llangollen, Denbighshire.
+It is part of work by historical monuments agency Cadw to conserve the mound and better explain it to people.
+Last year excavations focussed on the mound, which was identified as an early Bronze Age cairn.
+It followed on from one in the 18th Century.
+Image caption, There will be an open afternoon at the archaeological site on 16 September
+Professor Nancy Edwards from Bangor University told BBC Radio Wales: "We are looking at the relationship between the pillar and the early Bronze Age cairn on which it stands.
+"Last year we did an exploratory excavation just to uncover areas and see what might remain underneath.
+"This year we are going back to the cairn to one particular trench because we discovered evidence last year of the dig into the top of the cairn in 1773.
+Tall stone cross
+"This was at the point where the pillar had fallen and the local landowner Trevor Lloyd decided he was to resurrect it.
+"He did this dig and claimed afterwards to have found a stone cist with a body in and pieces of silver and things.
+"Now I think this is probably all legend rather than real."
+There will be an open afternoon at the archaeological site on 16 September.
+The Pillar of Eliseg was originally a tall stone cross but only part of a round shaft survives set within its original base.
+It once bore a long Latin inscription saying that the cross was raised by Concenn, ruler of the kingdom of Powys, who died in AD 854, in memory of his great-grandfather, Eliseg, who had driven Anglo-Saxon invaders out of the area.
+Related internet links
+Project Eliseg
+The BBC is not responsible for the content of external sites.
+
+=== SOURCE: https://www.projecteliseg.org/wp-content/uploads/2014/04/Elise-2012-Report-FINAL.pdf FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.vortigernstudies.org.uk/artsou/pillartex.htm
+TITLE: Vortigern and the Pillar of Elise
+Vortigern and the Pillar of Elise
+What's New I Sitemap I Bibliography I Vortigern I Vortigern Studies l Wansdyke I POLLS I LINKS l Sitemaster I FAQs
+about Vortigern Studies l Games I Arthurian
+Collection I View Guestbook I Sign Guestbook l Webrings
+Vortigern Studies > Vortigern > The Sources > Pillar of Eliseg > Text
+Vortigern
+Studies Index
+click here
+The text of the Pillar of
+Eliseg
+Robert
+Vermaat
+The Pillar of Eliseg (or Elise or
+Eliset ) is of very great interest to the study of
+Vortigern. Although none of its inscription can now be
+read, the possibility exists that this monument contains
+unique information about Vortigern and his family. The
+shaft bears an elaborate Latin inscription, which has
+weathered away and is now illegible to an unpractised
+eye. On the opposing face is a later inscription, also in
+Latin, recording the restoration of the monument in 1779.
+Luckily, considerable portions of the original
+inscription were read by the antiquarian Edward Llwyd in
+1696; and his transcript seems to have been remarkably
+accurate. With the help of this, much of the surviving
+text of the original 31 lines is recoverable. And just
+in time, judging from the comment of sevral experts:
+Westwood (1879) states that the word `Cattell' is `almost
+the only word now legible'. Macalister (1949) states,
+`The decipherment would probably now be beyond hope had
+it not been for Lhuyd's copy, made in 1696'.
+Nash-Williams (1950) says that the `Inscription is now
+mostly weathered away'. Redknap (1991), describes it as
+`now worn and incomplete'.
+The small crosses
+interspaced in the inscription serve to break it up into
+paragraphs, the first two giving the the genealogy of
+Concenn and Eliseg. The third paragraph is incomplete,
+but seems to record the exploits of Eliseg and the
+enlargement of his kingdom, whether with the help or at
+the expense of the English. The next paragraph seems to
+summarize the achievements of Concenn himself, followed
+by a glorifying of the dynasty by reference of their
+ancestors, the Roman Emperor Magnus Maximus and
+Vortigern.
+Dating
+The earliest dating is
+by Macalister, who in 1928 dated the Pillar to Ad 708-99.
+Nash-Williams, in 1950, dated the monument between
+800-25, which is still the accepted date. This dating has
+consequences for the trustworthiness of this text and its
+implications for Vortigern, his family and the dynasty of
+Powys. The trustworthiness will be discussed elsewhere , in the article about the Pillar
+of Elise itself.
+Names
+Below are the personal
+names (PN) found within the text:
+Concenn
+(Language: Brittonic; Gender: male)
+In general on the genealogy on Eliseg's pillar
+see Bartrum/1966, 46. Macalister/1949, 147,
+`Concenn is apparently the Cyngen (Brut), or
+Cinnen (A.C.) king of Powys, who died in Rome
+A.D. 854'.
+Nash-Williams/1950, 124, `Concenn was the last of
+the line, dying after a long reign, in Rome,
+whither he had gone on pilgrimage, in or about
+854'.
+Cattell
+(Language: Brittonic; Gender: male)
+Macalister/1949, 147: `Catell rex Pouis died in
+808 A.D. according to Annales Cambriae'.
+Nash-Williams/1950, 124: `Cattell, mentioned in
+l. 1, is generally accepted as the king of that
+name who died in 808'.
+Brochmail
+(Language: Brittonic; Gender: male)
+Macalister/1949, 146-147, states that
+`Brochmael...[does not] appear in the annalistic
+history', he does however record the Harleian
+genealogy which places `Brocmayl' as the father
+of Catel who was father of Cincen.
+Eliseg
+(Language: Brittonic; Gender: male)
+Nash-Williams/1950, 124: `Eliseg (or Eliset), in
+whose honour the present monument was erected,
+represented the tenth generation of the dynasty
+and apparently flourished in the middle of the
+8th century'.
+Davies/1982, 110: `In the middle of the ninth
+century Cyngen of Powys could still remember that
+his great-grand-father Elise had annexed land for
+Powys away from the power of the English'.
+Guoillauc
+(Language: Brittonic; Gender: male)
+Macalister/1949, 146-147, records that this name
+is recorded in the Harleian genealogies as that
+of the father of Eliseg, he also states that the
+name does not appear in the annals.
+Maximus
+(Language: Latin; Gender: male)
+Macalister/1949, 149: `This Maximus was the
+usurper who rebelled against Gratian...and was
+himself put to death by Theodosius'.
+Nash-Williams/1950, 124: `the Roman Emperor
+Magnus Maximus, the `Maxen Wledig' of Welsh
+tradition'.
+[Cina]nn
+(Language: Brittonic; Gender: male)
+Pascen[t]
+(Language: Latin; Gender: male)
+[Maucant]
+(Language: Brittonic; Gender: male)
+Harleian 3859.22 and 27 give Maucant the place of
+son of Pascent, while the Pillar makes him the
+latter's father.
+Britu
+(Language: Brittonic; Gender: male)
+The text itself identifies Britu as the son of
+Vortigern and Severa the daughter of Magnus
+Maximus. The text also states that Britu was
+blessed by Germanus of Auxerre, although it may
+be possible that it was Vortigern who was blessed
+here. See note [12] .
+Guarthi[gern]
+(Language: Brittonic; Gender: male)
+Nash-Williams/1950, 124: 
+
+=== SOURCE: https://www.vortigernstudies.org.uk/artsou/pillar.htm
+TITLE: Vortigern and the Pillar of Elise
+Vortigern and the Pillar of Elise
+What's New I Sitemap I Bibliography I Vortigern I Vortigern Studies l Wansdyke I POLLS I LINKS l Sitemaster I FAQs
+about Vortigern Studies l Games I Arthurian
+Collection I View Guestbook I Sign Guestbook l Webrings
+Vortigern Studies > Vortigern > The Sources > Pillar of Eliseg
+Vortigern
+Studies Index
+click here
+The Pillar of Eliseg /
+Llangollen, Clywd
+(mid-
+9th Century)
+Robert Vermaat
+The Colofon Eliseg
+or Pillar of Eliseg (or Elise or Eliset) is of very great
+interest to the study of Vortigern. Although none of its
+inscription can now be read, the possibility exists that
+this monument contains unique information about Vortigern
+and his family.
+This
+so-called fragmentary free-standing pillar-cross stands
+in a field overlooking the ruined Valle Crucis Abbey (SJ
+2142), a few miles from Llangollen in Clywd (former
+Denbighshire), en route to Horse-Shoe Pass. It is visible
+( left, click the picture to enlarge ) from the road just East of the
+A542, about 2 miles North of Llangollen. The Pillar
+inspired the name Valle Crucis (Valley of the Cross). It
+was once erected by Cyngen, Prince of Powys for his
+great-grandfather Elise or Eliseg. The cross was defaced,
+thrown down and broken by Cromwell's troops in the 17th
+century, hence the 'pillar-shape' now. This pillar stands
+on a large artificial mound where it was re-erected in
+1779. At that time the mound was re-opened. Inside was a
+skeleton, buried inside a blue stone cist, along with a
+silver coin. Could it have been Cyngen or Eliseg? The
+skull was guilded and re-buried (as it was done in those
+days!). The shaft bears an elaborate Latin inscription,
+which has weathered away and is now illegible to an
+unpractised eye. On the opposing face is a later
+inscription, also in Latin, recording the restoration of
+the monument in 1779.
+Luckily, considerable portions of the
+original inscription were read in 1696 by Edward Llwyd,
+the antiquarian, lexiographer and Celtic scholar; his
+transcript seems to have been remarkably accurate. With
+the help of this, much of the surviving 15 of the
+original 31 lines is recoverable ( see
+the Text of Eliseg's Pillar ).
+History and
+Research
+The first mentioning is
+an indirect one: the Brut y Tywysogion mentions that the
+Abbey of Valle Crucis was founded in A.D. 1200 ' near
+the old cross in Yale '.
+Westwood, in 1879,
+refers to a cast that was made of the stone in 1848, and
+states, 'Where is this cast, which would be
+interesting to have deposited in some accessible
+situation?'.
+Sayce, in 1909, mentions
+that: ' Archbishop Usher seems to have been the first
+to notice the pillar, and he sent an account of it to Dr.
+Gerard Langbaine. It was thrown down during the Civil War
+and broken in two pieces, in which state it was seen by
+Robert Vaughan of Hengwrt in 1662. Vaughan copied the
+inscription, and it was his copy which was transcribed by
+Edward Llwyd and transmitted in 1692 to Dr Mill, the
+principal of St. Edmund Hall, Oxford. In 1779 Mr Lloyd of
+Trevor Hall erected the upper part of the pillar...upon
+the original base, and set it up on the tumulus where it
+now stands...The lower part of the pillar had disappeared
+before 1779. '
+Macalister, in 1949, wrote: ' There can
+be hardly any doubt that it terminated upward in a cross:
+a suggestion has been made, that it was originally a
+pillar in some Roman building; but on architectural
+grounds this need not be considered'. 'Its upper surface
+is much weathered...five feet have been lost from the
+lower end...the surface is so friable that it powders
+away under the least pressure'.
+Only a year later
+Nash-Williams, in 1950, described the Pillar as a: ' Fragmentary
+free-standing pillar-cross...of so-called `staff-rood' or
+`round-shaft' type, comprising part of the lower slightly
+tapering rounded shaft...defined at a height of 74''
+(2.41) by a narrow collar-moulding, 2'' W[ide] (1.7),
+above which is a `capital' formed of four moulded
+swag-like curves, also 2'' W[ide]., marking the
+transition to the quadrangular upper shaft (mostly
+wanting)'. The pillar stands to-day … on the top of
+a large artificial mound' . he described the
+insription as: ' fragmentary...now mostly weathered
+away'. Nothing is legible today (left, click the image to enlarge)
+Contoversy
+How far can this
+inscription be trusted? The inscription seems to state
+that the monument was set up by Concenn (or Cyngen), the
+last native king of Powys, in memory of his
+great-grandfather Eliseg, who had expelled the English
+from his kingdom. However, it was extremely unuasual for
+a man to set up a monument for the honouring of his
+great-grandfather. But the cross may also be a possible
+reference to a success gained by Cyngen himself.
+According to the Annales Cambriae , Cyngen died in
+Rome in 854. But he had had a long reign; his father
+Cattell died in 808. This monument may have been erected
+some twenty or twenty-five years earlier, soon after the
+downfall of the Mercian kingdom. Another point of doubt
+is the term Angli , wh
+
+=== SOURCE: https://web.archive.org/web/20100802105738/http://projecteliseg.org/
+TITLE: Project Eliseg
+Project Eliseg
+Jul
+AUG
+Sep
+02
+2009
+2010
+2011
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20100802105738/http://projecteliseg.org:80/
+Language:
+Project Eliseg
+A collaboration between the University of Chester and University of Bangor
+Search
+Skip to content
+Home
+About Early Medieval Inscription
+18th Century Inscription
+2010 Project Eliseg
+Further Reading
+News
+Background
+Gallery
+Contacts Web Links
+The Flash Player and a browser with Javascript support are needed..
+Home
+Project Eliseg is a collaborative archaeological research project investigating one of Britain’s most enigmatic early medieval monuments: The Pillar of Eliseg, near Llangollen, in north-east Wales.
+The Pillar of Eliseg is part of a round cross-shaft set within its original base. The cross-head is also now missing. Almost invisible to today’s visitor, the Pillar once bore a long Latin inscription saying that the cross was raised by Concenn, ruler of the kingdom of Powys, who died in AD 854, in memory of his great-grandfather, Eliseg.
+The Pillar stands on a mound of unknown date and function. It is a striking landmark sited in the narrow valley of the Nant Eglwyseg, a tributary of the river Dee. It is located 400m north-north-west of the ruins of the Cistercian monastery of Valle Crucis founded in 1201, to which it gives its name (‘Valley of the Cross’).
+By the late seventeenth century he Pillar was no longer standing, but the damaged inscription was recorded by the famous Welsh antiquary Edward Lhuyd (AD 1660–1709). The mound was dug into in 1773 by the local land-owner Thomas Lloyd and is reported to have contained a stone cist with a skeleton. He also re-erected the Pillar. However, the site has never been subject to modern archaeological investigation. Read All…
+Recent News
+BBC News
+Posted: 30 Jul 2010
+We’ve had some great press about the project so far, including BBC North-west. You can [...]
+Come Join in!
+Posted: 30 Jul 2010
+Project Eliseg’s Festival of Archaeology – Saturday 31 July 2010 A Festival of Archaeology will [...]
+Join us on Facebook
+For more information on Project Eliseg come and see our Facebook page.
+English and Welsh Universities collaborate...
+Project Eliseg is an exciting archaeological collaboration that brings experts from the University of Chester and Bangor University together to investigate a unique early medieval monument that holds clues to the origins of both England and Wales. Read All...
+Project archaeolegol cyffrous yw Project Eliseg sy'n dod ag arbenigwyr o Brifysgol Bangor a Phrifysgol Caer at ei gilydd i ymchwilio ar y cyd i heneb unigryw o'r oesoedd canol cynnar sy'n cynnig cliwiau ynghylch hanes cynharaf Cymru a Lloegr. Read All...
+A collaboration between the University of Chester and Bangor University | [CSIS] | Admin
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://repository.uwtsd.ac.uk/id/eprint/2399/6/Houses_Old_Cross_JDay%20v2.pdf
+https://projecteliseg.files.wordpress.com/2016/09/2014-pillar-of-eliseg-report-finaled06-02-15.pdf
+https://web.archive.org/web/20140814020954/http://www.projecteliseg.org/wp-content/uploads/2014/04/Elise-2012-Report-FINAL.pdf
+https://www.mythslegendsodditiesnorth-east-wales.co.uk/eliseg-s-pillar
