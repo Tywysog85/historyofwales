@@ -189,7 +189,7 @@ THEMES = [
     (r"Llandudno|hovercraft", "g:place-orme"),
     (r"Senedd|Assembly|devolution|referendum|law-making|councils|counties|minister|prescriptions|Act of Parliament|self-government|politician|Liberal|\bParty\b", "g:place-senedd"),
     # what the card is about
-    (r"Blitz|air raid|bomb|Welsh Guards|Mametz|Armistice|Great War|First World War|evacuee|Victoria Cross|archers|Crécy", "g:buil-temple-peace"),
+    (r"Blitz|air raid|bomb|Welsh Guards|Mametz|Armistice|Great War|First World War|evacuee|Victoria Cross|archers|longbowmen|Crécy", "g:buil-temple-peace"),
     (r"miner|colliery|coal|\bpit\b|Gresford|strike", "g:indu-big-pit-winding"),
     (r"\bdock", "g:indu-coal-exchange"),
     (r"poet|\bwriter|author|Welsh-medium|novel|\bbook|scholar|professor|Grammar|newspaper|Seren Gomer|storyteller|dramatist|critic|editor|biographer|lawyer|academic|hymn", "g:place-library"),

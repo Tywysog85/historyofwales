@@ -253,11 +253,11 @@ REFS = {
     "longbow": dict(dwb=["gerallt-gymro", "gwenllian"], items=[
         GERALD, BRUT_Y_TYWYSOGYON,
         (B, "Robert Hardy", "Longbow: A Social and Military History", "Patrick Stephens, 1976",
-         "The history of the bow from the Welsh hills to Agincourt.",
-         "Hanes y bwa o fryniau Cymru i Agincourt."),
+         "The history of the longbow from the Welsh hills to Agincourt.",
+         "Hanes y bwa hir o fryniau Cymru i Agincourt."),
         (B, "Matthew Strickland and Robert Hardy", "The Great Warbow: From Hastings to the Mary Rose", "Sutton, 2005",
-         "The fullest history of the longbow, with the evidence of the bows found on the Mary Rose.",
-         "Hanes llawnaf y bwa hir, gyda thystiolaeth y bwâu a gafwyd ar y Mary Rose.")]),
+         "The fullest history of the longbow, with the evidence of the longbows found on the Mary Rose.",
+         "Hanes llawnaf y bwa hir, gyda thystiolaeth y bwâu hir a gafwyd ar y Mary Rose.")]),
 
     "learning": dict(dwb=["illtud", "samson", "cadog", "dewi-sant", "asser"], items=[
         CAESAR,

@@ -407,7 +407,7 @@ LONG["town-knighton"] = dict(rich=True, en=[
     "## Llywelyn’s year",
     "In 1262, the year the Welsh name was first written down, Llywelyn ap Gruffudd took Knighton Castle and threw it down.[[cite:tw-knighton-wiki]]",
     "## Bryn Glas",
-    "On 22 June 1402, about three miles south at Pilleth, Owain Glyndŵr won the battle of Bryn Glas, one of the greatest Welsh victories over an English army in the open field. His archers on the slope outranged the English, and Edmund Mortimer was taken.[[cite:gl-brynglas-wiki,tw-knighton-wiki]]",
+    "On 22 June 1402, about three miles south at Pilleth, Owain Glyndŵr won the battle of Bryn Glas, one of the greatest Welsh victories over an English army in the open field. His longbowmen on the slope outranged the English, and Edmund Mortimer was taken.[[cite:gl-brynglas-wiki,tw-knighton-wiki]]",
     "## The town",
     "The railway reached the town in 1861, and the clock tower in the middle of the town was built in 1872.[[cite:tw-knighton-wiki]]",
 ], cy=[
@@ -420,7 +420,7 @@ LONG["town-knighton"] = dict(rich=True, en=[
     "## Blwyddyn Llywelyn",
     "Yn 1262, y flwyddyn yr ysgrifennwyd yr enw Cymraeg gyntaf, cipiodd Llywelyn ap Gruffudd Gastell Tref-y-Clawdd a’i fwrw i lawr.[[cite:tw-knighton-wiki]]",
     "## Bryn Glas",
-    "Ar 22 Mehefin 1402, tua thair milltir i’r de ym Mhyllalai, enillodd Owain Glyndŵr frwydr Bryn Glas, un o fuddugoliaethau mwyaf y Cymry dros fyddin o Loegr mewn maes agored. Roedd ei saethwyr ar y llethr yn cyrraedd ymhellach na’r Saeson, a daliwyd Edmund Mortimer.[[cite:gl-brynglas-wiki,tw-knighton-wiki]]",
+    "Ar 22 Mehefin 1402, tua thair milltir i’r de ym Mhyllalai, enillodd Owain Glyndŵr frwydr Bryn Glas, un o fuddugoliaethau mwyaf y Cymry dros fyddin o Loegr mewn maes agored. Roedd ei saethwyr bwa hir ar y llethr yn cyrraedd ymhellach na’r Saeson, a daliwyd Edmund Mortimer.[[cite:gl-brynglas-wiki,tw-knighton-wiki]]",
     "## Y dref",
     "Cyrhaeddodd y rheilffordd y dref yn 1861, a chodwyd y tŵr cloc yng nghanol y dref yn 1872.[[cite:tw-knighton-wiki]]",
 ])
