@@ -101,6 +101,16 @@ CITES["g08-bbc-nidum"] = dict(short=("BBC News", "BBC News"), t="Roman fort dig 
           "Caer bren Rufeinig o’r ganrif 1af oedd caer Nidum, ar safle ysgol Dŵr-y-Felin, a godwyd wedyn mewn carreg, ac roedd pobl ynddi hyd o leiaf y 3edd ganrif; roedd uned o filwyr cynorthwyol ynddi."),
     url="https://www.bbc.co.uk/news/uk-wales-south-west-wales-12518683", lang="en")
 
+CITES["g08-castlehotel-wru"] = dict(short=("Castle Hotel, Neath", "Gwesty’r Castell, Castell-nedd"), t="The History of The Castle Hotel (archived 2008)",
+    by=("The Castle Hotel, Neath; Internet Archive", "Gwesty’r Castell, Castell-nedd; Internet Archive"),
+    note=("The Castle Hotel, built in 1695, was the meeting place of the founders of the Welsh Rugby Union: the union’s inaugural meeting took place in the Nelson Room on 12 March 1881; a plaque outside marks the union’s hundredth anniversary, when the room was renamed the Centenary Room, and the plaques of the eleven original member clubs are still shown there.",
+          "Gwesty’r Castell, a godwyd yn 1695, oedd man cyfarfod sefydlwyr Undeb Rygbi Cymru: cynhaliwyd cyfarfod cyntaf yr undeb yn Ystafell Nelson ar 12 Mawrth 1881; mae plac y tu allan yn nodi canmlwyddiant yr undeb, pan ailenwyd yr ystafell yn Ystafell y Canmlwyddiant, ac mae placiau’r un clwb ar ddeg gwreiddiol i’w gweld yno o hyd."),
+    url="https://web.archive.org/web/20080514215243/http://www.castlehotelneath.co.uk/history.htm", lang="en")
+CITES["g08-eisteddfod-locations"] = dict(short=("National Eisteddfod", "Eisteddfod Genedlaethol"), t="Eisteddfod Locations: Past Eisteddfodau (archived 2011)",
+    by=("The National Eisteddfod of Wales; Internet Archive", "Eisteddfod Genedlaethol Cymru; Internet Archive"),
+    note=("The National Eisteddfod’s own list of past locations names Neath for 1918, 1934 and 1994.",
+          "Mae rhestr yr Eisteddfod Genedlaethol ei hun o’i chyn-leoliadau yn enwi Castell-nedd ar gyfer 1918, 1934 a 1994."),
+    url="https://web.archive.org/web/20110523030859/http://www.eisteddfod.org.uk/english/content.php?nID=55", lang="en")
 # ---------- Swansea (round 2) ----------
 CITES["g08-bbc-swcity"] = dict(short=("BBC Wales History", "BBC Wales History"), t="Swansea: The ugly, lovely town that became a city",
     by=("Phil Carradice, BBC Wales History blog, 3 July 2014", "Phil Carradice, blog BBC Wales History, 3 Gorffennaf 2014"),
@@ -311,6 +321,21 @@ CITES["g08-blb-ogmore"] = dict(short=("Cadw listing", "Rhestru Cadw"), t="Ogmore
           "Castell Normanaidd o bridd a phren a sefydlwyd gan William de Londres ar yr Ewenni ychydig cyn iddi ymuno ag Ogwr, lle mae cerrig camu’n croesi’r afon; mae ei orthwr carreg o ddechrau’r ddeuddegfed ganrif ymhlith y cynharaf o’i fath; disodlodd y llenfur o ddechrau’r drydedd ganrif ar ddeg y palis pren; arhosodd y castell gydag etifeddion de Londres hyd 1298, pan briododd Maud de Chaworth â Harri o Lancaster, a bu gyda Dugiaeth Lancaster nes i’r goron ei gymryd yn 1399; dywedir i’r llys yn y beili gael ei ailgodi yn 1454–5; roedd yn dadfeilio erbyn 1631."),
     url="https://britishlistedbuildings.co.uk/300021793-ogmore-castle-st-bride39s-major", lang="en")
 
+CITES["g08-coflein-ogmorecastle"] = dict(short=("Coflein", "Coflein"), t="Ogmore Castle (NPRN 93019)",
+    by=("Coflein, Royal Commission on the Ancient and Historical Monuments of Wales, 2008", "Coflein, Comisiwn Brenhinol Henebion Cymru, 2008"),
+    note=("Ogmore Castle was established by William de Londres as early as 1116 on the south bank of the Ewenny; it stayed with the Londres family until 1298, when Maud de Chaworth married Henry of Lancaster, and under the Duchy of Lancaster until the crown took it in 1399; the castle was abandoned between the 1530s and 1631, except the Court House, which was in use until 1803; the stone keep, one of the earliest of its type in Wales, was built in the early twelfth century, possibly by William’s son Maurice; the curtain wall and hall were built in the early thirteenth century.",
+          "Sefydlwyd Castell Ogwr gan William de Londres mor gynnar â 1116 ar lan ddeheuol yr Ewenni; arhosodd gyda theulu Londres hyd 1298, pan briododd Maud de Chaworth â Harri o Lancaster, a than Ddugiaeth Lancaster hyd nes i’r goron ei gymryd yn 1399; gadawyd y castell rhwng y 1530au ac 1631, ar wahân i’r Llys, a ddefnyddiwyd hyd 1803; codwyd y gorthwr carreg, un o’r cynharaf o’i fath yng Nghymru, yn gynnar yn y ddeuddegfed ganrif, efallai gan Maurice fab William; codwyd y llenfur a’r neuadd yn gynnar yn y drydedd ganrif ar ddeg."),
+    url="https://www.coflein.gov.uk/en/site/93019/details/OGMORE+CASTLE/", lang="en")
+CITES["g08-ggat-merthyrmawr"] = dict(short=("GGAT", "YAMG"), t="Merthyr Mawr, Kenfig and Margam Burrows: HLCA 012 Merthyr Mawr",
+    by=("Glamorgan-Gwent Archaeological Trust, Historic Landscape Characterisation", "Ymddiriedolaeth Archaeolegol Morgannwg-Gwent, Nodweddu’r Dirwedd Hanesyddol"),
+    note=("Merthyr Mawr House was built in 1806–09 by Sir John Nicholl, who designed and planted the park in 1806–38; on Chapel Hill north of the house is the small roofless fifteenth-century chapel of St Roque, holding two eleventh-century carved stones, inside a small Iron Age fort; the estate village is a rare survival with its cottages still thatched; the church of St Teilo (1849–51) was designed by Benjamin Ferrey with John Prichard of Llandaff, and its churchyard holds headstones and crosses mostly of the eleventh and twelfth centuries and a much earlier stone with a fragmentary inscription in Roman capitals, dated to the fifth century.",
+          "Codwyd Tŷ Merthyr Mawr yn 1806–09 gan Syr John Nicholl, a gynlluniodd ac a blannodd y parc yn 1806–38; ar Fryn y Capel i’r gogledd o’r tŷ mae capel bach di-do Sant Roque o’r bymthegfed ganrif, sy’n cadw dau faen cerfiedig o’r unfed ganrif ar ddeg, o fewn caer fach o Oes yr Haearn; mae pentref yr ystad yn oroesiad prin, a’i fythynnod yn dal i fod â tho gwellt; cynlluniwyd eglwys Sant Teilo (1849–51) gan Benjamin Ferrey gyda John Prichard o Landaf, ac yn ei mynwent mae cerrig beddau a chroesau o’r unfed a’r ddeuddegfed ganrif yn bennaf a maen llawer cynharach ag arysgrif ddarniog mewn priflythrennau Rhufeinig, a ddyddiwyd i’r bumed ganrif."),
+    url="https://www.ggat.org.uk/cadw/historic_landscape/kenfig/english/merthyr_mawr_012.html", lang="en")
+CITES["g08-wo-lawrence"] = dict(short=("WalesOnline", "WalesOnline"), t="When Merthyr Mawr stood in for the Arabian desert and the beaches of South Wales were out-of-this-world",
+    by=("Lorna Doran, WalesOnline, 7 April 2016", "Lorna Doran, WalesOnline, 7 Ebrill 2016"),
+    note=("The classic 1962 film Lawrence of Arabia was shot partly in the sand dunes of Merthyr Mawr; some of its desert scenes were filmed there.",
+          "Ffilmiwyd y ffilm glasurol Lawrence of Arabia (1962) yn rhannol yn nhwyni tywod Merthyr Mawr; yno y ffilmiwyd rhai o’i golygfeydd anialwch."),
+    url="https://www.walesonline.co.uk/lifestyle/nostalgia/merthyr-mawr-stood-arabian-desert-11147158", lang="en")
 # ---------- Porthcawl ----------
 CITES["g08-museum-kenfigmace"] = dict(short=("Museum Wales", "Amgueddfa Cymru"), t="Mace (19.139 A.1), Collections Online",
     by=("Amgueddfa Cymru – Museum Wales, Collections Online", "Amgueddfa Cymru, Casgliadau Ar-lein"),
@@ -318,6 +343,46 @@ CITES["g08-museum-kenfigmace"] = dict(short=("Museum Wales", "Amgueddfa Cymru"),
           "Byrllysg arian o Fwrdeistref Cynffig, ag ysgrifen wedi’i hendorri ar y goes, o gyfnod Siôr I (1714–1727); yn y casgliad Hanes Cymdeithasol a Diwylliannol, ar fenthyg ers 1919."),
     url="https://museum.wales/collections/online/object/a2547d77-a510-3464-8fe0-5bea97a7bc56/Mace/?field0=string&value0=kenfig&field1=with_images&value1=on&index=1", lang="en")
 
+CITES["g08-cadw-jennings"] = dict(short=("Cadw", "Cadw"), t="Jennings Warehouse, Porthcawl (listed building 11369)",
+    by=("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
+    note=("Built in 1832 by James Allen as the southern terminus of the Dyffryn Llynfi and Porthcawl horse-drawn tramroad, made under an Act of 1825 to carry iron and coal from the Llynfi valley; the Act provided for a new harbour at Pwll Cawl, a rocky promontory amid the sand dunes; it was a store for iron awaiting shipment, and takes its name from Jennings and Co, timber importers, who used it from 1911; listed as a rare, very early railway company warehouse and one of the founding buildings of Porthcawl, which began with the harbour.",
+          "Codwyd yn 1832 gan James Allen yn derfynfa ddeheuol tramffordd geffylau Dyffryn Llynfi a Phorthcawl, a wnaed dan Ddeddf 1825 i gario haearn a glo o gwm Llynfi; darparai’r Ddeddf ar gyfer harbwr newydd ym Mhwll Cawl, penrhyn creigiog yng nghanol y twyni tywod; storfa ydoedd ar gyfer haearn yn aros i’w gludo, a daw ei enw oddi wrth Jennings a’i Gwmni, mewnforwyr coed, a’i defnyddiai o 1911; rhestredig fel warws prin a chynnar iawn gan gwmni rheilffordd ac un o adeiladau sylfaenol Porthcawl, a ddechreuodd gyda’r harbwr."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11369", lang="en")
+CITES["g08-cadw-pclookout"] = dict(short=("Cadw", "Cadw"), t="Look-out tower, Porthcawl harbour (listed building 19359)",
+    by=("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
+    note=("Part of a complex that took in the lighthouse on the breakwater of 1866 and a lifeboat station inaugurated in 1860, giving guidance and rescue to sailors in treacherous waters, the site of many wrecks; the first coastguard service in Porthcawl was in the 1830s.",
+          "Rhan o gyfadail a gynhwysai’r goleudy ar y morglawdd o 1866 a gorsaf bad achub a agorwyd yn 1860, i roi arweiniad ac achubiaeth i forwyr mewn dyfroedd peryglus, safle llawer llongddrylliad; yn yr 1830au y bu’r gwasanaeth gwylwyr y glannau cyntaf ym Mhorthcawl."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19359", lang="en")
+CITES["g08-visitbridgend-pc"] = dict(short=("Visit Bridgend", "Croeso Pen-y-bont"), t="Porthcawl",
+    by=("Visit Bridgend, Bridgend County Borough Council", "Croeso Pen-y-bont, Cyngor Bwrdeistref Sirol Pen-y-bont ar Ogwr"),
+    note=("On the harbour are the RNLI station and Wales’ oldest listed bonded warehouse, the Jennings Building, now a waterside spot with cafés and restaurants.",
+          "Ar yr harbwr mae gorsaf yr RNLI a warws bond rhestredig hynaf Cymru, Adeilad Jennings, sydd bellach yn fan prysur ar lan y dŵr gyda chaffis a bwytai."),
+    url="https://www.visitbridgend.co.uk/market-town/porthcawl", lang="en")
+CITES["g08-blb-pavilion"] = dict(short=("Cadw listing", "Rhestru Cadw"), t="Grand Pavilion, Porthcawl (listed building, Grade II)",
+    by=("Cadw listed building description, via British Listed Buildings", "Disgrifiad adeilad rhestredig Cadw, drwy British Listed Buildings"),
+    note=("Built in 1931–2 by E. J. E. Moore, with L. G. Mouchel as consulting engineers for the concrete dome, an important example of ferro-concrete work; it cost about £25,000; it became a centre for live entertainment and for conferences of the South Wales miners.",
+          "Codwyd yn 1931–2 gan E. J. E. Moore, gyda L. G. Mouchel yn beirianwyr ymgynghorol ar gyfer y gromen goncrit, enghraifft bwysig o waith concrit fferrus; costiodd tua £25,000; daeth yn ganolfan adloniant byw ac yn gartref i gynadleddau glowyr De Cymru."),
+    url="https://britishlistedbuildings.co.uk/300019364-grand-pavilion-porthcawl", lang="en")
+CITES["g08-coflein-danygraig"] = dict(short=("Coflein", "Coflein"), t="Dan-y-Graig Roman Villa (NPRN 403307)",
+    by=("F. Foster, RCAHMW, Coflein, 2005, from the Cadw scheduling description", "F. Foster, CBHC, Coflein, 2005, o ddisgrifiad cofrestru Cadw"),
+    note=("Remains of a Roman villa, probably of the third and fourth centuries AD, shown by the excavation of a farm outbuilding with a T-shaped kiln; geophysical survey points to the likely remains of a villa complex.",
+          "Olion fila Rufeinig, o’r drydedd a’r bedwaredd ganrif OC yn ôl pob tebyg, a ddangoswyd drwy gloddio adeilad fferm allanol ag odyn siâp T; mae arolwg geoffisegol yn awgrymu olion tebygol cyfadail fila."),
+    url="https://coflein.gov.uk/en/site/403307", lang="en")
+CITES["g08-blb-newtonchurch"] = dict(short=("Cadw listing", "Rhestru Cadw"), t="Church of St John the Baptist, Newton, Porthcawl (listed building, Grade I)",
+    by=("Cadw listed building description, via British Listed Buildings", "Disgrifiad adeilad rhestredig Cadw, drwy British Listed Buildings"),
+    note=("A church first built in the late twelfth century; among the founders proposed are Richard de Cardiff, William Earl of Gloucester, or de Sanford, one of the knights of the Order of St John of Jerusalem; the first rector was installed in 1189; Jasper Tudor refurbished it in 1485–95; listed Grade I as an important medieval church, not heavily restored, with an especially rare medieval carved stone pulpit.",
+          "Eglwys a godwyd gyntaf ddiwedd y ddeuddegfed ganrif; ymhlith y sylfaenwyr a gynigiwyd mae Richard de Cardiff, William iarll Caerloyw, neu de Sanford, un o farchogion Urdd Sant Ioan o Jerwsalem; sefydlwyd y rheithor cyntaf yn 1189; adnewyddodd Siasbar Tudur hi yn 1485–95; rhestredig Gradd I fel eglwys ganoloesol bwysig, heb ei hadnewyddu’n drwm, gyda phulpud carreg cerfiedig canoloesol prin iawn."),
+    url="https://britishlistedbuildings.co.uk/300011214", lang="en")
+CITES["g08-swan-robeson"] = dict(short=("Swansea University", "Prifysgol Abertawe"), t="Transatlantic Exchange · Paul Robeson and Wales",
+    by=("Swansea University Digital Collections", "Casgliadau Digidol Prifysgol Abertawe"),
+    note=("On Saturday 5 October 1957 Paul Robeson sang to Wales for the first time since 1949: over 2,000 people crammed into the Porthcawl Pavilion for the tenth Miners’ Eisteddfod, and by trans-Atlantic telephone, despite the passport ban, Robeson sang, among other songs, Ar Hyd y Nos; Treorchy Male Voice Choir answered with Y Delyn Aur.",
+          "Ddydd Sadwrn 5 Hydref 1957 canodd Paul Robeson i Gymru am y tro cyntaf ers 1949: gwasgodd dros 2,000 o bobl i Bafiliwn Porthcawl ar gyfer degfed Eisteddfod y Glowyr, a thros y ffôn ar draws yr Iwerydd, er gwaethaf gwahardd ei basbort, canodd Robeson, ymhlith caneuon eraill, Ar Hyd y Nos; atebodd Côr Meibion Treorci gyda Y Delyn Aur."),
+    url="https://collections.swansea.ac.uk/s/paul-robeson-wales/page/transatlantic-exchange", lang="en")
+CITES["g08-ggat-kenfig"] = dict(short=("GGAT", "YAMG"), t="Merthyr Mawr, Kenfig and Margam Burrows: Historic processes, themes and background",
+    by=("Glamorgan-Gwent Archaeological Trust, Historic Landscape Characterisation", "Ymddiriedolaeth Archaeolegol Morgannwg-Gwent, Nodweddu’r Dirwedd Hanesyddol"),
+    note=("By tradition Iestyn ap Gwrgant, the last native ruler of Morgannwg, had a castle at Kenfig in 1080; Kenfig Castle and the church of St James are first mentioned in 1135–54; between 1167 and 1321 the Welsh made no fewer than eight recorded attacks on Kenfig; in the mid-fourteenth century it was a borough of perhaps 700–800 people, but in the fifteenth century the sand encroached; by 1470 the town was virtually abandoned, and the next year the burgesses were told to leave their church and move to Pyle.",
+          "Yn ôl traddodiad roedd gan Iestyn ap Gwrgant, rheolwr brodorol olaf Morgannwg, gastell yng Nghynffig yn 1080; sonnir gyntaf am Gastell Cynffig ac eglwys Sant Iago yn 1135–54; rhwng 1167 ac 1321 ymosododd y Cymry ar Gynffig o leiaf wyth gwaith yn ôl y cofnodion; yng nghanol y bedwaredd ganrif ar ddeg roedd yn fwrdeistref o tua 700–800 o bobl, ond yn y bymthegfed ganrif llifodd y tywod i mewn; erbyn 1470 roedd y dref bron yn wag, a’r flwyddyn wedyn gorchmynnwyd i’r bwrdeisiaid adael eu heglwys a symud i’r Pîl."),
+    url="https://www.ggat.org.uk/cadw/historic_landscape/kenfig/english/merthyr_mawr_historic_pro.html", lang="en")
 # ---------- Llantwit Major ----------
 CITES["g08-dwb-illtud"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"), t="Illtud (c. 475 – c. 525), saint and one of the founders of monachism in Britain",
     by=("Emrys George Bowen, Dictionary of Welsh Biography, National Library of Wales", "Emrys George Bowen, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
@@ -384,8 +449,8 @@ CITES["g08-coflein-cowbridge"] = dict(short=("Coflein", "Coflein"), t="Cowbridge
     url="https://coflein.gov.uk/en/site/33125/", lang="en")
 CITES["g08-pcw-cowcharters"] = dict(short=("People's Collection Wales", "Casgliad y Werin Cymru"), t="Cowbridge borough charters (Cowbridge 750 leaflet)",
     by=("Brian James, Cowbridge Record Society, 2004; People's Collection Wales", "Brian James, Cymdeithas Cofnodion y Bont-faen, 2004; Casgliad y Werin Cymru"),
-    note=("Until about 1245 the town of Cowbridge did not exist; in 1245 Richard de Clare, lord of Glamorgan, seized the manors of Llanblethian and Talyfan, and in his manor of Llanblethian he founded the town of Cowbridge, which he granted its first borough charter on 13 March 1254; walls and gates were built round the centre of the town; a charter of 1421 that came to light in 1983 repeats the earlier charters and confirms 13 March 1254 as the date of the first.",
-          "Hyd tua 1245 nid oedd tref y Bont-faen yn bod; yn 1245 cipiodd Richard de Clare, arglwydd Morgannwg, faenorau Llanfleiddan a Thal-y-fan, ac yn ei faenor yn Llanfleiddan sefydlodd dref y Bont-faen, gan roi iddi ei siarter bwrdeistref gyntaf ar 13 Mawrth 1254; codwyd muriau a phyrth o gwmpas canol y dref; mae siarter o 1421 a ddaeth i’r golwg yn 1983 yn ailadrodd y siarteri cynharach ac yn cadarnhau mai 13 Mawrth 1254 oedd dyddiad y gyntaf."),
+    note=("Until about 1245 the town of Cowbridge did not exist; in 1245 Richard de Clare, lord of Glamorgan, seized the manors of Llanblethian and Talyfan from Richard Siward and the lordships of Miskin and Glynrhondda from Hywel ap Maredudd; in Miskin he founded the castle and town of Llantrisant, and in his manor of Llanblethian he founded the town of Cowbridge, which he granted its first borough charter on 13 March 1254; walls and gates were built round the centre of the town; a charter of 1421 that came to light in 1983 repeats the earlier charters and confirms 13 March 1254 as the date of the first.",
+          "Hyd tua 1245 nid oedd tref y Bont-faen yn bod; yn 1245 cipiodd Richard de Clare, arglwydd Morgannwg, faenorau Llanfleiddan a Thal-y-fan oddi ar Richard Siward ac arglwyddiaethau Meisgyn a Glynrhondda oddi ar Hywel ap Maredudd; ym Meisgyn sefydlodd gastell a thref Llantrisant, ac yn ei faenor yn Llanfleiddan sefydlodd dref y Bont-faen, gan roi iddi ei siarter bwrdeistref gyntaf ar 13 Mawrth 1254; codwyd muriau a phyrth o gwmpas canol y dref; mae siarter o 1421 a ddaeth i’r golwg yn 1983 yn ailadrodd y siarteri cynharach ac yn cadarnhau mai 13 Mawrth 1254 oedd dyddiad y gyntaf."),
     url="https://www.casgliadywerin.cymru/sites/default/files/chs05837Cowbridgeboroughcharters_0.pdf", lang="en")
 CITES["g08-pcw-cowappraisal"] = dict(short=("People's Collection Wales", "Casgliad y Werin Cymru"), t="Cowbridge Conservation Area Appraisal",
     by=("A. J. Williams, County Planning Officer, Glamorgan County Council; People's Collection Wales", "A. J. Williams, Swyddog Cynllunio’r Sir, Cyngor Sir Morgannwg; Casgliad y Werin Cymru"),
@@ -431,6 +496,31 @@ CITES["g08-bbc-penarthpier"] = dict(short=("BBC News", "BBC News"), t="Penarth p
           "Agorodd pier Penarth ym mis Ebrill 1895 a denu cannoedd o ymwelwyr, llawer ohonynt ar agerlong olwyn; agorodd y pafiliwn art deco ar ei ben agosaf at y tir ym mis Mai 1929."),
     url="https://www.bbc.co.uk/news/uk-wales-south-east-wales-19729140", lang="en")
 
+CITES["g08-blb-staugustine"] = dict(short=("Cadw listing", "Rhestru Cadw"), t="St Augustine's Parish Church, Penarth (listed building 13347, Grade I)",
+    by=("Cadw listed building description, via British Listed Buildings", "Disgrifiad adeilad rhestredig Cadw, drwy British Listed Buildings"),
+    note=("Built in 1865–66 on the highest part of Penarth Head by the London architect William Butterfield, for Baroness Windsor, replacing an ancient church which the growing town had outgrown; it cost £10,000; graded I as this architect’s most ambitious building in Wales; in the churchyard is the monument of Dr Joseph Parry, a pillar of white marble surmounted by a lyre.",
+          "Codwyd yn 1865–66 ar ran uchaf Pen Penarth gan y pensaer William Butterfield o Lundain, ar gyfer y Farwnes Windsor, yn lle hen eglwys a aethai’n rhy fach i’r dref a dyfai; costiodd £10,000; Gradd I fel adeilad mwyaf uchelgeisiol y pensaer hwn yng Nghymru; yn y fynwent mae cofeb Dr Joseph Parry, colofn o farmor gwyn â thelyn arni."),
+    url="https://www.britishlistedbuildings.co.uk/wa-13347-st-augustine-s-parish-church-church-place", lang="en")
+CITES["g08-penarth-crest"] = dict(short=("Penarth Town Council", "Cyngor Tref Penarth"), t="Civic Insignia (PenarthTown.co.uk, archived 2014)",
+    by=("Penarth Town Council, on PenarthTown.co.uk; Internet Archive", "Cyngor Tref Penarth, ar PenarthTown.co.uk; Internet Archive"),
+    note=("The town crest, with a bear’s head, was commissioned by the Penarth Local Board, set up in 1875; a popular explanation is that Penarth means ‘bear’s head’, pen ‘head’ and arth ‘bear’, but another view is that arth may be a contraction of garth, a promontory or ridge; Penarth Head was a landmark for sailors.",
+          "Comisiynwyd arfbais y dref, â phen arth arni, gan Fwrdd Lleol Penarth, a sefydlwyd yn 1875; esboniad poblogaidd yw bod Penarth yn golygu ‘pen arth’, ond barn arall yw y gall arth fod yn gywasgiad o garth, sef pentir neu grib; roedd Pen Penarth yn nod tir i forwyr."),
+    url="https://web.archive.org/web/20140530084617/http://penarthtown.co.uk/civicinsignia.htm", lang="en")
+CITES["g08-ptc-home"] = dict(short=("Penarth Town Council", "Cyngor Tref Penarth"), t="Penarth Town Council",
+    by=("Penarth Town Council", "Cyngor Tref Penarth"),
+    note=("The historic town of Penarth is on the Glamorgan Heritage Coast, around three miles south of Cardiff.",
+          "Mae tref hanesyddol Penarth ar Arfordir Treftadaeth Morgannwg, tua thair milltir i’r de o Gaerdydd."),
+    url="https://www.penarthtowncouncil.gov.uk/", lang="en")
+CITES["g08-bbc-pierfire"] = dict(short=("BBC", "BBC"), t="The Penarth Pier fire of 1931",
+    by=("Phil Carradice, BBC Wales History blog, 14 September 2011", "Phil Carradice, blog Hanes Cymru y BBC, 14 Medi 2011"),
+    note=("After years of debate a company was formed and the firm of Joseph and Arthur Mayoh of Manchester built Penarth its pleasure pier; on 3 August 1931 fire broke out in the old Bijou Pavilion at the seaward end; over 200 dancers were pushed back to safety by the orchestra, the piermaster’s staff and the police, and thirty people trapped on the landing stage were taken off by boats from the Penarth Yacht Club; there were no casualties, and the town council rebuilt the pier, without the seaward pavilion.",
+          "Wedi blynyddoedd o ddadlau ffurfiwyd cwmni ac adeiladodd cwmni Joseph ac Arthur Mayoh o Fanceinion bier pleser i Benarth; ar 3 Awst 1931 torrodd tân allan yn yr hen Bafiliwn Bijou ym mhen y môr; gwthiwyd dros 200 o ddawnswyr yn ôl i ddiogelwch gan y gerddorfa, staff meistr y pier a’r heddlu, a chodwyd deg ar hugain o bobl a gaethiwyd ar y llwyfan glanio gan gychod Clwb Hwylio Penarth; ni anafwyd neb, ac ailgododd cyngor y dref y pier, heb y pafiliwn ym mhen y môr."),
+    url="https://www.bbc.co.uk/blogs/waleshistory/2011/09/penarth_pier_fire_1931.html", lang="en")
+CITES["g08-vale-treasures-stathan"] = dict(short=("Vale of Glamorgan Council", "Cyngor Bro Morgannwg"), t="County Treasures: St Athan",
+    by=("Vale of Glamorgan Council, County Treasures survey, with Cadw and the Heritage Lottery Fund", "Cyngor Bro Morgannwg, arolwg Trysorau’r Sir, gyda Cadw a Chronfa Dreftadaeth y Loteri"),
+    note=("Flemingston: the church of St Michael the Archangel, a stone church on eleventh-century foundations, much restored in the nineteenth century but keeping some good fourteenth-century features; Flemingston Court, a sixteenth-century house; Rose Cottage, a sixteenth- or seventeenth-century farmworkers’ cottage of rubble stone with a thatched roof and eyebrow windows; and on Flemingston Moor the earthworks of a deserted village, which has produced pottery of the twelfth and thirteenth centuries.",
+          "Trefflemin: eglwys Sant Mihangel yr Archangel, eglwys garreg ar sylfeini o’r unfed ganrif ar ddeg, a adnewyddwyd yn helaeth yn y bedwaredd ganrif ar bymtheg ond sy’n cadw rhai nodweddion da o’r bedwaredd ganrif ar ddeg; Flemingston Court, tŷ o’r unfed ganrif ar bymtheg; Rose Cottage, bwthyn gweithwyr fferm o’r unfed neu’r ail ganrif ar bymtheg o rwbel carreg gyda tho gwellt a ffenestri ael; ac ar Weun Trefflemin olion pentref diffaith, lle cafwyd crochenwaith o’r ddeuddegfed a’r drydedd ganrif ar ddeg."),
+    url="https://www.valeofglamorgan.gov.uk/files/Living/Planning/Policy/County_Treasures/St_Athan.pdf", lang="en")
 # ---------- Swansea (porcelain) ----------
 CITES["g08-vam-swanseaplate"] = dict(short=("V&A", "V&A"), t="Plate (3492-1901), Swansea Pottery, 1814–1817",
     by=("Victoria and Albert Museum, Explore the Collections", "Amgueddfa Victoria ac Albert, Explore the Collections"),
@@ -749,9 +839,54 @@ CITES["g08-rct-tonypandy"] = dict(short=("RCT Heritage Trail", "Llwybr Treftadae
           "Ystyr Tonypandy yw ‘gwaun y pandy’, a chymerodd y dref ei henw o felin ar Nant Clydach, ger y man lle mae’r Clydach yn cwrdd â’r Rhondda Fawr, a ddyddiodd E. D. Lewis yn ôl i 1738, wedi’i sefydlu gan Harri David; mae map degwm 1847 yn dangos bythynnod a siop gerllaw; daeth pwysigrwydd Tonypandy o’i lle fel canolfan fasnach a diwylliant i’r pentrefi o’i chwmpas; agorodd llyfrgell rydd gyntaf y Rhondda yno uwchben siop gelfi yn Stryd Dunraven, a safodd Neuadd Ganolog y Methodistiaid, a agorwyd yn 1923 gyda phrif neuadd i 1,000, hyd 1985."),
     url="https://web.archive.org/web/20080820231910/http://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/rhondda/tonypandy/tonypandy.htm", lang="en")
 
+CITES["g08-cadw-llguildhall"] = dict(short=("Cadw", "Cadw"), t="The Guildhall, Llantrisant (listed building 23943)",
+    by=("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
+    note=("The town hall was rebuilt in 1773, with a corn market beneath, at the expense of the lord of the manor and borough; it formed the fourth side of a market square; in 1896 the corn market on the lower floor became a library and reading room; a slate plaque on the porch reads ‘Guildhall / Rebuilt 1773’, and another remembers Sir David Evans (1847–1907), Lord Mayor of London 1891–2, born at Glanmychydd Farm, Llantrisant.",
+          "Ailgodwyd neuadd y dref yn 1773, gyda marchnad ŷd oddi tani, ar draul arglwydd y faenor a’r fwrdeistref; hi oedd pedwaredd ochr sgwâr y farchnad; yn 1896 trowyd y farchnad ŷd ar y llawr isaf yn llyfrgell ac ystafell ddarllen; mae llechen ar y porth yn darllen ‘Guildhall / Rebuilt 1773’, ac un arall yn cofio Syr David Evans (1847–1907), Arglwydd Faer Llundain 1891–2, a aned yn fferm Glanmychydd, Llantrisant."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=23943", lang="en")
+CITES["g08-bbc-bounds2010"] = dict(short=("BBC", "BBC"), t="Beating the Bounds in Llantrisant to celebrate charter",
+    by=("BBC South East Wales, 8 June 2010", "BBC De Ddwyrain Cymru, 8 Mehefin 2010"),
+    note=("Beating the Bounds began in 1346 with the presentation of a royal charter creating the freemen of Llantrisant; every seven years thousands walk the seven-mile boundary of the borough; the walk is led by the bearer of the Llantrisant mace, which dates back to 1633 and is older than the mace of the Houses of Parliament; sons or grandsons of freemen are bounced on the boundary stone, the Maen Llwyd.",
+          "Dechreuodd Curo’r Ffiniau yn 1346 pan gyflwynwyd siarter frenhinol a greodd ryddfreinwyr Llantrisant; bob saith mlynedd mae miloedd yn cerdded saith milltir ffin y fwrdeistref; arweinir y daith gan gludydd byrllysg Llantrisant, sy’n dyddio o 1633 ac sy’n hŷn na byrllysg Tŷ’r Cyffredin; bownsir meibion neu wyrion rhyddfreinwyr ar y garreg ffin, y Maen Llwyd."),
+    url="https://news.bbc.co.uk/local/southeastwales/hi/people_and_places/history/newsid_8708000/8708333.stm", lang="en")
+CITES["g08-bbc-freemen2024"] = dict(short=("BBC", "BBC"), t="Llantrisant: Women join historic freemen ceremony for first time",
+    by=("Alun Thomas, BBC News, 8 June 2024", "Alun Thomas, BBC News, 8 Mehefin 2024"),
+    note=("The Beating the Bounds ceremony in Llantrisant started when longbowmen from the town were granted special privileges for their part in the battle of Crécy in 1346; every seven years the freemen march round the ancient boundaries; the town trust now lets women join, and in June 2024 they took part in the ceremony for the first time.",
+          "Dechreuodd seremoni Curo’r Ffiniau yn Llantrisant pan roddwyd breintiau arbennig i saethwyr bwa hir y dref am eu rhan ym mrwydr Crécy yn 1346; bob saith mlynedd mae’r rhyddfreinwyr yn gorymdeithio o gwmpas yr hen ffiniau; mae ymddiriedolaeth y dref bellach yn caniatáu i fenywod ymuno, ac ym Mehefin 2024 cymerasant ran yn y seremoni am y tro cyntaf."),
+    url="https://www.bbc.com/news/articles/cjmmy29l8evo", lang="en")
+CITES["g08-rmm-timeline"] = dict(short=("Royal Mint Museum", "Amgueddfa’r Bathdy Brenhinol"), t="Royal Mint Museum: timeline (archived 2019)",
+    by=("Royal Mint Museum; Internet Archive", "Amgueddfa’r Bathdy Brenhinol; Internet Archive"),
+    note=("In August 1967 work began on the site of the new Royal Mint at Llantrisant in South Wales; the first coins were officially struck at Llantrisant by the Queen on 17 December 1968, in readiness for decimalisation in 1971; the last coin was struck at Tower Hill in London on 10 November 1975.",
+          "Ym mis Awst 1967 dechreuwyd gweithio ar safle’r Bathdy Brenhinol newydd yn Llantrisant yn Ne Cymru; bathwyd y darnau arian cyntaf yn swyddogol yn Llantrisant gan y Frenhines ar 17 Rhagfyr 1968, yn barod ar gyfer arian degol yn 1971; bathwyd y darn olaf yn Tower Hill yn Llundain ar 10 Tachwedd 1975."),
+    url="https://web.archive.org/web/20190803031247/http://www.royalmintmuseum.org.uk/history/timeline/index.html", lang="en")
+CITES["g08-royalmint-about"] = dict(short=("The Royal Mint", "Y Bathdy Brenhinol"), t="About Us (archived 2019)",
+    by=("The Royal Mint; Internet Archive", "Y Bathdy Brenhinol; Internet Archive"),
+    note=("Opened by the Queen in 1968 in readiness for decimal coinage, the Royal Mint’s headquarters in Llantrisant employs more than 900 people; it is the world’s leading export mint, making coins and medals for an average of 60 countries a year, besides United Kingdom coins.",
+          "Agorwyd pencadlys y Bathdy Brenhinol yn Llantrisant gan y Frenhines yn 1968 yn barod ar gyfer arian degol, ac mae’n cyflogi mwy na 900 o bobl; dyma fathdy allforio blaenaf y byd, yn gwneud darnau arian a medalau i 60 o wledydd ar gyfartaledd bob blwyddyn, yn ogystal â darnau arian y Deyrnas Unedig."),
+    url="https://web.archive.org/web/20190803110710/https://www.royalmint.com/aboutus/", lang="en")
+CITES["g08-cadw-caerphilly"] = dict(short=("Cadw", "Cadw"), t="Caerphilly Castle (listed building 13539)",
+    by=("Cadw, Full Report for Listed Buildings", "Cadw, Adroddiad Llawn ar Adeiladau Rhestredig"),
+    note=("After the rising led by Roger Mortimer of Wigmore and the estranged Queen Isabella, Edward II and Hugh Despenser the Younger fled and took refuge in Caerphilly Castle; later they were captured in Llantrisant, and afterwards killed, while the castle was still under siege.",
+          "Wedi’r gwrthryfel dan arweiniad Roger Mortimer o Wigmore a’r Frenhines Isabella, a oedd wedi ymddieithrio, ffodd Edward II a Hugh Despenser yr Ieuengaf a llochesu yng Nghastell Caerffili; yn ddiweddarach fe’u daliwyd yn Llantrisant, a’u lladd wedyn, tra oedd y castell dan warchae o hyd."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13539", lang="en")
 # ---------- Mountain Ash ----------
 CITES["g08-cvhs-ma"] = dict(short=("Cynon Valley History Society", "Cymdeithas Hanes Cwm Cynon"), t="A Chronology of the History of the Cynon Valley to c.2013",
     by=("Cynon Valley History Society", "Cymdeithas Hanes Cwm Cynon"),
     note=("The parish of Llanwynno made up the Mountain Ash district; the Aberdare Canal opened for traffic in 1812; a Local Board of Health was set up for Mountain Ash in 1867; the National Eisteddfod was held at Mountain Ash in 1905 and in 1946, when Princess Elizabeth was admitted to the Gorsedd; the Nos Galan road race was first held in the Llanwynno and Mountain Ash district in 1958, lapsed from 1974 to 1983, was revived in 1984 and still draws large crowds on New Year’s Eve.",
           "Plwyf Llanwynno oedd ardal Aberpennar; agorodd Camlas Aberdâr i draffig yn 1812; sefydlwyd Bwrdd Iechyd Lleol ar gyfer Aberpennar yn 1867; cynhaliwyd yr Eisteddfod Genedlaethol yn Aberpennar yn 1905 ac yn 1946, pan dderbyniwyd y Dywysoges Elizabeth i’r Orsedd; cynhaliwyd ras ffordd Nos Galan am y tro cyntaf yn ardal Llanwynno ac Aberpennar yn 1958, peidiodd o 1974 hyd 1983, adferwyd hi yn 1984 ac mae’n dal i ddenu tyrfaoedd mawr ar Nos Galan."),
     url="https://www.cvhs.org.uk/timeline/chron.html", lang="en")
+CITES["g08-coflein-stmargaretma"] = dict(short=("Coflein", "Coflein"), t="St Margaret's Church, Mountain Ash (NPRN 14069)",
+    by=("Coflein, Royal Commission on the Ancient and Historical Monuments of Wales, 2015", "Coflein, Comisiwn Brenhinol Henebion Cymru, 2015"),
+    note=("St Margaret’s is a complex, high Victorian parish church, first built in 1861–2, on the west side of Dyffryn Road.",
+          "Eglwys blwyf Fictoraidd uchel, gymhleth, yw eglwys y Santes Fererid, a godwyd gyntaf yn 1861–2, ar ochr orllewinol Heol Dyffryn."),
+    url="https://coflein.gov.uk/en/site/14069/", lang="en")
+CITES["g08-bbc-elainemorgan"] = dict(short=("BBC", "BBC"), t="Leading writer and feminist Elaine Morgan dies aged 92",
+    by=("BBC News, 12 July 2013", "BBC News, 12 Gorffennaf 2013"),
+    note=("One of Wales’ leading writers and feminists, author, TV writer, lecturer and scientific rebel, Elaine Morgan, a coal miner’s daughter who lived in Mountain Ash, died aged 92; born in Hopkinstown, Pontypridd, she read English at Oxford; she wrote a weekly column for the Western Mail until early 2013.",
+          "Bu farw Elaine Morgan, un o brif awduron a ffeministiaid Cymru, awdur, sgriptiwr teledu, darlithydd a gwrthryfelwraig wyddonol, merch i löwr a oedd yn byw yn Aberpennar, yn 92 oed; fe’i ganed yn Nhrehopcyn, Pontypridd, ac astudiodd Saesneg yn Rhydychen; ysgrifennodd golofn wythnosol i’r Western Mail hyd ddechrau 2013."),
+    url="https://www.bbc.co.uk/news/uk-wales-23291733", lang="en")
+CITES["g08-guardian-mww"] = dict(short=("The Guardian", "The Guardian"), t="Newport statue to commemorate Welsh suffragette Lady Rhondda",
+    by=("The Guardian, 4 December 2022", "The Guardian, 4 Rhagfyr 2022"),
+    note=("Monumental Welsh Women was founded to address the absence of statues of Welsh women in Wales; its second statue, of Elaine Morgan, the evolutionary theorist and dramatist, was unveiled in Mountain Ash in March 2022.",
+          "Sefydlwyd Monumental Welsh Women am nad oedd cerfluniau o fenywod Cymreig yng Nghymru; dadorchuddiwyd ei hail gerflun, o Elaine Morgan, y ddamcaniaethwraig esblygiad a’r ddramodydd, yn Aberpennar ym mis Mawrth 2022."),
+    url="https://www.theguardian.com/uk-news/2022/dec/04/newport-statue-commemorate-welsh-suffragette-lady-rhondda", lang="en")
