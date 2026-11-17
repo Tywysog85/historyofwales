@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Stone Age places, in full", "Lleoedd Oes y Cerrig, yn llawn",
+     "Nine Stone Age places now have full three-minute pages: Bontnewydd, Paviland, Pentre Ifan, Bryn Celli Ddu, Barclodiad y Gawres, Tinkinswood, Maen Ceti, Parc le Breos and Carreg Samson. Read about the caves of the Elwy, the Preseli bluestones, the greyhound’s kennel at St Lythans and the reindeer carving in Cathole Cave.",
+     "Mae gan naw o leoedd Oes y Cerrig dudalennau tri munud llawn bellach: Bontnewydd, Paviland, Pentre Ifan, Bryn Celli Ddu, Barclodiad y Gawres, Tinkinswood, Maen Ceti, Parc le Breos a Charreg Samson. Darllenwch am ogofâu’r Elwy, cerrig gleision y Preselau, Gwâl y Filiast yn Llwyneliddon a’r carw Llychlyn yn Ogof Cathole.",
+     "place-pentreifan.html"),
     ("2026-11-17", "Arthur’s kin and companions, in full", "Teulu a chymdeithion Arthur, yn llawn",
      "Ten more people now have full three-minute pages: Madog son of Uthr, Eliwlod, Llacheu, Amr, Gwydre, Gwrhyr the Interpreter of Tongues, Menw son of Teirgwaedd, Onbrawst, Saint Eilian and Saint Pedrog. Read about the eagle in the oak, the gatekeeper’s poem in the Black Book, the grave at Wormelow Tump, the stand of Twrch Trwyth at Cwm Cerwyn, the Book of Llandaf, the church at Llaneilian and the captain of Cornish saints.",
      "Mae gan ddeg yn rhagor o bobl dudalennau tri munud llawn bellach: Madog fab Uthr, Eliwlod, Llacheu, Amr, Gwydre, Gwrhyr Gwalstawd Ieithoedd, Menw fab Teirgwaedd, Onbrawst, Sant Eilian a Sant Pedrog. Darllenwch am yr eryr yn y dderwen, cerdd y porthor yn y Llyfr Du, y bedd yn Wormelow Tump, safiad y Twrch Trwyth yng Nghwm Cerwyn, Llyfr Llandaf, yr eglwys yn Llaneilian a chapten saint Cernyw.",
