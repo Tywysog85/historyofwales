@@ -6,8 +6,14 @@
 #   "p:<id>"  a person's photo (src/photos.py PERSON_PHOTOS, files in src/static/photos/)
 #   "l:<key>" a legend photo (src/art.py LEGEND_PHOTOS, files in src/static/legends/)
 #   "t:<id>"  the old picture of a then and now pair (src/thennow.py, files in src/static/thennow/)
-# To change a page's picture, change its line in PAGE below. Pages not listed take their place's own picture,
-# or the picture for their age (ERA below). build.py calls dress() on every page and card_img() for the cards.
+#   "q:<id>"  a place's own photo (src/photos.py PLACE_PHOTOS, files in src/static/photos/)
+# To change a page's picture, change its line in PAGE below. Pages not listed take their own picture: a person their
+# portrait (or the picture tied to them in src/photos2.py), a place its photo. build.py calls dress() on every page and
+# card_img() for the cards.
+#
+# No page falls back to the stock picture of its age (Ifan, 17 November 2026: battle pages showed the canal boat on
+# Pontcysyllte at Rorke's Drift). Only the age's own page and teacher pack use ERA. A page with no picture of its own
+# stops the build (see MISSING and check_missing() below): give it a line in PAGE.
 import json
 import os
 import re
@@ -525,6 +531,13 @@ def _parse1(ref):
                         pos="50% 30%" if loc[2] > loc[1] * .9 else "50% 50%")
         u = COMMONS + "Special:FilePath/" + _q(key, safe="")  # until tools/fetch_photos.py has kept a copy on the site
         return dict(src=u + "?width=1280", small=u + "?width=600", w=1280, h=853, file=key, by=by, lic=lic, licu=licu, en=en, cy=cy, pos="50% 50%", remote=True)
+    if kind == "q":
+        ph = PH.PLACE_PHOTOS[key]
+        f, en, cy = ph[:3]
+        cr = ph[3] if len(ph) > 3 else ""
+        loc = _LOCAL[f]
+        return dict(src=f"photos/{loc[0]}.webp", small=f"photos/{loc[0]}-s.webp", w=loc[1], h=loc[2], file=f, by=cr, lic="", licu="", en=en, cy=cy,
+                    pos="50% 30%" if loc[2] > loc[1] * .9 else "50% 50%")
     if kind == "t":
         pr = TN.BY_ID[key]
         t = pr["then"]
@@ -548,17 +561,53 @@ def check():
 
 
 def for_page(path, era=None):
+    """The picture code for the top of a page, or None. era is no longer used to fill a gap: a page without a picture of
+    its own gets none here, and dress() puts it on the MISSING list, which stops the build."""
     if path in SKIP:
         return None
     if path in PAGE:
         return PAGE[path]
     m = re.match(r"place-(.+)\.html$", path)
-    if m and "place-" + m.group(1) in GP.GALLERY:
-        return "g:place-" + m.group(1)
+    if m:
+        pid = m.group(1)
+        if "place-" + pid in GP.GALLERY:
+            return "g:place-" + pid
+        ph = PH.PLACE_PHOTOS.get(pid)
+        if ph and ph[0] in _LOCAL:
+            return "q:" + pid
+    m = re.match(r"person-(.+)\.html$", path)
+    if m:  # their own portrait, or the place, church or manuscript tied to them (src/photos2.py PERSON_PHOTOS_MORE)
+        slug = m.group(1)
+        if "person-" + slug in GP.GALLERY:
+            return "g:person-" + slug
+        ph = PH.PERSON_PHOTOS.get(slug)
+        if ph and ph[0] in _LOCAL:
+            return "p:" + slug
     m = re.match(r"(?:era|pack)-(.+)\.html$", path)
     if m and m.group(1) in ERA:
         return ERA[m.group(1)]
-    return ERA.get(era) if era else None
+    return None
+
+
+# Pages built with a page-top band but no picture of their own (filled by dress(); build.py calls check_missing()).
+MISSING = []
+
+
+def check_missing():
+    """Stop the build if any page has no picture of its own, rather than quietly showing an unrelated one."""
+    if MISSING:
+        raise SystemExit("src/pictures.py: these pages have no picture of their own. Give each a line in PAGE "
+                         "(a picture of its subject, or a fitting stand-in), never its age's picture:\n  " + "\n  ".join(sorted(set(MISSING))))
+
+
+def framed(path, ref):
+    """A tall portrait at the top of a person's page is shown whole in a frame on the right (on a computer), in front of
+    a soft copy of itself, rather than cut into a wide band through the face."""
+    if not path.startswith("person-"):
+        return False
+    p = _parse(ref)
+    real = SH.size(p["src"]) or (p["w"], p["h"])
+    return real[1] > real[0] * 1.05
 
 
 def _bi(en, cy):
@@ -575,15 +624,16 @@ def credit(ref):
             f'{" · " + bits if bits else ""} · <a href="{COMMONS}File:{_q(p["file"].replace(" ", "_"), safe="")}" target="_blank" rel="noopener">Wikimedia Commons</a></p>')
 
 
-def hero_img(ref):
+def hero_img(ref, frame=False):
     p = _parse(ref)
     real = SH.size(p["src"])
     if real:
         p["w"], p["h"] = real
-    if real and SH.hero_small(*real):
+    if (real and SH.hero_small(*real)) or (frame and real):
         # Too small to fill the band without blurring (Ifan, 16 November 2026): shown whole, at no more than its real
         # size, in a frame on the right, in front of a soft blurred copy of itself that fills the band.
-        SH.SMALL.setdefault(p["src"], (real[0], real[0], "page top, shown framed"))
+        if SH.hero_small(*real):
+            SH.SMALL.setdefault(p["src"], (real[0], real[0], "page top, shown framed"))
         phone = " framed-phone" if real[0] < 390 or real[1] < 240 else ""
         return (f'<img class="scene photo hero-blur{phone}" src="{p["small"]}" alt="" decoding="async" style="object-fit:cover;object-position:{p["pos"]}">'
                 f'<img class="hero-frame{phone}" src="{p["src"]}" width="{p["w"]}" height="{p["h"]}" alt="" decoding="async" fetchpriority="high" '
@@ -595,7 +645,7 @@ def hero_img(ref):
 def card_img(path, era=None, sizes="(max-width: 700px) 100vw, 40vw"):
     """The picture for a card that links to a page (a long read, a legend, an age), or None.
     sizes tells the browser how wide the card is drawn, so phones fetch the 600 px picture when that is enough."""
-    ref = for_page(path, era)
+    ref = for_page(path, era) or (ERA.get(era) if era and not path else None)  # a card with no page of its own (quiz.html#game) may take its age's
     if not ref:
         return None
     p = _parse(ref)
@@ -619,8 +669,9 @@ def dress(path, era, html):
         return html
     ref = for_page(path, era)
     if not ref:
+        MISSING.append(path)
         return html
-    pic = hero_img(ref)
+    pic = hero_img(ref, frame=framed(path, ref))
     pic = f'<div class="hero-art{" framed" if "hero-frame" in pic else ""}">{pic}</div>'
     if '<div class="hero-art">' in seg:
         seg = _ART.sub(lambda _: pic, seg, count=1)
@@ -699,3 +750,32 @@ EXTRA["Martianus Capella, Cosmography.jpg"] = ("Biblioteca Medicea Laurenziana, 
 import silver as _SILV
 EXTRA[_SILV.TOP] = _SILV.TOP_CREDIT
 PAGE["story-silver-and-lead.html"] = "c:" + _SILV.TOP + "@50% 50%"
+
+
+# ---------- pages that took their age's picture until 17 November 2026 (Ifan: "every page an appropriate picture") ----------
+# The ready-made days out (src/visitplan.py): each shows the place its area is pictured by; the planner a castle day out.
+import visitplan as _VP  # noqa: E402
+for _a in _VP.AREAS:
+    _r = for_page(f"place-{_a[6]}.html")
+    if _r:
+        PAGE.setdefault(f"visit-{_a[0]}.html", _r)
+PAGE.update({
+    "visit.html": "g:cast-carreg-cennen",
+    # Which figure from history are you? Cardiff City Hall, home of the marble Heroes of Wales
+    "hero.html": "g:buil-city-hall",
+    # the Triads are kept in the Red Book of Hergest and other old books
+    "triads.html": "g:trea-red-book@50% 30%",
+    # the National Library of Wales keeps many of the old pictures on the site
+    "picture-credits.html": "g:place-library",
+    # Agricola took Môn in AD 77 and built the fort of Segontium across the Menai to hold it
+    "battle-agricola-and-mon.html": "g:place-segontium",
+})
+EXTRA["Prosper Saint-Germain - Germanus of Auxerre against the army of Eocaric during the rebellion of Armorica, 440s.jpg"] = ("Prosper Saint-Germain", "Public domain", _PD,
+    "Germanus of Auxerre, who led the Britons at the Alleluia victory, faces an army in Gaul in the 440s, in an old engraving",
+    "Garmon o Auxerre, a arweiniodd y Brythoniaid ym muddugoliaeth Haleliwia, yn wynebu byddin yng Ngâl yn y 440au, mewn hen engrafiad")
+PAGE["event-the-alleluia-victory.html"] = "c:Prosper Saint-Germain - Germanus of Auxerre against the army of Eocaric during the rebellion of Armorica, 440s.jpg@50% 40%"
+# Trefeca: Coleg Trefeca, the house where Howell Harris gathered his community, the Teulu
+EXTRA["Coleg Trefeca buildings - geograph.org.uk - 8403921.jpg"] = ("Joseph French", "CC BY-SA 2.0", _BYSA + "2.0",
+    "Coleg Trefeca near Talgarth, the house where Howell Harris gathered his community, the Family of Trefeca, in 1752",
+    "Coleg Trefeca ger Talgarth, y tŷ lle casglodd Howell Harris ei gymuned, Teulu Trefeca, yn 1752")
+PAGE["place-trefeca.html"] = "c:Coleg Trefeca buildings - geograph.org.uk - 8403921.jpg@50% 45%"
