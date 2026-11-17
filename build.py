@@ -837,7 +837,7 @@ def tile_pic(pic, ill):
 
 def place_tile(p):
     return (f'<a href="place-{p["id"]}.html" data-era="{p["era"]}">{tile_pic(card_pic(f"place-{p['id']}.html"), p["ill"])}'
-            f'<span><b>{bi(p["en"], p["cy"])}</b><span>{e(p["year"])}</span></span></a>')
+            f'<span><b>{bi(p["en"], p["cy"])}</b><span>{bi(p["year"], date_cy(p["year"]))}</span></span></a>')
 
 
 # ---------- era pages ----------
@@ -894,9 +894,41 @@ def arthur_extra():
 PERSON_EXTRA = {"arthur": arthur_extra}
 
 
+CENTURY_CY = {1: "gyntaf", 2: "2il", 3: "3edd", 4: "4edd", 5: "5ed", 6: "6ed", 7: "7fed", 8: "8fed", 9: "9fed", 10: "10fed", 11: "11eg", 12: "12fed", 13: "13eg",
+          14: "14eg", 15: "15fed", 16: "16eg", 17: "17eg", 18: "18fed", 19: "19eg", 20: "20fed", 21: "21ain"}
+
+
 def date_cy(d):
-    """The Welsh side of a person's dates, where it differs (most dates read the same in both languages)."""
-    return {"Age of Arthur": "Oes Arthur", "The Four Branches": "Y Pedair Cainc", "1st century BC": "y ganrif gyntaf CC", "12th century": "y 12fed ganrif", "4th century": "y 4edd ganrif"}.get(d, d)
+    """The Welsh side of a person's dates (Ifan, 17 Nov 2026: no English words on Welsh pages). "born 1960" -> "ganed 1960",
+    "d. 1401" -> "m. 1401", "c. 1330–after 1403" -> "tua 1330–wedi 1403", "fl. late 6th century" -> "fl. diwedd y 6ed ganrif"."""
+    fixed = {"Age of Arthur": "Oes Arthur", "The Four Branches": "Y Pedair Cainc"}
+    if d in fixed:
+        return fixed[d]
+
+    def century(m):
+        n = int(m.group(2))
+        when = {"early": "dechrau’r", "mid": "canol y", "late": "diwedd y"}.get((m.group(1) or "").strip(), "y")
+        return f"{when} ganrif {CENTURY_CY[n]}" if n == 1 else f"{when} {CENTURY_CY.get(n, str(n) + 'fed')} ganrif"
+    whole = {"Every Christmas": "Bob Nadolig", "Iron Age": "Oes yr Haearn", "prehistoric": "cynhanesyddol"}
+    if d in whole:
+        return whole[d]
+    # "12th–13th century" -> "y 12fed–13eg ganrif"
+    t = re.sub(r"\b(\d+)(?:st|nd|rd|th)–(\d+)(?:st|nd|rd|th) century\b",
+               lambda m: f"y {CENTURY_CY.get(int(m.group(1)), m.group(1))}–{CENTURY_CY.get(int(m.group(2)), m.group(2))} ganrif", d)
+    t = re.sub(r"\b(early |mid |late )?(\d+)(?:st|nd|rd|th) century\b", century, t)
+    t = re.sub(r"\b(\d+0)s\b", r"\1au", t)  # 1580s -> 1580au
+    for a, b in (("from ", "o "), ("rebuilt ", "ailgodwyd "), (" onwards", " ymlaen"), ("keep ", "gorthwr "), ("(stone tower)", "(tŵr carreg)"), ("by ", "erbyn ")):
+        t = re.sub(r"(?<![\w])" + re.escape(a.strip()) + (r"(?=\s|$)" if a.endswith(" ") or a.startswith(" ") else ""), b.strip(), t)
+    t = re.sub(r"\bborn ", "ganed ", t)
+    t = re.sub(r"(^|[\s–(])b\. ", r"\1g. ", t)
+    t = re.sub(r"(^|[\s–(])d\. ", r"\1m. ", t)
+    t = re.sub(r"(^|[\s–(])c\. ", r"\1tua ", t)
+    t = re.sub(r"\bafter ", "wedi ", t)
+    t = re.sub(r"\bbefore ", "cyn ", t)
+    t = re.sub(r" and ", " a ", t)
+    t = re.sub(r"\bBC\b", "CC", t)
+    t = re.sub(r"\bAD ", "OC ", t)
+    return t
 
 
 def arthur_circle(slug):
@@ -1389,9 +1421,13 @@ def place_page(pl):
     era = ERA[eid]
     long_en, long_cy = L.PLACE_LONG.get(pid, ([], []))
     related = [ev for ev in D.EVENTS if ev[10] == pid]
+    # and the events that name the place, though they are pinned elsewhere (Ifan, 17 Nov 2026: join places up)
+    pnames = [n for n in {pl["en"], pl["cy"]} if len(n) > 4]
+    related += [ev for ev in D.EVENTS if ev[10] != pid and pnames and TOWNP._named(ev[5] + " " + ev[7], pnames)]
+    related = sorted(related, key=lambda ev: D.EVENTS.index(ev))[:14]
     near = sorted([x for x in D.PLACES if x["id"] != pid], key=lambda x: (x["lat"] - pl["lat"]) ** 2 + ((x["lon"] - pl["lon"]) * 0.61) ** 2)[:3]
     osm = f'https://www.openstreetmap.org/?mlat={pl["lat"]}&mlon={pl["lon"]}#map=14/{pl["lat"]}/{pl["lon"]}'
-    meta = (f'<div class="person-meta"><span>{e(pl["year"])}</span> <span>{pl["lat"]:.3f}° N, {abs(pl["lon"]):.3f}° W</span> '
+    meta = (f'<div class="person-meta"><span>{bi(pl["year"], date_cy(pl["year"]))}</span> <span>{pl["lat"]:.3f}° N, {abs(pl["lon"]):.3f}° W</span> '
             f'<a href="{osm}" target="_blank" rel="noopener">{bi("Open in a map", "Agor mewn map")} ↗</a> <a href="map.html#lle-{pid}">{bi("On this site’s map", "Ar fap y wefan hon")} →</a></div>')
     rl = realm_links(f"place-{pid}.html") + saints_links(f"place-{pid}.html")
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
@@ -1404,7 +1440,8 @@ def place_page(pl):
             + story_feature("places", pid)
             + (section(f'<ol class="era-events">{"".join(event_li(ev) for ev in related)}</ol>', "What happened here", "Beth ddigwyddodd yma") if related else "")
             + set_block(f"place:{pid}")
-            + section(f'<div class="era-places">{"".join(place_tile(x) for x in near)}</div>', "Nearby", "Gerllaw"))
+            + section(f'<div class="era-places">{"".join(place_tile(x) for x in near)}</div>', "Historic places nearby", "Lleoedd hanesyddol gerllaw")
+            + section(TOWNP.around(pl["lat"], pl["lon"], pl, f"map.html#lle-{pid}"), "Around here", "O amgylch y lle"))
     ld = {"@context": "https://schema.org", "@type": "TouristAttraction", "name": pl["en"], "alternateName": pl["cy"], "description": pl["dEn"],
           "geo": {"@type": "GeoCoordinates", "latitude": pl["lat"], "longitude": pl["lon"]}}
     return page(f"place-{pid}.html", f'{pl["en"]} · History of Wales', pl["dEn"], main, era=eid, ld=ld, og_type="place", track=f"place:{pid}",
@@ -1438,7 +1475,7 @@ def trail_item(item):
         return _stop(p[1], p[2], date_cy(p[2]), f"person-{ref}.html", p[3], p[4], p[7], p[8])
     if kind == "place":
         p = PLACE[ref]
-        return _stop(p["era"], p["year"], p["year"], f"place-{ref}.html", p["en"], p["cy"], p["dEn"], p["dCy"])
+        return _stop(p["era"], p["year"], date_cy(p["year"]), f"place-{ref}.html", p["en"], p["cy"], p["dEn"], p["dCy"])
     if kind == "story":
         x = STORY_BY_ID[ref]
         d = item[2:4] if len(item) > 2 else (f'{x["mins"]} min read', f'{x["mins"]} munud')
@@ -4488,6 +4525,7 @@ EVT = [[n for n, t in enumerate(TLT) if _TLT_RX[t[0]][0].search(ev[5] + " " + ev
        for ev in D.EVENTS]
 DATA = dict(
     TLT=TLT, EVT=EVT,
+    PDCY={p[0]: date_cy(p[2]) for p in D.PEOPLE if date_cy(p[2]) != p[2]},  # Welsh dates of people where they differ
     ERAS=D.ERAS, EVENTS=D.EVENTS, PLACES=[dict(p, ph=place_ph(p['id']), vis=map_visit(p)) for p in D.PLACES], PEOPLE=D.PEOPLE, READING=D.READING, ONLINE=D.ONLINE,
     CENSUS=D.CENSUS, KINGDOMS=D.KINGDOMS, LA=la, WORDS=WORD_POOL, WORDS_N=HOME_WORDS,
     TRAILS=[dict(id=t["id"], en=t["en"], cy=t["cy"], ill=t["ill"], n=len(trail_stops(t)), introEn=t["introEn"][0], introCy=t["introCy"][0]) for t in L.TRAILS],
@@ -4813,7 +4851,7 @@ def ssr_place_card(pid="caernarfon"):
     art = (f'<div class="art has-photo"><img src="{e(ph[0])}" alt="{e(ph[2])}" referrerpolicy="no-referrer"></div>' if ph
            else f'<div class="art"><svg aria-hidden="true"><use href="#i-{p["ill"]}"/></svg></div>')
     return (art + f'<div style="display:grid;gap:.3rem"><h3>{bi(p["en"], p["cy"])}</h3></div>'
-            f'<div class="meta"><span><b>{bi(E["en"], E["cy"])}</b></span><span>{e(p["year"])}</span><span>{p["lat"]:.3f}° N, {abs(p["lon"]):.3f}° W</span></div>'
+            f'<div class="meta"><span><b>{bi(E["en"], E["cy"])}</b></span><span>{bi(p["year"], date_cy(p["year"]))}</span><span>{p["lat"]:.3f}° N, {abs(p["lon"]):.3f}° W</span></div>'
             f'<p class="desc">{bi(p["dEn"], p["dCy"])}</p>{ssr_visit_line(p)}<div style="display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center">'
             f'<a class="wl" href="place-{p["id"]}.html">{bi(p["en"], p["cy"])}</a></div>')
 
@@ -5010,8 +5048,8 @@ def search_index():
     def yl(ev):
         return [year_label(ev), year_label(ev, True)]
     items = [dict(k="era", t=x["en"], c=x["cy"], u=f"era-{x['id']}.html", y=[x["spanEn"], x["spanCy"]], b=[x["blurbEn"], x["blurbCy"]], e=x["id"]) for x in D.ERAS]
-    items += [dict(k="person", t=p[3], c=p[4], u=f"person-{p[0]}.html", y=[p[2], p[2]], b=[p[5] + ". " + p[7], p[6] + ". " + p[8]], e=p[1]) for p in D.PEOPLE]
-    items += [dict(k="place", t=p["en"], c=p["cy"], u=f"place-{p['id']}.html", y=[p["year"], p["year"]], b=[p["dEn"], p["dCy"]], e=p["era"]) for p in D.PLACES]
+    items += [dict(k="person", t=p[3], c=p[4], u=f"person-{p[0]}.html", y=[p[2], date_cy(p[2])], b=[p[5] + ". " + p[7], p[6] + ". " + p[8]], e=p[1]) for p in D.PEOPLE]
+    items += [dict(k="place", t=p["en"], c=p["cy"], u=f"place-{p['id']}.html", y=[p["year"], date_cy(p["year"])], b=[p["dEn"], p["dCy"]], e=p["era"]) for p in D.PLACES]
     items += EP.search_items()  # every event, each to its own page (src/eventpages.py)
     items += [dict(k="trail", t=t["en"], c=t["cy"], u=f"trail-{t['id']}.html", y=["Trail", "Llwybr"], b=[t["introEn"][0], t["introCy"][0]], e="medieval") for t in L.TRAILS]
     items += [dict(k="story", t=x["en"], c=x["cy"], u=f"story-{x['id']}.html", y=[f"{x['mins']} min", f"{x['mins']} mun"], b=[x["sumEn"], x["sumCy"]], e=x["era"]) for x in F.STORIES]
