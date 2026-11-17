@@ -41,6 +41,12 @@ SECTIONS = {
     "text": ("texts", "testunau", "texts"),
     "battle": ("battles", "brwydrau", None),   # the list stays at /en/battles (battles.html); each battle at /en/battles/<slug>
 }
+# A Welsh page can have a Welsh name of its own (Ifan, 17 November 2026: the silver and lead long read is
+# /cy/erthyglau/arian-a-phlwm). Old name without "cy/" and ".html" -> the Welsh ending. Every other page keeps its
+# English ending in Welsh too. The SHIM below carries the same table, so links made by scripts agree.
+CY_NAMES = {
+    "story-silver-and-lead": "arian-a-phlwm",
+}
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top
 
@@ -66,6 +72,8 @@ def file_for(name):
     pre, _, rest = base.partition("-")
     if rest and pre in SECTIONS:
         sec = SECTIONS[pre]
+        if lang == "cy" and base in CY_NAMES:
+            rest = CY_NAMES[base]
         return f"{lang}/{sec[0 if lang == 'en' else 1]}/{rest}.html"
     return f"{lang}/{base}.html"
 
@@ -117,14 +125,14 @@ def shim():
     table = {k: [v[0], v[1]] for k, v in SECTIONS.items()}
     index = {k: v for k, v in INDEX.items()}
     return ('<script>(function(){var d=document,P=location.pathname,S=location.search,H=history,rs=H.replaceState,ps=H.pushState,'
-            'L=d.documentElement.lang==="cy"?"cy":"en",T=' + json.dumps(table, separators=(",", ":")) + ',I=' + json.dumps(index, separators=(",", ":")) + ';'
+            'L=d.documentElement.lang==="cy"?"cy":"en",T=' + json.dumps(table, separators=(",", ":")) + ',I=' + json.dumps(index, separators=(",", ":")) + ',W=' + json.dumps(CY_NAMES, separators=(",", ":")) + ';'
             'function fx(u){return typeof u==="string"&&u.charAt(0)==="#"?P+S+u:u}'
             'H.replaceState=function(s,t,u){return rs.call(H,s,t,fx(u))};H.pushState=function(s,t,u){return ps.call(H,s,t,fx(u))};'
             # R("person-x.html#y") -> "/en/people/x#y"; anything that is not an old page name comes back unchanged
             'function R(h,l){var m=/^(?:\\.\\/|\\/)?(cy\\/)?([a-z0-9-]+\\.html)?([?#].*)?$/.exec(h||"");if(!m||(!m[1]&&!m[2]&&!/^\\.\\//.test(h)))return h;'
             'var g=m[1]?"cy":(l||L),b=(m[2]||"index.html").slice(0,-5),r=m[3]||"",k=g==="cy"?1:0,p;'
             'if(b==="index")p=g==="cy"?"/cy/":"/";else if(I[b])p="/"+g+"/"+T[I[b]][k]+"/";'
-            'else{var i=b.indexOf("-"),x=i>0?b.slice(0,i):"";p=T[x]?"/"+g+"/"+T[x][k]+"/"+b.slice(i+1):"/"+g+"/"+b}return p+r}'
+            'else{var i=b.indexOf("-"),x=i>0?b.slice(0,i):"";p=T[x]?"/"+g+"/"+T[x][k]+"/"+(k&&W[b]?W[b]:b.slice(i+1)):"/"+g+"/"+b}return p+r}'
             'window.hcRoute=R;'
             'function fa(a){if(a.hasAttribute("hreflang"))return;var h=a.getAttribute("href");if(h==null||h.charAt(0)==="#")return;var n=R(h);if(n!==h)a.setAttribute("href",n)}'
             'function sc(n){if(n.nodeType!==1)return;if(n.tagName==="A"&&n.hasAttribute("href"))fa(n);if(n.querySelectorAll)[].forEach.call(n.querySelectorAll("a[href]"),fa)}'

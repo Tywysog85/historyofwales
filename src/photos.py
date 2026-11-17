@@ -78,3 +78,11 @@ PLACE_PHOTOS.update({
  "penygwryd": ("Pen y Gwryd Hotel - geograph.org.uk - 4757553.jpg", "The Pen-y-Gwryd Hotel below Yr Wyddfa", "Gwesty Pen-y-Gwryd islaw’r Wyddfa", "Peter S, CC BY-SA 2.0"),
  "lavernock": ("Lavernock Point 062315.jpg", "Lavernock Point on the Bristol Channel", "Trwyn Larnog ar Fôr Hafren", "Wilson44691, CC0"),
 })
+
+# The places of Silver in the hills (src/silver.py)
+PLACE_PHOTOS.update({
+ "cwmystwyth": ("Cwmystwyth Mine m01.jpg", "The old lead mines of Cwmystwyth, below Copa Hill, where Bronze Age miners dug copper ore four thousand years ago", "Hen fwynfeydd plwm Cwmystwyth, islaw Copa Hill, lle cloddiodd mwynwyr Oes yr Efydd fwyn copr bedair mil o flynyddoedd yn ôl", "Mike Evans, CC BY-SA 4.0"),
+ "aberystwyth-castle": ("Aberystwyth Castle 2018 02.jpg", "The ruins of Aberystwyth Castle on the headland, where King Charles I’s mint struck Welsh silver from 1637", "Adfeilion Castell Aberystwyth ar y pentir, lle bathodd bathdy’r Brenin Siarl I arian Cymreig o 1637", "Jopparn, CC BY-SA 4.0"),
+ "dyfi-furnace": ("Dyfi furnace waterwheel - geograph.org.uk - 4106916.jpg", "The waterwheel of Dyfi Furnace, built about 1755 at Furnace near Machynlleth", "Olwyn ddŵr Ffwrnais Dyfi, a godwyd tua 1755 yn Ffwrnais ger Machynlleth", "Rob Farrow, CC BY-SA 2.0"),
+ "llywernog": ("Llywernog Silver-Lead Mine Museum- waterwheels (geograph 5725660).jpg", "The waterwheels of the Llywernog silver-lead mine near Ponterwyd", "Olwynion dŵr mwynfa arian a phlwm Llywernog ger Ponterwyd", "Martin Bodman, CC BY-SA 2.0"),
+})

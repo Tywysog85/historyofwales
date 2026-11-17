@@ -723,6 +723,9 @@ EVENTS = sorted(EVENTS + _WNE, key=lambda ev: ev[1])
 # ---------- How Welsh Slate Roofed the World (src/slate.py): seven slate milestones ----------
 from slate import EVENTS as _SLE
 EVENTS = sorted(EVENTS + _SLE, key=lambda ev: ev[1])
+# ---------- Silver in the hills (src/silver.py): the King’s Mint and the Mines Royal Act ----------
+from silver import EVENTS as _SVE
+EVENTS = sorted(EVENTS + _SVE, key=lambda ev: ev[1])
 
 # ---------- The Druids (src/druids.py) ----------
 from druids import EVENTS as _DRE

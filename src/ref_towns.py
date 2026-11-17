@@ -219,7 +219,7 @@ TOWNS = {
  "Ceredigion": [
   T("Aberystwyth", "Aberystwyth", "mouth of the river Ystwyth", "aber afon Ystwyth",
     "Home of the National Library of Wales and of the first university college in Wales, opened in 1872 and paid for by the pennies of the people. The first Welsh-medium school opened here in 1939.",
-    "Cartref Llyfrgell Genedlaethol Cymru a choleg prifysgol cyntaf Cymru, a agorwyd yn 1872 ac a dalwyd gan geiniogau’r bobl. Agorodd yr ysgol Gymraeg gyntaf yma yn 1939.", ["place-library.html", "story-learning.html"]),
+    "Cartref Llyfrgell Genedlaethol Cymru a choleg prifysgol cyntaf Cymru, a agorwyd yn 1872 ac a dalwyd gan geiniogau’r bobl. Agorodd yr ysgol Gymraeg gyntaf yma yn 1939.", ["place-library.html", "story-silver-and-lead.html", "place-aberystwyth-castle.html", "story-learning.html"]),
   T("Cardigan", "Aberteifi", "Welsh: mouth of the river Teifi; English from Ceredigion", "aber afon Teifi; daw Cardigan o Geredigion",
     "The Lord Rhys held the first recorded eisteddfod at his castle here at Christmas 1176.",
     "Cynhaliodd yr Arglwydd Rhys yr eisteddfod gyntaf a gofnodwyd yn ei gastell yma Nadolig 1176.", ["place-cardigan.html", "person-yr-arglwydd-rhys.html"]),
