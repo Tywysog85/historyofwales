@@ -1259,3 +1259,16 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .same-time .st-t b { font-weight: 600; font-size: .93rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
 .same-time .st-t small { font: 500 .72rem var(--f-mono); color: var(--muted); white-space: nowrap }
 @media (max-width: 520px) { .same-time .st-row a { max-width: 100% } }
+
+/* ---------- the top of the home page on one straight edge (Ifan, 17 Nov 2026) ----------
+   The introduction box, the "Where to begin" line, the search box and the three cards share one column: the same left
+   edge as "Cymru" and the two lines under it, and the same right edge as each other. The three card titles share one
+   row, so the descriptions under them all start at the same height. */
+.hero .sub p.intro { justify-self: stretch; margin-left: 0; margin-right: 0; max-width: 50rem }
+@media (min-width: 1100px) { .hero .sub p.intro { max-width: min(50rem, 56vw) } }
+@media (max-width: 640px) { .hero .sub p.intro { margin-left: 0; margin-right: 0; padding-inline: .8rem } }
+.begin-head .begin-new { margin-left: auto }
+@media (min-width: 761px) {
+  .begin-row { grid-template-rows: auto auto; row-gap: .65rem }
+  .begin-card { grid-row: span 2; grid-template-rows: subgrid; row-gap: .25rem }
+}
