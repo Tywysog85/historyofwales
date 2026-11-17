@@ -16,6 +16,7 @@ permissions:
 jobs:
   plan:
     runs-on: ubuntu-latest
+    continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
     outputs:
       go: ${{ steps.mine.outputs.go }}
       shards: ${{ steps.mine.outputs.shards }}
@@ -31,6 +32,7 @@ jobs:
     needs: plan
     if: needs.plan.outputs.go == '1'
     runs-on: ubuntu-latest
+    continue-on-error: true  # never emails Ifan: see SKILLS.md, "Emails from GitHub"
     timeout-minutes: 300
     strategy:
       fail-fast: false
