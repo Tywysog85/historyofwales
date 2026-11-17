@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Brut y Tywysogion in full, Welsh and English", "Brut y Tywysogion yn llawn, Cymraeg a Saesneg",
+     "The second book in the library of the old books in full: the Chronicle of the Princes, every year from the death of Cadwaladr in 681 to the fall of Llywelyn ap Gruffudd in 1282, the Welsh of the Red Book of Hergest beside John Williams ab Ithel’s English of 1860, in eight parts.",
+     "Yr ail lyfr yn llyfrgell yr hen lyfrau yn llawn: Cronicl y Tywysogion, pob blwyddyn o farw Cadwaladr yn 681 hyd gwymp Llywelyn ap Gruffudd yn 1282, Cymraeg Llyfr Coch Hergest wrth ochr Saesneg John Williams ab Ithel o 1860, mewn wyth rhan.",
+     "library-brut-tywysogion.html"),
     ("2026-11-17", "Copperopolis: wealth, smoke and the wider world", "Copperopolis: cyfoeth, mwg a’r byd ehangach",
      "A second copper long read: follow the ore across the oceans to Swansea, Thomas Williams’s petition of 1788, the farmers’ smoke case of 1833 and the rebuilding of the lower Swansea valley from 1961.",
      "Ail ddarlleniad hir am gopr: dilynwch y mwyn dros y cefnforoedd i Abertawe, deiseb Thomas Williams yn 1788, achos mwg y ffermwyr yn 1833 ac ailadeiladu cwm isaf Tawe o 1961.",
