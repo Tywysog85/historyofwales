@@ -347,7 +347,7 @@ CITES["k7-trefeca-wiki"] = wp("Trefeca", "Trefeca",
 
 ADD["The family at Trefeca"] = dict(en=[
     "## Worship three times a day",
-    "Trefeca lies between Talgarth and Llangorse Lake, and the Family took as its pattern Count von Zinzendorf’s community at Herrnhut.[[cite:k7-trefeca-wiki]] Some of its members worked the land, and others followed crafts such as basket-making, leatherwork, turning, bookbinding, printing and spinning. All of them met three times a day to worship together.[[cite:pv-harris-cy]]",
+    "Trefeca, sometimes spelt Trefecca, lies near the east bank of the river Llynfi, between Talgarth and Llangorse Lake.[[cite:lp-trefeca-cy,k7-trefeca-wiki]] The Family took as its pattern Count von Zinzendorf’s community at Herrnhut.[[cite:k7-trefeca-wiki]] Some of its members worked the land, and others followed crafts such as basket-making, leatherwork, turning, bookbinding, printing and spinning. All of them met three times a day to worship together.[[cite:pv-harris-cy]]",
     "## Captain Harris",
     "When a French invasion was feared, Harris formed a company of soldiers from the Family, with himself as their captain.[[cite:pv-harris-dwb]] In the Seven Years’ War he served as a captain in the Breconshire Militia.[[cite:pv-harris-wiki]] He was also one of the founders of the agricultural society of Brecknockshire, the first of its kind in Wales.[[cite:pv-harris-dwb]]",
     "## A house in the Gothic style",
@@ -360,7 +360,7 @@ ADD["The family at Trefeca"] = dict(en=[
     "On 18 May 1744 Harris had married Anne, daughter of John Williams of Ysgrîn in Radnorshire, and she often shared in his mission and travelled with him.[[cite:pv-harris-dwb,pv-harris-wiki]] Harris died in 1773 and lies by the altar of Talgarth church.[[cite:pv-harris-cy]] The poet Cynan wrote a play about him, Hywel Harris, in 1931.[[cite:pv-harris-cy]] Today the Howell Harris Museum at Coleg Trefeca tells the story of his life and of the Family he gathered, and it can be visited by appointment.[[cite:k7-trefeca-wiki]]",
 ], cy=[
     "## Addoli dair gwaith y dydd",
-    "Mae Trefeca rhwng Talgarth a Llyn Syfaddan, a chymerodd y Teulu yn batrwm gymuned y Cownt von Zinzendorf yn Herrnhut.[[cite:k7-trefeca-wiki]] Gweithiai rhai o’r aelodau ar y tir, a dilynai eraill grefftau fel gwneud basgedi, gwaith lledr, turnio, rhwymo llyfrau, argraffu a nyddu. Cyfarfyddai pawb dair gwaith y dydd i addoli gyda’i gilydd.[[cite:pv-harris-cy]]",
+    "Mae Trefeca, a sillefir weithiau Trefecca, ger glan ddwyreiniol afon Llynfi, rhwng Talgarth a Llyn Syfaddan.[[cite:lp-trefeca-cy,k7-trefeca-wiki]] Cymerodd y Teulu yn batrwm gymuned y Cownt von Zinzendorf yn Herrnhut.[[cite:k7-trefeca-wiki]] Gweithiai rhai o’r aelodau ar y tir, a dilynai eraill grefftau fel gwneud basgedi, gwaith lledr, turnio, rhwymo llyfrau, argraffu a nyddu. Cyfarfyddai pawb dair gwaith y dydd i addoli gyda’i gilydd.[[cite:pv-harris-cy]]",
     "## Capten Harris",
     "Pan ofnid ymosodiad o Ffrainc, ffurfiodd Harris gwmni o filwyr o blith y Teulu, gydag ef ei hun yn gapten arnynt.[[cite:pv-harris-dwb]] Yn y Rhyfel Saith Mlynedd bu’n gapten ym Milisia sir Frycheiniog.[[cite:pv-harris-wiki]] Roedd hefyd yn un o sylfaenwyr cymdeithas amaethyddol sir Frycheiniog, y gyntaf o’i bath yng Nghymru.[[cite:pv-harris-dwb]]",
     "## Tŷ yn yr arddull Gothig",
