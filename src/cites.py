@@ -1032,6 +1032,8 @@ from silver import CITES as _SILVER  # noqa: E402  (Silver in the hills, src/sil
 S.update(_SILVER)
 from copper import CITES as _COPPER  # noqa: E402  (The Copper Kingdom, src/copper.py)
 S.update(_COPPER)
+from copperopolis import CITES as _COPPEROPOLIS  # noqa: E402  (Copperopolis, src/copperopolis.py)
+S.update(_COPPEROPOLIS)
 from ages12 import CITES as _AGES12  # noqa: E402  (the places of the Age of Revival, src/ages12.py)
 S.update(_AGES12)
 from courts import CITES as _COURTS  # noqa: E402  (the courts in 3D, src/courts.py)
@@ -1081,7 +1083,7 @@ def is_wikipedia(s):
     return "wikipedia.org" in blob or "wikipedia" in str(s.get("short")).lower() or "wicipedia" in blob
 
 
-WIKIPEDIA = sorted(k for k, s in S.items() if is_wikipedia(s))
+WIKIPEDIA = sorted(k for k, s in S.items() if is_wikipedia(s))  # at import; modules such as places3 add more later (build.py counts again)
 
 
 

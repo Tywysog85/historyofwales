@@ -98,6 +98,8 @@ import silver as SV  # noqa: E402  (Silver in the hills: its reading list)
 REF.REFS.update(SV.REFS)
 import copper as CU  # noqa: E402  (The Copper Kingdom: its reading list)
 REF.REFS.update(CU.REFS)
+import copperopolis as CPO  # noqa: E402  (Copperopolis: its reading list)
+REF.REFS.update(CPO.REFS)
 import oldbooks as OB  # noqa: E402  (the old books of Wales: a page for every book, book-<id>.html)
 REF2.PAGES.update(OB.REFS)
 import welshtexts as WT  # noqa: E402  (the old Welsh texts: texts.html and a page for every text that had none, text-<id>.html)
@@ -1867,7 +1869,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead"]),
-    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
+    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "epynt", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-not", "welsh-revival", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside"]),
@@ -2222,6 +2224,7 @@ def story_page(x, i):
     meta = f'<p class="byline"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span><a href="era-{x["era"]}.html">{bi(era["en"], era["cy"])}</a><button type="button" class="copy" data-copy="story-{x["id"]}.html">{bi("Copy link", "Copïo’r ddolen")}</button></p>'
     main = (hero(x["era"], f'<a href="index.html">{SITE}</a> / <a href="stories.html">{bi("Long reads", "Erthyglau")}</a>', "book", "Long read", "Erthygl", x["en"], x["cy"], x["sumEn"], x["sumCy"], art=x["art"])
             + f'<section class="article"><div class="wrap narrow">{meta}{LSN.player(x, e)}{story_toc(x, ids)}{story_body(x, ids)}' + (f'<p><a class="btn solid" href="firsts.html">★ {bi("Every Welsh world first, with the people behind them", "Pob un o’r pethau a wnaeth Cymru gyntaf, a’r bobl y tu ôl iddynt")} →</a></p>' if x["id"] == "firsts" else "")
+              + (f'<p class="l-links">{LIB.read_btn("story-" + x["id"] + ".html")}</p>' if LIB.read_btn("story-" + x["id"] + ".html") else "")
               + story_more_links(x)
               + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + '</div></section>'
             + after + (section(f'<div class="mb-figs">{"".join(lit_fig(f) for f in x["figs"])}</div>', "Pictures", "Lluniau") if isinstance(x.get("figs"), list) and x["figs"] else "")
@@ -2742,6 +2745,7 @@ def book_page(i):
                 + (bi("See every page online", "Gweld pob tudalen ar-lein") if hub[4] == "pages" else bi("The library’s record of it", "Cofnod y llyfrgell ohono"))
                 + ' ↗</a> ' + btns)
     btns += f' <a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a>' if b["id"] in OB.MSS.HUB else ""
+    btns = LIB.read_btn(f'book-{b["id"]}.html') + btns   # the book printed in full (src/library.py)
     _wp = next((g for g in WT.POEMS if g["book"] == f'book-{b["id"]}'), None)
     if _wp:  # every poem in this book, named one by one (src/welshtexts_poems.py)
         btns = f'<a class="btn solid" href="texts.html#poems-{_wp["id"]}">{bi("Every poem in this book", "Pob cerdd yn y llyfr hwn")} →</a> ' + btns
@@ -5877,12 +5881,13 @@ def no_new_wikipedia():
     the live site always builds: replace it with a proper source before publishing)."""
     p = os.path.join(ROOT, "tools", "wikipedia_left.txt")
     left = {ln.strip() for ln in open(p, encoding="utf-8") if ln.strip() and not ln.startswith("#")} if os.path.exists(p) else set()
-    new = [k for k in CITE.WIKIPEDIA if k not in left]
+    wiki = sorted(k for k, s in CITE.S.items() if CITE.is_wikipedia(s))  # now, after every module has added its sources
+    new = [k for k in wiki if k not in left]
     if new:
         print(f"WARNING: {len(new)} new source(s) point at Wikipedia, which this site never cites: {', '.join(new[:20])}. "
               "Use a proper source instead (EDITORIAL.md \"No Wikipedia\").")
-    if CITE.WIKIPEDIA:
-        print(f"Wikipedia: {len(CITE.WIKIPEDIA)} old source chips still to replace (tools/wikipedia_left.txt).")
+    if wiki:
+        print(f"Wikipedia: {len(wiki)} old source chips still to replace (tools/wikipedia_left.txt).")
 
 
 def main():
@@ -6088,7 +6093,10 @@ def main():
     fresh = AD.save()
     if fresh:
         print(f"New on the site, stamped in src/added.json (commit it): {', '.join(fresh[:12])}{' …' if len(fresh) > 12 else ''}")
-    PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
+    if os.environ.get("FETCHING_PHOTOS") == "1" and PX.MISSING:  # fetch-photos.yml: the new page's picture is what it is fetching
+        print("Pages still waiting for their picture (fetching now): " + ", ".join(sorted(set(PX.MISSING))))
+    else:
+        PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     print(f"Built {len(pages)} pages -> {out}")
 
 

@@ -38,6 +38,22 @@ BOOKS = [
               "Y testun Cymraeg fel yr argraffwyd ef gan yr Arglwyddes Charlotte Guest yn The Mabinogion, from the Llyfr Coch o Hergest and other ancient Welsh manuscripts (Llundain a Llanymddyfri, 1838–1849), wedi’i gopïo o Lyfr Coch Hergest (Coleg Iesu, Rhydychen, llsgr. 111) gan John Jones (Tegid)"),
              ("English", "Lady Charlotte Guest’s translation, The Mabinogion (1838–1849; revised one-volume edition, London: Bernard Quaritch, 1877)",
               "Cyfieithiad yr Arglwyddes Charlotte Guest, The Mabinogion (1838–1849; argraffiad diwygiedig mewn un gyfrol, Llundain: Bernard Quaritch, 1877)")]),
+    dict(id="brut-tywysogion", en="Brut y Tywysogion", cy="Brut y Tywysogion", era="medieval", date="681–1282", dateCy="681–1282",
+         about="book-brut-tywysogion.html", pic="book-brut-tywysogion.html", also=["story-bruts.html"],
+         partEn="the chronicle of these years", partCy="cronicl y blynyddoedd hyn",
+         translator="John Williams ab Ithel", translatorCy="John Williams ab Ithel",
+         sumEn="The Chronicle of the Princes in full, year by year from the death of Cadwaladr in 681 to the fall of Llywelyn ap Gruffudd in 1282: the Welsh of the Red Book of Hergest beside John Williams ab Ithel’s English of 1860.",
+         sumCy="Cronicl y Tywysogion yn llawn, flwyddyn wrth flwyddyn o farw Cadwaladr yn 681 hyd gwymp Llywelyn ap Gruffudd yn 1282: Cymraeg Llyfr Coch Hergest wrth ochr Saesneg John Williams ab Ithel o 1860.",
+         introEn=["This is the history of Wales as the Welsh themselves wrote it, every year of it, from the death of Cadwaladr the Blessed, the last king of the Britons to wear the crown of the Island, to the death of Llywelyn ap Gruffudd, Prince of Wales, in 1282. It was kept in Latin by the monks of Wales, above all at Strata Florida, and turned into Welsh about 1300. The Latin is lost; the Welsh survives, and it is some of the finest prose in the language.",
+                  "The Welsh here is the text of the Red Book of Hergest, written down about 1400, as John Williams ab Ithel printed it for the Rolls Series in 1860, the first time the chronicle was printed whole with an English translation. Where the Red Book left words out, ab Ithel added them from other manuscripts, and printed them in square brackets. The English is his own translation, made, as he wrote, “as literal as possible”, so that a reader can follow the Welsh line by line.",
+                  "I have divided the chronicle into eight parts, by the great reigns and risings. Each opens on a page of its own, with the Welsh and the English side by side, and each year marked in both. On a phone, the buttons at the top of each part switch between the two."],
+         introCy=["Dyma hanes Cymru fel yr ysgrifennodd y Cymry eu hunain ef, pob blwyddyn ohono, o farw Cadwaladr Fendigaid, brenin olaf y Brythoniaid i wisgo coron yr Ynys, hyd farw Llywelyn ap Gruffudd, Tywysog Cymru, yn 1282. Fe’i cadwyd yn Lladin gan fynachod Cymru, yn anad unman yn Ystrad Fflur, a’i droi i’r Gymraeg tua 1300. Collwyd y Lladin; erys y Gymraeg, ac mae ymhlith y rhyddiaith orau yn yr iaith.",
+                  "Testun Llyfr Coch Hergest, a ysgrifennwyd tua 1400, yw’r Gymraeg yma, fel yr argraffodd John Williams ab Ithel ef yng nghyfres y Rolls yn 1860, y tro cyntaf i’r cronicl gael ei argraffu’n gyfan gyda chyfieithiad Saesneg. Lle gadawodd y Llyfr Coch eiriau allan, ychwanegodd ab Ithel hwy o lawysgrifau eraill, a’u hargraffu rhwng bachau sgwâr. Ei gyfieithiad ef ei hun yw’r Saesneg, a wnaed, fel yr ysgrifennodd, “mor llythrennol ag sydd modd”, fel y gall darllenydd ddilyn y Gymraeg linell wrth linell.",
+                  "Rhennais y cronicl yn wyth rhan, yn ôl y teyrnasiadau a’r gwrthryfeloedd mawr. Mae pob un yn agor ar dudalen ei hun, gyda’r Gymraeg a’r Saesneg ochr yn ochr, a phob blwyddyn wedi’i nodi yn y ddwy. Ar ffôn, mae’r botymau ar frig pob rhan yn newid rhwng y ddwy."],
+         ed=[("Welsh", "The Welsh text of the Red Book of Hergest (Jesus College, Oxford, MS 111), with words from other manuscripts in square brackets, as printed by John Williams ab Ithel in Brut y Tywysogion; or, The Chronicle of the Princes (Rolls Series, London: Longman, Green, Longman, and Roberts, 1860)",
+              "Testun Cymraeg Llyfr Coch Hergest (Coleg Iesu, Rhydychen, llsgr. 111), gyda geiriau o lawysgrifau eraill rhwng bachau sgwâr, fel yr argraffwyd ef gan John Williams ab Ithel yn Brut y Tywysogion; or, The Chronicle of the Princes (Cyfres y Rolls, Llundain: Longman, Green, Longman, and Roberts, 1860)"),
+             ("English", "John Williams ab Ithel’s translation, in the same volume (1860)",
+              "Cyfieithiad John Williams ab Ithel, yn yr un gyfrol (1860)")]),
 ]
 BY_ID = {b["id"]: b for b in BOOKS}
 
@@ -72,6 +88,18 @@ for _b in BOOKS:
         if _c.get("about"):
             FOR_PAGE.setdefault(_c["about"], (_b, _c))
     FOR_PAGE.setdefault(_b["about"], (_b, None))
+    for _p in _b.get("also", []):
+        FOR_PAGE.setdefault(_p, (_b, None))
+
+
+def read_btn(page):
+    """The solid "Read it in full" button for a page of the site that tells of a book in the library ("" if none)."""
+    hit = FOR_PAGE.get(page)
+    if not hit or page.startswith("mabinogi"):
+        return ""
+    b, c = hit
+    href = ch_href(b, c) if c else f'library-{b["id"]}.html'
+    return (f'<a class="btn solid" href="{href}">{bi("Read " + b["en"] + " in full, the Welsh beside the English", "Darllen " + b["cy"] + " yn llawn, y Gymraeg wrth ochr y Saesneg")} →</a> ')
 
 
 CSS = """
@@ -163,9 +191,9 @@ def hub_page():
                   f'<p class="meta">{bi(b["date"], b["dateCy"])} · {bi(f"{n} parts", f"{n} rhan")} · {bi(f"{w:,} words", f"{w:,} o eiriau")}</p>'
                   f'<p>{bi(b["sumEn"], b["sumCy"])}</p></span></a>')
     intro_en = ["Here the old books of Wales are printed in full: not a summary, not a few lines, but every word, the old Welsh beside the old English translation. They come from editions printed long ago, by the scholars of the nineteenth and early twentieth centuries who first set the manuscripts in type, so they are free for everyone to read.",
-                "More books are being added: the chronicles of the princes, the laws of Hywel Dda, the physicians of Myddfai, the life of Gruffudd ap Cynan, the Book of Llandaf and the lives of the saints. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
+                "More books are being added: Brut y Brenhinedd, the chronicle of the kings, the laws of Hywel Dda, the physicians of Myddfai, the life of Gruffudd ap Cynan, the Book of Llandaf and the lives of the saints. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
     intro_cy = ["Yma argreffir hen lyfrau Cymru yn llawn: nid crynodeb, nid ychydig linellau, ond pob gair, yr hen Gymraeg wrth ochr yr hen gyfieithiad Saesneg. Daw’r testunau o argraffiadau a gyhoeddwyd amser maith yn ôl, gan ysgolheigion y bedwaredd ganrif ar bymtheg a dechrau’r ugeinfed a osododd y llawysgrifau mewn teip gyntaf, felly maent yn rhydd i bawb eu darllen.",
-                "Mae rhagor o lyfrau ar y ffordd: croniclau’r tywysogion, cyfreithiau Hywel Dda, meddygon Myddfai, buchedd Gruffudd ap Cynan, Llyfr Llandaf a bucheddau’r saint. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
+                "Mae rhagor o lyfrau ar y ffordd: Brut y Brenhinedd, cronicl y brenhinoedd, cyfreithiau Hywel Dda, meddygon Myddfai, buchedd Gruffudd ap Cynan, Llyfr Llandaf a bucheddau’r saint. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
     main = (hero("medieval", f'<a href="index.html">{g["SITE"]}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 1050–1600", "tua 1050–1600",
                  "The library: the old books in full", "Y llyfrgell: yr hen lyfrau yn llawn",
                  "The old Welsh books printed whole, the Welsh of the manuscripts beside the old English translations.",
