@@ -1,0 +1,362 @@
+=== SOURCE: https://datamap.gov.wales/layers/geonode:welsh_language_change_2021
+TITLE: Welsh Language Change in the percentage of people aged three years or older able to speak Welsh by LSOA 2011 to 2021 | DataMapWales
+﻿
+Welsh Language Change in the percentage of people aged three years or older able to speak Welsh by LSOA 2011 to 2021 | DataMapWales
+×
+You are using an outdated browser that is not supported by GeoNode.
+Please use a modern browser like Mozilla Firefox, Google Chrome or Safari.
+Welsh Language Change in the percentage of people aged three years or older able to speak Welsh by LSOA 2011 to 2021
+Office of National Statistics
+Welsh Language - Census 2011 and Census 2021
+Change in the number of people aged three or older reported being able to speak Welsh by LSOA between data extracted from the 2011 Census and the 2021 census.
+Based on LSOAs that remained unchanged or split between 2011 and 2021 only. Changes could not be calculated for LSOAs that were merged between 2011 and 2021. These areas are coloured grey on the map.
+Contains National Statistics data © Crown copyright and database right 2022
+Use this data in another application
+Please refer to the
+licence to understand the conditions of using this data.
+OWS endpoints
+Copy WMS endpoint link
+Copy WFS endpoint link
+Find out how to use OWS (WMS and WFS) endpoints
+Maps using this data (1)
+Welsh Language Statistics
+Welsh language statistics by LSOA from the 2011 and 2021 Census. Contains National Statistics data © Crown copyright and database …
+Groups using this data (0)
+No groups are using this data.
+Attributes (9)
+Attribute name
+Label
+Description
+fid
+lsoacode
+LSOA Code 2021
+lsoaname
+LSOA Name 2021
+spw2011
+Number of Welsh Speakers in 2011
+pspw2011
+Percentage of Welsh Speakers 2011
+spw2021
+Number of Welsh Speakers in 2021
+pspw2021
+Percentage of Welsh Speakers 2021
+pchange
+Change in percentage of Welsh Speakers
+changenote
+Change in number of Welsh Speakers % band
+Display in map viewer
+Or display data on an existing map
+Type:
+Spatial data
+Category:
+Society
+Characteristics of society and cultures. Examples: settlements, anthropology, archaeology, education, traditional beliefs, manners and customs, demographic data, recreational areas and activities, social impact assessments, crime and justice, census information
+Find more data in this category
+Publication date:
+06 December 2022
+Licence:
+Open Government Licence for Public Sector Information (OGL)
+Read more about this licence
+Copyright:
+None
+Keywords:
+Census ,
+Cymraeg ,
+Welsh ,
+Welsh language
+Point of contact:
+data@gov.wales
+Language
+English
+Spatial Representation Type
+Vector data is used to represent geographic data
+Read full metadata
+×
+Download Metadata
+Full metadata
+Text format
+HTML format
+Standard Metadata - XML format
+Atom
+DIF
+Dublin Core
+ebRIM
+FGDC
+ISO
+ISO with XSL
+Attribute Information
+ISO Feature
+Catalogue
+Close
+×
+Message box
+...
+OK
+
+=== SOURCE: https://www.bbc.co.uk/ahistoryoftheworld/objects/mLpYbeiaRfi6TI5vusaOMw
+TITLE: BBC - A History of the World - Object : Felinfoel Brewery beer can
+BBC - A History of the World - Object : Felinfoel Brewery beer can
+British Broadcasting Corporation Home
+Accessibility links
+Skip to content
+Skip to bbc.co.uk navigation
+Skip to bbc.co.uk search
+Accessibility Help
+This page has been archived and is no longer updated.
+Find out more about page archiving.
+Home
+Explore
+Programmes
+Topics
+About
+Felinfoel Brewery beer can
+The British Museum
+-->
+Contributed by National Waterfront Museum Wales
+Starting in 1931, Felinfoel brewery started producing the first beer cans outside the USA
+Hide image caption
+Show image caption
+Todays 'beer cans' are descended from these small, early cans. In 1931, the small brewery at Felinfoel was the first brewery outside the USA to commerically can beer. Prior to this time, beer was only available in barrels or in glass bottles. From this time, lightweight tin cans could be used. Felinfoel Brewery was a major supplier to British armed forces abroad in the Second World War - cans saved a great deal of space and weight for wartime exports compared to glass bottles, and did not have to be returned for refilling. These early cans did not have a 'pull tab', instead they had a 'crown cork' (beer bottle top). All modern UK canned beer is descended from these small, early cans which helped change the drinking and beer-buying habits of the British public. From the 18th century until the early 20th century Wales dominated world tinplate production, peaking in the early 1890s when 80% of world's tinplate was produced in south Wales.
+Todays 'beer cans' are descended from these small, early cans.
+Comments are closed for this object
+Share this link:
+Delicious
+Digg
+Reddit
+Facebook
+StumbleUpon
+What's this?
+Most of the content on A History of the World is created by the contributors, who are the museums and members of the public. The views expressed are theirs and unless specifically stated are not those of the BBC or the British Museum. The BBC is not responsible for the content of any external sites referenced. In the event that you consider anything on this page to be in breach of the site’s House Rules please Flag This Object.
+About this object
+Back to object
+Click a button to explore other objects in the timeline
+Location
+UK
+Wales
+Culture
+The Modern World
+Period
+1925 - 1950
+1935 - 1940
+Theme
+Trade
+Work
+Food
+Size
+Small
+Material
+Metal
+View more objects from people in South West Wales .
+Find out more
+Visit the National Waterfront Museum
+A History of The World links
+AHOTW - 100 British Museum objects
+BBC Schools - Lesson Plans
+BBC Archive - Chronicle
+BBC History
+Culture 24 - Listings, Resources, Reviews
+Podcast
+A History of the World in 100 Objects
+Highlights from the collection
+Joel Garner’s Cricketing Boot
+Westland Lynx helicopter
+Model made by a German Prisoner-of-War
+View List of Objects
+Contact A History of the World
+Help
+BBC iD
+BBC iD
+Settings
+Sign out
+BBC navigation
+News
+Sport
+Weather
+iPlayer
+TV
+Radio
+More…
+CBBC
+CBeebies
+Comedy
+Food
+History
+Learning
+Music
+Science
+Nature
+Local
+Northern Ireland
+Scotland
+Wales
+Full A-Z of BBC sites
+You're using the Internet Explorer 6 browser to view the BBC website. Our site will work much better if you change to a more modern browser. It's free, quick and easy. Find out more about upgrading your browser here…
+BBC links
+Mobile site
+Terms of Use
+About the BBC
+Privacy
+Accessibility Help
+Cookies
+Contact the BBC
+Parental Guidance
+BBC © 2014 The BBC is not responsible for the content of external sites. Read more.
+This page is best viewed in an up-to-date web browser with style sheets (CSS) enabled. While you will be able to view the content of this page in your current browser, you will not be able to get the full visual experience. Please consider upgrading your browser software or enabling style sheets (CSS) if you are able to do so.
+
+=== SOURCE: https://www.llanelli-history.i12.com/churches_baptist%20adulam.htm FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.felinfoel-brewery.co.uk/ FAILED <urlopen error [Errno -3] Temporary failure in name resolution>
+
+=== SOURCE: https://llanellich.org.uk/files/125-felinfoel-brewery
+TITLE: Felinfoel Brewery
+Felinfoel Brewery
+Details
+Written by: Lyn John
+Published: 07 August 2011
+Last Updated: 24 April 2020
+Hits: 18080
+Buildings
+The First Brewery in Great Britain to Commercially Can Beer
+I n the 1930s the town of Llanelli was known as 'Tinopolis' because of its reputation for the manufacture and international trading of tinplate. Tinplate was extensively used in the preservation and canning of food.
+Llanelli also had two breweries of note: Buckley's and Felinfoel, so it was no surprise when the Llanelly & County Guardian of 17th October, 1935 reported that the directors of Buckley's Brewery were to investigate the canning of beer.
+Their managing director said, "its general adoption would be really a wonderful thing for the future prosperity of the Welsh tinplate industry".
+It would appear that both of the town's breweries moved together: the Western Mail of Friday, 25th October reported that both breweries, Felinfoel and Buckley's, were to adopt what they called the "American method" of canning beer, so called because it had already been adopted in the USA. One month later the Llanelly & County Guardian of 5th December carried the story that Felinfoel Brewery was the first to produce canned beer but, to make the point that they too had canned beer on that day, Buckley's Brewery placed an advertisement in the same newspaper:
+"The canning of beer was accomplished at Buckley's Brewery bottling stores on the 3rd December, and samples may be seen at the Brewery and at displays in the Town...."
+concluding......
+"until however the directors are satisfied that canned beer has the same estimable qualities as their bottled product, the process will be in the nature of an experiment, and for the time being the canning process will be conducted experimentally with persistence and caution".
+The Llanelly Star of 7th December 1935 reported the same event ......
+"Llanelly on Tuesday gave this country its first canned beer. Both Felinfoel Brewery Co. Ltd. and Buckley's Brewery Ltd. commenced producing canned beer on Tuesday. It is appropriate that this new development, which may have a revolutionary effect on the brewing industry and may provide an extensive new market for the tinplate trade, should have taken place in the centre of tinplate manufacture. Beer canning has been in the news this past couple of months, and it was known that both the local breweries were interesting themselves in the question largely on account of the assistance they might give to the tinplate industry. Many advantages are claimed for the can as compared with the bottle particularly for export purposes and long-distance transport."
+In effect, both breweries were still experimenting with this new process of canning, but on 18th January, 1936 the Llanelly Star headlined the news with 'Canned Beer on Sale Soon'. Wholesale distribution was postponed until the completion of final research to perfect the internal lacquer, and on 20th February, 1936 the Llanelly & County Guardian reported on the address given to the Rotary Club by Mr. Sydney John, director and chief brewer of Felinfoel Brewery:
+"We are striving to find the can to hold the perfect beer. The Americans have not made their can to suit the beer, but made their beer to suit the can. Their beer is being pasteurised and the result is that the natural ingredients are being destroyed. That is not and will not be the case with our beer. The difficulties of the London Metal Box Co. have been to find a lining to preserve its best state. After considerable research work, they have succeeded in doing so - the Americans have not. The success of canned beer depends really upon the lining of the tin container, and our ambition is to produce the natural beer for the container."
+"An Easy First"
+Commercial success in the canning of beer finally reached the Felinfoel Brewery on Thursday, 19th March, 1936 when the Llanelly & County Guardian announced the following news ....
+"BEER CANNING EXPERIMENT. METHOD WITHIN THE REALM OF PRACTICAL BUSINESS
+Following upon successful experiments carried out the by the Felinfoel Brewery Co. Ltd., Llanelly, the "Guardian" understands that beer-canning comes into the realm of practical business from today when beer in cans will be produced for sale at this brewery .... "
+Now said to be the oldest brewery in Wales, Felinfoel Brewery continues its long tradition of producing the finest of Welsh ales!
+LCH0094
+Article produced with the kind co-operation of Felinfoel Brewery
+
+=== SOURCE: https://www.ukcensusdata.com/felinfoel-w05000472#sthash.jsbGD3Ij.dpbs FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.geograph.org.uk/search.php?i=2843208 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.llanelli-rural.gov.uk/your-council/members/
+TITLE: Members - Llanelli Rural Council : Llanelli Rural Council
+Bynea Ward
+Deryk Cundy
+Simon Michael Trehearne Ford
+Trinna Michelle Donoghue
+Dafen Ward
+Andrew John Rogers
+Karl Morgan
+Robert Edward Evans
+Susan Nancy Lewis
+Felinfoel Ward
+Eve Evans
+Nysia Evans
+Glyn Ward
+Alexander Evans
+Owen Williams
+Hengoed Ward
+Jason Lovell
+Jennifer Susan Phillips
+Martin Vaughan Davies
+William Edward Skinner
+Pemberton Ward
+Andrew Stephens
+Jason Peter Hart
+Samantha Kate Nurse
+Sharen Davies
+Swiss Valley Ward
+Anthony Giles Morgan
+Stephen Royston Bowen
+
+=== SOURCE: https://www.ons.gov.uk/datasets/TS032/editions/2021/versions/1
+TITLE: Welsh language skills (detailed) - Office for National Statistics
+!
+Important information:
+There is a new version of this dataset. View the latest version .
+Welsh language skills (detailed)
+Dataset ID:
+TS032
+Released:
+06 December 2022
+Last updated:
+06 December 2022
+—
+See version history
+Summary
+This dataset provides Census 2021 estimates that classify usual residents in Wales by their overall Welsh language skills. The estimates are as at Census Day, 21 March 2021.
+Variable and dataset information
+Area type
+Census 2021 statistics are published for a number of different geographies. These can be large, for example the whole of England, or small, for example an output area (OA), the lowest level of geography for which statistics are produced.
+For higher levels of geography, more detailed statistics can be produced. When a lower level of geography is used, such as output areas (which have a minimum of 100 persons), the statistics produced have less detail. This is to protect the confidentiality of people and ensure that individuals or their characteristics cannot be identified.
+Lower Tier Local Authorities
+Lower tier local authorities provide a range of local services. In England there are 309 lower tier local authorities. These are made up of non-metropolitan districts (181), unitary authorities (59), metropolitan districts (36) and London boroughs (33, including City of London). In Wales there are 22 local authorities made up of 22 unitary authorities. Of these local authority types, only non-metropolitan districts are not additionally classified as upper tier local authorities.
+Coverage
+Census 2021 statistics are published for the whole of England and Wales. However, you can choose to filter areas by:
+country - for example, Wales
+region - for example, London
+local authority - for example, Cornwall
+health area – for example, Clinical Commissioning Group
+statistical area - for example, MSOA or LSOA
+Welsh language skills
+Whether a person has Welsh language skills. If they do, can they do any of the following:
+* understand spoken Welsh
+* speak Welsh
+* read Welsh
+* write Welsh
+* no skills in Welsh
+The census questionnaire only asked this question to people in Wales.
+In results that classify people by Welsh language skills, a person may appear in more than one category depending on which combination of skills they have.
+Back to contents
+Variables
+Back to contents
+Get the data
+Back to contents
+Contact us
+Back to contents
+Protecting personal data
+Sometimes we need to make changes to data if it is possible to identify individuals. This is known as statistical disclosure control.
+In Census 2021, we:
+swapped records (targeted record swapping), for example, if a household was likely to be identified in datasets because it has unusual characteristics, we swapped the record with a similar one from a nearby small area (very unusual households could be swapped with one in a nearby local authority)
+added small changes to some counts (cell key perturbation), for example, we might change a count of four to a three or a five – this might make small differences between tables depending on how the data are broken down when we applied perturbation
+Read more in Section 5 of our article Design for Census 2021 .
+Back to contents
+Version history
+Release date
+Reason for update
+28 March 2023
+Version superseded
+30 January 2023
+Version superseded
+06 December 2022
+Original release
+Back to contents
+Related content
+Welsh language: Census 2021 in Wales
+The ability of usual residents aged three years and over living in Wales to understand spoken Welsh, or to speak, read or write Welsh, Census 2021 data.
+Census 2021 dictionary
+Variables, definitions and classifications to help when using Census 2021 data.
+Back to contents
+Dataset link
+Bookmark or copy the link to return to this dataset
+ons.gov.uk/datasets/TS032/editions/2021/versions/1
+Copy link
+to clipboard
+Share this dataset
+Facebook this link will open in a new tab
+Twitter this link will open in a new tab
+LinkedIn this link will open in a new tab
+Email this link will open in a new tab
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.google.com/search?as_eq=wikipedia&q=%22Felinfoel%22
+https://www.google.com/search?tbm=nws&q=%22Felinfoel%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Felinfoel%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Felinfoel%22+-wikipedia
+https://scholar.google.com/scholar?q=%22Felinfoel%22
+https://www.llanellich.org.uk/projects/blue-plaques/158-adulam
+https://web.archive.org/web/20111002103017/http://www.llanelli-history.i12.com/churches_baptist%20adulam.htm
+https://web.archive.org/web/20060429132715/http://www.felinfoel-brewery.co.uk/
+https://streetmap.co.uk/grid/251900_202400_120

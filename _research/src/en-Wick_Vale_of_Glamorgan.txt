@@ -1,0 +1,24 @@
+=== SOURCE: https://lux.collections.yale.edu/view/place/e52ed2af-c452-4176-b10d-b56c6f02bd5f FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.glamorganwalks.com/Wickwalk9.htm FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.theramblers.plus.com/rblm/wick.htm FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)>
+
+=== SOURCE: https://www.wickchapel.org.uk/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.churchplansonline.org/show_full_image.asp?resource_id=06911.tif FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.wickmarcross.co.uk/Wick_Website/Welcome.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.geograph.org.uk/search.php?i=2755335 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.google.com/search?as_eq=wikipedia&q=%22Wick,+Vale+of+Glamorgan%22
+https://www.google.com/search?tbm=nws&q=%22Wick,+Vale+of+Glamorgan%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Wick,+Vale+of+Glamorgan%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Wick,+Vale+of+Glamorgan%22+-wikipedia
+https://scholar.google.com/scholar?q=%22Wick,+Vale+of+Glamorgan%22
+https://www.wickchurch.wales/general-8
+https://gazetteer.org.uk/place/Wick,_Glamorgan_49711
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11221
+https://streetmap.co.uk/grid/292300_172100_120
