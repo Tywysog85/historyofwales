@@ -1,0 +1,3 @@
+=== SOURCE: https://www.coflein.gov.uk/cy/safle/165274/manylion/ELISEG'S+PILLAR,+CROSS+AND+BURIAL+MOUND,+NEAR+LLANGOLLEN/ FAILED The read operation timed out
+
+=== SOURCE: https://www.whatdotheyknow.com/request/15714/response/38315/attach/html/2/SAMs%20by%20UA.xls.html FAILED HTTP Error 403: Forbidden
