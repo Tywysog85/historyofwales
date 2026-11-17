@@ -11,7 +11,8 @@ For each item it saves <out>/<key>.txt with:
     archives, universities, official reports, the old texts), the first few read as plain text and the rest listed.
 Wikipedia's own text is NOT saved: it is never a source here. Each shard (SHARD of SHARDS) takes every Nth item.
 """
-import html, json, os, re, sys, time, urllib.parse, urllib.request
+import html, json, os, re, subprocess, sys, threading, time, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 UA = "HistoryOfWalesSourceCheck/1.0 (https://historyofwales.cymru; checking sources for page text)"
@@ -35,12 +36,19 @@ BEST = ["biography.wales", "bywgraffiadur.cymru", "coflein.gov.uk", "rcahmw.gov.
         "theguardian.com", "independent.co.uk", "walesonline.co.uk", "nation.cymru", "dailypost.co.uk"]
 
 
-def get(url, raw=False, tries=3):
+BAD = {}  # host -> failures in this job (a host that keeps failing is skipped)
+LOCK = threading.Lock()
+
+
+def get(url, raw=False, tries=1, timeout=15):
+    host = urllib.parse.urlsplit(url).netloc
+    if BAD.get(host, 0) >= 3 and "wikipedia.org" not in host:
+        raise RuntimeError(f"skipped: {host} keeps failing")
     last = None
     for t in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,*/*"})
-            with urllib.request.urlopen(req, timeout=30) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 d = r.read(3_000_000)
                 ct = r.headers.get("Content-Type", "")
                 return d if raw else (d.decode("utf-8", "replace"), ct, r.geturl())
@@ -51,7 +59,9 @@ def get(url, raw=False, tries=3):
             time.sleep(2 + t * 4)
         except Exception as err:  # noqa: BLE001
             last = err
-            time.sleep(2 + t * 3)
+            with LOCK:
+                BAD[host] = BAD.get(host, 0) + 1
+            time.sleep(1 + t * 3)
     raise last
 
 
@@ -82,7 +92,7 @@ def extlinks(article):
     out, cont = [], {}
     for _ in range(6):
         p = dict(action="query", prop="extlinks", titles=title, ellimit="max", redirects="1", format="json", formatversion="2", **cont)
-        s, _ct, _f = get(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(p))
+        s, _ct, _f = get(f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(p), tries=3, timeout=30)
         r = json.loads(s)
         for pg in r.get("query", {}).get("pages", []):
             out += [x.get("url") for x in pg.get("extlinks", []) if x.get("url")]
@@ -99,54 +109,76 @@ def rank(u):
     return len(BEST)
 
 
+def one(x, out, cfg):
+    nread, chars = cfg.get("read", 5), cfg.get("chars", 5000)
+    fn = os.path.join(out, x["key"] + ".txt")
+    if os.path.exists(fn) and not cfg.get("redo"):
+        return
+    parts, seen = [], set()
+    for u in x.get("urls", []):
+        seen.add(u)
+        try:
+            parts.append(f"=== SOURCE: {u}\n" + page_text(u, x.get("chars", 9000)))
+        except Exception as err:  # noqa: BLE001
+            parts.append(f"=== SOURCE: {u} FAILED {err}")
+    links = []
+    for a in x.get("wiki", []):
+        try:
+            links += extlinks(a)
+        except Exception as err:  # noqa: BLE001
+            parts.append(f"=== (could not list the links cited by {a}: {err})")
+    links = [u.replace("http://", "https://", 1) if u.startswith("http://") else u for u in links]
+    links = [u for u in dict.fromkeys(links) if u.startswith("https://") and not SKIP.search(u) and u not in seen]
+    links.sort(key=rank)
+    done = tried = 0
+    for u in links:
+        if done >= nread or tried >= nread + 5:
+            break
+        tried += 1
+        try:
+            t = page_text(u, chars)
+            if len(t) < 300:
+                continue
+            parts.append(f"=== SOURCE: {u}\n" + t)
+            done += 1
+        except Exception as err:  # noqa: BLE001
+            parts.append(f"=== SOURCE: {u} FAILED {err}")
+    rest = [u for u in links if not any(f"=== SOURCE: {u}" in p for p in parts)]
+    if rest:
+        parts.append("=== OTHER LINKS CITED (not read; ask for them in \"urls\" to read them)\n" + "\n".join(rest[:60]))
+    with open(fn, "w", encoding="utf-8") as fh:
+        fh.write("\n\n".join(parts) + "\n")
+    print(x["key"], len(parts), sum(len(p) for p in parts), flush=True)
+
+
+def save(msg):
+    """Commit and push what is done so far (only when run on GitHub with COMMIT=1)."""
+    if os.environ.get("COMMIT") != "1":
+        return
+    with LOCK:
+        subprocess.run(["git", "add", "-f", "_research"], cwd=ROOT)
+        if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode == 0:
+            return
+        subprocess.run(["git", "commit", "-q", "-m", msg], cwd=ROOT)
+        br = os.environ.get("GITHUB_REF_NAME", "")
+        for i in range(8):
+            if subprocess.run(["git", "pull", "-q", "--rebase", "--autostash", "origin", br], cwd=ROOT).returncode == 0 and \
+               subprocess.run(["git", "push", "-q"], cwd=ROOT).returncode == 0:
+                return
+            time.sleep(5 + i * 5)
+
+
 def main():
     cfg = json.load(open(os.path.join(ROOT, "tools", "source_research_in.json"), encoding="utf-8"))
     shard, shards = int(os.environ.get("SHARD", "0")), int(os.environ.get("SHARDS", "1"))
     out = os.path.join(ROOT, cfg["out"])
     os.makedirs(out, exist_ok=True)
-    nread, chars = cfg.get("read", 5), cfg.get("chars", 5000)
-    for i, x in enumerate(cfg["items"]):
-        if i % shards != shard:
-            continue
-        fn = os.path.join(out, x["key"] + ".txt")
-        if os.path.exists(fn) and not cfg.get("redo"):
-            continue
-        parts, seen = [], set()
-        for u in x.get("urls", []):
-            seen.add(u)
-            try:
-                parts.append(f"=== SOURCE: {u}\n" + page_text(u, x.get("chars", 9000)))
-            except Exception as err:  # noqa: BLE001
-                parts.append(f"=== SOURCE: {u} FAILED {err}")
-            time.sleep(0.3)
-        links = []
-        for a in x.get("wiki", []):
-            try:
-                links += extlinks(a)
-            except Exception as err:  # noqa: BLE001
-                parts.append(f"=== (could not list the links cited by {a}: {err})")
-        links = [u.replace("http://", "https://", 1) if u.startswith("http://") else u for u in links]
-        links = [u for u in dict.fromkeys(links) if u.startswith("https://") and not SKIP.search(u) and u not in seen]
-        links.sort(key=rank)
-        done = 0
-        for u in links:
-            if done >= nread:
-                break
-            try:
-                t = page_text(u, chars)
-                if len(t) < 300:
-                    continue
-                parts.append(f"=== SOURCE: {u}\n" + t)
-                done += 1
-            except Exception as err:  # noqa: BLE001
-                parts.append(f"=== SOURCE: {u} FAILED {err}")
-            time.sleep(0.3)
-        rest = [u for u in links if not any(f"=== SOURCE: {u}" in p for p in parts)]
-        if rest:
-            parts.append("=== OTHER LINKS CITED (not read; ask for them in \"urls\" to read them)\n" + "\n".join(rest[:60]))
-        with open(fn, "w", encoding="utf-8") as fh:
-            fh.write("\n\n".join(parts) + "\n")
-        print(x["key"], len(parts), sum(len(p) for p in parts), flush=True)
+    mine = [x for i, x in enumerate(cfg["items"]) if i % shards == shard]
+    step = 30
+    for b in range(0, len(mine), step):
+        with ThreadPoolExecutor(max_workers=cfg.get("threads", 6)) as ex:
+            list(ex.map(lambda x: one(x, out, cfg), mine[b:b + step]))
+        save(f"Reading for the source swap, part {shard}, {min(b + step, len(mine))} of {len(mine)} (tools/source_research.py)")
 
 
 if __name__ == "__main__":
