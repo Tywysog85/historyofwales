@@ -186,3 +186,57 @@ LONG["The great copper smoke trial"] = dict(
     ],
     refs=[REES, DWB, ENCYC],
 )
+
+
+# ---------------------------------------------------------------- 1717: the first copper works at Swansea (added 17
+# November 2026 from Ifan's list of extras; sources: Coflein, Cadw's study of Hafod and the Lower Swansea Valley, Chris
+# Evans and Olivia Saunders on the copper ore trade and the Welsh process. The op-* chips are in src/copperopolis.py)
+LONG["The first copper works at Swansea"] = dict(
+    top="hafod",
+    figs={k: _CF[k] for k in ("hafod", "engine")},
+    en=[
+        "In 1717 John Lane of Bristol set up a copper works at Landore, on the River Tawe just above Swansea. It was called the Llangyfelach copperworks, after the parish it stood in, and it was the first of the Swansea copperworks. Within a hundred years the valley around it was smelting more copper than anywhere else on earth.[[cite:cx-llangyfelach,ref-copperopolis]]",
+        "|| Opened | 1717[[cite:cx-llangyfelach]]",
+        "|| Founder | John Lane of Bristol[[cite:cx-llangyfelach]]",
+        "|| Where | Landore, on the River Tawe[[cite:cx-llangyfelach]]",
+        "|| What followed | The Cambrian works, 1720; White Rock, 1737; Middle Bank and Upper Bank, 1755–57[[cite:op-cadw]]",
+        "## Why Swansea?",
+        "Wales already knew how to smelt copper. The story began in the Neath valley in 1584, when the first copper smelter in the region was built there.[[cite:op-cadw]] But the furnaces of the Welsh process burnt mineral coal rather than wood, and that was the key to everything.[[cite:op-commodities]]",
+        "Cornwall had the richest copper ore in Britain but no fuel to smelt it with. South-west Wales had coal seams that came right down to the coast.[[cite:op-commodities]] A furnace needed several tons of coal to smelt one ton of ore, so it made sense to bring the ore to the coal, by sea, rather than the coal to the ore.[[cite:op-worldcopper]]",
+        "## A works outside the town",
+        "The borough of Swansea did not allow copper smelting inside its bounds in the eighteenth century, so the works were built just beyond them, up the river.[[cite:op-cadw]] Landore, Glandŵr in Welsh, sat beside the Tawe, where ships could bring the ore upriver and coal lay close at hand.[[cite:op-cadw,cx-llangyfelach]]",
+        "!! hafod",
+        "## The Welsh process",
+        "The heart of every Swansea copperworks was the reverberatory furnace. Coal burnt in a fire grate at one end, and the flames and hot gases rolled across a separate hearth where the ore lay, so the fuel never touched the metal. Through the furnace door the furnacemen could watch every stage and work the charge.[[cite:op-worldcopper]]",
+        "The ore went from furnace to furnace in a long sequence of roasting, smelting and refining, ten operations in all, before the pure copper came out at the end. It was skilled, hot and heavy work, and the knowledge of it was handed on from furnaceman to furnaceman.[[cite:op-worldcopper]]",
+        "## The valley fills with works",
+        "Lane’s works was soon followed by others. The Cambrian works opened at the foot of Cwm Burlais in 1720, White Rock on the east bank of the Tawe in 1737, and the Middle Bank and Upper Bank works in 1755–57. The Landore works came in 1793, the Hafod of the Vivian family in 1808–09, and the Morfa works, first as a rolling mill in 1828, with smelting from 1835. By 1850 there were thirteen copperworks in the valley.[[cite:op-cadw]]",
+        "In the 1780s the ore of Mynydd Parys in Anglesey joined that of Cornwall, and from the 1830s ships brought ore to Swansea from Cuba, Chile and Australia, until the town’s furnaces made more than two-fifths of all the smelted copper in the world.[[cite:cx-greenfield-mills,op-commodities]]",
+        "!! engine",
+        "## What is there today",
+        "Nothing of Lane’s works survives above ground. Its site is now the road junction of Cwm Level Road and Neath Road, to the north of the Landore railway viaduct.[[cite:cx-llangyfelach]] To see what a Swansea copperworks was like, walk down the river to the engine houses and rolling mills of the Hafod-Morfa works, which still stand beside the Tawe.[[cite:op-swanuni]]",
+    ],
+    cy=[
+        "Yn 1717 sefydlodd John Lane o Fryste waith copr yng Nglandŵr, ar lan afon Tawe ychydig uwchben Abertawe. Fe’i galwyd yn waith copr Llangyfelach, ar ôl y plwyf y safai ynddo, a hwn oedd y cyntaf o weithfeydd copr Abertawe. Ymhen can mlynedd roedd y cwm o’i gwmpas yn toddi mwy o gopr nag unman arall ar y ddaear.[[cite:cx-llangyfelach,ref-copperopolis]]",
+        "|| Agorwyd | 1717[[cite:cx-llangyfelach]]",
+        "|| Ei sylfaenydd | John Lane o Fryste[[cite:cx-llangyfelach]]",
+        "|| Ble | Glandŵr, ar afon Tawe[[cite:cx-llangyfelach]]",
+        "|| Yr hyn a ddilynodd | Gwaith y Cambrian, 1720; White Rock, 1737; Middle Bank ac Upper Bank, 1755–57[[cite:op-cadw]]",
+        "## Pam Abertawe?",
+        "Roedd Cymru eisoes yn gwybod sut i doddi copr. Dechreuodd y stori yng nghwm Nedd yn 1584, pan godwyd toddfa gopr gyntaf yr ardal yno.[[cite:op-cadw]] Ond llosgai ffwrneisi’r broses Gymreig lo yn hytrach na choed, a dyna’r allwedd i’r cyfan.[[cite:op-commodities]]",
+        "Gan Gernyw yr oedd mwyn copr cyfoethocaf Prydain ond dim tanwydd i’w doddi. Roedd gan dde-orllewin Cymru wythiennau glo a ddeuai i lawr at yr arfordir.[[cite:op-commodities]] Roedd angen sawl tunnell o lo ar ffwrnais i doddi tunnell o fwyn, felly gwnâi synnwyr dod â’r mwyn at y glo, ar y môr, yn hytrach na’r glo at y mwyn.[[cite:op-worldcopper]]",
+        "## Gwaith y tu allan i’r dref",
+        "Ni chaniatâi bwrdeistref Abertawe doddi copr o fewn ei therfynau yn y ddeunawfed ganrif, felly codwyd y gweithfeydd ychydig y tu hwnt iddynt, i fyny’r afon.[[cite:op-cadw]] Safai Glandŵr wrth y Tawe, lle y gallai llongau ddod â’r mwyn i fyny’r afon a lle’r oedd glo wrth law.[[cite:op-cadw,cx-llangyfelach]]",
+        "!! hafod",
+        "## Y broses Gymreig",
+        "Calon pob gwaith copr yn Abertawe oedd y ffwrnais adlewyrchol. Llosgai glo mewn grât ar un pen, a rholiai’r fflamau a’r nwyon poeth ar draws aelwyd ar wahân lle gorweddai’r mwyn, fel na chyffyrddai’r tanwydd â’r metel byth. Drwy ddrws y ffwrnais gallai’r ffwrneiswyr wylio pob cam a gweithio’r llwyth.[[cite:op-worldcopper]]",
+        "Âi’r mwyn o ffwrnais i ffwrnais mewn cyfres hir o rostio, toddi a phuro, deg gweithred i gyd, cyn i’r copr pur ddod allan ar y diwedd. Gwaith medrus, poeth a thrwm ydoedd, a throsglwyddid y wybodaeth amdano o ffwrneisiwr i ffwrneisiwr.[[cite:op-worldcopper]]",
+        "## Y cwm yn llenwi â gweithfeydd",
+        "Dilynwyd gwaith Lane yn fuan gan eraill. Agorodd gwaith y Cambrian wrth droed Cwm Burlais yn 1720, White Rock ar lan ddwyreiniol y Tawe yn 1737, a gweithfeydd Middle Bank ac Upper Bank yn 1755–57. Daeth gwaith Glandŵr yn 1793, yr Hafod, eiddo teulu Vivian, yn 1808–09, a gwaith y Morfa, yn felin rolio gyntaf yn 1828, a’r toddi o 1835. Erbyn 1850 roedd tri ar ddeg o weithfeydd copr yn y cwm.[[cite:op-cadw]]",
+        "Yn yr 1780au ymunodd mwyn Mynydd Parys ym Môn â mwyn Cernyw, ac o’r 1830au deuai llongau â mwyn i Abertawe o Giwba, Chile ac Awstralia, nes bod ffwrneisi’r dref yn gwneud mwy na dwy ran o bump o’r holl gopr tawdd yn y byd.[[cite:cx-greenfield-mills,op-commodities]]",
+        "!! engine",
+        "## Beth sydd yno heddiw",
+        "Nid oes dim o waith Lane ar ôl uwchben y ddaear. Cyffordd Heol Cwm Level a Heol Castell-nedd yw ei safle heddiw, i’r gogledd o draphont reilffordd Glandŵr.[[cite:cx-llangyfelach]] I weld sut le oedd gwaith copr yn Abertawe, cerddwch i lawr yr afon at dai injan a melinau rholio gwaith yr Hafod-Morfa, sy’n dal i sefyll wrth y Tawe.[[cite:op-swanuni]]",
+    ],
+    refs=[REES, DWB, ENCYC],
+)

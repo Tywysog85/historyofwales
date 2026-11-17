@@ -22,6 +22,8 @@ jobs:
           python-version: "3.12"
       - run: pip install pillow
       - name: Build, then fetch the photos it still loads from Commons
+        env:
+          FETCHING_PHOTOS: "1"  # a new page whose picture is not fetched yet must not stop this build
         run: python3 build.py && python3 tools/fetch_photos.py
       - name: Fetch the legend photographs
         run: python3 tools/fetch_legend_photos.py

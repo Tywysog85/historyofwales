@@ -87,6 +87,9 @@ FIGS = {
     "amlwch1890": _f("Amlwch 1890.jpg", "National Library of Wales", _CC0,
                      "Amlwch Port about 1890, its narrow harbour lined with quays",
                      "Porth Amlwch tua 1890, ei harbwr cul â cheiau ar hyd ei ochrau", 1409, 921),
+    "kinmel": _f("Kinmael, 1794.jpg", "John Ingleby, National Library of Wales", _PD,
+                 "Kinmel in 1794, drawn by John Ingleby: the house that Edward Hughes bought in 1786 (National Library of Wales)",
+                 "Cinmel yn 1794, wedi’i ddarlunio gan John Ingleby: y tŷ a brynodd Edward Hughes yn 1786 (Llyfrgell Genedlaethol Cymru)", 811, 587),
     "pier": _f("Pier Amlwch - panoramio.jpg", "Tanya Dedyukhina", _BY3,
                "The pier at the mouth of Amlwch harbour",
                "Y pier wrth geg harbwr Amlwch", 1408, 1056),
@@ -307,3 +310,105 @@ CITES = dict([
          "Am fwy na degawd roedd amgueddfa Teyrnas y Copr yn y Bin Copr a’r Llofft Hwyliau ym Mhorth Amlwch; wedi’r pandemig a phroblemau strwythurol gyda’r adeiladau caeodd ddiwedd 2022, ac mae’r ymddiriedolaeth yn cynllunio canolfan ymwelwyr a dysgu newydd ar Fynydd Parys, y mae ei hanes mwyngloddio’n ymestyn yn ôl 4,000 o flynyddoedd.",
          url="https://www.copperkingdom.co.uk/"),
 ])
+
+
+# ---------------------------------------------------------------- more for the Copper Kingdom (17 November 2026)
+# Ifan sent a list of extras ("use this if it helps"): Edward Hughes of Kinmel, the first Swansea copperworks of 1717 and
+# the copper mills of the Greenfield Valley, each checked against the sources below before it went in. His dates for
+# Edward Hughes (1730) and Jonathan Roose (1730–1805) are not what the record says: Hughes lived 1738–1815 (Dictionary of
+# Welsh Biography) and Roose died in 1815 (his gravestone). Hughes bought Kinmel in 1786; the Kinmel Hall that stands
+# today was built in 1871–76 for his grandson, so the page does not say he built it. Fuller pages:
+# person_long_revival_d.py (Hughes), event_long_revival_b.py (1717), place_long_revival_b.py (Greenfield).
+PEOPLE.append(
+ _P("edward-hughes-kinmel", "industrial", "1738–1815", "Edward Hughes of Kinmel", "Edward Hughes, Cinmel", "Owner of the Parys mine", "Perchennog mwynfa Parys", "", "enterprise",
+    "The young Anglesey curate who married into the western half of Mynydd Parys, became the principal owner of the great copper mine with Thomas Williams as his partner, and bought the Kinmel estate in 1786.",
+    "Y curad ifanc o Fôn a ddaeth, drwy briodas, yn berchen ar hanner gorllewinol Mynydd Parys, a ddaeth yn brif berchennog y fwynfa gopr fawr gyda Thomas Williams yn bartner iddo, ac a brynodd ystad Cinmel yn 1786.",
+    ["Edward Hughes was born in 1738, the eldest son of Hugh Hughes of Lleiniog in Anglesey. As a young curate he married Mary Lewis of Llys Dulas, and through her came the western half of Mynydd Parys, the farm where copper was struck in 1768.",
+     "He took on the Anglesey lawyer Thomas Williams to fight for his share of the copper, and in 1778 the two men, with the London banker John Dawes, formed the Parys Mine Company. The mine made him one of the richest men in Wales. He bought Kinmel, near Abergele, in 1786, and died in 1815."],
+    ["Ganed Edward Hughes yn 1738, yn fab hynaf i Hugh Hughes o Leiniog ym Môn. Yn gurad ifanc priododd Mary Lewis o Lys Dulas, a thrwyddi hi daeth hanner gorllewinol Mynydd Parys iddo, y fferm lle y trawyd y copr yn 1768.",
+     "Cyflogodd y cyfreithiwr o Fôn Thomas Williams i ymladd am ei gyfran o’r copr, ac yn 1778 ffurfiodd y ddau, gyda’r banciwr o Lundain John Dawes, Gwmni Mwynfa Parys. Gwnaeth y fwynfa ef yn un o wŷr cyfoethocaf Cymru. Prynodd Ginmel, ger Abergele, yn 1786, a bu farw yn 1815."]))
+
+PLACES.append(
+ ("greenfield", "Greenfield Valley copper mills", "Melinau copr Maes-glas", "industrial", 53.2814, -3.2171, "1783", "wheel", "",
+  "The valley below Holywell where Thomas Williams’s Parys Mine Company rolled Anglesey copper into sheets and made the copper bolts and sheathing of the navy; its mills and the Battery Works stand in the Greenfield Valley Heritage Park.",
+  "Y cwm islaw Treffynnon lle y rholiai Cwmni Mwynfa Parys Thomas Williams gopr Môn yn llenni a gwneud bolltau a gorchudd copr y llynges; saif ei felinau a’r Battery Works ym Mharc Treftadaeth Dyffryn Maes-glas."))
+
+EVENTS.append(
+ ("revival", 1717, 0, 0, "", "The first copper works at Swansea", "Gwaith copr cyntaf Abertawe",
+  "John Lane of Bristol opens the Llangyfelach copperworks at Landore, the first of the Swansea copperworks, where the coal of the Tawe meets the sea.",
+  "Mae John Lane o Fryste yn agor gwaith copr Llangyfelach yng Nglandŵr, y cyntaf o weithfeydd copr Abertawe, lle mae glo’r Tawe yn cwrdd â’r môr.",
+  0, "", ""))
+
+STORY["people"] = STORY["people"] + ["edward-hughes-kinmel"]
+STORY["places"] = STORY["places"] + ["greenfield"]
+STORY["events"] = STORY["events"][:2] + ["The first copper works at Swansea"] + STORY["events"][2:]
+STORY["links"] = STORY["links"][:3] + [("person-edward-hughes-kinmel.html", "Edward Hughes of Kinmel", "Edward Hughes, Cinmel"),
+                                       ("place-greenfield.html", "The Greenfield Valley copper mills", "Melinau copr Maes-glas")] + STORY["links"][3:]
+
+_DWB = "https://biography.wales/article/"
+_COF = "https://coflein.gov.uk/en/site/"
+
+
+def _dwb(key, t, author, en, cy, art):
+    return key, dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"), t=t,
+                     by=(f"{author}, Dictionary of Welsh Biography, National Library of Wales", f"{author}, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
+                     note=(en, cy), url=_DWB + art, url_cy="https://bywgraffiadur.cymru/article/" + art, lang="en")
+
+
+def _cof(key, t, nprn, en, cy):
+    return _src(key, "Coflein", "Coflein", t, "Royal Commission on the Ancient and Historical Monuments of Wales, Coflein",
+                "Comisiwn Brenhinol Henebion Cymru, Coflein", en, cy, url=_COF + nprn + "/")
+
+
+CITES.update(dict([
+    _dwb("cx-hughes-dwb", "Hughes, Hugh Robert (1827–1911), of Kinmel and Dinorben, genealogist", "Emyr Gwynne Jones (1959)",
+         "His grandfather, the Revd Edward Hughes, M.A. (1738–1815), was the first of the family to settle at Kinmel, an ancient seat of the Holland family, buying the estate at the end of the 18th century; he was the son of Hugh Hughes of Lleiniog, Anglesey (1705/6–1773/4), secretary and agent to Dr Edward Wynne of Bodewryd; Edward, the eldest son, married Mary, daughter and co-heiress of Robert Lewis of Llys Dulas, chancellor of Bangor, and in right of his wife came into the western half of Parys mountain and its rich copper; as principal proprietor of the Parys Mine he drew considerable profits; his son William Lewis Hughes (1767–1852), MP for Wallingford 1802–26 and 1830–31, was created Baron Dinorben in 1831.",
+         "Ei daid, y Parchedig Edward Hughes, M.A. (1738–1815), oedd y cyntaf o’r teulu i ymsefydlu yng Nghinmel, hen gartref teulu Holland, gan brynu’r ystad ar ddiwedd y 18fed ganrif; roedd yn fab i Hugh Hughes o Leiniog, Môn (1705/6–1773/4), ysgrifennydd ac asiant Dr Edward Wynne o Fodewryd; priododd Edward, y mab hynaf, Mary, merch a chyd-aeres Robert Lewis o Lys Dulas, canghellor Bangor, a thrwy hawl ei wraig daeth hanner gorllewinol Mynydd Parys a’i gopr cyfoethog iddo; fel prif berchennog Mwynfa Parys cafodd elw mawr; crëwyd ei fab William Lewis Hughes (1767–1852), AS dros Wallingford 1802–26 a 1830–31, yn Farwn Dinorben yn 1831.",
+         "s-HUGH-ROB-1827"),
+    _dwb("cx-michael-dwb", "Hughes, Michael (1752–1825), industrialist", "William Llewelyn Davies (1959)",
+         "Born 13 May 1752, youngest of the three sons of Hugh Hughes of Lleiniog; brother of the Revd Edward Hughes, who became owner through his wife of part of the land of the Parys copper mine; by 1780 general manager of the Stanley and Ravenhead works in Lancashire, with a salary from the Parys Company, later a partner in it and a shareholder in the Greenfield Copper and Brass Company; a partner of Thomas Williams and a friend of John Wilkinson; died 2 May 1825.",
+         "Ganed 13 Mai 1752, yr ieuengaf o dri mab Hugh Hughes o Leiniog; brawd y Parchedig Edward Hughes, a ddaeth drwy ei wraig yn berchen ar ran o dir mwynfa gopr Parys; erbyn 1780 yn rheolwr cyffredinol gweithfeydd Stanley a Ravenhead yn Swydd Gaerhirfryn, â chyflog gan Gwmni Parys, yn bartner ynddo wedyn ac yn gyfranddaliwr yng Nghwmni Copr a Phres Maes-glas; partner i Thomas Williams a chyfaill i John Wilkinson; bu farw 2 Mai 1825.",
+         "s-HUGH-MIC-1752"),
+    _src("cx-kinmel", "Kinmel Estate", "Ystad Cinmel", "History of the Kinmel Estate", "The Kinmel Estate", "Ystad Cinmel",
+         "Bought in 1786 by the Revd Edward Hughes; as a young curate in Anglesey he had married Mary Lewis, daughter of the Rector of Trefdraeth, to whom Llys Dulas and a ‘barren hill’ nearby had come: Parys Mountain, owned by Edward Hughes and Sir Nicholas Bayly; at its height the mine employed 1,500 miners and the Hugheses and the Baylys divided upwards of £300,000 a year; on his death in 1815 he was followed by his son William Lewis Hughes, Lord Dinorben from 1831, who founded a free school for girls in the park in 1830; the present Kinmel Hall was built by W. E. Nesfield in 1871–76 for Hugh Robert Hughes.",
+         "Prynwyd yn 1786 gan y Parchedig Edward Hughes; yn gurad ifanc ym Môn priododd Mary Lewis, merch Rheithor Trefdraeth, y daeth Llys Dulas a ‘bryn diffaith’ gerllaw iddi: Mynydd Parys, eiddo Edward Hughes a Syr Nicholas Bayly; ar ei anterth cyflogai’r fwynfa 1,500 o fwynwyr, a rhannai’r Hughesiaid a’r Baylyaid fwy na £300,000 y flwyddyn; pan fu farw yn 1815 dilynwyd ef gan ei fab William Lewis Hughes, Arglwydd Dinorben o 1831, a sefydlodd ysgol rad i ferched yn y parc yn 1830; codwyd Neuadd Cinmel heddiw gan W. E. Nesfield yn 1871–76 i Hugh Robert Hughes.",
+         url="https://www.kinmel-estate.co.uk/history"),
+    _src("cx-managers", "Parys Mountain history", "Hanes Mynydd Parys", "Mine managers", "parysmountain.co.uk", "parysmountain.co.uk",
+         "The Revd Edward Hughes: owner of Parys farm after the death of William Lewis in 1761; it was he who hired Thomas Williams in his legal battle with Sir Nicholas Bayly.",
+         "Y Parchedig Edward Hughes: perchennog fferm Parys wedi marw William Lewis yn 1761; ef a gyflogodd Thomas Williams yn ei frwydr gyfreithiol yn erbyn Syr Nicholas Bayly.",
+         url=_PM + "mine-managers/"),
+    _src("cx-dinorben", "Amlwch History", "Hanes Amlwch", "The Dinorben dynasty", "amlwchhistory.co.uk", "amlwchhistory.co.uk",
+         "William Lewis Hughes, 1st Baron Dinorben (1767–1852), was made a baron in 1831; when he visited Mynydd Parys in 1825 two hundred men pulled his carriage through the streets and a band led him down to Amlwch for a feast; the family seat was Llys Dulas, demolished about 1975, whose Grand Lodge and entrance walls still stand.",
+         "Gwnaed William Lewis Hughes, Barwn Dinorben cyntaf (1767–1852), yn farwn yn 1831; pan ymwelodd â Mynydd Parys yn 1825 tynnodd dau gant o ddynion ei gerbyd drwy’r strydoedd ac arweiniodd band ef i lawr i Amlwch i wledd; cartref y teulu oedd Llys Dulas, a ddymchwelwyd tua 1975, ond saif ei Phorthordy Mawr a’i waliau mynediad o hyd.",
+         url="https://amlwchhistory.co.uk/?p=1009"),
+    _cof("cx-greenfield-mills", "Greenfield Mills; Greenfield Copper and Brass Company, Greenfield Valley, Holywell", "41173",
+         "Thomas Williams and the Revd Edward Hughes formed the Parys Mine Company (the record gives 1774) and, with a London banker’s help, sent Anglesey ore to Ravenhead and Swansea to be smelted and then, as ingots, to Greenfield to be made into goods; in 1783 a new process was patented for copper bolts; at Greenfield a hammer mill was built in 1783, a rolling mill in 1787 and in 1788 a mill for copper rollers to print cloth (Meadow Mill); 46 men melted ingots, cast plates, cut strips and rolled them into sheets; a 1790 directory lists two rolling mills, a brass works and foundry, a battery mill, a wire mill and a forge; from 1787 to 1792 Williams had virtual control of Britain’s copper industry; after his death in 1802 his son Owen carried on with Pascoe Grenfell; the Dee channels silted and the concerns were reorganised in 1814, Swansea growing in importance.",
+         "Ffurfiodd Thomas Williams a’r Parchedig Edward Hughes Gwmni Mwynfa Parys (1774 yn ôl y cofnod) a, chyda help banciwr o Lundain, anfon mwyn Môn i Ravenhead ac Abertawe i’w doddi ac yna, yn ingotau, i Faes-glas i’w wneud yn nwyddau; yn 1783 patentwyd ffordd newydd o wneud bolltau copr; ym Maes-glas codwyd melin forthwyl yn 1783, melin rolio yn 1787 ac yn 1788 felin i wneud rholeri copr i argraffu brethyn (Meadow Mill); toddai 46 o ddynion ingotau, castio platiau, torri stribedi a’u rholio’n llenni; rhestra cyfeirlyfr 1790 ddwy felin rolio, gwaith pres a ffowndri, melin fatri, melin wifren a gefail; o 1787 hyd 1792 roedd gan Williams reolaeth bron yn llwyr ar ddiwydiant copr Prydain; wedi ei farw yn 1802 daliodd ei fab Owen ati gyda Pascoe Grenfell; llenwodd sianeli’r Ddyfrdwy a newidiwyd trefn y busnes yn 1814, ac Abertawe’n tyfu mewn pwysigrwydd."),
+    _cof("cx-battery", "Greenfield Mills; Battery Works, Greenfield Valley", "40437",
+         "Part of the Greenfield Mills complex: sandstone foundations, a wheel, battery and annealing pits, and later rolling mills; the main products were copper sheets, and the copper bolts that fixed them, for bottoming wooden ships against weed and boring molluscs.",
+         "Rhan o gyfadail Melinau Maes-glas: sylfeini tywodfaen, olwyn, pyllau batri ac anelio, a melinau rholio diweddarach; y prif gynnyrch oedd llenni copr, a’r bolltau copr a’u daliai, i orchuddio gwaelodion llongau pren rhag chwyn a molysgiaid tyllu."),
+    _src("cx-greenfield-cadw", "Cadw", "Cadw", "Industrial heritage: Greenfield Valley resource", "Cadw (2022)", "Cadw (2022)",
+         "Water running down from the hills at Holywell to the Dee drove about twenty factories at one time, copper and cotton the chief of them; by 1753 Thomas Patten of the Warrington Company had copper and brass mills in the valley, making household goods, ships’ sheathing and manillas; the noise of the hammers gave the Battery Works its name; the Meadow Mill, built in 1788 to make printing rollers for the textile trade, had stamping machinery for the Parys Mine Company’s Druid tokens and made many copper coins for Holland.",
+         "Gyrrai’r dŵr a redai o’r bryniau yn Nhreffynnon i lawr i’r Ddyfrdwy tua ugain o ffatrïoedd ar y tro, copr a chotwm yn bennaf; erbyn 1753 roedd gan Thomas Patten o Gwmni Warrington felinau copr a phres yn y cwm, yn gwneud nwyddau i’r tŷ, gorchudd llongau a manillas; sŵn y morthwylion a roddodd ei enw i’r Battery Works; roedd gan y Meadow Mill, a godwyd yn 1788 i wneud rholeri argraffu i’r fasnach decstilau, beiriannau bathu i docynnau Derwydd Cwmni Mwynfa Parys, a gwnaeth lawer o ddarnau arian copr i’r Iseldiroedd.",
+         url="https://cadw.gov.wales/sites/default/files/2022-02/Industrial%20Heritage%20-%20Greenfield%20valley%20resource%20-%20English.pdf"),
+    _src("cx-greenfield-park", "Greenfield Valley Heritage Park", "Parc Treftadaeth Dyffryn Maes-glas", "Greenfield Valley Heritage Park",
+         "Greenfield Valley Heritage Park", "Parc Treftadaeth Dyffryn Maes-glas",
+         "Seventy acres of woodland with 2,000 years of history, lakes, streams, ancient monuments and historic factories, a museum and farm; Basingwerk House, Greenfield, Holywell CH8 7GR; tickets on sale, open seven days a week from March to November.",
+         "Saith deg erw o goedwig a 2,000 o flynyddoedd o hanes, llynnoedd, nentydd, henebion a hen ffatrïoedd, amgueddfa a fferm; Tŷ Basingwerk, Maes-glas, Treffynnon CH8 7GR; tocynnau ar werth, ar agor saith diwrnod yr wythnos o fis Mawrth hyd fis Tachwedd.",
+         url="https://www.greenfieldvalley.com/"),
+    _src("cx-berg", "Writing Industry, University of Leeds", "Writing Industry, Prifysgol Leeds", "Copper, iron, Wales and slavery",
+         "Maxine Berg, Writing Industry, University of Leeds", "Maxine Berg, Writing Industry, Prifysgol Leeds",
+         "Greenfield began as a refining and battery works and was part of Thomas Patten’s Warrington Company from 1717; Thomas Pennant wrote that the first brass was made there on 20 August 1766 and that from January 1786 the works were Thomas Williams’s, as the Greenfield Copper and Brass Company, finishing goods for Africa, America and most other markets: brass pans, kettles, copper rods and manillas; the plantations and Africa took about 90% of British copper and brass exports; Greenfield made much of the copper sheathing and most of the copper bolts until the early nineteenth century; in 1798 Richard Warner found 600 people at work in the copper mills.",
+         "Dechreuodd Maes-glas fel gwaith puro a gwaith batri, a bu’n rhan o Gwmni Warrington Thomas Patten o 1717; ysgrifennodd Thomas Pennant y gwnaed y pres cyntaf yno ar 20 Awst 1766 ac mai Thomas Williams a’i piau o fis Ionawr 1786, fel Cwmni Copr a Phres Maes-glas, yn gorffen nwyddau i Affrica, America a’r rhan fwyaf o farchnadoedd eraill: padelli pres, tegelli, gwiail copr a manillas; âi tua 90% o allforion copr a phres Prydain i’r planhigfeydd ac i Affrica; gwnâi Maes-glas lawer o’r gorchudd copr a’r rhan fwyaf o’r bolltau copr hyd ddechrau’r bedwaredd ganrif ar bymtheg; yn 1798 cafodd Richard Warner 600 o bobl yn gweithio yn y melinau copr.",
+         url="https://writingindustry.leeds.ac.uk/essays/copper-iron-wales-and-slavery/"),
+    _cof("cx-parys-coflein", "Parys Mountain Copper Mines", "33752",
+         "The largest of the North Wales copper mines; copper ingots with Roman inscriptions have long been known from nearby, and a radiocarbon date has led to claims of Early Bronze Age working; large-scale production developed only after the discovery of a rich lode in 1768; developed by Thomas Williams, the first ‘Copper King’, by the 1780s the Parys Mountain mines were the largest in the world; the ore was shipped from Amlwch to Swansea, then the world centre of copper smelting, and was famous for sheathing the hulls of Nelson’s ships; the industry declined rapidly in the early nineteenth century.",
+         "Y fwyaf o fwyngloddiau copr Gogledd Cymru; mae ingotau copr ag arysgrifau Rhufeinig wedi’u hadnabod o’r cyffiniau ers tro, ac arweiniodd dyddiad radiocarbon at honiadau o waith o ddechrau Oes yr Efydd; dim ond wedi darganfod gwythïen gyfoethog yn 1768 y datblygodd cynhyrchu ar raddfa fawr; wedi’u datblygu gan Thomas Williams, y ‘Brenin Copr’ cyntaf, erbyn yr 1780au mwyngloddiau Mynydd Parys oedd y mwyaf yn y byd; cludid y mwyn o Amlwch i Abertawe, canolfan toddi copr y byd bryd hynny, a daeth yn enwog am orchuddio cyrff llongau Nelson; dirywiodd y diwydiant yn gyflym ddechrau’r bedwaredd ganrif ar bymtheg."),
+    _src("cx-pm-history", "Parys Mountain history", "Hanes Mynydd Parys", "General history of Parys and Mona copper mines", "parysmountain.co.uk", "parysmountain.co.uk",
+         "By 1764 Bayly had almost given up on copper and leased the eastern end to Roe and Company of Macclesfield; copper found at Cerrig y Bleiddia was always in difficult, wet veins, and one last exploration was begun in February 1768 under Jonathan Roose, which found a rich vein on 2 March 1768; by 1770 the vein ran into the Parys farm land, half owned by the Revd Edward Hughes, which led to bitter legal disputes; in 1772–73 large amounts of scrap iron came from London for the precipitation pits; Thomas Williams’s legal work led to the formation of the Parys Mine Company.",
+         "Erbyn 1764 roedd Bayly bron â rhoi’r gorau i gopr, a rhoes y pen dwyreiniol ar brydles i Roe a’i Gwmni o Macclesfield; roedd y copr a gafwyd yng Ngherrig y Bleiddia bob amser mewn gwythiennau anodd, gwlyb, a dechreuwyd un chwiliad olaf ym mis Chwefror 1768 dan Jonathan Roose, a gafodd wythïen gyfoethog ar 2 Mawrth 1768; erbyn 1770 rhedai’r wythïen i dir fferm Parys, hanner eiddo i’r Parchedig Edward Hughes, gan arwain at ymrafael cyfreithiol chwerw; yn 1772–73 daeth llawer o hen haearn o Lundain i’r pyllau gwaddodi; arweiniodd gwaith cyfreithiol Thomas Williams at ffurfio Cwmni Mwynfa Parys.",
+         url=_PM + "history/"),
+    _cof("cx-llangyfelach", "Llangyfelach Copperworks, Landore, Swansea", "34094",
+         "Llangyfelach Copperworks was the first of the Swansea copperworks, established in 1717 by John Lane of Bristol; nothing survives above ground, and the site is now the junction of Cwm Level Road and Neath Road, north of the Landore viaduct (after Stephen Hughes and Paul Reynolds, A Guide to the Industrial Archaeology of the Swansea Region, 1989).",
+         "Gwaith Copr Llangyfelach oedd y cyntaf o weithfeydd copr Abertawe, a sefydlwyd yn 1717 gan John Lane o Fryste; nid oes dim ar ôl uwchben y ddaear, a’r safle heddiw yw cyffordd Heol Cwm Level a Heol Castell-nedd, i’r gogledd o draphont Glandŵr (ar ôl Stephen Hughes a Paul Reynolds, A Guide to the Industrial Archaeology of the Swansea Region, 1989)."),
+]))

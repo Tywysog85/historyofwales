@@ -387,7 +387,7 @@ EVENTS2 = [
   "Mae Richard Price o Langeinwyr yn cyhoeddi Observations on the Nature of Civil Liberty o blaid yr Americanwyr. Gwerthir trigain mil o gopïau.", 0, "", "Richard_Price"),
  ("industrial", 1783, 1, 0, "", "Hafod", "Yr Hafod",
   "Thomas Johnes begins to plant millions of trees and lay out walks around his mansion at Hafod in the Ystwyth valley.",
-  "Mae Thomas Johnes yn dechrau plannu miliynau o goed a chreu llwybrau o amgylch ei blasty yn yr Hafod yn nyffryn Ystwyth.", 0, "hafod", "Hafod_Estate"),
+  "Mae Thomas Johnes yn dechrau plannu miliynau o goed a chreu llwybrau o amgylch ei blasty yn yr Hafod yn nyffryn Ystwyth.", 0, "", "Hafod_Estate"),
  ("industrial", 1789, 0, 0, "", "The Corwen eisteddfod", "Eisteddfod Corwen",
   "The Gwyneddigion society holds an open eisteddfod at Corwen, the start of the modern eisteddfod.",
   "Mae Cymdeithas y Gwyneddigion yn cynnal eisteddfod agored yng Nghorwen, dechrau’r eisteddfod fodern.", 0, "", "Gwyneddigion_Society"),
