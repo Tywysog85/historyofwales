@@ -30,15 +30,16 @@ import welshtexts_k as _K
 import welshtexts_l as _L
 import welshtexts_m as _M
 import welshtexts_n as _N
+import welshtexts_o as _O
 import welshtexts_poems as _P
 
-TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS + _H.TEXTS + _I.TEXTS + _J.TEXTS + _K.TEXTS + _L.TEXTS + _M.TEXTS + _N.TEXTS
-PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES, **_H.PAGES, **_I.PAGES, **_J.PAGES, **_K.PAGES, **_L.PAGES, **_M.PAGES, **_N.PAGES}
-FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS, **_I.FIGS, **_J.FIGS, **_K.FIGS, **_L.FIGS, **_M.FIGS, **_N.FIGS}
-CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES, **_I.CITES, **_J.CITES, **_K.CITES, **_L.CITES, **_M.CITES, **_N.CITES}
-REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS, **_I.REFS, **_J.REFS, **_K.REFS, **_L.REFS, **_M.REFS, **_N.REFS}
+TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS + _H.TEXTS + _I.TEXTS + _J.TEXTS + _K.TEXTS + _L.TEXTS + _M.TEXTS + _N.TEXTS + _O.TEXTS
+PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES, **_H.PAGES, **_I.PAGES, **_J.PAGES, **_K.PAGES, **_L.PAGES, **_M.PAGES, **_N.PAGES, **_O.PAGES}
+FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS, **_I.FIGS, **_J.FIGS, **_K.FIGS, **_L.FIGS, **_M.FIGS, **_N.FIGS, **_O.FIGS}
+CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES, **_I.CITES, **_J.CITES, **_K.CITES, **_L.CITES, **_M.CITES, **_N.CITES, **_O.CITES}
+REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS, **_I.REFS, **_J.REFS, **_K.REFS, **_L.REFS, **_M.REFS, **_N.REFS, **_O.REFS}
 POEMS = _P.POEMS
-for _k, (_en, _cy) in _N.EXTRA.items():  # the whole Welsh text added to pages that were already on the site
+for _k, (_en, _cy) in {**_N.EXTRA, **_O.EXTRA}.items():  # the whole Welsh text added to pages that were already on the site
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
 BY_ID = {t["id"]: t for t in TEXTS}
 for _t in TEXTS:
