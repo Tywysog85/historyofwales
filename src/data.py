@@ -726,6 +726,9 @@ EVENTS = sorted(EVENTS + _SLE, key=lambda ev: ev[1])
 # ---------- Silver in the hills (src/silver.py): the King’s Mint and the Mines Royal Act ----------
 from silver import EVENTS as _SVE
 EVENTS = sorted(EVENTS + _SVE, key=lambda ev: ev[1])
+# ---------- The Copper Kingdom (src/copper.py): copper bolts, the Parys pennies and the smoke trial ----------
+from copper import EVENTS as _CUE
+EVENTS = sorted(EVENTS + _CUE, key=lambda ev: ev[1])
 
 # ---------- The Druids (src/druids.py) ----------
 from druids import EVENTS as _DRE

@@ -96,6 +96,8 @@ import slate as SLT  # noqa: E402  (How Welsh Slate Roofed the World: its readin
 REF.REFS.update(SLT.REFS)
 import silver as SV  # noqa: E402  (Silver in the hills: its reading list)
 REF.REFS.update(SV.REFS)
+import copper as CU  # noqa: E402  (The Copper Kingdom: its reading list)
+REF.REFS.update(CU.REFS)
 import oldbooks as OB  # noqa: E402  (the old books of Wales: a page for every book, book-<id>.html)
 REF2.PAGES.update(OB.REFS)
 import welshtexts as WT  # noqa: E402  (the old Welsh texts: texts.html and a page for every text that had none, text-<id>.html)
@@ -1297,6 +1299,15 @@ def same_time_section(p):
                    "Lived at the same time", "Yn fyw yr un pryd")
 
 
+def top_dup(slug):
+    """" top-dup" when the person's own portrait is already shown whole at the top of their page (src/pictures.py framed()):
+    the copy in the text is then hidden on a computer, and kept on a phone, where the top shows it only as a backdrop."""
+    path = f"person-{slug}.html"
+    ref = PX.for_page(path)
+    own = ref and ref.split("@")[0] in (f"g:person-{slug}", f"p:{slug}")
+    return " top-dup" if own and PX.framed(path, ref) else ""
+
+
 def person_page(p):
     slug, eid = p[0], p[1]
     era = ERA[eid]
@@ -1324,7 +1335,7 @@ def person_page(p):
                 + story_toc(x, ids, ("On this page", "Ar y dudalen hon")) + story_body(x, ids))
     listen = LSN.page_player("person", slug, p[3], p[4], p[7], p[8], long_en, long_cy, e)   # nothing until it is recorded
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
-            + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait", "person-" + slug) + NM.person_box(slug, bi) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
+            + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait" + top_dup(slug), "person-" + slug) + NM.person_box(slug, bi) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
             + PERSON_EXTRA.get(slug, lambda: "")()
             + arthur_circle(slug)
             + mabinogi_circle(slug)
@@ -1820,7 +1831,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "texts", "text-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead"]),
-    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
+    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "epynt", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-not", "welsh-revival", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside"]),
@@ -5870,6 +5881,7 @@ def main():
     fresh = AD.save()
     if fresh:
         print(f"New on the site, stamped in src/added.json (commit it): {', '.join(fresh[:12])}{' …' if len(fresh) > 12 else ''}")
+    PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     print(f"Built {len(pages)} pages -> {out}")
 
 

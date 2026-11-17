@@ -46,6 +46,7 @@ SECTIONS = {
 # English ending in Welsh too. The SHIM below carries the same table, so links made by scripts agree.
 CY_NAMES = {
     "story-silver-and-lead": "arian-a-phlwm",
+    "story-copper-kingdom": "teyrnas-y-copr",
 }
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top
