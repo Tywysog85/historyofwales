@@ -1,0 +1,68 @@
+=== SOURCE: https://coflein.gov.uk/en/site/300889 FAILED The read operation timed out
+
+=== SOURCE: https://coflein.gov.uk/en/site/56668 FAILED The read operation timed out
+
+=== SOURCE: https://coflein.gov.uk/en/site/85490
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/85490)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Penmaenmawr Granite Quarry
+Details
+Images
+Related Sites
+Related Archives
+Title Penmaenmawr Granite Quarry
+NPRN 85490
+Map Reference SH77NW
+Grid Reference SH7050075500
+Unitary (Local) Authority Conwy
+Old County Caernarfonshire
+Type Of Site QUARRY
+Period 19th Century, Post Medieval
+Loading Map
+Description The Penmaenmawr Granite Quarry is an extensive one that is still operational. The quarry was formed from an amalgamation of several workings originally dating from 1830. Some of the counterbalance incline systems remained in use until 1967, and with the Pencoed storage bins and clock face in the Graiglwyd workings, they can be seen from the main road. The stone was originally quarried for setts, although from 1896 the quarries produced crushed roadstone and railway ballast. There was little sett making after the 1930s. The damaged structure of the Penmaen crushing mill, or Bonc Jolly, dates from 1893 and it consists of a series of stone or brick bases. There are also remaining drum houses and dressing sheds.
+Source: David Gwyn & Merfyn Williams (1996) `A Guide to the Industrial Archaeology of North West Wales?. Association for Industrial Archaeology
+RCAHMW, 14 November 2011.
+
+=== SOURCE: https://coflein.gov.uk/en/site/400550
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/400550)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Penmaenmawr Quarry, Penmaenmawr
+Details
+Images
+Related Sites
+Related Archives
+Title Penmaenmawr Quarry, Penmaenmawr
+NPRN 400550
+Map Reference SH67NE
+Grid Reference SH6938075510
+Unitary (Local) Authority Conwy
+Old County Caernarfonshire
+Type Of Site QUARRY
+Period Post Medieval
+Loading Map
+Description Disused quarry (granite?), extending over an area roughly 300m north-south by 230m, portrayed on OS County series (Caernarvon. VIII.1 1889).
+J.Wiles 10.06.04
