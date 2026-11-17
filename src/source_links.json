@@ -147,7 +147,6 @@
  },
  "event:caer-gybi": {
   "cy": "Caergybi",
-  "britannica": "https://www.britannica.com/place/Holyhead",
   "coflein": "https://coflein.gov.uk/en/site/32990"
  },
  "event:caerwent-town-of-the-silures": {
@@ -259,6 +258,10 @@
  },
  "event:devolution-rejected": {
   "cy": "Refferendwm datganoli i Gymru, 1979"
+ },
+ "event:dinorwig-quarry-closes": {
+  "cy": "Chwarel Dinorwig",
+  "coflein": "https://coflein.gov.uk/en/site/40538"
  },
  "event:dowlais-biggest-in-the-world": {
   "cy": "Gwaith Haearn Dowlais"
@@ -411,7 +414,8 @@
   "britannica": "https://www.britannica.com/biography/Ivor-Novello"
  },
  "event:keir-hardie-for-merthyr": {
-  "cy": "Keir Hardie"
+  "cy": "Keir Hardie",
+  "britannica": "https://www.britannica.com/biography/J-Keir-Hardie"
  },
  "event:law-making-powers": {
   "cy": "Refferendwm ar bwerau Cynulliad Cenedlaethol Cymru 2011"
@@ -583,6 +587,10 @@
   "cy": "Doc Penfro",
   "coflein": "https://coflein.gov.uk/en/site/33204"
  },
+ "event:penrhyn-quarry-opens-at-caebraichycafn": {
+  "cy": "Chwarel y Penrhyn",
+  "coflein": "https://coflein.gov.uk/en/site/40564"
+ },
  "event:plaid-cymru-founded": {
   "cy": "Plaid Cymru",
   "britannica": "https://www.britannica.com/topic/Plaid-Cymru"
@@ -619,15 +627,15 @@
   "cy": "BBC Radio Cymru"
  },
  "event:rebecca-rides": {
-  "cy": "Helyntion Beca"
+  "cy": "Helyntion Beca",
+  "britannica": "https://www.britannica.com/event/Rebecca-Riots"
  },
  "event:revenge-for-rhodri": {
   "cy": "Anarawd ap Rhodri",
   "britannica": "https://www.britannica.com/biography/Anarawd"
  },
  "event:rhodri-ap-merfyn": {
-  "cy": "Rhodri Mawr",
-  "britannica": "https://www.britannica.com/biography/Rhodri-Mawr"
+  "cy": "Rhodri Mawr"
  },
  "event:rhodri-gains-powys": {
   "cy": "Cyngen ap Cadell"
@@ -636,12 +644,10 @@
   "cy": "Seisyllwg"
  },
  "event:rhodri-mawr-defeats-the-vikings": {
-  "cy": "Rhodri Mawr",
-  "britannica": "https://www.britannica.com/biography/Rhodri-Mawr"
+  "cy": "Rhodri Mawr"
  },
  "event:rhodri-mawr-falls": {
-  "cy": "Rhodri Mawr",
-  "britannica": "https://www.britannica.com/biography/Rhodri-Mawr"
+  "cy": "Rhodri Mawr"
  },
  "event:rhys-ap-tewdwr-falls": {
   "cy": "Rhys ap Tewdwr",
@@ -876,6 +882,10 @@
   "cy": "Rheilffordd Ffestiniog",
   "coflein": "https://coflein.gov.uk/en/site/34660"
  },
+ "event:the-ffestiniog-railway-opens": {
+  "cy": "Rheilffordd Ffestiniog",
+  "coflein": "https://coflein.gov.uk/en/site/34660"
+ },
  "event:the-first-assembly-election": {
   "cy": "Etholiad Cynulliad Cenedlaethol Cymru, 1999"
  },
@@ -989,6 +999,10 @@
  "event:the-king-who-became-prince": {
   "cy": "Owain Gwynedd"
  },
+ "event:the-kings-mint-at-aberystwyth": {
+  "cy": "Castell Aberystwyth",
+  "coflein": "https://coflein.gov.uk/en/site/86"
+ },
  "event:the-language-petition": {
   "cy": "Deddf Llysoedd Cymreig 1942"
  },
@@ -1068,7 +1082,8 @@
   "coflein": "https://coflein.gov.uk/en/site/34832"
  },
  "event:the-national-eisteddfod": {
-  "cy": "Eisteddfod Genedlaethol Cymru"
+  "cy": "Eisteddfod Genedlaethol Cymru",
+  "britannica": "https://www.britannica.com/topic/National-Eisteddfod-of-Wales"
  },
  "event:the-nato-summit": {
   "cy": "Uwchgynhadledd NATO, 2014"
@@ -1080,6 +1095,9 @@
  "event:the-nhs": {
   "cy": "Aneurin Bevan",
   "britannica": "https://www.britannica.com/biography/Aneurin-Bevan"
+ },
+ "event:the-parys-druid-pennies": {
+  "cy": "Mynydd Parys"
  },
  "event:the-peak-of-coal": {
   "cy": "Maes glo De Cymru"
@@ -1102,6 +1120,9 @@
  "event:the-psalms-in-song": {
   "cy": "Edmwnd Prys",
   "britannica": "https://www.britannica.com/biography/Edmwnd-Prys"
+ },
+ "event:the-quarrymens-union-is-founded": {
+  "cy": "Undeb Chwarelwyr Gogledd Cymru"
  },
  "event:the-red-book-of-hergest": {
   "cy": "Llyfr Coch Hergest",
@@ -1135,6 +1156,13 @@
   "britannica": "https://www.britannica.com/topic/Silures"
  },
  "event:the-slate-landscape-world-heritage": {
+  "cy": "Diwydiant llechi Cymru"
+ },
+ "event:the-slate-museum-opens-at-llanberis": {
+  "cy": "Amgueddfa Lechi Cymru",
+  "coflein": "https://coflein.gov.uk/en/site/40559"
+ },
+ "event:the-slate-tax-abolished": {
   "cy": "Diwydiant llechi Cymru"
  },
  "event:the-songs-of-heledd": {
@@ -1221,7 +1249,6 @@
  },
  "event:tinopolis": {
   "cy": "Llanelli",
-  "britannica": "https://www.britannica.com/place/Llanelli-Wales",
   "coflein": "https://coflein.gov.uk/en/site/33068"
  },
  "event:tintern-abbey": {
@@ -1253,7 +1280,8 @@
   "cy": "Tynged yr Iaith"
  },
  "event:under-milk-wood": {
-  "cy": "Under Milk Wood"
+  "cy": "Under Milk Wood",
+  "britannica": "https://www.britannica.com/topic/Under-Milk-Wood"
  },
  "event:urien-besieges-lindisfarne": {
   "cy": "Urien Rheged"
@@ -1335,6 +1363,9 @@
  },
  "event:welsh-made-official": {
   "cy": "Mesur y Gymraeg (Cymru) 2011"
+ },
+ "event:welsh-slate-at-its-peak": {
+  "cy": "Diwydiant llechi Cymru"
  },
  "event:william-at-st-davids": {
   "cy": "Rhys ap Tewdwr",
@@ -1484,7 +1515,8 @@
  },
  "person:billy-hughes": {
   "cy": "William Morris Hughes",
-  "odnb": "https://www.oxforddnb.com/view/article/34046"
+  "odnb": "https://www.oxforddnb.com/view/article/34046",
+  "britannica": "https://www.britannica.com/biography/William-Morris-Hughes"
  },
  "person:billy-meredith": {
   "cy": "Billy Meredith",
@@ -1502,7 +1534,8 @@
   "odnb": "https://www.oxforddnb.com/view/article/48537"
  },
  "person:blodeuwedd": {
-  "cy": "Blodeuwedd"
+  "cy": "Blodeuwedd",
+  "britannica": "https://www.britannica.com/topic/Blodeuedd"
  },
  "person:bonnie-tyler": {
   "cy": "Bonnie Tyler"
@@ -1603,6 +1636,9 @@
   "odnb": "https://www.oxforddnb.com/view/article/4601",
   "britannica": "https://www.britannica.com/biography/Caratacus"
  },
+ "person:carbery-pryse": {
+  "dwb": "https://biography.wales/article/s2-PRYS-GOG-1500"
+ },
  "person:carnhuanawc": {
   "cy": "Thomas Price (Carnhuanawc)",
   "dwb": "https://biography.wales/article/s-PRIC-THO-1787",
@@ -1693,6 +1729,7 @@
  },
  "person:colin-jackson": {
   "cy": "Colin Jackson",
+  "olympedia": "https://www.olympedia.org/athletes/69187",
   "athletics": "https://worldathletics.org/athletes/-/1264"
  },
  "person:cranogwen": {
@@ -2035,6 +2072,10 @@
   "odnb": "https://www.oxforddnb.com/view/article/10530",
   "britannica": "https://www.britannica.com/biography/Geoffrey-of-Monmouth"
  },
+ "person:george-douglas-pennant": {
+  "cy": "George Sholto Gordon Douglas-Pennant, 2il Farwn Penrhyn",
+  "odnb": "https://www.oxforddnb.com/view/article/32878"
+ },
  "person:george-herbert": {
   "cy": "George Herbert",
   "dwb": "https://biography.wales/article/s-HERB-GEO-1593",
@@ -2052,7 +2093,8 @@
   "cy": "Geraint"
  },
  "person:geraint-thomas": {
-  "cy": "Geraint Thomas"
+  "cy": "Geraint Thomas",
+  "olympedia": "https://www.olympedia.org/athletes/113194"
  },
  "person:gerallt-gymro": {
   "cy": "Gerallt Gymro",
@@ -2472,6 +2514,10 @@
   "britannica": "https://www.britannica.com/biography/John-Gibson",
   "artuk": "https://artuk.org/discover/artists/gibson-john-17901866"
  },
+ "person:john-henry-vivian": {
+  "cy": "John Henry Vivian",
+  "odnb": "https://www.oxforddnb.com/view/article/47482"
+ },
  "person:john-hughes-yuzovka": {
   "cy": "John Hughes (diwydiannwr)",
   "dwb": "https://biography.wales/article/s-HUGH-JOH-1814",
@@ -2505,6 +2551,9 @@
   "cy": "John Rhŷs",
   "dwb": "https://biography.wales/article/s-RHYS-JOH-1840",
   "odnb": "https://www.oxforddnb.com/view/article/35734"
+ },
+ "person:jonathan-roose": {
+  "cy": "Mynydd Parys"
  },
  "person:joseph-parry": {
   "cy": "Joseph Parry",
@@ -2645,6 +2694,7 @@
  },
  "person:lynn-davies": {
   "cy": "Lynn Davies",
+  "olympedia": "https://www.olympedia.org/athletes/69002",
   "athletics": "https://worldathletics.org/athletes/-/5656"
  },
  "person:mabon": {
@@ -2834,9 +2884,11 @@
   "odnb": "https://www.oxforddnb.com/view/article/51402",
   "britannica": "https://www.britannica.com/biography/Mynyddawg-Mwynfawr"
  },
+ "person:myrddin": {
+  "britannica": "https://www.britannica.com/biography/Myrddin-Wyllt"
+ },
  "person:neil-kinnock": {
-  "cy": "Neil Kinnock",
-  "britannica": "https://www.britannica.com/biography/Neil-Kinnock-Baron-Kinnock-of-Bedwellty"
+  "cy": "Neil Kinnock"
  },
  "person:nennius": {
   "cy": "Nennius",
@@ -2852,7 +2904,8 @@
   "cy": "Neville Southall"
  },
  "person:nicole-cooke": {
-  "cy": "Nicole Cooke"
+  "cy": "Nicole Cooke",
+  "olympedia": "https://www.olympedia.org/athletes/103694"
  },
  "person:non": {
   "cy": "Non",
@@ -3022,8 +3075,7 @@
  "person:rhodri-mawr": {
   "cy": "Rhodri Mawr",
   "dwb": "https://biography.wales/article/s-RHOD-MAW-0877",
-  "odnb": "https://www.oxforddnb.com/view/article/23456",
-  "britannica": "https://www.britannica.com/biography/Rhodri-Mawr"
+  "odnb": "https://www.oxforddnb.com/view/article/23456"
  },
  "person:rhodri-morgan": {
   "cy": "Rhodri Morgan",
@@ -3094,6 +3146,12 @@
   "cy": "Rhisiart Gwyn",
   "dwb": "https://biography.wales/article/s-GWYN-RIC-1557",
   "odnb": "https://www.oxforddnb.com/view/article/29264"
+ },
+ "person:richard-pennant": {
+  "cy": "Richard Pennant, Barwn 1af Penrhyn",
+  "dwb": "https://biography.wales/article/s-PENN-ANT-1734",
+  "odnb": "https://www.oxforddnb.com/view/article/21859",
+  "histparl": "http://www.historyofparliamentonline.org/volume/1754-1790/member/pennant-richard-1736-1808"
  },
  "person:richard-price": {
   "cy": "Richard Price",
@@ -3303,6 +3361,9 @@
   "dwb": "https://biography.wales/article/s-EVAN-THE-1693",
   "odnb": "https://www.oxforddnb.com/view/article/8980"
  },
+ "person:thomas-bushell": {
+  "odnb": "https://www.oxforddnb.com/view/article/4163"
+ },
  "person:thomas-button": {
   "cy": "Thomas Button",
   "dwb": "https://biography.wales/article/s-BUTT-THO-1634",
@@ -3416,6 +3477,11 @@
   "odnb": "https://www.oxforddnb.com/view/article/32742",
   "britannica": "https://www.britannica.com/biography/William-Henry-Davies"
  },
+ "person:w-j-parry": {
+  "cy": "William John Parry",
+  "dwb": "https://biography.wales/article/s-PARR-JOH-1842",
+  "odnb": "https://www.oxforddnb.com/view/article/46538"
+ },
  "person:waldo-williams": {
   "cy": "Waldo Williams",
   "dwb": "https://biography.wales/article/s11-WILL-WAL-1904",
@@ -3426,6 +3492,11 @@
   "dwb": "https://biography.wales/article/s-MAP0-WAL-1140",
   "odnb": "https://www.oxforddnb.com/view/article/18015",
   "britannica": "https://www.britannica.com/biography/Walter-Map"
+ },
+ "person:william-crawshay-ii": {
+  "cy": "William Crawshay II",
+  "dwb": "https://biography.wales/article/s-CRAW-CYF-1739",
+  "odnb": "https://www.oxforddnb.com/view/article/6656"
  },
  "person:william-edwards": {
   "cy": "William Edwards (peiriannydd)",
@@ -3505,6 +3576,14 @@
  "place:aberffraw": {
   "cy": "Aberffraw",
   "coflein": "https://coflein.gov.uk/en/site/32986"
+ },
+ "place:aberystwyth-castle": {
+  "cy": "Castell Aberystwyth",
+  "coflein": "https://coflein.gov.uk/en/site/86",
+  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10313"
+ },
+ "place:amlwch-port": {
+  "cy": "Porth Amlwch"
  },
  "place:bangor": {
   "cy": "Eglwys Gadeiriol Bangor",
@@ -3633,6 +3712,9 @@
   "coflein": "https://coflein.gov.uk/en/site/96529",
   "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8717"
  },
+ "place:cwmystwyth": {
+  "coflein": "https://coflein.gov.uk/en/site/115"
+ },
  "place:cymer": {
   "cy": "Abaty Cymer",
   "coflein": "https://coflein.gov.uk/en/site/95420",
@@ -3691,6 +3773,10 @@
   "cy": "Castell y Dryslwyn",
   "coflein": "https://coflein.gov.uk/en/site/100682",
   "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10934"
+ },
+ "place:dyfi-furnace": {
+  "coflein": "https://coflein.gov.uk/en/site/93938",
+  "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9822"
  },
  "place:eliseg": {
   "cy": "Croes Eliseg",
@@ -3781,8 +3867,7 @@
   "cy": "Eisteddfod Ryngwladol Llangollen"
  },
  "place:llanilltud": {
-  "cy": "Llanilltud Fawr",
-  "britannica": "https://www.britannica.com/place/Llantwit-Major"
+  "cy": "Llanilltud Fawr"
  },
  "place:llanmelin": {
   "cy": "Llanfair Disgoed"
@@ -3798,8 +3883,14 @@
  "place:llanymddyfri": {
   "cy": "Llywelyn ap Gruffudd Fychan"
  },
+ "place:llechwedd": {
+  "cy": "Chwarel Llechwedd"
+ },
  "place:llysrhosyr": {
   "cy": "Llys Rhosyr"
+ },
+ "place:llywernog": {
+  "coflein": "https://coflein.gov.uk/en/site/301517"
  },
  "place:machynlleth": {
   "cy": "Machynlleth"
@@ -3879,6 +3970,10 @@
   "coflein": "https://coflein.gov.uk/en/site/16687",
   "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3659"
  },
+ "place:penrhyn-quarry": {
+  "cy": "Chwarel y Penrhyn",
+  "coflein": "https://coflein.gov.uk/en/site/40564"
+ },
  "place:pentreifan": {
   "cy": "Pentre Ifan",
   "coflein": "https://coflein.gov.uk/en/site/101450"
@@ -3937,6 +4032,7 @@
  },
  "place:stfagans": {
   "cy": "Amgueddfa Werin Cymru",
+  "britannica": "https://www.britannica.com/place/Welsh-Folk-Museum",
   "coflein": "https://coflein.gov.uk/en/site/31920"
  },
  "place:strataflorida": {
@@ -4001,6 +4097,9 @@
   "coflein": "https://coflein.gov.uk/en/site/95205",
   "cadwb": "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19693"
  },
+ "place:waterfront-museum": {
+  "cy": "Amgueddfa Genedlaethol y Glannau"
+ },
  "place:westgate": {
   "cy": "Terfysg Casnewydd"
  },
@@ -4019,24 +4118,5 @@
  },
  "place:yrysgwrn": {
   "cy": "Hedd Wyn"
- },
- "person:annie-hughes-griffiths": {
-  "dwb": "https://biography.wales/article/s14-ELLI-JAN-1873"
- },
- "person:ernest-jones": {
-  "dwb": "https://biography.wales/article/s2-JONE-ERN-1879"
- },
- "person:gwendoline-margaret-davies": {
-  "dwb": "https://biography.wales/article/s2-DAVI-ELI-1882"
- },
- "person:w-j-parry": {
-  "cy": "William John Parry",
-  "dwb": "https://biography.wales/article/s-PARR-JOH-1842"
- },
- "person:arafon": {
-  "dwb": "https://biography.wales/article/s-WILL-HUG-1848"
- },
- "person:richard-pennant": {
-  "cy": "Richard Pennant"
  }
 }
