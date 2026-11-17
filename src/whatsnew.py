@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Age of Revival, told in full", "Oes yr Adfywiad, yn llawn",
+     "Every page from the Age of Revival on the timeline is now a three-minute read: Ellis Wynne’s Sleeping Bard, Barti Ddu, Griffith Jones’s circulating schools, Howell Harris at Trefeca, the ironworks of Merthyr and Dowlais, Thomas Johnes at Hafod, Thomas Charles’s schools, the Corwen eisteddfod, Iolo Morganwg’s first Gorsedd, the Glamorganshire Canal, John Evans among the Mandan, and the women in red shawls at Fishguard.",
+     "Mae pob tudalen o Oes yr Adfywiad ar y llinell amser yn ddarlleniad tri munud bellach: Gweledigaetheu y Bardd Cwsc Ellis Wynne, Barti Ddu, ysgolion cylchynol Griffith Jones, Howell Harris yn Nhrefeca, gweithfeydd haearn Merthyr a Dowlais, Thomas Johnes yn yr Hafod, ysgolion Thomas Charles, eisteddfod Corwen, Gorsedd gyntaf Iolo Morganwg, Camlas Morgannwg, John Evans ymhlith y Mandan, a’r gwragedd mewn siolau coch yn Abergwaun.",
+     "event-the-first-gorsedd.html"),
     ("2026-11-17", "The lawbooks of Hywel Dda", "Llyfrau cyfraith Hywel Dda",
      "Nine new pages on the lawbooks of medieval Wales, with lines from the Welsh and the Latin and our own translations: the Book of Cyfnerth, the Book of Iorwerth from Gwynedd, the Book of Blegywryd from Deheubarth, the Book of Colan and its cases, the Latin lawbooks, the Judges’ Test Book, the worth of wild and tame animals, the law of women, and the later law collections with the old law of the cat.",
      "Naw tudalen newydd ar lyfrau cyfraith Cymru’r Oesoedd Canol, gyda llinellau o’r Gymraeg a’r Lladin a’n cyfieithiadau ein hunain: Llyfr Cyfnerth, Llyfr Iorwerth o Wynedd, Llyfr Blegywryd o Ddeheubarth, Llyfr Colan a’i achosion, y llyfrau cyfraith Lladin, Llyfr Prawf Ynad, gwerth anifeiliaid gwyllt a dof, cyfraith y gwragedd, a’r casgliadau cyfraith diweddarach gyda hen gyfraith y gath.",
