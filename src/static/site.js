@@ -94,13 +94,24 @@
   };
 
   /* ---------- menu ---------- */
-  var mb = $("#menu-btn"), menu = $("#menu");
+  var mb = $("#menu-btn"), menu = $("#menu"), tbm = $(".tabbar [data-menu]");
   function setMenu(open) {
     if (!mb || !menu) return;
     menu.hidden = !open; mb.setAttribute("aria-expanded", open); root.classList.toggle("menu-open", open);
+    if (tbm) tbm.setAttribute("aria-expanded", open);
     if (open) menu.scrollTop = 0;
   }
   if (mb) mb.addEventListener("click", function () { setMenu(menu.hidden); });
+  /* the phone bar along the bottom (Search, Timeline, Map, Menu): its Menu button opens and closes the same menu */
+  if (tbm) tbm.addEventListener("click", function () { setMenu(menu.hidden); });
+  /* the menu's groups are <details>, open in the HTML; on phones all but Explore start folded, so the twelve ages are one tap */
+  if (menu) {
+    var narrow = window.matchMedia && matchMedia("(max-width: 760px)");
+    Array.prototype.forEach.call(menu.querySelectorAll("details.menu-group"), function (el) {
+      if (narrow && narrow.matches && !el.classList.contains("mg-keep")) el.open = false;
+      el.addEventListener("toggle", function () { if (!el.open && !(narrow && narrow.matches)) el.open = true; });
+    });
+  }
   if (menu) menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
   d.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && !menu.hidden) { setMenu(false); mb.focus(); } });
 
