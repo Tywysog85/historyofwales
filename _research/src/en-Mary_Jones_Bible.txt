@@ -1,0 +1,485 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/70976 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://blog.library.wales/?p=11144 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/storyofmaryjones00rope
+TITLE: The story of Mary Jones and her Bible : Ropes, Mary Emily : Free Download, Borrow, and Streaming : Internet Archive
+The story of Mary Jones and her Bible
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The story of Mary Jones and her Bible
+by
+Ropes, Mary Emily ; Sheila Thibodeau Lambrinos Collection - York University
+Publication date
+1919
+Publisher
+London, England : British and Foreign Bible Society
+Collection
+YorkUniversity ; toronto
+Contributor
+ASC - York University Libraries
+Language
+English
+Item Size
+197.0M
+1
+Addeddate
+2010-04-21 13:17:22
+Associated-names
+Sheila Thibodeau Lambrinos Collection - York University
+Call number
+YORK SC-SPCOLL STL450
+Camera
+Canon 5D
+External-identifier
+urn:oclc:record:1085310588
+urn:lcp:storyofmaryjones00rope:epub:4e2c2bc2-b340-4086-b4cf-e8c6e82f0bd0
+Foldoutcount
+0
+Identifier
+storyofmaryjones00rope
+Identifier-ark
+ark:/13960/t0wq0n59j
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Openlibrary_edition
+OL24194984M
+Openlibrary_work
+OL16783095W
+Page-progression
+lr
+Page_number_confidence
+94
+Page_number_module_version
+1.0.3
+Pages
+180
+Pdf_module_version
+0.0.23
+Ppi
+400
+Scandate
+20100421171247
+Scanner
+scribe1.toronto.archive.org
+Scanningcenter
+uoft
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+9,909
+Views
+20
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+download 1 file
+DAISY download
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+LCP ENCRYPTED EPUB download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 25 Files
+download 10 Original
+SHOW ALL
+IN COLLECTIONS
+York University Libraries
+Uploaded by
+andrea@archive.org
+on April 21, 2010
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://www.anngriffiths.cardiff.ac.uk/bible.html
+TITLE: Cardiff University - Ann Griffiths Digital Website: Bala and the Bible
+Cardiff University - Ann Griffiths Digital Website: Bala and the Bible
+Contents
+Studying
+Ann
+Griffiths
+Digital
+Texts
+Ann
+Griffiths
+Translations
+Copyright
+Project
+Information
+Contacts
+Cymraeg
+(Cartref)
+Library
+Catalogue (Voyager)
+Cardiff
+University
+gwefan
+Ann Griffiths website
+Bala and the Bible:
+Thomas Charles, Ann Griffiths and Mary Jones
+by E. Wyn James
+Who is the most famous Welshwoman in the world?
+If you were to ask that question of passers-by shopping in Cardiff,
+the Welsh capital, the answer would most likely be Shirley Bassey,
+or Catherine Zeta Jones perhaps. That reply would be as good an
+indicator as any of the seismic changes which have occurred in
+Welsh culture over the past hundred years or so, because at the
+end of the Victorian era ‘the most famous Welshwoman in
+the world’ was one of the names given to the late eighteenth-century
+hymn-writer, Ann Griffiths. One might well agree that Ann was
+indeed the undisputed holder of that title in late Victorian times
+were it not for one other candidate, a woman often referred to
+by the Victorians and Edwardians as ‘the little Welsh girl
+without a Bible’. That girl was Mary Jones, whose walk to
+Bala in 1800 to buy a Bible has by today been retold in about
+forty languages, and who can perhaps still be justifiably regarded
+as the most famous Welshwoman in the world, as least in the realms
+of international popular Christian culture.
+Mary
+Jones on her way to Bala in 1800
+Three artist's impressions,
+dating from the late nineteenth century, of Mary Jones on
+her walk to Bala in 1800 to obtain a Bible from Thomas Charles
+(a)
+(b)
+(c)
+(a) From Robert Oliver Rees,
+Mary Jones, Y Gymraes Fechan Heb yr Un Beibl ([1879]),
+and subsequently included in M.E.Ropes, From the Beginning;
+or, The Story of Mary Jones and Her Bible ([1882])
+(b) From David Evans, The Sunday Schools of Wales ([1883]),
+showing Cadair Idris in the background
+(c) From John Morgan Jones and William Morgan, Y Tadau
+Methodistaidd , vol. 2 (1897)
+Both women were relatively unknown until the 1860s,
+in the case of Ann Griffiths, and the 1880s, in the case of Mary
+Jones. 1 However, by the end of
+the nineteenth century both had become national icons, taking
+their place beside two other Welsh ‘women’ who came
+into prominence during that same period, namely ‘the Virtuous
+Maid’ and the ‘Angel on the Hearth’. 2
+Indeed, it would not be far amiss to call Ann Griffiths and Mary
+Jones the two most prominent female ‘saints’ of the
+Liberal, Nonconformist Wales which came into being in the second
+half of the nineteenth century. Our purpose here, however, is
+not to discuss those romantic Victorian and Edwardian images,
+but rather to consider Ann Griffiths and Mary Jones in their own
+period and context, and especially as they relate to their great
+mentor, Thomas Charles of Bala.
+Ann and Mary: comparisons and contrasts
+It is interesting to compare and contrast their lives. Both were
+born in the last quarter of the eighteenth century – Ann
+at the beginning of 1776 and Mary at the end of 1784. There was,
+then, an age gap of only about nine years between them. This is
+in stark contrast to their age at death. Mary’s life stretched
+far into the nineteenth century. She died a blind widow in December
+1864, having just reached her eightieth birthday. Ann Griffiths,
+on the other hand, was a recently-married young woman when she
+died aged 29 in August 1805, following the birth of her only child.
+Both women lived in rural north Wales, and in
+communities which were almost monoglot Welsh-speaking –
+Mary in the parish of Llanfihangel-y-Pennant, fairly close to
+the sea, in the north-western county of Merioneth; Ann in the
+parish of Llanfihangel-yng-Ngwynfa, fairly near the English border,
+in the north-eastern county of Montgomery. 3
+The counties of Merioneth and Montgomery were the main centres
+of the woollen industry in Wales from the middle of the sixteenth
+century to the beginning of the nineteenth, and wool played a
+prominent role in the lives of both Ann and Mary. Mary was the
+daughter of weavers, and she and her husband, Thomas Jones, were
+themselves weavers all their married life. Similarly, the handling
+of wool was one of the main activities in Ann’s daily life.
+Around the time of her death, there was a loom, five spinning
+wheels and about eighty sheep on the family farm, Dolwar Fach. 4
+This throws into focus one major difference between
+Ann and Mary. Mary had a very poor upbringing, raised by her widowed
+mother in a small cottage. She was poor as a child and remained
+poor to the grave. Ann on the other hand was reasonably well-off.
+She was a farmer’s daughter. Although not rich, her father
+was in a fairly easy financial position and played a prominent
+role in local parish life; and when Ann married, she married into
+a quite wealthy family. Her husband, Thomas Griffiths, brought
+with him to Dolwar Fach, on his marriage to Ann, six silver spoons.
+Until then, the kitchenware at Dolwar had been of pewter and wood,
+with no silverwar
+
+=== SOURCE: https://specialcollections-blog.lib.cam.ac.uk/?p=12423
+TITLE: The return of Mary Jones’ Bible to Bala – Cambridge University Library Special Collections
+The return of Mary Jones’ Bible to Bala
+Posted on 4 April 2016 by Special Collections
+The Mary Jones Bible returned to Bala, Wales, on 18 March and was on show to the public until 20 March. The Bible left Bala 215 years ago in Mary’s possession. In 1800, when she was only 15 years old, Mary walked over twenty miles barefoot from Llanfihangel y Pennant to Bala to buy herself a Welsh Bible from Rev Thomas Charles. The story of her walk inspired Rev Charles to found the British and Foreign Bible Society (now Bible Society ) in 1804.
+Bibles were scarce and expensive, and as Mary was from a poor family she had to save for six years to afford one. When Mary met Rev Charles, her determination to have her own Bible in Welsh profoundly impacted on him, and he wanted to help other people who – like Mary – longed for bibles in their mother tongue, but faced barriers in getting them.
+Dr Onesimus Ngundu with Mary Jones’ Bible at a Bala primary school
+Mary’s original Bible is kept in the Bible Society Archives at Cambridge University Library. Its guardian who took the Bible back to Bala after over 200 years is the Bible Society Librarian, Dr Onesimus Ngundu. On Friday 18 March he, along with local members of the Bible Society, visited six schools with the Bible.
+From 3pm the Bible was taken to Barclays Bank in Bala, which stands on the site of Thomas Charles’ house where Mary Jones received her Bible. On Saturday 19 March over 1,000 people came between 10:00am and 4:00pm to view the Bible at the Mary Jones World visitor centre , recently opened by the Bible Society in Llancycil, Bala. Mary’s story is behind the translation of the Bible into over 2000 languages from all around the world.
+Dr Onesimus Ngundu with Mary Jones’ Bible and members of the Bible Society, Bala
+-->
+4
+Bible Society , Events , Special Collections
+Bala , Bible Society , Mary Jones Bible
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/69e1c1ff-047c-4581-b279-b2298865bc89 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.christianodyssey.com/history/biblesociety.htm
+TITLE: Christian Odyssey 2005-2014 - PDF files - GCI Archive
+(opened as https://archive.gci.org/articles/christian-odyssey-back-issues-pdf-files/)
+Christian Odyssey 2005-2014 - PDF files - GCI Archive
+Articles Index – All Article Titles
+Who is God?
+Who is Jesus?
+What Jesus taught
+The Bible
+Why the church?
+Christian beliefs
+Christian living
+The future
+The Old and New Covenants
+33-Page Article Index
+Resources GCI Website
+GCI Update
+GCI Resources Website
+GCI Equipper
+Grace Communion Seminary
+Ambassador College of Christian Ministry
+GCI Tech Blog
+Contact Us
+Articles By Category
+Full Article Index
+Who Is God?
+The Message of Jesus
+The Bible
+Why the Church?
+Discipleship, Spiritual Growth, and Christian Living
+A Christian View of Old Testament Laws
+Bible prophecy
+Books and Booklets
+The Gospels
+Acts of the Apostles
+Epistles
+Revelation
+The Torah
+Historical Books
+Books of Poetry
+The Prophets
+Old Testament Laws
+Science
+God
+Jesus Christ
+The Holy Spirit
+Theology
+Discipleship
+Christian Living
+Christian Living Stories
+Church
+Church history
+Youth Ministries
+GCI
+Women in Ministry
+Worship
+Money
+Family
+Prayer
+General
+Trials
+Evangelism
+Short-Term Missions
+Children's Ministry
+Christian Beliefs
+Share This
+Share
+2014
+Winter 2014
+Spring 2014
+Summer 2014
+2013
+Spring 2013
+Summer 2013
+Fall 2013
+2012
+Feb.-March 2012
+April-May 2012
+June-August 2012
+September-November 2012
+Winter 2012-2013
+2011
+Feb-March 2011
+April-May 2011
+June-July 2011
+Aug-Sept 2011
+Oct-Nov 2011
+Dec 2010-Jan 2011
+2010
+Feb-March 2010
+April-May 2010
+June-Aug 2010
+Sept-Nov 2010
+Dec 2010-Jan 2011
+2009
+Feb-March 2009
+April-May 2009
+June-Aug 2009
+Sept-Nov 2009
+Dec 2009-Jan 2010
+2008
+Feb-March 2008
+April-May 2008
+June-July 2008
+Aug-Sept 2008
+Oct-Nov 2008
+Dec 2008-Jan 2009
+2007
+Feb-Mar 2007
+April-May 2007
+June-July 2007
+Aug-Sept 2007
+Oct-Nov 2007
+Dec 2007-Jan 2008
+2006
+January 2006
+February 2006
+March 2006
+April-May 2006
+June-July 2006
+Aug-Sept 2006
+Oct-Nov 2006
+Dec 2006-Jan 2007
+2005
+January 2005
+February 2005
+March 2005
+April 2005
+May 2005
+June 2005
+July-August 2005
+September 2005
+October 2005
+Nov-Dec 2005
+[was-this-helpful]
+Help us provide more content like this by giving today
+Donate
+Scroll to top
+
+=== SOURCE: https://www.bydmaryjonesworld.org.uk/ FAILED <urlopen error [Errno -5] No address associated with hostname>
+
+=== SOURCE: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=jn20030311001&CON_LNG=ENG
+TITLE: AUT - Full View of Record
+AUT - Full View of Record
+Databases of the National Library CR
+Base: AUT
+Logout
+|
+Login
+|
+Databases
+|
+Partial bases
+|
+Preferences
+|
+Feedback
+|
+Help
+Search / Browse
+|
+Results list
+|
+Previous searches
+|
+My e-Shelf
+|
+History
+|
+Add to Basket
+|
+Save / Mail
+AUT - Full View of Record
+Choose format:
+Standard
+--
+MARC
+--
+Name tags
+Record 1 out of 1
+Control no.
+jn20030311001
+Heading
+Jones, Mary, 1784-1866
+Biogr./Hist. data
+Welská církevní činitelka, biblistka.
+Source
+Marie Jonesova a její bible čili Malý začátek velikého díla
+More info
+Wikipedie (Mary Jones and her Bible)
+Wikidata
+ISNI
+Permalink
+http://aleph.nkp.cz/F/?func=direct&doc_number=000170301&local_base=AUT
+System no.
+000170301
+More info:
+© 2015 Ex Libris
+The National Library of the Czech Republic makes its databases available as open data under the CC0 license
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.biblesociety.org.uk/about-bible-society/history/mary-jones/
+https://www.biblesociety.org.uk/content/about_us/our_history/files/mary_jones_walk_guide-2015.pdf
+https://data.bibliotheken.nl/id/thes/p074863037
+https://snaccooperative.org/ark:/99166/w6nf1871
+https://babel.hathitrust.org/cgi/pt?id=mdp.39015068376956&view=1up&seq=822
+https://openlibrary.org/books/OL24194984M
+https://dbn.bn.org.pl/descriptor-details/9810594761005606
+https://id.oclc.org/worldcat/entity/E39PBJfH4vHDCwKXX9FBBKDXh3
+https://openlibrary.org/works/OL3152802A?mode=all
+https://web.archive.org/web/20231208021019/https://www.bydmaryjonesworld.org.uk/
