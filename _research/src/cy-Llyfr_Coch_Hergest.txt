@@ -1,0 +1,457 @@
+=== SOURCE: https://image.ox.ac.uk/show?collection=jesus&manuscript=ms111 FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.rhyddiaithganoloesol.caerdydd.ac.uk/cy/tei-header.php?ms=Jesus111
+TITLE: Pennyn y Fenter Amgodion Testunau Rhydychen, Llsgr. Coleg yr Iesu 111 (Llyfr Coch Hergest) ar gyfer | Rhyddiaith Gymraeg 1300-1425
+Pennyn y Fenter Amgodion Testunau Rhydychen, Llsgr. Coleg yr Iesu 111 (Llyfr Coch Hergest) ar gyfer | Rhyddiaith Gymraeg 1300-1425
+Pennyn y Fenter Amgodio Testunau (TEI) ar gyfer Rhydychen, Llsgr. Coleg yr Iesu 111 (Llyfr Coch Hergest)
+: 'Oxford Jesus College 111 (The Red Book of Hergest): An Electronic Edition' TEI header
+:
+Arts and Humanities Research Council (AHRC),
+Whitefriars, Lewins Mead,
+Bristol BS1 2AE
+0117 987 6500
+Principal Investigator:
+Peter Wynn Thomas
+Transcribed and encoded by
+D. Mark Smith
+Transcribed and encoded by
+Diana Luft
+School of Welsh, Cardiff University
+Cardiff
+2013
+www.rhyddiaithganoloesol.caerdydd.ac.uk
+: Oxford
+: Jesus College
+: 111
+: Oxford, Jesus College 1
+: The Red Book of Hergest
+The manuscript is a compendium of Welsh prose and poetry dating from around the year 1400. It has been referred to as 'the richest single manuscript compilation of medieval Welsh literature' (Lewis 1971: 481), a 'one-volume library', and 'by far the heaviest of the medieval books in Welsh, the largest in its dimensions... and the thickest' Huws (2000: 82).
+Jesus 111 is the work of three scribes and contains a wide variety of texts including narrative and romance material such as all eleven tales of the Mabinogion corpus, the Charlemagne material, Ystoria Bown de Hamtwn , Amlyn ac Amig and Saith Doethion Rhufain . It also contains the historical texts Ystoria Dared , Brut y Brenhinoedd , Brut y Tywysogion , and Brut y Saeson , a collection of medical texts attributed to the Physicians of Myddfai, the instructional text on Hwsmonaeth , the geographical text Delw'r Byd , a grammar, and prophecies, triads, and proverbs.
+Daniel Huws (2000: 82) suggests that the reasoning behind the selection of texts was 'to gather into one book the classics of Welsh literature', and that legal and religious material was deliberately passed over in the collection because the patron already possessed manuscripts containing these texts. D. Simon Evans (1959: xxxvii) proposed that Llyfr Coch Talgarth (Llanstephan 27), a collection of religious texts in the same hands as this manuscript, may be the companion manuscript that supplied the religious material. Images of this manuscript are availale online at the 'Early Manuscripts at Oxford University' website at http://image.ox.ac.uk/list?collection=jesus.
+Gathering
+Page
+Columns
+Contents
+Hand
+1
+1r-8r
+1-29.39
+Ystoria Dared
+Red Book hand A
+1
+8r
+29.39-30
+Ystoria Dared
+Hywel Fychan
+2-3
+8v-26v
+31-104
+Brut y Brenhinoedd
+Red Book hand A
+folios missing
+3-6
+27r-58r
+105-230.11
+Brut y Brenhinoedd
+Red Book hand AI
+6-8
+58r-89v
+230.20-319, 340-376.8
+Brut y Tywysogion
+Red Book hand A
+8
+89v-90r
+376.9-377.18
+Gildas Hen Broffwyd
+Hywel Fychan
+8
+90r-90v
+377.23-380
+Cantrefi a Chymydau Cymru
+Hywel Fychan
+9
+91r-98r
+381-409
+Ystoria Carolo Magno: Chronicl Turpin
+Red Book hand A
+9-10
+98r-111r
+409-460
+Ystoria Carolo Magno: Rhamant Otfel
+Red Book hand A
+10
+111r-114v
+460-475
+Ystoria Carolo Magno: Cân Rolant
+Red Book hand A
+A note in YCM states that a leaf is missing here. According to Gifford Charles Edwards's collation of the manuscript, however, there is no leaf missing; rather, the catchword at the bottom of 114v does not correspond to the first word of 115r.
+11
+115r-117r
+476-484
+Ystoria Carolo Magno: Cân Rolant
+Red Book hand A
+11
+117r-121v
+484-502
+Ystoria Carolo Magno: Chronicl Turpin
+Red Book hand A
+11
+121v-125r
+502-516
+Delw'r Byd
+Hywel Fychan
+single
+125r-125v
+516-518
+Chronicle
+Hywel Fychan
+12
+126r-127v
+520-527
+Hwsmonaeth
+Hywel Fychan
+12
+127v-134v
+527-555
+Saith Doethion Rhufain
+Hywel Fychan
+12-13
+134v-138v
+555-571
+Breuddwyd Rhonabwy
+Hywel Fychan
+13
+139r-141r
+571a-577
+Proffwydoliaeth Sibli Ddoeth
+Hywel Fychan
+13
+141r-142v
+577-583
+Kyvoessi myrdin a gwendyd y chwaer , not transcribed
+Hywel Fychan
+13
+143r
+584-585
+Gwasgardgerd vyrdin yn y bed , not transcribed
+Hywel Fychan
+13
+143r
+585
+Sant Awstin am dewder y ddaear
+Hywel Fychan
+13
+143r
+585
+Hyn a ddywedodd yr Enaid
+Hywel Fychan
+13
+143r-144r
+585-588
+Yr Eryr yng Nghaer Septon
+Hywel Fychan
+13
+144r
+588
+Trioedd Ynys Prydain
+Hywel Fychan
+13
+144r
+588-589
+Pan aeth llu i Lychlyn
+Hywel Fychan
+13
+144r-147r
+589-600
+Trioedd Ynys Prydain
+Hywel Fychan
+13
+147r
+600
+Cas Bethau
+Hywel Fychan
+13-14
+147r-148r
+600-604
+Enwau ac Anrhyfeddodau Ynys Prydain
+Hywel Fychan
+14
+148v
+blank
+14-15
+149r-154r
+605-626
+Ystoria Carolo Magno: Pererindod Siarlymaen
+Red Book hand A
+15-16
+154v-161v
+627-655
+Owain
+Hywel Fychan
+16-17
+161v-172r
+655-697
+Peredur
+Hywel Fychan
+17
+172r-174r
+697-705
+Breuddwyd Macsen
+Hywel Fychan
+17
+174r-175r
+705-710
+Cyfranc Lludd a Llefelys
+Hywel Fychan
+17
+175r-179v
+710-726
+Y gainc gyntaf
+Hywel Fychan
+17-18
+179v-182v
+726-739
+Yr ail gainc
+Hywel Fychan
+18
+182v-185v
+739-751
+Y drydedd gainc
+Hywel Fychan
+18
+185v-190r
+751-769
+Y bedwaredd gainc
+Hywel Fychan
+18-19
+190r-200r
+769-809
+Geraint
+Hywel Fychan
+19-20
+200v-210r
+810-844
+Culhwch ac Olwen
+Hywel Fychan
+20-22
+210r-231r
+845-928
+Ystoria Bown de Hamtwn
+Hywel Fychan
+22
+231r-233v
+928-939
+Meddyginiaethau
+Hywel Fychan
+22
+233v
+939
+Y Misoedd
+
+
+=== SOURCE: https://web.archive.org/web/20210720153651/http://www.rhyddiaithganoloesol.caerdydd.ac.uk/cy/tei-header.php?ms=Jesus111 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.maryjones.us/ctexts/hindex.html
+TITLE: The Red Book of Hergest
+The Red Book of Hergest
+The Red Book of Hergest
+Llyfr Coch Hergest
+Written on vellum, 13 3/8" x 8 1/4", 362 folios. Bicolumnar, numbered 1--1442. Mostly written between 1375-1425, it is the work of on Hywel Fychan fab Hywel Goch of Fuellt, for his employer, Hopcyn ap Tomas ap Einion of Ynys Tawe. So called for the red leather binding, rebound again in moroccan leather added in 1851, and for the house of Hergest, Herfordshire, where it was compiled. Presented in 1701 to Jesus College, Oxford, by a Rev. T. Wilkins, of Llanbleithain, Glamorgan in Wales. It is best known as the source of the Mabinogion , as well as having much of its poetry reproduced in The Four Ancient Books of Wales . Images of the great text can be found here .
+In 2007, the entirety of the prose texts from the manuscript were put online by the "Rhyddiaith Gymraeg 1350�1425" (Welsh Prose) project by the University of Wales. The hyperlinks below in the Cymraeg column will redirect to that site. The poetry, however, is hosted on the present site, with translations by Skene.
+The majority of the translations I am using here are from The Four Ancient Books of Wales , by W. F. Skene, 1868. Unfortunately, they are probably not the most accurate translations, but they are the only ones which, to my knowledge, are public domain. (Even at that I'm not sure, though the book is well out of print.)
+The contents of the book are thus:
+Columns
+Cynhwysion (Cymraeg)
+Contents (English)
+Histories:
+1.1-30.12
+Dares Phrygius
+On the Fall of Troy
+31.1-230.11
+Ystorya Brenhined y Brytanyeit
+The History of the Kings of Britain by Geoffrey of Monmouth
+230.20-367.8
+Brut y Tywyssogion
+The Chronicle of the Princes
+367.10-377.18
+"Gyldas hen broffwyt y brytanyeit"
+Excerps from "Ruin and Conquest of Britain"
+377.19-380
+Dechreu Cantreuoed Ae Chymydeu
+The Counties of Wales
+Ystoria de Carolo Magno: the History of Charlemagne
+381.1-409.22
+Cronicl Turpin
+Pseudo-Turpin's Chronicle
+409.23-460.8
+Rhamant Otfel
+The Romance of Otuel
+460.9-484.21
+C�n Rolant
+The Song of Roland
+484.22-502.16
+Cronicl Turpin
+Pseudo-Turpin's Chronicle resumes
+Miscellania:
+502.19-516 1.26
+Delw�r Byd
+Henry Huntington's The Image of the World
+516.28-518.14
+Cronicl
+A Brief Chronicle
+520--527.39
+Hen Draethawd ar Hwsmonaeth
+Advice from a Wise Man to his Son
+527.40-556.9
+Chwedleu seith Doethon Rufein
+The Seven Sages of Rome
+555.10-571.23:
+Breudwyt Ronabwy
+The Dream of Rhonabwy
+571.1--577.6
+Proffwydolyaeth Sibli doeth
+Prophecies of Sibyll
+Poetry associated with Myrddin:
+577.7--583.38
+Kyuoessi myrdin ag6endyd ych6aer
+Dialogue Between Myrddin and His Sister Gwenddydd
+584
+Gwasgargerd vyrdin yny bed
+Lament of Myrddin in his Grave
+Miscellania:
+585 1.24
+Sant Awstin am dewder y ddaear
+That Which St Austen Said Concerning the World's Width
+585 1.39-588
+Proffwydolyaeth yr Eryr
+Prophecy of the Eagle
+Triads:
+588.27
+Tri Dynyon a Gawssant Gampeu Adaf
+The Hergest Triads
+588.41
+Pann aeth llu y lychlyn
+When a Host Went Up to Llychlyn
+590.34
+Dechreu y trioedd y rei hynn
+"Here Begin the Noble Triads"
+596
+Trioed y meirch
+Triads of the Horses
+598
+Trioed heuyt yw y rei hynn
+These are also triads
+600.16-604.25
+Enweu Ynys Prydein
+The Names of the Isle of Britain
+Romances
+605
+Pererindod Siarlymaen
+The Pilgrimage of Charlemagne
+627
+Chwedyl Iarlles y Ffynawn
+Owain
+655
+Peredur fab Efrawc
+Peredur
+697
+Breuddwyd Macsen
+The Dream of Maxen
+705.28-710.14
+Cyfranc Lludd a Lleuelys
+The Adventure of Lludd and Llefelys
+The Four Branches of the Mabinogi
+710.15
+Pwyll Pendeuc Dyfed
+Pwyll, Lord of Dyfed
+726.42
+Branwen uerch Llyr
+Branwen, Daughter of Llyr
+739.34
+Manawyddan ap Llyr
+Manawyddan, Son of Llyr
+751.13
+Math fab Mathonwy
+Math, son of Mathonwy
+Other Romances
+769.7
+Gereint
+Gereint
+810
+Culhwch ac Olwen
+Culhwch and Olwen
+845-928.8
+Ystoria Bown de Hamptwn
+Bevis of Hampton
+Medical Texts: Meddygion Myddfai
+928.11
+Meddygion Myddfai
+The Physicians of Myddfai's Medical Book
+939.6
+Y Misoedd
+The Months
+941.1
+Gollwng Gwaed
+Bloodletting
+941.29
+Meddyginiaethau
+Remedies
+945.27
+Campau�r Cennin
+The Achievments of the Leek
+947.25
+Ansoddau�r Trwnc
+Urinalysis
+950.21
+Meddyginiaethau
+Remedies
+956.9
+Llythyr Aristotlys at Alecsander: Rheolau Iechyd
+A Letter from Aristotle to Alexander: Rules for Health
+Miscellania:
+961.1
+Diharebeu
+Welsh Proverbs
+975.8
+Imago Mundi
+Image of the World
+998.40
+O�r Ddaear hyd at y Lloer
+Distance of the Earth to the Moon
+999.19-1019
+Brut y Saesson
+The Chronicle of the Saxons
+1020-1022.9
+Gwrtheyrn Gwrtheneu to Ieuan Vrehnin
+Chronicle from Vortigern to King John
+1022 1.9--1025:
+(blank)
+(blank)
+Poetry
+1026
+Ymddiddan Lywelyn a Gwrnerth
+The Dialogue of Llewellyn and Gwrnerth
+1028
+Eiru mynyd
+The Mountain Snow
+Poems Attributed to Llwyarch Hen:
+1030
+Bit goch crib keilyawc
+"Let the cock's comb be red"
+1031
+Gnawt gwynt or deheu
+"Usual is the Wind"
+Kalangaeaf kalet grawn
+"The Calends of Winter"
+1032
+Baglawc bydin bagwy onn
+"Entangling Is the Snare"
+1033
+Gorwyn blaen onn
+"Bright are the Ash-tops"
+1034
+Goreiste ar vrynn aeruyn uymbryt
+"Sitting High Upon a Hill"
+
+
+=== SOURCE: https://web.archive.org/web/20140917202835/http://www.celtnet.org.uk/ancient_books/cynnwys_llyfr_coch.html FAILED skipped: web.archive.org keeps failing
