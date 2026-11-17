@@ -30,7 +30,7 @@ html.cy .l-en, html:not(.cy) .l-cy { display: none !important }
 .quiz .q-top, .game-box .q-top { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-family: var(--f-mono); font-size: .78rem; color: var(--muted) }
 .quiz .q-bar { height: 4px; background: var(--line); border-radius: 2px; overflow: hidden }
 .quiz .q-bar i { display: block; height: 100%; background: var(--dragon); transition: width .4s }
-.quiz h3 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.15 }
+.quiz h2, .quiz h3 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); line-height: 1.15 }
 .quiz .q-ctx { color: var(--muted) }
 .answers { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: .6rem }
 @media (max-width: 520px) { .answers { grid-template-columns: 1fr } }
@@ -287,3 +287,4 @@ a.chip { text-decoration: none; color: inherit }
 @media (min-width: 701px) { figure.photo.portrait.top-dup { display: none } }
 /* the words at the top keep clear of a framed picture on the right (it is never wider than 30vw) */
 @media (min-width: 701px) { .era-hero:has(> .hero-art.framed) > .wrap > * { max-width: calc(100% - 30vw - 2.5rem) } }
+.shelf-chips .chip[aria-current] { background: var(--ink); color: var(--night); border-color: var(--ink); font-weight: 700 }

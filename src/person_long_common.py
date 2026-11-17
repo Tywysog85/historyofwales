@@ -14,7 +14,8 @@ def fig(f, by, lic, en, cy, w, h):
 
 
 def wp(title, slug, note_en, note_cy):
-    """A chip for the English Wikipedia article (read in full for the page)."""
+    """OLD: a chip for an English Wikipedia article. Do not use for anything new: Wikipedia is never a source on this
+    site (EDITORIAL.md "No Wikipedia"), and the build stops on new ones. Kept only until the old chips are replaced."""
     return dict(short=("Wikipedia", "Wikipedia"), t=title, by=("Wikipedia", "Wikipedia"), note=(note_en, note_cy),
                 url="https://en.wikipedia.org/wiki/" + slug, lang="en")
 

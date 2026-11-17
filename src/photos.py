@@ -86,3 +86,9 @@ PLACE_PHOTOS.update({
  "dyfi-furnace": ("Dyfi furnace waterwheel - geograph.org.uk - 4106916.jpg", "The waterwheel of Dyfi Furnace, built about 1755 at Furnace near Machynlleth", "Olwyn ddŵr Ffwrnais Dyfi, a godwyd tua 1755 yn Ffwrnais ger Machynlleth", "Rob Farrow, CC BY-SA 2.0"),
  "llywernog": ("Llywernog Silver-Lead Mine Museum- waterwheels (geograph 5725660).jpg", "The waterwheels of the Llywernog silver-lead mine near Ponterwyd", "Olwynion dŵr mwynfa arian a phlwm Llywernog ger Ponterwyd", "Martin Bodman, CC BY-SA 2.0"),
 })
+
+# The places of The Copper Kingdom (src/copper.py)
+PLACE_PHOTOS.update({
+ "amlwch-port": ("Amlwch 1890.jpg", "Amlwch and its harbour about 1890, from the National Library of Wales", "Amlwch a’i harbwr tua 1890, o Lyfrgell Genedlaethol Cymru", "National Library of Wales, CC0"),
+ "waterfront-museum": ("National Waterfront Museum, Swansea - geograph.org.uk - 3954481.jpg", "The National Waterfront Museum on Swansea’s old docks", "Amgueddfa Genedlaethol y Glannau ar hen ddociau Abertawe", "Jaggery, CC BY-SA 2.0"),
+})

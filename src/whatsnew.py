@@ -8,6 +8,18 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Black Book of Carmarthen, poem by poem, in full", "Llyfr Du Caerfyrddin, cerdd wrth gerdd, yn llawn",
+     "Twenty-one more poems of the Black Book of Carmarthen, the oldest book written wholly in Welsh, now have pages of their own, each printed in full in the Welsh of the manuscript, most of them beside the English translation D. Silvan Evans made for Skene in 1868: Ysgolan the scholar in black, the morning prayer before the road to Rome, the curse on the tree that took Gwallawg’s eye, the song of Hywel ap Goronwy that names the lands of Wales, two poems of Cynddelw, and the hymn in which all creation blesses God.",
+     "Mae gan un ar hugain yn rhagor o gerddi Llyfr Du Caerfyrddin, y llyfr hynaf a ysgrifennwyd yn gyfan gwbl yn Gymraeg, eu tudalennau eu hunain bellach, pob un wedi’i hargraffu’n llawn yng Nghymraeg y llawysgrif, a’r rhan fwyaf wrth ochr y cyfieithiad Saesneg a wnaeth D. Silvan Evans i Skene yn 1868: Ysgolan yr ysgolhaig mewn du, y weddi fore cyn y ffordd i Rufain, y felltith ar y pren a dynnodd lygad Gwallawg, cân Hywel ap Goronwy sy’n enwi tiroedd Cymru, dwy gerdd gan Gynddelw, a’r emyn lle mae’r greadigaeth i gyd yn bendithio Duw.",
+     "text-du-dy-farch.html"),
+    ("2026-11-17", "The Book of Taliesin, poem by poem, in full", "Llyfr Taliesin, cerdd wrth gerdd, yn llawn",
+     "Thirty-one more poems of the Book of Taliesin now have pages of their own, each printed in full in the Welsh of the manuscript beside the English translation made for Skene’s Four Ancient Books of Wales in 1868: the song of the mead and the song of the ale, the chair of Taliesin, the riddle of the wind, the fair things of Taliesin, the poems to Gwallawg, the prophecies of Cadwaladr, the poems on Alexander the Great, and many more.",
+     "Mae gan un ar ddeg ar hugain yn rhagor o gerddi Llyfr Taliesin eu tudalennau eu hunain bellach, pob un wedi’i hargraffu’n llawn yng Nghymraeg y llawysgrif wrth ochr y cyfieithiad Saesneg a wnaed ar gyfer Four Ancient Books of Wales Skene yn 1868: canu y medd a chanu y cwrw, cadair Taliesin, pos y gwynt, addfwynau Taliesin, y cerddi i Wallawg, darogan Cadwaladr, y cerddi am Alecsander Fawr, a llawer mwy.",
+     "text-canu-y-medd.html"),
+    ("2026-11-17", "The Copper Kingdom", "Teyrnas y Copr",
+     "A new long read: how Mynydd Parys on Anglesey became the greatest copper mine on earth and Swansea became Copperopolis, from the Bronze Age miners of the Great Orme to the Great Lode of 1768, Twm Chwarae Teg and the copper-bottomed navy, the Parys pennies and the smoke of the Tawe.",
+     "Darlleniad hir newydd: sut y daeth Mynydd Parys ym Môn yn fwynfa gopr fwyaf y ddaear ac Abertawe yn Copperopolis, o fwynwyr Oes yr Efydd ar y Gogarth i Wythïen Fawr 1768, Twm Chwarae Teg a’r llynges â’i gwaelodion copr, ceiniogau Parys a mwg y Tawe.",
+     "story-copper-kingdom.html"),
     ("2026-11-17", "Four more battles, from Heavenfield to Shrewsbury", "Pedair brwydr arall, o Gantscaul i Amwythig",
      "Four more battles now have the full story: Cadwallon’s last battle by the Roman Wall, which the Welsh Annals call Cantscaul; Buttington, where the Welsh and English starved out a Viking army; Rhys ap Tewdwr’s last battle at Brecon; and Shrewsbury, where Owain Glyndŵr’s ally Harry Hotspur fell.",
      "Mae’r hanes llawn gan bedair brwydr arall bellach: brwydr olaf Cadwallon wrth Fur Rhufain, a eilw Annales Cambriae yn Gantscaul; Tal-y-bont, lle newynodd y Cymry a’r Saeson fyddin o Lychlynwyr; brwydr olaf Rhys ap Tewdwr yn Aberhonddu; ac Amwythig, lle syrthiodd Harri Hotspur, cynghreiriad Owain Glyndŵr.",

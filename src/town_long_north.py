@@ -439,7 +439,7 @@ LONG = {
 PEOPLE = {
     "town-holyhead": ["cybi"],
     "town-llangefni": ["ednyfed-fychan"],
-    "town-amlwch": ["thomas-williams-llanidan"],
+    "town-amlwch": ["thomas-williams-llanidan", "jonathan-roose"],
     "town-aberffraw": ["llywelyn-fawr", "gruffudd-ap-cynan"],
     "town-menai-bridge": [],
     "town-penmynydd": ["rhys-gwilym-ap-tudur", "ednyfed-fychan", "harri-tudur"],

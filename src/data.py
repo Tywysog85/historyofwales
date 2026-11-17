@@ -157,8 +157,8 @@ EVENTS = [
   "Thomas Telford’s aqueduct carries the canal 38 metres above the River Dee.",
   "Mae traphont ddŵr Thomas Telford yn cario’r gamlas 38 metr uwchben Afon Dyfrdwy.",0,"pontcysyllte","Pontcysyllte_Aqueduct"),
  ("industrial",1831,0,0,"06-03","The Merthyr Rising","Gwrthryfel Merthyr",
-  "Workers seize Merthyr and raise the red flag. Dic Penderyn is hanged in Cardiff.",
-  "Mae gweithwyr yn cipio Merthyr ac yn codi’r faner goch. Crogir Dic Penderyn yng Nghaerdydd.",1,"merthyr","Merthyr_Rising"),
+  "Workers seize Merthyr and raise the red flag. Ten weeks later, on 13 August, Dic Penderyn is hanged in Cardiff.",
+  "Mae gweithwyr yn cipio Merthyr ac yn codi’r faner goch. Ddeg wythnos yn ddiweddarach, ar 13 Awst, crogir Dic Penderyn yng Nghaerdydd.",1,"merthyr","Merthyr_Rising"),
  ("industrial",1839,0,0,"11-04","Newport and Rebecca","Casnewydd a Merched Beca",
   "Chartists march on Newport and are fired upon. In the west, the Rebecca Rioters, dressed as women, smash tollgates.",
   "Mae’r Siartwyr yn gorymdeithio ar Gasnewydd ac yn cael eu saethu. Yn y gorllewin, mae Merched Beca, wedi’u gwisgo fel menywod, yn chwalu tollbyrth.",0,"","Newport_Rising"),
@@ -259,8 +259,8 @@ EVENTS = [
   "Richard Rogers’s slate-and-timber debating chamber opens on St David’s Day in Cardiff Bay.",
   "Mae siambr drafod Richard Rogers, o lechi a phren, yn agor ar Ddydd Gŵyl Dewi ym Mae Caerdydd.",0,"senedd","Senedd_building"),
  ("modern",2011,0,0,"03-03","Law-making powers","Pwerau deddfu",
-  "A referendum gives the Assembly full law-making powers, and Welsh gains official status in Wales.",
-  "Mae refferendwm yn rhoi pwerau deddfu llawn i’r Cynulliad, ac mae’r Gymraeg yn cael statws swyddogol yng Nghymru.",0,"","2011_Welsh_devolution_referendum"),
+  "A referendum gives the Assembly full law-making powers, weeks after the Welsh Language Measure gave Welsh official status in Wales.",
+  "Mae refferendwm yn rhoi pwerau deddfu llawn i’r Cynulliad, wythnosau ar ôl i Fesur y Gymraeg roi statws swyddogol i’r Gymraeg yng Nghymru.",0,"","2011_Welsh_devolution_referendum"),
  ("modern",2020,0,0,"05-06","Senedd Cymru","Senedd Cymru",
   "The Assembly becomes the Welsh Parliament, Senedd Cymru.",
   "Daw’r Cynulliad yn Senedd Cymru.",1,"senedd","Senedd"),
@@ -726,6 +726,9 @@ EVENTS = sorted(EVENTS + _SLE, key=lambda ev: ev[1])
 # ---------- Silver in the hills (src/silver.py): the King’s Mint and the Mines Royal Act ----------
 from silver import EVENTS as _SVE
 EVENTS = sorted(EVENTS + _SVE, key=lambda ev: ev[1])
+# ---------- The Copper Kingdom (src/copper.py): copper bolts, the Parys pennies and the smoke trial ----------
+from copper import EVENTS as _CUE
+EVENTS = sorted(EVENTS + _CUE, key=lambda ev: ev[1])
 
 # ---------- The Druids (src/druids.py) ----------
 from druids import EVENTS as _DRE

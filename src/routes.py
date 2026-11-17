@@ -46,6 +46,7 @@ SECTIONS = {
 # English ending in Welsh too. The SHIM below carries the same table, so links made by scripts agree.
 CY_NAMES = {
     "story-silver-and-lead": "arian-a-phlwm",
+    "story-copper-kingdom": "teyrnas-y-copr",
 }
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top
@@ -134,14 +135,14 @@ def shim():
             'if(b==="index")p=g==="cy"?"/cy/":"/";else if(I[b])p="/"+g+"/"+T[I[b]][k]+"/";'
             'else{var i=b.indexOf("-"),x=i>0?b.slice(0,i):"";p=T[x]?"/"+g+"/"+T[x][k]+"/"+(k&&W[b]?W[b]:b.slice(i+1)):"/"+g+"/"+b}return p+r}'
             'window.hcRoute=R;'
-            'function fa(a){if(a.hasAttribute("hreflang"))return;var h=a.getAttribute("href");if(h==null||h.charAt(0)==="#")return;var n=R(h);if(n!==h)a.setAttribute("href",n)}'
+            'function fa(a){if(a.hasAttribute("hreflang"))return;var h=a.getAttribute("href");if(h==null||h==="#")return;var n=h.charAt(0)==="#"?P+S+h:R(h);if(n!==h)a.setAttribute("href",n)}'
             'function sc(n){if(n.nodeType!==1)return;if(n.tagName==="A"&&n.hasAttribute("href"))fa(n);if(n.querySelectorAll)[].forEach.call(n.querySelectorAll("a[href]"),fa)}'
             'try{new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="attributes")sc(m.target);else[].forEach.call(m.addedNodes,sc)})})'
             '.observe(d.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:["href"]})}catch(e){}'
             'd.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href]");if(!a)return;fa(a);var h=a.getAttribute("href")||"";'
             'if(h.charAt(0)==="#"){a.setAttribute("href",P+S+h);return}'
             'var u=a.href.split("#"),N=function(x){return x.split("#")[0]};'
-            'if(u.length>1&&N(u[0])===N(location.href))a.setAttribute("href",P+S+"#"+u.slice(1).join("#"))},true)})()</script>\n')
+            'if(u.length>1&&(N(u[0])===N(location.href)||(a.origin===location.origin&&a.pathname===P&&!a.search)))a.setAttribute("href",P+S+"#"+u.slice(1).join("#"))},true)})()</script>\n')
 
 
 HEAD = '<base href="/">\n' + shim()
@@ -160,10 +161,24 @@ def relocate(pages, base_url):
     out = {}
     for name, doc in pages.items():
         if name.endswith(".html") and doc.lstrip().lower().startswith("<!doctype html"):
-            doc = rewrite(_head(doc), names, base_url)
+            doc = in_page(rewrite(_head(doc), names, base_url), url_for(name))
         out[file_for(name)] = doc
     assert len(out) == len(pages), "two pages would share one address"
     return out
+
+
+_KEEP = re.compile(r"(<(script|style|template)\b.*?</\2\s*>)", re.S | re.I)
+_IN_PAGE = re.compile(r'(<a\b[^>]*?\shref=")#([^"]+")')
+
+
+def in_page(doc, url):
+    """Every page has <base href="/">, so a plain "#part" link would point at the home page: copying it (right-click,
+    Copy link) or following it with scripts off went to https://historyofwales.cymru/#part (third audit, 17 Nov 2026).
+    Write the page's own address in front of it. Only <a> links outside scripts; <use href="#icon"> stays as it is."""
+    parts = _KEEP.split(doc)
+    for i in range(0, len(parts), 3):   # split() with two groups: text, whole block, tag name, text...
+        parts[i] = _IN_PAGE.sub(lambda m: m.group(1) + url + "#" + m.group(2), parts[i])
+    return "".join(p for i, p in enumerate(parts) if i % 3 != 2)
 
 
 def rewrite_text(text, pages, base_url):
@@ -291,7 +306,21 @@ def redirects(names):
     for pre, (en, cy, _) in SECTIONS.items():
         rules.append(f"/{pre}-:slug.html /en/{en}/:slug 301")
         rules.append(f"/cy/{pre}-:slug.html /cy/{cy}/:slug 301")
+    # A folder with no page of its own (/en/places/, a shortened address someone types or a crawler tries) goes to the
+    # page that lists what is in it; /en/ goes home (third audit, 17 November 2026). 302, so a real folder page can
+    # take over later (check_redirects() would then stop the build until the rule is taken out).
+    for pre, page in FOLDER_PAGE.items():
+        en, cy, _ = SECTIONS[pre]
+        for lang, folder in (("en", en), ("cy", cy)):
+            name = page if lang == "en" else "cy/" + page
+            if name in names:
+                rules += [f"{src} {url_for(name)} 302" for src in (f"/{lang}/{folder}/", f"/{lang}/{folder}") if src != url_for(name)]
+    rules += ["/en/ / 302", "/en / 302"]
     return rules
+
+
+# The page a folder without its own page sends people to (redirects() above).
+FOLDER_PAGE = {"place": "sites.html", "event": "timeline.html", "era": "timeline.html", "battle": "battles.html"}
 
 
 def _rule_regex(src):
