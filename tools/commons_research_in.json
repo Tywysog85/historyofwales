@@ -1,27 +1,30 @@
 {
  "branch": "claude/project-thread-dzh6rd",
- "out": "_research/copperpics",
- "per_search": 25,
+ "out": "_research/copperpics2",
+ "per_search": 20,
  "categories": [
-  "Parys Mountain",
-  "Parys Mine Company tokens",
-  "Hafod Copperworks",
-  "John Warwick Smith",
-  "Amlwch Port",
-  "Copper industry in Swansea",
-  "Great Orme Mines",
-  "Kilvey Hill"
+  "Category:Parys Mountain",
+  "Category:Parys Mine Company tokens",
+  "Category:Hafod Copperworks",
+  "Category:John Warwick Smith",
+  "Category:Amlwch Port",
+  "Category:Copper industry in Swansea",
+  "Category:Kilvey Hill",
+  "Category:Julius Caesar Ibbetson",
+  "Category:Copperworks in Swansea",
+  "Category:Manillas"
  ],
  "searches": [
-  "Parys Mine Warwick Smith",
-  "Parys mountain painting 1790",
-  "Parys copper mine engraving",
-  "Anglesey druid halfpenny 1787",
-  "Hafod copperworks Swansea 19th century",
-  "Swansea copper works smoke engraving",
-  "John Henry Vivian",
-  "Amlwch harbour copper",
-  "Morfa copperworks rolling mill"
+  "Parys Mine filetype:bitmap",
+  "Paris mine Anglesey filetype:bitmap",
+  "Ibbetson Parys filetype:bitmap",
+  "Warwick Smith Anglesey filetype:bitmap",
+  "Anglesey penny 1787 druid filetype:bitmap",
+  "Swansea copper works filetype:bitmap",
+  "Hafod copper works filetype:bitmap",
+  "manilla bracelet copper filetype:bitmap",
+  "Kilvey Hill filetype:bitmap",
+  "Amlwch Port copper filetype:bitmap"
  ],
  "files": []
 }
