@@ -470,6 +470,12 @@ Three pages: `literature.html` (the ages of Welsh literature, with a cynghanedd 
 - Phones get their own flight path so the dragon never covers the text.
 - Visitors who turn on "reduce motion", or whose device cannot draw 3D, see the painted mountain, castle and flag dragon instead.
 
+### Lining up the top of the home page on one edge (17 November 2026)
+Ifan asked for the title, the introduction box, "Where to begin", the search box and the three cards to line up.
+- **One column**: the introduction box (`.hero .sub p.intro`) and `.begin` share the same width (`50rem`, or `min(50rem, 56vw)` on screens 1100px and wider), and the box no longer pokes out to the left with a negative margin. The box's edge now sits on the same line as "Cymru" and the cards. Rules at the end of `src/v6.css`.
+- **Card titles the same height with CSS subgrid**: `.begin-row` has two rows, and each `.begin-card` spans both with `grid-template-rows: subgrid`. The title row is then as tall as the tallest title in any card, so every description starts at the same height, whichever language or screen size makes a title wrap. Phones (one card per row) skip it. Browsers without subgrid simply show the old layout.
+- To check alignment, measure edges in Playwright with `getBoundingClientRect()` on `.hero h1 span`, `.hero p.intro`, `.begin` and `.begin-new`, at 390, 840, 1280 and 1600 px wide, in English and on `/cy/`.
+
 ### A sky that follows the real time of day (November 2026)
 
 The home page sky is drawn in `src/app.js`. `sunOverWales()` works out how high the sun is over mid Wales from the clock alone (no location permission, no network), and `setSky()` blends between four palettes in `SKIES` (night, dawn, day, dusk) once a minute. Every colour in the scene reads from `SKY`, so a new palette is one line. To preview one, add `?sky=night`, `?sky=dawn`, `?sky=day` or `?sky=dusk` to the home page address.
