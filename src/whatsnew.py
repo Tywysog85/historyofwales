@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Modern Wales, told in full", "Cymru Fodern, yn llawn",
+     "Every Modern Wales page on the timeline is now a three-minute read, all seventy-one of them: Mametz Wood, Hedd Wyn’s black chair, the Urdd, the women’s peace petition, Penyberth, Epynt, the first Welsh-medium schools, Tryweryn, Tynged yr Iaith and Trefechan Bridge, Aberfan, Gwynfor Evans at Carmarthen, Barry John and that try, Radio Cymru, Gwynfor’s stand and S4C, the miners’ strike, Bryn Terfel, Colin Jackson’s world record and the miners who bought Tower.",
+     "Mae pob tudalen o Gymru Fodern ar y llinell amser yn ddarlleniad tri munud bellach, pob un o’r saith deg un: Coed Mametz, cadair ddu Hedd Wyn, yr Urdd, deiseb heddwch y menywod, Penyberth, Epynt, yr ysgolion Cymraeg cyntaf, Tryweryn, Tynged yr Iaith a Phont Trefechan, Aberfan, Gwynfor Evans yng Nghaerfyrddin, Barry John a’r cais hwnnw, Radio Cymru, safiad Gwynfor ac S4C, streic y glowyr, Bryn Terfel, record byd Colin Jackson a’r glowyr a brynodd y Tŵr.",
+     "event-the-miners-strike.html"),
     ("2026-11-17", "The Industrial age, told in full", "Yr Oes Ddiwydiannol, yn llawn",
      "Every page from the Industrial age on the timeline is now a three-minute read, all seventy-three of them: Mary Jones’s walk, Pontcysyllte, the Merthyr Rising, Rebecca, the Blue Books, Hen Wlad Fy Nhadau, Y Wladfa, the Welsh Not, the quarrymen’s union and the Penrhyn lockout, the Fed, the great revival, Wales beating the All Blacks, the National Library and Museum, the first Grand Slam, Tonypandy, Llanelli 1911, Senghenydd and the peak of coal.",
      "Mae pob tudalen o’r Oes Ddiwydiannol ar y llinell amser yn ddarlleniad tri munud bellach, pob un o’r saith deg tri: taith Mary Jones, Pontcysyllte, Gwrthryfel Merthyr, Rebeca, y Llyfrau Gleision, Hen Wlad Fy Nhadau, Y Wladfa, y Welsh Not, undeb y chwarelwyr a chloi allan y Penrhyn, y Ffed, y diwygiad mawr, Cymru’n curo’r Crysau Duon, y Llyfrgell a’r Amgueddfa Genedlaethol, y Gamp Lawn gyntaf, Tonypandy, Llanelli 1911, Senghennydd ac uchafbwynt y glo.",
