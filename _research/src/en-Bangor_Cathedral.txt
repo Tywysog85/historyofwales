@@ -1,0 +1,290 @@
+=== SOURCE: https://coflein.gov.uk/en/site/43727
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/43727)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+St Deiniol's Cathedral, Bangor;Bangor Cathedral
+Details
+Images
+Related Sites
+Related Archives
+Title St Deiniol's Cathedral, Bangor;Bangor Cathedral
+NPRN 43727
+Map Reference SH57SE
+Grid Reference SH5807372052
+Unitary (Local) Authority Gwynedd
+Old County Caernarfonshire
+Type Of Site CATHEDRAL
+Period Medieval, Post Medieval
+Loading Map
+Description The oldest Cathedral foundation in Britain, St Deiniol's Cathedral was founded around 525 AD on the site of a Celtic clas and dedicated to St Deiniol in about 546.
+The present structure dates back to the early twelfth century when it had an eastern apse and probably an aiseless nave. It has been considerably altered and rebuilt over a long period and was reconstructed by Bishop Skevington (1509-33) who built the existing nave and western bell tower. Bishop Skevington's made arrangements for his heart to be buried near the image of St Deiniol, presumably near the high altar. It is one of the last recorded heart burials in Britain.
+Further eighteenth to nineteenth century work by a "Mr Wyatt", John Hall and John Foster, culminated in Gilbert Scott's restoration of the eastern part of the Cathedral from 1868 to 1880. The central tower that Scott had designed was never completed and finally in 1966/7 ADR Caroe created the existing structure.
+The cathedral contains the Mostyn Christ, a wooden late fifteenth century sculpture of rare iconography, removed from Llanrwst church to Gloddaeth, but possibly the figure described in a poem of 1518 at the Dominican Friary at Rhuddlan. It is a near life-size wooden figure (missing the arms) of Christ, seated and bound, in the last moments before and with the emblems of his Crucifixion. Carvings of this devotional kind are now so rare in Britain that stylistic comparisons for the Northern realism of the exhausted face and torso are not easily made.
+Associated with: city (NPRN 33003).
+Sources include:
+Haslam, Orbach and Voelcker (2009), The Buildings of Wales: Gwynedd. Pevsner Architectural Guide, page 242.
+Richard Suggett, Painted Temples: Wallpaintings and Rood-screens in Welsh Churches, 1200–1800, (RCAHMW 2021), pp. 21, 31, 39, 73, 223, 233.
+RCAHMW 2021
+Resources Download Type Source Description pdf RCAHMW Exhibitions Exhibition panel showing interior view of Bangor Cathedral, produced by RCAHMW for the Royal Welsh Show, 2011.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4027
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+4027
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+27/05/1949
+Date of Amendment
+Name of Property
+Cathedral church of St Deiniol
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Bangor
+Town
+Locality
+Bangor
+Easting
+258078
+Northing
+372059
+Street Side
+Location
+In a sloping oval churchyard below the street.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+This is the oldest cathedral foundation in Britain; founded c525 on the site of a Celtic clas and dedicated to St Deiniol c546. The present structure can be dated back to early C12 when the church had an eastern apse and probably aisles nave. Early in C13 it was given an EE type square ended chancel; Bishop Anian (1267-1305) started the rebuilding of the crossing, central tower and Lady Chapel - the tower was burn down in 1309. Following various rebuildings including work by Bishop Dean and Dean Kyffin in C14 and C15, major reconstruction was carried out by Bishop Skevington (1509-34) who built the existing nave and western bell tower. The Chapter House and Vestry to NE were raised before 1721 with the addition of a Library; this was then remodelled after 1778 by a "Mr Wyatt" with the creation of a Registry. In 1824 a full restoration was begun by John Hall of Bangor along with a somewhat conflicting reordering of the interior by John Foster, a leading Liverpool architect. In 1857 the choir was re-roofed by Henry Kennedy. Gilbert Scott restored the Cathedral from 1868 to 1880 especially the eastern half, including rebuilding of the crossing. The contractors were Beauland of Bradford and later Thompson of Peterborough. The foundations were found to be insufficient to support the tall central tower that Scott designed, nor were there the funds to built it; finally in 1966/7 A D R Caroe created the existing structure.
+Exterior
+Rubble masonry with some dressed stone; mainly lead roofs and crenellated parapets to nave and tower. Diagonal buttresses to bell tower and stepped buttresses to nave with niches to N side; Scott's gabled buttresses with detached shafts to chancel.
+2-bay chancel, transepts, crossing tower, 7-bay nave and west tower. 5-light mullion and transom E window. One 5-light ogee traceried window to S side and 2 smaller C16 windows over the buttress and blocked window remains of the Romanesque church; on the E wall of the S transept beside this is the blocked former chapel opening. The N side has paired and single lancets to vestry with Gothic chimney stacks. The central tower has 2 carved roundels to each face, at W over 4 lancets. The transept gable ends have plate tracery windows, with dog tooth ornament to N. 3-light nave windows with reticulated tracery to aisles; only 6-bays of the clerestory are glazed. Rainwater heads are dated 1791. Blind ogee headed niche over the low SW entrance with 4-order roll and sunk chamfer mouldings, boarded doors and strapwork hinges; similar to N side entrance. 4-stage W tower with stringcourse set offs, crenellated parapet and crocketed finials; clock faces to N & S sides over 3-light belfry openings. 3-light W window with ogee and tear drop tracery; the inscription below reads "Thomas Skevington Episcopus Bangorie Hoc Campaniele et Ecclesiamfieri fecit Ao Partus Virginei - 1532". Square headed W entrance with label and similar boarded doors.
+Interior
+The nave has a 6-bay, 2-order arcade carried on octagonal piers and square bases; linked hoodmoulds. Above this the stone walls are rendered. Oak roof with bosses, crenellated tie beams and stone corbels. Modern inner porches to N and S; slightly off centre 3-order tower arch with steps leading up to a further modern inner porch. Square pulpit with chamfered corners and panelled reliefs; C15 octagonal font on modern platform and with modern canopy. Heavily moulded crossing arches with half-round responds to W; choir screen of 1908 by Oldrid Scott and rood of 1950 by Alban Caroe. The chancel has encaustic tile floor and canopied choir stalls; 5-bay timber lierne roof by Scott. Low blocked doorway to N beside a Netherlandish C17 wood carved statue in blocked window opening; reredos of 1881 by Oldrid Scott. 3-bay hammerbeam roofs to Transepts; S transept serves as the Lady Chapel and has painting (1934) by Brian Thomas set into the former arched opening to the medieval Lady Chapel; a tomb recess in the S wall traditionally contains the body of Owain Gwynedd but it is later than that and seems to relate to the resiting of the body. Two broken medieval stone crucifixes, one to the tomb recess and one to the reredos. Collection of medieval stone carved pieces gathered at the NW end including the well detailed C14 monument to Eva. The Mostyn Christ hangs at the W end of the N arcade, a Bound Rood said to be dated 1518 and possibly from Rhuddlan Priory. Many C19 wall monuments. Three windows have glass by David Evans of Shrewsbury originally made in 1838 for the E window; moved in 1873. S Transept window made in 1885 by Mayer of Munich and present E window by Clayton and Bell (1873).
+Reason for designation
+Sources
+Bangor Cathedral Guide (nd);,
+M L Clarke, Bangor Cathedral, 1979;,
+G Griffiths, Mystery tomb of the last Welsh King, Country Quest, May 1979 p17;,
+M Lewis, Stained Glass in North Wales up to 1850, 1970, p101;,
+Transactions of the Caernarvonshire Historic Society, vol 13, pp26-35;,
+RCAHM, Wales, Caernarvonshire, pp1-8.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://biography.wales/article/s-PRYC-JOH-1828
+TITLE: PRYCE, JOHN (1828-1903), dean of Bangor | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-PRYC-JOH-1828.html)
+PRYCE, JOHN
+(1828-1903), dean of Bangor | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+PRYCE, JOHN
+(1828-1903), dean of Bangor
+Name: John Pryce
+Date of birth: 1828
+Date of death: 1903
+Spouse: Emily Pryce (née Williams)
+Child: Arthur Ivor Pryce
+Parent: Hugh Price
+Gender: Male
+Occupation: dean of Bangor
+Area of activity: Literature and Writing; Religion
+one of the three sons of Hugh Price (the sons altered the spelling of the surname) of Dolgelley; all three were at Dolgelley grammar school, and all three were curates of Dolgelley and masters (for a period extending between them from 1851 to 1864) of their old school. The eldest, HUGH LEWIS PRYCE (1826 - 1895) a graduate (1853) of Queens' College, Cambridge, was rector of Llanfair-yng-Nghornwy, Anglesey, from 1872 till his death on 3 March 1895. The youngest, SHADRACH PRYCE (1833 - 1914), also graduated (1858) from Queens '; he was vicar of Ysbyty Ifan (1864-7), where he published Arweiniad i Eglwys y Plwyf (1867), a translation of a work by bishop Harvey Goodwin; from 1867 till 1894 he was H.M. inspector of Schools in the diocese of S. Davids; from 1893 till 1899, vicar of Llanfihangel-Aberbythych, Carmarthenshire (and archdeacon of Carmarthen, 1895-9); and from 1899 till 1910, dean of St Asaph. He died 17 September 1914, aged 81.
+John Pryce went up in 1847 to Jesus College, Oxford, graduating in 1851. He was curate (and master of the grammar school) at Dolgelley, 1851-6, perpetual curate of Glanogwen, 1856-64, vicar of Bangor, 1864-80, and rector of Trefdraeth, 1880-1902; he became canon in 1884, archdeacon in 1887, and dean in 1902; he died 15 August 1903. He was of the High Church, and supported Philip Constable Ellis against bishop Bethell. He published a number of books on the history of the Church : History of the Early Church , 1869; The Ancient British Church , 1878; Notes on the History of the Early Church , 1891; Yr Eglwys Foreuol , 1893.
+John Price married Emily, daughter of Rowland Williams of Ysgeifiog and sister of Dr. Rowland Williams . Their second son was ARTHUR IVOR PRYCE (1867 - 1940), solicitor, registrar of the diocese of Bangor, and chapter clerk. From Friars School, Bangor, he went to Westminster School, and thence to University College, Oxford (1885), graduating in 1889. He bore a striking resemblance to his famous uncle, Rowland Williams . He was a diligent historical researcher, who published many papers in antiquarian journals, e.g., ' The Register of Benedict, bishop of Bangor 1408-17 ' ( Archæologia Cambrensis , June 1922), ' Westminster School and its connection with North Wales ' ( Transactions of the Anglesey Antiquarian Society and Field Club , 1932), and 'Records of the Diocesan Registry in Bangor' ( Bulletin of the Board of Celtic Studies , 1929). Better known are his two valuable books, The Diocese of Bangor in the 16th Century (1923) and The Diocese of Bangor during Three Centuries , 1929, extremely useful lists of ordinations and of appointments in Bangor diocese - the second has also a very full introduction dealing with the general history of the diocese from the 17th century onward. It would be ungrateful not to record also his personal kindness, his unfailing courtesy to research students of every denomination, and his readiness to facilitate their work. He took his part in the public life of his Church and of his county - for a period, he was chairman of Caernarvonshire county council. He died 4 July 1940, aged 73.
+Sources
+Bangor Manuscript at University College North Wales Library, Bangor 6455 in U.C.N.W. library
+Who was who?
+Catalogue of Printed Literature in the Welsh Department, Cardiff Free Libraries (1898)
+Published date: 1959
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+(1959). PRYCE, JOHN
+(1828-1903), dean of Bangor. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-PRYC-JOH-1828
+Copy to Clipboard
+-->
+
+=== SOURCE: https://biography.wales/article/s-PARR-RIC-1560
+TITLE: PARRY, RICHARD (1560 - 1623), bishop and biblical translator | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-PARR-RIC-1560.html)
+PARRY, RICHARD (1560 - 1623), bishop and biblical translator | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+PARRY, RICHARD (1560 - 1623), bishop and biblical translator
+Name: Richard Parry
+Date of birth: 1560
+Date of death: 1623
+Spouse: Gwen ferch John ap Rhys Wyn
+Child: Catherine Thomas (née Parry)
+Parent: Elen ferch Dafydd ap John
+Parent: John ap Harri
+Gender: Male
+Occupation: bishop and biblical translator
+Area of activity: Literature and Writing; Religion; Scholarship and Languages
+Author: Glanmor Williams
+Born in 1560, son of John ap Harri, of Pwllhalog, Cwm, Flintshire, and Ruthin, and his wife, Elen ferch Dafydd ap John, of Llanfair Dyffryn Clwyd. Richard Parry was educated at Westminster School under Camden. In 1579 he entered Christ Church, Oxford, where he graduated B.A. 5 February 1584. He was ordained a deacon by bishop Robinson of Bangor, 5 April 1584, and on 4 May was instituted to a comportion of Llanelidan, the endowment of Ruthin free school. While master of Ruthin, he proceeded M.A. 4 June 1586, and later, 4 March 1594, became a B.D. On 24 December 1592 he became chancellor of Bangor; 1 January 1593, vicar of Gresford; in 1596, rector of Cilcain; and 11 April 1599, dean of Bangor. Consecrated bishop of St Asaph, 30 December 1604, he retained in commendam the archdeaconry of St Asaph and his livings of Gresford (until 1609) and Cilcain (until 1622). He also acquired the livings of Rhuddlan (1605-18), Cwm (1610-16), and Llanrwst (1616-23). In 1610, at the earl of Salisbury 's request, he intervened, unsuccessfully, in the dispute between Sir John Wynn of Gwydir and his tenants at Dolwyddelan. Parry's report on his diocese in January 1611 shows his deep concern over lay impropriation and the lack of a learned, resident, ministry.
+Parry is chiefly remembered for his revised versions of the Welsh Bible and Book of Common Prayer , published in 1620 and 1621. Though Parry received the credit, his brother-in-law, Dr. John Davies of Mallwyd (c. 1567 - 1644), was mainly responsible for the work.
+He married, c. 1598, Gwen ferch John ap Rhys Wyn, and had four sons and seven daughters. He died at Diserth, 26 September 1623, leaving a pension of £6 p.a. at Jesus College for a poor scholar of Ruthin.
+Author
+Sir Glanmor Williams
+Sources
+J. Ballinger and Ifano Jones, The Bible in Wales (London 1906), 25-6
+Calendar of State Papers, Domestic Series , 1603-18
+Cambrian Bibliography (Llanidloes 1869), 93-7
+Oxford Dictionary of National Biography
+W. J. Gruffydd, Llenyddiaeth Cymru o 1450 hyd 1600 (Lerpwl 1922), 77-9
+Journal of the Historical Society of the Church in Wales , i, 43-9
+History of the Princes, the Lords Marcher, and the Ancient Nobility of Powys Fadog , v, 208 ff.
+H. B. Thomas. A History of the Diocese of St. Asaph (1874), i, 227, iii, 321-2
+[ J. E. Griffith. Pedigrees of Anglesey and Carnarvonshire Families (1914), 387]
+Further Reading
+Wikipedia Article: Richard Parry
+Works
+William Morgan, John Davies and Richard Parry (eds.), Y Bibl Cyssegr-lan: sef Yr Hen Destament, a'r Newydd (Llundain 1630)
+Additional Links
+VIAF: 49235137
+Wikidata: Q7328286
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Williams, G., (1959). PARRY, RICHARD (1560 - 1623), bishop and biblical translator. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-PARR-RIC-1560
+Copy to Clipboard
+-->
+
+=== SOURCE: https://biography.wales/article/s-VINC-ENT-1650
+TITLE: VINCENT family. | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-VINC-ENT-1650.html)
+VINCENT family. | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+VINCENT family.
+This notable clerical family, connected by birth and marriage with numerous landed and clerical families in Gwynedd, sprang from the Corbets of Ynys-y-maengwyn (says J. E. Griffith , Pedigrees , 237). VINCENT CORBET of Ynys-y-maengwyn (died 1723) had a son, THOMAS VINCENT, whom [it is said] he 'disinherited'; this Thomas (1677 - 1738) was successively vicar of Bangor and rector of Llanfachraeth (Anglesey); he married Jane Anwyl, a descendant of the Anwyl family of Parc, Llanfrothen, and they had two sons. The elder, THOMAS VINCENT (1717 - 1798), graduated from Christ Church in 1739, and was archdeacon of Brecon in 1770 - he was also rector of Yatton, Som. His younger brother, JAMES VINCENT (1718 - 1783), graduated from Jesus College, Oxford, in 1739, was master of Friars school (Bangor), vicar of Bangor, rector of Llandwrog, Caernarfonshire, and became rector of Llanfachraeth in 1763. He had several daughters, of whom one, JANE (1751 - 1812) married her cousin, an army officer named JOHN JONES, son of Owen Jones of Penychen (Aber-erch), canon of Bangor, by Catherine, daughter of the Rev. Thomas Vincent (above). Their son, JAMES JONES (1792 - 1876), who in 1820 assumed the name JAMES VINCENT VINCENT, was born 4 October 1792, graduated in 1815 from Jesus College, Oxford, of which he became a Fellow, and after a curacy at Beaumaris became rector of Llanfairfechan (1834-62) and dean of Bangor (1862-76); died 22 March 1876. He had married Margaret Matilda Crawley of Gorddinog, and their second son was JAMES CRAWLEY VINCENT (1827 - 1869), born 23 April 1827, who graduated from Jesus College, Oxford, in 1849; he was perpetual curate of S. Anne's, Llandygai, 1857-9, and was then appointed vicar of Llanbeblig (Caernarvon), where he died 8 September 1869 as a result of his self-sacrifice during a cholera epidemic. His sons (by Grace Elizabeth, daughter of William Johnson, rector of Llan-faethlu) call for notice. The eldest,
+JAMES EDMUND VINCENT (1857 - 1909),
+whose career is fully described in D.N.B. second supplement, was born 17 November 1857, went to Winchester and Christ Church (B.A. 1880) and was called to the Bar; he became chancellor of Bangor diocese in 1890. During the controversy over land-tenure in Wales, he defended the landlords in two books, The Land Question in North Wales , 1896 (Welsh version by T. R. Roberts in 1897), and The Land Question in South Wales , 1897; he also published (1903) the Memoirs of Sir Llewellyn Turner ; but outside Wales he is better known as an editor of periodicals and a writer on topography. He died 18 July 1909. [ The second, (Sir) HUGH CORBET VINCENT, born 27 April 1862, knighted in 1924, died 22 February 1931, a Bangor solicitor, contested the Caernarvon division in 1910.] The youngest,
+(Sir) WILLIAM HENRY HOARE VINCENT (1866 - 1941),
+born 1 April 1866, educated at Brecon and at Trinity College, Dublin, entered the Indian civil service in 1887 and had a very distinguished career in it; he became member (and vice-president) of the legislative council of India, was on the Council of India from 1923 to 1931, and represented India at the League of Nations (1926). He was knighted in 1913, and was subsequently made K.C.S.I. and G.C.I.E. After his return from India, he served as high sheriff of Anglesey in 1931, and in 1932 became treasurer of the University College of North Wales; in 1937 the University of Wales conferred upon him the honorary degree of LL.D. He died (at Treborth Uchaf, Bangor) 17 April 1941.
+Author
+Emeritus Professor Robert Thomas Jenkins , (1881 - 1969)
+Sources
+J. E. Griffith, Pedigrees of Anglesey and Carnarvonshire Families (1914), more especially 237, 337
+Foster, Alumni Oxonienses: the members of the University of Oxford
+Crockford's Clerical Directory ; Oxford Dictionary of National Biography (second supplement)
+Who's who? [see Wynn - Pryse - Corbet family. ]
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Jenkins, R. T., (1959). VINCENT family.. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-VINC-ENT-1650
+Copy to Clipboard
+-->
+
+=== SOURCE: https://www.oxforddnb.com/view/article/8540 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/view/article/34513 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F8540 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F34513 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1007%2Fs10806-019-09801-3
+TITLE: Biblical Gardens in Word Culture: Genesis and History | Journal of Agricultural and Environmental Ethics | Springer Nature Link
+(opened as https://link.springer.com/article/10.1007/s10806-019-09801-3?error=cookies_not_supported&code=1066e618-d1c5-4a36-896a-667168eb7a59)
+Biblical Gardens in Word Culture: Genesis and History
+Download PDF
+Abstract
+For nearly 80 years Biblical gardens have been present in the natural and cultural landscape. The first gardens came into existence in the US. The idea to create such gardens spread from the US mainly across Europe, Australia and Israel. These gardens are being made all the time; recently we have observed their dynamic development. This study is to show the effects of the 20 years long scientific work to formulate the original genesis of the Biblical garden idea. The characteristics of 64 facilities situated in 14 countries has been presented for the first time so widely. This enabled us to show both the history of these gardens and how they are situated in the cultural and social context. The effect of various factors inspiring people of various professions to create Biblical gardens both near sacral buildings and within the secular areas has been evidenced. Biblical gardens exercise the principles of gardens of senses and learning gardens. And it is the highly developed semantic layer that makes them stand out.
+Similar content being viewed by others
+From La Flèche to Beijing: The Transcultural Moment of Jesuit Garden Spaces
+Chapter
+© 2018
+Spatial Arrangements for Conviviality: The Garden of Faiths as a Multi-Religious Landscape in Germany
+Chapter
+© 2021
+Making Space for Disorder in the Garden: Developing Biophilia to Conciliate Aesthetics and Biodiversity
+Chapter
+© 2018
+Explore related subjects
+Discover the latest articles, books and news in related subjects, suggested using machine learning.
+Cultural Evolution
+Space and Place in Culture
+Plant Domestication
+Horticulture
+Christian Cultural Studies
+Ritual Plants in Ancient Cultural Practices
+Introduction
+Biblical gardens exist in public space. These are green areas currently being created in various parts of the world; despite their contemporary origin, they transfer us into the reality of ancient times, as miniature landscapes are being arranged in there with symbolic artifacts of those times. Within larger green areas, they can be a special landscape standing out in the already existing one. Apart from the function carried out by all other green areas within and outside the urban landscape, these gardens have also a highly developed semantic layer. Therefore, they can have the learning or even the contemplative function (Włodarczyk 2014 , 2018 ). The Biblical garden arrangement is based on Old and New Testament texts, in which plants are mentioned (Włodarczyk 2004 ). The practice of using works of art of many art domains to depict Biblical texts in the garden is very significant. This makes the garden more attractive for recipients, contributing to see deeper values in it: not only visual, but also spiritual and emotional ones. Various water arrangements make the Biblical garden a nice place to rest, giving favorable sensory effect to it. This garden attribute is particularly appreciated in cities, where the garden becomes a perfect place to rest for people, and an enclave of life for birds and micro-fauna. Arrangements in Biblical gardens are rich in symbolic elements, the meaning of which has been recently erased, while understanding them again makes it possible to highlight the wealth of culture and tradition (Włodarczyk 2018 ).
+The authors of this study have launched deep and multilateral research (so far they have been continued for 20 years) aimed at describing these structures and defining their common attributes, in order to create their scientific characteristics. This paper shows methodically and well-orderly the accumulated knowledge about the genesis and the history of Biblical gardens worldwide. This posses the following research questions:
+1.
+What was the genesis—fundamental to the idea of making Biblical garden as such, and the genesis of each of 64 researched Biblical gardens existing today?
+2.
+What kind of the social and cultural relations come into existence and what kind of favorable effects for people functioning and benefiting the Biblical gardens are observed?
+Materials and Methods
+This study is of the theoretical and empirical nature, conducted between 1996 and 2017. Various procedures of collecting data were used to obtain detailed information possibly from all Biblical gardens to conduct comparative analyzes. The fundamental intent was to follow the timeline from the date of creation of the world’s first and oldest Biblical garden in Carmel, US (1940) to the year 2017. The main tool used in this research was a questionnaire, a widely used method in comparative studies (Vacha and Petr 2013 ; Zohrabi 2013 ) but also in garden art researches (Zachariasz 2006 ; Rostami et al. 2015 ). The questionnaire was sent to the addresses/e-mails of Biblical gardens obtained from literature (Hepper 1987 ; Swenson 2002 , 2003 ) and by searching websites using key words: Biblical garden, Bible garden, Bibelgarten, Biblischer Garten. The questionnaire consisted of (1) headin
+
+=== SOURCE: https://lux.collections.yale.edu/view/group/678562e4-cf55-41fb-a23e-8e8c4413dcd3 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.bbc.co.uk/news/uk-wales-57727829
+https://www.npor.org.uk/cgi-bin/Rsearch.cgi?Fn=Rsearch&rec_index=R01575
+https://bangor.churchinwales.org.uk/news/2016/01/in-conversation-with-the-kathy-jones-our-new-dean/
+https://web.archive.org/web/20160318174623/http://bangor.churchinwales.org.uk/news/2016/01/in-conversation-with-the-kathy-jones-our-new-dean/
+https://www.geograph.org.uk/photo/5340707
+https://bangorcathedral.churchinwales.org.uk/
+https://bangor.churchinwales.org.uk/people/bishops-council
+https://www.google.com/search?as_eq=wikipedia&q=%22Bangor+Cathedral%22
+https://www.google.com/search?tbm=nws&q=%22Bangor+Cathedral%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Bangor+Cathedral%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Bangor+Cathedral%22+-wikipedia
+https://scholar.google.com/scholar?q=%22Bangor+Cathedral%22
+https://kulturenvanteri.com/yer/?p=371428
+https://link.springer.com/10.1007/s10806-019-09801-3
+https://www.churchtimes.co.uk/articles/2025/18-july/news/uk/new-dean-of-bangor-appointed-swiftly-after-visitation-report
+https://wikipedialibrary.wmflabs.org/partners/88/
+https://britishnewspaperarchive.co.uk/viewer/bl/0000342/18421104/032/0001
