@@ -388,7 +388,7 @@ NAV_TOP = NAV_MAIN  # Ifan wants the same links along the top bar as in the big 
 NAV_GROUPS = [
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
-    ("Explore", "Archwilio", [("reference.html", "Look it up", "Chwilio’r hanes"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"),
+    ("Explore", "Archwilio", [("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"),
                               ("castles.html", "Castles map", "Map y cestyll"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"),
                               ("trails.html", "Themed trails", "Llwybrau thema"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"),
                               ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn")]),
@@ -400,6 +400,8 @@ NAV_GROUPS = [
 ]
 NAV_MORE = [x[:3] for g in NAV_GROUPS for x in g[2]]  # the same links as one flat list
 SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+TIMELINE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="6" cy="12" r="2.2" fill="currentColor"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><circle cx="18" cy="12" r="2.2" fill="currentColor"/><path d="M6 6v3M12 15v3M18 6v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+MAP_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 4v13.5M15 6.5V20" stroke="currentColor" stroke-width="2"/></svg>'
 
 
 def search_field():
@@ -499,7 +501,16 @@ def nav(active="", skip="#main", home=False):
         return f'<li><a href="{h}"{" class=on aria-current=page" if active == h else ""}>{bi(a, b)} <span class="m-dates">{bi(de, dc)}</span></a></li>'
     main = "".join(li(*x) for x in NAV_TOP)
     big = li("index.html", "Home", "Hafan", 1) + "".join(li(h, a, b, i + 2) for i, (h, a, b) in enumerate(NAV_MAIN))
-    more = "".join(f'<div class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}"><p class="eyebrow">{bi(ge, gc)}</p><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></div>" for ge, gc, links in NAV_GROUPS)
+    # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
+    # On phones site.js folds all but Explore, so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
+    more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}{" mg-keep" if ge == "Explore" else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
+    # Phones get a bar along the bottom with the four things people reach for most: Search, Timeline, Map and Menu.
+    def tab(h, a, b, icon):
+        return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span>{bi(a, b)}</span></a>'
+    tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
+              f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
+              + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) + tab("map.html", "Map", "Map", MAP_SVG) +
+              f'<button type="button" class="tb" data-menu aria-controls="menu" aria-expanded="false"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></button></nav>')
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
             f'<ul class="nav-inline">{main}</ul>' +
@@ -508,7 +519,7 @@ def nav(active="", skip="#main", home=False):
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
             f'<button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</button></div></nav>'
             f'<div class="menu" id="menu" hidden><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
-            f'<p class="menu-note">{bi("230,000 years of history, in English and Cymraeg.", "230,000 o flynyddoedd o hanes, yn Gymraeg ac yn Saesneg.")}</p></div></div></div>')
+            f'<p class="menu-note">{bi("230,000 years of history, in English and Cymraeg.", "230,000 o flynyddoedd o hanes, yn Gymraeg ac yn Saesneg.")}</p></div></div></div>' + tabbar)
 
 
 # Name shown in the copyright line at the bottom of every page.
@@ -524,7 +535,7 @@ def footer():
     eras_col = (f'<details class="fcol" open><summary class="eyebrow">{bi("The twelve ages", "Y deuddeg oes")}</summary><ul>' + "".join(
         f'<li><a href="era-{x["id"]}.html">{bi(x["en"], x["cy"])} <span class="m-dates">{bi(x["spanEn"], x["spanCy"])}</span></a></li>' for x in D.ERAS) + "</ul></details>")
     explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
-               ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Topic guides", "Canllawiau pwnc"),
+               ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Topic guides", "Canllawiau pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
             ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"),
@@ -1352,9 +1363,31 @@ def person_page(p):
             + (same_time_section(p) or section(f'<div class="people">{"".join(plaque(x) for x in same)}</div>', "Also in this age", "Hefyd yn yr oes hon"))
             + section(f'<div class="pager">{pager}</div>'))
     ld = {"@context": "https://schema.org", "@type": "Person", "name": p[3], "alternateName": p[4], "description": p[7]}
+    ld.update(person_ld_dates(slug, p[2]))
     if p[9]:
         ld["sameAs"] = WIKI + p[9]
     return page(f"person-{slug}.html", f"{p[3]} · History of Wales", p[7], main, era=eid, ld=ld, og_type="profile", track=f"person:{slug}")
+
+
+def person_ld_dates(slug, dates):
+    """birthDate and deathDate for a person page's structured data (third audit, 17 November 2026): only from plain
+    dates ("1878–1961", "born 1940", "d. 1283"), never from "c." or "fl.", and the full day when On this day has the
+    birth or death on the person's own page in the same year ("1878-01-04")."""
+    born = died = None
+    m = re.fullmatch(r"(\d{3,4})–(\d{3,4})", dates)
+    if m:
+        born, died = m.groups()
+    elif re.fullmatch(r"born \d{3,4}", dates):
+        born = dates[5:]
+    elif re.fullmatch(r"d\. \d{3,4}", dates):
+        died = dates[3:]
+    out = {}
+    for key, y, kind in (("birthDate", born, "born"), ("deathDate", died, "died")):
+        if not y:
+            continue
+        day = next((r[0] for r in OTD.OTD if r[2] == kind and r[1] == int(y) and r[7].split("#")[0] == f"person-{slug}.html"), None)
+        out[key] = f"{int(y):04d}-{day}" if day else f"{int(y):04d}"
+    return out
 
 
 # ---------- place pages ----------
@@ -1970,6 +2003,16 @@ def bookshelf_page():
 
     total = sum(len(v) for v in works.values())
     shelf_items = [(sid, it) for sid in works for it in works[sid]]
+    # One page per period (third audit, 17 November 2026: the whole shelf on one page was over 1 MB, the heaviest on
+    # the site). books-and-authors.html keeps the introduction, the old writers, Y Lolfa and Cymroglyphics, and leads to
+    # books-and-authors-<period>.html; "Online" has a page of its own too.
+    book_page = {bid(it): sid for sid, it in shelf_items}
+    book_page.update({bid(it): "online" for it in online})
+
+    def shelf_at(b, here=None):
+        """The link to a book's place on the shelf, from the page of period `here` (None: the main page)."""
+        where = book_page[b]
+        return f"#{b}" if where == here else f"books-and-authors-{where}.html#{b}"
     order = [x[0] for x in sorted(SHELF, key=lambda x: SHELF_ORDER.index(x[0]))]
     cards = {sid: [] for sid in order}
     for a in AU.AUTHORS:
@@ -1979,7 +2022,7 @@ def bookshelf_page():
             continue
         home = a.get("shelf") or max(order, key=lambda sid: (sum(1 for s2, _ in mine if s2 == sid), -order.index(sid)))
         nm = f'<a href="{a["link"]}">{e(a["name"])}</a>' if a["link"] else e(a["name"])
-        books = "".join(f'<li><a href="#{bid(it)}"><cite>{e(it[2])}</cite></a></li>' for _, it in mine)
+        books = "".join(f'<li><a href="{shelf_at(bid(it), home)}"><cite>{e(it[2])}</cite></a></li>' for _, it in mine)
         cards[home].append(f'<article class="author" id="a-{a["id"]}"><h3>{nm}</h3>' + (f'<p class="au-d">{e(a["dates"])}</p>' if a["dates"] else "")
                            + f'<p>{bi(a["en"], a["cy"])}</p><p class="au-b">{bi("Their books here", "Eu llyfrau yma")}</p><ul>{books}</ul></article>')
     n_auth = sum(len(v) for v in cards.values())
@@ -1994,32 +2037,72 @@ def bookshelf_page():
     yl = [(sid, it) for sid in order for it in works[sid] if len(it) > 6 and "ylolfa.com/" in it[6]]
     yl_lis = "".join(f'<li><span class="ref-w">{e(it[1])}</span>, <a href="{e(it[6])}" target="_blank" rel="noopener"><cite>{e(it[2])}</cite> ↗</a> '
                      f'<span class="ref-d">({e(it[3])})</span><span class="ref-n">{bi(it[4], it[5])}</span>'
-                     f'<span class="ref-on">{bi("On this page:", "Ar y dudalen hon:")} <a href="#{bid(it)}">{bi(*heads[sid])}</a></span></li>' for sid, it in yl)
+                     f'<span class="ref-on">{bi("On the shelf:", "Ar y silff:")} <a href="{shelf_at(bid(it))}">{bi(*heads[sid])}</a></span></li>' for sid, it in yl)
     yl_sec = (f'<section class="refs shelf" id="ylolfa" aria-labelledby="h-ylolfa"><h2 id="h-ylolfa">{bi(*YLF.SECTION)}</h2>'
               f'<p class="refs-i">{bi(*YLF.INTRO)}</p><p><a class="btn" href="https://www.ylolfa.com/" target="_blank" rel="noopener">ylolfa.com ↗</a></p>'
-              f'<h3>{bi(f"{len(yl)} books from Y Lolfa on this page", f"{len(yl)} o lyfrau’r Lolfa ar y dudalen hon")}</h3><ul>{yl_lis}</ul></section>') if yl else ""
+              f'<h3>{bi(f"{len(yl)} books from Y Lolfa on the shelf", f"{len(yl)} o lyfrau’r Lolfa ar y silff")}</h3><ul>{yl_lis}</ul></section>') if yl else ""
     yl_chip = f'<a class="chip" href="#ylolfa">{bi("Y Lolfa", "Y Lolfa")}</a>' if yl else ""
     # Cymroglyphics, the shop of Wilson and Blackett's books (src/cymroglyphics.py): every shelf book it sells, linked to the shop
     cg = [(sid, it) for sid in order for it in works[sid] if CGL.shop(it[2])]
     cg_lis = "".join(f'<li><span class="ref-w">{e(it[1])}</span>, <a href="{e(CGL.shop(it[2]))}" target="_blank" rel="noopener"><cite>{e(it[2])}</cite> ↗</a> '
                      f'{refd(it[3])}<span class="ref-n">{bi(it[4], it[5])}</span>'
-                     f'<span class="ref-on">{bi("On this page:", "Ar y dudalen hon:")} <a href="#{bid(it)}">{bi(*heads[sid])}</a></span></li>' for sid, it in cg)
+                     f'<span class="ref-on">{bi("On the shelf:", "Ar y silff:")} <a href="{shelf_at(bid(it))}">{bi(*heads[sid])}</a></span></li>' for sid, it in cg)
     cg_sec = (f'<section class="refs shelf" id="cymroglyphics" aria-labelledby="h-cymroglyphics"><h2 id="h-cymroglyphics">{bi(*CGL.SECTION)}</h2>'
               f'<p class="refs-i">{bi(*CGL.INTRO)}</p><p><a class="btn" href="https://www.cymroglyphics.com/" target="_blank" rel="noopener">cymroglyphics.com ↗</a></p>'
-              f'<h3>{bi(f"{len(cg)} books from Cymroglyphics on this page", f"{len(cg)} o lyfrau Cymroglyphics ar y dudalen hon")}</h3><ul>{cg_lis}</ul></section>') if cg else ""
+              f'<h3>{bi(f"{len(cg)} books from Cymroglyphics on the shelf", f"{len(cg)} o lyfrau Cymroglyphics ar y silff")}</h3><ul>{cg_lis}</ul></section>') if cg else ""
     cg_chip = f'<a class="chip" href="#cymroglyphics">{bi("Cymroglyphics", "Cymroglyphics")}</a>' if cg else ""
-    chips = "".join(f'<a class="chip" href="#{sid}">{bi(*heads[sid])}</a>' + (yl_chip if sid == "start" else "") + (cg_chip if sid == "kings" else "") for sid in order if works[sid]) + f'<a class="chip" href="#online">{bi("Online", "Ar-lein")}</a>'
-    body = "".join(shelf_sec(sid) + (yl_sec if sid == "start" else "") + (cg_sec if sid == "kings" else "") for sid in order if works[sid])
-    body += f'<section class="refs shelf" id="online" aria-labelledby="h-online"><h2 id="h-online">{bi("Online", "Ar-lein")}</h2>{group(online)}</section>'
-    intro = bi(f"{n_auth} writers who told the story of Wales and {total} books and old texts, from the Britons to today, grouped by period. In each period you meet the authors first, then their books. Under a book you will find the pages of this site that use it. Any library in Wales can find them for you.",
-               f"{n_auth} o awduron a adroddodd stori Cymru a {total} o lyfrau a hen destunau, o’r Brythoniaid hyd heddiw, wedi’u trefnu fesul cyfnod. Ym mhob cyfnod fe gwrddwch â’r awduron yn gyntaf, ac yna eu llyfrau. O dan lyfr fe welwch dudalennau’r wefan hon sy’n ei ddefnyddio. Gall unrhyw lyfrgell yng Nghymru eu cael i chi.")
-    main = (hero("tudor", f'<a href="index.html">{SITE}</a>', "book", "Books and authors", "Llyfrau ac awduron", "Books and authors of Welsh history", "Llyfrau ac awduron hanes Cymru",
+    shelves = [sid for sid in order if works[sid]] + ["online"]
+    heads["online"] = ("Online", "Ar-lein")
+    counts = {sid: (len(cards.get(sid, [])), len(works[sid]) if sid in works else len(online)) for sid in shelves}
+
+    def chips(here=None):
+        out = ""
+        for sid in shelves:
+            na, nb = counts[sid]
+            label = bi(f"{heads[sid][0]} ({nb})", f"{heads[sid][1]} ({nb})")
+            out += (f'<a class="chip" aria-current="page" href="books-and-authors-{sid}.html">{label}</a>' if sid == here
+                    else f'<a class="chip" href="books-and-authors-{sid}.html">{label}</a>')
+        if here is None:   # the two bookshops further down this page
+            out += yl_chip + cg_chip
+        return f'<nav class="chips shelf-chips" aria-label="Periods‖Cyfnodau">{out}</nav>'
+
+    def ld_for(name, items):
+        return {"@context": "https://schema.org", "@type": "CollectionPage", "name": name, "inLanguage": ["en", "cy"],
+                "hasPart": [{"@type": "Book" if it[0] == "b" else "CreativeWork", "name": it[2], "author": it[1]} for it in items]}
+    crumbs = f'<a href="index.html">{SITE}</a>'
+    intro = bi(f"{n_auth} writers who told the story of Wales and {total} books and old texts, from the Britons to today, grouped by period. In each period you meet the authors first, then their books. Under a book you will find the pages of this site that use it. Any library in Wales can find them for you. Choose a period to open its shelf.",
+               f"{n_auth} o awduron a adroddodd stori Cymru a {total} o lyfrau a hen destunau, o’r Brythoniaid hyd heddiw, wedi’u trefnu fesul cyfnod. Ym mhob cyfnod fe gwrddwch â’r awduron yn gyntaf, ac yna eu llyfrau. O dan lyfr fe welwch dudalennau’r wefan hon sy’n ei ddefnyddio. Gall unrhyw lyfrgell yng Nghymru eu cael i chi. Dewiswch gyfnod i agor ei silff.")
+    # Old links to a book or author on the one long page (books-and-authors#b-...) still find it on its period's page.
+    moved = {**{k[2:]: shelves.index(v) for k, v in book_page.items()}, **{f"a-{a}": shelves.index(sid) for sid in cards for a in [re.search(r'id="a-([^"]+)"', c).group(1) for c in cards[sid]]}}
+    moved.update({sid: shelves.index(sid) for sid in shelves})
+    find_old = ('<script>(function(){var h=decodeURIComponent(location.hash.slice(1));if(!h||document.getElementById(h))return;'
+                f'var S={json.dumps(shelves, separators=(",", ":"))},M={json.dumps(moved, ensure_ascii=False, separators=(",", ":"))},k=h.slice(0,2)==="b-"?h.slice(2):h;'
+                'if(M[k]!=null)location.replace(hcRoute("books-and-authors-"+S[M[k]]+".html")+(S[M[k]]===h?"":"#"+h))})()</script>')
+    main = (hero("tudor", crumbs, "book", "Books and authors", "Llyfrau ac awduron", "Books and authors of Welsh history", "Llyfrau ac awduron hanes Cymru",
                  "The old sources and the historians’ books behind this site, chosen to read next.", "Yr hen ffynonellau a llyfrau’r haneswyr y tu ôl i’r wefan hon, i’w darllen nesaf.", art="book")
-            + section(f'<div class="narrow"><p class="lede">{intro}</p><p class="l-links"><a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a></p>{bookshelf_old_writers()}<nav class="chips shelf-chips" aria-label="Sections‖Adrannau">{chips}</nav>{body}</div>', top=True))
-    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Books and authors of Welsh history", "inLanguage": ["en", "cy"],
-          "hasPart": [{"@type": "Book" if it[0] == "b" else "CreativeWork", "name": it[2], "author": it[1]} for v in works.values() for it in v]}
-    return page("books-and-authors.html", "Books and authors of Welsh history · History of Wales",
-                f"Every book and old source in the reading lists of History of Wales, {total} in all, from John Davies and R. R. Davies to the Mabinogion and the laws of Hywel Dda.", main, era="tudor", ld=ld, track="books-and-authors")
+            + section(f'<div class="narrow"><p class="lede">{intro}</p>{chips()}<p class="l-links"><a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a></p>{bookshelf_old_writers()}{yl_sec}{cg_sec}</div>{find_old}', top=True))
+    out = {"books-and-authors.html": page("books-and-authors.html", "Books and authors of Welsh history · History of Wales",
+                f"Every book and old source in the reading lists of History of Wales, {total} in all, from John Davies and R. R. Davies to the Mabinogion and the laws of Hywel Dda.", main, era="tudor",
+                ld=ld_for("Books and authors of Welsh history", [it for v in works.values() for it in v]), track="books-and-authors")}
+    for n, sid in enumerate(shelves):
+        en, cy = heads[sid]
+        items = online if sid == "online" else works[sid]
+        body = (f'<section class="refs shelf" id="online" aria-labelledby="h-online"><h2 id="h-online">{bi("Online", "Ar-lein")}</h2>{group(online)}</section>' if sid == "online" else shelf_sec(sid))
+        prev_next = "".join(f'<a class="btn" href="books-and-authors-{shelves[k]}.html">{arrow if k < n else ""}{bi(*heads[shelves[k]])}{"" if k < n else " →"}</a>'
+                            for k, arrow in ((n - 1, "← "), (n + 1, "")) if 0 <= k < len(shelves))
+        na, nb = counts[sid]
+        lede = (bi(f"{nb} websites and online collections to read about Welsh history, free.", f"{nb} o wefannau a chasgliadau ar-lein i ddarllen am hanes Cymru, am ddim.") if sid == "online" else
+                bi(f"{na} writers and {nb} books and old texts for this period of the story of Wales." if na else f"{nb} books and old texts for this period of the story of Wales.",
+                   f"{na} o awduron a {nb} o lyfrau a hen destunau ar gyfer y cyfnod hwn yn stori Cymru." if na else f"{nb} o lyfrau a hen destunau ar gyfer y cyfnod hwn yn stori Cymru."))
+        main = (hero("tudor", f'{crumbs} / <a href="books-and-authors.html">{bi("Books and authors", "Llyfrau ac awduron")}</a>', "book", "Books and authors", "Llyfrau ac awduron", en, cy,
+                     f"Books and authors of Welsh history: {en.lower() if sid == 'online' else en}.", f"Llyfrau ac awduron hanes Cymru: {cy}.", art="book")
+                + section(f'<div class="narrow"><p class="lede">{lede}</p>{chips(sid)}{body}<p class="l-links">{prev_next}<a class="btn" href="books-and-authors.html">{bi("All the periods", "Pob cyfnod")}</a></p></div>', top=True))
+        name = f"books-and-authors-{sid}.html"
+        PX.PAGE.setdefault(name, PX.PAGE.get("books-and-authors.html", "g:place-library"))
+        out[name] = page(name, f"Books on Welsh history: {en} · History of Wales",
+                         f"{nb} books and sources on {en.lower() if sid != 'start' else 'the whole history of Wales'}, with their authors and the pages of History of Wales that use them.",
+                         main, era="tudor", ld=ld_for(f"Books on Welsh history: {en}", items), track=name[:-5])
+    return out
 
 
 def refs_ld(key):
@@ -2992,7 +3075,7 @@ def gallery_page():
                 f' data-go="{it["link"] or ""}" data-by="{e(by)}" data-lic="{e(lic)}" data-licu="{e(licu)}" data-file="{e(COMMONS + "File:" + _q(f, safe=""))}"'
                 f' data-wen="{e(wen)}" data-wcy="{e(wcy)}" style="--ar:{ratio:.3f}">'
                 f'<img src="gallery/{it["id"]}-s.webp" width="600" height="{th}" alt="{e(wen)}" loading="lazy" decoding="async">'
-                f'<span class="cap"><b>{bi(it["en"], it["cy"])}</b>' + (f'<span>{e(it["sub"])}</span>' if it["sub"] else "") + '</span></a>')
+                f'<span class="cap"><b>{bi(it["en"], it["cy"])}</b>' + (f'<span>{bi(it["sub"], date_cy(it["sub"]))}</span>' if it["sub"] else "") + '</span></a>')
 
     chips = (f'<button type="button" class="g-chip on" data-cat="all" aria-pressed="true">{bi("All", "Y cyfan")} <i>{total}</i></button>'
              + "".join(f'<button type="button" class="g-chip" data-cat="{c[0]}" aria-pressed="false">{bi(c[1], c[2])} <i>{len(items[c[0]])}</i></button>' for c in G.CATS if items[c[0]]))
@@ -3277,7 +3360,7 @@ def card_html(key, n, total, here=False):
         pic = PX.card_img(f"legend-{key[7:]}.html") or A.scene(LEGEND[key[7:]]["art"], COL[era])
     return (f'<a class="cc{" here" if here else ""}" href="{link}"{' aria-current="page"' if here else ""} data-k="{key}" data-era="{era}">'
             f'<span class="cc-img"><i aria-hidden="true">{e(_initials(en))}</i>{pic}</span><span class="cc-no">{n}/{total}</span>'
-            f'<span class="cc-t"><b>{bi(en, cy)}</b><small>{e(sub)}</small></span></a>')
+            f'<span class="cc-t"><b>{bi(en, cy)}</b><small>{e(sub) if key.startswith("legend:") else bi(sub, date_cy(sub))}</small></span></a>')
 
 
 def set_html(st, here=None, tag="div"):
@@ -3351,25 +3434,77 @@ def otd_pic_html(pic, cls="otd-pic"):
 OTD_SRC = {}  # (MM-DD, year, English title) -> "[[cite:...]]" keys, filled by otd_rows()
 
 
+OTD_COMMON = {"with", "from", "that", "their", "into", "wales", "welsh", "becomes", "become", "first", "after", "which",
+              "this", "were", "they", "them", "have", "the"}
+
+
+def otd_words(text):
+    """The telling words of an On this day row (four letters or more), to spot one happening listed twice."""
+    return set(re.findall(r"[a-zà-ÿŵŷ]{4,}", text.lower())) - OTD_COMMON
+
+
+OTD_NAMES = {p[0]: {re.sub(r"^(sir|syr|lady|dame) ", "", n.lower()) for n in p[3:5]} for p in D.PEOPLE}
+
+
+def otd_own_page(kind, title, link):
+    """False when a birth or death links to someone else's page (John Dillwyn Llewelyn to his sister Mary Dillwyn's):
+    the row then shows the small drawing, not another person's portrait (third audit, 17 November 2026)."""
+    if kind not in ("born", "died") or not link.startswith("person-"):
+        return True
+    names, t = OTD_NAMES.get(link.split("#")[0][7:-5], set()), title.lower()
+    w = t.replace(",", "").split()
+    return any(n in t or t in n or (n.split()[0] in w and n.split()[-1] in w) for n in names)
+
+
+def otd_unlinked():
+    """Births and deaths not linked to the person's own page although it exists (third audit: 26 of them). A row counts
+    only when the name AND the year agree with the page: the site's Gwyn Thomas is the novelist born 1913, not the poet
+    born 1936. Returns ["MM-DD year title -> person-x.html"] for build to stop on."""
+    out = []
+    for md, y, k, te, tc, le, lc, link, *_ in OTD.OTD:
+        if k not in ("born", "died") or link.startswith("person-") or y is None:
+            continue
+        t = re.sub(r"^(sir|syr|lady|dame) ", "", te.lower())
+        for p in D.PEOPLE:
+            if t in OTD_NAMES[p[0]] and str(y) in re.findall(r"\d{3,4}", p[2]):
+                out.append(f"{md} {y} {te} -> person-{p[0]}.html (now: {link or 'no link'})")
+    return out
+
+
 def otd_rows():
     """Every dated entry: [MM-DD, year or None, kind, titleEn, titleCy, lineEn, lineCy, link, era, picture]."""
-    rows, seen = [], set()
+    bad = otd_unlinked()
+    if bad:
+        print(f"ON THIS DAY: {len(bad)} birth(s) or death(s) not linked to the person's own page (src/onthisday.py):")
+        for b in bad:
+            print("  " + b)
+        sys.exit(1)
+    rows, seen, same_day = [], set(), {}
     for i, ev in enumerate(D.EVENTS):
         if ev[4]:
             st = story_links("events", ev[5])
             link = f'story-{st[0]["id"]}.html' if st else EP.href(ev)  # the long read that tells it, or the event's own page
             rows.append([ev[4], ev[1], "ev", ev[5], ev[6], ev[7], ev[8], link, ev[0], otd_pic(link, ev[0], ev[10])])
             seen.add((ev[4], ev[1], ev[5]))
+            same_day.setdefault((ev[4], ev[1]), []).append((ev[5], otd_words(ev[5] + " " + ev[7])))
     covered = {r[7][6:] for r in OTD.OTD if r[7].startswith("saint:")}
     for md, y, k, te, tc, le, lc, link, *src in OTD.OTD:
         if (md, y, te) in seen:  # the same day already comes from the timeline (11 November 1918 was in twice)
+            continue
+        # The same happening told again under another title ("Bosworth" and "Victory at Bosworth", third audit,
+        # 17 November 2026): same day, same year and at least three of the same words. The timeline's row stays.
+        twin = next((t for t, w in same_day.get((md, y), []) if len(w & otd_words(te + " " + le)) >= 3), None) if y is not None else None
+        if twin:
+            if src and (md, y, twin) not in OTD_SRC:
+                OTD_SRC[(md, y, twin)] = src[0]   # keep this row's sources on the row that stays
             continue
         if src:  # the row's sources (an optional 9th field): a § chip after its line on onthisday.html
             OTD_SRC[(md, y, te)] = src[0]
         if link.startswith("saint:"):
             link = saint_href(link[6:])
         era = era_of_year(y) if y is not None else "saints" if k == "feast" else "modern"
-        rows.append([md, y, k, te, tc, le, lc, link, era, otd_pic(link, era, kind=k)])
+        pic = otd_pic(link, era, kind=k) if otd_own_page(k, te, link) else "i:" + OTD_ICON[k]
+        rows.append([md, y, k, te, tc, le, lc, link, era, pic])
     for sid, (x, r) in SAINT.items():  # every other saint with a feast day on the Saints of Wales page
         if x["feast"] and sid not in covered:
             first = lambda t: t.split(". ")[0].rstrip(".") + "."
@@ -4411,7 +4546,9 @@ FIELD_LABEL = {k: (en, cy) for k, en, cy in P2.FIELDS}
 
 
 def first_year(y):
-    return f"c. {-y:,} BC" if y < 0 else f"c. {y}" if y < 1000 else str(y)
+    if y < 0:
+        return bi(f"c. {-y:,} BC", f"tua {-y:,} CC")
+    return bi(f"c. {y}", f"tua {y}") if y < 1000 else str(y)
 
 
 def first_badge(slug):
@@ -5138,6 +5275,9 @@ def search_index():
     items.append(dict(k="page", t="Finding your Welsh family", c="Dod o hyd i’ch teulu Cymreig", u="family-history.html", y=["Family history", "Hanes teulu"],
                       b=["Welsh surnames, ap and ferch, and how to trace your Welsh ancestors: census, parish and chapel registers, wills, tithe maps, newspapers", "Cyfenwau Cymreig, ap a ferch, a sut i olrhain eich hynafiaid: cyfrifiad, cofrestri plwyf a chapel, ewyllysiau, mapiau’r degwm, papurau newydd"], e="revival"))
     items.append(dict(k="page", t="For teachers", c="I athrawon", u="teachers.html", y=["", ""], b=["Lesson ideas and printable quizzes", "Syniadau gwersi a chwisiau i’w hargraffu"], e="industrial"))
+    # the old Welsh texts and the old books each have a page of their own (Ifan, 17 Nov 2026: so search and Browse everything find them)
+    items += [dict(k="text", t=t["en"], c=t["cy"], u=f'text-{t["id"]}.html', y=[t["date"], t["dateCy"]], b=[t["sumEn"], t["sumCy"]], e=t["era"]) for t in WT.TEXTS]
+    items += [dict(k="book", t=b["en"], c=b["cy"], u=f'book-{b["id"]}.html', y=[b["date"], b["dateCy"]], b=[b["en_t"], b["cy_t"]], e=b.get("era") or "medieval") for b, _g in ALL_BOOKS]
     return items
 
 
@@ -5618,17 +5758,61 @@ def check_links(pages):
 
 
 # ---------- the page for addresses that do not exist ----------
+# A smarter page not found (Ifan, 17 Nov 2026): the words in the broken address are searched, and the best pages shown
+# straight away, so /en/people/owain-glendower or /castels/harlech still lead somewhere. Folder names and file endings
+# are left out of the search. If every word together finds nothing, each word is searched on its own and the pages
+# that match the most words come first. Uses window.HCsearch from src/static/search.js.
+NOT_FOUND_JS = r"""(function () {
+  var SKIP = {en: 1, cy: 1, html: 1, htm: 1, php: 1, asp: 1, aspx: 1, index: 1, page: 1, pages: 1, www: 1, amp: 1, people: 1, pobl: 1, person: 1, places: 1, place: 1, lleoedd: 1, lle: 1,
+    events: 1, event: 1, digwyddiadau: 1, digwyddiad: 1, "long": 1, reads: 1, read: 1, erthyglau: 1, erthygl: 1, story: 1, stories: 1, ages: 1, age: 1, oesoedd: 1, era: 1, battles: 1, brwydrau: 1,
+    towns: 1, town: 1, trefi: 1, tref: 1, texts: 1, text: 1, testunau: 1, books: 1, book: 1, llyfrau: 1, legends: 1, legend: 1, chwedlau: 1, courts: 1, llysoedd: 1, kings: 1, the: 1, of: 1, and: 1, "in": 1, a: 1, y: 1, yr: 1, ar: 1, o: 1, i: 1};
+  var path = location.pathname; try { path = decodeURIComponent(path); } catch (e) {}
+  var words = path.toLowerCase().replace(/\.[a-z]{2,5}$/, "").split(/[^a-z0-9\u00c0-\u024f]+/).filter(function (w) { return w && !SKIP[w] && (w.length > 1) && !/^\d{1,2}$|^\d{5,}$/.test(w); });
+  var box = document.getElementById("nf-hits");
+  function go() {
+    var S = window.HCsearch; if (!S || !box || !words.length) return;
+    var q = words.join(" ");
+    S.find(q).then(function (r) {
+      if (!r.length && words.length > 1) {   // all the words together found nothing: count how many words each page matches
+        var tally = {}, seen = {};
+        return Promise.all(words.map(function (w) { return S.find(w); })).then(function (lists) {
+          lists.forEach(function (l) { l.slice(0, 20).forEach(function (x, i) { tally[x.u] = (tally[x.u] || 0) + 100 - i; seen[x.u] = x; }); });
+          return Object.keys(tally).sort(function (a, b) { return tally[b] - tally[a]; }).map(function (u) { return seen[u]; });
+        });
+      }
+      return r;
+    }).then(function (r) {
+      var T = S.T, esc = S.esc, had = {};
+      r = (r || []).filter(function (x) { var k = T(x.t, x.c).toLowerCase(); if (had[k]) return false; had[k] = 1; return true; }).slice(0, 8); if (!r.length) return;
+      box.innerHTML = '<p class="lede" style="margin-bottom:.4rem">' + T("Were you looking for one of these?", "Ai un o’r rhain oedd gennych mewn golwg?") + '</p>' +
+        '<p class="nf-q">' + T("Pages that match the words in the address", "Tudalennau sy’n cyfateb i’r geiriau yn y cyfeiriad") + ': <b>' + esc(q) + '</b></p><ul class="nf-list">' +
+        r.map(function (x) { return '<li><a href="' + esc(S.href(x.u)) + '" data-era="' + esc(x.e || "") + '"><span class="nf-k">' + esc(S.kind(x.k)) + (x.y && x.y[0] ? " · " + esc(T(x.y[0], x.y[1])) : "") + '</span><b>' + esc(T(x.t, x.c)) + '</b><span class="nf-b">' + esc(T(x.b[0], x.b[1])) + '</span></a></li>'; }).join("") +
+        '</ul><p style="margin:1rem 0 2.2rem"><button type="button" class="btn" id="nf-more">' + T("See every result for these words", "Gweld pob canlyniad ar gyfer y geiriau hyn") + '</button></p>';
+      box.hidden = false;
+      var jump = document.getElementById("nf-jump");
+      if (jump) { jump.hidden = false; jump.querySelector("button").addEventListener("click", function () { box.scrollIntoView({ behavior: "smooth", block: "start" }); var a = box.querySelector(".nf-list a"); if (a) a.focus({ preventScroll: true }); }); }
+      document.getElementById("nf-more").addEventListener("click", function () { S.open(q); });
+    }, function () {});
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", go); else go();
+})();"""
+NOT_FOUND_CSS = (".nf-jump{margin:1.4rem 0 .4rem}#nf-hits{scroll-margin-top:calc(var(--nav-h,3.6rem) + 1rem)}.nf-q{color:var(--muted);font-size:.92rem;margin:0 0 1rem}.nf-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:.7rem}"
+                 ".nf-list a{display:flex;flex-direction:column;gap:.25rem;height:100%;padding:.85rem 1rem;border:1px solid var(--line);border-radius:14px;background:rgba(21,26,37,.6);text-decoration:none;color:var(--ink);transition:border-color .2s}"
+                 ".nf-list a:hover,.nf-list a:focus-visible{border-color:var(--gold)}.nf-k{font:500 .72rem var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}"
+                 ".nf-list b{font-family:var(--f-display);font-size:1.15rem;line-height:1.25}.nf-b{font-size:.88rem;line-height:1.45;color:#c9ccd4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}")
 def not_found_page():
     base = re.sub(r"^https?://[^/]+", "", BASE_URL) or "/"
     links = [("timeline.html", "The timeline", "Y llinell amser"), ("people.html", "The people", "Y bobl"), ("map.html", "The map", "Y map"),
              ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("daily.html", "Today’s challenge", "Her heddiw")]
     main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "Page not found", "Heb ddod o hyd i’r dudalen", "This page has wandered off", "Mae’r dudalen hon wedi crwydro",
                  "Like the lost land of Cantre’r Gwaelod, it may be under the sea. The rest of Welsh history is still here.",
-                 "Fel Cantre’r Gwaelod, efallai ei bod o dan y môr. Mae gweddill hanes Cymru yma o hyd.", art="ship")
-            + section('<p class="lede" style="margin-bottom:1.2rem">' + bi("Try a search, or start from one of these:", "Rhowch gynnig ar chwilio, neu dechreuwch o un o’r rhain:") + '</p>'
+                 "Fel Cantre’r Gwaelod, efallai ei bod o dan y môr. Mae gweddill hanes Cymru yma o hyd.", art="ship",
+                 extra='<p class="nf-jump" id="nf-jump" hidden><button type="button" class="btn solid">' + bi("See pages that match this address ↓", "Gweld tudalennau sy’n cyfateb i’r cyfeiriad hwn ↓") + "</button></p>")
+            + section('<div class="nf-hits" id="nf-hits" hidden></div>'
+                      + '<p class="lede" style="margin-bottom:1.2rem">' + bi("Try a search, or start from one of these:", "Rhowch gynnig ar chwilio, neu dechreuwch o un o’r rhain:") + '</p>'
                       + '<p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" class="btn solid" data-search>' + bi("Search the site", "Chwilio’r wefan") + "</button>"
                       + "".join(f'<a class="btn" href="{h}">{bi(a, b)}</a>' for h, a, b in links) + "</p>", top=True))
-    doc = page("404.html", "Page not found · History of Wales", "This page could not be found. Search the history of Wales, or start from the timeline, the people or the map.", main, era="medieval", og_type="website")
+    doc = page("404.html", "Page not found · History of Wales", "This page could not be found. Search the history of Wales, or start from the timeline, the people or the map.", main, era="medieval", og_type="website", extra=f"<script>{NOT_FOUND_JS}</script>")
     doc = doc.replace("<head>\n", f'<head>\n<base href="{base}">\n<meta name="robots" content="noindex">\n', 1)
     # The 404 page has no address of its own, so it keeps both languages. A missing /cy/ address opens in Welsh, and a space
     # between each English/Welsh pair keeps the page source from reading "Skip to contentNeidio i’r cynnwys".
@@ -5638,8 +5822,12 @@ def not_found_page():
 
 import refpages as RP  # noqa: E402  (the reference pages: reference.html, a-z.html ...)
 RP.setup(globals())
+import browse as BZ  # noqa: E402  (Browse everything, A to Z: src/browse.py)
 import townpages as TOWNP  # noqa: E402  (a history page for every town: src/townpages.py, src/town_long*.py)
 TOWNP.setup(globals())
+BZ.setup(globals())
+style += BZ.CSS
+style += NOT_FOUND_CSS
 style += TOWNP.CSS
 EP.setup(globals())
 style += EP.CSS
@@ -5729,7 +5917,7 @@ def main():
     pages["texts.html"] = texts_page()
     for i in range(len(WT.TEXTS)):
         pages[f'text-{WT.TEXTS[i]["id"]}.html'] = text_page(i)
-    pages["books-and-authors.html"] = bookshelf_page()
+    pages.update(bookshelf_page())   # the main page and one page per period
     pages["further-reading.html"] = reading_page()     # the home page's Show all buttons open these two
     pages["online-sources.html"] = online_page()
     pages["triads.html"] = triads_page()
@@ -5776,6 +5964,8 @@ def main():
     pages.update(RP.pages(pages.keys()))  # the reference pages: look-it-up desk, A–Z and the rest (src/refpages.py)
     pages.update(BP.pages(pages.keys()))  # a page for every battle (src/battlepages.py)
     pages = {name: BP.relink(name, text) for name, text in pages.items()}  # links to a battle's card on the list open its own page
+    PX.PAGE.setdefault("browse.html", PX.for_page("reference.html") or "g:trea-red-book")
+    pages["browse.html"] = BZ.page(search_index(), pages)  # Browse everything, A to Z (src/browse.py)
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))
     # the words of every page that can be read aloud, for tools/make_listen.py (src/listen.py)
@@ -5826,6 +6016,11 @@ def main():
     for f in os.listdir(os.path.join(SRC, "static")):
         sp = os.path.join(SRC, "static", f)
         (shutil.copytree if os.path.isdir(sp) else shutil.copy)(sp, os.path.join(out, f))
+    # The dragon, gzipped (851 KB -> about 450 KB): Cloudflare sends 3D models as they are, so hero3d.js fetches this
+    # copy and unzips it in the browser (tools/dragon3d.src.js). mtime=0 keeps the file the same from build to build.
+    import gzip
+    with open(os.path.join(SRC, "static", "draig.glb"), "rb") as fh, open(os.path.join(out, "draig.glb.gz"), "wb") as gz:
+        gz.write(gzip.compress(fh.read(), 9, mtime=0))
     # Old addresses (/person-x.html, before 16 November 2026) forward to the new ones: rules added under the hand-written
     # lines of src/static/_redirects, which Cloudflare Pages reads (src/routes.py, redirects()).
     fwd = ROUTES.redirects(pages)

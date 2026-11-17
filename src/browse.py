@@ -1,0 +1,216 @@
+"""Browse everything (browse.html, /en/browse, /cy/browse): one A to Z of every person, event, place, town, long read,
+tale, old text and guide on the site, with letter buttons, filters by kind and by age, and a box to narrow the list.
+
+Ifan, 17 November 2026 (thread "Make the site easier to navigate", idea 4). The list is built from the search index
+(search_index() in build.py), so anything search finds as a page of its own is listed here too. Parts of pages
+("laws.html#chapter") are left out. English and Welsh each get their own list, in their own alphabetical order
+(Welsh: ch, dd, ff, ll, ph, rh and th are letters of their own).
+"""
+import re
+
+import battlepages as BP
+
+g = {}
+
+# the kinds of page, in the order the filter shows them: (key, English, Welsh, search index kinds or a test on the item)
+KINDS = [
+    ("people", "People", "Pobl", lambda x: x["k"] in ("person",)),
+    ("events", "Events", "Digwyddiadau", lambda x: x["k"] == "event"),
+    ("battles", "Battles", "Brwydrau", lambda x: x["u"].startswith("battle-")),
+    ("places", "Historic places", "Lleoedd hanesyddol", lambda x: x["k"] == "place"),
+    ("towns", "Towns and villages", "Trefi a phentrefi", lambda x: x["k"] == "town"),
+    ("reads", "Long reads and guides", "Erthyglau a chanllawiau", lambda x: x["k"] in ("story", "topic", "era", "trail")),
+    ("tales", "Legends and tales", "Chwedlau", lambda x: x["k"] == "legend" or x["u"].startswith("mabinogi-")),
+    ("texts", "Old books and texts", "Hen lyfrau a thestunau", lambda x: x["k"] in ("text", "book")),
+    ("more", "Kings, saints, visits and more", "Brenhinoedd, seintiau, ymweliadau a mwy", lambda x: True),
+]
+CY_DIGRAPHS = ("ch", "dd", "ff", "ll", "ph", "rh", "th")
+# the Welsh alphabet, with the letters it borrows (k, q, v, x, z) put where a Welsh reader would look for them
+CY_ORDER = ["a", "b", "c", "ch", "d", "dd", "e", "f", "ff", "g", "h", "i", "j", "k", "l", "ll", "m", "n", "o", "p", "ph", "q", "r", "rh", "s", "t", "th", "u", "v", "w", "x", "y", "z"]
+
+
+def setup(build_globals):
+    g.update(build_globals)
+
+
+def _fold(s):
+    s = s.lower()
+    for a, b in (("â", "a"), ("ê", "e"), ("î", "i"), ("ô", "o"), ("û", "u"), ("ŵ", "w"), ("ŷ", "y"), ("á", "a"), ("é", "e"), ("ï", "i"), ("ë", "e"), ("ö", "o"), ("ü", "u"), ("’", ""), ("'", "")):
+        s = s.replace(a, b)
+    return re.sub(r"[^a-z0-9 ]", "", s).strip()
+
+
+def _key_en(t):
+    s = _fold(t)
+    return re.sub(r"^(the|a|an) ", "", s)
+
+
+def _key_cy(t):
+    s = _fold(t)
+    return re.sub(r"^(y|yr|r) ", "", s)
+
+
+def _letter_en(k):
+    return "#" if not k or not k[0].isalpha() else k[0].upper()
+
+
+def _letter_cy(k):
+    if not k or not k[0].isalpha():
+        return "#"
+    return (k[:2] if k[:2] in CY_DIGRAPHS else k[0]).capitalize()
+
+
+def _cy_sort(k):
+    """Sort Welsh by the Welsh alphabet: every letter (digraphs count as one) turned into its place in CY_ORDER."""
+    out, i = [], 0
+    while i < len(k):
+        two = k[i:i + 2]
+        if two in CY_DIGRAPHS:
+            out.append(CY_ORDER.index(two)); i += 2; continue
+        c = k[i]
+        out.append(CY_ORDER.index(c) if c in CY_ORDER else (100 + ord(c)))
+        i += 1
+    return out
+
+
+def items(index, pages):
+    """The entries: one per page (no "#part" addresses), each with its kind, age, titles and dates."""
+    seen, out = set(), []
+    for x in index:
+        u = x["u"]
+        if u.startswith("battles.html#b-") and u[15:] in BP.BY_ID:  # each battle has a page of its own (src/battlepages.py)
+            u = BP.href(u[15:])
+            x = dict(x, u=u)
+        if "#" in u or u in seen or u not in pages:
+            continue
+        seen.add(u)
+        kind = next(k for k, _, _, test in KINDS if test(x))
+        era = "" if kind == "towns" else (x.get("e") or "")  # a town has no single age (its search entry only borrows a colour)
+        out.append(dict(u=u, kind=kind, era=era, en=x["t"], cy=x["c"] or x["t"], yen=x["y"][0], ycy=x["y"][1]))
+    return out
+
+
+def _list(entries, lang):
+    e = g["e"]
+    key, letter = (_key_en, _letter_en) if lang == "en" else (_key_cy, _letter_cy)
+    title, when = ("en", "yen") if lang == "en" else ("cy", "ycy")
+    if lang == "en":
+        rows = sorted(entries, key=lambda x: (letter(key(x[title])) == "#", key(x[title])))
+    else:
+        rows = sorted(entries, key=lambda x: (letter(key(x[title])) == "#", _cy_sort(key(x[title]))))
+    groups, order = {}, []
+    for x in rows:
+        c = letter(key(x[title]))
+        if c not in groups:
+            groups[c] = []
+            order.append(c)
+        groups[c].append(x)
+    bar = f'<ul class="ref-letters bz-letters">' + "".join(f'<li><a href="#bz-{lang}-{c if c != "#" else "0"}" data-g="bz-{lang}-{c if c != "#" else "0"}">{c}</a></li>' for c in order) + "</ul>"
+    body = ""
+    for c in order:
+        lis = "".join(f'<li data-k="{x["kind"]}" data-e="{x["era"]}"><a href="{x["u"]}">{e(x[title])}</a>'
+                      + (f'<small>{e(x[when])}</small>' if x[when] else "") + "</li>" for x in groups[c])
+        body += f'<div class="ref-group bz-group" id="bz-{lang}-{c if c != "#" else "0"}"><h2>{c}</h2><ul class="bz-list">{lis}</ul></div>'
+    return f'<div class="l-{lang}" lang="{lang}" id="bz-{lang}">{bar}{body}</div>'
+
+
+def page(index, pages):
+    bi, e, D = g["bi"], g["e"], g["D"]
+    entries = items(index, pages)
+    n = len(entries)
+    n_kind = {k: sum(x["kind"] == k for x in entries) for k, *_ in KINDS}
+    n_era = {x["id"]: sum(y["era"] == x["id"] for y in entries) for x in D.ERAS}
+
+    def chip(group, key, label, cnt, era=None):
+        return (f'<button type="button" class="chip" data-f="{group}" data-v="{key}" aria-pressed="false"{f" data-era={chr(34)}{era}{chr(34)}" if era else ""}>'
+                f'{"<i></i>" if era else ""}{label} <span class="n">{cnt}</span></button>')
+
+    def group(gid, en, cy, chips_html):
+        return (f'<div class="sf-group"><p class="sf-lbl" id="bzf-{gid}">{bi(en, cy)}</p>'
+                f'<div class="chips sf-row" role="group" aria-labelledby="bzf-{gid}">'
+                f'<button type="button" class="chip" data-f="{gid}" data-v="" aria-pressed="true">{bi("All", "Y cyfan")} <span class="n">{n}</span></button>{chips_html}</div></div>')
+
+    kinds = "".join(chip("kind", k, bi(en, cy), n_kind[k]) for k, en, cy, _ in KINDS if n_kind[k])
+    ages = "".join(chip("age", x["id"], bi(x["en"], x["cy"]) + f' <span class="c-dates">{bi(x["spanEn"], x["spanCy"])}</span>', n_era[x["id"]], x["id"])
+                   for x in D.ERAS if n_era[x["id"]])
+    tools = (f'<div class="ref-tools"><input class="ref-filter" type="search" id="bz-q" placeholder="Narrow the list: type a name…‖Culhau’r rhestr: teipiwch enw…" '
+             f'aria-label="Narrow the list‖Culhau’r rhestr" autocomplete="off"></div>'
+             f'<div class="sf bz-f">' + group("kind", "Kind", "Math", kinds) + group("age", "Age", "Oes", ages)
+             + f'<div class="sf-foot"><p class="people-count" id="bz-count" role="status" aria-live="polite"></p></div></div>')
+    none = f'<p class="ref-none" id="bz-none" hidden>{bi("Nothing matches. Try fewer words, or the search button at the top of the page.", "Does dim yn cyfateb. Rhowch gynnig ar lai o eiriau, neu’r botwm chwilio ar frig y dudalen.")}</p>'
+    main = (g["hero"]("kings", f'<a href="index.html">{g["SITE"]}</a> / <a href="reference.html">{bi("Look it up", "Chwilio’r hanes")}</a>', "book",
+                      "Every page, A to Z", "Pob tudalen, A i Y", "Browse everything", "Pori popeth",
+                      f"All {n:,} people, events, places, towns, long reads, tales and old texts on the site in one list. Tap a letter, choose a kind or an age, or type to narrow it down.",
+                      f"Pob un o’r {n:,} o bobl, digwyddiadau, lleoedd, trefi, erthyglau, chwedlau a hen destunau ar y wefan mewn un rhestr. Tapiwch lythyren, dewiswch fath neu oes, neu teipiwch i’w chulhau.",
+                      art="book")
+            + g["section"](tools + _list(entries, "en") + _list(entries, "cy") + none, top=True))
+    return g["page"]("browse.html", "Browse everything, A to Z · History of Wales",
+                     f"Every page on History of Wales in one A to Z: {n_kind['people']} people, {n_kind['events']} events, {n_kind['places']} historic places, {n_kind['towns']} towns and villages, long reads, tales and old Welsh texts.",
+                     main, era="kings", active="reference.html", track="page:browse", extra=JS)
+
+
+CSS = """
+.ref-letters.bz-letters{position:sticky;top:3.6rem;z-index:5;background:var(--night,#0b0e16);padding:.5rem 0;margin-bottom:1rem}
+.bz-list{list-style:none;margin:0;padding:0;columns:3 16rem;column-gap:2rem}
+.bz-list li{break-inside:avoid;padding:.32rem 0;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent);display:flex;flex-wrap:wrap;gap:.1rem .5rem;align-items:baseline}
+.bz-list a{color:var(--ink);text-decoration:none;font-weight:500}
+.bz-list a:hover,.bz-list a:focus-visible{color:var(--gold,#e8c65a);text-decoration:underline}
+.bz-list small{font:500 .72rem var(--f-mono);color:var(--muted)}
+.bz-list li[hidden],.bz-group[hidden]{display:none}
+.bz-f{margin-top:.4rem}
+@media (max-width:640px){.ref-letters.bz-letters{top:3.3rem;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-left:calc(-1*var(--gut-l,16px));margin-right:calc(-1*var(--gut-r,16px));padding-left:var(--gut-l,16px);padding-right:var(--gut-r,16px)}.bz-letters li{flex:none}.bz-list{columns:1}}
+"""
+
+JS = """<script>
+(function () {
+  var d = document, q = d.getElementById("bz-q"), count = d.getElementById("bz-count"), none = d.getElementById("bz-none");
+  if (!q) return;
+  var cy = function () { return d.documentElement.classList.contains("cy"); };
+  var want = { kind: "", age: "" };
+  var fold = function (s) { return String(s).toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g, "").replace(/[’']/g, ""); };
+  var params = new URLSearchParams(location.search);
+  if (params.get("kind")) want.kind = params.get("kind");
+  if (params.get("age")) want.age = params.get("age");
+  function press() {
+    [].forEach.call(d.querySelectorAll(".bz-f .chip"), function (b) { b.setAttribute("aria-pressed", String((want[b.dataset.f] || "") === b.dataset.v)); });
+  }
+  function run() {
+    var words = fold(q.value).split(/\\s+/).filter(Boolean), shown = 0, list = d.getElementById(cy() ? "bz-cy" : "bz-en");
+    [].forEach.call(d.querySelectorAll(".bz-list li"), function (li) {
+      var t = li.dataset.t || (li.dataset.t = fold(li.textContent));
+      var ok = (!want.kind || li.dataset.k === want.kind) && (!want.age || li.dataset.e === want.age) && words.every(function (w) { return t.indexOf(w) >= 0; });
+      li.hidden = !ok;
+    });
+    [].forEach.call(d.querySelectorAll(".bz-group"), function (gr) {
+      var any = !!gr.querySelector("li:not([hidden])"); gr.hidden = !any;
+      var a = gr.parentNode.querySelector('.bz-letters a[data-g="' + gr.id + '"]'); if (a) a.parentNode.hidden = !any;
+    });
+    if (list) shown = list.querySelectorAll(".bz-list li:not([hidden])").length;
+    /* each chip's number: how many pages it would show, with the other filter and the typed words as they are */
+    if (list) {
+      var lis = [].slice.call(list.querySelectorAll(".bz-list li"));
+      [].forEach.call(d.querySelectorAll(".bz-f .chip"), function (b) {
+        var f = b.dataset.f, v = b.dataset.v, other = f === "kind" ? "age" : "kind", n = 0;
+        lis.forEach(function (li) {
+          if ((!v || li.dataset[f === "kind" ? "k" : "e"] === v) && (!want[other] || li.dataset[other === "kind" ? "k" : "e"] === want[other]) && words.every(function (w) { return li.dataset.t.indexOf(w) >= 0; })) n++;
+        });
+        var s = b.querySelector(".n"); if (s) s.textContent = n;
+        b.classList.toggle("zero", n === 0);
+      });
+    }
+    count.textContent = cy() ? shown.toLocaleString("cy") + " o dudalennau" : shown.toLocaleString("en-GB") + (shown === 1 ? " page" : " pages");
+    none.hidden = shown > 0;
+    var u = new URL(location.href);
+    ["kind", "age"].forEach(function (k) { if (want[k]) u.searchParams.set(k, want[k]); else u.searchParams.delete(k); });
+    history.replaceState(null, "", u.pathname + u.search + u.hash);
+  }
+  d.addEventListener("click", function (ev) {
+    var b = ev.target.closest(".bz-f .chip"); if (!b) return;
+    want[b.dataset.f] = b.dataset.v; press(); run();
+  });
+  q.addEventListener("input", run);
+  new MutationObserver(run).observe(d.documentElement, { attributes: true, attributeFilter: ["class"] });
+  press(); run();
+})();
+</script>
+"""

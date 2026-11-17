@@ -1,167 +1,48 @@
 {
- "branch": "",
- "out": "_research/copper2",
- "wiki_chars": 0,
- "page_chars": 9000,
- "items": [
-  {
-   "key": "h-hughes",
-   "urls": [
-    "https://biography.wales/article/s-HUGH-ROB-1827",
-    "https://biography.wales/article/s-HUGH-MIC-1752",
-    "https://aboutkinmelhall.com/node/82",
-    "https://www.kinmel-estate.co.uk/history",
-    "https://amlwchhistory.co.uk/?p=1009",
-    "https://parysmountain.co.uk/mine-managers/",
-    "https://www.historyofparliamentonline.org/volume/1790-1820/member/hughes-william-lewis-1767-1852"
-   ]
-  },
-  {
-   "key": "h-williams",
-   "urls": [
-    "https://www.historyofparliamentonline.org/volume/1790-1820/member/williams-thomas-1737-1802",
-    "https://writingindustry.leeds.ac.uk/essays/copper-iron-wales-and-slavery/",
-    "https://coflein.gov.uk/en/site/40437"
-   ]
-  },
-  {
-   "key": "h-vivian",
-   "urls": [
-    "https://membersafter1832.historyofparliamentonline.org/members/7313",
-    "https://api.parliament.uk/historic-hansard/people/mr-john-vivian-1"
-   ]
-  },
-  {
-   "key": "h-lane",
-   "urls": [
-    "https://coflein.gov.uk/en/site/34094",
-    "https://gracesguide.co.uk/Landore_Copper_Works",
-    "https://www.genuki.org.uk/big/wal/GLA/Llangyfelach/Landore",
-    "https://www.gracesguide.co.uk/White_Rock_Copper_Works"
-   ]
-  },
-  {
-   "key": "h-greenfield",
-   "urls": [
-    "https://coflein.gov.uk/en/site/41173/",
-    "https://coflein.gov.uk/en/site/40437",
-    "https://www.greenfieldvalley.com/"
-   ]
-  },
-  {
-   "key": "h-parys",
-   "urls": [
-    "https://coflein.gov.uk/en/site/33752",
-    "https://coflein.gov.uk/en/site/300166",
-    "https://coflein.gov.uk/en/site/300167",
-    "https://parysmountain.co.uk/history/",
-    "https://parysmountain.co.uk/time-line/"
-   ]
-  },
-  {
-   "key": "h-amlwch",
-   "urls": [
-    "https://coflein.gov.uk/en/site/33758",
-    "https://amlwchhistory.co.uk/"
-   ]
-  },
-  {
-   "key": "h-hafod",
-   "urls": [
-    "https://coflein.gov.uk/en/site/33760",
-    "https://coflein.gov.uk/en/site/405898",
-    "https://coflein.gov.uk/en/site/183",
-    "https://wilkinsoneyre.com/projects/national-waterfront-museum-swansea"
-   ]
-  },
-  {
-   "key": "h-sheathing",
-   "urls": [
-    "https://parysmountain.co.uk/bolts/",
-    "https://www.copper.org/education/history/60centuries/industrial_age/copperand.php",
-    "https://navalmarinearchive.com/research/docs/copper_sheathing.html"
-   ]
-  },
-  {
-   "key": "h-manilla",
-   "urls": [
-    "https://museum.wales/collections/online/object/16c9dc37-a8db-3559-84d4-1bfe822ad821",
-    "https://www.britishmuseum.org/collection/object/E_Af1979-01-2362",
-    "https://collections.vam.ac.uk/item/O1260802/manilla"
-   ]
-  },
-  {
-   "key": "h-orme",
-   "urls": [
-    "https://coflein.gov.uk/en/site/307593",
-    "https://www.greatormemines.info/"
-   ]
-  },
-  {
-   "key": "o-commodities",
-   "urls": [
-    "https://commoditiesofempire.org.uk/research/research-journeys/copper-ore-an-unlikely-global-commodity/"
-   ]
-  },
-  {
-   "key": "o-token",
-   "urls": [
-    "https://museum.wales/collections/online/object/9d3a9a72-5d76-3914-b672-13522c1ff8f6/18th-century-token-Parys-Mine-Company-penny/"
-   ]
-  },
-  {
-   "key": "o-worldcopper",
-   "urls": [],
-   "raw": [
-    "https://researchonline.ljmu.ac.uk/id/eprint/9526/1/World%20of%20Copper%20REVISION%202.pdf"
-   ]
-  },
-  {
-   "key": "o-chains",
-   "urls": [],
-   "raw": [
-    "https://museum.wales/media/61131/Everywhere-in-Chains--Wales-and-Slavery--eBook--English.pdf"
-   ]
-  },
-  {
-   "key": "o-archives",
-   "urls": [
-    "https://archives.wales/2020/08/23/1585/"
-   ]
-  },
-  {
-   "key": "o-cadw",
-   "urls": [],
-   "raw": [
-    "https://cadw.gov.wales/sites/default/files/2019-05/Hafod%20and%20the%20Lower%20Swansea%20Valley-%20Understanding%20Urban%20Character_0.pdf"
-   ]
-  },
-  {
-   "key": "o-hhv",
-   "urls": [
-    "https://biography.wales/article/s-VIVI-HUS-1821",
-    "https://biography.wales/article/s-PRIC-TRE-1784",
-    "https://biography.wales/article/s1-VIVI-JOH-1785"
-   ]
-  },
-  {
-   "key": "o-burton",
-   "urls": [
-    "https://libguides.swansea.ac.uk/RichardBurtonArchives/Environment"
-   ]
-  },
-  {
-   "key": "o-swanuni",
-   "urls": [
-    "https://www.swansea.ac.uk/research/research-highlights/culture-communication-heritage/welsh-copper/"
-   ]
-  },
-  {
-   "key": "o-cadwgreen",
-   "urls": [],
-   "raw": [
-    "https://cadw.gov.wales/sites/default/files/2022-02/Industrial%20Heritage%20-%20Greenfield%20valley%20resource%20-%20English.pdf"
-   ]
-  }
- ]
+  "branch": "",
+  "out": "_research/text/ed",
+  "items": [
+    {
+      "key": "ed-fourancientbooks01skenuoft",
+      "raw": [
+        "https://archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-fourancientbooks02skenuoft",
+      "raw": [
+        "https://archive.org/download/fourancientbooks02skenuoft/fourancientbooks02skenuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-facsimiletextofb00evanuoft",
+      "raw": [
+        "https://archive.org/download/facsimiletextofb00evanuoft/facsimiletextofb00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-cu31924068919541",
+      "raw": [
+        "https://archive.org/download/cu31924068919541/cu31924068919541_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-blackbookofcarma00evanuoft",
+      "raw": [
+        "https://archive.org/download/blackbookofcarma00evanuoft/blackbookofcarma00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-poetryinredbooko00evanuoft",
+      "raw": [
+        "https://archive.org/download/poetryinredbooko00evanuoft/poetryinredbooko00evanuoft_djvu.txt"
+      ]
+    },
+    {
+      "key": "ed-poetryofgogynfei00anwyuoft",
+      "raw": [
+        "https://archive.org/download/poetryofgogynfei00anwyuoft/poetryofgogynfei00anwyuoft_djvu.txt"
+      ]
+    }
+  ]
 }

@@ -26,6 +26,8 @@
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 /*.glb
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
+/*.glb.gz
+  Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 /*.mp3
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 /fonts/*.woff2

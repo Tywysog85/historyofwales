@@ -19,7 +19,17 @@ try {
   fMesh.visible = false; fMesh.renderOrder = 10; scene.add(fMesh);
   let mixer = null, dur = 1, head = null, snout = null, neck = null, span = 1, W = 0, H = 0;
   const v1 = new Vector3(), v2 = new Vector3();
-  new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load("draig.glb", (g) => {
+  /* draig.glb.gz is the same model gzipped by build.py (851 KB down to about 450 KB): Cloudflare does not compress
+     3D models itself (third audit, 17 November 2026). The browser unzips it with DecompressionStream; a browser
+     without that, or any hitch, fetches the plain draig.glb as before. */
+  const gltf = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
+  function loadModel(onLoad, onError) {
+    const plain = () => gltf.load("draig.glb", onLoad, undefined, onError);
+    if (typeof DecompressionStream !== "function" || !window.fetch || typeof Response !== "function") return plain();
+    fetch("draig.glb.gz").then((r) => { if (!r.ok || !r.body) throw new Error("no gz"); return new Response(r.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer(); })
+      .then((buf) => gltf.parse(buf, "", onLoad, onError), plain);
+  }
+  loadModel((g) => {
     const m = g.scene; mixer = new AnimationMixer(m); const clip = g.animations[0]; dur = clip.duration; mixer.clipAction(clip).play();
     m.traverse((o) => { o.frustumCulled = false; if (o.isMesh && /skin|wing/.test(o.material.name)) o.material.emissive = new Color(o.material.name === "wing" ? 0x340605 : 0x1c0302); /* a little of its own red, so the side away from the moon is not black */ if (o.isBone && /^head/.test(o.name)) head = o; if (o.isBone && /^jaw_02/.test(o.name)) snout = o; if (o.isBone && /^neck_09/.test(o.name)) neck = o; });
     /* centre the model on its chest and measure it, so that app.js can size it in pixels */
@@ -27,7 +37,7 @@ try {
     const box = new Box3(); [0.1, 0.35, 0.6, 0.85].forEach((k) => { mixer.setTime(dur * k); m.updateMatrixWorld(true); m.traverse((o) => { if (o.isBone) box.expandByPoint(o.getWorldPosition(v1)); }); });
     mixer.setTime(0); m.updateMatrixWorld(true); const c = chest ? chest.getWorldPosition(v1).clone() : box.getCenter(v1).clone();
     m.position.sub(c); span = box.getSize(v2).x || 1; rig.add(m); api.ready = true; window.dispatchEvent(new Event("hcd3"));
-  }, undefined, fail);
+  }, fail);
   /* st: W, H (hero size in CSS pixels), x, y (centre of the dragon), size (wingspan in pixels), alpha, t (ms), turn, fire (0..1), day (0..1), flame (canvas with the fire painted on it), fs (its scale) */
   api.frame = function (st) {
     if (!api.ready) return null;
