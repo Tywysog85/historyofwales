@@ -4956,7 +4956,8 @@ def _mq_sep(i):
 
 # The gold row under it: more ways in, in the page's own language (English on English pages, Welsh on Welsh pages; Ifan,
 # 17 Nov 2026). It used to show the top row's words in the other language; these are different words so nothing repeats.
-MARQ2 = [("Battles", "Brwydrau", "battles.html"), ("Laws", "Cyfreithiau", "laws.html"), ("Courts", "Llysoedd", "courts.html"),
+MARQ2 = [("3D tours", "Teithiau 3D", "courts.html"), ("Long reads", "Erthyglau", "stories.html"),
+         ("Battles", "Brwydrau", "battles.html"), ("Laws", "Cyfreithiau", "laws.html"),
          ("Druids", "Derwyddon", "story-druids.html"), ("Mabinogi", "Mabinogi", "mabinogion.html"),
          ("Manuscripts", "Llawysgrifau", "manuscripts.html"), ("Symbols", "Symbolau", "symbols.html"),
          ("Towns", "Trefi", "towns.html"), ("Maps", "Mapiau", "maps.html"), ("Books", "Llyfrau", "books-and-authors.html"),
