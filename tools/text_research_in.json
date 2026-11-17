@@ -1,48 +1,42 @@
 {
-  "branch": "",
-  "out": "_research/text/ed",
-  "items": [
-    {
-      "key": "ed-fourancientbooks01skenuoft",
-      "raw": [
-        "https://archive.org/download/fourancientbooks01skenuoft/fourancientbooks01skenuoft_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-fourancientbooks02skenuoft",
-      "raw": [
-        "https://archive.org/download/fourancientbooks02skenuoft/fourancientbooks02skenuoft_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-facsimiletextofb00evanuoft",
-      "raw": [
-        "https://archive.org/download/facsimiletextofb00evanuoft/facsimiletextofb00evanuoft_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-cu31924068919541",
-      "raw": [
-        "https://archive.org/download/cu31924068919541/cu31924068919541_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-blackbookofcarma00evanuoft",
-      "raw": [
-        "https://archive.org/download/blackbookofcarma00evanuoft/blackbookofcarma00evanuoft_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-poetryinredbooko00evanuoft",
-      "raw": [
-        "https://archive.org/download/poetryinredbooko00evanuoft/poetryinredbooko00evanuoft_djvu.txt"
-      ]
-    },
-    {
-      "key": "ed-poetryofgogynfei00anwyuoft",
-      "raw": [
-        "https://archive.org/download/poetryofgogynfei00anwyuoft/poetryofgogynfei00anwyuoft_djvu.txt"
-      ]
-    }
-  ]
+ "branch": "claude/project-thread-xok5sk",
+ "out": "_research/fulltext",
+ "items": [
+  {
+   "key": "w-bty-all",
+   "raw": [
+    "https://cy.wikisource.org/w/index.php?title=Brut_y_Tywysogion_(Ab_Owen_testun_cyfansawdd)&action=render"
+   ]
+  },
+  {
+   "key": "w-bty-i",
+   "raw": [
+    "https://cy.wikisource.org/w/index.php?title=Brut_y_Tywysogion_(Ab_Owen)&action=render"
+   ]
+  },
+  {
+   "key": "w-bty-r",
+   "raw": [
+    "https://cy.wikisource.org/w/index.php?title=Brut_y_Tywysogion_(Ab_Owen)/Rhagymadrodd&action=render"
+   ]
+  },
+  {
+   "key": "w-laws-i",
+   "raw": [
+    "https://en.wikisource.org/w/index.php?title=The_Laws_of_Howel_the_Good&action=render"
+   ]
+  },
+  {
+   "key": "w-laws-intro",
+   "raw": [
+    "https://en.wikisource.org/w/index.php?title=The_Laws_of_Howel_the_Good/Introduction&action=render"
+   ]
+  },
+  {
+   "key": "w-annals-a",
+   "raw": [
+    "https://en.wikisource.org/w/index.php?title=The_Annals_of_Wales_A&action=render"
+   ]
+  }
+ ]
 }
