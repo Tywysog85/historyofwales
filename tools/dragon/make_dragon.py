@@ -604,7 +604,7 @@ FINGER_BENDS = {"A": (0, -0.12, 0.02), "B": (0, -0.09, 0.03), "C": (0, -0.06, 0.
                 "F": (-0.06, -0.02, 0.02), "G": (-0.05, -0.02, 0.02)}
 SHOULDER, ELBOW, WRIST = (0.15, -0.42, 0.22), (0.92, -0.20, 0.32), (1.62, -0.80, 0.32)
 HIPWEB = (0.17, 0.62, 0.08)
-MEMB0, MEMB1 = np.array([0.36, 0.012, 0.012]), np.array([0.60, 0.050, 0.022])    # the skin of the wing: deep red, glowing orange between the ribs
+MEMB0, MEMB1 = np.array([0.25, 0.007, 0.009]), np.array([0.42, 0.020, 0.013])    # the skin of the wing: deep red, glowing orange between the ribs
 
 
 def mirror(p, sx):

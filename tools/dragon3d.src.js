@@ -21,7 +21,7 @@ try {
   const v1 = new Vector3(), v2 = new Vector3();
   new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).load("draig.glb", (g) => {
     const m = g.scene; mixer = new AnimationMixer(m); const clip = g.animations[0]; dur = clip.duration; mixer.clipAction(clip).play();
-    m.traverse((o) => { o.frustumCulled = false; if (o.isMesh && /skin|wing/.test(o.material.name)) o.material.emissive = new Color(o.material.name === "wing" ? 0x560b07 : 0x1c0302); /* a little of its own red, so the side away from the moon is not black */ if (o.isBone && /^head/.test(o.name)) head = o; if (o.isBone && /^jaw_02/.test(o.name)) snout = o; if (o.isBone && /^neck_09/.test(o.name)) neck = o; });
+    m.traverse((o) => { o.frustumCulled = false; if (o.isMesh && /skin|wing/.test(o.material.name)) o.material.emissive = new Color(o.material.name === "wing" ? 0x340605 : 0x1c0302); /* a little of its own red, so the side away from the moon is not black */ if (o.isBone && /^head/.test(o.name)) head = o; if (o.isBone && /^jaw_02/.test(o.name)) snout = o; if (o.isBone && /^neck_09/.test(o.name)) neck = o; });
     /* centre the model on its chest and measure it, so that app.js can size it in pixels */
     let chest = null; m.traverse((o) => { if (o.isBone && /^spine_05/.test(o.name)) chest = o; });
     const box = new Box3(); [0.1, 0.35, 0.6, 0.85].forEach((k) => { mixer.setTime(dur * k); m.updateMatrixWorld(true); m.traverse((o) => { if (o.isBone) box.expandByPoint(o.getWorldPosition(v1)); }); });
