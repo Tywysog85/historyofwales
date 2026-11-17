@@ -1,0 +1,511 @@
+=== SOURCE: https://newspapers.library.wales/view/4000667/4000668 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-33696 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/keirhardiemaking0000reid
+TITLE: Keir Hardie : the making of a socialist : Reid, Fred : Free Download, Borrow, and Streaming : Internet Archive
+Keir Hardie : the making of a socialist
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Keir Hardie : the making of a socialist
+by
+Reid, Fred
+Publication date
+1978
+Topics
+Hardie, James Keir, 1856-1915 , Legislators -- Great Britain -- Biography , Socialists -- Great Britain -- Biography , Working class -- Great Britain -- Biography
+Publisher
+London : Croom Helm
+Collection
+trent_university ; internetarchivebooks ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+735.2M
+211 p. : 23 cm. --
+A revision of the author's thesis, Oxford
+Includes index
+Bibliography: p. 196-205
+Access-restricted-item
+true
+Addeddate
+2019-07-31 12:41:58
+Bookplateleaf
+0005
+Boxid
+IA1393016
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+trent
+External-identifier
+urn:oclc:record:1150085324
+urn:lcp:keirhardiemaking0000reid:lcpdf:ae06102b-a94a-4d26-91f6-de4cdf6e7a7d
+urn:lcp:keirhardiemaking0000reid:epub:6044dfb6-56bb-4686-b5ac-7af56732e8d2
+Foldoutcount
+0
+Grant_report
+Arcadia #4117
+Identifier
+keirhardiemaking0000reid
+Identifier-ark
+ark:/13960/t6550hm00
+Invoice
+1853
+Isbn
+0856646245
+Lccn
+78312974
+Ocr_converted
+abbyy-to-hocr 1.1.20
+Ocr_module_version
+0.0.17
+Old_pallet
+IA13916
+Openlibrary_edition
+OL4286227M
+Openlibrary_work
+OL6083102W
+Page_number_confidence
+97
+Page_number_module_version
+1.0.5
+Pages
+234
+Ppi
+300
+Republisher_date
+20190803180138
+Republisher_operator
+associate-jeana-galido@archive.org
+Republisher_time
+274
+Scandate
+20190731134016
+Scanner
+station19.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+trent
+Scribe3_search_id
+0116301338053
+Source
+removed
+Tts_version
+2.1-final-6-g58a4a27
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+122
+Views
+3
+Favorites
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Trent University Library Donation
+Internet Archive Books
+Uploaded by
+station19.cebu
+on July 31, 2019
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/keirhardie0000mcle
+TITLE: Keir Hardie : McLean, Iain : Free Download, Borrow, and Streaming : Internet Archive
+Keir Hardie
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Keir Hardie
+by
+McLean, Iain
+Publication date
+1975
+Topics
+Hardie, James Keir, 1856-1915 , Labour Party (Great Britain) -- History , Socialism -- Great Britain
+Publisher
+London : Allen Lane
+Collection
+trent_university ; internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+684.5M
+viii, 183 p. : 23 cm
+Includes index
+Bibliography: p. [173]-177
+Access-restricted-item
+true
+Addeddate
+2019-07-31 07:44:51
+Bookplateleaf
+0003
+Boxid
+IA1393016
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+trent
+External-identifier
+urn:oclc:record:1150128656
+urn:lcp:keirhardie0000mcle:lcpdf:9ca77804-8bb5-4fea-82f8-fb607586ac54
+urn:lcp:keirhardie0000mcle:epub:1b4f8612-1fb1-46de-8caa-02e56cd8a29c
+Foldoutcount
+0
+Grant_report
+Arcadia
+Identifier
+keirhardie0000mcle
+Identifier-ark
+ark:/13960/t0dv9bj96
+Invoice
+1853
+Isbn
+0713908408
+Lccn
+76352962
+Ocr_converted
+abbyy-to-hocr 1.1.20
+Ocr_module_version
+0.0.17
+Old_pallet
+IA13916
+Openlibrary_edition
+OL4926535M
+Openlibrary_work
+OL4784399W
+Page_number_confidence
+92
+Page_number_module_version
+1.0.5
+Pages
+202
+Ppi
+300
+Republisher_date
+20190803184811
+Republisher_operator
+archivebooks07.cebu@archive.org
+Republisher_time
+449
+Scandate
+20190731083805
+Scanner
+station19.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+trent
+Scribe3_search_id
+0116301089250
+Tts_version
+2.1-final-6-g58a4a27
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+127
+Previews
+3
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Trent University Library Donation
+Internet Archive Books
+Uploaded by
+station19.cebu
+on July 31, 2019
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://api.parliament.uk/historic-hansard/people/mr-keir-hardie
+TITLE: Mr Keir Hardie (Hansard)
+(opened as https://api.parliament.uk/historic-hansard/people/mr-keir-hardie/index.html)
+Mr Keir Hardie (Hansard)
+Search Help
+HANSARD 1803–2005
+→
+People (H)
+Mr Keir Hardie
+1856 - September 26, 1915
+Constituencies
+West Ham South July 4, 1892 - July 13, 1895
+Merthyr Tydfil October 1, 1900 - September 26, 1915
+Contributions
+First recorded, on August 18, 1892 AUTUMN SESSION. Commons
+By year, 2386 in total:
+1892
+1893
+1894
+1895
+1900
+1901
+1902
+1903
+1904
+1905
+1906
+1907
+1908
+1909
+1910
+1911
+1912
+1913
+1914
+1915
+Last recorded, on April 27, 1915 Increased Cost of Living (Old Age Pensioners). Written Answers
+Information presented on this page was prepared from the XML source files, together with information from the History of Parliament Trust, the work of Leigh Rayment and public sources. The means by which names are recognised means that errors may remain in the data presented.
+Noticed a typo? | Report other issues | © UK Parliament
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F33696 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cdnc.ucr.edu/cgi-bin/cdnc?a=d&d=SFC18950925.2.136 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/403b186d-ea5e-49cd-b531-3ec1faec96de FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://news.bbc.co.uk/1/hi/uk_politics/7629992.stm
+TITLE: BBC NEWS | UK | UK Politics | Hardie is 'greatest Labour hero'
+(opened as http://news.bbc.co.uk/2/hi/uk_news/politics/7629992.stm)
+BBC NEWS | UK | UK Politics | Hardie is 'greatest Labour hero'
+BBC News Updated every minute of every day
+One-Minute World News
+News Front Page
+Africa
+Americas
+Asia-Pacific
+Europe
+Middle East
+South Asia
+UK
+England
+Northern Ireland
+Scotland
+Wales
+UK Politics
+Education
+Magazine
+Business
+Health
+Science & Environment
+Technology
+Entertainment
+Also in the news
+-----------------
+Video and Audio
+-----------------
+Programmes
+Have Your Say
+In Pictures
+Country Profiles
+Special Reports
+Related BBC sites
+Sport
+Weather
+On This Day
+Editors' Blog
+BBC World Service
+Page last updated at 16:38 GMT, Monday, 22 September 2008 17:38 UK
+E-mail this to a friend
+Printable version
+Hardie is 'greatest Labour hero'
+By Emma Griffiths
+BBC News, Labour Party conference, Manchester
+Delegates backed Keir Hardie, MPs favoured Clement Attlee
+Labour founder Keir Hardie has been voted the party's "greatest hero" in a straw poll of delegates - although MPs backed former PM Clement Attlee.
+Labour peer Lord Morgan, Ed Balls, David Blunkett and Fiona Mactaggart argued the case for four Labour figures at a Guardian fringe meeting.
+Lord Morgan described Hardie as "a simple heroic socialist" whose democracy "made our world".
+Attlee topped a poll of 88 Labour MPs followed by Aneurin Bevan.
+The packed meeting saw delegates asked to vote on four Labour "heroes" - from Hardie, Attlee - who presided over the 1945-51 government, Aneurin Bevan - the architect of the NHS - and Labour stalwart Barbara Castle.
+'Times of distress'
+Mr Blunkett, who sat next to Ms Mactaggart - one of the Labour rebels who has called for a leadership challenge - noted to laughter: "The size of the audience, the enthusiasm for this meeting demonstrates that our romantic history and heritage brings us comfort in times of distress."
+While his choice, Clement Attlee "who was deeply understated and often underestimated and shouldn't have been" came bottom of the straw poll at the fringe meeting, he topped a poll of 88 Labour MPs with 42 votes.
+It's clear that my candidate is the man to have a pop at, but that's enough of modern parallels
+Ed Balls
+"My pitch today for Clem Attlee is delivery, delivery, delivery," said Mr Blunkett.
+"It took Clem Attlee to turn Keir Hardie's vision into reality," he said, adding he had built a welfare state and delivering a national health service.
+Asked whether he could have achieved as much in the modern, 24-hour news era, he noted Mr Attlee was not a great orator but pointed out that, as far as he knew, he had never had an extra-marital affair.
+When Lord Morgan and Mr Blunkett argued against Ed Balls's choice Aneurin Bevan, Mr Balls, a close ally of Gordon Brown joked: "It's clear that my candidate is the man to have a pop at, but that's enough of modern parallels."
+Former minister Fiona Mactaggart, praised her hero, Barbara Castle, saying "guts is everything" in politics and said she had changed politics for women.
+She described her as "spiky, in your face" and said "nailed her colours to the mast again and again" and was "prepared to be bold to be ahead of her time" - something Ms Mactaggart said was now rare, in an age when politics all had to be "bland" and "safe".
+Lord Morgan noted that Keir Hardie , born in 1856, would have struggled in a modern news environment: "I think Hardie would not have been great on the Today programme, he wouldn't have been a spin doctor, he wouldn't have been very good interrogated by Jeremy Paxman."
+But he compared him to Nelson Mandela, adding: "He had a force of conscience of moral greatness which transcends his era."
+E-mail this to a friend
+Printable version
+Bookmark with:
+Delicious
+Digg
+reddit
+Facebook
+StumbleUpon
+What are these?
+LABOUR CONFERENCE
+Fond farewell
+Ruth Kelly says goodbye to conference
+LATEST NEWS
+Labour conference at-a-glance
+Kelly to step down from cabinet
+No time for a novice, says Brown
+Harman hails Labour 'fight back'
+Miliband urging Labour optimism
+Darling pledges action on economy
+Hardie is 'greatest Labour hero'
+FEATURES AND ANALYSIS
+Labour views
+How hopeful are members of another election win?
+Lifted higher?
+Reeta Chakrabarti analyses Brown's speech
+Nick Robinson's view
+WATCH/LISTEN
+Daily Politics
+Conference highlights from Andrew Neil and the team
+BACKGROUND
+Labour conference schedule
+Delegates: Should Brown go?
+Delegate views on tax
+Q&A: Brown pressure
+Q&A: Party conferences
+YOUR VIEWS
+Gordon Brown speech: Your views
+Website readers reaction to Gordon Brown's speech
+SEE ALSO
+Brown pledges action on economy
+20 Sep 08 |
+UK Politics
+PM hits back over leadership talk
+19 Sep 08 |
+UK Politics
+RELATED INTERNET LINKS
+Labour
+The BBC is not responsible for the content of external internet sites
+TOP UK POLITICS STORIES
+Prison 'not linked' to crime drop
+Whitehall 'supported Guantanamo'
+Government wins VAT Commons votes
+MOST POPULAR STORIES NOW
+SHARED
+READ
+WATCHED/LISTENED
+Tourists flock to 'Jesus's tomb' in Kashmir
+Most popular now, in detail
+SHARED
+READ
+WATCHED/LISTENED
+BBC News
+BBC News
+BBC News
+BBC Ne
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.bbc.co.uk/news/uk-scotland-34244923
+https://www.bbc.co.uk/news/uk-politics-66265494
+https://www.theguardian.com/global/2009/sep/21/keir-starmer-director-public-prosecutions
+https://web.archive.org/web/20190329112736/https://www.theguardian.com/world/2008/aug/01/humanrights.law
+https://web.archive.org/web/20190516180531/https://www.theguardian.com/global/2009/sep/21/keir-starmer-director-public-prosecutions
+https://www.theguardian.com/world/2008/aug/01/humanrights.law
+https://www.terrynorm.ic24.net/nicholas%20glais.htm
+https://www.marxists.org/archive/hardie/index.htm
+https://www.motherwelltimes.co.uk/news/local-headlines/society_launched_to_honour_keir_hardie_1_281409
+https://www.newhamstory.com/node/1703
+https://www.spartacus-educational.com/PRhardie.htm
+https://www.scottishlabour.org.uk/pages/history
+https://www.splotchofred.co.uk/about
+https://librivox.org/author/8607
+https://keirhardiesociety.co.uk/about/
+https://www.morningstaronline.co.uk/a-cd1d-West-Ham-united-in-a-socialist-vision
+https://web.archive.org/web/20071202131837/http://www.rhonddacynontaffonline.co.uk/2006/12/03/keir-hardie-memorial-unveiled-in-aberdare/
+https://archive.org/search.php?query=((subject:%22Hardie,%20James%20Keir%22%20OR%20subject:%22Hardie,%20James%20K.%22%20OR%20subject:%22Hardie,%20J.%20K.%22%20OR%20subject:%22James%20Keir%20Hardie%22%20OR%20subject:%22James%20K.%20Hardie%22%20OR%20subject:%22J.%20K.%20Hardie%22%20OR%20creator:%22James%20Keir%20Hardie%22%20OR%20creator:%22James%20K.%20Hardie%22%20OR%20creator:%22J.%20K.%20Hardie%22%20OR%20creator:%22J.%20Keir%20Hardie%22%20OR%20creator:%22Hardie,%20James%20Keir%22%20OR%20creator:%22Hardie,%20James%20K.%22%20OR%20creator:%22Hardie,%20J.%20K.%22%20OR%20creator:%22Hardie,%20J.%20Keir%22%20OR%20title:%22James%20Keir%20Hardie%22%20OR%20title:%22James%20K.%20Hardie%22%20OR%20title:%22J.%20K.%20Hardie%22%20OR%20description:%22James%20Keir%20Hardie%22%20OR%20description:%22James%20K.%20Hardie%22%20OR%20description:%22J.%20K.%20Hardie%22%20OR%20description:%22Hardie,%20James%20Keir%22%20OR%20description:%22Hardie,%20James%20K.%22)%20OR%20(%221856-1915%22%20AND%20Hardie))%20AND%20(-mediatype:software)
+https://id.ndl.go.jp/auth/ndlna/00620787
+https://www.northlanarkshire.gov.uk/index.aspx?articleid=5801
+https://web.archive.org/web/20140112122435/http://www.newhamstory.com/node/1703
+https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=skuk0000540&CON_LNG=ENG
+https://data.bibliotheken.nl/id/thes/p070535302
+https://trove.nla.gov.au/people/1286521
+https://labouraffairsmagazine.com/very-old-issues-images/magazines-020-to-029/magazine-030-not-yet-placed/kier-hardie-labours-first-mp/
+https://snaccooperative.org/ark:/99166/w6vq3145
+https://web.archive.org/web/20170916140458/https://keirhardiesociety.co.uk/about/
+https://web.archive.org/web/20160828134333/http://www.splotchofred.co.uk/about
+https://web.archive.org/web/20170916140337/https://www.morningstaronline.co.uk/a-cd1d-West-Ham-united-in-a-socialist-vision
+https://www.britishnewspaperarchive.co.uk/viewer/bl/0001652/18920705/062/0007
+https://www.britishnewspaperarchive.co.uk/viewer/bl/0001635/18920709/073/0003
+https://www.youngfabians.org.uk/keir_hardie_in_south_africa
+https://web.archive.org/web/20210714145112/https://www.youngfabians.org.uk/keir_hardie_in_south_africa
+https://spartacus-educational.com/PRhardie.htm
+https://web.archive.org/web/20160303231642/http://www.motherwelltimes.co.uk/news/local-headlines/society_launched_to_honour_keir_hardie_1_281409
+https://www.scotlandspeople.gov.uk/view-image/nrs_stat_deaths/6743881
+https://authority.bibsys.no/authority/rest/authorities/html/37917
+https://ci.nii.ac.jp/author/DA06025489?l=en
+https://libris.kb.se/pm135s574vx0h5m
+https://www.nmc20.org.uk/churches/keir-hardie.html
+https://id.oclc.org/worldcat/entity/E39PBJp686jXMVQFMbGYpKkFKd
+https://www.hamhigh.co.uk/news/21371980.sir-keir-starmer-my-mums-health-battles-inspired-me/
+https://www.gov.uk/government/ministers/prime-minister
+https://www.nli.org.il/en/authorities/987007262198505171
+https://www.deutsche-biographie.de/118720341.html?language=en
+https://www.undiscoveredscotland.co.uk/usbiography/h/keirhardie.html
+https://labourlist.org/2010/10/keir-hardie-the-child-in-the-dark/
+https://datos.bne.es/resource/XX1442821
+https://web.archive.org/web/20150425001552/http://www.scottishlabour.org.uk/pages/history
+https://openlibrary.org/works/OL2608531A?mode=all
+https://purl.org/pressemappe20/folder/pe/009341
+https://www.futuremuseum.co.uk/collections/features/online-exhibitions/keir-hardie-100-years-on/the-miner
+https://wikipedialibrary.wmflabs.org/partners/88/

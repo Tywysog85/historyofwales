@@ -1,0 +1,270 @@
+=== SOURCE: https://doi.org/10.3318/dib.007969.v1 FAILED HTTP Error 307: Temporary Redirect
+
+=== SOURCE: https://doi.org/10.1086%2F361397 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1017%2FS0362152900012460
+TITLE: The ‘Proverbia Grecorum’ | Traditio | Cambridge Core
+(opened as https://www.cambridge.org/core/journals/traditio/article/abs/proverbia-grecorum/7AE58C2501C4712420C43875E99D62D4)
+The ‘Proverbia Grecorum’ | Traditio | Cambridge Core
+Search
+Institution Login
+Search
+Hostname: page-component-7b7567c8c-z4zkx Total loading time: 0 Render date: 2026-11-17T13:03:44.537Z Has data issue: false hasContentIssue false
+Home
+> Journals
+> Traditio
+> Volume 43
+> The ‘Proverbia Grecorum’
+English
+Français
+Traditio
+Article contents
+Extract
+References
+The ‘Proverbia Grecorum’
+Published online by Cambridge University Press: 29 July 2016
+Dean Simpson
+Show author details
+Dean Simpson* Affiliation: University of Richmond
+Article
+Metrics
+Article contents Extract
+References
+Get access Share
+Cite
+Extract
+Statements in Latin concerning such topics as wisdom, truth, and virtue, attributed to the Proverbia Grecorum (less often the Parabolae Gregorum ), are found in a number of early medieval manuscripts. They are of interest because of their stated connection with the Greeks, which pertains to the knowledge of Greek and Greek learning in the early medieval West, and because of the obscure vocabulary many of the proverbs contain, which relates to the study of the latinity of early medieval, especially insular, scholars. New findings concerning the origin and transmission of these statements have increased their importance because they have revealed connections between them and other important early medieval Latin texts, notably the Collectio canonum Hibernensis and certain florilegia found in the miscellaneous Collectaneum of Sedulius Scottus. The Proverbia Grecorum have been edited and studied in detail only once, by Sigmund Hellmann, in 1906. Since then new statements attributed to the Proverbia Grecorum have been found, and the characterization of early medieval Latin culture has been significantly revised. Hellmann's text, furthermore, has been found to be faulty in a number of places. Therefore, there is a need for a full re-edition and study of this proverb collection. This has been undertaken in the present work. Following this essay, which defines the current state of knowledge of the Proverbia Grecorum , there is a critical edition of all statements identified as Proverbia Grecorum . This is followed by a commentary in which parallel texts are cited, and points of linguistic interest are noted.
+Information
+Type Articles
+Information Traditio , Volume 43 , 1987 , pp. 1 - 22
+DOI: https://doi.org/10.1017/S0362152900012460 [Opens in a new window]
+Copyright Copyright © 1987 by Fordham University
+Access options
+Get access to the full version of this content by using one of the access options below. (Log in options will check for institutional or personal access. Content may require purchase if you do not have access.) Article purchase
+Temporarily unavailable
+References
+1
+1
+Hellmann , S. , Sedulius Scottus (Quellen und Untersuchungen zur lateinischen Philologie des Mittelalters 1; Munich 1906 ) 121–35; edition reprinted in PLS 4.1262–1269. Google Scholar
+2
+2
+This manuscript, which was once numbered 14 and later 37, was one of a group copied at the monastery of SS. Eucherius–Matthias, Trier ( Manitius , K. , ‘Eine Gruppe von Handschriften des 12. Jahrhunderts aus dem Trierer Kloster St. Eucherius–Matthias,’
+Forschungen und Fortschritte
+29 [ 1955 ] 317–19). On its contents see Marx , J. , Verzeichnis der Handschriften-Sammlung des Hospitals zu Cues (Trier 1905) 47–51, and Williams , S. , Codices Pseudo-Isidoriani (New York 1971) 9–10. Google Scholar
+3
+3
+On Sedulius Scottus see Kenney , J. ,
+The Sources for the Early History of Ireland , I: Ecclesiastical
+(New York 1929 , revised 1966) 561–69. Google Scholar
+4
+4
+A full critical edition of the miscellaneous Collectaneum of Sedulius Scottus is in preparation by the present writer, and will be published in the Corpus Christianorum, Continuatio Mediaevalis . The contents of this notebook have been inadequately described by Klein , J. , Über eine Handschrift des Nikolaus von Cues, nebst ungedruckten Fragmenten ciceronischer Reden (Berlin 1866 ) and by Hellmann , , 96 – 99 . Google Scholar
+5
+5
+MS Karlsruhe Augiensis xviii, s. ix, in book 25. Google Scholar
+6
+6
+Edited by Dümmler , E. in MGH Epistolae
+4.501 – 505 . Google Scholar
+7
+7
+Edited by Hellmann ,
+19 – 91 . See his concordance to the Proverbia Grecorum and the De rectoribus Christianis , 132–33. Google Scholar
+8
+8
+Hellmann ,
+135 . Google Scholar
+9
+9
+These parallels have been found in a typescript of the ‘B’ text of the Hibernensis which Maurice Sheehy of University College, Dublin, whose critical edition is in progress, has generously let me read. It should be noted that the Karlsruhe manuscript contains the ‘A’ text with some ‘B’ additions. Google Scholar
+10
+10
+At chapter 20 of book 40 of the ‘B’ text, fol. 81 v of the Hatton manuscript, are found Proverbia Grecorum 1 and 2 of the Kues list; at chapter 4 of book 42, fol. 85 v of the Hatton manuscript, is found Proverbium 65; and at chapter 10 of book 44, fol. 90 r of the Hatton manuscript, is found Proverbium 69. The two statements attributed to the Proverbia Grecor
+
+=== SOURCE: https://doi.org/10.2307%2F4348438
+TITLE: Client Challenge
+(opened as https://www.jstor.org/stable/10.2307/4348438?origin=crossref)
+Client Challenge
+A required part of this site couldn’t load. This may be due to a browser
+extension, network issues, or browser settings. Please check your
+connection, disable any ad blockers, or try using a different browser.
+
+=== SOURCE: https://doi.org/10.1111%2Fj.1467-968X.1985.tb01043.x FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/daf82a72-3f0f-479b-8adf-8cead0c2aa3d FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://vintagewinepoems.com/Scottus_The_standing_corn_is_green_Waddell.html FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.lieder.net/lieder/get_text.html?TextId=60226
+TITLE: Contra plagam | Libera plebem tibi servientem | LiederNet
+Reprint Basket (0)
+by Sedulius Scottus (flourished 840-60)
+Contra plagam
+Language:  Latin
+Libera plebem tibi servientem,
+ira mitescat tua, sancte rector,
+lacrimas clemens gemitusque amaros
+respice, Christe.
+Tu pater noster dominusque celsus,
+nos tui servi sumus, alme pastor,
+frontibus nostris rosei cruoris
+signa gerentes.
+Infero tristi tibi quis fatetur?
+Mortui laudes tibi num sacrabunt?
+Ferreae virgae, metuende iudex,
+parce, rogamus.
+Non propinetur populo tuoque
+nunc calix irae, meriti furoris:
+clareant priscae miserationes --
+quaesumus, audi.
+Deleas nostrum facinus, precamur,
+nosque conserva, benedicte princeps,
+mentium furvas supera tenebras,
+lux pia mundi.
+Sancte sanctorum, dominusque regum,
+visitet plebem tua sancta dextra,
+nos tuo vultu videas serenus,
+ne pereamus.
+Text Authorship:
+by Sedulius Scottus (flourished 840-60), "Contra plagam"  [author's text checked 1 time against a primary source]
+Musical settings (art songs, Lieder, mélodies, (etc.), choral pieces, and other vocal works set to this text), listed by composer (not necessarily exhaustive):
+[ None yet in the database ]
+Settings in other languages, adaptations, or excerpts:
+Also set in English, a translation by Helen Jane Waddell (1889 - 1965) , "Intercession against the Plague", appears in Medieval Latin Lyrics , first published 1929 ; composed by Gustav Holst. Go to the text.
+Researcher for this text: Emily Ezust [ Administrator ] This text was added to the website: 2010-04-04
+Line count: 24
+Word count: 93
+
+=== SOURCE: https://web.archive.org/web/20110520130936/http://www.documentacatholicaomnia.eu/30_10_0820-0820-_Sedulius_Scotus.html
+TITLE: 0820-0820- Sedulius Scotus\ - Operum Omnium Conspectus seu 'Index of available Writings'
+0820-0820- Sedulius Scotus\ - Operum Omnium Conspectus seu 'Index of available Writings'
+38 captures
+31 Jan 2008 - 08 Feb 2025
+Apr
+MAY
+Jun
+20
+2010
+2011
+2012
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20110520130936/http://www.documentacatholicaomnia.eu/30_10_0820-0820-_Sedulius_Scotus.html
+Tabulinum:
+De Scriptoribus Ecclesiae Relatis
+Materia:
+De Latinis Scriptoribus
+Argumentum:
+0820-0820- Sedulius Scotus
+Sancto Alberto Magno Patrono Plorante ac Beata Semper Virgine Maria Intercedente, Spiritus Sancte, Veritatis Deus, Hunc Locum a Malo Defendere Digneris.
+Excerpta ex Migne Patrologia Latina: Latinum - Latino - Latin
+Reditus in Indicem Primum
+KB
+Tempora
+SS
+Auctor
+Operis Titulus
+Sermo
+Forma
+12,881
+0820-0820
+Sedulius Scotus
+Collectanea In Omnes Beati Pauli Epistolas
+MLT
+pdf
+2,362
+0820-0820
+Sedulius Scotus
+De Rectoribus Christianis
+MLT
+pdf
+1,131
+0820-0820
+Sedulius Scotus
+Explanationes In Praefationes Sancti Hieronymi Ad Evangelia
+MLT
+pdf
+276
+0820-0820
+Sedulius Scotus
+Explanatiuncula De Breviariorum Et Capitolorum Canonumque Differentia
+MLT
+pdf
+443
+0820-0820
+Sedulius Scotus
+In Argomentum Secundum Lucam Expositiuncula
+MLT
+pdf
+521
+0820-0820
+Sedulius Scotus
+In Argomentum Secundum Marcum Expositiuncula
+MLT
+pdf
+537
+0820-0820
+Sedulius Scotus
+In Argomentum Secundum Matthaeum Expositiuncula
+MLT
+pdf
+213
+0820-0820
+Sedulius Scotus
+Vita Operaque [Ex Fabr Biblioth]
+MLT
+pdf
+Hoc Tabulinum 18,364 KB latum est atque continet 8 Documenta
+Ante
+Reditus in indicem primum
+Si est ex hominibus consilium hoc aut opus hoc, dissolvetur; si vero ex Deo est, non poteritis dissolvere.
+Οτι εαν η εξ ανθρωπων η βουλη αυτη η το εργον τουτο καταλυθησεται ει
+δε εκ θεου εστιν ου δυνασθε καταλυσαι.
+Cooperatorum Veritatis Societas
+© 2006 Cooperatorum Veritatis Societas quoad hanc editionem iura omnia asservantur.
+Litterula per inscriptionem electronicam: Cooperatorum Veritatis Societas
+�Ubi Petrus, ibi Ecclesia, ibi Deus� Ambrosius ... �Amici Veri Ecclesiae Traditionalistae Sunt.�
+Divus Pius X Papa: � Notre Charge Apostolique �
+
+=== SOURCE: https://authority.bibsys.no/authority/rest/authorities/html/90319728
+Field Value System control number 90319728
+autid x90319728
+handle http://hdl.handle.net/11250/1567117
+scn 90319728
+viaf https://viaf.org/viaf/3266445
+isni https://isni.org/isni/0000000117378323
+Status kat2
+Authority type PERSON
+Created date Tue Sep 21 00:00:00 CEST 2010
+Last update date Mon Apr 22 09:13:27 CEST 2024
+Deleted false
+Personal name Sedulius Scotus
+Personal name (See From Tracing) Sedulius Scottus
+Personal name (See From Tracing) Scottus, Sedulius
+Personal name (See From Tracing) Scotus, Sedulius
+Personal name (See From Tracing) Sedulius
+Titles and other words associated with a name (See From Tracing) Scotus
+Dates associated with a name (See From Tracing) fl. 848-860
+Nonpublic general note Navneform hentet fra 'Greske og latinske navneformer inntil år 1500'
+Heading or subdivision term (9. årh.) Latin
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=kup19980000089420&CON_LNG=ENG
+https://data.bibliotheken.nl/id/thes/p072867671
+https://snaccooperative.org/ark:/99166/w64t94cb
+https://trove.nla.gov.au/people/1036053
+https://api.semanticscholar.org/CorpusID:162218419
+https://opac.sbn.it/nome/CFIV080511
+https://opac.kbr.be/LIBRARY/doc/AUTHORITY/13911796
+https://libris.kb.se/jgvxzdq22bdsvs8
+https://id.bnportugal.gov.pt/aut/catbnp/649871
+https://dbn.bn.org.pl/descriptor-details/9810551277105606
+https://www.deutsche-digitale-bibliothek.de/person/gnd/118760386
+https://www.nli.org.il/en/authorities/987007267810605171
+https://www.deutsche-biographie.de/118760386.html?language=en
+https://datos.bne.es/resource/XX1527502
+https://openlibrary.org/works/OL4587268A?mode=all
+https://web.archive.org/web/20201205044441/http://vintagewinepoems.com/Scottus_The_standing_corn_is_green_Waddell.html
+https://bukinet-mreza.primo.exlibrisgroup.com/discovery/authfulldisplay?&context=L&vid=385BUKINET_NETWORK:VU1_UNION&lang=en&docid=981005689347009366

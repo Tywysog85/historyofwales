@@ -1,0 +1,156 @@
+=== SOURCE: https://www.streetmap.co.uk/newmap.srf?x=296124&y=246429&z=3&sv=296124,246429&st=4&tl=~&bi=~&lu=N&ar=y FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://getamap.ordnancesurvey.co.uk/getamap/frames.htm?mapAction=gaz&gazName=g&gazString=SN961464 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.hills-database.co.uk/downloads.html
+TITLE: Downloads – Hill Bagging
+(opened as https://www.hill-bagging.co.uk/dobih/downloads/)
+DoBIH downloads
+DoBIH | News | Downloads | Database notes | Articles | Links
+Graham Jackson, Chris Crocker, John Barnard, Simon Edwardes, George Gradwell, Jim Bloomer, Dave Marshall and Bernie Hughes
+20930 classified hills including Marilyns, Humps, Tumps, Simms, Dodds, Munros and Tops, Corbetts and Tops, Grahams and Tops, Donalds and Tops, Furths, Hewitts, Nuttalls, Buxton & Lewis, Bridges, Murdos, Deweys, Donald Deweys, Highland Fives, Yeamans, Clems, Wainwrights, Birketts, Synges, Fellrangers, Ethels, High Hills of Britain, County Tops, SIBs, Dillons, Arderins, Vandeleur-Lynams, Carns and Binnions, with subs and deletions. For background, instructions, and further information on specific hills please consult the Database Notes .
+Current release: v18.6 : 11 September 2026
+Revision History changes in the current and previous releases
+Access 2000+ (uses macros)
+hillmdb.zip
+Excel 2007+
+hillxlsx.zip
+Excel 97-2003
+hillxls.zip
+text/csv
+hillcsv.zip
+csv, Garmin GPI, GPSU and GPX waypoints — choose your own hills
+Hill Bagging download requires registration
+Garmin POI
+Hills.gpi
+Where no 10-figure GR exists in the database, the GPS will display the 6-figure GR converted to a 10-figure Garmin GR . This can be diagnosed from the absence of a Feature and the warning “Estimated location only – 6-figure GridRef” at the end of the hill’s details.
+Overcoming security blocks with the Access database (See DoBIH FAQ)
+See Upgrading when transferring personal ascent records between Excel or csv versions, including records from the former P30 Appendix. Users of the Access version should use the inbuilt facility to import logs from previous versions in Access or Excel. There is also a facility for importing/exporting records to and from www.hill-bagging.co.uk .
+You can use the Access versions even if you do not have Microscoft Access. Download the free Microsoft 365 Access Runtime (for Office 2019 or 365), Access 2016 runtime , or Access 2013 runtime from the Microsoft website after checking that your version of Windows meets the requirements. Do not install a runtime version of Access if you already have a full version of Access on your computer.
+The Munros and Tops 1891-2021
+Graham Jackson and Chris Crocker
+v8 31 May 2021
+Comprehensively overhauled with many more explanatory notes and extracts from old maps. Aligns with v17.1 of the Database of British and Irish Hills with data updated to 30 May 2021. An .xls file (Excel 97-2003) with slightly reduced functionality is available on request. Minor correction (v8.0.1) on 6 June 2021.
+Right-click and save to download without viewing
+munrotab_v8.xlsx
+Excel 2007-2021
+munrotab_v8.csv
+comma delimited ASCII. No formatting or explanatory notes.
+The Corbetts 1953-2016
+v4 8 February 2017
+Aligns with v15.3 of the Database of British and Irish Hills. Includes the replacement of Carn Liath by Creag an Dail Bheag in 2015 and the promotion of Cnoc Coinnich in June 2016.
+corbettab_v4.xls
+Excel 97-2021
+corbettab_v4.csv
+comma delimited ASCII. No formatting
+The Donalds 1953-2021
+v3 28 January 2022
+Aligns with v17.3 of the Database of British and Irish Hills. Includes the relocation of Meikle Millyea in Nov 2015 and the reinstatement of Dugland in Feb 2021, both postdating the 2015 SMC Guide. An .xls file (Excel 97-2003) with slightly reduced functionality is available on request.
+donaldtab_v3.xlsx
+Excel 2007-2021
+donaldtab_v3.csv
+comma delimited ASCII. No formatting or explanatory notes
+Copyright
+The Database of British and Irish Hills is licensed under a Creative Commons Attribution 4.0 International Licence .
+Our preferred method of attribution is to reference The Database of British and Irish Hills v18.6 (or other version) and link to www.hill-bagging.co.uk/dobih .
+GPS users – can you help?
+Our objective is to present a 10-figure grid reference based on site measurements for the true summit of every hill in the database. If you would like to help, please read our requirements in the Database notes . You can also submit measurements on Hill Bagging . Our interest is not limited to hills for which we lack a figure, as multiple measurements improve the accuracy and reliability of the data.
+DoBIH fund
+The database and the Hill Bagging website are run entirely by volunteers. If you find them useful and have a PayPal account, you might like to contribute to the development and maintenance costs via the button above.
+The fund is managed by the Treasurer of the Hill Bagging CIC, Julie Brown. A summary of uses to which it has been put is given in the Database Notes .
+We thank all our donors for their generosity.
+DoBIH user surveys
+Our most recent survey had a considerably expanded scope. It sought to find out how you use the database and the associated Hill Bagging website, what lists you’re bagging, your opinions on hill lists and other matters. Editorial review of the Nov 2018 user survey
+Nov 2018 user survey (Powerpoint)
+Nov 2018 user survey (pdf)
+Previous surveys
+Dec 2010 user survey (pdf)
+July 2008 
+
+=== SOURCE: https://web.archive.org/web/20160307062842/http://www.streetmap.co.uk/newmap.srf?x=296124&y=246429&z=3&sv=296124,246429&st=4&tl=~&bi=~&lu=N&ar=y
+TITLE: Streetmap.co.uk - Map of 296124,246429
+-->
+Streetmap.co.uk - Map of 296124,246429
+1 capture
+07 Mar 2016
+Feb
+MAR
+Apr
+07
+2015
+2016
+2017
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20160307062842/http://www.streetmap.co.uk/newmap.srf?x=296124&y=246429&z=3&sv=296124,246429&st=4&tl=~&bi=~&lu=N&ar=y
+Skip to navigation
+-->
+-->
+Map key | Location is at 296124,246429 | Click here to convert coordinates. | Click here to toggle map adverts
+-->
+-->
+-->
+-->
+-->
+-->
+-->
+500m
+-->
+Search Tips | Route Finder -->
+-->
+-->
+Add a location
+|
+Advertise
+|
+Contact Us
+Business Services
+|
+Book a Hotel
+|
+Disclaimer
+|
+Advertise on Streetmap
+|
+How to link to us
+Search location 296124,246429 is at 52.106404,-3.518124
+© All Technology Copyright Streetmap EU Ltd 2016 | This data may not be reproduced in any form without permission.
+This site includes mapping data licenced from Open Street Map , Collins Bartholomew & © Crown copyright and database rights 2016 Ordnance Survey (100049162) .
+Business Services
+|
+Book a Hotel
+|
+Disclaimer
+|
+Advertise on Streetmap
+|
+How to link to us
+-->
+-->
+Search Tips | Route Finder
+-->
+.
+-->
+
+=== SOURCE: https://web.archive.org/web/20080623184649/http://getamap.ordnancesurvey.co.uk/getamap/frames.htm?mapAction=gaz&gazName=g&gazString=SN961464
+TITLE: Wayback Machine
+Wayback Machine
+3 captures
+24 Apr 2008 - 05 Mar 2016
+May
+JUN
+Jul
+23
+2007
+2008
+2009
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20080623184649/http://getamap.ordnancesurvey.co.uk:80/getamap/frames.htm?mapAction=gaz&gazName=g&gazString=SN961464
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.clwbmynyddacymru.com/
