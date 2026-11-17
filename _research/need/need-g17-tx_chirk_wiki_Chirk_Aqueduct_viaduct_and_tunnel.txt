@@ -1,0 +1,159 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=618
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+618
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+04/01/1966
+Date of Amendment
+Name of Property
+Chirk Aqueduct (continued into England)
+Address
+Location
+Unitary Authority
+Wrexham
+Community
+Chirk
+Town
+Wrexham
+Locality
+Ceiriog
+Easting
+328696
+Northing
+337277
+Street Side
+S
+Location
+The aqueduct straddles the Ceiriog Valley, approximately 55m SW of the parish church, and can be reached by a footpath from Castle Road. The aqueduct passes into England (Weston Rhyn) at its S end.
+Description
+Broad Class
+Transport
+Period
+History
+Designed by Thomas Telford in 1796 for the Ellesmere Canal Company, to carry the the Llangollen Branch canal over the valley of the Afon Ceiriog. The foundation stone was laid by Richard Myddleton of Chirk Castle in June 1797. Six arches only are shown by Sir Richard Colt Hoare in his watercolour of c1799. The canal was extended at the suggestion of William Jessop to obtain headwater from the river Dee at Llantysilio-yn-ial. The iron for constructing the aqueduct channel was provided by William Hazeldine of Shrewsbury at the Plas Kynaston foundry, the masonry provided by James Varley of Colne, and the total cost was £21,000.
+Exterior
+Brick piers faced with stone ashlar, carry 10 arches of 12.2m (40ft) span for the tank set at 20m (68ft) above the valley for a length of 216.5m (710ft). The water tank c3m wide, is carried on flanged and bolted cast iron plates on the bottom, with ashlar stonework and brick sides laid in Parker's Cement. In c1870 additional cast iron side plates 1.25m long and 23mm thick were inserted. The tow path is on the E side, and bordered by cast iron railings set on the wide coping.
+Interior
+Reason for designation
+Included at II* as one of the outstanding industrial monuments associated with canal transport in Britain. Of group value with Chirk Tunnel, and with the adjacent Chirk Railway Viaduct.
+Sources
+Hubbard E, Clwyd, Buildings of Wales series, 1986, p130;,
+Hurdsman C N, A History of the Parish of Chirk, 1986, pp143-147;,
+Sivewright W J, Civil Engineering Heritage, Wales and Western England, 1986, p38.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20210
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+20210
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+29/07/1998
+Date of Amendment
+Name of Property
+Railway Viaduct over River Ceiriog
+Address
+Location
+Unitary Authority
+Wrexham
+Community
+Chirk
+Town
+Wrexham
+Locality
+Ceiriog
+Easting
+328668
+Northing
+337285
+Street Side
+Location
+The viaduct crosses the valley parallel to Chirk Aqueduct, 550m SW of the Church at the centre of the village.
+Description
+Broad Class
+Transport
+Period
+History
+The viaduct was built to the design of Henry Robinson, chief engineer to the Shrewsbury to Chester Railway, in 1846-1848, Thomas Brassey being the general contractor. The Shrewsbury Chester line was initiated by 'King' Robinson, who had received his training under George Stephenson, and who recognised the need, not met by the canals, to transport materials to Wrexham and Chester. Robinson's survey had in part to be undertaken at night due to the hositility of Col Robert Myddleton-Biddulph of Chirk Castle. The line became part of the Great Western Railway system in 1854.
+Exterior
+Built of coursed squared rock-faced stone, the upper arch stage of brick faced with stone. It is approximately 260m (849ft) long, comprising 16 arches, ten forming the major span, rising 30m (100ft) above the river, and 3 each end, built at first in wood, and replaced in stone in 1858. The main piers are tapered upwards to the an ashlar fascia and torus moulding on the springing line, above which there are decorative arched niches with architraves, keystones and pediments. The arches between piers have ashlar voussoirs backed to course, with a dropped keystone. Modillion cornice below the ashlar parapet.
+Interior
+Reason for designation
+Included at II* as an important example of railway engineering of the mid C19, and of group value with Chirk Aqueduct.
+Sources
+Hubbard E, Clwyd, Buildings of Wales series, 1986, p130;,
+Hurdsman C N, A History of the Parish of Chirk, 1996, pp149-150;,
+Sivewright W J, Civil Engineering Heritage, Wales and Western England, 1986.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20209
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+20209
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+29/07/1998
+Date of Amendment
+Name of Property
+Chirk Tunnel, including the N and S Portals, and Chirk Basin.
+Address
+Location
+Unitary Authority
+Wrexham
+Community
+Chirk
+Town
+Wrexham
+Locality
+Ceirog
+Easting
+328639
+Northing
+337451
+Street Side
+S
+Location
+The Chirk tunnel continues the canal N from Chirk basin at the N end of the aqueduct, and is reached by a path from Castle Road.
+Description
+Broad Class
+Transport
+Period
+History
+Designed by Thomas Telford in 1796 for the Ellesmere Canal Company, to carry the the Llangollen Branch canal from the Afon Ceiriog valley under the access road to Chirk Castle at the insistence of Richard Myddleton, the landowner and an important shareholder. The canal reached Chirk basin in 1801, where it widens to provide wharfage at the N end, from where a chain operated inclined plane was provided up to the road. This proved commercially successful. The canal was extended further to Llangollen at the suggestion of William Jessop to obtain headwater from the River Dee at Llantysilio.
+Exterior
+The tunnel, No 23 in the series on the Llangollen Canal, is 421m (495 yards) long, built of brick to a semicircular section, and embraces the towpath, a recent innovation at the time. The tunnel tapers out to the S portal in the form of a parabolic arch of limestone voussoirs rising to a keystone, and set slightly proud of the high rubble-faced curved retaining wall. This wall rises to a flat string course at the base of the parapet. The cantilevered towpath has a handrail of timber on cast iron tapered supports, installed in 1822. The N portal is similar to that at the south, but the retaining wall is more sharply curved.
+Interior
+Reason for designation
+Included as, together with the aqueduct and basin, forming an important monument of the canal era in Britain.
+Sources
+Hurdsman C N, A History of the Parish of Chirk, 1986, pp143-147;,
+Sivewright W J, Civil Engineering Heritage, Wales and Western England, 1986, p38.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
