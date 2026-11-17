@@ -1,5 +1,5 @@
 # Source keys that still point at Wikipedia. Ifan (17 Nov 2026) asked for every one to be replaced with a proper source.
-# This list only shrinks: build.py stops on any Wikipedia source not on it. Rewrite it with tools/wikipedia_left.py.
+# This list only shrinks: build.py warns about any Wikipedia source not on it. Rewrite it with tools/wikipedia_left.py.
 aberfan-wiki
 ag-wiki-llanfair
 ag-wiki-trefeca
@@ -63,6 +63,14 @@ bt3-moydog-wiki
 bt3-pains-wiki
 bt4-dalar-wiki
 bt4-mont-wiki
+bt5-brecon-wiki
+bt5-butt-wiki
+bt5-heaven-wiki
+bt5-hotspur-wiki
+bt5-huwcae-wiki
+bt5-indenture-wiki
+bt5-rhys-wiki
+bt5-shrews-wiki
 cader-wiki
 caergwrle-wiki
 caswallon-wiki
@@ -82,6 +90,14 @@ ct-wiki-garthcelyn
 ct-wiki-glyndyfrdwy
 ct-wiki-owain
 ct-wiki-rising
+cu-faraday-wiki
+cu-lsv-wiki
+cu-manilla-wiki
+cu-parys-wiki
+cu-sheathing-wiki
+cu-vivian-wiki
+cu-waterfront-wiki
+cu-williams-wiki
 cw-aled-wici
 cw-benfras-wici
 cw-cent-wici

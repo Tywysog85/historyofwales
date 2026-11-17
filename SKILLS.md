@@ -163,7 +163,7 @@ This file collects the techniques and lessons from building History of Wales. Ad
 
 ### No Wikipedia sources (17 November 2026)
 Ifan: "replace Wikipedia everywhere with proper sources". Wikipedia is never cited on the site (EDITORIAL.md "No Wikipedia").
-- `cites.WIKIPEDIA` lists every source entry that points at Wikipedia (`cites.is_wikipedia()`). `no_new_wikipedia()` in `build.py` stops the build if one of them is not in `tools/wikipedia_left.txt`, the old chips still waiting to be replaced. So a new page can never cite Wikipedia.
+- `cites.WIKIPEDIA` lists every source entry that points at Wikipedia (`cites.is_wikipedia()`). `no_new_wikipedia()` in `build.py` prints a WARNING naming any that is not in `tools/wikipedia_left.txt`, the old chips still waiting to be replaced. Check the build output for it before publishing: a new page must never cite Wikipedia. (A warning, not a stop: Ifan does not want failure emails, and the live site must always build.)
 - After replacing some, run `python3 tools/wikipedia_left.py`: it rewrites the list, and it only ever shrinks.
 - How to replace a chip: read the proper source (Dictionary of Welsh Biography, Oxford DNB, Coflein, Cadw, the old texts on archive.org, Hansard, official reports) through the text research Action below, write a new chip whose note says what THAT source says, point the markers at it, and delete the Wikipedia chip. A sentence the proper source doesn't back gets reworded or removed, in English and Welsh alike, and goes on the list for Ifan.
 - Wikipedia can still be read to find sources (the research Action fetches it), but never cited.

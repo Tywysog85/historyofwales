@@ -71,7 +71,7 @@ Ifan, 17 November 2026: "replace Wikipedia everywhere with proper sources". Wiki
 - the National Library of Wales, National Museum Wales, Welsh Journals and Welsh Newspapers, archives, Hansard, official reports and Acts;
 - peer-reviewed papers and the standard books by historians.
 
-Wikipedia can still help find those sources, but cite the source itself, after opening it and checking it says what the sentence says. If no proper source backs a sentence, reword it to what the sources do say, or take it out, and tell Ifan. The build stops on any new Wikipedia source (`no_new_wikipedia()` in build.py); the old ones still being replaced are listed in `tools/wikipedia_left.txt`.
+Wikipedia can still help find those sources, but cite the source itself, after opening it and checking it says what the sentence says. If no proper source backs a sentence, reword it to what the sources do say, or take it out, and tell Ifan. The build warns about any new Wikipedia source, naming it (`no_new_wikipedia()` in build.py; a warning, never a stop, so the live site always builds); the old ones still being replaced are listed in `tools/wikipedia_left.txt`.
 
 ## Author, dates and corrections
 
