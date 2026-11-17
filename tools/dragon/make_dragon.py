@@ -244,11 +244,11 @@ TONGUE = np.array([0.40, 0.018, 0.028])
 
 # ---------------------------------------------------------------- the body: back of the skull to the end of the tail
 #            y      z     half-width  half-height    (the neck stands up in an S from the chest and carries the head high)
-BODY = [(-1.40, 0.795, 0.130, 0.140), (-1.30, 0.805, 0.150, 0.165), (-1.20, 0.800, 0.160, 0.180), (-1.10, 0.750, 0.166, 0.188),
-        (-1.02, 0.640, 0.172, 0.196), (-0.96, 0.480, 0.180, 0.206), (-0.90, 0.300, 0.192, 0.220), (-0.80, 0.140, 0.208, 0.240),
-        (-0.66, 0.035, 0.228, 0.264),
-        (-0.48, -0.005, 0.250, 0.292), (-0.28, -0.010, 0.264, 0.304), (-0.08, 0.000, 0.254, 0.282), (0.10, 0.010, 0.234, 0.250),
-        (0.28, 0.020, 0.214, 0.218), (0.50, 0.025, 0.188, 0.184), (0.78, 0.025, 0.172, 0.168), (1.16, 0.020, 0.150, 0.146),
+BODY = [(-1.40, 0.795, 0.145, 0.155), (-1.30, 0.805, 0.168, 0.185), (-1.20, 0.800, 0.180, 0.202), (-1.10, 0.750, 0.188, 0.212),
+        (-1.02, 0.640, 0.196, 0.222), (-0.96, 0.480, 0.204, 0.232), (-0.90, 0.300, 0.214, 0.244), (-0.80, 0.140, 0.226, 0.258),
+        (-0.66, 0.035, 0.242, 0.276),
+        (-0.48, -0.005, 0.268, 0.310), (-0.28, -0.010, 0.284, 0.322), (-0.08, 0.000, 0.272, 0.298), (0.10, 0.010, 0.250, 0.266),
+        (0.28, 0.020, 0.228, 0.232), (0.50, 0.025, 0.200, 0.196), (0.78, 0.025, 0.180, 0.176), (1.16, 0.020, 0.154, 0.150),
         (1.62, 0.012, 0.126, 0.122), (2.16, 0.006, 0.100, 0.097), (2.70, 0.003, 0.076, 0.074), (3.16, 0.0, 0.058, 0.057),
         (3.50, 0.0, 0.044, 0.044)]
 TAIL_END = 3.50
@@ -334,7 +334,10 @@ def _plates(i):
 
 def body_col(i, a):
     up = math.cos(a)
+    y = BODYC[i, 1]
     c = mix(RED, DARK, (up - 0.35) / 0.65 * 0.75)
+    c = c * (1 + 0.09 * math.sin(y * 8.3 + 1.3) * math.sin(a * 3 + y * 3.7) + 0.05 * math.sin(y * 21 + a * 5))
+    c = mix(c, c * np.array([1.0, 1.25, 0.95]), clamp((-up - 0.30) / 0.30) * 0.6)      # warmer towards the belly
     ph, k = _plates(i)
     if up < -0.60:                                  # the belly: plates (no scale picture there), fading into the tail
         pc = BELLY * (0.62 + 0.42 * ph) * (0.62 if ph == 0 else 1.0)
@@ -342,12 +345,22 @@ def body_col(i, a):
     return (*c, 1.0)
 
 
+def _bump(y, aa, y0, sy, a0, sa):
+    return math.exp(-((y - y0) / sy) ** 2) * math.exp(-((aa - a0) / sa) ** 2)
+
+
 def body_shape(i, a, dx, dz):
+    y = BODYC[i, 1]
+    aa = abs((a + math.pi) % (2 * math.pi) - math.pi)   # angle from the top of the back, 0..pi
     if dz < 0:
         dz *= 0.92                                  # a flatter belly
     dz += 0.08 * max(0.0, math.cos(a)) ** 10        # a ridge along the back
     ph, k = _plates(i)
     g = 1 + 0.11 * ph * k * clamp((-math.cos(a) - 0.50) / 0.15)   # each plate lifts towards its back edge
+    # the muscles under the skin: the shoulders that drive the wings, the chest, the haunches, and a hint of ribs between
+    g += 0.13 * _bump(y, aa, -0.42, 0.18, 0.80, 0.40) + 0.08 * _bump(y, aa, -0.52, 0.17, 2.15, 0.34) + 0.12 * _bump(y, aa, 0.20, 0.19, 1.50, 0.46)
+    g += 0.013 * math.sin((y + 0.22) * 58) * clamp((y + 0.26) / 0.05) * clamp((0.10 - y) / 0.05) * math.exp(-((aa - 1.65) / 0.45) ** 2)
+    g -= 0.035 * _bump(y, aa, -0.16, 0.10, 1.25, 0.40)            # the hollow behind the shoulder
     return dx * g, dz * g
 
 
@@ -591,10 +604,10 @@ LEGS = {}
 for sx, s in ((1, "l"), (-1, "r")):
     # forelegs: the upper arm back along the chest, the forearm forwards, the paw hanging with its claws spread
     LEGS[s + "f"] = leg(s, sx, "fore", [(0.13, -0.60, -0.10), (0.265, -0.34, -0.40), (0.26, -0.64, -0.56), (0.25, -0.76, -0.64)],
-                        [0.105, 0.112, 0.090, 0.074, 0.060, 0.052, 0.054], SP[4], (0.0, -0.75, -0.65), (0, -0.65, 0.75))
+                        [0.110, 0.122, 0.086, 0.084, 0.056, 0.050, 0.056], SP[4], (0.0, -0.75, -0.65), (0, -0.65, 0.75))
     # hind legs: the thigh forwards and down, the shin trailing back, the toes pointing behind
     LEGS[s + "h"] = leg(s, sx, "hind", [(0.10, 0.32, -0.03), (0.27, 0.06, -0.38), (0.275, 0.46, -0.50), (0.265, 0.68, -0.57)],
-                        [0.130, 0.145, 0.112, 0.082, 0.064, 0.054, 0.056], "pelvis", (0.0, 0.88, -0.48), (0, 0.48, 0.88))
+                        [0.136, 0.152, 0.104, 0.094, 0.058, 0.052, 0.058], "pelvis", (0.0, 0.88, -0.48), (0, 0.48, 0.88))
 
 # ---------------------------------------------------------------- the wings
 FINGERS = "ABCDEFG"
@@ -604,7 +617,7 @@ FINGER_BENDS = {"A": (0, -0.12, 0.02), "B": (0, -0.09, 0.03), "C": (0, -0.06, 0.
                 "F": (-0.06, -0.02, 0.02), "G": (-0.05, -0.02, 0.02)}
 SHOULDER, ELBOW, WRIST = (0.15, -0.42, 0.22), (0.92, -0.20, 0.32), (1.62, -0.80, 0.32)
 HIPWEB = (0.17, 0.62, 0.08)
-MEMB0, MEMB1 = np.array([0.25, 0.007, 0.009]), np.array([0.42, 0.020, 0.013])    # the skin of the wing: deep red, glowing orange between the ribs
+MEMB0, MEMB1 = np.array([0.21, 0.006, 0.008]), np.array([0.35, 0.015, 0.011])    # the skin of the wing: deep red, glowing orange between the ribs
 
 
 def mirror(p, sx):
@@ -624,7 +637,9 @@ def wing(sx, s):
         names = chain(f"{s}_finger{F}_", p, f"{s}_hand")
         c = catmull([tuple(x) for x in p], 40)
         fingers[F] = (c, names)
-        rr = np.interp(np.linspace(0, 1, 40), [0, 0.05, 0.4, 0.8, 1], [0.044, 0.036, 0.025, 0.013, 0.004])
+        rr = np.interp(np.linspace(0, 1, 40), [0, 0.05, 0.4, 0.8, 1], [0.046, 0.038, 0.027, 0.014, 0.004])
+        _t = np.linspace(0, 1, 40)
+        rr = rr * (1 + 0.38 * np.exp(-((_t - 0.38) / 0.028) ** 2) + 0.34 * np.exp(-((_t - 0.72) / 0.028) ** 2))      # the knuckles
 
         def fw(i, names=names):
             t = i / 39 * 3
@@ -636,7 +651,7 @@ def wing(sx, s):
         tube(c, rr, rr * 0.85, ring=7, cols=lambda i, a: (*mix(RED * 0.95, DARK * 1.4, i / 39), 1.0), weights=fw, uvscale=0.7)
     # the arm: shoulder, elbow, wrist, with a hooked claw (the thumb) at the wrist
     arm = catmull([tuple(sh), tuple((sh + el) / 2 + np.array([0, 0, 0.03])), tuple(el), tuple((el + wr) / 2 + np.array([0, -0.02, 0.02])), tuple(wr)], 50)
-    rr = np.interp(np.linspace(0, 1, 50), [0, 0.15, 0.5, 0.55, 1], [0.095, 0.085, 0.062, 0.064, 0.048])
+    rr = np.interp(np.linspace(0, 1, 50), [0, 0.20, 0.47, 0.52, 0.64, 1], [0.100, 0.108, 0.064, 0.072, 0.078, 0.050])      # muscle on the upper arm and the forearm
 
     def aw(i):
         t = i / 49
@@ -782,6 +797,52 @@ wing(1, "l")
 wing(-1, "r")
 
 
+# ---------------------------------------------------------------- shadow in the folds
+def bake_shadow(rays=28, reach=0.26, strength=0.85):
+    """Darkens every vertex by how much of the sky the rest of the dragon hides from it: under the jaw, in the mouth,
+    between the fins, behind the legs, in the armpits. From each vertex rays go out over the half of the sky above
+    its skin, and each one that meets the dragon within reach adds shadow (more, the nearer it meets). It is worked
+    out once here and kept in the colour on the vertex, so it costs the browser nothing. The wing skin neither casts
+    nor takes it (it moves too far), and the eyes are left bright."""
+    from mathutils.bvhtree import BVHTree
+    v = np.array(P.v, float)
+    nrm = np.zeros_like(v)
+    skip = np.zeros(len(v), bool)
+    solid = []
+    for f, m in zip(P.f, P.mat):
+        n = np.cross(v[f[2]] - v[f[0]], v[f[3]] - v[f[1]]) if len(f) == 4 else np.cross(v[f[1]] - v[f[0]], v[f[2]] - v[f[0]])
+        for i in f:
+            nrm[i] += n
+        if m in (WING, EYE):
+            skip[list(f)] = True
+        else:
+            solid.append(f)
+    bvh = BVHTree.FromPolygons([V(q) for q in P.v], solid)
+    k = np.arange(rays) + 0.5
+    r, th = np.sqrt(k / rays), k * math.pi * (3 - math.sqrt(5))          # spread evenly, more of them near straight up
+    dirs = np.stack([r * np.cos(th), r * np.sin(th), np.sqrt(1 - r * r)], 1)
+    for i in range(len(v)):
+        ln = np.linalg.norm(nrm[i])
+        if skip[i] or ln < 1e-12:
+            continue
+        n = nrm[i] / ln
+        t = np.cross(n, (0, 0, 1) if abs(n[2]) < 0.9 else (1, 0, 0))
+        t /= np.linalg.norm(t)
+        b = np.cross(n, t)
+        o = V(v[i] + n * 0.006)
+        occ = 0.0
+        for d in dirs:
+            hit = bvh.ray_cast(o, V(t * d[0] + b * d[1] + n * d[2]), reach)
+            if hit[0] is not None:
+                occ += 1 - hit[3] / reach
+        f = 1 - strength * (occ / rays) ** 0.85
+        c = P.col[i]
+        P.col[i] = (c[0] * f, c[1] * f, c[2] * f, c[3])
+
+
+bake_shadow()
+
+
 # ---------------------------------------------------------------- into Blender
 def build():
     bpy.ops.wm.read_factory_settings(use_empty=True)
@@ -843,8 +904,8 @@ def build():
             bsdf.inputs["Emission Color"].default_value = (*emit, 1)
             bsdf.inputs["Emission Strength"].default_value = 0.7
         return m
-    me.materials.append(material("skin", imgs["scales"], imgs["scales_n"], 0.55, False))
-    me.materials.append(material("wing", imgs["wing"], imgs["wing_n"], 0.7, True))
+    me.materials.append(material("skin", imgs["scales"], imgs["scales_n"], 0.46, False))
+    me.materials.append(material("wing", imgs["wing"], imgs["wing_n"], 0.62, True))
     me.materials.append(material("eye", None, None, 0.2, False, emit=(0.9, 0.36, 0.01)))
     me.materials.append(material("plain", None, None, 0.38, False))
 
@@ -900,7 +961,6 @@ def periodic(keys, p):
 LIFT = [(0.00, 46), (0.16, 47), (0.30, 43), (0.40, 30), (0.47, 0), (0.53, -38), (0.58, -44), (0.66, -32), (0.76, -6), (0.88, 26)]
 FOLD = [(0.00, 0.05), (0.20, 0.10), (0.36, 0.32), (0.44, 0.12), (0.52, 0.0), (0.62, 0.05), (0.74, 0.30), (0.86, 0.30), (0.95, 0.12)]
 HEAD = [(0.00, -3.0), (0.25, 3.0), (0.42, 14.0), (0.55, 28.0), (0.66, 32.0), (0.78, 15.0), (0.90, -1.0)]
-CURL0, CURL, CURL_SIDE = 5, 31.0, 2.2      # from this tail bone on, each bends up by this many degrees, and a little to one side
 BOB = [(0.00, 0.010), (0.30, 0.0), (0.45, -0.025), (0.60, 0.030), (0.80, 0.025)]
 
 
@@ -957,10 +1017,12 @@ def animate(arm):
         pb["head"].rotation_quaternion = local(arm, "head", rot((1, 0, 0), 1.5 * math.sin(slow + 0.6)) @ rot((0, 0, 1), 2.5 * math.sin(slow - 2.6)))
         pb["jaw_01"].rotation_quaternion = local(arm, "jaw_01", rot((1, 0, 0), 5.0 * math.sin(slow * 2 + 0.5) - 0.12 * h))
         for k, n in enumerate(TL):
-            amp = (1.4 + 0.12 * k) * (1.0 if k < CURL0 else 0.45)
-            curl = CURL if k >= CURL0 else (-2.0 if k >= 4 else 1.5)          # the tail curls over in a loop, as on the flag
-            pb[n].rotation_quaternion = local(arm, n, rot((1, 0, 0), curl + amp * math.sin(2 * math.pi * p - 0.9 - k * 0.32)) @
-                                              rot((0, 0, 1), (CURL_SIDE if k >= CURL0 else 0.0) + (1.0 + 0.10 * k) * math.sin(slow - k * 0.3)))
+            # the tail streams out straight behind (Ifan, 17 November 2026: not curled while flying). Its root bends back
+            # against the tip of the body, so that it trails level; a wave runs down it with each wingbeat, and a slower
+            # one swings it from side to side, both growing towards the arrow
+            level = 0.07 * h + 0.5 if k < 4 else 0.0
+            pb[n].rotation_quaternion = local(arm, n, rot((1, 0, 0), level + (1.6 + 0.15 * k) * math.sin(2 * math.pi * p - 0.9 - k * 0.34)) @
+                                              rot((0, 0, 1), (1.5 + 0.16 * k) * math.sin(slow - k * 0.3)))
         for b in pb:
             b.keyframe_insert("rotation_quaternion", frame=f)
         pb["pelvis"].keyframe_insert("location", frame=f)
