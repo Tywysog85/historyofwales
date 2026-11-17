@@ -75,7 +75,7 @@ EVENT = {
     "crecy": "Green and white at Crécy", "guernsey": "Owain Lawgoch sails", "hyddgen": "Victory at Hyddgen",
     "conwy1401": "Conwy taken on Good Friday", "brynglas": "Battle of Bryn Glas", "harlech1468": "The siege of Harlech",
     "bosworth": "Victory at Bosworth", "stfagans": "Battle of St Fagans", "fishguard": "The last invasion of Britain",
-    "merthyr": "The Merthyr Rising", "newport": "Newport and Rebecca", "tonypandy": "Tonypandy riots",
+    "merthyr": "The Merthyr Rising", "newport": "Newport and Rebecca", "rebecca": "Newport and Rebecca", "tonypandy": "Tonypandy riots",
     "llanelli1911": "The Llanelli riots", "mametz": "Mametz Wood",
 }
 
