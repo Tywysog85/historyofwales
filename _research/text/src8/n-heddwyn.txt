@@ -1,0 +1,3 @@
+=== PAGE: https://newspapers.library.wales/search?alt=full&query=%22Hedd+Wyn%22&range%5Bmin%5D=1917&range%5Bmax%5D=1917 FAILED HTTP Error 403: Forbidden
+
+=== PAGE: https://papuraunewydd.llyfrgell.cymru/search?query=%22cadair+ddu%22&range%5Bmin%5D=1917&range%5Bmax%5D=1917 FAILED HTTP Error 403: Forbidden
