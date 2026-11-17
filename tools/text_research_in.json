@@ -1,73 +1,168 @@
 {
- "branch": "claude/project-thread-hvpjh7",
- "out": "_research/text/battles5",
- "wiki_chars": 24000,
- "page_chars": 20000,
- "cy_chars": 3000,
- "items": [
-  {
-   "key": "b5-cadwallon",
-   "wiki": "Cadwallon ap Cadfan"
-  },
-  {
-   "key": "b5-moliant",
-   "wiki": "Moliant Cadwallon"
-  },
-  {
-   "key": "b5-longmountain",
-   "wiki": "Long Mountain"
-  },
-  {
-   "key": "b5-gwenwynwyn",
-   "wiki": "Gwenwynwyn ab Owain"
-  },
-  {
-   "key": "b5-uprising1294",
-   "wiki": "Welsh uprising of 1294–1295"
-  },
-  {
-   "key": "b5-hotspur",
-   "wiki": "Henry Percy (Hotspur)"
-  },
-  {
-   "key": "b5-indenture",
-   "wiki": "Tripartite Indenture"
-  },
-  {
-   "key": "b5-rhysmaredudd",
-   "wiki": "Rhys ap Maredudd"
-  },
-  {
-   "key": "b5-carregcennen",
-   "wiki": "Carreg Cennen Castle"
-  },
-  {
-   "key": "b5-gilbert",
-   "wiki": "Gilbert de Clare, 6th Earl of Hertford"
-  },
-  {
-   "key": "b5-montgomery1644",
-   "wiki": "Battle of Montgomery"
-  },
-  {
-   "key": "b5-dalarhir",
-   "wiki": "Battle of Y Dalar Hir"
-  },
-  {
-   "key": "b5-rebecca",
-   "wiki": "Rebecca Riots"
-  },
-  {
-   "key": "b5-llywelyn-gruffudd",
-   "wiki": "Llywelyn ap Gruffudd"
-  },
-  {
-   "key": "b5-painscastle-castle",
-   "wiki": "Painscastle Castle"
-  },
-  {
-   "key": "b5-moydog",
-   "wiki": "Battle of Maes Moydog"
-  }
- ]
+  "branch": "",
+  "out": "_research/text/p",
+  "items": [
+    {
+      "key": "p-search",
+      "raw": [
+        "https://cy.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&formatversion=2&srsearch=Buchedd",
+        "https://la.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&formatversion=2&srsearch=Vita%20sancti",
+        "https://en.wikisource.org/w/api.php?action=query&list=search&srlimit=50&format=json&formatversion=2&srsearch=Cambro-British%20Saints",
+        "https://archive.org/advancedsearch.php?q=title%3A%28Cambro-British+Saints%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json",
+        "https://archive.org/advancedsearch.php?q=title%3A%28Vitae+sanctorum+Britanniae%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json",
+        "https://archive.org/advancedsearch.php?q=title%3A%28Elucidarium%29+AND+title%3A%28Llanddewivrevi%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json"
+      ]
+    },
+    {
+      "key": "p-vesp",
+      "wiki": "Cotton_Vespasian_A_XIV",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Bucheddau%27r%20saint"
+      ]
+    },
+    {
+      "key": "p-rhygyfarch",
+      "wiki": "Rhygyfarch",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Buchedd%20Dewi",
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Rhygyfarch"
+      ]
+    },
+    {
+      "key": "p-ancr",
+      "wiki": "Book_of_the_Anchorite_of_Llanddewibrefi",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Llyfr%20Ancr%20Llanddewibrefi"
+      ]
+    },
+    {
+      "key": "p-beuno",
+      "wiki": "Beuno",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Beuno",
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Buchedd%20Beuno"
+      ]
+    },
+    {
+      "key": "p-gwenfrewi",
+      "wiki": "Saint_Winefride",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Gwenfrewi"
+      ]
+    },
+    {
+      "key": "p-cadog",
+      "wiki": "Lifris",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Cadog",
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Lifris"
+      ]
+    },
+    {
+      "key": "p-illtud",
+      "wiki": "Illtud",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Illtud"
+      ]
+    },
+    {
+      "key": "p-samson",
+      "wiki": "Samson_of_Dol",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Samson"
+      ]
+    },
+    {
+      "key": "p-padarn",
+      "wiki": "Paternus_of_Wales",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Padarn"
+      ]
+    },
+    {
+      "key": "p-carannog",
+      "wiki": "Carantoc",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Carannog"
+      ]
+    },
+    {
+      "key": "p-tathyw",
+      "wiki": "Tathyw",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Tathan"
+      ]
+    },
+    {
+      "key": "p-gwynllyw",
+      "wiki": "Gwynllyw",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Gwynllyw"
+      ]
+    },
+    {
+      "key": "p-cybi",
+      "wiki": "Cybi",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Cybi"
+      ]
+    },
+    {
+      "key": "p-brynach",
+      "wiki": "Brynach",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Brynach"
+      ]
+    },
+    {
+      "key": "p-teilo",
+      "wiki": "Teilo",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Teilo"
+      ]
+    },
+    {
+      "key": "p-dyfrig",
+      "wiki": "Dubricius",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Dyfrig"
+      ]
+    },
+    {
+      "key": "p-euddogwy",
+      "wiki": "Euddogwy",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Euddogwy"
+      ]
+    },
+    {
+      "key": "p-paul",
+      "wiki": "Paul_Aurelian",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Pol%20Aurelian"
+      ]
+    },
+    {
+      "key": "p-curig",
+      "wiki": "Saint_Curig",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Curig"
+      ]
+    },
+    {
+      "key": "p-tysilio",
+      "wiki": "Tysilio",
+      "raw": [
+        "https://cy.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&format=json&formatversion=2&redirects=1&titles=Tysilio"
+      ]
+    },
+    {
+      "key": "p-rees",
+      "raw": [
+        "https://archive.org/download/livesofthecambro00reesuoft/livesofthecambro00reesuoft_djvu.txt"
+      ]
+    }
+  ],
+  "wiki_chars": 7000,
+  "page_chars": 6000
 }
