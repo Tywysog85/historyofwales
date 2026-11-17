@@ -1,21 +1,63 @@
 {
  "branch": "claude/project-thread-hvpjh7",
- "out": "_research/text/src4",
+ "out": "_research/text/src5",
  "wiki_chars": 100,
  "page_chars": 15000,
  "cy_chars": 100,
  "items": [
   {
-   "key": "t-lloyd1b",
+   "key": "t-lloyd1",
    "urls": [
-    "https://archive.org/download/ahistorywalesfr01lloygoog/ahistorywalesfr01lloygoog_djvu.txt"
+    "https://archive.org/download/historyofwalesfr01lloyuoft/historyofwalesfr01lloyuoft_djvu.txt"
    ],
    "chars": 3000000
   },
   {
-   "key": "t-brut",
+   "key": "t-lloyd2",
    "urls": [
-    "https://archive.org/download/brutytywysogiono00cara/brutytywysogiono00cara_djvu.txt"
+    "https://archive.org/download/historyofwalesfr02lloyuoft/historyofwalesfr02lloyuoft_djvu.txt"
+   ],
+   "chars": 3000000
+  },
+  {
+   "key": "t-phillips2",
+   "urls": [
+    "https://archive.org/download/memoirsofcivilwa02philiala/memoirsofcivilwa02philiala_djvu.txt"
+   ],
+   "chars": 3000000
+  },
+  {
+   "key": "t-phillips1",
+   "urls": [
+    "https://archive.org/download/memoirscivilwar00philgoog/memoirscivilwar00philgoog_djvu.txt"
+   ],
+   "chars": 3000000
+  },
+  {
+   "key": "t-morris",
+   "urls": [
+    "https://archive.org/download/welshwarsofedwar00morr/welshwarsofedwar00morr_djvu.txt"
+   ],
+   "chars": 3000000
+  },
+  {
+   "key": "t-evans",
+   "urls": [
+    "https://archive.org/download/waleswarsofroses00evanuoft/waleswarsofroses00evanuoft_djvu.txt"
+   ],
+   "chars": 3000000
+  },
+  {
+   "key": "t-38th",
+   "urls": [
+    "https://archive.org/download/hist38thwelshdivision/hist38thwelshdivision_djvu.txt"
+   ],
+   "chars": 3000000
+  },
+  {
+   "key": "t-24th",
+   "urls": [
+    "https://archive.org/download/historicalrecor00symogoog/historicalrecor00symogoog_djvu.txt"
    ],
    "chars": 3000000
   },
@@ -34,9 +76,9 @@
    "chars": 3000000
   },
   {
-   "key": "t-wylie1",
+   "key": "t-brut",
    "urls": [
-    "https://archive.org/download/historyofengland01wyliuoft/historyofengland01wyliuoft_djvu.txt"
+    "https://archive.org/download/brutytywysogiono00cara/brutytywysogiono00cara_djvu.txt"
    ],
    "chars": 3000000
   },
@@ -48,32 +90,26 @@
    "chars": 3000000
   },
   {
-   "key": "t-glendower",
+   "key": "t-wylie1",
    "urls": [
-    "https://archive.org/download/owenglendowerowe0000jell/owenglendowerowe0000jell_djvu.txt"
+    "https://archive.org/download/historyofengland01wyliuoft/historyofengland01wyliuoft_djvu.txt"
    ],
    "chars": 3000000
   },
   {
-   "key": "s-search2",
+   "key": "t-annales",
    "urls": [
-    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier%2Ctitle%2Cyear&rows=12&output=json&q=title%3A%28wales+and+the+wars+of+the+roses%29",
-    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier%2Ctitle%2Cyear&rows=12&output=json&q=title%3A%2838th+%28Welsh%29+division%29",
-    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier%2Ctitle%2Cyear&rows=12&output=json&q=title%3A%28memoirs+of+the+civil+war+in+wales%29",
-    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier%2Ctitle%2Cyear&rows=12&output=json&q=title%3A%28historical+records+of+the+24th%29",
-    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier%2Ctitle%2Cyear&rows=12&output=json&q=title%3A%28owen+glendower%29+AND+date%3A%5B1900-01-01+TO+1935-12-31%5D",
-    "https://archive.org/advancedsearch.php?fl%5B%5D=identifier%2Ctitle%2Cyear&rows=12&output=json&q=title%3A%28annales+cambriae%29"
+    "https://archive.org/download/annalescambri20will/annalescambri20will_djvu.txt"
    ],
-   "chars": 60000
+   "chars": 3000000
   },
   {
-   "key": "t-gazjld",
-   "urls": [],
-   "chars": 1000,
-   "raw": [
-    "https://www.thegazette.co.uk/London/issue/30272/supplement/9260/data.pdf",
-    "https://www.thegazette.co.uk/London/issue/30272/supplement/9259/data.pdf"
-   ]
+   "key": "m-rrw",
+   "urls": [
+    "https://web.archive.org/web/20060115053803/http://www.rrw.org.uk/museums/brecon/fact_sheets/18.htm",
+    "https://web.archive.org/web/20120323111043/http://www.rrw.org.uk/museums/brecon/faq.htm"
+   ],
+   "chars": 60000
   }
  ]
 }
