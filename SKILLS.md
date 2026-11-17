@@ -1261,6 +1261,12 @@ Idea 2 of 6 from the thread "Make the site easier to navigate".
 - **`picture-credits.html`** (`/en/picture-credits`, in the footer's Read column) lists every picture kept on the site with maker and licence, plus the other borrowed things (fonts, three.js, Poly Haven, MakeHuman, the fire sound, NLS maps, Cadw data, Lingua Libre and Bangor voices, Azure voices).
 - **Quotations.** UK law allows short quotations with a credit ("fair dealing" for quotation). Keep quotes from writers who died after 1955 (or living) and modern translations short, a sentence or two, always named; for long passages use old public-domain translations or our own.
 
+### Joining places up, and Welsh dates (17 November 2026)
+Idea 3 of 6 from the thread "Make the site easier to navigate", plus Ifan's "fix" for English words in Welsh dates.
+- **`around(lat, lon, place, map_link)`** in `src/townpages.py` gives any spot the town pages nearest it (12 km, `near_towns()`), castles from the castles map (10 km, leaving out the place itself), battles (12 km) and a small map of Wales with the spot marked (`mini_map()`). Place pages show it as "Around here" / "O amgylch y lle"; event pages with a place show it under "Where it happened". Event pages with no place list the town pages their title or text names ("Towns in this story", `named_towns()`), using the same names (English, Welsh, `TL.ALSO`) as the town pages use to find their events.
+- **Place pages** also list events that name the place in their title or text, as well as the ones pinned to it ("What happened here", up to 14, in timeline order). The three nearest places are now "Historic places nearby".
+- **`date_cy()`** in `build.py` turns any person's or place's dates into Welsh: born → ganed, b. → g., d. → m., c. → tua, after → wedi, BC → CC, AD → OC, "fl. late 6th century" → "fl. diwedd y 6ed ganrif", "12th–13th century" → "y 12fed–13eg ganrif", 1580s → 1580au, from → o, Iron Age → Oes yr Haearn. The century words are in `CENTURY_CY` (a different `CY_ORD` further down build.py is for other numbers: do not reuse the name, the later one wins). The people list built in the browser reads Welsh dates from `DATA.PDCY`. Any new kind of date wording needs a line in `date_cy()`.
+
 ## Working together
 
 - Ifan sends a screenshot plus a short note, and each change is made, checked and published within minutes.
