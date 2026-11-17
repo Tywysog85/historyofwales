@@ -26,6 +26,8 @@ import slate as _SLP
 ALL = ALL + _SLP.PEOPLE  # Richard Pennant, the second Lord Penrhyn and Arafon (src/slate.py)
 import silver as _SVP
 ALL = ALL + _SVP.PEOPLE  # Thomas Bushell and Sir Carbery Pryse (src/silver.py)
+import copper as _CUP
+ALL = ALL + _CUP.PEOPLE  # Jonathan Roose and John Henry Vivian (src/copper.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]

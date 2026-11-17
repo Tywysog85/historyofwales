@@ -751,6 +751,10 @@ import silver as _SILV
 EXTRA[_SILV.TOP] = _SILV.TOP_CREDIT
 PAGE["story-silver-and-lead.html"] = "c:" + _SILV.TOP + "@50% 50%"
 
+# The Copper Kingdom (src/copper.py): the great pit of the Parys mine about 1790, after Julius Caesar Ibbetson
+import copper as _COPP
+EXTRA[_COPP.TOP] = _COPP.TOP_CREDIT
+PAGE["story-copper-kingdom.html"] = "c:" + _COPP.TOP + "@50% 50%"
 
 # ---------- pages that took their age's picture until 17 November 2026 (Ifan: "every page an appropriate picture") ----------
 # The ready-made days out (src/visitplan.py): each shows the place its area is pictured by; the planner a castle day out.

@@ -1799,3 +1799,20 @@ LINKS["llywernog"] = [_SILVER_LINK]
 PEOPLE["aberystwyth-castle"] = ["thomas-bushell"]
 PEOPLE["cwmystwyth"] = []
 PEOPLE["llywernog"] = ["hugh-myddelton", "carbery-pryse"]
+
+
+# The Copper Kingdom (src/copper.py): Amlwch Port and the National Waterfront Museum on the map, and the long read on the
+# pages of the copper places
+import copper as _COPPER
+NEW += [P(*_p) for _p in _COPPER.PLACES]
+_COPPER_LINK = ("story-copper-kingdom.html", "The Copper Kingdom: Anglesey’s red mountain and the furnaces of Swansea",
+                "Teyrnas y Copr: mynydd coch Môn a ffwrneisi Abertawe")
+LINKS["amlwch-port"] = [_COPPER_LINK, ("place-parys.html", "Mynydd Parys", "Mynydd Parys"), ("town-amlwch.html", "Amlwch", "Amlwch")]
+LINKS["waterfront-museum"] = [_COPPER_LINK, ("place-hafod.html", "The Hafod-Morfa copperworks", "Gwaith copr yr Hafod-Morfa"),
+                              ("town-swansea.html", "Swansea", "Abertawe")]
+for _k in ("parys", "hafod", "orme"):
+    LINKS[_k] = [_COPPER_LINK] + LINKS.get(_k, [])
+PEOPLE["amlwch-port"] = ["thomas-williams-llanidan", "jonathan-roose"]
+PEOPLE["waterfront-museum"] = ["john-henry-vivian"]
+PEOPLE["parys"] = PEOPLE.get("parys", []) + ["jonathan-roose"]
+PEOPLE["hafod"] = PEOPLE.get("hafod", []) + ["john-henry-vivian"]
