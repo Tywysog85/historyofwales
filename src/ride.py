@@ -1,6 +1,6 @@
 """Ride with Glyndŵr, 1400: a story in which you make the choices (ride-glyndwr.html).
 
-You answer Owain Glyndŵr's call in September 1400 as an archer, a bard or a rider, and follow the rising to 1415.
+You answer Owain Glyndŵr's call in September 1400 as a longbowman, a bard or a rider, and follow the rising to 1415.
 Every scene is a real moment, and each one has a "What really happened" box that links to that event's own page.
 Your choices change what you do and how you are remembered (your renown), never what happened: the history is the history.
 
@@ -22,7 +22,7 @@ import eventpages as EP
 g = {}
 
 ROLES = {
-    "archer": ("Archer", "Saethydd", "➶"),
+    "archer": ("Longbowman", "Saethwr bwa hir", "➶"),
     "bard": ("Bard", "Bardd", "♪"),
     "rider": ("Rider", "Marchog", "♞"),
 }
@@ -44,8 +44,8 @@ NODES = {
             "o linach tywysogion Powys a Deheubarth, yn galw ei bobl ato.",
             "Ers can mlynedd bu’r Cymry’n byw dan gyfreithiau caled yn eu gwlad eu hunain. Nawr mae arglwydd Rhuthun, Reginald Grey, wedi cymryd tir Owain, "
             "ac, yn ôl yr hanes, wedi cadw gwŷs y brenin yn ôl er mwyn i Owain ymddangos yn anffyddlon. Mae Owain wedi cael digon. Pwy ydych chi, sy’n ateb ei alwad?"]),
-        c=[dict(t=("An archer from the hills, with a bow of yew", "Saethydd o’r bryniau, gyda bwa ywen"), set="archer", to="proclaim",
-                say=("You string your bow and walk down the valley to Glyndyfrdwy.", "Rydych yn llinynnu eich bwa ac yn cerdded i lawr y dyffryn i Lyndyfrdwy.")),
+        c=[dict(t=("A longbowman from the hills, with a longbow of yew", "Saethwr bwa hir o’r bryniau, gyda bwa hir o ywen"), set="archer", to="proclaim",
+                say=("You string your longbow and walk down the valley to Glyndyfrdwy.", "Rydych yn llinynnu eich bwa hir ac yn cerdded i lawr y dyffryn i Lyndyfrdwy.")),
            dict(t=("A bard, who keeps the old songs and prophecies", "Bardd, sy’n cadw’r hen ganeuon a’r daroganau"), set="bard", to="proclaim",
                 say=("You take your harp, and your memory of the old prophecies, down to Glyndyfrdwy.", "Rydych yn mynd â’ch telyn, a’ch cof am yr hen ddaroganau, i lawr i Lyndyfrdwy.")),
            dict(t=("A rider, the fastest messenger in Edeyrnion", "Marchog, y negesydd cyflymaf yn Edeirnion"), set="rider", to="proclaim",
@@ -59,7 +59,7 @@ NODES = {
            ["Yn y neuadd yng Nglyndyfrdwy, mae Owain yn sefyll o flaen ei deulu a’i gyfeillion: ei fab hynaf Gruffudd, ei frawd Tudur, brodyr ei wraig Marged, "
             "Gruffudd a Philip Hanmer, a’r daroganwr Crach Ffinnant. Fesul un maen nhw’n penlinio, ac yn ei gyhoeddi’n Dywysog Cymru.",
             "Y tu allan, mae dynion y dyffryn yn bloeddio. Mae Tywysog Cymru o waed Cymreig unwaith eto, am y tro cyntaf ers i Lywelyn, y tywysog olaf, syrthio yn 1282."]),
-        r=dict(archer=("You stand at the back with the other bowmen, and your heart is pounding.", "Rydych yn sefyll yn y cefn gyda’r saethwyr eraill, a’ch calon yn curo."),
+        r=dict(archer=("You stand at the back with the other longbowmen, and your heart is pounding.", "Rydych yn sefyll yn y cefn gyda’r saethwyr bwa hir eraill, a’ch calon yn curo."),
                bard=("Crach Ffinnant catches your eye. The prophecies spoke of a son of destiny, y Mab Darogan. Is this the man?",
                      "Mae Crach Ffinnant yn dal eich llygad. Soniai’r daroganau am y Mab Darogan. Ai hwn yw’r dyn?"),
                rider=("Before the cheering has stopped, Owain’s steward is looking for a fast horse to carry the news.",
@@ -125,7 +125,7 @@ NODES = {
            ["Nawr, adeg y Pasg, mae cefndryd Owain yn taro. Mae gan Rhys a Gwilym ap Tudur, o Benmynydd ym Môn, gynllun.",
             "Tra bo garsiwn Castell Conwy yn yr eglwys yn y dref ar gyfer gwasanaeth Dydd Gwener y Groglith, daw saer at borth y castell, gan ddweud bod ganddo waith i’w wneud. "
             "Mae’r porth yn agor. Eiliad wedyn mae tua deugain o ddynion y tu mewn, ac mae un o’r cestyll mwyaf a gododd y Brenin Edward erioed yn eiddo i’r Cymry."]),
-        r=dict(archer=("You wait in the trees with the other bowmen, ready to cover the gate.", "Rydych yn aros yn y coed gyda’r saethwyr eraill, yn barod i amddiffyn y porth."),
+        r=dict(archer=("You wait in the trees with the other longbowmen, ready to cover the gate.", "Rydych yn aros yn y coed gyda’r saethwyr bwa hir eraill, yn barod i amddiffyn y porth."),
                bard=("You will tell this story for the rest of your life.", "Byddwch yn adrodd yr hanes hwn am weddill eich oes."),
                rider=("It was you who brought word from Owain that the time had come.", "Chi ddaeth â’r gair gan Owain fod yr amser wedi dod.")),
         f=("Rhys and Gwilym ap Tudur took Conwy Castle on Good Friday 1401 and held it for some three months. Their family, the Tudors of Penmynydd, would one day give England its kings.",
@@ -193,23 +193,23 @@ NODES = {
         t=(["Grey’s family must now pay ten thousand marks to get him back. And now the men of Herefordshire are marching into Maelienydd "
             "under Sir Edmund Mortimer, uncle of the young Earl of March.",
             "Owain’s captain, Rhys Gethin, has men on the hill of Bryn Glas, and more hidden in the valley behind. "
-            "Many of Mortimer’s own archers are Welshmen from Maelienydd. Whose side will they choose?"],
+            "Many of Mortimer’s own longbowmen are Welshmen from Maelienydd. Whose side will they choose?"],
            ["Rhaid i deulu Grey dalu deng mil o farciau i’w gael yn ôl. A nawr mae gwŷr swydd Henffordd yn martsio i mewn i Faelienydd "
             "dan Syr Edmund Mortimer, ewythr Iarll ifanc y Mers.",
             "Mae gan gapten Owain, Rhys Gethin, wŷr ar fryn Bryn Glas, a mwy yn guddiedig yn y cwm y tu ôl. "
-            "Cymry o Faelienydd yw llawer o saethwyr Mortimer ei hun. Ochr pwy fyddan nhw’n ei dewis?"]),
-        r=dict(archer=("You know some of the archers in Mortimer’s ranks. You grew up with men like them.", "Rydych yn adnabod rhai o’r saethwyr yn rhengoedd Mortimer. Cawsoch eich magu gyda dynion fel nhw."),
+            "Cymry o Faelienydd yw llawer o saethwyr bwa hir Mortimer ei hun. Ochr pwy fyddan nhw’n ei dewis?"]),
+        r=dict(archer=("You know some of the longbowmen in Mortimer’s ranks. You grew up with men like them.", "Rydych yn adnabod rhai o’r saethwyr bwa hir yn rhengoedd Mortimer. Cawsoch eich magu gyda dynion fel nhw."),
                bard=("You call a verse across the valley, in Welsh, so that only the Welsh will understand it.", "Rydych yn galw pennill ar draws y cwm, yn Gymraeg, fel mai dim ond y Cymry fydd yn ei ddeall."),
                rider=("You ride between Rhys Gethin and the hidden men, carrying the signal.", "Rydych yn marchogaeth rhwng Rhys Gethin a’r gwŷr cudd, yn cludo’r arwydd.")),
         f=("At Bryn Glas, near Pilleth, on 22 June 1402, Owain’s army won a great victory and captured Edmund Mortimer. Mortimer later joined Owain and married his daughter Catrin.",
            "Ym Mryn Glas, ger Pyllalai, ar 22 Mehefin 1402, enillodd byddin Owain fuddugoliaeth fawr a dal Edmund Mortimer. Yn ddiweddarach ymunodd Mortimer ag Owain a phriodi ei ferch Catrin.",
            ["battle-of-bryn-glas"]),
         c=[dict(t=("Wait hidden in the valley for the signal", "Aros yn gudd yn y cwm am yr arwydd"), to="storms", add=2,
-                say=("Mortimer’s army climbs the hill. Then the hidden men rise behind it, and the Welsh archers in Mortimer’s ranks turn their bows. The day is Owain’s, and Mortimer himself is taken.",
-                     "Mae byddin Mortimer yn dringo’r bryn. Yna mae’r gwŷr cudd yn codi y tu ôl iddi, ac mae’r saethwyr Cymreig yn rhengoedd Mortimer yn troi eu bwâu. Owain biau’r dydd, a deliwyd Mortimer ei hun.")),
+                say=("Mortimer’s army climbs the hill. Then the hidden men rise behind it, and the Welsh longbowmen in Mortimer’s ranks turn their longbows. The day is Owain’s, and Mortimer himself is taken.",
+                     "Mae byddin Mortimer yn dringo’r bryn. Yna mae’r gwŷr cudd yn codi y tu ôl iddi, ac mae’r saethwyr bwa hir Cymreig yn rhengoedd Mortimer yn troi eu bwâu hir. Owain biau’r dydd, a deliwyd Mortimer ei hun.")),
            dict(t=("Stand on the crest in plain view", "Sefyll ar y grib yng ngolwg pawb"), to="storms", add=2, bonus=dict(archer=1),
-                say=("Mortimer’s army comes straight up the hill at you. Then the Welsh archers in his own ranks turn their bows, and the hidden men rise behind him. The day is Owain’s, and Mortimer himself is taken.",
-                     "Daw byddin Mortimer yn syth i fyny’r bryn atoch. Yna mae’r saethwyr Cymreig yn ei rengoedd ei hun yn troi eu bwâu, ac mae’r gwŷr cudd yn codi y tu ôl iddo. Owain biau’r dydd, a deliwyd Mortimer ei hun."))]),
+                say=("Mortimer’s army comes straight up the hill at you. Then the Welsh longbowmen in his own ranks turn their longbows, and the hidden men rise behind him. The day is Owain’s, and Mortimer himself is taken.",
+                     "Daw byddin Mortimer yn syth i fyny’r bryn atoch. Yna mae’r saethwyr bwa hir Cymreig yn ei rengoedd ei hun yn troi eu bwâu hir, ac mae’r gwŷr cudd yn codi y tu ôl iddo. Owain biau’r dydd, a deliwyd Mortimer ei hun."))]),
 
     "storms": dict(
         d=("September 1402", "Medi 1402"), p=("The mountains of Wales", "Mynyddoedd Cymru"), at=None, y=1402.7,
@@ -262,7 +262,7 @@ NODES = {
            ["Dyma haf gogoniant Owain. Mae cestyll mawr Harlech ac Aberystwyth, a godwyd i gadw Cymru dan draed, yn eiddo iddo nawr. "
             "Ym Machynlleth mae’n galw senedd, a daw pedwar dyn o bob cwmwd yng Nghymru i eistedd ynddi.",
             "Gerbron llysgenhadon o’r Alban, Ffrainc a Chastîl, coronir Owain yn Dywysog Cymru. Mae ganddo Sêl Fawr, Canghellor a chynllun. Mae Cymru’n genedl unwaith eto."]),
-        r=dict(archer=("You are one of the guard at the door, your bow polished and your coat new.", "Rydych yn un o’r gwarchodlu wrth y drws, eich bwa’n loyw a’ch côt yn newydd."),
+        r=dict(archer=("You are one of the guard at the door, your longbow polished and your coat new.", "Rydych yn un o’r gwarchodlu wrth y drws, eich bwa hir yn loyw a’ch côt yn newydd."),
                bard=("You stand at the back of the hall and know you will sing of this day for the rest of your life.", "Rydych yn sefyll yng nghefn y neuadd ac yn gwybod y byddwch yn canu am y dydd hwn am weddill eich oes."),
                rider=("Owain’s ambassadors are leaving for France, and they need a rider who knows the roads.", "Mae llysgenhadon Owain yn gadael am Ffrainc, ac mae angen marchog arnynt sy’n adnabod y ffyrdd.")),
         f=("In 1404 Owain Glyndŵr held a parliament at Machynlleth with four men from every commote, and was crowned before envoys from Scotland, France and Castile.",
@@ -379,8 +379,8 @@ NODES = {
 }
 
 ENDINGS = {
-    "archer": ("You go home at last to the hills, and hang your bow of yew above the fire. When your grandchildren ask about it, you tell them of Hyddgen and Bryn Glas, and of the prince who never surrendered.",
-               "Rydych yn mynd adref i’r bryniau o’r diwedd, ac yn crogi eich bwa ywen uwchben y tân. Pan fydd eich wyrion yn holi amdano, rydych yn sôn wrthynt am Hyddgen a Bryn Glas, ac am y tywysog na ildiodd erioed."),
+    "archer": ("You go home at last to the hills, and hang your longbow of yew above the fire. When your grandchildren ask about it, you tell them of Hyddgen and Bryn Glas, and of the prince who never surrendered.",
+               "Rydych yn mynd adref i’r bryniau o’r diwedd, ac yn crogi eich bwa hir o ywen uwchben y tân. Pan fydd eich wyrion yn holi amdano, rydych yn sôn wrthynt am Hyddgen a Bryn Glas, ac am y tywysog na ildiodd erioed."),
     "bard": ("You never stop singing of Owain. Your verses pass from mouth to mouth for seventy years, until a man of the Tudor blood of Penmynydd takes the crown at Bosworth, and the bards say the prophecy has come true at last.",
              "Nid ydych byth yn peidio â chanu am Owain. Mae eich penillion yn mynd o enau i enau am saith deg mlynedd, nes i ŵr o waed Tuduriaid Penmynydd gipio’r goron yn Bosworth, a’r beirdd yn dweud bod y ddarogan wedi dod yn wir o’r diwedd."),
     "rider": ("You ride the roads of Wales for the rest of your life, and in every hall you stop at, someone asks for news of Owain. You always give the same answer: he is only sleeping.",
@@ -454,8 +454,8 @@ def page():
     bi, e, section, hero, SITE = g["bi"], g["e"], g["section"], g["hero"], g["SITE"]
     intro = hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="play.html">{bi("Play", "Chwarae")}</a>', "book",
                  "A story where you choose", "Stori lle rydych chi’n dewis", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400",
-                 "September 1400. Owain Glyndŵr calls Wales to rise. Answer as an archer, a bard or a rider, and follow the rising for fifteen years. Every scene really happened.",
-                 "Medi 1400. Mae Owain Glyndŵr yn galw ar Gymru i godi. Atebwch fel saethydd, bardd neu farchog, a dilyn y gwrthryfel am bymtheg mlynedd. Digwyddodd pob golygfa go iawn.",
+                 "September 1400. Owain Glyndŵr calls Wales to rise. Answer as a longbowman, a bard or a rider, and follow the rising for fifteen years. Every scene really happened.",
+                 "Medi 1400. Mae Owain Glyndŵr yn galw ar Gymru i godi. Atebwch fel saethwr bwa hir, bardd neu farchog, a dilyn y gwrthryfel am bymtheg mlynedd. Digwyddodd pob golygfa go iawn.",
                  art="horse")
     game = (f'<div class="rd-grid"><div class="rd-side"><div class="rd-mapbox">{_map()}</div>'
             f'<div class="rd-bar" aria-hidden="true"><span>1400</span><i><b id="rd-bar"></b></i><span>1415</span></div>'
@@ -471,10 +471,10 @@ def page():
     extra = (f'<script>var RIDE={json.dumps(data(), ensure_ascii=False, separators=(",", ":"))};</script>\n'
              '<script src="ride.js?v=1" defer></script>\n')
     ld = {"@context": "https://schema.org", "@type": "Game", "name": "Ride with Glyndŵr, 1400", "alternateName": "Marchogaeth gyda Glyndŵr, 1400",
-          "description": "An interactive story: follow Owain Glyndŵr’s rising from 1400 to 1415 as an archer, a bard or a rider.", "inLanguage": ["en", "cy"],
+          "description": "An interactive story: follow Owain Glyndŵr’s rising from 1400 to 1415 as a longbowman, a bard or a rider.", "inLanguage": ["en", "cy"],
           "about": {"@type": "Person", "name": "Owain Glyndŵr", "sameAs": g["WIKI"] + "Owain_Glynd%C5%B5r"}}
     return g["page"]("ride-glyndwr.html", "Ride with Glyndŵr, 1400: a story where you choose · History of Wales",
-                     "Answer Owain Glyndŵr’s call in 1400 as an archer, a bard or a rider, and follow the rising to 1415. Every scene really happened.",
+                     "Answer Owain Glyndŵr’s call in 1400 as a longbowman, a bard or a rider, and follow the rising to 1415. Every scene really happened.",
                      main, era="medieval", og_type="website", ld=ld, active="play.html", track="game:ride", extra=extra)
 
 

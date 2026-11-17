@@ -74,8 +74,8 @@ CITES = {
         short=("Gerald of Wales", "Gerallt Gymro"),
         t="The Itinerary of Archbishop Baldwin through Wales, A.D. 1188, book I",
         by=("Gerald of Wales, translated by Sir Richard Colt Hoare (1806); Project Gutenberg", "Gerallt Gymro, cyfieithiad Syr Richard Colt Hoare (1806); Project Gutenberg"),
-        note=("The archbishop “proceeded to Radnor, on Ash Wednesday”, in 1188; there he met “Rhys, son of Gruffydd, prince of South Wales”; at the castle of Usk “a multitude of persons” took the cross; the men of Gwent are “more expert in archery, than those of any other part of Wales”, with bows “not made of horn, ivory, or yew, but of wild elm”.",
-              "Aeth yr archesgob i Faesyfed ar Ddydd Mercher y Lludw, yn 1188; yno cyfarfu â Rhys ap Gruffudd, tywysog y De; yng nghastell Brynbuga cymerodd lliaws o bobl y groes; mae gwŷr Gwent yn fwy medrus mewn saethyddiaeth nag unrhyw ran arall o Gymru, a’u bwâu nid o gorn, ifori nac ywen ond o lwyfen wyllt."),
+        note=("The archbishop “proceeded to Radnor, on Ash Wednesday”, in 1188; there he met “Rhys, son of Gruffydd, prince of South Wales”; at the castle of Usk “a multitude of persons” took the cross; the men of Gwent are “more expert in archery, than those of any other part of Wales”, with longbows “not made of horn, ivory, or yew, but of wild elm”.",
+              "Aeth yr archesgob i Faesyfed ar Ddydd Mercher y Lludw, yn 1188; yno cyfarfu â Rhys ap Gruffudd, tywysog y De; yng nghastell Brynbuga cymerodd lliaws o bobl y groes; mae gwŷr Gwent yn fwy medrus mewn saethyddiaeth nag unrhyw ran arall o Gymru, a’u bwâu hir nid o gorn, ifori nac ywen ond o lwyfen wyllt."),
         url="https://www.gutenberg.org/ebooks/1148", lang="en"),
     "me-llew-dwb": dict(
         short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"),
@@ -174,7 +174,7 @@ CITES = {
         "Prince_of_Wales"),
     "me-fitzstephen-wiki": _wiki("Robert FitzStephen",
         "Son of Nest ferch Rhys and her second husband Stephen, constable of Cardigan; taken prisoner in November 1165 by the Lord Rhys, Nest’s nephew, and freed in 1168 to go to Ireland for the king of Leinster, Diarmait Mac Murchada; on 1 May 1169 he landed near Bannow Bay with “a force of 30 knights, 60 men-at-arms and 300 archers”; Wexford fell after a siege that “lasted only two days”, and he shared Bargy and Forth with his half-brother Maurice FitzGerald; in 1177 he and Miles de Cogan were granted the kingdom of Cork; the date of his death is uncertain.",
-        "Mab Nest ferch Rhys a’i hail ŵr Steffan, cwnstabl Aberteifi; fe’i daliwyd yn Nhachwedd 1165 gan yr Arglwydd Rhys, nai Nest, a’i ryddhau yn 1168 i fynd i Iwerddon dros frenin Leinster, Diarmait Mac Murchada; ar 1 Mai 1169 glaniodd ger Bae Bannow gyda llu o 30 marchog, 60 o wŷr arfog a 300 o saethwyr; syrthiodd Wexford wedi gwarchae a barodd ddau ddiwrnod yn unig, a rhannodd Bargy a Forth â’i hanner brawd Morys fab Gerallt; yn 1177 rhoddwyd teyrnas Corc iddo ef a Miles de Cogan; ansicr yw dyddiad ei farw.",
+        "Mab Nest ferch Rhys a’i hail ŵr Steffan, cwnstabl Aberteifi; fe’i daliwyd yn Nhachwedd 1165 gan yr Arglwydd Rhys, nai Nest, a’i ryddhau yn 1168 i fynd i Iwerddon dros frenin Leinster, Diarmait Mac Murchada; ar 1 Mai 1169 glaniodd ger Bae Bannow gyda llu o 30 marchog, 60 o wŷr arfog a 300 o saethwyr bwa hir; syrthiodd Wexford wedi gwarchae a barodd ddau ddiwrnod yn unig, a rhannodd Bargy a Forth â’i hanner brawd Morys fab Gerallt; yn 1177 rhoddwyd teyrnas Corc iddo ef a Miles de Cogan; ansicr yw dyddiad ei farw.",
         "Robert_FitzStephen"),
     "me-maurice-wiki": _wiki("Maurice FitzGerald, Lord of Llanstephan",
         "“The second-eldest son of Gerald FitzWalter” by “Nest ferch Rhys, Princess of Deheubarth”; lord of Llansteffan; he took part in the invasion of Ireland in 1169 and helped his half-brother Robert at the siege of Wexford; he died at Wexford on 1 September 1176; the FitzGerald earls of Kildare and of Desmond descend from him; his nephew Gerald of Wales wrote the Expugnatio Hibernica in 1189.",
@@ -791,7 +791,7 @@ LONG["Nest’s sons sail for Ireland"] = dict(
     en=[
         "In May 1169 Robert FitzStephen, a son of Nest ferch Rhys, sailed from the south of Wales to Ireland. It was the first landing of the men from Wales who began the Norman conquest of Ireland.[[cite:me-fitzstephen-wiki,me-nest-wiki]]",
         "|| Landed | 1 May 1169, near Bannow Bay",
-        "|| With | 30 knights, 60 men-at-arms and 300 archers",
+        "|| With | 30 knights, 60 men-at-arms and 300 longbowmen",
         "|| Mother | Nest ferch Rhys",
         "## Freed by the Lord Rhys",
         "Robert had been the prisoner of the Lord Rhys, his own cousin, since 1165. Rhys set him free in 1168 so that he could go to help Diarmait, king of Leinster.[[cite:me-fitzstephen-wiki]]",
@@ -805,7 +805,7 @@ LONG["Nest’s sons sail for Ireland"] = dict(
     cy=[
         "Ym Mai 1169 hwyliodd Robert fab Steffan, un o feibion Nest ferch Rhys, o dde Cymru i Iwerddon. Dyma laniad cyntaf y gwŷr o Gymru a ddechreuodd y goncwest Normanaidd ar Iwerddon.[[cite:me-fitzstephen-wiki,me-nest-wiki]]",
         "|| Glanio | 1 Mai 1169, ger Bae Bannow",
-        "|| Gyda | 30 marchog, 60 o wŷr arfog a 300 o saethwyr",
+        "|| Gyda | 30 marchog, 60 o wŷr arfog a 300 o saethwyr bwa hir",
         "|| Mam | Nest ferch Rhys",
         "## Wedi’i ryddhau gan yr Arglwydd Rhys",
         "Bu Robert yn garcharor i’r Arglwydd Rhys, ei gefnder ei hun, ers 1165. Rhyddhaodd Rhys ef yn 1168 er mwyn iddo fynd i helpu Diarmait, brenin Leinster.[[cite:me-fitzstephen-wiki]]",

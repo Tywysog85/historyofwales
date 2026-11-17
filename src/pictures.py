@@ -368,7 +368,7 @@ EXTRA = {
     "Dinas Dinlle.jpg": ("Dwalad", "CC BY-SA 4.0", _BYSA + "4.0",
            "Sunset seen from the hillfort of Dinas Dinlle, Lleu’s fort, on the coast of Arfon", "Machlud o fryngaer Dinas Dinlle, caer Lleu, ar arfordir Arfon"),
     "Longbowmen.jpg": ("Luttrell Psalter, British Library", "Public domain", _PD,
-                       "Archers at practice with the longbow, from the Luttrell Psalter of about 1325", "Saethwyr yn ymarfer â’r bwa hir, o Sallwyr Luttrell, tua 1325"),
+                       "Longbowmen at practice with the longbow, from the Luttrell Psalter of about 1325", "Saethwyr bwa hir wrth eu gwaith, o Sallwyr Luttrell, tua 1325"),
     "Gaiman, Chubut ca.1911.jpg": ("Unknown photographer", "Public domain", _PD,
                                    "Gaiman, in the Welsh settlement of Y Wladfa in Patagonia, about 1911", "Y Gaiman, yn y Wladfa ym Mhatagonia, tua 1911"),
     "Vista de Gaiman.JPG": ("Gastón Cuello", "CC BY-SA 3.0", _BYSA + "3.0/",
