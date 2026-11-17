@@ -427,11 +427,15 @@ function build(K) {
 
   // ----- the mill on the Cynllaith, where Pont Sycharth mill later stood -----
   {
-    const mz = -30, mx = riverAt(mz) + 9, gy = ground(mx, mz);
-    wallLine(mx - 3, mz - 2.5, mx + 3, mz - 2.5, 3, .5, M.stone, [], gy - .2); wallLine(mx - 3, mz + 2.5, mx + 3, mz + 2.5, 3, .5, M.stone, [[3, 1.2]], gy - .2, 2.1);
-    wallLine(mx - 3, mz - 2.5, mx - 3, mz + 2.5, 3, .5, M.stone, [], gy - .2); wallLine(mx + 3, mz - 2.5, mx + 3, mz + 2.5, 3, .5, M.stone, [], gy - .2);
+    // the mill stands on the river's edge and its wheel turns in the water
+    const mz = -30, rx = riverAt(mz), mx = rx + 7.0, gy = ground(mx, mz), wy = shape(rx, mz) + .9;
+    const fy = Math.min(ground(mx - 3, mz - 2.5), ground(mx + 3, mz - 2.5), ground(mx - 3, mz + 2.5), ground(mx + 3, mz + 2.5), wy) - .4, wh = gy + 2.8 - fy;
+    wallLine(mx - 3, mz - 2.5, mx + 3, mz - 2.5, wh, .5, M.stone, [], fy); wallLine(mx - 3, mz + 2.5, mx + 3, mz + 2.5, wh, .5, M.stone, [[3, 1.2]], fy, gy + 2.1 - fy);
+    wallLine(mx - 3, mz - 2.5, mx - 3, mz + 2.5, wh, .5, M.stone, [], fy); wallLine(mx + 3, mz - 2.5, mx + 3, mz + 2.5, wh, .5, M.stone, [], fy);
     roof(mx, mz, 6.5, 5.5, gy + 2.8, 2.4, M.slate, 0, .4, M.stone, .5);
-    const wheel = new THREE.Group(); wheel.position.set(mx - 4.2, gy - .2, mz); scene.add(wheel);
+    const wx = rx + 2.9, wyc = wy + 1.45;
+    { const ax = cyl(.13, .13, (mx - 3) - wx + .3, M.oak, (wx + mx - 3) / 2, wyc, mz, 8); ax.rotation.z = Math.PI / 2; }
+    const wheel = new THREE.Group(); wheel.position.set(wx, wyc, mz); scene.add(wheel);
     const rim = new THREE.Mesh(new THREE.TorusGeometry(1.9, .12, 6, 24), M.oak); rim.rotation.y = Math.PI / 2; wheel.add(rim);
     for (let i = 0; i < 12; i++) { const p = new THREE.Mesh(new THREE.BoxGeometry(.7, .1, .45), M.wood); const a = i / 12 * Math.PI * 2; p.position.set(0, Math.sin(a) * 1.9, Math.cos(a) * 1.9); p.rotation.x = -a; wheel.add(p); }
     for (let i = 0; i < 4; i++) { const sp = new THREE.Mesh(new THREE.BoxGeometry(.08, 3.8, .1), M.oak); sp.rotation.x = i * Math.PI / 4; wheel.add(sp); }
