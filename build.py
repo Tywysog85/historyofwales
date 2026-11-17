@@ -396,6 +396,14 @@ NAV_MORE = [x[:3] for g in NAV_GROUPS for x in g[2]]  # the same links as one fl
 SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
 
 
+def search_field():
+    """The big search box on the home page and the Timeline, People and Map pages (Ifan, 17 Nov 2026: make search
+    impossible to miss). It is a button that looks like a box: a tap opens the site search (src/static/search.js)."""
+    return (f'<button type="button" class="sfield" data-search aria-label="Search the whole site‖Chwilio’r wefan gyfan">{SEARCH_SVG}'
+            f'<span class="sf-ph">{bi("Search people, places, castles, battles, dates…", "Chwilio pobl, lleoedd, cestyll, brwydrau, dyddiadau…")}</span>'
+            '<kbd aria-hidden="true">/</kbd></button>')
+
+
 # ---------- what's new, the email sign-up and the news feed (src/whatsnew.py) ----------
 def _news_date(d, cy=False):
     y, m, dd = (int(x) for x in d.split("-"))
@@ -490,7 +498,7 @@ def nav(active="", skip="#main", home=False):
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
             f'<ul class="nav-inline">{main}</ul>' +
             f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: pages you have read‖Eich taith: y tudalennau a ddarllenoch" aria-label="0 pages read: your journey‖Eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" pathLength="100" stroke-dasharray="0 100"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("read", "wedi’u darllen")}</span></a>'
-            f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}</button>'
+            f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span></button>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
             f'<button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</button></div></nav>'
             f'<div class="menu" id="menu" hidden><div class="wrap"><ul class="menu-big">{big}</ul><div class="menu-side"><div class="menu-groups">{more}</div>'
@@ -4848,7 +4856,7 @@ HERO_NAME = ""
 
 
 def fill(fragment, active="", skip="#chapters", home=False):
-    return (fragment.replace("__NAV__", nav(active, skip, home)).replace("__HERONAME__", HERO_NAME).replace("__FOOTER__", footer()).replace("__AGES__", AGES_HTML).replace("__MARQUEE__", MARQUEE).replace("__MARQUEE2__", MARQUEE2)
+    return (fragment.replace("__NAV__", nav(active, skip, home)).replace("__SEARCHFIELD__", search_field()).replace("__HERONAME__", HERO_NAME).replace("__FOOTER__", footer()).replace("__AGES__", AGES_HTML).replace("__MARQUEE__", MARQUEE).replace("__MARQUEE2__", MARQUEE2)
             .replace("__STORIES__", "".join(story_card(x, k == 0) for k, x in enumerate(home_stories())))
             .replace("__NSTORIES__", str(len(F.STORIES))).replace("__NPEOPLE__", str(len(D.PEOPLE))).replace("__NPLACES__", str(len(D.PLACES)))
             .replace("__NCASTLES_FMT__", f"{N_CASTLES:,}").replace("__NCASTLES__", str(N_CASTLES))
@@ -4886,7 +4894,7 @@ def app_page(path, title, desc, hero_html, section_file, active, skip):
 
 _tl_hero = (f'<header class="era-hero has-art" id="top" data-era="kings"><div class="hero-art">{A.scene("arches", COL["kings"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a></p>'
             '<p class="span" data-cy="230,000 CC – heddiw">230,000 BC – today</p>'
-            '<h1 data-cy="Llinell amser">Timeline</h1><p class="lede" data-cy="Holl hanes Cymru mewn dyddiadau. Sgroliwch drwy’r oesoedd neu dewiswch un.">The whole history of Wales in dates. Scroll through the ages, or pick one.</p></div></header>')
+            '<h1 data-cy="Llinell amser">Timeline</h1><p class="lede" data-cy="Holl hanes Cymru mewn dyddiadau. Sgroliwch drwy’r oesoedd neu dewiswch un.">The whole history of Wales in dates. Scroll through the ages, or pick one.</p>__SEARCHFIELD__</div></header>')
 tl_fragment = app_page("timeline.html", "Timeline · History of Wales", "Every date in the history of Wales, from 230,000 BC to today, in English and Cymraeg.", _tl_hero, "timeline_section.html", "timeline.html", "#timeline")
 # "See it on the map" on the timeline opens a small map over the page, so the reader keeps their place (site audit, November 2026).
 TL_MAP = (f'<dialog class="tl-map" id="tl-map" aria-labelledby="tlm-h"><div class="tlm-in">'
@@ -4904,7 +4912,7 @@ _pp_hero = (f'<header class="era-hero has-art" id="top" data-era="industrial"><d
             '<p class="span" data-cy="O tua 31,000 CC hyd heddiw">From c. 31,000 BC to today</p>'
             '<h1 data-cy="Y rhai a luniodd Gymru">The people who shaped Wales</h1>'
             f'<p class="lede"><span class="l-en" lang="en">{len(D.PEOPLE)} people from every age: kings and princes, poets, saints, scientists, inventors, explorers, singers, actors, sporting heroes and reformers. Each one has a page of their own and a link you can share.</span>'
-            f'<span class="l-cy" lang="cy">{len(D.PEOPLE)} o bobl o bob oes: brenhinoedd a thywysogion, beirdd, seintiau, gwyddonwyr, dyfeiswyr, fforwyr, cantorion, actorion, arwyr y campau a diwygwyr. Mae gan bob un ei dudalen ei hun a dolen y gallwch ei rhannu.</span></p></div></header>')
+            f'<span class="l-cy" lang="cy">{len(D.PEOPLE)} o bobl o bob oes: brenhinoedd a thywysogion, beirdd, seintiau, gwyddonwyr, dyfeiswyr, fforwyr, cantorion, actorion, arwyr y campau a diwygwyr. Mae gan bob un ei dudalen ei hun a dolen y gallwch ei rhannu.</span></p>__SEARCHFIELD__</div></header>')
 people_fragment = app_page("people.html", "Famous Welsh people · History of Wales", f"{len(D.PEOPLE)} famous Welsh people from every age of Welsh history: kings, princes, poets, saints, scientists, inventors, singers and sporting heroes, each with their own page.",
                            _pp_hero, "people_section.html", "people.html", "#people")
 _mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medieval"><div class="hero-art">{A.scene("castle", COL["medieval"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a></p>'
@@ -4913,7 +4921,7 @@ _mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medie
             # phones show only the first sentence (.lede-rest is hidden there), so the town search is reached sooner (site audit, November 2026)
             f'<p class="lede"><span class="l-en" lang="en">{len(D.PLACES)} historic places on one map of Wales.<span class="lede-rest"> Choose a pin to read the story behind the place, switch to Kingdoms to watch the map of Wales change, or type your town to find the history near you.</span></span>'
             f'<span class="l-cy" lang="cy">{len(D.PLACES)} o leoedd hanesyddol ar un map o Gymru.<span class="lede-rest"> Dewiswch bin i ddarllen y stori y tu ôl i’r lle, newidiwch i’r teyrnasoedd i weld map Cymru’n newid, neu teipiwch eich tref i ganfod yr hanes yn eich ymyl.</span></span></p>'
-            '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a></p></div></header>')
+            '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a></p>__SEARCHFIELD__</div></header>')
 map_fragment = app_page("map.html", "Map of Wales · History of Wales", f"An interactive map of Welsh history: {len(D.PLACES)} historic places with their stories, the kingdoms of Wales through time, and the history near you.",
                         _mp_hero, "map_section.html", "map.html", "#map")
 
