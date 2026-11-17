@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Arthur’s kin and companions, in full", "Teulu a chymdeithion Arthur, yn llawn",
+     "Ten more people now have full three-minute pages: Madog son of Uthr, Eliwlod, Llacheu, Amr, Gwydre, Gwrhyr the Interpreter of Tongues, Menw son of Teirgwaedd, Onbrawst, Saint Eilian and Saint Pedrog. Read about the eagle in the oak, the gatekeeper’s poem in the Black Book, the grave at Wormelow Tump, the stand of Twrch Trwyth at Cwm Cerwyn, the Book of Llandaf, the church at Llaneilian and the captain of Cornish saints.",
+     "Mae gan ddeg yn rhagor o bobl dudalennau tri munud llawn bellach: Madog fab Uthr, Eliwlod, Llacheu, Amr, Gwydre, Gwrhyr Gwalstawd Ieithoedd, Menw fab Teirgwaedd, Onbrawst, Sant Eilian a Sant Pedrog. Darllenwch am yr eryr yn y dderwen, cerdd y porthor yn y Llyfr Du, y bedd yn Wormelow Tump, safiad y Twrch Trwyth yng Nghwm Cerwyn, Llyfr Llandaf, yr eglwys yn Llaneilian a chapten saint Cernyw.",
+     "person-gwydre.html"),
     ("2026-11-17", "The Men of the North, in full", "Gwŷr y Gogledd, yn llawn",
      "Eleven of the Men of the North now have full three-minute pages: Dyfnwal Hen, Nudd Hael, Mordaf Hael, Elidir Mwynfawr, Dunod Fawr, Gwallog, Ceredig of Elfed, Rhiainfellt, Owain son of Beli, Rhun son of Urien and Caw of Prydyn. Read about the Rock of the Clyde, the kingdom of Elfed around Leeds, the gravestone of Pabo Post Prydain at Llanbabo, the queen of Rheged remembered at Durham, the baptism of Edwin, and the churches of Caw’s children in Ynys Môn.",
      "Mae gan un ar ddeg o Wŷr y Gogledd dudalennau tri munud llawn bellach: Dyfnwal Hen, Nudd Hael, Mordaf Hael, Elidir Mwynfawr, Dunod Fawr, Gwallog, Ceredig o Elfed, Rhiainfellt, Owain fab Beli, Rhun fab Urien a Chaw o Brydyn. Darllenwch am Graig Clud, teyrnas Elfed o gwmpas Leeds, carreg fedd Pabo Post Prydain yn Llanbabo, brenhines Rheged a gofiwyd yn Durham, bedydd Edwin, ac eglwysi plant Caw ym Môn.",
