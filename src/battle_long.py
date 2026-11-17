@@ -18,8 +18,9 @@ the write-up starts with the story. Follow EDITORIAL.md: proud, true, sources be
 Britons not Celts, evidence labels in Ifan's words only.
 """
 import battle_long_a as _a
+import battle_long_b as _b
 
-FILES = [_a]
+FILES = [_a, _b]
 
 LONG, CITES = {}, {}
 for _m in FILES:

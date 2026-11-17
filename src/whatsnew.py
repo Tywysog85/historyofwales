@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Five more battles, in full", "Pum brwydr arall, yn llawn",
+     "Five more battles now have the full story: Mount Badon and Arthur’s twelfth battle, Maes Cogwy and the men of Powys, Mortimer’s Cross and the last words of Owain Tudur, the Welsh heroes of Rorke’s Drift, and Pilckem Ridge, where Hedd Wyn fell before the Black Chair.",
+     "Mae’r hanes llawn gan bum brwydr arall bellach: Mynydd Baddon a deuddegfed frwydr Arthur, Maes Cogwy a gwŷr Powys, Croes Mortimer a geiriau olaf Owain Tudur, arwyr Cymreig Rorke’s Drift, a Chefn Pilckem, lle syrthiodd Hedd Wyn cyn y Gadair Ddu.",
+     "battle-mortimers-cross.html"),
     ("2026-11-17", "Silver in the hills", "Arian yn y bryniau",
      "A new long read: four thousand years of silver and lead in the hills of mid Wales, from the Bronze Age miners of Copa Hill to Hugh Myddelton, Thomas Bushell’s King’s Mint in Aberystwyth Castle, Sir Carbery Pryse and ‘the Welsh Potosi’, and the great waterwheels of Llywernog.",
      "Darlleniad hir newydd: pedair mil o flynyddoedd o arian a phlwm ym mryniau canolbarth Cymru, o fwynwyr Oes yr Efydd ar Copa Hill i Hugh Myddelton, Bathdy’r Brenin Thomas Bushell yng Nghastell Aberystwyth, Syr Carbery Pryse a ‘Photosí Cymru’, ac olwynion dŵr mawr Llywernog.",

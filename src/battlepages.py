@@ -66,7 +66,7 @@ EVENT = {
     "chester": "Battle of Chester", "meigen": "Cadwallon defeats Northumbria", "mon856": "Rhodri Mawr defeats the Vikings",
     "conwy881": "Revenge for Rhodri", "abergwili": "Llywelyn ap Seisyll wins at Abergwili", "rhydygroes": "Victory at Rhyd-y-groes",
     "leominster": "Victory at Leominster", "glasbury": "Victory at Glasbury", "mynyddcarn": "Battle of Mynydd Carn",
-    "llandudoch": "Victory at Llandudoch", "coedysbys": "The Welsh rise against the Normans", "maesgarmon": "The Alleluia victory", "crugmawr": "Victory at Crug Mawr",
+    "llandudoch": "Victory at Llandudoch", "coedysbys": "The Welsh rise against the Normans", "maesgarmon": "The Alleluia victory", "badon": "The victory at Badon", "crugmawr": "Victory at Crug Mawr",
     "maesgwenllian": "Gwenllian and the Great Revolt", "ewloe": "The ambush at Coed Eulo", "crogen": "Henry II turned back",
     "aberconwy1194": "Llywelyn wins at Aberconwy", "bryn-derwin": "Victory at Bryn Derwin", "cymerau": "Victory at Cadfan",
     "moelydon": "Victory at Moel-y-don", "cilmeri": "Death at Cilmeri", "hawarden1282": "The war of 1282 begins",
@@ -125,9 +125,14 @@ def _see(b, pre):
     return [h.split("#")[0][len(pre):-5] for h in b["see"] if h.startswith(pre) and h.endswith(".html")]
 
 
+NOT_SITE = {"pilckem", "bosworth", "edgecote"}  # fought outside Wales: the place they name (a poet's home, a march, a lord's castle) is not the battlefield
+
+
 def place_of(b):
     """The place page of a battle: one it names, else the nearest place within about 3 km of where it was fought."""
     P = g["PLACE"]
+    if b["id"] in NOT_SITE:
+        return None
     for pid in _see(b, "place-"):
         if pid in P:
             return P[pid]
@@ -306,7 +311,7 @@ def battle_page(b, have):
         main += section(f'<div class="people">{"".join(g["plaque"](p) for p in people)}</div>', "The people", "Y bobl")
     RP = g["RP"]
     RP._titles()
-    more = [s for s in b["see"] if not s.startswith(("person-", "place-")) and s != f"battles.html#b-{b['id']}"]
+    more = [s for s in b["see"] if not s.startswith(("person-", "place-" if place else "person-")) and s != f"battles.html#b-{b['id']}"]
     chips = RP.link_chips(more, have)
     if chips:
         chips = _LINK.sub(lambda m: href(m.group(1)) if m.group(1) in SLUG else m.group(0), chips)
@@ -354,7 +359,7 @@ def for_place(pl):
     """The battles fought at or near a place (named in the battle's links, or within about 3 km)."""
     out = []
     for b in ROWS:
-        if f'place-{pl["id"]}.html' in b["see"]:
+        if b["id"] not in NOT_SITE and f'place-{pl["id"]}.html' in b["see"]:
             out.append(b)
         elif b["geo"]:
             lat, lon = b["geo"]
