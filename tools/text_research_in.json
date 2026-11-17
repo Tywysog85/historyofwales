@@ -1,6 +1,6 @@
 {
  "branch": "claude/project-thread-hvpjh7",
- "out": "_research/text/src6",
+ "out": "_research/text/src7",
  "wiki_chars": 100,
  "page_chars": 15000,
  "cy_chars": 100,
@@ -8,23 +8,7 @@
   {
    "key": "t-38th",
    "urls": [
-    "https://archive.org/download/hist38thwelshdivision/A%20History%20of%20the%2038th%20%28Welsh%29%20Division%20%5B1920%2C%20British%20Army%5D_djvu.txt",
-    "https://archive.org/advancedsearch.php?q=identifier%3Ahist38thwelshdivision&fl%5B%5D=identifier&output=json",
-    "https://archive.org/metadata/hist38thwelshdivision/files"
-   ],
-   "chars": 3000000
-  },
-  {
-   "key": "t-nicolas",
-   "urls": [
-    "https://archive.org/download/historyofbattleo00nico/historyofbattleo00nico_djvu.txt"
-   ],
-   "chars": 3000000
-  },
-  {
-   "key": "t-wyliehv2",
-   "urls": [
-    "https://archive.org/download/reignofhenryfift02wyliuoft/reignofhenryfift02wyliuoft_djvu.txt"
+    "https://archive.org/download/hist38thwelshdivision/Hist38thWelshDivision_djvu.txt"
    ],
    "chars": 3000000
   },
@@ -36,39 +20,26 @@
    "chars": 3000000
   },
   {
-   "key": "d-gam",
+   "key": "d-mortimer",
    "urls": [
-    "https://biography.wales/article/s-DAFY-GAM-1415"
+    "https://biography.wales/article/s-MORT-EDM-1376",
+    "https://biography.wales/search?query=Mortimer&lang%5B%5D=en"
    ],
    "chars": 15000
   },
   {
-   "key": "d-herbert",
+   "key": "d-dafyddgam-cy",
    "urls": [
-    "https://biography.wales/article/s-HERB-EDW-1583"
+    "https://bywgraffiadur.cymru/article/c-DAFY-GAM-1415"
    ],
    "chars": 15000
   },
   {
-   "key": "h-annales",
+   "key": "c-pilleth",
    "urls": [
-    "https://sourcebooks.fordham.edu/source/annalescambriae.asp"
+    "https://coflein.gov.uk/en/site/306352/"
    ],
-   "chars": 60000
-  },
-  {
-   "key": "h-bede3live",
-   "urls": [
-    "https://sourcebooks.fordham.edu/basis/bede-book3.asp"
-   ],
-   "chars": 3000
-  },
-  {
-   "key": "h-bede2live",
-   "urls": [
-    "https://sourcebooks.fordham.edu/basis/bede-book2.asp"
-   ],
-   "chars": 200000
+   "chars": 100
   }
  ]
 }
