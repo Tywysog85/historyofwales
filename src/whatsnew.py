@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The princes and the age of Glyndŵr, in full", "Y tywysogion ac oes Glyndŵr, yn llawn",
+     "All forty-four people of the age of the princes and the age of Glyndŵr now have three-minute pages, among them Gwenllian, Nest, Meilyr Brydydd, Madog ap Maredudd, Catrin Glyndŵr, Gwerful Mechain and Sir Hywel of the Axe. There is more on the places they knew: Ynys Enlli, Kidwelly, Cilgerran, Meifod, Strata Florida, Criccieth, Penmynydd and Dinas Brân.",
+     "Mae gan bob un o’r pedwar a deugain o bobl oes y tywysogion ac oes Glyndŵr dudalennau tri munud bellach, yn eu plith Gwenllian, Nest, Meilyr Brydydd, Madog ap Maredudd, Catrin Glyndŵr, Gwerful Mechain a Syr Hywel y Fwyall. Mae rhagor am y lleoedd a adwaenent: Ynys Enlli, Cydweli, Cilgerran, Meifod, Ystrad Fflur, Cricieth, Penmynydd a Dinas Brân.",
+     "person-gwenllian.html"),
     ("2026-11-17", "The Age of Kings, in full", "Oes y Brenhinoedd, yn llawn",
      "All fourteen people of the Age of Kings now have three-minute pages, from Elisedd of Powys and Cyngen, who raised his pillar, to Bleddyn ap Cynfyn and Iestyn ap Gwrgant. Read about the courts and churches they knew: Aberffraw, Dinefwr, Mathrafal, Valle Crucis, Dumbarton Rock and Saint Padarn’s church at Llanbadarn.",
      "Mae gan bob un o’r pedwar ar ddeg o bobl Oes y Brenhinoedd dudalennau tri munud bellach, o Elisedd o Bowys a Chyngen, a gododd ei biler, hyd at Fleddyn ap Cynfyn ac Iestyn ap Gwrgant. Darllenwch am y llysoedd a’r eglwysi a adwaenent: Aberffraw, Dinefwr, Mathrafal, Glyn y Groes, Craig Dumbarton ac eglwys Padarn yn Llanbadarn.",
