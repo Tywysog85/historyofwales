@@ -3,30 +3,9 @@
  "out": "_research/fulltext",
  "items": [
   {
-   "key": "myv-index",
+   "key": "myv-hocr",
    "raw": [
-    "https://archive.org/download/myvyrianarchaiol00joneuoft/myvyrianarchaiol00joneuoft_hocr_pageindex.json.gz",
-    "https://archive.org/download/myvyrianarchaiol00joneuoft/myvyrianarchaiol00joneuoft_page_numbers.json"
-   ]
-  },
-  {
-   "key": "rob-xml",
-   "raw": [
-    "https://archive.org/download/chronicleofkings00tysiuoft/chronicleofkings00tysiuoft_djvu.xml"
-   ]
-  },
-  {
-   "key": "laws-we",
-   "raw": [
-    "https://archive.org/download/welshmedievallaw00howeuoft/welshmedievallaw00howeuoft_djvu.txt",
-    "https://archive.org/download/welshmedievallaw00wale/welshmedievallaw00wale_djvu.txt"
-   ]
-  },
-  {
-   "key": "saints-rees",
-   "raw": [
-    "https://archive.org/download/livesofthecambro00reesuoft/livesofthecambro00reesuoft_djvu.txt",
-    "https://archive.org/download/liberlandavensi00reesgoog/liberlandavensi00reesgoog_djvu.txt"
+    "https://archive.org/download/myvyrianarchaiol00joneuoft/myvyrianarchaiol00joneuoft_hocr.html#bytes=41778728-50335168"
    ]
   }
  ]
