@@ -11,6 +11,7 @@ import ref_az as AZ
 import ref_faq as FAQ
 import ref_towns as TWN
 import ref_battles as BT
+import battlepages as BP  # each battle's own page
 import ref_docs as DC
 import ref_topics as TP
 import ref_maps as MP
@@ -397,7 +398,7 @@ def battles_map(rows):
         if not b["geo"]:
             continue
         x, y = wales_xy(*b["geo"])
-        dots += (f'<a href="#b-{b["id"]}" class="bt-dot bt-{b["win"]}" data-vs="{" ".join(b["vs"])}" aria-label="{e(b["en"])}, {e(b["dEn"])}"><g transform="translate({x:.1f} {y:.1f})"><circle class="h" r="14"/>'
+        dots += (f'<a href="{BP.href(b["id"])}" class="bt-dot bt-{b["win"]}" data-vs="{" ".join(b["vs"])}" aria-label="{e(b["en"])}, {e(b["dEn"])}"><g transform="translate({x:.1f} {y:.1f})"><circle class="h" r="14"/>'
                  f'<path class="d" d="M-6 -6L6 6M6 -6L-6 6"/></g><title>{e(b["en"])} · {e(b["dEn"])}</title></a>')
     return (f'<svg class="tw-map bt-map" viewBox="-20 -20 640 711" role="group" aria-label="Map of the battles of Wales">'
             f'<path class="land" d="{g["geo"]["outline"]}"/>{dots}</svg>')
@@ -413,7 +414,7 @@ def battles_page(have):
         vs = ", ".join(f'<span>{bi(*BT.AGAINST[v])}</span>' for v in b["vs"])  # a real comma, not a CSS ::before dot, so it is read aloud and copied
         cards += (f'<article class="bt-card bt-{b["win"]}" id="b-{b["id"]}" data-ref-item data-vs="{" ".join(b["vs"])}" style="--c:{g["COL"][b["era"]]}">'
                   f'{g["see_pic"](b["see"], "castle")}<p class="bt-date">{bi(b["dEn"], b["dCy"])} · <span class="bt-k">{bi(*WIN[b["win"]])}</span>{where}{g["new_tag"]("battle", b["id"])}</p>'
-                  f'<h3>{bi(b["en"], b["cy"])}</h3><p class="bt-vs"><b>{bi("Against", "Yn erbyn")}:</b> {vs}</p><p class="bt-side">{bi(b["sEn"], b["sCy"])}</p><p>{bi(b["tEn"], b["tCy"])}</p>{link_chips(b["see"], have)}</article>')
+                  f'<h3><a href="{BP.href(b["id"])}">{bi(b["en"], b["cy"])}</a></h3><p class="bt-vs"><b>{bi("Against", "Yn erbyn")}:</b> {vs}</p><p class="bt-side">{bi(b["sEn"], b["sCy"])}</p><p>{bi(b["tEn"], b["tCy"])}</p>{link_chips(b["see"], have)}</article>')
     legend = (f'<ul class="bt-legend"><li class="bt-w">{bi(*WIN["w"])}</li><li class="bt-l">{bi(*WIN["l"])}</li><li class="bt-o">{bi(*WIN["o"])}</li></ul>')
     n = len(rows)
     nw = sum(1 for b in rows if b["win"] == "w")
@@ -425,7 +426,7 @@ def battles_page(have):
                       f"{n} o frwydrau, cyrchoedd, gwarchaeau a gwrthryfeloedd, o’r Derwyddon ar y Fenai i Helmand: pwy a ymladdodd, yn erbyn pwy, beth ddigwyddodd, a ble. Lle mae cronicl yn enwi ardal yn unig, mae’r dyddiad yn dweud hynny.", art="sword")
             + g["section"](g["just_added"]("battle", rows, lambda b: f'#b-{b["id"]}', lambda b: ((b["en"], b["cy"]) if b["dEn"] in b["en"] else (f'{b["en"]} ({b["dEn"]})', f'{b["cy"]} ({b["dCy"]})')))
                            + f'<div class="tw-top"><div class="tw-mapbox">{battles_map(rows)}{legend}</div><div>'
-                           f'<p>{bi(f"The Normans took England in five years; Wales held out for 216. Here is every battle the chronicles let us name, against Rome, the Saxons, the Vikings, the Normans, the kings of England and more, {nw} of them Welsh victories. Pick who a battle was against below, or tap a cross on the map.", f"Cymerodd y Normaniaid Loegr mewn pum mlynedd; daliodd Cymru allan am 216. Dyma bob brwydr y mae’r croniclau’n gadael i ni ei henwi, yn erbyn Rhufain, y Saeson, y Llychlynwyr, y Normaniaid, brenhinoedd Lloegr a mwy, {nw} ohonynt yn fuddugoliaethau Cymreig. Dewiswch yn erbyn pwy y bu brwydr isod, neu tapiwch groes ar y map.")}</p>'
+                           f'<p>{bi(f"The Normans took England in five years; Wales held out for 216. Here is every battle the chronicles let us name, against Rome, the Saxons, the Vikings, the Normans, the kings of England and more, {nw} of them Welsh victories. Every battle has a page of its own: tap its name, or its cross on the map. Pick who a battle was against below.", f"Cymerodd y Normaniaid Loegr mewn pum mlynedd; daliodd Cymru allan am 216. Dyma bob brwydr y mae’r croniclau’n gadael i ni ei henwi, yn erbyn Rhufain, y Saeson, y Llychlynwyr, y Normaniaid, brenhinoedd Lloegr a mwy, {nw} ohonynt yn fuddugoliaethau Cymreig. Mae gan bob brwydr ei thudalen ei hun: tapiwch ei henw, neu ei chroes ar y map. Dewiswch yn erbyn pwy y bu brwydr isod.")}</p>'
                            f'<input class="ref-filter" type="search" data-ref-filter placeholder="Find a battle, a leader or a year…‖Chwilio am frwydr, arweinydd neu flwyddyn…" aria-label="Filter the battles‖Hidlo’r brwydrau" autocomplete="off">'
                            f'<p style="margin-top:1rem"><a class="btn" href="castles.html">{bi("The castles map", "Map y cestyll")} →</a> <a class="btn" href="story-longbow.html">{bi("The Welsh longbow", "Y bwa hir Cymreig")} →</a></p></div></div>'
                            f'<h2 class="bt-h">{bi("Who the battles were against", "Yn erbyn pwy y bu’r brwydrau")}</h2><nav class="bt-chips" aria-label="Who the battles were against‖Yn erbyn pwy">{chips}</nav>'
@@ -889,7 +890,7 @@ def search_items():
     items += [dict(k="town", t=r["cy"], c=r["cy"], u=f"towns.html#{r['id']}", y=[r["en"] if r["en"] != r["cy"] else r["la"], r["laCy"]], b=[r["mEn"].capitalize() + ". " + r["hEn"], r["mCy"].capitalize() + ". " + r["hCy"]], e="saints", a=r["en"]) for r in town_rows() if not __import__("townpages").has_page(r["id"])]
     items.append(dict(k="page", t="Towns and villages: what Welsh place names mean", c="Trefi a phentrefi: ystyr enwau lleoedd", u="towns.html", y=["Place names", "Enwau lleoedd"],
                       b=["What Welsh place names mean, with a decoder for any name: aber, llan, caer, pen, tre and more.", "Ystyr enwau lleoedd Cymru, gyda datgodiwr i unrhyw enw: aber, llan, caer, pen, tre a rhagor."], e="saints"))
-    items += [dict(k="battle", t=b["en"], c=b["cy"], u=f"battles.html#b-{b['id']}", y=[b["dEn"], b["dCy"]], b=[b["sEn"] + ". " + b["tEn"], b["sCy"] + ". " + b["tCy"]], e=b["era"]) for b in BT.BATTLES]
+    items += [dict(k="battle", t=b["en"], c=b["cy"], u=BP.href(b["id"]), y=[b["dEn"], b["dCy"]], b=[b["sEn"] + ". " + b["tEn"], b["sCy"] + ". " + b["tCy"]], e=b["era"]) for b in BT.BATTLES]
     items.append(dict(k="page", t="Battles of Wales", c="Brwydrau Cymru", u="battles.html", y=["Map", "Map"], b=["Every battle of Welsh history on a map, from Catraeth to Mametz Wood.", "Pob brwydr yn hanes Cymru ar fap, o Gatraeth i Goed Mametz."], e="medieval"))
     items += [dict(k="doc", t=d["en"], c=d["cy"], u=f"documents.html#doc-{d['id']}", y=[d["dEn"], d["dCy"]], b=[d["aEn"] + " " + d["wEn"], d["aCy"] + " " + d["wCy"]], e=d["era"]) for d in DC.DOCS]
     items.append(dict(k="page", t="Key documents of Welsh history", c="Dogfennau allweddol hanes Cymru", u="documents.html", y=["Reference", "Cyfeirlyfr"], b=["The treaties, letters and laws that shaped Wales, in their own words.", "Y cytundebau, y llythyrau a’r deddfau a luniodd Gymru, yn eu geiriau eu hunain."], e="tudor"))

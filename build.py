@@ -1334,6 +1334,7 @@ def person_page(p):
             + story_feature("people", slug)
             + person_places(slug)
             + (section(f'<ol class="era-events">{"".join(event_li(ev) for ev in related)}</ol>', "On the timeline", "Ar y llinell amser") if related else "")
+            + BP.section_for(BP.for_person(slug), "Battles", "Brwydrau")  # src/battlepages.py
             + set_block(f"person:{slug}")
             + (same_time_section(p) or section(f'<div class="people">{"".join(plaque(x) for x in same)}</div>', "Also in this age", "Hefyd yn yr oes hon"))
             + section(f'<div class="pager">{pager}</div>'))
@@ -1440,6 +1441,7 @@ def place_page(pl):
             + (section(TN.place_block(pid), "Then and now", "Ddoe a heddiw") if pid in TN.BY_PLACE else "")
             + story_feature("places", pid)
             + (section(f'<ol class="era-events">{"".join(event_li(ev) for ev in related)}</ol>', "What happened here", "Beth ddigwyddodd yma") if related else "")
+            + BP.section_for(BP.for_place(pl), "Battles fought here", "Brwydrau a ymladdwyd yma")  # src/battlepages.py
             + set_block(f"place:{pid}")
             + section(f'<div class="era-places">{"".join(place_tile(x) for x in near)}</div>', "Historic places nearby", "Lleoedd hanesyddol gerllaw")
             + section(TOWNP.around(pl["lat"], pl["lon"], pl, f"map.html#lle-{pid}"), "Around here", "O amgylch y lle"))
@@ -1815,7 +1817,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "wilson-blackett", "unconquered"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "leys", "topic-faith"]),
-    ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "documents", "topic-war", "nest", "rhys"]),
+    ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "texts", "text-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
@@ -5622,6 +5624,10 @@ TOWNP.setup(globals())
 style += TOWNP.CSS
 EP.setup(globals())
 style += EP.CSS
+import battlepages as BP  # noqa: E402  (a page for every battle: battle-<slug>.html, src/battlepages.py, src/battle_long_*.py)
+BP.setup(globals())
+BP.register_pictures()
+style += BP.CSS
 import poembox as PB  # noqa: E402  (poems and cynghanedd shown line by line: src/poembox.py, the Dafydd ap Gwilym page)
 style += PB.CSS
 TPK.setup(globals())
@@ -5734,6 +5740,8 @@ def main():
     pages.update(EP.pages())  # a page for every event on the timeline (src/eventpages.py)
     pages.update(TOWNP.pages(pages.keys()))  # a history page for every town and village (src/townpages.py)
     pages.update(RP.pages(pages.keys()))  # the reference pages: look-it-up desk, A–Z and the rest (src/refpages.py)
+    pages.update(BP.pages(pages.keys()))  # a page for every battle (src/battlepages.py)
+    pages = {name: BP.relink(name, text) for name, text in pages.items()}  # links to a battle's card on the list open its own page
     if RP.MISSING:
         print("Reference pages: links left out because the page does not exist:", ", ".join(sorted(RP.MISSING)))
     # the words of every page that can be read aloud, for tools/make_listen.py (src/listen.py)

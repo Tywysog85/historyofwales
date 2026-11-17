@@ -38,6 +38,7 @@ SECTIONS = {
     "saints": ("saints", "seintiau", "saints"),
     "court": ("courts", "llysoedd", "courts"),
     "text": ("texts", "testunau", "texts"),
+    "battle": ("battles", "brwydrau", None),   # the list stays at /en/battles (battles.html); each battle at /en/battles/<slug>
 }
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top
