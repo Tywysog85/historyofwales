@@ -1,7 +1,7 @@
 {
  "branch": "claude/project-thread-l9s1wz",
- "out": "_research/silver",
- "per_search": 25,
- "categories": ["Aberystwyth Mint", "Cwmystwyth Mines", "Dyfi Furnace", "Silver Mountain Experience", "Copa Hill"],
- "searches": ["Aberystwyth half crown", "Aberystwyth mint Charles I", "Charles I halfcrown Aberystwyth", "Charles I shilling Aberystwyth", "Cwmystwyth lead mine", "Copa Hill Cwmystwyth", "Dyfi Furnace", "Llywernog mine", "Thomas Bushell", "Frongoch lead mine", "Banc Tynddol", "Esgair Mwyn", "Cwmsymlog", "Hugh Myddelton", "Lewis Morris Llewelyn Ddu", "Aberystwyth Castle ruins", "lead mine waterwheel Ceredigion", "Van mine Llanidloes"]
+ "out": "_research/silver2",
+ "per_search": 30,
+ "categories": ["Coins of the Aberystwyth Mint", "Halfcrowns of Charles I of England", "Coins of Charles I of England from Classical Numismatic Group", "Aberystwyth Castle"],
+ "searches": ["Aberystwyth halfcrown CNG", "Charles I halfcrown Aberystwyth mint CNG", "Aberystwyth mint half crown book", "Charles I AR halfcrown Aberystwyth", "halfcrown Aberystwyth 1638", "Aberystwyth Castle"]
 }
