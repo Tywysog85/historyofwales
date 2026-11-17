@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Physicians of Myddfai in full, Welsh and English", "Meddygon Myddfai yn llawn, Cymraeg a Saesneg",
+     "The third book in the library of the old books in full: every cure of Rhiwallon of Myddfai and his sons, physicians to Rhys Gryg, the Welsh of the Red Book of Hergest and of the later book of their descendants beside John Pughe’s English of 1861, with the legend of the Lady of Llyn y Fan.",
+     "Y trydydd llyfr yn llyfrgell yr hen lyfrau yn llawn: pob meddyginiaeth gan Riwallon o Fyddfai a’i feibion, meddygon Rhys Gryg, Cymraeg Llyfr Coch Hergest a llyfr diweddarach eu disgynyddion wrth ochr Saesneg John Pughe o 1861, gyda chwedl Morwyn Llyn y Fan.",
+     "library-meddygon-myddfai.html"),
     ("2026-11-17", "Meilyr Brydydd and Gwalchmai, every poem in full", "Meilyr Brydydd a Gwalchmai, pob cerdd yn llawn",
      "Every poem of the first two Poets of the Princes is now on the site, each printed whole in the Welsh of the Myvyrian Archaiology with a long guide to who it was for and what it says: Meilyr’s song before the battle of Mynydd Carn, and Gwalchmai’s songs to Owain Gwynedd and his sons, to Madog ap Maredudd of Powys, his dream, and his awdl to Efa.",
      "Mae pob cerdd gan ddau gyntaf Beirdd y Tywysogion ar y wefan bellach, pob un yn gyfan yng Nghymraeg y Myvyrian Archaiology gydag arweiniad hir i bwy y canwyd hi a beth mae’n ei ddweud: awdl Meilyr cyn brwydr Mynydd Carn, a chaneuon Gwalchmai i Owain Gwynedd a’i feibion, i Fadog ap Maredudd o Bowys, ei freuddwyd, a’i awdl i Efa.",
