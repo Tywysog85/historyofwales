@@ -1,0 +1,22 @@
+=== SOURCE: https://newspapers.library.wales/view/3795761/3795764/12 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.cwmammanhistory.co.uk/Amman_Valley_History/Homepage.html FAILED <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>
+
+=== SOURCE: https://www.carmarthenshire.gov.uk/English/council/Facts%20and%20Stats/CensusProfiles2001/Electoral%20Ward%20Profiles/Documents/GARNANT%20WARD.pdf FAILED <urlopen error [Errno 104] Connection reset by peer>
+
+=== SOURCE: https://www.cwmammanhistory.co.uk/Amman_Valley_History/pages/Coal_Mining_at_Cwmamman.html FAILED <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>
+
+=== SOURCE: https://www.ysgol-y-bedol.org.uk/SiteCollectionDocuments/Prospectus FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.cwmammanhistory.co.uk/Amman_Valley_History/pages/Parc_Golwg_yr_Aman.html FAILED <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>
+
+=== SOURCE: https://www.ukcensusdata.com/garnant-w05000473#sthash.uv538hDB.dpbs FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20130510052731/http://www.ysgol-y-bedol.org.uk/SiteCollectionDocuments/Prospectus FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20120409232944/http://www.scarlets.co.uk/eng/rugby/clubdirectory.php FAILED skipped: web.archive.org keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.scarlets.co.uk/eng/rugby/clubdirectory.php
+https://web.archive.org/web/20111112015243/http://www.carmarthenshire.gov.uk/English/council/Facts%20and%20Stats/CensusProfiles2001/Electoral%20Ward%20Profiles/Documents/GARNANT%20WARD.pdf
+https://streetmap.co.uk/grid/268700_213000_120
