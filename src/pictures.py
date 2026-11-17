@@ -763,6 +763,16 @@ PAGE["story-copperopolis.html"] = "c:" + _CPOP.TOP + "@50% 50%"
 import longhouse as _LHP
 EXTRA[_LHP.TOP] = _LHP.TOP_CREDIT
 PAGE["story-welsh-longhouse.html"] = "c:" + _LHP.TOP + "@50% 55%"
+# The medieval hall-houses (src/hallhouse.py): Llwyn Celyn; the cottages (src/cottages.py): Nant Wallter
+import hallhouse as _HHP
+import cottages as _COTP
+EXTRA[_HHP.TOP] = _HHP.TOP_CREDIT
+PAGE["story-hall-houses.html"] = "c:" + _HHP.TOP + "@50% 45%"
+EXTRA[_COTP.TOP] = _COTP.TOP_CREDIT
+PAGE["story-cottages.html"] = "c:" + _COTP.TOP + "@50% 50%"
+_TRET_HALL = _HHP.FIGS["tret-hall"]
+EXTRA[_TRET_HALL[0]] = _TRET_HALL[1:6]
+PAGE["topic-buildings.html"] = "c:" + _TRET_HALL[0]
 
 # ---------- pages that took their age's picture until 17 November 2026 (Ifan: "every page an appropriate picture") ----------
 # The ready-made days out (src/visitplan.py): each shows the place its area is pictured by; the planner a castle day out.

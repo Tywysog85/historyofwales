@@ -8,6 +8,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "Halls of the uchelwyr", "Neuaddau’r uchelwyr",
+     "The great medieval halls of the Welsh gentry: Llwyn Celyn, dated by its tree rings to 1420, Bryndraenog, ‘a proud maiden of lime and timber’, and Sir Roger Vaughan’s Tretower Court, where the poets came to feast.",
+     "Neuaddau mawr canoloesol uchelwyr Cymru: Llwyn Celyn, a ddyddiwyd drwy gylchoedd ei goed i 1420, Bryndraenog, ‘morwyn falch o galch a gwŷdd’, a Llys Tretŵr Syr Roger Vaughan, lle deuai’r beirdd i wledda.",
+     "story-hall-houses.html"),
+    ("2026-11-17", "Cottages of Wales and the tŷ unnos", "Bythynnod Cymru a’r tŷ unnos",
+     "The homes of the quarrymen and farmhands of Wales: Llainfadyn of 1762, the clom walls of Nant Wallter, Penrhos, Pembrokeshire’s last tŷ unnos, and Tŷ Hyll, with a new guide to all the houses and buildings on the site.",
+     "Cartrefi chwarelwyr a gweision fferm Cymru: Llainfadyn o 1762, waliau clom Nant Wallter, Penrhos, tŷ unnos olaf Sir Benfro, a Thŷ Hyll, gyda chanllaw newydd i’r holl dai ac adeiladau ar y wefan.",
+     "story-cottages.html"),
     ("2026-11-17", "The History of Gruffudd ap Cynan in full", "Hanes Gruffudd ap Cynan yn llawn",
      "The fourth book in the library of the old books in full: the life of Gruffudd ap Cynan, King of Gwynedd, the only life of a Welsh king written in the Middle Ages, the Welsh of Peniarth MS 17 beside Arthur Jones’s English of 1910.",
      "Y pedwerydd llyfr yn llyfrgell yr hen lyfrau yn llawn: buchedd Gruffudd ap Cynan, brenin Gwynedd, yr unig fuchedd brenin o Gymro a ysgrifennwyd yn yr Oesoedd Canol, Cymraeg Llawysgrif Peniarth 17 wrth ochr Saesneg Arthur Jones o 1910.",
