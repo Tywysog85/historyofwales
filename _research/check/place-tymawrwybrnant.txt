@@ -1,0 +1,54 @@
+=== SOURCE: https://coflein.gov.uk/en/site/16966 FAILED HTTP Error 502: Bad Gateway
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3578
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+3578
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+13/10/1966
+Date of Amendment
+Name of Property
+Ty Mawr
+Address
+Location
+Unitary Authority
+Conwy
+Community
+Bro Machno
+Town
+Locality
+Wybrnant
+Easting
+277001
+Northing
+352408
+Street Side
+Location
+At head of Wybrnant Valley approx 2.5 km NW of Penmachno. Best reached via signposted minor road branching N off Penmachno-Glasgwm road approx 700m W of Penmachno village centre.
+Description
+Broad Class
+Domestic
+Period
+History
+Farmhouse rebuilt in late C16/early C17 incorporating parts of earlier house on site, traditionally held to be birthplace of Bishop William Morgan (1545-1604) translator of first complete Welsh Bible (1588). Restoration by Lord Penrhyn for tercentenary of translation 1888. Restoration by National Trust 1987-88 to mark quatercentenary of translation.
+Exterior
+Two-storey house in flat stone slabs with massive foundations. Random slate roof in graded courses (dating from 1987-88 restoration). End chimneys in stone, capped by slabs and discharging to sides. Massive square S chimney (heightened in smaller masonry blocks); less massive N chimney with pronounced lean to S has chimney breast corbelled out c1.8 metres above ground level. Upper floor has 2 almost square windows and smaller window to L. Slate plaque between floors recording history of house dates from 1980's restorations. Entrance doorway (restored to this position 1980's) has stone lintel and jambs. To L one rectangular window and one small square window; to R small square window. At rear, upper floor has two horizontally-proportioned windows, that to R deeper. On ground floor, square-headed door, and to R, small vertically-proportioned window.
+Interior
+Interior arrangements restored 1987-88. Stone flagged floor. Entrance passage with (modern) post-and panel partitions, 2 rooms to R, oak partition (modern) between. To L of passage, hall with chamfered ceiling beams. Large fireplace in end (S) wall, heavy chimney lintel with mortices (indicating former loft). South wall has base of former cruck. Wooden stair (modern) leads to first floor partitioned into 2 rooms (modern). Chamber over hall has 2 deep cupboards flanking chimney. Book room with fireplace. Roof of 3 collar-beam trusses with purlins and 2 tiers of purlins (formerly trenched).
+Reason for designation
+Graded II* for historical associations.
+Sources
+Royal Commission on Ancient & Historical Monuments in Wales, Survey and Inventory, Caernarvonshire, Vol I: East, 1956, pp173-4;,
+National Trust Guidebook to Ty Mawr, 1988, pp43-47;,
+Information from National Trust Vernacular Buildings Survey.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
