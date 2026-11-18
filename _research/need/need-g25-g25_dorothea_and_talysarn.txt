@@ -1,0 +1,193 @@
+=== SOURCE: https://coflein.gov.uk/en/site/40539
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/40539)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Dorothea Quarry (General)
+Details
+Images
+Related Sites
+Related Archives
+Title Dorothea Quarry (General)
+NPRN 40539
+Map Reference SH45SE
+Grid Reference SH4990053170
+Unitary (Local) Authority Gwynedd
+Old County Caernarfonshire
+Type Of Site QUARRY
+Period 19th Century
+Loading Map
+Description Dorothea Quarry is one of the iconic slate quarries of north-west Wales. Opened in 1829 it was originally comprised of a number of smaller quarries that eventually came together to form the giant excavation that is visible today. Its developement can be traced in the series of Ordnance Survey maps that cover the period, including the County Series sheets Caernarvon. XXI.9 from 1889, 1900 and 1916. The quarry ceased operating in 1970.
+There are a large number of surviving buildings on the site including the engine house and restored beam engine (NPRNs 26409 and 33672) and the dressing sheds (NPRN 40541). The Dorothea engine was one of the last to be installed and is the youngest survivor in Britain.
+Sources:
+Lindsay (1974) 'History of the North Wales Slate Industry' p.318-9
+Rees (1975) 'Industrial Archaeology of Wales' p.162, p.166-8.
+David Gwyn & Merfyn Williams (1996) `A Guide to the Industrial Archaeology of North West Wales?. Association for Industrial Archaeology
+J.Wiles, RCAHMW, 17 June 2004 (edited 3 November 2011).
+2.
+An incomparably rich industrial-archaeological environment which preserves the most important characteristics of the Nantlle pit quarries, Dorothea Slate Quarry is a landform enclosed by slate tipping which centres on the deep flooded quarry pit. The functional linkages between particular elements within its landform are particularly strong – between the source of the slates, the mills and processing areas, the tips of waste rock raised to higher levels to enable the tips to develop, the chain-incline bastions and powered inclined planes that made this possible, the individual slate-makers’ shelters on the southern tips of the quarry, and the Cornish beam engine which once pumped it out (NPRN 33672)
+This site is part of the Slate Landscape of Northwest Wales World Heritage Site, Component Part 3: Nantlle Valley Slate Quarry Landscape. Inscribed July 2020.
+Sources:
+Louise Barker & Dr David Gwyn, March 2018. Slate Landscapes of North-West Wales World Heritage Bid Statements of Significance. (Unpublished Report: Project 401b for Gwynedd Archaeological Trust)
+Tirwedd Llechi Gogledd Orllewin Cymru / The Slate Landscape of Northwest Wales. Nomination as a World heritage Site (Nomination Document, January 2020)
+Wales Slate World Heritage Site https://www.llechi.cymru/
+H. Genders Boyd, RCAHMW, January 2022
+Resources Download Type Source Description pdf RCAHMW Exhibitions Exhibition panel entitled Y Diwydiant Llechi, produced by RCAHMW for the National Eisteddfod 2005.
+
+=== SOURCE: https://coflein.gov.uk/en/site/26409
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/26409)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Dorothea Engine House
+Details
+Images
+Related Sites
+Related Archives
+Title Dorothea Engine House
+NPRN 26409
+Map Reference SH45SE
+Grid Reference SH4973053110
+Unitary (Local) Authority Gwynedd
+Old County Caernarfonshire
+Type Of Site ENGINE HOUSE
+Period Post Medieval
+Loading Map
+Description NAR SH45SE27
+Part of Dorothea quarry complex (Nprn40539): engine house housing beam drainage engine (Nprn33672), installed 1904, restored from the 1960's, depicted on 3rd ed. OS County series (Caernarvon XXI.9 1916).
+RCAHMW AP945127/52-5; 945128/56-61
+J.Wiles 17.06.04
+
+=== SOURCE: https://coflein.gov.uk/en/site/33672 FAILED The read operation timed out
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=22901
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+22901
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+10/12/1992
+Date of Amendment
+Name of Property
+Engine House, Boilerhouse, Bunker and remains of chimney to south
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Llanllyfni
+Town
+Locality
+Nantlle
+Easting
+249732
+Northing
+353122
+Street Side
+Location
+On a ridge of bastard rock which divides the main Dorothea Quarry from the South Dorothea Quarry; located by the side of the road access to the quarry.
+Description
+Broad Class
+Industrial
+Period
+History
+The Dorothea Quarry in the centre of the Nantlle vale was opened in 1829 by William Turner and John Morgan. From 1853 the quarry was owned by the Williams family until its closure in 1970. In 1904 (date on foundation stone) a Cornish beam engine was installed, replacing water power, to provide power for lifting wagons in and out of the open pits and to pump out the workings through a shaft about 140m deep. The engine, manufactured by Holman Bros. of Camborne (Cornwall) remained in regular use until 1952 and occasionally until 1956.
+Exterior
+Sawn squared slate blocks with gable-ended slate roof 3 storeys over basement. Rectangular plan, aligned roughly north-west to south-east. Small-paned sash windows with slate lintels and cills on each face. Entrance in south-east end wall under brick arch approached by sawn slab steps. Large ground-floor opening in north-west end wall, also with brick arch. Remains of clock high up between top-floor windows on north-east wall. Iron beam of engine supported high up on north-west wall and projecting through vertical timber boarding in gable; pair of doors flanking beam open out on to remains of wooded inspection balconies. At the north-west end the shaft head is surrounded by a wall of sawn slate blocks approximately 2m high and attached to the engine house; the shaft head is spanned by 2 steel joists. Against the south-west wall of the engine house are the remains of the boiler house, now roofless but with the principal timbers surviving; it houses the remains of 2 boilers. To the south is the square base of the remote chimney, constructed of sawn slate blocks, approximately 3m high; the former iron extension has been removed.
+Interior
+Access to interior not available at time of survey but noted as retaining its early C20 Cornish beam engine.
+Reason for designation
+Listed Grade II* as the only remaining example of an engine house with a Cornish beam engine remaining in situ within the area of the Gwynedd slate industry.
+Scheduled Ancient Monument (No.165).
+Sources
+J Lindsay, A History of the North Wales Slate Industry (1974), pp121, 160, 318-19;,
+A Carr, Dyffryn Nantlle: a Landscape of Neglect (1998), p8;,
+Gwynedd Archaeological Trust Report No.257 (1996).,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://biography.wales/article/s-JONE-JOH-1796
+TITLE: JONES, JOHN (1796 - 1857), Calvinistic Methodist minister, a celebrated and unusually forceful preacher | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-JONE-JOH-1796.html)
+JONES, JOHN (1796 - 1857), Calvinistic Methodist minister, a celebrated and unusually forceful preacher | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+JONES, JOHN (1796 - 1857), Calvinistic Methodist minister, a celebrated and unusually forceful preacher
+Name: John Jones
+Date of birth: 1796
+Date of death: 1857
+Spouse: Frances Jones (née Edwards)
+Child: Gwen Davies (née Jones)
+Child: David Lloyd Jones
+Parent: Elen Jones
+Parent: John Jones
+Gender: Male
+Occupation: Calvinistic Methodist minister, a celebrated and unusually forceful preacher
+Area of activity: Religion
+Author: Gwilym Arthur Edwards
+Born 1 March 1796 at Tan-y-castell, Dolwyddelan, Caernarfonshire, son of John and Elen Jones, and brother of David Jones of Treborth (1805 - 1868). He lost his father when he was 12 years of age. He worked, first of all, on the new main road between Capel Curig and lake Ogwen and then in a quarry at Trefriw. Under the influence of the Beddgelert revival (1819) he joined the congregation at Llangernyw and in 1821 he began to preach. He never had any formal schooling, but when he was at Trefriw he was to some extent taught by Evan Evans (Ieuan Glan Geirionydd). In 1822, at Bala, he was admitted to membership of the Merioneth Monthly Meeting. In 1823 he worked in the Tal-y-sarn and Llanllyfni quarry, and at the age of 27 married Fanny Edwards; in 1824 he left the quarry for his wife's shop. Before the end of his life, i.e. in 1850-2, he and others had bought the 'Dorothea' quarry in the Tal-y-sarn neighbourhood. In 1824 he was admitted a member of the North Wales C.M. Association, and in 1829 was ordained; thereafter, he was in the field for twenty-eight years, one of the most powerful preachers ever known in Wales. He is said to have introduced a new style of preaching - a style which laid emphasis on the practical rather than on the doctrinal side of religion. In the pulpit he radiated power - power of intellect, power in delivery, power of conviction and dedication. In spite of the fact that he had not had a day's schooling, he had acquired a great deal of knowledge; he was an excellent musician, and his melodious voice and handsome appearance were a great help to him in his ministry. He died 16 August 1857, and was buried at Llanllyfni, where his grave is marked by a monument.
+See also the article on his great-grandmother Angharad James .
+Author
+Reverend Gwilym Arthur Edwards , (1881 - 1963)
+Sources
+Owen Thomas, Cofiant y Parchedig John Jones, Talsarn: mewn cysylltiad a hanes duwinyddiaeth a phregethu Cymru (Wrexham 1874)
+Further Reading
+Thomas Jones, Pregethwr y bobl, neu, Fyfyrdodau a achlysurwyd gan farwolaeth y Parch. John Jones, Tal-y-sarn (Wyddgrug 1858)
+John Jones, Griffith Parry (ed.), Pregethau y diweddar Barch. John Jones, Tal-y-sarn: gyda rhagdraeth gan y golygydd (Dinbych 1869)
+Owen Thomas, Y pulpud Cymreig: allan o gofiant y Parch. John Jones, Talsarn (Wrexham 1889)
+Hugh Hughes, Cofiant John Jones, Talsarn (Pwllheli c.1860)
+Owain Llewelyn Owain, Owen Griffith Owen, Cofiant Mrs. Fanny Jones, gweddw y diweddar Barch. J. Jones, Talysarn (Machynlleth 1907)
+Owen Jones, Some of the great preachers of Wales (London 1885)
+Wikipedia Article: John Jones, Talysarn
+Images
+NLW: Parch. John Jones Talysarn
+Robinson & Thompson, John Jones of Talysarn
+Robinson & Thompson, John Jones of Talysarn
+Hugh J. Hughes, John Jones, Talysarn
+E. Williams, Parch. John Jones, Talysarn
+NLW: Fanny Jones
+Evan Williams, John Jones of Talysarn 1796-1857
+Additional Links
+Wikidata: Q6242001
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Edwards, G. A., (1959). JONES, JOHN (1796 - 1857), Calvinistic Methodist minister, a celebrated and unusually forceful preacher. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-JONE-JOH-1796
+Copy to Clipboard
+-->

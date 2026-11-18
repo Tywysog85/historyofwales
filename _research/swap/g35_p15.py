@@ -1,0 +1,21 @@
+F = "src/event_long_modern_a.py"
+R = [
+("At the National Eisteddfod of 1938 a national petition for the Welsh language was launched. It gathered more than 250,000 names, and 30 of the 36 members of parliament for Wales supported it.[[cite:ma-courts-wiki]]",
+ "In the years before the war a national petition was gathered, asking for the Welsh language to be placed on an equal footing with English in the courts of Wales. Signed by nearly 400,000 people of Wales, it was presented to Parliament in October 1941.[[cite:mx-petition-nlw,mx-courts-hansard,g14-hansard-courts-commons]]"),
+('"|| Launched | National Eisteddfod, 1938",', '"|| Gathered | From about 1937",'),
+('"|| Names | More than 250,000",', '"|| Names | Nearly 400,000",'),
+('"|| MPs in support | 30 of the 36 for Wales",', '"|| Presented | To Parliament, 15 October 1941",'),
+('"|| Led to | The Welsh Courts Act, 22 October 1942",', '"|| Led to | The Welsh Courts Act, 1942",'),
+("Four years later the Welsh Courts Act repealed the language clause of the Act of 1535.", "In 1942 the Welsh Courts Act repealed the language clause of the Act of 1535."),
+("would otherwise be at any disadvantage”.[[cite:wn-courts1942,ma-courts-wiki]]", "would otherwise be at any disadvantage”.[[cite:wn-courts1942,g14-act-courts1942]]"),
+("The Act also allowed oaths to be taken in Welsh.[[cite:ma-courts-wiki]]", "The Act also allowed oaths to be taken in Welsh.[[cite:g14-act-courts1942,mx-wcourts-hansard70]]"),
+("Yn Eisteddfod Genedlaethol 1938 lansiwyd deiseb genedlaethol dros y Gymraeg. Casglodd dros 250,000 o enwau, a chefnogodd 30 o’r 36 aelod seneddol dros Gymru hi.[[cite:ma-courts-wiki]]",
+ "Yn y blynyddoedd cyn y rhyfel casglwyd deiseb genedlaethol yn gofyn am roi’r Gymraeg ar yr un tir â’r Saesneg yn llysoedd Cymru. Fe’i llofnodwyd gan bron i 400,000 o bobl Cymru, a’i chyflwyno i’r Senedd ym mis Hydref 1941.[[cite:mx-petition-nlw,mx-courts-hansard,g14-hansard-courts-commons]]"),
+('"|| Lansiwyd | Yr Eisteddfod Genedlaethol, 1938",', '"|| Casglwyd | O tua 1937",'),
+('"|| Enwau | Dros 250,000",', '"|| Enwau | Bron i 400,000",'),
+('"|| Aelodau seneddol o’i phlaid | 30 o’r 36 dros Gymru",', '"|| Cyflwynwyd | I’r Senedd, 15 Hydref 1941",'),
+('"|| Arweiniodd at | Ddeddf Llysoedd Cymru, 22 Hydref 1942",', '"|| Arweiniodd at | Ddeddf Llysoedd Cymru, 1942",'),
+("Bedair blynedd yn ddiweddarach diddymodd Deddf Llysoedd Cymru gymal iaith Deddf 1535.", "Yn 1942 diddymodd Deddf Llysoedd Cymru gymal iaith Deddf 1535."),
+("a gredai y byddai fel arall dan anfantais.[[cite:wn-courts1942,ma-courts-wiki]]", "a gredai y byddai fel arall dan anfantais.[[cite:wn-courts1942,g14-act-courts1942]]"),
+("Caniataodd y Ddeddf hefyd i lwon gael eu tyngu yn Gymraeg.[[cite:ma-courts-wiki]]", "Caniataodd y Ddeddf hefyd i lwon gael eu tyngu yn Gymraeg.[[cite:g14-act-courts1942,mx-wcourts-hansard70]]"),
+]

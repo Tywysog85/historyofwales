@@ -1,0 +1,144 @@
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F15065 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/9cfd1468-7da0-4169-b4ac-47299684fef2 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://data.bibliotheken.nl/id/thes/p128939834
+TITLE: Jones, Owen (1741-1814) - KB-data - KB - KB, nationale bibliotheek
+(opened as https://data.bibliotheken.nl/KB/Production/browser?resource=http%3A%2F%2Fdata.bibliotheken.nl%2Fid%2Fthes%2Fp128939834)
+Jones, Owen (1741-1814)
+Jones, Owen (1741-1814)
+Person
+http://data.bibliotheken.nl/id/thes/p128939834
+Incoming statements Outgoing statements
+[ ...60b ]
+mainEntity
+Jones, Owen (1741-1814)
+Person
+http://data.bibliotheken.nl/id/thes/p128939834
+alternateName
+Myvyr
+Myvyr, Owain
+birthDate
+1741
+deathDate
+1814
+description
+The new companion to the literature of Wales, 1998: Jones, Owen (Owain Myfyr), 1741-1814.
+familyName
+Jones
+givenName
+Owen
+mainEntityOfPage
+[ ...60b ]
+name
+Owen Jones
+sameAs
+101044482
+Q7114529
+0000000385233390
+type
+Person
+label
+Jones, Owen (1741-1814)
+
+=== SOURCE: https://openlibrary.org/works/OL2503255A?mode=all
+TITLE: Owen Jones | Open Library
+(opened as https://openlibrary.org/authors/OL2503255A/Owen_Jones?mode=all)
+Last edited by Tom Morris
+May 23, 2021 | History
+Edit
+Owen Jones
+Welsh antiquarian
+Welsh antiquarian
+Born
+1741
+Died
+1814
+6 works
+Add another?
+Most Editions
+Preview
+See more about this book on Archive.org
+-->
+The Myvyrian Archaiology of Wales: Collected Out of Ancient Manuscripts
+by Owen Jones , William Owen Pughe , and Morganwg Iolo
+First published in 1801
+8 editions ,
+1 ebook
+Read
+Listen
+Nearby Libraries
+Preview
+The poetry of the Gogynfeirdd: from the Myvyrian archaiology of Wales
+by Owen Jones
+First published in 1909
+2 editions ,
+1 ebook
+Read
+Listen
+Nearby Libraries
+Preview
+The Myvyrian archaiology of Wales: collected out of ancient manuscripts.
+by Owen Jones
+First published in 1870
+2 editions ,
+2 ebooks
+Read
+Listen
+Nearby Libraries
+The poetry of the Gogynfeirdd from the Myvyrian archaiology of Wales
+by Owen Jones
+First published in 1909
+1 edition
+Learn More
+Barddoniaeth Dafydd ab Gwilym: o grynhoad Owen Jones (Owain Myfyr), William Owen (W. Owen Pughe), ac Edward Williams (Iolo Morganwg)
+by Dafydd ap Gwilym , Iolo Morganwg , Ellis, Robert called Cynddelw , W. Owen Pughe , and Owen Jones
+First published in 1873
+1 edition
+Learn More
+Preview
+The Myvyrian Archaiology of Wales: Collected Out of Ancient Manuscripts
+by Owen Jones , William Owen Pughe , and Morganwg Iolo
+First published in 1807
+1 edition ,
+1 ebook
+Read
+Listen
+Nearby Libraries
+Welsh antiquarian
+Born
+1741
+Died
+1814
+Subjects
+Collections
+History
+Music
+Music, Welsh
+Musical notation
+Sources
+Welsh Music
+Welsh literature
+Welsh poetry
+People
+Dafydd ap Gwilym (active 14th century)
+ID Numbers
+OLID: OL2503255A
+ISNI: 0000 0003 8523 3390
+VIAF: 101044482
+Wikidata: Q7114529
+Inventaire.io: wd:Q7114529
+Links outside Open Library
+No links yet. Add one ?
+Alternative names
+[Jones, Owen called Myvyr] 1741-1814
+[Jones, Owen called Myvyr] 1741-1814.
+Myvyr
+Owain Myfyr
+Download catalog record:
+RDF
+/
+JSON
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://snaccooperative.org/ark:/99166/w65z7gz1

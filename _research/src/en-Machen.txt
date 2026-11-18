@@ -1,0 +1,116 @@
+=== SOURCE: https://doi.org/10.1136%2Fjech.38.3.259 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.caerphilly.gov.uk/countryside/english/walking/machentrail.htm FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.ourwales.org.uk/ FAILED <urlopen error [Errno -3] Temporary failure in name resolution>
+
+=== SOURCE: https://welshjournals.llgc.org.uk/browse/viewpage/llgc-id:1277425/llgc-id:1281340/llgc-id:1281428/get650 FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'welshjournals.llgc.org.uk'. (_ssl.c:1081)>
+
+=== SOURCE: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1052363
+TITLE: Caerphilly and Speedwell collaborative heart disease studies. The Caerphilly and Speedwell Collaborative Group - PMC
+(opened as https://pmc.ncbi.nlm.nih.gov:443/articles/PMC1052363/)
+J Epidemiol Community Health
+. 1984 Sep;38(3):259–262. doi: 10.1136/jech.38.3.259
+Caerphilly and Speedwell collaborative heart disease studies. The Caerphilly and Speedwell Collaborative Group.
+Copyright and License information
+PMC Copyright notice
+PMCID: PMC1052363 PMID: 6332166
+Abstract
+The Caerphilly and Speedwell studies are based on representative samples of over 3000 subjects in South Wales and over 2000 in Bristol. They include cross sectional studies of risk factors for prevalent ischaemic heart disease (IHD) and of determinants of those risk factors. Prospective studies based on over 2000 men aged 45-59 in each area have been set up. In addition to the examination of lipid and thrombosis factors of possible relevance to IHD, the studies also focus on possible dietary, hormonal, and psychological risk factors, both as possible "risk factors" for IHD and also as possible "determinants" of risk factors.
+Full text
+PDF
+Selected References
+These references are in PubMed. This may not be the complete list of references from this article.
+Armstrong A., Duncan B., Oliver M. F., Julian D. G., Donald K. W., Fulton M., Lutz W., Morrison S. L. Natural history of acute coronary heart attacks. A community study. Br Heart J. 1972 Jan;34(1):67–80. doi: 10.1136/hrt.34.1.67. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+Bainton D., Burns-Cox C. J., Elwood P. C., Lewis B., Miller N. E., Morgan K., Sweetnam P. M. Prevalence of ischaemic heart disease and associations with serum lipoproteins in subjects aged 45 to 64 years. The Speedwell study. Br Heart J. 1982 May;47(5):483–489. doi: 10.1136/hrt.47.5.483. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+Baker I. A., Eastham R., Elwood P. C., Etherington M., O'Brien J. R., Sweetnam P. M. Haemostatic factors associated with ischaemic heart disease in men aged 45 to 64 years. The Speedwell study. Br Heart J. 1982 May;47(5):490–494. doi: 10.1136/hrt.47.5.490. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+Elwood P. C. British studies of aspirin and myocardial infarction. Am J Med. 1983 Jun 14;74(6A):50–54. doi: 10.1016/0002-9343(83)90528-4. [ DOI ] [ PubMed ] [ Google Scholar ]
+Fehily A. M., Burr M. L., Phillips K. M., Deadman N. M. The effect of fatty fish on plasma lipid and lipoprotein concentrations. Am J Clin Nutr. 1983 Sep;38(3):349–351. doi: 10.1093/ajcn/38.3.349. [ DOI ] [ PubMed ] [ Google Scholar ]
+Fehily A. M., Milbank J. E., Yarnell J. W., Hayes T. M., Kubiki A. J., Eastham R. D. Dietary determinants of lipoproteins, total cholesterol, viscosity, fibrinogen, and blood pressure. Am J Clin Nutr. 1982 Nov;36(5):890–896. doi: 10.1093/ajcn/36.5.890. [ DOI ] [ PubMed ] [ Google Scholar ]
+Haynes S. G., Levine S., Scotch N., Feinleib M., Kannel W. B. The relationship of psychosocial factors to coronary heart disease in the Framingham study. I. Methods and risk factors. Am J Epidemiol. 1978 May;107(5):362–383. doi: 10.1093/oxfordjournals.aje.a112556. [ DOI ] [ PubMed ] [ Google Scholar ]
+Kinlen L. J. Incidence and presentation of myocardial infarction in an English community. Br Heart J. 1973 Jun;35(6):616–622. doi: 10.1136/hrt.35.6.616. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+Lewis H. D., Jr, Davis J. W., Archibald D. G., Steinke W. E., Smitherman T. C., Doherty J. E., 3rd, Schnaper H. W., LeWinter M. M., Linares E., Pouget J. M. Protective effects of aspirin against acute myocardial infarction and death in men with unstable angina. Results of a Veterans Administration Cooperative Study. N Engl J Med. 1983 Aug 18;309(7):396–403. doi: 10.1056/NEJM198308183090703. [ DOI ] [ PubMed ] [ Google Scholar ]
+O'Brien J. R., Etherington M. D., Jamieson S., Lawford P., Lincoln S. V., Alkjaersig N. J. Blood changes in atherosclerosis and long after myocardial infarction and venous thrombosis. Thromb Diath Haemorrh. 1975 Nov 15;34(2):483–497. [ PubMed ] [ Google Scholar ]
+Pedoe H. T., Clayton D., Morris J. N., Brigden W., McDonald L. Coronary heart-attacks in East London. Lancet. 1975 Nov 1;2(7940):833–838. doi: 10.1016/s0140-6736(75)90233-0. [ DOI ] [ PubMed ] [ Google Scholar ]
+Reid D. D., Hamilton P. J., McCartney P., Rose G., Jarrett R. J., Keen H. Smoking and other risk factors for coronary heart-disease in British civil servants. Lancet. 1976 Nov 6;2(7993):979–984. doi: 10.1016/s0140-6736(76)90830-8. [ DOI ] [ PubMed ] [ Google Scholar ]
+Skidmore R., Woodcock J. P. Physiological interpretation of Doppler-shift waveforms--I. Theoretical considerations. Ultrasound Med Biol. 1980;6(1):7–10. doi: 10.1016/0301-5629(80)90057-5. [ DOI ] [ PubMed ] [ Google Scholar ]
+Yarnell J. W., Milbank J., Walker C. L., Fehily A. M., Hayes T. M. Determinants of high density lipoprotein and total cholesterol in women. J Epidemiol Community Health. 1982 Sep;36(3):167–171. doi: 10.1136/jech.36.3.167. [ DOI ] [ PMC free article ] [ PubMed ] [ Google Scholar ]
+
+=== SOURCE: https://streetmap.co.uk/grid/321500_189500_120
+TITLE: Streetmap.co.uk - Map of 321500,189500
+(opened as https://streetmap.co.uk/map?x=321500&y=189500&z=120&sv=321500,189500&st=4&mapp=map&searchp=ids)
+Streetmap.co.uk - Map of 321500,189500
+Skip to navigation
+-->
+-->
+Map key | Location is at 321500,189500 | Click here to convert coordinates. | Click here to toggle map adverts
+-->
+-->
+-->
+-->
+-->
+-->
+-->
+500m
+-->
+Search Tips | Route Finder -->
+-->
+-->
+Add a location
+|
+Advertise
+|
+Contact Us
+Book a Hotel
+|
+Disclaimer
+|
+Advertise on Streetmap
+|
+How to link to us
+|
+Consent Preferences
+Search location 321500,189500 is at 51.598850848134134,-3.1347490476539988
+© All Technology Copyright Streetmap EU Ltd 2026 | This data may not be reproduced in any form without permission.
+This site includes mapping data licenced from Open Street Map , Collins Bartholomew & © Crown copyright and database rights 2026 Ordnance Survey (100049162) .
+-->
+.
+-->
+
+=== SOURCE: https://cistercianway.wordpress.com/tag/mynydd-machen/
+TITLE: Mynydd Machen | Cistercian Way
+Our route over Mynydd Machen using the Raven Walk and the Machen Forge Trail didn’t really work – too many dodgy sections, plus it left out Bedwas Church. So we are back to thinking about a route from the Blackvein Road and over Twyn yr Oerfel to Bedwas but without so much road walking.
+From Twmbarlwm, walk down the Darren road and along the canal to the bridge over the Ebbw at ST 22581 91434 (this is as on https://cistercianway.wordpress.com/2014/08/05/as-the-raven-flies/ ). Cross the river, bear right with the road. The footpath to the left from ST 22369 91196 has been cleared but don’t take it. The modern road swings right and left but the old road is still there as a bridleway – bear left at ST 22309 91151, cross the road at ST 22286 91034 and continue on the bridleway. At ST 22206 90899 walk a few metres down the drive to a large house
+then bear left on a waymarked bridleway
+up into the trees.
+At ST 22071 90922 turn right on a stony forest road. There were lots of streams for Nell
+though we did wonder about this strange piece of industrial archaeology.
+Follow the road round the contour for about 1.8 km. At ST 20495 90928 turn sharp left and walk uphill.
+Don’t cross the stile at ST 20619 90899
+but bear right with the track and continue up hill. At ST 20457 90637 turn right on the metalled road. At ST 20232 90469 the road goes downhill to the right: take the track which bears to the left and follow it for just over 1.5 km.
+Wonderful views
+and you can just see fields of solar panels on the far ridge.
+At ST 18726 90687 the main track goes left then right. At ST 18569 90661 cross a cattle grid and continue across open mountain land.
+There are two Bronze Age burial mounds above to your left – Twyn yr Oerfel East and Twyn yr Oerfel West. You can take any of the tracks up to the left to explore them. Twyn yr Oerfel West
+has an unusual enclosed forecourt – for what the archaeologists call ‘possible ritual activity’.
+The main track bears round to the left at ST 18135 90728 and crosses towards the coal tip.
+Here we think we may have gone wrong – we should have gone further to the east and looked for the track heading downhill from ST 18079 90683 and past Ty Canol Farm. Instead, we took a very steep and stony track that skirted to the left of the coal tips above the old Bedwas Colliery. It worked, but it wasn’t what we planned. On the other hand … below Ty Canol it’s road walking, which is one thing we were trying to avoid and one reason why we diverted away from the mountain road past Pen-y-waun (this we think is the old Heol Bedwas – there was a farm called Pen-heol-bedwas near the top).
+To follow what we did today, from ST 17946 90654 you can go over the tip (shorter, steeper) or take the gentler path round to the left. When the paths rejoin at ST 17767 90353, go through the gate ahead of you
+and down a steep stony path. (Be careful – the stone can be very slippery in wet weather.) Ignore paths to the right leading over the coal tips and keep going downhill.
+The path is fainter but still there.
+From about ST 17913 89543 the track is surfaced. The site of the old Bedwas Navigation Colliery is to your left (more on this at https://en.wikipedia.org/wiki/Bedwas_Navigation_Colliery ).Turn left on the surfaced road which then bears round to the right and under a line of pylons. At ST 17827 89410 the track we were originally aiming for joins us to the left. We bore to the right
+and continued on that line
+just below the line of pylons. At ST 17637 89430 the track divides.
+Take the left fork. This becomes a metalled road through housing. Continue on the same line until you see the church below you to your left, through the trees.
+Past the church, turn left on Church Street: this gets you to the main churchyard gate. You can then continue down hill to the centre of Bedwas, cross the dual carriageway at the traffic lights, go over the old bridge ahead of you and pick up the route described in https://cistercianway.wordpress.com/2018/12/10/back-to-bedwas/ .
+So do we go with what we did today (it was a brilliant day’s walk) or try to find the lane past Ty-canol – or maybe look for the footpath that cuts across between the two? The road goes ever on …
+If we settle for the Raven Way from the Ebbw valley over Mynydd Machen, where does that leave us …
+From the Blackvein bridge, walk up the road to the right, ignoring the first waymarked footpath to the left – it’s impassable.
+You can take the bridleway to the left across the first bend – the beginning is over grown but it soon clears.
+Ignore paths off this, rejoin the road and continue up. After the road bends to the right, take the footpath to the left.
+This is a good path up through the woods – was it once a tramway? The stones have regular holes and look as though they might have been sleepers.
+Cross the forest road and continue up. Where the track divides, bear up to the right towards the forest edge, over a stile and turn left along the forest edge.
+Here it gets difficult 
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://pubmed.ncbi.nlm.nih.gov/6332166

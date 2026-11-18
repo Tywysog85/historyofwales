@@ -1,0 +1,14 @@
+E=[
+(" Holding the gathering there, rather than at Dinefwr, the old seat of the rulers of Deheubarth, was itself a statement, and minstrels and bards were invited from as far as Ireland and France.[[cite:g07-bbc-1176]]",
+ " While he was building a castle in the new style at Dinefwr, the ancient capital, it was in his new fortress at Cardigan that he held the renowned eisteddfod of 1176.[[cite:pm-rhys-dwb]]"),
+(" Roedd cynnal y cynulliad yno, yn hytrach nag yn Ninefwr, hen sedd rheolwyr Deheubarth, yn ddatganiad ynddo’i hun, a gwahoddwyd cerddorion a beirdd o mor bell ag Iwerddon a Ffrainc.[[cite:g07-bbc-1176]]",
+ " Tra oedd yn codi castell yn y dull newydd yn Ninefwr, yr hen brifddinas, yn ei gaer newydd yn Aberteifi y cynhaliodd eisteddfod enwog 1176.[[cite:pm-rhys-dwb]]"),
+("    \"## Where the idea came from\",\n    \"Gatherings of poets and musicians were common in France, and the writer Phil Carradice thought Rhys’s festival probably owed something to Norman ways. The word eisteddfod was not used for it, and came into common use only in the fifteenth century.[[cite:g07-bbc-1176]] Yet the furniture historian Richard Bebb found that, while poets met in assemblies across medieval Europe, the giving of a chair was unique to Wales.[[cite:g07-bbc-chair]]\",",
+ "    \"## A custom of Wales\",\n    \"The word eisteddfod comes from eistedd, ‘to sit’, and bod, ‘to be’. The furniture historian Richard Bebb found that, while poets met in assemblies across medieval Europe, the giving of a chair was unique to Wales.[[cite:g07-bbc-chair]]\","),
+("    \"## O ble daeth y syniad\",\n    \"Roedd cynulliadau o feirdd a cherddorion yn gyffredin yn Ffrainc, a thybiai’r awdur Phil Carradice fod gŵyl Rhys yn ôl pob tebyg yn ddyledus i ryw raddau i arferion y Normaniaid. Ni ddefnyddiwyd y gair eisteddfod amdani, a daeth i ddefnydd cyffredin yn y bymthegfed ganrif yn unig.[[cite:g07-bbc-1176]] Eto canfu’r hanesydd dodrefn Richard Bebb, er bod beirdd yn ymgynnull ar draws Ewrop yn yr Oesoedd Canol, mai yng Nghymru yn unig y rhoddid cadair.[[cite:g07-bbc-chair]]\",",
+ "    \"## Arfer Gymreig\",\n    \"Daw’r gair eisteddfod o eistedd a bod. Canfu’r hanesydd dodrefn Richard Bebb, er bod beirdd yn ymgynnull ar draws Ewrop yn yr Oesoedd Canol, mai yng Nghymru yn unig y rhoddid cadair.[[cite:g07-bbc-chair]]\","),
+("It was Rhys who had held the first eisteddfod on record, at Cardigan Castle at Christmas 1176.[[cite:g07-bbc-1176]]",
+ "It was Rhys who had held the first eisteddfod, at Cardigan Castle in 1176.[[cite:g02-cardigancastle-history,g02-brut-cardigan]]"),
+("Rhys oedd wedi cynnal yr eisteddfod gyntaf a gofnodwyd, yng Nghastell Aberteifi adeg Nadolig 1176.[[cite:g07-bbc-1176]]",
+ "Rhys oedd wedi cynnal yr eisteddfod gyntaf, yng Nghastell Aberteifi yn 1176.[[cite:g02-cardigancastle-history,g02-brut-cardigan]]"),
+]

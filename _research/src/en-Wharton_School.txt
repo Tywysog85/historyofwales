@@ -1,0 +1,102 @@
+=== SOURCE: https://doi.org/10.1108%2F09555340710830091 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.wharton.upenn.edu/mbaexecutive/admissions/choosing/compare.cfm FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.wharton.upenn.edu/mbaresource/courseindex/index.cfm FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.wharton.upenn.edu/huntsmanhall/timeline/1881.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.wharton.upenn.edu/innovationHistory/leaders.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.archives.upenn.edu/histy/features/schools/wharton.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.wharton.upenn.edu/about/past-leaders.cfm
+TITLE: About Wharton - The Wharton School
+(opened as https://www.wharton.upenn.edu/about-wharton/)
+About Wharton
+The World’s First Business School
+For more than 145 years, Wharton has been the place where visionaries, inventors, and trailblazers get their start.
+In 1881, American entrepreneur and industrialist Joseph Wharton established the world’s first collegiate school of business at the University of Pennsylvania — a radical idea that revolutionized both business practice and higher education.
+Since then, the Wharton School has continued innovating to meet mounting global demand for new ideas, deeper insights, and transformative leadership. We blaze trails, from the nation’s first collegiate center for entrepreneurship in 1973 t o our latest research centers addressing emerging challenges and opportunities across business and society.
+About the Dean
+Senior Leadership
+Wharton History
+0
+K+
+Executives in Programs
+0
+Undergraduate and Graduate Students
+0
+Alumni Clubs Around the World
+Take a Virtual Tour
+Explore Our Campus
+Our strategic plan guiding us towards greater influence, innovation, and engagement.
+Learn More
+Our strategic plan guiding us towards greater influence, innovation, and engagement.
+Learn More
+
+=== SOURCE: https://www.wharton.upenn.edu/huntsmanhall/timeline/1940.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.archives.upenn.edu/faids/upb/upb5/upb5_9ir.html FAILED HTTP Error 404: Not Found
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://doi.org/10.1016%2Fj.emj.2014.03.006
+https://www.wharton.upenn.edu/innovationHistory/boom.html
+https://statistics.mbacareers.wharton.upenn.edu/full-time/
+https://www.wharton.upenn.edu/125anniversaryissue/alderson.html
+https://www.wharton.upenn.edu/125anniversaryissue/green.html
+https://www.wharton.upenn.edu/125anniversaryissue/huebner.html
+https://www.wharton.upenn.edu/125anniversaryissue/mcgill.html
+https://www.wharton.upenn.edu/innovationHistory/technology.html
+https://www.wharton.upenn.edu/sanfrancisco/world-class-facility/new-campus.cfm
+https://www.wharton.upenn.edu/undergrad/
+https://insead.wharton.upenn.edu/
+https://www.vpul.upenn.edu/careerservices/files/WHA_2016cp.pdf
+https://web.archive.org/web/20141002091141/http://www.wharton.upenn.edu/125anniversaryissue/huebner.html
+https://undergrad.wharton.upenn.edu/concentrations/
+https://undergrad-inside.wharton.upenn.edu/curriculum/
+https://news.wharton.upenn.edu/press-releases/2018/11/wharton-named-first-business-school-to-receive-prestigious-iacet-accreditation-for-online-continuing-education-courses/
+https://penntoday.upenn.edu/news/erika-h-james-named-dean-penns-wharton-school
+https://mgmt.wharton.upenn.edu/profile/ehjames/
+https://www.wharton.upenn.edu/about-wharton/
+https://news.wharton.upenn.edu/press-releases/2010/10/wharton-school-announces-15-million-gift-from-patty-and-jay-h-baker-to-establish-the-jay-h-baker-retailing-center/
+https://bakerretail.wharton.upenn.edu/about/
+https://sf.wharton.upenn.edu/
+https://web.archive.org/web/20130116181606/http://www.wharton.upenn.edu/innovationHistory/leaders.html
+https://archives.upenn.edu/exhibits/penn-history/school-histories/sas/
+https://www.wharton.upenn.edu/academic-programs/
+https://sf.wharton.upenn.edu/semester-san-francisco/
+https://magazine.wharton.upenn.edu/digital/whartons-first-alumna-a-champion-of-inclusive-education/
+https://investments.upenn.edu/about-us
+https://web.archive.org/web/20121017094341/http://www.archives.upenn.edu/histy/features/schools/wharton.html
+https://web.archive.org/web/20151222213416/https://www.wharton.upenn.edu/125anniversaryissue/alderson.html
+https://web.archive.org/web/20151222224820/http://www.wharton.upenn.edu/125anniversaryissue/green.html
+https://web.archive.org/web/20141209060625/http://www.wharton.upenn.edu/125anniversaryissue/mcgill.html
+https://web.archive.org/web/20141006080434/http://www.wharton.upenn.edu/innovationHistory/technology.html
+https://www.wharton.upenn.edu/huntsmanhall/tour/facts_main.html
+https://penntoday.upenn.edu/news/wharton-school-receives-25-million-gift-nicolai-tangen-and-ako-foundation
+https://www-management.wharton.upenn.edu/hsu/inc/doc/steinberg-dietrich-hall.pdf
+https://www.facilities.upenn.edu/maps/locations/vance-hall
+https://spike.wharton.upenn.edu/mbaprogram/2401/
+https://doctoral-inside.wharton.upenn.edu/dual-master-of-arts-in-statistics-and-data-sciences/
+https://almanac.upenn.edu/archive/volumes/v54/n06/wharton.html
+https://lux.collections.yale.edu/view/group/d734fb56-cb53-44f2-83b6-0a7dcfcacab1
+https://almanac.upenn.edu/archive/v34pdf/n01/071487.pdf
+https://penntoday.upenn.edu/news/tangen-hall-brings-together-aspiring-entrepreneurs-across-university
+https://careerservices.upenn.edu/post-graduate-outcomes/undergrad-reports-by-school/
+https://web.archive.org/web/20250509212303/https://investments.upenn.edu/about-us
+https://web.archive.org/web/20200708113820/https://mgmt.wharton.upenn.edu/profile/ehjames/
+https://web.archive.org/web/20161111044744/https://www.wharton.upenn.edu/about-wharton/
+https://web.archive.org/web/20151222111222/http://doctoral.wharton.upenn.edu/programs-of-study/
+https://web.archive.org/web/20110828064630/http://www.wharton.upenn.edu/about/wharton-history.cfm
+https://web.archive.org/web/20121018014339/http://www.wharton.upenn.edu/huntsmanhall/timeline/1881.html
+https://web.archive.org/web/20141006092821/http://www.archives.upenn.edu/faids/upb/upb5/upb5_9ir.html
+https://web.archive.org/web/20130117033332/http://www.wharton.upenn.edu/innovationHistory/boom.html
+https://web.archive.org/web/20140222135412/http://www.wharton.upenn.edu/about/past-leaders.cfm
+https://web.archive.org/web/20230707200116/https://magazine.wharton.upenn.edu/digital/whartons-first-alumna-a-champion-of-inclusive-education/
+https://web.archive.org/web/20120531115502/http://www.wharton.upenn.edu/huntsmanhall/timeline/1940.html
+https://web.archive.org/web/20230119124059/https://archives.upenn.edu/exhibits/penn-history/school-histories/sas/
+https://web.archive.org/web/20200413232337/https://bakerretail.wharton.upenn.edu/about/
+https://web.archive.org/web/20200315023511/https://penntoday.upenn.edu/news/erika-h-james-named-dean-penns-wharton-school
+https://web.archive.org/web/20150328205555/http://www.wharton.upenn.edu/locations/philadelphia-campus.cfm
+https://web.archive.org/web/20150331024843/http://www.wharton.upenn.edu/huntsmanhall/tour/facts_main.html

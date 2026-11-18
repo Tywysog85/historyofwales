@@ -1,0 +1,56 @@
+=== SOURCE: https://www.swansea.gov.uk/index.cfm?articleid=15689 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.runtrackdir.com/details.asp?track=swansea
+TITLE: Morfa Stadium
+Morfa Stadium
+Swansea
+Morfa Stadium
+Upper Bank
+Pentrechwyth
+SWANSEA
+SA1 7DF
+Telephone: 01792 476578
+Fax: 01792 467995
+Email:
+Website:
+Type: Synthetic (no longer exists - track removed), 400m, 8 lanes, 8 lane straight
+Authority:
+Ceremonial County: Swansea
+NUTS Name: Swansea
+Electronic Map Links:
+Multimap 1:10,000 (Street Level)
+Multimap 1:25,000 (Area Level)
+Multimap 1:50,000 (Area Level)
+Multimap 1:100,000 (Road Level)
+Multimap 1:200,000 (Road Level)
+Streetmap (Street Level)
+Streetmap (Area Level)
+Streetmap (Road Map)
+OS National Grid Reference: SS 665957
+National Grid Reference: 266500, 195700
+Paper Maps:
+A-Z Swansea 4H 33
+OS Explorer Map: 165
+Train: Swansea (1.5M)
+Track Certification:
+Pictures: Please browse the selection here .
+The display of inline maps of track locations is no longer
+a free service and so has had to be withdrawn
+Please use the Electronic Map links
+Sponsorship for www.runtrackdir.com is being sought
+Please contact Tim Grose
+Click the picture for a larger view
+Click here to see the list of pictures for this track.
+Click the diagram for a larger view
+Other Info:
+The track was completed in September 1980 and had a Resisport surface. It was demolished in September 2003 as the ground is to be converted into a football/rugby stadium to be shared by Swansea City AFC and Swansea RFC. In its last few years, the track was not used for meetings as there was a significant dip halfway down the home straight and the track was very worn. There was an indoor straight at the site which was also demolished. The Athletics Association of Wales (AAW) were based here but as a result of the plans moved out in 2000 to a location near Newport. Swansea Harriers have now moved to the track at Sketty Lane .
+Last update: 06/10/2003
+Please send any amendments to Tim Grose
+UK Running Track Directory
+© Copyright Tim Grose 2003
+
+=== SOURCE: https://www.nme.com/news/stereophonics/1001 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20111003165034/http://www.swansea.gov.uk/index.cfm?articleid=15689 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20110606062918/http://www.nme.com/news/stereophonics/1001 FAILED skipped: web.archive.org keeps failing

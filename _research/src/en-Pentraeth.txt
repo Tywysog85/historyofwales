@@ -1,0 +1,212 @@
+=== SOURCE: https://www.cadw.wales.gov.uk/upload/resourcepool/WhatIsListing_englishLR983.pdf FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11127503&c=LL75+8HA&d=16&e=62&g=6488851&i=1001x1003x1032x1004&o=362&m=0&r=0&s=1432131095116&enc=1 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.ukcensusdata.com/pentraeth-w05000887#sthash.58yeALnX.dpbs FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.pentraeth-cc.cymru/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.geograph.org.uk/search.php?i=3558802 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5557
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+5557
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+30/01/1968
+Date of Amendment
+Name of Property
+Church of St Mary
+Address
+Location
+Unitary Authority
+Isle of Anglesey
+Community
+Pentraeth
+Town
+Locality
+Pentraeth
+Easting
+252379
+Northing
+378445
+Street Side
+E
+Location
+Set back from the N side of the junction of the A5025 and the B5109 in the centre of the village of Pentraeth.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Listed in the Norwich Taxation of 1254, probably C12-C14, the church retains Medieval masonry in the W wall and the lower courses of the N and S walls. The S chapel was added in the late C16 or early C17. The interior was restored in 1821 and re-fitted in 1839, though much dates to the late C19 when the church was partly rebuilt in 1882, by Henry Kennedy, Architect of Bangor; the E wall completely rebuilt and the S porch added. Some interior fittings, such as the reredos, were inserted in the early C20.
+Exterior
+Small rural church comprising nave and chancel, with S chapel and porch. Built of snecked rubble masonry, the older masonry at the base of the walls uncoursed; the late C19 openings have sandstone dressings. Slate roof with decorative tiled ridge, stone copings on shaped kneelers and surmounted by cross finials; dressed stone W bellcote.
+The nave is of 3-bays, the N wall has a blocked doorway to R (W), a pointed arch with chamfered jambs and the L (E) window is a C17 paired cinquefoil-headed light; the other windows are similarly detailed C19 windows of 1, 2 and 3 lights with hoodmoulds. The E wall has been rebuilt and contains a reset late C14 or early C15 window of 3 cinquefoil lights with cusped tracery in a pointed arched frame with late C19 hoodmould. The E window of the S chapel is similar to the easternmost window of the N wall of the nave, and the S window is a pointed arched windows of 2 cinquefoil headed lights under a quatrefoil, the moulded label has angle bosses.
+The late C19 S porch has a Tudor arched doorway with broach stop chamfered jambs and floriate bosses to a moulded label, there is a relieving arch of rough voussoirs and a sandstone tablet above bears the date 1882. The inner doorway has a Tudor arched frame with broach stop chamfered jambs and there is a rough stone piscina in the E wall of the porch purported to be the C12 bowl of the old font above which are portions of a window frame.
+Interior
+The roof has exposed closely spaced chamfered braced collared trusses. The chancel and S chapel have chamfered arches on shaped corbels; the chancel arch is decorated with stiff-leafed foliage, that to L bears a carved eagle and that to R a lamb. The chancel is raised by 4 steps and the sanctuary a further step up to a floor of encaustic tiles. The church fittings are C19 and early C20, the sanctuary rail is moulded and is on shaped balusters with shaped and pierced brackets. The early C20 reredos is of recessed panels; the centre raised under a pierced floriate frieze, the panels cusped with floriate carving in the spandrels. In the N wall of the chancel there is a trefoil headed recess, and on the S wall a stone tablet to Reverend John Jones of Plas Gwyn d1727 and Reverend Thomas Owen d1812.
+The S chapel contains a number of memorials to members of the Jones, Panton and Vivian families of Plas Gwyn:
+On the E wall there is a marble memorial tablet set in a corbelled frame with pointed pediment to John Panton Jones d1830, below there is a stone wreath memorial to Constance Emily Vivian d1905, wife of Claud Hamilton Vivian. To the R is a bronze tablet to Charles Crespigny II Baron Vivian d1886 and Mary Elizabeth, Baroness Vivian, and to far R is a marble memorial to Paul Panton Esq, eldest son of Paul Panton of Bagillt, d1882.
+On the S wall, flanking the window, are: to L a scrolled memorial tablet to Thomas Williams of Tan y Graig d1851, and to R a marble memorial with cherub''''''''s face above and skull and crossbones below, to William Jones, Counsellor at Law, d1775.
+On the W wall are 2 marble memorials, to S with open moulded pediment above and angel below to Jane Panton d1764; that to N to Hugh Williams, son of John Williams of Tû Frû by Elizabeth his wife, only daughter of Rowland Whyte of Fryers Esq d1722 with arms Argen
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5451
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+5451
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+05/02/1952
+Date of Amendment
+Name of Property
+Ty Fry
+Address
+Location
+Unitary Authority
+Isle of Anglesey
+Community
+Pentraeth
+Town
+Locality
+Rhoscefnhir
+Easting
+251628
+Northing
+376755
+Street Side
+Location
+Set back, within private grounds, from the NW side of a country road leading W off the A5025 through the small hamlet of Rhoscefnhir.
+Description
+Broad Class
+Domestic
+Period
+History
+A late C17-early C18 house, apparently built in two distinct phases, but begun by Owen Williams in 1679. The original house seems to have been swiftly extended to its NE, when an additional room and rear kitchen wing were added to the original hall and parlour range, with its rear staircase wing. This extension probably replaced an original kitchen to the NE of the hall. The layout and detail of the first floor suggests that it was planned as a single entity (uniting original range and its extension); the style of panelling probably indicates an early C18 date for this remodelling work. In the early C19 the house was again extended by the addition of a full-height drawing or music room at the SW end. Various later modifications have disturbed aspects of the original layout (the doorway has been moved from the position it occupied when inspected by RCAHMW in 1937, for example) but the house remains essentially late C17-early C18 in character.
+Exterior
+Mid C17 gentry house. Rubble masonry with large stones as quoins; slate roof with tall rectangular stacks with capping at gables and marking extent of original house. 2 storeys and attic, comprising a long principal range with staircase and service wings at rear. The principal elevation faces an enclosed garden to the SE: it comprises the 8-window original range, with a further 2-window range added in-line to the left in the early C19. Original section has entrance to left of centre (6-panelled door with moulded canopy over), with 3 windows to its left, 5 to the right: all are 24-pane sashes with stone voussoir heads. 4 hipped dormers with 16-pane sashes in the roof. The early C19 section has a tall ground storey, with 2 long sash windows of 15 panes to the ground floor; attic storey above with 9-pane sash windows in gabled dormers.
+To the rear, the original main range has 24-pane sash windows to first floor to either side of the stair-case wing, and its C19 extension has ground-floor French windows. Both wings have mainly 24-pane sash windows in their SW elevations; the service wing has a horizontally sliding sash window in a gabled dormer to the NW. The staircase wing has flanking lean-to additions in the angles with the main range with similar 24-pane sash windows. The service wing has been extended by a single storey outhouse against the NW gable, and is also linked by a lean-to addition to a further service block (the dairy wing) parallel to it. This wing is mainly rendered, and has rear doorway with loft-door above; added lean-to garage at gable end.
+Interior
+The layout of the C17-C18 house survives with some modification. Essentially (and as extended in the early C18) it comprised large central hall with staircase opening off it in rear wing, and two further heated rooms flanking the hall, with service wing at rear. The entrance is now into the hall, but was once alongside the hall-parlour partition. This partition, once removed, has been reinstated. Dining room to right of hall, the corridor behind it a later insertion. Hall has 2 chamfered cross-beams with scrolled stops; similar beam in parlour. Hall fireplace has segmental pediment with reeded Ionic pilasters. In the tympanum is an achievement, Cadrod Hardd (for Williams) impaling Llywarch ap Bran (for Hughes of Newborough). Archway to staircase in rear wall (reinstating something like the original arrangement which had been modified in the C19). Dining room has 2 rough cross-beams (presumably intended to be plastered originally) - these continue across the corridor. Dairy beyond kitchen has slate-lined walls and malting tiles to floor. C19 addition at SW comprises high music room; panelled shutters to windows. decorative plaster cornice and fine fireplace with shouldered architrave.
+At rear of hall, the original open-well staircase rises the entire he
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=388
+TITLE: Historic Parks & Gardens - Full Report - HeritageBill Cadw Assets - Reports
+Historic Parks & Gardens - Full Report - HeritageBill Cadw Assets - Reports
+Registered Historic Park & Garden
+Details
+Reference Number
+PGW(Gd)66(ANG)
+Name
+Ty Fry
+Grade
+II*
+Date of Designation
+01/02/2022
+Status
+Designated
+Location
+Unitary Authority
+Isle of Anglesey
+Community
+Pentraeth
+Easting
+251583
+Northing
+376771
+Broad Class
+Gardens, Parks and Urban Spaces
+Site Type
+Formal and informal garden; water garden
+Main phases of construction
+c.1679; mid 18th century; early 19th century
+Description
+Summary Description and Reason for Designation
+Ty Fry is located between Pentraeth and Rhoscefnhir in the south-east of Anglesey. It is registered for its historic interest as an unusual and well-preserved garden contemporary with the important seventeenth-century gentry house.
+The garden lies to the south, west and north of the house (LB: 5451) and is surrounded by rubble walling and wall/banks. The house is approached from the east, entered between a pair of mid-seventeenth century gate piers (LB: 80830). The garden is laid out with raised walks, rock-cut steps and viewing platforms in a landscape of abrupt rocky outcrops and many springs.
+The garden can be divided into several areas: a formal inner garden to the north-west of the house, mainly subdivided lawns and shrub and herbaceous borders; an informal outer garden to the south and west, with lawns, mature specimen trees, raised walk, and rock outcrops; a woody area to the west dominated by a rectilinear pond and stream in the floor of the valley, and high steep-sided rocky knolls; and to the north a boggy area of water channels and springs, overgrown with seedling trees, that may once have been a formal water garden.
+The use made of natural, irregular landforms in the layout is highly unusual for the late seventeenth century. The distant view of Snowdonia from the principal viewpoint, south of the house, is depicted in a contemporary painted panel inside the house. The enigmatic area to the north, laid out with formal water channels, of uncertain date and purpose, may possibly be part of the original layout. Other remnants of the seventeenth century garden also survive. These include a remnant of the lime avenue, close to the boundary wall, which flanked the former drive approaching from the south-west; and the pond, thought to have originated as mill pool, is also likely to date to this period or earlier.
+A second phase of interest in the garden dates to the mid-eighteenth century, when the lawns and paths next to the house were created.
+Sources:
+Cadw, 2013, Register of Parks and Gardens of Special Historic Interest in Wales: Ty Fry PGW(Gd)66(ANG)
+Additional notes: D.K.Leighton
+Cadw : Registered Historic Park & Garden [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://www.nomisweb.co.uk/sources/census_2011_ks/report?compare=W37000156
+TITLE: Custom report - Nomis - Official Census and Labour Market Statistics
+Custom report - Nomis - Official Census and Labour Market Statistics
+Cookie Consent
+We use cookies to ensure you get the best experience on our website and to remember if you've accepted cookies.
+Accept Cookies
+Decline Cookies
+View cookie policy
+Thanks for confirming your cookie preference. You can view or change your cookie settings at any time.
+Skip to content
+Skip to accessibility help
+nomis
+official census and labour market statistics
+Menu
+Settings
+Please wait...
+Custom report
+Search for your area
+Please wait...
+
+=== SOURCE: https://streetmap.co.uk/grid/252300_378600_115
+TITLE: Streetmap.co.uk - Map of 252300,378600
+(opened as https://streetmap.co.uk/map?x=252300&y=378600&z=115&sv=252300,378600&st=4&mapp=map&searchp=ids)
+Streetmap.co.uk - Map of 252300,378600
+Skip to navigation
+-->
+-->
+Map key | Location is at 252300,378600 | Click here to convert coordinates. | Click here to toggle map adverts
+-->
+-->
+-->
+-->
+-->
+-->
+-->
+500m
+-->
+Search Tips | Route Finder -->
+-->
+-->
+Add a location
+|
+Advertise
+|
+Contact Us
+Book a Hotel
+|
+Disclaimer
+|
+Advertise on Streetmap
+|
+How to link to us
+|
+Consent Preferences
+Search location 252300,378600 is at 53.28373455311679,-4.216953558780788
+© All Technology Copyright Streetmap EU Ltd 2026 | This data may not be reproduced in any form without permission.
+This site includes mapping data licenced from Open Street Map , Collins Bartholomew & © Crown copyright and database rights 2026 Ordnance Survey (100049162) .
+-->
+.
+-->

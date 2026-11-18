@@ -1,0 +1,370 @@
+=== SOURCE: https://coflein.gov.uk/en/site/16687
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/16687)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Penrhyn Castle, Bangor
+Details
+Images
+Related Sites
+Related Archives
+Title Penrhyn Castle, Bangor
+NPRN 16687
+Map Reference SH67SW
+Grid Reference SH6025971876
+Unitary (Local) Authority Gwynedd
+Old County Caernarfonshire
+Type Of Site COUNTRY HOUSE
+Period Post Medieval, 19th Century
+Loading Map
+Description Adeiladwyd y maenordy gwreiddiol ar y safle hwn yn nechrau'r bymthegfed ganrif. Rhoddwyd trwydded frenhinol i Syr Gwilym Gruffydd yn 1438 yn rhoi caniatad iddo roi crenelau ar y t? ac ymestyn yr adeilad drwy ychwanegu twr caerog ato. Roedd hwn yn adeilad sylweddol a ddisgrifiwyd mewn cerdd o'r bymthegfed ganrif gan Rhys Goch Eryri. Fe'i cofnodwyd hefyd mewn darluniau a wnaed gan y pensaer Samuel Wyatt cyn iddo gael ei addasu'n sylweddol iawn gyda'i gynlluniau ef ar gyfer plasty Gothig i deulu'r Penrhyn yn 1782. Mae'n ymddangos fod y cynllun hwn wedi cadw cromgell yr islawr, y twr gyda'i risiau troellog a'r neuadd fawr o'r cynllun canoloesol, yn ogystal ag adlewyrchu arddull ganoloesol yr adeilad gwreiddiol.
+Cafodd yr adeilad presennol ei greu gan y pensaer Thomas Hopper rhwng 1822 a 1837 i George Hay-Dawkins Pennant, a oedd wedi etifeddu ystad y Penrhyn ar ol ei gefnder, Richard Pennant. Roedd Pennant ei hun wedi priodi i deulu'r Penrhyn ac wedi gwneud ei ffortiwn wedi hynny drwy'r diwydiant llechi yng Ngogledd Cymru a chaethwasiaeth yn Jamaica.
+Yn wahanol i benseiri eraill cestyll ffug y cyfnod Rhamantaidd a Fictoraidd cynnar, penderfynodd Hopper beidio a defnyddio'r arddull Gothig ffasiynol ond, yn hytrach, fynd am arddull neo-Normanaidd. Aeth ei weledigaeth o arddull Normanaidd tu hwnt i bensaerniaeth bur, gan ymestyn i'r gwaith plaster caboledig ac addurniedig a ddefnyddiwyd yn y llyfrgell, y neuadd fawr a'r grisiau. Roedd y dodrefn hefyd yn adlewyrchu'r arddull hon. Gwaetha'r modd, dim ond am dair blynedd arall y bu George Hay-Dawkins Pennant fyw ar ol i'r gwaith adeiladu o bymtheg mlynedd yn y castell ddod i ben.
+Yn 1859, arhosodd y Frenhines Fictoria a'r Tywysog Albert yn y castell yn ystod un o'u hymweliadau prin a Chymru. Fodd bynnag, gwrthododd y frenhines gysgu yn y gwely llechen mawr yr oedd teulu'r Penrhyn wedi ei gomisiynu'n arbennig ar gyfer yr achlysur, gan ei fod yn ei hatgoffa o fedd. Tua'r amser yma hefyd y dechreuodd yr ystad agor ei gatiau yn rheolaidd i grwpiau o dwristiaid, a dalai am gael eu harwain drwy'r ystafelloedd ysblennydd a'r gerddi helaeth gan yr howsgiper.
+Aelod olaf teulu'r Penrhyn i fyw yn y castell oedd Hugh Napier Douglas-Pennant, a fu farw yn 1949. Aeth y castell a'r gerddi'n eiddo i'r Trysorlys yn 1951 a heddiw maent dan ofal yr Ymddiriedolaeth Genedlaethol. Yn ogystal a'r gosodiadau mewnol a dodrefn sydd wedi eu diogelu yno, mae'n gartref hefyd i un o gasgliadau celf gorau Cymru.
+Cofnod wedi ei ddiweddaru fel rhan o'r prosiect 'Taith i'r Gorffennol: Cymru mewn teithlyfrau o Ffrainc a'r Almaen' a gyllidir gan yr AHRC.
+R. Singer (Prifysgol Bangor) a S. Fielding (CBHC), 2017.
+Resources Download Type Source Description msword ETW - European Travellers to Wales Project Digital archive coversheet relating to Penrhyn Castle Gigapan Project, carried out by Sue Fielding and Rita Singer, October 2017. pdf HPA - Heneb Project Archives Report of an Archaeological Watching Brief of Castell Penrhyn, Llandygai, (Electric Vehicle charging point), carried out by Heneb in 2025. Project HD24-107. Report no: 1811. pdf AENT - Archaeological Reports/Evaluations (non Trust) Report entitled "Penrhyn Castle Historic Landscape Assessment" produced by Laura Gee and Kathy Laws, 1/1/2015.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3659
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+3659
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+03/03/1966
+Date of Amendment
+Name of Property
+Penrhyn Castle
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Llandygai
+Town
+Bangor
+Locality
+Penrhyn Park
+Easting
+260266
+Northing
+371918
+Street Side
+Location
+Set in landscaped grounds of Penrhyn Park in elevated position surrounded by open lawns and some trees at end of long winding drive from Grand Lodge; dominates the surrounding countryside.
+Description
+Broad Class
+Domestic
+Period
+History
+The present house, built in the form of a vast Norman castle, was constructed to the design of Thomas Hopper for George Hay Dawkins-Pennant between 1820 and 1837. It has been very little altered since.
+The original house on the site was a medieval manor house of C14 origin, for which a licence to crenellate was given at an unknown date between 1410 and 1431. This house survived until c1782 when it was remodelled in castellated Gothick style, replete with yellow mathematical tiles, by Samuel Wyatt for Richard Pennant. This house, the great hall of which is incorporated in the present drawing room, was remodelled in c1800, but the vast profits from the Penrhyn slate quarries enabled all the rest to be completely swept away by Hopper's vast neo-Norman fantasy, sited and built so that it could be seen not only from the quarries, but most parts of the surrounding estate, thereby emphasizing the local dominance of the Dawkins-Pennant family. The total cost is unknown but it cannot have been less than the £123,000 claimed by Catherine Sinclair in 1839.
+Since 1951 the house has belonged to the National Trust, together with over 40,000 acres of the family estates around Ysbyty Ifan and the Ogwen valley.
+Exterior
+Country house built in the style of a vast Norman castle with other later medieval influences, so huge (its 70 roofs cover an area of over an acre (0.4ha)) that it almost defies meaningful description. The main components of the house, which is built on a north-south axis with the main elevations to east and west, are the 124ft (37.8m) high keep, based on Castle Hedingham (Essex) containing the family quarters on the south, the central range, protected by a 'barbican' terrace on the east, housing the state apartments, and the rectangular-shaped staff/service buildings and stables to the north. The whole is constructed of local rubblestone with internal brick lining, but all elevations are faced in tooled Anglesey limestone ashlar of the finest quality jointing; flat lead roofs concealed by castellated parapets. Close to, the extreme length of the building (it is about 200 yards (182.88m) long) and the fact that the ground slopes away on all sides mean that almost no complete elevation can be seen. That the most frequent views of the exterior are oblique also offered Hopper the opportunity to deploy his towers for picturesque effect, the relationship between the keep and the other towers and turrets frequently obscuring the distances between them. Another significant external feature of the castle is that it actually looks defensible making it secure at least from Pugin's famous slur of 1841 on contemporary "castles" - "Who would hammer against nailed portals, when he could kick his way through the greenhouse?" Certainly, this could never be achieved at Penrhyn and it looks every inch the impregnable fortress both architect and patron intended it to be.
+East elevation: to the left is the loosely attached 4-storey keep on battered plinth with 4 tiers of deeply splayed Norman windows, 2 to each face, with chevron decoration and nook-shafts, topped by 4 square corner turrets. The dining room (distinguished by the intersecting tracery above the windows) and breakfast room to the right of the entrance gallery are protected by the long sweep of the machicolated 'barbican' terrace (carriage forecourt), curved in front of the 2 rooms and then running northwards before returning at right-angles to the west to include the gatehouse, which formed the original main entrance to the castle, and ending in a tall rectangular tower with machicolated parapet. To the right of the gatehouse are the recessed buildings of the kitchen court and to the right again the long, largely unbroken outer wall of the stable court, terminated by the square footmen's tower to the left and the rather more exuberant projecting circular dung tower with its spectacularly cantilevered bartizan on the right. From here the wall runs at right-angles to the west incorporating the impressive gatehouse to the stable court.
+West elevation: beginning at the left is the hexagonal smithy tower, followed by the long run of the stable court, well provided with windows on this side as the stables lie directly behind. At the end of this the wall turns at right-angles to the west, incorporating the narrow circular-turreted gatehouse to the outer court and terminating in the machicolated circular ice tower. From here the wall runs again at a lower height enclosing the remainder of the outer court. It is, of course, the state apartments which make up the chief architectural display on the central part of this elevation, beginning with a strongly articulated but essentially rectangular tower to the left, while both the drawing room and the library have Norman windows leading directly onto the lawns, the latter terminating in a slender machicolated circular corner tower. To the right is the keep, considerably set back on this side.
+Interior
+Only those parts of the castle generally accessible to visitors are recorded in this description. Although not described here much of the furniture and many of the paintings (including family portraits) are also original to the house. Similarly, it should be noted that in the interests of brevity and clarity, not all significant architectural features are itemised in the following description.
+Entrance gallery: one of the last parts of the castle to be built, this narrow cloister-like passage was added to the main block to heighten the sensation of entering the vast Grand Hall, which is made only partly visible by the deliberate offsetting of the intervening doorways; bronze lamp standards with wolf-heads on stone bases. Grand Hall: entering the columned aisle of this huge space, the visitor stands at a cross-roads between the 3 principal areas of the castle's plan; to the left the passage leads up to the family's private apartments on the 4 floors of the keep, to the right the door at the end leads to the extensive service quarters while ahead lies the sequence of state rooms used for entertaining guests and displayed to the public ever since the castle was built. The hall itself resembles in form, style and scale the transept of a great Norman cathedral, the great clustered columns extending upwards to a "triforium" formed on 2 sides of extraordinary compound arches; stained glass with signs of the zodiac and months of the year as in a book of hours by Thomas Willement (completed 1835). Library: has very much the atmosphere of a gentlemen’s London club with walls, columned arches and ceilings covered in the most lavish ornamentation; superb architectural bookcases and panelled walls are of oak but the arches are plaster grained to match; ornamental bosses and other devices to the rich plaster ceiling refer to the ancestry of the Dawkins and Pennant families, as do the stained glass lunettes above the windows, possibly by David Evans of Shrewsbury; 4 chimneypieces of polished Anglesey "marble", one with a frieze of fantastical carved mummers in the capitals. Drawing room (great hall of the late C18 house and its medieval predecessor): again in a neo-Norman style but the decoration is lighter and the columns more slender, the spirit of the room reflected in the 2000 delicate Maltese gilt crosses to the vaulted ceiling. Ebony room: so called on account of its furniture and "ebonised" chimneypiece and plasterwork, has at its entrance a spiral staircase from the medieval house. Grand Staircase hall: in many ways the greatest architectural achievement at Penrhyn, taking 10 years to complete, the carving in 2 contrasting stones of the highest quality; repeating abstract decorative motifs contrast with the infinitely inventive figurative carving in th
+
+=== SOURCE: https://coflein.gov.uk/en/site/16687/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/16687)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Penrhyn Castle, Bangor
+Details
+Images
+Related Sites
+Related Archives
+Title Penrhyn Castle, Bangor
+NPRN 16687
+Map Reference SH67SW
+Grid Reference SH6025971876
+Unitary (Local) Authority Gwynedd
+Old County Caernarfonshire
+Type Of Site COUNTRY HOUSE
+Period Post Medieval, 19th Century
+Loading Map
+Description Adeiladwyd y maenordy gwreiddiol ar y safle hwn yn nechrau'r bymthegfed ganrif. Rhoddwyd trwydded frenhinol i Syr Gwilym Gruffydd yn 1438 yn rhoi caniatad iddo roi crenelau ar y t? ac ymestyn yr adeilad drwy ychwanegu twr caerog ato. Roedd hwn yn adeilad sylweddol a ddisgrifiwyd mewn cerdd o'r bymthegfed ganrif gan Rhys Goch Eryri. Fe'i cofnodwyd hefyd mewn darluniau a wnaed gan y pensaer Samuel Wyatt cyn iddo gael ei addasu'n sylweddol iawn gyda'i gynlluniau ef ar gyfer plasty Gothig i deulu'r Penrhyn yn 1782. Mae'n ymddangos fod y cynllun hwn wedi cadw cromgell yr islawr, y twr gyda'i risiau troellog a'r neuadd fawr o'r cynllun canoloesol, yn ogystal ag adlewyrchu arddull ganoloesol yr adeilad gwreiddiol.
+Cafodd yr adeilad presennol ei greu gan y pensaer Thomas Hopper rhwng 1822 a 1837 i George Hay-Dawkins Pennant, a oedd wedi etifeddu ystad y Penrhyn ar ol ei gefnder, Richard Pennant. Roedd Pennant ei hun wedi priodi i deulu'r Penrhyn ac wedi gwneud ei ffortiwn wedi hynny drwy'r diwydiant llechi yng Ngogledd Cymru a chaethwasiaeth yn Jamaica.
+Yn wahanol i benseiri eraill cestyll ffug y cyfnod Rhamantaidd a Fictoraidd cynnar, penderfynodd Hopper beidio a defnyddio'r arddull Gothig ffasiynol ond, yn hytrach, fynd am arddull neo-Normanaidd. Aeth ei weledigaeth o arddull Normanaidd tu hwnt i bensaerniaeth bur, gan ymestyn i'r gwaith plaster caboledig ac addurniedig a ddefnyddiwyd yn y llyfrgell, y neuadd fawr a'r grisiau. Roedd y dodrefn hefyd yn adlewyrchu'r arddull hon. Gwaetha'r modd, dim ond am dair blynedd arall y bu George Hay-Dawkins Pennant fyw ar ol i'r gwaith adeiladu o bymtheg mlynedd yn y castell ddod i ben.
+Yn 1859, arhosodd y Frenhines Fictoria a'r Tywysog Albert yn y castell yn ystod un o'u hymweliadau prin a Chymru. Fodd bynnag, gwrthododd y frenhines gysgu yn y gwely llechen mawr yr oedd teulu'r Penrhyn wedi ei gomisiynu'n arbennig ar gyfer yr achlysur, gan ei fod yn ei hatgoffa o fedd. Tua'r amser yma hefyd y dechreuodd yr ystad agor ei gatiau yn rheolaidd i grwpiau o dwristiaid, a dalai am gael eu harwain drwy'r ystafelloedd ysblennydd a'r gerddi helaeth gan yr howsgiper.
+Aelod olaf teulu'r Penrhyn i fyw yn y castell oedd Hugh Napier Douglas-Pennant, a fu farw yn 1949. Aeth y castell a'r gerddi'n eiddo i'r Trysorlys yn 1951 a heddiw maent dan ofal yr Ymddiriedolaeth Genedlaethol. Yn ogystal a'r gosodiadau mewnol a dodrefn sydd wedi eu diogelu yno, mae'n gartref hefyd i un o gasgliadau celf gorau Cymru.
+Cofnod wedi ei ddiweddaru fel rhan o'r prosiect 'Taith i'r Gorffennol: Cymru mewn teithlyfrau o Ffrainc a'r Almaen' a gyllidir gan yr AHRC.
+R. Singer (Prifysgol Bangor) a S. Fielding (CBHC), 2017.
+Resources Download Type Source Description msword ETW - European Travellers to Wales Project Digital archive coversheet relating to Penrhyn Castle Gigapan Project, carried out by Sue Fielding and Rita Singer, October 2017. pdf HPA - Heneb Project Archives Report of an Archaeological Watching Brief of Castell Penrhyn, Llandygai, (Electric Vehicle charging point), carried out by Heneb in 2025. Project HD24-107. Report no: 1811. pdf AENT - Archaeological Reports/Evaluations (non Trust) Report entitled "Penrhyn Castle Historic Landscape Assessment" produced by Laura Gee and Kathy Laws, 1/1/2015.
+
+=== SOURCE: https://coflein.gov.uk/en/site/40564/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/40564)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Chwarel y Penrhyn
+Details
+Images
+Related Sites
+Related Archives
+Title Chwarel y Penrhyn
+NPRN 40564
+Map Reference SH66NW
+Grid Reference SH6210065000
+Unitary (Local) Authority Gwynedd
+Old County Caernarfonshire
+Type Of Site SLATE QUARRY
+Period 18th Century, 19th Century, 20th Century, 21st Century
+Loading Map
+Description Penrhyn Slate Quarry was once the largest and most productive slate quarry in the world. It was the first slate quarry to be capitalised for global markets, reflecting the immense wealth of its owners, the Pennant and Douglas Pennant families. This wealth came from the families’ sugar-growing estates in Jamaica, which were worked with slave labour. The quarry has remained in continuous production since before the capitalisation of the workings by the first Lord Penrhyn from 1782. One reason for the quarry's growth was that Penrhyn slate was favoured and promoted by architect and merchant Samuel Wyatt. In 1898 the quarry employed 2809 men, and 1916 men in 1937-8.
+Part of the site remains active, adjacent to the relict historic quarry. The system of benched galleries introduced here at the end of the eighteenth century and the beginning of the nineteenth, now common in quarrying throughout the world, is evident in its relict pit landform, and the immense tips of waste rock dominate both the improved agricultural landscape of the Ogwen valley to north and south as well as the quarrymen's dormitory town of Bethesda.
+Within the quarry, the form of its inclined planes is evident, and the two preserved water-balance shaft-heads 'Sebastopol' and 'Princess May' illustrate the means by which slate and waste rock were raised from the lower workings to a large working and tipping area known as 'Red Lion', where a series of mills and range of slate processing shelters known as gwaliau were located. The zip-lines spanning the pit recall the ropeway systems used in the quarry from 1911 to the 1960s. Underground, tunnels and drainage levels preserve a wealth of historic machinery, including a water-pressure engine and associated pumps. One drainage tunnel cut in the 1840s leads from ‘George’ gallery in the pit to an outfall on the Ogwen river, a distance of 1.9 km, and still dewaters the workings. It was cut by experienced miners from Merthyr Tydfil, who brought their Mormon faith to the Ogwen valley, and who departed for Salt Lake City at the end of the contract. The shafts were sunk under the direction of families from the Staffordshire coal-field. Until the late 18th century, slate from Penrhyn quarry was taken by pack-horse and exported from the mouth of the river Ogwen, after this the focus moved to the mouth of the Cegin and Port Penrhyn which was linked to the quarry by a railroad and subsequently, from the 1870s, by the locomotive worked Penrhyn Quarry Railway which operated until 1962.
+Penrhyn Quarry holds a significant place in the history of the British Labour Movement as the site of two prolonged strikes by workers demanding better pay and safer conditions. The first strike lasted for eleven months in 1896, and the second began in November 1900 and lasted for three years.
+RCAHMW, 4 November 2011.
+Louise Barker, RCAHMW, April 2018.
+Source:
+Louise Barker & Dr David Gwyn, March 2018. Slate Landscapes of North-West Wales World Heritage Bid Statements of Significance. (Unpublished Report: Project 401b for Gwynedd Archaeological Trust).
+_____
+Large-scale slate quarrying started at Penrhyn Quarry in 1770 under the ownership of Richard Pennant, who had inherited the Penrhyn estate through his wife, Ann Warburton. Over the next one hundred years, the quarry developed into the largest slate workings in the world, with a workforce of c.3,000 people and its main pit measuring almost a mile in length. With the help of specially laid railways, the slates were transported from the quarry to Port Penrhyn, just outside Bangor, to be shipped to the four corners in the world. Thanks to its high quality and its variety of shades, Welsh slate was considered to be the best roofing material available. It was also used as fencing and building material, flagstones, bespoke furniture, table wear, ornate headstones and decorative masonry.
+Conditions in the quarries were life-threatening as the quarry men were suspended from ropes along the rock face and used explosives to remove large slabs of rock. If they did not suffer loss of limb or life, many quarrymen developed silicosis as tiny particles of dust from splitting slates settled in their lungs.
+Owing to the adverse working conditions and the notoriously low wages paid to the quarrymen, Penrhyn Quarry saw a number of strikes towards the end of the nineteenth century. Lasting from 1900 to 1903, the Great Strike was the longest labour dispute in British history. It is estimated that nearly a quarter of the population across north Wales was affected. Afte
+
+=== SOURCE: https://coflein.gov.uk/en/site/86440/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/86440)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Penrhyn Castle Gardens, Bangor
+Details
+Images
+Related Sites
+Related Archives
+Title Penrhyn Castle Gardens, Bangor
+NPRN 86440
+Map Reference SH67SW
+Grid Reference SH6020071840
+Unitary (Local) Authority Gwynedd
+Old County Caernarfonshire
+Type Of Site COUNTRY HOUSE GARDEN
+Period 19th Century
+Loading Map
+Description Penrhyn Castle, an early nineteenth-century neo-Norman castle (nprn 16687), is located on the Menai Strait, to the north of Llandegai. It lies centrally within a roughly circular landscape park (700208) and is surrounded by well-preserved gardens laid out during the nineteenth century by the Pennant family, in an exceptional setting against the landscape of north Wales, enhanced by the uncluttered layout. They are now maintained by the National Trust with much new planting though their character is unchanged.
+The gardens consist mostly of informal lawns, planted with specimen trees and shrubs; there is an exceptional collection of woody plants. An estate map of 1768 shows formal gardens surrounding the old house, which must have been to some extent cleared when the present house and outbuildings were built.
+Wooded areas and shrubberies lie a short distance to the south of the castle and on a knoll to the north-west. The lawn west of the house was planted with specimen conifers, some of which survive, including one planted by Queen Victoria in 1859. On the south-east side of the castle is The Barbican, a partly grassed terrace in front of the main entrance, with a stone parapet above a steep drop to the drive and park. From the terrace are extensive views across park, coast and hills. To the south of the house there is a south-facing slope, edges undefined, informally planted with tree heathers under mostly evergreen trees. There is an extensive network of paths throughout the garden, some new, others following older routes. They include the Rhododendron Walk.
+A ruined chapel to the west of the castle is now a garden feature, but was originally (from the fourteenth century) the family chapel. It was later moved from its original position and is now sited as a romantic ruin (43682). A formal walled terraced garden lies about 230m west of the house (16692) and a kitchen garden is located about 400m to its north (700209). Both probably post-date the building of the house and both are well hidden by trees.
+Sources:
+Cadw 1998: Register of Parks and Gardens of Special Historic Interest in Wales: Conwy, Gwynedd & the Isle of Anglesey , 250-7 (ref: PGW(Gd)40(GWY)).
+Ordnance Survey second edition six-inch map: sheet Caernarfonshire VII.SW (1887).
+Penrhyn Castle, with its park and gardens, is part of the Slate Landscape of Northwest Wales World Heritage Site, Component Part 1. Penrhyn Slate Quarry and Bethesda, and the Ogwen Valley to Port Penrhyn. Inscribed July 2020.
+It is now a World Heritage Site https://www.llechi.cymru/
+Resources Download Type Source Description pdf CPG - Cadw Parks and Gardens Register Descriptions Cadw Parks and Gardens Register text description of Penrhyn Castle Garden, Llandygai. Parks and Gardens Register Number PGW(GD)040(GWY).
+
+=== SOURCE: https://www.peoplescollection.wales/collections/606491
+TITLE: Penrhyn Castle | People's Collection Wales
+Penrhyn Castle
+The original manor house on this site dated to the early fifteenth century, a royal license granted in 1438 giving Sir Gwilym Gruffydd permission to crenellate the house and extend the building by adding a fortified tower. Described in a fifteenth century poem by Rhys Goch Eryri, this was a substantial property which was also recorded in drawings made by architect Samuel Wyatt before it was heavily replaced and modified with his designs for a Gothick mansion for the Penrhyn family in 1782. This scheme of work appears to have retained the basement vault, stair tower and great hall from the medieval plan, as well as mirroring the medieval style of the original building.
+The present building was created by the architect Thomas Hopper between the years 1822 and 1837 for George Hay-Dawkins Pennant who had inherited the Penrhyn estate from his cousin, Richard Pennant. Pennant himself had married into the Penrhyn family and had subsequently made his fortune through slate quarrying industries in north Wales and slavery in Jamaica.
+Unlike other architects of mock castles of the Romantic and early Victorian period, Hopper decided against the fashionable Gothic design and opted for a neo-Norman approach instead. His vision of a Norman style went beyond pure architecture, extending to the elaborate, decorative plasterwork employed throughout the library, great hall and staircases as well as the furniture. Unfortunately, George Hay-Dawkins Pennant lived for only three years after the completion of fifteen years of construction work at the castle.
+In 1859, Queen Victoria and Prince Albert stayed the castle during one of their rare visits to Wales. The queen, however, refused to sleep in the large bespoke slate bed that the Penrhyn family had specifically commissioned for this occasion as it reminded her of a tomb. It was also during this time that the estate began to open its gates routinely to groups of paying tourists who were led through the stately rooms and large planned gardens by the housekeeper.
+The last member of the Penrhyn family to live in the castle was Hugh Napier Douglas-Pennant, who died in 1949. The castle and gardens passed into ownership of the Treasury in 1951 and today belong to the National Trust. In addition to the surviving fine interior fittings and furniture, it houses one of the greatest art collections in Wales.
+Share
+Share this page
+X
+(opens in new window)
+Facebook
+(opens in new window)
+WhatsApp
+(opens in new window)
+Email
+(opens in new window)
+Copy URL
+Link copied to clipboard
+Penrhyn Castle, North Wales
+Type
+Item
+Uploaded by
+Llyfrgell Genedlaethol Cymru / The National Library of Wales
+Penrhyn Castle, From The Road To Penrhyn Slate Quarries
+Type
+Item
+Uploaded by
+Llyfrgell Genedlaethol Cymru / The National Library of Wales
+Penrhyn Castle from Penlan
+Type
+Item
+Uploaded by
+Llyfrgell Genedlaethol Cymru / The National Library of Wales
+Penrhyn Castle, Beaumaris In The Distance
+Type
+Item
+Uploaded by
+Llyfrgell Genedlaethol Cymru / The National Library of Wales
+PENRHYN CASTLE, GARDEN, BANGOR
+Type
+Item
+Uploaded by
+Royal Commission on the Ancient and Historical Monuments of Wales
+PENRHYN CASTLE GARDEN, BANGOR
+Type
+Item
+Uploaded by
+Royal Commission on the Ancient and Historical Monuments of Wales
+PENRHYN CASTLE, BANGOR
+Type
+Item
+Uploaded by
+Royal Commission on the Ancient and Historical Monuments of Wales
+PENRHYN, WALLED FLOWER GARDEN, BANGOR
+Type
+Item
+Uploaded by
+Royal Commission on the Ancient and Historical Monuments of Wales
+Uploaded by
+Teithwyr Ewropeaidd i Gymru, 1750-2010 // European Travellers to Wales, 1750-2010
+Date Joined:
+04/10/2017
+Views:
+3040
+Favourites:
+0
+Collection created:
+10/10/2017
+More collections with these tags
+Slate & Lead
+Castles and Fortifications
+landscape view
+Parks and Gardens
+penrhyn castle
+castles and country houses
+Related items
+Bangor National Eisteddfod Pavilion 1971, and a glimpse of Penrhyn Castle
+Type
+Item
+Uploaded by
+Geoff Charles @ LlGC / NLW
+Contact Us
+To request take down or report racist, offensive or otherwise harmful content.
+Contact Us
+You must be logged in to leave a comment
+
+=== SOURCE: https://web.archive.org/web/20220829053745/https://www.peoplescollection.wales/collections/606491 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.oxforddnb.com/view/article/13763 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.historyofparliamentonline.org/volume/1820-1832/member/dawkins-pennant-george-1764-1840 FAILED HTTP Error 401: Unauthorized
+
+=== SOURCE: https://www.historyofparliamentonline.org/volume/1754-1790/member/pennant-richard-1736-1808 FAILED HTTP Error 401: Unauthorized
+
+=== SOURCE: https://web.archive.org/web/20220829095718/https://www.historyofparliamentonline.org/volume/1754-1790/member/pennant-richard-1736-1808 FAILED skipped: web.archive.org keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://web.archive.org/web/20220829060411/https://www.historyofparliamentonline.org/volume/1820-1832/member/dawkins-pennant-george-1764-1840
+https://gov.wales/penrhyn-paintings-accepted-nation
+https://gov.wales/sites/default/files/publications/2021-12/the-slave-trade-and-the-british-empire-an-audit-of-commemoration-in-wales.pdf
+https://web.archive.org/web/20220828153512/https://gov.wales/penrhyn-paintings-accepted-nation
+https://www.ucl.ac.uk/lbs/person/view/22227
+https://www.brunel.ac.uk/creative-writing/research/entertext/documents/entertext071/ET71GwynEDfinal.pdf
+https://www.bangor.ac.uk/archives/sugar_slate.php.en
+https://www.ucl.ac.uk/news/2019/jul/leading-caribbean-scholar-appointed-director-ucl-centre-examining-impact-british-slavery
+https://web.archive.org/web/20170218040110/https://www.ucl.ac.uk/lbs/person/view/22227
+https://web.archive.org/web/20220828162311/https://www.bangor.ac.uk/archives/sugar_slate.php.en
+https://web.archive.org/web/20230106080504/https://www.ucl.ac.uk/news/2019/jul/leading-caribbean-scholar-appointed-director-ucl-centre-examining-impact-british-slavery
+https://web.archive.org/web/20220828160221/https://www.brunel.ac.uk/creative-writing/research/entertext/documents/entertext071/ET71GwynEDfinal.pdf
+https://historicengland.org.uk/images-books/publications/slavery-and-british-country-house/slavery-british-country-house-web/
+https://doi.org/10.5334%2Fbha-660
+https://doi.org/10.1093%2Fref:odnb%2F13763
+https://doi.org/10.1093%2Fhwj%2Fdbaa016
+https://academic.oup.com/hwj/article/doi/10.1093/hwj/dbaa016/5924562
+https://www.nationaltrust.org.uk/penrhyn-castle/
+https://www.nationaltrust.org.uk/penrhyn-castle
+https://www.nationaltrust.org.uk/features/addressing-the-histories-of-slavery-and-colonialism-at-the-national-trust
+https://www.nationaltrust.org.uk/penrhyn-castle/features/penrhyn-castle-and-the-transatlantic-slave-trade
+https://www.nationaltrust.org.uk/penrhyn-castle/features/penrhyn-castle-and-the-great-penrhyn-quarry-strike-1900-03
+https://www.nationaltrust.org.uk/penrhyn-castle/features/a-brief-history-of-penrhyn-castle
+https://web.archive.org/web/20220913113520/https://www.nationaltrust.org.uk/penrhyn-castle/features/penrhyn-castle-and-the-transatlantic-slave-trade
+https://web.archive.org/web/20220908182611/https://www.nationaltrust.org.uk/features/addressing-the-histories-of-slavery-and-colonialism-at-the-national-trust
+https://web.archive.org/web/20220904104520/https://www.nationaltrust.org.uk/penrhyn-castle/features/a-brief-history-of-penrhyn-castle
+https://web.archive.org/web/20220801093255/https://www.nationaltrust.org.uk/penrhyn-castle/features/penrhyn-castle-and-the-great-penrhyn-quarry-strike-1900-03
+https://www.nationaltrust.org.uk/visit/wales/penrhyn-castle-and-garden/railway-museum-at-penrhyn-castle
+https://www.bbc.co.uk/programmes/m0006f4w
+https://www.bbc.co.uk/news/uk-wales-north-west-wales-39532667
+https://www.bbc.co.uk/news/uk-wales-55021434
+https://web.archive.org/web/20220829112249/https://www.bbc.co.uk/news/uk-wales-55021434
+https://web.archive.org/web/20220829112110/https://www.bbc.co.uk/news/uk-wales-north-west-wales-39532667
+https://web.archive.org/web/20201124132124/https://www.bbc.co.uk/programmes/m0006f4w
+https://www.bbc.com/news/uk-wales-35963287
+https://web.archive.org/web/20220828162311/https://www.bbc.com/news/uk-wales-35963287
+https://www.theguardian.com/commentisfree/2020/sep/27/with-its-slavery-list-the-national-trust-makes-a-welcome-entry-to-the-21st-century
+https://www.theguardian.com/uk-news/2020/jun/22/national-trust-hastens-projects-exposing-links-of-country-houses-to-slavery
+https://www.theguardian.com/uk/2002/dec/12/arts.education
+https://www.theguardian.com/uk-news/2021/oct/16/cream-teas-at-dawn-inside-the-war-for-the-national-trust
+https://web.archive.org/web/20220713184623/https://www.theguardian.com/uk-news/2020/jun/22/national-trust-hastens-projects-exposing-links-of-country-houses-to-slavery
+https://web.archive.org/web/20201124113130/https://www.theguardian.com/commentisfree/2020/sep/27/with-its-slavery-list-the-national-trust-makes-a-welcome-entry-to-the-21st-century
+https://web.archive.org/web/20220829122957/https://www.theguardian.com/uk-news/2021/oct/16/cream-teas-at-dawn-inside-the-war-for-the-national-trust
+https://web.archive.org/web/20220828153509/https://www.theguardian.com/uk/2002/dec/12/arts.education
+https://www.independent.co.uk/news/uk/home-news/national-trust-slavery-blm-tim-parker-agm-members-b1708896.html
+https://web.archive.org/web/20220904071209/https://www.independent.co.uk/news/uk/home-news/national-trust-slavery-blm-tim-parker-agm-members-b1708896.html
+https://www.walesonline.co.uk/news/wales-news/penrhyn-paintings-saved-nation-2350072
+https://www.walesonline.co.uk/news/wales-news/penrhyn-barry-black-lives-matter-18655109
+https://web.archive.org/web/20220903161430/https://www.walesonline.co.uk/news/wales-news/penrhyn-barry-black-lives-matter-18655109
+https://web.archive.org/web/20220828154555/https://www.walesonline.co.uk/news/wales-news/penrhyn-paintings-saved-nation-2350072
+https://www.dailypost.co.uk/news/uk-world-news/watchmen-trailer-pro
+https://www.dailypost.co.uk/news/north-wales-news/row-over-snub-slate-men-14932714
+https://www.dailypost.co.uk/whats-on/arts-culture-news/north-wales-hidden-treasures-penrhyn-11049565
+https://www.dailypost.co.uk/whats-on/arts-culture-news/penrhyn-castles-slavery-fortune-how-23181997
+https://web.archive.org/web/20220829054700/https://www.dailypost.co.uk/news/north-wales-news/row-over-snub-slate-men-14932714
+https://web.archive.org/web/20230223004113/https://www.dailypost.co.uk/whats-on/arts-culture-news/penrhyn-castles-slavery-fortune-how-23181997
+https://web.archive.org/web/20220904072403/https://www.dailypost.co.uk/whats-on/arts-culture-news/north-wales-hidden-treasures-penrhyn-11049565
+https://www.parkrun.org.uk/penrhyn/course/
+https://nt.global.ssl.fastly.net/documents/annual-report-201920.pdf
+https://theartsdesk.com/opera/fall-house-usher-welsh-national-opera

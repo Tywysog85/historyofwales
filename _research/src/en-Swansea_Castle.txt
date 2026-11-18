@@ -1,0 +1,85 @@
+=== SOURCE: https://coflein.gov.uk/en/site/94515/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.bbc.co.uk/blogs/wales/entries/df123656-10d3-3487-8ad2-ad0befb2cc87
+TITLE: BBC Blogs - Wales - Rare opportunity to explore historic Swansea Castle
+(opened as https://www.bbc.co.uk/webarchive/https%3A%2F%2Fwww.bbc.co.uk%2Fblogs%2Fwales%2Fentries%2Fdf123656-10d3-3487-8ad2-ad0befb2cc87)
+Rare opportunity to explore historic Swansea Castle
+Monday 20 February 2012, 15:30
+BBC Wales History
+Tagged with:
+history
+Things to do
+Castles
+Comments
+At the end of this month, Swansea Castle is being opened up for public tours. It's only the third time in decades that people will have the chance to explore the historic building.
+Swansea Castle (Photo: City and County of Swansea)
+The castle is being opened up for public tours on Saturday 25 and Sunday 26 February as part of Swansea Council's St David's Week celebrations .
+Visitors will be able to access parts of the castle including the whole of the first floor, several vaulted rooms of the medieval castle and the cells of the 18th century prison.
+Swansea Castle was originally founded in about 1106 by Henry de Beaumont, who was later given the Lordship of Gower by King Henry I. It originally consisted of earthworks and timber defences.
+After various unsuccessful attacks by the Welsh, the castle fell in 1217 but was restored to the English in 1220.
+William de Braose III built the new castle that survives today at the end of the 13th century as a set of private apartments for his family and himself that was later crowned by its distinctive battlements. The building has served many purposes over the centuries including a barracks and a drill hall.
+The surrounding buildings were badly damaged in the blitz of 1941 but today you can still see the tower containing the debtor's prison and William de Braose's new castle built within a corner of a walled bailey.
+If you would like to tour Swansea Castle, please visit www.swansea.gov.uk/swanseacastletour to book a tour.
+
+=== SOURCE: https://www.walesonline.co.uk/news/wales-news/new-life-breathed-swansea-castle-5803355
+TITLE: New life breathed into Swansea Castle | Wales Online
+New life breathed into Swansea Castle
+Major revamp of city landmark aims to attract thousands of new visitors to city
+Add to preferred sources
+News
+Robin Turner
+06:00, 30 Aug 2013
+Swansea Castle
+It was built by the Normans just 40 years after William the Conqueror’s famous victory over King Harold at the Battle of Hastings in 1066.
+‌
+‌
+Now, battle re-enactments, regular markets and guided tours are part of plans to make 907-year-old Swansea Castle part of modern life in the seaside city.
+‌
+The castle’s ancient courtyard is currently being given a new look to help encourage thousands of new visitors there in the future. Work has now finished on the laying of pennant stone outside the historic attraction so it can hold events and act as a meeting place in months and years to come.
+Grass turf will also soon be laid and the arrival of a new set of demountable stairs allowing access to the castle’s upper floors is imminent.
+The project has been part-funded by the European Regional Development Fund and Welsh Government in collaboration with Cadw.
+It will be part of a castle trail in Swansea, which will take in ancient fortresses including Oystermouth Castle overlooking Mumbles bay, Pennard Castle with views of Three Cliffs Bay, Weobley Castle in Llanrhidian, one of the few surviving fortified manor houses in Wales and Oxwich Castle, a grand Tudor mansion built in courtyard style with panoramic views.
+‌
+The revival of Swansea Castle will also provide an extra attraction to the many thousands expected to flood into the city next year for the DT100 festival to commemorate the centenary of Swansea poet Dylan Thomas’ birth.
+The new courtyard area will be available for public use by the start of October.
+‌
+Nick Bradley, Swansea council’s cabinet member for regeneration, said: “A great deal of work has been done at Swansea Castle alongside our partners to breathe new life into the attraction and ensure its preservation for decades to come.
+“We’re lucky to have such an historic gem in the heart of the city centre, but more needs to be done with the landmark to ensure it becomes a part of everyday life in contemporary Swansea.
+‌
+“Several tours of the castle have been held in recent years and, thanks to the development of the new courtyard, we hope it will become a base for markets and other events.
+“Interpretation will also be added in the near future to tell the castle’s rich story to both residents and visitors. This will help develop an educational visitor experience that can be enjoyed by people of all ages.”
+‌
+Swansea Castle’s history includes the story of medieval Welsh warrior William Cragh, known as “William the Scabby”, who was apparently miraculously brought back to life after being executed within sight of the castle in 1290 for killing 13 men.
+That story and others will feature on information panels due to be put in place at the castle next year.
+‌
+Consideration is also being given to setting up a Friends of Swansea Castle group which could help lead public tours of the attraction in the future.
+Swansea Castle, which overlooked the sea and commanded a major crossing point on the River Tawe originally of earth and timber construction, was strategically placed to spread Norman power.
+Article continues below
+Henry de Beaumont, who founded the castle, died in 1119 after an eventful life which is said to have included time spent with William the Conqueror on his 1068 campaign in the Midlands.
+GET MORE FROM US
+Choose Wales Online as a 'Preferred Source' on Google News for quick access to the news you value.
+‌
+Cadw
+Swansea
+Welsh Government
+
+=== SOURCE: https://www.britishlistedbuildings.co.uk/wa-11568-swansea-castle-castle FAILED The read operation timed out
+
+=== SOURCE: https://www.swansea.gov.uk/swanseacastle FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.swansea.gov.uk/welshprinces FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.swansea.gov.uk/article/10724/Life-after-the-Lords-of-Gower---20th-century FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.swansea.gov.uk/demowbrayyears FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.swansea.gov.uk/morewelshrebels FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.swansea.gov.uk/article/10734/Life-after-the-Lords-of-Gower FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.swansea.gov.uk/article/10730/Life-after-the-Lords-of-Gower---19th-century
+https://www.southwales-eveningpost.co.uk/VIDEO-history-Swansea-Castle-told-walls/story-24678152-detail/story.html
+https://www.geograph.org.uk/search.php?i=2733574
+https://web.archive.org/web/20160304084617/http://swansea.tourism.cx/swansea-castle.html
+https://llandeilo.org/rhys_ap_gruffudd.php

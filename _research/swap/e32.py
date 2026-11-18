@@ -1,0 +1,16 @@
+E=[
+("Gruffudd paid homage and a heavy fine, but he lost no land.[[cite:k4-gcynan-wiki]]","Gruffudd paid homage and a heavy fine, but he lost no land.[[cite:g04-lloyd-gcynan]]"),
+("Talodd Gruffudd wrogaeth a dirwy drom, ond ni chollodd dir.[[cite:k4-gcynan-wiki]]","Talodd Gruffudd wrogaeth a dirwy drom, ond ni chollodd dir.[[cite:g04-lloyd-gcynan]]"),
+("In 1120 Gruffudd made sure that his own choice, David the Scot, was consecrated bishop of Bangor, after the see had stood almost empty for twenty years.[[cite:k4-gcynan-wiki]]",
+ "In 1120, after some twenty years of deadlock over the see of Bangor, Gruffudd won the election of a cleric named David as its bishop, and Henry I agreed to the choice.[[cite:g04-lloyd-gcynan]]"),
+("Yn 1120 sicrhaodd Gruffudd fod ei ddewis ei hun, Dafydd yr Albanwr, yn cael ei gysegru’n esgob Bangor, wedi i’r esgobaeth fod bron yn wag am ugain mlynedd.[[cite:k4-gcynan-wiki]]",
+ "Yn 1120, wedi tua ugain mlynedd o anghytundeb am esgobaeth Bangor, sicrhaodd Gruffudd ethol clerigwr o’r enw Dafydd yn esgob, a chytunodd Harri I â’r dewis.[[cite:g04-lloyd-gcynan]]"),
+("Gruffudd and his wife Angharad, daughter of Owain ab Edwin, had three sons, Cadwallon, Owain and Cadwaladr. Their daughter Susanna married Madog ap Maredudd, prince of Powys, Ranulht married Madog ab Idnerth, and Gwenllian married Gruffudd ap Rhys of Deheubarth. Cadwallon fell in a battle against Powys near Llangollen in 1132.[[cite:k4-gcynan-wiki]]",
+ "Gruffudd and his wife Angharad, daughter of Owain ab Edwin, had three sons, Cadwallon, Owain and Cadwaladr, and five daughters. Their daughter Susanna married Madog ap Maredudd, prince of Powys, and Gwenllian married Gruffudd ap Rhys of Deheubarth. Cadwallon fell in a battle against Powys near Llangollen in 1132.[[cite:g04-lloyd-gcynan]]"),
+("Cafodd Gruffudd a’i wraig Angharad, merch Owain ab Edwin, dri mab, Cadwallon, Owain a Chadwaladr. Priododd eu merch Susanna â Madog ap Maredudd, tywysog Powys, priododd Ranulht â Madog ab Idnerth, a phriododd Gwenllian â Gruffudd ap Rhys o Ddeheubarth. Syrthiodd Cadwallon mewn brwydr yn erbyn Powys ger Llangollen yn 1132.[[cite:k4-gcynan-wiki]]",
+ "Cafodd Gruffudd a’i wraig Angharad, merch Owain ab Edwin, dri mab, Cadwallon, Owain a Chadwaladr, a phum merch. Priododd eu merch Susanna â Madog ap Maredudd, tywysog Powys, a phriododd Gwenllian â Gruffudd ap Rhys o Ddeheubarth. Syrthiodd Cadwallon mewn brwydr yn erbyn Powys ger Llangollen yn 1132.[[cite:g04-lloyd-gcynan]]"),
+("He died in his bed, and Angharad outlived him by twenty-five years. Later tradition gave him a part in setting the order of the Welsh bards, and in an eisteddfod at Caerwys.[[cite:k4-gcynan-wiki]]",
+ "He made a pious and peaceful end, with the bishop of Bangor at his bedside, and to Angharad, who outlived him by twenty-five years, he left the profits of the port and ferry of Aber Menai.[[cite:g04-lloyd-gcynan]]"),
+("Bu farw yn ei wely, a bu Angharad fyw bum mlynedd ar hugain ar ei ôl. Rhoddodd traddodiad diweddarach ran iddo yn gosod trefn beirdd Cymru, ac mewn eisteddfod yng Nghaerwys.[[cite:k4-gcynan-wiki]]",
+ "Cafodd ddiwedd duwiol a heddychlon, gydag esgob Bangor wrth ei wely, ac i Angharad, a fu fyw bum mlynedd ar hugain ar ei ôl, gadawodd elw porthladd a fferi Aber Menai.[[cite:g04-lloyd-gcynan]]"),
+]

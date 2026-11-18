@@ -1,0 +1,219 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/3956 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.rca.ac.uk/news-and-events/news/rca-sculpture-building-officially-reopens/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.rca.ac.uk/news-and-events/news/the-new-rca-painting-building-is-now-open/
+TITLE: The New RCA Painting Building is Now Open | Royal College of Art
+Key details
+Date
+25 November 2009
+Author
+RCA
+School, Centre or Area
+School of Arts & Humanities
+Read time
+1 minute
+As the title suggests, the Painting Department is in the midst of great change, moving from South Kensington to Howie Street in Battersea, and into a purpose built building for the first time in its 172-year history. The new Sackler Building will provide working spaces for 56 students, an exchange studio and visiting artist studio, along with seminar rooms, workshops and offices. The building was made possible with a major gift donated by The Dr. Mortimer and Theresa Sackler Foundation.
+Before the new space is divided into painting studios, the Department is staging an exhibition of work by a selection of RCA Painting graduates, staff and visiting lecturers from the past 10 years.&nbsp_place_holder; Exhibiting artists include Nigel Cooke, Sophie von Hellermann, George Shaw, Turner Prize nominees Goshka Macuga and Gillian Carnegie, Varda Caivano, Paul Housley, Chantal Joffe, Phillip Allen, and Daniel Sinsel. When invited to exhibit, the artists were asked to include a piece of work that they felt represented their own practice. Alongside existing work, some artists have produced new paintings in time for the show.
+Professor David Rayson, Head of Painting and his team worked closely with architects Haworth Tompkins on the building's design. This collaborative approach has ensured that the building will house some of the finest new artists’ studios available in the UK today.
+We're Moving is open until 29 November followed by the
+Painting Interim Show from 3 to 10 December - this includes work by current second year Painting students, some work will be for sale.
+Open 11am to 6pm daily. Free admission.
+Royal College of Art Painting Department
+Sackler Building, 14-22 Howie Street, London SW11 4AY
+
+=== SOURCE: https://www.rca.ac.uk/news-and-events/news/new-gates-installed-opening-woo-building-battersea/
+TITLE: New Gates Installed for Opening of the Woo Building Battersea | Royal College of Art
+(opened as https://www.rca.ac.uk/news-and-events/news/new-gates-installed-for-opening-of-the-woo-building-battersea/)
+The gates will be in constant daily use and are required to span a gap over five metres wide and four metres tall. While in architectural terms this is not large scale, in terms of the human it is formidable. They are the first project Lamb has undertaken at this size, and for a setting that is both exposed to the elements and very public. Responding to the practical requirements of the brief, Lamb chose to work with aluminium; a lightweight yet structurally strong material, which is also highly durable and does not easily corrode.
+The choice of aluminium both echoes architectural details of the buildings that surround the gates, as well as the activities which will be taking place within the new Woo Building. Opening on 30 September, the Woo Building houses two programmes from the School of Material: Ceramics & Glass and Jewellery & Metal.
+This new addition to the Battersea campus will provide a centre for world-leading research and teaching, alongside technical facilities to foster innovation for future generations of applied artists. The arrival of these applied arts programmes, which will join the School of Fine Art already located at the Battersea campus, signifies the cross-disciplinary approach found throughout the college, acknowledging both the importance of specialisms and the way that artists, makers and designers are influenced by the practices of others.
+Having researched different forms of aluminium industrially available, Lamb choose to work with two forms of the metal, which could be cut to the required, size and bolted together. He describes his final design for the gates as being like a big Meccano kit. The gates are formed of a frame made from lengths of box section, which is hidden by diagonal cladding formed from lengths of extruded aluminium known as channels.
+To construct the gates, Lamb worked closely with a fabricator, Flux Metal. Usually he prefers to take a hands-on approach to design, and was challenged by having to make the initial plans for the gates on paper. However during fabrication he was able to spend much time on site, adapting and modifying the design as it was being made. Initially, Lamb envisioned the cladding forming a combination of horizontal and vertical lines, however he realised that placing them at 45 degree angles would both strengthen the structure and allow water to run off it more easily.
+When deciding on the aesthetic of the gates, Lamb wanted to retain a truth to the material he was using. To achieve this, he opted to use anodised aluminium; a treatment that creates a thicker layer of oxide on the metal’s surface, which can be dyed due to its porosity. Rather than hiding the metallic qualities of the aluminium, as coating or painting it would, anodising it accentuates them.
+This commission was a departure from Lamb's regular product design practice. After graduating form Design Products at the RCA in 2008, Lamb spent a year designing for Tom Dixon Studio before establishing his own practice. He has established a process- and material-driven approach to design, with an interest in the tension between hand-made or skill-based craft methods and high-tech industrial processes. His designs explore a variety of materials, from the traditional such as wood, granite or steel to the less conventional, such as polystyrene.
+The gates are distinct from much of Lamb’s previous work, which predominantly focuses on furniture design. However a familiarity can be seen in his Anodised Table from 2009, through which he also explored the unique qualities of anodised aluminium, and his Flat Iron Chair , made in 2008, that was also realised with the assistance of Flux Metal.
+
+=== SOURCE: https://www.aim25.ac.uk/cgi-bin/vcdf/detail?coll_id=3057&inst_id=40 FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.rca.ac.uk/documents/444/RCA.ANN.14.WEB.8.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://2020.rca.ac.uk/
+TITLE: RCA2020
+Welcome to RCA2020
+Discover graduate work by Royal College of Art students from around the world. Engage with a programme of events, explore collections by guest curators, and immerse yourself in the thinking of the world’s most talented emerging artists and designers.
+Collections
+From Ear to Ear
+:)
+Cross-College
+Physical Bodies and Virtual Spaces
+Curated by Alma Daskalaki
+School of Design
+Textiles (MA)
+I Graduated From My Bedroom
+Curated by Victor Wang
+Cross-College
+
+=== SOURCE: https://www.rca.ac.uk/news-and-events/news/royal-college-arts-ambitious-battersea-expansion-plans-approved-wandsworth-council/
+TITLE: Royal College of Art’s Ambitious Battersea Expansion Plans Approved by Wandsworth Council | Royal College of Art
+(opened as https://www.rca.ac.uk/news-and-events/news/royal-college-of-arts-ambitious-battersea-expansion-plans-approved-by-wandsworth-council/)
+Key details
+Date
+26 January 2018
+Author
+RCA
+Read time
+2 minutes
+The expansion of the Royal College of Art’s Battersea campus is an important step in RCA’s evolution into a STEAM (Science, Technology, Engineering, Art and Mathematics)-focused postgraduate university. The new building will welcome Arts & Humanities programmes in Sculpture and Contemporary Art Practice, and Design programmes including Design Products, Fashion and Textiles, and Global Innovation Design and Innovation Design Engineering (delivered jointly with Imperial College London). In addition new programmes will be developed to encompass computer and material science, wearable technology, robotics, advanced manufacturing and intelligent mobility.
+The new campus will also house start-up businesses as part of the University's expanded InnovationRCA incubator programme, which will see the number of supported businesses double. The March 2015 report ‘Research to Assess the Nature and Annual Value of Student Start-Ups’, by HEFCE described the RCA as having 'the highest number of student spin-outs with university ownership in recent years in the UK'. Its commercialisation incubator, InnovationRCA, has helped 75 graduates launch 50 start-ups attracting £39 million in funding from investors over the past decade. The new development will help the RCA continue to nurture creative entrepreneurs in areas such as autonomous vehicles, housing, gaming, green design and architecture and design for ageing populations.
+The Battersea development is estimated to require financing of £108 million. In 2016 the Government invested £54 million. The remaining funds will be secured through a mix of philanthropic donations, and RCA investment. A comprehensive fundraising campaign, GenerationRCA, will be launched during 2018 to raise further funds for the Battersea project.
+Royal College of Art Vice-Chancellor Dr Paul Thompson said, “The creation of the new Battersea campus is a landmark moment in the history of the RCA, as we embrace new design and creative disciplines, and offer our students unparalleled studio, workshop and high-tech facilities. It has been a huge privilege working with Herzog & de Meuron on this extraordinary design process; we are delighted by the support we have received from both local and central government in helping us realise an entirely new type of art and design university, which will contribute to the developing cultural quarter in Battersea.”
+Ascan Mergenthaler, Senior Partner, Herzog & de Meuron, said, “The new Battersea campus expansion will be a new centre for the UK and the Royal College of Art’s culture of design innovation and entrepreneurialism at the intersection of science and the arts. Workshops are the nucleus of the College and of the new campus extension. Our design is rooted in the surrounding townscape – it is simple, robust, and flexible, and delivers a formula for the transforming dynamic of the RCA.”
+The design of the new building incorporates a double-height space in which large-scale objects can be assembled, prototyped and displayed or exhibitions presented, providing further opportunities to open up the RCA campus to the public and support an enhanced cultural programme. There will also be a new publicly accessible café and art materials shop. Other public realm improvements are also proposed with improved routes through the site to connect the new building to the surrounding area and public space to enhance the entrance to the building.
+
+=== SOURCE: https://www.rca.ac.uk/study/facilities-support/our-campus/rca-white-city/
+TITLE: Our campus | Royal College of Art
+(opened as https://www.rca.ac.uk/study/the-rca-experience/our-campus/)
+A global creative community
+Home to an international community of designers and artists, London is a global centre for culture, from fashion to film. The city has an array of amazing social and cultural opportunities, with a wide variety of bars, cinemas, theatres and other entertainments.
+“Everyday London for me means diversity and freedom.”
+Luqman
+MA Interior Design, 2025
+RCA Battersea
+The RCA has had its roots in Battersea for over 25 years, and has contributed to this developing cultural quarter in London. As well as world-leading facilities and technical support to underpin our academic teaching, the Battersea campus boasts a rich cultural offering of scheduled talks by leading artists, curators, writers and critics, including the School of Arts & Humanities Research Lecture Series , exhibitions and events.
+The RCA unveiled its new campus in Battersea in 2022 – the most significant campus development in the College’s history.
+Designed by Herzog & de Meuron, the design and innovation campus is the largest investment in transformational space at the RCA to date, and contains further studio and workshop area and exhibition space. These sits alongside the Rausing Research & Innovation Building, which houses the RCA’s Research Centres in Intelligent Mobility , Robotics and Material Culture , the Helen Hamlyn Centre for Design , and InnovationRCA , as well the RCA’s existing Dyson, Woo and Painting Buildings.
+As the world’s leading art and design university ( QS World University Rankings by Subject 2025: Art & Design , 2015–26), the Battersea Campus provides RCA students with the starting point for UK and global creative leaders to change and push the boundaries of their fields.
+360 tours of our Battersea workshops
+Programmes based at Battersea
+2026/27 academic year
+Arts & Humanities MFA
+Arts & Humanities MPhil/PhD
+MRes RCA
+Ceramics & Glass MA
+Computer Science MPhil/PhD
+Contemporary Art Practice MA
+Curating Contemporary Art MA
+Design Products MA
+Innovation Design Engineering MA/MSc (also at Imperial College London)
+Intelligent Mobility MA
+Intelligent Mobility MPhil/PhD
+Jewellery & Metal MA
+Materials Science MPhil/PhD
+Painting MA
+Photography MA
+Print MA
+Sculpture MA
+Service Design MA
+Writing MA
+2027/28 academic year
+Artificial Intelligence & Digital Art MA/MFA
+Arts & Humanities MPhil/PhD
+Ceramics & Glass MA
+Contemporary Art Practice MA/MFA
+Curating Contemporary Art MA
+Design Products MA/MDes
+Digital Narrative Arts MA/MFA
+Information Experience Design MA
+Innovation Design Engineering MA
+Intelligent Mobility MA/MDes
+Intelligent Mobility MPhil/PhD
+Jewellery & Metal MA
+MRes RCA
+Painting MA
+Photography MA
+Print MA
+Sculpture MA
+Writing MA
+Virtual tours: explore in 360
+RCA Kensington
+The Royal College of Art's historic Kensington campus is iconic, located in the 'Albertopolis' district of London, alongside the Victoria and Albert Museum and Imperial College, flanked by Kensington Gardens and Hyde Park – the largest green space in London – and next to the Royal Albert Hall.
+Designed by H T Cadbury Brown and opened in 1962, the heart of the Kensington site is the Modernist Darwin Building, named for post-war Rector Robin Darwin (grandson of Charles Darwin).
+Alongside taught programmes, in Kensington you'll find the RCA's extensive Library , including Special Collections and the Colour Reference Library; extensive Technical Services resources; Student Support and the Students' Union .
+Discover the RCA Special Collections
+Programmes based at Kensington
+2026/27 academic year
+Architecture MA
+Architecture MPhil/PhD
+City Design MA
+Communication MPhil/PhD
+Creative Education MEd
+Design MPhil/PhD
+Design Futures MDes
+Design Practice MArch
+Environmental Architecture MA
+Fashion MA
+Interior Design MA
+Textiles MA
+History of Design MA (and at the V&A Museum)
+History of Design MPhil/PhD (and at the V&A Museum)
+2027/28 academic year
+Animation MA
+Architecture MArch
+Architecture MPhil/PhD
+Architecture & Spatial Practice Grad Dip
+Art & Design Grad Dip
+Design Futures MA
+Design MPhil/PhD
+Design Practice MArch
+Environmental Architecture & Urban Design MA
+Fashion MA
+History of Design MA (and at the V&A Museum)
+Interior Design MA
+MRes Healthcare
+Service Design MA
+Sound Practice MA
+Textiles MA
+Visual Communication MA
+Kensington transformation
+From August 2025, we are embarking upon a series of refurbishment works at our Kensington campus. These involve making essential repairs to some areas of our much loved heritage buildings and improving our facilities for future generations of RCA students and staff, as part of our future plan to become a two campus university based in Kensington and Battersea in 2027.
+During these works, we can expect some noise and alternative access routes at times on our campuses and will strive to minimise disruption to our students as far as we possibly can. Throughout the year we’ll be keeping our community fully up-to-date with any changes and listening to feedback. None of these works will alter the delivery of ou
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.rca.ac.uk/schools/
+https://www.rca.ac.uk/studying-at-the-rca/facilities/locations/college-buildings/
+https://www.cityandguildsartschool.ac.uk/news/school_news/modern_painters
+https://web.archive.org/web/20140228073945/http://www.cityandguildsartschool.ac.uk/news/school_news/modern_painters
+https://www.rae.ac.uk/results/qualityProfile.aspx?id=63&type=uoa
+https://rca.ac.uk/
+https://www.hesa.ac.uk/data-and-analysis/students/where-study
+https://rca-media2.rca.ac.uk/documents/RCA_Charter_2021.pdf
+https://web.archive.org/web/20151007033649/https://www.rca.ac.uk/news-and-events/news/rca-sculpture-building-officially-reopens/
+https://www.rca.ac.uk/news-and-events/news/renaming-of-the-painting-building/
+https://rca-media2.rca.ac.uk/documents/RCA_Annual_Report_2024-25.pdf
+https://etheses.whiterose.ac.uk/id/eprint/12801/
+https://web.archive.org/web/20190603075935/https://www.rca.ac.uk/documents/444/RCA.ANN.14.WEB.8.pdf
+https://web.archive.org/web/20160303222051/http://www.aim25.ac.uk/cgi-bin/vcdf/detail?coll_id=3057&inst_id=40
+https://web.archive.org/web/20150905062710/http://www.rca.ac.uk/studying-at-the-rca/facilities/locations/college-buildings/
+https://web.archive.org/web/20180930052015/http://www.rae.ac.uk/results/qualityProfile.aspx?id=63&type=uoa
+https://doi.org/10.1017%2FS1359135506000029
+https://doi.org/10.1093%2Fref:odnb%2F3956
+https://journals.cambridge.org/action/displayAbstract?fromPage=online&aid=510924
+https://www.getty.edu/vow/ULANFullDisplay?find=&role=&nation=&subjectid=500213543
+https://lux.collections.yale.edu/view/group/1b3792d2-e11c-4c1d-b5ac-f2578babe0ed
+https://news.bbc.co.uk/1/hi/magazine/7292252.stm
+https://www.theguardian.com/education/2015/aug/24/fashion-school-ranking-students-central-saint-martins-csm
+https://web.archive.org/web/20110722013242/http://www.architecture.com/LibraryDrawingsAndPhotographs/Albertopolis/TheStoryOf/RoyalCollegeOfArt/RoyalCollegeOfArt.aspx
+https://www.bdonline.co.uk/wright-and-wright%E2%80%99s-rca-sculpture-department-refurb/3131922.article
+https://www.dezeen.com/2009/12/02/the-sackler-building-by-haworth-tompkins/
+https://vimeo.com/7822996
+https://www.dezeen.com/2012/09/28/the-dyson-building-by-haworth-tompkins/
+https://www.architectural-review.com/buildings/london-schools-part-one-royal-college-of-art-by-haworth-tompkins/8643316.article
+https://www.retail-jeweller.com/business/rca-opens-state-of-the-art-woo-building-for-jewellery-students/5079631.article
+https://www.rcasociety.net/home
+https://www.ikonlondonmagazine.com/what-is-the-royal-college-of-art-generationrca/
+https://www.thegazette.co.uk/London/issue/26774/page/4987
+https://www.businessoffashion.com/education/rankings/2015/masters
+https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0157325&CON_LNG=ENG
+https://collections.tepapa.govt.nz/agent/7230
+https://www.moma.org/artists/20722
+https://www.topuniversities.com/university-subject-rankings/art-design
+https://www.topuniversities.com/university-subject-rankings/art-history
+https://www.nli.org.il/en/authorities/987007267367205171
+https://www.uarctic.org/members/member-profiles/
+https://www.uarctic.org/about-us/
+https://www.uarctic.org/activities/north2north/
+https://collection.sciencemuseumgroup.org.uk/people/ap25340/science-and-art-department
+https://www.alivingpast.ca/BensonsP.pdf
+https://paperspast.natlib.govt.nz/newspapers/ESD18891126.2.21
+https://architecture.arthistoryresearch.net/architects/caple-william-henry-dashwood

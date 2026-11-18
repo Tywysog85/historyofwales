@@ -1,0 +1,81 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/2269 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-2269 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-899 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-49265 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-7560 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14380 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-6988 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-6986 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-4996 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://archive.org/details/lifeofbishopwilf0000eddi/page/82/mode/2up
+https://archive.org/details/conversionofbrit0000york
+https://archive.org/details/southsaxons0000unse
+https://archive.org/details/medievalschoolsf0000orme/page/n7/mode/2up
+https://www.gutenberg.org/cache/epub/657/pg657-images.html
+https://www.gutenberg.org/files/38326/38326-h/38326-h.html
+https://www.earlyenglishlaws.ac.uk/facsimile/northu_liebermann/https:%2F%2Fwww.earlyenglishlaws.ac.uk%2Fmanifest%2Fliebermann%2Fitem%2F360_p.380
+https://orca.cardiff.ac.uk/id/eprint/116845/
+https://doi.org/10.1111%2Fj.1468-229X.2008.00420.x
+https://doi.org/10.1111%2F1468-2281.00050
+https://doi.org/10.1017%2FS0022046900061832
+https://doi.org/10.1353%2Fjla.0.0018
+https://doi.org/10.1111%2Fj.1468-0254.2009.00258.x
+https://doi.org/10.2307%2F2847433
+https://doi.org/10.1017%2FS0022046900064356
+https://doi.org/10.1093%2Fref:odnb%2F899
+https://doi.org/10.1093%2Fref:odnb%2F2269
+https://doi.org/10.1093%2Fres%2FVII.25.1
+https://doi.org/10.1017%2FS0263675107000014
+https://doi.org/10.1111%2F1468-0254.00018
+https://doi.org/10.2307%2F2864782
+https://doi.org/10.1017%2FS0038713400209305
+https://doi.org/10.1093%2Fref:odnb%2F49265
+https://doi.org/10.2307/j.ctv136bvsn
+https://doi.org/10.1038%2Fs41586-022-05247-2
+https://doi.org/10.3989%2Fasclepio.2009.v61.i1.278
+https://doi.org/10.1632%2F459354
+https://doi.org/10.1017%2FS0009640700120566
+https://doi.org/10.1093/ref:odnb/8375
+https://doi.org/10.1093%2Fref:odnb%2F8375
+https://doi.org/10.1093/ref:odnb/52344
+https://doi.org/10.1093%2Fref:odnb%2F52344
+https://doi.org/10.1484%2Fm.sem-eb.3.3720
+https://doi.org/10.1093/ehr/cex370
+https://doi.org/10.1093%2Fehr%2Fcex370
+https://doi.org/10.1093/ehr/117.473.889
+https://doi.org/10.1093%2Fehr%2F117.473.889
+https://doi.org/10.1093%2Fref:odnb%2F7560
+https://doi.org/10.1111/j.1468-229X.2007.00389.x
+https://doi.org/10.1111%2Fj.1468-229X.2007.00389.x
+https://doi.org/10.1080%2F00393276908587447
+https://doi.org/10.1017/9781108942898
+https://doi.org/10.1080%2F0015587X.2020.1721844
+https://doi.org/10.1093%2Fref:odnb%2F14380
+https://doi.org/10.2307/j.ctv136bvsn.19
+https://doi.org/10.1093%2Fref:odnb%2F6988
+https://doi.org/10.1093%2Fref:odnb%2F6986
+https://doi.org/10.1093%2Fref:odnb%2F4996
+https://doi.org/
+https://doi.org/10.1017%2FS0263675100004701
+https://doi.org/10.1017%2FS0017816000027012
+https://doi.org/10.2307%2Fj.ctv136bvsn
+https://doi.org/10.1515%2F9780691220772
+https://doi.org/10.1017%2F9781108942898
+https://doi.org/10.1017%2FS0263675100001253
+https://doi.org/10.4324%2F9780203447307
+https://doi.org/10.2307%2Fj.ctv136bvsn.19
+https://doi.org/10.33063%2Fdiva-401054
+https://doi.org/10.1515%2F9783110630961-003
+https://www.cambridge.org/core/books/elves-in-anglosaxon-england/EB41426EF8DEA4089CA792867E16F2FB

@@ -1,0 +1,3 @@
+=== SOURCE: https://www.wru.co.uk/12750_14256.php?player=25978&includeref=dynamic FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://cricketarchive.com/Archive/Players/102/102356/Minor_Counties_Championship_Matches.html FAILED HTTP Error 403: Forbidden

@@ -1,0 +1,219 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9706
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+9706
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+05/08/1991
+Date of Amendment
+Name of Property
+Town Hall & Market Buildings
+Address
+Location
+Unitary Authority
+Carmarthenshire
+Community
+Newcastle Emlyn
+Town
+Locality
+Easting
+230893
+Northing
+240724
+Street Side
+Location
+Prominently sited at centre of town, on former market place at junction with Castle Street.
+Description
+Broad Class
+Civil
+Period
+History
+Dated 1892, designed by David Jenkins of Llandeilo.
+Exterior
+Market hall with public hall above and attached office wing. Grey rubble stone with ashlar dressings and steel slate roofs. L-plan, 2 storeys, in mixed style combining Jacobean main gable with round-arched and segmental-arched windows and a pyramid roofed S end tower with outsize ogee-domed lantern.
+Main range has market and public library below with hall above. Coped W gable with carved square shoulder blocks with ball finials, kneelers below apex which has concave curved sides and semicircular shell pediment with finial. Apex date plaque 1892. Triplet of arched first floor windows with 2-light timber tracery and 2 arched ground floor doorways, now windows, ashlar quoins. At N end, a one-window projection with hipped roof and apex red brick stack. Main roof is half-hipped to rear with outside stairs to arched upper door. Sides have 3 plain cambered-head sashes above and various openings below, some altered. N side has slate-roofed shelter on thin iron columns and S side angle to S wing was formerly similarly roofed.
+S wing has 3-window range to street and then square S end tower with steep pyramid roof, arch-headed dormers with cusped timber single lights, and timber square lantern with louvres below clock-faces with overhanging arched timber hoods and octagonal leaded ogee cap. Upper windows are segmental-headed 4-pane sashes on W side, 3 and then one to tower, ground floor has 4 blocked windows and arched doorway to tower with small window to right. S end has 4-pane window below and 8-pane above, broken through ashlar sill band. Ashlar quoins. Chamfered SE angle.
+Old photographs show a considerable amount of ornamental applied timber decoration to tower dormers and lower part of clock tower, now plainly louvred.
+Interior
+Reason for designation
+Group value
+Sources
+Aberteifi a rhan isaf Dyffryn Teifi, 1989, 137.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://gatehouse-gazetteer.info/Welshsites/259.html
+TITLE: Emlyn (The Gatehouse Record)
+Emlyn (The Gatehouse Record)
+GATEHOUSE
+The comprehensive gazetteer and bibliography of the medieval castles, fortifications and palaces of England, Wales, the Islands.
+Home
+The listings
+Help
+List of Licences to Crenellate
+Murage
+Distribution Maps
+Statistics
+Essays '
+,ANCHOR, 'other', ANCHORALIGN, 'UR', 'UL', ANCHORX, 140, STICKY, MOUSEOFF, WRAP, CELLPAD, 5, TIMEOUT, 1000);" onMouseOut="return nd();">Other Info
+General Texts
+Gazetteers
+Journals
+Primary Sources
+Newsfeeds '
+,ANCHOR, 'book', ANCHORALIGN, 'UR', 'UL', ANCHORX, 140, STICKY, MOUSEOFF, WRAP, CELLPAD, 5, TIMEOUT, 1000);" onMouseOut="return nd();">Books
+Links
+Downloads
+Contact
+Newsletters
+About the Author '
+,ANCHOR, 'contact', ANCHORALIGN, 'UR', 'UL', ANCHORX, 140, STICKY, MOUSEOFF, WRAP, CELLPAD, 5, TIMEOUT, 1000);" onMouseOut="return nd();">Contact
+Print Page
+Next Record
+Previous Record
+Back to list
+Emlyn
+In the historic county of Uncertain.
+Modern authority of .
+Preserved county of Dyfed.
+Emlyn has been described as a probable Uncertain .
+There are uncertain remains .
+Description
+Emlyn, and a castle therein, are mentioned in Pipe Rolls, 1184-1204. In Pen MS. 20 (but in no other manuscript), Newcastle in Emlyn is said to have been attacked and captured in 1215. But according to Rot. Parl., 12 Ed. II (1319) (in Cole, Documents Ill. of English History in Thirteenth and Fourteenth Centuries, pp. 47-8), Newcastle-Emlyn was built by Maredudd ap Rhys Gryg who was enfeoffed of Emlyn by Earl Gilbert Marshall (1234-41). This makes it practically certain that the references to Emlyn in Pen MS. 20 are copyists' errors, since the RB MS. mentions Cardigan in the corresponding context. The castle mentioned in the Pipe Rolls cannot be certainly identified. It was probably either Cenarth Fawr or Cilgerran. The former seems more likely, since it is more centrally placed in the cantref, and Cilgerran is mentioned under its own name as early as 1165. (King and Hogg, 1963, p. 123)
+Emlyn = Cilgerran or Newcastle Emlyn (King and Hogg, 1967)
+Cenarth Fawr , possibly the castle of Emlyn (Renn, 1973)
+Links to archaeological and architectural databases, mapping and other online resources
+Data >
+Maps >
+Data/Maps >
+Air Photos >
+Photos >
+CastleFacts
+Flickr
+Sources of information, references and further reading
+Further information may be available from the holder of the county Historic Environment Record .
+Books
+King, D.J.C., 1983, Castellarium Anglicanum (London: Kraus) p. 561-2
+Renn, D.F., 1973 (2 edn.), Norman Castles of Britain (London: John Baker) p. 139
+Periodical Articles
+Hogg, A.H.A. and King, D.J.C., 1967, 'Masonry castles in Wales and the Marches: a list' Archaeologia Cambrensis Vol. 116 p. 71-132
+Hogg, A.H.A. and King, D.J.C., 1963, 'Early castles in Wales and the Marches: a preliminary list' Archaeologia Cambrensis Vol. 112 p. 77-124
+Brown, R, Allen, 1959, 'A List of Castles, 1154–1216' English Historical Review Vol. 74 p. 249-280 (Reprinted in Brown, R. Allen, 1989, Castles, conquest and charters: collected papers (Woodbridge: Boydell Press) p. 90-121) view online copy (subscription required)
+Primary (Medieval documents or transcriptions of such documents - This section is far from complete, particularly for the major royal castles and the secondary sources should be consulted for full references.)
+Pipe Rolls 1184-89, 1194-1204 (Odo fitz William compensated while Rhys holds land and castle) (see Pipe Roll Society for references)
+Most of the sites or buildings
+recorded in this web site are NOT open to the public and permission
+to visit a site must always be sought from the landowner or tenant.
+It is an offence to disturb a Scheduled Monument without consent. It is a destruction of everyone's heritage to remove archaeological evidence from ANY site without proper recording and reporting.
+Don't use metal detectors on historic sites without authorisation.
+The information on this web page
+may be derived from information compiled by and/or copyright of the Royal
+Commission on the Ancient and Historic Monuments of Wales ,
+the four
+welsh archaeological trusts and other individuals and organisations. It may also contain Designated Historic Asset Descriptive Information from The Welsh Historic Environment Service (Cadw), licensed under the Open Government Licence .
+All the sources given should be consulted to identify the original
+copyright holder and permission obtained from them before use of
+the information on this site for commercial purposes.
+The author and compiler of Gatehouse does not receive any income from the site and funds it himself. The information within this site is provided freely for educational purposes only.
+The bibliography owes much to various bibliographies produced by
+John Kenyon for the Council
+for British Archaeology , the Castle Studies Group and others.
+Suggestions for finding online and/or hard copies of bibliographical sources can be seen at this link .
+Minor archaeological investigations, such as watching brief reports, and some other 'grey' literature is most likely to be held by H.E.R.s but is often poorly referenced and is unlikely to be recorded here, or elsewhere, but some suggestions can be found here .
+Please help to make this as
+useful a resource as possible by contacting
+Gatehouse if you see errors, can add information or have suggestions for improvements in functality and design.
+Help is acknowledged .
+This record last updated 10/07/2016 04:48:48
+Home |
+Books | Links
+| The Fortifications and Castles | Help | Downloads
+| Author Information | Contact
+¤¤¤¤¤
+
+=== SOURCE: https://biography.wales/article/s-PUDD-ADA-1836
+TITLE: PUDDICOMBE, ANNE ADALISA ('Allen Raine'; 1836 - 1908), novelist | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-PUDD-ADA-1836.html)
+PUDDICOMBE, ANNE ADALISA ('Allen Raine'; 1836 - 1908), novelist | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+PUDDICOMBE, ANNE ADALISA ('Allen Raine'; 1836 - 1908), novelist
+Name: Anne Adalisa Puddicombe
+Pseudonym: Allen Raine
+Date of birth: 1836
+Date of death: 1908
+Spouse: Beynon Puddicombe
+Parent: Benjamin Evans
+Parent: Letitia Grace Evans (née Morgan)
+Gender: Female
+Occupation: novelist
+Area of activity: Literature and Writing
+Author: David Jenkins
+Born 6 October 1836 in Bridge Street, Newcastle Emlyn, Carmarthenshire, the eldest child of Benjamin and Letitia Grace Evans. Her father was a lawyer, and a grandson of David Davis of Castellhywel (1745 - 1827), whilst her mother was the daughter of Thomas Morgan, a surgeon of Newcastle Emlyn, and grand-daughter of Daniel Rowland of Llangeitho (1713 - 1790).
+During childhood she attended a school at Carmarthen, and from 1849 to 1851, she was educated with the family of Henry Solly, Unitarian minister at Cheltenham. During the years 1851-6 she resided with her sister at Southfields, near Wimbledon. She learned French and Italian and was a capable musician. In 1856 she returned to Wales, and there spent the next sixteen years.
+On 10 April 1872, at Penbryn church, Cardiganshire, she married Beynon Puddicombe, foreign correspondent of Smith Payne's Bank, London. For the following eight years they lived at Addiscombe, near Croydon, and then at Winchmore Hill, Middlesex. In February 1900, as her husband suffered from a mental affliction, she removed him to Bron-môr, Traeth-saith, Cardiganshire, where, on 29 May 1906, he died. She continued to reside there until her death on 21 June 1908. Both were buried in Penbryn churchyard.
+In her youth, with the help of a few friends, she published a short-lived periodical called Home Sunshine , which was printed at Newcastle Emlyn. In 1894 she shared a prize offered at the Caernarvon national eisteddfod for a serial dealing with Welsh life, and this was later published in the North Wales Observer under the title 'Ynysoer.' In June 1896 she finished writing a novel called ' Mifanwy ,' but having had it rejected by six publishers, she changed the title to ' A Welsh Singer , by Allen Raine.' She dramatised this novel, but it was only performed on one occasion. After this she produced one novel after another in quick succession, Torn Sails , 1898; By Berwen Banks , 1899; Garthowen , 1900; A Welsh Witch , 1902; On the Wings of the Wind , 1903; Hearts of Wales , 1905; and Queen of the Rushes , 1906 (which depicts a number of incidents of the religious revival of 1904 and 1905). Published posthumously were Neither Store-house nor Barn , 1908 (which had already appeared in serial form in the Cardiff Times ); All in a Month , 1908 (treating of her husband's malady); Where Billows Roll , 1909; Under the Thatch , 1910 (dealing with cancer, from which the author died). In 1909 there was published An Allen Raine Birthday Book . She contributed a number of short stories to various periodicals, and in Wales , 1897, vol. iv, there appears an English translation by her of Ceiriog 's poem 'Alun Mabon.'
+Author
+Dr David Jenkins , (1912 - 2002)
+Sources
+D. L. Thomas, Puddicombe, Mrs. Anne Adalisa, writing under the pseudonym of Allen Raine (1836–1908) , Oxford Dictionary of National Biography , 1912
+South Wales Daily News , 23 June 1908
+Western Mail , 23 June 1908
+Yr Ymofynnydd , September 1908
+Wales, the National Magazine for the Welsh People , May 1911
+Further Reading
+Juliet Larsen, Allen Raine - a distinctive female voice in Wales
+Sally Roberts Jones, Puddicombe [née Evans], Anne Adalisa [pseud. Allen Raine] (1836–1908) , Oxford Dictionary of National Biography , 2004
+Wikipedia Article: Allen Raine
+Works
+Allen Raine, A Welsh singer (London 1897)
+Additional Links
+VIAF: 75356354
+Wikidata: Q4731836
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Jenkins, D., (1959). PUDDICOMBE, ANNE ADALISA ('Allen Raine'; 1836 - 1908), novelist. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-PUDD-ADA-1836
+Copy to Clipboard
+-->
+
+=== SOURCE: https://www.newcastleemlyntowncouncil.co.uk/nceTownCouncil/council-information
+TITLE: Cyngor Tref Castell Newydd Emlyn | Newcastle Emlyn Town Council - Newcastle Emlyn Council Information
+Cyngor Tref Castell Newydd Emlyn | Newcastle Emlyn Town Council - Newcastle Emlyn Council Information
+skip to main content
+COUNCIL INFORMATION
+The Town Council meets once as month in Cawdor Hall, Newcastle Emlyn. Meetings are held on the third Thursday of every month at 7.00pm (excluding the months of August and December). All meetings of the Town Council are open to the public but occasionally they will be excluded when confidential matters have to be discussed. Members of the public can address the Town Council by prior arrangement via the Clerk giving 10 days notice.
+There are ten Town Councillors who make up Newcastle Emlyn Town Council. In May each year the Council holds its Annual meeting and Mayor-Making Ceremony and one of the Councillors is elected to the position of Mayor, and another to the position of Deputy Mayor.
+Minutes of every meeting are made available on this website once they have been passed by the Council at the following meeting.
+Our Strategic Documents are also available for you to view.
+Town
+Councillors
+Minutes and
+Agendas
+Strategic
+Documents
+Council
+Committees
+Mayors
+Past & Present
+Enhancement
+Plans
+Town Council
+Annual Account Audit
+Policies

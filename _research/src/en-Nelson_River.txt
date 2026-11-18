@@ -1,0 +1,80 @@
+=== SOURCE: https://doi.org/10.1038%2Fs41467-021-27228-1
+TITLE: Recent changes to Arctic river discharge | Nature Communications
+(opened as https://www.nature.com/articles/s41467-021-27228-1?error=cookies_not_supported&code=f329ddbc-cfa5-4474-897c-aa1c921c5830)
+Recent changes to Arctic river discharge
+Download PDF
+Download PDF
+Abstract
+Arctic rivers drain ~15% of the global land surface and significantly influence local communities and economies, freshwater and marine ecosystems, and global climate. However, trusted and public knowledge of pan-Arctic rivers is inadequate, especially for small rivers and across Eurasia, inhibiting understanding of the Arctic response to climate change. Here, we calculate daily streamflow in 486,493 pan-Arctic river reaches from 1984-2018 by assimilating 9.18 million river discharge estimates made from 155,710 satellite images into hydrologic model simulations. We reveal larger and more heterogenous total water export (3-17% greater) and water export acceleration (factor of 1.2-3.3 larger) than previously reported, with substantial differences across basins, ecoregions, stream orders, human regulation, and permafrost regimes. We also find significant changes in the spring freshet and summer stream intermittency. Ultimately, our results represent an updated, publicly available, and more accurate daily understanding of Arctic rivers uniquely enabled by recent advances in hydrologic modeling and remote sensing.
+Similar content being viewed by others
+A Machine Learning-Reconstructed Dataset of River Discharge, Temperature, and Heat Flux into the Arctic Ocean
+Article
+Open access
+17 July 2025
+Increasing river sediment concentration and flux across the pan-Arctic
+Article
+13 April 2026
+Resolving the changing pace of Arctic rivers
+Article
+24 December 2025
+Explore related subjects
+Discover the latest articles and news in related subjects.
+Hydrology
+Permafrost Dynamics and Climate Change Impact
+Introduction
+Arctic rivers supply water and energy for over 50 million people 1 and convey freshwater, heat, and terrigenous material (e.g., sediment, nutrients, and carbon) to regulate the biological productivity of both inland and coastal ecosystems 2 , 3 . Arctic river freshwater impacts the thermohaline circulation in the North Atlantic, which further affects the global climate as a vital part of earth’s general circulation 4 . Here, the term Arctic river refers to all rivers eventually draining into the Arctic Ocean, Bering Strait, and the Hudson, James, and Ungava Bays (HJUBs) and excluding the Greenland Ice Sheet, with a total drainage area of 22.1 million km 2 . Previous studies have shown that Arctic hydrology is disproportionally affected by climate change due to the high sensitivity of its cryospheric components to climate warming and Arctic amplification 5 , 6 . Therefore, alterations in Arctic rivers can significantly impact societal and ecosystem functions, feedback with the global climate, and create increased uncertainty for future global climate conditions.
+River discharge (a.k.a. flow rate or streamflow, the volumetric flux through rivers per unit time) integrates all hydrologic processes of upstream watersheds, defines a river’s carrying capacity, and is perhaps the single most important measurement needed to understand a river 7 . However, our knowledge of Arctic river discharge remains limited due to a lack of trusted, comprehensive, and publicly available data. Stream gauging is a mature technology to monitor river discharge automatically, but the translation from automated stage measurements to river discharge estimates is susceptible to errors stemming from out of bank flows, shifting channel geometry, poor under-ice calibration, infrequent site access, and most importantly the often violent ice breakup period 7 , 8 . Furthermore, publicly available and up-to-date gauges in the pan-Arctic region have declined dramatically since the mid-1980s 9 , 10 , 11 . Domestic and international politics partially lead to this gauge decline, and we acknowledge that our use of satellite data is an active circumvention of those politics. For a period of rapid warming 1984–2018 12 , there are approximately 1,300 Arctic gauges with publicly available daily data, and only 293 (23.2%) of these are more than 90% temporally complete. This gauge monitoring system is also spatially biased, with more than 89% of these gauges located in North America and all gauges subject to data access policies of the organization that maintains them. While previous studies 6 , 13 , 14 , 15 , 16 have investigated recent changes in Arctic hydrology under climate change, they have mostly relied on these biased gauge data. Therefore, a spatially and temporally comprehensive picture of recent changes in pan-Arctic river discharge is absent in our current knowledge.
+It is now possible to provide a spatially and temporally comprehensive picture of river discharge by combining gauges with orbital satellites and hydrologic modeling. Satellites provide needed primary data to improve understanding of Arctic hydrology 7 , especially considering recent breakthroughs in remotely sensed discharge inversion algorithms 17 , 18 , 19 , development of global hydrologic datasets 20 , 21 , 
+
+=== SOURCE: https://lux.collections.yale.edu/view/place/1dc41dc4-0ef4-492d-9a8f-a434df3ff2d4 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://atlas.nrcan.gc.ca/site/english/learningresources/facts/rivers.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://earthtrends.wri.org/maps_spatial/maps_detail_static.cfm?map_select=395&theme=2 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://briarpatchmagazine.com/articles/view/flooded-and-forgotten FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://geogratis.gc.ca/api/en/nrcan-rncan/ess-sst/7b309ad9-9398-51d4-89d2-32b3871ec3ab.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www4.rncan.gc.ca/search-place-names/unique/GAVWD FAILED The read operation timed out
+
+=== SOURCE: https://atlas.nrcan.gc.ca/site/english/toporama/index.html
+TITLE: Toporama | Natural Resources Canada
+(opened as https://atlas.nrcan.gc.ca/toporama/en/index.html)
+﻿
+Toporama | Natural Resources Canada
+Help us to keep improving our application! Please send feedback to NRCan.geogratis-geogratis.RNCan@canada.ca
+Questions? Contact geoinfo@nrcan-rncan.gc.ca .
+var defPreFooter = document.getElementById("def-preFooter");defPreFooter.outerHTML = wet.builder.preFooter({"dateModified":"2021-01-26","showFeedback":"https://contact-contactez.nrcan-rncan.gc.ca/index.cfm?st=5&cat=2837&scat=-1&lang=eng","showShare":["email","facebook","linkedin","twitter"]});
+
+=== SOURCE: https://www.mhs.mb.ca/docs/mb_history/08/hudsonbayrailway.shtml
+TITLE: Manitoba History: Port Nelson and the Hudson Bay Railway
+Manitoba History: Port Nelson and the Hudson Bay Railway
+Manitoba History : Port Nelson and the Hudson Bay Railway
+by David Malaher
+Bristol Aerospace Inc., Winnipeg
+Manitoba History , Number 8, Autumn 1984
+This article was published originally in Manitoba History by the Manitoba Historical Society on the above date. We make this online version available as a free, public service. As an historical document, the article may contain language and views that are no longer in common use and may be culturally sensitive in nature.
+Please direct all inquiries to webmaster@mhs.mb.ca .
+Help us keep
+history alive!
+“The newness of this terminal-in-the-making greets the traveller in startling contrast to the mouldering and historic posts along the route ... just travelled, and the raw state of the unfinished construction strikes a note of discord in the harmony of these wilds. Man’s work here appeared like a gost in the canvas of nature’s picture, or a warning of a new order of things to break the spell of centuries of silence.” [ 1 ]
+So wrote F. N. Kitto of the Natural Resources Branch, Department of the Interior, after he saw Port Nelson in the summer of 1918. Fifty-six years later a group of high school students from Gillam visited the “ghost town” of Port Nelson and, according to the man who led their party, Bob Bishop, they expressed sentiments similar to those of Kitto; they voiced “admiration for the men who, fighting insects in the brief summer and braving vicious wind from the Bay in winter, cleared [the] townsite and did so much building.” [ 2 ] Both Kitto and the Gillam students were remarking on the buildings erected at Nelson between 1912 and 1917 as part of the effort to make the site the grain terminal and harbour for the Hudson Bay Railway.
+General map - 8 August 1914.
+Source: Public Archives of Canada
+The story of the Hudson Bay Railway has been told many times, but major accounts such as those of A. H. de Tremaudan, Howard A. Fleming, G. R. Stevens and Grant MacEwan do not provide very much information on just how the port at the end of the line was chosen, on how much work was done at Port Nelson, and on the engineering difficulties associated with that work. [ 3 ] This article will concentrate on these three themes and perhaps bring to light a forgotten aspect of the history of Northern Manitoba.
+Nelson rather than Churchill was originally chosen as the terminus for the Hudson Bay Railway because it was believed that it would cost less to develop the former than the latter. Three months before the federal election of 1908, Engineer John A. Armstrong of the Department of Railways and Canals received instructions to carry out surveys for lines between both The Pas and Churchill and The Pas and Nelson, and to provide estimates of the cost of constructing harbours at Churchill and Nelson. [ 4 ] A year later Armstrong submitted his report; in the meantime Prime Minister Wilfred Laurier had been able to tell the electorate that his Government, if returned to power, would be able to continue planning the Hudson Bay Railway.
+Armstrong did not recommend either Nelson or Churchill. However, he did advise that Nelson should not be rejected before accurate surveys of the route to that site were made. The Deputy Minister of his Department, Mr. J. M. Butler, added some estimates to Armstrong’s report which indicated that the amount of money required to build the railway to, and a port at, Nelson would be $21 million, compared with $25 million for building the railway to and a port at Churchill. [ 5 ] By the fall of 1910, when construction of the Railroad began from The Pas, no decision on the terminus had been made, but Nelson appears to have been the favoured site.
+Nelson was finally chosen to be the port in the autumn of 1912. By that time, of course, Laurier and the Liberal government had been replaced by a Conservative one led by Robert Borden. By that time, too, Manitoba’s northern boundary had been extended to its present location, which meant that the port would be located in that province; Ontario had sought to have its boundary extended westward to include the mouth of the Nelson, but it was granted instead an easement of approximately two hundred square miles along the Hayes River and the south shore of the Nelson estuary. Most important, by then—actually in the summer of 1912—port specialist H. T. Hazen had surveyed both the Churchill and Nelson sites and, despite the preferences of mariners for the former, had recommended the latter. [ 6 ] It seemed just a matter of time before Nelson would become a major northern centre. But time brought immense engineering problems and World War One, and the combined influence of these meant that the plans for Nelson were never realized.
+Hazen and his crew stayed for the winter of 1912-13 at Port Nelson. After erecting log cabins, they conducted surveys and soundings over the ice. Hazen left in March with preliminary plans for the harbour. In the spring, Hazen’s deput
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://doi.org/10.1016%2Fj.csr.2012.06.014
+https://savethesheyenne.org/greatlakes.htm
+https://web.archive.org/web/20120331162009/http://savethesheyenne.org/greatlakes.htm
+https://www.northamericanforts.com/Canada/mb-north.html
+https://www.biographi.ca/en/bio/bayly_charles_1E.html
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8617260
+https://www.researchgate.net/publication/257118513
+https://web.archive.org/web/20081014235559/http://atlas.nrcan.gc.ca/site/english/learningresources/facts/rivers.html
+https://www.nli.org.il/en/authorities/987007563187205171

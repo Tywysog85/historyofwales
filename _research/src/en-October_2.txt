@@ -1,0 +1,312 @@
+=== SOURCE: https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-4949 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.historyofparliamentonline.org/volume/1509-1558/member/drury-william-1527-79 FAILED HTTP Error 401: Unauthorized
+
+=== SOURCE: https://www.historyofparliamentonline.org/volume/1690-1715/member/burchett-josiah-1666-1746 FAILED HTTP Error 401: Unauthorized
+
+=== SOURCE: https://web.archive.org/web/20210906085323/https://www.historyofparliamentonline.org/volume/1509-1558/member/drury-william-1527-79 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20210912211559/https://www.historyofparliamentonline.org/volume/1690-1715/member/burchett-josiah-1666-1746 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://archive.org/details/electionsinsouth00penn
+TITLE: Elections in South Vietnam : Penniman, Howard Rae, 1916- : Free Download, Borrow, and Streaming : Internet Archive
+Elections in South Vietnam
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Elections in South Vietnam
+by
+Penniman, Howard Rae, 1916-
+Publication date
+1972
+Topics
+Elections
+Publisher
+Washington, American Enterprise Institute for Public Policy Research
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+485.5M
+Includes bibliographical references
+Access-restricted-item
+true
+Addeddate
+2011-09-28 20:29:57
+Bookplateleaf
+0006
+Boxid
+IA155403
+Camera
+Canon EOS 5D Mark II
+Donor
+bostonpubliclibrary
+External-identifier
+urn:oclc:record:1033574232
+urn:lcp:electionsinsouth00penn:lcpdf:45d35e69-a169-41e3-805f-aac4f883db32
+urn:lcp:electionsinsouth00penn:epub:3c336754-c93f-459b-bcbc-4b6069c2bb2d
+Foldoutcount
+0
+Identifier
+electionsinsouth00penn
+Identifier-ark
+ark:/13960/t9m34425c
+Lccn
+72095776
+Ocr_converted
+abbyy-to-hocr 1.1.20
+Ocr_module_version
+0.0.17
+Openlibrary
+OL5311420M
+Openlibrary_edition
+OL5311420M
+Openlibrary_work
+OL6608891W
+Page-progression
+lr
+Page_number_confidence
+97
+Page_number_module_version
+1.0.5
+Pages
+274
+Pdf_module_version
+0.0.20
+Ppi
+500
+Republisher_date
+20121203183637
+Republisher_operator
+scanner-shenzhen-wu@archive.org;associate-kellen-goodwin@archive.org;associate-annie-coates@archive.org
+Scandate
+20120831071629
+Scanner
+scribe23.shenzhen.archive.org
+Scanningcenter
+shenzhen
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+135
+Previews
+3
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+Tracey.Gutierres
+on September 28, 2011
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/MartRom2004/page/550/mode/2up?view=theater
+TITLE: Martyrologium Romanum (2004) : Catholic Church : Free Download, Borrow, and Streaming : Internet Archive
+Martyrologium Romanum (2004)
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Martyrologium Romanum (2004)
+by
+Catholic Church
+Publication date
+2004
+Topics
+Catholic Church , liturgy , liturgical reform , 20th century church history , Second Vatican Council , Vatican II , martyrology
+Collection
+booksbylanguage_latin ; booksbylanguage
+Language
+Latin
+Item Size
+997.2M
+The updated Latin edition (2004) of the Martyrologium Romanum as reformed after the Second Vatican Council.
+Contains over 7,000 saints and blesseds currently venerated by the Church, and whose cultus is officially recognised.
+Addeddate
+2021-03-05 20:21:44
+Identifier
+MartRom2004
+Identifier-ark
+ark:/13960/t77t7zw02
+Ocr
+tesseract 5.0.0-alpha-20201231-7-gc75f
+Ocr_detected_lang
+an
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9924
+Ocr_module_version
+0.0.11
+Ocr_parameters
+-l lat
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Ppi
+600
+Scanner
+Internet Archive HTML5 Uploader 1.6.4
+Show More
+Show Less
+plus-circle Add Review
+comment
+Reviews
+40,199
+Views
+93
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+CHOCR download
+download 1 file
+DAISY download
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 17 Files
+download 6 Original
+SHOW ALL
+IN COLLECTIONS
+Latin : Books by Language
+Books by Language
+Uploaded by
+MHazell
+on March 5, 2021
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://doi.org/10.1093%2Fanb%2F9780198606697.article.1501042 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.nottingham.ac.uk/periodicnottingham/chromium#:~:text=On%202%20October%201766%20the,knocked%20down%20by%20a%20cheese.
+https://doi.org/10.1093%2Facref%2F9780199579037.001.0001
+https://doi.org/10.1093%2Fref:odnb%2F4949
+https://doi.org/10.1017%2Fthg.2012.138
+https://www.bbc.co.uk/news/world-latin-america-26235791
+https://news.bbc.co.uk/onthisday/hi/dates/stories/october/2/
+https://www.bbc.com/news/world-europe-45812399
+https://www.bbc.com/news/world-europe-45775819
+https://web.archive.org/web/20181009004244/https://www.bbc.com/news/world-europe-45775819
+https://www.theguardian.com/law/2020/oct/19/anne-marie-hutchinson-obituary
+https://www.theguardian.com/world/2005/jul/28/italy.johnhooper
+https://www.theguardian.com/us-news/2016/oct/02/amish-shooting-10-year-anniversary-pennsylvania-the-happening
+https://www.theguardian.com/world/2007/oct/02/northkorea
+https://www.theguardian.com/news/2007/oct/15/guardianobituaries.northernireland
+https://www.theguardian.com/news/2001/jun/11/guardianobituaries.bolivia
+https://www.theguardian.com/books/2020/nov/20/jan-morris-obituary
+https://www.theguardian.com/sport/2017/nov/21/jana-novotna-obituary
+https://www.theguardian.com/stage/2015/oct/02/brian-friel
+https://www.theguardian.com/music/2015/oct/11/coleridge-goode
+https://www.theguardian.com/music/2016/oct/02/sir-neville-marriner-obituary
+https://www.independent.co.uk/news/science/william-ramsay-google-doodle-who-periodic-table-sir-noble-gases-death-a9128671.html
+https://www.independent.co.uk/news/obituaries/obituary-bernarr-rainbow-1151264.html
+https://www.independent.co.uk/news/people/obituary-george-mcfarland-1482593.html
+https://www.independent.co.uk/voices/profile-hunter-of-the-truth-lord-justice-scott-with-the-government-rattled-paul-routledge-looks-at-the-man-john-major-now-has-to-face-1407249.html
+https://www.independent.co.uk/news/obituaries/omar-sivori-483923.html
+https://www.independent.co.uk/news/obituaries/johnny-paton-energetic-leftwinger-believed-to-be-the-oldest-surviving-footballer-to-have-played-for-chelsea-a6763961.html
+https://www.independent.co.uk/news/people/obituary-andrei-lukanov-1356634.html
+https://www.independent.co.uk/news/obituaries/george-grizzard-dapper-personable-actor-767558.html
+https://www.parkrun.com/about/our-story/
+https://www.onthisday.com/events/october/2
+https://www.britannica.com/biography/Richard-III-king-of-England
+https://en.unesco.org/news/unesco-celebrates-national-batik-day-2019-communities-borobudur-and-klaten
+https://www.britannica.com/biography/Henry-VI-king-of-England
+https://www.britannica.com/biography/Donna-Karan
+https://www.britishrowing.org/athlete/george-nash/
+https://www.thecanadianencyclopedia.ca/en/article/hazen-robert-argue
+https://www.britannica.com/biography/John-Andre
+https://www.amnesty.org/en/latest/press-release/2016/11/ethiopia-after-a-year-of-protests-time-to-address-grave-human-rights-concerns/
+https://www.scotsman.com/whats-on/arts-and-entertainment/queen-marys-deadly-drama-sea-2463862
+https://www.britannica.com/event/Warsaw-Uprising
+https://www.npr.org/templates/story/story.php?storyId=97546687
+https://www.nytimes.com/1980/10/03/archives/myers-is-first-member-of-house-to-be-expelled-since-civil-war.html
+https://www.britannica.com/topic/Beltway-sniper-attacks
+https://www.britannica.com/topic/Opus-Dei
+https://www.britannica.com/biography/St-Josemaria-Escriva-de-Balaguer
+https://www.npr.org/sections/parallels/2017/10/07/555871670/80-years-on-dominicans-and-haitians-revisit-painful-memories-of-parsley-massacre
+https://www.britannica.com/biography/Saint-Charles-Borromeo
+https://www.britannica.com/biography/Elizabeth-Montagu
+https://www.britannica.com/biography/William-Carr-Beresford-Viscount-Beresford
+https://www.britannica.com/biography/Charles-Albert
+https://www.britannica.com/biography/Nat-Turner
+https://adb.anu.edu.au/biography/agnew-sir-james-willson-2871
+https://www.britannica.com/biography/Charles-Thomas-Floquet
+https://www.britannica.com/biography/Edward-Burnett-Tylor
+https://www.britannica.com/biography/Paul-von-Hindenburg
+https://www.britannica.com/biography/Ferdinand-Foch
+https://www.olympedia.org/athletes/119347
+https://www.britannica.com/biography/Brittany-Howard
+https://www.milb.com/player/aaron-hicks-543305
+https://www.eurosport.co.uk/football/roberto-firmino_prs264398/person.shtml

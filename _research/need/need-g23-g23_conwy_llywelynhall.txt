@@ -1,0 +1,99 @@
+=== SOURCE: https://coflein.gov.uk/en/site/303129
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/303129)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Llewelyn's Tower & site of Llewelyn's Hall, Conway
+Details
+Images
+Related Sites
+Related Archives
+Title Llewelyn's Tower & site of Llewelyn's Hall, Conway
+NPRN 303129
+Map Reference SH77NE
+Grid Reference SH7801577426
+Unitary (Local) Authority Conwy
+Old County Caernarfonshire
+Type Of Site TOWER
+Period Medieval
+Loading Map
+Description NAR SH77NE6.6
+A late thirteenth century royal mansion known as Llewelyn's Hall once stood by and included a tower on Conway's Town Walls.
+Llewelyn's Hall is first mentioned in 1296 when repairs were recorded, and this may be the 'Prince's Hall' of 1286. It is thought that the hall had belonged to or been associated with, the Prince of Gwynedd and it may have been attached to the Cistercian Abbey that then occupied the site of the town (see NPRN 43768), possibly as a guest house. Excavations in 1984 were inconclusive, the site being greatly disturbed.
+The castle (NPRN 121) and borough (NPRN 33013) were established in the same year and the town walls (NPRN 95280), including this tower, were largely complete by 1286. Building accounts include payment made in that year for three windows facing the Gyffin stream and these survive to the east of the tower. Each has a single light and is fitted with window seats. They would have lit a chamber associated with the hall. Much work was carried out on the hall in 1302-6 and the originally open-backed tower was fitted out as lodgings at this time. The hall itself, presumably a timber-framed structure, was dismantled in 1316 and shipped to Caernarvon Castle.
+Sources: Toy in Archaeologia 86 (1936), 174-5
+Taylor 'Conway Castle & Town Walls' MoW guide (1957), 48-9
+Mason in the Transactions of the Caernarvonshire Historical Society 56 (1995), 11-35
+John Wiles 18.03.08
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3233
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+3233
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+23/09/1950
+Date of Amendment
+Name of Property
+Conwy town wall
+Address
+Location
+Unitary Authority
+Conwy
+Community
+Conwy
+Town
+Conwy
+Locality
+Walled town
+Easting
+278061
+Northing
+377694
+Street Side
+Location
+Enclosing the old town on the W side of the castle.
+Description
+Broad Class
+Defence
+Period
+History
+Conwy Castle and town walls were begun in 1283 after Edward I had gained control of the Conwy valley. The town wall protected the borough, founded in 1284, and also provided a forward defence of the castle on the landward side. The town wall and castle were built mainly in the period 1283-6, under the direction of James of St George, Master of the King's Works in Wales and the foremost secular architect of his day. Seven subordinate building masters involved in the construction of the town wall are also known by name. Four were from the area of modern France: John Francis from Savoy, Jules of Chalons, William of Seyssel and Peter of Boulogne. The other 3 were Englishmen: Roger of Cockersand, John Sherwood of Nottingham and Robert of Frankby.
+The wall was constructed with regularly spaced turrets which had open gorges, and over which plank bridges were built to maintain a continuous wall walk. These bridges could be removed if necessary at time of attack. Only one of the towers, the Llywelyn Tower, was roofed. There were 2 gates on the landward side, Porth y Felin and Porth Uchaf, and one on the seaward side, Porth Isaf.
+The wall was maintained as a defensive structure until the C16. Subsequently there have been several breaches, mainly in the C19. In 1826 the Chester-Holyhead road was built through Conwy, engineered by Thomas Telford. This entailed building a toll house in the town wall immediately on the N side of the castle and adjacent to Conwy Suspension Bridge, which opened in 1826. The toll house was demolished in 1958 when Conway Bridge opened and a wider breach was made in the town wall for the new road. In 1827 Telford built a castellated portal in front of a turret on Bangor Road on the NW side of the town, where the new road was driven through. In 1846 the Chester-Holyhead Railway was cut through the wall, and a skew arch rebuilt in its place. Chief engineer of the railway was Robert Stephenson, although the arch was probably designed by the railway architect Francis Thompson. Further breaches were made to Berry Street, Llanrwst Road and adjacent to the railway station in the C19.
+Exterior
+Rubble-stone town wall with wall walk, corbelled on the inner side, and retaining traces of an embattled parapet with arrow loops. On the inner side are remains of several stone steps to the wall walk. There are 3 main entrances, the inland Porth Uchaf and Porth y Felin, and Porth Isaf facing the quayside. Other openings are later, with only one complete breach, on the NE side adjacent to the castle. In addition there are 19 subsidiary 2-stage turrets and 2 larger towers, the Llywelyn Tower and a round tower at the uppermost and westernmost extent. The turrets are rounded on the outer side with a slight batter at the base, and have open gorges. Each of them retains traces of external curving stone steps to the former parapet. The wall is attached to the castle on the E side.
+The first section, on the N side of the castle and attached to its stockhouse tower, is breached to the first turret, which was much altered by Telford as the entrance into the walled town of the Chester-Holyhead Road, and altered again when the wall and a toll house were removed when Conway Bridge opened in 1958. The turret is overgrown and all windows are boarded up. The SE front is of coursed freestone and has outer square plain turrets. There are 2 windows in the lower storey, 3 in the upper storey below battlements, all blocked. The faceted SW, facing Castle Square, has a lancet in the lower stage. On the NW side, facing the side of Custom House Terrace, is an inserted lintelled doorway, with studded boarded door and strap hinges, and lancet window to its R. Further R is a lancet in the 2nd stage. On the outer NE side, facing Conway Bridge, is a pointed doorway in a chamfered rock-faced surround, with studded boarded door and strap hinges. A pointed window on its L side has tooled surround in different colour stone. The adjacent section of wall, behind Custom House Terrace, has a skewed tooled-stone arch to a footpath. Beside the next turret the wall has an original postern gate with pointed arch. The turret is abutted by the Harbour Master's Office on the outer side, and by the Towers Restaurant on the inner side. Two enlarged windows in the upper stage belong to the restaurant. The next section, further NW, faces the quayside and has 2 turrets, with Porth Isaf at the end. Both turrets have enlarged windows in the upper stage and have 2-storey lean-tos added inside the turrets. The parapet is missing in this section.
+Porth Isaf has rounded 2-stage towers. The R-hand (W) of these has glazing to narrow upper storey openings, and has lean-tos against the front, and inside the shell of the building, belonging to the Liverpool Arms. The L-hand (W) tower has an inserted round-headed doorway in the lower storey to public conveniences. Above it the 2nd stage has a pointed sash window with Gothic small-pane glazing, belonging to the library which abuts the rear of the tower and which is built partly on the town wall. In the centre the entrance has pointed arches to the front and rear of the passage, of which the latter has associated portcullis slots. On the inner side is a later cambered arch to High Street.
+The wall continues along the quayside to Porth yr Aden (or Wing Gate), with one intermediate turret, and parapet poorly preserved. The Liverpool Arms has been cut through the wall, next to Porth Isaf. Further NW are houses, Nos 10-18 Lower Gate Street, abutting the outer side of the wall. At the NW corner a separate spur wall continues on to the shore line, where there was originally an end turret of which no trace is now visible. The wall was probably as much a breakwater as a component of military defence, as it provides some protection for the quayside. It has an arch over Lower Gate Street known as Porth yr Aden. This has 2 stone segmental arches and, although much rebuilt, retains draw-bar sockets on the S reveal and portcullis slots to the inner arch.
+The wall then turns back in a NE-SW direction, facing Town Ditch Road and Mount Pleasant, for approximately 340m, a section with 7 subsidiary turrets. The first, steep section of wall has an entrance to Berry Street, a C19 pointed arch and a lower pedestrian pointed arch on the N side. The 5th turret is Porth Ffordd Bangor, altered by Thomas Telford for his Chester-Holyhead Road. A castellated entrance portal on the outer side of the turret is of coursed freestone. It has outer small square turrets with loops. A central round arch, with continuous chamfer, is beneath imitation corbelled machicolations. On the N side is a round-headed pedestrian arch, and just on the S side is an irregular opening to Pool Lane. The 6th turret, directly over Conwy railway tunnel, has large cracks. At the SW end, at the highest and westernmost point of the circuit, is a round tower, larger than the turrets. It has a cantilevered stair to the parapet.
+The wall then turns back in a SE-NW direction and descends to Porth Uchaf. Porth Uchaf has outer drum towers, recessed between which is a later basket arch. The passage itself has pointed arches, the rear of which has associated portcullis slots and draw-bar sockets. The passage also has spy holes on either side. At the end of the passage, facing Lower Gate Street, is another later cambered arch. The towers are square at the rear, and are of double-depth plan, but only the outer side remains standing to the 2nd stage. Both towers have shouldered-lintel doorways to the wall walk. On the downhill side the town wall has a later round pedestrian arch. On the outer side, the SE tower has abutting rubble-stone walls of a former college.
+The wall then descends further in a NW-SE direction. The upper part of this section has, on the inner side, mid C20 plaster panels of the Stations of the Cross (listed separately). On the outer side of this section is a blocked pointed doorway. The wall then turns approximately E-W towards Porth y Felin. This section includes the higher Llywelyn Tower, originally roofed and shown as such on the 1889 Ordnance Survey. The tower is square at the rear and retains a 1st-floor doorway with shouldered lintel. On the W side of the tower the ground level on the inner side of the wall is higher, and the reveals of the loops incorporate wall seats with segmental rere arches. Further E, at the end of the railway station platform, is a round C19 arch, with continuous chamfer to tooled red sandstone dressings. Next is a broad Tudor arch built across the Chester and Holyhead Railway. It has a broad double chamfer and continues in the spirit of the original wall with an embattled wall walk. Finally in this section, immediately to the W of Porth y Felin the wall retains a row of corbelled latrine shafts.
+Porth y Felin is set at an angle to the wall. It has 2-stage towers rounded on the outer sides. Between them is a recessed pointed arch, above which the wall has been rebuilt in snecked rock-faced stone. At the rear of the entrance passage is another pointed arch, with associated portcullis slots and draw-bar sockets. At the rear, both towers have doorways with shouldered lintels, and both towers have remains of 1st-floor fireplaces. The section between Porth y Felin and the castle was partly rebuilt in the late C19 where it faced a former railway yard. Further E a round arch of tooled-stone voussoirs crosses Llanrwst Road.
+Interior
+Reason for designation
+Listed grade I as the most complete medieval town wall in Wales and, with the castle, an integral component of the fortified borough upon which the town was created.
+Scheduled Ancient Monument CN014
+Sources
+Taylor, Arnold, Conwy Castle, 5th edition, Cadw, 2003, especially pp 39-59;,
+Quatermaine, J, Trinder, B. and Turner, R. (eds), Thomas Telford's Holyhead Road, 2003, p 82.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export

@@ -1,0 +1,116 @@
+=== SOURCE: https://www.british-history.ac.uk/survey-london/vol40/pt2/pp117-166
+TITLE: Grosvenor Square: Individual Houses built before 1926 | British History Online
+Grosvenor Square: Individual Houses built before 1926
+Survey of London: Volume 40, the Grosvenor Estate in Mayfair, Part 2 (The Buildings) .
+Originally published by London County Council, London, 1980.
+This free content was digitised by double rekeying . All rights reserved.
+Citation:
+BHO
+Chicago
+MLA
+'Grosvenor Square: Individual Houses built before 1926', in Survey of London: Volume 40, the Grosvenor Estate in Mayfair, Part 2 (The Buildings) , ed. F H W Sheppard (London, 1980), British History Online https://www.british-history.ac.uk/survey-london/vol40/pt2/pp117-166 [accessed 17 November 2026].
+'Grosvenor Square: Individual Houses built before 1926', in Survey of London: Volume 40, the Grosvenor Estate in Mayfair, Part 2 (The Buildings) . Edited by F H W Sheppard (London, 1980), British History Online , accessed November 17, 2026,
+https://www.british-history.ac.uk/survey-london/vol40/pt2/pp117-166.
+"Grosvenor Square: Individual Houses built before 1926". Survey of London: Volume 40, the Grosvenor Estate in Mayfair, Part 2 (The Buildings) . Ed. F H W Sheppard (London, 1980), British History Online . Web. 17 November 2026. https://www.british-history.ac.uk/survey-london/vol40/pt2/pp117-166.
+Keyword Highlight
+Search
+Individual Houses built before 1926
+The house numbers in the Square generally run anti-clockwise from the south-east corner, but the southernmost house on the east side was numbered 51 and faced
+Grosvenor Street.
+No. 51 (formerly 45).
+Built in about 1731, (fn. 43) this house
+was first rated only in 1741, to Elizabeth Simmons, widow
+of the building lessee, John Simmons, carpenter, and a
+rather frequent change of occupant followed. (fn. 44) It was
+demolished in 1908. The outgoing owner had sold the
+short remainder of his lease to Joseph Hill of the building
+firm of Higgs and Hill, and a new house was then erected
+by them as a speculation under a ninety-year building
+lease. (fn. 45) The lessees were allowed to choose their own
+architect, and the obscure Joseph Sawyer, whose practice
+nevertheless included some substantial buildings, undertook one of the last dwelling houses to be constructed in the
+Square. Higgs and Hill's contract required of them that
+'the present elevation in its general lines is to be retained'
+and Sawyer's first design was accordingly rejected by the
+Grosvenor Board, which told him his elevation 'should
+harmonise as far as possible with No. 1 Grosv Sq.' (fn. 46)
+Sawyer evidently could not quite bring his main front to
+the plainness that would have enabled the return front to
+the Square to match its neighbour, but the elevations
+approximate to the historicist brick-and-stone neoGeorgian that was soon to prevail on the estate (Plate 30a
+and folded drawing between pages 140–1). A perspective
+view of Sawyer's design shows that at one time it was hoped
+to carry out an earlier idea and extend rebuilding to the
+adjacent No. 1. Inside, Sawyer's treatment of the entrance
+hall combined a sweeping stone staircase of late eighteenth-century French type and a carved-wood Kentian doorcase. (fn. 47)
+The house was finished in 1911 and had only one
+occupant before its demolition—the sportsman, and
+pioneer motorist, Captain Henrik Loeffler. (fn. 48) Some
+alterations of unknown extent were done for him by
+Lenygon and Morant in 1919. (fn. 49) He vacated the house in
+1932 and it was demolished in 1935.
+Occupants include: Viscount Barnard, latterly 2nd Earl of
+Darlington, 1757–63. Lady Arundell, wid. of 7th Baron Arundell
+of Wardour, 1764–8: her son, 8th Baron, 1769. 3rd Earl of
+Rosebery, 1769–78. Lady Vernon, wid. of 1st Baron Vernon,
+1781–94. (Sir) Lionel Darell, latterly 1st bt., 1795–1801. Duke of
+Sussex, 6th son of George III, 1802–10. Lady Calthorpe, wid. of
+1st Baron Calthorpe, 1822–7. Viscount Sandon, latterly 2nd Earl
+of Harrowby, 1829–50. Dow. Duchess of Beaufort, wid. of 6th
+Duke of Beaufort, and her son-in-law and da., Sir Walter
+Rockcliffe Farquhar, 3rd bt., and Lady Mary Farquhar, 1850–3.
+3rd Baron Sherborne, 1867–70. Sir Charles Palmer, 1st bt.,
+founder of the Palmer Shipbuilding Co., 1871–96. Capt. Henrik
+Loeffler, pioneer motorist, 1913–32.
+No. 1.
+The house demolished in c . 1935 to make way for
+the present building was the original structure put up by
+the carpenter, John Simmons, in c . 1731, (fn. 50) and externally
+was hardly altered (Plate 30a and folded drawing between
+pages 140–1: see also Plate 8a in vol. XXXIX). In 1758 all
+the rooms on the three main floors had marble chimneypieces and were wainscotted, those on the ground and
+first floors apparently having carved panelling of some
+quality with pulvino friezes over the doors and, for
+example, an Ionic modillion cornice in the front parlour
+and a Corinthian cornice in the room above it. (fn. 51)
+By the late 1870's it was the Grosvenor Office's
+intention to rebuild this house on the expiry of a lease in
+1888 but a renewal to 1895 was nevertheless granted to an
+incoming tenant in 1883, (fn. 52) and the house was allowed to
+remai
+
+=== SOURCE: https://trove.nla.gov.au/people/1297790
+TITLE: Making sure you're not a bot!
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+You are seeing this because the administrator of this website has set up Anubis to protect the server against the scourge of AI companies aggressively scraping websites. This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.
+Anubis is a compromise. Anubis uses a Proof-of-Work scheme in the vein of Hashcash, a proposed proof-of-work scheme for reducing email spam. The idea is that at individual scales the additional load is ignorable, but at mass scraper levels it adds up and makes scraping much more expensive.
+Ultimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== SOURCE: https://www.spanglefish.com/sugarandslaverythepenrhyncastleconnection/pennants.asp
+TITLE: Penrhyn Castle Slavery | The Pennants
+The Pennants
+The Pennants, the former owners of Penrhyn Castle, originate from Flintshire. They descend from Thomas Pennant (d.1522), Abbot of Basingwerk Abbey, Holywell (pictured).
+The Pennants in Jamaica
+The first Pennant in Jamaica was Gifford (d. 1676-7), grandson of Abbot Thomas. Jamaica had been taken from the Spanish by Oliver Cromwell's forces in 1655. Gifford, a captain of a company of horse, was garrisoned on the island from around 1656-8.
+To develop Jamaica as a sugar-producing colony quickly, generous land grants were made available. These attracted both opportunists from Britain and many of the soldiers on the island to become planters (owners of sugar plantations). Gifford took full advantage of the grants and he bought and sold land rapidly, acquiring 18 times the average holding. Other families, such as the Beckfords and the Barretts, had larger plantations but the considerable size of the Pennant estates and the early settlement of the family in Jamaica placed them at the centre of Britain's sugar industry.
+Gifford's son Edward (1672-1736) increased his father's landholdings and became a significant figure in the Jamaican establishment, becoming Chief Justice and a member of the governing council. On his death, Edward's large estate was divided among his three sons John, Samuel and Henry. His will ensured that a fourth son was adequately cared for until his death, he being unable to inherit until he 'came to his senses'.
+While Jamaican plantations made many of their owners extremely rich, the island itself was difficult to live on. Island residents had to cope with tropical storms and diseases, the constant threat of slave rebellion, alcohol abuse and the overwhelming brutality of daily life in a slave-based society. Like many wealthy planters, the Pennant brothers left the running of their estates in the hands of agents and by the 1730s all three were settled in Britain.
+The Pennants in Britain
+Their wealth enabled them to move into British society at the highest level. Samuel (1709-50) was knighted and became Lord Mayor of London in 1749. He died after contracting 'gaol fever' (typhus) while presiding over a case at the Old Bailey. Both he and Henry died without children, leaving their estates to their brother John.
+John Pennant (d. 1781) was a successful West India merchant in Liverpool, Britain's largest slaving port. He also invested in the salt industry, going into partnership with Colonel Hugh Warburton of Winnington, Cheshire, who, through his wife, owned half of what had been the medieval Penrhyn estate in North Wales. John and his son Richard (pictured) began buying the remainder of the estate, reuniting it when Richard married Colonel Warburton's daughter in 1767.
+Penrhyn flourished under Richard Pennant , 1st Lord Penrhyn, as he spent vast amounts of money in developing his estate. Having no children, on his death Richard's assets passed to his second cousin George Hay Dawkins, who, under the requirements of the will, adopted the surname Pennant.
+The British slave trade (the purchase of enslaved Africans and their transportation and sale across the Atlantic) was abolished in 1807, the year before Richard Pennant's death. Slavery itself (the use of a coerced, unfree labour force) became illegal in British colonies during George Hay Dawkins Pennant's lifetime. The profitability of the West Indies sugar industry fell sharply at the end of slavery. By this time, however, the Pennants had already invested much of their Jamaican fortune into the development of Penrhyn slate quarry, which soon provided them with even greater prosperity.
+After slavery
+George Hay Dawkins Pennant (1764-1840) devoted his energies to building the Penrhyn Castle that stands now. He had two daughters, Juliana and Emma. Juliana married Edward Gordon Douglas, a handsome Scotsman and a captain (later colonel) in the Grenadier Guards. He inherited Penrhyn estate on his father-in-law's death and it is from this period that the family name became Douglas-Pennant.
+Edward Gordon Douglas-Pennant was vigorous in improving his North Wales estate, and he invested widely in his tenanted farms. In her jounal, his daughter Adela describes him as a shy but hard-working man; he was affectionately known locally as 'yr hen lord' (the old lord). He represented Caernarvonshire as MP for 25 years, until he was elevated to the peerage in 1866, becoming the second 1st Lord Penrhyn. 1 ​
+Edward's son George Sholto Douglas-Pennant, 2nd Lord Penrhyn, (pictured) took over the running of the estate in 1884, two years before his father's death. George married twice, producing 15 children, 12 of whom were daughters.
+He was a man of strong convictions. In particular, he had little time for the developing trades union movement. His single-minded approach to the management of his slate quarry led to a devastating and long-lasting strike between 1900-03.
+Perhaps because of local bitterness towards the family following the strike, the 3rd Lord P
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://lux.collections.yale.edu/view/person/8ed2a36e-ecbc-43e9-b2d1-2a989f1c4ef8
+https://snaccooperative.org/ark:/99166/w6ww7mwm
+https://id.oclc.org/worldcat/entity/E39PBJwCVYmYr8f7C87GYMFVG3

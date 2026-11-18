@@ -1,0 +1,784 @@
+=== SOURCE: https://coflein.gov.uk/en/site/359
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/359)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Tintern Abbey
+Details
+Images
+Related Sites
+Related Archives
+Title Tintern Abbey
+NPRN 359
+Map Reference ST59NW
+Grid Reference ST5331099990
+Unitary (Local) Authority Monmouthshire
+Old County Monmouthshire
+Type Of Site ABBEY
+Period Medieval
+Loading Map
+Description Tintern Abbey was founded in 1131 by Walter fitz Richard of Clare, the Anglo-Norman lord of Chepstow. The Abbey was colonized by a group of monks from the abbey of l?Aumone in France and was only the second Cistercian plantation in Britain. At first, the monks lived and worshipped in a temporary arrangement of timber buildings but by the middle of the twelfth century they had erected a modest stone church and associated cloister ranges. An expansion of the monastic buildings resulted from a growth in the community during the first half of the thirteenth century. Building of the Gothic church which still dominates the lower Wye Valley commenced in 1269. It was consecrated in 1301 and almost certainly in the presence of the patron, Roger Bigod, the fifth earl of Norfolk. A departure from the early Cistercian ideals was witnessed during the later Middle Ages, exacerbated by the impact of the Black Death (1348-49) and by the effects of the Welsh uprising under Owain Glyn Dwr (1400-15).
+There were further limited building programmes carried out until the reign of King Henry VII in the early sixteenth century. Tintern was later surrendered to the king's visitors in September 1536, during the first round in the suppression of the monasteries. A few months later the buildings and local possessions were granted to Henry Somerset, Earl of Worcester. He began to lease out portions of the site and soon the abbey environs were crowded with cottages and early industrial buildings. The ruins of Tintern Abbey were largly forgotten until the late eighteenth century, when they were discovered by the artists and poets of the Romantic age. In 1901 it was saved when it was purchased by the Crown.
+_____
+Tintern Abbey was the first Cistercian monastery established in Wales. It was founded in 1131 by Walter fitzRichard of Clare and first colonised by a group of monks from their mother house l?Aumone in France. With the growth of the community, the monastic buildings were enlarged, and in 1269 the construction of the Gothic church began, whose ruins can still be viewed today.
+The land around the monastery was divided into granges and farmed by lay brothers. After the Black Death swept through the country in the fourteenth century, decimating the monks and the local population alike, the land had to be tenanted out. During the Glynd'r Rising, 1400-15, many of the abbey's possessions were destroyed by the rebels, which contributed to the monastery's continued financial struggle. Abbot Wyche surrendered the abbey and monastery following the First Suppression Act in 1536 in which King Henry VIII demanded the dissolution of the monasteries. The buildings were stripped of their valuable roof lead and subsequently decay set in. Over the next two hundred years, the site was inhabited by the cottages and workshops of impoverished locals and workers from the nearby wire works.
+By the late eighteenth century, it had become fashionable to visit the valleys and mountain uplands of Wales and inspect the country's medieval ruins. The Duke of Beaufort, then the owner of Tintern, cleared the grounds to make them more accessible to tourists, but left the thick vines and ivy cover of the church untouched. Romantic poetry and landscape painting subsequently turned Tintern Abbey into the perfect example of a medieval ruin situated in a picturesque landscape.
+In 1901, the Crown bought the ruins as they had become regarded as a monument of national importance and, in turn, Ministry of Works took ownership in 1967. Tintern Abbey is now a Grade I listed building and scheduled ancient monument under the care of Cadw.
+Record updated as part of the AHRC-funded project 'Journey to the Past: Wales in historic travel writing from France and Germany'.
+R. Singer (Bangor University) and S. Fielding (RCAHMW), 2017.
+Wallpaintings: Painted false ashlaring.
+Sources:
+Robinson, D.M. 2002. Tintern Abbey: CADW
+Richard Suggett, Painted Temples: Wallpaintings and Rood-screens in Welsh Churches, 1200–1800, (RCAHMW 2021), pp. 91.
+RCAHMW 2022
+Resources Download Type Source Description pdf AENT - Archaeological Reports/Evaluations (non Trust) Report of a Geophysical Survey of Tintern Abbey, carried out by Tigergeo Limited in 2022. Project code: TIN211. pdf AWP - Archaeology Wales Project Archives Archaeology Wales report no 1497 "Upper Leytons, Tintern, Monmouthshire. Archaeological Watching Brief" produced by Aurea Izquierdo Zamora, September 2016. pdf BMA - Black Mountains Archaeology Collection Metadata report from a Photogrammetric (Terrestrial and Aerial) Survey of Tintern Abbey, carried out by Black Mountains Archaeology in 2021. Report No. 209. pdf BMA - Black Mountains Archaeology Collection Report from an Archaeological Watching Brief during Works at Tintern Abbey and Abbey Farm, Monmouthshire, carried out by Black Mountains Archaeology in 2021. Report No. 233. pdf APAC - Archaeological Perspectives Analysis Consultancy (A.P.A.C. Ltd) APAC Document No 254 Archaeological Watching Brief Report, WB/PTT/15, Public Toilets, Tintern produced by Archaeological Perspectives Analysis Consultancy (A.P.A.C. Ltd) June 2015. vnd.ms-excel AWP - Archaeology Wales Project Archives Project archive metadata relating to archaeological work at Upper Leytons, Tintern, Monmouthshire, carried out by Archaeology Wales 2015=2016, project number 2250. pdf ETW - European Travellers to Wales Project Description of visit to Tintern Abbey by Alphonse Esquiros,from 'L'Angleterre & la vie anglaise:Le sud du Pays de Galles & l'industrie du fer'(c.1850s).Text available in Welsh, English, French & German.Produced through European Travellers to Wales project.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24037
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+24037
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+29/09/2000
+Date of Amendment
+Name of Property
+Abbey Church of St Mary (Tintern Abbey) including monastic buildings
+Address
+Location
+Unitary Authority
+Monmouthshire
+Community
+Wye Valley
+Town
+Chepstow
+Locality
+Abbey Tintern
+Easting
+353291
+Northing
+200037
+Street Side
+Location
+In a prominent position on the right bank of the river Wye on the east side of the A466.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Tintern Abbey was founded on 9th May 1131 by Walter fitz Richard of Clare, Lord of Chepstow, and it was the first Cistercian house in Wales. It was staffed from the Abbey de l'Aumone near Chartres, a daughter house of Citeaux. It quickly grew in size and wealth with the gifts of estates in the locality, and by 1291 was farming more than 3000 acres (1215 hectares) and was the fifth richest house in Wales. In 1302 it was given rich lands in Norfolk by Roger Bigod, Earl of Norfolk, and this led to the zenith of its wealth enabling the Abbey to complete the building of the new church which had been begun in about 1269. Decline set in with the Black Death in 1348-9, and with Welsh unrest, culminating in the uprising of Owain Glyndwr in the early C15 when much damage was done. As numbers fell, so the ability of the Abbey to run its estates properly declined. It was actually dissolved as a minor house in 1536 ie. one with fewer than twelve brothers and with an income of less than £200, although both these were untrue. It closed on 8th September 1536 and was passed by the Crown to Henry Somerset, Earl of Worcester, the Lord of Chepstow and Raglan.
+The Abbey and its estates continued in the ownership of the Earls of Worcester, later becoming the Dukes of Beaufort, until 1901, when the Abbey was purchased by the Crown for preservation for the sum of £15,000. The church had been mostly roofless since the C16 and was heavily mantled in ivy, although still in surprisingly good condition and very much the same as when the Buck brothers had recorded it in 1732, the earliest known depiction of the Abbey. The rest of the conventual buildings had, since the C16, suffered a variety of fates, conversion to houses or industrial use, or pulled down for the use of the stone elsewhere, but the church was to some degree protected by the Beauforts, with Charles, the 4th Duke, instigating some repairs and tidying it up as a tourist attraction in c1750. It became a major tourist attraction with the interest in 'sublime' scenery engendered by Rev William Gilpin following his visit in 1770, and the publication of his book 'Observations on the River Wye' in 1782, and which also encouraged people to visit the nearby Piercefield Park and the Wyndcliffe (qv St. Arvans Community). The closing of the Continent to English travellers during the Napoleonic Wars could only encourage this interest, as did the artistic contributions of Wordsworth and Turner in the same period. This was followed by the opening of the Wye Valley turnpike in 1829 which runs actually through the Abbey precinct, and finally the opening of the Wye Valley Railway in 1876, making Tintern Abbey into the major international tourist attraction that it then became and has since remained.
+Meanwhile, following purchase by the Crown in 1901 an extensive programme of restoration and recording under the aegis of F W Waller and Sir Harold Brakspear began and was continued until 1928. This included the removal of all the ivy and the rebuilding of the south nave arcade. Responsibiility for the building passed to the Office of Works in 1914, later the Ministry of Public Buildings and Works; then in 1971 to the Department of the Environment and finally in 1984 to Cadw, Welsh Historic Monuments.
+Exterior
+The buildings are described in the same order as in the Cadw guidebook, which should be referred to for a fuller account.
+The Church is unroofed except for the south nave aisle and the porch, but it is otherwise remarkably complete, especially in comparison with other Cistercian abbeys; the only major sections missing being the north nave arcade and the vaults. It is constructed throughout of local red Devonian sandstone, both rubble and fine ashlar, which was quarried locally; while the roofs, which are C20, are of stone slates. The building was commenced in c1269 to the south of the existing Romanesque church, the first Mass at the High Altar was heard in 1288 and the church was completed in c1320 at about 72m in length. It has the standard cruciform plan with a 6-bay nave, a 4-bay choir, a 2-bay south transept and a 3-bay north one. The larger crossing piers could have supported a lantern of some kind. The style is Early English, transitional to a full blown Decorated, which is demonstrated in the west front and the surprisingly well preserved window tracery. Examples of all the window types survive and the only major loss is the great window of the south transept which was presumably similar to the smaller one which survives in the north transept. The building is of the highest quality of design and construction throughout.
+The Cloister survives as an open courtyard with the exposed foundations of what was once a very elaborate arcade of late C13 date.
+The East Range, containing the Chapter House, Parlour and Monks' Day Room with the Monks' Dormitory above and dates from the C12 and C13. The ground floor rooms survive in a reasonably explicable condition.
+The North Range with the Warming House and the Refectory are mid C13. The surviving windows of the Refectory show it to have been a fine room.
+The West Range, which was the Lay Brothers' Refectory and Dormitory, dates from the mid C13 and has a partial survival of the lower storey.
+The Porch, which dates from the late C13 survives largely complete and roofed, leading to the also C13 Outer Parlour which is still fully recognisable.
+The Infirmary Hall which is principally late C13 survives only as foundations and its complete appearance is conjectural.
+The Abbot's Lodgings, which began in the C13 and was greatly enlarged in the C14, has enough of the decorative stonework surviving to show that it became a very fine medieval house.
+Interior
+The current open appearance of the interior of the church is misleading as it was divided by a number of solid stone screens in the medieval period and the elaborate Decorated pulpitum of c1320 was only finally removed in c1880. All the rubble stonework now revealed would have been plastered over, the floor was paved with tiles and there would have been elaborately vaulted ceilings to all the spaces.
+Reason for designation
+Included and highly graded as an exceptionally fine and well preserved ruin of a late C13 Abbey church and its conventual buildings, which became famous for their beauty and interest in the C18 and were a key factor in the development of 'Picturesque' tourism.
+Scheduled Ancient Monument Mm 102 (MON)G
+Sources
+David M Robinson, Tintern Abbey, Cadw, 3rd revised ed., Cardiff, 1995. The official Cadw guidebook which should be referred to for a full physical and historical description of these buildings.,
+Judith Russell et al, Tintern's Story, The PCC, St. Michael's Church, Tintern, 1990.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadw.gov.wales/visit/places-to-visit/tintern-abbey
+TITLE: Tintern Abbey | Cadw
+Visitor Notice
+Travel disruption - A466
+9 November – 27 November 2026
+If you’re planning a visit to Tintern Abbey, please be aware that local roadworks may cause delays. Check Monmouthshire County Council’s website for the latest travel information before you visit: A466 Wye Valley road | Highways
+Conservation work continues...
+From Monday 8 April 2024, all visitors will be offered a 10% discount on admission prices.
+This is due to s caffolding being erected around the Gothic church to enable us to reach and carry out essential repairs to the weathered and crumbling sandstone on the church’s upper walls, allowing future generations to enjoy visiting this magnificent site.
+Follow the story
+Gothic masterpiece became a Romantic symbol of the sublime
+Catch up with our Tintern Abbey video series as we interview our Inspector of Ancient Monuments Will Davies...
+Tintern Abbey is a national icon — still standing in roofless splendour on the banks of the River Wye nearly 500 years since its tragic fall from grace.
+It was founded in 1131 by Cistercian monks, who were happy to make do with timber buildings at first. Abbot Henry, a reformed robber, was better known for his habit of crying at the altar than for his architectural ambitions.
+A simple stone church and cloisters came later. But then, thanks to the patronage of wealthy Marcher lords, the white-robed monks began to think bigger.
+In 1269 they began to build a new abbey church and didn’t stop until they’d created one of the masterpieces of British Gothic architecture. The great west front with its seven-lancet window and the soaring arches of the nave still take the breath away.
+So grateful were the monks to their powerful patron Roger Bigod that they were still handing out alms on his behalf in 1535. But by then King Henry VIII’s English Reformation was well underway.
+Only a year later Tintern surrendered in the first round of the dissolution of the monasteries — and the great abbey began slowly to turn into a majestic ruin.
+How to visit
+purchase your admission tickets on arrival or book online to save 5%*
+view our opening times and prices below
+check Welsh Government health & safety advice before visiting.
+*Booking online guarantees the best price for your visit. Online ticket prices include a 5% discount and are non-refundable.
+More about Tintern Abbey
+Gallery
+Expand image
+Expand image
+Expand image
+Expand image
+Pen dwyreiniol yr eglwys / The east end of the church
+Y Cloestr / The Cloister
+Abaty Tyndyrn oddi uchod / Tintern Abbey from above
+Llety'r Abad / The Abbot's lodgings
+Y tŷ cynhesu / The warming house
+Ystafell Ddydd y Mynachod / The Monks' Day Room
+Cyfadeilad y clafdy / The Infirmary complex
+Previous image
+Next image
+Close image gallery
+Opening times & prices
+Opening times
+1st March
+- 30th June
+9.30am-5pm
+1st July
+- 31st August
+9.30am-6pm
+1st September
+- 31st October
+9.30am-5pm
+1st November
+- 28th February
+10am - 4pm
+Last admission 30 minutes before closing
+Closed 24, 25, 26 December and 1 January
+Please note: during extreme weather conditions we may need to close monuments at short notice, please check our social media channels before visiting to ensure the site is open and safe to visit.
+Facebook @Cadw | X @cadwwales
+Prices
+1st September 2026
+- 31st March 2027
+Category
+Price
+Members
+- Join now
+Free
+Adult
+£9.40
+Family (2 adults & up to 3 children)
+£30.10
+Family (1 adult & up to 3 children)
+£20.70
+Disabled and companion
+Free
+Juniors (Aged 5-17) / Students*
+£6.50
+Seniors (Aged 65+)
+£8.40
+Cadw £1 ticket – for those on Universal Credit and other named benefits
+All children under 5 receive free entry.
+*Student photo ID card is required to be shown on entry
+Blue Light Card holders and HM Armed Forces & Veterans receive 10% off individual admission (not available online).
+From Monday 8 April 2024 prices shown include a 10% reduction.
+This is due to scaffolding being erected around the Gothic church to enable us to reach and carry out essential repairs to the weathered and crumbling sandstone on the church’s upper walls, allowing future generations to enjoy visiting this magnificent site.
+Visitor information
+Facilities
+Access guide
+Please read our accessibility guidance for information on how to plan your visit.
+Tintern Abbey — Access Guide
+Bike storage
+Bike storage area available in car park or close to the monument.
+Pay and Display car park
+There is a large pay & display car park near the abbey entrance with approx. 55 spaces; including 5 disabled person spaces
+There is dedicated coach parking and an overflow car park with 25 spaces
+Pay & display car park — £5 and card only — car parking charge refunded on any spend of £5 or more in the abbey and to Cadw members
+Dogs welcome
+Dogs on short leads welcome to access ground floor levels of the site.
+EV charging points
+Four Type 2 (22kW) electric charge points available in abbey car park — charges for use apply
+Portable hearing
+A portable induction loop is available.
+Toilets
+Walking difficulty
+Terrain: Level 1 – 
+
+=== SOURCE: https://archive.org/details/observationsonr00gilpgoog
+TITLE: Observations on the river Wye, and several parts of South Wales, &c. : relative chiefly to picturesque beauty: made in the summer of the year 1770. : Gilpin, William, 1724-1804 : Free Download, Borrow, and Streaming : Internet Archive
+Observations on the river Wye, and several parts of South Wales, &c. : relative chiefly to picturesque beauty: made in the summer of the year 1770.
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Observations on the river Wye, and several parts of South Wales, &c. : relative chiefly to picturesque beauty: made in the summer of the year 1770.
+by
+Gilpin, William, 1724-1804
+Publication date
+1800
+Publisher
+London: : Printed by A. Strahan ... for T. Cadell Junior and W. Davies ...
+Collection
+americana
+Book from the collections of
+New York Public Library
+Language
+English
+Item Size
+49.1M
+Book digitized by Google from the library of the New York Public Library and uploaded to the Internet Archive by user tpb.
+"A catalogue of Mr. Gilpin's works ... "--P. [1] at end
+Page [2] at end is blank
+A forgery of this edition is known to exist, probably published between 1838 and 1860, possibly by R. Bentley. It is a page-for-page facsimile except the introductory letter in the forgery ends on p. x, while in the real fifth edition it ends on p. ix, with p. x being blank. Other points which identify the forgery: pages 19 and 126 are misnumbered 29 and 116 (correct in the original), first two leaves of each gathering signed (first four in the original), the modern letter "s" is used throughout (old style tall "s" used in the original), and the final leaf is blank, with no advertisements as in the original
+ESTC
+Addeddate
+2009-04-20 04:07:34
+Copyright-region
+US
+Foldoutcount
+0
+Identifier
+observationsonr00gilpgoog
+Identifier-ark
+ark:/13960/t4gm8kb8v
+Lccn
+02030309
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Openlibrary_edition
+OL6922808M
+Openlibrary_work
+OL3270430W
+Page_number_confidence
+0
+Page_number_module_version
+1.0.5
+Pages
+213
+Pdf_degraded
+invalid-jp2-headers
+Pdf_module_version
+0.0.25
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+600
+Scandate
+20060802
+Scanner
+google
+Source
+http://books.google.com/books?id=4cEPAAAAIAAJ&oe=UTF-8
+Worldcat (source edition)
+1351616
+Year
+1789
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+3,503
+Views
+7
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+download 1 file
+DAISY download
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+PDF WITH TEXT download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 23 Files
+download 8 Original
+SHOW ALL
+IN COLLECTIONS
+Uploaded by
+Unknown
+on April 20, 2009
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/AlltheMightyWorldThePhotographsofRogerFenton18521860/page/n3
+TITLE: All the Mighty World: The Photographs of Roger Fenton, 1852�1860 : Baldwin, Gordon, Malcolm Daniel, and Sarah Greenough, with contributions by Richard Pare, Pam Roberts, and Roger Taylor : Free Download, Borrow, and Streaming : Internet Archive
+All the Mighty World: The Photographs of Roger Fenton, 1852�1860
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+All the Mighty World: The Photographs of Roger Fenton, 1852�1860
+by
+Baldwin, Gordon, Malcolm Daniel, and Sarah Greenough, with contributions by Richard Pare, Pam Roberts, and Roger Taylor
+Publication date
+2004
+Collection
+americana
+Language
+English
+Item Size
+352.8M
+Addeddate
+2014-02-06 17:49:16
+Identifier
+AlltheMightyWorldThePhotographsofRogerFenton18521860
+Identifier-ark
+ark:/13960/t3tt7461t
+Ocr
+ABBYY FineReader 9.0
+Pages
+306
+Ppi
+600
+plus-circle Add Review
+comment
+Reviews
+5,991
+Views
+3
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+ITEM TILE download
+download 1 file
+PDF download
+download 1 file
+PDF WITH TEXT download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 14 Files
+download 6 Original
+SHOW ALL
+IN COLLECTIONS
+Uploaded by
+Jeff Kaplan
+on February 6, 2014
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/selectedpoems030466mbp/page/n221
+TITLE: Selected Poems : Fletcher John Gould : Free Download, Borrow, and Streaming : Internet Archive
+Selected Poems
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Selected Poems
+by
+Fletcher John Gould
+Publication date
+1938
+Topics
+Language Linguistics Literature
+Publisher
+Farrar And Rinehart Inc
+Collection
+universallibrary
+Contributor
+Osmania University
+Language
+English
+Item Size
+40.8M
+Addeddate
+2006-11-14 12:30:51
+Call number
+30466
+Copyrightdate
+1938
+Digitalpublicationdate
+2005/07/2
+Foldoutcount
+0
+Identifier
+selectedpoems030466mbp
+Identifier-ark
+ark:/13960/t8z893g87
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Openlibrary_edition
+OL59031395M
+Openlibrary_work
+OL43340088W
+Page_number_confidence
+13
+Page_number_module_version
+1.0.5
+Pagelayout
+FirstPageLeft
+Pages
+259
+Pdf_module_version
+0.0.25
+Scanner
+6
+Scanningcenter
+Osmania University
+Show More
+Show Less
+plus-circle Add Review
+comment
+Reviews
+1,748
+Views
+3
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+Generate
+DAISY
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+MILLION BOOKS ORIGINAL TIFF ZIP download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE PROCESSED TIFF ZIP download
+download 1 file
+TORRENT download
+download 19 Files
+download 7 Original
+SHOW ALL
+IN COLLECTIONS
+Universal Library
+Uploaded by
+ia-mario
+on November 14, 2006
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/antiquitiesofeng03gros/page/n239
+TITLE: The antiquities of England and Wales : Grose, Francis, 1731?-1791 : Free Download, Borrow, and Streaming : Internet Archive
+The antiquities of England and Wales
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The antiquities of England and Wales
+by
+Grose, Francis, 1731?-1791
+Publication date
+1783
+Topics
+Great Britain -- Antiquities
+Publisher
+London : Printed for S. Hooper
+Collection
+cdl ; americana
+Contributor
+University of California Libraries
+Language
+English
+Volume
+3
+Item Size
+281.3M
+Vols. 1-7: New edition
+Vol. 8 has title: Supplement to The antiquities of England and Wales ... London [1787]
+Engraved t.-p. (v.1. has also printed title)
+v.1. has added t.-p. with considerable additional matter and statement 2d ed. cor. and enl
+Library copy imperfect: several pages missing and several plates wanting
+Notes
+very narrow margins, some gutter shadows unavoidable
+Addeddate
+2008-10-14 04:26:34
+Call number
+SRLF_UCLA:LAGE-95925
+Camera
+Canon 5D
+Collection-library
+SRLF_UCLA
+External-identifier
+urn:oclc:record:659232619
+Foldoutcount
+2
+Identifier
+antiquitiesofeng03gros
+Identifier-ark
+ark:/13960/t1wd43z31
+Identifier-bib
+LAGE-95925
+Lccn
+02009711
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Page_number_confidence
+54
+Page_number_module_version
+1.0.3
+Pages
+252
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+300
+Scandate
+20081014235955
+Scanfactors
+1
+Scanner
+scribe3.la.archive.org
+Scanningcenter
+la
+Worldcat (source edition)
+1369409
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+2,119
+Views
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SCAN FACTORS download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 25 Files
+download 10 Original
+SHOW ALL
+IN COLLECTIONS
+California Digital Library
+Uploaded by
+tomworkman
+on October 14, 2008
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://archive.org/details/cu31924104096304/page/n9
+https://archive.org/details/poetryforpeopleo00houg/page/86
+https://archive.org/details/atourthroughout00barbgoog
+https://archive.org/details/poems00meregoog
+https://archive.org/details/poemsandplaysby03jerngoog
+https://archive.org/details/abookbristolson00rawngoog
+https://archive.org/details/landmarksofbrita00cliv
+https://archive.org/details/tintern-abbey-official-guidebook
+https://archive.org/details/brakspear-1910-tintern-abbey-monmouthshire
+https://gov.wales/docs/caecd/research/2016/160721-visitor-attractions-survey-2015-en.pdf
+https://cistercians.shef.ac.uk/abbeys/tintern.php
+https://ore.exeter.ac.uk/repository/bitstream/handle/10871/37376/Appendix%209%20Tintern%20-%20Art,%20folklore,%20literary%20and%20popular%20culture%20references.pdf?sequence=3&isAllowed=y
+https://www.ggat.org.uk/cadw/historic_landscape/wye_valley/english/wyevalley_013.htm
+https://www.rc.umd.edu/editions/wye/HTML/BanksOfWyeII.html
+https://www.princeton.edu/~graphicarts/2009/09/edward_ormes_transparent_print.html
+https://deepblue.lib.umich.edu/bitstream/handle/2027.42/144575/poetical.html#entry1
+https://www.academia.edu/25804747/Allen_Ginsberg_s_Wales_Visitation_as_a_neo-Romantic_response_to_Wordsworth_s_Tintern_Abbey_?email_work_card=view-paper
+https://lux.collections.yale.edu/view/group/5a2e14b4-b239-4b40-9f0c-80b53b6f2abe
+https://www.britishmuseum.org/explore/highlights/highlight_objects/pd/j/jmw_turner,_tintern_abbey.aspx
+https://www.britishmuseum.org/research/collection_online/collection_object_details.aspx?objectId=743765&partId=1&place=38910&plaA=38910-1-4&page=1
+https://web.archive.org/web/20150404023857/https://www.britishmuseum.org/explore/highlights/highlight_objects/pd/j/jmw_turner,_tintern_abbey.aspx
+https://www.bl.uk/picturing-places/articles/the-brothers-buck
+https://web.archive.org/web/20150716021002/http://www.bbc.co.uk/arts/yourpaintings/paintings/part-of-the-ruins-of-tintern-abbey-21775
+https://www.bbc.co.uk/arts/yourpaintings/paintings/part-of-the-ruins-of-tintern-abbey-21775
+https://www.theguardian.com/culture/2005/oct/03/art.tatebritain
+https://www.castlewales.com/tintern.html
+https://www.paradoxplace.com/Photo%20Pages/UK/Britain_Centre/Tintern_Abbey/Tintern_Abbey.htm
+https://www.tate.org.uk/art/artworks/gainsborough-tintern-abbey-t08906
+https://www.artrenewal.org/pages/artwork.php?artworkid=28968
+https://www.iconeye.com/images/2014/05/turner_tinternabbey_1_rt.jpg
+https://images.metmuseum.org/CRDImages/dp/web-large/DP805068.jpg
+https://freepages.genealogy.rootsweb.ancestry.com/~familyalbum/ktintern.htm
+https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-tintern-abbey-from-the-river-wye-r1144329
+https://babel.hathitrust.org/cgi/pt?id=hvd.hxjped;view=1up;seq=91
+https://search.library.utoronto.ca/details?181452
+https://www.euppublishing.com/doi/abs/10.3366/rom.2013.0127
+https://www.monmouthshire.gov.uk/app/uploads/2015/08/Tintern-CAA-Main-Body-feb15.pdf
+https://artuk.org/discover/artworks/part-of-the-ruins-of-tintern-abbey-21775/search/keyword:thomas-creswick-tintern
+https://www.centerforbritishart.org/art-in-focus-wales/182/mr-thompsons-wire-mill-tintern
+https://www.overlookingthewye.org.uk/index.php/hidden-industry/index.html
+https://search.digido.org.uk/?id=llgc-id:1133291&query=*&query_type=full_text&page=1&qf=subject_lctgm_topic:
+https://overlookingthewye.org.uk/index.php/hidden-industry/old-station/old-station-history/index.html
+https://www.rareoldprints.com/p/6959
+https://www.josephazize.com/2016/11/29/a-tale-of-purgatory-and-masses-for-the-dead
+https://www.waterstones.com/book/the-ghost-of-tintern-abbey/henry-gardner/9780722319048
+https://medievalheritage.eu/en/main-page/heritage/wales/tintern-abbey
+https://www.rareoldprints.com/county/Monmouthshire?opendocument&town=Tintern
+https://search.digido.org.uk/?id=llgc-id:1132307&query=Calvert&query_type=full_text&page=2
+https://www.rareoldprints.com/p/2291
+https://search.digido.org.uk/?id=llgc-id:1132638&query=*&query_type=full_text&page=2&qf=name_primary_full:Calvert,+Frederick,+fl.+1811-1844
+https://www.rareoldprints.com/z/2293
+https://search.digido.org.uk/?id=llgc-id:1130653&query=Calvert&query_type=full_text&page=2
+https://www.rareoldprints.com/z/2296
+https://search.digido.org.uk/?id=llgc-id:1133754&query=Calvert&query_type=full_text&page=2
+https://www.metmuseum.org/toah/hd/trnr/hd_trnr.htm
+https://www.rareoldprints.com/z/8195
+https://www.poetryfoundation.org/poems/45527/lines-composed-a-few-miles-above-tintern-abbey-on-revisiting-the-banks-of-the-wye-during-a-tour-july-13-1798
+https://masonicperiodicals.org/static/media/periodicals/041-FRM-1855-05-01-001-SINGLE-ORIGNAME_00154_9SPLIT.pdf
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=24037
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=24032

@@ -1,0 +1,44 @@
+=== SOURCE: https://www.camwrthgam.co.uk/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.mabonamabli.co.uk/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.meithrin.cymru/
+TITLE: Mudiad sy'n arbenigo ym maes y blynyddoedd cynnar yw Mudiad Meithrin
+(opened as https://meithrin.cymru/)
+Rydym yn angerddol dros roi'r cyfle i bob plentyn chwarae, dysgu a thyfu trwy’r Gymraeg.
+Trwy roi’r Gymraeg i blant ifanc Cymru, rydym yn gobeithio uno cenedl a datblygu cymuned Gymraeg amlddiwylliannol agored a llawn bywyd.
+Cymraeg i Blant
+Cylch Ti a Fi
+Cylch Meithrin
+Addysg Gymraeg
+Ein Stori
+Sefydlwyd Mudiad Meithrin (Mudiad Ysgolion Meithrin yn flaenorol) yn 1971 er mwyn cynnal tirwedd gyfoethog o brofiadau chwarae a dysgu trwy gyfrwng y Gymraeg i blant o’u genedigaeth hyd oedran ysgol.
+Fel mudiad gwirfoddol sy’n angerddol ynglŷn ag annog a dathlu’r defnydd o’r Gymraeg, rydym wedi tyfu’n sylweddol dros y blynyddoedd ac yn parhau i ddylanwadu’n gadarnhaol ar fywydau plant yng Nghymru.
+Mae’r angerdd, symbyliad a gofal sydd mor amlwg o fewn ein sefydliad yn parhau i ysbrydoli, annog a meithrin cenedlaethau ifancaf Cymru; cenedlaethau a fydd yn ffynnu oherwydd eu hymdeimlad o berthyn, hyder a balchder yn eu galluoedd a’u treftadaeth.
+Sianel Dewin a Doti
+Sianel Youtube gyda chynnwys Cymraeg addas i blant bach
+Siop Dewin a Doti
+Nwyddau Dewin a Doti sy’n addas i blant bach.
+Ein newyddion diweddaraf
+Dyma lle byddwch chi'n dod o hyd i'r newyddion diweddaraf am ein gwaith.
+Ein newyddion
+16 Tac 2026
+Gaeaf 2026 - O Ofal Plant i Gymru 2050: Manteisio ar y Cyfleoedd
+Dysgu mwy
+Ein swyddi
+Mae cyfleoedd i ymuno â'n tîm yn cael eu hysbysebu yma.
+Ein swyddi
+Dyddiad Cau: 30/11/2026
+Cynorthwyydd - Cylch Meithrin Saron a'r Hendre
+Dysgu mwy
+Dyddiad Cau: 26/11/2026
+Cynorthwyydd - Cylch Meithrin Llanrug
+Dysgu mwy
+
+=== SOURCE: https://web.archive.org/web/20131007085159/http://www.mabonamabli.co.uk/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://busnes.senedd.cymru/Data/WelshCommittee579/20011024/Agenda/CC%2015-01%20(p4).pdf FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.gwales.com/goto/biblio/en/9781859023389/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20250214184338/https://www.gwales.com/goto/biblio/en/9781859023389/ FAILED skipped: web.archive.org keeps failing

@@ -1,0 +1,39 @@
+=== SOURCE: https://dx.doi.org/10.1080%2F00665983.1967.11078309 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=cy&id=3395
+TITLE: Scheduled Monument - Full Report - HeritageBill Cadw Assets - Reports
+Scheduled Monument - Full Report - HeritageBill Cadw Assets - Reports
+Henebion Cofrestredig - Adroddiad Llawn
+Disgrifiad Cryno o Heneb Gofrestredig
+Rhif Cyfeirnod
+CN016
+Enw
+Deganwy Castle
+Dyddiad Dynodi
+Statws
+Lleoliad
+Awdurdod Unedol
+Conwy
+Cymuned
+Conwy
+Dwyreiniad
+278214
+Gogleddiad
+379440
+Dosbarthiad bras
+Amddiffynnol
+Math o Safle
+Castell
+Cyfnod
+Canoloesol
+Disgrifiad
+Disgrifiad Cryno a'r Rheswm dros Ddynodi
+The monument comprises the remains of Deganwy Castle which occupies a commanding position about 450m (1/4 mile) E of the mouth of the River Conwy. The fortifications occupy two precipitous hillocks separated by a saddle.
+The castle was originally sited to control the crossing of the Conwy River on the road from Chester to Bangor and also to observe shipping in Conwy Bay. Later its relationship with Conwy Castle also became important as was its relationship with the Bryniau Tower (CN201), which may have been a outpost of the castle. Whilst the site benefits from all round views, the significant views when the castle was constructed would have been to the east, south, west, and north west along with the specific view to the north-north east towards the Bryniau Tower.
+Few of the visible remains are likely to be earlier than the 13th century, but the site has a long history. Coins and a scrap of pottery indicate occupation during the Roman period. Late traditions make it the Llys of Maelgwn Gwynedd, and it is mentioned as ‘Arx Decantorum’ in 822. In c.1080 a castle was built here by Robert of Rhuddlan. The district was subsequently recovered by the Welsh, and in 1200 passed by inheritance to Llywelyn Fawr. The castle was destroyed in 1210 in the face of an English advance, refortified in timber by the Earl of Chester, and recaptured in 1213 by Llywelyn. In 1241 his son David once again destroyed the castle in preparation to resist an attack by Henry III, to whom the site was transferred as part of the peace terms. In 1244, the conflict was reopened, and the King ordered that the castle of ‘Gannok’ should be fortified, but the initial successes of the Welsh prevented much progress until he himself reached the site, where he remained from August to October of 1245. The castle was again attacked by Llywelyn ap Gruffydd in 1257, and was captured and probably finally destroyed in 1263.
+Of the four or five periods of construction for which there is this documentary evidence, only two, both probably of the 13th century, can be identified on the site with any certainty. It is probable that the earlier works were all of earth, timber and dry stone, and those they were either reshaped or obliterated by the later structures. The rubble masonry is built of the local rhyolite forming the two hillocks; the fragments of dressed stone are of imported grit. The fortified area falls into three parts. The Donjon occupies the larger (W) hill, Mansell’s tower stands on the E hillock, and the Bailey occupies the saddle between.
+Architectural Description: The Donjon of the mid-13th-century castle consisted of a polygonal enclosure wall about 4ft thick round the top of the hill. Near the NW angle are two latrine slots. The SW angle, at which the entrance lay, is destroyed. At the SE angle stood a round tower about 40ft in diameter with a simple roll moulding at its base - almost certainly the ‘tower of the castle’, built in 1247 and raised one storey in 1248. To the W of this lie the remains of a range of substantial buildings about 90ft by 30ft, including the King’s Hall, which was completed by 1250. At the E end of these and on a different orientation can be seen the angle of a rectangular building, perhaps part of the castle of 1213-41. To that period also may belong the revetment wall on the N side of the hill, which appears to be earlier than the main enclosure wall. The large quarry near the centre of the hill and the S end of a rectangular building E of it are ancient, but of uncertain period.
+The Donjon was approached up a steep roadway rising from E to W along the S side of the hill, with a gate at each end. The track was bounded above by a revetted slope and below by a vertical revetment wall.
+The S side of the Bailey is protected by a wall about 5ft thick with a ditch outside. Midway between the two hills are the remains of a strong gateway, with a passage about 8ft wide between a pair of D-shaped towers, each about 45ft by 30ft. Near the foot of the E hill a tower about 12ft square stood within the wall. Below it there appears to have been a latrine outlet, and higher up the hill the base of a small turret projects from the wall.
+On the N side of the bailey the only surviving masonry is a short stub of walling just below the enclosure wall on the W hill, and a substantial fragment which seems to have been intended to form part of a gateway. Apart from these, the defences on this side are composed merely of a strong ditch and an earthen bank which seems never to have carried any masonry.
+It was originally intended that 

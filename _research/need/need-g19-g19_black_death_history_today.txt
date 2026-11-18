@@ -1,0 +1,3 @@
+=== SOURCE: https://www.historytoday.com/archive/feature/plague-england FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://historytoday.com/node/51031 FAILED HTTP Error 403: Forbidden

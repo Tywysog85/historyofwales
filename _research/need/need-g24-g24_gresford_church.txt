@@ -1,0 +1,123 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1591
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+1591
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+07/06/1963
+Date of Amendment
+Name of Property
+Parish Church of All Saints
+Address
+Location
+Unitary Authority
+Wrexham
+Community
+Gresford
+Town
+Locality
+Gresford
+Easting
+334647
+Northing
+354980
+Street Side
+Location
+Set in rectangular churchyard at the centre of the village.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+A church is recorded in the Domesday Book, later records date from 1254 and 1333 and are consistent with evidence of C13 and C14 work which survive. The church was almost wholly rebuilt in C15. Glass was given in 1500 by Thomas Stanley Earl of Derby. There is evidence for a processional route at the E end between the two chapels and behind a reredos thought to have been formed by the original E end of the C14 church, this was subsequently removed, the passageway was boarded over and the altar placed against the E wall. The arrangement has been linked with sources suggesting that the church had a miraculous relic or statue which attracted pilgrims. Restorations and alterations include work of c1820, by Street 1865-7, when the part of the tower was largely rebuilt following a collapse; and by Caroe, 1913. The N porch was added 1920-21.
+Exterior
+The church is of uniform C15 build and design retaining some earlier features. It is of Cefn Sandstone with slate roof. Rectangular plan with a W tower and N and S porches, unbroken aisled nave and chancel. The windows are generally Perpendicular; 7 tall 4-light windows with traceried heads to each side, a 7-light E window flanked by smaller windows to chapels, that to the N is more elaborate than the others. There is a curvilinear C14 window in the W end of the S aisle. Clerestory windows have 4 cusped lights except those in the easternmost bay which have 3 lights. Parapets are embattled, the aisles have string courses with flowers, masks and animals. The tower has a C14 base and this is divided from the later work by a band of quatrefoils. There are paired traceried bell-openings with crocketed ogee headmoulds, and a panelled parapet with crocketed pinnacles alternating with statues.
+Interior
+This lacks structural division and there are continuous arcades of 7 bays, the easternmost bays in the aisles being devoted to chapels. An uninterrupted camberbeam roof of fine quality is panelled and has fluttering angels; the aisles have simpler roofs. at the E end the arcades stop short of the easternmost bay from which point they continue as solid walls pierced on each side by arched openings. Doorways above these formerly led to a gallery over a reredos. There is a vestry beneath a boarded floor and a vaulted crypt runs beneath the chancel. The present sanctuary is largely Caroe's work. The N chapel has a canopied niche set in the E wall supported by a grotesque head, the S chapel has a cusped ogee piscina with a crocketed gable in the S wall.
+1
+There is a fine set of medieval furnishings including a chancel screen attributed to the Ludlow workshop and parclose screens and N and S chapel screens of similar, somewhat simpler design. There is a set of 14 stalls and 11 misericords with traditional carved designs. The font is octagonal with a traceried stem and carved panels. Later furnishings include two fine C18 chandeliers, a pulpit by Street, 1865; organ by Hill & Son, 1912 and a reredos by John Douglas, 1879.
+Stained Glass: Medieval glass of c1500. N chapel E window of 1498 has scenes from the lives of St Anne and the Virgin; N window has scenes from the life of the Virgin. S chapel E window has depictions of St Apollonia, St Anthony, St John the Baptist and others. Later work includes windows by Lobin of Tours, Clayton & Bell, Heaton, Butler & Bayne and Kempe, some with medieval glass in the tracery.
+Monuments: There are a number of C16, C17, C18 and C19 monuments, some of high quality. The most notable include late C16 and early C17 Trevor memorials in the S chapel. Later monuments include works by Chantrey, Westmacott, Alexander Wilson Edwards of Wrexham and a life-size female figure by Theed, 1851.
+Group value with enclosed graves in the graceyard, the graceyard wall and gatepiers, with Achill, Church House and Strode House and with All Saints School and Schoolhouse.
+Reason for designation
+Listed grade I as an exceptional example of a late-medieval church with fine medieval glass and furnishings.
+Sources
+D R Thomas History of the Diocese of St Asaph, Vol III, 1913 p243-247; E A Fishbourne An Architectural History of the Parish Church of All Saints, Gresford, Revised 1924; B Jones,
+A Guide Book to the Parish Church of All Saints Gresford revised 1995; E Hubbard Clwyd , 1986 p168-173; D Mclees All Saints Gresford in Society of Architectural Historians of Great Britain Conference Papers, 1995 p50-54.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://faculty.churchinwales.org.uk/CHR/ChurchDetails.aspx?id=3032
+TITLE: All Saints, Gresford - CHC Church
+All Saints, Gresford - CHC Church
+
+=== SOURCE: https://www.nationalchurchestrust.org/node/4141
+TITLE: Gresford All Saints | National Churches Trust
+(opened as https://www.nationalchurchestrust.org/church/all-saints-gresford)
+Opening times
+Open 8.30am to 5.30pm (or dusk) daily throughout the year.
+Address
+Church Green
+Gresford
+Wrexham
+LL12 8RG
+View map
+Locate
+53.0887376, -2.9775309
+Sometimes described as the 'perfect Cheshire church in Wales' the present 15th century All Saints has developed from earlier, smaller church buildings on the site and is believed to have been a site of pilgrimage, either to 'All Hallows' or possibly to St Apollonia, the patron saint of dentists.
+There are Roman relics in the church from the days when the nearby area had a Roman settlement; also to be seen are very fine misericords and carvings, and a wealth of medieval stained glass. Some of the carvings depict people apparently with toothache, and four images of St Apollonia feature in the old stained glass.
+A memorial book and fresco commemorating the 266 miners who lost their lives in the tragic Gresford Colliery disaster on September 22nd 1934 is in the St Catherine's (Trevor) chapel along with early Victorian brass and a fascinating memorial to John Trevor who died in 1589. The Lady chapel has an interesting reredos and a green man carving, over which is a medieval niche supporting a more modern statue of the Virgin and child.
+The medieval font is at the back of All Saints, also funerary hatchments and charity boards in the west porch. The famous peal of bells is one of the 'Seven Wonders of Wales' and the Hill three manual organ is of concert standard. The high altar is separated from the nave by a 15th century screen, probably from the Ludlow workshop, and also within the church are many memorials, and beautiful brass chandeliers.
+Externally All Saints has an ornamented string course above the aisle windows, the windows having hood moulds ending in carved heads of strange animals. The downspouts are held by monkeys or grotesque creatures. Between the eight pinnacles of the tower are eight figure, carved only on the front. These have variously been described as kings, knights, evangelists and pilgrims.
+The churchyard walls are Grade II listed, and as well as some fine tombs and headstones, the churchyard has some very fine yew trees the oldest of which is estimated to be over 1700 years.
+Key features
+Captivating architecture
+Enchanting atmosphere
+Fascinating churchyard
+Magnificent memorials
+National heritage here
+Social heritage stories
+Spectacular stained glass
+Wildlife haven
+Facilities
+Accessible toilets nearby
+Car park at church
+Dog friendly
+Level access to the main areas
+On street parking at church
+Parking within 250m
+Walkers & cyclists welcome
+Regular events
+Weekday and Sunday services.
+Textile Craft Festival mid June annually.
+Occasional concerts.
+Christmas Tree Festival .
+Denomination
+Church in Wales
+How we have helped this church
+Foundation Grant, £8,544, 2019
+Our Foundation Grants funded urgent maintenance work and small repairs to help keep churches open and in good repair. By keeping on top of maintenance and carrying out small repairs, it stops deterioration and the issue becoming more expensive to fix.
+Email the church
+01978 854469
+Follow this church
+Facebook
+©MikeSearle
+©MikeSearle
+©©CrownCopyright2020
+©©CrownCopyright2020
+©©CrownCopyright2020
+©©CrownCopyright2020
+The first church on this site was completed in 1841 but suffered significant fire damage, in May 1891 it was reported that that the Vicar had ‘conducted a wedding in the ruins’.
+Holy Trinity is a Victorian building set in a large churchyard, located on the edge of Wrexham town.
+The church at Hope has its origins in the 12th century; it has many well documented historical features which provide interest but manage not to dominate the church or destroy the peaceful atmosphere which so many visitors comment on.
+We do not own or manage any buildings
+The information on this page is provided by the church and is correct when made live. Opening times and contact details may have changed, we recommend you check before making a special trip.
+Search our map for other churches to visit

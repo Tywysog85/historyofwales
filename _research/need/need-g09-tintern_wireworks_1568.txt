@@ -1,0 +1,57 @@
+=== SOURCE: https://www.monmouthshire.gov.uk/app/uploads/2015/08/Tintern-CAA-Main-Body-feb15.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://wyevalleyaonb.org.uk/images/uploads/general/1572_OLTW_Angidy_Leaflet_V12_WEB.pdf FAILED Stream has ended unexpectedly
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=24035
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+24035
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+29/09/2000
+Date of Amendment
+Name of Property
+Church of St Michael
+Address
+Location
+Unitary Authority
+Monmouthshire
+Community
+Wye Valley
+Town
+Chepstow
+Locality
+Tintern Parva
+Easting
+353147
+Northing
+200752
+Street Side
+Location
+Set between the main road and river Wye on E side of Tintern Parva.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+The church is first mentioned in c1348 but the present church was so heavily rebuilt in 1846 that it is difficult to date. The medieval fabric survives to some considerable degree, as a comparison with pictures of the church previous to 1846 show, and the south porch seems to be late C15. The present church, however, appears to extend a bay further west than its predecessor, although there is no trace of this in the stonework. The church has remained largely unchanged since 1846. The parish of Tintern Parva was amalgamated with Chapel Hill in 1902 and has been the sole Tintern church since the closure of St Mary's in 1972.
+Exterior
+The west gable end has buttresses either side, a pointed door, a window with two trefoil headed lights grouped under a quatrefoil and a trefoil headed lancet in the gable. The gable carries a gabled bell-cote and a single bell dated 1867, this is topped by a cross. The south wall of the nave has buttresses either end with the projecting south porch towards the centre. This has a pointed arch leading to a rib vaulted porch and the inner doorway is also medieval. To the right of the porch is a Victorian window with two trefoil headed lights with a quatrefoil above, and to the right of this a cinquefoil light with a dripmould over to light the pulpit. Coped gables. The north wall of the nave is in three bays separated by buttresses, from the left a 2-light window with trefoil heads which is reasonably medieval, then a 2-light and a single light Victorian one. The chancel south wall has a blocked pointed arch priest's door and a 2-light medieval window as before. The east gable has buttresses and a stepped window of three trefoil headed lights, also a trefoil in the gable, all Victorian. Coped gable. The north wall is covered by the Victorian vestry which has a door and a reset medieval window.
+The church is surrounded by a churchyard with a variety of C19 memorials including some chest tombs. There is a memorial to John Loraine Baldwin, died 1896, the founder of the I Zingari Cricket Club, who lived at St Anne's House (qv).
+Interior
+The furnishings are all Victorian and plain except for the medieval font bowl. Tiled floor in the chancel. The roofs are arch braced collar beam trusses with close boarding. The trusses are close set in the nave and in three wider bays in the chancel. Both date from 1846 but reuse some of the medieval rafters and bracing.
+Reason for designation
+Included as a medieval church restored in 1846 which has been little changed since that date.
+Sources
+Church Guide Book.,
+Judith Russell et al, Tintern's Story, The PCC, St. Michael's Church, Tintern, 1990.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export

@@ -1,0 +1,196 @@
+=== SOURCE: https://www.geograph.org.uk/search.php?i=6599425 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.citypopulation.de/en/uk/wales/admin/flintshire/W04000208__shotton/
+TITLE: Shotton (Community, United Kingdom) - Population Statistics, Charts, Map and Location
+Contents: Population
+The population development of Shotton as well as related information and services (Wikipedia, Google, images).
+Name Status Population
+Census
+2001-04-29 Population
+Census
+2011-03-27 Population
+Census
+2021-03-21 Population
+Estimate
+2024-06-30
+Shotton Community 6,265 6,663 6,501 6,421
+Wales ( Cymru ) Constituent Country 2,903,085 3,063,456 3,107,494 3,186,581
+Source: UK Office for National Statistics.
+Explanation: Parishes as at May 2025. All population and corresponding area figures of parishes are based on assigning output areas by using population-weighted centroids. Thus, slight discrepancies are possible compared to the actual parish boundaries that are depicted in the map. No population figures (and the actual area) are provided for parishes smaller than output areas.
+Further information about the population structure:
+Gender (E 2024)
+Males 3,238
+Females 3,183
+Age Groups (E 2024)
+0-17 years 1,295
+18-64 years 3,952
+65+ years 1,174
+Age Distribution (E 2024)
+80+ years 354
+70-79 years 488
+60-69 years 793
+50-59 years 870
+40-49 years 849
+30-39 years 1,011
+20-29 years 638
+10-19 years 762
+0-9 years 656
+Country of Birth (C 2021)
+UK 5,429
+EU 889
+Europe (other) 28
+Middle East & Asia 33
+Africa 103
+Other country 12
+Ethnic Group (C 2021)
+White 6,233
+Asian 96
+Black 29
+Arab 1
+Mixed/multiple 69
+Other ethnic group 65
+Religion (C 2021)
+Christians 3,285
+Muslims 87
+Hindus 11
+Sikhs 3
+Buddhists 29
+Jews 5
+Other religion 17
+No religion 2,659
+Located in:
+Flintshire district
+Related to:
+Shotton built-up area
+Shotton built-up area
+
+=== SOURCE: https://www.railengineer.co.uk/hawarden-swing-bridge/
+TITLE: Hawarden Swing Bridge - Rail Engineer
+Home Infrastructure Hawarden Swing Bridge
+Infrastructure Rail News Rail Projects
+Hawarden Swing Bridge
+Mungo Stacy
+16th February 2015
+0
+700
+Listen to this article
+By the 1880s, railway engineers in the UK had really got the bit between their teeth when it came to steel bridges. Up until then, it was the stone masons and the brickies who had ruled the roost with structures that have lasted to the present day and which will likely last for another century or two (with maintenance).
+Up until then, metal bridges had been limited by the materials available and, to a large extent, by the vision of the engineers of the time. But come the 1880s – or at least the latter part – larger, chunkier structures were replacing the somewhat-too-flexible bridges that were beginning to show their limitations under heavier loadings.
+The locomotive engineers, too, were flexing their muscles. Larger loads, larger locomotives. The bridges just had to keep up. When new lines were built in the back end of the nineteenth century, these too were on a bolder and chunkier scale. Nothing seemed to be impossible, so when the Chester Northgate to Hawarden Bridge Junction line needed to cross the River Dee, then this was just another obstacle to conquer. Construct a 165 metre long bridge with provision for all the tall trading vessels as well? Not a problem. The engineers just got on with it with a massive structure and a massive opening portion that swung majestically under steam power.
+The Hawarden bridge was opened in 1889 after a two year construction period. The 85 metre opening span, designed by C.A.Hobson, allowed shipping to pass upriver to Chester and was at the time the largest such bridge in the UK. Weighing 764 (metric) tonnes, it could swing through 90° within 40 seconds.
+Past its prime
+But the world moves on. The tall ships to Chester stopped going to Chester – or anywhere else for that matter – and the bridge swung for the last time in 1960. The steam houses with their boilers have been demolished. The winches and chains remain as visible reminders of a splendid achievement. The bridge is fixed. Despite its name, the Hawarden swing bridge….. doesn’t.
+There are a number of other things the bridge doesn’t do – or at least didn’t do before the major works that were carried out by AMCO Rail and Network Rail over the past two years.
+For example, it didn’t allow trains with an axle load of greater than RA7 to pass over at more then 20mph and then only with one track loaded.
+Although hardly on the seaside, Hawarden – and Shotton on the other side of the River Dee – are harsh estuarial and industrial environments.
+The weather and seawater has not been kind to the bridge and so structural repairs as well as strengthening was required.
+Network Rail’s aim was for the bridge to be strengthened so that it had an RA10 rating.
+An extra three months
+AMCO Rail was engaged to carry out the works with design partner Cass Hayward. An initial design required extensive additional steelwork to the soffit of the structure. This prompted a re-think and so sampling and testing of the steel within the existing bridge was commissioned.
+Analysis proved that the existing steel was of sufficient strength to enable the majority of the soffit steel to be removed from the design. This successful challenge to standard analysis was critically important due to limitations on clearance and the Grade II listed status of the bridge.
+Once the final design was complete, AMCO Rail was contracted to grit blast and paint, strengthen and carry out other general repairs to the structure.
+AMCO Rail, along with AMCO Engineering (another part of the AMCO group) and Jack Tighes, an experienced grit blasting and painting contractor, then planned and executed works. Works started in Sept 13 with an initial 46 week program.
+Early in the planning stages the analysis of the structure revealed that the bridge did not have sufficient capacity to carry full ‘traditional’ steel scaffolding. As a result all the scaffolding used was aluminium.
+Even then, the works were carried out in two phases due to the capacity of the bridge.
+There were further limitations on the works. Freight traffic was reduced to 5mph and two trains were not permitted on the bridge at the same time. Scaffolding was erected in stages so that strengthening to the top boom could take place before the soffit scaffold could be erected allowing the soffit to be grit blasted and painted. But as Tony McCann, Amco’s site agent, wryly observes from his years of experience: “You don’t know what damage you’ve got until you get the old paint system off!”
+And indeed, following blasting it was established that a significant amount of condition-led repairs were required. In the end, these extended the contract by another three months.
+Logistical difficulties
+Once the repairs and strengthening systems had been finalised, the work progressed much as any other grit blast and paint project. The weather was varied, of course, but bec
+
+=== SOURCE: https://www.deeside.com/history-shotton-steel-works-deeside/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://mapit.mysociety.org/area/64451.html
+TITLE: Shotton Community - MapIt
+Shotton Community - MapIt
+Geometry:
+Geometry ( JSON )
+WKT
+GeoJSON
+KML
+Areas:
+Touching this area
+Overlapping this area
+Covering this area
+Covered by this area
+Covered by or overlapping this area
+Intersects this area
+Codes:
+gss:
+W04000208
+ons:
+00NJ030
+unit_id:
+22060
+Alternative Names
+Shotton Community in Ordnance Survey
+MapIt: UK
+Point-to-boundary mapping for the UK. Input a postcode or geographical location, and MapIt returns the relevant constituency or authority.
+Your donations keep this site and others like it running
+Donate now
+Built by
+mySociety
+SocietyWorks
+is a limited company (05798215). It is a trading subsidiary of
+mySociety ,
+a registered charity in England and Wales (1076346).
+Github
+Twitter
+Facebook
+
+=== SOURCE: https://mapit.mysociety.org/area/64184.html
+TITLE: Connah's Quay Community - MapIt
+Connah's Quay Community - MapIt
+Geometry:
+Geometry ( JSON )
+WKT
+GeoJSON
+KML
+Areas:
+Touching this area
+Overlapping this area
+Covering this area
+Covered by this area
+Covered by or overlapping this area
+Intersects this area
+Codes:
+gss:
+W04000185
+ons:
+00NJ007
+unit_id:
+22231
+Alternative Names
+Connah's Quay Community in Ordnance Survey
+MapIt: UK
+Point-to-boundary mapping for the UK. Input a postcode or geographical location, and MapIt returns the relevant constituency or authority.
+Your donations keep this site and others like it running
+Donate now
+Built by
+mySociety
+SocietyWorks
+is a limited company (05798215). It is a trading subsidiary of
+mySociety ,
+a registered charity in England and Wales (1076346).
+Github
+Twitter
+Facebook
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.shotton-tc.co.uk/
+https://www.google.com/search?as_eq=wikipedia&q=%22Shotton,+Flintshire%22
+https://www.google.com/search?tbm=nws&q=%22Shotton,+Flintshire%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Shotton,+Flintshire%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Shotton,+Flintshire%22+-wikipedia
+https://scholar.google.com/scholar?q=%22Shotton,+Flintshire%22
+https://www.angelfire.com/fl/shotton/history11.html
+https://www.angelfire.com/fl/shotton/
+https://www.nomisweb.co.uk/sources/census_2011_ks/report?compare=W04000208
+https://www.nomisweb.co.uk/sources/census_2001_ks/report?compare=00NJRP
+https://www.nomisweb.co.uk/sources/census_2011_ks/report?compare=W05000231
+https://www.nomisweb.co.uk/sources/census_2001_ks/report?compare=00NJRQ
+https://www.nomisweb.co.uk/sources/census_2011_ks/report?compare=W05000232
+https://www.nomisweb.co.uk/sources/census_2001_ks/report?compare=00NJRR
+https://www.nomisweb.co.uk/sources/census_2011_ks/report?compare=W05000233
+https://www.nli.org.il/en/authorities/987007560265705171
+https://streetmap.co.uk/grid/330500_368500_120
+https://www.leaderlive.co.uk/news/15926152.Emotional_day_as_John_Summers_High_School_in_Queensferry_shuts_doors_for_final_time/

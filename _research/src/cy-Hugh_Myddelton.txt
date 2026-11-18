@@ -1,0 +1,85 @@
+=== SOURCE: https://doi.org/10.1093/ref:odnb/19683 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://yba.llgc.org.uk/cy/c-MYDD-WIL-1651.html FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ntk20251273243&CON_LNG=ENG
+TITLE: AUT - Full View of Record
+AUT - Full View of Record
+Databases of the National Library CR
+Base: AUT
+Logout
+|
+Login
+|
+Databases
+|
+Partial bases
+|
+Preferences
+|
+Feedback
+|
+Help
+Search / Browse
+|
+Results list
+|
+Previous searches
+|
+My e-Shelf
+|
+History
+|
+Add to Basket
+|
+Save / Mail
+AUT - Full View of Record
+Choose format:
+Standard
+--
+MARC
+--
+Name tags
+Record 1 out of 1
+Control no.
+ntk20251273243
+Heading
+Myddelton, Hugh, Sir, asi 1560-1631
+Standard identifier
+0000000044747078 [isni]
+Q5932086 [wikidata]
+Seen from
+Middellton, Hugh, Sir, asi 1560-1631
+Middleton, Hugh, Sir, asi 1560-1631
+Middelton, asi 1560-1631
+Associated country
+Velká Británie
+Other assoc. place
+Londýn, Anglie ; Wales
+Field of activity
+obchod ; stavebnictví ; vodní stavby ; vodní stavitelství ; inženýrské stavby ; zásobování vodou ; akvadukty ; politika
+Occupation
+obchodníci ; podnikatelé ; bankéři ; zlatníci ; stavební inženýři ; politici ; poslanci
+Language
+angličtina
+Biogr./Hist. data
+Velšský podnikatel, obchodník a bankéř a také politik (byl poslancem parlamentu). Byl ale i stavebním inženýrem - samoukem, proslavil se realizací inženýrského projektu vodní cesty "The New River" k zásobování pitnou vodou Londýn (1613). K její údržbě založil i společnost "New River Company", činnou 300 let.
+Source
+LIVES OF THE ENGINEERS: EARLY ENGINEERING: VERMUYDEN – MYDDELTON – PERRY – JAMES BRINDLEY. BY SAMUEL SMILES. A NEW AND REVISED EDITION. LONDON: JOHN MURRAY, ALBEMARLE STREET, 1874 - odkaz viz, portrét popisované osoby na frontispisu, viz https://hdl.handle.net/2027/mdp.39015056720793
+LC (Names), cit. 12. 9. 2025 - autoritní forma, odkazy viz, datum narození a úmrtí, viz http://id.loc.gov/authorities/names/no93032724
+www(Wikipedia, the free encyclopedia), cit. 24. 9. 2025 - biografické a profesní údaje, národnost, viz https://en.wikipedia.org/wiki/Hugh_Myddelton
+More info
+Wikipedie (Hugh Myddelton)
+Wikidata
+ISNI
+Permalink
+http://aleph.nkp.cz/F/?func=direct&doc_number=001273243&local_base=AUT
+System no.
+001273243
+More info:
+© 2015 Ex Libris
+The National Library of the Czech Republic makes its databases available as open data under the CC0 license
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.shelford.org/walks/newriver.pdf
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/

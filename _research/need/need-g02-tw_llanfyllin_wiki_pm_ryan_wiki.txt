@@ -1,0 +1,90 @@
+=== SOURCE: https://coflein.gov.uk/en/site/32044 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8609
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+8609
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+25/10/1951
+Date of Amendment
+30/01/2020
+Name of Property
+Y Dolydd
+Address
+Location
+Unitary Authority
+Powys
+Community
+Llanfyllin
+Town
+Locality
+Easting
+315044
+Northing
+318667
+Street Side
+NE
+Location
+Description
+Broad Class
+Health and Welfare
+Period
+History
+Former Llanfyllin Union workhouse. 1838, by Thomas Penson, Montgomeryshire County Surveyor, who had been pupil of Thomas Harrison, of Chester. Designed according to principles published by the Poor Law Commission in 1835, with a central supervisory hub and flanking wings enclosing segregated exercise yards. Became Public Assistance Institution circa 1930, then an old people’s home in the post-war period, with some alterations especially to windows and internal lay-out. Closed in 1982, and empty for a while before acquisition and restoration by a building preservation trust.
+Exterior
+An ambitious and well executed classical design including a fine entrance block, representing one of the more architecturally significant workhouses.
+Largely unaltered, typical (for the period / type) cruciform plan with four wings (aligned NW-SE, and SW-NE) radiating from central octagonal section; four courtyards formed by further blocks attached at right angles to wings (range of buildings lost from S courtyard). Dark rubble with paler dressings and quoins to entrance front, red brick dressings to wings, some blue brick dressings to late C19 / early C20 alterations.
+Central three-storey section has square cupola with pyramidal roof, restored 2020, rectangular red brick chimney to each arm of cross. Four lower two-storey wings radiate from central section; many retain original local red brick lightly cambered voussoir lintels but have generally been deepened (also some tall windows inserted); some windows especially in SW wing have blue brick dressings. Generally early / mid C20 small pane glazing with some original cast iron window frames. Ends of SW and NE wings have attached cross ranges in similar style.
+At end of NW wing is entrance range with front facing NW. Two storeys, shallow plinth, seven bay central block plus advanced gabled end blocks; band course between floors. Central block has on first floor, small pane metal windows; on ground floor round-headed windows, third and fifth bays are round-headed doors. Round-headed openings have keystones impost blocks which connect between openings. Gabled end bays have, within recessed arched surround (keystone and impost blocks), round-headed window (with keystone) to first floor, Venetian window to ground floor. At entrance block ends, single storey sections with hipped outer roof slopes. North and W courtyards have additional two-storey pavilion-like blocks in same style, whose NW-facing gabled ends have, within recessed arched surround, blocked round-arched window (first floor), and blocked square-headed window (ground floor). E courtyard closed by low block with hipped roof, connected to SE wing by wall (former similar block to S courtyard demolished).
+Interior
+Well preserved original plan form, with two original staircases in central section, and some surviving detail in the entrance area.
+Reason for designation
+A fine example of an early C19 workhouse, surviving largely intact with strong architectural character with an expressive use of plan form typical of the new movement of workhouse construction following the 1834 Poor Law Amendment Act.
+Sources
+R Kretchmer, Llanfyllin, A Pictorial History, 1992, p 185ff.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://www.victoriansociety.org.uk/endangered-buildings/llanfyllin-union-workhouse/
+TITLE: Endangered building - Llanfyllin Union Workhouse - The Victorian Society
+Llanfyllin Union Workhouse
+Llanfyllin, Powys
+Llywelyn2000, CC BY-SA 4.0
+Grade II*-listed , 1838, Thomas Penson
+The former Llanfyllin Union Workhouse, known locally as ‘Y Dolydd’, was built by the Montgomeryshire County Surveyor, Thomas Penson, in 1838. An ambitious and well-executed work in the Classical tradition, the building is one of the most architecturally significant workhouses in Wales. It is also considered the finest surviving example of a workhouse built under the New Poor Law Act of 1834, and is noted for its expressive use of a plan form popular in workhouse building from 1834 onwards.
+The complex was arranged across a cruciform plan, with four flanking wings enclosing segregated exercising yards radiating from a central octagonal section. This layout remains largely intact and, though the windows and doors have been updated, the exterior appears much as it did when it was built, with distinctive features such as Venetian windows, a square copula, and round-headed arches. Internally, the changes have been more substantial, but the original floor plan has been retained and the complex is noted for retaining two Victorian staircases and original details in the entrance lobby.
+When the workhouse system was formally wound up in the 1930s, the workhouse buildings were converted for use as a residential home, and remained in that use until 1988, when they passed to the first of several private owners. At the time of writing, they lie vacant and in a poor state of repair, and despite making an appearance on BBC’s Restoration in 2004, a sustainable new use for the buildings is yet to be identified. The building has considerable potential, for redevelopment or as a heritage attraction in its own right, but future funding remains a serious problem and the Llanfyllin Dolydd Building Preservation Trust fear they may be forced to put the building on the market.
+Status Update / March 2026
+The workhouse was repaired with grant funding from the Welsh Government and the National Lottery Heritage Fund in 2021, and has now largely been restored to its former appearance. It reopened as a visitor attraction in 2018, operated by Cadw and the Llanfyllin Dolydd Building Preservation Trust, and is now considered the only preserved, publicly accessible workhouse in Wales.
+Previous Building Next Building
+Join The Victorian Society
+Make a donation
+Endangered Buildings Archives
+2026
+2025
+2024
+2023
+2021
+2020
+2019
+2018
+2017
+2016
+2015
+2014
+2013
+2012
+2011
+2010
+2009
+2008
+2007

@@ -1,0 +1,15 @@
+MK = [
+ (234,255,"pb-pwyll,pb-mab","g01-parker-pwyll"),
+ (241,262,"pb-pwyll,pb-arawn","g01-parker-pwyll"),
+ (243,264,"pb-pwyll,pb-mab","g01-parker-pwyll"),
+ (244,265,"pb-pwyll","g01-parker-pwyll"),
+ (246,267,"pb-rhiannon,pb-mab","g01-parker-pwyll"),
+ (248,269,"pb-pwyll,pb-mab","g01-parker-pwyll"),
+ (250,271,"pb-pwyll,pb-pryderi","g01-parker-pwyll"),
+ (280,300,"pb-rhiannon,pb-mab","g01-parker-pwyll,g01-parker-manawydan"),
+ (286,306,"pb-rhiannon,pb-mab","g01-parker-pwyll"),
+ (288,308,"pb-rhiannon,pb-pwyll","g01-parker-pwyll"),
+ (290,310,"pb-rhiannon,pb-mab","g01-parker-pwyll"),
+ (291,311,"pb-pryderi","g01-parker-pwyll"),
+ (293,313,"pb-manawydan-tale,pb-manawydan","g01-parker-manawydan"),
+]

@@ -1,0 +1,24 @@
+=== SOURCE: https://www.wales.ac.uk/documents/external/cawcs/pcl-moe.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20060114133008/http://www.wales.ac.uk/documents/external/cawcs/pcl-moe.pdf FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.wales.ac.uk/documents/external/cawcs/PCl-MoE.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.emmasdiary.co.uk/baby-names/ideas/most-popular-welsh-baby-names
+TITLE: Most popular Welsh names for boys & girls I Emma's Diary
+150 of the most popular Welsh baby names
+Written by
+Gaynor Jackson
+30th Aug 2025
+Whether you are Welsh, have Welsh heritage, or just love the sound of Welsh baby names , choosing a Celtic name is the ideal choice for parents that want a unique name for their little one. Many Welsh names are steeped in legend and history which gives them a magical feel. But, alongside the enchanting names inspired by legend there are lots of options inspired by nature too, so you should find the ideal name for your little one.
+So, if you are expecting llongyfarchiadau! We hope that you find the perfect Welsh baby name for your little one right here.
+Key takeaways
+Welsh baby names are unique, often rooted in Celtic legend, history or nature, giving them a magical and meaningful quality.
+Many names have strong, positive meanings such as love, strength, wisdom and beauty, making them symbolic choices for parents.
+Parents can choose from a wide variety of Welsh names for boys, girls, and unisex options, ranging from traditional to modern-sounding.
+
+=== SOURCE: https://web.archive.org/web/20230908161930/https://geiriadur.net/atebion.php?PHPSESSID=97b929a1bbe5a73cc26cccff7461d3bd&uni=y&prefLang=en&term=dylanwad&direction=we&whichpart=exact&type=noun FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20230908161932/https://geiriadur.net/atebion.php?PHPSESSID=97b929a1bbe5a73cc26cccff7461d3bd&direction=ew&term=influence&type=all&whichpart=exact&prefLang=en&uni=y FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20230908161935/https://geiriadur.net/atebion.php?PHPSESSID=97b929a1bbe5a73cc26cccff7461d3bd&uni=y&prefLang=en&term=llanw&direction=we&whichpart=exact&type=noun FAILED skipped: web.archive.org keeps failing

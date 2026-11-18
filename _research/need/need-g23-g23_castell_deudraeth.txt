@@ -1,0 +1,114 @@
+=== SOURCE: https://coflein.gov.uk/en/site/3029 FAILED The read operation timed out
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4841
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+4841
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+30/11/1966
+Date of Amendment
+Name of Property
+Castell Deudraeth
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Penrhyndeudraeth
+Town
+Locality
+Portmeirion
+Easting
+259224
+Northing
+337716
+Street Side
+Location
+Within its own grounds on the Portmeirion estate, approximately 2km NE of Portmeirion village; accessed via a metalled drive leading W from the main Portmeirion lane.
+Description
+Broad Class
+Domestic
+Period
+History
+Castell Deudraeth is named after the now lost late C12 castle built on a commanding site near what is now Pormeirion village, to the SW. The original house, possibly of C18 origin, was enlarged in the early C19 to form a sizable mansion, at that time called Bron Eryri. In 1841 the house was bought by a lawyer/landowner named David Williams (1799-1869), who served as Meirionethshire's first Liberal MP. Williams enlarged and castellated the house in the 1840s and 50s, renaming it Castell Deudraeth. The mansion and its parkland were purchased by Sir Clough Williams-Ellis from the trustees of his uncle, Sir Osmond Williams, Bt., following the latter's death in 1931. It was his intention to incorporate the house into his Portmeirion village to provide extra accommodation for hotel guests. For various reasons this dream remained unrealised until the Portmeirion Foundation undertook a major restoration programme following years of neglect; the house was reopened in 2001, the 75th anniversary year of Portmeirion.
+Exterior
+Medium-sized country house in castellated style. Of local slatestone construction with dressed slatestone and yellow sandstone dressings; slate roofs. The house consists of a primary 3-storey, 4-bay central block with a taller keep-like block adjoining stepped back to the L, and a square tower adjoining flush to the R; the flanking tower sections are each of 4 storeys, the upper storeys with blind faux cross-loops; crenellated and corbelled parapets throughout. The keep-like block (to the south east) is of two generous bays and has an octagonal tower on the front (eastern) corner which rises up a further stage. Sandstone cross-windows throughout, with 2-light windows to the second floor of the central section and slit-lights to the octagonal tower; label-course to the second floor of the SE block. A large single-storey porch projects in front of the SE block, extruded in the angle with the primary section. This has a segmentally-arched entrance and thin octagonal corner turets rising above a crenellated parapet; slit- lights to the returns. Extruded between the porch and the large octagonal corner tower to the L is an advanced, parapeted bay of one storey.
+The SE (L) elevation, facing the drive, has cross-windows as before, and a large canted bay window to the ground floor; corbelled, but uncrenellated parapet. The rear (garden) facade has an uncastellated central, primary block with gable to the L; 12- and 15-pane sashes and cross-windows to the ground floor, as before. Modern single-storey, rectangular conservatory-style addition to the R.
+Interior
+Narrow entrance hall with restored large-field oak panelling; this is raised and fielded and has depressed-arched niches flanking a central fireplace on the L wall; outer depressed arched entrances with architraves and fielded panelled reveals. The stone fireplace consists of a heavily-moulded semi-circular arch with sculpted figures of knight (L) and bard (R) supporters acting as label stops. Three-bay ceiling with lateral panelled divisions; simple plaster ribbing to ceiling margins. The floor is quarry-flaged with black and grey slate. The eastern room (front L) has Gothic panelled reveals and shutters and a good c1840 white/grey figured marble chimneypiece with acanthus relief carving.
+Reason for designation
+Listed as an early Victorian country house in castellated baronial style retaining good original external character and with earlier core.
+Part of the Portmeirion estate.
+Sources
+Portmeirion Guide Book, 2000 edition, pp 48-9.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://portmeirion.wales/about/clough-williams-ellis
+TITLE: Clough Williams-Ellis | History | Portmeirion Village
+Clough Williams-Ellis | History | Portmeirion Village
+English
+Cymraeg
+01766 770000
+[email protected]
+BOOK NOW
+BOOK
+NOW
+Book Now
+Sir Clough Williams-Ellis
+Clough's lifelong concern was with Architecture, Landscape Design, the protection of Rural Wales and Conservation. At Portmeirion, Clough gave his ideas physical and practical expression.
+History of Portmeirion
+Clough Williams-Ellis
+Susan Williams-Ellis
+The Prisoner
+The Archives
+Portmeirion Pottery
+Portmeirion Village Archives Online
+""I think that Beauty, The Strange Necessity - as Rebecca West once called it - is something that matters profoundly to humanity, and that unless the race of man perishes from the earth, it will increasingly value that Grace, will seek it, and will ultimately attain it." - Sir Clough Williams-Ellis"
+Bertram Clough Williams-Ellis, Kt. CBE. MC. LLD. FRIBA. FRTPI. FILA etc. (1883-1978). Born at Gayton, Northamptonshire on 28 May the second son of the Rev. John Clough Williams-Ellis and Ellen Mabel Greaves. Educated at Oundle School; Trinity College, Cambridge; the Architectural Association School, London (for three months, 1902-03).
+Best known as the genius behind the creation of Portmeirion Village (1925 to 1975), Clough was a tireless campaigner for the environment and a founding member of both CPRE ( Council for the Protection of Rural England ) established in 1926 and CPRW (now Campaign for the Protection of Rural Wale s) in 1928. He was an advocate of rural preservation, amenity planning, industrial design and colourful architecture. "I think that Beauty, The Strange Necessity - as Rebecca West once called it - is something that matters profoundly to humanity, and that unless the race of man perishes from the earth, it will increasingly value that Grace, will seek it, and will ultimately attain it."
+He was an influential advocate of the establishment of National Parks in England and Wales and was responsible for the demarcation of Snowdonia National Park's boundary which he presented to King George and Queen Elizabeth in 1951. He built for clients in Wales, England and Ireland and even once in Shanghai. His contribution to architecture has been considerable.
+In 1915 he married Amabel Strachey (1894 -1984). They met at a meeting at which he took up a challenge set by her father St. Loe Strachey, editor-proprietor of The Spectator to design affordable rural housing.
+Clough and Amabel were married at St. Martha's Church on the Pilgrims' Way on 31st July 1915. Clough was a volunteer Lieutenant in the Welsh Guards and later served in the Royal Tank Corps till 1918 (awarded the Military Cross). They had two daughters, Susan , an Artist (married Euan Cooper-Willis 1945, four children), and Charlotte, a Scientist (married Lindsay Wallace 1945, five children) and one son Christopher (1923-1944), who fell in action before Monte Cassino as an ensign in the Welsh Guards.
+Clough's masterpiece, Portmeirion Village , has been an inspiration to fellow architects, most notably to Frank Lloyd Wright who came in 1956 during his one and only visit to his ancestral country - Wales. Clough wanted to demonstrate that architectural good manners were good for business. Portmeirion stands as a testament to his vision and his genius.
+"Now Portmeirion , having celebrated its fiftieth birthday in 1976 with suitable gaiety and ebullience, has in a curious and most gratifying way, taken over from me to stand in my place as I myself recede into the friendly shade of the middle nineties." - Sir Clough Williams-Ellis, 1977
+-->
+-->
+Contact
+T: 01766 770000
+E: [email protected]
+Portmeirion
+Minffordd, Penrhyndeudraeth, Gwynedd, LL48 6ER
+Quick Links
+Careers
+Contact
+Press
+FAQs
+Terms & Conditions
+Change cookie preferences
+Newsletter Signup
+Stay up to date with the latest news and offers
+© Portmeirion Ltd 2026
+Web design by 360
+Cookie Policy
+We use cookies to remember your settings, personalise content, improve website performance, analyse traffic and assist with our general marketing efforts. Learn more
+Accept all cookies
+Manage cookies
+Manage Cookies
+Cookies are small text files that can be used by websites to improve your experience and to remember settings. The law requires that your consent is given for any cookies that are not strictly necessary for the operation of this website.
+Necessary Cookies
+Necessary cookies are cookies that are required for the operation of this website.
+Other Cookies
+Other cookies not strictly necessary for the operation of this website
+Selecting this option will allow us to use cookies for marketing and analytics purposes. For example Google Analytics.
+Accept all cookies
+Accept only necessary cookies

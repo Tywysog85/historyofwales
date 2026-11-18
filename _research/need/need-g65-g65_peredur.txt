@@ -1,0 +1,3 @@
+=== SOURCE: https://sacred-texts.com/neu/celt/mab/mab10.htm FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://sacred-texts.com/neu/celt/mab/mab11.htm FAILED HTTP Error 403: Forbidden

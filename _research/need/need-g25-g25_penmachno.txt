@@ -1,0 +1,10 @@
+=== SOURCE: https://parish.churchinwales.org.uk/b052/history-en/a-history-of-saint-tudcluds-church-penmachno/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.ucl.ac.uk/archaeology/cisp/database/stone/pmch1_2.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.nationaltrust.org.uk/visit/wales/ty-mawr-wybrnant
+TITLE: Radware Page
+Radware Page
+Verifying your browser before proceeding...
+Incident ID:
+3b80e800-cqcf-4e51-837d-66de41fab817

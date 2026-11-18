@@ -1,0 +1,1 @@
+P={1:('Coal mining was hit hardest of all, but the tinplate works, the ironworks, the steelworks and the farms suffered too.[[cite:mx-depr2-wjec]]','Y diwydiant glo a drawyd galetaf o’r cyfan, ond dioddefodd y gweithfeydd tunplat, y gweithfeydd haearn, y gweithfeydd dur a’r ffermydd hefyd.[[cite:mx-depr2-wjec]]')}

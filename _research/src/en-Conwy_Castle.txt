@@ -1,0 +1,633 @@
+=== SOURCE: https://coflein.gov.uk/en/site/121
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/121)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Castell Conwy
+Details
+Images
+Related Sites
+Related Archives
+Title Castell Conwy
+NPRN 121
+Map Reference SH77NE
+Grid Reference SH7838877455
+Unitary (Local) Authority Conwy
+Old County Caernarfonshire
+Type Of Site CASTLE
+Period Medieval
+Loading Map
+Description Conwy Castle, set against the mountains of Snowdonia is as impressive today as it was 700 years ago. Construction of the castle was finished in 1287, having taken a little over four years to complete. The town and castle of Conwy were built as a single entity. Conwy castle was one of a series of castles established in north Wales by King Edward I to secure North Wales following the death of Llywelyn ap Gruffudd in 1282. In 1283, the castle was raised in one main building phase and was adapted to the restricted space of the rocky outcrop at which it stands. The castle was designed as two adjoining wards that could be defended separately, with eight lofty towers. Four of the towers were designed to carry turrets and surrounded the inner ward which housed the royal apartments. These medieval chambers are still in excellent condition today and remain largely unaltered from their thirteenth century form.
+By 1332, the castle was deemed unfit to accommodate the King and as a consequence major repair works were put in place by 1347 with a remodelled great hall range and royal apartments. King Richard II later took refuge in the castle in 1399 and in 1401 the castle was captured by supporters of Owain Glyndwr. Conway again saw military action during the Civil War and Archbishop John Williams held the castle for King Charles I. The castle and town walls remained virtually intact and from the eighteenth century began to attract the interests of topographical artists such as Paul Sanby. The constructions of Thomas Telford's road bridge and the Chester to Holyhead railway in the nineteenth century lead to an increasing number of visitors to Conway and a greater impetus to preserve and restore the castle and town walls.
+Source: Taylor, A. 2003. Conway Castle: CADW
+RCAHMW, February 2011
+_____
+Conwy Castle was built by the English king Edward I between 1283 and 1287 as part of his conquest of Wales and is regarded as one of the finest examples of thirteenth-century fortified architecture. It was one of the key sites in Edward's attempt to subject the Welsh to his rule by enclosing north Wales with an `iron ring? of castles, supplied with goods and food by English colonies set up in adjacent fortified towns. Like all of his major Welsh castles, Conwy Castle is situated on the coast so that construction material and military supplies did not have to cross hostile terrain, but were instead delivered by boat. However, as Edward's assets began to run thin by the early fourteenth century, the castle and town were poorly equipped and suffered from shortage of supplies.
+In 1399, King Richard II found refuge here from the insurrection of Henry Bolingbroke, soon thereafter crowned King Henry IV. Two years later, the castle and town were again visited by insurgence as they were taken over by rebels under the leadership of Owain Glynd'r. Although the castle was refortified during the Wars of the Roses, it played no significant part, but was successfully held for Charles I during the English Civil War.
+With the rise of modern tourism in the late eighteenth century, the now ruined castle became a chief picturesque travel destination on tourists? journeys along the northern coast of Wales. After the construction of Thomas Telford's suspension bridge and the Chester to Holyhead Railway, interest in its conservation increased and, in 1865, restoration works on the castle began after it passed into the ownership of the town. In 1986, Conwy was recognised as part of UNESCO's Castles and Town Walls of Edward I World Heritage Site together with Beaumaris, Caernarfon and Harlech. Today, Cadw maintains Conwy Castle for the nation.
+Record updated as part of the AHRC-funded project 'Journey to the Past: Wales in historic travel writing from France and Germany'.
+R. Singer (Bangor University) and S. Fielding (RCAHMW), 2017.
+Resources Download Type Source Description pdf ETW - European Travellers to Wales Project Description of a visit to Conwy Castle by Arthur d'Arcis from 'Voyage au nord du pays de Galles' (c. 1866). Text available in Welsh, English, French and German. Produced through the European Travellers to Wales project.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3250
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+3250
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+23/09/1950
+Date of Amendment
+Name of Property
+Conwy Castle
+Address
+Location
+Unitary Authority
+Conwy
+Community
+Conwy
+Town
+Conwy
+Locality
+Walled town
+Easting
+278376
+Northing
+377455
+Street Side
+Location
+On the E side of the town overlooking the Conwy estuary.
+Description
+Broad Class
+Defence
+Period
+History
+Conwy Castle was begun in 1283 following the successful conquest of Snowdonia by the armies of Edward I of England. It was one of a defensive ring of castles erected around the North Wales coast from Aberystwyth to Flint, and in addition protected a walled town that was the largest of the medieval boroughs of North Wales. Work began with digging the rock-cut ditches, under the direction of Richard of Chester, master engineer. The design of the castle and supervision of building was under the control of James of St George, Master of the King's Works in Wales and the foremost secular architect of his age. Other subordinate master craftsmen included Henry of Oxford and Laurence of Canterbury, both master carpenters, and John Francis who, like James of St George, was from Savoy. The castle and town wall were substantially complete by 1287.
+Modifications were made to the buildings in 1346-7 by Henry de Snelleston, mason to Edward, Prince of Wales (the Black Prince). This included replacing original roof trusses and strengthening the roofs by adding masonry arches. By the end of the C15 its military importance was diminishing and the castle slowly decayed. It was described as in poor condition in 1627, and in 1631 it was sold to Charles I's secretary of state, who assumed the title Viscount Conway of Conway Castle. During the Civil War the castle was repaired and fortified for the Royalists under the leadership of John Williams, exiled archbishop of York and a native of Conwy. The castle surrendered in 1646 and in 1655 the castle was 'disabled' by blowing up a portion of the bakehouse tower, making a substantial breach. The castle was restored to the Conway family after the Restoration, when some of the buildings, and the lead roofs, were taken down. Ownership passed to the Seymour family until, in 1865, it was given to the town. During this period there was some restoration and the bakehouse tower was rebuilt by the LNWR, whose railway line passed the foot of the castle. Since 1953, when more substantial conservation work began, the castle has been a guardianship monument in the care of the state.
+Exterior
+A castle whose compact design is dictated by the rocky outcrop on which its stands. Roughly rectangular in plan, it has a curtain wall with 8 higher round towers enclosing an outer ward on the W side, and smaller near-square inner ward to the E overlooking the river. Additional defence was provided by barbicans at E and W entrances. Walls are coursed rubble, with freestone dressings of pink sandstone. They are embattled with saddleback copings to the merlons, which also have arrow loops on the towers. The round towers have loops and openings of 2-light mullioned windows, although few of the mullions have survived, and higher round stair turrets. Many features are consistent throughout the building, including freestone fireplaces with raked stone hoods, and window seats.
+The main entrance from the town is on the W side. It retains part of a ramp on the N side from the modern Castle Square. The gap over which the drawbridge was lowered has been covered by a timber platform. The entrance arch to the W barbican has a pointed arch with portcullis slots, flanked by round turrets with corbel tables. Inside the gateway are later stone steps to a gate passage, where there is a modern breach in the wall for visitor access, and the springers and draw-bar sockets of another gateway. The W barbican has an almost straight wall with 3 turrets. The town wall is attached to the southernmost turret.
+Entrance to the E barbican was from the Water Gate. The outer steps have disappeared, probably lost when Thomas Telford built the suspension bridge in 1822-6, but they are shown on the Buck brothers' 1742 engraving of the castle. Steps inside the barbican have survived, but of the doorway in the barbican wall only the draw-bar sockets have survived. The faceted E barbican wall has 3 turrets similar to the W side.
+The castle has 8 towers, of which 6 enclose the outer ward, one at the corners and one half way along each of the N and S walls, and 4 enclose the inner ward, of which 2 (stockhouse and bakehouse towers) are common to both inner and outer wards. In the outer ward the S wall is faceted and the W wall is narrower than the E. Otherwise the whole castle is rectangular in plan. The W wall of the outer ward has a pointed arch, below deep corbels of former machicolations. On the N side of the outer ward, both sections of wall have 2 loops and 2 latrine shafts, including one on the W side contained within a shallow projection and low round turret. Attached to the stockhouse tower, between inner and outer wards, is the town wall. The inner ward N wall has 2 loops and 2 low-level outlets of latrine shafts. On the S side each section of the outer ward has 3 windows, 2 loops to the cellar and latrine shaft at wall-walk level. The bakehouse tower between inner and outer wards is partly rebuilt in snecked stone, with a battered plinth of rock-faced stone, repairs carried out by LNWR in the 1870s of the deliberate breach made in 1655. The inner ward S wall has a doorway at ground-floor level above a battered rubble plinth (the only section not built directly on bedrock). At 1st-floor level are 2 loops, a larger opening centre-R, and a former doorway at the R end. Above 1st-floor level are 3 latrine shafts. The E wall, from the E barbican, has a shoulder-headed doorway, 4 1st-floor windows with stepped lintels, and deep corbelled machicolations, although the embattled parapet has not survived.
+In the outer ward, the gate passage has portcullis slots and draw-bar sockets, and a high-level door on the S side, to stone steps up to the wall walk. The inner side of the wall is corbelled out at parapet level. The NW and SW towers form a pair. They each have 2 superimposed newel stairs restored in concrete. Both have fireplaces to 1st and 2nd floors. In addition the SW tower has a domed bread oven at ground floor, and latrine to the 1st floor. The kitchen tower in the centre of the N side of the outer ward has a ruined newel stair. The wall walk is corbelled out around its faceted inner side. The prison tower on the corresponding S side has a dungeon, but otherwise similar details to the other towers, including restored newel stairs and ruined fireplaces, except for a 2nd-floor fireplace with flat stone arch instead of a corbelled lintel.
+Remains of buildings can be seen against each of the outer ward walls. Of the guard rooms to the W, flanking the gate passage, and kitchen and stables on the N, only footings have survived. Against the S wall is a long faceted range housing lesser hall and a small chamber in the W facet, great hall in the central facet, passage and chapel in the E facet. At the W end are stone steps leading down to a pointed cellar doorway with continuous chamfer. To its L is a pointed window, its tracery missing but originally 2-light. Further L is a similar former 2-light window to the great hall that retains fragments of bar tracery. In the E facet are the passage doorway, the dressings of which are mostly missing and with modern stone steps, and 2-light chapel window, also with fragments of bar tracery. The chapel has a similar former 3-light E window. Inside, this range has one transverse arch and the springers and haunches of 7 others, all inserted in the mid C14 to support the roof. The lesser hall has a fireplace in its W end wall; the small chamber between halls has a N fireplace; the great hall has a fireplace against the prison tower. Access to the prison tower is from the embrasure of one the S windows of the great hall. The cellar has a dividing wall below the chapel with doorway.
+On the E side of the outer ward is a stone-lined well, approximately 91 feet deep. Behind the well was a drawbridge to a small gatehouse at the middle gate between inner and outer wards. The ga
+
+=== SOURCE: https://cadw.gov.wales/visit/places-to-visit/conwy-castle
+TITLE: Castell Conwy | Cadw
+(opened as https://cadw.gov.wales/visit/places-to-visit/castell-conwy)
+Visitor Access
+Access to the castle from the visitor centre is via a steep path of approximately 50 meters and includes several steps at various locations.
+Conwy Town Walls
+A short section of Conwy’s town walls, between the Watch Tower and the Wing Gate, is currently closed while we look at ways to make this part of the World Heritage Site safer and easier to enjoy.
+Cadw is committed to welcoming as many people as possible to its historic places. At Conwy, this includes plans for stronger railings and protective mesh to improve safety. Trial samples have already been tested on site, and the next step is applying for the necessary Scheduled Monument Consent.
+We hope to carry out the work later this year and reopen the walls in time for Easter 2027.
+Find out more about the Castles and Town Walls of King Edward in Gwynedd
+Magnificent medieval fortress still towers over town after 700 years
+Thanks to restored spiral staircases in its great towers you can walk a complete circuit around the battlements of Castell Conwy . We highly recommend it. This is one of the most magnificent medieval fortresses in Europe.
+In the distance rise the craggy mountains of Eryri (Snowdonia) and spread out below you are the harbour and narrow streets of Conwy – still protected by an unbroken 1,400-yard (1.3km) ring of town walls.
+It’s enough to take the breath away. Especially when you consider that King Edward I and his architect Master James of St George built both castle and walls in a barely believable four years between 1283 and 1287.
+Conwy takes its place alongside Edward’s other great castles at Beaumaris, Harlech and Caernarfon as a World Heritage Site.
+This famous fortress is exceptionally well preserved. It contains the most intact set of medieval royal apartments in Wales. The high curtain wall and eight lofty towers rise almost as impressively as when they were built more than 700 years ago.
+So don’t be afraid to climb those staircases, if you can, for the full Conwy experience. There isn’t a better place in Britain to stand on the battlements and dream.
+How to visit
+purchase your admission tickets on arrival or book online to save 5%*
+view our opening times and prices below
+check Welsh Government health & safety advice before visiting.
+the journey from the visitor centre to the castle is via a steep path of approximately 50 meters and includes several steps at various locations
+*Booking online guarantees the best price for your visit. Online ticket prices include a 5% discount and are non-refundable.
+More about Castell Conwy
+Gallery
+Expand image
+Expand image
+Expand image
+Expand image
+Golygfa i'r dwyrain ar draws y castell / An eastward view across the castle
+Barbican y gorllewin / The west barbican
+Capel y ward fewnol / The inner ward chapel
+Y ward allanol / The outer ward
+Isgrofft y Neuadd Fawr / The undercroft of the Great Hall
+Y capel yn y ward allanol / The chapel in the outer ward
+Y ffordd drwodd i'r ward fewnol / The way through to the inner ward
+Castell Conwy - golygfa o'r awyr / Castell Conwy - from the air
+Siambr yn Nhŵr y Capel / A chamber in the Chapel Tower
+Y Neuadd Fawr / The Great Hall
+Previous image
+Next image
+Close image gallery
+Opening times & prices
+Opening times
+1st March
+- 30th June
+9.30am–5pm
+1st July
+- 31st August
+9.30am–6pm
+1st September
+- 31st October
+9.30am–5pm
+1st November
+- 28th February
+10am–4pm
+Last admission 30 minutes before closing
+Closed 24, 25, 26 December and 1 January
+Please note: during extreme weather conditions we may need to close monuments at short notice, please check our social media channels before visiting to ensure the site is open and safe to visit.
+Facebook @Cadw | X @cadwwales
+Prices
+1st September 2026
+- 31st March 2027
+Category
+Single location Price
+Joint location Price
+Members
+- Join now
+Free
+Am ddim
+Adult
+£12.90
+£16.30
+Family (2 adults & up to 3 children)
+£41.30
+£52.20
+Family (1 adult & up to 3 children)
+£28.40
+£35.90
+Disabled person and companion
+Free
+Am ddim
+Juniors (Aged 5-17) / Students*
+£9.00
+£11.40
+Seniors (Aged 65+)
+£11.60
+£14.60
+What is a joint location — Castell Conwy & Plas Mawr
+Joint tickets
+Cadw offers a joint ticket option for some of its historic places which are situated close to each other.
+This is a great way to save money compared to buying individual tickets and you only need to purchase one ticket for both locations.
+You are free to decide which historic site you visit first and can use your ticket multiple times in a single day.
+Remember to check individual monument website pages for up-to-date opening times and facilities.
+Close
+Cadw £1 ticket – for those on Universal Credit and other named benefits
+All children under 5 receive free entry
+*Student photo ID card is required to be shown on entry
+Please note that partner membership discounts are excluded from the Joint Location promotion.
+Blue Light Card holders and HM Armed Forces & Veterans receive 10% off individual admission (not available online).
+Visitor information
+Facilities
+Access guide
+Plea
+
+=== SOURCE: https://cadw.gov.wales/visit/places-to-visit/castell-conwy?lang=en
+TITLE: Castell Conwy | Cadw
+Visitor Access
+Access to the castle from the visitor centre is via a steep path of approximately 50 meters and includes several steps at various locations.
+Conwy Town Walls
+A short section of Conwy’s town walls, between the Watch Tower and the Wing Gate, is currently closed while we look at ways to make this part of the World Heritage Site safer and easier to enjoy.
+Cadw is committed to welcoming as many people as possible to its historic places. At Conwy, this includes plans for stronger railings and protective mesh to improve safety. Trial samples have already been tested on site, and the next step is applying for the necessary Scheduled Monument Consent.
+We hope to carry out the work later this year and reopen the walls in time for Easter 2027.
+Find out more about the Castles and Town Walls of King Edward in Gwynedd
+Magnificent medieval fortress still towers over town after 700 years
+Thanks to restored spiral staircases in its great towers you can walk a complete circuit around the battlements of Castell Conwy . We highly recommend it. This is one of the most magnificent medieval fortresses in Europe.
+In the distance rise the craggy mountains of Eryri (Snowdonia) and spread out below you are the harbour and narrow streets of Conwy – still protected by an unbroken 1,400-yard (1.3km) ring of town walls.
+It’s enough to take the breath away. Especially when you consider that King Edward I and his architect Master James of St George built both castle and walls in a barely believable four years between 1283 and 1287.
+Conwy takes its place alongside Edward’s other great castles at Beaumaris, Harlech and Caernarfon as a World Heritage Site.
+This famous fortress is exceptionally well preserved. It contains the most intact set of medieval royal apartments in Wales. The high curtain wall and eight lofty towers rise almost as impressively as when they were built more than 700 years ago.
+So don’t be afraid to climb those staircases, if you can, for the full Conwy experience. There isn’t a better place in Britain to stand on the battlements and dream.
+How to visit
+purchase your admission tickets on arrival or book online to save 5%*
+view our opening times and prices below
+check Welsh Government health & safety advice before visiting.
+the journey from the visitor centre to the castle is via a steep path of approximately 50 meters and includes several steps at various locations
+*Booking online guarantees the best price for your visit. Online ticket prices include a 5% discount and are non-refundable.
+More about Castell Conwy
+Gallery
+Expand image
+Expand image
+Expand image
+Expand image
+Golygfa i'r dwyrain ar draws y castell / An eastward view across the castle
+Barbican y gorllewin / The west barbican
+Capel y ward fewnol / The inner ward chapel
+Y ward allanol / The outer ward
+Isgrofft y Neuadd Fawr / The undercroft of the Great Hall
+Y capel yn y ward allanol / The chapel in the outer ward
+Y ffordd drwodd i'r ward fewnol / The way through to the inner ward
+Castell Conwy - golygfa o'r awyr / Castell Conwy - from the air
+Siambr yn Nhŵr y Capel / A chamber in the Chapel Tower
+Y Neuadd Fawr / The Great Hall
+Previous image
+Next image
+Close image gallery
+Opening times & prices
+Opening times
+1st March
+- 30th June
+9.30am–5pm
+1st July
+- 31st August
+9.30am–6pm
+1st September
+- 31st October
+9.30am–5pm
+1st November
+- 28th February
+10am–4pm
+Last admission 30 minutes before closing
+Closed 24, 25, 26 December and 1 January
+Please note: during extreme weather conditions we may need to close monuments at short notice, please check our social media channels before visiting to ensure the site is open and safe to visit.
+Facebook @Cadw | X @cadwwales
+Prices
+1st September 2026
+- 31st March 2027
+Category
+Single location Price
+Joint location Price
+Members
+- Join now
+Free
+Am ddim
+Adult
+£12.90
+£16.30
+Family (2 adults & up to 3 children)
+£41.30
+£52.20
+Family (1 adult & up to 3 children)
+£28.40
+£35.90
+Disabled person and companion
+Free
+Am ddim
+Juniors (Aged 5-17) / Students*
+£9.00
+£11.40
+Seniors (Aged 65+)
+£11.60
+£14.60
+What is a joint location — Castell Conwy & Plas Mawr
+Joint tickets
+Cadw offers a joint ticket option for some of its historic places which are situated close to each other.
+This is a great way to save money compared to buying individual tickets and you only need to purchase one ticket for both locations.
+You are free to decide which historic site you visit first and can use your ticket multiple times in a single day.
+Remember to check individual monument website pages for up-to-date opening times and facilities.
+Close
+Cadw £1 ticket – for those on Universal Credit and other named benefits
+All children under 5 receive free entry
+*Student photo ID card is required to be shown on entry
+Please note that partner membership discounts are excluded from the Joint Location promotion.
+Blue Light Card holders and HM Armed Forces & Veterans receive 10% off individual admission (not available online).
+Visitor information
+Facilities
+Access guide
+Plea
+
+=== SOURCE: https://web.archive.org/web/20210414121048/https://cadw.gov.wales/visit/places-to-visit/conwy-castle
+TITLE: Conwy Castle | Cadw
+Visitor Notice
+This monument is open and free to visit with a pre-booked ticket.
+You must pre-book your tickets before your visit and please remember:
+purchased tickets cannot be refunded — please check you’re able to attend on the date you have booked
+book a ticket for every member of your party for the same time slot
+bring your face mask , to be worn in all indoor areas.
+Book tickets
+Unfortunately, visitors without pre-booked tickets will not be allowed entry.
+Overview
+Magnificent medieval fortress still towers over town after 700 years
+Thanks to restored spiral staircases in its great towers you can walk a complete circuit around the battlements of Conwy Castle. We highly recommend it. This is one of the most magnificent medieval fortresses in Europe.
+In the distance rise the craggy mountains of Snowdonia and spread out below you are the harbour and narrow streets of Conwy – still protected by an unbroken 1,400-yard (1.3km) ring of town walls.
+It’s enough to take the breath away. Especially when you consider that King Edward I and his architect Master James of St George built both castle and walls in a barely believable four years between 1283 and 1287.
+Conwy takes its place alongside Edward’s other great castles at Beaumaris, Harlech and Caernarfon as a World Heritage Site.
+This famous fortress is exceptionally well preserved. It contains the most intact set of medieval royal apartments in Wales. The high curtain wall and eight lofty towers rise almost as impressively as when they were built more than 700 years ago.
+So don’t be afraid to climb those staircases, if you can, for the full Conwy experience. There isn’t a better place in Britain to stand on the battlements and dream.
+More about Conwy Castle
+Conwy Castle Guidebook World Heritage Site
+Buy your guidebook online today
+10% off for Cadw members!
+Opening times
+1 April – 30 June
+Saturday–Wednesday 10am–5pm - Closed 1pm–2pm
+Closed Thursday and Friday
+Ticketed timed entry only
+1 July – 31 August
+Saturday–Wednesday 10am–6pm - Closed 1pm–2pm
+Closed Thursday and Friday
+Ticketed timed entry only
+1 September – 31 October
+Saturday–Wednesday 10am–5pm - Closed 1pm–2pm
+Closed Thursday and Friday
+Ticketed timed entry only
+1 November – 28 February
+Saturday–Wednesday 10am–5pm - Closed 1pm–2pm
+Closed Thursday and Friday
+Ticketed timed entry only
+Closed 24, 25, 26 December and 1 January
+Prices & Tickets
+1 April – 25 April
+Category
+Price
+Member
+- Join now
+Free
+Adult
+£0.00
+Family*
+£0.00
+Disabled and companion
+Free
+Juniors (Aged 5-17) / NUS / Armed Forces and Veterans
+£0.00
+Seniors (Aged 65+)
+£0.00
+*Admits 2 adults and up to 3 children
+All children under 5 receive free entry.
+Book admission
+26 April – May
+Category
+Price
+Member
+- Join now
+Free
+Adult
+£2.80
+Family*
+£9.30
+Disabled and companion
+Free
+Juniors (Aged 5-17) / NUS / Armed Forces and Veterans
+£2.20
+Seniors (Aged 65+)
+£2.65
+*Admits 2 adults and up to 3 children
+All children under 5 receive free entry.
+Book admission
+Facilities
+Assistance dogs only
+Assistance dogs only at this site.
+Accessible toilets
+Accessible toilets available at this site for visitor use.
+Baby changing
+Toilets available with baby changing facilities.
+Bikes access
+Bike storage area available in car park or close to site.
+Digital trail
+Digital trails available on the Cadw app
+Exhibition
+On-site exhibition within monument.
+Gift shop
+Gift shop at this site offering a range of products and guidebooks.
+Guidebook
+Site guidebook available to purchase online and in selected visitor centres.
+No drones
+Cadw do not allow drone flying from or over its guardianship sites, except by contractors commissioned for a specific purpose, who satisfy stringent CAA criteria, have the correct insurances and are operating under controlled conditions.
+No smoking
+Smoking is not permitted.
+Portable hearing
+A portable induction loop is available.
+Toilets
+Visitor toilets on lower level of visitor centre with baby change facilities.
+School visits
+To book your free self-led education visit to this site, follow these simple steps in our self-led education visits section .
+Discover our free facilitated educational activities .
+While you're there, check out our free learning resources to help with your time travel adventure!
+Venue hire
+This site is available to hire for events, filming and exhibitions.
+Water refill station
+Water refill station available at this site.
+Wi-Fi
+Cadw free public WiFi available at this site.
+Directions
+Road
+Conwy via A55 or B5106.
+Rail
+2km/1.6mls Llandudno Junction or 0.6km/0.4mls Conwy Station, on the Crewe-Llandudno Junction/Holyhead route.
+Bus
+200m/220yards, route No 5, Llandudno-Conwy-Bangor/Caernarfon
+Bike
+NCN Route No.5 (150m/164yards).
+Postcode LL32 8AY
+For further information, please contact: Traveline Cymru on 0871 200 2233 or National Rail Enquiries on 08457 48 49 50.
+Contact us
+Telephone 01492 592358
+Email
+ConwyCastle@gov.wales
+Address
+Conwy Castle
+Rose Hill St, Conwy LL32 8AY
+Other places nearby
+View all Cadw places on a map
+Conwy Town Wall
+
+=== SOURCE: https://www.british-history.ac.uk/cal-state-papers/domestic/chas1/1645-7/pp474-485
+TITLE: Charles I - volume 514: October 1646 | British History Online
+Charles I - volume 514: October 1646
+Calendar of State Papers Domestic: Charles I, 1645-7 .
+Originally published by Her Majesty's Stationery Office, London, 1891.
+This premium content was digitised by double rekeying . All rights reserved.
+Citation:
+BHO
+Chicago
+MLA
+'Charles I - volume 514: October 1646', in Calendar of State Papers Domestic: Charles I, 1645-7 , ed. William Douglas Hamilton (London, 1891), British History Online https://www.british-history.ac.uk/cal-state-papers/domestic/chas1/1645-7/pp474-485 [accessed 17 November 2026].
+'Charles I - volume 514: October 1646', in Calendar of State Papers Domestic: Charles I, 1645-7 . Edited by William Douglas Hamilton (London, 1891), British History Online , accessed November 17, 2026,
+https://www.british-history.ac.uk/cal-state-papers/domestic/chas1/1645-7/pp474-485.
+"Charles I - volume 514: October 1646". Calendar of State Papers Domestic: Charles I, 1645-7 . Ed. William Douglas Hamilton (London, 1891), British History Online . Web. 17 November 2026. https://www.british-history.ac.uk/cal-state-papers/domestic/chas1/1645-7/pp474-485.
+This volume has gold page scans.
+Access these scans with a gold subscription .
+Subscribe to British History Online
+The content you are trying to access is premium content .
+Log in or subscribe to view this content.
+If you think your institution would be interested in an institutional subscription , recommend British History Online to your history librarian.
+Learn about our sustainability plan and why some of British History Online's content is premium content.
+Previous Table of contents Next
+
+=== SOURCE: https://archive.org/details/examplesgothicar01pugiuoft
+TITLE: Examples of Gothic architecture : selected from various ancient edifices in England ; consisting of plans, elevations, sections, and parts at large ; calculated to exemplify the various styles and the practical construction of this admired class of architecture ; accompanied by historical and descriptive accounts : Pugin, Augustus, 1762-1832 : Free Download, Borrow, and Streaming : Internet Archive
+Examples of Gothic architecture : selected from various ancient edifices in England ; consisting of plans, elevations, sections, and parts at large ; calculated to exemplify the various styles and the practical construction of this admired class of architecture ; accompanied by historical and descriptive accounts
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Examples of Gothic architecture : selected from various ancient edifices in England ; consisting of plans, elevations, sections, and parts at large ; calculated to exemplify the various styles and the practical construction of this admired class of architecture ; accompanied by historical and descriptive accounts
+by
+Pugin, Augustus, 1762-1832 ; Pugin, Augustus Welby Northmore, 1812-1852 ; Willson, Edward James, 1787-1854
+Publication date
+1895
+Topics
+Architecture, Gothic , Architecture -- England
+Publisher
+Edinburgh : John Grant
+Collection
+robarts ; toronto ; university_of_toronto
+Contributor
+Robarts - University of Toronto
+Language
+English
+Volume
+1
+Item Size
+1.2G
+26
+Notes
+No contents page. Narrow margins. Loose/torn pages.
+Addeddate
+2008-01-30 14:23:39
+Associated-names
+Pugin, Augustus Welby Northmore, 1812-1852; Willson, Edward James, 1787-1854
+Bookplateleaf
+0004
+Call number
+BCT-5796
+Camera
+Canon 5D
+Copyright-evidence
+Evidence reported by lexw@archive.org for item examplesgothicar01pugiuoft on January 30, 2008: no visible notice of copyright; stated date is 1895.
+Copyright-evidence-date
+20080130142254
+Copyright-evidence-operator
+lexw@archive.org
+Copyright-region
+US
+External-identifier
+urn:oclc:record:1045399657
+Foldoutcount
+0
+Identifier
+examplesgothicar01pugiuoft
+Identifier-ark
+ark:/13960/t4xg9kb20
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Openlibrary_edition
+OL7086052M
+Openlibrary_work
+OL4972963W
+Page_number_confidence
+32
+Page_number_module_version
+1.0.3
+Pages
+244
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+300
+Scandate
+20080130160100
+Scanner
+scribe19
+Scanningcenter
+uoft
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+1,760
+Views
+5
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+SINGLE PAGE RAW JPEG TAR download
+download 1 file
+TORRENT download
+download 25 Files
+download 11 Original
+SHOW ALL
+IN COLLECTIONS
+University of Toronto - Robarts Library
+University of Toronto
+Uploaded by
+lexw@archive.org
+on January 30, 2008
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.gov.wales/cadw-monument-names-html
+https://www.bbc.co.uk/news/uk-wales-50339999
+https://nation.cymru/culture/the-castle-voted-europes-most-beautiful-is-in-wales-2/
+https://alva.org.uk/details.cfm?p=413&codeid=300760
+https://cadw.wales.gov.uk/docs/cadw/publications/WHS_part_2_EN.pdf
+https://starbucks-mugs.com/mug/you-are-here-wales/
+https://web.archive.org/web/20120324104256/http://cadw.wales.gov.uk/docs/cadw/publications/WHS_part_2_EN.pdf
+https://web.archive.org/web/20140602195922/http://www.economigwynedd.info/download.as%C4%A5?r=1346&f...pdf
+https://www.economigwynedd.info/download.as%C4%A5?r=1346&f...pdf
+https://whc.unesco.org/en/list/374
+https://www.measuringworth.com/datasets/ukgdp/
+https://babel.hathitrust.org/cgi/pt?id=coo1.ark:/13960/t8v98qp6f&view=1up&seq=47&skin=2021
+https://whc.unesco.org/en/list/374/
+https://structurae.net/structures/20058886
+https://www.luminarium.org/encyclopedia/richard2.htm
+https://www.measuringworth.com/calculators/ukcompare/
+https://kulturenvanteri.com/yer/?p=368491

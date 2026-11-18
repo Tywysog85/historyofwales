@@ -1,0 +1,114 @@
+=== SOURCE: https://www.historyofparliamentonline.org/volume/1790-1820/member/assheton-smith-thomas-1752-1828 FAILED HTTP Error 401: Unauthorized
+
+=== SOURCE: https://web.archive.org/web/20250219152002/http://historyofparliamentonline.org/volume/1790-1820/member/assheton-smith-thomas-1752-1828 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.bbc.co.uk/wales/northwest/sites/bangor_life/pages/vaynol_secrets.shtml FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.bbc.co.uk/tv/features/restoration/seriesone.shtml FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20090428123236/http://www.bbc.co.uk/tv/features/restoration/seriesone.shtml FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.vaynol.co.uk/ FAILED <urlopen error [SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1081)>
+
+=== SOURCE: https://www.brynfest.com/ FAILED <urlopen error [Errno -3] Temporary failure in name resolution>
+
+=== SOURCE: https://www.faenolhistory.co.uk/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.britishlistedbuildings.co.uk/wa-4166-vaynol-old-hall-pentir
+TITLE: Vaynol Old Hall, Pentir, Gwynedd
+(opened as https://britishlistedbuildings.co.uk/300004166-vaynol-old-hall-pentir)
+Vaynol Old Hall, Pentir, Gwynedd
+📢 Prefer not to see adverts? Become a supporter and we'll turn them off
+Vaynol Old Hall
+A Grade I Listed Building in Pentir, Gwynedd
+We don't have any photos of this building yet. Why don't you be the first to send us one?
+Upload Photo »
+Approximate Location Map
+Large Map »
+Coordinates
+Latitude: 53.2028 / 53°12'9"N
+Longitude: -4.1899 / 4°11'23"W
+OS Eastings: 253829
+OS Northings: 369536
+OS Grid: SH538695
+Mapcode National: GBR 5M.28P1
+Mapcode Global: WH546.MR1K
+Plus Code: 9C5Q6R36+43
+Entry Name: Vaynol Old Hall
+Listing Date: 22 February 1952
+Grade: I
+Source: Cadw
+Source ID: 4166
+Building Class: Domestic
+ID on this website: 300004166
+Location: Set in the heart of Vaynol Park, E of Vaynol Hall. Attached outbuildings on the W end, some facing the stable yard.
+County: Gwynedd
+Town: Bangor
+Community: Pentir
+Community: Pentir
+Locality: Vaynol Park
+Traditional County: Caernarfonshire
+Tagged with:
+Building
+History
+In the medieval period Vaynol was in the hands of the Bishops of Bangor. It was made over to the Cochwillan family of Bangor by Bishop Skevington in 1533, and eventually came into the hands of the Williams family; William Williams of Vaynol, and Cochwillan (through his wife Elen) was high sheriff for Caernarfonshire in 1598, and was created baronet in 1608. An inventory taken in the period 1660-90 records a total of 44 rooms. It was held by this family until the last member died without issue in 1696. By 1723 the property was in the hands of John Smith, MP, and in 1764 it was left to Thomas Assheton of Cheshire, who assumed the name Smith. Much work of expansion and improvement throughout the estate was carried out until the time the property was sold in 1967, finally passing out of the family's hands in 1984.
+Vaynol Old Hall is an important sub-medieval house which appears to be constructed in at least three or four phases, beginning in the early-mid C16 as a 2-unit house with lateral chimney, consisting of the ground floor of hall, passage and small outer room. It reached the present E-shaped plan in the early-mid C17, with addition of a storeyed porch over the entrance, and a similar oriel bay at the E end: rear stair wing dated on close-studding, 1638. The E-plan was completed towards the end of the C17 with the addition of a larger N wing on the W side in the late C17. Outbuildings attached to the W end are later, mostly C19.
+Exterior
+Built of local stone rubble, with large quoins and freestone dressings and slate roofs. Main E-W range is of 2 storeys, comprising a main hall with lateral fireplace, a cross passage, and beyond an inner room, a parlour or service room. Perhaps also contemporary, a 3-storey rear wing on the E, with service rooms below. Added on the N side is the storeyed porch over the entrance, with an open outer moulded Tudor arch, within a square frame, with shields in the spandrels. The windows are generally of 2-, 3- or 4-lights, stone mullioned with rounded heads to the lights, set back in chamfered ashlar surrounds. One 3-light window in the porch gable, and the gabled oriel wing, probably added, at the E end of the N elevation, has 3- over 4-light similar arched Tudor windows. At the W end, a balancing wing with crow stepped copings; a 4-light window to the ground floor and a stone mullioned cross window above. A stone stack is between the porch and the oriel. The E elevation, overlooking the sunken garden, is of 3 storeys, with a door to the undercroft in the large gable of the main block, with 5- over 4-light windows, and similar windows to the rear wing. The oriel windows, beyond the inperceptable join, are not recessed. Overlooking the stable yard, the building is of 4 storeys under 2 gables. Some cross windows and other windows altered. This elevation adjoins the Best Stables.
+Interior
+The inner arched doorway from the porch has a chamfered oak frame and boarded door, and flowers and foliage in the spandrels, and opens directly into the great Hall. This has bar-stopped chamfered ceiling beams forming eight compartments, with similar chamfered subsidiary joists. Fully panelled with C17 square moulded panelling now returned from Vaynol Hall, restored in 1995. Fire surround is lost. The cross passage leads to the rear wing, with a fine late C17 boxed stair; square oak newels rise to inverted urn finials and pendants, and close set turned waisted balusters. This has been remodelled. The stair well is timber framed, with both wattle and daub, and lath and daub infilling. The 3-bay great chamber, over the hall, has a stone fireplace with a joggled lintel, and oriel with 2-light windows. A timber framed partition with a central pointed-arched door opening, and lath and daub surviving at its upper level, divides off the inner room. The 12 or so surviving roof trusses throughout, including over the hall block have collars and raking struts to the principal rafters, and 2 tiers of purlins. The initials 'TE 1831' appear on plaster. In the cellars, the re
+
+=== SOURCE: https://www.britishlistedbuildings.co.uk/wa-4173-vaynol-hall-pentir
+TITLE: Vaynol Hall, Pentir, Gwynedd
+(opened as https://britishlistedbuildings.co.uk/300004173-vaynol-hall-pentir)
+Vaynol Hall, Pentir, Gwynedd
+📢 Support this site and get ad-free viewing!
+Vaynol Hall
+A Grade I Listed Building in Pentir, Gwynedd
+We don't have any photos of this building yet. Why don't you be the first to send us one?
+Upload Photo »
+Approximate Location Map
+Large Map »
+Coordinates
+Latitude: 53.2018 / 53°12'6"N
+Longitude: -4.1918 / 4°11'30"W
+OS Eastings: 253696
+OS Northings: 369434
+OS Grid: SH536694
+Mapcode National: GBR 5M.2874
+Mapcode Global: WH546.LS39
+Plus Code: 9C5Q6R25+P7
+Entry Name: Vaynol Hall
+Listing Date: 22 February 1952
+Grade: I
+Source: Cadw
+Source ID: 4173
+Building Class: Domestic
+ID on this website: 300004173
+Location: Located at the centre of Vaynol Park, SW of the Old Hall, and having gardens adjoining to the SW.
+County: Gwynedd
+Town: Bangor
+Community: Pentir
+Community: Pentir
+Locality: Vaynol Park
+Traditional County: Caernarfonshire
+Tagged with:
+House
+History
+Vaynol was given to the crown after the last of the Williams family died without issue in 1696. Before 1723 the estate was granted to John Smith, MP, chancellor of the Exchequer and Speaker of the House of Commons. In 1764 it was left to Thomas Assheton of Cheshire, who took the name Smith; marriages of various descendants introduced Duff and Vivian into the name. The Vaynol Estate was enlarged enormously from the wealth created by the Dinorwic Slate Quarries, one of the two most important in Wales. However, much of this property was sold by Sir Michael Duff in 1967, and after his death in 1980 the remaining part of the estate was sold, passing out of the family.
+Vaynol Hall replaced the Old Hall as the principal house in Vaynol Park. It is of early-mid C18 in origin, and was extensively remodelled in the C19 to create the present vast building. Successive early C20 works include alterations in 1901-5 and in 1912, the demolition of a wing in 1959, and conversion into flats.
+Exterior
+Of white painted stucco with slate roofs behind high parapets. Three storeys; 'L'-plan. The SE front is of 10 bays; with a canted 3-storey bay, and the right hand wing also set forward and canted. The ground floor windows are set in shallow arched recesses; all 16-paned sash windows, mostly horned. A panelled door with overlight is set in the canted bay. The parapet has a band and slight cornice. Set back at the SW end is a 2-storey stair projection with an especially tall window. The NE front has the main entrance from the driveway in the re-entrant angle, facing NE; a classical portico added in 1910 with a winged symbol on the fascia. Behind is a lobby with a domed roof. The SW front is of 7 window bays, including a splayed ground floor on the right. The garden to this side is bordered on the SE side by a rebuilt brick wall with acorn finials and closed to the SW by a balustraded wall with a concrete handrail, terracotta balusters and oval fluted urns.
+Interior
+Classical mid-Georgian interior with a complex plan. The principal rooms are in the eastern part leading off a N-S rectangular inner hall, in line with the former main entrance, and an E-W corridor ending to the W in a tall staircase hall in a Rococo manner. Elaborate plasterwork to many rooms and panelled doors throughout, together with wall-panelling, especially to the corridor. Various fine marble chimneypieces. The grand staircase is set in a panelled hall with a cantilevered upper flight; barley-twist balusters, foliated tread ends and a marbled handrail. The stair well is lined with striking plasterwork arranged in vertical, mainly naturalistic trails (e.g. similar to that in Powderham Castle, Devon). The archway at the top has Gothick detail to the soffit. The inner hall has fluted columns and broken-pedimented architraves; garlanded urns enrich this ceiling. One of the public rooms to the E has a Rococo ceiling. Beyond, the main drawing room is finely fitted in a Palladian manner reminiscent of the work of William Kent; including deeply coved cornice over panelling, punctuated by fluted Corinthian pilasters. The quality of this work is not at all provincial but in fact reflects the latest English fashions; this may be due to John Smith, the leading politician, who became the owner in 1723, and probably would have acquired knowledge of the foremost styles of the day from his London connections. At the end of the corridor is an added circular lobby in a Grecian style, perhaps contemporary with the portico itself, the walls decorated with trompe l'oeil paintings depicting local scenes, including the Dinorwic Quarry and Vaynol, and the lantern dome is carried on marble effect iron columns. Marbled floor. The library to the NW has fluted Ionic pilasters.
+Reasons for Listing
+Graded I for the exceptional interest of the fine mid-Georgian interior of this country house at the heart of Vaynol Park. Of group value with other listed items at Vaynol.
+External Links
+Wikidata Q17739747
+External links are from the relevant listing authority and, where applicable, Wikidata.
+Wikidata IDs may be related bu
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.britishlistedbuildings.co.uk/wa-4172-chapel-of-st-mary-to-n-of-vaynol-old-hall-
+https://web.archive.org/web/20150227225532/http://www.brynfest.com/
+https://streetmap.co.uk/grid/253600_369500_115

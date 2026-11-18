@@ -1,0 +1,14 @@
+P = {
+8: ("Iolo was the son of Ithel Goch ap Cynwrig of the Vale of Clwyd, of the line of Hedd ab Alunog of Uwch Aled, one of the Fifteen Tribes of Gwynedd. His family’s old holding lay at Lleweni, near Denbigh, but after the conquest most of it was forfeit to the lord and the rest exchanged for land at Llechryd on the higher ground to the north-west, so that he was later called ‘Iolo Goch of Llechryd’. In one poem he calls himself a ‘red fox’, so he very likely had red hair. His wife was Margred, daughter of Adda Fychan.[[cite:g46-dwb-iolo]]",
+    "Roedd Iolo yn fab i Ithel Goch ap Cynwrig o Ddyffryn Clwyd, o linach Hedd ab Alunog o Uwch Aled, un o Bymtheg Llwyth Gwynedd. Yn Lleweni, ger Dinbych, yr oedd hen afael ei deulu, ond wedi’r goresgyniad fforffedwyd y rhan fwyaf ohoni i’r arglwydd a chyfnewidiwyd y gweddill am dir yn Llechryd ar y tir uwch i’r gogledd-orllewin, fel y gelwid ef yn ddiweddarach yn ‘Iolo Goch o Lechryd’. Mewn un gerdd mae’n ei alw ei hun yn ‘cadno coch’, felly mae’n debyg bod ganddo wallt coch. Ei wraig oedd Margred, merch Adda Fychan.[[cite:g46-dwb-iolo]]"),
+10: ("Iolo was one of the first poets of the cywydd, and his elegy for Dafydd ap Gwilym shows how deeply that great poet influenced him. He made the cywydd the measure for praise poetry, and he used it for the full range of a poet’s work: praise and elegy, love, religion and satire. He mourned his bardic companion Llywelyn Goch ap Meurig Hen in an elegy. He was most likely schooled as a chorister at St Asaph, where his third cousin Ithel ap Robert of Coedymynydd, one of his patrons, was archdeacon.[[cite:g46-dwb-iolo,pg-dafydd-dwb]]",
+    "Roedd Iolo yn un o’r Cywyddwyr cynnar, ac mae ei farwnad i Ddafydd ap Gwilym yn dangos mor ddwfn oedd dylanwad y bardd mawr hwnnw arno. Sefydlodd y cywydd yn gyfrwng i ganu mawl, a’i ddefnyddio ar gyfer holl waith bardd: mawl a marwnad, serch, crefydd a dychan. Canodd farwnad i’w gyfaill barddol Llywelyn Goch ap Meurig Hen. Mae’n debyg iddo gael ei addysg yn gorydd yn Llanelwy, lle’r oedd ei gaifn Ithel ap Robert o Goedymynydd, un o’i noddwyr, yn archddiacon.[[cite:g46-dwb-iolo,pg-dafydd-dwb]]"),
+}
+ROWS = [("|| Wife | Margred, daughter of Adda Fychan, Welsh tradition holds", "|| Wife | Margred, daughter of Adda Fychan"),
+("|| Ei wraig | Margred, merch Adda Fychan, yn ôl traddodiad Cymreig", "|| Ei wraig | Margred, merch Adda Fychan"),
+("|| Born | About 1320, Lleweni, Vale of Clwyd", "|| Born | About 1325, Vale of Clwyd"),
+("|| Ganwyd | Tua 1320, Lleweni, Dyffryn Clwyd", "|| Ganwyd | Tua 1325, Dyffryn Clwyd"),
+("|| Died | About 1398", "|| Died | About 1400"),
+("|| Bu farw | Tua 1398", "|| Bu farw | Tua 1400"),
+("|| Chief patron | Ithel ap Robert, archdeacon of St Asaph", "|| Patron | Ithel ap Robert, archdeacon of St Asaph"),
+("|| Ei brif noddwr | Ithel ap Robert, archddiacon Llanelwy", "|| Ei noddwr | Ithel ap Robert, archddiacon Llanelwy")]

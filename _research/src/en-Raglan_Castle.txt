@@ -1,0 +1,678 @@
+=== SOURCE: https://coflein.gov.uk/en/site/93387
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/93387)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Raglan Castle, Raglan
+Details
+Images
+Related Sites
+Related Archives
+Title Raglan Castle, Raglan
+NPRN 93387
+Map Reference SO40NW
+Grid Reference SO4144008300
+Unitary (Local) Authority Monmouthshire
+Old County Monmouthshire
+Type Of Site CASTLE
+Period Post Medieval, Medieval
+Loading Map
+Description Raglan Castle may have originated as a motte-and-bailey castle when the Normans conquered Gwent in the late eleventh century.
+Around 1435 Sir William ap Thomas, a veteran of the French wars, started work on the present structure. He built the Great Tower, a massive, moated keep-like structure that could only be approached from within the castle itself. In 1461, after the death of Sir William, his son William Herbert became Baron Herbert of Raglan and embarked on a lavish and ambitious building programme to reflect his new status. He developed suites of accommodation around the Fountain Court, built the Pitched Stone Court, and constructed the gatehouse to both impress and intimidate visitors to the castle. However, by his execution in 1469, the work was unfinished and was not until the castle passed to the Somersets, earls of Worcester, that Raglan underwent its final transformation. William Somerset, the third Earl of Worcester, remodelled the hall range, built a long gallery and extended the Pitched Stone Court. He also created a garden with long walled terraces and a lake. After his death his son continued to enhance the garden with a water parterre and bedecked the moat walk with statues of Roman emperors. Unfortunately, the castle experienced deliberate destruction during the Civil War as the castle was besieged for ten weeks in 1646 by parliamentarian troops.
+Source: Kenyon, J.R. 2003. Raglan Castle: CADW
+M. Lloyd Davies, RCAHMW, 22 October 2008
+Resources Download Type Source Description vnd.ms-excel CAP - Cambrian Archaeological Projects Archive Electronic copy of an index to 'Inventory Photos', noted as figure 9 of the Worked Stone Inventory Report relating to Raglan Castle. Produced by Cambrian Archaeological Projects: CAP Report Number 539.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2101
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+2101
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+19/11/1953
+Date of Amendment
+Name of Property
+Raglan Castle
+Address
+Location
+Unitary Authority
+Monmouthshire
+Community
+Raglan
+Town
+Raglan
+Locality
+Raglan
+Easting
+341433
+Northing
+208324
+Street Side
+Location
+Magnificently sited 0.25km N of Raglan and reached by private drive from the A 40.
+Description
+Broad Class
+Defence
+Period
+History
+C15 stone castle with C16 extensionsand alterations, of 4 building phases 1435-45, 1460-9, 1549-89, and c1600. Beseiged in 1646, its fall marking 'the effective end of the first Civil War'. It is possible that as first fortification was established c1070, and though the Great Tower stands on an earth motte, the date is uncertain. About 1174 Raglan was held by Walter Bloet, of the Norman family possessed of extensive lands in England, and the Bloets held it until the late C14 when Elizabeth Bloet (d 1420) married successively Sir James Berkeley (d 1405) and Sir William ap Thomas (d c1445). Before the C15 there was a manor house on the site, but with the possible exception of the lowest courses on the S gate nothing survives. Sir William ap Thomas fought at Agincourt in 1415, was knighted in 1426, and in 1432 bought the manor from the Berkeley family and built the hexagonal Great Tower, or 'Yellow Tower of Gwent' and the S gate. His son William Herbert amassed a fortune from trade and financed Edward IV in his bid for the throne. After Edward's accession in 1461, already lord of Usk and sheriff of Glamorgan, he became Chief Justice and Chamberlain of South Wales, and was granted Pembroke, the Gower and other lordships. His role in the elimination of Lancastrian power in Wales gained him in 1468 the Earldom of Pembroke, and he also bought the castle and lordship of Chepstow, making the Herbert family by far the most powerful family in Wales. He lavished money on the building programme, continuing his father's work such that the buildings of c1432-69 form the most substantial part of the castle, united by their polygonal towers. The Earl altered the Great Tower, completed the Fountain Court and built the major part of the Pitched Stone Court. William was executed after the Yorkist defeat at Edgecote in 1469, but his son William (d 1491) prospered with the Yorkist return. He exchanged the earldom of Pembroke for that of Huntingdon. His brother Sir Walter Herbert (d 1507) held Raglan from 1491, entertaining Henry VII's Queen there in 1502. His niece Elizabeth inherited. Her husband, Charles Somerset (d 1526), was Lord Chamberlain to Henry VII and Henry VIII, ennobled in 1504 as Lord Herbert and in 1514 became Earl of Worcester. The 2nd Earl, d 1548, acquired the lands and abbey of Tintern and the 3rd Earl (d 1589) was responsible for the final major works to the castle: the remodelling of the hall, with new buttery and the long gallery above, the office wing in the Pitched Stone Court, together with an ambitious programme of formal gardens. The 4th Earl, d 1628, a Catholic, but Master of the Horse to Elizabeth and James I, Lord Great Chamberlain to Charles I, and patron of Edmund Spenser and William Byrd. He completed the interiors and made minor changes to the basic structure. The 5th Earl raised vast sums for the Royalist cause in the Civil War, becoming 1st Marquis of Worcester and Duke of Somerset. His son Lord Herbert became Earl of Glamorgan: Herbert was the noted inventor whose 'Centurie of Inventions' (1663) includes a prefigurationr of the steam engine. After a famous siege Raglan fell to General Fairfax in August 1646 and the whole castle deliberately ruined thereafter.
+After the Restoration the Somerset family, Dukes of Beaufort from 1682, made their main residence Badminton House in Gloucestershire, leaving Raglan to be plundered for building stone until this was stopped by the fifth Duke after 1756. His youngest son was the noted soldier, created Lord Raglan in 1852, commander of the British forces in the Crimean War. Cefn Tilla was purchased for Lord Raglan as a reward for his services.
+Exterior
+C15 stone castle with C16 extensions and alterations, the buildings arranged around two courts, and set behind the Great Tower. Four building phases; 1435-45; 1460-69; 1549-89; late C16/early C17.
+1435-45: Great Tower influenced by contemporary French towers. Dressed stone, of 4, originally 5, storeys. Originally hexagonal, now only four sides substantially remain. Winding stone staircase to W, latrine to each floor on E. Entrance through four-centred moulded doorway. Above a window framed by drawbridge sockets, enlarged following the addition of a forebuilding (now demolished). Additional doorway later converted into a fireplace with drawbridge socket used as flue. Doorways in the vestibule to former great chamber. Gun-loops and cross-slits to the basement kitchen containing large fireplace, stone corbels. To the great chamber single-light windows, and cross-slits. To the 2 floor a fireplace with four-centered arch, 2-light windows with seating embrasures and later brick niches. To the 3 floor a mixture of single and double light windows.
+South Gate; Originally the main entrance to the castle. 3 storeys, 2 centered arched opening set within depressed frame. Two single light windows to the first flor, one of which is blocked. To the passageway some carved corbels retain elements of fan tracery. Winding stone stair.
+The S and W wall of the Hall are also from this period. The S wall retains the weathered coat-of-arms of the 3rd Earl of Worcester to stone plaque above former dais, beneath former flat-headed window retaining some tracery. The W wall retains some corbels for the former roof of the hall and to its W face some stone steps in the former chapel.
+1460-69: Apron wall with corner towers to the Great Tower. Great Gate of 2 half-hexagonal 3-storey towers with basements and machicolations with gargoyles. Dressed sandstone. Latrine to the SW angle. Single-light windows with pointed traceried heads. Circular gunloops to the basements. Portcullis grooves. Some remains of stone vaulting to the side walls of the entrance passage between the two towers of the Great Gate. SW side; doorways from either side of the gate-passage to ante-chambers. To the first floor the principal withdrawing room with C16 cross-wall inserted later with fireplaces. Apartments retain carved shields and badges held within slender stone shafts which enclose the windows to first floor.
+The Closet Tower: designed to integrate with the half-hexagonal towers of the Great Gate, similarly 3-stages with machicolations and basement. Ground floor room with latrine and fireplace. Doors to stair and basement. To the courtyard later large rectangular gallery windows to the first floor with 2 and 3-light stone mullioned windows above.
+The Kitchen Tower: hexagonal with 2 large fireplaces. Stone with brick refacing to N-E face. 3 storeys and basement. "-light windows with seating embrasures to the top floor. Stone steps down to vaulted wet larder in basement with two 4-centered windows and various gun loops.
+Buildings in Fountain Court. Largely destroyed to ground level to courtyard. Two projecting towers to curtain wall with cross-slits, each with latrine. Single light windows to outer wall. Largest tower contains the grand stair to the former living apartments with four-centered moulded doorway. Three fireplaces. E wall of C15 chapel, corbels in the form of human heads with some stone vaulting attached. End windows of the Long Gallery, part of a Renaissance fireplace.
+1549-89; The Office wing runs from the Closet Tower to the Kitchen Tower on the site of earlier wing. Largely destroyed except for outer curtain wall with half-hexagonal projecting tower. 3 fireplaces.
+The Pantry and Buttery: Buttery originally 2-storeys, enlarged to 3 and subsequently lengthened to complement Hall. Steps from Buttery down to basement, access doorway from buttery to Hall. 2 projecting polygonal towers to the curtain wall, one with winding stone stair and single-lights, the other with 2-light windows to N face, single and (later), 2-light to side. Large mullion-and-transom windows to top floor.
+The Hall: door from Buttery, oriel window to Pitched Court side of hall. 3-stage buttress separates 2
+
+=== SOURCE: https://cadw.gov.wales/daysout/raglancastle/?lang=en
+TITLE: Raglan Castle | Cadw
+(opened as https://cadw.gov.wales/visit/places-to-visit/raglan-castle?lang=en)
+Castle bridge repairs
+We are carrying out essential conservation work on the bridge entrance to the Great Tower to ensure it remains safe and in good condition for visitors.
+The project includes:
+repairing or replacing any damaged or loose masonry on the bridge
+replacing all timber support beams beneath the deck
+replacing the wooden handrails along the length of the bridge.
+All work will be undertaken by our skilled Cadwraeth carpenters and masons, using traditional conservation methods and materials wherever possible.
+Scaffolding is expected to be in place for 16 weeks. However, if weather conditions remain favourable, we are hopeful that the work can be completed in a shorter timeframe.
+From Thursday 8 October 2026, visitors will be offered a 10% discount on general admission prices.
+Thank you for your patience.
+The Cadw team.
+Welsh fortress-palace transformed into regal residence
+The unmistakable silhouette of Raglan crowning a ridge amid glorious countryside is the grandest castle ever built by Welshmen.
+We can thank Sir William ap Thomas, the ‘blue knight of Gwent’, for the moated Great Tower of 1435 that still dominates this mighty fortress-palace. His son Sir William Herbert, Earl of Pembroke, created the gatehouse with its flared ‘machicolations’.
+These stone arches allowed missiles to be rained down on attackers. But Raglan came 150 years later than the turbulent heyday of castle-building. It was designed to impress as much as to intimidate.
+Under various earls of Worcester Raglan was transformed into a magnificent country seat with a fashionable long gallery and one of the finest Renaissance gardens in Britain. But loyalty to the crown was to prove its undoing.
+Despite a garrison of 800 men and one of the longest sieges of the Civil War, it fell to parliamentary forces and was deliberately destroyed. Among the looted treasures was a piece of Tudor wooden panelling, now proudly displayed in the visitor centre after being rescued from a cow shed in the 1950s.
+How to visit
+purchase your admission tickets on arrival or book online to save 5%*
+view our opening times and prices below
+check Welsh Government health & safety advice before visiting.
+*Booking online guarantees the best price for your visit. Online ticket prices include a 5% discount and are non-refundable.
+More about Raglan Castle
+Gallery
+Expand image
+Expand image
+Expand image
+Expand image
+Y Cwrt Cerrig wedi'i Balmantu / The Pitched Stone Court
+'Grotesg' ar y Tŵr y Closed / A 'grotesque' on the Closet Tower
+Gwaith carreg addurnedig o amgylch ffenestr / Decorated stonework around a window
+Y Neuadd Fawr / The Great Hall
+Gweddillion terasau gardd yng nghefn y castell / The remains of garden terraces at the back of the castle
+Y Fountain Court oddi uchod / The Fountain Court from above
+Seler win / A wine cellar
+Y fynedfa i'r gegin / The entrance to the kitchen
+Previous image
+Next image
+Close image gallery
+Opening times & prices
+Opening times
+1st March
+- 30th June
+09.30am-5pm
+1st July
+- 31st August
+09.30am-6pm
+1st September
+- 31st October
+09.30am-5pm
+1st November
+- 28th February
+10am-4pm
+Last admission 30 minutes before closing
+Closed 24, 25, 26 December and 1 January
+Please note: during extreme weather conditions we may need to close monuments at short notice, please check our social media channels before visiting to ensure the site is open and safe to visit.
+Facebook @Cadw | X @cadwwales
+Prices
+1st September 2026
+- 31st March 2027
+Category
+Price
+Members
+- Join now
+Free
+Adult
+£10.40
+Family (2 adults & up to 3 children)
+£33.30
+Family (1 adult & up to 3 children)
+£22.90
+Disabled person and companion
+Free
+Juniors (Aged 5-17) / Students*
+£7.20
+Seniors (Aged 65+)
+£9.30
+Cadw £1 ticket – for those on Universal Credit and other named benefits
+All children under 5 receive free entry.
+*Student photo ID card is required to be shown on entry
+Blue Light Card holders and HM Armed Forces & Veterans receive 10% off individual admission (not available online).
+From Thursday 8 October 2026, visitors will be offered a 10% discount on general admission prices.
+Visitor information
+Facilities
+Access guide
+Please read our accessibility guidance for information on how to plan your visit.
+Raglan Castle — Access Guide
+Baby changing
+Toilets available with baby changing facilities.
+Car park
+The car park at Raglan is situated within the castle grounds on a grassed surface.
+Car parking for approx. 120 cars; no dedicated accessible parking.
+Disabled person access
+Inside the monument there are lawns, gravelled and cobbled areas.
+There are steps within the monument, Limited wheelchair access
+Dogs welcome
+Dogs on short leads welcome to access ground floor levels of the site.
+EV charging points
+Car park with two Type 2 (22kW) electric charge points available — charges for use apply.
+Portable hearing
+A portable induction loop is available.
+Toilets
+Customer toilets available at this site; one accessible toilet at the rear of the visitor centre.
+Walking difficulty
+Terrain: Level 3 — 
+
+=== SOURCE: https://web.archive.org/web/20150927232909/http://cadw.gov.wales/daysout/raglancastle/?lang=en FAILED <urlopen error timed out>
+
+=== SOURCE: https://cadw.gov.wales/visit/places-to-visit/raglan-castle
+TITLE: Raglan Castle | Cadw
+Castle bridge repairs
+We are carrying out essential conservation work on the bridge entrance to the Great Tower to ensure it remains safe and in good condition for visitors.
+The project includes:
+repairing or replacing any damaged or loose masonry on the bridge
+replacing all timber support beams beneath the deck
+replacing the wooden handrails along the length of the bridge.
+All work will be undertaken by our skilled Cadwraeth carpenters and masons, using traditional conservation methods and materials wherever possible.
+Scaffolding is expected to be in place for 16 weeks. However, if weather conditions remain favourable, we are hopeful that the work can be completed in a shorter timeframe.
+From Thursday 8 October 2026, visitors will be offered a 10% discount on general admission prices.
+Thank you for your patience.
+The Cadw team.
+Welsh fortress-palace transformed into regal residence
+The unmistakable silhouette of Raglan crowning a ridge amid glorious countryside is the grandest castle ever built by Welshmen.
+We can thank Sir William ap Thomas, the ‘blue knight of Gwent’, for the moated Great Tower of 1435 that still dominates this mighty fortress-palace. His son Sir William Herbert, Earl of Pembroke, created the gatehouse with its flared ‘machicolations’.
+These stone arches allowed missiles to be rained down on attackers. But Raglan came 150 years later than the turbulent heyday of castle-building. It was designed to impress as much as to intimidate.
+Under various earls of Worcester Raglan was transformed into a magnificent country seat with a fashionable long gallery and one of the finest Renaissance gardens in Britain. But loyalty to the crown was to prove its undoing.
+Despite a garrison of 800 men and one of the longest sieges of the Civil War, it fell to parliamentary forces and was deliberately destroyed. Among the looted treasures was a piece of Tudor wooden panelling, now proudly displayed in the visitor centre after being rescued from a cow shed in the 1950s.
+How to visit
+purchase your admission tickets on arrival or book online to save 5%*
+view our opening times and prices below
+check Welsh Government health & safety advice before visiting.
+*Booking online guarantees the best price for your visit. Online ticket prices include a 5% discount and are non-refundable.
+More about Raglan Castle
+Gallery
+Expand image
+Expand image
+Expand image
+Expand image
+Y Cwrt Cerrig wedi'i Balmantu / The Pitched Stone Court
+'Grotesg' ar y Tŵr y Closed / A 'grotesque' on the Closet Tower
+Gwaith carreg addurnedig o amgylch ffenestr / Decorated stonework around a window
+Y Neuadd Fawr / The Great Hall
+Gweddillion terasau gardd yng nghefn y castell / The remains of garden terraces at the back of the castle
+Y Fountain Court oddi uchod / The Fountain Court from above
+Seler win / A wine cellar
+Y fynedfa i'r gegin / The entrance to the kitchen
+Previous image
+Next image
+Close image gallery
+Opening times & prices
+Opening times
+1st March
+- 30th June
+09.30am-5pm
+1st July
+- 31st August
+09.30am-6pm
+1st September
+- 31st October
+09.30am-5pm
+1st November
+- 28th February
+10am-4pm
+Last admission 30 minutes before closing
+Closed 24, 25, 26 December and 1 January
+Please note: during extreme weather conditions we may need to close monuments at short notice, please check our social media channels before visiting to ensure the site is open and safe to visit.
+Facebook @Cadw | X @cadwwales
+Prices
+1st September 2026
+- 31st March 2027
+Category
+Price
+Members
+- Join now
+Free
+Adult
+£10.40
+Family (2 adults & up to 3 children)
+£33.30
+Family (1 adult & up to 3 children)
+£22.90
+Disabled person and companion
+Free
+Juniors (Aged 5-17) / Students*
+£7.20
+Seniors (Aged 65+)
+£9.30
+Cadw £1 ticket – for those on Universal Credit and other named benefits
+All children under 5 receive free entry.
+*Student photo ID card is required to be shown on entry
+Blue Light Card holders and HM Armed Forces & Veterans receive 10% off individual admission (not available online).
+From Thursday 8 October 2026, visitors will be offered a 10% discount on general admission prices.
+Visitor information
+Facilities
+Access guide
+Please read our accessibility guidance for information on how to plan your visit.
+Raglan Castle — Access Guide
+Baby changing
+Toilets available with baby changing facilities.
+Car park
+The car park at Raglan is situated within the castle grounds on a grassed surface.
+Car parking for approx. 120 cars; no dedicated accessible parking.
+Disabled person access
+Inside the monument there are lawns, gravelled and cobbled areas.
+There are steps within the monument, Limited wheelchair access
+Dogs welcome
+Dogs on short leads welcome to access ground floor levels of the site.
+EV charging points
+Car park with two Type 2 (22kW) electric charge points available — charges for use apply.
+Portable hearing
+A portable induction loop is available.
+Toilets
+Customer toilets available at this site; one accessible toilet at the rear of the visitor centre.
+Walking difficulty
+Terrain: Level 3 — 
+
+=== SOURCE: https://www.gov.wales/cadw-monument-names-html
+TITLE: Cadw monument names | GOV.WALES
+This is the latest version of the list, published on 13/10/2024
+Enw a ddefnyddir yn Gymraeg
+Name used in Welsh
+Enw a ddefnyddir yn Saesneg
+Name used in English
+Beddrod Siambr Barclodiad y Gawres
+Barclodiad y Gawres Chambered Tomb
+Abaty Dinas Basing
+Basingwerk Abbey
+Castell Biwmares
+Beaumaris Castle
+Gwaith Haearn Blaenafon
+Blaenafon Ironworks
+Beddrod Siambr Bodowyr
+Bodowyr Chambered Tomb
+Caer Rufeinig y Gaer
+Y Gaer Roman Fort
+Castell Bronllys
+Castell Bronllys
+Beddrod Siambr Bryn Celli Ddu
+Bryn Celli Ddu Chambered Tomb
+Gwaith Plwm Bryn-tail
+Bryn-tail Leadworks
+Cae’r Gors
+Cae’r Gors
+Caer Rufeinig Caer Gybi
+Caer Gybi Roman Fort
+Fferm Frythonig-Rufeinig Caer Lêb
+Caer Lêb Romano-British Farm
+Tŵr Gwylio Rhufeinig Caer y Twr
+Caer y Twr Roman Watchtower
+Castell Caergwrle
+Castell Caergwrle
+Amffitheatr Rufeinig Caerllion
+Caerleon Roman Amphitheatre
+Baddondy Rhufeinig Caerllion
+Caerleon Roman Baths
+Barics Rhufeinig Caerllion
+Caerleon Roman Barracks
+Castell Caernarfon
+Castell Caernarfon
+Muriau Tref Caernarfon
+Caernarfon Town Walls
+Castell Caerffili
+Caerphilly Castle
+Tref Rufeinig Caer-went
+Caer-went Roman Town
+Beddrod Siambr Capel Garmon
+Capel Garmon Chambered Tomb
+Capel Llugwy
+Capel Llugwy
+Croes Caeriw
+Carew Cross
+Castell Carreg Cennen
+Castell Carreg Cennen
+Beddrod Siambr Carreg Coetan Arthur
+Carreg Coetan Arthur Chambered Tomb
+Tŷ Canoloesol Carswell
+Carswell Medieval House
+Clostir Cynhanesyddol Castell Bryngwyn
+Castell Bryngwyn Prehistoric Enclosure
+Castell Coch
+Castell Coch
+Castell y Bere
+Castell y Bere
+Clostir Cynhanesyddol Bwlwarcau
+Bulwarks Prehistoric Enclosure
+Castell Cas-gwent
+Chepstow Castle
+Mur Porthladd Cas-gwent
+Chepstow Port Wall
+Castell Cilgerran
+Castell Cilgerran
+Castell Coety
+Castell Coety
+Castell Conwy
+Castell Conwy
+Muriau Tref Conwy
+Conwy Town Walls
+Castell Cricieth
+Castell Cricieth
+Abaty Cymer
+Cymer Abbey
+Castell Dinbych
+Denbigh Castle
+Eglwys y Brodyr, Dinbych
+Denbigh Friary Church
+Muriau Tref Dinbych
+Denbigh Town Walls
+Eglwys Iarll Leicester
+Earl of Leicester's Church
+Capel Hilari
+St Hilary's Chapel
+Croes Derwen
+Derwen Cross
+Beddrod Siambr Din Dryfol
+Din Dryfol Chambered Tomb
+Pentref Brythonig-Rufeinig Din Llugwy
+Din Llugwy Romano-British Village
+Castell Dinefwr
+Castell Dinefwr
+Castell Dolbadarn
+Castell Dolbadarn
+Castell Dolforwyn
+Castell Dolforwyn
+Castell Dolwyddelan
+Castell Dolwyddelan
+Castell Dryslwyn
+Castell Dryslwyn
+Beddrod Siambr Dyffryn Ardudwy
+Dyffryn Ardudwy Chambered Tomb
+Ffwrnais Dyfi
+Dyfi Furnace
+Piler Eliseg
+Eliseg's Pillar
+Priordy Ewenni
+Ewenni Priory
+Castell Ewloe
+Castell Ewloe
+Castell y Fflint
+Castell y Fflint
+Castell y Grysmwnt
+Grosmont Castle
+Capel Gwydir Uchaf
+Capel Gwydir Uchaf
+Tŷ Canoloesol Hafoty
+Hafoty Medieval House
+Castell Harlech
+Castell Harlech
+Priordy Hwlffordd
+Haverfordwest Priory
+Safle Ffosedig Ganoloesol Hen Gwrt
+Hen Gwrt Medieval Moated Site
+Pentref Cynhanesyddol Mynydd Twr
+Holyhead Mountain Prehistoric Village
+Castell Cydweli
+Kidwelly Castle
+Llys yr Esgob, Llandyfái
+Bishop's Palace, Lamphey
+Castell Talacharn
+Laugharne Castle
+Hen Eglwys Llangar
+Llangar Old Church
+Castell Llansteffan
+Castell Llansteffan
+Bryngaer Coed Llanmelin
+Llanmelin Wood Hillfort
+Priordy Llanddewi Nant Hodni
+Llanthony Priory
+Castell Llanhuadain
+Llawhaden Castle
+Beddrod Siambr Llugwy
+Llugwy Chambered Tomb
+Castell Casllwchwr
+Loughor Castle
+Croes Maen Achwyfan
+Maen Achwyfan Cross
+Amgueddfa Cerrig Margam
+Margam Stones Museum
+Castell Trefynwy
+Monmouth Castle
+Castell Trefaldwyn
+Montgomery Castle
+Abaty Nedd
+Neath Abbey
+Y Castell Newydd
+Newcastle Castle
+Castell Casnewydd
+Newport Castle
+Castell Ogwr
+Ogmore Castle
+Hen Gastell y Bewpyr
+Old Beaupre Castle
+Castell Oxwich
+Castell Oxwich
+Beddrod Siambr Parc le Breos
+Parc le Breos Chambered Tomb
+Pennarth Fawr
+Pennarth Fawr
+Croes Penmon
+Penmon Cross
+Colomendy Penmon
+Penmon Dovecote
+Priordy Penmon
+Penmon Priory
+Ffynnon Seiriol
+St Seiriol's Well
+Meini Hirion Penrhosfeilw
+Penrhosfeilw Standing Stones
+Beddrod Siambr Pentre Ifan
+Pentre Ifan Chambered Tomb
+Plas Mawr
+Plas Mawr
+Pont Minllyn
+Pont Minllyn
+Beddrod Siambr Presaddfed
+Presaddfed Chambered Tomb
+Castell Rhaglan
+Castell Rhaglan
+Castell Rhuddlan
+Castell Rhuddlan
+Mwnt y Castell, Twtil
+Twtil, Castle Motte
+Capel y Rug
+Capel y Rug
+Eglwys Runston
+Runston Church
+Caer Rufeinig Segontium
+Segontium Roman Fort
+Castell Ynysgynwraidd
+Skenfrith Castle
+Ffynnon Gybi
+St Cybi's Well
+Llys yr Esgob, Tyddewi
+St Davids Bishop’s Palace
+Abaty Llandudoch
+St Dogmaels Abbey
+Beddrod Siambr Llwyneliddon
+St Lythans Chambered Tomb
+Capel Non
+St Non's Chapel
+Castell Llanfleiddan
+Llanblethian Castle
+Capel a Ffynnon Gwenffrewi
+St Winefride's Chapel and Well
+Abaty Ystrad Fflur
+Strata Florida Abbey
+Castell Abertawe
+Swansea Castle
+Abaty Talyllychau
+Talley Abbey
+Beddrod Siambr Tinkinswood
+Tinkinswood Chambered Tomb
+Abaty Tyndyrn
+Tintern Abbey
+Beddrod Siambr Trefignath
+Trefignath Chambered Tomb
+Maen Hir Tregwehelydd
+Tregwehelydd Standing Stone
+Castell a Llys Tretŵr
+Tretower Castle and Court
+Maen Hir Tŷ Mawr
+Tŷ Mawr Standing Stone
+Beddrod Siambr Tŷ Newydd
+
+=== SOURCE: https://etheses.whiterose.ac.uk/11092/
+TITLE: Archaeology of destruction : a reinterpretation of castle slightings in the English Civil War - White Rose eTheses Online
+(opened as https://etheses.whiterose.ac.uk/id/eprint/11092/)
+Archaeology of destruction : a reinterpretation of castle slightings in the English Civil War
+-->
+Rakoczy, Lila
+(2007)
+Archaeology of destruction : a reinterpretation of castle slightings in the English Civil War.
+PhD thesis, University of York.
+Metadata
+Awarding institution:
+University of York
+Academic Units:
+The University of York > Archaeology (York)
+Identification Number/EthosID:
+uk.bl.ethos.502972
+Date Deposited:
+03 Dec 2015 17:11
+Last Modified:
+30 Oct 2026 17:50
+Open Archives Initiative ID (OAI ID):
+oai:etheses.whiterose.ac.uk:11092
+Download
+-->
+502972.pdf
+-->
+-->
+Filename:
+502972.pdf
+Description: 502972.pdf
+Embargo Date:
+-->
+CLICK TO DOWNLOAD
+Export
+Statistics
+You do not need to contact us to get a copy of this thesis. Please use the 'Download' link(s) above to get a copy.
+You can contact us about this thesis . If you need to make a general enquiry, please see the Contact us page.
+Admin
+
+=== SOURCE: https://archaeologydataservice.ac.uk/library/browse/details.xhtml?recordId=3213946 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.5284%2F1059186 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.measuringworth.com/index.php
+TITLE: Measuring Worth - Relative Worth Comparators and Data Sets
+Measuring Worth - Relative Worth Comparators and Data Sets
+HOME
+CITATIONS
+ABOUT US
+CONTACT US
+SUPPORT OUR WORK
+THE COMPARATORS
+Annualized Growth Rates
+Purchasing Power Today - US $
+Purchasing Power Today - UK £
+Relative Values - US $
+Relative Values - UK £
+Relative Values - Australia £ and $
+Relative Values - Spain
+Conversion ($ and £)
+Purchasing Power - UK £
+-->
+Savings Growth - US $
+401k & IRA Growth - US
+Inflation Rates
+Stock Growth Rates (DJIA, SP500 & NASDAQ)
+THE DATASETS
+GRAPH ANY TWO DATASETS
+GDP - US
+CPI - US
+Wage - US
+Consumer Bundle - US
+GDP - UK
+RPI & Earnings - UK
+GDP, Prices & Wages - Spain
+GDP, Prices & Stocks - Australia
+Wages - Australia
+Annual S&P Index
+Daily DJA
+Price of Gold
+Interest Rates - US & UK
+Dollar Exchange Rates
+Dollar-Pound Exchange Rate
+USER AIDS
+GUIDE
+ESSAYS
+TUTORIALS
+GLOSSARY & FAQ
+BLOG
+SIGN UP FOR ANNOUNCEMENTS
+Measuring Worth Is a Complicated Question
+Intrinsic things are priceless: the love of your life, a beautiful sunset, or freedom. There is no objective way to measure these, nor should there be.
+The worth of monetary transactions is also difficult to measure. While a price, wage, or other kind of transaction can be recorded at a precise point in time, the worth of the amount must be interpreted. The father of economics, Adam Smith, discussed this very question in one of the most important books in economics, The Wealth of Nations (1776):
+"The real price of every thing, what every thing really costs to the man who wants to acquire it, is the toil and trouble of acquiring it... But though labour be the real measure of the exchangeable value of all commodities, it is not that by which their value is commonly estimated... Every commodity, besides, is more frequently exchanged for, and thereby compared with, other commodities than with labour. "
+One can imagine that a hamburger of the same price is "worth" more to a starving homeless person than to a very wealthy one. An allowance of five pennies a week was worth more to a child in 1902 than it is to a child today. We do acknowledge though, as Oscar Wilde pointed out in his famous quip, money worth and intrinsic worth are not necessarily same.
+"Cecil Graham: What is a cynic?
+Lord Darlington: A man who knows the price of everything, and the value of nothing.
+Cecil Graham: And a sentimentalist, my dear Darlington, is a man who sees an absurd value in everything and doesn’t know the market price of any single thing.”
+—Oscar Wilde, Lady Windermere’s Fan, 1892.
+It can be more difficult when the question is to determine the "historical" worth of something.
+The price, even deflated for inflation, is not enough. Was Andrew Carnegie richer than Bill Gates?
+Did Babe Ruth make more than LeBron James? Was the cost of a loaf of bread more then than now?
+These questions all depend on the context and the comparators on this web site enable users to make their own comparisons. We discuss these issues more in the essay Measures of Worth , which provides a methodology for deciding which measure of worth is appropriate
+for the subject at hand. If you are new to our site, we recommend you look at our User Guide.
+MeasuringWorth was founded in 2006 and is widely used by academics in many fields. Each year we have found over 200 citations in scholarly works to our site. Here are lists of those citations for that last six years, 2018 citations , 2019 citations , 2020 citations , 2021 citations , 2022 citations , 2023 citations , 2024 citations , and 2025 citations .
+MeasuringWorth is a service for calculating relative worth over time.
+Home | About Us | Contact Us | Support Our Work
+Copyright © MeasuringWorth. All rights reserved.
+This work may be used for non-profit educational purposes if proper credit is given. For other permission, please Contact Us .
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://discovery.nationalarchives.gov.uk/details/rd/b473fe59-9c35-4351-b393-73c0d376358b
+https://www.cadw.wales.gov.uk/default.asp?id=21&NewsId=345.
+https://gallica.bnf.fr/ark:/12148/bpt6k79300d/f2.image
+https://resources.hwb.wales.gov.uk/VTC/2015/02/25/the_restoration_of_the_grand_staircase_raglan_castle.pdf
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=2101
+https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=2342
+https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=295
+https://id.oclc.org/worldcat/entity/E39PBJvCQMjYjyt4pB6DdPr8YP
+https://kulturenvanteri.com/yer/?p=369027
+https://web.archive.org/web/20220124005801/http://resources.hwb.wales.gov.uk/VTC/2015/02/25/the_restoration_of_the_grand_staircase_raglan_castle.pdf
+https://streetmap.co.uk/grid/341300_208300_115

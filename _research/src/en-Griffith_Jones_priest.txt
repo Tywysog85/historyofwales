@@ -1,0 +1,107 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/24214 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://orca.cf.ac.uk/137515/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F24214 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/4f715972-ce5b-4f03-9fce-ac1ca988d5ba FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.bbc.co.uk/webarchive/https:%2F%2Fwww.bbc.co.uk%2Fblogs%2Fwales%2Fentries%2F687b3cfb-779d-3885-9610-652c384b6f06 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.bbc.co.uk/blogs/waleshistory/2010/07/griffith_jones_circulating_schools.html
+TITLE: BBC - Wales History: Griffith Jones and the Circulating Schools
+BBC - Wales History: Griffith Jones and the Circulating Schools
+British Broadcasting Corporation Home
+Accessibility links
+Skip to content
+Skip to local navigation
+Skip to bbc.co.uk navigation
+Skip to bbc.co.uk search
+Accessibility Help
+This page has been archived and is no longer updated.
+Find out more about page archiving.
+Wales History
+History home
+Themes
+Local history
+Archive
+Blog
+History for kids
+Wales History
+Blog
+« Previous |
+Main
+| Next »
+Griffith Jones and the Circulating Schools
+Comments
+Share this page
+Post categories:
+Education , History , Religion
+Phil Carradice | 08:41 UK time, Monday, 19 July 2010
+Most people who drive west from Carmarthen on the road to Pembroke pass through the village of Llanddowror , blithely unaware that this quiet backwater spot was, in the early 18th century, the centre of an educational movement that was taking Wales - perhaps even the world - by storm. For this was the base of Griffith Jones and his famous Circulating Schools .
+In an age when there was no compulsory education, when the vast majority of working class people could neither read nor write, Griffith Jones created a system of schooling that by the time of his death in 1761 had taught almost 200,000 people to read.
+Jones, arguably more than anyone else, helped to make Wales into a literate and literary nation.
+Griffith Jones was born in Carmarthenshire in 1683. He was educated at Carmarthen Grammar School and was ordained into the Church of England in 1708. After early curacies in places like Penbryn (Cardiganshire) and Penrieth (Pembrokeshire), he became curate and master of the the Society for the Promotion of Christian Knowledge School in Laugharne.
+At one stage he did consider going to India to carry out missionary work for the SPCK, but decided against it and in 1716 became rector at Llanddowror, a post he held for the rest of his life.
+As an active member of the SPCK Jones was concerned about the illiteracy of his parishioners and when he began his Circulating Schools in about 1731 he was clear that one of his main aims was salvation. He wanted people to read but only so that they could read the Bible and the catechism of the Church of England.
+What Griffith Jones created was a series of schools that would rotate or circulate around the rural parishes of Wales, mainly in the winter months when farm work was relatively slack. The schools would stay in one place for approximately three months and then move on to another location. Dozens of men, women and children flocked to the schools where they used the Bible both as a means of instruction and as a training manual or reading book.
+The Bible was used as a means of instruction and as a training manual or reading book
+By 1737, just six years after they began, there were 37 such schools in existence with over 2500 pupils or scholars attending the classes. For those who had to work during the day, evening classes were set up and Jones himself, from his base in Llanddowror, was instrumental in training the teachers. He had powerful support from wealthy land owners like Madam Bevan , the woman who continued to run and oversee the schools after his death in April 1761.
+The system attracted the interest of reformers and educationalists from all over Britain - and from further afield as well. In 1764 Catherine II of Russia commissioned a report on the activities of the schools, with a view to creating a similar system in her own country.
+Griffith Jones was not without critics, however. Many people disagreed with teaching ordinary working men and women to read, particularly reactionary clergymen who felt that their position at the centre of the community was being undermined. Jones was a powerful preacher, someone who would hold the attention of mass gatherings, whether they were in the church or in the open air.
+He was called to account on several occasions by his Bishop for ignoring church rules and customs and, particularly, for things like preaching on the weekday! It did not stop Griffith Jones who was determined to proceed with what he felt to be his mission in life.
+Although not a reformer himself he can be seen to be something of a forerunner to the Methodist revival that was soon to hit Wales and all of the United Kingdom. By creating a literate and educated populace, men and women with a deep and focussed interest in the gospels and all scriptures, he had certainly paved the way for ministers like John Wesley.
+More significantly, Griffith Jones and his Circulating Schools had created a people for whom education was crucially important, not just as a way to better oneself but as an aim and an end in itself. That is a stance that has never left the Welsh people.
+Feel free to comment! If you want to have your say, on this or any other BBC blog, you will need to sign in to your BBC iD account. If you don't have a BBC iD account, you can register here - it'll allow you to contribute to a range of BBC sites and services using a single login.
+Need some assista
+
+=== SOURCE: https://www.tentmaker.org.uk/media/upload/file/3136.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://archive.churchsociety.org/churchman/documents/Cman_072_1_Bromham.pdf FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://data.bibliotheken.nl/id/thes/p339739711
+TITLE: Jones, Griffith (1683-1761) - KB-data - KB - KB, nationale bibliotheek
+(opened as https://data.bibliotheken.nl/KB/Production/browser?resource=http%3A%2F%2Fdata.bibliotheken.nl%2Fid%2Fthes%2Fp339739711)
+Jones, Griffith (1683-1761)
+Jones, Griffith (1683-1761)
+Person
+http://data.bibliotheken.nl/id/thes/p339739711
+Incoming statements Outgoing statements
+[ ...f8a ]
+mainEntity
+Jones, Griffith (1683-1761)
+Person
+http://data.bibliotheken.nl/id/thes/p339739711
+birthDate
+1683
+deathDate
+1761
+description
+1004: automatisch ingevoerd
+familyName
+Jones
+givenName
+Griffith
+mainEntityOfPage
+[ ...f8a ]
+name
+Griffith Jones
+sameAs
+1431104
+Q3404013
+0000000063565923
+type
+Person
+label
+Jones, Griffith (1683-1761)
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://trove.nla.gov.au/people/882900
+https://snaccooperative.org/ark:/99166/w6z18h03
+https://id.oclc.org/worldcat/entity/E39PBJjCJTkxRd3rPhYmbqTyh3
+https://web.archive.org/web/20170908101652/http://archive.churchsociety.org/churchman/documents/Cman_072_1_Bromham.pdf
+https://wikipedialibrary.wmflabs.org/partners/88/
+https://openlibrary.org/works/OL4268824A?mode=all
+https://www.europeana.eu/en/stories/how-one-man-made-wales-one-of-the-most-literate-countries-in-europe-the-extraordinary-story-of-griffith-jones

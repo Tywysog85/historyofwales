@@ -1,0 +1,1 @@
+E = [("The adjudicators had awarded the Chair, all agreed, to the poet who signed himself Fleur-de-lis.", "The adjudicators had been unanimous in awarding the Chair to the poet who signed himself Fleur-de-lis.")]

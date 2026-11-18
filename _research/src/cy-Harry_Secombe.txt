@@ -1,0 +1,125 @@
+=== SOURCE: https://doi.org/10.1093/ref:odnb/75800 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.walesonline.co.uk/news/local-news/woman-who-married-comedy-legend-14313693
+TITLE: Woman who married comedy legend Sir Harry Secombe after meeting him on Mumbles Pier has died | Wales Online
+Woman who married comedy legend Sir Harry Secombe after meeting him on Mumbles Pier has died
+Lady Myra was 'a Swansea girl through and through' her daughter said in tribute
+Add to preferred sources
+News
+Liz Perkins
+10:58, 21 Feb 2018 Updated 11:47, 21 Feb 2018
+View 2 Images
+The late Sir Harry Secombe with his late wife Lady Myra at their home in Surrey
+The widow of Swansea comic legend Sir Harry Secombe has died.
+‌
+‌
+Lady Myra Secombe has passed away following a battle with ill health on Wednesday, February 7, aged 93.
+‌
+Celebrities who died in 2017
+Celebrities who died in 2017
+‌
+She was the former patron of the Sir Harry Secombe Trust but had not been to visit members in Swansea for some time due to illness.
+Sharon Roberts, administrator for the Sir Harry Secombe Trust, said: “We were aware of her death as she used to be our patron until she was too ill to travel down.
+‌
+“Then the children lost contact, although I did have a recent conversation with David Secombe.
+“We did a show last week and Keith Milward came to see it, he said Lady Myra had passed away and contacted Katy Secombe (Lady Myra’s daughter) to pass on condolences.
+‌
+“Her death was also mentioned on Visit Swansea .”
+READ MORE : Rhod Gilbert is making a stand-up comeback after six years - with a series of tiny pub gigs
+View 2 Images
+Lady Myra Secombe at the Sir Harry Secombe Service of Thanksgiving at Westminster Abbey in London. Harry's late widow is pictured with daughter Katy (left) and Jenny (right) ©Mirrorpix
+‌
+The Sir Harry Secombe Trust's 15th Anniversary
+Mrs Roberts said the group continued to be proud of the link to the late St Thomas-born comic, who starred on The Goon Show along with Secombe and Friends and Highway, and died in April 2001.
+‌
+Lady Myra’s daughter Jenny Secombe, in the Facebook group ‘So You Think You Know Swansea?’ paid tribute to her and wrote: "RIP my lovely Mum, Myra, Lady Secombe, a Swansea girl through and through. 25/5/1924 - 7/2/2018."
+“Her funeral will be held on Wednesday, February 21, at 11.30am at the Church of St Mary The Virgin, Westerham, Kent.
+‌
+“She was the daughter of James and Florrie Atherton, lived in Courtney Street and Parkmill, met Harry Secombe at a dance at the Mumbles Pier and married him in 1948 at St Barnabus Church, Swansea .
+“They were married until he died on April 11, 2001.”
+Article continues below
+READ MORE : Spooky TV drama Requiem has just premiered and these are the Welsh places you may have recognised
+GET MORE FROM US
+Choose Wales Online as a 'Preferred Source' on Google News for quick access to the news you value.
+‌
+Facebook
+Swansea
+
+=== SOURCE: https://ask.bibsys.no/ask/action/result?cmd=&kilde=biblio&cql=bs.autid+%3D+2125236&feltselect=bs.autid FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://nla.gov.au/anbd.aut-an36169056
+TITLE: Making sure you're not a bot!
+(opened as https://trove.nla.gov.au/search/category/people?keyword=entityId%3A%22anbd.aut-an36169056%22)
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+You are seeing this because the administrator of this website has set up Anubis to protect the server against the scourge of AI companies aggressively scraping websites. This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.
+Anubis is a compromise. Anubis uses a Proof-of-Work scheme in the vein of Hashcash, a proposed proof-of-work scheme for reducing email spam. The idea is that at individual scales the additional load is ignorable, but at mass scraper levels it adds up and makes scraping much more expensive.
+Ultimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== SOURCE: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=pna2009482685&CON_LNG=ENG
+TITLE: AUT - Full View of Record
+AUT - Full View of Record
+Databases of the National Library CR
+Base: AUT
+Logout
+|
+Login
+|
+Databases
+|
+Partial bases
+|
+Preferences
+|
+Feedback
+|
+Help
+Search / Browse
+|
+Results list
+|
+Previous searches
+|
+My e-Shelf
+|
+History
+|
+Add to Basket
+|
+Save / Mail
+AUT - Full View of Record
+Choose format:
+Standard
+--
+MARC
+--
+Name tags
+Record 1 out of 1
+Control no.
+pna2009482685
+Heading
+Secombe, Harry, 1921-2001
+Biogr./Hist. data
+Velšský komik.
+Source
+The goon show (MC)
+BLPC - autoritní forma
+www(Wikipedia, the free encyclopedia) - biografické údaje
+More info
+Wikipedie (Harry Secombe)
+Wikidata
+ISNI
+Permalink
+http://aleph.nkp.cz/F/?func=direct&doc_number=000482685&local_base=AUT
+System no.
+000482685
+More info:
+© 2015 Ex Libris
+The National Library of the Czech Republic makes its databases available as open data under the CC0 license
+
+=== SOURCE: https://catalogo.bne.es/uhtbin/authoritybrowse.cgi?action=display&authority_id=XX1605050 FAILED HTTP Error 404: 
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/

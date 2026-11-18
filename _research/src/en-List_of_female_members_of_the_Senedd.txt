@@ -1,0 +1,3 @@
+=== SOURCE: https://blogs.cardiff.ac.uk/thinking-wales/2016/10/12/gender-and-representation-in-national-assembly-for-wales-elections/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20170405220332/http://blogs.cardiff.ac.uk/thinking-wales/2016/10/12/gender-and-representation-in-national-assembly-for-wales-elections/ FAILED skipped: web.archive.org keeps failing

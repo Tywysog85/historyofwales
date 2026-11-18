@@ -1,0 +1,323 @@
+=== SOURCE: https://www.british-history.ac.uk/topographical-dict/wales/pp25-52
+TITLE: Amlwch - Atpar | British History Online
+Amlwch - Atpar
+A Topographical Dictionary of Wales .
+Originally published by S Lewis, London, 1849.
+This free content was digitised by double rekeying . All rights reserved.
+Citation:
+BHO
+Chicago
+MLA
+Samuel Lewis, 'Amlwch - Atpar', in A Topographical Dictionary of Wales (London, 1849), British History Online https://www.british-history.ac.uk/topographical-dict/wales/pp25-52 [accessed 17 November 2026].
+Samuel Lewis, 'Amlwch - Atpar', in A Topographical Dictionary of Wales (London, 1849), British History Online , accessed November 17, 2026,
+https://www.british-history.ac.uk/topographical-dict/wales/pp25-52.
+Samuel Lewis. "Amlwch - Atpar". A Topographical Dictionary of Wales . (London, 1849), British History Online . Web. 17 November 2026. https://www.british-history.ac.uk/topographical-dict/wales/pp25-52.
+Keyword Highlight
+Search
+Amlwch
+AMLWCH, a parliamentary borough, a seaport, and parish, in the hundred of Twrcelyn, union
+and county of Anglesey, North Wales, 20 miles
+(N. W.) from Beaumaris, and 266 (N. W. by W.) from
+London; containing 6217 inhabitants. This place,
+formerly an inconsiderable hamlet, inhabited only by
+fishermen, has, from the variety and abundance of
+the mineral treasures contained in the mountainous
+district of the parish, become a populous and flourishing town. It derived its name from its situation
+on a sandy beach, and its importance from the discovery of the copper-mines in its vicinity, aided by a
+small cove between the rocks on the coast, which
+afforded a facility of shipping the produce, and has
+been subsequently improved into a safe and commodious harbour, secured by a breakwater. The
+high table-land of Trysclwyn, otherwise called Parys
+mountain, rises at a short distance from the town
+into enormous rugged masses of coarse aluminous
+shale and whitish quartz, naturally assuming a very
+rude and striking appearance; while the rugged
+grandeur of its exterior is further heightened by the
+mining operations to which it has been subjected.
+This mountain is stated to have derived its latter
+name from Robert Paris or Parys, the younger, who
+is named as one of the commissioners on an inquisition, in the reign of Henry IV., to fine the Anglesey insurgents in the cause of Owain Glyndwr.
+From the discovery of certain works formed by the
+ancient process of mining, previously to the invention of gunpowder, it is evident that copper-ore has
+been worked here at a very early period; and as the
+ancient Britons were known to import all their brass
+utensils, it is equally probable that that period was
+during the occupation of their country by the Romans.
+Traces of the ancient mode of operations, by heating
+the rock to an intense degree, and pouring water on
+the surface, in order to make it split, are discernible
+in several places; and at Llanvaethlu, a few miles
+from this place, a cake of copper was found, weighing fifty pounds, and bearing a mark resembling the
+Roman letter L; from which circumstance it is more
+than probable that that people had smelting-works in
+the neighbourhood.
+But the existence of the immense treasures which
+from that time had lain concealed or neglected was
+not thought of till the year 1762, when Mr. Alexander Frazier, a native of Scotland, visiting Anglesey
+in search of mines, and being struck with the promising appearance of the Parys mountain, induced
+Sir Nicholas Bayley, the proprietor, to make some
+experiments, and on sinking shafts in the mountain,
+copper-ore was discovered. Before a sufficient quantity of it, however, could be obtained to defray the
+expenses of the work, the mine was inundated with
+water, and the operations were consequently suspended. About two years after, Messrs. Roe and
+Co., of Macclesfield, applying to Sir Nicholas Bayley
+for a lease of the mine of Penrhyn dû, in the county
+of Carnarvon, obtained it only upon condition of their
+taking also a lease of part of the Parys mountain,
+called Mona mine, and carrying on a level for the
+purpose of continuing the works which had been
+previously abandoned. With this condition they reluctantly complied, and upon making a fair trial, ore
+was discovered; but the expense of procuring it far
+exceeding the profits, the adventurers, after carrying
+on their works at a great loss for some time, determined to discontinue operations. Their agent, however, previously to abandoning an enterprise upon
+which so much labour had been bestowed, and so
+much money expended, resolved upon making another and final effort. For this purpose he divided
+his men into several small companies, and having
+observed, near that part of the mountain which is
+called the Golden Venture, a spring of water which,
+from its appearance, he conceived must issue from a
+mineral bed, he ordered his men to sink shafts in
+several places, within 700 or 800 yards of the spot,
+and in less than two days they discovered, at the
+depth only of seven feet from the surface, that vast
+body of mineral ore which has been subsequently
+worked with so much advantage to the
+
+=== SOURCE: https://archiveshub.jisc.ac.uk/search/archives/bc5989a7-28e8-354f-8fd7-1d36b8f0248a FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.2113%2F96.5.1279
+TITLE: Volcanic Sequence and Alteration at the Parys Mountain Volcanic-Hosted Massive Sulfide Deposit, Wales, United Kingdom: Applications of Immobile Element Lithogeochemistry
+(opened as https://chooser.crossref.org/?doi=10.2113%2Fgsecongeo.96.5.1279)
+Volcanic Sequence and Alteration at the Parys Mountain Volcanic-Hosted Massive Sulfide Deposit, Wales, United Kingdom: Applications of Immobile Element Lithogeochemistry
+Volcanic Sequence and Alteration at the Parys Mountain Volcanic-Hosted Massive Sulfide Deposit, Wales, United Kingdom: Applications of Immobile Element Lithogeochemistry
+Publication
+Economic Geology
+Record type
+Journal article
+Published
+1 August 2001
+Authors
+T. J. Barrett | W. H. MacLean | S. C. Tennant
+DOI
+https://doi.org/10.2113/gsecongeo.96.5.1279
+The publisher of this work supports multiple
+resolution . The work is available from the following locations:
+geoscienceworld.org
+geoscienceworld.org
+debug
+{'doi': '10.2113/gsecongeo.96.5.1279', 'member_id': '3361', 'member': 'Society of Economic Geologists, Inc.', 'container-title': 'Economic Geology', 'primary-resource': 'https://pubs.geoscienceworld.org/economicgeology/article/96/5/1279-1305/22160', 'tld': 'geoscienceworld.org', 'clearbit-logo': '/static/no_logo.svg', 'coaccess': [], 'multiple-resolution': [{'url': 'http://econgeol.geoscienceworld.org/cgi/doi/10.2113/gsecongeo.96.5.1279', 'tld': 'geoscienceworld.org', 'clearbit-logo': '/static/no_logo.svg'}], 'type': 'JOURNAL ARTICLE', 'published_date': '1 August 2001', 'publication': 'Economic Geology', 'title': 'Volcanic Sequence and Alteration at the Parys Mountain Volcanic-Hosted Massive Sulfide Deposit, Wales, United Kingdom: Applications of Immobile Element Lithogeochemistry', 'name': None, 'id': None, 'location': None, 'display_doi': 'https://doi.org/10.2113/gsecongeo.96.5.1279', 'grant_info': None, 'grant_info_funders': None, 'grant_info_funder_ids': '', 'grant_info_type': None, 'multiple_lead_investigators': [], 'multiple_co_lead_investigators': [], 'multiple_investigators': [], 'finances': [], 'project_description': None, 'award_amount': None, 'award_start': None, 'funding_scheme': None, 'internal_award_number': None, 'editors': None, 'authors': 'T. J. Barrett | W. H. MacLean | S. C. Tennant', 'chairs': None, 'supplementary_ids': None}
+https://doi.org/10.2113/gsecongeo.96.5.1279
+JSON
+XML
+
+=== SOURCE: https://doi.org/10.1017%2Fppr.2021.4
+TITLE: Copper Mining in the Bronze Age at Mynydd Parys, Anglesey, Wales | Proceedings of the Prehistoric Society | Cambridge Core
+(opened as https://www.cambridge.org/core/journals/proceedings-of-the-prehistoric-society/article/abs/copper-mining-in-the-bronze-age-at-mynydd-parys-anglesey-wales/0D5D16EE3A7153666945AEBAD5E6C672)
+Copper Mining in the Bronze Age at Mynydd Parys, Anglesey, Wales | Proceedings of the Prehistoric Society | Cambridge Core
+Search
+Institution Login
+Search
+Hostname: page-component-7b7567c8c-fvjsw Total loading time: 0 Render date: 2026-11-17T19:35:07.517Z Has data issue: false hasContentIssue false
+Home
+> Journals
+> Proceedings of the Prehistoric Society
+> Volume 87
+> Copper Mining in the Bronze Age at Mynydd Parys, Anglesey,...
+English
+Français
+Proceedings of the Prehistoric Society
+Article contents
+Abstract
+References
+Copper Mining in the Bronze Age at Mynydd Parys, Anglesey, Wales
+Published online by Cambridge University Press: 24 May 2021
+David A. Jenkins ,
+Simon Timberlake ,
+Andrew Davidson ,
+Kalla Mal ,
+Peter Marshall ,
+Tim Mighall ,
+Charlotte O’Brien and
+David N. Smith
+Show author details
+David A. Jenkins Affiliation: Llys Geraint, Bethesda, Gwynedd LL57 4AX
+Simon Timberlake Affiliation: Ashtree Cottage, 19, The High Street, Fen Ditton, Cambridgeshire CB5 8ST
+Andrew Davidson Affiliation: Gwynedd Archaeological Trust, Craig Beuno, Garth Road, Bangor, Gwynedd LL57 2RT. Email: andrew.davidson@heneb.co.uk
+Kalla Mal Affiliation: Department of Classics, Ancient History & Archaeology, University of Birmingham, Edgbaston, Birmingham B15 2TT
+Peter Marshall Affiliation: Department of Classics, Ancient History & Archaeology, University of Birmingham, Edgbaston, Birmingham B15 2TT
+Tim Mighall Affiliation: Department of Geography & Environment, School of Geosciences, University of Aberdeen, Elphinstone Road, Aberdeen AB24 3UF
+Charlotte O’Brien Affiliation: Archaeological Services, Department of Archaeology, Durham University, South Road, Durham DH1 3LE
+David N. Smith Affiliation: Department of Classics, Ancient History & Archaeology, University of Birmingham, Edgbaston, Birmingham B15 2TT
+Article
+Supplementary materials
+Metrics
+Article contents Abstract
+References
+Get access Share
+Cite Rights & Permissions [Opens in a new window]
+Abstract
+The Bronze Age in Britain is now a term often used to include both the first use of copper c . 2400 bc and also tin-bronze from c . 2100 bc , all of which required the extensive use of copper. Prehistoric mining for this metal has been identified in surface and underground workings in Parys Mine, Mynydd Parys, Anglesey, although almost all of the surface workings are now obscured by the extensive deep spoil from more recent mining in the industrial period. These copper-bearing ores are in bedded lodes, together with some intruded vein deposits. The Bronze Age workings have been exposed underground where they have been intersected by the early 19th century industrial workings on and above the 16 fathom and 20 fathom levels in the Parys Mine. Spoil exposures contain stone hammers (‘mauls’), wood fragments, and charcoal; samples of the latter have been radiocarbon dated with chronological modelling suggesting activity took place in the first half of the 2nd millennium cal bc . Although relatively limited in extent, these important prehistoric mining sites are among the earliest found in the UK. They have survived due to their protection from surface erosion and limited accessibility.
+Résumé
+RÉSUMÉ Extraction du cuivre à l‘âge du Bronze à Myndd Parys, Anglesey, Pays de galles , de David. A. Jenkins
+L’âge du Bronze en Grande Bretagne est un terme fréqemment utilisé pour inclure à la fois le premier usage du cuivre env. 2400 av J.-C. et ausi le bronze d’étain env. 2100 av. J.-C., qui necessitaient tous l’usage extensif du cuivre. L’extraction de ce métal à la préhistoire a été identifiée en surface et sous terre dans des ouvrages dans la mine de de Parys, Myndd Parys, Anglesey, bien que les travaux en surface sont maintenant obscurcis par des débris étendus et épais d’extraction plus récente à la période indusdtrielle. Ces minerais porteurs de cuivre sont enfouis dans dans des couches avec des dépôts de veines introduits. Les ouvrages de l’âge du Bronze ont été exposés sous terre là où ils ont croisé les ouvrages industriels du début du 19ième siècle au niveau de la 16ième et de la 20ième brasse dans la mine de Parys. Les rejets exposés contiennent des marteaux de pierre (massues), des fragments de bois et des charbons de bois; des échantillons de ces derniers ont étés datés au C 14 avec un modèle chronologique suggérant que l’activité avait pris place dans la première moitié du deuxième millénaire av J.C. Bien que relativement limités en étendue ces importants sites miniers préhistoriques sont parmi les plus anciens trouvés au Royaume Uni. Ils ont survécu grâce à de leur protrection de l’érosion en surface et leur accès restreint.
+Zusammenfassung
+ZUSAMMENFASSUNG Kupferbergbau in der Bronzezeit in Mynydd Parys, Anglesey, Wales , von David A. Jenkins
+Die Bronzezeit in Großbritannien ist heute ein Begriff, der oft verwendet wird, um sowohl die erste Verwendung von Kupfer um 2400 v. Chr. Als auch die Zinnbronze ab ca. 2100 v. Chr. Einzuschließen, die jeweils die umfangreiche Verwendung v
+
+=== SOURCE: https://web.archive.org/web/20050410190306/http://www.bbc.co.uk/wales/historyhunters/locations/pages/1_3_parys_mountain.shtml
+TITLE: BBC Wales - History Hunters - Parys Mountain Copper Mine
+BBC Wales - History Hunters - Parys Mountain Copper Mine
+12 captures
+19 Apr 2003 - 16 Dec 2018
+Mar
+APR
+May
+10
+2004
+2005
+2006
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20050410190306/http://www.bbc.co.uk:80/wales/historyhunters/locations/pages/1_3_parys_mountain.shtml
+SUNDAY
+10th April 2005
+Text only
+BBC Homepage
+Wales Home
+› History
+History Hunters
+About the show
+Locations:
+South East
+South West
+Mid Wales
+North East
+North West
+About the BBC
+Contact Us
+Help
+Like this page?
+Send it to a friend!
+Parys Mountain - Copper Mines
+In the 18th century, copper from the Parys Mountain mine on Anglesey was travelling the world.
+The copper mined from the two mines in Parys Mountain dominated the world's markets in the 1780's. It was used, among other things to sheath the admiralties ships of war, in order to prevent the growth of seaweed and barnacles.
+Due to the needs of the mines and miners a great number of other industries also grew up in the Amlwch area to support the mine trade, including ship builders, breweries, candle makers, and a host of chemical works, which used by-products of the mining process.
+Unfortunately, there no public access into mines, but there is a footpath around the top of Parys Mountain, details of which are provided on a leaflet, which is available at the public car park on the mountain.
+There is an exhibition of artefacts recovered from the mine at The Sail Loft in Amlwch port.
+Grid Reference: SH439905
+Contact details:
+Anglesey Mining plc
+Parys Mountain,
+Amlwch.
+Anglesey,
+LL68 9RE, UK.
+Parys Underground Group: www.parysmountain.co.uk
+Find out more about local history in NW Wales at our local Where I Live site
+(The BBC is not responsible for the content of external web sites.)
+Map � Crown copyright. All rights reserved BBC AL100019855 2002
+Bodnant Garden - Plant Hunter
+Holyhead - Captain Skinner
+Llanddwyn Island - Dwynwen
+Llandudno - Gogarth Abbey
+Llanystumdwy - David Lloyd George
+Moelfre - The Royal Charter
+Parys Mountain - Copper Mines
+Penyberth - Saunders Lewis
+Porthmadog - The Cob
+Portmeirion - Fantasy Village By The Sea
+Wales
+South East
+South West
+Mid Wales
+North East
+North West
+John Davies' History Of Wales
+Story Of Welsh
+Terms of Use | Privacy & Cookies Policy
+
+=== SOURCE: https://web.archive.org/web/20060525183420/http://www.bbc.co.uk/wales/northwest/sites/history/pages/parysmountain.shtml
+TITLE: BBC - North West Wales History - Amlwch Port and Parys Mountain
+BBC - North West Wales History - Amlwch Port and Parys Mountain
+15 captures
+06 Dec 2003 - 13 Dec 2022
+Apr
+MAY
+Jun
+25
+2005
+2006
+2007
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20060525183420/http://www.bbc.co.uk:80/wales/northwest/sites/history/pages/parysmountain.shtml
+25 May 2006
+Accessibility help
+Text only
+BBC Homepage
+Wales Home
+»
+North West Wales
+About this site
+Bangor
+Entertainment
+History
+In Pictures
+Lleol i Mi
+News
+Outdoors
+Society and Culture
+Sport
+Towns
+Traffic & Travel
+Useful Links
+Weather
+Your Say
+Contact Us
+Like this page?
+Send it to a friend!
+Anglesey heritage
+Parys Mountain and Amlwch Port were featured on the first series of BBC Two's Restoration because of their importance to Britain's industrial heritage.
+Never mind New York or Cardiff, the world's most important exporter of metal and base for great ship-building in the 1800s was Amlwch Port.
+Before the great mining of Parys Mountain, Amlwch was a quiet hamlet on the North East of Anglesey. Lewis, one of the illustrious Morris brothers of Anglesey and a then customs official in Holyhead, was commissioned in 1748 to record havens of refuge for ships sailing along the coast of Wales. In his report, he described Amlwch Port as being little more than a cove between two steep rocks, in which a vessel could barely turn, and which in his view, was totally undeserving of even a map.
+The emergence of Amlwch as an important player on the international industrial stage grew from the discovery of vast reserves of copper on Parys Mountain. This discovery was made by local miner, Rowland Puw, who was given a bottle of whisky and a lifetime's free rent on a local cottage for his work. Others, however, profited far more handsomely from the mining and export of the metal which was in great demand as Europe began its industrial revolution.
+The Amlwch mines, under the direction of Anglesey lawyer and entrepreneur Thomas Williams, better known to the miners as Twm Chwarau Teg (Fair Play Tom), became the world's most important producers of copper. Not only was it in huge demand by the emerging industries of the early years of the Industrial Revolution, the mining companies also produced sheathing for Nelson's 'Men of War' as well as minting their own coinage.
+Such were the numbers of ships using Amlwch as a port at that time that delays were inevitable, and an Act of Parliament was passed in 1793 which allowed for the port's deepening, widening and regulation. Business that had previously been conducted on the western side was transferred to a raw broad quay, quarried out of the rock on the eastern side, where some of the buildings still stand.
+Following the exhaustion of the mines, the port became a well known centre for ship-building. The yard belonging to William Cox-Paynter, but more especially the one belonging to Captain William Thomas, a local man who ran away to sea when he was 12 years of age, turned out vessels renowned for their superior workmanship, speed and beauty. Vestiges of these yards remain, in the form of a sail loft, workshop chimneys, and a dry dock quarried out of the living rock. Other buildings such as the watch house with its little lighthouse, several copper bins, as well as a lime kiln, are much as they were in the 1800s.
+However, a number of warehouses, a water powered sawmill and a pub are now little more than ruins.
+Parys Mountain is one of only three sites in Wales which have evidence of copper mining during the Bronze and Roman Ages. However, its history dates back much further, to the Ordovician times. About 450 million years ago, the foundations for the mountain were laid down as mud on the ocean floor and mixed in with metal ores created by volcanic activity.
+Current scientific thinking is that during the Caledonian Orogeny, a mountain building episode about 400 million years ago, the rocks were folded and the minerals within them were re-dissolved and re-precipitated, resulting in the ore deposits becoming increasingly concentrated. As these have weathered and broken down they have turned the mountain striking shades of red and brown.
+The acidic spoil has attracted unusual plants and lichens. Bats have made the mine workings their home, and jackdaws and choughs can also be seen flying over the opencasts. It is easy to see why the site has been used as a set for various sci-fi movies, including Dr Who.
+Location: Parys Mountain is south of Amlwch in north east Anglesey.
+Grid Reference: SH437909
+Cost: Small donation for a guide leaflet (available from the car park) which will lead you on a marked trail around the mountain.
+your comments
+kirsty from amlwch
+hey i live in cyd and i am right near the port and i think it is a wonderful place although at time it can be very busy; it still is a lovely place, i take my dogs for walks down there and they love it.
+George Owen Overstrand Norfolk
+My Great Great Grandfather, John Owen, had a shop in Methusalem Street, Amlwch. He was a Clock
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://pure-oai.bham.ac.uk/ws/portalfiles/portal/145965301/Jenkins_etal_PPS_Copper_mining_In_AAM_1.pdf
+https://www.parysmountain.co.uk/
+https://www.channel4.com/history/microsites/E/extremearchaeology/prog_parys.html
+https://www.imwa.info/docs/imwa_2004/IMWA2004_03_Johnston.pdf
+https://www.copperkingdom.co.uk/
+https://web.archive.org/web/20041016113744/http://www.caersiddi.com/galeri/mynyddparys
+https://web.archive.org/web/20090312051420/http://www.channel4.com/history/microsites/E/extremearchaeology/prog_parys.html
+https://pubs.geoscienceworld.org/segweb/economicgeology/article-abstract/96/5/1279/22160/volcanic-sequence-and-alteration-at-the-parys
+https://www.erih.net/i-want-to-go-there/site/show/Sites/mynydd-parys-and-porth-amlwch/
+https://www.anglesey-today.com/copper-mountain.html
+https://www.proactiveinvestors.co.uk/companies/news/961999/anglesey-mining-new-ceo-jo-battershill-presents-vision-for-parys-mountain-project-in-wales-961999.html
+https://web.archive.org/web/20130816020025/http://y2u.co.uk/&002_Images/Parys_Mountain_01.htm
+https://parysmountain.co.uk/dewatering/
+https://api.semanticscholar.org/CorpusID:236379310
+https://hdl.handle.net/2164%2F16660
+https://id.oclc.org/worldcat/entity/E39PBJbWxdH9MqpJ8HJMTpXcfq
+https://www.nli.org.il/en/authorities/987007549581005171
+https://pleiades.stoa.org/places/82297
+https://web.archive.org/web/20110218041936/http://www.angleseymining.co.uk/projects/parys.html
+https://parysmountain.co.uk/history/

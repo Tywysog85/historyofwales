@@ -1,0 +1,335 @@
+=== SOURCE: https://coflein.gov.uk/en/site/95420
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/95420)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Cymer Abbey;Cymmer Abbey
+Details
+Images
+Related Sites
+Related Archives
+Title Cymer Abbey;Cymmer Abbey
+NPRN 95420
+Map Reference SH71NW
+Grid Reference SH7213819541
+Unitary (Local) Authority Gwynedd
+Old County Merioneth
+Type Of Site ABBEY
+Period Medieval
+Loading Map
+Description Cymer Abbey was founded in 1198/9 and dedicated to the Virgin Mary, under the patronage of Maredudd ap Cynan, Lord of Merioneth and grandson of Owain Gwyned.
+While Cistercian Orders were by their very nature secluded and austere, Cymer was notably poor, in part due to the Welsh Wars of Edward I (1276-77 and 1282-3), and thus the considerable remains of the church and tower are conspicuously plain. The original design for the church was never completed; it does not conform to the standard cross-shaped plan, lacking northern and southern transepts, and the choir and presbytery, originally intended to lie to the east of the building, were incorporated into the nave. Plans for a central tower were abandoned in the fourteenth century, replaced by the unusual western tower. The abbey features buff sandstone dressings and some red sandstone carvings, but is primarily of crude local rubble and boulder construction.
+To the south of the church, only foundations remain of the cloister and claustral buildings. The abbots' lodgings (NPRN 3048) and abbey farmhouse (NPRN 28142), both extensively restored, remain to the west of the site in what had been the outer court. After the dissolution the immediate lands of Cymer were integrated into the parish of St Illtyd's Church, Llanelltyd (NPRN 43876).
+Source: Robinson, David M. 1995. Cymer Abbey: Cadw Guide (Second Edition)
+K Steele, RCAHMW, 7 November 2008
+Resources Download Type Source Description pdf CPAT - Clwyd-Powys Archaeological Trust Reports Clwyd-Powys Archaeological Trust Report No 1340 entitled: 'The Monastic Granges of East Wales: A Scheduling Enhancement Project' prepared by R. J. Silvester and R. Hankinson 2015. pdf GAT - Gwynedd Archaeological Trust Reports Gwynedd Archaeological Trust Report relating to archaeological Watching Brief, Vanner Caravan Site, Llanelltyd. Project No: G2105. Report No: 836.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4738
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+4738
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+17/06/1966
+Date of Amendment
+Name of Property
+Cymer Abbey
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Llanelltyd
+Town
+Locality
+Cymer Abbey
+Easting
+272134
+Northing
+319517
+Street Side
+N
+Location
+Situated in the lap of the vale near the Afon Mawddach and on the opposite bank of the river to Llanelltyd village; accessed via a lane leading NE off the main road.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Cistercian abbey dedicated to the Virgin Mary; founded in 1198 by Hywel, Lord of Merioneth and great-grandson of Owain Gwynedd; originally settled by a party of monks from the community at Cwmhir. Llywelyn the Great granted the charter in 1209 to the first abbot, Esau, and by this time the choir of the church, at least is likely to have been completed. Both Edward I and Edward II confirmed the charter, and in 1291 the abbey's income is noted as ú20. The claustral buildings do not seem to have been completed and the church itself was provided with a W tower in the mid C14, when the projected central tower was abandoned. At its Dissolution in 1536 the abbey's income was recorded as ú58 13s 4d, (ú58.67p), a comparatively small figure. The last abbot, Lewis Thomas, was appointed suffragan Bishop of Shrewsbury in 1537. The abbey was subsequently leased to one John Powis, a court official, for twenty-one years.
+Exterior
+Of the original complex only the ruins of the church survive, the conventual buildings being recognisable only through foundations. The remaining elements of this are of rubble with buff-coloured and red sandstone dressings and are transitional/ early English towards the E and Decorated Gothic at the W end. The church has a long continuous nave and chancel with a straight E end. Here, three tall lancets pierce the gable with wide inner splays. The taller central one has cable moulding and plain, engaged, cushion-type capitals; moulded lozenge decoration to that at R (corresponding L lost). Plain flanking lancets with similar capitals with moulded necking. Moulded, arched recess to the chancel S wall with, to the R a wide, segmental-arched tombrecess. W of this the sedilia, one arch (to L) of which remains; this is cable moulded and is supported on a compound pier with transitional capital and base. To the R a similar engaged capital and shaft. Beyond this to the W the cloister entrance; heavily-moulded jambs and round-arched head. The cloister-facingside has 2 arches, one inside the other; continuous cable moulding. There is no triforium, though the splayed bases of four clerestorey windows survive to the S wall. On the N side of the chancel, a pointed-arched, moulded and labelled tomb recess. The 3 western-most bays of the nave are arcaded to the N and lead to a ruined N aisle; octagonal piers on plain, chamfered bases with simple moulded capitals. Chamfered, pointed arches with similar inner arches; at the western-most springing a weathered head-corbel. Above the arcade is evidence for 2 further clerestorey windows. The rubble base of a chest tomb survives near the second arch. Lancet base to E end of N aisle and a similar opening to W; other, demolition-related openings and breaks. At the S side of the E wall is a small square aumbrey witha rebate for a door. The ground floor of the C14 W tower survives with 3 arched lights; wide internal splays with segmental heads. In the SW corner, the remains of a newel stair with evidence for a corner buttress here externally.
+Scheduled Ancient Monument ME 001.
+Interior
+Reason for designation
+Sources
+T.P. Ellis, Dolgelley and Llanelltyd: the Storey of two Parishes, 1928, 38-52;,
+A. New, A Guide to the Abbeys of England and Wales,1985, 134-5;,
+RCAHMW Inventory vol. VI, County of Merioneth, 1921, 96.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/en/site/95420/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/95420)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Cymer Abbey;Cymmer Abbey
+Details
+Images
+Related Sites
+Related Archives
+Title Cymer Abbey;Cymmer Abbey
+NPRN 95420
+Map Reference SH71NW
+Grid Reference SH7213819541
+Unitary (Local) Authority Gwynedd
+Old County Merioneth
+Type Of Site ABBEY
+Period Medieval
+Loading Map
+Description Cymer Abbey was founded in 1198/9 and dedicated to the Virgin Mary, under the patronage of Maredudd ap Cynan, Lord of Merioneth and grandson of Owain Gwyned.
+While Cistercian Orders were by their very nature secluded and austere, Cymer was notably poor, in part due to the Welsh Wars of Edward I (1276-77 and 1282-3), and thus the considerable remains of the church and tower are conspicuously plain. The original design for the church was never completed; it does not conform to the standard cross-shaped plan, lacking northern and southern transepts, and the choir and presbytery, originally intended to lie to the east of the building, were incorporated into the nave. Plans for a central tower were abandoned in the fourteenth century, replaced by the unusual western tower. The abbey features buff sandstone dressings and some red sandstone carvings, but is primarily of crude local rubble and boulder construction.
+To the south of the church, only foundations remain of the cloister and claustral buildings. The abbots' lodgings (NPRN 3048) and abbey farmhouse (NPRN 28142), both extensively restored, remain to the west of the site in what had been the outer court. After the dissolution the immediate lands of Cymer were integrated into the parish of St Illtyd's Church, Llanelltyd (NPRN 43876).
+Source: Robinson, David M. 1995. Cymer Abbey: Cadw Guide (Second Edition)
+K Steele, RCAHMW, 7 November 2008
+Resources Download Type Source Description pdf CPAT - Clwyd-Powys Archaeological Trust Reports Clwyd-Powys Archaeological Trust Report No 1340 entitled: 'The Monastic Granges of East Wales: A Scheduling Enhancement Project' prepared by R. J. Silvester and R. Hankinson 2015. pdf GAT - Gwynedd Archaeological Trust Reports Gwynedd Archaeological Trust Report relating to archaeological Watching Brief, Vanner Caravan Site, Llanelltyd. Project No: G2105. Report No: 836.
+
+=== SOURCE: https://cadw.gov.wales/visit/places-to-visit/cymer-abbey
+TITLE: Cymer Abbey | Cadw
+An example of Cistercian influence in medieval Wales
+Cistercian monks were more than religious men. Worldly Cistercians were also pioneering sheep farmers and some of the first rural entrepreneurs. Their network of abbeys included Cymer, idyllically set at the mouth of the Mawddach Estuary.
+Founded in 1198, it was one of their lesser settlements, suffering greatly during the conflicts between Wales and England in the 13th century. Nonetheless, substantial remains survive from this simple abbey church.
+Opening times & prices
+Opening times
+1st April
+- 31st October
+10am–5pm
+1st November
+- 31st March
+10am–4pm
+Last admission 30 minutes before closing
+Closed 24, 25, 26 December and 1 January
+Visitor information
+Facilities
+Car park
+Small car park near entrance to site. No toilets.
+Dogs welcome
+Dogs on short leads welcome to access ground floor levels of the site.
+Walking difficulty
+Terrain: Level 1 – Accessible
+Restrictions
+Drone policy
+Please read our policy information about flying drones at Cadw monuments: read the guidance
+No smoking
+Health & Safety
+Health & Safety
+Care and attention must be paid when visiting this monument. It will be regularly exposed to the natural elements and may be slippery or muddy underfoot.
+Appropriate footwear for the season and type of monument must be considered prior to your visit. Please only attend during the set opening hours, these have been chosen for your safety i.e. appropriate level of lighting.
+Many of our monuments are located at areas of height, attention must also be paid therefore to the surrounding areas, ditches and moats when visiting.
+Guardrails have been installed to prevent access to any areas of the site that we have deemed as dangerous or to prevent falls in specific areas. Please do not climb over or through any fixed installation.
+Any handrail provided should be used to help you safely navigate historic steps, as these may be uneven and may be of different height.
+As with all ancient monuments there is always a risk of stones being dislodged in bad weather, however, we manage this through extensive monitoring.
+Climbing may result in serious injury .
+There are several wild plants and flowers, although these are great pollinators, they may be poisonous to visitors and animals, we strongly advise you not to touch or allow dogs to eat any vegetation.
+There may be shared access or neighbouring farmland that may involve the presence of grazing cattle or farm animals.
+Please watch our health & safety film before visiting Cadw sites.
+Iechyd a Diogelwch / Health and Safety
+Please report any anti-social behaviour such as climbing, setting fires, graffiti etc. to CadwAccidentsReports@gov.wales
+The following signs can be found around the site at key areas of risk, please pay attention where appropriate.
+Falls from height
+Slippery or uneven surfaces
+Deep water
+Falling masonry
+Directions
+Google Map
+Road
+Road:
+Off A470, N of Dolgellau
+Bike
+Bike:
+NCN Route No 82 (950m/1038 yards).
+Postcode LL40 2HE
+what3words: ///fractions.juniors.drum
+Other places nearby
+View all Cadw places on a map
+Castell y Bere
+Architectural ingenuity and natural advantages combine in a must-visit Welsh-built fortress
+7.58 miles from Cymer Abbey
+Open
+Dyffryn Ardudwy Chambered Tomb
+Neighbouring tombs built several generations apart
+8.48 miles from Cymer Abbey
+Open
+Pont Minllyn
+Picturesque hidden bridge over the River Dyfi
+9.26 miles from Cymer Abbey
+Open
+View all Cadw places on a map
+(mobile link)
+Unlimited access to Wales' past
+Join Cadw for as little as £2.00 a month and gain unlimited access to over 100 historical sites.
+Join Cadw today
+Enjoy the many benefits of Cadw membership
+10% off Cadw gift shops
+50% off entry to English Heritage and Historic Scotland sites
+FREE entry to English Heritage and Historic Scotland on renewal
+FREE entry to Manx National Heritage properties
+FREE membership pack including car sticker and full colour map
+
+=== SOURCE: https://cistercians.shef.ac.uk/abbeys/cymer.php FAILED The read operation timed out
+
+=== SOURCE: https://www.monasticwales.org/site/27
+TITLE: Site details: Cymer
+Site details: Cymer
+Home dershane
+Project team
+Project News
+Future plans
+Contact us
+Search the database
+Browse list of sites
+Browse list of orders
+Browse image gallery
+--> Browse bibliography & archives
+Browse people
+Browse articles
+Glossary of terms
+Advanced search
+-->
+Monastic Wales is not responsible for the content of external internet sites
+Display site: --select-- Aberconwy 1
+Abergavenny
+Bangor
+Bardsey
+Basingwerk
+Bassaleg
+Beddgelert
+Brecon
+Brecon
+Caldey
+Cardiff
+Cardiff
+Cardiff
+Cardigan
+Carmarthen
+Carmarthen
+Carmarthen
+Chepstow
+Cwmhir
+Cymer
+Denbigh
+Ewenny
+Goldcliff
+Grace Dieu
+Haverfordwest
+Kidwelly
+Llanbadarn Fawr
+Llandovery
+Llanfaes
+Llangennith
+Llangua
+Llanllugan
+Llanllŷr
+Llantarnam
+Llanthony Prima
+Maenan
+Malpas
+Margam
+Monmouth
+Neath
+Newport
+Pembroke
+Penmon
+Pill
+Puffin Island
+Rhuddlan
+Ruthin
+Slebech
+St Clears
+St Dogmaels
+St Kynemark
+St Tudwal's Island
+Strata Florida
+Strata Marcella
+Talley
+Tintern
+Usk
+Valle Crucis
+Whitland
+Cymer (Abbey)
+also known as: Cymmer; Mynachlog Faner
+Order: Cistercian Cymer ('the meeting of the waters') was founded under the patronage of Gruffudd ap Cynan, prince of N. Wales (d. 1200), and his brother, Maredudd ap Cynan, lord of Meirionydd (d. 1212). show details of standing remains
+Standing remains
+There are standing remains of the rectangular thirteenth-century church with its aisled nave and presbytery in the east. Remnants of a piscina , credence table and sedilia survive in the presbytery as well as the east wall with its three lancet windows; the high altar would have stood below this. An aumbry can be seen in the north aisle. The rather unusual addition of a tower at the west end of the church was made in the fourteenth century. There may have been a bell on the upper level. Little survives of the claustral ranges to the south and a farmhouse to the west of the ruins may have been the abbey's guest house in the later Middle Ages or perhaps even the abbot's lodgings.
+Dedicated to: Virgin Mary Medieval Diocese: Bangor
+Affiliated to: Cwmhir
+Lordship at foundation: Maelienydd
+Access: open to public
+Owned by: Cadw
+Main events in the history of this site
+c.1198 : Foundation - The Cistercian General Chapter received a request from 'Grifini', prince of N. Wales (Gruffyd ap Cynan), to build an abbey of the Order. [5 sources]
+1209 : Royal confirmation - Prince Llywelyn ab Iorwerth (Llywelyn the Great) confirmed all grants and privileges that had been hitherto accorded to the abbey and offered the monks his protection. [3 sources]
+1241 : Destruction - Henry III caused some of the abbey's buildings to be burned. [2 sources]
+1274 : Loan - Llywelyn ap Gruffudd (Llywelyn the Last, d. 1282) made the abbot a loan of Â£12 to enable him to travel to the annual general chapter at CÃ®teaux. [3 sources]
+1275 : Royal troops billeted - Prince Llywelyn ap Gruffydd made his HQ at the abbey. [1 source]
+1279 : Royal troops billeted - Prince Llywelyn ap Gruffydd again made HQ at the abbey. [1 source]
+1283 : Occupation - Edward I occupied the abbey and made this his base for machinations in the region. [1 source]
+1284 : Compensation - Edward I offered the monks Â£80 to defray the costs of damages incurred during the warfare. [2 sources]
+1291 : Wealth - The abbey's net income (spiritualities and temporalities) was assessed at just Â£28 8s 3d in the Taxatio Ecclesiastica . [3 sources]
+1323 : Confirmation - Edward II confirmed Prince Llywelynâ€™s charter of 1209. [2 sources]
+1379 : Poll tax - The abbot was required to pay 10s and each of the four monks, 4d. [1 archive]
+1443 : Custody - Cymer was taken into royal custody. [2 sources]
+1453 : Custody - Cymer was once more taken into royal custody. [2 sources]
+1520 : Contested abbacy - Rival claimants to the abbacy. [2 sources]
+c.1535 : Valuation - On the eve of the Dissolution the abbey had an estimated net income of Â£51 13s 4d, according to the Valor Ecclesiasticus . [3 sources][1 archive]
+c.1537 : Dissolution - The abbey was likely suppressed in March 1537. [2 sources]
+1558 : Post Dissolution - In May 1558 the site was leased to John Powes, royal servant. [1 source]
+1890 : Artefacts recovered - A splendid thirteenth-century silver gilt chalice and paten belonging to the abbey were found hidden under a stone at Cym-y-mynach.
+[1 source]
++ 16 minor events. Show minor events
+People associated with this site
+Edward I , king of England , lord of Ireland, duke of Aquitaine (Compensates)
+Gruffudd ap Cynan (founder)
+Hywel ap Gruffudd (benefactor)
+Llywelyn ab Iorwerth; Llywelyn Fawr , prince of Gwynedd (patron)
+Llywelyn ap Gruffudd , Prince of Wales (benefactor)
+Maredudd ap Cynan ab Owain Gwynedd , lord of Meirionydd (founder)
+Bibliographical sources
+48 Printed sources
+show sources
+Cymmer Abbey, Merioneth , Office of Works, Department of Ancient Monuments & Historic Buildings, Official Guides (1934)
+The Heads of Religious Houses in England and Wales, I, 940-1216 , ed. D. Knowles, C. Brooke and V. London (London, 1972; 2001) p. 131
+The Heads of Religious Houses in
+
+=== SOURCE: https://www.snowdonia360.co.uk/virtualtour.cfm?tourid=1029 FAILED The read operation timed out
+
+=== SOURCE: https://www.geograph.org.uk/search.php?i=3163607 FAILED HTTP Error 403: Forbidden

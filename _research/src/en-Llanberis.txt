@@ -1,0 +1,286 @@
+=== SOURCE: https://datamap.gov.wales/layers/geonode:welsh_language_change_2021
+TITLE: Welsh Language Change in the percentage of people aged three years or older able to speak Welsh by LSOA 2011 to 2021 | DataMapWales
+﻿
+Welsh Language Change in the percentage of people aged three years or older able to speak Welsh by LSOA 2011 to 2021 | DataMapWales
+×
+You are using an outdated browser that is not supported by GeoNode.
+Please use a modern browser like Mozilla Firefox, Google Chrome or Safari.
+Welsh Language Change in the percentage of people aged three years or older able to speak Welsh by LSOA 2011 to 2021
+Office of National Statistics
+Welsh Language - Census 2011 and Census 2021
+Change in the number of people aged three or older reported being able to speak Welsh by LSOA between data extracted from the 2011 Census and the 2021 census.
+Based on LSOAs that remained unchanged or split between 2011 and 2021 only. Changes could not be calculated for LSOAs that were merged between 2011 and 2021. These areas are coloured grey on the map.
+Contains National Statistics data © Crown copyright and database right 2022
+Use this data in another application
+Please refer to the
+licence to understand the conditions of using this data.
+OWS endpoints
+Copy WMS endpoint link
+Copy WFS endpoint link
+Find out how to use OWS (WMS and WFS) endpoints
+Maps using this data (1)
+Welsh Language Statistics
+Welsh language statistics by LSOA from the 2011 and 2021 Census. Contains National Statistics data © Crown copyright and database …
+Groups using this data (0)
+No groups are using this data.
+Attributes (9)
+Attribute name
+Label
+Description
+fid
+lsoacode
+LSOA Code 2021
+lsoaname
+LSOA Name 2021
+spw2011
+Number of Welsh Speakers in 2011
+pspw2011
+Percentage of Welsh Speakers 2011
+spw2021
+Number of Welsh Speakers in 2021
+pspw2021
+Percentage of Welsh Speakers 2021
+pchange
+Change in percentage of Welsh Speakers
+changenote
+Change in number of Welsh Speakers % band
+Display in map viewer
+Or display data on an existing map
+Type:
+Spatial data
+Category:
+Society
+Characteristics of society and cultures. Examples: settlements, anthropology, archaeology, education, traditional beliefs, manners and customs, demographic data, recreational areas and activities, social impact assessments, crime and justice, census information
+Find more data in this category
+Publication date:
+06 December 2022
+Licence:
+Open Government Licence for Public Sector Information (OGL)
+Read more about this licence
+Copyright:
+None
+Keywords:
+Census ,
+Cymraeg ,
+Welsh ,
+Welsh language
+Point of contact:
+data@gov.wales
+Language
+English
+Spatial Representation Type
+Vector data is used to represent geographic data
+Read full metadata
+×
+Download Metadata
+Full metadata
+Text format
+HTML format
+Standard Metadata - XML format
+Atom
+DIF
+Dublin Core
+ebRIM
+FGDC
+ISO
+ISO with XSL
+Attribute Information
+ISO Feature
+Catalogue
+Close
+×
+Message box
+...
+OK
+
+=== SOURCE: https://www.gwynedd.llyw.cymru/en/Council/Key-statistics-and-data/Ward-and-area-profiles.aspx FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://lux.collections.yale.edu/view/place/b5bbf8c3-ca0b-43d4-89cb-d564b5705047 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.walesonline.co.uk/2009/04/11/things-to-do-this-easter-91466-23362714/
+TITLE: Things to do this Easter | Wales Online
+(opened as https://www.walesonline.co.uk/news/wales-news/things-to-do-this-easter-2111186)
+Things to do this Easter
+Techniquest Science Museum, Stuart Street, Cardiff Bay Special Easter exhibition
+Add to preferred sources
+News
+Wales Online
+19:06, 28 Mar 2013 Updated 03:18, 29 Mar 2013
+Techniquest Science Museum, Stuart Street, Cardiff Bay Special Easter exhibition
+‌
+‌
+Adults: £6.90; children: £4.80
+‌
+Open: 9.30 to 5pm during Easter holidays
+Tel: 029 2047 5475 or visit www.techniquest.org
+Big Pit, Blaenavon Explore the working life of a real coal mine, including a tour 300ft underground
+Free entry
+‌
+Open: 9.30am to 5pm daily, tours 10am to 3.30 pm
+Tel: 01495 790 311 or visit www.museumwales.ac.uk/en/bigpit
+‌
+Dolaucothi Gold Mines, Llanwrda, Carmarthenshire Take a guided tour of the Roman gold mines
+Adults: £3; children: £1.70 (small children may not be allowed on some tours, so phone ahead to check). Additional charge for underground tours – Adults: £3.80; children: £1.90
+‌
+Open: 10am to 5pm daily
+Tel: 01558 825 146
+‌
+National Museum of Wales, Cathays Park, Cardiff A special exhibition of the landscape painter Alfred Sisley is showing, alongside the Glaney Discovery Gallery
+Free entry
+‌
+Open: 10am to 5pm, Tuesday to Sunday
+Tel: 029 2039 7951 or visit www.museumwales.ac.uk
+‌
+National Assembly for Wales, Senedd building, Cardiff Bay Tour the Assembly Building
+Admission free: Book in advance
+‌
+Tel: 0845 010 5500 or visit www.assemblywales.org
+The 28th annual Town Mayor’s Fun Run, Carmarthen, on Easter Monday, April 13. Children’s races in the morning with a 5km fun run at noon.
+‌
+Electric Mountain, Llanberis, GwyneddTake a tour of the Dinorwig hydro-electric power station. Tours need to be booked in advance
+Visitor Centre free. Dinorwig Tour: Adults: £7.50; children: £3.75
+‌
+Open: 9.30am to 5.30pm during Easter holidays
+Tel: 01286 870 636 or visit www.electricmountain.co.uk
+‌
+National Waterfront Museum, Maritime Quarter, Swansea Various events including Climate Change – What’s Occurring. Call or check website for more details
+Free entry
+Article continues below
+Open: 10am to 5pm daily
+GET MORE FROM US
+Choose Wales Online as a 'Preferred Source' on Google News for quick access to the news you value.
+‌
+Blaenau Gwent
+Blaenavon
+Cardiff
+Cardiff Bay
+Carmarthen
+Carmarthenshire
+Cathays
+Easter
+Museums
+National Assembly
+National Waterfront Museum
+Swansea
+Torfaen
+
+=== SOURCE: https://www.dailypost.co.uk/news/north-wales-news/2008/02/11/fifth-film-festival-set-for-llanberis-55578-20459748/
+TITLE: North Wales News - local stories, pictures, videos - North Wales Live
+(opened as https://www.dailypost.co.uk/news/north-wales-news/)
+North Wales News
+Moment explosion rocks notorious Welsh beach
+The 11 things Welsh Government pledges extra cash to - from NHS to free school meals
+Grieving Llandudno mum warns after son's ketamine death 'One dabble will kill you'
+‌
+Bomb squad called to Black Rock Sands
+Caernarfon's 'Alcatraz' to be transformed into flats development
+‌
+Bangor motorist fears for life as 'crazy' car drives wrong way down A494
+Appeal to find missing girl, 15, last seen in Bangor
+Update on £20m redevelopment of former Bangor school that could bring 90 jobs
+‌
+Couple bought Yr Wyddfa hostel at auction and are now revamping the place
+Drainage 'misconnection' blamed for sewage flowing into lake beauty spot
+‌
+Celebrity Traitors star James Blunt announces Llangollen Pavilion headline show
+North Wales rail passengers face disruption following track safety inspection
+Welsh restaurant prosecuted after 'stomach-churning' hygiene inspection
+Crash shuts Flintshire town road with 'avoid area' alert
+Prolific shoplifters jailed after Conwy theft spree
+North Wales man snared by paedophile hunter who tipped off police
+‌
+Robbers dubbed a 'pair of nasty, little bullies' took victim to cash machine
+Sir Tom Jones returns to North Wales for special concert
+John Gizzi sentence branded 'unduly lenient' as Attorney General asked to intervene
+Member of 'shambolic' cocaine gang which made £283K only has to repay £1
+Should you leave your heating on all day? Three heating experts give their answers
+Man wrecked housing association home with unauthorised work causing 33k damage
+Taxi driver 'abused trust' and molested girl, 17, while driving her home
+Get 50% off North Wales Live Premium this Black Friday with our best offer of the year
+‌
+
+=== SOURCE: https://www.dailypost.co.uk/whats-on/whats-on-news/snowdonia-slateman-triathlon-set-attract-11306820
+TITLE: Snowdonia Slateman Triathlon set to attract huge crowds to Gwynedd | North Wales Live
+Snowdonia Slateman Triathlon set to attract huge crowds to Gwynedd
+Find out what events are on and where you can watch them
+Add to preferred sources
+Comments
+What's On
+David Powell Court reporter
+17:07, 09 May 2016 Updated 17:07, 09 May 2016
+Ewan Brown winning the 2015 Slateman Triathlon in Llanberis
+More than 1,400 competitors are gearing up for the Snowdonia Slateman Triathlon.
+‌
+‌
+The swimming, cycling, and running event - which is now sold out - will be held in Llanberis on Sunday, May 22.
+‌
+Organisers boast the event comprises a “swim surrounded with mountains, a bike course in the heart of the Snowdonia National Park and a run through an awesome slate quarry”.
+‌
+Read: Always Aim High Tri Series champions crowned
+But there are several smaller - but still challenging - events too.
+The Slateman Sprint and Mini Sprint take place on Saturday, May 21.
+‌
+The Slateman Triathlon is the first in the 2016 Adventure Triathlon Series which also includes the Sandman Tri and Snowdonia Tri. Anyone racing in all three can win a special hoodie worth £30.
+Read: In the company of Tim Lloyd, director of Always Aim High
+‌
+In 2015, over 2,000 triathletes descended on the Slateman Event Village, set in Llanberis at the foot of Snowdon.
+After the racing, they enjoyed live music and family activities.
+‌
+Here are details of the events:
+Slateman Triathlon
+That’s a lake swim of 1,000m, a road cycle over 51km and a trail run of 11km.
+‌
+Slateman Sprint
+Slateman Sprint involves a lake swim over 400m, a road cycle over 20km featuring a closed road section, and a 6km trail run.
+Slateman Mini Sprint
+The Slateman Mini Sprint will encompass a lake swim over 200m, a 10km road cycle and a 2.5km trail run.
+‌
+Slateman Savage
+Organisers are also bringing back the Slateman Savage this year.
+The Always Aim High website states: “The exciting category is for those crazy individuals who are tough enough to tackle the whole Slateman weekend by completing the Sprint AND the Full. Only these unique few can claim to be ‘Slateman Savage’!
+‌
+“A bespoke Savage T-shirt will be awarded to all finishers in recognition of their amazing achievement.”
+Best places to watch
+Watch the Snowdonia Slateman Triathlon from the Event Village near Llanberis (Image: Always Aim High Events)
+‌
+The best place to watch the action on the weekend will be at the Event Village on the fields between Llyn Padarn and Llyn Peris, (near the car park opposite the Snowdon Railway station). There will be loads of stalls, activities and live entertainment.
+Spectators can also line the A4086 to watch the road cycle. They can also line the route from Llanberis to the old hospital and slate museum as the run takes place along there. Marshals will be on duty.
+Article continues below
+Are you taking part or will you be going along to watch? Tell us by commenting below.
+GET MORE FROM US
+Choose North Wales Live as a 'Preferred Source' on Google News for quick access to the news you value.
+‌
+Gwynedd
+Llanberis
+Things To Do North Wales
+Eryri
+
+=== SOURCE: https://www.tate.org.uk/servlet/ViewWork?cgroupid=999999998&workid=75093&searchid=8538 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://snowdonia-npa.gov.uk/page/screen.php?nav1=recreation&nav2=11&nav3=2&nav4=&nav5=1&level=1&lang=eng FAILED <urlopen error timed out>
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://estyn.gov.wales/app/uploads/2026/04/Inspection-report-Ysgol-Dolbadarn-2026.pdf
+https://www.gwynedd.llyw.cymru/en/Council/Documents---Council/Key-statistics-and-data/Census-2021/Llanberis-S.pdf?form=MG0AV3
+https://www.llanberismountainrescue.co.uk/about
+https://www.britishlistedbuildings.co.uk/wales/gwynedd/llanberis
+https://www.caryb.co.uk/Women-MargedFerchIfan.html
+https://www.gwynedd.gov.uk/en/Residents/Parking-roads-and-travel/Bus-timetables/Bus-timetables.aspx
+https://www.newsnorthwales.co.uk/news/134232/llanberis-based-bus-company-to-end-services-with-the-loss-of-around-80-jobs.aspx
+https://www.ukcensusdata.com/llanberis-w05000078#sthash.rKK2PNaY.dpbs
+https://www.snowdoniamarathon.co.uk/
+https://www.geograph.org.uk/search.php?i=3490539
+https://www.cambrian-news.co.uk/article.cfm?id=116017&headline=Two%20family-run%20companies%20have%20bus%20licences%20revoked&sectionIs=news&searchyear=2017
+https://web.archive.org/web/20150518113914/http://www.newsnorthwales.co.uk/news/134232/llanberis-based-bus-company-to-end-services-with-the-loss-of-around-80-jobs.aspx
+https://snowdoniatourism.co.uk/llanberis/
+https://www.walkupsnowdon.co.uk/days-out-in-snowdonia-best-things-to-do-in-llanberis-in-2019/
+https://web.archive.org/web/20160306193434/http://www.ukcensusdata.com/llanberis-w05000078#sthash.rKK2PNaY.dpbs
+https://www.ons.gov.uk/datasets/TS032/editions/2021/versions/1
+https://www.nomisweb.co.uk/home/release_group.asp?g=33
+https://www.nomisweb.co.uk/census/2011/ks204ew
+https://www.nli.org.il/en/authorities/987007559668605171
+https://streetmap.co.uk/grid/257200_360200_120
+https://www.ordnancesurvey.co.uk/election-maps/gb/
+https://cyngorllanberis.cymru/english/
+https://www.llanberis.com/
+https://llmrt.org/

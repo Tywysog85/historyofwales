@@ -1,0 +1,268 @@
+=== SOURCE: https://mathshistory.st-andrews.ac.uk/Biographies/Russell/
+TITLE: Bertrand Russell (1872 - 1970) - Biography - MacTutor History of Mathematics
+Bertrand Arthur William Russell
+Quick Info
+Born
+18 May 1872
+Ravenscroft, Trelleck, Monmouthshire, Wales
+Died
+2 February 1970
+Penrhyndeudraeth, Merioneth, Wales
+Summary
+In a long and varied career Russell published a vast number of books on logic, theory of knowledge, and many other topics. His best known work was Principia Mathematica .
+View thirteen larger pictures
+Biography
+Bertrand Russell published a large number of books on logic, the theory of knowledge, and many other topics. He is one of the most important logicians of the 20 th Century.
+Russell's Mathematical Contributions
+Over a long and varied career, Bertrand Russell made ground-breaking contributions to the foundations of mathematics and to the development of contemporary formal logic, as well as to analytic philosophy. His contributions relating to mathematics include his discovery of Russell's paradox, his defence of logicism ( the view that mathematics is, in some significant sense, reducible to formal logic ) , his introduction of the theory of types, and his refining and popularizing of the first-order predicate calculus. Along with Kurt Gödel, he is usually credited with being one of the two most important logicians of the twentieth century.
+Russell discovered the paradox which bears his name in May 1901 , while working on his Principles of Mathematics (1903) . The paradox arose in connection with the set of all sets which are not members of themselves. Such a set, if it exists, will be a member of itself if and only if it is not a member of itself. The significance of the paradox follows since, in classical logic, all sentences are entailed by a contradiction. In the eyes of many mathematicians ( including David Hilbert and Luitzen Brouwer ) it therefore appeared that no proof could be trusted once it was discovered that the logic apparently underlying all of mathematics was contradictory. A large amount of work throughout the early part of this century in logic, set theory, and the philosophy and foundations of mathematics was thus prompted.
+Russell's paradox arises as a result of naive set theory's so-called unrestricted comprehension ( or abstraction ) axiom. Originally introduced by Georg Cantor , the axiom states that any predicate expression, P ( x ) P(x) P ( x ) , which contains x x x as a free variable, will determine a set whose members are exactly those objects which satisfy P ( x ) P(x) P ( x ) . The axiom gives form to the intuition that any coherent condition may be used to determine a set ( or class ) . Most attempts at resolving Russell's paradox have therefore concentrated on various ways of restricting or abandoning this axiom.
+Russell's own response to the paradox came with the introduction of his theory of types. His basic idea was that reference to troublesome sets ( such as the set of all sets which are not members of themselves ) could be avoided by arranging all sentences into a hierarchy ( beginning with sentences about individuals at the lowest level, sentences about sets of individuals at the next lowest level, sentences about sets of sets of individuals at the next lowest level, etc. ) . Using the vicious circle principle also adopted by Henri Poincaré , together with his so-called "no class" theory of classes, Russell was then able to explain why the unrestricted comprehension axiom fails: propositional functions, such as the function " x is a set", should not be applied to themselves since self-application would involve a vicious circle. On this view, it follows that it is possible to refer to a collection of objects for which a given condition ( or predicate ) holds only if they are all at the same level or of the same "type".
+Although first introduced by Russell in 1903 in the Principles , his theory of types finds its mature expression in his 1908 article Mathematical Logic as Based on the Theory of Types and in the monumental work he co-authored with Alfred North Whitehead , Principia Mathematica (1910 , 1912 , 1913) . Thus, in its details, the theory admits of two versions, the "simple theory" and the "ramified theory". Both versions of the theory later came under attack. For some, they were too weak since they failed to resolve all of the known paradoxes. For others, they were too strong since they disallowed many mathematical definitions which, although consistent, violated the vicious circle principle. Russell's response to the second of these objections was to introduce, within the ramified theory, the axiom of reducibility. Although the axiom successfully lessened the vicious circle principle's scope of application, many claimed that it was simply too ad hoc to be justified philosophically.
+Of equal significance during this same period was Russell's defence of logicism, the theory that mathematics was in some important sense reducible to logic. First defended in his Principles , and later in more detail in Principia Mathematica , Russell's logicism consisted of two main theses. The first is that all mathematical truths can be translated into logical truths or, in other words, that the vocabulary of mathematics constitutes a proper subset of that of logic. The second is that all mathematical proofs can be recast as logical proofs or, in other words, that the theorems of mathematics constitute a proper subset of those of logic.
+Like Gottlob Frege , Russell's basic idea for defending logicism was that numbers may be identified with classes of classes and that number-theoretic statements may be explained in terms of quantifiers and identity. Thus the number 1 would be identified with the class of all unit classes, the number 2 with the class of all two-membered classes, and so on. Statements such as "there are two books" would be recast as "there is a book, x x x , and there is a book, y y y , and x x x is not identical to y y y ". It followed that number-theoretic operations could be explained in terms of set-theoretic operations such as intersection, union, and the like. In Principia Mathematica , Whitehead and Russell were able to provide detailed derivations of many major theorems in set theory, finite and transfinite arithmetic, and elementary measure theory . A fourth volume on geometry was planned but never completed.
+In much the same way that Russell wanted to use logic to clarify issues in the foundations of mathematics, he also wanted to use logic to clarify issues in philosophy. As one of the founders of "analytic philosophy", Russell is remembered for his work using first-order logic to show how a broad range of denoting phrases could be recast in terms of predicates and quantified variables. Thus, he is also remembered for his emphasis upon the importance of logical form for the resolution of many related philosophical problems. Here, as in mathematics, it was Russell's hope that by applying logical machinery and insights one would be able to resolve otherwise intractable difficulties.
+Russell's Life and Public Influence
+Russell was born the grandson of Lord John Russell, who had twice served as Prime Minister under Queen Victoria. Following the death of his mother ( in 1874) and of his father ( in 1876) , Russell and his brother went to live with their grandparents. ( Although Russell's father had granted custody of Russell and his brother to two atheists, Russell's grandparents had little difficulty in getting his will overturned. ) Following the death of his grandfather ( in 1878) , Russell was raised by his grandmother, Lady Russell. Educated at first privately, and later at Trinity College, Cambridge, Russell obtained first class degrees both in mathematics and in the moral sciences.
+Although elected to the Royal Society in 1908 , Russell's career at Trinity appeared to come to an end in 1916 when he was convicted and fined for anti-war activities. He was dismissed from the College as a result of the conviction. ( The details of the dismissal are recounted in Bertrand Russell and Trinity (1942) by G H Hardy . ) Two years later Russell was convicted a second time. This time he spent six months in prison. It was while in prison that he wrote his well-received Introduction to Mathematical Philosophy (1919) . He did not return to Trinity until 1944 . Married four times and notorious for his many affairs, Russell also ran unsuccessfully for Parliament, in 1907 , 1922 , and 1923 . Together with his second wife, he opened and ran an experimental school during the late 1920 s and early 1930 s. He became the third Earl Russell upon the death of his brother in 1931 .
+While teaching in the United States in the late 1930 s, Russell was offered a teaching appointment at City College, New York. The appointment was revoked following a large number of public protests and a judicial decision, in 1940 , which stated that he was morally unfit to teach at the College. Nine years later he was awarded the Order of Merit. He received the Nobel Prize for Literature in 1950 .
+During the 1950 s and 1960 s, Russell became something of an inspiration to large numbers of idealistic youth as a result of his continued anti-war and anti-nuclear protests. Together with Albert Einstein , he released the Russell- Einstein Manifesto in 1955 , calling for the curtailment of nuclear weapons. In 1957 , he was a prime organizer of the first Pugwash Conference, which brought together scientists concerned about the proliferation of nuclear weapons. He became the founding president of the Campaign for Nuclear Disarmament in 1958 and was once again imprisoned, this time in connection with anti-nuclear protests, in 1961 . Upon appeal, his two-month prison sentence was reduced to one week in the prison hospital. He remained a prominent public figure until his death nine years later at the age of 97 .
+Quotations by Bertrand Russell
+Other Mathematicians born in Wales
+A Poster of Bertrand Russell
+References ( show )
+T A A Broadbent, Biography in Dictionary of Scientific Biography ( New York 1970 - 1990) .
+See THIS LINK .
+Biography in Encyclopaedia Britannica.
+http://www.britannica.com/biography/Bertrand-Russell
+(1897) An Essay on the Foundations of Geometry , Cambridge: At the University Press.
+(1903) The Principles of Mathematics, Cambridge: At the University Press.
+(1908) Mathematical Logic as Based on the Theory of Types, American Journal of Mathematics 30 (1908) , 222 - 262 . Repr. in B Russell, Logic and Knowledge ( London, Allen and Unwin, 1956) , 59 - 102 , and in J van Heijenoort, From Frege to Gödel ( Cambridge, Mass., Harvard University Press, 1967) , 152 - 182 .
+(1910 , 1912 , 1913) ( with Alfred North Whitehead ) Principia Mathematica , 3 vols, ( Cambridge: At the University Press ) . Abridged as Principia Mathematica to * 56 , ( Cambridge: At the University Press, 1962) .
+(1919) Introduction to Mathematical Philosophy ( London: George Allen and Unwin, New York: The Macmillan Company ) .
+(1931) The Scientific Outlook ( London: George Allen and Unwin, New York: W.W. Norton ) .
+(1956) Logic and Knowledge: Essays, 1901 - 1950 ( London: George Allen and Unwin, New York: The Macmillan Company ) .
+(1992) Logical and Philosophical Papers, 1909 - 13 , The Collected Papers of Bertrand Russell, Vol. 6 ( London and New York: Routledge, 1992) .
+(1993) Toward the Principles of Mathematics The Collected Papers of Bertrand Russell, Vol. 3 ( London and New York: Routledge ) .
+(1994) Foundations of Logic, 1903 - 05 , The Collected Papers of Bertrand Russell, Vol. 4 ( London and New York: Routledge, 1994) .
+(1959) My Philosophical Development ( London: George Allen and Unwin, New York: Simon and Schuster ) .
+(1967 , 1968 , 1969) The Autobiography of Bertrand Russell , 3 vols, ( London: George Allen and Unwin, Boston and Toronto: Little Brown and Company ( Vols 1 and 2) , New York: Simon and Schuster ( Vol. 3)) .
+A J Ayer, Bertrand Russell (1988) .
+R W Clark, The Life of Bertrand Russell ( London: J. Cape, 1975) .
+R Clark, Bertrand Russell : and his world ( London, 1981) .
+A R Garciadiego ( Dantan ) , Bertrand Russell and the Origins of the Set-Theoretic 'Paradoxes' , ( Basel: Birkhauser Verlag, 1992) .
+I Grattan-Guinness, Dear Russell, Dear Jourdain: A Commentary on Russell's Logic, Based on His Correspondence with Philip Jourdain ( New York: Columbia University Press, 1977) .
+G H Hardy, Bertrand Russell and Trinity , ( Cambridge: Cambridge University Press, 1970) .
+A D Irvine, Bertrand Russell: Critical Assessments , 4 vols, ( London: Routledge, 1996) .
+C W Kilmister, Russell (1984) .
+E D Klemke ( ed. ) , Essays on Bertrand Russell ( Urbana, 1970) .
+P G Kuntz, Bertrand Russell (1986) .
+R Monk, Bertrand Russell : the spirit of solitude ( London, 1996) .
+C Moorehead, Bertrand Russell : a life ( London, 1992) .
+F A Rodriguez-Consuegra, The Mathematical Philosophy of Bertrand Russell: Origins and Development ( Basel: Birkhauser Verlag, 1991) .
+R M Sainsbury, Russell (1985) .
+P A Schilpp ( ed. ) , The Philosophy of Bertrand Russell, ( Chicago: Northwestern University, 1944 , 3 rd ed., New York: Harper and Row, 1963) .
+R Schoenman ( ed. ) , Bertrand Russell : philosopher of the century : essays in his honour ( London, 1967) .
+J G Slater, Bertrand Russell ( Bristol: Thoemmes, 1994) .
+J Watling, Bertrand Russell ( Edinburgh, 1970) .
+C D Broad, Bertrand Russell as Philosopher, Bulletin of the London Mathematical Society 5 (1973) , 328 - 341 .
+R Carnap, The Logicist Foundations of Mathematics, Erkenntnis 2 (1931) , 91 - 105 . Repr. in P Benacerraf and H Putnam ( eds ) , Philosophy of Mathematics, 2 nd ed. ( Cambridge: Cambridge University Press, 1983) , 41 - 52 , in E D Klemke ( ed. ) , Essays on Bertrand Russell ( Urbana: University of Illinois Press, 1970) , 341 - 354 , and in D F Pears ( ed. ) , Bertrand Russell: A Collection of Critical Essays ( Garden City, New York: Anchor Books, 1972) , 175 - 191 .
+A Church, Comparison of Russell's Resolution of the Semantical Antinomies With That of Tarski, Journal of Symbolic Logic 41 (1976) , 747 - 760 .
+R O Gandy, Bertrand Russell, as Mathematician, Bulletin of the London Mathematical Society 5 (1973) , 342 - 348 .
+K Gödel, Russell's Mathematical Logic, in P A Schilpp ( ed. ) , The Philosophy of Bertrand Russell, 3 rd ed., ( New York: Tudor, 1951) , 123 - 153 . Repr. in P Benacerraf and H Putnam ( eds ) , Philosophy of Mathematics , 2 nd ed., ( Cambridge: Cambridge University Press, 1983) , 447 - 469 , and in D F Pears, ( ed. ) Bertrand Russell: A Collection of Critical Essays , ( Garden City, New York: Anchor Books, 1972) , 192 - 226 .
+G Hellman, How to Gödel a Frege-Russell: Gödel's Incompleteness Theorems and Logicism, Nous 15 (1981) , 451 - 468 and in A D Irvine, Bertrand Russell: Critical Assessments , Vol 2 , ( London: Routledge, 1996) .
+P W Hylton, Logic in Russell's Logicism, in D Bell and N Cooper ( eds ) , The Analytic Tradition: Philosophical Quarterly Monographs, Vol. 1 , ( Cambridge: Blackwell, 1990) , 137 - 172 and in A D Irvine, Bertrand Russell: Critical Assessments , Vol 2 , ( London: Routledge, 1996) .
+A D Irvine, Epistemic Logicism and Russell's Regressive Method, Philosophical Studies 55 (1989) , 303 - 327 .
+W V Quine, On the Theory of Types, Journal of Symbolic Logic 3 (1938) , 125 - 139 and in A D Irvine, Bertrand Russell: Critical Assessments , Vol 2 , ( London: Routledge, 1996) .
+F P Ramsey, Mathematical Logic, Mathematical Gazette 13 (1926) , 185 - 194 . Repr. in F P Ramsey, The Foundations of Mathematics ( London: Kegan Paul, Trench, Trubner, 1931) , 62 - 81 , in F P Ramsey, Foundations ( London: Routledge and Kegan Paul, 1978) , 213 - 232 , and in F P Ramsey, Philosophical Papers ( Cambridge: Cambridge University Press, 1990) , 225 - 244 .
+Additional Resources ( show )
+Other pages about Bertrand Russell:
+Bertrand Russell on Euclid
+Cesare Burali-Forti writes to Bertrand Russell
+Times obituary
+Multiple entries in The Mathematical Gazetteer of the British Isles ,
+Miller's postage stamps
+Heinz Klaus Strick biography
+Other websites about Bertrand Russell:
+Royal Society obituary
+London Mathematical Society obituary
+LMS obituary (2)
+Dictionary of Scientific Biography
+Dictionary of National Biography
+Encyclopaedia Britannica
+NNDB
+The Bertrand Russell Society
+Stanford Encyclopedia of Philosophy
+Nobel prizes site ( Nobel prize presentation speech )
+Stanford Encyclopedia of Philosophy ( Principia Mathematica )
+Cut the Knot ( The Russell Paradox )
+Internet Encyclopedia of Philosophy ( The Russell Paradox )
+Eric Schechter ( The Axiom of Choice )
+Bertrand Russell Editorial Project
+Sci Hi blog
+UUA
+Trinity College, Cambridge
+Mathematical Genealogy Project
+MathSciNet Author profile
+zbMATH entry
+Honours
+( show )
+Honours awarded to Bertrand Russell
+Fellow of the Royal Society 1908
+LMS De Morgan Medal 1932
+Royal Society Sylvester Medal 1934
+Nobel Prize 1950
+Popular biographies list Number 113
+Cross-references
+( show )
+History Topics: A history of set theory
+History Topics: Christianity and the Mathematical Sciences - the Heliocentric Hypothesis
+History Topics: The real numbers: Attempts to understand
+History Topics: The real numbers: Stevin to Hilbert
+Other: 16th June
+Other: 1912 ICM - Cambridge
+Other: 5th April
+Other: Cambridge Colleges
+Other: Cambridge Individuals
+Other: Earliest Known Uses of Some of the Words of Mathematics (A)
+Other: Earliest Known Uses of Some of the Words of Mathematics (B)
+Other: Earliest Known Uses of Some of the Words of Mathematics (C)
+Other: Earliest Known Uses of Some of the Words of Mathematics (E)
+Other: Earliest Known Uses of Some of the Words of Mathematics (I)
+Other: Earliest Known Uses of Some of the Words of Mathematics (L)
+Other: Earliest Known Uses of Some of the Words of Mathematics (M)
+Other: Earliest Known Uses of Some of the Words of Mathematics (N)
+Other: Earliest Known Uses of Some of the Words of Mathematics (O)
+Other: Earliest Known Uses of Some of the Words of Mathematics (P)
+Other: Earliest Known Uses of Some of the Words of Mathematics (Q)
+Other: Earliest Known Uses of Some of the Words of Mathematics (R)
+Other: Earliest Known Uses of Some of the Words of Mathematics (S)
+Other: Earliest Known Uses of Some of the Words of Mathematics (T)
+Other: Earliest Known Uses of Some of the Words of Mathematics (U)
+Other: Earliest Uses of Symbols of Set Theory and Logic
+Other: Jeff Miller's postage stamps
+Other: LMS obituaries
+Other: London Learned Societies
+Other: London individuals N-R
+Other: Most popular biographies – 2024
+Other: Other Institutions in central London
+Other: Oxford individuals
+Other: Popular biographies 2018
+Other: Royal Society obituaries
+Other: Royal Society obituaries (chron)
+Other: Sci Hi blog links
+Written by A D Irvine, Stanford University, USA
+Last Update December 1996
+
+=== SOURCE: https://www.nobelprize.org/prizes/literature/1950/russell/biographical/
+TITLE: Bertrand Russell – Biographical - NobelPrize.org
+Navigate to:
+Summary -- Facts -- Nobel Prize lecture -- Biographical -- Bibliography -- Photo gallery -- Nominations -- Other resources Presentation Speech Award ceremony video
+B ertrand Arthur William Russell was born at Trelleck on 18th May, 1872. His parents were Viscount Amberley and Katherine, daughter of 2nd Baron Stanley of Alderley. At the age of three he was left an orphan. His father had wished him to be brought up as an agnostic; to avoid this he was made a ward of Court, and brought up by his grandmother. Instead of being sent to school he was taught by governesses and tutors, and thus acquired a perfect knowledge of French and German. In 1890 he went into residence at Trinity College, Cambridge, and after being a very high Wrangler and obtaining a First Class with distinction in philosophy he was elected a fellow of his college in 1895. But he had already left Cambridge in the summer of 1894 and for some months was attaché at the British embassy at Paris.
+In December 1894 he married Miss Alys Pearsall Smith. After spending some months in Berlin studying social democracy, they went to live near Haslemere, where he devoted his time to the study of philosophy. In 1900 he visited the Mathematical Congress at Paris. He was impressed with the ability of the Italian mathematician Peano and his pupils, and immediately studied Peano’s works. In 1903 he wrote his first important book, The Principles of Mathematics , and with his friend Dr. Alfred Whitehead proceeded to develop and extend the mathematical logic of Peano and Frege. From time to time he abandoned philosophy for politics. In 1910 he was appointed lecturer at Trinity College. After the first World War broke out, he took an active part in the No Conscription fellowship and was fined £ 100 as the author of a leaflet criticizing a sentence of two years on a conscientious objector. His college deprived him of his lectureship in 1916. He was offered a post at Harvard university, but was refused a passport. He intended to give a course of lectures (afterwards published in America as Political Ideals , 1918) but was prevented by the military authorities. In 1918 he was sentenced to six months’ imprisonment for a pacifistic article he had written in the Tribunal . His Introduction to Mathematical Philosophy (1919) was written in prison. His Analysis of Mind (1921) was the outcome of some lectures he gave in London, which were organized by a few friends who got up a subscription for the purpose.
+In 1920 Russell had paid a short visit to Russia to study the conditions of Bolshevism on the spot. In the autumn of the same year he went to China to lecture on philosophy at the Peking university. On his return in Sept. 1921, having been divorced by his first wife, he married Miss Dora Black. They lived for six years in Chelsea during the winter months and spent the summers near Lands End. In 1927 he and his wife started a school for young children, which they carried on until 1932. He succeeded to the earldom in 1931. He was divorced by his second wife in 1935 and the following year married Patricia Helen Spence. In 1938 he went to the United States and during the next years taught at many of the country’s leading universities. In 1940 he was involved in legal proceedings when his right to teach philosophy at the College of the City of New York was questioned because of his views on morality. When his appointment to the college faculty was cancelled, he accepted a five-year contract as a lecturer for the Barnes foundation, Merion, Pa., but the cancellation of this contract was announced in Jan. 1943 by Albert C. Barnes, director of the foundation.
+Russell was elected a fellow of the Royal Society in 1908, and re-elected a fellow of Trinity College in 1944. He was awarded the Sylvester medal of the Royal Society, 1934, the de Morgan medal of the London Mathematical Society in the same year, the Nobel Prize for Literature, 1950.
+In a paper “Logical Atomism” ( Contemporary British Philosophy. Personal Statements , First series. Lond. 1924) Russell exposed his views on his philosophy, preceded by a few words on historical development. 1
+Principal publications
+German Social Democracy , 1896
+Foundations of Geometry , 1897
+A Critical Exposition of the Philosophy of Leibniz , 1900
+Principles of Mathematics , vol. 1, 1903
+Philosophical Essays , 1910
+(with Dr. A. N. Whitehead) Principia mathematica, 3 vols, 1910-13
+The Problems of Philosophy , 1912
+Our Knowledge of the External World as a Field for Scientific Method in Philosophy , 1944
+Principles of Social Reconstruction , 1916
+Mysticism and Logic and Other Essays , 1918
+Roads to Freedom: Socialism, Anarchism and Syndicalism , 1918
+Introduction to Mathematical Philosophy , 1919
+The Practice and Theory of Bolshevism , 1920
+The Analysis of Mind , 1921
+The Problem of China , 1922
+The ABC of Atoms , 1923
+(with Dora Russell) The Prospects of Industrial Civilisation , 1923
+Logical Atomism , 1924
+The ABC of Relativity , 1925
+On Education , 1926
+The Analysis of Matter , 1927
+An Outline of Philosophy , 1927
+Sceptical Essays , 1928
+Marriage and Morals , 1929
+The Conquest of Happiness , 1930
+The Freedom and Organisation 1814-1914, 1934
+In Praise of Idleness , 1935
+Which Way to Peace? , 1936
+(with Patricia Russell editor of) The Amberley Papers , 2 vols, 1937
+Power: a new Social Introduction to its Study , 1938
+An Inquiry into Meaning and Truth , 1941
+History of Western Philosophy , 1946
+Human Knowledge, its Scope and Limits , 1948
+Authority and the Individual , 1949
+Unpopular Essays , 1950
+1) The matter for this sketch is taken from general English reference books.
+This autobiography/biography was written
+at the time of the award and later published in the book series Les
+Prix Nobel/ Nobel Lectures / The Nobel Prizes . The information is sometimes updated with an addendum submitted
+by the Laureate.
+For more updated biographical information, see:
+Russell, Bertrand, The Autobiography of Bertrand Russell . (3 vols.) Allen & Unwin: London, 1967-1969.
+Bertrand Russell died on February 2, 1970.
+Go to the top of the page
+Six prizes were awarded for achievements that have conferred the greatest benefit to humankind. The 10 laureates' work and discoveries range from optogenetics to efforts to promote peace and international law.
+See them all presented here.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4852
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+4852
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+14/01/1971
+Date of Amendment
+01/07/2020
+Name of Property
+Plas Penrhyn
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Penrhyndeudraeth
+Town
+Locality
+Minffordd
+Easting
+259051
+Northing
+337922
+Street Side
+Location
+Located towards the western boundary of the community on a commanding, elevated site overlooking Porthmadog and theTraeth Mawr; accesed via a lane running SW from the main road (A 487).
+Description
+Broad Class
+Domestic
+Period
+History
+Plas Penrhyn began as a late C17/early C18 storeyed vernacular house. In 1827 Samuel Holland (1803-92), industrialist and owner/manager of the Gloddfa Ganol slate works at Blaenau Ffestiniog, moved to the house to which he added the Regency (NW) wing; the latter is recorded as having been roofed by September 1830. Holland's cousin Elizabeth Gaskell completed her honeymoon here in 1832, as well as making subsequent visits during his lifetime. Plas Penrhyn was the home, from 1955 until his death in 1970, of Bertrand, third Earl Russell (1872-1970), philosopher, mathematician and social reformer.
+Exterior
+Villa-scale Regency country house with sub-medieval origins; 2 storeys. Of stuccoed rubble with double-pile plan, the E wing being primary; slate roofs with end chimneys. The main (W) elevation has 16-pane sashes, three to the first floor and two to the ground floor. Fine full-length Regency verandah returned onto the sides, with hipped slate roof and flat, pierced wrought iron supports (Porthmadog foundry); slate-flagged terrace. The entrance is to the N return, via a part-gazed door with good Georgian fan above; this within the returned verandah. 12-pane sash to the R of the entrance with 16-pane sash to the first floor above, and a blind window to its R. The S return elevation is asymmetrical and has 12- and 16-pane sashes on both floors. The primary range has a near-central entrance to the 3-bay E elevation, with boarded door within simple single-storey porch; 16-pane sashes. Further entrance to the far R with 12-pane sash above and flush lean-to beyond.
+Interior
+The Regency block has an entrance hall with late Victorian geometric tiled floor in buff, brown, red, white and black tiles. A depressed arch divides the entrance hall from the stair well to the rear; this with modern stick-baluster stair, which replaces a lift installed c1960. It is possible that the original main stair occupied this position. Drawing and Dining rooms off to the R, the latter to the rear. Both have 6-panel doors with panelled reveals and convex panelled Regency architraves with applied foliated corner bosses; panelled window reveals and shutters and moulded marginal ceiling plaster. Original wooden Regency chimneypiece to the Dining Room, with surround similar to the architraves, though with additional cable moulding; simple wooden fireplace with engaged colonnettes to the Drawing Room.
+The primary range has a stick-baluster stair with mahogany swept rail having columnar balusters; returned first floor balustraded landing. In the former hall (kitchen) is a large fireplace of inglenook type with segmental bresummer and early C19 bracketted mantelshelf; boarded door with contemporary boarded cupboards above. Above the door is an early hanging larder with turned sides and door; an inner plank porch with boarded door gives access to a cellar via a flight of old slate steps. Beamed ceiling with plain lateral ceiling beam and joists.
+Reason for designation
+Listed as a Regency villa-scale house with earlier, C17 origins, retaining good original character; of additional interest for its associations with Elizabeth Gaskell and as the last home of Bertrand, third Earl Russell.
+Sources
+The Autobiography of Samuel Holland, MP, 1803-92, Merioneth Historical and Record Society , 1952
+Dictionary of National Biography, Vol III, 1992, p 2605;,
+The Autobiography of Samuel Holland, MP, 1803-92, Nat. Lib of Wales unpublished MS no: 4983;,
+Information from Mr. Anthony Smithson.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export

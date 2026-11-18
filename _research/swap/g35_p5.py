@@ -1,0 +1,21 @@
+F = "src/event_long_modern_a.py"
+R = [
+("The poet was Hedd Wyn, and he had been killed in Belgium five weeks before. The chair was draped in black.[[cite:ma-heddwyn-wiki]]",
+ "The poet was Hedd Wyn, and he had been killed in Belgium only weeks before. The chair was draped in black.[[cite:g14-dwb-heddwyn,g14-bbc-blackchair,bt2-ysgwrn]]"),
+("Ellis Humphrey Evans was born at Trawsfynydd on 13 January 1887, and grew up on his family’s hill farm, Yr Ysgwrn, in Cwm Prysor.[[cite:ma-heddwyn-wiki]]",
+ "Ellis Humphrey Evans was born at Trawsfynydd on 13 January 1887, and grew up on his family’s farm, Yr Ysgwrn, where he worked as a hill shepherd.[[cite:g14-dwb-heddwyn,g14-bbc-blackchair]]"),
+("In June 1917 he joined the 15th Battalion of the Royal Welsh Fusiliers in France. He fell at Pilckem Ridge on 31 July 1917, in the first hours of the Third Battle of Ypres, and lies in Artillery Wood Cemetery near Boezinge.[[cite:ma-heddwyn-wiki]]",
+ "Early in 1917 he joined the 15th Battalion of the Royal Welsh Fusiliers, and by July he was in France. He fell at Pilckem Ridge on 31 July 1917, in the first hours of the Third Battle of Ypres, and lies in Artillery Wood Cemetery in Belgium.[[cite:g14-dwb-heddwyn,g14-conv-heddwyn,bt2-ysgwrn]]"),
+("and the festival has been known ever since as Eisteddfod y Gadair Ddu, the Eisteddfod of the Black Chair.[[cite:ma-heddwyn-wiki]]",
+ "and the festival has been known ever since as Eisteddfod y Gadair Ddu, the Eisteddfod of the Black Chair.[[cite:g14-conv-heddwyn,bt2-ysgwrn]]"),
+("His mother unveiled his statue in Trawsfynydd in 1923. Yr Ysgwrn was bought by the Snowdonia National Park Authority in 2012 and is kept for the nation.[[cite:ma-heddwyn-wiki]]",
+ "His mother unveiled his statue in Trawsfynydd in 1923. Yr Ysgwrn was bought by the Snowdonia National Park Authority in 2012 and is kept for the nation.[[cite:g14-conv-heddwyn,lp-yrysgwrn-europa]]"),
+("Y bardd oedd Hedd Wyn, ac roedd wedi’i ladd yng Ngwlad Belg bum wythnos ynghynt. Gorchuddiwyd y gadair â du.[[cite:ma-heddwyn-wiki]]",
+ "Y bardd oedd Hedd Wyn, ac roedd wedi’i ladd yng Ngwlad Belg ychydig wythnosau ynghynt. Gorchuddiwyd y gadair â du.[[cite:g14-dwb-heddwyn,g14-bbc-blackchair,bt2-ysgwrn]]"),
+("Ganed Ellis Humphrey Evans yn Nhrawsfynydd ar 13 Ionawr 1887, a’i fagu ar fferm fynydd ei deulu, yr Ysgwrn, yng Nghwm Prysor.[[cite:ma-heddwyn-wiki]]",
+ "Ganed Ellis Humphrey Evans yn Nhrawsfynydd ar 13 Ionawr 1887, a’i fagu ar fferm ei deulu, yr Ysgwrn, lle bu’n fugail mynydd.[[cite:g14-dwb-heddwyn,g14-bbc-blackchair]]"),
+("Ym mis Mehefin 1917 ymunodd â 15fed Bataliwn y Ffiwsilwyr Cymreig yn Ffrainc. Syrthiodd ar Gefn Pilckem ar 31 Gorffennaf 1917, yn oriau cyntaf Trydedd Frwydr Ypres, ac mae’n gorwedd ym Mynwent Artillery Wood ger Boezinge.[[cite:ma-heddwyn-wiki]]",
+ "Yn gynnar yn 1917 ymunodd â 15fed Bataliwn y Ffiwsilwyr Cymreig, ac erbyn mis Gorffennaf roedd yn Ffrainc. Syrthiodd ar Gefn Pilckem ar 31 Gorffennaf 1917, yn oriau cyntaf Trydedd Frwydr Ypres, ac mae’n gorwedd ym Mynwent Artillery Wood yng Ngwlad Belg.[[cite:g14-dwb-heddwyn,g14-conv-heddwyn,bt2-ysgwrn]]"),
+("ac Eisteddfod y Gadair Ddu fu enw’r ŵyl byth oddi ar hynny.[[cite:ma-heddwyn-wiki]]", "ac Eisteddfod y Gadair Ddu fu enw’r ŵyl byth oddi ar hynny.[[cite:g14-conv-heddwyn,bt2-ysgwrn]]"),
+("Prynwyd yr Ysgwrn gan Awdurdod Parc Cenedlaethol Eryri yn 2012 ac fe’i cedwir i’r genedl.[[cite:ma-heddwyn-wiki]]", "Prynwyd yr Ysgwrn gan Awdurdod Parc Cenedlaethol Eryri yn 2012 ac fe’i cedwir i’r genedl.[[cite:g14-conv-heddwyn,lp-yrysgwrn-europa]]"),
+]

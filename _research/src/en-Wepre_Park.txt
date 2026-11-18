@@ -1,0 +1,6 @@
+=== SOURCE: https://www.geograph.org.uk/search.php?i=6601473 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.parkrun.org.uk/wepre/course/ FAILED HTTP Error 405: Not Allowed
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.flintshire.gov.uk/en/LeisureAndTourism/Countryside-and-Coast/Parks-and-countryside.aspx

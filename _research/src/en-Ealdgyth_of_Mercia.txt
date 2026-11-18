@@ -1,0 +1,50 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/307 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/view/article/178 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/view/article/11695 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://pase.ac.uk/pase/?list=person&detail=person&detailid=191191
+TITLE: PASE
+Search
+View
+Selecting 'Persons' or 'Factoids' in the 'View' section will determine whether the list will display Persons or Factoids and will also influence which data is searched and filtered using the options below.
+">
+Persons
+Factoids
+Include
+The PASE database contains extensive data drawn from Domesday book and from numismatic sources. Very often, however, these sources provide us with very little information beyond the fact that an individual existed.
+To exclude these two types of sources from the result list, untick the boxes provided above the categories.">
+Coin data
+Domesday data
+Search Text
+One may use the search text box to search for terms included in the persons/factoids data. The list returned will then be that of all persons/factoids whose records contain the text entered into the search box.
+">
+Filters
+Persons lists terms that directly characterise individuals, such as Name, Occupation, and Education.
+Source provides an alphabetical list of the sources from which PASE data is drawn — so that it is possible to view, for example, only persons recorded in Domesday Book.
+Possession provides information about people's possessions, e.g. their land, money, or other belongings.
+Location lists all localities, by shire or settlement, with which persons in the database are associated.
+Event provides a list of events in which the persons in the database are involved, organised into five smaller sub-categories.
+Date lists all the dates covered in the database, by subdivisions (early, middle, and late) of centuries (vi - xii). The dates given are all floreat dates, so that, e.g., 'l ix' indicates persons known to be alive during the late ninth century.
+">
+Go back
+Please select a Person or Factoid from the list to view more detailed information
+Visit the Help section for more information about how to use the PASE database
+Loading...
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F12360 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F307 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F11695 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F178 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/eda1d6b3-ffeb-401e-8f38-7fb4fb3f4f0e FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://wikipedialibrary.wmflabs.org/partners/88/
+https://id.oclc.org/worldcat/entity/E39PBJfrQYcBWhRYmJJk6TgMyd
