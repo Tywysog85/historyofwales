@@ -1,0 +1,5 @@
+P = {
+2: ("## Those who saved the children", "## Y rhai a achubodd y plant"),
+3: ("In the school, teachers kept their heads. One, hearing a noise like a jet plane as she was about to mark the register, sent her children under their desks; another found a narrow way out through the rubble, told her class it was a fire drill, and every child walked out quietly into the yard.[[cite:g15-nuffield-aberfan]] The school caretaker, whose own two boys were buried in the rubble, climbed in through the windows and passed trapped children out to safety.[[cite:g15-nuffield-aberfan]]",
+    "Yn yr ysgol, cadwodd yr athrawon eu pennau. Clywodd un sŵn fel awyren jet wrth iddi ddechrau galw’r gofrestr, ac anfonodd ei phlant o dan eu desgiau; cafodd un arall ffordd gul allan drwy’r rwbel, dweud wrth ei dosbarth mai ymarfer tân ydoedd, a cherddodd pob plentyn allan yn dawel i’r iard.[[cite:g15-nuffield-aberfan]] Dringodd gofalwr yr ysgol, yr oedd ei ddau fachgen ei hun wedi’u claddu yn y rwbel, i mewn drwy’r ffenestri a phasio plant a oedd yn gaeth allan i ddiogelwch.[[cite:g15-nuffield-aberfan]]"),
+}

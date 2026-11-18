@@ -48,3 +48,53 @@
 - g50: Iestyn ap Gwrgant section 'A story that is not true' debunks a tradition; pk-iestyn-dwb note says 'demonstrably wrong' - reword per tradition rule. pm-moch-dwb note 'Anglesey to Monmouth' should be 'Anglesey to St Davids (o Fon i Fynyw)'.
 - g56: RESTORE Burton Tony for Camelot 1961, John Charles 3rd in 1959 Ballon d'Or, Secombe Tony nom Pickwick (labels in needs/g56.json g56_famous_*); Beasley 2015 plaque; Abse CBE. Raymond Williams (g60) Korea CO story dropped.
 - g55: RESTORE Roald Dahl awards (World Fantasy, Children's Author of the Year), Hugh Griffith TV parts, Gwyn Thomas bust. walkoffame.com copies Wikipedia.
+- g63: RESTORE Great Orme tram coffins/tram no.4, Tro Breizh seven founder saints (Tudwal, Malo), Malvinas from Malouines, Glasgow motto 'Let Glasgow flourish' heading, St Tewdric's Well (labels in needs/g63.json). g61: Siddons loco, MJ Rhys descendants, Nos Galan=Deck the Halls (pending).
+- g65: cites.is_wikipedia() throws on a chip defined as a plain string (find it). check.py failing to import on another helper file at times. Ashe article on earlybritishkingdoms.com for Riothamus - decide.
+- g67: RESTORE Carwyn Jones longest-serving, Zeta-Jones BAFTA/Darling Buds, Katherine Jenkins anthem/Pope/2006 Classic Brit, Manics Millennium Stadium + 1999 Brits, Geraint Thomas Suisse 2022/Giro 2023, Shane Williams 2008 player of Six Nations. Tanni chancellorship 'was'.
+- g69: Elihu Yale FRS 1717, Cambrian Mills largest, Penrhyn engines Blanche/Linda dropped. Weak chips: sv-remonstrance (Commons), sv-oxford (blogspot), g20-cadw-plaspenmynydd, g21-cadw-stelli, g08-blb-newtonchurch (blb).
+
+## g72 notes
+- Margam: g08-blb-margamabbey and g15-cadw-margamchapter point at britishlistedbuildings.co.uk; replace with Cadw/Coflein.
+- Check: Chirk engineer (Cadw says Robinson, old text Robertson, now unnamed); Tonypandy mill 1738 (RCT trail); Mary Jones monument date (Cadw 1921 vs E. Wyn James 1907, no date given); Wesley at Pembroke 1767 (Cadw) vs 1764 in waiting paragraph; Lysaght bought Chepstow Castle 1914 vs 1905 (waiting paragraph).
+- Partly done: margam (Annals/Arthur's bones sentence), caerffili (Caerphilly cheese sentence) still on Wikipedia chips.
+
+## g70 notes
+- Famous facts dropped (restore with source): Gladstone wheelbarrow (deiniol); A. G. Edwards first Archbishop of Wales (asa); Bevan quote "All I am doing is extending..." (neil-kinnock); USS Tudno section (tudno).
+- Valle Crucis monks: Cadw 19693 says Strata Florida, followed Lloyd (Strata Marcella).
+- cwmamaninstitute.co.uk and cradleofnhs.org.uk now spam: drop any chips pointing there.
+- BBC Temple of Peace article says 1933 (should be 1938).
+
+## g73 notes
+- Famous facts DROPPED (restore with source): Trawsfynydd nuclear power station; Hedd Wyn film credits/awards; Lord Cawdor at Fishguard; Llangollen heritage railway + Mary Carryl; Laugharne "island of a town"/Llareggub; Mary Jones World at Bala; Strangelove at Bethlehem; Octel bromine works Amlwch; Carreg Pumsaint; St John Roberts; Queen at Aberfan 29 Oct 1966; Bwrdd Arthur; cwmhir Happy Union inn paragraph.
+- Dates changed from sources: Llangollen railway 1862; Mawddach Trail 9.5 mi; Sarn Helen 146 mi; Carmarthen castle c.1106; Glyndwr took Carmarthen 1403; Lligwy dug 1908; Llyn Celyn 21 Oct 1965; Y Gaer heading renamed.
+
+## g75 notes
+- Restore (famous/proud): Pilleth "one of the greatest Welsh victories" was softened to "a hard-fought victory" (restore proud wording); Pennal/Robert Plant Stairway to Heaven; Pembroke largest privately owned castle, films, walls; Tretower Mynydd Cwm-du meeting with Warwick 1404; Llanymddyfri quote (Llywelyn ap Gruffydd Fychan) "willingly preferred death to treachery".
+- Machynlleth 50.2% Welsh speakers row and Rhuddlan Pennant towers row removed.
+- Sycharth: Madog Crypl per DWB; ownership private (Nation.Cymru 2023). Chirk Offa's Dyke date per ODA. Pembroke g75-laws-glyndwr rests on table of contents only: check.
+
+## g76 notes
+- Mathrafal: g06-castlewales-mathrafal is from castlewales.com (personal site): replace if possible. Keep "Three Chief Seats" proud wording (Welsh tradition holds).
+- Whitland Abbey date 1140 vs 1151 (waiting).
+- wales-underground.org.uk now casino spam: drop any chip there.
+
+## g74 notes
+- check.py misses places3 _wiki() chips (pl-wiki-carregsamson, pl-wiki-maenceti etc.): final sweep must count pl-wiki-* too.
+- Waiting with no address: stadium facts, Raglan's inns, Lockyer, Urdd camp, Cathole carving.
+
+## g79 notes
+- Restore if sourced: St Non's "most westerly chapel in Wales and one of the smallest"; Enlli Dark Sky Sanctuary 2023; Treffynnon Abbot Thomas Pennant/Tudur Aled poem (waiting).
+
+## g80 notes
+- Weak chips: st-nevern-cross (castlewales.com), k3-lawlor (bookshop page); gtj.org.uk Penmynydd source redirects elsewhere; BBC erddig2 redirects. Llanfaches 1638 vs 1639.
+
+## g82 notes
+- GENUKI (g82-genuki-tongwynlais) kept: already used site-wide, quotes Victorian directories.
+- Minor drops: Ivor Emmanuel Broadway and Zulu (restore if sourced: Zulu is famous), Leland on Kenfig, Walter Glynne.
+
+## g81 notes
+- Slate timeline rows (no markers) may now disagree with corrected prose, e.g. Dinorwig closure Aug 1969 (g72 had 27 Oct 1961 from IRR?? check which quarry/which closure). Make consistent.
+- Glyndwr at Aberystwyth: Cadw vs annals dates differ.
+- Pre-existing check.py errors "unknown key key/..." in princes, realm_rich, silver_en, slate_en, stones_cy: false hits on docs.
+- Cardiff City Hall: Cadw 1905 vs row 29 Oct 1906 (g84). ernest-jones badge text in people2.py.
+- g83: poem widgets still carry their own Wikipedia links (not markers): check poembox. hywel-jenkins chip has no URL. Rhygyfarch Life now c.1090.

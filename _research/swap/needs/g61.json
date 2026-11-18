@@ -96,5 +96,31 @@
  ],
  "g61-samwell (pv-twm-wiki: DWB on David Samwell, surgeon on Cook's voyages, who favoured Twm at Corwen 1789)": [
   "https://biography.wales/article/s-SAMW-DAV-1751"
+ ],
+ "g61-wjo-dnb (pv-wjo-wiki: Sir William Jones, DNB article, Banglapedia, Britannica print: Harrow, Caissa, Nadir Shah, Middle Temple, FRS 1772, The Club, Calcutta judge 1783, Asiatic Society 1784, Sakuntala, Gitagovinda, St Paul's statue)": [
+  "http://www.eliohs.unifi.it/testi/700/jones/Jones_DNB_article.html",
+  "https://en.banglapedia.org/index.php/Jones,_Sir_William",
+  "https://www.britannica.com/print/article/305993"
+ ],
+ "g61-twll-hop2 (pv-twll-wiki: History of Parliament, archived copy: High Sheriff, Great Marlow, Temple House, marriage)": [
+  "https://web.archive.org/web/2023/https://www.historyofparliamentonline.org/volume/1790-1820/member/williams-thomas-1737-1802"
+ ],
+ "g61-myfyr-grave (pv-myfyr-wiki: Owain Myfyr's tablet and gravestone at St Michael's, Llanfihangel Glyn Myfyr)": [
+  "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=92",
+  "https://www.nationalchurchestrust.org/node/4712",
+  "https://cpat.org.uk/Archive/churches/conwy/16347.htm"
+ ],
+ "g61-nosgalan2 (pv-parry-wiki/pv-bardd-wiki: Nos Galan is the tune of Deck the Halls)": [
+  "https://www.cbc.ca/news/canada/british-columbia/deck-the-halls-christmas-song-began-as-competitive-welsh-new-year-s-eve-drinking-song-1.2878170",
+  "https://balladindex.org/Ballads/FSWB382A.html"
+ ],
+ "g61-siddons2 (pv-siddons-wiki: Sarah Siddons, Britannica print: Garrick 1775, provinces, Isabella 1782, Lady Macbeth)": [
+  "https://www.britannica.com/print/article/542937"
+ ],
+ "g61-harris-brief-250k (rv-harris-wiki: Brief Account of Howell Harris, end of the book: his death and funeral at Talgarth)": [
+  "https://archive.org/stream/abriefaccountli00harrgoog/abriefaccountli00harrgoog_djvu.txt#from=250000"
+ ],
+ "g61-harris-morgan-500k (rv-harris-wiki: Morgan's Life and Times of Howel Harris, last part: death and funeral, crowds at Talgarth)": [
+  "https://archive.org/stream/lifetimesofhowel00morg/lifetimesofhowel00morg_djvu.txt#from=500000"
  ]
 }

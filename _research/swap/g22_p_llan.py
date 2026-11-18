@@ -1,0 +1,16 @@
+PAIRS=[
+("so a strike at Llanelli mattered far beyond the town.[[cite:k8-llan2-wiki]] It came in the years known as the Great Unrest. A joint committee of the town’s trade unions, chaired by Richard Squance, organised a great picket at the station, where the line was easy to block.[[cite:k8-llan2-wiki]]",
+ "so a strike at Llanelli mattered far beyond the town.[[cite:g22-bbc-llanelli]] It came in the years from 1910 to 1914 known as the Great Unrest, and for two days the strikers let no train pass through the town, picketing the line and even blocking the tracks with their own bodies.[[cite:g22-bbc-llanelli,k8-hist-uk-llan]]"),
+("felly roedd streic yn Llanelli’n bwysig ymhell y tu hwnt i’r dref.[[cite:k8-llan2-wiki]] Daeth yn y blynyddoedd a elwir y Cyffro Mawr. Trefnodd cyd-bwyllgor o undebau’r dref, dan gadeiryddiaeth Richard Squance, biced mawr yn yr orsaf, lle roedd yn hawdd cau’r lein.[[cite:k8-llan2-wiki]]",
+ "felly roedd streic yn Llanelli’n bwysig ymhell y tu hwnt i’r dref.[[cite:g22-bbc-llanelli]] Daeth yn y blynyddoedd rhwng 1910 a 1914 a elwir y Cyffro Mawr, ac am ddau ddiwrnod ni adawodd y streicwyr i’r un trên fynd drwy’r dref, gan bicedu’r lein a hyd yn oed gau’r cledrau â’u cyrff eu hunain.[[cite:g22-bbc-llanelli,k8-hist-uk-llan]]"),
+("The strike itself lasted only two days, and by the Saturday evening a settlement had been reached.[[cite:k8-llan2-wiki]]",
+ "The strike itself lasted only two days, and by the time of the shooting it had already been settled, after David Lloyd George brokered a better pay deal.[[cite:g22-bbc-llanelli,k8-hist-uk-llan]]"),
+("Dau ddiwrnod yn unig a barodd y streic ei hun, ac erbyn nos Sadwrn cafwyd cytundeb.[[cite:k8-llan2-wiki]]",
+ "Dau ddiwrnod yn unig a barodd y streic ei hun, ac erbyn y saethu roedd eisoes wedi’i setlo, wedi i David Lloyd George drefnu cytundeb cyflog gwell.[[cite:g22-bbc-llanelli,k8-hist-uk-llan]]"),
+("‘had joined the picket line to support his less fortunate townsmen’.[[cite:k8-llan2-wiki]]", "‘had joined the picket line to support his less fortunate townsmen’.[[cite:g22-bbc-llanelli]]"),
+("i gefnogi ei gyd-drefwyr llai ffodus’.[[cite:k8-llan2-wiki]]", "i gefnogi ei gyd-drefwyr llai ffodus’.[[cite:g22-bbc-llanelli]]"),
+("For many years the events were seldom spoken of in Llanelli, and most people who came later did not know of them.[[cite:k8-llan2-wiki]]",
+ "For many years the events were seldom spoken of in Llanelli: the local historian John Edwards remembers that, decades afterwards, his own family was still reluctant to talk about them.[[cite:g22-bbc-llanelli]]"),
+("Am flynyddoedd prin y soniwyd am y digwyddiadau yn Llanelli, ac ni wyddai’r rhan fwyaf o’r rhai a ddaeth wedyn amdanynt.[[cite:k8-llan2-wiki]]",
+ "Am flynyddoedd prin y soniwyd am y digwyddiadau yn Llanelli: mae’r hanesydd lleol John Edwards yn cofio bod ei deulu ei hun, ddegawdau wedyn, yn dal yn amharod i sôn amdanynt.[[cite:g22-bbc-llanelli]]"),
+]

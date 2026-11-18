@@ -1,0 +1,17 @@
+MK = [
+ (570,588,"pb-matholwch,ct-mabinogi-branwen","g01-parker-branwen"),
+ (576,594,"pb-matholwch,ct-mabinogi-branwen","g01-parker-branwen"),
+ (578,596,"pb-matholwch,pb-mab","g01-parker-branwen"),
+ (579,597,"pb-mab","g01-parker-branwen"),
+ (581,599,"pb-matholwch,ct-mabinogi-branwen","g01-parker-branwen"),
+ (610,629,"pb-efnysien,ct-mabinogi-branwen","g01-parker-branwen"),
+ (616,635,"pb-efnysien,pb-mab","g01-parker-branwen"),
+ (618,637,"pb-efnysien,ct-mabinogi-branwen","g01-parker-branwen"),
+ (620,639,"pb-efnysien,pb-mab","g01-parker-branwen"),
+ (622,641,"pb-efnysien,ct-mabinogi-branwen","g01-parker-branwen"),
+ (624,643,"pb-efnysien,pb-mab","g01-parker-branwen"),
+ (1086,1106,"pb-bran,ct-mabinogi-branwen","g01-parker-branwen"),
+ (1093,1113,"pb-bran,ct-mabinogi-branwen","g01-parker-branwen"),
+ (1095,1115,"pb-bran,pb-mab","g01-parker-branwen"),
+ (1097,1117,"pb-bran","g01-parker-branwen"),
+]

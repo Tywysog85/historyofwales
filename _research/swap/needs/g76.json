@@ -1,0 +1,54 @@
+{
+ "lp-blaenavon-cy (Blaenavon visiting: steam railway, World Heritage Centre 2008, Eisteddfod Gold Medal)": [
+  "https://web.archive.org/web/20210124111413/https://eisteddfod.wales/archive/eisteddfod-winners/gold-medal-architecture-winners",
+  "https://www.pontypool-and-blaenavon.co.uk/",
+  "https://www.visitblaenavon.co.uk/en/WorldHeritageSite/Blaenavon-World-Heritage-Centre.aspx"
+ ],
+ "lp-bigpit-wiki (Big Pit: shaft named 1881, 1878 deepening, workforce 1908/1923, 1939 baths, NCB 1947, museum 1983, Amgueddfa 2001)": [
+  "https://web.archive.org/web/20160422112914/http://www.visitblaenavon.co.uk/en/Publications/Blaenavon-Story/Big-Pit.pdf",
+  "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15280",
+  "https://coflein.gov.uk/en/site/223676"
+ ],
+ "lp-library-wiki (NLW: biggest library in Wales, over 6.5 million books)": [
+  "https://web.archive.org/web/2025/https://www.library.wales/about-nlw",
+  "https://web.archive.org/web/2024/https://www.library.wales/collections"
+ ],
+ "lp-senghennydd-cy (Senghennydd in Welsh literature: Rhydwen Williams, Amser i Wylo 1986; Gareth F. Williams, Cwmwl dros y Cwm 2013)": [
+  "https://biography.wales/search?query=Rhydwen%20Williams",
+  "https://www.gwales.com/goto/search/?search=Amser%20i%20Wylo"
+ ],
+ "lp-llechwedd-wiki / lp-jwgreaves-wiki / lp-llechcaverns-wiki / lp-blaenau-wiki (Llechwedd: opened 1846 by J. W. Greaves and Edwin Shelton; incline to the Ffestiniog Railway 1848; Great Exhibition medal 1851; Porthmadog wharf 1853; peak 1884; Greaves's life 1807-1880; caverns opened 1972, Miners' Tramway, BTA award 1976, Deep Mine 1979; Blaenau 78.6% Welsh 2011; Gwyn Thomas)": [
+  "https://www.llechicymru.info/IQPEntrepreneurs.english.htm",
+  "https://coflein.gov.uk/en/search?term=Llechwedd",
+  "https://www.llechwedd.co.uk/",
+  "https://www.llechi.cymru/slateareas/ffestiniog",
+  "https://biography.wales/search?query=Greaves"
+ ],
+ "lp-maenachwyfan-wiki / lp-maenachwyfan-cy (Maen Achwyfan: name forms Maen y Chwyvan, Maen Chufan 1388, Lewis Morris; carved figures; like crosses at Dyserth etc.; Lhuyd in Camden 1695; Pennant's Tours)": [
+  "https://archive.org/advancedsearch.php?q=title%3A%28inventory%20ancient%20monuments%29%20AND%20title%3A%28flint%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json",
+  "https://archive.org/advancedsearch.php?q=creator%3A%28pennant%29%20AND%20title%3A%28tour%20in%20wales%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json",
+  "https://archive.org/advancedsearch.php?q=creator%3A%28nash-williams%29%20AND%20title%3A%28early%20christian%20monuments%20of%20wales%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json"
+ ],
+ "lp-aberffraw-wiki / lp-aberffraw-cy (Aberffraw llys dismantled and stones taken to Caernarfon; sandstorm of 1331; St Beuno's on the court site)": [
+  "https://coflein.gov.uk/en/site/401126/",
+  "https://www.gatehouse-gazetteer.info/Welshsites/966.html",
+  "https://www.british-history.ac.uk/report.aspx?compid=47795"
+ ],
+ "lp-hendygwyn-cy / lp-hendygwyn-wiki (Whitland Abbey: founded 1140 from Clairvaux; the Lord Rhys's patronage; Dafydd Nanmor's burial)": [
+  "https://coflein.gov.uk/en/site/94300/",
+  "https://biography.wales/article/s-DAFY-NAN-1400"
+ ],
+ "lp-mathrafal-cy / lp-mathrafal-wiki (Mathrafal: Banwy and Efyrnwy; Three Chief Seats of Wales; cantref of Caereinion; Pengwern and Llywarch Hen; Cynddelw; Powys Wenwynwyn after 1160; St Gwynllyw figure; National Eisteddfod 2003)": [
+  "https://www.cpat.org.uk/ycom/meifod/meifod.htm",
+  "https://archive.org/details/historyofwalesfr01lloyuoft",
+  "https://bywgraffiadur.cymru/article/c-CYND-BRY-1155",
+  "https://eisteddfod.wales/about-us/past-locations"
+ ],
+ "lp-margam-wiki / st-margam (Margam: Cantusus milestone; Pumpeius stone; Enniaun and Grutne crosses; Conbelin cross and the RCAHMW quotation; the Talbots, Emily Talbot 1892, museum 1932)": [
+  "https://linkedopenogham.github.io/cisp-recovery/cisp/database/stone/prtt1_1.html",
+  "https://linkedopenogham.github.io/cisp-recovery/cisp/database/stone/kenfg_1.html",
+  "https://coflein.gov.uk/en/site/301359/",
+  "https://coflein.gov.uk/en/site/301392/",
+  "https://archive.org/advancedsearch.php?q=title%3A%28inventory%20ancient%20monuments%20glamorgan%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json"
+ ]
+}

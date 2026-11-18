@@ -91,5 +91,27 @@
  "g62-pol-seven": [
   "https://www.pilgrimaps.com/the-saints",
   "https://www.saint-pol-de-leon.fr/decouvrir/patrimoine/"
+ ],
+ "g62-vivian-archiveshub": [
+  "https://archiveshub.ac.uk/search/archives/372c126a-0219-3d31-ab5a-f0712b65ca3f"
+ ],
+ "g62-vivianite": [
+  "https://www.handbookofmineralogy.org/pdfs/vivianite.pdf",
+  "https://rruff.info/doclib/hom/vivianite.pdf"
+ ],
+ "g62-dyfrig-tennyson2": [
+  "https://www.gutenberg.org/ebooks/610.txt.utf-8",
+  "https://www.gutenberg.org/files/610/610-0.txt"
+ ],
+ "g62-tysul-llandysul": [
+  "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=10574"
+ ],
+ "g62-seiriol-well": [
+  "https://cadw.gov.wales/visit/places-to-visit/st-seiriols-well",
+  "https://cadw.gov.wales/visit/places-to-visit/penmon-priory"
+ ],
+ "g62-maelgwn-chair": [
+  "https://aberdyfi-council.wales/?p=706",
+  "https://discoverceredigion.wales/heritage-and-culture-to-explore/ceredigion-legends/lost-lands-cantrer-gwaelod-and-the-celtic-otherworld"
  ]
 }

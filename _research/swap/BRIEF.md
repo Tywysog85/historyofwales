@@ -126,3 +126,6 @@ Then reply with a short summary (counts, and whether you are waiting on fetched 
 
 ## Keep famous facts (added 18 Nov)
 Keep the things each person or place is most famous for (best-known works, titles, records, offices, awards, feast days). If the page for such a fact fails to fetch, ask once more for a different proper page (the official body, a national newspaper obituary or profile, or a web.archive.org copy of the failed page) before dropping it. Say in your report which famous facts, if any, you still had to drop.
+
+## Fetching is OFF for now (18 Nov, 11:30)
+New pages cannot be fetched until GitHub Actions is back. So: fix everything the research already supports. Where a paragraph holds a famous or well-known fact that the research does not support, do NOT drop or reword it away: leave that paragraph unchanged on its old chip, list the page you want in needs/<group>.json, and count it as waiting. Only remove minor details. Never drop a whole section.

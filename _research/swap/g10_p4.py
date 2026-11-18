@@ -1,0 +1,20 @@
+import sys; sys.path.insert(0,"/tmp/claude-0/-home-user/2fa35971-2b81-55ea-b741-a3dd13195a9e/scratchpad")
+from g10_ed import edits
+edits("Revenge for Rhodri", [
+("The battle was fought at Cymryd, near the mouth of the Conwy.[[cite:k3-anarawd-wiki]]",
+ "The battle was fought in 881 on the banks of the Conwy, and Rhodri’s eldest son Anarawd was no doubt the victor.[[cite:pk-anarawd-dwb]]"),
+("Ymladdwyd y frwydr yng Nghymryd, ger aber Conwy.[[cite:k3-anarawd-wiki]]",
+ "Ymladdwyd y frwydr yn 881 ar lannau Conwy, a mab hynaf Rhodri, Anarawd, oedd y buddugwr yn ddiau.[[cite:pk-anarawd-dwb]]"),
+("For Anarawd it brought peace on his borders.[[cite:k3-anarawd-wiki]] He first sought safety in an alliance with the Danish kingdom of York, and between 880 and 890 there is no record of Viking raids on his lands.[[cite:pk-anarawd-dwb,k3-anarawd-wiki]]",
+ "Anarawd first sought safety from further attack in an alliance with the Danish kingdom of York, but it bore little fruit.[[cite:pk-anarawd-dwb]]"),
+("I Anarawd daeth â heddwch ar ei ffiniau.[[cite:k3-anarawd-wiki]] Yn gyntaf ceisiodd ddiogelwch mewn cynghrair â theyrnas Ddanaidd Efrog, a rhwng 880 a 890 nid oes cofnod o gyrchoedd Llychlynnaidd ar ei diroedd.[[cite:pk-anarawd-dwb,k3-anarawd-wiki]]",
+ "Yn gyntaf ceisiodd Anarawd ddiogelwch rhag ymosodiad pellach mewn cynghrair â theyrnas Ddanaidd Efrog, ond ni ddaeth fawr o ffrwyth ohoni.[[cite:pk-anarawd-dwb]]"),
+("As fellow under-kings of Alfred, Anarawd and his old enemy very probably made an alliance of their own.[[cite:k3-anarawd-wiki]]",
+ "Such was his standing in 893, according to Asser, and it was with English help that in 895 he ravaged Ceredigion and Ystrad Tywi, held most likely by his brother Cadell.[[cite:pk-anarawd-dwb,g10-brut]]"),
+("Fel is-frenhinoedd i Alfred, mae’n debyg iawn i Anarawd a’i hen elyn wneud cynghrair eu hunain.[[cite:k3-anarawd-wiki]]",
+ "Dyna oedd ei safle yn 893, yn ôl Asser, a chyda help y Saeson yn 895 anrheithiodd Geredigion ac Ystrad Tywi, a ddelid gan ei frawd Cadell yn ôl pob tebyg.[[cite:pk-anarawd-dwb,g10-brut]]"),
+("Anarawd died in 916, and the Annals of Wales call him king of the Britons.[[cite:k3-anarawd-wiki]] They mark it in a few words: ‘Anarawd king of the Britons dies.’[[cite:ki-ac]] His son Idwal Foel followed him, and William of Malmesbury gave Idwal the same title as his father, king of the Britons. Idwal was at the English court in 927, 928 and 937, and in 927 he marched with his cousin Hywel Dda and with Morgan ab Owain of Gwent against Owain ap Dyfnwal, king of Strathclyde. His children were Meurig, Iefan, Iago, Cynan, Ieuaf and Rhodri.[[cite:pk-idwal-wiki]]",
+ "Anarawd died in 916.[[cite:pk-anarawd-dwb]] The Annals of Wales mark it in a few words, and give him the title king of the Britons: ‘Anarawd king of the Britons dies.’[[cite:ki-ac]] His son Idwal Foel followed him as king of Gwynedd, and after some resistance accepted the overlordship of the kings of Wessex. When Idwal died in 942, in a rising against the English, his sons were driven out and his cousin Hywel Dda took his lands.[[cite:pk-idwal-dwb]]"),
+("Bu farw Anarawd yn 916, ac mae Annales Cambriae yn ei alw’n frenin y Brytaniaid.[[cite:k3-anarawd-wiki]] Nodant hynny mewn ychydig eiriau: ‘Bu farw Anarawd brenin y Brytaniaid.’[[cite:ki-ac]] Ei fab Idwal Foel a’i dilynodd, a rhoddodd William o Malmesbury i Idwal yr un teitl â’i dad, brenin y Brytaniaid. Bu Idwal yn y llys Seisnig yn 927, 928 a 937, ac yn 927 gorymdeithiodd gyda’i gefnder Hywel Dda a chyda Morgan ab Owain o Went yn erbyn Owain ap Dyfnwal, brenin Ystrad Clud. Ei blant oedd Meurig, Iefan, Iago, Cynan, Ieuaf a Rhodri.[[cite:pk-idwal-wiki]]",
+ "Bu farw Anarawd yn 916.[[cite:pk-anarawd-dwb]] Mae Annales Cambriae yn nodi hynny mewn ychydig eiriau, gan roi iddo’r teitl brenin y Brytaniaid: ‘Bu farw Anarawd brenin y Brytaniaid.’[[cite:ki-ac]] Ei fab Idwal Foel a’i dilynodd yn frenin Gwynedd, ac wedi peth gwrthwynebiad derbyniodd oruchafiaeth brenhinoedd Wessex. Pan fu farw Idwal yn 942, mewn gwrthryfel yn erbyn y Saeson, gyrrwyd ei feibion allan a chymerodd ei gefnder Hywel Dda ei diroedd.[[cite:pk-idwal-dwb]]"),
+])
