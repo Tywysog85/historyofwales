@@ -7,1251 +7,1448 @@
  "threads": 6,
  "items": [
   {
-   "key": "need-g44-g44_gelert_grave",
+   "key": "need-g49-g49_pennant_hop",
    "urls": [
-    "https://coflein.gov.uk/en/site/302734",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20925"
+    "http://www.historyofparliamentonline.org/volume/1754-1790/member/pennant-richard-1736-1808",
+    "https://www.bbc.co.uk/history/british/abolition/slavery_business_gallery_08.shtml"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_spencer_gelert",
+   "key": "need-g49-g49_douglas_pennant_hop",
    "urls": [
-    "https://literaryballadarchive.com/en/36-1740-1799-en/585-william-robert-spencer-1769-1835.html",
-    "https://literaryballadarchive.com/wp-content/uploads/Spencer_1_Beth_Gelert_ff.pdf"
+    "https://membersafter1832.historyofparliamentonline.org/members/1507"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_borrow_wildwales_gelert",
+   "key": "need-g50-g50_gwenllian_battlecry",
    "urls": [
-    "https://www.gutenberg.org/files/648/648-0.txt#from=250000"
+    "https://cadw.gov.wales/sites/default/files/2019-05/Gwenllian_EN.pdf",
+    "https://www.iwa.wales/agenda/2013/08/gwenllians-tragic-tale-of-resistance-in-medieval-wales/",
+    "https://www.kidwellylocalhistorysociety.org.uk/?p=1085"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_lbs_vol2_celert",
+   "key": "need-g52-g52_jim_griffiths_architect_of_the_welfare_state",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt#from=250000"
+    "https://nation.cymru/news/event-to-commemorate-wales-forgotten-architect-of-the-welfare-state"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_lydney_report",
+   "key": "need-g52-g52_brunt_ice_shelf_bas_halley_history",
    "urls": [
-    "https://library.oapen.org/handle/20.500.12657/50813",
-    "https://library.oapen.org/bitstream/id/a8314b9c-1a5d-4962-afd3-34c8a5b30cdf/9780854312191.pdf",
-    "https://library.oapen.org/bitstream/id/a8314b9c-1a5d-4962-afd3-34c8a5b30cdf/9780854312191.pdf#from=300000"
+    "https://www.bas.ac.uk/about/about-bas/history/british-research-stations-and-refuges/halley-z/",
+    "https://apc.antarctica.ac.uk/news/archive/place-name-of-the-month"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_dwynwen_more",
+   "key": "need-g52-g52_t_e_lawrence_oxford_magdalen_and_snowdon_lodge",
    "urls": [
-    "https://cadw.gov.wales/sites/default/files/2019-05/Santes_Dwynwen_EN_0.pdf",
-    "https://cadw.gov.wales/visit/whats-on/women-through-ages/santes-dwynwen",
-    "https://www.peoplescollection.wales/story/378156"
+    "https://lawrenceinfragments.magd.ox.ac.uk/lawrence-in-the-archaeological-world/",
+    "https://lawrenceinfragments.magd.ox.ac.uk/",
+    "https://snowdonlodge.co.uk/birthplace-of-lawrence-of-arabia/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_myddfai_more",
+   "key": "need-g53-g53_treuddyn",
    "urls": [
-    "https://archives.library.wales/index.php/pughe-john-1815-1874",
-    "https://wellcomecollection.org/works/tpxu92k3",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10957"
+    "https://www.peoplescollection.wales/collections/377964",
+    "https://www.heritagefund.org.uk/cy/node/55913"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_cadair_more",
+   "key": "need-g53-g53_rhysdavies2",
    "urls": [
-    "https://naturalresources.wales/days-out/places-to-visit/north-west-wales/cadair-idris-national-nature-reserve/?lang=en",
-    "https://coflein.gov.uk/en/site/423393"
+    "https://www.spectator.com.au/2013/11/rhys-davies-by-meic-stephens-review/",
+    "https://archives.library.wales/index.php/rhys-davies-trust-archive",
+    "https://pnreview.co.uk/archive/letter-from-wales/2119"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_rcahmw_cantre_full",
+   "key": "need-g53-g53_rhysdavies_nlw",
    "urls": [
-    "https://rcahmw.gov.uk/submerged-forests-shipwrecks-and-sarns-exploring-the-mythical-kingdom-of-cantrer-gwaelod/"
+    "https://archives.library.wales/index.php/davies-rhys-1901-1978"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_watkins_life",
+   "key": "need-g54-g54_mlg_libhist",
    "urls": [
-    "https://htt.herefordshire.gov.uk/herefordshires-past/the-post-medieval-period/herefordshire-life/guest-author-essay-alfred-watkins-1855-to-1935",
-    "https://www.woolhopeclub.org.uk/club/woolhope-people/alfred-watkins",
-    "https://herefordshirehistory.org.uk/archive/alfred-watkins-collection"
+    "https://liberalhistory.org.uk/?p=1430",
+    "https://liberalhistory.org.uk/wp-content/uploads/2014/10/25_jones_a_breach_in_the_family.pdf"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_piper_1882",
+   "key": "need-g54-g54_mlg_wen_plaque",
    "urls": [
-    "https://www.woolhopeclub.org.uk/system/files/documents/transaction/1881-1882-woolhope-club-transactions_1.pdf#from=500000"
+    "https://wenwales.org.uk/en/welsh-women/lady_megan_lloyd-george/",
+    "https://purpleplaques.wales/purple-plaque-stories/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_golden_road",
+   "key": "need-g54-g54_mlg_walesonline50_full",
    "urls": [
-    "https://www.pembrokeshirecoast.wales/things-to-do/walking-in-the-park/web-walks/the-golden-road/",
-    "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/09/the_golden_road.pdf"
+    "https://www.walesonline.co.uk/news/wales-news/50-greatest-welsh-men-women-11431779"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_pumlumon_cairns",
+   "key": "need-g54-g54_mlg_gazette_ch",
    "urls": [
-    "https://coflein.gov.uk/en/site/275659",
-    "https://coflein.gov.uk/en/site/303678"
+    "https://www.thegazette.co.uk/London/issue/43981/supplement/5786"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_llanwrthwl_stone",
+   "key": "need-g54-g54_ejw_mactutor_aber",
    "urls": [
-    "https://cpat.org.uk/Archive/churches/brecon/16894.htm",
-    "https://coflein.gov.uk/en/site/421234"
+    "https://mathshistory.st-andrews.ac.uk/Biographies/Williams_Evan/",
+    "https://www.aber.ac.uk/en/rbi/research/150-research-innovation-stories/case-studies/prof-andrew-evans-1.html",
+    "https://physicshistory.org.uk/men/WEJ.htm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_ysbyty_cynfyn",
+   "key": "need-g54-g54_ejw_royalsoc_bbc",
    "urls": [
-    "https://coflein.gov.uk/en/site/400479",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=83327"
+    "https://makingscience.royalsociety.org/people/na3701/evan-james-williams",
+    "https://genome.ch.bbc.co.uk/f410dbdceee00e45ed76b801d4c1c14a"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_rudston",
+   "key": "need-g54-g54_trh_arwel_dwb",
    "urls": [
-    "https://historicengland.org.uk/listing/the-list/list-entry/1013621",
-    "https://historicengland.org.uk/listing/the-list/list-entry/1083402"
+    "https://biography.wales/article/s10-HUGH-ARW-1909",
+    "https://bywgraffiadur.cymru/article/c10-HUGH-ARW-1909"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_skirrid_chapel",
+   "key": "need-g54-g54_ceri_tate_stirling",
    "urls": [
-    "https://coflein.gov.uk/en/site/306440",
-    "https://journals.library.wales/view/1127665/1128385/56"
+    "https://www.tate.org.uk/art/artists/ceri-richards-1836",
+    "https://collections.stir.ac.uk/?p=8041"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_lockyer_1906",
+   "key": "need-g54-g54_waldo_dwb_full",
    "urls": [
-    "https://www.gutenberg.org/files/62342/62342-h/62342-h.htm"
+    "https://biography.wales/article/s11-WILL-WAL-1904",
+    "https://bywgraffiadur.cymru/article/c11-WILL-WAL-1904",
+    "https://coflein.gov.uk/en/site/308733"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_michell_obit",
+   "key": "need-g54-g54_idris_bells_memorial",
    "urls": [
-    "https://www.theguardian.com/books/2009/may/06/john-michell-obituary"
+    "https://publications.parliament.uk/pa/cm200910/cmhansrd/cm100225/debtext/100225-0015.htm",
+    "https://www.walesonline.co.uk/news/wales-news/fresh-memorial-to-miner-poet-idris-2315472",
+    "https://www.bbc.co.uk/webarchive/https:%2F%2Fwww.bbc.co.uk%2Fblogs%2Fwales%2Fentries%2Fd167d8a1-5a27-36af-aa9f-53adbf6f0838"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_mac_tryweryn_more",
+   "key": "need-g54-g54_idris_dylan_broadcast",
    "urls": [
-    "https://www.iwa.wales/?p=20098",
-    "https://www.cambrian-news.co.uk/news/death-of-one-of-tryweryn-bombers-a-great-loss-96787"
+    "https://archive.org/details/quiteearlyonemor0000dyla_g8h2/page/148/mode/2up"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_jenkins_bio",
+   "key": "need-g54-g54_glyn_indep_obit_full",
    "urls": [
-    "https://archiveshub.ac.uk/search/archives/656cc782-8913-3c5e-9af7-109370aacd12",
-    "https://archivestest.library.wales/index.php/jenkins-john-barnard-1933",
-    "https://www.pressreader.com/uk/caernarfon-herald/20190626/281651076642977"
+    "https://www.independent.co.uk/news/people/obituary-glyn-jones-1615167.html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_alders_mac",
+   "key": "need-g54-g54_emlyn_obits",
    "urls": [
-    "https://www.pressreader.com/uk/wales-on-sunday/20190623/281913069642025",
-    "https://dev.morningstaronline.co.uk/node/162622",
-    "https://web.archive.org/web/20240302005302/https://www.cambrian-news.co.uk/news/horlicks-bombs-and-kamikaze-dogs-new-book-reveals-plans-to-disrupt-investiture-604584"
+    "https://www.latimes.com/archives/la-xpm-1987-09-26-mn-2513-story.html",
+    "https://www.theatermania.com/london-theater/news/08-2009/emlyn-williams-the-druids-rest-revived-at-finborou_20747.html",
+    "https://www.nationaltheatre.org.uk/shows/the-corn-is-green"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_fwa_trial",
+   "key": "need-g54-g54_grace_tycerdd",
    "urls": [
-    "https://www.independent.co.uk/news/people/news/dafydd-burns-member-of-the-free-wales-army-who-walked-free-from-court-in-1969-after-being-kept-in-solitary-confinement-9746743.html",
-    "https://www.walesonline.co.uk/news/wales-news/cayo-evans-mental-age-about-2404687"
+    "https://www.tycerdd.org/grace-williams",
+    "https://britishmusiccollection.org.uk/composer/grace-williams",
+    "https://www.classicfm.com/discover-music/women-in-music/grace-williams-welsh-female-composer/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g44-g44_cayo_remembered",
+   "key": "need-g55-g55_vwat_1",
    "urls": [
-    "https://biography.wales/article/s10-CAYO-JUL-1937",
-    "https://www.walesonline.co.uk/business/business-news/first-look-inside-brand-new-14783036"
+    "https://www.bbc.co.uk/blogs/wales/posts/vernon_watkins_swanseas_other_poet",
+    "https://www.walesonline.co.uk/news/wales-news/dylan-thomas-pal-codebreaker-poet-8018052",
+    "https://www.theguardian.com/books/2025/feb/05/gwen-watkins-obituary"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_dumbarton_hes",
+   "key": "need-g55-g55_vwat_2",
    "urls": [
-    "https://www.historicenvironment.scot/visit-a-place/places/dumbarton-castle/history/",
-    "https://www.historicenvironment.scot/visit-a-place/places/dumbarton-castle/"
+    "https://www.poetryfoundation.org/poets/vernon-watkins",
+    "https://www.swansea.gov.uk/article/10216/Poet-and-codebreaker-honoured-with-blue-plaque",
+    "https://www.theguardian.com/books/2014/nov/03/poem-of-the-week-three-harps-vernon-watkins"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_cymmrodor9_harleian",
+   "key": "need-g55-g55_rmil_1",
    "urls": [
-    "https://archive.org/stream/ycymmrodor09cymmuoft/ycymmrodor09cymmuoft_djvu.txt#from=100000"
+    "https://www.nytimes.com/1986/03/11/obituaries/ray-milland-dies-won-oscar-for-lost-weekend.html",
+    "https://www.chicagotribune.com/1986/03/11/ray-milland-78-oscar-winning-actor/",
+    "https://www.itv.com/news/wales/2026-03-06/wales-first-oscar-winner-blue-plaque-unveiled-for-hollywood-legend-ray-milland"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_adomnan_columba",
+   "key": "need-g55-g55_rmil_2",
    "urls": [
-    "https://sourcebooks.fordham.edu/basis/columba-e.asp"
+    "https://www.oscars.org/oscars/ceremonies/1946",
+    "https://www.festival-cannes.com/en/f/the-lost-week-end/",
+    "https://goldenglobes.com/person/ray-milland/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_bede_4_5",
+   "key": "need-g55-g55_rmil_3",
    "urls": [
-    "https://sourcebooks.fordham.edu/basis/bede-book4.asp",
-    "https://sourcebooks.fordham.edu/basis/bede-book5.asp"
+    "https://householdcavalry.co.uk/app/uploads/sites/2/2021/06/Not-a-Lot-of-People-Know-This-Podcast-7-text.pdf",
+    "https://www.walesonline.co.uk/news/local-news/hollywood-star-ray-close-links-1808277",
+    "https://walkoffame.com/ray-milland/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_llanbabo",
+   "key": "need-g55-g55_ebow_1",
    "urls": [
-    "https://coflein.gov.uk/en/site/91214"
+    "https://www.science.org.au/fellowship/fellows/biographical-memoirs/edward-george-bowen-1911-1991",
+    "https://adb.anu.edu.au/biography/bowen-edward-george-17857",
+    "https://csiropedia.csiro.au/bowen-edward-george-taffy/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_llaneugrad",
+   "key": "need-g55-g55_ebow_2",
    "urls": [
-    "https://coflein.gov.uk/en/site/33255/",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5372"
+    "https://www.bbc.com/news/uk-wales-south-west-wales-34660799"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_llanallgo",
+   "key": "need-g55-g55_gwev_1",
    "urls": [
-    "https://coflein.gov.uk/en/site/43604",
-    "https://heritage.churchinwales.org.uk/church-heritage-record-st-gallgo-llanallgo-2165"
+    "https://welshicons.org/?p=16714",
+    "https://www.pressreader.com/uk/western-mail/20160722/281878707727153"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_lbs_vol2_part2",
+   "key": "need-g55-g55_hgri_1",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt#from=250000"
+    "https://biography.wales/search?query=Hugh%20Emrys%20Griffith&lang[]=en",
+    "https://biography.wales/search?query=Elen%20Roger%20Jones&lang[]=en"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_lbs_vol2_part5",
+   "key": "need-g55-g55_hgri_2",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt#from=1000000"
+    "https://www.screenonline.org.uk/people/id/497454/index.html",
+    "https://www.oscars.org/oscars/ceremonies/1960",
+    "https://time.com/archive/6808236/actors-squire-hugh/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_llaneilian",
+   "key": "need-g55-g55_rst_1",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5730",
-    "https://heritage.churchinwales.org.uk/church-heritage-record-st-eilian-llaneilian-2535",
-    "https://coflein.gov.uk/en/site/302480"
+    "https://biography.wales/article/s12-THOM-STU-1913",
+    "https://www.independent.co.uk/news/r-s-thomas-nominated-for-nobel-prize-1590561.html",
+    "https://www.bangor.ac.uk/rs-thomas-study-centre"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_llaneilian_2",
+   "key": "need-g55-g55_rst_2",
    "urls": [
-    "https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_858_compressed.pdf",
-    "https://www.pointlynaslighthouse.com/the-lighthouse.php"
+    "https://www.lannan.org/literary/detail/r.-s.-thomas/literary-award/",
+    "https://www.westminster-abbey.org/abbey-commemorations/commemorations/r-s-thomas"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_devon_flag",
+   "key": "need-g55-g55_tfar_1",
    "urls": [
-    "https://www.bbc.co.uk/devon/news_features/2003/flap_over_flag.shtml",
-    "https://www.flaginstitute.org/wp/?p=725"
+    "https://trove.nla.gov.au/newspaper/article/157883212"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_llanbedrog",
+   "key": "need-g55-g55_gwth_1",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=4297"
+    "https://biography.wales/search?query=Gwyn%20Thomas%201913&lang[]=en",
+    "https://www.newtheatrecardiff.co.uk/about-the-new-theatre/art-@-the-new-theatre/",
+    "https://www.valeofglamorgan.gov.uk/Documents/Enjoying/Visit%20the%20Vale/Ambassador-Pack---Arts-&-Crafts.pdf"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_pagur",
+   "key": "need-g55-g55_dyth_1",
    "urls": [
-    "https://www.maryjones.us/ctexts/bbc31.html"
+    "https://www.dylanthomas.com/dylan-thomas-trails/west-wales/fernhill/",
+    "https://sites.google.com/site/dylanthomaspeninsularity/a-true-childhood-dylan-s-peninsularity"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_geraint_guest",
+   "key": "need-g55-g55_dyth_2",
    "urls": [
-    "https://www.maryjones.us/ctexts/geraint.html"
+    "https://www.westminster-abbey.org/our-history/people/dylan-thomas",
+    "https://heritage.churchinwales.org.uk/church-heritage-record-st-martin-laugharne-2987",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9624"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_bonedd",
+   "key": "need-g55-g55_dyth_3",
    "urls": [
-    "https://www.maryjones.us/ctexts/bonedd.html"
+    "https://www.swansea.gov.uk/dylanthomascentre",
+    "https://www.dylanthomas.com/dylan-thomas-trails/swansea/dylan-thomas-centre/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_rhun_arfon",
+   "key": "need-g55-g55_tllj_1",
    "urls": [
-    "https://www.maryjones.us/ctexts/rhun.html"
+    "https://archives.library.wales/index.php/iolo-jones-welsh-chess-union-archive",
+    "https://welshchessunion.uk/?p=12690",
+    "https://archives.library.wales/index.php/welsh-chess-union-archive"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_treasures",
+   "key": "need-g55-g55_alew_1",
    "urls": [
-    "https://www.maryjones.us/ctexts/thirteentreasures.html"
+    "https://biography.wales/article/s2-LEWI-ALU-1915",
+    "https://archives.library.wales/index.php/alun-lewis-1915-1944",
+    "https://www.library.wales/about-nlw/press-and-news/press-releases/2015-press-releases/rediscovering-lost-novel-of-leading-second-world-war-writer-alun-lewis"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_peniarth28_b",
+   "key": "need-g55-g55_alew_2",
    "urls": [
-    "https://www.library.wales/index.php?id=252",
-    "https://codecs.vanhamel.nl/Huws_1988",
-    "https://blackwells.co.uk/bookshop/product/Peniarth-28-by-Daniel-Huws-National-Library-of-Wales/9781862250673"
+    "https://casgliadywerin.cymru/sites/default/files/chs04882AlunLewisCGSpupilandwarpoet_0.pdf",
+    "https://www.cvhs.org.uk/GwenoLewis/GwenoLewis.html",
+    "https://www.library.wales/discover-learn/digital-exhibitions/archives/alun-lewis-papers-poetry-ms-1"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_wcd_part01",
+   "key": "need-g55-g55_rdah_1",
    "urls": [
-    "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt"
+    "https://www.visitwales.com/things-do/culture/cultural-activites/roald-dahls-wales",
+    "https://www.bbc.co.uk/wales/arts/sites/roald-dahl/pages/biography.shtml",
+    "https://biography.wales/search?query=Roald%20Dahl&lang[]=en"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_wcd_part02",
+   "key": "need-g55-g55_rdah_2",
    "urls": [
-    "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt#from=250000"
+    "https://news.bbc.co.uk/1/hi/wales/south_east/8253467.stm",
+    "https://www.bbc.co.uk/news/uk-wales-33408745",
+    "https://www.bbc.co.uk/news/uk-wales-17337146"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_wcd_part03",
+   "key": "need-g55-g55_rdah_3",
    "urls": [
-    "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt#from=500000"
+    "https://www.roalddahl.com/roald-dahl/timeline",
+    "https://www.roalddahl.com/roald-dahl/about",
+    "https://news.bbc.co.uk/2/hi/entertainment/5341084.stm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_wcd_part04",
+   "key": "need-g55-g55_kyff_1",
    "urls": [
-    "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt#from=750000"
+    "https://biography.wales/article/s10-WILL-KYF-1918",
+    "http://news.bbc.co.uk/1/hi/wales/north_west/5305760.stm",
+    "http://news.bbc.co.uk/1/hi/wales/north_west/5310570.stm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_wcd_part05",
+   "key": "need-g55-g55_kyff_2",
    "urls": [
-    "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt#from=1000000"
+    "http://news.bbc.co.uk/1/hi/wales/north_west/5330578.stm",
+    "http://news.bbc.co.uk/1/hi/wales/6958502.stm",
+    "https://www.theguardian.com/news/2006/sep/04/guardianobituaries.artsobituaries"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_wcd_part06",
+   "key": "need-g56-g56_secombe_guardian_news_full",
    "urls": [
-    "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt#from=1250000"
+    "https://www.theguardian.com/uk/2001/apr/11/1"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_wcd_part07",
+   "key": "need-g56-g56_secombe_obits",
    "urls": [
-    "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt#from=1500000"
+    "https://www.theguardian.com/news/2001/apr/12/guardianobituaries1",
+    "https://www.telegraph.co.uk/news/obituaries/1315822/Sir-Harry-Secombe.html",
+    "https://www.telegraph.co.uk/news/uknews/1316865/Flowers-and-fond-farewells-for-Sir-Harry.html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_wcd_part08",
+   "key": "need-g56-g56_cooper_caerphilly",
    "urls": [
-    "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt#from=1750000"
+    "https://www.caerphilly.gov.uk/chronicle/english/diggingdeeper/famousfaces/tommycooper.htm",
+    "https://news.bbc.co.uk/2/hi/uk_news/wales/7260219.stm",
+    "https://www.theguardian.com/uk/2005/jan/02/arts.artsnews"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_wcd_part09",
+   "key": "need-g56-g56_cooper_plaque",
    "urls": [
-    "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt#from=2000000"
+    "https://www.english-heritage.org.uk/visit/blue-plaques/tommy-cooper/",
+    "https://www.english-heritage.org.uk/about/search-news/tommy-cooper-blue-plaque-unveiling/",
+    "https://www.theguardian.com/culture/shortcuts/2016/dec/05/tommy-cooper-fez-much-more-than-prop"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_wcd_part10",
+   "key": "need-g56-g56_beasley",
    "urls": [
-    "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt#from=2250000"
+    "https://www.iwa.wales/agenda/2012/10/the-rosa-parks-of-the-welsh-language-movement/",
+    "https://www.llanellich.org.uk/2-uncategorised/331-beasley-family-bp-unveil",
+    "https://www.golwg360.com/newyddion/cymru/82416-eileen-beasley-wedi-marw"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_wcd_part11",
+   "key": "need-g56-g56_dwb_diversity",
    "urls": [
-    "https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt#from=2500000"
+    "https://biography.wales/amrywedd"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_merfynjones_retry_1",
+   "key": "need-g56-g56_gevans",
    "urls": [
-    "https://wrap.warwick.ac.uk/2465/1/WRAP_THESIS_Jones_1975.pdf"
+    "https://archive.seattletimes.com/archive/19920921/1514253/sir-geraint-evans-opera-star",
+    "https://www.cambrian-news.co.uk/news/remembering-opera-singer-geraint-evans-on-what-would-have-been-his-100th-birthday-510427",
+    "https://www.britannica.com/biography/Geraint-Evans"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_merfynjones_retry_2",
+   "key": "need-g56-g56_abse_obits",
    "urls": [
-    "https://wrap.warwick.ac.uk/2465/1/WRAP_THESIS_Jones_1975.pdf#from=250000"
+    "https://www.theguardian.com/books/2014/sep/29/dannie-abse",
+    "https://www.library.wales/news/article/dannie-and-his-coat-of-many-colours-the-multi-faceted-poet",
+    "https://literature.britishcouncil.org/writer/dannie-abse"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_merfynjones_retry_3",
+   "key": "need-g56-g56_abse_more",
    "urls": [
-    "https://wrap.warwick.ac.uk/2465/1/WRAP_THESIS_Jones_1975.pdf#from=500000"
+    "https://rsliterature.org/fellow/dannie-abse-4/",
+    "https://www.thegazette.co.uk/London/issue/60009/supplement/6",
+    "https://peoplescollection.wales/node/2065576"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_bargain",
+   "key": "need-g56-g56_ashley_dwb",
    "urls": [
-    "https://hwb.gov.wales/api/storage/75e70125-7b2e-43d5-8130-38bb02c0dd06/QuarriesofNorthWales2.pdf",
-    "https://victorianweb.org/technology/ir/jones.html",
-    "https://research.bangor.ac.uk/portal/files/36058836/263662.pdf"
+    "https://biography.wales/article/s15-MOUN-LAU-1925",
+    "https://bywgraffiadur.cymru/article/c15-MOUN-LAU-1925"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g45-g45_pantdreiniog",
+   "key": "need-g56-g56_ashley_more",
    "urls": [
-    "https://ukscs.coop/pages/journal-of-co-operative-studies-53-3-30-35",
-    "https://archifau.llyfrgell.cymru/index.php/north-wales-quarries-ltd-reports",
-    "https://calmview.bangor.ac.uk/CalmView/rdf/catalog/PFA/15/7/2/61"
+    "https://www.nytimes.com/1985/09/18/world/laura-ashley-british-designer-is-dead-at-60.html",
+    "https://www.ashleyfamilyfoundation.org.uk/our-history",
+    "https://web.archive.org/web/20180917132152/http://www.lauraashley.com/uk/about-laura-ashley/heritage/page/heritage"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_gwydir_search",
+   "key": "need-g56-g56_burton_more",
    "urls": [
-    "https://archive.org/advancedsearch.php?q=title%3A%28gwydir+family%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json"
+    "https://www.gov.uk/government/news/burtons-star-will-never-fade-says-welsh-secretary",
+    "https://www.swansea.ac.uk/library/archive-and-research-collections/richard-burton-archives/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_pennant_fwyall",
+   "key": "need-g56-g56_jmt_cam",
    "urls": [
-    "https://quod.lib.umich.edu/e/ecco/004889634.0001.002/1:5.1?rgn=div2;view=fulltext"
+    "https://www.ch.cam.ac.uk/news/professor-sir-john-meurig-thomas-1932-2020",
+    "https://www.pet.cam.ac.uk/node/369",
+    "https://www.rigb.org/node/2572"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_rhisierdyn",
+   "key": "need-g56-g56_jmt_more",
    "urls": [
-    "https://repository.uwtsd.ac.uk/id/eprint/2527/",
-    "https://repository.uwtsd.ac.uk/id/eprint/2527/1/Cyfres%20Beirdd%20yr%20Uchelwyr%2002%20Gwaith%20Sefnyn%20%281995%29.pdf",
-    "https://repository.uwtsd.ac.uk/id/eprint/2527/1/Cyfres%20Beirdd%20yr%20Uchelwyr%20%2802%29%20Gwaith%20Sefnyn%20%281995%29.pdf"
+    "https://www.iucr.org/news/newsletter/volume-28/number-4/sir-john-meurig-thomas-1932-2020",
+    "https://www.learnedsociety.wales/?p=17608",
+    "https://www.chemistryworld.com/4012841.article"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_hopcyn_cymmrodorion",
+   "key": "need-g56-g56_reardon",
    "urls": [
-    "https://www.cymmrodorion.org/the-transactions/hopcyn-ap-tomas-llyfrgell-genedlaethol-y-nysforgan/3_hopcyn-ap-thomas/",
-    "https://www.cymmrodorion.org/cy/product/hopcyn-ap-tomas-llyfrgell-genedlaethol-y-nysforgan"
+    "https://www.theguardian.com/sport/2024/jul/21/ray-reardon-obituary",
+    "https://www.bbc.com/sport/snooker/articles/cze65163222o",
+    "https://www.bbc.co.uk/sport/snooker/articles/cjewjqnqwv4o"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_caeo_ogs",
+   "key": "need-g56-g56_reardon_more",
    "urls": [
-    "https://www.owain-glyndwr.wales/key_location_details/23_llandovery-m.html"
+    "https://www.bbc.com/sport/snooker/37495257",
+    "https://news.bbc.co.uk/sport2/hi/other_sports/snooker/2953737.stm",
+    "https://news.bbc.co.uk/sport2/hi/other_sports/snooker/3677833.stm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_henry5",
+   "key": "need-g56-g56_baker_bfi",
    "urls": [
-    "https://archive.org/stream/henryvtypicalmed00kinguoft/henryvtypicalmed00kinguoft_djvu.txt",
-    "https://www.royal.uk/henry-v"
+    "https://www.bfi.org.uk/lists/stanley-baker-10-essential-films"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_gwerful",
+   "key": "need-g56-g56_cmorgan",
    "urls": [
-    "https://adnoddau.s3.eu-west-2.amazonaws.com/Beirdd/19+Gwaith+Gwerful+Mechain.pdf"
+    "https://www.lionsrugby.com/en/news/cliff-morgan-obituary",
+    "https://www.wru.wales/2013/08/welsh-legend-cliff-morgan-dies"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_gregory",
+   "key": "need-g56-g56_sphi",
    "urls": [
-    "https://archive.org/stream/historicalcolle01greggoog/historicalcolle01greggoog_djvu.txt#from=250000",
-    "https://archive.org/stream/historicalcolle01greggoog/historicalcolle01greggoog_djvu.txt#from=500000"
+    "https://nation.cymru/culture/sian-phillips-at-90-to-air-on-bbc-on-saint-davids-day/",
+    "https://www.gov.uk/government/news/new-years-honours-2016",
+    "https://news.bbc.co.uk/2/hi/uk_news/wales/mid_/6702175.stm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_edmwnd_search",
+   "key": "need-g56-g56_ddav_obits",
    "urls": [
-    "https://archive.org/advancedsearch.php?q=%22Dafydd+ab+Edmwnd%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json"
+    "https://www.theguardian.com/news/2000/jun/02/guardianobituaries2",
+    "https://www.nytimes.com/2000/06/04/business/donald-w-davies-75-dies-helped-refine-data-networks.html",
+    "https://www.npl.co.uk/people/donald-davies"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_gruffudd_ap_maredudd",
+   "key": "need-g56-g56_ddav_memoir",
    "urls": [
-    "https://repository.uwtsd.ac.uk/id/eprint/2570/1/Cyfres%20Beirdd%20yr%20Uchelwyr%20%2824%29%20Gwaith%20Gruffudd%20ap%20Maredudd%20%282003%29.pdf"
+    "https://royalsocietypublishing.org/doi/10.1098/rsbm.2002.0006",
+    "https://www.bbc.com/news/uk-wales-23446159",
+    "https://www.internethalloffame.org/inductees/donald-davies"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_llgoch_hopcyn",
+   "key": "need-g56-g56_hoddinott_guardian_full",
    "urls": [
-    "https://repository.uwtsd.ac.uk/id/eprint/2545/1/Cyfres%20Beirdd%20yr%20Uchelwyr%20%2810%29%20Gwaith%20Llywelyn%20Goch%20ap%20Meurig%20Hen%20%281998%29.pdf"
+    "https://www.theguardian.com/music/2008/mar/14/obituaries.mainsection"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_sionyglyn",
+   "key": "need-g56-g56_jcharles_uefa",
    "urls": [
-    "https://orca.cardiff.ac.uk/58846/1/2014hopwoodhgmphil.pdf"
+    "https://www.uefa.com/newsfiles/130279.pdf",
+    "https://www.uefa.com/news-media/news/019a-0f84540fb5b6-d1766498fc7b-1000--welsh-legend-charles-passes-away",
+    "https://uefa.com/news-media/news/019a-0f84541fef5f-117c9cb651c0-1000--il-buon-gigante-remembered"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_guto_swansea",
+   "key": "need-g56-g56_campbell_statue",
    "urls": [
-    "https://gutoswales.swansea.ac.uk/gutoswales/ygad-100mlynedd-guto.php"
+    "https://www.theguardian.com/uk-news/2021/sep/29/wales-honours-betty-campbell-first-black-headteacher",
+    "https://www.bbc.co.uk/news/uk-wales-58721710",
+    "https://www.theguardian.com/football/blog/2022/nov/21/waless-football-revolution-is-born-of-tears-pride-fan-culture-and-radical-history"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_guto_fulton",
+   "key": "need-g57-g57_granger",
    "urls": [
-    "https://research-information.bris.ac.uk/ws/files/390316198/Guto_r_Glyn_final.pdf"
+    "https://www.nobelprize.org/prizes/economic-sciences/2003/granger/biographical/",
+    "https://www.thebritishacademy.ac.uk/documents/1476/17_Granger.pdf",
+    "https://www.nytimes.com/2009/05/31/business/31granger.html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g46-g46_guto_titles",
+   "key": "need-g57-g57_granger2",
    "urls": [
-    "https://www.gutorglyn.net/gutorglyn/title-list"
+    "https://www.telegraph.co.uk/news/obituaries/finance-obituaries/5407598/Professor-Sir-Clive-Granger.html",
+    "https://www.nobelprize.org/prizes/economic-sciences/2003/granger/facts/",
+    "https://web.archive.org/web/2009/http://www.100welshheroes.com/en/biography/clivegranger"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_llwyd_ap_iwan",
+   "key": "need-g57-g57_mathias",
    "urls": [
-    "https://peoplescollection.wales/items/14092",
-    "https://www.peoplescollection.wales/items/531785",
-    "https://www.peoplescollection.wales/items/28264",
-    "https://peoplescollection.wales/sites/default/files/documents/from-camwy-valley.pdf",
-    "https://www.library.wales/catalogues-searching/help-to-search/bibliography/patagonia/manuscripts",
-    "https://archives.library.wales/index.php/andes",
-    "https://webs.advance.com.ar/gavirati/GaleriaPersonajes/ApiwanFenix.htm"
+    "https://www.independent.co.uk/news/people/obituary-professor-william-mathias-1536526.html",
+    "https://www.kcstudio.com/Mathias.html",
+    "https://www.chandos.net/composers/William_Mathias/1026"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_pennant_family",
+   "key": "need-g57-g57_pjg",
    "urls": [
-    "https://biography.wales/article/s-PENN-ANT-1734",
-    "https://lbs.ucl.ac.uk/lbs/person/view/2146643723",
-    "https://www.nationaltrust.org.uk/visit/wales/penrhyn-castle-and-garden/penrhyn-castle-and-slave-trade-history"
+    "https://www.library.wales/about-nlw/press-and-news/press-releases/2015-press-releases/new-exhibition-celebrates-life-of-welsh-photojournalist-who-helped-turn-public-opinion-against-vietnam-war",
+    "https://www.library.wales/catalogues-searching/about-our-collections/photographs/philip-jones-griffiths/exhibition",
+    "https://biography.wales/article/s11-GRIF-JON-1936"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_edgar_evans_portsmouth",
+   "key": "need-g57-g57_bassey1",
    "urls": [
-    "https://memorialsinportsmouth.co.uk/others/excellent/evans.htm",
-    "https://archiveshub.ac.uk/search/archives/a267e6ee-05b2-3364-ac02-fcd586e248b4"
+    "https://www.bbc.co.uk/wales/music/sites/shirley-bassey/",
+    "https://www.bbc.co.uk/wales/music/sites/history/pages/welsh-number-ones.shtml",
+    "https://www.theguardian.com/music/2009/oct/24/shirley-bassey-interview"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_cyfarthfa_furnaces_caversham",
+   "key": "need-g57-g57_bassey2",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3118",
-    "https://historicengland.org.uk/listing/the-list/list-entry/1113559"
+    "https://www.officialcharts.com/chart-news/shirley-bassey-goes-out-with-a-bang-as-her-final-album-i-owe-it-all-to-you-sets-official-chart-record__31619/",
+    "https://www.walesonline.co.uk/lifestyle/showbiz/shirley-bassey-cardiff-freedom-dame-16294322",
+    "https://www.gov.uk/government/publications/new-year-honours-list-2024-high-awards/new-year-honours-list-2024-high-awards-html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_sjw_collection",
+   "key": "need-g57-g57_bassey3",
    "urls": [
-    "https://www.library.wales/discover/digital-gallery/printed-material/yny-lhyvyr-hwnn/the-earliest-welsh-printed-book",
-    "https://www.peoplescollection.wales/items/42255"
+    "https://www.bbc.com/news/uk-wales-53669918",
+    "https://www.bbc.com/news/articles/c8v5yl6p23zo",
+    "https://www.bbc.co.uk/news/articles/cnv8j064pnjo"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_stanley_grave_statue",
+   "key": "need-g57-g57_hopkins1",
    "urls": [
-    "https://historicengland.org.uk/listing/the-list/list-entry/1029623",
-    "https://www.dailypost.co.uk/news/north-wales-news/statue-hm-stanley-unveiled-denbigh-2705694",
-    "https://www.bbc.co.uk/blogs/waleshistory/2011/01/henry_morton_stanley_statue_nick_elphick.html"
+    "https://www.bbc.co.uk/wales/arts/sites/anthony-hopkins/pages/biography.shtml",
+    "https://www.bbc.co.uk/wales/arts/sites/film/pages/actors-anthony-hopkins.shtml",
+    "https://news.bbc.co.uk/2/hi/7191143.stm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_samuel_griffith",
+   "key": "need-g57-g57_hopkins2",
    "urls": [
-    "https://adb.anu.edu.au/biography/griffith-sir-samuel-walker-445",
-    "https://www.hcourt.gov.au/artworks/portraits-of-chief-justices/sir-samuel-griffith",
-    "https://www.sclqld.org.au/judicial-papers/judicial-profiles/profiles/swgriffith"
+    "https://www.theguardian.com/film/2012/jan/23/anthony-hopkins-composing-music",
+    "https://www.independent.co.uk/news/people/profiles/how-we-met-andr-rieu-sir-anthony-hopkins-8294824.html",
+    "https://www.theguardian.com/film/1998/dec/05/features"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_dillwyn_end",
+   "key": "need-g57-g57_clarke",
    "urls": [
-    "https://biography.wales/article/s12-DILL-AMY-1845",
-    "https://www.swansea.gov.uk/AmyDillwynPurplePlaque",
-    "https://www.visitswanseabay.com/blog/2022/03/03/amy-dillwyn/",
-    "https://collections.swansea.ac.uk/s/thelifeofamydillwynthrougharchivalsources/page/industry"
+    "https://literature.britishcouncil.org/writer/gillian-clarke",
+    "https://gillianclarke.co.uk/home.htm",
+    "https://www.theguardian.com/books/2012/oct/23/ts-eliot-prize-poetry-shortlist"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_ysgol_emrys",
+   "key": "need-g57-g57_clarke2",
    "urls": [
-    "https://abergelepensarn.co.uk/community-resources/education/schools/ysgol-emrys-ap-iwan",
-    "https://estyn.gov.wales/education-providers/ysgol-emrys-ap-iwan/",
-    "https://emrysapiwan.conwy.sch.uk/Welcome/"
+    "https://web.archive.org/web/20120815144757/http://www.carcanet.co.uk/np75.shtml",
+    "https://londonreviewbookshop.co.uk/stock/the-gododdin-lament-for-the-fallen-gillian-clarke",
+    "https://www.scotsman.com/news/royal-honour-poet-clarke-1691653"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_ephughes",
+   "key": "need-g57-g57_ryan",
    "urls": [
-    "https://hughes.cam.ac.uk/about/history",
-    "https://hughes.cam.ac.uk/about/news/elizabethphillipshughes-carmarthen-journal",
-    "https://hughes.cam.ac.uk/about/news/happy-birthday-hughes-hall",
-    "https://gedmartin.net/martinalia-mainmenu-3/232-the-cambridge-training-college-for-women-teachers",
-    "https://newsroom.carmarthenshire.gov.wales/2025/05/uncover-carmarthen-s-past-with-new-blue-plaque-trail"
+    "https://transdiffusion.org/2008/05/11/ryan_davies/",
+    "https://web.archive.org/web/20190507111803/https://sainwales.com/store/sain/sain-scd-2372"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_robert_jones",
+   "key": "need-g57-g57_winstone",
    "urls": [
-    "https://www.rjah.nhs.uk/media/rv3nhufs/sir-robert-jones-a-brief-biography.pdf",
-    "https://www.rcseng.ac.uk/library-and-publications/library/blog/sir-robert-jones",
-    "https://livesonline.rcseng.ac.uk/biogs/E004305b.htm"
+    "https://welsh-sports-hall-of-fame.wales/hall-of-fame/howard-winstone/",
+    "https://biography.wales/article/s8-THOM-EDW-1925",
+    "https://www.dailypost.co.uk/news/local-news/ex-boxer-reveals-how-dad-trained-2670663"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_robert_jones_statue",
+   "key": "need-g57-g57_tomjones1",
    "urls": [
-    "https://www.thednrc.org.uk/seeing-is-believing/press-releases/22/Handover-of-the-gift-of-the-Defence-and-National-Rehabilitation-Centre-by-the-Duke-of-Westminster",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4536399"
+    "https://www.bbc.co.uk/wales/music/sites/tom-jones/pages/biography_05.shtml",
+    "https://www.bbc.co.uk/wales/music/sites/tom-jones/pages/biography_06.shtml",
+    "https://news.bbc.co.uk/2/hi/uk_news/wales/4853732.stm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_omedwards",
+   "key": "need-g57-g57_tomjones2",
    "urls": [
-    "https://www.library.wales/catalogues-searching/about-our-collections/printed-materials/welsh-periodicals/general-and-literary-magazines",
-    "https://nation.cymru/feature/yr-hen-iaith-part-98-a-vision-of-wales-in-words-the-early-work-of-o-m-edwards/",
-    "https://www.cymmrodorion.org/the-transactions/o-m-edwards-a-chymreictod-ysgolion-cymru/",
-    "https://estyn.gov.wales/app/uploads/2024/11/Inspection-report-Ysgol-O.M.-Edwards-2024.pdf"
+    "https://news.bbc.co.uk/2/hi/in_depth/entertainment/2000/brit_awards/625884.stm",
+    "https://www.bbc.co.uk/news/articles/c70dx3z9956o"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_clara_novello",
+   "key": "need-g57-g57_tomjones3",
    "urls": [
-    "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/novello-davies-clara-1861-1943",
-    "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/novello-davies-real-name-daviesclara"
+    "https://officialcharts.com/songs/tom-jones-green-green-grass-of-home",
+    "https://www.officialcharts.com/songs/tom-jones-delilah/",
+    "https://www.officialcharts.com/songs/tom-jones-its-not-unusual/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g49-g49_wjparry",
+   "key": "need-g57-g57_bassey4",
    "urls": [
-    "https://archiveshub.ac.uk/search/archives/5f99328a-4722-35fd-a5e6-b478a0a1d1dc",
-    "https://archiveshub.ac.uk/search/archives/b2fe4ed2-2268-3f3c-9bdd-c67fe6dd143f",
-    "https://web.archive.org/web/20240422192354/http://www.llechicymru.info/IPSLWJParry.english.htm"
+    "https://www.officialcharts.com/songs/shirley-bassey-as-i-love-you/",
+    "https://www.officialcharts.com/songs/shirley-bassey-reach-for-the-stars-climb-ev-ry-mountain/",
+    "https://www.officialcharts.com/songs/shirley-bassey-goldfinger/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g50-g50_eliseg_inscription",
+   "key": "need-g57-g57_hopkins3",
    "urls": [
-    "https://linkedopenogham.github.io/cisp-recovery/cisp/database/stone/ltysl_1.html",
-    "https://web.archive.org/web/2019/http://www.ucl.ac.uk/archaeology/cisp/database/stone/ltysl_1.html",
-    "https://codecs.vanhamel.nl/CISP_LTYSL/1"
+    "https://www.bbc.co.uk/news/uk-wales-56892612",
+    "https://www.independent.co.uk/news/anthony-hopkins-gives-pounds-1m-to-snowdon-1171083.html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g50-g50_anderson_essh_1",
+   "key": "need-g57-g57_ryan2",
    "urls": [
-    "https://archive.org/stream/cu31924028144313/cu31924028144313_djvu.txt#from=500000",
-    "https://archive.org/stream/cu31924028144313/cu31924028144313_djvu.txt#from=750000"
+    "https://web.archive.org/web/20210119201820/http://www.oxfordwelshmvc.org.uk/recordings/at%20home%20cd/panfornos.html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g50-g50_anderson_essh_2",
+   "key": "need-g58-g58_josephson",
    "urls": [
-    "https://archive.org/stream/cu31924028144313/cu31924028144313_djvu.txt#from=1000000",
-    "https://archive.org/stream/cu31924028144313/cu31924028144313_djvu.txt#from=1250000"
+    "https://www.nobelprize.org/prizes/physics/1973/josephson/biographical/",
+    "https://www.nobelprize.org/prizes/physics/1973/josephson/facts/",
+    "https://www.phy.cam.ac.uk/profile/prof-brian-josephson/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g50-g50_anderson_scottish_annals",
+   "key": "need-g58-g58_josephson2",
    "urls": [
-    "https://archive.org/stream/scottishannalsfr00andeuoft/scottishannalsfr00andeuoft_djvu.txt",
-    "https://archive.org/stream/scottishannalsfr00andeuoft/scottishannalsfr00andeuoft_djvu.txt#from=250000"
+    "https://ist-socrates.berkeley.edu/~phylabs/adv/ReprintsPDF/JOS%20Reprints/05%20-%20How%20Josephson%20Discovered%20his%20Effect.pdf",
+    "https://www.tcm.phy.cam.ac.uk/~bdj10/mm/articles/PWprofile.html",
+    "https://www.nobelprize.org/prizes/physics/1973/summary/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g50-g50_annals_ulster_871_872",
+   "key": "need-g58-g58_price",
    "urls": [
-    "https://celt.ucc.ie/published/T100001A/text441.html",
-    "https://celt.ucc.ie/published/T100001A/text442.html"
+    "https://www.theguardian.com/music/2011/jan/30/dame-margaret-price-obituary"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g50-g50_iestyn_flags",
+   "key": "need-g58-g58_kinnock",
    "urls": [
-    "https://www.flaginstitute.org/wp/flags/glamorgan/",
-    "https://www.flaginstitute.org/wp/flags/cardiff/"
+    "https://www.bbc.co.uk/wales/southeast/halloffame/public_life/neil_kinnock.shtml",
+    "https://api.parliament.uk/historic-hansard/people/mr-neil-kinnock",
+    "https://news.bbc.co.uk/onthisday/hi/dates/stories/october/2/newsid_2486000/2486483.stm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g50-g50_cardiff_records_iestyn",
+   "key": "need-g58-g58_kinnock2",
    "urls": [
-    "https://www.british-history.ac.uk/cardiff-records/vol4/pp6-47",
-    "https://www.british-history.ac.uk/cardiff-records/vol4/pp1-5"
+    "https://api.parliament.uk/historic-hansard/people/mr-neil-kinnock/1970",
+    "https://api.parliament.uk/historic-hansard/commons/1970/jul/09/regional-planning",
+    "https://news.bbc.co.uk/2/hi/uk_news/politics/3044134.stm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g50-g50_nest_novels_gdowen",
+   "key": "need-g58-g58_stevens",
    "urls": [
-    "https://archifau.llyfrgell.cymru/index.php/owen-geraint-dyfnallt-3",
-    "https://biblio.co.uk/book/nest-owen-geraint-dyfnallt/d/1376303076"
+    "https://recordcollectormag.com/articles/the-welsh-bob-dylan",
+    "https://www.westerntelegraph.co.uk/leisure/17621340.welsh-pop-legend-meic-stevens-rock-cellar/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_jel_dwbhistory",
+   "key": "need-g58-g58_cale",
    "urls": [
-    "https://www.cymmrodorion.org/wp-content/uploads/2018/06/12-THE-HISTORY-AND-FUTURE-OF-THE-DICTIONARY-OF-WELSH-BIOGRAPHY.pdf",
-    "https://biography.wales/about",
-    "https://www.library.wales/the-dictionary-of-welsh-biography/resources"
+    "https://wici.porth.ac.uk/index.php/Cale,_John",
+    "https://museum.wales/news/616/John-Cales-Dyddiau-DuDark-Days/",
+    "https://www.bbc.co.uk/news/10296804"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_jel_elegy",
+   "key": "need-g58-g58_cale2",
    "urls": [
-    "https://pnreview.co.uk/archive/letter-from-wales/8518"
+    "https://www.rockhall.com/inductees/velvet-underground",
+    "https://www.dominomusic.com/artists/john-cale"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_billyhughes",
+   "key": "need-g58-g58_ldavies",
    "urls": [
-    "https://adb.anu.edu.au/biography/hughes-william-morris-billy-6761",
-    "https://www.aph.gov.au/Visit_Parliament/Art/Stories/HMC/Prime_Ministers/William_Billy_Morris_Hughes",
-    "https://www.parliament.nsw.gov.au/members/Pages/profiles/hughes_william-morris.aspx"
+    "https://www.welshathletics.org/en/page/lynn-davies",
+    "https://www.olympics.com/en/athletes/lynn-davies"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_russell",
+   "key": "need-g58-g58_wigley",
    "urls": [
-    "https://mathshistory.st-andrews.ac.uk/Biographies/Russell/",
-    "https://www.nobelprize.org/prizes/literature/1950/russell/biographical/",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4852"
+    "https://www.partyof.wales/dafydd_wigley",
+    "https://www.dailypost.co.uk/news/north-wales-news/baron-wigley-take-seat-house-2736771",
+    "https://bangor.ac.uk/news/2023-12-11-actor-musician-and-politicians-to-be-honoured-at-bangor-universitys-winter"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_russell_wales",
+   "key": "need-g58-g58_iwan",
    "urls": [
-    "https://www.bbc.co.uk/wales/arts/sites/bertrand-russell/",
-    "https://mathshistory.st-andrews.ac.uk/Gaz/Penrhyndeudraeth/",
-    "https://mulpress.mcmaster.ca/russelljournal/article/view/1401"
+    "https://biography.wales/article/s2-JONE-CIL-1855",
+    "https://news.bbc.co.uk/2/hi/uk_news/wales/3043409.stm",
+    "https://nation.cymru/culture/dafydd-iwan-how-a-folk-hero-became-a-welsh-football-icon"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_andrews",
+   "key": "need-g58-g58_iwan2",
    "urls": [
-    "https://nation.cymru/news/final-monumental-welsh-women-statue-unveiled-in-tribute-to-campaigner-elizabeth-andrews/",
-    "https://wenwales.org.uk/en/welsh-women/elizabeth_andrews/",
-    "https://legalwales.org/en/notable-welsh-lawyers/elizabeth-andrews-1882-1960-2023-11-15"
+    "https://www.dailypost.co.uk/news/local-news/dafydd-iwan-celebrate-50-years-2652666",
+    "https://www.theguardian.com/music/2022/jun/02/dafydd-iwan-yma-o-hyd-welsh-football-anthem"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_ernestjones",
+   "key": "need-g58-g58_boyce",
    "urls": [
-    "https://psychoanalysis.org.uk/ernest-jones",
-    "https://history.rcplondon.ac.uk/inspiring-physicians/ernest-jones"
+    "https://www.swansea.ac.uk/alumni/honorary-awards/honorary-fellows/max-boyce-mbe/",
+    "https://www.bbc.co.uk/wales/music/sites/max-boyce/pages/biography.shtml",
+    "https://collections.swansea.ac.uk/s/mitchell-welsh-arts-archive/page/max_boyce"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_thomaslewis",
+   "key": "need-g58-g58_boyce2",
    "urls": [
-    "https://history.rcplondon.ac.uk/inspiring-physicians/sir-thomas-lewis",
-    "https://nature.com/articles/148624c0.pdf"
+    "https://www.maxboyce.co.uk/biog/index.htm",
+    "https://www.maxboyce.co.uk/biog/biog_2.htm",
+    "https://www.walesonline.co.uk/news/wales-news/new-version-hymns-arias-swans-1817144"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_augustus_lens",
+   "key": "need-g59-g59_sjones_bio",
    "urls": [
-    "https://warmuseum.ca/media/?p=412"
+    "https://royalsociety.org/people/steve-jones-11710/",
+    "https://sounds.bl.uk/Oral-history/Science/021M-C1672X0012XX-0001V0",
+    "https://www.independent.co.uk/voices/profile-steve-jones-almost-like-darwin-1256125.html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_whd_supertramp",
+   "key": "need-g59-g59_sjones_works",
    "urls": [
-    "https://standardebooks.org/ebooks/w-h-davies/the-autobiography-of-a-super-tramp/text/single-page"
+    "https://www.theguardian.com/science/2011/may/27/almost-like-whale-steve-jones",
+    "https://www.edge.org/3rd_culture/bios/jones.html",
+    "https://www.learnedsociety.wales/fellow/steve-jones/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_whd_supertramp2",
+   "key": "need-g59-g59_bjohn_hof",
    "urls": [
-    "https://standardebooks.org/ebooks/w-h-davies/the-autobiography-of-a-super-tramp/text/single-page#from=250000"
+    "https://welsh-sports-hall-of-fame.wales/az/barry-john/",
+    "https://www.walesonline.co.uk/sport/rugby/rugby-news/barry-john-dies-aged-79-28575447"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_whd_life",
+   "key": "need-g59-g59_rdavies_nlw",
    "urls": [
-    "https://www.victorianweb.org/authors/davies/intro.html",
-    "https://countryfile.com/people/historical-figures/william-henry-davies-welsh-poet-writer-and-super-tramp"
+    "https://archives.library.wales/index.php/ron-davies-papers-2",
+    "https://archives.library.wales/index.php/ron-davies-devolution-a-process-not-an-event",
+    "https://archifau.llyfrgell.cymru/index.php/ron-daviess-resignation-as-secretary-of-state-for-wales"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_john_siblings",
+   "key": "need-g59-g59_rdavies_bbc",
    "urls": [
-    "https://www.npg.org.uk/collections/search/person/mp02437/augustus-john",
-    "https://www.tate.org.uk/tate-etc/issue-2-autumn-2004/i-think-if-we-are-do-beautiful-pictures-we-ought-be-free-family"
+    "https://news.bbc.co.uk/2/hi/uk_news/politics/202477.stm",
+    "https://news.bbc.co.uk/1/hi/wales/2172992.stm",
+    "https://www.bbc.co.uk/news/uk-wales-11265967"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_ifw_dwbfull",
+   "key": "need-g59-g59_gedwards_hof",
    "urls": [
-    "https://biography.wales/article/s2-WILL-IFO-1881"
+    "https://welsh-sports-hall-of-fame.wales/az/sir-gareth-edwards/",
+    "https://www.britannica.com/biography/Gareth-Edwards",
+    "https://www.wru.wales/2022/11/obituary-dual-code-cap-bobby-wanbon/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_gmd_festival",
+   "key": "need-g59-g59_gedwards_more",
    "urls": [
-    "https://nation.cymru/culture/wales-oldest-classical-music-festival-returns-to-greygynog-hall",
-    "https://gwylgregynogfestival.org/"
+    "https://www.dragonsports.co.uk/rugby/news/mr-samuel-a-festive-feelgood-story-about-gareth-edwards-that-should-become-a-movie",
+    "https://www.pressreader.com/uk/angling-times-uk/20220222/284524411666785",
+    "https://www.brecon-radnor.co.uk/news/rugby-legend-rounds-off-welsh-adventure-with-beacons-visit-83861"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_gmd_press",
+   "key": "need-g59-g59_pbennett_hof",
    "urls": [
-    "https://gregynog.org/about/gregynog-press/",
-    "https://gregynog.org/about/the-davies-sisters/"
+    "https://welsh-sports-hall-of-fame.wales/az/phil-bennett/",
+    "https://www.wru.wales/2022/06/obituary-welsh-rugby-loses-twinkle-toed-benny/",
+    "https://www.world.rugby/halloffame/inductees/731"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_gmd_galleries",
+   "key": "need-g59-g59_pbennett_more",
    "urls": [
-    "https://museum.wales/cardiff/whatson/",
-    "https://museum.wales/articles/1067/The-Davies-Sisters/"
+    "https://www.wru.wales/2020/04/on-this-day-phil-bennetts-first-start-at-no10/",
+    "https://www.walesonline.co.uk/sport/rugby/rugby-news/everyones-watching-official-best-wales-24209449",
+    "https://philbennettfoundation.com/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_lrh_iod",
+   "key": "need-g59-g59_pbennett_guardian",
    "urls": [
-    "https://www.iod.com/locations/wales/news/institute-of-directors-celebrates-approval-of-lady-rhondda-statue-in-newport/"
+    "https://www.theguardian.com/sport/2022/jun/14/rugby-union-dazzling-wizard-phil-bennett-converted-plenty-to-the-oval-ball-wales-the-breakdown",
+    "https://www.thegazette.co.uk/London/issue/47418/supplement/10"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_cwe_life",
+   "key": "need-g59-g59_follett_own",
    "urls": [
-    "https://architecture.arthistoryresearch.net/architects/williams-ellis-clough",
-    "https://www.parksandgardens.org/people/bertram-clough-williams-ellis",
-    "https://www.scottisharchitects.org.uk/architect_full.php?id=207628"
+    "https://www.ken-follett.com/biography/earlyyears.html",
+    "https://ken-follett.com/downloads/biography/Ken_Follett_biography_en_1209.pdf",
+    "https://www.literaturewales.org/writers-of-wales/i/130139/desc/follett-ken/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g51-g51_cwe_port",
+   "key": "need-g59-g59_jpr_more",
    "urls": [
-    "https://portmeirion.wales/about/the-prisoner",
-    "https://portmeirion.wales/about/clough-williams-ellis",
-    "https://www.plasbrondanw.com/"
+    "https://welsh-sports-hall-of-fame.wales/az/jpr-williams/",
+    "https://news.bbc.co.uk/2/hi/uk_news/wales/4625406.stm",
+    "https://nation.cymru/news/wales-great-jpr-williams-remembered-as-rugby-revolutionary-and-family-man/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_freddie_welsh_name_and_career",
+   "key": "need-g59-g59_hopkin_own",
    "urls": [
-    "https://www.ibhof.com/pages/about/inductees/oldtimer/welsh.html"
+    "https://www.maryhopkin.com/about.html",
+    "https://www.maryhopkin.com/pages/TWTD18.html",
+    "https://www.bbc.co.uk/wales/music/sites/mary-hopkin/pages/mary-hopkin-rw.shtml"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_brunt_obituary_memoir_fog_ice_shelf",
+   "key": "need-g59-g59_hopkin_more",
    "urls": [
-    "https://www.nature.com/articles/206557a0",
-    "https://royalsocietypublishing.org/doi/pdf/10.1098/rsbm.1965.0003",
-    "https://data.aad.gov.au/aadc/gaz/scar/search_names_action.cfm?feature_name=Brunt%20Ice%20Shelf"
+    "https://www.sainwales.com/store/sain/sain-scd-2151",
+    "https://www.grammy.com/artists/mary-hopkin/3371",
+    "https://nation.cymru/culture/welsh-singer-mary-hopkin-set-to-release-new-album/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_brunt_vaisala_frequency_glossary",
+   "key": "need-g59-g59_tyler_obit",
    "urls": [
-    "https://glossary.ametsoc.org/wiki/Brunt-v%C3%A4is%C3%A4l%C3%A4_frequency"
+    "https://www.nme.com/features/music-features/obituary-bonnie-tyler-1951-2026-3956221",
+    "https://www.rollingstone.com/music/music-news/bonnie-tyler-total-eclipse-of-the-heart-dead-obituary-1235562062/",
+    "https://bonnietyler.com/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_hedd_wyn_yr_ysgwrn_and_visit_wales",
+   "key": "need-g59-g59_tyler_guardian",
    "urls": [
-    "https://yr-ysgwrn.snowdonia.gov.wales/en/history/hedd-wyn/",
-    "https://www.yrysgwrn.com/en/hedd-wyn",
-    "https://www.visitwales.com/legends/hedd-wyn"
+    "https://www.theguardian.com/lifeandstyle/2012/nov/17/bonnie-tyler-my-family-values",
+    "https://www.theguardian.com/music/2009/may/10/bonnie-tyler-husky-voice",
+    "https://www.walesonline.co.uk/news/wales-news/queens-birthday-honours-2021-wales-20793573"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_parry_williams_full_dwb_and_bardic_high_achievers",
+   "key": "need-g59-g59_gravell_more",
    "urls": [
-    "https://biography.wales/article/s10-PARR-HER-1887",
-    "https://museum.wales/blog/1134/Bardic-high-achievers/"
+    "https://www.kidwellylocalhistorysociety.org.uk/ray-gravell-a-welsh-hero/",
+    "https://barbarianfc.co.uk/player/gravell-raymond-william-robert",
+    "https://news.bbc.co.uk/2/hi/uk_news/wales/7073153.stm"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_t_e_lawrence_society_biography_and_tremadog",
+   "key": "need-g59-g59_gravell_lions",
    "urls": [
-    "https://telsociety.org.uk/?p=48",
-    "https://telsociety.org.uk/about-lawrence/places-to-visit/lawrence-family-homes/tremadog"
+    "https://www.lionsrugby.com/en/teams/mens-team/ray-gravell-RG795644",
+    "https://www.pressreader.com/uk/wales-on-sunday/20210912/281865826593980"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_t_e_lawrence_imperial_war_museum",
+   "key": "need-g60-g60_emanuel_bio",
    "urls": [
-    "https://www.iwm.org.uk/history/who-was-lawrence-of-arabia",
-    "https://www.iwm.org.uk/history/first-world-war/middle-east/t-e-lawrence"
+    "https://www.encyclopedia.com/fashion/news-wires-white-papers-and-books/emanuel-david-and-elizabeth",
+    "https://philstar.com/fashion-and-beauty/2004/05/26/251477/royal-couturier",
+    "https://nzherald.co.nz/lifestyle/how-dianas-wedding-dress-made-then-destroyed-the-couple-who-designed-it/GKW7TOTTP7X6JYXEYT7G7SI324"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_jim_griffiths_welsh_office_and_callaghan",
+   "key": "need-g60-g60_emanuel_tv",
    "urls": [
-    "https://archives.library.wales/index.php/griffiths-james-1890-2",
-    "https://www.iwa.wales/?p=30247",
-    "https://www.carmarthenshirenewsonline.com/?p=94397"
+    "https://www.rte.ie/entertainment/2013/1209/491677-kian-egan-im-a-celebrity",
+    "https://www.huffingtonpost.co.uk/2013/12/08/im-a-celebrity-final-kian-david-lucy-evicted_n_4407030.html",
+    "https://www.harpercollins.com/authors/31778/David_Emanuel/index.aspx"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_kate_roberts_full_dwb_rcahmw_cadw",
+   "key": "need-g60-g60_woosnam_hof",
    "urls": [
-    "https://biography.wales/article/s10-ROBE-KAT-1891",
-    "https://rcahmw.gov.uk/kate-roberts-and-caer-gors/",
-    "https://cadw.gov.wales/visit/places-to-visit/caer-gors"
+    "https://welsh-sports-hall-of-fame.wales/az/ian-woosnam/",
+    "https://app.europeantour.com/legends-tour/news/articles/detail/woosnam-inducted-into-welsh-sports-hall-of-fame",
+    "https://www.worldgolfhalloffame.org/members/ian-woosnam.html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_kate_roberts_nobel_nomination",
+   "key": "need-g60-g60_woosnam_career",
    "urls": [
-    "https://www.nobelprize.org/nomination/archive/show.php?id=16894"
+    "https://www.skysports.com/golf/news/12176/11054525/ian-woosnam-finally-inducted-into-world-golf-hall-of-fame",
+    "https://www.golfmonthly.com/news/tour-news/ian-woosnam-inducted-world-golf-hall-fame-finally-142733",
+    "https://www.nytimes.com/1991/04/15/sports/golf-woosnam-wins-on-18th-green.html"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_morfydd_owen_ty_cerdd_and_cardiff_university",
+   "key": "need-g60-g60_woosnam_ryder",
    "urls": [
-    "https://www.tycerdd.org/dwm-morfyddowen-eng",
-    "https://www.cardiff.ac.uk/special-collections/explore/collection/morfydd-owen"
+    "https://news.bbc.co.uk/sport1/hi/golf/5375874.stm",
+    "https://news.bbc.co.uk/sport2/hi/golf/5377382.stm",
+    "https://app.europeantour.com/dpworld-tour/news/articles/detail/emotional-europe-equal-record-victory"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_jimmy_wilde_halls_of_fame",
+   "key": "need-g60-g60_woosnam_more",
    "urls": [
-    "https://welsh-sports-hall-of-fame.wales/hall-of-fame/jimmy-wilde/",
-    "https://welsh-sports-hall-of-fame.wales/?p=482",
-    "https://www.ibhof.com/pages/about/inductees/oldtimer/wilde.html"
+    "https://www.latimes.com/archives/la-xpm-1987-12-07-sp-18176-story.html",
+    "https://www.europeantour.com/players/ian-woosnam-210/",
+    "https://www.llanymynechgolfclub.co.uk/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g52-g52_saunders_lewis_full_dwb_and_nobel",
+   "key": "need-g60-g60_southall_everton",
    "urls": [
-    "https://biography.wales/article/s10-LEWI-SAU-1893",
-    "https://www.nobelprize.org/nomination/archive/show.php?id=20553"
+    "https://efcheritagesociety.com/neville-southall-the-winding-road-from-winsford-to-goodison/",
+    "https://welsh-sports-hall-of-fame.wales/az/neville-southall/",
+    "https://www.evertonfc.com/players/n/ns/neville-southall"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g53-g53_novello_bbc",
+   "key": "need-g60-g60_southall_bbc",
    "urls": [
-    "https://www.bbc.co.uk/wales/music/sites/ivor-novello/",
-    "https://www.theguardian.com/stage/2012/aug/03/ivor-novello-musicals-simon-callow"
+    "https://news.bbc.co.uk/sport2/hi/wales/1687983.stm",
+    "https://www.bbc.com/news/uk-wales-46261909",
+    "https://www.thegazette.co.uk/London/issue/54427/supplement/23"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g53-g53_valentine_dwb_full",
+   "key": "need-g60-g60_southall_more",
    "urls": [
-    "https://biography.wales/article/s11-VALE-EDW-1893",
-    "https://bywgraffiadur.cymru/article/c11-VALE-EDW-1893"
+    "https://www.dailypost.co.uk/sport/football/football-news/wales-everton-fc-legend-reinvents-13775524",
+    "https://www.unison.org.uk/news/magazine/2017/09/goalie-fighting-save-dreams/",
+    "https://www.sportsjournalists.co.uk/other-bodies/football-writers/fascinating-read-from-loner-southall-is-a-book-apart/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g53-g53_urdd_history",
+   "key": "need-g60-g60_peters_guardian_full",
    "urls": [
-    "https://www.urdd.cymru/en/about-us/our-history/"
+    "https://www.theguardian.com/music/2025/apr/30/mike-peters-obituary"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g53-g53_owen_edwards_s4c",
+   "key": "need-g60-g60_peters_more",
    "urls": [
-    "https://www.iwa.wales/agenda/2010/09/owen-edwards-contribution-to-welsh-broadcasting/",
-    "https://www.cambrian-news.co.uk/news/tributes-paid-to-leading-light-in-urdd-movement-109501",
-    "https://www.bafta.org/heritage/in-memory-of/owen-edwards"
+    "https://www.bbc.com/news/articles/c5y7mxzn9nlo",
+    "https://thealarm.com/mike-peters/",
+    "https://lovehopestrength.org/a-personal-message-form-mike-peters/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g53-g53_djones_abbey",
+   "key": "need-g60-g60_rush_lfc",
    "urls": [
-    "https://www.westminster-abbey.org/abbey-commemorations/commemorations/poets-of-the-first-world-war"
+    "https://www.liverpoolfc.com/info/ian-rush",
+    "https://bootroom.liverpoolfc.com/history/past-players/ian-rush",
+    "https://welsh-sports-hall-of-fame.wales/az/ian-rush/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g53-g53_djones_dilworth",
+   "key": "need-g60-g60_rush_more",
    "urls": [
-    "https://www.europenowjournal.org/2017/12/21/david-jones-engraver-soldier-painter-poet-by-thomas-dilworth/",
-    "https://bac-lac.wayback.archive-it.org/web/20171107152242/http:/firstworldwar.com/poetsandprose/jones_david.htm"
+    "https://www.uefa.com/uefachampionsleague/news/0230-0e94c11a43cb-36600d97e322-1000--ambassador-ian-rush",
+    "https://www.britishasiantrust.org/support-us/ambassadors/ian-rush/",
+    "https://www.premierleague.com/players/275/Ian-Rush/overview"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g53-g53_nye_play",
+   "key": "need-g60-g60_campbell_death",
    "urls": [
-    "https://playbill.com/article/tim-prices-nye-opens-at-londons-national-theatre-march-6",
-    "https://www.manchester.ac.uk/discover/news/cnws-tim-price-unveils-new-play-at-national-theatre/"
+    "https://www.bbc.co.uk/news/articles/c0q3k04wxylo",
+    "https://blabbermouth.net/news/motorhead-guitarist-phil-campbell-dead-at-64",
+    "https://www.clashmusic.com/news/motorhead-guitarist-phil-campbell-has-died/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g53-g53_gwenallt_swansea_full",
+   "key": "need-g60-g60_campbell_more",
    "urls": [
-    "https://www-2018.swansea.ac.uk/press-office/news-archive/2016/newbiographyofgwenalltbyprofessoralanllwydlaunched.php",
-    "https://www.library.wales/about-nlw/press-and-news/press-releases/2022-press-releases/gwenallt-objects-and-manuscripts-presented-to-the-university-and-the-national-library"
+    "https://blabbermouth.net/news/motorhead-guitarist-phil-campbells-final-resting-place-revealed",
+    "https://nation.cymru/culture/the-beautiful-tribute-to-welsh-rock-legend-phil-campbell/",
+    "https://www.blabbermouth.net/news/motorhead-guitarists-phil-campbell-and-the-bastard-sons-reveal-debut-album-details/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g53-g53_peate_plaque",
+   "key": "need-g60-g60_campbell_own",
    "urls": [
-    "https://therhiwbinasociety.org/iorwerth-peate"
+    "https://www.philcampbell.net/"
    ],
    "wiki": [],
    "chars": 250000
   },
   {
-   "key": "need-g53-g53_rhysdavies",
+   "key": "need-g60-g60_weston_own",
    "urls": [
-    "https://archiveshub.ac.uk/search/archives/9978a269-85f1-3016-b127-a7ef9d050418",
-    "https://iss-www-00.swan.ac.uk/dylan-thomas-prize/dylaned/the-rhys-davies-trust/",
-    "https://archivestest.library.wales/index.php/rhys-davies-short-story-competition"
+    "https://www.simonweston.com/about-simon",
+    "https://scarfree.org.uk/ambassadors/simon-weston",
+    "https://www.caerphilly.gov.uk/chronicle/english/diggingdeeper/famousfaces/simonweston.htm"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g60-g60_weston_bbc",
+   "urls": [
+    "https://news.bbc.co.uk/2/hi/uk_news/wales/1767193.stm",
+    "https://news.bbc.co.uk/1/hi/uk/902853.stm",
+    "https://www.bbc.co.uk/news/uk-wales-17065995"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g60-g60_weston_more",
+   "urls": [
+    "https://www.lordashcroftonbravery.com/press/terribly-burned-in-the-falklands",
+    "https://news.bbc.co.uk/2/hi/uk_news/wales/3034956.stm",
+    "https://www.thegazette.co.uk/London/issue/61450/supplement/N10"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g60-g60_hughes_mufc",
+   "urls": [
+    "https://www.manutd.com/en/news/detail/transfer-tales-on-mark-hughes-and-his-return-to-man-utd",
+    "https://www.skysports.com/football/news/6963869/hughes-factfile",
+    "https://welsh-sports-hall-of-fame.wales/az/mark-hughes/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g60-g60_hughes_more",
+   "urls": [
+    "https://magazine.faw.cymru/en/cymru-v-estonia/sparky-barca-and-bayern/",
+    "https://www.planetfootball.com/in-depth/hughes-i-played-for-wales-and-bayern-on-the-same-day-i-was-knackered"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g60-g60_terfel_more",
+   "urls": [
+    "https://www.classicfm.com/artists/bryn-terfel/",
+    "https://www.classicfm.com/radio/shows/notes-hidden-britain/pictures/wales-notes-hidden-britain/welsh-mountain-railway-wales/",
+    "https://www.whatsonstage.com/west-end-theatre/news/sweeney-todd-full-cast_37282.html/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g60-g60_terfel_more2",
+   "urls": [
+    "https://www.theguardian.com/music/2016/mar/20/boris-godunov-review-royal-opera-bryn-terfel-richard-jones-1869-version",
+    "https://www.urdd.cymru/cy/eisteddfod/prosiectau-celfyddydol/gwobraur-urdd-choleg-brenhinol-cerdd-drama-cymru/",
+    "https://www.theguardian.com/music/2012/jun/26/bryn-terfel-interview"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g60-g60_jackson_sister",
+   "urls": [
+    "https://www.heart.co.uk/showbiz/celebrities/colin-jackson-sister-suzanne-packer-casualty/",
+    "https://www.hellomagazine.com/film/403090/dancing-on-ice-colin-jackson-sister-suzanne-packer"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g60-g60_rwilliams_dwb_full",
+   "urls": [
+    "https://biography.wales/article/s12-WILL-HEN-1921",
+    "https://bywgraffiadur.cymru/article/s12-WILL-HEN-1921",
+    "https://www.swansea.ac.uk/crew/raymond-williams/about-raymond-williams/"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g60-g60_rwilliams_more",
+   "urls": [
+    "https://www.theguardian.com/commentisfree/2021/sep/01/the-guardian-view-on-raymond-williams-at-100",
+    "https://www.raymondwilliamsfoundation.org.uk/",
+    "https://web.archive.org/web/20130922135530/http://www.museum.tv/archives/etv/W/htmlW/williamsray/williamsray.htm"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g60-g60_richey_more",
+   "urls": [
+    "https://www.bbc.co.uk/wales/music/sites/manic-street-preachers/pages/journal.shtml",
+    "https://www.bbc.co.uk/music/reviews/pqmq",
+    "https://www.theguardian.com/music/2008/nov/29/richey-edwards-manic-street-preachers"
+   ],
+   "wiki": [],
+   "chars": 250000
+  },
+  {
+   "key": "need-g60-g60_richey_bbc_full",
+   "urls": [
+    "https://news.bbc.co.uk/2/hi/entertainment/4210451.stm",
+    "https://www.bbc.co.uk/wales/music/sites/manic-street-preachers/pages/richey.shtml"
    ],
    "wiki": [],
    "chars": 250000
