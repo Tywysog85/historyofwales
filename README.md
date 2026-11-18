@@ -23,7 +23,8 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at [historyofwal
 - `STYLE.md`: how the site looks: colours, fonts, cards, spacing, pictures and movement.
 - `SOURCES.md`: which sources to trust first, and how to check and cite them.
 - `TODO.md`: the open jobs.
-- `SKILLS.md`: how things are done, step by step, added to each time something new is learnt.
+- `CLAUDE.md`: start here: the key rules on one page, and how to save usage.
+- `SKILLS.md`: how things are done, step by step, added to each time something new is learnt. Older, longer notes are in `notes/skills-archive.md` (read only the part you need, through the index in `SKILLS.md`).
 
 ## How it is built
 
@@ -70,11 +71,9 @@ python3 -m http.server -d _site 8000   # then open http://localhost:8000
 
 ## Publishing
 
-Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it to GitHub Pages and to Cloudflare Pages. Since 16 November 2026 the address points to Cloudflare (see SKILLS.md, "Cloudflare Pages").
+Changes are made on a branch and published by merging a pull request into `main`. Cloudflare Pages builds the site itself from `main` (`tools/cloudflare_build.sh`), every two hours when `main` has changed, so merged work goes live within about two hours (see SKILLS.md, "Publishing"). `deploy.yml` runs daily and by hand, not on every push.
 
 GitHub Actions emails are switched off in Ifan's settings. Only three real problems reach him, as a GitHub issue assigned to him (`tools/tell_ifan.sh`): the website did not go live, a page is missing from the live site, or the weekly email did not go out. Every other workflow always ends as passed (see SKILLS.md, "Emails from GitHub: only real problems").
-
-The site's address is set by `SITE_URL` in the workflow and by `src/static/CNAME`. Changes are made on a branch and published by merging a pull request into `main`.
 
 ## Visitor statistics
 
