@@ -213,15 +213,11 @@ CITES["pxs-gof-ch"] = wp("St Govan’s Chapel", "St_Govan%27s_Chapel",
 ADD["gofan"] = dict(en=[
     "## Gofan’s parish",
     "The parish above the chapel is Bosherston. Its church of St Michael and All Angels, perhaps of the twelfth century, is cross-shaped, with transepts to north and south, a west tower and a porch, and it is listed at Grade II*. Lord Cawdor restored it in 1855, and the chancel floor bears his arms in Minton tiles. It keeps a square Norman font, and in its transepts lie tomb figures of the fourteenth century.[[cite:g70-cadw-bosherston]]",
-    "## Lily ponds and sands",
-    "By the village, the Bosherston Lily Ponds and the beach of Broad Haven South are owned and cared for by the National Trust.[[cite:pxs-gof-bos]]",
     "## On the screen",
     "The chapel is built of limestone straight off the rock, part of its west wall being the cliff itself, under a modern slate roof, and it was listed at Grade I on 8 February 1996 as an important medieval pilgrimage chapel. Its setting, steeped in legend, was a fitting backdrop for the screen version of Philip Pullman’s His Dark Materials.[[cite:g70-cadw-lb-stgovan,g70-bbc-stgovan]]",
 ], cy=[
     "## Plwyf Gofan",
     "Bosherston yw’r plwyf uwchben y capel. Mae ei eglwys, eglwys Mihangel a’r Holl Angylion, o’r ddeuddegfed ganrif efallai, ar ffurf croes, gyda chroesfeydd i’r gogledd a’r de, tŵr gorllewinol a chyntedd, ac mae’n rhestredig Gradd II*. Adferodd yr Arglwydd Cawdor hi yn 1855, ac mae llawr y gangell yn dwyn ei arfau mewn teils Minton. Mae’n cadw bedyddfaen Normanaidd sgwâr, ac yn ei chroesfeydd gorwedd delwau beddau o’r bedwaredd ganrif ar ddeg.[[cite:g70-cadw-bosherston]]",
-    "## Pyllau lili a thywod",
-    "Ger y pentref, mae Pyllau Lili Bosherston a thraeth Broad Haven South yn eiddo i’r Ymddiriedolaeth Genedlaethol ac yn ei gofal.[[cite:pxs-gof-bos]]",
     "## Ar y sgrin",
     "Mae’r capel wedi’i godi o galchfaen yn syth oddi ar y graig, a rhan o’i fur gorllewinol yn glogwyn ei hun, dan do llechi modern, a rhestrwyd ef yn Radd I ar 8 Chwefror 1996 fel capel pererindod canoloesol pwysig. Roedd ei leoliad, yn llawn chwedlau, yn gefndir addas i’r addasiad sgrin o His Dark Materials gan Philip Pullman.[[cite:g70-cadw-lb-stgovan,g70-bbc-stgovan]]",
 ])
@@ -262,15 +258,11 @@ CITES["pxs-tys-pow"] = wp("Llandyssil", "Llandyssil",
 ADD["tysul"] = dict(en=[
     "## Tysul’s church",
     "Tysul chose his place well: Llandysul lies on a beautiful reach of the Teifi, in a vale shut in by bold and richly wooded heights, with a venerable bridge over the river. His church is an ancient building with a square tower at its west end, and at the entrance to the churchyard is a stone with an ancient inscription.[[cite:g02-chs-llandysul]]",
-    "## Calan Hen",
-    "Llandysul keeps a custom of its own. When eleven days were lost in the change of calendar in 1752, the old New Year’s Day, Calan Hen, fell on what is now 12 January. It was kept with a feast for the harvest workers, and the rest of the day went on a game of kicking a ball between the church porches of Llanwenog and Llandysul. In 1833 the Reverend Enoch James made the day a great gathering of the Sunday Schools from the churches within eight miles, where the children answered the catechism, sang anthems and recited the scriptures. The gathering is held to this day.[[cite:pxs-tys-lla]]",
     "## Llandyssil by Montgomery",
-    "His other church, at Llandyssil, two miles from Montgomery, stood on the hillside above the village and was rebuilt in the eighteenth century with round arched windows and dormers in its roof. When the new church was built in 1863–66 by the architect Thomas Henry Wyatt, the stone porch of the old one, with its eighteenth-century doorway, was left standing in the churchyard. In the nave of the new church, columns of polished red granite carry arches picked out in red sandstone and white limestone, and the composer Peter Warlock once played its organ.[[cite:pxs-tys-pow]]",
+    "His other church is at Llandyssil in Montgomeryshire. The old church of St Tyssil stood on the hillside south-east of the village, in a roughly round churchyard still in use, and was famous for its timber belfry. When a new church was built in 1863–66 on the north-west side of the village, there was strong feeling against pulling the old one down, and its south porch was left standing in the churchyard.[[cite:g62-lbs-tyssul,g62-cadw-oldtyssil]]",
 ], cy=[
     "## Eglwys Tysul",
     "Dewisodd Tysul ei le yn dda: saif Llandysul ar ddarn hardd o afon Teifi, mewn dyffryn wedi’i gau gan uchelderau beiddgar a choediog, a phont hybarch dros yr afon. Mae ei eglwys yn adeilad hynafol â thŵr sgwâr yn ei phen gorllewinol, ac wrth fynedfa’r fynwent mae carreg ag arysgrif hynafol arni.[[cite:g02-chs-llandysul]]",
-    "## Calan Hen",
-    "Mae gan Landysul arfer sy’n eiddo iddi hi ei hun. Pan gollwyd un diwrnod ar ddeg wrth newid y calendr yn 1752, syrthiodd yr hen Ddydd Calan, Calan Hen, ar yr hyn sydd bellach yn 12 Ionawr. Fe’i cedwid â gwledd i weithwyr y cynhaeaf, a threulid gweddill y dydd yn cicio pêl rhwng cynteddau eglwysi Llanwenog a Llandysul. Yn 1833 gwnaeth y Parchedig Enoch James y dydd yn gyfarfod mawr o Ysgolion Sul yr eglwysi o fewn wyth milltir, lle’r atebai’r plant y catecism, canu anthemau ac adrodd yr ysgrythurau. Cynhelir y cyfarfod hyd heddiw.[[cite:pxs-tys-lla]]",
     "## Llandysul ger Trefaldwyn",
-    "Safai ei eglwys arall, yn Llandysul ddwy filltir o Drefaldwyn, ar y llethr uwchben y pentref, ac fe’i hailgodwyd yn y ddeunawfed ganrif gyda ffenestri bwaog crwn a ffenestri yn ei tho. Pan godwyd yr eglwys newydd yn 1863–66 gan y pensaer Thomas Henry Wyatt, gadawyd cyntedd carreg yr hen un, â’i ddrws o’r ddeunawfed ganrif, yn sefyll yn y fynwent. Yng nghorff yr eglwys newydd, mae colofnau o wenithfaen coch caboledig yn cynnal bwâu wedi’u haddurno â thywodfaen coch a chalchfaen gwyn, a bu’r cyfansoddwr Peter Warlock yn canu ei horgan.[[cite:pxs-tys-pow]]",
+    "Mae ei eglwys arall yn Llandysul yn Sir Drefaldwyn. Safai hen eglwys Sant Tysul ar y llethr i’r de-ddwyrain o’r pentref, mewn mynwent fras gron sy’n dal i gael ei defnyddio, ac roedd yn enwog am ei chlochdy pren. Pan godwyd eglwys newydd yn 1863–66 ar ochr ogledd-orllewinol y pentref, roedd teimlad cryf yn erbyn tynnu’r hen un i lawr, a gadawyd ei phorth deheuol yn sefyll yn y fynwent.[[cite:g62-lbs-tyssul,g62-cadw-oldtyssil]]",
 ])

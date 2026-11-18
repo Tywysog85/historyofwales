@@ -259,15 +259,11 @@ CITES["pxb-dyl"] = wp("Dylan ail Don", "Dylan_ail_Don",
 ADD["dylan-ail-don"] = dict(en=[
     "## Named by Math",
     "It was Math, his great-uncle, who took the boy as his own and gave him his name. ‘I will cause this one to be baptised,’ the king said of the fine yellow-haired child, ‘and Dylan is the name I will give him.’ The moment he was baptised he made for the sea and took its nature, and so he was called Dylan Eil Ton, Sea son of Wave, though W. J. Gruffydd took eil to mean ‘like’, so that he was like a wave.[[cite:pxb-math-guest,g69-wcd-dylan]]",
-    "## A word of the tide",
-    "His name has left its mark on the language itself. The same root is found in the Welsh word dylanwad, influence, made from the prefix dy- and llanw, the flowing tide: the pull of the sea, turned into a word for the pull that one person has on another.[[cite:pxb-dyl]]",
     "## Maen Dylan",
     "Wales also remembered where he lies. The Stanzas of the Graves in the Black Book of Carmarthen place Dylan’s grave at Llanfeuno, where the wave makes a noise: that is Clynnog in Arfon. In that parish a small headland running into the sea was called Pwynt Maen Dylan, and Maen Dylan is still a name on the shore.[[cite:g69-wcd-dylan,wt-mj-graves]]",
 ], cy=[
     "## Wedi’i enwi gan Math",
     "Math, ei hen ewythr, a gymerodd y bachgen yn eiddo iddo a rhoi ei enw iddo. ‘Mi a baraf fedyddio hwn,’ meddai’r brenin am y plentyn penfelyn hardd, ‘a Dylan yw’r enw a roddaf arno.’ Y funud y’i bedyddiwyd aeth am y môr a chymryd ei anian, ac felly fe’i galwyd yn Dylan Eil Ton, mab y môr a’r don, er i W. J. Gruffydd gymryd bod eil yn golygu ‘tebyg’, fel ei fod yn debyg i don.[[cite:pxb-math-guest,g69-wcd-dylan]]",
-    "## Gair o’r llanw",
-    "Mae ei enw wedi gadael ei ôl ar yr iaith ei hun. Ceir yr un gwreiddyn yn y gair Cymraeg dylanwad, a luniwyd o’r rhagddodiad dy- a llanw: tynfa’r môr, wedi’i throi’n air am y dynfa sydd gan un person ar un arall.[[cite:pxb-dyl]]",
     "## Maen Dylan",
     "Cofiodd Cymru hefyd ble mae’n gorwedd. Mae Englynion y Beddau yn Llyfr Du Caerfyrddin yn gosod bedd Dylan yn Llanfeuno, lle mae’r don yn gwneud twrw: hynny yw Clynnog yn Arfon. Yn y plwyf hwnnw galwyd penrhyn bach sy’n rhedeg i’r môr yn Bwynt Maen Dylan, ac mae Maen Dylan yn enw ar y glannau o hyd.[[cite:g69-wcd-dylan,wt-mj-graves]]",
 ])

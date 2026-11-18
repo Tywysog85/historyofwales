@@ -42,15 +42,11 @@ ADD["buddug"] = dict(en=[
     "The general who faced her, Suetonius Paulinus, first appears in AD 42, when he put down a revolt in Mauretania in north Africa and became the first Roman to cross the Atlas mountains. He was made governor of Britain in 58, and he was attacking the Druids of Anglesey at the start of the campaigning season of 61 when the rising of the Iceni broke out.[[cite:g43-bbc-suetonius,g43-lloyd-mona]]",
     "## Victory in two languages",
     "Her name comes from the old British word boudi, victory, and so in Welsh she is Buddug, the name Theophilus Evans gave her in his Drych y Prif Oesoedd of 1716.[[cite:g37-lloyd-conquest]]",
-    "## Chosen by the people of Wales",
-    "In the eighteenth century Theophilus Evans gave her a memorable chapter of Drych y Prif Oesoedd, the popular and influential history of the early Britons. The statues in Cardiff City Hall were paid for by D. A. Thomas from 1912, and the people of Wales were asked to choose the heroes in a public competition. Buddug was among those chosen, and David Lloyd George unveiled the statues in October 1916.[[cite:pxr-boud-cy]]",
 ], cy=[
     "## Y cadfridog a wynebodd",
     "Mae’r cadfridog a’i hwynebodd, Suetonius Paulinus, yn ymddangos gyntaf yn 42 OC, pan roddodd derfyn ar wrthryfel ym Mauretania yng ngogledd Affrica a dod y Rhufeiniwr cyntaf i groesi mynyddoedd Atlas. Fe’i gwnaed yn llywodraethwr Prydain yn 58, ac roedd yn ymosod ar dderwyddon Môn ar ddechrau tymor ymgyrchu 61 pan dorrodd gwrthryfel yr Iceni allan.[[cite:g43-bbc-suetonius,g43-lloyd-mona]]",
     "## Buddugoliaeth mewn dwy iaith",
     "Daw ei henw o’r hen air Brythoneg boudi, buddugoliaeth, ac felly Buddug yw hi yn Gymraeg, yr enw a roddodd Theophilus Evans iddi yn ei Drych y Prif Oesoedd yn 1716.[[cite:g37-lloyd-conquest]]",
-    "## Wedi’i dewis gan bobl Cymru",
-    "Yn y ddeunawfed ganrif rhoddodd Theophilus Evans bennod gofiadwy iddi yn Drych y Prif Oesoedd, hanes poblogaidd a dylanwadol y Brythoniaid cynnar. Talwyd am gerfluniau Neuadd y Ddinas Caerdydd gan D. A. Thomas o 1912, a gofynnwyd i bobl Cymru ddewis yr arwyr mewn cystadleuaeth gyhoeddus. Roedd Buddug ymhlith y rhai a ddewiswyd, a dadorchuddiodd David Lloyd George y cerfluniau ym mis Hydref 1916.[[cite:pxr-boud-cy]]",
 ])
 
 # ---------------------------------------------------------------- Julius and Aaron
