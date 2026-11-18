@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Bleddyn Fardd, Gruffudd ap Gwrgenau and Phylip Brydydd in full", "Bleddyn Fardd, Gruffudd ap Gwrgenau a Phylip Brydydd yn llawn",
+     "Twenty-two more poems of the princes in full Welsh with long guides: Bleddyn Fardd’s elegies for Llywelyn, the last prince, and his brothers Dafydd and Owain Goch, Gruffudd ap Gwrgenau’s grief for his friends, and Phylip Brydydd standing up for the chief poets at the court of Rhys Ieuanc at Llanbadarn Fawr.",
+     "Dwy gerdd ar hugain arall gan Feirdd y Tywysogion yn Gymraeg llawn gydag arweiniad hir: marwnadau Bleddyn Fardd i Lywelyn, y tywysog olaf, a’i frodyr Dafydd ac Owain Goch, galar Gruffudd ap Gwrgenau am ei gyfeillion, a Phylip Brydydd yn sefyll dros y penceirddiaid yn llys Rhys Ieuanc yn Llanbadarn Fawr.",
+     "text-bleddyn-marwnad-llywelyn.html"),
     ("2026-11-18", "Llygad Gŵr, Elidir Sais and Llywelyn Fardd in full", "Llygad Gŵr, Elidir Sais a Llywelyn Fardd yn llawn",
      "Twenty more poems of the princes in full Welsh with long guides: Llygad Gŵr’s five awdlau to Llywelyn ap Gruffudd, ‘the true king of the Welsh’, Elidir Sais’s grief for Jerusalem and his Holy Week, his tears at Ednyfed Fychan’s grave, and Llywelyn Fardd’s song to Cadfan’s church at Tywyn and his fifteen signs before Judgement Day.",
      "Ugain cerdd arall gan Feirdd y Tywysogion yn Gymraeg llawn gydag arweiniad hir: pumawdl Llygad Gŵr i Lywelyn ap Gruffudd, ‘Gwir urenin kymry’, galar Elidir Sais am Gaersalem a’i Wythnos Fawr, ei ddagrau wrth fedd Ednyfed Fychan, a chân Llywelyn Fardd i eglwys Gadfan yn Nhywyn a’i bymtheg arwydd cyn Dydd y Farn.",
