@@ -1,0 +1,224 @@
+=== SOURCE: https://doi.org/10.1093/ref:odnb/101749 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.econ.ucsd.edu/~cgranger/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.econ.ucsd.edu'. (_ssl.c:1081)>
+
+=== SOURCE: https://web.archive.org/web/20081203080659/http://www.econ.ucsd.edu/~cgranger/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20090603172204/http://www.genealogy.math.ndsu.nodak.edu/id.php?id=42695 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.theguardian.com/education/2009/jun/01/obituary-sir-clive-granger
+TITLE: Sir Clive Granger | Economics | The Guardian
+Clive Granger Photograph: John Mccombe/AP
+Clive Granger Photograph: John Mccombe/AP
+This article is more than 17 years old
+Obituary
+Sir Clive Granger
+This article is more than 17 years old
+Nobel prizewinner whose work helped to revolutionise economic forecasting
+Sir Clive Granger, who has died aged 74 of a brain tumour, fundamentally changed ways of thinking about financial and economic data. His work on forecasting time series data (collections of economic data ordered by time, such as daily stock-price indices, or consumers' expenditure and national income every quarter) has become standard currency in the discipline of econometrics (the application of mathematical or statistical methods to the analysis of economic data). It is now virtually impossible to do empirical work on economic time series without using some of Granger's methods or being influenced by his ideas.
+Granger's principal contribution, for which he would ultimately share the Nobel Prize in Economic Sciences in 2003, was in developing methods to analyse the behaviour and links between economic time series. Much of the statistical theory then had been established under the assumption that such series were stationary, that is, with a tendency to fluctuate randomly around a common long-term average or non-random trend.
+Granger recognised, as far back as the 1950s, when writing his doctoral thesis in statistics at Nottingham University, that while such theories were appropriate for some time series (for example, interest rate movements or rates of unemployment), other economic data were inherently non-stationary in nature and that this would have a profound impact on attempts to measure the underlying relationships between them. Two British statisticians, George Box and Gwilym Jenkins, had identified that some economic data have an integrated property such that, unlike stationary time series, they demonstrate evolving behaviour with no particular tendency to return to the same point. The classic analogy is that of a drunkard's walk (or random walk) where the drunk's position at any point in time during his walk is equal to his position one period ago, plus a completely random change.
+Granger picked up on the importance of Box and Jenkins's work on integrated data to devise methods for modelling evolving relationships between integrated economic variables that would transform the discipline of econometrics. The seminal methods he devised with his US colleague Robert Engle, published in the journal Econometrica in 1987, not only led to significant breakthroughs in statistics and economic forecasting, but also brought a closer rationalisation of economic theory and real time series data.
+Clive William John Granger ("my mother liked the name Clive because some popular musician at the time had it") was born in Swansea, south Wales, to Edward and Evelyn Granger. However, he had little recollection of living in Wales. His father worked for Chivers, the jam company, and his work took the family to Lincoln when Clive was very young. Soon after the outbreak of the second world war, Edward Granger enlisted in the RAF as a support driver, and, in 1940, Clive and his mother moved to Cambridge where he won a place at the Cambridgeshire high school for boys. By his own admission, Granger's early school career was undistinguished. He recalled that he "performed fairly well but showed no particular ability".
+Edward Granger returned from the war and, in 1946, the family moved to West Bridgford, a middle-class suburb of Nottingham. It was at the West Bridgford grammar school that Granger's academic promise as a mathematician became apparent, and he decided, with his parents' support, to continue on to university. However, he was not interested in following a career in mathematics (which he thought of at the time as being a school teacher), but rather in applying mathematical principles in some practical fashion. Although his first inclination was towards meteorology, he became aware that the University of Nottingham was offering a new joint degree in mathematics and economics. This sounded ideal, so in 1952 Granger applied and was accepted, the first in his family to go to university.
+After graduating with a BA in mathematics in 1955, Granger moved on to postgraduate study, and was awarded a PhD in statistics in 1959. His first academic appointment at Nottingham, to an assistant lectureship in statistics, came in 1956, while he was still working on his doctorate. He was appointed to the position of reader in econometrics in 1964, and was promoted to professor the following year, a position he held until his departure from Nottingham for the University of California, San Diego, in 1974.
+Granger's international reputation and impact grew during the 1960s with a series of influential research publications on the spectral shape of economic time series (in Econometrica, 1966) and on testing for a form of causality between time series variables (Econometrica, 1969), w
+
+=== SOURCE: https://nobelprize.org/nobel_prizes/economics/laureates/2003/index.html
+TITLE: The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2003 - NobelPrize.org
+(opened as https://www.nobelprize.org/prizes/economic-sciences/2003/summary/)
+Navigate to:
+Summary - Robert F. Engle III - Clive W.J. Granger Prize announcement Press release Popular information Advanced information Award ceremony speech Award ceremony video Banquet video
+Photo from the Nobel Foundation archive.
+Robert F. Engle III
+Prize share: 1/2
+Photo from the Nobel Foundation archive.
+Clive W.J. Granger
+Prize share: 1/2
+The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2003 was divided equally between Robert F. Engle III "for methods of analyzing economic time series with time-varying volatility (ARCH)" and Clive W.J. Granger "for methods of analyzing economic time series with common trends (cointegration)"
+Go to the top of the page
+Six prizes were awarded for achievements that have conferred the greatest benefit to humankind. The 10 laureates' work and discoveries range from optogenetics to efforts to promote peace and international law.
+See them all presented here.
+
+=== SOURCE: https://ideas.repec.org/e/pgr55.html
+TITLE: Clive W. J. Granger | IDEAS/RePEc
+Clive W. J. Granger | IDEAS/RePEc
+-->
+-->
+Browse Econ Literature
+Working papers
+Journals
+Software components
+Books
+Book chapters
+JEL classification
+More features
+Subscribe to new research
+RePEc Biblio
+Author registration
+Economics Virtual Seminar Calendar
+ConfWatcher NEW!
+Printed from https://ideas.repec.org/e/pgr55.html
+My authors
+Follow this author
+Clive W. J. Granger
+(deceased)
+Personal details
+Research
+Citations
+More
+Corrections
+Personal Details
+First Name: Clive
+Middle Name: W. J.
+Last Name: Granger
+Suffix:
+In ASCII letters:
+RePEc Short-ID: pgr55
+http://en.wikipedia.org/wiki/Clive_Granger
+Terminal Degree: 1959 (from RePEc Genealogy )
+This person is deceased (Date: 27 May 2009)
+Research output
+Jump to: Working papers Articles Chapters Books Editorship Working papers
+Clive W. J. Granger & Lykke E. Andersen, 2006.
+" Modeling Amazon Deforestation for Policy Purposes ,"
+Development Research Working Paper Series
+12/2006, Institute for Advanced Development Studies.
+Carson, Richard & GRANGER, CLIVE W & Jackson, Jeremy & Schlenker, Wolfram, 2006.
+" Fisheries Management Under Cyclical Population Dynamics ,"
+University of California at San Diego, Economics Working Paper Series
+qt4586c8tk, Department of Economics, UC San Diego.
+Richard Carson & Clive Granger & Jeremy Jackson & Wolfram Schlenker, 2009.
+" Fisheries Management Under Cyclical Population Dynamics ,"
+Environmental & Resource Economics , Springer;European Association of Environmental and Resource Economists, vol. 42(3), pages 379-410, March.
+Clive Granger, 2004.
+" Causality: Some New Thoughts on an Old Topic ,"
+Econometric Society 2004 Australasian Meetings
+351, Econometric Society.
+Granger, Clive W.J., 2004.
+" Time Series Analysis, Cointegration, and Applications ,"
+University of California at San Diego, Economics Working Paper Series
+qt2nb9f668, Department of Economics, UC San Diego.
+Clive W.J. Granger, 2004.
+" Time Series Analysis, Cointegration, and Applications ,"
+American Economic Review , American Economic Association, vol. 94(3), pages 421-425, June.
+Clive W. J. Granger, 2003.
+" Time Series Analysis, Cointegration, and Applications ,"
+Nobel Prize in Economics documents
+2003-7, Nobel Prize Committee.
+Catalin Starica & Clive Granger, 2004.
+" Non-stationarities in stock returns ,"
+Econometrics
+0411016, University Library of Munich, Germany.
+Cătălin Stărică & Clive Granger, 2005.
+" Nonstationarities in Stock Returns ,"
+The Review of Economics and Statistics , MIT Press, vol. 87(3), pages 503-522, August.
+Clive W. J. Granger, 2004.
+" Autobiography ,"
+Nobel Prize in Economics documents
+2003-6, Nobel Prize Committee.
+Robert F. Engle III & Clive W. J. Granger, 2003.
+" Interview with the 2003 Economics Laureates, Clive W.J. Granger and Robert F. Engle III ,"
+Nobel Prize in Economics documents
+2003-5, Nobel Prize Committee.
+Granger, Clive W. J. & Terasvirta, Timo & Patton, Andrew J., 2003.
+" Common factors in conditional distributions for Bivariate time series ,"
+LSE Research Online Documents on Economics
+24854, London School of Economics and Political Science, LSE Library.
+Granger, Clive W.J. & Terasvirta, Timo & Patton, Andrew J., 2006.
+" Common factors in conditional distributions for bivariate time series ,"
+Journal of Econometrics , Elsevier, vol. 132(1), pages 43-57, May.
+Timo Terasvirta & Clive W.J Granger & Andrew Patton, 2003.
+" Common factors in conditional distributions for Bivariate time series ,"
+FMG Discussion Papers
+dp455, Financial Markets Group.
+Timmermann, Allan & Granger, Clive, 2002.
+" Efficient Market Hypothesis and Forecasting ,"
+CEPR Discussion Papers
+3593, Centre for Economic Policy Research.
+Timmermann, Allan & Granger, Clive W. J., 2004.
+" Efficient market hypothesis and forecasting ,"
+International Journal of Forecasting , Elsevier, vol. 20(1), pages 15-27.
+Machina, Mark J & Granger, Clive W.J., 2002.
+" Structurally-Induced Volatility Clustering ,"
+University of California at San Diego, Economics Working Paper Series
+qt13k994d2, Department of Economics, UC San Diego.
+Raffaella Giacomini & Clive W.J. Granger, 2002.
+" Aggregation of Space-Time Processes ,"
+Boston College Working Papers in Economics
+582, Boston College Department of Economics.
+Giacomini, Raffaella & Granger, Clive W. J., 2004.
+" Aggregation of space-time processes ,"
+Journal of Econometrics , Elsevier, vol. 118(1-2), pages 7-26.
+Giacomini, Raffaella & Granger, Clive W.J., 2001.
+" Aggregationn of Space-Time Processes ,"
+University of California at San Diego, Economics Working Paper Series
+qt77f76455, Department of Economics, UC San Diego.
+Granger, Clive W.J. & Teräsvirta, Timo & Patton, Andrew J, 2002.
+" Common Factors in Conditional Distributions ,"
+University of California at San Diego, Economics Working Paper Series
+qt3bd1n1x5, Department of Economics, UC San Diego.
+Granger, Clive W.J. & Teräsvirta, Timo & Patton, Andrew J., 2002.
+" Common factors in conditional distributions ,"
+SSE/EFI Working Paper Series in Economics and Finance
+515, Stockholm School of Economi
+
+=== SOURCE: https://www.irishtimes.com/newspaper/ireland/2008/0909/1220629651456.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.genealogy.ams.org/id.php?id=42695 FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.genealogy.ams.org'. (_ssl.c:1081)>
+
+=== SOURCE: https://id.ndl.go.jp/auth/ndlna/00467445
+TITLE: Granger, Clive William John, 1934-2009 - Web NDL Authorities
+Granger, Clive William John, 1934-2009 - Web NDL Authorities
+Web NDL Authorities
+国立国会図書館典拠データ検索・提供サービス
+詳細情報へ移動 Skip to detailed info
+▸ English
+ヘルプ Help
+Granger, Clive William John, 1934-2009
+詳細情報
+国立国会図書館典拠ID National Diet Library Authority ID 00467445
+典拠種別 Type of Authority
+個人名 Personal Names
+名称/タイトル Name / Title
+Granger, Clive William John, 1934-2009
+別名/別タイトル Variant Name(s) / Title(s)
+Granger, C. W. J.;
+Granger, Clive W. J.;
+グレンジャー, クライブ・W. J.
+生年 Date of Birth
+1934
+没年 Date of Death
+2009
+関連リンク Related Links
+n80038244 (LCNAME) ;
+NDL|00467445 (VIAF)
+出典 Sources
+経営・経済予測入門
+LCCN: n80038244
+編集履歴 History Note
+没年追加 (20111220)
+作成日 Date Created
+1997-03-31
+最終更新日 Last Updated
+2025-11-17T09:43:19
+外部サイトへのリンク External Link
+他形式のデータ Other formats
+RDF/XML形式 RDF/XML format , RDF/Turtle形式 RDF/Turtle format , JSON-LD形式 JSON-LD format
+国立国会図書館のサービス Online Services at the NDL
+以下のリンクボタンから国立国会図書館サーチで検索ができます。 You can search NDL bibliographic records for the following headings:
+著者名検索 Author
+件名検索 Subject
+国立国会図書館ホーム National Diet Library Home
+国立国会図書館サーチ NDL Search
+Web NDL Authoritiesについて About Web NDL Authorities
+お問い合わせ Contact Us
+Copyright © National Diet Library. All Rights Reserved.
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://ci.nii.ac.jp/author/DA01248872?l=en
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/
+https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=vse2006316022&CON_LNG=ENG
+https://libris.kb.se/auth/56998
+https://web.archive.org/web/20110215084537/http://www.irishtimes.com/newspaper/ireland/2008/0909/1220629651456.html
+https://catalogo.bne.es/uhtbin/authoritybrowse.cgi?action=display&authority_id=XX1202650

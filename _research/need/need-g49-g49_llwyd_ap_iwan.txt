@@ -1,0 +1,13 @@
+=== SOURCE: https://peoplescollection.wales/items/14092 FAILED The read operation timed out
+
+=== SOURCE: https://www.peoplescollection.wales/items/531785 FAILED The read operation timed out
+
+=== SOURCE: https://www.peoplescollection.wales/items/28264 FAILED The read operation timed out
+
+=== SOURCE: https://peoplescollection.wales/sites/default/files/documents/from-camwy-valley.pdf FAILED HTTP Error 502: Bad Gateway
+
+=== SOURCE: https://www.library.wales/catalogues-searching/help-to-search/bibliography/patagonia/manuscripts FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archives.library.wales/index.php/andes FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://webs.advance.com.ar/gavirati/GaleriaPersonajes/ApiwanFenix.htm FAILED <urlopen error timed out>

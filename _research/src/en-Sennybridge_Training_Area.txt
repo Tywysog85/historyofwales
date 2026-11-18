@@ -1,0 +1,44 @@
+=== SOURCE: https://www.bbc.co.uk/news/uk-wales-66912648
+TITLE: Sennybridge: Soldier who died at Army training camp named - BBC News
+Image source, Google
+Image caption, Pte Adam Brocklehurst died during an exercise at Sennybridge training area in Powys
+By Catriona Aitken BBC News
+Tributes have been paid to a soldier who died during an exercise at an Army training camp.
+Pte Adam Brocklehurst, of the Infantry Training Centre Support Battalion, died on 20 September at Sennybridge training area in Powys.
+The father-of-one, aged 27, was described by colleagues as "popular" and "charismatic".
+He joined the Army in May 2019 and was most recently employed as a driver.
+Soldier's death at Army training camp investigated
+Pte Brocklehurst, known as Brock, enjoyed listening to music and playing Xbox, his colleagues said.
+Major Raju Dura, commanding officer, said he was "a professional and dedicated soldier who had a positive attitude towards both his profession and his team".
+"His persistent high standards, eye for detail and caring towards others made him a well-regarded member in the company," he added.
+"He passed away doing the job that he loved the most. We deeply miss him. On behalf of the company, I would like to extend sincere condolences to his loving family and friends."
+'A devastating hole'
+Captain Leanne Parkes, motor transport officer, added: "First impressions count and he seriously impressed. He was determined and always pushed to be better.
+"We loved having him in the team and his loss leaves a devastating hole within the troop."
+The circumstances surrounding Pte Brocklehurst's death are being investigated.
+Sennybridge is the third largest military training area in the UK and covers about 31,000 acres.
+Related topics
+Wales
+Sennybridge
+British Army
+More on this story
+Soldier's death at Army training camp investigated
+Published
+22 September 2023
+Soldier dies in live-fire training exercise
+Published
+5 March 2021
+Sergeant shot dead by soldier with 'poor eyesight'
+Published
+28 August 2022
+
+=== SOURCE: https://www.dtewalesandwest.co.uk/about/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.mod.uk/DefenceInternet/AboutDefence/WhatWeDo/DefenceEstateandEnvironment/AccessRecreation/Wales/SennybridgeTrainingArea.htm/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.mod.uk'. (_ssl.c:1081)>
+
+=== SOURCE: https://www.visit-brecon-beacons.co.uk/places/sennybridge.shtml/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.army.mod.uk/training_education/24462.aspx FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.gov.uk/government/uploads/system/uploads/attachment_data/file/27466/Sennybridge.pdf

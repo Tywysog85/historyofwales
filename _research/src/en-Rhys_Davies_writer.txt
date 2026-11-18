@@ -1,0 +1,207 @@
+=== SOURCE: https://web.archive.org/web/20131012161318/http://spruce.flint.umich.edu/~ellisjs/Brown.PDF FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://norman.hrc.utexas.edu/fasearch/findingAid.cfm?eadID=00770
+TITLE: Rhys Davies: An Inventory of His Collection at the Harry Ransom Center
+(opened as https://research.hrc.utexas.edu/fasearch/findingAid.cfm?eadID=00770)
+Rhys Davies: An Inventory of His Collection at the Harry Ransom Center
+Request Checked Items
+Collections
+Rhys Davies:
+An Inventory of His Collection at the Harry Ransom Center
+Creator:
+Davies, Rhys, 1901-1978
+Title:
+Rhys Davies Collection
+Dates:
+1927-1978, undated
+Extent:
+9 boxes (3.78 linear feet)
+Abstract:
+Includes chiefly manuscripts of works and correspondence by the Welsh short-story
+writer and novelist Rhys Davies. Among his correspondents are H. E. Bates, Gilbert
+Henry Fabes, John Gawsworth, Aldous Huxley, Flora Robson, Alice B. Toklas, and others.
+Call Number:
+Manuscript Collection MS-1078
+Language:
+English
+Access:
+Open for research
+Administrative Information
+Processed by:
+Joan Sibley and Katherine Noble, 2013
+Note:
+This finding aid replicates and replaces information previously available only in
+a card catalog. Please see the explanatory note at the end of this finding aid for
+information regarding the arrangement of the manuscripts as well as the abbreviations
+commonly used in descriptions.
+Repository:
+Harry Ransom Center, The University of Texas at Austin
+Container List
+Contact Us
+Emergency Information
+Facility Rental
+Jobs
+Site Map
+Site Policies
+Web Accessibility
+Web Privacy
+© Harry Ransom Center 2025
+
+=== SOURCE: https://www.bbc.co.uk/blogs/wales/entries/007c57ac-6c5f-37c2-b4e2-1f0d1777bfdd
+TITLE: BBC Blogs - Wales - Play sheds new light on strange friendship of Rhys Davies and Anna Kavan
+(opened as https://www.bbc.co.uk/webarchive/https%3A%2F%2Fwww.bbc.co.uk%2Fblogs%2Fwales%2Fentries%2F007c57ac-6c5f-37c2-b4e2-1f0d1777bfdd)
+Play sheds new light on strange friendship of Rhys Davies and Anna Kavan
+Tuesday 10 September 2013, 9:08
+Polly March
+Tagged with:
+arts and culture
+theatre
+Comments
+The team behind the acclaimed play about David Lloyd George - The Wizard, The Goat and the Man Who Won the War - is to offer a new insight into the mysterious friendship between Valleys writer Rhys Davies and cult literary figure Anna Kavan.
+Silverglass, a new play about the pair's extraordinary relationship written by DJ Britton, will premiere at the inaugural Rhys Davies Short Story Conference, which takes place at Swansea University this week.
+Speakers include Edna O'Brien, Will Self, Claire Keegan, Tessa Hadley, Jon Gower, Janice Galloway and Cynan Jones, to name but a few.
+Claire Keegan. Photo: Murdo MacLeod
+The conference has been organised by the Rhys Davies Trust in partnership with Literature Wales and Swansea University and is the first event of its kind in the UK.
+I caught up with DJ Britton amid rehearsals for the show, which stars BAFTA Cymru winning actors Richard Elfyn (who played Lloyd George in The Wizard) as Rhys and Eiry Thomas as Anna.
+The play's characters are well known and celebrated for their work, Davies for his humourous depictions of Valleys life and Kavan for her dystopic modernist novels, described by JG Ballard as "somewhere between poetry and madness".
+But for Britton the dramatic potential for the play lies in the question marks over each writer's personal identity and the secrets they held.
+He told me: "With public characters such as these, I find the most dramatic interest in the spaces between what we know or imagine about them and the reality of their own private lives.
+"What is absolutely fascinating about these two is the line between fact and fiction and the personas they created to present to the world."
+Davies was a homosexual who never wrote publicly about his sexuality, while Kavan was a heroin addict, who took the drug for pain relief from a spinal condition. She made several attempts to end her own life, with Davies finding her at the crucial moment on more than one occasion.
+Silverglass is set in the late 1960s when Davies has been awarded the Edgar Allen Poe prize for his writing as well as an OBE, Kavan has received major acclaim for her latest novel, homosexuality has been decriminalised and Kavan is soon to die tragically.
+DJ added: "Their styles of writing were so different and they seemed such dissimilar people and yet they shared this long-term friendship and looked after one another as their lives progressed.
+"I think they shared an understanding of one another's need for privacy and were mutually protective and supportive of one another.
+"The play is set at a time when everything is happening for them and creates an imagined dynamic which is very interesting dramatically."
+Rhys Davies. Image courtesy of the Rhys Davies Trust
+Britton is using the same development process for Silverglass that proved successful with The Wizard, The Goat and the Man Who Won the War.
+Silverglass will be given a single pilot performance at the Taliesin Arts Centre, Swansea, on 13 September, followed by a public discussion session for those who want to stay and take part. Britton says any feedback the audience gives will be invaluable in helping them grow and adapt the production.
+The team will then return to rehearsal and develop the show before offering it for national tour next year.
+"Giving an early audience a first chance to see, and comment on, the play worked well for The Wizard," said Britton.
+"People seem to like to be in at the start of something, and, of course, by telling us what they think, they become part of the creative process. We've become committed to this way of working."
+Britton, who now heads dramatic writing at Swansea University, said the two actors bring a unique chemistry to the roles.
+"In rehearsal, Eiry and Richard do things I wouldn't have thought possible, switching from comedy to deep pain on the turn of a heel.
+"It's a high-energy piece and in rehearsal they manage to combine pace with grace quite astoundingly.
+"You will see Richard Elfyn as an opera diva past her best, which is extraordinarily funny, while Eiry assumes the guise of a miner at one point. Both really inhabit the stories they are telling.
+"I hope the play will inspire people who have not read much of their works to go away and find out more."
+DJ Britton
+The 13 September performance of Silverglass is part of the Rhys Davies Short Story Conference being held at Swansea University from 13-15 September.
+The conference aims to bring short story writing to a national audience and will offer talks and workshops on topics ranging from the history of the short story form in Wales and its context in the wider international literary scene to the marketability of short story anthologies.
+Lleucu Siencyn, Chief Executive of Literature Wales, said: "The short story form is becoming more and more popular – in the fast-moving world we l
+
+=== SOURCE: https://arcw.llgc.org.uk/anw/get_collection.php?inst_id=1&coll_id=20276&expand= FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0032397&CON_LNG=ENG
+TITLE: AUT - Full View of Record
+AUT - Full View of Record
+Databases of the National Library CR
+Base: AUT
+Logout
+|
+Login
+|
+Databases
+|
+Partial bases
+|
+Preferences
+|
+Feedback
+|
+Help
+Search / Browse
+|
+Results list
+|
+Previous searches
+|
+My e-Shelf
+|
+History
+|
+Add to Basket
+|
+Save / Mail
+AUT - Full View of Record
+Choose format:
+Standard
+--
+MARC
+--
+Name tags
+Record 1 out of 1
+Control no.
+xx0032397
+Heading
+Davies, Rhys, 1901-1978
+Biogr./Hist. data
+Velšský spisovatel.
+Source
+Davies, R.: Nightgown and other stories
+LC (Names) - biografické údaje
+More info
+Wikipedie (Rhys Davies)
+Wikidata
+ISNI
+abART
+Permalink
+http://aleph.nkp.cz/F/?func=direct&doc_number=000284057&local_base=AUT
+System no.
+000284057
+More info:
+© 2015 Ex Libris
+The National Library of the Czech Republic makes its databases available as open data under the CC0 license
+
+=== SOURCE: https://web.archive.org/web/20110720064506/http://ead.llgc.org.uk/arddangos.php?math=manylion&xmlfile=0000252613.xml&iaith=eng&sec=intro FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20120306041107/http://www.users.waitrose.com/~wrs/rhysdavies.html FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.walesartsreview.org/remembering-meic-stephens/ FAILED <urlopen error timed out>
+
+=== SOURCE: https://data.bibliotheken.nl/id/thes/p068457456
+TITLE: Davies, Rhys (1903-1979) - KB-data - KB - KB, nationale bibliotheek
+(opened as https://data.bibliotheken.nl/KB/Production/browser?resource=http%3A%2F%2Fdata.bibliotheken.nl%2Fid%2Fthes%2Fp068457456)
+Davies, Rhys (1903-1979)
+Davies, Rhys (1903-1979)
+Person
+http://data.bibliotheken.nl/id/thes/p068457456
+Incoming statements Outgoing statements
+Julia en de bazooka en andere verhalen / Anna Kavan ; nawoord door Rhys Davies ; vert. [uit het Engels] door Bob den Uyl
+contributor
+[ ...71b ]
+mainEntity
+Davies, Rhys (1903-1979)
+Person
+http://data.bibliotheken.nl/id/thes/p068457456
+birthDate
+1903
+deathDate
+1979
+familyName
+Davies
+givenName
+Rhys
+mainEntityOfPage
+[ ...71b ]
+name
+Rhys Davies
+sameAs
+39506450
+Q3402530
+000000044647560X
+type
+Person
+label
+Davies, Rhys (1903-1979)
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://lux.collections.yale.edu/view/person/719c26df-2ba7-49c1-994b-1338d9ad5dae
+https://trove.nla.gov.au/people/806331
+https://snaccooperative.org/ark:/99166/w6cc2d33
+https://web.archive.org/web/20110811184822/http://arcw.llgc.org.uk/anw/get_collection.php?inst_id=1&coll_id=20276&expand=
+https://dbn.bn.org.pl/descriptor-details/9810593875405606
+https://www.city-journal.org/article/the-welsh-chekhov
+https://id.oclc.org/worldcat/entity/E39PBJvxtXHxGwHWWMGxVYfwmd
+https://www.nli.org.il/en/authorities/987007271526705171
+https://www.deutsche-digitale-bibliothek.de/person/gnd/118671146
+https://openlibrary.org/works/OL57365A?mode=all
+https://opac.sbn.it/nome/CUBV060407

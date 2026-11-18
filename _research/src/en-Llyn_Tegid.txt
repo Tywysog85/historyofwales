@@ -1,0 +1,194 @@
+=== SOURCE: https://coflein.gov.uk/en/site/410466/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.cymru.ac.uk/geiriadur/ FAILED <urlopen error timed out>
+
+=== SOURCE: https://web.archive.org/web/20051228150420/http://www.cymru.ac.uk/geiriadur/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.heneb.co.uk/hlc/bala/bala1.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://doi.org/10.1111%2Fj.1747-6593.1993.tb00854.x FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1680/jdare.18.00035 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1680%2Fjdare.18.00035 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.bbc.co.uk/news/uk-wales-67431789
+TITLE: Snowdonia: Eryri National Park to use Welsh lake names only - BBC News
+Image source, John Fielding/ Geograph
+Image caption, Llyn Bochlwyd has been called Lake Australia in some maps and guidebooks
+By Rowenna Hoskin BBC News
+A national park will refer to its lakes in Welsh only after more than 200 names were standardised.
+Some lakes in Eryri National Park are also known by English names - Llyn Tegid is sometimes known as Lake Bala and Llyn Bochlwyd as Lake Australia.
+But the national park authority voted to use the standardised list, with all names in Welsh.
+The head of the authority's cultural heritage said it would mean the names were protected for future generations.
+It follows a decision by the national park authority last year to drop the English names Snowdon and Snowdonia in favour of Yr Wyddfa and Eryri respectively.
+Only a handful of the 200-plus lakes were also known by English names, with some of the standardisation relating to Welsh spellings of the lakes.
+HSBC scraps its Welsh language phone line
+Brecon Beacons National Park changes to Welsh name
+Is mixing with English eroding the Welsh language?
+Llyn Bochlwyd, which translates to grey cheek lake, has been called Australia Lake on maps and in guidebooks over recent years.
+The Welsh name refers to a legend of an old grey stag which made a miraculous escape from archers and hounds by plunging into the lake and swimming with its head above water.
+But it has been known as Lake Australia because its outline bears a resemblance to that of the country.
+Image source, Getty Images
+Image caption, Llyn Tegid will only be known by its Welsh name, rather than Bala Lake
+The national park authority will also refer to Llyn Tegid, also known as Bala Lake, and Llyn Barfog, sometimes called Bearded Lake, by their Welsh names only.
+The project between the national park authority, Cardiff University's school of Welsh and the Welsh language commissioner aims to "safeguard" historic names.
+The names and spellings were decided based on the history, meanings and origins of the names, as well as speaking to individuals and experts with specialist knowledge.
+The next project will revolve around the names of waterfalls and mountains.
+Maps and other material will be updated to mark the changes.
+Image source, Kris Williams
+Image caption, There is little debate over the name Llyn Idwal
+Dylan Foster Evans, head of Cardiff University's school of Welsh, said the project drew "attention to the richness of our local dialects and folklore, and allow us to share all kinds of stories about the names that are such an important part of the identities of our communities".
+Naomi Jones, head of cultural heritage for the national park authority, said the park's "wealth of names" is a "treasured part of our cultural heritage".
+"By recommending the standard list of Eryri's lake names, the authority ensures that these historical names are recorded for future generations and used extensively in day-to-day life," she added.
+BLACK MUSIC WALES: The artists who pioneered black music in Wales
+WALES' HOME OF THE YEAR: Which home will be crowned the winner?
+Related topics
+Wales
+Welsh language
+More on this story
+Brecon Beacons National Park changes to Welsh name
+Published
+17 April 2023
+How do you say the Welsh name for Brecon Beacons? Video, 00:00:12 How do you say the Welsh name for Brecon Beacons?
+Published
+17 April 2023
+0:12
+Fear Welsh place names could be lost
+Published
+14 June 2018
+Related internet links
+Welsh Place Names
+The BBC is not responsible for the content of external sites.
+
+=== SOURCE: https://www.independent.co.uk/travel/news-and-advice/days-out-shy-monster-bala-lake-5362354.html
+TITLE: Days out: The shy monster of Bala lake | The Independent | The Independent
+(opened as https://www.independent.co.uk/travel/news-and-advice/days-out-the-shy-monster-of-bala-lake-5362354.html)
+Swipe for next article
+Become an Independent member to bookmark this article
+Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.
+Join today
+Already a member?
+Log in
+Bala, a Welsh market town and the eastern gateway to Snowdonia National Park, has more than its fair share of sheep. Yet, deep in Bala Lake, Wales's largest natural body of water, lurks a monster that could swallow a whole flock.
+Bala, a Welsh market town and the eastern gateway to Snowdonia National Park, has more than its fair share of sheep. Yet, deep in Bala Lake, Wales's largest natural body of water, lurks a monster that could swallow a whole flock.
+Teggie is her name, taken from Llyn Tegid, the Welsh name for the lake and she's the kind of slippery character who makes Nessie look like a camera-obsessed celeb. Her last big film appearance was back in the Technicolor days of 1976, and, aside from breathless outbursts from fishermen and a submarine search by a Japanese film crew in 1999, she seems more closely related to Lord Lucan than her attention-seeking cousin.
+But Arwel Morris could change all that. He manages Bala's lake and, like police chief Brody in Jaws, he spends much of his time nervously eyeing the water from a watchtower. "I have not seen anything in 12 years, but Dowie Bowen, my predecessor, did." Mr Bowen's story is potent inspiration for any dracontologist. "I was looking out at the lake and saw this thing coming towards the shore," he says. "It was at least 8ft long, similar to a crocodile, with its front and rear ends about 4ins above the water." He rushed to the shore but found nothing.
+Monsters usually make good PR, but Teggie could have the reverse effect on Bala. The town's tourist selling point is watersports: kayaking, canoeing, catermaraning, windsurfing and fishing. One windsurfer recently reported being strangely "lifted out of the water". And many boating accidents have been attributed to the beast.
+My favourite explanations were found in the bar of the Plas-yn-Dre restaurant. During the First World War, secret military experiments were carried out with seals, which were trained to place limpet mines on their targets. Some escaped and ... you can guess the rest.
+Alternatively, there is Gwyniad to consider. A relic of the last ice age, this giant fish came up the river to spawn, got hemmed in by a pesky glacier and ended up adapting to live in the lake. Pah? She's been caught and documented. The best and most feasible theoryis also probably the nastiest. "There are pike out there the size of men," one local told me. "If you fall in, there won't be much of you left."
+Hire some watersports gear and take a look for yourself. Or if you prefer to view from a safe distance, Bala Lake Railway travels along the shore. A return trip takes 90 minutes. For all those great shots of Teggie, it's just the ticket.
+Bala
+Bala is on the A494, 22 miles west of Llangollen. Bala Adventure and Watersport Centre hires watersports equipment (01678 521059). Bala Lake Railway (01678 540666; www.bala-lake-railway.co.uk ) runs from April to September. The Tourist Information Centre (01678 521021) offers a free guided walk.
+Join our commenting forum
+Join thought-provoking conversations, follow other Independent readers and see their replies
+Comments
+
+=== SOURCE: https://nation.cymru/news/deleting-wales-bbc-makes-waves-after-referring-to-llyn-tegid-as-bala-lake/
+TITLE: 'Deleting Wales'? BBC makes waves after referring to Llyn Tegid as 'Bala Lake'
+News ‘Deleting Wales’? BBC makes waves after referring to Llyn Tegid as ‘Bala Lake’
+28 Aug 2021
+2 minute read
+Llyn Tegid… or Bala Lake? Picture by Mecrothesp (CC BY-SA 3.0).
+The BBC has been accused of erasing Welsh place names after referring to Llyn Tegid as ‘Bala Lake’ in a news report.
+The corporation reported on the lake near the town of Y Bala after tourists were warned about toxic algae found in the water, which could cause illness and irritation.
+But the BBC’s decision to dub the freshwater glacial body of water ‘Bala Lake’ cause irritation in and of itself, with almost a hundred social media users replying, with some accusing them of “deleting Wales”.
+Ian Clarke, a former Chair of Ofcom’s Advisory Committee for Wales, wrote that BBC Wales needed to “get a grip”. “These clowns aren’t doing BBC Wales any good,” he said. “And it’s getting worse.”
+“Thanks BBC, I’ll avoid swimming in Bala Lake, wherever that is, and swim in Llyn Tegid as you haven’t reported that might be unsafe,” Paul Elliott said.
+“No such place as Bala Lake – for godness sake do your research – it’s not that hard!” Emyr Thomas wrote.
+‘Indigenous’
+The name Llyn Tegid goes back at least as far back as the Cronica Walliae published in 1568. Bala Lake, meanwhile, has been in written use since at least the early 19th century.
+Consternation over the name ‘Bala Lake’ comes after a 5,000 signature petition was presented to bosses at the Eryri National Park asking them to use the name Yr Wyddfa rather than Snowdon.
+Meeting in April, the Snowdonia National Park Authority kicked a motion calling for the peak to only be known as Yr Wyddfa into the long grass after authority chiefs instead set up a working group to consider its future policy on Welsh place names.
+Such calls, which would also see the national park also referred to as Eryri rather than Snowdonia, were prompted by Gwynedd councillor John Pughe Roberts who felt it would be “a real chance to make a statement on the need to protect our indigenous Welsh place names.”
+Previous efforts have been made to drop the English forms including one from language pressure group Cymuned in 2003, who claimed that the area only became known as Snowdonia due to Victorian day-trippers.
+Share this:
+Click to share on Facebook (Opens in new window)
+Facebook
+Click to share on X (Opens in new window)
+X
+Click to email a link to a friend (Opens in new window)
+Email
+Support our Nation today
+For the price of a cup of coffee a month you can help us create an
+independent, not-for-profit, national news service for the people of Wales, by
+the people of Wales.
+Get more trusted Welsh news
+Choose Nation.Cymru as a preferred source in Google News to see more of our journalism.
+-->
+Subscribe
+21 Comments
+Oldest
+Newest
+Most Voted
+David
+5 years ago
+BBC = GB News = John Redwood = ART Davies.etc.
+15
+Reply
+Carl Iwan
+5 years ago
+………and, presumably I can visit Lake Lomond and look for the Lake Ness monster next time I’m in Scotland?
+21
+Reply
+David
+5 years ago
+Reply to
+Carl Iwan
+And Skomer is not Skomer Island just as Anglesey is not Anglesey Island. Epic Wales producers please note!
+9
+Reply
+Llewelyn
+5 years ago
+Reply to
+David
+But it is referred to as the Isle of Anglesey.
+Last edited 5 years ago by Llewelyn
+-8
+Reply
+Hannergylch
+5 years ago
+Reply to
+Llewelyn
+That’s a tautology. In the quirkily spelt English word “island”, the “i” sound at the beginning already means island without the “land” suffix, similar to the Norwegian “øy”; so Anglesey, Lundy, Guernsey, Swansea and others don’t need an “Isle” or an “Island” in their English names. We could just keep things simple and call them Ynys Môn, Ynys Wair, Ynys Y Garn and Abertawe… But I digress. Returning to the subject of the article, Llyn Tegid is not the only one to have picked up a secondary name from a nearby settlement: there’s also Llyn Syfaddan, known to the BBC … Read more »
+1
+Reply
+Gwyn Williams
+5 years ago
+Reply to
+Llewelyn
+But the Isle of Wight is never referred to as Wight Island.
+2
+Reply
+Gwyn Williams
+5 years ago
+Reply to
+Carl Iwan
+There is a sign for a “Loch Café” on the road along the northern shore of Llyn Tegid.
+1
+Reply
+Stephen Owen
+5 years ago
+The BBC is anti-Welsh and insists in allowing its journalists and commenaters to use the word “Welshing”. There is no point complaining to the BBC as someone will just reply saying it is not offensive, unaccontable.
+19
+Reply
+Barry Pandy
+5 years ago
+Reply to
+Stephen Owen
+I agree, I complained to Boris’s Broadcasting Conservatives a few months back after they wrongly reported that Wales had a higher death rate than the rest of the UK (which it doesn’t). They insisted that they were only referring to one specific local authority. Even after I forwarded a transcript of the report showing that they made no mention of any local authority and that they had referred to the whole of Wales they still wouldn’t accept they were wrong.
+As far as I’m concerned I wouldn’t trust them to correctly report the time of day.
+18
+Reply
+Stephen Ow
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.dailypost.co.uk/news/north-wales-news/north-wales-x-files-monster-11324533
+https://www.snowdoniaguide.com/lake_bala.html
+https://www.bala-lake-railway.co.uk/
+https://www.geograph.org.uk/search.php?i=3531450
+https://rsis.ramsar.org/ris/535
+https://web.archive.org/web/20051122150402/http://www.bala.co.uk/balalake.htm
+https://www.roughguides.com/articles/here-be-monsters-on-the-trail-of-teggie-in-wales/
+https://www.visionofbritain.org.uk/travellers/Cambrensis_Tour/27#_edn171
+https://api.semanticscholar.org/CorpusID:240271632

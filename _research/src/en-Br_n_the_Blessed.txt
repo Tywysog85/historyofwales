@@ -1,0 +1,466 @@
+=== SOURCE: https://archive.org/details/dictionaryofcelt0000mack/page/36/mode/2up?q=Bendigeidfran
+TITLE: Dictionary of Celtic mythology : MacKillop, James : Free Download, Borrow, and Streaming : Internet Archive
+(opened as https://archive.org/details/dictionaryofcelt0000mack/mode/2up?q=Bendigeidfran)
+Dictionary of Celtic mythology
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Dictionary of Celtic mythology
+by
+MacKillop, James
+Publication date
+1998
+Topics
+Mythology, Celtic -- Dictionaries
+Publisher
+Oxford ; New York : Oxford Universtiy Press
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.0G
+xxix, 402 p. ; 24 cm
+Includes bibliographical references (p. 383-395) and index
+Notes
+obscured text back cover.
+Access-restricted-item
+true
+Addeddate
+2022-12-05 18:06:51
+Autocrop_version
+0.0.14_books-20220331-0.2
+Boxid
+IA40787324
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+printdisabled
+External-identifier
+urn:lcp:dictionaryofcelt0000mack:epub:5298a3fe-71bf-4a93-ae88-811dfdb72535
+urn:lcp:dictionaryofcelt0000mack:lcpdf:a786fda0-8495-482a-a48e-723cff7045fc
+urn:oclc:record:1357633381
+Foldoutcount
+0
+Identifier
+dictionaryofcelt0000mack
+Identifier-ark
+ark:/13960/s2kdbpbqwb5
+Invoice
+1652
+Isbn
+0198691572
+Lccn
+97019398
+Ocr
+tesseract 5.2.0-1-gc42a
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9822
+Ocr_module_version
+0.0.18
+Ocr_parameters
+-l eng
+Old_pallet
+IA-NS-0001589
+Openlibrary_edition
+OL673309M
+Openlibrary_work
+OL2673503W
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pages
+442
+Pdf_module_version
+0.0.20
+Ppi
+360
+Rcs_key
+24143
+Republisher_date
+20221205195809
+Republisher_operator
+associate-louvette-cabusas@archive.org
+Republisher_time
+297
+Scandate
+20221202043024
+Scanner
+station17.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780198691570
+Tts_version
+5.2-initial-90-g3e70aadf
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+2,714
+Previews
+119
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station17.cebu
+on December 2, 2022
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://www.maryjones.us/ctexts/llyfrtaliesin.html
+TITLE: Llyfr Taliesin: The Book of Taliesin
+Llyfr Taliesin: The Book of Taliesin
+Llyfr Taliesin
+The Book of Taliesin
+Peniarth MS 2
+The Book of Taliesin is a small manuscript, missing its covers, and thus the beginning of the first poem; luckily, this poem is also contained in the Red Book of Hergest . It contains 56 mostly-complete poems, and a fifty-seventh poem, of which only remains the words: "Darogan Katwal"--thought to be "Darogan Katwaladr," The Prediction of Cadwalladr.
+The manuscript was the work of a single scribe, probably living in Glamorgan; this same scribe is thought to have produced other manuscripts, and J. Gwenogvryn Evans believed he worked on parts of the White Book of Rhydderch. It's exact history is unknown; it passed through the hands of several collectors during the seventeenth century, until finally being bought by Robert Vaughan, who added it to his library in Hengwrt, and stayed there until it entered the hands of W.W.E. Wynne in Peniarth. It was then donated to the National Library of Wales.
+The majority of the translations I am using here are from The Four Ancient Books of Wales , by W. F. Skene, 1868. Unfortunately, they are probably not the most accurate translations, but they are the only ones which, to my knowledge, are public domain. (Even at that I'm not sure, though the book is well out of print.) In constructing this digital manuscript, I have worked using not only Skene's collection, but also the three volume "Book of Taliesin" diplomatic texts edited by J. Gwenogvryn Evans in the early part of the 20th century, and have heavily consulted the images of the manuscript , currently housed on the NLW website. If you look at the manuscript, it tends to alternate between using red or green initial letters. I have attempted to imitate this as closely as possible, including repeating the inconsistancies of the original scribe.
+I.
+Priv Cyfarch
+Taliesin's First Address
+II
+Marwnat y Vil Veib
+The Elegy of the Thousand Sons
+III
+Buarch Beird
+The Fold of the Bards
+IV
+Aduvyneu Taliesin
+The Pleasant Things of Taliesin
+V
+Deus Duw
+O God, God of Formation
+VI
+Armes Prydein Vawr
+The Great Prophesy of Britain
+VII
+Angar Kyfyndawt
+The Hostile Confederacy
+VIII
+Kat Godeu
+The Battle of the Trees
+IX
+Mab Gyrfeu Taliesin
+The Childhood Achievements of Taliesin
+X
+Daronwy
+Daronwy
+XI
+Cadau Gwallawc
+Song on Lleenawg
+XII
+Glaswawt Taliesin
+The Praise of Taliesin
+XIII
+Kadeir Taliesin
+The Chair of Taliesin
+XIV
+Kerd Veib am Llyr
+Song Before the Sons of Llyr
+XV
+Kadeir Teyrnon
+The Chair of the Sovereign
+XVI
+Kadeir Kerrituen
+The Chair of Cerridwen
+XVII
+Kanu Ygwynt
+The Song of the Wind
+XVIII
+Kychwedyl am dodyw o galchuynyd
+A rumour has come to me
+XIX
+Kanu y Med
+The Song to Meed
+XX
+Kanu y Cwrwf
+The Song to Ale
+XXI
+Mic Dinbych
+In Praise of Tenby
+XXII
+Plaeu yr Reifft
+The Plagues of Egypt
+XXIII
+Trawsganu Kynon
+The Satire on Cynan Garwyn
+XXIV
+Lath Moessen
+The Rod of Moses
+XXV
+Torrit anuyndawl
+Song of the Horses
+XXVI
+Y gofiessvys byt
+The Contrived World
+XXVII
+Ar clawr eluyd
+On the Face of the Earth
+XXVIII
+Ryfedaf na chiawr
+Alexander the Great
+XXIX
+Ad duw meidat
+God the Possessor
+XXX
+Preiddu Annwn
+The Spoils of Annwn, or, The Raid on Annwfn
+XXXI
+Gwaeith Gwenystrad
+The Battle of Gwenystrad
+XXXII
+Urien Yrechwydd
+A Song for Urien Rheged
+XXXIII
+Eg gorffowys
+A Song for Urien Rheged
+XXXIV
+Bei Lleas Vryan
+A Song for Urien Rheged
+XXXV
+Gweith Argoet Llwyfein
+The Battle of Argoed Llwyfain, song to Urien
+XXXVI
+Arddwyre Reged
+A Song for Urien Rheged
+XXXVII
+Yspeil Taliesin
+The Spoils of Taliesin, a Song to Urien
+XXXVIII
+Rhagoriaeth Gwallawc
+Song on Gwallawg ab Lleenawg
+XXXIX
+Dadolwch Vryen
+The Satisfaction of Urien
+XL
+Marwnat Erof
+The Death-song of Erof [Ercwlf]
+XLI
+Marwnat Madawg
+The Death-song of Madawg
+XLII
+Marwnat Corroi ap Dayry
+The Death-song of Cu-Roi son of Daire
+XLIII
+Marwnat Dylan eil Ton
+The Death-song of Dylan son of the Wave
+XLIV
+Marwnat Owain ap Vryen
+The Death-song of Owain son of Urien
+XLV
+Marwnat Aeddon
+The Death-song of Aeddon
+XLVI
+Marwnat Cunedda
+The Death-song of Cunedda
+XLVII
+Armes Prydein Bychan
+The Lesser Prophesy of Britain
+XLVIII
+Marwnat Vthyr Pen.
+The Death-song of Uthyr Pendragon
+XLIX
+Kein gyfedwch
+A bright festivity
+L
+Rydyrchafwy duw
+May God exalt
+LI
+Trindawt tragywyd
+The Eternal Trinity
+LII
+Gwawt Lud y Mawr
+The Praise of Lludd the Greater
+LIII
+Yn wir dymbi romani kar
+Truly there will be to me a Roman friend
+LIV
+Ymarwar Llud Bychan
+The Reconciliation of Lludd the Lesser
+LV
+Kanu y Byt Mawr
+The Song of the Great World
+LVI
+Kanu y Byt Bychan
+The Song of the Little World
+LVII
+Darogan Katwal[adr?]
+Darogan Katwaladr
+Back to Taliesin's Home
+Back to Welsh Texts
+Back to CLC
+� Mary Jones 2015
+
+=== SOURCE: https://web.archive.org/web/20080118191527/http://www.maryjones.us/ctexts/llyfrtaliesin.html FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.britannica.com/topic/Llyr FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.maryjones.us/ctexts/bbc33.html
+TITLE: The Dialogue of Gwyddno Garanhir and Gwyn ap Nudd
+The Dialogue of Gwyddno Garanhir and Gwyn ap Nudd
+The Dialogue of Gwyddno Garanhir and Gwyn ap Nudd
+The Black Book of Carmarthen XXXIII
+from The Four Ancient Books of Wales
+B ULL of conflict was he, active in dispersing an arrayed army,
+The ruler of hosts, Indisposed to anger,
+Blameless and pure his conduct in protecting life.
+Against a hero stout was his advance,
+The ruler of hosts, disposer of wrath.
+There will be protection for thee since thou askest it.
+For thou hast given me protection;
+How warmly wert thou welcomed!
+The hero of hosts, from what region thou comest?
+I come from battle and conflict
+With a shield in my hand;
+Broken is the helmet by the pushing of spears.
+I will address thee, exalted man,
+With his shield in distress;
+Brave man, what is thy descent?
+Hound-hoofed is my horse, the torment of battle,
+Whilst I am called Gwyn, the son of Nud,
+The lover of Creudilad, the daughter of Llud.
+Since it is thou, Gwyn, an upright mau,
+From thee there is no concealing;
+I also am Gwydneu Garanhir.
+He will not leave me in a parley with thee,
+By the bridle, as is becoming;
+But will hasten away to his home on the Tawy.
+It is not the nearest Tawy I speak of to thee,
+But the furthest Tawy
+Eagle! I will cause the furious sea to ebb.
+Polished is my ring, golden my saddle and bright
+To my sadness
+I saw a conflict before Caer Vandwy.
+Before Caer Vandwy a host I saw,
+Shields were shattered and ribs broken
+Rcnowned and splendid was he who made the assault.
+Gwyn ab Nud, the hope of armies,
+Sooner would legions fall before the hoofs
+Of thy horses, than broken rushes to the ground.
+handsome my dog and round-bodied,
+And truly the best of dogs;
+Dormach was he, which belonged to Maelgwn.
+Dormach with the ruddy nose! what a gazer
+Thou art upon me! because I notice
+Thy wanderings on Gwibir Vynyd.
+I have been in the place where was killed Gwendoleu,
+The son of Ceidaw, the pillar of songs,
+When the ravens screamed over blood.
+I have been in the place where Bran was killed,
+The son of Gweryd, of far-extending fame,
+When the ravens of the battle-field screamed.
+I have been where Llachau was slain,
+The son of Arthur, extolled in songs,
+When the ravens screamed over blood.
+I have been where Meurig was killed,
+The son of Carreian, of hdnourable fame,
+When the ravens screamed over flesh.
+1 have not (?) been where Gwallawg was killed,
+The son of Goholeth, the accomplished,
+The resister of Lloegir, the son of Lleynawg.
+I have been where the soldiers of Prydain were slain,
+From the East to the North;
+I am alive, they in their graves!
+I have been where the soldiers of Prydain were slain,
+From the East to the South
+I am alive, they in death!
+Back to the Black Book of Carmarthen
+Back to Welsh Texts
+Back to CLC
+
+=== SOURCE: https://www.maryjones.us/ctexts/t14w.html
+TITLE: Kerd Veib am Llyr
+Kerd Veib am Llyr
+Kerd Veib am Llyr
+Llyfr Taliesin XIV
+G olychafi gulwyd arglwyd pop echen.
+Arbenhic toruoed yghyoed am orden.
+Keint yn yspydawt uch gwirawt aglawen.
+Keint rac meibon llyr in ebyr henuelen.
+Gueleis treis trydar ac auar ac aghen.
+Yt lethrynt lafnawr ar pennawr disgowen
+Keint rac wd clotleu. Yn doleu hafren.
+Rac brochuael powys a garwys vy awen.
+Yn ewyd am antraet gwaet ar dien.
+Neut amuc yggkadeir opeir kerritwen.
+Handit ryd vyn tafawt yn adawt gwawt ogyrwen.
+Gwawt ogyrwen oferen twy digones
+Arnunt a llefrith a gwlith a mes.
+Ystryeim yn llwyr kyn clwyr cyffes.
+Dyfot yn diheu agheu nessnes.
+Ac am tired enlli dybi dylles.
+Drychawr llogawr ar glawr aches.
+A galwn arygwr an digones.
+An nothwy rac gwyth llwyth aghes.
+Pan alwer yeys von tiryon vaes.
+Gwyn en byt wy gwleidon saesson artres.
+Dodwyf deganhwy y amrysson.
+A maelgwn uwyhaf y achwysson.
+Ellygeis vy arglwyd yggwyd deon.
+Elphin pendefic ryhodigyon.
+Yssit imi teir kadeir dyweir kysson.
+Ac yt vrawt parahawt gan gerdoryon.
+Bum ygkat godeu gan lleu agwydyon.
+Vy arithwys gwyd eluyd ac elestron.
+Bum y gan vran yn Iwerdon.
+Gweleis pan ladwyt mordwyt tyllon.
+Kigleu gyfarfot am gerdolyon.
+A gwydyl deifyl diferogyon.
+O penren wleth hyt luch reon.
+Kymry yn wnvryt gwrhyt wryon.
+Gwret dy gymry ygkymelri.
+Teir kenedyl gwythlawn o iawn teithi.
+Gwydyl abrython aromani.
+A wnahon dyhed adyuysci.
+Ac am teruyn prydein kein y threfi.
+Keint rac teyrned uch med lestri.
+Ygkeinyon deon im aedyrodi.
+An dwy pen sywet ket ryferthi.
+Ys kyweir vyg kadeir ygkaer sidi.
+Nys plawd neb heint a heneint a uo yndi.
+Ys gwyr manawyt aphryderi.
+Teir oryan y am tan a gan recdi.
+Ac am y banneu ffrydyeu gweilgi.
+Ar ffynnhawn ffrwythlawn yssydd o duchti.
+Ys whegach nor gwin gwyn y llyn yndi
+Agwedy ath iolaf oruchaf kyn gweryt
+Gorot kymot. athi.

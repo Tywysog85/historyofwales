@@ -1,0 +1,146 @@
+=== SOURCE: https://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/rhondda/treherbert/Treherbert.htm FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11129832&c=Treherbert&d=16&e=62&g=6495179&i=1001x1003x1032x1004&m=0&r=1&s=1447761213374&enc=1 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://web.archive.org/web/20080820232026/http://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/rhondda/treherbert/treherbert.htm FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.geograph.org.uk/search.php?i=2791294 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://treherbertband.weebly.com/
+TITLE: Treherbert Band - Home
+Treherbert Band - Home
+Treherbert Band
+www.treherbertband.weebly.com
+Home
+History
+Youth Band
+Members
+Covid Safety
+Repertoire
+Video
+Contact
+Links
+Members Area
+Welcome to the website of Treherbert Band
+Based in Rhondda Cynon Taf, South Wales, Treherbert Band operate both a symphonic brass ensemble and Youth & Community Band in Treherbert, Upper Rhondda.
+Our symphonic brass ensemble for advanced brass players rehearses every Thursday evening between 7:30 and 9:00pm at the Bandroom located on Upper Taff Street, Treherbert, CF42 5LE
+Our Youth & Community Band rehearses at the Bandroom every Thursday during term-time from 6:30 to 7:30pm
+New members and visitors are always welcome at both groups: attendance and membership is open to all . The brass ensemble is not active in competition and no registration is therefore required. Many of the members also play for additional competing brass bands
+Our Youth & Community Band is open to established and beginner youth and adult members. The Youth & Community Band is supported by awards from Pen Y Cymoedd Wind Farm Community Fund and Ty Cerdd.
+Further information on Treherbert Band, including the history of the organisation, our current membership , recent news items and our Youth & Community Band , can be found by clicking on the links here or in the drop down menu on the left.
+Thank you for visiting our site. Diolch yn fawr am eich diddordeb.
+You can also follow us on both twitter and facebook
+Copyright © Treherbert & District Band
+
+=== SOURCE: https://getoutside.ordnancesurvey.co.uk/guides/the-welsh-origins-of-place-names-in-britain/
+TITLE: The Welsh origins of place names in Britain | OS GetOutside
+(opened as https://osmaps.com/discover/guides/the-welsh-origins-of-place-names-in-britain/)
+What are the Welsh origins and meanings of place names in Britain?
+Find the original meanings of British place names that use Welsh source words with this extensive list of terms. Our guide comes with an aid for pronunciation.
+For more place name origins, take a look at our articles:
+Scandinavian origins of place names in Britain
+Scots origins of place names in Britain
+Gaelic origins of place names in Britain
+To see the location of each place, copy and paste the grid references into OS Maps .
+Find each location in OS Maps
+Shop Gifts for Map Lovers
+Introduction to Welsh
+Place names are made up of elements – the words people used to describe a place or their response to their environment. Place names can consist of a single generic element, usually a noun (Bryn, Talwrn or Dinas), but most place names comprise more than one element with a linguistic relationship between the elements.
+The generic can be qualified by:
+an adjective (Bryn‑coch in Powys, SH7602);
+an element defining the location in relation to a river (Brynaman);
+an archaeological site (Bryn‑celli‑ddu);
+a building (Bryneglwys in Denbighshire, SJ1447);
+a person (Brynsiencyn in Isle of Anglesey, SH4867); or
+vegetation (Bryncelyn)
+Qualifying elements may, occasionally, precede the generic element (Gwynfryn in Wrexham, SJ2552). It is quite common for the definite article y to precede a place‑name (Y Bala, Y Waun, Y Trallwng).
+Generic elements can be:
+topographic, referring to features of the landscape; or
+habitative names, describing the settlement in which people lived (tref, pentref and bod); or qualified by:
+personal names (Tremadog, Pentremeurig, Bodorgan);
+elements relating to size (Trefechan, Pentre‑bach, Bodfach);
+elements relating to location (Tre’r‑ddôl, Pentre‑bont, Bodffordd); or
+elements relating to adjacent building or feature (Trecastell, Pentre’r‑felin, Bodysgallen)
+Ecclesiastical elements can loosely be described as habitative names, since many are combined with:
+personal names, usually of saints (Llandudno, Betws Garmon, Capel Curig), or with
+elements that specify a location (Llan‑faes, Betws‑y‑coed, Capel‑y‑ffin).
+There are many pitfalls for the unwary, attempting to understand place names and indulging in the indiscriminate, uninformed and naïve interpretation of elements on the basis of the place names as they appear today. For example:
+Swansea has nothing to do with swan or sea;
+Hope is not connected with hope;
+Caerdydd has no connection with dydd;
+Ystradau is not dau;
+Llai is not llai;
+Tre‑saith is neither tre nor saith.
+It is true that very many place names bestowed during the last two centuries do actually mean what they appear to mean. However, it is equally true that many place names are not what they seem, because of the passage of time, oral transmission, changes in spelling conventions and the natural urge to transform the obscure into the recognisable. Only the historical forms as they appear in the earliest documents are likely to reveal a place name’s ultimate derivation and meaning. All who hope to interpret place names must heed that warning, and verify the origin and meaning in authoritative reference books on place names.
+This is a glossary of the elements, generic and qualifying, most frequently found in the place names are not included.
+Each element is cited in:
+its radical form;
+any common dialectal variant;
+its feminine form (in the case of an adjective);
+its plural (if found in place names); and
+its gender.
+The meaning given is that which occurs in place names. Some elements occur only in place names and others are prefixes, suffixes or particles that modify or qualify place names. Two place names (with grid references) are cited in most cases as examples for each element.
+How do your pronounce Welsh place names?
+Welsh pronunciation follows definite rules. Once the system has been mastered, you will be able to pronounce every word. Below are some consonants that differ from English pronunciations, followed by an example from a place name.
+Consonants
+c always the k sound as in cat or kill never s as in city Conwy
+ch always as the ch in the Scottish loch never as in lock or church Rhos-goch
+dd always sounds like the th in breathe or then Rhuddlan
+f always the v sound as in Venice and of Felindref
+ff has the same sound as ph and the English off never the v sound Ffestiniog
+g always hard as in get never sof as in gentle Garn
+ll a voiceless l. Produce an l, but breathe out both sides of the tongue. Llanelli
+ng has the sound of the English ng in singing
+In a few exceptions, the ng is pronounced ng + g as in the English finger
+In others, n and g are separate sounds as in Llangollen
+Bangor
+Llong
+r this is trilled like a strong Scottish r or as in Spanish and Italian Rachub
+s same sound as the ss in moss or the s in sit never the z sound as in nose Dowlais
+th has the same sound as the th in thin never as the th in the Bethesda
+Vowels
+There are more vowels in the Welsh language than in English. They are of the kind often 
+
+=== SOURCE: https://streetmap.co.uk/grid/293600_198500_120
+TITLE: Streetmap.co.uk - Map of 293600,198500
+(opened as https://streetmap.co.uk/map?x=293600&y=198500&z=120&sv=293600,198500&st=4&mapp=map&searchp=ids)
+Streetmap.co.uk - Map of 293600,198500
+Skip to navigation
+-->
+-->
+Map key | Location is at 293600,198500 | Click here to convert coordinates. | Click here to toggle map adverts
+-->
+-->
+-->
+-->
+-->
+-->
+-->
+500m
+-->
+Search Tips | Route Finder -->
+-->
+-->
+Add a location
+|
+Advertise
+|
+Contact Us
+Book a Hotel
+|
+Disclaimer
+|
+Advertise on Streetmap
+|
+How to link to us
+|
+Consent Preferences
+Search location 293600,198500 is at 51.675158249378,-3.5401612748993503
+© All Technology Copyright Streetmap EU Ltd 2026 | This data may not be reproduced in any form without permission.
+This site includes mapping data licenced from Open Street Map , Collins Bartholomew & © Crown copyright and database rights 2026 Ordnance Survey (100049162) .
+-->
+.
+-->
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://archive.commercialmotor.com/article/19th-november-1929/46/a-swansea-appeal-disallowed

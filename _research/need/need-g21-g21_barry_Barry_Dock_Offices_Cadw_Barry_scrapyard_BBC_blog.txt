@@ -1,0 +1,83 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13443
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+13443
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+30/07/1990
+Date of Amendment
+Name of Property
+Former Barry Docks Offices (now offices of Associated British Ports)
+Address
+Location
+Unitary Authority
+Vale of Glamorgan
+Community
+Barry
+Town
+Locality
+Barry Dock
+Easting
+312218
+Northing
+167659
+Street Side
+E
+Location
+Prominently sited, overlooking Docks to S, below the town on a flat site near Castleisland Point; railway immediately to rear.
+Description
+Broad Class
+Commercial
+Period
+History
+1898; architect Arthur E Bell, architect, of Cardiff and Barry, whose father, James Bell, was resident engineer of Barry Railway Co, and supervised construction. Built as general offices of Barry Railway Company. Damaged by fire 1984, after which clock-tower had to be rebuilt.
+Exterior
+Neo-Baroque/Wrenaissance style with symmetrical elevations and central clock tower; 3 storeys over basement. Portland stone facings to ground floor and similar dressings above to brick elevations; hipped slate roof with brick chimney stacks. The main front is 11 bays, emphasised to ends and centre; the middle 5 bays are advanced and the central 3 bays are further projected with dated triangular pediment; the end bays are advanced with segmental pediments. The pedimented sections have (on upper floors) giant order composite columns and pilasters, all with entasis (pilasters to ends, columns to centre); overall dentil cornice. The tall stone clocktower has octagonal base and with deep volute brackets, square clock stage with columns and scalloped pediments, and octagonal cupola with domed roof. Sill bands to 4-pane sash windows; cambered and keyblocked architraves to 2nd floor and bracket pedimented architraves to 1st floor - alternate segmental pediments to centre. The 3 tall central windows open onto segmental curved balconies with bulbous stone balusters; blind balustraded aprons to end windows. Channelled ground floor rusticated around round-arched entrance with deep concave jambs; double doors with traceried fanlight. Steps rise over basement yard and have swept parapets and panelled square piers with semi-circular caps. Snecked rubble basement. The side elevations have similar detail and are 2+3+2 bays, advanced to middle with segmental pediments inscribed 'BR'. The central bay on both sides is flanked by composite columns and has balustraded balcony. The E side has chimney-like stone finial over the pediment; also on this side there is a double-doored entrance to L of centre with square piers to parapet walls; war memorial tablet beside the doors. T-shaped at rear where there is little detail; the central toilet projection has pyramidal roof with louvred ventilator.
+Interior
+Octagonal inner porch with panelled sides, half-glazed to L and R; similar fanlight to inner doors which have fine sinuous Art Nouveau brass handles. Long central hall with stone double return staircase to far end; the flights above the half-landing being cantilevered. Ironwork balustrade with circular foliage and fruit trails, latticed band to base, s-shaped tread ends and panelled metal newels, octagonal to base; wooden handrail. Bronze bust on half landing to Edward Davies, son of David Davies and managing director of BD & R Co, lugged architraves to hall; circular windows near the foot of the stairs. To the L and R, rooms are laid out around square-planned corridors. Former manager's office is wainscotted; board room said to be similar. Interior damaged by fire in 1984.
+Reason for designation
+Graded II* as one of the most monumental commercial buildings in South Wales. Group value.
+Sources
+D Moore (Ed), Barry, The Centenary Book, Barry, 1984, pp 342-344;,
+M Keane, A Monument to Past Glories, Barry, 1994.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://www.bbc.co.uk/blogs/wales/entries/56f7f2e6-8a81-3acb-a3d3-0a9a6fd3caa6
+TITLE: BBC Blogs - Wales - The Barry railway scrapyard
+(opened as https://www.bbc.co.uk/webarchive/https%3A%2F%2Fwww.bbc.co.uk%2Fblogs%2Fwales%2Fentries%2F56f7f2e6-8a81-3acb-a3d3-0a9a6fd3caa6)
+The Barry railway scrapyard
+Thursday 18 July 2013, 15:50
+Phil Carradice
+Tagged with:
+transport
+Comments
+In the late 1960s and throughout the 1970s and 80s, one of the most popular tourist attractions in south Wales was, not the golden beaches or rugged mountains of the country, but a pile of slowly mouldering railway locomotives that sat silently in their scrap yard, dominating the route from Barry to nearby Barry Island.
+The locomotives were old steam engines, nearly 300 of them in all, that were no longer required by British Rail and had been bought by Barry scrap merchant Dai Woodham.
+He had initially purchased them with a view to breaking them up and then selling on the valuable steel and other materials. History records other uses for these newly redundant steam locomotives.
+A steam train, May 1989
+After the Second World War, in line with the nationalisation of so much heavy industry, the great railway companies of Britain were amalgamated into British Rail.
+Even at this early stage there were plans to convert the railway network to diesel and electric trains but, in a country that was still recovering from the effects of the war, these proposals were shelved and the decision was taken to remain with steam as the main motive power.
+By 1955, however, with more and more people buying cars and the road network improving yearly, British Rail was losing both money and passengers. That year BR came up with their Modernisation Plan, a scheme that advocated replacing steam locos with diesel and electric ones.
+The initial idea was to replace only shunting and branch line locomotives but by 1958 things had become so bad that a decision was taken to replace the entire steam fleet of railway engines.
+It was a bold move, one that was furiously opposed in many quarters, and it meant that well over 15,000 steam locomotives were suddenly redundant.
+Enter the firm of Woodham Brothers. The company had begun life in 1892, scrap merchants who bought old rope and wood from ships in Barry Dock and then sold it on. By 1955 they were dealing mainly in scrap metal, recycling steel and other materials for use by the British steel industry.
+British Rail's decision to scrap their steam fleet of locomotives presented Woodham's, run now by the founder's son Dai Woodham, with a great business opportunity. Woodham's weren't the only scrap merchants to buy up British Rail locomotives and rolling stock but they were one of the biggest – and the most efficient.
+Dai Woodham even went so far as to spend a week or two at Swindon, learning how to break up heavy railway engines and by 1965 the company had bought over 60 locomotives. Three years later the number had increased to 297.
+However, what Dai Woodham soon found was that it was easier – and more profitable – to scrap the wagons and rolling stock than the locos. And that meant that while his company prospered, the long lines of steam engines sat there in the yard, waiting for breaking up at some stage in the future.
+Railway enthusiasts quickly realised what a goldmine there was in Barry and flocked to the area in their thousands. And it was not just railway buffs. So many people, children of the 1930s and 40s, men and women who had enjoyed trips on the railway system, whether for business or pleasure, came to stare and spend a nostalgic moment or two just staring at the once proud steam locomotives.
+However, the wiping away of the steam railway fleet by British Rail soon created a new phenomenon: the railway preservation enthusiast.
+From the late 1960s, men and women who were fascinated by steam railways began to band themselves together into preservation societies, their aim being to acquire – and, if possible, run – steam locomotives for the entertainment of the public. And Dai Woodham's yard in Barry was a great place to start.
+There were still 271 locomotives at Barry, plenty for people to choose from. For a long while the lines of steam trains remained in situ as the standard procedure was for societies to choose an engine, put down a deposit and then go away to raise funds.
+Slowly, however, the locomotives began to disappear. To begin with they were hauled away by British Rail diesels but this practice soon ended and preservation societies were forced to add the cost of transport by road to their already heavy expenses.
+When, in the 1980s, Dai Woodham announced his impending retirement, it spawned a huge last effort to clear out the remaining steam locomotives from the Barry yard. The last one duly left in January 1990, bound for the West Somerset Railway.
+In all, 213 steam engines from Woodham's Barry yard were rescued from scrapping and many were restored. Not all of them are running but many are.
+The Barry Railway scrapyard remains a fascinating little moment in the history of transport. Acquiring the locomotives may not have begun as an altruistic means of saving part of our heritage, but it certainly ended up that way.

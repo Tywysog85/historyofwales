@@ -1,0 +1,58 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=4297
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+4297
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+19/10/1971
+Date of Amendment
+Name of Property
+Church of St Pedrog
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Llanbedrog
+Town
+Pwllheli
+Locality
+Llanbedrog
+Easting
+232945
+Northing
+331553
+Street Side
+W
+Location
+The church is located on the first level ground above the beach, at the lower end of Llanbedrog, and close to the small stream with defines the churchyard on the SE.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+The church is dedicated to St Pedrog, a missionary priest from Ireland who evangelised in Wales and Cornwall in the later C6. The church in Llanbedrog probably has C13 origins, the time when it first appears in the list of incumbents in the Norwich Valuation of 1254. The present single cell structure is medieval, extended or rebuilt at the E in the early C16. It benefited from the patronage of the Madryn (Love Parry) family from the C17. Repairs were carried out in 1827 (tablet in tower), and it was restored in 1865. The tower was added in 1895 by Sarah E M Williams-Jones Parry of Madryn in memory of her parents, with a vestry, the latter discreetly rebuilt and extended in 1995.
+Exterior
+Built of large uncoursed rubble, and yellow gritstone dressings, flush pointed with lime mortar. Slated roof between raised coped gables. The nave and chancel of continuous but distinct builds. C19 windows with ogee tracery, 1- and 3-light to the nave, 2-light on the S side of the chancel, with dark igneous stone relieving arches. 2-light E window with elaborate curvilinear tracery, and a recessed panel below, having a reset late medieval cusped head. This recess contains the full arms with a shield in pretence, mantling and crest of Love Parry, all in very fine condition, inscribed to Love Parry of Cefn Llanfair, d.Sept 9 1707. On the N side 2 two-light C19 windows. The W end has a high 2-light Y-tracery window. The tower is added on the S side near the W end with the vestry attached on the W. Snecked rubble, 3 undifferentiated stages above a plinth, and a crenellated parapet. Lancet windows with trefoil heads and 2-light belfry openings with timber louvres. Pyramidal slate roof and windvane. The C20 extension has timber doors and applied diamond leading to the windows.
+Interior
+Nave and chancel in a single cell, the roof trusses closer spaced over the chancel. Plastered and whitewashed walls, stone floor, but boarded under the pews. One step to the sanctuary. The chancel is of 3 roof bays; C19 arch-braced collar trusses with knee braces to wall posts on moulded stone corbels. The top triangle is cusped. Exposed rafters and ashlars to the wall plates. The sanctuary is paved with C19 encaustic floor tiles. The nave is of 5 bays, similar trusses, but alternate trusses are without the wall posts. The windows are set low in the walls. A very fine oak screen of the early C16 stands between chancel and nave; 3 bays either side of the central wider opening, all with stiff floriated tracery, the moulded middle rail of the screen is in 2 sections, parted by openwork panels. Fleurons on the rails, some figuring birds, and a poor box inscribed on the lid ARIIAN GOCHION 1774 S. A small gallery at the W end, probably early-mid C19, is carried by 2 octagonal posts, and has an open balustrade and access stair against the rear wall. The church has a bell of 1791, replaced by three in 1895.
+Glass: E window, Stable, Crucifixion and Resurrection in an architectural setting, to Parry Jones of Madryn, d.1853, with arms of the family. Chancel S window, a Good Shepherd, memorial to Sarah Caldecot of Holton Hall, d.1825, mother of Dame Elizabeth Jones Parry; N chancel, Noah and the Shoal of Fishes, to Commander Charles Caldecot RN, d.1864. Nave, 3-light S window - St George, Crown of Righteousness and St David, memorial to David Manley, died at Tel Khuweilfeh, 1917; St Pedrog, by Andy Seddon and Richard Kay, 1997. Nave N side (E) 1914-18 War Memorial, Christ and Archangel over the battlefields. Names of the dead are inscribed on a marble tablet on the window sill. In the W gallery window, late medieval yellow-stain glass of c1500, fragmented, but including a trumping angel, tonsured head, book etc., reset c1850.
+Fixtures: Font, C19 octagonal with panelled sides and base, and an oak cover. Pulpit, C19 octagonal, raised over 3 steps, Altar Rail, a pine rail on scrolled iron stanchions. Pews, C19, pine, and panelled with a roll top. Two C19 hatchments. Furniture, a free-standing lectern of carved oak.
+Monuments: Chancel E wall, left, (a) Carrara tablet, painted alabaster arms above, putto below on a corbel, to Anne Parry of Wernfa, and Rachel, wife of Love Parry, d.1730; (b) right, verde antico sarcophagus shaped panel, the top leaning forward, enriched with anthemion and wreath, to Margaret Jones Parry. On the N wall (c) A gothic limestone aedicule supported on winged angels, to Henry Powell Slingsby, son of Love Parry of Madryn, d.1849. S Chancel, (d) large tablet of white marble against a black slate, by M W Johnson of London, side pilasters with acanthus and anthemion terminals, draped urn on the cornice, to Martha Alder, d.1839, with adulatory inscription. Nave N wall, a large alabaster rope wreath and dentilled trefoil around a trefoil brass plate to Robert Lloyd Jones Parry of Aberdunant, barrister of Lincoln's Inn, JP and High Sheriff in 1862 and 1863. He died 1870. Black marble circular back plate with lobes and half spheres of alabaster, all by Chapman of Frome.
+Reason for designation
+Included at Grade II* as substantially a medieval church, retaining a medieval screen and glass, and for the interesting range of C19 stained glass and monuments to the Love Parry family.
+Sources
+Davies D T, Hanes Eglwysi a Phlwyfi Llyn, 1910, p77;,
+Jones Rev A, Church guide, n.d;,
+Lewis Mostyn, Stained Glass in N Wales up to 1850, 1970, p53;,
+RCAHM Wales, An Inventory of Historic Monuments in Carnarvonshire, Vol III, West, 1964, Item 1569, pp34-36 (plan).,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export

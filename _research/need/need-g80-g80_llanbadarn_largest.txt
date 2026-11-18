@@ -1,0 +1,26 @@
+=== SOURCE: https://www.parishofaberystwyth.org.uk/history.html
+TITLE: Parish of Aberystwyth - History
+(opened as https://parishofaberystwyth.org.uk/history.html)
+Parish of Aberystwyth - History
+Temporary website: new website currently in preparation.
+Parish of Aberystwyth
+Home
+Donate
+Students
+History
+Parish Bus
+Garden Project
+History
+Downloads
+History of the Parish from 1874-1974
+Departure of the Carmelites 2004
+Canon Adolphus Evans (This is an updated and enlarged version of an article which originally appeared in Cross Ties the Parish Magazine)
+The Golden Age of the Welsh Saints, by Fr Neil Evans:
+St Padarn
+St Dyfrig
+St David
+Links
+Report on the Opening Ceremony at St Winefride's Church in the Cambrian News, 27 August 1875
+The Six Welsh Martyrs , an article on the Jesuit website
+
+=== SOURCE: https://www.aberystwythguide.org.uk/history/to1100.shtml FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.aberystwythguide.org.uk'. (_ssl.c:1010)>

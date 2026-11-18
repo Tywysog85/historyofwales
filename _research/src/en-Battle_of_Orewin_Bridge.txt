@@ -1,0 +1,593 @@
+=== SOURCE: https://journals.library.wales/view/1073091/1078288/212 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/famouswelshbattl0000warn/mode/2up
+TITLE: Famous Welsh battles : where battles were fought, why they were fought, how they were won and lost : Warner, Philip : Free Download, Borrow, and Streaming : Internet Archive
+Famous Welsh battles : where battles were fought, why they were fought, how they were won and lost
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Famous Welsh battles : where battles were fought, why they were fought, how they were won and lost
+by
+Warner, Philip
+Publication date
+1997
+Topics
+Battles -- Wales -- History , Battles , Wales -- History, Military , Wales , Wales Battles, to 1797
+Publisher
+New York, NY : Barnes & Noble Books
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+353.3M
+160 pages, 8 unnumbered pages of plates : 18 cm
+"Although the Welsh are perhaps not widely known for their military history, the story of warfare in Wales spans some three thousand years. In Famous Welsh Battles, Philip Warner gives a detailed account of the major battles in Wales from prehistoric and Roman times up through the Battle of Fishguard in 1797. Whether fighting as mercenaries in the Middle Ages when they were greatly esteemed and widely feared, or engaging in guerrilla combat on more rugged battlefields, where their best allies were mountains and rivers, the Welsh generals' clear grasp of strategy and tactics served them well in time of war."--Jacket
+Originally published by Fontana/Collins, London, 1977
+Includes index
+Introduction -- Battles of pre-history -- The battles against the Romans -- The battles against the Normans -- The battles of Owen Gwynedd -- The battles of Llywelyn ap Iorweth (Llywelyn Fawr) -- The battles of Llywelyn the Last -- The battles of Owain Glyndwr -- The battles of the Civil War -- The Battle of Fishguard -- Postscript -- Appendixes
+Access-restricted-item
+true
+Addeddate
+2020-07-10 20:04:38
+Boxid
+IA1874117
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+printdisabled
+External-identifier
+urn:oclc:record:1193402011
+urn:lcp:famouswelshbattl0000warn:lcpdf:58f1099d-1b95-48c3-8579-7d04db8323eb
+urn:lcp:famouswelshbattl0000warn:epub:b8b2593b-013d-4f38-a744-2a4ef3102b1e
+Foldoutcount
+0
+Grant_report
+Arcadia #4281
+Identifier
+famouswelshbattl0000warn
+Identifier-ark
+ark:/13960/t3mx1cc1v
+Invoice
+2089
+Isbn
+076070466X
+9780760704660
+Ocr
+tesseract 4.1.1
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_module_version
+0.0.5
+Ocr_parameters
+-l eng
+Old_pallet
+IA18354
+Openlibrary_edition
+OL8012204M
+Openlibrary_work
+OL8493318W
+Page_number_confidence
+92
+Page_number_module_version
+1.0.5
+Pages
+186
+Pdf_module_version
+0.0.19
+Ppi
+300
+Rcs_key
+24143
+Republisher_date
+20200710143211
+Republisher_operator
+associate-maryrose-estose@archive.org
+Republisher_time
+439
+Scandate
+20200629010844
+Scanner
+station15.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780760704660
+Tts_version
+4.0-initial-155-gbba175a5
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+129
+Previews
+5
+Favorites
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station15.cebu
+on June 28, 2020
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/annalesmonastic02unkngoog/page/292/mode/2up
+TITLE: Annales monastici : Luard, Henry Richards, 1825-1891, compiler : Free Download, Borrow, and Streaming : Internet Archive
+Annales monastici
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Annales monastici
+by
+Luard, Henry Richards, 1825-1891, compiler
+Publication date
+1864
+Topics
+anno , eodem , quod , est , cum , regis , domini , pro , apud , rex , eodem anno , anno domini , hoc anno , anno regni , regni regis , anno obiit , domini regis , ita quod , die sancti , dominus rex , Monasteries -- England , Monasteries , Great Britain -- History -- To 1485 -- Sources , England , Great Britain
+Publisher
+London, Longman, Green, Longman, Roberts, and Green
+Collection
+americana
+Book from the collections of
+Harvard University
+Language
+English
+Volume
+3
+Item Size
+171.3M
+Book digitized by Google and uploaded to the Internet Archive by user tpb.
+5 volumes 25 cm
+Imprint varies slightly
+v. 1. Annales de Margan, A.D. 1066-1232 -- Annales de Theokesberia, A.D. 1066-1263 -- Annales de Burton, A.D. 1004-1263 -- v. 2. Annales monasterii de Wintonia, A.D. 519-1277 -- Annales monasterii de Waverleia, A.D. 1-1291 -- v. 3. Annales prioratus de Dunstaplia, A.D. 1-1297 / [by Richard de Morins] -- Annales monasterii de Bermundeseia, A.D. 1042-1432 -- v. 4. Annales monasterii de Oseneia, A.D. 1016-1347 -- Chronicon vulgo dictum Chronicon Thomae Wykes, A.D. 1066-1289 -- Annales prioratus de Wigornia, A.D. 1-1377 -- v. 5. Index and glossary
+Addeddate
+2009-02-21 08:53:06
+Copyright-region
+US
+Foldoutcount
+0
+Google-id
+wcgKAAAAYAAJ
+Identifier
+annalesmonastic02unkngoog
+Identifier-ark
+ark:/13960/t52f82873
+Lccn
+a 28002299
+Ocr
+ABBYY FineReader 8.0
+Ocr_converted
+abbyy-to-hocr 1.1.11
+Ocr_module_version
+0.0.14
+Page_number_confidence
+81.65
+Pages
+594
+Possible copyright status
+NOT_IN_COPYRIGHT
+Scanner
+google
+Source
+http://books.google.com/books?id=wcgKAAAAYAAJ&oe=UTF-8
+Worldcat (source edition)
+925090
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+4,665
+Views
+4
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE PROCESSED TIFF ZIP download
+download 1 file
+TORRENT download
+download 21 Files
+download 9 Original
+SHOW ALL
+IN COLLECTIONS
+Uploaded by
+Unknown
+on February 21, 2009
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/welshwarsofedwar00morr/
+TITLE: The Welsh wars of Edward I : a contribution to mediaeval military history, based on original documents : Morris, John Edward, 1859-1933 : Free Download, Borrow, and Streaming : Internet Archive
+The Welsh wars of Edward I : a contribution to mediaeval military history, based on original documents
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The Welsh wars of Edward I : a contribution to mediaeval military history, based on original documents
+by
+Morris, John Edward, 1859-1933
+Publication date
+1901
+Topics
+Edward I, King of England, 1239-1307 , Military art and science , genealogy
+Publisher
+Oxford : Clarendon Press
+Collection
+university_pittsburgh ; americana
+Contributor
+University of Pittsburgh Library System
+Language
+English
+Item Size
+554.1M
+Includes index
+Addeddate
+2009-11-17 19:44:49
+Bookplateleaf
+0003
+Call number
+31735060393448
+Camera
+Canon 5D
+External-identifier
+urn:oclc:record:1158383452
+Foldoutcount
+1
+Identifier
+welshwarsofedwar00morr
+Identifier-ark
+ark:/13960/t1qf9966s
+Lccn
+02007614
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Page-progression
+lr
+Page_number_confidence
+97
+Page_number_module_version
+1.0.3
+Pages
+384
+Ppi
+400
+Scandate
+20091118160943
+Scanner
+scribe2.indiana.archive.org
+Scanningcenter
+indiana
+Worldcat (source edition)
+999337
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+2,588
+Views
+8
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+download 1 file
+DAISY download
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 26 Files
+download 10 Original
+SHOW ALL
+IN COLLECTIONS
+University of Pittsburgh Library System
+Uploaded by
+CallieLamkin
+on November 17, 2009
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/tamingofdragoned0000bart/
+TITLE: The taming of the dragon : Edward I & the conquest of Wales : Bartlett, W. B : Free Download, Borrow, and Streaming : Internet Archive
+The taming of the dragon : Edward I & the conquest of Wales
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The taming of the dragon : Edward I & the conquest of Wales
+by
+Bartlett, W. B
+Publication date
+2003
+Topics
+Edward I, King of England, 1239-1307 -- Relations with Welsh , Castles -- Wales -- History -- To 1500 , Wales -- History -- 1284-1536 , Great Britain -- History -- Edward I, 1272-1307
+Publisher
+Stroud, Gloucestershire : Sutton
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+465.8M
+xii, 228 p., [16] p. of plates : 24 cm
+Includes bibliographical references (p. 218-220) and index
+Access-restricted-item
+true
+Addeddate
+2023-05-24 19:19:16
+Autocrop_version
+0.0.14_books-20220331-0.2
+Boxid
+IA40945412
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+printdisabled
+External-identifier
+urn:lcp:tamingofdragoned0000bart:epub:a3496150-811e-41e7-8f04-5b9fd063c196
+urn:lcp:tamingofdragoned0000bart:lcpdf:5f866aef-41b6-483f-8639-194fda9eb00a
+urn:oclc:record:1392018158
+Foldoutcount
+0
+Identifier
+tamingofdragoned0000bart
+Identifier-ark
+ark:/13960/s2900r1wwd2
+Invoice
+1652
+Isbn
+0750932171
+Lccn
+2005360880
+Ocr
+tesseract 5.3.0-3-g9920
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9829
+Ocr_module_version
+0.0.21
+Ocr_parameters
+-l eng
+Old_pallet
+IA409405
+Openlibrary_edition
+OL3452492M
+Openlibrary_work
+OL5869496W
+Page-progression
+lr
+Page_number_confidence
+99
+Page_number_module_version
+1.0.5
+Pages
+264
+Pdf_module_version
+0.0.22
+Ppi
+360
+Rcs_key
+24143
+Republisher_date
+20230524135801
+Republisher_operator
+associate-gigi-socias@archive.org
+Republisher_time
+717
+Scandate
+20230522075312
+Scanner
+station17.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780750932172
+Tts_version
+5.5-initial-237-gc5cdb0bc
+Worldcat (source edition)
+51993177
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+81
+Previews
+4
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station17.cebu
+on May 22, 2023
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://doi.org/10.1111%2F1468-2281.12068 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://academic.oup.com/histres/article-abstract/88/239/1/5603627 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://zenodo.org/records/1808060
+TITLE: Two Documents Relating to the Conquest of Wales | Zenodo
+Published January 1, 1899
+| Version v1
+Journal article
+Open
+Two Documents Relating to the Conquest of Wales
+Authors/Creators
+Morris, J. E.
+Description
+n/a
+Files
+article.pdf
+Files
+(116.0 kB)
+Name
+Size
+article.pdf
+md5:62809c501bab8eed462abc251cbac4b5
+116.0 kB
+Preview
+Download
+Jump up

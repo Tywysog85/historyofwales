@@ -1,0 +1,10 @@
+R = [
+("The win at Carmarthen was felt beyond Wales. It is said to have laid the ground for Winnie Ewing’s victory for the Scottish National Party at Hamilton in 1967, and it was part of the long road that led to the Welsh Assembly in 1999.[[cite:mx-carm66-wiki]]",
+ "The win at Carmarthen was felt beyond Wales. It was a watershed in the fortunes of Plaid Cymru and heralded a new phase in Welsh politics.[[cite:g15-independent-gwynfor]] Dafydd Wigley has said that it was Gwynfor’s victory that enabled Winnie Ewing to win the Hamilton by-election for the Scottish National Party the next year.[[cite:g15-walesonline-tryweryn2016]]"),
+("Teimlwyd y fuddugoliaeth yng Nghaerfyrddin y tu hwnt i Gymru. Dywedir iddi osod y sylfeini ar gyfer buddugoliaeth Winnie Ewing dros Blaid Genedlaethol yr Alban yn Hamilton yn 1967, ac roedd yn rhan o’r ffordd hir a arweiniodd at Gynulliad Cymru yn 1999.[[cite:mx-carm66-wiki]]",
+ "Teimlwyd y fuddugoliaeth yng Nghaerfyrddin y tu hwnt i Gymru. Bu’n drobwynt yn hanes Plaid Cymru ac yn arwydd o gyfnod newydd yng ngwleidyddiaeth Cymru.[[cite:g15-independent-gwynfor]] Yn ôl Dafydd Wigley, buddugoliaeth Gwynfor a alluogodd Winnie Ewing i ennill isetholiad Hamilton dros Blaid Genedlaethol yr Alban y flwyddyn ganlynol.[[cite:g15-walesonline-tryweryn2016]]"),
+("His history of Wales, Aros Mae, and its English version, Land of My Fathers, became best-sellers.[[cite:mx-gwynfor2-wiki]]",
+ "His love of tradition, of the culture of ordinary people and of the small Welsh-speaking communities speaks most eloquently in his popular history of Wales, which appeared in English as Land of My Fathers in 1974.[[cite:g15-independent-gwynfor]]"),
+("Daeth ei hanes Cymru, Aros Mae, a’i fersiwn Saesneg, Land of My Fathers, yn llyfrau poblogaidd iawn.[[cite:mx-gwynfor2-wiki]]",
+ "Mae ei gariad at draddodiad, at ddiwylliant pobl gyffredin ac at y cymunedau bach Cymraeg i’w glywed ar ei huotlaf yn ei hanes poblogaidd i Gymru, a ymddangosodd yn Saesneg fel Land of My Fathers yn 1974.[[cite:g15-independent-gwynfor]]"),
+]

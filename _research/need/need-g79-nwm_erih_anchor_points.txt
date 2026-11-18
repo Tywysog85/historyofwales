@@ -1,0 +1,6 @@
+=== SOURCE: https://www.erih.net/i-want-to-go-there/site/show/Sites/mynydd-parys-and-porth-amlwch/
+TITLE: Mynydd Parys and Porth Amlwch – ERIH
+(opened as https://www.erih.net/i-want-to-go-there/site/mynydd-parys-and-porth-amlwch/)
+
+
+=== SOURCE: https://web.archive.org/web/20070706074301/http://en.erih.net/index.php?pageId=41&anchor=2 FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>

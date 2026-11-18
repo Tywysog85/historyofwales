@@ -1,0 +1,233 @@
+=== SOURCE: https://www.hesa.ac.uk/holisdocs/pubinfo/student/institution0506.htm FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.lamp.ac.uk/news/press_releases/2008/new-university.html FAILED <urlopen error [Errno 104] Connection reset by peer>
+
+=== SOURCE: https://www.trinitysaintdavid.ac.uk/en/alumni/trinitycollegealumni/history/yourmemories/mrgeorgeheadmbe/ FAILED <urlopen error [Errno 104] Connection reset by peer>
+
+=== SOURCE: https://web.archive.org/web/20110611223807/http://www.lamp.ac.uk/news/press_releases/2008/new-university.html FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://news.bbc.co.uk/1/hi/wales/mid/8285902.stm
+TITLE: BBC NEWS | UK | Wales | Mid Wales | �14.3m funding for new university
+(opened as http://news.bbc.co.uk/2/hi/uk_news/wales/mid_/8285902.stm)
+BBC NEWS | UK | Wales | Mid Wales | �14.3m funding for new university
+BBC News Updated every minute of every day
+One-Minute World News
+News Front Page
+Africa
+Americas
+Asia-Pacific
+Europe
+Middle East
+South Asia
+UK
+England
+Northern Ireland
+Scotland
+Wales
+UK Politics
+Education
+Magazine
+Business
+Health
+Science & Environment
+Technology
+Entertainment
+Also in the news
+-----------------
+Video and Audio
+-----------------
+Programmes
+Have Your Say
+In Pictures
+Country Profiles
+Special Reports
+Related BBC sites
+Sport
+Weather
+On This Day
+Editors' Blog
+BBC World Service
+Page last updated at 06:16 GMT, Friday, 2 October 2009 07:16 UK
+E-mail this to a friend
+Printable version
+�14.3m funding for new university
+Lampeter University has joined forces with Trinity College
+Education Minister Jane Hutt has approved £14.3m funding for Wales' newest university. The decision was taken in April to merge Trinity College in Carmarthen and Lampeter University to form University of Wales Trinity St David.
+The money will be used to strengthen existing academic departments and improve buildings and facilities.
+The first students will enrol in the the new campus for south west Wales in September 2010.
+The funding was awarded by the Higher Education Funding Council for Wales (HEFCW).
+Medwin Hughes, vice-chancellor of University Wales Lampeter and Trinity University College, welcomed Ms Hutt's approval of the award.
+He said: "This is history in the making, which will not only create a powerhouse for education in south west Wales but will also bring a much-needed boost to the regional economy."
+UW Trinity Saint David began work as one institution by this July, with Dr Hughes as its vice-chancellor designate.
+Lampeter is one of the oldest higher education institutions in the UK. Last year it threatened redundancies because of a significant rise in pay costs.
+The university's vice-chancellor said at the time the merger would protect jobs and attract investment.
+The decision was made by governors at Trinity College and Lampeter after a report explored the benefits of closer ties.
+The new institution will seek a charter from the Privy Council to formally create the new university by July 2010.
+Bookmark with:
+Delicious
+Digg
+reddit
+Facebook
+StumbleUpon
+What are these?
+E-mail this to a friend
+Printable version
+Print Sponsor
+Mid Wales
+Find out more about what is going on across the region
+South West Wales
+Find out more about what is going on across the region
+SEE ALSO
+University unveils its new name
+16 Apr 09 |
+Mid Wales
+Two colleges take merger decision
+11 Dec 08 |
+Mid Wales
+Uni and college in merger talks
+11 Dec 08 |
+Mid Wales
+Troubled university's merger plan
+12 Sep 08 |
+Mid Wales
+Lecturers' union expects job cuts
+28 Aug 08 |
+Mid Wales
+Lecturers protest at uni job cuts
+29 Jul 08 |
+Mid Wales
+RELATED INTERNET LINKS
+Lampeter University
+Trinity College Carmarthen
+The BBC is not responsible for the content of external internet sites
+TOP MID WALES STORIES
+Gypsy family is allowed to stay
+Woman killed in motorcycle crash
+Chilean honour for bells clergy
+MOST POPULAR STORIES NOW
+SHARED
+READ
+WATCHED/LISTENED
+Tourists flock to 'Jesus's tomb' in Kashmir
+Most popular now, in detail
+SHARED
+READ
+WATCHED/LISTENED
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+Most popular now, in detail
+SHARED
+READ
+WATCHED/LISTENED
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+Indonesia's female 'devil wheel' riders
+BBC News
+BBC News
+BBC News
+Most popular now, in detail
+FEATURES, VIEWS, ANALYSIS
+Ghost town
+Has China's housing bubble burst?
+The guerilla plant
+How the world's oldest clove tree defied an empire
+Walking away
+Why Royal Ballet principal Sergei Polunin quit
+Skip to top
+PRODUCTS & SERVICES
+E-mail news
+Mobiles
+Widgets & Alerts
+News feeds
+Podcasts
+
+=== SOURCE: https://www.tivysideadvertiser.co.uk/news/4664598.__14_03m_university_investment____great_news____for_Lampeter_____Ceredigion_AM_/
+TITLE: £14.03m university investment ‘great news’ for Lampeter – Ceredigion AM. | Tivyside Advertiser
+£14.03m university investment ‘great news’ for Lampeter – Ceredigion AM.
+Share
+0 Comments
+This article is brought to you by our exclusive subscriber partnership with our sister title USA Today,
+and has been written by our American colleagues.
+It does not necessarily reflect the view of The Herald.
+Plaid Cymru’s Elin Jones has welcomed an announcement that Lampeter University will receive £14.03m in funding from the Assembly Government over the next three years.
+The Assembly Government’s Education Minister, Jane Hutt AM, has announced that funding is being made available to facilitate the merger of Lampeter University with Trinity College, Carmarthen.
+Elin Jones AM has very strongly lobbied the Education Minister regarding the need to safeguard Lampeter University’s future.
+Commenting on the funding announcement, Ceredigion AM Elin Jones said: "This very substantial investment of £14.03m demonstrates the Assembly Government’s commitment to the future of Lampeter University as it prepares to merge with Trinity College, Carmarthen.
+"Lampeter University makes a significant contribution not only in terms of local higher education but also to the area’s economy. I have therefore been in active discussion with the Education Minister regarding the need to ensure a strong future for the new, merged institution and I’m pleased that she is now in a position to announce this funding.
+"By ensuring that institutions like Lampeter University in West Wales are able to benefit from significant investment in higher education – such as the funding announced by the Education Minister – the One Wales Government has confirmed that it is committed to supporting the whole of Wales".
+Share
+0 Comments
+Get involved
+with the news
+Send your news & photos
+
+=== SOURCE: https://thegovmonitor.com/world_news/britain/west-wales-to-invest-14-3-into-higher-learning-8129.html
+TITLE: Thế giới thể thao – Nhịp đập sôi động của làng thể thao
+(opened as https://rfdesigns.org/)
+⚽ Bóng đá
+Thủ môn Liverpool: Những người gác đền xuất sắc nhất trong lịch sử và hiện tại
+Tháng 11 10, 2026
+0
+Thủ môn Liverpool luôn giữ vai trò quan trọng trong hành trình chinh phục những danh hiệu lớn của đội bóng chủ sân Anfield. Từ những huyền thoại như Ray Clemence, Bruce Grobbelaar đến những ngôi sao hiện đại như Alisson Becker, Liverpool đã sở hữu nhiều người gác đền tài năng
+📰 Thể thao & Tin tức
+Em trai Mbappe là ai? Tiểu sử, sự nghiệp và hành trình bóng đá của Ethan Mbappe
+Tháng 11 6, 2026
+0
+Em trai Mbappe có tên đầy đủ là Ethan Mbappé Lottin, sinh ngày 29/12/2006 tại Pháp. Anh là thành viên nhỏ tuổi hơn trong gia đình Mbappé và cũng theo đuổi con đường bóng đá chuyên nghiệp giống người anh nổi tiếng.
+🥋 Võ thuật
+Brazilian Jiu Jitsu là gì? Tìm hiểu lịch sử, kỹ thuật và luật thi đấu chi tiết
+Tháng 11 4, 2026
+0
+Brazilian Jiu Jitsu thường được viết tắt là BJJ, là môn võ thuật thiên về vật lộn và chiến đấu dưới mặt đất. Mục tiêu chính của người tập là sử dụng kỹ thuật để kiểm soát đối thủ, tạo lợi thế về vị trí và tìm cách khiến đối phương đầu hàng thông qua các đòn khóa khớp hoặc siết cổ hợp lệ.
+🥊 Quyền Anh
+Oleksandr Usyk là ai? Tiểu sử, sự nghiệp và thành tích của võ sĩ quyền anh hàng đầu thế giới
+Tháng 11 2, 2026
+0
+Oleksandr Usyk có tên đầy đủ là Oleksandr Oleksandrovych Usyk, sinh ngày 17/1/1987 tại Simferopol, Crimea, Ukraine. Anh là võ sĩ quyền anh chuyên nghiệp nổi tiếng.
+🏓 Bóng bàn
+Ito Mima: Tiểu sử, sự nghiệp và thành tích của ngôi sao bóng bàn Nhật Bản
+Tháng 10 29, 2026
+0
+Ito Mima là một trong những nữ vận động viên bóng bàn nổi bật nhất của Nhật Bản trong thế hệ hiện đại. Với lối chơi tốc độ, khả năng phản công mạnh mẽ và tư duy chiến thuật linh hoạt, cô từng tạo nên nhiều dấu ấn tại các giải đấu quốc tế
+🏃 Điền kinh
+Usain Bolt: Tiểu sử, sự nghiệp và những kỷ lục điền kinh vĩ đại
+Tháng 10 23, 2026
+0
+Usain Bolt là một trong những vận động viên điền kinh nổi tiếng nhất lịch sử thể thao thế giới. Với tốc độ phi thường, phong cách thi đấu tự tin và hàng loạt thành tích ấn tượng
+⚽ Bóng đá
+CF là vị trí nào trong bóng đá? Vai trò, nhiệm vụ và kỹ năng cần có
+Tháng 10 21, 2026
+0
+CF là vị trí nào trong bóng đá? CF là viết tắt của cụm từ tiếng Anh Centre Forward, có nghĩa là tiền đạo trung tâm. Đây là vị trí thi đấu chủ yếu ở khu vực trung tâm hàng công
+📰 Thể thao & Tin tức
+Các bài tập giúp mông to nhanh cho nữ: 10 bài tập hiệu quả tại nhà và phòng gym
+Tháng 10 20, 2026
+0
+Khi được tập luyện đúng cách, cơ mông có thể tăng kích thước và trở nên săn chắc hơn. Điều này góp phần cải thiện tỷ lệ cơ thể, giúp vòng 3 đầy đặn và tạo cảm giác cân đối hơn giữa phần eo, hông và đùi.
+🥋 Võ thuật
+Vịnh Xuân Quyền: Nguồn gốc đặc điểm của môn võ đặc biệt
+Tháng 10 14, 2026
+0
+Vịnh Xuân Quyền là một trong những môn võ nổi tiếng có nguồn gốc từ Trung Hoa, được biết đến với lối đánh cự ly gần, tốc độ ra đòn nhanh và khả năng kiểm soát đường trung tâm.
+🥊 Quyền Anh
+Đấm Cross là gì? Kỹ thuật thực hiện cú đấm cross trong Boxing
+Tháng 10 12, 2026
+0
+Khi tìm hiểu cross là gì trong boxing, người tập cần hiểu rằng đây không đơn thuần là động tác duỗi thẳng cánh tay. Cú đấm cross là sự phối hợp đồng bộ giữa phần thân dưới và phần thân trên nhằm tạo ra lực đánh hiệu quả.
+
+=== SOURCE: https://web.archive.org/web/20110807171904/http://www.thegovmonitor.com/world_news/britain/west-wales-to-invest-14-3-into-higher-learning-8129.html FAILED skipped: web.archive.org keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.thetimes.com/culture/tv-radio/article/john-hefin-k2sks3ffb7z

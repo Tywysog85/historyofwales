@@ -1,0 +1,14 @@
+=== SOURCE: https://coflein.gov.uk/en/site/94300/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.genuki.org.uk/big/wal/CMN/EglwysFairGwynTaf/Lloyd.html FAILED <urlopen error [Errno 101] Network is unreachable>
+
+=== SOURCE: https://myweb.tiscali.co.uk/bkvaroh/ROH/FilesP/0396.htm FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.koreanwaruk.pwp.blueyonder.co.uk/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://web.archive.org/web/20150518100343/http://myweb.tiscali.co.uk/bkvaroh/ROH/FilesP/0396.htm FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20150108004628/http://www.koreanwaruk.pwp.blueyonder.co.uk/ FAILED skipped: web.archive.org keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.turtlebunbury.com/history/history_family/hist_family_yelv2.html

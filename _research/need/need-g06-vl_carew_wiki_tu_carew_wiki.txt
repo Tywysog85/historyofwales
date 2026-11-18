@@ -1,0 +1,752 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6038
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+6038
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+29/09/1971
+Date of Amendment
+Name of Property
+French Mill and Tidal Barrier
+Address
+Location
+Unitary Authority
+Pembrokeshire
+Community
+Carew
+Town
+Tenby
+Locality
+Carew village
+Easting
+204155
+Northing
+203831
+Street Side
+Location
+The Tidal Barrier lies across the estury of the Carew River about 300 m W of Carew Castle. The French Mill stands on it near to the left (S) bank, over the deeper water where the natural river channel lies.
+Description
+Broad Class
+Industrial
+Period
+History
+The first mention of mills here is in 1541. In 1615 there is mention of a causeway with floodgates. Old prints show that at high tide shipping used the causeway as a wharf. Early references are to two mills, and the 1865 O S map indicates a small mill building, about 10 m in length, with a wheel at each end. This may have been the early arrangement, i.e. two mills in one building. The N wheel of the building indicated on the map may be, judging by its position, that now serving as the N wheel in the centre of the present building; the wheel carries the date 1801.
+The present building consists of two parts, a N wing and the main mill, not quite aligned. The main building is of three storeys, and may date from 1872/4 when, after a vacancy, B G Jones took a new tenancy of the 'dilapidated' mill and a large mortgage.
+The mill was used mainly as a corn mill but also briefly as a bone mill in its last years. It ceased production in 1937. It was seen and described by Rex Wailes before it closed down: he described the two undershot wheels of wood and iron with wooden buckets on iron shafts 225 mm square; both 4.8 m diameter, one 1.65 m and the other 2.1 m wide; each drove three pairs of stones on the first floor. Both sets of gearing were on low hursts on the ground floor. He also reported that the mills were semi-tidal.
+The mill is the only remaining tidal mill in Wales. It is now managed by the National Park and was opened to the public in 1985 after restoration.
+The name 'French mill' is thought by some to be simply because of the use of imported French millstones, but there is a tradition, reported by Wailes, that the original mills were built by French millwrights.
+Exterior
+Three storeys plus attic, built of local limestone, rendered, with a slate roof. Range of five windows in each of the main elevations, facing E and W, and a range of two windows in the gable ends. The attic is lighted by single windows in the gables. Small windows with cambered brick arches and 16-pane tilting casements, all restored. External steps lead down to the basement level at the S end. Several remedial tie rods stretch across the mill and are anchored into external tie plates. The building is now entered through the N extension wing.
+The Tidal Barrier lies across the estuary of the Carew River about 300 m W of Carew Castle. A stone faced causway with a clay core about 150 m long with central floodgates and spillway at the N end. When functioning the barrier impounded a pool of over 9 hectares and there was an available head of water of 3.3 m.
+Interior
+The top floor is the bin-floor; beneath it is the stone-floor; and the ground level is the meal-floor. The machinery has been restored with the exception of the N wheel. In the N extension is the reception area, with an audio-visual room in its loft.
+Reason for designation
+Listed II* as a well preserved mill and tidal barrier, of great importance to industrial archaeology as the last remaining tidal mill in Wales.
+Sources
+Antiquity XLV (1971), p.245;,
+R Wailes, 'Tide Mills in England and Wales' Trans. Newcomen Soc., XIX (1938-9);,
+Welsh Mills Group Newsletter no. 9, July 1987;,
+1874 Mortgage. Haverfordwest R O: D/CAR/78;,
+Information from Mr M Candler;,
+Dyfed Arch. Trust S&M PRN 4412, 12545.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/en/site/40230
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/40230)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Carew Tide Mill; French Mill, and Causeway
+Details
+Images
+Related Sites
+Related Archives
+Title Carew Tide Mill; French Mill, and Causeway
+NPRN 40230
+Map Reference SN00SW
+Grid Reference SN0415503831
+Unitary (Local) Authority Pembrokeshire
+Old County Pembrokeshire
+Type Of Site CORN MILL
+Period Post Medieval
+Loading Map
+Description Carew Tide Mill, otherwise known as The French Mill is a stately nineteenth century corn mill set on a causeway or dam across a tidal creek below Carew Castle (NPRN 92709). A mill is mentioned in 1541 and the causeway and its floodgates in 1615. It is likely that this arrangement was intended to provide both a millpond and an ornamental lake, part of the contrived garden landscape about the castle in the late medieval and Tudor period (NPRN 301206). The causeway was used as a wharf at high tide.
+The present mill building has three storeys with attics, and the walls are of rendered stone with some red brick dressings, under a slate roof. Two undershot wheels, one restored by 1998, drove six pairs of stones, powered by the 3.3m head of water.
+The causeway is roughly 150m long, tapering from about 13m at the south end where it supports the mill, to 4.5m at the north end. It is stone faced with a clay core. There are floodgates at the centre and a spillway at the north end.
+Source: CADW Listed Buildings Database (6038)
+John Wiles, RCAHMW, 14.01.08
+
+=== SOURCE: https://pembrokeshirecoast.wales/carew-castle/carew-castle-history
+TITLE: Castle and Mill History - Pembrokeshire Coast National Park
+(opened as https://www.pembrokeshirecoast.wales/carew-castle/carew-castle-history/)
+array(10) {
+["microsite_subtitle"]=>
+string(31) "Shaped by conquest and conflict"
+["detail_top"]=>
+array(9) {
+[""]=>
+NULL
+["intro_text"]=>
+string(167) "At the end of the 11th century, the Normans extended their conquest of England into Wales and Pembroke Castle became the centre of Norman rule in South Pembrokeshire. "
+["row_1_text_left"]=>
+string(193) " Gerald de Windsor was constable of the Castle on behalf of Henry I when he decided to build his own fortification on the Carew River, some ten miles up the tidal waterway from Pembroke.
+"
+["row_1_text_right"]=>
+string(288) " This was not the first settlement on the site, however. Excavation has revealed an Iron Age settlement. A substantial five-ditched promontory fort has been unearthed, together with large quantities of Roman pottery. A Dark Age settlement or fort may also have existed on the site.
+"
+["row_2_title"]=>
+string(14) "A rich history"
+["row_2_text"]=>
+string(1024) " Gerald’s fortification was probably built of earth and wooden stakes. This fortification was later replaced by a stone Castle. Much of what remains of Carew Castle today was the work of Sir Nicholas de Carew (who died in 1311), who was responsible in particular for the east and west ranges.
+In the late fifteenth century the Castle was greatly improved and extended by a very colourful character, Sir Rhys ap Thomas (1449-1525). He altered both the east and west ranges, and was responsible for many of the Bath stone windows and other features. Gaining the implicit trust of both Henry VII and Henry VIII, he was said ‘to rule this corner of Wales like a King’.
+The final development took Carew from Medieval fortress to Elizabethan manor. Sir John Perrot (1530-1592) built the great northern range, with its huge windows overlooking the Millpond. However, he was not destined to enjoy his magnificent new home, for he died in the Tower of London before the work could be completed.
+"
+["row_2_image"]=>
+array(24) {
+["ID"]=>
+int(975)
+["id"]=>
+int(975)
+["title"]=>
+string(16) "Carew Castle-199"
+["filename"]=>
+string(35) "Carew-Castle-199-e1553777791830.jpg"
+["filesize"]=>
+int(184111)
+["url"]=>
+string(99) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830.jpg"
+["link"]=>
+string(59) "https://www.pembrokeshirecoast.wales/home/carew-castle-199/"
+["alt"]=>
+string(52) "Carew Castle - a stone castle overlooking a Millpond"
+["author"]=>
+string(2) "48"
+["description"]=>
+string(52) "Carew Castle - a stone castle overlooking a Millpond"
+["caption"]=>
+string(37) "Carew Castle overlooking the Millpond"
+["name"]=>
+string(16) "carew-castle-199"
+["status"]=>
+string(7) "inherit"
+["uploaded_to"]=>
+int(7)
+["date"]=>
+string(19) "2019-03-28 12:56:13"
+["modified"]=>
+string(19) "2019-03-28 12:57:27"
+["menu_order"]=>
+int(0)
+["mime_type"]=>
+string(10) "image/jpeg"
+["type"]=>
+string(5) "image"
+["subtype"]=>
+string(4) "jpeg"
+["icon"]=>
+string(73) "https://www.pembrokeshirecoast.wales/wp-includes/images/media/default.png"
+["width"]=>
+int(1092)
+["height"]=>
+int(729)
+["sizes"]=>
+array(69) {
+["thumbnail"]=>
+string(107) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-150x150.jpg"
+["thumbnail-width"]=>
+int(150)
+["thumbnail-height"]=>
+int(150)
+["medium"]=>
+string(107) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-300x200.jpg"
+["medium-width"]=>
+int(300)
+["medium-height"]=>
+int(200)
+["medium_large"]=>
+string(107) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-768x513.jpg"
+["medium_large-width"]=>
+int(768)
+["medium_large-height"]=>
+int(513)
+["large"]=>
+string(108) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-1024x684.jpg"
+["large-width"]=>
+int(1024)
+["large-height"]=>
+int(684)
+["1536x1536"]=>
+string(99) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830.jpg"
+["1536x1536-width"]=>
+int(1092)
+["1536x1536-height"]=>
+int(729)
+["2048x2048"]=>
+string(99) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830.jpg"
+["2048x2048-width"]=>
+int(1092)
+["2048x2048-height"]=>
+int(729)
+["featured-small-home"]=>
+string(107) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-640x422.jpg"
+["featured-small-home-width"]=>
+int(640)
+["featured-small-home-height"]=>
+int(422)
+["featured-medium-home"]=>
+string(99) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830.jpg"
+["featured-medium-home-width"]=>
+int(1092)
+["featured-medium-home-height"]=>
+int(729)
+["featured-large-home"]=>
+string(99) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830.jpg"
+["featured-large-home-width"]=>
+int(1092)
+["featured-large-home-height"]=>
+int(729)
+["featured-xlarge-home"]=>
+string(99) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830.jpg"
+["featured-xlarge-home-width"]=>
+int(1092)
+["featured-xlarge-home-height"]=>
+int(729)
+["featured-small"]=>
+string(107) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-640x234.jpg"
+["featured-small-width"]=>
+int(640)
+["featured-small-height"]=>
+int(234)
+["featured-medium"]=>
+string(108) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-1092x468.jpg"
+["featured-medium-width"]=>
+int(1092)
+["featured-medium-height"]=>
+int(468)
+["featured-large"]=>
+string(108) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-1092x505.jpg"
+["featured-large-width"]=>
+int(1092)
+["featured-large-height"]=>
+int(505)
+["featured-xlarge"]=>
+string(108) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-1092x703.jpg"
+["featured-xlarge-width"]=>
+int(1092)
+["featured-xlarge-height"]=>
+int(703)
+["gd-pem-small"]=>
+string(107) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-640x427.jpg"
+["gd-pem-small-width"]=>
+int(640)
+["gd-pem-small-height"]=>
+int(427)
+["gd-pem-medium"]=>
+string(108) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-1024x684.jpg"
+["gd-pem-medium-width"]=>
+int(1024)
+["gd-pem-medium-height"]=>
+int(684)
+["gd-pem-large"]=>
+string(99) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830.jpg"
+["gd-pem-large-width"]=>
+int(1092)
+["gd-pem-large-height"]=>
+int(729)
+["gd-pem-xlarge"]=>
+string(99) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830.jpg"
+["gd-pem-xlarge-width"]=>
+int(1092)
+["gd-pem-xlarge-height"]=>
+int(729)
+["profile"]=>
+string(107) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-600x600.jpg"
+["profile-width"]=>
+int(600)
+["profile-height"]=>
+int(600)
+["post-thumbnail"]=>
+string(107) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-125x125.jpg"
+["post-thumbnail-width"]=>
+int(125)
+["post-thumbnail-height"]=>
+int(125)
+["woocommerce_thumbnail"]=>
+string(107) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-300x169.jpg"
+["woocommerce_thumbnail-width"]=>
+int(300)
+["woocommerce_thumbnail-height"]=>
+int(169)
+["woocommerce_single"]=>
+string(107) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-598x399.jpg"
+["woocommerce_single-width"]=>
+int(598)
+["woocommerce_single-height"]=>
+int(399)
+["woocommerce_gallery_thumbnail"]=>
+string(107) "https://www.pembrokeshirecoast.wales/wp-content/uploads/2019/03/Carew-Castle-199-e1553777791830-100x100.jpg"
+["woocommerce_gallery_thumbnail-width"]=>
+int(100)
+["woocommerce_gallery_thumbnail-height"]=>
+int(100)
+}
+}
+["row_3_title"]=>
+string(9) "Ownership"
+["row_3_text"]=>
+string(5348) " During the Civil War the Castle was owned by Sir George Carew who declared for the King, but it was garrisoned at different times by both royalists and parliamentarians, and indeed changed hands four times, on at least one occasion following a fierce assault. Buildings on the south side, including the kitchens, were slighted to prevent the enemy making further use of the site. Following the Civil War the Castle was occupied for some years, but eventually abandoned in 1686.
+In 1983 the National Park Authority leased the Castle and surrounding area for 99 years. We began an extensive programme of restoration and management with the aims of conserving the buildings, improving their setting and increasing public access and enjoyment. The restoration programme was long-term, involving a team of masons and grant-aided by Cadw: Welsh Historic Monuments.
+The Castle is now a designated Site of Special Scientific Interest (SSSI) due to its bat population and several locally or regionally rare species of plants described on our Wildlife page.
+Major renovation works were completed at Carew Castle in 2013, including reinstatement of the Lesser Hall roof, a new visitor
+centre and shop, as well as car park enhancements.
+Nest Tearoom was added to the Walled Garden in 2018 and in 2019 further redevelopment took place in this area.
+The scheme was funded by Cadw’s Heritage Tourism Project, which was funded by the European Regional Development Fund through the Welsh Government. Funding was also invested by the Pembrokeshire Coast National Park Authority.
+See our events page to find out how you can learn more about the Castle’s history with a guided tour or activity.
+CASTLE TRAIL
+When you visit, you’ll be offered a free “Explore the Castle” guide. Download a copy here.
+AUDIO TOURS
+Enjoy audio commentary exploring the history of Carew Castle here.
+Enjoy the Tidal Mill Audio Tour here.
+HISTORY OF CAREW TIDAL MILL
+Carew Tidal Mill is the only restored tidal Mill in Wales and one of just five in the UK.
+Though the Mill is no longer in operation, the machinery is still in tact.
+Exhibition, audio commentary and family-friendly interactive displays show how water has been used as a source of sustainable energy through the ages.
+The present building probably dates from the early 19th century, and indeed one of the two Mill wheels carries the date 1801.
+The Mill is often referred to as the ‘French Mill’ which may be a reference to the use of French burr stones.
+The precise origin of Carew Mill is uncertain. It’s possible that a Mill worked by a Mill leat running from the Carew River pre-dated the building of the causeway and documentary evidence indicates a Mill of some kind in existence as early as 1542.
+Records show that in 1558 John Bartlett leased the Mill for the sum of ten sovereigns per annum.
+The first reference to a causeway comes in a commission of 1630, which indicates that Sir John Carew had restored the floodgates and causeway walls some 15 years earlier.
+The fortunes of the Mill were restored by the revival in agriculture in the late 18th century and from that time the Mill was constantly in use.
+Activity finally ceased in 1937 and from that time onwards the building lay derelict.
+All was not lost however, as renovation was carried out and completed in 1972 by the Carew Estate with the aid of funds from the Historic Buildings Council of Wales, Pembrokeshire County Council and Pembroke Rural District Council.
+"
+}
+["row_4_image_left"]=>
+bool(false)
+["row_4_image_right"]=>
+bool(false)
+["theme"]=>
+string(7) "theme_2"
+["block_chooser"]=>
+array(2) {
+[0]=>
+array(7) {
+["choose_block_type"]=>
+string(16) "combi_grid_block"
+["call_to_action_block"]=>
+array(7) {
+["image"]=>
+bool(false)
+["title"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["internal_or_external_link"]=>
+string(8) "internal"
+["internal_link"]=>
+NULL
+["external_link"]=>
+string(0) ""
+["link_title"]=>
+string(9) "Read More"
+}
+["combi_grid_block"]=>
+array(6) {
+["icon"]=>
+string(6) "icon_3"
+["title"]=>
+string(42) "Find our more about Carew Castle's History"
+["internal_or_external_link"]=>
+array(4) {
+["internal_or_external_link"]=>
+string(8) "internal"
+["internal_link"]=>
+string(0) ""
+["external_link"]=>
+string(0) ""
+["link_title"]=>
+string(9) "Read More"
+}
+["slot_rules"]=>
+string(7) "small_8"
+["slot_count"]=>
+string(1) "8"
+["slots"]=>
+array(4) {
+["slot_population"]=>
+string(6) "parent"
+["choose_parent_page"]=>
+int(866)
+["slot_count"]=>
+string(1) "0"
+["manual"]=>
+bool(false)
+}
+}
+["feature_content_block"]=>
+array(7) {
+["image"]=>
+bool(false)
+["title"]=>
+string(0) ""
+["intro_text"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["internal_or_external_link"]=>
+array(4) {
+["internal_or_external_link"]=>
+string(8) "internal"
+["internal_link"]=>
+NULL
+["external_link"]=>
+string(0) ""
+["link_title"]=>
+string(9) "Read More"
+}
+["slot_count"]=>
+int(6)
+["slots"]=>
+array(4) {
+["slot_population"]=>
+string(4) "self"
+["choose_parent_page"]=>
+bool(false)
+["slot_count"]=>
+int(0)
+["manual"]=>
+bool(false)
+}
+}
+["primary_message_block"]=>
+array(7) {
+["slot_layout"]=>
+string(4) "left"
+["slot"]=>
+string(4) "page"
+["choose_page"]=>
+bool(false)
+["choose_parent_page"]=>
+bool(false)
+["manual"]=>
+array(8) {
+["image"]=>
+bool(false)
+["label"]=>
+string(0) ""
+["title"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["internal_or_external_link"]=>
+string(8) "internal"
+["internal_link"]=>
+NULL
+["external_link"]=>
+string(0) ""
+["link_title"]=>
+string(9) "Read More"
+}
+["file"]=>
+array(5) {
+["image"]=>
+bool(false)
+["title"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["file"]=>
+bool(false)
+["link_title"]=>
+string(8) "Download"
+}
+["cta"]=>
+array(7) {
+["image"]=>
+bool(false)
+["title"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["internal_or_external_link"]=>
+string(8) "internal"
+["internal_link"]=>
+NULL
+["external_link"]=>
+string(0) ""
+["link_title"]=>
+string(9) "Read More"
+}
+}
+["profile_grid_block"]=>
+array(2) {
+["title"]=>
+string(0) ""
+["profile"]=>
+bool(false)
+}
+["mailchimp_block"]=>
+array(4) {
+["title"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["mailchimp_shortcode_english"]=>
+string(0) ""
+["mailchimp_shortcode_welsh"]=>
+string(0) ""
+}
+}
+[1]=>
+array(7) {
+["choose_block_type"]=>
+string(21) "primary_message_block"
+["call_to_action_block"]=>
+array(7) {
+["image"]=>
+bool(false)
+["title"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["internal_or_external_link"]=>
+string(8) "internal"
+["internal_link"]=>
+NULL
+["external_link"]=>
+string(0) ""
+["link_title"]=>
+string(9) "Read More"
+}
+["combi_grid_block"]=>
+array(6) {
+["icon"]=>
+bool(false)
+["title"]=>
+string(0) ""
+["internal_or_external_link"]=>
+array(4) {
+["internal_or_external_link"]=>
+string(8) "internal"
+["internal_link"]=>
+NULL
+["external_link"]=>
+string(0) ""
+["link_title"]=>
+string(9) "Read More"
+}
+["slot_rules"]=>
+string(7) "small_4"
+["slot_count"]=>
+int(4)
+["slots"]=>
+array(4) {
+["slot_population"]=>
+string(4) "self"
+["choose_parent_page"]=>
+bool(false)
+["slot_count"]=>
+int(0)
+["manual"]=>
+bool(false)
+}
+}
+["feature_content_block"]=>
+array(7) {
+["image"]=>
+bool(false)
+["title"]=>
+string(0) ""
+["intro_text"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["internal_or_external_link"]=>
+array(4) {
+["internal_or_external_link"]=>
+string(8) "internal"
+["internal_link"]=>
+NULL
+["external_link"]=>
+string(0) ""
+["link_title"]=>
+string(9) "Read More"
+}
+["slot_count"]=>
+int(6)
+["slots"]=>
+array(4) {
+["slot_population"]=>
+string(4) "self"
+["choose_parent_page"]=>
+bool(false)
+["slot_count"]=>
+int(0)
+["manual"]=>
+bool(false)
+}
+}
+["primary_message_block"]=>
+array(7) {
+["slot_layout"]=>
+string(4) "left"
+["slot"]=>
+string(4) "page"
+["choose_page"]=>
+int(3528)
+["choose_parent_page"]=>
+bool(false)
+["manual"]=>
+array(8) {
+["image"]=>
+bool(false)
+["label"]=>
+string(0) ""
+["title"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["internal_or_external_link"]=>
+string(8) "internal"
+["internal_link"]=>
+NULL
+["external_link"]=>
+string(0) ""
+["link_title"]=>
+string(9) "Read More"
+}
+["file"]=>
+array(5) {
+["image"]=>
+bool(false)
+["title"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["file"]=>
+bool(false)
+["link_title"]=>
+string(8) "Download"
+}
+["cta"]=>
+array(7) {
+["image"]=>
+bool(false)
+["title"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["internal_or_external_link"]=>
+string(8) "internal"
+["internal_link"]=>
+NULL
+["external_link"]=>
+string(0) ""
+["link_title"]=>
+string(9) "Read More"
+}
+}
+["profile_grid_block"]=>
+array(2) {
+["title"]=>
+string(0) ""
+["profile"]=>
+bool(false)
+}
+["mailchimp_block"]=>
+array(4) {
+["title"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["mailchimp_shortcode_english"]=>
+string(0) ""
+["mailchimp_shortcode_welsh"]=>
+string(0) ""
+}
+}
+}
+["subtitle"]=>
+string(0) ""
+["text"]=>
+string(0) ""
+["prices_table"]=>
+bool(false)
+["table_content_notes"]=>
+bool(false)
+}
+At the end of the 11th century, the Normans extended their conquest of England into Wales and Pembroke Castle became the centre of Norman rule in South Pembrokeshire.
+Gerald de Windsor was constable of the Castle on behalf of Henry I when he decided to build his own fortification on the Carew River, some ten miles up the tidal waterway from Pembroke.
+This was not the first settlement on the site, however. Excavation has revealed an Iron Age settlement. A substantial five-ditched promontory fort has been unearthed, together with large quantities of Roman pottery. A Dark Age settlement or fort may also have existed on the site.
+A rich history
+Gerald’s fortification was probably built of earth and wooden stakes. This fortification was later replaced by a stone Castle. Much of what remains of Carew Castle today was the work of Sir Nicholas de Carew (who died in 1311), who was responsible in particular for the east and west ranges.
+In the late fifteenth century the Castle was greatly improved and extended by a very colourful character, Sir Rhys ap Thomas (1449-1525). He altered both the east and west ranges, and was responsible for many of the Bath stone windows and other features. Gaining the implicit trust of both Henry VII and Henry VIII, he was said ‘to rule this corner of Wales like a King’.
+The final development took Carew from Medieval fortress to Elizabethan manor. Sir John Perrot (1530-1592) built the great northern range, with its huge windows overlooking the Millpond. However, he was not destined to enjoy his magnificent new home, for he died in the Tower of London before the work could be completed.
+Ownership
+During the Civil War the Castle was owned by Sir George Carew who declared for the King, but it was garrisoned at different times by both royalists and parliamentarians, and indeed changed hands four times, on at least one occasion following a fierce assault. Buildings on the south side, including the kitchens, were slighted to prevent the enemy making further use of the site. Following the Civil War the Castle was occupied for some years, but eventually abandoned in 1686.
+In 1983 the National Park Authority leased the Castle and surrounding area for 99 years. We began an extensive programme of restoration and management with the aims of conserving the buildings, improving their setting and increasing public access and enjoyment. The restoration programme was long-term, involving a team of masons and grant-aided by Cadw: Welsh Historic Monuments.
+The Castle is now a designated Site of Special Scientific Interest (SSSI) due to its bat population and several locally or regionally rare species of plants described on our Wildlife page.
+Major renovation works were completed at Carew Castle in 2013, including reinstatement of the Lesser Hall roof, a new visitor
+centre and shop, as well as car park enhancements.
+Nest Tearoom was added to the Walled Garden in 2018 and in 2019 further redevelopment took place in this area.
+The scheme was funded by Cadw’s Heritage Tourism Project, which was funded by the European Regional Development Fund through the Welsh Government. Funding was also invested by the Pembrokeshire Coast National Park Authority.
+See our events page to find out how you can learn more about the Castle’s history with a guided tour or activity.
+CASTLE TRAIL
+When you visit, you’ll be offered a free “Explore the Castle” guide. Download a copy here.
+AUDIO TOURS
+Enjoy audio commentary exploring the history of Carew Castle here.
+Enjoy the Tidal Mill Audio Tour here.
+HISTORY OF CAREW TIDAL MILL
+Carew Tidal Mill is the only restored tidal Mill in Wales and one of just five in the UK.
+Though the Mill is no longer in operation, the machinery is still in tact.
+Exhibition, audio commentary and family-friendly interactive displays show how water has been used as a source of sustainable energy through the ages.
+The present building probably dates from the early 19th century, and indeed one of the two Mill wheels carries the date 1801.
+The Mill is often referred to as the ‘French Mill’ which may be a reference to the use of French burr stones.
+The precise origin of Carew Mill is uncertain. It’s possible that a Mill worked by a Mill leat running from the Carew River pre-dated the building of the causeway and documentary evidence indicates a Mill of some kind in existence as early as 1542.
+Records show that in 1558 John Bartlett leased the Mill for the sum of ten sovereigns per annum.
+The first reference to a causeway comes in a commission of 1630, which indicates that Sir John Carew had restored the floodgates and causeway walls some 15 years earlier.
+The fortunes of the Mill were restored by the revival in agriculture in the late 18th century and from that time the Mill was constantly in use.
+Activity finally ceased in 1937 and from that time onwards the building lay derelict.
+All was not lost however, as renovation was carried out and completed in 1972 by the Carew Estate with the aid of funds from the Historic Buildings Council of Wales, Pembrokeshire County Council and Pembroke Rural District Council.
+Find our more about Carew Castle's History
+Carew Tidal Mill Audio Tour
+Enjoy audio commentary exploring Carew Tidal Mill.
+In order to listen to an audio tour whilst visiting the Mill, numbered plaques can be found at...
+Read more on Carew Tidal Mill Audio Tour
+Carew Castle Audio Tour
+Enjoy audio commentary as you explore the Castle.
+Read more on Carew Castle Audio Tour
+Ghosts of Carew Castle
+Will you see the White Lady or the Barbary Ape? There are thought to be several ghosts haunting Carew.
+Read more on Ghosts of Carew Castle
+Sir Rhys ap Thomas
+Sir Rhys was born in 1449. Upon his father's death he inherited the wealth of the Dinefwr estates and he bought Carew Castle from Sir Nicholas De Care...
+Read more on Sir Rhys ap Thomas
+Sir John Perrot
+Sir John was born at Haroldston, Pembrokeshire in 1530, allegedly the illegitimate son of Henry VIII by Mary Berkely, wife of Sir Thomas Perrot.
+Read more on Sir John Perrot
+Gerald De Windsor and Princess Nest
+Princess Nest was the daughter of Rhys ap Tewdwr, a Welsh prince and was born around 1080.
+Read more on Gerald De Windsor and Princess Nest
+Ghosts of Carew Castle
+Will you see the White Lady or the Barbary Ape? There are thought to be several ghosts haunting Carew.
+Read more on

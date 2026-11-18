@@ -1,0 +1,34 @@
+{
+ "cerrigbach-chain (Llyn Cerrig Bach: the 1942-43 find at RAF Valley, William Owen Roberts's harrow and the gang chain used to pull lorries out of the mud; 2 markers, place_long_britons.py LONG['cerrigbach']. The Antiquity page FAILED with 403. Please search for a museum or BBC page on the discovery)": [
+  "https://museum.wales/collections/online/?terms=llyn%20cerrig%20bach",
+  "https://www.cambridge.org/core/journals/antiquity/article/abs/find-of-the-early-iron-age-from-llyn-cerrig-bach-anglesey/8C149DBCE1EA6625A0924D1972B77D4C"
+ ],
+ "llanmelin-court (Llanmelin hillfort: the 'court of Gwent' section, the kings of Gwent at Llanfair Is Coed and Celliwig, Arthur's court; 2 markers, place_long_britons.py LONG['llanmelin']. The last fetch came back empty. Please search for a Coflein or Cadw page on Llanmelin, or any proper source naming Llanmelin as Celliwig)": [
+  "https://coflein.gov.uk/en/site/93001",
+  "https://cadw.gov.wales/visit/places-to-visit/llanmelin-wood-hillfort"
+ ],
+ "machynlleth-market (Machynlleth: the 1291 Wednesday market charter row, the 'plain of Cynllaith' section with the name, copper and Cefn Caer, and the 'A market for ever' section; 6 markers, place_long_glyndwr.py LONG['machynlleth']. The town council page was empty, the gov.wales PDF FAILED, and the CPAT PDF gave no text)": [
+  "https://www.gov.wales/sites/default/files/publications/2017-11/a487-dyfi-bridge-environmental-statement-vol-1-chapter-7-cultural-heritage.pdf",
+  "https://www.british-history.ac.uk/topographical-dict/wales/pp181-207",
+  "https://archwilio.org.uk/arch/query/page.php?watprn=CPAT16128&dbname=cpat&tbname=core"
+ ],
+ "beaumaris-williamdavies (Beaumaris: the Catholic priest William Davies, who died for his faith at the castle on 27 July 1593; 2 markers, place_long_glyndwr.py LONG['beaumaris']. A DWB entry is wanted. Turner's 1835 painting of the castle is also wanted, since it was dropped for now)": [
+  "https://biography.wales/article/s-DAVI-WIL-1593",
+  "https://www.tate.org.uk/search?q=beaumaris"
+ ],
+ "chirk-davies-brothers (Chirk: the gates of 1719 made by the brothers Robert and John Davies of Bersham; 2 markers, place_long_glyndwr_b.py LONG['chirk']. Coflein 26957 does not name the makers, and the National Trust page was blocked)": [
+  "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1315",
+  "https://biography.wales/article/s-DAVI-ROB-1675"
+ ],
+ "RESTORE pilleth-greatest (Pilleth: a proper source calling Bryn Glas one of the greatest, or a decisive, Welsh victory. Please search. Bradley's 'overthrew' and 'great enthusiasm' are used for now)": [],
+ "RESTORE pennal-plant (Pennal and Bron-yr-Aur: Robert Plant and Jimmy Page writing songs at Bron-yr-Aur cottage near Machynlleth. Please search for a BBC or Coflein page)": [],
+ "RESTORE pembroke-private (Pembroke Castle: 'largest privately owned castle in Wales', and the films shot there)": [
+  "https://www.pembrokecastle.co.uk/",
+  "https://www.bbc.com/news/uk-wales-61822620",
+  "https://www.bbc.com/news/articles/c8ejjw7377jo",
+  "https://www.westerntelegraph.co.uk/news/14481780.Me_Before_You_movie_release_will_see_Pembroke_on_the_silver_screen/"
+ ],
+ "RESTORE llanymddyfri-quote (Llandovery: 'He willingly preferred death to treachery', about Llywelyn ap Gruffydd Fychan. It is not in Usk or the site's Library, so Usk's own words are used for now)": [
+  "https://web.archive.org/web/2010/http://www.bbc.co.uk/wales/history/sites/themes/society/myths_llywelyn.shtml"
+ ]
+}

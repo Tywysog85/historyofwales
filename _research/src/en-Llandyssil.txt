@@ -1,0 +1,81 @@
+=== SOURCE: https://coflein.gov.uk/en/site/306271/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://members.parliament.uk/constituency/4517/location FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://historicengland.org.uk/images-books/publications/iha-banjo-enclosures/heag198-banjo-enclosures/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.dailypost.co.uk/news/local-news/pentrefoelas-sheepdog-handler-back-top-2652705
+TITLE: Pentrefoelas sheepdog handler back on top | North Wales Live
+Pentrefoelas sheepdog handler back on top
+A HILL farmer who returned to sheep trialling after a 30-year break is coming to terms with winning the Welsh National.
+Add to preferred sources
+News
+Andrew Forgrave Countryside and tourism editor
+17:44, 16 Apr 2013 Updated 19:08, 18 Apr 2013
+A HILL farmer who returned to sheep trialling after a 30-year break is coming to terms with winning the Welsh National.
+‌
+Arthur Roberts, 57, said he had been humbled by the reaction to his success at Henfron, Llandyssil, Montgomeryshire.
+With his dog Chip, the Pentrefoelas lamb producer registered the highest score over the three days of competition – and then confirmed his superiority in the final three-way run-off.
+A few days afterwards he received a card from runner-up Angie Driscoll, from Carmarthenshire, and a letter from Elwyn Griffith, Waunwawr, who had bred Chip out of Jan by Pennant Williams’ Dale.
+Both were generous in their praise. “To read their letters was very humbling,” said Mr Roberts, who with wife Rhian keeps 700 cross-bred ewes at Hafodty Bach.
+“It was a very sporting gesture from Angie, and for them to take the trouble almost meant more than the win itself.”
+A keen triallist in his 20s, Mr Roberts was a regular competitor at the Welsh Nationals before his hobby gave way to work and family commitments.
+He was a noted judge, but it was only when his 22-year-old son, Eilir, took an interest in the sport three years ago that the old competitive fires were rekindled.
+“Watching him at work brought back fond memories,” he said.
+Having brought Chip from Mr Griffith as a 13-month-old youngster, he began schooling the dog – for him, the best part of the trialling process.
+In this, he sees parallels with his daughter Catrin’s career as a psychology lecturer.
+“You have to get inside the dog’s mind,” he said.
+“Chip was very headstrong and, as such, a slow developer. I had to be careful with him.
+“He always had potential but there was no point hurrying him.”
+Even so, it was with a different dog, Bill, that he snuck into the Welsh team to compete at last year’s International trials.
+Making his debut in the elite competition was a dream come true for a man who had attended every single International since 1974, bar one – and that was only because he was best man at a friend’s wedding.
+“It was an experience I will cherish for the rest of my life,” he said.
+“I didn’t get through to the finals but it was a great experience that will hopefully stand me well at this year’s event.”
+He will head to Bonvilston, Cardiff, in September as team captain after winning the run-off final against Angie Driscoll and Meg, and Aled Owen and Gypsy.
+For the first time, the three sixth-placed handlers also competed in a run-off to decide the reserve team member’s spot. This time Aled Owen, Llangwm, came out on top with Mac.
+In the brace competition, Ian Jones, Erwood, went one better than last year to win with Tom and Jess. Taking the reserve spot was Glyn Jones with his brace pairing of Don and Zac.
+GET MORE FROM US
+Choose North Wales Live as a 'Preferred Source' on Google News for quick access to the news you value.
+‌
+Conwy
+Pentrefoelas
+
+=== SOURCE: https://www.llandyssil-powys.co.uk/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.lindahome.co.uk/Quoits1/ABindex.htm FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.ukquoits.org/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.ww1wargraves.co.uk/ww1_cemeteries/ww1_cemetery_b.asp FAILED <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>
+
+=== SOURCE: https://www.follies.org.uk/smallpages/twisted%20arch.htm FAILED HTTP Error 404: Not Found
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.cpat.org.uk/ycom/mont/llandyssil.pdf
+https://www.cofiadurcahcymru.org.uk/arch/cpat/english/cpat_interface.html
+https://www.genuki.org.uk/big/wal/MGY/Llandysul/
+https://www.abermulewithllandyssilcommunitycouncil.org.uk/
+https://www.britishlistedbuildings.co.uk/wales/powys/llandyssil
+https://www.powys.gov.uk/index.php?id=653
+https://history.powys.org.uk/history/intro/entry.html
+https://www.countytimes.co.uk/news/122653/tv-presenter-iolo-williams-says-sign-the-petition-.aspx
+https://www.rightmove.co.uk/property-for-sale/property-35092856.html
+https://pstatic.powys.gov.uk/fileadmin/Docs/Elections/NOE_A3_Communities.pdf
+https://www.geograph.org.uk/search.php?i=5979156
+https://web.archive.org/web/20180116071700/http://pstatic.powys.gov.uk/fileadmin/Docs/Elections/NOE_A3_Communities.pdf
+https://web.archive.org/web/20120205092245/http://www.rightmove.co.uk:80/property-for-sale/property-35092856.html
+https://www.express.co.uk/entertainment/films/561026/Julie-Christie-reveals-left-Hollywood-stardom-tend-sheep-farm-in-Wales-Madding-Crowd-fame
+https://web.archive.org/web/20130506211620/http://llandyssil-powys.co.uk/
+https://archwilio.org.uk/arch/query/page.php?watprn=CPAT187&dbname=cpat&tbname=core&sessid=CHI2tev981h&queryid=Q028292001646673871
+https://archwilio.org.uk/arch/query/page.php?watprn=CPAT3645&dbname=cpat&tbname=core&sessid=CHI2tev981h&queryid=Q145011001646673953
+https://archwilio.org.uk/arch/query/page.php?watprn=CPAT3717&dbname=cpat&tbname=core&sessid=CHI2tev981h&queryid=Q693308001646674244
+https://archwilio.org.uk/arch/query/page.php?watprn=CPAT1822&dbname=cpat&tbname=core&sessid=CHI2tev981h&queryid=Q499315001646673471
+https://archwilio.org.uk/arch/query/page.php?watprn=CPAT3722&dbname=cpat&tbname=core&sessid=CHI2tev981h&queryid=Q430558001646673608
+https://archwilio.org.uk/arch/query/page.php?watprn=CPAT155&dbname=cpat&tbname=core&sessid=CHI2tev981h&queryid=Q622838001646674343
+https://archwilio.org.uk/arch/query/page.php?watprn=CPAT7500&dbname=cpat&tbname=core&sessid=CHI2tev981h&queryid=Q358983001646674420
+https://history.powys.org.uk/school1/montgomery/dyspop.shtml
+https://www.gbrathletics.com/bc/bc3.htm
+https://www.twgpp.org/photograph/view/2776855
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=7714
+https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=344
+https://streetmap.co.uk/grid/319000_295000_140

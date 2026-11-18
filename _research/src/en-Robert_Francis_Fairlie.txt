@@ -1,0 +1,218 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/9101 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/stream/railwaysornorai01fairgoog#page/n8/mode/2up
+TITLE: Railways Or No Railways: Narrow Gauge, Economy with Efficiency. V. Broad Gauge, Costliness with ... : Robert Francis Fairlie : Free Download, Borrow, and Streaming : Internet Archive
+(opened as https://archive.org/details/railwaysornorai01fairgoog?view=theater)
+Railways Or No Railways: Narrow Gauge, Economy with Efficiency. V. Broad Gauge, Costliness with ...
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Railways Or No Railways: Narrow Gauge, Economy with Efficiency. V. Broad Gauge, Costliness with ...
+by
+Robert Francis Fairlie
+Publication date
+1872
+Publisher
+E. Wilson
+Collection
+europeanlibraries
+Book from the collections of
+Oxford University
+Language
+English
+Item Size
+30.4M
+Book digitized by Google from the library of Oxford University and uploaded to the Internet Archive by user tpb.
+Notes
+Title on cover: The battle of the gauges renewed, 1872.
+Addeddate
+2008-04-28 09:13:28
+Copyright-region
+US
+Identifier
+railwaysornorai01fairgoog
+Identifier-ark
+ark:/13960/t9k35vj3f
+Lccn
+06028946
+Pages
+191
+Possible copyright status
+NOT_IN_COPYRIGHT
+Scandate
+20060907
+Scanner
+google
+Source
+http://books.google.com/books?id=oTYDAAAAQAAJ&oe=UTF-8
+Worldcat (source edition)
+4871409
+Year
+1872
+plus-circle Add Review
+comment
+Reviews
+837
+Views
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+ITEM TILE download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE PROCESSED TIFF ZIP download
+download 1 file
+TORRENT download
+download 13 Files
+download 6 Original
+SHOW ALL
+IN COLLECTIONS
+European Libraries
+Uploaded by
+Unknown
+on April 28, 2008
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F9101 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/a1f1e02e-07b9-4716-83b9-a473d34c6774 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://trove.nla.gov.au/people/1309628
+TITLE: Making sure you're not a bot!
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+You are seeing this because the administrator of this website has set up Anubis to protect the server against the scourge of AI companies aggressively scraping websites. This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.
+Anubis is a compromise. Anubis uses a Proof-of-Work scheme in the vein of Hashcash, a proposed proof-of-work scheme for reducing email spam. The idea is that at individual scales the additional load is ignorable, but at mass scraper levels it adds up and makes scraping much more expensive.
+Ultimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== SOURCE: https://www.deutsche-digitale-bibliothek.de/person/gnd/139115714
+TITLE: Making sure you're not a bot!
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+This is a measure against bots and malicious requests similar to a CAPTCHA. However, instead of having to do work yourself, your browser is given a calculation task that it has to solve to ensure that it is a valid client. This concept is called Proof of Work . The task is calculated in a few seconds and you are granted access to the website. Thank you for your understanding and patience.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== SOURCE: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ntk20251269136&CON_LNG=ENG
+TITLE: AUT - Full View of Record
+AUT - Full View of Record
+Databases of the National Library CR
+Base: AUT
+Logout
+|
+Login
+|
+Databases
+|
+Partial bases
+|
+Preferences
+|
+Feedback
+|
+Help
+Search / Browse
+|
+Results list
+|
+Previous searches
+|
+My e-Shelf
+|
+History
+|
+Add to Basket
+|
+Save / Mail
+AUT - Full View of Record
+Choose format:
+Standard
+--
+MARC
+--
+Name tags
+Record 1 out of 1
+Control no.
+ntk20251269136
+Heading
+Fairlie, R. F. (Robert Francis), 1830-1885
+Standard identifier
+0000000073825151 [isni]
+Q2157135 [wikidata]
+Seen from
+Fairlie, Robert Francis, 1830-1885
+Fairlie, Robert F., 1830-1885
+Fairlie, R. F., 1830-1885
+Fairlie, 1830-1885
+Place of birth
+Glasgow, Skotsko
+Place of death
+Londýn, Anglie
+Associated country
+Velká Británie
+Other assoc. place
+Londýn, Anglie
+Field of activity
+železnice ; lokomotivy ; parní lokomotivy ; strojní části ; objevy a vynálezy
+Occupation
+inženýři ; experti ; objevitelé a vynálezci
+Language
+angličtina
+Biogr./Hist. data
+Skotský inženýr, designér a vynálezce se zaměřením na železniční inženýrství a parní lokomotivy. Profesně působil v oblasti železnic jako konstruktér a inspektor lokomotiv a konzultant. Je známý především vynálezem kloubové lokomotivy "Fairlie" s dvojitým podvozkem (patent z r. 1864).
+Source
+DAS FAIRLIE’SCHE PATENT-SYSTEM UND SEIN EINFLUSS AUF DEN BILLIGEREN BETRIEB VON EISENBAHNEN INSONDERHEIT VICINALBAHNEN. VON HEINRICH SIMON, MITGLIED DER SOCIÉTÉ DES INGÉNIEURS CIVILS. MANCHESTER: VERLAG DES TECHNISCHEN BUREAU’S VON H. SIMON, [1870] - odkaz viz, popis jeho vynálezu, viz https://doi.org/10.3931/e-rara-26589
+LC (Names), cit. 12. 8. 2025 - autoritní forma, odkaz viz, datum a místo narození a úmrtí, viz http://id.loc.gov/authorities/names/nb2016004063
+www(Wikipedia, The free Encyclopedia), cit. 30. 7. 2025 - odkaz viz, biografické a profesní údaje, národnost, viz https://en.wikipedia.org/wiki/Robert_Francis_Fairlie
+More info
+Wikipedie (Robert Francis Fairlie)
+Wikidata
+ISNI
+Permalink
+http://aleph.nkp.cz/F/?func=direct&doc_number=001269136&local_base=AUT
+System no.
+001269136
+More info:
+© 2015 Ex Libris
+The National Library of the Czech Republic makes its databases available as open data under the CC0 license
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://snaccooperative.org/ark:/99166/w65b1sq4
+https://id.oclc.org/worldcat/entity/E39PBJtrTBVhyd9vTYC9pdr8YP
+https://wikipedialibrary.wmflabs.org/partners/88/
+https://openlibrary.org/works/OL5158395A?mode=all
+https://archive.org/search.php?query=((subject:%22Fairlie,%20Robert%20Francis%22%20OR%20subject:%22Fairlie,%20Robert%20F.%22%20OR%20subject:%22Fairlie,%20R.%20F.%22%20OR%20subject:%22Robert%20Francis%20Fairlie%22%20OR%20subject:%22Robert%20F.%20Fairlie%22%20OR%20subject:%22R.%20F.%20Fairlie%22%20OR%20subject:%22Fairlie,%20Robert%22%20OR%20subject:%22Robert%20Fairlie%22%20OR%20creator:%22Robert%20Francis%20Fairlie%22%20OR%20creator:%22Robert%20F.%20Fairlie%22%20OR%20creator:%22R.%20F.%20Fairlie%22%20OR%20creator:%22R.%20Francis%20Fairlie%22%20OR%20creator:%22Fairlie,%20Robert%20Francis%22%20OR%20creator:%22Fairlie,%20Robert%20F.%22%20OR%20creator:%22Fairlie,%20R.%20F.%22%20OR%20creator:%22Fairlie,%20R.%20Francis%22%20OR%20creator:%22Robert%20Fairlie%22%20OR%20creator:%22Fairlie,%20Robert%22%20OR%20title:%22Robert%20Francis%20Fairlie%22%20OR%20title:%22Robert%20F.%20Fairlie%22%20OR%20title:%22R.%20F.%20Fairlie%22%20OR%20title:%22Robert%20Fairlie%22%20OR%20description:%22Robert%20Francis%20Fairlie%22%20OR%20description:%22Robert%20F.%20Fairlie%22%20OR%20description:%22R.%20F.%20Fairlie%22%20OR%20description:%22Fairlie,%20Robert%20Francis%22%20OR%20description:%22Fairlie,%20Robert%20F.%22%20OR%20description:%22Robert%20Fairlie%22%20OR%20description:%22Fairlie,%20Robert%22)%20OR%20(%221831-1885%22%20AND%20Fairlie))%20AND%20(-mediatype:software)

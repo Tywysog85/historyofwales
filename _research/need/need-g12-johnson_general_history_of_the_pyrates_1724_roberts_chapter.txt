@@ -1,0 +1,3 @@
+=== SOURCE: https://www.gutenberg.org/cache/epub/40580/pg40580.txt FAILED <urlopen error [Errno 101] Network is unreachable>
+
+=== SOURCE: https://www.gutenberg.org/cache/epub/40580/pg40580.txt#from=250000 FAILED HTTP Error 503: Service Unavailable

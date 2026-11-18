@@ -1,0 +1,417 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/31602 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/templates/article.jsp?articleid=69557&back= FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.getty.edu/vow/ULANFullDisplay?find=&role=&nation=&subjectid=500013550
+TITLE: ULAN Full Record Display (Getty Research)
+ULAN Full Record Display (Getty Research)
+Research Home
+Tools Union List of Artist Names Full Record Display
+Click the icon to view the hierarchy.
+Semantic View ( JSON , JSONLD , RDF , N3/Turtle , N-Triples )
+ID: 500013550
+Page Link: http://vocab.getty.edu/page/ulan/500013550
+Record Type: Person
+Richards, Ceri (Welsh painter, printmaker, and scenographer, 1903-1971)
+Names:
+Richards, Ceri ( preferred , V , index , LC , English-P , NA , U )
+Richards, Ceri ( Dutch-P , NA )
+Ceri Richards ( V , display )
+Richards, Ceri Geraldus ( V )
+Ceri Geraldus Richards ( V )
+ריצ'רדס, סרי ( U , Hebrew-P , NA , U )
+Nationalities:
+British (modern) ( preferred )
+Welsh
+English
+Roles:
+artist ( preferred )
+painter
+printmaker
+scenographer
+sculptor
+Gender: male
+Birth and Death Places:
+Born: Wales (United Kingdom) (country)
+Died: London (Greater London, England, United Kingdom) (inhabited place)
+Related People or Corporate Bodies:
+spouse of ....
+Richards, Frances from 1929
+................
+(English painter, draftsman, and illustrator, 1903-1985) [500009869]
+student of ....
+Meninsky, Bernard
+..................
+(British painter, lithographer, and draftsman, 1891-1950) [500029761]
+List/Hierarchical Position:
+....
+Persons
+........
+Richards, Ceri ( I )
+Biographies:
+(Welsh painter, printmaker, and scenographer, 1903-1971) ..... [ VP Preferred ]
+(British, 1903-1971) ..... [ GRLPA ]
+(British artist, 1903-1971) ..... [ WCP ]
+(British artist, 1903-1971) ..... [ WCI ]
+(British painter, printmaker, 1903-1971) ..... [ BHA ]
+(British artist, 1903-1971) ..... [ WL-Courtauld ]
+(British sculptor, 1903-1971) ..... [ CL-Courtauld ]
+(Welsh painter, 1903-1971) ..... [ Grove Art ]
+(artist, 1903-1971) ..... [ GRL ]
+(British artist, 1903-1971) ..... [ MoMA ]
+(English painter, 1903-1971) ..... [ IMJ ]
+(English painter, 1903-1971) ..... [ RKD ]
+Additional Names:
+Sources and Contributors:
+ריצ'רדס, סרי ........ [ IMJ ]
+........................
+Israel Museum Jerusalem database
+Ceri Geraldus Richards ........ [ VP , WL-Courtauld ]
+.............................................
+Getty Vocabulary Program rules
+Ceri Richards ........ [ MoMA , VP ]
+............................
+Artists, Museum of Modern Art (MoMA) New York (2000-)
+............................
+Getty Vocabulary Program rules
+Richards, Ceri ........ [ GRL Preferred , GRLPA Preferred , Grove Art Preferred , IMJ Preferred , MoMA Preferred , RKD Preferred , VP Preferred , WCI Preferred , WCP Preferred ]
+..............................
+Artists, Museum of Modern Art (MoMA) New York (2000-)
+..............................
+Database for the Witt Checklist of Painters c. 1200-1976 (1978-)
+..............................
+Grove Art artist database (1989-)
+..............................
+Grove Art Online (2003-2008) accessed 26 July 2005
+..............................
+Israel Museum Jerusalem database
+..............................
+Library of Congress Authorities data (n.d.) n 50044897
+..............................
+Library of Congress Authorities online (2002-) n 50044897 accessed 26 July 2005
+..............................
+RKD Artists database (2000-) 66618
+Richards, Ceri Geraldus ........ [ BHA Preferred , CL-Courtauld Preferred , VP , WL-Courtauld Preferred ]
+...............................................
+BHA, Authority file (1973-)
+...............................................
+Witt Library, Authority files
+Subject: ........ [ BHA , CL-Courtauld , Gallery Systems , GRL , GRLPA , Grove Art , IMJ , MoMA , RKD , VP , WCI , WCP , WL-Courtauld ]
+....................
+BHA, Authority file (1973-)
+....................
+Database for the Witt Checklist of Painters c. 1200-1976 (1978-)
+....................
+Gallery Systems (2000-) LOC ID: n50044897
+....................
+Getty Vocabulary Program rules
+....................
+Grove Art artist database (1989-)
+....................
+Grove Art Online (2003-2008) accessed 26 July 2005
+....................
+Israel Museum Jerusalem database
+....................
+Library of Congress Authorities data (n.d.) LOC ID: n50044897
+....................
+Library of Congress Authorities online (2002-) n 50044897 accessed 26 July 2005
+....................
+RILA/BHA (1975-2000)
+....................
+RKD Artists database (2000-) 66618
+....................
+Waters, Dictionary of British Artists 1900-1950 (1975)
+....................
+Wikidata online (2000-) Q5064241
+....................
+Witt Library, Authority files
+The J. Paul Getty Trust
+© 2004 J. Paul Getty Trust
+Terms of Use / Privacy Policy / Contact Us
+
+=== SOURCE: https://www.bbc.co.uk/wales/arts/sites/ceri-richards/
+TITLE: BBC - Wales - Arts - Ceri Richards
+BBC - Wales - Arts - Ceri Richards
+British Broadcasting Corporation Home
+Accessibility links
+Skip to content
+Skip to bbc.co.uk navigation
+Skip to bbc.co.uk search
+Accessibility Help
+This page has been archived and is no longer updated.
+Find out more about page archiving.
+Wales Arts
+Wales Arts home
+People and genres
+Local arts
+Photo galleries
+Your Video
+Blog
+Wales Arts
+Ceri Richards
+Books and literature
+Children's arts
+Comedy
+Fashion
+Film
+Musical theatre
+Stage and screen
+Visual arts
+Full site A-Z index
+Books and literature
+Children's arts
+Comedy
+Fashion
+Film
+Musical theatre
+Stage and screen
+Visual arts
+Full site A-Z index
+-->
+Ceri Richards
+Ceri Richards is regarded as one of the most important British artists of the 20th century, and was the most successful Welsh artist of the period.
+Last updated: 01 March 2011
+Ceri Giraldus Richards was born in Dunvant in 1903, the son of a tinplate worker who was also a playwright and a musician. Richards would later become an accomplished musician himself and music, along with poetry and nature, would greatly influence his work.
+He studied at the Swansea School of Art from 1921 to 1924. In 1923 he saw the Davies sisters ' collection of Impressionist paintings at their home in Gregynog near Newton in Powys, which changed his view of the world forever and fed his artistic imagination. (The Davies sisters' collection is now housed at the National Museum of Wales in Cardiff.)
+Ceri Richards' Major Minor screenprint. Property of BBC Cymru Wales.
+Richards won a scholarship to study at the Royal College of Art in London from 1924 to 1927. It was here that he met his future wife, fellow student and contemporary artist Frances Clayton. They married in 1929.
+He lived in London for the majority of the rest of his life, though taught for four years as the head of painting at Cardiff School of Art during World War Two, from 1940 to 1944. During this war period he produced drawings at Gowerton tinplate factory, where his father had worked.
+His reputation as a painter grew in the 1920s and he had his first one-man exhibition at the Glynn Vivian Art Gallery in Swansea in 1930. Interested in surrealism since the early 1930s, by this time Richards was one of Britain's most experimental young artists.
+Richards is well known in Wales for his paintings and drawings based on the poetry of Dylan Thomas , and other writers such as Vernon Watkins.
+He was appointed CBE in 1960, won the Gold Medal at the 1961 National Eisteddfod and also won the Einaudi Painting Prize at the Venice Biennale in 1962.
+In 1964-5 he designed stained glass for Derby Cathedral and in 1965 was commissioned to design the tabernacle and windows for the Chapel of the Blessed Sacrament at Liverpool Roman Catholic Cathedral.
+Richards died in November 1971 in London.
+His centenary year in 2003 saw a revival of interest in his work, with a number of retrospective exhibitions and the publication of a monograph written by art critic, and Richards' son-in-law, Mel Gooding.
+Collections of Richards' work are held by the National Museum Wales in Cardiff, the Glynn Vivian Art Gallery in Swansea, the Tate Gallery in London and the Manchester City Art Gallery.
+Selected reading
+Mel Gooding, Ceri Richards (2002)
+Bookmark this page:
+delicious
+Digg
+Reddit
+Stumbleupon
+facebook
+What are these?
+See also
+Elsewhere on the BBC
+BBC Your Paintings: watch a slideshow of paintings by Ceri Richards
+Framing Wales: Art in the 20th Century
+BBC Wales News: Top art work for sale
+BBC Wales News: Centenary show celebrates artist's work
+Elsewhere on the web
+Ceri Richards collection on the National Museum Wales website
+Richards on The British Council's Venice Biennale website
+Ceri Richards on The Tate website
+Ceri Richards on the Martin Tinney Gallery website
+BBC Arts & Culture
+In the picture
+Your guide to everything from drama to dance, painting to poetry.
+The Culture Show
+Imagine
+Newsnight Review
+BBC iD
+BBC iD
+Settings
+Sign out
+BBC navigation
+News
+Sport
+Weather
+iPlayer
+TV
+Radio
+More…
+CBBC
+CBeebies
+Comedy
+Food
+History
+Learning
+Music
+Science
+Nature
+Local
+Northern Ireland
+Scotland
+Wales
+Full A-Z of BBC sites
+You're using the Internet Explorer 6 browser to view the BBC website. Our site will work much better if you change to a more modern browser. It's free, quick and easy. Find out more about upgrading your browser here…
+BBC links
+Mobile site
+Terms of Use
+About the BBC
+Privacy
+Accessibility Help
+Cookies
+Contact the BBC
+Parental Guidance
+BBC © 2014 The BBC is not responsible for the content of external sites. Read more.
+This page is best viewed in an up-to-date web browser with style sheets (CSS) enabled. While you will be able to view the content of this page in your current browser, you will not be able to get the full visual experience. Please consider upgrading your browser software or enabling style sheets (CSS) if you are able to do so.
+
+=== SOURCE: https://www.welshartsarchive.org.uk/richards_article.htm
+TITLE: article - Ceri Richards
+(opened as https://welshartsarchive.org.uk/richards_article.htm)
+article - Ceri Richards
+TOP
+CERI RICHARDS
+HOME
+CONTENTS
+ABOUT US
+ARTISTS GALLERIES
+WHAT'S ON?
+CAFE
+GRANTS & AWARDS
+OPPORTUNITIES
+GROUPS
+WHERE ON EARTH IS WALES?
+WELSH ARTS ARCHIVE
+CERI RICHARDS
+'A GREAT WELSH ARTIST'
+A New Book by Mel Gooding
+Ceri Richards was born in Wales in 1903 and lived for most of his life in London. A draughtsman of genius and a painter of rare energy and imagination, Richards trained at the Royal College of Art in the mid-1920s, where began his fiercely intelligent life-long engagement with modern European art. He read and was deeply affected by Kandinsky, and responded with profound intelligence to Picasso, Matisse and Ernst. Later, he was to extend his creative scope to include Rubens and Delacroix, and to assimilate poetry and music to his artistic purposes. His restless imagination was constantly fed by the most intent and assiduous attention to the energies and forms of the natural world.
+Image © Bernard Mitchell 2002.
+In the 1930s Richards made a number of relief constructions and paintings that constitute a major contribution to symbolic Surrealism and rank with the best European art of the period. A great deal of his work in the 1940s continued to give a surrealist inflection to an apocalyptic imagery that identified the cataclysm of the war with the cyclic drama of nature. In art and poetry - in Rubens' Rape of the Sabines and Delacroix's Lion Hunt, in the poetry of Dylan Thomas - he found mythic allegories of sex and violence, procreation and destruction that constituted a complex and utterly original poetic response to the events of the time. In the late '40s and early '50s, in paintings and drawings of music room interiors, of London costermongers and, for the 1951 Festival, of Trafalgar Square, Richards developed an intensely lyrical vision of the everyday world in which brilliant colour, refracted light and an exuberant visual music are components of domestic or urban joy. In the late 1950s and early '60s he made a series of great semi-abstract seascapes on the theme of La Cathedrale Engloutie, which match the lyricism and sombre sonorities of Debussy's prelude. Later he made a number of paintings, lighter in mood and more graphic in treatment, of other themes - Clair de Lune, Jardins sous la pluie, drawn from Debussy.
+'Elegy for Vernon Watkins,' Lithograph 1971. Ceri Richards Graphics, National Museum of Wales 1979.
+Richards, himself a gifted musician, was unusually responsive as an artist to music and poetry. His extraordinary versatility enabled him to shift styles and to treat his subjects and themes with a dazzling virtuosity. Few artists of his time have encompassed such oppositions of subject and mood. But for all its diversity of imagery and its variations of mood there is underlying coherence to all Richards's work. It is to be found in the constant recurrence of visual motifs and symbols, always associated with the mythic cycles of nature and of human life, or with the other great theme of his life's work, the central necessity of art to human existence: these figures include the human form, the arabesque, rock formations and plant forms, sun, moon and roundel, seed-pod, leaf and flower, and musical instruments, especially the piano. It is to be found, too, in a constant inventive brilliance of technique and execution, a characteristic clarity and certainty of image that derives above all from a graphic gift that matches those of the great predecessors, Delacroix, Matisse and Picasso, to whom he paid the closest creative attention.
+Poetry London, September-October 1947, three lithographs to the poem ' The force that through the green fuse drives the flower' by Dylan Thomas.
+In 1962 Richards represented Great Britain at the Venice Biennale, and in 1981, ten years after his death in London, he was the subject of a major retrospective at the Tate Gallery. In
+Ceri Richards
+, to be published by Cameron and Hollis in July 2002 (distributed by Thames and Hudson, London) Mel Gooding traces the sources and course of his work and places it in its biographical, historical, artistic and intellectual contexts, with over 100 colour illustrations and a wealth of documentary photographs. It will be of the greatest interest to anybody interested in twentieth century European art, and win a new generation of admirers for a great artist.
+Mel Gooding
+READ ABOUT THE BOOK
+LAUNCH HERE
+Ceri Richards drawing of Dylan Thomas
+FACTS:
+Ceri Richards was born in Wales in 1903, but he lived most of his life in London.
+Richards trained at the Royal College of Art in the mid-1920s.
+Ceri Richards represented Great Britain at the Venice Biennale in 1962.
+The book -
+'Ceri Richards
+' by Mel Gooding will be published by Cameron and Hollis and will be released in July of 2002 by Thames and Hudson.
+'Nijinsky', frontispiece, The Collected Poems of Vernon Watkins. Golgonooza Press 1986. (A drawing by Ceri Richards from 1912).
+TO FIND OUT MORE
+Visit the Glynn Vivian Gallery in Alexandra Road, Swansea, 
+
+=== SOURCE: https://www.tate.org.uk/art/artists/frances-richards-1837
+TITLE: Frances Richards 1903–1985 | Tate
+Left and Right of the Long Path
+1957
+© The estate of Frances Richards
+License this image
+Artworks
+Left
+Right
+Being Beauteous
+Frances Richards
+1973–5
+View by appointment
+Bottom
+Frances Richards
+1973–5
+View by appointment
+Bottom
+Frances Richards
+1973–5
+View by appointment
+Childhood
+Frances Richards
+1973–5
+View by appointment
+Childhood II
+Frances Richards
+1973–5
+View by appointment
+Dawn
+Frances Richards
+1973–5
+View by appointment
+Dawn
+Frances Richards
+1973–5
+View by appointment
+Dawn
+Frances Richards
+1973–5
+View by appointment
+See all 20
+Sketches, letters, etc.
+‘Self-Portrait’ by Frances Richards
+Frances Richards
+1954
+View by appointment
+In the shop
+Browse the shop
+
+=== SOURCE: https://www.tate.org.uk/art/artists/ceri-richards-1836
+TITLE: Ceri Richards 1903–1971 | Tate
+The Coster Woman
+1943
+© The estate of Ceri Richards. All Rights Reserved, DACS 2026
+License this image
+Artworks
+Left
+Right
+Trafalgar Square
+Ceri Richards
+1958
+View by appointment
+Hammerklavier (trial proof)
+Ceri Richards
+1959
+View by appointment
+Le Poisson d’Or
+Ceri Richards
+1959
+View by appointment
+Cathédrale Engloutie II
+Ceri Richards
+1959
+View by appointment
+Cathédrale Engloutie III
+Ceri Richards
+1959
+View by appointment
+... Ce qu’a Vu le Vent d’Ouest
+Ceri Richards
+1959
+View by appointment
+La Pianiste
+Ceri Richards
+1959
+View by appointment
+Trafalgar Square
+Ceri Richards
+1961–2
+View by appointment
+See all 89
+Sketches, letters, etc.
+‘Self-Portrait’ by Ceri Richards
+Ceri Richards
+1950
+View by appointment
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://venicebiennale.britishcouncil.org/people/reference/ceri-richards
+https://rkd.nl/en/explore/artists/66618
+https://web.archive.org/web/20070210070002/http://www.welshartsarchive.org.uk/richards_article.htm
+https://web.archive.org/web/20131029194608/http://venicebiennale.britishcouncil.org/people/reference/ceri-richards
+https://artuk.org/discover/artworks/search/actor:richards-ceri-giraldus-19031971
+https://data.bibliotheken.nl/id/thes/p071087885
+https://www.agsa.sa.gov.au/collection-publications/collection/creators/_/3545/
+https://www.ngv.vic.gov.au/explore/collection/artist/2121/
+https://trove.nla.gov.au/people/957453
+https://collections.tepapa.govt.nz/agent/1950
+https://snaccooperative.org/ark:/99166/w6z934h4
+https://www.aucklandartgallery.com/explore-art-and-ideas/artist/556/
+https://www.moma.org/artists/4902
+https://www.gallery.ca/collection/artist/ceri-richards
+https://www.google.com/search?as_eq=wikipedia&q=%22Ceri+Richards%22
+https://www.google.com/search?tbm=nws&q=%22Ceri+Richards%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Ceri+Richards%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Ceri+Richards%22+-wikipedia
+https://scholar.google.com/scholar?q=%22Ceri+Richards%22
+https://id.oclc.org/worldcat/entity/E39PBJjHkhXHyWp73CfQxFTrbd
+https://www.nli.org.il/en/authorities/987007506113105171
+https://datos.bne.es/resource/XX1208599
+https://opac.sbn.it/nome/SBLV087558
+https://openlibrary.org/works/OL1736272A?mode=all

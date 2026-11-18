@@ -1,0 +1,22 @@
+F="/home/user/historyofwales/src/event_long_modern_b.py"
+R=[
+("|| Where | The schoolroom of Zion chapel, Llanelli","|| Where | Seion chapel, Llanelli"),
+("|| Opened by | Miss Olwen Williams","|| First pupils | 34, with two teachers"),
+("|| Ble | Ysgoldy capel Seion, Llanelli","|| Ble | Capel Seion, Llanelli"),
+("|| Agorwyd gan | Miss Olwen Williams","|| Disgyblion cyntaf | 34, gyda dau athro"),
+("The way had been shown in 1939, when the Urdd set up its own Welsh school in Aberystwyth. The Education Act of 1944 then made it possible, for the first time, for the state to pay for Welsh-medium schools.[[cite:mb-edhist-wiki]]",
+ "The way had been shown in 1939, when Sir Ifan ab Owen Edwards, founder of the Urdd, set up a Welsh school in Aberystwyth for seven pupils under Norah Isaac. By 1945 it had 81 pupils, enough in time to persuade the education authorities that Welsh schools were needed all over Wales.[[cite:g16-bbccy-ysgolgymraeg2012,wr-ifan-dwb]]"),
+("Dangoswyd y ffordd yn 1939, pan sefydlodd yr Urdd ei hysgol Gymraeg ei hun yn Aberystwyth. Yna gwnaeth Deddf Addysg 1944 hi’n bosibl, am y tro cyntaf, i’r wladwriaeth dalu am ysgolion Cymraeg.[[cite:mb-edhist-wiki]]",
+ "Dangoswyd y ffordd yn 1939, pan sefydlodd Syr Ifan ab Owen Edwards, sylfaenydd yr Urdd, ysgol Gymraeg yn Aberystwyth i saith o ddisgyblion dan Norah Isaac. Erbyn 1945 roedd ganddi 81 o ddisgyblion, digon i ddarbwyllo’r awdurdodau addysg ymhen amser fod angen ysgolion Cymraeg drwy Gymru gyfan.[[cite:g16-bbccy-ysgolgymraeg2012,wr-ifan-dwb]]"),
+("## In Zion chapel","## In Seion chapel"),
+("Dewi Sant began in the schoolroom of Zion chapel, opened by Miss Olwen Williams. Ten more Welsh-medium schools followed within two years.[[cite:mb-dewisant-wiki]][[cite:mb-edhist-wiki]]",
+ "Dewi Sant began at Seion chapel in Llanelli with 34 pupils and two teachers. It has since grown to some 450 children, and a plaque now marks the place where it began.[[cite:g35-bbc-dewisant70]]"),
+("Dechreuodd Dewi Sant yn ysgoldy capel Seion, wedi’i hagor gan Miss Olwen Williams. Dilynodd deg ysgol Gymraeg arall o fewn dwy flynedd.[[cite:mb-dewisant-wiki]][[cite:mb-edhist-wiki]]",
+ "Dechreuodd Dewi Sant yng nghapel Seion yn Llanelli gyda 34 o ddisgyblion a dau athro. Mae wedi tyfu ers hynny i tua 450 o blant, ac mae plac bellach yn nodi’r fan lle y dechreuodd.[[cite:g35-bbc-dewisant70]]"),
+("## Hundreds of thousands","## One pupil in five"),
+("## Cannoedd o filoedd","## Un disgybl o bob pump"),
+("By 1970 there were 41 Welsh-medium primary schools, and by 1995 more than 50,000 children were taught through Welsh in primary school alone. In 2016 one pupil in six in Wales went to a Welsh-medium school.[[cite:mb-edhist-wiki]]",
+ "From that one school the movement grew across the whole of Wales. In January 2025 there were 405 Welsh-medium schools, and 93,377 pupils, about one in five of all the pupils of Wales, were taught in them.[[cite:g16-gov-census2025,g16-bbccy-ysgolgymraeg2012]]"),
+("Erbyn 1970 roedd 41 o ysgolion cynradd Cymraeg, ac erbyn 1995 roedd dros 50,000 o blant yn cael eu dysgu drwy’r Gymraeg yn yr ysgol gynradd yn unig. Yn 2016 âi un disgybl o bob chwech yng Nghymru i ysgol Gymraeg.[[cite:mb-edhist-wiki]]",
+ "O’r un ysgol honno tyfodd y mudiad drwy Gymru gyfan. Ym mis Ionawr 2025 roedd 405 o ysgolion Cymraeg, a chafodd 93,377 o ddisgyblion, tua un o bob pump o holl ddisgyblion Cymru, eu dysgu ynddynt.[[cite:g16-gov-census2025,g16-bbccy-ysgolgymraeg2012]]"),
+]

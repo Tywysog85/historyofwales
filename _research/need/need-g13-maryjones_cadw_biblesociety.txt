@@ -1,0 +1,57 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=23166
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+23166
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+10/04/2000
+Date of Amendment
+Name of Property
+Monument to Mary Jones, with vestiges of her early home, Ty'n-y-ddol
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Llanfihangel-y-Pennant
+Town
+Locality
+Llanfihangel-y-Pennant
+Easting
+267369
+Northing
+309532
+Street Side
+Location
+The house and monument stand near the N end of Pont Ty'n-y-fach, N of the Church of St Michael.
+Description
+Broad Class
+Commemorative
+Period
+History
+Mary (Mari) Jones was born on the 16th December 1784 to a poor weaver and Calvinistic elder of Pen-y-bryniau mawr, who moved to Ty-n-y-ddol, Llanfihangel. As a child she became preoccupied with studying the bible of which the nearest copy in Welsh was at a distant farm. Thomas Charles, the eminent Methodist of Bala promised her a copy for herself, and at the age of 16, she walked barefoot to Bala in order to collect it. Her simple devotion became symbolic of the desire of ordinary folk for religious knowledge. She died in 1872, and was buried at Bethlan Chapel, Bryn Crug. Inspired by this example and the activities of Thomas Charles, the British and Foreign Bible Society was founded, proseletising and distributing bibles throughout the world. The monument was erected in 1921 in the ruins of her home, Ty'n-y-ddol.
+Exterior
+The outer house walls are built of local stone, now reduced to c1.3m high, with a recessed inglenook at the NE end. At the centre of the former living room, a rubble pyramid capped by 2 stages of pink granite, the upper arrises chamfered, supporting a rectangular obelisk carved on the face with an open bible. An inscription on the base stages records the story of Mary Jones in English and Welsh. The enclosed area is paved with flagstones.
+Interior
+Reason for designation
+Included as monument of particular interest to the history of the Church in Wales and of significance to the ecclesiological revival of the third quarter of the C19.
+Sources
+Stephens M, Oxford Companion to the Literature of Wales, 1986, p315;,
+Information presented in the vestry of the church.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://www.biblesociety.org.uk/about-bible-society/history/mary-jones/
+TITLE: Our history
+(opened as https://www.biblesociety.org.uk/about-us/our-history)
+Our history
+
+=== SOURCE: https://www.tbsbibles.org/page/MaryJones FAILED HTTP Error 403: Forbidden

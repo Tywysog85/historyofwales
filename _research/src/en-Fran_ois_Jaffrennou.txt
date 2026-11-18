@@ -1,0 +1,46 @@
+=== SOURCE: https://data.bibliotheken.nl/id/thes/p174377118
+TITLE: Jaffrennou, François - KB-data - KB - KB, nationale bibliotheek
+(opened as https://data.bibliotheken.nl/KB/Production/browser?resource=http%3A%2F%2Fdata.bibliotheken.nl%2Fid%2Fthes%2Fp174377118)
+Jaffrennou, François
+Jaffrennou, François
+Person
+http://data.bibliotheken.nl/id/thes/p174377118
+Incoming statements Outgoing statements
+[ ...2f1 ]
+mainEntity
+Jaffrennou, François
+Person
+http://data.bibliotheken.nl/id/thes/p174377118
+alternateName
+Jaffrennou, Fanch
+description
+qgqO
+zie ook: Taldir
+familyName
+Jaffrennou
+givenName
+François
+mainEntityOfPage
+[ ...2f1 ]
+name
+François Jaffrennou
+sameAs
+10220809
+Q3084964
+type
+Person
+label
+Jaffrennou, François
+
+=== SOURCE: https://www.deutsche-digitale-bibliothek.de/person/gnd/1100931368
+TITLE: Making sure you're not a bot!
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+This is a measure against bots and malicious requests similar to a CAPTCHA. However, instead of having to do work yourself, your browser is given a calculation task that it has to solve to ensure that it is a valid client. This concept is called Proof of Work . The task is calculated in a few seconds and you are granted access to the website. Thank you for your understanding and patience.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== SOURCE: https://openlibrary.org/works/OL11598899A?mode=all FAILED <urlopen error [Errno 104] Connection reset by peer>
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://id.oclc.org/worldcat/entity/E39PBJg4qpRHd4mVRvBqx8RMyd

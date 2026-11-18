@@ -1,0 +1,14 @@
+FILE="person_long_industrial_c"; PAGE="isaac-roberts"
+EDITS=[
+(7,"Isaac Roberts was born on 27 January 1829 at Groes Bach, near Denbigh, the son of William Roberts, a small farmer. When he was seven the family moved to Liverpool.[[cite:pi-iro-dwb,g48-bbc-iroberts]]",
+ "Ganed Isaac Roberts ar 27 Ionawr 1829 yn Groes Bach, ger Dinbych, yn fab i William Roberts, tyddynnwr. Pan oedd yn saith oed symudodd y teulu i Lerpwl.[[cite:pi-iro-dwb,g48-bbc-iroberts]]"),
+(8,"In 1844, at fifteen, he was apprenticed to a building firm in Liverpool. He made up for his lack of schooling by going to classes at the Liverpool Mechanics’ Institute in geology, chemistry, electricity and astronomy, and in time he became a very prosperous builder himself.[[cite:pi-iro-dwb,g48-bbc-iroberts]]",
+ "Yn 1844, yn bymtheg oed, fe’i prentisiwyd gyda chwmni adeiladu yn Lerpwl. Gwnaeth iawn am ei ddiffyg addysg drwy fynd i ddosbarthiadau Sefydliad y Gweithwyr Lerpwl mewn daeareg, cemeg, trydan a seryddiaeth, ac ymhen amser daeth yn adeiladydd llwyddiannus iawn ei hun.[[cite:pi-iro-dwb,g48-bbc-iroberts]]"),
+(10,"Science was his true love. He began with geology, writing papers on the drainage of water through sandstone, a matter of real moment to a builder, and after 1878 his eyes turned to the stars.[[cite:pi-iro-dwb,g48-bbc-iroberts]]",
+ "Gwyddoniaeth oedd ei wir gariad. Dechreuodd gyda daeareg, gan ysgrifennu papurau ar ddŵr yn treiddio drwy dywodfaen, mater o bwys gwirioneddol i adeiladydd, ac ar ôl 1878 trodd ei olygon at y sêr.[[cite:pi-iro-dwb,g48-bbc-iroberts]]"),
+(15,"He retired from business in 1888 to give his whole time to the sky. In 1882 he had moved from Rock Ferry to Maghull, and in 1890 he moved on to Crowborough in Sussex, each time for the sake of a larger telescope and clearer air; at Crowborough Sir Arthur Conan Doyle was his neighbour. In all he photographed thousands of stars and nebulae.[[cite:pi-iro-dwb,g48-bbc-iroberts]]",
+ "Ymddeolodd o fusnes yn 1888 i roi ei holl amser i’r awyr. Yn 1882 roedd wedi symud o Rock Ferry i Maghull, ac yn 1890 symudodd ymlaen i Crowborough yn Sussex, bob tro er mwyn telesgop mwy ac awyr gliriach; yn Crowborough roedd Syr Arthur Conan Doyle yn gymydog iddo. At ei gilydd tynnodd luniau o filoedd o sêr a nifylau.[[cite:pi-iro-dwb,g48-bbc-iroberts]]"),
+(17,("keys","pi-iro-dwb"),("keys","pi-iro-dwb")),
+(20,"Isaac Roberts died suddenly on 17 July 1904. He directed that, after his widow’s death, his wealth should be divided between the University of Liverpool and the University College of North Wales at Bangor, to found scholarships.[[cite:pi-iro-dwb]]",
+ "Bu farw Isaac Roberts yn sydyn ar 17 Gorffennaf 1904. Gorchmynnodd, wedi marw ei weddw, i’w gyfoeth gael ei rannu rhwng Prifysgol Lerpwl a Choleg Prifysgol Gogledd Cymru ym Mangor, i sefydlu ysgoloriaethau.[[cite:pi-iro-dwb]]"),
+]

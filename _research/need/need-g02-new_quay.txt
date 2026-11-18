@@ -1,0 +1,30 @@
+=== SOURCE: https://www.ceredigion.gov.uk/media/new-quay-conservation-area-appraisal.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://heneb.org.uk/archive/dyfed/newquaytown.pdf FAILED HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Found
+
+=== SOURCE: https://rnli.org/find-my-nearest/lifeboat-stations/new-quay-lifeboat-station FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.cardiganbaysac.org.uk/
+TITLE: Cardigan Bay SAC | Special Area of Conservation
+(opened as https://cardiganbaysac.org.uk/)
+Cardigan Bay Special Area of Conservation (SAC)
+Home
+Bottlenose dolphins
+Photograph by David Cunniffe
+Stretching from Ceibwr Bay in Pembrokeshire to Aberarth in Ceredigion and extending almost 20km from the coast, Cardigan Bay Special Area of Conservation (SAC) protects the wildlife found in around 1000km2.
+Southern Cardigan Bay is home to an amazingly diverse variety of species, from reef-building worms to Europe’s largest population of bottlenose dolphins; there are few places where these iconic and special animals can be more easily seen in the wild.
+Cardigan Bay SAC celebrates a rich marine environment, full of wildlife, that lives alongside the bottlenose dolphins for which the site was originally designated. The SAC is also home to a significant population of Atlantic grey seals and sea and river lampreys can also be found here.
+The harbour porpoise, the bottlenose dolphin’s smaller and shyer cousin, can be seen here throughout the year; while sunfish, basking sharks and leatherback turtles are occasional summer visitors. Seabirds such as guillemots, razorbills, kittiwakes and fulmar congregate here in large aggregations during the summer breeding season, while feeding gannets can be seen diving offshore. Cardigan Bay’s shallow waters also provide important habitats for colourful marine life amongst its reefs, sandbanks and sea caves.
+There are seven features for conservation for which it is designated:
+Bottlenose dolphins ( Tursiops truncatus )
+Atlantic Grey Seal ( Halichoerus grypus )
+Sea Lamprey ( Petromyzon marinus )
+River Lamprey ( Lampetra fluviatilis )
+Reefs
+Sandbanks (slightly covered by seawater at all times)
+Sea caves (submerged or partially submerged)
+The West Wales Marine SAC – Situated off the coast of Wales from the Llŷn peninsula in the north, to Pembrokeshire in the south-west, the West Wales Marine SAC has been identified as an area of importance for harbour porpoise. The West Wales Marine SAC encompasses the entire Cardigan Bay SAC.
+Honeycomb worm reef
+Photograph by Melanie Heath

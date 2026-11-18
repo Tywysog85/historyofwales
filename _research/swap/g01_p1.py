@@ -1,0 +1,18 @@
+PAIRS = [
+ ("Cassivellaunus, whom Welsh tradition remembers as Caswallon son of Beli.[[cite:pb-caswallon,caesar-v]]",
+  "Cassivellaunus, whom Welsh tradition remembers as Caswallon son of Beli.[[cite:caesar-v,g01-triads-hergest]]"),
+ ("Cassivellaunus, a gofir yn nhraddodiad Cymru fel Caswallon fab Beli.[[cite:pb-caswallon,caesar-v]]",
+  "Cassivellaunus, a gofir yn nhraddodiad Cymru fel Caswallon fab Beli.[[cite:caesar-v,g01-triads-hergest]]"),
+ ("about eighty Roman miles from the sea. It is the first time a king of this island is named in writing by someone who met him in the field.[[cite:caesar-v,pb-caswallon]]",
+  "about eighty Roman miles from the sea. His name comes down to us in Caesar’s own words.[[cite:caesar-v]]"),
+ ("tua phedwar ugain milltir Rufeinig o’r môr. Dyma’r tro cyntaf i frenin o’r ynys hon gael ei enwi mewn ysgrifen gan rywun a’i cyfarfu ar faes y gad.[[cite:caesar-v,pb-caswallon]]",
+  "tua phedwar ugain milltir Rufeinig o’r môr. Daw ei enw i lawr atom yng ngeiriau Cesar ei hun.[[cite:caesar-v]]"),
+ ("did Cassivellaunus agree terms.[[cite:caesar-v,pb-caswallon]]", "did Cassivellaunus agree terms.[[cite:caesar-v]]"),
+ ("y cytunodd Cassivellaunus ar delerau.[[cite:caesar-v,pb-caswallon]]", "y cytunodd Cassivellaunus ar delerau.[[cite:caesar-v]]"),
+ ("The Britons had kept their island.[[cite:pb-caswallon]]", "The Britons had kept their island.[[cite:caesar-v,g01-strabo-britain,ro-dio60]]"),
+ ("Roedd y Brythoniaid wedi cadw eu hynys.[[cite:pb-caswallon]]", "Roedd y Brythoniaid wedi cadw eu hynys.[[cite:caesar-v,g01-strabo-britain,ro-dio60]]"),
+ ("named his new son after Arianrhod’s child: the poet Dylan Thomas. Through him the name went all over the world, and in Wales today Dylan is one of the most popular names for boys.[[cite:pb-dylanthomas,pb-dylan]]",
+  "named his new son after Arianrhod’s child: the poet Dylan Thomas. At his birth the name was almost unknown, even in Wales; through him it went all over the world.[[cite:pm-dyth-dwb,g01-newyorker-dylan]]"),
+ ("enwodd ysgolfeistr o Abertawe ei fab newydd ar ôl plentyn Arianrhod: y bardd Dylan Thomas. Drwyddo ef aeth yr enw i bob cwr o’r byd, ac yng Nghymru heddiw mae Dylan ymhlith yr enwau mwyaf poblogaidd ar fechgyn.[[cite:pb-dylanthomas,pb-dylan]]",
+  "enwodd ysgolfeistr o Abertawe ei fab newydd ar ôl plentyn Arianrhod: y bardd Dylan Thomas. Pan aned ef roedd yr enw bron yn anhysbys, hyd yn oed yng Nghymru; drwyddo ef aeth i bob cwr o’r byd.[[cite:pm-dyth-dwb,g01-newyorker-dylan]]"),
+]

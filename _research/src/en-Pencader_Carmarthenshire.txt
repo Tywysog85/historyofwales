@@ -1,0 +1,99 @@
+=== SOURCE: https://coflein.gov.uk/en/site/402312/ FAILED HTTP Error 502: Bad Gateway
+
+=== SOURCE: https://www.pencader.org.uk/
+TITLE: Pencader a'r cylch – Pencader & District
+(opened as https://pencader.org.uk/en_GB/)
+Welcome
+Welcome to the Pencader and District website
+The following pages give information about our parish including the villages of Alltwalis, Dolgran, Gwyddgrug, Llanfihangel-ar-Arth, New Inn and Pencader.
+Pencader and District is the area covered by the Llanfihangel-ar-Arth Community Council. It lies in the north of Carmarthenshire in West Wales. The river Teifi forms the northern boundary and the southern boundary lies just to the south of Nant Alltwalis (the Alltwalis stream). To the east lies the Brechfa forest and to the west Nant Gwyddil. Just over the boundary to the northeast is Llanllwni mountain.The area consists of farmland, small woods, hills rising to over 350 metres above sea level, rivers and streams. Most of the land drains north to the river Teifi but the area of Alltwalis is south of the watershed and the Nant Alltwalis runs down to the river Towy.
+The main economy of the area is agriculture but there are also a number of small businesses. Some residents travel to work in nearby towns, for example, Carmarthen or Lampeter. The district includes 6 villages namely Alltwalis, Dolgran, Gwyddgrug, Llanfihangel-Ar-Arth, New Inn and Pencader. The majority of the population is Welsh speaking and the area has a rich history.
+
+=== SOURCE: https://www.castlewales.com/pencader.html
+TITLE: Pencader Castle
+Pencader Castle
+Home | Main Menu | Castle Index | Historical Essays | Recommended Castles | What's New | Links
+Pencader Castle
+In the town of Pencader behind the old school,
+Carmarthenshire, Mid-Wales SN 297136
+Map link for Pencader Castle
+Photographs copyright © 2002 by Jeffrey L. Thomas
+Adrian Pettifer
+P encader Castle is an imposing motte overlooking the confluence of two streams, three miles north of Alltwalis. Away from the steep slope there is a ditch in front, but the bailey has been cut off by a disused railway line. This is probably the castle of Mabudryd erected in 1145 by Gilbert de Clare, earl of Pembroke, when he penetrated deep into Deheubarth. The Welsh soon regained control, and Henry II came to Pencader to receive homage from the Lord Rhys in 1162. Henry was admonished by an old man who assured him that the Welsh would still be here to answer in their native tongue on the Day of Judgement.
+Welsh Castles
+Boydell & Brewer Ltd., 2000
+ISBN: 0 85115 778 5
+Below: additional views of the motte at Pencader
+Below: view from the summit of the motte at Pencader
+Adrian Pettifer has a degree in Ancient and Medieval History from the University of Birmingham, and has long been a keen visitor of historic monuments, concentrating primarily on castles, abbeys, churches and ancient sites. He is the author of English Castles (1995) and Welsh Castles (2000), published by Boydell and Brewer, gazetteers intended to provide a concise history and description of every masonry castle and the more substantial earthworks. He can be reached via e-mail at: AdrianPettifer@msn.com .
+Other articles by Adrian Pettifer
+Home | Main Menu | Castle Index | Historical Essays | Recommended Castles | What's New | Links
+Copyright © 2009 by Adrian Pettifer and The Castles of Wales Website
+
+=== SOURCE: https://www.carmarthenshire.gov.uk/english/council/councillors/pages/townandcommunityclerks.aspx FAILED <urlopen error [Errno 104] Connection reset by peer>
+
+=== SOURCE: https://web.archive.org/web/20110502031714/http://www.carmarthenshire.gov.uk/english/council/councillors/pages/townandcommunityclerks.aspx FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.nli.org.il/en/authorities/987007473715405171 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.ons.gov.uk/peoplepopulationandcommunity/housing/datasets/townsandcitiescharacteristicsofbuiltupareasenglandandwalescensus2021
+TITLE: Towns and cities, characteristics of built-up areas, England and Wales: Census 2021 - Office for National Statistics
+Dataset
+Towns and cities, characteristics of built-up areas, England and Wales: Census 2021
+Contact:
+Joe Jenkins
+Release date:
+02 August 2023
+Next release:
+To be announced
+About this Dataset
+Population and household characteristics by built-up area (BUA) size classification and individual BUAs, England (excluding London) and Wales, Census 2021. Data are available at a country, BUA size classification and individual BUA level.
+Edition in this dataset
+2021 edition of this dataset
+xlsx (28.3 MB)
+View all data related to Housing
+Contact details for this dataset
+Joe Jenkins
+Census.Customer.Services@ons.gov.uk
++44 1329 444972
+
+=== SOURCE: https://streetmap.co.uk/grid/244500_235900_120
+TITLE: Streetmap.co.uk - Map of 244500,235900
+(opened as https://streetmap.co.uk/map?x=244500&y=235900&z=120&sv=244500,235900&st=4&mapp=map&searchp=ids)
+Streetmap.co.uk - Map of 244500,235900
+Skip to navigation
+-->
+-->
+Map key | Location is at 244500,235900 | Click here to convert coordinates. | Click here to toggle map adverts
+-->
+-->
+-->
+-->
+-->
+-->
+-->
+500m
+-->
+Search Tips | Route Finder -->
+-->
+-->
+Add a location
+|
+Advertise
+|
+Contact Us
+Book a Hotel
+|
+Disclaimer
+|
+Advertise on Streetmap
+|
+How to link to us
+|
+Consent Preferences
+Search location 244500,235900 is at 51.99970539734364,-4.266564917688369
+© All Technology Copyright Streetmap EU Ltd 2026 | This data may not be reproduced in any form without permission.
+This site includes mapping data licenced from Open Street Map , Collins Bartholomew & © Crown copyright and database rights 2026 Ordnance Survey (100049162) .
+-->
+.
+-->

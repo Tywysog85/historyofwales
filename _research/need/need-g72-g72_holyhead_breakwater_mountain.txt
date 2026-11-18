@@ -1,0 +1,111 @@
+=== SOURCE: https://holyheadstoriesofaport.com/2023/11/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5743
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+5743
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+19/07/1988
+Date of Amendment
+Name of Property
+Holyhead Breakwater
+Address
+Location
+Unitary Authority
+Isle of Anglesey
+Community
+Holyhead
+Town
+Locality
+Soldier's Point
+Easting
+224519
+Northing
+384185
+Street Side
+Location
+Enormous Z-plan breakwater (2.4km long) stretches into Holyhead bay from Soldier’s Point, NW of town centre.
+Description
+Broad Class
+Maritime
+Period
+History
+Work began 1848, declared complete August 1873 by Prince of Wales (later Edward VIII); cost £1,285,000. Plans prepared 1845 for the Treasury by James Meadows Rendell, engineer, of Westminster (previously employed on docks at Birkenhead, Great Grimsby and Leith). Works completed by John Hawkshaw, superintending engineer from 1857-73, John Dobson, resident engineer, G F Lyster, assistant engineer; contractors Messrs J & C Rigby, of London. Local quartz rubble from Holyhead mountain (over 7,000,000 tonnes) brought down by purpose-built broad gauge railway; upper parts built in Moelfre limestone. Originally a second breakwater to S was planned (beginning at Salt Island), but instead a major extension towards NE increased harbour area enclosed.
+Exterior
+Breakwater starts with an extended and consolidated rocky headland of rubble fill with massive squared blocks to outer revetments. Masonry landing stage to harbour side. Narrower pier runs NW from junction at ashlar drum with rope-mould cornice; massive attached parapet. Broad elliptical string course to seaward side with rubble blocks below; raised walkway and protective wall with oversailing cornice. Cyclopean dressings to inset stairways (with stone barriers) flanked by concave refuges to lower deck; alternating masonry blockhouses with central arched openings. Occasional waisted bollards and inset stairways to harbour edge of lower deck (formerly with tramway lines). Towards outer end is a modern masonry exedra facing harbour. Cyclopean steps flanked by screen wall with rope-moulded turret lead up to outermost platform with lighthouse and parapets. Outer ovoid platform was formerly a gun platform.
+Interior
+Reason for designation
+Graded II* as the longest and one of the most monumental piers in the British Isles.
+Sources
+References: P E Baughan, The Chester and Holyhead Railway, Vol 1...., 1972,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://www.rspb.org.uk/days-out/reserves/south-stack
+TITLE: South Stack Nature Reserve, Anglesey
+Overview Overview Hours Hours What's here? What's here? Prices Prices Location Location
+About
+South Stack is a reserve where rolling heathland and farmland meet rugged and rocky sea cliffs. Facing South Stack island and the Irish Sea beyond, the cliffs are a vital breeding ground for Guillemots, Razorbills and Puffins in spring. The rare Chough can be seen swooping along the cliffs all year round.
+This Anglesey reserve is home to Ellin’s Tower, a bright white Victorian building that looks a little like a castle. It looks out across the cliffs, down to the lighthouse which stands watch over the seas.
+At a glance
+Parking
+7 Blue Badge spaces. Charges apply all year round. Visitor centre car park is surfaced with tarmac. Two other car parks are crushed, compacted stone. Blue Badge spaces at both Ellin's Tower car park and The Visitor Centre car park. No height restriction. No lighting. No formal drop-off point. Strictly no overnight parking or camping.
+Accessible Toilets
+Our toilets are open 7 days a week 10am-5pm.
+In the Visitor Centre: We have a disabled toilet.
+Baby change facilities are available in the ladies toilet and also in the disabled toilet. A separate waste bin is provided for nappy waste.
+There are no toilet facilities in Ellin's Tower.
+Baby Changing
+Baby changing facilities are open 7 days a week 10am-5pm.
+Baby change facilities are available in the ladies toilet and also in the disabled toilet. A separate waste bin is provided for nappy waste.
+There are no toilet facilities in Ellin's Tower.
+Pushchair Accessible
+Access paths run from Ellin's Tower car park, follow the level path to the viewpoint outside Ellin's Tower.
+A second route between the visitor centre and Ellin's Tower has 25 uneven steps down to Ellin's Tower.
+The Coastal trail is more rugged, uneven and narrow.
+Wheelchair Accessible
+Access paths run from Ellin's Tower car park, follow the level path to the viewpoint outside Ellin's Tower.
+A second route between the visitor centre and Ellin's Tower has 25 uneven steps down to Ellin's Tower.
+The Coastal trail is more rugged, uneven and narrow.
+Toilets
+Our toilets are open 7 days a week 10am-5pm
+Barbecue
+BBQs are a fire risk, endangering other people and the precious wildlife and habitats here. They are not permitted on the reserve at any time.
+Dogs
+Assistance Dogs only in the Visitor Centre. Dogs are welcome on the reserve and in Ellin's Tower, but aren't allowed inside the cafe.
+Please keep your dog under control and stick to the paths. Drinking water is provided for dogs in bowls at the doors of the Visitor Centre and Ellin's Tower.
+Assistance Dogs
+Assistance dogs are welcome in all parts of the reserve.
+Drones
+We have a no drones policy in place from 1st March to 31st July.
+See what’s here
+Plan your visit
+Download our trail maps, or find accessibility information to help you plan your visit. We have worked with AccessAble so that you can find out about our facilities before you visit.
+Trail map
+Access map
+South Stack
+Events at South Stack Discover exciting events all year at South Stack. Hire a guide or take part in Nature Quest and hire a backpack. Or join us for one of our guided walks!
+Discover events
+South Stack is a natural treasure
+Welcome to a natural treasure Did you know South Stack is part of a protected area?
+Discover the UK's natural treasures, the species that call them home, and why they need protecting.
+Discover more
+How you can support South Stack
+South Stack Dedication Page We know that South Stack is a special place for many. If you or your loved one have shared happy memories there, you can make a donation to the reserve on our dedication page. It can be in celebration or in memory, and you can post an image along with your message.
+Donate now
+Free self-led visits
+South Stack offers schools free self-led visits We have lots of resources to help you plan and lead a day of learning on our nature reserve.
+Book your free visit
+Contact South Stack
+south.stack@rspb.org.uk
+South Stack, Holyhead, Isle of Anglesey, LL65 1YH
+01407 762100

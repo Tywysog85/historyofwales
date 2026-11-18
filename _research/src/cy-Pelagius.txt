@@ -1,0 +1,163 @@
+=== SOURCE: https://doi.org/10.1093/ref:odnb/21784 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://ask.bibsys.no/ask/action/result?cmd=&kilde=biblio&cql=bs.autid+%3D+90317983&feltselect=bs.autid FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://ci.nii.ac.jp/author/DA05449923?l=en
+TITLE: CiNii Books Author - Pelagius
+CiNii Books Author - Pelagius
+Book & Journal
+Author
+Content
+Additional updates to integrate CiNii Books functionality
+Pelagius
+ID:DA05449923
+Alias Name
+Pelagius, fl.
+Search authors sharing the same name
+Search Results 1-8 of 8
+Search this author
+VIAF
+KAKEN — Researchers
+J-GLOBAL
+researchmap
+Google Scholar
+Google
+Yahoo! JAPAN
+Related Authors
+De Bruyn, Theodore
+Greshake, Gisbert
+Schneider, Horst
+Rees, B. R. (Brinley Roderick)
+Plinval, Georges de
+Morin, Gérard
+Souter, Alexander
+Page Top
+
+=== SOURCE: https://catalogo.bne.es/uhtbin/authoritybrowse.cgi?action=display&authority_id=XX6430796 FAILED HTTP Error 404: 
+
+=== SOURCE: https://nla.gov.au/anbd.aut-an35415185
+TITLE: Making sure you're not a bot!
+(opened as https://trove.nla.gov.au/search/category/people?keyword=entityId%3A%22anbd.aut-an35415185%22)
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+You are seeing this because the administrator of this website has set up Anubis to protect the server against the scourge of AI companies aggressively scraping websites. This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.
+Anubis is a compromise. Anubis uses a Proof-of-Work scheme in the vein of Hashcash, a proposed proof-of-work scheme for reducing email spam. The idea is that at individual scales the additional load is ignorable, but at mass scraper levels it adds up and makes scraping much more expensive.
+Ultimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== SOURCE: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=jo2012684564&CON_LNG=ENG
+TITLE: AUT - Full View of Record
+AUT - Full View of Record
+Databases of the National Library CR
+Base: AUT
+Logout
+|
+Login
+|
+Databases
+|
+Partial bases
+|
+Preferences
+|
+Feedback
+|
+Help
+Search / Browse
+|
+Results list
+|
+Previous searches
+|
+My e-Shelf
+|
+History
+|
+Add to Basket
+|
+Save / Mail
+AUT - Full View of Record
+Choose format:
+Standard
+--
+MARC
+--
+Name tags
+Record 1 out of 1
+Control no.
+jo2012684564
+Heading
+Pelagius, činný 4. století-5. století
+Biogr./Hist. data
+Irský mnich, zakladatel pelagianismu.
+Source
+Ryšánek, František: Strahovské zlomky štítenské :List Pelagiův Demetriadě v překladu Tomáše Štítného
+Masarykův slovník naučný
+www(COTOJE.CZ), cit. 15. 2. 2012
+More info
+Wikipedie (Pelagius)
+Wikidata
+ISNI
+Permalink
+http://aleph.nkp.cz/F/?func=direct&doc_number=000684564&local_base=AUT
+System no.
+000684564
+More info:
+© 2015 Ex Libris
+The National Library of the Czech Republic makes its databases available as open data under the CC0 license
+
+=== SOURCE: https://libris.kb.se/auth/207837
+TITLE: Pelagius, d. efter 418 | Libris
+(opened as https://libris.kb.se/c9prsksw57kkx3z)
+På den här sidan
+Pelagius
+Britannisk munk och teolog, verksam i Rom, Nordafrika och Palestina ; har gett namn åt pelagianismen; bekämpades av Augustinus
+Nationalitet/verksamhetsland Storbritannien Identifikator VIAF 54204136 ISNI 0000 0001 2101 4346 variant Pélage , d. efter 418
+Fler detaljer
+Relaterat
+svg]:transition-transform hover:[&>svg]:translate-x-1 svelte-1jkp80">Författare/upphov: Pelagius (7+ träffar )
+Antoine Mizauld , 1520-1578
+Visa fler (+3)
+Pelagius , d. efter 418
+Visa fler (+2)
+Pelagius , d. efter 418
+Theodore De Bruyn ( Översättare , Kommentator )
+Paulus Orosius , ca 385-ca 420
+Visa fler (+4)
+Pelagius , d. efter 418
+Gisbert Greshake , 1933- ( Redaktör , Översättare )
+Brinley Roderick Rees
+Pelagius , d. efter 418
+Pelagius , d. efter 418
+Theodore De Bruyn ( Översättare , Kommentator )
+Pelagius I , påve , d.561
+Robert Devreesse ( Redaktör )
+Alvarus. Pelagius
+Andreas Kessler
+svg]:transition-transform hover:[&>svg]:translate-x-1 svelte-1jkp80">Ämne: Pelagius (12 träffar )
+Lars Hydrén , 1694-1789 ( Handledare )
+Niclas Sparrman ( Presentatör av avhandling )
+Sebastian Thier
+Christine Steininger
+Johan Henrik Wilhelm Steinnordh , 1809-1897 ( Handledare )
+Carl Fredrik Åderman , 1823-1915 ( Presentatör av avhandling )
+Christian Eric Fahlcrantz , 1790-1866 ( Handledare )
+Johan Henrik Wilhelm Steinnordh , 1809-1897 ( Presentatör av avhandling )
+Johan Henrik Wilhelm Steinnordh , 1809-1897 ( Handledare )
+Franciscus Augustus Kalén ( Presentatör av avhandling )
+Johan Henrik Wilhelm Steinnordh , 1809-1897 ( Handledare )
+Carolus Fridericus Ryberg ( Presentatör av avhandling )
+Brinley Roderick Rees
+Pelagius , d. efter 418
+Stuart Squires
+Fredy. Meyer
+Detaljer
+namn Pelagius kontrollnummer 207837
+Resursens ID / Permalänk: https://libris.kb.se/c9prsksw57kkx3z#it
+Ladda ner metadata: JSON-LD (öppnas i nytt fönster) · Turtle (öppnas i nytt fönster) · RDF/XML (öppnas i nytt fönster)
+Visa metadata i
+Libris katalogisering (öppnas i nytt fönster)
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/

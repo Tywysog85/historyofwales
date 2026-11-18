@@ -1,0 +1,3 @@
+=== SOURCE: https://www.llandoverycollege.com/history FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.swansearfc.co.uk/history FAILED Remote end closed connection without response

@@ -1,0 +1,25 @@
+{
+ "lp-blaenavon-cy-2 (Blaenavon visiting: Pontypool and Blaenavon steam railway; World Heritage Centre 2008, Eisteddfod Gold Medal for Architecture)": [
+  "https://eisteddfod.wales/archive/eisteddfod-winners/gold-medal-architecture-winners",
+  "http://www.pontypool-and-blaenavon.co.uk/",
+  "https://www.visitblaenavon.co.uk/"
+ ],
+ "lp-senghennydd-cy-2 (Senghennydd in Welsh literature: Rhydwen Williams, Amser i Wylo 1986; Gareth F. Williams, Cwmwl dros y Cwm 2013)": [
+  "https://www.ffolio.cymru/search?q=Amser+i+Wylo",
+  "https://www.ffolio.cymru/search?q=Cwmwl+dros+y+Cwm"
+ ],
+ "lp-llechwedd-wiki-2 / lp-jwgreaves-wiki-2 / lp-llechcaverns-wiki-2 (Llechwedd: opened 1846 by J. W. Greaves and Edwin Shelton; incline 1848; Great Exhibition medal 1851; Porthmadog wharf 1853; peak 1884; Greaves 1807-1880; Slate Caverns 1972, Miners' Tramway, BTA award 1976, Deep Mine 1979)": [
+  "https://web.archive.org/web/2024/http://www.llechicymru.info/IQPEntrepreneurs.english.htm",
+  "http://www.llechwedd.co.uk/",
+  "https://coflein.gov.uk/en/search?term=Llechwedd%20Slate%20Quarry",
+  "https://archive.org/advancedsearch.php?q=title%3A%28north%20wales%20slate%20industry%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json"
+ ],
+ "lp-maenachwyfan-wiki-2 (Maen Achwyfan: Lhuyd in Camden 1695; Thomas Pennant's account; probably in its first place, base sunk)": [
+  "https://archive.org/stream/bim_eighteenth-century_a-tour-in-wales-mdcclxx_pennant-thomas_1778_1/bim_eighteenth-century_a-tour-in-wales-mdcclxx_pennant-thomas_1778_1_djvu.txt",
+  "https://archive.org/advancedsearch.php?q=title%3A%28parishes%20of%20whiteford%29&fl%5B%5D=identifier&fl%5B%5D=title&rows=20&output=json"
+ ],
+ "lp-margam-wiki-2 (Margam: the Royal Commission's words on the Conbelin cross, 'the most impressive of the monuments of this category in the county, if not in all Wales')": [
+  "https://archive.org/stream/inventoryofancie0000roya/inventoryofancie0000roya_djvu.txt",
+  "https://coflein.gov.uk/en/site/94512/"
+ ]
+}

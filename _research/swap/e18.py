@@ -1,0 +1,10 @@
+E=[
+("Owain Gwynedd had at least thirteen children by his two wives and others recognised under Welsh custom.[[cite:pm-madog-wiki]]",
+ "Owain Gwynedd had at least ten sons, by his two wives and by others, and Madog is named among them.[[cite:g04-dwb-owaingwynedd]]"),
+("Roedd gan Owain Gwynedd o leiaf dri ar ddeg o blant o’i ddwy wraig ac eraill a gydnabuwyd dan gyfraith Cymru.[[cite:pm-madog-wiki]]",
+ "Roedd gan Owain Gwynedd o leiaf ddeg o feibion, o’i ddwy wraig ac o eraill, ac enwir Madog yn eu plith.[[cite:g04-dwb-owaingwynedd]]"),
+("John Evans was born at Waunfawr, near Caernarfon, in 1770. In 1795 he set out up the Missouri with Spanish backing, to find the Welsh Indians and a way to the Pacific. He reached the Mandan in 1796 and spent the winter with them, and his map of 1,800 miles of the river was passed on by Jefferson to the Lewis and Clark expedition.[[cite:pv-jevans-wiki]]",
+ "John Evans was born at Waunfawr, near Caernarfon, in 1770, and in 1792 he set out for America to find the Welsh Indians said to live on the upper Missouri. In 1795 he went up the Missouri with a Spanish expedition that sought a way to the Pacific. He reached the Mandan in 1796 and spent the winter with them, and, but for one hunter, he was the first white man to go 1,800 miles up the river, of which he drew an elaborate map.[[cite:pv-jevans-dwb]]"),
+("Ganed John Evans yn y Waunfawr, ger Caernarfon, yn 1770. Yn 1795 aeth i fyny’r Missouri gyda chefnogaeth Sbaen, i ganfod yr Indiaid Cymreig a ffordd i’r Môr Tawel. Cyrhaeddodd y Mandan yn 1796 a threulio’r gaeaf gyda hwy, ac aeth ei fap o 1,800 milltir o’r afon drwy law Jefferson i daith Lewis a Clark.[[cite:pv-jevans-wiki]]",
+ "Ganed John Evans yn y Waunfawr, ger Caernarfon, yn 1770, ac yn 1792 cychwynnodd am America i ganfod yr Indiaid Cymreig y dywedid eu bod yn byw ar y Missouri uchaf. Yn 1795 aeth i fyny’r Missouri gydag ymgyrch Sbaenaidd a geisiai ffordd i’r Môr Tawel. Cyrhaeddodd y Mandan yn 1796 a threulio’r gaeaf gyda hwy, ac ar wahân i un heliwr ef oedd y dyn gwyn cyntaf i fynd 1,800 milltir i fyny’r afon, a thynnodd fap manwl ohoni.[[cite:pv-jevans-dwb]]"),
+]

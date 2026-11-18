@@ -1,0 +1,40 @@
+=== SOURCE: https://web.archive.org/web/20201205164355/https://www.bbc.co.uk/news/uk-wales-49977007 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.bbc.co.uk/news/uk-wales-49977007
+TITLE: Eco warrior Swampy fined for Valero oil refinery protest - BBC News
+Image source, Martin Cavaney/Athena Pictures
+Image caption, Hooper now lives near Llandeilo in a community of environmentalists
+Eco warrior Swampy has been fined for blockading one of Britain's biggest oil refineries in an Extinction Rebellion protest.
+Daniel Marc Hooper, 46, attached himself to a concrete block at the entrance to the giant Valero plant in Pembrokeshire.
+Hooper was fined £40 after admitting wilful obstruction of the highway.
+He told magistrates at Haverfordwest, Pembrokeshire: "I was doing it to prevent a greater crime.
+"The eco crime of profit at the cost of the planet.
+"I am pleading guilty, I can't really afford to keep coming to court."
+Hooper found fame under nickname Swampy when he became the face of the Newbury by-pass protests in 1996 . He lived in a tunnel under the roadworks.
+Image caption, Swampy made a guest appearance on the BBC's satirical news show Have I Got News For You
+He went on to become a minor celebrity and appeared on TV's Have I Got News For You.
+Swampy now lives in the village of Talley, near Llandeilo, Carmarthenshire, known for its community of environmentalists who live in teepees.
+He was one of 10 Extinction Rebellion protestors who blocked three entrances to the oil refinery last month.
+Hooper, who represented himself in court, was also ordered to pay £85 costs and a £32 surcharge.
+More on this story
+Newbury bypass battle remembered
+Published
+9 January 2016
+Arrests as Extinction Rebellion protests begin
+Published
+7 October 2019
+Climate change protesters leave oil refinery
+Published
+19 September 2019
+
+=== SOURCE: https://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11129424&c=SA19+7EJ&d=16&e=62&g=6492423&i=1001x1003x1032x1004&m=0&r=0&s=1429191612562&enc=1 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://web.archive.org/web/20160305081119/http://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11129424&c=SA19+7EJ&d=16&e=62&g=6492423&i=1001x1003x1032x1004&m=0&r=0&s=1429191612562&enc=1 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://scholar.google.com/scholar?q=%22Talley%22 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.google.com/search?as_eq=wikipedia&q=%22Talley%22
+https://www.google.com/search?tbm=nws&q=%22Talley%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Talley%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Talley%22+-wikipedia

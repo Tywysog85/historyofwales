@@ -1,0 +1,103 @@
+=== SOURCE: https://coflein.gov.uk/en/site/32990 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://coflein.gov.uk/en/site/15867/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://hansard.parliament.uk/commons/1987-01-19/debates/107955d9-005a-48de-bb34-2842f46ad19d/SevereWeatherPayments FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archiveshub.jisc.ac.uk/search/archives/d2b9fe61-ea90-3e5c-9542-9924db05008a FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1175%2FWAF-D-15-0131.1 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.16922%2Fwhr.31.4.2 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.bbc.co.uk/news/uk-politics-11564152
+TITLE: Nuclear power: Eight sites identified for future plants - BBC News
+Image caption, The government says nuclear has a definite role to play in the UK's future energy supply
+The government has identified eight sites in England and Wales as suitable for future nuclear power stations while ruling out a further three.
+Energy Secretary Chris Huhne said Dungeness in Kent and both Braystones and Kirksanton in Cumbria were not suitable for environmental reasons.
+While nuclear had a key role to play, he hoped half of all new capacity by 2025 would come from renewables.
+But he ruled out plans for a tidal energy scheme on the Severn estuary.
+Funding a Severn barrage with public money would be "very costly", he said, and as finding private investment would be challenging, other options should be pursued.
+The last Labour government approved eleven locations as suitable for new nuclear plants by 2025 - most on the site of existing plants - but this has been cut to eight as part of a revised draft policy statement , external presented to Parliament on Monday.
+Urgent investment
+The possible locations are: Bradwell-on-Sea, Essex; Hartlepool; Heysham, Lancashire; Hinkley Point, Somerset; Oldbury, Gloucestershire; Sellafield, Cumbria; Sizewell, Suffolk and Wylfa on the Isle of Anglesey.
+The BBC's Environmental Analyst Roger Harrabin said this did not mean the projects - which would be subject to planning permission - would go ahead as Mr Huhne has insisted there would be no public subsidies available for them.
+Nuclear power is a potential flashpoint within the coalition government with many leading Lib Dems sceptical about the merits of a new generation of nuclear plants and the Conservatives more enthusiastic. Roger Harrabin said the definition of what constituted a subsidy was likely to be fought over in the coming months.
+Critics say the UK is at risk of an energy crisis by the middle of the next decade when many of the existing nuclear plants will reach the end of their lives.
+Mr Huhne said the country needed a diverse energy mix with contributions from all sectors but with more emphasis on renewables such as wind power.
+"I'm fed up with the stand-off between advocates of renewables and of nuclear which means we have neither," he said.
+"We urgently need investment in new and diverse energy sources to power the UK. We'll need renewables, new nuclear, fossil fuels with carbon capture and storage and the cables to hook them all up to the National Grid as a large slice of our current generating capacity shuts down."
+Many Lib Dem MPs have traditionally been opposed to further nuclear expansion but Mr Huhne told the BBC the issue was not a "toxic" one among his colleagues.
+A majority of MPs in Parliament - including most Conservatives and Labour members - are in favour of building more nuclear plants and Mr Huhne said the Conservative-Lib Dem coalition agreement had made it "very clear" nuclear would be included in the country's future energy mix.
+"A deal is a deal. I am there to deliver it," he said.
+Democratic engagement
+The list of potential sites is confined to England and Wales as the Scottish government has said it is opposed to future nuclear expansion.
+Environmental campaigners Greenpeace said the economics of nuclear power "simply did not add up".
+Figure caption, Chris Huhne: "The idea that somehow this was toxic from the point of view of my Liberal Democrat colleagues is clearly incorrect"
+"Lib Dem voters backed a party that supported renewable energy, opposed taxpayer handouts to the nuclear industry and supported full democratic engagement in the planning process," said Jim Footner, head of its climate and energy campaign.
+"And local democracy is being kicked out of the door when it comes to nuclear sites. Lib Dem supporters must be furious that local communities will have little say about nuclear power stations in their area, other than choosing the colour of the gates.
+"The Liberal Democrats need to stay true to their supporters by dropping the costly distraction of nuclear power and start investing in the clean, renewable and efficient technologies that will tackle climate change and provide tens of thousands of new British jobs."
+More on this story
+Q&A: Nuclear power expansion
+Published
+19 October 2010
+Is this the end for UK tidal power?
+Published
+18 October 2010
+UK government axes barrage plan
+Published
+18 October 2010
+Nuclear power is on track - Huhne
+Published
+9 August 2010
+New Wylfa on nuclear plant list
+Published
+18 October 2010
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.anglesey.gov.wales/en/newsroom/news/acquisition-of-former-anglesey-aluminium-site-welcomed
+https://www.anglesey.gov.wales/en/Residents/Planning-building-control-and-conservation/Built-and-natural-environment/Conservation-areas/Conservation-Area-Character-Appraisal.aspx
+https://centaur.reading.ac.uk/61279/1/waf-d-15-0131%252E1.pdf
+https://lux.collections.yale.edu/view/place/7d4656df-34a4-4d18-9a1f-de9fbb7f12bf
+https://www.bbc.co.uk/webarchive/https:%2F%2Fwww.bbc.co.uk%2Fblogs%2Fwales%2Fentries%2F63d5dd11-61a2-3833-9e74-e617bf7e98bf
+https://www.theguardian.com/business/2021/feb/20/ports-feel-the-chill-as-trade-re-routes-around-brexit-britain
+https://www.dailypost.co.uk/news/local-news/holyhead-factory-closure-could-put-2808756
+https://www.holyheadtowncouncil.com/index.php?option=com_content&view=article&id=148
+https://www.holyheadtowncouncil.com/
+https://www.neimagazine.com/story.asp?sc=2057790
+https://www.holyhead.com/captainskinner/index.html
+https://www.holyheadmaritimemuseum.co.uk/index.php/exhibits/captain-skinner
+https://rnli.org/findmynearest/station/Pages/Holyhead-Lifeboat-Station.aspx
+https://fusiontables.googleusercontent.com/embedviz?q=select+col0%3E%3E1+from+1p2cQJzK-0MzvUO6sXtNjytPwLxF0lHRtceRfM3sO&viz=MAP&h=false&lat=52.73782428593626&lng=-2.9679409294125207&t=1&z=8&l=col0%3E%3E1&y=2&tmplt=2&hml=KML
+https://web.archive.org/web/20120305192914/http://www.neimagazine.com/story.asp?sc=2057790
+https://www.holyheadtowncouncil.com/councillors
+https://www.cyclingnorthwales.co.uk/pages/thom_tel_rd.htm
+https://web.archive.org/web/20160312022854/http://holyheadtowncouncil.com/index.php?id=148&option=com_content&view=article
+https://web.archive.org/web/20140620091445/http://www.holyhead.com/
+https://catalog.archives.gov/id/10045568
+https://web.archive.org/web/20140413131902/http://archiveswales.org.uk/anw/get_collection.php?coll_id=2957&inst_id=37
+https://archiveswales.org.uk/anw/get_collection.php?coll_id=2957&inst_id=37
+https://www.gettyimages.co.uk/detail/news-photo/aerial-photograph-of-holy-island-holyhead-and-the-stanley-news-photo/962697770
+https://www.pegasusarchive.org/ancientbritain/holyhead_mountain_hut_group.htm
+https://www.trinityhouse.co.uk/lighthouses-and-lightvessels/south-stack-lighthouse
+https://www.pppforum.com/case-studies/a55-llandegai-holyhead-trunk-road
+https://structurae.net/en/structures/the-celtic-gateway-bridge
+https://www.itv.com/news/wales/2014-12-19/are-comprehensive-schools-still-working-for-our-pupils
+https://ldwa.org.uk/ldp/members/show_path.php?path_name=Isle+of+Anglesey+Coastal+Path
+https://www.avantiwestcoast.co.uk/travel-information/plan-your-journey/timetables
+https://tfw.wales/service-status/timetables
+https://bustimes.org/localities/holyhead
+https://web.archive.org/web/20150924031048/http://www.holyhead.com/captainskinner/index.html
+https://www.citypopulation.de/en/uk/wales/admin
+https://id.oclc.org/worldcat/entity/E39PBJmdybQV7BqCWMy99ghT73
+https://www.metoffice.gov.uk/research/climate/maps-and-data/uk-climate-averages/gckyby0r2
+https://visionofbritain.org.uk/unit/10149241/boundary
+https://www.thegazette.co.uk/London/issue/22341/page/4883
+https://www.thegazette.co.uk/London/issue/45415/page/7162
+https://hdl.handle.net/10107/4514500
+https://hdl.handle.net/10107%2F4514500
+https://www.ingentaconnect.com/content/uwp/whis/2023/00000031/00000004/art00003;jsessionid=2f2nxmg2xnj86.x-ic-live-01
+https://www.nli.org.il/en/authorities/987007562433005171
+https://streetmap.co.uk/grid/224000_382000_140
+https://www.citypopulation.de/en/uk/wales/isle_of_anglesey/W45000016__holyhead/
+https://scixplorer.org/abs/2016WtFor..31..853A

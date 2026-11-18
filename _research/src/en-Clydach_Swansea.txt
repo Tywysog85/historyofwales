@@ -1,0 +1,128 @@
+=== SOURCE: https://www.swansea.gov.uk/westglamorganarchives FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.southwales-eveningpost.co.uk/Bring-baths/story-21191011-detail/story.html FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.southwales-eveningpost.co.uk'. (_ssl.c:1081)>
+
+=== SOURCE: https://www.capelynant.org/
+TITLE: capelynant.org
+capelynant.org
+CROESO I WEFAN CAPEL Y NANT
+OEDFAON TACHWEDD
+GWEDDI TACHWEDD
+Sioe Cranogwen
+Morwres.Ysgolfeistres. Bardd. Darlithydd. Pregethwr.
+Mewn oes pan oedd disgwyl i ferched eistedd adref yn gwnio’n dawel fe gymerodd y ferch arbennig hon lwybr gwbl gwahanol i’w chyfoedion. Yn 26 roedd wedi cael ei chadeirio yn fardd er syndod mawr i bob dyn a gystadlodd a hynny am sgrifennu cerdd am briodas er na phriododd hi ei hun. Daeth Sarah Jane Rees yn enwog nid yn unig yng Nghymru ond ym mhrif ddinasoedd Lloegr ac America ond eto ar ôl yr holl
+deithio dod nôl i’w milttir sgwar fyddai hi bob tro i Langrannog. Pam tybed? Bydd Cwmni Mewn Cymeriad yn cyflwyno CRANOGWEN ar nos Lun Hydref 10 yn Neuadd/Capel y Nant am 7 o’r gloch. Trefnir dan nawdd Cynllun Noson Allan, Cyngor y Celfyddydau. Tocynnau gan Annette (£7.50/£6)
+SIOE FFASIWN O LAW I LAW
+Sioe Ffasiwn O Law i law
+Wedi
+dwy
+flynedd o orfod cyfyngu ar weithgareddau cymdeithasol oherwydd COVID-19, roedd yn braf iawn gallu mentro cynnal digwyddiad cymdeithasol i godi arian yn ystod wythnos Cymorth Cristnogol eleni. Efallai ein bod ni
+’
+n fwy ymwybodol nag erioed yn 2022 o
+’
+r angen mawr sydd am waith Cymorth Cristnogol mewn cynifer o rannau o
+’
+r byd, ac mae cyfiawnder hinsawdd a gwrthweithio
+’
+r difrod mae arferion gwastraffus gwledydd cyfoethog fel Prydain yn ei achosi yn elfen allweddol o
+’
+u gwaith ymgyrchu. Y syniad gafwyd, felly, oedd rhoi cynnig ar rywbeth newydd a chynnal sioe
+‘
+ffasiwn gwyrdd
+’
+yn Neuadd y Nant. Mae siop elusen T
+ŷ
+Croeso yn y pentref, O Law i Law, yn mynd o nerth i nerth, felly dewiswyd detholiad o ddillad o
+’
+r fan honno, a bodlonodd rhyw ddwsin o wirfoddolwyr i fodelu. Roedd yr amrywiaeth lliwgar o ddillad yn edrych yn ddeniadol dros ben, a bu Bill yn gweithredu fel
+‘
+DJ
+’
+, gan drefnu bod cerddoriaeth hwyliog yn gyfeiliant i bawb gamu i
+’
+r canol a dangos eu gwisgoedd. Diolch o galon i bawb fu
+’
+n helpu ar y noson
+– roedd yn wych cael cyfle i ddod at ein gilydd yn gymdeithasol eto, ac fe godwyd swm teilwng iawn o ryw £500 i Gymorth Cristnogol.
+Diolch i Fiona am y trefniadau ac, wrth gwrs, i'r modelau gosgeiddig!
+BLWYDDYN NEWYDD 2022 - A FIONA'N ARWEINYDD NEWYDD
+Llongyfarchiadau
+i'r Dr Fiona Gannon ar ddod yn Arweinydd newydd Capel y Nant
+ar droad y flwyddyn.
+Dymunwn yn dda i Fiona - a'r Tim o aelodau fydd yn
+cyd-weithio a hi.
+Diolchwn yn wresog i'r Prifardd Robat Powell am ei
+wasanaeth yn y swydd am yr 8 mlynedd blaenorol. Bydd Robat yn parhau fel Ysgrifennydd yr eglwys.
+Fiona yw 3ydd Arweinydd
+Capel y Nant, gyda'r Parch Dewi M Hughes wedi arwain wrth i'r eglwys
+gael ei sefydlu yn 2008. LLUNIAU: Fiona a Chapel y Nant.
+CAPEL Y NANT YN GOFYN AM GYTUNDEB CRYF I FFRWYNO CYNHESU BYD-EANG
+Dosbarthwyd y Datganiad isod ar ran aelodau Capel y Nant gan
+ein Pwyllgor Gwaith. Mae'n galw ar wleidyddion i sicrhau llwyddiant Cynhadledd
+tyngedfennol o bwysig Newid Hinsawdd COP26 sydd i'w chynnal yn fuan yn Glasgow.
+Danfonwyd at y Prif Weinidog Boris Johnson a Llywydd y Gynhadledd, Alok Sharma
+AS yn benodol ac at a nifer o aelodau Senedd San Steffan a Senedd Cymru:
+'Gan nodi rhybudd gwyddonwyr y
+Cenhedloedd Unedig (6ed Adroddiad yr IPCC, 9 Awst, 2021) bod Newid Hinsawdd yn
+peryglu dyfodol dynoliaeth, mae Pwyllgor Gwaith eglwys Capel y Nant, Clydach,
+Abertawe SA6 5HB yn galw ar Lywodraeth y Deyrnas Gyfunol i geisio ymhob ffordd
+i sicrhau cytundeb cryf yng Nghynhadledd
+Hinsawdd COP26 yn Glasgow.
+'Gyda’r nôd o ffrwyno Cynhesu Byd-eang
+trwy dorri allyriadau carbon, credwn ei bod yn hanfodol bod Llywodraeth y
+Deyrnas Gyfunol - fel Llywydd y Gynhadledd -
+yn arwain cyn dechrau’r trafodaethau gan wrthod y ceisiadau cyfredol i
+agor maes olew newydd ym Môr y Gogledd a phwll glo newydd yng ngogledd Lloegr.'
+DYSGU FFYRDD NEWYDD - A NODI HANES COVID-19
+Gyda ffyrdd newydd o addoli a gweithio yn datblygu wrth i ni ymateb i gyfyngiadau Covid-19, gan gynnwys dysgu sut i ddefnyddio Zoom, rydym wedi creu tudalen newydd ar y Wefan hon i nodi hanes ein hymdrechion, sef 'Ymateb i Covid-19'. Gweler ein rhestr dudalennau.
+Cadwn y tudalen blaen hwn i newyddion am ein gweithgarwch cyfredol ynghyd a Datganiadau'r eglwys yn ymateb i broblemau'r byd.
+DATGANIAD YN GALW AM BEIDIO A GOSTWNG EIN CYMORTH RHYNGWLADOL
+AT: Y Gwir Anrhydeddus
+Rishi Sunak AS,
+Canghellor y
+Trysorlys, Ty'r Cyffredin,
+San Steffan,
+Llundain SW1A 0AA Rhagfyr 4, 2020
+Annwyl Ganghellor
+Sunak,
+MEDDYLIWCH
+ETO AM DORIADAU CYMORTH OS GWELWCH YN DDA
+Yr ydym ni, aelodau o
+Bwyllgor Gwaith eglwys Gymraeg Annibynnol Capel y Nant yng Nghlydach,
+Abertawe SA6 5HB yn dymuno mynegi ein siom ddirfawr gyda’ch cyhoeddiad bod
+Llywodraeth San Steffan yn bwriadu torri’r ganran o GDP y Deyrnas Gyfunol a
+roddir at gymorth rhyngwladol o 0.7% i 0.5%.
+Pwyswn arnoch i feddwl
+eto fel Canghellor ynglŷn â’r bwriad hwn.
+*** Am y Datganiad llawn, ewch at 'Ffydd ac Ymgyrchu'
+DATGANIAD CAPEL Y NANT YN CONDEMNIO LLADD GEORGE FLOYD
+Rydyn ni, aelodau eglwys
+Annibynnol Capel y Nant, Clydach, yn gwaredu at lofruddiaeth George Floyd gan
+swyddogion heddl
+
+=== SOURCE: https://web.archive.org/web/20130928202540/http://www.swansea.gov.uk/index.cfm?articleid=56081 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.swansea.gov.uk/index.cfm?articleid%3D56081 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20110614140924/http://www.wales.nhs.uk/sites3/Documents/267/PROJECT%20BRIEF_Clydach_Health_Centre_Premises_Dev.pdf FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20051228020629/http://www.wales.nhs.uk/sites3/documents/245/EPAppendix.pdf FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20060523090912/http://www.clydachtrust.org.uk/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.24housing.co.uk/news/gwalia-and-alabare-working-together-to-support-ex-servicemen-and-women/ FAILED HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Moved Permanently
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.wales.nhs.uk/sites3/documents/245/EPAppendix.pdf
+https://www.nomisweb.co.uk/reports/localarea?compare=W04000565
+https://www.alabare.co.uk/news/clydach-war-memorial-hospital-given-fitting-new-lease-of-life/
+https://www.google.com/search?as_eq=wikipedia&q=%22Clydach,+Swansea%22
+https://www.google.com/search?tbm=nws&q=%22Clydach,+Swansea%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Clydach,+Swansea%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Clydach,+Swansea%22+-wikipedia
+https://scholar.google.com/scholar?q=%22Clydach,+Swansea%22
+https://www.visionofbritain.org.uk/unit/10301452/cube/TOT_POP
+https://clydachfc.cymru/y-clwb
+https://streetmap.co.uk/grid/268900_201300_120

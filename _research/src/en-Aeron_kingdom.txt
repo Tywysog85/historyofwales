@@ -1,0 +1,335 @@
+=== SOURCE: https://archive.org/stream/ycymmrodor28cymmuoft
+TITLE: Y Cymmrodor : Cymmrodorion Society, London : Free Download, Borrow, and Streaming : Internet Archive
+(opened as https://archive.org/details/ycymmrodor28cymmuoft?view=theater)
+Y Cymmrodor
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Y Cymmrodor
+by
+Cymmrodorion Society, London ; Cymmrodorion Society, London. Transactions
+Publication date
+1877-
+Topics
+Wales -- History Collections , Welsh literature (Collections) , genealogy
+Publisher
+London, Honourable Society of Cymmrodorion
+Collection
+robarts ; toronto ; university_of_toronto
+Contributor
+Robarts - University of Toronto
+Language
+Welsh
+Volume
+28
+Item Size
+352.4M
+26
+Addeddate
+2008-03-31 18:13:13
+Associated-names
+Cymmrodorion Society, London; Cymmrodorion Society, London. Transactions
+Bookplateleaf
+0004
+Call number
+ABD-2541
+Camera
+Canon 5D
+Copyright-evidence
+Evidence reported by lexw@archive.org for item ycymmrodor28cymmuoft on March 31, 2008: no visible notice of copyright; stated date is 1918.
+Copyright-evidence-date
+20080331181257
+Copyright-evidence-operator
+lexw@archive.org
+Copyright-region
+US
+Foldoutcount
+0
+Identifier
+ycymmrodor28cymmuoft
+Identifier-ark
+ark:/13960/t2b859c0r
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Page_number_confidence
+99
+Page_number_module_version
+1.0.3
+Pages
+310
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+400
+Scandate
+20080331221734
+Scanner
+scribe14.toronto.archive.org
+Scanningcenter
+uoft
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews (1)
+4,899
+Views
+1
+Favorite
+1
+Review
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 26 Files
+download 12 Original
+SHOW ALL
+IN COLLECTIONS
+University of Toronto - Robarts Library
+University of Toronto
+Uploaded by
+lexw@archive.org
+on March 31, 2008
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://doi.org/10.3366%2Fsaj.2004.26.1-2.4 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://penelope.uchicago.edu/Thayer/E/Gazetteer/Periods/Roman/_Texts/Ptolemy/2/2*.html
+TITLE: LacusCurtius • Ptolemy's Geography — Book II, Chapter 2
+-->
+LacusCurtius • Ptolemy's Geography — Book II, Chapter 2
+Short URL for this page:
+bit.ly/2PtolGeo2
+mail:
+Bill Thayer
+Help
+Up
+Home
+previous:
+previous
+chapter
+This webpage reproduces a section of
+The Geography
+of
+Claudius Ptolemy
+published in English translation by
+Dover Publications,
+1991
+The text is in the public domain.
+This text has been carefully proofread
+and I believe it to be free of errors.
+If you find a mistake though,
+please let me know!
+next:
+next
+Chapter
+Book II, Chapter 2
+Location of Albion island of Britannia
+(from the First Map of Europe)
+Thayer's Note: Stevenson's "translation" of Ptolemy, to which this page belongs, is abysmally bad. It should not be used for any serious purpose. For details and correctives, see
+my Ptolemy homepage .
+My notes on the map:
+No information has been added to Ptolemy's text as I have it, so there is almost no topographic data; the courses of the rivers also remain unmapped.
+The interesting item is of course one of Ptolemy's biggest mistakes: Scotland is rotated clockwise by about 90°. The error occurs at a very specific place, which I've marked by a red line on the map, extending from the Solway Firth to Newcastle. No coincidence at all that this is almost exactly the line of Hadrian's Wall: all of a sudden the Roman geographer loses all his land data and has to rely on pilot's accounts, with choppy seas and strong currents accounting for the bad data. Ptolemy may well have had only a single report for the navigation of the top of Scotland; what else could he do? (For an alternative and vaguer explanation — I'm not in the least convinced by my own — see John Ward's The Roman Era in Britain,
+p14
+Thomas G. Ikins' Roman Map of Britain
+-->. There are, out there, many other diagnoses of this error by Ptolemy and of his other errors, limited only by human ingenuity expressed in shelves full of books and a passel of webpages. None of them is to be trusted, probably.)
+This map, when examined together with Ptolemy's maps of Belgica and Cimbria (now the Low Countries and Denmark), reveals something important about the sources of error in the Geography. In
+Book II, Chapter 8
+we see the Dutch coast correctly placed; navigation thence along the coast ought to have showed Denmark to be, in terms of absolute coördinates within his own system, where Ptolemy puts northern Scotland, and the positions on the map of Britain would have been provided with cross-checks.
+What happened instead is that in
+Book II, Chapter 10
+we do indeed see Denmark: similarly tilted by a same large clockwise angle. I haven't yet figured them exactly, but Ptolemy's distances from Scotland to Denmark appear to be roughly the same as ours. He did his cross-checks all right, but both Scotland and Denmark were beyond the pale of Roman dominion. He is relying on sea data.
+To me this suggests that Ptolemy kept two sets of data, obtained by land and by sea; that he cross-checked each internally; that he favored the land data because he knew they were more accurate; and that for the sea data he knew they weren't good, but at least he made them consistent. But once again, don't believe anything you read about Ptolemy, not even my own stuff — it's all theories and smoke.
+A description of the northern coast, above which is the Duecaledonius ocean.
+Novantarum peninsula, and promontory of the same name
+21*00
+61°40
+Rerigonius bay
+20*30
+60°50
+Vindogara bay
+21*20
+60°30
+Clota estuary
+22*15
+59°20
+Lemannonius bay
+24*00
+60°00
+Epidium promontory
+23*00
+60°40
+mouth of the Longus river
+24*30
+60°40
+mouth of the Itis river
+27*00
+60°40
+Volas bay
+29*00
+60°30
+mouth of the Navarus river
+30*00
+60°30
+Tarvedum or Orcas promontory
+31*20
+60°15
+Description of the
+west
+a
+side which borders on the Hibernian ocean and the Vergionius ocean.
+From the Novantian promontory
+21*00
+61°40
+mouth of the Abravannus river
+19*20
+61°00
+Iena estuary
+19*00
+60°30
+mouth of the Devas river
+18*00
+60°00
+mouth of the Novius river
+18*20
+59°30
+Ituna estuary
+18*30
+58°45
+Moricambe estuary
+17*30
+58°20
+Setantiorum harbor
+b
+17*20
+57°45
+Belisama estuary
+17*30
+57°20
+Seteia estuary
+17*00
+57°00
+Caeanganorum promontory
+15*00
+57°00
+c
+mouth of the Toesobis river
+15*40
+56°20
+mouth of the Stuccia river
+15*20
+55°30
+mouth of the Tuerobis river
+15*00
+55°00
+Octapitarum promontory
+14*20
+54°30
+mouth of the Tobius river
+15*30
+54°30
+mouth of the Ratostabius river
+16*30
+54°30
+Sabrina estuary
+17*20
+54°30
+Uxella estuary
+16*00
+53°30
+Herculis promontory
+14*00
+52°45
+Antivestaeum or Bolerium promontory
+11*30
+52°30
+Damnonium or Ocrium promontory
+12*00
+51°30
+Description of the south side below which is the Britannic ocean. After the Ocrium promontory is
+the mouth of the Cenio river
+14*00
+d
+51°45
+mouth of the Tamarus river
+15*40
+52°10
+mouth of the Iscas river
+17*40
+52°20
+mouth of the Alaunus river
+17*40
+52°40
+Magnus Portus
+19*00
+53°00
+mouth of the Trisantonis river
+20*20
+53°00
+New harbor
+21*00
+53°30
+Cantium promontory
+22*00
+54°00
+A description of the eastern and the southern side next to which is
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://eprints.gla.ac.uk/6336/1/6336.pdf

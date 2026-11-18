@@ -1,0 +1,63 @@
+=== SOURCE: https://www.cpat.org.uk/educate/guides/brecgaer/brecgaer.htm FAILED HTTP Error 410: Gone
+
+=== SOURCE: https://www.peoplescollectionwales.co.uk/Item/11078-the-maiden-stone-from-brecon-gaer-roman-fort FAILED <urlopen error [Errno -3] Temporary failure in name resolution>
+
+=== SOURCE: https://www.roman-britain.co.uk/places/brecon-roman-fort/
+TITLE: Brecon (Cicucium or Y Gaer) Roman Fort - Roman Britain
+Brecon (Cicucium or Y Gaer) Roman Fort
+Flavian Auxiliary Fort (AD 69–96) , Industry and Practice Work
+Brecon Gaer is a large Roman auxiliary fort located around 4.5km to the west of Brecon, called Cicucium or Cicvcivm ( Y Gaer ). The fort lies on a spit of land overlooking the confluence of the Afon Ysgir with the Afon Usk, which flowed past the fort on the east. The Roman roads from Clifford Roman Fort in the north-east and Pen-y-gaer , Margham in the south-east, met about 155 yards ( c. 142 m) outside the fort’s northern gateway and forded the Afon Ysgir about 150 yards ( c. 137 m) outside the western gateway; the hollow way between the road junction and the river crossing may still be traced. Beyond the Ysgir the road again forked, heading towards the auxiliary forts at Y Pigwn in the north-west and Coelbren Roman Fort in the south-west. The fort measures 204m by 154m enclosing an area of 3.14ha, making it amongst the largest forts in Wales.
+In 2013, a fort of 1st-century date was identified at Cefn Brynich on the opposite side of Brecon, about 7km to the east-south-east, and it is assumed that this was a predecessor to Brecon Gaer.
+Flavian Fort at Brecon
+The earliest fort was built about AD 75 with defensive banks of clay 18 feet ( c. 5.5 m) wide which rested upon a cobbled surface, the remains of which are around 5 feet ( c. 1.5 m) high, fronted by two ditches, the inner ditch, separated from the rampart by a 5 foot ( c. 1.5 m) berm, was between 15 and 16 feet wide and 6 feet deep ( c. 4.6-4.9 x 1.8 m), a gap of between 13 to 26 feet ( c. 4 – 8 m) separated the outer ditch, which was about 13 feet wide by 5 feet deep ( c. 4 x 1.5 m). A wooden palisade would have protected the defenders. The fort measured about 615 by 460 feet ( c. 187 x 140 m) inside the ramparts, giving an occupation area of about 6½ acres ( c. 2.6 ha). The four gateways were built of timber, as were all the internal structures, traces of the principia, praetorium , granary and barracks of which have been found. The fort faced west-north-west.
+In the early years of the second century, the original rampart was raised in and faced with a stone wall, the west and south gateways and the principal buildings were rebuilt in stone, and corner turrets of stone were added to the defences. … The work of the builders, however, was never finished. The space left in the plan for the usual second granary remained unoccupied… again, neither in the praetentura nor in the retentura were the barrack-blocks ever replaced in stone.” (Wheeler)
+The earliest timber fort (probably Neronian?) was burned to the ground and later replaced by another timber fort during the Flavian period. Trajanic and Hadrianic samian ware shows occupation throughout this later period.
+Hadrianic/Antonine Refurbishment
+The wooden fort was replaced with stone during late-Hadrianic/early-Antonine times proves the continued importance the Roman military placed on this location.
+The rampart, raised to a height of 3m, was faced in stone, there were four corner towers, and it can be assumed that the four gates were all stone-built, though only three are now accessible, the north gate lying beneath a modern farm range. The special treatment afforded the west gate with its projecting twin guard towers, a feature absent on the south and east, should be noted, although all had double carriageways. Probably though not certainly, the principia and the praetorium were rebuilt in stone at this time.
+The Severan campaigns saw the rebuilding of the interior of the fort with a new well being sunk next to the granaries and a bath-house built within the defences, which indicates a reduction in the garrison. Further interior alterations and repairs to the rampart wall were carried out around 367AD, and the latest coin from the site is of Gratian ( Imp. 367-383).
+What did the stone fort at Brecon look like?
+Brecon Gaer was, like most Roman forts, rectangular in shape with an entrance in the middle of each side. A substantial part of the rampart wall survives on the north side up to a height of about 3 metres. The insertion of heavier, more crudely shaped stone shows where it was repaired in the 4th century. Beyond the wall the fort was protected by a ditch up to 9 metres wide and nearly one metre deep.
+The footings of the gates and guard-lodges survive complete with the pivot-holes in the sills in which the wooden gate revolved. At each corner was a turret built against the rear of the wall.
+Inside the fort remains of the principal buildings have been excavated including the principia and praetorium. The latter was the living quarters of the commanding officer while the principia was the headquarters of the legion where the eagle standards were stored alongside the legionary shrine. This building contained a small cellar where the valuables of the legion would have been kept. The central courtyard contained a hearth and a well. Another important building was the stone granary which lay to the north of
+
+=== SOURCE: https://streetmap.co.uk/grid/300330_229660_115
+TITLE: Streetmap.co.uk - Map of 300330,229660
+(opened as https://streetmap.co.uk/map?x=300330&y=229660&z=115&sv=300330,229660&st=4&mapp=map&searchp=ids)
+Streetmap.co.uk - Map of 300330,229660
+Skip to navigation
+-->
+-->
+Map key | Location is at 300330,229660 | Click here to convert coordinates. | Click here to toggle map adverts
+-->
+-->
+-->
+-->
+-->
+-->
+-->
+500m
+-->
+Search Tips | Route Finder -->
+-->
+-->
+Add a location
+|
+Advertise
+|
+Contact Us
+Book a Hotel
+|
+Disclaimer
+|
+Advertise on Streetmap
+|
+How to link to us
+|
+Consent Preferences
+Search location 300330,229660 is at 51.956463401247376,-3.451842319070091
+© All Technology Copyright Streetmap EU Ltd 2026 | This data may not be reproduced in any form without permission.
+This site includes mapping data licenced from Open Street Map , Collins Bartholomew & © Crown copyright and database rights 2026 Ordnance Survey (100049162) .
+-->
+.
+-->

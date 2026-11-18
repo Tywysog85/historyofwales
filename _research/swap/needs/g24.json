@@ -1,0 +1,265 @@
+{
+ "g24-lewis-llandrillo": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47847"
+ ],
+ "g24-lewis-dolwyddelan-dwygyfylchi": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47822"
+ ],
+ "g24-lewis-llanfairfechan": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47859"
+ ],
+ "g24-lewis-eglwysrhos": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47823"
+ ],
+ "g24-lewis-denbigh": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47820"
+ ],
+ "g24-lewis-ruthin-rhyl-ruabon": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47882"
+ ],
+ "g24-lewis-stasaph": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47883"
+ ],
+ "g24-lewis-rhuddlan": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47881"
+ ],
+ "g24-lewis-llangollen": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47851"
+ ],
+ "g24-lewis-flint": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47826"
+ ],
+ "g24-lewis-holywell": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47835"
+ ],
+ "g24-lewis-mold": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47869"
+ ],
+ "g24-lewis-wrexham": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47890"
+ ],
+ "g24-lewis-prestatyn": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47879"
+ ],
+ "g24-lewis-caerwys": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47806"
+ ],
+ "g24-lewis-hope-holt": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47834"
+ ],
+ "g24-lewis-brymbo-buckley": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47804"
+ ],
+ "g24-lewis-northop": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47873"
+ ],
+ "g24-lewis-overton": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47874"
+ ],
+ "g24-lewis-meliden-minera": [
+  "https://www.british-history.ac.uk/report.aspx?compid=47868"
+ ],
+ "g24-cpat-denbigh-ruthin": [
+  "https://heneb.org.uk/archive/cpat/ycom/denbigh/denbigh.pdf",
+  "https://heneb.org.uk/archive/cpat/ycom/denbigh/ruthin.pdf"
+ ],
+ "g24-cpat-corwen-llangollen": [
+  "https://heneb.org.uk/archive/cpat/ycom/denbigh/corwen.pdf",
+  "https://heneb.org.uk/archive/cpat/ycom/denbigh/llangollen.pdf"
+ ],
+ "g24-cpat-stasaph-rhuddlan": [
+  "https://heneb.org.uk/archive/cpat/ycom/denbigh/stasaph.pdf",
+  "https://heneb.org.uk/archive/cpat/ycom/denbigh/rhuddlan.pdf",
+  "https://heneb.org.uk/archive/cpat/ycom/denbigh/prestatyn.pdf"
+ ],
+ "g24-cpat-denbighshire-report": [
+  "https://coflein.gov.uk/media/287/517/652224.pdf"
+ ],
+ "g24-cpat-flints-index": [
+  "https://cpat.org.uk/ycom/flints/flints.htm",
+  "https://cpat.org.uk/ycom/conwy/conwy.htm"
+ ],
+ "g24-cpat-holywell-mold": [
+  "https://heneb.org.uk/archive/cpat/ycom/flints/holywell.pdf",
+  "https://heneb.org.uk/archive/cpat/ycom/flints/mold.pdf"
+ ],
+ "g24-cpat-caerwys-hope-hawarden": [
+  "https://heneb.org.uk/archive/cpat/ycom/flints/caerwys.pdf",
+  "https://heneb.org.uk/archive/cpat/ycom/flints/hope.pdf",
+  "https://heneb.org.uk/archive/cpat/ycom/flints/hawarden.pdf"
+ ],
+ "g24-cpat-wrexham-gresford": [
+  "https://heneb.org.uk/archive/cpat/ycom/wrexham/wrexham.pdf",
+  "https://heneb.org.uk/archive/cpat/ycom/wrexham/gresford.pdf"
+ ],
+ "g24-cpat-holt-ruabon-overton": [
+  "https://heneb.org.uk/archive/cpat/ycom/wrexham/holt.pdf",
+  "https://heneb.org.uk/archive/cpat/ycom/wrexham/ruabon.pdf",
+  "https://heneb.org.uk/archive/cpat/ycom/wrexham/overton.pdf",
+  "https://heneb.org.uk/archive/cpat/ycom/wrexham/chirk.pdf"
+ ],
+ "g24-cpat-llandrillo": [
+  "https://heneb.org.uk/archive/cpat/ycom/conwy/llandrilloynrhos.pdf"
+ ],
+ "g24-eisteddfod-places": [
+  "https://eisteddfod.wales/node/1428"
+ ],
+ "g24-colwyn": [
+  "https://coflein.gov.uk/en/site/27463",
+  "https://historypoints.org/index.php?page=site-of-colwyn-bay-hotel",
+  "https://colwynbayheritage.org.uk/town-centre-heritage-walk/"
+ ],
+ "g24-dolwyddelan-church": [
+  "https://historypoints.org/index.php?page=st-gwyddelan-s-church-dolwyddelan",
+  "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=3157",
+  "https://www.dolwyddelan.org/st-gwyddelans-church/"
+ ],
+ "g24-penmaenmawr-sites": [
+  "https://coflein.gov.uk/en/site/300889",
+  "https://coflein.gov.uk/en/site/56668",
+  "https://coflein.gov.uk/en/site/85490",
+  "https://coflein.gov.uk/en/site/400550"
+ ],
+ "g24-penmaenmawr-quarry": [
+  "https://archiveshub.ac.uk/search/archives/3351c2ca-70e8-387c-9ff2-44a554c4076e",
+  "https://peoplescollection.wales/sites/default/files/pen.y.penmaen.pdf"
+ ],
+ "g24-llanfairfechan": [
+  "https://romaninscriptionsofbritain.org/inscriptions/2265",
+  "https://www.britishmuseum.org/collection/object/H_1883-0725-1",
+  "https://biography.wales/article/s2-NORT-LUC-1871",
+  "https://coflein.gov.uk/en/site/17037",
+  "https://coflein.gov.uk/en/site/469"
+ ],
+ "g24-llanfairfechan-appraisal": [
+  "https://www.eryri-npa.gov.uk/__data/assets/pdf_file/0020/341822/Llanfairfechan.pdf"
+ ],
+ "g24-deganwy": [
+  "https://maryjones.us/ctexts/taliesin.html",
+  "https://museum.wales/collections/online/object/357723a2-0fc8-3041-b5ca-ce65e2144b2a"
+ ],
+ "g24-chirk": [
+  "https://biography.wales/article/s2-SCOT-EVE-1880",
+  "https://maryjones.us/jce/chirk.html"
+ ],
+ "g24-hawarden-library": [
+  "https://www.gladstoneslibrary.org/about/the-history-of-the-library",
+  "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15025"
+ ],
+ "g24-llangollen-eisteddfod": [
+  "https://international-eisteddfod.co.uk/?p=10",
+  "https://visitwales.com/product/2173111"
+ ],
+ "g24-holywell-shrine": [
+  "https://dioceseofshrewsbury.org/news/holywell-elevated-to-status-of-national-shrine",
+  "https://cathnews.com/2023/11/20/uk-bishops-elevate-st-winefrides-well-to-national-shrine-status/"
+ ],
+ "g24-ruthin-houses": [
+  "https://coflein.gov.uk/en/site/27555",
+  "https://peoplescollection.wales/story/1922801"
+ ],
+ "g24-rhyl": [
+  "https://coflein.gov.uk/en/site/34232",
+  "https://coflein.gov.uk/en/site/416370",
+  "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14322",
+  "https://coflein.gov.uk/en/site/419001",
+  "https://rhyltowncouncil.org.uk/heritage.html"
+ ],
+ "g24-prestatyn": [
+  "https://coflein.gov.uk/en/site/306722",
+  "https://coflein.gov.uk/en/site/92922",
+  "https://prestatyntc.gov.wales/visit/heritage/the-roman-bath-house/",
+  "https://prestatyntc.gov.wales/visit/heritage/"
+ ],
+ "g24-corwen-statue": [
+  "https://historypoints.org/index.php?page=owain-glyndwr-statue-corwen"
+ ],
+ "g24-mold": [
+  "https://www.britishmuseum.org/collection/object/H_1836-0902-1",
+  "https://coflein.gov.uk/en/site/410276/",
+  "https://www.peoplescollection.wales/discover/query/mold%20eisteddfod%201873"
+ ],
+ "g24-wrexham-racecourse": [
+  "https://www.guinnessworldrecords.com/world-records/oldest-international-football-ground",
+  "https://coflein.gov.uk/en/site/414091/",
+  "https://welsh-sports-hall-of-fame.wales/on%20these%20days/faw-is-born-in-wrexham"
+ ],
+ "g24-wrexham-city": [
+  "https://news.wrexham.gov.uk/wrexham-becomes-waless-seventh-city/",
+  "https://www.royal.uk/king-and-queen-consort-visit-wrexham"
+ ],
+ "g24-stasaph-cathedral": [
+  "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1461",
+  "https://stasaphcathedral.wales/cathedral/the-cathedrals-history/",
+  "https://heritage.churchinwales.org.uk/en/church-heritage-record-cathedral-ss-asaph-and-cyndeyrn-st-asaph-1835"
+ ],
+ "g24-stasaph-mathias": [
+  "https://biography.wales/article/s10-MATH-JAM-1934",
+  "https://arts.wales/news-and-events/news/north-wales-international-music-festival-2024"
+ ],
+ "g24-denbigh-cadw": [
+  "https://cadw.gov.wales/visit/places-to-visit/denbigh-castle",
+  "https://cadw.gov.wales/visit/places-to-visit/denbigh-town-walls"
+ ],
+ "g24-flint-census": [
+  "https://www.flintshire.gov.uk/en/Resident/Council-and-Democracy/Census-2021.aspx"
+ ],
+ "g24-gresford-disaster": [
+  "https://news.wrexham.gov.uk/266-lives-lost-for-coal-gresford-colliery-disaster-90-years-on/",
+  "https://coflein.gov.uk/en/site/407803/",
+  "https://blog.oup.com/2024/09/remembering-gresford/"
+ ],
+ "g24-gresford-church": [
+  "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1591",
+  "https://faculty.churchinwales.org.uk/CHR/ChurchDetails.aspx?id=3032",
+  "https://www.nationalchurchestrust.org/node/4141"
+ ],
+ "g24-gwyn-gresford": [
+  "https://www.newadvent.org/cathen/15612a.htm",
+  "https://www.ruthinhistoryhanesrhuthun.org/broadsheet-73"
+ ],
+ "g24-wrexham-stgiles": [
+  "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1769",
+  "https://coflein.gov.uk/en/site/162808/",
+  "https://media.service.gov.wales/news/historic-church-of-st-giles-nears-end-of-essential-conservation-works"
+ ],
+ "g24-dwb-powel": [
+  "https://biography.wales/article/s-POWE-DAV-1540"
+ ],
+ "g24-minera": [
+  "https://www.wrexhamheritage.wales/minera-lead-mines/",
+  "https://www.nmrs.org.uk/wp-content/uploads/2016/08/bm15.pdf"
+ ],
+ "g24-dwb-simwnt": [
+  "https://biography.wales/article/s-SIMW-FYC-1530"
+ ],
+ "g24-connahsquay": [
+  "https://www.siryfflint.gov.uk/cy/PDFFiles/Countryside--Coast/Explore-Wepre-Park-Booklet.pdf",
+  "https://ports.org.uk/port.asp?id=274",
+  "https://nationalhistoricships.org.uk/register/146/kathleen-and-may"
+ ],
+ "g24-shotton": [
+  "https://coflein.gov.uk/en/site/300212/",
+  "https://www.deeside.com/history-shotton-steel-works-deeside",
+  "https://hansard.parliament.uk/Commons/2021-12-01/debates/shotton-steelworks-125th-anniversary"
+ ],
+ "g24-ruabon-terracotta": [
+  "https://senedd.wales/visit/our-estate/the-pierhead/history-of-the-pierhead/",
+  "https://news.wrexham.gov.uk/welcome-to-terracottapolis-our-new-exhibition",
+  "https://www.typawb.wales/terracottapolis-local-history/"
+ ],
+ "g24-buckley-jubilee": [
+  "https://www.buckleytc.gov.wales/?p=4081",
+  "https://buckleysociety.org.uk/jubilee-2/",
+  "https://www.peoplescollection.wales/items/1384186"
+ ],
+ "g24-shotton-steel2": [
+  "https://coflein.gov.uk/en/site/300212/",
+  "https://www.gracesguide.co.uk/John_Summers_and_Sons",
+  "https://www.gracesguide.co.uk/Hawarden_Bridge_Steel_Works"
+ ],
+ "g24-minera2": [
+  "https://www.wrexhamheritage.wales/minera-lead-mines/",
+  "https://www.gracesguide.co.uk/Minera_Mining_Co"
+ ]
+}

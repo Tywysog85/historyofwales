@@ -1,0 +1,122 @@
+=== SOURCE: https://www.glam.ac.uk/news/releases/002645.phpsmall FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.alangeorge.co.uk/treharris.htm FAILED <urlopen error [SSL: RECORD_LAYER_FAILURE] record layer failure (_ssl.c:1081)>
+
+=== SOURCE: https://www.francisfrith.com/search/wales/mid+glamorgan/treharris/photos/treharris_photos.htm FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.genuki.org.uk/big/wal/GLA/MerthyrTydfil/Treharris/
+TITLE: GENUKI: Treharris in the parish of Merthyr Tydfil, Glamorgan
+Treharris in the parish of Merthyr Tydfil
+Archives & Libraries ◬
+Bibliography ◬
+Business & Commerce Records ◬
+Cemeteries ◬
+Census ◬
+Church History
+Church Records
+Civil Registration △
+Description & Travel
+Directories ◬
+Emigration & Immigration △
+Folklore ◬
+Gazetteers
+Genealogy △
+Historical Geography ◬
+History
+Land & Property ◬
+Law & Legislation ◬
+Maps
+Medical Records ◬
+Merchant Marine △
+Military History ◬
+Military Records △
+Names, Geographical ◬
+Names, Personal △
+Newspapers ◬
+Occupations
+Politics & Government ◬
+Poor Houses, Poor Law ◬
+Population ◬
+Public Records ◬
+Schools
+Social Life & Customs
+Societies △
+Town Records ◬
+"TREHARRIS is a large modern village and township, formed into an ecclesiastical parish by Order in Council, May 22nd, 1900, from the parishes of Merthyr Tydfil and Gelligaer: the village stands on an elevated site above the river Taff, with a station on the Great Western railway (Pontypool and Neath station) and another at Quaker’s Yard junction, 1 mile distant: it is 176 miles from London, 7½ miles south-east of Merthyr Tydfil, 6 north of Pontypridd and 7½ miles southeast of Aberdare, in the county borough of Merthyr Tydfil. The place is lighted with gas, supplied by the Quaker's Yard Gas Company: there is also h? a balancing reservoir belonging to the Cardiff Corporatation Water Works. The church of St. Matthias, erected in 1896, at a cost of £3500, on a site given by L. Lambourne, is a building of stone in the Gothic style ... and will seat 365 persons. The living is a vicarage, yearly value £32O, in the gift Bishop of Llandaff and the Board of Patronage, ... St, Mary’s chapel of ease, TRELEWIS, erected in 1886-7, at a cost £1100, is a building of stone,... it will seat 250. There are several Dissenting chapels. The County Police Station, in Edward street, erected in 1885, affords quarters for a superintendent and 14? constables, and the Borough Police Station, in Perr? street, for a sergeant and 4 constables. The Public Hall and Institute, ... was built in 1892, at a cost of £3300, and has gallery and a stage, cloak rooms and dressing room the building also includes a reading room, library recreation and committee rooms, and a music hall. The library and reading rooms are supported by contributions deducted monthly from the workmen's wages: the library contains about 2,500 volumes. The Free Library and Reading Rooms, presented by the late Andrew Carnegie? esq. (d. 1919), in Perrott street, were erected in 1909?, at a cost of £2500: ... The cemetery of 5 acres belonging to the Merthyr Tydfil Corporation was opened in 1888, and is near Quaker's Yard railway station. Coal mining is almost the sole industry: the colliery pit ? here, which is being worked by the Ocean Coal Co. Limited, is said to be the deepest in South Wales, being 765 yards.in depth. Glyn Bargoed House is the residence of Major Hubert Vere Leigh J.P. The population in 1911 was 7,157." [?s indicate poor image quality] [From Kelly's South Wales Directory 1923 ( ArchiveCDBooks ) - transcribed by Gareth Hicks]
+Church History
+Various items - on the People's Collection Wales site
+Bethel Chapel, Treharris
+Tabernacle Chapel, Treharris
+Brynhyfryd Chapel, Treharris
+Mount Pleasant Chapel, Treharris
+Church Records
+For full and up-to-date details of their holdings see the sites of Glamorgan Record Office and/or West Glamorgan Archives
+Non Conformist Registers Deposited
+Chapel Baptisms Marriages Burials OS Map Ref Deposited
+Brynhyfryd, Baptist - 1945-1966 - ST 09739683 GRO
+English Wesleyan - 1978-1985 - ST 09749697 GRO
+Saron, Wesleyan 1837-1906 - - ST 09749697 NLW
+Saron, Wesleyan 1906-1933 - - ST 09749697 WGRO
+GRO - Glamorgan Record Office, Cardiff
+NLW - National Library of Wales, Aberystwyth
+WGRO - West Glamorgan Record Office, Swansea
+Modern Parishes & Chapels of Ease :-
+Treharris St. Cynon - Chapel of ease to Llanfabon, joined Treharris, St. Matthias in 1951
+Treharris St. Matthias - Parish formed in 1900 from Merthyr Tydfil and Gelligaer
+Description & Travel
+Treharris on Alan George's site
+Treharris GWR Station - on Alan George's site
+Conservation Areas in Merthyr Tydfil, Cwmfelin, Cyfarthfa Park, Dowlais, Morgantown, Thomastown, Treharris
+You can see pictures of Treharris in the parish of Merthyr Tydfil which are provided by:
+Geograph
+Flickr
+Gazetteers
+Ask for a calculation of the distance from Treharris in the parish of Merthyr Tydfil to another place.
+History
+Various items - on the People's Collection Wales site
+Perrott Street, Treharris c1910
+Procession Mayor's Sunday Treharris 15 November 1908
+Maps
+You can see maps centred on OS grid reference ST095971 (Lat/Lon: 51.665364, -3.309922), Treharris in the parish of Merthyr Tydfil which are provided by:
+OpenStreetMap
+Google Maps
+OpenStreetMap Cymru ( Welsh counties only )
+Bing (was Multimap)
+National Library of Scotland ( Old Ordnance Survey maps )
+Old Maps Online
+Vision of Britain ( Click "Historical units & statistics" for administrative areas. )
+English Jurisdictions in 1851 ( Unfo
+
+=== SOURCE: https://www.wru.co.uk/eng/club/swalecleagues/index.php#_ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.wru.co.uk/eng/development/leagues/wruyouthleagues/blue_table.php#_ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11129831&c=CF46+5HT&d=16&e=62&g=6495460&i=1001x1003x1032x1004&m=0&r=0&s=1447079724235&enc=1 FAILED skipped: www.neighbourhood.statistics.gov.uk keeps failing
+
+=== SOURCE: https://www.geograph.org.uk/search.php?i=3479932 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20110208075902/http://treharrisrugby.com/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.ordnancesurvey.co.uk/election-maps/gb/
+TITLE: Election Maps - GB
+Election Maps - GB
+Skip to content
+Contains Ordnance Survey data © Crown copyright and database right 2022
+Contains Royal Mail data © Royal Mail copyright and database right 2022
+Contains National Statistics data © Crown copyright and database right 2022
+Use of this data is subject to terms and conditions
+(https://www.ordnancesurvey.co.uk/documents/legal/election-maps-terms.pdf)
+MP information
+When you search for a full post code , information for that area's MP will be available
+here
+Share this map
+Share via
+Link to this page
+https://www.ordnancesurvey.co.uk/election-maps/gb/index.html
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.electionscentre.co.uk/wp-content/uploads/2015/06/Merthyr-Tydfil-1995-2012.pdf
+https://democracy.merthyr.gov.uk/mgElectionAreaResults.aspx?ID=80
+https://www.treharrisdistrict.co.uk/
+https://player.bfi.org.uk/free/film/watch-richard-burtons-christmas-story-1990-online
+https://streetmap.co.uk/grid/309500_197500_120

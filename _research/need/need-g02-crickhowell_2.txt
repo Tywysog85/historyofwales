@@ -1,0 +1,88 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20716
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+20716
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+21/10/1998
+Date of Amendment
+Name of Property
+Crickhowell Bridge (partly in Crickhowell community)
+Address
+Location
+Unitary Authority
+Powys
+Community
+Llangattock
+Town
+Locality
+Legar
+Easting
+321424
+Northing
+218148
+Street Side
+Location
+Located between Crickhowell and Llangattock communities 0.4km NE of the Church of St. Cattwg. The bridge crosses the River Usk, and extends southwards, with its southernmost arch spanning the Nant Onnau, before its confluence with the River Usk.
+Description
+Broad Class
+Transport
+Period
+History
+First recorded in a survey of 1538, but rebuilt in 1706 with more arches. Later alterations included widening in 1810 to the NW side, having been criticised by Theophilus Jones for its narrowness, and reconstruction to the NE end when New Road was built in 1828-30. This reduced the upstream side by one arch.
+Exterior
+Single carriageway bridge of partly coursed rubble masonry, gently ramped towards the centre. Thirteen-arch to SE downstream side and 12-arch to NW upstream side. Low segmental arches of varying widths. V-shaped cutwaters and refuges to parapets built as one. Flat coping stones to parapets. The detail of the 2 sides differs as a result of the widening in 1810. The SE downstream side is of 1706; it is constructed of narrow, roughly coursed stone with no string course. The arches are recessed with narrow voussoirs. Some of the parapets and arch heads have been rebuilt in larger blocks. The NW upstream side has a stringcourse and the arches are not recessed. The NW half of the abutments, cutwaters and some of the arched heads have been almost entirely rebuilt in large blocks of red and blue stone. The bridge divides at the NE end, the R fork, Bridge Street, being the original route and New Street being the addition of 1828-30. The new (L) fork has 1 wide arch rather than 2.
+Interior
+Reason for designation
+Listed grade I as a particularly special example of this building type, one of Wales' finest early bridges.
+Scheduled Ancient Monument No BR005.
+Sources
+Jones T, History of Brecknockshire, Glanusk Ed. Vol III, 1911, p137.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/en/site/23741
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/23741)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Crickhowell Bridge
+Details
+Images
+Related Sites
+Related Archives
+Title Crickhowell Bridge
+NPRN 23741
+Map Reference SO21NW
+Grid Reference SO2144018160
+Unitary (Local) Authority Powys
+Old County Brecknockshire
+Type Of Site BRIDGE
+Period 19th Century, Post Medieval
+Loading Map
+Description Crickhowell bridge was first recorded in 1538 but rebuilt in 1706. The bridge was widened in 1810. When the 'inner bypass' of the town was built in 1828-30, the bridge was modified to contain 13 arches on the upstream side and 12 on the downstream side. The present structure, is the longest stone bridge in Wales.
+The bridge consists of a single carriageway of partly coursed rubble masonry, with twelve arches to the north-west side, and thirteen arches to the south-east side. The arches of the south-east side are recessed with narrow voussoirs; those to the north-west side are not recessed, and some of the head have been almost entirely rebuilt in red and blue stone. The bridge spans the communities of Llangattock and Crickhowell.
+Claire Parry, RCAHMW, 15 July 2011
+Sources:
+A Guide to the Industrial Archaeology of South East Wales, AIA, 2003
+CADW listed buildings description)
+J Hill 09.10.2003
+RCAHMW Aerial Photograph 965103/53

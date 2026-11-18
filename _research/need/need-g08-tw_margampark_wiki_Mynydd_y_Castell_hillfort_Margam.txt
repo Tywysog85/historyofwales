@@ -1,0 +1,232 @@
+=== SOURCE: https://archwilio.org.uk/arch/query/page.php?watprn=GGAT00756w&dbname=ggat&tbname=core
+TITLE: Heneb Historic Environment Record: GGAT00756w
+(opened as https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGAT00756w)
+Heneb Historic Environment Record: GGAT00756w
+Heneb Historic Environment Record
+The following information has been provided under the terms and conditions of access as detailed on Heneb’s website
+www.heneb.org.uk .
+Copyright is reserved on all data supplied by the Heneb HER Charitable Trust.
+All output resulting from the use of the data must acknowledge the source as follows:
+Derived from information held by the Heneb HER Charitable Trust copyright.
+The data below is intended to be used for information and research only and is not for use as part of a commercial project.
+If you wish to use information derived from material held by the Heneb HER Charitable Trust for publication in printed or multimedia form,
+or to compile resources for commercial use, prior permission must be obtained in writing.
+For further information or to arrange a visit to the HER please send an
+enquiry form
+or email [email protected] .
+Mynydd y Castell Hillfort, Margam
+Primary Reference Number (PRN) : 00756w
+Trust : Glamorgan Gwent
+Community : Margam
+Unitary authority : Neath Port Talbot
+NGR : SS80618655
+Site Type (preferred type first) : Iron Age - Hillfort
+Status : Scheduled Monument
+Summary :
+Iron Age Hillfort, single rampart, enclosed area 2.7ha, roughly D shaped.
+Description :
+Iron Age Hillfort, single rampart, enclosed area 2.7ha, roughly D shaped. At Mynydd y Castell in Margam Park, an isolated hill has been fortified by a single rampart enclosing a D-shaped area (with a straight E side) of 2.7ha. The SE apex is at 120m OD falling evenly to 90m OD on the N side. Outside the ground falls away steeply.
+The defences consisted of a massive bank or scarp accompanied by a ditch with a counterscarp bank. There is no indication of a revetment. There is some evidence that the enclosure was originally intended to smaller than the existing fort and it is possible that this earlier layout was abandoned before completion.
+One entrance is on the SW where a ramp 4 to 5.5m wide cuts through the outer scarp from the S and enters a natural hollow between the slightly inturned ends of the inner scarp. At the NE angle of the hill-fort modern quarrying has confused the layout of the defences, but it seems likely that an original entrance existed here also.
+The modern track on to the hill approaches from the SE and bends sharply southward as it enters the interior. The S side of the turn is commanded buy a high scarp that appear to be a continuation of the inner rampart of the fort, and there is even a suggestion of a guard-chamber in the extreme angle of the defences n the N side of the track, but it is not clear if these features are preserved from an original layout or are due to modern disturbance. The interior does not seem to have been ploughed, but there is no traces of habitation, a round levelled area at the S end resembles a hut-platform, but in view of the absence of platforms from the rest of the site it may well be modern. (Wiggins and Evans 2005)
+Sources :
+Gunther, N. M. , 2024 , A GIS study of settlement patterns for the later prehistoric period with particular reference to southeast Wales
+Savory H.N. & Nash-Williams V.E. , 1949 , List of Hill-Forts and other Earthworks , The Bulletin of the Board of Celtic Studies : XIII pt.3 : 157-
+Wiggins, H and Evans, E , 2005 , Prehistoric defended enclosures in Glamorgan with recommendations for fieldwork
+01/Desc Text/Cadw/ Full Management Report/2006/ Copy in further information file
+Events :
+GGATE001455 : Prehistoric defended enclosures in Glamorgan (year : 2005)
+GGATE006593 : Margam Country Park: Better Woodlands For Wales WHE2 (year : 2009)
+GGATE007771 : Newland Farm, Margam, Neath Port Talbot (year : 2013)
+GGATE007984 : Ysgol Newydd (Margam), Port Talbot, Wales (year : 2016)
+GGATE006544 : Margam Country Park, Margam, Neath Port Talbot (year : 2020)
+Related records
+National Monuments Record NPRN 301336 http://www.coflein.gov.uk/en/site/301336/details
+Compiled date :
+Last updated : 06-09-2024
+Heneb HER Charitable Trust Ltd. Corner House, 6
+Camarthen Street, Llandeilo, Carmarthenshire, SA19 6AE. Tel. 01558
+823121; website: www.heneb.org.uk email:
+[email protected] .
+Registered Charity no. 504616. Data supplied by in partnership with
+Local Authorities, Cadw and the partners of ENDEX © Heneb HER
+Charitable Trust, 2026 (and in part © Crown, 2026).
+November 17, 2026, 9:48 pm
+Do you have information to add to the record? Contribute here!
+Heneb HER Information Submission Form
+
+=== SOURCE: https://archwilio.org.uk/arch/query/page.php?watprn=GGAT00745w&dbname=ggat&tbname=core
+TITLE: Heneb Historic Environment Record: GGAT00745w
+(opened as https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGAT00745w)
+Heneb Historic Environment Record: GGAT00745w
+Heneb Historic Environment Record
+The following information has been provided under the terms and conditions of access as detailed on Heneb’s website
+www.heneb.org.uk .
+Copyright is reserved on all data supplied by the Heneb HER Charitable Trust.
+All output resulting from the use of the data must acknowledge the source as follows:
+Derived from information held by the Heneb HER Charitable Trust copyright.
+The data below is intended to be used for information and research only and is not for use as part of a commercial project.
+If you wish to use information derived from material held by the Heneb HER Charitable Trust for publication in printed or multimedia form,
+or to compile resources for commercial use, prior permission must be obtained in writing.
+For further information or to arrange a visit to the HER please send an
+enquiry form
+or email [email protected] .
+Half Moon Camp, Margam
+Primary Reference Number (PRN) : 00745w
+Trust : Glamorgan Gwent
+Community : Margam
+Unitary authority : Neath Port Talbot
+NGR : SS79968673
+Site Type (preferred type first) : Iron Age - Hillfort
+Status : Scheduled Monument
+Summary :
+Half Moon Camp is an oval enclosure about 150m above O.D. It measures about 53m long from NW to SE by 37m wide and the area is about 0.2 ha. The rampart is best preserved on the N.E., where it is about 9m wide/ 0.3m high. It survives as a scarp on the S.
+Description :
+Half Moon Camp is an oval enclosure on a southward facing spur, about 150m above O.D. The enclosure measures about 53m long (destroyed on the NW and SW) from NW to SE by 37m wide and the area is about 0.2 ha. An old field bank and a modern stone wall cross the N part of the camp from E to W. The single rampart is best preserved on the north-east, where it is about 9m wide and 0.3m high (from inside; 1m from outside), and survives only as a scarp on the S. A detached length of bank on the W is out of line with the rest of the earthwork but probably belongs to it. This is similar from the rampart but only 7m wide. An outer ditch is preserved only on the NE where it is 5m wide and 0.3m deep. The rampart is overgrown by planations on the N (CADW, 1994 ; RCAHM 1976).
+Half Moon Camp is an oval enclosure on the S edge of a spur overlooking Margam Abbey at a little over 150m OD. The ground falls sharply from the SW edge of the earthwork. The enclosure measures about 53m long from NW to SE by 37m wide, but has been destroyed on the NW and SW; the area is about 0.2ha. A detached length of bank on the W is somewhat out of line with the rest of the earthwork but probably belongs to it. The defences consist of a single rampart, best preserved on the NE where it is 9m wide, 0.3m high internally and nearly 1m externally. The bank on the W is similar but only 7m wide. The rampart is almost ploughed out in the adjoining field on the N and on the S survives only as a scarp; this fades out about the middle of the S side, perhaps indicating the position of the entrance. An outer ditch is preserved only on the NE where it is 5m wide and 0.3m deep. The N part of the camp is crossed from E to W by an old field bank and a modern stone wall. (Wiggins and Evans 2005)
+Sources :
+Gunther, N. M. , 2024 , A GIS study of settlement patterns for the later prehistoric period with particular reference to southeast Wales
+Marvell A G , 1993 , Port Talbot - Margam Duplicate Watermain Archaeological Desk-Based Assessment ( © GGAT)
+Savory H.N. & Nash-Williams V.E. , 1949 , List of Hill-Forts and other Earthworks , The Bulletin of the Board of Celtic Studies : XIII pt.3 : 157-
+Wiggins, H and Evans, E , 2005 , Prehistoric defended enclosures in Glamorgan with recommendations for fieldwork
+01/Desc Text/Cadw/ Full Management Report/2006/ Copy in further information file
+RGAHM, 1976, An Inventory of the Ancient Monuments in Glamorgan, I, ii, p.24 (no 625)
+CADW, 1994, Scheduled Ancient Monument Record (last amended in 2006), SAM GM477
+Events :
+GGATE001455 : Prehistoric defended enclosures in Glamorgan (year : 2005)
+GGATE003916 : Port Talbot - Margam Duplicate Watermain (year : 1993)
+GGATE007771 : Newland Farm, Margam, Neath Port Talbot (year : 2013)
+GGATE007984 : Ysgol Newydd (Margam), Port Talbot, Wales (year : 2016)
+GGATE006544 : Margam Country Park, Margam, Neath Port Talbot (year : 2020)
+Related records
+National Monuments Record NPRN 301319 http://www.coflein.gov.uk/en/site/301319/details
+Compiled date :
+Last updated : 06-09-2024
+Heneb HER Charitable Trust Ltd. Corner House, 6
+Camarthen Street, Llandeilo, Carmarthenshire, SA19 6AE. Tel. 01558
+823121; website: www.heneb.org.uk email:
+[email protected] .
+Registered Charity no. 504616. Data supplied by in partnership with
+Local Authorities, Cadw and the partners of ENDEX © Heneb HER
+Charitable Trust, 2026 (and in part © Crown, 2026).
+November 17, 2026, 9:48 pm
+Do you have information to add to the record? Contribute here!
+Heneb HER Information Submission Form
+
+=== SOURCE: https://archwilio.org.uk/arch/query/page.php?watprn=GGAT00765w&dbname=ggat&tbname=core
+TITLE: Heneb Historic Environment Record: GGAT00765w
+(opened as https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGAT00765w)
+Heneb Historic Environment Record: GGAT00765w
+Heneb Historic Environment Record
+The following information has been provided under the terms and conditions of access as detailed on Heneb’s website
+www.heneb.org.uk .
+Copyright is reserved on all data supplied by the Heneb HER Charitable Trust.
+All output resulting from the use of the data must acknowledge the source as follows:
+Derived from information held by the Heneb HER Charitable Trust copyright.
+The data below is intended to be used for information and research only and is not for use as part of a commercial project.
+If you wish to use information derived from material held by the Heneb HER Charitable Trust for publication in printed or multimedia form,
+or to compile resources for commercial use, prior permission must be obtained in writing.
+For further information or to arrange a visit to the HER please send an
+enquiry form
+or email [email protected] .
+Hen Eglwys Chapel/Cryke Chapel
+Primary Reference Number (PRN) : 00765w
+Trust : Glamorgan Gwent
+Community : Margam
+Unitary authority : Neath Port Talbot
+NGR : SS80128652
+Site Type (preferred type first) : Medieval - Chapel
+Status : Scheduled Monument , listed building I
+Summary :
+'Chapel of Cryke, Grugwallt'. Hen Eglwys. Evidence points to date of about 1470.
+Description :
+'Chapel of Cryke, Grugwallt'. Hen Eglwys. Evidence points to date of about 1470. Chapel built of stone rubble construction with walls 1.0m thick. 67ft by 24ft. Slight hint on air photograph of churchyard enclosure but not clear. RCAHMW (1982, 275-6 MG23) is sceptical about the existence of a Cryke Grange, but includes this monument in a catch-all entry for structures which have in the past been attributed to it. Williams (2001, 306) calls this Capel Mair, and notes that it had a seemingly circular enclosure with burials, and was associated with a holy well, Ffynnon Mair (?PRN 00764w). This is probably the Capel Mair o Ben y Graig mentioned by Merrick (ed James 1983, 102), and the Craig y Capel dedicated noted by Wade-Evans (1911, 51).
+Evans 2003: GGAT 73 Early-Medieval Ecclesiastical Sites Project database
+Sources :
+, Archwilio App Submission
+Evans, E M , 2003 , Early Medieval Ecclesiastical sites in Southeast Wales: Desk based assessment
+Merrick, R , Morganiae Archaiographia
+Nash, M , 2014 , Digital photograph (1); Cryke Chapel
+RCAHMW , 1982 , An Inventory of the Ancient Monuments in Glamorgan
+The Handley Partnership , HAAbase built heritage assessment system: Buildings at Risk database
+Wade-Evans , 1911 , Parochiale Wallicarum
+Williams, D H , 2001 , The Welsh Cistercians
+Young, T. , 2015 , Geophysical survey at Capel Mair, Margam, Neath Port Talbot
+Evans EM, 2003-04, GGAT 73 Early Medieval Ecclesiastical Sites Project
+Events :
+GGATE001386 : Early medieval ecclesiastical sites in Southeast Wales desk based assessment (year : 2003)
+GGATE006593 : Margam Country Park: Better Woodlands For Wales WHE2 (year : 2009)
+GGATE007771 : Newland Farm, Margam, Neath Port Talbot (year : 2013)
+GGATE007888 : Capel Mair, Margam, Neath-Port Talbot (year : 2015)
+GGATE007984 : Ysgol Newydd (Margam), Port Talbot, Wales (year : 2016)
+GGATE006544 : Margam Country Park, Margam, Neath Port Talbot (year : 2020)
+GGATE006544 : Margam Country Park, Margam, Neath Port Talbot (year : 2020)
+Related records
+National Monuments Record NPRN 94591
+Compiled date : 12-03-2004
+Last updated : 17-10-2024
+Images :
+Heneb HER Charitable Trust Ltd. Corner House, 6
+Camarthen Street, Llandeilo, Carmarthenshire, SA19 6AE. Tel. 01558
+823121; website: www.heneb.org.uk email:
+[email protected] .
+Registered Charity no. 504616. Data supplied by in partnership with
+Local Authorities, Cadw and the partners of ENDEX © Heneb HER
+Charitable Trust, 2026 (and in part © Crown, 2026).
+November 17, 2026, 9:48 pm
+Do you have information to add to the record? Contribute here!
+Heneb HER Information Submission Form
+
+=== SOURCE: https://archwilio.org.uk/arch/query/page.php?watprn=GGAT02995w&dbname=ggat&tbname=core
+TITLE: Heneb Historic Environment Record: GGAT02995w
+(opened as https://archwilio.org.uk/her/chi3/report/page.php?watprn=GGAT02995w)
+Heneb Historic Environment Record: GGAT02995w
+Heneb Historic Environment Record
+The following information has been provided under the terms and conditions of access as detailed on Heneb’s website
+www.heneb.org.uk .
+Copyright is reserved on all data supplied by the Heneb HER Charitable Trust.
+All output resulting from the use of the data must acknowledge the source as follows:
+Derived from information held by the Heneb HER Charitable Trust copyright.
+The data below is intended to be used for information and research only and is not for use as part of a commercial project.
+If you wish to use information derived from material held by the Heneb HER Charitable Trust for publication in printed or multimedia form,
+or to compile resources for commercial use, prior permission must be obtained in writing.
+For further information or to arrange a visit to the HER please send an
+enquiry form
+or email [email protected] .
+Chain Home Low Radar Station, Margam
+Primary Reference Number (PRN) : 02995w
+Trust : Glamorgan Gwent
+Community : Margam
+Unitary authority : Neath Port Talbot
+NGR : SS793871
+Site Type (preferred type first) : Modern - Radar station
+Status : Scheduled Monument
+Summary :
+World War II radar station, part of the 'Home Chain Low', designed to guard against enemy surface craft and submarines in the British Channel. Site consists of 3 squarish concrete buildings with flat roofs, set on the high scarp of the Margam ridge.
+Description :
+World War II radar station, part of the 'Home Chain Low', designed to guard against enemy surface craft and submarines in the British Channel. Site consists of 3 squarish concrete buildings with flat roofs, set on the high scarp of the Margam ridge. Probably 1941-3.
+The largest building, to the N of the site, was the operations room with its radar mounted on a metal gantry above the roof. The remains of the gantry survived at July 2003.
+Sources :
+Balmond, F. & Wapshott, E. , 2022 , Land at Kenfig Industrial Estate, Margam, Port Talbot, Neath Port Talbot: Results of a Desk-Based Appraisal, Walkover Survey & Historical Visual Impact Assessment
+Royal Observer Corps Association ,
+Subterranea Britannica , An on-line Survey of the U.K.'s R.O.C. & U.K.W.M.O. Monitoring Posts
+02/PM List/Locock M/1995/Proposed New Site Notification Form
+01/PM List/Cadw/SAM Lists
+Events :
+GGATE007771 : Newland Farm, Margam, Neath Port Talbot (year : 2013)
+GGATE007045 : Swansea North Sub-Station, New Overhead Line (VE), Swansea (year : 2010-12)
+GGATE007984 : Ysgol Newydd (Margam), Port Talbot, Wales (year : 2016)
+Related records
+National Monuments Record NPRN 95690
+Compiled date : 03-12-1996
+Last updated : 17-10-2024
+Heneb HER Charitable Trust Ltd. Corner House, 6
+Camarthen Street, Llandeilo, Carmarthenshire, SA19 6AE. Tel. 01558
+823121; website: www.heneb.org.uk email:
+[email protected] .
+Registered Charity no. 504616. Data supplied by in partnership with
+Local Authorities, Cadw and the partners of ENDEX © Heneb HER
+Charitable Trust, 2026 (and in part © Crown, 2026).
+November 17, 2026, 9:48 pm
+Do you have information to add to the record? Contribute here!
+Heneb HER Information Submission Form

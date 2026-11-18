@@ -1,0 +1,654 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/26922 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/womeninworldhist14comm
+TITLE: Women in world history : a biographical encyclopedia : Commire, Anne : Free Download, Borrow, and Streaming : Internet Archive
+Women in world history : a biographical encyclopedia
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Women in world history : a biographical encyclopedia
+by
+Commire, Anne ; Klezmer, Deborah
+Publication date
+1999
+Topics
+Women , Women
+Publisher
+Waterford, CT : Yorkin Publications
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Volume
+14
+Item Size
+1.9G
+Includes bibliographical references and index
+v. 1. Aak-Azz -- v. 2. Ba-Brec -- v. 3. Brem-Cold -- v. 4. Cole-Dzer -- v. 5. Ead-Fur -- v. 6. Gab-Harp -- v. 7. Haar-I -- v. 8. Jab-Kyt -- v. 9. Laa-Lyud -- v. 10. Maa-Mei -- v. 11. Mek-N -- v. 12. O-Q -- v. 13. R-Schr
+"Locating information on women is difficult and the editors have done a fine job assembling and publishing information extant on individual women from many nations both living and dead. Because in some cases only birth, marriage, children, and death dates are known, the 10,000 articles vary in length according to the subject. If you haven't been able to answer reference questions on women, you need this set."--"Outstanding Reference Sources," American Libraries, May 2001
+Access-restricted-item
+true
+Addeddate
+2011-10-06 18:51:20
+Boxid
+IA144420
+Camera
+Canon EOS 5D Mark II
+City
+Detroit, MI [u.a.]
+Donor
+bostonpubliclibrary
+External-identifier
+urn:oclc:record:1036998848
+urn:lcp:womeninworldhist14comm:lcpdf:ca18119c-5f9d-4e7c-b2ce-9dc21ce47874
+urn:lcp:womeninworldhist14comm:epub:2bd14f19-34c8-42ac-ab41-1f26d4ba75df
+Extramarc
+Duke University Libraries
+Foldoutcount
+0
+Identifier
+womeninworldhist14comm
+Identifier-ark
+ark:/13960/t4wh3qk9x
+Isbn
+078763736X
+0787640808
+0787640611
+078764062X
+0787640638
+0787640646
+0787640654
+0787640662
+0787640670
+0787640689
+0787640697
+0787640700
+0787640719
+0787640727
+0787664367
+0787640735
+Lccn
+99024692
+Ocr
+ABBYY FineReader 8.0
+Ocr_converted
+abbyy-to-hocr 1.1.11
+Ocr_module_version
+0.0.14
+Openlibrary
+OL21503457M
+Openlibrary_edition
+OL21503457M
+Openlibrary_work
+OL17009926W
+Page-progression
+lr
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pages
+946
+Pdf_degraded
+invalid-jp2-headers
+Pdf_module_version
+0.0.25
+Ppi
+350
+Related-external-id
+urn:isbn:078764062X
+urn:lccn:99024692
+urn:oclc:247327185
+urn:oclc:313605564
+urn:oclc:68910564
+urn:oclc:76433100
+urn:oclc:772598618
+urn:oclc:612101625
+urn:oclc:614182468
+urn:oclc:659911555
+urn:oclc:723107704
+urn:oclc:41108563
+urn:oclc:469959890
+urn:oclc:491438774
+urn:oclc:867591990
+urn:oclc:867592057
+urn:oclc:186968548
+urn:oclc:807279829
+urn:isbn:0787640670
+urn:oclc:633967984
+urn:oclc:772810329
+urn:oclc:865552150
+urn:oclc:174618855
+urn:oclc:723108005
+urn:oclc:421625553
+urn:isbn:0787640727
+urn:oclc:634891351
+urn:oclc:174751764
+urn:oclc:59441138
+urn:isbn:0787640638
+urn:oclc:247538500
+urn:oclc:313605623
+urn:oclc:632895900
+urn:oclc:76433104
+urn:oclc:772609345
+urn:oclc:865552107
+urn:oclc:614182506
+urn:oclc:660810973
+urn:oclc:723107770
+urn:isbn:0787640689
+urn:oclc:634231577
+urn:oclc:772839357
+urn:oclc:865552187
+urn:oclc:174512606
+urn:oclc:723108039
+urn:isbn:0787640735
+urn:oclc:248305589
+urn:oclc:314089170
+urn:oclc:593847795
+urn:oclc:633968504
+urn:oclc:76433175
+urn:oclc:773233605
+urn:oclc:865552072
+urn:oclc:615411163
+urn:oclc:723108171
+urn:oclc:867463628
+urn:isbn:1414412673
+urn:isbn:0787640719
+urn:oclc:248697518
+urn:oclc:314241229
+urn:oclc:59491130
+urn:oclc:633968392
+urn:oclc:659910423
+urn:oclc:76433159
+urn:oclc:773232450
+urn:oclc:614728786
+urn:oclc:723108108
+urn:isbn:078764076X
+urn:oclc:248624941
+urn:oclc:314222249
+urn:oclc:634599403
+urn:oclc:76433191
+urn:oclc:865552294
+urn:oclc:723108253
+urn:oclc:880327238
+urn:isbn:0787640662
+urn:oclc:313859431
+urn:oclc:633073763
+urn:oclc:772780125
+urn:oclc:78025180
+urn:oclc:865552108
+urn:oclc:174587514
+urn:oclc:723107958
+urn:isbn:0787640611
+urn:oclc:247326446
+urn:oclc:313605446
+urn:oclc:68910529
+urn:oclc:76433097
+urn:oclc:772598617
+urn:oclc:614182438
+urn:oclc:660810959
+urn:oclc:723107676
+urn:isbn:0787640700
+urn:oclc:633059037
+urn:oclc:773233603
+urn:oclc:865552194
+urn:oclc:174697491
+urn:oclc:723108076
+urn:isbn:0787640751
+urn:oclc:248305660
+urn:oclc:314241504
+urn:oclc:593847777
+urn:oclc:633670322
+urn:oclc:659912799
+urn:oclc:76433184
+urn:oclc:773233615
+urn:oclc:865552182
+urn:oclc:615128413
+urn:oclc:723108231
+urn:oclc:867463629
+urn:isbn:0787640808
+urn:oclc:247326732
+urn:oclc:313605318
+urn:oclc:68910307
+urn:oclc:76433082
+urn:oclc:772598123
+urn:oclc:614182357
+urn:oclc:660810917
+urn:oclc:723107630
+urn:isbn:0787664367
+urn:oclc:247951114
+urn:oclc:314241310
+urn:oclc:63734071
+urn:oclc:773233604
+urn:oclc:865552188
+urn:oclc:723108145
+urn:isbn:0787640654
+urn:oclc:634846101
+urn:oclc:772710204
+urn:
+
+=== SOURCE: https://archive.org/details/warsoflouisxiv1600lynn
+TITLE: The wars of Louis XIV, 1667-1714 : Lynn, John A. (John Albert), 1943- : Free Download, Borrow, and Streaming : Internet Archive
+The wars of Louis XIV, 1667-1714
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The wars of Louis XIV, 1667-1714
+by
+Lynn, John A. (John Albert), 1943-
+Publication date
+1999
+Topics
+Louis XIV, King of France, 1638-1715 , Military art and science
+Publisher
+Harlow, England : Longman
+Collection
+internetarchivebooks ; toronto ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.1G
+Includes bibliographical references (p. 388-394) and index
+26 31 35 41 43 47
+NEW
+Access-restricted-item
+true
+Addeddate
+2017-01-10 15:29:14
+Bookplateleaf
+0008
+Boxid
+IA1770907
+Camera
+Canon EOS 5D Mark II
+External-identifier
+urn:oclc:record:1151679764
+urn:lcp:warsoflouisxiv1600lynn:lcpdf:c04fabf8-eaf9-4e7d-a05b-4348c7e04e36
+urn:lcp:warsoflouisxiv1600lynn:epub:cae25ac6-f864-4a83-9191-8e1b383748bb
+Foldoutcount
+0
+Identifier
+warsoflouisxiv1600lynn
+Identifier-ark
+ark:/13960/t25b55n95
+Invoice
+11
+Isbn
+0582056292
+0582056284
+Lccn
+98052972
+Ocr
+tesseract 4.1.1
+Ocr_converted
+abbyy-to-hocr 1.1.4
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_module_version
+0.0.12
+Ocr_parameters
+-l eng
+Openlibrary_edition
+OL389076M
+Openlibrary_work
+OL2006006W
+Page-progression
+lr
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pages
+444
+Ppi
+500
+Republisher_date
+20170110194402
+Republisher_operator
+associate-amy-alexander@archive.org
+Scandate
+20170110163145
+Scanner
+scribe2.toronto.archive.org
+Scanningcenter
+uoft
+Source
+removed
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+1,820
+Views
+19
+Favorites
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+LexW
+on January 10, 2017
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/MartRom2004/page/408/mode/2up?view=theater
+TITLE: Martyrologium Romanum (2004) : Catholic Church : Free Download, Borrow, and Streaming : Internet Archive
+Martyrologium Romanum (2004)
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Martyrologium Romanum (2004)
+by
+Catholic Church
+Publication date
+2004
+Topics
+Catholic Church , liturgy , liturgical reform , 20th century church history , Second Vatican Council , Vatican II , martyrology
+Collection
+booksbylanguage_latin ; booksbylanguage
+Language
+Latin
+Item Size
+997.2M
+The updated Latin edition (2004) of the Martyrologium Romanum as reformed after the Second Vatican Council.
+Contains over 7,000 saints and blesseds currently venerated by the Church, and whose cultus is officially recognised.
+Addeddate
+2021-03-05 20:21:44
+Identifier
+MartRom2004
+Identifier-ark
+ark:/13960/t77t7zw02
+Ocr
+tesseract 5.0.0-alpha-20201231-7-gc75f
+Ocr_detected_lang
+an
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9924
+Ocr_module_version
+0.0.11
+Ocr_parameters
+-l lat
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Ppi
+600
+Scanner
+Internet Archive HTML5 Uploader 1.6.4
+Show More
+Show Less
+plus-circle Add Review
+comment
+Reviews
+40,199
+Views
+93
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+CHOCR download
+download 1 file
+DAISY download
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 17 Files
+download 6 Original
+SHOW ALL
+IN COLLECTIONS
+Latin : Books by Language
+Books by Language
+Uploaded by
+MHazell
+on March 5, 2021
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F31166 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F30713 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.bbc.co.uk/news/uk-politics-49102466
+TITLE: Boris Johnson overhauls cabinet on first day as PM - BBC News
+Figure caption, Boris Johnson's first speech as UK PM: "Never mind the backstop, the buck stops here"
+Boris Johnson has given key cabinet roles to leading Brexiteers after becoming the UK's new prime minister.
+Dominic Raab and Priti Patel return to government as foreign secretary and home secretary respectively.
+Sajid Javid has been named as the new chancellor as more than half of Theresa May's old cabinet, including leadership rival Jeremy Hunt, quit or were sacked.
+Earlier, Mr Johnson said the Brexit "doomsters and gloomsters" were wrong and the UK would leave on 31 October.
+Speaking outside No 10, he said the UK would meet that deadline "no ifs, no buts", adding: "The buck stops with me."
+Who is in Boris Johnson's cabinet?
+Mr Johnson then turned his attention to a radical overhaul of the government, with 17 of Mrs May's former senior ministers being axed or stepping down.
+Announcing his departure, Foreign Secretary Mr Hunt said he had been offered an alternative role but had turned it down.
+This X post cannot be displayed in your browser. Please enable Javascript or try a different browser. View original content on X
+The BBC is not responsible for the content of external sites.
+Skip X post by Jeremy Hunt Allow X content?
+This article contains content provided by X. We ask for your permission before anything is loaded, as they may be using cookies and other technologies. You may want to read X’s cookie policy , external and privacy policy , external before accepting. To view this content choose ‘accept and continue’ .
+Accept and continue
+The BBC is not responsible for the content of external sites. End of X post by Jeremy Hunt
+Defence Secretary Penny Mordaunt, a leading Brexiteer who is popular across the party, was the most surprising departure. She has been replaced by Ben Wallace, a former soldier and longstanding ally of Mr Johnson's.
+Another prominent Brexiteer, International Trade Secretary Liam Fox, was also ousted, along with Business Secretary Greg Clark - a vocal opponent of a no-deal Brexit.
+All three supported Mr Hunt in the Tory leadership contest.
+Image source, AFP
+Image caption, Sajid Javid is moving from the Home Office to the Treasury
+Education Secretary Damian Hinds, Northern Ireland Secretary Karen Bradley, Immigration Minister Caroline Nokes, Culture Secretary Jeremy Wright and Communities Secretary James Brokenshire have also gone, along with Chris Grayling, whose record as Transport Secretary was much criticised.
+Scottish Secretary David Mundell, who has left his position after four years, joked whether there would be "room" on the backbenches after all the dismissals.
+This X post cannot be displayed in your browser. Please enable Javascript or try a different browser. View original content on X
+The BBC is not responsible for the content of external sites.
+Skip X post 2 by David Mundell Allow X content?
+This article contains content provided by X. We ask for your permission before anything is loaded, as they may be using cookies and other technologies. You may want to read X’s cookie policy , external and privacy policy , external before accepting. To view this content choose ‘accept and continue’ .
+Accept and continue
+The BBC is not responsible for the content of external sites. End of X post 2 by David Mundell
+This comes on top of the earlier resignations of four leading ministers, including Chancellor Philip Hammond, Justice Secretary David Gauke and Cabinet Office minister David Lidington.
+Conservative MP Nigel Evans described the changes as a "summer's day massacre".
+Do Boris Johnson's tax and spend plans add up?
+And what is his Brexit plan?
+The BBC's chief political correspondent Vicki Young said the sackings suggested Mr Johnson wasn't looking to build bridges across the party.
+Instead, she said, he was focused above all else on assembling the team he thought would bring about the results he needed, even if that was controversial.
+As the upheaval in government was happening, hundreds of people gathered outside the gates of Downing Street in protest against Mr Johnson's appointment.
+Image caption, Downing Street was locked down as anti-Boris Johnson protesters gathered on Whitehall
+Former Home Secretary Sajid Javid - a banker before entering politics - has been given the key role of chancellor, having thrown his weight behind Boris Johnson after being eliminated from the leadership race himself.
+Priti Patel - who quit as international development secretary in 2017 after holding unauthorised meetings with Israeli officials - succeeds Mr Javid at the Home Office, where she said she would focus on keeping the UK country safe and fighting "the scourge of crime".
+Dominic Raab is a former Brexit secretary, but quit over Mrs May's handling of the process.
+He said he was "hugely humbled" by his appointment and said the UK needed to "bring finality" to Brexit so it could focus on the other big challenges.
+Other figures involved in the Vote Leave referendum campaign have also been reward
+
+=== SOURCE: https://www.bbc.co.uk/news/entertainment-arts-65949435
+TITLE: George Alagiah: 'Brilliant, kind' BBC journalist and newsreader dies aged 67 - BBC News
+Figure caption, Watch: A look back at George Alagiah's extraordinary career at the BBC
+By Emma Saunders Culture reporter
+George Alagiah, one of the BBC's longest-serving and most respected journalists, has died at 67, nine years after being diagnosed with cancer.
+A statement from his agent said he "died peacefully today, surrounded by his family and loved ones".
+A fixture on British TV news for more than three decades, he presented the BBC News at Six for the past 20 years.
+Before that, he was an award-winning foreign correspondent, reporting from countries ranging from Rwanda to Iraq.
+He was diagnosed with stage four bowel cancer in 2014 and revealed in October 2022 that it had spread further.
+Paying tribute, his agent, Mary Greenham, said: "George was deeply loved by everybody who knew him, whether it was a friend, a colleague or a member of the public.
+"He simply was a wonderful human being. My thoughts are with Fran, the boys and his wider family," she said.
+Alagiah died earlier on Monday, but "fought until the bitter end", his agent added.
+BBC director general Tim Davie said: "Across the BBC, we are all incredibly sad to hear the news about George. We are thinking of his family at this time.
+"He was more than just an outstanding journalist, audiences could sense his kindness, empathy and wonderful humanity. He was loved by all and we will miss him enormously."
+BBC World Affairs editor John Simpson tweeted , external : "A gentler, kinder, more insightful and braver friend and colleague it would be hard to find."
+BBC chief international correspondent Lyse Doucet called him "a great broadcaster", a "kind colleague" and "a thoughtful journalist".
+Clive Myrie, presenting the BBC News at One, said: "On a personal note, George touched all of us here in the newsroom, with his kindness and generosity, his warmth and good humour. We loved him here at BBC News, and I loved him as a mentor, colleague and friend."
+Image caption, George Alagiah was a fixture on British TV news for more than three decades
+Fellow journalists including LBC's Sangita Myska, the Guardian's Pippa Crerar and Mark Austin of Sky News were among those to also pay tribute.
+Austin tweeted: "This breaks my heart. A good man, a rival on the foreign correspondent beat but above all a friend. If good journalism is about empathy, and it often is, George Alagiah had it in spades."
+Myska noted Alagiah's influence on British Asian reporters.
+"Growing up, when the BBC's George Alagiah was on TV my dad would shout "George is on!". We'd run to watch the man who inspired a generation of British Asian journalists. That scene was replicated across the UK. We thank you, George. RIP xx"
+Former BBC North American editor Jon Sopel wrote , external : "Tributes will rightly be paid to a fantastic journalist and brilliant broadcaster - but George was the most decent, principled, kindest, most honourable man I have ever worked with. What a loss."
+BBC security correspondent Frank Gardner recalled Alagiah visiting him in hospital after he was shot and critically injured in an al-Qaeda attack in Saudia Arabia in 2004.
+"He brought me his book A Passage to Africa, and we talked for hours about the continent he loved and spent so much of his career covering. A true journalist and a great author."
+George Alagiah remembered
+Empathy was George’s great strength, he radiated it
+Watch: George Alagiah's extraordinary career
+'George was the calming voice of reason'
+Alagiah won awards for reports on the famine and war in Somalia in the early 1990s, and was nominated for a Bafta in 1994 for covering Saddam Hussein's genocidal campaign against the Kurds of northern Iraq.
+He was also named Amnesty International's journalist of the year in 1994, for reporting on the civil war in Burundi, and was the first BBC journalist to report on the genocide in Rwanda.
+Image caption, He is pictured here working as a foreign correspondent in Baghdad
+George Maxwell Alagiah was born in Colombo, Sri Lanka, before moving to Ghana and then England in childhood.
+His main childhood memory of Sri Lanka was leaving it. His parents were Christian Tamils; the country, then called Ceylon, mired in ethnic violence.
+His father, Donald, was an engineer specialising in water distribution and irrigation. Feeling unwelcome and unsafe in his own land, he took his young family to Africa in search of a new and better life.
+The family initially prospered in Ghana but Alagiah's parents decided to educate their children in England. At the age of 11, his father dropped him off at boarding school in Portsmouth; they both had to hold back the tears.
+Image caption, Reporting from outside the Houses of Parliament the day after the 2010 general election
+His childhood of change and assimilation helped shape his personality and informed his professional judgement.
+There was some racism. He was almost the only boy of colour; there were "Bongo Bongo land" taunts in the showers. He gave up asking people to say his name correctly (hi
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://doi.org/10.4324%2F9781135000356-REM87-1
+https://www.bbc.co.uk/sport/football/66287307
+https://www.bbc.co.uk/news/articles/ce78ddyjl76o
+https://news.bbc.co.uk/onthisday/hi/dates/stories/july/24/
+https://www.bbc.com/news/uk-northern-ireland-10752632
+https://www.bbc.com/news/entertainment-arts-62219839
+https://www.nytimes.com/2016/07/26/arts/music/marni-nixon-singer-soprano-dies-86.html
+https://www.vanityfair.com/style/2015/07/graydon-carter-remembers-ingrid-sischy
+https://www.nytimes.com/2015/07/27/arts/television/peg-lynch-writer-and-star-of-early-situation-comedy-dies-at-98.html?_r=0
+https://www.vvdailypress.com/news/20170725/wonder-woman-director-has-ties-to-high-desert
+https://www.cleveland.com/expo/life-and-culture/erry-2018/07/bbd850ae356975/todays-top-celebrity-birthdays.html
+https://navylog.navymemorial.org/finn-john-0
+https://www.britannica.com/biography/Frank-Wedekind
+https://www.nfl.com/player/philliplindsay/2559947/profile
+https://www.onthisday.com/events/july/24
+https://sumo.or.jp/EnSumoDataRikishi/profile/3337/
+https://www.thecanadianencyclopedia.ca/en/article/mikael-kingsbury
+https://www.nrl.com/players/state-of-origin/queensland/valentine-holmes/
+https://web.archive.org/web/20150402151210/http://www.nayibbukele.com/nayib/biografia
+https://www.nayibbukele.com/nayib/biografia
+https://web.archive.org/web/20121129100410/http://www.rudaw.net/english/news/syria/4992.html
+https://www.rudaw.net/english/news/syria/4992.html
+https://www.earnthenecklace.com/dale-snodgrass-bio-age-wife-family/
+https://www.crocodilehunter.com.au/crocodile_hunter/about_steve_terri/family_biography.html
+https://aviation-safety.net/database/record.php?id=19990724-0
+https://web.archive.org/web/20090728072721/http://aviation-safety.net/database/record.php?id=20090724-0t
+https://aviation-safety.net/database/record.php?id=20090724-0t
+https://www.nytimes.com/2022/10/08/business/media/grace-glueck-dead.html
+https://archive.nytimes.com/learning.blogs.nytimes.com/on-this-day/july-24
+https://www.nytimes.com/2020/04/15/sports/football/willie-davis-dead.html
+https://www.cleveland.com/entertainment/2022/07/todays-famous-birthdays-list-for-july-24-2022-includes-celebrities-jennifer-lopez-elisabeth-moss.html
+https://www.netstate.com/states/government/mt_formergov.htm
+https://www.cdcr.ca.gov/news/2021/07/24/condemned-inmate-rodney-alcala-dies-of-natural-causes/
+https://www.olympedia.org/athletes/12293
+https://www.pro-football-reference.com/players/L/LondDr00.htm
+https://avherald.com/h?article=51b861c3&opt=0
+https://www.thejakartapost.com/indonesia/2024/07/24/former-vice-president-hamzah-haz-dies-at-84.html
+https://kp.ua/life/a694183-ushel-iz-zhizni-znamenityj-aviakonstruktor-eks-hendirektor-antonova-dmitrij-kiv
+https://www.nhl.com/sabres/player/ryan-johnson-8481564
+https://www.indiatoday.in/education-today/gk-current-affairs/story/james-chadwick-the-quiet-genius-who-discovered-the-neutron-2620115-2024-10-20
+https://www.news.com.au/world/california-shooter-elliot-rodgers-father-was-assistant-director-of-the-hunger-games/news-story/8922b1b250c78c02ad1111856bf61b34
+https://variety.com/2025/film/obituaries-people-news/manoj-kumar-dead-patriotic-films-1236359775/
+https://411mania.com/wrestling/hulk-hogan-icon-of-professional-wrestling-dead-at-71/
+https://www.themoscowtimes.com/2025/07/24/passenger-plane-crash-in-russias-far-east-kills-all-48-on-board-a89939
+https://www.parlament.gv.at/person/30685
+https://wikipedialibrary.wmflabs.org/partners/88/
+https://bioguide.congress.gov/search/bio/T000481
+https://www.biographi.ca/en/bio/mckenzie_nancy_8E.html
+https://www.nhl.com/player/jamie-langenbrunner-8459457
+https://www.nhl.com/player/patrice-bergeron-8470638
+https://www.nhl.com/player/nathan-gerbe-8471804
+https://www.nhl.com/penguins/player/trevor-van-riemsdyk-8477845
+https://www.britannica.com/biography/Joseph-Nicolas-Nicollet
+https://www.britannica.com/biography/Henrik-Pontoppidan
+https://www.britannica.com/biography/Alphonse-Mucha
+https://www.britannica.com/biography/Ernest-Bloch
+https://www.upi.com/Entertainment_News/2025/07/24/Famous-birthdays-for-July-24-Paul-Ben-Victor-Kristin-Chenoweth/8821753324420/
+https://www.britannica.com/biography/Gus-Van-Sant
+https://www.britannica.com/biography/Rose-Byrne
+https://www.britannica.com/biography/Cailee-Spaeny

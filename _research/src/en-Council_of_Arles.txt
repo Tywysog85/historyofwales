@@ -1,0 +1,105 @@
+=== SOURCE: https://doi.org/10.1093/ehr/xi.xliii.417 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fehr%2Fxi.xliii.417 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.ccel.org/ccel/schaff/hcc2.v.vi.xv.html
+TITLE: Philip Schaff: History of the Christian Church, Volume II: Ante-Nicene Christianity. A.D. 100-325 - Christian Classics Ethereal Library
+Philip Schaff: History of the Christian Church, Volume II: Ante-Nicene Christianity. A.D. 100-325 -
+Christian Classics Ethereal Library
+Contents
+loading…
+« Prev The Councils of Elvira, Arles, and Ancyra Next »
+§ 55. The Councils of Elvira, Arles, and Ancyra.
+Among the ante-Nicene Synods some were occasioned by the Montanist controversy in Asia Minor, some by the Paschal controversies, some by the affairs of Origen , some by the Novatian schism and the treatment of the Lapsi in Carthage and Rome, some by the controversies on heretical baptism (255, 256), three were held against Paul of Samosata in Antioch (264–269).
+In the beginning of the fourth century three Synods, held at Elvira, Arles, and Ancyra, deserve special mention, as they approach the character of general councils and prepared the way for the first oecumenical council. They decided no doctrinal question, but passed important canons on church polity and Christian morals. They were convened for the purpose of restoring order and discipline after the ravages of the Diocletian persecution. They deal chiefly with the large class of the Lapsed, and reflect the transition state from the ante-Nicene to the Nicene age. They are alike pervaded by the spirit of clericalism and a moderate asceticism.
+1. The Synod of Elvira (Illiberis, or Eliberis, probably on the site of the modern Granada) was held in 306, 256 256 Hefele, Gams, and Dale decide in favor of this date against the superscription which puts it down to the period of the Council of Nicaea (324). The chief reason is that Hosius, bishop of Cordova, could not be, present in 324 when he was in the Orient, nor at any time after 307, when he joined the company of Constantine as one of his private councillors. 56 and attended by nineteen bishops, and twenty-six presbyters, mostly from the Southern districts of Spain. Deacons and laymen were also present. The Diocletian persecution ceased in Spain after the abdication of Diocletian and Maximian Herculeus in 305; while it continued to rage for several years longer in the East under Galerius and Maximin. The Synod passed eighty-one Latin canons against various forms of heathen immorality then still abounding, and in favor of church discipline and austere morals. The Lapsed were forbidden the holy communion even in articulo mortis (can. 1). This is more severe than the action of the Nicene Synod. The thirty-sixth canon prohibits the admission of sacred pictures on the walls of the church buildings, 257 257 "Placuit picturas in ecclesia esse non debere, ne quod colitur et adoratur in parietibus depingatur.""There shall be no pictures in the church, lest what is worshipped [saints] and adored [God and Christ] should be depicted on the walls." 57 and has often been quoted by Protestants as an argument against image worship as idolatrous; while Roman Catholic writers explain it either as a prohibition of representations of the deity only, or as a prudential measure against heathen desecration of holy things. 258 258 The last is the interpretation of the canon by DeRossi, in Roma sotteranea, Tom. I., p. 97, and Hefele, I. 170. But Dale (p. 292 sqq.) thinks that it was aimed against the idolatry of Christians. 58 Otherwise the Synod is thoroughly catholic in spirit and tone. Another characteristic feature is the severity against the Jews who were numerous in Spain. Christians are forbidden to marry Jews. 259 259 The best accounts of the Synod of Elvira are given by Ferdinand de Mendoza, De confirmando Concilio IIIiberitano ad Clementem VIII., 1593 (reprinted in Mansi II. 57-397); Fr. Ant. Gonzalez, Collect. Can. Ecclesiae Hispaniae, Madrid, 1808, new ed. with Spanish version, 1849 (reprinted in Bruns, Bibl. Eccl. Tom. I. Pars II. 1 sqq.); Hefele, Conciliengesch. I. 148-192 (second ed., 1873; or 122 sqq., first ed.); Gams, Kirchengesch. von Spanien (1864), vol. II. 1-136; and Dale in his monograph on the Synod of Elvira, London, 1882. 59
+The leading genius of the Elvira Synod and the second in the list was Hosius, bishop of Corduba (Cordova), who also attended the Council of Nicaea as the chief representative of the West. He was native of Cordova, the birth-place of Lucan and Seneca, and more than sixty years in the episcopate. Athanasius calls him a man holy in fact as well as in name, and speaks of his wisdom in guiding synods. As a far-seeing statesman, he seems to have conceived the idea of reconciling the empire with the church and influenced the mind of Constantine in that direction. He is one of the most prominent links between the age of persecution and the age of imperial Christianity. He was a strong defender of the Nicene faith, but in his extreme old age he wavered and signed an Arian formula. Soon afterwards he died, a hundred years old (358).
+2. The first Council of Arles in the South of France 260 260 Concilium Arelatense, from Arelate or Arelatum Sextanorum, one of the chief Roman cities in South-Eastern Gaul, where Constantine at one time resided,
+
+=== SOURCE: https://www.fourthcentury.com/index.php/the-council-of-arles-ad-314
+TITLE: Fourth Century Christianity » The Council of Arles (AD 314)
+(opened as https://www.fourthcentury.com/the-council-of-arles-ad-314/)
+Fourth Century Christianity » The Council of Arles (AD 314)
+Home
+Wisconsin Lutheran College
+Asia Lutheran Seminary
+Fourth Century Christianity
+"What did the Fathers do except seek and present the clear and open testimonies of Scripture?" — Martin Luther, Against Latomus (1521)
+The Council of Arles (AD 314)
+GlenThompson on 25 Jul 2008 -->
+Date 1 August 314
+Location Arles (in modern-day France)
+Number of Participants either 26, 33 (according to Letter to Sylvester ), or 44
+Regions Represented “a great many different places” (according to Constantine’s letter)
+Summoned by Constantine
+Chaired by Marinus of Arles
+Key Participants Constantine, Bishop Marinus of Arles, Bishop Chrestus of Syracuse, Caecilian of Carthage, the presbyters Claudian and Vitus and the deacons Eugenius and Cyriacus all of Rome
+Key Issues Donatist schism
+Key Events reaffirmed the council of Rome (313); reaffirmed Caecilian’s innocence; matters of discipline; date for Easter; clergy forbidden to transfer; usury forbidden; deposition of traditores ; quorums for episcopal consecration established; deacons forbidden to celebrate the Lord’s Supper; restrictions laid out for the vocations of Christian laity
+Primary Source Descriptions Eusebius, Church History , 10.5.21-24
+Constantine called this council to deal with the Donatist problems of Carthage. The Donatists had been angered by the quick election of Caecilian as bishop of Carthage in 311 with only three bishops officiating, and one of those a traditor (that is, someone who handed over copies of the Scriptures to be destroyed by the authorities during persecution). Constantine appointed bishop Miltiades of Rome together with four Gallic bishops to review the controversy surrounding Caecilian. At Rome , they ruled in his favor in 313. Still dissatisfied, the Donatists demanded a more impartial hearing. Constantine agreed and called the West’s first inter-provincial council to meet on August 1, 314 at Arles in southern France. At least thirty-three bishops (three from Britain!) and sixteen other clergy were present.
+Surviving Documents:
+Constantine’s Summons to the Council
+Letter to Sylvester
+Canons of Arles
+History:
+Constantine called this council to deal with the Donatist problems of Carthage. The Donatists had been angered by the quick election of Caecilian as bishop of Carthage in 311 with only three bishops officiating, and one of those a traditor (that is, someone who handed over copies of the Scriptures to be destroyed by the authorities during persecution). Constantine appointed bishop Miltiades of Rome together with four Gallic bishops to review the controversy surrounding Caecilian. At Rome , they ruled in his favor in 313. Still dissatisfied, the Donatists demanded a more impartial hearing. Constantine agreed and called the West’s first inter-provincial council to meet on August 1, 314 at Arles in southern France. At least thirty-three bishops (three from Britain!) and sixteen other clergy were present.
+The invitation (or more correctly “order”) of Constantine to Chrestus of Syracuse has been preserved by Eusebius. The bishop is told to choose two presbyters to take with him. The three of them and three servants were given access to the imperial transportation system for their journey ( Church History, 10.5.21-24.). Pope Sylvester did not attend himself but was represented by the presbyters Claudian and Vitus and the deacons Eugenius and Cyriacus. The host bishop, Marinus of Arles, one of the four Gallic bishops who had reviewed the case with Miltiades the preceding year, chaired the assembly. Constantine was himself present.
+The council vindicated the election of Caecilian by ruling that an election by three bishops was valid ( Canon 20 ) and that the presence of a traditor among the ordaining bishops did not invalidate the act ( Canon 14 ). It further spoke out against the Donatist practice of re-baptizing heretics and the lapsed ( Can o n 9 ). However, the council also took the opportunity to make pronouncements on a wide variety of issues involving church discipline, prerogatives and limitations of various clergy, and other ecclesiastical practices and abuses. Constantine is perhaps given a vote-of-confidence in Canon 3.
+Sylvester of Rome did not take part in Council of Arles himself “reflecting a practice established during the 3rd century for ‘le pasteur’ himself to participate only in assemblies gathered in his own city… Officially, the Roman bishop explained that, as guardian of a tradition, he was not able to leave Rome, Seat of the Apostles.” (Pietri, p. 168). Others see his absence as due to having newly been elected (so Caspar, p.115) or other difficulties at Rome (cf. Monachino, p. 18).
+Importance:
+“Apart from the Council of Arles there was practically no canon law in the West, except those decrees of custom vaguely referred to as “the ecclesiastical canon”. In practice it is probable that all the more serious matters came before the Pope, and the evolution of a system
+
+=== SOURCE: https://www.fourthcentury.com/arles-314-canons/
+TITLE: Fourth Century Christianity » The Canons from the Council of Arles (A.D. 314)
+Fourth Century Christianity » The Canons from the Council of Arles (A.D. 314)
+Home
+Wisconsin Lutheran College
+Asia Lutheran Seminary
+Fourth Century Christianity
+"What did the Fathers do except seek and present the clear and open testimonies of Scripture?" — Martin Luther, Against Latomus (1521)
+The Canons from the Council of Arles (A.D. 314)
+GlenThompson on 25 Jul 2008 -->
+Council of Arles:
+Introductory Essay
+Constantine’s letter
+Letter to Sylvester
+Canons of Arles
+hi mom
+Incipit:
+Quid decreuerimus
+Date:
+314
+Ancient Source:
+Select manuscripts from various collections of canon law, including the Corbie, Diessen, Koln, and Rheims collections, and others.
+Modern edition used:
+C. Munier, Concilia Galliae a.314-a.506 , (Turnhout: Brepols 1963), pp. 9-13
+Note: In the manuscript tradition there is slight variation in the numbering of canons 9-17, as noted below .
+The assembly of bishops who were gathered at the town of Arles, to our lord and most holy brother Sylvester:
+That which we in common council have decreed, we hereby make known to your most esteemed person, so that also <all> the bishops might know what ought to be observed in the future.
+1. In the first place, concerning the celebration of Easter Sunday: That it be observed by us on one day and at one time in all the earth, and that you should send out letters to all, as is the custom.
+2. Concerning those who have been ordained ministers in certain places: They are to continue to serve in those same places.
+3. Concerning those who lay down their weapons in peacetime, [1] be it resolved that they be excluded from fellowship.
+4. Concerning charioteers who are among the faithful, be it resolved that as long as they continue to drive in chariot races they be excluded from fellowship.
+5. Concerning actors, be it further resolved that as long as they continue to carry on that occupation they be excluded from fellowship.
+6. Concerning those who in time of sickness wish to confess the faith, be it resolved that they ought to receive the laying on of hands.
+7. Concerning officials who are among the faithful who serve in the government, be it is resolved thus, that when they are transferred, they should receive letters of reference from their churches, so that, therefore, in whatever places they serve, they can be cared for by the bishop of that place, and when they begin to act against the church’s discipline, that only then they be excluded from fellowship.
+8. Similarly also concerning those who wish to pursue a public career.
+9 (8). Concerning the Africans who use their own special law in that they practice rebaptism, it is resolved that if any come to the church from heresy, they question him on the creed (used at his baptism), and if they consider him to have been baptized into the Father and the Son and the Holy Spirit, let him only receive the laying on of hands so that he receive the Holy Spirit; but if when questioned he does not solemnly confess this Trinity, let him be baptized.
+10 (9). Concerning those who carry letters from the confessors, be it resolved that, when they have handed over those letters, they receive other letters of reference.
+11 (10). Concerning those who apprehend their wives in adultery, and the same persons are faithful youths and are prevented from marrying (again), be it resolved that, as much as is able, they be counseled not to take other wives while their own wives are still living, even if the latter are adulterous.
+12 (11). Concerning young women among the faithful who are getting married to unbelievers, be it resolved that they be excluded from fellowship for a considerable period of time.
+13 (12). Concerning clergy who lend money at interest, be it resolved that, in accordance with the divinely given model, they be excluded from fellowship.
+14 (13). Concerning those who are said to have handed over the Holy Scriptures or sacred vessels or the names of their brothers, be it resolved by us that any of those who from the public records, not from words alone, are discovered to have done so be removed from the office of the clergy. But if that same person who was exposed has ordained others, and the affairs of those ordained are all in order, let their ordination not be revoked. And whereas there were many who seemed to fight against the church and who thought they could disprove the accusations made against them by the testimony of paid witnesses they should not be cast out altogether, but only, as stated above, if their guilt is shown by public records. [2]
+15 (14). Concerning those who have falsely accused their brothers, be it resolved that they not be given fellowship as long as they live.
+16 (15). Concerning deacons who we have learned are conducting services in many places, be it resolved that this ought to happen as little as possible.
+17 (16). Concerning those who have been excluded from fellowship because of their own wrongdoing, be it resolved thus, that in whatever place they have been excluded, they must be re-admitt
+
+=== SOURCE: https://scholar.google.com/scholar?q=%22Synod+of+Arles%22 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.google.com/search?as_eq=wikipedia&q=%22Synod+of+Arles%22
+https://www.google.com/search?tbm=nws&q=%22Synod+of+Arles%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Synod+of+Arles%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Synod+of+Arles%22+-wikipedia
+https://www.newadvent.org/cathen/01727b.htm

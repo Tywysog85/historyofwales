@@ -1,0 +1,768 @@
+=== SOURCE: https://newspapers.library.wales/view/3576360/3576365/46/revival FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://journals.library.wales/view/1073091/1073092/315#?sf=1&m=&h=%22Henry%20Scale%22&cv=314&xywh=-2619,-15,7639,3974 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://journals.library.wales/view/1073091/1077647/384#?sf=1&m=9&h=Merthyr%20election%20of%201835&cv=383&xywh=-2566,-129,7594,3950 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/b20421850
+TITLE: Report to the General Board of Health on a preliminary inquiry into the sewerage, drainage, and supply of water, and the sanitary condition of the inhabitants of the inhabitants of the parish of Aberdare in the county of Glamorgan [electronic resource] : Rammell, Thomas Webster : Free Download, Borrow, and Streaming : Internet Archive
+Report to the General Board of Health on a preliminary inquiry into the sewerage, drainage, and supply of water, and the sanitary condition of the inhabitants of the inhabitants of the parish of Aberdare in the county of Glamorgan [electronic resource]
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Report to the General Board of Health on a preliminary inquiry into the sewerage, drainage, and supply of water, and the sanitary condition of the inhabitants of the inhabitants of the parish of Aberdare in the county of Glamorgan [electronic resource]
+by
+Rammell, Thomas Webster ; Great Britain. General Board of Health
+Publication date
+1853
+Topics
+Public Health , Sanitation , Water Supply
+Publisher
+London : Printed by George E. Eyre and William Spottiswoode ... for Her Majesty's Stationery Office
+Collection
+wellcomelibrary ; ukmhl ; medicalheritagelibrary ; europeanlibraries ; medicallibrary
+Contributor
+Wellcome Library
+Language
+English
+Rights
+This work is available under the Creative Commons, Public Domain Mark
+Item Size
+249.9M
+At head of title: Public Health Act (11 & 12 Vict. Cap. 63)
+Notes
+Title and copyright are on cover. Very tight gutters
+Addeddate
+2014-10-20 13:02:28.832495
+Associated-names
+Great Britain. General Board of Health
+Barcode
+22101928214
+Bookplateleaf
+0008
+Collection_added
+medicallibrary
+External-identifier
+urn:oclc:record:903997414
+Foldout_seconds
+732
+Foldoutcount
+1
+Identifier
+b20421850
+Identifier-ark
+ark:/13960/t3vt4ps6n
+Invoice
+1008
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Openlibrary_edition
+OL33065910M
+Openlibrary_work
+OL24875447W
+Page-progression
+lr
+Page_number_confidence
+73
+Page_number_module_version
+1.0.3
+Pages
+35
+Ppi
+300
+Scandate
+20141029104712
+Scanningcenter
+euston
+Shelfmark
+16326
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+757
+Views
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+BACKUP download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+REPUBLISHER PROXY TAR download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TEXT download
+download 1 file
+TITLE PAGE DETECTION LOG download
+download 1 file
+TORRENT download
+download 1 file
+TTSCRIBE PREIMAGE ZIP download
+download 31 Files
+download 17 Original
+SHOW ALL
+IN COLLECTIONS
+Wellcome Library
+UK Medical Heritage Library
+Medical Heritage Library
+European Libraries
+Medical Library
+Uploaded by
+associate-rosie-curran@archive.org
+on October 20, 2014
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/chapelsinvalleys0000rees
+TITLE: Chapels in the valley : a study in the sociology of Welsh nonconformity : Rees, D. Ben (David Ben) : Free Download, Borrow, and Streaming : Internet Archive
+Chapels in the valley : a study in the sociology of Welsh nonconformity
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Chapels in the valley : a study in the sociology of Welsh nonconformity
+by
+Rees, D. Ben (David Ben)
+Publication date
+1975
+Topics
+Coal miners -- Wales -- Aberdare , Sociology, Christian -- Wales -- Aberdare , Aberdare, Wales -- Religious life and customs , Aberdare, Wales -- Social conditions
+Publisher
+Upton : Ffynnon Press
+Collection
+trent_university ; internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+726.7M
+222 p., [16] p. of plates : 23 cm
+Includes index
+Bibliography: p. 216-218
+Access-restricted-item
+true
+Addeddate
+2019-08-29 01:01:23
+Bookplateleaf
+0003
+Boxid
+IA1650311
+Camera
+Sony Alpha-A6300 (Control)
+External-identifier
+urn:oclc:record:1148196335
+urn:lcp:chapelsinvalleys0000rees:lcpdf:d76ff9dc-97ec-4c60-aee3-c51b71ad64a7
+urn:lcp:chapelsinvalleys0000rees:epub:e6494459-3acd-4a1f-bb7d-5a3495726459
+Foldoutcount
+0
+Grant_report
+Arcadia
+Identifier
+chapelsinvalleys0000rees
+Identifier-ark
+ark:/13960/t4rk29v3q
+Invoice
+1853
+Isbn
+0902158082
+Lccn
+76368793 //r85
+Ocr_converted
+abbyy-to-hocr 1.1.20
+Ocr_module_version
+0.0.17
+Old_pallet
+IA13749
+Openlibrary_edition
+OL4941374M
+Openlibrary_work
+OL14870263W
+Page_number_confidence
+95
+Page_number_module_version
+1.0.5
+Pages
+244
+Ppi
+300
+Republisher_date
+20190831102200
+Republisher_operator
+associate-loida-sulit@archive.org
+Republisher_time
+476
+Scandate
+20190829023951
+Scanner
+station23.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+trent
+Scribe3_search_id
+0116301507129
+Tts_version
+2.1-final-6-g58a4a27
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+82
+Previews
+4
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Trent University Library Donation
+Internet Archive Books
+Uploaded by
+station23.cebu
+on August 29, 2019
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/cu31924028053902/page/n9/mode/2up
+TITLE: The scenery, antiquities, and biography, of South Wales; from materials collected during two excursions in the year 1803 : Malkin, Benjamin Heath, 1769-1842 : Free Download, Borrow, and Streaming : Internet Archive
+The scenery, antiquities, and biography, of South Wales; from materials collected during two excursions in the year 1803
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The scenery, antiquities, and biography, of South Wales; from materials collected during two excursions in the year 1803
+by
+Malkin, Benjamin Heath, 1769-1842
+Publication date
+1804
+Topics
+Wales, South -- Description and travel
+Publisher
+London, Printed for T. N. Longman and O. Rees
+Collection
+cornell ; americana
+Contributor
+Cornell University Library
+Language
+English
+Item Size
+923.8M
+The metadata below describe the original scanning. Follow the "All Files: HTTP" link in the "View the book" box to the left to find XML files that contain more metadata about the original images and the derived formats (OCR results, PDF etc.). See also the What is the directory structure for the texts? FAQ for information about file content and naming conventions.
+Rare Annex copy 1: Gift of Henry Williams Sage
+vii, 634 p. 28 cm
+Addeddate
+2009-11-01 23:22:58
+Bookplateleaf
+0003
+Camera
+EOS-1DS MARK ll
+Foldoutcount
+0
+Identifier
+cu31924028053902
+Identifier-ark
+ark:/13960/t2g73zh9w
+Lcamid
+332246
+Ocr
+ABBYY FineReader 8.0
+Ocr_converted
+abbyy-to-hocr 1.1.11
+Ocr_module_version
+0.0.14
+Openlibrary_edition
+OL24180922M
+Openlibrary_work
+OL18084707W
+Page_number_confidence
+96
+Page_number_module_version
+1.0.5
+Pages
+690
+Pdf_module_version
+0.0.23
+Ppi
+300
+Rcamid
+325521
+Scandate
+20080621103337
+Scanner
+Kirtas APT 2400
+Worldcat (source edition)
+6594538
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+1,509
+Views
+1
+Favorite
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+RAW CORNELL BOOK ZIP download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 21 Files
+download 8 Original
+SHOW ALL
+IN COLLECTIONS
+Cornell University Library
+Uploaded by
+hank_b
+on November 12, 2009
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/bwb_KU-259-128/page/286/mode/2up
+TITLE: The Story of breconshire : Matthew Owen : Free Download, Borrow, and Streaming : Internet Archive
+The Story of breconshire
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The Story of breconshire
+by
+Matthew Owen
+Publication date
+1911
+Collection
+internetarchivebooks
+Contributor
+Internet Archive
+Language
+English
+Item Size
+578.3M
+Addeddate
+2025-08-15 00:18:05
+Autocrop_version
+0.0.18_books-serials-20230720-0.3
+Boxid
+IA41709310
+Camera
+Sony Alpha-A6300 (Control)
+External-identifier
+urn:lcp:bwb_KU-259-128:epub:e3912bc5-9479-47bf-9f76-70c666a1ec74
+urn:lcp:bwb_KU-259-128:lcpdf:09fe12bb-dda8-4119-9f10-e8445d1ed9c7
+Foldoutcount
+0
+Identifier
+bwb_KU-259-128
+Identifier-ark
+ark:/13960/s2kf5f72kf6
+Image_count
+308
+Ocr
+tesseract 5.3.0-6-g76ae
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9038
+Ocr_module_version
+0.0.21
+Ocr_parameters
+-l eng
+Old_pallet
+IA-CB-0000504
+Page-progression
+lr
+Page_number_confidence
+99
+Page_number_module_version
+1.0.5
+Pages
+310
+Pdf_degraded
+invalid-jp2-headers
+Pdf_module_version
+0.0.25
+Ppi
+360
+Rcs_key
+27010
+Republisher_date
+20250814164936
+Republisher_operator
+associate-mariel-franco@archive.org
+Republisher_time
+421
+Scandate
+20250807164909
+Scanner
+station04.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+bwb
+Scribe3_search_id
+KU-259-128
+Tts_version
+6.12-initial-133-g70b4a4ad
+Show More
+Show Less
+plus-circle Add Review
+comment
+Reviews
+126
+Views
+1
+Favorite
+DOWNLOAD OPTIONS
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+PNG download
+download 1 file
+REPUBLISHER CORRECTIONS PROCESSING LOG download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TITLE PAGE DETECTION LOG download
+download 1 file
+TORRENT download
+download 26 Files
+download 10 Original
+SHOW ALL
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station04.cebu
+on August 7, 2025
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://lux.collections.yale.edu/view/place/c9d4feab-f328-4416-a385-f05eca349580 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://news.bbc.co.uk/1/hi/wales/8346748.stm
+TITLE: BBC NEWS | UK | Wales | Old tracks could see trains again
+(opened as http://news.bbc.co.uk/2/hi/uk_news/wales/8346748.stm)
+BBC NEWS | UK | Wales | Old tracks could see trains again
+BBC News Updated every minute of every day
+One-Minute World News
+News Front Page
+Africa
+Americas
+Asia-Pacific
+Europe
+Middle East
+South Asia
+UK
+England
+Northern Ireland
+Scotland
+Wales
+UK Politics
+Education
+Magazine
+Business
+Health
+Science & Environment
+Technology
+Entertainment
+Also in the news
+-----------------
+Video and Audio
+-----------------
+Programmes
+Have Your Say
+In Pictures
+Country Profiles
+Special Reports
+Related BBC sites
+Sport
+Weather
+On This Day
+Editors' Blog
+BBC World Service
+Page last updated at 12:56 GMT, Friday, 6 November 2009
+E-mail this to a friend
+Printable version
+Old tracks could see trains again
+The lines being examined closed to passengers in the 1960s
+Passenger lines axed from the rail network under the Beeching reforms in the 1960s could once again see trains. The Welsh Assembly Government has asked Network Rail to conduct feasibility studies on two former track stretches.
+The lines are on old sections between Llangefni on Anglesey and Bangor, and between Aberdare and Hirwaun in the Cynon valley in south Wales.
+In both cases, while the routes were closed, the disused rail tracks still remain in place.
+"This could provide an economic stimulus for Anglesey and further proposals to extend passenger traffic between Llangefni and Amlwch," responded the leader of Anglesey council, Coun Clive McGregor.
+"We support the concept and would be prepare to play our part in facilitating the process.
+"I have personally received a number of positive comments from members of the public who visit the Island that a steam heritage railway would be a major tourist attraction for Anglesey."
+The decision to commission a feasibility study was revealed by the Deputy First Minister, Ieuan Wyn Jones, as he addressed the assembly's enterprise and learning committee in October.
+Exisiting tracks
+He said the two sections of line were of particular interest, because the tracks had not been ripped up when original passenger services closed.
+"What we are doing here is, rather than thinking - at present, anyway - about areas where the track has been removed, we are looking at areas where the track is still in place and it is easier to introduce new services," the minister said.
+"There may be other areas in Wales where we might feel, at some point, that it is worth looking at such services, where a track is in existence but where there are no services."
+The original Llangefni rail station was part of the Anglesey central line running from Gaerwen to Amlwch on the island, dating back to the 1860s.
+It was closed to passenger services in 1964 as part of the massive cuts imposed by the Beeching review of rail transport, though continued to operate as a freight stop until the 1990s.
+Like Llangefni, Hirwaun also fell victim to the Beeching axe. But it too maintained a freight role, carrying coal from Tower Colliery.
+Network Rail has already began work on gathering evidence for its study, beginning with cutting away vegetation on track sections to examine the condition of rails and track bedding.
+Its report is expected to be published next year, before any business cases to reopen the lines are then developed.
+Bookmark with:
+Delicious
+Digg
+reddit
+Facebook
+StumbleUpon
+What are these?
+E-mail this to a friend
+Printable version
+Print Sponsor
+North West Wales
+Find out more about what is going on across the region
+South East Wales
+Find out more about what is going on across the region
+SEE ALSO
+�5m cash boost plan for railway
+08 Aug 09 |
+Mid Wales
+Electric rail 'boost for service'
+23 Jul 09 |
+Wales
+Study after railway station plea
+24 Jun 09 |
+Mid Wales
+Millionth passenger for rail link
+20 Oct 09 |
+Wales
+Trains return after 46 years
+06 Feb 08 |
+Wales
+Ebbw Vale train link restored
+28 Sep 06 |
+Wales
+RELATED INTERNET LINKS
+Welsh Assembly Government
+Network Rail
+The BBC is not responsible for the content of external internet sites
+TOP WALES STORIES
+Admission over NHS 'underfunding'
+Farmers' 'badger cull disaster'
+Funeral of family after home fire
+MOST POPULAR STORIES NOW
+SHARED
+READ
+WATCHED/LISTENED
+Tourists flock to 'Jesus's tomb' in Kashmir
+Most popular now, in detail
+SHARED
+READ
+WATCHED/LISTENED
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+Most popular now, in detail
+SHARED
+READ
+WATCHED/LISTENED
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+BBC News
+Indonesia's female 'devil wheel' riders
+BBC News
+BBC News
+BBC News
+Most popular now, in detail
+FEATURES, VIEWS, ANALYSIS
+Ghost town
+Has China's housing bubble burst?
+The guerilla plant
+How the world's oldest clove tree defied an empire
+Walking away
+Why Royal Ballet principal Sergei Polunin quit
+Skip to top
+PRODUCTS & SERVICES
+E-mail news
+Mobiles
+Widgets & Alerts
+News feeds
+Podcasts
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.alangeorge.co.uk/cyfarthfa_ironworks.htm
+https://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11124640&c=Hirwaun&d=16&e=62&g=6494806&i=1001x1003x1032x1004&m=0&r=1&s=1447675728057&enc=1
+https://datasyllwr.llgc.org.uk/journals/pdf/AWJAJ003030.pdf
+https://www.pash-classics.com/blog/le-corbusier-enfant-terrible-of-modernist-architecture.html
+https://website.hirwaunhistorical.org.uk/churches-and-chapels/saint-therese-of-lisieux/
+https://www.hirwaunhistorical.org.uk/
+https://www.nli.org.il/en/authorities/987007494371605171
+https://streetmap.co.uk/grid/296600_205500_120
+https://babel.hathitrust.org/cgi/pt?id=nnc1.1000412880&seq=9&q1=

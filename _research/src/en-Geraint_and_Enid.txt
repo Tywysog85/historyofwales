@@ -1,0 +1,7 @@
+=== SOURCE: https://scholar.google.com/scholar?q=%22Three+Welsh+Romances%22 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.google.com/search?as_eq=wikipedia&q=%22Three+Welsh+Romances%22
+https://www.google.com/search?tbm=nws&q=%22Three+Welsh+Romances%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Three+Welsh+Romances%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Three+Welsh+Romances%22+-wikipedia

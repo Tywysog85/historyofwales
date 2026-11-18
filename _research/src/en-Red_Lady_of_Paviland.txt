@@ -1,0 +1,365 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/106753 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.britarch.ac.uk/ba/ba61/feat3.shtml FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.oum.ox.ac.uk/learning/pdfs/buckland.pdf FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20060228141222/http://www.britarch.ac.uk/ba/ba61/feat3.shtml FAILED <urlopen error timed out>
+
+=== SOURCE: https://web.archive.org/web/20180422005923/http://www.oum.ox.ac.uk/learning/pdfs/buckland.pdf FAILED <urlopen error timed out>
+
+=== SOURCE: https://doi.org/10.1038%2F485027a
+TITLE: Archaeology: Date with history | Nature
+(opened as https://www.nature.com/articles/485027a?error=cookies_not_supported&code=03c86a36-3541-4773-a974-6786eabe03c0)
+A Correction to this article was published on 09 May 2012
+This article has been updated
+By revamping radiocarbon dating, Tom Higham is painting a new picture of humans' arrival in Europe.
+This is a preview of subscription content, access via your institution
+Access options
+Access through your institution
+Subscribe to this journal
+Receive 51 print issues and online access
+$199.00 per year
+only $3.90 per issue
+Learn more
+Buy this article
+Purchase on SpringerLink
+Instant access to the full article PDF.
+USD 39.95
+Prices may be subject to local taxes which are calculated during checkout
+Explore related subjects
+Discover the latest articles and news in related subjects.
+Archaeology
+Paleoanthropology and Archaeological Taphonomy
+Change history
+03 May 2012
+This article incorrectly located the University of Waikato in Wellington instead of Hamilton. This has now been corrected.
+References
+Oakley, K. P. Antiquity 42 , 306–307 (1968).
+Article
+Google Scholar
+Hedges, R. E. M., Housley, R. A., Law, I. A. &amp; Bronk Ramsey, C. Archaeometry 31 , 207–234 (1989).
+Article
+Google Scholar
+Nyerup, R. Oversyn over foedrelandets mindesmaerker fra oldtiden (1806).
+Google Scholar
+Anderson, E. C. et al. Science 105 , 576–577 (1947).
+Article
+ADS
+CAS
+Google Scholar
+Higham, T. et al. Nature 479 , 521–524 (2011).
+Article
+ADS
+CAS
+Google Scholar
+Hedges, R. et al. Archaeometry 31 , 207–234 (1989).
+Article
+Google Scholar
+Benazzi, S. et al. Nature 479 , 525–528 (2011).
+Article
+ADS
+CAS
+Google Scholar
+Higham, T. et al. Proc. Natl Acad. Sci. USA 103 , 553–557 (2006).
+Article
+ADS
+CAS
+Google Scholar
+Pinhasi, R. et al. Proc. Natl Acad. Sci. USA 108 , 8611–8616 (2011).
+Article
+ADS
+CAS
+Google Scholar
+Finlayson, C. et al. Nature 443 , 850–853 (2006).
+Article
+ADS
+CAS
+Google Scholar
+Higham, T. et al. Proc. Natl Acad. Sci. USA 107 , 20234–20239 (2010).
+Article
+ADS
+CAS
+Google Scholar
+Caron, F. et al. PLoS ONE 6 , e21545 (2011).
+Article
+ADS
+CAS
+Google Scholar
+Higham, T. et al. Before Farming 2011/2012 , 1 (2011).
+Google Scholar
+Krause, J. et al. Nature 464 , 894–897 (2010).
+Article
+ADS
+CAS
+Google Scholar
+Derevianko, A. et al. Archaeol. Ethnol. Anthropol. Eurasia 34 , 13–25 (2008).
+Article
+Google Scholar
+Download references
+Authors Ewen Callaway View author publications
+Search author on: PubMed Google Scholar
+Additional information
+See Editorial
+page 6
+Related links
+Related links
+Related links in Nature Research
+Step by step around the globe 2012-May-02
+Human migrations: Eastern odyssey 2012-May-02
+Evolution: What makes a modern human 2012-May-02
+Ancient migration: Coming to America 2012-May-02
+Young Americans 2012-May-02
+Ancient DNA reveals secrets of human history 2011-Aug-09
+Europeans never had Neanderthal neighbours 2011-May-09
+Fossil finger points to new human species 2010-Mar-24
+Footprint claims get stamped on 2005-Nov-30
+Related external links
+Ancient Human Occupation of Britain Project
+Rights and permissions
+Reprints and permissions
+About this article
+Cite this article
+Callaway, E. Archaeology: Date with history.
+Nature 485 , 27–29 (2012). https://doi.org/10.1038/485027a
+Download citation
+Published : 02 May 2012
+Issue date : 03 May 2012
+DOI : https://doi.org/10.1038/485027a
+Share this article
+Anyone you share the following link with will be able to read this content:
+Get shareable link Sorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+Provided by the Springer Nature SharedIt content-sharing initiative
+
+=== SOURCE: https://doi.org/10.1080%2F00438243.2011.624725 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1017%2FS0003598X00099749
+TITLE: Radiocarbon chronology for the Early Gravettian of northern Europe: new AMS determinations for Maisières-Canal, Belgium | Antiquity | Cambridge Core
+(opened as https://www.cambridge.org/core/journals/antiquity/article/abs/radiocarbon-chronology-for-the-early-gravettian-of-northern-europe-new-ams-determinations-for-maisierescanal-belgium/6EAC3ABD991AF934D9DCBE3980ADD99E)
+Radiocarbon chronology for the Early Gravettian of northern Europe: new AMS determinations for Maisières-Canal, Belgium | Antiquity | Cambridge Core
+Search
+Institution Login
+Search
+Hostname: page-component-7b7567c8c-wxvwp Total loading time: 0 Render date: 2026-11-17T08:18:14.976Z Has data issue: false hasContentIssue false
+Home
+> Journals
+> Antiquity
+> Volume 84 Issue 323
+> Radiocarbon chronology for the Early Gravettian of...
+English
+Français
+Antiquity
+Article contents
+Abstract
+Footnotes
+References
+Radiocarbon chronology for the Early Gravettian of northern Europe: new AMS determinations for Maisières-Canal, Belgium
+Published online by Cambridge University Press: 02 January 2015
+R.M. Jacobi ,
+T.F.G. Higham ,
+P. Haesaerts ,
+I. Jadin and
+L.S. Basell
+Show author details
+R.M. Jacobi Affiliation: 1Department of Prehistory and Europe, Franks House, The British Museum, London N1 5QJ, UK and Department of Palaeontology, The Natural History Museum, London SW7 5BD, UK
+T.F.G. Higham Affiliation: 2Oxford Radiocarbon Accelerator Unit, RLAHA, Dyson Perrins Building, University of Oxford, Oxford OX1 3QY, UK
+P. Haesaerts Affiliation: 3Royal Belgian Institute of Natural Sciences, rue Vautier 29, 1000 Brussels, Belgium
+I. Jadin Affiliation: 3Royal Belgian Institute of Natural Sciences, rue Vautier 29, 1000 Brussels, Belgium
+L.S. Basell Affiliation: 2Oxford Radiocarbon Accelerator Unit, RLAHA, Dyson Perrins Building, University of Oxford, Oxford OX1 3QY, UK
+Article
+Metrics
+Article contents Abstract
+Footnotes
+References
+Get access Share
+Cite Rights & Permissions [Opens in a new window]
+Abstract
+The authors explore the arrival of the earliest Gravettian in north-west Europe, using new high precision radiocarbon dates for bone excavated at Maisières-Canal in Belgium to define a short-lived occupation around 33 000 years ago. The tanged points in that assemblage have parallels in British sites, including Goat's Hole (Paviland). This is the site of the famous ochred burial of a young adult male, confusingly known as the ‘Red Lady’, now dated to around 34 000 BP. The new results demonstrate that this British ‘rich burial’ and the Gravettian with tanged points may belong to two different occupation horizons separated by a cold spell.
+Keywords
+Europe Maisières-Canal Upper Palaeolithic Gravettian tanged points GS 6 radiocarbon dating
+Information
+Type Research
+Information Antiquity , Volume 84 , Issue 323 , March 2010 , pp. 26 - 40
+DOI: https://doi.org/10.1017/S0003598X00099749 [Opens in a new window]
+Copyright Copyright © Antiquity Publications Ltd 2010
+Access options
+Get access to the full version of this content by using one of the access options below. (Log in options will check for institutional or personal access. Content may require purchase if you do not have access.) Article purchase
+Temporarily unavailable
+Footnotes
+†Deceased 2009
+References
+Aldhouse-Green , S. (ed.) 2000 . Paviland Cave and the ‘Red Lady’: a definitive report . Bristol : Western Academic & Specialist Press . Google Scholar
+Andersen , K.K. , Svensson , A. , Johnsen , S.J. , Rasmussen , S.O. , Bigler , M. , Rothlisberger , R. , Ruth , U. , Siggaard-Andersen , M.-L. , Steffensen , J.P. , Dahl-Jensen , D. , Vinther , B.M. & Clausen , H.B. . 2006 . The Greenland ice core chronology 2005, 15-42 ka. Part 1: constructing the time scale . Quaternary Science Reviews 25 ( 23-24 ): 3246 – 3257 . CrossRef Google Scholar
+Bosselin , B. & Djindjian , F. . 1994 . La chronologie du Gravettien français . Préhistoire Européenne 6 : 77 – 115 . Google Scholar
+Bronk Ramsey , C. 2001 . Development of the radiocarbon calibration program OxCal . Radiocarbon 43 ( 2A ): 355 – 363 . CrossRef Google Scholar
+Bronk Ramsey , C. , Higham , T.F.G. , Bowles , A. & Hedges , R. . 2004 . Improvements to the pretreatment of bone at Oxford . Radiocarbon 46 ( 1 ): 155 – 163 . CrossRef Google Scholar
+Buck , C.E. , Cavanagh , W.G. & Litton , C.D. . 1996 . Bayesian approach to interpreting archaeological data . Chichester : John Wiley & Sons . Google Scholar
+Buckland , W. 1823 . Reliquiae Diluvianae, or observations on the organic remains contained in caves, fissures, and diluvial gravel, and on other geological phenomena, attesting the action of an universal deluge . London : John Murray . Google Scholar
+Campbell , J.B. 1980 . Le problème des subdivisions du Paléolithique supérieur britannique dans son cadre européen . Bulletin de la Société royale belge d'Anthropologie et de Préhistoire 91 : 39 – 77 . Google Scholar
+De Heinzelin , J. 1971 . Le gisement périgordien de Maisières-Canal (1966). Bulletin de la Société royale belge d'Anthropologie et de Préhistoire 82 : 63 – 76 . Google Scholar
+De Heinzelin , J. 1973 . L'industrie du site paléolithique de Maisières-Canal (Mémoires de L'Institut royal des Sciences naturelles de Belgique 171). Brussels : Institut royal des Sciences naturelles de Belgique . Google Scholar
+Desbrosse , R. & Kozlowski , J. . 1988 . Hommes et Climats à L'Age du Mammouth: le Pal
+
+=== SOURCE: https://www.cambridge.org/core/journals/antiquity/article/paviland-cave-contextualizing-the-red-lady/1CE7AB86DAB0DCE1CFEBB4B3E9A2DD13
+TITLE: Paviland Cave: contextualizing the ‘Red Lady’ | Antiquity | Cambridge Core
+(opened as https://www.cambridge.org/core/journals/antiquity/article/abs/paviland-cave-contextualizing-the-red-lady/1CE7AB86DAB0DCE1CFEBB4B3E9A2DD13)
+Paviland Cave: contextualizing the ‘Red Lady’ | Antiquity | Cambridge Core
+Search
+Institution Login
+Search
+Hostname: page-component-7b7567c8c-fvjsw Total loading time: 0 Render date: 2026-11-16T01:38:50.711Z Has data issue: false hasContentIssue false
+Home
+> Journals
+> Antiquity
+> Volume 72 Issue 278
+> Paviland Cave: contextualizing the ‘Red Lady’
+English
+Français
+Antiquity
+Article contents
+Abstract
+References
+Paviland Cave: contextualizing the ‘Red Lady’
+Published online by Cambridge University Press: 02 January 2015
+Stephen Aldhouse-Green and
+Paul Pettitt
+Show author details
+Stephen Aldhouse-Green Affiliation: Department of Humanities & Science, University of Wales College Newport, Caerleon Campus, P.O. Box 179, Newport NP6 1YG, Wales, s.h.aldhouse-green@newport.ac.uk
+Paul Pettitt* Affiliation: Research Laboratory for Archaeology & the History of Art, University of Oxford, 6 Keble Road, Oxford OX1 3Qj, England
+* Research Laboratory for Archaeology & the History of Art, University of Oxford , 6 Keble Road, Oxford OX1 3QJ, England
+Article
+Metrics
+Article contents Abstract
+References
+Get access Share
+Cite Rights & Permissions [Opens in a new window]
+Abstract
+Paviland is the richest Early Upper Palaeolithic site in the British Isles and has produced Britain's only ceremonial burial (the ‘Red Lady’) of that age. Excavations in the 19th and early 20th centuries, combined with the action of the sea, have removed virtually all of the cave's sedimentary sequence. A new, definitive study of the site and its finds, together with over 40 radiocarbon dates, shows that Paviland currently holds the key to our understanding of the chronology of human activity and settlement from c. 30,000 to 21,000 years ago. The age of the ‘Red Lady’ is also finally resolved at c. 26,000 b.p.
+Keywords
+Wales Paviland Cave burial 14C dates Aurignacian ‘Red Lady of Paviland’
+Information
+Type Papers
+Information Antiquity , Volume 72 , Issue 278 , December 1998 , pp. 756 - 772
+DOI: https://doi.org/10.1017/S0003598X00087354 [Opens in a new window]
+Copyright Copyright © Antiquity Publications Ltd. 1998
+Access options
+Get access to the full version of this content by using one of the access options below. (Log in options will check for institutional or personal access. Content may require purchase if you do not have access.) Article purchase
+Temporarily unavailable
+References
+Aldhouse-Green , S.H.R.
+1993 . Lithic finds , in Godbold , S. & Turner , R.C. , Second Severn Crossing. Archaeological Response: phase 1 — the Intertidal Zone in Wales:
+45 – 7 . Cardiff : Cadw . Google Scholar
+Aldhouse-Green , S.H.R.
+1996a . Paviland Cave and the ‘Red Lady’ — new research , in Aldhouse-Green , S.H.R. (ed.), Explaining the unexplainable: Art, ritual and death in prehistory:
+6 – 7 . Cardiff : National Museums and Galleries of Wales . Google Scholar
+Aldhouse-Green , S.H.R.
+1996b . Hoyle’s Mouth and Little Hoyle caves , Archaeology in Wales
+36 : 70 – 71 . Google Scholar
+Aldhouse-Green , S.H.R.
+1997 . The Paviland research project: the field assessment . Archaeology in Wales
+37 : 3 – 12 . Google Scholar
+Aldhouse-Green , S.H.R. (Ed.) forthcoming. Paviland Cave and the ‘Red Lady’: a definitive report . Newport : University of Wales College, Newport & National Museums and Galleries of Wales . Google Scholar
+Aldhouse-Green , S.H.R. , Scott , K. , Schwarcz , H.P. , Grün , R. , Housley , R. , Rae , A. , Bevins , R. & Redknap , M.
+1995 . Coygan Cave, Laugharne, south Wales — a Mousterian site and hyaena den: a report on the University of Cambridge excavations , Proceedings of the Prehistoric Society
+61 : 37 – 79 . CrossRef Google Scholar
+Alekseev , N.A.
+1997 . Shamans and their religious practices , in Balzer , M.M. (ed.), Shamanic worlds: rituals and lore of Siberia and Central Asia:
+49 – 109 . New York (NY) : North Castle Books . Google Scholar
+Allard , M.
+1985 . Etat de la question sur le Paléolithique supérieur on Mayenne. Les Grottes de Thorigné-en-Charnie et de Saint-Pierre-sur-Erve , Bulletin de la Société Préhistorique Française
+80 : 322 – 8 . CrossRef Google Scholar
+Allsworth-Jones , P.
+1986 . The Szeletian and the transition from the Middle to the Upper Palaeolithic in Central Europe . Oxford : Clarendon Press . Google Scholar
+Allsworth-Jones , P.
+1990 . The Szeletian and the stratigraphic: succession in Central Europe and adjacent areas: main trends, recent results and problems for resolution , in Mellars , P. (ed.), The emergence of modern humans: an archaeological perspective:
+160 – 242 . Edinburgh : Edinburgh University Press . Google Scholar
+Apsimon , A.M.
+1986 . Picken’s Hole, Compton Bishop, Somerset: early Devensian bear and wolf den, and Middle Devensian hyaena den and palaeolithic site , in Collcutt 1986 : 55 – 6 . Google Scholar
+Bader , O.
+1978 . Sungir Upper Palaeolithic site . Moscow : NAUKA . Google Scholar
+Barton , N. , Roberts , A.J. & Roe , D.A. (ed.). 1991 . The Late Glacial in northwest Europe: human adaptation and environmental change at 
+
+=== SOURCE: https://www.cambridge.org/core/product/identifier/S0003598X00099749/type/journal_article
+TITLE: Radiocarbon chronology for the Early Gravettian of northern Europe: new AMS determinations for Maisières-Canal, Belgium | Antiquity | Cambridge Core
+(opened as https://www.cambridge.org/core/journals/antiquity/article/abs/radiocarbon-chronology-for-the-early-gravettian-of-northern-europe-new-ams-determinations-for-maisierescanal-belgium/6EAC3ABD991AF934D9DCBE3980ADD99E)
+Radiocarbon chronology for the Early Gravettian of northern Europe: new AMS determinations for Maisières-Canal, Belgium | Antiquity | Cambridge Core
+Search
+Institution Login
+Search
+Hostname: page-component-7b7567c8c-wxvwp Total loading time: 0 Render date: 2026-11-17T08:18:14.976Z Has data issue: false hasContentIssue false
+Home
+> Journals
+> Antiquity
+> Volume 84 Issue 323
+> Radiocarbon chronology for the Early Gravettian of...
+English
+Français
+Antiquity
+Article contents
+Abstract
+Footnotes
+References
+Radiocarbon chronology for the Early Gravettian of northern Europe: new AMS determinations for Maisières-Canal, Belgium
+Published online by Cambridge University Press: 02 January 2015
+R.M. Jacobi ,
+T.F.G. Higham ,
+P. Haesaerts ,
+I. Jadin and
+L.S. Basell
+Show author details
+R.M. Jacobi Affiliation: 1Department of Prehistory and Europe, Franks House, The British Museum, London N1 5QJ, UK and Department of Palaeontology, The Natural History Museum, London SW7 5BD, UK
+T.F.G. Higham Affiliation: 2Oxford Radiocarbon Accelerator Unit, RLAHA, Dyson Perrins Building, University of Oxford, Oxford OX1 3QY, UK
+P. Haesaerts Affiliation: 3Royal Belgian Institute of Natural Sciences, rue Vautier 29, 1000 Brussels, Belgium
+I. Jadin Affiliation: 3Royal Belgian Institute of Natural Sciences, rue Vautier 29, 1000 Brussels, Belgium
+L.S. Basell Affiliation: 2Oxford Radiocarbon Accelerator Unit, RLAHA, Dyson Perrins Building, University of Oxford, Oxford OX1 3QY, UK
+Article
+Metrics
+Article contents Abstract
+Footnotes
+References
+Get access Share
+Cite Rights & Permissions [Opens in a new window]
+Abstract
+The authors explore the arrival of the earliest Gravettian in north-west Europe, using new high precision radiocarbon dates for bone excavated at Maisières-Canal in Belgium to define a short-lived occupation around 33 000 years ago. The tanged points in that assemblage have parallels in British sites, including Goat's Hole (Paviland). This is the site of the famous ochred burial of a young adult male, confusingly known as the ‘Red Lady’, now dated to around 34 000 BP. The new results demonstrate that this British ‘rich burial’ and the Gravettian with tanged points may belong to two different occupation horizons separated by a cold spell.
+Keywords
+Europe Maisières-Canal Upper Palaeolithic Gravettian tanged points GS 6 radiocarbon dating
+Information
+Type Research
+Information Antiquity , Volume 84 , Issue 323 , March 2010 , pp. 26 - 40
+DOI: https://doi.org/10.1017/S0003598X00099749 [Opens in a new window]
+Copyright Copyright © Antiquity Publications Ltd 2010
+Access options
+Get access to the full version of this content by using one of the access options below. (Log in options will check for institutional or personal access. Content may require purchase if you do not have access.) Article purchase
+Temporarily unavailable
+Footnotes
+†Deceased 2009
+References
+Aldhouse-Green , S. (ed.) 2000 . Paviland Cave and the ‘Red Lady’: a definitive report . Bristol : Western Academic & Specialist Press . Google Scholar
+Andersen , K.K. , Svensson , A. , Johnsen , S.J. , Rasmussen , S.O. , Bigler , M. , Rothlisberger , R. , Ruth , U. , Siggaard-Andersen , M.-L. , Steffensen , J.P. , Dahl-Jensen , D. , Vinther , B.M. & Clausen , H.B. . 2006 . The Greenland ice core chronology 2005, 15-42 ka. Part 1: constructing the time scale . Quaternary Science Reviews 25 ( 23-24 ): 3246 – 3257 . CrossRef Google Scholar
+Bosselin , B. & Djindjian , F. . 1994 . La chronologie du Gravettien français . Préhistoire Européenne 6 : 77 – 115 . Google Scholar
+Bronk Ramsey , C. 2001 . Development of the radiocarbon calibration program OxCal . Radiocarbon 43 ( 2A ): 355 – 363 . CrossRef Google Scholar
+Bronk Ramsey , C. , Higham , T.F.G. , Bowles , A. & Hedges , R. . 2004 . Improvements to the pretreatment of bone at Oxford . Radiocarbon 46 ( 1 ): 155 – 163 . CrossRef Google Scholar
+Buck , C.E. , Cavanagh , W.G. & Litton , C.D. . 1996 . Bayesian approach to interpreting archaeological data . Chichester : John Wiley & Sons . Google Scholar
+Buckland , W. 1823 . Reliquiae Diluvianae, or observations on the organic remains contained in caves, fissures, and diluvial gravel, and on other geological phenomena, attesting the action of an universal deluge . London : John Murray . Google Scholar
+Campbell , J.B. 1980 . Le problème des subdivisions du Paléolithique supérieur britannique dans son cadre européen . Bulletin de la Société royale belge d'Anthropologie et de Préhistoire 91 : 39 – 77 . Google Scholar
+De Heinzelin , J. 1971 . Le gisement périgordien de Maisières-Canal (1966). Bulletin de la Société royale belge d'Anthropologie et de Préhistoire 82 : 63 – 76 . Google Scholar
+De Heinzelin , J. 1973 . L'industrie du site paléolithique de Maisières-Canal (Mémoires de L'Institut royal des Sciences naturelles de Belgique 171). Brussels : Institut royal des Sciences naturelles de Belgique . Google Scholar
+Desbrosse , R. & Kozlowski , J. . 1988 . Hommes et Climats à L'Age du Mammouth: le Pal
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://oumnh.ox.ac.uk/red-lady-of-paviland-0
+https://www.tandfonline.com/doi/abs/10.1080/00438243.2011.624725
+https://ui.adsabs.harvard.edu/abs/2012Natur.485...27C
+https://www.bbc.co.uk/cymru/hanes/safle/themau/crefydd/cymrucyncristnogaeth.shtml
+https://news.bbc.co.uk/2/hi/uk_news/wales/south_west/7069001.stm
+https://www.bbc.com/news/uk-wales-64264413
+https://nation.cymru/news/buried-treasure-calls-for-important-welsh-artefacts-to-be-brought-back-home/
+https://www.megalithic.co.uk/article.php?thold=-1&mode=flat&order=0&sid=4450
+https://www.archaeologyuk.org/ba/ba61/feat3.shtml
+https://journal.lithics.org/index.php/lithics/article/view/347
+https://web.archive.org/web/20150923173544/http://www.archaeologyuk.org/ba/ba61/feat3.shtml
+https://web.archive.org/web/20090529061043/http://www.explore-gower.co.uk/Content/pa=showpage/pid=33.html
+https://pubmed.ncbi.nlm.nih.gov/22552075
+https://theconversation.com/red-lady-of-paviland-the-story-of-a-33-000-year-old-skeleton-and-the-calls-for-it-to-return-to-wales-197204
+https://web.archive.org/web/20160827010745/http://journal.lithics.org/index.php/lithics/article/view/347

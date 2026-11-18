@@ -1,0 +1,385 @@
+=== SOURCE: https://newspapers.library.wales/view/4226515/4226518/72/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/wales1880191400herb
+TITLE: Wales, 1880-1914 : Herbert, Trevor : Free Download, Borrow, and Streaming : Internet Archive
+Wales, 1880-1914
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Wales, 1880-1914
+by
+Herbert, Trevor ; Jones, Gareth Elwyn
+Publication date
+1988
+Topics
+Wales -- History -- Sources. , World War, 1914-1918
+Publisher
+Cardiff : University of Wales Press
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+793.3M
+Bibliography: p. 175-177
+Includes index
+Access-restricted-item
+true
+Addeddate
+2013-08-13 20:42:51
+Bookplateleaf
+0004
+Boxid
+IA1152918
+City
+Cardiff
+Donor
+bostonpubliclibrary
+External-identifier
+urn:oclc:record:1151680172
+urn:lcp:wales1880191400herb:lcpdf:ba187369-dab9-4cbb-b38a-1a307d975c4a
+urn:lcp:wales1880191400herb:epub:bd336d9d-f933-4bf8-a952-f2674228e8c3
+Extramarc
+University of Toronto
+Foldoutcount
+0
+Identifier
+wales1880191400herb
+Identifier-ark
+ark:/13960/t4tj2nj52
+Invoice
+1213
+Isbn
+0708309674
+9780708309674
+Lccn
+88116521 //r90
+88116521
+Ocr_converted
+abbyy-to-hocr 1.1.20
+Ocr_module_version
+0.0.17
+Openlibrary
+OL2080224M
+Openlibrary_edition
+OL2080224M
+Openlibrary_work
+OL17749120W
+Page-progression
+lr
+Page_number_confidence
+77
+Page_number_module_version
+1.0.5
+Pages
+224
+Ppi
+300
+Republisher_date
+20170629135500
+Republisher_operator
+republisher8.shenzhen@archive.org
+Republisher_time
+581
+Scandate
+20170627070648
+Scanner
+ttscribe24.hongkong.archive.org
+Scanningcenter
+hongkong
+Shipping_container
+SZ0025
+Worldcat (source edition)
+19521525
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+199
+Previews
+5
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+Tracey Gutierres
+on August 13, 2013
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://api.parliament.uk/historic-hansard/commons/1978/nov/30/prime-minister-engagements#column_696
+TITLE: PRIME MINISTER (ENGAGEMENTS) (Hansard, 30 November 1978)
+PRIME MINISTER (ENGAGEMENTS) (Hansard, 30 November 1978)
+Search Help
+HANSARD 1803–2005
+→
+1970s
+→
+1978
+→
+November 1978
+→
+30 November 1978
+→
+Commons Sitting
+→
+ORAL ANSWERS TO QUESTIONS
+PRIME MINISTER (ENGAGEMENTS)
+HC Deb 30 November 1978 vol 959 cc693-700
+693
+§
+Q3.
+Mrs. Hayman
+asked the Prime Minister if he will list his official engagements for 30th November.
+§
+The Prime Minister
+This morning I presided at a meeting of the Cabinet. In addition to my duties in this House, I shall be holding further meetings with ministerial colleagues and others.
+§
+Mrs. Hayman
+Will my right hon. Friend try to find time today to study the question of the declining trend in this country's perinatal mortality rates over the past 25 years in relation to other European nations? Will he look at what can be done to reverse this
+694
+disturbing trend, particularly in relation to improving neo-natal services within the National Health Service?
+§
+The Prime Minister
+I am grateful to my hon. Friend for informing me of a matter in which she is particularly interested. The perinatal mortality rate has come down substantially in this country. It varies against the rate in a number of European countries. It is higher than some but lower than others. The Minister could give my hon. Friend a table if she wished to see it.
+The most worrying factor is the discrepancy between the regions of this country. Mortality seems to be highest in the areas of great industrial conurbations and lowest in the more rural areas. This undoubtedly reflects differences in the environment, and it is to that, as well as to diet and other matters, that we must pay attention.
+§
+Mr. Michael Latham
+Reverting to the question of sanctions and Ford's, will the Prime Minister explain why it was, in the words of Ministers, not appropriate to have sanctions on Ford 12 months ago, whereas it is appropriate now? Could it be related to the Bridgend factory?
+§
+The Prime Minister
+No, Sir. The hon. Gentleman knows that that is a smear that is hardly worthy of him. But I suppose the real answer must be that the reason we started on it this year is that we were converted by the complaints of the Opposition last year that we had not taken action against Ford's.
+§
+Mr. Pavitt
+Reverting to the question of perinatal mortality, will my right hon. Friend seek to co-ordinate the efforts in the inner city areas and the efforts of the Department of Health and Social Services in areas where there are large ethnic minorities, in order to assist what is now being done concerning languages to help the mothers concerned?
+§
+The Prime Minister
+My right hon. Friend the Secretary of State for Social Services has sent to the regional chairmen of the health authorities details of the perinatal mortality rates in their areas. He has asked them to continue to look at these matters with a view to putting forward specific policies for improvement in the areas which are worst affected. This is a serious issue. We are not doing
+695
+as well as some other countries, although we have had a substantial improvement. We should certainly ask the health authorities to make this a priority matter.
+§
+Mr. Watt
+Will one of the ministerial colleagues that the Prime Minister says he will be meeting today be the Minister of Agriculture, Fisheries and Food? If so, will the Prime Minister assure that gentleman that he is firmly behind him in his stand to make sure that the fishermen get a decent deal from the EEC?
+§
+The Prime Minister
+Yes. I fortunately met my right hon. Friend the Minister of Agriculture, Fisheries and Food at the Cabinet meeting this morning. I can assure the hon. Gentleman that the Minister is in good and rude health.
+§
+Dr. M. S. Miller
+Reverting once again to the question of perinatal mortality rates, will the Prime Minister be very chary about accepting statistics in this respect? We in this country are very accurate in the statistics that we put forward, and other countries might not be making comparisons on exactly the same basis as ourselves.
+§
+The Prime Minister
+This is one of the things that I was warned about. I was informed that the league table approach to national performance is somewhat misleading. But at least it is a guide. I think that the best guide for us, for which we can at least claim some credit, is that since the introduction of the Health Service in 1948—and all our statistics are prepared on the same basis—the number of deaths per 1,000 live and still births has gone down from 38.5 per 1,000 to 17 per 1,000. That is a tribute to the work of the Health Service.
+§
+Mr. Churchill
+The Prime Minister has spoken of the importance of productivity deals. Will he say what steps he and his Administration are taking to monitor existing productivity deals, and in particular in the case of the miners? As the Prime Minister well knows, this year the miners received a 36.5 per cent. pay increase. Will he explain what action he proposes to take in the light of the fact that less than one-tenth of that
+
+=== SOURCE: https://doi.org/10.5840%2Fenviroethics1985716 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fpast%2F87.1.158 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://ui.adsabs.harvard.edu/abs/1985EnEth...7...49C FAILED HTTP Error 405: Not Allowed
+
+=== SOURCE: https://www.bbc.co.uk/news/uk-wales-11384915
+TITLE: March commemorates centenary of Tonypandy riots - BBC News
+Image caption, Sleeping miners at the Glamorgan Colliery powerhouse during the 1910 dispute
+More than 400 Rhondda schoolchildren are to fall silent to commemorate the centenary of one of Wales' most significant industrial disputes.
+The Tonypandy Riots of 1910 involved striking miners, who were fighting for a living wage.
+Pupils from the area will march down Dunraven Street, which was the focus of the riots 100 years ago.
+Hundreds were injured and one miner was killed, after troops were sent in by then home secretary Winston Churchill.
+The march will be filmed for a BBC One Wales documentary to be shown in November.
+Film-maker John Geraint, from Rhondda, is making an hour-long documentary about the riots.
+The documentary examines the role of Winston Churchill, then Home Secretary, in the dispute and looks at the impact of the riots on relations between police, state and workers since.
+Mr Geraint said events such as this were important for local history.
+"My grandfather would have been involved in the Tonypandy Riots. The present generation don't have any direct experience of mining, not even from their parents' generation.
+"I think it is important that people in the area are aware of their history.
+"If we don't understand our history we cannot understand who we are and where we come from."
+The children taking part in the march come from Tonypandy Community College and have worked on a year-long series of events to mark a hundred years since the Cambrian Colliery Combine strike.
+Image caption, Home Secretary Winston Churchill with Chancellor David Lloyd George in London in 1910
+Miners dispute
+On 1 August, 1910, 800 miners were locked out of their pit following a wage dispute.
+Managers at the pit protected the colliery and powerhouse with around 100 policemen as power was maintained by 60 strike-breaking "blackleg" stokers and colliery officials.
+The lockout prompted miners at other Cambrian collieries to strike in sympathy with their colleagues.
+Within the month a total of 12,000 miners went on strike. Violence broke out and led to riots in Tonypandy.
+Home Secretary Winston Churchill sent in troops to support the police in their attempts to restore order.
+More than 500 people and 80 policemen were injured during the disturbances: one miner died of head injuries reportedly received from a policeman's baton.
+The strike eventually ended a year after it began when miners returned to work after accepting a small pay increase.
+Related internet links
+Tonypandy 2010
+The BBC is not responsible for the content of external sites.
+
+=== SOURCE: https://www.bbc.co.uk/blogs/waleshistory/2010/11/tonypandy_riots_1910.html
+TITLE: BBC - Wales History: The Tonypandy Riots of 1910
+BBC - Wales History: The Tonypandy Riots of 1910
+British Broadcasting Corporation Home
+Accessibility links
+Skip to content
+Skip to local navigation
+Skip to bbc.co.uk navigation
+Skip to bbc.co.uk search
+Accessibility Help
+This page has been archived and is no longer updated.
+Find out more about page archiving.
+Wales History
+History home
+Themes
+Local history
+Archive
+Blog
+History for kids
+Wales History
+Blog
+« Previous |
+Main
+| Next »
+The Tonypandy Riots of 1910
+Comments
+Share this page
+Post categories:
+History , Mining , South East Wales , Tonypandy Riots
+Phil Carradice | 14:32 UK time, Wednesday, 3 November 2010
+This November sees the 100th anniversary of the Tonypandy Riots. These short-lived but seminal series of events have always held a special place in the memories of most Welshmen, attracting legends and stories, truths and half-truths in equal number - Churchill sent in the troops, Churchill held back the troops, Willie Llewellyn's chemist shop was deliberately spared by the rioters, the shop was off the main street and so the rioters missed it, and so on. As with most folklore, the truth probably lies somewhere in between all the various stories and reports.
+The riots took place on the evenings of 7 and 8 November 1910, and involved violent clashes between striking miners and members of the Glamorganshire Constabulary - backed up by both the Bristol and the Metropolitan police. Involvement of the military was, at most, rather limited.
+In 1910 the Cambrian Collective opened a new seam at their Naval Colliery in Penygraig . It was decided that a test period to determine the rate of production or extraction should take place, an investigation involving a small corps of just 70 miners.
+When they saw the results the company promptly declared that the men had worked far too slowly - a strange allegation considering that miners at that time were paid by the tonnage of coal they produced rather than an hourly rate. They had, quite simply, no reason to work slowly.
+Whatever their motives, the mine owners now instituted a lock out and closed the mine, not just to the 70 'test men' but to all 950 workers at the colliery. The miners responded by calling a strike and when the Cambrian Collective duly brought in strike breakers from outside the area it was clear that serious trouble lay ahead.
+The South Wales Miners Federation (the Fed as it was universally known) balloted workers on 1 November and within days 12,000 men from all the Cambrian pits were out on strike.
+Lionel Lindsay, Chief Constable of Glamorganshire, knew that his resources were stretched as there was already a month old strike at pits in the nearby Cynon Valley . As soon as the Fed announced the strike he appealed to the War Office for troops to help with the crisis. None were sent but by Sunday 6 November extra policemen from forces such as Bristol's had been brought to the Rhondda Valley.
+By now the only pit left working was Llwynypia Colliery where strike breakers were maintaining the pumps and other machinery. On the evening of 7 November striking miners surrounded the colliery and, as tempers began to boil, stones were thrown.
+Fierce hand-to-hand fighting with the police took place and after several baton charges the miners were pushed back into the square at Tonypandy. There they were charged by mounted police from Cardiff and there were several injuries on both sides. Lionel Lindsay again asked for military backup.
+Winston Churchill, as Home Secretary, was not desperately keen to send in troops, feeling that people on the spot were perhaps over reacting. He ordered that soldiers, despatched by the War Office from barracks at Tidworth, should be held back, kept in readiness at Cardiff and Swindon. Churchill did agree, however, to send in an extra 270 mounted and foot officers from the Metropolitan police force.
+These men, along with those already in the Rhondda, were exceptionally hostile to the miners, acting, apparently, more like an army of occupation than regular detachments of police. Their attitude served only to infuriate the striking miners.
+Further rioting occurred on the evening of 8 November. This time the windows of many shops in the town were smashed, and a large number of the shops were looted by men at the end of their tethers. It was reported that miners, and their wives and children, were parading around Tonypandy in clothes taken from the shops and that a general air of festivity seemed to abound.
+Image of crowds of men in Tonypandy 1910
+Detachments of the Metropolitan Police arrived in the town square just before 11pm, several hours after the rioting began - they had been busy protecting the homes and property of the mine owners - and by then the disturbances had, in the main, already subsided. Whether or not their presence in the town centre could have prevented the rioting is something that remains unknown.
+It was not until the following morning, on 9 November, that soldiers eventually arrived on the scene, patrolling wi
+
+=== SOURCE: https://www.bbc.co.uk/news/10294530
+TITLE: BBC News - Churchill name for military base opposed, 100 years on
+BBC News - Churchill name for military base opposed, 100 years on
+-->
+-->
+Wales
+Home
+World
+UK
+England
+N. Ireland
+Scotland
+Wales
+Business
+Politics
+Health
+Education
+Sci/Environment
+Technology
+Entertainment & Arts
+Wales Politics
+North West
+North East
+Mid
+South West
+South East
+Cymru Fyw
+12 June 2010
+Last updated at 10:07
+Share this page
+Delicious
+Digg
+Facebook
+reddit
+StumbleUpon
+Twitter
+Email
+Print
+Churchill name for military base opposed, 100 years on
+Continue reading the main story
+Sleeping miners at the Glamorgan Colliery powerhouse during the 1910 dispute
+In Pictures: Tonypandy strike 1910
+Continue reading the main story
+Sport, travel, weather, things to do, features and much more
+A decision to name part of a military base in the Vale of Glamorgan after Winston Churchill has been criticised by a community council.
+Llanmaes council say it is wrong to name the St Athan site in honour of the wartime prime minister because he sent troops to intervene in a south Wales miners' dispute in 1910.
+The strike led to violent outbreaks known as the Tonypandy riots.
+The Ministry of Defence (MoD) plans to name St Athan's West Camp Churchill Lines.
+The West Camp will be a separate base for the 1st Battalion, the Parachute Regiment, outside the area occupied by the huge Defence Technical College development planned for the rest of the site.
+The MoD has proposed the name change to make sure the two areas keep a separate identity.
+However, Jackie Griffin, clerk of the council, said: "Llanmaes Community Council was unable to support such an inappropriate name change to an establishment in Wales given the fact that Churchill, while home secretary, sent the Army to suppress an industrial dispute between the South Wales miners and the mine owners.
+"Although this took place a century ago, there is still a strong feeling of animosity towards Winston Churchill.
+"I am informed that despite this council's opposition, the name change will go ahead, although it will be carried out as a 'low key' exercise."
+The Tonypandy dispute was sparked by a row over piece-work pay for coal
+The 1910 dispute engulfed much of the Rhondda valleys, with violent skirmishes focusing on the town of Tonypandy and the then Glamorgan Colliery at Llwynypia.
+The anger of the miners was turned against the owners of the Cambrian Combine network of pits, sparked by a dispute over pay at the company's Ely Pit at Penygraig.
+An all-out strike at the Combine pits was called for 1 November.
+Violence erupts
+In anticipation, the coal owner laid plans to bring in labour from Cardiff, and called on the chief constable of Glamorgan for extra protection.
+On 7 November, picketing at Llwynypia erupted into fighting with the police and hours later violence flared in Tonypandy's town square. The rioting led to a telegraph to Churchill pleading for military back-up.
+Continue reading the main story
+“ Start Quote
+I think that Churchill could be viewed as a very aggressive home secretary at that time”
+End Quote
+Prof Peter Stead
+Cultural historian
+"All the Cambrian collieries menaced last night. The Llwynypia Colliery savagely attacked by large crowds of strikers causing many casualties on both sides," wrote a worried captain barricaded into the Glamorgan Colliery.
+However, Churchill personally intervened at that point to prevent troops being dispatched, instead sending 270 police reinforcements from the London Metropolitan force.
+The violence continued to flare, leading to more police reinforcements, and eventually troops from the 18th Hussars were stationed at the Llywnypia pit.
+While authentic records of casualties have never existed, especially from the side of the striking miners, it is known that about 80 police officers were injured, and up to 500 others caught up in the rioting, the picketing and reprisals that followed.
+According to Rhondda Cynon Taff council's own heritage services, it is known that just one person was recorded to have died in the events, Samuel Rhys, who suffered head injuries.
+In all, just 13 people were ever prosecuted for their involvement in the rioting at a trial in Pontypridd in December 1910.
+It was reported at the time that up to 10,000 men paraded from the valleys for the court case, while the authorities fortified Pontypridd with 400 policemen, two troops of infantry and a squadron of the 18th Hussars.
+The trials brought an end to the riot - but it was not until the following August 1911 that the strike that sparked the violence finally came to an end.
+Then Home Secretary Winston Churchill with Prime Minster David Lloyd George in London in 1910
+Cultural historian Professor Peter Stead said the events of 1910 marked a dark time for the industry in the south Wales valleys, and did little to endear Winston Churchill to the public.
+"It was a quite a stressed situation. At that time the coal industry was the heart beat of the nation," explained Prof Stead.
+"As home secretary, Churchill was absolutely anti the strikes. He was an aggressive home secretar
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.walesonline.co.uk/news/wales-news/2010/10/28/did-tonypandy-rioters-deliberately-spare-the-shop-of-a-rugby-legend-91466-27555766/
+https://www.walesonline.co.uk/news/politics/towns-wales-were-churchill-loathed-14150135/
+https://www.walesonline.co.uk/news/politics/towns-wales-were-churchill-loathed-14150135
+https://www.agor.org.uk/cwm/themes/events/tonypandy.asp
+https://libcom.org/history/1910-cambrian-combine-miners-strike-and-tonypandy-riot
+https://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/rhondda/tonypandy/tonypandy.htm
+https://www.south-wales.police.uk/fe/master.asp?n1=8&n2=253&n3=484&n4=489
+https://www.south-wales.police.uk/fe/master.asp?n1=8&n2=253&n3=484&n4=487
+https://www.welshcoalmines.co.uk/GlamEast/Cambrian.htm
+https://web.archive.org/web/20040928125251/http://www.south-wales.police.uk/fe/master.asp?n1=8&n2=253&n3=484&n4=489
+https://web.archive.org/web/20080820231910/http://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/rhondda/tonypandy/tonypandy.htm
+https://web.archive.org/web/20110718144058/http://webapps.rhondda-cynon-taff.gov.uk/heritagetrail/rhondda/Rhondda%20-%20The%20Story%20of%20Coal.pdf
+https://libcom.org/history/1910-cambrian-combine-miners-strike-and-tonypandy-riot/
+https://richardlangworth.com/strikers1/
+https://www.ft.com/content/4b1419de-3056-11e9-8744-e7016697f225
+https://www.iwa.wales/agenda/2015/12/wales-history-myth-and-empire/
+https://www.telegraph.co.uk/news/obituaries/politics-obituaries/7352232/Winston-Churchill.html
+https://www.proquest.com/openview/7a3806f0d7d8661f2d9340c676ecfcd7/1?pq-origsite=gscholar&cbl=1820145
+https://www.thetimes.com/uk/crime/article/tonypandy-the-miners-strike-that-blighted-churchill-s-career-66nss9jms
+https://web.archive.org/web/20100621064316/http://www.tonypandy2010.com/
+https://tribunemag.co.uk/2022/11/the-tonypandy-riots-changed-the-welsh-working-class-forever
+https://winstonchurchill.org/publications/finest-hour/finest-hour-193/tonypandy-riots-1910-winston-churchills-nemesis/
+https://jacobin.com/2022/08/south-wales-miners-federation-coal-strike-glamorgan-tonypandy

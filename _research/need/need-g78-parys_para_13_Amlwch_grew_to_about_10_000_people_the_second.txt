@@ -1,0 +1,103 @@
+=== SOURCE: https://amlwchhistory.co.uk/ FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+
+=== SOURCE: https://www.copperkingdom.co.uk/ FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+
+=== SOURCE: https://coflein.gov.uk/en/search?term=Amlwch
+TITLE: Search - Coflein
+Search - Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Search
+Show
+10 25 50 75 100
+per page
+Map View
+218
+Site
+1941
+Archives
+Site Advanced Search
+You have no advanced search rows. Add one by clicking the '+ Add Row' button
++ Add Row Search
+Reset
+Loading Filter Panel
+Sort
+Relevance Title (Ascending) Title (Descending) NPRN (Ascending) NPRN (Descending)
+Online Images Only
+NPRN: 801884
+Frondeg, Amlwch
+HOUSE
+Post Medieval
+Isle of Anglesey
+0
+0
+NPRN: 506871
+Amlwch Rose
+WRECK
+Modern
+Maritime
+0
+0
+NPRN: 240609
+Amlwch Packet
+WRECK
+Post Medieval
+Maritime
+0
+0
+NPRN: 418720
+Amlwch Workers Cottages, Lon Goch, Amlwch
+WORKERS COTTAGE
+19th Century
+Isle of Anglesey
+22
+20
+NPRN: 41244
+Porth Amlwch
+PORT
+Post Medieval
+Isle of Anglesey
+216
+93
+NPRN: 412662
+Amlwch, Village
+VILLAGE
+Post Medieval, 18th Century
+Isle of Anglesey
+47
+31
+NPRN: 41245
+Amlwch Lighthouse
+LIGHTHOUSE
+Post Medieval
+Isle of Anglesey
+11
+4
+NPRN: 412626
+Amlwch, Cemetery
+CEMETERY
+Post Medieval
+Isle of Anglesey
+1
+1
+NPRN: 5189
+Bryn Amlwch
+HOUSE
+Post Medieval
+Ceredigion
+0
+0
+NPRN: 801727
+Ysgol Gynradd Amlwch, Amlwch, Anglesey LL68 9DY
+SCHOOL
+20th Century
+Isle of Anglesey
+1
+1

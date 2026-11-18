@@ -1,0 +1,210 @@
+=== SOURCE: https://coflein.gov.uk/en/site/15607 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5415
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+5415
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+26/09/1951
+Date of Amendment
+Name of Property
+Walls of upper churchyard
+Address
+Location
+Unitary Authority
+Isle of Anglesey
+Community
+Holyhead
+Town
+Locality
+Easting
+224696
+Northing
+382619
+Street Side
+Location
+Between Stanley Street and Victoria Road enclosing St Gybi’s Church, and Capel-y-Bedd, entered by gateway from Market Square.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Late Roman small coastguard fort. Probably originally consisted of rectangular enclosure with tower at each corner, and, at lower level to E, flanking walls perhaps to quay. Former Roman E wall rebuilt in Medieval period, and again in C19, when lower churchyard was created. Some rebuilding of upper part of NE tower (itself medieval rebuild), possible C17. SE tower rebuilt C19.
+Exterior
+Enclosure approximately 75m (N-S) by 45m (E-W). Wall approximately 4m high and 1.7m thick built of rubble with dressed facing stones, sometimes set in herring-bone fashion, with occasional levelling courses on inner face; 2 rows of putlog holes, lower close to ground level, and upper approximately 1.5m above. Parts of wall, especially to N survive to wall-walk level, with parapet up to 1m high. Towers approximately 5m in diameter. SE tower rebuilt on Roman foundations, and now forms part of Stanley House, as does part of S wall. South gateway of 2 arches follows original plan but rebuilt. Part of S wall incorporated into rear of No 1 Market Square. SW tower largely incorporated into C19 buildings. Parts of W wall built into tower of Church. NW tower exists partly to wall-walk level. Gateway in N wall later insertion with brick-lined arch. NE tower stands approximately 8m high from rock foundations in lower churchyard, and has, to E, bonding stones for former wall flanking quay. E wall (circa 1m thick) mainly modern. Stone stairs down to lower churchyard (which was created in early C19).
+Interior
+Reason for designation
+Scheduled Ancient Monument: A 31.
+Listed Grade I as outstanding structure from late Roman period.
+Group value with Parish Church and Capel y Bedd.
+Sources
+Royal Commission on Ancient and Historical Monuments in Wales and,
+Monmouthshire, An Inventory of the Ancient Monuments in Anglesey 1937, pp 31-34.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/en/site/15607/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cadw.gov.wales/visit/places-to-visit/caer-gybi-roman-fort
+TITLE: Caer Gybi Roman Fort | Cadw
+Northern military outpost in a strategic coastal location
+Dating back to the 3rd century, Caer Gybi’s position on low cliffs overlooking the sea suggests it was part of a coastal network of defences, possibly linked to the late Roman watchtower at Caer y Twr on the summit of Holyhead Mountain.
+The walls of this rectangular fort are extremely well-preserved, standing up to 13ft/4m high and 5ft/1.5m thick. You can also see remains of four corner towers. Occupying a vantage point above the harbour, the 26ft/7.9m north-east tower is the most prominent, though the top section is a later rebuild possibly dating to the medieval period.
+Opening times & prices
+Opening times
+1st April
+- 31st March
+Open all year
+Open all year — during reasonable daylight hours
+Visitor information
+Facilities
+Dogs welcome
+Pay and Display car park
+Walking difficulty
+Terrain: Level 1 – Accessible
+Restrictions
+Drone policy
+No smoking
+Health & Safety
+Health & Safety
+Care and attention must be paid when visiting this monument. It will be regularly exposed to the natural elements and may be slippery or muddy underfoot.
+Appropriate footwear for the season and type of monument must be considered prior to your visit. Please only attend during the set opening hours, these have been chosen for your safety i.e. appropriate level of lighting.
+Many of our monuments are located at areas of height, attention must also be paid therefore to the surrounding areas, ditches and moats when visiting.
+Guardrails have been installed to prevent access to any areas of the site that we have deemed as dangerous or to prevent falls in specific areas. Please do not climb over or through any fixed installation.
+Any handrail provided should be used to help you safely navigate historic steps, as these may be uneven and may be of different height.
+As with all ancient monuments there is always a risk of stones being dislodged in bad weather, however, we manage this through extensive monitoring.
+Climbing may result in serious injury .
+There are several wild plants and flowers, although these are great pollinators, they may be poisonous to visitors and animals, we strongly advise you not to touch or allow dogs to eat any vegetation.
+Please watch our health & safety film before visiting Cadw sites.
+Iechyd a Diogelwch / Health and Safety
+Please report any anti-social behaviour such as climbing, setting fires, graffiti etc. to CadwAccidentsReports@gov.wales
+The following signs can be found around the site at key areas of risk, please pay attention where appropriate.
+Slippery or uneven surfaces
+Directions
+Google Map
+Road
+Road:
+In Holyhead, overlooking the harbour, off A5
+Rail
+Rail:
+Holyhead
+Bike
+Bike:
+NCN Route No.8 (700m/765yds).
+what3words: ///beakers.papers.pounces
+For further information, please contact: Traveline Cymru on 0800 464 0000 or National Rail Enquiries on 03457 48 49 50.
+Other places nearby
+View all Cadw places on a map
+Tŷ Mawr Standing Stone
+Solitary, strangely shaped Bronze Age monument
+1.12 miles from Caer Gybi Roman Fort
+Open
+Trefignath Chambered Tomb
+A trio of tombs
+1.47 miles from Caer Gybi Roman Fort
+Open
+Penrhosfeilw Standing Stones
+Bronze Age standing stones shrouded in mystery
+1.64 miles from Caer Gybi Roman Fort
+Open
+View all Cadw places on a map
+(mobile link)
+Unlimited access to Wales' past
+Join Cadw for as little as £2.00 a month and gain unlimited access to over 100 historical sites.
+Join Cadw today
+Enjoy the many benefits of Cadw membership
+10% off Cadw gift shops
+50% off entry to English Heritage and Historic Scotland sites
+FREE entry to English Heritage and Historic Scotland on renewal
+FREE entry to Manx National Heritage properties
+FREE membership pack including car sticker and full colour map
+
+=== SOURCE: https://www.bbc.co.uk/news/articles/cpvvgqevdxlo
+TITLE: Anglesey: Roman and medieval past unearthed in churchyard dig - BBC News
+Image source, Heneb: Gwynedd Archaeology
+Image caption, An archaeologist working at the Holyhead site
+By Dale Spridgeon Local Democracy Reporting Service
+Published
+22 June 2024
+Parts of north Wales' Roman and medieval past are being unearthed at a chapel site in Holyhead.
+Historical artefacts were discovered after planning permission was granted to transform the Grade II-listed Eglwys y Bedd building in St Cybi's Churchyard into a community hub.
+St Cybi's was originally the location of a Roman fort and has been called “an extremely important and impressive” historic site by archaeologists.
+The base of the Roman wall and graves dating back to the 1700s have already been uncovered.
+Mysterious medieval cemetery unearthed
+Published
+3 January 2024
+How Wales' forgotten hillforts were seats of power
+Published
+10 December 2023
+“The Roman fort was built to defend the island from attacks by sea, probably from Ireland, in the late third to early fourth century,” said Jenny Emmet, senior planning archaeologist for Gwynedd archaeology group Heneb , external .
+“St Cybi is thought to have founded a community of monks here in the sixth century and Eglwys y Bedd is thought to mark his original burial place."
+The dig, which will go on for several months, has also brought to light the foot-worn stone threshold to the fort’s entrance, an early clay pipe bearing a Masonic symbol and pottery shards dating back to the 1800s.
+An open day about the excavation will be held this weekend, with a pop-exhibition to follow.
+Related topics
+Archaeology
+Holyhead
+
+=== SOURCE: https://www.historyhit.com/locations/caer-gybi-roman-fort/
+TITLE: Caer Gybi Roman Fort - History and Facts | History Hit
+Image Credit: Alamy
+About Caer Gybi Roman Fort
+Caer Gybi in Holyhead contains the remains of a small Roman fortlet and naval base, whose atmospheric ruins can today be explored.
+Caer Gybi Roman Fort history
+Although the construction date of Caer Gybi is unknown, it is believed that it was built in the late 3rd or early 4th century. The structure was made up of three defensive walls with circular watch towers at each corner, while the fourth side fronted the sea and may have been a dock for the Roman warships that would have patrolled the area.
+It is thought that Caer Gybi was constructed to defend against Irish sea raiders, and as a smaller fortlet was probably an outpost of the larger Roman fort at Segontium. It is believed that the Roman watchtower, which stood on the nearby Holyhead Mountain, served as the lookout post for Caer Gybi.
+The Romans abandoned the region in the late 4th century, and by the 6th century the site had been given to Saint Cybi who founded a monastery within the walls. The medieval Church of St Cybi still stands there today.
+Caer Gybi Roman Fort today
+Today, visitors to Caer Gybi can still view much of the original Roman defences, with walls standing up to 4m in places and at least one original corner tower.
+The architecture of Caer Gybi reflects other Roman defences of the time, many of which formed the ‘Saxon Shore’ forts, and can still be seen in places such as Portchester Castle and Pevensey Castle . The construction even mirrors Roman sites further afield, such as the well-preserved Lugo Roman Walls in northern Spain.
+Getting to Caer Gybi Roman Fort
+Caer Gybi Roman Fort is located in Holyhead on Anglesey in Wales, and lies virtually at the end of the A55 on the adjacent A5154 road. Holyhead train station is a 10-minute walk to the site, while a number of bus services also run into the area, with the Summer Hill stop a 4-minute walk away.
+Featured In
+Castles in Wales
+Discover Wales' rugged and scenic castles, including Beaumaris, Harlech Castle, and more.
+Anglesey's Historic Sites
+Anglesey is disproportionally blessed with fascinating historic sites. Join us as we explore the island's top 10 must-visit attractions.
+Name
+Caer Gybi Roman Fort
+Alternative Name
+Holyhead Roman Fort
+Timeline
+Ancient,
+Ancient Rome
+Place
+United Kingdom,
+Wales
+Building Category
+Fort
+Related Articles
+How Clovis Created a Basis for French National Identity in the 5th and 6th Centuries
+5 Roman Inventions You Probably Take For Granted
+Watch and Listen
+The Birth of the Roman Empire
+The Romans in Britain
+You May Also Like
+The 10 Best Bronze Age Sites to Visit in the World
+5 Historic Mazes to Explore in England
+Explore the Key Sites of Henry VIII’s Life and Reign
+5 of the Best Hillforts in England
+10 British Churches Ruined During the Dissolution of the Monasteries
+The Best English Civil War Sites and Battlefields
+11 British Royal Residences
+10 Must-See Medieval Landmarks in England
+10 of the Best Norman Sites in Britain
+10 Historic Sites Associated with Anne Boleyn
+10 Key Crusader Ruins and Monuments
+Viking Sites in Scotland: 5 Areas with Nordic History
+10 Historic Sites You Should Not Miss in 2023
+Historic Sites Associated with Mary Queen of Scots
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.heritagedaily.com/2021/08/caer-gybi-angleseys-roman-fort/139903

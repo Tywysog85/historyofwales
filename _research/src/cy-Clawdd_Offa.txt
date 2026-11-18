@@ -1,0 +1,3 @@
+=== SOURCE: https://www.cpat.org.uk/offa/w_what.htm FAILED HTTP Error 410: Gone
+
+=== SOURCE: https://web.archive.org/web/20040705060751/http://www.cpat.org.uk/offa/w_what.htm FAILED <urlopen error timed out>

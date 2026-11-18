@@ -1,0 +1,224 @@
+=== SOURCE: https://www.golfsmissinglinks.co.uk/index.php/wales-64/1030-clynog-golf-club-gwynedd FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11122128&c=LL54+5ED&d=16&e=62&g=6488975&i=1001x1003x1032x1004&o=362&m=0&r=0&s=1431626200668&enc=1 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.neighbourhood.statistics.gov.uk/dissemination/LeadTableView.do?a=7&b=11122128&c=Clynnog&d=16&e=61&g=6488973&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1439539766172&enc=1&dsFamilyId=2491 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.neighbourhood.statistics.gov.uk/dissemination/LeadTableView.do?a=7&b=11122128&c=Clynnog&d=16&e=16&g=6488973&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1439540266453&enc=1&dsFamilyId=789 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.comisiynyddygymraeg.cymru/English/Assistance/Dataandstatisitcs/Pages/2011CensusresultsbyCommunity.aspx FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.pilgrims-way-north-wales.org/index.html
+TITLE: Taith Pererin Gogledd Cymru ~ North Wales Pilgrim's Way
+Taith Pererin Gogledd Cymru ~ North Wales Pilgrim's Way
+Responsive form
+Cymraeg | English
+Home
+News
+Routes & Maps
+Planning a Walk
+Planning a Walk
+Food & Accommodation
+Places
+Accommodation for Groups
+Help & Advice
+Support
+A day off
+Guide Books
+Passport
+About
+Gallery
+Downloads and Links
+Inspiration
+History
+‹
+›
+Welcome to the Pilgrim's Way
+News
+Routes and Maps
+Planning a Walk
+About
+Gallery
+Downloads and Links
+Inspiration
+Feedback on Route Form
+Donate
+Make a donation through Paypal
+Contact Details
+For any enquiries please contact us.
+The Pilgrim's Way
+E-mail Pilgrim's Way
+Our Patron
+Dr.Rowan Williams,
+The Right Reverend and Right Honourable The Lord Williams of Oystermouth. Former Archbishop of Canterbury.
+North Wales Pilgrim's Way Guide (2019)
+North Wales Pilgrim's Way between Hollywell and Rowen (2022)
+North Wales Pilgrim's Way between Rowen and Aberdaron (2022)
+© 2026 Pilgrim's Way North Wales ~ Website by Delwedd . All Rights Reserved.
+
+=== SOURCE: https://web.archive.org/web/20150518092158/http://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11122128&c=LL54+5ED&d=16&e=62&g=6488975&i=1001x1003x1032x1004&o=362&m=0&r=0&s=1431626200668&enc=1
+TITLE: Lead Key Figures
+Lead Key Figures
+5 captures
+18 May 2015 - 25 Sep 2018
+Apr
+MAY
+Jun
+18
+2014
+2015
+2016
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20150518092158/http://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11122128&c=LL54+5ED&d=16&e=62&g=6488975&i=1001x1003x1032x1004&o=362&m=0&r=0&s=1431626200668&enc=1
+Skip to main content
+Privacy Statement |
+Accessibility
+Home page
+> Topics
+> Census
+> 2011 Census: Key Statistics
+>Key Figures
+Area: Clynnog (Parish)
+Area Map
+Area: Clynnog (Parish)
+View
+Choose another table from the list
+Search within topics
+External links
+Data.gov.uk
+RSS
+CLIP
+Information for Local Government from Central Government
+Welsh Assembly, Social Disadvantage
+Welsh Index of Multiple Deprivation (WIMD) 2008
+ONS is not responsible for the
+content of external websites
+Key Figures for 2011 Census: Key Statistics
+Download the table
+.CSV format under 1MB
+Variable Measure Clynnog Gwynedd (Unitary Authority) Wales
+2011 Population: All Usual Residents (Persons, Mar11) 1 Count 997 3 121,874 3,063,456
+2011 Population: Males (Persons, Mar11) 1 Count 502 3 59,906 1,504,228
+2011 Population: Females (Persons, Mar11) 1 Count 495 3 61,968 1,559,228
+2011 Density (number of persons per hectare) (Persons, Mar11) 1 Rate ~ 0.5 1.5
+All Households (Households, Mar11) 1 Count 417 3 52,473 1,302,676
+All households who owned their accommodation outright (Households, Mar11) 1 2 % ~ 40.3 35.4
+All households who owned their accommodation with a mortgage or loan (Households, Mar11) 1 2 % ~ 25.1 32.0
+Very Good Health (Persons, Mar11) 1 % ~ 50.4 46.6
+Good Health (Persons, Mar11) 1 % ~ 30.7 31.1
+Day-to-Day Activities Limited a Lot (Persons, Mar11) 1 % ~ 9.7 11.9
+Economically Active; Employee; Full-Time (Persons, Mar11) 1 % ~ 31.3 35.6
+Economically Active; Employee; Part-Time (Persons, Mar11) 1 % ~ 13.8 13.9
+Economically Active; Self-Employed (Persons, Mar11) 1 % ~ 12.3 8.6
+Economically Active; Unemployed (Persons, Mar11) 1 % ~ 3.6 4.3
+People aged 16 and over with 5 or more GCSEs grade A-C, or equivalent (Persons, Mar11) 1 % ~ 16.1 15.7
+People aged 16 and over with no formal qualifications (Persons, Mar11) 1 % ~ 23.2 25.9
+Source: Office for National Statistics
+1 National Statistics
+2 The Census asked respondents to identify who their landlord is and the results reflect the responses they gave. In the past decade half of the local authorities in Wales have transferred the management of all their local authority housing stock to other social landlords. Individuals responding to the Census will report their understanding of their landlord and this may not reflect the actual management arrangements in all cases.
+3 Value derived by aggregating data supplied using the Neighbourhood Statistics Geography Hierarchy
+About Neighbourhood Statistics |
+News |
+User Guide |
+FAQ |
+Glossary |
+Site Map
+© Crown Copyright |
+Contact Us |
+Terms and Conditions |
+GOV.UK
+
+=== SOURCE: https://web.archive.org/web/20150925223650/http://www.neighbourhood.statistics.gov.uk/dissemination/LeadTableView.do?a=7&b=11122128&c=Clynnog&d=16&e=61&g=6488973&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1439539766172&enc=1&dsFamilyId=2491
+TITLE: Check Browser Settings
+Check Browser Settings
+4 captures
+25 Sep 2015 - 25 Sep 2018
+Aug
+SEP
+Oct
+25
+2014
+2015
+2016
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20150925223650/http://www.neighbourhood.statistics.gov.uk/dissemination/LeadTableView.do?a=7&b=11122128&c=Clynnog&d=16&e=61&g=6488973&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1439539766172&enc=1&dsFamilyId=2491
+
+=== SOURCE: https://web.archive.org/web/20160304120600/http://www.neighbourhood.statistics.gov.uk/dissemination/LeadTableView.do?a=7&b=11122128&c=Clynnog&d=16&e=16&g=6488973&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1439540266453&enc=1&dsFamilyId=789
+TITLE: Check Browser Settings
+Check Browser Settings
+3 captures
+04 Mar 2016 - 06 Mar 2019
+Feb
+MAR
+Apr
+04
+2015
+2016
+2017
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20160304120600/http://www.neighbourhood.statistics.gov.uk/dissemination/LeadTableView.do?a=7&b=11122128&c=Clynnog&d=16&e=16&g=6488973&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1439540266453&enc=1&dsFamilyId=789
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=22348
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+22348
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+15/09/1999
+Date of Amendment
+Name of Property
+Tomb of Eben Fardd
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Clynnog
+Town
+Caernarfon
+Locality
+Clynnog-fawr
+Easting
+241463
+Northing
+349709
+Street Side
+NW
+Location
+The tomb is set in the churchyard on the NE side of the church, close to the gable of the N vestry.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Ebenezer Thomas, Eben Fardd, 1802-1883 was the local schoolmaster and later a grocer, a well-known romantic poet, critic and writer. Regarded in his day as one of Wales' foremost poets, he came to prominence in the Welshpool Eisteddfod in 1824. He moved to Clynnog in 1827, where he lived opposite the church in a house now called Bod Cybi. He died on the 17th February 1883.
+Exterior
+A graveyard monument in a Gothic style consisting of a square stone die raised on two low steps, having chamfered edges and gabled each side as roofs with fleur gables, and lower terminals carved as balls of leaves. The die rises behind the gables as a 4-sided pyramid carrying a square terminal feature with offset capstones. Inscribed on the N side ER GOF AM EBENEZER THOMAS EBEN FARDD, Awst 1802 - Chwefror 17 1883, and further inscriptions, including a gold enlivened poem by Tom Bowen Jones of 1854. A slate plaque has been added to the E side.
+Interior
+Reason for designation
+Included as a monument to the notable bard Eben Fardd, a pre-eminent figure in C19 Welsh literature. The tomb is a robust and ingenious exercise in a late Victorian Gothic style.
+Sources
+Stephens M, An Oxford Companion to the Literature of Wales, 1986, p580.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://streetmap.co.uk/grid/241400_349600_120
+https://streetmap.co.uk/grid/241500_350000_115

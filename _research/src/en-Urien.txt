@@ -1,0 +1,788 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/28016 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/view/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-28016 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/walesbritons35010000char
+TITLE: Wales and the Britons, 350-1064 : Charles-Edwards, T. M : Free Download, Borrow, and Streaming : Internet Archive
+Wales and the Britons, 350-1064
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Wales and the Britons, 350-1064
+by
+Charles-Edwards, T. M
+Publication date
+2013
+Topics
+Wales -- History -- To 1063
+Publisher
+Oxford : Oxford University Press
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+2.0G
+xx, 795 p. : 24 cm
+Includes bibliographical references (p. [680]-739) and index
+Part I. After Rome. Britain, 350-550. The Britons and their languages. Inscriptions. The Britons and the Irish, 350-800. From Pelagius to Gildas. Rome and the Britons, 400-644 -- Part II. Early Welsh society. Charters and laws. Lords, food-renders, and peasants. Kinship and status. Kingship -- Part III. The Britons and the English, 550-1064. The Britons and the Northumbrians, 547-685 : the evidence. The Britons, the Northumbrians, and the rise of Mercia, 550-685. The Britons and the neighbours under the Mercian hegemony, 685-825. Two ninth-century writers. The transformations of the ninth century. The Britons and the Empire of Britain. Wales from 950 to 1064 -- Part IV. The Welsh church and culture. The organization of the church. Latin learning in Wales, c. 400-1100. Poets and storytellers
+Access-restricted-item
+true
+Addeddate
+2022-03-17 05:26:49
+Bookplateleaf
+0004
+Boxid
+IA40403724
+Camera
+USB PTP Class Camera
+Collection_set
+printdisabled
+External-identifier
+urn:oclc:record:1311143767
+urn:lcp:walesbritons35010000char:lcpdf:1de46d2f-6853-412c-96a8-e35322e9295b
+urn:lcp:walesbritons35010000char:epub:66ae1365-b14e-4b58-a9eb-0b194919cc1c
+Foldoutcount
+0
+Grant_report
+Arcadia #4081
+Identifier
+walesbritons35010000char
+Identifier-ark
+ark:/13960/s2fsdkc64ww
+Invoice
+1605
+Isbn
+9780198217312
+0198217315
+Lccn
+2012376060
+Ocr
+tesseract 5.0.0-1-g862e
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+1.0000
+Ocr_module_version
+0.0.15
+Ocr_parameters
+-l eng
+Old_pallet
+IA-WL-1300141
+Openlibrary_edition
+OL28482317M
+Openlibrary_work
+OL21041202W
+Page_number_confidence
+99
+Page_number_module_version
+1.0.5
+Pages
+826
+Pdf_module_version
+0.0.18
+Ppi
+360
+Rcs_key
+24143
+Republisher_date
+20220317015006
+Republisher_operator
+associate-mavanessa-cando@archive.org
+Republisher_time
+377
+Scandate
+20220314213826
+Scanner
+station45.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780198217312
+Tts_version
+4.5-initial-80-gce32ee1e
+Worldcat (source edition)
+785869655
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews (1)
+921
+Previews
+47
+Favorites
+1
+Review
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station45.cebu
+on March 14, 2022
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/ycymmrodor28cymmuoft
+TITLE: Y Cymmrodor : Cymmrodorion Society, London : Free Download, Borrow, and Streaming : Internet Archive
+Y Cymmrodor
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Y Cymmrodor
+by
+Cymmrodorion Society, London ; Cymmrodorion Society, London. Transactions
+Publication date
+1877-
+Topics
+Wales -- History Collections , Welsh literature (Collections) , genealogy
+Publisher
+London, Honourable Society of Cymmrodorion
+Collection
+robarts ; toronto ; university_of_toronto
+Contributor
+Robarts - University of Toronto
+Language
+Welsh
+Volume
+28
+Item Size
+352.4M
+26
+Addeddate
+2008-03-31 18:13:13
+Associated-names
+Cymmrodorion Society, London; Cymmrodorion Society, London. Transactions
+Bookplateleaf
+0004
+Call number
+ABD-2541
+Camera
+Canon 5D
+Copyright-evidence
+Evidence reported by lexw@archive.org for item ycymmrodor28cymmuoft on March 31, 2008: no visible notice of copyright; stated date is 1918.
+Copyright-evidence-date
+20080331181257
+Copyright-evidence-operator
+lexw@archive.org
+Copyright-region
+US
+Foldoutcount
+0
+Identifier
+ycymmrodor28cymmuoft
+Identifier-ark
+ark:/13960/t2b859c0r
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Page_number_confidence
+99
+Page_number_module_version
+1.0.3
+Pages
+310
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+400
+Scandate
+20080331221734
+Scanner
+scribe14.toronto.archive.org
+Scanningcenter
+uoft
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews (1)
+4,899
+Views
+1
+Favorite
+1
+Review
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 26 Files
+download 12 Original
+SHOW ALL
+IN COLLECTIONS
+University of Toronto - Robarts Library
+University of Toronto
+Uploaded by
+lexw@archive.org
+on March 31, 2008
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/idyllsofking0000tenn_j2c9
+TITLE: Idylls of the king : Tennyson, Alfred Tennyson, Baron, 1809-1892 : Free Download, Borrow, and Streaming : Internet Archive
+Idylls of the king
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Idylls of the king
+by
+Tennyson, Alfred Tennyson, Baron, 1809-1892
+Publication date
+1996
+Topics
+Arthur, King -- Poetry , Arthurian romances -- Adaptations , Britons -- Kings and rulers -- Poetry , Knights and knighthood -- Poetry
+Publisher
+London : Penguin Books
+Collection
+internetarchivebooks ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+634.0M
+371 p. ; 20 cm
+"Reprinted with a revised further reading"--T.p. verso
+Includes bibliographical references (p. 11-15)
+Dedication -- The coming of Arthur -- Gareth and Lynette -- The marriage of Geraint -- Geraint and Enid -- Balin and Balan -- Merlin and Vivien -- Lancelot and Elaine -- The Holy Grail -- Pelleas and Ettarre -- The last tournament -- Guinevere -- The passing of Arthur -- To the Queen
+Access-restricted-item
+true
+Addeddate
+2021-09-27 19:06:45
+Associated-names
+Gray, James Martin
+Boxid
+IA40245407
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+printdisabled
+External-identifier
+urn:oclc:record:1285647174
+urn:lcp:idyllsofking0000tenn_j2c9:lcpdf:20ebb14e-b8e1-46b0-8f9e-f8fe1fccd67c
+urn:lcp:idyllsofking0000tenn_j2c9:epub:f64e4a96-fd63-4c41-9829-48a8d52129c4
+Foldoutcount
+0
+Identifier
+idyllsofking0000tenn_j2c9
+Identifier-ark
+ark:/13960/t63613b5z
+Invoice
+1652
+Isbn
+0140422536
+9780140422535
+Ocr
+tesseract 5.0.0-beta-20210815
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9913
+Ocr_module_version
+0.0.13
+Ocr_parameters
+-l eng
+Old_pallet
+IA-WL-1300116
+Openlibrary_edition
+OL7354583M
+Openlibrary_work
+OL490919W
+Page_number_confidence
+91
+Page_number_module_version
+1.0.5
+Pages
+390
+Pdf_module_version
+0.0.15
+Ppi
+360
+Rcs_key
+24143
+Republisher_date
+20210927210703
+Republisher_operator
+associate-mayel-franco@archive.org
+Republisher_time
+1004
+Scandate
+20210924100121
+Scanner
+station12.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780140422535
+Source
+removed
+Tts_version
+4.5-initial-80-gce32ee1e
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+188
+Views
+14
+Favorites
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station12.cebu
+on September 24, 2021
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/arthuriannamedic0000bruc
+TITLE: The Arthurian name dictionary : Bruce, Christopher W : Free Download, Borrow, and Streaming : Internet Archive
+The Arthurian name dictionary
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The Arthurian name dictionary
+by
+Bruce, Christopher W
+Publication date
+1999
+Topics
+Arthur, King -- Dictionaries , Britons -- Kings and rulers -- Folklore -- Dictionaries , Names, Geographical , Arthurian romances -- Dictionaries , Mythology, Celtic -- Dictionaries , Names, Personal -- Dictionaries , Great Britain -- Antiquities, Celtic -- Dictionaries , Great Britain -- History -- To 1066 -- Legends -- Dictionaries
+Publisher
+New York : Garland
+Collection
+internetarchivebooks ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.4G
+x, [1], 504 p. ; 29 cm
+Includes bibliographical references (p. [xi])
+Access-restricted-item
+true
+Autocrop_version
+0.0.17_books-serials-20230720-0.3
+Bookplateleaf
+0006
+Boxid
+IA41182107
+Camera
+Sony Alpha-A6300 (Control)
+External-identifier
+urn:lcp:arthuriannamedic0000bruc:epub:7d351a88-9193-49fb-978d-3011c5d0a9e5
+urn:lcp:arthuriannamedic0000bruc:lcpdf:7f317add-b677-45d1-9baf-8dc2f17f2678
+Foldoutcount
+0
+Identifier
+arthuriannamedic0000bruc
+Identifier-ark
+ark:/13960/s28rj6w974j
+Isbn
+0815328656
+Lccn
+98037750
+Noindex
+true
+Ocr
+tesseract 5.3.0-6-g76ae
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9759
+Ocr_module_version
+0.0.21
+Ocr_parameters
+-l eng
+Old_pallet
+IA411369
+Openlibrary_edition
+OL375852M
+Openlibrary_work
+OL1955300W
+Page-progression
+lr
+Page_number_confidence
+100
+Page_number_module_version
+1.0.3
+Pages
+554
+Pdf_module_version
+0.0.23
+Ppi
+360
+Rcs_key
+26737
+Republisher_date
+20231215092816
+Republisher_operator
+associate-janice-capul@archive.org
+Republisher_time
+267
+Scandate
+20231206180422
+Scanner
+station04.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780815328650
+Source
+removed
+Tts_version
+6.4-initial-0-g28640d3b
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+8
+Views
+1
+Favorite
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station04.cebu
+on December 5, 2023
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/facsimiletextofb00evan
+TITLE: Facsimile & text of the Book of Taliesin : Evans, J. Gwenogvryn : Free Download, Borrow, and Streaming : Internet Archive
+Facsimile & text of the Book of Taliesin
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Facsimile & text of the Book of Taliesin
+by
+Evans, J. Gwenogvryn
+Publication date
+1915
+Topics
+Welsh poetry , Names, Geographical
+Publisher
+Llanbedrog : N. Wales
+Collection
+cdl ; americana
+Contributor
+University of California Libraries
+Language
+English
+Item Size
+246.6M
+A companion volume, "Poems from the book of Taliesin," containing an amended text with translation into English, issued by the editor in 1915
+Issued to subscribers only. "Eight hundred copies of this work were printed at the private press of the editor in 1900-04; nos. 1-125 on Japanese vellum paper; 126-275 on toned linen-made paper; 276-450 on decklededge paper: 451-800 have text only. no. 359." List of subscribers indicates a different manner of issue: "Facsimile and text--Patrons' edition, nos. 1-100 ... Facsimile and text--Library edition, nos. 126-225 ... Facsimile and text--Students' edition, nos. 276-475."
+Half-title: Llyvyr Taliessin. Vol. IX of the Series of old Welsh texts
+Introduction (with notes on geographical names in Wales) dated March 20, 1915
+Facsimile (on vellum paper) interleaved with text. Pagination includes 2 blank pages, 49-50, the original ms. lacking these 2 pages besides p. 1-2 and "a quire or more" at the end
+"Taliesin lived between 1105 and 1175, or thereabouts. The Daroganeu, the theological poems, and those referring to John and Richard, as well as their Kymric contemporaries, are, in my opinion, by some other poet, or poets."--Introd., p. xxix
+Appended to this copy are (printed on vellum paper): "A list of books used" and "Additional subscribers" (1 leaf); "List of subscribers" (p. [170]-177)
+Addeddate
+2008-12-01 17:37:12
+Associated-names
+Evans, J. Gwenogvryn
+Call number
+SRLF_UCLA:LAGE-623368
+Camera
+Canon 5D
+Collection-library
+SRLF_UCLA
+External-identifier
+urn:oclc:record:1045109527
+Foldoutcount
+0
+Identifier
+facsimiletextofb00evan
+Identifier-ark
+ark:/13960/t7gq7674h
+Identifier-bib
+LAGE-623368
+Lccn
+16017370
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Openlibrary_edition
+OL6589463M
+Openlibrary_work
+OL16748423W
+Page_number_confidence
+53
+Page_number_module_version
+1.0.3
+Pages
+328
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+300
+Scandate
+20081202023628
+Scanfactors
+1
+Scanner
+scribe8.la.archive.org
+Scanningcenter
+la
+Worldcat (source edition)
+4577805
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+10,960
+Views
+24
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SCAN FACTORS download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 26 Files
+download 10 Original
+SHOW ALL
+IN COLLECTIONS
+California Digital Library
+Uploaded by
+Alyson Wieczorek
+on December 1, 2008
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://archive.org/details/languagehistoryi0000jack
+https://api.repository.cam.ac.uk/server/api/core/bitstreams/b7729f81-c51a-4a26-a6b2-b53cede9ec6d/content
+https://web.archive.org/web/20241208233026/https://pure.aber.ac.uk/ws/portalfiles/portal/28897291/the_mabinogi_and_the_shadow_of_celtic_mythology.pdf
+https://pure.aber.ac.uk/ws/portalfiles/portal/28897291/the_mabinogi_and_the_shadow_of_celtic_mythology.pdf
+https://research.aber.ac.uk/en/datasets/bartrum-genealogical-project
+https://research.birmingham.ac.uk/portal/en/publications/political-prophecy-and-the-trial-of-rhys-ap-gruffydd-153031(bcebb593-6075-41de-a4be-c8c4826af812).html
+https://doi.org/10.5284%2F1060643
+https://doi.org/10.16922%2FSC.50.8
+https://doi.org/10.1353%2Fcel.2020.a781249
+https://doi.org/10.1080%2F0078172X.2022.2031049
+https://doi.org/10.16922%2FSC.52.4
+https://doi.org/10.1086%2F388668
+https://doi.org/10.1093%2Fref:odnb%2F28016
+https://doi.org/10.1515%2Fzcph-2016-0008
+https://doi.org/10.1080%2F0015587X.1983.9716260
+https://doi.org/10.2307%2F457801
+https://www.academia.edu/34897407
+https://www.academia.edu/109991544
+https://www.academia.edu/7469161
+https://web.archive.org/web/20150619220912/https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=014
+https://www.gutorglyn.net/gutorglyn/poem/?poem-selection=014
+https://web.archive.org/web/20250404185655/https://d1wqtxts1xzle7.cloudfront.net/107948254/Koch_Gododdin_of_Aneirin_1997-libre.pdf?1701142893=&response-content-disposition=attachment%3B+filename%3DThe_Gododdin_of_Aneirin_Text_and_Context.pdf&Expires=1743796466&Signature=CSu-d1SDBm-MLe8LF90PJdCXpTf58-WPssNgySjd-15XUvHyoHNP-LSB0jjUwy15D6myO0y6KDB7~pstIa3bNP3Z1wIEkugvapxv6yh94iAkkVEoPf-~GQGUD2x-2QO~g-MpLBgTrnRz62Sa8XcR4Oy0VezauHngwnIpH3fdIB99dV9NgOm~CqmOh1DhaEvQMAiBbT4LYzeVkMCOXN2Tw2GKo-8wvNDmFr7tE8aYVLoevxIh6NwhCsd4SUmUwZSU2NShqt-FrATJINAs-ql8QbUTDyMmJ1wasHsOe260nprDvYkZJAyg~xSib~l5Wzi5ebkXhsnY1uGjNYPyyxGG9g__&Key-Pair-Id=APKAJLOHF5GGSLRBV4ZA
+https://hdl.handle.net/2160%2F651b0fe7-9527-4fa4-b86a-86b6434a0675
+https://wikipedialibrary.wmflabs.org/partners/88/

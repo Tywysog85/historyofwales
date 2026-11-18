@@ -1,0 +1,3 @@
+=== SOURCE: https://www.visitwales.com/destinations/south-wales/vale-glamorgan/barry FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://coflein.gov.uk/en/site/34098/ FAILED skipped: coflein.gov.uk keeps failing

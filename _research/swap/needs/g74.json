@@ -1,0 +1,36 @@
+{
+ "watsdyke-cpat (Wat's Dyke length and course; Wat's Dyke Way; offasdyke [1]) - second try, the watsdykeway archive failed": [
+  "https://web.archive.org/web/20040705060751/http://www.cpat.org.uk/offa/w_what.htm",
+  "https://heneb.org.uk/archive/cpat/projects/offas-dyke/"
+ ],
+ "llanilltud-galilee-2 (Galilee chapel, Sir Hugh Raglan chantry, reopened 2013; llanilltud [5]) - second try": [
+  "https://corinthian-stonemasons.co.uk/st-illtud-s-galilee-chapel-llantwit-major"
+ ],
+ "bardsey-2 (Bardsey Apple, shearwaters, lighthouse, chapel 1875; enlli [3],[5],[7]) - second try, bardsey.org failed": [
+  "https://enlli.org/life-on-enlli/history/",
+  "https://enlli.org/visit"
+ ],
+ "stadium-2 (four masts 90.3 m; 2012 Olympics first event; stadiwm [1],[3]) - the stadium's own old fact pages": [
+  "https://web.archive.org/web/20071007045937/http://www.millenniumstadium.com/3473_3558.php",
+  "https://web.archive.org/web/20071009115105/http://www.millenniumstadium.com/3473_3557.php"
+ ],
+ "stadium-fieldhospital (Dragon's Heart Hospital 2020; stadiwm [9]) [site home page: please find the health board's page on the Dragon's Heart Hospital]": [
+  "https://cavuhb.nhs.wales/"
+ ],
+ "wmc-goldmedal (Eisteddfod Gold Medal for Architecture 2005; wmc [7]) - the direct page, the archive copy failed for g80": [
+  "https://eisteddfod.wales/archive/eisteddfod-winners/gold-medal-architecture-winners"
+ ],
+ "botanic-paxton-2 (the 1931 fire; botanic [1]) - second try, National Trust blocked": [
+  "https://web.archive.org/web/20120402133635/http://kuiters.org/wgj/history/botgardpaxton.html"
+ ],
+ "erddig-favourite-2 (2003 and 2007 polls; erddig [7]) - second try, uktv archive failed": [
+  "https://wales.info/Holidays_Wales/Attractions/Erddig_Tops_the_Polls.asp"
+ ],
+ "raglan-village (Rhaglan village: market 1354, St Cadog's church, Broom Lane cross, coaching inns; rhaglan [1],[3],[5],[7])": [
+  "https://ancientmonuments.uk/129165-cross-on-croes-lwyd-farm-raglan",
+  "https://britishlistedbuildings.co.uk/wales/raglan-monmouthshire"
+ ],
+ "ancient-monuments-act-1882-2 (Pentre Ifan in the 1882 schedule; pentreifan [3],[13]) - the PDF failed (no pypdf); the act's text page instead": [
+  "https://www.legislation.gov.uk/ukpga/Vict/45-46/73/enacted"
+ ]
+}

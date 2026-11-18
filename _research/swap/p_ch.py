@@ -1,0 +1,21 @@
+F="/home/user/historyofwales/src/event_long_modern_a.py"
+R=[
+("an independent province of the Anglican Communion.[[cite:ma-churchact-wiki]]","an independent province of the Anglican Communion.[[cite:g35-watkin-disestablishment,g35-sb-diocese]]"),
+("talaith annibynnol yn y Cymundeb Anglicanaidd.[[cite:ma-churchact-wiki]]","talaith annibynnol yn y Cymundeb Anglicanaidd.[[cite:g35-watkin-disestablishment,g35-sb-diocese]]"),
+("The Welsh Church Act received royal assent on 18 September 1914. On the same day a Suspensory Act held it back until the war was over.[[cite:ma-churchact-wiki]]",
+ "The Welsh Church Act received royal assent on 18 September 1914, the first law to pass under the Parliament Act by the will of the Commons alone. Britain was by then at war, and its coming into force was held back until the war was over.[[cite:g35-watkin-disestablishment,g14-act-church1914]]"),
+("Cafodd Deddf yr Eglwys yng Nghymru gydsyniad brenhinol ar 18 Medi 1914. Yr un diwrnod daliodd Deddf Atal hi’n ôl nes i’r rhyfel ddod i ben.[[cite:ma-churchact-wiki]]",
+ "Cafodd Deddf yr Eglwys yng Nghymru gydsyniad brenhinol ar 18 Medi 1914, y gyfraith gyntaf i basio dan y Ddeddf Seneddol drwy ewyllys Tŷ’r Cyffredin yn unig. Roedd Prydain erbyn hynny yn rhyfela, a daliwyd ei dyfodiad i rym yn ôl nes i’r rhyfel ddod i ben.[[cite:g35-watkin-disestablishment,g14-act-church1914]]"),
+("The church kept its churches and glebe lands, but it no longer received the tithe.[[cite:ma-churchact-wiki]]",
+ "The Act disendowed the church as well as disestablishing it, though a further Act in 1919 softened the loss of its endowments.[[cite:g35-watkin-disestablishment]]"),
+("Cadwodd yr eglwys ei heglwysi a’i thiroedd llan, ond ni dderbyniai’r degwm mwyach.[[cite:ma-churchact-wiki]]",
+ "Dadwaddolodd y Ddeddf yr eglwys yn ogystal â’i datgysylltu, er i Ddeddf arall yn 1919 liniaru colli ei gwaddolion.[[cite:g35-watkin-disestablishment]]"),
+("Since 1920 the Church in Wales has been led by the Archbishop of Wales. Monmouth became a diocese in 1921 and Swansea and Brecon in 1923, making six.[[cite:ma-church-wiki]]",
+ "The first Archbishop of Wales, A. G. Edwards, Bishop of St Asaph, was elected in 1920 and enthroned in St Asaph Cathedral. Monmouth became a diocese in 1921 and Swansea and Brecon in 1923, making six.[[cite:g35-watkin-disestablishment,g35-sb-diocese]]"),
+("Er 1920 mae’r Eglwys yng Nghymru wedi’i harwain gan Archesgob Cymru. Daeth Mynwy’n esgobaeth yn 1921 ac Abertawe ac Aberhonddu yn 1923, gan wneud chwech.[[cite:ma-church-wiki]]",
+ "Etholwyd Archesgob cyntaf Cymru, A. G. Edwards, Esgob Llanelwy, yn 1920 a’i orseddu yn Eglwys Gadeiriol Llanelwy. Daeth Mynwy’n esgobaeth yn 1921 ac Abertawe ac Aberhonddu yn 1923, gan wneud chwech.[[cite:g35-watkin-disestablishment,g35-sb-diocese]]"),
+("It is fully independent of the state and of the Church of England, with its headquarters in Cardiff.[[cite:ma-church-wiki]]",
+ "It governs itself through its own Governing Body, which makes its own canon law, and changes made by the Church of England have no force in Wales.[[cite:g35-watkin-disestablishment]]"),
+("Mae’n gwbl annibynnol ar y wladwriaeth ac ar Eglwys Loegr, gyda’i phencadlys yng Nghaerdydd.[[cite:ma-church-wiki]]",
+ "Mae’n ei llywodraethu ei hun drwy ei Chorff Llywodraethol ei hun, sy’n llunio’i chyfraith ganon ei hun, ac nid oes grym yng Nghymru i newidiadau a wna Eglwys Loegr.[[cite:g35-watkin-disestablishment]]"),
+]

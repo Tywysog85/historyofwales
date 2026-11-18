@@ -1,0 +1,247 @@
+=== SOURCE: https://archive.org/details/ycymmrodor08cymmuoft
+TITLE: Y Cymmrodor : Cymmrodorion Society, London : Free Download, Borrow, and Streaming : Internet Archive
+Y Cymmrodor
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Y Cymmrodor
+by
+Cymmrodorion Society, London ; Cymmrodorion Society, London. Transactions
+Publication date
+1877-
+Topics
+Wales -- History Collections , Welsh literature (Collections)
+Publisher
+London, Honourable Society of Cymmrodorion
+Collection
+robarts ; toronto ; university_of_toronto
+Contributor
+Robarts - University of Toronto
+Language
+Welsh
+Volume
+8
+Item Size
+275.6M
+26
+Addeddate
+2008-03-31 17:56:56
+Associated-names
+Cymmrodorion Society, London; Cymmrodorion Society, London. Transactions
+Bookplateleaf
+0002
+Call number
+ABD-2541
+Camera
+Canon 5D
+Copyright-evidence
+Evidence reported by lexw@archive.org for item ycymmrodor08cymmuoft on March 31, 2008: no visible notice of copyright; stated date is 1887.
+Copyright-evidence-date
+20080331175644
+Copyright-evidence-operator
+lexw@archive.org
+Copyright-region
+US
+Foldoutcount
+0
+Identifier
+ycymmrodor08cymmuoft
+Identifier-ark
+ark:/13960/t7qn65g2c
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Page_number_confidence
+96
+Page_number_module_version
+1.0.3
+Pages
+284
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+400
+Scandate
+20080331230247
+Scanner
+scribe14.toronto.archive.org
+Scanningcenter
+uoft
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+5,267
+Views
+2
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 25 Files
+download 11 Original
+SHOW ALL
+IN COLLECTIONS
+University of Toronto - Robarts Library
+University of Toronto
+Uploaded by
+lexw@archive.org
+on March 31, 2008
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://www.rhyddiaithganoloesol.caerdydd.ac.uk/en/ms-page.php?ms=Jesus20&page=33r
+TITLE: Rhydychen, Llsgr. Coleg yr Iesu 20 page 33r | Welsh Prose 1300-1425
+Rhydychen, Llsgr. Coleg yr Iesu 20 page 33r | Welsh Prose 1300-1425
+Oxford Jesus College MS. 20 – page 33r
+Bonedd Gwyr y Gogledd
+33r
+* ỻyma | r mod y treythir o ach kyn a ỽc sant.
+K ynaỽc mab br a chan M ab . chor innic M ab
+eurbre gỽydel o iwedon * . M am v r a chan
+oed M archeỻ merch teỽdric. M ab . teidfallt.
+M ab . teidtheryn. M ab . thathal. M ab . annỽn du
+vrenhin groec. Enweu y meibyon ere +
+iỻ y vr a chan D · rein dremrud. M ab . b r a ch an .
+C l i y twin. M ab . b ra chan. Clyt a ỽc sant. he ditu
+sant meibyon clytwin. A rthe n. M ab . b ra ch an .
+P ap ai . M ab . br a ch a n. K ynon M ab . b ra chan.
+R unan n . M ab . b ra chan yssyd yn | y a elwir
+M a n a ỽ. M archa un hun. yg | keu ei +
+ly a ỽc. D in dat M ab b ra ch an yn ỻanymdy fri .
+P a sc en M ab dingat. C yblider M ab . d ingat
+B erwin. M ab . br a ch an yg | kerny ỽ R eidoc
+M ab . b ra ch an yn frein k . yn y ỻe a e l wir tỽmb
+reidoc o | e enỽ ef. ỻyma enweu M erchet
+b ra chan weithon G ỽladus verch v ra chan.
+M am cattỽc sant U rgr n gen v erch b ra ch an gỽr eic
+Joroereth hirblaut M archeỻ v erch b ra ch an gỽ reic
+gỽrh ynt bramdrut T utlith v erch v ra ch an . yn
+The text Bonedd Gwyr y Gogledd starts on line 1.
+« p 32v
+p 33v »
+
+=== SOURCE: https://image.ox.ac.uk/show?collection=jesus&manuscript=ms20 FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'image.ox.ac.uk'. (_ssl.c:1081)>
+
+=== SOURCE: https://medieval.bodleian.ox.ac.uk/catalog/manuscript_10568
+TITLE: Making sure you're not a bot!
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+This is a measure against bots and malicious requests similar to a CAPTCHA. However, instead of having to do work yourself, your browser is given a calculation task that it has to solve to ensure that it is a valid client. This concept is called Proof of Work . The task is calculated in a few seconds and you are granted access to the website. Thank you for your understanding and patience.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== SOURCE: https://www.kmatthews.org.uk/history/jesus_college_20 FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.kmatthews.org.uk'. (_ssl.c:1081)>
+
+=== SOURCE: https://www.maryjones.us/ctexts/jesus20gen.html
+TITLE: Welsh Genealogies from Jesus College MS 20
+Welsh Genealogies from Jesus College MS 20
+Welsh Genealogies from Jesus College MS 20
+Llyma r mod y treythir o ach kynawc sant.
+Kynayc mab brachan m chormuc m eurbre gwydel o iwedon. Mam vrachan oed Marchell merch tewdric m teidfallt m teidtheryn m thathal m annwn du vrenhin groec.
+Enweu y meibyon ereill y brachan
+Drem dremrud m brachan.
+Clytwin m brachan. Clytawc sant Hedetta sant meibyon clytwin.
+[A]ttlien m brachan.
+Papai m brachan
+Kynon m brachan.
+Runan m brachan yssyd yny a elwir manaw.
+Marcharairiun ygkeueilyawc.
+Dindat m brachan yn llan ymdyfri. Pagen m dingat. Cyblider m dingat.
+Berwin m brachan ygkernyw.
+Reidoc m brachan yn freink. yny lle a elwir twmbreidoc oe enw ef.
+Llyma enweu Merchet brachan weithon
+Gwladus verch vrachan. Mam cattwc sant.
+Urgrgen verch brachan gwreic Ioroereth hirblant.
+Marchell verch brachan gwreic gyrhynt barmdrut.
+Tutlith verch vrachan yn llys ronwy ygwlat vorgan.
+Drynwin verch vrachan mam vryen. Erduduyl gwyndorliud. Owain m vryen a morud verch vryen. Gwrgi a pheredur ac arthur penuchel a tonlut a hortnan a dyrnell trydyth gwyn dorliud.
+Kyngar verch vrachan.
+Rinhidyr verch vrachan.
+[M]eleri verch vrachan gwreic keredic man sant tat dewi.
+Gwawr verch vrachan.
+Gutuyl verch vrachan gwreic kynger mam kynwawr a mam brochuael yscithrawc a mam veic mengwrac a man sanant gwreic vaelgwn.
+[G]rugon verch vrachan gwreic Katrawt vrenhin.
+[R]ertech verch vrachan yssyd yglan twyi ymeiryonyd.
+Taghwystyl.
+Tutuel verch vrachan ym merthyr.
+Goleudyd gwreic tutwawl beper.
+[Ll]van verch vrachan hono oed vam aidan mab gwauream vradawc.
+Gwen verch vrachan yn talgard.
+Felis verch vrachan.
+Tebieu verch vrachan yn estratewi.
+[K]embreith verch vrachan.
+Ryneidon verch vrachan ygkitweli ymynyd kyuor.
+Cledei verch vrachan yn emlyn.
+Gwen verch vrachan ymon vam gymry.
+Llud verch crachan yn ruthun ygwlat vorgant.
+Llyma weithon ach Cattwc sant
+Cattwc m gwynlliw m gliws m filur m Nor m ab Owein mab maxen. Maxen wledic brenhin y brytanyeit. a gwedy hyny yn Amherawdyr yn rufein. A chynan yn vrenhun yny le. Kynan m eudaf m Custenin m Maxen m Maximianus m Constantinus m Custeint, Mam Constaninus oed elen luedyawc. yr hon a enillawd y groes ygkarusalem. Ac a duc ran genthi y gonstantinobyl. A ran arall a anuones yr brytanyeit. Ac y gyt a hi yd oed ewein ymab. ewein oed vab y vaxen. o keindrech verch Reiden. Reiden m eledi m mordu m merichiawn m Kasswallawn. yn amser y kasswallawn hwnw y kymellawd y rufeinwyr treth o ynys prydein. Kaswallawn m beli mawr m Anna. yr anna hono a dywedei wyr yr eifft y bot yn gyfynnithderw y veir vorwyn.
+(E)enweu meibon [ Gliws ]
+Ewein vab keredic. Pedroc sant. Kynvarch. Edelic. Luip. Clesoeph. Sant. Perun. Saul. Peder. Katwaladyr. Meirchyawn. Gwrrai. Mur. Margam Amroeth. Gwher. Cornuill. Catwall. Cetweli. Ac yn verch. Donwn. gwreic meuric mab emminni. merch Kynvarch m meirchawn m gwrgust letlwm mab Cenew m Coyl hen m godebawc m tecwant m Eweint m tepwyll m Vrban m Grad m Kwnedyl m Kudeern m Tegant m Kyndeern weldic m elud m eudos m eudolen m auallach m aphlech m Beli mawr vab anna val y mae vchot.
+[Ach Cunedda]
+Cuneda m Edern m Padarn beisrud m tegyth m Iago m genedawc m Cein m Gorein m Doli m Gwrdoli m Dwfyn m Gordofyn m Auallach m Amalech m Beli m Anna val y dewetpwyt vchot.
+[Plant Cunedda]
+Tebiawn ym Meiriawn meirionyd. Run Rywinnyawc. Dunawt yn donodyn. Ceredic ygkeredigyawn. Edern yn Edreinyawn. Dwy verchet Cuneda Tecgygyl A Gwen gwreic Anlawd wledic. Mam veibyon Cuneda oed wawl verch Coyl hen. Gwreic Coyl hen oed verch Gadeon m Eudaf hen vchot.
+[Gwehelyth Brycheiniog]
+Tewdwr m Griffri m Elisse m thewdwr m Gruffud. Gruffud a thewdos a cathen Meibyon y vrenhin powys, o sanant verch elisse y mam. Elisse verch neuue hen mab tewdwr m rein m Cadwgawn m Caden m Keindrec merch ruallawn m Idwallawn m Llowarch m Rigeneu m Rein dremrud m brachan val y mae vchot.
+[Ach Morgan ab Owain]
+Morgant m Eweint m howel m Rees m Aruael m Gwryat m Brochuael m Rees m Nud hael m Morgant m Adroes m Meuric m thewdric m Llywarch m Nynnyaw m Erb m Erbic m meuric m Enenni verch Erbic m meuric m Caradawc vreich vras. O enw Morgant vchot y gelwir Morganwc. Ereill a dyweit. Mae o enw Mochteyrn predein m gliws. Mal y mae vchot.
+Morgant m Eweint m Hewel m Rees m Arthwael m Kenedlon merch Binael vrydic m llywarch m tewdwr m pibiawn glawrawc m Arbeth m deuric sant merch Peibiawn. Mam [Iudhael? oed verch] Theudu m Pedur m Cado m Gereint m Erbin. Gereint m. Erbin m. [Custennin m.] Kynwawr m. tudwawl m. Gwrwawr m. Gadeon m. Cynan m. Eudaf hen, mal y mae vchot. Heuyt:
+Morgant m Eweint m Hoel m Rees m Arthuael m Ceingar merch Maredud m Teudos o Gantref Teudos. Teudos m Gwgawn m Cathen m Eleothen m Nennue m Arthur m Peder. Arthur m Peder m Kyngar m Gwrdeber m Erbin m Aircol Lawhir. Ayrcol lawhir m Tryphun m Ewein vreisc (m.) Cyndwr bendigeit m Ewein m Kyngar m Prwtech m Ewein m miser m Custennin m maxen wledic m Maximianus m Constantinus mawr m Custenint o Elen.
+Morgant mab Ewein m howel m Rees m y vraustud merch gloud m
