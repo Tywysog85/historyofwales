@@ -4,11 +4,9 @@
  "redo": true,
  "items": [
   {
-   "key": "re-bruts",
+   "key": "re-hocr",
    "raw": [
-    "https://archive.org/download/textofbrutsfromr00rhys/textofbrutsfromr00rhys_hocr_pageindex.json.gz",
-    "https://archive.org/metadata/textofbrutsfromr00rhys/files",
-    "https://archive.org/download/textofbrutsfromr00rhys/textofbrutsfromr00rhys_djvu.txt"
+    "https://archive.org/download/textofbrutsfromr00rhys/textofbrutsfromr00rhys_hocr.html"
    ]
   }
  ]
