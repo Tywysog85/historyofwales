@@ -172,7 +172,7 @@ PAGES["llyfr-ancr"] = dict(people=["owain-myfyr", "william-owen-pughe", "dewi-sa
   "## What it holds",
   "It is a library of the faith in Welsh. Its first and longest text is Hystoria Lucidar, a Welsh version of the Elucidarium, a book of questions and answers in which a pupil asks his master about God, the world, and the life to come. Then come Ymborth yr Enaid, the Food of the Soul, Breuddwyd Pawl, the Vision of Paul, in which Saint Paul is shown the pains of the lost and the joys of the blessed, and Ystorya Gwlat Ieuan Vendigeit, the story of the land of Prester John, the marvellous Christian kingdom of the East.",
   "## Its travels",
-  "Notes written into its first pages tell its later story. It belonged to Thomas Wilkins of Glamorgan, the same scholar who owned the Red Book of Hergest, and in 1701 it was given to Jesus College, Oxford. In 1800 Owain Myfyr and William Owen Pughe, who were then gathering the old writings of Wales for the Myvyrian Archaiology, wrote a note in Welsh in it. In 1894 John Morris-Jones and John Rhŷs printed its texts in full.",
+  "Notes written into its first pages tell its later story. It belonged to Thomas Wilkins of Glamorgan, the same scholar who owned the Red Book of Hergest, and in 1701 it was given to Jesus College, Oxford. Owain Myfyr and William Owen Pughe, who were then gathering the old writings of Wales for the Myvyrian Archaiology, wrote a note in Welsh in it. In 1894 John Morris-Jones and John Rhŷs printed its texts in full.",
  ],
  pCy=[
   "|| Ysgrifennwyd | 1346, gan ancr Llanddewibrefi",
@@ -186,7 +186,7 @@ PAGES["llyfr-ancr"] = dict(people=["owain-myfyr", "william-owen-pughe", "dewi-sa
   "## Beth sydd ynddo",
   "Llyfrgell o’r ffydd yn Gymraeg ydyw. Ei destun cyntaf a hiraf yw Hystoria Lucidar, fersiwn Cymraeg o’r Elucidarium, llyfr o gwestiynau ac atebion lle mae disgybl yn holi ei athro am Dduw, y byd a’r bywyd a ddaw. Yna daw Ymborth yr Enaid, Breuddwyd Pawl, lle dangosir i Sant Pawl boenau’r colledig a llawenydd y gwynfydedig, ac Ystorya Gwlat Ieuan Vendigeit, stori gwlad y Preutur Siôn, y deyrnas Gristnogol ryfeddol yn y Dwyrain.",
   "## Ei deithiau",
-  "Mae nodiadau a ysgrifennwyd yn ei dudalennau cyntaf yn adrodd ei stori ddiweddarach. Roedd yn eiddo i Thomas Wilkins o Forgannwg, yr un ysgolhaig a feddai Lyfr Coch Hergest, ac yn 1701 fe’i rhoddwyd i Goleg Iesu, Rhydychen. Yn 1800 ysgrifennodd Owain Myfyr a William Owen Pughe, a oedd ar y pryd yn casglu hen ysgrifeniadau Cymru ar gyfer y Myvyrian Archaiology, nodyn yn Gymraeg ynddo. Yn 1894 argraffodd John Morris-Jones a John Rhŷs ei destunau’n llawn.",
+  "Mae nodiadau a ysgrifennwyd yn ei dudalennau cyntaf yn adrodd ei stori ddiweddarach. Roedd yn eiddo i Thomas Wilkins o Forgannwg, yr un ysgolhaig a feddai Lyfr Coch Hergest, ac yn 1701 fe’i rhoddwyd i Goleg Iesu, Rhydychen. Ysgrifennodd Owain Myfyr a William Owen Pughe, a oedd ar y pryd yn casglu hen ysgrifeniadau Cymru ar gyfer y Myvyrian Archaiology, nodyn yn Gymraeg ynddo. Yn 1894 argraffodd John Morris-Jones a John Rhŷs ei destunau’n llawn.",
  ])
 
 PAGES["basingwerk"] = dict(people=["gutun-owain", "geoffrey-of-monmouth"],
