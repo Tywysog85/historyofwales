@@ -169,20 +169,31 @@ def one(x, out, cfg):
 
 
 def save(msg):
-    """Commit and push what is done so far (only when run on GitHub with COMMIT=1)."""
+    """Commit and push what is done so far (only when run on GitHub with COMMIT=1). If someone else pushed a file
+    that clashes, keep this job's copies of its own files on top of the newest branch rather than give up."""
     if os.environ.get("COMMIT") != "1":
         return
+    import shutil, tempfile
+    git = lambda *a: subprocess.run(["git", *a], cwd=ROOT).returncode
     with LOCK:
-        subprocess.run(["git", "add", "-f", "_research"], cwd=ROOT)
-        if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode == 0:
-            return
-        subprocess.run(["git", "commit", "-q", "-m", msg], cwd=ROOT)
+        git("add", "-f", "_research")
+        if git("diff", "--cached", "--quiet") != 0:
+            git("commit", "-q", "-m", msg)
         br = os.environ.get("GITHUB_REF_NAME", "")
         for i in range(8):
-            if subprocess.run(["git", "pull", "-q", "--rebase", "--autostash", "origin", br], cwd=ROOT).returncode == 0 and \
-               subprocess.run(["git", "push", "-q"], cwd=ROOT).returncode == 0:
+            if git("pull", "-q", "--rebase", "--autostash", "origin", br) == 0 and git("push", "-q") == 0:
+                return
+            git("rebase", "--abort")
+            keep = tempfile.mkdtemp()
+            shutil.copytree(os.path.join(ROOT, "_research"), os.path.join(keep, "r"))
+            git("fetch", "-q", "origin", br)
+            git("reset", "-q", "--hard", "FETCH_HEAD")
+            shutil.copytree(os.path.join(keep, "r"), os.path.join(ROOT, "_research"), dirs_exist_ok=True)
+            git("add", "-f", "_research")
+            if git("diff", "--cached", "--quiet") == 0 or (git("commit", "-q", "-m", msg) == 0 and git("push", "-q") == 0):
                 return
             time.sleep(5 + i * 5)
+        print("Could not push the results; start the look-up again from the Actions tab.", flush=True)
 
 
 def main():
@@ -190,7 +201,13 @@ def main():
     shard, shards = int(os.environ.get("SHARD", "0")), int(os.environ.get("SHARDS", "1"))
     out = os.path.join(ROOT, cfg["out"])
     os.makedirs(out, exist_ok=True)
-    mine = [x for i, x in enumerate(cfg["items"]) if i % shards == shard]
+    items = {}
+    for x in cfg["items"]:  # one entry per file: two shards writing the same file would clash when they push
+        if x["key"] in items:
+            items[x["key"]]["urls"] = list(dict.fromkeys(items[x["key"]].get("urls", []) + x.get("urls", [])))
+        else:
+            items[x["key"]] = dict(x)
+    mine = [x for i, x in enumerate(items.values()) if i % shards == shard]
     step = 30
     for b in range(0, len(mine), step):
         with ThreadPoolExecutor(max_workers=cfg.get("threads", 6)) as ex:

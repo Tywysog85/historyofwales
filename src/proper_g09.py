@@ -448,10 +448,16 @@ CITES["g09-trett-newport"] = dict(
     by=("Bob Trett, 2010", "Bob Trett, 2010"),
     note=("The first settlement that led to modern Newport seems to have been on top of Stow Hill, “where by tradition St "
           "Gwynllyw (St Woolos) established a church in the fifth or sixth century”; Harold Godwinson is said to have "
-          "ransacked the church of St Woolos in 1063.",
+          "ransacked the church of St Woolos in 1063. A charter of 1132 names the Novo Burgo, the new borough; Newport Castle "
+          "became the centre of the lordship made from the cantref of Gwynllŵg; Hugh, second earl of Stafford, gave Newport "
+          "its first charter in 1385; and in November 1469 the earl of Warwick authorised payments for the ‘making of the "
+          "ship at Newport’.",
           "Mae’n ymddangos mai ar ben Stow Hill yr oedd yr anheddiad cyntaf a arweiniodd at Gasnewydd heddiw, lle, yn ôl "
           "traddodiad, y sefydlodd Sant Gwynllyw eglwys yn y bumed neu’r chweched ganrif; dywedir i Harold Godwinson "
-          "ysbeilio eglwys Gwynllyw yn 1063."),
+          "ysbeilio eglwys Gwynllyw yn 1063. Mae siarter o 1132 yn enwi’r Novo Burgo, y fwrdeistref newydd; daeth Castell "
+          "Casnewydd yn ganolfan i’r arglwyddiaeth a grëwyd o gantref Gwynllŵg; rhoddodd Hugh, ail iarll Stafford, ei "
+          "siarter gyntaf i Gasnewydd yn 1385; ac ym mis Tachwedd 1469 awdurdododd iarll Warwick daliadau am ‘wneud y llong "
+          "yng Nghasnewydd’."),
     url="https://www.newportpast.com/early/summary/index.htm", lang="en")
 
 # ---------- second pass: the Rhondda and the Cynon ----------
@@ -604,19 +610,33 @@ CITES["g09-morgan-handbook"] = dict(
     by=("Rev. Thomas Morgan, Merthyr Tydfil, 1887", "Y Parch. Thomas Morgan, Merthyr Tudful, 1887"),
     note=("On Caerphili: opinions vary on the origin of ‘phily’, but Morgan inclines to Ffili, son of Cenydd. Cenydd founded a "
           "seminary here, and when he moved to Gower he left it in the care of his son Ffili, “who built a caer, fortress or "
-          "defensive wall round it; hence it was called Caer Ffili”.",
+          "defensive wall round it; hence it was called Caer Ffili”. On Hirwaun: the name signifies the long meadow, and its "
+          "correct name is Hirwaun Gwrgan, Gwrgan’s meadow, which once stretched nearly ten miles, from near Rhydgroes to "
+          "Mountain Ash; Gwrgan ab Ithel gave a portion of it, scot free, for raising corn and keeping sheep and cattle. On "
+          "Merthyr Tydfil: the town takes its name from the martyr Tydfil, daughter of Brychan Brycheiniog, slain here by "
+          "heathens on 23 August 420 by Morgan’s account, and some hold that the parish church stands on the place and so is "
+          "dedicated to her; merthyr means martyr.",
           "Ar Gaerffili: mae barn yn amrywio am darddiad ‘phily’, ond mae Morgan yn tueddu at Ffili, mab Cenydd. Sefydlodd "
           "Cenydd athrofa yma, a phan symudodd i Benrhyn Gŵyr gadawodd hi yng ngofal ei fab Ffili, a gododd gaer neu fur "
-          "amddiffynnol o’i chwmpas; dyna pam y’i galwyd yn Gaer Ffili."),
+          "amddiffynnol o’i chwmpas; dyna pam y’i galwyd yn Gaer Ffili. Ar Hirwaun: ystyr yr enw yw’r waun hir, a’i enw cywir "
+          "yw Hirwaun Gwrgan, gwaun Gwrgan, a ymestynnai unwaith bron i ddeng milltir, o ymyl Rhydgroes hyd Aberpennar; rhoddodd "
+          "Gwrgan ab Ithel ran ohoni, yn rhydd o dâl, i godi ŷd ac i gadw defaid a gwartheg. Ar Ferthyr Tudful: mae’r dref yn "
+          "cymryd ei henw o’r ferthyres Tudful, merch Brychan Brycheiniog, a laddwyd yma gan baganiaid ar 23 Awst 420 yn ôl "
+          "Morgan, a chred rhai fod eglwys y plwyf ar y fan ac felly wedi’i chysegru iddi; merthyr yw’r gair Cymraeg am martyr."),
     url="https://archive.org/stream/handbookoriginp00morggoog/handbookoriginp00morggoog_djvu.txt", lang="en")
 
 CITES["g09-morgan-placenames"] = dict(
     short=("Morgan, Place-names (1912)", "Morgan, Enwau lleoedd (1912)"), t="The Place-names of Wales",
     by=("Thomas Morgan, 2nd edition, Newport, 1912", "Thomas Morgan, ail argraffiad, Casnewydd, 1912"),
     note=("Places in Wales were often named after people: “Brecon was called after Brychan … Merthyr Tydfil after Tydfil, "
-          "Brychan’s daughter”.",
+          "Brychan’s daughter”. Bargod: the full name is Pont-aber-Bargod, “the bridge near where the river Bargod flows into the "
+          "river Rhymney”, and the river-name originally means a boundary or march. Brynmawr was anciently called Waun Helygen, "
+          "the willow-tree common, but when it became an important seat of the iron and coal trades the old name gave way to "
+          "Brynmawr, the big hill.",
           "Enwyd lleoedd yng Nghymru yn aml ar ôl pobl: Brycheiniog ar ôl Brychan, a Merthyr Tudful ar ôl Tudful, merch "
-          "Brychan."),
+          "Brychan. Bargod: yr enw llawn yw Pont-aber-Bargod, y bont ger y fan lle mae afon Bargod yn llifo i afon Rhymni, "
+          "ac ystyr wreiddiol enw’r afon yw ffin neu gyffin. Gelwid Bryn-mawr gynt yn Waun Helygen, comin yr helyg, ond pan "
+          "ddaeth yn ganolfan bwysig i’r fasnach haearn a glo rhoddodd yr hen enw le i Fryn-mawr, y bryn mawr."),
     url="https://archive.org/stream/cu31924028086621/cu31924028086621_djvu.txt", lang="en")
 
 CITES["g09-cadw-cyfarthfa"] = dict(
@@ -709,3 +729,738 @@ CITES["g09-argus-bigcheese"] = dict(
           "Gaerffili, i lawr o fwy na 80,000 yn 2012. Yn Ras y Caws Fawr cariodd timau gaws pren o gwmpas cwrs 600 metr."),
     url="https://www.southwalesargus.co.uk/news/campaign_news/10582455.Caerphilly_s_Big_Cheese_draws_thousands_to_town/",
     lang="en")
+
+CITES["g09-coflein-bargoed"] = dict(
+    short=("Coflein", "Coflein"), t="Bargoed Colliery, Bargoed (NPRN 417676)",
+    by=("B. A. Malaws, Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW), 2012",
+        "B. A. Malaws, Comisiwn Brenhinol Henebion Cymru (CBHC), 2012"),
+    note=("The Powell Duffryn Steam Coal Company began sinking in 1897; the Ras Las nine-foot seam was found at 625 yards in "
+          "1901, and the north and south shafts were completed in November 1903. By 1910 the pit employed 1,943 miners and "
+          "was the largest coalmine in the Rhymney Valley. It closed on 4 June 1977; the site has been cleared and landscaped "
+          "and the tip made into a nature park.",
+          "Dechreuodd y Powell Duffryn Steam Coal Company suddo yn 1897; cafwyd wythïen naw troedfedd y Ras Las ar 625 llath "
+          "yn 1901, a chwblhawyd y siafftiau gogleddol a deheuol ym mis Tachwedd 1903. Erbyn 1910 cyflogai’r pwll 1,943 o "
+          "lowyr, a hwn oedd pwll glo mwyaf Cwm Rhymni. Caeodd ar 4 Mehefin 1977; cliriwyd a thirluniwyd y safle a gwnaed y "
+          "domen yn barc natur."),
+    url="https://coflein.gov.uk/en/sites/417676", lang="en")
+
+CITES["g09-co-austin"] = dict(
+    short=("Caerphilly Observer", "Caerphilly Observer"), t="Tir y Berth: Blue plaque to remember Austin Pedal Cars factory",
+    by=("Caerphilly Observer", "Caerphilly Observer"),
+    note=("Between 1949 and 1971 the Austin Junior Car Factory at Tir y Berth, known as the Bargoed factory, made 32,098 "
+          "pedal cars. It was first set up to give work to disabled former miners who had developed respiratory illnesses; "
+          "car parts were made there until it closed in 1999.",
+          "Rhwng 1949 a 1971 gwnaeth Ffatri Ceir Bach Austin yn Nhir y Berth, a elwid yn ffatri Bargod, 32,098 o geir pedal. "
+          "Fe’i sefydlwyd i ddechrau i roi gwaith i gyn-lowyr anabl a oedd wedi datblygu salwch anadlol; gwnaed darnau ceir "
+          "yno nes iddi gau yn 1999."),
+    url="https://caerphilly.observer/news/1051577/tir-y-berth-blue-plaque-to-remember-austin-pedal-cars-factory/", lang="en")
+
+CITES["g09-cadw-hanbury"] = dict(
+    short=_CADW, t="Hanbury Road Baptist Chapel and Schoolrooms, listed building 21428", by=_CADWBY,
+    note=("An English Baptist chapel of 1906, designed by James & Morgan of Cardiff to hold 1,000 people at a cost of £3,000, "
+          "with an impressive, ornate and colourful interior and a very large organ. It is listed Grade II* as a remarkably "
+          "complete and well-detailed early twentieth-century south Wales chapel, retaining all its furnishings.",
+          "Capel Bedyddwyr Saesneg o 1906, a gynlluniwyd gan James & Morgan o Gaerdydd i ddal 1,000 o bobl ar gost o £3,000, "
+          "gyda thu mewn trawiadol, addurnedig a lliwgar ac organ fawr iawn. Mae’n rhestredig Gradd II* fel capel hynod "
+          "gyflawn o dde Cymru o ddechrau’r ugeinfed ganrif, sydd wedi cadw’i holl gelfi."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21428", lang="en")
+
+CITES["g09-dwb-phillips"] = _dwb(
+    "s2-PHIL-WAL-1902", "PHILLIPS, MORGAN WALTER (1902 - 1963), general secretary of the Labour Party", "Mary Auronwy James",
+    2001,
+    "Born in Aberdare on 18 June 1902 and brought up in Bargoed, Morgan Phillips left school at twelve to work at a colliery, "
+    "was secretary of the Labour Party in Bargoed in 1923–25 and chairman of the Bargoed Steam Coal Lodge in 1924–26. He "
+    "rose to be secretary of the Labour Party and its general secretary in 1960, and chaired the Socialist International "
+    "from 1948 to 1957.",
+    "Ganed Morgan Phillips yn Aberdâr ar 18 Mehefin 1902 a’i fagu ym Margod. Gadawodd yr ysgol yn ddeuddeg oed i weithio "
+    "mewn glofa, bu’n ysgrifennydd y Blaid Lafur ym Margod yn 1923–25 ac yn gadeirydd Cyfrinfa Bargoed Steam Coal yn "
+    "1924–26. Daeth yn ysgrifennydd y Blaid Lafur ac yn ysgrifennydd cyffredinol yn 1960, a bu’n gadeirydd y Sosialaidd "
+    "Ryngwladol o 1948 hyd 1957.")
+
+CITES["g09-coflein-chartistbridge"] = dict(
+    short=("Coflein", "Coflein"), t="Chartist Bridge, Sirhowy Enterprise Way, Blackwood (NPRN 408976)",
+    by=("T. Driver, Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW), 2009",
+        "T. Driver, Comisiwn Brenhinol Henebion Cymru (CBHC), 2009"),
+    note=("The Chartist Bridge is a 227 m bridge built by Arup for the Sirhowy Enterprise Way, named for the area’s link "
+          "with the Chartist rising; its single A-form tower carries the cable-stayed deck, and the road opened to traffic "
+          "on 23 December 2005.",
+          "Pont 227 m yw Pont y Siartwyr a godwyd gan Arup ar gyfer Ffordd Fenter Sirhywi, a’i henwi am gysylltiad yr ardal "
+          "â gwrthryfel y Siartwyr; mae un tŵr ar ffurf A yn dal y dec ar geblau, ac agorodd y ffordd i draffig ar 23 "
+          "Rhagfyr 2005."),
+    url="https://coflein.gov.uk/en/sites/408976", lang="en")
+
+# ---------- second pass: the Rhymney and the Sirhowy ----------
+CITES["g09-cadw-rhymneychurch"] = dict(
+    short=_CADW, t="Church of St David, Rhymney, listed building 13578", by=_CADWBY,
+    note=("Built 1839–43 by Philip Hardwick, architect, of London, for Andrew Buchan (1787–1870), a carpenter who came to "
+          "divert the river from the ironworks and was manager of the Rhymney Brewery, which served the Rhymney Iron Company, "
+          "from 1838 to 1858; he also managed the Company Shop, which ran the truck system although it was outlawed. A plan of "
+          "1838 shows the church among scattered terraces of the company’s housing between its tramways. A painted board "
+          "records 847 sittings, 575 of them “free and unappropriated for ever”.",
+          "Codwyd 1839–43 gan Philip Hardwick, pensaer o Lundain, i Andrew Buchan (1787–1870), saer a ddaeth i droi’r afon rhag "
+          "y gwaith haearn ac a fu’n rheolwr Bragdy Rhymni, a wasanaethai Gwmni Haearn Rhymni, o 1838 hyd 1858; rheolai Siop y "
+          "Cwmni hefyd, a weithredai’r system dryc er ei bod wedi’i gwahardd. Mae cynllun o 1838 yn dangos yr eglwys ymhlith "
+          "terasau gwasgaredig tai’r cwmni rhwng ei dramffyrdd. Mae bwrdd wedi’i baentio yn cofnodi 847 o seddau, 575 ohonynt "
+          "yn rhydd am byth."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13578", lang="en")
+
+CITES["g09-cadw-llancaiach"] = dict(
+    short=_CADW, t="Llancaiach-fawr, listed building 13562", by=_CADWBY,
+    note=("A semi-fortified gentry house built in the early sixteenth century for the Prichard (ap Richard) family and "
+          "mentioned in Leland’s Itinerary of 1537. In 1628 David Prichard, grandson of the first lord of the manor, added the "
+          "rear staircase wing and panelled the first-floor chambers. Colonel Edward Prichard (d. 1655) was at first a "
+          "Royalist — Charles I is reputed to have lunched at Llancaiach in 1645 — and later became Governor of Cardiff Castle "
+          "and played a large part in the battle of St Fagans. Listed Grade I as an outstanding manor house, especially for "
+          "its internal defensive arrangements.",
+          "Tŷ bonedd lled-gaerog a godwyd ar ddechrau’r unfed ganrif ar bymtheg i deulu Prichard (ap Richard), ac y sonnir "
+          "amdano yn Itinerary Leland yn 1537. Yn 1628 ychwanegodd David Prichard, ŵyr arglwydd cyntaf y faenor, yr adain "
+          "grisiau yn y cefn a phanelu siambrau’r llawr cyntaf. Roedd y Cyrnol Edward Prichard (m. 1655) yn Frenhinwr ar y "
+          "dechrau — dywedir i Siarl I gael cinio yn Llancaiach yn 1645 — a daeth yn ddiweddarach yn Llywodraethwr Castell "
+          "Caerdydd a chwarae rhan fawr ym mrwydr Sain Ffagan. Rhestredig Gradd I fel plasty rhagorol, yn enwedig am ei "
+          "amddiffynfeydd mewnol."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13562", lang="en")
+
+CITES["g09-wessex-llancaiach"] = dict(
+    short=("Wessex Archaeology", "Wessex Archaeology"),
+    t="Llancaiach Fawr Manor, Treharris, Caerphilly: Archaeological Evaluation and Assessment of Results",
+    by=("Wessex Archaeology, report 74156, February 2011", "Wessex Archaeology, adroddiad 74156, Chwefror 2011"),
+    note=("The house is mainly early sixteenth-century and is mentioned in Leland’s Itinerary of 1537. “With its 1.2m thick "
+          "walls, small ground floor windows, reinforced doors, multiple internal staircases and provision to divide it into "
+          "two, the house was patently designed with the option for defence.”",
+          "Mae’r tŷ o ddechrau’r unfed ganrif ar bymtheg gan mwyaf, a sonnir amdano yn Itinerary Leland yn 1537. Gyda’i "
+          "furiau 1.2m o drwch, ffenestri bach ar y llawr isaf, drysau wedi’u cryfhau, sawl grisiau mewnol a modd i’w rannu’n "
+          "ddau, roedd yn amlwg wedi’i gynllunio i’w amddiffyn."),
+    url="https://www.wessexarch.co.uk/sites/default/files/74156_Llancaiach%20Fawr%2C%20S%20Wales.pdf", lang="en")
+
+CITES["g09-cadw-handball"] = dict(
+    short=_CADW, t="Handball Court, Nelson, listed building 13574", by=_CADWBY,
+    note=("Believed built about 1860. The game was brought by Irish workers building the railways through Nelson; it was "
+          "first played against a wall of the Nelson Inn, until the Royal Oak built a purpose-made three-sided court. It was "
+          "most famous from 1880 to the Second World War, with an annual tournament from May to August, and is listed as one "
+          "of only two surviving free-standing handball courts in the country.",
+          "Credir iddo gael ei godi tua 1860. Daeth y gêm gyda gweithwyr o Iwerddon a oedd yn codi’r rheilffyrdd drwy Nelson; "
+          "fe’i chwaraewyd gyntaf yn erbyn wal y Nelson Inn, nes i’r Royal Oak godi cwrt tair ochr pwrpasol. Roedd ar ei "
+          "enwocaf o 1880 hyd yr Ail Ryfel Byd, gyda thwrnamaint blynyddol o Fai hyd Awst, ac fe’i rhestrwyd fel un o ddim ond "
+          "dau gwrt pêl-law annibynnol sydd wedi goroesi yn y wlad."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13574", lang="en")
+
+CITES["g09-cadw-tredegarclock"] = dict(
+    short=_CADW, t="The Town Clock, Tredegar, listed building 1861", by=_CADWBY,
+    note=("A cast-iron clock erected in 1858, cast by Charles Jordan of Newport, at the instance of a committee set up by "
+          "Mrs Davies of Bedwellty House, wife of the Tredegar Ironworks manager. Lit by gas, it was to be seen by the "
+          "ironworkers day and night. The foundations were dug in autumn 1858 and the clock finished in June 1859. The Circle "
+          "began as a square in the early nineteenth century.",
+          "Cloc haearn bwrw a godwyd yn 1858, a gastiwyd gan Charles Jordan o Gasnewydd, ar gais pwyllgor a sefydlwyd gan Mrs "
+          "Davies o Dŷ Bedwellte, gwraig rheolwr Gwaith Haearn Tredegar. Wedi’i oleuo â nwy, roedd i’w weld gan y gweithwyr "
+          "haearn ddydd a nos. Cloddiwyd y sylfeini yn hydref 1858 a gorffennwyd y cloc ym mis Mehefin 1859. Dechreuodd y "
+          "Cylch fel sgwâr ar ddechrau’r bedwaredd ganrif ar bymtheg."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1861", lang="en")
+
+CITES["g09-cadw-bedwellty"] = dict(
+    short=_CADW, t="Bedwellty House, Tredegar, listed building 1862", by=_CADWBY,
+    note=("Plas Bedwellty, a small house of the Morgans of Tredegar Park, was bought in 1800 by Samuel Homfray of Penydarren, "
+          "who rebuilt it in 1825; it reached its present form by 1842. It later housed the managers of the Tredegar Iron and "
+          "Coal Company, and in 1901 the Morgans gave the house and grounds to the people of Tredegar.",
+          "Prynwyd Plas Bedwellte, tŷ bach a berthynai i Forganiaid Parc Tredegar, yn 1800 gan Samuel Homfray o Benydarren, "
+          "a’i hailgododd yn 1825; cyrhaeddodd ei ffurf bresennol erbyn 1842. Yn ddiweddarach bu’n gartref i reolwyr Cwmni "
+          "Haearn a Glo Tredegar, ac yn 1901 rhoddodd y Morganiaid y tŷ a’r tiroedd i bobl Tredegar."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1862", lang="en")
+
+CITES["g09-bg-homfray"] = dict(
+    short=("Blaenau Gwent Council", "Cyngor Blaenau Gwent"), t="The Homfray Trail (Tredegar heritage trail 1)",
+    by=("Blaenau Gwent County Borough Council", "Cyngor Bwrdeistref Sirol Blaenau Gwent"),
+    note=("Tredegar Ironworks was established in 1801 on land leased from Sir Charles Morgan of Tredegar Park and named in "
+          "his honour; the first blast furnace was completed in 1801, and by 1841 the works employed over 2,700 people. At "
+          "the Yard Level John Jones, ‘Colier Mawr’, cut the largest block of coal ever mined, for the Great Exhibition of "
+          "1851; it weighed twenty tons and can still be seen in the grounds of Bedwellty House.",
+          "Sefydlwyd Gwaith Haearn Tredegar yn 1801 ar dir ar brydles gan Syr Charles Morgan o Barc Tredegar ac fe’i henwyd er "
+          "anrhydedd iddo; cwblhawyd y ffwrnais chwyth gyntaf yn 1801, ac erbyn 1841 cyflogai’r gwaith dros 2,700 o bobl. Yn "
+          "Lefel yr Iard torrodd John Jones, y ‘Colier Mawr’, y talp mwyaf o lo a gloddiwyd erioed, ar gyfer Arddangosfa Fawr "
+          "1851; pwysai ugain tunnell, ac mae i’w weld o hyd yng ngerddi Tŷ Bedwellte."),
+    url="https://blaenau-gwent.gov.uk/media/n4wjgbmd/homfrey.pdf", lang="en")
+
+# ---------- second pass: Blaenau Gwent and Torfaen ----------
+CITES["g09-coflein-festival"] = dict(
+    short=("Coflein", "Coflein"), t="Festival Park; Ebbw Vale Garden Festival (NPRN 415393)",
+    by=("L. Osborne, Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW), 2011",
+        "L. Osborne, Comisiwn Brenhinol Henebion Cymru (CBHC), 2011"),
+    note=("Festival Park is built on the site of the Garden Festival of Wales, held at Ebbw Vale in 1992 as part of a "
+          "Government answer to the decline of heavy industry. It was the last of the garden festivals, and drew more than "
+          "two million visitors in its few months.",
+          "Codwyd Parc yr Ŵyl ar safle Gŵyl Gerddi Cymru, a gynhaliwyd yng Nglynebwy yn 1992 yn rhan o ymateb y Llywodraeth i "
+          "ddirywiad y diwydiannau trwm. Hi oedd yr olaf o’r gwyliau gerddi, a denodd dros ddwy filiwn o ymwelwyr yn ei "
+          "hychydig fisoedd."),
+    url="https://coflein.gov.uk/en/sites/415393", lang="en")
+
+CITES["g09-bbc-gardenfest"] = dict(
+    short=("BBC Radio Wales", "BBC Radio Cymru Wales"), t="I Was There: The Ebbw Vale Garden Festival",
+    by=("BBC Radio Wales, 2022", "BBC Radio Wales, 2022"),
+    note=("In 1986 Blaenau Gwent won the National Garden Festival against nineteen other Welsh authorities, for the site of "
+          "Ebbw Vale’s derelict steelworks; six years of work turned slag heaps into flowers, trees and shrubs. The fourth and "
+          "last British garden festival, it ran for seven months in 1992 and drew more than two million people.",
+          "Yn 1986 enillodd Blaenau Gwent yr Ŵyl Gerddi Genedlaethol yn erbyn pedwar awdurdod ar bymtheg arall yng Nghymru, ar "
+          "gyfer safle gwaith dur diffaith Glynebwy; trodd chwe blynedd o waith y tomennydd slag yn flodau, coed a llwyni. Y "
+          "bedwaredd a’r olaf o wyliau gerddi Prydain, rhedodd am saith mis yn 1992 a denu dros ddwy filiwn o bobl."),
+    url="https://www.bbc.co.uk/programmes/m0014lj4", lang="en")
+
+CITES["g09-mw-brynmawr"] = dict(
+    short=_MW, t="The Brynmawr Experiment, 1929-40", by=_MWBY,
+    note=("The Brynmawr Experiment was an attempt by the Quakers to relieve mass unemployment in Brynmawr. Its furniture "
+          "workshop began in 1929 with twelve untrained local men; its first order was for 400 chairs for a Quaker school in "
+          "York, and its success was owed mainly to the designer Paul Matt. In 1938 it had a permanent showroom in Cavendish "
+          "Square, London, and David Morgan’s store in Cardiff gave it exhibition space free; the war cut off its timber, and "
+          "it ceased trading in 1940.",
+          "Ymgais gan y Crynwyr i liniaru diweithdra mawr ym Mryn-mawr oedd Arbrawf Bryn-mawr. Dechreuodd ei weithdy dodrefn "
+          "yn 1929 gyda deuddeg o ddynion lleol heb hyfforddiant; ei archeb gyntaf oedd 400 o gadeiriau i ysgol y Crynwyr yn "
+          "Efrog, ac i’r cynllunydd Paul Matt yn bennaf yr oedd y diolch am ei lwyddiant. Yn 1938 roedd ganddo ystafell "
+          "arddangos barhaol yn Cavendish Square, Llundain, a rhoddodd siop David Morgan yng Nghaerdydd le arddangos iddo’n "
+          "rhad ac am ddim; rhwystrodd y rhyfel fewnforio’i bren, a daeth y masnachu i ben yn 1940."),
+    url="https://museum.wales/blog/1362/The-Brynmawr-Experiment-1929-40/", lang="en")
+
+CITES["g09-bhs-experiment"] = dict(
+    short=("Brynmawr Museum", "Amgueddfa Bryn-mawr"), t="The Brynmawr Experiment",
+    by=("Brynmawr & District Museum (Brynmawr Historical Society)", "Amgueddfa Bryn-mawr a’r Cylch (Cymdeithas Hanes Bryn-mawr)"),
+    note=("In 1928 Peter Scott, Secretary of the Home Service Committee of the Society of Friends, came to Brynmawr, then in "
+          "south Brecknockshire, with a group of young Quakers. From 1929 crafts and industries were set up for the people — "
+          "weaving, stocking-knitting, quilting and farming among them — and the furniture workshop made thousands of "
+          "distinctive pieces between 1930 and 1940. Volunteers also cleared tips and built a nursery school, playgrounds "
+          "and a swimming pool.",
+          "Yn 1928 daeth Peter Scott, Ysgrifennydd Pwyllgor Gwasanaeth Cartref Cymdeithas y Cyfeillion, i Fryn-mawr, a oedd "
+          "bryd hynny yn ne Sir Frycheiniog, gyda chriw o Grynwyr ifanc. O 1929 ymlaen sefydlwyd crefftau a diwydiannau i’r "
+          "bobl — gwehyddu, gwau hosanau, cwiltio a ffermio yn eu plith — a gwnaeth y gweithdy dodrefn filoedd o ddarnau "
+          "nodedig rhwng 1930 a 1940. Bu gwirfoddolwyr hefyd yn clirio tomennydd ac yn codi ysgol feithrin, meysydd chwarae "
+          "a phwll nofio."),
+    url="https://www.brynmawrhistoricalsociety.org.uk/the-brynmawr-experiment", lang="en")
+
+CITES["g09-coflein-brynpool"] = dict(
+    short=("Coflein", "Coflein"), t="Open-Air Swimming Baths, Brynmawr (NPRN 411741)",
+    by=("Daryl Leeworthy, Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW), 2010",
+        "Daryl Leeworthy, Comisiwn Brenhinol Henebion Cymru (CBHC), 2010"),
+    note=("Opened in July 1932, the Brynmawr Swimming Pool was the first international voluntary project in Britain. In the "
+          "summer of 1931 the Quakers drew more than a hundred volunteers, 41 from abroad, to build an open-air pool and a "
+          "park on an old rubbish tip; from it grew the International Voluntary Service for Peace.",
+          "Wedi’i agor ym mis Gorffennaf 1932, Pwll Nofio Bryn-mawr oedd y prosiect gwirfoddol rhyngwladol cyntaf ym Mhrydain. "
+          "Yn haf 1931 denodd y Crynwyr dros gant o wirfoddolwyr, 41 ohonynt o dramor, i godi pwll awyr agored a pharc ar hen "
+          "domen sbwriel; ohono y tyfodd y Gwasanaeth Gwirfoddol Rhyngwladol dros Heddwch."),
+    url="https://coflein.gov.uk/en/sites/411741", lang="en")
+
+CITES["g09-bg-markethall"] = dict(
+    short=("Blaenau Gwent Council", "Cyngor Blaenau Gwent"), t="Market Hall Cinema",
+    by=("Blaenau Gwent County Borough Council", "Cyngor Bwrdeistref Sirol Blaenau Gwent"),
+    note=("The Market Hall Cinema in Brynmawr is “the oldest cinema in Wales – welcoming visitors since 1894”.",
+          "Sinema Neuadd y Farchnad ym Mryn-mawr yw’r sinema hynaf yng Nghymru, sy’n croesawu ymwelwyr ers 1894."),
+    url="https://www.blaenau-gwent.gov.uk/visitors/theatres-cinemas/market-hall-cinema", lang="en")
+
+CITES["g09-cadw-stpeter"] = dict(
+    short=_CADW, t="St Peter’s Church, Blaenavon, listed building 15273", by=_CADWBY,
+    note=("Built in 1804 by Thomas Hill and Samuel Hopkins, ironmasters and partners at the Blaenavon Works; Thomas Hill’s "
+          "remains are in a vault beside the church. Its gallery stands on cast-iron pillars and its original font is of cast "
+          "iron made to look like stone. Listed Grade II* for its links with the early ironworks community.",
+          "Codwyd yn 1804 gan Thomas Hill a Samuel Hopkins, meistri haearn a phartneriaid yng Ngwaith Blaenafon; mae "
+          "gweddillion Thomas Hill mewn claddgell wrth ochr yr eglwys. Saif ei horiel ar bileri haearn bwrw, ac mae ei "
+          "bedyddfaen gwreiddiol o haearn bwrw wedi’i wneud i edrych fel carreg. Rhestredig Gradd II* am ei chysylltiad â "
+          "chymuned gynnar y gwaith haearn."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15273", lang="en")
+
+CITES["g09-ggat-blaenavon"] = dict(
+    short=_GGAT, t="Blaenavon historic landscape (HLCA 010)", by=_GGATBY,
+    note=("Large-scale working of Blaenavon’s minerals began with the Blaenavon Ironworks in 1789, built as an early "
+          "coke-fired works with its furnaces set into the hillside. The first core of the town, of the 1790s, keeps St "
+          "Peter’s Church (1804), with its cast-iron tomb covers, window frames and font.",
+          "Dechreuodd cloddio mwynau Blaenafon ar raddfa fawr gyda Gwaith Haearn Blaenafon yn 1789, a godwyd yn waith golosg "
+          "cynnar a’i ffwrneisiau wedi’u gosod yn y llethr. Mae craidd cyntaf y dref, o’r 1790au, yn cadw Eglwys San Pedr "
+          "(1804), gyda’i gorchuddion beddau, fframiau ffenestri a bedyddfaen o haearn bwrw."),
+    url="https://heneb.org.uk/archive/ggat/cadw/historic_landscape/blaenavon/english/Blaenavon_Main.htm", lang="en")
+
+CITES["g09-coflein-pontypool"] = dict(
+    short=("Coflein", "Coflein"), t="Pontypool; Pont-y-Pwl (NPRN 268015)",
+    by=("Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW), 2010",
+        "Comisiwn Brenhinol Henebion Cymru (CBHC), 2010"),
+    note=("Pontypool has been an area of iron mining since Roman times. Richard Hanbury acquired a small ironworks for "
+          "osmund iron in 1578; in 1700 the world’s first water-powered rolling mill was built, and by the mid eighteenth "
+          "century, with tin plating, the works was one of the most important in Europe. The Allgood family introduced "
+          "japanning, and Pontypool japan ware was made as a cottage industry from 1730 to 1820. The Hanburys held the works "
+          "until 1860. The public library was built by the Andrew Carnegie Trust in 1908; the town has about 36,000 people.",
+          "Bu Pont-y-pŵl yn ardal cloddio haearn ers oes y Rhufeiniaid. Cafodd Richard Hanbury waith haearn bychan i wneud "
+          "haearn osmwnd yn 1578; yn 1700 codwyd melin rolio gyntaf y byd a yrrid gan ddŵr, ac erbyn canol y ddeunawfed "
+          "ganrif, gyda phlatio tun, roedd y gwaith yn un o’r pwysicaf yn Ewrop. Cyflwynodd teulu Allgood japanio, a gwnaed "
+          "nwyddau japan Pont-y-pŵl fel diwydiant bwthyn o 1730 hyd 1820. Daliodd yr Hanburys y gwaith hyd 1860. Codwyd y "
+          "llyfrgell gyhoeddus gan Ymddiriedolaeth Andrew Carnegie yn 1908; mae tua 36,000 o bobl yn y dref."),
+    url="https://coflein.gov.uk/en/sites/268015", lang="en")
+
+CITES["g09-mw-hanbury"] = dict(
+    short=_MW, t="Portrait of Major John Hanbury (print on tinplate)", by=_MWBY,
+    note=("A lithograph on tinplate of Major John Hanbury (1664–1734), about 1720, “commonly known as the father of the "
+          "British tinplate industry” and reputed to have discovered the art of rolling iron bar at Pontypool.",
+          "Lithograff ar dunplat o’r Uwchgapten John Hanbury (1664–1734), tua 1720, a elwir yn gyffredin yn dad diwydiant "
+          "tunplat Prydain, ac y dywedir iddo ddarganfod y gelfyddyd o rolio barrau haearn ym Mhont-y-pŵl."),
+    url="https://museum.wales/collections/online/object/444fe2c5-f862-3a03-a01c-6bf125bbecb9/", lang="en")
+
+CITES["g09-monwales-llantarnam"] = dict(
+    short=("Monastic Wales", "Cymru Fynachaidd"), t="Site details: Llantarnam",
+    by=("Monastic Wales project", "Prosiect Cymru Fynachaidd"),
+    note=("Llantarnam, first known as Caerleon, a Cistercian daughter of Strata Florida, was founded on 22 July 1179 by "
+          "Hywel ab Iorwerth, lord of Caerleon. Its community supported Owain Glyndŵr’s rising, and in 1405 its abbot John ap "
+          "Hywel was killed in an attack on Usk Castle. It was closed on 27 August 1536 in the first wave of suppressions. An "
+          "early nineteenth-century house now stands on the site, with a barn thought to be of the early thirteenth century; "
+          "the Sisters of St Joseph of Annecy live there.",
+          "Sefydlwyd Llantarnam, a elwid Caerllion i ddechrau, yn ferch Sistersaidd i Ystrad Fflur, ar 22 Gorffennaf 1179 gan "
+          "Hywel ab Iorwerth, arglwydd Caerllion. Cefnogodd ei chymuned wrthryfel Owain Glyndŵr, ac yn 1405 lladdwyd ei habad "
+          "John ap Hywel mewn ymosodiad ar Gastell Brynbuga. Fe’i caewyd ar 27 Awst 1536 yn y don gyntaf o ddiddymiadau. Mae "
+          "tŷ o ddechrau’r bedwaredd ganrif ar bymtheg ar y safle bellach, gydag ysgubor y credir ei bod o ddechrau’r drydedd "
+          "ganrif ar ddeg; Chwiorydd Sant Joseff o Annecy sy’n byw yno."),
+    url="https://monasticwales.org/site/29", lang="en")
+
+# ---------- second pass: Monmouth, Abergavenny and Chepstow ----------
+CITES["g09-ggat-wye011"] = dict(
+    short=_GGAT, t="Lower Wye Valley historic landscape: Monmouth (HLCA 011)", by=_GGATBY,
+    note=("Monmouth stands on a low hill where the Wye and the Monnow meet. It is largely accepted that the Roman fort of "
+          "Blestium, in the Antonine Itinerary, was at Monmouth. William fitz Osbern founded the castle before 1071, and the "
+          "burgesses fortified the river crossings, the Monnow Bridge among them, and built the town walls. Under the Act of "
+          "Union of 1536 Monmouth became the shire town of the new county of Monmouth. Among the famous names linked with the "
+          "town are Henry V, born at the castle in 1387, Admiral Horatio Nelson, and Charles Rolls, co-founder of Rolls-Royce, "
+          "who grew up at the Hendre nearby.",
+          "Saif Trefynwy ar fryn isel lle mae Gwy a Mynwy’n cwrdd. Derbynnir yn gyffredinol mai yn Nhrefynwy yr oedd y gaer "
+          "Rufeinig Blestium, a enwir yn Itinerari Antoninus. Sefydlodd William fitz Osbern y castell cyn 1071, a chaerogodd y "
+          "bwrdeisiaid groesfannau’r afonydd, Pont Mynwy yn eu plith, a chodi muriau’r dref. Dan Ddeddf Uno 1536 daeth "
+          "Trefynwy’n dref sirol sir newydd Fynwy. Ymhlith yr enwau enwog sy’n gysylltiedig â’r dref mae Harri V, a aned yn y "
+          "castell yn 1387, y Llyngesydd Horatio Nelson, a Charles Rolls, cyd-sylfaenydd Rolls-Royce, a fagwyd yn yr Hendre "
+          "gerllaw."),
+    url="https://heneb.org.uk/archive/ggat/cadw/historic_landscape/wye_valley/english/wyevalley_011.htm", lang="en")
+
+CITES["g09-cadw-monmouthcastle"] = dict(
+    short=_CADW, t="Monmouth Castle", by=_CADWBY,
+    note=("Monmouth Castle was founded in the eleventh century by the Norman lord William fitz Osbern; fragments of its "
+          "twelfth-century Great Tower and thirteenth-century hall remain. “The most notable event in the tower’s history "
+          "occurred on 16 September 1386, when King Henry V of Battle of Agincourt fame was born here.”",
+          "Sefydlwyd Castell Trefynwy yn yr unfed ganrif ar ddeg gan yr arglwydd Normanaidd William fitz Osbern; erys darnau o’r "
+          "Tŵr Mawr o’r ddeuddegfed ganrif a’r neuadd o’r drydedd ganrif ar ddeg. Y digwyddiad pwysicaf yn hanes y tŵr oedd "
+          "geni’r Brenin Harri V, arwr Agincourt, yma ar 16 Medi 1386."),
+    url="https://cadw.gov.wales/visit/places-to-visit/monmouth-castle", lang="en")
+
+CITES["g09-cadw-monnow"] = dict(
+    short=_CADW, t="Monnow Bridge and Gateway, listed building 2218", by=_CADWBY,
+    note=("A medieval bridge and gateway built in the late thirteenth century (traditionally 1272) to replace a Norman "
+          "timber bridge of the 1170s, part of the strengthening of the town’s defences and walls about 1297–1315. Listed as "
+          "“an outstanding medieval fortified bridge, now unique in Britain”.",
+          "Pont a phorth canoloesol a godwyd ar ddiwedd y drydedd ganrif ar ddeg (1272 yn ôl traddodiad) yn lle pont bren "
+          "Normanaidd o’r 1170au, yn rhan o gryfhau amddiffynfeydd a muriau’r dref tua 1297–1315. Fe’i rhestrwyd fel pont "
+          "gaerog ganoloesol ragorol, sy’n unigryw ym Mhrydain bellach."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2218", lang="en")
+
+CITES["g09-cadw-shirehall-mon"] = dict(
+    short=_CADW, t="The Shire Hall, Monmouth, listed building 2228", by=_CADWBY,
+    note=("Built in 1724 on the site of its predecessor of 1571; the statue of Henry V by Charles Peart, in a niche at the "
+          "centre of the front, was added in 1792. The listing takes in the cobbled square in front, with the statue of C. S. "
+          "Rolls.",
+          "Codwyd yn 1724 ar safle’r adeilad blaenorol o 1571; ychwanegwyd cerflun Harri V gan Charles Peart, mewn cilfach yng "
+          "nghanol y ffrynt, yn 1792. Mae’r rhestru’n cynnwys y sgwâr coblog o’i flaen, gyda cherflun C. S. Rolls."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2228", lang="en")
+
+CITES["g09-coflein-abgfort"] = dict(
+    short=("Coflein", "Coflein"), t="Abergavenny Roman fort (NPRN 306295)",
+    by=("J. Wiles, Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW), 2004",
+        "J. Wiles, Comisiwn Brenhinol Henebion Cymru (CBHC), 2004"),
+    note=("A Roman fort of about 120 by 110 m stood on a bluff above the meeting of the Usk and the Gavenny. Its first phase "
+          "was in existence by AD 60, rebuilt between AD 65 and 70, with a third military phase after AD 250; then a civilian "
+          "settlement took its place, lived in until at least the end of the fourth century.",
+          "Safai caer Rufeinig tua 120 wrth 110 m ar dwyn uwchben man cyfarfod Wysg a Gafenni. Roedd ei chyfnod cyntaf yn bod "
+          "erbyn 60 OC, a’i hailgodi rhwng 65 a 70 OC, gyda thrydydd cyfnod milwrol wedi 250 OC; yna daeth anheddiad sifil yn "
+          "ei lle, a fu’n byw hyd ddiwedd y bedwaredd ganrif o leiaf."),
+    url="https://coflein.gov.uk/en/sites/306295", lang="en")
+
+CITES["g09-cadw-stmary-abg"] = dict(
+    short=_CADW, t="Church of St Mary, Abergavenny, listed building 2373", by=_CADWBY,
+    note=("The church of the Benedictine priory founded before 1100 by Hamelin de Ballon, lord of Abergavenny and first "
+          "builder of its castle. At the Dissolution in 1536 St Mary’s became the town church, and St John’s became the King "
+          "Henry VIII Grammar School. Listed for its outstanding interest as a medieval and Victorian church “with a nationally "
+          "important collection of monuments”.",
+          "Eglwys y priordy Benedictaidd a sefydlwyd cyn 1100 gan Hamelin de Ballon, arglwydd y Fenni a chodwr cyntaf ei "
+          "chastell. Yn y Diddymiad yn 1536 daeth y Santes Fair yn eglwys y dref, a throwyd eglwys Sant Ioan yn Ysgol Ramadeg y "
+          "Brenin Harri VIII. Rhestredig am ei diddordeb rhagorol fel eglwys ganoloesol a Fictoraidd gyda chasgliad o gofebion "
+          "o bwys cenedlaethol."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2373", lang="en")
+
+CITES["g09-nct-abg"] = dict(
+    short=("National Churches Trust", "National Churches Trust"), t="Abergavenny St Mary",
+    by=("National Churches Trust", "National Churches Trust"),
+    note=("The church holds a remarkable number of monuments: the oldest is to Eva de Braose, who died in the mid 1200s; the "
+          "Herbert Chapel is filled with effigies of the 1400s to the 1600s; the wooden effigy of Sir John de Hastings is of "
+          "about 1325. Even more remarkable is the larger-than-life wooden figure of Jesse, of the 1400s, once the root of an "
+          "enormous Tree of Jesse — “a unique work of art, unlike anything else in Britain”.",
+          "Mae yn yr eglwys nifer rhyfeddol o gofebion: yr hynaf yw un Eva de Braose, a fu farw yng nghanol y 1200au; mae "
+          "Capel Herbert yn llawn delwau o’r 1400au i’r 1600au; mae delw bren Syr John de Hastings o tua 1325. Mwy rhyfeddol "
+          "fyth yw ffigur pren Jesse, mwy na maint bywyd, o’r 1400au, gwreiddyn Coeden Jesse enfawr unwaith — gwaith celf "
+          "unigryw, heb ddim tebyg iddo ym Mhrydain."),
+    url="https://www.nationalchurchestrust.org/church/st-mary-abergavenny", lang="en")
+
+CITES["g09-cadw-portwall-visit"] = dict(
+    short=_CADW, t="Chepstow Port Wall", by=_CADWBY,
+    note=("Built by Roger Bigod III between 1272 and 1278, the walls stand up to 13 ft (4 m) high and once ran for almost "
+          "three quarters of a mile from the castle to the Wye, enclosing the medieval town, port and orchards and meadows. "
+          "Long sections still stand, with the town gate and remains of several of the ten half-round towers.",
+          "Codwyd y muriau gan Roger Bigod III rhwng 1272 a 1278; maent hyd at 13 troedfedd (4 m) o uchder a rhedent unwaith am "
+          "bron i dri chwarter milltir o’r castell i afon Gwy, gan gau’r dref ganoloesol, y porthladd a’r perllannau a’r dolydd. "
+          "Mae darnau hir yn sefyll o hyd, gyda phorth y dref ac olion sawl un o’r deg tŵr hanner crwn."),
+    url="https://cadw.gov.wales/visit/places-to-visit/chepstow-port-wall", lang="en")
+
+CITES["g09-cadw-portwall-lb"] = dict(
+    short=_CADW, t="Port Wall, Chepstow, listed building 2477", by=_CADWBY,
+    note=("Probably built between 1272 and 1278 by Roger Bigod III. The railway broke through the wall in 1846, and the "
+          "section down to the Wye was destroyed in 1916 when the shipyards were developed. Listed Grade I as an important "
+          "medieval town wall.",
+          "Fe’i codwyd, mae’n debyg, rhwng 1272 a 1278 gan Roger Bigod III. Torrodd y rheilffordd drwy’r mur yn 1846, a "
+          "dinistriwyd y darn i lawr at afon Gwy yn 1916 pan ddatblygwyd yr iardiau llongau. Rhestredig Gradd I fel mur tref "
+          "canoloesol pwysig."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2477", lang="en")
+
+CITES["g09-cadw-chepstowcastle-lb"] = dict(
+    short=_CADW, t="Chepstow Castle, listed building 2475", by=_CADWBY,
+    note=("William Marshal (1189–1219) rebuilt much of the castle, and tree-ring dating has shown that the doors of the main "
+          "gatehouse are no later than the 1190s. In the last quarter of the thirteenth century Roger Bigod built the lower "
+          "bailey apartments and Marten’s Tower; in the seventeenth century the castle was refortified against artillery.",
+          "Ailgododd William Marshal (1189–1219) lawer o’r castell, ac mae dyddio cylchoedd coed wedi dangos nad yw drysau’r "
+          "prif borthdy yn hwyrach na’r 1190au. Yn chwarter olaf y drydedd ganrif ar ddeg cododd Roger Bigod y fflatiau yn y "
+          "beili isaf a Thŵr Marten; yn yr ail ganrif ar bymtheg atgyfnerthwyd y castell rhag magnelau."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2475", lang="en")
+
+
+# ---- Caerleon, Caerwent, Usk ----
+CITES["g09-cadw-caerleon-baths"] = dict(
+    short=_CADW, t="Caerleon Roman Fortress and Baths", by=_CADWBY,
+    note=("Isca was one of just three permanent legionary fortresses in Britain. Its barracks are the only Roman legionary "
+          "barracks still on view in Europe, and its amphitheatre is the most complete Roman amphitheatre in Britain, "
+          "where 6,000 people could gather; the fortress baths can be seen too.",
+          "Roedd Isca yn un o ddim ond tair caer llengol barhaol ym Mhrydain. Ei barics yw’r unig farics llengol Rhufeinig "
+          "sydd i’w gweld o hyd yn Ewrop, a’i hamffitheatr yw’r amffitheatr Rufeinig fwyaf cyflawn ym Mhrydain, lle gallai "
+          "6,000 o bobl ymgynnull; gellir gweld baddonau’r gaer hefyd."),
+    url="https://cadw.gov.wales/visit/places-to-visit/caerleon-roman-baths", lang="en")
+
+CITES["g09-coflein-lodgewood"] = dict(
+    short=("Coflein", "Coflein"), t="Lodge Wood Camp (NPRN 93396)",
+    by=("J. Wiles, Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW), 2007",
+        "J. Wiles, Comisiwn Brenhinol Henebion Cymru (CBHC), 2007"),
+    note=("A great Iron Age hillfort on a hill overlooking Caerleon, enclosing some 2.2 hectares within three lines of "
+          "massive ramparts and ditches. Excavation in 2000 showed that it was established in the fifth century BC and was "
+          "still in use, with breaks and changes, in the fourth century AD.",
+          "Bryngaer fawr o Oes yr Haearn ar fryn uwchlaw Caerllion, yn cau tua 2.2 hectar o fewn tair llinell o ragfuriau a "
+          "ffosydd anferth. Dangosodd cloddio yn 2000 iddi gael ei sefydlu yn y bumed ganrif CC a’i bod yn dal yn cael ei "
+          "defnyddio, gyda bylchau a newidiadau, yn y bedwaredd ganrif OC."),
+    url="https://coflein.gov.uk/en/sites/93396", lang="en")
+
+CITES["g09-dwb-machen"] = _dwb(
+    "s2-MACH-ART-1863", "MACHEN, ARTHUR (1863 - 1947), formerly JONES, ARTHUR LLEWELLIN, writer", "Cecil John Layton Price", 2001,
+    "Born 3 March 1863, Arthur Machen spent his early years at Llanddewi Fach rectory, three miles north of Caerleon-on-Usk; "
+    "he became celebrated for his stories of the other-world, among them The Hill of Dreams.",
+    "Ganed Arthur Machen ar 3 Mawrth 1863, a threuliodd ei flynyddoedd cynnar yn rheithordy Llanddewi Fach, dair milltir i’r "
+    "gogledd o Gaerllion-ar-Wysg; daeth yn enwog am ei storïau am y byd arall, yn eu plith The Hill of Dreams.")
+
+CITES["g09-cadw-caerwent"] = dict(
+    short=_CADW, t="Caerwent Roman Town", by=_CADWBY,
+    note=("Caerwent, Venta Silurum, was established in about AD 75–80 as a settlement of the Silures, who became Romanised "
+          "after the conquest: a busy market town with public baths, laid out on a well-ordered Roman grid. Its walls still "
+          "stand up to 17 ft (5 m) high, with excavated houses, the market-place and a Romano-British temple.",
+          "Sefydlwyd Caer-went, Venta Silurum, tua 75–80 OC yn anheddiad i’r Silwriaid, a ddaeth yn Rhufeinig eu ffordd "
+          "wedi’r goresgyniad: tref farchnad brysur â baddonau cyhoeddus, wedi’i gosod ar grid Rhufeinig trefnus. Mae ei "
+          "muriau’n sefyll hyd at 17 troedfedd (5 m) o hyd, gyda thai a gloddiwyd, y farchnadfa a theml Rufeinig-Brydeinig."),
+    url="https://cadw.gov.wales/visit/places-to-visit/caer-went-roman-town", lang="en")
+
+CITES["g09-mw-usk"] = dict(
+    short=_MW, t="Roman fortress discovered underneath town centre", by=_MWBY,
+    note=("William Camden first linked Usk with the Romans, identifying it as Burrium. The legionary fortress found beneath "
+          "the town in the late 1960s was built in about AD 55, probably by the Twentieth Legion, as a base for the conquest "
+          "of south Wales, and covered 19.5 hectares (48 acres).",
+          "William Camden oedd y cyntaf i gysylltu Brynbuga â’r Rhufeiniaid, gan ei hadnabod fel Burrium. Codwyd y gaer "
+          "llengol a gafwyd dan y dref ddiwedd y 1960au tua 55 OC, gan yr Ugeinfed Leng mae’n debyg, yn ganolfan i oresgyn "
+          "de Cymru, ac roedd yn 19.5 hectar (48 erw)."),
+    url="https://museum.wales/blog/1319/Roman-fortress-discovered-underneath-town-centre/", lang="en")
+
+CITES["g09-coflein-usk"] = dict(
+    short=("Coflein", "Coflein"), t="Usk Roman Site, ‘Burrium’ (NPRN 93470)",
+    by=("John Wiles, Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW), 2007",
+        "John Wiles, Comisiwn Brenhinol Henebion Cymru (CBHC), 2007"),
+    note=("A vast Roman fortress was established at Usk in the 50s AD, covering 19.5 hectares from the Priory to beyond the "
+          "prison, the base for a legion of 5,000; a civil settlement grew up on its old streets and lasted until the end of "
+          "Roman rule.",
+          "Sefydlwyd caer Rufeinig enfawr ym Mrynbuga yn y 50au OC, yn 19.5 hectar o’r Priordy hyd y tu hwnt i’r carchar, "
+          "yn ganolfan i leng o 5,000; tyfodd anheddiad sifil ar ei hen strydoedd a pharhaodd hyd ddiwedd rheolaeth Rhufain."),
+    url="https://coflein.gov.uk/en/sites/93470", lang="en")
+
+CITES["g09-usk-civic"] = dict(
+    short=("Usk Civic Society", "Cymdeithas Ddinesig Brynbuga"), t="Roman Usk",
+    by=("Usk Civic Society", "Cymdeithas Ddinesig Brynbuga"),
+    note=("The fortress of Burrium was built by the governor Didius Gallus in about AD 55; the warlike Silures of south "
+          "Wales, according to Tacitus, could be ‘turned neither by brutality nor by clemency from pursuing war’.",
+          "Codwyd caer Burrium gan y llywodraethwr Didius Gallus tua 55 OC; ni ellid troi Silwriaid rhyfelgar de Cymru, yn "
+          "ôl Tacitus, ‘na thrwy greulondeb na thrwy drugaredd rhag dilyn rhyfel’."),
+    url="https://uskcivicsociety.org.uk/roman-usk/", lang="en")
+
+CITES["g09-beacon-bloom"] = dict(
+    short=("Monmouthshire Beacon", "Monmouthshire Beacon"), t="Awards evening completes golden summer for Usk in Bloom",
+    by=("Jake Chown, Monmouthshire Beacon, 9 November 2016", "Jake Chown, Monmouthshire Beacon, 9 Tachwedd 2016"),
+    note=("At the 35th annual Usk in Bloom awards, the chairman praised everyone whose Wales in Bloom effort had brought a "
+          "35th consecutive title and the highest points total for eight years.",
+          "Yn 35ain seremoni wobrwyo flynyddol Usk in Bloom, canmolodd y cadeirydd bawb a fu’n rhan o ymdrech Cymru yn ei "
+          "Blodau a ddaeth â’r 35ain teitl yn olynol a’r cyfanswm pwyntiau uchaf ers wyth mlynedd."),
+    url="https://www.monmouthshirebeacon.co.uk/news/awards-evening-completes-golden-summer-for-usk-in-bloom-292547", lang="en")
+
+# ---- Llanfihangel Crucorney, Caldicot, Newport ----
+CITES["g09-cadw-crucorneychurch"] = dict(
+    short=_CADW, t="Church of St Michael, Llanvihangel Crucorney, listed building 1943", by=_CADWBY,
+    note=("There are signs of a Norman origin in the twelfth century in the west wall of the nave; the tower base and "
+          "chancel may be of the thirteenth or fourteenth century. Listed as a historic church with surviving medieval "
+          "fabric, including a good tower.",
+          "Mae arwyddion o darddiad Normanaidd yn y ddeuddegfed ganrif ym mur gorllewinol corff yr eglwys; gall sylfaen y "
+          "tŵr a’r gangell fod o’r drydedd neu’r bedwaredd ganrif ar ddeg. Rhestredig fel eglwys hanesyddol ac iddi "
+          "wead canoloesol, gan gynnwys tŵr da."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1943", lang="en")
+
+CITES["g09-llanvcourt"] = dict(
+    short=("Llanvihangel Court", "Llys Llanfihangel"), t="Llanvihangel Court",
+    by=("Llanvihangel Court", "Llanvihangel Court"),
+    note=("In the time of Nicholas Arnold and his son John the Southern Annexe was built, in about 1673, with its "
+          "magnificent staircase of yew; at the turn of the twentieth century the Bennetts restored the house to its Tudor "
+          "appearance.",
+          "Yng nghyfnod Nicholas Arnold a’i fab John codwyd yr Adain Ddeheuol, tua 1673, gyda’i grisiau gwych o bren ywen; "
+          "ar droad yr ugeinfed ganrif adferodd teulu Bennett y tŷ i’w olwg Duduraidd."),
+    url="https://www.llanvihangelcourt.com/", lang="en")
+
+CITES["g09-coflein-caldicotlake"] = dict(
+    short=("Coflein", "Coflein"), t="Caldicot Castle Lake, Caldicot (Excavation 1988-92) (NPRN 402110)",
+    by=("Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW)",
+        "Comisiwn Brenhinol Henebion Cymru (CBHC)"),
+    note=("Digging a small lake in the floodplain across the Nedern Brook from Caldicot Castle, investigated in 1988–92, "
+          "revealed waterlogged prehistoric deposits; the earliest object was a fragment of a plank-sewn boat dated to about "
+          "2,500 BC.",
+          "Datgelodd cloddio llyn bach ar orlifdir dros nant Nedern o Gastell Cil-y-coed, a archwiliwyd yn 1988–92, "
+          "ddyddodion cynhanesyddol dan ddŵr; y gwrthrych cynharaf oedd darn o gwch o estyll wedi’u gwnïo, a ddyddiwyd i "
+          "tua 2,500 CC."),
+    url="https://coflein.gov.uk/en/sites/402110", lang="en")
+
+CITES["g09-cadw-caldicot"] = dict(
+    short=_CADW, t="Caldicot Castle, listed building 2006", by=_CADWBY,
+    note=("Milo Fitzwalter, High Constable to King Stephen, first fortified the site in the early twelfth century; the keep "
+          "was probably built by Humphrey de Bohun, who inherited in 1221; Thomas of Woodstock spent heavily in 1384–9, and the "
+          "castle was complete in its medieval form by about 1389. J. R. Cobb, who had restored Pembroke and Manorbier, "
+          "bought it in 1885 (Bradney says 1891) to restore as his home; the Cobbs lived there until 1963, when Chepstow "
+          "Rural District Council bought it.",
+          "Milo Fitzwalter, Prif Gwnstabl y Brenin Steffan, a gododd yr amddiffynfeydd cyntaf ar ddechrau’r ddeuddegfed "
+          "ganrif; Humphrey de Bohun, a etifeddodd yn 1221, a gododd y gorthwr, mae’n debyg; gwariodd Thomas o Woodstock yn "
+          "helaeth yn 1384–9, ac roedd y castell yn gyflawn yn ei ffurf ganoloesol erbyn tua 1389. Prynodd J. R. Cobb, a "
+          "oedd wedi adfer Penfro a Maenorbŷr, ef yn 1885 (dywed Bradney 1891) i’w adfer yn gartref; bu’r Cobbiaid yno hyd "
+          "1963, pan brynodd Cyngor Dosbarth Gwledig Cas-gwent ef."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2006", lang="en")
+
+CITES["g09-newportship"] = dict(
+    short=("Newport Medieval Ship", "Llong Ganoloesol Casnewydd"), t="Brief History of The Ship",
+    by=("Friends of the Newport Ship", "Cyfeillion Llong Casnewydd"),
+    note=("A fifteenth-century merchant ship unearthed in Newport in 2002 during work on the Riverfront arts centre: "
+          "three-masted, over 30 metres long, able to carry about 200 tons. Its trees were felled in the late 1450s in the "
+          "Basque Country; it came to Newport for repair about 1469 and was taken apart there.",
+          "Llong fasnach o’r bymthegfed ganrif a ddatgelwyd yng Nghasnewydd yn 2002 yn ystod gwaith ar ganolfan gelfyddydau’r "
+          "Riverfront: tri hwylbren, dros 30 metr o hyd, yn gallu cario tua 200 tunnell. Torrwyd ei choed ddiwedd y 1450au "
+          "yng Ngwlad y Basg; daeth i Gasnewydd i’w thrwsio tua 1469 a’i datgymalu yno."),
+    url="https://www.newportship.org/brief-history-of-the-ship", lang="en")
+
+CITES["g09-cadw-transporter"] = dict(
+    short=_CADW, t="Transporter Bridge, Newport, listed building 3076", by=_CADWBY,
+    note=("Opened 12 September 1906; engineers R. H. Haynes, Newport’s Borough Engineer, and Ferdinand Arnodin. About 72 m "
+          "high with a clear span of 196 m, so that tall-masted ships could pass. Graded I as the finest and largest "
+          "transporter bridge in Great Britain.",
+          "Agorwyd 12 Medi 1906; y peirianwyr oedd R. H. Haynes, Peiriannydd Bwrdeistref Casnewydd, a Ferdinand Arnodin. "
+          "Tua 72 m o uchder gyda rhychwant clir o 196 m, er mwyn i longau â hwylbrenni uchel fynd heibio. Gradd I fel y "
+          "bont gludo orau a mwyaf ym Mhrydain Fawr."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3076", lang="en")
+
+CITES["g09-newportpast-docks"] = dict(
+    short=("Newport Past", "Newport Past"), t="The Construction of the Alexandra Docks 1865 - 1914",
+    by=("Peter Brown, Newport’s Maritime History, 2024", "Peter Brown, Newport’s Maritime History, 2024"),
+    note=("The Alexandra Dock opened on 13 April 1875 in the presence of 40,000 people. After 1883 Newport ranked fourth in "
+          "the kingdom for coastal coal exports, and by the time the South Dock was completed in December 1892 it had risen "
+          "to third.",
+          "Agorodd Doc Alexandra ar 13 Ebrill 1875 o flaen 40,000 o bobl. Wedi 1883 Casnewydd oedd y pedwerydd porthladd "
+          "yn y deyrnas am allforio glo ar hyd yr arfordir, ac erbyn cwblhau’r Doc De ym mis Rhagfyr 1892 roedd wedi codi "
+          "i’r trydydd."),
+    url="https://www.newportpast.com/maritime/10alexandra_docks.php", lang="en")
+
+CITES["g09-bbc-stasaph"] = dict(
+    short=_BBC, t="St Asaph in north Wales named Diamond Jubilee city",
+    by=("BBC News, March 2012", "BBC News, Mawrth 2012"),
+    note=("Reporting St Asaph’s new city status, the BBC notes that the last civic honours competition was held in 2002, "
+          "for the Golden Jubilee, when Newport was made a city.",
+          "Wrth adrodd am statws dinas newydd Llanelwy, noda’r BBC mai yn 2002 y cynhaliwyd y gystadleuaeth anrhydeddau "
+          "dinesig ddiwethaf, ar gyfer y Jiwbilî Aur, pan wnaed Casnewydd yn ddinas."),
+    url="https://www.bbc.co.uk/news/uk-wales-north-east-wales-17365580", lang="en")
+
+
+# ---- round 3: the last fetched pages ----
+CITES["g09-coflein-penydarren"] = dict(
+    short=("Coflein", "Coflein"), t="Penydarren Roman Military Settlement (NPRN 301352)",
+    by=("John Wiles, Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW), 2004",
+        "John Wiles, Comisiwn Brenhinol Henebion Cymru (CBHC), 2004"),
+    note=("An auxiliary fort of about 2.3 hectares on a steep-sided ridge above the floor of the Taf valley, which probably held "
+          "a garrison of at least 500; its pottery fits a foundation in the Flavian period, lasting until about AD 140. Roman "
+          "remains were first found when Penydarren House was built in 1786.",
+          "Caer gynorthwyol o tua 2.3 hectar ar grib serth uwchlaw llawr dyffryn Taf, a ddaliai, mae’n debyg, garsiwn o 500 o "
+          "leiaf; mae ei chrochenwaith yn gweddu i’w sefydlu yn y cyfnod Fflafaidd a’i defnyddio hyd tua 140 OC. Cafwyd olion "
+          "Rhufeinig gyntaf pan godwyd Tŷ Penydarren yn 1786."),
+    url="https://coflein.gov.uk/en/sites/301352", lang="en")
+
+CITES["g09-bbc-manics"] = dict(
+    short=("BBC Wales Music", "BBC Cymru Cerddoriaeth"), t="Manic Street Preachers – Biography",
+    by=("BBC Wales Music, last updated 17 November 2008", "BBC Wales Music, diweddarwyd ddiwethaf 17 Tachwedd 2008"),
+    note=("The Manic Street Preachers came from Blackwood. Their album Everything Must Go, released on 20 May 1996, met critical "
+          "acclaim, went double platinum and gave them four top ten singles: A Design For Life, the title track, Kevin Carter "
+          "and Australia.",
+          "O’r Coed-duon y daeth y Manic Street Preachers. Rhyddhawyd eu halbwm Everything Must Go ar 20 Mai 1996; cafodd "
+          "ganmoliaeth fawr, aeth yn blatinwm dwbl a rhoi iddynt bedair sengl yn y deg uchaf: A Design For Life, y gân deitl, "
+          "Kevin Carter ac Australia."),
+    url="https://www.bbc.co.uk/wales/music/sites/manic-street-preachers/pages/biography.shtml", lang="en")
+
+CITES["g09-wshof-jackson"] = dict(
+    short=("Welsh Sports Hall of Fame", "Oriel Anfarwolion Chwaraeon Cymru"), t="Colin Jackson",
+    by=("Welsh Sports Hall of Fame (inducted 2005)", "Oriel Anfarwolion Chwaraeon Cymru (derbyniwyd 2005)"),
+    note=("The Cardiff-born hurdler was world champion in 1993 and 1999 and held the 110 m hurdles world record (12.91 sec) from "
+          "1993 to 2006. Among his records are Welsh all-comers’ marks of 13.51 sec set at Cwmbran in 1986 and again in 1987.",
+          "Bu’r clwydwr o Gaerdydd yn bencampwr y byd yn 1993 ac 1999, a daliodd record y byd dros 110 m dros y clwydi (12.91 "
+          "eiliad) o 1993 hyd 2006. Ymhlith ei recordiau mae recordiau agored Cymru o 13.51 eiliad a osododd yng Nghwmbrân yn "
+          "1986 ac eto yn 1987."),
+    url="https://welsh-sports-hall-of-fame.wales/hall-of-fame/colin-jackson/", lang="en")
+
+CITES["g09-pcw-fourseasons"] = dict(
+    short=("People’s Collection Wales", "Casgliad y Werin Cymru"), t="Black and white photograph of the Four Seasons mosaic in situ",
+    by=("Newport Museum and Art Gallery, on People’s Collection Wales", "Amgueddfa ac Oriel Gelf Casnewydd, ar Gasgliad y Werin Cymru"),
+    note=("A photograph of the Caerwent Four Seasons mosaic in place in House 7 South, about 1901, from the Caerwent "
+          "Exploration Fund Roman archive held by Newport Museum and Art Gallery.",
+          "Ffotograff o frithwaith y Pedwar Tymor yng Nghaer-went yn ei le yn Nhŷ 7 De, tua 1901, o archif Rufeinig Cronfa "
+          "Archwilio Caer-went sydd gan Amgueddfa ac Oriel Gelf Casnewydd."),
+    url="https://www.peoplescollection.wales/items/1544701", lang="en")
+
+CITES["g09-mw-buckle"] = dict(
+    short=_MW, t="A Roman belt-buckle that escaped the Edwardians", by=("Evan Chapman, Museum Wales, 14 September 2010", "Evan Chapman, Amgueddfa Cymru, 14 Medi 2010"),
+    note=("The forum-basilica at Caerwent was first dug early in the twentieth century; when Museum staff dug it again they "
+          "found items that had been overlooked, among them a late fourth-century copper-alloy belt-buckle with dolphins’ and "
+          "horses’ heads and what may be peacocks.",
+          "Cloddiwyd y fforwm-basilica yng Nghaer-went gyntaf yn gynnar yn yr ugeinfed ganrif; pan gloddiodd staff yr Amgueddfa "
+          "yno eto cawsant bethau a fethwyd, yn eu plith fwcl gwregys aloi copr o ddiwedd y bedwaredd ganrif â phennau dolffiniaid "
+          "a cheffylau ac, efallai, beunod."),
+    url="https://museum.wales/blog/1120/A-Roman-belt-buckle-that-escaped-the-Edwardians/", lang="en")
+
+CITES["g09-monwales-usk"] = dict(
+    short=("Monastic Wales", "Cymru Fynachaidd"), t="Usk (Priory)",
+    by=("Monastic Wales", "Monastic Wales"),
+    note=("Richard de Clare settled Benedictine nuns at Usk before 1135. The priory of St Mary was famed for its shrine of St "
+          "Radegund, a popular pilgrim site; it was dissolved on 29 August 1536, and since then the nave and north aisle of the "
+          "priory church have served as the parish church.",
+          "Gosododd Richard de Clare leianod Benedictaidd ym Mrynbuga cyn 1135. Roedd priordy’r Santes Fair yn enwog am ei "
+          "greirfa i’r Santes Radegund, cyrchfan boblogaidd i bererinion; fe’i diddymwyd ar 29 Awst 1536, ac ers hynny mae "
+          "corff ac eil ogleddol eglwys y priordy wedi gwasanaethu’n eglwys blwyf."),
+    url="https://monasticwales.org/site/40", lang="en")
+
+CITES["g09-cadw-lowerwireworks"] = dict(
+    short=_CADW, t="Lower or Abbey Wireworks, Tintern, scheduled monument 3779", by=_CADWBY,
+    note=("The first water-powered wire-drawing works in Britain, established in 1566. From 1568 to 1631 it was taken over by "
+          "the Society of Mineral and Battery Works, who built a series of water-power sites up the Angiddy valley; wire was "
+          "made here until about 1900.",
+          "Y gwaith tynnu gwifren cyntaf ym Mhrydain a yrrid gan ddŵr, a sefydlwyd yn 1566. O 1568 hyd 1631 fe’i cymerwyd gan "
+          "Gymdeithas y Mwynau a’r Gwaith Curo, a gododd gyfres o safleoedd pŵer dŵr i fyny cwm Angiddy; gwnaed gwifren yma "
+          "hyd tua 1900."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?id=3779", lang="en")
+
+CITES["g09-wvg-wireworks"] = dict(
+    short=("Wye Valley Greenway", "Wye Valley Greenway"), t="Wireworks: History of the Wye Valley Railway",
+    by=("Wye Valley Greenway", "Wye Valley Greenway"),
+    note=("The first wire mill in Great Britain was set up in the Anghiddy valley above Tintern in about 1568, with furnaces and "
+          "forges supplying the iron; it is said that by 1597 some 5,000 workers around the country made goods from Tintern wire. "
+          "The Wireworks branch and its bridge over the Wye were built from 5 June 1874 to 6 August 1875, but could not be used "
+          "until the main line was finished in October 1876.",
+          "Sefydlwyd y felin wifren gyntaf ym Mhrydain Fawr yng nghwm Angiddy uwchlaw Tyndyrn tua 1568, gyda ffwrneisi a "
+          "gefeiliau’n cyflenwi’r haearn; dywedir bod tua 5,000 o weithwyr ledled y wlad erbyn 1597 yn gwneud nwyddau o wifren "
+          "Tyndyrn. Codwyd cangen y Gwaith Gwifrau a’i phont dros afon Gwy o 5 Mehefin 1874 hyd 6 Awst 1875, ond ni ellid ei "
+          "defnyddio nes gorffen y brif lein ym mis Hydref 1876."),
+    url="https://www.wyevalleygreenway.org/wireworks", lang="en")
+
+CITES["g09-monlife-station"] = dict(
+    short=("MonLife", "MonLife"), t="Old Station, Tintern",
+    by=("MonLife, Monmouthshire County Council", "MonLife, Cyngor Sir Fynwy"),
+    note=("The Old Station at Tintern is one of the area’s top visitor centres, with restored railway carriages full of local "
+          "information and history, and a video on the history of the Wye Valley Railway.",
+          "Mae’r Hen Orsaf yn Nhyndyrn yn un o ganolfannau ymwelwyr gorau’r ardal, gyda cherbydau rheilffordd wedi’u hadfer yn "
+          "llawn gwybodaeth a hanes lleol, a fideo am hanes Rheilffordd Dyffryn Gwy."),
+    url="https://www.monlife.co.uk/heritage/old-station-tintern/", lang="en")
+
+CITES["g09-bbc-llanthonysecunda"] = dict(
+    short=_BBC, t="Llanthony Secunda Manor",
+    by=("Ron Lapthorn, BBC South East Wales, 5 December 2005 (archived)", "Ron Lapthorn, BBC De-ddwyrain Cymru, 5 Rhagfyr 2005 (archif)"),
+    note=("Milo FitzWalter, who held the manor of Caldicot in the reign of the Empress Maud, endowed the new priory of Llanthony "
+          "at Gloucester with land at Caldicot, where the monks built the first manor house and farmed until 1536. The Royal "
+          "Commission called its features ‘almost unparalleled and of great importance architecturally’.",
+          "Rhoddodd Milo FitzWalter, a ddaliai faenor Cil-y-coed yn nheyrnasiad yr Ymerodres Matilda, dir yng Nghil-y-coed i "
+          "briordy newydd Llanddewi Nant Hodni yng Nghaerloyw, lle cododd y mynaich y maenordy cyntaf a ffermio hyd 1536. "
+          "Galwodd y Comisiwn Brenhinol ei nodweddion bron yn ddigymar ac o bwys pensaernïol mawr."),
+    url="https://web.archive.org/web/20081206133040/http://www.bbc.co.uk/wales/southeast/sites/caldicot/pages/article_rlapthorn.shtml",
+    lang="en")
+
+CITES["g09-brook-wroth"] = dict(
+    short=("Brook, Lives of the Puritans", "Brook, Lives of the Puritans"), t="Mr. Wroth",
+    by=("Benjamin Brook, The Lives of the Puritans, volume 2", "Benjamin Brook, The Lives of the Puritans, cyfrol 2"),
+    note=("Once given to mirth and music, Wroth brought a new violin to a feast for a neighbour coming home from a lawsuit won "
+          "in London; when news came that the man had died on the road, Wroth cast away his violin and fell on his knees in "
+          "prayer, and from then on was a changed man and a faithful preacher. People would go from Bristol to hear him "
+          "preach in his own country, and he died about the beginning of 1642.",
+          "Bu Wroth unwaith yn hoff o hwyl a cherddoriaeth, a daeth â ffidil newydd i wledd i gymydog a ddôi adref wedi ennill "
+          "achos cyfraith yn Llundain; pan ddaeth newydd fod y gŵr wedi marw ar y ffordd, taflodd Wroth ei ffidil o’r neilltu "
+          "a syrthio ar ei liniau mewn gweddi, ac o hynny ymlaen bu’n ddyn newydd ac yn bregethwr ffyddlon. Âi pobl o Fryste i’w "
+          "glywed yn pregethu yn ei wlad ei hun, a bu farw tua dechrau 1642."),
+    url="https://www.biblestudytools.com/history/brook-lives-puritans-vol-2/mr-wroth.html", lang="en")
+
+CITES["g09-rees-tathan"] = dict(
+    short=("Life of St Tathan", "Buchedd Sant Tathan"), t="Lives of the Cambro British Saints: Life of Saint Tathan, and notes",
+    by=("W. J. Rees (ed. and trans.), Welsh MSS Society, Llandovery, 1853", "W. J. Rees (gol. a chyf.), Cymdeithas Llawysgrifau Cymreig, Llanymddyfri, 1853"),
+    note=("The Life of St Tathan tells of the maiden Machuta, who kept the saint’s sheep and was beheaded by two thieving "
+          "brothers for a fat ram; Tathan founded a church on the place of her martyrdom and had her buried in the church at "
+          "Caerwent. Rees’s notes say Llanvaches is called Llandathan in the records, and takes its other name from Maches, "
+          "virgin and martyr, sister of St Cadog, probably the Machuta of the Life.",
+          "Mae Buchedd Sant Tathan yn adrodd am y forwyn Machuta, a gadwai ddefaid y sant ac a dorrwyd ei phen gan ddau frawd o "
+          "ladron er mwyn hwrdd tew; sefydlodd Tathan eglwys ar fan ei merthyrdod a’i chladdu yn eglwys Caer-went. Dywed nodiadau "
+          "Rees mai Llandathan yw enw Llanfaches yn y cofnodion, a’i bod yn cael ei henw arall o Faches, morwyn a merthyr, "
+          "chwaer Sant Cadog, sef Machuta’r Fuchedd, mae’n debyg."),
+    url="https://archive.org/stream/livesofthecambro00reesuoft/livesofthecambro00reesuoft_djvu.txt", lang="en")
+
+CITES["g09-gerald-caerleon"] = dict(
+    short=("Gerald of Wales", "Gerallt Gymro"),
+    t="The Itinerary through Wales, book I, chapter V: Of the progress by the castle of Usk and Caerleon (Everyman edition, translated by Sir Richard Colt Hoare)",
+    by=("Gerald of Wales (Giraldus Cambrensis), journey of 1188", "Gerallt Gymro (Giraldus Cambrensis), taith 1188"),
+    note=("Gerald passed through Caerleon, the city of the legions, and describes its Roman palaces, tower, hot baths, temples "
+          "and theatres within fine walls; Julius and Aaron were buried there, and “the Roman ambassadors here received their "
+          "audience at the court of the great king Arthur”.",
+          "Teithiodd Gerallt drwy Gaerllion, dinas y llengoedd, a disgrifio’i phlasau Rhufeinig, ei thŵr, ei baddonau poeth, "
+          "ei themlau a’i theatrau o fewn muriau cain; claddwyd Iŵl ac Aaron yno, ac yno y derbyniodd llysgenhadon Rhufain "
+          "wrandawiad yn llys y brenin mawr Arthur."),
+    url="https://archive.org/stream/itinerarythroug00girauoft/itinerarythroug00girauoft_djvu.txt", lang="en")
+
+CITES["g09-gerald-llanthony"] = dict(
+    short=("Gerald of Wales", "Gerallt Gymro"),
+    t="The Itinerary through Wales, book I, chapter III: Ewyas and Llanthoni (Everyman edition, translated by Sir Richard Colt Hoare)",
+    by=("Gerald of Wales (Giraldus Cambrensis), journey of 1188", "Gerallt Gymro (Giraldus Cambrensis), taith 1188"),
+    note=("In the deep vale of Ewyas, encircled by lofty mountains, stands the church of St John the Baptist, on the very spot "
+          "where the humble chapel of David, decorated only with moss and ivy, had stood; the place, Landewi Nanthodeni, was "
+          "first found by William, a knight, and his companion Ervistus, a priest, and its ‘cloister of mountains’ was praised "
+          "before the king.",
+          "Yn nyffryn dwfn Euas, wedi’i amgylchynu gan fynyddoedd uchel, saif eglwys Ioan Fedyddiwr, ar yr union fan lle safai "
+          "capel diymhongar Dewi, wedi’i addurno â mwsogl ac eiddew yn unig; William, marchog, a’i gydymaith Ervistus, offeiriad, "
+          "a gafodd y lle gyntaf, Llanddewi Nant Hodni, a chanmolwyd ei ‘glas o fynyddoedd’ gerbron y brenin."),
+    url="https://archive.org/stream/itinerarythroug00girauoft/itinerarythroug00girauoft_djvu.txt", lang="en")
+
+CITES["g09-guardian-capel"] = dict(
+    short=("The Guardian", "The Guardian"), t="A spiritual journey",
+    by=("Ben Mallalieu, The Guardian, 3 May 2006", "Ben Mallalieu, The Guardian, 3 Mai 2006"),
+    note=("The monastery and chapel at Capel-y-ffin were built in 1870 by Joseph Leycester Lyne, Father Ignatius; every "
+          "August a pilgrimage, the only Marian pilgrimage in the Anglican calendar, follows the route of the vision seen there "
+          "by three boys; in 1924 the monastery was sold to a religious community led by the artist, stonemason and writer "
+          "Eric Gill.",
+          "Codwyd y fynachlog a’r capel yng Nghapel-y-ffin yn 1870 gan Joseph Leycester Lyne, y Tad Ignatius; bob mis Awst mae "
+          "pererindod, yr unig bererindod Fair yng nghalendr yr Eglwys Anglicanaidd, yn dilyn llwybr y weledigaeth a welodd "
+          "tri bachgen yno; yn 1924 gwerthwyd y fynachlog i gymuned grefyddol dan arweiniad yr artist, y saer maen a’r awdur "
+          "Eric Gill."),
+    url="https://www.theguardian.com/travel/2006/may/03/unitedkingdom.onlocationfilminspiredtravel.culturaltrips", lang="en")

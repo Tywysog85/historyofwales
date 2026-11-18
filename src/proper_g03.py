@@ -659,3 +659,82 @@ CITES["g03-laws-glyndwr"] = dict(short=("Edward Laws, 1888", "Edward Laws, 1888"
     note=("The chapter on Owain Glyndŵr’s rising tells how 12,000 French troops landed at Haverfordwest, burned the town and marched to Tenby, where Glyndŵr lay with 1,000 men, and how the allies went on to take Carmarthen.",
           "Mae’r bennod ar wrthryfel Owain Glyndŵr yn adrodd sut y glaniodd 12,000 o filwyr Ffrengig yn Hwlffordd, llosgi’r dref a gorymdeithio i Ddinbych-y-pysgod, lle’r oedd Glyndŵr gyda 1,000 o wŷr, a sut yr aeth y cynghreiriaid ymlaen i gipio Caerfyrddin."),
     url="https://archive.org/details/b21781023", lang="en")
+
+# Haverfordwest
+CITES["g03-hwtc-about"] = dict(short=("Haverfordwest Town Council", "Cyngor Tref Hwlffordd"), t="About Haverfordwest",
+    by=("Haverfordwest Town Council", "Cyngor Tref Hwlffordd"),
+    note=("The town grew up under the shadow of its castle to become a thriving port at the end of the tidal Western Cleddau, and was confirmed as the county town in 1543; it was known as Haverford until 1409, when ‘west’ was added to avoid confusion with Hereford; the castle was first built by Tancred the Fleming around 1110, and the Flemish settled here around 1108; in 1213 King John granted the castle to William Marshal, Earl of Pembroke; in 1405 Owain Glyndŵr and his Franco-Welsh forces burned Haverfordwest but failed to take the castle; the ruins of an Augustinian priory sit alongside the river.",
+          "Tyfodd y dref yng nghysgod ei chastell yn borthladd ffyniannus ar ben aber llanwol y Cleddau Wen, a chadarnhawyd hi’n dref sirol yn 1543; Haverford oedd ei henw hyd 1409, pan ychwanegwyd ‘west’ rhag ei chymysgu â Henffordd; codwyd y castell gyntaf gan Tancred y Fleming tua 1110, ac ymsefydlodd y Ffleminiaid yma tua 1108; yn 1213 rhoddodd y Brenin John y castell i William Marshal, Iarll Penfro; yn 1405 llosgodd Owain Glyndŵr a’i luoedd Ffrengig-Gymreig Hwlffordd ond methu cipio’r castell; saif adfeilion priordy Awstinaidd ger yr afon."),
+    url="https://www.haverfordwest-tc.gov.uk/about-haverfordwest/", lang="en")
+CITES["g03-hwtc-sheriff"] = dict(short=("Haverfordwest Town Council", "Cyngor Tref Hwlffordd"), t="Mayor & Sheriff",
+    by=("Haverfordwest Town Council", "Cyngor Tref Hwlffordd"),
+    note=("On 30 April 1479 Edward, Prince of Wales, decreed that the town should have a Mayor, a Sheriff and two Bailiffs, and gave it the status of a county; the Act of Union of 1543 confirmed it, and in 1545 it gained its own Custos Rotulorum and its own Member of Parliament; the Sheriff is one of fifteen city and town sheriffs in England and Wales, and in Wales only Carmarthen has one too; the town’s prominence as a principal west Wales port declined with the railway in 1853.",
+          "Ar 30 Ebrill 1479 gorchmynnodd Edward, Tywysog Cymru, fod gan y dref Faer, Siryf a dau Feili, a rhoi iddi statws sir; cadarnhawyd hynny gan Ddeddf Uno 1543, ac yn 1545 cafodd ei Custos Rotulorum a’i Haelod Seneddol ei hun; mae’r Siryf yn un o bymtheg siryf dinas a thref yng Nghymru a Lloegr, a dim ond Caerfyrddin sydd ag un hefyd yng Nghymru; dirywiodd bri’r dref fel un o brif borthladdoedd gorllewin Cymru gyda’r rheilffordd yn 1853."),
+    url="https://www.haverfordwest-tc.gov.uk/mayor-sherif/", lang="en")
+CITES["g03-cadw-hwest-priory"] = dict(short=("Cadw: Haverfordwest Priory", "Cadw: Priordy Hwlffordd"), t="Haverfordwest Priory",
+    by=("Cadw, places to visit", "Cadw, lleoedd i ymweld â nhw"),
+    note=("The ruined priory on the banks of the Cleddau, just outside the town walls, was probably founded for Augustinian canons in the late 12th or early 13th century; its restored garden is the only surviving ecclesiastical medieval garden in Britain.",
+          "Sefydlwyd y priordy adfeiliedig ar lan y Cleddau, ychydig y tu allan i furiau’r dref, i ganoniaid Awstinaidd ar ddiwedd y 12fed ganrif neu ddechrau’r 13eg yn ôl pob tebyg; ei ardd adferedig yw’r unig ardd eglwysig ganoloesol sydd wedi goroesi ym Mhrydain."),
+    url="https://cadw.gov.wales/visit/places-to-visit/haverfordwest-priory", lang="en")
+CITES["g03-wt-waldo-school"] = dict(short=("Western Telegraph", "Western Telegraph"), t="New Haverfordwest school to be named after Waldo Williams",
+    by=("David Lynch, Western Telegraph", "David Lynch, Western Telegraph"),
+    note=("Mount Airey School and Haverfordwest Church in Wales VC School were to be combined into one school from 1 January 2019, named Waldo Williams Primary School; the pupils chose the name, and Waldo’s family gave their blessing; the cabinet member called him ‘the great visionary poet from Pembrokeshire and born in Haverfordwest’.",
+          "Roedd Ysgol Mount Airey ac Ysgol Wirfoddol yr Eglwys yng Nghymru Hwlffordd i’w cyfuno’n un ysgol o 1 Ionawr 2019, dan yr enw Ysgol Gynradd Waldo Williams; y disgyblion a ddewisodd yr enw, a rhoddodd teulu Waldo eu bendith; galwodd yr aelod cabinet ef yn ‘the great visionary poet from Pembrokeshire and born in Haverfordwest’."),
+    url="https://www.westerntelegraph.co.uk/news/17218830.new-haverfordwest-school-to-be-named-after-waldo-williams/", lang="en")
+CITES["g03-laws-flemings"] = dict(short=("Edward Laws, 1888", "Edward Laws, 1888"), t="The History of Little England beyond Wales and the Non-Kymric Colony settled in Pembrokeshire",
+    by=("Edward Laws (London: George Bell, 1888), chapter IX, ‘The Flemish Immigration’, pp. 107–119", "Edward Laws (Llundain: George Bell, 1888), pennod IX, ‘The Flemish Immigration’, tt. 107–119"),
+    note=("About 1107 part of the Flemish seaboard was overwhelmed by the sea, and the Flemings, driven from their land, were given the land of Rhos in Dyfed by King Henry I, where Pembroke, Tenby and Haverford now stand; Laws counts the building of Haverfordwest Castle, on a rocky knoll commanding the river, as Gilbert de Clare’s most important act in Pembrokeshire, with Richard Fitz Tancred as its first governor.",
+          "Tua 1107 boddwyd rhan o arfordir Fflandrys gan y môr, a rhoddodd y Brenin Harri I dir Rhos yn Nyfed i’r Ffleminiaid digartref, lle saif Penfro, Dinbych-y-pysgod a Hwlffordd heddiw; yn ôl Laws, codi Castell Hwlffordd, ar fryncyn creigiog uwchben yr afon, oedd gweithred bwysicaf Gilbert de Clare yn Sir Benfro, gyda Richard Fitz Tancred yn geidwad cyntaf arno."),
+    url="https://archive.org/details/b21781023", lang="en")
+CITES["g03-blb-pdock"] = dict(short=("British Listed Buildings", "British Listed Buildings"), t="Listed Buildings in Pembroke Dock, Pembrokeshire",
+    by=("British Listed Buildings, from Cadw listing data", "British Listed Buildings, o ddata rhestru Cadw"),
+    note=("The list includes two hangars with their annexes in the dockyard (Grade II), one beside Sunderland House with ‘No 2 Sunderland hangar’ to its south-east, and the Former Dockyard Chapel (Grade II*), in the south-east corner of the dockyard at the east end of the formal avenue.",
+          "Mae’r rhestr yn cynnwys dau hangar a’u hatodiadau yn yr iard (Gradd II), un ger Sunderland House gyda ‘No 2 Sunderland hangar’ i’r de-ddwyrain iddo, a Hen Gapel yr Iard Longau (Gradd II*), yng nghornel de-ddwyreiniol yr iard ym mhen dwyreiniol y rhodfa ffurfiol."),
+    url="https://britishlistedbuildings.co.uk/wales/pembroke-dock-pembrokeshire", lang="en")
+CITES["g03-cadw-stclears-townhall"] = dict(short=("Cadw: The Town Hall, St Clears", "Cadw: Neuadd y Dref, Sanclêr"), t="The Town Hall, St Clears (listed building 25481)",
+    by=("Cadw, listed building full report", "Cadw, adroddiad llawn adeilad rhestredig"),
+    note=("On the roadside opposite the church lychgate; converted into a Town Hall in 1848 from the Cross storehouse, presumably a marine warehouse; its painted plaque, with a crest inscribed ‘1848. Town Hall’, shows a wild boar, the ‘Twrch Trwyth’ of the Mabinogion, with the inscription of the Corporation of St Clears; listed Grade II.",
+          "Ar ochr y ffordd gyferbyn â chlwyd mynwent yr eglwys; troswyd yn Neuadd y Dref yn 1848 o storfa’r Groes, warws morol yn ôl pob tebyg; mae ei phlac wedi’i baentio, a’i gopa’n dwyn ‘1848. Town Hall’, yn dangos baedd gwyllt, ‘Twrch Trwyth’ y Mabinogion, gydag arysgrif Corfforaeth Sanclêr; rhestredig Gradd II."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25481", lang="en")
+
+# Llanybydder
+CITES["g03-nmw-fair-1994"] = dict(short=("Amgueddfa Cymru", "Amgueddfa Cymru"), t="Llanybyther horse fair on the last Thursday of each month is still one of the biggest in the country",
+    by=("David Hurn (photographer), 1994; Amgueddfa Cymru – Museum Wales, NMW A 55903", "David Hurn (ffotograffydd), 1994; Amgueddfa Cymru, NMW A 55903"),
+    note=("A photograph of 1994 by David Hurn, given to Museum Wales in 2017, whose title records that the Llanybydder horse fair, held on the last Thursday of each month, is still one of the biggest in the country.",
+          "Ffotograff o 1994 gan David Hurn, a roddwyd i Amgueddfa Cymru yn 2017, y mae ei deitl yn cofnodi bod ffair geffylau Llanybydder, a gynhelir ar ddydd Iau olaf pob mis, yn dal yn un o’r mwyaf yn y wlad."),
+    url="https://museum.wales/collections/online/object/1e01adaf-b5a7-3caa-93d6-5d63bec79703", lang="en")
+CITES["g03-nmw-sales-1976"] = dict(short=("Amgueddfa Cymru", "Amgueddfa Cymru"), t="Farmers at the Llanybyther Horse Sales. Llanybyther, Wales",
+    by=("David Hurn (photographer), 1976; Amgueddfa Cymru – Museum Wales, NMW A 55852", "David Hurn (ffotograffydd), 1976; Amgueddfa Cymru, NMW A 55852"),
+    note=("A photograph of 1976 by David Hurn of farmers at the Llanybydder horse sales, given to Museum Wales in 2017.",
+          "Ffotograff o 1976 gan David Hurn o ffermwyr yn sêl geffylau Llanybydder, a roddwyd i Amgueddfa Cymru yn 2017."),
+    url="https://museum.wales/collections/online/object/283b48d7-294b-3607-a37a-f81e75f32784", lang="en")
+CITES["g03-coflein-llanybydder-station"] = dict(short=("Coflein", "Coflein"), t="Llanybyther Railway Station, Llanybydder (NPRN 34727)",
+    by=("B. A. Malaws, RCAHMW, 2010", "B. A. Malaws, CBHC, 2010"),
+    note=("Wayside station on the former Manchester and Milford Railway between Pencader Junction and Aberystwyth; this section of line and the station opened in 1866; the station closed in 1965, though the line stayed open for milk traffic until 1973; the main station building and goods shed survive in other uses.",
+          "Gorsaf ar ochr y ffordd ar hen Reilffordd Manceinion ac Aberdaugleddau rhwng Cyffordd Pencader ac Aberystwyth; agorodd y rhan hon o’r lein a’r orsaf yn 1866; caeodd yr orsaf yn 1965, er i’r lein aros ar agor i drafnidiaeth laeth hyd 1973; mae prif adeilad yr orsaf a’r sied nwyddau wedi goroesi at ddefnydd arall."),
+    url="https://coflein.gov.uk/en/site/34727", lang="en")
+CITES["g03-coflein-mmr"] = dict(short=("Coflein", "Coflein"), t="Manchester and Milford Railway; Aberystwyth to Pencader (NPRN 91660)",
+    by=("B. A. Malaws, RCAHMW, 2010", "B. A. Malaws, CBHC, 2010"),
+    note=("The southern section of the Manchester and Milford Railway opened throughout on 12 August 1867 from Pencader Junction to Aberystwyth; it closed in stages between 1964 and 1973.",
+          "Agorodd rhan ddeheuol Rheilffordd Manceinion ac Aberdaugleddau yr holl ffordd ar 12 Awst 1867 o Gyffordd Pencader i Aberystwyth; caeodd fesul cam rhwng 1964 a 1973."),
+    url="https://coflein.gov.uk/en/site/91660", lang="en")
+CITES["g03-coflein-highmead"] = dict(short=("Coflein", "Coflein"), t="Highmead; Highmead Foundation (NPRN 108180)",
+    by=("RCAHMW, Coflein", "CBHC, Coflein"),
+    note=("A large two- to three-storey country mansion in Cardiganshire with a symmetrical four-gabled front and central balcony, and an organ hall with twin hexagonal towers; later a residential home and the Highmead Foundation.",
+          "Plasty gwledig mawr deulawr i dridrawr yn Sir Aberteifi gyda ffasâd cymesur o bedwar talcen a balconi canolog, a neuadd organ gyda dau dŵr hecsagonol; wedyn yn gartref preswyl ac yn Sefydliad Highmead."),
+    url="https://coflein.gov.uk/en/site/108180", lang="en")
+CITES["g03-dwb-dewidywyll"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"), t="JONES, DAVID (1803–1868), ballad-writer and strolling ballad-singer",
+    by=("R. T. Jenkins, Dictionary of Welsh Biography, 1959", "R. T. Jenkins, Y Bywgraffiadur Cymreig, 1959"),
+    note=("Born in 1803 on the estate of Dolau Bach, Llanybydder, son of David Jones, carpenter; blinded by accident, and hence known as ‘Dewi Dywyll’ (‘Blind Davy’), also ‘Dewi Medi’; a very well-known singer throughout Wales; died at Lampeter in 1868; seventy of his ballads survive.",
+          "Ganed yn 1803 ar ystad Dolau Bach, Llanybydder, yn fab i David Jones, saer; collodd ei olwg drwy ddamwain, ac felly’i gelwid yn ‘Dewi Dywyll’, a hefyd yn ‘Dewi Medi’; canwr adnabyddus iawn drwy Gymru; bu farw yn Llanbedr Pont Steffan yn 1868; mae saith deg o’i faledi ar gael."),
+    url="https://biography.wales/article/s-JONE-DAV-1803", lang="en")
+CITES["g03-dwb-gwenogvryn"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"), t="EVANS, JOHN GWENOGVRYN (1852–1930), palaeographer",
+    by=("Evan David Jones, Dictionary of Welsh Biography, 1959", "Evan David Jones, Y Bywgraffiadur Cymreig, 1959"),
+    note=("Born at Ffynnon-felfed, Llanybydder, 20 March 1852; the family moved to Llanwenog, whose name he took as his second name; inspired by John Rhys’s lectures at Oxford, he transcribed the Red Book of Hergest and published a series of ‘diplomatic’ editions of the medieval Welsh texts, among them the Mabinogion from the Red Book, the Black Book of Carmarthen, the Book of Aneirin and the Book of Taliesin.",
+          "Ganed yn Ffynnon-felfed, Llanybydder, 20 Mawrth 1852; symudodd y teulu i Lanwenog, a chymerodd enw’r plwyf hwnnw’n ail enw iddo; wedi’i ysbrydoli gan ddarlithiau John Rhys yn Rhydychen, trawsgrifiodd Lyfr Coch Hergest a chyhoeddi cyfres o argraffiadau ‘diplomatig’ o’r testunau Cymraeg canoloesol, yn eu plith y Mabinogion o’r Llyfr Coch, Llyfr Du Caerfyrddin, Llyfr Aneirin a Llyfr Taliesin."),
+    url="https://biography.wales/article/s-EVAN-GWE-1852", lang="en")
+CITES["g03-blb-llanybydder"] = dict(short=("British Listed Buildings", "British Listed Buildings"), t="Listed Buildings in Llanybydder, Carmarthenshire",
+    by=("British Listed Buildings, from Cadw listing data", "British Listed Buildings, o ddata rhestru Cadw"),
+    note=("The list includes Pont Llanybydder, carrying the B4337 across the River Teifi just west of the town, and the Church of St Peter, in a walled churchyard on the west side of the town beside the cattle market.",
+          "Mae’r rhestr yn cynnwys Pont Llanybydder, sy’n cario’r B4337 dros afon Teifi ychydig i’r gorllewin o’r dref, ac Eglwys San Pedr, mewn mynwent â mur o’i hamgylch ar ochr orllewinol y dref ger y mart."),
+    url="https://britishlistedbuildings.co.uk/wales/llanybydder-carmarthenshire", lang="en")
