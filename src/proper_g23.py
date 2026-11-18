@@ -470,3 +470,280 @@ CITES["g23-eisteddfod-places"] = dict(short=("National Eisteddfod", "Eisteddfod 
     note=("The Eisteddfod’s own list of the places it has visited year by year, among them Llandudno 1896 and 1963 (Llandudno and District), Llanrwst 1951 (Llanrwst and District), 1989 (Conwy Valley) and 2019 (Conwy County), and Abergele 1995 (Bro Colwyn).",
           "Rhestr yr Eisteddfod ei hun o’r lleoedd y bu ynddynt flwyddyn wrth flwyddyn, yn eu plith Llandudno 1896 ac 1963 (Llandudno a’r Cylch), Llanrwst 1951 (Llanrwst a’r Cylch), 1989 (Dyffryn Conwy) a 2019 (Sir Conwy), ac Abergele 1995 (Bro Colwyn)."),
     url="https://eisteddfod.wales/node/1428", lang="en")
+
+# ---- final pass: well-known facts put back from official pages ----
+CADW_LB_BY = ("Cadw, the Welsh Government’s historic environment service: full report for listed buildings", "Cadw, gwasanaeth amgylchedd hanesyddol Llywodraeth Cymru: adroddiad llawn adeiladau rhestredig")
+COFLEIN_BY = ("Royal Commission on the Ancient and Historical Monuments of Wales, Coflein", "Comisiwn Brenhinol Henebion Cymru, Coflein")
+
+CITES["g23-coflein-talyllyn"] = dict(short=("Coflein: Talyllyn Railway", "Coflein: Rheilffordd Talyllyn"), t="Talyllyn Railway (NPRN 34946)", by=COFLEIN_BY,
+    note=("Opened in 1866 on a gauge of two feet three inches and steam-worked from the beginning, the railway runs seven and a quarter miles between Tywyn and Nant Gwernol near Abergynolwyn, and joined Bryneglwys slate quarry to the standard-gauge railway at Tywyn; it was built for the McConnel brothers of Manchester by James Swinton Spooner and was designed from the outset for locomotives and a passenger service; after the quarry closed in 1947 a skeleton service was kept up, and in 1950 the world’s first railway preservation society, the Talyllyn Railway Preservation Society, was formed; it was the first railway rescued from closure by voluntary effort; the Narrow Gauge Railway Museum is at Tywyn Wharf station; the line is part of the Slate Landscape of Northwest Wales World Heritage Site, inscribed in July 2020.",
+          "Agorwyd y rheilffordd yn 1866 ar led o ddwy droedfedd a thair modfedd, a’i gweithio ag ager o’r dechrau; mae’n rhedeg saith milltir a chwarter rhwng Tywyn a Nant Gwernol ger Abergynolwyn, ac fe gysylltai chwarel lechi Bryneglwys â’r rheilffordd lled safonol yn Nhywyn; fe’i codwyd i’r brodyr McConnel o Fanceinion gan James Swinton Spooner a’i chynllunio o’r cychwyn ar gyfer injans a gwasanaeth teithwyr; wedi i’r chwarel gau yn 1947 cadwyd gwasanaeth prin, ac yn 1950 ffurfiwyd cymdeithas cadw rheilffordd gyntaf y byd, Cymdeithas Cadw Rheilffordd Talyllyn; hon oedd y rheilffordd gyntaf i’w hachub rhag cau drwy ymdrech wirfoddol; mae’r Amgueddfa Rheilffyrdd Cul yng ngorsaf Wharf, Tywyn; mae’r lein yn rhan o Safle Treftadaeth y Byd Tirwedd Llechi Gogledd-orllewin Cymru, a arysgrifwyd ym mis Gorffennaf 2020."),
+    url="https://coflein.gov.uk/en/site/34946", lang="en")
+
+CITES["g23-talyllyn"] = dict(short=("Talyllyn Railway: history", "Rheilffordd Talyllyn: hanes"), t="Part 6: The world’s first preserved railway; The Awdry Connection",
+    by=("Talyllyn Railway", "Rheilffordd Talyllyn"),
+    note=("After Sir Haydn’s death in 1950 a group of enthusiasts led by the engineer and author Tom Rolt called a public meeting in Birmingham and formed the Talyllyn Railway Preservation Society; the TRPS took over the railway in February 1951 and on 14 May 1951 ran its first public service, five return trips to Rhydyronen; the Rev. Wilbert Awdry joined the society (his receipt was numbered 79), first visited the railway in August 1952 and volunteered as a guard; in his tenth Railway Series book, Four Little Engines, the engines of the Skarloey Railway all had twins on the Talyllyn, Rheneas being Dolgoch.",
+          "Wedi marw Syr Haydn yn 1950 galwodd criw o selogion dan arweiniad y peiriannydd a’r awdur Tom Rolt gyfarfod cyhoeddus yn Birmingham a ffurfio Cymdeithas Cadw Rheilffordd Talyllyn; cymerodd y gymdeithas y rheilffordd drosodd ym mis Chwefror 1951 ac ar 14 Mai 1951 rhedodd ei gwasanaeth cyhoeddus cyntaf, pum taith yn ôl ac ymlaen i Rydyronen; ymunodd y Parch. Wilbert Awdry â’r gymdeithas (rhif 79 oedd ar ei dderbynneb), daeth i’r rheilffordd gyntaf ym mis Awst 1952 a gwirfoddoli’n gard; yn ei ddegfed llyfr yn y Railway Series, Four Little Engines, roedd gan bob injan ar Reilffordd Skarloey efaill ar Dalyllyn, a Rheneas oedd Dolgoch."),
+    url="https://www.talyllyn.co.uk/about/history/part6/", lang="en")
+
+CITES["g23-coflein-cadfanstone"] = dict(short=("Coflein: Tywyn 2", "Coflein: Tywyn 2"), t="Tywyn 2, inscribed stone, St Cadfan’s Church (NPRN 302689)", by=COFLEIN_BY,
+    note=("Tywyn 2, a cross-carved stone pillar with inscriptions in Roman letters, is thought to date to the ninth century; it was first noted in the churchyard in 1698 and now stands in two pieces, 172cm high, at the west end of the north aisle of St Cadfan’s Church; its four inscriptions are the earliest known examples of written Welsh and the only early medieval inscriptions, other than names, in Old Welsh.",
+          "Credir bod Tywyn 2, colofn garreg â chroes arni ac arysgrifau mewn llythrennau Rhufeinig, yn perthyn i’r nawfed ganrif; fe’i nodwyd gyntaf yn y fynwent yn 1698 ac mae’n sefyll yn awr mewn dau ddarn, 172cm o uchder, ym mhen gorllewinol eil ogleddol Eglwys Sant Cadfan; ei phedwar arysgrif yw’r enghreifftiau cynharaf y gwyddys amdanynt o Gymraeg ysgrifenedig, a’r unig arysgrifau o’r Oesoedd Canol cynnar, heblaw enwau, mewn Hen Gymraeg."),
+    url="https://coflein.gov.uk/en/site/302689/", lang="en")
+
+CITES["g23-pcw-tywynchurch"] = dict(short=("People’s Collection Wales", "Casgliad y Werin Cymru"), t="St Cadfan’s Church, Tywyn",
+    by=("People’s Collection Wales", "Casgliad y Werin Cymru"),
+    note=("St Cadfan’s is known as the site of an early clas church, and its inscribed stone bears the earliest known inscription in Welsh; the cruciform church is listed Grade I, and its nave, with its aisles, arcades and clerestory windows, is that of the original twelfth-century building, a nave unique in Gwynedd; two fourteenth-century effigies lie in the chancel, a priest and a knight traditionally Gruffydd ab Adda of Dolgoch.",
+          "Gwyddys mai safle hen eglwys clas yw Sant Cadfan, ac ar ei maen arysgrifedig mae’r arysgrif gynharaf y gwyddys amdani yn Gymraeg; mae’r eglwys groesffurf wedi’i rhestru’n Radd I, a’i chorff, gyda’i heiliau, ei harcedau a ffenestri’r cleristori, yw corff yr adeilad gwreiddiol o’r ddeuddegfed ganrif, yr unig gorff o’i fath yng Ngwynedd; yn y gangell gorwedd dwy ddelw o’r bedwaredd ganrif ar ddeg, offeiriad a marchog, yn ôl traddodiad Gruffydd ab Adda o Ddolgoch."),
+    url="https://www.peoplescollection.wales/items/13623", lang="en")
+
+CITES["g23-portmeirion"] = dict(short=("Portmeirion: history", "Portmeirion: hanes"), t="History of Portmeirion",
+    by=("Portmeirion Village", "Pentref Portmeirion"),
+    note=("The village was built by the Welsh architect Clough Williams-Ellis from 1925 to 1973; in 1925 he bought the Aber Iâ estate near Penrhyndeudraeth and at once renamed it Portmeirion, Port for the coast and Meirion for the county; the Hotel Portmeirion opened at Easter, on 2 April 1926; long before, in 1188, Gerald of Wales recorded that the new stone castle of Castell Deudraeth belonged to the sons of Cynan.",
+          "Codwyd y pentref gan y pensaer Cymreig Clough Williams-Ellis rhwng 1925 a 1973; yn 1925 prynodd ystad Aber Iâ ger Penrhyndeudraeth a’i hailenwi’n Portmeirion ar unwaith, Port am yr arfordir a Meirion am y sir; agorodd Gwesty Portmeirion adeg y Pasg, ar 2 Ebrill 1926; ymhell cyn hynny, yn 1188, cofnododd Gerallt Gymro fod castell carreg newydd Castell Deudraeth yn eiddo i feibion Cynan."),
+    url="https://portmeirion.wales/about/history-of-portmeirion", lang="en")
+
+CITES["g23-cadw-castelldeudraeth"] = dict(short=("Cadw, listed building 4841", "Cadw, adeilad rhestredig 4841"), t="Castell Deudraeth (listed building 4841)", by=CADW_LB_BY,
+    note=("Castell Deudraeth is named after the lost castle of the late twelfth century near Portmeirion; the house, perhaps of eighteenth-century origin and enlarged early in the nineteenth as Bron Eryri, was bought in 1841 by David Williams (1799–1869), Meirionnydd’s first Liberal MP, who enlarged and castellated it in the 1840s and 1850s and renamed it Castell Deudraeth; Clough Williams-Ellis bought it after 1931.",
+          "Enwyd Castell Deudraeth ar ôl castell coll o ddiwedd y ddeuddegfed ganrif ger Portmeirion; prynwyd y tŷ, a allai fod yn hŷn na’r ddeunawfed ganrif ac a helaethwyd ar ddechrau’r bedwaredd ganrif ar bymtheg dan yr enw Bron Eryri, yn 1841 gan David Williams (1799–1869), Aelod Seneddol Rhyddfrydol cyntaf Meirionnydd, a’i helaethodd a rhoi bylchfuriau iddo yn y 1840au a’r 1850au a’i ailenwi’n Gastell Deudraeth; prynodd Clough Williams-Ellis ef wedi 1931."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4841", lang="en")
+
+CITES["g23-cadw-plaspenrhyn"] = dict(short=("Cadw, listed building 4852", "Cadw, adeilad rhestredig 4852"), t="Plas Penrhyn (listed building 4852)", by=CADW_LB_BY,
+    note=("Plas Penrhyn began as a storeyed vernacular house of the late seventeenth or early eighteenth century; in 1827 Samuel Holland (1803–92), owner of slate works at Blaenau Ffestiniog, moved there and added the Regency wing; his cousin Elizabeth Gaskell completed her honeymoon there in 1832; it was the home, from 1955 until his death in 1970, of Bertrand, third Earl Russell (1872–1970), philosopher, mathematician and social reformer.",
+          "Dechreuodd Plas Penrhyn fel tŷ brodorol deulawr o ddiwedd yr ail ganrif ar bymtheg neu ddechrau’r ddeunawfed; yn 1827 symudodd Samuel Holland (1803–92), perchennog gwaith llechi ym Mlaenau Ffestiniog, yno ac ychwanegu’r adain Regency; gorffennodd ei gyfnither Elizabeth Gaskell ei mis mêl yno yn 1832; yno, o 1955 hyd ei farw yn 1970, oedd cartref Bertrand, trydydd Iarll Russell (1872–1970), athronydd, mathemategydd a diwygiwr cymdeithasol."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4852", lang="en")
+
+CITES["g23-cadw-llandudnopier"] = dict(short=("Cadw, listed building 3641", "Cadw, adeilad rhestredig 3641"), t="The Pier, Llandudno (listed building 3641)", by=CADW_LB_BY,
+    note=("The first pier at Llandudno, tied to attempts to make the town a coal-exporting harbour for the north Wales coalfield, was destroyed in the Great Storm of 1859; the present pier was built in two main stages, the first portion, 1,234 feet long, opening on 1 August 1877; graded II* as the finest Victorian pleasure pier in Wales.",
+          "Dinistriwyd y pier cyntaf yn Llandudno, a gysylltid ag ymdrechion i wneud y dref yn harbwr allforio glo i faes glo gogledd Cymru, yn Storm Fawr 1859; codwyd y pier presennol mewn dau brif gam, a’r rhan gyntaf, 1,234 troedfedd o hyd, yn agor ar 1 Awst 1877; Gradd II* fel pier pleser Fictoraidd gorau Cymru."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3641", lang="en")
+
+CITES["g23-coflein-llandudnopier"] = dict(short=("Coflein: Llandudno Pier", "Coflein: Pier Llandudno"), t="Llandudno Pier (NPRN 34159)", by=COFLEIN_BY,
+    note=("Llandudno Pier is a highlight of Victorian seaside architecture on the north Wales coast and, at 700m long, the longest in Wales; Cadw lists it at Grade II* as the finest Victorian pleasure pier in Wales.",
+          "Mae Pier Llandudno yn uchafbwynt pensaernïaeth glan môr Fictoraidd arfordir y gogledd ac, yn 700m o hyd, y pier hiraf yng Nghymru; mae Cadw yn ei restru’n Radd II* fel pier pleser Fictoraidd gorau Cymru."),
+    url="https://coflein.gov.uk/en/site/34159", lang="en")
+
+CITES["g23-coflein-llandudno"] = dict(short=("Coflein: Llandudno", "Coflein: Llandudno"), t="Llandudno (NPRN 33018)", by=COFLEIN_BY,
+    note=("Once a small fishing and copper-mining town, Llandudno grew as a resort from the late 1840s: in 1846 Owen Williams, born on Anglesey but in business at Liverpool, is said to have proposed a resort to the agent of the Mostyn family, and leases were offered for sale in 1849; with the railway in the 1850s, a large pier in 1858 and the tram system of 1902–03 it became a highly popular Victorian resort; the Grand Hotel, opened in 1902, was then the largest hotel in Wales, and St George’s Hotel dates from 1854; the Queen of Romania, Elisabeth von Wied, stayed five weeks in 1890 and took part in that year’s National Eisteddfod under her pen-name Carmen Sylva, and local legend derives the town’s motto, hardd, hafan, hedd, from her words for Wales, a beautiful haven of peace.",
+          "Tref fach pysgota a chloddio copr oedd Llandudno cyn iddi dyfu’n gyrchfan o ddiwedd y 1840au: yn 1846, meddir, cynigiodd Owen Williams, a aned ym Môn ond a oedd mewn busnes yn Lerpwl, gyrchfan i asiant teulu Mostyn, a rhoddwyd prydlesi ar werth yn 1849; gyda’r rheilffordd yn y 1850au, pier mawr yn 1858 a’r tramiau yn 1902–03 daeth yn gyrchfan Fictoraidd boblogaidd iawn; y Grand Hotel, a agorwyd yn 1902, oedd gwesty mwyaf Cymru ar y pryd, ac mae Gwesty San Siôr yn dyddio o 1854; arhosodd Brenhines Rwmania, Elisabeth von Wied, bum wythnos yn 1890 a chymryd rhan yn Eisteddfod Genedlaethol y flwyddyn honno dan ei henw barddol Carmen Sylva, ac yn ôl chwedl leol daw arwyddair y dref, hardd, hafan, hedd, o’i geiriau am Gymru."),
+    url="https://coflein.gov.uk/en/site/33018", lang="en")
+
+CITES["g23-mostyn-1843"] = dict(short=("Mostyn Estates", "Ystad Mostyn"), t="Bringing Llandudno into existence, 1843–1848",
+    by=("Mostyn Estates", "Ystad Mostyn"),
+    note=("The Enclosure Act for the parishes of Llandudno, Llanrhos and Llangwstenin is dated 12 July 1843; on a summer’s day in 1846 Owen Williams of the Liverpool firm of Williams and Jones is said to have exclaimed on Llandudno beach ‘what a beautiful place and what a fine watering place it would make’; the Mostyns asked him for a plan, and Edward Mostyn Lloyd-Mostyn accepted it in full.",
+          "Mae Deddf Cau Tiroedd plwyfi Llandudno, Llan-rhos a Llangystennin wedi’i dyddio 12 Gorffennaf 1843; ar ddiwrnod o haf yn 1846, meddir, dywedodd Owen Williams o gwmni Williams and Jones, Lerpwl, ar draeth Llandudno mor hardd oedd y lle ac mor wych y gwnâi le ymdrochi; gofynnodd teulu Mostyn iddo am gynllun, a derbyniodd Edward Mostyn Lloyd-Mostyn ef yn llawn."),
+    url="https://www.mostynestates.co.uk/bringing-llandudno-into-existence-1843-1848/", lang="en")
+
+CITES["g23-visitwales-tramway"] = dict(short=("Visit Wales: Great Orme Tramway", "Croeso Cymru: Tramffordd y Gogarth"), t="Great Orme Tramway",
+    by=("Visit Wales, Welsh Government", "Croeso Cymru, Llywodraeth Cymru"),
+    note=("The Great Orme Tramway opened on 31 July 1902 and is still the only cable-hauled tramway operating on British public roads.",
+          "Agorodd Tramffordd y Gogarth ar 31 Gorffennaf 1902, a hi o hyd yw’r unig dramffordd a dynnir gan gebl sy’n gweithio ar ffyrdd cyhoeddus Prydain."),
+    url="https://www.visitwales.com/attraction/historic-site/great-orme-tramway-509397", lang="en")
+
+CITES["g23-historypoints-alice"] = dict(short=("HistoryPoints: Alice Liddell’s holiday home", "HistoryPoints: cartref gwyliau Alice Liddell"), t="Site of Alice Liddell’s holiday home, West Shore, Llandudno",
+    by=("HistoryPoints.org", "HistoryPoints.org"),
+    note=("A house called Penmorfa was built here on the West Shore in 1862 for the father of Alice Liddell; asked in 1933 when Lewis Carroll had come to Llandudno, Alice Hargreaves (née Liddell) answered that it could not have been before 1862, as the family were not there then.",
+          "Codwyd tŷ o’r enw Penmorfa yma ar y Traeth Gorllewinol yn 1862 i dad Alice Liddell; pan holwyd hi yn 1933 pryd y daeth Lewis Carroll i Landudno, atebodd Alice Hargreaves (Liddell gynt) na allai fod cyn 1862, gan nad oedd y teulu yno cyn hynny."),
+    url="https://historypoints.org/index.php?page=site-of-alice-liddell-s-holiday-home-west-shore", lang="en")
+
+CITES["g23-dp-penmorfa"] = dict(short=("Daily Post: Penmorfa", "Daily Post: Penmorfa"), t="It’s the end of Alice’s house in Llandudno",
+    by=("Daily Post (North Wales Live)", "Daily Post (North Wales Live)"),
+    note=("Penmorfa stood on the West Shore of Llandudno from 1862 and was used by the Liddell family, who kept it until 1873; Alice Liddell inspired Lewis Carroll’s Alice books; the house later became the Gogarth Abbey Hotel and has now been demolished.",
+          "Safai Penmorfa ar Draeth Gorllewinol Llandudno o 1862 ac fe’i defnyddiwyd gan deulu Liddell, a’i cadwodd hyd 1873; Alice Liddell a ysbrydolodd lyfrau Alice Lewis Carroll; trowyd y tŷ wedyn yn westy’r Gogarth Abbey ac mae wedi’i chwalu bellach."),
+    url="https://www.dailypost.co.uk/news/north-wales-news/its-end-alices-house-llandudno-2806830", lang="en")
+
+CITES["g23-cadw-sttudno"] = dict(short=("Cadw, listed building 5797", "Cadw, adeilad rhestredig 5797"), t="Church of St Tudno, Llandudno (listed building 5797)", by=CADW_LB_BY,
+    note=("By tradition Tudno, son of Seithenyn of Cantre’r Gwaelod, founded a cell on the Great Orme which gave Llandudno its name; the present church has its origins in the twelfth century, with fabric of the fifteenth; damaged in the great storm of January 1839, it was restored in 1855 after a time out of use; its twelfth-century font was recovered from a farm where it had served as a water trough; graded II* as the well-preserved medieval parish church of Llandudno.",
+          "Yn ôl traddodiad sefydlodd Tudno, mab Seithenyn o Gantre’r Gwaelod, gell ar y Gogarth a roes ei henw i Landudno; mae gwreiddiau’r eglwys bresennol yn y ddeuddegfed ganrif, a’i gwneuthuriad yn y bymthegfed; fe’i difrodwyd yn storm fawr Ionawr 1839 a’i hadfer yn 1855 wedi cyfnod heb ei defnyddio; cafwyd ei bedyddfaen o’r ddeuddegfed ganrif yn ôl o fferm lle bu’n gafn dŵr; Gradd II* fel eglwys blwyf ganoloesol Llandudno, mewn cyflwr da."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5797", lang="en")
+
+CITES["g23-ons-towns2021"] = dict(short=("ONS: Census 2021, built-up areas", "SYG: Cyfrifiad 2021, ardaloedd adeiledig"), t="Towns and cities, characteristics of built-up areas, England and Wales: Census 2021",
+    by=("Office for National Statistics", "Swyddfa Ystadegau Gwladol"),
+    note=("In the 2021 census, 15.9% of the people of Llandudno in work were employed in accommodation and food service, more than double the average for small built-up areas (5.0%), and 43.5% of its households lived in a flat, maisonette or apartment.",
+          "Yng nghyfrifiad 2021 roedd 15.9% o bobl Llandudno mewn gwaith yn gweithio ym maes llety a gwasanaethau bwyd, mwy na dwywaith y cyfartaledd i ardaloedd adeiledig bach (5.0%), ac roedd 43.5% o’i haelwydydd yn byw mewn fflat, maisonette neu randy."),
+    url="https://www.ons.gov.uk/peoplepopulationandcommunity/housing/articles/townsandcitiescharacteristicsofbuiltupareasenglandandwales/census2021", lang="en")
+
+CITES["g23-nt-dinasoleu"] = dict(short=("National Trust: Dinas Oleu", "Yr Ymddiriedolaeth Genedlaethol: Dinas Oleu"), t="Our beginnings at Dinas Oleu",
+    by=("National Trust", "Yr Ymddiriedolaeth Genedlaethol"),
+    note=("In 1895 Mrs Fanny Talbot gave the National Trust 4.5 acres of land at Dinas Oleu, above Barmouth, the very first piece of land given to it, to be kept for everyone, for ever.",
+          "Yn 1895 rhoddodd Mrs Fanny Talbot 4.5 erw o dir Dinas Oleu, uwchben Abermaw, i’r Ymddiriedolaeth Genedlaethol, y darn cyntaf un o dir a roddwyd iddi, i’w gadw i bawb am byth."),
+    url="https://nationaltrust.org.uk/visit/wales/south-snowdonia/our-beginnings-at-dinas-oleu", lang="en")
+
+CITES["g23-cadw-barmouthbridge"] = dict(short=("Cadw, listed building 5207", "Cadw, adeilad rhestredig 5207"), t="Barmouth railway bridge (listed building 5207)", by=CADW_LB_BY,
+    note=("The Barmouth railway bridge was designed by Benjamin Piercy, engineer to the Cambrian Railways, and opened in June 1867; it was rebuilt in stages in 1899–1909 and much repaired in 1981–5; listed grade II* as the only major timber-built viaduct still in use by British Rail.",
+          "Cynlluniwyd pont reilffordd Abermaw gan Benjamin Piercy, peiriannydd Rheilffyrdd y Cambrian, ac fe’i hagorwyd ym mis Mehefin 1867; fe’i hailgodwyd fesul cam yn 1899–1909 a’i hatgyweirio’n helaeth yn 1981–5; Gradd II* fel yr unig draphont fawr o bren a oedd yn dal i gael ei defnyddio gan British Rail."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5207", lang="en")
+
+CITES["g23-coflein-barmouthbridge"] = dict(short=("Coflein: Barmouth Viaduct", "Coflein: Traphont Abermaw"), t="Barmouth Railway Viaduct (NPRN 34918)", by=COFLEIN_BY,
+    note=("Barmouth Railway Viaduct was built of timber in 1867 to carry the Cambrian Railways coast line over the Mawddach estuary, and it was the longest timber estuarine bridge in Britain; its iron centre section was replaced by a steel swing bridge in 1899.",
+          "Codwyd Traphont Reilffordd Abermaw o bren yn 1867 i gario lein arfordir Rheilffyrdd y Cambrian dros aber Mawddach, a hi oedd y bont bren hiraf dros aber ym Mhrydain; rhoddwyd pont dro o ddur yn lle ei rhan ganol haearn yn 1899."),
+    url="https://coflein.gov.uk/en/site/34918", lang="en")
+
+CITES["g23-cadw-tygwyn"] = dict(short=("Cadw, listed building 4897", "Cadw, adeilad rhestredig 4897"), t="Tŷ Gwyn, Barmouth (listed building 4897)", by=CADW_LB_BY,
+    note=("Tŷ Gwyn yn Bermo was built in the third quarter of the fifteenth century by Gruffudd Fychan of Corsygedol, a staunch Lancastrian and one of the chief supporters of Jasper Tudor, Earl of Pembroke; the poet Tudur Penllyn described it in a cywydd as above the salty beach and the foaming white lake of Barmouth below; a rectangular first-floor hall.",
+          "Codwyd Tŷ Gwyn yn y Bermo yn nhrydydd chwarter y bymthegfed ganrif gan Ruffudd Fychan o Gorsygedol, Lancastriad pybyr ac un o brif gefnogwyr Siasbar Tudur, Iarll Penfro; disgrifiodd y bardd Tudur Penllyn ef mewn cywydd uwchben y traeth hallt a llyn gwyn ewynnog y Bermo islaw; neuadd ar y llawr cyntaf, ar ffurf petryal."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4897", lang="en")
+
+CITES["g23-cadw-tycrwn"] = dict(short=("Cadw, listed building 4898", "Cadw, adeilad rhestredig 4898"), t="Tŷ Crwn (The Lock-up), Barmouth (listed building 4898)", by=CADW_LB_BY,
+    note=("Built on the instructions of the county’s magistrates as a lock-up for drunks and petty offenders; the building contract, given to Thomas Rees, Jones James and Rees Owen of Dolgellau, is dated 12 November 1833, and their fee was £55; single storey and circular.",
+          "Codwyd ar orchymyn ynadon y sir yn gell i feddwon a mân droseddwyr; mae’r contract adeiladu, a roddwyd i Thomas Rees, Jones James a Rees Owen o Ddolgellau, wedi’i ddyddio 12 Tachwedd 1833, a’u ffi oedd £55; unllawr a chrwn."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4898", lang="en")
+
+CITES["g23-cadw-sthywyn"] = dict(short=("Cadw, listed building 4225", "Cadw, adeilad rhestredig 4225"), t="Church of St Hywyn, Aberdaron (listed building 4225)", by=CADW_LB_BY,
+    note=("A clas church founded by St Hywyn between the fifth and seventh centuries, probably rebuilt by Gruffudd ap Cynan of Gwynedd early in the twelfth century and first recorded in 1115; still a clas served by canons in 1252; a new church was built inland in 1841, and the old church was restored in 1868; listed Grade I as one of the major churches of Llŷn.",
+          "Eglwys clas a sefydlwyd gan Sant Hywyn rhwng y bumed a’r seithfed ganrif, a ailgodwyd yn ôl pob tebyg gan Ruffudd ap Cynan o Wynedd ar ddechrau’r ddeuddegfed ganrif ac a gofnodwyd gyntaf yn 1115; roedd yn dal yn glas dan ofal canoniaid yn 1252; codwyd eglwys newydd ymhellach o’r môr yn 1841, ac adferwyd yr hen eglwys yn 1868; Gradd I fel un o brif eglwysi Llŷn."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4225", lang="en")
+
+CITES["g23-cadw-gegin"] = dict(short=("Cadw, listed building 4229", "Cadw, adeilad rhestredig 4229"), t="Y Gegin Fawr, Aberdaron (listed building 4229)", by=CADW_LB_BY,
+    note=("Probably a seventeenth-century house, now a café, and traditionally the gathering point for pilgrims to Bardsey in the medieval period.",
+          "Tŷ o’r ail ganrif ar bymtheg yn ôl pob tebyg, caffi erbyn hyn, ac yn ôl traddodiad y man lle casglai pererinion Enlli yn yr Oesoedd Canol."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4229", lang="en")
+
+CITES["g23-outwardbound"] = dict(short=("Outward Bound Trust", "Ymddiriedolaeth Outward Bound"), t="About us",
+    by=("The Outward Bound Trust", "Ymddiriedolaeth Outward Bound"),
+    note=("Outward Bound was founded during the Second World War on a Welsh coast, to help young merchant seamen survive the Atlantic; the first Outward Bound course ran in 1941 at Aberdyfi; since 1946 the Trust has been a charity.",
+          "Sefydlwyd Outward Bound yn ystod yr Ail Ryfel Byd ar arfordir Cymru, i helpu morwyr ifanc y llynges fasnach i oroesi’r Iwerydd; cynhaliwyd y cwrs Outward Bound cyntaf yn 1941 yn Aberdyfi; ers 1946 mae’r Ymddiriedolaeth yn elusen."),
+    url="https://www.outwardbound.org.uk/about-us/", lang="en")
+
+CITES["g23-llyn-maritime"] = dict(short=("Llŷn Maritime Museum: Nefyn", "Amgueddfa Forwrol Llŷn: Nefyn"), t="Nefyn",
+    by=("Llŷn Maritime Museum, Nefyn", "Amgueddfa Forwrol Llŷn, Nefyn"),
+    note=("By the eleventh century a motte and bailey castle had been built at Nefyn and it had become one of the administrative centres of the princes of Gwynedd; by 1293 there were 93 taxpayers in the town, among them merchants, innkeepers, a goldsmith and a blacksmith named Madog, and around half owned a fishing net or boat; between 1770 and 1860, 150 ships were built on Nefyn beach; many still call the people of Nefyn Penwaig Nefyn, after the herring industry for which the town was famous over a hundred years ago.",
+          "Erbyn yr unfed ganrif ar ddeg roedd castell mwnt a beili wedi’i godi yn Nefyn a’r lle wedi dod yn un o ganolfannau gweinyddol tywysogion Gwynedd; erbyn 1293 roedd 93 o drethdalwyr yn y dref, yn eu plith fasnachwyr, tafarnwyr, gof aur a gof o’r enw Madog, ac roedd tua’u hanner yn berchen ar rwyd bysgota neu gwch; rhwng 1770 a 1860 adeiladwyd 150 o longau ar draeth Nefyn; mae llawer yn dal i alw pobl Nefyn yn Benwaig Nefyn, ar ôl y diwydiant penwaig yr oedd y dref yn enwog amdano dros ganrif yn ôl."),
+    url="https://llyn-maritime-museum.co.uk/eng/nefyn.html", lang="en")
+
+CITES["g23-cadw-cricieth-visit"] = dict(short=("Cadw: Criccieth Castle", "Cadw: Castell Cricieth"), t="Criccieth Castle",
+    by=("Cadw, the Welsh Government’s historic environment service", "Cadw, gwasanaeth amgylchedd hanesyddol Llywodraeth Cymru"),
+    note=("No wonder Turner felt moved to paint the castle; by then it was a picturesque ruin, destroyed by one of Wales’s most powerful medieval princes, Owain Glyndŵr, whose men burnt its towers red in 1404, after which the town became entirely Welsh once more.",
+          "Does dim rhyfedd i Turner gael ei gymell i beintio’r castell; adfail darluniadwy oedd erbyn hynny, wedi’i ddinistrio gan un o dywysogion canoloesol grymusaf Cymru, Owain Glyndŵr, y llosgodd ei wŷr y tyrau’n goch yn 1404, ac wedi hynny daeth y dref yn gwbl Gymreig unwaith eto."),
+    url="https://cadw.gov.wales/visit/places-to-visit/criccieth-castle", lang="en")
+
+CITES["g23-tate-turner-criccieth"] = dict(short=("Tate: Turner, Criccieth Castle", "Tate: Turner, Castell Cricieth"), t="Joseph Mallord William Turner, Criccieth Castle, c.1836",
+    by=("Tate", "Tate"),
+    note=("Turner’s watercolour of about 1836 showing the castle at Criccieth on its headland over Tremadog Bay (British Museum, London) was engraved as Crickieth Castle, North Wales in 1837 for the Picturesque Views in England and Wales.",
+          "Cafodd dyfrlliw Turner o tua 1836 o’r castell yng Nghricieth ar ei bentir uwchben Bae Tremadog (yr Amgueddfa Brydeinig, Llundain) ei ysgythru dan y teitl Crickieth Castle, North Wales yn 1837 ar gyfer y Picturesque Views in England and Wales."),
+    url="https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-criccieth-castle-r1144248", lang="en")
+
+CITES["g23-cadw-pontfawr"] = dict(short=("Cadw, listed building 3612", "Cadw, adeilad rhestredig 3612"), t="Pont Fawr, Llanrwst (listed building 3612)", by=CADW_LB_BY,
+    note=("Building was authorised in 1634 and the datestone reads 1636; long tradition, though no stronger evidence, gives the design to Inigo Jones; the west arch was rebuilt in 1675 and again in 1703.",
+          "Awdurdodwyd codi’r bont yn 1634 ac mae 1636 ar y garreg ddyddiad; yn ôl traddodiad hir, er nad oes prawf cryfach, Inigo Jones a’i cynlluniodd; ailgodwyd y bwa gorllewinol yn 1675 ac eto yn 1703."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3612", lang="en")
+
+CITES["g23-coflein-tuhwnt"] = dict(short=("Coflein: Tu Hwnt i’r Bont", "Coflein: Tu Hwnt i’r Bont"), t="Tu Hwnt i’r Bont, Llanrwst (NPRN 16919)", by=COFLEIN_BY,
+    note=("A small two-storey house near Pont Fawr, with which it is likely contemporary; its eastern end dates from the seventeenth century; it was reportedly used as a court house in the mid to late nineteenth century, and it came into the ownership of the National Trust in the late 1930s.",
+          "Tŷ bach deulawr ger Pont Fawr, ac o’r un oes â hi yn ôl pob tebyg; mae ei ben dwyreiniol o’r ail ganrif ar bymtheg; dywedir iddo fod yn llys barn yng nghanol neu ddiwedd y bedwaredd ganrif ar bymtheg, a daeth i ddwylo’r Ymddiriedolaeth Genedlaethol ddiwedd y 1930au."),
+    url="https://coflein.gov.uk/en/site/16919", lang="en")
+
+CITES["g23-dwb-wynn"] = dict(short=("DWB: Wynn of Gwydir", "Y Bywgraffiadur: Wynn, Gwydir"), t="WYNN family, of Gwydir, Caernarfonshire",
+    by=("Dictionary of Welsh Biography (National Library of Wales)", "Y Bywgraffiadur Cymreig (Llyfrgell Genedlaethol Cymru)"),
+    note=("Maredudd ab Ieuan bought Gwydir from Dafydd ap Hywel Coetmor about 1500; his son John Wynn ap Maredudd rebuilt Gwydir in 1555; Sir John Wynn was one of the petitioners for a royal commission to hold an eisteddfod in 1594, and in 1625 suggested to Sir Hugh Myddelton a plan to reclaim Traeth Mawr; Sir Richard Wynn erected the Gwydir chapel in Llanrwst church in 1633.",
+          "Prynodd Maredudd ab Ieuan Wydir gan Ddafydd ap Hywel Coetmor tua 1500; ailgododd ei fab John Wynn ap Maredudd Wydir yn 1555; roedd Syr John Wynn yn un o’r deisebwyr am gomisiwn brenhinol i gynnal eisteddfod yn 1594, ac yn 1625 awgrymodd i Syr Hugh Myddelton gynllun i adennill y Traeth Mawr; codwyd capel Gwydir yn eglwys Llanrwst gan Syr Richard Wynn yn 1633."),
+    url="https://biography.wales/article/s-WYNN-GWY-1300", lang="en")
+
+CITES["g23-cadw-betws-stmichael"] = dict(short=("Cadw, listed building 3229", "Cadw, adeilad rhestredig 3229"), t="Church of St Michael, Betws-y-Coed (listed building 3229)", by=CADW_LB_BY,
+    note=("A small late medieval church on a probable ancient site; its nave and chancel are probably of the early fourteenth century; it was extended and restored in 1843 under the patronage of Lord Willoughby de Eresby of Gwydir Castle; its font is of about 1200; in a tomb recess lies a fine over-life-sized effigy of Gruffydd ap Dafydd Goch, a knight of the area who campaigned under the Black Prince in the Hundred Years’ War, carved about 1370–80; listed Grade II* as a medieval church with an important fourteenth-century martial effigy.",
+          "Eglwys fach o ddiwedd yr Oesoedd Canol ar safle hynafol yn ôl pob tebyg; mae ei chorff a’i changell yn perthyn i ddechrau’r bedwaredd ganrif ar ddeg; fe’i helaethwyd a’i hadfer yn 1843 dan nawdd yr Arglwydd Willoughby de Eresby o Gastell Gwydir; mae ei bedyddfaen o tua 1200; mewn cilfach fedd gorwedd delw gain, fwy na maint dyn, o Ruffydd ap Dafydd Goch, marchog o’r fro a ymladdodd dan y Tywysog Du yn y Rhyfel Can Mlynedd, wedi’i cherfio tua 1370–80; Gradd II* fel eglwys ganoloesol â delw filwrol bwysig o’r bedwaredd ganrif ar ddeg."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3229", lang="en")
+
+CITES["g23-coflein-castellcawr"] = dict(short=("Coflein: Castell Cawr", "Coflein: Castell Cawr"), t="Castell Cawr (NPRN 94799)", by=COFLEIN_BY,
+    note=("A massive hillfort crowning an isolated hill on the escarpment above the coastal levels (SH 936 767, Conwy, formerly Denbighshire): a sub-rectangular enclosure about 186m by 130m, resting on steep natural slopes to the east and south and elsewhere bounded by a bank, perhaps a ruined wall, with a pronounced inturned entrance on the west; such monuments are usually dated to the Iron Age.",
+          "Bryngaer anferth ar gopa bryn unig ar y sgarp uwchben gwastadeddau’r arfordir (SH 936 767, Conwy, Sir Ddinbych gynt): lloc bron yn betryal tua 186m wrth 130m, yn pwyso ar lethrau naturiol serth i’r dwyrain a’r de, a chlawdd, mur adfeiliedig efallai, yn ei amgylchu fel arall, gyda mynedfa amlwg wedi’i throi i mewn ar y gorllewin; dyddir henebion fel hyn fel arfer i Oes yr Haearn."),
+    url="https://coflein.gov.uk/en/site/94799", lang="en")
+
+CITES["g23-abergele-council"] = dict(short=("Abergele Town Council: history", "Cyngor Tref Abergele: hanes"), t="History",
+    by=("Abergele Town Council", "Cyngor Tref Abergele"),
+    note=("Abergele has a population of 10,577 (2011 Census); before 1974 it was an Urban District in Denbighshire, and since 1996 it has been one of the community councils of the county of Conwy, with a town mayor; the Gorsedd circle in Pentre Mawr Park marks the proclamation held there on 9 July 1994 for the National Eisteddfod of 1995, held on the fields of Hendre Fawr farm.",
+          "Mae gan Abergele boblogaeth o 10,577 (Cyfrifiad 2011); cyn 1974 roedd yn Ddosbarth Trefol yn Sir Ddinbych, ac ers 1996 mae’n un o gynghorau cymuned sir Conwy, gyda maer tref; mae cylch yr Orsedd ym Mharc Pentre Mawr yn nodi’r cyhoeddi a fu yno ar 9 Gorffennaf 1994 ar gyfer Eisteddfod Genedlaethol 1995, a gynhaliwyd ar gaeau fferm Hendre Fawr."),
+    url="https://www.abergeletowncouncil.gov.wales/en/history", lang="en")
+
+CITES["g23-cpat-abergele"] = dict(short=("CPAT: Abergele church", "CPAT: eglwys Abergele"), t="Historic Churches: Eastern Conwy Churches Survey – Abergele (PRN 16350)",
+    by=("Clwyd-Powys Archaeological Trust (archived copy)", "Ymddiriedolaeth Archaeolegol Clwyd-Powys (copi wedi’i archifo)"),
+    note=("St Michael’s has twin naves with a west tower and keeps its medieval roofs; Abergele is recorded as a clas church in the early medieval period, and the earliest notice connects it with Elfod, afterwards archbishop of north Wales, who was its founder; the Norwich Taxation of 1254 records the church of Abergele with its two chapels, at Betws and Llangystennin.",
+          "Mae gan Sant Mihangel ddau gorff a thŵr yn y gorllewin, ac mae’n cadw ei thoeau canoloesol; cofnodir Abergele yn eglwys clas yn yr Oesoedd Canol cynnar, ac mae’r sôn cynharaf yn ei chysylltu ag Elfod, archesgob gogledd Cymru wedi hynny, a’i sefydlodd; mae Trethiant Norwich 1254 yn cofnodi eglwys Abergele gyda’i dau gapel, ym Metws a Llangystennin."),
+    url="https://web.archive.org/web/20130801231755/http://www.cpat.demon.co.uk/projects/longer/churches/conwy/16350.htm", lang="en")
+
+CITES["g23-cadw-gwrych"] = dict(short=("Cadw, listed building 231", "Cadw, adeilad rhestredig 231"), t="Gwrych Castle (listed building 231)", by=CADW_LB_BY,
+    note=("C. A. Busby prepared a castellated scheme as early as 1814, but the owner, Lloyd Bamford Hesketh, preferred his own designs; Thomas Rickman was consulted from 1816 and drew a full scheme in 1817, and the foundation stone was laid in 1819; an immense castellated mansion of local grey limestone, with eighteen towers in all, the chief of them the 30m Hesketh tower; graded I as a magnificent large-scale romantic castellated mansion, one of the finest Picturesque compositions of its date in Britain.",
+          "Paratôdd C. A. Busby gynllun castellog mor gynnar ag 1814, ond roedd yn well gan y perchennog, Lloyd Bamford Hesketh, ei gynlluniau ei hun; ymgynghorwyd â Thomas Rickman o 1816 a lluniodd gynllun llawn yn 1817, a gosodwyd y garreg sylfaen yn 1819; plasty castellog anferth o garreg galch lwyd leol, gyda deunaw tŵr i gyd, a’r pennaf ohonynt yw tŵr Hesketh, 30m o uchder; Gradd I fel plasty castellog rhamantaidd gwych ar raddfa fawr, un o gyfansoddiadau Darluniadwy gorau ei gyfnod ym Mhrydain."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=231", lang="en")
+
+CITES["g23-coflein-llywelynhall"] = dict(short=("Coflein: Llywelyn’s Hall", "Coflein: Neuadd Llywelyn"), t="Llewelyn’s Tower and site of Llewelyn’s Hall, Conwy (NPRN 303129)", by=COFLEIN_BY,
+    note=("A late thirteenth-century royal mansion known as Llywelyn’s Hall once stood by a tower of Conwy’s town walls; first mentioned in 1296, it may be the Prince’s Hall of 1286; it is thought to have belonged to, or been associated with, the Prince of Gwynedd, and may have been attached to the Cistercian abbey that then occupied the site of the town, possibly as a guest house; three windows facing the Gyffin stream, paid for in 1286, survive east of the tower.",
+          "Safai plasty brenhinol o ddiwedd y drydedd ganrif ar ddeg, a elwid Neuadd Llywelyn, wrth un o dyrau muriau tref Conwy; fe’i crybwyllir gyntaf yn 1296, ac efallai mai Neuadd y Tywysog 1286 ydyw; credir iddi berthyn i Dywysog Gwynedd neu fod yn gysylltiedig ag ef, ac efallai ei bod ynghlwm wrth yr abaty Sistersaidd a safai bryd hynny ar safle’r dref, yn dŷ gwesteion efallai; mae tair ffenestr yn wynebu nant Gyffin, y talwyd amdanynt yn 1286, yn aros i’r dwyrain o’r tŵr."),
+    url="https://coflein.gov.uk/en/site/303129", lang="en")
+
+CITES["g23-cadw-conwywalls"] = dict(short=("Cadw, listed building 3233", "Cadw, adeilad rhestredig 3233"), t="Conwy town walls (listed building 3233)", by=CADW_LB_BY,
+    note=("The castle and town walls were begun in 1283 and built mainly in 1283–6 under James of St George, Master of the King’s Works in Wales; listed Grade I as the most complete medieval town wall in Wales.",
+          "Dechreuwyd y castell a muriau’r dref yn 1283 a’u codi’n bennaf yn 1283–6 dan James o St George, Meistr Gwaith y Brenin yng Nghymru; Gradd I fel y mur tref canoloesol mwyaf cyflawn yng Nghymru."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3233", lang="en")
+
+CITES["g23-cadw-beaumaris-church"] = dict(short=("Cadw, listed building 5620", "Cadw, adeilad rhestredig 5620"), t="Church of St Mary and St Nicholas, Beaumaris (listed building 5620)", by=CADW_LB_BY,
+    note=("Built about 1330 to serve the borough of Beaumaris, founded in 1296; its choir stalls of about 1500, with nineteen misericords, came probably from Llanfaes Priory; the porch holds the stone coffin and lid, with a high-relief effigy, of Joan (died 1237), wife of Llywelyn the Great and daughter of King John, first at the Franciscan friary of Llanfaes and rescued to Baron Hill in 1808; a tablet in the chancel remembers David Hughes, who founded the town’s first school in 1603.",
+          "Codwyd tua 1330 i wasanaethu bwrdeistref Biwmares, a sefydlwyd yn 1296; daeth ei seddau côr o tua 1500, gyda phedwar ar bymtheg o fiséricordiau, o Briordy Llan-faes yn ôl pob tebyg; yn y porth mae arch garreg a’i chaead, gyda delw uwchgerfiedig, Siwan (bu farw 1237), gwraig Llywelyn Fawr a merch y Brenin John, a fu gyntaf ym mrodordy Ffransisgaidd Llan-faes ac a achubwyd i Baron Hill yn 1808; mae llechen yn y gangell yn cofio David Hughes, a sefydlodd ysgol gyntaf y dref yn 1603."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5620", lang="en")
+
+CITES["g23-dwb-madocks"] = dict(short=("DWB: William Alexander Madocks", "Y Bywgraffiadur: William Alexander Madocks"), t="MADOCKS, WILLIAM ALEXANDER (1773–1828), industrialist and philanthropist",
+    by=("D. Thomas, Dictionary of Welsh Biography (National Library of Wales), 1959", "D. Thomas, Y Bywgraffiadur Cymreig (Llyfrgell Genedlaethol Cymru), 1959"),
+    note=("Born in 1773, Fellow of All Souls, Oxford, and Radical MP for Boston and later Chippenham; living at Dolmelynllyn near Dolgellau he read in Pennant’s Tours of Sir John Wynn of Gwydir’s plans to enclose Traeth Mawr; he bought the Tanrallt estate in 1798, enclosed 1,000 acres and built Tremadog, then raised an embankment to enclose 3,000 acres more; in 1821 he obtained an Act to make a port at the end of the embankment, named Portmadoc; he planned a railway along it to carry slate from Ffestiniog, accomplished by Samuel Holland; he died in Paris in 1828.",
+          "Ganed yn 1773; Cymrawd Coleg All Souls, Rhydychen, ac Aelod Seneddol Radicalaidd dros Boston ac yn ddiweddarach Chippenham; tra oedd yn byw yn Nolmelynllyn ger Dolgellau darllenodd yn Nheithiau Pennant am gynlluniau Syr John Wynn o Wydir i gau’r Traeth Mawr; prynodd ystad Tanrallt yn 1798, caeodd 1,000 erw a chodi Tremadog, ac yna codi morglawdd i gau 3,000 erw yn rhagor; yn 1821 cafodd Ddeddf i wneud porthladd ym mhen y morglawdd, a enwyd yn Portmadoc; cynlluniodd reilffordd ar ei hyd i gario llechi o Ffestiniog, a gwireddwyd hynny gan Samuel Holland; bu farw ym Mharis yn 1828."),
+    url="https://biography.wales/article/s-MADO-ALE-1774", lang="en")
+
+CITES["g23-coflein-porthmadog"] = dict(short=("Coflein: Porthmadog", "Coflein: Porthmadog"), t="Porthmadog (NPRN 401385)", by=COFLEIN_BY,
+    note=("Porthmadog came into being after William Madocks built the Cob to reclaim much of Traeth Mawr; the diverted Glaslyn scoured out a natural harbour deep enough for small ocean-going sailing ships; the first public wharves were built in 1825, and quarry companies built wharves along the shore almost to Borth-y-Gest; its shipbuilders were well known for the three-masted schooners called Western Ocean Yachts, the last built in 1913; the port’s trade was effectively ended by the First World War, when the German market for slate was lost.",
+          "Daeth Porthmadog i fod wedi i William Madocks godi’r Cob i adennill llawer o’r Traeth Mawr; sgwriodd afon Glaslyn, wedi’i dargyfeirio, harbwr naturiol digon dwfn i longau hwylio bach a groesai’r cefnfor; codwyd y ceiau cyhoeddus cyntaf yn 1825, a chododd cwmnïau’r chwareli geiau ar hyd y lan bron hyd at Forth-y-Gest; roedd ei hadeiladwyr llongau’n enwog am y sgwneri tri mast a elwid Western Ocean Yachts, a’r olaf ohonynt wedi’i hadeiladu yn 1913; daeth masnach y porthladd i ben i bob pwrpas gyda’r Rhyfel Byd Cyntaf, pan gollwyd y farchnad lechi yn yr Almaen."),
+    url="https://coflein.gov.uk/en/site/401385", lang="en")
+
+CITES["g23-coflein-tremadog"] = dict(short=("Coflein: Tremadog", "Coflein: Tremadog"), t="Tremadog (NPRN 33029)", by=COFLEIN_BY,
+    note=("Tremadog was created by William Madocks (1773–1828) in the first decade of the nineteenth century on reclaimed land of Traeth Mawr, meant as a post town on a direct road from London to Dublin by way of Porthdinllaen; it was laid out round a market square with market hall, coaching inn, houses and shops, and is held to be a notable example of early town planning; in 1805 Madocks built the Manufactory, one of the first powered woollen mills in Wales; Peniel Chapel was built in the style of a Greek temple, and St Mary’s Church of 1811 is one of the first Gothic Revival churches in Wales; the village was the birthplace of T. E. Lawrence.",
+          "Crëwyd Tremadog gan William Madocks (1773–1828) yn negawd cyntaf y bedwaredd ganrif ar bymtheg ar dir a adenillwyd o’r Traeth Mawr, yn dref bost ar ffordd uniongyrchol o Lundain i Ddulyn drwy Borthdinllaen; fe’i gosodwyd o gwmpas sgwâr marchnad gyda neuadd farchnad, tafarn y goets fawr, tai a siopau, a chyfrifir hi’n enghraifft nodedig o gynllunio tref cynnar; yn 1805 cododd Madocks y Manufactory, un o’r melinau gwlân pŵer cyntaf yng Nghymru; codwyd Capel Peniel ar ddull teml Roegaidd, ac mae Eglwys y Santes Fair, 1811, yn un o’r eglwysi Adfywiad Gothig cyntaf yng Nghymru; yn y pentref y ganed T. E. Lawrence."),
+    url="https://coflein.gov.uk/en/site/33029", lang="en")
+
+CITES["g23-coflein-oakeley"] = dict(short=("Coflein: Porthmadog Maritime Museum", "Coflein: Amgueddfa Forwrol Porthmadog"), t="Oakeley Quarries Slate Warehouse; Porthmadog Maritime Museum (NPRN 23235)", by=COFLEIN_BY,
+    note=("A mid-nineteenth-century slate warehouse on Oakeley’s Wharf, which now houses the Porthmadog Maritime Museum, where ship models, pictures, documents and tools show the importance of local shipbuilding and of the export of Welsh slate in the fine Porthmadog topsail schooners.",
+          "Warws lechi o ganol y bedwaredd ganrif ar bymtheg ar Gei Oakeley, sy’n gartref yn awr i Amgueddfa Forwrol Porthmadog, lle mae modelau llongau, lluniau, dogfennau ac offer yn dangos pwysigrwydd adeiladu llongau lleol ac allforio llechi Cymru yn sgwneri hwyliau brig gwych Porthmadog."),
+    url="https://coflein.gov.uk/en/site/23235", lang="en")
+
+CITES["g23-canrif-1987"] = dict(short=("BBC Cymru: Canrif o Brifwyl", "BBC Cymru: Canrif o Brifwyl"), t="Canrif o Brifwyl: 1987", by=CANRIF_BY,
+    note=("The National Eisteddfod of 1987 was Eisteddfod Bro Madog; Ieuan Wyn won the Chair with his awdl Llanw a Thrai, which looks back to the suffering in Dyffryn Ogwen during the Penrhyn Strike and remembers the sacrifice of the women who stood behind their husbands and sons; the archdruid was Emrys.",
+          "Eisteddfod Bro Madog oedd Eisteddfod Genedlaethol 1987; enillodd Ieuan Wyn y Gadair â’i awdl Llanw a Thrai, sy’n edrych yn ôl ar y dioddefaint yn Nyffryn Ogwen yn ystod Streic y Penrhyn ac yn cofio aberth y merched a fu’n gefn i’w gwŷr a’u meibion; Emrys oedd yr archdderwydd."),
+    url="https://www.bbc.co.uk/cymru/canrif/1987.shtml", lang="cy")
+
+CITES["g23-coflein-diffwys"] = dict(short=("Coflein: Diffwys quarry", "Coflein: chwarel Diffwys"), t="Diffwys (Diffwys Casson) slate quarry (NPRN 85487)", by=COFLEIN_BY,
+    note=("Diffwys is celebrated as the mam-chwarel, the mother quarry, of Ffestiniog, the first to produce slate for export rather than local needs, from about 1760, when Methusalem Jones of Cilgwyn quarry in Nantlle found and worked the Old Vein, the basis of the prosperity of this and other Ffestiniog quarries; in the 1820s, when its output passed 5,000 tons a year, it was the leading producer.",
+          "Dethlir Diffwys fel mam-chwarel Ffestiniog, y gyntaf i gynhyrchu llechi i’w hallforio yn hytrach nag at anghenion lleol, o tua 1760, pan ddarganfu Methusalem Jones o chwarel Cilgwyn yn Nantlle yr Hen Wythïen a’i gweithio, sail ffyniant hon a chwareli eraill Ffestiniog; yn y 1820au, pan aeth ei chynnyrch dros 5,000 tunnell y flwyddyn, hi oedd y prif gynhyrchydd."),
+    url="https://coflein.gov.uk/en/site/85487", lang="en")
+
+CITES["g23-nationalgallery-manod"] = dict(short=("National Gallery: Manod", "Yr Oriel Genedlaethol: Manod"), t="Manod: The Nation’s Treasure Caves (press release)",
+    by=("The National Gallery, London", "Yr Oriel Genedlaethol, Llundain"),
+    note=("In 1940, with invasion feared, Churchill vetoed sending the National Gallery’s paintings to Canada, saying ‘hide them in caves and cellars, but not one picture shall leave this island’; the collection was moved to the disused Manod slate mine near Blaenau Ffestiniog, where the entrance was enlarged with explosives and small brick ‘bungalows’ were built in the caverns; by the summer of 1941 the whole collection was there, and it stayed four years; what was learned there about stable humidity and temperature shaped how the collection was cared for after its return in 1945.",
+          "Yn 1940, ac ofn goresgyniad, gwrthododd Churchill anfon lluniau’r Oriel Genedlaethol i Ganada, gan ddweud am eu cuddio mewn ogofâu a selerydd heb i un llun adael yr ynys; symudwyd y casgliad i hen chwarel lechi Manod ger Blaenau Ffestiniog, lle lledwyd y fynedfa â ffrwydron a chodi ‘bynglos’ bach o frics yn yr ogofâu; erbyn haf 1941 roedd y casgliad cyfan yno, ac yno y bu am bedair blynedd; dylanwadodd yr hyn a ddysgwyd yno am leithder a thymheredd cyson ar ofal y casgliad wedi iddo ddychwelyd yn 1945."),
+    url="https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/manod-the-nation-s-treasure-caves", lang="en")
+
+CITES["g23-eryri-tegid"] = dict(short=("Eryri National Park: Llyn Tegid", "Parc Cenedlaethol Eryri: Llyn Tegid"), t="Llyn Tegid",
+    by=("Eryri National Park Authority", "Awdurdod Parc Cenedlaethol Eryri"),
+    note=("Measuring 3.5 miles long and three quarters of a mile at its widest, Llyn Tegid is Wales’ largest natural lake, popular for paddleboarding, canoeing, windsurfing and fishing, with a warden who looks after the lake.",
+          "Yn 3.5 milltir o hyd a thri chwarter milltir ar ei letaf, Llyn Tegid yw llyn naturiol mwyaf Cymru, poblogaidd am badlfyrddio, canŵio, hwylfyrddio a physgota, gyda warden yn gofalu am y llyn."),
+    url="https://eryri.gov.wales/visit/llyn-tegid/", lang="en")
+
+CITES["g23-ramsar-tegid"] = dict(short=("Ramsar: Llyn Tegid", "Ramsar: Llyn Tegid"), t="Llyn Tegid (Ramsar site no. 535)",
+    by=("Ramsar Sites Information Service", "Gwasanaeth Gwybodaeth Safleoedd Ramsar"),
+    note=("Designated 7 November 1991; 482 ha; the largest natural lake in Wales, set in a deep, formerly glaciated trough; one of only six sites in Britain for the fish Coregonus lavaretus.",
+          "Dynodwyd 7 Tachwedd 1991; 482 ha; y llyn naturiol mwyaf yng Nghymru, mewn cafn dwfn a gerfiwyd gan rew; un o chwe safle’n unig ym Mhrydain i’r pysgodyn Coregonus lavaretus."),
+    url="https://rsis.ramsar.org/ris/535", lang="en")
+
+CITES["g23-clogau"] = dict(short=("Clogau: about us", "Clogau: amdanom"), t="About Us",
+    by=("Clogau Gold of Wales", "Clogau Gold of Wales"),
+    note=("Gold was discovered at the Clogau St David’s mine at Bontddu in 1854, and it became the richest and most productive mine of the Dolgellau gold belt; after years of copper and a little lead it turned to gold in the rush of 1862 and was a major producer until 1911, yielding 78,507 troy ounces (2,442 kg) of gold; Welsh gold has been chosen for generations of royal wedding rings.",
+          "Darganfuwyd aur yng ngwaith Clogau St David’s ym Montddu yn 1854, a daeth yn waith cyfoethocaf a mwyaf cynhyrchiol gwregys aur Dolgellau; wedi blynyddoedd o gopr ac ychydig o blwm trodd at aur yn rhuthr 1862 a bu’n gynhyrchydd mawr hyd 1911, gan roi 78,507 owns troy (2,442 kg) o aur; dewiswyd aur Cymru ar gyfer modrwyau priodas brenhinol ers cenedlaethau."),
+    url="https://www.clogau.co.uk/pages/about-us", lang="en")
+
+CITES["g23-neuadd-ogwen"] = dict(short=("Neuadd Ogwen", "Neuadd Ogwen"), t="Adre – Neuadd Ogwen",
+    by=("Neuadd Ogwen, Bethesda", "Neuadd Ogwen, Bethesda"),
+    note=("Neuadd Ogwen, in Bethesda, is a concert hall and community arts centre, with live music, films, theatre, comedy, workshops, classes and social events.",
+          "Neuadd gyngerdd a chanolfan celfyddydau cymunedol ym Methesda yw Neuadd Ogwen, gyda cherddoriaeth fyw, ffilmiau, theatr, comedi, gweithdai, dosbarthiadau a digwyddiadau cymdeithasol."),
+    url="https://www.neuaddogwen.com/", lang="cy")
+
+CITES["g23-hafan"] = dict(short=("Hafan Pwllheli", "Hafan Pwllheli"), t="Hafan Pwllheli Marina",
+    by=("Hafan Pwllheli", "Hafan Pwllheli"),
+    note=("Hafan Pwllheli, on the south side of Llŷn, is one of the finest marinas in Wales, with access to some of the best sailing waters in the UK; a grant-funded commercial fishing pontoon has been installed to support the local fishing community.",
+          "Mae Hafan Pwllheli, ar ochr ddeheuol Llŷn, yn un o farinas gorau Cymru, gyda mynediad i rai o’r dyfroedd hwylio gorau yn y Deyrnas Unedig; gosodwyd pontŵn pysgota masnachol, a ariannwyd drwy grant, i gefnogi’r gymuned bysgota leol."),
+    url="https://www.hafanpwllheli.co.uk/", lang="en")

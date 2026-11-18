@@ -8,6 +8,22 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Chapels of Wales", "Capeli Cymru",
+     "How the Welsh built their chapels: Maesyronnen, made from a farmhouse in 1696–97, the barn chapel of Pen-rhiw at St Fagans, and the Tabernacl in Morriston, the Cathedral of Welsh Nonconformity.",
+     "Sut y cododd y Cymry eu capeli: Maesyronnen, a wnaed o ffermdy yn 1696–97, capel ysgubor Pen-rhiw yn Sain Ffagan, a’r Tabernacl yn Nhreforys, Cadeirlan Anghydffurfiaeth Gymraeg.",
+     "story-chapels.html"),
+    ("2026-11-18", "The ironworkers’ terraces", "Tai teras y gweithwyr haearn",
+     "The first homes of industrial Wales: Stack Square at Blaenavon (1789–92), and Rhyd-y-car from Merthyr, where six houses at St Fagans show a working family’s life from 1805 to 1985.",
+     "Cartrefi cyntaf y Gymru ddiwydiannol: Stack Square ym Mlaenafon (1789–92), a Rhyd-y-car o Ferthyr, lle mae chwe thŷ yn Sain Ffagan yn dangos bywyd teulu o weithwyr o 1805 i 1985.",
+     "story-terraces.html"),
+    ("2026-11-18", "Hywel ab Owain Gwynedd’s love poems, and the Hirlas in full", "Cerddi serch Hywel ab Owain Gwynedd, a’r Hirlas yn llawn",
+     "The poems of two princes who were poets, Hywel ab Owain Gwynedd and Owain Cyfeiliog, are now on the site in full Welsh with long guides: Hywel’s ‘My choice’ and ‘I love the summer time’, Owain’s ride around Wales with his war band and the whole Hirlas, with Gwynfardd Brycheiniog’s awdl to the Lord Rhys and Daniel ap Llosgwrn Mew’s elegy for Owain Gwynedd.",
+     "Mae cerddi dau dywysog a oedd yn feirdd, Hywel ab Owain Gwynedd ac Owain Cyfeiliog, ar y wefan bellach yn Gymraeg llawn gydag arweiniad hir: ‘Fy newis i’ a ‘Caraf amser haf’ Hywel, taith Owain o amgylch Cymru gyda’i osgordd a’r Hirlas gyfan, gydag awdl Gwynfardd Brycheiniog i’r Arglwydd Rhys a marwnad Daniel ap Llosgwrn Mew i Owain Gwynedd.",
+     "text-hywel-fy-newis.html"),
+    ("2026-11-18", "The Lives of the Welsh Saints in full", "Bucheddau’r Saint yn llawn",
+     "The fifth book in the library of the old books in full: the lives of Dewi, Cadog, Illtud, Beuno, Padarn, Gwenfrewi and fifteen more, with Bonedd y Saint and the hymns to Curig, the Latin and the Welsh beside W. J. Rees’s English of 1853.",
+     "Y pumed llyfr yn llyfrgell yr hen lyfrau yn llawn: bucheddau Dewi, Cadog, Illtud, Beuno, Padarn, Gwenfrewi a phymtheg arall, gyda Bonedd y Saint a’r emynau i Gurig, y Lladin a’r Gymraeg wrth ochr Saesneg W. J. Rees o 1853.",
+     "library-lives-of-the-saints.html"),
     ("2026-11-17", "Cynddelw’s poems to the Lord Rhys, Tysilio and God", "Cerddi Cynddelw i’r Arglwydd Rhys, Tysilio a Duw",
      "Thirty-two more poems of Cynddelw Brydydd Mawr now have pages of their own, each printed whole in Welsh with a long guide: his songs to the Lord Rhys and Owain Cyfeiliog, the young Llywelyn ab Iorwerth and Gwenwynwyn, his song to Saint Tysilio, the privileges of the men of Powys, his lament for his own son, and his deathbed poem to God.",
      "Mae gan dri deg dau yn rhagor o gerddi Cynddelw Brydydd Mawr eu tudalennau eu hunain bellach, pob un yn gyfan yn Gymraeg gydag arweiniad hir: ei ganeuon i’r Arglwydd Rhys ac Owain Cyfeiliog, i Lywelyn ab Iorwerth ifanc ac i Wenwynwyn, Canu Tysilio, Breiniau Gwŷr Powys, ei alar am ei fab ei hun, a’i farwysgafn i Dduw.",
