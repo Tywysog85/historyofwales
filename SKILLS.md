@@ -122,6 +122,16 @@ The timeline's age chips (`#tl-filter`) stack down the page under 600 px: a one-
 - A person page picture must be in `src/photo_files.json` (kept on the site) or the build stops. The Commons API answers from the cloud between 429s; downloads mostly 429, so use a picture already on the site and swap later.
 - Evidence label: a person dated by tradition in an "ancient" age needs `PERSON_CHRONICLE` in `src/evidence.py`; one recorded in their own century, `PERSON_RECORDED`.
 
+### The Four Ancient Books (Skene 1868) in the library (18 November 2026)
+- `tools/library/make_skene.py <fourancientbooks01skenuoft_djvu.txt> <fourancientbooks02skenuoft_djvu.txt>` rebuilds `src/library_texts/four-ancient-books.json` (8 pages, `PARTS`). Vol. II has the Welsh, each poem headed by its number in its book; vol. I the English in Skene's own order, headed "BLACK BOOK OF CAERMARTHEN XIX." (one English can carry two heads), so they pair by (book, number). Heads the scan lost are in `FORCE_HEAD`; the Gododin's four companions are cut at their rubrics (`ANEIRIN_CUTS`).
+- A line opening with a capital word or a mangled drop capital opens a stanza; a line in small letters is joined to the one before. Skene's w in Taliesin and the Red Book is read as O, C, 6, d: `mend_w` plus `mend_rare` (from make_greal) with d/O/C→w pairs. The lost first letters are put back by `FIRST_CY`/`FIRST_EN` (Black Book from the first-line index in Evans 1906) and `REFRAIN` (repeated stanza openings).
+- Left: many Gododin stanzas still open with a damaged first word; five Black Book poems have no English (Skene gave none).
+
+### The Iolo Manuscripts (1848) in the library (18 November 2026)
+- `tools/library/make_iolomss.py <iolomanuscriptss00will_djvu.txt>` rebuilds `src/library_texts/iolo-manuscripts.json` (15 pages, `PARTS`). All the Welsh (pp. 3–328), then Taliesin Williams's English (331–708) under the same titles: each piece is found by the scan line of its title in both halves (`PIECES`), so they pair piece by piece.
+- Footnotes: per printed page, a block opening with a note mark (*, 1, f, i) and all below it go; a note cut off at the page foot goes on at the foot of the next page (its first block in small letters, or after a double blank line). Section first pages have no running head, so pages are also parted at piece titles. Short-line blocks that open with capitals are verse.
+- Rhys Goch's songs, the Crowned Babe and some saints' poems have only a short English summary in the book; footnotes and Taliesin's notes are left out.
+
 ### Manuscript page images (18 November 2026)
 - NLW: search archives.library.wales for the quoted shelfmark ("Peniarth MS 134"); the record's hdl.handle.net/10107/<pid> is the IIIF id. Manifest: https://damsssl.llgc.org.uk/iiif/2.0/<pid>/manifest.json; canvas labels are folios/pages; image = <service>/full/!2000,2000/0/default.jpg (NLW serves about 1200 px). Licence is in the manifest (mostly Public Domain Mark; some say non-commercial use only).
 - Find folios in Gwenogvryn Evans, *Report on Manuscripts in the Welsh Language* (archive.org text). Old folio numbers can differ from the viewer's (Elis Gruffydd's chronicle: pencil numbers are 5 higher).
@@ -164,6 +174,46 @@ When a fact has no proper source, list `slug | fact` lines in a file on the bran
 - Each batch is `src/saintpages_<n><x>.py` (PEOPLE, LONG, CITES, REGION, LL) plus `src/saintpages_<n>z.py` (PICS: a church or well from Commons, shown as `c:`). `src/saintpages.py` loads them into people2, person_long, pictures and the saints' region lists (linking any saint already listed there).
 - Commons search is 429 from the cloud: one Remote Control round per batch runs `_work\saints\pics.py` on the PC (Commons API, list of `id | search`), then stage `pics<n>.json` and pick by eye.
 - Coordinates only from `wales-places.json` (GeoNames 500+, read from the geonamescache wheel) or `LL`; a llan with no coordinate is named in the text only.
+
+### English-only books in the library (18 November 2026)
+- A book written in English carries `englishOnly=True` (like `welshOnly`): one column, "in English" on its buttons and titles, the English part name first; `labEn` names the author, `aboutBookLab` the "About" button. Chapters have only `"english"`.
+- `tools/library/make_english_books.py <books dir> <iolo vol1 djvu> <vol2 djvu>` rebuilds British Goblins (Sikes 1880), Celtic Folklore (Rhys 1901, both Gutenberg), Anwyl's Prolegomena (Cymmrodorion 1904) and Iolo's Poems, Lyric and Pastoral (1794). Parts of 7–12k words: `SIKES` names the groups; Rhys's long chapters are cut at his numbered sections (`cut_long`).
+- Long s (1794): `Mender` turns f into s only to a word the library's clean English uses (with prefixes/suffixes, and neighbouring words to choose); f before h/p/c/k/m/n/w/q is always s. Iolo's poems are found by the numbered contents entries (`TITLE_ALIAS` where the page title differs); footnotes (`* CYRIC.]`) and their run-on (by the catchword) go after the poem.
+- Words unkind to the Welsh or a Welsh figure are cut by `CUTS` (first and last words), leaving "…".
+
+### Clean early printed books from EEBO-TCP (18 November 2026)
+- The Text Creation Partnership's hand-typed TEI XML (`raw.githubusercontent.com/textcreationpartnership/<id>/master/<id>.xml`, free of rights) needs no mending: `tools/library/make_tcp_histories.py <A17946.xml> <A33602.xml>` rebuilds The Historie of Cambria (Powel 1584) and Wynne's History of Wales (1697).
+- Walk `<div>`s: `<head>` → "## ", `<p>`/`<item>`/`<l>`; drop `<note>`, `<pb>`, `<figure>`; `<g ref="char:EOLhyphen">` → "", long s → s; `<gap>` → "…". Powel's prince headings sit in `<head><figure><head>`. Wynne's margin years (`<label>`) become "[A.D. 1124]".
+- `PARTS_*` group the princes by hand into 7–12k-word parts; `(unit, from, to)` takes a share of a long reign, cut at a heading near that point. `CUTS` (None = whole paragraph) must all match (the script asserts it).
+- `sibling="<book id>"` in BOOKS gives a book page an "Also in the library" button to a companion book.
+
+### Iolo's Barddas, Cyfrinach y Beirdd and Dagrau yr Awen (18 November 2026)
+- `tools/library/make_iolo_books.py <research books dir>` rebuilds `barddas.json`, `cyfrinach-beirdd.json`, `dagrau-yr-awen.json`. Barddas English: the sacred-texts typed copy (archive.org `barddas-two-volumes-in-one`), English only: drop "Footnotes" to the next capital heading and "p.16 p.17"; its q is read as g ("guestion"): put back by the library's English vocabulary and a stem list.
+- Barddas vol. II Welsh: scan `barddasoracolle00willgoog`; each block sorted Welsh/English by its small words (`lang`), parts cut at the same heading or triad number (`CY_START`). Vol. I Welsh is still wanted: fetch a scan of vol. I (1862) and pair it the same way.
+- Cyfrinach (1829, Welsh only): one poor Google scan; stray accents dropped unless the library's Welsh has them, rules (`sure_1829`), `mend_rare`, then `en_spell.speller` with the library's Welsh words; headings mended by hand (`HEAD_CYF`). About 1 word in 7 is still unknown: a second scan would help.
+- Dagrau yr Awen (1772) is too torn to mend by rule: kept by hand in `tools/library/dagrau_yr_awen_cy.txt`, with […] where words are lost.
+
+### Enwogion Cymru: a dictionary from two scans (18 November 2026)
+- `tools/library/make_enwogion.py <enwogioncymrubio00willuoft_djvu.txt> <enwogioncymruab00willgoog_djvu.txt>` rebuilds `enwogion-cymru.json` (35 parts, a letter or run of letters each, big letters cut at a name; ~2,000 "## Name" entries). Running heads (with or without the dash, "DAVIS. Ill") are dropped; an entry opens at a capital headword (blank line, or a line after a full stop) that does not run back in the alphabet.
+- The two scans' entries are paired by headword and words (`same_entry`, then a search nearby for runs of JONES/EVANS); `vote` takes the other scan's reading where it has fewer bad tokens (unknown words, specks, stray figures), and lost lines from a torn margin. Then `scrub`, `table`, run-together words (`segment`), en_spell (lower case only, never names).
+- Hostile sentences: `HOSTILE` only lists candidates (`--cands`); the ones read and left out are `CUT` (first words) or `REPL` (a phrase → …). `LINKS` maps site person pages to entries; `add_links` puts them in the part's `also` unless another book already gives the page a button (158 linked).
+
+### Cymru Fu (1862) in the library (18 November 2026)
+- `tools/library/make_cymrufu.py <cymrufuyncynwysh00foul_djvu.txt>` rebuilds `cymru-fu.json` (Welsh only, 20 parts, `PARTS` by first piece; Llewelyn cut in two). One scan: every capital line is a page head and dropped unless `HEADS` (scan line → title, piece or sub-heading) or `KEEP` names it; `LINE_FIX` for "Gan Glasynys." lines; `TABLE` for the Môn fines.
+- Poems: a run of 3+ short lines (< 52) each opening with a capital. Mending: `sure()` (ẃ→ŵ, à→â, U/ü→ll, j→y, Eh→Rh, cli→ch, tli→th), then `Mender` (variants against the book's own counts and the library's Welsh, ext capped at 20 so medieval spellings don't win; `KEEPW` guards real 1862 words such as tynu, gweli, clud). About 4% of words are still slips.
+
+### Welsh books from the hOCR letter boxes: Hanes Cenedl y Cymry (1861), Seren Foreu (1867) (18 November 2026)
+- `tools/library/chocr_lines.py` reads an ABBYY `_chocr.html.gz` into lines (page, box, type size, text) and drops note marks printed high (a letter whose foot stands above the line's base), leaving a space where one was.
+- `make_hanescenedl.py <…_chocr.html.gz>`: one "## " per darlith, long ones cut evenly (`pieces`), short ones joined; footnotes = a gap then a marked/leading-space line; `BookMender` adds tb→th, I→ll etc. to `CF.Mender`. `make_seren.py`: poem heads by roman number (`number()` mends misread numerals), black-letter titles from the index in `HEADS`, `HEADFIX`/`TEXTFIX` for heads and lines, stanza numbers dropped, two columns split at the widest x gap per page.
+- Both keep a `CUTS` list (regex → … or None) asserted to match; `welshIn=` sets the "in its own Welsh" words on the read-in-full button.
+
+### Transcribing a chapbook from page images (18 November 2026)
+- When the OCR is useless (small 1700s chapbooks), read the archive.org page JPGs with the Read tool, one page at a time (1400 px is enough; crop a line with Pillow to tell long s from f by the crossbar). Make a contact sheet of thumbnails first to see where the book starts and ends in a bound volume.
+- Keep the Welsh as printed in a hand file (`tools/library/tairsir_cy.txt`: "## " heads, blank line between stanzas, long s → s, margin Bible refs left out, catchwords/page heads/stanza numbers dropped) and my English in a twin file with the same lines; `tools/library/make_tairsir.py` checks they line up and cuts parts at named heads (`PARTS`). Book label `labEn=("My own English translation", ...)`.
+
+### English books read from the page layout (hOCR) (18 November 2026)
+- `tools/library/make_english2.py <fulltext dir>` rebuilds cymry-of-76, church-of-the-cymry, ecclesiastical-antiquities and gomer from each scan's `_chocr.html.gz` (ABBYY or Tesseract), not the flat `_djvu.txt`: every line has a type size and position, so page heads (page number, or small caps line), footnotes (the bottom run of smaller lines below a gap) and verse (indented, smaller) are dropped or kept by layout. Body size is set per book in `BOOKS`.
+- Chapters: `CH_*` tables (page, opening words → title EN/CY), `HEADS` the book's own "Chapter I." titles; parts of 7k–12k words. Mending: `Mender` (run-together words, en_spell on lower case only, vocab = the other library English books, so runs are the same); `FIX`, `LIE`, `CUTS` (first … last words, or ¶) are all asserted to still match. The script re-runs itself with PYTHONHASHSEED=0 so the speller's ties never change between runs.
 
 ## Index of the archive (`notes/skills-archive.md`)
 
