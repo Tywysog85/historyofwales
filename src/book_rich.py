@@ -46,146 +46,146 @@ CITES["bk-hywel-wiki"] = wp("Cyfraith Hywel", "Cyfraith_Hywel",
 # ---------- batch 1: the oldest and greatest books ----------
 ADD["black"] = dict(en=[
     "## A small book, seen anew",
-    "The Black Book has 54 leaves of vellum, only 17 cm by 12.5 cm. In 2002 it was scanned and put online for anyone to read, and in 2015 Professor Paul Russell and Myriah Williams studied it under ultraviolet light. They found notes that had been rubbed out of its margins, drawings of a fish and two human faces, and a Welsh poem no one had known before.[[cite:bk-black-wiki]]",
+    "The Black Book has 54 leaves of vellum, only 17 cm by 12.5 cm. In 2002 the National Library photographed every page and put it online for anyone to read, and in 2015 Professor Paul Russell and Myriah Williams studied it under ultraviolet light. They found notes that had been rubbed out of its margins, drawings of a fish and two human faces, and a page of Welsh poetry no one had seen before.[[cite:g05-bbc-black2015,g05-bbc-black2002]]",
     "## In print",
-    "John Gwenogvryn Evans printed the whole book, line for line, in 1906, and A. O. H. Jarman published his edition, Llyfr Du Caerfyrddin, at Cardiff in 1982.[[cite:bk-black-wiki]]",
+    "John Gwenogvryn Evans printed the whole book, letter for letter, in 1906, and A. O. H. Jarman published his edition, Llyfr Du Caerfyrddin, at Cardiff in 1982.[[cite:g05-evans-black,g05-ol-jarman]]",
 ], cy=[
     "## Llyfr bach, a welwyd o’r newydd",
-    "Mae gan y Llyfr Du 54 o ddail memrwn, dim ond 17 cm wrth 12.5 cm. Yn 2002 cafodd ei sganio a’i roi ar-lein i bawb ei ddarllen, ac yn 2015 astudiodd yr Athro Paul Russell a Myriah Williams ef dan olau uwchfioled. Cawsant nodiadau a ddilëwyd o’r ymylon, lluniau o bysgodyn a dau wyneb, a cherdd Gymraeg nad oedd neb yn ei hadnabod o’r blaen.[[cite:bk-black-wiki]]",
+    "Mae gan y Llyfr Du 54 o ddail memrwn, dim ond 17 cm wrth 12.5 cm. Yn 2002 tynnodd y Llyfrgell Genedlaethol lun o bob tudalen a’i roi ar-lein i bawb ei ddarllen, ac yn 2015 astudiodd yr Athro Paul Russell a Myriah Williams ef dan olau uwchfioled. Cawsant nodiadau a ddilëwyd o’r ymylon, lluniau o bysgodyn a dau wyneb, a thudalen o farddoniaeth Gymraeg nad oedd neb wedi’i gweld o’r blaen.[[cite:g05-bbc-black2015,g05-bbc-black2002]]",
     "## Mewn print",
-    "Argraffodd John Gwenogvryn Evans y llyfr cyfan, llinell am linell, yn 1906, a chyhoeddodd A. O. H. Jarman ei argraffiad, Llyfr Du Caerfyrddin, yng Nghaerdydd yn 1982.[[cite:bk-black-wiki]]",
+    "Argraffodd John Gwenogvryn Evans y llyfr cyfan, llythyren am lythyren, yn 1906, a chyhoeddodd A. O. H. Jarman ei argraffiad, Llyfr Du Caerfyrddin, yng Nghaerdydd yn 1982.[[cite:g05-evans-black,g05-ol-jarman]]",
 ])
 
 ADD["aneirin"] = dict(en=[
-    "## Taliesin in the Book of Aneirin",
-    "Two of the Gorchanau, Gorchan Adrefon and Gorchan Maeldderw, are given in the book to Taliesin, so the two great poets of the Old North meet in its pages. Ifor Williams thought that Pais Dinogad was first written in the margin of the older book from which it was copied.[[cite:bk-aneirin-wiki]]",
+    "## More than the Gododdin",
+    "Besides the Gododdin, the book keeps three other old songs, gwarchanau, that are ascribed to Aneirin. One stanza calls the Gododdin itself ‘the gwarchan of the son of Dwywei’, an early witness to Aneirin’s own family, and the Triads call him Aneirin Gwawdrydd, Mechdeyrn Beirdd, the chief king of the bards.[[cite:ps-aneirin,g05-dwb-aneirin-cy]]",
     "## Online for the world",
-    "After it came to Aberystwyth the book was restored and rebound, and in December 2013 the National Library put every page online.[[cite:bk-aneirin-wiki]]",
+    "At the National Library in Aberystwyth the book was photographed and then repaired and rebound, and in 2013 the Library put every page online, the last of the Four Ancient Books of Wales to go online.[[cite:g05-bbc-aneirin2013]]",
 ], cy=[
-    "## Taliesin yn Llyfr Aneirin",
-    "Rhoddir dau o’r Gorchanau, Gorchan Adrefon a Gorchan Maeldderw, i Daliesin yn y llyfr, felly mae dau fardd mawr yr Hen Ogledd yn cwrdd yn ei dudalennau. Tybiai Ifor Williams i Bais Dinogad gael ei hysgrifennu gyntaf ar ymyl y llyfr hŷn y copïwyd ef ohono.[[cite:bk-aneirin-wiki]]",
+    "## Mwy na’r Gododdin",
+    "Heblaw’r Gododdin, mae’r llyfr yn cadw tair hen gerdd arall, gwarchanau, a briodolir i Aneirin. Mae un pennill yn galw’r Gododdin ei hun yn ‘warchan mab Dwywei’, tyst cynnar i deulu Aneirin ei hun, ac mae’r Trioedd yn ei alw’n Aneirin Gwawdrydd, Mechdeyrn Beirdd, prif frenin y beirdd.[[cite:ps-aneirin,g05-dwb-aneirin-cy]]",
     "## Ar-lein i’r byd",
-    "Wedi iddo ddod i Aberystwyth cafodd y llyfr ei adfer a’i ailrwymo, ac ym mis Rhagfyr 2013 rhoddodd y Llyfrgell Genedlaethol bob tudalen ar-lein.[[cite:bk-aneirin-wiki]]",
+    "Yn y Llyfrgell Genedlaethol yn Aberystwyth tynnwyd lluniau o’r llyfr ac yna cafodd ei atgyweirio a’i ailrwymo, ac yn 2013 rhoddodd y Llyfrgell bob tudalen ar-lein, yr olaf o Bedwar Llyfr Hynafol Cymru i fynd ar-lein.[[cite:g05-bbc-aneirin2013]]",
 ])
 
 ADD["taliesin"] = dict(en=[
     "## The twelve songs of Taliesin",
-    "Of all the poems in the book, twelve, the Canu Taliesin, are accepted as the work of the historical Taliesin. Among the others are Marwnad Cunedda, the elegy for Cunedda, and Armes Prydein Fawr, a prophecy of the tenth century.[[cite:bk-taliesin-wiki]]",
+    "Of all the poems in the book, about a dozen, the Canu Taliesin, to Urien, his son Owain, Gwallawg and Cynan Garwyn, are held to be the work of the historical Taliesin. Among the others are the death-song of Cunedda and Armes Prydein Fawr, a prophecy of the tenth century.[[cite:g10-dwb-taliesin,tl-evans10,armes-williams]]",
     "## Read it today",
-    "J. Gwenogvryn Evans printed a facsimile and text of the book in 1910, Ifor Williams’s The Poems of Taliesin followed in 1968, and the National Library of Wales shows its pages in colour online.[[cite:bk-taliesin-wiki]]",
+    "J. Gwenogvryn Evans printed a facsimile and text of the book in 1910, line for line as the scribe wrote it, and the National Library of Wales shows its pages online.[[cite:tl-evans10,g10-dwb-taliesin,nlw-taliesin]]",
 ], cy=[
     "## Deuddeg cân Taliesin",
-    "O’r holl gerddi yn y llyfr, derbynnir deuddeg, Canu Taliesin, yn waith y Taliesin hanesyddol. Ymhlith y lleill mae Marwnad Cunedda ac Armes Prydein Fawr, proffwydoliaeth o’r ddegfed ganrif.[[cite:bk-taliesin-wiki]]",
+    "O’r holl gerddi yn y llyfr, derbynnir tua dwsin, Canu Taliesin, i Urien, ei fab Owain, Gwallawg a Chynan Garwyn, yn waith y Taliesin hanesyddol. Ymhlith y lleill mae Marwnad Cunedda ac Armes Prydein Fawr, proffwydoliaeth o’r ddegfed ganrif.[[cite:g10-dwb-taliesin,tl-evans10,armes-williams]]",
     "## Ei ddarllen heddiw",
-    "Argraffodd J. Gwenogvryn Evans ffacsimili a thestun o’r llyfr yn 1910, dilynodd The Poems of Taliesin Ifor Williams yn 1968, ac mae Llyfrgell Genedlaethol Cymru yn dangos ei dudalennau mewn lliw ar-lein.[[cite:bk-taliesin-wiki]]",
+    "Argraffodd J. Gwenogvryn Evans ffacsimili a thestun o’r llyfr yn 1910, llinell am linell fel yr ysgrifennodd y copïydd ef, ac mae Llyfrgell Genedlaethol Cymru yn dangos ei dudalennau ar-lein.[[cite:tl-evans10,g10-dwb-taliesin,nlw-taliesin]]",
 ])
 
 ADD["red"] = dict(en=[
     "## Hergest Court",
-    "The book takes its name from the colour of its leather binding and from Hergest Court, its home from the late 1400s to the early 1600s. No original binding survives today.[[cite:bk-red-wiki]]",
+    "The book is named after its old home, Hergest in Herefordshire. Its binding today is of red morocco leather, put on it in 1851, and in 1701 it was given to Jesus College, Oxford.[[cite:g19-evans-redbook]]",
     "## Every page in colour",
-    "The scholar Daniel Huws called it ‘by far the heaviest of the medieval books in Welsh’. J. Gwenogvryn Evans printed The Poetry in the Red Book of Hergest in 1911, and now every page can be seen in full colour on Digital Bodleian.[[cite:bk-red-wiki]]",
+    "The scholar Daniel Huws called it ‘by far the heaviest of the medieval books in Welsh’. J. Gwenogvryn Evans printed The Poetry in the Red Book of Hergest in 1911, and now every page can be seen on Digital Bodleian.[[cite:g19-rhyddiaith-redbook-en,rb-evans,g11-bodleian-redbook]]",
 ], cy=[
     "## Llys Hergest",
-    "Cafodd y llyfr ei enw o liw ei rwymiad lledr ac o Lys Hergest, ei gartref o ddiwedd y 1400au hyd ddechrau’r 1600au. Nid oes dim o’r rhwymiad gwreiddiol wedi goroesi heddiw.[[cite:bk-red-wiki]]",
+    "Mae’r llyfr wedi’i enwi ar ôl ei hen gartref, Hergest yn Swydd Henffordd. Lledr morocco coch a roddwyd arno yn 1851 yw ei rwymiad heddiw, ac yn 1701 fe’i rhoddwyd i Goleg Iesu, Rhydychen.[[cite:g19-evans-redbook]]",
     "## Pob tudalen mewn lliw",
-    "Galwodd yr ysgolhaig Daniel Huws ef y trymaf o bell ffordd o lyfrau canoloesol Cymraeg. Argraffodd J. Gwenogvryn Evans The Poetry in the Red Book of Hergest yn 1911, a heddiw gellir gweld pob tudalen mewn lliw llawn ar Digital Bodleian.[[cite:bk-red-wiki]]",
+    "Galwodd yr ysgolhaig Daniel Huws ef y trymaf o bell ffordd o lyfrau canoloesol Cymraeg. Argraffodd J. Gwenogvryn Evans The Poetry in the Red Book of Hergest yn 1911, a heddiw gellir gweld pob tudalen ar Digital Bodleian.[[cite:g19-rhyddiaith-redbook-en,rb-evans,g11-bodleian-redbook]]",
 ])
 
 ADD["white"] = dict(en=[
     "## Two books in one",
-    "The book takes its name from its white binding. It was divided in two in the Middle Ages: Peniarth 5, once the first part, holds religious writing translated mostly from Latin and French, among it saints’ Lives and a tale of Charlemagne, and Peniarth 4 holds the tales. Rhydderch himself lived until about 1400.[[cite:bk-white-wiki]]",
-    "## The copies",
-    "Before some of its text was lost, Richard Langford copied it in 1573. Thomas Wiliems made a copy in 1596, now in the British Library, and John Jones of Gellilyfdy made another in 1607, now Peniarth 111.[[cite:bk-white-wiki]]",
+    "By the late sixteenth century the book was known as Llyfr Gwyn Rhydderch, the White Book of Rhydderch. It is kept today in two parts, Peniarth 4 and Peniarth 5. Besides the tales it holds Welsh translations of religious writing, saints’ Lives and tales of Charlemagne, with early poetry and triads. Rhydderch himself was still serving as a judge of Welsh law in 1392.[[cite:g19-dwb-rhydderch,g11-dwb-rhydderch,nlw-white]]",
+    "## From house to house",
+    "Over the centuries the book passed from house to house in Wales. In later days it was at Rhiwedog, and then with John Jones of Gellilyfdy, who gathered poems from many sources into his own books, before it came to Hengwrt and to Peniarth.[[cite:nlw-white,wt-nlw-pen112]]",
 ], cy=[
     "## Dau lyfr yn un",
-    "Cafodd y llyfr ei enw o’i rwymiad gwyn. Fe’i rhannwyd yn ddau yn yr Oesoedd Canol: mae Peniarth 5, y rhan gyntaf unwaith, yn dal ysgrifau crefyddol a gyfieithwyd yn bennaf o’r Lladin a’r Ffrangeg, yn eu plith bucheddau saint a stori am Siarlymaen, a Pheniarth 4 yn dal y storïau. Bu Rhydderch ei hun fyw hyd tua 1400.[[cite:bk-white-wiki]]",
-    "## Y copïau",
-    "Cyn colli peth o’i destun, copïodd Richard Langford ef yn 1573. Gwnaeth Thomas Wiliems gopi yn 1596, sydd yn y Llyfrgell Brydeinig heddiw, a gwnaeth John Jones o Gellilyfdy un arall yn 1607, sef Peniarth 111.[[cite:bk-white-wiki]]",
+    "Erbyn diwedd yr unfed ganrif ar bymtheg gelwid y llyfr yn Llyfr Gwyn Rhydderch. Fe’i cedwir heddiw mewn dwy ran, Peniarth 4 a Pheniarth 5. Heblaw’r storïau mae’n dal cyfieithiadau Cymraeg o ysgrifau crefyddol, bucheddau saint a storïau am Siarlymaen, gyda hen farddoniaeth a thrioedd. Roedd Rhydderch ei hun yn dal i wasanaethu fel dosbarthwr cyfraith Cymru yn 1392.[[cite:g19-dwb-rhydderch,g11-dwb-rhydderch,nlw-white]]",
+    "## O dŷ i dŷ",
+    "Dros y canrifoedd aeth y llyfr o dŷ i dŷ yng Nghymru. Yn ddiweddarach bu yn Rhiwedog, ac yna gyda John Jones o Gellilyfdy, a gasglodd gerddi o lawer ffynhonnell i’w lyfrau ei hun, cyn dod i’r Hengwrt ac i Beniarth.[[cite:nlw-white,wt-nlw-pen112]]",
 ])
 
 ADD["hendregadredd"] = dict(en=[
-    "## Found in a bedroom cupboard",
-    "In 1910 the book was found in a cupboard in a disused bedroom at Hendregadredd. Inside was a note by Archdeacon Richard Newcombe: ‘I have long been in possession of this Welsh MS. but forget where or how I obtained it.’[[cite:bk-hendregadredd-wiki]]",
-    "## A copy that kept its poems alive",
-    "In 1617 John Davies of Mallwyd copied parts of it, and his copy was used for the Myvyrian Archaiology while the book itself was lost. It has 130 leaves of vellum, 21 cm by 15.5 cm, and every page can now be seen in colour online.[[cite:bk-hendregadredd-wiki]]",
+    "## Found in a wardrobe",
+    "In 1910 the book came to light at Hendregadredd, a house near Porthmadog, found, it was said, ‘in an old bachelor’s wardrobe in a disused bedroom’.[[cite:nlw-hendregadredd,huws-hmc]] It had once been in Robert Vaughan’s library at Hengwrt, but in the eighteenth century, when that library was badly neglected, it was borrowed, if not stolen, and never came back.[[cite:huws-hmc]]",
+    "## A book made in three stages",
+    "Around 1300 a compiler, whom scholars call Alpha, gave each of the Poets of the Princes his own quires, from Meilyr, poet of Gruffudd ap Cynan, down to 1282. Other scribes filled them out in the next quarter-century, and later twenty more, in a lay household whose poems were for Ieuan Llwyd ab Ieuan of Llangeitho and his wife Angharad in the 1330s, filled the last blank leaves. Daniel Huws called it the most valuable record of handwriting from the Welsh Middle Ages.[[cite:huws-hmc]]",
 ], cy=[
-    "## Wedi’i gael mewn cwpwrdd llofft",
-    "Yn 1910 cafwyd y llyfr mewn cwpwrdd mewn ystafell wely segur yn Hendregadredd. Ynddo roedd nodyn gan yr Archddiacon Richard Newcombe yn dweud iddo fod yn berchen ar y llawysgrif Gymraeg ers tro, ond iddo anghofio ble a sut y’i cafodd.[[cite:bk-hendregadredd-wiki]]",
-    "## Copi a gadwodd ei gerddi’n fyw",
-    "Yn 1617 copïodd John Davies o Fallwyd rannau ohono, a defnyddiwyd ei gopi ar gyfer y Myvyrian Archaiology tra oedd y llyfr ei hun ar goll. Mae ganddo 130 o ddail memrwn, 21 cm wrth 15.5 cm, a gellir gweld pob tudalen mewn lliw ar-lein heddiw.[[cite:bk-hendregadredd-wiki]]",
+    "## Wedi’i gael mewn wardrob",
+    "Yn 1910 daeth y llyfr i’r golwg yn Hendregadredd, tŷ ger Porthmadog, wedi’i gael, meddid, ‘yn wardrob hen lanc mewn ystafell wely segur’.[[cite:nlw-hendregadredd,huws-hmc]] Bu unwaith yn llyfrgell Robert Vaughan yn yr Hengwrt, ond yn y ddeunawfed ganrif, pan esgeuluswyd y llyfrgell honno’n fawr, fe’i benthyciwyd, os nad ei ddwyn, ac ni ddaeth yn ôl.[[cite:huws-hmc]]",
+    "## Llyfr a wnaed mewn tri cham",
+    "Tua 1300 neilltuodd casglwr, y mae ysgolheigion yn ei alw’n Alpha, ei blygion ei hun i bob un o Feirdd y Tywysogion, o Feilyr, bardd Gruffudd ap Cynan, hyd 1282. Llanwodd copïwyr eraill hwy yn y chwarter canrif nesaf, ac yn ddiweddarach llanwodd ugain arall y dail gwag olaf, ar aelwyd leyg yr oedd ei cherddi i Ieuan Llwyd ab Ieuan o Langeitho a’i wraig Angharad yn y 1330au. Galwodd Daniel Huws ef y cofnod mwyaf gwerthfawr o lawysgrifen Oesoedd Canol Cymru.[[cite:huws-hmc]]",
 ])
 
 ADD["llandaf"] = dict(en=[
-    "## Christ in Majesty",
-    "A gilt-bronze figure of Christ in Majesty, 17.1 cm tall, was set on its cover in the mid-1200s. Neil Stratford of the British Museum called it ‘a unique survival of major English bronze-casting’ of its age, and since 1981 it has been kept in a box of its own. Robert Davies of Gwysaney had the book rebound in 1696, and the date is set in brass nails on its upper board.[[cite:bk-llandaf-wiki]]",
+    "## The figure on the cover",
+    "The book is bound in oak boards, and on its cover is a bronze figure in high relief. An old catalogue of the Hengwrt books in the 1650s called it ‘Teilio’s picture in brass on the lid’, and John Gwenogvryn Evans too thought it more likely Teilo than Christ, holding a book that may stand for Teilo’s Book, the old name of the manuscript. Robert Davies of Llanerch and Gwysaney had the book rebound in 1696, and the date is set in small brass nails on its cover.[[cite:g04-evans-llandav-pref]]",
     "## Braint Teilo and the scholars",
-    "Braint Teilo, the Privilege of Teilo, is written in Middle Welsh with a Latin version beside it, and its spelling shows it is older than the copy. John Rhys and J. Gwenogvryn Evans printed The Text of the Book of Llan Dâv in 1893, and Wendy Davies studied its charters in The Llandaff Charters in 1980.[[cite:bk-llandaf-wiki]]",
+    "Braint Teilo, the Privilege of Teilo, is written in Welsh, and John Gwenogvryn Evans held that no one in Geoffrey of Monmouth’s day could have written the Welsh of it, or of the boundaries of the lands. Evans printed The Text of the Book of Llan Dâv between 1890 and 1893, with John Rhys reading the original beside him.[[cite:g07-evans-llandav,g04-evans-llandav-pref]]",
 ], cy=[
-    "## Crist mewn Mawrhydi",
-    "Gosodwyd delw efydd euraid o Grist mewn Mawrhydi, 17.1 cm o uchder, ar ei glawr yng nghanol y 1200au. Galwodd Neil Stratford o’r Amgueddfa Brydeinig hi’n enghraifft unigryw o gastio efydd mawr Seisnig ei chyfnod, ac ers 1981 fe’i cedwir mewn blwch ei hun. Ailrwymwyd y llyfr i Robert Davies o Wysane yn 1696, a gosodwyd y dyddiad mewn hoelion pres ar ei fwrdd uchaf.[[cite:bk-llandaf-wiki]]",
+    "## Y ddelw ar y clawr",
+    "Mae’r llyfr wedi’i rwymo mewn byrddau derw, ac ar ei glawr mae delw efydd mewn cerfwedd uchel. Galwodd hen gatalog o lyfrau Hengwrt yn y 1650au hi’n ‘Teilio’s picture in brass on the lid’, ac roedd John Gwenogvryn Evans yntau’n credu mai Teilo yn hytrach na Christ oedd hi, yn dal llyfr a all fod yn arwydd o Lyfr Teilo, hen enw’r llawysgrif. Ailrwymwyd y llyfr i Robert Davies o Lannerch a Gwysane yn 1696, a gosodwyd y dyddiad mewn hoelion pres bach ar ei glawr.[[cite:g04-evans-llandav-pref]]",
     "## Braint Teilo a’r ysgolheigion",
-    "Mae Braint Teilo wedi’i ysgrifennu mewn Cymraeg Canol gyda fersiwn Lladin wrth ei ochr, ac mae ei orgraff yn dangos ei fod yn hŷn na’r copi. Argraffodd John Rhys a J. Gwenogvryn Evans The Text of the Book of Llan Dâv yn 1893, ac astudiodd Wendy Davies ei siartrau yn The Llandaff Charters yn 1980.[[cite:bk-llandaf-wiki]]",
+    "Mae Braint Teilo wedi’i ysgrifennu yn Gymraeg, a daliai John Gwenogvryn Evans na allai neb yn oes Sieffre o Fynwy fod wedi ysgrifennu ei Chymraeg, na Chymraeg ffiniau’r tiroedd. Argraffodd Evans The Text of the Book of Llan Dâv rhwng 1890 a 1893, gyda John Rhys yn darllen y gwreiddiol wrth ei ochr.[[cite:g07-evans-llandav,g04-evans-llandav-pref]]",
 ])
 
 ADD["historia"] = dict(en=[
     "## The twelve battles of Arthur",
-    "In chapter 56 Arthur is the dux bellorum, the leader in battle, and his twelve battles are named: at the mouth of the Glein, four on the Dubglas in Linnuis, on the Bassas, in the forest of Celidon, at the fort of Guinnion, at the City of the Legion, on the Tribruit, on Mount Agned, and at Mount Badon, where 960 men fell in one charge.[[cite:bk-hb-wiki]]",
+    "In chapter 56 Arthur is the dux bellorum, the leader in battle, and his twelve battles are named: at the mouth of the Glein, four on the Dubglas in Linnuis, on the Bassas, in the forest of Celidon, at the fort of Guinnion, at the City of the Legion, on the Tribruit, on Mount Agned, and at Mount Badon, where 960 men fell in one charge.[[cite:g10-hb-fordham]]",
     "## The wonders of Britain",
-    "With the History travel the Mirabilia, the Wonders of Britain, thirteen marvels of the island and more of Anglesey and Ireland; one is the print of the paw of Arthur’s hound Cabal on a stone in Buellt. At least five old manuscripts keep the History, and it was also put into Irish as the Lebor Bretnach.[[cite:bk-hb-wiki]]",
+    "With the History travel the Mirabilia, the Wonders of Britain. One is in the region called Buellt: the print of the paw of Arthur’s hound Cabal, left on a stone when he hunted the boar Troynt, under a cairn that Arthur raised and called Carn Cabal. Another wonder is a tomb in Ercing.[[cite:g10-hb-fordham]]",
 ], cy=[
     "## Deuddeg brwydr Arthur",
-    "Ym mhennod 56 Arthur yw’r dux bellorum, yr arweinydd mewn brwydr, ac enwir ei ddeuddeg brwydr: yn aber y Glein, pedair ar y Dubglas yn Linnuis, ar y Bassas, yng nghoed Celidon, yng nghaer Guinnion, yn Ninas y Lleng, ar y Tribruit, ar Fynydd Agned, ac ar Fynydd Baddon, lle cwympodd 960 o wŷr mewn un rhuthr.[[cite:bk-hb-wiki]]",
+    "Ym mhennod 56 Arthur yw’r dux bellorum, yr arweinydd mewn brwydr, ac enwir ei ddeuddeg brwydr: yn aber y Glein, pedair ar y Dubglas yn Linnuis, ar y Bassas, yng nghoed Celidon, yng nghaer Guinnion, yn Ninas y Lleng, ar y Tribruit, ar Fynydd Agned, ac ar Fynydd Baddon, lle cwympodd 960 o wŷr mewn un rhuthr.[[cite:g10-hb-fordham]]",
     "## Rhyfeddodau Prydain",
-    "Gyda’r Hanes daw’r Mirabilia, Rhyfeddodau Prydain, tri rhyfeddod ar ddeg yr ynys a rhagor o Fôn ac Iwerddon; un yw ôl pawen Cabal, ci Arthur, ar garreg ym Muellt. Mae o leiaf bum hen lawysgrif yn cadw’r Hanes, a chafodd ei roi yn Wyddeleg hefyd fel y Lebor Bretnach.[[cite:bk-hb-wiki]]",
+    "Gyda’r Hanes daw’r Mirabilia, Rhyfeddodau Prydain. Mae un yn y wlad a elwir Buellt: ôl pawen Cabal, ci Arthur, a adawyd ar garreg pan oedd yn hela’r baedd Troynt, dan garnedd a gododd Arthur ac a alwodd yn Garn Cabal. Rhyfeddod arall yw bedd yn Erging.[[cite:g10-hb-fordham]]",
 ])
 
 ADD["annales"] = dict(en=[
-    "## The Whitland chronicles",
-    "Two more chronicles of the same family, the D and E texts, were written at the Cistercian abbey of Whitland in the later 1200s and are kept today in Exeter Cathedral Library. One runs to 1285, and the other, the Cronica de Wallia, covers the years 1190 to 1266.[[cite:bk-annales-wiki]]",
+    "## The Whitland chronicle",
+    "Another chronicle of the same family was put together at the Cistercian abbey of Whitland in the later 1200s, and it is kept today in Exeter Cathedral Library. It is the Cronica de Wallia, and it covers the years 1190 to 1266. A further version, ending in 1286, was probably compiled at Neath Abbey.[[cite:g10-mw-whitland,g10-mw-neath]]",
     "## In print",
-    "John Williams ab Ithel printed the annals in 1860, Egerton Phillimore published the A text with the Old Welsh genealogies in Y Cymmrodor in 1888, and David Dumville set the A, B and C texts side by side in 2002.[[cite:bk-annales-wiki]]",
+    "John Williams ab Ithel printed the annals in the Rolls Series in 1860, and the oldest copy, from the Harleian manuscript 3859, was printed in Y Cymmrodor in 1888.[[cite:g10-lloyd1,g10-ac]]",
 ], cy=[
-    "## Croniclau Hendy-gwyn",
-    "Ysgrifennwyd dau gronicl arall o’r un teulu, testunau D ac E, yn abaty Sistersaidd Hendy-gwyn yn niwedd y 1200au, ac fe’u cedwir heddiw yn Llyfrgell Eglwys Gadeiriol Caerwysg. Mae un yn rhedeg hyd 1285, a’r llall, y Cronica de Wallia, yn cwmpasu’r blynyddoedd 1190 i 1266.[[cite:bk-annales-wiki]]",
+    "## Cronicl Hendy-gwyn",
+    "Lluniwyd cronicl arall o’r un teulu yn abaty Sistersaidd Hendy-gwyn yn niwedd y 1200au, ac fe’i cedwir heddiw yn Llyfrgell Eglwys Gadeiriol Caerwysg. Y Cronica de Wallia yw hwnnw, ac mae’n cwmpasu’r blynyddoedd 1190 i 1266. Lluniwyd fersiwn arall, sy’n gorffen yn 1286, yn abaty Castell-nedd yn ôl pob tebyg.[[cite:g10-mw-whitland,g10-mw-neath]]",
     "## Mewn print",
-    "Argraffodd John Williams ab Ithel yr anodau yn 1860, cyhoeddodd Egerton Phillimore destun A gyda’r achau Hen Gymraeg yn Y Cymmrodor yn 1888, a gosododd David Dumville destunau A, B ac C ochr yn ochr yn 2002.[[cite:bk-annales-wiki]]",
+    "Argraffodd John Williams ab Ithel yr anodau yng nghyfres y Rolls yn 1860, ac argraffwyd y copi hynaf, o lawysgrif Harley 3859, yn Y Cymmrodor yn 1888.[[cite:g10-lloyd1,g10-ac]]",
 ])
 
 ADD["llandeilo"] = dict(en=[
     "## A great book of the gospels",
-    "Its pages are 30.8 cm by 23.5 cm, and it holds Matthew, Mark and the first part of Luke. The art historian Peter Lord dates it to about 730, and three of the notes in its margins name lands within fifteen miles of Llandeilo Fawr.[[cite:bk-chad-wiki]]",
+    "It has 236 leaves, written in Latin in the style of Lindisfarne. The art historian Peter Lord dates it to about 730, and other notes in its margins name lands within fifteen miles of Llandeilo Fawr.[[cite:g10-lichfieldlive-chad,g03-llandeilo-gospels,g11-lichfield-chad]]",
     "## Writing scratched in the vellum",
-    "Roger Powell rebound the book in 1962, and it has been on show to the public since 1982. In 2010 Bill Endres began to photograph every page, and in 2014 he came back to capture the faint writing scratched into the vellum with a dry point.[[cite:bk-chad-wiki]]",
+    "Its pages were flattened, treated and rebound in 1962, and it is usually on show in the Chapter House of Lichfield Cathedral. In 2010 Bill Endres of the University of Kentucky photographed every page, and in 2014 he came back to capture the faint writing scratched into the vellum with a stylus but no ink.[[cite:g10-uky-chad,g10-lichfieldlive-chad]]",
 ], cy=[
     "## Llyfr mawr yr efengylau",
-    "Mae ei dudalennau’n 30.8 cm wrth 23.5 cm, ac mae’n dal Mathew, Marc a rhan gyntaf Luc. Dyddia’r hanesydd celf Peter Lord ef i tua 730, ac mae tri o’r nodiadau ar ei ymylon yn enwi tiroedd o fewn pymtheng milltir i Landeilo Fawr.[[cite:bk-chad-wiki]]",
+    "Mae ganddo 236 o ddail, wedi’u hysgrifennu mewn Lladin yn null Lindisfarne. Dyddia’r hanesydd celf Peter Lord ef i tua 730, ac mae nodiadau eraill ar ei ymylon yn enwi tiroedd o fewn pymtheng milltir i Landeilo Fawr.[[cite:g10-lichfieldlive-chad,g03-llandeilo-gospels,g11-lichfield-chad]]",
     "## Ysgrifen wedi’i chrafu yn y memrwn",
-    "Ailrwymodd Roger Powell y llyfr yn 1962, ac mae i’w weld gan y cyhoedd ers 1982. Yn 2010 dechreuodd Bill Endres dynnu llun o bob tudalen, ac yn 2014 daeth yn ôl i ddal yr ysgrifen wan a grafwyd yn y memrwn â phin sych.[[cite:bk-chad-wiki]]",
+    "Cafodd ei dudalennau eu gwastatáu, eu trin a’u hailrwymo yn 1962, ac fel arfer mae i’w weld yn Nhŷ’r Cabidwl yn Eglwys Gadeiriol Caerlwytgoed. Yn 2010 tynnodd Bill Endres o Brifysgol Kentucky lun o bob tudalen, ac yn 2014 daeth yn ôl i ddal yr ysgrifen wan a grafwyd yn y memrwn â phin heb inc.[[cite:g10-uky-chad,g10-lichfieldlive-chad]]",
 ])
 
 ADD["juvencus"] = dict(en=[
     "## The scribes",
-    "More than ten scribes worked on the book in Wales about the year 900. One had the Irish name Nuadu, and another hid his Welsh name, Cemelliauc, in Greek letters.[[cite:bk-juvencus-wiki]]",
+    "More than ten scribes worked on the book in Wales in the late ninth century and the century after. The main scribe had the Irish name Núadu, and another hid a Welsh name, Cymelliauc, in a code written in Greek letters.[[cite:g30-cul-juvencus]]",
     "## Ifor Williams and the englynion",
-    "Ifor Williams published the two poems in 1933 as ‘Tri Englyn y Juvencus’ and ‘Naw Englyn y Juvencus’, the three englynion and the nine. The whole book can now be seen online at Cambridge University Library.[[cite:bk-juvencus-wiki]]",
+    "The two poems are known as the Juvencus Three and the Juvencus Nine, ‘Tri Englyn y Juvencus’ and ‘Naw Englyn y Juvencus’, the earliest pieces of verse in Old Welsh. Edward Lhuyd once cut the three from the margins, but they were found among his papers and put back, and since 2015 the whole book can be seen online in the Cambridge Digital Library.[[cite:g30-cul-juvencus]]",
 ], cy=[
     "## Y copïwyr",
-    "Bu mwy na deg copïydd yn gweithio ar y llyfr yng Nghymru tua’r flwyddyn 900. Roedd gan un yr enw Gwyddeleg Nuadu, a chuddiodd un arall ei enw Cymraeg, Cemelliauc, mewn llythrennau Groeg.[[cite:bk-juvencus-wiki]]",
+    "Bu mwy na deg copïydd yn gweithio ar y llyfr yng Nghymru ddiwedd y nawfed ganrif a’r ganrif wedyn. Roedd gan y prif gopïydd yr enw Gwyddeleg Núadu, a chuddiodd un arall enw Cymraeg, Cymelliauc, mewn cod wedi’i ysgrifennu mewn llythrennau Groeg.[[cite:g30-cul-juvencus]]",
     "## Ifor Williams a’r englynion",
-    "Cyhoeddodd Ifor Williams y ddwy gerdd yn 1933 fel ‘Tri Englyn y Juvencus’ a ‘Naw Englyn y Juvencus’. Gellir gweld y llyfr cyfan ar-lein heddiw yn Llyfrgell Prifysgol Caergrawnt.[[cite:bk-juvencus-wiki]]",
+    "Gelwir y ddwy gerdd yn ‘Tri Englyn y Juvencus’ a ‘Naw Englyn y Juvencus’, y darnau cynharaf o farddoniaeth yn yr Hen Gymraeg. Torrodd Edward Lhuyd y tri englyn o’r ymylon unwaith, ond cafwyd hwy ymhlith ei bapurau a’u rhoi’n ôl, ac er 2015 gellir gweld y llyfr cyfan ar-lein yn Llyfrgell Ddigidol Caergrawnt.[[cite:g30-cul-juvencus]]",
 ])
 
 ADD["laws"] = dict(en=[
     "## The law of the wife",
-    "The law of Hywel looked after women. A wife who found her husband with another woman was paid six score pence the first time and a pound the second, and the third time she could divorce him. After seven years of marriage she had a right to half of all they owned together.[[cite:bk-hywel-wiki]]",
-    "## Aneurin Owen and Whitland",
-    "Aneurin Owen printed the laws in 1841 as Ancient Laws and Institutes of Wales, and he was the first to name their three families. At Whitland the Hywel Dda Centre and its garden remember the gathering at the White House on the Taf, and the last case recorded under the law of Wales, about land in Carmarthenshire, was heard in 1540.[[cite:bk-hywel-wiki]]",
+    "The law of Hywel looked after women. The first seven years of a marriage were counted a trial. After seven years a couple could part, and all they owned was split half and half, with the law laying down who got what, so that a wife would not be left with nothing.[[cite:g30-bbc-hywel2012]]",
+    "## Aneurin Owen and the long life of the law",
+    "Aneurin Owen printed the laws in 1841 as Ancient Laws and Institutes of Wales, with an English translation, and he was the first to tell apart their three families, of Gwynedd, Dyfed and Gwent. The laws of Hywel lasted in Wales until the middle of the 1500s, and about forty manuscripts of them survive at the National Library.[[cite:g05-dwb-aneurinowen,g30-bbc-hywel2012]]",
 ], cy=[
     "## Cyfraith y wraig",
-    "Roedd cyfraith Hywel yn gofalu am fenywod. Câi gwraig a ddaliai ei gŵr gyda menyw arall chwe ugain ceiniog y tro cyntaf a phunt yr ail, a’r trydydd tro gallai ei ysgaru. Wedi saith mlynedd o briodas roedd ganddi hawl i hanner popeth a oedd ganddynt gyda’i gilydd.[[cite:bk-hywel-wiki]]",
-    "## Aneurin Owen a Hendy-gwyn",
-    "Argraffodd Aneurin Owen y cyfreithiau yn 1841 fel Ancient Laws and Institutes of Wales, a fe oedd y cyntaf i enwi eu tri theulu. Yn Hendy-gwyn mae Canolfan Hywel Dda a’i gardd yn cofio’r cynulliad yn y Tŷ Gwyn ar Daf, a chlywyd yr achos olaf a gofnodwyd dan gyfraith Cymru, am dir yn Sir Gaerfyrddin, yn 1540.[[cite:bk-hywel-wiki]]",
+    "Roedd cyfraith Hywel yn gofalu am fenywod. Cyfrifid saith mlynedd gyntaf priodas yn gyfnod prawf. Wedi saith mlynedd gallai pâr wahanu, a rhennid popeth a oedd ganddynt hanner a hanner, gyda’r gyfraith yn pennu pwy a gâi beth, fel na fyddai gwraig yn cael ei gadael heb ddim.[[cite:g30-bbc-hywel2012]]",
+    "## Aneurin Owen a hir oes y gyfraith",
+    "Argraffodd Aneurin Owen y cyfreithiau yn 1841 fel Ancient Laws and Institutes of Wales, gyda chyfieithiad Saesneg, a fe oedd y cyntaf i wahaniaethu rhwng eu tri theulu, Gwynedd, Dyfed a Gwent. Parhaodd cyfraith Hywel yng Nghymru hyd ganol y 1500au, ac mae tua deugain llawysgrif ohoni wedi goroesi yn y Llyfrgell Genedlaethol.[[cite:g05-dwb-aneurinowen,g30-bbc-hywel2012]]",
 ])
 
 # ---------- batch 2: chronicles, collections and the printed books ----------
@@ -230,26 +230,26 @@ CITES["bk-myvyrian-wiki"] = wp("Myvyrian Archaiology of Wales", "Myvyrian_Archai
 
 ADD["brut-tywysogion"] = dict(en=[
     "## What the chronicle notices",
-    "The Peniarth version begins in 682 with the death of Cadwaladr and runs on to 1332. Its first entries are short, with deaths, eclipses, plagues and earthquakes; later they grow full and rich. Under 768 it records how Elfodd, bishop of Bangor, brought the Easter of the Welsh church into line with Rome.[[cite:bk-brut-tyw-wiki]]",
-    "## Llanbadarn and Strata Florida",
-    "The chronicle follows above all the rulers of Gwynedd, Powys and Deheubarth, with news from England, Ireland, Scotland, Brittany and sometimes France. Its Latin annals may have been kept at Llanbadarn Fawr in the eleventh century, before Strata Florida took up the work.[[cite:bk-brut-tyw-wiki]]",
+    "The chronicle begins in 681, the year of the great mortality, when Cadwaladr died at Rome, and one copy runs on to 1332. Its first entries are short, with deaths, plagues, an earthquake and a moon turned to blood; later they grow full and rich. Under 768 it records how the Easter of the Britons was changed at the command of Elfodd, a man of God.[[cite:g30-brut-ithel]]",
+    "## Strata Florida",
+    "The chronicle follows above all the rulers of Gwynedd, Powys and Deheubarth, with news of the Saxons, Ireland, Brittany and France. It is the Welsh translation of a lost Latin chronicle of the princes, and its editor, John Williams ab Ithel, judged from the chronicle itself that it was kept at the abbey of Strata Florida.[[cite:nlw-chronicle,g30-brut-ithel]]",
 ], cy=[
     "## Beth mae’r cronicl yn ei nodi",
-    "Mae fersiwn Peniarth yn dechrau yn 682 â marwolaeth Cadwaladr ac yn rhedeg hyd 1332. Mae ei gofnodion cyntaf yn fyr, gyda marwolaethau, diffygion, pla a daeargrynfeydd; yn ddiweddarach maent yn llawn a chyfoethog. Dan 768 mae’n cofnodi sut y daeth Elfodd, esgob Bangor, â Phasg eglwys Cymru i gytuno â Rhufain.[[cite:bk-brut-tyw-wiki]]",
-    "## Llanbadarn ac Ystrad Fflur",
-    "Mae’r cronicl yn dilyn rheolwyr Gwynedd, Powys a Deheubarth yn anad dim, gyda newyddion o Loegr, Iwerddon, yr Alban, Llydaw ac weithiau Ffrainc. Efallai i’w anodau Lladin gael eu cadw yn Llanbadarn Fawr yn yr unfed ganrif ar ddeg, cyn i Ystrad Fflur ymgymryd â’r gwaith.[[cite:bk-brut-tyw-wiki]]",
+    "Mae’r cronicl yn dechrau yn 681, blwyddyn y farwolaeth fawr, pan fu farw Cadwaladr yn Rhufain, ac mae un copi’n rhedeg hyd 1332. Mae ei gofnodion cyntaf yn fyr, gyda marwolaethau, pla, daeargryn a lleuad wedi troi’n waed; yn ddiweddarach maent yn llawn a chyfoethog. Dan 768 mae’n cofnodi sut y newidiwyd Pasg y Brytaniaid drwy orchymyn Elfodd, gŵr Duw.[[cite:g30-brut-ithel]]",
+    "## Ystrad Fflur",
+    "Mae’r cronicl yn dilyn rheolwyr Gwynedd, Powys a Deheubarth yn anad dim, gyda newyddion am y Saeson, Iwerddon, Llydaw a Ffrainc. Cyfieithiad Cymraeg yw o gronicl Lladin coll am y tywysogion, a barnodd ei olygydd, John Williams ab Ithel, o’r cronicl ei hun mai yn abaty Ystrad Fflur y’i cadwyd.[[cite:nlw-chronicle,g30-brut-ithel]]",
 ])
 
 ADD["brut-brenhinedd"] = dict(en=[
-    "## Sixty copies, six families",
-    "About sixty versions of the Brut survive, the oldest from the middle of the 1200s. Brynley F. Roberts sorts them into six families: Dingestow, Peniarth 44, Llanstephan 1, Peniarth 21, Cotton Cleopatra and Brut Tysilio. Peniarth 44 is the first to set the tale of Lludd and Llefelys inside the history, and Brut Dingestow, of the later 1200s, may come from Gwynedd.[[cite:bk-brut-bren-wiki]]",
+    "## Nine early copies",
+    "Geoffrey’s History was soon turned into Welsh as Brut y Brenhinedd, by three different translators, and nine Welsh copies older than the end of the fourteenth century survive. One of the oldest, Llanstephan 1 in the National Library, was written in the second quarter of the 1200s by three scribes of the same school, and the hand of one of them also forms part of Peniarth 44; it holds the earliest copy of the tale of Lludd and Llefelys. Later the Brut was copied into the Red Book of Hergest and the Black Book of Basingwerk.[[cite:g07-dwb-geoffrey,nlw-llst1,g01-guest-lludd,g11-rhyddiaith-redbook,nlw-basingwerk]]",
     "## Into print",
-    "The Brut was printed in the Myvyrian Archaiology between 1801 and 1807, Peter Roberts put it into English in 1811, and Henry Lewis edited Brut Dingestow in 1942.[[cite:bk-brut-bren-wiki]]",
+    "The Brut was printed in the Myvyrian Archaiology in 1801, Peter Roberts put it into English as The Chronicles of the Kings of Britain in 1811, and Henry Lewis edited Brut Dingestow in 1942.[[cite:pv-myfyr-dwb,g30-dwb-proberts,g30-dwb-hlewis]]",
 ], cy=[
-    "## Trigain copi, chwe theulu",
-    "Erys tua thrigain fersiwn o’r Brut, yr hynaf o ganol y 1200au. Mae Brynley F. Roberts yn eu rhannu’n chwe theulu: Dingestow, Peniarth 44, Llanstephan 1, Peniarth 21, Cotton Cleopatra a Brut Tysilio. Peniarth 44 yw’r cyntaf i osod stori Lludd a Llefelys yn yr hanes, ac efallai fod Brut Dingestow, o ddiwedd y 1200au, yn dod o Wynedd.[[cite:bk-brut-bren-wiki]]",
+    "## Naw copi cynnar",
+    "Trowyd Hanes Sieffre yn fuan i’r Gymraeg fel Brut y Brenhinedd, gan dri chyfieithydd gwahanol, ac erys naw copi Cymraeg sy’n hŷn na diwedd y bedwaredd ganrif ar ddeg. Un o’r hynaf yw Llansteffan 1 yn y Llyfrgell Genedlaethol, a ysgrifennwyd yn ail chwarter y 1200au gan dri chopïydd o’r un ysgol, ac mae llaw un ohonynt hefyd yn rhan o Peniarth 44; ynddo mae’r copi cynharaf o chwedl Lludd a Llefelys. Yn ddiweddarach copïwyd y Brut i Lyfr Coch Hergest a Llyfr Du Basing.[[cite:g07-dwb-geoffrey,nlw-llst1,g01-guest-lludd,g11-rhyddiaith-redbook,nlw-basingwerk]]",
     "## I brint",
-    "Argraffwyd y Brut yn y Myvyrian Archaiology rhwng 1801 a 1807, rhoddodd Peter Roberts ef yn Saesneg yn 1811, a golygodd Henry Lewis Brut Dingestow yn 1942.[[cite:bk-brut-bren-wiki]]",
+    "Argraffwyd y Brut yn y Myvyrian Archaiology yn 1801, rhoddodd Peter Roberts ef yn Saesneg fel The Chronicles of the Kings of Britain yn 1811, a golygodd Henry Lewis Brut Dingestow yn 1942.[[cite:pv-myfyr-dwb,g30-dwb-proberts,g30-dwb-hlewis]]",
 ])
 
 ADD["basingwerk"] = dict(en=[
@@ -265,83 +265,83 @@ ADD["basingwerk"] = dict(en=[
 ])
 
 ADD["peniarth"] = dict(en=[
-    "## Peniarth, Llanegryn",
-    "Peniarth is a mansion at Llanegryn, where W. W. E. Wynne kept the collection after 1859. Besides the Welsh treasures it holds two Latin copies of Geoffrey of Monmouth’s History of the Kings of Britain, and Sir John Williams gave it to the nation on the condition that the National Library be at Aberystwyth.[[cite:bk-peniarth-wiki]]",
+    "## From Hengwrt to Peniarth",
+    "Old books such as the Black Book of Carmarthen and the Book of Taliesin were kept first at Hengwrt, where Robert Vaughan bought the Book of Taliesin for his library, and then at Peniarth with W. W. E. Wynne. In 1898 Sir John Williams bought the right to the great Peniarth collection, meaning to give it to a National Library if the Library were placed at Aberystwyth. Aberystwyth was chosen in 1905, and in January 1909 he handed over the Peniarth manuscripts.[[cite:pi-sjw-dwb,g03-nlw-black,g10-mj-taliesin]]",
     "## The Hengwrt Chaucer",
-    "Peniarth 392D, the Hengwrt Chaucer, has 250 leaves decorated in blue, gold and pink. Linne Mooney identified its scribe as Adam Pinkhurst, a London scrivener, and before it came to Robert Vaughan it belonged to Fouke Dutton of Chester and Andrew Brereton. The Peniarth manuscripts are on UNESCO’s UK Memory of the World Register.[[cite:bk-hengwrt-wiki]]",
+    "The Hengwrt Chaucer is the earliest surviving copy of the Canterbury Tales. In 2004 Professor Linne Mooney identified its scribe as Adam Pinkhurst, a London scrivener, from the oath he signed on joining the Scriveners’ Company in the 1390s. The same Adam wrote the Ellesmere manuscript, and Chaucer himself, in a short poem, chided his scribe Adam for careless copying.[[cite:g30-ap-pinkhurst,g30-mooney-speculum]] This manuscript of the Canterbury Tales by Geoffrey Chaucer, the best-known English poet of the Middle Ages, is on UNESCO’s UK Memory of the World Register.[[cite:g22-walescom-nlw]]",
 ], cy=[
-    "## Peniarth, Llanegryn",
-    "Plasty yn Llanegryn yw Peniarth, lle cadwodd W. W. E. Wynne y casgliad wedi 1859. Yn ogystal â’r trysorau Cymraeg mae’n dal dau gopi Lladin o Hanes Brenhinoedd Prydain Sieffre o Fynwy, a rhoddodd Syr John Williams ef i’r genedl ar yr amod mai yn Aberystwyth y byddai’r Llyfrgell Genedlaethol.[[cite:bk-peniarth-wiki]]",
+    "## O’r Hengwrt i Beniarth",
+    "Cedwid hen lyfrau fel Llyfr Du Caerfyrddin a Llyfr Taliesin yn gyntaf yn yr Hengwrt, lle prynodd Robert Vaughan Lyfr Taliesin i’w lyfrgell, ac yna ym Mheniarth gyda W. W. E. Wynne. Yn 1898 prynodd Syr John Williams yr hawl i gasgliad mawr Peniarth, gyda’r bwriad o’i roi i Lyfrgell Genedlaethol pe gosodid y Llyfrgell yn Aberystwyth. Dewiswyd Aberystwyth yn 1905, ac ym mis Ionawr 1909 trosglwyddodd lawysgrifau Peniarth.[[cite:pi-sjw-dwb,g03-nlw-black,g10-mj-taliesin]]",
     "## Chaucer Hengwrt",
-    "Mae gan Peniarth 392D, Chaucer Hengwrt, 250 o ddail wedi’u haddurno mewn glas, aur a phinc. Nododd Linne Mooney mai Adam Pinkhurst, ysgrifwr o Lundain, oedd ei gopïydd, a chyn iddo ddod i Robert Vaughan roedd yn eiddo i Fouke Dutton o Gaer ac Andrew Brereton. Mae llawysgrifau Peniarth ar Gofrestr Cof y Byd UNESCO y Deyrnas Unedig.[[cite:bk-hengwrt-wiki]]",
+    "Chaucer Hengwrt yw’r copi hynaf sydd wedi goroesi o Chwedlau Caergaint. Yn 2004 dangosodd yr Athro Linne Mooney mai Adam Pinkhurst, ysgrifwr o Lundain, oedd ei gopïydd, o’r llw a lofnododd wrth ymuno â Chwmni’r Ysgrifwyr yn y 1390au. Yr un Adam a ysgrifennodd lawysgrif Ellesmere, ac mewn cerdd fer ceryddodd Chaucer ei hun ei gopïydd Adam am ei gopïo diofal.[[cite:g30-ap-pinkhurst,g30-mooney-speculum]] Mae’r llawysgrif hon o Chwedlau Caergaint gan Geoffrey Chaucer, bardd Saesneg enwocaf yr Oesoedd Canol, ar Gofrestr Cof y Byd UNESCO y Deyrnas Unedig.[[cite:g22-walescom-nlw]]",
 ])
 
 ADD["yny"] = dict(en=[
     "## Seventeen leaves",
     "It is a small quarto of seventeen leaves, printed by Edward Whitchurch, whose printer’s mark is in it. The book does not name its maker, but Bishop Richard Davies named Sir John Prise in his preface to the New Testament of 1567. Its calendar gives the farmer’s work month by month and the rules for finding Easter, and in 1902 Principal J. H. Davies published a careful copy of it.[[cite:bk-yny-nlw]]",
     "## Sir John Prise, defender of Britain’s story",
-    "Prise was knighted in 1547 and became secretary of the Council in the Marches in 1551. His Historiae Britannicae Defensio, published by his son in 1573, defended the history of Brutus and of King Arthur against Polydore Vergil, and his Description of Wales was printed in David Powel’s Historie of Cambria in 1584.[[cite:bk-prise-wiki]]",
+    "Prise was made secretary of the affairs of the Crown in Wales and the Marches in 1540, was knighted in 1547 and became a member of the Council in the Marches in 1551. His Historiae Britannicae Defensio, published by his son in 1573, defended the history of Brutus and of King Arthur against Polydore Vergil, and his Description of Wales was printed in David Powel’s Historie of Cambria in 1584.[[cite:pt-price-dwb]]",
 ], cy=[
     "## Dwy ddalen ar bymtheg",
     "Cwarto bach o ddwy ddalen ar bymtheg yw’r llyfr, a argraffwyd gan Edward Whitchurch, y mae ei nod argraffydd ynddo. Nid yw’r llyfr yn enwi ei wneuthurwr, ond enwodd yr Esgob Richard Davies Syr Siôn Prys yn ei ragair i Destament Newydd 1567. Mae ei galendr yn rhoi gwaith y ffermwr fesul mis a’r rheolau i ganfod y Pasg, ac yn 1902 cyhoeddodd y Prifathro J. H. Davies gopi gofalus ohono.[[cite:bk-yny-nlw]]",
     "## Syr Siôn Prys, amddiffynnwr hanes Prydain",
-    "Urddwyd Prys yn farchog yn 1547 a daeth yn ysgrifennydd Cyngor y Gororau yn 1551. Amddiffynnodd ei Historiae Britannicae Defensio, a gyhoeddwyd gan ei fab yn 1573, hanes Brutus a’r Brenin Arthur yn erbyn Polydore Vergil, ac argraffwyd ei Ddisgrifiad o Gymru yn Historie of Cambria David Powel yn 1584.[[cite:bk-prise-wiki]]",
+    "Gwnaed Prys yn ysgrifennydd materion y Goron yng Nghymru a’r Gororau yn 1540, fe’i hurddwyd yn farchog yn 1547 a daeth yn aelod o Gyngor y Gororau yn 1551. Amddiffynnodd ei Historiae Britannicae Defensio, a gyhoeddwyd gan ei fab yn 1573, hanes Brutus a’r Brenin Arthur yn erbyn Polydore Vergil, ac argraffwyd ei Ddisgrifiad o Gymru yn Historie of Cambria David Powel yn 1584.[[cite:pt-price-dwb]]",
 ])
 
 ADD["testament"] = dict(en=[
-    "## Six months of 1567",
-    "Salesbury had already printed Kynniver llith a ban in 1551, the first large part of Scripture in Welsh. The Prayer Book and the Psalms came out on 6 May 1567 and the New Testament on 7 October, published by Humphrey Toy and printed in London by Henry Denham.[[cite:bk-welshbible-wiki]]",
+    "## The work of 1567",
+    "Salesbury’s first Welsh scripture was Kynniver llith a ban, printed in 1551, the lessons of the Communion service. After the law of 1563 he was invited to help Richard Davies, bishop of St Davids, and the Prayer Book and the New Testament were published in 1567. Salesbury did the greater part, translating the Prayer Book and all the New Testament except Revelation, which was the work of Thomas Huet, and five letters translated by Richard Davies.[[cite:pt-sales-dwb]]",
 ], cy=[
-    "## Chwe mis yn 1567",
-    "Roedd Salesbury eisoes wedi argraffu Kynniver llith a ban yn 1551, y rhan fawr gyntaf o’r Ysgrythur yn Gymraeg. Daeth y Llyfr Gweddi a’r Salmau allan ar 6 Mai 1567 a’r Testament Newydd ar 7 Hydref, a gyhoeddwyd gan Humphrey Toy ac a argraffwyd yn Llundain gan Henry Denham.[[cite:bk-welshbible-wiki]]",
+    "## Gwaith 1567",
+    "Ysgrythur Gymraeg gyntaf Salesbury oedd Kynniver llith a ban, a argraffwyd yn 1551, llithoedd gwasanaeth y Cymun. Wedi deddf 1563 fe’i gwahoddwyd i gynorthwyo Richard Davies, esgob Tyddewi, a chyhoeddwyd y Llyfr Gweddi a’r Testament Newydd yn 1567. Salesbury a wnaeth y rhan fwyaf, gan gyfieithu’r Llyfr Gweddi a’r Testament Newydd i gyd ac eithrio’r Datguddiad, gwaith Thomas Huet, a phum epistol a gyfieithwyd gan Richard Davies.[[cite:pt-sales-dwb]]",
 ])
 
 ADD["bible"] = dict(en=[
     "## The Bible of 1620",
-    "The revision of 1620 by Bishop Richard Parry and Dr John Davies brought the Welsh closer to the King James Version, and it stayed the standard Welsh Bible until the late twentieth century. A scanned copy of Morgan’s Bible of 1588 can be read online at the National Library of Wales.[[cite:bk-welshbible-wiki]]",
+    "The revised Bible of 1620 is remembered as the work of Bishop Richard Parry of St Asaph, though his brother-in-law Dr John Davies of Mallwyd did most of it, and much of the credit for the even and correct Welsh of that Bible is now given to Davies. No new Welsh Bible followed it for 368 years, until 1988, and since William Morgan’s Bible of 1588 the Welsh Bible has been seen as having done more than anything to keep the Welsh language alive.[[cite:k6-parry-dwb,pt-jdm-dwb,g26-walesonline-bible2004]]",
     "## New Bibles for a new age",
-    "Y Beibl Cymraeg Newydd came out in 1988, four hundred years after Morgan, and a revised edition followed in 2004. beibl.net, in everyday Welsh, went online in 2002 and into print in 2015.[[cite:bk-welshbible-wiki]]",
+    "Y Beibl Cymraeg Newydd came out in 1988, four hundred years after Morgan, and a revised edition followed in 2004. beibl.net, in everyday Welsh, went online in 2002 and into print in 2015.[[cite:g26-walesonline-bible2004,g26-walesonline-apbeibl]]",
 ], cy=[
     "## Beibl 1620",
-    "Daeth diwygiad 1620 gan yr Esgob Richard Parry a Dr John Davies â’r Gymraeg yn nes at Fersiwn y Brenin Iago, a pharhaodd yn Feibl safonol Cymru hyd ddiwedd yr ugeinfed ganrif. Gellir darllen copi wedi’i sganio o Feibl Morgan yn 1588 ar-lein yn Llyfrgell Genedlaethol Cymru.[[cite:bk-welshbible-wiki]]",
+    "Cofir Beibl diwygiedig 1620 fel gwaith yr Esgob Richard Parry o Lanelwy, er mai ei frawd-yng-nghyfraith Dr John Davies o Fallwyd a wnaeth y rhan fwyaf ohono, a rhoddir i Davies heddiw lawer o’r clod am Gymraeg gyson a chywir y Beibl hwnnw. Ni ddaeth Beibl Cymraeg newydd ar ei ôl am 368 o flynyddoedd, hyd 1988, ac ers Beibl William Morgan yn 1588 ystyrir mai’r Beibl Cymraeg a wnaeth fwy na dim i gadw’r Gymraeg yn fyw.[[cite:k6-parry-dwb,pt-jdm-dwb,g26-walesonline-bible2004]]",
     "## Beiblau newydd i oes newydd",
-    "Daeth Y Beibl Cymraeg Newydd allan yn 1988, bedwar can mlynedd wedi Morgan, a dilynodd argraffiad diwygiedig yn 2004. Aeth beibl.net, mewn Cymraeg bob dydd, ar-lein yn 2002 ac i brint yn 2015.[[cite:bk-welshbible-wiki]]",
+    "Daeth Y Beibl Cymraeg Newydd allan yn 1988, bedwar can mlynedd wedi Morgan, a dilynodd argraffiad diwygiedig yn 2004. Aeth beibl.net, mewn Cymraeg bob dydd, ar-lein yn 2002 ac i brint yn 2015.[[cite:g26-walesonline-bible2004,g26-walesonline-apbeibl]]",
 ])
 
 ADD["bardd-cwsc"] = dict(en=[
     "## The parson of Lasynys",
-    "Ellis Wynne was born at Lasynys Fawr on 7 March 1671, went up to Jesus College, Oxford, in 1692, and was ordained priest in 1704, serving Llandanwg, Llanbedr and Llanfair. In 1701 he had already put Jeremy Taylor’s Holy Living into Welsh. He died on 13 July 1734 and lies beneath the altar at Llanfair.[[cite:bk-wynne-wiki]]",
+    "Ellis Wynne was born at Lasynys Fawr on 7 March 1671, went up to Jesus College, Oxford, in 1692, and was ordained priest in 1704, serving Llandanwg, Llanbedr and Llanfair. In 1701 he had already put Jeremy Taylor’s Holy Living into Welsh. He died on 13 July 1734 and lies beneath the altar at Llanfair.[[cite:pt-wynne-dwb,rv-wynne-dwb,k7-lasynys-cadw]]",
     "## Thirty-two editions",
-    "By 1932 the Bardd Cwsc had appeared in at least thirty-two editions, and it has been put into English at least three times.[[cite:bk-wynne-wiki]]",
+    "By 1932 the Bardd Cwsc had appeared in at least thirty-two editions, and it has been put into English at least three times.[[cite:rv-wynne-dwb]]",
 ], cy=[
     "## Person Lasynys",
-    "Ganwyd Ellis Wynne yn Lasynys Fawr ar 7 Mawrth 1671, aeth i Goleg Iesu, Rhydychen, yn 1692, ac fe’i hordeiniwyd yn offeiriad yn 1704, gan wasanaethu Llandanwg, Llanbedr a Llanfair. Yn 1701 roedd eisoes wedi rhoi Holy Living Jeremy Taylor yn Gymraeg. Bu farw ar 13 Gorffennaf 1734 ac mae’n gorwedd dan yr allor yn Llanfair.[[cite:bk-wynne-wiki]]",
+    "Ganwyd Ellis Wynne yn Lasynys Fawr ar 7 Mawrth 1671, aeth i Goleg Iesu, Rhydychen, yn 1692, ac fe’i hordeiniwyd yn offeiriad yn 1704, gan wasanaethu Llandanwg, Llanbedr a Llanfair. Yn 1701 roedd eisoes wedi rhoi Holy Living Jeremy Taylor yn Gymraeg. Bu farw ar 13 Gorffennaf 1734 ac mae’n gorwedd dan yr allor yn Llanfair.[[cite:pt-wynne-dwb,rv-wynne-dwb,k7-lasynys-cadw]]",
     "## Deuddeg argraffiad ar hugain",
-    "Erbyn 1932 roedd y Bardd Cwsc wedi ymddangos mewn o leiaf deuddeg argraffiad ar hugain, ac fe’i rhoddwyd yn Saesneg o leiaf dair gwaith.[[cite:bk-wynne-wiki]]",
+    "Erbyn 1932 roedd y Bardd Cwsc wedi ymddangos mewn o leiaf deuddeg argraffiad ar hugain, ac fe’i rhoddwyd yn Saesneg o leiaf dair gwaith.[[cite:rv-wynne-dwb]]",
 ])
 
 ADD["drych"] = dict(en=[
     "## The son of Pen-y-wenallt",
-    "Theophilus Evans was the fifth son of Charles Evans of Pen-y-wenallt, near Newcastle Emlyn, and was christened at Llandygwydd in February 1693. He was ordained priest in 1719, became rector of Llangammarch in 1738 and served St David’s, Llanfaes, in Brecon from 1739 until his death on 11 September 1767.[[cite:bk-theophilus-wiki]]",
+    "Theophilus Evans was the son of Charles Evans of Pen-y-wenallt, near Newcastle Emlyn, and was christened at Llandygwydd on 21 February 1693. He was ordained priest in 1718, held Llangammarch from 1738 and served St David’s, Llanfaes, in Brecon from 1739 until his death on 11 September 1767.[[cite:pt-theo-dwb]]",
     "## His other books and his heir",
-    "Besides the Drych he wrote Llwybr hyffordd y plentyn bach, a guide for little children, and Pwyll y Pader, sermons on the Lord’s Prayer, in 1739. His grandson, Theophilus Jones, the historian of Brecknockshire, inherited his books and papers.[[cite:bk-theophilus-wiki]]",
+    "Besides the Drych he wrote Llwybr hyffordd y plentyn bach, a guide for little children, and in English a History of Modern Enthusiasm in 1752. His grandson, Theophilus Jones, the historian of Brecknockshire, spent much of his boyhood at his grandfather’s home and inherited his historical papers.[[cite:g12-dwb-theo,pt-theo-dwb,g12-dwb-theojones]]",
 ], cy=[
     "## Mab Pen-y-wenallt",
-    "Pumed mab Charles Evans o Ben-y-wenallt, ger Castellnewydd Emlyn, oedd Theophilus Evans, ac fe’i bedyddiwyd yn Llandygwydd ym mis Chwefror 1693. Fe’i hordeiniwyd yn offeiriad yn 1719, daeth yn rheithor Llangamarch yn 1738, a gwasanaethodd Eglwys Dewi Sant, Llan-faes, yn Aberhonddu o 1739 hyd ei farw ar 11 Medi 1767.[[cite:bk-theophilus-wiki]]",
+    "Mab Charles Evans o Ben-y-wenallt, ger Castellnewydd Emlyn, oedd Theophilus Evans, ac fe’i bedyddiwyd yn Llandygwydd ar 21 Chwefror 1693. Fe’i hordeiniwyd yn offeiriad yn 1718, cafodd Langamarch yn 1738, a gwasanaethodd Eglwys Dewi Sant, Llan-faes, yn Aberhonddu o 1739 hyd ei farw ar 11 Medi 1767.[[cite:pt-theo-dwb]]",
     "## Ei lyfrau eraill a’i etifedd",
-    "Heblaw’r Drych ysgrifennodd Llwybr hyffordd y plentyn bach, a Pwyll y Pader, pregethau ar Weddi’r Arglwydd, yn 1739. Etifeddodd ei ŵyr, Theophilus Jones, hanesydd Sir Frycheiniog, ei lyfrau a’i bapurau.[[cite:bk-theophilus-wiki]]",
+    "Heblaw’r Drych ysgrifennodd Llwybr hyffordd y plentyn bach, a History of Modern Enthusiasm yn Saesneg yn 1752. Treuliodd ei ŵyr, Theophilus Jones, hanesydd Sir Frycheiniog, lawer o’i fachgendod yng nghartref ei daid, ac etifeddodd ei bapurau hanes.[[cite:g12-dwb-theo,pt-theo-dwb,g12-dwb-theojones]]",
 ])
 
 ADD["myvyrian"] = dict(en=[
     "## Three volumes",
-    "The Gwyneddigion Society published the work. The first volume set out to gather all Welsh poetry from before 1370, apart from Dafydd ap Gwilym, who was already in print. The second held the Triads, the chronicles and other history, and the third, in 1807, the teaching texts, the laws and music.[[cite:bk-myvyrian-wiki]]",
-    "## A storehouse for translators",
-    "Thomas Gee’s one-volume edition of 1870 added an index in English, and until J. Gwenogvryn Evans printed the great manuscripts line for line, the Myvyrian was the text that most translators of medieval Welsh worked from.[[cite:bk-myvyrian-wiki]]",
+    "The work grew out of the Gwyneddigion Society in London. Owain Myfyr, its guiding force, paid for it, and William Owen Pughe did almost all the work of preparing it for the press. Two large volumes, with the poetry of the Cynfeirdd and the Gogynfeirdd and the Bruts, came out in 1801, and a third in 1807.[[cite:pv-myfyr-dwb,pv-pughe-dwb]]",
+    "## The edition of 1870",
+    "Thomas Gee of Denbigh printed the Myvyrian again in one volume in 1870, with Aneurin Owen’s English translation of the laws of Hywel the Good and the old music of the Britons, and it can be read online today.[[cite:gg-myv]]",
 ], cy=[
     "## Tair cyfrol",
-    "Cymdeithas y Gwyneddigion a gyhoeddodd y gwaith. Ceisiodd y gyfrol gyntaf gasglu holl farddoniaeth Gymraeg cyn 1370, ac eithrio Dafydd ap Gwilym, a oedd eisoes mewn print. Daliai’r ail y Trioedd, y croniclau a hanes arall, a’r drydedd, yn 1807, destunau dysg, y cyfreithiau a cherddoriaeth.[[cite:bk-myvyrian-wiki]]",
-    "## Stordy i gyfieithwyr",
-    "Ychwanegodd argraffiad un gyfrol Thomas Gee yn 1870 fynegai Saesneg, a hyd nes i J. Gwenogvryn Evans argraffu’r llawysgrifau mawr llinell am linell, y Myvyrian oedd y testun y gweithiai’r rhan fwyaf o gyfieithwyr Cymraeg yr Oesoedd Canol ohono.[[cite:bk-myvyrian-wiki]]",
+    "Tyfodd y gwaith o Gymdeithas y Gwyneddigion yn Llundain. Owain Myfyr, ei grym arweiniol, a dalodd amdano, a William Owen Pughe a wnaeth bron y cyfan o’r gwaith o’i baratoi i’r wasg. Daeth dwy gyfrol fawr, gyda barddoniaeth y Cynfeirdd a’r Gogynfeirdd a’r Brutiau, allan yn 1801, a thrydedd yn 1807.[[cite:pv-myfyr-dwb,pv-pughe-dwb]]",
+    "## Argraffiad 1870",
+    "Argraffodd Thomas Gee o Ddinbych y Myvyrian eto mewn un gyfrol yn 1870, gyda chyfieithiad Saesneg Aneurin Owen o gyfreithiau Hywel Dda a hen gerddoriaeth y Brytaniaid, a gellir ei ddarllen ar-lein heddiw.[[cite:gg-myv]]",
 ])
 
 # ---- batch 3 ----
@@ -379,70 +379,70 @@ CITES["bk-moses-dwb"] = src("Dictionary of Welsh Biography", "Y Bywgraffiadur", 
 
 ADD["lewys-glyn-cothi"] = dict(en=[
     "## The poet of Glyn Cothi",
-    "Lewys was born about the year 1420, perhaps at Pwllcynbyd, near Rhydcymerau in the parish of Llanybydder. His own name was Llywelyn, and his bardic name came from the forest of Glyn Cothi in Carmarthenshire. About 230 of his poems survive, and their style is fluent and natural.[[cite:bk-lewys-wiki]]",
+    "Lewys took his bardic name from the forest of Glyn Cothi, within which he was probably born, perhaps at Pwllcynbyd in the parish of Llanybydder, and he was also known as Llywelyn y Glyn. About 230 of his poems survive, and few poets have spread their praise so widely over Wales.[[cite:pg-lewys-dwb]]",
     "## A poet of the Tudors",
-    "Among the patrons he sang to were Jasper Tudor and his nephew Henry Tudor, and one of his last poems was written to Henry VII after his crowning. He also sang to the Vaughans of Hergest, and wrote an elegy for his own son, Marwnad Siôn y Glyn. He died around 1490.[[cite:bk-lewys-wiki]]",
+    "In the Wars of the Roses he stood with Lancaster, and Jasper Tudor was his hero: for his loyalty to Jasper he became an outlaw after the battle of Mortimer’s Cross in 1461, and towards the end of his life his zeal for Jasper came back and prophecy grew in his poetry. His best work is in his poems to the gentry of Carmarthenshire, south Cardiganshire and Radnorshire. He had a son, John, who died at the age of five, and there is a tradition that the poet was buried at Abergwili.[[cite:pg-lewys-dwb]]",
 ], cy=[
     "## Bardd Glyn Cothi",
-    "Ganwyd Lewys tua’r flwyddyn 1420, efallai ym Mhwllcynbyd, ger Rhydcymerau ym mhlwyf Llanybydder. Llywelyn oedd ei enw ei hun, a daeth ei enw barddol o fforest Glyn Cothi yn Sir Gaerfyrddin. Erys tua 230 o’i gerddi, ac mae eu harddull yn llithrig a naturiol.[[cite:bk-lewys-wiki]]",
+    "Cymerodd Lewys ei enw barddol o fforest Glyn Cothi, ac yno, yn ôl pob tebyg, y’i ganed, efallai ym Mhwllcynbyd ym mhlwyf Llanybydder, ac fe’i gelwid hefyd yn Llywelyn y Glyn. Erys tua 230 o’i gerddi, a phrin fod bardd a daenodd ei fawl mor eang dros Gymru.[[cite:pg-lewys-dwb]]",
     "## Bardd y Tuduriaid",
-    "Ymhlith y noddwyr y canodd iddynt roedd Siasbar Tudur a’i nai Harri Tudur, ac ysgrifennwyd un o’i gerddi olaf i Harri VII wedi ei goroni. Canodd hefyd i Fychaniaid Hergest, ac ysgrifennodd farwnad i’w fab ei hun, Marwnad Siôn y Glyn. Bu farw tua 1490.[[cite:bk-lewys-wiki]]",
+    "Yn Rhyfeloedd y Rhosynnau safodd gyda Lancaster, a Siasbar Tudur oedd ei arwr: am ei ffyddlondeb i Siasbar aeth yn herwr wedi brwydr Mortimer’s Cross yn 1461, a thua diwedd ei oes adfywiodd ei sêl dros Siasbar a thyfodd y daroganau yn ei farddoniaeth. Mae ei waith gorau yn ei gerddi i foneddigion Sir Gaerfyrddin, de Sir Aberteifi a Sir Faesyfed. Roedd ganddo fab, Siôn, a fu farw yn bump oed, ac mae traddodiad i’r bardd gael ei gladdu yn Abergwili.[[cite:pg-lewys-dwb]]",
 ])
 
 ADD["gwyn-hergest"] = dict(en=[
-    "## The poet of the house",
-    "Lewys Glyn Cothi, who is thought to have written much of the White Book, sang to the Vaughans of Hergest in his poems. He knew the arms of the noble families as well as their poems: in his own book, Peniarth 109, he painted the coats of arms of the families he praised, and the Book of Arms in the White Book belongs to the same learning.[[cite:bk-lewys-wiki]]",
+    "## The poet’s own hand",
+    "Lewys Glyn Cothi is said to have written most of the White Book of Hergest himself, and he also wrote a few columns of the Red Book of Hergest. His books show that he knew heraldry as well as poetry: Peniarth 109, a book of his poems written in the 1470s, holds 106 of them, with the arms of the noble families of Wales.[[cite:pg-lewys-dwb,nlw-lewys]]",
 ], cy=[
-    "## Bardd y tŷ",
-    "Roedd Lewys Glyn Cothi, y credir iddo ysgrifennu llawer o’r Llyfr Gwyn, canodd i Fychaniaid Hergest yn ei gerddi. Roedd yn adnabod arfau’r teuluoedd bonheddig yn ogystal â’u cerddi: yn ei lyfr ei hun, Peniarth 109, paentiodd arfau’r teuluoedd a folai, ac mae’r Llyfr Arfau yn y Llyfr Gwyn yn perthyn i’r un ddysg.[[cite:bk-lewys-wiki]]",
+    "## Llaw’r bardd ei hun",
+    "Dywedir mai Lewys Glyn Cothi ei hun a ysgrifennodd y rhan fwyaf o Lyfr Gwyn Hergest, ac ysgrifennodd hefyd ychydig golofnau o Lyfr Coch Hergest. Dengys ei lyfrau ei fod yn deall herodraeth yn ogystal â barddoniaeth: mae Peniarth 109, llyfr o’i gerddi a ysgrifennwyd yn y 1470au, yn dal 106 ohonynt, gydag arfau teuluoedd bonheddig Cymru.[[cite:pg-lewys-dwb,nlw-lewys]]",
 ])
 
 ADD["ricemarch-psalter"] = dict(en=[
     "## Sulien the teacher",
-    "Sulien, the father of the family, had spent thirteen years studying in Ireland before he came home to teach. The clas of Llanbadarn Fawr, its community of clergy, had a name for learning, and Sulien was twice made bishop of St Davids, from 1073 to 1078 and again from about 1080 to about 1085. He died about 1091, and his school lived on in his sons.[[cite:bk-sulien-wiki]]",
+    "Sulien, the father of the family, was born at Llanbadarn Fawr. After long study in the schools of Wales, five years in Scotland and thirteen in Ireland, he came home to Ceredigion and won great fame as a teacher. He was twice bishop of St Davids, from 1072 or 1073 to 1078 and again from 1080 to 1085, and he died in 1091, aged eighty. He guided the learning of his four sons, Rhygyfarch, Arthen, Daniel and Ieuan, and in the eleventh century Llanbadarn was a noted centre of learning under Sulien and his sons.[[cite:pk-sulien-dwb,g11-lloyd-church,g11-cadw-llanbadarn]]",
 ], cy=[
     "## Sulien yr athro",
-    "Bu Sulien, tad y teulu, yn astudio dair blynedd ar ddeg yn Iwerddon cyn dod adref i ddysgu. Roedd gan glas Llanbadarn Fawr, ei gymuned o glerigwyr, enw am ddysg, a gwnaed Sulien yn esgob Tyddewi ddwywaith, o 1073 hyd 1078 ac eto o tua 1080 hyd tua 1085. Bu farw tua 1091, a bu ei ysgol fyw yn ei feibion.[[cite:bk-sulien-wiki]]",
+    "Ganed Sulien, tad y teulu, yn Llanbadarn Fawr. Wedi astudio’n hir yn ysgolion Cymru, bum mlynedd yn yr Alban a thair ar ddeg yn Iwerddon, daeth adref i Geredigion ac ennill bri mawr fel athro. Bu’n esgob Tyddewi ddwywaith, o 1072 neu 1073 hyd 1078 ac eto o 1080 hyd 1085, a bu farw yn 1091, yn bedwar ugain oed. Ef a lywiodd addysg ei bedwar mab, Rhygyfarch, Arthen, Daniel ac Ieuan, ac yn yr unfed ganrif ar ddeg roedd Llanbadarn yn ganolfan dysg nodedig dan Sulien a’i feibion.[[cite:pk-sulien-dwb,g11-lloyd-church,g11-cadw-llanbadarn]]",
 ])
 
 ADD["de-trinitate"] = dict(en=[
     "## Rhygyfarch, the elder brother",
-    "Ieuan’s elder brother Rhygyfarch, Ricemarch in Old Welsh, lived from 1057 to 1099. He wrote the earliest Life of Saint David that survives, in Latin. It became the standard Life of the patron saint of Wales, and in the Middle Ages it was turned into Welsh as Buchedd Dewi. He also wrote a Latin poem on the different versions of the Psalter.[[cite:bk-rhygyfarch-wiki]]",
+    "Ieuan’s elder brother Rhygyfarch, the eldest of Sulien’s four sons, was born in 1056 or 1057. His chief work was the Latin Life of Saint David, probably written about 1090, which showed St Davids to be the mother church of Wales, owing nothing to Canterbury; the earliest version of the Life in Welsh is in the Book of the Anchorite of Llanddewi Brefi, of 1346. He also wrote the Latin verses on the psalter, De psalterio, in which he names his brother Ieuan as the book’s illuminator. He died in 1099, in his forty-third year.[[cite:ki-rhyg-dwb,g29-dwb-dewi,k3-gameson]]",
 ], cy=[
     "## Rhygyfarch, y brawd hŷn",
-    "Bu brawd hŷn Ieuan, Rhygyfarch, Ricemarch mewn Hen Gymraeg, fyw o 1057 hyd 1099. Ysgrifennodd y Fuchedd Dewi gynharaf sydd wedi goroesi, yn Lladin. Daeth yn Fuchedd safonol nawddsant Cymru, ac yn yr Oesoedd Canol fe’i trowyd i’r Gymraeg fel Buchedd Dewi. Ysgrifennodd hefyd gerdd Ladin ar wahanol fersiynau’r Sallwyr.[[cite:bk-rhygyfarch-wiki]]",
+    "Ganed Rhygyfarch, brawd hŷn Ieuan a’r hynaf o bedwar mab Sulien, yn 1056 neu 1057. Ei brif waith oedd Buchedd Ladin Dewi Sant, a ysgrifennwyd tua 1090 yn ôl pob tebyg, a ddangosai mai Tyddewi oedd mam-eglwys Cymru, heb fod yn ddyledus i Gaergaint; mae’r fersiwn cynharaf o’r Fuchedd yn Gymraeg yn Llyfr Ancr Llanddewibrefi, o 1346. Ysgrifennodd hefyd y penillion Lladin ar y sallwyr, De psalterio, lle mae’n enwi ei frawd Ieuan yn addurnwr y llyfr. Bu farw yn 1099, yn ei dair a deugeinfed flwyddyn.[[cite:ki-rhyg-dwb,g29-dwb-dewi,k3-gameson]]",
 ])
 
 ADD["peniarth-17"] = dict(en=[
     "## First written in Latin",
-    "The Welsh History is a translation. Its first form was a Latin life, Vita Griffini Filii Conani, written while Gruffudd’s son Owain Gwynedd was still alive. In 2004 Paul Russell showed that the Latin text in another National Library book, Peniarth 434E, is that original. The Welsh was edited by Arthur Jones in 1910, and by D. Simon Evans in 1990 as A Mediaeval Prince of Wales.[[cite:bk-hgk-wiki]]",
+    "The Welsh History is a translation. Its first form was a Latin Life of Gruffudd, Vita Griffini Filii Conani, which was long thought lost, and in 2012 Paul Russell published a critical edition of the Latin with an English translation facing it. The Welsh was edited, with an English translation, by Arthur Jones in 1910.[[cite:g04-uwp-vita,g30-jones-hgk1910]]",
 ], cy=[
     "## Yn Lladin gyntaf",
-    "Cyfieithiad yw’r Historia Cymraeg. Ei ffurf gyntaf oedd buchedd Ladin, Vita Griffini Filii Conani, a ysgrifennwyd tra oedd Owain Gwynedd, mab Gruffudd, yn fyw. Yn 2004 dangosodd Paul Russell mai’r testun Lladin mewn llyfr arall yn y Llyfrgell Genedlaethol, Peniarth 434E, yw’r gwreiddiol hwnnw. Golygwyd y Gymraeg gan Arthur Jones yn 1910, a chan D. Simon Evans yn 1990 fel A Mediaeval Prince of Wales.[[cite:bk-hgk-wiki]]",
+    "Cyfieithiad yw’r Historia Cymraeg. Ei ffurf gyntaf oedd Buchedd Ladin Gruffudd, Vita Griffini Filii Conani, y tybid ers tro ei bod ar goll, ac yn 2012 cyhoeddodd Paul Russell olygiad beirniadol o’r Lladin gyda chyfieithiad Saesneg gyferbyn. Golygwyd y Gymraeg, gyda chyfieithiad Saesneg, gan Arthur Jones yn 1910.[[cite:g04-uwp-vita,g30-jones-hgk1910]]",
 ])
 
 ADD["peniarth-16"] = dict(en=[
     "## The scholar of the Triads",
-    "The Triads were brought to the world by Rachel Bromwich, born on 30 July 1915. She studied under Ifor Williams at Bangor from 1938 and taught at Cambridge from 1945 to 1976. Her edition, Trioedd Ynys Prydein, first appeared in 1961, and she was still revising it for its third edition in 2006. The University of Wales made her a Doctor of Letters in 1985, and she died at Aberystwyth on 15 December 2010.[[cite:bk-bromwich-wiki]]",
+    "The Triads were brought to the world by Rachel Bromwich, born on 30 July 1915. After Cambridge she went in 1938 to study under Sir Ifor Williams at Bangor, where she began her work on the Triads, and from 1945 until she retired in 1976 she taught at Cambridge. Her great work, Trioedd Ynys Prydein, first appeared in 1961, with a second edition in 1978 and a third in 2006, and it is one of the major works of Welsh scholarship of the twentieth century. She died at Aberystwyth on 15 December 2010.[[cite:g30-dwb-bromwich,g30-asnc-bromwich]]",
 ], cy=[
     "## Ysgolhaig y Trioedd",
-    "Rachel Bromwich, a anwyd ar 30 Gorffennaf 1915, a ddaeth â’r Trioedd i sylw’r byd. Astudiodd dan Ifor Williams ym Mangor o 1938 a dysgodd yng Nghaergrawnt o 1945 hyd 1976. Ymddangosodd ei hargraffiad, Trioedd Ynys Prydein, gyntaf yn 1961, ac roedd yn dal i’w ddiwygio ar gyfer ei drydydd argraffiad yn 2006. Gwnaeth Prifysgol Cymru hi’n Ddoethur mewn Llên yn 1985, a bu farw yn Aberystwyth ar 15 Rhagfyr 2010.[[cite:bk-bromwich-wiki]]",
+    "Rachel Bromwich, a anwyd ar 30 Gorffennaf 1915, a ddaeth â’r Trioedd i sylw’r byd. Wedi Caergrawnt aeth yn 1938 i astudio dan Syr Ifor Williams ym Mangor, lle dechreuodd ar ei gwaith ar y Trioedd, ac o 1945 hyd ei hymddeoliad yn 1976 bu’n dysgu yng Nghaergrawnt. Ymddangosodd ei champwaith, Trioedd Ynys Prydein, gyntaf yn 1961, gydag ail argraffiad yn 1978 a thrydydd yn 2006, ac mae’n un o brif weithiau ysgolheictod Cymraeg yr ugeinfed ganrif. Bu farw yn Aberystwyth ar 15 Rhagfyr 2010.[[cite:g30-dwb-bromwich,g30-asnc-bromwich]]",
 ])
 
 ADD["jesus-20"] = dict(en=[
     "## The Welsh college",
-    "Jesus College was founded on 27 June 1571 by Elizabeth I, at the asking of Hugh Price of Brecon, for ‘certain scholars of Wales’, and it has been known ever since as the Welsh college. Its Meyrick scholarships come from a gift of 1713, and on St David’s Day Evensong is sung in Welsh in its chapel. Its manuscripts have been kept at the Bodleian Library since 1886.[[cite:bk-jesus-wiki]]",
+    "Jesus College was founded on 27 June 1571 by Elizabeth I, at the asking of Hugh Price of Brecon, and by 1600 its students were almost all Welsh: it has been known ever since as the Welsh college. Its Meyricke scholarships come from a gift of the early eighteenth century, and every year it keeps St David’s Day to mark its Welsh roots. Its manuscripts, the Red Book of Hergest among them, are now kept in the Bodleian Library.[[cite:g02-dwb-hughprice,g39-jesus-welsh,g26-vch-jesus,g26-jesus-about,g11-bodleian-redbook]]",
 ], cy=[
     "## Coleg y Cymry",
-    "Sefydlwyd Coleg Iesu ar 27 Mehefin 1571 gan Elisabeth I, ar gais Hugh Price o Aberhonddu, i ‘rai o ysgolheigion Cymru’, ac fe’i gelwir byth er hynny yn goleg y Cymry. Daw ei ysgoloriaethau Meyrick o rodd yn 1713, ac ar Ddydd Gŵyl Dewi cenir y Gosber yn Gymraeg yn ei gapel. Cedwir ei lawysgrifau yn Llyfrgell Bodley er 1886.[[cite:bk-jesus-wiki]]",
+    "Sefydlwyd Coleg Iesu ar 27 Mehefin 1571 gan Elisabeth I, ar gais Hugh Price o Aberhonddu, ac erbyn 1600 roedd ei fyfyrwyr bron i gyd yn Gymry: fe’i gelwir byth er hynny yn goleg y Cymry. Daw ei ysgoloriaethau Meyricke o rodd ddechrau’r ddeunawfed ganrif, a bob blwyddyn mae’n cadw Gŵyl Dewi i nodi ei wreiddiau Cymreig. Cedwir ei lawysgrifau, a Llyfr Coch Hergest yn eu plith, bellach yn Llyfrgell Bodley.[[cite:g02-dwb-hughprice,g39-jesus-welsh,g26-vch-jesus,g26-jesus-about,g11-bodleian-redbook]]",
 ])
 
 ADD["myddfai"] = dict(en=[
     "## Remembered at Myddfai",
-    "The story of the lady of Llyn y Fan Fach was first noted by Richard Fenton when he visited the parish in 1808, and in 1841 William Rees of Tonn, Llandovery, wrote it down from three old people of the district. In it the lady and her husband made their home at Esgair Llaethdy, near Myddfai. In the porch of St Michael’s church at Myddfai a gravestone still remembers David Jones, surgeon, who died in 1719, and his eldest son John, surgeon, who died in 1739. In 1971 the Welsh Medical Gazette wrote of two later doctors of David Jones’s line, Surgeon-Major Edward Hopkins of Carreg Cennen and Dr John Powell of Tenby.[[cite:bk-myddfai-wiki]]",
+    "The story of the lady of Llyn y Fan Fach was first noted by Richard Fenton when he visited the parish in 1809, and in 1841 William Rees of Tonn, Llandovery, wrote it down from three old people of the district; it was printed in 1861 as the preface to Meddygon Myddvai. In the porch of St Michael’s church at Myddfai a memorial still remembers David Jones, who died in 1719, and John Jones, who died in 1739, physicians of Myddfai.[[cite:g30-james-myddfai,g06-lb-myddfai]]",
 ], cy=[
     "## Cofio ym Myddfai",
-    "Nodwyd stori arglwyddes Llyn y Fan Fach gyntaf gan Richard Fenton pan ymwelodd â’r plwyf yn 1808, ac yn 1841 ysgrifennodd William Rees o’r Tonn, Llanymddyfri, hi i lawr gan dri hen berson o’r ardal. Ynddi bu’r arglwyddes a’i gŵr yn byw yn Esgair Llaethdy, ger Myddfai. Ym mhorth Eglwys Sant Mihangel ym Myddfai mae carreg fedd yn dal i gofio David Jones, llawfeddyg, a fu farw yn 1719, a’i fab hynaf John, llawfeddyg, a fu farw yn 1739. Yn 1971 ysgrifennodd y Welsh Medical Gazette am ddau feddyg diweddarach o linach David Jones, y Llawfeddyg-Uwchgapten Edward Hopkins o Garreg Cennen a Dr John Powell o Ddinbych-y-pysgod.[[cite:bk-myddfai-wiki]]",
+    "Nodwyd stori arglwyddes Llyn y Fan Fach gyntaf gan Richard Fenton pan ymwelodd â’r plwyf yn 1809, ac yn 1841 ysgrifennodd William Rees o’r Tonn, Llanymddyfri, hi i lawr gan dri hen berson o’r ardal; fe’i hargraffwyd yn 1861 yn rhagair i Meddygon Myddvai. Ym mhorth Eglwys Sant Mihangel ym Myddfai mae cofeb yn dal i gofio David Jones, a fu farw yn 1719, a John Jones, a fu farw yn 1739, meddygon Myddfai.[[cite:g30-james-myddfai,g06-lb-myddfai]]",
 ])
 
 ADD["talgarth"] = dict(en=[
