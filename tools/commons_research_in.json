@@ -1,29 +1,28 @@
 {
  "branch": "claude/project-thread-jex6r3",
- "out": "_research/buildingpics3",
- "per_search": 12,
+ "out": "_research/buildingpics4",
+ "per_search": 10,
  "categories": [
-  "Category:Plas Mawr",
-  "Category:Gwydir Castle",
-  "Category:Llancaiach Fawr",
-  "Category:Plas Teg",
-  "Category:St Teilo's Church, St Fagans",
-  "Category:St Issui's Church, Partrishow",
   "Category:Llangar Church",
+  "Category:Rug Chapel (interior)",
   "Category:Rug Chapel",
-  "Category:St Melangell's Church, Pennant Melangell"
+  "Category:St Melangell's Church, Pennant Melangell (interior)",
+  "Category:St Melangell's Church, Pennant Melangell",
+  "Category:St Issui's Church, Partrishow",
+  "Category:St Teilo's Church, St Fagans"
  ],
  "searches": [
-  "Plas Mawr Conwy filetype:bitmap",
-  "Plas Mawr plaster ceiling filetype:bitmap",
-  "Gwydir Castle Llanrwst filetype:bitmap",
-  "Llancaiach Fawr filetype:bitmap",
-  "Plas Teg filetype:bitmap",
-  "St Teilo church St Fagans interior filetype:bitmap",
+  "St Teilo church St Fagans filetype:bitmap",
+  "St Teilo's Church St Fagans interior filetype:bitmap",
+  "Llandeilo Tal-y-bont church filetype:bitmap",
+  "Partrishow church filetype:bitmap",
   "Partrishow rood screen filetype:bitmap",
-  "Llangar church wall painting filetype:bitmap",
-  "Rug chapel interior filetype:bitmap",
-  "Pennant Melangell shrine filetype:bitmap"
+  "Patricio church filetype:bitmap",
+  "Llangar church filetype:bitmap",
+  "Llangar wall painting filetype:bitmap",
+  "Rug chapel Corwen filetype:bitmap",
+  "Pennant Melangell church filetype:bitmap",
+  "Melangell shrine filetype:bitmap"
  ],
- "max": 220
+ "max": 300
 }
