@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Llywelyn Siôn, the great copyist of Glamorgan", "Llywelyn Siôn, copïwr mawr Morgannwg",
+     "A new page on Llywelyn Siôn of Llangewydd near Laleston, poet, crier of the court and the greatest copyist of his age, whose thirteen surviving manuscripts keep the poetry, carols and old prose of sixteenth-century Glamorgan, and whom Iolo Morganwg named as the bard who set the lore of the bards in order.",
+     "Tudalen newydd am Llywelyn Siôn o Langewydd ger Trelales, bardd, crïwr llys a chopïwr mwyaf ei oes, y mae ei dair llawysgrif ar ddeg sydd ar ôl yn cadw barddoniaeth, cwndidau a hen ryddiaith Morgannwg yr unfed ganrif ar bymtheg, ac a enwyd gan Iolo Morganwg fel y bardd a roddodd drefn ar ddysg y beirdd.",
+     "person-llywelyn-sion.html"),
     ("2026-11-18", "The poems of Dafydd ap Gwilym in the library", "Cerddi Dafydd ap Gwilym yn y llyfrgell",
      "The first printed book of Dafydd ap Gwilym, the Barddoniaeth of 1789 gathered by Owen Jones and William Owen Pughe, is now in the library in full: 262 poems in the Welsh of 1789, each linked to the same poem in the modern Swansea edition where it has one.",
      "Mae llyfr printiedig cyntaf Dafydd ap Gwilym, Barddoniaeth 1789 a gasglwyd gan Owen Jones a William Owen Pughe, bellach yn y llyfrgell yn llawn: 262 o gerddi yng Nghymraeg 1789, pob un â dolen i’r un gerdd yng ngolygiad modern Abertawe lle mae ganddo un.",

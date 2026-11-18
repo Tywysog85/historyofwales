@@ -9,12 +9,13 @@
 # Paragraph codes (see prose() in build.py): "## Heading", "> Quote | Source", "|| Left | Right".
 
 STORY = dict(id="coelbren", era="industrial", art="gorsedd", mins=6,
-  people=["iolo-morganwg", "dafydd-ap-gwilym"],
+  people=["iolo-morganwg", "llywelyn-sion", "dafydd-ap-gwilym"],
   en="Coelbren y Beirdd: the letters cut on wood", cy="Coelbren y Beirdd: y llythrennau a dorrwyd ar bren",
   sumEn="The alphabet of the bards that Iolo Morganwg had from the old bards of Glamorgan, the wooden frame it was cut on, and what the old poets and the old word itself tell us about writing on wood in Wales.",
   sumCy="Gwyddor y beirdd a gafodd Iolo Morganwg gan hen feirdd Morgannwg, y ffrâm bren y torrwyd hi arni, a’r hyn y mae’r hen feirdd a’r hen air ei hun yn ei ddweud wrthym am ysgrifennu ar bren yng Nghymru.",
   links=[("story-iolo.html", "Iolo Morganwg, the Bard of Liberty", "Iolo Morganwg, Bardd Rhyddid"),
          ("story-wilson-blackett.html", "Alan Wilson and Baram Blackett, champions of the Coelbren", "Alan Wilson a Baram Blackett, pleidwyr y Coelbren"),
+         ("person-llywelyn-sion.html", "Llywelyn Siôn of Llangewydd, the great copyist of Glamorgan", "Llywelyn Siôn o Langewydd, copïwr mawr Morgannwg"),
          ("person-dafydd-ap-gwilym.html", "Dafydd ap Gwilym, the greatest poet of medieval Wales", "Dafydd ap Gwilym, bardd mwyaf Cymru’r Oesoedd Canol"),
          ("library-barddas.html", "Read Barddas in the library", "Darllen Barddas yn y llyfrgell"),
          ("story-eisteddfod.html", "The Eisteddfod, from Cardigan Castle to the National", "Yr Eisteddfod, o Gastell Aberteifi i’r Genedlaethol")],
