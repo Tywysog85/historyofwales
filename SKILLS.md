@@ -54,6 +54,15 @@ Changes to a workflow only apply to branches that contain them: a `claude/` bran
 - Gotcha: "Token is expired" at 123-reg means the login session timed out. Log in again.
 - Gotcha: a GoDaddy "Domain Connect" pop-up can appear. You don't need it; add the records by hand.
 
+### Keep Actions runs low (18 November 2026)
+
+GitHub turned Actions off for Ifan's account on 18 Nov 2026 after more than 2,300 workflow runs in a few days, most of them the release check and the research workflows firing on every push to a `claude/` branch. The rule since then:
+
+- **Nothing runs on a plain push to a `claude/` branch.** The release check runs only on pull requests to `main` (and by hand). One run per pull request at a time: a newer push cancels the older check.
+- **Helper and research workflows are manual only:** Find proper sources, Read up for the fuller pages, Look up pictures on Wikimedia Commons, Fetch photos, Fetch Welsh recordings, Fetch the historic sites, Find sources, Check picture licences, Welsh voices, Long reads read aloud, Check links. Pushing `tools/*_in.json` or `tools/*_request.json` no longer starts them. Write the request file, push it, then start the workflow yourself on your branch: GitHub tool `actions_run_trigger` with `method: run_workflow`, `workflow_id: <file>.yml`, `ref: <your claude/ branch>` (or Actions tab, "Run workflow"). They read the request file from that branch. One run per workflow per branch at a time; a second start waits.
+- Their schedules stay (links weekly, sources/sites monthly, read-aloud Sundays), as do deploy (push to `main` + daily rebuild; not for changes that touch only `.md`, `_research/` or request files), the live site check (manual) and the weekly email.
+- **Be sparing:** batch research into one run instead of many small ones, keep `shards` small, push commits in batches, and never add a new workflow with a `push:` trigger on `claude/**`. Every new workflow gets `workflow_dispatch` and a `concurrency:` group. Older notes below that say "push the request file" mean "push it, then start the workflow by hand".
+
 ### Email address (hello@historyofwales.cymru, November 2026)
 - 123-reg's own forwarding needs a paid mailbox, so the address uses **ImprovMX** (improvmx.com), free plan: 1 domain, up to 25 addresses, 500 forwarded emails a day, no sending. hello@ forwards to Ifan's Outlook inbox. Add more addresses on the ImprovMX dashboard (Add alias). Avoid the `*` catch-all, which attracts spam.
 - At 123-reg (Domains → Manage All → the domain → **DNS**): delete any old MX rows, then add MX `@` priority 10 `mx1.improvmx.com.` and MX `@` priority 20 `mx2.improvmx.com.` (123-reg wants the full stop at the end).

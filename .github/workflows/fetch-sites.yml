@@ -7,9 +7,11 @@ on:
   workflow_dispatch:
   schedule:
     - cron: "40 5 2 * *"
-  push:
-    branches: ["claude/**"]
-    paths: ["tools/sites_fetch.py", ".github/workflows/fetch-sites.yml"]
+
+# One run at a time per branch; a second start waits (Actions budget rule, 18 Nov 2026, SKILLS.md).
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref_name }}
+  cancel-in-progress: false
 
 permissions:
   contents: write
