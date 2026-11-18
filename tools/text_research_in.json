@@ -5,9 +5,9 @@
   {
    "key": "llandaf-xml",
    "raw": [
-    "https://archive.org/download/liberlandavensi00reesgoog/liberlandavensi00reesgoog_djvu.xml",
-    "https://archive.org/download/liberlandavensi00reesgoog/liberlandavensi00reesgoog_page_numbers.json"
-   ]
+    "https://archive.org/download/liberlandavensi00reesgoog/liberlandavensi00reesgoog_djvu.xml"
+   ],
+   "redo": true
   }
  ]
 }
