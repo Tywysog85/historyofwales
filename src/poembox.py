@@ -90,7 +90,17 @@ def _verses(lines):
     return out + ([cur] if cur else [])
 
 
-def full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then an old English translation", "Y gerdd gyfan: y Gymraeg, yna hen gyfieithiad Saesneg"),
+ARGS = {}  # figure html -> the arguments it was made from, so a translation can be added later (src/welshtexts.py)
+
+
+def full(title, lines, tr, where, url="", **kw):
+    """A whole poem in full: see _full. Remembers its arguments in ARGS."""
+    html = _full(title, lines, tr, where, url, **kw)
+    ARGS[html] = (title, lines, tr, where, url, kw)
+    return html
+
+
+def _full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then an old English translation", "Y gerdd gyfan: y Gymraeg, yna hen gyfieithiad Saesneg"),
          labels=(("The Welsh", "Y Gymraeg"), ("English", "Saesneg"))):
     """A whole poem printed in full: the Welsh in one column and an old English translation in the other (side by side on a
     computer, one under the other on a phone). The lines are not paired, because an old translation does not always keep
