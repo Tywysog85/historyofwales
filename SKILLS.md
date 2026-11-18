@@ -123,6 +123,9 @@ When the cloud can't open a source site (archive.org, library.wales, newadvent, 
 - People: add text in `src/person_more_3min*.py` (ADD[id], cite prefix p3-); person reading time (`person_long.minutes()`) now leaves out source markers, so the badge matches the check.
 - The cloud cannot reach biography.wales or archive.org: use the research copies on branch `claude/project-thread-j63wma` (`git archive FETCH_HEAD _research | tar x`), `_research/need/` only (`_research/src/` is Wikipedia, never cite it).
 
+### Reading blocked sources in full through the PC (18 November 2026)
+For a long read whose sources the cloud can't reach (museum.wales, Hansard, biography.wales, library.wales, Spectator Archive), start one Remote Control session on the PC with the list of URLs: it saves each page as `NN.html` + `NN.txt` in `_work\<job>\` and an `index.txt`. Stop the session, then `device_stage_files` the `.txt` files into the cloud and read them. One round for the whole job. Used for the Rebecca Riots long read (`src/rebecca.py`).
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.
