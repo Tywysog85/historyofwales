@@ -1,0 +1,2 @@
+https://gutenberg.pglaf.org/cache/epub/55025/pg55025.txt -> pg55025-vol1.txt
+https://gutenberg.pglaf.org/cache/epub/55989/pg55989.txt -> pg55989-vol2.txt
