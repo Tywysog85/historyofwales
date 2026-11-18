@@ -186,3 +186,90 @@ CITES["g84-dwb-lorddavies"] = dict(short=_DWB, t="DAVIES, DAVID of Llandinam (18
     note=("Born 11 May 1880, grandson of David Davies of Llandinam; he entered the House of Commons at 26 as Liberal member for Montgomeryshire, resigning in 1929; created first Baron Davies in 1932; his two great public causes were the Welsh campaign against tuberculosis and the international crusade for world peace.",
           "Ganed 11 Mai 1880, ŵyr i David Davies, Llandinam; aeth i Dŷ’r Cyffredin yn 26 oed yn aelod Rhyddfrydol dros Sir Drefaldwyn, ac ymddiswyddodd yn 1929; fe’i crëwyd yn Farwn Davies cyntaf yn 1932; ei ddau achos cyhoeddus mawr oedd yr ymgyrch Gymreig yn erbyn y diciâu a’r groesgad ryngwladol dros heddwch byd."),
     url="https://biography.wales/article/s2-DAVI-DAV-1880", url_cy="https://bywgraffiadur.cymru/article/s2-DAVI-DAV-1880")
+
+def _dwbc(key, slug, title, author, en, cy):
+    CITES[key] = dict(short=_DWB, t=title,
+        by=(author + ", Dictionary of Welsh Biography, National Library of Wales", author + ", Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
+        note=(en, cy), url="https://biography.wales/article/" + slug, url_cy="https://bywgraffiadur.cymru/article/" + slug)
+
+_dwbc("g84-dwb-jonesparry", "s-PARR-MAD-1658", "PARRY (and JONES-PARRY) family, of Madryn, Llŷn", "Dictionary of Welsh Biography",
+    "Sir Thomas Love Duncombe Jones-Parry (1832–1891), M.P., was born on 6 January 1832; a Liberal, he won the Caernarfonshire seat in 1868 and sat for the boroughs from 1882; he had a bardic name, was a friend of Talhaiarn, and had a good deal to do with preparing the way for the Welsh settlement in Patagonia; he died on 18 December 1891.",
+    "Ganed Syr Thomas Love Duncombe Jones-Parry (1832–1891), A.S., ar 6 Ionawr 1832; Rhyddfrydwr, enillodd sedd Sir Gaernarfon yn 1868 a bu’n aelod dros y bwrdeistrefi o 1882; roedd ganddo enw barddol, roedd yn gyfaill i Dalhaiarn, a bu ganddo ran fawr yn paratoi’r ffordd i’r Wladfa Gymreig ym Mhatagonia; bu farw ar 18 Rhagfyr 1891.")
+_dwbc("g84-dwb-wynne", "s-WYNN-PEN-1275", "WYNNE family, of Peniarth, Meirionnydd", "Dictionary of Welsh Biography",
+    "William Watkin Edward Wynne (1801–1880), antiquary and owner of the Hengwrt–Peniarth manuscripts, was born at Pickhill Hall on 23 December 1801; he wrote a guide to Harlech Castle and a history of the parish of Llanegryn; he died on 9 June 1880 and was buried at Llanegryn.",
+    "Ganed William Watkin Edward Wynne (1801–1880), hynafiaethydd a pherchennog llawysgrifau Hengwrt–Peniarth, yn Pickhill Hall ar 23 Rhagfyr 1801; ysgrifennodd arweinlyfr i Gastell Harlech a hanes plwyf Llanegryn; bu farw ar 9 Mehefin 1880 a’i gladdu yn Llanegryn.")
+_dwbc("g84-dwb-teddymorgan", "s2-MORG-EDW-1880", "MORGAN, EDWARD (‘E.T.’; 1880 - 1949), rugby player", "Gareth W. Williams",
+    "Born 22 May 1880 at Aber-nant in the Cynon valley; Dr ‘Teddy’ Morgan scored ‘the most historic try in the history of the game in Wales’, which won the match 3–0 for Wales over the All Blacks in Cardiff on 16 December 1905; he scored 14 tries in 16 internationals and toured Australia and New Zealand with the British team in 1904; he died on 1 September 1949.",
+    "Ganed 22 Mai 1880 yn Aber-nant yng Nghwm Cynon; sgoriodd Dr ‘Teddy’ Morgan ‘y cais mwyaf hanesyddol yn hanes y gêm yng Nghymru’, a enillodd y gêm 3–0 i Gymru dros y Crysau Duon yng Nghaerdydd ar 16 Rhagfyr 1905; sgoriodd 14 cais mewn 16 gêm ryngwladol a theithiodd Awstralia a Seland Newydd gyda thîm Prydain yn 1904; bu farw ar 1 Medi 1949.")
+_dwbc("g84-dwb-eirenewhite", "s6-WHIT-LLO-1909", "WHITE, EIRENE LLOYD, Baroness White (1909-1999), politician", "Dictionary of Welsh Biography",
+    "Born Eirene Lloyd Jones in Belfast on 7 November 1909, daughter of Thomas Jones; Labour politician; she died at Trebencyn Park Nursing Home, Abergavenny, on 23 December 1999, and her ashes were scattered in Barry.",
+    "Ganed Eirene Lloyd Jones ym Melffast ar 7 Tachwedd 1909, merch Thomas Jones; gwleidydd Llafur; bu farw yng Nghartref Nyrsio Trebencyn Park, y Fenni, ar 23 Rhagfyr 1999, a gwasgarwyd ei llwch yn y Barri.")
+_dwbc("g84-dwb-tiellis", "s2-ELLI-IOR-1899", "ELLIS, THOMAS IORWERTH (1899 - 1970), educationalist and author", "Dictionary of Welsh Biography",
+    "Born in London on 19 December 1899, son of T. E. Ellis, M.P.; educationalist and author; he died at his home, 4 Laura Place, Aberystwyth, on 20 April 1970 and was buried at Llanfair, Harlech.",
+    "Ganed yn Llundain ar 19 Rhagfyr 1899, mab T. E. Ellis, A.S.; addysgwr ac awdur; bu farw yn ei gartref, 4 Laura Place, Aberystwyth, ar 20 Ebrill 1970 a’i gladdu yn Llanfair, Harlech.")
+_dwbc("g84-dwb-tegla", "s2-DAVI-TEG-1880", "DAVIES, EDWARD TEGLA (1880 - 1967), minister (Meth.) and writer", "Dictionary of Welsh Biography",
+    "Born 31 May 1880 at Hen Giât, Llandegla, Denbighshire, son of a quarryman; Wesleyan minister and writer.",
+    "Ganed 31 Mai 1880 yn yr Hen Giât, Llandegla, Sir Ddinbych, mab i chwarelwr; gweinidog Wesle ac awdur.")
+_dwbc("g84-dwb-rggruffydd", "s11-GRUF-GER-1928", "GRUFFYDD, ROBERT GERAINT (1928-2015), Welsh scholar", "Dictionary of Welsh Biography",
+    "R. Geraint Gruffydd, Welsh scholar, was born on 9 June 1928 at Egryn, an ancient house in Tal-y-bont, Dyffryn Ardudwy.",
+    "Ganed R. Geraint Gruffydd, ysgolhaig Cymraeg, ar 9 Mehefin 1928 yn Egryn, hen dŷ yn Nhal-y-bont, Dyffryn Ardudwy.")
+_dwbc("g84-dwb-djdavies", "s2-DAVI-JAM-1893", "DAVIES, DAVID JAMES (1893 - 1956), economist", "Ceinwen Hannah Thomas",
+    "Born 2 June 1893 at Cefnmwng, near Carmel, Carmarthenshire, son of a miner; he worked in collieries and at Barry Dock, studied economics at Aberystwyth (Ph.D. 1931) and wrote The Economics of Welsh Self-Government (1931).",
+    "Ganed 2 Mehefin 1893 yng Nghefnmwng, ger Carmel, Sir Gaerfyrddin, mab i löwr; gweithiodd mewn glofeydd ac yn nociau’r Barri, astudiodd economeg yn Aberystwyth (Ph.D. 1931) ac ysgrifennodd The Economics of Welsh Self-Government (1931).")
+_dwbc("g84-dwb-salusbury", "s-SALU-LLE-1250", "SALUSBURY family, of Lleweni", "Dictionary of Welsh Biography",
+    "Sir John Salusbury (1567–1612) of Lleweni was elected Member of Parliament for Denbighshire, and ‘was something of a poet’, writing sonnets and love lyrics in English; he died on 24 July 1612.",
+    "Etholwyd Syr John Salusbury (1567–1612) o Leweni yn Aelod Seneddol dros Sir Ddinbych, ac ‘roedd yn dipyn o fardd’, yn ysgrifennu sonedau a thelynegion serch yn Saesneg; bu farw ar 24 Gorffennaf 1612.")
+_dwbc("g84-dwb-deudraeth", "s-EDWA-THO-1863", "EDWARDS, WILLIAM THOMAS (Gwilym Deudraeth; 1863 - 1940), poet", "John William Jones",
+    "One of Wales’s most original and dexterous writers of englynion; he died on 20 March 1940 and was buried in Allerton cemetery, Liverpool.",
+    "Un o feistri mwyaf gwreiddiol a deheuig yr englyn yng Nghymru; bu farw ar 20 Mawrth 1940 a’i gladdu ym mynwent Allerton, Lerpwl.")
+_dwbc("g84-dwb-innes", "s1-INNE-DIC-1887", "INNES, JAMES DICKSON (1887 - 1914), artist", "Dictionary of Welsh Biography",
+    "Born at Llanelli on 27 February 1887; he turned from water-colours to oils and concentrated on landscape painting, his Welsh landscapes bright with jewel-like colour.",
+    "Ganed yn Llanelli ar 27 Chwefror 1887; trodd o ddyfrlliw at olew a chanolbwyntio ar beintio tirluniau, a’i dirluniau Cymreig yn llachar gan liwiau fel gemau.")
+
+def _web(key, short, t, by, en, cy, url):
+    CITES[key] = dict(short=(short, short), t=t, by=(by, by), note=(en, cy), url=url, lang="en")
+
+_web("g84-mw-barrydock", "Amgueddfa Cymru", "Barry Dock construction, photograph (1996.206/2)", "Amgueddfa Cymru – Museum Wales, Collections Online",
+    "A photograph by M. R. Collings of the construction of Barry No. 1 Dock: ‘Letting water into the dock’, dated 29 June 1889.",
+    "Ffotograff gan M. R. Collings o adeiladu Doc Rhif 1 y Barri: ‘Gollwng dŵr i’r doc’, dyddiedig 29 Mehefin 1889.",
+    "https://museum.wales/collections/online/object/736e1d88-d020-3a5f-8fdf-2c26db8a0e88/")
+_web("g84-astro-iroberts", "Astronomy", "Dec. 29, 1888: The Andromeda Galaxy is photographed", "Astronomy magazine",
+    "The Welsh amateur astronomer Isaac Roberts, with a 20-inch reflector at his observatory on Merseyside, captured on 29 December 1888 the first photograph of the Andromeda Galaxy, then called the Andromeda Nebula; its spiral structure was taken for a star system in formation.",
+    "Ar 29 Rhagfyr 1888 tynnodd y seryddwr amatur o Gymro Isaac Roberts, â thelesgop adlewyrchu 20 modfedd yn ei arsyllfa ar Lannau Mersi, y ffotograff cyntaf o Alaeth Andromeda, Nifwl Andromeda bryd hynny; tybid mai system o sêr yn ffurfio oedd ei siâp troellog.",
+    "https://www.astronomy.com/today-in-the-history-of-astronomy/dec-29-1888-the-andromeda-galaxy-is-photographed/")
+_web("g84-nr-severn", "Network Rail", "Open day marks Severn Tunnel’s 125 years of service", "Network Rail, 2 September 2011",
+    "The 4-mile twin-track Severn Tunnel, part of the Great Western main line, celebrated 125 years; ‘for more than 100 years, the tunnel was the longest mainline railway tunnel in Britain’, and the Sudbrook pumping station removes more than 10 million gallons of spring water a day.",
+    "Dathlodd Twnnel Hafren, twnnel trac dwbl 4 milltir ar brif linell y Great Western, 125 mlynedd; ‘am fwy na 100 mlynedd, hwn oedd y twnnel rheilffordd prif linell hiraf ym Mhrydain’, ac mae gorsaf bwmpio Sudbrook yn codi mwy na 10 miliwn galwyn o ddŵr ffynnon y dydd.",
+    "https://www.networkrailmediacentre.co.uk/news/open-day-marks-severn-tunnels-125-years-of-service")
+_web("g84-herald-ioan", "Herald.Wales", "Llwydcoed to Hollywood", "Herald.Wales",
+    "Ioan Gruffudd was born on 6 October 1973 in Llwydcoed, Aberdare, the eldest of three; he played Horatio Hornblower (1998–2003) and Mister Fantastic (Reed Richards) in Fantastic Four (2005).",
+    "Ganed Ioan Gruffudd ar 6 Hydref 1973 yn Llwydcoed, Aberdâr, yr hynaf o dri; chwaraeodd Horatio Hornblower (1998–2003) a Mister Fantastic (Reed Richards) yn Fantastic Four (2005).",
+    "https://herald.wales/?p=72607")
+_web("g84-rfl-boston", "Rugby Football League", "In memoriam: Sir Billy Boston", "The Rugby Football League",
+    "Born on 6 August 1934 in Butetown (Tiger Bay), Cardiff, the sixth of eleven children; for Wigan he scored 478 tries in 488 games; at 90 he was knighted by King Charles, the sport’s first knight in its 130-year history.",
+    "Ganed ar 6 Awst 1934 yn Butetown (Tiger Bay), Caerdydd, y chweched o un ar ddeg o blant; i Wigan sgoriodd 478 o geisiau mewn 488 o gemau; yn 90 oed fe’i hurddwyd yn farchog gan y Brenin Charles, marchog cyntaf y gamp yn ei 130 mlynedd.",
+    "https://www.rugby-league.com/article/65060/in-memoriam-sir-billy-boston")
+_web("g84-teamgb-cooke", "Team GB", "How Nicole Cooke made road race history for British cycling at Beijing 2008", "Team GB",
+    "In the driving rain of Beijing on 10 August 2008 Nicole Cooke won the Olympic road race.",
+    "Yng nglaw trwm Beijing ar 10 Awst 2008 enillodd Nicole Cooke y ras ffordd Olympaidd.",
+    "https://www.teamgb.com/article/how-nicole-cooke-road-race-history-british-cycling-beijing-2008/2azqTSEmyAwhVZjdKtdYYV")
+_web("g84-scotsman-valance", "The Scotsman", "Obituary: Ricky Valance, Welshman who had massive hit with Tell Laura I Love Her", "The Scotsman",
+    "Ricky Valance, singer, born David Spencer on 10 April 1936 at Ynysddu in Monmouthshire; died 12 June 2020, aged 84.",
+    "Ricky Valance, canwr, a anwyd yn David Spencer ar 10 Ebrill 1936 yn Ynys-ddu, Sir Fynwy; bu farw 12 Mehefin 2020, yn 84 oed.",
+    "https://www.scotsman.com/news/people/obituary-ricky-valance-welshman-who-had-massive-hit-tell-laura-i-love-her-2894780")
+_web("g84-opscot-tear", "Opera Scotland", "Robert Tear", "Opera Scotland",
+    "Robert Tear, Welsh tenor, was born at Barry, Glamorgan, on 8 March 1939; he had a significant international career as a lyric tenor in concert and opera.",
+    "Ganed Robert Tear, tenor o Gymro, yn y Barri, Morgannwg, ar 8 Mawrth 1939; cafodd yrfa ryngwladol bwysig fel tenor telynegol mewn cyngherddau ac opera.",
+    "https://operascotland.org/person/927/Robert-Tear")
+_web("g84-olympedia-doull", "Olympedia", "Owain Doull", "Olympedia",
+    "Owain Doull, born 2 May 1993 in Cardiff; track cyclist, Olympic gold medallist for Great Britain.",
+    "Owain Doull, a anwyd 2 Mai 1993 yng Nghaerdydd; seiclwr trac, enillydd medal aur Olympaidd i Brydain.",
+    "https://www.olympedia.org/athletes/134003")
+_web("g84-css-scott", "Captain Scott Society", "The Captain Scott Society", "The Captain Scott Society",
+    "On 13 June 1910 the business community of Cardiff entertained Captain Scott, his officers and the scientists of the British Antarctic Expedition to a dinner in the Royal Hotel, Cardiff, just two days before their departure south.",
+    "Ar 13 Mehefin 1910 rhoddodd gwŷr busnes Caerdydd ginio i’r Capten Scott, ei swyddogion a gwyddonwyr Taith Antarctig Prydain yng Ngwesty’r Royal, Caerdydd, ddeuddydd yn unig cyn iddynt hwylio i’r de.",
+    "https://www.captainscottsociety.com")
+_web("g84-cvhs-caradog", "Cynon Valley History Society", "Aberdare chronology", "Cynon Valley History Society",
+    "1872–3: victories of the South Wales Choral Union (‘Y Côr Mawr’), led by Griffith Rhys Jones (Caradog), at the Crystal Palace, London; 1920: the statue commemorating Caradog and his victories as conductor of the Côr Mawr at the Crystal Palace in 1872 and 1873 is unveiled by Lord Aberdare.",
+    "1872–3: buddugoliaethau Undeb Corawl De Cymru (‘Y Côr Mawr’), dan arweiniad Griffith Rhys Jones (Caradog), yn y Palas Grisial, Llundain; 1920: dadorchuddir y cerflun i Garadog a’i fuddugoliaethau yn arwain y Côr Mawr yn y Palas Grisial yn 1872 a 1873 gan yr Arglwydd Aberdâr.",
+    "https://www.cvhs.org.uk/timeline/chron.html")

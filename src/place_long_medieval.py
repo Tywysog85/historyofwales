@@ -100,7 +100,7 @@ LONG["chepstow"] = dict(
     en=[
         "Castell Cas-gwent, Chepstow Castle, stands on limestone cliffs above the Wye, on the edge of Wales. Begun in 1067, it is the oldest surviving stone fortification built in Britain since the Romans.[[cite:g09-cadw-chepstow,g77-argus-chepstow,lp-chepstow-coflein]]",
         "|| Begun | 1067, under William FitzOsbern[[cite:g09-cadw-chepstow,lp-chepstow-coflein]]",
-        "|| First name | Striguil, from the Welsh ystraigl, a river bend[[cite:lp-chepstow-wiki]]",
+        "|| First name | Striguil, its name from a very early period[[cite:g77-coxe-striguil,g77-gerald-desc-rivers]]",
         "|| In care of | Cadw[[cite:g09-cadw-chepstow]]",
         "## A Welsh name on the cliffs",
         "In Gerald of Wales’s day the castle was called Strigul: the Wye, he wrote, ‘proceeds to Strigul castle, below which it empties itself into the sea’.[[cite:g77-gerald-desc-rivers]] The castle guarded an important crossing of the Wye, on the way inland to Monmouth and Hereford. Its first name, Striguil, came from the Welsh word ystraigl, a bend in the river. Only in about the 14th century did it take the name of the market town beside it, Chepstow, in Welsh Cas-gwent.[[cite:lp-chepstow-wiki]]",
@@ -116,7 +116,7 @@ LONG["chepstow"] = dict(
     cy=[
         "Saif Castell Cas-gwent ar glogwyni calchfaen uwchben afon Gwy, ar ffin Cymru. Fe’i dechreuwyd yn 1067, a dyma’r amddiffynfa garreg hynaf sydd wedi goroesi ym Mhrydain o’r cyfnod wedi’r Rhufeiniaid.[[cite:g09-cadw-chepstow,g77-argus-chepstow,lp-chepstow-coflein]]",
         "|| Dechreuwyd | 1067, dan William FitzOsbern[[cite:g09-cadw-chepstow,lp-chepstow-coflein]]",
-        "|| Enw cyntaf | Striguil, o’r Gymraeg ystraigl, tro yn yr afon[[cite:lp-chepstow-wiki]]",
+        "|| Enw cyntaf | Striguil, ei enw o gyfnod cynnar iawn[[cite:g77-coxe-striguil,g77-gerald-desc-rivers]]",
         "|| Yng ngofal | Cadw[[cite:g09-cadw-chepstow]]",
         "## Enw Cymraeg ar y clogwyni",
         "Yn nyddiau Gerallt Gymro, Strigul oedd enw’r castell: llifa Gwy, meddai, ‘ymlaen at gastell Strigul, islaw iddo y mae’n arllwys i’r môr’.[[cite:g77-gerald-desc-rivers]] Gwyliai’r castell groesfan bwysig ar afon Gwy, ar y ffordd i Drefynwy a Henffordd. Daeth ei enw cyntaf, Striguil, o’r gair Cymraeg ystraigl, tro yn yr afon. Dim ond tua’r 14eg ganrif y cymerodd enw’r dref farchnad wrth ei ymyl, Cas-gwent, Chepstow yn Saesneg.[[cite:lp-chepstow-wiki]]",

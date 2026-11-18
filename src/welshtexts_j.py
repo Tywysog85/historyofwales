@@ -199,7 +199,7 @@ PAGES["llyfr-iorwerth"] = dict(pEn=[
     "Iorwerth adds a third part that the other families do not have in the same form: the Judges’ Test Book, which a young lawyer had to master before he could judge. Its preface tells where the book came from: Iorwerth gathered it from the book of Cyfnerth son of Morgeneu, the book of Gwair son of Rhufawn, the book of Goronwy son of Moreiddig, the old book of the White House, and the best books he could find in Gwynedd, Powys and Deheubarth.[[cite:lb-owen-ven]]",
     "!! lb-iorwerth-books",
     "## The Black Book of Chirk",
-    "The oldest copy, the Black Book of Chirk, was written about the middle of the 1200s, perhaps at Bangor in Gwynedd, for it keeps laws that belong to Arfon alone. It is the earliest collection of the law of Hywel in Welsh, and it is now in the National Library of Wales, as Peniarth 29.[[cite:grant-chirk,g24-mj-chirk,g83-owen-preface]] It is one of the oldest books of Welsh prose there is.[[cite:lb-chirk-wici,lb-chirk-wiki]]",
+    "The oldest copy, the Black Book of Chirk, was written about the middle of the 1200s, perhaps at Bangor in Gwynedd, for it keeps laws that belong to Arfon alone. It is the earliest collection of the law of Hywel in Welsh, and it is now in the National Library of Wales, as Peniarth 29.[[cite:grant-chirk,g24-mj-chirk,g83-owen-preface]] Like the other early books of Iorwerth, it is one of the oldest books of Welsh prose there is.[[cite:g83-roberts-z]]",
 ], pCy=[
     "|| Teulu | llyfrau cyfraith Gwynedd",
     "|| Lluniwyd gan | Iorwerth ap Madog, cyfreithiwr o Wynedd, ar ddechrau’r 1200au",
@@ -214,7 +214,7 @@ PAGES["llyfr-iorwerth"] = dict(pEn=[
     "Mae Iorwerth yn ychwanegu trydedd ran nad yw gan y teuluoedd eraill yn yr un ffurf: Llyfr Prawf Ynad, y bu’n rhaid i gyfreithiwr ifanc ei feistroli cyn y câi farnu. Mae ei ragair yn dweud o ble daeth y llyfr: casglodd Iorwerth ef o lyfr Cyfnerth fab Morgeneu, llyfr Gwair fab Rhufawn, llyfr Goronwy fab Moreiddig, hen lyfr y Tŷ Gwyn, a’r llyfrau gorau y gallai eu cael yng Ngwynedd, Powys a’r Deheubarth.[[cite:lb-owen-ven]]",
     "!! lb-iorwerth-books",
     "## Llyfr Du’r Waun",
-    "Ysgrifennwyd y copi hynaf, Llyfr Du’r Waun, tua chanol y 1200au, efallai ym Mangor yng Ngwynedd, gan ei fod yn cadw cyfreithiau sy’n perthyn i Arfon yn unig. Dyma’r casgliad cynharaf o gyfraith Hywel yn Gymraeg, ac mae bellach yn Llyfrgell Genedlaethol Cymru, fel Peniarth 29.[[cite:grant-chirk,g24-mj-chirk,g83-owen-preface]] Mae’n un o’r llyfrau rhyddiaith Gymraeg hynaf sydd.[[cite:lb-chirk-wici,lb-chirk-wiki]]",
+    "Ysgrifennwyd y copi hynaf, Llyfr Du’r Waun, tua chanol y 1200au, efallai ym Mangor yng Ngwynedd, gan ei fod yn cadw cyfreithiau sy’n perthyn i Arfon yn unig. Dyma’r casgliad cynharaf o gyfraith Hywel yn Gymraeg, ac mae bellach yn Llyfrgell Genedlaethol Cymru, fel Peniarth 29.[[cite:grant-chirk,g24-mj-chirk,g83-owen-preface]] Fel llyfrau cynnar eraill Iorwerth, mae’n un o’r llyfrau rhyddiaith Gymraeg hynaf sydd.[[cite:g83-roberts-z]]",
 ], people=["hywel-dda", "llywelyn-fawr", "maelgwn-gwynedd"],
     links=[("laws.html", "The laws of Hywel Dda", "Cyfraith Hywel Dda"), ("book-chirk.html", "The Black Book of Chirk", "Llyfr Du’r Waun"),
            ("text-llyfr-prawf.html", "The Judges’ Test Book", "Llyfr Prawf Ynad"), ("court-aberffraw.html", "The court of Aberffraw in 3D", "Llys Aberffraw mewn 3D")])
