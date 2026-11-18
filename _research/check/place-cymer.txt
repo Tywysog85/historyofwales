@@ -1,0 +1,88 @@
+=== SOURCE: https://coflein.gov.uk/en/site/95420
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/95420)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Cymer Abbey;Cymmer Abbey
+Details
+Images
+Related Sites
+Related Archives
+Title Cymer Abbey;Cymmer Abbey
+NPRN 95420
+Map Reference SH71NW
+Grid Reference SH7213819541
+Unitary (Local) Authority Gwynedd
+Old County Merioneth
+Type Of Site ABBEY
+Period Medieval
+Loading Map
+Description Cymer Abbey was founded in 1198/9 and dedicated to the Virgin Mary, under the patronage of Maredudd ap Cynan, Lord of Merioneth and grandson of Owain Gwyned.
+While Cistercian Orders were by their very nature secluded and austere, Cymer was notably poor, in part due to the Welsh Wars of Edward I (1276-77 and 1282-3), and thus the considerable remains of the church and tower are conspicuously plain. The original design for the church was never completed; it does not conform to the standard cross-shaped plan, lacking northern and southern transepts, and the choir and presbytery, originally intended to lie to the east of the building, were incorporated into the nave. Plans for a central tower were abandoned in the fourteenth century, replaced by the unusual western tower. The abbey features buff sandstone dressings and some red sandstone carvings, but is primarily of crude local rubble and boulder construction.
+To the south of the church, only foundations remain of the cloister and claustral buildings. The abbots' lodgings (NPRN 3048) and abbey farmhouse (NPRN 28142), both extensively restored, remain to the west of the site in what had been the outer court. After the dissolution the immediate lands of Cymer were integrated into the parish of St Illtyd's Church, Llanelltyd (NPRN 43876).
+Source: Robinson, David M. 1995. Cymer Abbey: Cadw Guide (Second Edition)
+K Steele, RCAHMW, 7 November 2008
+Resources Download Type Source Description pdf CPAT - Clwyd-Powys Archaeological Trust Reports Clwyd-Powys Archaeological Trust Report No 1340 entitled: 'The Monastic Granges of East Wales: A Scheduling Enhancement Project' prepared by R. J. Silvester and R. Hankinson 2015. pdf GAT - Gwynedd Archaeological Trust Reports Gwynedd Archaeological Trust Report relating to archaeological Watching Brief, Vanner Caravan Site, Llanelltyd. Project No: G2105. Report No: 836.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4738
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+4738
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+17/06/1966
+Date of Amendment
+Name of Property
+Cymer Abbey
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Llanelltyd
+Town
+Locality
+Cymer Abbey
+Easting
+272134
+Northing
+319517
+Street Side
+N
+Location
+Situated in the lap of the vale near the Afon Mawddach and on the opposite bank of the river to Llanelltyd village; accessed via a lane leading NE off the main road.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Cistercian abbey dedicated to the Virgin Mary; founded in 1198 by Hywel, Lord of Merioneth and great-grandson of Owain Gwynedd; originally settled by a party of monks from the community at Cwmhir. Llywelyn the Great granted the charter in 1209 to the first abbot, Esau, and by this time the choir of the church, at least is likely to have been completed. Both Edward I and Edward II confirmed the charter, and in 1291 the abbey's income is noted as ú20. The claustral buildings do not seem to have been completed and the church itself was provided with a W tower in the mid C14, when the projected central tower was abandoned. At its Dissolution in 1536 the abbey's income was recorded as ú58 13s 4d, (ú58.67p), a comparatively small figure. The last abbot, Lewis Thomas, was appointed suffragan Bishop of Shrewsbury in 1537. The abbey was subsequently leased to one John Powis, a court official, for twenty-one years.
+Exterior
+Of the original complex only the ruins of the church survive, the conventual buildings being recognisable only through foundations. The remaining elements of this are of rubble with buff-coloured and red sandstone dressings and are transitional/ early English towards the E and Decorated Gothic at the W end. The church has a long continuous nave and chancel with a straight E end. Here, three tall lancets pierce the gable with wide inner splays. The taller central one has cable moulding and plain, engaged, cushion-type capitals; moulded lozenge decoration to that at R (corresponding L lost). Plain flanking lancets with similar capitals with moulded necking. Moulded, arched recess to the chancel S wall with, to the R a wide, segmental-arched tombrecess. W of this the sedilia, one arch (to L) of which remains; this is cable moulded and is supported on a compound pier with transitional capital and base. To the R a similar engaged capital and shaft. Beyond this to the W the cloister entrance; heavily-moulded jambs and round-arched head. The cloister-facingside has 2 arches, one inside the other; continuous cable moulding. There is no triforium, though the splayed bases of four clerestorey windows survive to the S wall. On the N side of the chancel, a pointed-arched, moulded and labelled tomb recess. The 3 western-most bays of the nave are arcaded to the N and lead to a ruined N aisle; octagonal piers on plain, chamfered bases with simple moulded capitals. Chamfered, pointed arches with similar inner arches; at the western-most springing a weathered head-corbel. Above the arcade is evidence for 2 further clerestorey windows. The rubble base of a chest tomb survives near the second arch. Lancet base to E end of N aisle and a similar opening to W; other, demolition-related openings and breaks. At the S side of the E wall is a small square aumbrey witha rebate for a door. The ground floor of the C14 W tower survives with 3 arched lights; wide internal splays with segmental heads. In the SW corner, the remains of a newel stair with evidence for a corner buttress here externally.
+Scheduled Ancient Monument ME 001.
+Interior
+Reason for designation
+Sources
+T.P. Ellis, Dolgelley and Llanelltyd: the Storey of two Parishes, 1928, 38-52;,
+A. New, A Guide to the Abbeys of England and Wales,1985, 134-5;,
+RCAHMW Inventory vol. VI, County of Merioneth, 1921, 96.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
