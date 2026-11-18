@@ -12,9 +12,12 @@ permissions:
   pages: write
   id-token: write
 
+# A run that has started always finishes (so the site really goes live when many changes are merged close
+# together); newer pushes wait, and GitHub keeps only the newest waiting one, so the last change still goes up.
+# With cancel-in-progress: true, six deploys in a row were cut off on 18 Nov 2026 (SKILLS.md, "Cloudflare Pages").
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   build:

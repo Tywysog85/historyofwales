@@ -571,7 +571,7 @@ CITES["pi-calon-wiki"] = wp("Calon Lân", "Calon_L%C3%A2n",
 LONG["daniel-james-gwyrosydd"] = dict(
     en=[
         "Daniel James, the poet Gwyrosydd, was an ironworker and tinplate worker from Treboeth above Swansea who wrote the words of Calon Lân. His hymn, which asks not for riches but for a pure heart, regularly tops the lists of favourite Welsh hymns and is sung before almost every rugby Test match that Wales plays.[[cite:pi-gwyr-wiki,pi-calon-wiki]]",
-        "|| Born | January 1848, Treboeth, Swansea (the Dictionary of Welsh Biography gives 1847)",
+        "|| Born | 13 January 1847, Treboeth, Swansea (some later accounts give 1848)",
         "|| Bardic name | Gwyrosydd",
         "|| Work | Puddler, tinplate worker and collier",
         "|| Famous for | The words of Calon Lân",
@@ -596,7 +596,7 @@ LONG["daniel-james-gwyrosydd"] = dict(
     ],
     cy=[
         "Gweithiwr haearn a thunplat o Dreboeth uwchben Abertawe oedd Daniel James, y bardd Gwyrosydd, a ysgrifennodd eiriau Calon Lân. Mae ei emyn, sy’n gofyn nid am gyfoeth ond am galon lân, yn aml ar frig rhestrau hoff emynau Cymru, ac fe’i cenir cyn bron pob gêm brawf rygbi y mae Cymru’n ei chwarae.[[cite:pi-gwyr-wiki,pi-calon-wiki]]",
-        "|| Ganed | Ionawr 1848, Treboeth, Abertawe (1847 yn ôl y Bywgraffiadur Cymreig)",
+        "|| Ganed | 13 Ionawr 1847, Treboeth, Abertawe (rhoddir 1848 mewn rhai hanesion diweddarach)",
         "|| Enw barddol | Gwyrosydd",
         "|| Gwaith | Pwdler, gweithiwr tunplat a glöwr",
         "|| Enwog am | Eiriau Calon Lân",

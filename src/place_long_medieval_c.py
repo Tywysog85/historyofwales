@@ -357,6 +357,12 @@ LONG["llanthony"] = dict(
         "Mae’r adfeilion yng ngofal Cadw ac am ddim i fynd iddynt, islaw Crib y Darren, ac mae rhan o’r hen adeiladau bellach yn Westy’r Abaty.[[cite:lp-llanthony-wiki]]",
     ],
 )
+CITES["lp-cymer-monwales"] = dict(short=("Monastic Wales: Cymer", "Monastic Wales: Cymer"), t="Site details: Cymer (Abbey)",
+    by=("Monastic Wales, a database of the religious houses of medieval Wales (Bangor, Cardiff, Aberystwyth and Swansea universities)", "Monastic Wales, cronfa ddata tai crefydd Cymru’r Oesoedd Canol (prifysgolion Bangor, Caerdydd, Aberystwyth ac Abertawe)"),
+    note=("The abbey’s silver gilt chalice and paten of the thirteenth century were found in 1890, hidden under a stone at Cwm-y-mynach, and are now in the National Museum of Wales; the database cites H. J. Owen’s article on the chalice and paten (1955).",
+          "Cafwyd cwpan cymun a phlât arian euraid yr abaty o’r drydedd ganrif ar ddeg yn 1890, ynghudd dan garreg yng Nghwm-y-mynach, ac maent bellach yn Amgueddfa Genedlaethol Cymru; mae’r gronfa ddata’n cyfeirio at erthygl H. J. Owen ar y cwpan a’r plât (1955)."),
+    url="https://www.monasticwales.org/site/27", lang="en")
+
 CITES["lp-cymer-wiki"] = wp("Cymer Abbey", "Cymer_Abbey",
                           "Cymer Abbey, Abaty Cymer, a ruined Cistercian abbey near Llanelltyd, just north of Dolgellau; dedicated to the Virgin Mary under the patronage of Maredudd ap Cynan ab Owain Gwynedd, Lord of Meirionnydd, grandson of Owain Gwynedd, and his brother Gruffudd ap Cynan; a daughter house of Cwmhir; the church is a simple nave with aisles and no transepts, of local rubble with buff sandstone dressings and some red sandstone carving, with a west tower; like other Welsh Cistercian houses it farmed sheep and bred horses, supplying them to Llywelyn the Great, who gave the abbey mining rights in 1209; a base for the troops of Llywelyn ap Gruffudd in 1275 and 1279; it possessed a fine 13th-century silver gilt chalice and paten, hidden at the dissolution and found again in 1898 under a stone at Cwm-y-mynach, now in the National Museum of Wales in Cardiff; it stands by the Mawddach just above where the Wnion joins it, so its full title was Kymer deu dyfyr, the meeting of the waters, at the lowest ford across the Mawddach; in Cadw’s care and open most days.",
                           "Abaty Cymer, abaty Sistersaidd adfeiliedig ger Llanelltyd, ychydig i’r gogledd o Ddolgellau; cysegrwyd i’r Forwyn Fair dan nawdd Maredudd ap Cynan ab Owain Gwynedd, Arglwydd Meirionnydd, ŵyr Owain Gwynedd, a’i frawd Gruffudd ap Cynan; merch-dŷ i Gwm-hir; mae’r eglwys yn gorff syml gydag eilau a dim croesfa, o rwbel lleol gyda manylion tywodfaen llwydfelyn a pheth cerfio tywodfaen coch, gyda thŵr gorllewinol; fel tai Sistersaidd eraill Cymru ffermiai ddefaid a magu ceffylau, gan eu cyflenwi i Lywelyn Fawr, a roddodd hawliau mwyngloddio i’r abaty yn 1209; canolfan i filwyr Llywelyn ap Gruffudd yn 1275 a 1279; roedd ganddo gwpan cymun a phlât arian euraid cain o’r 13eg ganrif, a guddiwyd adeg y diddymu ac a gafwyd eto yn 1898 dan garreg yng Nghwm-y-mynach, sydd bellach yn Amgueddfa Genedlaethol Cymru yng Nghaerdydd; saif ger afon Mawddach ychydig uwchlaw lle mae’r Wnion yn ymuno â hi, felly ei deitl llawn oedd Kymer deu dyfyr, cymer y dyfroedd, wrth y rhyd isaf dros y Fawddach; yng ngofal Cadw ac ar agor y rhan fwyaf o ddyddiau.")
@@ -382,7 +388,7 @@ LONG["cymer"] = dict(
         "## Sheep, horses and fish",
         "The monks farmed sheep and bred horses, supplying them to Llywelyn the Great. They fished the river, and the remains of their fish weir can still be seen; they kept dairies, mined in the hills and traded in small ships.[[cite:lp-cymer-wiki,lp-cymer-cy]]",
         "## The hidden chalice",
-        "At the dissolution the monks hid their finest treasure, a 13th-century chalice and paten of silver gilt. They were found again in 1898 under a stone at Cwm-y-mynach, and are now in the National Museum of Wales in Cardiff.[[cite:lp-cymer-wiki]]",
+        "At the dissolution the monks hid their finest treasure, a 13th-century chalice and paten of silver gilt. They were found again in 1890 under a stone at Cwm-y-mynach, and are now in the National Museum of Wales in Cardiff.[[cite:lp-cymer-monwales]]",
         "## Visiting",
         "The church is plain and simple, a nave with aisles and no transepts, with a small square west tower of the 14th century. The ruins are Grade I listed, in Cadw’s care and open most days, beside the abbey farm.[[cite:lp-cymer-wiki,lp-cymer-cy,lp-cymer-coflein]]",
     ],
@@ -398,7 +404,7 @@ LONG["cymer"] = dict(
         "## Defaid, ceffylau a physgod",
         "Ffermiai’r mynaich ddefaid a magu ceffylau, gan eu cyflenwi i Lywelyn Fawr. Pysgotent yn yr afon, ac mae olion eu cored i’w gweld o hyd; cadwent laethdai, mwyngloddio yn y bryniau a masnachu mewn llongau bach.[[cite:lp-cymer-wiki,lp-cymer-cy]]",
         "## Y cwpan cudd",
-        "Adeg y diddymu cuddiodd y mynaich eu trysor gorau, cwpan cymun a phlât o arian euraid o’r 13eg ganrif. Fe’u cafwyd eto yn 1898 dan garreg yng Nghwm-y-mynach, ac maent bellach yn Amgueddfa Genedlaethol Cymru yng Nghaerdydd.[[cite:lp-cymer-wiki]]",
+        "Adeg y diddymu cuddiodd y mynaich eu trysor gorau, cwpan cymun a phlât o arian euraid o’r 13eg ganrif. Fe’u cafwyd eto yn 1890 dan garreg yng Nghwm-y-mynach, ac maent bellach yn Amgueddfa Genedlaethol Cymru yng Nghaerdydd.[[cite:lp-cymer-monwales]]",
         "## Ymweld",
         "Plaen a syml yw’r eglwys, corff gydag eilau a dim croesfa, gyda thŵr gorllewinol sgwâr bychan o’r 14eg ganrif. Mae’r adfeilion yn rhestredig Gradd I, yng ngofal Cadw ac ar agor y rhan fwyaf o ddyddiau, wrth ymyl fferm yr abaty.[[cite:lp-cymer-wiki,lp-cymer-cy,lp-cymer-coflein]]",
     ],
