@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Meilir and Einion ap Gwalchmai, Einion Wan and Seisyll Bryffwrch in full", "Meilir ac Einion ap Gwalchmai, Einion Wan a Seisyll Bryffwrch yn llawn",
+     "Twenty-two more poems of the princes in full Welsh with long guides: Einion ap Gwalchmai’s May elegy for Nest and his ‘lovely is summer’, Meilir ap Gwalchmai’s awdlau to God, Einion Wan’s elegies for Madog of Powys and Llywelyn the Great, Gwgon Brydydd’s onslaught at Llangollen, and Seisyll Bryffwrch’s elegy for Owain Gwynedd and his song of the Lord Rhys and the five earls.",
+     "Dwy gerdd ar hugain arall gan Feirdd y Tywysogion yn Gymraeg llawn gydag arweiniad hir: marwnad Fai Einion ap Gwalchmai i Nest a’i ‘Aduwyn’, awdlau Meilir ap Gwalchmai i Dduw, marwnadau Einion Wan i Fadog o Bowys a Llywelyn Fawr, rhuthr Gwgon Brydydd yn Llangollen, a marwnad Seisyll Bryffwrch i Owain Gwynedd a’i gân i’r Arglwydd Rhys a’r pum iarll.",
+     "text-einion-gwalchmai-adef-nef.html"),
     ("2026-11-18", "Dafydd Benfras, every poem in full", "Dafydd Benfras, pob cerdd yn llawn",
      "All the poems of Dafydd Benfras are now on the site in full Welsh with long guides: his elegies for Llywelyn the Great and his sons Gruffudd and Dafydd, his lament for all three, his song counting the raids of Llywelyn ap Gruffudd, and his lines by the winter sea: ‘I never knew how to speak English’. Einion ap Gwgon’s song of Llywelyn’s war of 1215 is here too.",
      "Mae holl gerddi Dafydd Benfras ar y wefan bellach yn Gymraeg llawn gydag arweiniad hir: ei farwnadau i Lywelyn Fawr a’i feibion Gruffudd a Dafydd, ei alarnad am y tri, ei gân yn cyfrif cyrchoedd Llywelyn ap Gruffudd, a’i linellau ger môr y gaeaf: ‘Ni wybum erioed medru Saesneg’. Mae cân Einion ap Gwgon am ryfel Llywelyn yn 1215 yma hefyd.",
