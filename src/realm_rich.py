@@ -276,3 +276,21 @@ ADD["efrog"] = dict(en=[
     "## Caer Efrog",
     "Dechreuodd Efrog Rufeinig yn y blynyddoedd 71 i 74, pan ddaeth y Nawfed Lleng dan y llywodraethwr Cerialis i ddal y Brigantes a orchfygwyd. Cadwodd Severus ei lys yno, ac yn 306, pan fu farw Constantius yn Efrog, cyhoeddwyd Cystennin Fawr yn ymerawdwr yn y ddinas ei hun.[[cite:g71-rchme-york]] Eboracum oedd yr enw Rhufeinig, fel y sillafodd y daearyddwr Ptolemi ef, neu Eburacum.[[cite:g81-rchme-eboracum]] Rhydd yr Historia Brittonum Gaer Efrog yn gyntaf ymhlith tair dinas ar ddeg ar hugain Prydain.[[cite:g10-hb-fordham]] Mae’r enw’n fyw yn y storïau Cymraeg: gwnaeth Sieffre o Fynwy Efrog yn adeiladydd Caer Efrog, ac mae Peredur fab Efrog yn arwr un o’r storïau Cymraeg.[[cite:g65-wcd-gwgon,g65-peredur1]]",
 ])
+
+# More for the kingdom pages still under a three-minute read (Ifan, 18 November 2026: "all pages are meant to be at least
+# a 3 minute read"): src/realm_more_3min.py (and _b) hold ADD[realm id] = dict(en, cy) plus CITES, added after the above.
+import importlib as _il  # noqa: E402
+for _s in ("", "_b", "_c"):
+    try:
+        _m = _il.import_module(f"realm_more_3min{_s}")
+    except ModuleNotFoundError as _err:
+        if _err.name != f"realm_more_3min{_s}":
+            raise
+        continue
+    for _k, _v in _m.ADD.items():
+        _o = ADD.get(_k, dict(en=[], cy=[]))
+        ADD[_k] = dict(en=list(_o["en"]) + list(_v["en"]), cy=list(_o["cy"]) + list(_v["cy"]))
+    for _k, _v in _m.CITES.items():
+        if _k in CITES:
+            raise SystemExit(f"src/{_m.__name__}: source key '{_k}' is used twice")
+        CITES[_k] = _v
