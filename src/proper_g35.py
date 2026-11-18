@@ -175,3 +175,45 @@ CITES["g35-titmuss-evacuation"] = dict(short=("Titmuss, Problems of Social Polic
     note=("In the early hours of 1 September 1939 the government’s evacuation scheme began to operate, and in three days it moved 1,473,000 people from the crowded cities of Britain, most of them mothers and children, before war was declared on 3 September.",
           "Yn oriau mân 1 Medi 1939 dechreuodd cynllun symud y llywodraeth weithio, ac mewn tri diwrnod symudodd 1,473,000 o bobl o ddinasoedd gorlawn Prydain, mamau a phlant gan mwyaf, cyn cyhoeddi rhyfel ar 3 Medi."),
     url="https://ibiblio.org/hyperwar/UN/UK/UK-Civil-Social/UK-Civil-Social-7.html", lang="en")
+
+CITES["g35-urdd-centres"] = dict(short=("Urdd Gobaith Cymru", "Urdd Gobaith Cymru"), t="Our residential centres",
+    by=("Urdd Gobaith Cymru, urdd.cymru", "Urdd Gobaith Cymru, urdd.cymru"),
+    note=("The Urdd’s residential centres are Llangrannog on the Ceredigion coast, Glan-llyn on the shores of Llyn Tegid near Bala, the Cardiff Residential Centre in the heart of Cardiff Bay, and Pentre Ifan between the Preseli Hills and the Pembrokeshire coast, all offering activities in a Welsh atmosphere.",
+          "Canolfannau preswyl yr Urdd yw Llangrannog ar arfordir Ceredigion, Glan-llyn ar lan Llyn Tegid ger y Bala, Canolfan Breswyl Caerdydd yng nghanol Bae Caerdydd, a Phentre Ifan rhwng y Preselau ac arfordir Penfro, a phob un yn cynnig gweithgareddau mewn awyrgylch Cymraeg."),
+    url="https://urdd.cymru/en/residentialcentres/", lang="en")
+
+CITES["g35-bbc-gresfordhymn"] = dict(short=("BBC Radio 4", "BBC Radio 4"), t="Soul Music: Gresford, the Miners’ Hymn",
+    by=("BBC Radio 4, Soul Music, produced by Karen Gregor, first broadcast February 2012", "BBC Radio 4, Soul Music, cynhyrchydd Karen Gregor, darlledwyd gyntaf Chwefror 2012"),
+    note=("Gresford, the Miners’ Hymn, was written by a former miner, Robert Saint, to commemorate the Gresford pit disaster of 1934, and has been played at mining events ever since; George Leslie Lister wrote words for it in 1970.",
+          "Ysgrifennwyd Gresford, Emyn y Glowyr, gan gyn-löwr, Robert Saint, i goffáu trychineb pwll Gresffordd yn 1934, ac fe’i chwaraewyd mewn digwyddiadau glofaol byth ers hynny; ysgrifennodd George Leslie Lister eiriau iddi yn 1970."),
+    url="https://www.bbc.co.uk/programmes/b01blj2b", lang="en")
+
+CITES["g35-fhw-milkwood"] = dict(short=("Film Hub Wales", "Canolfan Ffilm Cymru"), t="Under Milk Wood (1972)",
+    by=("Film Hub Wales / Canolfan Ffilm Cymru", "Canolfan Ffilm Cymru / Film Hub Wales"),
+    note=("The film Under Milk Wood (1972), written and directed by Andrew Sinclair from Dylan Thomas’s play, starred Richard Burton, Elizabeth Taylor and Peter O’Toole and was filmed at Fishguard in Pembrokeshire.",
+          "Roedd y ffilm Under Milk Wood (1972), a ysgrifennwyd ac a gyfarwyddwyd gan Andrew Sinclair o ddrama Dylan Thomas, yn serennu Richard Burton, Elizabeth Taylor a Peter O’Toole ac fe’i ffilmiwyd yn Abergwaun yn Sir Benfro."),
+    url="https://filmhubwales.org/films/under-milk-wood-1972/", lang="en")
+
+CITES["g35-mw-games58"] = dict(short=("Amgueddfa Cymru", "Amgueddfa Cymru"), t="The 1958 British Empire and Commonwealth Games Queen’s Baton Relay",
+    by=("Amgueddfa Cymru – Museum Wales blog, 21 May 2014", "Blog Amgueddfa Cymru, 21 Mai 2014"),
+    note=("The Cardiff Games of 18–26 July 1958 were the first to stage the Queen’s Baton Relay, ended at the Arms Park by Ken Jones; 35 nations and 1,122 athletes took part; Cardiff Arms Park held the ceremonies and athletics, the Wales Empire Pool was built especially for the swimming, the boxing was at Sophia Gardens, the cycling at Maindy Stadium and the rowing on Llyn Padarn, Llanberis; Wales’s one gold was won by the boxer Howard Winstone, with three silvers and seven bronzes; the baton is kept at the National Museum.",
+          "Gemau Caerdydd 18–26 Gorffennaf 1958 oedd y cyntaf i gynnal Ras Gyfnewid Baton y Frenhines, a orffennwyd ar Barc yr Arfau gan Ken Jones; cymerodd 35 o genhedloedd a 1,122 o athletwyr ran; Parc yr Arfau oedd lle’r seremonïau a’r athletau, codwyd Pwll Ymerodraeth Cymru yn arbennig ar gyfer y nofio, roedd y bocsio yng Ngerddi Soffia, y seiclo yn Stadiwm Maindy a’r rhwyfo ar Lyn Padarn, Llanberis; enillwyd unig fedal aur Cymru gan y bocsiwr Howard Winstone, gyda thair arian a saith efydd; cedwir y baton yn yr Amgueddfa Genedlaethol."),
+    url="https://museum.wales/blog/1042/The-1958-British-Empire-and-Commonwealth-Games-Queens-Baton-Relay/", lang="en")
+
+CITES["g35-bg-bevanstones"] = dict(short=("Blaenau Gwent Council", "Cyngor Blaenau Gwent"), t="Aneurin Bevan Memorial Stones",
+    by=("Blaenau Gwent County Borough Council", "Cyngor Bwrdeistref Sirol Blaenau Gwent"),
+    note=("The stones mark the hillside spot where Aneurin Bevan, architect of the National Health Service, addressed great gatherings of his constituents; the central monolith stands for Bevan and the three smaller stones for Rhymney, Tredegar and Ebbw Vale, the three towns of his constituency; they also mark the start of the Sirhowy Valley Walk.",
+          "Mae’r meini’n nodi’r fan ar y llethr lle bu Aneurin Bevan, pensaer y Gwasanaeth Iechyd Gwladol, yn annerch tyrfaoedd mawr o’i etholwyr; mae’r maen hir canol yn cynrychioli Bevan a’r tri maen llai Rhymni, Tredegar a Glynebwy, tair tref ei etholaeth; maent hefyd yn nodi dechrau Llwybr Dyffryn Sirhywi."),
+    url="https://www.blaenau-gwent.gov.uk/en/visitors/attractions/aneurin-bevan-memorial-stones", lang="en")
+
+CITES["g35-vw-bevanstones"] = dict(short=("Visit Wales", "Croeso Cymru"), t="Aneurin Bevan Stones",
+    by=("Visit Wales, Welsh Government", "Croeso Cymru, Llywodraeth Cymru"),
+    note=("The monument at Bryn Serth, Tredegar, at a site Bevan used for public meetings, commemorates Aneurin Bevan, born in Tredegar in 1897, MP for the area from 1929 and architect of the National Health Service, who died on 6 July 1960.",
+          "Mae’r gofeb ym Mryn Serth, Tredegar, ar safle a ddefnyddiai Bevan i gyfarfodydd cyhoeddus, yn coffáu Aneurin Bevan, a anwyd yn Nhredegar yn 1897, AS yr ardal o 1929 a phensaer y Gwasanaeth Iechyd Gwladol, a fu farw ar 6 Gorffennaf 1960."),
+    url="https://www.visitwales.com/attraction/historic-site/aneurin-bevan-stones-527201", lang="en")
+
+CITES["g35-lime-royal"] = dict(short=("The Eisteddfod Archive", "Archif yr Eisteddfod"), t="Royal Connections",
+    by=("LIME, the Llangollen International Musical Eisteddfod archive", "LIME, archif Eisteddfod Gerddorol Ryngwladol Llangollen"),
+    note=("In 1992 the Queen opened the International Pavilion, allowing ‘Royal’ to be added to its name; it was built by Clwyd County Council with help from the Welsh Office and the European Communities as a permanent home for the Eisteddfod; the Queen had first visited in 1953, the largest Eisteddfod to that date, with 150 choirs from 20 countries.",
+          "Yn 1992 agorodd y Frenhines y Pafiliwn Rhyngwladol, gan ganiatáu ychwanegu ‘Brenhinol’ at ei enw; fe’i codwyd gan Gyngor Sir Clwyd gyda chymorth y Swyddfa Gymreig a’r Cymunedau Ewropeaidd yn gartref parhaol i’r Eisteddfod; roedd y Frenhines wedi ymweld gyntaf yn 1953, yr Eisteddfod fwyaf hyd hynny, gyda 150 o gorau o 20 o wledydd."),
+    url="https://www.limearchive.org.uk/eisteddfod-story/royal-connections/", lang="en")

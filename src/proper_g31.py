@@ -223,3 +223,75 @@ CITES["g31-nmw-fox"] = dict(short=("Amgueddfa Cymru", "Amgueddfa Cymru"), t="A B
     note=("Sir Cyril Fox, an archaeologist, was Director of the National Museum of Wales from 1926 to 1948, and encouraged Iorwerth Peate to plan a Welsh Folk Museum.",
           "Roedd Syr Cyril Fox, archaeolegydd, yn Gyfarwyddwr Amgueddfa Genedlaethol Cymru o 1926 hyd 1948, ac anogodd Iorwerth Peate i gynllunio Amgueddfa Werin Gymreig."),
     url="https://museum.wales/stfagans/stfagans-history/", lang="en")
+
+CITES["g31-dg-table"] = dict(short=("Dafydd ap Gwilym.net", "Dafydd ap Gwilym.net"), t="Tabl Cynghanedd (Cytseiniol)",
+    by=("dafyddapgwilym.net, Swansea University", "dafyddapgwilym.net, Prifysgol Abertawe"),
+    note=("A table of the cynghanedd in Dafydd’s cywyddau, giving for each poem its number of lines and the percentage of lines in croes, traws, sain and llusg and of others; Trafferth mewn Tafarn, 74 lines, has 12 per cent croes, 39 traws, 37 sain and 12 llusg; Merched Llanbadarn, 44 lines, has 13.5 croes, 16 traws, 23 sain, 4.5 llusg and 43 others.",
+          "Tabl o’r gynghanedd yng nghywyddau Dafydd, sy’n rhoi i bob cerdd nifer ei llinellau a chanran y llinellau croes, traws, sain a llusg ac eraill; mae gan Trafferth mewn Tafarn, 74 llinell, 12 y cant yn groes, 39 yn draws, 37 yn sain a 12 yn llusg; mae gan Merched Llanbadarn, 44 llinell, 13.5 yn groes, 16 yn draws, 23 yn sain, 4.5 yn llusg a 43 yn eraill."),
+    url="https://dafyddapgwilym.net/docs/Tabl%20Cynghanedd%20(Cytseiniol).pdf", lang="cy")
+
+CITES["g31-dg-manuscripts"] = dict(short=("Dafydd ap Gwilym.net", "Dafydd ap Gwilym.net"), t="The Manuscript Tradition",
+    by=("Dafydd Johnston, dafyddapgwilym.net, Swansea University", "Dafydd Johnston, dafyddapgwilym.net, Prifysgol Abertawe"),
+    note=("Only three poems survive in manuscripts of Dafydd’s own time, two in the Hendregadredd Manuscript (one of them, to the Carmarthen Rood, most likely in his own hand) and one in the White Book of Rhydderch, and perhaps a fourth from a lost part of Hendregadredd; then comes a gap of about a hundred years without written texts, when his cywyddau of love and nature lived mainly by oral tradition, passed on by listening, learning by heart and repeating; they first appear in manuscripts about the middle of the 15th century, and several of the copyists were poets themselves.",
+          "Dim ond tair cerdd sydd wedi goroesi mewn llawysgrifau o oes Dafydd ei hun, dwy yn Llawysgrif Hendregadredd (un ohonynt, i Grog Caerfyrddin, yn ei law ei hun yn fwyaf tebyg) ac un yn Llyfr Gwyn Rhydderch, ac efallai bedwaredd o ran goll o Hendregadredd; yna daw bwlch o ryw gan mlynedd heb destunau ysgrifenedig, pan fu ei gywyddau serch a natur fyw ar lafar yn bennaf, drwy wrando, dysgu ar gof ac ailadrodd; ymddangosant gyntaf mewn llawysgrifau tua chanol y 15fed ganrif, ac roedd sawl un o’r copïwyr yn feirdd eu hunain."),
+    url="https://dafyddapgwilym.net/docs/The%20Manuscript%20Tradition.pdf", lang="en")
+
+CITES["g31-clywed-2"] = dict(short=("Clywed Cynghanedd, lesson 2", "Clywed Cynghanedd, gwers 2"), t="Clywed Cynghanedd: Gwers 2",
+    by=("Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; web edition by Gwasg Aredig)", "Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; argraffiad gwe Gwasg Aredig)"),
+    note=("Cynghanedd groes: the same consonants are repeated in the same order before the two main stresses of the line; with lines of Dafydd ap Gwilym such as ‘oeddwn gynt iddi yn gaeth’, of Morfudd, and ‘llyw lles pe byw, llys pawb oedd’ from his elegy for Llywelyn ap Gwilym.",
+          "Cynghanedd groes: ailadroddir yr un cytseiniaid yn yr un drefn o flaen dwy brifacen y llinell; gyda llinellau gan Ddafydd ap Gwilym fel ‘oeddwn gynt iddi yn gaeth’, am Forfudd, a ‘llyw lles pe byw, llys pawb oedd’ o’i farwnad i Lywelyn ap Gwilym."),
+    url="https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/02.html", lang="cy")
+
+CITES["g31-clywed-3"] = dict(short=("Clywed Cynghanedd, lesson 3", "Clywed Cynghanedd, gwers 3"), t="Clywed Cynghanedd: Gwers 3",
+    by=("Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; web edition by Gwasg Aredig)", "Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; argraffiad gwe Gwasg Aredig)"),
+    note=("Cynghanedd draws: the consonants left unanswered must come at the start of the second half of the line; in the draws fantach the gap is stretched to the utmost, so that only a stressed syllable at the start and the stressed syllable at the end make the cynghanedd, like a mouth with a tooth at each end and none in the middle; Dafydd ap Gwilym’s ‘Pla ar holl ferched y plwyf’ is one.",
+          "Cynghanedd draws: rhaid i’r cytseiniaid na chânt eu hateb fod ar ddechrau ail hanner y llinell; yn y draws fantach estynnir y bwlch i’r eithaf, fel mai dim ond sillaf acennog ar y dechrau a’r sillaf acennog ar y diwedd sy’n creu’r gynghanedd, fel ceg â dant ar bob pen a dim un yn y canol; mae ‘Pla ar holl ferched y plwyf’ Dafydd ap Gwilym yn un."),
+    url="https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/03.html", lang="cy")
+
+CITES["g31-clywed-4"] = dict(short=("Clywed Cynghanedd, lesson 4", "Clywed Cynghanedd, gwers 4"), t="Clywed Cynghanedd: Gwers 4",
+    by=("Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; web edition by Gwasg Aredig)", "Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; argraffiad gwe Gwasg Aredig)"),
+    note=("If not all the consonants before the final stress are answered, the line is traws; examples from Dafydd ap Gwilym’s cywydd ‘Trafferth mewn Tafarn’, where he stumbles in the dark of an inn on his way to meet his love and wakes his unfriendly English fellow lodgers, among them ‘Deuthum i ddinas dethol’.",
+          "Os nad yw’r holl gytseiniaid o flaen y brifodl yn cael eu hateb, cynghanedd draws sydd gennym; enghreifftiau o gywydd Dafydd ap Gwilym ‘Trafferth mewn Tafarn’, lle mae’n baglu yn nhywyllwch tŷ tafarn ar ei ffordd i gyfarfod â’i gariad ac yn deffro’i gydletywyr, Saeson digydymdeimlad, yn eu plith ‘Deuthum i ddinas dethol’."),
+    url="https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/04.html", lang="cy")
+
+CITES["g31-clywed-5"] = dict(short=("Clywed Cynghanedd, lesson 5", "Clywed Cynghanedd, gwers 5"), t="Clywed Cynghanedd: Gwers 5",
+    by=("Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; web edition by Gwasg Aredig)", "Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; argraffiad gwe Gwasg Aredig)"),
+    note=("A cywydd couplet is two seven-syllable lines that rhyme, each with full cynghanedd, one ending on a stressed syllable and the other on an unstressed one, in either order; the cywydd poets string couplets together into long poems, as Dafydd Nanmor does in lines on loving a girl in May; the lesson sets readers to compose couplets of their own.",
+          "Dwy linell seithsill sy’n odli yw cwpled o gywydd, â chynghanedd lawn ym mhob un, y naill yn diweddu’n acennog a’r llall yn ddiacen, yn y naill drefn neu’r llall; bydd y cywyddwyr yn rhaffu cwpledi’n gerddi maith, fel Dafydd Nanmor mewn llinellau am garu merch ym mis Mai; mae’r wers yn gofyn i’r darllenydd lunio cwpledi ei hun."),
+    url="https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/05.html", lang="cy")
+
+CITES["g31-clywed-6"] = dict(short=("Clywed Cynghanedd, lesson 6", "Clywed Cynghanedd, gwers 6"), t="Clywed Cynghanedd: Gwers 6",
+    by=("Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; web edition by Gwasg Aredig)", "Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; argraffiad gwe Gwasg Aredig)"),
+    note=("Cynghanedd lusg rests on rhyme alone: the last syllable before the pause rhymes with the stressed last-but-one syllable of the final word, which must be unstressed at its end; it ‘drags’ the rhythm; Dafydd ap Gwilym’s ‘taw â’th sôn, gad fi’n llonydd’ is the first example.",
+          "Ar odl yn unig y seilir y gynghanedd lusg: mae sillaf olaf yr orffwysfa yn odli â goben y gair olaf, sy’n air diacen; mae’n ‘llusgo’r’ rhythm; ‘taw â’th sôn, gad fi’n llonydd’ Dafydd ap Gwilym yw’r enghraifft gyntaf."),
+    url="https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/06.html", lang="cy")
+
+CITES["g31-clywed-7"] = dict(short=("Clywed Cynghanedd, lesson 7", "Clywed Cynghanedd, gwers 7"), t="Clywed Cynghanedd: Gwers 7",
+    by=("Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; web edition by Gwasg Aredig)", "Myrddin ap Dafydd, Clywed Cynghanedd: cwrs cerdd dafod (Gwasg Carreg Gwalch; argraffiad gwe Gwasg Aredig)"),
+    note=("Cynghanedd sain joins rhyme and consonance and falls into three parts: the first stress (rhagodl) rhymes with the second (gorodl), and the gorodl is tied to the last (prifodl) by its consonants; with many lines of Dafydd ap Gwilym, among them ‘dos draw, hyd gerllaw ei llys’ from his cywydd to the lark, ‘pob llais diwael yn ael nant’ and ‘a’r byd yn hyfryd, yn haf’.",
+          "Mae’r gynghanedd sain yn cyfuno odl a chytseinedd ac yn rhannu’n dair rhan: mae’r rhagodl yn odli â’r orodl, a chlymir yr orodl wrth y brifodl gan ei chytseiniaid; gyda llawer o linellau Dafydd ap Gwilym, yn eu plith ‘dos draw, hyd gerllaw ei llys’ o’i gywydd i’r ehedydd, ‘pob llais diwael yn ael nant’ ac ‘a’r byd yn hyfryd, yn haf’."),
+    url="https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/07.html", lang="cy")
+
+CITES["g31-nlw-hendre"] = dict(short=("National Library of Wales", "Llyfrgell Genedlaethol Cymru"), t="Hendregadredd Manuscript",
+    by=("National Library of Wales, digital exhibitions: manuscripts of the Middle Ages (archived copy, January 2025)", "Llyfrgell Genedlaethol Cymru, arddangosfeydd digidol: llawysgrifau’r Oesoedd Canol (copi wedi’i archifo, Ionawr 2025)"),
+    note=("The earliest witness to the work of the Poets of the Princes, probably copied at Strata Florida from after 1282; about 1330 poems by contemporary poets were added, among them one possibly in Dafydd ap Gwilym’s own hand; it later passed through the hands of Gruffydd Dwnn, Wiliam Llŷn, Rhys Cain and Robert Vaughan of Hengwrt; it disappeared from view in the early nineteenth century and came to light in a wardrobe at Hendregadredd, a mansion near Cricieth, its discovery in 1910 revolutionising the study of medieval Welsh poetry; the Davies sisters of Gregynog bought it for the Library in 1923; now NLW MS 6680B.",
+          "Y dyst cynharaf i waith Beirdd y Tywysogion, a gopïwyd yn Ystrad Fflur yn ôl pob tebyg o ryw adeg wedi 1282; tua 1330 ychwanegwyd cerddi gan feirdd cyfoes, yn eu plith un a all fod yn llaw Dafydd ap Gwilym ei hun; aeth wedyn drwy ddwylo Gruffydd Dwnn, Wiliam Llŷn, Rhys Cain a Robert Vaughan o’r Hengwrt; diflannodd o’r golwg ar ddechrau’r bedwaredd ganrif ar bymtheg a daeth i’r golwg mewn cwpwrdd dillad yn Hendregadredd, plasty ger Cricieth, a chwyldrodd ei darganfod yn 1910 astudiaeth barddoniaeth Gymraeg yr Oesoedd Canol; fe’i prynwyd i’r Llyfrgell gan chwiorydd Davies Gregynog yn 1923; heddiw LlGC 6680B."),
+    url="https://web.archive.org/web/20250114231512/https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/the-middle-ages/hendregadredd-manuscript", lang="en")
+
+CITES["g31-ogs-hyddgen"] = dict(short=("Owain Glyndŵr Society", "Cymdeithas Owain Glyndŵr"), t="Battle of Hyddgen",
+    by=("Owain Glyndŵr Society, owain-glyndwr.wales", "Cymdeithas Owain Glyndŵr, owain-glyndwr.wales"),
+    note=("Owain’s first major pitched victory: an Anglo-Flemish force of 1,500 met his much smaller force on Hyddgen Mountain, boggy moorland on the flanks of Pumlumon, in early June 1401; his mounted men and skilled archers won a spectacular victory; mass graves are known at Bryn y Beddau, Mynydd Bychan and Nant y Moch; the victory raised his name and drew men to his side more than a legion of recruiting sergeants.",
+          "Buddugoliaeth fawr gyntaf Owain mewn brwydr: cyfarfu llu Eingl-Fflemaidd o 1,500 â’i fyddin lawer llai ar Fynydd Hyddgen, gweundir corsiog ar lethrau Pumlumon, ddechrau Mehefin 1401; enillodd ei farchogion a’i saethwyr medrus fuddugoliaeth ysblennydd; gwyddys am feddau torfol ym Mryn y Beddau, Mynydd Bychan a Nant y Moch; cododd y fuddugoliaeth ei enw a denu gwŷr ato yn fwy na lleng o swyddogion recriwtio."),
+    url="https://owain-glyndwr.wales/uprising/battle_of_hyddgen.html", lang="en")
+
+CITES["g31-coflein-hyddgen"] = dict(short=("Coflein", "Coflein"), t="Hyddgen, site of Battle, Plynlimon (NPRN 402310)",
+    by=("Royal Commission on the Ancient and Historical Monuments of Wales, Coflein (Battlefields Inventory, January 2017)", "Comisiwn Brenhinol Henebion Cymru, Coflein (Rhestr Meysydd Brwydrau, Ionawr 2017)"),
+    note=("The Annals of Owain Glyndŵr are the only source for the battle of summer 1401: Owain rose with six score men in the uplands of Ceredigion, fifteen hundred men of Ceredigion, Rhos and Pembroke came to take him, and on Hyddgant Mountain two hundred of them were killed as they fled; a monument to the battle stands at the east end of the Nant-y-moch dam; the site was likely on or near Carn Hyddgen.",
+          "Annalau Owain Glyndŵr yw’r unig ffynhonnell am frwydr haf 1401: cododd Owain â chwech ugain o wŷr yn ucheldir Ceredigion, daeth mil a hanner o wŷr Ceredigion, Rhos a Phenfro i’w ddal, ac ar Fynydd Hyddgant lladdwyd dau gant ohonynt wrth ffoi; saif cofeb i’r frwydr ym mhen dwyreiniol argae Nant-y-moch; ar Garn Hyddgen neu gerllaw y bu’r frwydr yn ôl pob tebyg."),
+    url="https://coflein.gov.uk/en/site/402310/", lang="en")
+
+CITES["g31-ucmp-ordovician"] = dict(short=("UC Museum of Paleontology", "Amgueddfa Paleontoleg Prifysgol California"), t="The Ordovician Period",
+    by=("University of California Museum of Paleontology, Berkeley, online exhibits: geologic time scale", "Amgueddfa Paleontoleg Prifysgol California, Berkeley, arddangosfeydd ar-lein: graddfa amser ddaearegol"),
+    note=("The Ordovician Period, of almost 45 million years, was named by the British geologist Charles Lapworth in 1879, after the Ordovices, an ancient people of Britain renowned for their resistance to Roman rule.",
+          "Enwyd y Cyfnod Ordofigaidd, bron 45 miliwn o flynyddoedd o hyd, gan y daearegwr Prydeinig Charles Lapworth yn 1879, ar ôl yr Ordofigiaid, hen bobl o Brydain a oedd yn enwog am eu gwrthwynebiad i reolaeth Rhufain."),
+    url="https://ucmp.berkeley.edu/ordovician/ordovician.php", lang="en")
