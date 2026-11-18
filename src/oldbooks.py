@@ -170,3 +170,23 @@ for _k, _a in _BR.ADD.items():
         _at = next((i for i, x in enumerate(_p) if x.startswith("## ") and i == max(j for j, y in enumerate(_p) if y.startswith("## ")) and x[3:] in ("Read more", "Darllen mwy", "Darllen rhagor")), len(_p))
         PAGES[_k][_key] = _p[:_at] + list(_a[_lang]) + _p[_at:]
 CITES.update({k: v for k, v in _BR.CITES.items() if k not in CITES})
+
+# More for the book pages still under a three-minute read (Ifan, 18 November 2026: "all pages are meant to be at least a
+# 3 minute read"): src/book_more_3min.py and _b, the same ADD/CITES shape as src/book_rich.py, placed the same way.
+import importlib as _il  # noqa: E402
+for _s in ("", "_b"):
+    try:
+        _M3 = _il.import_module(f"book_more_3min{_s}")
+    except ModuleNotFoundError as _err:
+        if _err.name != f"book_more_3min{_s}":
+            raise
+        continue
+    for _k, _a in _M3.ADD.items():
+        for _lang, _key in (("en", "pEn"), ("cy", "pCy")):
+            _p = list(PAGES[_k][_key])
+            _at = next((i for i, x in enumerate(_p) if x.startswith("## ") and i == max(j for j, y in enumerate(_p) if y.startswith("## ")) and x[3:] in ("Read more", "Darllen mwy", "Darllen rhagor")), len(_p))
+            PAGES[_k][_key] = _p[:_at] + list(_a[_lang]) + _p[_at:]
+    for _k, _v in _M3.CITES.items():
+        if _k in CITES:
+            raise SystemExit(f"src/{_M3.__name__}: source key '{_k}' is used twice")
+        CITES[_k] = _v

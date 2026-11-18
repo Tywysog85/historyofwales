@@ -63,8 +63,6 @@ GROW["blaenavon"] = dict(en=[
     "Thomas Hill and Samuel Hopkins built St Peter’s Church in 1804 and gave it to the parish, and Thomas Hill lies in a vault beside it. Beside the church stand the school buildings, in the same mock-Gothic style, built and endowed in 1816 in memory of Samuel Hopkins for the education of the ironworkers.[[cite:g09-cadw-stpeter,g72-ggat-blaenavon]]",
     "## Books and rugby",
     "In 2003 Blaenafon became a book town, following Hay-on-Wye. Among the rugby players born here was Ken Jones, who began with his local side and was an Olympic athlete as well, winning silver in the relay in 1948.[[cite:g72-bbc-booktown,g09-bbc-kenjones,g15-whof-kenjones]]",
-    "## The railway on the hill",
-    "The volunteer-run Pontypool and Blaenavon Railway sets out from Furnace Sidings and calls at Big Pit Halt and at the Whistle Inn halt at Garn yr Erw. The town’s High Level station had closed in 1941, and the last train left Blaenafon Low Level in April 1962.[[cite:pg-blaenavontown-wiki]]",
 ], cy=[
     "## Blaen yr afon",
     "Saif Blaenafon ym mlaen dyffryn yr Afon Lwyd, yn un o rannau mwyaf agored ucheldir Gwent, ac mae hyd yn oed rhan isaf y dref 300 metr uwchben y môr.[[cite:g72-ggat-blaenavon]]",
@@ -74,8 +72,6 @@ GROW["blaenavon"] = dict(en=[
     "Cododd Thomas Hill a Samuel Hopkins Eglwys Sant Pedr yn 1804 a’i rhoi i’r plwyf, ac mae Thomas Hill yn gorwedd mewn claddgell wrth ei hochr. Wrth ymyl yr eglwys saif adeiladau’r ysgol, yn yr un arddull Gothig ffug, a godwyd ac a waddolwyd yn 1816 er cof am Samuel Hopkins i addysgu’r gweithwyr haearn.[[cite:g09-cadw-stpeter,g72-ggat-blaenavon]]",
     "## Llyfrau a rygbi",
     "Yn 2003 daeth Blaenafon yn dref lyfrau, gan ddilyn y Gelli Gandryll. Ymhlith y chwaraewyr rygbi a aned yma roedd Ken Jones, a ddechreuodd gyda’r tîm lleol ac a oedd hefyd yn athletwr Olympaidd, gan ennill arian yn y ras gyfnewid yn 1948.[[cite:g72-bbc-booktown,g09-bbc-kenjones,g15-whof-kenjones]]",
-    "## Y rheilffordd ar y bryn",
-    "Mae Rheilffordd Pont-y-pŵl a Blaenafon, a redir gan wirfoddolwyr, yn cychwyn o Furnace Sidings ac yn galw yn Arhosfa’r Pwll Mawr ac yn arhosfa’r Whistle Inn yng Ngarn yr Erw. Roedd gorsaf High Level y dref wedi cau yn 1941, a gadawodd y trên olaf Blaenafon Low Level yn Ebrill 1962.[[cite:pg-blaenavontown-wiki]]",
 ])
 
 CITES["pg-padarnrailway-wiki"] = wp("Padarn Railway", "Padarn_Railway",

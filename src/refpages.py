@@ -325,7 +325,9 @@ def towns_page(have):
     tries = "".join(f'<button type="button" class="chip" data-tw-try>{w}</button>' for w in ("Llangammarch Wells", "Aberystwyth", "Llanfair Pwllgwyngyll", "Pontrhydfendigaid", "Builth Wells", "Abertawe", "Betws-y-Coed", "Dolgellau"))
     decoder = (f'<div class="tw-dec"><label for="tw-in" class="tw-lab">{bi("What does the name mean? Type any Welsh place name.", "Beth yw ystyr yr enw? Teipiwch unrhyw enw lle Cymraeg.")}</label>'
                f'<input id="tw-in" class="ref-filter" type="search" autocomplete="off" spellcheck="false" placeholder="e.g. Aberdaugleddau, Pen-y-groes, Llanelli">'
-               f'<p class="tw-try">{bi("Try:", "Rhowch gynnig ar:")} {tries}</p><div id="tw-out" aria-live="polite"></div>{data}</div>')
+               f'<p class="tw-try">{bi("Try:", "Rhowch gynnig ar:")} {tries}</p><div id="tw-out" aria-live="polite"></div>{data}'
+               f'<p class="more-row"><a class="btn" href="story-place-names-2026.html">{bi("New light on old names: place-name research in 2026", "Goleuni newydd ar hen enwau: ymchwil 2026")} →</a> '
+               f'<a class="btn" href="story-welsh-names-return.html">{bi("Yr Wyddfa, Eryri and the Bannau: the Welsh names come home", "Yr Wyddfa, Eryri a’r Bannau: yr enwau Cymraeg yn dod adref")} →</a></p></div>')
     groups = ""
     for la in g["CS"].LA_ORDER:
         rs = [r for r in rows if r["la"] == la]
@@ -554,6 +556,8 @@ def topic_page(t, have):
     for h in t["reads"]:
         if not exists(h, have):
             MISSING.add(h)
+    if t["id"] in TP.MORE:  # more for a short guide (src/ref_topics.py MORE)
+        intro += g["prose_bi"](TP.MORE[t["id"]]["en"], TP.MORE[t["id"]]["cy"], "story prose")
     body = f'<div class="tp-intro">{intro}</div>' + (f'<div class="ref-desk tp-reads">{reads}</div>' if reads else "")
     out = g["section"](body, top=True)
     ppl = [person[s] for s in t["people"] if s in person and exists(f"person-{s}.html", have)]

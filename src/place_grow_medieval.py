@@ -88,8 +88,8 @@ GROW["chepstow"] = dict(en=[
     "In the Wars of the Roses Jasper Tudor fled to Chepstow in 1471 and there slew Sir Roger Vaughan of Tretower. Later the castle passed to Charles Somerset, who, like William Marshal and Roger Bigod before him, left his mark on it, and in the seventeenth century it was made strong again against artillery.[[cite:gl-jasper-dwb,g72-evans-vaughan,g09-cadw-chepstow,g09-cadw-chepstowcastle-lb]]",
     "## Sieges and a prisoner",
     "In the Civil War of 1648 Sir Nicholas Kemeys declared for the king at Chepstow, and he was killed defending the castle. Afterwards it held political prisoners, among them Henry Marten, who had signed the death warrant of Charles I; he was kept here for twenty years until his death in 1680, and Marten’s Tower bears his name.[[cite:g27-bcw-1648,g72-coxe-chepstow,g11-coflein-chepstow]]",
-    "## From farmyard to film set",
-    "The garrison left in 1685, and parts of the castle became a farmyard and a glass factory. Steamers brought day-trippers from Bristol from the 1840s, and in 1914 William Royse Lysaght bought the castle and began to care for it. Films have been made here since Ivanhoe in 1913, and it was a setting for Robin of Sherwood in the 1980s.[[cite:pg-chepstowcastle-wiki]]",
+    "## A film set",
+    "In 2013 the castle became a film set for the fiftieth anniversary of Doctor Who, when David Tennant and Matt Smith filmed here while the castle stayed open to visitors.[[cite:fin3-argus-chepstow]]",
 ], cy=[
     "## Teils Rhufeinig",
     "Dechreuwyd codi’r castell yn 1067 dan William fitz Osbern, cyfaill agos i Wilym Goncwerwr, gan wneud Cas-gwent yn un o’r cadarnleoedd Normanaidd cyntaf yng Nghymru, a gellir gweld teils Rhufeinig wedi’u hailddefnyddio yn ei Dŵr Mawr. Ychwanegodd William Marshal a Roger Bigod ato dros y ddwy ganrif nesaf.[[cite:g09-cadw-chepstow,g09-ggat-wye003,g11-coflein-chepstow]]",
@@ -97,8 +97,8 @@ GROW["chepstow"] = dict(en=[
     "Yn Rhyfeloedd y Rhosynnau ffodd Siasbar Tudur i Gas-gwent yn 1471 a lladd Syr Roger Vaughan o Dretŵr yno. Yn ddiweddarach aeth y castell i Charles Somerset, a adawodd ei ôl arno, fel William Marshal a Roger Bigod o’i flaen, ac yn yr ail ganrif ar bymtheg fe’i cryfhawyd eto rhag magnelau.[[cite:gl-jasper-dwb,g72-evans-vaughan,g09-cadw-chepstow,g09-cadw-chepstowcastle-lb]]",
     "## Gwarchaeau a charcharor",
     "Yn Rhyfel Cartref 1648 cyhoeddodd Syr Nicholas Kemeys dros y brenin yng Nghas-gwent, a lladdwyd ef yn amddiffyn y castell. Wedyn daliai garcharorion gwleidyddol, yn eu plith Henry Marten, a lofnododd warant marwolaeth Siarl I; fe’i cadwyd yma am ugain mlynedd hyd ei farw yn 1680, ac mae Tŵr Marten yn dwyn ei enw.[[cite:g27-bcw-1648,g72-coxe-chepstow,g11-coflein-chepstow]]",
-    "## O fuarth fferm i set ffilm",
-    "Gadawodd y garsiwn yn 1685, a daeth rhannau o’r castell yn fuarth fferm ac yn ffatri wydr. Daeth agerlongau ag ymwelwyr dydd o Fryste o’r 1840au, ac yn 1914 prynodd William Royse Lysaght y castell a dechrau gofalu amdano. Gwnaed ffilmiau yma ers Ivanhoe yn 1913, ac roedd yn lleoliad i Robin of Sherwood yn yr 1980au.[[cite:pg-chepstowcastle-wiki]]",
+    "## Set ffilm",
+    "Yn 2013 daeth y castell yn set ffilm ar gyfer hanner canmlwyddiant Doctor Who, pan fu David Tennant a Matt Smith yn ffilmio yma tra bo’r castell yn dal ar agor i ymwelwyr.[[cite:fin3-argus-chepstow]]",
 ])
 
 GROW["tintern"] = dict(en=[
@@ -163,18 +163,18 @@ GROW["dinefwr"] = dict(en=[
 
 GROW["dolbadarn"] = dict(en=[
     "## Llyn Padarn",
-    "The castle looks over Llyn Padarn, about two miles long and up to 94 feet deep, one of the largest natural lakes in Wales, held back by the moraine of a glacier. The lake is named for Padarn, the saint of the sixth century, and on its northern shore the ancient sessile oaks of Coed Allt Wen grow in Padarn Country Park. The rowing races of the 1958 British Empire and Commonwealth Games were held on its waters.[[cite:pg-padarnlake-wiki]]",
+    "The castle looks over Llyn Padarn, and in July 1958 the rowing races of the British Empire and Commonwealth Games, held in Wales that year, were rowed on its waters, the finals in rough water.[[cite:fin3-rowing1958]]",
     "## From lake to sea",
     "At its south-eastern end the lake joins Llyn Peris, now the lower lake of the Dinorwig pumped-storage power station, into which water runs down from Marchlyn Mawr through tunnels deep under Elidir. In the eighteenth century Marged vch Ifan lived at Penllyn at the foot of Llyn Padarn, ferrying copper ore down the lake in boats she built herself.[[cite:g72-coflein-dinorwigpower,pv-marged-dwb]]",
     "## Llanberis",
-    "Below the castle lies Llanberis, named for Saint Peris, at the foot of Yr Wyddfa. In 2021 almost seven in ten of its people could speak Welsh, and its school is Ysgol Dolbadarn. The Llanberis Path, the longest but gentlest way up Yr Wyddfa, begins here, and the Snowdonia Marathon starts and finishes in the village.[[cite:pg-llanberis-wiki]]",
+    "Below the castle lies Llanberis, at the foot of Yr Wyddfa. The Llanberis Path, the longest and most gradual of the main paths to the summit, begins here.[[cite:fin3-dp-snowdonpaths]]",
 ], cy=[
     "## Llyn Padarn",
-    "Mae’r castell yn edrych dros Lyn Padarn, tua dwy filltir o hyd a hyd at 94 troedfedd o ddyfnder, un o’r llynnoedd naturiol mwyaf yng Nghymru, a gronnwyd gan farian rhewlif. Enwyd y llyn ar ôl Padarn, sant y chweched ganrif, ac ar ei lan ogleddol mae derw digoes hynafol Coed Allt Wen yn tyfu ym Mharc Gwledig Padarn. Cynhaliwyd rasys rhwyfo Gemau’r Ymerodraeth Brydeinig a’r Gymanwlad 1958 ar ei ddyfroedd.[[cite:pg-padarnlake-wiki]]",
+    "Mae’r castell yn edrych dros Lyn Padarn, ac ym mis Gorffennaf 1958 rhwyfwyd rasys Gemau’r Ymerodraeth Brydeinig a’r Gymanwlad, a gynhaliwyd yng Nghymru y flwyddyn honno, ar ei ddyfroedd, a’r rowndiau terfynol ar ddŵr garw.[[cite:fin3-rowing1958]]",
     "## O’r llyn i’r môr",
     "Yn ei ben de-ddwyreiniol mae’r llyn yn ymuno â Llyn Peris, sydd bellach yn llyn isaf gorsaf bŵer storio-pwmp Dinorwig, y mae dŵr yn rhedeg iddo o Farchlyn Mawr drwy dwneli’n ddwfn dan Elidir. Yn y ddeunawfed ganrif roedd Marged vch Ifan yn byw ym Mhenllyn ar droed Llyn Padarn, yn cludo mwyn copr ar hyd y llyn mewn cychod a wnaeth ei hun.[[cite:g72-coflein-dinorwigpower,pv-marged-dwb]]",
     "## Llanberis",
-    "Islaw’r castell mae Llanberis, a enwyd ar ôl Sant Peris, wrth droed yr Wyddfa. Yn 2021 gallai bron saith o bob deg o’i phobl siarad Cymraeg, a’i hysgol yw Ysgol Dolbadarn. Mae Llwybr Llanberis, y ffordd hiraf ond fwyaf hamddenol i fyny’r Wyddfa, yn cychwyn yma, ac mae Marathon Eryri yn dechrau ac yn gorffen yn y pentref.[[cite:pg-llanberis-wiki]]",
+    "Islaw’r castell mae Llanberis, wrth droed yr Wyddfa. Mae Llwybr Llanberis, yr hiraf a’r mwyaf graddol o’r prif lwybrau i’r copa, yn cychwyn yma.[[cite:fin3-dp-snowdonpaths]]",
 ])
 
 GROW["ybere"] = dict(en=[
@@ -201,7 +201,7 @@ GROW["caerffili"] = dict(en=[
     "## The Van",
     "After 1583 Thomas Lewis rebuilt his manor nearby, the Van, and it is said that its stone came from the ruins of the castle. In 1616 his son Sir Edward Lewis bought St Fagans Castle and moved there, and the Van was left to fall into ruin.[[cite:g72-cadw-vangatehouse,g72-coflein-van,g72-dwb-lewisvan]]",
     "## Caerffili today",
-    "The town gave its name to Caerphilly cheese.[[cite:pg-caerphilly-wiki]] Every summer since 1998 the Big Cheese festival has filled the ground around the castle, with teams carrying a wooden cheese round the walls in the Great Cheese Race. The comedian Tommy Cooper was born in the town in 1921, and in 2008 Sir Anthony Hopkins unveiled a 9 ft bronze of him opposite the castle.[[cite:g09-argus-bigcheese,g56-bbc-cooper-statue]]",
+    "Every summer since 1998 the Big Cheese festival has filled the ground around the castle, with teams carrying a wooden cheese round the walls in the Great Cheese Race. The comedian Tommy Cooper was born in the town in 1921, and in 2008 Sir Anthony Hopkins unveiled a 9 ft bronze of him opposite the castle.[[cite:g09-argus-bigcheese,g56-bbc-cooper-statue]]",
 ], cy=[
     "## Caer Ffili",
     "Deellir mai caer Ffili yw ystyr Caerffili: yn ôl traddodiad sefydlodd Cenydd ysgol ddysg yma, a phan symudodd i Benrhyn Gŵyr gadawodd hi i’w fab Ffili, a gododd gaer, mur amddiffynnol, o’i chwmpas. Ymhell cyn hynny rhedai’r ffordd Rufeinig o Aberhonddu dros Gomin Gelligaer i lawr drwy Gaerffili i Gaerdydd.[[cite:g09-morgan-handbook,vl-gelligaer-hlc]]",
@@ -210,5 +210,5 @@ GROW["caerffili"] = dict(en=[
     "## Y Fan",
     "Wedi 1583 ailgododd Thomas Lewis ei faenordy gerllaw, y Fan, a dywedir mai o adfeilion y castell y daeth ei gerrig. Yn 1616 prynodd ei fab Syr Edward Lewis Gastell Sain Ffagan a symud yno, a gadawyd y Fan i fynd yn adfail.[[cite:g72-cadw-vangatehouse,g72-coflein-van,g72-dwb-lewisvan]]",
     "## Caerffili heddiw",
-    "Rhoddodd y dref ei henw i gaws Caerffili.[[cite:pg-caerphilly-wiki]] Bob haf ers 1998 mae gŵyl y Caws Mawr wedi llenwi’r tir o gwmpas y castell, gyda thimau’n cario caws pren o gwmpas y muriau yn Ras Fawr y Caws. Ganed y digrifwr Tommy Cooper yn y dref yn 1921, ac yn 2008 dadorchuddiodd Syr Anthony Hopkins gerflun efydd 9 troedfedd ohono gyferbyn â’r castell.[[cite:g09-argus-bigcheese,g56-bbc-cooper-statue]]",
+    "Bob haf ers 1998 mae gŵyl y Caws Mawr wedi llenwi’r tir o gwmpas y castell, gyda thimau’n cario caws pren o gwmpas y muriau yn Ras Fawr y Caws. Ganed y digrifwr Tommy Cooper yn y dref yn 1921, ac yn 2008 dadorchuddiodd Syr Anthony Hopkins gerflun efydd 9 troedfedd ohono gyferbyn â’r castell.[[cite:g09-argus-bigcheese,g56-bbc-cooper-statue]]",
 ])

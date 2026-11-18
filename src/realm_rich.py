@@ -235,12 +235,12 @@ ADD["rheged"] = dict(en=[
 
 ADD["gododdin"] = dict(en=[
     "## Traprain Law",
-    "Before Din Eidyn, the chief place of the Votadini was most likely Traprain Law, a hill about 220 metres high, 6 kilometres east of Haddington in East Lothian, whose fort at its greatest covered about 16 hectares. In 1919 Alexander Curle found there more than 24 kilograms of cut Roman silver, now in the care of the National Museum of Scotland.[[cite:rm-traprain-wiki]]",
+    "On the hillfort of Traprain Law in East Lothian, beyond the edge of the Roman Empire, a great treasure was buried in the early fifth century: over 23 kilograms of hacksilver, the biggest hoard of chopped-up Roman silver found anywhere in the Roman world. It may have come north as diplomatic gifts or as pay for military service, and it is now in the care of National Museums Scotland.[[cite:fin3-nms-traprain]]",
     "## Manaw and Catraeth",
     "Manaw Gododdin lay near the Firth of Forth, on the northern border of the land of the Votadini, where Slamannan in Stirlingshire still keeps the name; from there, says the Historia Brittonum, Cunedda came to Gwynedd.[[cite:g81-lloyd1-manaw]] The Gododdin, the Votadinoi of Ptolemy, were the Britons around Edinburgh on the Forth. About the year 600 a war band of three hundred rode south from Din Eidyn to Catraeth, Catterick, and the poem Y Gododdin, given to Aneirin, honours them.[[cite:g05-dwb-aneirin-cy,g05-gtj-aneirin,g38-gododdin-w]]",
 ], cy=[
     "## Traprain Law",
-    "Cyn Din Eidyn, prif le’r Votadini yn ôl pob tebyg oedd Traprain Law, bryn tua 220 metr o uchder, 6 cilometr i’r dwyrain o Haddington yn Nwyrain Lothian, a’i chaer ar ei mwyaf tua 16 hectar. Yn 1919 cafodd Alexander Curle yno dros 24 cilogram o arian Rhufeinig wedi’i dorri, sydd heddiw yng ngofal Amgueddfa Genedlaethol yr Alban.[[cite:rm-traprain-wiki]]",
+    "Ar fryngaer Traprain Law yn Nwyrain Lothian, y tu hwnt i ffin yr Ymerodraeth Rufeinig, claddwyd trysor mawr yn gynnar yn y bumed ganrif: dros 23 cilogram o arian darniog, y celc mwyaf o arian Rhufeinig wedi’i dorri a gafwyd yn unman yn y byd Rhufeinig. Efallai iddo ddod i’r gogledd yn rhoddion diplomyddol neu’n dâl am wasanaeth milwrol, ac mae heddiw yng ngofal Amgueddfeydd Cenedlaethol yr Alban.[[cite:fin3-nms-traprain]]",
     "## Manaw a Chatraeth",
     "Gorweddai Manaw Gododdin ger Moryd Forth, ar ffin ogleddol gwlad y Votadini, lle mae Slamannan yn Swydd Stirling yn dal i gadw’r enw; oddi yno, medd yr Historia Brittonum, y daeth Cunedda i Wynedd.[[cite:g81-lloyd1-manaw]] Y Gododdin, Votadinoi Ptolemi, oedd y Brythoniaid o gwmpas Caeredin ar lan Forth. Tua’r flwyddyn 600 marchogodd mintai o dri chant tua’r de o Ddin Eidyn i Gatraeth, Catterick, ac mae’r gerdd Y Gododdin, a briodolir i Aneirin, yn eu hanrhydeddu.[[cite:g05-dwb-aneirin-cy,g05-gtj-aneirin,g38-gododdin-w]]",
 ])
@@ -261,12 +261,12 @@ ADD["elfed"] = dict(en=[
     "## The forest of Elmet",
     "Bede speaks of the wood of Elmet, silva Elmete, near Leeds, and says that later kings had a house in the district called Loidis.[[cite:g45-bede2,g29-dwb-taliesin]] Edwin of Northumbria attacked the British kingdom of Elmet, subdued it and drove its king Ceredig from his throne.[[cite:g81-lloyd1-elmet]] The Welsh poem Y Gododdin names a warrior from here, Madog Elfed, ‘a destructive bearer of a shield’.[[cite:g81-wcd-madogelfed]]",
     "## A man of Elmet in Gwynedd",
-    "At the church of Saint Aelhaearn in Llanaelhaearn, below Yr Eifl, a pillar stone of the fifth or early sixth century was found about 1865. Its Latin reads ALIOTVS ELMETIACOS HIC IACET: ‘Aliotus of Elmet lies here’. A Briton of Elmet was laid to rest in Gwynedd.[[cite:rm-elmet-wiki]]",
+    "At the church of Saint Aelhaearn in Llanaelhaearn, below Yr Eifl, a pillar stone was found about 1865, when the churchyard was extended; its inscription is thought to date from the fifth or early sixth century. Its Latin reads ALIORTVS ELMETIACO HIC IACET: ‘Aliortus of Elmet lies here’. A Briton of Elmet was laid to rest in Gwynedd.[[cite:fin1-coflein-aliortus]]",
 ], cy=[
     "## Coedwig Elfed",
     "Sonia Beda am goed Elfed, silva Elmete, ger Leeds, a dywed fod gan frenhinoedd diweddarach dŷ yn y fro a elwid Loidis.[[cite:g45-bede2,g29-dwb-taliesin]] Ymosododd Edwin o Northumbria ar deyrnas Frythonig Elfed, ei darostwng a gyrru ei brenin Ceredig o’i orsedd.[[cite:g81-lloyd1-elmet]] Mae’r gerdd Gymraeg Y Gododdin yn enwi rhyfelwr o’r fan hon, Madog Elfed, ‘dinistriol gludwr tarian’.[[cite:g81-wcd-madogelfed]]",
     "## Gŵr o Elfed yng Ngwynedd",
-    "Yn eglwys Aelhaearn Sant yn Llanaelhaearn, dan yr Eifl, cafwyd carreg biler o’r bumed ganrif neu ddechrau’r chweched tua 1865. Darllena’i Lladin ALIOTVS ELMETIACOS HIC IACET: ‘Yma y gorwedd Aliotus o Elfed’. Rhoddwyd Brython o Elfed i orffwys yng Ngwynedd.[[cite:rm-elmet-wiki]]",
+    "Yn eglwys Aelhaearn Sant yn Llanaelhaearn, dan yr Eifl, cafwyd carreg biler tua 1865, pan estynnwyd y fynwent; credir bod ei harysgrif yn dyddio o’r bumed ganrif neu ddechrau’r chweched. Darllena’i Lladin ALIORTVS ELMETIACO HIC IACET: ‘Yma y gorwedd Aliortus o Elfed’. Rhoddwyd Brython o Elfed i orffwys yng Ngwynedd.[[cite:fin1-coflein-aliortus]]",
 ])
 
 ADD["efrog"] = dict(en=[
@@ -276,3 +276,21 @@ ADD["efrog"] = dict(en=[
     "## Caer Efrog",
     "Dechreuodd Efrog Rufeinig yn y blynyddoedd 71 i 74, pan ddaeth y Nawfed Lleng dan y llywodraethwr Cerialis i ddal y Brigantes a orchfygwyd. Cadwodd Severus ei lys yno, ac yn 306, pan fu farw Constantius yn Efrog, cyhoeddwyd Cystennin Fawr yn ymerawdwr yn y ddinas ei hun.[[cite:g71-rchme-york]] Eboracum oedd yr enw Rhufeinig, fel y sillafodd y daearyddwr Ptolemi ef, neu Eburacum.[[cite:g81-rchme-eboracum]] Rhydd yr Historia Brittonum Gaer Efrog yn gyntaf ymhlith tair dinas ar ddeg ar hugain Prydain.[[cite:g10-hb-fordham]] Mae’r enw’n fyw yn y storïau Cymraeg: gwnaeth Sieffre o Fynwy Efrog yn adeiladydd Caer Efrog, ac mae Peredur fab Efrog yn arwr un o’r storïau Cymraeg.[[cite:g65-wcd-gwgon,g65-peredur1]]",
 ])
+
+# More for the kingdom pages still under a three-minute read (Ifan, 18 November 2026: "all pages are meant to be at least
+# a 3 minute read"): src/realm_more_3min.py (and _b) hold ADD[realm id] = dict(en, cy) plus CITES, added after the above.
+import importlib as _il  # noqa: E402
+for _s in ("", "_b", "_c"):
+    try:
+        _m = _il.import_module(f"realm_more_3min{_s}")
+    except ModuleNotFoundError as _err:
+        if _err.name != f"realm_more_3min{_s}":
+            raise
+        continue
+    for _k, _v in _m.ADD.items():
+        _o = ADD.get(_k, dict(en=[], cy=[]))
+        ADD[_k] = dict(en=list(_o["en"]) + list(_v["en"]), cy=list(_o["cy"]) + list(_v["cy"]))
+    for _k, _v in _m.CITES.items():
+        if _k in CITES:
+            raise SystemExit(f"src/{_m.__name__}: source key '{_k}' is used twice")
+        CITES[_k] = _v

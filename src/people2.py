@@ -28,6 +28,8 @@ import silver as _SVP
 ALL = ALL + _SVP.PEOPLE  # Thomas Bushell and Sir Carbery Pryse (src/silver.py)
 import copper as _CUP
 ALL = ALL + _CUP.PEOPLE  # Jonathan Roose and John Henry Vivian (src/copper.py)
+import drowned as _DRVPE
+ALL = ALL + _DRVPE.PEOPLE  # James Mansergh and Meic Stephens (src/drowned.py)
 import figures as _FIG
 ALL = ALL + _FIG.PEOPLE  # major figures found missing in the November 2026 audit (src/figures.py)
 import constantine as _CON

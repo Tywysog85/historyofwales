@@ -18,6 +18,7 @@ RELATED = {
     # Rome, the faith and the saints
     "macsen": ["brittany", "caradog", "hen-ogledd"],
     "croes-naid": ["christianity", "castles", "macsen"],
+    "thirteen-treasures": ["hen-ogledd", "arthur", "croes-naid"],
     "christianity": ["joseph", "lucius", "patrick"],
     "joseph": ["christianity", "lucius", "bran"],
     "lucius": ["christianity", "joseph", "bruts"],
@@ -46,12 +47,15 @@ RELATED = {
     "language": ["welsh-not", "welsh-revival", "celts"],
     "welsh-not": ["language", "welsh-revival", "revival"],
     "welsh-revival": ["welsh-not", "language", "revival"],
+    "place-names-2026": ["welsh-names-return", "language", "welsh-revival"],
+    "welsh-names-return": ["place-names-2026", "welsh-revival", "language"],
     "iolo": ["druids", "celts", "writers"],
     # industry and the wider world
     "industry": ["coal", "slate-roofing-the-world", "firsts"],
     "silver-and-lead": ["industry", "slate-roofing-the-world", "merthyr-rising"],
     "copper-kingdom": ["copperopolis", "industry", "silver-and-lead"],
     "copperopolis": ["copper-kingdom", "industry", "protest"],
+    "drowned-valleys": ["tryweryn", "mac", "fwa", "epynt"],
     "welsh-longhouse": ["hall-houses", "cottages", "epynt"],
     "hall-houses": ["welsh-longhouse", "cottages", "glyndwr"],
     "cottages": ["welsh-longhouse", "slate-roofing-the-world", "terraces"],
@@ -67,11 +71,11 @@ RELATED = {
     "world": ["madog", "firsts", "industry"],
     # modern Wales
     "aberfan": ["coal", "tryweryn", "industry"],
-    "tryweryn": ["mac", "epynt", "revival"],
+    "tryweryn": ["drowned-valleys", "mac", "epynt", "revival"],
     "epynt": ["tryweryn", "aberfan", "welsh-revival"],
     "revival": ["tryweryn", "welsh-revival", "mac"],
-    "mac": ["fwa", "tryweryn", "revival"],
-    "fwa": ["mac", "tryweryn", "revival"],
+    "mac": ["fwa", "tryweryn", "drowned-valleys", "revival"],
+    "fwa": ["mac", "tryweryn", "drowned-valleys", "revival"],
 }
 
 
@@ -103,6 +107,7 @@ STORY_SUBJECTS = {
     "learning": ["britons", "faith"],
     "macsen": ["britons", "kings", "overseas"],
     "croes-naid": ["kings", "faith", "war"],
+    "thirteen-treasures": ["kings", "books", "arthur"],
     "christianity": ["faith"],
     "joseph": ["faith"],
     "lucius": ["faith", "kings"],
@@ -115,6 +120,7 @@ STORY_SUBJECTS = {
     "silver-and-lead": ["industry", "war"],
     "copper-kingdom": ["industry", "britons"],
     "copperopolis": ["industry", "overseas"],
+    "drowned-valleys": ["industry", "modern"],
     "welsh-longhouse": ["buildings"],
     "hall-houses": ["buildings"],
     "cottages": ["buildings"],
@@ -139,6 +145,8 @@ STORY_SUBJECTS = {
     "language": ["language"],
     "welsh-not": ["language"],
     "welsh-revival": ["language"],
+    "place-names-2026": ["language"],
+    "welsh-names-return": ["language", "modern"],
     "iolo": ["books", "language"],
     "industry": ["industry"],
     "coal": ["industry"],

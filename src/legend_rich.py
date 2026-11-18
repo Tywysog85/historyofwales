@@ -672,3 +672,19 @@ RICH["cadair"] = dict(hEn=[
     "## Mary Jones a’i Beibl",
     "Yn 1800 cerddodd Mary Jones o Lanfihangel-y-Pennant, wrth droed y mynydd, i’r Bala i gael Beibl, a’i hesiampl hi, gyda gwaith Thomas Charles, a ysbrydolodd sefydlu’r Feibl Gymdeithas Frutanaidd a Thramor.[[cite:g13-james-bala,g13-cadw-maryjones]]",
 ])
+
+# More for the legend pages still under a three-minute read (Ifan, 18 November 2026: "all pages are meant to be at least
+# a 3 minute read"): src/legend_more_3min.py holds ADD[legend id] = dict(en, cy) plus CITES, added after hEn/hCy above.
+try:
+    import legend_more_3min as _m3
+    for _k, _v in _m3.ADD.items():
+        _o = RICH.setdefault(_k, dict(hEn=[], hCy=[]))
+        _o["hEn"] = list(_o.get("hEn", [])) + list(_v["en"])
+        _o["hCy"] = list(_o.get("hCy", [])) + list(_v["cy"])
+    for _k, _v in _m3.CITES.items():
+        if _k in CITES:
+            raise SystemExit(f"src/legend_more_3min: source key '{_k}' is used twice")
+        CITES[_k] = _v
+except ModuleNotFoundError as _err:
+    if _err.name != "legend_more_3min":
+        raise

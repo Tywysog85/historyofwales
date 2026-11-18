@@ -55,10 +55,10 @@ ADD["castles"] = dict(en=[
 
 ADD["roman"] = dict(en=[
     "## What Rome left behind",
-    "The kingdoms that rose after Rome kept its memory. Gwent took its name from Venta, the Roman town that became Caerwent, and the forerunner of Powys was probably centred on the Roman city of Viroconium, Wroxeter.[[cite:g82-hereford-ergyng]] The Pillar of Eliseg traced the royal line of Powys back to Vortigern and to the emperor Magnus Maximus, Macsen Wledig.[[cite:lp-eliseg-coflein]] In the north, at Traprain Law, the home of the Gododdin, Alexander Curle found in 1919 more than 24 kilograms of cut Roman silver.[[cite:rm-traprain-wiki]] And at York, Caer Efrog, Constantine the Great was proclaimed emperor.[[cite:g71-rchme-york]]",
+    "The kingdoms that rose after Rome kept its memory. Gwent took its name from Venta, the Roman town that became Caerwent, and the forerunner of Powys was probably centred on the Roman city of Viroconium, Wroxeter.[[cite:g82-hereford-ergyng]] The Pillar of Eliseg traced the royal line of Powys back to Vortigern and to the emperor Magnus Maximus, Macsen Wledig.[[cite:lp-eliseg-coflein]] In the north, on the hillfort of Traprain Law, beyond the edge of the Empire, more than 23 kilograms of chopped-up Roman silver were buried in the early fifth century, the biggest hoard of its kind from anywhere in the Roman world.[[cite:fin3-nms-traprain]] And at York, Caer Efrog, Constantine the Great was proclaimed emperor.[[cite:g71-rchme-york]]",
 ], cy=[
     "## Yr hyn a adawodd Rhufain",
-    "Cadwodd y teyrnasoedd a gododd wedi Rhufain ei chof. Cafodd Gwent ei henw o Venta, y dref Rufeinig a ddaeth yn Gaer-went, ac mae’n debyg mai yn ninas Rufeinig Viroconium, Wroxeter, yr oedd canolfan rhagflaenydd Powys.[[cite:g82-hereford-ergyng]] Olrheiniai Piler Eliseg linach frenhinol Powys yn ôl at Wrtheyrn ac at yr ymerawdwr Magnus Maximus, Macsen Wledig.[[cite:lp-eliseg-coflein]] Yn y gogledd, ar Traprain Law, cartref y Gododdin, cafodd Alexander Curle yn 1919 dros 24 cilogram o arian Rhufeinig wedi’i dorri.[[cite:rm-traprain-wiki]] Ac yn Efrog, Caer Efrog, cyhoeddwyd Cystennin Fawr yn ymerawdwr.[[cite:g71-rchme-york]]",
+    "Cadwodd y teyrnasoedd a gododd wedi Rhufain ei chof. Cafodd Gwent ei henw o Venta, y dref Rufeinig a ddaeth yn Gaer-went, ac mae’n debyg mai yn ninas Rufeinig Viroconium, Wroxeter, yr oedd canolfan rhagflaenydd Powys.[[cite:g82-hereford-ergyng]] Olrheiniai Piler Eliseg linach frenhinol Powys yn ôl at Wrtheyrn ac at yr ymerawdwr Magnus Maximus, Macsen Wledig.[[cite:lp-eliseg-coflein]] Yn y gogledd, ar fryngaer Traprain Law, y tu hwnt i ffin yr Ymerodraeth, claddwyd dros 23 cilogram o arian Rhufeinig wedi’i dorri ddechrau’r bumed ganrif, y celc mwyaf o’i fath o unrhyw ran o’r byd Rhufeinig.[[cite:fin3-nms-traprain]] Ac yn Efrog, Caer Efrog, cyhoeddwyd Cystennin Fawr yn ymerawdwr.[[cite:g71-rchme-york]]",
 ])
 
 ADD["mabinogi"] = dict(en=[
@@ -158,3 +158,16 @@ ADD["coal"] = dict(en=[
     "## Y maes glo ar ei anterth",
     "Yn 1898 ffurfiwyd Ffederasiwn Glowyr De Cymru, ac yn 1900 anfonodd Merthyr Tudful Keir Hardie i’r Senedd, yr aelod Llafur cyntaf o Gymru. Cododd y cynnyrch o 40 miliwn tunnell yn 1899 i 55 miliwn yn 1908, ac yn 1913 cyrhaeddodd y maes glo ei anterth: 56 miliwn tunnell, wedi’u cloddio gan 232,800 o ddynion.[[cite:ic-agor-time]] Ymhell cyn hynny, ar 21 Chwefror 1804, roedd injan Trevithick wedi cario haearn o Benydarren i Abercynon, yr injan stêm gyntaf i redeg ar gledrau.[[cite:guinness-loco]]",
 ])
+
+# More for the trail pages still under a three-minute read (Ifan, 18 November 2026: "all pages are meant to be at least
+# a 3 minute read"): src/trail_more_3min.py holds ADD[trail id] = dict(en, cy) plus CITES, added after the above.
+CITES = {}
+try:
+    import trail_more_3min as _m
+    for _k, _v in _m.ADD.items():
+        _o = ADD.get(_k, dict(en=[], cy=[]))
+        ADD[_k] = dict(en=list(_o["en"]) + list(_v["en"]), cy=list(_o["cy"]) + list(_v["cy"]))
+    CITES.update(_m.CITES)
+except ModuleNotFoundError as _err:
+    if _err.name != "trail_more_3min":
+        raise
