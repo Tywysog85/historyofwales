@@ -1326,6 +1326,53 @@ R("loughor1150", "Loughor castle burned", "Llosgi castell Casllwchwr", 1150, "11
   "Casglodd y brodyr ifanc Maredudd a Rhys, yr Arglwydd Rhys yn ddiweddarach, eu nerth, mynd i mewn i Ŵyr ac ymosod ar gastell Aberllwchwr. Llosgasant ef ac anrheithio’r wlad.",
   "normans", "w", ["person-yr-arglwydd-rhys.html"])
 
+# Batch 2, 1153–1167 (Brut years one behind).
+R("penweddig1153", "Penweddig won for Deheubarth", "Ennill Penweddig i Ddeheubarth", 1153, "1153 (1152 in the Brut)", "1153 (1152 yn y Brut)", None, "medieval",
+  "Maredudd and Rhys ap Gruffudd against Hywel ab Owain Gwynedd", "Maredudd a Rhys ap Gruffudd yn erbyn Hywel ab Owain Gwynedd",
+  "The brothers Maredudd and Rhys of Deheubarth led their war bands into Penweddig, the northern part of Ceredigion, and pulled down Hywel ab Owain’s castle there. Ceredigion was whole again under Deheubarth.",
+  "Arweiniodd y brodyr Maredudd a Rhys o Ddeheubarth eu byddinoedd i Benweddig, rhan ogleddol Ceredigion, a bwrw i lawr gastell Hywel ab Owain yno. Roedd Ceredigion yn gyfan eto dan Ddeheubarth.",
+  "welsh", "o", ["person-yr-arglwydd-rhys.html", "person-hywel-ab-owain.html"])
+R("aberafan1153", "Aberafan castle stormed", "Cipio castell Aberafan", 1153, "1153 (1152 in the Brut)", "1153 (1152 yn y Brut)", (51.594, -3.797), "medieval",
+  "Maredudd and Rhys ap Gruffudd against the Normans of Glamorgan", "Maredudd a Rhys ap Gruffudd yn erbyn Normaniaid Morgannwg",
+  "In May the brothers Maredudd and Rhys marched into Glamorgan, stormed the castle at the mouth of the Afan, killed the garrison, burned it and carried home immense spoil.",
+  "Ym mis Mai aeth y brodyr Maredudd a Rhys i Forgannwg, ymosod ar y castell wrth aber Afan, lladd y gwarchodlu, ei losgi a dwyn adref ysbail fawr.",
+  "normans", "w", ["person-yr-arglwydd-rhys.html"])
+R("ial1157", "Iâl castle burned", "Llosgi castell Iâl", 1157, "1157 (1156 in the Brut)", "1157 (1156 yn y Brut)", (53.058, -3.262), "medieval",
+  "Iorwerth Goch of Powys against Owain Gwynedd’s castle", "Iorwerth Goch o Bowys yn erbyn castell Owain Gwynedd",
+  "As Henry II’s army went home, Iorwerth Goch ap Maredudd of Powys came back to the castle Owain Gwynedd had built in Iâl and burned it, and Powys had Iâl back.",
+  "Wrth i fyddin Harri II fynd adref, daeth Iorwerth Goch ap Maredudd o Bowys yn ôl i’r castell a gododd Owain Gwynedd yn Iâl a’i losgi, a chafodd Powys Iâl yn ôl.",
+  "welsh", "o", ["person-owain-gwynedd.html"])
+R("llandovery1158", "Llandovery castle taken", "Cipio castell Llanymddyfri", 1158, "1158 (1157 in the Brut)", "1158 (1157 yn y Brut)", (51.995, -3.799), "medieval",
+  "The Lord Rhys against Walter Clifford", "Yr Arglwydd Rhys yn erbyn Walter Clifford",
+  "Walter Clifford raided Rhys’s lands and killed many of his men. When Henry II gave no redress, Rhys and his war band took Clifford’s castle at Llandovery.",
+  "Ysbeiliodd Walter Clifford diroedd Rhys a lladd llawer o’i wŷr. Pan na roddai Harri II iawn, cipiodd Rhys a’i deulu gastell Clifford yn Llanymddyfri.",
+  "normans", "w", ["person-yr-arglwydd-rhys.html"])
+R("humphrey1158", "Einion ab Anarawd takes Humphrey’s castle", "Einion ab Anarawd yn cipio castell Wmffre", 1158, "1158 (1157 in the Brut) · place not certain", "1158 (1157 yn y Brut) · lle ansicr", None, "medieval",
+  "Einion ab Anarawd against the Norman garrison", "Einion ab Anarawd yn erbyn y gwarchodlu Normanaidd",
+  "The young nephew of the Lord Rhys attacked Humphrey’s castle in Ceredigion, killed its bravest knights and the whole garrison, and carried off all its spoil.",
+  "Ymosododd nai ifanc yr Arglwydd Rhys ar gastell Wmffre yng Ngheredigion, lladd ei farchogion dewraf a’r holl warchodlu, a dwyn ei holl ysbail.",
+  "normans", "w", ["person-yr-arglwydd-rhys.html"])
+R("cefnrhestr1159", "Cefn Rhestr: the earls turn back", "Cefn Rhestr: yr ieirll yn troi’n ôl", 1159, "1159 (1158 in the Brut) · place not certain", "1159 (1158 yn y Brut) · lle ansicr", (51.856, -4.307), "medieval",
+  "The Lord Rhys against an army of five earls", "Yr Arglwydd Rhys yn erbyn byddin pum iarll",
+  "Rhys burned the Norman castles of Dyfed and besieged Carmarthen. Five earls came against him, but when he drew his men up on Cefn Rhestr they dared not attack, went home and offered a truce.",
+  "Llosgodd Rhys gestyll Normanaidd Dyfed a gwarchae ar Gaerfyrddin. Daeth pum iarll yn ei erbyn, ond pan osododd ei wŷr ar Gefn Rhestr ni feiddient ymosod, aethant adref a chynnig cadoediad.",
+  "normans", "w", ["person-yr-arglwydd-rhys.html"])
+R("llandinam1162", "Llandinam: the men of Arwystli routed", "Llandinam: trechu gwŷr Arwystli", 1162, "1162 (1161 in the Brut)", "1162 (1161 yn y Brut)", (52.488, -3.437), "medieval",
+  "Owain Gwynedd against Hywel ab Ieuaf of Arwystli", "Owain Gwynedd yn erbyn Hywel ab Ieuaf o Arwystli",
+  "After Hywel ab Ieuaf took Tafolwern by treachery, Owain Gwynedd raided Arwystli as far as Llandinam and routed three hundred men who chased him to the Severn.",
+  "Wedi i Hywel ab Ieuaf gipio Tafolwern drwy frad, ysbeiliodd Owain Gwynedd Arwystli hyd Landinam a threchu tri chant o wŷr a’i hymlidiodd hyd Hafren.",
+  "welsh", "w", ["person-owain-gwynedd.html"])
+R("cilgerran1166", "Cilgerran held twice", "Dal Cilgerran ddwywaith", 1166, "1166 (1165 in the Brut)", "1166 (1165 yn y Brut)", (52.057, -4.634), "medieval",
+  "The Lord Rhys’s garrison against the Normans of Pembroke and the Flemings", "Gwarchodlu’r Arglwydd Rhys yn erbyn Normaniaid Penfro a’r Fflemiaid",
+  "Twice the Normans of Pembroke and the Flemings came against Cilgerran, which Rhys had won the year before, and twice they went home empty-handed after many were killed.",
+  "Ddwywaith daeth Normaniaid Penfro a’r Fflemiaid yn erbyn Cilgerran, a enillodd Rhys y flwyddyn cynt, a ddwywaith aethant adref yn waglaw wedi colli llawer.",
+  "normans", "w", ["person-yr-arglwydd-rhys.html"])
+R("caereinion1167", "Caereinion castle", "Castell Caereinion", 1167, "1167 (1166 in the Brut)", "1167 (1166 yn y Brut)", (52.643, -3.218), "medieval",
+  "Owain Gwynedd, Cadwaladr and the Lord Rhys against Owain Cyfeiliog", "Owain Gwynedd, Cadwaladr a’r Arglwydd Rhys yn erbyn Owain Cyfeiliog",
+  "The princes of Gwynedd and Deheubarth drove Owain Cyfeiliog out and shared Caereinion and Tafolwern. He came back with a Norman army, took Caereinion castle and burned it.",
+  "Gyrrodd tywysogion Gwynedd a Deheubarth Owain Cyfeiliog ar ffo a rhannu Caereinion a Thafolwern. Daeth yn ôl gyda byddin Normanaidd, cipio castell Caereinion a’i losgi.",
+  "welsh", "o", ["person-owain-gwynedd.html", "person-yr-arglwydd-rhys.html"])
+
 # Who each battle was against, for the filter on battles.html. A battle can be against more than one.
 AGAINST = {
     "rome": ("Rome", "Rhufain"), "saxons": ("Saxons and Angles", "Saeson ac Eingl"), "vikings": ("Vikings", "Llychlynwyr"),
