@@ -1,0 +1,87 @@
+=== SOURCE: https://coflein.gov.uk/en/site/17122
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/17122)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+The Boathouse, Laugharne
+Details
+Images
+Related Sites
+Related Archives
+Title The Boathouse, Laugharne
+NPRN 17122
+Map Reference SN31SW
+Grid Reference SN3062911027
+Unitary (Local) Authority Carmarthenshire
+Old County Carmarthenshire
+Type Of Site HOUSE
+Period Post Medieval
+Loading Map
+Description An earlier nineteenth century house on the foreshore north-east of Laugharne borough named for its association with a boatyard. The house was modified after 1889 and by the 1920s was the second home of a summer visitor, who installed Laugharne's first garage for Laugharne's first car, a Wolsey (see NPRN 31572). From 1949 this was the home of Dylan Thomas and the garage was fitted up as a writing shed. Both house and shed are now dedicated to the poet. Dylan Thomas is buried in the churchyard (NPRN 418571) of St Martin's Church (NPRN 102141), some 550m to the north-west.
+The building consists of two storeys above a basement, built into the foreshore slope. It faces north-east, where it presents a three bay whitened rendered facade with a central doorway under a slate gabled roof framed by chimney stacks. The rear south-west elevation is three storeys high with a doorway to the basement.
+Sources include:
+Cadw, Listed Buildings Database
+John Wiles 22.10.07
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9627
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+9627
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+10/07/1968
+Date of Amendment
+Name of Property
+The Boat House
+Address
+Location
+Unitary Authority
+Carmarthenshire
+Community
+Laugharne Township
+Town
+Locality
+Easting
+230634
+Northing
+211026
+Street Side
+Location
+The house, above and at right angles to the foreshore with revetment wall to NW end; reached by modern staircase. The tool-shed, on the cliff edge SW of the house.
+Description
+Broad Class
+Domestic
+Period
+History
+Originally a boat building and repair centre from May 1949. From May 1949 until his death in 1953 it was the home of Dylan Thomas, bought for him by Margaret Taylor for £2,500; he called it his sea-shaken house on a breakneck of rocks".
+Exterior
+Early C19 (known to have existed by 1834) with alterations in 1889. 2-storey, 3-2window rendered front with plinth; slate roof and brick end chimney stacks. Small-pane sash windows with margins flanking fixed paired light window over boarded door. Casement windows to 3-storey rear with outside staircase and verandah.
+Single-storey pitched roof and vertically boarded shed with casement windows and double doors to W end. Interior retained as Dylan Thomas kept it; he called it his "water and tree room on the cliff". Originally built as a garage for Laugharne - first car.
+Interior
+Reason for designation
+Group Description
+The Boathouse and Dylan Thomas' Tool-shed Study
+Sources
+J Ackerman: "Welsh Dylan", (1979), p76.,
+L Scourfield: "The Boat House, Laugharne" (n.d).,
+J I Thomas: "a Laugharne Mixture" (n.d.),
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export

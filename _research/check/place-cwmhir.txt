@@ -1,0 +1,89 @@
+=== SOURCE: https://coflein.gov.uk/en/site/96529
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/96529)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Abbey Cwmhir
+Details
+Images
+Related Sites
+Related Archives
+Title Abbey Cwmhir
+NPRN 96529
+Map Reference SO07SE
+Grid Reference SO0555071100
+Unitary (Local) Authority Powys
+Old County Radnorshire
+Type Of Site ABBEY
+Period Post Medieval, Medieval
+Loading Map
+Description Cistercian abbey, founded 1143/1176, disolved 1536, remains later adapted in garden scheme (see Nprn265002/301606).
+(source Os495card; SO07SE1)
+Wallpaintings: There is a note of panel painting of Jesus being sold in 1536.
+Source: Richard Suggett, Painted Temples: Wallpaintings and Rood-screens in Welsh Churches, 1200–1800, (RCAHMW 2021), pp. 12, 64, 128, 300.
+RCAHMW 2021
+Resources Download Type Source Description pdf CPAT - Clwyd-Powys Archaeological Trust Reports Clwyd-Powys Archaeological Trust Report No 1340 entitled: 'The Monastic Granges of East Wales: A Scheduling Enhancement Project' prepared by R. J. Silvester and R. Hankinson 2015.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8717
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+8717
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+12/12/1952
+Date of Amendment
+Name of Property
+Cwmhir Abbey
+Address
+Location
+Unitary Authority
+Powys
+Community
+Abbey Cwmhir
+Town
+Locality
+Abbey Cwmhir
+Easting
+305581
+Northing
+271106
+Street Side
+Location
+In a field approximately 250m SSE of the parish church and on the N side of the Clywedog Brook.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+A Cistercian monastery founded in 1143, then re-founded in 1176 as a daughter house of Whitland Abbey. The abbey was patronised by both Welsh and Norman Lords, and a new abbey was begun in the early C13 which, if ever completed, would have been the largest church in Wales. Work began from the W end, contrary to the usual practice of beginning with the chancel, but only the 14-bay nave and part of the crossing appear to have been completed. Work did not continue after the death of Llywelyn the Great in 1240, and it has been argued that the size of the church reflected Llywelyn's own political ambitions. Llywelyn's grandson, Llywelyn ap Gruffydd, was buried here in 1282. The abbey was attacked and damaged by Owain Glyndwr in 1402 and was probably never fully restored. At its Dissolution in 1537 it had 3 monks. Part of the N nave arcade was taken and re-erected to form the nave of Llanidloes parish church. Other building materials were progressively removed for re-use. The site was excavated in 1824-5 by Thomas Wilson, who had recently purchased Abbey Cwmhir Estate, when further material was removed, including the grave slab of an abbot, which was placed in the parish church, and a tympanum depicting the Ascension which was set up in the garden wall of the adjacent Home Farm. The ruins became part of the pleasure grounds of The Hall, built for Francis Aspinall Philips in 1867, and remained so until c1900.
+Exterior
+The abbey ruins comprise rubble-stone walls of the nave and part of the crossing. The S wall survives higher, up to 5m, and retains 2 Early English wall shafts. The N wall survives mainly where it retains the bank, with 2 higher sections of rubble-stone core and the base of a single wall shaft. Inside the nave the bases of 3 arcade piers are visible. The bases of the 2 W crossing piers are also visible, with wall between. In front of the wall is a modern memorial to Llywelyn ap Gruffydd. The W transept walls survive in a similar condition to the nave walls. The N transept retains wall shaft bases.
+Interior
+Reason for designation
+Listed in a higher grade for its special historical interest as the ruins one of the foremost abbeys of medieval Wales and as the burial place of Llywelyn ap Gruffydd.
+Scheduled Ancient Monument RD012 (POW).
+Sources
+Cadw/Icomos Register of Parks and Gardens in Wales: Powys, 1999, pp 118-22;,
+Cooke, Layton, 'Report on the Abbey Cwmhir Estate, 1822', Transactions of the Radnorshire Society 51, 1981, p 54;,
+Haslam, Richard, The Buildings of Wales: Powys, 1979, pp 215-16;,
+Radford, C.A.R., 'The Cistercian Abbey of Cwmhir', Archaeologia Cambrensis 131, 1982, pp 58-76.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
