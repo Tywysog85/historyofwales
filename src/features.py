@@ -449,10 +449,11 @@ import gentry as _GEN  # Plas and manor: the great houses of the Welsh gentry (s
 import oldchurches as _OCH  # Painted walls and carved screens: the old churches of Wales (src/oldchurches.py)
 import silver as _SV  # Silver in the hills: the ‘Welsh Potosi’ and the King’s Mint at Aberystwyth (src/silver.py)
 import constantine as _CON  # The Croes Naid, the cross of the princes of Wales (src/constantine.py)
+import treasures as _TT  # The Thirteen Treasures of the Island of Britain (src/treasures.py)
 import rebecca as _RBC  # Rebecca’s Roads: Land, Tolls and Rural Revolt (src/rebecca.py)
 import welshrevival as _WRV  # Yma o Hyd: how the Welsh language came back (src/welshrevival.py)
 import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY] + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_RBC.STORY] + _PNN.STORIES
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY] + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):
@@ -466,6 +467,9 @@ for _s in STORIES:  # the Merthyr Rising long read (src/merthyr.py), linked from
 for _s in STORIES:  # the slate long read (src/slate.py), linked from the long reads on industry, the Penrhyn dispute, protest and coal
     if _s["id"] in ("industry", "penrhyn-dispute", "protest", "coal", "merthyr-rising"):
         _s["links"] = [("story-slate-roofing-the-world.html", "How Welsh Slate Roofed the World – and Why Bethesda Walked Out for Three Years", "Sut y Toeodd Llechi Cymru’r Byd – a Pham y Cerddodd Bethesda Allan am Dair Blynedd")] + _s.get("links", [])
+for _s in STORIES:  # the Thirteen Treasures long read (src/treasures.py), linked from the long reads on Arthur, the Old North and the Croes Naid
+    if _s["id"] in ("arthur", "hen-ogledd", "croes-naid"):
+        _s["links"] = [("story-thirteen-treasures.html", "The Thirteen Treasures of the Island of Britain", "Tri Thlws ar Ddeg Ynys Prydain")] + _s.get("links", [])
 for _s in STORIES:  # the Croes Naid long read (src/constantine.py), linked from the long reads on castles and the first Christians
     if _s["id"] in ("castles", "christianity"):
         _s["links"] = _s.get("links", []) + [("story-croes-naid.html", "The Croes Naid: the cross of the princes of Wales", "Y Groes Naid: croes tywysogion Cymru")]

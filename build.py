@@ -100,6 +100,8 @@ import silver as SV  # noqa: E402  (Silver in the hills: its reading list)
 REF.REFS.update(SV.REFS)
 import constantine as CON  # noqa: E402  (the Croes Naid: its reading list; person pages that link to one another)
 REF.REFS.update(CON.REFS)
+import treasures as TT  # noqa: E402  (the Thirteen Treasures: its reading list; person pages that point to it)
+REF.REFS.update(TT.REFS)
 import copper as CU  # noqa: E402  (The Copper Kingdom: its reading list)
 REF.REFS.update(CU.REFS)
 import copperopolis as CPO  # noqa: E402  (Copperopolis: its reading list)
@@ -1887,7 +1889,7 @@ def page_refs(path):
 SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes; the first section to claim a work keeps it)
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10"]),
     ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "caradog", "macsen"]),
-    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "wilson-blackett", "unconquered"]),
+    ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "leys", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
@@ -2660,9 +2662,9 @@ def see_links(slug):
         p = next((x for x in D.PEOPLE if x[0] == o), None)
         if p:
             out += f'<a href="person-{o}.html">{bi(p[3], p[4])} →</a>'
-    sid = CON.SEE_STORY.get(slug)
-    if sid:
-        out += f'<a href="story-{sid}.html">{bi(CON.STORY["en"], CON.STORY["cy"])} →</a>'
+    for sid in (CON.SEE_STORY.get(slug), TT.SEE_STORY.get(slug)):  # one line for each long read (src/constantine.py, src/treasures.py)
+        if sid and sid in STORY:
+            out += f'<a href="story-{sid}.html">{bi(STORY[sid]["en"], STORY[sid]["cy"])} →</a>'
     return out
 
 
