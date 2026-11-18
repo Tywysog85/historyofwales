@@ -1,0 +1,95 @@
+=== SOURCE: https://coflein.gov.uk/en/site/43727
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/43727)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+St Deiniol's Cathedral, Bangor;Bangor Cathedral
+Details
+Images
+Related Sites
+Related Archives
+Title St Deiniol's Cathedral, Bangor;Bangor Cathedral
+NPRN 43727
+Map Reference SH57SE
+Grid Reference SH5807372052
+Unitary (Local) Authority Gwynedd
+Old County Caernarfonshire
+Type Of Site CATHEDRAL
+Period Medieval, Post Medieval
+Loading Map
+Description The oldest Cathedral foundation in Britain, St Deiniol's Cathedral was founded around 525 AD on the site of a Celtic clas and dedicated to St Deiniol in about 546.
+The present structure dates back to the early twelfth century when it had an eastern apse and probably an aiseless nave. It has been considerably altered and rebuilt over a long period and was reconstructed by Bishop Skevington (1509-33) who built the existing nave and western bell tower. Bishop Skevington's made arrangements for his heart to be buried near the image of St Deiniol, presumably near the high altar. It is one of the last recorded heart burials in Britain.
+Further eighteenth to nineteenth century work by a "Mr Wyatt", John Hall and John Foster, culminated in Gilbert Scott's restoration of the eastern part of the Cathedral from 1868 to 1880. The central tower that Scott had designed was never completed and finally in 1966/7 ADR Caroe created the existing structure.
+The cathedral contains the Mostyn Christ, a wooden late fifteenth century sculpture of rare iconography, removed from Llanrwst church to Gloddaeth, but possibly the figure described in a poem of 1518 at the Dominican Friary at Rhuddlan. It is a near life-size wooden figure (missing the arms) of Christ, seated and bound, in the last moments before and with the emblems of his Crucifixion. Carvings of this devotional kind are now so rare in Britain that stylistic comparisons for the Northern realism of the exhausted face and torso are not easily made.
+Associated with: city (NPRN 33003).
+Sources include:
+Haslam, Orbach and Voelcker (2009), The Buildings of Wales: Gwynedd. Pevsner Architectural Guide, page 242.
+Richard Suggett, Painted Temples: Wallpaintings and Rood-screens in Welsh Churches, 1200–1800, (RCAHMW 2021), pp. 21, 31, 39, 73, 223, 233.
+RCAHMW 2021
+Resources Download Type Source Description pdf RCAHMW Exhibitions Exhibition panel showing interior view of Bangor Cathedral, produced by RCAHMW for the Royal Welsh Show, 2011.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4027
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+4027
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+27/05/1949
+Date of Amendment
+Name of Property
+Cathedral church of St Deiniol
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Bangor
+Town
+Locality
+Bangor
+Easting
+258078
+Northing
+372059
+Street Side
+Location
+In a sloping oval churchyard below the street.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+This is the oldest cathedral foundation in Britain; founded c525 on the site of a Celtic clas and dedicated to St Deiniol c546. The present structure can be dated back to early C12 when the church had an eastern apse and probably aisles nave. Early in C13 it was given an EE type square ended chancel; Bishop Anian (1267-1305) started the rebuilding of the crossing, central tower and Lady Chapel - the tower was burn down in 1309. Following various rebuildings including work by Bishop Dean and Dean Kyffin in C14 and C15, major reconstruction was carried out by Bishop Skevington (1509-34) who built the existing nave and western bell tower. The Chapter House and Vestry to NE were raised before 1721 with the addition of a Library; this was then remodelled after 1778 by a "Mr Wyatt" with the creation of a Registry. In 1824 a full restoration was begun by John Hall of Bangor along with a somewhat conflicting reordering of the interior by John Foster, a leading Liverpool architect. In 1857 the choir was re-roofed by Henry Kennedy. Gilbert Scott restored the Cathedral from 1868 to 1880 especially the eastern half, including rebuilding of the crossing. The contractors were Beauland of Bradford and later Thompson of Peterborough. The foundations were found to be insufficient to support the tall central tower that Scott designed, nor were there the funds to built it; finally in 1966/7 A D R Caroe created the existing structure.
+Exterior
+Rubble masonry with some dressed stone; mainly lead roofs and crenellated parapets to nave and tower. Diagonal buttresses to bell tower and stepped buttresses to nave with niches to N side; Scott's gabled buttresses with detached shafts to chancel.
+2-bay chancel, transepts, crossing tower, 7-bay nave and west tower. 5-light mullion and transom E window. One 5-light ogee traceried window to S side and 2 smaller C16 windows over the buttress and blocked window remains of the Romanesque church; on the E wall of the S transept beside this is the blocked former chapel opening. The N side has paired and single lancets to vestry with Gothic chimney stacks. The central tower has 2 carved roundels to each face, at W over 4 lancets. The transept gable ends have plate tracery windows, with dog tooth ornament to N. 3-light nave windows with reticulated tracery to aisles; only 6-bays of the clerestory are glazed. Rainwater heads are dated 1791. Blind ogee headed niche over the low SW entrance with 4-order roll and sunk chamfer mouldings, boarded doors and strapwork hinges; similar to N side entrance. 4-stage W tower with stringcourse set offs, crenellated parapet and crocketed finials; clock faces to N & S sides over 3-light belfry openings. 3-light W window with ogee and tear drop tracery; the inscription below reads "Thomas Skevington Episcopus Bangorie Hoc Campaniele et Ecclesiamfieri fecit Ao Partus Virginei - 1532". Square headed W entrance with label and similar boarded doors.
+Interior
+The nave has a 6-bay, 2-order arcade carried on octagonal piers and square bases; linked hoodmoulds. Above this the stone walls are rendered. Oak roof with bosses, crenellated tie beams and stone corbels. Modern inner porches to N and S; slightly off centre 3-order tower arch with steps leading up to a further modern inner porch. Square pulpit with chamfered corners and panelled reliefs; C15 octagonal font on modern platform and with modern canopy. Heavily moulded crossing arches with half-round responds to W; choir screen of 1908 by Oldrid Scott and rood of 1950 by Alban Caroe. The chancel has encaustic tile floor and canopied choir stalls; 5-bay timber lierne roof by Scott. Low blocked doorway to N beside a Netherlandish C17 wood carved statue in blocked window opening; reredos of 1881 by Oldrid Scott. 3-bay hammerbeam roofs to Transepts; S transept serves as the Lady Chapel and has painting (1934) by Brian Thomas set into the former arched opening to the medieval Lady Chapel; a tomb recess in the S wall traditionally contains the body of Owain Gwynedd but it is later than that and seems to relate to the resiting of the body. Two broken medieval stone crucifixes, one to the tomb recess and one to the reredos. Collection of medieval stone carved pieces gathered at the NW end including the well detailed C14 monument to Eva. The Mostyn Christ hangs at the W end of the N arcade, a Bound Rood said to be dated 1518 and possibly from Rhuddlan Priory. Many C19 wall monuments. Three windows have glass by David Evans of Shrewsbury originally made in 1838 for the E window; moved in 1873. S Transept window made in 1885 by Mayer of Munich and present E window by Clayton and Bell (1873).
+Reason for designation
+Sources
+Bangor Cathedral Guide (nd);,
+M L Clarke, Bangor Cathedral, 1979;,
+G Griffiths, Mystery tomb of the last Welsh King, Country Quest, May 1979 p17;,
+M Lewis, Stained Glass in North Wales up to 1850, 1970, p101;,
+Transactions of the Caernarvonshire Historic Society, vol 13, pp26-35;,
+RCAHM, Wales, Caernarvonshire, pp1-8.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
