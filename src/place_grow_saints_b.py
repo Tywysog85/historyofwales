@@ -52,27 +52,27 @@ CITES["pg-wmorgan-wiki"] = wp("William Morgan (bishop)", "William_Morgan_(bishop
     "Cyhoeddodd William Morgan ei Feibl Cymraeg yn 1588 a’r Llyfr Gweddi Gyffredin yn Gymraeg yn 1599; esgob Llanelwy o 1601; bu farw ar 10 Medi 1604; yn 2019 enwyd adeilad yng Nghaerdydd yn Dŷ William Morgan er anrhydedd iddo.")
 
 GROW["stnons"] = dict(en=[
-    "## Tŷ Gwyn and Caerfai",
-    "Non is said to have been a nun at Tŷ Gwyn, the white house, near Whitesands Bay, and the old account says that Dewi was born at Caerfai.[[cite:pg-non-wiki,lp-stnons-wiki]] She raised her son at Henfynyw, near Aberaeron, and Llan-non, the village in Ceredigion, still bears her name.[[cite:g11-bbc-dewi,ps-non]]",
+    "## Non of Mynyw",
+    "Non was the daughter of Cynyr of Caer Gawch in Mynyw, and almost all that is told of her comes from Rhygyfarch’s Life of Dewi.[[cite:ps-non]] She raised her son at Henfynyw, near Aberaeron, and Llan-non, the village in Ceredigion, still bears her name.[[cite:g11-bbc-dewi,ps-non]]",
     "## The storm and the stone",
     "Dewi’s Life, written by Rhygyfarch, whose father had been bishop of St Davids, tells that a great storm kept everyone indoors on the day Dewi was born, while only the place where Non lay was filled with light. She gripped a rock, which kept the marks of her fingers and split in two, and the church later raised on the spot hid that stone in the foundations of its altar.[[cite:sa-dewi-dwb,g11-rees-dewi]]",
     "## One of the oldest",
-    "Only a few walls of the chapel remain, but an early Christian carved stone stands within it, there may have been a cemetery of stone-lined graves here, and it is thought to be the chapel of Dewi’s mother that Gerald of Wales knew in the twelfth century.[[cite:g74-dyfed-stnons,g63-cadw-stnon]] It is in the care of Cadw today, and on the path up to it is Non’s holy well, believed to have the power to heal.[[cite:g63-cadw-stnon]] There are standing stones in the field around it, and when Pope Benedict visited Britain, water from Non’s well was used.[[cite:lp-stnons-wiki]]",
+    "Only a few walls of the chapel remain, but an early Christian carved stone stands within it, there may have been a cemetery of stone-lined graves here, and it is thought to be the chapel of Dewi’s mother that Gerald of Wales knew in the twelfth century.[[cite:g74-dyfed-stnons,g63-cadw-stnon]] It is in the care of Cadw today, and on the path up to it is Non’s holy well, believed to have the power to heal.[[cite:g63-cadw-stnon]]",
     "## Non beyond Wales",
     "Churches are named for Non in Ceredigion and Carmarthenshire, always close to Dewi’s own, with chapels in Radnorshire and in Gower, and she is said to have gone to Cornwall, where several churches are dedicated to her. At Pelynt the medieval well house of St Nonna’s Well still stands, built into a bank, with a round stone basin that may be Norman.[[cite:ps-non,g74-blb-pelynt]]",
     "## Her rest at Dirinon",
-    "Non is said to have ended her days in Brittany. She died at Dirinon, about ten miles east of Brest, and was buried there, and her shrine is still in its parish church. She is honoured today by the Eastern Orthodox Church, the Anglican Communion and the Roman Catholic Church.[[cite:pg-non-wiki]]",
+    "Non is said to have ended her days in Brittany, where tradition gives her name as Melaria. Her body rests at Dirinon, near Brest, in a chapel that holds her tomb with her figure lying upon it, and her holy well is there too. In Wales her feast was kept on 3 March in a number of the early calendars.[[cite:g63-lbs-non]]",
 ], cy=[
-    "## Tŷ Gwyn a Chaerfai",
-    "Dywedir bod Non yn lleian yn Nhŷ Gwyn ger Porth Mawr, a dywed yr hen hanes mai yng Nghaerfai y ganwyd Dewi.[[cite:pg-non-wiki,lp-stnons-wiki]] Magodd ei mab yn Henfynyw, ger Aberaeron, ac mae Llan-non, y pentref yng Ngheredigion, yn dal i gadw ei henw.[[cite:g11-bbc-dewi,ps-non]]",
+    "## Non o Fynyw",
+    "Roedd Non yn ferch i Gynyr o Gaer Gawch ym Mynyw, a daw bron y cyfan a adroddir amdani o Fuchedd Dewi gan Rygyfarch.[[cite:ps-non]] Magodd ei mab yn Henfynyw, ger Aberaeron, ac mae Llan-non, y pentref yng Ngheredigion, yn dal i gadw ei henw.[[cite:g11-bbc-dewi,ps-non]]",
     "## Y storm a’r maen",
     "Mae Buchedd Dewi gan Rygyfarch, yr oedd ei dad wedi bod yn esgob Tyddewi, yn adrodd i storm fawr gadw pawb dan do ar y dydd y ganwyd Dewi, tra bo’r fan lle gorweddai Non yn unig yn llawn goleuni. Gafaelodd mewn craig, a gadwodd ôl ei bysedd ac a holltodd yn ddwy, a chuddiodd yr eglwys a godwyd wedyn ar y fan y maen hwnnw yn sylfeini ei hallor.[[cite:sa-dewi-dwb,g11-rees-dewi]]",
     "## Un o’r hynaf",
-    "Dim ond ychydig o furiau’r capel sydd ar ôl, ond mae carreg gerfiedig Gristnogol gynnar yn sefyll ynddo, efallai fod mynwent o feddau cist yma, a chredir mai hwn yw capel mam Dewi a adwaenai Gerallt Gymro yn y ddeuddegfed ganrif.[[cite:g74-dyfed-stnons,g63-cadw-stnon]] Mae yng ngofal Cadw heddiw, ac ar y llwybr ato mae ffynnon sanctaidd Non, y credir bod ganddi’r gallu i wella.[[cite:g63-cadw-stnon]] Mae meini hirion yn y cae o’i gwmpas, a phan ymwelodd y Pab Bened â Phrydain defnyddiwyd dŵr o ffynnon Non.[[cite:lp-stnons-wiki]]",
+    "Dim ond ychydig o furiau’r capel sydd ar ôl, ond mae carreg gerfiedig Gristnogol gynnar yn sefyll ynddo, efallai fod mynwent o feddau cist yma, a chredir mai hwn yw capel mam Dewi a adwaenai Gerallt Gymro yn y ddeuddegfed ganrif.[[cite:g74-dyfed-stnons,g63-cadw-stnon]] Mae yng ngofal Cadw heddiw, ac ar y llwybr ato mae ffynnon sanctaidd Non, y credir bod ganddi’r gallu i wella.[[cite:g63-cadw-stnon]]",
     "## Non y tu hwnt i Gymru",
     "Mae eglwysi wedi’u henwi ar ôl Non yng Ngheredigion a Sir Gaerfyrddin, bob amser yn agos at eglwysi Dewi ei hun, a chapeli yn Sir Faesyfed ac yng Ngŵyr, a dywedir iddi fynd i Gernyw, lle mae sawl eglwys wedi’i chysegru iddi. Ym Mhelynt saif tŷ ffynnon canoloesol Ffynnon St Nonna o hyd, wedi’i godi mewn clawdd, â basn carreg crwn a all fod yn Normanaidd.[[cite:ps-non,g74-blb-pelynt]]",
     "## Ei gorffwys yn Dirinon",
-    "Dywedir i Non dreulio ei dyddiau olaf yn Llydaw. Bu farw yn Dirinon, tua deg milltir i’r dwyrain o Brest, a’i chladdu yno, ac mae ei chysegrfa yn eglwys y plwyf yno o hyd. Fe’i hanrhydeddir heddiw gan yr Eglwys Uniongred Ddwyreiniol, y Cymundeb Anglicanaidd a’r Eglwys Gatholig Rufeinig.[[cite:pg-non-wiki]]",
+    "Dywedir i Non dreulio ei dyddiau olaf yn Llydaw, lle rhydd traddodiad yr enw Melaria iddi. Mae ei chorff yn gorwedd yn Dirinon, ger Brest, mewn capel sy’n dal ei beddrod a’i delw’n gorwedd arno, ac mae ei ffynnon sanctaidd yno hefyd. Yng Nghymru cedwid ei gŵyl ar 3 Mawrth mewn nifer o’r calendrau cynnar.[[cite:g63-lbs-non]]",
 ])
 
 GROW["llanddewibrefi"] = dict(en=[
@@ -83,11 +83,9 @@ GROW["llanddewibrefi"] = dict(en=[
     "> Be joyful, and keep your faith and your creed, and do the little things that you have seen me do and heard about. | Dewi’s last sermon, in the Welsh Life[[cite:g11-rees-dewi]]",
     "In Welsh his words are ‘Gwnewch y pethau bychain’, do the little things. Dewi died on a Tuesday, the first day of March, and 1 March is already named as his feast in the Martyrology of Oengus, about 800: it is St David’s Day.[[cite:g11-rees-dewi,sa-dewi-dwb]]",
     "## The banner of Dewi",
-    "Early in the tenth century the poem Armes Prydein named Dewi as the spiritual leader of the Welsh, and foretold that they would raise his holy banner: ‘A lluman glân Dewi a ddyrchafant’, and they will raise the pure banner of Dewi.[[cite:g10-mj-armes,sa-dewi-dwb]] Pope Calixtus II granted that two pilgrimages to St Davids should be worth one to Rome, and Dewi’s churches stand across South Wales, in Brittany, in Cornwall and in south-west England.[[cite:sa-dewi-dwb]] The leek is his emblem, and the emblem of Wales.[[cite:pg-david-wiki]]",
+    "Early in the tenth century the poem Armes Prydein named Dewi as the spiritual leader of the Welsh, and foretold that they would raise his holy banner: ‘A lluman glân Dewi a ddyrchafant’, and they will raise the pure banner of Dewi.[[cite:g10-mj-armes,sa-dewi-dwb]] Pope Calixtus II granted that two pilgrimages to St Davids should be worth one to Rome, and Dewi’s churches stand across South Wales, in Brittany, in Cornwall and in south-west England.[[cite:sa-dewi-dwb]] The leek is his emblem, and it has stood for Wales on the pound coin.[[cite:g38-bg-david,g41-royalmint-pound]]",
     "## The parish and its bridge",
     "Llanddewi Brefi is the centre of one of the largest parishes in Wales, about eight miles north-east of Lampeter, on the road to Tregaron. Nearby at Llanio stood a Roman auxiliary fort, first built about AD 75, with its own bath-house, and it may be the Bremia named in the Ravenna Cosmography. Over the Teifi runs Pont Gogoyan, a road bridge of five arches built late in the eighteenth century.[[cite:lp-brefi-coflein,g74-lewis-brefi,g74-archwilio-llanio,g74-blb-gogoyan]]",
-    "## Dewi in music",
-    "Dewi still inspires composers. Arwel Hughes wrote an oratorio, Dewi Sant, in 1950, and Karl Jenkins’s choral work Dewi Sant, in seven movements, weaves words from Dewi’s last sermon together with three psalms.[[cite:pg-david-wiki]]",
 ], cy=[
     "## Bara, llysiau a dŵr",
     "Mae Buchedd Dewi yn adrodd mor syml y bu ei fynaich yn byw. Arddent y caeau eu hunain, heb ychen i dynnu’r aradr, bwytaent fara â halen a llysiau yn unig, ac yfent ddŵr yn unig, fel y’u gelwid yn ddyfrwyr. Rhoddid y nosweithiau i weddi, darllen ac ysgrifennu, ac ni châi’r un mynach hyd yn oed ddweud ‘fy llyfr’, oherwydd nid oedd dim yn eiddo iddo ef.[[cite:g11-rees-dewi,sa-dewi-dwb]]",
@@ -96,16 +94,14 @@ GROW["llanddewibrefi"] = dict(en=[
     "> Byddwch lawen, a chedwch eich ffydd a’ch cred, a gwnewch y pethau bychain a welsoch ac a glywsoch gennyf i. | Pregeth olaf Dewi, yn y Fuchedd Gymraeg[[cite:g11-rees-dewi]]",
     "‘Gwnewch y pethau bychain’ yw ei eiriau yn Gymraeg. Bu farw Dewi ar ddydd Mawrth, y dydd cyntaf o Fawrth, ac mae 1 Mawrth eisoes wedi’i enwi’n ŵyl iddo ym Merthyrdraeth Oengus, tua 800: dyma Ddydd Gŵyl Dewi.[[cite:g11-rees-dewi,sa-dewi-dwb]]",
     "## Baner Dewi",
-    "Yn gynnar yn y ddegfed ganrif enwodd y gerdd Armes Prydein Ddewi’n arweinydd ysbrydol y Cymry, a phroffwydo y byddent yn codi ei faner sanctaidd: ‘A lluman glân Dewi a ddyrchafant’.[[cite:g10-mj-armes,sa-dewi-dwb]] Caniataodd y Pab Calixtus II fod dwy bererindod i Dyddewi’n werth un i Rufain, ac mae eglwysi Dewi i’w cael ar draws De Cymru, yn Llydaw, yng Nghernyw ac yn ne-orllewin Lloegr.[[cite:sa-dewi-dwb]] Y genhinen yw ei arwydd, ac arwydd Cymru.[[cite:pg-david-wiki]]",
+    "Yn gynnar yn y ddegfed ganrif enwodd y gerdd Armes Prydein Ddewi’n arweinydd ysbrydol y Cymry, a phroffwydo y byddent yn codi ei faner sanctaidd: ‘A lluman glân Dewi a ddyrchafant’.[[cite:g10-mj-armes,sa-dewi-dwb]] Caniataodd y Pab Calixtus II fod dwy bererindod i Dyddewi’n werth un i Rufain, ac mae eglwysi Dewi i’w cael ar draws De Cymru, yn Llydaw, yng Nghernyw ac yn ne-orllewin Lloegr.[[cite:sa-dewi-dwb]] Y genhinen yw ei arwydd, ac mae wedi sefyll dros Gymru ar y darn punt.[[cite:g38-bg-david,g41-royalmint-pound]]",
     "## Y plwyf a’i bont",
     "Mae Llanddewi Brefi yn ganolbwynt un o’r plwyfi mwyaf yng Nghymru, tua wyth milltir i’r gogledd-ddwyrain o Lanbedr Pont Steffan, ar y ffordd i Dregaron. Gerllaw yn Llanio safai caer gynorthwyol Rufeinig, a godwyd gyntaf tua 75 OC, â’i baddondy ei hun, ac efallai mai hi yw’r Bremia a enwir yng Nghosmograffeg Ravenna. Dros y Teifi mae Pont Gogoyan, pont ffordd bum bwa a godwyd ddiwedd y ddeunawfed ganrif.[[cite:lp-brefi-coflein,g74-lewis-brefi,g74-archwilio-llanio,g74-blb-gogoyan]]",
-    "## Dewi mewn cerddoriaeth",
-    "Mae Dewi’n dal i ysbrydoli cyfansoddwyr. Ysgrifennodd Arwel Hughes oratorio, Dewi Sant, yn 1950, ac mae gwaith corawl Karl Jenkins, Dewi Sant, mewn saith symudiad, yn plethu geiriau o bregeth olaf Dewi â thair salm.[[cite:pg-david-wiki]]",
 ])
 
 GROW["nanhyfer"] = dict(en=[
     "## The great parish",
-    "Nanhyfer lies just east of Newport, and people have lived round about since the New Stone Age: the great chambered tomb of Pentre Ifan, built about six thousand years ago, stands among the hills of the Nevern valley.[[cite:g03-coflein-pentreifan]] The parish was once the largest in Pembrokeshire, about 5,963 hectares, in four quarters, Crugiau, Morfa, Trewern and Cilgwyn, and 865 people lived in the community in 2011. Nevern Bridge crosses the Nyfer on two unequal arches.[[cite:lp-nanhyfer-wiki,pg-nevern-wiki]]",
+    "Nanhyfer lies just east of Newport, and people have lived round about since the New Stone Age: the great chambered tomb of Pentre Ifan, built about six thousand years ago, stands among the hills of the Nevern valley.[[cite:g03-coflein-pentreifan]]",
     "## Brynach’s oratories",
     "Brynach landed at Milford, went on to the Gwaun and the Nyfer, and settled by the Caman, below Carningli, the Mountain of the Angels, where he climbed to pray and angels came to him. Churches at Dinas, Llanfyrnach, Henry’s Moat, Pontfaen and Llanboidy bear his name, and his feast falls on 7 April. His Life tells, among its wonders, how a wolf kept his cow ‘after the manner of a well-trained shepherd’.[[cite:ps-brynach,g62-lbs-brynach]]",
     "## The tower and the Braided Cross",
@@ -114,7 +110,7 @@ GROW["nanhyfer"] = dict(en=[
     "After the Normans came, Robert FitzMartin made Nanhyfer the head of his barony of Cemais, raising a great castle on the site of the court of Cuhelyn. From 1155 it passed back and forth between the Lord Rhys and William FitzMartin, and once rebuilt in stone it may have been one of the earliest stone castles in Wales. In 1195 Hywel Sais, the Lord Rhys’s son, destroyed it to keep it from the Normans, and after Rhys died in 1197 William FitzMartin built a new castle and town at Newport instead.[[cite:g74-coflein-nevcastle,g03-heneb-newport]]",
 ], cy=[
     "## Y plwyf mawr",
-    "Mae Nanhyfer ychydig i’r dwyrain o Drefdraeth, a bu pobl yn byw o gwmpas ers Oes Newydd y Cerrig: saif siambr gladdu fawr Pentre Ifan, a godwyd tua chwe mil o flynyddoedd yn ôl, ymhlith bryniau dyffryn Nyfer.[[cite:g03-coflein-pentreifan]] Plwyf Nanhyfer oedd y mwyaf yn Sir Benfro ar un adeg, tua 5,963 hectar, mewn pedwar chwarter, Crugiau, Morfa, Trewern a Chilgwyn, ac roedd 865 o bobl yn byw yn y gymuned yn 2011. Mae Pont Nanhyfer yn croesi’r Nyfer ar ddau fwa anghyfartal.[[cite:lp-nanhyfer-wiki,pg-nevern-wiki]]",
+    "Mae Nanhyfer ychydig i’r dwyrain o Drefdraeth, a bu pobl yn byw o gwmpas ers Oes Newydd y Cerrig: saif siambr gladdu fawr Pentre Ifan, a godwyd tua chwe mil o flynyddoedd yn ôl, ymhlith bryniau dyffryn Nyfer.[[cite:g03-coflein-pentreifan]]",
     "## Gweddïfeydd Brynach",
     "Glaniodd Brynach yn Aberdaugleddau, aeth ymlaen i’r Gwaun a’r Nyfer, ac ymsefydlodd wrth y Caman, islaw Carningli, Mynydd yr Angylion, lle dringai i weddïo a lle deuai angylion ato. Mae eglwysi yn Ninas, Llanfyrnach, Cas-mael, Pontfaen a Llanboidy yn dwyn ei enw, ac mae ei ŵyl ar 7 Ebrill. Mae ei Fuchedd yn adrodd, ymhlith ei rhyfeddodau, sut y cadwodd blaidd ei fuwch fel bugail wedi’i hyfforddi’n dda.[[cite:ps-brynach,g62-lbs-brynach]]",
     "## Y tŵr a’r Groes Blethedig",
@@ -129,7 +125,7 @@ GROW["clynnog"] = dict(en=[
     "## Four great pilgrim places",
     "For centuries the pilgrims of north Wales have made for great holy places: Holywell, where they have come to Gwenffrewi’s well since at least 1115; Gwytherin, where she was buried; Clynnog, on the main road of the pilgrims; and Ynys Enlli, where Cadfan founded his monastery in the sixth century, and where three pilgrimages were held as good as one to Rome.[[cite:g63-cadw-holywell,g74-dwb-gwenfrewi,g25-lb-clynnog,g74-heneb-bardsey,g74-dp-pilgrims]]",
     "## The North Wales Pilgrim’s Way",
-    "Today the North Wales Pilgrim’s Way links them, a waymarked trail of about 130 miles from Basingwerk Abbey on the Dee estuary to Aberdaron, where boats cross Bardsey Sound to the island.[[cite:g74-dp-pilgrims]] It was opened on 10 July 2014 at Porth y Swnt, with Rowan Williams as its patron. Walkers carry a pilgrim passport and collect stamps at 23 places along the way, and each year, in May or June, a pilgrimage walks the route together.[[cite:pg-nwpw-wiki]]",
+    "Today the North Wales Pilgrim’s Way links them, a waymarked trail of about 130 miles from Basingwerk Abbey on the Dee estuary to Aberdaron, where boats cross Bardsey Sound to the island.[[cite:g74-dp-pilgrims]] Its patron is Rowan Williams, the former Archbishop of Canterbury, and walkers can carry a pilgrim passport along the way.[[cite:fin3-nwpw-site]]",
     "## Tower, chapel and vestry",
     "The west tower and a vestry of two storeys were added early in the sixteenth century, and St Beuno’s Chapel was rebuilt as a shrine chapel about 1500–10, to be joined to the church by a vaulted passage in the early seventeenth century. The church was restored at various times between 1848 and 1940.[[cite:lp-clynnog-coflein,g25-lb-clynnog]]",
 ], cy=[
@@ -138,7 +134,7 @@ GROW["clynnog"] = dict(en=[
     "## Pedwar man pererindod mawr",
     "Ers canrifoedd mae pererinion y gogledd wedi cyrchu mannau sanctaidd mawr: Treffynnon, lle maent wedi dod at ffynnon Gwenffrewi ers 1115 o leiaf; Gwytherin, lle y’i claddwyd; Clynnog, ar brif ffordd y pererinion; ac Ynys Enlli, lle sefydlodd Cadfan ei fynachlog yn y chweched ganrif, a lle ystyrid tair pererindod cystal ag un i Rufain.[[cite:g63-cadw-holywell,g74-dwb-gwenfrewi,g25-lb-clynnog,g74-heneb-bardsey,g74-dp-pilgrims]]",
     "## Taith Pererin Gogledd Cymru",
-    "Heddiw mae Taith Pererin Gogledd Cymru yn eu cysylltu, llwybr ag arwyddion o tua 130 milltir o Abaty Dinas Basing ar aber Dyfrdwy i Aberdaron, lle mae cychod yn croesi’r Swnt i’r ynys.[[cite:g74-dp-pilgrims]] Fe’i hagorwyd ar 10 Gorffennaf 2014 ym Mhorth y Swnt, â Rowan Williams yn noddwr. Mae cerddwyr yn cario pasbort pererin ac yn casglu stampiau mewn 23 o fannau ar y ffordd, a bob blwyddyn, ym Mai neu Fehefin, mae pererindod yn cerdded y daith gyda’i gilydd.[[cite:pg-nwpw-wiki]]",
+    "Heddiw mae Taith Pererin Gogledd Cymru yn eu cysylltu, llwybr ag arwyddion o tua 130 milltir o Abaty Dinas Basing ar aber Dyfrdwy i Aberdaron, lle mae cychod yn croesi’r Swnt i’r ynys.[[cite:g74-dp-pilgrims]] Ei noddwr yw Rowan Williams, cyn-Archesgob Caergaint, a gall cerddwyr gario pasbort pererin ar hyd y ffordd.[[cite:fin3-nwpw-site]]",
     "## Tŵr, capel a festri",
     "Ychwanegwyd y tŵr gorllewinol a festri ddeulawr ddechrau’r unfed ganrif ar bymtheg, ac ailgodwyd Capel Beuno’n gapel creirfa tua 1500–10, i’w gysylltu â’r eglwys gan dramwyfa gromennog ddechrau’r ail ganrif ar bymtheg. Adferwyd yr eglwys ar wahanol adegau rhwng 1848 a 1940.[[cite:lp-clynnog-coflein,g25-lb-clynnog]]",
 ])
@@ -149,22 +145,22 @@ GROW["pennantmelangell"] = dict(en=[
     "## Brochwel of the tusk",
     "The hunter who found her was Brochwel Ysgithrog, king of Powys, who flourished about 550, so great a figure that the poets called Powys the land of Brochwel. Ysgithrog means of the tusk. He was a son of Cyngen Glodrydd and of Tudglid, daughter of Brychan, and by Arddun, daughter of Pabo, he was the father of Saint Tysilio of Meifod; King Cynan Garwyn was his son too.[[cite:ps-brochwel,g64-wcd-brochwel]]",
     "## Melangell’s lambs",
-    "The hares of the valley were called Ŵyn Melangell, Melangell’s lambs, and no one in the parish would kill one; it was firmly believed that if anyone cried ‘Duw a Melangell a’th gadwo!’, God and Melangell keep you, after a hunted hare, it would escape.[[cite:g63-lbs-melangell]] She is honoured as the patron saint of hares.[[cite:pg-melangell-wiki]]",
+    "The hares of the valley were called Ŵyn Melangell, Melangell’s lambs, and no one in the parish would kill one; it was firmly believed that if anyone cried ‘Duw a Melangell a’th gadwo!’, God and Melangell keep you, after a hunted hare, it would escape.[[cite:g63-lbs-melangell]] The church keeps a fourteenth-century figure of Melangell with two hares.[[cite:oc-mel-church]]",
     "## Older than the church",
     "Bronze Age burials, of between 1500 and 1000 BC, have been found in the round churchyard, which is ringed by yew trees said to be some two thousand years old. The church is first named in a record of 1254, it keeps two effigies of the fourteenth century, and its tower was rebuilt in 1876 and 1877.[[cite:oc-mel-church,g29-cadw-7634]]",
-    "## A place of healing",
-    "The church was restored between 1989 and 1992, when an apse like the Norman one was built again and Melangell’s shrine was set up once more in the chancel.[[cite:g63-cadw-melangell,oc-mel-cadw]] After the restoration a centre to help people living with cancer began here.[[cite:lp-melangell-wiki]]",
+    "## The shrine restored",
+    "The church was restored between 1989 and 1992, when an apse like the Norman one was built again and Melangell’s shrine was set up once more in the chancel.[[cite:g63-cadw-melangell,oc-mel-cadw]]",
 ], cy=[
     "## Monacella, y lleian fach",
     "Yn Lladin gelwid Melangell yn Monacella. Dywed ei stori ei bod yn ferch i frenin yn Iwerddon a fynnai ei phriodi ag uchelwr, ond roedd hi wedi’i chysegru ei hun i Dduw a ffodd. Fe’i hadroddir yn yr Historia Divae Monacellae Ladin, sydd wedi goroesi mewn copi o 1640 a wnaed o lawysgrif o’r unfed ganrif ar bymtheg o leiaf.[[cite:g63-lbs-melangell,g29-cadw-7634]]",
     "## Brochwel Ysgithrog",
     "Yr heliwr a’i cafodd oedd Brochwel Ysgithrog, brenin Powys, a oedd yn ei anterth tua 550, gŵr mor fawr nes i’r beirdd alw Powys yn wlad Brochwel. Ystyr Ysgithrog yw â’r ysgithr. Roedd yn fab i Gyngen Glodrydd ac i Dudglid, merch Brychan, a thrwy Arddun, merch Pabo, roedd yn dad i Sant Tysilio o Feifod; roedd y Brenin Cynan Garwyn yn fab iddo hefyd.[[cite:ps-brochwel,g64-wcd-brochwel]]",
     "## Ŵyn Melangell",
-    "Gelwid sgwarnogod y cwm yn Ŵyn Melangell, ac ni laddai neb yn y plwyf yr un; credid yn gryf pe gwaeddai rhywun ‘Duw a Melangell a’th gadwo!’ ar ôl sgwarnog a helid y byddai’n dianc.[[cite:g63-lbs-melangell]] Fe’i hanrhydeddir yn nawddsant sgwarnogod.[[cite:pg-melangell-wiki]]",
+    "Gelwid sgwarnogod y cwm yn Ŵyn Melangell, ac ni laddai neb yn y plwyf yr un; credid yn gryf pe gwaeddai rhywun ‘Duw a Melangell a’th gadwo!’ ar ôl sgwarnog a helid y byddai’n dianc.[[cite:g63-lbs-melangell]] Mae’r eglwys yn cadw delw o Felangell o’r bedwaredd ganrif ar ddeg gyda dwy sgwarnog.[[cite:oc-mel-church]]",
     "## Hŷn na’r eglwys",
     "Cafwyd claddedigaethau o’r Oes Efydd, o rhwng 1500 a 1000 CC, yn y fynwent gron, sydd wedi’i hamgylchynu gan goed yw y dywedir eu bod tua dwy fil o flynyddoedd oed. Enwir yr eglwys gyntaf mewn cofnod o 1254, mae’n cadw dwy ddelw o’r bedwaredd ganrif ar ddeg, ac ailgodwyd ei thŵr yn 1876 a 1877.[[cite:oc-mel-church,g29-cadw-7634]]",
-    "## Lle i wella",
-    "Adferwyd yr eglwys rhwng 1989 a 1992, pan godwyd eto apse fel yr un Normanaidd a gosodwyd creirfa Melangell unwaith eto yn y gangell.[[cite:g63-cadw-melangell,oc-mel-cadw]] Wedi’r gwaith adfer dechreuodd canolfan yma i helpu pobl sy’n byw gyda chanser.[[cite:lp-melangell-wiki]]",
+    "## Adfer y greirfa",
+    "Adferwyd yr eglwys rhwng 1989 a 1992, pan godwyd eto apse fel yr un Normanaidd a gosodwyd creirfa Melangell unwaith eto yn y gangell.[[cite:g63-cadw-melangell,oc-mel-cadw]]",
 ])
 
 GROW["llancarfan"] = dict(en=[
@@ -175,7 +171,7 @@ GROW["llancarfan"] = dict(en=[
     "## Cadog’s schooling",
     "Cadog was sent as a boy to be taught by Saint Tathan at Caerwent, and later studied for three years in Ireland. When he came home he found Llancarfan in ruins, and his Life tells that two stags came out of the forest to help the monks drag timber to rebuild it, which is said to be why its stream is called Nant Carfan, the Stag Brook.[[cite:g38-bg-cadog,ps-tathan,g28-gray-cadog]]",
     "## Cadog abroad",
-    "Cadog’s name travelled far. Cambuslang on the Clyde is dedicated to him, and in Brittany he planted a community on an island in the lagoon of Etel, joined to the shore by a causeway said to be his work, where his ‘bed’ is still shown in the chapel. In Brittany he is honoured above all in the diocese of Vannes, and his chapel at Gouesnac’h keeps its pardon in September.[[cite:ps-cadog,g28-bg-cadog,g38-bg-cadog]] At home he is the patron saint of Glamorgan.[[cite:pg-cadoc-wiki,sa-cadog-wiki]]",
+    "Cadog’s name travelled far. Cambuslang on the Clyde is dedicated to him, and in Brittany he planted a community on an island in the lagoon of Etel, joined to the shore by a causeway said to be his work, where his ‘bed’ is still shown in the chapel. In Brittany he is honoured above all in the diocese of Vannes, and his chapel at Gouesnac’h keeps its pardon in September.[[cite:ps-cadog,g28-bg-cadog,g38-bg-cadog]]",
     "## The village",
     "Llancarfan, near Barry, is a village and parish of the Vale of Glamorgan, and its church of St Cadoc keeps rare wall paintings of the fifteenth century.[[cite:g28-gray-cadog,g38-bbc-llancarfan]]",
 ], cy=[
@@ -186,7 +182,7 @@ GROW["llancarfan"] = dict(en=[
     "## Addysg Cadog",
     "Anfonwyd Cadog yn fachgen i’w ddysgu gan Sant Tathan yng Nghaerwent, ac yn ddiweddarach astudiodd am dair blynedd yn Iwerddon. Pan ddaeth adref cafodd Lancarfan yn adfeilion, ac mae ei Fuchedd yn adrodd i ddau garw ddod allan o’r goedwig i helpu’r mynaich i lusgo coed i’w hailgodi, a dywedir mai dyna pam y gelwir ei nant yn Nant Carfan.[[cite:g38-bg-cadog,ps-tathan,g28-gray-cadog]]",
     "## Cadog dros y môr",
-    "Teithiodd enw Cadog ymhell. Mae Cambuslang ar afon Clud wedi’i chysegru iddo, ac yn Llydaw sefydlodd gymuned ar ynys yn lagŵn Etel, wedi’i chysylltu â’r lan gan sarn y dywedir mai ef a’i gwnaeth, lle dangosir ei ‘wely’ o hyd yn y capel. Yn Llydaw fe’i hanrhydeddir yn fwy na dim yn esgobaeth Vannes, ac mae ei gapel yn Gouesnac’h yn cadw ei bardwn ym mis Medi.[[cite:ps-cadog,g28-bg-cadog,g38-bg-cadog]] Gartref ef yw nawddsant Morgannwg.[[cite:pg-cadoc-wiki,sa-cadog-wiki]]",
+    "Teithiodd enw Cadog ymhell. Mae Cambuslang ar afon Clud wedi’i chysegru iddo, ac yn Llydaw sefydlodd gymuned ar ynys yn lagŵn Etel, wedi’i chysylltu â’r lan gan sarn y dywedir mai ef a’i gwnaeth, lle dangosir ei ‘wely’ o hyd yn y capel. Yn Llydaw fe’i hanrhydeddir yn fwy na dim yn esgobaeth Vannes, ac mae ei gapel yn Gouesnac’h yn cadw ei bardwn ym mis Medi.[[cite:ps-cadog,g28-bg-cadog,g38-bg-cadog]]",
     "## Y pentref",
     "Pentref a phlwyf ym Mro Morgannwg yw Llancarfan, ger y Barri, ac mae ei eglwys, Eglwys Sant Cadog, yn cadw murluniau prin o’r bymthegfed ganrif.[[cite:g28-gray-cadog,g38-bbc-llancarfan]]",
 ])
@@ -233,20 +229,20 @@ GROW["bangor"] = dict(en=[
 
 GROW["llandaf"] = dict(en=[
     "## The Book of Llandaf",
-    "The Book of Llandaf was written at Llandaf between about 1120 and 1140, in the days of Bishop Urban, and its compiler is said to have been Galfrid, Urban’s brother. It holds the Lives of Dyfrig, Teilo and Euddogwy, with the charters that go with them.[[cite:llandav-nlw,g74-rees-liber,g38-life-dubricius,g38-teilo-ll,ps-euddogwy]] Of its 149 charters, from the late sixth century to the late eleventh, about four in ten are of the eighth, and it keeps the privilege of Teilo in Middle Welsh. Its 168 pages are bound in oak boards with a gilt-bronze figure of Christ of the thirteenth century, and it has been in the National Library of Wales since 1959.[[cite:pg-booklldf-wiki]]",
+    "The Book of Llandaf was written at Llandaf between about 1120 and 1140, in the days of Bishop Urban, and its compiler is said to have been Galfrid, Urban’s brother. It holds the Lives of Dyfrig, Teilo and Euddogwy, with the charters that go with them.[[cite:llandav-nlw,g74-rees-liber,g38-life-dubricius,g38-teilo-ll,ps-euddogwy]]",
     "## Teilo of Penally",
     "Teilo, also called Eliud, was born at Penally near Tenby, and as a pupil of Paulinus he became a close friend of Dewi. When the yellow plague came, about 547, he went with his monks through Cornwall, where King Geraint made him his confessor, to Samson at Dol in Brittany. The great orchard they planted there, some three miles long, is still called the orchards of Teilo and Samson.[[cite:ps-teilo,g63-lbs-teilo,g28-teilo-life]]",
     "## Three bodies",
-    "Teilo died at Llandeilo Fawr, and his day is 9 February. On the night of his burial, the Life says, his body became three, so that Penally, Llandeilo Fawr and Llandaf could each keep him. His reputed skull is kept in a reliquary in the Teilo Chapel at Llandaf, brought back to the cathedral in 1994, and old glass shows him riding a stag.[[cite:g63-lbs-teilo,g38-teilo-ll,g28-llandaff-chapels,g28-bg-teilo]] He is the patron saint of Cardiff.[[cite:ps-teilo-wiki,sa-teilo-wiki]]",
+    "Teilo died at Llandeilo Fawr, and his day is 9 February. On the night of his burial, the Life says, his body became three, so that Penally, Llandeilo Fawr and Llandaf could each keep him. His reputed skull is kept in a reliquary in the Teilo Chapel at Llandaf, brought back to the cathedral in 1994, and old glass shows him riding a stag.[[cite:g63-lbs-teilo,g38-teilo-ll,g28-llandaff-chapels,g28-bg-teilo]]",
     "## Ffagan and the well",
     "Bishop Urban began to rebuild the cathedral on a greater scale in 1120, and the first building was finished about 1170. After the Great Storm of 1703 and the fall of the roof in 1723, the old cathedral was restored from 1841 and reopened for worship in 1857. A German land-mine wrecked its roofs in January 1941, and it was restored again by 1960.[[cite:g04-cadw-llandaf,lp-llandaf-coflein]]",
 ], cy=[
     "## Llyfr Llandaf",
-    "Ysgrifennwyd Llyfr Llandaf yn Llandaf rhwng tua 1120 a 1140, yn nyddiau’r Esgob Urban, a dywedir mai Galfrid, brawd Urban, a’i lluniodd. Mae’n cynnwys bucheddau Dyfrig, Teilo ac Euddogwy, gyda’r siarteri sy’n perthyn iddynt.[[cite:llandav-nlw,g74-rees-liber,g38-life-dubricius,g38-teilo-ll,ps-euddogwy]] O’i 149 o siarteri, o ddiwedd y chweched ganrif hyd ddiwedd yr unfed ganrif ar ddeg, mae tua phedair o bob deg o’r wythfed, ac mae’n cadw braint Teilo mewn Cymraeg Canol. Mae ei 168 tudalen wedi’u rhwymo mewn byrddau derw â ffigur o Grist o efydd goreuredig o’r drydedd ganrif ar ddeg, ac mae yn y Llyfrgell Genedlaethol ers 1959.[[cite:pg-booklldf-wiki]]",
+    "Ysgrifennwyd Llyfr Llandaf yn Llandaf rhwng tua 1120 a 1140, yn nyddiau’r Esgob Urban, a dywedir mai Galfrid, brawd Urban, a’i lluniodd. Mae’n cynnwys bucheddau Dyfrig, Teilo ac Euddogwy, gyda’r siarteri sy’n perthyn iddynt.[[cite:llandav-nlw,g74-rees-liber,g38-life-dubricius,g38-teilo-ll,ps-euddogwy]]",
     "## Teilo o Benalun",
     "Ganed Teilo, a elwid hefyd yn Eliud, ym Mhenalun ger Dinbych-y-pysgod, ac yn ddisgybl i Bawlinus daeth yn gyfaill agos i Ddewi. Pan ddaeth y fad felen, tua 547, aeth gyda’i fynaich drwy Gernyw, lle gwnaeth y Brenin Geraint ef yn gyffeswr iddo, at Samson yn Dol yn Llydaw. Gelwir y berllan fawr a blannwyd ganddynt yno, rhyw dair milltir o hyd, yn berllannau Teilo a Samson hyd heddiw.[[cite:ps-teilo,g63-lbs-teilo,g28-teilo-life]]",
     "## Tri chorff",
-    "Bu farw Teilo yn Llandeilo Fawr, a’i ddydd yw 9 Chwefror. Ar noson ei gladdu, medd y Fuchedd, trodd ei gorff yn dri, fel y gallai Penalun, Llandeilo Fawr a Llandaf bob un ei gadw. Cedwir ei benglog, yn ôl y gred, mewn creirfa yng Nghapel Teilo yn Llandaf, a ddygwyd yn ôl i’r eglwys gadeiriol yn 1994, ac mae hen wydr yn ei ddangos yn marchogaeth carw.[[cite:g63-lbs-teilo,g38-teilo-ll,g28-llandaff-chapels,g28-bg-teilo]] Ef yw nawddsant Caerdydd.[[cite:ps-teilo-wiki,sa-teilo-wiki]]",
+    "Bu farw Teilo yn Llandeilo Fawr, a’i ddydd yw 9 Chwefror. Ar noson ei gladdu, medd y Fuchedd, trodd ei gorff yn dri, fel y gallai Penalun, Llandeilo Fawr a Llandaf bob un ei gadw. Cedwir ei benglog, yn ôl y gred, mewn creirfa yng Nghapel Teilo yn Llandaf, a ddygwyd yn ôl i’r eglwys gadeiriol yn 1994, ac mae hen wydr yn ei ddangos yn marchogaeth carw.[[cite:g63-lbs-teilo,g38-teilo-ll,g28-llandaff-chapels,g28-bg-teilo]]",
     "## Ffagan a’r ffynnon",
     "Dechreuodd yr Esgob Urban ailgodi’r eglwys gadeiriol ar raddfa fwy yn 1120, a gorffennwyd yr adeilad cyntaf tua 1170. Wedi Storm Fawr 1703 a chwymp y to yn 1723, adferwyd yr hen eglwys gadeiriol o 1841 ymlaen a’i hailagor i addoli yn 1857. Drylliodd ffrwydryn tir Almaenig ei thoeau ym mis Ionawr 1941, ac fe’i hadferwyd eto erbyn 1960.[[cite:g04-cadw-llandaf,lp-llandaf-coflein]]",
 ])

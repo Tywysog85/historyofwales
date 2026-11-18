@@ -129,7 +129,7 @@ LONG["blaenavon"] = dict(
         "## A town of the people",
         "The ironmasters Thomas Hill and Samuel Hopkins built St Peter’s Church in 1804, with cast iron in its gallery pillars and its font, and St Peter’s School followed in 1816, built in memory of Hopkins for the education of his workers. The Workman’s Hall and Institute was built in 1894.[[cite:g09-cadw-stpeter,g72-ggat-blaenavon,g76-ggat-blaenavon]]",
         "## Visiting",
-        "The ironworks is a museum, and Big Pit, the National Coal Museum, lies within the same landscape. Waymarked paths follow the earliest iron railways, the Pontypool and Blaenavon steam railway runs again, and the World Heritage Centre, opened in 2008, won the Gold Medal for Architecture at the National Eisteddfod.[[cite:lp-blaenavon-cy,lp-blaenavon-wiki]]",
+        "Big Pit, the National Coal Museum, lies within the same landscape: the old colliery closed as a working mine in 1980 and now takes visitors 90 metres underground.[[cite:g76-ggat-blaenavon]]",
     ],
     cy=[
         "Saif Blaenafon ym mhen uchaf dyffryn Afon Lwyd, yn uchel ym mryniau Gwent. Roedd mwyn haearn, glo a chalchfaen ochr yn ochr yn ei bryniau, ac yn 2000 daeth Tirlun Diwydiannol Blaenafon yn Safle Treftadaeth y Byd, yn dyst i’r blynyddoedd pan arweiniai de Cymru’r byd mewn haearn a glo.[[cite:g72-ggat-blaenavon,g76-cadw-blaenavon,unesco-blaenavon]]",
@@ -147,7 +147,7 @@ LONG["blaenavon"] = dict(
         "## Tref y bobl",
         "Cododd y meistri haearn Thomas Hill a Samuel Hopkins Eglwys Sant Pedr yn 1804, â haearn bwrw yn y pileri dan ei horiel ac yn ei bedyddfaen, a dilynodd Ysgol Sant Pedr yn 1816, a godwyd er cof am Hopkins i addysgu ei weithwyr. Codwyd Neuadd a Sefydliad y Gweithwyr yn 1894.[[cite:g09-cadw-stpeter,g72-ggat-blaenavon,g76-ggat-blaenavon]]",
         "## Ymweld",
-        "Mae’r gwaith haearn yn amgueddfa, ac mae’r Pwll Mawr, Amgueddfa Lofaol Cymru, yn yr un tirlun. Mae llwybrau wedi’u harwyddo yn dilyn y rheilffyrdd haearn cynharaf, mae rheilffordd ager Pont-y-pŵl a Blaenafon yn rhedeg eto, ac enillodd Canolfan Treftadaeth y Byd, a agorwyd yn 2008, y Fedal Aur am Bensaernïaeth yn yr Eisteddfod Genedlaethol.[[cite:lp-blaenavon-cy,lp-blaenavon-wiki]]",
+        "Mae’r Pwll Mawr, Amgueddfa Lofaol Cymru, yn yr un tirlun: caeodd yr hen lofa fel pwll gweithio yn 1980, a heddiw mae’n mynd ag ymwelwyr 90 metr o dan y ddaear.[[cite:g76-ggat-blaenavon]]",
     ],
 )
 

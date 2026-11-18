@@ -15,6 +15,7 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 sys.path.insert(0, SRC)
 import data as D  # noqa: E402
+import short_reads as SHORT  # noqa: E402
 import long as L  # noqa: E402
 import towns as TW  # noqa: E402
 import photos as PH  # noqa: E402
@@ -104,6 +105,8 @@ import copperopolis as CPO  # noqa: E402  (Copperopolis: its reading list)
 REF.REFS.update(CPO.REFS)
 import drowned as DRV  # noqa: E402  (Water and the drowned valleys: its reading list)
 REF.REFS.update(DRV.REFS)
+import rebecca as RBC  # noqa: E402  (Rebecca’s Roads: its reading list)
+REF.REFS.update(RBC.REFS)
 import longhouse as LHS  # noqa: E402  (The Welsh longhouse: its reading list)
 REF.REFS.update(LHS.REFS)
 import hallhouse as HHS  # noqa: E402  (The medieval hall-houses: their reading list)
@@ -1889,9 +1892,9 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead"]),
-    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
+    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "drowned-valleys", "epynt", "topic-abroad", "topic-sport"]),
-    ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-not", "welsh-revival", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
+    ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-not", "welsh-revival", "place-names-2026", "welsh-names-return", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),
 ]
 
@@ -4330,7 +4333,8 @@ def welsh_page():
                       "How Welsh sounds", "Sut mae’r Gymraeg yn swnio")
             + section(f'<div class="chips cyw-jump">{jump}</div>{secs}', "Beginner’s phrases", "Ymadroddion i ddechreuwyr")
             + section(note + f'<p class="more-row" style="margin-top:2rem"><a class="btn" href="index.html#language">{bi("Place-name decoder", "Datgodiwr enwau lleoedd")} →</a> '
-                      f'<a class="btn" href="story-language.html">{bi("How the language survived", "Sut y goroesodd yr iaith")} →</a> <a class="btn" href="pairs.html">{bi("Word pairs game", "Gêm parau geiriau")} →</a></p>'))
+                      f'<a class="btn" href="story-language.html">{bi("How the language survived", "Sut y goroesodd yr iaith")} →</a> <a class="btn" href="pairs.html">{bi("Word pairs game", "Gêm parau geiriau")} →</a> '
+                      f'<a class="btn" href="story-welsh-names-return.html">{bi("The Welsh names of the mountains", "Enwau Cymraeg y mynyddoedd")} →</a></p>'))
     return page("welsh.html", "Learn Welsh · History of Wales", "A Welsh word of the day with its history, and the beginner’s phrases every visitor to Wales needs, with sound guides.",
                 main, era="modern", og_type="website", active="welsh.html", extra=WELSH_SCRIPT)
 # ---------- saints of Wales (src/saints.py) ----------
@@ -6135,6 +6139,7 @@ def main():
         print("Pages still waiting for their picture (fetching now): " + ", ".join(sorted(set(PX.MISSING))))
     else:
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
+    SHORT.warn(out)  # every content page at least a three-minute read (src/short_reads.py)
     print(f"Built {len(pages)} pages -> {out}")
 
 

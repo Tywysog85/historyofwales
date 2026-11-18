@@ -184,7 +184,8 @@ function build(K) {
     }
     // the gate: two great posts, a beam, a little roof, and the leaves standing open
     const gz = Z(P[0][1]);
-    [-1, 1].forEach((k) => { block(.42, 4.3, .42, M.oak, GATE.x + k * 1.85, PL + 1.9, gz); const lf = block(1.6, 2.9, .1, M.boards, GATE.x + k * 2.45, PL + 1.45, gz - .85, k * 1.35); lf.castShadow = true; });
+    [-1, 1].forEach((k) => block(.42, 4.3, .42, M.oak, GATE.x + k * 1.85, PL + 1.9, gz));
+    K.doorLeaves(GATE.x, PL, gz - .21, 1, 0, 0, -1, 3.28, 2.9, false, .85, .12);   // the leaves hung on the posts' inner faces (Ifan: they stood apart)
     block(4.4, .38, .45, M.oak, GATE.x, PL + 3.9, gz);
     roof(GATE.x, gz, 4.8, 2.0, PL + 4.1, .9, M.slate, 0, .3, M.oak, .2);
   }
@@ -239,8 +240,8 @@ function build(K) {
     block(2.2, .3, dep - .4, M.boards, X(H.x0 + 1.1), y0 + .15, hz);
     table(X(H.x0 + 1.35), hz, 4.6, .8, Math.PI / 2, y0 + .3);
     block(.9, .5, .7, M.oak, X(H.x0 + .55), y0 + .55, hz); block(.12, 1.6, .8, M.oak, X(H.x0 + .25), y0 + 1.1, hz); block(.4, .5, .7, M.red, X(H.x0 + .6), y0 + .85, hz);
-    const hm = new THREE.MeshStandardMaterial({ map: hanging("#7a1a14", "#c89a2a", "#e8d9a0", "roundel"), roughness: .95, side: THREE.DoubleSide }); hm.map.repeat.set(2, 1.4);
-    const hg = new THREE.Mesh(new THREE.PlaneGeometry(3.6, 2.2), hm); hg.rotation.y = Math.PI / 2; hg.position.set(X(H.x0) + .2, y0 + 2.3, hz); scene.add(hg);
+    // the arms of Powys Fadog, Owain's father's house, lords of Glyndyfrdwy: silver, a black lion rampant
+    K.armsHanging(X(H.x0) + .2, y0 + 2.3, hz, Math.PI / 2, 3.2, 2.2, "powys", "#7a1a14");
     // the hearth in the middle of the floor, a louvre in the ridge
     const fx = X(1.2); block(2.0, .14, 1.6, M.stone, fx, y0 + .07, hz); fire(fx, y0 + .14, hz, .9, 24, 12, true); posts.push([fx, hz, 1.1]);
     block(1.1, .8, 1.1, M.slate, fx, HE + HR + .2, hz); smoke(fx, HE + HR + .6, hz, 6);
@@ -282,8 +283,7 @@ function build(K) {
   shed(KIT, 2.7, [[], [], [[KIT.w / 2, 1.3]], []]);
   { const fx = X(KIT.x + 1.6), fz = Z(KIT.z); fire(fx, y0 + .05, fz, .7, 10, 8); smoke(fx, y0 + 5.4, fz, 5); for (let i = 0; i < 3; i++) cyl(.3, .3, .8, M.wood, X(KIT.x - 4.4 + i * .9), y0 + .4, Z(KIT.z + 1.4), 10); }
   shed(STB, 2.5, [[], [], [[1.6, 1.8], [3.8, 1.8]], []]);
-  { const wx = X(-5), wz = Z(-3.5), g = new THREE.CylinderGeometry(1, 1, 1, 16, 1, true), m = new THREE.Mesh(g, M.stone); m.material = M.stone.clone(); m.material.side = THREE.DoubleSide; m.position.set(wx, y0 + .3, wz); m.castShadow = true; scene.add(m); posts.push([wx, wz, 1.05]);
-    [-1, 1].forEach((k) => bblock(.14, 1.6, .14, M.oak, wx + k * .85, y0 + 1.0, wz, 0)); bblock(1.9, .14, .14, M.oak, wx, y0 + 1.8, wz, 0); }
+  K.well(X(-5), Z(-3.5), (x, z) => Math.max(y0, G(x, z)), 0, 1.0, M.stone);
 
   // ----- the tenants' houses along the road, east and west -----
   const HOUSES = [];
@@ -299,17 +299,15 @@ function build(K) {
 
   // ----- the river Dee -----
   {
-    const Pp = [], I = []; let k = 0;
+    const RS = [];
     for (let i = 0; i < RIVER.length - 1; i++) {
       const [x1, z1] = RIVER[i], [x2, z2] = RIVER[i + 1], L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L, n = Math.ceil(L / 8);
       for (let j = 0; j < n; j++) {
-        const x = x1 + ux * L * j / n, z = z1 + uz * L * j / n, wdt = 11, y = Math.max(G(x, z), G(x - uz * 4, z + ux * 4), G(x + uz * 4, z - ux * 4)) + .7 - .5 * fordK(x, z);
-        Pp.push(x + uz * wdt, y, z - ux * wdt, x - uz * wdt, y, z + ux * wdt);
-        if (k) { const a = (k - 1) * 2; I.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); } k++;
+        const x = x1 + ux * L * j / n, z = z1 + uz * L * j / n, y = Math.max(G(x, z), G(x - uz * 4, z + ux * 4), G(x + uz * 4, z - ux * 4)) + .7 - .5 * fordK(x, z);
+        RS.push([x, z, ux, uz, 11, y]);
       }
     }
-    const rg = new THREE.BufferGeometry(); rg.setAttribute("position", new THREE.Float32BufferAttribute(Pp, 3)); rg.setIndex(I); rg.computeVertexNormals();
-    const wm = new THREE.Mesh(rg, M.water); wm.material.polygonOffset = true; wm.material.polygonOffsetFactor = -2; scene.add(wm);
+    K.river(RS, G, { x: FORD[0], z: FORD[1], near: 500 });
     // stones of the ford
     for (let i = 0; i < 9; i++) { const x = FORD[0] + (R() - .5) * 3, z = FORD[1] - 10 + i * 2.4; const st = cyl(.5, .6, .5, M.stone, x, G(x, z) + .16, z, 7); st.castShadow = true; }
   }

@@ -36,8 +36,6 @@ GROW["sycharth"] = dict(en=[
     "Close to Sycharth stands the church of St Silin at Llansilin. It was a clas church in origin, the head of the deanery of Cynllaith, and parts of its thirteenth-century building survive. It is thought to have been laid waste in Owain’s war, at the same time as Sycharth, and it was rebuilt about 1500 with two naves side by side. Its wooden spire burned down in 1813, and the tower that stands today was built in 1832.[[cite:g72-cadw-llansilin,g72-cpat-llansilin]]",
     "## The Nightingale of Ceiriog",
     "The poet Huw Morys, called the Nightingale of Ceiriog, lived at Pontymeibion in the parish from about 1647 until his death in 1709. He was warden of the church, and he lies on its south side, beneath a window that bears his verses of confession.[[cite:g72-dwb-huwmorys]]",
-    "## On screen",
-    "The village was a main setting for the film The Englishman Who Went Up a Hill But Came Down a Mountain, whose hilltop scenes were filmed on the Gyrn above Llansilin, and it appeared in the Cadfael story ‘Monk’s Hood’.[[cite:pg-llansilin-wiki]]",
 ], cy=[
     "## Yn nyffryn Cynllaith",
     "Mae Sycharth ym mhlwyf Llangedwyn, yng nghornel dawel de-ddwyrain gogledd Cymru, prin gilomedr o’r ffin â Lloegr. Y tu hwnt i’r fferm cyfyd gwrthgloddiau’r mwnt a’r beili lle cadwai Owain ei lys.[[cite:g72-castlewales-sycharth,ct-coflein-sycharth]]",
@@ -47,8 +45,6 @@ GROW["sycharth"] = dict(en=[
     "Yn agos at Sycharth saif eglwys Silin yn Llansilin. Eglwys clas ydoedd yn wreiddiol, pen deoniaeth Cynllaith, ac mae rhannau o’i hadeilad o’r drydedd ganrif ar ddeg wedi goroesi. Credir iddi gael ei difetha yn rhyfel Owain, yr un pryd â Sycharth, ac fe’i hailgodwyd tua 1500 â dau gorff ochr yn ochr. Llosgodd ei meindwr pren yn 1813, a chodwyd y tŵr sy’n sefyll heddiw yn 1832.[[cite:g72-cadw-llansilin,g72-cpat-llansilin]]",
     "## Eos Ceiriog",
     "Bu’r bardd Huw Morys, a elwid yn Eos Ceiriog, yn byw ym Mhontymeibion yn y plwyf o tua 1647 hyd ei farw yn 1709. Bu’n warden yr eglwys, ac mae’n gorwedd ar ei hochr ddeheuol, dan ffenestr sy’n dwyn ei englynion cyffes.[[cite:g72-dwb-huwmorys]]",
-    "## Ar y sgrin",
-    "Roedd y pentref yn brif leoliad i’r ffilm The Englishman Who Went Up a Hill But Came Down a Mountain, a ffilmiwyd ei golygfeydd ar y copa ar y Gyrn uwchben Llansilin, ac ymddangosodd yn stori Cadfael ‘Monk’s Hood’.[[cite:pg-llansilin-wiki]]",
 ])
 
 GROW["llanymddyfri"] = dict(en=[
@@ -104,8 +100,6 @@ GROW["pennal"] = dict(en=[
     "The Roman fort at Cefn Caer, a little south-east of the village, was built of stone brought from a distance, plainly to guard the crossing of the Dyfi, and a paved way leads down to the river bank. It has yielded coins and, in 1866, the remains of a hypocaust, and a road ran south from it into Ceredigion.[[cite:g25-lloyd1-cefncaer]]",
     "## The poet of Lleucu Llwyd",
     "Llywelyn Goch ap Meurig Hen, who sang Lleucu’s elegy, came of the gentry family linked with Nannau in Meirionnydd, and his poems run from about 1350 into the 1380s. He was a close friend of Iolo Goch, who sang his elegy, and it seems the two of them led the way with the new cywydd in north Wales. His work was edited by Dafydd Johnston in 1998.[[cite:g72-gllg,g46-dwb-iolo]]",
-    "## The Anwyls of Llugwy",
-    "At Llugwy, on the Dyfi close to the village, the Anwyl family have lived since 1682, and they trace their line from Rhodri Mawr through Owain Gwynedd.[[cite:lp-pennal-wiki]]",
 ], cy=[
     "## Yr hyn a ofynnodd Owain",
     "Yn y llythyr cynigiodd Owain gydnabod Benedict XIII, y pab yn Avignon, yn gyfnewid am gymorth Brenin Ffrainc. Gofynnodd am eglwys Gymreig yn rhydd o Gaergaint, gyda’i harchesgob yn Nhyddewi a chlerigwyr a fedrai siarad Cymraeg, ac am ddwy brifysgol, un yn y gogledd ac un yn y de. Am y Saeson ysgrifennodd fod ei genedl ers tro wedi’i ‘gorthrymu gan gynddaredd y Sacsoniaid barbaraidd’.[[cite:k5-ogs-pennal,g25-guardian-pennal,g25-canolfan-pennal]]",
@@ -115,8 +109,6 @@ GROW["pennal"] = dict(en=[
     "Codwyd y gaer Rufeinig yng Nghefn Caer, ychydig i’r de-ddwyrain o’r pentref, o gerrig a ddygwyd o bell, yn amlwg i warchod croesfan y Ddyfi, ac mae sarn yn arwain i lan yr afon. Cafwyd ynddi ddarnau arian ac, yn 1866, olion hypocost, a rhedai ffordd tua’r de ohoni i Geredigion.[[cite:g25-lloyd1-cefncaer]]",
     "## Bardd Lleucu Llwyd",
     "Hanai Llywelyn Goch ap Meurig Hen, a ganodd farwnad Lleucu, o’r teulu uchelwrol a gysylltir â Nannau ym Meirionnydd, ac mae ei gerddi’n rhedeg o tua 1350 i’r wythdegau. Roedd yn gyfaill agos i Iolo Goch, a ganodd ei farwnad, ac ymddengys mai’r ddau ohonynt a arloesodd y cywydd newydd yng ngogledd Cymru. Golygwyd ei waith gan Dafydd Johnston yn 1998.[[cite:g72-gllg,g46-dwb-iolo]]",
-    "## Teulu Anwyl Llugwy",
-    "Yn Llugwy, ar y Ddyfi yn agos at y pentref, mae teulu Anwyl wedi byw ers 1682, ac maent yn olrhain eu llinach o Rodri Mawr drwy Owain Gwynedd.[[cite:lp-pennal-wiki]]",
 ])
 
 GROW["chirk"] = dict(en=[

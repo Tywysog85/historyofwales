@@ -153,13 +153,13 @@ CITES["pxs-tdw-cath"] = wp("Tréguier Cathedral", "Tr%C3%A9guier_Cathedral",
 ADD["tudwal"] = dict(en=[
     "## Ynys Tudwal Fach and Ynys Tudwal Fawr",
     "His islands lie about a kilometre off the southern tip of Llŷn, near Abersoch, in an area of outstanding natural beauty, and they are believed to take their name from the eastern island, which gave Tudwal a hermitage in the sixth century. On that island an Augustinian priory is recorded from 1291 to 1509–11, and excavations from 1959 to 1963 found an early thirteenth-century church beneath the later buildings. The western island, 650 metres long, carries St Tudwal’s Lighthouse, first lit in 1877. Grey seals breed there, and razorbills, guillemots and the rare chough make their home on the islands.[[cite:g70-trinityhouse-tudwal,g70-coflein-tudwaleast]]",
-    "## The cathedral of Tréguier",
-    "The cathedral of Tréguier is dedicated to Saint Tugdual, the Welshman, as the Bretons call him. The Gothic church was begun in 1339, but its Tour Hastings, a Romanesque tower of the twelfth century, survives from the church before it. It is seventy-five metres long, with a cloister of forty-six bays and forty-six carved stalls of about 1508, and in 1946 it was made a basilica. Here too lies Saint Yves, whose Pardon is held every year on 19 May.[[cite:pxs-tdw-cath]]",
+    "## Tréguier",
+    "Tugdual is one of the seven founding saints of Brittany, said to have come from Wales or Ireland, each tied to a city of his own: Pol Aurélien to Saint-Pol-de-Léon, Malo to Saint-Malo, Brieuc to Saint-Brieuc, Samson to Dol, Corentin to Quimper, Patern to Vannes, and Tugdual to Tréguier. The pilgrimage of the Tro Breiz goes round all seven cities.[[cite:g62-pilgrimaps-seven]]",
 ], cy=[
     "## Ynys Tudwal Fach ac Ynys Tudwal Fawr",
     "Mae ei ynysoedd tua chilomedr oddi ar ben deheuol Llŷn, ger Abersoch, mewn ardal o harddwch naturiol eithriadol, a chredir eu bod yn cymryd eu henw oddi wrth yr ynys ddwyreiniol, a roddodd feudwyfa i Dudwal yn y chweched ganrif. Ar yr ynys honno cofnodir priordy Awstinaidd o 1291 hyd 1509–11, a chafodd cloddiadau o 1959 hyd 1963 eglwys o ddechrau’r drydedd ganrif ar ddeg dan yr adeiladau diweddarach. Ar yr ynys orllewinol, 650 metr o hyd, saif Goleudy Tudwal, a oleuwyd gyntaf yn 1877. Mae morloi llwyd yn bridio yno, ac mae llursod, gwylogod a’r frân goesgoch brin yn gwneud eu cartref ar yr ynysoedd.[[cite:g70-trinityhouse-tudwal,g70-coflein-tudwaleast]]",
-    "## Cadeirlan Tréguier",
-    "Mae cadeirlan Tréguier wedi’i chysegru i Sant Tugdual, y Cymro, fel y geilw’r Llydawyr ef. Dechreuwyd yr eglwys Gothig yn 1339, ond mae ei Tour Hastings, tŵr Romanésg o’r ddeuddegfed ganrif, wedi goroesi o’r eglwys o’i blaen. Mae’n saith deg pump metr o hyd, gyda chlwystr o chwe bae a deugain a chwe sedd gerfiedig a deugain o tua 1508, ac yn 1946 fe’i gwnaed yn fasilica. Yma hefyd y gorwedd Sant Erwan, y cynhelir ei Bardwn bob blwyddyn ar 19 Mai.[[cite:pxs-tdw-cath]]",
+    "## Tréguier",
+    "Mae Tugdual yn un o saith sant sylfaenol Llydaw, y dywedir iddynt ddod o Gymru neu Iwerddon, pob un yn perthyn i’w ddinas ei hun: Pol Aurélien i Saint-Pol-de-Léon, Malo i Saint-Malo, Brieuc i Saint-Brieuc, Samson i Dol, Corentin i Quimper, Patern i Vannes, a Tugdual i Tréguier. Mae pererindod y Tro Breiz yn mynd o amgylch y saith dinas.[[cite:g62-pilgrimaps-seven]]",
 ])
 
 # ---------------------------------------------------------------- Gwenole
@@ -173,12 +173,12 @@ ADD["gwenole"] = dict(en=[
     "## Landévennec today",
     "Landévennec was Gwenole’s abbey, and the abbey of Saint-Guénolé there is a living house still: a community of Benedictine monks keeps the daily round of Lauds, Mass and Vespers, so that monks pray again where Gwenole prayed.[[cite:g28-bg-fracan,g70-abbaye-landevennec]]",
     "## Gunwalloe",
-    "In Cornwall his church at Gunwalloe, Pluw Wynnwalow in Cornish, began as the church of the king’s manor of Winnianton, the first Cornish place named in the Domesday Book. It was rebuilt in the fourteenth and fifteenth centuries, but its tower stands apart from it, an older building of perhaps the thirteenth century that belonged to the church before.[[cite:pxs-gwe-gun]]",
+    "In Cornwall he is patron of Gunwalloe, with its holy well on the beach, and of Landewednack, Tremaine, Towednack and Tresmere, and in Devon of Portlemouth. His day is 3 March, but at Gunwalloe and Towednack they keep 28 April, the day his relics were moved.[[cite:g63-lbs-winwaloe]]",
 ], cy=[
     "## Landévennec heddiw",
     "Landévennec oedd abaty Gwenole, ac mae abaty Saint-Guénolé yno yn dŷ byw o hyd: mae cymuned o fynaich Benedictaidd yn cadw cylch beunyddiol y Foliant, yr Offeren a’r Gosber, fel bod mynaich yn gweddïo eto lle gweddïodd Gwenole.[[cite:g28-bg-fracan,g70-abbaye-landevennec]]",
     "## Gunwalloe",
-    "Yng Nghernyw, dechreuodd ei eglwys yn Gunwalloe, Pluw Wynnwalow yn Gernyweg, fel eglwys maenor y brenin yn Winnianton, y lle Cernywaidd cyntaf a enwir yn Llyfr Domesday. Fe’i hailgodwyd yn y bedwaredd a’r bymthegfed ganrif, ond saif ei thŵr ar wahân iddi, adeilad hŷn o’r drydedd ganrif ar ddeg efallai a berthynai i’r eglwys o’i blaen.[[cite:pxs-gwe-gun]]",
+    "Yng Nghernyw ef yw nawddsant Gunwalloe, gyda’i ffynnon sanctaidd ar y traeth, a Landewednack, Tremaine, Towednack a Tresmere, ac yn Nyfnaint Portlemouth. Ei ddydd yw 3 Mawrth, ond yn Gunwalloe a Towednack cedwir 28 Ebrill, y dydd y symudwyd ei greiriau.[[cite:g63-lbs-winwaloe]]",
 ])
 
 # ---------------------------------------------------------------- Meurig ap Tewdrig

@@ -204,8 +204,8 @@ function build(K) {
   block(2, .3, HALL.z1 - HALL.z0 - .4, M.boards, HALL.x0 + 1, MT + .15, hz);
   table(HALL.x0 + 1.25, hz, 4.2, .8, Math.PI / 2, MT + .3);   // the high table on the dais
   block(.9, .5, .7, M.oak, HALL.x0 + .5, MT + .55, hz); block(.12, 1.6, .8, M.oak, HALL.x0 + .2, MT + 1.1, hz); block(.4, .5, .7, M.red, HALL.x0 + .55, MT + .85, hz);
-  const hangM = new THREE.MeshStandardMaterial({ map: hanging("#7a1a14", "#c89a2a", "#e8d9a0", "roundel"), roughness: .95, side: THREE.DoubleSide }); hangM.map.repeat.set(2, 1.4);
-  const hang = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 2.2), hangM); hang.rotation.y = Math.PI / 2; hang.position.set(HALL.x0 + .2, MT + 2.2, hz); scene.add(hang);
+  // the arms of Powys Fadog, Owain's father's house: silver, a black lion rampant, on a red cloth
+  K.armsHanging(HALL.x0 + .2, MT + 2.2, hz, Math.PI / 2, 3.0, 2.2, "powys", "#7a1a14");
   // the household's tables down the long walls, with benches against the walls: kept clear of the fire and the door
   table(.1, HALL.z1 - 1.2, 3.6, .75, 0, MT); bench(.1, HALL.z1 - .52, 3.4, 0, MT);
   table(2.85, HALL.z0 + 1.2, 2.0, .75, 0, MT); bench(2.85, HALL.z0 + .52, 1.9, 0, MT);
@@ -273,7 +273,7 @@ function build(K) {
     // and the two leaves of the gate standing open against the inside of the palisade
     const gxo = Math.cos(SW) * Ro, gzo = Math.sin(SW) * Ro, ry = -SW - Math.PI / 2;
     const px = Math.cos(SW + Math.PI / 2), pz = Math.sin(SW + Math.PI / 2), qx = Math.cos(SW), qz = Math.sin(SW);
-    [[-1, -1], [-1, 1], [1, -1], [1, 1]].forEach(([a, b]) => { const x = gxo + px * a * 2 + qx * b * 1.3, z = gzo + pz * a * 2 + qz * b * 1.3; block(.36, 6.1, .36, M.oak, x, B_Y + 3.05, z); posts.push([x, z, .3]); });
+    [[-1, -1], [-1, 1], [1, -1], [1, 1]].forEach(([a, b]) => { const x = gxo + px * a * 2 + qx * b * 1.3, z = gzo + pz * a * 2 + qz * b * 1.3; const fy = Math.min(B_Y, K.ground(x, z)) - .3; block(.36, B_Y + 6.1 - fy, .36, M.oak, x, (B_Y + 6.1 + fy) / 2, z); posts.push([x, z, .3]); });   // down into the ground (Ifan: the posts stood clear of it)
     [-1, 1].forEach((b) => bblock(4.4, .3, .3, M.oak, gxo + qx * b * 1.3, B_Y + 3.75, gzo + qz * b * 1.3, ry));   // the beams the floor rests on
     for (let k = -3; k <= 3; k++) bblock(.18, .2, 3.0, M.oak, gxo + px * k * .62, B_Y + 4.0, gzo + pz * k * .62, ry);   // the joists
     bblock(4.6, .08, 3.2, M.boards, gxo, B_Y + 4.14, gzo, ry);                                                           // the floor
@@ -282,10 +282,11 @@ function build(K) {
     [-1, 1].forEach((s2) => {   // the gate leaves: boards on ledges and a brace, hung on the jambs, opened inward
       const hx = gxo + px * s2 * 1.8, hz2 = gzo + pz * s2 * 1.8, th = 1.32, dx = -s2 * px * Math.cos(th) - qx * Math.sin(th), dz = -s2 * pz * Math.cos(th) - qz * Math.sin(th);
       const cx = hx + dx * .9, cz = hz2 + dz * .9, lry = -Math.atan2(dz, dx);
-      bblock(1.75, 3.0, .09, M.boards, cx, B_Y + 1.55, cz, lry);
-      [.6, 2.5].forEach((yy) => bblock(1.6, .16, .07, M.oak, cx - dz * .08, B_Y + yy, cz + dx * .08, lry));
-      bblock(1.95, .14, .07, M.oak, cx - dz * .08, B_Y + 1.55, cz + dx * .08, lry, 0, -s2 * .95);
-      block(.26, 3.6, .26, M.oak, hx, B_Y + 1.8, hz2); posts.push([hx, hz2, .2]);   // the jamb
+      const ly = Math.min(B_Y, K.ground(cx, cz), K.ground(hx, hz2)) + .03, lh = B_Y + 3.05 - ly;   // the leaf reaches down to the ground under it
+      bblock(1.75, lh, .09, M.boards, cx, ly + lh / 2, cz, lry);
+      [.25, .85].forEach((f) => bblock(1.6, .16, .07, M.oak, cx - dz * .08, ly + lh * f, cz + dx * .08, lry));
+      bblock(1.95, .14, .07, M.oak, cx - dz * .08, ly + lh / 2, cz + dx * .08, lry, 0, -s2 * .95);
+      const jy = Math.min(B_Y, K.ground(hx, hz2)) - .3; block(.26, B_Y + 3.6 - jy, .26, M.oak, hx, (B_Y + 3.6 + jy) / 2, hz2); posts.push([hx, hz2, .2]);   // the jamb
     });
   }
   // the ranges round the bailey: lodgings, kitchen and bakehouse, stables, each framed and roofed in slate
@@ -317,8 +318,7 @@ function build(K) {
   const oven = new THREE.Mesh(new THREE.SphereGeometry(1.3, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2), M.stone); oven.position.set(bx, B_Y, bz); oven.castShadow = true; scene.add(oven); posts.push([bx, bz, 1.4]);
   smoke(bx, B_Y + 1.4, bz, 4);
   const wx = Math.cos(SW - .1) * 41, wz = Math.sin(SW - .1) * 41;
-  cyl(.8, .85, .8, M.stone, wx, B_Y + .4, wz, 14); posts.push([wx, wz, .9]);
-  [-1, 1].forEach((s) => block(.12, 1.6, .12, M.oak, wx + s * .75, B_Y + 1.2, wz)); block(1.7, .12, .12, M.oak, wx, B_Y + 2, wz);
+  K.well(wx, wz, () => B_Y, -(SW - .1), .95, M.stone);
   const dx = Math.cos(SW - .3) * 42, dz = Math.sin(SW - .3) * 42;   // clear of the building at the end of the crescent
   // the dovecot, hollow, with its door towards the hall: inside, rows of nesting holes in the wall and the potence, the
   // post in the middle that turns with its ladder so that every nest can be reached
@@ -415,14 +415,12 @@ function build(K) {
     const [dlx, dlz] = [POND.x + Math.sin(POND.a) * (POND.d / 2 + 2.5), POND.z + Math.cos(POND.a) * (POND.d / 2 + 2.5)];
     const dam = block(POND.w + 6, 1.6, 3, new THREE.MeshStandardMaterial({ color: 0x6a8040, roughness: 1 }), dlx, valley(dlx, dlz) + .2, dlz, -POND.a); dam.castShadow = false;
     // the river as a ribbon of water down its channel
-    const P = [], I = [];
-    for (let z = -560, k = 0; z <= 560; z += 8, k++) {
-      const x = riverAt(z), y = shape(x, z) + .9;
-      P.push(x - 4.2, y, z, x + 4.2, y, z);
-      if (z > -560) { const a = (k - 1) * 2; I.push(a, a + 2, a + 1, a + 1, a + 2, a + 3); }
+    const RS = [];
+    for (let z = -560; z <= 560; z += 8) {
+      const x = riverAt(z), y = shape(x, z) + .9, dx = riverAt(z + 1) - riverAt(z - 1), L = Math.hypot(2, dx);
+      RS.push([x, z, dx / L, 2 / L, 4.2, y]);
     }
-    const rg = new THREE.BufferGeometry(); rg.setAttribute("position", new THREE.Float32BufferAttribute(P, 3)); rg.setIndex(I); rg.computeVertexNormals();
-    scene.add(new THREE.Mesh(rg, M.water));
+    K.river(RS, shape, { near: 500 });
   }
 
   // ----- the mill on the Cynllaith, where Pont Sycharth mill later stood -----

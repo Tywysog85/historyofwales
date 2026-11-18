@@ -374,7 +374,7 @@ TOWNS = {
   T("Pontypridd", "Pontypridd", "the bridge of the earthen house (pont + tŷ + pridd)", "pont y tŷ pridd",
     "William Edwards’s bridge of 1756 was the longest single-arch bridge in the world. The anthem was written here in 1856.",
     "Pont William Edwards o 1756 oedd y bont un bwa hiraf yn y byd. Ysgrifennwyd yr anthem yma yn 1856.", ["person-william-edwards.html", "person-evan-james.html"]),
-  T("Aberdare", "Aberdâr", "mouth of the river Dâr", "aber afon Dâr",
+  T("Aberdare", "Aberdâr", "where the river Dâr meets the Cynon", "lle mae afon Dâr yn cwrdd â’r Cynon",
     "A coal town that became the Athens of Wales for its chapels, choirs and Welsh press. In 1900 it helped elect Keir Hardie, one of the first two Labour MPs.",
     "Tref lo a ddaeth yn Athen Cymru am ei chapeli, ei chorau a’i gwasg Gymraeg. Yn 1900 helpodd i ethol Keir Hardie, un o’r ddau AS Llafur cyntaf.", []),
   T("Tonypandy", "Tonypandy", "the lea of the fulling mill (ton + pandy)", "ton y pandy",

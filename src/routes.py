@@ -50,6 +50,7 @@ CY_NAMES = {
     "story-copper-kingdom": "teyrnas-y-copr",
     "story-copperopolis": "copperopolis",
     "story-drowned-valleys": "y-cymoedd-boddedig",
+    "story-rebecca-riots": "helyntion-beca",
     "story-welsh-longhouse": "y-ty-hir",
     "story-hall-houses": "neuaddau-r-uchelwyr",
     "story-cottages": "bythynnod",
@@ -57,6 +58,8 @@ CY_NAMES = {
     "story-terraces": "tai-teras",
     "story-gentry-houses": "plastai",
     "story-old-churches": "hen-eglwysi",
+    "story-place-names-2026": "enwau-lleoedd-2026",
+    "story-welsh-names-return": "yr-enwau-cymraeg-adref",
 }
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top

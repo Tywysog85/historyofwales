@@ -29,7 +29,7 @@ CITES["pg-pembroketown-wiki"] = wp("Pembroke, Pembrokeshire", "Pembroke,_Pembrok
 
 GROW["caernarfon"] = dict(en=[
     "## The town of the Cofis",
-    "Today about 9,850 people live in Caernarfon, the community with the highest share of Welsh speakers anywhere in Wales. Its people are called Cofis, and their own dialect, Cofi, has words heard nowhere else.[[cite:pg-caernarfontown-wiki]]",
+    "In the census of 2021 the Caernarfon area had the highest share of Welsh speakers in Gwynedd, 81.5 per cent. Its people are called Cofis, and the speech of the town, known as Cofi Welsh, is a rare example of a Welsh-language town dialect.[[cite:g23-gwynedd-census2021,g19-mw-cofi]]",
     "## The walls and the Maes",
     "The town walls, begun in 1283 and finished in their first form by 1285, still run in a circuit of about 800 yards, with eight round towers and two gatehouses. On Castle Square, Y Maes, opposite the castle, David Lloyd George, the town’s MP from 1890 to 1945, stands in bronze by W. Goscombe John, put up in 1921.[[cite:g72-cadw-caernarfonwall,g72-cadw-lgstatue]]",
     "## Slate and steam",
@@ -38,7 +38,7 @@ GROW["caernarfon"] = dict(en=[
     "The National Eisteddfod has come to Caernarfon eight times since 1880, in 1880, 1886, 1894, 1906, 1921, 1935, 1959 and 1979. Galeri, on Victoria Dock, brings a cinema, theatre, music and exhibitions to the waterside, and among the town’s own people was Lewis Jones, born here, one of the leaders of the Welsh settlement in Patagonia.[[cite:g24-eisteddfod-places,g23-galeri,pi-ljp-dwb]]",
 ], cy=[
     "## Tref y Cofis",
-    "Heddiw mae tua 9,850 o bobl yn byw yng Nghaernarfon, y gymuned â’r gyfran uchaf o siaradwyr Cymraeg yn unman yng Nghymru. Gelwir ei phobl yn Gofis, ac mae gan eu tafodiaith eu hunain, y Gofi, eiriau na chlywir yn unman arall.[[cite:pg-caernarfontown-wiki]]",
+    "Yng nghyfrifiad 2021 ardal Caernarfon oedd â’r gyfran uchaf o siaradwyr Cymraeg yng Ngwynedd, 81.5 y cant. Gelwir ei phobl yn Gofis, ac mae iaith y dref, a elwir yn Gymraeg y Cofi, yn enghraifft brin o dafodiaith Gymraeg drefol.[[cite:g23-gwynedd-census2021,g19-mw-cofi]]",
     "## Y muriau a’r Maes",
     "Mae muriau’r dref, a ddechreuwyd yn 1283 ac a orffennwyd yn eu ffurf gyntaf erbyn 1285, yn dal i redeg yn gylch o tua 800 llath, ag wyth tŵr crwn a dau borthdy. Ar y Maes, gyferbyn â’r castell, saif David Lloyd George, AS y dref o 1890 hyd 1945, mewn efydd gan W. Goscombe John, a godwyd yn 1921.[[cite:g72-cadw-caernarfonwall,g72-cadw-lgstatue]]",
     "## Llechi a stêm",
@@ -48,8 +48,6 @@ GROW["caernarfon"] = dict(en=[
 ])
 
 GROW["harlech"] = dict(en=[
-    "## The Two Kings",
-    "Near the castle stands The Two Kings, made by the sculptor Ivor Robert-Jones in 1984. It shows Bendigeidfran carrying the body of his young nephew Gwern, from the Second Branch of the Mabinogi.[[cite:pg-harlechtown-wiki]]",
     "## The college of second chance",
     "From 1927 to 2017 the town was home to Coleg Harlech, founded by Thomas Jones, a residential college for adults known as the college of the second chance, free to the men and women who came to study here later in life.[[cite:g72-planet-colegharlech]]",
     "## The steepest street",
@@ -57,10 +55,8 @@ GROW["harlech"] = dict(en=[
     "## Between the dunes and the hills",
     "Below the castle crag the dunes stretch far out to the distant sea. In the sands lies a piece of the Second World War: a Lockheed P-38 Lightning fighter, flying from Llanbedr, crash-landed here in September 1942, and its pilot walked away unhurt. Buried about two metres down, it has come to light three times, and in 2019 Cadw made it the first military aircraft crash site in the United Kingdom to be protected by law for its history.[[cite:g72-cadw-p38]]",
     "## People of Harlech",
-    "The composer Margaret More was born here in 1903, the novelist Philip Pullman went to school here, and the poet Alfred Perceval Graves brought his large family to spend their summers at Erinfa, just outside the town.[[cite:pg-harlechtown-wiki]]",
+    "Just outside the town stands Erinfa, the holiday home of the poet Alfred Perceval Graves, who retired there in 1919 and died there in 1931; his son, the poet and novelist Robert Graves, spent time there, above all as a child.[[cite:g72-coflein-erinfa]]",
 ], cy=[
-    "## Y Ddau Frenin",
-    "Ger y castell saif Y Ddau Frenin, a wnaed gan y cerflunydd Ivor Robert-Jones yn 1984. Mae’n dangos Bendigeidfran yn cario corff ei nai ifanc Gwern, o Ail Gainc y Mabinogi.[[cite:pg-harlechtown-wiki]]",
     "## Coleg yr ail gyfle",
     "O 1927 hyd 2017 roedd Coleg Harlech yn y dref, a sefydlwyd gan Thomas Jones, coleg preswyl i oedolion a adwaenid fel coleg yr ail gyfle, am ddim i’r dynion a’r merched a ddeuai yma i astudio’n hwyrach yn eu bywydau.[[cite:g72-planet-colegharlech]]",
     "## Y stryd serthaf",
@@ -68,7 +64,7 @@ GROW["harlech"] = dict(en=[
     "## Rhwng y twyni a’r bryniau",
     "Islaw craig y castell mae’r twyni’n ymestyn ymhell at y môr pell. Yn y tywod gorwedd darn o’r Ail Ryfel Byd: glaniodd awyren ymladd Lockheed P-38 Lightning, a oedd yn hedfan o Lanbedr, yn ddamweiniol yma ym Medi 1942, a cherddodd ei pheilot i ffwrdd yn ddianaf. Wedi’i chladdu tua dau fetr i lawr, mae wedi dod i’r golwg deirgwaith, ac yn 2019 gwnaeth Cadw hi’r safle cyntaf yn y Deyrnas Unedig i awyren filwrol a gwympodd gael ei warchod gan y gyfraith am ei hanes.[[cite:g72-cadw-p38]]",
     "## Pobl Harlech",
-    "Ganed y gyfansoddwraig Margaret More yma yn 1903, aeth y nofelydd Philip Pullman i’r ysgol yma, a deuai’r bardd Alfred Perceval Graves â’i deulu mawr i dreulio’u hafau yn Erinfa, ychydig y tu allan i’r dref.[[cite:pg-harlechtown-wiki]]",
+    "Ychydig y tu allan i’r dref saif Erinfa, cartref gwyliau’r bardd Alfred Perceval Graves, a ymddeolodd yno yn 1919 ac a fu farw yno yn 1931; treuliodd ei fab, y bardd a’r nofelydd Robert Graves, amser yno, yn enwedig yn blentyn.[[cite:g72-coflein-erinfa]]",
 ])
 
 GROW["machynlleth"] = dict(en=[
@@ -78,8 +74,6 @@ GROW["machynlleth"] = dict(en=[
     "Local tradition places the parley before the fighting by the Hyddgen river, at two blocks of white quartz called Glyndŵr’s Covenant Stones, though the boggy ground there makes it unlikely that they mark the battle itself. The only account of the battle is the chronicle known as the Annals of Owain Glyndŵr, and a monument to it now stands at the east end of the Nant-y-moch dam.[[cite:g31-coflein-covenant,g19-bbc-hyddgen,g31-coflein-hyddgen]]",
     "## Bridge, clock and market",
     "The bridge that carries the main road over the Dyfi was built in the nineteenth century, and a new bridge beside it was approved in 2019. The town clock tower, 23.7 metres tall and finished in 1874, paid for by the townspeople, dominates the skyline and is the symbol of Machynlleth, and Laura Ashley opened her very first shop at 35 Maengwyn Street in 1961.[[cite:g72-golwg-dyfibridge,g02-bbc-machclock,g02-bbc-lauraashley]]",
-    "## Three medieval houses",
-    "The Senedd-dy is one of three medieval houses in the town, and the Centre for Alternative Technology lies close by in the hills.[[cite:lp-machynlleth-wiki]]",
 ], cy=[
     "## Buddugoliaeth Hyddgen",
     "Dair blynedd cyn y senedd, yn haf 1401, enillodd Owain ei fuddugoliaeth fawr gyntaf ar lethrau Pumlumon, yn y bryniau uwchben y dref. Roedd wedi codi gyda dim ond chwe ugain o wŷr yn ucheldir Ceredigion, a daeth mil a hanner o wŷr Ceredigion, Rhos a Phenfro, llawer ohonynt o’r Fflemiaid a ymsefydlodd yn sir Benfro, i’w ddal. Yn erbyn yr hyn a ymddangosai’n ods llethol, gyrrodd hwy ar ffo ar fynydd Hyddgen, a lladdwyd dau gant ohonynt wrth iddynt ffoi. Gwnaeth y fuddugoliaeth Owain yn ŵr o bwys drwy Gymru gyfan, a denodd fwy o wŷr ato.[[cite:g31-coflein-hyddgen,g19-bbc-hyddgen,g31-ogs-hyddgen,gl-ogs-1401]]",
@@ -87,8 +81,6 @@ GROW["machynlleth"] = dict(en=[
     "Yn ôl traddodiad lleol bu’r trafod cyn yr ymladd wrth afon Hyddgen, ger dau faen o gwarts gwyn a elwir yn Gerrig Cyfamod Glyndŵr, er bod y tir corsiog yno’n ei gwneud yn annhebygol eu bod yn nodi’r frwydr ei hun. Yr unig hanes o’r frwydr yw’r cronicl a elwir yn Annales Oweni Glyndwr, ac mae cofeb iddi bellach ym mhen dwyreiniol argae Nant-y-moch.[[cite:g31-coflein-covenant,g19-bbc-hyddgen,g31-coflein-hyddgen]]",
     "## Pont, cloc a marchnad",
     "Codwyd y bont sy’n cario’r brif ffordd dros y Ddyfi yn y bedwaredd ganrif ar bymtheg, a chymeradwywyd pont newydd wrth ei hochr yn 2019. Mae tŵr cloc y dref, 23.7 metr o uchder ac wedi’i orffen yn 1874 ar draul pobl y dref, yn tra-arglwyddiaethu ar y nenlinell ac yn arwydd Machynlleth, ac agorodd Laura Ashley ei siop gyntaf un yn 35 Heol Maengwyn yn 1961.[[cite:g72-golwg-dyfibridge,g02-bbc-machclock,g02-bbc-lauraashley]]",
-    "## Tri thŷ canoloesol",
-    "Mae’r Senedd-dy yn un o dri thŷ canoloesol yn y dref, ac mae Canolfan y Dechnoleg Amgen gerllaw yn y bryniau.[[cite:lp-machynlleth-wiki]]",
 ])
 
 GROW["conwy"] = dict(en=[
@@ -134,8 +126,6 @@ GROW["rhuddlan"] = dict(en=[
     "Rhuddlan was the stronghold of Gruffudd ap Llywelyn, king of all Wales, and in 1073, at King William’s command, a Norman castle was built on its site and given to Robert of Rhuddlan, a cousin of Earl Hugh of Chester. Its motte still stands at Twthill, the site of the town’s first castle.[[cite:g11-lloyd-north,g72-bbc-rhuddlan-tools]]",
     "## The coins of the princes",
     "By the time of Domesday Book in 1086, the little Norman borough at Rhuddlan had eighteen burgesses, brought in to serve the garrison, and they had their own church, their own mint, and their mills and fisheries on the Clwyd.[[cite:g11-lloyd-north]]",
-    "## Chapel and hymn",
-    "The first Welsh chapel in the town was built in 1771, and still stands as 17 Cross Street. A hymn tune bears the town’s name, and Ralph Vaughan Williams brought Rhuddlan to a wider public in the English Hymnal of 1906.[[cite:pg-rhuddlantown-wiki]]",
     "## People of Rhuddlan",
     "Among the people of Rhuddlan is the photographer Philip Jones Griffiths, born here on 18 February 1936, a Welsh speaker who took up the camera at fourteen and whose pictures of the Vietnam War changed photojournalism.[[cite:pm-pjg-dwb,g72-indy-pjg]]",
 ], cy=[
@@ -145,32 +135,22 @@ GROW["rhuddlan"] = dict(en=[
     "Rhuddlan oedd cadarnle Gruffudd ap Llywelyn, brenin Cymru gyfan, ac yn 1073, ar orchymyn y Brenin Wiliam, codwyd castell Normanaidd ar ei safle a’i roi i Robert o Ruddlan, cefnder i’r Iarll Hugh o Gaer. Saif ei fwnt o hyd yn Twthill, safle castell cyntaf y dref.[[cite:g11-lloyd-north,g72-bbc-rhuddlan-tools]]",
     "## Arian y tywysogion",
     "Erbyn Llyfr Domesday yn 1086, roedd gan fwrdeistref fechan y Normaniaid yn Rhuddlan ddeunaw o fwrdeisiaid, a ddygwyd yno i wasanaethu’r garsiwn, ac roedd ganddynt eu heglwys eu hunain, eu bathdy eu hunain, a’u melinau a’u pysgodfeydd ar afon Clwyd.[[cite:g11-lloyd-north]]",
-    "## Capel ac emyn",
-    "Codwyd y capel Cymraeg cyntaf yn y dref yn 1771, ac mae’n sefyll o hyd fel 17 Stryd y Groes. Mae emyn-dôn yn dwyn enw’r dref, a daeth Ralph Vaughan Williams â Rhuddlan i gynulleidfa ehangach yn yr English Hymnal yn 1906.[[cite:pg-rhuddlantown-wiki]]",
     "## Pobl Rhuddlan",
     "Ymhlith pobl Rhuddlan mae’r ffotograffydd Philip Jones Griffiths, a aned yma ar 18 Chwefror 1936, siaradwr Cymraeg a gydiodd yn y camera yn bedair ar ddeg oed ac y newidiodd ei luniau o Ryfel Fietnam ffotonewyddiaduraeth.[[cite:pm-pjg-dwb,g72-indy-pjg]]",
 ])
 
 GROW["penfro"] = dict(en=[
-    "## Land’s end",
-    "Penfro takes its name from the old cantref of Penfro, from pen, head or end, and bro, land, so that it has been read as land’s end or headland. The town stands on a limestone ridge by the Cleddau, eight miles south of Hwlffordd, and 7,552 people lived here in 2011.[[cite:pg-pembroketown-wiki]]",
     "## One street",
     "The old town runs along its ridge east from the castle. Behind Main Street, at 69a, stands the Old Chapel, a tall stone building over a vaulted basement that is probably late medieval. John Wesley, who came to preach in Pembroke every year from 1763 to 1789, is said to have preached here in 1767.[[cite:g03-cadw-pembroke-castle,g72-cadw-pembrokeoldchapel]]",
     "## Monkton",
     "On the hill across the river, Arnulf de Montgomery founded Monkton Priory for the Benedictines in 1098, and the parish church of St Nicholas still keeps much of the priory church. Nearby Monkton Old Hall, perhaps of the thirteenth or fourteenth century, with one hall above another and the lower one partly cut into the rock, may have been the priory’s guesthouse.[[cite:g72-monastic-pembroke,g72-coflein-monktonhall]]",
     "## The mill pond",
     "King John, who gave Pembroke a charter, granted Pembroke Mill to the Knights Templar; he came to Pembroke himself in 1210.[[cite:g03-laws-1888]]",
-    "## People of Penfro",
-    "Among the town’s notable people are the archaeologist W. F. Grimes, who studied the prehistory of Wales, the composer Daniel Jones and the actor Mervyn Johns.[[cite:pg-pembroketown-wiki]]",
 ], cy=[
-    "## Pen draw’r tir",
-    "Daw enw Penfro o hen gantref Penfro, o pen a bro, fel y’i dehonglwyd yn ben draw’r tir neu’n bentir. Saif y dref ar grib galchfaen wrth y Cleddau, wyth milltir i’r de o Hwlffordd, ac roedd 7,552 o bobl yn byw yma yn 2011.[[cite:pg-pembroketown-wiki]]",
     "## Un stryd",
     "Mae’r hen dref yn rhedeg ar hyd ei chrib i’r dwyrain o’r castell. Y tu ôl i’r Stryd Fawr, yn 69a, saif yr Hen Gapel, adeilad carreg tal dros seler gromennog sydd o ddiwedd yr Oesoedd Canol mae’n debyg. Dywedir i John Wesley, a ddeuai i bregethu ym Mhenfro bob blwyddyn o 1763 hyd 1789, bregethu yma yn 1767.[[cite:g03-cadw-pembroke-castle,g72-cadw-pembrokeoldchapel]]",
     "## Monkton",
     "Ar y bryn dros yr afon, sefydlodd Arnulf de Montgomery Briordy Monkton i’r Benedictiaid yn 1098, ac mae eglwys blwyf Sant Nicolas yn dal i gadw llawer o eglwys y priordy. Efallai mai Hen Neuadd Monkton gerllaw, o’r drydedd neu’r bedwaredd ganrif ar ddeg o bosibl, â neuadd y naill uwchben y llall a’r isaf wedi’i thorri’n rhannol yn y graig, oedd tŷ gwesteion y priordy.[[cite:g72-monastic-pembroke,g72-coflein-monktonhall]]",
     "## Pwll y felin",
     "Rhoddodd y Brenin John, a roddodd siarter i Benfro, Felin Penfro i Farchogion y Deml; daeth i Benfro ei hun yn 1210.[[cite:g03-laws-1888]]",
-    "## Pobl Penfro",
-    "Ymhlith pobl nodedig y dref mae’r archaeolegydd W. F. Grimes, a astudiodd gynhanes Cymru, y cyfansoddwr Daniel Jones a’r actor Mervyn Johns.[[cite:pg-pembroketown-wiki]]",
 ])

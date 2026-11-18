@@ -153,7 +153,6 @@ CITES["pd-dufy-cy"] = src("Wicipedia", "Wicipedia", "Duffy", "Welsh Wikipedia", 
 LONG["duffy"] = dict(
     en=[
         "Duffy, the Welsh-speaking soul singer from Nefyn on the Llŷn Peninsula, started out on Wawffactor, Welsh television’s answer to Pop Idol. In 2008 her song Mercy went to number one and her album Rockferry was Britain’s best-selling album, and in 2009 she won a Grammy and three Brit Awards.[[cite:g67-dp-duffy-brits,g67-it-duffy-brits,g23-bbc-duffy2009]]",
-        "|| Born | 23 June 1984, Bangor[[cite:pd-dufy-wiki,pd-dufy-cy]]",
         "|| Brought up | Nefyn, Llŷn[[cite:g23-bbc-duffy2008,g67-observer-duffy]]",
         "|| Awards | Grammy, Best Pop Vocal Album, 2009; three Brit Awards, 2009[[cite:g67-it-duffy-brits,g67-oc-brits09]]",
         "## A girl from Nefyn",
@@ -169,7 +168,6 @@ LONG["duffy"] = dict(
     ],
     cy=[
         "Dechreuodd Duffy, y gantores soul Gymraeg o Nefyn ym Mhen Llŷn, ar Wawffactor, ateb teledu Cymru i Pop Idol. Yn 2008 aeth ei chân Mercy i rif un a’i halbwm Rockferry oedd yr albwm a werthodd orau ym Mhrydain, ac yn 2009 enillodd Grammy a thair Gwobr Brit.[[cite:g67-dp-duffy-brits,g67-it-duffy-brits,g23-bbc-duffy2009]]",
-        "|| Ganed | 23 Mehefin 1984, Bangor[[cite:pd-dufy-wiki,pd-dufy-cy]]",
         "|| Magwyd | Nefyn, Llŷn[[cite:g23-bbc-duffy2008,g67-observer-duffy]]",
         "|| Gwobrau | Grammy, yr Albwm Lleisiol Pop Gorau, 2009; tair Gwobr Brit, 2009[[cite:g67-it-duffy-brits,g67-oc-brits09]]",
         "## Merch o Nefyn",
