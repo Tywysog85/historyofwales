@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Eisteddfod: from Cardigan Castle to the National", "Yr Eisteddfod: o Gastell Aberteifi i’r Genedlaethol",
+     "A new long read on the Eisteddfod, from the Lord Rhys’s two chairs at Cardigan in 1176 to Carmarthen, Caerwys, the Gwyneddigion, Iolo’s Gorsedd, Llangollen 1858, the Chair and the Crown, the Urdd and Llangollen International, with every home of the National Eisteddfod from 1861 to 2026 on a map and in a table.",
+     "Erthygl newydd am yr Eisteddfod, o ddwy gadair yr Arglwydd Rhys yn Aberteifi yn 1176 i Gaerfyrddin, Caerwys, y Gwyneddigion, Gorsedd Iolo, Llangollen 1858, y Gadair a’r Goron, yr Urdd ac Eisteddfod Ryngwladol Llangollen, gyda phob cartref i’r Eisteddfod Genedlaethol o 1861 hyd 2026 ar fap ac mewn tabl.",
+     "story-eisteddfod.html"),
     ("2026-11-18", "Nine more battles from the Chronicle of the Princes, 1153 to 1167", "Naw brwydr arall o Frut y Tywysogion, 1153 i 1167",
      "Reading on through Brut y Tywysogion, I have added nine more fights of the age of Owain Gwynedd and the Lord Rhys, each with its own page: Penweddig and Aberafan, Iâl, Llandovery, Einion ab Anarawd at Humphrey’s castle, the earls turning back at Cefn Rhestr, Llandinam, Cilgerran held twice, and Caereinion.",
      "Wrth ddarllen ymlaen drwy Frut y Tywysogion, rwyf wedi ychwanegu naw ymladdfa arall o oes Owain Gwynedd a’r Arglwydd Rhys, pob un â’i dudalen ei hun: Penweddig ac Aberafan, Iâl, Llanymddyfri, Einion ab Anarawd yng nghastell Wmffre, yr ieirll yn troi’n ôl ar Gefn Rhestr, Llandinam, dal Cilgerran ddwywaith, a Chaereinion.",

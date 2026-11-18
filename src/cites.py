@@ -1043,6 +1043,8 @@ from drowned import CITES as _DROWNED  # noqa: E402  (Water and the drowned vall
 S.update(_COPPEROPOLIS)
 from rebecca import CITES as _REBECCA  # noqa: E402  (Rebecca’s Roads, src/rebecca.py)
 S.update(_REBECCA)
+from eisteddfod import CITES as _EISTEDDFOD  # noqa: E402  (The Eisteddfod, src/eisteddfod.py)
+S.update(_EISTEDDFOD)
 S.update(_DROWNED)
 from longhouse import CITES as _LONGHOUSE  # noqa: E402  (The Welsh longhouse, src/longhouse.py)
 S.update(_LONGHOUSE)
