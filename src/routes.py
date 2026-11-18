@@ -330,7 +330,19 @@ def redirects(names):
             if name in names:
                 rules += [f"{src} {url_for(name)} 302" for src in (f"/{lang}/{folder}/", f"/{lang}/{folder}") if src != url_for(name)]
     rules += ["/en/ / 302", "/en / 302"]
+    # Library books taken off the site because they call the Welsh Celts (Ifan, 18 November 2026): their pages go to the
+    # library's own page. Never add these books back (EDITORIAL.md, "Britons, not Celts").
+    if "library.html" in names:
+        for book in REMOVED_BOOKS:
+            for lang, name in (("en", "library.html"), ("cy", "cy/library.html")):
+                folder = SECTIONS["library"][0 if lang == "en" else 1]
+                rules.append(f"/{lang}/{folder}/{book}* {url_for(name)} 301")
     return rules
+
+
+# Library books removed for calling the Welsh Celts (Ifan, 18 November 2026); their old addresses forward (above).
+REMOVED_BOOKS = ("celtic-folklore", "gomer", "church-of-the-cymry", "hanes-cenedl-y-cymry", "cymry-of-76",
+                 "ecclesiastical-antiquities", "british-goblins")
 
 
 # The page a folder without its own page sends people to (redirects() above).
