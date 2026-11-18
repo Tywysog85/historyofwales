@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Laws of Hywel Dda in full", "Cyfraith Hywel Dda yn llawn",
+     "The eighth book in the library of the old books in full: the laws of Wales as Hywel Dda gave them, in all three of their old forms, the laws of Gwynedd, Dyfed and Gwent, the Welsh beside Aneurin Owen’s English of 1841.",
+     "Yr wythfed llyfr yn llyfrgell yr hen lyfrau yn llawn: cyfraith Cymru fel y rhoddodd Hywel Dda hi, yn ei thair hen ffurf, cyfraith Gwynedd, Dyfed a Gwent, y Gymraeg wrth ochr Saesneg Aneurin Owen o 1841.",
+     "library-cyfraith-hywel.html"),
     ("2026-11-18", "Brut y Brenhinedd in full", "Brut y Brenhinedd yn llawn",
      "The seventh book in the library of the old books in full: the history of the kings of Britain, from Brutus of Troy to Arthur and Cadwaladr the Blessed, in the Welsh copy called the Brut of Tysilio, beside Peter Roberts’s English of 1811.",
      "Y seithfed llyfr yn llyfrgell yr hen lyfrau yn llawn: hanes brenhinoedd Prydain, o Frutus o Gaerdroea hyd Arthur a Chadwaladr Fendigaid, yn y copi Cymraeg a elwir Brut Tysilio, wrth ochr Saesneg Peter Roberts o 1811.",
