@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Red Book’s histories of Troy and the Saxons", "Hanesion y Llyfr Coch: Troea a’r Saeson",
+     "The ninth book in the library: the History of Dares and the fall of Troy, the Chronicle of the Saxons, the years from Gwrtheyrn to King John and the Prophecy of the Eagle, in full in the medieval Welsh of the Red Book of Hergest.",
+     "Y nawfed llyfr yn y llyfrgell: Ystorya Dared a chwymp Troea, Brut y Saesson, y blynyddoedd o oes Gwrtheyrn hyd y Brenin Ieuan a Phroffwydoliaeth yr Eryr, yn llawn yng Nghymraeg ganoloesol Llyfr Coch Hergest.",
+     "library-red-book-histories.html"),
     ("2026-11-18", "Bleddyn Fardd, Gruffudd ap Gwrgenau and Phylip Brydydd in full", "Bleddyn Fardd, Gruffudd ap Gwrgenau a Phylip Brydydd yn llawn",
      "Twenty-two more poems of the princes in full Welsh with long guides: Bleddyn Fardd’s elegies for Llywelyn, the last prince, and his brothers Dafydd and Owain Goch, Gruffudd ap Gwrgenau’s grief for his friends, and Phylip Brydydd standing up for the chief poets at the court of Rhys Ieuanc at Llanbadarn Fawr.",
      "Dwy gerdd ar hugain arall gan Feirdd y Tywysogion yn Gymraeg llawn gydag arweiniad hir: marwnadau Bleddyn Fardd i Lywelyn, y tywysog olaf, a’i frodyr Dafydd ac Owain Goch, galar Gruffudd ap Gwrgenau am ei gyfeillion, a Phylip Brydydd yn sefyll dros y penceirddiaid yn llys Rhys Ieuanc yn Llanbadarn Fawr.",
