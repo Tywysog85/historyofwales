@@ -556,6 +556,8 @@ def topic_page(t, have):
     for h in t["reads"]:
         if not exists(h, have):
             MISSING.add(h)
+    if t["id"] in TP.MORE:  # more for a short guide (src/ref_topics.py MORE)
+        intro += g["prose_bi"](TP.MORE[t["id"]]["en"], TP.MORE[t["id"]]["cy"], "story prose")
     body = f'<div class="tp-intro">{intro}</div>' + (f'<div class="ref-desk tp-reads">{reads}</div>' if reads else "")
     out = g["section"](body, top=True)
     ppl = [person[s] for s in t["people"] if s in person and exists(f"person-{s}.html", have)]

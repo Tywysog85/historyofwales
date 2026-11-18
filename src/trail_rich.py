@@ -158,3 +158,16 @@ ADD["coal"] = dict(en=[
     "## Y maes glo ar ei anterth",
     "Yn 1898 ffurfiwyd Ffederasiwn Glowyr De Cymru, ac yn 1900 anfonodd Merthyr Tudful Keir Hardie i’r Senedd, yr aelod Llafur cyntaf o Gymru. Cododd y cynnyrch o 40 miliwn tunnell yn 1899 i 55 miliwn yn 1908, ac yn 1913 cyrhaeddodd y maes glo ei anterth: 56 miliwn tunnell, wedi’u cloddio gan 232,800 o ddynion.[[cite:ic-agor-time]] Ymhell cyn hynny, ar 21 Chwefror 1804, roedd injan Trevithick wedi cario haearn o Benydarren i Abercynon, yr injan stêm gyntaf i redeg ar gledrau.[[cite:guinness-loco]]",
 ])
+
+# More for the trail pages still under a three-minute read (Ifan, 18 November 2026: "all pages are meant to be at least
+# a 3 minute read"): src/trail_more_3min.py holds ADD[trail id] = dict(en, cy) plus CITES, added after the above.
+CITES = {}
+try:
+    import trail_more_3min as _m
+    for _k, _v in _m.ADD.items():
+        _o = ADD.get(_k, dict(en=[], cy=[]))
+        ADD[_k] = dict(en=list(_o["en"]) + list(_v["en"]), cy=list(_o["cy"]) + list(_v["cy"]))
+    CITES.update(_m.CITES)
+except ModuleNotFoundError as _err:
+    if _err.name != "trail_more_3min":
+        raise
