@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "An earlier Madoc: the voyage of AD 562", "Madog cynharach: mordaith OC 562",
+     "The Madog long read now tells of the earlier Madoc of Alan Wilson and Baram Blackett, brother of Athrwys ap Meurig, who in their account sailed west around AD 562, and of the Bat Creek stone in Tennessee that they read as Coelbren.",
+     "Mae’r darn hir am Fadog bellach yn adrodd am Fadog cynharach Alan Wilson a Baram Blackett, brawd Athrwys ap Meurig, a hwyliodd tua’r gorllewin tua OC 562 yn eu hanes hwy, ac am faen Bat Creek yn Tennessee a ddarllenwyd ganddynt fel Coelbren.",
+     "story-madog.html"),
     ("2026-11-18", "Over thirty old books about Wales added to the library", "Dros ddeg ar hugain o hen lyfrau am Gymru yn y llyfrgell",
      "The library has grown again: Skene’s Four Ancient Books, the Iolo Manuscripts and Barddas, Enwogion Cymru, Cymru Fu, the Historie of Cambria of 1584, The Cymry of ’76, an 18th-century chapbook on the thirteen shires of Wales with my own English beside it, and the old Welsh dictionaries from Salesbury to Spurrell.",
      "Mae’r llyfrgell wedi tyfu eto: Four Ancient Books Skene, Iolo Manuscripts a Barddas, Enwogion Cymru, Cymru Fu, Historie of Cambria 1584, The Cymry of ’76, llyfryn o’r ddeunawfed ganrif ar dair sir ar ddeg Cymru gyda fy Saesneg i wrth ei ochr, a’r hen eiriaduron Cymraeg o Salesbury i Spurrell.",

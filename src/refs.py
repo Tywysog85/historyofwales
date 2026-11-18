@@ -451,6 +451,9 @@ REFS = {
 
     "madog": dict(dwb=["owain-gwynedd", "john-evans-waunfawr", "john-dee", "iolo-morganwg", "morgan-john-rhys"], items=[
         BRUT_Y_TYWYSOGYON,
+        (B, "Adrian Gilbert, Alan Wilson and Baram Blackett", "The Holy Kingdom", "Bantam Press, 1998",
+         "Wilson and Blackett’s case for an earlier Madoc, brother of Athrwys ap Meurig, who sailed west around AD 562.",
+         "Achos Wilson a Blackett dros Fadog cynharach, brawd Athrwys ap Meurig, a hwyliodd tua’r gorllewin tua OC 562."),
         (P, "David Powel", "The Historie of Cambria, now called Wales", "London, 1584",
          "Humphrey Llwyd’s chronicle, finished and printed by Powel: the first account of Madog’s voyage in print.",
          "Cronicl Humphrey Llwyd, wedi’i orffen a’i argraffu gan Powel: yr hanes cyntaf mewn print am fordaith Madog."),
