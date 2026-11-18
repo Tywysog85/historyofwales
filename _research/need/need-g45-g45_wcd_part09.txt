@@ -1,1 +1,0 @@
-=== SOURCE: https://archive.org/download/a-welsh-classical-dictionary-people-in-history-and-legend-up-to-about-a.-d.-1000/A%20Welsh%20Classical%20Dictionary%3B%20People%20in%20History%20and%20Legend%20up%20to%20about%20A.D.%201000_djvu.txt#from=2000000 FAILED <urlopen error _ssl.c:1063: The handshake operation timed out>

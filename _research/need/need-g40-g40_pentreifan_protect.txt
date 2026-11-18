@@ -1,5 +1,0 @@
-=== SOURCE: https://www.legislation.gov.uk/ukpga/Vict/45-46/73/enacted/data.pdf FAILED Stream has ended unexpectedly
-
-=== SOURCE: https://rpr.prm.ox.ac.uk/rpr/index.php/pitt-rivers-life/48-a-year-in-the-life-1884/index.html FAILED <urlopen error [Errno -2] Name or service not known>
-
-=== SOURCE: https://celfarycyd.wales/explore/search/object/6bda224c-062e-3b96-828e-f5ed50e27a86/Cromlech-at-Pentre-Evan FAILED HTTP Error 403: Forbidden
