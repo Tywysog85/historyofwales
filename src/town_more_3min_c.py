@@ -88,7 +88,7 @@ ADD["town-ebbw-vale"] = dict(en=[
     "## Thomas Richards",
     "Thomas Richards was born at Beaufort, Ebbw Vale, on 8 June 1859 and went to work in a colliery at twelve. When the South Wales Miners’ Federation was formed in 1898 he became its secretary and held the post for the rest of his life. He sat in Parliament for West Monmouthshire from 1904 and for Ebbw Vale from 1918 to 1920, became a Privy Councillor in 1918, and from 1929 to 1931 was president of the Miners’ Federation of Great Britain.[[cite:g33-dwb-trichards]]",
     "## Bevan’s stones",
-    "On the hillside of Bryn Serth stand the Aneurin Bevan Memorial Stones, where Bevan spoke to great gatherings of his people. The tall central stone stands for Bevan himself, and the three smaller stones around it for Ebbw Vale, Tredegar and Rhymney, the three towns of his seat.[[cite:g35-bg-bevanstones]]",
+    "On the hillside of Bryn Serth stand the Aneurin Bevan Memorial Stones, where Bevan spoke to great gatherings of his people. The tall central stone stands for Bevan himself, and the three smaller stones around it for Ebbw Vale, Tredegar and Rhymney, the three towns of his seat. The stones also mark the start of the Sirhowy Valley Walk.[[cite:g35-bg-bevanstones]]",
     "## The town’s festivals",
     "The National Eisteddfod came to Ebbw Vale in 1958 and again in 2010. In 1986 Blaenau Gwent had won the Garden Festival against nineteen other Welsh councils, and six years of work turned the slag heaps into gardens; Ebbw Vale’s was the fourth and last of the British garden festivals and the most successful of them all, and a sixteen-year-old spent the summer as its mascot, Gryff the dragon.[[cite:t3c-eisteddfod-places,g09-bbc-gardenfest]]",
 ], cy=[
@@ -97,7 +97,7 @@ ADD["town-ebbw-vale"] = dict(en=[
     "## Thomas Richards",
     "Ganed Thomas Richards yng Nghendl, Glynebwy, ar 8 Mehefin 1859, ac aeth i weithio mewn glofa yn ddeuddeg oed. Pan ffurfiwyd Ffederasiwn Glowyr De Cymru yn 1898 daeth yn ysgrifennydd iddo a chadwodd y swydd weddill ei oes. Bu’n Aelod Seneddol Gorllewin Mynwy o 1904 ac yn Aelod Glynebwy o 1918 hyd 1920, daeth yn Gyfrin Gynghorydd yn 1918, ac o 1929 hyd 1931 bu’n llywydd Ffederasiwn Glowyr Prydain Fawr.[[cite:g33-dwb-trichards]]",
     "## Meini Bevan",
-    "Ar lethr Bryn Serth saif Meini Coffa Aneurin Bevan, lle siaradai Bevan â thyrfaoedd mawr o’i bobl. Mae’r maen tal yn y canol yn sefyll dros Bevan ei hun, a’r tri maen llai o’i gwmpas dros Lynebwy, Tredegar a Rhymni, tair tref ei etholaeth.[[cite:g35-bg-bevanstones]]",
+    "Ar lethr Bryn Serth saif Meini Coffa Aneurin Bevan, lle siaradai Bevan â thyrfaoedd mawr o’i bobl. Mae’r maen tal yn y canol yn sefyll dros Bevan ei hun, a’r tri maen llai o’i gwmpas dros Lynebwy, Tredegar a Rhymni, tair tref ei etholaeth. Mae’r meini hefyd yn nodi man cychwyn Taith Cwm Sirhywi.[[cite:g35-bg-bevanstones]]",
     "## Gwyliau’r dref",
     "Daeth yr Eisteddfod Genedlaethol i Lynebwy yn 1958 ac eto yn 2010. Yn 1986 roedd Blaenau Gwent wedi ennill yr Ŵyl Erddi yn erbyn pedwar ar bymtheg o gynghorau eraill Cymru, a throdd chwe blynedd o waith y tomenni slag yn erddi; Gŵyl Glynebwy oedd y bedwaredd a’r olaf o wyliau gerddi Prydain a’r fwyaf llwyddiannus ohonynt i gyd, a threuliodd merch un ar bymtheg oed yr haf yn fasgot iddi, Gryff y ddraig.[[cite:t3c-eisteddfod-places,g09-bbc-gardenfest]]",
 ])
@@ -483,7 +483,7 @@ ADD["town-clydach"] = dict(en=[
     "## A canal driven by water",
     "The canal that crosses the river at Clydach was a marvel of its time. Its 36 locks raised it 372 feet, and its locks and aqueducts were sealed with hydraulic mortar instead of tons of clay. Forty-two mills, forges, furnaces and works drew their power from its water, more for every mile than on any other canal in Britain. Today volunteers of the Swansea Canal Society meet for work parties at Clydach Lock.[[cite:t3c-scs-water]]",
     "## Inside the Mond",
-    "Mond’s process refined the nickel with the help of carbon monoxide, and the gases it needs are kept in tall dry gasholders, the first built in 1958 and the last in 1970.[[cite:g08-coflein-mond]]",
+    "Mond’s process refined the nickel with the help of carbon monoxide, and the gases it needs are kept in tall dry gasholders, the first built in 1958 and the last in 1970. It is the last non-ferrous works left in the Swansea valley, and a statue of Sir Ludwig Mond stands opposite its main entrance.[[cite:g08-coflein-mond]]",
 ], cy=[
     "## Dŵr cysgodol",
     "O’i hafon y caiff Clydach ei henw. Darllenai Thomas Morgan ef fel clyd, cysgodol neu gynnes, gydag ach, hen air am ddŵr: y dŵr cysgodol. Mae llawer o nentydd ac afonydd o’r enw Clydach yng Nghymru, a chlywir yr un clyd mewn enwau megis Clydlyn a Clyde.[[cite:t3c-morgan-clydach]]",
@@ -492,7 +492,7 @@ ADD["town-clydach"] = dict(en=[
     "## Camlas a yrrwyd gan ddŵr",
     "Roedd y gamlas sy’n croesi’r afon yng Nghlydach yn rhyfeddod yn ei dydd. Codai ei 36 o lifddorau hi 372 troedfedd, a seliwyd ei llifddorau a’i thraphontydd dŵr â morter hydrolig yn lle tunelli o glai. Câi dau a deugain o felinau, gefeiliau, ffwrneisi a gweithfeydd eu pŵer o’i dŵr, mwy am bob milltir nag ar unrhyw gamlas arall ym Mhrydain. Heddiw mae gwirfoddolwyr Cymdeithas Camlas Abertawe yn cyfarfod i weithio wrth Loc Clydach.[[cite:t3c-scs-water]]",
     "## Y tu mewn i’r Mond",
-    "Roedd proses Mond yn puro’r nicel â chymorth carbon monocsid, a chedwir y nwyon sydd eu hangen mewn daliedyddion nwy sych tal, y cyntaf a godwyd yn 1958 a’r olaf yn 1970.[[cite:g08-coflein-mond]]",
+    "Roedd proses Mond yn puro’r nicel â chymorth carbon monocsid, a chedwir y nwyon sydd eu hangen mewn daliedyddion nwy sych tal, y cyntaf a godwyd yn 1958 a’r olaf yn 1970. Dyma’r gwaith metel anfferrus olaf yng nghwm Tawe, a saif cerflun o Syr Ludwig Mond gyferbyn â’i brif fynedfa.[[cite:g08-coflein-mond]]",
 ])
 
 # ---------------------------------------------------------------- Raglan

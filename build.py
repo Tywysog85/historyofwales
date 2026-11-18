@@ -422,7 +422,7 @@ NAV_GROUPS = [
                               ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn")]),
     ("Read", "Darllen", [("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"),
                          ("literature.html", "Literature and old books", "Llên a hen lyfrau"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
-                         ("books-and-authors.html", "Books and authors", "Llyfrau ac awduron"), ("whatsnew.html", "What’s new", "Beth sy’n newydd")]),
+                         ("books-and-authors.html", "Books and authors", "Llyfrau ac awduron"), ("videos.html", "Videos", "Fideos"), ("whatsnew.html", "What’s new", "Beth sy’n newydd")]),
     ("Cymraeg", "Cymraeg", [("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]),
     ("You", "Chi", [("journey.html", "Your journey", "Eich taith"), ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("about.html", "About this site", "Am y wefan hon")]),
 ]
@@ -566,7 +566,7 @@ def footer():
                ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Topic guides", "Canllawiau pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
-            ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"),
+            ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("videos.html", "Videos", "Fideos"),
             ("about.html", "About this site", "Am y wefan hon"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau"), ("about.html#corrections", "Report a mistake", "Rhoi gwybod am gamgymeriad")]
     play = [("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quiz", "Cwis"), ("map-game.html", "Where in Wales?", "Ble yng Nghymru?"), ("names.html", "Welsh names", "Enwau Cymraeg"),
             ("play.html", "All games", "Pob gêm"), ("journey.html", "Your journey", "Eich taith")]
@@ -1897,7 +1897,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
-    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
+    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "drowned-valleys", "epynt", "topic-abroad", "topic-sport"]),
@@ -4953,7 +4953,7 @@ def reading_page():
                  f"The {n} books we would hand anyone who wants to know the story of Wales.", f"Y {n} llyfr y byddem yn eu rhoi i unrhyw un sydd am wybod stori Cymru.", art="book")
             + section(f'<div class="narrow"><section class="refs"><ul>{"".join(li(r) for r in D.READING)}</ul></section>'
                       f'<p class="refs-all"><a class="btn solid" href="books-and-authors.html">{bi("Every book on the site, with its authors, period by period", "Pob llyfr ar y wefan, gyda’u hawduron, fesul cyfnod")} →</a></p>'
-                      f'<p class="refs-all"><a class="btn" href="online-sources.html">{bi("The best websites on Welsh history", "Y gwefannau gorau ar hanes Cymru")} →</a></p></div>', top=True))
+                      f'<p class="refs-all"><a class="btn" href="online-sources.html">{bi("The best websites on Welsh history", "Y gwefannau gorau ar hanes Cymru")} →</a> <a class="btn" href="videos.html">{bi("Videos on Welsh history", "Fideos am hanes Cymru")} →</a></p></div>', top=True))
     return page("further-reading.html", "Further reading: the best books on Welsh history · History of Wales",
                 f"The {n} best books on the history of Wales, from John Davies and Gwynfor Evans to Jan Morris, each with a link and where to buy it.", main, era="tudor", track="further-reading")
 
@@ -4984,9 +4984,69 @@ def online_page():
                  f"The {n} best places online to read, search and see the history of Wales, all free.", f"Y {n} lle gorau ar-lein i ddarllen, chwilio a gweld hanes Cymru, i gyd am ddim.", art="book")
             + section(f'<div class="narrow"><section class="refs"><ul>{"".join(li(r) for r in D.ONLINE)}</ul></section>'
                       + (f'<section class="refs"><h2>{bi("More websites the pages of this site use", "Rhagor o wefannau a ddefnyddir gan dudalennau’r wefan hon")}</h2><ul>{rows}</ul></section>' if more else "")
-                      + f'<p class="refs-all"><a class="btn" href="further-reading.html">{bi("The best books on Welsh history", "Y llyfrau gorau ar hanes Cymru")} →</a></p></div>', top=True))
+                      + f'<p class="refs-all"><a class="btn" href="further-reading.html">{bi("The best books on Welsh history", "Y llyfrau gorau ar hanes Cymru")} →</a> <a class="btn" href="videos.html">{bi("Videos on Welsh history", "Fideos am hanes Cymru")} →</a></p></div>', top=True))
     return page("online-sources.html", "Online: the best websites on Welsh history · History of Wales",
                 "The best free websites for the history of Wales: the Dictionary of Welsh Biography, the National Library, Welsh Newspapers, Coflein and more.", main, era="today", track="online-sources")
+
+
+# ---------- Videos (Ifan, 18 November 2026): history channels on YouTube, src/videos.json ----------
+VIDEO_BLURBS = {
+    "UCTQ5F2RP9IE43ul3dduY95g": ("Talks and films by Alan Wilson and Baram Blackett, the Cardiff historians who made the ancient British records, the two King Arthurs and the Coelbren alphabet the work of their lives.",
+                                 "Sgyrsiau a ffilmiau gan Alan Wilson a Baram Blackett, haneswyr Caerdydd a wnaeth hen gofnodion y Brytaniaid, y ddau Frenin Arthur a gwyddor y Coelbren yn waith eu bywydau."),
+    "UCOzZPfVPqYWKMqm7f7pyPaQ": ("Britain’s Hidden History, begun by K. Ross Broadstock and carried on by its members: walks to the old sites of south Wales, readings from Wilson and Blackett, and talks on Coelbren, King Arthur and the ancient Britons.",
+                                 "Britain’s Hidden History, a ddechreuwyd gan K. Ross Broadstock ac a gariwyd ymlaen gan ei aelodau: teithiau i hen safleoedd de Cymru, darlleniadau o Wilson a Blackett, a sgyrsiau am y Coelbren, y Brenin Arthur a’r hen Frytaniaid."),
+    "UCA0fNrK9GWJilYwGncU6yCA": ("Caleb Howells, the author of two history books, takes one question at a time: the kings of Wales, King Arthur and his family, the Britons and the end of Roman Britain. Here are his films on the history of Wales and Britain.",
+                                 "Mae Caleb Howells, awdur dau lyfr hanes, yn mynd i’r afael ag un cwestiwn ar y tro: brenhinoedd Cymru, y Brenin Arthur a’i deulu, y Brytaniaid a diwedd Prydain Rufeinig. Dyma ei ffilmiau ar hanes Cymru a Phrydain."),
+    "UC22uGvImj3o7m9Zf11jEDkg": ("A history channel made in Powys: the medieval kingdoms of Wales, lost kings, sunken lands and forgotten corners of the history of Wales.",
+                                 "Sianel hanes a wnaed ym Mhowys: teyrnasoedd canoloesol Cymru, brenhinoedd coll, tiroedd a foddwyd a chorneli anghofiedig o hanes Cymru."),
+}
+
+
+def videos_page():
+    """videos.html: films on the history of Wales from four YouTube channels Ifan chose. Each film is a link to YouTube
+    (nothing is embedded, so no YouTube cookies); the pictures are YouTube's own small stills, loaded only when seen."""
+    chans = json.loads(read("videos.json"))
+    first = 12   # newest films shown as pictures; the rest in a plain list under them
+
+    def item(v, card):
+        u = f'https://www.youtube.com/watch?v={v["id"]}'
+        meta = " · ".join(x for x in (v.get("len"), v.get("date", "")[:4]) if x)
+        if card:
+            return (f'<li class="vid" data-t="{e(v["t"].lower())}"><a href="{e(u)}" target="_blank" rel="noopener">'
+                    f'<img src="https://i.ytimg.com/vi/{e(v["id"])}/mqdefault.jpg" width="320" height="180" loading="lazy" alt="">'
+                    f'<b>{e(v["t"])}</b><span class="vid-m">{e(meta)}</span></a></li>')
+        return f'<li data-t="{e(v["t"].lower())}"><a href="{e(u)}" target="_blank" rel="noopener">{e(v["t"])}</a> <span class="vid-m">{e(meta)}</span></li>'
+
+    total = sum(len(c["videos"]) for c in chans)
+    body = ""
+    for c in chans:
+        en, cy = VIDEO_BLURBS.get(c["id"], ("", ""))
+        vs = c["videos"]
+        rest = vs[first:]
+        body += (f'<section class="vid-ch" id="{e(c["id"])}"><h2>{e(c["name"])}</h2><p>{bi(en, cy)}</p>'
+                 f'<p><a class="btn" href="{e(c["url"])}" target="_blank" rel="noopener">{bi("Open the channel on YouTube", "Agor y sianel ar YouTube")} ↗</a></p>'
+                 f'<ul class="vid-grid">{"".join(item(v, True) for v in vs[:first])}</ul>'
+                 + (f'<details class="vid-more"><summary>{bi(f"All {len(vs)} films from this channel", f"Pob un o’r {len(vs)} ffilm o’r sianel hon")}</summary>'
+                    f'<ul class="vid-list">{"".join(item(v, False) for v in rest)}</ul></details>' if rest else "")
+                 + "</section>")
+    jump = " · ".join(f'<a href="#{e(c["id"])}">{e(c["name"])}</a>' for c in chans)
+    intro = (f'<p>{bi("These are films about the history of Wales and the ancient Britons from four channels on YouTube that I enjoy. Each picture opens the film on YouTube in a new tab. The newest films come first.", "Dyma ffilmiau am hanes Cymru a’r hen Frytaniaid o bedair sianel ar YouTube rwy’n eu mwynhau. Mae pob llun yn agor y ffilm ar YouTube mewn tab newydd. Daw’r ffilmiau mwyaf newydd yn gyntaf.")}</p>'
+             f'<p>{bi("The films are the work of their makers, and the views in them are theirs. For the story told on this site, start with", "Gwaith eu gwneuthurwyr yw’r ffilmiau, a’u barn hwy sydd ynddynt. Am yr hanes a adroddir ar y wefan hon, dechreuwch gyda")} '
+             f'<a href="wales-in-10.html">{bi("Wales in 10 minutes", "Cymru mewn 10 munud")}</a>{bi(", the", ", y")} <a href="timeline.html">{bi("Timeline", "Llinell amser")}</a> '
+             f'{bi("or", "neu")} <a href="person-arthur.html">{bi("King Arthur", "y Brenin Arthur")}</a>.</p>'
+             f'<p class="vid-jump">{jump}</p>'
+             f'<p><input type="search" class="vid-q" placeholder="Search the films, for example Arthur or Gwynedd‖Chwilio’r ffilmiau, er enghraifft Arthur neu Gwynedd" aria-label="Search the films‖Chwilio’r ffilmiau"></p>'
+             f'<p class="vid-none" hidden>{bi("No film matches those words.", "Does dim ffilm yn cyfateb i’r geiriau hynny.")}</p>')
+    js = ('<script>(function(){var q=document.querySelector(".vid-q");if(!q)return;q.addEventListener("input",function(){var w=q.value.trim().toLowerCase(),n=0;'
+          'document.querySelectorAll("[data-t]").forEach(function(li){var ok=!w||li.getAttribute("data-t").indexOf(w)>-1;li.hidden=!ok;if(ok)n++});'
+          'document.querySelectorAll(".vid-more").forEach(function(d){d.open=!!w});document.querySelector(".vid-none").hidden=n>0})})()</script>')
+    main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "Watch", "Gwylio", "Videos on the history of Wales", "Fideos am hanes Cymru",
+                 f"{total} films from four YouTube channels: King Arthur, the old kings of Wales, the ancient Britons and the hidden places of Wales.",
+                 f"{total} o ffilmiau o bedair sianel YouTube: y Brenin Arthur, hen frenhinoedd Cymru, yr hen Frytaniaid a lleoedd cudd Cymru.", art="book")
+            + section(f'<div class="narrow">{intro}</div>{body}{js}', top=True))
+    return page("videos.html", "Videos on the history of Wales · History of Wales",
+                f"{total} films on the history of Wales from four YouTube channels: King Arthur, the old kings of Wales, the ancient Britons and the hidden places of Wales.",
+                main, era="today", track="videos")
 
 
 def ssr_online():
@@ -5987,6 +6047,7 @@ def main():
     pages.update(bookshelf_page())   # the main page and one page per period
     pages["further-reading.html"] = reading_page()     # the home page's Show all buttons open these two
     pages["online-sources.html"] = online_page()
+    pages["videos.html"] = videos_page()   # films on YouTube (src/videos.json)
     pages["triads.html"] = triads_page()
     pages["laws.html"] = laws_page()
     for i, x in enumerate(F.LEGENDS):
@@ -6109,7 +6170,6 @@ def main():
     write(os.path.join(out, "feed.xml"), ROUTES.rewrite_text(feed_xml(otd_rows()), pages, BASE_URL))
     write(os.path.join(out, "whatsnew.json"), json.dumps(WN.NEWS, ensure_ascii=False))
     write(os.path.join(out, "search.json"), json.dumps(search_index(), ensure_ascii=False, separators=(",", ":")))
-    write(os.path.join(out, ".nojekyll"), "")
     write(os.path.join(out, "robots.txt"), SEO.robots(BASE_URL))
     for name, text in SEO.split_sitemap(sm, BASE_URL).items():   # sitemap.xml lists one sitemap per kind of page
         write(os.path.join(out, name), text)

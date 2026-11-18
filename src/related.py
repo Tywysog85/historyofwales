@@ -50,7 +50,8 @@ RELATED = {
     "welsh-revival": ["welsh-not", "language", "revival"],
     "place-names-2026": ["welsh-names-return", "language", "welsh-revival"],
     "welsh-names-return": ["place-names-2026", "welsh-revival", "language"],
-    "iolo": ["druids", "celts", "writers"],
+    "iolo": ["coelbren", "druids", "writers"],
+    "coelbren": ["iolo", "wilson-blackett", "writers"],
     # industry and the wider world
     "industry": ["coal", "slate-roofing-the-world", "firsts"],
     "silver-and-lead": ["industry", "slate-roofing-the-world", "merthyr-rising"],
@@ -151,6 +152,7 @@ STORY_SUBJECTS = {
     "place-names-2026": ["language"],
     "welsh-names-return": ["language", "modern"],
     "iolo": ["books", "language"],
+    "coelbren": ["books", "language"],
     "industry": ["industry"],
     "coal": ["industry"],
     "merthyr-rising": ["industry", "modern"],

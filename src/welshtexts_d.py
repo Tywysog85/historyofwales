@@ -447,9 +447,6 @@ _BARING = (B, "S. Baring-Gould and John Fisher", "The Lives of the British Saint
            "Every saint of Wales and Cornwall, with the Welsh text of the Life of Collen.", "Pob sant yng Nghymru a Chernyw, gyda thestun Cymraeg Buchedd Collen.")
 _JARMAN = (B, "A. O. H. Jarman", "The Legend of Merlin", "University of Wales Press, 1960",
            "A short study of Myrddin in the Welsh poems and in Geoffrey of Monmouth.", "Astudiaeth fer o Fyrddin yn y cerddi Cymraeg ac yng ngwaith Sieffre o Fynwy.")
-_FOLK = (B, "John Rhys", "Celtic Folklore: Welsh and Manx", "Clarendon Press, two volumes, 1901",
-         "The folk tales of Wales gathered from the people and the old books, the giants among them.",
-         "Chwedlau gwerin Cymru wedi’u casglu gan y bobl ac o’r hen lyfrau, y cewri yn eu plith.")
 _BEDE = (P, "Bede", "The Ecclesiastical History of the English People", "finished in 731; many translations",
          "Book II, chapter 2: Augustine and the bishops of the Britons.", "Llyfr II, pennod 2: Awstin ac esgobion y Brythoniaid.")
 _GERALD = (P, "Gerald of Wales", "The Journey through Wales and The Description of Wales", "translated by Lewis Thorpe, Penguin Classics, 1978",
@@ -467,7 +464,7 @@ REFS = {
     "text-arfon": dict(items=[_LAWS, TRIADS, _MJ]),
     "text-dunod": dict(items=[_BEDE, (P, "Henry Spelman", "Concilia, decreta, leges, constitutiones in re ecclesiarum orbis Britannici", "London, 1639",
                                       "The councils of the British Church, with the answer of Dunod in Welsh.", "Cynghorau Eglwys Prydain, gydag ateb Dunod yn Gymraeg."), _MJ]),
-    "text-giants": dict(dwb=["sion-dafydd-rhys"], items=[_FOLK, _MJ]),
+    "text-giants": dict(dwb=["sion-dafydd-rhys"], items=[_MJ]),
     "text-animals": dict(items=[(P, "Isaac Foulkes (ed.)", "Cymru Fu", "Hughes and Son, Wrexham, 1862",
                                  "Welsh tales and lore, with the oldest animals.", "Chwedlau a llên gwerin Cymru, gyda’r anifeiliaid hynaf."), TRIADS, _MJ]),
     "text-burial": dict(items=[_GERALD, _ARTHUR_W]),

@@ -4,7 +4,6 @@ Open jobs for History of Wales. Tick a job off by deleting it. Keep this list sh
 
 ## Waiting on the owner
 
-- **The Coelbren piece.** Waiting for the poem, by a poet older than Iolo Morganwg, that mocks the Coelbren alphabet. Any name, line or photo of a marked stone will do to start.
 - **Photo check.** The photos of places, people and castles were picked by file name and have not been looked at. Any that are wrong should be swapped. The owner's own photos are welcome.
 
 ## Checking and sources
