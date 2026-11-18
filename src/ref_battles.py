@@ -340,8 +340,8 @@ BATTLES += [
    ["place-harlech.html", "person-jasper-tudor.html"], "o"),
  B("edgecote", "Edgecote", "Banbri (Edgecote)", 1469, "July 1469 · near Banbury", "Gorffennaf 1469 · ger Banbri", None, "tudor",
    "The Welsh army of William Herbert, Earl of Pembroke", "Byddin Gymreig William Herbert, Iarll Penfro",
-   "William Herbert of Raglan, the first Welshman to be made an earl, led a great army of Welshmen into England and fell with many of them at Edgecote. The poet Guto’r Glyn and others mourned the day in some of the most moving elegies in Welsh.",
-   "Arweiniodd William Herbert o Raglan, y Cymro cyntaf i’w wneud yn iarll, fyddin fawr o Gymry i Loegr a syrthiodd gyda llawer ohonynt yn Banbri. Galarodd y bardd Guto’r Glyn ac eraill am y dydd mewn rhai o’r marwnadau mwyaf teimladwy yn y Gymraeg.",
+   "William Herbert of Raglan, Earl of Pembroke, led a great army of Welshmen into England and fell with many of them at Edgecote. The poet Guto’r Glyn and others mourned the day in some of the most moving elegies in Welsh.",
+   "Arweiniodd William Herbert o Raglan, Iarll Penfro, fyddin fawr o Gymry i Loegr a syrthiodd gyda llawer ohonynt yn Banbri. Galarodd y bardd Guto’r Glyn ac eraill am y dydd mewn rhai o’r marwnadau mwyaf teimladwy yn y Gymraeg.",
    ["person-guto-r-glyn.html", "place-rhaglan.html"], "l"),
  B("montgomery1644", "Montgomery", "Trefaldwyn", 1644, "18 September 1644", "18 Medi 1644", (52.56, -3.15), "tudor",
    "Royalists and Parliamentarians in the Civil War", "Brenhinwyr a Seneddwyr yn y Rhyfel Cartref",
@@ -370,8 +370,8 @@ BATTLES += [
    ["topic-industry.html"], "o"),
  B("falklands", "Fitzroy and the Sir Galahad", "Fitzroy a’r Sir Galahad", 1982, "8 June 1982 · Falkland Islands", "8 Mehefin 1982 · Ynysoedd Malvinas", None, "today",
    "The 1st Battalion Welsh Guards", "Bataliwn 1af y Gwarchodlu Cymreig",
-   "Waiting to land at Fitzroy, the ship Sir Galahad was bombed and 32 Welsh Guardsmen were killed, the regiment’s heaviest loss since the Second World War. Simon Weston, terribly burned that day, became a national hero for his courage and his work for others.",
-   "Wrth aros i lanio yn Fitzroy, bomiwyd y llong Sir Galahad a lladdwyd 32 o filwyr y Gwarchodlu Cymreig, colled drymaf y gatrawd ers yr Ail Ryfel Byd. Daeth Simon Weston, a gafodd ei losgi’n ddifrifol y diwrnod hwnnw, yn arwr cenedlaethol am ei ddewrder a’i waith dros eraill.",
+   "Waiting to land at Fitzroy, the ship Sir Galahad was bombed and more than thirty Welsh Guardsmen were killed. Simon Weston, terribly burned that day, became a national hero for his courage and his work for others.",
+   "Wrth aros i lanio yn Fitzroy, bomiwyd y llong Sir Galahad a lladdwyd dros ddeg ar hugain o filwyr y Gwarchodlu Cymreig. Daeth Simon Weston, a gafodd ei losgi’n ddifrifol y diwrnod hwnnw, yn arwr cenedlaethol am ei ddewrder a’i waith dros eraill.",
    ["person-simon-weston.html", "a-z.html#az-welsh-guards"], "o"),
 ]
 
