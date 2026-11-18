@@ -1,1 +1,0 @@
-=== SOURCE: https://collection.beta.fitz.ms/id/object/274453?format=txt FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'collection.beta.fitz.ms'. (_ssl.c:1081)>

@@ -1,5 +1,0 @@
-=== SOURCE: https://web.archive.org/web/2023/https://sacred-texts.com/neu/celt/mab/mab05.htm FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
-
-=== SOURCE: https://web.archive.org/web/2023/https://sacred-texts.com/neu/celt/mab/mab06.htm FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
-
-=== SOURCE: https://www.gutenberg.org/cache/epub/5160/pg5160-images.html FAILED HTTP Error 503: Service Unavailable

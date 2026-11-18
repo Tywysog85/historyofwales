@@ -1,3 +1,0 @@
-=== SOURCE: https://www.chch.ox.ac.uk/history FAILED HTTP Error 404: Not Found
-
-=== SOURCE: https://www.wolseymanuscripts.ac.uk/research/thomas-wolsey-and-books-cardinal-college-oxford FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>

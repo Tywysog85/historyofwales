@@ -1,4 +1,0 @@
-=== SOURCE: https://openlibrary.org/works/OL7910112W?mode=all FAILED <urlopen error [Errno 104] Connection reset by peer>
-
-=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
-https://viewer.library.wales/4396205#?c=0&m=0&s=0&cv=14&xywh=230,20,3777,3918

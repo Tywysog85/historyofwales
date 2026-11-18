@@ -1,3 +1,0 @@
-=== SOURCE: https://www.upi.com/Archives/1990/06/10/Worlds-oldest-man-dies-at-112/4622644990400/ FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://www.grg-supercentenarians.org/validated-supercentenarian-deaths-in-1990/ FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>

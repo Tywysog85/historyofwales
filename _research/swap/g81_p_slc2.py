@@ -1,1 +1,0 @@
-E = [("R", "slate_cy.py", "a fygythiai’r fargen a gafael y dynion ar eu craig eu hunain.[[cite:sl-wiki-decline]]", "a fygythiai’r fargen a gafael y dynion ar eu craig eu hunain.[[cite:g12-pcw-lockout,pd-nt-strike]]")]

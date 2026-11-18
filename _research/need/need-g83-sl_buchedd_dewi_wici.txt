@@ -1,3 +1,0 @@
-=== SOURCE: https://biography.wales/pdf/s-DEWI-SAN-0600.pdf FAILED No module named 'pypdf'
-
-=== SOURCE: https://www.bbc.co.uk/news/uk-wales-31675424 FAILED HTTP Error 404: Not Found

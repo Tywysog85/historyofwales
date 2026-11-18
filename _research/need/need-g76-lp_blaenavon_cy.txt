@@ -1,5 +1,0 @@
-=== SOURCE: https://web.archive.org/web/20210124111413/https://eisteddfod.wales/archive/eisteddfod-winners/gold-medal-architecture-winners FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
-
-=== SOURCE: https://www.pontypool-and-blaenavon.co.uk/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.pontypool-and-blaenavon.co.uk'. (_ssl.c:1010)>
-
-=== SOURCE: https://www.visitblaenavon.co.uk/en/WorldHeritageSite/Blaenavon-World-Heritage-Centre.aspx FAILED HTTP Error 404: Not Found

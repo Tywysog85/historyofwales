@@ -1,7 +1,0 @@
-=== SOURCE: https://resources.hwb.gov.wales/VTC/chartism/eng/NewportRising/default.htm FAILED HTTP Error 400: One of the request inputs is out of range.
-
-=== SOURCE: https://archive.spectator.co.uk/article/4th-may-1839/7/at-llanidloes-in-montgomeryshire-several-persons-c
-TITLE: 
-
-
-=== SOURCE: https://www.brh.org.uk/site/tag/llanidloes FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>

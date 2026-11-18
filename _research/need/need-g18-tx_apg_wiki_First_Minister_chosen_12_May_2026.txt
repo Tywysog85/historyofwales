@@ -1,3 +1,0 @@
-=== SOURCE: https://www.itv.com/news/wales/2026-05-11/rhun-ap-iorwerth-set-to-be-chosen-as-first-minister FAILED The read operation timed out
-
-=== SOURCE: https://news.sky.com/story/plaid-cymru-leader-rhun-ap-iorwerth-named-first-minister-of-wales-after-labour-humbled-13543167 FAILED HTTP Error 403: Forbidden

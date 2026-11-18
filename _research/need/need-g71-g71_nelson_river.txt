@@ -1,5 +1,0 @@
-=== SOURCE: https://www.thecanadianencyclopedia.ca/en/article/nelson-river
-TITLE: 
-
-
-=== SOURCE: https://www.heritage.nf.ca/articles/exploration/trepassey.php FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>

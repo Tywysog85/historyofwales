@@ -1,4 +1,0 @@
-=== SOURCE: https://vindolanda.csad.ox.ac.uk/ FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
-
-=== SOURCE: https://archive.org/advancedsearch.php?q=Eburaci+AND+Vindolanda&fl%5B%5D=identifier&fl%5B%5D=title&rows=50&output=json
-{"responseHeader":{"status":0,"QTime":647,"params":{"query":"(text:Eburaci OR text:Eburaci OR text__reviews:Eburaci) AND (text:Vindolanda OR text:Vindolanda OR text__reviews:Vindolanda)","qin":"Eburaci AND Vindolanda","fields":"identifier,title","wt":"json","rows":50,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}

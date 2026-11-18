@@ -1,7 +1,0 @@
-=== SOURCE: https://web.archive.org/web/2024/http://www.llechicymru.info/index.english.htm FAILED skipped: web.archive.org keeps failing
-
-=== SOURCE: https://archive.org/advancedsearch.php?q=%22slate+duty%22+AND+1831&fl%5B%5D=identifier&fl%5B%5D=title&rows=50&output=json
-{"responseHeader":{"status":0,"QTime":627,"params":{"query":"(text:"slate duty" OR text:"slate duty" OR text__reviews:"slate duty") AND (text:1831 OR text:1831 OR text__reviews:1831)","qin":""slate duty" AND 1831","fields":"identifier,title","wt":"json","rows":50,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}
-
-=== SOURCE: https://archive.org/advancedsearch.php?q=Hamburg+AND+fire+AND+1842+AND+slate&fl%5B%5D=identifier&fl%5B%5D=title&rows=50&output=json
-{"responseHeader":{"status":0,"QTime":114,"params":{"query":"(text:Hamburg OR text:Hamburg OR text__reviews:Hamburg) AND (text:fire OR text:fire OR text__reviews:fire) AND (text:1842 OR text:1842 OR text__reviews:1842) AND (text:slate OR text:slate OR text__reviews:slate)","qin":"Hamburg AND fire AND 1842 AND slate","fields":"identifier,title","wt":"json","rows":50,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}

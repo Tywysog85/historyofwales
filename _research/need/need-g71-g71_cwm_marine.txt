@@ -1,3 +1,0 @@
-=== SOURCE: https://coflein.gov.uk/en/site/80052/ FAILED skipped: coflein.gov.uk keeps failing
-
-=== SOURCE: https://cwm-waunlwyd.gwentheritage.org.uk/content/catalogue_item/tirzah-after-the-fire-of-1916 FAILED HTTP Error 403: Forbidden

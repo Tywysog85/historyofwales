@@ -1,5 +1,0 @@
-=== SOURCE: https://www.coflein.gov.uk/en/site/302689/details/CADFAN+STONE,+ST+CADFAN'S+CHURCH,+TYWYN/ FAILED The read operation timed out
-
-=== SOURCE: https://www.coflein.gov.uk/en/site/43861/details/ST+CADFAN'S+CHURCH,+TYWYN;TOWYN/ FAILED The read operation timed out
-
-=== SOURCE: https://web.archive.org/web/20160303223256/http://www.coflein.gov.uk/en/site/43861/details/ST+CADFAN'S+CHURCH,+TYWYN;TOWYN/ FAILED <urlopen error timed out>

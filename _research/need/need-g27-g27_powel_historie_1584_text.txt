@@ -1,5 +1,0 @@
-=== SOURCE: https://quod.lib.umich.edu/cgi/t/text/text-idx?c=eebo;cc=eebo;idno=A17946.0001.001;q1=Madoc;rgn=div1;view=reslist;type=simple FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://quod.lib.umich.edu/e/eebo/A17946.0001.001?view=toc FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://ota.bodleian.ox.ac.uk/repository/xmlui/handle/20.500.12024/A17946 FAILED <urlopen error timed out>

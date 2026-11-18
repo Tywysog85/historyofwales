@@ -1,3 +1,0 @@
-=== SOURCE: https://www.gutenberg.org/ebooks/610.txt.utf-8 FAILED HTTP Error 503: Service Unavailable
-
-=== SOURCE: https://www.gutenberg.org/files/610/610-0.txt FAILED HTTP Error 503: Service Unavailable

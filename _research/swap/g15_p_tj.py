@@ -1,6 +1,0 @@
-R = [
-("AllMusic has called his voice a “full-throated, robust baritone”, though Jones says that as a young man he sang tenor. In the years after It’s Not Unusual came 36 top 40 hits in Britain and 19 in America, Green, Green Grass of Home and Delilah among them.[[cite:mx-tomjones2-wiki]]",
- "As a young man he could reach a top C, and though his voice has deepened with the years, ‘what you lose on the top end,’ he has said, ‘you gain on the bottom end.’[[cite:g15-bbc-tjvoice]] In a career of fifty years he sold 150 million albums, with hits from It’s Not Unusual to What’s New Pussycat? and Delilah.[[cite:g15-bbc-tjdid]]"),
-("Mae AllMusic wedi galw ei lais yn fariton llawn a chadarn, er bod Jones yn dweud mai tenor a ganai pan oedd yn ddyn ifanc. Yn y blynyddoedd wedi It’s Not Unusual daeth 36 o ganeuon yn 40 uchaf Prydain a 19 yn America, Green, Green Grass of Home a Delilah yn eu plith.[[cite:mx-tomjones2-wiki]]",
- "Yn ddyn ifanc gallai gyrraedd C uchaf, ac er i’w lais ddyfnhau gyda’r blynyddoedd, ‘yr hyn a gollwch ar y brig,’ meddai, ‘a enillwch ar y gwaelod.’[[cite:g15-bbc-tjvoice]] Mewn gyrfa o hanner can mlynedd gwerthodd 150 miliwn o albymau, gyda chaneuon llwyddiannus o It’s Not Unusual i What’s New Pussycat? a Delilah.[[cite:g15-bbc-tjdid]]"),
-]

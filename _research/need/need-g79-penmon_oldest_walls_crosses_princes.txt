@@ -1,3 +1,0 @@
-=== SOURCE: https://cadw.wales.gov.uk/daysout/penmonstseiriolswell/?lang=en FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
-
-=== SOURCE: https://web.archive.org/web/20070321090338/http://www.undeb.org.uk/seiriol.htm FAILED skipped: web.archive.org keeps failing
