@@ -1,0 +1,47 @@
+=== SOURCE: https://battlefields.rcahmw.gov.uk/wp-content/uploads/2017/02/Kidwelly-1258-Gildas-2013.pdf FAILED No module named 'pypdf'
+
+=== SOURCE: https://meysyddbrwydro.cbhc.gov.uk/wp-content/uploads/2017/02/Kidwelly-1258-Gildas-2013.pdf FAILED No module named 'pypdf'
+
+=== SOURCE: https://coflein.gov.uk/en/search?term=Kidwelly%20battle%201258
+TITLE: Search - Coflein
+Search - Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Search
+Show
+10 25 50 75 100
+per page
+Map View
+2
+Site
+0
+Archives
+Site Advanced Search
+You have no advanced search rows. Add one by clicking the '+ Add Row' button
++ Add Row Search
+Reset
+Loading Filter Panel
+Sort
+Relevance Title (Ascending) Title (Descending) NPRN (Ascending) NPRN (Descending)
+Online Images Only
+NPRN: 404729
+Carmarthen Bridge, Battle in 1258
+BATTLE SITE
+Medieval
+Carmarthenshire
+0
+0
+NPRN: 405201
+Cilgerran, site of Battle
+BATTLE SITE
+Medieval
+Pembrokeshire
+0
+0

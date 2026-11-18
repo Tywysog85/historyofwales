@@ -1,0 +1,109 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3815
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+3815
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+31/03/1983
+Date of Amendment
+Name of Property
+Caernarfon Town Wall
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Caernarfon
+Town
+Caernarfon
+Locality
+Walled town
+Easting
+247931
+Northing
+362532
+Street Side
+Location
+Enclosing the old town on the N side of Caernarfon Castle.
+Description
+Broad Class
+Defence
+Period
+History
+The borough of Caernarfon was established by Edward I of England under the Statute of Wales in 1284. It was the centre of government for N Wales and was protected by the erection of the Town Wall, with Caernarfon Castle at its S end. The construction of the Town Wall had begun in 1283 in conjunction with the building of Caernarfon Castle, probably under the direction of James of St George who was architect of the castle. Masonry work on the first phase of the Town Wall was completed by 1285, re-using some stone from Segontium Roman fort. The Town Wall was badly damaged in the native uprising of 1294 and were restored and improved in 1295 at a cost of £1195. The wall walk and towers were further repaired in 1309-12. Of other entrances, only a single postern gate has survived intact, the Greengate to the SE. Former posterns on the W side are infilled and can be seen in the W wall of the church of St Mary and gable end of the police station. Another postern, the Water Gate at the end of Castle Ditch, has been altered. Further openings facing Bank Quay, from Church Street, Market Street and Northgate Street, are later insertions. The bell tower at the NW corner was converted for ecclesiastical use as accommodation for the chaplain of the church of St Mary, built 1307-16. The Bath Tower facing the Promenade was converted in 1823 when the Earl of Uxbridge created public baths on the site of the present 11-17 Church Street, part of a scheme to attract visitors to the town, when the upper stage of the Bath Tower became a reading room. The main E and W entrances survive substantially intact (are listed as separate items).
+Exterior
+High coursed rubble-stone wall in several straight sections forming an irregular plan and a circuit approximately 730m long, with 2 gate houses (listed as separate items) and eight 2-stage round towers contrasting with the polygonal towers of the castle. The quality of masonry in the wall is variable, accounted for by various repairs and restorations. The towers have mainly open gorges and were originally crossed by timber bridges, one of which has been repaired on the NE side. The upper stages of the towers have arrow loops, while the embattled parapet, where it survives, has similar loops to the merlons. The walls have regular brattice slots. At the SE end the wall has been demolished across Castle Ditch and begins on its N side, where on the inner side facing Hole-in-the-Wall Street stone steps to the wall walk survive at high level, and where there is a postern gate, known as the Greengate, under a 2-centred arch with portcullis slot. The adjacent tower has a shouldered lintel to a fireplace in the upper stage. The wall, with 2 towers and the East Gate to High Street, continues on a high bank, around to the N side facing Bank Quay. The NE tower survives to the full height of its battlements and has stone steps on the inner side. A skewed archway has been inserted leading to Northgate Street. Further W, an inserted segmental arch spans a double-carriageway entrance to Market Street, while the tower on its W side also retains stone steps. A lower segmental arch leads to Church Street immediately to the E of the church.
+On the NW side the church of St Mary is integral with the Town Wall and its NW, or Bell Tower, houses the vestry, while its upper storey served as a priest's dwelling. Facing N it has a 2-light Tudor window under a hoodmould, with sunk spandrels, while the W face has a plainer 2-light window in the upper stage. On the parapet is a gabled bellcote. A blocked former postern gate is on the return facing the promenade, incorporated into the church. The next tower facing the promenade is the Bath Tower, which has early C19 detail in connection with the baths established in 1823. It has its doorway in the S side facing the Promenade, which has a pointed arch with studded boarded door and Y-tracery overlight. In the N and S faces the upper stage has restored 3-light mullioned and transomed windows incorporating iron-frame casements, and restored embattled parapet. A 2-storey projection with parapet is built behind. At the W end of the High Street is the former gatehouse known as Porth-yr-Aur, beyond which there is a single tower behind the former jail. The tower is enclosed at the rear by a late C19 wall with segmental arch flanked by small-pane windows under lintels. Further S is a segmental arch across Castle Ditch, on the S side of which the reveal and part of the keyed arch of an earlier gateway is visible, while the wall abutting the castle is an addition of 1326.
+Interior
+Reason for designation
+Listed grade I, the medieval Town Wall has survived to almost the complete extent of the original circuit, defining the medieval town, and with Caernarfon Castle is of national significance in the survival of a medieval garrison town.
+Scheduled Ancient Monument CN 034.
+World Heritage Site.
+Sources
+Gwynedd Record Office, XM maps 1398/1, plan of Caernarfon, 1810;,
+Jones, W.H., Old Karnarvon, 1881, p 98;,
+RCAHM Wales, An Inventory of the Ancient Monuments in Caernarvonshire, ii, 1960, pp 150-6;,
+Taylor, Arnold, Caernarfon Castle and Town Walls, 5th edition 2001;,
+Wood, John, Plan of the Town of Caernarvon, 1834.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3843
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+3843
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+10/08/1953
+Date of Amendment
+Name of Property
+Statue of David Lloyd George
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Caernarfon
+Town
+Caernarfon
+Locality
+Caernarfon
+Easting
+247892
+Northing
+362662
+Street Side
+Location
+On the terrace on the W side of Castle Square, opposite the castle.
+Description
+Broad Class
+Commemorative
+Period
+History
+David Lloyd George (1863-1945) was a world statesman and one of the most important British politicians of the C20. Born in Manchester, he was raised at Llanystumdwy, Caernarfonshire. He entered Parliament as Liberal MP for Caernarfon Boroughs in 1890 and continued to represent the constituency until 1945. Initially a spokesman for non-conformist and Welsh causes, he was subsequently appointed to a succession of ministerial posts, including President of the Board of Trade in 1905, and from 1908-15 Chancellor of the Exchequer. In the latter post he introduced national health insurance and old age pensions, the foundation of the Welfare State. He was Prime Minister 1916-22 and was a leading figure in the Versailles peace negotiations following World War I, and in the partition of Ireland. Lloyd George was elevated to the peerage in 1945 shortly before his death.
+The statue was erected in 1921 when Lloyd George was Prime Minister. It is by W. Goscombe John, and cast by A.B. Burton of Thames Ditton. The base is by J. Fletcher Ltd of Caernarfon.
+Exterior
+A full-length bronze statue on a square freestone granite base and stepped plinth. The base has inscriptions to the front and rear in English and Welsh. High relief bronze panels to the sides portray respectively the village school at Llanystumdwy and the Paris Peace Conference of 1919.
+Interior
+Reason for designation
+Listed for its social historical interest as commemorating one of the most important Welsh politicians of the C20, and as an important memorial statue by a prominent Welsh sculptor. It also makes an important contribution to the historic character of Castle Square and the setting of Caernarfon Castle.
+Sources
+Stephens, Meic, Oxford Companion to the Literature of Wales, 1986, pp 363-4.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export

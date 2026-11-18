@@ -1,0 +1,3 @@
+=== SOURCE: https://strollingguides.co.uk/books/southwales/places/chepstow.php FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+
+=== SOURCE: https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-3366-1/dissemination/HFL_FINAL_data/FINAL_data/documents/general/9403_1443.pdf FAILED No module named 'pypdf'

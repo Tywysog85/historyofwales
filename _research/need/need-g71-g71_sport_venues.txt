@@ -1,0 +1,169 @@
+=== SOURCE: https://www.glamorganwanderers.co.uk/history FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+
+=== SOURCE: https://www.realmadrid.com/en-US/the-club/history/stadium
+TITLE: REAL MADRID C.F. - ERROR
+REAL MADRID C.F. - ERROR
+¡Vaya! El sistema está en fuera de juego
+Lo sentimos, se ha producido un error. Estamos trabajando para solucionarlo lo antes posible.
+Inténtalo de nuevo más tarde.
+Oops! The system is offside
+Sorry, an error has occurred. We are working to fix it as soon as possible. Try again to see if the
+problem has been repaired.
+Error Code:18.e901002.1787693039.7f57cee
+
+=== SOURCE: https://www.excel.london/about FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://olympics.com/en/olympic-games/singapore-2010 FAILED The read operation timed out
+
+=== SOURCE: https://www.paralympic.org/sydney-2000
+TITLE: Sydney 2000
+SYDNEY 2000 PARALYMPIC GAMES
+After the tremendous success of Barcelona 1992, and the troublesome experiences of Atlanta 1996, the Sydney 2000 Paralympic Games got the Paralympic Movement back on the track with a sensational showcase of sport.
+The momentum of a highly successful Olympics transferred to the Paralympics, and astounding levels of competition, administration and public awareness raised the profile of the Paralympic Games to a new high.
+From an organisational point of the view, the Games were outstanding. The OCOG benefited from a number of shared resources with the Olympics. A record 1.2 million tickets were sold, and many spectators benefited from receiving excellent explanatory guides to classification.
+The Games attracted a record 3,871 Para athletes (2,883 men and 988 women) from 123 countries, greater than the number of athletes and countries that took part in the Munich 1972 Olympic Games. Para athletes took part in 550 medal events across 19 sports breaking more than 300 world and Paralympic records.
+SPORTS
+Imagen
+A total of 18 different sports were featured in Sydney, including 10 new powerlifting classes for women and seven new men’s and women’s athletics events.
+The full list: archery, Para athletics, boccia, cycling, equestrian, football 7-a-side, goalball, judo, Para powerlifting, sailing, shooting Para sport, Para swimming, table tennis, sitting volleyball, wheelchair basketball, wheelchair fencing, wheelchair rugby and wheelchair tennis.
+TORCH RELAY
+The relay event commenced with a lighting ceremony at Parliament House in Canberra on 5 October 2000, involved 920 torchbearers, each of whom carried the flame an average of 500m.
+The torch visited each capital city by air, as a Royal Australian Air Force Falcon 900 executive jet flew the Paralympic flame around Australia.
+OPENING CEREMONY
+Imagen
+ⒸLieven Coudenys
+The Sydney 2000 Opening Ceremony
+The spectacular Opening Ceremony on 18 October was a three-hour affair.
+One of Australia’s most decorated Paralympians, Louise Sauvage, lit the Paralympic cauldron, and pop princess Kylie Minogue entertained the fans with a virtuoso performance.
+MEDALS
+Imagen
+ⒸGetty
+Australia topped the medals table at their home Paralympics
+The host country Australia stole the show with an overall total of 149 medals including 63 golds. Great Britain kept pace, finishing second in the medal count, followed by Canada, Spain and the USA.
+OUTSTANDING PERFORMANCES
+In terms of sporting performance, Canadian Para swimmer Jessica Sloan won the most individual titles, topping the podium six times.
+Great Britain’s wheelchair racer Tanni Grey-Thompson also enjoyed notable success, winning four gold medals.
+Jason Wening, a double below-the-knee amputee swimmer from USA, won his third consecutive gold medal in the 400m freestyle, breaking his own world record in the process. He had not been beaten in the 400m in his category since 1991, when he first broke the world record.
+Jianxin Bian of China and Fatma Omar of Egypt took the first female Paralympic golds in powerlifting.
+After being a demonstration sport in Atlanta, wheelchair rugby made its full Games debut and won huge praise for its fast and physical style. USA edged out Australia 32-31 in a thrilling gold medal match.
+ATTENDANCE AND COVERAGE
+More than 2,300 media representatives attended and, for the first time, 100 hours of Paralympic sport was webcast to more than 103 countries, ensuring that those in territories where the Games were not shown on TV could still follow the action.
+The official Games website attracted an estimated 300 million hits during competition time.
+Nearly 1.2 million tickets were sold for the Games, a new record.
+CLOSING CEREMONY
+At the Closing Ceremony on 29 October, which featured live music and a showcase of the athletes’ achievements, IPC President Dr Bob Steadward said: “It came as a sheer delight, but no surprise, that you excelled yourselves in hosting our Paralympic athletes to an absolutely outstanding event.
+“Thank you Australia, for enhancing the profile of our athletes more than at any time in our history.”
+But the Games were not without controversy.
+It was discovered that members of the gold medal winning Spanish basketball team for athletes with an intellectual impairment did not meet the eligibility criteria.
+
+=== SOURCE: https://www.paralympic.org/beijing-2008
+TITLE: Beijing 2008
+The Beijing 2008 Paralympic Games were held from 6 to 17 September 2008. They drew global attention to the Paralympics for the first time and highlighted how the event could act as a catalyst to social inclusion.
+A total of 3,950 Para athletes (2,583 men and 1,367 women) representing 146 countries competed at the Games.
+Thanks to the Games, persons with disabilities in China now enjoy a better social status: more public attention, respect, improvement of social security, easier access to employment, better education opportunities, and much more.
+The Beijing 2008 Paralympic Games were the first edition of the Games to feature the new Paralympic logo after its introduction at the Athens 2004 Paralympic Games Closing Ceremony.
+Following the "One Bid, One City" agreement that was signed between the IPC and IOC in 2001, Beijing 2008 also marked the first Games whereby the Organising Committee had an obligation to stage the Paralympic Games, using the same venues, facilities and infrastructure.
+COMPETING NATIONS & ATHLETES
+Competition took place in 472 medal events (262 medal events for men, and 176 for women). There were 34 mixed events with requisite male and female athletes.
+Six NPCs took part for the first time: Burundi, Gabon, Georgia, Haiti, Montenegro and Serbia.
+Top Videos
+SPORTS
+Competition took place across 20 sports in: Para archery, Para athletics, boccia, Para cycling, Para equestrian, blind football, CP football, goalball, Para judo, Para powerlifting, Para rowing, Para sailing, shooting Para sport, Para swimming, Para table tennis, sitting volleyball, wheelchair basketball, wheelchair fencing, wheelchair rugby and wheelchair tennis.
+Para rowing saw its Paralympic debut at these Games.
+All sport competition was held at venues in Beijing, with the exception of Para sailing and Para equestrian, which took place in the cities of Qingdao and Hong Kong, respectively.
+OUTSTANDING PERFORMANCES
+Australia's S9 Para swimmer Matthew Cowdrey had the best individual performance earning five golds and three silver medals for the top spot on the athlete multi-medals table for the Games.
+South African S9 Para swimmer Natalie du Toit and Canadian T54 wheelchair racer Chantal Petitclerc were joint second on the multi-medals table with each athlete winning five golds from five events. At the closing ceremony du Toit was awarded the Whang Youn Dai Achievement Award, in recognition of her exemplary role in practicing the Paralympic motto "Spirit in Motion".
+Brazil's S5 Para swimmer Daniel Dias won the most medals of any athlete at the Games (four golds, four silvers and one bronze) and was the man to beat in the 'Water Cube', the Para swimming venue.
+In Para athletics Ireland's Jason Smyth was impressive setting new world records on his way to gold in the 100m and 200m T13 races.
+Dutch wheelchair tennis player Esther Vergeer collected her third consecutive Paralympic Games gold medal with victory in the women's singles, whilst Polish table tennis player Natalie Partyka competed in both the Olympic and Paralympic Games, taking Paralympic gold in the women's individual TT10 final.
+©Lieven Coudenys
+RESULTS
+China topped the medals tally for the second successive Paralympic Games winning 89 gold medals. Great Britain earned the second spot with 42 gold medals, followed by the United States with 36, Ukraine with 24, and Australia with 23.
+The Games saw a total of 279 new world records set, and a total of 339 Paralympic records broken.
+#
+Country
+Gold
+Silver
+Bronze
+1
+CHN
+89
+70
+52
+2
+GBR
+42
+29
+31
+3
+USA
+36
+35
+28
+4
+UKR
+24
+18
+32
+5
+AUS
+23
+29
+27
+View More
+TORCH RELAY
+The Paralympic Torch Relay Launch Ceremony took place on 28 August 2008 at the Temple of Heaven and was lit by Chinese Premier Wen Jiabao. Originally built between 1406 and 1420, the UNESCO World Heritage Site was renovated and restored at a cost of EUR 3.8M in preparation for the Beijing 2008 Paralympic Games. It is one of the 60 tourist attractions in Beijing that have been made accessible to people with a disability, just in time for the Games.
+The relay took place over 10 days with 850 torchbearers transporting the Paralympic Flame across 11 Chinese provinces, regions and municipalities.
+The flame travelled along two routes - the "Ancient China" route covered the historic cities of Xi'an, Hohhot, Changsha, Nanjing and Luoyang, while the "Modern China" route took in Shenzhen, Wuhan, Shanghai, Qingdao and Dalian.
+The official torch relay had been planned to travel on an international route after the creation of the Paralympic Flame including the future Paralympic Games' host cities (London, Vancouver and Sochi). However, due to a devastating earthquake that struck China in May 2008, the international route was cancelled.
+OPENING CEREMONY
+The 90,000 seat Bird's Nest Stadium staged the spectacular Beijing 2008 Paralympics Opening Ceremony on 6 September 2008 which included 4,813 performers.
+Three-time Paralympic champion in men's high jump and Paralympian Ambassador Hou Bin lit the Paralympic cauldron in sensational style, climbing a rope to the roof of the Bird's Nest using nothing but the strength in his arms.
+The ceremony incorporated the themes of 'One World, One Dream' and 'Transcendence, Integration, Equality'.
+Guinea was the first National Paralympic Committee to walk in the Athlete's Parade. Rather than Latin letters to determine the sequence, Simplified Chinese, a writing system based on characters not letters, was used with the order based on the number of strokes needed to write the first character for the country.
+Following this and the artistic elements of the Ceremony, the Games were officially opened by Hu Jintao, President of the People's Republic of China.
+CLOSING CEREMONY
+The Beijing 2008 Paralympics Closing Ceremony took place on 17 September and featured about 2,000 performers. The theme of the ceremony was 'A Letter to the Future'.
+The London Organising Committee, the host of the 2012 Paralympic Games, staged an eight-minute performance to show how sport can promote the Paralympic Movement and positively influence young people's lives.
+©Lieven Coudenys
+ATTENDANCE AND COVERAGE
+The Games saw 1.82 million tickets sold and a further 1.62 million tickets provided to children, education and community groups. The Opening and Closing Ceremonies were sold out, as were all Para swimming events and most Para athletics sessions.
+With 64 rights holders covering 80 countries from all five continents, the Beijing Games had more TV coverage than any previous Games. A cumulated audience of 3.8 billion watched the Games and the total broadcasting time increased by 200 per cent compared to the Athens 2004 Paralympic Games.
+China's CCTV and BTV broadcast 22 hours of coverage daily on different channels. This included live programming, as well as news.
+Following its launch prior to Beijing 2008, there was live sporting action broadcast on the IPC's YouTube channel. This gave those without access to TV coverage the opportunity to watch the event online.
+A total of 5,611 media representatives covered the Beijing 2008 Paralympic Games.
+LEGACY
+Winning the right to host the Games acted as a trigger for the Chinese government to improve the lives of persons with disabilities and protect their rights as equal members of society.
+To meet the requirements of the Paralympics, new legislation on the building of accessible facilities was passed. In the seven years leading up to the Games, RMB 1 billion – equivalent to EUR 124 million and the sum of the last 20 years' investment – was spent on making 14,000 facilities, including roads, transport hubs and public buildings, accessible throughout China.
+More than RMB 67 million was spent making 60 of the country's most popular tourist destinations accessible including the Great Wall and Forbidden City, both UNESCO World Heritage sites.
+At the Badaling section of the Great Wall, some 70 km north of Beijing, a 180m ramp was constructed along with a lift with double doors to allow wheelchair users to enter from one side and leave from the other.
+In the Forbidden City a lift was installed at the Wumen Tower which has nearly 100 steps and at Taihedian, Zhonghedian and Baohedian stairlifts for wheelchairs were introduced.
+On 1 July 2008, the revised Law of the People's Republic of China on the Protection of People with a Disability came into force, having been adopted by the National People's Congress Standing Committee months earlier. The law noted that state and society should take measures to improve accessible facilities and promote accessible information, in order to enable equal participation in social life for people with an impairment.
+China was also among the first signatories of the UN Convention on the Rights of Persons with Disabilities – the first international human rights treaty – that came into effect on 3 May 2008.
+Medals
+The medals for the Beijing 2008 Paralympic Games were designed with the concepts of "One World, One Dream" and "Two Games, Equal Splendor". The Paralympic and Olympic medals shared similar design concepts. The front side of the medals feature the Beijing 2008 Paralympic Games emblem in the centre, surrounded by a ring of jade separating the central medallion from the rim. The reverse face contains the symbol of the Paralympic Movement along with the words "Beijing 2008" in braille. The name of the discipline in which the medal was won is written below the symbol. The reverse side of the medal is also engraved with "Beijing 2008 Paralympic Games" in Chinese and English.
+View More
+Mascot
+Meet Fu Niu Lele – the Beijing 2008 Paralympic Mascot. Fu Niu Lele, the mascot of the Beijing 2008 Paralympic Summer Games, is known for its brightly coloured coat and friendly personality. Its name literally means "Good Luck! (Fu) - Cow (Niu) - Happiness (Lele)", reflecting its cheerful nature. The design of Fu Niu Lele was created by a professor from Tsinghua University's Academy of Arts and Design. Wu GuanYing selected a cow as a mascot because he grew up on a farm and saw how cows are gentle and formed bonds with people. The cow symbolises the bond between humans and nature, evidenced by artwork depicting cows in the countryside throughout history.
+View More
+Beijing 2008 News
+View more
+Beijing 2008
+Where are they now: Jessica Galli
+19-time Paralympic medallist Jessica Galli talks post retirement
+Beijing 2008
+Beijing 2008: 10 years on
+A look back at one of most iconic moments in Paralympic history
+IPC
+IPC Athletes' Council members speak at Council of Europe event
+The closing event of the European Union-Council of Europe joint project “Sport For All: Promoting Inclusion and Combating Discrimination Against Persons with Disabilities” took place on 23-24 June 2026
+LA28
+Ottobock becomes LA28 Paralympic supporter
+The partnership highlights a shared commitment to expanding access to sport, from grassroots participation to Paralympic excellence
+Rowing
+Pride Month: Lauren Rowles on identity, disability and self-acceptance
+From feeling “very different” growing up to becoming a history-maker, Rowles shared her journey of self-acceptance and her role as an advocate for inclusion
+Wheelchair Tennis
+ITF transforms into World Tennis
+World Tennis has introduced a long-term vision focused on sustainable growth and greater accessibility
