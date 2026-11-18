@@ -1,10 +1,10 @@
 name: Build and deploy to GitHub Pages
 
+# Since 18 Nov 2026 Cloudflare Pages builds and publishes the site itself from main (tools/cloudflare_build.sh, started
+# every two hours by the "historyofwales-publish" Worker; SKILLS.md, "Cloudflare builds"). So this workflow no longer runs
+# on every push. The daily run keeps the quiz Worker, src/added.json and IndexNow up to date; run it by hand
+# ("Run workflow") to put the site up from GitHub as a fallback.
 on:
-  push:
-    branches: [main]
-    # Notes and research files are not part of the site: no deploy for them alone (18 Nov 2026).
-    paths-ignore: ["**.md", "_research/**", "tools/*_in.json", "tools/*_request.json"]
   schedule:
     - cron: "15 4 * * *"   # rebuild every morning so the news feed carries the day's anniversaries
   workflow_dispatch:
@@ -139,7 +139,7 @@ jobs:
       # addresses answered.
       - name: Put the site on Cloudflare Pages
         id: cloudflare
-        if: env.CF_TOKEN != '' && github.ref == 'refs/heads/main'
+        if: env.CF_TOKEN != '' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: tools/cloudflare_pages.sh main
         env:
