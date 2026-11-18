@@ -84,7 +84,7 @@ CITES["lp-llechcaverns-wiki"] = wp("Llechwedd Slate Caverns", "Llechwedd_Slate_C
 
 LONG["llechwedd"] = dict(
     en=[
-        "Llechwedd stands on the edge of Blaenau Ffestiniog, whose name means the uplands of Ffestiniog. It has been a quarry since 1846 and still makes slate on a small scale, and its caverns are often ranked among the five best visitor attractions in Wales.[[cite:lp-llechwedd-wiki,lp-blaenau-wiki]]",
+        "Llechwedd stands on the edge of Blaenau Ffestiniog, described in 1873 as the “slate city”. Its slate mines still belong to J. W. Greaves & Sons, today the only large-scale slate producer in Blaenau and the only maker of blue-grey slate in the UK, and its old chambers are now open to visitors.[[cite:g76-llechi-ffestiniog,g76-dp-llechhydro,g76-indy-caverns]]",
         "|| Opened | 1846[[cite:lp-llechwedd-wiki]]",
         "|| At its peak | 23,788 tons of slate and 513 men, 1884[[cite:lp-llechwedd-wiki]]",
         "|| Slate Caverns | Opened 1972[[cite:lp-llechwedd-wiki,lp-llechcaverns-wiki]]",
@@ -104,12 +104,12 @@ LONG["llechwedd"] = dict(
         "When the demand for slate fell steeply in the 1960s, Llechwedd opened its Slate Caverns in 1972. The Miners’ Tramway took visitors 800 metres underground, and in 1976 the caverns won the top award of the British Tourist Authority.[[cite:lp-llechwedd-wiki,lp-llechcaverns-wiki]]",
         "The Deep Mine followed in 1979, reached by the steepest narrow-gauge passenger railway in Britain, at a slope of 1 in 1.8, which carries visitors more than 500 feet below ground.[[cite:lp-llechcaverns-wiki]]",
         "## A Welsh town",
-        "In 2011, 78.6% of the people of Blaenau spoke Welsh. In the Second World War the National Gallery kept its art treasures safe in one of the town’s mines, and the poet Gwyn Thomas, National Poet for Wales from 2006 to 2008, is among its notable people.[[cite:lp-blaenau-wiki]]",
+        "In 2021 three in every four people of Bro Ffestiniog spoke Welsh. In the Second World War the National Gallery hid its paintings in the Manod slate mine near the town, and the poet Gwyn Thomas, National Poet of Wales in 2006, grew up in Blaenau and wrote of the town that “grew on a slate”.[[cite:g23-gwynedd-census2021,g23-nationalgallery-manod,g76-lsw-gwynthomas,g76-llechi-ffestiniog]]",
         "## Visiting",
         "Today the old chambers hold Bounce Below, giant trampolines deep underground, and Zip World Caverns, the world’s largest fully underground zip line course. In 2019 S4C filmed Y Siambr at Bounce Below, the world’s first underground game show.[[cite:g76-indy-caverns,g76-dp-siambr]]",
     ],
     cy=[
-        "Saif Llechwedd ar gyrion Blaenau Ffestiniog, enw sy’n golygu ucheldiroedd Ffestiniog. Bu’n chwarel ers 1846 ac mae’n dal i gynhyrchu llechi ar raddfa fach, ac mae ei cheudyllau’n aml ymhlith pum atyniad ymwelwyr gorau Cymru.[[cite:lp-llechwedd-wiki,lp-blaenau-wiki]]",
+        "Saif Llechwedd ar gyrion Blaenau Ffestiniog, a ddisgrifiwyd yn 1873 fel “dinas y llechi”. Mae ei mwyngloddiau llechi’n dal yn eiddo i J. W. Greaves a’i Feibion, unig gynhyrchydd llechi mawr Blaenau heddiw a’r unig un yn y Deyrnas Unedig sy’n gwneud llechi glas-llwyd, ac mae ei hen siambrau bellach ar agor i ymwelwyr.[[cite:g76-llechi-ffestiniog,g76-dp-llechhydro,g76-indy-caverns]]",
         "|| Agorwyd | 1846[[cite:lp-llechwedd-wiki]]",
         "|| Ar ei hanterth | 23,788 tunnell o lechi a 513 o ddynion, 1884[[cite:lp-llechwedd-wiki]]",
         "|| Ceudyllau Llechi | Agorwyd 1972[[cite:lp-llechwedd-wiki,lp-llechcaverns-wiki]]",
@@ -129,7 +129,7 @@ LONG["llechwedd"] = dict(
         "Pan gwympodd y galw am lechi’n serth yn y 1960au, agorodd Llechwedd ei Cheudyllau Llechi yn 1972. Âi Tramffordd y Chwarelwyr ag ymwelwyr 800 metr dan ddaear, ac yn 1976 enillodd y ceudyllau brif wobr Bwrdd Croeso Prydain.[[cite:lp-llechwedd-wiki,lp-llechcaverns-wiki]]",
         "Dilynodd y Pwll Dwfn yn 1979, a’i gyrraedd ar y rheilffordd deithwyr gul fwyaf serth ym Mhrydain, ar lethr o 1 mewn 1.8, sy’n cludo ymwelwyr dros 500 troedfedd dan ddaear.[[cite:lp-llechcaverns-wiki]]",
         "## Tref Gymraeg",
-        "Yn 2011 roedd 78.6% o bobl Blaenau yn siarad Cymraeg. Yn yr Ail Ryfel Byd cadwodd yr Oriel Genedlaethol ei thrysorau celf yn ddiogel yn un o fwyngloddiau’r dref, ac mae’r bardd Gwyn Thomas, Bardd Cenedlaethol Cymru o 2006 hyd 2008, ymhlith ei phobl nodedig.[[cite:lp-blaenau-wiki]]",
+        "Yn 2021 roedd tri o bob pedwar o bobl Bro Ffestiniog yn siarad Cymraeg. Yn yr Ail Ryfel Byd cuddiodd yr Oriel Genedlaethol ei lluniau yn chwarel lechi Manod ger y dref, a magwyd y bardd Gwyn Thomas, Bardd Cenedlaethol Cymru yn 2006, ym Mlaenau, ac ysgrifennodd am y dref a dyfodd “ar y llechen”.[[cite:g23-gwynedd-census2021,g23-nationalgallery-manod,g76-lsw-gwynthomas,g76-llechi-ffestiniog]]",
         "## Ymweld",
         "Heddiw mae’r hen siambrau’n dal Bounce Below, trampolinau anferth ymhell dan ddaear, a Zip World Caverns, cwrs gwifrau sip cwbl danddaearol mwyaf y byd. Yn 2019 ffilmiodd S4C Y Siambr yn Bounce Below, sioe gemau danddaearol gyntaf y byd.[[cite:g76-indy-caverns,g76-dp-siambr]]",
     ])

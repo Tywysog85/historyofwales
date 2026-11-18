@@ -399,7 +399,7 @@ PAGES["burial"] = dict(pEn=[
     "## Glastonbury, 1191",
     "Gerald of Wales tells that King Henry II had heard from an old Welsh poet where Arthur was buried, and that in 1191 the monks of Glastonbury dug between two old stone pyramids in their graveyard. Deep down they found a hollowed oak trunk, and above it a lead cross with the words, in Latin, ‘Here lies buried the famous King Arthur in the Isle of Avalon’. In the coffin were the great bones of a tall man, and the bones of a woman with a lock of golden hair, which Gerald says crumbled to dust when a monk took hold of it. Gerald saw the bones and the cross himself.[[cite:wt-gerald-burial]]",
     "## A royal tomb",
-    "The bones were laid in a black marble tomb before the high altar of the abbey, and in 1278 King Edward I and Queen Eleanor came to see them moved there with great ceremony, four years before Edward’s last war on Llywelyn ap Gruffudd.[[cite:wt-glastonbury-wiki]] The Welsh kept their own hope all the same: Arthur, the poets said, would come again.",
+    "In 1278 King Edward I and Queen Eleanor kept Easter at Glastonbury, and the bones of Arthur and his queen were shown to them and then solemnly laid in the presbytery behind the high altar of the abbey, four years before Edward’s last war on Llywelyn ap Gruffudd.[[cite:g83-vch-glastonbury]] The Welsh kept their own hope all the same: Arthur, the poets said, would come again.",
 ], pCy=[
     "|| Yn yr hen gerddi | Englynion y Beddau, yn Llyfr Du Caerfyrddin, tua 1250",
     "|| Agor y bedd | yn Glastonbury yn 1191, fel yr adrodda Gerallt Gymro",
@@ -408,7 +408,7 @@ PAGES["burial"] = dict(pEn=[
     "## Glastonbury, 1191",
     "Mae Gerallt Gymro yn adrodd i’r Brenin Harri II glywed gan hen fardd Cymreig ble roedd Arthur wedi’i gladdu, ac yn 1191 i fynachod Glastonbury gloddio rhwng dau hen byramid carreg yn eu mynwent. Yn ddwfn i lawr cawsant foncyff derwen wedi’i gafnu, ac uwch ei ben groes blwm a’r geiriau, yn Lladin, ‘Yma y gorwedd y Brenin Arthur enwog yn Ynys Afallon’. Yn yr arch roedd esgyrn mawr gŵr tal, ac esgyrn gwraig gyda chudyn o wallt euraid, a aeth yn llwch, medd Gerallt, pan gydiodd mynach ynddo. Gwelodd Gerallt yr esgyrn a’r groes ei hun.[[cite:wt-gerald-burial]]",
     "## Bedd brenhinol",
-    "Gosodwyd yr esgyrn mewn beddrod o farmor du o flaen allor fawr yr abaty, ac yn 1278 daeth y Brenin Edward I a’r Frenhines Eleanor i’w gweld yn cael eu symud yno â rhwysg mawr, bedair blynedd cyn rhyfel olaf Edward ar Lywelyn ap Gruffudd.[[cite:wt-glastonbury-wiki]] Cadwodd y Cymry eu gobaith eu hunain er hynny: dôi Arthur eto, meddai’r beirdd.",
+    "Yn 1278 cadwodd y Brenin Edward I a’r Frenhines Eleanor y Pasg yn Glastonbury, a dangoswyd esgyrn Arthur a’i frenhines iddynt, ac wedyn fe’u gosodwyd yn ddefodol yn y presbyteri y tu ôl i allor fawr yr abaty, bedair blynedd cyn rhyfel olaf Edward ar Lywelyn ap Gruffudd.[[cite:g83-vch-glastonbury]] Cadwodd y Cymry eu gobaith eu hunain er hynny: dôi Arthur eto, meddai’r beirdd.",
 ], people=["arthur", "gwenhwyfar", "gerallt-gymro"], links=[("story-arthur.html", "Arthur", "Arthur"), ("texts.html#poems-black", "Every poem of the Black Book", "Pob cerdd yn y Llyfr Du"), ("event-camlann.html", "Camlann", "Camlan")])
 
 PAGES["amaethon"] = dict(pEn=[

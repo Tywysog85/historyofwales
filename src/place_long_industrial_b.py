@@ -17,7 +17,7 @@ CITES["lp-library-cy"] = src("Wicipedia", "Wicipedia", "Llyfrgell Genedlaethol C
                           url="https://cy.wikipedia.org/wiki/Llyfrgell_Genedlaethol_Cymru", lang="cy")
 LONG["library"] = dict(
     en=[
-        "Llyfrgell Genedlaethol Cymru, the National Library of Wales, stands above Aberystwyth. It is the biggest library in Wales, with over 6.5 million books, and it keeps the Black Book of Carmarthen, the earliest surviving manuscript written entirely in Welsh.[[cite:lp-library-wiki]]",
+        "Llyfrgell Genedlaethol Cymru, the National Library of Wales, stands on Penglais Hill above Aberystwyth. As the legal deposit library of Wales it holds over six million texts, and it keeps the Black Book of Carmarthen, the earliest surviving manuscript written solely in Welsh.[[cite:g33-nlw-about,g22-walescom-nlw,g03-nlw-black,g03-indep-black]]",
         "|| Founded | Royal charter, 19 March 1907[[cite:g33-nlw-about,g33-gazette-1955]]",
         "|| Foundation stone | 1911[[cite:g33-gazette-1955,g22-walescom-nlw]]",
         "|| Legal deposit | Over six million texts[[cite:g22-walescom-nlw]]",
@@ -35,7 +35,7 @@ LONG["library"] = dict(
         "Entry to the Library is free, and many of its national treasures are shown in the Hengwrt exhibition room.[[cite:g33-nlw-about,g39-walescom-nlw]]",
     ],
     cy=[
-        "Saif Llyfrgell Genedlaethol Cymru uwchben Aberystwyth. Hi yw’r llyfrgell fwyaf yng Nghymru, gyda thros 6.5 miliwn o lyfrau, ac mae’n cadw Llyfr Du Caerfyrddin, y llawysgrif hynaf sydd wedi goroesi a ysgrifennwyd yn gyfan gwbl yn Gymraeg.[[cite:lp-library-wiki]]",
+        "Saif Llyfrgell Genedlaethol Cymru ar Riw Penglais uwchben Aberystwyth. Fel llyfrgell adnau cyfreithiol Cymru mae’n cadw dros chwe miliwn o destunau, ac mae ganddi Lyfr Du Caerfyrddin, y llawysgrif hynaf sydd wedi goroesi a ysgrifennwyd yn gyfan gwbl yn Gymraeg.[[cite:g33-nlw-about,g22-walescom-nlw,g03-nlw-black,g03-indep-black]]",
         "|| Sefydlwyd | Siarter frenhinol, 19 Mawrth 1907[[cite:g33-nlw-about,g33-gazette-1955]]",
         "|| Carreg sylfaen | 1911[[cite:g33-gazette-1955,g22-walescom-nlw]]",
         "|| Adnau cyfreithiol | Dros chwe miliwn o destunau[[cite:g22-walescom-nlw]]",

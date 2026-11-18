@@ -201,3 +201,92 @@ CITES["g83-wade-intro"] = dict(short=("Welsh Medieval Law", "Welsh Medieval Law"
     note=("No lawbook bearing Hywel’s name is older than the last quarter of the twelfth century; the earliest is the Latin Peniarth MS 28, with many Welsh terms left untranslated, and next comes Peniarth MS 29, the Black Book of Chirk; the Welsh books fall into three classes: those of Gwynedd, which name the King of Aberffraw, with references to Iorwerth ap Madog that show the book existed before his time; those whose preface names Morgeneu and his son Cyfnerth, which Owen called the Gwentian Code with no evidence for Gwent, and whose original seems to have been written in Powys by a man of Powys; and those of Blegywryd, which name the King of Dinefwr and Rhys ap Gruffudd and have a section on the seven bishop-houses of Dyfed; Harleian MS 4353 belongs to the Book of Cyfnerth and is, in Gwenogvryn Evans’s words, ‘the oldest and most important’ of its kind; Owen’s Anomalous Laws hold the additions made from the thirteenth to the sixteenth centuries; the Book of Cyfnerth alone is enough to give the student a door into early Welsh law and society.",
           "Nid oes llyfr cyfraith yn dwyn enw Hywel sy’n hŷn na chwarter olaf y ddeuddegfed ganrif; yr hynaf yw Peniarth 28, yn Lladin, gyda llawer o dermau Cymraeg heb eu cyfieithu, ac wedyn daw Peniarth 29, Llyfr Du’r Waun; syrth y llyfrau Cymraeg yn dri dosbarth: rhai Gwynedd, sy’n enwi brenin Aberffraw, gyda chyfeiriadau at Iorwerth ap Madog sy’n dangos bod y llyfr yn bod cyn ei amser; y rhai y mae eu rhagair yn enwi Morgeneu a’i fab Cyfnerth, a alwodd Owen yn Gwentian Code heb dystiolaeth dros Went, ac yr ymddengys i’w gwreiddiol gael ei ysgrifennu ym Mhowys gan Bowyswr; a rhai Blegywryd, sy’n enwi brenin Dinefwr a Rhys ap Gruffudd ac sydd ag adran ar saith esgobty Dyfed; perthyn Llawysgrif Harley 4353 i Lyfr Cyfnerth, ac yng ngeiriau Gwenogvryn Evans hi yw’r ‘hynaf a’r pwysicaf’ o’i bath; mae Anomalous Laws Owen yn cadw’r ychwanegiadau o’r drydedd ganrif ar ddeg hyd yr unfed ganrif ar bymtheg; mae Llyfr Cyfnerth ar ei ben ei hun yn ddigon i roi drws i’r myfyriwr i gyfraith a chymdeithas gynnar Cymru."),
     url="https://archive.org/stream/welshmedievallaw00howeuoft/welshmedievallaw00howeuoft_djvu.txt", lang="en")
+
+CITES["g83-vch-glastonbury"] = dict(short=("VCH Somerset II: Glastonbury", "VCH Gwlad yr Haf II: Glastonbury"), t="Houses of Benedictine monks: The abbey of Glastonbury",
+    by=("A History of the County of Somerset, vol. 2, pp. 82–99, Victoria County History, London, 1911; British History Online", "A History of the County of Somerset, cyf. 2, tt. 82–99, Victoria County History, Llundain, 1911; British History Online"),
+    note=("In 1278 Edward and Queen Eleanor kept Easter at Glastonbury; that week the remains of King Arthur and his queen were shown to the royal party and afterwards solemnly placed in wooden chests and laid in the presbytery behind the high altar.",
+          "Yn 1278 cadwodd Edward a’r Frenhines Eleanor y Pasg yn Glastonbury; yr wythnos honno dangoswyd gweddillion y Brenin Arthur a’i frenhines i’r osgordd frenhinol, ac wedyn fe’u gosodwyd yn ddefodol mewn cistiau pren a’u rhoi yn y presbyteri y tu ôl i’r allor fawr."),
+    url="https://www.british-history.ac.uk/vch/som/vol2/pp82-99", lang="en")
+
+CITES["g83-mj-cynddylan"] = dict(short=("The Death-Song of Cynddylan", "Marwnad Cynddylan"), t="The Death-Song of Cynddylan (MS NLW 4973), translation and notes",
+    by=("Mary Jones, Celtic Literature Collective (maryjones.us), after Jenny Rowland, Early Welsh Saga Poetry, 1990", "Mary Jones, Celtic Literature Collective (maryjones.us), ar ôl Jenny Rowland, Early Welsh Saga Poetry, 1990"),
+    note=("The poem speaks of Cynddylan’s brothers as ‘the young whelps of great Arthur, the mighty fortress’; according to Jenny Rowland it was likely composed in East Powys not long after Cynddylan’s death in 655.",
+          "Mae’r gerdd yn sôn am frodyr Cynddylan fel ‘cenawon Arthur fras, dinas dengyn’; yn ôl Jenny Rowland fe’i cyfansoddwyd yn ôl pob tebyg yn nwyrain Powys yn fuan ar ôl marw Cynddylan yn 655."),
+    url="https://www.maryjones.us/ctexts/cynddylan.html", lang="en")
+
+CITES["g83-bywg-fwyall"] = dict(short=("Y Bywgraffiadur: Hywel y Fwyall", "Y Bywgraffiadur: Hywel y Fwyall"), t="HOWEL ap GRUFFYDD, neu Syr HYWEL y FWYALL (bu farw c. 1381)",
+    by=("Thomas Jones Pierce, Y Bywgraffiadur Cymreig, 1953", "Thomas Jones Pierce, Y Bywgraffiadur Cymreig, 1953"),
+    note=("By tradition he led a body of Welshmen at Crécy (1346), gave great help in winning the battle and was made a knight banneret on the field; he was certainly at Poitiers, where his famous war-axe made a deep impression, though the article finds no ground for the belief that he took the French king prisoner; the Black Prince is said to have given the axe a place of honour, with food set before it daily and later given as alms, and Sir John Wynn of Gwydir says the ceremony lasted until Elizabeth’s time; about 1359 he became constable of Cricieth castle, where he spent his last years, and Iolo Goch describes life there in his day.",
+          "Yn ôl traddodiad bu’n bennaeth ar gorff o Gymry ym mrwydr Crécy (1346), bu ei gymorth yn fawr i ennill y frwydr, a gwnaed ef yn farchog-banerog ar faes y gad; yn sicr bu ym mrwydr Poitiers, lle gwnaeth ei fwyall-ryfel enwog argraff ddofn, er na wêl yr erthygl sail i’r gred iddo gymryd brenin Ffrainc yn garcharor; dywedir i’r Tywysog Du roi lle o anrhydedd i’r fwyell, gyda bwyd ger ei bron bob dydd a roddid wedyn yn elusen, a dywed Syr John Wynn o Wydir i’r seremoni bara hyd adeg Elisabeth; tua 1359 daeth yn gwnstabl castell Cricieth, lle treuliodd ei flynyddoedd olaf, ac mae Iolo Goch yn disgrifio’r bywyd yno yn ei ddydd."),
+    url="https://bywgraffiadur.cymru/article/c-HYWE-APG-1381", lang="cy")
+
+CITES["g83-dwb-nanmor-full"] = dict(short=("DWB: Dafydd Nanmor", "Y Bywgraffiadur: Dafydd Nanmor"), t="DAFYDD NANMOR, a 15th century poet of note",
+    by=("Ifor Williams, Dictionary of Welsh Biography, 1959", "Ifor Williams, Y Bywgraffiadur Cymreig, 1959"),
+    note=("He is named after the village of Nanmor near Beddgelert; he received patronage in South Wales in the homes of Rhys ap Maredudd of Tywyn near the mouth of the Teifi and his sons; he was the faithful eulogist of Edmund and Jasper Tudor; he turned a Latin stanza into englynion, his name is found written by himself in a Latin manuscript of Giraldus Cambrensis (NLW MS 3024C), and a computus in Peniarth MS 52 is in his hand; Whitland is said to be where he lies buried.",
+          "Fe’i henwyd ar ôl pentref Nanmor ger Beddgelert; cafodd nawdd yn y De yng nghartrefi Rhys ap Maredudd o’r Tywyn ger aber Teifi a’i feibion; ef oedd moliannwr ffyddlon Edmwnd a Siasbar Tudur; troes bennill Lladin yn englynion, ceir ei enw yn ei law ei hun mewn llawysgrif Ladin o waith Gerallt Gymro (LlGC 3024C), ac mae computus yn Llawysgrif Peniarth 52 yn ei law; dywedir mai yn Hendy-gwyn ar Daf y claddwyd ef."),
+    url="https://biography.wales/article/s-DAFY-NAN-1400", lang="en")
+
+_HOW = "https://historyofwales.cymru/en/library/"
+_HOWCY = "https://historyofwales.cymru/cy/llyfrgell/"
+_LIBLAW = ("Aneurin Owen, Ancient Laws and Institutes of Wales (1841), the Welsh beside Owen’s English; History of Wales library", "Aneurin Owen, Ancient Laws and Institutes of Wales (1841), y Gymraeg wrth ochr Saesneg Owen; llyfrgell History of Wales")
+_LIBREES = ("W. J. Rees, Lives of the Cambro British Saints (1853), the Latin beside Rees’s English; History of Wales library", "W. J. Rees, Lives of the Cambro British Saints (1853), y Lladin wrth ochr Saesneg Rees; llyfrgell History of Wales")
+
+CITES["g83-lib-law-v2-1"] = dict(short=("Laws of Hywel Dda: Venedotian Code", "Cyfraith Hywel: Dull Gwynedd"), t="The Venedotian Code, Book II: the laws of the country, part 1 (‘Here begin the laws of the women’)",
+    by=_LIBLAW,
+    note=("The laws of the women open the laws of the country: if a couple part before the end of the seventh year, everything is shared in two, the wife sharing and the husband choosing, down to the animals, the household furniture, the quern stones and the bedclothes; the three peculiars of a woman, her cowyll, her gowyn and her sarhaed, ‘cannot be taken from her for any cause’.",
+          "Cyfraith y gwragedd sy’n agor cyfraith y wlad: os ymwahana pâr cyn diwedd y seithfed flwyddyn, rhennir popeth yn ddau, y wraig yn rhannu a’r gŵr yn dewis, hyd at yr anifeiliaid, dodrefn y tŷ, meini’r felin law a’r dillad gwely; ni ellir dwyn tri phriod gwraig, ei chowyll, ei gowyn a’i sarhaed, oddi arni ‘am unrhyw achos’."),
+    url=_HOW + "cyfraith-hywel-v2-1", url_cy=_HOWCY + "cyfraith-hywel-v2-1", lang="en")
+
+CITES["g83-lib-law-d2-2"] = dict(short=("Laws of Hywel Dda: Dimetian Code", "Cyfraith Hywel: Dull Dyfed"), t="The Dimetian Code, Book II: the laws of the country, part 2 (‘Of women’)",
+    by=_LIBLAW,
+    note=("The wife of a free man can give her mantle, her shift, her shoes, her headcloth, her meal, her cheese, her butter and her milk without the advice of her husband, and she can lend all the furniture.",
+          "Gall gwraig gŵr rhydd roi ei mantell, ei chrys, ei hesgidiau, ei phenlliain, ei blawd, ei chaws, ei menyn a’i llaeth heb gyngor ei gŵr, a gall fenthyg holl ddodrefn y tŷ."),
+    url=_HOW + "cyfraith-hywel-d2-2", url_cy=_HOWCY + "cyfraith-hywel-d2-2", lang="en")
+
+CITES["g83-lib-law-g2-2"] = dict(short=("Laws of Hywel Dda: Gwentian Code", "Cyfraith Hywel: Dull Gwent"), t="The Gwentian Code, Book II: the laws of the country, part 2 (‘Gobyrs of women’)",
+    by=_LIBLAW,
+    note=("The Gwentian Code has its own laws of women: the wife of a privileged man can lend her shift, her mantle, her headcloth and her shoes without her husband’s consent, give her food and drink, and lend the furniture of the house freely.",
+          "Mae gan Ddull Gwent ei gyfraith ei hun ar wragedd: gall gwraig gŵr breiniol fenthyg ei chrys, ei mantell, ei phenlliain a’i hesgidiau heb ganiatâd ei gŵr, rhoi ei bwyd a’i diod, a benthyg dodrefn y tŷ yn ddi-rwystr."),
+    url=_HOW + "cyfraith-hywel-g2-2", url_cy=_HOWCY + "cyfraith-hywel-g2-2", lang="en")
+
+CITES["g83-lib-teilo"] = dict(short=("Book of Llandaf: Life of Teilo", "Llyfr Llandaf: Buchedd Teilo"), t="Chapter III: the Life of Teilo and the privilege of Teilo",
+    by=("W. J. Rees, The Liber Landavensis (1840), the Latin beside Rees’s English; History of Wales library", "W. J. Rees, The Liber Landavensis (1840), y Lladin wrth ochr Saesneg Rees; llyfrgell History of Wales"),
+    note=("Teilo, Dewi and Padarn were raised to be bishops at Jerusalem and given three gifts: Padarn a staff and a choral cap of precious silk, Dewi a wonderful altar, and Teilo a bell sweeter than any organ, which sounded every hour without anyone moving it.",
+          "Dyrchafwyd Teilo, Dewi a Phadarn yn esgobion yn Jerwsalem a chawsant dair rhodd: Padarn ffon a chap côr o sidan gwerthfawr, Dewi allor ryfeddol, a Theilo gloch felysach na’r un organ, a ganai bob awr heb i neb ei symud."),
+    url=_HOW + "liber-landavensis-3", url_cy=_HOWCY + "liber-landavensis-3", lang="en")
+
+CITES["g83-lib-padarn"] = dict(short=("Lives of the Welsh Saints: Padarn", "Bucheddau’r Saint: Padarn"), t="The Life of Saint Padarn",
+    by=_LIBREES,
+    note=("Dewi, Padarn and Teilo went to Jerusalem and were ordained by the patriarch; Padarn had a twofold present, a staff and a coat woven throughout, and they came home and divided Britain into their three dioceses; the staff, ‘Cerirguen’ in the Latin, was such that if two men were at odds, an oath upon it brought them to peace.",
+          "Aeth Dewi, Padarn a Theilo i Jerwsalem ac fe’u hordeiniwyd gan y patriarch; cafodd Padarn rodd ddeublyg, ffon a chôt wedi’i gwau drwyddi, a daethant adref a rhannu Prydain yn dair esgobaeth; y ffon, ‘Cerirguen’ yn y Lladin, oedd y fath fel y deuai dau ŵr mewn cweryl i heddwch drwy dyngu arni."),
+    url=_HOW + "lives-of-the-saints-padarn", url_cy=_HOWCY + "lives-of-the-saints-padarn", lang="en")
+
+CITES["g83-lib-carannog"] = dict(short=("Lives of the Welsh Saints: Carannog", "Bucheddau’r Saint: Carannog"), t="The Life of Saint Carannog (both Latin Lives)",
+    by=_LIBREES,
+    note=("Two Lives of Carannog, son of Ceredig son of Cunedda, are printed; in the first, Arthur and Cadwy were seeking a serpent that had laid waste twelve parts of the land of Carrum; Carannog prayed, the serpent came to him like a calf to its mother, and he led it with his robe about its neck into Cadwy’s hall and set it free, commanding it to hurt no one; Arthur gave him Carrum by written deed, and he built a church there.",
+          "Argreffir dwy Fuchedd i Garannog, fab Ceredig fab Cunedda; yn y gyntaf roedd Arthur a Chadwy yn ceisio sarff a anrheithiodd ddeuddeg rhan o dir Carrum; gweddïodd Carannog, daeth y sarff ato fel llo at ei fam, ac fe’i harweiniodd â’i fantell am ei gwddf i neuadd Cadwy a’i rhyddhau, gan orchymyn iddi beidio â niweidio neb; rhoddodd Arthur Carrum iddo drwy weithred ysgrifenedig, ac adeiladodd eglwys yno."),
+    url=_HOW + "lives-of-the-saints-carannog", url_cy=_HOWCY + "lives-of-the-saints-carannog", lang="en")
+
+CITES["g83-dwb-carannog"] = dict(short=("DWB: Carannog", "Y Bywgraffiadur: Carannog"), t="CARANNOG (fl. 550?), saint",
+    by=("John Edward Lloyd, Dictionary of Welsh Biography, 1959", "John Edward Lloyd, Y Bywgraffiadur Cymreig, 1959"),
+    note=("He is widely commemorated: at Llangrannog in Cardiganshire, where his cave, his seat and his lodging are shown, at Carhampton in Somerset, Crantock in Cornwall, Dulane in Meath and Carantec in Brittany, and everywhere his festival is kept on 16 May; tradition makes him son or grandson of Cunedda Wledig.",
+          "Fe’i coffeir yn eang: yn Llangrannog yng Ngheredigion, lle dangosir ei ogof, ei sedd a’i lety, yn Carhampton yng Ngwlad yr Haf, Crantock yng Nghernyw, Dulane ym Meath a Carantec yn Llydaw, ac ym mhobman cedwir ei ŵyl ar 16 Mai; yn ôl traddodiad roedd yn fab neu’n ŵyr i Gunedda Wledig."),
+    url="https://biography.wales/article/s-CARA-APC-0550", url_cy="https://bywgraffiadur.cymru/article/s-CARA-APC-0550", lang="en")
+
+CITES["g83-stdavids-lastwords"] = dict(short=("St Davids Cathedral", "Eglwys Gadeiriol Tyddewi"), t="The Medieval Cult of St David",
+    by=("St Davids Cathedral", "Eglwys Gadeiriol Tyddewi"),
+    note=("St David’s last message to his followers was ‘Be joyful, keep the faith, do the little things you have seen me do’; he was buried in his monastery.",
+          "Neges olaf Dewi Sant i’w ddilynwyr oedd ‘Byddwch lawen, cadwch y ffydd, gwnewch y pethau bychain a welsoch gennyf i’; claddwyd ef yn ei fynachlog."),
+    url="https://www.stdavidscathedral.org.uk/node/123", lang="en")
+
+CITES["g83-herald-dewi"] = dict(short=("Herald.Wales: St David’s Festival", "Herald.Wales: Gŵyl Dewi"), t="Celebrating St David’s Festival in Carmarthenshire",
+    by=("Gareth Bevan, Herald.Wales, 2024", "Gareth Bevan, Herald.Wales, 2024"),
+    note=("For the St David’s Day celebrations the county’s cabinet member said: ‘In keeping with Dewi’s famous saying, “Gwnewch y pethau bychain” – “Do the small things” – I would encourage everyone to support the local celebrations.’",
+          "Ar gyfer dathliadau Gŵyl Dewi dywedodd aelod cabinet y sir: ‘Yn unol â dywediad enwog Dewi, “Gwnewch y pethau bychain”, hoffwn annog pawb i gefnogi’r dathliadau lleol.’"),
+    url="https://herald.wales/west-wales/celebrating-st-davids-festival-in-carmarthenshire/", lang="en")
+
+CITES["g83-hop-1536"] = dict(short=("History of Parliament: St David’s Day", "History of Parliament: Gŵyl Dewi"), t="St. David’s Day: Parliament and the Welsh Language (Part One)",
+    by=("Stephen Roberts, The History of Parliament blog, 1 March 2018", "Stephen Roberts, blog The History of Parliament, 1 Mawrth 2018"),
+    note=("The statute of 1536 set out to impose on Wales the knowledge of English laws and to ‘extirpe’ all Welsh usages and customs that differed from the English: the annexation of Wales to England, English law and English tenures of property, new counties, and English as the language of the law courts.",
+          "Amcan statud 1536 oedd gosod ar Gymru wybodaeth o gyfreithiau Lloegr a ‘diwreiddio’ pob arfer a defod Gymreig a oedd yn wahanol i rai Lloegr: uno Cymru â Lloegr, cyfraith Lloegr a deiliadaeth tir Lloegr, siroedd newydd, a’r Saesneg yn iaith y llysoedd."),
+    url="https://historyofparliament.com/2018/03/01/st-davids-day-parliament-and-the-welsh-language-part-one/", lang="en")

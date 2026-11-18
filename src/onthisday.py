@@ -955,9 +955,9 @@ OTD += [
   "Bu farw’r dyfeisiwr yn Llundain. O’r Bala y daeth ei deulu; daeth ei delegraff argraffu yn safon ar draws Ewrop, ac yn 1878 dangosodd y meicroffon i’r byd.",
   "person-david-edward-hughes.html", "pi-deh-dwb"),
  ("01-31", None, "feast", "Saint Aeddan", "Sant Aeddan",
-  "Feast day of Aeddan, pupil of Dewi Sant and, in the Welsh Triads, one of his three most faithful disciples. Llawhaden and Haroldston West in Pembrokeshire remember him.",
-  "Gŵyl Aeddan, disgybl i Ddewi Sant ac, yn y Trioedd, un o’i dri disgybl mwyaf ffyddlon. Mae Llanhuadain a Haroldston West yn Sir Benfro yn ei gofio.",
-  "saints-dyfed.html", "otd-maedoc"),
+  "Feast day of Aeddan, who as a boy was given to Dewi Sant to be taught; his feast was kept at St Davids. Llawhaden and Haroldston West in Pembrokeshire remember him.",
+  "Gŵyl Aeddan, a roddwyd yn fachgen dan ofal Dewi Sant i’w hyfforddi; cedwid ei ŵyl yn Nhyddewi. Mae Llanhuadain a Haroldston West yn Sir Benfro yn ei gofio.",
+  "saints-dyfed.html", "g84-lbs-aidan"),
  ("02-05", 1969, "born", "Michael Sheen", "Michael Sheen",
   "The actor is born in Newport and raised in Port Talbot. In 2011 he led The Passion there, a 72-hour play with more than a thousand of the town’s people taking part.",
   "Ganed yr actor yng Nghasnewydd a’i fagu ym Mhort Talbot. Yn 2011 arweiniodd The Passion yno, drama 72 awr gyda mwy na mil o bobl y dref yn cymryd rhan.",
@@ -971,17 +971,17 @@ OTD += [
   "Ganed y telynor yn Ffynnongroew yn Sir y Fflint. Ysgrifennodd Benjamin Britten gerddoriaeth iddo, a bu’n dysgu’r delyn yn yr Academi Gerdd Frenhinol am ddeng mlynedd ar hugain.",
   "", "g84-nation-osianellis,g84-bach-osianellis"),
  ("02-11", 1958, "died", "Ernest Jones", "Ernest Jones",
-  "The neurologist and psychoanalyst dies. He was the first English-speaking practitioner of psychoanalysis and a close colleague of Sigmund Freud.",
-  "Bu farw’r niwrolegydd a’r seicdreiddiwr. Ef oedd y seicdreiddiwr cyntaf yn y byd Saesneg ei iaith, a chydweithiwr agos i Sigmund Freud.",
-  "person-ernest-jones.html", "pm-ejon-dwb,wiki-ernestjones"),
+  "The psychoanalyst from Gowerton dies. He did more than anyone to spread psychoanalysis in the English-speaking world, and in 1938 he went to Vienna to bring Sigmund Freud to safety in Britain.",
+  "Bu farw’r seicdreiddiwr o Dre-gŵyr. Gwnaeth fwy na neb i ledaenu seicdreiddio yn y byd Saesneg, ac yn 1938 aeth i Fienna i ddod â Sigmund Freud yn ddiogel i Brydain.",
+  "person-ernest-jones.html", "g51-bpas-jones,pm-ejon-dwb"),
  ("02-18", 1967, "born", "Colin Jackson", "Colin Jackson",
   "The hurdler is born in Cardiff. Twice world champion, he set a world record of 12.91 seconds in 1993 that stood for almost thirteen years.",
   "Ganed y clwydwr yng Nghaerdydd. Bu’n bencampwr y byd ddwywaith, a gosododd record byd o 12.91 eiliad yn 1993 a safodd am bron i dair blynedd ar ddeg.",
   "person-colin-jackson.html", "g16-wshof-jackson,g60-wshof-jackson"),
  ("02-29", 1952, "ev", "The Pembrokeshire Coast National Park", "Parc Cenedlaethol Arfordir Penfro",
-  "The Pembrokeshire Coast becomes a national park, the only one in the United Kingdom made largely of coastline. A leap-day birthday.",
-  "Daw Arfordir Penfro yn barc cenedlaethol, yr unig un yn y Deyrnas Unedig sy’n arfordir yn bennaf. Pen-blwydd ar ddydd naid.",
-  "", "otd-parks,otd-pembs-coast"),
+  "The Pembrokeshire Coast becomes the fifth national park in the United Kingdom, with 186 miles of coast path. A leap-day birthday.",
+  "Daw Arfordir Penfro yn bumed parc cenedlaethol y Deyrnas Unedig, gyda 186 milltir o lwybr arfordir. Pen-blwydd ar ddydd naid.",
+  "", "g84-cnp-pembs,g84-pcnpa-about"),
  ("03-07", 1876, "born", "Edgar Evans", "Edgar Evans",
   "The sailor is born at Rhossili on Gower. In 1912 he was one of the five men of Scott’s party who reached the South Pole.",
   "Ganed y morwr yn Rhosili ar Benrhyn Gŵyr. Yn 1912 roedd yn un o bum dyn mintai Scott a gyrhaeddodd Begwn y De.",
@@ -1013,7 +1013,7 @@ OTD += [
  ("04-17", 1957, "ev", "Bannau Brycheiniog National Park", "Parc Cenedlaethol Bannau Brycheiniog",
   "The Brecon Beacons, Bannau Brycheiniog, become the third national park in Wales, after Eryri and the Pembrokeshire Coast.",
   "Daw Bannau Brycheiniog yn drydydd parc cenedlaethol Cymru, ar ôl Eryri ac Arfordir Penfro.",
-  "", "otd-parks"),
+  "", "g84-pcnpa-about,otd-parks"),
  ("04-19", 1791, "died", "Richard Price", "Richard Price",
   "The philosopher from Llangeinor dies. He spoke up for American liberty, and he has been called Wales’s most original thinker.",
   "Bu farw’r athronydd o Langeinor. Siaradodd dros ryddid America, ac fe’i galwyd yn feddyliwr mwyaf gwreiddiol Cymru.",
@@ -1127,15 +1127,15 @@ OTD += [
  ("08-08", 1940, "died", "Sir Daniel Lleufer Thomas", "Syr Daniel Lleufer Thomas",
   "The lawyer and biographer dies, aged 76.",
   "Bu farw’r cyfreithiwr a’r cofiannydd, yn 76 oed.",
-  "", "otd-y1940"),
+  "", "g84-dwb-lleufer"),
  ("08-17", 1950, "born", "Geraint Jarman", "Geraint Jarman",
   "Born. Musician, poet and television producer.",
   "Ganed. Cerddor, bardd a chynhyrchydd teledu.",
   "", "otd-d-aug17"),
  ("08-18", 1872, "died", "Evan Jones, friend of the Cherokee", "Evan Jones, cyfaill y Cherokee",
-  "The Welsh missionary dies in the Cherokee Nation. He learned Cherokee, translated scripture into it, stood against the removal of the Cherokee from their lands and against slavery.",
-  "Bu farw’r cenhadwr o Gymro yng Nghenedl y Cherokee. Dysgodd Cherokee a chyfieithu’r ysgrythur iddi, a safodd yn erbyn symud y Cherokee o’u tiroedd ac yn erbyn caethwasiaeth.",
-  "", "otd-evan-jones"),
+  "The Welsh missionary dies at Tahlequah, in what is now Oklahoma. He learned Cherokee, translated the Bible into it, stood against the removal of the Cherokee from their lands and marched with them on the Trail of Tears.",
+  "Bu farw’r cenhadwr o Gymro yn Tahlequah, yn yr hyn sydd heddiw’n Oklahoma. Dysgodd Cherokee a chyfieithu’r Beibl iddi, safodd yn erbyn symud y Cherokee o’u tiroedd a gorymdeithiodd gyda hwy ar Lwybr y Dagrau.",
+  "", "g84-okhist-evanjones"),
  ("08-21", 1886, "born", "Ruth Manning-Sanders", "Ruth Manning-Sanders",
   "The author and poet is born.",
   "Ganed yr awdur a’r bardd.",
@@ -1171,7 +1171,7 @@ OTD += [
  ("10-23", 1973, "ev", "Brian Josephson’s Nobel Prize", "Gwobr Nobel Brian Josephson",
   "The Cardiff-born physicist Brian Josephson wins the Nobel Prize in Physics, for work he did as a student of 22.",
   "Mae’r ffisegydd o Gaerdydd Brian Josephson yn ennill Gwobr Nobel mewn Ffiseg, am waith a wnaeth yn fyfyriwr 22 oed.",
-  "person-brian-josephson.html", "g58-cam-josephson,g58-nobel-josephson-facts,otd-y1973,wiki-josephson"),
+  "person-brian-josephson.html", "g58-nobel-josephson-bio,g58-cam-josephson,g84-nobel-1973-press"),
  ("11-05", 1866, "born", "Daniel Protheroe", "Daniel Protheroe",
   "The conductor and choirmaster is born.",
   "Ganed yr arweinydd a’r côr-feistr.",
@@ -1189,9 +1189,9 @@ OTD += [
   "Bu farw’r arlunydd, yn 72 oed.",
   "", "otd-y1999"),
  ("12-04", 1897, "died", "Caradog", "Caradog",
-  "Griffith Rhys Jones, the conductor Caradog, dies. His Côr Mawr, the great choir of the south, twice won first prize at the Crystal Palace, and his statue stands in Aberdare.",
-  "Bu farw Griffith Rhys Jones, yr arweinydd Caradog. Enillodd ei Gôr Mawr y wobr gyntaf ddwywaith yn y Palas Grisial, ac mae ei gerflun yn sefyll yn Aberdâr.",
-  "person-caradog-griffith-rhys-jones.html", "pi-carad-dwb,otd-caradog"),
+  "Griffith Rhys Jones, the conductor Caradog, dies. His Côr Mawr, the great choir of the south, won first prize at the Crystal Palace in 1872, and his statue stands in Aberdare.",
+  "Bu farw Griffith Rhys Jones, yr arweinydd Caradog. Enillodd ei Gôr Mawr y wobr gyntaf yn y Palas Grisial yn 1872, ac mae ei gerflun yn sefyll yn Aberdâr.",
+  "person-caradog-griffith-rhys-jones.html", "pi-carad-dwb"),
  ("12-05", 1986, "died", "Sir Edward Youde", "Syr Edward Youde",
   "The diplomat and scholar of China, Governor of Hong Kong, dies.",
   "Bu farw’r diplomydd ac ysgolhaig Tsieina, Llywodraethwr Hong Kong.",
@@ -1258,7 +1258,7 @@ OTD += [
  ("05-11", 1880, "born", "David Davies, Lord Davies", "David Davies, yr Arglwydd Davies",
   "David Davies, the politician who became the first Baron Davies, is born.",
   "Ganed David Davies, y gwleidydd a ddaeth yn Farwn Davies cyntaf.",
-  "", "otd-y1880"),
+  "", "g84-dwb-lorddavies"),
 ]
 
 CITES.update({
@@ -1274,7 +1274,7 @@ OTD += [
  ("05-03", 1950, "born", "Mary Hopkin", "Mary Hopkin",
   "The singer is born in Pontardawe. She began singing in Welsh, and her ‘Those Were the Days’ went to number one in 1968 on the Beatles’ Apple label.",
   "Ganed y gantores ym Mhontardawe. Dechreuodd ganu yn Gymraeg, ac aeth ei ‘Those Were the Days’ i rif un yn 1968 ar label Apple y Beatles.",
-  "person-mary-hopkin.html", "g59-bbc-mhopkin-bio,otd-hopkin"),
+  "person-mary-hopkin.html", "g59-bbc-mhopkin-bio,g08-bbc-mhopkin,g59-nation-mhopkin"),
  ("05-19", 1812, "born", "Lady Charlotte Guest", "Arglwyddes Charlotte Guest",
   "Born in Lincolnshire. She made Wales her life’s work: her English Mabinogion, published from 1838, carried the old Welsh tales to the world.",
   "Ganed yn Swydd Lincoln. Gwnaeth Gymru’n waith ei hoes: aeth ei Mabinogion Saesneg, a gyhoeddwyd o 1838 ymlaen, â’r hen chwedlau Cymreig i’r byd.",
@@ -1354,7 +1354,7 @@ OTD += [
  ("09-26", 2009, "ev", "Carnedd Gwenllian", "Carnedd Gwenllian",
   "A summit of the Carneddau is named Carnedd Gwenllian, after the daughter of Llywelyn ap Gruffudd, the lost princess of Wales.",
   "Enwir copa yn y Carneddau yn Garnedd Gwenllian, ar ôl merch Llywelyn ap Gruffudd, tywysoges goll Cymru.",
-  "person-gwenllian-ferch-llywelyn.html", "wiki-gwenllian-wales"),
+  "person-gwenllian-ferch-llywelyn.html", "g84-grough-gwenllian"),
  ("11-29", 1401, "ev", "Owain Glyndŵr writes to Scotland", "Owain Glyndŵr yn ysgrifennu at yr Alban",
   "Owain Glyndŵr writes to Robert III of Scotland, as one descendant of Brutus to another, asking him to stand with Wales against their common enemy.",
   "Mae Owain Glyndŵr yn ysgrifennu at Robert III o’r Alban, fel un o ddisgynyddion Brutus at un arall, yn gofyn iddo sefyll gyda Chymru yn erbyn eu gelyn cyffredin.",
@@ -1406,7 +1406,7 @@ OTD += [
  ("07-16", 1989, "born", "Gareth Bale", "Gareth Bale",
   "Born in Cardiff. Wales’ most capped player and greatest goalscorer, he led his country to the semi-finals of Euro 2016 and to the World Cup in 2022.",
   "Ganed yng Nghaerdydd. Y chwaraewr â’r mwyaf o gapiau a phrif sgoriwr Cymru erioed, arweiniodd ei wlad i rownd gynderfynol Ewro 2016 ac i Gwpan y Byd yn 2022.",
-  "person-gareth-bale.html", "g68-bbc-gbal-home,g39-rte-bale,g18-bbc-wal-bel,otd-bale"),
+  "person-gareth-bale.html", "g84-wo50-bale,g68-bbc-gbal-home,g39-rte-bale,g60-wshof-rush,g18-bbc-wal-bel,tb-wc22-f365"),
 ]
 
 CITES.update({
@@ -1420,9 +1420,9 @@ CITES.update({
 
 OTD += [
  ("07-19", 1838, "died", "Christmas Evans", "Christmas Evans",
-  "The great Baptist preacher dies in Swansea on a preaching tour. They called him the Bunyan of Wales.",
-  "Bu farw’r pregethwr mawr gyda’r Bedyddwyr yn Abertawe ar daith bregethu. Bunyan Cymru oedd ei enw.",
-  "person-christmas-evans.html", "pv-cevans-dwb,otd-christmas-evans"),
+  "The great Baptist preacher dies in Swansea on a preaching tour. He was the master allegorist of the Welsh pulpit, one of its three giants.",
+  "Bu farw’r pregethwr mawr gyda’r Bedyddwyr yn Abertawe ar daith bregethu. Ef oedd meistr alegori’r pulpud Cymraeg, ac un o’i dri chawr.",
+  "person-christmas-evans.html", "pv-cevans-dwb"),
  ("07-13", 1527, "born", "John Dee", "John Dee",
   "The scholar John Dee is born in London, grandson of Bedo Ddu of Radnorshire. Proud of his descent from Rhodri Mawr, in 1580 he used the voyage of Madog ab Owain Gwynedd to argue the Queen’s claim to America.",
   "Ganed yr ysgolhaig John Dee yn Llundain, ŵyr i Bedo Ddu o Sir Faesyfed. Yn falch o’i dras o Rodri Mawr, yn 1580 defnyddiodd fordaith Madog ab Owain Gwynedd i ddadlau hawl y Frenhines i America.",
@@ -1535,9 +1535,9 @@ CITES.update({
 
 OTD += [
  ("04-27", 1794, "died", "Sir William Jones", "Syr William Jones",
-  "The scholar and judge dies in Calcutta. Son of the Anglesey mathematician who gave us π, he grew up with Welsh, and in 1786 showed that Sanskrit, Greek and Latin spring from one common source.",
-  "Bu farw’r ysgolhaig a’r barnwr yn Calcutta. Yn fab i’r mathemategydd o Fôn a roddodd π i ni, fe’i magwyd gyda’r Gymraeg, ac yn 1786 dangosodd fod Sansgrit, Groeg a Lladin yn tarddu o un ffynhonnell gyffredin.",
-  "person-william-jones-orientalist.html", "pv-wjo-dwb,otd-william-jones"),
+  "The scholar and judge dies in Calcutta. Son of the Anglesey mathematician who gave us π, he founded the Asiatic Society in Calcutta, and in 1786 showed that Sanskrit, Greek and Latin spring from one common source.",
+  "Bu farw’r ysgolhaig a’r barnwr yn Calcutta. Yn fab i’r mathemategydd o Fôn a roddodd π i ni, sefydlodd y Gymdeithas Asiatig yn Calcutta, ac yn 1786 dangosodd fod Sansgrit, Groeg a Lladin yn tarddu o un ffynhonnell gyffredin.",
+  "person-william-jones-orientalist.html", "pv-wjo-dwb,pv-wjones-dwb,g61-banglapedia-wjo"),
 ]
 
 CITES.update({
@@ -1551,9 +1551,9 @@ CITES.update({
 
 OTD += [
  ("08-28", 388, "died", "Macsen Wledig", "Macsen Wledig",
-  "Magnus Maximus, Macsen Wledig of the Mabinogion, dies at Aquileia. The oldest Welsh genealogies make him the father of the royal lines of Powys, Gwynedd and Gwent.",
-  "Bu farw Magnus Maximus, Macsen Wledig y Mabinogion, yn Aquileia. Mae’r achau Cymreig hynaf yn ei wneud yn dad i linachau brenhinol Powys, Gwynedd a Gwent.",
-  "person-macsen-wledig.html", "otd-maximus"),
+  "Magnus Maximus, Macsen Wledig of the Mabinogion, dies at Aquileia. The oldest Welsh genealogies make him a forefather of the royal lines of Powys and Dyfed.",
+  "Bu farw Magnus Maximus, Macsen Wledig y Mabinogion, yn Aquileia. Mae’r achau Cymreig hynaf yn ei wneud yn hynafiad i linachau brenhinol Powys a Dyfed.",
+  "person-macsen-wledig.html", "g37-mabinogion-macsen,g37-lloyd-maximus,otd-maximus"),
  ("01-21", 1855, "died", "Ieuan Glan Geirionydd", "Ieuan Glan Geirionydd",
   "The poet and hymn writer Evan Evans, curate of Rhyl, dies and is buried at Trefriw. He was the most versatile Welsh poet of his century, writing lyrics and hymns as well as the strict metres.",
   "Bu farw’r bardd a’r emynydd Evan Evans, curad y Rhyl, a’i gladdu yn Nhrefriw. Ef oedd bardd Cymraeg mwyaf amryddawn ei ganrif, gan ysgrifennu telynegion ac emynau yn ogystal â’r mesurau caeth.",
@@ -1574,13 +1574,13 @@ CITES.update({
 
 OTD += [
  ("11-02", 1401, "ev", "The golden dragon at Tuthill", "Y ddraig aur yn Tuthill",
-  "Owain Glyndŵr attacks Caernarfon and raises his standard, a golden dragon on a white field, at Tuthill above the town.",
-  "Mae Owain Glyndŵr yn ymosod ar Gaernarfon ac yn codi ei faner, draig aur ar gae gwyn, yn Tuthill uwchben y dref.",
-  "person-owain-glyndwr.html", "k5-ogs-1401,g15-visitwales-dragon,otd-tuthill"),
+  "Owain Glyndŵr attacks Caernarfon and fights the battle of Tuthill under his banner, a golden dragon on a white field.",
+  "Mae Owain Glyndŵr yn ymosod ar Gaernarfon ac yn ymladd brwydr Tuthill dan ei faner, draig aur ar gae gwyn.",
+  "person-owain-glyndwr.html", "k5-ogs-1401,g15-visitwales-dragon"),
  ("12-09", 1946, "born", "Mervyn Davies", "Mervyn Davies",
-  "Mervyn Davies is born in Swansea. The great number eight captained Wales to the Grand Slam in 1976, and Welsh fans voted him their greatest captain ever.",
-  "Ganed Mervyn Davies yn Abertawe. Arweiniodd yr wythwr mawr Gymru i’r Gamp Lawn yn 1976, a dewisodd cefnogwyr Cymru ef yn gapten gorau erioed.",
-  "", "otd-mervyn-davies"),
+  "Mervyn Davies is born in Swansea. The great number eight captained Wales to the Grand Slam in 1976, and was probably the toughest number eight ever to come out of the British Isles.",
+  "Ganed Mervyn Davies yn Abertawe. Arweiniodd yr wythwr mawr Gymru i’r Gamp Lawn yn 1976, ac efallai mai ef oedd yr wythwr caletaf a ddaeth erioed o Ynysoedd Prydain.",
+  "", "g84-tel-mervyn"),
  ("08-10", 2008, "ev", "Nicole Cooke’s Olympic gold", "Aur Olympaidd Nicole Cooke",
   "Nicole Cooke of Wick in the Vale of Glamorgan wins the Olympic road race in Beijing: the 200th gold medal for Britain in the modern Games.",
   "Mae Nicole Cooke o Wick ym Mro Morgannwg yn ennill y ras ffordd Olympaidd yn Beijing: y 200fed medal aur i Brydain yn y Gemau modern.",
@@ -1597,7 +1597,7 @@ OTD += [
  ("12-01", 1886, "ev", "The Severn Tunnel opens to passengers", "Twnnel Hafren yn agor i deithwyr",
   "The first passenger train runs through the Severn Tunnel from Monmouthshire. At over seven kilometres, it stayed the longest mainline railway tunnel in the United Kingdom for more than a hundred years.",
   "Mae’r trên teithwyr cyntaf yn rhedeg drwy Dwnnel Hafren o Sir Fynwy. Yn hwy na saith cilometr, hwn oedd y twnnel rheilffordd prif lein hiraf yn y Deyrnas Unedig am fwy na chan mlynedd.",
-  "", "otd-severn-tunnel"),
+  "", "g84-mw-severnticket,otd-severn-tunnel"),
 ]
 
 CITES.update({
@@ -1616,11 +1616,11 @@ OTD += [
  ("08-06", 1934, "born", "Billy Boston", "Billy Boston",
   "Billy Boston is born in Butetown, Cardiff. One of rugby league’s greatest players, he scored 478 tries for Wigan and became the first rugby league player to be knighted.",
   "Ganed Billy Boston yn Butetown, Caerdydd. Yn un o chwaraewyr mwyaf rygbi’r gynghrair, sgoriodd 478 cais i Wigan a dod y chwaraewr rygbi’r gynghrair cyntaf i’w urddo’n farchog.",
-  "", "otd-billy-boston"),
+  "", "g84-guardian-boston,otd-billy-boston"),
  ("04-30", 1839, "ev", "The Chartists of Llanidloes", "Siartwyr Llanidloes",
   "Chartists in Llanidloes, standing up for the vote for working men, take control of the town and hold it for five days.",
   "Mae Siartwyr Llanidloes, yn sefyll dros y bleidlais i weithwyr, yn cymryd rheolaeth o’r dref ac yn ei dal am bum diwrnod.",
-  "", "otd-llanidloes-1839"),
+  "", "g84-dwb-llanidloes,otd-llanidloes-1839"),
  ("10-29", 1906, "ev", "Cardiff City Hall opens", "Agor Neuadd y Ddinas, Caerdydd",
   "Lord Bute opens the new City Hall in Cathays Park, built as Cardiff grew into a city: it had received its city charter the year before.",
   "Mae Arglwydd Bute yn agor Neuadd y Ddinas newydd ym Mharc Cathays, a godwyd wrth i Gaerdydd dyfu’n ddinas: roedd wedi cael ei siarter dinas y flwyddyn cynt.",
@@ -1692,7 +1692,7 @@ OTD += [
  ("12-30", 1931, "born", "Sir John Houghton", "Syr John Houghton",
   "The scientist John Houghton is born in Dyserth. He led the Met Office, founded the Hadley Centre and edited the first three world climate reports of the IPCC, which shared the Nobel Peace Prize in 2007.",
   "Ganed y gwyddonydd John Houghton yn Nyserth. Arweiniodd y Swyddfa Dywydd, sefydlodd Ganolfan Hadley a golygodd dri adroddiad hinsawdd byd-eang cyntaf yr IPCC, a rannodd Wobr Heddwch Nobel yn 2007.",
-  "", "otd-john-houghton"),
+  "", "g84-bbc-houghton,otd-john-houghton"),
 ]
 
 CITES.update({
@@ -1737,7 +1737,7 @@ OTD += [
  ("07-15", None, "custom", "Dygwyl Cewydd", "Dygwyl Cewydd",
   "In South Wales tradition this is Dygwyl Cewydd, the feast of Saint Cewydd, the Welsh Rain Saint. If it rained today, people said, it would rain for forty days.",
   "Yn nhraddodiad y De dyma Ddygwyl Cewydd, gŵyl Sant Cewydd, Sant y Glaw. Os oedd hi’n bwrw heddiw, meddai pobl, byddai’n bwrw am ddeugain diwrnod.",
-  "", "otd-cewydd"),
+  "", "g84-lbs-cewydd"),
 ]
 
 CITES.update({
@@ -1755,7 +1755,7 @@ OTD += [
  ("09-24", None, "feast", "Saint Mwrog", "Sant Mwrog",
   "A traditional feast day of Mwrog, who first preached the Gospel in the Vale of Clwyd. People have worshipped at his church, Llanfwrog by Ruthin, since the 6th century.",
   "Un o wyliau traddodiadol Mwrog, a bregethodd yr Efengyl gyntaf yn Nyffryn Clwyd. Mae pobl wedi addoli yn ei eglwys, Llanfwrog ger Rhuthun, ers y 6ed ganrif.",
-  "", "otd-welsh-saints,otd-llanfwrog"),
+  "", "g84-lbs-mwrog,otd-llanfwrog"),
 ]
 
 CITES.update({
@@ -1766,9 +1766,9 @@ CITES.update({
 
 OTD += [
  ("04-26", None, "feast", "Saints Bidofydd and Fidalis", "Seintiau Bidofydd a Fidalis",
-  "The traditional feast day of Bidofydd, a saint of 6th-century Wales, and of Fidalis, with whom he is often remembered.",
-  "Gŵyl draddodiadol Bidofydd, sant yng Nghymru’r 6ed ganrif, a Fidalis, y cofir amdano’n aml gydag ef.",
-  "", "otd-bidofydd,otd-welsh-saints"),
+  "The traditional feast day of Fidalis and Bidofydd, kept together on this day in one of the old Welsh lists of saints’ days.",
+  "Gŵyl draddodiadol Fidalis a Bidofydd, a gedwid gyda’i gilydd ar y diwrnod hwn yn un o hen restrau Cymreig dyddiau’r saint.",
+  "", "g84-lbs-calendar"),
 ]
 
 CITES.update({

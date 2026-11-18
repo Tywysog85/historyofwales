@@ -42,7 +42,9 @@ LOCK = threading.Lock()
 
 def get(url, raw=False, tries=1, timeout=15):
     host = urllib.parse.urlsplit(url).netloc
-    if BAD.get(host, 0) >= 3 and "wikipedia.org" not in host:
+    if "web.archive.org" in host:  # the Wayback Machine is slow, not broken: wait longer, give up later
+        timeout = max(timeout, 45)
+    if BAD.get(host, 0) >= (12 if "web.archive.org" in host else 3) and "wikipedia.org" not in host:
         raise RuntimeError(f"skipped: {host} keeps failing")
     last = None
     for t in range(tries):
