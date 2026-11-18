@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Ten more pieces of the Red Book of Hergest", "Deg darn arall o Lyfr Coch Hergest",
+     "Pages for the shorter prose of the Red Book: the words of Gildas, the Image of the World, a chronicle down to Llywelyn Bren, the wise man’s counsel on husbandry, the hosts that went to Llychlyn and Arthur’s grave in Ynys Afallach, the Welsh proverbs, the grammar of the master poets and more, each with its opening and closing words.",
+     "Tudalennau i ryddiaith fyrrach y Llyfr Coch: geiriau Gildas, Delw y Byd, cronicl hyd at Lywelyn Bren, cyngor y doeth ar hwsmonaeth, y lluoedd a aeth i Lychlyn a bedd Arthur yn Ynys Afallach, y diarhebion Cymraeg, gramadeg y penceirddiaid a rhagor, pob un gyda’i eiriau agoriadol a chloi.",
+     "text-red-llychlyn.html"),
     ("2026-11-18", "The last Poets of the Princes in full", "Beirdd olaf y Tywysogion yn llawn",
      "Hywel Foel’s two awdlau for Owain Goch, ‘a man in a tower’, Gruffudd ab yr Ynad Coch’s two poems to God, and the whole 104 lines of his elegy for Llywelyn ap Gruffudd, each with a long guide: every poem of the Poets of the Princes in the Myvyrian is now on the site in full.",
      "Dwy awdl Hywel Foel i Owain Goch, ‘Gwr yssyt yn twr’, dwy gerdd Gruffudd ab yr Ynad Coch i Dduw, a 104 llinell gyfan ei farwnad i Lywelyn ap Gruffudd, pob un gydag arweiniad hir: mae pob cerdd gan Feirdd y Tywysogion yn y Myvyrian bellach ar y wefan yn llawn.",
