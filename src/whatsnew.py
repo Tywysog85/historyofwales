@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Y Prydydd Bychan in full", "Y Prydydd Bychan yn llawn",
+     "Twenty-two more poems of the princes in full Welsh with long guides: Y Prydydd Bychan’s elegies for the grandsons of the Lord Rhys, from Rhys Ieuanc and Rhys Gryg to Maredudd ab Owain, ‘the defender of all Deheubarth’, his englynion to Owain Goch, Einion ap Madog’s awdl to Gruffudd ap Llywelyn, and Gwernen’s englynion on where the dead have gone.",
+     "Dwy gerdd ar hugain arall gan Feirdd y Tywysogion yn Gymraeg llawn gydag arweiniad hir: marwnadau’r Prydydd Bychan i wyrion yr Arglwydd Rhys, o Rys Ieuanc a Rhys Gryg hyd Faredudd ab Owain, ‘amddiffynnwr holl Ddeheubarth’, ei englynion i Owain Goch, awdl Einion ap Madog i Ruffudd ap Llywelyn, ac englynion Gwernen am i ble’r aeth y meirw.",
+     "text-pb-marwnad-maredudd.html"),
     ("2026-11-18", "Bleddyn Fardd, Gruffudd ap Gwrgenau and Phylip Brydydd in full", "Bleddyn Fardd, Gruffudd ap Gwrgenau a Phylip Brydydd yn llawn",
      "Twenty-two more poems of the princes in full Welsh with long guides: Bleddyn Fardd’s elegies for Llywelyn, the last prince, and his brothers Dafydd and Owain Goch, Gruffudd ap Gwrgenau’s grief for his friends, and Phylip Brydydd standing up for the chief poets at the court of Rhys Ieuanc at Llanbadarn Fawr.",
      "Dwy gerdd ar hugain arall gan Feirdd y Tywysogion yn Gymraeg llawn gydag arweiniad hir: marwnadau Bleddyn Fardd i Lywelyn, y tywysog olaf, a’i frodyr Dafydd ac Owain Goch, galar Gruffudd ap Gwrgenau am ei gyfeillion, a Phylip Brydydd yn sefyll dros y penceirddiaid yn llys Rhys Ieuanc yn Llanbadarn Fawr.",
