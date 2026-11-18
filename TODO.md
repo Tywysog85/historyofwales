@@ -21,8 +21,11 @@ Open jobs for History of Wales. Tick a job off by deleting it. Keep this list sh
   - On Ifan's PC, delete the finished work folder `_work\wikifetch` (`git worktree remove --force _work\wikifetch`, then `git worktree prune`, in `D:\Website\historyofwales.cymru`) with Ifan's OK: his PC blocked it as a delete.
   - The unused `wp()` chip definitions (about 3,250) can be deleted, then run `tools/wikipedia_left.py`.
 
+## In progress
+
+- **Every Welsh saint a page** (Ifan, 18 November 2026): batch 1 live (12 saints). Work queue and status: `notes/saints-master.md`; how: SKILLS.md "A page for every Welsh saint". About 400 left to check and write, in batches of 12.
+
 ## Ideas, not started
 
 - More people, events and places for every age.
-- **Every Welsh saint a page** (Ifan, 18 November 2026): batch 1 live (12 saints). Work queue and status: `notes/saints-master.md`; how: SKILLS.md "A page for every Welsh saint". About 400 left to check and write, in batches of 12.
 - **People still missing** (audit of 18 November 2026; the next to write, most important first): Arthur, Prince of Wales (son of Henry VII, named for Arthur); Zephaniah Williams and William Jones (the Chartist leaders beside John Frost); Gareth Jones of Barry (the journalist who told the world of the Ukrainian famine); Custennin Fendigaid (Constantine of Armorica); Paul Robeson and the Welsh miners; Dafydd Gam; Sir Thomas Picton; Gwladus Ddu; Sir John Wynn of Gwydir. Better pictures for Camber (MS Roll 1066), Edmund Tudor (his tomb) and Tudful (St Tydfil’s church) once Commons lets the cloud download them.
