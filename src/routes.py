@@ -50,6 +50,7 @@ CY_NAMES = {
     "story-copper-kingdom": "teyrnas-y-copr",
     "story-copperopolis": "copperopolis",
     "story-drowned-valleys": "y-cymoedd-boddedig",
+    "story-coins": "hen-ddarnau-arian",
     "story-rebecca-riots": "helyntion-beca",
     "story-eisteddfod": "eisteddfod",
     "story-welsh-longhouse": "y-ty-hir",
