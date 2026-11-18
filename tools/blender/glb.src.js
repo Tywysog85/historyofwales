@@ -5,7 +5,7 @@ export { start } from "../court-dinefwr.src.js";
 window.__glb = async (scene, keep) => {
   const root = new THREE.Group(); const skip = [];
   scene.traverse((o) => { if (!o.isMesh && !o.isInstancedMesh) return; const m = Array.isArray(o.material) ? o.material[0] : o.material;
-    if (!o.visible || (m && (m.isShaderMaterial || m.isSpriteMaterial || m.isPointsMaterial)) || o.isSprite || o.isPoints) skip.push(o); });
+    if (!o.visible || (m && (m.isShaderMaterial || m.isSpriteMaterial || m.isPointsMaterial || (window.__noBasic && m.isMeshBasicMaterial))) || o.isSprite || o.isPoints) skip.push(o); });
   const hidden = skip.map((o) => { const v = o.visible; o.visible = false; return [o, v]; });
   const ok = (im) => im && (im instanceof HTMLImageElement || im instanceof HTMLCanvasElement || im instanceof ImageBitmap || im instanceof OffscreenCanvas);
   const undo = []; scene.traverse((o) => { if (!o.material) return; (Array.isArray(o.material) ? o.material : [o.material]).forEach((m) => {

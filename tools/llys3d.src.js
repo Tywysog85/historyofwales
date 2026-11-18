@@ -1580,7 +1580,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
   camera.position.y = 0;
   canvas.focus({ preventScroll: true });
   if (soundOn) startSound();
-  const api = { dbg: { walls, posts, bump: (x, z) => bump(x, z), floor: ground }, dem, ground, folk: FOLK, soft, goStop: (i, inst) => goStop(i, inst), renderer, me, view: (x, y, z, lx, ly, lz, fov) => { panel.hidden = true; me.fov = fov || 0; snapF = true; fly = null; me.x = x; me.z = z; me.hy = y; camera.position.y = y; me.yaw = look.yaw = Math.atan2(-(lx - x), -(lz - z)); me.pitch = look.pitch = Math.atan2(ly - y, Math.hypot(lx - x, lz - z)); } };
+  const api = { dbg: { walls, posts, bump: (x, z) => bump(x, z), floor: ground, scene, camera }, dem, ground, folk: FOLK, soft, goStop: (i, inst) => goStop(i, inst), renderer, me, view: (x, y, z, lx, ly, lz, fov) => { panel.hidden = true; me.fov = fov || 0; snapF = true; fly = null; me.x = x; me.z = z; me.hy = y; camera.position.y = y; me.yaw = look.yaw = Math.atan2(-(lx - x), -(lz - z)); me.pitch = look.pitch = Math.atan2(ly - y, Math.hypot(lx - x, lz - z)); } };
   requestAnimationFrame(frame); setTimeout(() => goStop(0), 300);
   window.LLYS3D = api;
   return api;

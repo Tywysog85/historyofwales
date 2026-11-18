@@ -7,6 +7,8 @@ get = lambda u: urllib.request.urlopen(urllib.request.Request(u, headers={"User-
 os.makedirs(OUT, exist_ok=True)
 f = json.load(get("https://api.polyhaven.com/files/kloofendal_48d_partly_cloudy_puresky"))
 open(os.path.join(OUT, "sky4k.hdr"), "wb").write(get(f["hdri"]["4k"]["hdr"]["url"]).read())
+f = json.load(get("https://api.polyhaven.com/files/qwantani_late_afternoon_puresky"))   # low evening sun, for Llys Rhosyr
+open(os.path.join(OUT, "sky-evening4k.hdr"), "wb").write(get(f["hdri"]["4k"]["hdr"]["url"]).read())
 for mid in ("grass_medium_01", "grass_medium_02"):
     g = json.load(get(f"https://api.polyhaven.com/files/{mid}"))["gltf"]["1k"]["gltf"]
     os.makedirs(os.path.join(OUT, mid, "textures"), exist_ok=True)

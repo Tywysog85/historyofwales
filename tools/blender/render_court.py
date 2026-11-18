@@ -17,12 +17,15 @@ f3 = q @ mathutils.Vector((0, 0, -1)); F = mathutils.Vector((f3.x, -f3.z, f3.y))
 mats = {}; far_cards = []
 for o in list(bpy.data.objects):
     if o.type == 'LIGHT' and o.data.type in ('SUN', 'AREA'): bpy.data.objects.remove(o)
+    elif o.type == 'LIGHT' and o.data.type == 'POINT': o.data.energy = max(o.data.energy * 1500, 150); o.data.shadow_soft_size = .25   # the hearths: real firelight
+    elif o.type == 'MESH' and len(o.data.polygons) <= 8 and o.material_slots and o.material_slots[0].material and any(n.type == 'BSDF_PRINCIPLED' and n.inputs['Emission Strength'].default_value > 0 and sum(n.inputs['Emission Color'].default_value[:3]) > .3 for n in o.material_slots[0].material.node_tree.nodes): bpy.data.objects.remove(o)   # the gold stop markers
 for o in bpy.data.objects:
     if o.type == 'MESH':
         for s in o.material_slots:
             if s.material: mats.setdefault(s.material.name, []).append(o)
 def imgs(m): return [n.image for n in m.node_tree.nodes if n.type == 'TEX_IMAGE' and n.image]
-land_mat = max((m for m in bpy.data.materials if m.name in mats), key=lambda m: max(max(o.dimensions) for o in mats[m.name]) if imgs(m) else 0)
+LMAX = float(os.environ.get('LANDMAX', '1e9'))   # Llys Rhosyr keeps its own photographed far land: only the near land gets the grass
+land_mat = max((m for m in bpy.data.materials if m.name in mats), key=lambda m: max(max(o.dimensions) for o in mats[m.name]) if imgs(m) and max(max(o.dimensions) for o in mats[m.name]) < LMAX else 0)
 print('land material', land_mat.name)
 for name, objs in mats.items():
     if name != land_mat.name and not imgs(bpy.data.materials[name]) and all(max(o.dimensions[0], o.dimensions[1]) > 1000 and o.dimensions[2] > 30 for o in objs):
@@ -55,7 +58,7 @@ if protos:
 
 # ---- the sky: the real HDR photograph, turned so its sun sits where the court's sun is ----
 w = bpy.data.worlds.new('sky'); sc.world = w; w.use_nodes = True; nt = w.node_tree; nt.nodes.clear()
-env = nt.nodes.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(os.path.join(PH, 'sky4k.hdr'))
+env = nt.nodes.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(os.path.join(PH, os.environ.get('SKY', 'sky4k.hdr')))
 iw, ih = env.image.size; px_ = np.array(env.image.pixels[:], dtype=np.float32).reshape(ih, iw, 4)
 lum = px_[..., :3].sum(-1); iy, ix = np.unravel_index(lum.argmax(), lum.shape); u = (ix + .5) / iw
 az_hdr = 2 * math.pi * (.5 - u)
@@ -162,6 +165,15 @@ for o in gcol.objects: o.hide_render = False
 gcol.hide_render = False
 for o in gcol.objects: o.location = (0, 0, -500)
 
+# ---- the sea, where a court has one (SEA = its height in the scene): calm water with small waves ----
+if os.environ.get('SEA'):
+    bpy.ops.mesh.primitive_plane_add(size=1); sea = bpy.context.active_object; sea.name = 'sea'; sea.scale = (90000, 90000, 1); sea.location = (P.x, P.y, float(os.environ['SEA']))
+    smat = bpy.data.materials.new('sea'); smat.use_nodes = True; st_ = smat.node_tree; sb = st_.nodes['Principled BSDF']
+    sb.inputs['Base Color'].default_value = (.01, .035, .04, 1); sb.inputs['Roughness'].default_value = .06; sb.inputs['IOR'].default_value = 1.33
+    wn = st_.nodes.new('ShaderNodeTexNoise'); wn.inputs['Scale'].default_value = .35; wn.inputs['Detail'].default_value = 8
+    wb = st_.nodes.new('ShaderNodeBump'); wb.inputs['Strength'].default_value = .12; st_.links.new(wn.outputs['Fac'], wb.inputs['Height']); st_.links.new(wb.outputs['Normal'], sb.inputs['Normal'])
+    sea.data.materials.append(smat)
+
 # ---- haze: a low slab of thin air over the land, so far hills go soft and blue; rays upward leave it at once ----
 HZ = float(os.environ.get('HAZE', '0.00012'))
 if HZ > 0:
@@ -172,10 +184,26 @@ if HZ > 0:
     ho = ht.nodes.new('ShaderNodeOutputMaterial'); ht.links.new(hv.outputs['Volume'], ho.inputs['Volume']); hz.data.materials.append(hm)
     hz.visible_shadow = False
 
+# ---- flames on the hearths (the browser's flame cards don't come across): glowing tongues of fire under each fire light ----
+fm_ = bpy.data.materials.new('flame'); fm_.use_nodes = True; ft = fm_.node_tree; ft.nodes.clear()
+fe = ft.nodes.new('ShaderNodeEmission'); fe.inputs['Color'].default_value = (1, .33, .05, 1); fe.inputs['Strength'].default_value = 7
+ftr = ft.nodes.new('ShaderNodeBsdfTransparent'); flw = ft.nodes.new('ShaderNodeLayerWeight'); flw.inputs['Blend'].default_value = .6
+fmx = ft.nodes.new('ShaderNodeMixShader'); fo2 = ft.nodes.new('ShaderNodeOutputMaterial')
+ft.links.new(flw.outputs['Facing'], fmx.inputs['Fac']); ft.links.new(fe.outputs[0], fmx.inputs[1]); ft.links.new(ftr.outputs[0], fmx.inputs[2]); ft.links.new(fmx.outputs[0], fo2.inputs['Surface'])
+dg0 = bpy.context.evaluated_depsgraph_get(); import random as _r; _r.seed(3)
+for L_ in [o for o in bpy.data.objects if o.type == 'LIGHT' and o.data.type == 'POINT']:
+    h_, lc, *_ = sc.ray_cast(dg0, L_.matrix_world.translation, mathutils.Vector((0, 0, -1)), distance=2.5)
+    if not h_: continue
+    for k in range(5):
+        a_ = k * 1.26 + _r.random(); r0 = .08 + _r.random() * .1; ht_ = .35 + _r.random() * .35
+        bpy.ops.mesh.primitive_cone_add(vertices=8, radius1=.09 + _r.random() * .05, radius2=0, depth=ht_, location=(lc.x + math.cos(a_) * r0, lc.y + math.sin(a_) * r0, lc.z + .1 + ht_ / 2))
+        fo_ = bpy.context.active_object; fo_.data.materials.append(fm_); fo_.visible_shadow = False
+
 # ---- the camera at the stop, at eye height above the ground ----
 dg = bpy.context.evaluated_depsgraph_get()
-hit, loc, *_ = sc.ray_cast(dg, P + mathutils.Vector((0, 0, 50)), mathutils.Vector((0, 0, -1)))
-if hit and loc.z > P.z - 1.2: P.z = loc.z + 1.65
+# look down from just above the eye (never from high up, or indoors stops would land on the roof)
+hit, loc, *_ = sc.ray_cast(dg, P + mathutils.Vector((0, 0, .4)), mathutils.Vector((0, 0, -1)), distance=6)
+if hit: P.z = max(P.z, loc.z + 1.6)
 cd = bpy.data.cameras.new('cam'); co_ = bpy.data.objects.new('cam', cd); sc.collection.objects.link(co_); sc.camera = co_
 co_.location = P; co_.rotation_euler = F.to_track_quat('-Z', 'Y').to_euler()
 if PANO: cd.type = 'PANO'; cd.panorama_type = 'EQUIRECTANGULAR'; co_.rotation_euler = (math.pi / 2, 0, math.atan2(F.y, F.x) - math.pi / 2)
