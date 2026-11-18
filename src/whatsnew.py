@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Every poem of the Poets of the Princes in English", "Pob cerdd gan Feirdd y Tywysogion yn Saesneg",
+     "All 217 poems of the Poets of the Princes, from Meilyr and Cynddelw to the Poet of the Pigs and Bleddyn Fardd, now have an English translation set line by line beside the Welsh, so you can read the praise of Owain Gwynedd, the Lord Rhys and Llywelyn the Great as the court poets made it.",
+     "Mae gan bob un o’r 217 o gerddi gan Feirdd y Tywysogion, o Feilyr a Chynddelw i Brydydd y Moch a Bleddyn Fardd, gyfieithiad Saesneg llinell wrth linell wrth ochr y Gymraeg, i chi gael darllen moliant Owain Gwynedd, yr Arglwydd Rhys a Llywelyn Fawr fel y’i gwnaed gan feirdd y llys.",
+     "text-hirlas.html"),
     ("2026-11-18", "Twenty-three old poems and texts printed whole", "Tair ar hugain o hen gerddi a thestunau yn gyfan",
      "The whole of Iolo Goch’s Sycharth, the dialogue of Llywelyn and Gwrnerth, Elaeth’s poems, the Horses of Arthur’s court, the Welsh tales of Walter Map in Latin, and more, each beside its English; and 28 poems of the Poets of the Princes, from Meilyr and Gwalchmai to Hywel ab Owain Gwynedd, now with an English translation line by line.",
      "Sycharth gyfan Iolo Goch, ymddiddan Llywelyn a Gwrnerth, cerddi Elaeth, Meirch llys Arthur, chwedlau Cymreig Walter Map yn Lladin, a mwy, pob un wrth ochr ei Saesneg; a 28 o gerddi Beirdd y Tywysogion, o Feilyr a Gwalchmai i Hywel ab Owain Gwynedd, bellach gyda chyfieithiad Saesneg llinell wrth linell.",
