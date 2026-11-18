@@ -1,3 +1,0 @@
-=== SOURCE: https://coflein.gov.uk/en/site/23293 FAILED The read operation timed out
-
-=== SOURCE: https://web.archive.org/web/2025/https://www.britannica.com/place/National-Library-of-Wales FAILED <urlopen error timed out>

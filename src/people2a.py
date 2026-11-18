@@ -234,7 +234,7 @@ PEOPLE = [
     "He taught navigation to the captains of Elizabeth I’s voyages of discovery and wrote the famous preface to the first English translation of Euclid. He coined the phrase ‘British Empire’, and argued that the queen had a right to lands in the west because Madog ab Owain Gwynedd had reached them first."],
    ["Ganed John Dee yn Llundain i deulu o Nant-y-groes ger Pilalau ym Maesyfed, ac roedd bob amser yn falch o’i dras Gymreig o Rodri Mawr. Daeth yn un o wŷr mwyaf dysgedig Ewrop, yn fathemategydd, seryddwr a daearyddwr a chanddo’r llyfrgell fwyaf yn Lloegr.",
     "Dysgodd fordwyo i gapteiniaid mordeithiau darganfod Elisabeth I ac ysgrifennu’r rhagair enwog i gyfieithiad Saesneg cyntaf Euclid. Bathodd yr ymadrodd ‘British Empire’, a dadlau fod gan y frenhines hawl i diroedd yn y gorllewin am mai Madog ab Owain Gwynedd a’u cyrhaeddodd gyntaf."]),
- P("twm-sion-cati", "tudor", "c. 1530–1609", "Twm Siôn Cati", "Twm Siôn Cati", "The Welsh Robin Hood", "Y Robin Hood Cymreig", "Twm_Siôn_Cati", "words",
+ P("twm-sion-cati", "tudor", "1532–1609", "Twm Siôn Cati", "Twm Siôn Cati", "The Welsh Robin Hood", "Y Robin Hood Cymreig", "Twm_Siôn_Cati", "words",
    "Thomas Jones of Tregaron, poet and genealogist, remembered in Welsh tradition as the clever outlaw of the hills of Ceredigion.",
    "Thomas Jones o Dregaron, bardd ac achyddwr, a gofir yn nhraddodiad Cymru fel herwr cyfrwys bryniau Ceredigion.",
    ["Thomas Jones was born at Porth-y-ffynnon near Tregaron and became a respected herald and genealogist, drawing up the family trees of the gentry of Wales, and a poet.",

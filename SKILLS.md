@@ -1385,6 +1385,12 @@ Idea 6 of 6 from the thread "Make the site easier to navigate".
 - **Useful sources for houses:** Landmark Trust history sheets are PDFs at `cms.landmarktrust.org.uk/globalassets/3.-images-and-documents-to-keep/history-sheets/<name>.pdf` (its web pages refuse robots); the RCAHMW "Heritage of Wales News" blog has bilingual write-ups with the Commission's own drawings; Bangor University's Institute for the Study of Welsh Estates (ISWE) has squatter and tŷ unnos research; Swansea's Cronfa repository has the free Llwyn Celyn dating paper (Dendrochronologia 58, 2019). Use the Welsh Journals site (journals.library.wales) only from a browser: it refuses the research workflow (403).
 - **Commons from the cloud** answered once on 17 Nov (search API), then rate-limited (429). Keep using `tools/commons_research_in.json` on GitHub for picture searches.
 
+### Checking the history against the sources (18 November 2026)
+- **Read every record at once.** `src/source_links.json` holds each person, place and event's Dictionary of Welsh Biography, Oxford DNB, History of Parliament, Coflein and Cadw addresses. Write one item per page (`person-<slug>`, `place-<id>`, `event-<slug>`) with those addresses into `tools/source_research_in.json` (`"branch"` = your branch, `"out"` = `_research/check`, 12 shards) and push: the "source research" Action read all 796 records in about two minutes. ODNB answers 403 to the Action; DWB, Coflein and Cadw work.
+- **Compare by machine, then read by eye.** Pull every sentence with a year out of the built page (`_site`), and list the ones whose year is not in that page's records; then compare the fact-box dates with the DWB title line ("Jones, Thomas (1532 – 1609)"). About 2,200 sentences came down to a short list to read by hand. Most differences are Old Style years, "fl." dates or honest scholarly variance: leave those. Change only what the record contradicts, in English and Welsh, and put the record in a source chip.
+- **Doubtful lines with no record** (a theatre opening, a recording date, an eisteddfod list): one web search with Wikipedia blocked (`blocked_domains`) usually finds the institution's own page (eisteddfod.wales, museum.wales, monasticwales.org). If sources disagree, leave the line alone.
+- Put `tools/source_research_in.json` back as it was and delete `_research/` before merging. The log of the November check is `/mnt/project-files/source-check-nov/findings.md`.
+
 ## Working together
 
 - Ifan sends a screenshot plus a short note, and each change is made, checked and published within minutes.
