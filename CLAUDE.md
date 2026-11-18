@@ -30,7 +30,7 @@ Every thread costs Ifan usage, so work lean:
 
 ## Standing rules
 
-- **Go live straight away:** merge finished work into `main` without asking, then tell Ifan, with the addresses of any new pages. Cloudflare builds the site from `main` every 2 hours.
+- **Go live straight away:** merge finished work into `main` without asking, then tell Ifan, with the addresses of any new pages. Ifan's PC publishes `main` to Cloudflare every 2 hours (SKILLS.md, Publishing).
 - Work on a `claude/` branch; one pull request per job.
 - Every page must be easy to find: linked from its section page and related pages, and its section in the Menu and footer (the build checks).
 - New history content that goes live gets a line at the top of `NEWS` in `src/whatsnew.py` (history only, with a picture).
