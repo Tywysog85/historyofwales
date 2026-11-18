@@ -16,33 +16,4 @@ Cyfarthfa Castle Museum and Art Gallery
 What’s there to do?
 Download our Bloomberg app so you can plan your day out at Cyfarthfa before you arrive!
 
-=== SOURCE: https://coflein.gov.uk/en/site/275868
-TITLE: English – Coflein
-(opened as https://coflein.gov.uk/en/sites/275868)
-English – Coflein
-Cymraeg
-Accessibility
-Home
-About
-Search
-Galleries
-Map
-Help
-Contact / Order
-Site Record
-Search Results
-Remains of Blast Furnaces, Cyfarthfa Ironworks
-Details
-Images
-Related Sites
-Related Archives
-Title Remains of Blast Furnaces, Cyfarthfa Ironworks
-NPRN 275868
-Map Reference SO00NW
-Grid Reference SO0380006800
-Unitary (Local) Authority Merthyr Tydfil
-Old County Glamorgan
-Type Of Site BLAST FURNACE
-Period Modern, Post Medieval
-Loading Map
-No description available
+=== SOURCE: https://coflein.gov.uk/en/site/275868 FAILED The read operation timed out
