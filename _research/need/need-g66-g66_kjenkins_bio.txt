@@ -1,0 +1,99 @@
+=== SOURCE: https://www.karljenkins.com/biog FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.karljenkins.com'. (_ssl.c:1081)>
+
+=== SOURCE: https://www.classicfm.com/concerts-events/hall-fame/top-10-living-composers-2008/
+TITLE: Classic FM Hall of Fame | The world’s largest survey of classical music tastes
+(opened as https://www.classicfm.com/radio/hall-of-fame/)
+Classic FM Hall of Fame | The world’s largest survey of classical music tastes
+The Classic FM Hall of Fame
+We have now closed the votes for the Classic FM Hall of Fame 2026, and are crunching the numbers to reveal your brand new Top 300.
+Join us across the Easter weekend from 9am to 9pm, Friday to Monday, as we count down the music you voted as the greatest ever – all the way to No.1.
+The annual Classic FM Hall of Fame is the world’s biggest classical music chart. Every January we ask you to get in touch to tell us which are your three top pieces of music. Then, come Easter, we count down from Number 300 and reveal the new Classic FM Hall of Fame.
+Mozart, Rachmaninov and Vaughan Williams have been among the composers who have topped the poll in recent years. But Bruch also took the Number 1 spot for several years. And, although Beethoven always has a strong presence in the top 300, he's never taken that coveted top spot.
+Since 2013, soundtracks for video games like Final Fantasy, Banjo Kazooie and The Elder Scrolls have been climbing up the chart. In 2014 Final Fantasy reached Number 3, the highest ever position for a video game soundtrack.
+Film maestro John Williams took the crown as the most popular living composer in 2023, which also saw a record number of movie scores in the Top 300.
+Women composers have been rising up the chart in recent years, with successes for Clara Schumann, Florence Price, Rachel Portman, Yoko Shimomura and beyond.
+What will top the chart in 2024? Look out for voting opening soon...
+View more
+Browse previous Classic FM Hall of Fame charts
+The Classic FM Hall of Fame 2025
+Classic FM Hall of Fame 2024
+Previous
+Next
+The Classic FM Movie Music Hall of Fame
+Vote in the Classic FM Movie Music Hall of Fame 2024
+Explore Classic FM Movie and TV Music countdowns
+Movie Music Hall of Fame 2023
+Classic FM TV Music Countdown 2021
+Movie Music Hall of Fame 2020
+More on the Classic FM Hall of Fame
+‘The Lord of the Rings’ crowned UK’s favourite film score in 25th anniversary year
+Vote for your favourite film score in the Classic FM Movie Music Hall of Fame 2026!
+Sir Karl Jenkins voted No.1 in the Classic FM Hall of Fame for the first time ever
+Karl Jenkins’ ‘The Armed Man’ voted to highest ever Classic FM Hall of Fame spot in 25th anniversary year
+Howard Shore’s ‘The Lord of the Rings’ voted No.1 soundtrack in the Classic FM Movie Music Hall of Fame 2024
+Vote in the Classic FM Movie Music Hall of Fame 2024 for the chance to win a movie night bundle!
+The best classical music playlists to suit your every mood
+Discover Music
+The remarkable story of Beethoven’s ‘Choral’ Symphony No. 9 and the ‘Ode to Joy’
+Beethoven
+Rachmaninov’s Piano Concerto No.2 crowned nation’s favourite for second year running
+Choir meme page helps 430-year-old Byrd motet enter Classic FM Hall of Fame
+We’re counting down the Classic FM Hall of Fame 2024! Listen live and follow the chart
+Danny O’ Donoghue reveals The Script’s biggest song was inspired by the Classic FM Hall of Fame
+Vote for your favourite classical music in the Classic FM Hall of Fame 2024!
+7 of the best pieces of classical music for reading
+Discover Music
+10 greatest pieces of classical music by Haydn
+Haydn
+15 timeless pieces to begin your journey into classical music
+Discover Music
+Vote in the Classic FM Movie Music Hall of Fame 2023 for the chance to win a Smart TV or Sony Soundbar
+Rachmaninov’s Piano Concerto No.2 tops Classic FM Hall of Fame in composer’s 150th anniversary year
+Easter radio highlights: Classic FM Hall of Fame 2023 countdown and more specials this weekend
+The 16 best classical piano pieces of all time
+Discover Music
+Best classical music
+See more Best classical music
+The 15 most famous tunes in classical music
+Discover Music
+The 15 greatest symphonies of all time
+Discover Music
+The 4 eras of classical music: a quick guide
+Discover Music
+The 25 greatest conductors of all time
+Discover Music
+The 30 greatest classical music composers of all time
+Classic FM Live Playlists
+See more Classic FM Live Playlists
+Classic FM Hall of Fame
+Classic FM Revision
+Classic FM Relax
+Classic FM Pet Classics
+Classic FM Movie Music Hall of Fame
+Classic FM’s Baby Bedtime
+Latest on Classic FM
+One single violin lesson is enough to alter your brain activity, new study finds
+Discover Music
+Hand-fart virtuoso effortlessly performs note-perfect ‘Can-Can’
+Classic FM Christmas launches with round-the-clock festive classical music!
+World-renowned conductor Herbert Blomstedt has died, aged 99
+Who are the nine composers of Pedro Pascal’s ‘Behemoth!’?
+Discover Music
+Pet Classics is back for 2026, to keep pets calm during fireworks with relaxing classical music
+‘I always wanted to be an astronaut’: Eric Whitacre on his ‘Deep Field’ project
+Classic FM Live with Viking: Photo highlights from our ‘Out of This World’ concert extravaganza!
+Events
+‘Hamnet’ composer Max Richter wins Ivor Novello Award for Innovation
+Richter
+Sue Perkins to present new ‘Travelling Composers’ series on Classic FM
+
+=== SOURCE: https://www.thegazette.co.uk/London/issue/61256/supplement/B2
+TITLE: The London Gazette | The Gazette
+The London Gazette
+Publication date
+13 June 2015
+Supplement :
+61256
+Page :
+B2
+Save
