@@ -17,6 +17,7 @@ STORY = dict(id="wilson-blackett", era="today", art="book", mins=8,
          ("story-arthur.html", "Arthur, King of the Britons: the long read", "Arthur, Brenin y Brythoniaid: yr erthygl"),
          ("story-brutus.html", "Brutus and the Britons", "Brutus a’r Brythoniaid"),
          ("story-iolo.html", "Iolo Morganwg and the Coelbren of the bards", "Iolo Morganwg a Choelbren y Beirdd"),
+         ("story-coelbren.html", "Coelbren y Beirdd: the letters cut on wood", "Coelbren y Beirdd: y llythrennau a dorrwyd ar bren"),
          ("books.html#brut-brenhinedd", "Brut y Brenhinedd, the History of the Kings", "Brut y Brenhinedd"),
          ("story-madog.html", "Prince Madog’s voyage to America, and the Welsh Indians", "Mordaith y Tywysog Madog i America, a’r Indiaid Cymreig")],
   pEn=[

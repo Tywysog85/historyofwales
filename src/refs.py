@@ -385,6 +385,26 @@ REFS = {
          "Iolo’s Gorsedd and the bardic tradition of Glamorgan.",
          "Gorsedd Iolo a thraddodiad barddol Morgannwg.")]),
 
+    "coelbren": dict(dwb=["iolo-morganwg", "dafydd-ap-gwilym"], items=[
+        (P, "Taliesin Williams (Taliesin ab Iolo)", "Coelbren y Beirdd", "Llandovery, 1840",
+         "The prize essay on the alphabet of the bards, by Iolo’s son.",
+         "Y traethawd buddugol ar wyddor y beirdd, gan fab Iolo."),
+        (P, "John Williams ab Ithel (ed.)", "Barddas, vol. I", "Welsh Manuscripts Society, 1862",
+         "Iolo’s papers on the Coelbren and the peithynen, with the poets’ lines on wood in the footnotes.",
+         "Papurau Iolo am y Goelbren a’r beithynen, gyda llinellau’r beirdd am bren yn y troednodiadau."),
+        (B, "Dafydd Johnston and others (eds)", "Gwaith Dafydd ap Gwilym", "Swansea University, 2007 (dafyddapgwilym.net)",
+         "Every poem of Dafydd ap Gwilym from the manuscripts, free to read, with English.",
+         "Pob cerdd gan Ddafydd ap Gwilym o’r llawysgrifau, i’w darllen am ddim, gyda Saesneg."),
+        (B, "Nerys Ann Jones and Ann Parry Owen (eds)", "Gwaith Cynddelw Brydydd Mawr", "University of Wales Press, two volumes, 1991–95",
+         "The poems of Cynddelw, poet of the courts of Powys and Gwynedd.",
+         "Cerddi Cynddelw, bardd llysoedd Powys a Gwynedd."),
+        (B, "Mark Redknap, John M. Lewis and Nancy Edwards", "A Corpus of Early Medieval Inscribed Stones and Stone Sculpture in Wales", "University of Wales Press, 2007–13",
+         "The ogham and Latin stones of early Wales.",
+         "Meini ogam a Lladin Cymru gynnar."),
+        (B, "Geraint H. Jenkins (ed.)", "A Rattleskull Genius: The Many Faces of Iolo Morganwg", "University of Wales Press, 2005",
+         "Iolo as poet, antiquary, radical, hymn writer and stonemason.",
+         "Iolo fel bardd, hynafiaethydd, radical, emynydd a saer maen.")]),
+
     "wilson-blackett": dict(dwb=["iolo-morganwg"], items=[
         (B, "Alan Wilson and Baram Blackett", "Artorius Rex Discovered", "1986; new edition 2024",
          "Their case for Athrwys ap Meurig as King Arthur.",

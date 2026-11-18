@@ -136,6 +136,7 @@ PAGE = {
     "story-brittany.html": "c:Procession des saints de Bretagne - diocèse de Rennes, cathédrale saint Pierre, Rennes, France.jpg",
     "story-revival.html": "g:person-gwynfor-evans",
     "story-iolo.html": "g:person-iolo-morganwg",
+    "story-coelbren.html": "g:person-dafydd-ap-gwilym",
     "story-wilson-blackett.html": "g:anci-maen-ceti",
     "story-brutus.html": "g:trea-red-book",
     "story-celts.html": "g:person-edward-lhuyd@50% 15%",
