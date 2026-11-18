@@ -50,7 +50,7 @@ GROW["bethlehem"] = dict(en=[
     "## The red cairn",
     "Carn Goch rises behind the village, above the flood plain of the Tywi on the edge of the Brecon Beacons National Park, and red kites circle over it. On the hill are the remains of a fort of the Iron Age.[[cite:g73-indep-bethlehem]]",
     "## Two forts",
-    "On its summit are two forts of the Iron Age, Y Gaer Fawr, the big fort, and Y Gaer Fach, the little fort, which together make the largest hillfort in southern Wales. The whole hill is common land, cared for by the Bannau Brycheiniog National Park, and the Beacons Way crosses it on its road to the Black Mountain and Abergavenny.[[cite:pg-garngoch-wiki]]",
+    "On its ridge stand two hillforts, Y Gaer Fawr, the big fort, and Y Gaer Fach, the little fort, of only 1.5 hectares, some 180 metres to the west. Y Gaer Fawr, walled in stone, is one of the largest hillforts in Wales, enclosing 16.6 hectares, and in south Wales only the Deer Park promontory fort in Pembrokeshire is bigger. It is owned and cared for by the Bannau Brycheiniog National Park, and on its highest summit is a stone long cairn some 55 metres long.[[cite:g73-coflein-garngoch]]",
     "## A chapel’s name",
     "The village was known as Dyffryn Ceidrich until it took the name of the chapel built here in the 1800s, a change the post office made official only in the 1920s.[[cite:g73-indep-bethlehem]]",
     "## Carols in the post office",
@@ -61,7 +61,7 @@ GROW["bethlehem"] = dict(en=[
     "## Y garn goch",
     "Mae Carn Goch yn codi y tu ôl i’r pentref, uwchben gorlifdir Tywi ar ymyl Parc Cenedlaethol Bannau Brycheiniog, a barcutiaid coch yn troelli uwch ei ben. Ar y bryn mae olion caer o Oes yr Haearn.[[cite:g73-indep-bethlehem]]",
     "## Dwy gaer",
-    "Ar ei gopa mae dwy gaer o Oes yr Haearn, Y Gaer Fawr a’r Gaer Fach, sydd gyda’i gilydd yn gwneud y fryngaer fwyaf yn ne Cymru. Mae’r bryn i gyd yn dir comin, dan ofal Parc Cenedlaethol Bannau Brycheiniog, ac mae Ffordd y Bannau yn ei groesi ar ei ffordd i’r Mynydd Du a’r Fenni.[[cite:pg-garngoch-wiki]]",
+    "Ar ei grib saif dwy fryngaer, Y Gaer Fawr a’r Gaer Fach, o ddim ond 1.5 hectar, tua 180 metr i’r gorllewin. Mae’r Gaer Fawr, â’i muriau cerrig, yn un o fryngaerau mwyaf Cymru, yn amgáu 16.6 hectar, a dim ond caer bentir Deer Park yn sir Benfro sy’n fwy yn ne Cymru. Mae’n eiddo i Barc Cenedlaethol Bannau Brycheiniog ac yn ei ofal, ac ar ei chopa uchaf mae carnedd hir o gerrig tua 55 metr o hyd.[[cite:g73-coflein-garngoch]]",
     "## Enw capel",
     "Dyffryn Ceidrich oedd enw’r pentref nes iddo gymryd enw’r capel a godwyd yma yn y 1800au, newid na wnaeth y swyddfa bost yn swyddogol tan y 1920au.[[cite:g73-indep-bethlehem]]",
     "## Carolau yn y swyddfa bost",
@@ -84,7 +84,7 @@ GROW["penygwryd"] = dict(en=[
     "## The Roman camp",
     "At Pen-y-Gwryd, at the foot of Snowdon, is a Roman marching camp, about five miles west of the Roman fort of Bryn y Gefeiliau, or Caer Llugwy, near Betws-y-Coed.[[cite:g73-rb-brynygefeiliau]]",
     "## The PYG track",
-    "The PYG track up Yr Wyddfa from Pen-y-Pass may take its name from the initials of the hotel, but older maps call it the Pig Track, from Bwlch y Moch, the pass of the pigs.[[cite:pg-penygwryd-wiki]]",
+    "The Pyg Track up Yr Wyddfa, one of two routes that start from Pen y Pass, is a rocky and difficult path with several steep climbs.[[cite:g73-eryri-routes]]",
 ], cy=[
     "## Cartref mynydda Prydain",
     "Sefydlwyd Pen-y-Gwryd yn dafarn yn 1810. Fe’i gelwir y PyG gan ddringwyr, a’i alw’n gartref mynydda Prydain, a gwnaeth ei geidwaid lawer i hybu dringo, ac achub mynydd yn un o’r ffrwythau.[[cite:g43-aac-pyg,g43-ha-pyg]]",
@@ -95,5 +95,5 @@ GROW["penygwryd"] = dict(en=[
     "## Y gwersyll Rhufeinig",
     "Ym Mhen-y-Gwryd, wrth droed yr Wyddfa, mae gwersyll ymdeithio Rhufeinig, tua phum milltir i’r gorllewin o gaer Rufeinig Bryn y Gefeiliau, neu Gaer Llugwy, ger Betws-y-coed.[[cite:g73-rb-brynygefeiliau]]",
     "## Llwybr PYG",
-    "Efallai fod llwybr PYG i fyny’r Wyddfa o Ben-y-Pass yn cael ei enw o lythrennau’r gwesty, ond mae hen fapiau’n ei alw’n Llwybr y Moch, o Fwlch y Moch.[[cite:pg-penygwryd-wiki]]",
+    "Mae Llwybr y Pyg i fyny’r Wyddfa, un o ddau lwybr sy’n cychwyn o Ben y Pas, yn llwybr creigiog ac anodd â sawl dringfa serth.[[cite:g73-eryri-routes]]",
 ])

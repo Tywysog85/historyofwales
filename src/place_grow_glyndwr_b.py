@@ -33,9 +33,9 @@ GROW["sycharth"] = dict(en=[
     "## The mound and the bailey",
     "The flat top of the mound is about 26 metres across, and the crescent-shaped bailey below it measures about 64 metres by 32.[[cite:ct-coflein-sycharth]]",
     "## The parish of Llansilin",
-    "Owain was born in the parish of Llansilin, which takes in the hamlets of Moelfre and Rhiwlas and the far-off parish of Llangadwaladr, and about 700 people live there today. The church is dedicated to Silin, better known now as Sulien. A church stood here long before, but the oldest part of the present building is of the thirteenth century, and much of it of the early fifteenth, the age of Owain himself. Its wooden spire was lost to fire, and the tower that stands today was built in 1832.[[cite:pg-llansilin-wiki]]",
+    "Close to Sycharth stands the church of St Silin at Llansilin. It was a clas church in origin, the head of the deanery of Cynllaith, and parts of its thirteenth-century building survive. It is thought to have been laid waste in Owain’s war, at the same time as Sycharth, and it was rebuilt about 1500 with two naves side by side. Its wooden spire burned down in 1813, and the tower that stands today was built in 1832.[[cite:g72-cadw-llansilin,g72-cpat-llansilin]]",
     "## The Nightingale of Ceiriog",
-    "The poet Huw Morus, called the Nightingale of Ceiriog, lived in the parish from 1647 until his death in 1709, and he lies in Llansilin churchyard.[[cite:pg-llansilin-wiki]]",
+    "The poet Huw Morys, called the Nightingale of Ceiriog, lived at Pontymeibion in the parish from about 1647 until his death in 1709. He was warden of the church, and he lies on its south side, beneath a window that bears his verses of confession.[[cite:g72-dwb-huwmorys]]",
     "## On screen",
     "The village was a main setting for the film The Englishman Who Went Up a Hill But Came Down a Mountain, whose hilltop scenes were filmed on the Gyrn above Llansilin, and it appeared in the Cadfael story ‘Monk’s Hood’.[[cite:pg-llansilin-wiki]]",
 ], cy=[
@@ -44,9 +44,9 @@ GROW["sycharth"] = dict(en=[
     "## Y mwnt a’r beili",
     "Mae pen gwastad y mwnt tua 26 metr ar draws, ac mae’r beili siâp cilgant islaw iddo tua 64 metr wrth 32.[[cite:ct-coflein-sycharth]]",
     "## Plwyf Llansilin",
-    "Ganed Owain ym mhlwyf Llansilin, sy’n cynnwys pentrefannau Moelfre a Rhiwlas a phlwyf pell Llangadwaladr, ac mae tua 700 o bobl yn byw yno heddiw. Mae’r eglwys wedi’i chysegru i Silin, a adwaenir yn well bellach fel Sulien. Safai eglwys yma ymhell cynt, ond mae rhan hynaf yr adeilad presennol o’r drydedd ganrif ar ddeg, a llawer ohono o ddechrau’r bymthegfed, oes Owain ei hun. Collwyd ei meindwr pren i dân, a chodwyd y tŵr sy’n sefyll heddiw yn 1832.[[cite:pg-llansilin-wiki]]",
+    "Yn agos at Sycharth saif eglwys Silin yn Llansilin. Eglwys clas ydoedd yn wreiddiol, pen deoniaeth Cynllaith, ac mae rhannau o’i hadeilad o’r drydedd ganrif ar ddeg wedi goroesi. Credir iddi gael ei difetha yn rhyfel Owain, yr un pryd â Sycharth, ac fe’i hailgodwyd tua 1500 â dau gorff ochr yn ochr. Llosgodd ei meindwr pren yn 1813, a chodwyd y tŵr sy’n sefyll heddiw yn 1832.[[cite:g72-cadw-llansilin,g72-cpat-llansilin]]",
     "## Eos Ceiriog",
-    "Bu’r bardd Huw Morus, a elwid yn Eos Ceiriog, yn byw yn y plwyf o 1647 hyd ei farw yn 1709, ac mae’n gorwedd ym mynwent Llansilin.[[cite:pg-llansilin-wiki]]",
+    "Bu’r bardd Huw Morys, a elwid yn Eos Ceiriog, yn byw ym Mhontymeibion yn y plwyf o tua 1647 hyd ei farw yn 1709. Bu’n warden yr eglwys, ac mae’n gorwedd ar ei hochr ddeheuol, dan ffenestr sy’n dwyn ei englynion cyffes.[[cite:g72-dwb-huwmorys]]",
     "## Ar y sgrin",
     "Roedd y pentref yn brif leoliad i’r ffilm The Englishman Who Went Up a Hill But Came Down a Mountain, a ffilmiwyd ei golygfeydd ar y copa ar y Gyrn uwchben Llansilin, ac ymddangosodd yn stori Cadfael ‘Monk’s Hood’.[[cite:pg-llansilin-wiki]]",
 ])
@@ -57,7 +57,7 @@ GROW["llanymddyfri"] = dict(en=[
     "## The drovers’ town",
     "Llanymddyfri was a town of the drovers. In 1799 David Jones founded the Bank of the Black Ox here to serve them, and its first office was the rear wing of the King’s Head inn on the Market Square, where it stayed until 1848.[[cite:g03-cadw-kingshead]]",
     "## Churches of the town",
-    "St Dingat’s, of the fourteenth century, is one of the largest medieval churches in Carmarthenshire, and St Mary’s at Llanfair-ar-y-bryn, of the twelfth century, is listed Grade I. In Stryd y Bont stands the Memorial Chapel, raised in memory of the great hymn writer William Williams Pantycelyn.[[cite:pg-llandoverytown-wiki]]",
+    "The town’s parish is Llandingad, the church of St Dingat, and St Mary’s at Llanfair-ar-y-bryn stands within a Roman fort thought to be Alabum, with Roman tile in its walls. On the High Street stands the Memorial Chapel, built in 1886–88 in memory of the great hymn writer William Williams Pantycelyn, who lies in the churchyard at Llanfair.[[cite:g27-dwb-prichard,g03-coflein-llanfair-alabum,g03-cadw-pantycelyn-chapel]]",
     "## The town today",
     "The town is proud too of Rhys Prichard, the Old Vicar, born here in all likelihood and vicar of Llandovery from 1602. His verses, Canwyll y Cymry, the Welshmen’s Candle, became one of the best-loved books in Wales, and an edition of them was printed in Llandovery itself in 1770.[[cite:g27-dwb-prichard,g27-gtj-candle]]",
 ], cy=[
@@ -66,7 +66,7 @@ GROW["llanymddyfri"] = dict(en=[
     "## Tref y porthmyn",
     "Tref y porthmyn oedd Llanymddyfri. Yn 1799 sefydlodd David Jones Fanc yr Ych Du yma i’w gwasanaethu, a’i swyddfa gyntaf oedd adain gefn tafarn y King’s Head ar Sgwâr y Farchnad, lle bu hyd 1848.[[cite:g03-cadw-kingshead]]",
     "## Eglwysi’r dref",
-    "Mae Eglwys Dingad, o’r bedwaredd ganrif ar ddeg, yn un o eglwysi canoloesol mwyaf sir Gaerfyrddin, ac mae’r Santes Fair yn Llanfair-ar-y-bryn, o’r ddeuddegfed ganrif, yn rhestredig Gradd I. Yn Stryd y Bont saif y Capel Coffa, a godwyd er cof am yr emynydd mawr William Williams Pantycelyn.[[cite:pg-llandoverytown-wiki]]",
+    "Llandingad, eglwys Dingad, yw plwyf y dref, ac mae’r Santes Fair yn Llanfair-ar-y-bryn yn sefyll o fewn caer Rufeinig y credir mai Alabum ydoedd, â theils Rhufeinig yn ei muriau. Ar y Stryd Fawr saif y Capel Coffa, a godwyd yn 1886–88 er cof am yr emynydd mawr William Williams Pantycelyn, sy’n gorwedd ym mynwent Llanfair.[[cite:g27-dwb-prichard,g03-coflein-llanfair-alabum,g03-cadw-pantycelyn-chapel]]",
     "## Y dref heddiw",
     "Mae’r dref yn falch hefyd o Rhys Prichard, yr Hen Ficer, a aned yma yn ôl pob tebyg ac a fu’n ficer Llanymddyfri o 1602. Daeth ei benillion, Canwyll y Cymry, yn un o lyfrau mwyaf annwyl Cymru, ac argraffwyd argraffiad ohonynt yn Llanymddyfri ei hun yn 1770.[[cite:g27-dwb-prichard,g27-gtj-candle]]",
 ])

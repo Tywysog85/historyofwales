@@ -63,18 +63,18 @@ GROW["eliseg"] = dict(en=[
 
 GROW["maenachwyfan"] = dict(en=[
     "## Chwitffordd",
-    "The cross stands in the parish of Chwitffordd, Whitford, near Holywell, a community of 2,332 people in 2011 that also takes in Carmel, Lloc, Gorsedd and Pantasaph. The English name means the white ford, perhaps from foaming water at a ford by Glanrafon, and it was written Widford in the Domesday Book of 1086. Burial mounds and cairns of the Bronze Age are plentiful around the village.[[cite:pg-whitford-wiki]]",
+    "The cross stands in the parish of Chwitffordd, Whitford, near Holywell, a little over five miles south-east of Prestatyn. The parish is an old one: its church first appears in writing as Widford, in the Domesday Book of 1086.[[cite:g72-cpat-whitford]]",
     "## Beuno’s church",
-    "The parish church of St Mary and St Beuno may have been founded by Beuno himself, which would make it a foundation of the seventh century. Two great families of Flintshire are closely tied to the parish, the Pennants and the Mostyns.[[cite:pg-whitford-wiki]]",
+    "The parish church of St Mary and St Beuno is believed to have been founded by Beuno himself in the seventh century. Two great families of Flintshire are closely tied to it: the Mostyns have their chapel and vault in its north aisle, and Edward Mostyn and Lady Emma Pennant paid for its tower in 1842–43.[[cite:g72-cpat-whitford]]",
     "## Thomas Pennant of Downing",
     "Thomas Pennant, who made the cross famous, was born in 1726, two years after his father came into Downing, and when he died on 16 December 1798 he was buried near the altar of Whitford church. He was made a Fellow of the Royal Society in 1767, and he wrote to Linnaeus, Buffon and Gilbert White; the honour he valued most was his election in 1757 to the Royal Society of Uppsala.[[cite:pv-pennant-dwb]]",
     "## A Tour in Wales",
     "The first volume of his Tours in Wales came out in 1778 and the second in 1781, its first part as A Journey to Snowdon. John Lloyd, rector of Caerwys, went with him on all his Welsh travels, and Moses Griffith of Bryncroes in Llŷn, his faithful servant and a self-taught artist, drew what they saw. In the Tours he tells of Marged ferch Ifan of Llanberis, the harpist and fiddler who built her own boats, shod her own horses and at seventy could throw any wrestler.[[cite:pv-pennant-dwb,pv-marged-dwb]]",
 ], cy=[
     "## Chwitffordd",
-    "Saif y groes ym mhlwyf Chwitffordd, ger Treffynnon, cymuned o 2,332 o bobl yn 2011 sydd hefyd yn cynnwys Carmel, Lloc, Gorsedd a Phantasaph. Ystyr yr enw Saesneg, Whitford, yw’r rhyd wen, efallai o ddŵr ewynnog mewn rhyd ger Glanrafon, ac fe’i hysgrifennwyd yn Widford yn Llyfr Domesday 1086. Mae digon o grugiau claddu a charneddau o’r Oes Efydd o gwmpas y pentref.[[cite:pg-whitford-wiki]]",
+    "Saif y groes ym mhlwyf Chwitffordd, ger Treffynnon, ychydig dros bum milltir i’r de-ddwyrain o Brestatyn. Mae’n hen blwyf: ymddengys ei eglwys gyntaf mewn ysgrifen fel Widford, yn Llyfr Domesday 1086.[[cite:g72-cpat-whitford]]",
     "## Eglwys Beuno",
-    "Efallai mai Beuno ei hun a sefydlodd eglwys blwyf y Santes Fair a Beuno, a fyddai’n ei gwneud yn sefydliad o’r seithfed ganrif. Mae cysylltiad agos rhwng dau o deuluoedd mawr Sir y Fflint a’r plwyf, teulu Pennant a theulu Mostyn.[[cite:pg-whitford-wiki]]",
+    "Credir mai Beuno ei hun a sefydlodd eglwys blwyf y Santes Fair a Beuno yn y seithfed ganrif. Mae cysylltiad agos rhwng dau o deuluoedd mawr Sir y Fflint a hi: mae capel a chladdgell teulu Mostyn yn ei heil ogleddol, a thalodd Edward Mostyn a’r Arglwyddes Emma Pennant am ei thŵr yn 1842–43.[[cite:g72-cpat-whitford]]",
     "## Thomas Pennant o Downing",
     "Ganed Thomas Pennant, a wnaeth y groes yn enwog, yn 1726, ddwy flynedd wedi i’w dad ddod i feddiant Downing, a phan fu farw ar 16 Rhagfyr 1798 fe’i claddwyd ger allor eglwys Chwitffordd. Fe’i gwnaed yn Gymrawd o’r Gymdeithas Frenhinol yn 1767, a gohebai â Linnaeus, Buffon a Gilbert White; yr anrhydedd a werthfawrogai fwyaf oedd ei ethol yn 1757 i Gymdeithas Frenhinol Uppsala.[[cite:pv-pennant-dwb]]",
     "## A Tour in Wales",
@@ -133,7 +133,7 @@ GROW["mathrafal"] = dict(en=[
     "## Meifod, mother church of Powys",
     "Close to Mathrafal lies Meifod, where Madog was buried at the church of Tysilio, the mother church of Powys. Gwyddfarch about 550 and later Tysilio, son of Brochwel Ysgithrog, are linked with it. Madog is said to have raised a church of St Mair there, consecrated in 1156, and the first churches may have stood in a line in the great churchyard. The royal tombs of Madog and of Gruffudd Maelor are said to lie there.[[cite:pm-madogm-dwb,g06-cadw-lb-meifod,g64-lbs-tysilio]]",
     "## The slab and the pavilion",
-    "In the church is a weathered stone slab of the late ninth or early tenth century, carved with a large cross and a smaller cross within a circle, which probably once covered a grave. In August 2015 the National Eisteddfod came to Meifod, the last to use the famous pink pavilion.[[cite:pg-meifod-wiki]]",
+    "At the west end of the south aisle is an important tomb slab of about the ninth century, found in the foundations of the chancel arch, perhaps from a princely grave. In August 2015 the National Eisteddfod came to Meifod, the last to use the famous pink pavilion.[[cite:g06-cadw-lb-meifod,g06-dailypost-eist2015,g72-4br-pinkpavilion,g72-dp-pinkpavilion]]",
 ], cy=[
     "## Madog ap Maredudd",
     "Roedd Mathrafal yn llys brenhinol i frenhinoedd Powys, yn yr un rheng ag Aberffraw a Dinefwr, a’r brenin olaf i reoli Powys gyfan oedd Madog ap Maredudd, brenin o 1132 hyd 1160 ac ŵyr i Fleddyn ap Cynfyn. Priododd â Susanna, chwaer Owain Gwynedd, a’u merch Marared oedd mam Llywelyn Fawr. Ymladdodd Madog ym mrwydr Lincoln yn 1141 gyda Chadwaladr ap Gruffudd a llu mawr o Gymry, cipiodd Groesoswallt ac atgyweirio ei chastell yn 1149, ac mae Breuddwyd Rhonabwy wedi’i gosod yn ei deyrnasiad.[[cite:g06-castlewales-mathrafal,pm-madogm-dwb,g50-lloyd2-madogm,g50-lloyd2-gcynan-family,g04-dwb-iorwerth,g50-mj-rhonabwy]]",
@@ -142,21 +142,21 @@ GROW["mathrafal"] = dict(en=[
     "## Meifod, mam eglwys Powys",
     "Yn ymyl Mathrafal mae Meifod, lle claddwyd Madog yn eglwys Tysilio, mam eglwys Powys. Cysylltir Gwyddfarch tua 550 ac yn ddiweddarach Dysilio, mab Brochwel Ysgithrog, â hi. Dywedir i Fadog godi eglwys i’r Santes Fair yno, a gysegrwyd yn 1156, ac efallai y safai’r eglwysi cyntaf mewn rhes yn y fynwent fawr. Dywedir bod beddau brenhinol Madog a Gruffudd Maelor yno.[[cite:pm-madogm-dwb,g06-cadw-lb-meifod,g64-lbs-tysilio]]",
     "## Y slab a’r pafiliwn",
-    "Yn yr eglwys mae slab carreg treuliedig o ddiwedd y nawfed neu ddechrau’r ddegfed ganrif, wedi’i gerfio â chroes fawr a chroes lai mewn cylch, a orchuddiai fedd unwaith mae’n debyg. Ym mis Awst 2015 daeth yr Eisteddfod Genedlaethol i Feifod, yr olaf i ddefnyddio’r pafiliwn pinc enwog.[[cite:pg-meifod-wiki]]",
+    "Ym mhen gorllewinol yr eil ddeheuol mae slab bedd pwysig o tua’r nawfed ganrif, a gafwyd yn sylfeini bwa’r gangell, o fedd tywysogaidd efallai. Ym mis Awst 2015 daeth yr Eisteddfod Genedlaethol i Feifod, yr olaf i ddefnyddio’r pafiliwn pinc enwog.[[cite:g06-cadw-lb-meifod,g06-dailypost-eist2015,g72-4br-pinkpavilion,g72-dp-pinkpavilion]]",
 ])
 
 GROW["margam"] = dict(en=[
     "## Abbot Conan and Gerald",
     "Margam Abbey was founded in 1147 by Robert, Earl of Gloucester, for the Cistercians. Gerald of Wales, who passed this way in 1188 when he travelled with Archbishop Baldwin to preach the Crusade, praised Conan, its learned and prudent abbot, and said that no house of the order in Wales was more celebrated for its charity.[[cite:g72-gerald-margan,g08-margam-chron]]",
     "## The Annals of Margam",
-    "The monks kept a chronicle in Latin, the Annals of Margam, running from 1066 to 1232, and it tells of the finding of King Arthur’s bones.[[cite:pg-margamabbey-wiki]] By 1536 only nine monks remained; the abbey was dissolved in 1537, and in 1540 Sir Rice Mansel bought the estate and made a Tudor mansion from the abbey buildings.[[cite:g19-margam-chronology,g08-margam-chron]]",
+    "The monks kept a chronicle in Latin, the Annals of Margam, running from 1066 to 1232, and it tells of the finding of King Arthur’s bones at Glastonbury.[[cite:g72-luard-margan]] By 1536 only nine monks remained; the abbey was dissolved in 1537, and in 1540 Sir Rice Mansel bought the estate and made a Tudor mansion from the abbey buildings.[[cite:g19-margam-chronology,g08-margam-chron]]",
     "## Margam today",
     "The twelve-sided chapter house was built about 1200. The ruins stand in Margam Country Park, near the mansion of Margam Castle, built in 1830–40 for C. R. M. Talbot, and on a knoll in the woods above are the ruins of Hen Eglwys, a church of the fifteenth century. In 2020 the beech beside the chapter house was voted Wales Tree of the Year.[[cite:g08-margam-chron,g08-margampark,g72-cadw-margampark,g15-bbc-margamtree]]",
 ], cy=[
     "## Yr Abad Conan a Gerallt",
     "Sefydlwyd Abaty Margam yn 1147 gan Robert, Iarll Caerloyw, i’r Sistersiaid. Canmolodd Gerallt Gymro, a aeth heibio yn 1188 pan deithiodd gyda’r Archesgob Baldwin i bregethu’r Groesgad, Gonan, ei abad dysgedig a doeth, a dywedodd nad oedd yr un tŷ o’r urdd yng Nghymru yn fwy enwog am ei elusen.[[cite:g72-gerald-margan,g08-margam-chron]]",
     "## Annalau Margam",
-    "Cadwai’r mynaich gronicl yn Lladin, Annalau Margam, o 1066 hyd 1232, ac mae’n sôn am ddarganfod esgyrn y Brenin Arthur.[[cite:pg-margamabbey-wiki]] Erbyn 1536 dim ond naw mynach oedd ar ôl; diddymwyd yr abaty yn 1537, ac yn 1540 prynodd Syr Rhys Mansel yr ystâd a gwneud plasty Tuduraidd o adeiladau’r abaty.[[cite:g19-margam-chronology,g08-margam-chron]]",
+    "Cadwai’r mynaich gronicl yn Lladin, Annalau Margam, o 1066 hyd 1232, ac mae’n sôn am ddarganfod esgyrn y Brenin Arthur yn Glastonbury.[[cite:g72-luard-margan]] Erbyn 1536 dim ond naw mynach oedd ar ôl; diddymwyd yr abaty yn 1537, ac yn 1540 prynodd Syr Rhys Mansel yr ystâd a gwneud plasty Tuduraidd o adeiladau’r abaty.[[cite:g19-margam-chronology,g08-margam-chron]]",
     "## Margam heddiw",
     "Codwyd y cabidyldy deuddeg ochr tua 1200. Saif yr adfeilion ym Mharc Gwledig Margam, ger plasty Castell Margam, a godwyd yn 1830–40 i C. R. M. Talbot, ac ar fryncyn yn y coed uwchben mae adfeilion Hen Eglwys, eglwys o’r bymthegfed ganrif. Yn 2020 pleidleisiwyd y ffawydden wrth y cabidyldy yn Goeden y Flwyddyn Cymru.[[cite:g08-margam-chron,g08-margampark,g72-cadw-margampark,g15-bbc-margamtree]]",
 ])

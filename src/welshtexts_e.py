@@ -296,7 +296,7 @@ PAGES["cynddylan"] = dict(pEn=[
     "## The sons of Cyndrwyn",
     "The poet names Cynddylan’s brothers, Rhiau, Rhirid, Rhiosedd and Rhygyfarch, and remembers their deeds: cattle driven home from the valley of the Taf, campaigns beyond the river Tern, and a great raid before Caer Lwytgoed, Lichfield, where Morial carried off fifteen hundred cattle and eighty horses with their harness. The poem shows Cynddylan as an ally of Penda, king of Mercia, and it is sung for a king of Dogfeiling in Gwynedd, which tells us how the kingdoms of the Britons stood together.[[cite:wt-km-cynddylan,g83-wcd-cynddylan]]",
     "!! cynddylan-arthur",
-    "If the line is read in this way, it is one of the earliest mentions of Arthur anywhere, made only a few generations after his time. Jenny Rowland, who edited the poem, suggested another reading, and the question is still argued.[[cite:wt-cynddylan-wiki]]",
+    "If the line is read in this way, it is one of the earliest mentions of Arthur anywhere, made only a few generations after his time. Jenny Rowland, who edited the poem, held that it was most likely made in eastern Powys not long after Cynddylan’s death in 655.[[cite:g83-mj-cynddylan]]",
     "The poem ends with the poet remembering the rushes underfoot and the feather pillows of the halls by the rivers Pwll and Alun, and coming home to find no kinsman left.[[cite:wt-km-cynddylan]]",
 ], pCy=[
     "|| Lluniwyd | tua 655, yn fuan ar ôl marw Cynddylan",
@@ -309,7 +309,7 @@ PAGES["cynddylan"] = dict(pEn=[
     "## Meibion Cyndrwyn",
     "Mae’r bardd yn enwi brodyr Cynddylan, Rhiau, Rhirid, Rhiosedd a Rhygyfarch, ac yn cofio eu gwrhydri: gwartheg wedi’u gyrru adref o ddyffryn Taf, ymgyrchoedd tu hwnt i afon Tren, a chyrch mawr o flaen Caer Lwytgoed, lle dygodd Morial bymtheg cant o wartheg a phedwar ugain o feirch a’u harnais. Mae’r gerdd yn dangos Cynddylan yn gynghreiriad i Penda, brenin Mersia, ac fe’i cenir i frenin Dogfeiling yng Ngwynedd, sy’n dweud wrthym sut y safai teyrnasoedd y Brythoniaid gyda’i gilydd.[[cite:wt-km-cynddylan,g83-wcd-cynddylan]]",
     "!! cynddylan-arthur",
-    "Os darllenir y llinell fel hyn, mae’n un o’r cyfeiriadau cynharaf at Arthur yn unman, wedi’i wneud ychydig genedlaethau yn unig ar ôl ei oes. Awgrymodd Jenny Rowland, a olygodd y gerdd, ddarlleniad arall, a dadleuir am y peth o hyd.[[cite:wt-cynddylan-wiki]]",
+    "Os darllenir y llinell fel hyn, mae’n un o’r cyfeiriadau cynharaf at Arthur yn unman, wedi’i wneud ychydig genedlaethau yn unig ar ôl ei oes. Barnodd Jenny Rowland, a olygodd y gerdd, mai yn nwyrain Powys y’i lluniwyd yn fwyaf tebyg, yn fuan ar ôl marw Cynddylan yn 655.[[cite:g83-mj-cynddylan]]",
     "Mae’r gerdd yn gorffen â’r bardd yn cofio’r brwyn dan draed a gobenyddion plu neuaddau glannau Pwll ac Alun, ac yn dod adref i gael nad oes yr un câr ar ôl.[[cite:wt-km-cynddylan]]",
 ], people=["arthur"], links=[("event-the-songs-of-heledd.html", "The Songs of Heledd", "Canu Heledd"), ("text-graves.html", "The stanzas of the graves", "Englynion y Beddau"), ("text-cadwallon.html", "The poems of Cadwallon", "Moliant Cadwallon")])
 

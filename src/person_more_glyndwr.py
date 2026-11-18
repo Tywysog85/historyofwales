@@ -28,10 +28,10 @@ CITES["pxw-hop-llg"] = wp("Llywelyn Goch ap Meurig Hen", "Llywelyn_Goch_ap_Meuri
     "Bardd llys Cymraeg o sir Feirionnydd, yn ei flodau tua 1350–1390; fe’i cyfrifir, gydag Iolo Goch, yn un a gyflwynodd ac a boblogeiddiodd y cywydd yng ngogledd Cymru; mae’n enwog yn arbennig am ei Farwnad Lleucu Llwyd; golygodd Dafydd Johnston Gwaith Llywelyn Goch ap Meurig Hen (1998).")
 ADD["hopcyn-ap-tomos"] = dict(en=[
     "## One of Hopcyn’s poets",
-    "Llywelyn Goch ap Meurig Hen was one of the five poets whose awdlau to Hopcyn are in the Red Book, with Dafydd y Coed, Madog Dwygraig, Meurig ab Iorwerth and Ieuan Llwyd ab y Gargam.[[cite:g46-gdyc-hopcyn,g19-evans-redbook]] A court poet of Meirionnydd who flourished from about 1350 to 1390, he is given the credit, with Iolo Goch, for bringing the new cywydd to the north of Wales, and he is remembered above all for Marwnad Lleucu Llwyd, his elegy for the woman he loved.[[cite:pxw-hop-llg,pg-hopcyn-cy]]",
+    "Llywelyn Goch ap Meurig Hen was one of the five poets whose awdlau to Hopcyn are in the Red Book, with Dafydd y Coed, Madog Dwygraig, Meurig ab Iorwerth and Ieuan Llwyd ab y Gargam.[[cite:g46-gdyc-hopcyn,g19-evans-redbook]] A poet of Meirionnydd who flourished from about 1360 to 1390, one of the last of the Gogynfeirdd, he sang to Hopcyn ap Tomas of Ynys Dawy, and his elegy for Lleucu Llwyd of Pennal has become famous; when he died, Iolo Goch sang his elegy.[[cite:g69-dwb-llywelyngoch]]",
 ], cy=[
     "## Un o feirdd Hopcyn",
-    "Roedd Llywelyn Goch ap Meurig Hen yn un o’r pum bardd y mae eu hawdlau i Hopcyn yn y Llyfr Coch, gyda Dafydd y Coed, Madog Dwygraig, Meurig ab Iorwerth ac Ieuan Llwyd ab y Gargam.[[cite:g46-gdyc-hopcyn,g19-evans-redbook]] Yn fardd llys o Feirionnydd a oedd yn ei flodau o tua 1350 i 1390, rhoddir y clod iddo, gydag Iolo Goch, am ddod â’r cywydd newydd i ogledd Cymru, a chofir ef yn anad dim am Farwnad Lleucu Llwyd, ei farwnad i’r ferch a garai.[[cite:pxw-hop-llg,pg-hopcyn-cy]]",
+    "Roedd Llywelyn Goch ap Meurig Hen yn un o’r pum bardd y mae eu hawdlau i Hopcyn yn y Llyfr Coch, gyda Dafydd y Coed, Madog Dwygraig, Meurig ab Iorwerth ac Ieuan Llwyd ab y Gargam.[[cite:g46-gdyc-hopcyn,g19-evans-redbook]] Yn fardd o Feirionnydd a oedd yn ei flodau o tua 1360 i 1390, un o’r olaf o’r Gogynfeirdd, canodd i Hopcyn ap Tomas o Ynys Dawy, a daeth ei farwnad i Leucu Llwyd o Bennal yn enwog; pan fu farw, canodd Iolo Goch ei farwnad.[[cite:g69-dwb-llywelyngoch]]",
 ])
 
 # ---------------------------------------------------------------- Hywel Fychan

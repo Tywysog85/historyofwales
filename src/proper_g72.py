@@ -150,3 +150,243 @@ CITES["g72-nt-dinefwr"] = dict(short=("National Trust", "Yr Ymddiriedolaeth Gene
     note=("The White Park has been associated with Dinefwr since the 9th century and is probably the most ancient breed of cattle native to the British Isles; highly valued in early medieval times, fines were paid to the lords of Dinefwr in these cattle, and they are linked with the legend of the Lady of the Lake and the Physicians of Myddfai; Dinefwr Park near Llandeilo is an 800-acre estate with some of the oldest trees in Britain; reclaimed by the descendants of a powerful Welsh prince, Dinefwr Park and Newton House were home to the Rhys or Rice family for over 300 years.",
           "Mae’r Gwartheg Gwynion wedi’u cysylltu â Dinefwr ers y nawfed ganrif, ac mae’n debyg mai hwy yw’r brid hynaf o wartheg brodorol yn Ynysoedd Prydain; roeddent yn werthfawr iawn yn y cyfnod canoloesol cynnar, a thelid dirwyon i arglwyddi Dinefwr yn y gwartheg hyn, ac fe’u cysylltir â chwedl Morwyn y Llyn a Meddygon Myddfai; ystâd 800 erw ger Llandeilo yw Parc Dinefwr, gyda rhai o goed hynaf Prydain; adferwyd Parc Dinefwr a Thŷ Newton gan ddisgynyddion tywysog Cymreig grymus, a buont yn gartref i deulu Rhys neu Rice am dros 300 mlynedd."),
     url="https://www.nationaltrust.org.uk/visit/wales/dinefwr/the-white-park-cattle", lang="en")
+CITES["g72-mw-chariot"] = dict(short=("Amgueddfa Cymru, 2022", "Amgueddfa Cymru, 2022"), t="Further items relating to the Pembrokeshire Chariot declared Treasure",
+    by=("Amgueddfa Cymru – Museum Wales, press release, 23 June 2022", "Amgueddfa Cymru, datganiad i’r wasg, 23 Mehefin 2022"),
+    note=("An Iron Age chariot burial excavated on farmland in south Pembrokeshire in March 2019, after the finder Mike Smith reported decorated bronze chariot fittings; the two-wheeled chariot was buried whole, with harness fittings, an iron sword and spears; the grave lay at the centre of a circular burial monument near a previously unknown Iron Age promontory fort; Adam Gwilt called it the first known chariot burial ever found from Wales and southern Britain, of the second half of the first century AD, a window onto the Demetae.",
+          "Claddedigaeth cerbyd o Oes yr Haearn a gloddiwyd ar dir fferm yn ne Sir Benfro ym mis Mawrth 2019, wedi i’r darganfyddwr Mike Smith gofnodi ffitiadau cerbyd efydd addurnedig; claddwyd y cerbyd deulwyn yn gyfan, gyda ffitiadau harnais, cleddyf haearn a gwaywffyn; roedd y bedd yng nghanol heneb gladdu gron ger caer bentir o Oes yr Haearn nad oedd neb yn gwybod amdani; galwodd Adam Gwilt hi’r gladdedigaeth cerbyd gyntaf a gafwyd erioed yng Nghymru a de Prydain, o ail hanner y ganrif gyntaf OC, ffenestr ar y Demetae."),
+    url="https://museum.wales/news/1278/FURTHER-ITEMS-RELATING-TO-THE-PEMBROKESHIRE-CHARIOT-DECLARED-TREASURE/", lang="en")
+CITES["g72-coflein-jordanston"] = dict(short=("Coflein", "Coflein"), t="Jordanston Promontory Fort and Outworks, Llanstadwell (NPRN 424550)",
+    by=("RCAHMW, T. Driver, 2019", "CBHC, T. Driver, 2019"),
+    note=("A substantial wooded inland promontory fort found by the Dyfed Archaeological Trust in 2018 from LiDAR, with three lines of defences enclosing 0.9 ha; geophysical survey found outworks and ring ditches nearby; the metal-detected hoard from Jordanston Farm, Llanstadwell, excavated in 2019, came from the first Iron Age chariot burial discovered in Wales.",
+          "Caer bentir fewndirol goediog sylweddol a gafwyd gan Ymddiriedolaeth Archaeolegol Dyfed yn 2018 o LiDAR, â thair llinell o amddiffynfeydd yn amgáu 0.9 ha; cafodd arolwg geoffisegol allweithiau a ffosydd crwn gerllaw; daeth y celc a gafwyd â datgelydd metel ar Fferm Jordanston, Llanstadwell, ac a gloddiwyd yn 2019, o’r gladdedigaeth cerbyd gyntaf o Oes yr Haearn a gafwyd yng Nghymru."),
+    url="https://coflein.gov.uk/en/site/424550", lang="en")
+CITES["g72-cadw-breakwater"] = dict(short=("Cadw", "Cadw"), t="Holyhead Breakwater (listed building 5743, Grade II*)",
+    by=("Cadw, full report for listed buildings", "Cadw, adroddiad llawn adeiladau rhestredig"),
+    note=("An enormous Z-plan breakwater, 2.4 km long, stretching into Holyhead bay from Soldier’s Point; work began in 1848 and it was declared complete in August 1873, at a cost of £1,285,000; planned by James Meadows Rendell and finished by John Hawkshaw; over 7,000,000 tonnes of local quartz rubble from Holyhead mountain were brought down by a purpose-built broad-gauge railway, the upper parts in Moelfre limestone; graded II* as the longest and one of the most monumental piers in the British Isles.",
+          "Morglawdd anferth ar ffurf Z, 2.4 km o hyd, yn ymestyn i fae Caergybi o Soldier’s Point; dechreuwyd y gwaith yn 1848 a chyhoeddwyd ei gwblhau ym mis Awst 1873, am £1,285,000; fe’i cynlluniwyd gan James Meadows Rendell a’i orffen gan John Hawkshaw; daethpwyd â dros 7,000,000 tunnell o rwbel cwarts lleol o Fynydd Twr ar reilffordd lydan a godwyd i’r pwrpas, a’r rhannau uchaf o galchfaen Moelfre; Gradd II* fel y pier hiraf ac un o’r rhai mwyaf urddasol yn Ynysoedd Prydain."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5743", lang="en")
+CITES["g72-rspb-southstack"] = dict(short=("RSPB", "RSPB"), t="South Stack Nature Reserve, Anglesey",
+    by=("RSPB", "RSPB"),
+    note=("At South Stack rolling heathland and farmland meet rugged sea cliffs facing South Stack island and the Irish Sea; the cliffs are a vital breeding ground for guillemots, razorbills and puffins in spring, and the rare chough can be seen along the cliffs all year; Ellin’s Tower, a white Victorian building, looks out over the cliffs to the lighthouse.",
+          "Yn Ynys Lawd mae rhostir a thir fferm yn cyfarfod â chlogwyni môr garw sy’n wynebu ynys Ynys Lawd a Môr Iwerddon; mae’r clogwyni’n fan nythu hanfodol i heligogod, llursod a phalod yn y gwanwyn, a gellir gweld y frân goesgoch brin ar hyd y clogwyni drwy’r flwyddyn; mae Tŵr Elin, adeilad Fictoraidd gwyn, yn edrych dros y clogwyni at y goleudy."),
+    url="https://www.rspb.org.uk/days-out/reserves/south-stack", lang="en")
+CITES["g72-cadw-holyheadvillage"] = dict(short=("Cadw", "Cadw"), t="Holyhead Mountain Prehistoric Village",
+    by=("Cadw, places to visit", "Cadw, lleoedd i ymweld â hwy"),
+    note=("Around 20 of an estimated 50 original buildings survive, mostly circular hut foundations, some with traces of internal divisions, storage areas and stone benches and basins; once thought to be of the Roman occupation, because Roman coins and pottery were found, they are much older, the remains of a sizeable farming settlement used for many generations; nearby are Caer y Twr and the Bronze Age standing stones of Penrhosfeilw, 1.16 miles away; the village is 2¼ miles west of Holyhead.",
+          "Mae tua 20 o’r amcangyfrif o 50 adeilad gwreiddiol wedi goroesi, sylfeini cytiau crwn yn bennaf, rhai ag olion rhaniadau mewnol, mannau storio a meinciau a basnau carreg; credid unwaith eu bod o gyfnod y Rhufeiniaid, am fod darnau arian a chrochenwaith Rhufeinig wedi’u cael yno, ond maent yn llawer hŷn, olion anheddiad ffermio mawr a ddefnyddiwyd am genedlaethau lawer; gerllaw mae Caer y Twr a meini hirion Penrhosfeilw o’r Oes Efydd, 1.16 milltir i ffwrdd; mae’r pentref 2¼ milltir i’r gorllewin o Gaergybi."),
+    url="https://cadw.gov.wales/visit/places-to-visit/holyhead-mountain-prehistoric-village", lang="en")
+CITES["g72-cadw-cybi"] = dict(short=("Cadw", "Cadw"), t="St Cybi’s Church, Holyhead (listed building 5413, Grade I)",
+    by=("Cadw, full report for listed buildings", "Cadw, adroddiad llawn adeiladau rhestredig"),
+    note=("Traditionally founded by St Cybi within the walls of a late Roman fort; the present building dates mainly from a late fifteenth- and early sixteenth-century rebuilding, with a seventeenth-century tower; restored 1877–79 by Sir Gilbert Scott; the south (Stanley) chapel of 1896–97 holds an Italian marble monument with angels and effigy by Hamo Thornycroft, and a window by Morris & Co designed by Burne-Jones.",
+          "Yn ôl traddodiad fe’i sefydlwyd gan Sant Cybi o fewn muriau caer Rufeinig ddiweddar; mae’r adeilad presennol yn bennaf o ailgodi ddiwedd y bymthegfed a dechrau’r unfed ganrif ar bymtheg, gyda thŵr o’r ail ganrif ar bymtheg; adferwyd 1877–79 gan Syr Gilbert Scott; yn y capel deheuol (capel Stanley) o 1896–97 mae cofeb farmor Eidalaidd ag angylion a delw gan Hamo Thornycroft, a ffenestr gan Morris & Co a gynlluniwyd gan Burne-Jones."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5413", lang="en")
+CITES["g72-coflein-cybi"] = dict(short=("Coflein", "Coflein"), t="St Cybi’s Church, Holyhead (NPRN 27500)",
+    by=("RCAHMW, 2021", "CBHC, 2021"),
+    note=("Called a clas in 1282 and later a college of a provost and twelve canons, dissolved in 1548; the thirteenth-century chancel is the oldest part, transepts, aisles and porch were added about 1480–1520 and the south chapel in 1896–7; the church stands within the walls of what is thought to be a Roman stronghold; the monument to W. O. Stanley, of 1884, is an exceptional piece of late Victorian sculpture by Hamo Thornycroft, a white marble effigy between two angels.",
+          "Fe’i gelwid yn glas yn 1282 ac wedyn yn goleg o brofost a deuddeg canon, a ddiddymwyd yn 1548; y gangell o’r drydedd ganrif ar ddeg yw’r rhan hynaf, ychwanegwyd y transeptau, yr eiliau a’r porth tua 1480–1520 a’r capel deheuol yn 1896–7; saif yr eglwys o fewn muriau’r hyn y credir ei fod yn gadarnle Rhufeinig; mae’r gofeb i W. O. Stanley, o 1884, yn gerflun Fictoraidd hwyr eithriadol gan Hamo Thornycroft, delw farmor wen rhwng dau angel."),
+    url="https://coflein.gov.uk/en/site/27500", lang="en")
+CITES["g72-cadw-caernarfonwall"] = dict(short=('Cadw', 'Cadw'), t='Caernarfon Town Wall (listed building 3815, Grade I)',
+    by=('Cadw, full report for listed buildings', 'Cadw, adroddiad llawn adeiladau rhestredig'),
+    note=('The wall was begun in 1283 with the castle, probably under James of St George, and the first phase was finished by 1285; damaged in the rising of 1294 and restored in 1295; a circuit of about 730 metres with two gatehouses and eight round towers.',
+          'Dechreuwyd y mur yn 1283 gyda’r castell, dan gyfarwyddyd Iago o San Siôr mae’n debyg, a gorffennwyd y rhan gyntaf erbyn 1285; fe’i difrodwyd yng ngwrthryfel 1294 a’i adfer yn 1295; cylch o tua 730 metr â dau borthdy ac wyth tŵr crwn.'),
+    url='https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3815', lang="en")
+CITES["g72-cadw-lgstatue"] = dict(short=('Cadw', 'Cadw'), t='Statue of David Lloyd George, Caernarfon (listed building 3843, Grade II)',
+    by=('Cadw, full report for listed buildings', 'Cadw, adroddiad llawn adeiladau rhestredig'),
+    note=('On Castle Square opposite the castle; Lloyd George was Liberal MP for Caernarfon Boroughs from 1890 to 1945; the bronze statue was put up in 1921, while he was Prime Minister, and is by W. Goscombe John.',
+          'Ar y Maes gyferbyn â’r castell; bu Lloyd George yn AS Rhyddfrydol Bwrdeistrefi Caernarfon o 1890 hyd 1945; codwyd y cerflun efydd yn 1921, pan oedd yn Brif Weinidog, ac mae’n waith W. Goscombe John.'),
+    url='https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3843', lang="en")
+CITES["g72-festrail-caernarfon"] = dict(short=('Ffestiniog & Welsh Highland Railways Trust', 'Ymddiriedolaeth Rheilffyrdd Ffestiniog ac Eryri'), t='Diamond Jubilee Appeal: Caernarfon Station',
+    by=('Ffestiniog & Welsh Highland Railways Trust, 2018', 'Ymddiriedolaeth Rheilffyrdd Ffestiniog ac Eryri, 2018'),
+    note=('Caernarfon is a principal gateway to the Welsh Highland Railway; in November 2018 the £3 million new station was virtually complete, to open for daily services in 2019.',
+          'Mae Caernarfon yn un o brif byrth Rheilffordd Eryri; ym mis Tachwedd 2018 roedd yr orsaf newydd gwerth £3 miliwn bron yn barod, i agor ar gyfer y gwasanaethau dyddiol yn 2019.'),
+    url='https://festrail.co.uk/appeal/caernarfon.html', lang="en")
+CITES["g72-planet-colegharlech"] = dict(short=('Planet', 'Planet'), t='A Requiem for Coleg Harlech',
+    by=('Sam Christie, Planet, 2019', 'Sam Christie, Planet, 2019'),
+    note=('Coleg Harlech, founded by Dr Thomas Jones, offered a ‘second chance’ education from 1927 to 2017: residential, broad and free to students, for those who had missed a decent education the first time; its first building, Wern Fawr, was built by George Walton in 1908.',
+          'Rhoddai Coleg Harlech, a sefydlwyd gan Dr Thomas Jones, addysg ‘ail gyfle’ o 1927 hyd 2017: preswyl, eang ac am ddim i’r myfyrwyr, i’r rhai a fethodd gael addysg dda y tro cyntaf; codwyd ei adeilad cyntaf, Wern Fawr, gan George Walton yn 1908.'),
+    url='https://www.planetmagazine.org.uk/planet-extra/requiem-coleg-harlech', lang="en")
+CITES["g72-coflein-erinfa"] = dict(short=('Coflein', 'Coflein'), t='Erinfa, Harlech (NPRN 420186)',
+    by=('RCAHMW, 2018', 'CBHC, 2018'),
+    note=('A large nineteenth-century house north-east of Harlech, the holiday home of the poet Alfred Perceval Graves, who retired there in 1919 and died there in 1931; his son, the poet and novelist Robert Graves, spent time there, especially as a child.',
+          'Tŷ mawr o’r bedwaredd ganrif ar bymtheg i’r gogledd-ddwyrain o Harlech, cartref gwyliau’r bardd Alfred Perceval Graves, a ymddeolodd yno yn 1919 ac a fu farw yno yn 1931; treuliodd ei fab, y bardd a’r nofelydd Robert Graves, amser yno, yn enwedig yn blentyn.'),
+    url='https://coflein.gov.uk/en/site/420186', lang="en")
+CITES["g72-cadw-tudorrose"] = dict(short=('Cadw', 'Cadw'), t='Tudor Rose, 32 Castle Street, Beaumaris (listed building 5605, Grade II*)',
+    by=('Cadw, full report for listed buildings', 'Cadw, adroddiad llawn adeiladau rhestredig'),
+    note=('A late medieval hall house with a cross wing facing the street; the hall, originally timber-framed, was later rebuilt in stone and has a four-bay arched-brace roof with Tudor-rose bosses; after 1945 it was restored by the artist Hendrik Lek.',
+          'Neuadd-dy o ddiwedd yr Oesoedd Canol ag adain groes yn wynebu’r stryd; ailgodwyd y neuadd, a oedd yn ffrâm bren yn wreiddiol, mewn carreg yn ddiweddarach, ac mae ganddi do pedwar bae â bwâu a bosau rhosyn Tuduraidd; wedi 1945 fe’i hadferwyd gan yr arlunydd Hendrik Lek.'),
+    url='https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5605', lang="en")
+CITES["g72-coflein-tudorrose"] = dict(short=('Coflein', 'Coflein'), t='Tudor Rose; Castle Street, No. 32, Beaumaris (NPRN 15919)',
+    by=('RCAHMW, 2004–2010', 'CBHC, 2004–2010'),
+    note=('An exceptionally well-preserved town house; tree-ring dating shows the timber-framed street range was built in the 1480s (felling date 1485/6), and carbon dating of 1458–94 shows the hall is of much the same date; the hall was floored over in the mid sixteenth century.',
+          'Tŷ tref sydd wedi’i gadw’n eithriadol o dda; dengys dyddio cylchoedd coed i’r rhes ffrâm bren ar y stryd gael ei chodi yn yr 1480au (dyddiad cwympo 1485/6), a dengys dyddio carbon o 1458–94 fod y neuadd o’r un cyfnod fwy neu lai; gosodwyd llawr yn y neuadd ganol yr unfed ganrif ar bymtheg.'),
+    url='https://coflein.gov.uk/en/site/15919', lang="en")
+CITES["g72-cadw-bullshead"] = dict(short=('Cadw', 'Cadw'), t='Ye Olde Bull’s Head Inn, Beaumaris (listed building 5601, Grade II*)',
+    by=('Cadw, full report for listed buildings', 'Cadw, adroddiad llawn adeiladau rhestredig'),
+    note=('Of seventeenth-century origin, with a painted sign once dated 1617, but substantially rebuilt and enlarged in 1766, the date on a rainwater head; only a stair survives of the first building.',
+          'O darddiad yn yr ail ganrif ar bymtheg, gydag arwydd wedi’i baentio a ddyddiwyd unwaith yn 1617, ond fe’i hailgodwyd a’i helaethu’n sylweddol yn 1766, y dyddiad ar ben peipen law; dim ond grisiau sydd ar ôl o’r adeilad cyntaf.'),
+    url='https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5601', lang="en")
+CITES["g72-dwb-rllwyd"] = dict(short=('Dictionary of Welsh Biography', 'Y Bywgraffiadur Cymreig'), t='Llwyd, Richard (‘Bard of Snowdon’; 1752–1835), poet and authority on Welsh heraldry and genealogy',
+    by=('William Llewelyn Davies, Dictionary of Welsh Biography', 'William Llewelyn Davies, Y Bywgraffiadur Cymreig'),
+    note=('Born at the King’s Head, Beaumaris, and schooled for nine months at the Beaumaris Free School; he later retired to Beaumaris, where he helped raise a monument to David Hughes, the school’s founder; he became an authority on Welsh heraldry and genealogy.',
+          'Ganed yn y King’s Head, Biwmares, a chafodd naw mis yn Ysgol Rydd Biwmares; ymddeolodd yn ddiweddarach i Fiwmares, lle bu’n help i godi cofeb i David Hughes, sylfaenydd yr ysgol; daeth yn awdurdod ar herodraeth ac achau Cymru.'),
+    url='https://biography.wales/article/s-LLWY-RIC-1752', lang="en")
+CITES["g72-dwb-hdavies"] = dict(short=('Dictionary of Welsh Biography', 'Y Bywgraffiadur Cymreig'), t='Davies, Hugh (1739–1821), cleric and author of Welsh Botanology',
+    by=('William Llewelyn Davies, Dictionary of Welsh Biography', 'William Llewelyn Davies, Y Bywgraffiadur Cymreig'),
+    note=('Rector of Llandegfan, Anglesey, 1778–87, then of Aber; he retired to Beaumaris and there wrote Welsh Botanology (1813), a catalogue of the native plants of Anglesey in Latin, English and Welsh; a Fellow of the Linnean Society from 1790.',
+          'Rheithor Llandegfan, Môn, 1778–87, ac wedyn Aber; ymddeolodd i Fiwmares ac yno ysgrifennodd Welsh Botanology (1813), catalog o blanhigion brodorol Môn yn Lladin, Saesneg a Chymraeg; Cymrawd o Gymdeithas Linnaeus o 1790.'),
+    url='https://biography.wales/article/s-DAVI-HUG-1739', lang="en")
+CITES["g72-cadw-pembrokeoldchapel"] = dict(short=('Cadw', 'Cadw'), t='The Old Chapel, 69a Main Street, Pembroke (listed building 6382, Grade II)',
+    by=('Cadw, full report for listed buildings', 'Cadw, adroddiad llawn adeiladau rhestredig'),
+    note=('A high two-storey stone building with a stone-vaulted basement, probably late medieval, and an upper floor rebuilt in the eighteenth or nineteenth century; known as the Old Chapel because John Wesley is said to have preached here in 1767; Wesley preached in the area every year from 1763 to 1789; in the nineteenth century it was the brewhouse of the York Tavern.',
+          'Adeilad carreg uchel deulawr â seler gromennog o garreg, o ddiwedd yr Oesoedd Canol mae’n debyg, a llawr uchaf a ailgodwyd yn y ddeunawfed neu’r bedwaredd ganrif ar bymtheg; fe’i gelwir yr Hen Gapel am y dywedir i John Wesley bregethu yma yn 1767; pregethai Wesley yn yr ardal bob blwyddyn o 1763 hyd 1789; yn y bedwaredd ganrif ar bymtheg bragdy’r York Tavern ydoedd.'),
+    url='https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6382', lang="en")
+CITES["g72-monastic-pembroke"] = dict(short=('Monastic Wales', 'Monastic Wales'), t='Site details: Pembroke (Priory), also known as Monkton',
+    by=('Monastic Wales', 'Monastic Wales'),
+    note=('St Nicholas’s Priory, Pembroke (Monkton), was founded in 1098 by Arnulf of Montgomery, earl of Pembroke, as an alien priory of St Martin of Séez, and later granted to St Albans; the present parish church of St Nicholas incorporates medieval fabric of the priory church, and Monkton Old Hall, now owned by the Landmark Trust, may have been the priory’s guesthouse and gatehouse.',
+          'Sefydlwyd Priordy Sant Nicolas, Penfro (Monkton), yn 1098 gan Arnulf de Montgomery, iarll Penfro, yn briordy estron i Sant Martin o Séez, ac fe’i rhoddwyd wedyn i St Albans; mae eglwys blwyf bresennol Sant Nicolas yn cynnwys gwaith canoloesol o eglwys y priordy, ac efallai mai Hen Neuadd Monkton, sydd bellach yn eiddo i Ymddiriedolaeth Landmark, oedd tŷ gwesteion a phorthdy’r priordy.'),
+    url='https://monasticwales.org/site/10', lang="en")
+CITES["g72-coflein-monktonhall"] = dict(short=('Coflein', 'Coflein'), t='Monkton Old Hall; Old Hall, Pembroke (NPRN 22328)',
+    by=('RCAHMW, 2002', 'CBHC, 2002'),
+    note=('A medieval building, possibly of thirteenth- or fourteenth-century origin, restored from ruin in the late nineteenth and early twentieth centuries; it had two halls one above the other, the lower vaulted and partly cut in the rock; possibly a guesthouse of Monkton Priory, founded about 1098 and dissolved in 1539.',
+          'Adeilad canoloesol, o’r drydedd neu’r bedwaredd ganrif ar ddeg o bosibl, a adferwyd o adfail ddiwedd y bedwaredd ganrif ar bymtheg a dechrau’r ugeinfed; roedd ganddo ddwy neuadd y naill uwchben y llall, yr isaf yn gromennog ac wedi’i thorri’n rhannol yn y graig; tŷ gwesteion Priordy Monkton efallai, a sefydlwyd tua 1098 ac a ddiddymwyd yn 1539.'),
+    url='https://coflein.gov.uk/en/site/22328', lang="en")
+CITES["g72-cadw-llansilin"] = dict(short=('Cadw', 'Cadw'), t='Church of St Silin, Llansilin (listed building 638, Grade I)',
+    by=('Cadw, full report for listed buildings', 'Cadw, adroddiad llawn adeiladau rhestredig'),
+    note=('In origin a clas church, head of the deanery of Cynllaith; a thirteenth-century lancet and other early details survive; it is thought the church was ruined in the early fifteenth century, at the same time as Sycharth was destroyed, and it was rebuilt with two naves about 1500; a timber spire burned down in 1813, and the west tower was built in 1832.',
+          'Eglwys clas yn wreiddiol, pen deoniaeth Cynllaith; mae ffenestr fain o’r drydedd ganrif ar ddeg a manylion cynnar eraill wedi goroesi; credir i’r eglwys gael ei difetha ddechrau’r bymthegfed ganrif, yr un pryd ag y dinistriwyd Sycharth, ac fe’i hailgodwyd â dau gorff tua 1500; llosgwyd meindwr pren yn 1813, a chodwyd y tŵr gorllewinol yn 1832.'),
+    url='https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=638', lang="en")
+CITES["g72-cpat-llansilin"] = dict(short=('Clwyd-Powys Archaeological Trust', 'Ymddiriedolaeth Archaeolegol Clwyd-Powys'), t='Montgomeryshire Churches Survey: Church of St Silin, Llansilin (HER 101080)',
+    by=('Clwyd-Powys Archaeological Trust', 'Ymddiriedolaeth Archaeolegol Clwyd-Powys'),
+    note=('A double-naved church, at one time dedicated to St Giles, originally a clas foundation; remains of a thirteenth-century cruciform church survive; it was laid waste, probably in the time of Owain Glyndŵr, and remodelled in the Perpendicular style; the tower dates from 1832.',
+          'Eglwys â dau gorff, a gysegrwyd ar un adeg i Sant Giles, sefydliad clas yn wreiddiol; mae olion eglwys groesffurf o’r drydedd ganrif ar ddeg wedi goroesi; fe’i difethwyd, yn oes Owain Glyndŵr mae’n debyg, a’i hailfodelu yn null y Perpendicwlar; o 1832 y daw’r tŵr.'),
+    url='https://cpat.org.uk/Archive/churches/montgom/101080.htm', lang="en")
+CITES["g72-dwb-huwmorys"] = dict(short=('Dictionary of Welsh Biography', 'Y Bywgraffiadur Cymreig'), t='Morys, Huw (Eos Ceiriog; 1622–1709), poet',
+    by=('David Jenkins, Dictionary of Welsh Biography', 'David Jenkins, Y Bywgraffiadur Cymreig'),
+    note=('He spent most of his long life at Pontymeibion, in the parish of Llansilin, where he moved with his family about 1647; a churchman and royalist, warden of Llansilin church; he was buried on 31 August 1709 on the south side of Llansilin church, beneath a window bearing his englynion cyffes.',
+          'Treuliodd y rhan fwyaf o’i oes hir ym Mhontymeibion, ym mhlwyf Llansilin, lle symudodd gyda’i deulu tua 1647; eglwyswr a brenhinwr, warden eglwys Llansilin; fe’i claddwyd ar 31 Awst 1709 ar ochr ddeheuol eglwys Llansilin, dan ffenestr a’i englynion cyffes arni.'),
+    url='https://biography.wales/article/s-MORY-HUW-1622', lang="en")
+CITES["g72-pcw-hoover"] = dict(short=('People’s Collection Wales', 'Casgliad y Werin Cymru'), t='The Hoover factory, Pentrebach, Merthyr Tydfil, on its opening on 12 October 1948',
+    by=('Merthyr Tydfil Central Library, via People’s Collection Wales', 'Llyfrgell Ganolog Merthyr Tudful, drwy Gasgliad y Werin Cymru'),
+    note=('The opening of the Hoover factory at Pentrebach on 12 October 1948 was a major step towards the diversification of industry in the valley, and the overcoming of mass unemployment since the collapse of the local iron industry.',
+          'Roedd agor ffatri Hoover ym Mhentre-bach ar 12 Hydref 1948 yn gam mawr tuag at amrywio diwydiant yn y cwm, a goresgyn y diweithdra mawr ers cwymp y diwydiant haearn lleol.'),
+    url='https://www.peoplescollection.wales/items/32525', lang="en")
+CITES["g72-coflein-cefnviaduct"] = dict(short=('Coflein', 'Coflein'), t='Cefn-Coed-y-Cymmer Viaduct; Cefn Viaduct, Merthyr Tydfil (NPRN 34786)',
+    by=('RCAHMW, 2010–2012', 'CBHC, 2010–2012'),
+    note=('A viaduct of fifteen arches set on a curve, built by Savin and Ward in 1866 to carry the Brecon and Merthyr Railway over the Taf Fawr; 235 m long and 36.6 m high; refurbished, it now forms part of the Taff Trail.',
+          'Traphont o bymtheg bwa ar dro, a godwyd gan Savin a Ward yn 1866 i gario Rheilffordd Aberhonddu a Merthyr dros y Taf Fawr; 235 m o hyd a 36.6 m o uchder; wedi’i hadnewyddu, mae bellach yn rhan o Lwybr Taf.'),
+    url='https://coflein.gov.uk/en/site/34786', lang="en")
+CITES["g72-cadw-cefnviaduct"] = dict(short=('Cadw', 'Cadw'), t='Cefn Railway Viaduct (listed building 11377, Grade II*)',
+    by=('Cadw, full report for listed buildings', 'Cadw, adroddiad llawn adeiladau rhestredig'),
+    note=('Built in 1866 for £25,000; planned in limestone, but a stonemasons’ strike in February 1866 led the company to buy 800,000 bricks and use bricklayers to finish the fifteen arches; it was built on a curve to meet the conditions of the Crawshay estate.',
+          'Codwyd yn 1866 am £25,000; fe’i cynlluniwyd mewn calchfaen, ond arweiniodd streic gan y seiri maen yn Chwefror 1866 i’r cwmni brynu 800,000 o frics a defnyddio bricwyr i orffen y pymtheg bwa; fe’i codwyd ar dro i fodloni amodau ystad Crawshay.'),
+    url='https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11377', lang="en")
+CITES["g72-dwb-johnnyowen"] = dict(short=('Dictionary of Welsh Biography', 'Y Bywgraffiadur Cymreig'), t='Owens, Johnny Richard (Johnny Owen) (1956–1980), boxer',
+    by=('Mel Williams, Dictionary of Welsh Biography', 'Mel Williams, Y Bywgraffiadur Cymreig'),
+    note=('Born in Merthyr Tydfil on 7 January 1956; the ‘matchstick man’ became British bantamweight champion in 1977, Commonwealth champion and, in 1980, European champion; he died on 4 November 1980 after his world title fight with Lupe Pintor in Los Angeles, and was buried in Pant Cemetery above Merthyr.',
+          'Ganed ym Merthyr Tudful ar 7 Ionawr 1956; daeth y ‘matchstick man’ yn bencampwr pwysau bantam Prydain yn 1977, yn bencampwr y Gymanwlad ac, yn 1980, yn bencampwr Ewrop; bu farw ar 4 Tachwedd 1980 wedi’i ornest am deitl y byd â Lupe Pintor yn Los Angeles, ac fe’i claddwyd ym mynwent Pant uwchben Merthyr.'),
+    url='https://biography.wales/article/s11-OWEN-RIC-1956', lang="en")
+CITES["g72-bbc-booktown"] = dict(short=('BBC News', 'BBC News'), t='Bookish Blaenavon opens new chapter',
+    by=('BBC News, 27 June 2003', 'BBC News, 27 Mehefin 2003'),
+    note=('In June 2003 Blaenavon declared itself a Booktown, with ten new bookshops, following the example of Hay, the original Booktown; once home to 25,000 people, the town then had about 6,000.',
+          'Ym Mehefin 2003 cyhoeddodd Blaenafon ei hun yn Dref Lyfrau, â deg siop lyfrau newydd, gan ddilyn esiampl y Gelli, y Dref Lyfrau gyntaf; bu 25,000 o bobl yn byw yno unwaith, a thua 6,000 bryd hynny.'),
+    url='https://news.bbc.co.uk/2/hi/uk_news/wales/3023862.stm', lang="en")
+CITES["g72-dwb-rvaughan"] = dict(short=('Dictionary of Welsh Biography', 'Y Bywgraffiadur Cymreig'), t='Vaughan, Robert (1592?–1667), antiquary, collector of the famous Hengwrt library',
+    by=('Evan David Jones, Dictionary of Welsh Biography', 'Evan David Jones, Y Bywgraffiadur Cymreig'),
+    note=('Born at Gwengraig, Dolgellau, about 1592, he settled at Hengwrt and gathered the famous Hengwrt library; it stayed at Hengwrt until 1859, when it passed by the will of Sir Robert Williames Vaughan to W. W. E. Wynne of Peniarth; Sir John Williams’s purchase of the reversion of the Hengwrt-Peniarth library was one of the deciding factors in setting up the National Library of Wales at Aberystwyth.',
+          'Ganed yn y Wengraig, Dolgellau, tua 1592, ymsefydlodd yn Hengwrt a chasglu llyfrgell enwog Hengwrt; arhosodd yn Hengwrt hyd 1859, pan aeth trwy ewyllys Syr Robert Williames Vaughan i W. W. E. Wynne o Beniarth; roedd pryniant Syr John Williams o wrthdro llyfrgell Hengwrt-Peniarth yn un o’r ffactorau a benderfynodd sefydlu Llyfrgell Genedlaethol Cymru yn Aberystwyth.'),
+    url='https://biography.wales/article/s-VAUG-ROB-1592', lang="en")
+CITES["g72-cadw-westgate"] = dict(short=('Cadw', 'Cadw'), t='Westgate Hotel, Newport (listed building 3015, Grade II)',
+    by=('Cadw, full report for listed buildings', 'Cadw, adroddiad llawn adeiladau rhestredig'),
+    note=('Built in 1887 by the architect E. A. Lansdowne, in the French Renaissance style, but keeping in its entrance the Regency porch of the earlier hotel; there has been a hotel on or near the site since 1709; the key Chartist episode in Newport took place outside the former hotel in 1839.',
+          'Codwyd yn 1887 gan y pensaer E. A. Lansdowne, yn null y Dadeni Ffrengig, ond gan gadw yn ei fynedfa borth Rhaglywiaethol y gwesty cynt; bu gwesty ar y safle neu’n agos ato er 1709; digwyddodd prif bennod y Siartwyr yng Nghasnewydd y tu allan i’r hen westy yn 1839.'),
+    url='https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3015', lang="en")
+CITES["g72-coflein-chartistmonument"] = dict(short=('Coflein', 'Coflein'), t='Chartist Uprising Monument, Westgate, Newport (NPRN 412332)',
+    by=('RCAHMW, 2010', 'CBHC, 2010'),
+    note=('In 1839 John Frost led several thousand men on a march to Newport for the People’s Charter, and more than twenty were shot dead; small groups of bronze figures by Christopher Kelly, showing scenes from the rising, were put up in front of the Westgate Hotel in 1991.',
+          'Yn 1839 arweiniodd John Frost filoedd o ddynion ar orymdaith i Gasnewydd dros Siarter y Bobl, a saethwyd dros ugain yn farw; codwyd grwpiau bach o ffigurau efydd gan Christopher Kelly, yn dangos golygfeydd o’r gwrthryfel, o flaen Gwesty’r Westgate yn 1991.'),
+    url='https://coflein.gov.uk/en/site/412332', lang="en")
+CITES["g72-pssa-kelly"] = dict(short=('Public Statues and Sculpture Association', 'Public Statues and Sculpture Association'), t='Kelly, Christopher',
+    by=('David A. Cross, Public Statues and Sculpture Association, 2017', 'David A. Cross, Public Statues and Sculpture Association, 2017'),
+    note=('Christopher Kelly, born in Leeds in 1960, a sculptor who studied fine art in Cardiff; his public commissions include The Chartists, 1990, at Newport.',
+          'Christopher Kelly, a aned yn Leeds yn 1960, cerflunydd a astudiodd gelfyddyd gain yng Nghaerdydd; ymhlith ei gomisiynau cyhoeddus mae The Chartists, 1990, yng Nghasnewydd.'),
+    url='https://pssauk.org/public-sculpture-of-britain/biography/kelly-christopher/', lang="en")
+CITES["g72-nation-dewinton"] = dict(short=('Nation.Cymru', 'Nation.Cymru'), t='Anti-fascist battle to be commemorated with new blue plaque',
+    by=('Nation.Cymru, 25 May 2026', 'Nation.Cymru, 25 Mai 2026'),
+    note=('On 11 June 1936 an estimated 6,000 anti-fascist demonstrators gathered on De Winton Field, Tonypandy, to oppose a rally of Mosley’s British Union of Fascists; met with heckling and stones, the rally was abandoned after about 30 minutes; thirty-seven demonstrators were charged, and four later went to fight in Spain, among them Harry Dobson of Blaenclydach.',
+          'Ar 11 Mehefin 1936 ymgasglodd tua 6,000 o wrthdystwyr gwrth-ffasgaidd ar Gae De Winton, Tonypandy, i wrthwynebu rali gan Undeb Ffasgwyr Prydain Mosley; wedi’i heclo a’i llabyddio, rhoddwyd y gorau i’r rali ar ôl tua 30 munud; cyhuddwyd dau ar bymtheg ar hugain o’r gwrthdystwyr, ac aeth pedwar yn ddiweddarach i ymladd yn Sbaen, yn eu plith Harry Dobson o Flaenclydach.'),
+    url='https://nation.cymru/news/anti-fascist-battle-to-be-commemorated-with-new-blue-plaque/', lang="en")
+CITES["g72-llaislafur-1914"] = dict(short=('Llais Llafur', 'Llais Llafur'), t='National Fund for Mining Disasters (Llais Llafur, 24 January 1914, p. 1)',
+    by=('Llais Llafur, via Welsh Newspapers Online', 'Llais Llafur, drwy Bapurau Newydd Cymru Ar-lein'),
+    note=('Delegates from colliery disaster relief funds, among them the Senghenydd Relief Fund, met at the Mansion House, London, under the Lord Mayor, and approved a proposal for a national fund for the relief of the families of those killed in mining disasters.',
+          'Cyfarfu cynrychiolwyr cronfeydd cymorth trychinebau glofaol, yn eu plith Cronfa Gymorth Senghennydd, ym Mhlasty’r Arglwydd Faer, Llundain, a chymeradwyo cynnig am gronfa genedlaethol i gynorthwyo teuluoedd y rhai a laddwyd mewn trychinebau glofaol.'),
+    url='https://newspapers.library.wales/view/3977391/3977392', lang="en")
+CITES["g72-cadw-penrhyn"] = dict(short=('Cadw', 'Cadw'), t='Penrhyn Castle (listed building 3659, Grade I)',
+    by=('Cadw, full report for listed buildings', 'Cadw, adroddiad llawn adeiladau rhestredig'),
+    note=('Built in the form of a vast Norman castle to the design of Thomas Hopper for George Hay Dawkins-Pennant between 1820 and 1837; its 70 roofs cover over an acre and it is about 200 yards long; the 124 ft keep, based on Castle Hedingham in Essex, held the family quarters on four floors; the total cost is unknown but cannot have been less than the £123,000 claimed by Catherine Sinclair in 1839; the Grand Hall is like the transept of a Norman cathedral, with stained glass of the zodiac and the months by Thomas Willement (completed 1835); the Grand Staircase took ten years to complete; set in the landscaped grounds of Penrhyn Park; since 1951 it has belonged to the National Trust, with over 40,000 acres of the family estates around Ysbyty Ifan and the Ogwen valley.',
+          'Fe’i codwyd ar ffurf castell Normanaidd anferth i gynllun Thomas Hopper ar gyfer George Hay Dawkins-Pennant rhwng 1820 a 1837; mae ei 70 to yn gorchuddio dros erw ac mae tua 200 llath o hyd; daliai’r gorthwr 124 troedfedd, ar batrwm Castell Hedingham yn Essex, ystafelloedd y teulu ar bedwar llawr; nid yw’r gost lawn yn hysbys ond ni allai fod yn llai na’r £123,000 a hawliodd Catherine Sinclair yn 1839; mae’r Neuadd Fawr fel transept eglwys gadeiriol Normanaidd, â gwydr lliw o’r sidydd a’r misoedd gan Thomas Willement (gorffennwyd 1835); cymerodd y Grisiau Mawr ddeng mlynedd i’w gorffen; saif mewn tiroedd tirluniedig ym Mharc Penrhyn; er 1951 mae’n eiddo i’r Ymddiriedolaeth Genedlaethol, gyda dros 40,000 erw o ystadau’r teulu o amgylch Ysbyty Ifan a Dyffryn Ogwen.'),
+    url='https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3659', lang="en")
+CITES["g72-mw-bigpittour"] = dict(short=('Amgueddfa Cymru', 'Amgueddfa Cymru'), t='Big Pit: Underground Tour',
+    by=('Amgueddfa Cymru – Museum Wales', 'Amgueddfa Cymru'),
+    note=('Visitors travel 90 metres (300 feet) underground on a tour of a section of the original workings, led by one of Big Pit’s miner guides; they walk about 700 metres, wearing a helmet and carrying a lamp of 5 kg on a belt; up to 17 people a tour, lasting about an hour.',
+          'Mae ymwelwyr yn mynd 90 metr (300 troedfedd) dan ddaear ar daith o amgylch rhan o’r hen weithfeydd, dan arweiniad un o dywyswyr glofaol y Pwll Mawr; maent yn cerdded tua 700 metr, yn gwisgo helmed ac yn cario lamp 5 kg ar wregys; hyd at 17 o bobl ar bob taith, sy’n para tuag awr.'),
+    url='https://museum.wales/learn/activity/139/Big-Pit-Underground-Tour/', lang="en")
+CITES["g72-mw-bigpitabout"] = dict(short=('Amgueddfa Cymru', 'Amgueddfa Cymru'), t='What’s Here – Big Pit National Coal Museum',
+    by=('Amgueddfa Cymru – Museum Wales', 'Amgueddfa Cymru'),
+    note=('Big Pit is a real coal mine and one of Britain’s leading mining museums, high on the heather-clad moors of Blaenafon; visitors go 300 feet underground with a real miner; there are also the Mining Galleries, the Pithead Baths and the historic colliery buildings; the landscape was made a World Heritage Site in 2000, and Big Pit is an anchor point on the European Route of Industrial Heritage, 850 sites in 32 countries.',
+          'Mae’r Pwll Mawr yn bwll glo go iawn ac yn un o brif amgueddfeydd glofaol Prydain, yn uchel ar rostiroedd grugog Blaenafon; mae ymwelwyr yn mynd 300 troedfedd dan ddaear gyda glöwr go iawn; mae hefyd Orielau’r Glo, Baddonau’r Pwll ac adeiladau hanesyddol y lofa; gwnaed y dirwedd yn Safle Treftadaeth y Byd yn 2000, ac mae’r Pwll Mawr yn un o bwyntiau angor Llwybr Treftadaeth Ddiwydiannol Ewrop, 850 o safleoedd mewn 32 o wledydd.'),
+    url='https://museum.wales/bigpit/about', lang="en")
+CITES["g72-cardiffharbour-flatholm"] = dict(short=('Cardiff Harbour Authority', 'Awdurdod Harbwr Caerdydd'), t='Flat Holm Island: Island History',
+    by=('Cardiff Harbour Authority', 'Awdurdod Harbwr Caerdydd'),
+    note=('St Cadoc made frequent visits to the island in the late 6th century for quiet meditation, especially in Lent; the name holm is Scandinavian for a river island; the Anglo-Saxon Chronicle says that in 1067 Gytha, Harold’s mother, went out to Flat Holm and stayed some time before going overseas to St Omer; the first light was kindled on 1 December 1737; the fortress was completed in 1869, with nine guns in four batteries; from 1883 the island held an isolation hospital against cholera; on 13 May 1897 Marconi and George Kemp sent the first wireless signals over open water between Flat Holm and Lavernock Point.',
+          'Âi Sant Cadog i’r ynys yn fynych ddiwedd y 6ed ganrif i fyfyrio’n dawel, yn enwedig yn y Grawys; gair Llychlynnaidd am ynys mewn afon yw holm; dywed Cronicl yr Eingl-Sacsoniaid i Gytha, mam Harold, fynd allan i Ynys Echni yn 1067 ac aros yno am beth amser cyn mynd dros y môr i St Omer; cyneuwyd y golau cyntaf ar 1 Rhagfyr 1737; cwblhawyd y gaer yn 1869, â naw gwn mewn pedwar batri; o 1883 roedd ysbyty ynysu rhag colera ar yr ynys; ar 13 Mai 1897 anfonodd Marconi a George Kemp y signalau diwifr cyntaf dros ddŵr agored rhwng Ynys Echni a Thrwyn Larnog.'),
+    url='https://www.cardiffharbour.com/flat-holm-island/island-history/', lang="en")
+CITES["g72-coflein-flatholm"] = dict(short=('Coflein', 'Coflein'), t='Flat Holm (NPRN 33126)',
+    by=('RCAHMW, 2010', 'CBHC, 2010'),
+    note=('Although offshore, Flat Holm lies within the parish of St Mary, Cardiff; a lighthouse was built by William Crispe and Benjamin Lund; the island was under military occupation from 1866 to 1903, with four batteries, the Palmerston Forts; an isolation hospital, first authorised in 1883 to protect Cardiff from ship-borne cholera, was out of use by 1937; the first radio transmission and reception in the world was made between Flat Holm and Lavernock by Marconi on 13 May 1897.',
+          'Er ei bod allan yn y môr, mae Ynys Echni ym mhlwyf y Santes Fair, Caerdydd; codwyd goleudy gan William Crispe a Benjamin Lund; bu’r ynys dan feddiant milwrol o 1866 hyd 1903, â phedwar batri, Caerau Palmerston; roedd ysbyty ynysu, a awdurdodwyd gyntaf yn 1883 i amddiffyn Caerdydd rhag colera o’r llongau, allan o ddefnydd erbyn 1937; gwnaed y trosglwyddiad a’r derbyniad radio cyntaf yn y byd rhwng Ynys Echni a Larnog gan Marconi ar 13 Mai 1897.'),
+    url='https://coflein.gov.uk/en/site/33126', lang="en")
+CITES["g72-cpat-whitford"] = dict(short=('Clwyd-Powys Archaeological Trust', 'Ymddiriedolaeth Archaeolegol Clwyd-Powys'), t='Flintshire Churches Survey: Church of St Mary and St Beuno, Whitford (HER 102357)',
+    by=('Clwyd-Powys Archaeological Trust', 'Ymddiriedolaeth Archaeolegol Clwyd-Powys'),
+    note=('The church is believed to have been founded by St Beuno in the seventh century and first appears in the written record as ‘Widford’ in Domesday Book in 1086; it lies just over five miles south-east of Prestatyn; the west tower was rebuilt in 1842–3, paid for by Edward Mostyn and Lady Emma Pennant; the Mostyn chapel and family vault are at the east end of the north aisle, and there is a memorial to Thomas Pennant; Moses Griffiths, Pennant’s artist, is buried in the churchyard.',
+          'Credir i’r eglwys gael ei sefydlu gan Sant Beuno yn y seithfed ganrif, ac mae’n ymddangos gyntaf mewn ysgrifen fel ‘Widford’ yn Llyfr Domesday yn 1086; saif ychydig dros bum milltir i’r de-ddwyrain o Brestatyn; ailgodwyd y tŵr gorllewinol yn 1842–3, ar draul Edward Mostyn a’r Arglwyddes Emma Pennant; mae capel a chladdgell teulu Mostyn ym mhen dwyreiniol yr eil ogleddol, ac mae cofeb i Thomas Pennant; claddwyd Moses Griffith, arlunydd Pennant, yn y fynwent.'),
+    url='https://cpat.org.uk/Archive/churches/flint/102357.htm', lang="en")
+CITES["g72-4br-pinkpavilion"] = dict(short=('4barsrest', '4barsrest'), t='Bands no longer in the pink in Wales',
+    by=('4barsrest, 30 December 2015', '4barsrest, 30 Rhagfyr 2015'),
+    note=('The Pink Pavilion, first put up at Swansea in 2006, its colour chosen to show the Eisteddfod’s support for a cancer charity, became a cultural icon; its last brass band contest was held at Meifod in 2015, and a new pavilion was to be used at Abergavenny in 2016.',
+          'Daeth y Pafiliwn Pinc, a godwyd gyntaf yn Abertawe yn 2006, ei liw wedi’i ddewis i ddangos cefnogaeth yr Eisteddfod i elusen canser, yn eicon diwylliannol; cynhaliwyd ei gystadleuaeth bandiau pres olaf ym Meifod yn 2015, ac roedd pafiliwn newydd i’w ddefnyddio yn y Fenni yn 2016.'),
+    url='https://www.4barsrest.com/news/21368/bands-no-longer-in-the-pink-in-wales', lang="en")
+CITES["g72-dp-pinkpavilion"] = dict(short=('Daily Post', 'Daily Post'), t='National Eisteddfod’s iconic pink pavilion to be replaced, but by what?',
+    by=('Eryl Crump, Daily Post, 28 November 2015', 'Eryl Crump, Daily Post, 28 Tachwedd 2015'),
+    note=('After ten years the Pink Pavilion would not be used at the 2016 Eisteddfod in Abergavenny; the chief executive Elfed Roberts called it an iconic building; the 2015 Eisteddfod at Meifod made a surplus of £54,721.',
+          'Wedi deng mlynedd ni fyddai’r Pafiliwn Pinc yn cael ei ddefnyddio yn Eisteddfod 2016 yn y Fenni; galwodd y prif weithredwr Elfed Roberts ef yn adeilad eiconig; gwnaeth Eisteddfod 2015 ym Meifod warged o £54,721.'),
+    url='https://www.dailypost.co.uk/whats-on/arts-culture-news/national-eisteddfods-iconic-pink-pavilion-10517410', lang="en")
+CITES["g72-luard-margan"] = dict(short=('Luard (ed.), Annales Monastici, vol. I, 1864', 'Luard (gol.), Annales Monastici, cyf. I, 1864'), t='Annales Monastici, vol. I: Annales de Margan, A.D. 1066–1232 (Rolls Series)',
+    by=('Henry Richards Luard (ed.), London, 1864', 'Henry Richards Luard (gol.), Llundain, 1864'),
+    note=('The first volume of the Rolls Series Annales Monastici prints the Latin annals of Margam Abbey, running from 1066 to 1232, with those of Tewkesbury and Burton; the Margam annals tell of the finding of the remains of King Arthur at Glastonbury and of the death of Prince Arthur under King John, and are the chief source for Glamorgan from 1185 to 1232.',
+          'Mae cyfrol gyntaf Annales Monastici yng Nghyfres y Rolls yn argraffu annalau Lladin Abaty Margam, o 1066 hyd 1232, gyda rhai Tewkesbury a Burton; mae annalau Margam yn sôn am ddarganfod gweddillion y Brenin Arthur yn Glastonbury ac am farwolaeth y Tywysog Arthur dan y Brenin John, a hwy yw’r brif ffynhonnell i Forgannwg o 1185 hyd 1232.'),
+    url='https://archive.org/details/annalesmonastici01luar', lang="en")
+CITES["g72-coxe-chepstow"] = dict(short=('Coxe, Historical Tour in Monmouthshire, 1801', 'Coxe, Historical Tour in Monmouthshire, 1801'), t='An Historical Tour in Monmouthshire, chapters 1–15 (St Pierre and Llanfair Discoed)',
+    by=('William Coxe, London, 1801', 'William Coxe, Llundain, 1801'),
+    note=('Sir Nicholas Kemeys of Cefn Mabli, created a baronet in 1642, was killed in defending Chepstow castle; the regicide Harry Marten was confined exactly twenty years in the castle of Chepstow, and with his guard’s leave was sometimes received at St Pierre by the royalist Thomas Lewis, to whom he gave his portrait.',
+          'Lladdwyd Syr Nicholas Kemeys o Gefn Mabli, a wnaed yn farwnig yn 1642, wrth amddiffyn castell Cas-gwent; carcharwyd y brenin-laddwr Harry Marten am ugain mlynedd union yng nghastell Cas-gwent, a chyda chaniatâd ei warchodwr fe’i croesewid weithiau yn St Pierre gan y brenhinwr Thomas Lewis, a roddodd ei bortread iddo.'),
+    url='https://archive.org/stream/historicaltourin00coxe/historicaltourin00coxe_djvu.txt', lang="en")
+CITES["g72-cadw-cardiganshirehall"] = dict(short=('Cadw', 'Cadw'), t='The Old Shire Hall, Cardigan (listed building 10488, Grade II*)',
+    by=('Cadw, full report for listed buildings', 'Cadw, adroddiad llawn adeiladau rhestredig'),
+    note=('At the south end of the High Street; founded in 1764 but possibly not finished until 1797, and altered in 1827–30 by David Evans of Cardigan; built for the assize courts, held there until 1889, with a corn market on the lower floor; its clock face is dated 1844.',
+          'Ym mhen deheuol y Stryd Fawr; fe’i sefydlwyd yn 1764 ond efallai na orffennwyd hi hyd 1797, a’i newid yn 1827–30 gan David Evans o Aberteifi; fe’i codwyd i’r brawdlysoedd, a gynhaliwyd yno hyd 1889, â marchnad ŷd ar y llawr isaf; mae wyneb ei chloc wedi’i ddyddio 1844.'),
+    url='https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10488', lang="en")
+CITES["g72-cadw-vangatehouse"] = dict(short=('Cadw', 'Cadw'), t='Gatehouse and attached courtyard wall at Van House (listed building 21063, Grade II)',
+    by=('Cadw, full report for listed buildings', 'Cadw, adroddiad llawn adeiladau rhestredig'),
+    note=('Van House was built in the early sixteenth century and substantially rebuilt after 1583 by Thomas Lewis, who died in 1594; in 1616 Sir Edward Lewis moved his seat to St Fagans Castle; the house may have been largely dismantled after 1736, when the Lewis estates passed to the Earl of Plymouth.',
+          'Codwyd y Fan ddechrau’r unfed ganrif ar bymtheg a’i hailgodi’n sylweddol wedi 1583 gan Thomas Lewis, a fu farw yn 1594; yn 1616 symudodd Syr Edward Lewis ei breswylfa i Gastell Sain Ffagan; efallai i’r tŷ gael ei ddatgymalu i raddau helaeth wedi 1736, pan aeth ystadau teulu Lewis i Iarll Plymouth.'),
+    url='https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21063', lang="en")
+CITES["g72-coflein-van"] = dict(short=('Coflein', 'Coflein'), t='Castell-y-Fan (NPRN 18638)',
+    by=('RCAHMW, 2003', 'CBHC, 2003'),
+    note=('A sixteenth- and seventeenth-century mansion with a gatehouse and the remains of extensive gardens, in a walled park of 850 acres; it is said to have been built with stone from the ruins of Caerphilly Castle; it fell into ruin after the 1960s and was renovated in the 1990s.',
+          'Plasty o’r unfed a’r ail ganrif ar bymtheg â phorthdy ac olion gerddi helaeth, mewn parc caerog o 850 erw; dywedir iddo gael ei godi â cherrig o adfeilion Castell Caerffili; aeth yn adfail wedi’r 1960au ac fe’i hadnewyddwyd yn y 1990au.'),
+    url='https://coflein.gov.uk/en/site/18638/', lang="en")
+CITES["g72-dwb-lewisvan"] = dict(short=('Dictionary of Welsh Biography', 'Y Bywgraffiadur Cymreig'), t='Lewis family, of Van, Glamorganshire',
+    by=('Henry John Randall, Dictionary of Welsh Biography', 'Henry John Randall, Y Bywgraffiadur Cymreig'),
+    note=('A prominent Glamorgan family known for a lengthy pedigree and a marvellous aptitude for acquiring property; Thomas Lewis added to the Van; his son Sir Edward Lewis bought St Fagans Castle in 1616; Richard Lewis neglected and possibly dismantled the Van, and Thomas Lewis, the last Lewis of Van, died in 1736.',
+          'Teulu amlwg ym Morgannwg, a adwaenid am ach hir a dawn ryfeddol i gael eiddo; ychwanegodd Thomas Lewis at y Fan; prynodd ei fab Syr Edward Lewis Gastell Sain Ffagan yn 1616; esgeulusodd Richard Lewis y Fan a’i datgymalu efallai, a bu farw Thomas Lewis, yr olaf o deulu Lewis y Fan, yn 1736.'),
+    url='https://biography.wales/article/s-LEWI-VAN-1548', lang="en")

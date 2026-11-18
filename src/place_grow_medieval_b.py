@@ -149,16 +149,16 @@ GROW["carregcennen"] = dict(en=[
     "## The Wars of the Roses",
     "In 1454 and 1455 the castle was repaired and garrisoned at the command of Gruffudd ap Nicolas, and in the Wars of the Roses it held for the Lancastrian side. For that reason the Yorkists made it unusable in 1462, so that it could not be held again.[[cite:g20-dwb-gapn,g03-cadw-carregcennen]]",
     "## A farm and a castle",
-    "The second Earl Cawdor began to restore the castle in the nineteenth century, and in 1932 it passed into the guardianship of the Office of Works. In the 1960s, through a slip in the wording of Lord Cawdor’s deeds, it came to the Morris family of Castell Farm along with the farm, and it is still owned by their family and cared for by Cadw.[[cite:pg-carregcennenc-wiki]]",
-    "## Rare breeds and tea",
-    "Since 1982 the farm buildings have been part of a farm park with rare breeds of cattle and sheep, and the old threshing barn is now a tea room and shop. Within the walls, the gatehouse, the tallest part of the castle, served as its keep, and more than £500 was spent on repairs between 1414 and 1421.[[cite:pg-carregcennenc-wiki]]",
+    "Today the castle stands above a working farm with livestock, and visitors park by the castle farm and walk up to it. It is a jointly managed site, not staffed by Cadw, and it keeps its own opening times.[[cite:g73-cadw-ccennen-visit,g73-ccc-farm]]",
+    "## Longhorns and tea",
+    "The farm keeps pedigree Longhorn cattle, and there are tea rooms and a craft shop. Within the walls, visitors enter by an elaborate barbican overlooked by twin towers, and can explore the natural cave and the vaulted passage cut into the cliff face. Readers of Countryfile magazine voted it the most romantic ruin in Wales.[[cite:g73-ccc-farm,g73-cadw-ccennen-visit]]",
 ], cy=[
     "## Rhyfeloedd y Rhos",
     "Yn 1454 a 1455 trwsiwyd y castell a gosodwyd garsiwn ynddo ar orchymyn Gruffudd ap Nicolas, ac yn Rhyfeloedd y Rhosynnau safodd gyda’r Lancastriaid. Am hynny gwnaeth yr Iorciaid ef yn amhosibl ei ddefnyddio yn 1462, fel na ellid ei ddal eto.[[cite:g20-dwb-gapn,g03-cadw-carregcennen]]",
     "## Fferm a chastell",
-    "Dechreuodd ail Iarll Cawdor adfer y castell yn y bedwaredd ganrif ar bymtheg, ac yn 1932 aeth i warchodaeth y Swyddfa Waith. Yn y 1960au, trwy lithriad yng ngeiriad gweithredoedd yr Arglwydd Cawdor, daeth i deulu Morris o Fferm Castell gyda’r fferm, ac mae’n dal yn eiddo i’w teulu ac yng ngofal Cadw.[[cite:pg-carregcennenc-wiki]]",
-    "## Bridiau prin a the",
-    "Ers 1982 mae adeiladau’r fferm yn rhan o barc fferm â bridiau prin o wartheg a defaid, ac mae’r hen ysgubor ddyrnu’n ystafell de a siop bellach. O fewn y muriau, y porthdy, rhan dalaf y castell, oedd ei orthwr, a gwariwyd dros £500 ar atgyweirio rhwng 1414 a 1421.[[cite:pg-carregcennenc-wiki]]",
+    "Heddiw saif y castell uwchben fferm weithiol â da byw, ac mae ymwelwyr yn parcio wrth fferm y castell ac yn cerdded i fyny ato. Safle a reolir ar y cyd ydyw, heb staff Cadw, ac mae’n cadw ei amseroedd agor ei hun.[[cite:g73-cadw-ccennen-visit,g73-ccc-farm]]",
+    "## Gwartheg hirgorn a the",
+    "Mae’r fferm yn cadw gwartheg Hirgorn pedigri, ac mae ystafelloedd te a siop grefftau. O fewn y muriau, mae ymwelwyr yn mynd i mewn drwy farbican cywrain dan gysgod dau dŵr, a gallant archwilio’r ogof naturiol a’r rhodfa fwaog a dorrwyd i wyneb y graig. Pleidleisiodd darllenwyr cylchgrawn Countryfile mai dyma’r adfail mwyaf rhamantus yng Nghymru.[[cite:g73-ccc-farm,g73-cadw-ccennen-visit]]",
 ])
 
 GROW["ewloe"] = dict(en=[
@@ -191,7 +191,7 @@ GROW["dinasbran"] = dict(en=[
     "## Left to the crows",
     "After the death of Llywelyn ap Gruffudd in 1282 a new castle was built at Holt, on the Dee, as the centre of the lordship, and Dinas Brân was never repaired but left to fall into ruin.[[cite:g73-coflein-dinasbran,g19-coflein-dinasbran,g70-cpat-dinasbran]]",
     "## Chastiel Bran",
-    "The castle first appears in story in the thirteenth-century romance of Fulk FitzWarin, as Chastiel Bran, where the knight Payn Peveril overcomes the giant Gogmagog, whom King Brân himself could not defeat.[[cite:pg-dinasbranc-wiki]]",
+    "A castle called Chastiel Bran appears at the start of the romance of Fulk FitzWarin, which survives in a French manuscript of about 1320 and reflects a lost romance of the late thirteenth century. There King Bran, son of Donwal, rebuilt the town, but an evil spirit in the shape of the giant Geomagog despoiled it by night, until the knight Payn Peverel overcame it by the virtue of the cross on his shield.[[cite:g73-dwb-fitzwarin,g73-kempwelch-fulk]]",
     "## The Eglwyseg rocks",
     "Behind the hill rise the Eglwyseg Rocks. The castle is cared for by Denbighshire County Council with the help of Cadw, and the steep path up from the lane takes fifteen to twenty-five minutes each way.[[cite:g73-coflein-dinasbran,g70-cpat-dinasbran]]",
 ], cy=[
@@ -200,7 +200,7 @@ GROW["dinasbran"] = dict(en=[
     "## Wedi’i adael i’r brain",
     "Wedi marw Llywelyn ap Gruffudd yn 1282 codwyd castell newydd yn Holt, ar afon Dyfrdwy, yn ganolfan i’r arglwyddiaeth, ac ni thrwsiwyd Dinas Brân byth ond ei adael i fynd yn adfail.[[cite:g73-coflein-dinasbran,g19-coflein-dinasbran,g70-cpat-dinasbran]]",
     "## Chastiel Bran",
-    "Ymddengys y castell gyntaf mewn stori yn rhamant Fulk FitzWarin o’r drydedd ganrif ar ddeg, fel Chastiel Bran, lle mae’r marchog Payn Peveril yn trechu’r cawr Gogmagog, na allai’r Brenin Brân ei hun ei drechu.[[cite:pg-dinasbranc-wiki]]",
+    "Mae castell o’r enw Chastiel Bran yn ymddangos ar ddechrau rhamant Fulk FitzWarin, sydd wedi goroesi mewn llawysgrif Ffrangeg o tua 1320 ac sy’n adlewyrchu rhamant goll o ddiwedd y drydedd ganrif ar ddeg. Yno ailgododd y Brenin Brân fab Dyfnwal y dref, ond ysbeiliai ysbryd drwg ar ffurf y cawr Geomagog hi liw nos, nes i’r marchog Payn Peverel ei drechu trwy rinwedd y groes ar ei darian.[[cite:g73-dwb-fitzwarin,g73-kempwelch-fulk]]",
     "## Creigiau Eglwyseg",
     "Y tu ôl i’r bryn mae creigiau Eglwyseg yn codi. Mae’r castell dan ofal Cyngor Sir Ddinbych gyda help Cadw, ac mae’r llwybr serth i fyny o’r lôn yn cymryd rhwng chwarter awr a phum munud ar hugain bob ffordd.[[cite:g73-coflein-dinasbran,g70-cpat-dinasbran]]",
 ])
