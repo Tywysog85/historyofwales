@@ -87,6 +87,15 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Far trees: their pictures are baked from fuller trees with a second "normal" picture, so they light like round crowns. Leaf pictures need colour in their see-through pixels (else dark outlines); a changed picture needs a new file name (cached 30 days).
 - Never put a `//` comment in the middle of a line with sed: it hides the rest of the line and esbuild fails. Bundle with `--log-level=error` and read the errors.
 
+### Court 3D kit pieces (18 November 2026)
+- `tools/court3d.src.js` gives every court `K.well`, `K.cart`, `K.doorLeaves` (hung on a face, arched or square, open 0–1), `K.river` (flowing water, wet banks, stones, reeds) and `K.armsHanging` (true arms on a folded cloth: `gwynedd`, `deheubarth`, `powys` = Powys Fadog, argent a lion sable). Use these, not flat panels.
+- A hanging's `ry` must face into the room: if its folds show as thin stripes it faces the wall. Check doors and leaves stand on the ground with `shoot.js`-style views before going live.
+
+### Photo-real courts in Blender (18 November 2026)
+- Each court stop also has a 360° picture rendered in Blender Cycles (`src/static/court/pano/<id>-<stop>.webp`); the court page shows "See it as in real life (360°)" once every stop has one. Scripts in `tools/blender/`.
+- Export: bundle `tools/blender/glb.src.js` (court path swapped in) to `_site/court-<id>.js`, then `node tools/blender/export_court.js <page url> <out> <stops>` writes `<out>.glb` + `.cams.json`; `python3 tools/blender/fix_glb.py` fixes NaN rotations. Put the normal bundle back after.
+- Render: `python3 tools/blender/fetch_assets.py`, then `blender -b --python tools/blender/run_all.py -- <glb folder> <out> [ids]` (or bpy 5.3 from pip); `pano_to_still.py` cuts the stills out of the 360°. Long renders go on Ifan's PC.
+
 ### Whole poems on pages that had only a guide (18 November 2026)
 - Ifan: every text page needs the guide, the whole original and an English translation. Put the original in `src/poems_full/<id>.cy` and the English in `<id>.en` (one line per line, a blank line between verses), then add a line to `WORKS` in `src/welshtexts_full.py`. The text goes at the end of the page, under "The whole poem". `mine=True` marks English that is my own, used where nothing was printed before 1925.
 - When both files have the same number of verses, `poembox.full()` sets each verse beside its English. Scans are fetched on Ifan's Mini-PC through Remote Control while Actions is off. `tools/poems/clean_skene.py` gives a rough clean of Skene's OCR.
