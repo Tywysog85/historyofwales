@@ -139,12 +139,12 @@ ADD["llywelyn-ap-seisyll"] = dict(en=[
     "## Abergwili",
     "Abergwili, where Llywelyn won the south, lies above the north bank of the Tywi, close to Carmarthen. Bishop William Barlow of St Davids, appointed in 1536, made a former college there into his home, and it stayed the palace of the bishops of St Davids until 1972. Bishop Laud built its chapel, consecrated in 1625, and after a fire in 1902 the palace was rebuilt closely on its old plan. It has been the county museum ever since the bishops left.[[cite:g11-cadw-abergwili,g11-cadw-abergwili-park]]",
     "## Merlin’s Hill",
-    "Above the village rises Merlin’s Hill, crowned by an Iron Age hillfort, and local tradition holds that Myrddin lies at rest there.[[cite:pxg-lls-ag]]",
+    "Above the village, north-east of Carmarthen, rises Bryn Myrddin, Merlin’s Hill, and some say that Myrddin was held in a hidden cave within it.[[cite:fin1-vw-merlinshill]]",
 ], cy=[
     "## Abergwili",
     "Saif Abergwili uwchben glan ogleddol Tywi, yn agos at Gaerfyrddin, lle enillodd Llywelyn y de. Gwnaeth yr Esgob William Barlow o Dyddewi, a benodwyd yn 1536, hen goleg yno yn gartref iddo, a bu’n blas esgobion Tyddewi hyd 1972. Cododd yr Esgob Laud ei gapel, a gysegrwyd yn 1625, ac wedi tân yn 1902 ailgodwyd y plas yn agos at ei hen gynllun. Bu’n amgueddfa’r sir byth er pan adawodd yr esgobion.[[cite:g11-cadw-abergwili,g11-cadw-abergwili-park]]",
     "## Bryn Myrddin",
-    "Uwchben y pentref mae Bryn Myrddin yn codi, a bryngaer o Oes yr Haearn ar ei ben, ac yn ôl traddodiad lleol mae Myrddin yn gorffwys yno.[[cite:pxg-lls-ag]]",
+    "Uwchben y pentref, i’r gogledd-ddwyrain o Gaerfyrddin, mae Bryn Myrddin yn codi, a dywed rhai i Fyrddin gael ei ddal mewn ogof gudd ynddo.[[cite:fin1-vw-merlinshill]]",
 ])
 
 # ---------------------------------------------------------------- Sulien

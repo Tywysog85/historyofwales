@@ -12,10 +12,10 @@ CITES["pxm-mei-en"] = wp("Bardsey Island", "Bardsey_Island",
     "Saif Ynys Enlli 1.9 milltir (3.1 km) oddi ar benrhyn Llŷn; gyda’i 179 hectar hi yw’r bedwaredd ynys fwyaf oddi ar arfordir Cymru; ystyr yr enw yw ‘Yr Ynys yn y Cerrynt’; mae croes ymhlith yr adfeilion yn coffáu’r 20,000 o seintiau y dywedir eu bod wedi’u claddu yno; dim ond adfeilion clochdy’r hen abaty o’r 13eg ganrif sydd ar ôl; yn yr Oesoedd Canol cyfrifid tair pererindod i Enlli gyfwerth ag un i Rufain; codwyd y goleudy yn 1821 gan Joseph Nelson; cyhoeddwyd yr ynys yn Warchodfa Natur Genedlaethol yn 1986.")
 ADD["meilyr-brydydd"] = dict(en=[
     "## Ynys Enlli",
-    "The island where Meilyr asked to lie is almost two miles off the tip of Llŷn, 179 hectares of it, and its Welsh name means the island in the currents. A cross among the ruins remembers the twenty thousand saints said to be buried there, and in the Middle Ages three pilgrimages to Enlli were counted as worth one to Rome. Only the ruins of the thirteenth-century bell tower of its abbey remain. Its lighthouse was built in 1821, and since 1986 the whole island has been a National Nature Reserve.[[cite:pxm-mei-en]]",
+    "The island where Meilyr asked to lie, Ynys Enlli, lies two miles off the tip of Llŷn. Monks came to it on pilgrimage from the fifth century, and many asked to be buried there; Saint Cadfan founded its monastery in the sixth century, and three pilgrimages to Enlli were said to be worth one to Rome.[[cite:fin2-dp-bardsey,fin3-dp-enlli]]",
 ], cy=[
     "## Ynys Enlli",
-    "Saif yr ynys lle gofynnodd Meilyr am gael gorwedd bron i ddwy filltir oddi ar flaen Llŷn, 179 hectar ohoni, ac ystyr ei henw yw’r ynys yn y cerrynt. Mae croes ymhlith yr adfeilion yn cofio’r ugain mil o seintiau y dywedir eu bod wedi’u claddu yno, ac yn yr Oesoedd Canol cyfrifid tair pererindod i Enlli gyfwerth ag un i Rufain. Dim ond adfeilion clochdy ei habaty o’r drydedd ganrif ar ddeg sydd ar ôl. Codwyd ei goleudy yn 1821, ac er 1986 mae’r ynys gyfan yn Warchodfa Natur Genedlaethol.[[cite:pxm-mei-en]]",
+    "Gorwedd yr ynys lle gofynnodd Meilyr am gael gorwedd, Ynys Enlli, ddwy filltir oddi ar benrhyn Llŷn. Deuai mynachod yno ar bererindod o’r bumed ganrif, a gofynnodd llawer am gael eu claddu yno; sefydlodd Sant Cadfan ei mynachlog yn y chweched ganrif, a dywedid bod tair pererindod i Enlli yn werth un i Rufain.[[cite:fin2-dp-bardsey,fin3-dp-enlli]]",
 ])
 
 # ---------------------------------------------------------------- Gruffudd ap Rhys

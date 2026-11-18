@@ -565,7 +565,7 @@ PAGES["bleddyn"] = dict(pEn=[
     "## His elegies",
     "Bleddyn made elegies for Dafydd Benfras, the chief poet before him, for Goronwy ab Ednyfed, steward of Gwynedd, whom he called the buttress of Gwynedd, and for Dafydd ap Gruffudd ab Owain Brogyntyn, one of the lords of Edeirnion.[[cite:g05-dwb-benfras,g83-ggam-benfras,g83-lloyd-bleddyn]]",
     "## The three sons of Gruffudd",
-    "He is remembered above all for his elegies for Llywelyn ap Gruffudd and his brothers Dafydd and Owain Goch, the princes of Gwynedd who all died in the years of the war of 1282.[[cite:gp-bleddyn-wici]] He also made a single poem for all three, the ode to the three sons of Gruffudd ap Llywelyn, made after the execution of Prince Dafydd in 1283; it is the latest of his poems that can be dated.[[cite:g83-dwb-bleddyn]]",
+    "He sang above all to the sons of Gruffudd ap Llywelyn ap Iorwerth, Prince Llywelyn and his brothers, and to the chieftains of Gwynedd, and all his work for them is praise and elegy.[[cite:g83-dwb-bleddyn]] He also made a single poem for all three, the ode to the three sons of Gruffudd ap Llywelyn, made after the execution of Prince Dafydd in 1283; it is the latest of his poems that can be dated.[[cite:g83-dwb-bleddyn]]",
     "## His last poem",
     "Like Meilyr Brydydd a century and a half before him, Bleddyn made a marwysgafn, a poem for his own deathbed; all his other poems are praise and elegy. Thirteen of his odes are kept in the Hendregadredd Manuscript.[[cite:g83-dwb-bleddyn]]",
 ], pCy=[
@@ -576,7 +576,7 @@ PAGES["bleddyn"] = dict(pEn=[
     "## Ei farwnadau",
     "Lluniodd Bleddyn farwnadau i Ddafydd Benfras, y pencerdd o’i flaen, i Oronwy ab Ednyfed, distain Gwynedd, a alwodd yn ateg Gwynedd, ac i Ddafydd ap Gruffudd ab Owain Brogyntyn, un o arglwyddi Edeirnion.[[cite:g05-dwb-benfras,g83-ggam-benfras,g83-lloyd-bleddyn]]",
     "## Tri mab Gruffudd",
-    "Fe’i cofir yn bennaf am ei farwnadau i Lywelyn ap Gruffudd a’i frodyr Dafydd ac Owain Goch, tywysogion Gwynedd a fu farw i gyd ym mlynyddoedd rhyfel 1282.[[cite:gp-bleddyn-wici]] Lluniodd hefyd un gerdd i’r tri, ei awdl i dri mab Gruffudd ap Llywelyn, wedi dienyddio’r Tywysog Dafydd yn 1283; dyma’r olaf o’i gerddi y gellir ei dyddio.[[cite:g83-dwb-bleddyn]]",
+    "Canodd yn bennaf i feibion Gruffudd ap Llywelyn ab Iorwerth, y Tywysog Llywelyn a’i frodyr, ac i benaethiaid Gwynedd, a mawl a marwnad yw ei holl waith iddynt.[[cite:g83-dwb-bleddyn]] Lluniodd hefyd un gerdd i’r tri, ei awdl i dri mab Gruffudd ap Llywelyn, wedi dienyddio’r Tywysog Dafydd yn 1283; dyma’r olaf o’i gerddi y gellir ei dyddio.[[cite:g83-dwb-bleddyn]]",
     "## Ei gerdd olaf",
     "Fel Meilyr Brydydd ganrif a hanner o’i flaen, lluniodd Bleddyn farwysgafn, cerdd i’w wely angau ei hun; mawl a marwnad yw ei holl gerddi eraill. Cedwir tair awdl ar ddeg o’i waith yn Llawysgrif Hendregadredd.[[cite:g83-dwb-bleddyn]]",
 ], people=["llywelyn-ap-gruffudd", "dafydd-ap-gruffudd", "ednyfed-fychan"],

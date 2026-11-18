@@ -132,3 +132,19 @@ New pages cannot be fetched until GitHub Actions is back. So: fix everything the
 
 ## The site's own Library has old texts in full (18 Nov)
 Before asking for an old text, look in /home/user/historyofwales/src/library_texts/*.json (Mabinogion Guest 1849/1877, Brut y Tywysogion ab Ithel 1860, Brut Tysilio, Meddygon Myddfai, Hanes Gruffudd ap Cynan, Lives of the Welsh Saints Rees 1853, Book of Llandaf, Laws of Hywel Dda Owen 1841, Red Book histories). Cite them with a chip naming the old edition and the site's /en/library/<book>-<part> page.
+
+## FINAL PASS (18 Nov, evening): Ifan chose "One last search, then remove"
+This is the last pass. Nothing more will be fetched. Every Wikipedia marker in your files must be gone when you finish.
+1. Famous facts: the PC searched for one proper page each. Files: /home/user/historyofwales/_research/need/need-famous-<slug>.txt
+   (first line "URL: ..."; the slug list with descriptions is _research/famous/list.txt). grep them for your page's words.
+   Use a page only for what it really says (chip note says exactly that); reword the sentence to match where it backs only part.
+   NOT FOUND (no source): tanni-oath, llamau, mevans, bamberg, dee-recorde, peniarth28, cyrwen.
+   Contradicted: dee007 (Royal College of Physicians says no evidence Dee signed "007": remove that claim);
+   tonypandy1908 (WRU page puts the match at Aberdare: correct the place, cite the WRU page).
+   Weak sites (earlybritishkingdoms.com, historyhit, lonelyplanet, encyclopedia.com, ebsco, welshcountry.co.uk,
+   slateroof.co.uk, open-concerts, tes.com) may be used only if nothing better exists in the research; prefer rewording.
+2. Everything else: fix from the research you already have (S/research.py, --grep, existing chips, the Library); if
+   nothing proper says it, reword to what proper sources say, or remove the sentence in English AND Welsh.
+   Do NOT write needs files. Do NOT leave anything waiting.
+3. Report: write S/reports/<group>.md listing EVERY sentence reworded or removed (file, entry, old English, reason),
+   and every famous fact dropped. This goes to Ifan.

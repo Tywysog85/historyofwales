@@ -64,7 +64,7 @@ LONG["cerrigbach"] = dict(
         "|| Objects | Some 180, of iron and bronze[[cite:g25-past-cerrigbach,g25-museum-cerrigbach]]",
         "|| Now | Amgueddfa Cymru – Museum Wales[[cite:g25-museum-gangchain,g25-museum-cerrigbach]]",
         "## The chain that pulled lorries",
-        "In 1942 the runway at RAF Valley was being lengthened, and peat was dug from the bog at the lake’s south edge to spread over the sandy ground. The head groundsman, William Owen Roberts, saw an old iron chain caught in the teeth of a harrow. Nobody knew its age, and it was hitched to a tractor to pull lorries out of the mud. Two thousand years old, it did the job without trouble.[[cite:lp-cerrigbach-wiki,lp-cerrigbach-cy]]",
+        "During the war the runways at RAF Valley were being lengthened, and peat was dredged from the bogs to spread over the sandy ground. When a lorry stuck in the mud, the head groundsman, William Owen Roberts, used an old chain he had seen lying about to pull it free, two or three times that day. Two thousand years old, it did the job without trouble.[[cite:fin2-dp-cerrigbach]]",
         "## Gifts to the water",
         "More treasures came out of the peat, a few on the spot and the rest on the airfield where the peat had been spread. There were seven swords, six spearheads, parts of a shield, part of a bronze trumpet, two gang chains, iron wagon tyres, horse gear, a blacksmith’s tools, pieces of two cauldrons, iron bars for trading and animal bones.[[cite:g25-museum-cerrigbach,g25-museum-gangchain]]",
         "## A holy lake",
@@ -78,7 +78,7 @@ LONG["cerrigbach"] = dict(
         "|| Gwrthrychau | Tua 180, o haearn ac efydd[[cite:g25-past-cerrigbach,g25-museum-cerrigbach]]",
         "|| Heddiw | Amgueddfa Cymru[[cite:g25-museum-gangchain,g25-museum-cerrigbach]]",
         "## Y gadwyn a dynnai lorïau",
-        "Yn 1942 roedd rhedfa RAF y Fali yn cael ei hymestyn, a chodwyd mawn o’r gors ar lan ddeheuol y llyn i’w daenu dros y tir tywodlyd. Gwelodd y prif dirmon, William Owen Roberts, hen gadwyn haearn wedi’i dal yn nannedd og. Ni wyddai neb ei hoed, a’i chlymu wrth dractor i dynnu lorïau o’r mwd. Er ei bod yn ddwy fil oed, gwnaeth y gwaith heb drafferth.[[cite:lp-cerrigbach-wiki,lp-cerrigbach-cy]]",
+        "Yn ystod y rhyfel roedd rhedfeydd RAF y Fali yn cael eu hymestyn, a chodwyd mawn o’r corsydd i’w daenu dros y tir tywodlyd. Pan aeth lori’n sownd yn y mwd, defnyddiodd y prif dirmon, William Owen Roberts, hen gadwyn a welsai’n gorwedd gerllaw i’w thynnu’n rhydd, ddwy neu dair gwaith y diwrnod hwnnw. Er ei bod yn ddwy fil oed, gwnaeth y gwaith heb drafferth.[[cite:fin2-dp-cerrigbach]]",
         "## Rhoddion i’r dŵr",
         "Daeth rhagor o drysorau o’r mawn, ambell un yn y fan a’r lle a’r gweddill ar y maes awyr lle taenwyd y mawn. Roedd yno saith cleddyf, chwe phen gwaywffon, darnau tarian, rhan o utgorn efydd, dwy gadwyn caethion, teiars haearn wageni, offer ceffylau, offer gof, darnau dau grochan, barrau haearn masnach ac esgyrn anifeiliaid.[[cite:g25-museum-cerrigbach,g25-museum-gangchain]]",
         "## Llyn sanctaidd",
@@ -191,7 +191,7 @@ LONG["llanmelin"] = dict(
         "## Down to Caerwent",
         "The latest pottery from the fort dates from about AD 75, just when Venta Silurum, the market town of the Silures, was founded below at Caerwent. A small Roman nail cleaner of bronze, found in 2012, shows that the people of Llanmelin knew the newcomers.[[cite:lp-llanmelin-cadwdig,pl-cadw-llanmelin]]",
         "## A court of Gwent",
-        "The kings of Gwent kept their chief court at Llanfair Is Coed nearby, and Llanmelin is one of the places suggested for Celliwig, the court of Arthur in Welsh tradition, after the Romans left Caerwent.[[cite:lp-llanmelin-wiki]]",
+        "Medieval manuscripts place Arthur’s court at Celliwig in Cerniw, and some believe Cerniw to be Coedkernew near Newport and Celliwig to be Llan-y-Gelli, known today as Llanmelin.[[cite:fin2-vw-arthur]]",
     ],
     cy=[
         "Yng Nghoed Llanmelin, ar fryn uwchben Caer-went, saif cloddiau a ffosydd cadarnle’r Silwriaid, Brythoniaid de-ddwyrain Cymru. Pan gododd y Rhufeiniaid eu tref islaw, ymddengys i bobl Llanmelin ddod i lawr i fyw ynddi.[[cite:pl-cadw-llanmelin,g43-cadw-llanmelin]]",
@@ -205,7 +205,7 @@ LONG["llanmelin"] = dict(
         "## I lawr i Gaer-went",
         "Mae’r crochenwaith diweddaraf o’r gaer yn dyddio o tua OC 75, yr union adeg y sefydlwyd Venta Silurum, tref farchnad y Silwriaid, islaw yng Nghaer-went. Dengys glanhawr ewinedd bach Rhufeinig o efydd, a gafwyd yn 2012, fod pobl Llanmelin yn adnabod y newydd-ddyfodiaid.[[cite:lp-llanmelin-cadwdig,pl-cadw-llanmelin]]",
         "## Llys yng Ngwent",
-        "Cadwai brenhinoedd Gwent eu prif lys yn Llanfair Is Coed gerllaw, ac mae Llanmelin yn un o’r lleoedd a gynigiwyd ar gyfer Celliwig, llys Arthur yn nhraddodiad Cymru, wedi i’r Rhufeiniaid adael Caer-went.[[cite:lp-llanmelin-wiki]]",
+        "Mae llawysgrifau’r Oesoedd Canol yn gosod llys Arthur yng Nghelliwig yng Ngherniw, a chred rhai mai Coedkernew ger Casnewydd yw Cerniw ac mai Llan-y-Gelli, a elwir heddiw yn Llanmelin, yw Celliwig.[[cite:fin2-vw-arthur]]",
     ],
 )
 

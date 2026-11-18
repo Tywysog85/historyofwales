@@ -85,3 +85,4 @@ g84 a38bacd9cbd0a82e9 left37
 RULE: max 3 helpers at once (Ifan 18 Nov 11:34). Queue: g77..g84 (partial edits kept; resume by SendMessage to same id).
 ROUND2 QUEUE (pages fetched, resume in order, 3 at a time): g61 g62 g64 g65 g66 g67 g68 g73 g74 g75 g76 g77 g78 g79 g80 g81 g82 g83 g84
 ROUND3 QUEUE: g84 g83 g81 g80 g78 g77 g82 g74 g75 g79 g66 g68 g73 g76 g65 g67 g62 g61 (started first 3 at 15:30)
+FINAL PASS 18 Nov evening: fin1 a194bbbbecb4a0aa6, fin2 a99797e1432e2c30e, fin3 af449adf0b32d5f37 (places3 dead markers stripped by me)
