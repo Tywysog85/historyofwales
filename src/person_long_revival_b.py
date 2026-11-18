@@ -302,7 +302,7 @@ LONG["twm-or-nant"] = dict(
         "## His last years",
         "In old age he became a close friend of Thomas Charles of Bala, and his later interludes show the influence of the religious revival. His autobiography appeared in Y Greal in 1805. He died on 3 April 1810 and was buried at the Eglwys Wen, St Marcella’s, near Denbigh, where there is a memorial to him.[[cite:pv-twm-cy,pv-twm-wiki,pv-twm-dwb]]",
         "## Remembered",
-        "His quick wit and easy verse kept his lines alive among the people for generations; in Daniel Owen’s novel Rhys Lewis, Mari Lewis is forever quoting “Tomos o’r Nant”. George Borrow gave him two chapters of Wild Wales, and in 1974 a play about his life opened the Sherman Theatre in Cardiff.[[cite:pv-twm-dwb,pv-twm-wiki]]",
+        "His quick wit and easy verse kept his lines alive among the people for generations; in Daniel Owen’s novel Rhys Lewis, Mari Lewis is forever quoting “Tomos o’r Nant”. George Borrow gave him two chapters of Wild Wales, and Dedwydd Jones wrote a play about his life, Bard, for the opening of the Sherman Theatre in Cardiff; it was published in 1974.[[cite:pv-twm-dwb,pv-twm-wiki]]",
     ],
     cy=[
         "Thomas Edwards, Twm o’r Nant, oedd dramodydd mawr y werin Gymraeg, a gyfarchwyd yn ei ddydd ei hun fel y Cambrian Shakespeare. Yn fachgen fferm a wnâi ei inc ei hun o fwyar ysgaw, ysgrifennodd a chwaraeodd yr anterliwtiau bywiog a chwaraeid ar drol yn ffeiriau’r gogledd, gan godi llais dros y werin yn erbyn anghyfiawnderau’r oes, a bu ei benillion ffraeth fyw yng nghof y bobl am genedlaethau.[[cite:pv-twm-wiki,pv-twm-cy,pv-twm-dwb]]",
@@ -327,7 +327,7 @@ LONG["twm-or-nant"] = dict(
         "## Ei flynyddoedd olaf",
         "Yn ei henaint daeth yn gyfaill agos i Thomas Charles o’r Bala, ac mae ei anterliwtiau diweddar yn dangos dylanwad y diwygiad. Ymddangosodd ei hunangofiant yn Y Greal yn 1805. Bu farw ar 3 Ebrill 1810 a’i gladdu yn yr Eglwys Wen, Llanfarchell, ger Dinbych, lle mae cofeb iddo.[[cite:pv-twm-cy,pv-twm-wiki,pv-twm-dwb]]",
         "## Ei gofio",
-        "Cadwodd ei ffraethineb parod a’i fydryddu rhwydd ei linellau’n fyw ymhlith y werin am genedlaethau; yn nofel Daniel Owen, Rhys Lewis, mae Mari Lewis byth a beunydd yn dyfynnu “Tomos o’r Nant”. Rhoddodd George Borrow ddwy bennod iddo yn Wild Wales, ac yn 1974 agorodd drama am ei fywyd Theatr y Sherman yng Nghaerdydd.[[cite:pv-twm-dwb,pv-twm-wiki]]",
+        "Cadwodd ei ffraethineb parod a’i fydryddu rhwydd ei linellau’n fyw ymhlith y werin am genedlaethau; yn nofel Daniel Owen, Rhys Lewis, mae Mari Lewis byth a beunydd yn dyfynnu “Tomos o’r Nant”. Rhoddodd George Borrow ddwy bennod iddo yn Wild Wales, ac ysgrifennodd Dedwydd Jones ddrama am ei fywyd, Bard, ar gyfer agor Theatr y Sherman yng Nghaerdydd; fe’i cyhoeddwyd yn 1974.[[cite:pv-twm-dwb,pv-twm-wiki]]",
     ],
     refs=[JOHN_DAVIES, ENCYC, PARRY],
 )

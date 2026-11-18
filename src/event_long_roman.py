@@ -1500,7 +1500,7 @@ LONG["Macsen Wledig"] = dict(
         "When Macsen has to win back Rome, the men of Britain go with him under Elen’s brother Cynan, and as their reward he gives them the land in Gaul that becomes Brittany. The Historia Brittonum, written in Wales in the ninth century, says the same: that Maximus gave his British soldiers lands across the sea.[[cite:ro-macsen-dream,ro-maximus-wiki]]",
         "## Father of kings",
         "For the Welsh, Macsen was a founder. The earliest Welsh genealogies make him the father of the royal houses of Powys, Gwynedd and Gwent, and the Pillar of Eliseg, raised by a king of Powys in the ninth century, names him among that king’s ancestors. With Elen he was held to be the father of Saint Peblig of Caernarfon.[[cite:ro-maximus-wiki,otd-maximus]]",
-        "And in 1981 Dafydd Iwan sang of him in Yma o Hyd, the song of the Welsh who are still here: from the day Macsen Wledig left Wales in 383, the Cymry are here still, in spite of everyone and everything.[[cite:ro-maximus-wiki]]",
+        "And in 1983 Dafydd Iwan sang of him in Yma o Hyd, the song of the Welsh who are still here: from the day Macsen Wledig left Wales in 383, the Cymry are here still, in spite of everyone and everything.[[cite:ro-maximus-wiki]]",
     ],
     cy=[
         "Yn 383 cododd byddin Rhufain ym Mhrydain ei chadlywydd ei hun yn ymerawdwr. Croesodd Magnus Maximus i Âl gyda milwyr Prydain, dymchwel yr ymerawdwr Gratian, a rheoli’r ymerodraeth orllewinol am bum mlynedd. Mae Cymru’n ei gofio fel Macsen Wledig, yr ymerawdwr a briododd Elen o Arfon ac y disgynnodd ei brenhinoedd ohono.[[cite:ro-maximus-wiki]]",
@@ -1517,7 +1517,7 @@ LONG["Macsen Wledig"] = dict(
         "Pan fo’n rhaid i Macsen ennill Rhufain yn ôl, mae gwŷr Prydain yn mynd gydag ef dan Gynan, brawd Elen, ac yn wobr mae’n rhoi iddynt y tir yng Ngâl a ddaw’n Llydaw. Mae’r Historia Brittonum, a ysgrifennwyd yng Nghymru yn y nawfed ganrif, yn dweud yr un peth: i Facsen roi tiroedd dros y môr i’w filwyr Brythonig.[[cite:ro-macsen-dream,ro-maximus-wiki]]",
         "## Tad brenhinoedd",
         "I’r Cymry, sylfaenydd oedd Macsen. Mae’r achau Cymreig cynharaf yn ei wneud yn dad tai brenhinol Powys, Gwynedd a Gwent, ac mae Colofn Eliseg, a godwyd gan frenin Powys yn y nawfed ganrif, yn ei enwi ymhlith cyndadau’r brenin hwnnw. Credid mai ef ac Elen oedd rhieni Sant Peblig o Gaernarfon.[[cite:ro-maximus-wiki,otd-maximus]]",
-        "Ac yn 1981 canodd Dafydd Iwan amdano yn Yma o Hyd, cân y Cymry sydd yma o hyd: er pan adawodd Macsen Wledig Gymru yn 383, mae’r Cymry yma o hyd, er gwaethaf pawb a phopeth.[[cite:ro-maximus-wiki]]",
+        "Ac yn 1983 canodd Dafydd Iwan amdano yn Yma o Hyd, cân y Cymry sydd yma o hyd: er pan adawodd Macsen Wledig Gymru yn 383, mae’r Cymry yma o hyd, er gwaethaf pawb a phopeth.[[cite:ro-maximus-wiki]]",
     ],
     refs=[GILDAS_GILES, NENNIUS, MABINOGION, BARTRUM_EWGT],
 )
