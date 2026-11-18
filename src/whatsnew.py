@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Nine more battles from the Chronicle of the Princes, 1153 to 1167", "Naw brwydr arall o Frut y Tywysogion, 1153 i 1167",
+     "Reading on through Brut y Tywysogion, I have added nine more fights of the age of Owain Gwynedd and the Lord Rhys, each with its own page: Penweddig and Aberafan, Iâl, Llandovery, Einion ab Anarawd at Humphrey’s castle, the earls turning back at Cefn Rhestr, Llandinam, Cilgerran held twice, and Caereinion.",
+     "Wrth ddarllen ymlaen drwy Frut y Tywysogion, rwyf wedi ychwanegu naw ymladdfa arall o oes Owain Gwynedd a’r Arglwydd Rhys, pob un â’i dudalen ei hun: Penweddig ac Aberafan, Iâl, Llanymddyfri, Einion ab Anarawd yng nghastell Wmffre, yr ieirll yn troi’n ôl ar Gefn Rhestr, Llandinam, dal Cilgerran ddwywaith, a Chaereinion.",
+     "battle-cilgerran-held-twice.html"),
     ("2026-11-18", "Eight more battles from the Chronicle of the Princes", "Wyth brwydr arall o Frut y Tywysogion",
      "Reading Brut y Tywysogion year by year, I found battles and castle fights of the 1140s that the site did not yet have, and each now has its own page: Owain Gwynedd driving the Dublin fleet from Abermenai, Hywel and Cynan at Cardigan, Carmarthen and Wiston won back, Mold taken, Morfran’s stand at Cynfael, Llanrhystud and Loughor.",
      "Wrth ddarllen Brut y Tywysogion flwyddyn wrth flwyddyn, cefais frwydrau ac ymladd am gestyll o’r 1140au nad oedd ar y wefan eto, ac mae gan bob un ei dudalen ei hun bellach: Owain Gwynedd yn gyrru llynges Dulyn o Abermenai, Hywel a Chynan yn Aberteifi, adennill Caerfyrddin a Chas-wis, cipio’r Wyddgrug, safiad Morfran yng Nghynfael, Llanrhystud a Chasllwchwr.",
