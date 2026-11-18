@@ -1,0 +1,51 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11448
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+11448
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+13/01/1988
+Date of Amendment
+Name of Property
+Ironwork Fountain Canopy
+Address
+Location
+Unitary Authority
+Merthyr Tydfil
+Community
+Town
+Town
+Locality
+Easting
+304994
+Northing
+205829
+Street Side
+Location
+Set on modern concrete base in open ground immediately S of St Tydfil’s churchyard. Formerly located in centre of road further S, close to site of modern roundabout.
+Description
+Broad Class
+Industrial
+Period
+History
+Later C19. Designed by W Macfarlane & Co, architectural ironfounders of Glasgow. Inscribed plate records the erection of the fountain "in commemoration of Robert and Lucy Thomas of Waunwyllt, the pioneers in 1828 of the South Wales Steam Coal Trade". Given by Sir W T Lewis and W T Rees of Aberdare, ca 1890.
+Exterior
+Octagonal, openwork iron canopy (in sections) with circular ribbed dome enriched by interlaced foliage trails, all surmounted by a heroic classical figure. Filigree spandrels to cusped arcades with rope-mouldings, circular armoria and guilloche bands. Griffin finials over volute brackets to angles, polygonal foliage capitals to leaf shafts with foliage frieze above square bases.
+Interior
+Reason for designation
+Sources
+Embossed lettering on bases.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://www.peoplescollection.wales/items/2090586 FAILED The read operation timed out
+
+=== SOURCE: https://www.merthyr-history.com/?p=7545 FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>
