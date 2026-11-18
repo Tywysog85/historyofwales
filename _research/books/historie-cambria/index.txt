@@ -1,0 +1,2 @@
+https://raw.githubusercontent.com/textcreationpartnership/A17946/master/A17946.xml -> A17946.xml
+https://raw.githubusercontent.com/textcreationpartnership/A17946/master/README.md -> A17946-README.md

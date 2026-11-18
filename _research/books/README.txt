@@ -16,3 +16,10 @@ williams-enwogion-cymru    Robert Williams, Enwogion Cymru: A Biographical Dicti
                            Two scans; the willuoft one is the cleaner OCR.
 
 Not found online: Anwyl, The Gododdin Poems (Cymmrodorion Transactions 1909-10); Iolo's Salmau yr Eglwys yn yr Anialwch (1812/1827/1834); Trugareddau Phylip (1806).
+
+Added 18 November 2026 (evening):
+historie-cambria           The Historie of Cambria, now called Wales (London, 1584), Caradog of Llancarfan, tr. Humphrey Llwyd, ed. David Powel.
+                           EEBO-TCP clean transcription A17946 (TEI XML, from github.com/textcreationpartnership/A17946). Public domain (TCP Phase I).
+wynne-history-wales        William Wynne, The History of Wales (London, 1697). EEBO-TCP clean transcription A33602 (TEI XML).
+lhuyd-archaeologia         Edward Lhuyd, Archaeologia Britannica, vol. I, Glossography (Oxford, 1707). No TCP transcription exists.
+                           archive.org OCR: archaeologiabrit00lhuy (cleanest) and the ECCO scan bim_..._lhwyd-edward_1707. A third Google scan was much worse and was dropped.
