@@ -2,7 +2,7 @@
 
 Ifan (17 November 2026): "i want every old welsh poem on the site. all of them", and "print everything from the old
 manuscripts and books" from the old printed editions. These are the 31 poems of the Book of Taliesin (Peniarth 2,
-written about 1350) that had no page yet. Each page has a short guide of our own and the whole poem: the Welsh as W. F.
+written about 1350) that had no page yet. Each page has a long guide (who it was for, what it says: src/welshtexts_k_guide.py) and the whole poem: the Welsh as W. F.
 Skene printed it in The Four Ancient Books of Wales (1868, vol. 2) and the English translation made for him by Robert
 Williams of Rhydycroesau (vol. 1). Both are out of copyright. The texts are in src/welshtexts_k_text.py.
 
@@ -12,6 +12,7 @@ from person_long_common import src
 from poembox import full
 from refs import P, B
 from welshtexts_k_text import FULL
+from welshtexts_k_guide import G as _G, POET_EN as _POET_EN, POET_CY as _POET_CY
 
 _SK1 = "https://archive.org/details/fourancientbooks01skenuoft"
 _SK2 = "https://archive.org/details/fourancientbooks02skenuoft"
@@ -320,16 +321,20 @@ for _id, (_en, _cy, _ken, _kcy, _sen, _scy, _a_en, _a_cy, _b_en, _b_cy) in _P.it
         f"|| Book | the Book of Taliesin, poem {_num}",
         f"|| Kind | {_ken}",
         f"|| Length | {len(_w)} lines in Welsh",
-        _a_en, _b_en,
+        "## Who it was for", _G[_id][0],
+        "## What it says", _a_en, _b_en, _G[_id][2],
         f"!! tl-{_id}",
+        "## The poet", _POET_EN,
         "## The text on this page",
         _NOTE_EN,
     ], pCy=[
         f"|| Llyfr | Llyfr Taliesin, cerdd {_num}",
         f"|| Math | {_kcy}",
         f"|| Hyd | {len(_w)} o linellau yn Gymraeg",
-        _a_cy, _b_cy,
+        "## I bwy y canwyd hi", _G[_id][1],
+        "## Beth mae’n ei ddweud", _a_cy, _b_cy, _G[_id][3],
         f"!! tl-{_id}",
+        "## Y bardd", _POET_CY,
         "## Y testun ar y dudalen hon",
         _NOTE_CY,
     ], people=["taliesin"], links=_LINKS)

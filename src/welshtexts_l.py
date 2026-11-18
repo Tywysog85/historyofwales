@@ -1,8 +1,8 @@
 """The old Welsh texts (src/welshtexts.py), part twelve: 21 poems of the Black Book of Carmarthen printed in full, one page each.
 
 Ifan (17 November 2026): "i want every old welsh poem on the site. all of them", from the old printed editions. These are
-the 21 poems of the Black Book of Carmarthen (Peniarth 1, written about 1250) that had no page yet. Each page has a short
-guide of our own and the whole poem: the Welsh as W. F. Skene printed it in The Four Ancient Books of Wales (1868, vol. 2)
+the 21 poems of the Black Book of Carmarthen (Peniarth 1, written about 1250) that had no page yet. Each page has a long
+guide (src/welshtexts_l_guide.py) and the whole poem: the Welsh as W. F. Skene printed it in The Four Ancient Books of Wales (1868, vol. 2)
 and the English translation made for him by D. Silvan Evans (vol. 1). Skene gave no English for poems 23, 24 and 28, so
 those pages print the Welsh alone. Both are out of copyright. The texts are in src/welshtexts_l_text.py.
 
@@ -10,6 +10,7 @@ Every guide says only what the poem itself says, or what the printed editions an
 """
 from person_long_common import src
 from poembox import full
+from welshtexts_l_guide import G as _G
 from refs import P, B
 from welshtexts_l_text import FULL
 
@@ -288,7 +289,8 @@ for _id, (_en, _cy, (_ken, _kcy), _sen, _scy, _a_en, _a_cy, _b_en, _b_cy, _peopl
         f"|| Book | the Black Book of Carmarthen, poem {_num}",
         f"|| Kind | {_ken}",
         f"|| Length | {len(_w)} lines in Welsh",
-        _a_en, _b_en,
+        "## Who it was for", _G[_id][0],
+        "## What it says", _a_en, _b_en, _G[_id][2],
         f"!! bb-{_id}",
         "## The text on this page",
         _NOTE_EN if _t else _NOTE_W_EN,
@@ -296,7 +298,8 @@ for _id, (_en, _cy, (_ken, _kcy), _sen, _scy, _a_en, _a_cy, _b_en, _b_cy, _peopl
         f"|| Llyfr | Llyfr Du Caerfyrddin, cerdd {_num}",
         f"|| Math | {_kcy}",
         f"|| Hyd | {len(_w)} o linellau yn Gymraeg",
-        _a_cy, _b_cy,
+        "## I bwy y canwyd hi", _G[_id][1],
+        "## Beth mae’n ei ddweud", _a_cy, _b_cy, _G[_id][3],
         f"!! bb-{_id}",
         "## Y testun ar y dudalen hon",
         _NOTE_CY if _t else _NOTE_W_CY,

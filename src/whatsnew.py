@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "A long guide for every poem of the old books", "Arweiniad hir i bob cerdd yn yr hen lyfrau",
+     "All 63 poems from the Book of Taliesin, the Black Book of Carmarthen and the Red Book of Hergest now have a long guide in English and Welsh: who each poem was made for, and what it says, with its best lines quoted.",
+     "Mae gan bob un o’r 63 o gerddi o Lyfr Taliesin, Llyfr Du Caerfyrddin a Llyfr Coch Hergest bellach arweiniad hir yn Gymraeg ac yn Saesneg: i bwy y gwnaed pob cerdd, a beth mae’n ei ddweud, gyda’i llinellau gorau wedi’u dyfynnu.",
+     "text-canu-y-gwynt.html"),
     ("2026-11-18", "Ten more pieces of the Red Book of Hergest", "Deg darn arall o Lyfr Coch Hergest",
      "Pages for the shorter prose of the Red Book: the words of Gildas, the Image of the World, a chronicle down to Llywelyn Bren, the wise man’s counsel on husbandry, the hosts that went to Llychlyn and Arthur’s grave in Ynys Afallach, the Welsh proverbs, the grammar of the master poets and more, each with its opening and closing words.",
      "Tudalennau i ryddiaith fyrrach y Llyfr Coch: geiriau Gildas, Delw y Byd, cronicl hyd at Lywelyn Bren, cyngor y doeth ar hwsmonaeth, y lluoedd a aeth i Lychlyn a bedd Arthur yn Ynys Afallach, y diarhebion Cymraeg, gramadeg y penceirddiaid a rhagor, pob un gyda’i eiriau agoriadol a chloi.",
