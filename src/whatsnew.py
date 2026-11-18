@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Brut y Brenhinedd in full", "Brut y Brenhinedd yn llawn",
+     "The seventh book in the library of the old books in full: the history of the kings of Britain, from Brutus of Troy to Arthur and Cadwaladr the Blessed, in the Welsh copy called the Brut of Tysilio, beside Peter Roberts’s English of 1811.",
+     "Y seithfed llyfr yn llyfrgell yr hen lyfrau yn llawn: hanes brenhinoedd Prydain, o Frutus o Gaerdroea hyd Arthur a Chadwaladr Fendigaid, yn y copi Cymraeg a elwir Brut Tysilio, wrth ochr Saesneg Peter Roberts o 1811.",
+     "library-brut-tysilio.html"),
     ("2026-11-18", "Meilir and Einion ap Gwalchmai, Einion Wan and Seisyll Bryffwrch in full", "Meilir ac Einion ap Gwalchmai, Einion Wan a Seisyll Bryffwrch yn llawn",
      "Twenty-two more poems of the princes in full Welsh with long guides: Einion ap Gwalchmai’s May elegy for Nest and his ‘lovely is summer’, Meilir ap Gwalchmai’s awdlau to God, Einion Wan’s elegies for Madog of Powys and Llywelyn the Great, Gwgon Brydydd’s onslaught at Llangollen, and Seisyll Bryffwrch’s elegy for Owain Gwynedd and his song of the Lord Rhys and the five earls.",
      "Dwy gerdd ar hugain arall gan Feirdd y Tywysogion yn Gymraeg llawn gydag arweiniad hir: marwnad Fai Einion ap Gwalchmai i Nest a’i ‘Aduwyn’, awdlau Meilir ap Gwalchmai i Dduw, marwnadau Einion Wan i Fadog o Bowys a Llywelyn Fawr, rhuthr Gwgon Brydydd yn Llangollen, a marwnad Seisyll Bryffwrch i Owain Gwynedd a’i gân i’r Arglwydd Rhys a’r pum iarll.",
