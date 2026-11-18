@@ -282,7 +282,9 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
     rail(y0 + .1, .2);                       // the sill
     if (o.mid !== false && h > 2.6) rail(y0 + h * .5, .18);   // a middle rail
     rail(y0 + h - .1, .2);                   // the wall plate
-    if (o.brace) { [[.28, 1], [L - .28, -1]].forEach(([d0, s]) => { const [bx, bz] = P(d0 + s * .55); bblock(1.5, .16, t, M.oak, bx, y0 + h - .75, bz, ry, 0, s * .9); }); }
+    // the braces: from the corner post, about 1.2 m under the wall plate, up to the plate about 1.1 m along; worked out
+    // from where they meet, and run a little into the post and the plate, so both ends are housed (Ifan saw them stop short)
+    if (o.brace) { [[.28, 1], [L - .28, -1]].forEach(([d0, s]) => { const ax = d0, ay = y0 + h - 1.3, bx2 = d0 + s * 1.1, by = y0 + h - .2, len = Math.hypot(bx2 - ax, by - ay) + .22, [bx, bz] = P((ax + bx2) / 2); bblock(len, .16, t * .9, M.oak, bx, (ay + by) / 2, bz, ry, 0, Math.atan2(by - ay, bx2 - ax)); }); }
   }
   // a framed box, such as an upper storey: four framed walls round a w by d rectangle centred at (cx, cz), turned ry
   function framedBox(cx, cz, w, d, h, y0, ry = 0, o = {}) {
@@ -386,7 +388,7 @@ transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)
   // the whole tree; further off it is a picture of that same tree, taken once as the page opens, on two crossed cards.
   // Every few steps the nearest trees swap in. list of [x, z, height, crown radius]; o.yew for churchyard yews
   const treeList = [];
-  function trees(list, y = (x, z) => ground(x, z), o = {}) {
+  function trees(list, y = (x, z) => surfaceY(x, z), o = {}) {
     for (const [x, z, h, r] of list) treeList.push([x, y(x, z) - .25, z, h, r, o.yew ? 4 : R() < .3 ? 3 : R() < .25 ? 2 : R() < .5 ? 1 : 0, R() * 6.283]);
   }
   function growTrees() {
@@ -485,7 +487,7 @@ if (diffuseColor.a < alphaTest) discard;`);
       const bs = new THREE.Scene(), bcam = new THREE.OrthographicCamera(-1, 1, 1, -1, .1, 10);
       const bBark = new THREE.MeshBasicMaterial({ map: bark, color: 0x8a8076 }), bLeaf = [oak || leafTex, ash || leafTex].map((map) => new THREE.MeshBasicMaterial({ map, alphaTest: .5, side: THREE.DoubleSide }));
       const keep = [renderer.getRenderTarget(), renderer.getClearColor(new THREE.Color()), renderer.getClearAlpha(), renderer.autoClear];
-      renderer.setRenderTarget(rt); renderer.setClearColor(0x3c5a26, 0); renderer.autoClear = false; rt.scissorTest = false; renderer.clear();
+      renderer.setRenderTarget(rt); renderer.setClearColor(0x6a8446, 0); renderer.autoClear = false;   // the empty part of the sheet is leaf-coloured, so the blurred far copies fade to green at the edges, not to a dark outline rt.scissorTest = false; renderer.clear();
       forms.forEach((f, k) => {
         const mb = new THREE.Mesh(f.bg, bBark), ml = new THREE.Mesh(f.lg, bLeaf[KINDS[k][2]]); bs.add(mb, ml);
         Object.assign(bcam, { left: -f.half, right: f.half, bottom: .5 - f.half, top: .5 + f.half }); bcam.updateProjectionMatrix();
@@ -777,41 +779,75 @@ if (diffuseColor.a < alphaTest) discard;`);
     for (const q of ramps) { const dx = x - q[0], dz = z - q[1], a = dx * Math.cos(q[2]) - dz * Math.sin(q[2]), b = dx * Math.sin(q[2]) + dz * Math.cos(q[2]); if (Math.abs(a) < q[3] && Math.abs(b) < q[4]) return q[5] + (q[6] - q[5]) * (b + q[4]) / (2 * q[4]); }
     return floor0(x, z);
   };
+  // the height of the drawn land (its triangles), not of the survey: trees, tufts and rocks stand on what you see
+  let pieces = [];
+  const surfaceY = (x, z) => {
+    for (const q of pieces) {
+      const u = (x - q.x0) / q.cell, v = (z - q.z0) / q.cell;
+      if (u < 0 || v < 0 || u >= q.n || v >= q.n) continue;
+      const ix = Math.floor(u), iz = Math.floor(v), fu = u - ix, fv = v - iz, n1 = q.n + 1, h = q.hs;
+      const ha = h[iz * n1 + ix], hb = h[(iz + 1) * n1 + ix], hc = h[(iz + 1) * n1 + ix + 1], hd = h[iz * n1 + ix + 1];
+      return fu + fv <= 1 ? ha + (hd - ha) * fu + (hb - ha) * fv : hc + (hb - hc) * (1 - fu) + (hd - hc) * (1 - fv);
+    }
+    return ground(x, z);
+  };
   {
     // two pieces: the whole valley, and a finer piece over the court itself so that moats and banks are sharp.
     // Under the fine piece the coarse one is sunk out of sight.
     const size = S.land ? S.land.size : 1100, N = small ? 150 : 230, fine = S.fine || 0, FN = Math.round(fine / (small ? 1.25 : .9));
     const landM = new THREE.MeshStandardMaterial({ vertexColors: true, map: grassTex, roughness: 1 });
-    const piece = (sz, n, cx, cz, sink) => {
+    // the pieces, coarsest first: the whole valley, then (S.mid) a middle piece of a few metres a cell round the court,
+    // then the fine piece(s). Where a finer piece lies over a coarser one, the coarser one's points are sunk out of sight,
+    // but only those whose every triangle lies inside the finer piece: sinking a point at the edge tilted whole coarse
+    // triangles down outside it and left holes and "floating" slabs of land on the hills (Ifan's Dinefwr pictures). A
+    // point near the edge is sunk only a little, and each finer piece has a skirt hanging from its edge to hide that.
+    const fines = (fine ? [[fine, (S.fineAt || [0, 0])[0], (S.fineAt || [0, 0])[1]]] : []).concat(S.fineMore || []);
+    pieces = [];
+    const piece = (sz, n, cx, cz, over, skirt) => {
       const g = new THREE.PlaneGeometry(sz, sz, n, n); g.rotateX(-Math.PI / 2); g.translate(cx, 0, cz);
-      const p = g.attributes.position, col = [], c = new THREE.Color(), grass = new THREE.Color(0x6f8f45), dark = new THREE.Color(0x55703a);
+      const p = g.attributes.position, col = [], c = new THREE.Color(), grass = new THREE.Color(0x6f8f45), dark = new THREE.Color(0x55703a), cell = sz / n, hs = new Float32Array(p.count);
       for (let i = 0; i < p.count; i++) {
         const x = p.getX(i), z = p.getZ(i), y = ground(x, z);
-        p.setY(i, sink && fines.some(([fs, fx, fz]) => Math.abs(x - fx) < fs / 2 - 2 && Math.abs(z - fz) < fs / 2 - 2) ? y - 4 : y);
+        let sink = 0;
+        for (const [fs, fx, fz] of over) { const e = Math.max(Math.abs(x - fx), Math.abs(z - fz)); if (e < fs / 2 - cell - 1) sink = Math.max(sink, 6); else if (e < fs / 2 - .5) sink = Math.max(sink, .6); }
+        p.setY(i, y - sink); hs[i] = y;
         c.copy(grass).lerp(dark, (Math.sin(x * .05) * Math.sin(z * .04) + 1) / 2 * .6);
         if (S.colour) S.colour(x, z, y, c);
         col.push(c.r, c.g, c.b);
       }
       g.setAttribute("color", new THREE.Float32BufferAttribute(col, 3)); g.computeVertexNormals();
       const land = new THREE.Mesh(g, landM); land.receiveShadow = true; scene.add(land);
+      pieces.unshift({ sz, n, x0: cx - sz / 2, z0: cz - sz / 2, cell, hs });
+      if (skirt) {   // the skirt: a strip hanging 5 m down all round the edge, coloured and lit as the ground above it
+        const P2 = [], C2 = [], N2 = [], I2 = [], ring = [];
+        for (let k = 0; k < n; k++) ring.push([k, 0]); for (let k = 0; k < n; k++) ring.push([n, k]); for (let k = n; k > 0; k--) ring.push([k, n]); for (let k = n; k > 0; k--) ring.push([0, k]);
+        ring.forEach(([ix, iz], k) => { const i = iz * (n + 1) + ix; [0, 5].forEach((dy) => { P2.push(p.getX(i), hs[i] - dy, p.getZ(i)); C2.push(col[i * 3], col[i * 3 + 1], col[i * 3 + 2]); N2.push(0, 1, 0); });
+          const a = k * 2, b = ((k + 1) % ring.length) * 2; I2.push(a, a + 1, b, b, a + 1, b + 1); });
+        const sg = new THREE.BufferGeometry(); sg.setAttribute("position", new THREE.Float32BufferAttribute(P2, 3)); sg.setAttribute("color", new THREE.Float32BufferAttribute(C2, 3)); sg.setAttribute("normal", new THREE.Float32BufferAttribute(N2, 3)); sg.setIndex(I2);
+        const sm = new THREE.Mesh(sg, landM); sm.receiveShadow = true; scene.add(sm);
+      }
     };
     surf(landM, "grass", { n: .55 });
     // the ground's own look: the grass picture at two sizes (so it never shows a repeat), patches of rough, mossy, stony
     // ground (Poly Haven's aerial_grass_rock, CC0) on the steeper slopes and here and there, and slow swells of richer and
     // paler green across the fields, so no two fields are the same shade
-    const roughT = { value: grassTex };
+    const roughT = { value: grassTex }, rockT = { value: grassTex };
+    if (S.cliffs) loader.load(TEX + "rock" + sfx + ".webp", (t) => { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; rockT.value = t; });
     loader.load(TEX + "rough" + sfx + ".webp", (t) => { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; roughT.value = t; });
     landM.onBeforeCompile = (sh) => {
-      sh.uniforms.tRough = roughT;
-      sh.vertexShader = "varying vec3 vWP; varying float vUp;\n" + sh.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvWP = (modelMatrix * vec4(transformed, 1.)).xyz; vUp = normalize(mat3(modelMatrix) * objectNormal).y;");
-      sh.fragmentShader = `uniform sampler2D tRough; varying vec3 vWP; varying float vUp;
+      sh.uniforms.tRough = roughT; sh.uniforms.tRock = rockT; sh.uniforms.rockOn = { value: S.cliffs ? 1 : 0 };
+      sh.vertexShader = "varying vec3 vWP; varying vec3 vWN; varying float vUp;\n" + sh.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvWP = (modelMatrix * vec4(transformed, 1.)).xyz; vWN = normalize(mat3(modelMatrix) * objectNormal); vUp = vWN.y;");
+      sh.fragmentShader = `uniform sampler2D tRough, tRock; uniform float rockOn; varying vec3 vWP; varying vec3 vWN; varying float vUp;
 float lh(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
 float ln(vec2 p) { vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(lh(i), lh(i + vec2(1, 0)), f.x), mix(lh(i + vec2(0, 1)), lh(i + vec2(1, 1)), f.x), f.y); }
 float lf(vec2 p) { return ln(p) * .5 + ln(p * 2.03 + 7.1) * .3 + ln(p * 4.1 + 3.3) * .2; }
 ` + sh.fragmentShader.replace("#include <map_fragment>", "").replace("#include <color_fragment>", `{
   vec2 w = vWP.xz; float dist = length(vWP - cameraPosition);
   float n1 = lf(w * .011), n2 = lf(w * .043 + 17.), n3 = lf(w * .2 + 5.);
-  vec3 d1 = texture2D(map, w * .5).rgb, d2 = texture2D(map, vec2(w.y, -w.x) * .137 + .37).rgb;
+  // on steep ground the picture is laid from the side as well as from above (triplanar), so it is never drawn out
+  // into stripes down a bank; on cliffs (S.cliffs) bare rock shows, from a photographed rock face
+  vec3 an = abs(normalize(vWN)), tw = an * an * an * an; tw /= tw.x + tw.y + tw.z;
+  vec3 d1 = texture2D(map, w * .5).rgb * tw.y + texture2D(map, vWP.zy * .5).rgb * tw.x + texture2D(map, vWP.xy * .5).rgb * tw.z, d2 = texture2D(map, vec2(w.y, -w.x) * .137 + .37).rgb;
   vec3 det = mix(mix(d1, d2, .4), vec3(.3), smoothstep(30., 220., dist)) / .3;
   vec3 c = vColor * mix(vec3(1.), det, .85) * mix(.8, 1.14, n1) * mix(.9, 1.07, n3);
   c = mix(c, c * vec3(1.1, 1.02, .74), smoothstep(.5, .78, n2) * .55);
@@ -819,20 +855,27 @@ float lf(vec2 p) { return ln(p) * .5 + ln(p * 2.03 + 7.1) * .3 + ln(p * 4.1 + 3.
   vec3 r = mix(texture2D(tRough, w * .09).rgb, texture2D(tRough, w * .023 + .5).rgb, .45) * vec3(1.25, 1.3, 1.35);
   float rk = smoothstep(.55, .85, (1. - vUp) * 3.2 + n2 * .6 + (n1 - .5) * .4) * green * .9;
   diffuseColor.rgb *= mix(c, r * mix(vec3(1.), vColor * 2.2, .35), rk);
+  if (rockOn > .5) {
+    vec3 rc = texture2D(tRock, vWP.zy * .09).rgb * tw.x + texture2D(tRock, w * .09).rgb * tw.y + texture2D(tRock, vWP.xy * .09).rgb * tw.z;
+    rc = mix(rc, texture2D(tRock, vWP.zy * .023 + .3).rgb * tw.x + texture2D(tRock, w * .023 + .3).rgb * tw.y + texture2D(tRock, vWP.xy * .023 + .3).rgb * tw.z, .4);
+    rc = mix(vec3(dot(rc, vec3(.3, .59, .11))), rc, .18) * vec3(1.02, 1.01, .98);   // the grey shale and sandstone of the Tywi crags, not the photograph's red
+    float cliff = smoothstep(.36, .52, 1. - vUp + (n2 - .5) * .26 + (n3 - .5) * .1);
+    diffuseColor.rgb = mix(diffuseColor.rgb, rc * 2.1 * mix(.8, 1.1, n1), cliff);
+  }
 }`);
     };
-    // more fine pieces, [size, x, z], for a second place worth seeing close (fineMore)
-    const fines = (fine ? [[fine, (S.fineAt || [0, 0])[0], (S.fineAt || [0, 0])[1]]] : []).concat(S.fineMore || []);
-    piece(size, N, 0, 0, fines.length > 0);
-    fines.forEach(([fs, fx, fz], i) => piece(fs, i === 0 && fine ? FN : Math.round(fs / (small ? 2 : 1.4)), fx, fz, false));
+    const mid = S.mid && fines.length ? [S.mid, fines[0][1], fines[0][2]] : null;
+    piece(size, N, 0, 0, mid ? [mid] : fines, false);
+    if (mid) piece(mid[0], Math.round(mid[0] / (small ? 8 : 5)), mid[1], mid[2], fines, true);
+    fines.forEach(([fs, fx, fz], i) => piece(fs, i === 0 && fine ? FN : Math.round(fs / (small ? 2 : 1.4)), fx, fz, [], true));
     // the sky, with its clouds (skyT is the clouds' clock; still when motion is reduced)
     const skyT = { value: 0 }; if (!reduce) anim.push((t) => { skyT.value = t; });
     const sky = new THREE.Mesh(new THREE.SphereGeometry(2400, 32, 16), new THREE.ShaderMaterial({
       side: THREE.BackSide, depthWrite: false, fog: false,
-      uniforms: { top: { value: new THREE.Color(look.top) }, mid: { value: new THREE.Color(look.mid) }, low: { value: new THREE.Color(look.low) }, sd: { value: new THREE.Vector3(...look.sun).normalize() }, ctime: skyT },
+      uniforms: { top: { value: new THREE.Color(look.top) }, mid: { value: new THREE.Color(look.mid) }, low: { value: new THREE.Color(look.low) }, sd: { value: new THREE.Vector3(...look.sun).normalize() }, ctime: skyT, sMap: { value: null }, sOn: { value: 0 }, sRot: { value: 0 } },
       vertexShader: "#include <common>\n#include <logdepthbuf_pars_vertex>\nvarying vec3 v;void main(){v=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);\n#include <logdepthbuf_vertex>\n}",
       fragmentShader: `#include <logdepthbuf_pars_fragment>
-uniform vec3 top,mid,low,sd;uniform float ctime;varying vec3 v;
+uniform vec3 top,mid,low,sd;uniform float ctime,sOn,sRot;uniform sampler2D sMap;varying vec3 v;
 float kh(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
 float kn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(kh(i),kh(i+vec2(1,0)),f.x),mix(kh(i+vec2(0,1)),kh(i+vec2(1,1)),f.x),f.y);}
 float kf(vec2 p){float a=.5,r=0.;for(int i=0;i<5;i++){r+=a*kn(p);p=p*2.07+vec2(3.1,1.7);a*=.5;}return r;}
@@ -848,6 +891,8 @@ if(h>0.){vec2 q=d.xz/(h+.12)*1.3+ctime*vec2(-.0042,.0029);
   vec3 cc=mix(vec3(.62,.65,.7),vec3(1.,.98,.94),lit)+vec3(1.,.85,.6)*pow(s,8.)*.25;
   c=mix(c,cc,cov*.92*smoothstep(.0,.16,h));}
 c+=vec3(1.,.97,.9)*smoothstep(.9994,.9998,s)*.9;
+// a photographed sky (S.sky): turned so that its sun stands where the court's sun light is
+if(sOn>.5){float a=atan(d.z,d.x)-sRot;c=texture2D(sMap,vec2(fract(a/6.2831853+.5),asin(clamp(d.y,-1.,1.))/3.1415927+.5)).rgb;}
 gl_FragColor=vec4(c,1.);}`,
     }));
     sky.renderOrder = -1; scene.add(sky);   // drawn first, so far mountains beyond its sphere (S.far) still show
@@ -856,6 +901,13 @@ gl_FragColor=vec4(c,1.);}`,
       const es = new THREE.Scene(); es.add(sky.clone());
       const gnd = new THREE.Mesh(new THREE.CircleGeometry(2000, 24), new THREE.MeshBasicMaterial({ color: 0x4d5e36 })); gnd.rotation.x = -Math.PI / 2; gnd.position.y = -40; es.add(gnd);
       const pm = new THREE.PMREMGenerator(renderer); scene.environment = pm.fromScene(es, 0, 1, 3000).texture; pm.dispose();
+      // the photographed sky (S.sky = { name, az }: a picture made by tools/fetch_court_sky.py, and the bearing of the sun in
+      // it, atan2(z, x) in degrees): shown in place of the drawn one, and the light from it worked out again once it comes
+      if (S.sky) loader.load(new URL("court/sky/" + S.sky.name + (small ? "-s" : "") + ".webp", import.meta.url).href, (t) => {
+        t.colorSpace = THREE.NoColorSpace; t.generateMipmaps = false; t.minFilter = THREE.LinearFilter; t.wrapS = THREE.RepeatWrapping;
+        const u = sky.material.uniforms, sv = new THREE.Vector3(...look.sun); u.sMap.value = t; u.sOn.value = 1; u.sRot.value = Math.atan2(sv.z, sv.x) - S.sky.az * Math.PI / 180;
+        try { const pm2 = new THREE.PMREMGenerator(renderer), old = scene.environment; scene.environment = pm2.fromScene(es, 0, 1, 3000).texture; pm2.dispose(); if (old) old.dispose(); } catch (e) { /* keep the drawn sky's light */ }
+      });
     } catch (e) { /* the hemisphere light is enough */ }
     // clouds were soft puffs painted on a canvas, laid flat high up; they are now drawn in the sky itself (above)
     const cloudTex = tex(256, (x, s) => {
@@ -883,7 +935,59 @@ gl_FragColor=vec4(c,1.);}`,
   sun.shadow.bias = -.0004; sun.shadow.normalBias = .04;
 
   // ---------- the court ----------
-  const K = { noBeasts: !!FOLK.none, THREE, scene, M, R, tex, hanging, gwyneddArms, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, deer, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, cottage, FL, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
+  // ---------- boulders and crags: [x, z, size] each. Rounded, weathered stones made by pushing the points of a fine
+  // ball in and out with 3D noise (four shapes, turned and stretched for each stone), coloured from the photographed rock
+  // face laid on from three sides (triplanar), set a third of their height into the drawn land ----------
+  const rockM = new THREE.MeshStandardMaterial({ map: grassTex, roughness: .93 });
+  function rocks(list, o = {}) {
+    if (!list.length) return null;
+    loader.load(TEX + "rock" + sfx + ".webp", (t) => { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; rockM.map = t; rockM.needsUpdate = true; });
+    rockM.onBeforeCompile = (sh) => {
+      sh.vertexShader = "varying vec3 vRP; varying vec3 vRN;\n" + sh.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvRP = position; vRN = normal;");
+      sh.fragmentShader = "varying vec3 vRP; varying vec3 vRN;\n" + sh.fragmentShader.replace("#include <map_fragment>", `{ vec3 an = abs(normalize(vRN)), tw = an * an * an; tw /= tw.x + tw.y + tw.z; vec3 q = vRP * .55;
+  vec3 rc = texture2D(map, q.zy).rgb * tw.x + texture2D(map, q.xz).rgb * tw.y + texture2D(map, q.xy).rgb * tw.z;
+  rc = mix(vec3(dot(rc, vec3(.3, .59, .11))), rc, .4);
+  float moss = smoothstep(.55, .9, normalize(vRN).y) * .55;
+  diffuseColor.rgb *= mix(rc * 1.15, vec3(.2, .26, .1), moss); }`);
+    };
+    rockM.customProgramCacheKey = () => "rock3";
+    const h3 = (x, y, z) => { const v = Math.sin(x * 127.1 + y * 311.7 + z * 74.7) * 43758.5453; return v - Math.floor(v); };
+    const n3 = (x, y, z) => { const ix = Math.floor(x), iy = Math.floor(y), iz = Math.floor(z), fx = x - ix, fy = y - iy, fz = z - iz, s2 = (t) => t * t * (3 - 2 * t), u = s2(fx), v = s2(fy), w = s2(fz);
+      const L = (a, b, t) => a + (b - a) * t, c = (i, j, k) => h3(ix + i, iy + j, iz + k);
+      return L(L(L(c(0, 0, 0), c(1, 0, 0), u), L(c(0, 1, 0), c(1, 1, 0), u), v), L(L(c(0, 0, 1), c(1, 0, 1), u), L(c(0, 1, 1), c(1, 1, 1), u), v), w); };
+    const shapes = [0, 1, 2, 3].map((k) => {
+      const g = new THREE.IcosahedronGeometry(1, small ? 3 : 4), p = g.attributes.position, v = new THREE.Vector3();
+      for (let i = 0; i < p.count; i++) {
+        v.fromBufferAttribute(p, i); const sd = k * 9.3;
+        let d = 1 + (n3(v.x * 1.3 + sd, v.y * 1.3, v.z * 1.3) - .5) * .7 + (n3(v.x * 3.1, v.y * 3.1 + sd, v.z * 3.1) - .5) * .28 + (n3(v.x * 7, v.y * 7, v.z * 7 + sd) - .5) * .08;
+        if (v.y < -.2) d *= .9;   // a flatter underside, as a stone lies
+        const fl = Math.max(0, Math.abs(v.y) - .55) * .5; d -= fl;   // a flat-ish top: worn by the weather
+        p.setXYZ(i, v.x * d, v.y * d, v.z * d);
+      }
+      g.deleteAttribute("uv"); return mergeVerts(g);
+    });
+    const per = [[], [], [], []]; list.forEach((r) => per[Math.floor(R() * 4)].push(r));
+    const m4 = new THREE.Matrix4(), qn = new THREE.Quaternion(), eu = new THREE.Euler(), col = new THREE.Color();
+    per.forEach((L2, k) => {
+      if (!L2.length) return;
+      const im = new THREE.InstancedMesh(shapes[k], rockM, L2.length);
+      L2.forEach(([x, z, sz], i) => {
+        const sx = sz * (1 + R() * .5), sy = sz * (.5 + R() * .35), szz = sz * (.8 + R() * .5);
+        const lo = Math.min(surfaceY(x - sx * .6, z), surfaceY(x + sx * .6, z), surfaceY(x, z - szz * .6), surfaceY(x, z + szz * .6));
+        m4.compose(new THREE.Vector3(x, lo + sy * (o.up === undefined ? .25 : o.up), z), qn.setFromEuler(eu.set((R() - .5) * .3, R() * 6.3, (R() - .5) * .3)), new THREE.Vector3(sx, sy, szz));
+        im.setMatrixAt(i, m4); col.setHSL(.08 + R() * .04, .05 + R() * .05, .62 + R() * .14); im.setColorAt(i, col);
+      });
+      im.castShadow = im.receiveShadow = true; scene.add(im);
+    });
+  }
+  // join the points a ball is made of, so it is shaded smooth (an icosahedron comes with every face's points apart)
+  function mergeVerts(g) {
+    const p = g.attributes.position, map = new Map(), pos = [], idx = [];
+    for (let i = 0; i < p.count; i++) { const key = [p.getX(i), p.getY(i), p.getZ(i)].map((v) => Math.round(v * 1e4)).join(","); let j = map.get(key); if (j === undefined) { j = pos.length / 3; map.set(key, j); pos.push(p.getX(i), p.getY(i), p.getZ(i)); } idx.push(j); }
+    const o = new THREE.BufferGeometry(); o.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); o.setIndex(idx); o.computeVertexNormals(); return o;
+  }
+
+  const K = { rocks, surfaceY, noBeasts: !!FOLK.none, THREE, scene, M, R, tex, hanging, gwyneddArms, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, deer, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, cottage, FL, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
   S.build(K);
   growTrees();
   // draw the gathered pieces: one mesh for each material, and one instanced mesh for all the palisade logs
@@ -921,7 +1025,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
       const a = R() * Math.PI * 2, r = Math.sqrt(R()) * ga.r, x = ga.x + Math.cos(a) * r, z = ga.z + Math.sin(a) * r;
       if (!S.grass(x, z) || (flats.length && onFlat(x, z))) continue;
       const sc = .55 + R() * .75; q.setFromAxisAngle(up, R() * 6.3);
-      m4.compose(new THREE.Vector3(x, ground(x, z) - .03, z), q, new THREE.Vector3(sc, sc * (.8 + R() * .5), sc)); inst.setMatrixAt(k, m4);
+      m4.compose(new THREE.Vector3(x, surfaceY(x, z) - .03, z), q, new THREE.Vector3(sc, sc * (.8 + R() * .5), sc)); inst.setMatrixAt(k, m4);
       c.setHSL(.2 + R() * .06, .22 + R() * .14, .5 + R() * .14); inst.setColorAt(k, c); k++;
     }
     inst.count = k; inst.receiveShadow = true; scene.add(inst);
@@ -937,7 +1041,7 @@ transformed.x += gw * .12 * transformed.y; transformed.z += cos(wtime * 1.3 + gp
         const x = (i + hash(i, j, 1)) * CELL, z = (j + hash(i, j, 2)) * CELL, d = Math.hypot(x - cx, z - cz);
         if (d > NR || !S.grass(x, z) || (flats.length && onFlat(x, z))) continue;
         const sc = (.35 + hash(i, j, 3) * .45) * Math.min(1, (NR - d) / 6 + .25); q.setFromAxisAngle(up, hash(i, j, 4) * 6.3);
-        m4.compose(new THREE.Vector3(x, ground(x, z) - .03, z), q, new THREE.Vector3(sc, sc * (.7 + hash(i, j, 5) * .6), sc)); near.setMatrixAt(m, m4);
+        m4.compose(new THREE.Vector3(x, surfaceY(x, z) - .03, z), q, new THREE.Vector3(sc, sc * (.7 + hash(i, j, 5) * .6), sc)); near.setMatrixAt(m, m4);
         c.setHSL(.19 + hash(i, j, 6) * .07, .2 + hash(i, j, 7) * .16, .42 + hash(i, j, 8) * .16); near.setColorAt(m, c); m++;
       }
       near.count = m; near.instanceMatrix.needsUpdate = true; if (near.instanceColor) near.instanceColor.needsUpdate = true;
