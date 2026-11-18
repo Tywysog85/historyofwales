@@ -436,13 +436,7 @@ function build(K) {
     }
     for (let i = 0; i < 40; i++) { const a = R() * 6.283, r = 8 + R() * 13; RK.push([TM.x + Math.cos(a) * r, TM.z + Math.sin(a) * r, .8 + R() * 2]); }
     for (let i = 0; i < 160; i++) { const x = -1200 + R() * 2400, z = -1400 + R() * 1200, y = G(x, z); if (y > 60 && Math.abs(x) + Math.abs(z) > 120) RK.push([x, z, 1.5 + R() * 4]); }
-    const rg = new THREE.DodecahedronGeometry(1, 0), rm = new THREE.MeshStandardMaterial({ color: 0x9c998f, roughness: .95, flatShading: true });
-    const im = new THREE.InstancedMesh(rg, rm, RK.length), m4 = new THREE.Matrix4(), qn = new THREE.Quaternion(), eu = new THREE.Euler(), col = new THREE.Color();
-    RK.forEach(([x, z, k], i) => {
-      m4.compose(new THREE.Vector3(x, G(x, z) - k * .4, z), qn.setFromEuler(eu.set(R() * .6, R() * 6.3, R() * .6)), new THREE.Vector3(k * (1 + R() * .6), k * (.45 + R() * .4), k * (.8 + R() * .5)));
-      im.setMatrixAt(i, m4); col.setHSL(.1 + R() * .04, .06 + R() * .05, .42 + R() * .12); im.setColorAt(i, col);
-    });
-    im.castShadow = im.receiveShadow = true; scene.add(im);
+    K.rocks(RK.map(([x, z, k]) => [x, z, k * .7]));   // real stone: shaped, textured, moss on top
   }
 
   // ----- the meadows of Ffriddgelli: huts of the herdsmen at their summer pasture, and a hay barn -----
@@ -534,7 +528,7 @@ function planExtra(c, P2, k) {
 
 export function start(host, D) {
   return run(host, D, {
-    STOPS, START, land: LAND, fine: 230, fineAt: [-2, 0], fineMore: [[110, TM.x, TM.z]], shape, floor, blocked, colour, build, bound: 700, seed: 1283, shadow: 70, far: 9000,
+    STOPS, START, land: LAND, mid: 1600, cliffs: true, sky: { name: "kloofendal_48d_partly_cloudy_puresky", az: 34.2 }, fine: 230, fineAt: [-2, 0], fineMore: [[110, TM.x, TM.z]], shape, floor, blocked, colour, build, bound: 700, seed: 1283, shadow: 70, far: 9000,
     indoor, grass, grassAt: { x: 0, z: 0, r: 150 }, plan: { x: -1.5, z: 0, r: 46 }, planExtra, harp: { x: W(14, 4)[0], z: W(14, 4)[1], r: 7 },
     people: true, birds: { kind: "rook", x: 60, z: 0, r: 420 }, flock: { x: -260, z: -220 }, kennel: { x: W(3, 4)[0], z: W(3, 4)[1] }, water: (x, z) => Math.abs(z - riverAt(x)),
     look: { fog: 0xc6cfd4, fogNear: 300, fogFar: 9000, top: 0x7f9fbd, mid: 0xc1ccd4, low: 0xd6dde0, sun: [-40, 62, 32], sunI: 2.1, hemi: .9, exposure: 1.0 },

@@ -72,6 +72,9 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 
 ### Realistic 3D courts: the Dinefwr trial (18 November 2026)
 - Holes in the hills, floating trees, striped grass, blocky rocks, photographed skies, braces, wells, carts, bridges and gates: every fix and the rules for the other courts are in the archive, "More courts in 3D", Round 8. Check views with `__court.view([...])`.
+- All six engine courts now use it: in `start()` add `mid` (a middle piece of land), `cliffs: true` where there are crags, `sky: { name, az }` (get a sky with `tools/fetch_court_sky.py`, az = its printed bearing) and `K.rocks(list)` for stones.
+- Far trees: their pictures are baked from fuller trees with a second "normal" picture, so they light like round crowns. Leaf pictures need colour in their see-through pixels (else dark outlines); a changed picture needs a new file name (cached 30 days).
+- Never put a `//` comment in the middle of a line with sed: it hides the rest of the line and esbuild fails. Bundle with `--log-level=error` and read the errors.
 
 ### Whole poems on pages that had only a guide (18 November 2026)
 - Ifan: every text page needs the guide, the whole original and an English translation. Put the original in `src/poems_full/<id>.cy` and the English in `<id>.en` (one line per line, a blank line between verses), then add a line to `WORKS` in `src/welshtexts_full.py`. The text goes at the end of the page, under "The whole poem". `mine=True` marks English that is my own, used where nothing was printed before 1925.

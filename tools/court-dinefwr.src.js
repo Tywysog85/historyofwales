@@ -204,7 +204,8 @@ function build(K) {
       for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * c / ts, uv.getY(i) * hh / ts);
       const m = new THREE.Mesh(g, M.rubble); m.position.set(x, P + KROOM + hh / 2, z); m.castShadow = m.receiveShadow = true; scene.add(m); }
     // the passage through the wall, and the round room inside: its floor and ceiling of boards, a brazier, a table and benches
-    { const ry = -KDA, mid = (KP.rin - .05 + r - .07) / 2, L = r - .07 - KP.rin + .05,   // the passage's lining ends inside the drum's curve, not standing out of it [mx, mz] = [x + KD[0] * mid, z + KD[1] * mid], nx = -KD[1], nz = KD[0], y = P + KROOM;
+    // the passage's lining ends inside the drum's curve, not standing out of it
+    { const ry = -KDA, mid = (KP.rin - .05 + r - .07) / 2, L = r - .07 - KP.rin + .05, [mx, mz] = [x + KD[0] * mid, z + KD[1] * mid], nx = -KD[1], nz = KD[0], y = P + KROOM;
       bblock(L, .2, 1.4, M.boards, mx, y - .1, mz, ry);
       [-1, 1].forEach((k) => bblock(L, 2.15, .3, M.rubble, mx + nx * k * .8, y + 1.07, mz + nz * k * .8, ry));
       bblock(L, .3, 1.9, M.rubble, mx, y + 2.3, mz, ry);

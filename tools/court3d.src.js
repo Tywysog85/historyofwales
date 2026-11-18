@@ -382,7 +382,7 @@ transformed.x += (sin(wtime * 1.1 + wph) * .5 + sin(wtime * 2.3 + wph * 1.9) * .
 transformed.z += sin(wtime * .9 + wph * 1.3) * .03 * wy;
 transformed += objectNormal * sin(wtime * 7. + dot(position, vec3(9.1, 7.3, 5.7)) + wph) * .014;`;
   M.leaves.onBeforeCompile = (sh) => { noFlip(sh); sh.uniforms.wtime = wT; sh.vertexShader = "uniform float wtime;\n" + sh.vertexShader.replace("#include <begin_vertex>", LEAF_SWAY); };
-  loader.load(TEX + "leaves" + sfx + ".webp", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; M.leaves.map = t; M.leaves.needsUpdate = true; });
+  loader.load(TEX + "leaves2" + sfx + ".webp", (t) => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; M.leaves.map = t; M.leaves.needsUpdate = true; });
   // trees: real oaks and ashes, and yews, grown with ez-tree (tools/vendor/ez-tree, MIT, Daniel Greenheck): a trunk
   // that forks into boughs and twigs, with sprays of real leaves on the twigs. Each tree has two forms. Near you it is
   // the whole tree; further off it is a picture of that same tree, taken once as the page opens, on two crossed cards.
@@ -411,9 +411,11 @@ transformed += objectNormal * sin(wtime * 6.5 + dot(position, vec3(91., 73., 57.
     const leafM = [0, 1].map(() => windy(new THREE.MeshStandardMaterial({ alphaTest: .5, side: THREE.DoubleSide, roughness: .78 }), true, true));
     const load = (name, srgb) => new Promise((ok) => loader.load(TEX + name + sfx + ".webp", (t) => { t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.anisotropy = aniso; ok(t); }, undefined, () => ok(null)));
     // grow each kind once, its height made 1 and its trunk at the middle; the leaves lit as if the crown were round
-    const forms = KINDS.map(([preset, seed]) => {
+    // the far pictures are taken of a fuller tree (all its leaves, a little larger): a picture costs the same however many
+    // leaves are in it, and the thinned trees drawn near by made thin, scraggy far ones that looked like cut-outs (Ifan)
+    const grow = ([preset, seed], lm, ls) => {
       const t = new Tree(); t.loadPreset(preset); const op = t.options;
-      op.seed = seed; op.leaves.count = Math.round(op.leaves.count * (small ? .4 : .56)); op.leaves.size *= small ? 1.5 : 1.3;
+      op.seed = seed; op.leaves.count = Math.round(op.leaves.count * lm); op.leaves.size *= ls;
       for (const k in op.branch.segments) op.branch.segments[k] = Math.max(3, Math.round(op.branch.segments[k] * det));
       for (const k in op.branch.sections) op.branch.sections[k] = Math.max(1, Math.round(op.branch.sections[k] * det));
       t.generate();
@@ -426,18 +428,32 @@ transformed += objectNormal * sin(wtime * 6.5 + dot(position, vec3(91., 73., 57.
       const half = Math.max(.52, Math.max(-bb.min.x, bb.max.x, -bb.min.z, bb.max.z) / H * 1.03);
       t.branchesMesh.material.dispose(); t.leavesMesh.material.dispose();
       return { bg, lg, half, cr: (bb.max.x - bb.min.x + bb.max.z - bb.min.z) / 4 / H };
-    });
+    };
+    const forms = KINDS.map((k) => grow(k, small ? .4 : .56, small ? 1.5 : 1.3)), full = KINDS.map((k) => grow(k, 1.3, 1.8));
+    forms.forEach((f, k) => { f.half = Math.max(f.half, full[k].half); });
     // the far form: two crossed cards with the tree's picture, front and side, from one picture sheet for all kinds
     // each picture sits inside its cell with a clear margin round it: the small copies a far card uses blur neighbouring
     // cells together, and without the margin a strip of the next tree showed as green streaks above the far trees (Ifan)
     const CELL = small ? 256 : 512, PAD = CELL / 8, PF = PAD / CELL, rows = KINDS.length, rt = new THREE.WebGLRenderTarget(CELL * 2, CELL * rows, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter });
     // far off, a picture's small copies average its leaves with the gaps between them and the tree would thin away to
     // nothing: so the further off, the more of each copy counts as leaf
+    // and a second sheet with the way each bit of the picture faces (its normal), so a far tree is lit as a round crown
+    // with a sunny side and a shaded side, not as a flat cut-out (Ifan: far trees looked like cardboard)
+    const rtN = new THREE.WebGLRenderTarget(CELL * 2, CELL * rows, { generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, magFilter: THREE.LinearFilter }), nrmT = { value: rtN.texture };
     const impM = new THREE.MeshStandardMaterial({ map: rt.texture, alphaTest: .42, side: THREE.DoubleSide, roughness: .9 });
     impM.onBeforeCompile = (sh) => {
-      noFlip(sh); sh.uniforms.wtime = wT; sh.uniforms.tsz = { value: new THREE.Vector2(CELL * 2, CELL * rows) };
-      sh.vertexShader = "uniform float wtime;\n" + sh.vertexShader.replace("#include <begin_vertex>", swayGL(false));
-      sh.fragmentShader = "uniform vec2 tsz;\n" + sh.fragmentShader.replace("#include <alphatest_fragment>", `vec2 tu = vMapUv * tsz; float mipL = max(0., .5 * log2(max(dot(dFdx(tu), dFdx(tu)), dot(dFdy(tu), dFdy(tu)))));
+      noFlip(sh); sh.uniforms.wtime = wT; sh.uniforms.tsz = { value: new THREE.Vector2(CELL * 2, CELL * rows) }; sh.uniforms.tNrm = nrmT;
+      sh.vertexShader = "uniform float wtime;\nattribute float aSide; varying vec3 vNX; varying vec3 vNY; varying vec3 vNZ;\n" + sh.vertexShader.replace("#include <begin_vertex>", swayGL(false) + `
+{ float sc = cos(aSide * 1.5707963), ss = sin(aSide * 1.5707963); mat3 rs = mat3(sc, 0., -ss, 0., 1., 0., ss, 0., sc);
+#ifdef USE_INSTANCING
+  mat3 nm = normalMatrix * mat3(instanceMatrix) * rs;
+#else
+  mat3 nm = normalMatrix * rs;
+#endif
+  vNX = nm[0]; vNY = nm[1]; vNZ = nm[2]; }`);
+      sh.fragmentShader = "uniform vec2 tsz; uniform sampler2D tNrm; varying vec3 vNX; varying vec3 vNY; varying vec3 vNZ;\n" + sh.fragmentShader.replace("#include <normal_fragment_begin>", `#include <normal_fragment_begin>
+{ vec3 nb = texture2D(tNrm, vMapUv).xyz * 2. - 1.; nb.z *= gl_FrontFacing ? 1. : -1.; nb.xy += vec2(0., .15);
+  normal = normalize(mat3(normalize(vNX), normalize(vNY), normalize(vNZ)) * normalize(nb)); }`).replace("#include <alphatest_fragment>", `vec2 tu = vMapUv * tsz; float mipL = max(0., .5 * log2(max(dot(dFdx(tu), dFdx(tu)), dot(dFdy(tu), dFdy(tu)))));
 diffuseColor.a *= 1. + mipL * .28;
 if (diffuseColor.a < alphaTest) discard;`);
     };
@@ -445,6 +461,7 @@ if (diffuseColor.a < alphaTest) discard;`);
     const impGeo = forms.map((f, k) => {
       const parts = [0, 1].map((side) => {
         const g = new THREE.PlaneGeometry(f.half * 2, f.half * 2); g.translate(0, .5, 0); if (side) g.rotateY(Math.PI / 2);
+        g.setAttribute("aSide", new THREE.Float32BufferAttribute(new Array(g.attributes.position.count).fill(side), 1));
         const uv = g.attributes.uv, p = g.attributes.position, n = g.attributes.normal;
         for (let i = 0; i < uv.count; i++) {
           uv.setXY(i, (side + PF + uv.getX(i) * (1 - 2 * PF)) / 2, (k + PF + uv.getY(i) * (1 - 2 * PF)) / rows);
@@ -461,7 +478,7 @@ if (diffuseColor.a < alphaTest) discard;`);
     const shades = treeList.map((t2, i) => shade(i).clone());
     const count = KINDS.map(() => 0), slot = new Int32Array(N);
     treeList.forEach((t2, i) => { slot[i] = count[t2[5]]++; });
-    const imp = KINDS.map((x, k) => { if (!count[k]) return null; const m = new THREE.InstancedMesh(impGeo[k], impM, count[k]); m.castShadow = m.receiveShadow = true; m.visible = false; scene.add(m); return m; });
+    const imp = KINDS.map((x, k) => { if (!count[k]) return null; const m = new THREE.InstancedMesh(impGeo[k], impM, count[k]); m.castShadow = true; m.receiveShadow = false; /* crossed cards shading each other drew dark rims round far trees */ m.visible = false; scene.add(m); return m; });
     treeList.forEach((t2, i) => { const m = imp[t2[5]]; m.setMatrixAt(slot[i], place(i)); m.setColorAt(slot[i], shades[i]); });
     const nearB = forms.map((f, k) => { const m = new THREE.InstancedMesh(f.bg, barkM, CAP); m.count = 0; m.frustumCulled = false; m.castShadow = m.receiveShadow = true; m.visible = false; scene.add(m); return m; });
     const nearL = forms.map((f, k) => { const m = new THREE.InstancedMesh(f.lg, leafM[KINDS[k][2]], CAP); m.count = 0; m.frustumCulled = false; m.castShadow = m.receiveShadow = true; m.visible = false; m.setColorAt(0, col.set(0xffffff)); scene.add(m); return m; });
@@ -479,7 +496,7 @@ if (diffuseColor.a < alphaTest) discard;`);
     });
     // once the bark and leaf pictures have come: dress the near trees, and take the far trees' pictures (their own colours,
     // unlit: the far cards are lit by the court's own sun and sky, as the near trees are)
-    Promise.all([load("treebark", true), load("treebark_n", false), load("leaf-oak", true), load("leaf-ash", true)]).then(([bark, barkN, oak, ash]) => {
+    Promise.all([load("treebark", true), load("treebark_n", false), load("leaf-oak2", true), load("leaf-ash2", true)]).then(([bark, barkN, oak, ash]) => {
       if (bark) { bark.wrapS = bark.wrapT = THREE.RepeatWrapping; barkM.map = bark; }
       if (barkN) { barkN.wrapS = barkN.wrapT = THREE.RepeatWrapping; barkM.normalMap = barkN; }
       leafM[0].map = oak || leafTex; leafM[1].map = ash || leafTex;
@@ -487,9 +504,9 @@ if (diffuseColor.a < alphaTest) discard;`);
       const bs = new THREE.Scene(), bcam = new THREE.OrthographicCamera(-1, 1, 1, -1, .1, 10);
       const bBark = new THREE.MeshBasicMaterial({ map: bark, color: 0x8a8076 }), bLeaf = [oak || leafTex, ash || leafTex].map((map) => new THREE.MeshBasicMaterial({ map, alphaTest: .5, side: THREE.DoubleSide }));
       const keep = [renderer.getRenderTarget(), renderer.getClearColor(new THREE.Color()), renderer.getClearAlpha(), renderer.autoClear];
-      renderer.setRenderTarget(rt); renderer.setClearColor(0x6a8446, 0); renderer.autoClear = false;   // the empty part of the sheet is leaf-coloured, so the blurred far copies fade to green at the edges, not to a dark outline rt.scissorTest = false; renderer.clear();
+      renderer.setRenderTarget(rt); renderer.setClearColor(0x6a8446, 0); renderer.autoClear = false; rt.scissorTest = false; renderer.clear();   // the empty part of the sheet is leaf-coloured, so the blurred far copies fade to green at the edges, not to a dark outline
       forms.forEach((f, k) => {
-        const mb = new THREE.Mesh(f.bg, bBark), ml = new THREE.Mesh(f.lg, bLeaf[KINDS[k][2]]); bs.add(mb, ml);
+        const mb = new THREE.Mesh(full[k].bg, bBark), ml = new THREE.Mesh(full[k].lg, bLeaf[KINDS[k][2]]); bs.add(mb, ml);
         Object.assign(bcam, { left: -f.half, right: f.half, bottom: .5 - f.half, top: .5 + f.half }); bcam.updateProjectionMatrix();
         [0, 1].forEach((side) => {
           bcam.position.set(side ? 5 : 0, .5, side ? 0 : 5); bcam.lookAt(0, .5, 0);
@@ -499,6 +516,22 @@ if (diffuseColor.a < alphaTest) discard;`);
         bs.remove(mb, ml);
       });
       rt.scissorTest = false; rt.viewport.set(0, 0, CELL * 2, CELL * rows);
+      { const nmat = (map) => new THREE.ShaderMaterial({ side: THREE.DoubleSide, uniforms: { map: { value: map } },
+          vertexShader: "varying vec3 vn; varying vec2 vu; void main(){ vn = normalize(normalMatrix * normal); vu = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }",
+          fragmentShader: "uniform sampler2D map; varying vec3 vn; varying vec2 vu; void main(){ " + (map ? "if (texture2D(map, vu).a < .5) discard; " : "") + "vec3 n = normalize(vn) * (gl_FrontFacing ? 1. : -1.); if (n.z < 0.) n.z = -n.z; gl_FragColor = vec4(n * .5 + .5, 1.); }" });
+        const nB = nmat(null), nL = [oak || leafTex, ash || leafTex].map(nmat);
+        renderer.setRenderTarget(rtN); renderer.setClearColor(0x8080ff, 0); rtN.scissorTest = false; renderer.clear();
+        forms.forEach((f, k) => {
+          const mb = new THREE.Mesh(full[k].bg, nB), ml = new THREE.Mesh(full[k].lg, nL[KINDS[k][2]]); bs.add(mb, ml);
+          Object.assign(bcam, { left: -f.half, right: f.half, bottom: .5 - f.half, top: .5 + f.half }); bcam.updateProjectionMatrix();
+          [0, 1].forEach((side) => {
+            bcam.position.set(side ? 5 : 0, .5, side ? 0 : 5); bcam.lookAt(0, .5, 0);
+            rtN.viewport.set(side * CELL + PAD, k * CELL + PAD, CELL - 2 * PAD, CELL - 2 * PAD); rtN.scissor.copy(rtN.viewport); rtN.scissorTest = true;
+            renderer.setRenderTarget(rtN); renderer.render(bs, bcam);
+          });
+          bs.remove(mb, ml);
+        });
+        rtN.scissorTest = false; rtN.viewport.set(0, 0, CELL * 2, CELL * rows); nB.dispose(); nL.forEach((m) => m.dispose()); full.forEach((f) => { f.bg.dispose(); f.lg.dispose(); }); }
       renderer.setRenderTarget(keep[0]); renderer.setClearColor(keep[1], keep[2]); renderer.autoClear = keep[3];
       bBark.dispose(); bLeaf.forEach((m) => m.dispose());
       imp.forEach((m) => { if (m) m.visible = true; }); nearB.forEach((m) => { m.visible = true; }); nearL.forEach((m) => { m.visible = true; });

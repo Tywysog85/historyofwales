@@ -464,7 +464,7 @@ function planExtra(c, P2, k) {
 
 export function start(host, D) {
   return run(host, D, {
-    STOPS, START, land: LAND, autumn: .16, fine: 380, fineAt: [0, 0], shape, floor, blocked, colour, build, bound: 1600, seed: 1400, shadow: 90, far: 9000,
+    STOPS, START, land: LAND, mid: 1600, sky: { name: "kloofendal_48d_partly_cloudy_puresky", az: 34.2 }, autumn: .16, fine: 380, fineAt: [0, 0], shape, floor, blocked, colour, build, bound: 1600, seed: 1400, shadow: 90, far: 9000,
     indoor, grass, grassAt: { x: 0, z: 0, r: 240 }, plan: { x: 0, z: 0, r: 170 }, planExtra, harp: { x: MP.x + HALL.x0 + 3.3, z: MP.z + 4, r: 8 },
     people: true, birds: { kind: "rook", x: 100, z: 200, r: 500 }, flock: { x: 520, z: -480 }, kennel: { x: MP.x, z: MP.z + 13 }, water: (x, z) => Math.min(riverD(x, z) - 10, Math.max(0, sdP(x, z))),
     look: { fog: 0xcfd4d0, fogNear: 300, fogFar: 7500, top: 0x7f9fbf, mid: 0xc2ccd2, low: 0xdcdcd2, sun: [40, 38, 55], sunI: 2.1, hemi: .9, exposure: 1.0 },
