@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Coelbren y Beirdd: the letters cut on wood", "Coelbren y Beirdd: y llythrennau a dorrwyd ar bren",
+     "A new long read on the alphabet of the bards that Iolo Morganwg had from the old bards of Glamorgan, the peithynen it was cut on, Dafydd ap Gwilym’s picture of the poet as a carpenter going to the woods, and the ogham stones of early Wales.",
+     "Erthygl newydd am wyddor y beirdd a gafodd Iolo Morganwg gan hen feirdd Morgannwg, y beithynen y torrwyd hi arni, darlun Dafydd ap Gwilym o’r bardd fel saer yn mynd i’r coed, a meini ogam Cymru gynnar.",
+     "story-coelbren.html"),
     ("2026-11-18", "An earlier Madoc: the voyage of AD 562", "Madog cynharach: mordaith OC 562",
      "The Madog long read now tells of the earlier Madoc of Alan Wilson and Baram Blackett, brother of Athrwys ap Meurig, who in their account sailed west around AD 562, and of the Bat Creek stone in Tennessee that they read as Coelbren.",
      "Mae’r darn hir am Fadog bellach yn adrodd am Fadog cynharach Alan Wilson a Baram Blackett, brawd Athrwys ap Meurig, a hwyliodd tua’r gorllewin tua OC 562 yn eu hanes hwy, ac am faen Bat Creek yn Tennessee a ddarllenwyd ganddynt fel Coelbren.",
