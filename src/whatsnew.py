@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Red Book’s histories of Troy and the Saxons", "Hanesion y Llyfr Coch: Troea a’r Saeson",
+     "The ninth book in the library: the History of Dares and the fall of Troy, the Chronicle of the Saxons, the years from Gwrtheyrn to King John and the Prophecy of the Eagle, in full in the medieval Welsh of the Red Book of Hergest.",
+     "Y nawfed llyfr yn y llyfrgell: Ystorya Dared a chwymp Troea, Brut y Saesson, y blynyddoedd o oes Gwrtheyrn hyd y Brenin Ieuan a Phroffwydoliaeth yr Eryr, yn llawn yng Nghymraeg ganoloesol Llyfr Coch Hergest.",
+     "library-red-book-histories.html"),
     ("2026-11-18", "The Laws of Hywel Dda in full", "Cyfraith Hywel Dda yn llawn",
      "The eighth book in the library of the old books in full: the laws of Wales as Hywel Dda gave them, in all three of their old forms, the laws of Gwynedd, Dyfed and Gwent, the Welsh beside Aneurin Owen’s English of 1841.",
      "Yr wythfed llyfr yn llyfrgell yr hen lyfrau yn llawn: cyfraith Cymru fel y rhoddodd Hywel Dda hi, yn ei thair hen ffurf, cyfraith Gwynedd, Dyfed a Gwent, y Gymraeg wrth ochr Saesneg Aneurin Owen o 1841.",
