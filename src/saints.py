@@ -563,6 +563,27 @@ REGIONS = [
   ]),
 ]
 
+
+# Saints who already had a person page but were not linked from their region (found 18 November 2026)
+for _r in REGIONS:
+    for _s in _r["saints"]:
+        if not _s["link"] and _s["id"] in {"non", "teilo", "padarn", "deiniol", "beuno", "cybi", "dwynwen", "gwenfrewi", "melangell", "samson", "gildas"}:
+            _s["link"] = P(_s["id"])
+
+# Every Welsh saint with a page of their own (src/saintpages.py): each new saint joins its region's list, linked.
+import saintpages as _SPG  # noqa: E402
+LL.update(_SPG.LL)
+_SPG_P = {p["id"]: p for p in _SPG.PEOPLE}
+for _id, _r in _SPG.REGION.items():
+    _p = _SPG_P[_id]
+    _old = [s for r in REGIONS for s in r["saints"] if s["id"] == _id]
+    if _old:  # already listed in a region: just link it to the new page
+        _old[0]["link"] = P(_id)
+        continue
+    _reg = next(r for r in REGIONS if r["id"] == _r["region"])
+    _reg["saints"].append(S(_id, _p["en"], _p["cy"], _p["d"], _r.get("feast"), _p["bEn"], _p["bCy"], _r.get("places", ()),
+                            link=P(_id), y=_r.get("y")))
+
 LEAD = dict(
  en=["Wales was a land of saints before it was a land of castles. In the two centuries after Rome left, holy men and women from every part of Wales founded small churches inside round enclosures, the llannau, and gave them their names. Fifteen hundred years later those names are still on the road signs: Llanddewi, Llandeilo, Llanbadarn, Llangadog.",
      "They were teachers as well as preachers. Illtud’s school at Llanilltud Fawr is the oldest centre of learning in Britain, and its pupils sailed to Cornwall and Brittany and founded churches there that still carry their names. When the people of Wales call it the Age of the Saints, they mean an age when Wales taught its neighbours."],
