@@ -59,7 +59,7 @@ const DSTAIR = { run: 6, d0: 3.6, d1: 11.8, o0: CW.T / 2 + .05, o1: CW.T / 2 + 1
 // the passage: from the middle gate, over the cross ditch, along below the keep to the inner gate
 const PW = [[24.5, 22.3], [.3, 20.3], [1, 17]], PE = [[20, 2], [24.5, 22.3]], MG = 16.3;   // the middle gate, along PE
 const DX = 29.5;   // the rock-cut ditch between the wards
-const BR = { x0: 24.6, x1: 34.6, z: 19, w: 1.3 };
+const BR = { x0: 24.6, x1: 34.6, z: 17.7, w: 1.3 };
 const OG = { x: 117, z: 3 };   // the outer gate, on the bank
 const HOUSES = [[-44, -74, .1], [-26, -82, -.2], [-8, -76, .3], [10, -84, .15], [-36, -100, .2], [-14, -104, -.1], [6, -108, .05], [470, 60, .4], [-140, 240, .2]];
 
@@ -155,7 +155,7 @@ const STOPS = {
   arrive: [[176, -16], [30, P + 7, 4], 36],
   outergate: [[135, 3.2], [OG.x - 2, P - .5, OG.z], 56],
   outer: [[97, -5], [KP.x, P + 9, KP.z], 52],
-  bridge: [[37.2, 19.2], [BR.x0 - 2, P + 2.6, 18.6]],
+  bridge: [[37.2, BR.z + .2], [BR.x0 - 2, P + 2.6, BR.z - .4]],
   passage: [[21.3, 18.9], [IG.x, P + 2.6, IG.z + .4]],
   ward: [[3.4, 9.5], [-6, P + 2.4, -8]],
   keep: [[1.5, 1.5], [KP.x, P + 8, KP.z], 58],
