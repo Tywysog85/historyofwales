@@ -516,8 +516,8 @@ def nav(active="", skip="#main", home=False):
     main = "".join(li(*x) for x in NAV_TOP)
     big = li("index.html", "Home", "Hafan", 1) + "".join(li(h, a, b, i + 2) for i, (h, a, b) in enumerate(NAV_MAIN))
     # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
-    # On phones site.js folds all but Explore, so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
-    more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}{" mg-keep" if ge == "Explore" else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
+    # On phones site.js folds all but Explore and Read (Read open so What’s new shows, Ifan 18 Nov 2026), so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
+    more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}{" mg-keep" if ge in ("Explore", "Read") else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
     # Phones get a bar along the bottom with the four things people reach for most: Search, Timeline, Map and Menu.
     def tab(h, a, b, icon):
         return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span>{bi(a, b)}</span></a>'
