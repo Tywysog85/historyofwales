@@ -22,8 +22,9 @@ import battle_long_b as _b
 import battle_long_c as _c
 import battle_long_d as _d
 import battle_long_e as _e
+import battle_long_chron1 as _ch1
 
-FILES = [_a, _b, _c, _d, _e]
+FILES = [_a, _b, _c, _d, _e, _ch1]
 
 LONG, CITES = {}, {}
 for _m in FILES:

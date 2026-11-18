@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Eight more battles from the Chronicle of the Princes", "Wyth brwydr arall o Frut y Tywysogion",
+     "Reading Brut y Tywysogion year by year, I found battles and castle fights of the 1140s that the site did not yet have, and each now has its own page: Owain Gwynedd driving the Dublin fleet from Abermenai, Hywel and Cynan at Cardigan, Carmarthen and Wiston won back, Mold taken, Morfran’s stand at Cynfael, Llanrhystud and Loughor.",
+     "Wrth ddarllen Brut y Tywysogion flwyddyn wrth flwyddyn, cefais frwydrau ac ymladd am gestyll o’r 1140au nad oedd ar y wefan eto, ac mae gan bob un ei dudalen ei hun bellach: Owain Gwynedd yn gyrru llynges Dulyn o Abermenai, Hywel a Chynan yn Aberteifi, adennill Caerfyrddin a Chas-wis, cipio’r Wyddgrug, safiad Morfran yng Nghynfael, Llanrhystud a Chasllwchwr.",
+     "battle-dinweiler-and-carmarthen-won-back.html"),
     ("2026-11-18", "Rebecca’s Roads: Land, Tolls and Rural Revolt", "Ffyrdd Beca: Tir, Tollau a Gwrthryfel Cefn Gwlad",
      "A new long read on the Rebecca Riots of 1839 to 1844: why the farmers of the south-west tore down the tollgates, Twm Carnabwth and the gate at Efail-wen, the march on Carmarthen, the price of lime in Parliament, and the law of 1844 that reformed the roads.",
      "Darlleniad hir newydd am Helyntion Beca 1839 hyd 1844: pam y tynnodd ffermwyr y de-orllewin y tollbyrth i lawr, Twm Carnabwth a chlwyd Efail-wen, yr ymdaith ar Gaerfyrddin, pris y calch yn y Senedd, a deddf 1844 a ddiwygiodd y ffyrdd.",

@@ -67,6 +67,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Finding battles the list is missing, from the Brut (18 November 2026)
+- Dump the English of `src/library_texts/brut-tywysogion.json` year by year, grep each year for battle, fought, besieg, castle taken/burned, and check every hit against the ids, names and stories in `src/ref_battles.py`. Before 1100 the list was already complete; the gaps are castle fights from 1144 on.
+- New battles go in as `R(...)` lines in `src/ref_battles.py` (block "Battles found by reading Brut y Tywysogion") and write-ups in `src/battle_long_chron<N>.py` (added to `FILES`). Use the true year with the Brut's year beside it ("1146 (1145 in the Brut)": its years run one behind in the 1140s–1160s).
+- With archive.org and biography.wales blocked, cite the Brut by its library chapter (`brut()` in `battle_long_chron1.py`, quotes read in the JSON) and reuse the DWB cite keys already in `src/cites.py`; leave out any place fact no source in hand gives.
+
 ### Scanning slips in the library's English (18 November 2026)
 - `tools/library/fix_slips.py` mends slips left in the library books' English by hand-checked tables (one per book) plus the common ones (Avas→was, tlie→the, arid→and, a footnote number read as ' after a word). Run it after any `make_*.py` rebuild; it can run any number of times.
 - Check doubtful words against the page image: Ifan's PC fetches `archive.org/download/<id>/page/nN_w1500.jpg` (Remote Control), and the hOCR word boxes let you crop just the line. Image nN is hOCR `page_00(N+1)`.

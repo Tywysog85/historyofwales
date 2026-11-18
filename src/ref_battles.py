@@ -1283,6 +1283,49 @@ R("marshal1223", "William Marshal retakes Cardigan and Carmarthen", "William Mar
   "The younger William Marshal landed from Ireland with an army and took back Cardigan and Carmarthen, which Llywelyn had held since 1215.",
   "Glaniodd William Marshal yr ieuengaf o Iwerddon gyda byddin ac adennill Aberteifi a Chaerfyrddin, a ddaliodd Llywelyn ers 1215.", "normans", "l", ["person-llywelyn-fawr.html"])
 
+# Battles found by reading Brut y Tywysogion year by year (Ifan, 18 November 2026: every recorded battle). Batch 1, 1144–1150.
+# The Brut's years run one behind in these decades; the date given is the true year, as in the Dictionary of Welsh Biography.
+R("abermenai1144", "Abermenai: the Dublin fleet driven out", "Abermenai: gyrru llynges Dulyn ymaith", 1144, "1144 (1143 in the Brut)", "1144 (1143 yn y Brut)", (53.135, -4.330), "medieval",
+  "Owain Gwynedd against the hired fleet from Dublin", "Owain Gwynedd yn erbyn y llynges o Ddulyn",
+  "Cadwaladr brought a hired fleet from Dublin to Abermenai to win back his lands from his brother Owain Gwynedd. The brothers made peace instead, and when the fleet seized Cadwaladr for its pay, Owain fell on it and drove the survivors home to Dublin.",
+  "Daeth Cadwaladr â llynges gyflogedig o Ddulyn i Abermenai i ennill ei diroedd yn ôl gan ei frawd Owain Gwynedd. Cymodi a wnaeth y brodyr yn hytrach, a phan ddaliodd y llynges Gadwaladr am ei thâl, ymosododd Owain arni a gyrru’r gweddill adref i Ddulyn.",
+  "vikings", "w", ["person-owain-gwynedd.html"])
+R("cardigan1145", "Hywel and Cynan at Cardigan", "Hywel a Chynan yn Aberteifi", 1145, "1145 (1144 in the Brut)", "1145 (1144 yn y Brut)", (52.083, -4.661), "medieval",
+  "Hywel and Cynan, sons of Owain Gwynedd, against the Normans of Cardigan", "Hywel a Chynan, meibion Owain Gwynedd, yn erbyn Normaniaid Aberteifi",
+  "Hywel and Cynan, sons of Owain Gwynedd, carried the war to Cardigan, the one castle of Ceredigion still in Norman hands. After what the Brut calls a most severe battle they won the day and came home with great spoil.",
+  "Aeth Hywel a Chynan, meibion Owain Gwynedd, â’r rhyfel i Aberteifi, yr unig gastell yng Ngheredigion a oedd yn nwylo’r Normaniaid o hyd. Wedi’r hyn a eilw’r Brut yn ‘frwydr arw a thost’ cawsant y fuddugoliaeth a dod adref ag ysbail fawr.",
+  "normans", "w", ["person-hywel-ab-owain.html"])
+R("carmarthen1146", "Dinweiler and Carmarthen won back", "Adennill Dinweiler a Chaerfyrddin", 1146, "1146 (1145 in the Brut)", "1146 (1145 yn y Brut)", (51.856, -4.307), "medieval",
+  "Cadell ap Gruffudd and Hywel ab Owain Gwynedd against the Normans of Carmarthen", "Cadell ap Gruffudd a Hywel ab Owain Gwynedd yn erbyn Normaniaid Caerfyrddin",
+  "Cadell ap Gruffudd took the new castle of Dinweiler, and then with Hywel ab Owain Gwynedd stormed Carmarthen, the king’s castle on the Tywi, killing many of its defenders. It was the first great win of the sons of Gruffudd ap Rhys.",
+  "Cipiodd Cadell ap Gruffudd gastell newydd Dinweiler, ac yna gyda Hywel ab Owain Gwynedd ymosododd ar Gaerfyrddin, castell y brenin ar Dywi, gan ladd llawer o’i amddiffynwyr. Hon oedd buddugoliaeth fawr gyntaf meibion Gruffudd ap Rhys.",
+  "normans", "w", ["person-yr-arglwydd-rhys.html", "person-hywel-ab-owain.html"])
+R("mold1146", "Mold castle taken", "Cipio castell yr Wyddgrug", 1146, "1146 (1145 in the Brut)", "1146 (1145 yn y Brut)", (53.170, -3.143), "medieval",
+  "The men of Owain Gwynedd against the Norman garrison of Mold", "Gwŷr Owain Gwynedd yn erbyn gwarchodlu Normanaidd yr Wyddgrug",
+  "Mold castle had been attacked many times and never fallen. In 1146 the men of Owain Gwynedd took it and burned it, and the Brut says the news lifted the king out of his grief for his son Rhun.",
+  "Roedd castell yr Wyddgrug wedi’i ymosod arno droeon heb gwympo. Yn 1146 cipiodd gwŷr Owain Gwynedd ef a’i losgi, a dywed y Brut i’r newydd godi’r brenin o’i alar am ei fab Rhun.",
+  "normans", "w", ["person-owain-gwynedd.html"])
+R("wiston1147", "Wiston castle stormed", "Cipio castell Cas-wis", 1147, "1147 (1146 in the Brut)", "1147 (1146 yn y Brut)", (51.826, -4.869), "medieval",
+  "Cadell, Maredudd and Rhys ap Gruffudd and Hywel ab Owain Gwynedd against the Flemings of Wiston", "Cadell, Maredudd a Rhys ap Gruffudd a Hywel ab Owain Gwynedd yn erbyn Fflemiaid Cas-wis",
+  "The three sons of Gruffudd ap Rhys, with the sons of Gerald of Windsor, marched on the Flemish castle of Wiston in Dyfed. Doubting their own strength they sent for Hywel ab Owain Gwynedd, and under his lead the castle was taken.",
+  "Aeth tri mab Gruffudd ap Rhys, gyda meibion Gerallt o Windsor, yn erbyn castell Fflemaidd Cas-wis yn Nyfed. Gan amau eu nerth eu hunain galwasant ar Hywel ab Owain Gwynedd, a than ei arweiniad ef cipiwyd y castell.",
+  "normans", "w", ["person-hywel-ab-owain.html", "person-yr-arglwydd-rhys.html"])
+R("cynfael1147", "Cynfael castle", "Castell Cynfael", 1147, "1147 (1146 in the Brut) · place not certain", "1147 (1146 yn y Brut) · lle ansicr", None, "medieval",
+  "Hywel and Cynan ab Owain Gwynedd against the garrison of their uncle Cadwaladr", "Hywel a Chynan ab Owain Gwynedd yn erbyn gwarchodlu eu hewythr Cadwaladr",
+  "Hywel and Cynan took Meirionnydd from their uncle Cadwaladr and stormed his castle of Cynfael. Its keeper, Morfran, abbot of Whitland, would not yield for threats or gifts, saying it was better to die with honour than to live in falsehood.",
+  "Cymerodd Hywel a Chynan Feirionnydd oddi ar eu hewythr Cadwaladr ac ymosod ar ei gastell yng Nghynfael. Ni ildiai ei geidwad, Morfran, abad y Tŷ Gwyn, i fygythion na rhoddion, gan ddweud mai gwell oedd marw’n anrhydeddus na byw mewn twyll.",
+  "welsh", "o", ["person-hywel-ab-owain.html"])
+R("llanrhystud1150", "Llanrhystud castle", "Castell Llanrhystud", 1150, "1150", "1150", (52.302, -4.148), "medieval",
+  "Cadell, Maredudd and Rhys ap Gruffudd against Hywel ab Owain Gwynedd", "Cadell, Maredudd a Rhys ap Gruffudd yn erbyn Hywel ab Owain Gwynedd",
+  "The sons of Gruffudd ap Rhys took Ceredigion from Gwynedd and won Cadwaladr’s new castle at Llanrhystud after long fighting. Hywel ab Owain Gwynedd took it back by force and burned it, but Ceredigion stayed with Deheubarth.",
+  "Cymerodd meibion Gruffudd ap Rhys Geredigion oddi ar Wynedd ac ennill castell newydd Cadwaladr yn Llanrhystud wedi hir ymladd. Adfeddiannodd Hywel ab Owain Gwynedd ef drwy rym a’i losgi, ond arhosodd Ceredigion gyda Deheubarth.",
+  "welsh", "o", ["person-yr-arglwydd-rhys.html", "person-hywel-ab-owain.html"])
+R("loughor1150", "Loughor castle burned", "Llosgi castell Casllwchwr", 1150, "1150", "1150", (51.662, -4.077), "medieval",
+  "Maredudd and Rhys ap Gruffudd against the Normans of Gower", "Maredudd a Rhys ap Gruffudd yn erbyn Normaniaid Gŵyr",
+  "The young brothers Maredudd and Rhys, the future Lord Rhys, gathered their strength, marched into Gower and attacked the castle of Aberllwchwr. They burned it and laid the country waste.",
+  "Casglodd y brodyr ifanc Maredudd a Rhys, yr Arglwydd Rhys yn ddiweddarach, eu nerth, mynd i mewn i Ŵyr ac ymosod ar gastell Aberllwchwr. Llosgasant ef ac anrheithio’r wlad.",
+  "normans", "w", ["person-yr-arglwydd-rhys.html"])
+
 # Who each battle was against, for the filter on battles.html. A battle can be against more than one.
 AGAINST = {
     "rome": ("Rome", "Rhufain"), "saxons": ("Saxons and Angles", "Saeson ac Eingl"), "vikings": ("Vikings", "Llychlynwyr"),
