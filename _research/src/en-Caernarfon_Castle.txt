@@ -1,0 +1,639 @@
+=== SOURCE: https://coflein.gov.uk/en/site/95318
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/95318)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Castell Caernarfon
+Details
+Images
+Related Sites
+Related Archives
+Title Castell Caernarfon
+NPRN 95318
+Map Reference SH46SE
+Grid Reference SH4779862668
+Unitary (Local) Authority Gwynedd
+Old County Caernarfonshire
+Type Of Site CASTLE
+Period Medieval
+Loading Map
+Description Caernarfon castle is an imperious and grand fortress built following the English conquest of Gwynedd in the late thirteenth century. Its banded stone towers famously reference the great walls of Constantinople. This is a play on the visionary 'Dream of Mascen Wledig', a poem celebrating Wales' legendary imperial past. The castle was in decay by the sixteenth century and was abandoned following the Civil War. It was restored and refurbished from the mid nineteenth century.
+The castle, together with the walled borough (NPRN 93527), was begun in 1283 and was still incomplete by about 1330 when major work ended. It consists of seven great polygonal towers, two turrets and two great twin towered gates, all joined by massive curtain walls tracing a rough figure of eight. Galleries thread their way through the walls and across the towers. The higher upper ward and Queen's Gate are thought to occupy the earthworks of an earlier castle. At the other end of the castle is the mighty Eagle Tower, crowned by three tall turrets topped by sculptured figures. The grand apartments planned for the castle interior, including a great hall, may never have been built.
+Although the castle presents a great display of military might from outside the medieval borough the approach to the great King's Gate (NPRN 302417) follows an indirect line along narrows streets. From this direction the castle appears only in fragments.
+From the nineteenth century the castle was extensively restored and the walls and towers renewed. In this way the medieval fortress has become an archetypal castle, a setting for investitures and other grand occasions.
+Sources: RCAHMW Caernarvonshire Inventory II (1960), 124-56
+Taylor CADW Guide to Caernarfon Castle and Town Wall, fifth edition (2001)
+RCAHMW, 6 November 2007.
+_____
+The Roman fort of Segontium was established on the outskirts of modern day Caernarfon as part of the campaign to subdue the Ordovices in AD77. This camp is mentioned in the story of `The Dream of Macsen Wledig? found in the Mabinogion, a medieval collection of Welsh stories. Following the Norman Conquest, Hugh d?Avranches, Earl of Chester, built three castles across the north Wales, including one at Caernarfon, but by 1115 the Welsh had captured Caernarfon Castle alongside the kingdom of Gwynedd.
+In 1283, after the conquest of Gwynedd, King Edward I began rebuilding Caernarfon Castle, reshaping it into a visible token of his rule over the newly acquired province. Modelled after the impressive walls of Constantinople, the towers were given a polygonal shape and coloured stones were set into horizontal stripes. To complete Edward's display of power, stone eagles adorned the parapets of the highest tower in a play on the imperial past of Wales. Edward II was born at Caernarfon Castle in 1284, and Edward I transferred the title `Prince of Wales? to his infant son to establish his dynastic control over Wales.
+With the outbreak of the Glynd'r Rising, the castle and town were repeatedly under siege by Welsh and allied French forces. With the accession of Henry Tudor to the English throne, Caernarfon Castle lost its significance and fell into decay. However, its defences remained in good enough condition to have been of use for the Royalists garrisoned here during the English Civil War. After this brief period of struggle, the castle was abandoned.
+During the Romantic period, tourists started arriving in rising numbers as they took particular interest in the ruined, ivy-covered ruins of Wales. As a result, Caernarfon Castle underwent extensive restoration and conservation work in the late nineteenth century. In 1986, Caernarfon was recognised as part of the UNESCO's Castles and Town Walls of Edward I World Heritage Site together with Conwy, Beaumaris and Harlech. Today, Caernarfon Castle is maintained by Cadw.
+Record updated as part of the AHRC-funded project 'Journey to the Past: Wales in historic travel writing from France and Germany'.
+R. Singer (Bangor University) and S. Fielding (RCAHMW), 2017.
+Resources Download Type Source Description pdf RCAHMW Exhibitions Exhibition panel entitled Y Diwydiant Llechi, produced by RCAHMW for the National Eisteddfod 2005. pdf RCAHMW Exhibitions Bilingual exhibition panel showing Caernarfon Castle, produced by RCAHMW for the Royal Welsh Show, 2011. pdf RCAHMW Exhibitions Bilingual exhibition panel entitled Gweld o Dan y Tonnau; Seeing Beneath the Waves, produced by RCAHMW 2013. pdf ETW - European Travellers to Wales Project Description of a visit to Caernarfon Castle by Alfred Erny from 'Voyage dans le pays de Galles' (1862). Text available in Welsh, English, French and German. Produced through the European Travellers to Wales project.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3814
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+3814
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+31/03/1983
+Date of Amendment
+Name of Property
+Caernarfon Castle
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Caernarfon
+Town
+Caernarfon
+Locality
+Walled town
+Easting
+247796
+Northing
+362683
+Street Side
+Location
+At the S end of the town and on the N bank of the Afon Seiont.
+Description
+Broad Class
+Defence
+Period
+History
+Begun in 1283 and still incomplete when building work ceased c1330. Built for Edward I of England, it combined the roles of fortification, palace and administrative centre. A motte and bailey castle had been built here in the late C11 by Earl Hugh of Chester, although it became a residence of Welsh princes, including Llewelyn ap Gruffudd, after the Welsh regained control of Gwynedd by 1115. The English conquest of N Wales followed quickly after the death of Llewelyn ap Gruffudd in 1282 and Caernarfon was built to consolidate the English gains. Edward I employed James of St George as his architect, who had previously been employed by Philip of Savoy and had designed for him the fortress-palace of St Georges d'Esperanche. James also directed the building other castles for Edward I, including Harlech, Conwy and Beaumaris, using English craftsmen and labourers. The design of Caernarfon Castle echoed the walls of Emperor Constantine's Roman city of Constantinople, which also has polygonal towers and banded stonework, and was thus intended by Edward to be an expression of imperial power. Edward I and Queen Eleanor visited Caernarfon in 1284 and it was said that their son, Edward, the first English prince of Wales, was born at the castle in 1284.
+Construction of the castle was integrated with the construction of town walls protecting the newly established borough, the town being situated on the N side of the castle. By 1292 the southern external façade of the castle was probably complete, while on the N side the castle was protected by a ditch and the walled town. The castle was damaged during an uprising in 1294 led by Madog ap Llewelyn, but Edward I swiftly regained control of Caernarfon and the castle, where restoration work began in 1295. The uprising had demonstrated the need to complete the castle's defences on the town side, which were largely built in the period 1295-1301. Work subsequently continued at a slower pace in the period 1304-30 and included the completion of the towers, including the Eagle Tower which was completed 1316-17 and in 1316 the timber-framed 'Hall of Llewelyn', the Welsh prince's residence at Conwy, was dismantled and shipped to Caernarfon. The upper portion of the King's Gate was constructed in 1321 and included a statue of Edward of Caernarfon, who had been crowned Edward II in 1307.
+The castle was garrisoned for nearly 2 centuries but was increasingly neglected as hostilities softened from the C16 onwards. The castle was garrisoned for Charles I during the Civil War but was surrendered to the Parliamentarians in 1646. In the C18 the castle became one of the most celebrated of ruins in Wales, which began its present phase as tourist attraction and ancient monument. Restoration was undertaken in the final quarter of the C19 under the direction of Sir Llewelyn Turner, Deputy Constable. In 1908 ownership passed from the Crown to the Office of Works and restoration work continued. This included the reinstatement of floors in most of the towers and reinstatement of the embattled wall walks by 1911. The castle was the venue for the investiture of both C20 Princes of Wales, in 1911 and 1969.
+Exterior
+Constructed of coursed limestone with darker stone banding to the S and E external façades between the Eagle Tower and NE Tower. The plan is polygonal, resembling a figure of 8, and constructed around an upper and a lower ward in the form of curtain walls and mainly 3-stage polygonal towers with basements (in contrast to the round towers of the town walls). The structure is in 2 main phases. The earlier is the S side, from and including the Eagle Tower to the NE Tower, was constructed mainly in the period 1283-1292, while the N side facing the walled town was built after the uprising of 1294. The curtain walls are embattled with loops to the merlons and a wall walk. Openings are characterised by the frequent use of shouldered lintels, giving rise to the alternative term 'Caernarfon lintel', and 2-centred arches. The towers have reinstated floors of c1911 on original corbels. The outer walls have arrow loops. Windows are mainly narrow single-light, but some of the mullioned windows incorporate transoms.
+The principal entrance is the 3-storey King's Gate on the N side. It is reached across the ditch by a modern segmental-arched stone bridge with stone steps to the outer side, replacing the medieval drawbridge. The King's Gate has polygonal towers with 2-light windows to the outer facets in the middle stage and 2-light windows in the upper stage. The entrance is recessed behind a segmental moulded arch. It has a 2-centred arch beneath string courses and 2-light transomed window. Above the main arch is a statue of Edward II in a canopied niche with flanking attached pinnacles.
+To the R is the outer wall of the kitchens and then the Well Tower, of 3 stages with basement. The Well Tower has a higher polygonal turret reinstated in the late C19 and full-height square projection on the W side housing the well shaft. The tower has 2-light windows in the middle and upper stages.
+The Eagle Tower at the W end is the largest of the towers, having been designed to accommodate the king's lieutenant. It has 3 stages with basement and 3 higher polygonal turrets. The battlements are enriched by carved heads and eagles, although much weathered. On the N side are 2-light windows and an attached stub wall with drawbridge slot. This is the planned water gate through which water-borne supplies were intended to be conveyed to the basement of the Well Tower at high tide, but it was not completed. It has polygonal responds to the gate, a portcullis slot and 2 superimposed windows between the basement and ground-floor levels. On the N side is a flight of stone steps to an arched doorway at basement level. This postern was the main entrance for those approaching by sea. On the S side the curtain wall is built on exposed bedrock and the Queen's Tower, Chamberlain Tower and the Black Tower each have a single higher polygonal turret. The outer faces have only narrow loops. On the W side of the Chamberlain Tower are stone steps to a doorway under a shouldered lintel that led into the great hall. On the E side of the Black Tower is the shorter polygonal Cistern Tower, with the unfinished Queen's Gate at the SE end. Between the Chamberlain Tower and Black Tower the curtain wall is stepped in, from which point there is a substantial raked stone plinth continuing around to the NE Tower. The Queen's Gate has double polygonal towers linked by a straight wall above the gateway, while the openings are all narrow loops. The gateway is raised above a high basement storey (and would have been reached by the building of a massive stone ramp) and is recessed beneath a segmental arch with murder holes. The Watch Tower to the N is narrower and higher than the remaining towers, beyond which is the 2-stage NE Tower, which has a 2-light window. Returning along the N side, which was built after 1295, the curtain wall and the 4-stage Granary Tower incorporate 2-light windows.
+The King's Gate has murder holes to the vault and porters' rooms to the L and R, leading to the interior. Internally the castle is planned around an upper ward on the E side and a lower ward on the W side. Through the entrance passage is a 2-storey projection on the R (now housing a shop), the S side of which retains 2 portcullis slots and a vault springer, indicating that a second entrance was built here, although it no longer survives above the foundations. Above the main gate is a former chapel, which retains its original piscina. The upper storey hall has window seats. On the W side of the King's Gate are the foundations of the kitchens in the lower ward, in which are 2 round foundations for copper cauldrons and springer of a former vault. The Well Tower does not have reinstated floors, but in each sto
+
+=== SOURCE: https://cadw.gov.wales/visit/places-to-visit/castell-caernarfon?lang=en
+TITLE: Castell Caernarfon | Cadw
+Visitor notice
+The upper levels of the King’s Gate are accessible via lift or steep stairs, providing access to areas of the castle not seen close up for centuries.
+In the event of an emergency, such as a fire, please be aware that the King’s Gate can accommodate only a limited number of individuals needing assistance to evacuate. The evacuation route involves descending a narrow, uneven spiral staircase. To ensure you receive the necessary support, we advise visitors who may require evacuation assistance to contact the castle in advance and secure a reserved timeslot for your visit.
+Contact – 01286 677 617 / castellcaernarfon@llyw.cymru
+Refreshments at Castell Caernarfon
+The Castell Caernarfon pop up is open daily serving light refreshments.
+From 1 September opening hours will change to Friday, Saturday and Sunday.
+The King’s Gate café is currently closed – we apologise for any inconvenience
+Royal fortress-palace built on legends and bitter medieval conflict
+Castell Caernarfon is recognised around the world as one of the greatest buildings of the Middle Ages.
+This fortress-palace on the banks of the River Seiont is grouped with Edward I’s other castles at Conwy, Beaumaris and Harlech as a World Heritage Site. But for sheer scale and architectural drama Caernarfon stands alone.
+Here Edward and his military architect Master James of St George erected a castle, town walls and a quay all at the same time. This gigantic building project eventually took 47 years and cost a staggering £25,000.
+The castle was born out of bitter war with Welsh princes. So of course its immense curtain walls and daunting King’s Gate were designed to withstand assault. But the polygonal towers, eagle statues and multi-coloured masonry sent a more subtle message.
+These echoed imperial Roman architecture, especially the walls of Constantinople. They also recalled the Welsh myth of Macsen Wledig, who dreamed of a great fort at the mouth of a river – ‘the fairest that man ever saw’.
+So Caernarfon is a castle of dreams. A legend brought to life. Even after 700 years it still stirs the imagination like no other Welsh castle.
+How to visit
+purchase your admission tickets on arrival or book online to save 5%*
+view our opening times and prices below
+check Welsh Government health & safety advice before visiting.
+*Booking online guarantees the best price for your visit. Online ticket prices include a 5% discount and are non-refundable.
+Read more about Castell Caernarfon
+Gallery
+Expand image
+Expand image
+Expand image
+Expand image
+Porth y Brenin / King’s Gate
+Y Ward Isaf / Lower Ward
+Porth y Brenin / King’s Gate
+Castell Caernarfon
+Dehongliad/Interpretation
+Y Lifft Porth y Brenin / The King's Gate Lift
+Dehongliad/Interpretation
+Dehongliad / Interpretation
+Digwyddiad / Event
+Dehongliad / Interpretation
+Dehongliad / Interpretation
+Previous image
+Next image
+Close image gallery
+Opening times & prices
+Opening times
+1st March
+- 30th June
+9.30am–5pm
+1st July
+- 31st August
+9.30am–6pm
+1st September
+- 31st October
+9.30am–5pm
+1st November
+- 28th February
+10am–4pm
+Closed 24, 25, 26 December and 1 January
+Last admission 30 minutes before closing
+Please note: during extreme weather conditions we may need to close monuments at short notice, please check our social media channels before visiting to ensure the site is open and safe to visit.
+Facebook @Cadw | X @cadwwales
+Prices
+1st September 2026
+- 31st March 2027
+Category
+Price
+Members
+- Join now
+Free
+Adult
+£14.90
+Family (2 adults & up to 3 children)
+£47.70
+Family (1 adult & up to 3 children)
+£32.80
+Disabled person and companion
+Free
+Juniors (Aged 5-17) / Students*
+£10.40
+Seniors (Aged 65+)
+£13.40
+Cadw £1 ticket – for those on Universal Credit and other named benefits
+All children under 5 receive free entry
+*Student photo ID card is required to be shown on entry
+Blue Light Card holders and HM Armed Forces & Veterans receive 10% off individual admission (not available online).
+Visitor information
+Facilities
+Access guide
+Please read our accessibility guidance for information on how to plan your visit.
+Castell Caernarfon — Access Guide
+(assistance dogs only at Castell Caernarfon)
+Pay and Display car park
+There are many car parks in and around Caernarfon town, including a long stay public car park at the waterfront, adjacent to the castle.
+Portable hearing
+A portable induction loop is available.
+Toilets
+Visitor toilets are available at this site.
+Baby changing
+Toilets available with baby changing facilities.
+Walking difficulty
+Terrain: Level 4 – Strenuous
+Assistance dogs only
+Assistance dogs only at this site - April to October
+Dogs on short leads welcome to access ground floor levels of the site - 1 November to 28 February only
+Features
+Audio tour
+Audio guide available to purchase on arrival in the visitor centre. Free for Cadw members.
+Exhibition
+On-site exhibition within monument.
+Gift shop
+Gift shop at this site offering a range of products and guidebooks.
+Museum
+The Royal Welch Fusiliers Museum is located within 
+
+=== SOURCE: https://www.oxforddnb.com/view/article/16875 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/CaernarvonCastleGuideHMSOImages
+TITLE: Caernarvon Castle Official Guidebook : Alan Phillips : Free Download, Borrow, and Streaming : Internet Archive
+Caernarvon Castle Official Guidebook
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Caernarvon Castle Official Guidebook
+by
+Alan Phillips
+Publication date
+1961
+Usage
+Public Domain Mark 1.0
+Topics
+Caernarvon Castle , Castell Caernarfon , North Wales , King Edward I
+Publisher
+Her Majesty's Stationery Office (HMSO)
+Collection
+opensource
+Language
+English
+Item Size
+238.1M
+Illustrated guide to Caernarvon Castle with map and plan
+Addeddate
+2018-08-27 12:57:14
+Identifier
+CaernarvonCastleGuideHMSOImages
+Identifier-ark
+ark:/13960/t4bp77q77
+Ocr
+ABBYY FineReader 11.0 (Extended OCR)
+Scanner
+Internet Archive HTML5 Uploader 1.6.3
+plus-circle Add Review
+comment
+Reviews
+506
+Views
+5
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+GENERIC RAW BOOK ZIP download
+download 1 file
+ITEM TILE download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 12 Files
+download 6 Original
+SHOW ALL
+IN COLLECTIONS
+Community Texts
+Uploaded by
+Bradnik
+on August 27, 2018
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://www.gov.wales/atisn24872
+TITLE: FOI release 24872: Visitor numbers | GOV.WALES
+Annual visitor numbers for Caernarfon, Conwy, Harlech, and Beaumaris Castles.
+First published:
+17 July 2025
+Last updated:
+17 July 2025
+Documents
+Visitor numbers
+,
+file type: PDF, file size: 95 KB
+PDF
+95 KB
+If you need a more accessible version of this document please email digital@gov.wales . Please tell us the format you need. If you use assistive technology please tell us what this is.
+Doc 1
+,
+file type: PDF, file size: 33 KB
+PDF
+33 KB
+If you need a more accessible version of this document please email digital@gov.wales . Please tell us the format you need. If you use assistive technology please tell us what this is.
+Doc 2
+,
+file type: PDF, file size: 807 KB
+PDF
+807 KB
+If you need a more accessible version of this document please email digital@gov.wales . Please tell us the format you need. If you use assistive technology please tell us what this is.
+Doc 3
+,
+file type: PDF, file size: 85 MB
+PDF
+85 MB
+If you need a more accessible version of this document please email digital@gov.wales . Please tell us the format you need. If you use assistive technology please tell us what this is.
+Doc 4
+,
+file type: PDF, file size: 4 MB
+PDF
+4 MB
+If you need a more accessible version of this document please email digital@gov.wales . Please tell us the format you need. If you use assistive technology please tell us what this is.
+First published
+17 July 2025
+Last updated
+17 July 2025
+
+=== SOURCE: https://www.gov.wales/cadw-monument-names-html
+TITLE: Cadw monument names | GOV.WALES
+This is the latest version of the list, published on 13/10/2024
+Enw a ddefnyddir yn Gymraeg
+Name used in Welsh
+Enw a ddefnyddir yn Saesneg
+Name used in English
+Beddrod Siambr Barclodiad y Gawres
+Barclodiad y Gawres Chambered Tomb
+Abaty Dinas Basing
+Basingwerk Abbey
+Castell Biwmares
+Beaumaris Castle
+Gwaith Haearn Blaenafon
+Blaenafon Ironworks
+Beddrod Siambr Bodowyr
+Bodowyr Chambered Tomb
+Caer Rufeinig y Gaer
+Y Gaer Roman Fort
+Castell Bronllys
+Castell Bronllys
+Beddrod Siambr Bryn Celli Ddu
+Bryn Celli Ddu Chambered Tomb
+Gwaith Plwm Bryn-tail
+Bryn-tail Leadworks
+Cae’r Gors
+Cae’r Gors
+Caer Rufeinig Caer Gybi
+Caer Gybi Roman Fort
+Fferm Frythonig-Rufeinig Caer Lêb
+Caer Lêb Romano-British Farm
+Tŵr Gwylio Rhufeinig Caer y Twr
+Caer y Twr Roman Watchtower
+Castell Caergwrle
+Castell Caergwrle
+Amffitheatr Rufeinig Caerllion
+Caerleon Roman Amphitheatre
+Baddondy Rhufeinig Caerllion
+Caerleon Roman Baths
+Barics Rhufeinig Caerllion
+Caerleon Roman Barracks
+Castell Caernarfon
+Castell Caernarfon
+Muriau Tref Caernarfon
+Caernarfon Town Walls
+Castell Caerffili
+Caerphilly Castle
+Tref Rufeinig Caer-went
+Caer-went Roman Town
+Beddrod Siambr Capel Garmon
+Capel Garmon Chambered Tomb
+Capel Llugwy
+Capel Llugwy
+Croes Caeriw
+Carew Cross
+Castell Carreg Cennen
+Castell Carreg Cennen
+Beddrod Siambr Carreg Coetan Arthur
+Carreg Coetan Arthur Chambered Tomb
+Tŷ Canoloesol Carswell
+Carswell Medieval House
+Clostir Cynhanesyddol Castell Bryngwyn
+Castell Bryngwyn Prehistoric Enclosure
+Castell Coch
+Castell Coch
+Castell y Bere
+Castell y Bere
+Clostir Cynhanesyddol Bwlwarcau
+Bulwarks Prehistoric Enclosure
+Castell Cas-gwent
+Chepstow Castle
+Mur Porthladd Cas-gwent
+Chepstow Port Wall
+Castell Cilgerran
+Castell Cilgerran
+Castell Coety
+Castell Coety
+Castell Conwy
+Castell Conwy
+Muriau Tref Conwy
+Conwy Town Walls
+Castell Cricieth
+Castell Cricieth
+Abaty Cymer
+Cymer Abbey
+Castell Dinbych
+Denbigh Castle
+Eglwys y Brodyr, Dinbych
+Denbigh Friary Church
+Muriau Tref Dinbych
+Denbigh Town Walls
+Eglwys Iarll Leicester
+Earl of Leicester's Church
+Capel Hilari
+St Hilary's Chapel
+Croes Derwen
+Derwen Cross
+Beddrod Siambr Din Dryfol
+Din Dryfol Chambered Tomb
+Pentref Brythonig-Rufeinig Din Llugwy
+Din Llugwy Romano-British Village
+Castell Dinefwr
+Castell Dinefwr
+Castell Dolbadarn
+Castell Dolbadarn
+Castell Dolforwyn
+Castell Dolforwyn
+Castell Dolwyddelan
+Castell Dolwyddelan
+Castell Dryslwyn
+Castell Dryslwyn
+Beddrod Siambr Dyffryn Ardudwy
+Dyffryn Ardudwy Chambered Tomb
+Ffwrnais Dyfi
+Dyfi Furnace
+Piler Eliseg
+Eliseg's Pillar
+Priordy Ewenni
+Ewenni Priory
+Castell Ewloe
+Castell Ewloe
+Castell y Fflint
+Castell y Fflint
+Castell y Grysmwnt
+Grosmont Castle
+Capel Gwydir Uchaf
+Capel Gwydir Uchaf
+Tŷ Canoloesol Hafoty
+Hafoty Medieval House
+Castell Harlech
+Castell Harlech
+Priordy Hwlffordd
+Haverfordwest Priory
+Safle Ffosedig Ganoloesol Hen Gwrt
+Hen Gwrt Medieval Moated Site
+Pentref Cynhanesyddol Mynydd Twr
+Holyhead Mountain Prehistoric Village
+Castell Cydweli
+Kidwelly Castle
+Llys yr Esgob, Llandyfái
+Bishop's Palace, Lamphey
+Castell Talacharn
+Laugharne Castle
+Hen Eglwys Llangar
+Llangar Old Church
+Castell Llansteffan
+Castell Llansteffan
+Bryngaer Coed Llanmelin
+Llanmelin Wood Hillfort
+Priordy Llanddewi Nant Hodni
+Llanthony Priory
+Castell Llanhuadain
+Llawhaden Castle
+Beddrod Siambr Llugwy
+Llugwy Chambered Tomb
+Castell Casllwchwr
+Loughor Castle
+Croes Maen Achwyfan
+Maen Achwyfan Cross
+Amgueddfa Cerrig Margam
+Margam Stones Museum
+Castell Trefynwy
+Monmouth Castle
+Castell Trefaldwyn
+Montgomery Castle
+Abaty Nedd
+Neath Abbey
+Y Castell Newydd
+Newcastle Castle
+Castell Casnewydd
+Newport Castle
+Castell Ogwr
+Ogmore Castle
+Hen Gastell y Bewpyr
+Old Beaupre Castle
+Castell Oxwich
+Castell Oxwich
+Beddrod Siambr Parc le Breos
+Parc le Breos Chambered Tomb
+Pennarth Fawr
+Pennarth Fawr
+Croes Penmon
+Penmon Cross
+Colomendy Penmon
+Penmon Dovecote
+Priordy Penmon
+Penmon Priory
+Ffynnon Seiriol
+St Seiriol's Well
+Meini Hirion Penrhosfeilw
+Penrhosfeilw Standing Stones
+Beddrod Siambr Pentre Ifan
+Pentre Ifan Chambered Tomb
+Plas Mawr
+Plas Mawr
+Pont Minllyn
+Pont Minllyn
+Beddrod Siambr Presaddfed
+Presaddfed Chambered Tomb
+Castell Rhaglan
+Castell Rhaglan
+Castell Rhuddlan
+Castell Rhuddlan
+Mwnt y Castell, Twtil
+Twtil, Castle Motte
+Capel y Rug
+Capel y Rug
+Eglwys Runston
+Runston Church
+Caer Rufeinig Segontium
+Segontium Roman Fort
+Castell Ynysgynwraidd
+Skenfrith Castle
+Ffynnon Gybi
+St Cybi's Well
+Llys yr Esgob, Tyddewi
+St Davids Bishop’s Palace
+Abaty Llandudoch
+St Dogmaels Abbey
+Beddrod Siambr Llwyneliddon
+St Lythans Chambered Tomb
+Capel Non
+St Non's Chapel
+Castell Llanfleiddan
+Llanblethian Castle
+Capel a Ffynnon Gwenffrewi
+St Winefride's Chapel and Well
+Abaty Ystrad Fflur
+Strata Florida Abbey
+Castell Abertawe
+Swansea Castle
+Abaty Talyllychau
+Talley Abbey
+Beddrod Siambr Tinkinswood
+Tinkinswood Chambered Tomb
+Abaty Tyndyrn
+Tintern Abbey
+Beddrod Siambr Trefignath
+Trefignath Chambered Tomb
+Maen Hir Tregwehelydd
+Tregwehelydd Standing Stone
+Castell a Llys Tretŵr
+Tretower Castle and Court
+Maen Hir Tŷ Mawr
+Tŷ Mawr Standing Stone
+Beddrod Siambr Tŷ Newydd
+
+=== SOURCE: https://www.cyngortrefcaernarfon.llyw.cymru/english/mayors.html
+TITLE: Home | Caernarfon Town Council
+(opened as https://www.cyngortrefcaernarfon.llyw.cymru/en)
+Homepage Slideshow
+Homepage Slideshow
+tets
+test
+Welcome to Caernarfon Town Council
+The Council
+About
+Information about the council, our aims and the work we do.
+Latest News
+Vacancy - Communication and Events Officer
+Notice of appointment of the date for excersise of electors rights.
+REGISTER YOUR GARDEN TO WIN UP TO £300
+Council Staff
+How to contact the team, including the Clerk.
+Councillors
+Caernarfon Town Council Councillors, including which ward they represent.
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://ads.ahds.ac.uk/catalogue/adsdata/arch-769-1/ahds/dissemination/pdf/vol14/14_155_208_med_britain.pdf
+https://www.museumwales.ac.uk/en/1365/#1373
+https://web.archive.org/web/20100521012500/http://www.museumwales.ac.uk/en/1365/#1373
+https://web.archive.org/web/20101217220357/http://ads.ahds.ac.uk/catalogue/adsdata/arch-769-1/ahds/dissemination/pdf/vol14/14_155_208_med_britain.pdf
+https://doi.org/10.1093%2Fref:odnb%2F16875
+https://doi.org/10.1080%2F00766097.1970.11735332
+https://doi.org/10.2307%2F1568798
+https://www.theguardian.com/uk-news/2023/apr/27/caernarfon-castles-5m-revamp-takes-its-story-beyond-english-imperialism
+https://www.dailypost.co.uk/news/north-wales-news/who-queen-appointed-constable-caernarfon-15208305
+https://portal.unesco.org/en/ev.php-URL_ID=15244&URL_DO=DO_TOPIC&URL_SECTION=201.html
+https://www.cadw.wales.gov.uk/default.asp?id=3&lang=en
+https://churches-of-christ.ws/Criccieth.htm
+https://web.archive.org/web/20110629171439/http://www.cadw.wales.gov.uk/default.asp?id=3&lang=en
+https://www.donaldinsallassociates.co.uk/news/article/new-entrance-and-ticketing-facility-completed-at-caernarfon-castle
+https://web.archive.org/web/20190329170647/http://portal.unesco.org/en/ev.php-URL_ID=15244&URL_DO=DO_TOPIC&URL_SECTION=201.html
+https://web.archive.org/web/20151009031749/http://www.donaldinsallassociates.co.uk/news/article/new-entrance-and-ticketing-facility-completed-at-caernarfon-castle
+https://whc.unesco.org/en/list/374
+https://www.worldhistory.org/Caernarfon_Castle/
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=3814
+https://www.countrylife.co.uk/out-and-about/caernarfon-castle-gwynedd-one-of-the-greatest-buildings-of-the-middle-ages-252109
+https://structurae.net/structures/20015390
+https://kulturenvanteri.com/yer/?p=368419
+https://wikipedialibrary.wmflabs.org/partners/88/
+https://web.archive.org/web/20160304023202/http://churches-of-christ.ws/Criccieth.htm

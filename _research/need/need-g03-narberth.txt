@@ -1,0 +1,70 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6473
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+6473
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+25/09/1951
+Date of Amendment
+Name of Property
+Narbeth Castle
+Address
+Location
+Unitary Authority
+Pembrokeshire
+Community
+Narberth
+Town
+Locality
+Easting
+210978
+Northing
+214392
+Street Side
+Location
+Situated on a scraped eminence overlooking the valley and river crossing on the southern approaches to the town.
+Description
+Broad Class
+Defence
+Period
+History
+Single-ward stone castle built soon after 1257 following destruction of Sentence Castle by Llywelyn ap Gruffydd. Burnt in 1299, but rebuilt. Granted to Sir Rhys ap Thomas in 1516. Reverted to the crown in 1531 following act of attainder on Sir Rhys ap Gruffydd, when said to be in state of decay. It was, however, inhabited as late as 1657.
+Exterior
+Rectangular site. Half moon outwork covers S front. Ruins of 2 quarter-engaged drum towers with battered bases. SE tower (bakehouse and chapel tower), has aumbry to 1st storey former reveal; window opening to 2nd storey. SW tower survives to 3 storeys. (Larder with 2 chambers over) pointed arches to 2nd floor openings, broad internal splays to ground floor openings. At right angles to N, fragment of walling rises to 1st storey height (former kitchens with hall over). Cambered openings to ground floor - modern blocking. Traces of arched openings to 1st floor level. Corbels.
+On W of enclosure tracers of curtain with 2 semicircular bastions, one with drain.
+On E vaulted cellar with 3 openings, centre enlarged to form doorway. Original door to S end but with modern work. Section of wall over bear evidence of window to former great chamber.
+Also on E remains of tower with battered base below stringcourse. Evidence of 2 garderobes with chutes to angle with curtain. Flues to 1st and 2nd floors.
+(Buttery with 2 chambers over).
+The site of the Great Tower with its forebuilding and adjoining gatehouse lie obscured at N end of site.
+Scheduled Ancient Monument.(PE040)
+Interior
+Reason for designation
+Sources
+Public Record Office. Treasury of Receipt, Misc Books,
+Vol 151, m 12 (Survey of 1531),
+D J Cathcart King, Castellorium Anglicanum Vol II, Pg 395,
+S Lewis, Topographical Dictionary of Wales.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://mortimerhistorysociety.org.uk/the-mortimers/mortimer-castles/narberth-castle/
+TITLE: Narberth Castle - Mortimer History Society
+Narberth Castle Hugh Wood 2022-12-05T11:38:31+00:00
+Narberth Castle
+Narberth is a small town in Pembrokeshire, just off the A40 road from Carmarthen, about 10 miles before Haverfordwest. It lies on the Landsker line which marks a significant language boundary. For centuries the area to the north of it was largely Welsh-speaking while the land to the south was “Little England beyond Wales” where English predominated. There remain significantly fewer Welsh speakers to the south of the line.
+There has been a fortification in Narberth since early times. Over the centuries since the Norman Conquest, the castle seems to have suffered more than most. There were fires in 1116 and 1215 and, though the Flemings rebuilt the castle, Llewelyn ab Iorwerth destroyed it again in 1220. There was further destruction in both 1257 and 1299. Nevertheless the castle was lived in in the 16th century, but was destroyed, once and for all by Cromwell’s men. It was a rectangular structure with towers at each corner. Nothing remains of the northern end, but there are remnants of two towers at the south and a pantry and vaulted cellar.
+The castle looking southwards
+The castle came into the ownership of the Mortimers when it was inherited by Maud de Braose (d1301) wife of Roger Mortimer (d1282). Maud’s mother was Eva Marshal who shared the great Marshal inheritance with her sisters. It was forfeited in 1322 and 1330 with all the other Mortimer possessions, but it was taken out of Mortimer hands again in 1402, when Edmund Mortimer (d1408), the younger brother of the 4th earl of March, allied himself with the rebellious Owain Glyn Dwr. It was eventually returned to the 5th and last earl.
+
+=== SOURCE: https://www.narberthfoodfestival.com/
+TITLE: One moment, please...
+One moment, please...
+Please wait while your request is being verified...

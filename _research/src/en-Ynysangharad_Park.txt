@@ -1,0 +1,20 @@
+=== SOURCE: https://www.cricinfo.com/england/content/ground/57254.html FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cricketarchive.com/Archive/Grounds/90/696_f.html FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cricketarchive.com/Archive/Grounds/90/696_a.html FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cricketarchive.com/Archive/Grounds/90/696_minc.html FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cricketarchive.com/Archive/Grounds/11/638.html FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cricketarchive.com/Archive/Grounds/90/696.html FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.rctcbc.gov.uk/EN/Tourism/Thingstodo/Parks/YnysangharadWarMemorialPark/SportsatthePark/Cricket.aspx FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20110715092715/http://pontypridd.play-cricket.com/home/home.asp FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20210914181549/https://www.rctcbc.gov.uk/EN/Tourism/Thingstodo/Parks/YnysangharadWarMemorialPark/SportsatthePark/Cricket.aspx FAILED skipped: web.archive.org keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://pontypridd.play-cricket.com/home/home.asp

@@ -1,0 +1,252 @@
+=== SOURCE: https://welsh-dictionary.ac.uk/gpc/gpc.html?blodeuwedd
+TITLE: Geiriadur Prifysgol Cymru
+(opened as https://welsh-dictionary.ac.uk/gpc2/gpc.html?blodeuwedd)
+Geiriadur Prifysgol Cymru
+INSTALL
+Search box
+You can use the search symbols *, +, and ?
+* corresponds to 0, 1 or more letters
++ corresponds to 1 or more letters
+? corresponds to 1 letter
+Accents and letter case is ignored in search" w=" Blwch chwilio
+Gellir defnyddio’r nodau chwilio *, +, a ?
+* yn cyfateb i 0, 1 neu ragor o lythrennau
++ yn cyfateb i 1 neu ragor o lythrennau
+? yn cyfateb i 1 llythyren
+Anwybyddir acenion a maint llythrennau wrth chwilio">
+Search box
+You can use the search symbols *, +, and ?
+* corresponds to 0, 1 or more letters
++ corresponds to 1 or more letters
+? corresponds to 1 letter
+Accents and letter case is ignored in search" w=" Blwch chwilio
+Gellir defnyddio’r nodau chwilio *, +, a ?
+* yn cyfateb i 0, 1 neu ragor o lythrennau
++ yn cyfateb i 1 neu ragor o lythrennau
+? yn cyfateb i 1 llythyren
+Anwybyddir acenion a maint llythrennau wrth chwilio">
+Search box
+You can use the search symbols *, +, and ?
+* corresponds to 0, 1 or more letters
++ corresponds to 1 or more letters
+? corresponds to 1 letter
+Accents and letter case is ignored in search" w=" Blwch chwilio
+Gellir defnyddio’r nodau chwilio *, +, a ?
+* yn cyfateb i 0, 1 neu ragor o lythrennau
++ yn cyfateb i 1 neu ragor o lythrennau
+? yn cyfateb i 1 llythyren
+Anwybyddir acenion a maint llythrennau wrth chwilio">
+×
+Search box
+You can use the search symbols *, +, and ?
+* corresponds to 0, 1 or more letters
++ corresponds to 1 or more letters
+? corresponds to 1 letter
+Accents and letter case is ignored in search" w=" Blwch chwilio
+Gellir defnyddio’r nodau chwilio *, +, a ?
+* yn cyfateb i 0, 1 neu ragor o lythrennau
++ yn cyfateb i 1 neu ragor o lythrennau
+? yn cyfateb i 1 llythyren
+Anwybyddir acenion a maint llythrennau wrth chwilio">
+Harvard (UK)
+APA 7th
+MLA 9th
+Chicago
+Chicago
+MHRA
+.ris (Papers, Zotero)
+.enw (EndNote)
+.txt (RefWorks)
+✓︎
+Facebook
+X/Twitter
+Bluesky
+LinkedIn
+Reddit
+Mastodon
+Email
+SMS
+
+=== SOURCE: https://www.isfdb.org/cgi-bin/title.cgi?2609202
+TITLE: Title: Florilegia; or, Some Lies About Flowers
+Title: Florilegia; or, Some Lies About Flowers
+Title: Florilegia; or, Some Lies About Flowers
+You are not logged in. If you
+create a free account
+and sign in, you will be able to customize what is displayed.
+Advanced Search
+Search Help
+Not Logged In
+Log In
+Help Navigating
+Other Pages:
+Home Page
+ISFDB Wiki
+ISFDB FAQ
+SF Calendar
+Author Directory
+Award Directory
+Publisher Directory
+Magazine Directory
+Statistics/Top Lists
+Recent Activity
+Cleanup Reports
+Editing Tools:
+Edit Title Data
+Compare Publications
+Delete This Title
+Make This Title a Variant
+Add a Variant to This Title
+Add an Award to This Title
+Unmerge Titles
+Check for Duplicate Titles
+Add New Data:
+Add New Anthology
+Add New Chapbook
+Add New Collection
+Add New Fanzine
+Add New Magazine
+Add New Nonfiction
+Add New Novel
+Add New Omnibus
+Add Untitled Award
+Policies:
+Disclaimer
+Privacy Policy
+Banner Art Credits
+License:
+This work is licensed under a Creative Commons Attribution 4.0 International License .
+Title: Florilegia; or, Some Lies About Flowers
+Title Record # 2609202
+Author:
+Amal El-Mohtar
+Date: 2019-09-03
+Type: SHORTFICTION
+Language: English
+User Rating:
+This title has no votes.
+VOTE
+Current Tags:
+None
+Add Tags
+Awards
+Place
+Year and Award
+Category
+Nomination
+2020 Sunburst
+Short Story
+Publications
+Title
+Date
+Author/Editor
+Publisher/Pub. Series
+ISBN/Catalog ID
+Price
+Pages
+Format
+Type
+Cover Artist
+Verif
+The Mythic Dream
+2019-09-03
+ed.
+Dominik Parisien , Navah Wolfe
+Saga Press
+978-1-4814-6238-9
+$16.99 ? $: US dollar. ISO code: USD
+368
+tp ? Trade paperback. Any softcover book which is at least 7.25" (or 19 cm) tall, or at least 4.5" (11.5 cm) wide/deep.
+anth
+The Mythic Dream
+2019-09-03
+ed.
+Dominik Parisien , Navah Wolfe
+Saga Press
+978-1-4814-6239-6
+$24.99 ? $: US dollar. ISO code: USD
+368
+hc ? Hardcover. Used for all hardbacks of any size.
+anth
+The Mythic Dream
+2019-09-03
+ed.
+Dominik Parisien , Navah Wolfe
+Saga Press
+978-1-4814-6240-2
+$7.99 ? $: US dollar. ISO code: USD
+ebook ? Used for all electronic formats, including but not limited to EPUB, eReader, HTML, iBook, Mobipocket, and PDF.
+anth
+Seasons of Glass and Iron
+2026-03-24
+Amal El-Mohtar
+Tor.com
+978-1-250-34100-6
+$24.99 ? $: US dollar. ISO code: USD
+208
+hc ? Hardcover. Used for all hardbacks of any size.
+coll
+Seasons of Glass and Iron
+2026-03-24
+Amal El-Mohtar
+Arcadia Books
+978-1-5294-4339-4
+�16.99 ? �: UK pound. ISO code: GBP
+208
+hc ? Hardcover. Used for all hardbacks of any size.
+coll
+Seasons of Glass and Iron
+2026-03-24
+Amal El-Mohtar
+Tor.com
+978-1-250-34101-3
+$12.99 ? $: US dollar. ISO code: USD
+202
+ebook ? Used for all electronic formats, including but not limited to EPUB, eReader, HTML, iBook, Mobipocket, and PDF.
+coll
+Seasons of Glass and Iron
+2026-03-24
+Amal El-Mohtar
+Macmillan Audio
+978-1-250-43606-1
+$22.99 ? $: US dollar. ISO code: USD
+digital audio download ? Digital recording in any format that is downloaded directly from the Internet. This category includes podcasts.
+coll
+Seasons of Glass and Iron
+2026-03-24
+Amal El-Mohtar
+Arcadia Books
+978-1-5294-4340-0
+�9.99 ? �: UK pound. ISO code: GBP
+ebook ? Used for all electronic formats, including but not limited to EPUB, eReader, HTML, iBook, Mobipocket, and PDF.
+coll
+Seasons of Glass and Iron
+2026-03-24
+Amal El-Mohtar
+Arcadia Books
+978-1-5294-4341-7
+�24.99 ? �: UK pound. ISO code: GBP
+digital audio download ? Digital recording in any format that is downloaded directly from the Internet. This category includes podcasts.
+coll
+View all covers for Florilegia; or, Some Lies About Flowers
+(logged in users can change User Preferences to always display covers on this page)
+Copyright © 1995-2025 Al von Ruff and the ISFDB team
+.
+ISFDB Engine - Version 4.00 (2006-04-24)
+
+=== SOURCE: https://poems.poetrysociety.org.uk/poems/blodeuedd/
+TITLE: Blodeuedd – The Poetry Society: Poems
+Did she remember as she sat at her tapestry
+stitching her marginalia of flowers,
+or when she squeezed in between her sheets
+and a scent of meadowsweet
+haunted the darkness,
+or when she rode over her husband’s acres
+just after the oak-leaves had opened,
+bright with the greeny-yellow
+of hearts of lettuce,
+a time when she dangled in the wind,
+when her insides were offered
+to a nuzzling bee,
+when she was part of it all,
+when she was many?

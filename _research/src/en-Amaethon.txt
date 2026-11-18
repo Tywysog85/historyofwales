@@ -1,0 +1,52 @@
+=== SOURCE: https://www.wales.ac.uk/documents/external/cawcs/PCl-MoE.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.wales.ac.uk/documents/external/cawcs/MoE-PCl.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.wales.ac.uk/documents/external/cawcs/pcl-moe.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.indo-european.nl/cgi-bin/query.cgi?root=leiden&basename=%5Cdata%5Cie%5Cceltic FAILED HTTP Error 503: Service Unavailable
+
+=== SOURCE: https://www.maryjones.us/ctexts/cadgoddeu.html
+TITLE: The Battle of the Trees
+The Battle of the Trees
+Cad Goddau
+The Battle of the Trees
+T hese are the englyns that were sung at the Cad Goddeu (the Battle of the Trees), or, as others call it, the Battle of Achren which was on account of a white roebuck and a welp; and they came from Hell, and Amathaon ab Don brought them. And therefore Amathaon ab Don, and Arawn, King of Annwn (Hell), fought. And there was a man in that battle, unless his name were known he could not be overcome; and there was on the other side a woman called Achren, and unless her name were known her party could not be overcome. And Gwydion ab Don guessed the name of the man, and sang the two Englyns following:
+"Sure-hoofed is my steed impelled by the spur;
+The high sprigs of alder are on thy shield;
+Bran art thou called, of the glittering branches."
+And thus,
+"Sure-hoofed is my steed in the day of battle:
+The high sprigs of alder are on thy hand:
+Bran by the branch thou bearest
+Has Amathaon the good prevailed."
+From Pen 98b, 81-2.
+Translated from the Myvyrian Archaeology by Lady Charlotte Guest, in her notes on the
+Mabinogion .
+See also Taliesin's poem "Cad Goddeu"
+Back to Welsh Texts
+Back to CLC
+
+=== SOURCE: https://www.maryjones.us/ctexts/cadgoddeu-w.html
+TITLE: Englynion Cad Goddau
+Englynion Cad Goddau
+Englynion Cad Goddau
+Pen 98b, 81-2.
+Val dyma yr Englynion a ganwyd pan cad goddau, ereill a'i geilw cad Achren, ac o achos iwrch gwyn a cheneu y bu, ac o anwn yr hanoedd hwynt, ac Amathaon ap Don ai daliodd. Ac am hynny yr ymladdodd Amathaon ap Don ac Arawn vrenin anwn, a gwr oedd yn y gad oni wyped i henw ni orfyddit arno; a gwreic oedd yn y tu arall a elwid Achren, ac oni wypid y henw ni orfyddit arnunt. A Gwidion ap Don a ddychymygawdd henw y gwr ac a ganodd y ddau Englyn sy yn canly.
+Carngraf vy march rhagotoyw
+Benn Olgen gwera ar yasforyw
+Bran ith elwir briger loyw
+Ac fal hyn.
+Carngraff dy farch yn y dydd cad
+Bann blaen gwern ar dy angad
+Bran lorgric ai vrig arnad
+Y gorfu Amathaon mad
+Gwydion ap Don ai cant
+SOURCE
+Myvyrian Archaiology. p127. Translation here .
+
+=== SOURCE: https://web.archive.org/web/20060211181501/http://www.indo-european.nl/cgi-bin/query.cgi?root=leiden&basename=%5Cdata%5Cie%5Cceltic FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20110608213842/http://www.maryjones.us/ctexts/cadgoddeu.html FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20171229123609/http://www.maryjones.us/ctexts/cadgoddeu-w.html FAILED skipped: web.archive.org keeps failing

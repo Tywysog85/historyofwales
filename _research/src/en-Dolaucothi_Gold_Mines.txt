@@ -1,0 +1,3 @@
+=== SOURCE: https://coflein.gov.uk/en/site/95142 FAILED HTTP Error 403: Forbidden
+
+=== (could not list the links cited by https://en.wikipedia.org/wiki/Dolaucothi_Gold_Mines: HTTP Error 429: Too Many Requests)

@@ -1,0 +1,7 @@
+=== SOURCE: https://v3.espacenet.com/textdes?DB=EPODOC&IDX=GB189420431&F=0&QPN=GB189420431 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.spectator.co.uk/books/142296/welsh-wizard-prang FAILED HTTP Error 404: Not Found
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://snaccooperative.org/ark:/99166/w64s1d9c
+https://id.oclc.org/worldcat/entity/E39PBJdGH9fP8HVtmXygjwC4v3

@@ -1,0 +1,72 @@
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F66548 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://wikipedialibrary.wmflabs.org/partners/88/
+TITLE: The Wikipedia Library
+The Wikipedia Library
+Oxford Dictionary of National Biography
+Back to partners
+The Oxford Dictionary of National Biography is the national record of men and women who have shaped British history and culture, worldwide, from the Romans to the 21st century. ODNB offers concise, up-to-date biographies written by specialist authors. It is overseen by academic editors at Oxford University.
+History
+Language(s):
+English
+Location: United Kingdom
+Terms of use not available.
+Log in
+This resource is part of our Library Bundle , which you can access if you meet our minimum eligibility criteria. Log in to find out if you are eligible.
+
+=== SOURCE: https://db.edcs.eu/epigr/partner.php?s_language=en&param=R311;HD031305;1ae1903-57;1ae1904-07;bu_RIB%26bibl_volume=1%26bibl_subvolume=%26bibl_insc=311 FAILED <urlopen error timed out>
+
+=== SOURCE: https://edcs.hist.uzh.ch/de/search?citation=CIL+13,+03162
+TITLE: EDCS
+(opened as https://edcs.hist.uzh.ch/search?citation=CIL+13,+03162)
+Welcome to the Epigraphic Database Clauss-Slaby (EDCS)
+Suche
+EDCS ID
+Suche
+Standard
+ohne Auflösung
+in Originaltexten
+all text
+original text
+without resolution
+Suchtexte (UND)
+Material (ODER)
+alle Materialien
+Gattung (UND)
+alle Gattungen
+Sprache (UND)
+alle Sprachen
+Provinz
+Ort
+Belegstelle
+Datierung
+-800
+2001
+Sortieren nach
+EDCS-ID
+Provinz
+Datierung von
+Datierung bis
+EDCS-ID
+Provinz
+Datierung von
+Datierung bis
+Suche löschen
+Erläuterungen zur Suche
+Suchen
+Monument
+Inschriften
+Lokalisierung
+Map
+All known places with coordinates. Marker size and colour indicate the number of monuments.
+Abkürzungen
+Journal
+Danksagung
+About
+Data protection
+Disclaimer
+Results
+In CSV-Datei exportieren
+Auf einer Seite darstellen

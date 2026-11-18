@@ -1,0 +1,82 @@
+=== SOURCE: https://mapping.cornwall.gov.uk/website/ccmap/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.genuki.org.uk/big/eng/Cornwall/Gerrans/index.html#Population FAILED <urlopen error [Errno 101] Network is unreachable>
+
+=== SOURCE: https://web.archive.org/web/20100505124940/http://mapping.cornwall.gov.uk/website/ccmap/
+TITLE: Cornwall Council interactive mapping
+Cornwall Council interactive mapping
+Apr
+MAY
+Jun
+05
+2009
+2010
+2011
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20100505124940/http://mapping.cornwall.gov.uk:80/website/ccmap/
+Accessibility
+Contact Us
+Site Map
+Help
+A-Z
+Telephone: 0300 1234 100
+Accessibility
+-->
+Feedback
+Legal Notices
+Privacy Policy
+-->
+Terms and Conditions
+-->
+Copyright Cornwall Council 2010
+
+=== SOURCE: https://www.genuki.org.uk/big/eng/Cornwall/Gerrans/ FAILED <urlopen error [Errno 101] Network is unreachable>
+
+=== SOURCE: https://www.nli.org.il/en/authorities/987007498913105171 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://streetmap.co.uk/grid/187300_35200_120
+TITLE: Streetmap.co.uk - Map of 187300,35200
+(opened as https://streetmap.co.uk/map?x=187300&y=35200&z=120&sv=187300,35200&st=4&mapp=map&searchp=ids)
+Streetmap.co.uk - Map of 187300,35200
+Skip to navigation
+-->
+-->
+Map key | Location is at 187300,35200 | Click here to convert coordinates. | Click here to toggle map adverts
+-->
+-->
+-->
+-->
+-->
+-->
+-->
+500m
+-->
+Search Tips | Route Finder -->
+-->
+-->
+Add a location
+|
+Advertise
+|
+Contact Us
+Book a Hotel
+|
+Disclaimer
+|
+Advertise on Streetmap
+|
+How to link to us
+|
+Consent Preferences
+Search location 187300,35200 is at 50.1785622263535,-4.980432073735982
+© All Technology Copyright Streetmap EU Ltd 2026 | This data may not be reproduced in any form without permission.
+This site includes mapping data licenced from Open Street Map , Collins Bartholomew & © Crown copyright and database rights 2026 Ordnance Survey (100049162) .
+-->
+.
+-->
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://id.oclc.org/worldcat/entity/E39PBJbGT8kDqG4CQX6Fxq9kXd

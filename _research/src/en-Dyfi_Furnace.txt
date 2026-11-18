@@ -1,0 +1,36 @@
+=== SOURCE: https://www.cadw.wales.gov.uk/default.asp?id=2&NewsID=192 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.cadw.wales.gov.uk/default.asp?id=6&PlaceID=71 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.igreens.org.uk/water_mills.htm FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.aberystwyth.org.uk/attractions/dyfi-furnace.shtml
+TITLE: Dyfi Furnace • Aberystwyth.org.uk
+Dyfi Furnace • Aberystwyth.org.uk
+Home
+Things to see and do in Aberystwyth
+Dyfi Furnace
+The water wheel at Dyfi Furnace.
+Twelve miles north of Aberystwyth, on the main road to Machynlleth, lies this picturesque old relic from Wales' industrial past.
+The furnace here was originally constructed around 1755 for smelting iron ore, with fuel obtained from local woods and stored upstairs in the building. At this time, the waterwheel would have powered a huge pair of bellows which supplied compressed air vital for the blast furnace's operation. Most of the pig iron would have found its way to forges in the Midlands.
+Apparently, the furnace only lasted for about 50 years before being abandoned. Some years later it was turned into a sawmill and a new waterwheel was installed to drive the machinery. This later waterwheel is the one that has been restored and is viewable today.
+There is now no admission fee charged for entry to this site which means you can wander around at leisure, but this does unfortunately mean that you can no longer go inside the building.
+The waterfall nextdoor, where the River Einion drops, completes the picturesque scene. You may also like to venture further, to the nearby RSPB nature reserve at Ynys-hir.
+« Other things to do and see
+Location
+Near Furnace, 12 miles north-east of Aberystwyth.
+Buses T2 and X28 call nearby; Dovey Junction station 40 minutes' walk.
+More Information
+Website
+0300 025 6000
+Home | Privacy, Terms & Contact
+
+=== SOURCE: https://cadw.wales.gov.uk/daysout/dyfifurnace/?lang=en FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.geograph.org.uk/search.php?i=3090135 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20080223215542/http://www.igreens.org.uk/water_mills.htm FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20110604192129/http://www.cadw.wales.gov.uk/default.asp?id=2&NewsID=192 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20110129023200/http://www.cadw.wales.gov.uk/default.asp?id=6&PlaceID=71 FAILED skipped: web.archive.org keeps failing

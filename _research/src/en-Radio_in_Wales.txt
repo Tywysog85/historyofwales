@@ -1,0 +1,400 @@
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/wales18801980reb0000morg
+TITLE: Wales 1880-1980 : rebirth of a nation : Morgan, Kenneth O : Free Download, Borrow, and Streaming : Internet Archive
+Wales 1880-1980 : rebirth of a nation
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Wales 1880-1980 : rebirth of a nation
+by
+Morgan, Kenneth O
+Publication date
+1982
+Topics
+Pays de Galles -- Histoire -- 19e siècle , Wales -- History , Wales , Pays de Galles -- Histoire -- 20e siècle , Pays de Galles - Histoire - 19e siècle , Pays de Galles - Histoire - 20e siècle , Wales, 1880-1980 , Pays de Galles -- Histoire -- 19e siecle , Pays de Galles -- Histoire -- 20e siecle , Pays de Galles - Histoire - 19e siecle , Pays de Galles - Histoire - 20e siecle
+Publisher
+Oxford : Oxford University Press
+Collection
+trent_university ; internetarchivebooks ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.6G
+xiii, 463 pages ; 20 cm
+Originally published: Oxford : Clarendon, 1981
+Includes bibliographical references (pages 422-445) and index
+Access-restricted-item
+true
+Addeddate
+2019-04-29 05:53:11
+Bookplateleaf
+0008
+Boxid
+IA1189915
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+trent
+External-identifier
+urn:lcp:wales18801980reb0000morg:lcpdf:47519f10-728d-44a9-97bc-bdaac08ae976
+urn:lcp:wales18801980reb0000morg:epub:ff982efc-2ba3-46ca-a670-248a66e0427d
+urn:oclc:record:1514750603
+Foldoutcount
+0
+Grant_report
+Arcadia #4117
+Identifier
+wales18801980reb0000morg
+Identifier-ark
+ark:/13960/t4xh76r0f
+Invoice
+1853
+Isbn
+0198217609
+9780198217602
+Ocr_converted
+abbyy-to-hocr 1.1.20
+Ocr_module_version
+0.0.17
+Old_pallet
+IA13938
+Openlibrary_edition
+OL19821119M
+Openlibrary_work
+OL1928561W
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pages
+486
+Ppi
+300
+Republisher_date
+20190430174432
+Republisher_operator
+associate-hena-dalida@archive.org
+Republisher_time
+548
+Scandate
+20190429081533
+Scanner
+station19.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780198217602
+Source
+removed
+Tts_version
+2.1-final-2-gcbbe5f4
+Worldcat (source edition)
+16549599
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+309
+Views
+6
+Favorites
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Trent University Library Donation
+Internet Archive Books
+Uploaded by
+station19.cebu
+on April 29, 2019
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F101151 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.bbc.co.uk/news/uk-wales-21426191
+TITLE: Broadcasting in Wales: 90 years since BBC went on air - BBC News
+Image caption, Musicians on the first day in the studio in Castle Street, Cardiff, on 13 February, 1923
+By Neil Prior BBC News
+Until 13 February 1923, if you had turned on a radio in Wales, all you would have heard would have been static fuzz, and maybe some Morse code if you were lucky.
+But 90 years ago all that changed when 5WA - an indirect ancestor of BBC Radio Wales - took to the air.
+It broadcast from a tiny studio above a music shop at 19 Castle Street in Cardiff city centre, starting at 5pm.
+And at 9.30 that evening Blaina-born baritone Mostyn Thomas, sang Dafydd y Garreg Wen, the first Welsh language song on air .
+The building is still there today, housing a supermarket, and carries a small reminder of its place in history in the form of a commemorative wall plaque.
+Speaking to BBC Wales on the 50th anniversary in 1973, Mostyn Thomas recalled what a momentous yet rudimentary occasion that first broadcast was.
+"It was touch and go whether we were going to be ready in time," he said.
+"Engineers were stringing up microphones from the ceiling and testing equipment with seconds to go."
+Image caption, Mostyn Thomas recalled later how the debut broadcast only just made it to air
+"I hardly had any time to practice, which made me extremely nervous, as in those days microphones weren't simple things to use.
+"You had to stand close for deep and quiet notes, and move away for louder higher notes, and getting the right balance was more of an art than a science."
+"But we simply had to be ready - the start time had been advertised in all the newspapers - so we were, by the skin of our teeth."
+In 1923 a valve radio set cost about £7, more than £300 in today's prices.
+So little wonder that at the time of the broadcast only about 200 receiving licences had been sold, although it is possible that many more tuned in on homemade crystal "cat's whisker" sets.
+Kevin Williams, professor of media and communication studies at Swansea University, explained how those early BBC-affiliated stations differed greatly from the corporation as we know it today.
+"You have to remember that until 1927 the BBC was the British Broadcasting Company, a commercial operation set up by Marconi, General Electric, The Radio Communications Co, Metropolitan Vickers, Western Electric and The British Thompson-Houston Company."
+Figure caption, Broadcaster Vincent Kane and media professor Tom O'Malley look back on 90 years of broadcasting
+"They'd developed the technology for people to receive radio signals at home, but couldn't sell them in profitable enough quantities until there were broadcasts to which customers could listen. In that sense you could liken the early BBC to a subsidised app store driving sales of smartphones."
+As a commercial enterprise the BBC worried some, most notably the government, who feared the potential of mass communication, and the papers who sought to protect their monopoly over news.
+As a consequence news bulletins were permitted only from 7pm, after the daily newspapers had been sold, and editors were quick to publicise any controversy surrounding the radio "upstarts".
+A prime example was the column inches given to complaints about Welsh content from listeners in Bristol, as 5WA initially had to serve audiences in Wales and the west of England.
+Image caption, A plaque on the Cardiff building where broadcasting began in 1923
+One editorial berated the "unintelligible gabbling," and "dreary hymn singing" on the station, leading to a split in Welsh and west of England services, which historian Dr John Davies believes was highly significant.
+"Until 5WA, and its successors in Wales, there was no notion of a Welsh media as such," said Dr Davies.
+"Cardiff had its news, and Wrexham theirs, but the idea of Wales as a single socio-political entity was purely an invention of the early BBC."
+"Everyone accepted that on the one hand there was Scotland, and on the other there was 'England and Wales'. But 5WA set the precedent which would lead to the establishment of BBC Wales, and ultimately S4C."
+From those 200 pioneering listeners to the first broadcast, it took until 1936 for Wales to reach 300,000 radio licences, a figure at which it was estimated that everyone in Wales had direct or indirect access to a wireless set.
+While many have forecast that radio has had its day, the latest data from Rajar, which collects listening figures, shows that 90% of those in Wales still listen at least once a week.
+More on this story
+'Landmark year' for BBC Wales
+Published
+16 July 2012
+Wales role 'significant' says BBC
+Published
+12 July 2011
+Around the BBC
+History of BBC Wales
+Archive: BBC Wales clips
+Hear Mostyn Thomas singing Dafydd y Garreg Wen in 1923
+
+=== SOURCE: https://www.bbc.co.uk/programmes/p00l28zc
+TITLE: BBC One - 60 Years of Broadcasting, First broadcast from BBC Wales
+BBC One - 60 Years of Broadcasting, First broadcast from BBC Wales
+Close menu
+BBC One
+60 Years of Broadcasting
+Home
+Clips
+Main content
+First broadcast from BBC Wales
+Vincent Kane explores the origins of broadcasting in Wales. On February 13, 1923, Mostyn Thomas sang Dafydd y Garreg Wen to inaugurate the first radio broadcast by BBC Wales.
+Release date:
+11 October 2011
+Duration:
+59 seconds
+This clip is from
+60 Years of Broadcasting
+Related Links
+BBC Wales on Wikipedia (en.wikipedia.org)
+Mostyn Thomas on Wikipedia (en.wikipedia.org)
+More clips from 60 Years of Broadcasting
+Memories of the blitz
+Duration: 01:36
+Death of King George V - BBC Wales
+Duration: 01:10
+Tessie O'Shea
+Duration: 01:03
+See all clips from 60 Years of Broadcasting
+(4)
+Related Content
+Home
+Schedule
+TV Guide
+
+=== SOURCE: https://www.bbc.co.uk/programmes/p00pn8xk
+TITLE: BBC - Welsh Rarebit, 21/12/1950, Welsh Rarebit: "We'll Keep a Welcome"
+BBC - Welsh Rarebit, 21/12/1950, Welsh Rarebit: "We'll Keep a Welcome"
+Close menu
+Welsh Rarebit
+Home
+Episodes
+Clips
+Main content
+Listen now
+Welsh Rarebit: "We'll Keep a Welcome"
+Welsh radio variety show broadcast from Cardiff and starring Stan Stennett and Dorothy Squires. The programme's most lasting legacy is its closing song, "We'll Keep a Welcome".
+If the Forties were a golden age of radio variety shows, one of the most popular was broadcast from Cardiff. Welsh Rarebit, starring Eynon Evans as Tommy Trouble, made the careers of stars such as Gladys Morgan, the comedienne with a ridiculously infectious laugh who, thanks to the show became a household name. On 29 February 1940 the resident 25-strong male voice choir, the Lyrian Singers, performed a new song. "We'll Keep a Welcome", with words by Lyn Joshua and music by Mai Jones, the programme's producer, was an overnight success.
+From Welsh Rarebit first broadcast 21 December 1950.
+Release date:
+02 March 2012
+Duration:
+3 minutes
+This clip is from
+Welsh Rarebit — 21/12/1950
+Featured in...
+Wales Collection — BBC Wales
+Highlights of favourite BBC Wales programmes reflecting the story of Wales and its people.
+Related Content
+Similar programmes
+By genre:
+Entertainment > Variety Shows
+
+=== SOURCE: https://news.bbc.co.uk/1/hi/entertainment/1146543.stm
+TITLE: BBC NEWS | Entertainment | How did broadcasting begin?
+(opened as http://news.bbc.co.uk/2/hi/entertainment/1146543.stm)
+BBC NEWS | Entertainment | How did broadcasting begin?
+You are in: Entertainment
+News Front Page
+Africa
+Americas
+Asia-Pacific
+Europe
+Middle East
+South Asia
+UK
+Business
+Entertainment
+Science/Nature
+Technology
+Health
+-------------
+Talking Point
+-------------
+Country Profiles
+In Depth
+-------------
+Programmes
+-------------
+SERVICES
+Daily E-mail
+News Ticker
+Mobile/PDAs
+-------------
+Text Only
+Feedback
+Help
+EDITIONS
+Change to UK
+Thursday, 22 March, 2001, 18:43 GMT
+How did broadcasting begin?
+John Logie Baird: Made the world's first broadcast
+Broadcasting is something everyone takes for granted, with entertainment on tap at the flick of a button. But how did it all start in the UK?
+Guglielmo Marconi made his historic foray into broadcasting in 1901, when his wireless transmitted the first radio waves across the curvature of the earth.
+The Italian entrepreneur's broadcast, from the Isle of Wight to Cornwall, sparked the beginning of the broadcast revolution.
+Key broadcast dates
+1901: Guglielmo Marconi's historic wireless broadcast
+1922: BBC begins daily wireless transmissions
+1926: John Logie Baird's first TV demo
+1930: First TV drama: Pirandello's The Man with a Flower in his Mouth
+1932: BBC's TV public service begins
+1937: Coronation of King George VI
+1939: Wartime closedown of TV
+Proving countless doubters wrong, Marconi's radio waves were able to transmit from one country to another.
+By 1922, the British Broadcasting Company (BBC) began its daily radio transmissions, and "listening in" to the wireless quickly became a social and cultural phenomenon in the UK.
+Television took a bit longer to catch up.
+Scottish inventor John Logie Baird's first TV was a crude effort, made from a washstand and tea chest housing a projection lamp and scanning discs cut from cycle lenses.
+Held together with scrap wood, darning needles, string and sealing wax, it was a far cry from the huge, widescreen, multi-channel TVs on sale today.
+Although there is a hot debate over who actually invented TV - the US, UK, Japan, Russia, France, Germany and Eastern Europe all have a claim - Baird definitely made the world's first broadcast.
+TV is now part of most people's lives
+Using a now defunct mechanical TV, Baird proved during a demonstration at London's Royal Institute in 1926 that it was possible to broadcast moving images.
+And on 22 August, 1932, the BBC's television public service began.
+By 1935, there were around 2,000 Baird Televisors in use, costing �100 per set (the price of a small car).
+But his 30-line mechanical television service was closed down to pave the way for new technology.
+The high-definition electronic Marconi/EMI service replaced it the following year, causing prices to fall significantly.
+By the end of the 30s, 98% of the country's population could listen to the BBC's radio services. Nearly nine million 10-shilling (50p) listening licences had been taken out.
+War curtails broadcasting
+It also became possible to have a TV without sound, and people would use their radios as amplifiers instead.
+But World War II put a rapid stop to further development - the last broadcast before the shutdown was on 1 September 1939.
+TV remained silent until 1946, and the BBC radio's national and regional programmes were replaced by the Home Service.
+And this was the face of British broadcasting until after the war, when normal services began to resume.
+IN DEPTH
+Broadcasting
+Charting its past, present and digital future
+See also:
+22 Mar 01 | Entertainment
+From one channel to multi-media
+22 Mar 01 | Entertainment
+Television's meteoric rise
+22 Mar 01 | Entertainment
+1950: TV hell or heaven?
+Internet links:
+National Museum of Film, Photography and Television
+The BBC is not responsible for the content of external internet sites
+Top Entertainment stories now:
+Fans await Beatles 'jam' footage
+Afghans repair broken heritage
+Mona Lisa smile secrets revealed
+Gallery unveils Titian show
+Spice Girls dismiss comeback plan
+Hello! executive denies 'court plot'
+Star Wars strikes $15m TV deal
+TV's Joe Millionaire picks his lady
+Links to more Entertainment stories are at the foot of the page.
+E-mail this story to a friend
+Links to more Entertainment stories
+^^
+Back to top
+News Front Page
+|
+Africa
+|
+Americas
+|
+Asia-Pacific
+|
+Europe
+|
+Middle East
+|
+South Asia
+|
+UK
+|
+Business
+|
+Entertainment
+|
+Science/Nature
+|
+Technology
+|
+Health
+|
+Talking Point
+|
+Country Profiles
+|
+In Depth
+|
+Programmes
+----------------------------------------------------------------------------------
+To BBC Sport>>
+|
+To BBC Weather>>
+|
+To BBC World Service>>
+----------------------------------------------------------------------------------
+© MMIII
+|
+News Sources
+|
+Privacy
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.bbc.co.uk/webarchive/https:%2F%2Fwww.bbc.co.uk%2Fblogs%2Fwales%2Fentries%2Fed63506d-ce5f-433c-9f65-dd5258d5f811
+https://www.bbc.com/news/entertainment-arts-47371616
+https://www.bbc.com/news/uk-wales-37953515
+https://www.dailypost.co.uk/whats-on/arts-culture-news/bbc-celebrate-80-years-broadcasting-9020147
+https://rts.org.uk/article/significant-dates-wales-broadcasting
+https://seneddhome.com/2018/09/welsh-news-opt-outs-on-bbc-radios-1-2-not-technically-possible/
+https://stateofwales.com/2019/09/the-welsh-media-vi-radio/
+https://beta.companieshouse.gov.uk/company/03707801
+https://wikipedialibrary.wmflabs.org/partners/88/

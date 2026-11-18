@@ -1,0 +1,158 @@
+=== SOURCE: https://cadw.gov.wales/visit/places-to-visit/st-dogmaels-abbey FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13086
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+13086
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+16/01/1952
+Date of Amendment
+02/06/2021
+Name of Property
+Church of Saint Thomas
+Address
+Location
+Unitary Authority
+Pembrokeshire
+Community
+St. Dogmaels
+Town
+Locality
+Easting
+216406
+Northing
+245910
+Street Side
+W
+Location
+Situated in large churchyard N of the abbey ruins.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+The original plans were made 1847 for a church to cost £600, but the final cost was £1,500. A tower was proposed but funds were insufficient. Daniel Evans of Cardigan superintended the building, John Davies and John Thomas of Llechryd were the contractors.
+Exterior
+1848-52 Anglican parish church designed by A Ashpitel, architect of London. Rock-faced sandstone with steep slate roofs, coped gables, cross finials and W bellcote. Nave and chancel with S porch added 1925. Lancet style with 5-bay nave, two-step buttresses between each single lancet with hoodmould and carved headstop. Two lancets at W end with linked hoodmoulds, headstops and blank quatrefoil in roundel above. Single bellcote with similar hoodmould, side buttresses and Celtic cross finial. Chancel has 3 similar lancets to E with linked hoodmoulds and trefoil panel in gable apex. Clasping buttresses to E and W end angles. N side vestry with parapet, 2-light N window and E door. Two lancets to chancel S. S porch, added 1925, has pointed door, similar hoodmould with carved head stops, and plain door within.
+Interior
+Simple treatment with thin arch-braced collar trusses, ceiled above collars. Moulded stone chancel arch. E window moulded and shafted. Stained glass east window with 6 medallion scenes, 1852 by Bell of Bristol and in chancel S window of 1889 by Clayton and Bell in C16 style. At the W end, Sagranus stone, C5 or C6 inscribed in Latin "SAIRANI FILI CUNOTAMI" and in Ogham "SAGRAGNI MAQI CUNATAMI". By the S door a broken slab with wheel cross in relief. By pulpit, broken stone with incised sword hilt device. Font 1850, scalloped square bowl. Carved stone pulpit, octagonal with pointed arched traceried panels. Chancel stalls with poppyhead finials. In the chancel marble plaques of 1851, 1850 and 1825 on N wall and of 1865, 1868 and 1833 on S wall. Post-war brass lectern with Art Nouveau figure, said to represent the Angel in Revelations 10:2, “who set his right foot upon the sea and his left foot upon the land,” in allusion to the marine and estuarine traditions of the people of St Dogmaels.
+Reason for designation
+Listed for special historic and architectural interest as an early example in W Wales of the gothic revival, employing historically correct detail.
+Sources
+Information from Dr Gwendraeth Morgan, 26/04/2021
+ICBS papers 3901 Lambeth Palace.,
+Pembs Herald 31/3/1848, 21/4/1848, 23/4/1852, 30/8/1889.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13102
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+13102
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+15/11/1993
+Date of Amendment
+Name of Property
+Ruins of Abbey of St Mary
+Address
+Location
+Unitary Authority
+Pembrokeshire
+Community
+St. Dogmaels
+Town
+Locality
+Shinrig
+Easting
+216404
+Northing
+245855
+Street Side
+Location
+Situated S of the parish church.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Founded 1115 by the FitzMartin family, Lords of Cemais. Ruins of medieval abbey of the Order of Tiron. Originally built in the earlier C12 as aisled church with apsidal E end and transept chapels, uncompleted; remodelled in C13, aisleless with rebuilt transepts, lengthened E end over a small crypt. Further altered in early C14, when W end was built and NW door added, and in the early C16 when the N transept was given fan vaulting. Extensive monastic buildings were to the S of the Abbey, and a detached building of the late C13, possibly an infirmary chapel or infirmary to the SE.
+Exterior
+The abbey walls survive to substantial height on the W end, N wall and N transept, and the E end crypt walls survive. Elsewhere low walls or foundations, except for the infirmary which has three walls intact, and part of the rough stone vault. Collected carved stonework in the infirmary, and several of the incised stones formerly in the parish church are collected against the S wall.
+Scheduled Ancient Monument Pe 73
+Interior
+Reason for designation
+Sources
+RCAHM Aberystwyth files,
+Cadw Guidebook,
+E M Prichard The Abbey of Saint Dogmaels 1907,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13096
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+13096
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+15/11/1993
+Date of Amendment
+Name of Property
+Y Felin
+Address
+Location
+Unitary Authority
+Pembrokeshire
+Community
+St. Dogmaels
+Town
+Locality
+St Dogmaels
+Easting
+216527
+Northing
+245912
+Street Side
+Location
+Situated some 100m ENE of the abbey ruins.
+Description
+Broad Class
+Industrial
+Period
+History
+This is possibly the site of the medieval abbey mill. The mill was owned by the C18 by the Parry family of Noyadd Trefawr, Cardiganshire, possibly as part of the former abbey lands. Leases of 1781 and 1808, and letters of 1825 confirming rebuilding that year are in the Noyadd Trefawr papers in the National Library of Wales. Restored fully in 1981.
+Exterior
+Early C19 flour mill, raised and altered later in C19, but possibly including earlier stonework. Rubble stone with slate roof, two storeys and loft, with continuous roof over added lean-to on N side. The gables show evidence of being raised, presumably in the later C19. Gable front to W with off-centre stable-door with painted stone voussoirs. Lean-to to left has similar ground floor door. First floor has similar door with timber lintel, to right reached by 6 slate steps off terrace in front of Mill House. Loft has later C19 casement pair with brick surround and cambered head. 5 tiers of blocked dove holes above. Blank S wall to mill-pond. Rear wall has 16 foot overshot water-wheel, the iron rim moved from Felin Isaf (Dewiston Mill), St Davids. First-floor window with single slab lintel to centre and small opening to left, over trough. Loft has brick-framed casement pair similar to front. Lean-to has straight joint suggesting that it was added even after the gable was raised, one first floor window with brick head, and N side has window and door to ground floor with timber lintels.
+Interior
+Full set of working machinery, all intact at restoration. Pine floor joists and beams. Loft roof has some re-used collar beams and most window lintels appear re-used. Lean-to has kiln and malting floor. Machinery said to be dated 1819.
+Reason for designation
+Included at II* as one of the best surviving water mills in Dyfed.
+Sources
+Noyadd Trefawr MSS 2 678, 1020, 1108, 1214, 1410-16.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export

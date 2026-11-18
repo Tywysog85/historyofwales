@@ -1,0 +1,424 @@
+=== SOURCE: https://coflein.gov.uk/en/site/145757
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/145757)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Chirk Castle
+Details
+Images
+Related Sites
+Related Archives
+Title Chirk Castle
+NPRN 145757
+Map Reference SJ23NE
+Grid Reference SJ2685538097
+Unitary (Local) Authority Wrexham
+Old County Denbighshire
+Type Of Site CASTLE
+Period Post Medieval, Medieval
+Loading Map
+Description Work on Chirk Castle is thought to have commenced in the last decade of the thirteenth century following Edward I's grant of the Lordship of Chirkland to Roger Mortimer. The intended plan of the castle appears to have been larger than actually executed, based on a north to south axis with circular corner towers and semi-circular towers at the midpoints of the northern, eastern and western curtain walls. With a central gatehouse sited in the southern curtain wall, it would have had affinities with the Edwardian Castles of similar date at Harlech and Beaumaris. However, the eastern and western curtains walls appear to have been only partially completed as do the towers which rise no higher than the curtain walls.
+The castle suffered damage in the 1640s during the Civil War and again in 1659 when General Lambert moved against Sir George Booth's Cheshire rising. After the war the castle was extensively restored, and surviving features of the seventeenth century include a long gallery which has woodcarving of 1678 by Thomas Dugdale. Later alterations and additions which contributed to its evolution into a magnificent country house include those of Joseph Turner in the 1760s and 70s, those of A.W.N. and then E.W Pugin in the 1840s and 1850s, and those of Sir Arthur Blomfield in the 1890s. The property was owned by the Myddleton family from 1595 until it was purchased by the National Trust in 1978. The castle is surrounded by extensive gardens and parkland, landscaped by William Emes from 1764. The park gates of 1719 (NPRN 26957) are particularly elaborate and originally stood at the entrance to the forecourt before they were moved to their present position in 1888.
+Gasworks were built to supply Chirk Castle and the Estate. Located NW of the Castle. A drawing of the gasworks, with its three retorts survives and dates to 1857, attributed to the engineer Robert Roberts. A building (Gashouse) flanked by two gasometers is marked on the 1899 1:2500 OS map (present but unmarked on the 1873 OS map). There was an additional gasometer marked SE of the gasworks on the 1899 OS map. The features were present on OS maps until 1954. The gas would have been used to light the castle and wider estate buildings with gas.
+RCAHMW, 15 April 2008.
+Resources Download Type Source Description pdf General Digital Donations Collection Digital copy of a manuscript entitled: ' History of Chirk Castle and the Myddelton Families', written by David Lewis and published in August 2024. pdf General Digital Donations Collection Digital copy of a pedigree of the Myddleton family, written by David Lewis in 2024. pdf AENT - Archaeological Reports/Evaluations (non Trust) Chirk Castle Conservation Management plan, produced by Nicholas Pearson Partnership LLP on behalf of the National Trust in March 2019
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=598
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+598
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+20/10/1952
+Date of Amendment
+Name of Property
+Chirk Castle
+Address
+Location
+Unitary Authority
+Wrexham
+Community
+Chirk
+Town
+Wrexham
+Locality
+Chirk Castle
+Easting
+326848
+Northing
+338099
+Street Side
+W
+Location
+The castle stands on a bluff overlooking and controlling the Ceiliog Valley. It is reached by Station Avenue running directly W from Chirk township.
+Description
+Broad Class
+Domestic
+Period
+History
+The original castle was probably begun soon after 1295, for Roger Mortimer, for the newly created marcher lordship of Chirkland, on lands formerly being that of the Princedom of Llewelyn ap Gryffydd ap Madog. The royal mason, Master James of St George from Savoy, was probably the originator of the plan form, as it resembles Beaumaris and Harlech in certain respects. He perhaps continued to act as advising master mason as in other royal castles in Wales. The first major stage of building probably extended until Mortimer's fall in 1322. It then passed through the hands of the Earls of Arundel, the Beauforts, and to Sir William Stanley c1475. It was then administered by the Tudors, with some large scale repairs taking place before 1529, until 1563 when it was granted by the queen to the Robert Dudley Earl of Leicester. In 1595 it was purchased by the merchant adventurer Thomas Myddleton, in whose lineage it has continued until the present day. The external shell of the building is early C13 in date; the E and S sides and the principal hall range within on the N side were rebuilt in the early C14. Within, on the N side, it is largely Tudor in date. After some damage during the civil war, followed by limited demolition, probably of the upper part of the towers in 1659, work was undertaken by Sir Thomas Myddleton, 2nd baronet in the E range in 1673-8 under the guidance of Lady Wilbrahim of Weston, Staffs, in the style of William Wynde. Richard Myddleton, the C18 owner, employed Joseph Turner, surveyor of Hawarden, to remodel the state rooms in 1766-78, supervised by John Cooper of Beaumaris, and further work was undertaken in the mid 1840s by A W N Pugin, who had been engaged by Col Robert, and who provided a facade for the E range and undertook internal alterations in collaboration with J G Crace. A W Pugin died in 1852, and the ongoing work was continued by his son, Edward W Pugin. The chapel was restored by Sir A Blomfield in 1894, and further work was carried out by Lord Howard de Walden in 1912-13. The castle was bought for the nation in 1978 and placed in the care of The National Trust. A detailed history is included in the house guide.
+Exterior
+The castle is in the form of a hollow square, with bold round towers at each corner, and central to each side rising from a battered plinth. The barbican is on the N side, between the NE tower and the centre tower, approached by a ramped bridge, a pointed arch of 2 chamfered orders. C19 ashlar parapet with ridged copings. The barbican itself has a tall outer arch, and within, an inner arch of 2 orders behind the portcullis drop. The mantled and supported Myddleton Arms, by A W Pugin, are set in a recess over. Two levels of small side arrowslits. Studded framed doors. Within the entrance, C19 doors with pointed arches each side and a timber joisted ceiling. The inner doors are set in another arch of 2 chamfered orders, on one the inscribed date 1669 TM. The doors are framed and set inside the arch.
+The main towers are of 3 storeys, with stone mullioned and transomed windows and crenellated parapets added in the C19 after the upper stages of the towers had been demolished in 1659, and the C18 balustrade removed. In the plain stone curtain between the towers, a series of irregularly placed similar stone windows, some with horizontal hood moulds. The W elevation is similar, with similar windows, the crenels of the parapet partly blocked. A dog-leg external stair rises to a doorway, and further S, the base of a garderobe chute. Beyond the centre tower, the castle was demolished, the curtain stopping at an irregular break, now built up in the C14 in rubble as part of the rebuild of the S side, and continued further in the C19 to join the stables.
+The S elevation is largely obscured for much of its length by the C18 and C19 stables and workshop additions, but beyond the W privy garden wall, the C14 character is apparent in the two 2-light transomed and cusped windows to the chapel and a further trefoil light to the left. Other windows of the C19. Two gabled buttresses.
+The E elevation has a fine 5-light window to the chapel S of the central tower, created by Sir Arthur Blomfield in 1894 to replace one by E W Pugin, the wall deeply battered below. The curtain between the centre and the NE tower has similar stone mullioned and transomed windows with label heads, also repeated on the towers. Crenellated parapet.
+Courtyard elevations: The W side is still largely medieval, of c1300, although the upper part of the N end is rebuilt. Low 2-centred door to the Guard Room, and adjacent, a trefoil-headed door. Above, bracketed out on corbels, a bellcote of 1609, refurbished by E W Pugin, and now with a clockface of 1960 over a 2-light window. Bell stage has 2 x 1 shoulded open arches and a hipped lead roof. To the left, the medieval Adam tower, crenellated with spiked coping to the merlins. Other windows mostly 3-light mullioned and transomed.
+The S side is of 1529, 3-storey, with mullioned and transomed windows and doors with depressed arches. The imprint of 9 gables from the C17 roofs is visible, replaced in the C18 when the wall was taken up to a level parapet. Two light attic windows. The door to the Chapel, at the E end has a segmental pediment containing a large weathered winged putto.
+The E side is of 1664-1678, a 2-storey range with 7 mullioned and transomed 3-light windows and parapet over, against which is built a single storey range by E W Pugin in c1846, buttressed between windows and a central porch with a crenellated parapet. Arms over the door.
+The N side is of c1630-40 with later alterations. Irregularly placed mullioned and transomed windows. A 2-centred chamfered arch to the kitchen has an inscription over
+THIS:NEW:BUILDING:/AND:THE:TOURE:WAS:BU/ILT:ALL:IN:ONE:YEARE:BY:TH/ OM MYDDLETON KNIGHT 1636. To the right, steps to a door by Pugin dated 1846.
+Interior
+Of the early medieval accommodation, no work survives outside of the towers and wall passages. The S range, which was rebuilt c1400 after the reduction of the size of the building, contains the great chamber on the first floor, and the chapel at the E end rising from ground to first floors. The kitchen and Cromwell Hall on the N side was the dining room in the C17, classicised in c1778 and re-medievalised by A W N Pugin in 1845-6 in association with the decorator J G Crace. This has a stone fireplace by Myers with painted arms in cusped recesses over, and a ceiling on moulded beams. An oak panelled screen at the lower end leads to the cross passage and buttery beyond, and from it access is gained to the grand staircase in the centre N tower. This open-well stair with its fine arcaded iron balustrade was designed by Joseph Turner in 1777-8 and has marbled Ionic columns at each corner supporting a beamed and moulded ceiling. This was restored to the C18 design in the 1950s. On the upper floor of this range, the state dining room, formerly the chamber over the buttery, is also in the classical taste by Turner, with coved ceiling, and panelled walls decorated with early classical moulded husk motifs, restored in 1963. Fine C18 chimneypiece of marble. The adjoining saloon, the great dining room in the C17, has a magnificently enriched 15-panelled ceiling incorporating cameo paintings by G Mullins, an Irish landscape painter. Marble Corinthian chimneypiece incorporating jasper by Bromfield of Liverpool, 1773. This room leads enfilade to the corner drawing room, completed in 1796 and redecorated by Pugin and Crace, and provides direct access to the long gallery in the E wing, 30m long, begun in 1670 for Sir Thomas Myddleton, 2nd bart, and completed in 1678, and probably by the same team employed by Lady Myddleton (Wilbrahim) at Weston Park, Staffs. Bolection moulded panelling a
+
+=== SOURCE: https://www.peoplescollection.wales/items/26063
+TITLE: The Oak at the Gate of the Dead | People's Collection Wales
+The Oak at the Gate of the Dead
+Download
+Content can be downloaded for non-commercial purposes, such as for personal use or in educational resources.
+For commercial purposes please contact the copyright holder directly.
+Read more about the
+Creative Archive Licence .
+66069_DSC_0065.JPG
+(1.49 MB)
+Share
+Share this page
+X
+(opens in new window)
+Facebook
+(opens in new window)
+WhatsApp
+(opens in new window)
+Email
+(opens in new window)
+Copy URL
+Link copied to clipboard
+Description
+The Oak at the Gate of the Dead is an ancient tree growing adjacent to Offas Dyke and is on the site of the Battle of Crogen 1165. It is situated next to the B4500 at Castle Mill, below Chirk Castle NT. This ancient Oak is believed to be over 1,000 years old and as such years it is sometimes referred to as the ‘Last Living Witness’ to the Battle of Crogen. It was named in 2006 by Tree hunter Rob McBride. Follow"> http://www.twitter.com/thetreehunter ">Follow him here on Twitter
+It is recorded as tree no. 195 on the Ancient Tree Hunt/Inventory website.
+The great oak now has its own Facebook for you to join here
+"> https://www.facebook.com/groups/OakattheGateoftheDead/ "> Gotd Facebook Group
+The tree has featured on many media programmes including BBC Countryfile, BBC Midland news, BBC Wales tv & radio and BBC Radio Shropshire in recent years.
+Here is local lady Heather telling me of the trees folklore when I first met her back in 2006
+http://www.youtube.com/watch?v=_AnB6Cpo71Y "> http://www.youtube.com/watch?v=_AnB6Cpo71Y "> http://www.youtube.com/watch?v=_AnB6Cpo71Y ”
+Here is the tree just days before it spilt in two in Feb. 2010. A massively significant event in the trees 1,000+ years history.
+http://www.youtube.com/watch?v=5pDMWZjFzEo "> http://www.youtube.com/watch?v=5pDMWZjFzEo "> http://www.youtube.com/watch?v=5pDMWZjFzEo ”
+The tree has now become almost a symbol of the Battle of Crogen. This piece of welsh history researched by Mark Williams and Deryn Poppitt has now been made into a film by Chester based film co. Take 27 ltd. The film premiere was shown on the 4th Feb. 2011 at The Wrexham Histories Festival.
+See here when the plaque commemorating the battle was unveiled in March 2009.
+http://www.youtube.com/watch?v=Bhew0ZsKqvo "> http://www.youtube.com/watch?v=Bhew0ZsKqvo "> http://www.youtube.com/watch?v=Bhew0ZsKqvo ”
+Uploaded by
+thetreehunter
+Date Joined:
+05/02/2011
+Owner:
+rob mcbride
+Creator:
+rob mcbride
+License information:
+copyright rob mcbride tree hunter
+Creative Archive Licence
+Item uploaded:
+6/2/2011
+Date originally created:
+Views:
+4772
+Favourites:
+1
+More items with these tags
+OTHER: Physical Environment
+ancient
+“ancient tree forum”
+”ancient tree hunt”
+ash
+atf
+ath
+beech
+border
+charcoal
+chene
+coppice
+coppicing
+england
+forest
+forest
+frene
+hawthorn
+hazel
+oak
+offasdyke
+"offas dyke"
+pollard
+pollarding
+robmcbride
+shropshire
+thetreehunter
+timber
+tree
+treehunter
+tree
+wales
+wood
+woodfuel
+woodland
+woodland
+yew
+This item also appears in
+Ancient Trees of Wales
+Items
+2
+items
+Type
+Collection
+Uploaded by
+thetreehunter
+Contact Us
+To request take down or report racist, offensive or otherwise harmful content.
+Contact Us
+You must be logged in to leave a comment
+
+=== SOURCE: https://doi.org/10.23914%2Fodj.v1i0.251
+TITLE: Hidden Earthworks: Excavation and Protection of Offa's and Wat's Dykes | Belford | Offa's Dyke Journal
+(opened as http://revistas.jasarqueologia.es/index.php/odjournal/article/view/251)
+Hidden Earthworks: Excavation and Protection of Offa's and Wat's Dykes | Belford | Offa's Dyke Journal
+Journal Help
+Font Size
+Keywords
+Marches
+Offa's Dyke
+Offa’s Dyke
+Wat's Dyke
+archaeology
+artefact
+borderlands
+borders
+coast
+comics
+dykes
+early medieval
+frontiers
+heritage
+hydraulics
+landscape
+linear earthworks
+memory
+place-names
+public archaeology
+water
+Home
+About
+Login
+Search
+Current
+Archives
+Home >
+Vol 1 (2019) > Belford
+Hidden Earthworks: Excavation and Protection of Offa's and Wat's Dykes
+Paul Belford
+Abstract
+Concerns over the condition of linear earthworks in north-east Wales have resulted in a series of projects undertaken by the Clwyd-Powys Archaeological Trust (CPAT). These have taken place on both Offa's Dyke and Wat's Dyke, and on parts of those monuments that are both legally protected (scheduled) and those which have no such protection. This article reports on two such projects, jointly funded by Cadw and the National Trust, which looked at Offa's and Wat's Dykes in 2018 and 2019. Excavations took place on unscheduled sections of both monuments where little above-ground evidence survived; in both cases the work revealed well-preserved sections of ditch and bank. Samples were recovered for palaeoenvironmental analysis and dating. The implications of these results for research and protection of the monuments in the future are discussed.
+Keywords
+Dykes, Chirk, Erddig, excavation, scheduling
+Full Text:
+PDF
+References
+Belford, P. 2017. Offa's Dyke: a line in the landscape, in T. Jenkins and R. Abbiss (eds) Fortress Salopia. Solihull: Helion: 60-81.
+Belford, P. 2018. Politics and heritage: developments in historic environment policy and practice in Wales. The Historic Environment: Policy and Practice 9(2): 1-25.
+Cadw 2011. Conservation Principles for the Sustainable Management of the Historic Environment in Wales. Cardiff: Cadw.
+Cadw/ICOMOS 1995. Register of Landscapes, Parks and Gardens of Special Historic Interest in Wales. Part 1. Parks and Gardens: Clwyd. Cardiff: Cadw.
+Clark, K. 2001. Informed Conservation: Understanding Historic Buildings and their Landscapes for Conservation. London: English Heritage.
+English Heritage 2008. Conservation Principles, Policies and Guidance. London: English Heritage.
+Fox, C. 1955. Offa's Dyke. London: British Academy.
+Gallagher, C. 1996. Chirk Castle: a Survey of the Landscape. London: National Trust.
+Grant, I. and Jones, N.W. 2019a. Wat's Dyke, Erddig, Wrexham: Community Excavation. Unpublished report. CPAT Report No. 1600.
+Grant, I. 2014. Offa's Dyke DE138, Chirk, Wrexham: Survey, Excavation and recording. Unpublished report. CPAT Report No. 1224.
+Grant, I. and Jones, N.W. 2019b. Chirk Castle, Wrexham: Community Excavation 2018. Unpublished report. CPAT Report No. 1631.
+Haygarth Berry Associates 2018. Offa's Dyke Conservation Management Plan. Draft 30 November 2018. Offa's Dyke Association.
+Hill, D. and Worthington, M. 2003. Offa's Dyke. Stroud: Tempus.
+Jones, N.W. 2017. Offa's and Wat's Dykes in Wrexham: Monument Condition Survey. Unpublished report. CPAT Report No. 1488.
+Malim, T. and Hayes, L. 2008. The date and nature of Wat's Dyke: a reassessment in the light of recent investigations at Gobowen, Shropshire, in S. Crawford and H. Hamerow (eds) Anglo-Saxon Studies in Archaeology and History 15. Oxford: Oxbow: 147-179.
+Oliver, G. 2006. Erddig. National Trust Guidebook. Stroud: Tempus.
+Ray, K. and Bapty, I. 2016. Offa's Dyke. Landscape and Hegemony in Eighth-Century Britain. Oxford: Oxbow.
+DOI: http://dx.doi.org/10.23914/odj.v1i0.251
+Refbacks
+There are currently no refbacks.
+This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License .
+ISSN: 2695-625X
+Follow us on:
+Edited in Madrid by JAS Arqueología
+
+=== SOURCE: https://www.bbc.co.uk/history/ww2peopleswar/stories/18/a3970118.shtml
+TITLE: BBC - WW2 People's War - An Evacuee in Chirk
+BBC - WW2 People's War - An Evacuee in Chirk
+Skip to main content
+Access keys help
+This page has been archived and is no longer updated.
+Find out more about page archiving.
+15 October 2014
+BBC Homepage
+BBC History
+WW2 People's War Homepage
+Archive List
+Timeline
+About This Site
+Contact Us
+An Evacuee in Chirk
+by oldpetanquer
+You are browsing in: Archive List > Childhood and Evacuation
+Archive List > United Kingdom > North East Wales
+Contributed by
+oldpetanquer
+People in story:
+Frank Hiscox, Harry Hiscox, Fred and Bessie James, George Porter, George Rowland, Heather and Ann Stokes, Norma Butler, Mary and Nancy Hulse
+Location of story:
+Chirk, North Wales
+Article ID:
+A3970118
+Contributed on:
+29 April 2005
+I was evacuated to Chirk somewhere around May 1944 and stayed there until the end of the war. This was just after the V2 rockets had started, so we had lived through the doodlebug period, one of which I had actually seen. It must have been a stray as this was mid afternoon, where they normally didn't arrive until after dark.
+It was a terrifying time of my life as I was then 10 years old so life and death meant something.
+Some of my recollections of the evacuation are understandably a bit hazy, but I remember being taken with a packed suitcase and gas mask, labelled and with packed sandwiches for the journey to one of the local schools. There must have been over a hundred children there with their families to see them off. Nobody knew where we would end up, but we children thought we were going to the seaside somewhere.
+We were piled onto coaches then travelled to London's Paddington Station to board a train. The journey was long, with one fairly lengthy stop, we were told that it was because there was an air raid on.
+We arrived in Chirk early in the evening and were taken by coach to the village hall where tables were laid with sandwiches. Then we had to sit on a raised platform to await some kindly adult to choose us. My elder Brother Harry was a bit tearful and he was picked first, but he insisted that he wouldn't be seperated from me. I recall that they said they were only going to take one child, but quickly agreed to take us both. So began our year with the nicest, kindest couple it was our good fortune to stay with.
+We must have been taken to their house by taxi, but as we got outside the hall a fair haired young lad spoke to Mr and Mrs James saying that he would call for us the next morning, that lad was George Porter. We have met George quite a few times since, in fact he is always our first port of call whenever we have revisited Chirk.
+I can remember waking up the next morning and looking out of the window seeing this great pair of wheels slowly turning, and beyond it a great black mound. This had been Chirk Colliery which by then had been worked out. We would often see the miners gathered a short way down the road going to the nearest working mine at Ruabon. Another thing I remember of that morning was our gas masks being taken from us and being told that we definitely wouldn't need them again. It had been pure bliss to sleep peacefully all night without the sound of guns, bombs or doodlebugs to disturb us.
+George Porter did call for us the following morning, but I cannot remember where we went, quite probably to the recreation ground which was next to the James's house. The 'rec became a favourite playground for all of the children in the near vicinity. There were swings at the bottom end and a see-saw, whilst at the top end were two roundabouts, one open iron structure like a partially opened umbrella without the material and with seats around the bottom part and the struts joined with a bar running around it. The other was a solid round affair shaped like a thick flat cheese with a running board around the bottom. Finally there was a set of parallel bars to swing on. The top end of the 'rec was mainly of short grass which served as a football pitch in the winter, and a cricket pitch in the summer.
+A footpath ran alongside the 'rec, the other side of which were some allotments. In the games of cricket if you were unfortunate enough to hit the ball behind you onto the allotments you scored 6 runs, but were given out.
+The 'rec was where we met other children, notably Heather and Ann Stokes to whom we became very attached. Heather, I have always considered to be my first girlfriend, but it could only last a year, but I didn't know that at the time. Her great friend was Norma Butler whom I have since 'met' through Friends Reunited. Heather I have spoken to on a few occasions on the telephone, but we have at the time of writing not met again.
+One other person we played with was George Rowland whose Father was the local undertaker. It was fascinating to go into his Dad's workshop to see the newly made coffins.
+Chirk is now much changed from that time, but the surrounding countryside is very pretty, and Sunday morning was always a time when Fred James would take us on long walks, usually with George Porte
+
+=== SOURCE: https://www.dailypost.co.uk/news/north-wales-news/evacuees-who-were-made-kings-2911141
+TITLE: The evacuees who were made kings of our castles - North Wales Live
+News
+The evacuees who were made kings of our castles
+HOW families escaping World War II bombs ended up in some of N.Wales most palatial houses
+northwales Bookmark
+Share
+News
+By David Powell Court reporter
+00:00, 27 JUN 2005
+Updated 00:22, 20 APR 2013
+Bookmark
+Get the latest North Wales Live breaking news on WhatsApp
+Our community members are treated to special offers, promotions and adverts from us and our partners. You can check out at any time. More info
+Join us on WhatsApp
+HOW families escaping World War II bombs ended up in some of N.Wales most palatial houses
+VAL Jenkins grew up in a modest home in a city centre where the streets were definitely not paved with gold. Little could she have imagined that the advent of a world war she could scarcely comprehend, would turn her into a bewildered evacuee who would make her home in a fairytale castle.
+But perhaps, once in a lifetime, truth can be stranger than fairytales. And this little girl and her uprooted family found themselves housed in the magnificent 14th Century Chirk Castle, a fortress that had repelled invaders down the ages and would be safe from German bombers attacking her home city of Liverpool.
+So it must have been in a blinking, confused daze that two-and-a-half-year-old Val, clutching her mother Hilda Birch's hand and flanked by her brother Arnold, nine, and sister Sylvia, five, climbed the steps and passed through the imposing doorway.
+Only a few years before the family wouldn't have got passed the front gate and at best been shown the tradesmen's entrance. But Adolf Hitler had turned society on its head and here they were gazing wide-eyed at fabulous paintings and priceless tapestries.
+Bolstered by her mum's stories, Val, who now lives in Widnes, recalls: "Forty evacuees were billeted at Chirk Castle for two or three weeks. Most girls only had a school uniform and one dress and we slept in a room my mum called The Blue Room.
+"I was too young to remember how I felt but my mum told me what she remembered about it. She said the mums pulled a cord, believing it to be for curtains. But a maid appeared and put them in their place by telling them evacuees didn't have the right to summon servants!"
+Val says meal times were a far cry from those around the family table at their Broadgreen home. "We ate in a very large room with a long table. I think it was where the servants ate. The mums helped with the cooking and cleaning there."
+She also recounts how the Liverpudlians' unfamiliarity with country ways led to amusing incidents. "The mums used to go walking. One day they went out and
+tried to return through a field of what they thought were bulls. But they were afraid to cross it so they went all the way back the way they'd come. The maids laughed at them and said the cattle had probably only been inquisitive!"
+Everyone had to do their bit - however reluctantly. "Local residents were asked to open their houses for seven shillings and sixpence per evacuee per week. Some had no choice, if they had a spare room," says Val.
+After two heady weeks at Chirk Castle, the family came back down to earth when they were sent to Tynfedwen Farm, 12 miles south of Chirk. This was to be their home from 1939 to 1941.
+"We loved the farm life and returned for two weeks every year for a holiday. But I wonder how children and parents today would manage if they were taken off as eveacuees not knowing where they would be sent," she says..
+Chirk wasn't the only grand address that evacuees found themselves in. Powis Castle in Welshpool was another temporary billet for children from war-torn England.
+In War of the Unknown Warriors - Memories of Britain 1939-45, by David Souden, which looks at the role played during the conflict by some of the fine houses and castles now in the care of the National Trust, Margaret Gray tells how her school was uprooted from Ashford in Middlesex to Powis Castle.
+The Earl of Powis, as a governor of the Welsh Girls School, had invited the pupils to Powis Castle and the grateful staff duly criss-crossed the country with books and small furniture in cars until term started.
+As for the girls, they loved the change of surroundings - by and large. Margaret's schoolmate Gwyneth Hutchinson remembers: "We arrived in Welshpool to be taxied to Powis Castle, only to find that some of us had to sleep in the bothy (shelter) which had previously been used for the sheep.
+"I had asthma most of the term and had to spend weeks in the dairy house sanatorium knitting squares for the war effort."
+But there were good things about the posting too, she admits. "The beautiful autumn weather, the rutting of the deer in the park, the very steep hill to the castle... these are vivid memories and so are those of the daring escapes to the Pola Cinema."
+Like Chirk and Powis, Newtown House in Dinefwr, Carmarthenshire, is also now a National Trust owned property. It too played its part in the war as a military hospital to treat brave young soldiers.
+Cringingly, manager Paul Faul
+
+=== SOURCE: https://www.dailypost.co.uk/news/north-wales-news/welshmans-home-not-castle-2932383
+TITLE: A Welshman's home is NOT his castle... - North Wales Live
+News
+A Welshman's home is NOT his castle...
+A FAMILY are leaving a historic North Wales castle after 400 years, because there are too many tourists.
+northwales Bookmark
+Share
+News
+By North Wales Live
+02:00, 24 MAR 2004
+Updated 02:08, 20 APR 2013
+Bookmark
+Get the latest North Wales Live breaking news on WhatsApp
+Our community members are treated to special offers, promotions and adverts from us and our partners. You can check out at any time. More info
+Join us on WhatsApp
+A FAMILY are leaving a historic North Wales castle after 400 years, because there are too many tourists.
+And as the Myddleton family pack up their belongings, they are holding an attic sale with a London auction house, which is expected to raise #1m.
+With 80,000 visitors at Chirk Castle every year, the family has taken the heartbreaking decision to leave the ancestral home.
+Guy Myddleton said the volume of tourists has become to much for his two young sons, aged three and five.
+The family have lived in the castle since 1595 but are now moving to a smaller property nearby.
+Part of their private collection is now set to go under the hammer with top auctioneers Christies on June 21.
+The 500 lots are expected to raise #1m.
+Mr Myddleton said: "After long discussions, we have decided with considerable sadness that we must leave our private apartment at Chirk Castle.
+"The Myddleton family has had an unbroken connection with the property since 1595 so this has not been an easy decision.
+"Although the family will no longer be living full-time at the castle we hope to retain one of the towers for occasional use.
+"While we are thrilled that so many people come to visit and enjoy the castle and its grounds, it has become too public and too busy an environ-ment to bring up our young children.
+"We will therefore be moving to a new home later in the year and subsequently have instructed Christie's to arrange to offer a number of works, that are retained in family ownership, in an auction at Chirk in June. "
+A wide range of possessions will be up for auction including furniture, books and silver, valued between #200-#80,000.
+A Christies spokeswoman said: "When the auction is held it will be a chance to purchase a piece of history."
+In 1978 Mr Myddleton's father and grandfather achieved their lifelong aim having the property bought by the state though the National Land Fund.
+It secured the future of the castle. During the next three years, Chirk Castle was under the ownership of the Secretary of State for Wales.
+He supervised a programme of repairs by the Welsh Office. In 1981, the property was conveyed to the National Trust.
+"While it is sad to move and sad to sell, we hope that this auction will provide an opportunity to introduce the rich history of Chirk Castle to a wider audience," said Mr Myddleton.
+"It will also give collectors, both private and institutional, the opportunity to acquire a selection of objects from fine works of art to household mementos."
+Troubled history of Myddleton's mansion
+FIRST built in the 14th century as a defensive structure by Marcher Lord Roger Mortimer, Chirk Castle has had a turbulent history.
+Stability was bestowed on the castle when Sir Thomas Myddleton, a founder of the East India Company, bought it in 1595.
+He transformed it from a formidable fortress into a country mansion.
+Although he resided mainly in London his son lived at the castle with his wife and family.
+It sustained serious structural damage from a parliamentary force in 1659 and underwent a major rebuild.
+In the Victorian era gothic work was introduced at Chirk although no trace of the remodelling survives.
+Lt Col Ririd Myddleton's wanted to restore the castle to an 18th century neo-classical which eradicated the gothic architecture.
+The servants hall was converted in the 1760s from a dining room which was originally built in the 16th Century.
+A dungeon still exists at the castle, a reminder of more turbulent times, and that for some who existed there, life was not quite so pleasant.
+Story Saved
+You can find this story in My Bookmarks. Or by navigating to the user icon in the top right.
+Follow NorthWalesLive
+Facebook X (Twitter)
+Top Stories
+Starmer recognises 'pressure on families' as Iran conflict drives up costs
+UK News
+Oil and gas prices have soared due to Middle East tensions, with government announcing support measures
+List of major Anglesey projects to be kickstarted by £25m Freeport fund
+Anglesey
+UK and Welsh governments and Anglesey council have signed agreement to fire-up Freeport
+The faces of a mum and dad who left their daughter to die 'in immense pain'
+Courts
+Bernita and Alan Davies allowed their daughter Steffie to die 'in the most inhumane way'
+Family of mum battling meningitis in Tenerife make statement on travel insurance
+Abergele
+They have also given an update on the condition of Jade Bird
+Steffie Davies' parents jailed after 'letting her die in the most inhumane way'
+Courts
+Bernita and Alan Davies have been jailed for eight years for all
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.nationaltrust.org.uk/chirk-castle/
+https://www.nationaltrust.org.uk/chirk-castle
+https://www.britishlistedbuildings.co.uk/wa-598-chirk-castle-chirk
+https://www.geograph.org.uk/search.php?i=2767670
+https://www.castlewales.com/chirk.html
+https://www.nationaltrustcollections.org.uk/place/chirk-castle
+https://revistas.jasarqueologia.es/index.php/odjournal/article/view/251
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=598
+https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=56
+https://www.google.com/search?as_eq=wikipedia&q=%22Chirk+Castle%22
+https://www.google.com/search?tbm=nws&q=%22Chirk+Castle%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Chirk+Castle%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Chirk+Castle%22+-wikipedia
+https://scholar.google.com/scholar?q=%22Chirk+Castle%22

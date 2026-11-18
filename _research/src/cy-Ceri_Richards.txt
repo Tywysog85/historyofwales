@@ -1,0 +1,135 @@
+=== SOURCE: https://doi.org/10.1093/ref:odnb/31602 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.getty.edu/vow/ULANFullDisplay?find=&role=&nation=&subjectid=500013550
+TITLE: ULAN Full Record Display (Getty Research)
+ULAN Full Record Display (Getty Research)
+Research Home
+Tools Union List of Artist Names Full Record Display
+Click the icon to view the hierarchy.
+Semantic View ( JSON , JSONLD , RDF , N3/Turtle , N-Triples )
+ID: 500013550
+Page Link: http://vocab.getty.edu/page/ulan/500013550
+Record Type: Person
+Richards, Ceri (Welsh painter, printmaker, and scenographer, 1903-1971)
+Names:
+Richards, Ceri ( preferred , V , index , LC , English-P , NA , U )
+Richards, Ceri ( Dutch-P , NA )
+Ceri Richards ( V , display )
+Richards, Ceri Geraldus ( V )
+Ceri Geraldus Richards ( V )
+ריצ'רדס, סרי ( U , Hebrew-P , NA , U )
+Nationalities:
+British (modern) ( preferred )
+Welsh
+English
+Roles:
+artist ( preferred )
+painter
+printmaker
+scenographer
+sculptor
+Gender: male
+Birth and Death Places:
+Born: Wales (United Kingdom) (country)
+Died: London (Greater London, England, United Kingdom) (inhabited place)
+Related People or Corporate Bodies:
+spouse of ....
+Richards, Frances from 1929
+................
+(English painter, draftsman, and illustrator, 1903-1985) [500009869]
+student of ....
+Meninsky, Bernard
+..................
+(British painter, lithographer, and draftsman, 1891-1950) [500029761]
+List/Hierarchical Position:
+....
+Persons
+........
+Richards, Ceri ( I )
+Biographies:
+(Welsh painter, printmaker, and scenographer, 1903-1971) ..... [ VP Preferred ]
+(British, 1903-1971) ..... [ GRLPA ]
+(British artist, 1903-1971) ..... [ WCP ]
+(British artist, 1903-1971) ..... [ WCI ]
+(British painter, printmaker, 1903-1971) ..... [ BHA ]
+(British artist, 1903-1971) ..... [ WL-Courtauld ]
+(British sculptor, 1903-1971) ..... [ CL-Courtauld ]
+(Welsh painter, 1903-1971) ..... [ Grove Art ]
+(artist, 1903-1971) ..... [ GRL ]
+(British artist, 1903-1971) ..... [ MoMA ]
+(English painter, 1903-1971) ..... [ IMJ ]
+(English painter, 1903-1971) ..... [ RKD ]
+Additional Names:
+Sources and Contributors:
+ריצ'רדס, סרי ........ [ IMJ ]
+........................
+Israel Museum Jerusalem database
+Ceri Geraldus Richards ........ [ VP , WL-Courtauld ]
+.............................................
+Getty Vocabulary Program rules
+Ceri Richards ........ [ MoMA , VP ]
+............................
+Artists, Museum of Modern Art (MoMA) New York (2000-)
+............................
+Getty Vocabulary Program rules
+Richards, Ceri ........ [ GRL Preferred , GRLPA Preferred , Grove Art Preferred , IMJ Preferred , MoMA Preferred , RKD Preferred , VP Preferred , WCI Preferred , WCP Preferred ]
+..............................
+Artists, Museum of Modern Art (MoMA) New York (2000-)
+..............................
+Database for the Witt Checklist of Painters c. 1200-1976 (1978-)
+..............................
+Grove Art artist database (1989-)
+..............................
+Grove Art Online (2003-2008) accessed 26 July 2005
+..............................
+Israel Museum Jerusalem database
+..............................
+Library of Congress Authorities data (n.d.) n 50044897
+..............................
+Library of Congress Authorities online (2002-) n 50044897 accessed 26 July 2005
+..............................
+RKD Artists database (2000-) 66618
+Richards, Ceri Geraldus ........ [ BHA Preferred , CL-Courtauld Preferred , VP , WL-Courtauld Preferred ]
+...............................................
+BHA, Authority file (1973-)
+...............................................
+Witt Library, Authority files
+Subject: ........ [ BHA , CL-Courtauld , Gallery Systems , GRL , GRLPA , Grove Art , IMJ , MoMA , RKD , VP , WCI , WCP , WL-Courtauld ]
+....................
+BHA, Authority file (1973-)
+....................
+Database for the Witt Checklist of Painters c. 1200-1976 (1978-)
+....................
+Gallery Systems (2000-) LOC ID: n50044897
+....................
+Getty Vocabulary Program rules
+....................
+Grove Art artist database (1989-)
+....................
+Grove Art Online (2003-2008) accessed 26 July 2005
+....................
+Israel Museum Jerusalem database
+....................
+Library of Congress Authorities data (n.d.) LOC ID: n50044897
+....................
+Library of Congress Authorities online (2002-) n 50044897 accessed 26 July 2005
+....................
+RILA/BHA (1975-2000)
+....................
+RKD Artists database (2000-) 66618
+....................
+Waters, Dictionary of British Artists 1900-1950 (1975)
+....................
+Wikidata online (2000-) Q5064241
+....................
+Witt Library, Authority files
+The J. Paul Getty Trust
+© 2004 J. Paul Getty Trust
+Terms of Use / Privacy Policy / Contact Us
+
+=== SOURCE: https://www.bbc.co.uk/webarchive/https:%2F%2Fwww.bbc.co.uk%2Fblogs%2Fwales%2Fentries%2Fc5173e34-6f89-3e53-8384-243e2bd373b4 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://catalogo.bne.es/uhtbin/authoritybrowse.cgi?action=display&authority_id=XX1208599 FAILED HTTP Error 404: 
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/

@@ -1,0 +1,64 @@
+=== SOURCE: https://api.parliament.uk/historic-hansard/lords/1966/dec/08/traprain-law-quarrying-operations
+TITLE: TRAPRAIN LAW QUARRYING OPERATIONS (Hansard, 8 December 1966)
+TRAPRAIN LAW QUARRYING OPERATIONS (Hansard, 8 December 1966)
+Search Help
+HANSARD 1803–2005
+→
+1960s
+→
+1966
+→
+December 1966
+→
+8 December 1966
+→
+Lords Sitting
+TRAPRAIN LAW QUARRYING OPERATIONS
+HL Deb 08 December 1966 vol 278 cc1226-7
+1226
+§
+2.2 p.m.
+THE EARL OF HADDINGTON
+My Lords, I beg leave to ask the Question which stands in my name on the Order Paper.
+§
+[The Question was as follows:
+§
+To ask Her Majesty's Government whether, in view of the importance to history and archæology of Traprain Law, East Lothian, they intend to prohibit further quarrying there; and if so, when will the necessary action be taken.]
+§
+LORD HILTON OF UPTON
+My Lords, with the assent of the Ancient Monuments Board for Scotland, the Government will not oppose quarrying operations within the physical limits set by a lease granted in 1938. Any proposal to extend beyond these limits will be opposed.
+THE EARL OF HADDINGTON
+My Lords, I am grateful to the noble Lord for his reply. May I ask him one further question? As I understand that planning permission is required before the new lease can be worked, will he ask his right honourable friend the Secretary of State, whether, when he comes to make his decision, he will bear in mind the appalling disfigurement which this quarry is causing to a very lovely landscape? It is enjoyed by thousands of people, tourists and others, motoring between Scotland and England. This disfigurement can only be further aggravated by further quarrying.
+§
+LORD HILTON OF UPTON
+My Lords, the position is that a 20-year lease was granted to the Council in 1938 to extract road metal. In 1955 the lease was extended to 1989, and a substantial extension of the quarrying area was granted. It is however unlikely that the limits laid down in the 1938 lease will be reached for some years to come. Planning permission would be required before quarrying could take place outside the limits laid down in 1938. I quite
+1227
+agree with the noble Earl about the importance to history and archæology, and also to Scotland, of the Traprain Law. In fact, it is one of the most important archeological sites in the country. The noble Earl can rest assured that the points he has made this afternoon will be borne in mind.
+THE EARL OF HADDINGTON
+My Lords, I am grateful to the noble Lord.
+Back to
+ROYAL NAVY AND ROYAL MARINES: PURCHASED DISCHARGES
+Forward to
+RAIL SERVICES IN WEST'MIDLANDS
+Noticed a typo? | Report other issues | © UK Parliament
+
+=== SOURCE: https://www.britarch.ac.uk/ba/ba57/feat1.html FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.nms.ac.uk/explore-our-collections/stories/scottish-history-and-archaeology/traprain-law-treasure/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://maps.nls.uk/view/00002595 FAILED HTTP Error 405: Not Allowed
+
+=== SOURCE: https://www.scotsplacenames.com/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.heroicage.org/issues/10/fox.html FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.heroicage.org/issues/10/fox-appendix.html FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.charlesclosesociety.org/files/153Meridians.pdf FAILED HTTP Error 404: Not Found
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.romanmap.com/htm/nomina/Curia.htm
+https://libmma.contentdm.oclc.org/cdm/ref/collection/p15324coll10/id/156533
+https://web.archive.org/web/20110927025254/http://www.romanmap.com/htm/nomina/Curia.htm
+https://artsandculture.google.com/exhibit/scotland-s-early-silver/zwIyCejF3OgyIQ?hl=en
+https://www.nli.org.il/en/authorities/987007579092605171

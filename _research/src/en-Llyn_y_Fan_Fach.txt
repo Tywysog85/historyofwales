@@ -1,0 +1,11 @@
+=== SOURCE: https://www.sacred-texts.com/neu/celt/wfb/wfb03.htm FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.llandeilo.net/panorama.php?label=Llyn%20Y%20Fan%20Fach FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.geograph.org.uk/search.php?i=2732136 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20110723044113/http://www.llandeilo.net/panorama.php?label=Llyn%20Y%20Fan%20Fach FAILED <urlopen error timed out>
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://dyfedarchaeology.org.uk/ww1/conscientiousobjectors/conscientiousobjectorsleaflet.pdf
+https://dyfedarchaeology.org.uk/ww1/conscientiousobjectors/Education%20resources%20-%20English/Worksheets/Conscientious%20Objectors%20-%20Llyn%20y%20Fan%20water%20scheme.pdf

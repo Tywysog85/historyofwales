@@ -1,0 +1,551 @@
+=== SOURCE: https://www.coflein.gov.uk/en/site/400220/details/ST+MYLLIN'S+CHURCH,+LLANFYLLIN/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.coflein.gov.uk/pdf/CPG365/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20160304052910/http://www.coflein.gov.uk/pdf/CPG365/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://coflein.gov.uk/en/site/32054/ FAILED The read operation timed out
+
+=== SOURCE: https://cylchgronau.llyfrgell.cymru/view/1264487/1271700/45#?cv=45&m=37&xywh=-2992,-226,9001,4508 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/acompendiumiris00webbgoog
+TITLE: A compendium of Irish biography: comprising sketches of distinguished Irishmen, and of eminent persons connected with Ireland by office or by their writings : Webb, Alfred John : Free Download, Borrow, and Streaming : Internet Archive
+A compendium of Irish biography: comprising sketches of distinguished Irishmen, and of eminent persons connected with Ireland by office or by their writings
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+A compendium of Irish biography: comprising sketches of distinguished Irishmen, and of eminent persons connected with Ireland by office or by their writings
+by
+Webb, Alfred John
+Publication date
+1878
+Publisher
+Dublin, M.H. Gill & son
+Collection
+americana
+Book from the collections of
+Harvard University
+Language
+English
+Item Size
+431.3M
+Book digitized by Google from the library of Harvard University and uploaded to the Internet Archive by user tpb.
+"Authorities": p. 590-598
+Addeddate
+2008-03-19 16:57:54
+Copyright-region
+US
+Foldoutcount
+0
+Identifier
+acompendiumiris00webbgoog
+Identifier-ark
+ark:/13960/t1dj5fs59
+Lccn
+04032973
+Ocr_converted
+abbyy-to-hocr 1.1.7
+Ocr_module_version
+0.0.13
+Openlibrary_edition
+OL6948426M
+Openlibrary_work
+OL7847051W
+Page_number_confidence
+96
+Page_number_module_version
+1.0.5
+Pages
+614
+Pdf_module_version
+0.0.25
+Possible copyright status
+NOT_IN_COPYRIGHT
+Scandate
+20070326
+Scanner
+google
+Source
+http://books.google.com/books?id=YLQAAAAAYAAJ&oe=UTF-8
+Worldcat (source edition)
+3444038
+Year
+1878
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+3,493
+Views
+3
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+PDF WITH TEXT download
+download 1 file
+SINGLE PAGE PROCESSED TIFF ZIP download
+download 1 file
+TORRENT download
+download 20 Files
+download 8 Original
+SHOW ALL
+IN COLLECTIONS
+Uploaded by
+Unknown
+on March 19, 2008
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/acompendiumiris00webbgoog/page/n350
+TITLE: A compendium of Irish biography: comprising sketches of distinguished Irishmen, and of eminent persons connected with Ireland by office or by their writings : Webb, Alfred John : Free Download, Borrow, and Streaming : Internet Archive
+A compendium of Irish biography: comprising sketches of distinguished Irishmen, and of eminent persons connected with Ireland by office or by their writings
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+A compendium of Irish biography: comprising sketches of distinguished Irishmen, and of eminent persons connected with Ireland by office or by their writings
+by
+Webb, Alfred John
+Publication date
+1878
+Publisher
+Dublin, M.H. Gill & son
+Collection
+americana
+Book from the collections of
+Harvard University
+Language
+English
+Item Size
+431.3M
+Book digitized by Google from the library of Harvard University and uploaded to the Internet Archive by user tpb.
+"Authorities": p. 590-598
+Addeddate
+2008-03-19 16:57:54
+Copyright-region
+US
+Foldoutcount
+0
+Identifier
+acompendiumiris00webbgoog
+Identifier-ark
+ark:/13960/t1dj5fs59
+Lccn
+04032973
+Ocr_converted
+abbyy-to-hocr 1.1.7
+Ocr_module_version
+0.0.13
+Openlibrary_edition
+OL6948426M
+Openlibrary_work
+OL7847051W
+Page_number_confidence
+96
+Page_number_module_version
+1.0.5
+Pages
+614
+Pdf_module_version
+0.0.25
+Possible copyright status
+NOT_IN_COPYRIGHT
+Scandate
+20070326
+Scanner
+google
+Source
+http://books.google.com/books?id=YLQAAAAAYAAJ&oe=UTF-8
+Worldcat (source edition)
+3444038
+Year
+1878
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+3,493
+Views
+3
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+PDF WITH TEXT download
+download 1 file
+SINGLE PAGE PROCESSED TIFF ZIP download
+download 1 file
+TORRENT download
+download 20 Files
+download 8 Original
+SHOW ALL
+IN COLLECTIONS
+Uploaded by
+Unknown
+on March 19, 2008
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/stream/livesofbritishsa03bariuoft#page/489/mode/2up/
+TITLE: The lives of the British Saints : the Saints of Wales and Cornwall and such Irish Saints as have dedications i n Britain : Baring-Gould, S. (Sabine), 1834-1924 : Free Download, Borrow, and Streaming : Internet Archive
+(opened as https://archive.org/details/livesofbritishsa03bariuoft?view=theater)
+The lives of the British Saints : the Saints of Wales and Cornwall and such Irish Saints as have dedications i n Britain
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The lives of the British Saints : the Saints of Wales and Cornwall and such Irish Saints as have dedications i n Britain
+by
+Baring-Gould, S. (Sabine), 1834-1924
+Publication date
+1907-1911
+Topics
+Christian saints -- Wales , Christian saints -- England Cornwall (County) , Christian saints -- Ireland , England -- Ecclesiastical history , genealogy
+Publisher
+London : For the honourable Society of Cymmrodorion by C.J. Clark
+Collection
+pimslibrary ; toronto ; university_of_toronto
+Contributor
+PIMS - University of Toronto
+Language
+English
+Volume
+3
+Item Size
+1.3G
+Vol. 1. A-B -- Vol. 2. C-E -- Vol. 3. F-M -- Vol. N-Z
+26 27
+Addeddate
+2007-03-22 18:11:05
+Bookplateleaf
+4
+Call number
+119897-9
+Camera
+1Ds
+Copyright-evidence
+Evidence reported by andrea@archive.org for item livesofbritishsa03bariuoft on March 22, 2007: no visible notice of copyright; stated date is 1911.
+Copyright-evidence-date
+20070322181032
+Copyright-evidence-operator
+andrea@archive.org
+Copyright-region
+US
+External-identifier
+urn:oclc:record:1048788923
+Foldoutcount
+0
+Identifier
+livesofbritishsa03bariuoft
+Identifier-ark
+ark:/13960/t6348jb78
+Lcamid
+319253
+Lccn
+08011526
+Ocr_converted
+abbyy-to-hocr 1.1.11
+Ocr_module_version
+0.0.14
+Page_number_confidence
+97
+Page_number_module_version
+1.0.5
+Pages
+572
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+500
+Rcamid
+332491
+Scandate
+20070322231016
+Scanner
+ias5
+Scanningcenter
+uoft
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+17,966
+Views
+22
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SCRIBE SCANDATA ZIP download
+download 1 file
+SINGLE PAGE LIBRARY JP2 ZIP download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+SINGLE PAGE PURE JP2 ZIP download
+download 1 file
+SINGLE PAGE RAW JP2 ZIP download
+download 1 file
+TORRENT download
+download 27 Files
+download 13 Original
+SHOW ALL
+IN COLLECTIONS
+PIMS - University of Toronto
+University of Toronto
+Uploaded by
+andrea@archive.org
+on March 22, 2007
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://llanfyllin-tc.gov.wales/about/
+TITLE: About – Cyngor Tref Llanfyllin Town Council
+About Your Council
+Working together to serve our community through open, transparent, and accountable local democracy.
+16
+Councillors
+4
+Committees
+0
+Wards
+0
+Political Groups
+About Your Council
+Your Council is the local authority responsible for providing a wide range of public services to residents and businesses in our area. As a democratically elected body, we are accountable to the people we serve and committed to open, transparent governance.
+Our Values
+Transparency:
+Open decision-making and public access to information
+Accountability:
+Answerable to residents for our decisions and actions
+Integrity:
+Ethical conduct and honest public service
+Inclusivity:
+Representing and serving all members of our community
+How Local Democracy Works
+Elections
+Councillors are elected by residents to represent their local ward. Elections typically take place every four years, with councillors serving the community and making decisions on their behalf.
+Council Meetings
+Full Council meetings bring all councillors together to debate major issues, approve budgets, and make key decisions. These meetings are open to the public and webcast live.
+Committees
+Specialist committees focus on specific areas such as planning, licensing, and scrutiny. Councillors with relevant expertise or interest serve on these committees to ensure detailed consideration of issues.
+Decision Making
+Decisions are made through debate and voting. All decisions, along with the reasoning behind them, are recorded and published. This ensures transparency and allows residents to hold their council accountable.
+What This Website Provides
+This democratic services portal gives you access to:
+Meetings
+Agendas, minutes, and webcasts
+Councillors
+Find and contact your representatives
+Committees
+Membership and meeting schedules
+Decisions
+Browse council decisions
+Petitions
+Start or sign a petition
+Consultations
+Have your say on local issues
+Get Involved
+There are many ways you can participate in local democracy:
+1
+Attend Public Meetings
+Council and committee meetings are open to the public. Check our calendar for upcoming meetings and attend in person or watch live online.
+2
+Submit Questions
+You can submit questions to be asked at council meetings. Contact Democratic Services for more information on how to do this.
+3
+Start or Sign Petitions
+Petitions are a powerful way to bring issues to the council's attention. Create your own petition or sign existing ones on topics you care about.
+4
+Respond to Consultations
+When the council is considering changes that affect you, we want to hear your views. Participate in consultations to shape local decisions.
+5
+Contact Your Councillor
+Your local councillor is there to represent you. Find your ward councillor and get in touch with any concerns or issues affecting your community.
+Contact Us
+Democratic Services
+Quick Links
+Contact Form
+Accessibility Statement
+Privacy Policy
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.cpat.org.uk/projects/longer/llanymyn/llanym.htm
+https://www.cpat.org.uk/ycom/mont/llanfyllin.pdf
+https://doi.org/10.1093%2Fref:odnb%2F21209
+https://doi.org/10.1093%2Fref:odnb%2F101155
+https://doi.org/10.1093%2Fgmo%2F9781561592630.article.o003818
+https://www.bbc.co.uk/news/av/uk-wales-mid-wales-30167814
+https://www.theguardian.com/environment/2014/mar/08/welsh-town-llanfyllin-lonely-tree-winds-hurricane
+https://www.walesonline.co.uk/news/wales-news/wales-majestic-lonely-tree-died-9398931
+https://www.estyn.gov.uk/download/publication/81654.3/inspection-reportllanfyllin-high-schooleng2009/
+https://www.electionscentre.co.uk/wp-content/uploads/2015/06/Powys-1995-2012.pdf
+https://www.mocavo.co.uk/Lives-of-the-English-Saints-St-Gilbert-Prior-of-Sempringham-Volume-3/527392/459
+https://www.roman-britain.org/places/caersws.htm
+https://web.archive.org/web/20070401114019/http://www.roman-britain.org/places/caersws.htm
+https://www.britishlistedbuildings.co.uk/wa-8633-st-myllin-s-well-coed-y-llan-llanfyllin#.VTFEBJP5d-4
+https://www.cpat.demon.co.uk/projects/longer/churches/montgom/16860.htm
+https://www.mathrafal.org/parishes/myllin.htm
+https://www.cofiadurcahcymru.org.uk/arch/query/page.php?watprn=CPAT1476&dbname=cpat&tbname=core
+https://www.britishlistedbuildings.co.uk/wa-8641-cruck-barn-at-rhosfawr-cwm-nant-fyllon-lla#.VTfC2ZP5d-4
+https://www.britishlistedbuildings.co.uk/wa-8627-the-hall-vine-square-llanfyllin#.VTFEEZP5d-4
+https://www.bodfachtrust.org.uk/history_of_bodfach_hall.php
+https://www.golfsmissinglinks.co.uk/index.php/wales-64/1054-llanfyllin-golf-club-powys
+https://history.powys.org.uk/school1/llanfyllin/workmenu.shtml
+https://www.the-workhouse.org.uk/
+https://www.northwales.co.uk/features/workhouse-festival-llanfyllin-powys/
+https://www.genuki.org.uk/big/wal/MGY/Llanfyllin/Gaz1868.html
+https://web.archive.org/web/20160321234154/http://www.mocavo.co.uk/Lives-of-the-English-Saints-St-Gilbert-Prior-of-Sempringham-Volume-3/527392/459
+https://www.countytimes.co.uk/news/local/llanfyllin/19384269.delight-llanfyllin-bus-route-restored/
+https://www.countytimes.co.uk/news/19484426.celebration-renovation-works-completed-landmark-powys-building/
+https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=365
+https://web.archive.org/web/20090606165751/http://www.northwales.co.uk/features/workhouse-festival-llanfyllin-powys/
+https://www.efestivals.co.uk/festivals/workhouse
+https://www.bordercountiesadvertizer.co.uk/news/llanfyllin/18882846.ramsays-rise-llanfyllin-school-field-chelsea-backroom-staff/
+https://www.workhouses.org.uk/Llanfyllin/
+https://wikipedialibrary.wmflabs.org/partners/88/
+https://geoportal.statistics.gov.uk/datasets/0cd6a948e8fe4b8bbce3d86fd07a00f9_0/explore?filters=eyJQQVIyNE5NIjpbIkxsYW5meWxsaW4iXX0%3D&location=52.763480,-3.295777,13
+https://www.visionofbritain.org.uk/unit/10151892
+https://www.nomisweb.co.uk/sources/census_2001_ks
+https://www.nomisweb.co.uk/sources/census_2011_ks/report?compare=W04000305
+https://www.nomisweb.co.uk/sources/census_2021_pp

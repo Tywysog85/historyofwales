@@ -1,0 +1,52 @@
+=== SOURCE: https://teamwales.net/ FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.britishnewspaperarchive.co.uk/viewer/bl/0000272/19580512/426/0008 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.britishnewspaperarchive.co.uk/viewer/bl/0002134/19580605/564/0025 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.commonwealthsport.com/nations/wales
+TITLE: Wales
+Wales
+Commonwealth Games Wales
+Email: helen.phillips@teamwales.cymru
+Website: teamwales.cymru
+Twitter: TeamWales
+Instagram: team_wales
+Facebook: teamwales.cymru
+Address: Commonwealth Games Wales Office, Lower Glyntaf, University of South Wales, Glyntaf, Pontypridd, CF37 4BD
+Phone: +44 1443 483009
+Chair: Gareth Davies
+President: Helen M Phillips MBE
+CEO: Rebecca Edwards-Symmons
+Wales (Cymru) is bordered by England to the east and the Irish Sea and Atlantic Ocean to the west and south west.
+Wales made their Commonwealth Games debut in Hamilton in 1930 and are one of only six nations to have taken part in every Games since that time.
+Having made their debut in the inaugural Games with 3 medals it was the 1938 gathering in Sydney that brought its first gold, athletics and boxing providing the honours. The capital city of Cardiff hosted the Games in 1958 and the home gold medal hero was Howard Winstone who won the men's bantamweight division in the boxing ring.
+At the 2006 Games in Melbourne Team Wales, captained by one of the world's leading paralympians, Dame Tanni Grey-Thompson, enjoyed a haul of 19 medals. Their best ever performance was at the 2014 Games in Glasgow where they won 36 medals including 5 golds.
+Since Wales cannot compete at the Olympic Games as a separate nation, the Commonwealth Games provides Wales with its only opportunity to compete in a major international multi-sport event. Wales' participation in the Games is organised by Commonwealth Games Wales.
+news
+Sat 25 Jul 2026
+Glasgow opens new doors across the Commonwealth
+Glasgow opens new doors across the Commonwealth
+Countries and athletes stepped into new territory across the Commonwealth Games on the second day of competition at Glasgow 2026.
+Read now
+news
+Thu 20 Jun 2024
+Athletes elect their peers to the Athletes’ Advisory Commission
+Athletes elect their peers to the Athletes’ Advisory...
+The CGF Athletes’ Advisory Commission elections took place in May and for the very first time, the new members have been elected by athletes from across the Commonwealth. This is an important and positive step, consistent with the CGF’s strategy to place Athletes at the heart of Commonwealth Sport.
+Read now
+label.contents.noContent.title
+Please reset the filters or choose another selection
+Load more
+
+=== SOURCE: https://web.archive.org/web/20211115055851/https://thecgf.com/results/games/3034/71/all FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20211026083502/https://thecgf.com/results/games/3034 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.britishnewspaperarchive.co.uk/viewer/bl/0000104/19580718/220/0013 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.britishnewspaperarchive.co.uk/viewer/bl/0002891/19580719/022/0022 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.britishnewspaperarchive.co.uk/viewer/bl/0000104/19580609/266/0014 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://thecgf.com/results/games/3034/71/all FAILED HTTP Error 404: Not Found

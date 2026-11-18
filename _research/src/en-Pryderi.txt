@@ -1,0 +1,273 @@
+=== SOURCE: https://www.lib.rochester.edu/camelot/annwn.htm FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.celtic-twilight.com/camelot/skene/book_taliessin_xiv.htm FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>
+
+=== SOURCE: https://www.ancienttexts.org/library/celtic/ctexts/bbc19.html
+TITLE: The Stanzas of the Graves
+The Stanzas of the Graves
+The Stanzas of the Graves
+The Black Book of Carmarthen XIX
+T he graves which the rain bedews?
+Men that were not accustomed to afflict me:--
+Cerwyd, and Cywryd, and Caw.
+The graves which the thicket covers?
+They would not succumb without avenging themselves:--
+Gwryen, Moriel, and Morial.
+The graves which the shower bedews?
+Men that would not succumb stealthily
+Gwynn, and Gwrien, and Gwriad.
+The grave of Tydain, father of the Muse, 1 in the region of Bron Aren:
+Where the wave makes a sullen sound
+The grave of Dylan 2 in Llan Beuno.
+The grave of Ceri Gledyvhir, in the region of Hen Eglwys,
+In a rugged steep place
+Tarw Torment in the enclosure of Corbre.
+The grave of Seithenhin 3 the weak-minded
+Between Caer Cenodir and the shore
+Of the great sea and Cinran.
+In Aber Gwenoli is the grave of Pryderi, 4
+Where the waves beat against the land
+In Carrawg is the grave of Gwallawg Hir.
+The grave of Gwalchmai 5 is in Peryddon,
+Where the ninth wave 6 flows:
+The grave of Cynon is in Llan Badarn.
+The grave of Gwrwawd the honourable is
+In a lofty region: in a lowly place of repose,
+The grave of Cynon the son of Clydno Eiddyn. 7
+The grave of Rhun the son of Pyd is by the river Ergryd,
+In a cold place in the earth.
+The grave of Cynon is in Ryd Reon.
+Whose is the grave beneath the hill?
+The grave of a man mighty in the conflict--
+The gravc of Cynon the son of Clydno Eiddyn.
+The grave of the son of Osvran is in Carnlan,
+After many a slaughter
+The graveof Bedwyr 8 is in Gallt Tryvan.
+The grave of Owain ab Urien 9 in a secluded part of the world,
+Under the sod of Llan Morvael;
+In Abererch, that of Rhydderch Hael. 10
+After wearing dark-brown clothes, and red, and splendid,
+And riding magnificent steeds with sharp spears,
+In Llan Heledd 11 is the grave of Owain.
+After wounds and bloody plains,
+And wearing harness and riding white horses,
+This, even this, is the grave of Cynddylan. 12
+Who owns the grave of good connections?
+He who would attack Lloegir 13 of the compact host--
+The grave of Gwen, the son of Llywarch Hen, 14 is this.
+Whose is the grave in the circular space,
+Which is covered by the sea and the border of the valley?
+The grave of Meigen, son of Rhun, 15 the ruler of a hundred.
+Whose is the grave in the island,
+Which is covered by the sea with a border of tumult?
+The grave of Meigen, the son of Rhun, the ruler of a court
+Narrow is the grave and long,
+With respect to many long every way
+The grave of Meigen, the son of Rhun, the ruler of right.
+The grave of the three serene persons on an elevated hill,
+In the valley of Gwynn Gwynionawg--
+Mor, and Meilyr, and Madawg.
+The grave of Madawg, the splendid bulwark
+In the meeting of contention, the grandson of Urien,
+The best son to Gwyn of Gwynlliwg.
+The grave of Mor, the magnificent, immovable sovereign,
+The foremost pillar in the conflict,
+The son of Peredur Penwedig. 16
+The grave of Meilyr Malwynawg of a sullenly-disposed mind.
+The hastener of a fortunate career,
+Son to Brwyn of Brycheinawg.
+Whose is the grave in Ryd Vaen Ced
+With its head in a downward direction?
+The grave of Rhun, the son of Alun Dywed.
+The grave of Alun Dywed in his own region,
+Away lie would not retreat from a difficulty--
+The son of Meigen, it was well when he was born.
+The grave of Llia the Gwyddel is in the retreat of Ardudwy,
+Under the grass and withered leaves;
+The grave of Epynt is in the vale of Gewel.
+The Grave of Dywel, thc son of Erbin, 17 is in the plain of Caewaw
+He would not be a vassal to a king;
+Blameless, he would not shrink from battle.
+The Grave of Gwrgi, 18 a hero and a Gwyndodian lion;
+And the grave of Llawr, the regulator of hosts.
+In the upper part of Gwanas the men are!
+The long graves in Gwanas--
+Their history is not had,
+Whose they are and what their deeds.
+There has been the family of Oeth and Anoeth 19 --
+Naked are their men and their youth--
+Let him who seeks for them dig in Gwanas.
+The grave of Llwch Llawengin 20 is on the river Cerddenin,
+The head of the Saxons of the district of Erbin;
+He would not be three months without a battle.
+The graves in the Long Mountain--
+Multitudes well know it--
+Are the graves of Gwryen, Gwryd Engwawd, and Llwyddawg the son of Lliwelydd.
+Who owns the grave in the mountain?
+One who marshalled armies--
+It is the grave of Ffyrnvwel, the son of Hyvlydd.
+Whose grave is this? The grave of Eiddiwlch the Tall,
+In the upland of Pennant Twrch,
+The son of Arthan, accustomed to slaughter.
+The grave of Llew Llawgyffes 21 under the protection of the sea,
+With which he was familiar
+He was a man that never gave the truth to any one.
+The grave of Beidawg the Ruddy in the vicinity of Riw Llyvnaw;
+The grave of Lluosgar in Ceri;
+And at Ryd Bridw the grave of Omni.
+Far his turmoil and his seclusion
+The sod of Machawe conceals him;
+Long the lamentations for the prowess of Beidawg the Ruddy.
+Far his turmoil and his fame--
+The sod of Machawe is upon him--
+This is Beidawg the Ruddy, the son of Einyr Llydaw.
+The grave of a monarch of Prydain is in 
+
+=== SOURCE: https://scholar.google.com/scholar?q=%22Pryderi%22
+TITLE: Verifying...
+(opened as https://www.google.com/sgsync?url=https%3A%2F%2Fscholar.google.com%2Fscholar%3Fq%3D%2522Pryderi%2522%26ntpr%3D&sig=1794946498_AUjE6Y5B4uxGut9ikQAlVSsWHgy79xfEeMcqDlDdtVXAFxG8RA&sg_fe=scife)
+Verifying... Verifying your request...
+Please wait while we verify your session.
+
+=== SOURCE: https://www.maryjones.us/ctexts/t30w.html
+TITLE: Preiddeu Annwn
+Preiddeu Annwn
+Preiddeu Annwn
+Llyfyr Taliesin XXX
+G olychaf wledic pendeuic gwlat ri.
+py ledas y pennaeth dros traeth mundi.
+bu kyweir karchar gweir yg kaer sidi.
+trwy ebostol pwyll a phryderi.
+Neb kyn noc ef nyt aeth idi.
+yr gadwyn trom las kywirwas ae ketwi.
+A rac preidu annwfyn tost yt geni.
+Ac yt urawt parahawt yn bardwedi.
+Tri lloneit prytwen yd aetham ni idi.
+nam seith ny dyrreith o gaer sidi.
+N eut wyf glot geinmyn cerd ochlywir.
+yg kaer pedryuan pedyr ychwelyt.
+yg kynneir or peir pan leferit.
+O anadyl naw morwyn gochyneuit.
+Neu peir pen annwfyn pwy y vynut.
+gwrym am y oror a mererit.
+ny beirw bwyt llwfyr ny ry tyghit.
+cledyf lluch lleawc idaw rydyrchit.
+Ac yn llaw leminawc yd edewit.
+A rac drws porth vffern llugyrn lloscit.
+A phan aetham ni gan arthur trafferth lethrit.
+nam seith ny dyrreith o gaer vedwit.
+N eut wyf glot geinmyn kerd glywanawr.
+yg kaer pedryfan ynys pybyrdor
+echwyd a muchyd kymyscetor
+gwin gloyw eu gwirawt rac eu gorgord.
+Tri lloneit prytwen yd aetham ni ar vor.
+nam seith ny dyrreith o gaer rigor.
+N y obrynafi lawyr llen llywyadur
+tra chaer wydyr ny welsynt wrhyt arthur.
+Tri vgeint canhwr a seui ar y mur.
+oed anhawd ymadrawd ae gwylyadur.
+tri lloneit prytwen yd aeth gan arthur.
+nam seith ny dyrreith o gaer golud.
+N y obrynaf y lawyr llaes eu kylchwy
+ny wdant wy py�dyd peridyd pwy.
+py awr ymeindyd y ganet cwy.
+Pwy gwnaeth ar nyt aeth doleu defwy.
+ny wdant wy yr ych brych bras y penrwy.
+seith vgein kygwng yny aerwy.
+A phan aetham ni gan arthur auyrdwl gofwy.
+nam seith ny dyrreith o gaer vandwy.
+N y obrynafy lawyr llaes eu gohen.
+ny wdant py dyd peridyd pen.
+Py awr ymeindyd y ganet perchen.
+Py vil a gatwant aryant y pen.
+Pan aetham ni gan arthur afyrdwl gynhen.
+nam seith ny dyrreith o gaer ochren.
+M yneich dychnut val cunin cor.
+gyfranc udyd ae gwidanhor.
+Ae vn hynt gwynt ae vn dwfyr mor.
+Ae vn vfel tan twrwf diachor.
+Myneych dychnut val bleidawr.
+o gyfranc udyd ae gwidyanhawr
+ny wdant pan yscar deweint a gwawr.
+neu wynt pwy hynt pwy y rynnawd.
+py va diua py tir a plawd.
+bet sant yn�diuant a bet allawr.
+Golychaf y wledic penefic mawr.
+na bwyf trist crist am gwadawl.
+
+=== SOURCE: https://www.maryjones.us/ctexts/t30.html
+TITLE: The Raid on the Otherworld
+The Raid on the Otherworld
+The Raid on the Otherworld
+The Book of Taliesin XXX.
+From The Four Ancient Books of Wales
+I WILL praise the sovereign, supreme king of the land,
+Who hath extended his dominion over the shore of the world.
+Complete was the prison of Gweir in Caer Sidi,
+Through the spite of Pwyll and Pryderi.
+No one before him went into it.
+The heavy blue chain held the faithful youth,
+And before the spoils of Annwvn woefully he sings,
+And till doom shall continue a bard of prayer.
+Thrice enough to fill Prydwen, we went into it;
+Except seven, none returned from Caer Sidi
+A m I not a candidate for fame, if a song is heard?
+In Caer Pedryvan, four its revolutions;
+In the first word from the cauldron when spoken,
+From the breath of nine maidens it was gently warmed.
+Is it not the cauldron of the chief of Annwvn? What is its intention?
+A ridge about its edge and pearls.
+It will not boil the food of a coward, that has not been sworn,
+A sword bright gleaming to him was raised,
+And in the hand of Lleminawg it was left.
+And before the door of the gate of Uffern [hell] the lamp was burning.
+And when we went with Arthur; a splendid labour,
+Except seven, none returned from Caer Vedwyd.
+A m I not a candidate for fame with the listened song
+In Caer Pedryvan, in the isle of the strong door?
+The twilight and pitchy darkness were mixed together.
+Bright wine their liquor before their retinue.
+Thrice enough to fill Prydwen we went on the sea,
+Except seven, none returned from Caer Rigor.
+I shall not deserve much from the ruler of literature,
+Beyond Caer Wydyr they saw not the prowess of Arthur.
+Three score Canhwr stood on the wall,
+Difficult was a conversation with its sentinel.
+Thrice enough to fill Prydwen there went with Arthur,
+Except seven, none returned from Caer Golud.
+I shall not deserve much from those with long shields.
+They know not what day, who the causer,
+What hour in the serene day Cwy was born.
+Who caused that he should not go to the dales of Devwy.
+They know not the brindled ox, thick his head-band.
+Seven score knobs in his collar.
+And when we went with Arthur of anxious memory,
+Except seven, none returned from Caer Vandwy.
+I shall not deserve much from those of loose bias,
+They know not what day the chief was caused.
+What hour in the serene day the owner was born.
+What animal they keep, silver its head.
+When we went with Arthur of anxious contention,
+Except seven, none returned from Caer Ochren.
+M onks congregate like dogs in a kennel,
+From contact with their superiors they acquire knowledge,
+Is one the course of the wind, is one the water of the sea?
+Is one the spark of the fire, of unrestrainable tumult?
+Monks congregate like wolves,
+From contact with their superiors they acquire knowledge.
+They know not when the deep night and dawn divide.
+Nor what is the course of the wind, or who agitates it,
+In what place it dies away, on what land it roars.
+The grave of the saint is vanishing from the altar-tomb.
+I will pray to the Lord, the great supreme,
+That I be not wretched. Christ be my portion.
+This is that most famous of poems, the "Prieddu Annwn,"
+wherein only Arthur and his seven warriors raid Annwfn (the Otherworld) for a
+magic cauldron. It stands as a sort of mid-way point between The
+Mabinogi's Cauldron of Regeneration, and the Holy Grail.
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.google.com/search?as_eq=wikipedia&q=%22Pryderi%22
+https://www.google.com/search?tbm=nws&q=%22Pryderi%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Pryderi%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Pryderi%22+-wikipedia

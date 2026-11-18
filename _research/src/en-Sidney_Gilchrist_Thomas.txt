@@ -1,0 +1,135 @@
+=== SOURCE: https://biography.wales/article/s-THOM-GIL-1850
+TITLE: THOMAS, SIDNEY GILCHRIST (1850 - 1885), metallurgist and inventor | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-THOM-GIL-1850.html)
+THOMAS, SIDNEY GILCHRIST (1850 - 1885), metallurgist and inventor | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+THOMAS, SIDNEY GILCHRIST (1850 - 1885), metallurgist and inventor
+Name: Sidney Gilchrist Thomas
+Date of birth: 1850
+Date of death: 1885
+Parent: Melicent Thomas (née Gilchrist)
+Parent: William Thomas
+Gender: Male
+Occupation: metallurgist and inventor
+Area of activity: Business and Industry; Engineering, Construction, Naval Architecture and Surveying; Science and Mathematics
+Author: William Llewelyn Davies
+Born 16 April 1850 at Canonbury, London, son of William Thomas (1808 - 1867), a Welshman in the solicitors' department of the Inland Revenue office, London, and his wife Melicent (Gilchrist); for the connection of William Thomas with the parish of Llanafan, Cardiganshire (and other parts of Wales), see the biography by the inventor ' sister, Lilian Gilchrist Thompson, and the Cambrian News article cited in the bibliography below. Educated at Dulwich College which, however, he had to leave at the age of 17 because of the death of his father, he began to earn his livelihood as teacher in an Essex school and afterwards (from 1867) as clerk at Marlborough Street (London) Police Court; a little later he was transferred to the Thames Police Court. This clerkship he continued to hold for many years, devoting his evenings and most of his other leisure to attending science classes and to experimentation in an endeavour, from about 1870, to discover a method of de-phosphorising the pig-iron which was used in the manufacture of steel in the Bessemer 'converter.' In both the Bessemer and Siemens-Martin processes, owing to the lack of a method of de-phosphorising the pig-iron which was used, the resultant steel was brittle; Sir Henry Bessemer and other experimentalists spent years in an attempt to overcome the difficulty. Towards the end of 1875 Thomas succeeded in reaching a provisional solution (details in D.N.B. ). He communicated the details to his cousin Percy Gilchrist, then chemist to a large iron-works at Blaenavon, Monmouth, and both men conducted further experiments. In 1878 Thomas announced at a meeting of the Iron and Steel Institute of Great Britain 'that he had successfully dephosphorised iron in the Bessemer converter.' He took out his first patent in May of that year, and others subsequently. The solution was immediately made use of both in Great Britain and abroad with the result that there was a large increase in steel production. There was, however, a large increase in the production of the 'slag' that was formed in the 'converter' during the process of steel making and Thomas discovered, after experimentation, that this 'slag' which, because his process came to be known as 'basic,' came itself to be known as 'basic slag,' was a most useful soil fertiliser. The inventor who, in 1879, had resigned his clerkship and had, as the result of his invention and the commercial use of the 'basic slag,' become very rich, found, however, that his health had been undermined and the remaining few years of his short life were spent largely in the pursuit of health. He died at Paris, 1 February 1885, and was buried at Passy. He was unmarried. The large fortune which he had accumulated was left by him on trust to his sister to be devoted, as to the greater part of it, for philanthropic purposes.
+Author
+Sir William Llewelyn Davies , (1887 - 1952)
+Sources
+Oxford Dictionary of National Biography
+R. W. Burnie, Memoir and Letters of Sidney Gilchrist Thomas, inventor (London 1891), 1891
+Lilian Gilchrist Thompson (née Thomas), Sidney Gilchrist Thomas An Invention and its Consequences (London 1940)
+The Times , 15 April 1950
+R. Osborne Jones, 'Noted Inventor … Cardiganshire man's remarkable career,' in The Cambrian News and Merionethshire Standard , 12 May 1950
+Further Reading
+Wikipedia Article: Sidney Gilchrist Thomas
+Additional Links
+VIAF: 40171429
+Wikidata: Q1353340
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC-RUU/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Davies, W. Ll., (1959). THOMAS, SIDNEY GILCHRIST (1850 - 1885), metallurgist and inventor. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-THOM-GIL-1850
+Copy to Clipboard
+-->
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/d1730909-479d-432a-9f4c-72a30f737ac2 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.iom3.org/ndms FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.questia.com/read/808906/history-of-the-british-steel-industry FAILED <urlopen error timed out>
+
+=== SOURCE: https://data.bibliotheken.nl/id/thes/p098865579
+TITLE: Thomas, Sidney Gilchrist (1850-1885) - KB-data - KB - KB, nationale bibliotheek
+(opened as https://data.bibliotheken.nl/KB/Production/browser?resource=http%3A%2F%2Fdata.bibliotheken.nl%2Fid%2Fthes%2Fp098865579)
+Thomas, Sidney Gilchrist (1850-1885)
+Thomas, Sidney Gilchrist (1850-1885)
+Person
+http://data.bibliotheken.nl/id/thes/p098865579
+Incoming statements Outgoing statements
+[ ...24a ]
+mainEntity
+Thomas, Sidney Gilchrist (1850-1885)
+Person
+http://data.bibliotheken.nl/id/thes/p098865579
+birthDate
+1850
+deathDate
+1885
+familyName
+Thomas
+givenName
+Sidney Gilchrist
+mainEntityOfPage
+[ ...24a ]
+name
+Sidney Gilchrist Thomas
+sameAs
+40171429
+Q1353340
+0000000028876427
+type
+Person
+label
+Thomas, Sidney Gilchrist (1850-1885)
+
+=== SOURCE: https://www.merriam-webster.com/dictionary/Thomas%20meal FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.iom3.org/awards-archive
+TITLE: IOM3 | Awards & Prizes
+(opened as https://www.iom3.org/events-awards/awards.html)
+IOM3 | Awards & Prizes
+You are using an outdated browser. Please upgrade your browser or activate Google Chrome Frame to improve your experience.
+You're here:
+Homepage
+Events, awards & competitions
+Awards & Prizes
+IOM3 Awards & Prizes
+Celebrating distinguished achievement and contribution to our profession
+List of IOM3 Awards & Prizes
+IOM3 presents a range of Awards, Medals and Prizes to recognise personal achievement, for published work and for contributions to the Institute, knowledge, outreach and profession.
+The awards are in various categories, for individuals at different career stages, organisations, IOM3 members and non-members. The annual awards are presented at special occasions throughout the year, and some of our award winners deliver lectures to which all members are invited. Award nominations for the bulk of our awards open for entry in late autumn, with a deadline of the end of February and the winners are normally announced in June. The searchable list of awards shows which awards are currently open for nominations.
+Explore all awards
+2026 IOM3 Awards & Prizes
+Congratulations to the winners of the 2026 IOM3 Awards & Prizes.
+2026 IOM3 Awards & Prizes winners
+IOM3 Awards & Prizes are grouped in the categories below. Follow the links for full details of the awards in each category.
+Personal Achievement Awards
+Recognition for personal achievement of individuals or organisations across all disciplines and career stages.
+Publication Awards
+For publications or groups of papers, published in relevant IOM3 journals.
+Local Society Awards
+Recognising contribution to an Affiliated Local Society.
+Student & Apprentice Awards
+Awarded to IOM3 members that have recently completed a qualification or apprenticeship in a materials, minerals or mining related field.
+Other Awards
+Awards from other bodies involving IOM3.
+Awards archive
+Details of past IOM3 Award & Prizes winners.
+Dr Kate Thornton CEng CSci FIMMM, IOM3 President (2023-2024)
+©Camilo Queipo
+Neil Glover FREng CEng FIMMM, IOM3 President (2021-2022)
+©Camilo Queipo
+Prof Serena Best CBE FREng CEng FIMMM, IOM3 President (2019-2020)
+©Camilo Queipo
+
+=== SOURCE: https://web.archive.org/web/20160810030319/https://www.questia.com/read/808906/history-of-the-british-steel-industry FAILED skipped: web.archive.org keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://snaccooperative.org/ark:/99166/w6zd1wjz
+https://dbn.bn.org.pl/descriptor-details/9810639359305606
+https://id.oclc.org/worldcat/entity/E39PBJtRHVmwvqykQyDXwV6xjC
+https://www.deutsche-digitale-bibliothek.de/person/gnd/11862217X
+https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0325019&CON_LNG=ENG
+https://www.nli.org.il/en/authorities/987007271971505171
+https://openlibrary.org/works/OL2618272A?mode=all

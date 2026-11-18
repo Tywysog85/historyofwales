@@ -1,0 +1,310 @@
+=== SOURCE: https://coflein.gov.uk/en/site/95299
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/95299)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Dolwyddelan Castle
+Details
+Images
+Related Sites
+Related Archives
+Title Dolwyddelan Castle
+NPRN 95299
+Map Reference SH75SW
+Grid Reference SH7218152338
+Unitary (Local) Authority Conwy
+Old County Caernarfonshire
+Type Of Site CASTLE
+Period Medieval
+Loading Map
+Description Dolwyddelan Castle is believed to have been begun by Llywelyn ab Iowerth in the thirteenth century, and initially consisted of a squat stone keep on a rocky outcrop overlooking the valley of the Afon Ledr. Together with Dolbadarn (NPRN 93541) and Castell Y Bere (NPRN 93719) it dominated the principal routes through Snowdonia, replacing an earlier fortification nearby, Tomen Castle (NPRN 303046).
+Following the defeat and death of Llywelyn ap Gruffudd in December 1282, the castle fell to Edward I, who ordered that repairs be undertaken. At this time the keep was heightened and a second rectangular tower was added to provide further accommodation; the English maintained a military presence until 1290 but abandoned the site in favour of more strategic coastal strongholds. Dolwyddelan was occupied by Maredudd ab Ieuan ap Robert at the end of the fifteenth century, who added a further storey to the keep, but later it fell into ruin once again. Major restoration was to take place at the hands of Lord Willougby de Eresby, who restored the eastern tower in the nineteenth century in the Romantic style with false battlements visible today. The remains of the castle consist of two rectangular towers linked by an irregular curtain wall, with ditches and banks on the north-east and south-west sides.
+Source: Avent, R. 2004. Dolwyddelan Castle, Dolbadarn Castle & Castell y Bere: Cadw Guide
+K Steele, RCAHMW, 4 November 2008
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18253
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+18253
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+17/02/1997
+Date of Amendment
+Name of Property
+Dolwyddelan Castle
+Address
+Location
+Unitary Authority
+Conwy
+Community
+Dolwyddelan
+Town
+Locality
+Dolwyddelan Castle
+Easting
+272194
+Northing
+352329
+Street Side
+NW
+Location
+Strikingly located overlooking the modern road on a dramatic eminence 1.5km W of Dolwyddelan village.
+Description
+Broad Class
+Defence
+Period
+History
+Traditionally taken to be the birthplace of Llywelyn ap Iorweth ('Llywelyn the Great'), though this seems more likely to have been an earlier motte-based castle 'Tomen Castell', some 400m to the SE, probably erected by his father Iorwerth Dryndwn. Instead, it seems most probable that Llywelyn built the present castle, initially as a 2-storeyed keep between 1210 and 1240. Dolwyddelan became one of the chief seats of Llywelyn ap Gruffudd (d.1282), grandson of Llywelyn ap Iorwerth, and fell to the English under Edward I in January 1283. Following its capture the castle was re-armed and provided with a W tower, seemingly a 'camera', or solar. In August and September 1284 £7 11s 5d (£7.57p) was paid for repairs to 'diverse chambers', and between 1290 and 1292 Robert Belvoir, Chamberlain of North Wales, paid for various unspecified works. It is probable that Llywelyn's original keep was heightened at this stage. In 1488 Maredudd ab Ieuan ap Robert (subsequently of Gwydir and the founder of the Wynn dynasty) purchased the lease of Dolwyddelan from the executors of the Chamberlain of N. Wales, Sir Ralph Birkenhead. Maredudd consolidated the castle, described as being 'in part thereof habitable' and seems to have made some minor alterations and additions. Following the family's removal to Gwydir c1500 the castle seems to have been unoccupied; by the C18 both towers were ruinous and apparently the stone heavily plundered. Finally in 1848-50 Lord Willoughby de Eresby of Gwydir Castle undertook a major restoration programme which involved repairing the keep and adding a crenellated parapet.
+Exterior
+Rectangular storied keep with fragmentary associated curtain walls and a much-ruined rectangular W tower; of local gritsone and slatestone rubble with gently-battered base on rock; renewed lead roof to keep. First-floor entrance to NW side of keep via stone-stepped external access; ruined base of former forebuilding. 4-centered, chamfered arched entrance with modern boarded door. To the R a shallow pointed-arched window with C19 iron grille; 2 similar windows to the corresponding SE face and a further, single window to each of the NW, SE and SW sides at second-floor level, that to the later square-headed. Wide garderobe projection to basement and first floors on SW side. The upper part of the tower is largely reconstructed and has slate-coped crenellations with 'arrow-slits' and a series of distinctive projecting mock slab drains below; projecting square turret at roof-level on NE corner with Tudor-arched slatestone lintels to openings.
+Interior
+2 large chambers, one to each floor, over a basement originally accessed via a trap door. The second-floor ceiling has not been restored, giving at present a double-height room which is deceptive; modern boarded floor and scant remains of orginal internal wall plaster. Wide lateral fireplace with projecting, corbelled breast and flat, depressed-arched slate lintel; this appears to have been partly restored. Wide, deep window splays with pointed inner arches. To the L of the fireplace, a window recess with L-shaped mural stair leading off from the L reveal. This may be an insertion of the late C15, though the presumed second floor entrance is lacking, presumably 'restored away' in the C19; access via this to roof level and battlements. Garderobe passage to SW side with latrine shute in the S corner, visible also externally; plain square-headed entrance to this.
+Reason for designation
+Listed Grade I as a Medieval Royal Welsh castle strongly associated with Llywelyn the Great and his descendants.
+Scheduled Ancient Monument Cn40.
+Sources
+Avent, R., Dolwyddelan Castle; Dolbadarn Castle, Cadw Guide, 1994;,
+RCAHMW, Caernarvonshire, Vol.1, East, 1956, 80-82 (225);,
+Sir John Wynn, History of the Gwydir Family and Memoirs, (ed. J. Gwynfor-Jones), 1990.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://biography.wales/article/s-IORW-DRW-1174?&query=Iorwerth%20Iorwerth%20Drwyndwn&lang%5B%5D=en&sort=score&order=desc&rows=12&page=1
+TITLE: IORWERTH DRWYNDWN (The Flat-nosed) (died probably c. 1174), prince of Gwynedd | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-IORW-DRW-1174.html?&query=Iorwerth%20Iorwerth%20Drwyndwn&lang%5B%5D=en&sort=score&order=desc&rows=12&page=1)
+IORWERTH DRWYNDWN (The Flat-nosed) (died probably c. 1174), prince of Gwynedd | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+IORWERTH DRWYNDWN (The Flat-nosed) (died probably c. 1174), prince of Gwynedd
+Name: Iorwerth Drwyndwn
+Date of death: c. 1174
+Spouse: Margaret ferch Madog ap Maredudd
+Child: Llywelyn ap Iorwerth
+Parent: Gwladus ferch Llywarch ap Trahaearn
+Parent: Owain ap Gruffydd ap Cynan
+Gender: Male
+Occupation: prince of Gwynedd
+Area of activity: Politics, Government and Political Movements; Royalty and Society
+Author: Thomas Jones Pierce
+Elder son of Owain Gwynedd by Gwladus, daughter of Llywarch ap Trahaearn. He married a princess of Powys, namely Marared, daughter of Madog ap Maredudd , by whom he had one son, the future Llywelyn ap Iorwerth . In the partition of his father's territories he received Arfon and probably Nanconwy. Shortly afterwards he disappears from view, probably dying about the time of the usurpation of power in Upper Gwynedd by his half-brother, David I , in 1174.
+Author
+Professor Thomas Jones Pierce , (1905 - 1964)
+Sources
+J. E. Lloyd, A History of Wales from the Earliest Times to the Edwardian Conquest (London 1911) , Vol. I
+J. E. Lloyd, A History of Wales from the Earliest Times to the Edwardian Conquest (London 1911) , Vol. II
+Further Reading
+Wikipedia Article: Iorwerth Drwyndwn
+Additional Links
+Wikidata: Q13129268
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Pierce, T. J., (1959). IORWERTH DRWYNDWN (The Flat-nosed) (died probably c. 1174), prince of Gwynedd. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-IORW-DRW-1174
+Copy to Clipboard
+-->
+
+=== SOURCE: https://web.archive.org/web/20230420000906/https://biography.wales/article/s-IORW-DRW-1174
+TITLE: IORWERTH DRWYNDWN (The Flat-nosed) (died probably c. 1174), prince of Gwynedd | Dictionary of Welsh Biography
+IORWERTH DRWYNDWN (The Flat-nosed) (died probably c. 1174), prince of Gwynedd | Dictionary of Welsh Biography
+27 captures
+23 Mar 2019 - 20 Apr 2026
+Mar
+APR
+May
+20
+2022
+2023
+2024
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20230420000906/https://biography.wales/article/s-IORW-DRW-1174
+Link -->
+PDF
+Print
+Cite
+IORWERTH DRWYNDWN (The Flat-nosed) (died probably c. 1174), prince of Gwynedd
+Name: Iorwerth Drwyndwn
+Date of death: c. 1174
+Spouse: Margaret ferch Madog ap Maredudd
+Child: Llywelyn ap Iorwerth
+Parent: Gwladus ferch Llywarch ap Trahaearn
+Parent: Owain ap Gruffydd ap Cynan
+Gender: Male
+Occupation: prince of Gwynedd
+Area of activity: Politics, Government and Political Movements; Royalty and Society
+Author: Thomas Jones Pierce
+Elder son of Owain Gwynedd by Gwladus, daughter of Llywarch ap Trahaearn. He married a princess of Powys, namely Marared, daughter of Madog ap Maredudd , by whom he had one son, the future Llywelyn ap Iorwerth . In the partition of his father's territories he received Arfon and probably Nanconwy. Shortly afterwards he disappears from view, probably dying about the time of the usurpation of power in Upper Gwynedd by his half-brother, David I , in 1174.
+Author
+Professor Thomas Jones Pierce , (1905 - 1964)
+Sources
+J. E. Lloyd, A History of Wales from the Earliest Times to the Edwardian Conquest (London 1911) , Vol. I
+J. E. Lloyd, A History of Wales from the Earliest Times to the Edwardian Conquest (London 1911) , Vol. II
+Further Reading
+Wikipedia Article: Iorwerth Drwyndwn
+Additional Links
+Wikidata: Q13129268
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+PDF
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Pierce, T. J., (1959). IORWERTH DRWYNDWN (The Flat-nosed) (died probably c. 1174), prince of Gwynedd. Dictionary of Welsh Biography . Retrieved 20 Apr 2023, from https://biography.wales/article/s-IORW-DRW-1174
+Copy to Clipboard
+-->
+
+=== SOURCE: https://biography.wales/article/s-WYNN-GWY-1300#?c=0&m=0&s=0&cv=19&manifest=https://damsssl.llgc.org.uk/iiif/2.0/1245791/manifest.json&xywh=1739,3492,2962,1152
+TITLE: WYNN family, of Gwydir, Caernarfonshire | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-WYNN-GWY-1300.html)
+WYNN family, of
+Gwydir, Caernarfonshire | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+WYNN family, of
+Gwydir, Caernarfonshire
+The Wynn family of Gwydir belonged to a stock which was engaged during the 14th and 15th cents, in establishing the nuclei of small estates in the free townships of Penyfed and Pennant in Eifionydd. About the beginning of the 14th century, Dafydd ap Gruffydd of Nantconwy (claiming descent from Owain Gwynedd ) married Eva, daughter and heiress of Gruffydd Fychan, one of the coheirs of ' Gwely Wyrion Gruffydd ' in Penyfed. The descendants of this union are found at Gesail Gyfarch, Ystumcegid, Clenennau, and Brynkir. During the revolt of Owain Glyndwr , Ieuan ap Maredudd ap Hywel ap Dafydd ap Gruffydd of Cefn-y-fan (later called Ystumcegid) and Gesail Gyfarch supported the crown and died in 1403 while defending Caernarvon castle against Glyndwr 's forces; his brother, Robert, was one of Glyndwr ' followers and received a pardon from Henry, prince of Wales, in 1408.
+As a result, possibly, of this division of loyalties, the bulk of the family possessions remained in the possession of the line of Ieuan ap Maredudd until 1463; in that year, the lands were partitioned and Gesail Gyfarch fell to the share of Ieuan ap Robert ap Maredudd (1437 - 1468). He was a Lancastrian and died of the plague at Gesail Gyfarch in 1468. His son, Maredudd, to avoid implication in the feuds of his kinsmen in Eifionydd, purchased the lease of Dolwyddelan castle about 1489; he later built Penamnen, and finally purchased Gwydir from Dafydd ap Hywel Coetmor about 1500.
+JOHN (WYN) AP MAREDUDD (died 9 July 1559)
+Son of Maredudd ap Ieuan, succeeded to his father's lands at Gwydir, Nantconwy, Dolwyddelan, and Llanfrothen. (Gesail Gyfarch went to his half-brother, Humphrey). He rebuilt Gwydir in 1555 and was Member of Parliament for Caernarvonshire, 1551-3, and high sheriff for Caernarvonshire, 1544-5, 1553-4, and 1556-7. The career of his son, MAURICE WYNN (died 18 August 1580), was similar. The first to adopt the name ' Wynn ' as a surname, he was Member of Parliament for Caernarvonshire, 1553, 1554, 1559, and 1563-7, and high sheriff of Caernarvonshire, 1555, 1570, and 1578.
+Sir JOHN WYNN (1553 - 1627)
+Maurice's son John was the best known member of the family. A student of All Souls, Oxford, in 1570, he was at Furnival's Inn in 1572 and at the Inner Temple in 1576. He appears to have lived in London until his father's death in 1580, although he may have travelled abroad. After inheriting Gwydir, he entered vigorously into the public life of North Wales; he was high sheriff of Caernarvonshire, 1587-8, 1603, of Merioneth, 1588-9 and 1600-01, and of Denbighshire, 1606-7, and Member of Parliament for Caernarvonshire, 1586-7. He was knighted in 1606, appointed a member of the Council of the Marches in 1608, and created a baronet in 1611.
+Unscrupulous, acquisitive, litigious, and hot-tempered, he was the leader of the dominant party in Caernarvonshire, and it was only in the closing years of his life that the supremacy of his family and party in the county was threatened by the rivalry of the Griffiths of Cefn Amwlch , leaders of the conservative Llyn squires (see under Sir Richard Wynn, second baronet). He attempted to introduce the manufacture of Welsh friezes into the Vale of Conway, was interested in the Parys Mountain (Anglesey) copper mines, and in 1625 suggested to Sir Hugh Myddelton a project for reclaiming Traeth Mawr, separating Caernarvonshire from Merioneth. He founded [?] a school and alms houses at Llanrwst in 1610 [but see under John Williams (fl. 1584-1627?) . One of the petitioners for a royal commission to hold an eisteddfod in 1594, he encouraged the literary activities of his kinsmen, Thomas Wiliems of Trefriw .
+His own The history of the Gwydir family was published in 1770 (ed. Daines Barrington ), in 1827 (ed. Angharad Llwyd ), 1878 (ed. Askew Roberts ), and again in 1927 (ed. John Ballinger ). He was also the author of a survey of Penmaenmawr (published in 1859 and reissued in 1906, ed. W. Bezant Lowe ).
+By his wife Sydney, daughter of Sir William Gerrard, he had ten sons and two daughters.
+JOHN WYNN (c. 1584 - 1614)
+Eldest son of Sir John Wynn. He was educated at Bedford School and Lincoln's Inn. He was high sheriff of Merioneth, 1611-2, and was knighted in 1613. His marriage to Margaret, daughter of Sir Thomas Cave, appears to have been unhappy, and he travelled in France and Italy, 1613-4, and died at Lucca, 1614, possibly in the Roman faith.
+RICHARD WYNN (1588 - 1649)
+The younger brother of John (c. 1584 - 1614), succeeded as second baronet in 1627. Educated at Lincoln's Inn, he entered the Lord Chamberlain's service, 1608, was groom of the bedchamber to Charles, prince of Wales, 1617-25, and accompanied him on his voyage to Spain, 1623. Appointed treasurer to queen Henrietta Maria, 1625, he was groom of the bedchamber to the king and queen in 1629. He was Member of Parliament for Caernarv
+
+=== SOURCE: https://web.archive.org/web/20230605103215/https://biography.wales/article/s-WYNN-GWY-1300
+TITLE: WYNN family, of Gwydir, Caernarfonshire | Dictionary of Welsh Biography
+WYNN family, of
+Gwydir, Caernarfonshire | Dictionary of Welsh Biography
+33 captures
+18 Jul 2019 - 23 Oct 2026
+May
+JUN
+Jul
+05
+2022
+2023
+2024
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20230605103215/https://biography.wales/article/s-WYNN-GWY-1300
+Link -->
+PDF
+Print
+Cite
+WYNN family, of
+Gwydir, Caernarfonshire
+The Wynn family of Gwydir belonged to a stock which was engaged during the 14th and 15th cents, in establishing the nuclei of small estates in the free townships of Penyfed and Pennant in Eifionydd. About the beginning of the 14th century, Dafydd ap Gruffydd of Nantconwy (claiming descent from Owain Gwynedd ) married Eva, daughter and heiress of Gruffydd Fychan, one of the coheirs of ' Gwely Wyrion Gruffydd ' in Penyfed. The descendants of this union are found at Gesail Gyfarch, Ystumcegid, Clenennau, and Brynkir. During the revolt of Owain Glyndwr , Ieuan ap Maredudd ap Hywel ap Dafydd ap Gruffydd of Cefn-y-fan (later called Ystumcegid) and Gesail Gyfarch supported the crown and died in 1403 while defending Caernarvon castle against Glyndwr 's forces; his brother, Robert, was one of Glyndwr ' followers and received a pardon from Henry, prince of Wales, in 1408.
+As a result, possibly, of this division of loyalties, the bulk of the family possessions remained in the possession of the line of Ieuan ap Maredudd until 1463; in that year, the lands were partitioned and Gesail Gyfarch fell to the share of Ieuan ap Robert ap Maredudd (1437 - 1468). He was a Lancastrian and died of the plague at Gesail Gyfarch in 1468. His son, Maredudd, to avoid implication in the feuds of his kinsmen in Eifionydd, purchased the lease of Dolwyddelan castle about 1489; he later built Penamnen, and finally purchased Gwydir from Dafydd ap Hywel Coetmor about 1500.
+JOHN (WYN) AP MAREDUDD (died 9 July 1559)
+Son of Maredudd ap Ieuan, succeeded to his father's lands at Gwydir, Nantconwy, Dolwyddelan, and Llanfrothen. (Gesail Gyfarch went to his half-brother, Humphrey). He rebuilt Gwydir in 1555 and was Member of Parliament for Caernarvonshire, 1551-3, and high sheriff for Caernarvonshire, 1544-5, 1553-4, and 1556-7. The career of his son, MAURICE WYNN (died 18 August 1580), was similar. The first to adopt the name ' Wynn ' as a surname, he was Member of Parliament for Caernarvonshire, 1553, 1554, 1559, and 1563-7, and high sheriff of Caernarvonshire, 1555, 1570, and 1578.
+Sir JOHN WYNN (1553 - 1627)
+Maurice's son John was the best known member of the family. A student of All Souls, Oxford, in 1570, he was at Furnival's Inn in 1572 and at the Inner Temple in 1576. He appears to have lived in London until his father's death in 1580, although he may have travelled abroad. After inheriting Gwydir, he entered vigorously into the public life of North Wales; he was high sheriff of Caernarvonshire, 1587-8, 1603, of Merioneth, 1588-9 and 1600-01, and of Denbighshire, 1606-7, and Member of Parliament for Caernarvonshire, 1586-7. He was knighted in 1606, appointed a member of the Council of the Marches in 1608, and created a baronet in 1611.
+Unscrupulous, acquisitive, litigious, and hot-tempered, he was the leader of the dominant party in Caernarvonshire, and it was only in the closing years of his life that the supremacy of his family and party in the county was threatened by the rivalry of the Griffiths of Cefn Amwlch , leaders of the conservative Llyn squires (see under Sir Richard Wynn, second baronet). He attempted to introduce the manufacture of Welsh friezes into the Vale of Conway, was interested in the Parys Mountain (Anglesey) copper mines, and in 1625 suggested to Sir Hugh Myddelton a project for reclaiming Traeth Mawr, separating Caernarvonshire from Merioneth. He founded [?] a school and alms houses at Llanrwst in 1610 [but see under John Williams (fl. 1584-1627?) . One of the petitioners for a royal commission to hold an eisteddfod in 1594, he encouraged the literary activities of his kinsmen, Thomas Wiliems of Trefriw .
+His own The history of the Gwydir family was published in 1770 (ed. Daines Barrington ), in 1827 (ed. Angharad Llwyd ), 1878 (ed. Askew Roberts ), and again in 1927 (ed. John Ballinger ). He was also the author of a survey of Penmaenmawr (published in 1859 and reissued in 1906, ed. W. Bezant Lowe ).
+By his wife Sydney, daughter of Sir William Gerrard, he had ten sons and two daughters.
+JOHN WYNN (c. 1584 - 1614)
+Eldest son of Sir John Wynn. He was educated at Bedford School and Lincoln's Inn. He was high sheriff of Merioneth, 1611-2, and was knighted in 1613. His marriage to Margaret, daughter of Sir Thomas Cave, appears to have been unhappy, and he travelled in France and Italy, 1613-4, and died at Lucca, 1614, possibly in the Roman faith.
+RICHARD WYNN (1588 - 1649)
+The younger brother of John (c. 1584 - 1614), succeeded as second baronet in 1627. Educated at Lincoln's Inn, he entered the Lord Chamberlain's service, 1608, was groom of the bedchamber to Charles, pr
+
+=== SOURCE: https://coflein.gov.uk/en/site/303046/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/303046)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Tomen Castell, Dolwyddelan
+Details
+Images
+Related Sites
+Related Archives
+Title Tomen Castell, Dolwyddelan
+NPRN 303046
+Map Reference SH75SW
+Grid Reference SH7248852165
+Unitary (Local) Authority Conwy
+Old County Caernarfonshire
+Type Of Site CASTLE
+Period Medieval
+Loading Map
+Description Traces of a stone keep, known as Tomen Castell, crown a rocky outcrop on the edge of the floodplain of the Lledi River and overlooking the mountain road from Conwy to Ardudwy. Excavations in 1962-3 indicated that the keep was roughly 8.8m by 9.5m, with 2.3-2.95m thick walls. Additional defence was provided by a ditch cut at the western foot of the outcrop.
+Tomen Castell is thought to one of a small cluster of early stone-built castles constructed in Gwynedd at the end of the twelfth century, together with Castell Aber Ia (Castell Deudraeth) (NPRN 302700), Carn Fadrun (NPRN 95275), Dinas Emrys (NPRN 95284) and Castell Pen-y-garn (NPRN 407747). These were not placed to withstand alien invasion, but were rather an expression of a Prince's power and lordship in the unsettled period following the death of Owain Gwynedd in 1170 and the subsequent division of the county between his sons. The castle pre-dates the nearby Dolwyddelan Castle constructed in the early 13th century (NPRN 95299) and it is probably here rather than Dolwyddelan that Iorwerth ap Owain Gwynedd's son Llywelyn Fawr was born in c.1173
+Louise Barker, RCAHMW, 5th June 2008
+Sources:
+RCAHMW Caernarvonshire Inventory I (1956), 83 No. 238
+Jones in Archaeology in Wales 3 (1963), 16 No. 38 and 4 (1964), 17 No. 42
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://coflein.gov.uk/en/site/95299/
+https://web.archive.org/web/20230722093425/https://rcahmw.gov.uk/mapping-the-historic-boundaries-of-wales-commotes-and-cantrefs/
+https://rcahmw.gov.uk/mapping-the-historic-boundaries-of-wales-commotes-and-cantrefs/
+https://cadw.gov.wales/visit/places-to-visit/dolwyddelan-castle
+https://cadw.gov.wales/visit/places-to-visit/castell-dolwyddelan
+https://viewer.library.wales/4692660#?xywh=-928,-1,5734,4814&cv=6
+https://viewer.library.wales/1129989#?xywh=0,-147,5736,3309
+https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-71883
+https://web.archive.org/web/20231004105443/https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-71883
+https://www.oxforddnb.com/help/subscribe#public
+https://archive.org/stream/archaeologiacam05moorgoog#page/n64/mode/1up
+https://www.gov.wales/cadw-monument-names-html
+https://doi.org/10.2307%2F2404720
+https://doi.org/10.1093%2Fref:odnb%2F71883
+https://web.archive.org/web/20140413144759/https://www.dailypost.co.uk/whats-on/restaurants-bars/dolwyddelan-castle-2865323
+https://www.dailypost.co.uk/whats-on/restaurants-bars/dolwyddelan-castle-2865323
+https://www.geograph.org.uk/search.php?i=2768050
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=18253
+https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3406
+https://cadwpublic-api.azurewebsites.net/reports/sam/FullReport?lang=en&id=3410
+https://www.tate.org.uk/art/research-publications/jmw-turner/joseph-mallord-william-turner-a-ruined-castle-dolwyddelan-r1179987
+https://castlewales.com/dolw.html
+https://wikipedialibrary.wmflabs.org/partners/88/

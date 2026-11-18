@@ -1,0 +1,142 @@
+=== SOURCE: https://www.gutenberg.org/ebooks/1949 FAILED HTTP Error 503: Service Unavailable
+
+=== SOURCE: https://doi.org/10.2307%2Fj.ctvv4187r
+TITLE: Client Challenge
+(opened as https://www.jstor.org/stable/10.2307/j.ctvv4187r)
+Client Challenge
+A required part of this site couldn’t load. This may be due to a browser
+extension, network issues, or browser settings. Please check your
+connection, disable any ad blockers, or try using a different browser.
+
+=== SOURCE: https://doi.org/10.1553/medievalworlds_no5_2017s113
+TITLE: medieval worlds • no. 5 • 2017
+(opened as https://medievalworlds.net/?arp=0x00369e4f)
+medieval worlds • no. 5 • 2017
+Walter POHL – Andre GINGRICH (Eds.)
+medieval worlds • no. 5 • 2017
+medieval worlds 5 (2017)
+MEDIEVAL WORLDS provides a new forum for interdisciplinary and transcultural studies of the Middle Ages. Specifically it encourages and links comparative research between different regions and fields and promotes methodological innovation in transdisciplinary studies. Focusing on the Middle Ages (c. 400-1500 CE, but can be extended whenever thematically fruitful or appropriate), MEDIEVAL WORLDS takes a global approach to studying history in a comparative setting.
+MEDIEVAL WORLDS is open to regular submissions on comparative topics, but also offers the possibility to propose or advertise subjects that lend themselves to comparison. With a view to connecting people working on related topics in different academic environments, we publish calls for matching articles and for contributions on particular issues.
+Table of Contents
+Walter POHL, Editor’s Introduction
+The Sudden Success of Prose –
+a Comparative View of Greek, Latin, Old French and Old Norse
+Lars Boje Mortensen
+Could Isidore’s Chronicle Have Delighted Cicero? A Response
+Richtard W. Burgess and Michael Kulikowski
+Revisiting Pre-Modern Ethnicity and Nationhood: Preface
+Ilya Afanasyev and Nicholas S. M. Matheou
+»Becoming English«: Nationality, Terminology,
+and Changing Sides in the Late Middle Ages
+Andrea Ruddick
+Reinventing Roman Ethnicity in High and Late Medieval Byzantium
+Yannis Stouraitis
+The Characteristics of Bodies and Ethnicity c. 900-1200
+Claire Weeda
+Rethinking Ethnicity and ›Otherness‹ in Early Anglo-Saxon England
+James M. Harland
+Church, Apostle and People in Early Ireland
+Patrick Wadden
+Digitising Patterns of Power (DPP):
+Applying Digital Tools in the Analysis of Political and Social Transformations
+in the Historical Region of Macedonia (12th–14th Centuries)
+Mihailo St. Popović and Veronika Polloczek
+The Bible in Historical Perception and Writing
+of the Transcultural Iberian Societies, Eighth to Twelfth Centuries
+Matthias Tischler und Patrick Marschner
+The journal is funded by the Austrian Science Fund (FWF).
+Verlag der Österreichischen Akademie der Wissenschaften
+Austrian Academy of Sciences Press
+A-1011 Wien, Dr. Ignaz Seipel-Platz 2
+Tel. +43-1-515 81/DW 3420, Fax +43-1-515 81/DW 3400
+https://verlag.oeaw.ac.at, e-mail: verlag@oeaw.ac.at
+Bestellung/Order
+medieval worlds • no. 5 • 2017
+ISSN 2412-3196
+Online Edition
+ISBN 978-3-7001-8387-7
+Online Edition
+Send or fax to your local bookseller or to:
+Verlag der Österreichischen Akademie der Wissenschaften
+Austrian Academy of Sciences Press
+A-1011 Wien, Dr. Ignaz Seipel-Platz 2,
+Tel. +43-1-515 81/DW 3420, Fax +43-1-515 81/DW 3400
+https://verlag.oeaw.ac.at, e-mail: bestellung.verlag@oeaw.ac.at
+UID-Nr.: ATU 16251605, FN 71839x Handelsgericht Wien, DVR: 0096385
+Bitte senden Sie mir
+Please send me
+Exemplar(e) der genannten Publikation
+copy(ies) of the publication overleaf
+NAME
+ADRESSE / ADDRESS
+ORT / CITY
+LAND / COUNTRY
+ZAHLUNGSMETHODE / METHOD OF PAYMENT
+Visa Euro / Master American Express
+NUMMER
+Ablaufdatum / Expiry date:
+I will send a cheque
+Vorausrechnung / Send me a proforma invoice
+DATUM, UNTERSCHRIFT / DATE, SIGNATURE
+BANK AUSTRIA CREDITANSTALT, WIEN (IBAN AT04 1100 0006 2280 0100, BIC BKAUATWW), DEUTSCHE BANK MÜNCHEN (IBAN DE16 7007 0024 0238 8270 00, BIC DEUTDEDBMUC)
+German 🇩🇪
+English 🇬🇧
+Rethinking Ethnicity and ›Otherness‹ in Early Anglo-Saxon England
+James M. Harland
+medieval worlds • no. 5 • 2017, pp. 113-142, 2017/06/30
+medieval worlds 5 (2017)
+doi: 10.1553/medievalworlds_no5_2017s113
+PDF
+Cite
+BibTeX
+EndNote
+RIS/Zotero
+Mendeley
+QR-Code
+Share
+Bibsonomy
+X
+Facebook
+Linkedin
+Researchgate
+Bluesky
+Xing
+Mastodon
+Print
+DIN-A4-Flyer
+X
+BibTEX-Export:
+X
+EndNote/Zotero-Export:
+X
+RIS-Export:
+X
+Researchgate-Export (COinS)
+Permanent QR-Code
+doi:10.1553/medievalworlds_no5_2017s113
+Abstract
+This article considers a recent critical problematisation of the discussion of ›Otherness‹ in Merovingian archaeology, and extends this problematisation to the early mortuary archaeology of post-Roman/early Anglo-Saxon England. The article first examines the literary goals of Gildas’ De Excidio et Conquestu Britanniae, and especially its representation of military activity, to reject popular arguments that Gildas’ conceptual framework described the emergence of an authentic, ›post-colonial‹ British ethnic consciousness that was grounded in a conscious rejection of Romanness and separation from a ›Germanic‹, barbarian other. The article then examines the early Anglo-Saxon cemetery of Wasperton, Warwickshire, and rejects previous interpretations of the site, which argue that its inhabitants expressed in burial the ideological demarcation of Romanness from a Germanic ›Other‹. Drawing upon the distinctions made by Gildas between legitimate and illegitimate military authority and the clear use of symbols of military ideology present at the site, the article suggests that such sites instead offer evidenc
+
+=== SOURCE: https://www.kmatthews.org.uk/history/gildas/gildas1.html FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.kmatthews.org.uk'. (_ssl.c:1081)>
+
+=== SOURCE: https://www.heroofcamelot.com/docs/Gildas-On-the-Ruin-of-Britain.pdf FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>
+
+=== SOURCE: https://librivox.org/search?title=On+the+Ruin+of+Britain&author=Gildas&reader=&keywords=&genre_id=0&status=all&project_type=either&recorded_language=&sort_order=catalog_date&search_page=1&search_form=advanced
+TITLE: Browse Catalog | LibriVox
+Browse Catalog | LibriVox
+Browse the catalog
+Advanced Search
+Fill in as many fields & options as you like.
+Project type
+all
+solo
+group
+Donate to LibriVox
+Thank a reader
+LibriVox recordings are Public Domain in the USA. If you are not in the USA, please verify the copyright status of these works in your own country before downloading, otherwise you may be violating copyright laws.
+Order by
+Alphabetically
+Release date
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://api.semanticscholar.org/CorpusID:243164764

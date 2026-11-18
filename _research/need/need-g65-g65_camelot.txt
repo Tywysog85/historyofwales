@@ -1,0 +1,2076 @@
+=== SOURCE: https://d.lib.rochester.edu/camelot/theme/bedivere.html
+TITLE: Bedivere | Robbins Library Digital Projects
+Robbins Library Digital Projects > Camelot Project > Bedivere
+Back to top
+Bedivere
+Bedivere
+Character Name Variants: Bedevere, Bedwyr, Bedver, Bedyvere, Bedwere, Beduier, Bedoer Background Essay Author: Pamela M. Yee
+Table of Contents
+Introduction
+Welsh literature and the early chronicle tradition
+Twelfth and Thirteenth Century Romance
+Fourteenth-Century Romance and Malory
+Tennyson’s Idylls of the King
+Modern Fiction, Part 1: Bedivere as Storyteller
+Modern Fiction, Part 2: Bedivere in Non-Traditional Roles in “Historical” Novels
+Bedivere in Visual Art
+Film and Digital Media: Bedivere as a Comic Figure
+Introduction
+Sir Bedivere is best known to readers of the English Arthurian tradition as the knight charged with returning Excalibur to its lake of origin, as King Arthur lies mortally wounded from his final battle. Thrice Bedivere tries to follow his lord’s orders to throw the sword into the lake, but the first two times he is unable to part with Excalibur and keeps it as the last remaining symbol of Arthur’s glorious reign. He only musters the will to discard Excalibur on his third attempt, and is then rewarded with a marvelous sight: the Lady of the Lake’s hand rising from the water to catch the sword and draw it into the water, signaling the end of Arthur’s reign. Readers may associate Bedivere’s importance solely with this scene, but he in fact plays a larger role within the Arthurian tradition. Bedivere holds the curious distinction of bookending Arthur’s story: at the beginning of the tradition, he is named one of...
+Read More
+Read Less
+Table of Contents
+Introduction
+Welsh literature and the early chronicle tradition
+Twelfth and Thirteenth Century Romance
+Fourteenth-Century Romance and Malory
+Tennyson’s Idylls of the King
+Modern Fiction, Part 1: Bedivere as Storyteller
+Modern Fiction, Part 2: Bedivere in Non-Traditional Roles in “Historical” Novels
+Bedivere in Visual Art
+Film and Digital Media: Bedivere as a Comic Figure
+Introduction
+Sir Bedivere is best known to readers of the English Arthurian tradition as the knight charged with returning Excalibur to its lake of origin, as King Arthur lies mortally wounded from his final battle. Thrice Bedivere tries to follow his lord’s orders to throw the sword into the lake, but the first two times he is unable to part with Excalibur and keeps it as the last remaining symbol of Arthur’s glorious reign. He only musters the will to discard Excalibur on his third attempt, and is then rewarded with a marvelous sight: the Lady of the Lake’s hand rising from the water to catch the sword and draw it into the water, signaling the end of Arthur’s reign. Readers may associate Bedivere’s importance solely with this scene, but he in fact plays a larger role within the Arthurian tradition. Bedivere holds the curious distinction of bookending Arthur’s story: at the beginning of the tradition, he is named one of Arthur’s earliest and most loyal followers and, at the end of the story, he outlives his king. Bedivere’s presence at both the beginning and end of the narrative results from a melding of two separate traditions in the Arthurian canon—the chronicle tradition (which purports to be historical and focuses on Arthur’s military exploits) and the later romance tradition (which introduces more magical elements and valorizes courtly love). In the chronicle tradition, Bedivere is consistently named as one of the first knights dubbed by Arthur. He plays a prominent role in two episodes—Arthur’s fight against the giant of Mont Saint-Michel and the Roman campaign, where Bedivere dies gloriously in battle, fighting in his king’s mission to free Britain from Roman vassalage. Here, Bedivere is held up as an ideal knight—his courage, loyalty, and prowess are proven in his warrior’s death. In the romance tradition, on the other hand, Bedivere does not die in an early battle but survives to return Excalibur to the Lady of the Lake. Here, he serves as both the sole witness to Arthur’s passage to Avalon and as a messenger, bearing news of the king’s death to the surviving Round Table knights. When Sir Thomas Malory combined the two traditions—chronicle and romance—in his Morte d’Arthur , Bedivere became the only Round Table knight to live through Arthur’s entire reign—from his coronation through his death. A natural consequence is that in later retellings, Bedivere is frequently cast as the nostalgic narrator of Arthur’s story, Camelot’s sole survivor and a living memorial of the Arthurian golden age. Bedivere’s narrative role, then, shifts according to the literary trends of a given time period.
+Raymond H. Thompson maps Bedivere’s historical development into five distinct stages (NAE 34). In this essay, I follow Thompson’s stages until the final phase, where I expand on his work. While Thompson limited his study of modern adaptations to novels, I include short stories, poems, films, web comics, and visual art, as well as a few texts written since Thompson’s 1991 publication. My survey of Bedivere’s historical development begins with early Welsh texts. According to Thompson, Bedivere enjoyed great popularity in the Welsh tradition, but later romance writers (especially in the thirteenth century) frequently downplayed or completely ignored Bedivere as a character; he never has his own eponymous romance and has very few adventures in comparison to more popular knights like Gawain, Lancelot, Tristan, and Perceval. Thompson reasons that this decline in Bedivere's importance parallels changing chivalric values: “Each new champion overshadowed his predecessor, not only defeating him in armed combat, but exposing the limitations of his standards of behavior” (Thompson 225). 1 In the sections below, we see some of the knights who overshadow Bedivere in importance at various stages in his historical development. It is not until the twentieth century that Bedivere emerges out of the shadow of other knights and begins to play a major role in modern Arthurian fiction.
+Welsh literature and the early chronicle tradition
+Bedwyr, as he is known in the Welsh tradition, holds a position of prominence amongst Arthur’s warriors. He is the son of Pedrawd (Bruce 61) and father of two children, son Amhren and daughter Eneuog. Bedwyr’s name is sometimes accompanied by the epithet pedrydant , a term which can be broken down into two elements: petr ( y ) meaning ‘perfect, complete’ and dant meaning ‘sinew.’ Bedwyr is thus “perfect of sinew” (Bromwich 286), despite the fact that he is missing a hand (presumably from a war wound). This description emphasizes both his physical appearance and his skill in battle, two traits which explicitly characterize the Bedwyr in the Mabinogion ’s tale of Culhwch and Olwen :
+There was this about [Bedwyr]: none was so fair as he in this island except Arthur and Drych son of Cibddar. And this too: though he were one-handed, three armed men in the same field as he would not draw blood before him. Another gift of his was that his spear held one wound and nine counter-thrusts ( Mabinogi 132).
+The Mabinogi author’s emphasis on Bedwyr’s skill as a warrior is also consonant with his description in the Welsh triads, where he appears twice (in Triad 21 and 26 WR 2 ). In the former, “Bedwyr son of Bedrawc” is singled out as the only man “diademed above” the “Three Diademed Battle-leaders of the Island of Britain” (41)—Drystan, Hueil, and Cai. While the significance of the diadems is unclear, Rachel Bromwich conjectures that they “appear…to have been a mark of distinction worn on the head by the foremost champions in battle, perhaps as an incentive to draw the enemy's attention to them” (41). The imposition of Bedwyr as a fourth individual in a genre which usually includes only three names suggests that Bedwyr is superlative in his courage. Indeed, this seems to be the sense in which his name is invoked by the fourteenth-century Welsh poet Iolo Goch in his panegyric to Edward III, whom he favorably compares to Bedwyr (Iolo Goch 2). Bedwyr is thus upheld as a paragon of warriors.
+Also conventional in the Celtic corpus is Bedwyr’s close partnership with Cai (later Kay), though one scholar has called Bedivere “rather colorless compared to the admittedly controversial Kay” (Nickel 35). It is certainly the case that Welsh authors tended to give Cai greater prominence than his companion. The two are paired in almost all extant Welsh Arthurian literature: in both of Bedwyr’s appearances in the triads, in the earliest known Arthurian poem “Pa Gur yv y porthaur?” (“What Man is the Gatekeeper?”), in the Mabinogi , and in the eleventh-century Life of Saint Cadoc in which they team up to persuade an unusually lascivious Arthur not to “fulfill…his lustful desires upon a fleeing maiden” (Roberts 83). But Culhwch and Olwen portrays their partnership most extensively. In the tale, Cai’s and Bedwyr’s names are placed at the beginning of an enormous catalogue, a stunning list which names over 200 characters in Arthur’s court. Later in the tale, the pair share joint leadership over a group of seven warriors who undertake several quests together. In a memorable moment on one such quest, Bedwyr catches a poisoned spear thrown at him by a giant, and hurls it back to wound his enemy—a demonstration of his skill with spears mentioned in Triad 21. This is one of the few instances where Bedwyr takes center stage over Cai. But even though Cai is given a more active role in these adventures, it is Bedwyr who continues to serve Arthur after Cai abandons the quests (after Arthur insults him).
+The Cai-Bedwyr partnership is further elaborated in Geoffrey of Monmouth’s twelfth-century chronicle, Historia Regum Britanniae ( History of the Kings of Britain ), where the two are usually identified as a pair and often act in parallel. Kay is named Arthur’s Seneschal in the same breath as Bedevere is his Cup-Bearer. After Arthur’s successful campaign in Gaul, he awards Kay lordship over Anjou, while Bedevere is simultaneously given Neustria (Normandy). To these minor mentions Geoffrey adds two Bedevere episodes that are not extant in the Celtic material. First, Bedevere and Kay acccompany Arthur in his battle against the giant of Mont Saint-Michel, a rare moment when Bedevere is featured over Kay. It is he who encounters a rape victim of the giant, and she chokes out her story to the sympathetic knight. Bedevere, deeply moved, comforts her with a promise of help and returns to Arthur with the news. After an enraged Arthur slays the giant, Bedevere is given the honor of decapitating the corpse and displaying it as a gruesome trophy. In the second of Geoffrey’s additions, Bedevere provides one of the chronicle’s most moving moments when he dies in the Battle of Saussy, impaled on the lance of Boccus, King of the Medes. His death spurs Kay into a vengeful fury and, in the process of retrieving Bedevere’s corpse, Kay himself receives a mortal wound. It is thus left to Hyrelgas, Bedevere’s nephew, to avenge his uncle:
+[Hyrelgas] gathered round him three hundred of his own men, made a sudden cavalry charge and rushed through the enemy lines to the spot where he had sent the standard of the King of the Medes, for all the world like a wild boar through a pack of hounds, thinking little of what might happen to himself, if only he could avenge his uncle. When he came to the place where he had seen the King [Boccus], he killed him, carried off his dead body to his own lines, put it down beside the corpse of the Cup-bearer and hacked it completely to pieces. With a great bellow, Hyrelgas roused his fellow-countrymen’s battalions to fury exhorting them to charge at the enemy and to harass them with wave after wave of assault, for now a new-found rage boiled up within them and the hearts of their frightened opponents were sinking. (Geoffrey of Monmouth 252-53)
+Bedevere’s death thus not only becomes an opportunity to enact familial vengeance but also serves as a turning point for the Britons in the larger battle. First Bedevere’s and then Kay’s deaths initiate a rallying of Arthur’s men, which ultimately leads to victory against the enemy. And in a final homage to their friendship, their twin burials are narrated in parallel with Kay buried in Chinon (in Anjou) and Bedevere in Bayeaux (in Neustria).
+Twelfth and Thirteenth Century Romance
+During the flowering of Arthurian romance in the twelfth and thirteenth centuries, romance writers virtually ignored Bedivere as a character. He never stars in his own romance. If he is mentioned at all, it is only in a minor role or simply as a name at court. Chrètien de Troyes, arguably the creator of the Arthurian romance genre, scarcely brings up Bedivere in any of his five works. The voluminous Vulgate cycle, the most complete French iteration of the Arthurian story, mentions Bedivere only briefly and where he does appear, his adventures adhere closely to Geoffrey of Monmouth’s template. In these brief appearances, though, it is important to note a couple of key changes: first, he is consistently named as Arthur’s constable, rather than cup-bearer. According to A. J. Greimas’s Dictionnaire de l’ancien français , the earliest definition Old French conestable , which is roughly contemporaneous with these romances , stems from Latin comes stabuli, meaning head groom in a stable. Later, it signified authority more generally — as chief officer at court or field-marshal of an army. Thus, we begin to see Bedivere associated with the horses of Arthur’s cavalry, a detail that many modern writers will later appropriate. Second, though Bedivere sometimes fights in the Battle of Saussy, he survives it. He does not, however, go on to assume his iconic role quite yet. In the Vulgate cycle—the first time that Excalibur’s return to the lake occurs—the sword-thrower is identified not as Bedivere but as a knight named Girflet. 3
+Among the few romances that do give him original adventures—albeit in a cameo role—are the thirteenth-century Old French poem Yder , the Didot- Perceval , and Claris and Laris . His brief appearance in Yder shows a very different relationship between Bedoer and Kei. Instead of being Kei’s closest ally, Bedoer mocks Kei for his incompetence against the protagonist Yder (Kei is defeated thrice in jousting), warns him against dishonoring himself, and sarcastically shows more concern for the “finest Arab horse” (l. 1277; Romance of Yder pp. 68-69) that Kei rides than for the knight himself. The Didot- Perceval shows an even more scornful Beduier. In this text’s rendition of Arthur’s Roman campaign, Beduier and Gavain are sent to the Roman emperor with Arthur’s defiant message—a refusal to pay tribute to Rome. When one of the legates insults Britons, calling them liars and boasters, Beduier kills him on the spot, sparking a battle which ultimately leads to the British-Roman war. In both these romances, Bedivere is killed by Mordred’s forces when Arthur returns to Britain, following the general plotline of the chronicle tradition. In contrast, the Old French Claris and Laris casts Bedivere in a wholly original role as a mediator attempting to reconcile two feuding brothers, Alain and Davis. Bedivere is imprisoned in the attempt, and through Claris’ intervention, is eventually released. All of these Bedivere episodes, though, represent relatively brief incidents in romances largely designed to showcase the adventures of other knights.
+Fourteenth-Century Romance and Malory
+It is not until the mid-fourteenth-century English Stanzaic Morte Arthur that Bedivere survives both the Roman campaign and the final battle, and he replaces the Vulgate’s Girflet as the executor of the king’s dying wishes. The English poem is the first text to assign the task of returning Excalibur to the water to Bedivere. Here, we begin to see scenes familiar to modern readers. After the battle against Mordred, Bedivere and his brother Lucan carry the mortally-wounded Arthur to safety. Lucan literally works himself to death, causing his heart to burst, and leaves Bedivere alone with Arthur. It is at this point that the king commands Bedivere to cast Excalibur back into the sea. But Bedivere is unwilling to let the sword be lost to human hands, so he hides it and lies to Arthur that he has completed the task. Arthur sees through his deception and, after another failed attempt, 4 Bedivere finally complies—throwing the sword back into the sea, where a hand rises out of the water to catch it and brandish it thrice before drawing it underwater. A century later, Malory’s adapted this scene in his Morte d’Arthur , emphasizing slightly different issues. For example, the reluctant Bedivere is twice lured into keeping the sword by its magnificent appearance: “And by the way he behylde that noble swerde, and the pomell and the hauffte was all precious stonys. And than he seyde to hymselff, ‘If I throw thys ryche swerde in the water, thereof shall never com good, but harme and losse’” (Malory 1239). Arthur, then, clearly attributes Bedivere’s disobedience to personal avarice, accusing his knight of desiring profit from Excalibur’s “ryches” (1239). Given that Excalibur symbolizes Arthur’s legitimate kingship, Bedivere’s behavior, Arthur insinuates, is tantamount to treason. The king even threatens to kill Bedivere should he fail for a third time to return the sword (1239). This scene, where Bedivere gains a defining role in Arthur’s death, is later immortalized by Tennyson.
+Both the Stanzaic Morte and Malory continue to follow Bedivere after Arthur’s death. In the earlier poem, he joins a monastery where Lancelot eventually arrives after being rejected by Guinevere. There, Bedivere recounts the story of Arthur’s death to Lancelot and later witnesses Lancelot’s death. Malory expands these final scenes. As in the Stanzaic Morte , Bedivere is left alone after Arthur’s barge sails to Avalon and, distraught, he wanders in the forest overnight until he finds a hermitage. There, he discovers a newly-dug grave and hears the hermit’s story of the ladies in the night who came to bury an unnamed corpse. Bedivere identifies the grave as Arthur’s and renounces the knightly life for a holy one in order to fulfill his liege’s last request—to pray for his soul. Malory, however, famously questions Bedivere’s words: where Bedivere believes Arthur is definitely dead and buried, Malory introduces alternative, more hopeful, perspectives and leaves open the possibility that Arthur is still alive but grievously injured on Avalon. Malory implies that Arthur will return one day. In the end, when the seven surviving knights follow Lancelot’s dying wish to go crusading in the holy lands, Bedivere is the only knight to remain at Glastonbury, faithfully guarding the grave and praying for Arthur.
+Other than his embellishments to this final scene in regard to Bedivere, Malory largely imitates the plotlines of his sources—either the fourteenth-century Alliterative Morte Arthure (an English poem in the same chronicle tradition as Geoffrey of Monmouth) or the Stanzaic Morte . 5 Malory frequently calls Bedivere “the Bolde” or “the Rich [powerful],” two epithets which are attested in the English sources. He keeps Bedivere’s three key episodes: the fight against the giant of Mont Saint-Michel, the battle of Saussy, and the final return of Excalibur. Where Malory does take liberties, it is only in matters of emphasis. He downplays Bedivere and Kay’s friendship; unlike Geoffrey who has Kay rescue Bedivere in the battle of Saussy, Malory des not involve Kay in Bedivere’s wounding. It is instead Lancelot and Lovell who rescue Bedivere; Kay is injured separately. Such a change fits with Malory’s overall glorification of Lancelot as the ideal knight. If Malory’s Bedivere is partnered with anyone, it is not with Kay but with Bedivere’s brother, Lucan.
+Tennyson’s Idylls of the King
+Bedivere’s next evolution was to become not just a participant in the Arthurian story but also to narrate it, a step that first occurred in the Victorian era. Alfred Lord Tennyson, English poet laureate, was the first to explicitly feature Bedivere as storyteller in his Idylls of the King , capitalizing on the (insular, if not Continental) tradition of his presence both at the beginning of Arthur’s reign and at his death. Bedivere appears in only two of the Idylls , “The Coming of Arthur” and “The Passing of Arthur,” but both are important for bookending the narrative. His steadfast presence is acknowledged by Arthur, who commends him as the “[f]irst made and latest left of all the knights” (“Passing,” l. 2). Bedivere makes his first appearance in “The Coming of Arthur” when he is sent on the king’s behalf to Cameliard to sue for Guinevere’s hand in marriage. But when her father Leodegran questions Arthur’s legitimacy as king, the bold sir Bedivere—in an episode unique to Tennyson—lives up to his name by asserting himself: “[f]or bold in heart and act and word was he, / whenever slander breathed against the King” (“Coming,” ll. 175-76). The subsequent tale he tells to Leodegran is a version of Arthur’s origin story (one of several competing stories surrounding Arthur’s birth), reminiscent of Malory’s account. Though he did not witness Arthur’s birth, Bedivere asserts “[his] belief” that Arthur is the late king’s son, conceived out of wedlock by Uther and Ygerne, wife of Gorlois. After Uther’s death, Bedivere claims, Merlin whisked the infant prince away from the dangerous power vacuum surrounding the throne to the safety of Sir Anton’s household, where he was raised ignorant of his royal birth. Of the three narratives told of Arthur’s birth, Bedivere’s is the most realistic. Where the other storytellers, Bellicent and Bleys, give accounts that highlight the magical or divine elements of Arthur’s coming, Bedivere refuses to let mysticism color his report. (Even when Merlin appears, Bedivere does not call him a “mage” or even a “wise man,” as others do, but leaves his name unadorned.) Rather, Bedivere seems to believe that Arthur is simply and appreciably human; he situates his account between others’ who “call [Arthur] baseborn, and… hold him less than man, / And…those who deem him more than man, / And dream he dropt from heaven…” (“Coming,” ll. 179-82). The veracity of Bedivere’s account is open to debate, but Leodegran eventually consents to marry his daughter to Arthur, indicating his belief—concurring with Bedivere’s—that Arthur is a legitimate heir to the throne.
+Bedivere’s role in the final idyll, “The Passing of Arthur,” puts readers in more familiar territory, adhering closely to Malory’s plot of Excalibur’s return to the Lake. One change that Tennyson makes is to intensify Arthur’s displeasure with Bedivere’s two failed attempts. After the first attempt, Arthur accuses him of disloyalty, betraying “thy fealty” (“Passing,” l. 243)—an insult that would no doubt sting the “first-made” knight. But when Bedivere fails for the second time, Arthur adds avarice and emasculation to his accusations: “Thou wouldst betray me for the precious hilt; / Either from lust of gold, or like a girl / Valuing the giddy pleasure of the eyes” (“Passing,” ll. 294-96). His insults hit home and Bedivere promptly executes Arthur’s orders in his next attempt.
+More important than Arthur’s behavior is the access which Tennyson allows into Bedivere’s thoughts. Here, readers can see the discrepancy between Arthur’s accusations and Bedivere’s true, noble motives for keeping Excalibur despite his king’s orders:
+“What record, or what relic of my lord
+Should be to aftertime, but empty breath
+And rumours of a doubt? But were this kept,
+Stored in some treasure-house of mighty kings,
+Some one might show it at a joust of arms,
+Saying, ‘King Arthur's sword, Excalibur,
+Wrought by the lonely maiden of the Lake….’
+So might some old man speak in the aftertime
+To all the people, winning reverence.
+But now much honour and much fame were lost.” (“Passing,” ll. 266-77)
+Here, Tennyson makes it clear that Bedivere’s intentions for the sword stem from his chivalric love for his king, rather than personal gain. His worries over others’ “doubt” have expanded from whether Arthur is a lawful king (in the first idyll) to whether he will be remembered at all. With Camelot razed to the ground, the vast majority of the Round Table knights dead, and no heir, Bedivere questions whether future Britons would believe that such an accomplished king and fellowship could ever have existed. To him, Excalibur is the one tangible artifact that might prove the truth behind the legend. The sword’s marvelous appearance, adorned with otherworldly “elfin” jewels, inscribed with “the oldest tongue of all this world,” and the blade “so bright / that men are blinded by it,” simply makes Arthur’s splendor that much more convincing (“Coming,” ll. 299-301). For Bedivere personally, the sword also seems like a relic of affective significance, the key to his own “treasure-house” of memories. It is Bedivere, not Arthur, who announces the end of a golden age. In a passage full of pathos, he laments that
+“[N]ow I see the true old times are dead….
+But now the whole Round Table is dissolved
+Which was an image of the mighty world
+And I, the last, go forth companionless,
+And the days darken round me…” (“Passing,” ll. 397-405)
+Bedivere’s final prayer is that “after healing of his grievous wound / [Arthur] comes again” (“Passing,” ll. 450-51). Thus, it is Bedivere who originates the idea of Arthur’s possible return. His wishful thinking seems to be rewarded as the final lines recount his hearing of “faint…sounds, as if some fair city were one voice / Around a king returning from his wars” (“Passing,” ll. 457-61). Tennyson’s final verses, however, are littered with qualifiers (“seems,” “he thought”) that allow skeptical readers to question Bedivere’s possibly biased perception. The seeds that Tennyson plants here are later sown and reaped by future writers who portray Bedivere as the primary narrator of Arthur’s story; some of them question Bedivere’s trustworthiness as an Arthurian chronicler and, like Tennyson, use his perspective as a means of complicating readers’ understanding of Arthur.
+Modern Fiction, Part 1: Bedivere as Storyteller
+Modern authors have appropriated Bedivere more often than one might expect; what writers seem to find attractive about Bedivere is that he provides an opportunity for them to reflect on the ethics of their craft. As the sole survivor of Camelot, Bedivere feels a responsibility to his lost king to tell and retell Arthur’s story in the hopes of keeping his memory alive. In telling Arthur’s story, Bedivere not only commemorates his lord but also is able to re-live the glory days of his youth when he played a crucial role in helping Arthur craft the golden age of his kingdom. As a result, twentieth and twenty-first century writers often cast Bedivere as both the firsthand source and the narrator of Arthur’s story, sometimes using an elderly Bedivere’s memories as the means by which we readers access the Arthurian narrative. By making Bedivere the narrator, these writers can claim to tell the “true,” behind-the-scenes story of the legendary king. Using Bedivere as a mouthpiece allows writers to pose questions like: How trustworthy a narrator is Bedivere? What kind of story is he telling? Should he be beholden to objective truth, reciting only those events he witnessed? Should readers allow Bedivere the leeway to glorify Arthur, even if this means exaggerating or downright ignoring the historical truth? Such questions raise issues regarding the ethics of storytelling and ultimately boil down to the vexed question of an author’s purpose in telling a story.
+So-called “historical” novels are particularly apt to cast Bedivere as narrator because they, as a genre, are particularly concerned with historical realism or verisimilitude. Such novelists play with the idea of writers (even fiction writers) as historians, invested in chronicling or at least imagining a “real” world in which Arthur and his followers existed. They posit Arthur as a real figure and set his story in a particular historical moment, trying to render their narrative accounts as realistic as possible, building the Arthurian world out of Dark Age details and surrounding Arthur with historical and psuedo-historical figures. Some of these novelists include a preface or afterword which cites “facts” that “recent research” has unearthed about the historical Arthur. While the majority of historical novels I survey were published between the 1960s and 1980s, the historical fiction is still thriving in the twenty-first century. It should be noted that historical fiction is no longer confined to novels; some of the texts I examine explore similar themes of truth vs. fiction, but are not novels but rather short stories or even poetry. This section on modern literary interpretations of Bedivere is divided into two parts: first, I explore the trope of Bedivere-as-narrator in several texts; then, I look at Bedivere in major, but non-narrator, roles in other novels. I would like to point out that these two trends do not evolve in a linear manner from one to the other; rather, both occur simultaneously as authors explore various ways of making Bedivere a character more central to the Arthurian story.
+Key ‘historical’ novels that feature Bedivere as narrator include George Finkel’s Twilight Province (1967; Watchfires to the North in the U.S.), Roy Turner’s King of the Lordless Country (1971), Catherine Christian’s The Sword and the Flame (1978; The Pendragon in the U.S.), and Wayne Wise’s Bedivere: The King’s Right Hand (2011). Christian’s novel is particularly interesting in its treatment of Bedivere. Narrated from his death bed in an abbey, Bedivere tells Arthur’s story to the monk Paulinus, who records it for posterity. As a scribe, Paulinus—like Christian herself—is invested in separating truth from legend; he pushes Bedivere for specific dates and statistics and, understandably, wants proof of Arthur’s Christianity. Christian’s choice of Bedivere as narrator allows her to play with the problematic concept of objective truth, especially in scenes where magic or mysticism is involved. For example, Bedivere hears of the Grail quest secondhand from Lancelot and does not hide his skepticism; he considers Lancelot mad for leaving Camelot undefended to go on a seemingly pointless search. Later, Bedivere twice witnesses a “red light” (Christian 494, 599) that he associates with the Grail, suggesting that Christian allows the possibility of a supernatural world to remain. But the ever-pragmatic Bedivere downplays these moments, preferring to help Arthur “man the fort” at Camelot while all the knights are Grail-questing.
+At other key moments, Bedivere is absent; he misses the formative years of Arthur’s stint as “dux bellorum” or Count of Britain because General Ambrosius sends him to Byzantium as an ambassador to request military backing against the invading Saxons. Similarly, he forgoes participating in the Battle of Badon in favor of defending Camelot, and he is thus able to save Guinevere when the traitor Meliagaunt abducts her. At other times, Bedivere’s perception is compromised by illness or fever brought on by untreated battle wounds, making his memories vague. And Christian further complicates the reliability of his narrative by introducing other narrative voices. Although Bedivere witnesses Arthur’s drawing of the sword from the stone, readers hear about the event not as it happens but three years later and from two perspectives—first, through a boasting decurion who was on duty that day, and only later through Bedivere’s eyes. Bedivere, though, is less interested in the ceremony than in what follows it, a much more intimate scene where he witnesses Arthur falling in love and sleeping with his half-sister Ygern (Christian’s Morgause figure). Due to the personal and potentially controversial nature of this news, Bedivere withholds this information from Paulinus. He is a sensitive storyteller, omitting events from the official narrative that “a man concerned only with facts could never understand. The things that only Bards and the defeated know” (575).
+To legitimate Bedivere’s narrative, Christian casts him in the role of a harper, the itinerant storyteller of the Middle Ages, who can sometimes be prophetic. Bedivere is chosen by the British natives to be trained as a harper and excels so far in his studies that he is named the new “Merlin” (a title, not a name) after Arthur’s death when the former bard can no longer perform his duties. As the Merlin, he has a duty to the people to keep alive their cultural heritage by telling and retelling Arthur’s story in the hopes that he might one day return. As one character tells Bedivere:
+What you tell them, they will believe, and cherish, and their children after them. His memory, and the memory of the truths he lived by, are the heritage and the Hallows of Britain. They are all he had to leave. Only you, now, my dear, can see to it his people are not robbed of that rich heritage, for you are Merlin the Messenger. (589-90)
+In keeping with this theme of music, Christian—instead of providing chapter titles—gives each section of her novel a musical notation (allegro, andante) or genre (aubade, march, requiem), allowing readers to imagine Bedivere performing the Arthurian story as a lay, with his harp in hand.
+A lesser known but equally forceful portryal of Bedivere as narrator comes in Catherine Wells’ 2000 short story, “A Hermit’s Tale.” It would be more aptly titled “A Knight’s Tale” since the titlular hermit is revealed at the end to be the warrior Bedwyr, who—refusing to return to court after Arthur’s death—survives by “living like a hermit” off the land (Wells 18). But despite Wells’ chosen title, Bedwyr’s narrative style sounds like anything but a hermit’s; where readers might expect a secluded holy man to narrate tales in a subdued or moralistic tone, Bedwyr’s storytelling is fast-paced, gruff, engaging, and boldly opinionated. The tale reads like stream-of-consciousness, interrupted both by Bedwyr himself, who frequently pauses to address his listeners and demand more wine, and by his audience, who interjects comments. Reading Wells’ short story is an engaging experience, for readers are privy only to Bedwyr’s voice; even when Bedwyr’s listeners interrupt the tale, we do not hear them; instead, we hear only Bedwyr’s responses. Thus, based on clues in the text, we are asked to fill in the gaps, creating a participatory reading experience. For example, when Bedwyr pauses in his story to respond to a listener’s comment, he says, “Yes, yes, Gwenhwyfar, I haven’t forgotten” (13). From Bedwyr’s remark, readers learn that the queen is among Bedwyr’s audience; moreover, we might infer from earlier evidence that Bedwyr cares little about what others think of him, for he has recently called Gwenhwyfar a “silly nit of a thing” (11) despite the fact that she can hear his criticism.
+Through such indirect evidence, Wells offers readers a unique characterization of Bedwyr. He is not only a colorful storyteller, but also a stereotypical knight. He cares little for affairs of heart, dismissing Gwenhwyfar and insulting her intelligence while praising Arthur for his clever strategems on the battlefield. Though he comes across as a somewhat boorish speaker, there are hints of a more courtly sense of honor. For instance, in the pivotal scene where Arthur requests he return the sword to the lake, Bedwyr—as in Malory—is tempted to keep the sword for himself, but eventually tosses it into the water because “I couldn’t think of a man worthy enough to hold it” (18). His knightly prowess emerges also in his open admiration for Arthur’s bloodlust and his own joy in battle. Bedwyr’s warrior spirit infuses the entire text; it comes to the forefront most prominently at the end, when he gives a definitive final interpretation of Arthur’s downfall:
+Did [Gwenhwyfar] really think it was about her?
+What?! Do I have to spell it out for you? It was about battle, you ninny! It was about a man who wasn’t really alive unless he was fighting someone! It was about a great lot of us who, when we had no Saxons left to fight, fought each other. Let me ask you something, boy. You must have heard the story of Camlann: who do they say won, Arthur or Medraut? Arthur? Well, that’s good. Tell it that way, that Arthur won the battle. But do you know who really won? The Saxons. The Saxons won, and they weren’t even there. Breton slew Breton, and in that one day we lost all the best warriors in the Isle of the Mighty.
+We have defeated ourselves.
+And what would Arthur say, do you suppose, if he knew what he’d done at Camlann?
+Ha. He’d say, “But Bedwyr—wasn’t it a glorious fight?” (18-19)
+Wells’ portrait of Bedwyr thus is unique not only for sketching a coarser portrait of Bedivere than Christian’s, but also for highlighting Bedwyr’s narrative role quite differently—asking readers to participate more actively in interpreting Arthur’s story through Bedwyr’s narration.
+English poet Alan Brownjohn takes the trope of Bedivere as storyteller a step further, depicting him as a well-intentioned fabricator of fantastical tales. In his 1972 narrative poem, “Calypso for Sir Bedivere,” he reinterprets the final Excalibur scene to highlight the jarring discrepancy between a naïve, high-minded Bedivere and a grimly realistic world that cannot fulfill his expectations. Because it is told from Bedievere’s perspective, narrating in the first person his thoughts and speech, the poem’s style of sing-songy rhyming couplets lends its protagonist the air of youth and naiveté. We can see his idealism when Bedivere opens the poem by insisting on the importance of Excalibur: “But it was not only a sword to me. / It was a symbol, like, of virility” (Brownjohn 26). His earnest insistence that the sword means something causes him to question Arthur’s decision to discard it more openly than his earlier analogues, a pattern of thought that Brownjohn emphasizes by inserting a repeated four-line chorus with a fixed structure. The first two lines are always “Now King Arthur was a / Wise old king,” and the last two lines vary, though they always begin with a “but” to reveal ways in which Bedivere actually doubts Arthur’s supposed wisdom.
+When Bedivere throws the sword into the lake, the results are disappointingly—though comically—pedestrian:
+. . . . There was a clatter and I saw it drop
+On the flat of its blade with an almighty plop,
+Making little muddy bubbles in the foggy light
+As it awkwardly, gradually sank from sight. (28)
+Faced with such an anti-climax, Bedivere deliberately makes up a narrative to fit his fantasy, “a story, you will surely see, / Fit for a symbol of virility” (29). The product of Bedivere’s active imagination, we learn, is the marvellous version that Malory and Tennyson tell, where the Lady of the Lake’s samite-clad arm rises from the depths to catch the sword; and it is this tale that Bedivere tells to a skeptical, “gimlet”-eyed Arthur.
+Then comes the unexpected twist, rendered in the chorus:
+King Arthur was a
+Wise old king
+But he didn’t tell the truth
+About everything. (29)
+In the end, Arthur not only accepts Bedivere’s fictional account but also “revers[es] that history” to claim that “exactly the same thing happened to me. / And the way you describe you finally shot it, / That was the way I originally got it” (29). Like Bedivere, Arthur recognizes the allure of the sensationalized story, appropriates it, extends it to rewrite the origin story of the sword, and, in so doing, lends what is essentially a lie the authority of the king’s word. The implications of Brownjohn’s interpretation are far-reaching. Unlike Christian, who gets at the slippery nature of subjective truth, Brownjohn draws clear distinctions between truth and lies, but suggests that patently false tales can be disseminated as factual accounts when authorized by those in power. Moreover, the more such tales are repeated (as Brownjohn’s Arthur’s tale is retold by Malory and Tennyson), the more they assume the veneer of truth. Brownjohn, however, does not cast judgment on Bedivere for his deceptive words. Instead, he seems to accept that willful embellishment is simply the storyteller’s instinct. As he puts it, it is natural for “you” or, it is implied, any would-be narrator to tell “some fancy history / to make art cover up for reality” (30).
+American fantasy writer Esther Freisner takes this idea of Bedivere as a fabricator to its logical, albeit extreme, conclusion, painting him as a malicious liar. In her 1996 short story, “Sparrow,” she shows the fall of Camelot from the point of view of a page pejoratively nicknamed Sparrow for his small stature and meek ways. Sparrow thanklessly serves a brutal and greedy Bedwyr, who has no qualms about stealing, lying, and killing for his own selfish ends. He routinely beats Sparrow and scavenges battlefields for the arms of dead knights (even his former comrades’) to sell for a profit. After the battle of Camlann, when he and Sparrow run across their mortally-wounded king, Bedwyr leads Arthur to a secluded spot in the forest away from prying eyes, on the pretext of bringing him to safety. There, Fresiner gives a horrific inversion of Bedivere’s final Excalibur scene: while Sparrow is sent to the Lake to collect water (where he encounters the mystical Lady of the Lake), Bedwyr uses the king’s own sword to execute Arthur and subsequently claims the throne. Aftewards, Bedwyr invents the tale audiences are most familiar with—where Arthur requests him to return the sword to the lake—but adds a twist ending: he claims that after he successfully threw the sword into the water, the Lady of the Lake brought it back to him and said:
+“‘Arise, Sir Bedwyr! Arise and take what is yours by right. Shall this good blade rust beneath the waters while Britain stands in need? Shall this metal crumble away while there remains one fit to wield it?’ And she gave the sword to me [Bedwyr].” (Fresiner 240)
+Like Brownjohn’s Bedivere, Freisner’s Bedwyr concocts fictions; but unlike Brownjohn’s knight, this Bedwyr manipulates the truth for his own selfish ends, to justify his usurpation of the throne. Moreover, he coerces the terrified Sparrow into verifying his false account, acting as the sole witness of that night’s events. Eventually, Bedwyr’s increasing abuse of power spurs the submissive and guilt-ridden Sparrow into defiant action, and he finally reveals the truth to the court. Although the story focuses more on the title character’s maturation, Freisner’s text is one of the most original portrayals of Bedivere, taking bold liberties in transforming his character into that of an evil knight. As far as I know, Freisner’s account is one of very few texts which depict Bedivere negatively. 6 But Freisner’s heartless version of Bedivere draws on one of the anxieties present in the original texts, posing questions like: What is the role of the storyteller? Must he always tell the truth? Is truth always morally superior to fiction or fantasy? Can fictionalized stories serve political ends? At what point are lies justified? When viewed in light of such questions, Freisner’s conniving Bedwyr is arguably the flip side of Brownjohn’s idealistic one.
+Modern Fiction, Part 2: Bedivere in Non-Traditional Roles in “Historical” Novels
+While some novelists depict Bedivere as the last survivor of Camlann, 7 others further expand Bedivere’s role. They feature him not as the narrator of the Arthurian story and last knight standing but in other key roles, sometimes replacing more popular Arthurian knights. In this stage of evolution, according to Thompson, Bedivere regains the position of prominence he occupied in the earliest Celtic texts, emerging out of the shadow of Kay and Lancelot in modern retellings. Among the authors who make him a substantial character (but not a narrator) are Parke Godwin in Firelord (1980), Rosemary Sutcliff in Sword at Sunset (1963), Gillian Bradshaw in In Winter’s Shadow (1982), and Mary Stewart in The Wicked Day (1984). 8 In raising Bedivere to a position of importance, three of these novelists give him traits usually associated with Lancelot: French or Breton origins and an adulterous affair (suspected or actual) with the queen. Several of these authors justify their decision to replace Lancelot with Bedivere by citing his “historical authenticity” or early association with Arthur, suggesting that Lancelot is a later, and thus less authentic, French import. Mary Stewart calls Lancelot “purely fictional” ( Last Enchantment 478) and even goes so far as to suggest that “in his relationship with Arthur [Bedivere] seems to be the original of Lancelot” ( Hollow Hills 496). By this, she seems to mean that Bedivere’s key features—his courage, fierce loyalty to Arthur, and (in Stewart’s version) his courtesy—match characteristics commonly associated with Lancelot, thus making Bedivere a natural choice to play Guinevere’s lover in retellings concerned with historicity.
+Rosemary Sutcliff, who is among the first authors to replace Lancelot with Bedivere, endows her Bedwyr with traits like horsemanship and musicality, characteristics especially important to the Celts. His horsemanship highlights his close relationship to Artos, since the driving force behind Artos’ military triumphs is his well-trained cavalry. Bedwyr plays a formative role in the establishment of the breeding herd as the only man who can ride the black stallion who becomes the foundation sire of Artos’ warhorses. This episode enables Artos’ first meeting with Bedwyr, who is initially presented as an itinerant horse trader:
+He was a very young man…but lean and sinuous already as a wolfhound at the end of a hard season’s hunting; naked save for a kilt of lambskin strapped about his narrow waist, the wool showing at the edges and something that looked surprisingly like a harp bag was slung from a strap across his bare shoulder. But…the thing that I chiefly noticed was his face, for it seemed to have been put together somewhat casually from the opposite halves of two completely different faces, so that one side of his mouth was higher than the other, and his dark eyes looked out from under one gravelly brow and one that flared with the reckless jauntiness of a mongrel’s flying ear. It was an ugly-beautiful face and it warmed the heart to look at it. (Sutcliff 50)
+His literal two-facedness foreshadows his betrayal of Artos and his affair with the queen. Indeed, when Medraut drops his first malicious hints of carnal attraction between the two, Artos momentarily sees in Bedwyr “the face of my enemy” (432). His skill with harp and voice gives Sutcliff’s otherwise introverted Bedwyr a means of connecting with his fellow warriors and a vehicle for memorializing Artos’ victorious battles. Ironically, this trait that makes Bedwyr so popular among Artos’ men also attracts Queen Guenhumara’s interest and sparks their love affair. He first plays his harp to comfort her after she has lost her first child to illness and, later, as she nurses Bedwyr after a serious injury. This latter scene is reminiscent of Tristan’s and Isolde’s (the other Arthurian adulterers) earliest encounters, in which the lovers establish a rapport based on their mutual love of music while she nurses him back to health. After the momentous revelation of their affair, Bedwyr returns to Artos to help him fight his final battle against Medraut. Unlike Malory’s Lancelot, Sutcliff’s Artos and Bedwyr reconcile and their friendship is able to survive the adultery which, in Malory, irreparably tears Camelot apart. Sutcliff’s rendering of the famous final scene, in which Artos requests Bedwyr to throw his sword into the lake, does not signify the return of Excalibur to its supernatural forger, but is symbolic of Arthur’s passing of kingship to Constantine.
+In a very different retelling, Parke Godwin casts Bedivere as Arthur’s foster brother, placing him in a role most commonly occupied by Kay. Bedivere grows up with Arthur, fights in their earliest battles together, is the first to swear allegiance, and is given a position of military importance (here, as Arthur’s standard-bearer). But unlike the novelists discussed earlier who replace Lancelot with Bedivere, Godwin’s Bedivere is the only knight who stands firmly with Arthur in his accusations against Guenevere—an episode original to Godwin. In Firelord , Arthur is caught between two worlds—the “historical” Romano-British court and the nomadic tribes of Celtic natives called Prydn. He is kidnapped by the Prydn in his adolescence (causing the usually stoic Bedivere to shed tears because he thinks Arthur is dead); and, while he is in captivity, Arthur grows to love their simple lifestyle so much that he marries Morgana, one of the Prydn matriarchs. But he returns to his former life when he sees a horde of invading Saxons and reverts to his old military instincts. From there, he ascends to kingship, including a political marriage with Guenevere. Much later, when Guenevere’s affair with Lancelot is in full swing, Morgana returns, hoping to be reunited with her husband and to introduce him to their son Modred. Arthur, still in love with Morgana, agrees to a public welcome, despite Guenevere’s vehement protests. When Morgana unwittingly insults and humiliates Guenevere before the entire court, the queen orders Lancelot’s men to kill Morgana and her entire family. Unbeknownst to her, Arthur elects to spend the night with his first wife and is there when Lancelot’s men attack and kill Morgana. Luckily, he posted Bedivere as a guard (the only man he trusts with his secret) and manages to overcome the assailants. Stricken with grief over Morgana’s murder, Arthur with Bedivere’s help tortures the remaining attacker into revealing their master. At court, Bedivere acts as sole witness when Arthur brings murder charges against Guenevere; and it is Bedivere himself who arrests Lancelot.
+Godwin’s Bedivere is also unique because he does not remain a bachelor. Unlike Arthur, he embraces his humble beginnings (as son of Gryffyn, Uther’s master of horse); he marries his cousin Myfanwy and has a daughter named Rhonda. His marriage distances him from his soldierly duties, and allows him “something of his own for once” (Godwin 197), a fact that Arthur notes nostalgically. Myfanwy and Rhonda mellow Bedivere’s hard exterior, so that “[t]he long, too-taut body relaxed and filled out, the eyes and mouth lost the hard vigilance learned on the Wall” (197), and this newfound tenderness enhances Bedivere’s aptitude as Arthur’s adviser. When Guenevere miscarries Arthur’s child, Bedivere draws from his experiences as a father to comfort both her and Arthur. In fact, he grows so close to the royal couple that Arthur’s dying wish is to entrust him to return the imperial sword not to some magical mere but to Guenevere, so that she can rule legitimately. Arthur’s final letter to Guenevere beseeches her to listen to Bedivere as an adviser. Thus, both Sutcliff and Godwin are examples of novelists who raise Bedivere to a position of central importance in their retellings, and allow him to take on roles previously assigned to other Arthurian knights.
+Bedivere in Visual Art
+Bedivere is rarely represented in visual art. But when he does appear, artists (mostly painters) tend to portray his key moments in the “Death of Arthur” scene. As far as I can tell, there have been no noteworthy images of Bedivere’s earlier roles, either in the Celtic tales or in the chronicle tradition; surprisingly, I have found no renderings where he is featured in the battle with the giant of Mont Saint-Michel. Most paintings of Bedivere were composed during or after the pre-Raphaelite era in the nineteenth century. Children’s book illustrator Walter Crane and the Japanese-influenced Aubrey Beardsley are among those who have famously illustrated the scene where Bedivere flings Excalibur back into the lake. Other scenes commonly depicted include Bedivere watching over his wounded king on the battlefield (John Mulcaster Carrick, Sidney Harold Meteyard, and R. Scott Caple in a mixed media triptych) and Bedivere’s attempts to carry a mortally-wounded Arthur on his back to safety (Alfred Kappes and Frederic George Stephens). Artists who have portrayed a pensive Bedivere watching Arthur on the Avalon-bound barge include W. H. Margetson, Florence Harrison, Henry Hugh Armstead (in his bas relief in wood), William Hatherell, and Phoebe Anna Traquair.
+Film and Digital Media: Bedivere as a Comic Figure
+I would like to add a brief foray into recent Arthurian material that is not concerned with historicity but which has a more comic tone. Such material includes not only novels but film, graphic novels, 9 and web comics that treat Arthurian characters with a tongue-in-cheek humor. In these texts, minor knights like Bedivere tend to be simply names indistinguishable from one another. But a few comic adaptations feature Bedivere more prominently, twisting source materials in innovative ways to surprise their audience. One thinks, for instance, of Terry Gilliam’s film Monty Python and the Holy Grail (1975) where Sir Bedevere is memorably introduced as a knight with an exceedingly strange brand of logic. His arrival coincides with a public accusation of witchcraft against a woman. Though Bedevere’s knightly appearance suggests that he might defend the woman or prove her innocence, Gilliam instead thwarts viewer expectations by having Bedevere reason his way to the opposite conclusion, using syllogistic logic. He observes that since both wood and witches burn, then witches must be made of wood. Furthermore, wood floats just like a duck, ergo if the woman weighs the same as a duck, she must be a witch. The comedic payoff comes not just in the fact that the woman and duck, when measured, unexpectedly balance the scales, but when Arthur, who has witnessed Bedevere’s sophistry, asks “Who are you who are so wise in the ways of science?” ( Monty Python ). Arthur proceeds to dub Bedevere the first knight of the Round Table not for his loyalty but for his demonstrated wisdom. Thompson calls such thwarted expectations “double reversals” (115), a technique Gilliam uses to deconstruct medieval stereotypes for ironic purposes.
+With the inception of digital media, Bedivere’s character has become even more unstable. Paul Gadzikowski’s Arthur, King of Time and Space , a daily web comic, tells the familiar Arthurian story simultaneously in three separate timelines: the “fairy tale” or medieval Malorian arc, the contemporary arc, and the space arc. The contemporary arc casts the protagonists as adolescents in high school while the space arc, set in the future, locates them on the starship Excalibur . The juxtaposition of the three arcs allows Gadzikowski to set up the familiar medieval arc as something of a “control” group (in which all the characters inhabit their traditional roles), while changing key traits of certain characters in the other two arcs. Bedivere, for example, is paired with Kay as Arthur’s constant companions in the fairy tale arc but he is made female in the other two arcs (as are Tristram and Gareth), which allows Gadzikowski to reinterpret his partnership with Kay as a romantic one. As Christina Francis observes, this gender play “create[s] an interesting question….What qualities signify masculinity? Which femininity? Since his/her [personal] qualities never change, Gadzikowski’s strip argues for a conflation of gender determiners” (Francis 38). For example, “Bedivere” is accepted as a perfectly normal name for a woman, his physique is consistently slender, shorter than Kay’s, and blond-haired in all three arcs, and his female identity affects neither his professional rank (he and Kay share the post of deputy regent in the space arc) nor his knightly prowess (both he and Kay join ROTC in the contemporary arc). In almost all instances, he also dresses identically to Kay.
+Gadzikowski also playfully acknowledges his debt to the earliest sources when Kay complains to Bedivere that
+You and I were originally mainstays in Arthurian legends. Then Gawain got mixed in, and Lancelot got mixed in, and our roles were diminished. Now I only get remembered as a loudmouthed screwup, and you only get remembered if people read Tennyson in high school. (02/03/09)
+Though readers may laugh, Gadzikowski’s knowledge of his sources allows him to alter the traditional plot in innovative ways. For example, Bedivere in the contemporary arc becomes the legal guardian of the orphaned Arthur and Kay because she turns 18 sooner than they do. Such a change could not have been made without implicit, Malorian assumptions that Arthur and Kay grew up as brothers and formed trusting relationships early in life, and that Bedivere was one of Arthur’s first and closest friends. In fact, Gadzikowski’s plot twist logically extends the relationship. Bedivere’s guardianship, according to Francis, makes her a maternal or “traditional childcare figure….or at the very least [a] responsible ‘adult’” (Francis 39) accountable for the antics of her younger step-siblings.
+But in February 2009, Gadzikowski permanently reverted Bedivere’s sexual identity back to male in all the timelines. His rationale for doing so is narrated in an extended four-day dialogue between Kay and Bedivere, where they break the fourth wall to address readers directly. Having already explored a lesbian relationship with (female) Tristan and Isolde, Gadzikowski wanted now to depict a homosexual male relationship, though Bedivere wryly concedes this might be seen as “belated tokenism” (Gadzikowski 02/03/09). Meanwhile, a bewildered Kay asks “Do I get a say in this?” At the end of this arc, just as the ponytailed Bedivere transforms into a bearded one, Kay justifies Gadzikowski’s decision in knightly terms: “We were—and are—heroes, and heroes seek challenges. If being a happy gay couple in the face of possible charges of tokenism…is the quest to come our way, so be it.” (02/03/09)
+The creation of the new homosexual couple proved timely. Two years later in December 2010, Gadzikowski cast both men in military roles in response to a contemporary controversy. In a strip published on Christmas Day 2010, Arthur asks Kay and Bedivere what they are doing for Christmas. The couple, both dressed in military camouflage, respond:
+Bedivere: “Now that Don’t Ask Don’t Tell has been repealed—“
+Kay: “—on New Year’s Eve we’re going across the state line and getting married.” (12/25/10)
+Three years later, the story arc continues when the uniformed Kay introduces Bedivere (now visibly graying) as his husband. Gadzikowski draws Bedivere with only one arm, implying that he lost his other in battle. This detail functions on two levels, past and present: it shrewdly alludes to the Welsh tradition of the one-handed Bedwyr; and it allows for the decorated war hero Bedivere to qualify as legally “disabled,” though it is unclear if Bedivere reaps any financial benefits from his condition. In July 2013, Gadzikowski labeled Bedivere as transexual for the first time (07/13/13), which allowed one character to archly observe that “you couldn’t still be serving, because the US army classifies ‘Gender Identity Disorder’ as a disqualifying mental illness” (07/17/13). Gadzikowski’s changes to Bedivere’s traditional character clearly serve as political critiques, giving voice to marginalized populations (homosexuals, transexuals, veterans, the disabled) and allow Gadzikowski to engage with controversial current events. This latest evolution (or destabilization) of Bedivere, then, reminds us of just how adaptable the Arthurian story can be.
+Footnotes
+1. For example, Kay's brash behavior is superseded by Gawain's courtesy; later, Lancelot and Tristan surpass Gawain as courtly lovers; finally, the Grail knights, led by Perceval and Galahad, demonstrate Christian piety that contrast sharply with the lovers’ worldliness (Thompson 225).
+2. Following Rachel Bromwich’s abbreviations in Trioedd Ynys Prydein , WR indicates the version of the Triads contained in the White Book of Rhydderch and the Red Book of Hergest.
+3. Although Bedivere is typically identified as the sword-thrower in most adaptations, Alan Lupack points out a few versions where the role is assumed by another knight, “Girflet in the Vulgate Mort Artu ; his squire in the Tavola Ritonda ; Gawain, according to the fourteenth-century poem The Parlement of the Thre Ages ; and Perceval in the film Excalibur (1981)” (Lupack 443).
+4. A heretofore unremarked upon detail of the Stanzaic Morte Arthur ’s rendition is that Bedivere tries to outsmart Arthur in a unique way the second time. Because Arthur knew Bedivere was lying the first time when he replies that he saw “nothing / But watres deep and wawes wan” (Benson and Foster ll. 3464-65), Bedivere decides to test if some marvel will happen by throwing only the scabbard into the lake: “’Yif any aventures shall betide, / Thereby shall I see tokenes good.’ / Into the se he let the scauberk glide; / A while on the land he there stood” (ll. 3472-75). Nothing of note happens, which Bedivere reports to Arthur, and Arthur knows that Bedivere has deceived him a second time.
+5. Editor Eugène Vinaver points out that Malory’s Morte includes two knights whose names are coincidentally very similar to Bedivere’s, a Sir Pedy[v]ere and a Bedivere “of the Streyte Marchys.” The former appears in the Lancelot section of Vinaver’s edition and notoriously decapitates his unfaithful wife, despite Lancelot’s protests. The latter is defeated by Sir Bors in the Tristram section and is sent to Arthur to swear fealty to him. According to Vinaver, Caxton identifies this knight as “ Pedyvere …in an attempt to identify him with a character in [the Lancelot section]. Pedyvere may well be a corruption of Bedyvere , but it is highly improbable that M [alory] himself saw any connexion between the two characters” (1525n800.17). I would add that neither of these characters seems synonymous with our Bedivere; certainly, none of the later Arthurian adaptations I have encountered attribute the actions of either Malory’s Pedyvere or Bedivere of the Streyte Marchys to the canonical Bedivere.
+6. Edward A. Ryan also portrays Bedivere as a villain and traitor in his 2000 novel, The Last Knight of Camelot .
+7. Among the prominent novelists who have rendered Bedivere the last living Arthurian knight are Mark Twain, Catherine Christian, Rosemary Sutcliff, Mary Stewart, Thomas Berger, and Stephen R. Lawhead.
+8. The last two titles are individual novels in their respective trilogies.
+9. One noteworthy comic novel to feature Bedivere as a character with a substantial, though very non-traditional, narrative arc is Tom Holt’s 2004 book, Grailblazers . Bedivere, nicknamed “Bedders,” is one of several knights-cum-pizza-delivery-boys who helps a time-traveling protagonist in his quest to achieve a grail-like object which will return him to his proper time. Bibliography
+Bromwich, Rachel, trans. Trioedd Ynys Prydein: The Triads of the Island of Britain . 3 rd ed. Cardiff: University of Wales Press, 2006.
+Brownjohn, Alan. “Calypso for Sir Bedivere.” Warrior’s Career . London: Macmillan, 1972. Pp. 26-30.
+Bruce, Christopher W. The Arthurian Name Dictionary . New York: Garland Publishing, Inc., 1999.
+Christian, Catherine. The Pendragon. [British title: The Sword and the Flame ] New York: Warner Books, 1978.
+Francis, Christina. “Playing with Gender in Arthur, King of Time and Space .” Arthuriana 20:4 (Winter 2010), 31-47.
+Freisner, Esther. “Sparrow.” Return to Avalon: A Celebration of Marion Zimmer Bradley . Ed. Jennifer Roberson. New York: DAW Books, 1996. 218-250.
+Gadzikowski, Paul. Arthur, King of Time and Space . 2004-2014. < http://www.arthurkingoftimeandspace.com/ >
+Geoffrey of Monmouth. The History of the Kings of the Britain . Trans. Lewis Thorpe. Baltimore: Penguin, 1966.
+Godwin, Parke. Firelord: The Glorious Epic Saga of King Arthur . New York: Doubleday and Co., 1985.
+Iolo Goch. Poems . Trans. Dafydd Johnston. Llandysul: Gomer, 1993.
+King Arthur's Death: The Middle English Stanzaic Morte Arthur and Alliterative Morte Arthure . Ed. Larry D. Benson and revised by Edward E. Foster. Kalamazoo, MI: Medieval Institute Publications, 1994.
+Lacy, Norris J., and Geoffrey Ashe with Debra N. Mancoff. 2 nd ed. The Arthurian Handbook . New York: Garland, 1997.
+Lupack, Alan. The Oxford Guide to Arthurian Literature and Legend . Oxford, UK: Oxford University Press, 2005.
+The Mabinogi and Other Medieval Welsh Tales . Trans. and ed. Patrick Ford. Berkeley: University of California Press, 1977.
+Malory, Sir Thomas. The Works of Sir Thomas Malory . 3 rd ed. Ed. Eugène Vinaver. Rev. by P. J. C. Field. Oxford, UK: Clarendon Press, 1990.
+Mancoff, Debra N. The Arthurian Revival in Victorian Art . New York: Garland Publishing, 1990.
+---. The Return of King Arthur: The Legend through Victorian Eyes . New York: Harry N. Abrams, 1995.
+Monty Python and the Holy Grail . Dir. Terry Gilliam and Terry Jones. Michael White Productions, 1975.
+Nastali, Daniel P. and Phillip C. Boardman. The Arthurian Annals: The Tradition in English from 1250 to 2000 . 2 vol. Oxford, UK: Oxford University Press, 2004.
+The New Arthurian Encyclopedia . 2 nd ed., updated paperback edition. Ed. Norris J. Lacy, Geoffrey Ashe, Sandra Ness Ihle, Marianne E. Kalinke, and Raymond H. Thompson. New York: Garland, 1996.
+Nickel, Helmut. “Surviving Camlann.” Quondam et Futurus 3.1 (Spring 1993): 32-37.
+Poulson, Christine. “Arthurian Legend in Fine and Applied Art of the Nineteenth and Early Twentieth Centuries: A Catalogue of Artists.” Arthurian Literature 9 (1989): 81-142.
+---. “Arthurian Legend in Fine and Applied Art of the Nineteenth and Early Twentieth Centuries: A Subject Index.” Arthurian Literature 10 (1990): 111-34.
+Roberts, Brynley. "Culhwch ac Olwen, The Triads, Saints' Lives." The Arthur of the Welsh: The Arthurian Legend in Medieval Welsh Literature . Ed. Rachel Bromwich, A. G. H. Jarman, Brynley F. Roberts. Cardiff: University of Wales Press, 1991. Pp. 73-95.
+The Romance of Yder . Trans. Alison Adams. Cambridge: D.S. Brewer, 1983.
+Simpson, Roger. “UPDATE: Arthurian Legend in Fine and Applied Art of the Nineteenth and Early Twentieth Centuries.” Arthurian Literature 11 (1992): 81-96.
+Sims-Williams, Patrick. "The Early Welsh Arthurian Poems." The Arthur of the Welsh: The Arthurian Legend in Medieval Welsh Literature . Ed. Rachel Bromwich, A. G. H. Jarman, Brynley F. Roberts. Cardiff: University of Wales Press, 1991. Pp. 33-71.
+Stewart, Mary. “Author’s Note.” The Hollow Hills . New York: William Morrow and Company, 1973. 491-98.
+---. “Author’s Note.” The Last Enchantment . New York: Fawcett Crest, 1979. Pp. 476-80.
+Sutcliff, Rosemary. Sword at Sunset . New York: Coward-McCann, 1963.
+Tennyson, Alfred Lord. Idylls of the King . Ed. J. M. Gray. London: Penguin, 1983.
+Thompson, Raymond H. “‘The Old Order Changeth…’: Bedivere in Arthurian Literature.” Moderne Artus-rezeption . Ed. Kurt Gamerschlag. Göppingen: Kümmerle, 1991. Pp. 225-36.
+Wells, Catherine. “A Hermit’s Tale.” In The Doom of Camelot . Ed. James Lowder. Oakland, CA: Green Knight Publishing, 2000. Pp. 9-19.
+West, G. D. An Index of Proper Names in French Arthurian Prose Romances . Toronto: University of Toronto Press, 1978.
+---. An Index of Proper Names in French Arthurian Verse Romances 1150-1300 . Toronto: University of Toronto Press, 1969.
+Read Less
+Texts
+Images
+Creator Work
+Anonymous
+Kilhwch and Olwen or the Twrch Trwyth - 1838-1849 (Author)
+Buchanan, Robert (1785 - 1873)
+Camlan - 1859 (Author)
+Gareth, David
+Sir Mador Seeks the Grail - 1987 (Author)
+Geoffrey of Monmouth (c. 1100-1155)
+Arthurian Passages from The History of the Kings of Britain - 1848 (Author)
+Giles, J. A. (1808 - 1884)
+Arthurian Passages from The History of the Kings of Britain - 1848 (Editor, Translator)
+Guest, Lady Charlotte Elizabeth (1812 - 1895)
+Kilhwch and Olwen or the Twrch Trwyth - 1838-1849 (Translator)
+Lupack, Alan (1946 - )
+Bedivere Contemplates Camelot - 1990 (Author)
+Palfrey, Sara Hammond (1823 - 1914)
+King Arthur in Avalon - 1900 (Author)
+Reade, John (1837 - 1919)
+The Prophecy of Merlin - 1870 (Author)
+Robinson, Edwin Arlington (1869 - 1935)
+Merlin - 1917 (Author)
+Squire, Sir John Collings (1884 - 1958)
+If Lord Byron had written "The Passing of Arthur" - 1917 (Author)
+Tennant, Edward Wyndham (1897 - 1916)
+The Ballad of Sir Bedivere and the Pagan - 1919 (Author)
+Tennyson, Alfred Lord (1809 - 1892)
+Idylls of the King - 1859-1885 (Author)
+Williams, C. H.
+The Fight on Rhu-Carn - June 30, 1868 (Author)
+Arthurian Passages from The History of the Kings of Britain - 1848
+by Geoffrey of Monmouth (Author), J. A. Giles (Editor)
+The Ballad of Sir Bedivere and the Pagan - 1919
+by Edward Wyndham Tennant (Author)
+Bedivere Contemplates Camelot - 1990
+by Alan Lupack (Author)
+Camlan - 1859
+by Robert Buchanan (Author)
+The Fight on Rhu-Carn - June 30, 1868
+by C. H. Williams (Author)
+Idylls of the King - 1859-1885
+by Alfred Lord Tennyson (Author)
+If Lord Byron had written "The Passing of Arthur" - 1917
+by Sir John Collings Squire (Author)
+Kilhwch and Olwen or the Twrch Trwyth - 1838-1849
+by Lady Charlotte Elizabeth Guest (Translator), Anonymous (Author)
+King Arthur in Avalon - 1900
+by Sara Hammond Palfrey (Author)
+Merlin - 1917
+by Edwin Arlington Robinson (Author)
+The Prophecy of Merlin - 1870
+by John Reade (Author)
+Sir Mador Seeks the Grail - 1987
+by David Gareth (Author)
+Creator Work
+Aubrey Beardsley (1872 - 1898)
+How Sir Bedivere Cast the Sword Excalibur into the Water
+Walter Crane (1845 - 1915)
+Sir Bedevere Casts the Sword Excalibur into the Lake
+Edmund H. Garrett (1853 - 1929)
+Sir Bedivere Throws Excalibur into the Mere
+Florence Harrison (1877 - 1955)
+How I Row'd Across and Took It
+Morte D'Arthur - tailpiece
+Alfred Kappes (1850 - 1894)
+How Bedivere Bare King Arthur to the Waterside
+W. H. Margetson (1861 - 1940)
+Sir Bevidere found the archbishop lying, praying, upon a new-made grave
+Sir Bevidere put King Arthur gently into the barge
+Alberto Sangorski (1862 - 1932)
+Sir Bedivere
+James Smetham (1821 - February 5, 1889)
+Sir Bedivere Flinging Excalibur
+Phoebe Anna Traquair (1852 - August 4, 1936)
+The Passing of Arthur
+Aubrey Beardsley (1872 - 1898)
+How Sir Bedivere Cast the Sword Excalibur into the... 1893-1894
+Walter Crane (1845 - 1915)
+Sir Bedevere Casts the Sword Excalibur into the... 1911
+Edmund H. Garrett (1853 - 1929)
+Sir Bedivere Throws Excalibur into the Mere 1901
+Florence Harrison (1877 - 1955)
+How I Row'd Across and Took It 1912
+Morte D'Arthur - tailpiece 1912
+Alfred Kappes (1850 - 1894)
+How Bedivere Bare King Arthur to the Waterside 1880
+W. H. Margetson (1861 - 1940)
+Sir Bevidere put King Arthur gently into the barge 1914
+Sir Bevidere found the archbishop lying, praying,... 1914
+Alberto Sangorski (1862 - 1932)
+Sir Bedivere 1912
+James Smetham (1821 - February 5, 1889)
+Sir Bedivere Flinging Excalibur 1871
+Phoebe Anna Traquair (1852 - August 4, 1936)
+The Passing of Arthur 1908
+How Bedivere Bare King Arthur to the Waterside
+by Alfred Kappes
+1880
+How I Row'd Across and Took It
+by Florence Harrison
+1912
+How Sir Bedivere Cast the Sword Excalibur into the Water
+by Aubrey Beardsley
+1893-1894
+Morte D'Arthur - tailpiece
+by Florence Harrison
+1912
+The Passing of Arthur
+by Phoebe Anna Traquair
+1908
+Sir Bedevere Casts the Sword Excalibur into the Lake
+by Walter Crane
+1911
+Sir Bedivere
+by Alberto Sangorski
+1912
+Sir Bedivere Flinging Excalibur
+by James Smetham
+1871
+Sir Bedivere Throws Excalibur into the Mere
+by Edmund H. Garrett
+1901
+Sir Bevidere found the archbishop lying, praying, upon a new-made grave
+by W. H. Margetson
+1914
+Sir Bevidere put King Arthur gently into the barge
+by W. H. Margetson
+1914
+Images Gallery
+How Bedivere Bare King Arthur to the Waterside 1880
+How I Row'd Across and Took It 1912
+How Sir Bedivere Cast the Sword Excalibur into the... 1893-1894
+Morte D'Arthur - tailpiece 1912
+The Passing of Arthur 1908
+Sir Bedevere Casts the Sword Excalibur into the... 1911
+Sir Bedivere 1912
+Sir Bedivere Flinging Excalibur 1871
+Sir Bedivere Throws Excalibur into the Mere 1901
+Sir Bevidere found the archbishop lying, praying,... 1914
+Sir Bevidere put King Arthur gently into the barge 1914
+
+=== SOURCE: https://d.lib.rochester.edu/camelot/theme/gawain.html
+TITLE: Gawain | Robbins Library Digital Projects
+Robbins Library Digital Projects > Camelot Project > Gawain
+Back to top
+Gawain
+Gawain
+Character Name Variants: Gawaine, Gauvain, Gwalchmai, Walewein, Gawayne, Walgan Background Essay Author: Ryan Harper
+Gawain, usually the son of King Lot of Orkney and Arthur's sister Morgause , is one of the most pervasive figures of the Arthurian tradition. He appears in nearly all of the major Arthurian stories, medieval and modern, and plays a central role in many. There are, in fact, more medieval romances devoted to Gawain's exploits than to those of any other of Arthur's knights, including Lancelot , Tristan , and Galahad . Even in romances not specifically devoted to his adventures, Gawain often plays a strong supporting role. In Chrétien's Perceval , for example, more than half of the narrative focuses on Gawain rather than the title character, and in Malory, Gawain figures prominently throughout, and plays key supporting roles in both the Grail quest and in the Morte Arthur . His demeanor and personality vary a bit from story to story, but even if Gawain does not always rank as the best of Arthur's knights, he is still one of the most important.
+Gawain's importance in the Arthurian world stems in part from his familial relationship to Arthur , which is established in Geoffrey of Monmouth's History of the Kings of Britain . Though Gawain may in fact appear in earlier Arthurian tales—he is sometimes associated with Gwalchmai, a figure who appears in Culwch and Olwen and some of the Welsh Triads—it is in the History that Gawain is first presented as the son of Loth of Lothian and Arthur's sister Anna. Though the names of Gawain's parents may change in later works, this nephew-uncle connection generally remains. As the eldest son of Arthur's sister, Gawain is the nearest
+...
+Read More
+Read Less
+Gawain, usually the son of King Lot of Orkney and Arthur's sister Morgause , is one of the most pervasive figures of the Arthurian tradition. He appears in nearly all of the major Arthurian stories, medieval and modern, and plays a central role in many. There are, in fact, more medieval romances devoted to Gawain's exploits than to those of any other of Arthur's knights, including Lancelot , Tristan , and Galahad . Even in romances not specifically devoted to his adventures, Gawain often plays a strong supporting role. In Chrétien's Perceval , for example, more than half of the narrative focuses on Gawain rather than the title character, and in Malory, Gawain figures prominently throughout, and plays key supporting roles in both the Grail quest and in the Morte Arthur . His demeanor and personality vary a bit from story to story, but even if Gawain does not always rank as the best of Arthur's knights, he is still one of the most important.
+Gawain's importance in the Arthurian world stems in part from his familial relationship to Arthur , which is established in Geoffrey of Monmouth's History of the Kings of Britain . Though Gawain may in fact appear in earlier Arthurian tales—he is sometimes associated with Gwalchmai, a figure who appears in Culwch and Olwen and some of the Welsh Triads—it is in the History that Gawain is first presented as the son of Loth of Lothian and Arthur's sister Anna. Though the names of Gawain's parents may change in later works, this nephew-uncle connection generally remains. As the eldest son of Arthur's sister, Gawain is the nearest male relative of the king and thus enjoys a particularly close and privileged relationship with the usually childless Arthur. He is not the prince, however, and does not bear princely responsibility, which means that, though Gawain is very much a part of the courtly inner circle, he is not bound to the court itself, and can thus exercise significant freedom of action. In the History , where Arthur is a very active and martial figure, this freedom of action is somewhat less apparent, but in later romances, where Arthur is more notably bound to throne and court and the narratives themselves focus more on knight-errantry, Gawain seems as comfortable on a quest as in the court. As Arthur's nephew, he can be, without apparent contradiction, both the counselor and warrior of the chronicle tradition and the knight-errant of the romances, and it is this very elasticity of character which seems to have made Gawain such an attractive subject for so many storytellers.
+With so many storytellers running him through his paces, it should come as no surprise that Gawain is not the most consistent character—in romances like Sir Gawain and the Green Knight and Sir Gawain and the Carl of Carlisle , for example, he is the embodiment of courtly virtue, while in the Queste del saint graal he is spiritually unfit to participate in the Grail Quest. In Malory, he is quite flawed, even to the point of being thuggish. Generally speaking, however, Gawain tends to come off fairly well, particularly in the independent or non-cyclical romances which are not attached to a larger Arthurian chronology. In such romances, both in English and in French, Gawain is often a "fixer" of sorts, either repairing the damage done or completing the quest flubbed by another knight. A model of prowess and courtesy, Gawain is able to succeed where the other (often, but not always, a boorish Sir Kay ) has failed. La mule sans frein and the Carle of Carlisle romances, for example, feature Gawain making up for Kay's typical shortcomings, though in the unusual Marvels of Rigomer , Gawain comes to the rescue of no less a knight than Lancelot himself. This is not his only notable role, however; in the "Fair Unknown" group of romances, which includes Le bel inconnu , Wigalois , and Malory's Sir Gareth of Orkeney , Gawain serves as the unwitting father (or sometimes brother) of the title figure, whose identity, and relationship to Gawain, is revealed after some sort of mettle-proving quest or tournament. Gawain is also the central figure in the Wedding of Sir Gawain and Dame Ragnelle , the most prominent Arthurian adaptation of the "Loathly Lady" plot (of which perhaps the best known adaptation is Chaucer's Wife of Bath's Tale ). In some satirical romances Gawain is presented as less-than-heroic, sometimes bested by another knight, as in Gliglois ; sometimes failing to win the lady, as in Le chevalier a l'epee ; and sometimes serving as the central figure in a lampoon of chivalric romance, as he does in La vengeance Raguidel . But overall, though representations of Gawain in the non-cyclical, independent romances certainly vary, they often present him as the best example of whatever chivalric quality—courtesy, prowess, wisdom, et cetera—happens to be under discussion in each particular romance.
+In some chronicles and cyclical romances, however, where a greater narrative scope offers room for more complex or conflicted representations, Gawain is often a bit less absolute in character. In these works, Gawain tends to exist not so much as a central figure in solitary adventure, but as one among many, a figure whose qualities and behaviors are consistently subject to direct comparison with a range of other chivalric figures. In Geoffrey's History , for example, Gawain is an impressive youthful warrior and captain whose notable deeds—striking off the head of a Roman noble to avenge an insult and facing Lucius in single combat—are decidedly martial and are described within the context of a series of battles in which many named figures participate. In Wace's Roman de brut , Gawain's character expands into the realm of courtly lovers as he asserts (in response to Cador's claim that peace makes men soft) that peace, jokes and love affairs are good things, and that it is for their beloveds that knights do noble deeds. In the sprawling Vulgate Cycle, Gawain is a consistently important figure, the head of a clan of Orkney brothers (including Mordred ) who all participate in both large-scale battles and individual knight-errantry. Gawain is generally portrayed positively in the Vulgate Cycle, though he also serves as the main example of the worldly or secular knight unfit for more spiritually demanding quests. In Malory, we get one of the darkest, or at least most conflicted, medieval versions of Gawain. Influenced in part by the French Prose Tristan , Malory's Gawain often behaves nobly but also, at times, is notably discourteous, refuses requests for mercy, breaks oaths, contributes to numerous unnecessary deaths, and is even implicated in a cold-blooded murder undertaken to avenge his father's death. All of these various representations, however, derive much of their force from the comparative quality of these narratives—Gawain's failures are illuminated by the successes of others, his ignoble behaviors highlighted by the nobility of others, and his activities judged in the conversations and responses of others.
+On the whole, the Gawain of the chronicles and cyclical romances tends to be notably human and secular, a character whose exploits and achievements seem much less superlative or supernatural than those of some of his fellow knights. There is an occasional association, in some romances, between Gawain's strength and the waxing and waning of the sun, but he is rarely marked out for supernatural distinction (the swords, seats, and other magical markers and tests are generally meant for other knights), so his failures and successes tend to be measurable in much more human terms. Unlike Lancelot, Tristan, and the various Grail knights, Gawain has no fixed superlative or definitive quality that restricts or directs his behavior, and he is thus allowed a different sort of freedom of action, since his choices tend to be his own (as are the lessons he does or does not learn from them) rather than the product of potion or prophecy. Indeed, it may be that the Gawain of the chronicles and cyclical romances is so variably represented precisely because he can be—it is Gawain's position as Arthur's nephew, rather than any particular personality trait or spiritual quality, that makes him an important knight, and thus he is perhaps the least restricted in terms of larger narrative expectation. For example, if Lancelot were not superlative, he would not have the same position in Arthur's court, but Gawain, whether fair or foul, would still be Arthur's nephew. So long as Gawain is enough a man of prowess to help Arthur establish his kingdom in the beginning of the tale and acquit himself well in the battles at the end of it, he can be more or less whatever any particular author wants him to be at any given point in the narrative.
+In Gawain's case, however, death seems to be the great equalizer. In the independent romances Gawain's death is (understandably) not often represented, but in the chronicles and cyclical romances Gawain tends to meet his end as a sympathetic, even noble, figure whose death is generally lamented. The time and place of his death is represented fairly consistently (he dies upon Arthur's return to England, in or around the first skirmish in Arthur's short, final war against the usurper Mordred) and, though the circumstances, complications, and implications vary from work to work, Gawain's character is generally either positively confirmed or redeemed through his death. In fact, of the major medieval works which treat the subject, Geoffrey's History is the only one in which Gawain's death is recorded without comment. In both Wace and Layamon, some mention is made of Arthur's great grief at the loss of his nephew, and in the late 14th-century Alliterative Morte Arthure , Gawain is both killed and lamented by no less a foe than Mordred himself. In these various chronicle and chronicle-based narratives, which do not mention Lancelot, Gawain is primarily depicted as a loyal and worthy soldier, and the laments following his battlefield death confirm the nobility he shows consistently throughout. In the cyclical works which do include Lancelot (such as the Vulgate Cycle and Malory), the events leading up to Arthur's final battle differ notably, and in these works Gawain dies from wounds he had received from Lancelot during the siege of Benwick. In these narratives, Gawain's death scene tends to be more elaborate, and involve a kind of personal redemption not seen in the chronicles (and indeed not necessary to them, since it is only in this cyclical romance tradition that Gawain contributes directly to the fall of Arthur's kingdom by pursuing his single-minded feud with Lancelot). This redemption begins with Gawain's deathbed recognition that, by pursuing his vendetta against Lancelot, he has effectively drawn Arthur out of his kingdom, split his forces, created the breach which Mordred has exploited, and ended his own life in the process. He then acknowledges the fault, asks forgiveness, and tries to reconcile Arthur and Lancelot in time to save the kingdom. As these particular narratives also tend to be the ones in which Gawain is not always particularly noble, this deathbed admission of guilt and move toward reconciliation (though focused on specific transgressions) tends to diminish or overshadow earlier unsavory behaviors and leave an impression of overall nobility. In Malory, where Gawain's misdeeds perhaps require a more substantial redemption than in other versions, a further episode—in which Gawain's ghost, sent by God and escorted by all the ladies for whom he had righteously fought, appears to Arthur and offers prophetic advice—reiterates Gawain's worth in a more spiritual context. While it isn't entirely clear why Malory goes to such great lengths to redeem Gawain, it is worth noting that he does so quite effectively, and thus follows his literary forebears in assuring us that, by the end, Gawain is worthy of his place among the storied elite of Arthurian chivalry.
+Gawain's consistently noble medieval death is not the end of his story, however, as he, like many of his compatriots, has continued to live and die in post-medieval retellings and re-workings of Arthurian tales. He hasn't inspired the kind of free-ranging narrative and poetic re-interpretations, character studies, and analogues that Lancelot, Guinevere, Arthur, and their love triangle have, but the story of Sir Gawain and the Green Knight has become prominent in popular culture since its rediscovery in the 19th century, and retellings of incidents drawn from Malory often include or even focus on Gawain. In T.H. White's Malory-influenced Once and Future King series, for example, Gawain is an important character, particularly in the second book, The Witch in the Wood . This book actually begins with a series of narrative incidents (of White's own invention) that detail the Orkney brothers' morally ambiguous childhood, and their strained relationship with their emotionally-inaccessible and sadistic mother Morgause. The most gruesome of these incidents involves the poorly-executed capture and killing of a unicorn, undertaken in a failed attempt to please their preoccupied mother. In this telling, White takes a psychological approach to Malory's Gawain, presenting him as an inherently noble figure with good intentions whose horrible childhood has left him ill-equipped to tell right from wrong. Thomas Berger's Arthur Rex is another modern Arthurian epic that offers a psychological take on Gawain, though in this case Gawain is an otherwise noble and courtly knight who continually struggles with temptations of the flesh, and ultimately, in a highly eroticized retelling of Sir Gawain and the Green Knight , learns about the ambiguous moral space between chivalric ideals and natural human desires. Not all retellings are quite so heavy, however; there are a number of modern children's stories, plays, and even operas featuring Gawain, many of which are relatively straightforward adaptations of Sir Gawain and the Green Knight . Modern Gawains are as variable as medieval ones, and it seems that Gawain has retained his signature elasticity of character. With so few limits and expectations for the character, and so many different iterations to use as models, Gawain remains a malleable figure that can be adapted to a wide range of authorial needs without upsetting narrative expectations.
+Gawain may perhaps best be described as the Arthurian everyman, a character who often functions on a very human scale, failing and succeeding, but learning and progressing as well. It is this last that is perhaps most important in any overall consideration of Gawain as character. Sometimes he is the best knight, and sometimes not, but even as he fails he can learn from his mistakes, and sometimes becomes a better knight because of them. Ultimately, it may be this unusual capacity for character development, rooted in but not limited to his familial relationship with Arthur, that has made Gawain such a prominent figure in the Arthurian pantheon.
+Bibliography
+Bartholomew, Barbara G. "The Thematic Function of Malory's Gawain." In College English 24 (1962-63), 262-67.
+Blanch, Robert J. The Gawain Poems: A Reference Guide 1978-1993 . Albany, NY: Whitson Publishing, 2000.
+Blanch, Robert J. and Julian N. Wasserman. "Gawain on Film (The Remake): Thames Television Strikes Back." In Cinema Arthuriana: Twenty Essays . Ed. Kevin J. Harty. Jefferson, NC: McFarland, 2002. 185-98.
+Busby, Keith. Gauvain in Old French Literature . Amsterdam: Rodopi, 1980.
+Dean, Christopher. "Sir Gawain in the Allierative Morte Arthure ." In Papers on Language and Literature 22 (1986), 115-25.
+Eden, Michael. Representing Sir Gawain and the Green Knight .
+Hahn, Thomas. "Gawain and Popular Chivalric Romance in Britain." In The Cambridge Companion to Medieval Romance . Ed. Roberta L. Krueger. Cambridge: Cambridge University Press, 2000. 218-34.
+Hale, William C. "Origins: The Enigma of Gawain." In Avalon to Camelot 1.2 (Winter 1983), 24-25.
+Mann, Jill. "Sir Gawain and the Romance Hero." In Heroes and Heroines in Medieval English Literature: A Festschrift presented to André Crépin on the Occasion of his Sixty-Fifth Birthday . Ed. Leo Carruthers. Cambridge: D. S. Brewer, 1994. 105-18.
+Risden, E. L. "The 'Treasounous Tulk' in Sir Gawain and the Green Knight." In Sir Gawain and the Classical Tradition . Ed. E. L. Risden. Jefferson, NC: McFarland, 2006. 112-20.
+Rutter, Russell. "The Treason of Aeneas and the Mythographers of Vergil: the Classical Tradition in Sir Gawain and the Green Knight ." In Sir Gawain and the Classical Tradition . Ed. E. L. Risden. Jefferson, NC: McFarland, 2006. 30-48.
+Schichtman, Martin B. "Malory's Gawain Reconsidered." In Essays in Literature 11 (1984), 159-76.
+Schichtman, Martin B. "Sir Gawain in Scotland: A Hometown Boy Made Good." In King Arthur Through the Ages . Vol 1. Ed. Valerie M. Lagorio and Mildred Leake Day. New York: Garland, 1990. 234-47.
+Stainsby, Meg. Sir Gawain and the Green Knight: An Annotated Bibliography 1978-1989 . New York: Garland, 1992.
+Thompson, Raymond H. and Keith Busby, eds. Gawain: A Casebook . New York: Routledge, 2006.
+Walters, Lori. "Making Bread from Stone: The Roman van Walewein and the Transformation of Old French Romance." In Arthurian Literature 17 (1999), 189-207.
+Walters, Lori. "More Bread from Stone: Gauvain as a Figure of Plenitude in the French, Dutch and English Traditions." In Arthurian Literature 24 (2007), 15-32.
+Weston, Jessie L. The Legend of Sir Gawain: Studies upon Its Original Scope and Significance . London: David Nutt, 1897.
+Wheeler, Bonnie. "Romance and Parataxis and Malory: The Case of Sir Gawain's Reputation." In Arthurian Literature 12 (1993), 109-32.
+Read Less
+Texts
+Images
+Creator Work
+Adams, Oscar Fay (1855 - 1919)
+Gawain and Marjorie - 1906 (Author)
+The Rape of the Tarts - 1886 (Author)
+Anonymous
+Sir Gawain and the Green Knight - 1898 (Author)
+Six Ballads About King Arthur - 1881 (Author)
+Bishop Thomas Percy (1729 - 1811)
+The Marriage of Sir Gawaine - 1765 (Editor)
+Braswell, Mary Flowers
+Ywain and Gawain - 1995 (Editor)
+Buchanan, R. Williams (1841 - 1901)
+Maid Avoraine - July 19, 1862 (Author)
+Buchanan, Robert (1785 - 1873)
+Gawayne's Ghost - 1859 (Author)
+Gawayne's Revenge - 1859 (Author)
+The Rendering - 1859 (Author)
+The Rescue - 1859 (Author)
+Bulwer-Lytton, Edward Sir (1803 - 1873)
+King Arthur: Book 6 of 12 - 1875 (Author)
+King Arthur: Book 8 of 12 - 1875 (Author)
+King Arthur: Book 9 of 12 - 1875 (Author)
+Carpenter, Rhys (1889 - 1980)
+The Tragedy of Etarre - 1912 (Author)
+Conlee, John
+The Defeat of Lucius; and Arthur and the Devil Cat - 1998 (Editor)
+Gawain's Rescue of His Mother - 1998 (Editor)
+Merlin's Imprisonment; and Gawain and the Dwarf Knight - 1998 (Editor)
+Geoffrey of Monmouth (c. 1100-1155)
+Arthurian Passages from The History of the Kings of Britain - 1848 (Author)
+Giles, J. A. (1808 - 1884)
+Arthurian Passages from The History of the Kings of Britain - 1848 (Editor, Translator)
+Gosse, Sir Edmund William (1849 - May 16, 1928)
+Guenevere - 1873 (Author)
+Guiterman, Arthur (1871 - January 11, 1943)
+Gawaine's Choice - 1921 (Author)
+Hahn, Thomas
+The Awntyrs Off Arthur - 1995 (Editor)
+The Awntyrs off Arthur: Introduction - 1995 (Editor)
+The Carle of Carlisle - 1995 (Editor)
+The Carle of Carlisle: Introduction - 1995 (Editor)
+The Greene Knight - 1995 (Editor)
+The Knightly Tale of Gologras and Gawain - 1995 (Editor)
+The Marriage of Sir Gawain - 1995 (Editor)
+Sir Gawain and the Carle of Carlisle - 1995 (Editor)
+Sir Gawain and The Carle of Carlisle: Introduction - 1995 (Editor)
+The Turke and Sir Gawain - 1995 (Editor)
+The Wedding of Sir Gawain and Dame Ragnelle - 1995 (Editor)
+Heber, Reginald (1783 - 1826)
+Fragments of the Masque of Gwendolen - 1830 (Author)
+Hervey, Mrs. T. K. (1811 - 1903)
+King Arthur’s Court; or, The Feasts of Camelot: with the Tales That Were Told There - 2013 (Author)
+Hovey, Richard (1864 - 1900)
+The Last Love of Gawaine - December 1898 (Author)
+Launcelot and Gawaine - November 1897 (Author)
+Lewis, Charlton Miner (1866 - 1923)
+Gawayne and the Green Knight: A Fairy Tale - 1903 (Author)
+Lupack, Alan (1946 - )
+Illustrated Translations, Retellings, and Adaptations of Sir Gawain and the Green Knight - 1903 (Author)
+Lupack, Barbara Tepa
+The Tale of Dame Ragnell - 2010 (Author)
+Meredith, George (1828 - 1909)
+The Song of Courtesy - July 9, 1859 (Author)
+Morris, William (1834 - 1896)
+The Defence of Guenevere - 1858 (Author)
+Riethmüller, C. J. (1895)
+Launcelot of the Lake: A Tragedy, in Five Acts - 1843 (Author)
+Robinson, Edwin Arlington (1869 - 1935)
+Lancelot - 1920 (Author)
+Merlin - 1917 (Author)
+Seally, John (1747 - 1795)
+The Marriage of Sir Gawaine: An Opera - May 1782 and July 1782 (Author)
+Shuffelton, George
+Item 20, Lybeaus Desconus - 2008 (Editor)
+Simcox, George Augustus (1841 - 1905)
+Gawain and the Lady of Avalon - 1869 (Author)
+Tennyson, Alfred Lord (1809 - 1892)
+Idylls of the King - 1859-1885 (Author)
+Ward, Renee
+King Arthur’s Court; or, The Feasts of Camelot: with the Tales That Were Told There - 2013 (Editor)
+Weston, Jessie (1850 - 1928)
+Knights of King Arthur's Court - 1896 (Author)
+Libeaus Desconus - 1904 (Translator)
+Sir Gawain and the Green Knight - 1898 (Translator)
+Yeames, Reverend James
+Sir Gawain and the Green Knight: A Play - 1911 (Author)
+Arthurian Passages from The History of the Kings of Britain - 1848
+by Geoffrey of Monmouth (Author), J. A. Giles (Editor)
+The Awntyrs Off Arthur - 1995
+by Thomas Hahn (Editor)
+The Awntyrs off Arthur: Introduction - 1995
+by Thomas Hahn (Editor)
+The Carle of Carlisle - 1995
+by Thomas Hahn (Editor)
+The Carle of Carlisle: Introduction - 1995
+by Thomas Hahn (Editor)
+The Defeat of Lucius; and Arthur and the Devil Cat - 1998
+by John Conlee (Editor)
+The Defence of Guenevere - 1858
+by William Morris (Author)
+Fragments of the Masque of Gwendolen - 1830
+by Reginald Heber (Author)
+Gawain and Marjorie - 1906
+by Oscar Fay Adams (Author)
+Gawain and the Lady of Avalon - 1869
+by George Augustus Simcox (Author)
+Gawaine's Choice - 1921
+by Arthur Guiterman (Author)
+Gawain's Rescue of His Mother - 1998
+by John Conlee (Editor)
+Gawayne and the Green Knight: A Fairy Tale - 1903
+by Charlton Miner Lewis (Author)
+Gawayne's Ghost - 1859
+by Robert Buchanan (Author)
+Gawayne's Revenge - 1859
+by Robert Buchanan (Author)
+The Greene Knight - 1995
+by Thomas Hahn (Editor)
+Guenevere - 1873
+by Sir Edmund William Gosse (Author)
+Idylls of the King - 1859-1885
+by Alfred Lord Tennyson (Author)
+Illustrated Translations, Retellings, and Adaptations of Sir Gawain and the Green Knight
+by Alan Lupack (Author)
+Item 20, Lybeaus Desconus - 2008
+by George Shuffelton (Editor)
+King Arthur: Book 6 of 12 - 1875
+by Edward Bulwer-Lytton Sir (Author)
+King Arthur: Book 8 of 12 - 1875
+by Edward Bulwer-Lytton Sir (Author)
+King Arthur: Book 9 of 12 - 1875
+by Edward Bulwer-Lytton Sir (Author)
+King Arthur’s Court; or, The Feasts of Camelot: with the Tales That Were Told There - 2013
+by Mrs. T. K. Hervey (Author), Renee Ward (Editor)
+The Knightly Tale of Gologras and Gawain - 1995
+by Thomas Hahn (Editor)
+Knights of King Arthur's Court - 1896
+by Jessie Weston (Author)
+Lancelot - 1920
+by Edwin Arlington Robinson (Author)
+The Last Love of Gawaine - December 1898
+by Richard Hovey (Author)
+Launcelot and Gawaine - November 1897
+by Richard Hovey (Author)
+Launcelot of the Lake: A Tragedy, in Five Acts - 1843
+by C. J. Riethmüller (Author)
+Libeaus Desconus - 1904
+by Jessie Weston (Translator)
+Maid Avoraine - July 19, 1862
+by R. Williams Buchanan (Author)
+The Marriage of Sir Gawain - 1995
+by Thomas Hahn (Editor)
+The Marriage of Sir Gawaine - 1765
+by Bishop Thomas Percy (Editor)
+The Marriage of Sir Gawaine: An Opera - May 1782 and July 1782
+by John Seally (Author)
+Merlin - 1917
+by Edwin Arlington Robinson (Author)
+Merlin's Imprisonment; and Gawain and the Dwarf Knight - 1998
+by John Conlee (Editor)
+The Rape of the Tarts - 1886
+by Oscar Fay Adams (Author)
+The Rendering - 1859
+by Robert Buchanan (Author)
+The Rescue - 1859
+by Robert Buchanan (Author)
+Sir Gawain and the Carle of Carlisle - 1995
+by Thomas Hahn (Editor)
+Sir Gawain and The Carle of Carlisle: Introduction - 1995
+by Thomas Hahn (Editor)
+Sir Gawain and the Green Knight - 1898
+by Anonymous (Author), Jessie Weston (Translator)
+Sir Gawain and the Green Knight: A Play - 1911
+by Reverend James Yeames (Author)
+Six Ballads About King Arthur - 1881
+by Anonymous (Author)
+The Song of Courtesy - July 9, 1859
+by George Meredith (Author)
+The Tale of Dame Ragnell - 2010
+by Barbara Tepa Lupack (Author)
+The Tragedy of Etarre - 1912
+by Rhys Carpenter (Author)
+The Turke and Sir Gawain - 1995
+by Thomas Hahn (Editor)
+The Wedding of Sir Gawain and Dame Ragnelle - 1995
+by Thomas Hahn (Editor)
+Ywain and Gawain - 1995
+by Mary Flowers Braswell (Editor)
+Creator Work
+Anonymous
+A vision to King Arthur came, warning him not to fight; Gawaine, surrounded by a troop of ladies fair and bright
+Dan Beard (1850 - 1941)
+Sir Gawaine and Sir Uwaine
+E. B. Bensell (1842 - 1894)
+The Loathly Lady Becomes Beautiful
+Ian Brown (b. 1962)
+The Green Knight
+Bertha Corson Day
+Wondering and Awe-Struck, Sir Gawain Sank Before the Lady On One Knee
+F. A. Fraser (1846 - 1924)
+The Damsels at the Fountain
+The Quest of the White Hart
+Ethan Gould
+Sir Gawain and the Green Knight
+Florence Harrison (1877 - 1955)
+"Nevertheless You, O Sir Gauwaine, Lie"
+Jessie M. King (1875 - 1949)
+The Graal Appeareth to Messire Gawain at the Feast
+Messire Gawain Departeth from the Castle
+W. H. Margetson (1861 - 1940)
+The hand and arm passed before Sir Ector and Sir Gawaine
+"I shall try to kill you, ere you go," said the knight
+In the morning one of these ladies came to Gawaine
+"Lady, I will be a true and loyal husband"
+"Now you have released me from the spell completely"
+Sir Gawaine and Sir Ector went on foot until they came to where Nacien, the hermit, lived
+Sir Pelleas, looking in, saw Sir Gawaine stoop and kiss the Lady Ettard
+Frank T. Merrill
+None durst approach nigh for fear of being torn to pieces
+Sir Gawain seized his lance and bade them farewell
+Howard Pyle (1853 - 1911)
+The Passing of Sir Gawaine
+Sir Gawaine Challenges Sir Launcelot
+Sir Gawaine Finds the Beautiful Lady
+Sir Gawaine Knoweth the Shield of Sir Launcelot
+Sir Gawaine Sups with the Lady Ettard
+Sir Gawaine the Son of Lot, King of Orkney
+The White Champion meets two Knights at the Mill
+John Moyr Smith (1839 - 1912)
+Pelleas
+N. C. Wyeth (1882 - October 19, 1945)
+"They fought with him on foot more than three hours, both before him and behind him"
+Anonymous
+A vision to King Arthur came, warning him not to... 1881
+Dan Beard (1850 - 1941)
+Sir Gawaine and Sir Uwaine 1889
+E. B. Bensell (1842 - 1894)
+The Loathly Lady Becomes Beautiful 1893
+Ian Brown (b. 1962)
+The Green Knight 2002
+Bertha Corson Day
+Wondering and Awe-Struck, Sir Gawain Sank Before...
+F. A. Fraser (1846 - 1924)
+The Damsels at the Fountain n.d. [1912]
+The Quest of the White Hart n.d. [1912]
+Ethan Gould
+Sir Gawain and the Green Knight
+Florence Harrison (1877 - 1955)
+"Nevertheless You, O Sir Gauwaine, Lie" 1914
+Jessie M. King (1875 - 1949)
+The Graal Appeareth to Messire Gawain at the Feast 1903
+Messire Gawain Departeth from the Castle 1903
+W. H. Margetson (1861 - 1940)
+"Lady, I will be a true and loyal husband" 1910
+"Now you have released me from the spell completely... 1910
+"I shall try to kill you, ere you go," said the... 1914
+In the morning one of these ladies came to Gawaine 1914
+Sir Pelleas, looking in, saw Sir Gawaine stoop and... 1914
+The hand and arm passed before Sir Ector and Sir... 1914
+Sir Gawaine and Sir Ector went on foot until they... 1914
+Frank T. Merrill
+Sir Gawain seized his lance and bade them farewell 1910
+None durst approach nigh for fear of being torn to... 1910
+Howard Pyle (1853 - 1911)
+The White Champion meets two Knights at the Mill 1903
+Sir Gawaine the Son of Lot, King of Orkney 1903
+Sir Gawaine Sups with the Lady Ettard 1903
+Sir Gawaine Finds the Beautiful Lady 1903
+Sir Gawaine Knoweth the Shield of Sir Launcelot 1907
+Sir Gawaine Challenges Sir Launcelot 1910
+The Passing of Sir Gawaine 1910
+John Moyr Smith (1839 - 1912)
+Pelleas c. 1875
+N. C. Wyeth (1882 - October 19, 1945)
+"They fought with him on foot more than three hours... 1917
+The Damsels at the Fountain
+by F. A. Fraser
+n.d. [1912]
+The Graal Appeareth to Messire Gawain at the Feast
+by Jessie M. King
+1903
+The Green Knight
+by Ian Brown
+2002
+The hand and arm passed before Sir Ector and Sir Gawaine
+by W. H. Margetson
+1914
+"I shall try to kill you, ere you go," said the knight
+by W. H. Margetson
+1914
+In the morning one of these ladies came to Gawaine
+by W. H. Margetson
+1914
+"Lady, I will be a true and loyal husband"
+by W. H. Margetson
+1910
+The Loathly Lady Becomes Beautiful
+by E. B. Bensell
+1893
+Messire Gawain Departeth from the Castle
+by Jessie M. King
+1903
+"Nevertheless You, O Sir Gauwaine, Lie"
+by Florence Harrison
+1914
+None durst approach nigh for fear of being torn to pieces
+by Frank T. Merrill
+1910
+"Now you have released me from the spell completely"
+by W. H. Margetson
+1910
+The Passing of Sir Gawaine
+by Howard Pyle
+1910
+Pelleas
+by John Moyr Smith
+c. 1875
+The Quest of the White Hart
+by F. A. Fraser
+n.d. [1912]
+Sir Gawain and the Green Knight
+by Ethan Gould
+Sir Gawain seized his lance and bade them farewell
+by Frank T. Merrill
+1910
+Sir Gawaine and Sir Ector went on foot until they came to where Nacien, the hermit, lived
+by W. H. Margetson
+1914
+Sir Gawaine and Sir Uwaine
+by Dan Beard
+1889
+Sir Gawaine Challenges Sir Launcelot
+by Howard Pyle
+1910
+Sir Gawaine Finds the Beautiful Lady
+by Howard Pyle
+1903
+Sir Gawaine Knoweth the Shield of Sir Launcelot
+by Howard Pyle
+1907
+Sir Gawaine Sups with the Lady Ettard
+by Howard Pyle
+1903
+Sir Gawaine the Son of Lot, King of Orkney
+by Howard Pyle
+1903
+Sir Pelleas, looking in, saw Sir Gawaine stoop and kiss the Lady Ettard
+by W. H. Margetson
+1914
+"They fought with him on foot more than three hours, both before him and behind him"
+by N. C. Wyeth
+1917
+A vision to King Arthur came, warning him not to fight; Gawaine, surrounded by a troop of ladies fair and bright
+by Anonymous
+1881
+The White Champion meets two Knights at the Mill
+by Howard Pyle
+1903
+Wondering and Awe-Struck, Sir Gawain Sank Before the Lady On One Knee
+by Bertha Corson Day
+Images Gallery
+The Damsels at the Fountain n.d. [1912]
+The Graal Appeareth to Messire Gawain at the Feast 1903
+The Green Knight 2002
+The hand and arm passed before Sir Ector and Sir... 1914
+"I shall try to kill you, ere you go," said the... 1914
+In the morning one of these ladies came to Gawaine 1914
+"Lady, I will be a true and loyal husband" 1910
+The Loathly Lady Becomes Beautiful 1893
+Messire Gawain Departeth from the Castle 1903
+"Nevertheless You, O Sir Gauwaine, Lie" 1914
+None durst approach nigh for fear of being torn to... 1910
+"Now you have released me from the spell completely... 1910
+The Passing of Sir Gawaine 1910
+Pelleas c. 1875
+The Quest of the White Hart n.d. [1912]
+Sir Gawain and the Green Knight
+Sir Gawain seized his lance and bade them farewell 1910
+Sir Gawaine and Sir Ector went on foot until they... 1914
+Sir Gawaine and Sir Uwaine 1889
+Sir Gawaine Challenges Sir Launcelot 1910
+Sir Gawaine Finds the Beautiful Lady 1903
+Sir Gawaine Knoweth the Shield of Sir Launcelot 1907
+Sir Gawaine Sups with the Lady Ettard 1903
+Sir Gawaine the Son of Lot, King of Orkney 1903
+Sir Pelleas, looking in, saw Sir Gawaine stoop and... 1914
+"They fought with him on foot more than three hours... 1917
+A vision to King Arthur came, warning him not to... 1881
+The White Champion meets two Knights at the Mill 1903
+Wondering and Awe-Struck, Sir Gawain Sank Before...
+
+=== SOURCE: https://d.lib.rochester.edu/camelot/theme/guinevere.html
+TITLE: Guinevere | Robbins Library Digital Projects
+Robbins Library Digital Projects > Camelot Project > Guinevere
+Back to top
+Guinevere
+Guinevere
+Character Name Variants: Guenevere, Ginevra, Gwenhwyfar, Gaynor, Guanhumara, Guennivar, Ganore, Guenever, Waynor Background Essay Author: Alan Lupack
+Guinevere is said to be the daughter of Leodegrance of Cameliard in late medieval romance. In many sources, she marries Arthur and then has a love affair with Lancelot which causes the downfall of Camelot.
+The Welsh Triads speak of "Arthur's Three Great Queens," all named Gwenhwyfar ( Triad 56) and name Gwenhwyfar as "more faithless" than the three faithless wives of the Island of Britain ( Triad 80). One of the earliest Arthurian stories is about the abduction of Guinevere by Meleagant (or Melyagaunce or Melwas). The story is told in The Life of St. Gildas (c. 1130) by Caradoc of Llancarfan and in the Welsh "Dialogue of Melwas and Gwenhwyfar." It is the subject of the earliest known Arthurian sculpture on the archivolt of the Porta della Pescheria on the Modena Cathedral. The story of the abduction is the central action in Chrétien de Troyes' Lancelot and appears in Malory.
+Geoffrey of Monmouth introduces the notion of Guinevere’s infidelity (with Modred) while Arthur is fighting on the continent. In the twelfth-century Rise of Gawain , Arthur’s wife is called Gwendoloena and is said to have been initiated into sorcery and to be able to divine the future.
+In Chrétien’s Lancelot , Guinevere becomes Lancelot’s lover after he rescues her from Meleagant. She is a demanding courtly lover; for example, she refuses to see Lancelot after he has suffered greatly in saving her because he hesitated two steps before leaping into a cart on his quest to rescue her, thus suggesting that his love was not absolute. But she loves deeply and contemplates suicide when she hears rumors of Lancelot’s death. Read More
+Read Less
+Guinevere is said to be the daughter of Leodegrance of Cameliard in late medieval romance. In many sources, she marries Arthur and then has a love affair with Lancelot which causes the downfall of Camelot.
+The Welsh Triads speak of "Arthur's Three Great Queens," all named Gwenhwyfar ( Triad 56) and name Gwenhwyfar as "more faithless" than the three faithless wives of the Island of Britain ( Triad 80). One of the earliest Arthurian stories is about the abduction of Guinevere by Meleagant (or Melyagaunce or Melwas). The story is told in The Life of St. Gildas (c. 1130) by Caradoc of Llancarfan and in the Welsh "Dialogue of Melwas and Gwenhwyfar." It is the subject of the earliest known Arthurian sculpture on the archivolt of the Porta della Pescheria on the Modena Cathedral. The story of the abduction is the central action in Chrétien de Troyes' Lancelot and appears in Malory.
+Geoffrey of Monmouth introduces the notion of Guinevere’s infidelity (with Modred) while Arthur is fighting on the continent. In the twelfth-century Rise of Gawain , Arthur’s wife is called Gwendoloena and is said to have been initiated into sorcery and to be able to divine the future.
+In Chrétien’s Lancelot , Guinevere becomes Lancelot’s lover after he rescues her from Meleagant. She is a demanding courtly lover; for example, she refuses to see Lancelot after he has suffered greatly in saving her because he hesitated two steps before leaping into a cart on his quest to rescue her, thus suggesting that his love was not absolute. But she loves deeply and contemplates suicide when she hears rumors of Lancelot’s death.
+Although generally in the romance tradition, Guinevere is portrayed as Lancelot’s lover, that is not the case in Ulrich von Zatzikhoven’s Lanzelet . Ginover, who fails the chastity test of the mantle, she is said to have erred only in thought. The nature of those thoughts is not revealed, but she and Arthur have a son and seem to be happily married. And she is an intimate friend of Lanzelet’s beloved Yblis. Lanzelet does champion Ginover, but when she is abducted by Valerin, Arthur leads the expedition to rescue her and Lanzelet plays only a minor role.
+In the Vulgate Cycle, the first meeting between Guinevere and Lancelot is arranged by Galehaut, and Guinevere subsequently arranges for Galehaut and the Lady of Malehaut to become lovers. She is later accused of not being the true Guinevere by the illegitimate daughter of her father Leodagan and the wife of his seneschal. When Arthur falls in love with the False Guinevere and accepts her as his queen, Guinevere is protected by Lancelot and Galehaut until the truth is revealed. Lancelot assists Guinevere again by rescuing her when she is abducted by Meleagant. In the Mort Artu , after Guinevere is found to be Lancelot’s lover and condemned to be burned to death, Lancelot rescues her again and takes her to Joyous Guard, but the Pope demands that Arthur be reconciled with her. When Arthur leaves for France to attack Lancelot, Mordred tries to claim the throne and to marry Guinevere. She flees to the Tower of London and then, when Arthur returns, to a convent, where she dies.
+Malory’s Guinevere is jealous and demanding but also a true lover. Her jealousy and anger drive Lancelot mad and lead her to say she wishes he were dead. Nevertheless, she remains true to him. She is accused several times of crimes—infidelity and the murder of Mador’s relative—and must be saved by Lancelot, as she is once again when their love is discovered and she is sentenced to be burned at the stake. When Mordred rebels against Arthur and attempts to marry her, she flees first to the Tower of London and then to the nunnery at Amesbury, where she becomes abbess. Lancelot visits her there after the death of Arthur, but she asks him to leave and never to return and refuses even to give him a final kiss. She dies a holy death, of which Lancelot learns in a vision that instructs him to have her buried next to Arthur.
+While Malory is understanding of the true love of Guinevere, Tennyson makes her an example of an unfaithful wife. His Guinevere believes that "He is all fault who hath no fault at all" and wants her lover to "have a touch of earth." Arthur, before whom she grovels with guilt when he visits her in the nunnery, says that she has "spoilt the purpose of my life." Nevertheless, Tennyson does bring Guinevere and other female characters to the fore, as does one of his contemporaries, William Morris . In his poem "The Defence of Guenevere," Morris is the first to give the Queen her own voice, thus beginning a tradition that is continued in Sara Teasdale's poem "Guenevere," Dorothy Parker's "Guinevere at Her Fireside," and Wendy Mnookin's collection Guenever Speaks , as well as in many contemporary novels told from Guinevere's point of view, such as Parke Godwin's Beloved Exile and Persia Wooley's Guinevere trilogy. Bibliography
+Ahern, Stephen. “Listening to Guinevere: Female Agency and the Politics of Chivalry in Tennyson’s Idylls .” Studies in Philology 101.1 (2004): 88-112.
+Archibald, Elizabeth. "Malory's Lancelot and Guenevere." In A Companion to Arthurian Literature . Ed. Helen Fulton. Oxford: Wiley-Blackwell, 2009. Pp. 312-25.
+Cross, Tom Peete and William Albert Nitze. Lancelot and Guenevere: A Study on the Origins of Courtly Love . 1930; rpt. New York: Phaeton Press, 1970.
+Fulton, Helen. “A Woman’s Place: Guinevere in the Welsh and French Romances.” Quondam et Futurus: A Journal of Arthurian Interpretations 3.2 (1993): 1-25.
+Gordon-Wise, Barbara Ann. The Reclamation of a Queen: Guinevere in Modern Fantasy . Westport, CT: Greenwood Press, 1991.
+Hoberg, Tom. “In Her Own Right: The Guinevere of Parke Godwin. In Popular Arthurian Traditions . Ed. Sally K. Slocum. Bowling Green, OK: Popular Press, 1992. Pp. 68-79.
+Hodges, Kenneth. “Guenevere’s Politics in Malory’s Morte Darthur . Journal of English and Germanic Philology 104.1 (2005): 54-79.
+Korrel, Peter. An Arthurian Triangle: A Study of the Origin, Development and Characterization of Arthur, Guinevere and Modred . Leiden: E. J. Brill, 1984.
+Lancelot and Guinevere: A Casebook . Ed. Lori J. Wlaters. New York: Garland, 1996.
+Noble, James. “Guinevere, the Superwoman of Contemporary Arthurian Fiction.” Florilegium 23.2 (2006): 197-210.
+Ranum, Ingrid. “Tennyson’s False Women: Vivien, Guinevere, and the Challenge to Victorian Domestic Ideology.” Victorian Newsletter 117 (201): 39-56.
+Samples, Susann. "Guinevere: A Re-Appraisal." Arthurian Interpretations 3.2 (1989): 106-18.
+Sasso, Eleonora. “Tennyson, Morris and the Guinevere Complex.” Tennyson Research Bulletin 9:3 (2009): 271-27.
+Shichtman, Martin B. “Elaine and Guinevere: Gender and Historical Consciousness in the Middle Ages.” In New Images of Medieval Women: Essays towards a Cultural Anthropology . Ed. Edelgard E. DuBruck. Lewiston, NY: Edwin Mellen, 1989. Pp. 255-71.
+Skinner, Veronica L. “Guinevere’s Role in the Arthurian Poetry of Charles Williams. Mythlore 4.3 (1977): 9-11.
+Read Less
+Texts
+Images
+Creator Work
+Adams, Oscar Fay (1855 - 1919)
+The Maid's Alarm - 1886 (Author)
+Akhurst, W. M. (1822 - 1878)
+Arthur the King; or, The Knights of the Round Table, and other funny-ture. A Burlesque Extravaganza - 1871 (Author)
+King Arthur: Or, Launcelot the Loose, Gin-Ever the Square, and the Knights of the Round Table, and Other Furniture. A Burlesque Extravaganza - 1868 (Author)
+Anonymous
+The Enchanted Shield - 1827 (Author)
+Six Ballads About King Arthur - 1881 (Author)
+Babcock, William H. (1849 - 1922)
+Cian of the Chariots - 1898 (Author)
+Baring, Maurice (1874 - 1945)
+The Camelot Jousts - 1910 (Author)
+Barnes, George Foster
+Cian of the Chariots - 1898 (Artist)
+Bridges, Sallie (1830 - 1910)
+The First Meeting of Sir Launcelot and Queen Guinevere - 1864 (Author)
+The Last Meeting of Sir Launcelot and Guinevere - 1864 (Author)
+Launcelot's Vigil - 1864 (Author)
+Brooks, Benjamin Gilbert
+Camelot - Written 1917; published 1919 (Author)
+Buchanan, R. Williams (1841 - 1901)
+Sir Tristem - March 22, 1862 (Author)
+Buchanan, Robert (1785 - 1873)
+Joyous Garde - 1859 (Author)
+The Rendering - 1859 (Author)
+The Rescue - 1859 (Author)
+The Tryste - 1859 (Author)
+Bulwer-Lytton, Robert (1831 - 1891)
+The Parting of Launcelot and Guenevere: A Fragment - 1875 (Author)
+Queen Guenevere - 1875 (Author)
+C., H. C.
+Guinevere to Lancelot - March 1869 (Author)
+Campbell, Archibald (1846 - 1913)
+The Amesbury Legend of the Death of Guinevere - 1902 (Author)
+Launcelot - 1902 (Author)
+Queen Guinevere - 1902 (Author)
+Cawein, Madison J. (1865 - 1914)
+A Guinevere - 1887 (Author)
+Collins, W. Lucas (1815 - 1887)
+King Arthur and His Round Table - 1860 (Author)
+Conlee, John
+Arthur and Gonnore; and The Battle against King Rion - 1998 (Editor)
+The Banishment of Bertelak; and King Arthur and King Lot - 1998 (Editor)
+Davidson, Gustav (1895 - 1971)
+Musing on Camelot and Avalon - December 1922 (Author)
+Davidson, John (1857 - 1909)
+The Last Ballad - 1899 (Author)
+De Beverley, Thomas
+The Wife of Bath's Tale - 1926 (Author)
+Draper, John W. (1893 - 1976)
+Arthur to Guenever - 1926 (Author)
+Ellis, T. E. (1880 - 1946)
+Lanval: A Drama in Four Acts - 1908 (Author)
+Fawcett, Edgar (1847 - 1904)
+The New King Arthur: An Opera without Music - 1885 (Author)
+Fulford, William (d. 1897)
+The Last Meeting of Lancelot and Guinevere - 1862 (Author)
+Geoffrey of Monmouth (c. 1100-1155)
+Arthurian Passages from The History of the Kings of Britain - 1848 (Author)
+Gibson, Wilfrid Wilson (1878 - 1962)
+The Queen's Crags - 1914 (Author)
+Giles, J. A. (1808 - 1884)
+Arthurian Passages from The History of the Kings of Britain - 1848 (Editor, Translator)
+Gosse, Sir Edmund William (1849 - May 16, 1928)
+Guenevere - 1873 (Author)
+Hawker, Robert Stephen (c. 1803 - 1875)
+The Doom-Well of St. Madron - 1869 (Author)
+Queen Guennivar's Round - 1869 (Author)
+The Quest of the Sangraal - 1864 (Author)
+Heber, Reginald (1783 - 1826)
+Morte D'Arthur: A Fragment - 1830 (Author)
+Henderson, W. E. B.
+The Farewell of Lancelot and Guinevere - 1908 (Author)
+Herbert, Kathleen
+The Once and Future Queen - 1908 (Author)
+Hill, Graham
+Guinevere: A Tragedy in Three Acts - 1906 (Author)
+Hovey, Richard (1864 - 1900)
+The Marriage of Guenevere: A Tragedy - 1891 (Author)
+Kipling, Rudyard (1865 - 1936)
+The Hill of Illusion - 1888 (Author)
+Meredith, Owen
+The Parting of Launcelot and Guenevere: A Fragment - 1875 (Author)
+Queen Guenevere - 1875 (Author)
+Miller, J. Corson (1883 - )
+Guenevere - 1927 (Author)
+Mitchell, S. Weir (1829 - 1914)
+How Lancelot Came to the Nunnery in Search of the Queen - 1896 (Author)
+The Shriving of Guinevere - 1883 (Author)
+Morris, William (1834 - 1896)
+The Defence of Guenevere - 1858 (Author)
+King Arthur's Tomb - 1858 (Author)
+Near Avalon - 1858 (Author)
+Paprocki, Rosemary (1952 - )
+King Arthur: Or, Launcelot the Loose, Gin-Ever the Square, and the Knights of the Round Table, and Other Furniture. A Burlesque Extravaganza - 1868 (Editor)
+Phelps, Elizabeth Stuart (1844 - 1911)
+Guinevere - July 22, 1880 (Author)
+Sir Franklin - November 1865 (Author)
+The True Story of Guenever - June 15, 1876 (Author)
+Potter, Janice Miller
+The Swans of Camelot - 2008 (Author)
+Rhodes, William Henry (1822 - 1876)
+Rosenthal's Elaine - 1876 (Author)
+Rhys, Ernest (1859 - 1946)
+The Song of the Seven Candles - 1905 (Author)
+Riethmüller, C. J. (1895)
+Launcelot of the Lake: A Tragedy, in Five Acts - 1843 (Author)
+Robinson, Edwin Arlington (1869 - 1935)
+Lancelot - 1920 (Author)
+Simcox, George Augustus (1841 - 1905)
+The Farewell of Ganore - 1869 (Author)
+Swinburne, Algernon Charles (1837 - 1909)
+The Day Before the Trial - 1928 (Author)
+Lancelot - 1918 (Author)
+Taylor, Rachel Annand (1876 - 1960)
+Arthurian Songs - 1904 (Author)
+Teasdale, Sara (1884 - 1933)
+Guenevere - 1911 (Author)
+Tennyson, Alfred Lord (1809 - 1892)
+Guinevere - 1859-1885 (Author)
+Idylls of the King - 1859-1885 (Author)
+Sir Launcelot and Queen Guinevere: A Fragment - 1842 (Author)
+Thelwall, John (1764 - 1834)
+The Fairy of the Lake - 1801 (Author)
+Weinberger, Mildred
+Elaine: A Poetic Drama - 1923 (Author)
+Wilson, John Grosvenor (1866 - )
+Ballad of Sir Launcelot - 1886 (Author)
+The Death of Guinevere - 1886 (Author)
+Young, Stark (1881 - 1963)
+Guenevere: A Play in Five Acts - 1906 (Author)
+The Amesbury Legend of the Death of Guinevere - 1902
+by Archibald Campbell (Author)
+Arthur and Gonnore; and The Battle against King Rion - 1998
+by John Conlee (Editor)
+Arthur the King; or, The Knights of the Round Table, and other funny-ture. A Burlesque Extravaganza - 1871
+by W. M. Akhurst (Author)
+Arthur to Guenever
+by John W. Draper (Author)
+Arthurian Passages from The History of the Kings of Britain - 1848
+by Geoffrey of Monmouth (Author), J. A. Giles (Editor)
+Arthurian Songs - 1904
+by Rachel Annand Taylor (Author)
+Ballad of Sir Launcelot - 1886
+by John Grosvenor Wilson (Author)
+The Banishment of Bertelak; and King Arthur and King Lot - 1998
+by John Conlee (Editor)
+Camelot - Written 1917; published 1919
+by Benjamin Gilbert Brooks (Author)
+The Camelot Jousts - 1910
+by Maurice Baring (Author)
+Cian of the Chariots - 1898
+by William H. Babcock (Author), George Foster Barnes (Artist)
+The Day Before the Trial - 1928
+by Algernon Charles Swinburne (Author)
+The Death of Guinevere - 1886
+by John Grosvenor Wilson (Author)
+The Death-Song of Guenevere
+by
+The Defence of Guenevere - 1858
+by William Morris (Author)
+The Doom-Well of St. Madron - 1869
+by Robert Stephen Hawker (Author)
+Elaine: A Poetic Drama - 1923
+by Mildred Weinberger (Author)
+The Enchanted Shield - 1827
+by Anonymous (Author)
+The Fairy of the Lake - 1801
+by John Thelwall (Author)
+The Farewell of Ganore - 1869
+by George Augustus Simcox (Author)
+The Farewell of Lancelot and Guinevere - 1908
+by W. E. B. Henderson (Author)
+The First Meeting of Sir Launcelot and Queen Guinevere - 1864
+by Sallie Bridges (Author)
+Guenevere - 1911
+by Sara Teasdale (Author)
+Guenevere - 1927
+by J. Corson Miller (Author)
+Guenevere - 1873
+by Sir Edmund William Gosse (Author)
+Guenevere: A Play in Five Acts - 1906
+by Stark Young (Author)
+Guinevere - July 22, 1880
+by Elizabeth Stuart Phelps (Author)
+Guinevere - 1859-1885
+by Alfred Lord Tennyson (Author)
+Guinevere to Lancelot - March 1869
+by H. C. C. (Author)
+A Guinevere - 1887
+by Madison J. Cawein (Author)
+Guinevere: A Tragedy in Three Acts - 1906
+by Graham Hill (Author)
+The Hill of Illusion - 1888
+by Rudyard Kipling (Author)
+How Lancelot Came to the Nunnery in Search of the Queen - 1896
+by S. Weir Mitchell (Author)
+Idylls of the King - 1859-1885
+by Alfred Lord Tennyson (Author)
+Joyous Garde - 1859
+by Robert Buchanan (Author)
+King Arthur and His Round Table - 1860
+by W. Lucas Collins (Author)
+King Arthur: Or, Launcelot the Loose, Gin-Ever the Square, and the Knights of the Round Table, and Other Furniture. A Burlesque Extravaganza - 1868
+by W. M. Akhurst (Author), Rosemary Paprocki (Editor)
+King Arthur's Tomb - 1858
+by William Morris (Author)
+Lancelot - 1920
+by Edwin Arlington Robinson (Author)
+Lancelot - 1918
+by Algernon Charles Swinburne (Author)
+Lanval: A Drama in Four Acts - 1908
+by T. E. Ellis (Author)
+The Last Ballad - 1899
+by John Davidson (Author)
+The Last Meeting of Lancelot and Guinevere - 1862
+by William Fulford (Author)
+The Last Meeting of Sir Launcelot and Guinevere - 1864
+by Sallie Bridges (Author)
+Launcelot - 1902
+by Archibald Campbell (Author)
+Launcelot of the Lake: A Tragedy, in Five Acts - 1843
+by C. J. Riethmüller (Author)
+Launcelot's Vigil - 1864
+by Sallie Bridges (Author)
+The Maid's Alarm - 1886
+by Oscar Fay Adams (Author)
+The Marriage of Guenevere: A Tragedy - 1891
+by Richard Hovey (Author)
+Morte D'Arthur: A Fragment - 1830
+by Reginald Heber (Author)
+Musing on Camelot and Avalon - December 1922
+by Gustav Davidson (Author)
+Near Avalon - 1858
+by William Morris (Author)
+The New King Arthur: An Opera without Music - 1885
+by Edgar Fawcett (Author)
+The Once and Future Queen
+by Kathleen Herbert (Author)
+The Parting of Launcelot and Guenevere: A Fragment - 1875
+by Robert Bulwer-Lytton (Author), Owen Meredith (Author)
+Queen Guenevere - 1875
+by Robert Bulwer-Lytton (Author), Owen Meredith (Author)
+Queen Guennivar's Round - 1869
+by Robert Stephen Hawker (Author)
+Queen Guinevere - 1902
+by Archibald Campbell (Author)
+The Queen's Crags - 1914
+by Wilfrid Wilson Gibson (Author)
+The Quest of the Sangraal - 1864
+by Robert Stephen Hawker (Author)
+The Rendering - 1859
+by Robert Buchanan (Author)
+The Rescue - 1859
+by Robert Buchanan (Author)
+Rosenthal's Elaine - 1876
+by William Henry Rhodes (Author)
+The Shriving of Guinevere - 1883
+by S. Weir Mitchell (Author)
+Sir Franklin - November 1865
+by Elizabeth Stuart Phelps (Author)
+Sir Launcelot and Queen Guinevere: A Fragment - 1842
+by Alfred Lord Tennyson (Author)
+Sir Tristem - March 22, 1862
+by R. Williams Buchanan (Author)
+Six Ballads About King Arthur - 1881
+by Anonymous (Author)
+The Song of the Seven Candles - 1905
+by Ernest Rhys (Author)
+The Swans of Camelot - 2008
+by Janice Miller Potter (Author)
+The True Story of Guenever - June 15, 1876
+by Elizabeth Stuart Phelps (Author)
+The Tryste - 1859
+by Robert Buchanan (Author)
+The Wife of Bath's Tale - 1926
+by Thomas De Beverley (Author)
+Creator Work
+Dan Beard (1850 - 1941)
+"Hast Seen Sir Launcelot About?"
+"Queen Guenever Was as Naïvely Interested as the Rest"
+"Where Launcelot Is, She Noteth Not the Going Forth of the King"
+Aubrey Beardsley (1872 - 1898)
+How Queen Guenever Made Her a Nun
+How Queen Guenever Rode on Maying
+M. Bowley
+Guinevere at the Nunnery at Almesbury
+Eleanor Fortescue Brickdale (1872 - 1945)
+Before the Coming of the Sinful Queen
+Enid, Guinevere, and Vivien
+Guinevere in the Golden Days
+Guinevere in the Nunnery
+Lancelot and Guinevere
+Julia Margaret Cameron (1815 - 1879)
+The Little Novice and the Queen
+The Parting of Sir Lancelot and Queen Guinevere
+William Ernest Chapman (1858 - 1947)
+The Departure of the Knights [on the Quest for the Grail]
+Walter Crane (1845 - 1915)
+The Fight in the Queen's Ante-Chamber
+Arthur Dixon (1872 - 1959)
+Launcelot Loved Guenevere from the Moment He First Beheld Her
+Sir Launcelot and the Queen Talked Sadly Together
+Gustave Doré (1832 - 1883)
+Cloister Scene
+The Dawn of Love
+Guinevere's Flight to Almesbury
+The King's Farewell
+The Novice Sings "Late, So Late"
+The Parting of Lancelot and Guinevere
+Emrik and Binger
+And dances a Galliard on the Queen's hand
+Walter F. Enright
+"Arthur saw Guinevere bending over the wall"
+Sir W. Russell Flint (1880 - 1969)
+How Sir Launcelot and his kinsmen rescued the queen from the fire
+Then Sir Launcelot saw her visage, but he wept not greatly, but sighed
+Then the Queen Guenever made great sorrow for the departing of her lord and other
+H. J. Ford (1860 - 1941)
+Arthur and Guenevere Kiss Before All the People
+Guenevere Sends her Page to Lancelot for Help
+Lancelot Comes Out of Guenevere's Room
+Sir Mador Accuses Guenevere
+F. A. Fraser (1846 - 1924)
+Sir Launcelot to the Rescue of the Queen
+Sir Launcelot's Last Sight of Queen Guenever
+Innes Fripp (1867 - 1963)
+The Death of Guenevere
+Lancelot and Guenevere
+The Lovers appear before King Arthur
+The Penance of Queen Guenevere
+The Queen and her Maidens watch for Sir Lancelot
+The Rescue of Guenevere
+Edmund H. Garrett (1853 - 1929)
+Guinevere Sees Arthur by the Castle Wall
+Guinevere Takes Refuge in a Convent
+Florence Harrison (1877 - 1955)
+And One of These Strange Choosing Cloths Was Blue, Wavy and Long, and One Cut Short and Red; No Man Could Tell the Better of the Two
+Guenevere! Guenevere! Do You Not Know Me, Are You Gone Mad?
+Guinevere (Title)
+He Gave Them Charge About The Queen
+Headpiece to "The Defence of Guinevere"
+In That Garden Fair Came Launcelot Walking; This Is True, the Kiss Wherewith We Kissed in Meeting that Spring Day, I Scarce Dare Talk of the Remember'd Bliss
+It was their last hour
+"Nevertheless You, O Sir Gauwaine, Lie"
+Queen Guinevere Had Fled the Court
+She made her face a darkness from the King.
+Alfred Kappes (1850 - 1894)
+Queen Guenever's Peril
+Jessie M. King (1875 - 1949)
+"Guenevere Gone A Maying."
+Launcelot's Vigil by the Queen
+M. L. Kirk (1860 - 1938)
+"Here by God's Rood is the One Maid for Me"
+The Princess Drew Back Blushing
+"Yea, Little Maid, for Am I Not Forgiven?"
+W. H. Margetson (1861 - 1940)
+Guinever
+Queen Guinever
+Queen Guinever went to Almesbury, and there she made herself a nun
+Howard Pyle (1853 - 1911)
+The Gardener Lad takes off his Cap
+King Arthur meets the Lady Guinevere
+The Lady Guinevere
+The Passing of Arthur
+The Passing of Guinevere
+Sir Launcelot Defends the Door
+Sir Launcelot Greets Queen Guinevere
+Sir Mellegrans Interrupts the Sport of the Queen
+Arthur Rackham (1867 - 1939)
+And there openly Sir Mador appealed the Queen of the death of his cousin Sir Patrise
+How King Arthur and Queen Guenever went to see the barge that bore the corpse of Elaine the Fair Maiden of Astolat.
+"King Arthur had hardly spoken, before a white hart ran into the hall."
+George Wooliscroft Rhead (1854 - 1920)
+Arthur Forgives Guinevere
+Arthur Leaves the Nunnery
+Guinevere after Arthur's Departure
+Guinevere and the Novice
+Guinevere as a Nun
+Guinevere Flees to Almesbury
+Guinevere Forgives the Novice
+Guinevere Grovels Before Arthur
+Guinevere Scorns Lancelot's Gift
+Guinevere Watches for Geraint and Enid
+Guinevere with Enid and Vivien
+Guinevere's Jealousy
+Guinevere's Last Glimpse of Arthur
+Lancelot and Guinevere
+Lancelot and Guinevere's Parting Kiss
+Lancelot as Arthur's Ambassador to Guinevere
+Louis Rhead (1857 - 1926)
+Arthur Forgives Guinevere
+Arthur Leaves the Nunnery
+Guinevere after Arthur's Departure
+Guinevere and the Novice
+Guinevere as a Nun
+Guinevere Flees to Almesbury
+Guinevere Forgives the Novice
+Guinevere Grovels Before Arthur
+Guinevere Scorns Lancelot's Gift
+Guinevere Watches for Geraint and Enid
+Guinevere with Enid and Vivien
+Guinevere's Jealousy
+Guinevere's Last Glimpse of Arthur
+Lancelot and Guinevere
+Lancelot and Guinevere's Parting Kiss
+Lancelot as Arthur's Ambassador to Guinevere
+John Moyr Smith (1839 - 1912)
+Guinevere
+Lancelot Speed (1860 - 1931)
+At last the strange knight smote him to the earth, and gave him such a bugget on the helm as well-night killed him
+But still the knights cried mightily without the door, "Traitor, come forth!"
+The Marriage of King Arthur
+Then was Sir Lancelot sent for, and the letter read aloud by a clerk
+G.H. Thomas (1824 - 1868)
+The Marriage of King Arthur and Queen Guinevere
+F. H. Townsend (1868 - 1920)
+This slap was recorded in the Bardic Triads as one of the Three Fatal Slaps
+N. C. Wyeth (1882 - October 19, 1945)
+He rode his way with the queen unto Joyous Gard
+Then Sir Launcelot saw her visage, but he wept not greatly, but sighed
+Dan Beard (1850 - 1941)
+"Hast Seen Sir Launcelot About?" 1889
+"Queen Guenever Was as Naïvely Interested as the... 1889
+"Where Launcelot Is, She Noteth Not the Going Forth... 1889
+Aubrey Beardsley (1872 - 1898)
+How Queen Guenever Made Her a Nun 1893-1894
+How Queen Guenever Rode on Maying 1893-1894
+M. Bowley
+Guinevere at the Nunnery at Almesbury n.d.
+Eleanor Fortescue Brickdale (1872 - 1945)
+Before the Coming of the Sinful Queen 1911
+Enid, Guinevere, and Vivien 1911
+Guinevere in the Golden Days 1911
+Guinevere in the Nunnery 1911
+Lancelot and Guinevere 1911
+Julia Margaret Cameron (1815 - 1879)
+The Little Novice and the Queen 1875
+The Parting of Sir Lancelot and Queen Guinevere 1875
+William Ernest Chapman (1858 - 1947)
+The Departure of the Knights [on the Quest for the... 1908
+Walter Crane (1845 - 1915)
+The Fight in the Queen's Ante-Chamber 1911
+Arthur Dixon (1872 - 1959)
+Launcelot Loved Guenevere from the Moment He First... 1921
+Sir Launcelot and the Queen Talked Sadly Together 1921
+Gustave Doré (1832 - 1883)
+Cloister Scene 1867
+The Dawn of Love 1867
+The King's Farewell 1867
+Guinevere's Flight to Almesbury 1867
+The Parting of Lancelot and Guinevere 1867
+The Novice Sings "Late, So Late" 1867
+Emrik and Binger
+And dances a Galliard on the Queen's hand 1880
+Walter F. Enright
+"Arthur saw Guinevere bending over the wall" 1903
+Sir W. Russell Flint (1880 - 1969)
+How Sir Launcelot and his kinsmen rescued the queen... n.d. [1927]
+Then Sir Launcelot saw her visage, but he wept not... n.d. [1927]
+Then the Queen Guenever made great sorrow for the... n.d. [1927]
+H. J. Ford (1860 - 1941)
+Arthur and Guenevere Kiss Before All the People 1902
+Guenevere Sends her Page to Lancelot for Help 1902
+Lancelot Comes Out of Guenevere's Room 1902
+Sir Mador Accuses Guenevere 1902
+F. A. Fraser (1846 - 1924)
+Sir Launcelot to the Rescue of the Queen n.d. [1912]
+Sir Launcelot's Last Sight of Queen Guenever n.d. [1912]
+Innes Fripp (1867 - 1963)
+The Death of Guenevere 1912
+Lancelot and Guenevere 1912
+The Lovers appear before King Arthur 1912
+The Penance of Queen Guenevere 1912
+The Queen and her Maidens watch for Sir Lancelot 1912
+The Rescue of Guenevere 1912
+Edmund H. Garrett (1853 - 1929)
+Guinevere Sees Arthur by the Castle Wall 1901
+Guinevere Takes Refuge in a Convent 1901
+Florence Harrison (1877 - 1955)
+Queen Guinevere Had Fled the Court 1912
+And One of These Strange Choosing Cloths Was Blue,... 1914
+Guenevere! Guenevere! Do You Not Know Me, Are You... 1914
+Headpiece to "The Defence of Guinevere" 1914
+In That Garden Fair Came Launcelot Walking; This Is... 1914
+"Nevertheless You, O Sir Gauwaine, Lie" 1914
+It was their last hour 1912
+She made her face a darkness from the King. 1912
+Guinevere (Title) 1912
+He Gave Them Charge About The Queen 1912
+Alfred Kappes (1850 - 1894)
+Queen Guenever's Peril 1880
+Jessie M. King (1875 - 1949)
+Launcelot's Vigil by the Queen 1903
+"Guenevere Gone A Maying." 1924
+M. L. Kirk (1860 - 1938)
+"Here by God's Rood is the One Maid for Me" 1912
+The Princess Drew Back Blushing 1912
+"Yea, Little Maid, for Am I Not Forgiven?" 1912
+W. H. Margetson (1861 - 1940)
+Guinever 1914
+Queen Guinever went to Almesbury, and there she... 1914
+Queen Guinever 1914
+Howard Pyle (1853 - 1911)
+The Lady Guinevere 1903
+King Arthur meets the Lady Guinevere 1903
+The Gardener Lad takes off his Cap 1903
+Sir Mellegrans Interrupts the Sport of the Queen 1907
+Sir Launcelot Greets Queen Guinevere 1905
+Sir Launcelot Defends the Door 1910
+The Passing of Arthur 1910
+The Passing of Guinevere 1910
+Arthur Rackham (1867 - 1939)
+How King Arthur and Queen Guenever went to see the... 1917
+And there openly Sir Mador appealed the Queen of... 1917
+"King Arthur had hardly spoken, before a white hart... 1910
+George Wooliscroft Rhead (1854 - 1920)
+Arthur Leaves the Nunnery 1898
+Arthur Forgives Guinevere 1898
+Guinevere Grovels Before Arthur 1898
+Lancelot as Arthur's Ambassador to Guinevere 1898
+Lancelot and Guinevere's Parting Kiss 1898
+Guinevere with Enid and Vivien 1898
+Guinevere Watches for Geraint and Enid 1898
+Guinevere's Jealousy 1898
+Guinevere's Last Glimpse of Arthur 1898
+Guinevere Scorns Lancelot's Gift 1898
+Guinevere Forgives the Novice 1898
+Guinevere Flees to Almesbury 1898
+Guinevere as a Nun 1898
+Guinevere and the Novice 1898
+Guinevere after Arthur's Departure 1898
+Lancelot and Guinevere 1898
+Louis Rhead (1857 - 1926)
+Arthur Leaves the Nunnery 1898
+Arthur Forgives Guinevere 1898
+Guinevere Grovels Before Arthur 1898
+Lancelot as Arthur's Ambassador to Guinevere 1898
+Lancelot and Guinevere's Parting Kiss 1898
+Guinevere with Enid and Vivien 1898
+Guinevere Watches for Geraint and Enid 1898
+Guinevere's Jealousy 1898
+Guinevere's Last Glimpse of Arthur 1898
+Guinevere Scorns Lancelot's Gift 1898
+Guinevere Forgives the Novice 1898
+Guinevere Flees to Almesbury 1898
+Guinevere as a Nun 1898
+Guinevere and the Novice 1898
+Guinevere after Arthur's Departure 1898
+Lancelot and Guinevere 1898
+John Moyr Smith (1839 - 1912)
+Guinevere c. 1875
+Lancelot Speed (1860 - 1931)
+Then was Sir Lancelot sent for, and the letter read... 1912
+The Marriage of King Arthur 1912
+But still the knights cried mightily without the... 1912
+At last the strange knight smote him to the earth,... 1912
+G.H. Thomas (1824 - 1868)
+The Marriage of King Arthur and Queen Guinevere 1862
+F. H. Townsend (1868 - 1920)
+This slap was recorded in the Bardic Triads as one... 1897
+N. C. Wyeth (1882 - October 19, 1945)
+He rode his way with the queen unto Joyous Gard 1917
+Then Sir Launcelot saw her visage, but he wept not... 1917
+And dances a Galliard on the Queen's hand
+by Emrik and Binger
+1880
+And One of These Strange Choosing Cloths Was Blue, Wavy and Long, and One Cut Short and Red; No Man Could Tell the Better of the Two
+by Florence Harrison
+1914
+And there openly Sir Mador appealed the Queen of the death of his cousin Sir Patrise
+by Arthur Rackham
+1917
+Arthur and Guenevere Kiss Before All the People
+by H. J. Ford
+1902
+Arthur Forgives Guinevere
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Arthur Leaves the Nunnery
+by George Wooliscroft Rhead , Louis Rhead
+1898
+"Arthur saw Guinevere bending over the wall"
+by Walter F. Enright
+1903
+At last the strange knight smote him to the earth, and gave him such a bugget on the helm as well-night killed him
+by Lancelot Speed
+1912
+Before the Coming of the Sinful Queen
+by Eleanor Fortescue Brickdale
+1911
+But still the knights cried mightily without the door, "Traitor, come forth!"
+by Lancelot Speed
+1912
+Cloister Scene
+by Gustave Doré
+1867
+The Dawn of Love
+by Gustave Doré
+1867
+The Death of Guenevere
+by Innes Fripp
+1912
+The Departure of the Knights [on the Quest for the Grail]
+by William Ernest Chapman
+1908
+Enid, Guinevere, and Vivien
+by Eleanor Fortescue Brickdale
+1911
+The Fight in the Queen's Ante-Chamber
+by Walter Crane
+1911
+The Gardener Lad takes off his Cap
+by Howard Pyle
+1903
+"Guenevere Gone A Maying."
+by Jessie M. King
+1924
+Guenevere Sends her Page to Lancelot for Help
+by H. J. Ford
+1902
+Guenevere! Guenevere! Do You Not Know Me, Are You Gone Mad?
+by Florence Harrison
+1914
+Guinever
+by W. H. Margetson
+1914
+Guinevere
+by John Moyr Smith
+c. 1875
+Guinevere (Title)
+by Florence Harrison
+1912
+Guinevere after Arthur's Departure
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Guinevere and the Novice
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Guinevere as a Nun
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Guinevere at the Nunnery at Almesbury
+by M. Bowley
+n.d.
+Guinevere Flees to Almesbury
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Guinevere Forgives the Novice
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Guinevere Grovels Before Arthur
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Guinevere in the Golden Days
+by Eleanor Fortescue Brickdale
+1911
+Guinevere in the Nunnery
+by Eleanor Fortescue Brickdale
+1911
+Guinevere Scorns Lancelot's Gift
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Guinevere Sees Arthur by the Castle Wall
+by Edmund H. Garrett
+1901
+Guinevere Takes Refuge in a Convent
+by Edmund H. Garrett
+1901
+Guinevere Watches for Geraint and Enid
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Guinevere with Enid and Vivien
+by Louis Rhead , George Wooliscroft Rhead
+1898
+Guinevere's Flight to Almesbury
+by Gustave Doré
+1867
+Guinevere's Jealousy
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Guinevere's Last Glimpse of Arthur
+by George Wooliscroft Rhead , Louis Rhead
+1898
+"Hast Seen Sir Launcelot About?"
+by Dan Beard
+1889
+He Gave Them Charge About The Queen
+by Florence Harrison
+1912
+He rode his way with the queen unto Joyous Gard
+by N. C. Wyeth
+1917
+Headpiece to "The Defence of Guinevere"
+by Florence Harrison
+1914
+"Here by God's Rood is the One Maid for Me"
+by M. L. Kirk
+1912
+How King Arthur and Queen Guenever went to see the barge that bore the corpse of Elaine the Fair Maiden of Astolat.
+by Arthur Rackham
+1917
+How Queen Guenever Made Her a Nun
+by Aubrey Beardsley
+1893-1894
+How Queen Guenever Rode on Maying
+by Aubrey Beardsley
+1893-1894
+How Sir Launcelot and his kinsmen rescued the queen from the fire
+by Sir W. Russell Flint
+n.d. [1927]
+In That Garden Fair Came Launcelot Walking; This Is True, the Kiss Wherewith We Kissed in Meeting that Spring Day, I Scarce Dare Talk of the Remember'd...
+by Florence Harrison
+1914
+It was their last hour
+by Florence Harrison
+1912
+"King Arthur had hardly spoken, before a white hart ran into the hall."
+by Arthur Rackham
+1910
+King Arthur meets the Lady Guinevere
+by Howard Pyle
+1903
+The King's Farewell
+by Gustave Doré
+1867
+The Lady Guinevere
+by Howard Pyle
+1903
+Lancelot and Guenevere
+by Innes Fripp
+1912
+Lancelot and Guinevere
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Lancelot and Guinevere
+by Eleanor Fortescue Brickdale
+1911
+Lancelot and Guinevere's Parting Kiss
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Lancelot as Arthur's Ambassador to Guinevere
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Lancelot Comes Out of Guenevere's Room
+by H. J. Ford
+1902
+Launcelot Loved Guenevere from the Moment He First Beheld Her
+by Arthur Dixon
+1921
+Launcelot's Vigil by the Queen
+by Jessie M. King
+1903
+The Little Novice and the Queen
+by Julia Margaret Cameron
+1875
+The Lovers appear before King Arthur
+by Innes Fripp
+1912
+The Marriage of King Arthur and Queen Guinevere
+by G.H. Thomas
+1862
+The Marriage of King Arthur
+by Lancelot Speed
+1912
+"Nevertheless You, O Sir Gauwaine, Lie"
+by Florence Harrison
+1914
+The Novice Sings "Late, So Late"
+by Gustave Doré
+1867
+The Parting of Lancelot and Guinevere
+by Gustave Doré
+1867
+The Parting of Sir Lancelot and Queen Guinevere
+by Julia Margaret Cameron
+1875
+The Passing of Arthur
+by Howard Pyle
+1910
+The Passing of Guinevere
+by Howard Pyle
+1910
+The Penance of Queen Guenevere
+by Innes Fripp
+1912
+The Princess Drew Back Blushing
+by M. L. Kirk
+1912
+The Queen and her Maidens watch for Sir Lancelot
+by Innes Fripp
+1912
+"Queen Guenever Was as Naïvely Interested as the Rest"
+by Dan Beard
+1889
+Queen Guenever's Peril
+by Alfred Kappes
+1880
+Queen Guinever
+by W. H. Margetson
+1914
+Queen Guinever went to Almesbury, and there she made herself a nun
+by W. H. Margetson
+1914
+Queen Guinevere Had Fled the Court
+by Florence Harrison
+1912
+The Rescue of Guenevere
+by Innes Fripp
+1912
+She made her face a darkness from the King.
+by Florence Harrison
+1912
+Sir Launcelot and the Queen Talked Sadly Together
+by Arthur Dixon
+1921
+Sir Launcelot Defends the Door
+by Howard Pyle
+1910
+Sir Launcelot Greets Queen Guinevere
+by Howard Pyle
+1905
+Sir Launcelot to the Rescue of the Queen
+by F. A. Fraser
+n.d. [1912]
+Sir Launcelot's Last Sight of Queen Guenever
+by F. A. Fraser
+n.d. [1912]
+Sir Mador Accuses Guenevere
+by H. J. Ford
+1902
+Sir Mellegrans Interrupts the Sport of the Queen
+by Howard Pyle
+1907
+Then Sir Launcelot saw her visage, but he wept not greatly, but sighed
+by N. C. Wyeth
+1917
+Then Sir Launcelot saw her visage, but he wept not greatly, but sighed
+by Sir W. Russell Flint
+n.d. [1927]
+Then the Queen Guenever made great sorrow for the departing of her lord and other
+by Sir W. Russell Flint
+n.d. [1927]
+Then was Sir Lancelot sent for, and the letter read aloud by a clerk
+by Lancelot Speed
+1912
+This slap was recorded in the Bardic Triads as one of the Three Fatal Slaps
+by F. H. Townsend
+1897
+"Where Launcelot Is, She Noteth Not the Going Forth of the King"
+by Dan Beard
+1889
+"Yea, Little Maid, for Am I Not Forgiven?"
+by M. L. Kirk
+1912
+Images Gallery
+And dances a Galliard on the Queen's hand 1880
+And One of These Strange Choosing Cloths Was Blue,... 1914
+And there openly Sir Mador appealed the Queen of... 1917
+Arthur and Guenevere Kiss Before All the People 1902
+Arthur Forgives Guinevere 1898
+Arthur Leaves the Nunnery 1898
+"Arthur saw Guinevere bending over the wall" 1903
+At last the strange knight smote him to the earth,... 1912
+Before the Coming of the Sinful Queen 1911
+But still the knights cried mightily without the... 1912
+Cloister Scene 1867
+The Dawn of Love 1867
+The Death of Guenevere 1912
+The Departure of the Knights [on the Quest for the... 1908
+Enid, Guinevere, and Vivien 1911
+The Fight in the Queen's Ante-Chamber 1911
+The Gardener Lad takes off his Cap 1903
+"Guenevere Gone A Maying." 1924
+Guenevere Sends her Page to Lancelot for Help 1902
+Guenevere! Guenevere! Do You Not Know Me, Are You... 1914
+Guinever 1914
+Guinevere c. 1875
+Guinevere (Title) 1912
+Guinevere after Arthur's Departure 1898
+Guinevere and the Novice 1898
+Guinevere as a Nun 1898
+Guinevere at the Nunnery at Almesbury n.d.
+Guinevere Flees to Almesbury 1898
+Guinevere Forgives the Novice 1898
+Guinevere Grovels Before Arthur 1898
+Guinevere in the Golden Days 1911
+Guinevere in the Nunnery 1911
+Guinevere Scorns Lancelot's Gift 1898
+Guinevere Sees Arthur by the Castle Wall 1901
+Guinevere Takes Refuge in a Convent 1901
+Guinevere Watches for Geraint and Enid 1898
+Guinevere with Enid and Vivien 1898
+Guinevere's Flight to Almesbury 1867
+Guinevere's Jealousy 1898
+Guinevere's Last Glimpse of Arthur 1898
+"Hast Seen Sir Launcelot About?" 1889
+He Gave Them Charge About The Queen 1912
+He rode his way with the queen unto Joyous Gard 1917
+Headpiece to "The Defence of Guinevere" 1914
+"Here by God's Rood is the One Maid for Me" 1912
+How King Arthur and Queen Guenever went to see the... 1917
+How Queen Guenever Made Her a Nun 1893-1894
+How Queen Guenever Rode on Maying 1893-1894
+How Sir Launcelot and his kinsmen rescued the queen... n.d. [1927]
+In That Garden Fair Came Launcelot Walking; This Is... 1914
+It was their last hour 1912
+"King Arthur had hardly spoken, before a white hart... 1910
+King Arthur meets the Lady Guinevere 1903
+The King's Farewell 1867
+The Lady Guinevere 1903
+Lancelot and Guenevere 1912
+Lancelot and Guinevere 1898
+Lancelot and Guinevere 1911
+Lancelot and Guinevere's Parting Kiss 1898
+Lancelot as Arthur's Ambassador to Guinevere 1898
+Lancelot Comes Out of Guenevere's Room 1902
+Launcelot Loved Guenevere from the Moment He First... 1921
+Launcelot's Vigil by the Queen 1903
+The Little Novice and the Queen 1875
+The Lovers appear before King Arthur 1912
+The Marriage of King Arthur and Queen Guinevere 1862
+The Marriage of King Arthur 1912
+"Nevertheless You, O Sir Gauwaine, Lie" 1914
+The Novice Sings "Late, So Late" 1867
+The Parting of Lancelot and Guinevere 1867
+The Parting of Sir Lancelot and Queen Guinevere 1875
+The Passing of Arthur 1910
+The Passing of Guinevere 1910
+The Penance of Queen Guenevere 1912
+The Princess Drew Back Blushing 1912
+The Queen and her Maidens watch for Sir Lancelot 1912
+"Queen Guenever Was as Naïvely Interested as the... 1889
+Queen Guenever's Peril 1880
+Queen Guinever 1914
+Queen Guinever went to Almesbury, and there she... 1914
+Queen Guinevere Had Fled the Court 1912
+The Rescue of Guenevere 1912
+She made her face a darkness from the King. 1912
+Sir Launcelot and the Queen Talked Sadly Together 1921
+Sir Launcelot Defends the Door 1910
+Sir Launcelot Greets Queen Guinevere 1905
+Sir Launcelot to the Rescue of the Queen n.d. [1912]
+Sir Launcelot's Last Sight of Queen Guenever n.d. [1912]
+Sir Mador Accuses Guenevere 1902
+Sir Mellegrans Interrupts the Sport of the Queen 1907
+Then Sir Launcelot saw her visage, but he wept not... 1917
+Then Sir Launcelot saw her visage, but he wept not... n.d. [1927]
+Then the Queen Guenever made great sorrow for the... n.d. [1927]
+Then was Sir Lancelot sent for, and the letter read... 1912
+This slap was recorded in the Bardic Triads as one... 1897
+"Where Launcelot Is, She Noteth Not the Going Forth... 1889
+"Yea, Little Maid, for Am I Not Forgiven?" 1912
+
+=== SOURCE: https://d.lib.rochester.edu/camelot/theme/enid-and-geraint.html
+TITLE: Enid and Geraint/Erec | Robbins Library Digital Projects
+Robbins Library Digital Projects > Camelot Project > Enid and Geraint/Erec
+Back to top
+Enid and Geraint/Erec
+Enid and Geraint/Erec
+Character Background Essay Author: Alan Lupack
+Enid and Geraint are the principle figures in the Welsh tale of Geraint the Son of Erbin , to use Lady Charlotte Guest's title, or Geraint and Enid , one of three Welsh stories analogous to romances by Chrétien de Troyes (the others being Owain and Peredur ). Chrétien's Erec et Enide , written c. 1170, is his earliest extant Arthurian romance. (Earlier he wrote a Tristan story, which does not survive.) The Welsh version dates from the thirteenth century and thus is later than Chrétien's. In both versions, the hero--called Erec by Chrétien--fights in and wins a tournament in which each knight fights to defend the assertion that his beloved is the most beautiful and in which the prize is a sparrowhawk. When Enid and Geraint (or Erec) marry, the hero, delighting in married bliss, forgets his knightly duties. In the Welsh tale, Enid laments that she is the cause of her husband's dishonor. Geraint, hearing only the last part of her lament in which she fears she is not a true wife because of the shame their marriage has brought to his knightly reputation, believes his wife to have been unfaithful, and takes her with him on a quest in which he proves his prowess and she her fidelity. In Chrétien's version, Enide tells Erec directly of the talk of the court about his failure to act in a knightly manner, and a similar quest ensues. In both versions, after a series of adventures, the couple prove to each other their noble qualities.
+Chrétien's romance is the source for Hartmann von Aue's Erec and the thirteenth-century Icelandic Erex Saga . But it was to the Welsh tale, known to him from its translation in Lady Charlotte Guest's Mabinogion that Tennyson took his
+...
+Read More
+Read Less
+Enid and Geraint are the principle figures in the Welsh tale of Geraint the Son of Erbin , to use Lady Charlotte Guest's title, or Geraint and Enid , one of three Welsh stories analogous to romances by Chrétien de Troyes (the others being Owain and Peredur ). Chrétien's Erec et Enide , written c. 1170, is his earliest extant Arthurian romance. (Earlier he wrote a Tristan story, which does not survive.) The Welsh version dates from the thirteenth century and thus is later than Chrétien's. In both versions, the hero--called Erec by Chrétien--fights in and wins a tournament in which each knight fights to defend the assertion that his beloved is the most beautiful and in which the prize is a sparrowhawk. When Enid and Geraint (or Erec) marry, the hero, delighting in married bliss, forgets his knightly duties. In the Welsh tale, Enid laments that she is the cause of her husband's dishonor. Geraint, hearing only the last part of her lament in which she fears she is not a true wife because of the shame their marriage has brought to his knightly reputation, believes his wife to have been unfaithful, and takes her with him on a quest in which he proves his prowess and she her fidelity. In Chrétien's version, Enide tells Erec directly of the talk of the court about his failure to act in a knightly manner, and a similar quest ensues. In both versions, after a series of adventures, the couple prove to each other their noble qualities.
+Chrétien's romance is the source for Hartmann von Aue's Erec and the thirteenth-century Icelandic Erex Saga . But it was to the Welsh tale, known to him from its translation in Lady Charlotte Guest's Mabinogion that Tennyson took his idyll about the two characters. Originally entitled "Enid," it was one of the first four idylls published in 1859 in the volume called Idylls of the King . This idyll was expanded in the 1870 edition and titled "Geraint and Enid"; then in 1873 it was divided into two idylls: "Geraint and Enid I" and "Geraint and Enid II." In 1886, Part I was renamed "The Marriage of Geraint" and part two simply "Geraint and Enid." Tennyson uses the motif of the mishearing from the Celtic tale as part of the large theme in the idylls of appearance and reality. He also makes the story a tribute to faithful married love.
+Though not common figures in modern Arthurian literature other than Tennyson's idylls, Enid and Geraint are the focus of two plays: Ernest Rhys's Enid: A Lyric Play (1918) and Donald R. Rawe's Geraint: Last of the Arthurians (1972). They also play a minor role in Edgar Fawcett's play The New King Arthur (1885) and are the subject of the book-length poem Geraint of Devon by Marion Lee Reynolds (1916).
+Bibliography
+Luttrell, Claude. The Creation of the First Arthurian Romance : A Quest . London: Edward Arnold, 1974.
+Read Less
+Texts
+Images
+Creator Work
+Anonymous
+Geraint the Son of Erbin - 1838-1849 (Author)
+Ellis, T. E. (1880 - 1946)
+Lanval: A Drama in Four Acts - 1908 (Author)
+Fawcett, Edgar (1847 - 1904)
+The New King Arthur: An Opera without Music - 1885 (Author)
+Guest, Lady Charlotte Elizabeth (1812 - 1895)
+Geraint the Son of Erbin - 1838-1849 (Translator)
+Norwood, Robert (1874 - 1932)
+Geraint - 1917 (Author)
+Reynolds, Marion Lee
+Geraint of Devon - 1916 (Author)
+Tennyson, Alfred Lord (1809 - 1892)
+Geraint and Enid - 1859-1885 (Author)
+Idylls of the King - 1859-1885 (Author)
+The Marriage of Geraint - 1859-1885 (Author)
+Weinberger, Mildred
+Elaine: A Poetic Drama - 1923 (Author)
+Elaine: A Poetic Drama - 1923
+by Mildred Weinberger (Author)
+Geraint - 1917
+by Robert Norwood (Author)
+Geraint and Enid - 1859-1885
+by Alfred Lord Tennyson (Author)
+Geraint of Devon - 1916
+by Marion Lee Reynolds (Author)
+Geraint the Son of Erbin - 1838-1849
+by Lady Charlotte Elizabeth Guest (Translator), Anonymous (Author)
+Idylls of the King - 1859-1885
+by Alfred Lord Tennyson (Author)
+Lanval: A Drama in Four Acts - 1908
+by T. E. Ellis (Author)
+The Marriage of Geraint - 1859-1885
+by Alfred Lord Tennyson (Author)
+The New King Arthur: An Opera without Music - 1885
+by Edgar Fawcett (Author)
+Creator Work
+M. Bowley
+Geraint and Enid with King Arthur
+Guinevere's Lady Insulted by Edyrn's Dwarf
+Eleanor Fortescue Brickdale (1872 - 1945)
+Enid
+Enid and Geraint
+Enid, Guinevere, and Vivien
+Geraint in Rusty Armor
+Geraint Wounded
+The Journey of Enid and Geraint
+Julia Margaret Cameron (1815 - 1879)
+Enid
+Walter Crane (1845 - 1915)
+Sir Geraint and the Lady Enid in the Deserted Roman Town
+Gustave Doré (1832 - 1883)
+Edyrn with His Lady and Dwarf Journey to Arthur's Court
+Enid and the Countess
+Enid Tends Geraint
+Geraint and Enid in the Meadow
+Geraint and Enid Ride Away
+Geraint Charges the Bandits
+Geraint Slays Earl Doorm
+Yniol Shows Prince Geraint His Ruined Castle
+Howard Pyle (1853 - 1911)
+Enid and Geraint in the Garden
+Enid and Geraint Ride Past the Town Bridge
+Enid Talks with the Earl
+The King's Physicians Attend Sir Geraint
+Sir Geraint and the Knight of the Sparrow Hawk
+Sir Geraint, Son of Erbin
+George Wooliscroft Rhead (1854 - 1920)
+Arthur and Enid
+Earl Limours' Feast
+Enid and Geraint Reconciled
+Enid Awakened by Her Mother
+Enid Helps Geraint to Arm
+Enid's Misunderstood Words
+Geraint Faces Three Assailants
+Geraint Insulted by a Dwarf
+Geraint Jousting
+Geraint Wounded
+Geraint's Love for Enid
+Guinevere Watches for Geraint and Enid
+Guinevere with Enid and Vivien
+Louis Rhead (1857 - 1926)
+Arthur and Enid
+Earl Limours' Feast
+Enid and Geraint Reconciled
+Enid Awakened by Her Mother
+Enid Helps Geraint to Arm
+Enid's Misunderstood Words
+Geraint Faces Three Assailants
+Geraint Insulted by a Dwarf
+Geraint Jousting
+Geraint Wounded
+Geraint's Love for Enid
+Guinevere Watches for Geraint and Enid
+Guinevere with Enid and Vivien
+John Moyr Smith (1839 - 1912)
+Enid
+Geraint
+M. Bowley
+Geraint and Enid with King Arthur n.d.
+Guinevere's Lady Insulted by Edyrn's Dwarf n.d.
+Eleanor Fortescue Brickdale (1872 - 1945)
+Enid 1911
+Enid and Geraint 1911
+Enid, Guinevere, and Vivien 1911
+Geraint in Rusty Armor 1911
+Geraint Wounded 1911
+The Journey of Enid and Geraint 1911
+Julia Margaret Cameron (1815 - 1879)
+Enid 1875
+Walter Crane (1845 - 1915)
+Sir Geraint and the Lady Enid in the Deserted Roman... 1911
+Gustave Doré (1832 - 1883)
+Edyrn with His Lady and Dwarf Journey to Arthur's... 1868
+Enid and the Countess 1868
+Enid Tends Geraint 1868
+Geraint Charges the Bandits 1868
+Geraint and Enid in the Meadow 1868
+Geraint and Enid Ride Away 1868
+Geraint Slays Earl Doorm 1868
+Yniol Shows Prince Geraint His Ruined Castle 1868
+Howard Pyle (1853 - 1911)
+Sir Geraint, Son of Erbin 1910
+Enid and Geraint in the Garden 1910
+Sir Geraint and the Knight of the Sparrow Hawk 1910
+Enid Talks with the Earl 1910
+Enid and Geraint Ride Past the Town Bridge 1910
+The King's Physicians Attend Sir Geraint 1910
+George Wooliscroft Rhead (1854 - 1920)
+Arthur and Enid 1898
+Enid's Misunderstood Words 1898
+Enid Helps Geraint to Arm 1898
+Enid Awakened by Her Mother 1898
+Enid and Geraint Reconciled 1898
+Earl Limours' Feast 1898
+Guinevere with Enid and Vivien 1898
+Guinevere Watches for Geraint and Enid 1898
+Geraint Wounded 1898
+Geraint's Love for Enid 1898
+Geraint Jousting 1898
+Geraint Insulted by a Dwarf 1898
+Geraint Faces Three Assailants 1898
+Louis Rhead (1857 - 1926)
+Arthur and Enid 1898
+Enid's Misunderstood Words 1898
+Enid Helps Geraint to Arm 1898
+Enid Awakened by Her Mother 1898
+Enid and Geraint Reconciled 1898
+Earl Limours' Feast 1898
+Guinevere with Enid and Vivien 1898
+Guinevere Watches for Geraint and Enid 1898
+Geraint Wounded 1898
+Geraint's Love for Enid 1898
+Geraint Jousting 1898
+Geraint Insulted by a Dwarf 1898
+Geraint Faces Three Assailants 1898
+John Moyr Smith (1839 - 1912)
+Geraint c. 1875
+Enid c. 1875
+Arthur and Enid
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Earl Limours' Feast
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Edyrn with His Lady and Dwarf Journey to Arthur's Court
+by Gustave Doré
+1868
+Enid
+by John Moyr Smith
+c. 1875
+Enid
+by Eleanor Fortescue Brickdale
+1911
+Enid
+by Julia Margaret Cameron
+1875
+Enid and Geraint
+by Eleanor Fortescue Brickdale
+1911
+Enid and Geraint in the Garden
+by Howard Pyle
+1910
+Enid and Geraint Reconciled
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Enid and Geraint Ride Past the Town Bridge
+by Howard Pyle
+1910
+Enid and the Countess
+by Gustave Doré
+1868
+Enid Awakened by Her Mother
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Enid Helps Geraint to Arm
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Enid Talks with the Earl
+by Howard Pyle
+1910
+Enid Tends Geraint
+by Gustave Doré
+1868
+Enid, Guinevere, and Vivien
+by Eleanor Fortescue Brickdale
+1911
+Enid's Misunderstood Words
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Geraint
+by John Moyr Smith
+c. 1875
+Geraint and Enid in the Meadow
+by Gustave Doré
+1868
+Geraint and Enid Ride Away
+by Gustave Doré
+1868
+Geraint and Enid with King Arthur
+by M. Bowley
+n.d.
+Geraint Charges the Bandits
+by Gustave Doré
+1868
+Geraint Faces Three Assailants
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Geraint in Rusty Armor
+by Eleanor Fortescue Brickdale
+1911
+Geraint Insulted by a Dwarf
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Geraint Jousting
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Geraint Slays Earl Doorm
+by Gustave Doré
+1868
+Geraint Wounded
+by Eleanor Fortescue Brickdale
+1911
+Geraint Wounded
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Geraint's Love for Enid
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Guinevere Watches for Geraint and Enid
+by George Wooliscroft Rhead , Louis Rhead
+1898
+Guinevere with Enid and Vivien
+by Louis Rhead , George Wooliscroft Rhead
+1898
+Guinevere's Lady Insulted by Edyrn's Dwarf
+by M. Bowley
+n.d.
+The Journey of Enid and Geraint
+by Eleanor Fortescue Brickdale
+1911
+The King's Physicians Attend Sir Geraint
+by Howard Pyle
+1910
+Sir Geraint and the Knight of the Sparrow Hawk
+by Howard Pyle
+1910
+Sir Geraint and the Lady Enid in the Deserted Roman Town
+by Walter Crane
+1911
+Sir Geraint, Son of Erbin
+by Howard Pyle
+1910
+Yniol Shows Prince Geraint His Ruined Castle
+by Gustave Doré
+1868
+Images Gallery
+Arthur and Enid 1898
+Earl Limours' Feast 1898
+Edyrn with His Lady and Dwarf Journey to Arthur's... 1868
+Enid c. 1875
+Enid 1911
+Enid 1875
+Enid and Geraint 1911
+Enid and Geraint in the Garden 1910
+Enid and Geraint Reconciled 1898
+Enid and Geraint Ride Past the Town Bridge 1910
+Enid and the Countess 1868
+Enid Awakened by Her Mother 1898
+Enid Helps Geraint to Arm 1898
+Enid Talks with the Earl 1910
+Enid Tends Geraint 1868
+Enid, Guinevere, and Vivien 1911
+Enid's Misunderstood Words 1898
+Geraint c. 1875
+Geraint and Enid in the Meadow 1868
+Geraint and Enid Ride Away 1868
+Geraint and Enid with King Arthur n.d.
+Geraint Charges the Bandits 1868
+Geraint Faces Three Assailants 1898
+Geraint in Rusty Armor 1911
+Geraint Insulted by a Dwarf 1898
+Geraint Jousting 1898
+Geraint Slays Earl Doorm 1868
+Geraint Wounded 1911
+Geraint Wounded 1898
+Geraint's Love for Enid 1898
+Guinevere Watches for Geraint and Enid 1898
+Guinevere with Enid and Vivien 1898
+Guinevere's Lady Insulted by Edyrn's Dwarf n.d.
+The Journey of Enid and Geraint 1911
+The King's Physicians Attend Sir Geraint 1910
+Sir Geraint and the Knight of the Sparrow Hawk 1910
+Sir Geraint and the Lady Enid in the Deserted Roman... 1911
+Sir Geraint, Son of Erbin 1910
+Yniol Shows Prince Geraint His Ruined Castle 1868
+
+=== SOURCE: https://d.lib.rochester.edu/camelot/theme/lynette.html FAILED HTTP Error 404: Not Found

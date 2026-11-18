@@ -1,0 +1,459 @@
+=== SOURCE: https://archive.org/details/MartRom2004/page/658/mode/2up?view=theater
+TITLE: Martyrologium Romanum (2004) : Catholic Church : Free Download, Borrow, and Streaming : Internet Archive
+Martyrologium Romanum (2004)
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Martyrologium Romanum (2004)
+by
+Catholic Church
+Publication date
+2004
+Topics
+Catholic Church , liturgy , liturgical reform , 20th century church history , Second Vatican Council , Vatican II , martyrology
+Collection
+booksbylanguage_latin ; booksbylanguage
+Language
+Latin
+Item Size
+997.2M
+The updated Latin edition (2004) of the Martyrologium Romanum as reformed after the Second Vatican Council.
+Contains over 7,000 saints and blesseds currently venerated by the Church, and whose cultus is officially recognised.
+Addeddate
+2021-03-05 20:21:44
+Identifier
+MartRom2004
+Identifier-ark
+ark:/13960/t77t7zw02
+Ocr
+tesseract 5.0.0-alpha-20201231-7-gc75f
+Ocr_detected_lang
+an
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9924
+Ocr_module_version
+0.0.11
+Ocr_parameters
+-l lat
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Ppi
+600
+Scanner
+Internet Archive HTML5 Uploader 1.6.4
+Show More
+Show Less
+plus-circle Add Review
+comment
+Reviews
+40,199
+Views
+93
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+CHOCR download
+download 1 file
+DAISY download
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 17 Files
+download 6 Original
+SHOW ALL
+IN COLLECTIONS
+Latin : Books by Language
+Books by Language
+Uploaded by
+MHazell
+on March 5, 2021
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://doi.org/10.1007%2Fs00024-020-02426-y
+TITLE: Ground Shaking Scenario at the Historical Center of Napoli (Southern Italy) for the 1456 and 1688 Earthquakes | Pure and Applied Geophysics | Springer Nature Link
+(opened as https://link.springer.com/article/10.1007/s00024-020-02426-y?error=cookies_not_supported&code=2af5b497-7f99-462c-aa73-50d189ca8037)
+Abstract
+Ground motion is computed at the historical center of Napoli for the 5 December 1456 and 5 June 1688 earthquakes responsible for VIII maximum felt intensity (MCS scale). Computations are performed using the hybrid technique, which is based on the mode summation and finite difference methods. These consider the source, propagation and local site effects. The approach is fully justified by the detailed knowledge of the physical parameters of the local subsoil based on the models inferred from noise cross-correlation measurements between two receivers. Moreover, the propagation model is validated through the fitting of synthetics with recording of a moderate earthquake at the historical center of Napoli (29 December 2013, M W = 5.2) close to the seismogenic fault responsible for the 1688 earthquake. Ground motion is computed along a two-dimensional section crossing the historical center for the seismogenic sources as known from the literature. A consistency exists between the computed peak ground acceleration and intensity data if we attribute higher moment magnitudes of 7 to the 1688 earthquake and 7.3–7.4 for the 1456 earthquake. In light of the uncertainties related to the macroseismic intensities and estimated magnitudes of these historical events and the relevant masonry heritage of the historical center of Napoli, the highest values of the computed ground motion are suggested for seismic retrofitting of the masonry heritage. A scenario earthquake like those of 1688 ( M W  = 7) and 5 December 1456 ( M W  = 7.4) is predicted by the seismic code for limit states of life safety or collapse, depending on the site and the true material damping.
+This is a preview of subscription content, log in via an institution
+to check access.
+Access this article
+Log in via an institution
+Subscribe and save
+Springer+
+from $39.99 /Month
+Receive 10 units per month
+Download 1 article/chapter for 1 unit
+Get selected eBooks for 7 units
+Cancel anytime
+View plans
+Buy Now
+Price excludes VAT (USA)
+Tax calculation will be finalised during checkout.
+Instant access to the full article PDF.
+Institutional subscriptions
+Fig. 1
+Fig. 2
+Fig. 3
+Fig. 4
+Fig. 5
+Fig. 6
+Fig. 7
+Fig. 8
+Fig. 9
+Fig. 10
+Fig. 11
+Fig. 12
+Similar content being viewed by others
+Site-specific probabilistic seismic hazard analysis for the western area of Naples, Italy
+Article
+09 July 2019
+Evaluation of site effects on ground motions based on equivalent linear site response analysis and liquefaction potential in Chennai, south India
+Article
+15 May 2018
+Ground motion simulations of historical earthquakes: the case study of the Fabriano (1741, Mw = 6.1) and Camerino (1799, Mw = 6.1) earthquakes in central Italy
+Article
+27 August 2023
+Explore related subjects
+Discover the latest articles, books and news in related subjects, suggested using machine learning.
+Structural Mechanics
+Geotechnical Engineering and Applied Earth Sciences
+Geodynamics
+Historical Geology
+Foundation Engineering
+Structural Geology
+Seismic Hazard Assessment and Ground Motion Modeling
+References
+Cancani, A. (1904). Sur l’emploi d’une double echelle seismique des intesites, empirique et absolue. Gerlands Beitrage Geophysik, 2, 281–283.
+Google Scholar
+Costanzo, M. R., & Nunziata, C. (2019). V S models in the historical centre of Napoli (Southern Italy) from noise cross-correlation. Journal of Volcanology Geothermal Research, 369, 80–94. https://doi.org/10.1016/j.jvolgeores.2018.11.014 .
+Article
+Google Scholar
+CPTI15. (2015). the 2015 version of the Parametric Catalogue of Italian Earthquakes. In A. Rovida, M. Locati, R. Camassi, B. Lolli and P. Gasperini (Eds.) http://emidius.mi.ingv.it/CPTI115-DBMI15 . Accessed 27 Jan 2020.
+Deino, A. L., Orsi, G., Piochi, M., & de Vita, S. (2004). The age of the Neapolitan Yellow Tuff caldera-forming eruption (Campi Flegrei caldera-Italy) assessed by 40 Ar/ 39 Ar dating method. Journal of Volcanology and Geothermal Research, 133 (1–4), 157–170. https://doi.org/10.1016/S0377-0273(03)00396-2 .
+Article
+Google Scholar
+Di Bucci, D., Massa, B., Tornaghi, M., & Zuppetta, A. (2006a). Structural setting of the Southern Apennine fold-and-thrust belt (Italy) at hypocentral depth: The Calore Valley case history. Journal of Geodynamics, 42, 175–193.
+Article
+Google Scholar
+Di Bucci, D., Massa, B., & Zuppetta, A. (2006b). Relay ramps in active normal fault zones: A clue to the identification of seismogenic sources (1688 Sannio earthquake, Italy). Geological Society of America Bulletin, 118 (3–4), 430–448. https://doi.org/10.1130/B25783.1 .
+Article
+Google Scholar
+Di Donato, V., Ruello, M. R., Liuzza, V., Carsana, V., Giampaola, D., Di Vito, M., et al. (2018). Development and decline of the ancient harbor of Napoli. Geoarcheology . https://doi.org/10.1002/gea.21673 .
+Article
+Google Scholar
+DISS. (2018). Database of Individual Seismogenic Sources (DISS), Version 3.2.1: A compilation of potential sources for earthquakes larger than M 5.5 in Italy and surrounding areas. Istituto Nazionale d
+
+=== SOURCE: https://web.archive.org/web/20031030053540/http://www.andrew.cmu.edu/user/ndruckma/bio.html FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.andrew.cmu.edu/user/ndruckma/bio.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://kinginstitute.stanford.edu/montgomery-bus-boycott
+TITLE: Montgomery Bus Boycott | The Martin Luther King, Jr. Research and Education Institute
+Montgomery Bus Boycott
+Main content start
+December 5, 1955 to December 20, 1956
+Sparked by the arrest of Rosa Parks on 1 December 1955, the Montgomery bus boycott was a 13-month mass protest that ended with the U.S. Supreme Court ruling that segregation on public buses is unconstitutional. The Montgomery Improvement Association (MIA) coordinated the boycott, and its president, Martin Luther King, Jr., became a prominent civil rights leader as international attention focused on Montgomery. The bus boycott demonstrated the potential for nonviolent mass protest to successfully challenge racial segregation and served as an example for other southern campaigns that followed. In Stride Toward Freedom , King’s 1958 memoir of the boycott, he declared the real meaning of the Montgomery bus boycott to be the power of a growing self-respect to animate the struggle for civil rights.
+The roots of the bus boycott began years before the arrest of Rosa Parks. The Women’s Political Council (WPC), a group of black professionals founded in 1946, had already turned their attention to Jim Crow practices on the Montgomery city buses. In a meeting with Mayor W. A. Gayle in March 1954, the council's members outlined the changes they sought for Montgomery’s bus system: no one standing over empty seats; a decree that black individuals not be made to pay at the front of the bus and enter from the rear; and a policy that would require buses to stop at every corner in black residential areas, as they did in white communities. When the meeting failed to produce any meaningful change, WPC president Jo Ann Robinson reiterated the council’s requests in a 21 May letter to Mayor Gayle, telling him, “There has been talk from twenty-five or more local organizations of planning a city-wide boycott of buses” (“A Letter from the Women’s Political Council”).
+A year after the WPC’s meeting with Mayor Gayle, a 15-year-old named Claudette Colvin was arrested for challenging segregation on a Montgomery bus. Seven months later, 18-year-old Mary Louise Smith was arrested for refusing to yield her seat to a white passenger. Neither arrest, however, mobilized Montgomery’s black community like that of Rosa Parks later that year.
+King recalled in his memoir that “Mrs. Parks was ideal for the role assigned to her by history,” and because “her character was impeccable and her dedication deep-rooted” she was “one of the most respected people in the Negro community” (King, 44). Robinson and the WPC responded to Parks’ arrest by calling for a one-day protest of the city’s buses on 5 December 1955. Robinson prepared a series of leaflets at Alabama State College and organized groups to distribute them throughout the black community. Meanwhile, after securing bail for Parks with Clifford and Virginia Durr , E. D. Nixon , past leader of the Montgomery chapter of the National Association for the Advancement of Colored People (NAACP), began to call local black leaders, including Ralph Abernathy and King, to organize a planning meeting. On 2 December, black ministers and leaders met at Dexter Avenue Baptist Church and agreed to publicize the 5 December boycott. The planned protest received unexpected publicity in the weekend newspapers and in radio and television reports.
+On 5 December, 90 percent of Montgomery’s black citizens stayed off the buses. That afternoon, the city’s ministers and leaders met to discuss the possibility of extending the boycott into a long-term campaign. During this meeting the MIA was formed, and King was elected president. Parks recalled: “The advantage of having Dr. King as president was that he was so new to Montgomery and to civil rights work that he hadn’t been there long enough to make any strong friends or enemies” (Parks, 136).
+That evening, at a mass meeting at Holt Street Baptist Church , the MIA voted to continue the boycott. King spoke to several thousand people at the meeting: “I want it to be known that we’re going to work with grim and bold determination to gain justice on the buses in this city. And we are not wrong.… If we are wrong, the Supreme Court of this nation is wrong. If we are wrong, the Constitution of the United States is wrong. If we are wrong, God Almighty is wrong” ( Papers 3:73 ). After unsuccessful talks with city commissioners and bus company officials, on 8 December the MIA issued a formal list of demands: courteous treatment by bus operators; first-come, first-served seating for all, with blacks seating from the rear and whites from the front; and black bus operators on predominately black routes.
+The demands were not met, and Montgomery’s black residents stayed off the buses through 1956, despite efforts by city officials and white citizens to defeat the boycott. After the city began to penalize black taxi drivers for aiding the boycotters, the MIA organized a carpool. Following the advice of T. J. Jemison , who had organized a carpool during a 1953 bus boycott in Baton Rouge, the MIA developed an intricate
+
+=== SOURCE: https://www.bbc.co.uk/history/ww2peopleswar/timeline/factfiles/nonflash/a1138501.shtml
+TITLE: BBC - WW2 People's War - Timeline
+BBC - WW2 People's War - Timeline
+Skip to main content
+Access keys help
+This page has been archived and is no longer updated.
+Find out more about page archiving.
+15 October 2014
+BBC Homepage
+BBC History
+WW2 People's War Homepage
+Archive List
+Timeline
+About This Site
+Contact Us
+Fact File : Declaration of War on Finland, Hungary and Romania
+5 December 1941
+Location : Finland, Hungary and Romania
+Players :
+Churchill, Hitler, Stalin, Finnish Prime Minister Rangell, General Horthy (Hungarian dictator), Antonescu (Romanian ruler).
+Outcome : Britain at war with Finland, Hungary and Romania.
+Colonel General Von Falkenhorst, right, and Field Marshal Baron Mannerheim review Finland's armed forces ©
+Finland's part in the war began when the Soviet Union attacked the Karelian isthmus in November 1939, in what was called the Winter War. Despite a vigorous counter-attack, civilian casualties were too high for Finland and a treaty was signed on 12 March 1940 agreeing to Stalin's demands. Britain and France had considered providing the Finns with military assistance, but they were too late.
+Influenced by the Winter War, Finland joined forces with Nazi Germany against the Soviet Union. Germany provided Finland with military equipment because Hitler saw the strategic advantage of the Finns' co-operation in an attack on the Soviet Union. From 25 June to 6 July 1940, the Finns fought the largest military battle in Nordic history alongside the Germans, regaining much of the territory they had lost during the Winter War.
+Romania and Hungary joined the Tri-partite Pact - originally signed by Germany, Japan and Italy - in November 1940, as Hitler prepared his attack against Bolshevism on the Eastern Front.
+Hungary became essential in the defence of the Reich's outworks. Good soldiers, the Hungarians were nonetheless pitted against the daunting Red Army and the Hungarian dictator General Horthy considered defection until Hitler kidnapped his son.
+Romania also played a vital role in the German war effort. After a German-Romanian economic agreement in 1939, German companies came to control much of the Romanian economy. By 1941, German-owned companies produced nearly half of Romania's crude oil output, and the German war effort relied heavily on Romanian oil.
+Britain declared war on Finland, Hungary and Romania on 5 December 1941, following the signing of the Tri-partite Pact and Finland's alliance with Germany.
+However, all three of these countries were to change their allegiance before the end of the war. By March 1944, the Romanian ruler Antonescu made contact with the Western Allies, and Romania declared war on Germany on 24 August that year. Hungary started negotiations with the Allies in early 1944, and was occupied by German forces in March 1944; and Finland went contrary to German wishes and made peace with the Soviet Union on 19 September 1944.
+The fact files in this timeline were commissioned by the BBC in June 2003 and September 2005. Find out more about the authors who wrote them.
+Forces
+British Army
+Royal Air Force
+Royal Navy
+ATS
+WAAF
+WRNS
+Allied and Commonwealth Forces
+Merchant Navy
+Medical Units
+Fire Duty
+Air Raid Precautions
+Reserved Occupations
+Land Army
+Women's Volunteer Groups
+1939
+Battle of the Atlantic
+Conscription Introduced
+Evacuation
+Declaration of War on Germany
+Civilian Internment
+HMS 'Royal Oak' Torpedoed
+'Admiral Graf Spee' Sunk
+1940
+Norwegian Campaign
+Ration Books Introduced
+Narvik Naval Battle
+Britain Garrisons Iceland
+The Fall of France
+Churchill Becomes Prime Minister
+Formation of the Home Guard
+Battle of Arras
+Battle for Calais and Boulogne
+Dunkirk
+Siege of Malta
+Battle of St Valéry-en-Caux
+Channel Islands Invaded
+Mers-el-Kébir
+The Battle of Britain
+Italy Invades British Somaliland
+The Blitz
+Italy Invades Egypt
+Destroyers-for-bases Agreement
+Taranto Raid
+Battle for Sidi Barani
+1941
+East African Campaign
+Battle of Cape Matapan
+Siege of Tobruk
+Greece Campaign
+Iraq and Habbaniya
+Operation Brevity
+Battle for Crete
+HMS 'Hood' Sunk by 'Bismarck'
+'Bismarck' Sunk
+Syrian Campaign
+Operation Battleaxe
+Placentia Bay Conference
+Persia Invaded
+Operation Crusader
+Burma Campaign
+Declaration of War on Finland, Hungary and Romania
+Declaration of War on Japan
+Fall of Hong Kong
+Fall of Singapore and Malaya
+HMS 'Prince of Wales' and HMS 'Repulse' Sunk
+Invasion of British Borneo
+Washington Conference
+1942
+Formation of the Pacific War Council
+Channel Dash
+Battle of Java Sea
+Bruneval Raid
+Cripps' Mission to India
+St Nazaire Raid
+Indian Ocean Raid
+Baedeker Raids
+Madagascar Captured
+Anglo-Soviet Treaty
+Battle of Gazala
+Thousand-bomber Raids
+PQ17
+Burma-Thailand Railway
+First Battle of El-Alamein
+Dieppe Raid
+Battle of Alam Halfa
+Second Battle of El-Alamein
+Beveridge Report
+Allied Landings in French North Africa
+Arakan Offensive
+1943
+Casablanca Conference
+Chindit Operations
+Battle of Medenine
+Washington Convoy Conference
+Ruhr Air Offensive
+Battle of Mareth Line
+Bermuda Conference
+Second Washington Conference
+Dambusters Raid
+Allied 
+
+=== SOURCE: https://news.bbc.co.uk/onthisday/hi/dates/stories/december/5
+TITLE: BBC ON THIS DAY | 5
+(opened as http://news.bbc.co.uk/onthisday/hi/dates/stories/december/5/)
+BBC ON THIS DAY | 5
+Skip to main content
+Low Graphics
+Access keys help
+Home
+Explore the BBC
+5 December
+Search ON THIS DAY by date
+Front Page |
+Years |
+Themes |
+Witness
+About This Site |
+Text Only
+1977: Egypt severs ties with Arab hardliners
+President Anwar al-Sadat of Egypt breaks all relations with Syria, Libya, Algeria and South Yemen.
+1950: Pyongyang taken as UN retreats
+Chinese forces fighting for their Korean comrades enter the North Korean capital and push United Nations troops back south.
+1995: Jaffna falls to Sri Lankan army
+Sri Lankan troops drive the Tamil Tiger guerrillas out of their heartland capital of Jaffna after a 49-day operation.
+1989: Thatcher beats off leadership rival
+The Prime Minister defeats Sir Anthony Meyer in the first challenge to her leadership of the Conservative Party.
+1991: Maxwell business empire faces bankruptcy
+Administrators are called in to try to salvage the Maxwell business empire, which is at least �1bn in debt.
+Around this Day
+2 December
+Top Story 1977: South African police cleared of Biko death
+3 December
+Top Story 1984: Hundreds die in Bhopal chemical accident
+4 December
+Top Story 1971: Bomb demolishes crowded Belfast pub
+6 December
+Top Story 1975: Couple under siege in Balcombe Street
+7 December
+Top Story 1941: Japanese planes bomb Pearl Harbor
+8 December
+Top Story 1980: John Lennon shot dead
+Witness memories
+Looking back
+A selection of the best of your memories
+World War II - 1939 to 1945
+A compilation of key stories as they broke throughout the war
+On This Day
+Headlines delivered to your desktop - find out about RSS
+BBC History>>
+Articles, biographies and multimedia on historical events
+BBC Radio 4 History>>
+Find out what Radio 4 has to offer history lovers
+Search ON THIS DAY by date
+^^ back to top
+Front Page |
+Years |
+Themes |
+Witness
+©MMVIII | News Sources | Privacy & Cookies Policy
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.bbc.com/news/magazine-30329606
+https://www.independent.co.uk/news/people/obituary-bruce-conde-1538240.html
+https://web.archive.org/web/20180426235249/http://www.tribuneonlineng.com/prof-adetowun-ogunsheye-nigerias-first-female-professor-turns-90/
+https://olympic.ca/team-canada/natalie-sourisseau/
+https://www.thejournal.ie/tributes-to-the-late-jackie-healy-rae-to-be-heard-in-the-dail-4692837-Jun2019/
+https://www.nfl.com/player/jurrellcasey/2495476/profile
+https://mhaifafc.com/historyPlayer.asp?P=1055&lang=en
+https://www.goldderby.com/article/2018/american-idol-top-7-season-16-songs-may-6/
+https://www.reuters.com/article/us-golf-alliss/former-ryder-cup-player-alliss-the-voice-of-golf-dies-aged-89-idUSKBN28G0CX
+https://www.hollywoodreporter.com/movies/movie-news/robert-walker-jr-dead-star-trek-actor-son-hollywood-superstars-was-79-1260215/
+https://www.tmz.com/2016/12/06/tupac-rapper-big-syke-dead
+https://www.vibe.com/2016/12/rapper-big-syke-dead-48-years-old-tupac
+https://www.nbcnews.com/news/us-news/bob-dole-wwii-hero-former-republican-presidential-candidate-dies-98-n953981
+https://web.archive.org/web/20210811210608/https://www.hollywoodreporter.com/movies/movie-news/robert-walker-jr-dead-star-trek-actor-son-hollywood-superstars-was-79-1260215/
+https://www.britannica.com/biography/Claude-Monet
+https://www.basketball-reference.com/players/c/curryed01.html
+https://www.mlb.com/player/christian-yelich-592885
+https://www.foxnews.com/entertainment/kirstie-alley-died-after-battle-colon-cancer-rep-reveals
+https://www.upi.com/Entertainment_News/2022/12/05/Famous-birthdays-for-Dec-5-Paula-Patton-Frankie-Muniz/1281670185068/#:~:text=5:%20Paula%20Patton,%20Frankie%20Muniz,-By%20UPI%20Staff
+https://www.nba.com/stats/player/2746/career
+https://www.nba.com/stats/player/1628400/career
+https://www.nhl.com/player/joakim-lindstrom-8470152
+https://www.mlb.com/player/aj-pollock-572041
+https://www.wnba.com/player/202250/tina-charles
+https://www.britannica.com/biography/Richard-Speck
+https://www.yahoo.com/entertainment/norman-lear-tv-legend-dies-133220344.html
+https://sabr.org/bioproj/person/helen-dettweiler/
+https://www.chess.com/players/levy-rozman
+https://www.telerama.fr/debats-reportages/mort-de-jacques-roubaud-le-poete-mathematicien-grand-chercheur-de-formes-0634-36850.php
+https://www.premierleague.com/players/12949/Luciano-Vietto/overview
+https://www.uefa.com/euro2024/teams/players/250061361--alexander-sorloth/
+https://www.uefa.com/euro2024/teams/players/250146926--randal-kolo-muani/
+https://worldathletics.org/athletes/united-states/duane-ross-14250060
+https://www.vatican.va/news_services/liturgy/saints/ns_lit_doc_20000521_reyes-salazar_sp.html
+https://www.nydailynews.com/2018/12/06/missing-dubai-princess-sheikha-latifa-is-safe-at-home/
+https://web.archive.org/web/20210727110554/https://www.infofinland.fi/fi/raahe/tietoa-raahesta
+https://web.archive.org/web/20211019110110/http://www.jukkajoutsi.com/raahe.html
+https://web.archive.org/web/20191219191722/https://www.pbk.org/History
+https://web.archive.org/web/20070916152050/http://www.newhavensymphony.com/about_us.htm
+https://web.archive.org/web/20081202143221/http://aviation-safety.net/database/record.php?id=19951205-0
+https://web.archive.org/web/20160303223939/http://www.nasa.gov/mission_pages/shuttle/shuttlemissions/archives/sts-108.html
+https://link.springer.com/article/10.1007/s00024-020-02426-y
+https://api.semanticscholar.org/CorpusID:210975336
+https://www.infofinland.fi/fi/raahe/tietoa-raahesta
+https://www.jukkajoutsi.com/raahe.html
+https://www.bostonmassacre.net/trial/trial-summary4.htm
+https://www.pbk.org/History
+https://www.newhavensymphony.com/about_us.htm
+https://aviation-safety.net/database/record.php?id=19951205-0
+https://www.nasa.gov/mission_pages/shuttle/shuttlemissions/archives/sts-108.html
+https://www.nbcnews.com/id/wbna22121456
+https://www.cleveland.com/entertainment/2022/12/todays-famous-birthdays-list-for-december-5-2022-includes-celebrities-john-rzeznik-paula-patton.html
+https://www.nba.com/stats/player/77356/career
+https://commanderswire.usatoday.com/2017/12/06/redskins-celebrate-hall-of-famer-art-monk-at-60/
+https://www.nytimes.com/2024/08/16/arts/music/jack-russell-dead.html
+https://worldathletics.org/athletes/united-states/brian-lewis-14244003
+https://www.usatoday.com/story/entertainment/music/2023/05/09/tomorrow-x-together-everything-you-need-to-know-about-the-k-pop-group/70200030007/
+https://ballaratheritage.com.au/article/eurekas-fallen/
+https://www.un.org/en/sections/observances/international-days/
+https://archive.nytimes.com/learning.blogs.nytimes.com/on-this-day/december-5

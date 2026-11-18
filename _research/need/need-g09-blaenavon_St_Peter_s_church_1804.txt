@@ -1,0 +1,129 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15273
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+15273
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+09/02/1995
+Date of Amendment
+Name of Property
+St Peter's Church
+Address
+Location
+Unitary Authority
+Torfaen
+Community
+Blaenavon
+Town
+Locality
+Blaenavon
+Easting
+325124
+Northing
+208778
+Street Side
+SW
+Location
+Situated at the bottom of Church Road, on the south side, set back behind railings.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Built in 1804 by Thomas Hill and Samuel Hopkins, ironmasters and co-partners, at the Blaenavon Works. Thomas Hill's remains are in a vault adjoining the Church.
+Exterior
+Neo-gothic style, built in coursed quarry-faced stone with dressed stone heads to the pointed arched openings; slate roofs. 4-storey west tower has band courses, battlemented parapet and a pyramidal spire. Louvered belfry openings and the west face has ocular window over a modern UPVC window. North and south doorways and 4-windows to the main body of the nave on both sides; Y-shaped glazing bars to the heads over 6-square-panes. 2-window chancel and iron-framed east end window with crucifix finial to gable parapet. Vestry lean-to to north side with pointed-arched door and window to west.
+Interior
+Aisled nave with gallery carried on cast-iron pillars. Decorative wooden panelled ceiling. In the baptistry towards the west end of the church is the original cast iron font designed to resemble stone. In the vestibule, wooden stairs lead to galleries. Wooden pews retained throughout.
+Reason for designation
+Graded II* for the importance of its historical associations with the early ironworks community at Blaenavon.
+Sources
+J Bradney, A History of Monmouthshire, Vol I 1906-7;,
+E J A Davies, Short History of Blaenavon, printed by R J Johns Ltd, Newport, undated.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://heneb.org.uk/archive/ggat/cadw/historic_landscape/blaenavon/english/Blaenavon_Main.htm
+TITLE: Blaenavon HLCA010
+Blaenavon HLCA010
+The Glamorgan-Gwent Archaeological Trust Ltd.
+Home
+Main Map
+Historic Landscape Characterisation Archive
+Gelligaer Common
+The Gwent Levels
+The Rhondda
+Merthyr Tydfil
+Clydach Gorge
+Mynydd Margam
+Kenfig & Merthyr Mawr
+Gower
+Blaenavon
+Map
+HLCA 001-010
+HLCA 011-021
+Historical Processes, Themes and Background
+Summary
+Sources
+Llancarfan
+Lower Wye Valley
+Cymraeg
+Historic Landscape Characterisation
+Blaenavon
+Blaenavon is located at the head of the Afon Llwyd valley in one of the more exposed areas of the Gwent uplands. The lowest part of the town, where the river enters the narrow valley floor, is at 300m above OD. The valley sides rise fairly steeply to the surrounding moorland ridges of Cefn Coch, Coity Mountain and the Blorenge which reach almost 600m above OD. The Pwll Du area, to the north of the town, occupies the plateau forming the watershed between the Afon Llwyd valley and the Clydach gorge to the north.
+Use the map to select your area of interest or go directly to character area summaries .
+The whole area is covered by early, coal opencasts and it survives as probably the only sizeable, abandoned, multiple period, opencast mineral working in South Wales. It remains a palimpsest of early mineral working and processing, criss�crossed by shallow trench mines, tramway inclines and tips. These elements, with the town of Blaenavon, Coity Mountain, the Blorenge and Pwll Du, and a preserved mining scenery directly related to the mining processes, form the essence of the unique historic character of the landscape of Blaenavon. Until the late medieval period, the area was primarily used for sheep grazing and it was not until the late 16th and early 17th centuries that any form of settlement associated with iron exploitation appears, although the area was richly endowed with all the requirements for ironmaking, with , woodland, limestone, coal and good quality ironstone available in abundance. Between the 1670s and 1790s iron ore was being exploited on a small scale on lands immediately to the north of the present town, however the large-scale, commercial development of the local mineral wealth only began with the establishment of the Blaenavon Ironworks in 1789.
+The succeeding industrial development of Blaenavon can be traced through the changes that have occurred to the surrounding landscape, which dramatically still bear witness to the activities of the coal, iron and steel industries, with the remains of quarry workings, mine shafts, open casting patches, extensive spoil heaps, tramroads and railways still apparent. Indeed, the vast desolate spoilheaps of the Blorenge forms a distinct landscape in its own right, dramatic and grim, and provides a unique reminder of the Welsh industrial past and of man's technological development, which saw the wholesale alteration of the South Wales landscape at large.
+The town of Blaenavon is one of the best surviving examples in South Wales of a valley head industrial community, retaining many characteristic features from the 19th century such as terraced housing, shops, churches, chapels, schools and the Workman's Hall and Institute.The town retains the vital link between the residential, commercial and religious elements and the associated industrial sites and man-made landscape. The original core or the town, dating to the 1790s and based on North Street, is still evident in some of the surviving groups of buildings. These include St Peter's Church (1804), the only 18th century styled church which has cast iron tomb covers, window frames and font.The adjacent school buildings, in matching mock-Gothic style, were constructed and endowed in 1816 in memory of Samuel Hopkins, one of the proprietors of the local ironworks, specifically for the educational welfare of his workers. Although many of the original workers' houses have been demolished, many still remain, notably those opposite to the Blaenavon Ironworks. In addition, and in contrast, the residences of some of the early proprietors of the Blaenavon Company survive, such as at Park House and Ty Mawr, since converted into a hospital.
+The later development of Blaenavon during the period 1820 to 1870 is reflected in the area bounded by King Street in the north and Hill Street to the east. The area is typified by simple four-roomed houses, some also provided with cellars. More elaborate dwellings, such as Vipond House and Ton Mawr (The Arundel Club) exist alongside. Other notable community buildings include the Horeb Chapel (1862 ),with its classic Ionic style, the Police Station (1867), the Workman's Hall and Institute (1894), which is an interesting example of an early social and recreational centre; and, of course, numerous public houses. Broad Street and the adjoining terraced rows illustrate the traditional urban landscape of a South Wales valley town, a type of institutional development that has largely disappeared from other regions.
+Blaenavon contains two nationally important sites preserved as examples of the area's rich industrial legacy: the Blaenavon Ironworks and the Big Pit Mining Museum, both important historical and technological components in the industrial and social landscape of Blaenavon.
+The Ironworks, a Guardianship Site, are remarkably well �preserved. The first Blaenavon Ironworks, constructed in 1789 as an early coke-fired works, utilised the natural terrain. A bank of furnaces were constructed into the hillside which enabled them to be charged from the upper level, whilst, after blasting, allowing the molten metal to run, off at the base into the casting houses, where it was moulded into pigs. The structures of the furnaces and the two casting houses survive well.
+A water balance lift is a very dominant structure. Built some time after 1839, it is an impressive hydraulic lift which was used to carry tram loads of iron from one level to another so that they could be transported by tramroad to the nearby Garn Ddyrys Forge, and also to the Brecon and Abergavenny Canal which forms an equally significant element in this large interconnecting industrial landscape. In addition, there is an important surviving group of workers cottages at Stack Square.
+The former Big Pit Colliery was sited on the easternmost side of the South Wales coalfield. In 1980, it closed as a working mine and is now run by a charitable trust providing visitor access to descend 90m underground. The colliery was sunk to its present level in 1880, though its underground workings incorporate much earlier shafts and tunnels, one example being Forge Level, which was driven in 1812 to supply coal specifically for the Blaenavon Ironworks. Below ground, engine houses and stables still remain. On the surface, the steel headgear dated to 1921 and the associated ranges of buildings demonstrate the extent of the former colliery. These buildings include the pithead baths, blacksmiths' shop, lamproom, winding engine house and tram circuit. This site remains as a well-interpreted, yet rare, example of a colliery which contributed to the establishment of very distinct Welsh communities set in the landscapes they created.
+Associated with the industrial exploitation of the area are the remains of the transport network, required to convey the raw materials to the ironworks and export the finished product. The area contains a variety of transport features, ranging from small tramroads through to major monuments such as the tunnel and the dyne steel inclined plane at Pwll Du. The tunnel was opened in 1815 to transport limestone to the ironworks from the quarries to the north. It also took pig iron from the ironworks to the forge at Garnddyrys, but it was eventually superseded by the dyne steel inclined plane in about 1850.
+The landscape of Blaenavon, although subject to reclamation schemes such as at Kays and Kears, remains one of the best preserved, relict industrial landscapes in Wales, containing a vast concentration and diversity of archaeological features. It also serves as one of the most powerful reminders of the Welsh Industrial Revolution, and man's exploitation of, and dramatic impact on, the landscape.
+For further information please contact the Glamorgan-Gwent Archaeological Trust at this address .
+Link to the Countryside Council for Wales website at www.ccw.gov.uk or Cadw at www.cadw.wales.gov.uk
+
+=== SOURCE: https://coflein.gov.uk/en/site/96484
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/96484)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+St Peter's Church, Church Road, Blaenavon
+Details
+Images
+Related Sites
+Related Archives
+Title St Peter's Church, Church Road, Blaenavon
+NPRN 96484
+Map Reference SO20NE
+Grid Reference SO2512508778
+Unitary (Local) Authority Torfaen
+Old County Monmouthshire
+Type Of Site CHURCH
+Period Post Medieval
+Loading Map
+Description St Peter's church lies in an extensive churchyard on the left bank of the Afon Lwyd. It was built in 1804 for Tom Hill & Sam Hopkins, ironmasters of the Blaenavon works, and donated to the parish. It is a simple Regency Gothic church and has a variety of features in cast iron so it acts as an advertisement for the works (see NPRN 34134). The 1st edition OS County series (Monmouth. XII.9 1880) captures something of the churchyard's early layout and planting.
+The church consists of an aisled nave and chancel with a tower rising from the west end of the nave. The walls are of quarry-faced stone with some finer dressings. It has simple pointed windows with Y-shaped glazing bars. The entrance is in the south wall. The four stage tower has a small spire and battlemented parapets. The interior is ornate. The aisle arcades have slender cast iron columns that support galleries and rise no further. The stairs to the gallery are set either side of the tower and there is also a cast iron font at the west end. A wide and high arch separates the nave and chancel. The vestry is a later addition, first shown on the 2nd edition County series map of 1901.
+The churchyard features a fine group of five stone chest tombs with cast iron slabs, one belonging to Sam Hopkins. It had been massively extended by 1901.
+Source: CADW Listed Buildings Database (15273-4)
+John Wiles, RCAHMW, 27 February 2008.

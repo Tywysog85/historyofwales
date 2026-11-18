@@ -1,0 +1,31 @@
+=== SOURCE: https://www.coflein.gov.uk/en/site/94522/details/ FAILED skipped: www.coflein.gov.uk keeps failing
+
+=== SOURCE: https://www.coflein.gov.uk/en/site/301290/details/ FAILED skipped: www.coflein.gov.uk keeps failing
+
+=== SOURCE: https://www.coflein.gov.uk/en/site/94625/details/ FAILED skipped: www.coflein.gov.uk keeps failing
+
+=== SOURCE: https://www.coflein.gov.uk/en/site/308713/details/ FAILED skipped: www.coflein.gov.uk keeps failing
+
+=== SOURCE: https://www.coflein.gov.uk/en/site/301305/details/ FAILED skipped: www.coflein.gov.uk keeps failing
+
+=== SOURCE: https://www.coflein.gov.uk/en/site/301386/details/ FAILED skipped: www.coflein.gov.uk keeps failing
+
+=== SOURCE: https://www.coflein.gov.uk/en/site/94715/details/ FAILED skipped: www.coflein.gov.uk keeps failing
+
+=== SOURCE: https://www.coflein.gov.uk/en/site/307244/details/ FAILED skipped: www.coflein.gov.uk keeps failing
+
+=== SOURCE: https://www.coflein.gov.uk/en/site/93143/details/ FAILED skipped: www.coflein.gov.uk keeps failing
+
+=== SOURCE: https://www.coflein.gov.uk/en/site/275853/details/ FAILED skipped: www.coflein.gov.uk keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.coflein.gov.uk/en/site/93050/details/
+https://www.coflein.gov.uk/en/site/307247/details/
+https://www.coflein.gov.uk/en/site/24135/details/
+https://www.ggat.org.uk/cadw/historic_landscape/kenfig/english/merthyr_mawr_012.html
+https://www.archwilio.org.uk/
+https://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11126501&c=CF31+3LG&d=16&e=62&g=6493829&i=1001x1003x1032x1004&m=0&r=0&s=1446837850689&enc=1
+https://naturalresources.wales/days-out/places-to-visit/south-east-wales/merthyr-mawr-nnr/?lang=en
+https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=204
+https://tools.wmflabs.org/osm4wiki/cgi-bin/wiki/wiki-osm.pl?project=en&article=Merthyr_Mawr
+https://tools.wmflabs.org/kmlexport?article=Merthyr_Mawr

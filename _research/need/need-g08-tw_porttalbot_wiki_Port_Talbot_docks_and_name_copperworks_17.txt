@@ -1,0 +1,96 @@
+=== SOURCE: https://coflein.gov.uk/en/site/913949/ FAILED The read operation timed out
+
+=== SOURCE: https://coflein.gov.uk/en/site/409888
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/409888)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Port Talbot Steel Works, Port Talbot
+Details
+Images
+Related Sites
+Related Archives
+Title Port Talbot Steel Works, Port Talbot
+NPRN 409888
+Map Reference SS78NE
+Grid Reference SS7647089620
+Unitary (Local) Authority Neath Port Talbot
+Old County Glamorgan
+Type Of Site STEEL WORKS
+Period Modern, 20th Century
+Loading Map
+Description Port Talbot Steel Works was constructed in 1901-5; it was closed in 1961 and the site demolished in 1963. The works was named after Christopher Rice Mansel Talbot of Margam, the principal sponsor of the nearby dock, which had opened in 1837. The General Offices (nprn 301405) of the Port Talbot Steel Company survive, now converted to a Magistrates Court, but the rest of the site is an industrial estate.
+B.A.Malaws, RCAHMW, 23 November 2009.
+
+=== SOURCE: https://beta.nationalarchives.gov.uk/catalogue/id/C12761
+TITLE: Port Talbot Company: Records - The National Archives
+(opened as https://beta.nationalarchives.gov.uk/catalogue/id/C12761/)
+Series
+Port Talbot Company: Records
+Catalogue reference: RAIL 573
+What's it about?
+RAIL 573
+Minutes of the Port Talbot Company.
+Full description and record details
+Hide field descriptions
+Reference
+( The unique identifier to the record described, used to order and refer to it )
+RAIL 573
+Title
+( The name of the record )
+Port Talbot Company: Records
+Date
+( When the record was created )
+1836-1876
+Description
+( What the record is about )
+Minutes of the Port Talbot Company.
+Held by
+( Who holds the record )
+The National Archives, Kew
+Former department reference
+( Former identifier given by the originating creator )
+PTC
+Legal status
+( A note as to whether the record being described is a Public Record or not )
+Public Record(s)
+Language
+( The language of the record )
+English
+Creator(s)
+( The creator of the record )
+Port Talbot Railway and Docks Company, 1894-1922
+Physical description
+( The amount and form of the record )
+3 volume(s)
+Administrative / biographical background
+( Historical or biographical information about the creator of the record and the context of its creation )
+Under Local and Personal Act 4th William IV, chap.xliii (1834), Aberavon Harbour Company was incorporated, and under Local and Personal Act 6th William IV, chap.xcviii (1836), name of Company was changed to Port Talbot Company. Under Port Talbot Railway and Docks Act 31st July 1894, Port Talbot Company was dissolved and reincorporated by name Port Talbot Railway and Docks Company. Port Talbot Railway and Docks Company was absorbed into Great Western Railway Company as from 1st January 1922 under Great Western Railway (Western Group) Preliminary Absorption Scheme (No.1) 9th May 1922.
+Record URL
+https://beta.nationalarchives.gov.uk/catalogue/id/C12761/
+Catalogue hierarchy
+Over 27 million records
+Held by
+The National Archives, Kew
+-->
+This record is held at The National Archives, Kew
+Unknown number of records
+Department
+Records of the pre-nationalisation railway companies, pre-nationalisation canal and...
+-->
+Within the department: RAIL
+Records of the pre-nationalisation railway companies, pre-nationalisation canal and...
+You are currently looking at the series: RAIL 573
+Port Talbot Company: Records
+Help us improve this website
+Complete our short survey (opens in new tab)

@@ -1,0 +1,22 @@
+=== SOURCE: https://web.archive.org/web/20070311140759/http://www.nationaltrust.org.uk/main/cymraeg/w-vh/w-visits/w-findaplace/w-plasnewydd.htm FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.treftadaethmon.org/doc.asp?doc=1064&cat=1076 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.gwynedd.gov.uk/gwy_doc.asp?cat=3657&doc=13261 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.prosiectmenai.co.uk/exhibition.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.prosiectmenai.co.uk/prif.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.treftadaethmon.org/doc.asp?cat=1035&doc=1026 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://web.archive.org/web/20070311003625/http://www.treftadaethmon.org/doc.asp?doc=1064&cat=1076 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20091010044008/http://www.gwynedd.gov.uk/gwy_doc.asp?cat=3657&doc=13261 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20070928060834/http://www.treftadaethmon.org/doc.asp?cat=1035&doc=1026 FAILED skipped: web.archive.org keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.nationaltrust.org.uk/main/cymraeg/w-vh/w-visits/w-findaplace/w-plasnewydd.htm
+https://web.archive.org/web/20060924212845/http://www.prosiectmenai.co.uk/exhibition.html
+https://web.archive.org/web/20060924191033/http://www.prosiectmenai.co.uk/prif.html

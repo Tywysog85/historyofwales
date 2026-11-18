@@ -1,0 +1,817 @@
+=== SOURCE: https://www.library.wales/discover/digital-gallery/printed-material/a-welsh-classical-dictionary/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/view/article/7795 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/view/article/6114 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/view/article/49261 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/scottishannalsfr00andeuoft
+TITLE: Scottish annals from English chroniclers, A.D. 500 to 1286 : Anderson, Allan Orr, 1879-1958 : Free Download, Borrow, and Streaming : Internet Archive
+Scottish annals from English chroniclers, A.D. 500 to 1286
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Scottish annals from English chroniclers, A.D. 500 to 1286
+by
+Anderson, Allan Orr, 1879-1958
+Publication date
+1908
+Topics
+Scotland -- History To 1603 Sources , genealogy
+Publisher
+London D. Nutt
+Collection
+robarts ; toronto ; university_of_toronto
+Contributor
+Robarts - University of Toronto
+Language
+English
+Item Size
+805.8M
+26
+Addeddate
+2007-01-31 14:01:37
+Call number
+AAU-3969
+Camera
+1Ds
+Copyright-evidence
+Evidence reported by scanner-liz-ridolfo for item scottishannalsfr00andeuoft on January 31, 2007: no visible notice of copyright; stated date is 1908.
+Copyright-evidence-date
+20070131140052
+Copyright-evidence-operator
+scanner-liz-ridolfo
+Copyright-region
+US
+External-identifier
+urn:oclc:record:1084837524
+Foldoutcount
+0
+Identifier
+scottishannalsfr00andeuoft
+Identifier-ark
+ark:/13960/t0sq8rm1v
+Lcamid
+319802
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Openlibrary_edition
+OL7115802M
+Openlibrary_work
+OL7887611W
+Page_number_confidence
+98
+Page_number_module_version
+1.0.3
+Pages
+430
+Pdf_module_version
+0.0.23
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+500
+Rcamid
+319804
+Scandate
+20070131173922
+Scanner
+ias4
+Scanningcenter
+uoft
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+7,035
+Views
+14
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+Generate
+DAISY
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SCRIBE SCANDATA ZIP download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+SINGLE PAGE RAW JP2 ZIP download
+download 1 file
+TORRENT download
+download 22 Files
+download 10 Original
+SHOW ALL
+IN COLLECTIONS
+University of Toronto - Robarts Library
+University of Toronto
+Uploaded by
+liz ridolfo
+on January 31, 2007
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/cu31924028144313
+TITLE: Early sources of Scottish history, A.D. 500 to 1286; : Anderson, Alan Orr, 1879-1958, ed. and tr : Free Download, Borrow, and Streaming : Internet Archive
+Early sources of Scottish history, A.D. 500 to 1286;
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Early sources of Scottish history, A.D. 500 to 1286;
+by
+Anderson, Alan Orr, 1879-1958, ed. and tr
+Publication date
+1922
+Publisher
+Edinburgh, London, Oliver and Boyd
+Collection
+cornell ; americana
+Contributor
+Cornell University Library
+Language
+English
+Item Size
+928.9M
+The metadata below describe the original scanning. Follow the "All Files: HTTP" link in the "View the book" box to the left to find XML files that contain more metadata about the original images and the derived formats (OCR results, PDF etc.). See also the What is the directory structure for the texts? FAQ for information about file content and naming conventions.
+"The edition is limited to 600 sets and the type has been distributed."
+"Bibliographical notes": v. 1, p. xxi-ci
+Addeddate
+2009-11-02 01:19:06
+Bookplateleaf
+0003
+Call number
+DA773 .A6
+Camera
+EOS-IDS Mark II
+Foldoutcount
+0
+Identifier
+cu31924028144313
+Identifier-ark
+ark:/13960/t5db8mb66
+Lcamid
+333778
+Lccn
+23007141
+Ocr
+ABBYY FineReader 8.0
+Ocr_converted
+abbyy-to-hocr 1.1.11
+Ocr_module_version
+0.0.14
+Openlibrary_edition
+OL14712679M
+Openlibrary_work
+OL238774W
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pages
+768
+Pdf_degraded
+invalid-jp2-headers
+Pdf_module_version
+0.0.25
+Ppi
+300
+Rcamid
+325888
+Scandate
+20070808001542
+Scanner
+Kirtas APT 2400
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+34,628
+Views
+35
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+download 1 file
+DAISY download
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+RAW CORNELL BOOK ZIP download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 23 Files
+download 8 Original
+SHOW ALL
+IN COLLECTIONS
+Cornell University Library
+Uploaded by
+hank_b
+on November 12, 2009
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/myvyrianarchaio00jone
+TITLE: The Myvyrian archaIology of Wales: collected out of ancient manuscripts : Jones, Owen, 1741-1814 : Free Download, Borrow, and Streaming : Internet Archive
+The Myvyrian archaIology of Wales: collected out of ancient manuscripts
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The Myvyrian archaIology of Wales: collected out of ancient manuscripts
+by
+Jones, Owen, 1741-1814 ; Williams, Edward, 1747-1826 ; Pughe, W. Owen (William Owen), 1759-1835 ; Thomas, John, 1826-1913 ; Owen, Aneurin, 1792-1851
+Publication date
+1870
+Topics
+Welsh literature , Musical notation , Music, Welsh
+Publisher
+Denbigh, T. Gee
+Collection
+pimslibrary ; toronto ; university_of_toronto
+Contributor
+PIMS - University of Toronto
+Language
+Welsh ; English
+Item Size
+1.9G
+The Myvyrian archaiology in Welsh
+"The musical notation of the ancient Brittons": p. [1207]-1247
+English translation of the laws of Howell the Good, by Aneurin Owen
+A reprint of portions of the 1st edition which appeared in 3 v., 1801-07. cf. Lowndes, Bibl. man
+27
+Addeddate
+2011-08-30 13:11:58
+Associated-names
+Williams, Edward, 1747-1826; Pughe, W. Owen (William Owen), 1759-1835; Thomas, John, 1826-1913; Owen, Aneurin, 1792-1851
+Bookplateleaf
+0004
+Call number
+ALD-6646
+Camera
+Canon EOS 5D Mark II
+External-identifier
+urn:oclc:record:956523306
+Foldoutcount
+0
+Identifier
+myvyrianarchaio00jone
+Identifier-ark
+ark:/13960/t3029t25z
+Ocr
+ABBYY FineReader 8.0
+Ocr_converted
+abbyy-to-hocr 1.1.7
+Ocr_module_version
+0.0.13
+Openlibrary_edition
+OL6930827M
+Openlibrary_work
+OL230189W
+Page-progression
+lr
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pages
+1298
+Pdf_module_version
+0.0.20
+Ppi
+386
+Scandate
+20110906132620
+Scanner
+scribe17.toronto.archive.org
+Scanningcenter
+uoft
+Worldcat (source edition)
+2670784
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+6,464
+Views
+3
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 24 Files
+download 11 Original
+SHOW ALL
+IN COLLECTIONS
+PIMS - University of Toronto
+University of Toronto
+Uploaded by
+lexw@archive.org
+on August 30, 2011
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/ycymmrodor09cymmuoft
+TITLE: Y Cymmrodor : Cymmrodorion Society, London : Free Download, Borrow, and Streaming : Internet Archive
+Y Cymmrodor
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Y Cymmrodor
+by
+Cymmrodorion Society, London ; Cymmrodorion Society, London. Transactions
+Publication date
+1888
+Topics
+Wales -- History Collections , Welsh literature (Collections)
+Publisher
+London, Honourable Society of Cymmrodorion
+Collection
+robarts ; toronto ; university_of_toronto
+Contributor
+Robarts - University of Toronto
+Language
+Welsh
+Volume
+9
+Item Size
+414.1M
+26
+Addeddate
+2008-03-31 17:57:49
+Associated-names
+Cymmrodorion Society, London; Cymmrodorion Society, London. Transactions
+Bookplateleaf
+0007
+Call number
+ABD-2541
+Camera
+Canon 5D
+Copyright-evidence
+Evidence reported by lexw@archive.org for item ycymmrodor09cymmuoft on March 31, 2008: no visible notice of copyright; stated date is 1888.
+Copyright-evidence-date
+20080331175734
+Copyright-evidence-operator
+lexw@archive.org
+Copyright-region
+US
+Foldoutcount
+0
+Identifier
+ycymmrodor09cymmuoft
+Identifier-ark
+ark:/13960/t44q7xq0m
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Page_number_confidence
+94
+Page_number_module_version
+1.0.3
+Pages
+416
+Possible copyright status
+NOT_IN_COPYRIGHT
+Ppi
+400
+Scandate
+20080401011319
+Scanner
+scribe15.toronto.archive.org
+Scanningcenter
+uoft
+Year
+1888
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews (1)
+10,295
+Views
+1
+Favorite
+1
+Review
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 26 Files
+download 12 Original
+SHOW ALL
+IN COLLECTIONS
+University of Toronto - Robarts Library
+University of Toronto
+Uploaded by
+lexw@archive.org
+on March 31, 2008
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/textofbrutsfromr00rhys
+TITLE: The text of the Bruts from the Red book of Hergest : Rhys, John, Sir, 1840-1915 : Free Download, Borrow, and Streaming : Internet Archive
+The text of the Bruts from the Red book of Hergest
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The text of the Bruts from the Red book of Hergest
+by
+Rhys, John, Sir, 1840-1915 ; Evans, John Gwenogvryn, 1852-1930
+Publication date
+1890
+Topics
+Welsh language
+Publisher
+Oxford, J. G. Evans
+Collection
+pimslibrary ; toronto ; university_of_toronto
+Contributor
+PIMS - University of Toronto
+Language
+English
+Item Size
+634.3M
+27
+Addeddate
+2011-08-24 14:50:26
+Associated-names
+Rhys, John, Sir, 1840-1915; Evans, John Gwenogvryn, 1852-1930
+Bookplateleaf
+0007
+Call number
+ALD-6660
+Camera
+Canon EOS 5D Mark II
+External-identifier
+urn:oclc:record:1158011615
+Foldoutcount
+0
+Identifier
+textofbrutsfromr00rhys
+Identifier-ark
+ark:/13960/t7gq7vs8g
+Lccn
+44018235
+Ocr
+ABBYY FineReader 8.0
+Ocr_converted
+abbyy-to-hocr 1.1.11
+Ocr_module_version
+0.0.14
+Openlibrary_edition
+OL19845420M
+Openlibrary_work
+OL16085596W
+Page-progression
+lr
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pages
+508
+Pdf_module_version
+0.0.20
+Ppi
+386
+Scandate
+20110829123422
+Scanner
+scribe17.toronto.archive.org
+Scanningcenter
+uoft
+Worldcat (source edition)
+5592310
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+5,008
+Views
+10
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+download 1 file
+DAISY download
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 24 Files
+download 11 Original
+SHOW ALL
+IN COLLECTIONS
+PIMS - University of Toronto
+University of Toronto
+Uploaded by
+lexw@archive.org
+on August 24, 2011
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://archive.org/details/chroniclesofpict00sken
+https://archive.org/details/churchhistorpt203unknuoft
+https://archive.org/details/brutytywysogiono00cara
+https://archive.org/details/historyofglasgow01renwuoft
+https://archive.org/details/rschsv024p1macquarrie
+https://archive.org/details/rschsv025p2macquarrie
+https://archive.org/details/anglosaxonenglan00sten
+https://archive.org/details/scotland00jenn/page/9
+https://archive.org/details/historyliteratur0000unse/page/29
+https://image.ox.ac.uk/show?collection=bodleian&manuscript=msrawlb489
+https://croniclau.bangor.ac.uk/documents/AC_A_first_edition.pdf
+https://croniclau.bangor.ac.uk/documents/AC%20B%20first%20edition.pdf
+https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-352-1/dissemination/pdf/vol_107/107_103_113.pdf
+https://eprints.gla.ac.uk/3124/
+https://eprints.gla.ac.uk/3122/
+https://eprints.gla.ac.uk/97112/
+https://eprints.gla.ac.uk/89020/
+https://eprints.gla.ac.uk/3158/
+https://www.repository.cam.ac.uk/handle/1810/246402
+https://www.repository.cam.ac.uk/handle/1810/246370
+https://doi.org/10.1515%2Fzcph.1930.18.1.1
+https://doi.org/10.3366%2Fshr.1998.77.2.129
+https://doi.org/10.3366%2Finr.1998.49.2.147
+https://doi.org/10.1093%2Fref:odnb%2F7795
+https://doi.org/10.1093%2Fehr%2FXXXIII.CXXXI.328
+https://doi.org/10.2307%2F3679110
+https://doi.org/10.1093%2Fref:odnb%2F6114
+https://doi.org/10.3366%2Finr.2004.55.2.111
+https://doi.org/10.1093%2Fref:odnb%2F49261
+https://doi.org/10.3366%2Finr.1981.32.1.3
+https://doi.org/10.1034%2Fj.1600-0390.2000.d01-10.x
+https://doi.org/10.1017%2F9781139381598
+https://doi.org/10.3366%2Finr.1998.49.2.95
+https://doi.org/10.3366%2Finr.1998.49.2.127
+https://doi.org/10.3366%2Fshr.2014.0216
+https://doi.org/10.1111%2Femed.12087
+https://doi.org/10.1080%2F03044181.2015.1030438
+https://doi.org/10.1002%2F9781118396957.wbemlb665
+https://doi.org/10.16922%2Fwhr.28.1.1
+https://doi.org/10.1484%2FJ.Peri.3.139
+https://doi.org/10.1484%2FJ.Peri.3.254
+https://doi.org/10.3366%2Finr.1986.37.1.3
+https://doi.org/10.1017%2FS0003581500001372
+https://doi.org/10.1017%2FS002112140011315X
+https://doi.org/10.1484%2Fj.peri.3.334
+https://doi.org/10.1017%2FS0263675100001125
+https://doi.org/10.1111%2Fj.1600-0390.2008.00120.x
+https://doi.org/10.3366%2Fshr.2016.0294
+https://doi.org/10.1484%2FM.SEM-EB.3.4457
+https://doi.org/10.9750%2FPSAS.107.103.113
+https://www.ucc.ie/celt/published/G100001A/index.html
+https://www.ucc.ie/celt/published/G800011D/index.html
+https://www.ucc.ie/celt/published/T100016/index.html
+https://www.ucc.ie/celt/published/G100016/index.html
+https://www.ucc.ie/celt/published/T100017/index.html
+https://www.ucc.ie/celt/published/G100017/index.html
+https://gallica.bnf.fr/ark:/12148/btv1b9065949v
+https://www.ucc.ie/celt/published/T100001A/index.html
+https://www.heroicage.org/issues/16/lathe_smith.php
+https://www.limina.arts.uwa.edu.au/volumes/special-2015/mcleod

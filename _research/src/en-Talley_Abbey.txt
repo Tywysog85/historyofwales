@@ -1,0 +1,422 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15767
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+15767
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+08/07/1966
+Date of Amendment
+Name of Property
+Ruin of Talley Abbey
+Address
+Location
+Unitary Authority
+Carmarthenshire
+Community
+Talley
+Town
+Locality
+Talley
+Easting
+263267
+Northing
+232772
+Street Side
+Location
+Prominently situated in the centre of Talley village to the S of the parish
+church.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Established 1184-1189 by Lord Rhys ap Gruffyd for the Premonstratensian Canons. The building campaign was hampered from the start due to insufficient endowment and costly quarrels with the ambitious Cistercians at Strata Florida and Whitland. The building work was accordingly reduced in scale and the initial plans were never realised. In royal hands from 1278. Misrule, isolation and unwelcome royal intervention in the C14 and C15 led to decline and the Abbey's dissolution in 1536 went un-noticed. The abbey was spared immediate destruction and until 1773, the presbytery and choir were used as a parish church. Thereafter it became a quarry for local builders. In 1933, the guardianship of the ruins were entrusted to the commissiners of H.M Works.
+Exterior
+An ambitious abbey was planned, a 73m long Latin cross with aisles, square east end and transepts with eastern chapels, all very much in the Cistercian style. The N aisle and the four westernmost bays of the nave were only completed to foundation level and were then ignored during the difficult building programme.
+The N and E walls of the crossing tower stand to a height of 24m; of the rest, only low walls survive. Mural passages visible in tower. Transepts with similar plans having 3 eastern chapels, the springing of their former barrel vaults visible on the choir walls. Square ended presbytery with foundations of anteroom and sacristry to S. N and E crossing arches plain and unadorned. Simple corner shafts to NE crossing pier up to springing level. Foundations of nave piers intact; all are of coursed plain rubble except that to the SE, which has a chamfered plinth and moulded quoins. Blocking wall across N arcade and to W end. Foundation walls of S aisle.
+Interior
+Reason for designation
+Scheduled Ancient Monument no: Cm013
+Sources
+Strata Florida Abbey, Talley Abbey D M Robinson and C Platt,
+Cadw 1992.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/en/site/92750/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/92750)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Talley Abbey;Abbey of The Blessed Virgin and St John The Baptist, Talley
+Details
+Images
+Related Sites
+Related Archives
+Title Talley Abbey;Abbey of The Blessed Virgin and St John The Baptist, Talley
+NPRN 92750
+Map Reference SN63SW
+Grid Reference SN6328132772
+Unitary (Local) Authority Carmarthenshire
+Old County Carmarthenshire
+Type Of Site ABBEY
+Period Medieval
+Loading Map
+Description Talley Abbey, Talley, half of a shattered 26m high tower and the footings of the church mark the site of the former Premonstratensian abbey. The tower rises above the southern end of the Talley Lakes, clearly visible from the castle set on the isthmus between them (NPRN 303898). The Abbey was founded for Premonstrtaensian or White Cannons in 1184-9. After a chequered early history the Abbey achieved a quiet prosperity before being disolved in 1536. The Abbey was initially endowed with much of the wealth of the ancient monastery of Llandeilo Fawr and derived much of its income from the cannons' spiritualities. The abbey had a number of associated chapels, one of which is thought to have been Dol Hywel (NPRN 417756), whose site now lies beneath the Usk Reservoir (NPRN 413312). The chapelry of Llanwrda and its neighbouring benifice containing the chapel of St Sadwrn's (now a parish church), Llansadwrn (NPRN 101882) were conferred upon the abbey by Rhys ap Gruffudd (the Lord Rhys) in 1176. St Teilo's Church, Llandeilo Fawr, Llandeilo (NPRN 100867) was appropriated by the abbey around 1215, but the grant was disputed and the abbot and convent ordered to pay 10 marks a year for the churches of Llandeilo Fawr and Llanegwad.
+The abbey church was conceived as a magnificent building with an eight bay aisled nave, crossing and presbytery, however, straitened circumstances reduced the nave to a relatively modest size when the church was completed, probably in the earlier thirteenth century. The choir and presbystery were retained to serve as a parish church after 1536 and were not completely forsaken until 1772-3 when the present church of St Michael was built (NPRN 101870). The ruins are shown as partially cleared on the OS County series 2nd edition (Carmarthen. XXV.8 1906) and further clearance and consolidation followed from 1933 when the remains were taken into state care.The excavations recovered painted plaster fragments. A panel painting of Elijah, now in St David’s Cathedral, is allegedly from Talley Abbey.
+Sources include:
+Cadw, Guide to Strata Florida Abbey: Talley Abbey, revised 3rd edition (2007)
+Richard Suggett, Painted Temples: Wallpaintings and Rood-screens in Welsh Churches, 1200–1800, (RCAHMW 2021)
+RCAHMW 2022
+Resources Download Type Source Description pdf CPAT - Clwyd-Powys Archaeological Trust Reports Clwyd-Powys Archaeological Trust Report No 1340 entitled: 'The Monastic Granges of East Wales: A Scheduling Enhancement Project' prepared by R. J. Silvester and R. Hankinson 2015. pdf DAT - Dyfed Archaeological Trust Reports Digital report on 'Later Medieval and Early Post-Medieval Threat Related Assessment Work 2012: Monasteries'. Compiled by DAT for Cadw. Report No: 2012/12. Project Record No: 102639.
+
+=== SOURCE: https://www.castlewales.com/talley.html
+TITLE: Talley Abbey
+Talley Abbey
+Home | Main Menu | Castle Index | Historical Essays | Recommended Castles | What's New | Links
+Talley Abbey
+5 1/2m N of Llandeilo, Carmarthenshire, Mid Wales
+Welsh name: Abaty Talyllychau
+Map link for Talley Abbey
+Photographs copyright © 2002 by Jeffrey L. Thomas
+Below: general view of the abbey at Talley looking eastwards towards the remains of the crossing tower and the presbytery.
+Set in beautiful hills, at the head of the Talley Lakes, the abbey at Talley is unique in Wales in being founded for the monastic order of the Premonstratensians, or White Canons. The cannons had a constitution and way of life based on Cistercian lines, even adopting the same white habit, but followed the Augustinian cannons in their undertaking of duties within the parish. The order was well supported in England at the end of the 12th century, and Henry II's chief justiciar, Ranulf de Glanville, was prominent among its patrons. It may have been this man who influenced Rhys ap Gruffydd , the Lord Rhys, in his choice of the White Canons for the new house which he founded at Talley in the late 1180s, a time of peace and concord between the Welsh prince and the English crown. The downfall of Ranulf soon afterwards may in turn had some bearing on the fact that no other Premonstratensian houses were ever founded in Wales, and that Talley was only poorly endowed.
+The princely descendants of the Lord Rhys continued to support the abbey, and his great grandson, Rhys Fychan, was buried there in 1271. The endowments made through the years to the abbey included grants of land both near to Tally and further afield in Ceredigion, Gwent and the Gower, and the rents from the estates brought in much-needed income. Nevertheless, the monastery was never wealthy. Indeed, soon after its foundation, the cannons were involved in an extensive lawsuit against the abbot of the Cistercian house of Whitland, who evidently regarded Tally as a dangerous rival. This may have been the reason for the abandonment of the original ambitious building plan of the church.
+The remoteness, which contributed to the relative poverty of the community, now adds to the peace which surrounds the abbey at its site at the head of the two lakes from which the village takes its name. Much of the monastic building has fallen and now only the abbey church, dedicated to the Blessed Virgin Mary and St John the Baptist, and part of the cloister remain. The modern entrance leads into the church from the west, but immediately below the entrance gate, the stone footings of walls on the right, and of three pairs of columns ahead belong to the church that was begun but never completed. In the event, only the eastern four bays of the nave and south aisle were actually built higher than foundation level, and of the planned north aisle, only the easternmost bay was built as a small room accessible from the north transept.
+Below: view from the middle of the nave west towards the modern entrance to the site.
+Below: view of the later church next to the ruins of Talley Abbey from the abbey nave.
+Note the ruins of one of the nave's massive piers in the left foreground.
+View from the north transept through a doorway which may have led to the cannons' cemetery (left),
+and Stairs leading from the chapel (right).
+Below: detailed view of the crossing tower at Talley Abbey. Upper passages that ran through the walls can be seen near the top.
+Return to the abbey index
+Home | Main Menu | Castle Index | Historical Essays | Recommended Castles | What's New | Links
+Copyright © 2009 by Jeffrey L. Thomas
+
+=== SOURCE: https://www.castlewales.com/talley.jpg
+���� Exif  II*    
+  
+          ,      4                     (       1    �  2     �O��S��8�I�|�,$�G^*@���#'�*�ڝ��:�Ж3��`� �W���R�K����:X�!r�Q�$���I?िW�rjQ� e� ��
+�%�h�
+�c��I��=�H���ofe��4
+1 S��i�
+I���9�Lv�S� �M~*Iձ��,�đ�HJ�YH�ބ��~�׹�|� �����?t-�駾��J-
+���%Y�`yc�
+����L�
+꛸QH���N�J��J�Z�� ����EN�7ΰ���ՏU皕cޱl�S�x��+�G���n� j���5�5�;.*�����
+��wGl)�;����ޥu,����f' 7,0$6W�p*Ƭ�O
+�`�оx���������;��"����m�K
+�
+n?J���eq���?QۊhZ�Ϥ� `]SEѿh�Mj���Z)��k�'͸t�
+�q�9�9a_�t˃�Phc�%=E9l�zs]�l��Hv�
+8)�Sq��ps�z�w�ʊi��̵���Dx��U���i�iE
+�ƹ Vx��-�d��8��� ���T(�,G�Y��V� �[H�\|����&-��|;�T>�օ�m��!���{Y���
+1R
+���헂�Ya� �>!��ɧ�V�s a���p}�O©�cj�f�r����REn���y�_�D˰���a�5��gr�f�"6�t9���W�`�4Q��;?�����8���-亹��"8�K;9�x�[�����-{W��m�����))����?�\�jg-N/��.��vȄ���޴c��k�ˎ8�b�t�
+���&��|F������a����)�I�l$I#���:�Dve^I8@��C؞��ml~�9/ӽ~��B����z4qE�vp�Q�����`(^ �qMj��ע��O�#��,U���ƓOQ��)���gLRLv�� k^�?����E�
+�t���[6D��
+��ztc� Y���x~�P�,�,�
+`�A9
+��svV3^��8 �Q8�d�3�SZ����̈́��Sc�M*���?(\c�U��Q�U=OJM؛u,�Lw�d�ڿMb_ڧ��6����S�L�F��i��G��P:��_�(p�
+
+CH���Z*����(�
+���w%�1��
+�M+��K����5��V��ڟ��F/L�Ү��ʷ�� o|}�B�I��CzMt>x��t�e�X��
+� 'i⺭
+y�
+�qr�
+���yG�!��t��
+�}��s�ݘ��
+���H�0�*�:Z �TH� ��"�
+�T������jX��-� �;pG�'��^��8�M��W��>#��(��{�Ԇ#,/�k
+�F�g&�ܙ^�n~��{�Zg�4k][G��RӮ�Csn�Ԍ��^��Z5GBjJ�(�aE y��
+��?���fY��,�\�U�7�>gܣ�>�u���ci)h��@{�Oc ���kWR
+�1��
+e��� �3�^��C���N��i�����\i�-�������dp6�p~����a��~�s�PO`�N��p+�q��N�՝-�"�
+J�a����T�U��� �&�����>�#j�o�=���!� \�勂@���+��ШlPhS�u�
+�K�J��O����]J�F�Vb ����)½;Y���&�yg�Ckl�9��+:��Fzd
+rI��;����|K����4��9�/�dO�˰ ��� �Q�$f����F$+�T���x^���Է���wf[�}��h�U`f6>l�
+k��_/���%pV�% �J���$�
+3�TI]}Ƒ���
+�mFD#y��� e��sT���%iĚ���5����ǟ�#�Q���!��~��?���|3m��M�O�`M�o��
+�'�cܜ�޾9��b{G�����/����
+�~G^�$
+؎I�pG+�0Q�.���� ����ጊ�Ռ"�����'��^�
+LzY
+��&��^
+�� X�͑��� ��$��� �?��O�$��]_dg̏I��ʴW����=
+�#'
+^C� �ߎzT]1�n�Edgp�#n��
+�������S�;���Jg�
+dgy��8��C*7���k�������OO2�P�X������ �����o��_��i��" kg
+!i�?~F�cϷ��b������F��������������
+�1�0��#�z+gp��
++�f(��@�|����g�C9]?_��:
+6�|S�G$��OZ, ���
+�F:�b�rt���M�]BX��(�X#1�>>b�K`g
+�?kH 6��h��}:�87
+�hr͏�o�~:k���.䍂��\1��g'˨������S�~"xZ�O��-BmV�f��\Ƞ2
+���FH��W�W%�1���GS8������6�E*J��E���9
+`G�yo�nl�K��!V�;��Q�/��
+=;翵xx(�h��T�J�3 x(�R0q�}�wCG�u�a��Rs�>��^�#����:Ծ|����Y����wŌo�m��
+�&'��,Xv!{
+���׍�
+���Τ�L��]��3麚��� �BI#1�0y��q�G �|����
+Z��� �Z���U��?d��hє|��ʋ�����
+�URV������5k���~5��E�rx���9-eB%���H ��
+���_$=��
+�(Dgp��� �ӝICX�nI����$��oy�\[i��As!+�HAD\`��q���^w��6F�3�
+d��܎ �
+����Zn����V/��F�4��I���kxbd��|�j��Al�v7��w�}�~
+k��E���8K��˒�,I�rMv��
+��y ����������M|��r�UF����3Mɸ���R+��ՙ7�� ����+ҭ.�',��
+� q\�k'%7��9��W�c�����=��l����L��fҹ�>+��d��YU�� �p(���JU�/6B�J�3���1� �Ԯ4)��bF"��n�
+���k��Q�)��Ҕa6�#]�x\�mT��QI.?�g]��9ko
+�� �feZ�h�1��ݎ��zQ�]�k[�
+oxU��jV��Z{�+��
+���f������uschҷ�bi՘�y;FN3���Z�'�r���
+��֩i�d�\��Y(��S.����\6ӂ[S�� �"�+���X"Ӡ���F\�?�)��s]��]��z����`��77�e���y�@ ���8�w��������/u��^��'K짐�( 
+3�|T�j�P���O�,p�˩��tn�4�����A;X������&�������U�gW;��
+I s���sְ�i��I&��]xX��0�Z-���%
+o8���V��n��T�⾙׾�5��,���
+C���I���S�:��Mrc+:J `�Am
+�^��o�P�#
+�"�a��q $i�4�k�:�;�S��7T�� �
+>��hk�$1�L�S�5�e(T�d{T�(��WJ
+�\T����@��UJ���$ڼ��lq_ �l�o����kv��%��;��@
+� Wv����i�y����u�� �1���Vm�i��Įz���y{
+����D��;
+"�1�>��$������pU�/�қ�K�T�{�:����߿aS�v���u��0��3,L�Hf� �#?\�z
+��Q���Vr�+&G;�
+kH�1�� �Ǟ3�
+� �e%m�g�K������do������퍜�b2�n��� ��Y��t;N�
+��/��{�
+�m4Ŧ�~w� �c���Y��x�S���_��5y����jq��rڹV����*?:I k�7p
+��d����z�F+.2 s���%c�!��;K�v��'��z}*iJC3���R� �'��1^��:b��f��rT���j�_��
+IPܐ���b�"Y�*:����6��'�� >6�G��LO��m�|
+��E[�i�=�Δ~x✸���~�护���M7���@-P���
+@�����K�?�2�J�ǐVYG�Ȯg��.ZU���i�o���;=���V�K�(-c��Yت�2y9���_�9e�C
+���a�չ'}����r�E��IT��0���0O�XZ��{}j�F����8�k�U��ދq ������h��!���rr�p���/�����>��Isj�tdS[�v��� DKRY_fmu|����������������
+
+&/8AJS]fpz������������ 
+!,7CNZfq}���������� -:GUbp~���������
+*9HXgv��������&7HXiz�������* (p(�(�))8)j)�)�**5*h*�*�++5+i+�+�,,9,m,�,�-
+-@-u-�-�..K.�.�.�/#/Z/�/�/�050l0�0�11J1�1�1�2*2b2�2�3
+3E3~3�3�4*4d4�4�55L5�5�5�676r6�6�7$7_7�7�88O8�8�99A9~9�9�:6:s:�:�;-;k;�;� >`>�>�? ?a?�?�@#@d@�@�A(AjA�A�B0BrB�B�C:C}C�DDFD�D�EEUE�E�F"FfF�F�G5GzG�HHJH�H�I
+IbI�I�J6J}J�K
+KRK�K�L)LqL�MMJM�M�N$NmN�O OIO�O�P&PpP�QQPQ�Q�R0R|R�SS^S�S�TBT�T�U'UtU�VV[V�V�WDW�W�X.X|X�YYhY�ZZVZ�Z�[E[�[�\5\�\�]']w]�^^k^�__`_�``W`�`�aOa�a�bHb�b�cCc�c�d?d�d�e=e�e�f v�v�wUw�xxnx�y*y�y�zEz�{{b{�|!|�|�}@}�~~a~�#��F��� �k�͂/����W���
+����F����r�և:����h�͉3�����c�ɋ/�����b�ɍ0�����f�͏5����m�֑?����y��L��� �����^�ɖ3��� �u���L���#�����h�՛A��������d�Ҟ@���
+�����h�סF���%����u��V�ƥ7��������n��R�ĩ6���
+����u��\�ЭD���,��������t��_�ղK���7���$�������x��h��X�ѹI�º;���-
+
+=== SOURCE: https://www.gtj.org.uk/storage/Components/285/28590_1.JPG
+TITLE: Rubbish Removal & Waste Collection in London & the UK | RecycleZone
+(opened as https://www.recyclezone.org.uk/)
+Rubbish Removal &
+Waste Clearance
+Services
+IN LONDON & THE UK
+Tel: 020 3951 0083
+90% of the junk we
+collect is recycled
+Reasonable waste
+disposal prices
+Searching for ‘Rubbish Removal Near Me’?
+We are your fast and reliable waste collection company.
+Same day rubbish removal services
+Call us now or book online 24 hours a day
+Waste disposal services throughout the UK
+No call out charge
+Free, no obligation junk clearance quotes offered
+Waste carrier license certified
+Builders waste removal options
+Fully trusted and vetted team
+We aim to meet all of your
+rubbish removal needs.
+We offer all kinds of junk disposal, from clearing away any unwanted heavy appliances, to garden or domestic waste collection . No matter how big or small, our expert rubbish collection team will take your rubbish off your hands in no time.
+When it comes to waste removal, you need a team who can make a collection quickly
+– that means hiring a local rubbish removal company.
+Our team is on-hand every day of the week to help you remove and dispose of your waste safely. Whether you are based in central London, Cardiff, Glasgow, or Cornwall, we are your go-to rubbish collection service.
+Safe, Eco-Friendly Waste Removal
+We will remove your waste safely, efficiently, and effectively without requiring you to lift a finger. Rest assured, we pledge to remove all waste in an eco-friendly manner, and you can trust us to dispose of rubbish to the appropriate locations. This includes preventing over 90% of our waste from going to a landfill site.
+How does our rubbish collection service work?
+If you are interested in getting rubbish removal prices/a quote for your home or business premises, we are more than happy to assist. Also, with our website it is incredibly easy to do so. Follow the steps below to select the rubbish removal services that suit your needs and use our online booking system. Alternatively, if you have any queries about our waste removal services, do not hesitate to contact our friendly team.
+Junk removal services:
+Trade/Commercial waste clearance
+House waste clearance
+Office waste clearance
+After builders rubbish disposal
+Bulky waste removal
+Sofa collection and disposal
+Mattress removal and disposal
+WEEE collection, management and disposal
+Garden waste collection
+Rubbish recycling
+Man and van collections
+Bin collection
+Skip hire
+Using our rubbish removal service in 3 easy steps:
+1
+Order your waste clearance service via our online booking portal.
+2
+We will come to your property and collect your waste.
+3
+We will dispose of your waste to the appropriate locations – ensuring everything is recycled where possible.
+Please note that our pricing structure is based on the weight of your rubbish (measured in cubic yards), labour, loading, transport and waste disposal and recycling centres fees. Feel free to get in touch to get free waste collection costs.
+Why Choose RecycleZone?
+Put simply, we are end of tenancy cleaning , waste management and disposal experts. We have carried out thousands of successful rubbish clearances for businesses of all sizes and at properties all across the country.
+Our commitment to ethical rubbish collection means that we successfully recycle on average 90% of all the waste that we pick up. We guarantee that if your items are in good condition and can’t be accepted by one of your local free pick-up charities (like Sue Ryder or Debra ), we will explore all avenues in recycling it properly and keeping it out of landfill.
+Our mission is to offer the very best and most affordable waste clearance service at a convenient time for you. We understand that you might have work and/or family commitments which mean that you need your rubbish cleared at a particular time. So, we offer same day junk collections. Give us a call or use our online booking form at the best time for you and our team will be there shortly.
+Frequently Asked Questions (FAQ)
+Will I need to load the rubbish myself?
+Never. Our waste collection vans come with a friendly and helpful team who will do all of the loading work and even sweep the area once it has been cleared.
+Do you cover all of the UK?
+We have yet to have an enquiry that we could not help with. Whilst we might have to work with you if you live in a particularly remote or unique area, we are one of the most flexible and accommodating rubbish removal companies in the UK.
+Do you offer evening and weekend clearances?
+We certainly do. Many of our clients can’t have their rubbish collected during the day because of prior commitments. So, we can collect your rubbish in the evenings or at the weekend when you are home.
+How much will a local rubbish removal cost?
+The exact cost will depend on how much rubbish you have to be collected, if you have any bulky items which need clearing (like white goods or building waste) and when you want your junk picked up. A standard domestic waste clearance will cost between £60 and £150.
+A commercial waste collection will cost slightly more but will still be time and co
+
+=== SOURCE: https://www.castlewales.com/talley4.jpg
+����3HExif  II*    
+  
+          ,      4                     (       1    �  2     �f�����\����TPT"&�F�T1���26�Z���I;=����mm-��϶ٱ�WF
+���]��u(���ՙR)T��X��
+�
+c ��
+��;{VmN��φV�Gq
+�Af�6����ݮ9���=�¾#�4�4i����>H�V�*��\::�\�b��cN�n�h�
+������{��;��);���ߔ�u�N9�3R�
+)|����D�z����T�h�T����f '��,
+�M
+��~�滙P��Ty�;g �tQ��D$f/�|�>lcs�I7�v��F�1'i�N�$�Ğ�4�&v����7�6�:l�m�-
+x�
+��w��Cݼ�� ����R�ׁ&o%�}.um�h��� 9V*6�A�I8�W�*|�q�t� ��� h
+E��v�[
+wQ��N�����D�;e�'�� �FN��Sx(�ɧjFhm�\�wmg���g,d
+�Cg 9��9��)�Z�3���>8�w��k��
+^��.�a�J�
+�G�v6�A��
+sU|
+�O� k+t%���
+�g�
+F�^�ĳE
+��&,�%�l@
+���K��� �g.�
+ŗʹ�r�Tv� ��� �n\�~S�jǇ>�Ϭ^�o`��ȇ!�t9h��  
+G^+�M�Z§
+�
+�]�w�_��#j����䷙����~V
+�c�ȯM�������8��d�/!F!�AUU+�' q�8 d����$����iǚ$+���s��SU���6֋p+p %�����ξ�4Q�I��[Ht�&D��
+p�)�d�#-�9bO v��O����(r�L��4]�
+�̻�㸅X��6��V�:�q�OZ���ltټ'��D�-������
+H)�Y�kpx!�J�
+�8��i
+5q�đx��NyT���!s�
+r̀�r~�El���x�� U�5�[��X�KME�Kw*���6�y
+@
+x�\*��:}���O�__^��*_Cy��n4�V�b�t�9h�r�x+��0��E�?��V��o���
+-"��%ٖEVB� y�I����k�Ե=�
+3���/
+���
+���k8����9
+�rp>a�kN/��I$�}-��o
+h�U׵�)��=�:i�e�x�
+g��:`�9�\]���V_�pkh%��Ķ���z.� pI�硢�y%x��mJ6l߹�Y��j�zżs[����j^#OL��s�6Oj��
+,�5� � �I�ヵ@��{�\��Mf
+C�>#�K��� �b^. ˵�� ��0��7Lv�t�yv+�˔�=�o�X\K}mqk��H�D� 8)��`�������9ѥT�u"ff�\�y�z�"��]���
+n���JI6�%W�i �r6�� ����X��8�QB!�}�^����a�V�[`%�IK4�rT���=x�?+���m|]��K��>+f��Dr�c�����ic��'�3̧m�
+���5��m��o�GG��$e0Ի2��UI�y��g ���z*ķ6����u ��_�df�uk+l۽`eo���^� Z�h�2��~I$K��R���ܫ�
+�9�ǧֽ��Y^x���)���\��)A@
+�\�>��9���=G��;�����f%�$���w.}����9��[��UUm�E�� ��8�y�k���ֽ��ZX�w#�
+p��{�z��5�~ )�k{I��M�
+�H
+������h���i���|Q&��Mo�X�x�����EF13
+@A�{�0�z��^���9�\�"k�)-���d�Ty���2�����MZkK�m[ �B�'�Y��s�Bz�և��|�
+��ÖV��E���[8��1�H�� #�~�����{������.��Y�m�� *O^�%��w1
+ዝ����A��
+�v�/k�
+�h�j^.I!�ԴM����D��m���'9�Ro��t�Gm�����9������1I��%���GΠ�@�!r�n8��j�j�Y����:0��A'�������F~�� s�*Ӳ�6���,5/x�Q7wwR@���~�*�l�;��
+�l�Fsɬ�C�Q��
+��\M��9�6V��nR���N �@� �d�M1$ӹ�c�2�We.��y�YV
+�3�J�X��>�K�m6+{��_2�K���hŉ �{X�Z9�s��-]R�t��"�^Kȧ��
+�3�1_;]h��/��thŉo���G�9��
+�1i\�u�[�I���
+�@�ҹ�Y�_llx �~u�\� �4�H�Yh�m�P|����8ⓞ�U�d�$ִK� [A2�X�i��(Y�d��2� m�9P�89�Փ�oM�k�����
+�;�dx�Y"��
+,g,2@FU�����9����B:���^+�v�c�٤��bEA������g8�1Kg�}-���]M�#2���3���S�k1 ���ַ��J�g�d{�׊���zLY��O3�� ��ϯ�zߙ4f��4 ��Z-����>Ԥ�G`~^�c�s� �uk;Y5}:���%1g"������ /
+��v3�kx+�����W4
+n��-F�����W60Ih]��|���ȥx���&��$�=׼I>�q��)t�ڰyMlZ�����f�
+�3�N8,�4�fǋ�)�O឵1�{�xtĲCu��r�I੓
+�� v���3�7��v��v�n� z�m;
+�;(,~�r϶N����ռ�qXu_x�N�-oDVsA� ��`�H�lJ���:�����@�S/Sя�%�?M
+m
+\�8�>���
+� �O�jZ��/-/m�Kiq��q�o*���� ����2;Д�����σuO]�k:,vWP�'dW�$\�
+I������A�f���!���"�$��# }�� ��X��"N�] H�4x��.\bC�$1 #bXr�Au�n���'8�Fj����|E��(�W�y'Y�H-�vࠑ�`03�
+�
+z
+���(0^�� �pBąP[g���`g�g� ��,z��2��&2
+{p�
+�m"9nxg��d-C�Q]x^�n~�4���v�`0I=�^��0_��lz7�lomᶼ�q>���˰(%�*�q�A��
+x�RW4I������/_�o�^� �f� ����B�W!�{������t�-nf�Ԃv�2m"B�0A�+�!� �/�C��
+5}v=����|��C
+˵�]�'9T u�:>��[k�=����Њ�'�Vk�s���
+���{��E�f֨�վ2Y���=F�7�A��U1���2@# ���p:��~ xv_�q�g���~����+
+���/�1�K�����=���cT�
+q{ዅ�BjiEM��
+Wa�u�w`�АFG
+����ZOg
+�ϼD��smj̲F3����z�*��/sW�p�J��jK*H
+A�ƌs�Dm���T�c�{`_]i�!�;k&�4���jH�$I
+���phP�щ�#GK���^�k��bkFRq�~o��^=�&��������T2�۱o*��Ό�Ɇ�B2x�px
+�=A%$?×q�
+&x
+�3$P̊�F��"� =� c���5(t�E����U��rJg��ٮWr��Y� c��J n��iZ�����Z˦�!�W�o#��%�o M��3-�I��
+�����,
+Npk_Y��m綅Q����YC�y�ʮ
+�GS��x�ͥ˶��6H�mE��ۦU�LAB�M�遌��?|���u
+Ō*� ��N*�k���H����צ�x�g���B�h�n�G��㽦��jڣoN��m���Q���_����"3�y���
+�1�Һ�G��?� �{�&
+�`.�p��r�#��0���Ո�S
+�Z]�F$����� ��L�
+x
+�2zq�z�_xK��k]KJ�5�ˍ���x?� �oa5��1�.
+��TH�e
+����9�E5V DKRY_fmu|����������������
+
+&/8AJS]fpz������������ 
+!,7CNZfq}���������� -:GUbp~���������
+*9HXgv��������&7HXiz�������* (p(�(�))8)j)�)�**5*h*�*�++5+i+�+�,,9,m,�,�-
+-@-u-�-�..K.�.�.�/#/Z/�/�/�050l0�0�11J1�1�1�2*2b2�2�3
+3E3~3�3�4*4d4�4�55L5�5�5�676r6�6�7$7_7�7�88O8�8�99A9~9�9�:6:s:�:�;-;k;�;� >`>�>�? ?a?�?�@#@d@�@�A(AjA�A�B0BrB�B�C:C}C�DDFD�D�EEUE�E�F"FfF�F�G5GzG�HHJH�H�I
+IbI�I�J6J}J�K
+KRK�K�L)LqL�MMJM�M�N$NmN�O OIO�O�P&PpP�QQPQ�Q�R0R|R�SS^S�S�TBT�T�U'UtU�VV[V�V�WDW�W�X.X|X�YYhY�ZZVZ�Z�[E[�[�\5\�\�]']w]�^^k^�__`_�``W`�`�aOa�a�bHb�b�cCc�c�d?d�d�e=e�e�f v�v�wUw�xxnx�y*y�y�zEz�{{b{�|!|�|�}@}�~~a~�#��F��� �k�͂/����W���
+����F����r�և:����h�͉3�����c�ɋ/�����b�ɍ0�����f�͏5����m�֑?����y��L��� �����^�ɖ3��� �u���L���#�����h�՛A��������d�Ҟ@���
+�����h�סF���%����u��V�ƥ7��������n��R�ĩ6���
+����u��\�ЭD���,��������t��_�ղK���7���$�������x��h��X�ѹI�º;���-���!������ �����y���p���g���_���W���Q���K���E���Aǿ�=Ȼ�:ɹ�8ʷ�6˵�5̵�5͵�5ζ�7ϸ�9к�;ѽ�?���C���H���N���T���[���c���l���u����܊�ݖ�
+ޢ�(߯�6��D���S���b���s����
+����2��F���Z���o������'��?���X���q������4���P���l��������7���W���w����(���J���m��XYZ       o�  8�  �XYZ       b�  ��  �XYZ       $
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.geograph.org.uk/search.php?i=3163833
+https://web.archive.org/web/20080723142031/http://www.theheritagetrail.co.uk/abbeys/talley%20abbey.htm

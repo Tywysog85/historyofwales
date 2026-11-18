@@ -1,0 +1,176 @@
+=== SOURCE: https://coflein.gov.uk/en/site/16966 FAILED The read operation timed out
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3578
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+3578
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+13/10/1966
+Date of Amendment
+Name of Property
+Ty Mawr
+Address
+Location
+Unitary Authority
+Conwy
+Community
+Bro Machno
+Town
+Locality
+Wybrnant
+Easting
+277001
+Northing
+352408
+Street Side
+Location
+At head of Wybrnant Valley approx 2.5 km NW of Penmachno. Best reached via signposted minor road branching N off Penmachno-Glasgwm road approx 700m W of Penmachno village centre.
+Description
+Broad Class
+Domestic
+Period
+History
+Farmhouse rebuilt in late C16/early C17 incorporating parts of earlier house on site, traditionally held to be birthplace of Bishop William Morgan (1545-1604) translator of first complete Welsh Bible (1588). Restoration by Lord Penrhyn for tercentenary of translation 1888. Restoration by National Trust 1987-88 to mark quatercentenary of translation.
+Exterior
+Two-storey house in flat stone slabs with massive foundations. Random slate roof in graded courses (dating from 1987-88 restoration). End chimneys in stone, capped by slabs and discharging to sides. Massive square S chimney (heightened in smaller masonry blocks); less massive N chimney with pronounced lean to S has chimney breast corbelled out c1.8 metres above ground level. Upper floor has 2 almost square windows and smaller window to L. Slate plaque between floors recording history of house dates from 1980's restorations. Entrance doorway (restored to this position 1980's) has stone lintel and jambs. To L one rectangular window and one small square window; to R small square window. At rear, upper floor has two horizontally-proportioned windows, that to R deeper. On ground floor, square-headed door, and to R, small vertically-proportioned window.
+Interior
+Interior arrangements restored 1987-88. Stone flagged floor. Entrance passage with (modern) post-and panel partitions, 2 rooms to R, oak partition (modern) between. To L of passage, hall with chamfered ceiling beams. Large fireplace in end (S) wall, heavy chimney lintel with mortices (indicating former loft). South wall has base of former cruck. Wooden stair (modern) leads to first floor partitioned into 2 rooms (modern). Chamber over hall has 2 deep cupboards flanking chimney. Book room with fireplace. Roof of 3 collar-beam trusses with purlins and 2 tiers of purlins (formerly trenched).
+Reason for designation
+Graded II* for historical associations.
+Sources
+Royal Commission on Ancient & Historical Monuments in Wales, Survey and Inventory, Caernarvonshire, Vol I: East, 1956, pp173-4;,
+National Trust Guidebook to Ty Mawr, 1988, pp43-47;,
+Information from National Trust Vernacular Buildings Survey.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://www.bbc.co.uk/iplayer/episode/m002wb7p/hidden-treasures-of-the-national-trust-series-4-3-puffins-and-pilgrims
+TITLE: Hidden Treasures of the National Trust - Series 4: 3. Puffins and Pilgrims - BBC iPlayer
+Hidden Treasures of the National Trust - Series 4: 3. Puffins and Pilgrims - BBC iPlayer
+Close menu
+Categories Categories
+Promoted categories
+The Traitors
+Strictly Come Dancing
+Drama & Soaps
+Films
+Comedy
+Documentaries
+Sport
+News
+Entertainment
+Music
+Food
+Lifestyle
+History
+Science & Nature
+Arts
+From the Archive
+Accessible alternative formats
+Audio Described
+Signed
+Regions
+Northern Ireland
+Scotland
+Wales
+Children’s
+CBeebies
+CBBC
+A-Z
+TV Guide
+Watchlist
+Home
+Hidden Treasures of the National Trust
+Series 4: 3. Puffins and Pilgrims
+Hidden Treasures of the National Trust - Series 4: 3. Puffins and Pilgrims
+Hidden Treasures of the National Trust
+Series 4: 3. Puffins and Pilgrims
+Preserving the legacy of St Cuthbert and a colony of breeding seabirds on the remote Farne Islands. And experts in Wales race to save a fragile Bible that shaped Welsh culture. More
+Duration 59 mins
+First shown 15 May 2026
+Available for over a year
+Watchlist
+Audio Described Sign Language
+Series 4 Episodes
+1. A New Agatha Christie Mystery
+Uncovering the secrets of the homes of two of Britain’s most beloved writers.
+59 mins
+2. The Duke, His Wife and Their Lover
+An unusual portrait reveals the true story behind a scandalous high society affair.
+59 mins
+This episode 3. Puffins and Pilgrims
+4. Collectomania
+Uncovering the secrets of two of the National Trust's most unusual collections.
+59 mins
+5. Bobbins and Hobbit Holes
+Uncovering the hidden life of a young apprentice in a working cotton mill.
+59 mins
+6. Top Secret Seedlings
+Uncovering the lives of two pioneering British designers.
+58 mins
+
+=== SOURCE: https://www.walesdirectory.co.uk/tourist-attractions/Historic_Houses/Ty_Mawr_Wybrnant.htm FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.mysteriousbritain.co.uk/wales/gwynedd/legends/the-gwiber-of-penmachno.html
+TITLE: The Gwiber of Penmachno - Mysterious Britain & Ireland
+(opened as https://www.mysteriousbritain.co.uk/folklore/the-gwiber-of-penmachno/)
+Dragons / Folklore / Folktales / Legends / Welsh Folktales
+The Gwiber of Penmachno
+by
+Ian
+·
+Published September 12, 2008
+· Updated November 23, 2018
+The word “gwiber” in Welsh means viper or adder but many centuries ago the word actually meant “flying snake” . This is the story of how Wibernant (meaning “valley of the gwiber) which is near Penmachno got its name.
+The gwiber that resided in this particular valley was a very dangerous creature and was unique amongst its kind. It was the only one in Wales that could live on land and under the water. It preyed on the fish in the river, local livestock and on anyone foolish enough to get in its way !!!
+In despair, the local residents decided to offer a large reward to anyone who could kill the beast and a young man named Owen Ap Gruffydd (who lived in the nearby mountains) took up the challenge. Before heading off to do battle with the monster, however. Owen decided to consult a local wise name by the name of Rhys Ddewin to find out his chances of success.
+Rhys told him bluntly that the creature would bite him. Needless to say, Owen was shocked at the prediction and went home that night very depressed and worried.
+The next day, Owen decided to visit the wise man again only this time, he was disguised as a vagrant. He again told Rhys he was about to do battle with the Gwiber. This time, Rhys told him bluntly that he would not succeed and added that he would fall and suffer a broken neck for his trouble !!!
+Again, Owen went back home shocked and more that a little puzzled.
+The next day, Owen paid his third…and last visit…to Rhys, this time disguised as a miller. He told Rhys he was about to do battle with the Gwiber. Again, Rhys told him bluntly that he would not succeed and that he would die by drowning !!!
+On hearing this prediction, Owen pulled off his disguise and angrily challenged Rhys to explain how he could give him three different predictions about his forthcoming fight with the Gwiber. Rhys smiled sadly and simply said, “We will see. Time will tell”.
+Owen was a fearless young man and putting the 3 predictions out of his mind, set off down into the valley to kill the Gwiber. The valley was steep, however, and whilst he was on a rocky ledge high above the valley floor, the Gwiber suddenly swooped down out of the sky and bit him about his neck and shoulders. Owen bravely lashed out with his sword but slipped and fell from the ledge. As he fell, he smashed into another rocky outcrop that snapped his neck like a twig before plunging into the river far below where he eventually drowned.
+When his lifeless body was discovered shortly after, his friends swore vengeance and set off up the valley to kill the Gwiber. After an hours trek, they discovered the Gwiber asleep on the river bank and let loose a hail of arrows that severely wounded the creature. With a blood-curdling scream, the Gwiber plunged into the river and was never seen again !!!
+To this day, however, the place where this flying dragon lived is called Wibernant (the valley of the Gwiber)
+Share
+You may also like...
+The King of the Fairies
+May 20, 2015
+by
+Ian
+· Published May 20, 2015
+· Last modified December 3, 2018
+Willy Howe (Willie Howe or Willey-Hou), Neolithic Round Barrow
+January 8, 2016
+by
+Ian
+· Published January 8, 2016
+· Last modified November 29, 2018
+Long Meg and Her Daughters
+July 26, 2008
+by
+Ian
+· Published July 26, 2008
+· Last modified December 2, 2018
+1 Response
+Comments 1
+Pingbacks 0
+Simon Topham says:
+June 1, 2012 at 10:12 pm
+Re: The Gwiber of Penmachno
+A Gwiber (in Welsh folklore a dragon or winged serepent), is said to be created when a snake drinks human breast milk. Of course this is a rare occurance, and would only have a chance of happening naturally if and when a lactating mother expressed milk on to the ground whilst out walking.
+Another version of the story states that the unfortunate hero of this tale was an outlaw named Hiraethog, who sought the advise of a wizard.
+
+=== SOURCE: https://www.nli.org.il/en/authorities/987007410793505171 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.nationaltrust.org.uk/ty-mawr-wybrnant

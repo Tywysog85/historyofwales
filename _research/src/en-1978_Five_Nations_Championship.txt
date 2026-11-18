@@ -1,0 +1,3 @@
+=== SOURCE: https://2rugby.com/ts/122/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20080705165434/http://www.rbs6nations.com/index_6nations.htm FAILED skipped: web.archive.org keeps failing

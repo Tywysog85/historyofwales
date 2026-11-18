@@ -1,0 +1,192 @@
+=== SOURCE: https://coflein.gov.uk/en/site/170538/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://journals.library.wales/view/1191402/1194939/12 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://journals.library.wales/view/1191402/1192658/4 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://journals.library.wales/view/1191402/1194247/32 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/highmiddleages120000rowl/page/212/mode/2up?q=cefnllys
+TITLE: The high Middle Ages, 1200-1550 : Rowley, Trevor, 1942- : Free Download, Borrow, and Streaming : Internet Archive
+The high Middle Ages, 1200-1550
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The high Middle Ages, 1200-1550
+by
+Rowley, Trevor, 1942-
+Publication date
+1986
+Topics
+Human geography -- Great Britain , Géographie sociale -- Grande-Bretagne , Human geography , Great Britain -- Anthropo-geography , Great Britain -- History -- Medieval Period , Great Britain -- History -- Tudors , Great Britain -- History -- Medieval period, 1066-1485 , Great Britain -- History -- Tudors, 1485-1603 , Grande-Bretagne -- Histoire -- 1066-1485 (Moyen Âge) , Grande-Bretagne -- Histoire -- 1485-1603 (Tudors) , Great Britain , 11030 Great Britain 1066-1485 , Great Britain History Medieval period, 1066-1485 , Geographie sociale -- Grande-Bretagne , Grande-Bretagne -- Histoire -- 1066-1485 (Moyen Age)
+Publisher
+London ; New York : Routledge & Kegan Paul
+Collection
+internetarchivebooks ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+765.6M
+xv, 248 pages : 24 cm
+Includes bibliographical references (pages 242-244) and index
+Kings, castles, and houses of the great.-Villages.-Medieval agriculture.-Medieval towns.-The church
+Notes
+some texts are cut due to tight binding inherent from source
+Access-restricted-item
+true
+Addeddate
+2019-12-11 03:10:14
+Boxid
+IA1736412
+Camera
+USB PTP Class Camera
+Collection_set
+printdisabled
+External-identifier
+urn:oclc:record:1149216732
+urn:lcp:highmiddleages120000rowl:lcpdf:f274551e-e92c-4dc8-8a5d-9fa291aee5e4
+urn:lcp:highmiddleages120000rowl:epub:a5e813ee-8fd9-402d-b455-6ca41f667368
+Foldoutcount
+0
+Identifier
+highmiddleages120000rowl
+Identifier-ark
+ark:/13960/t4bp8722p
+Invoice
+1652
+Isbn
+0710098154
+9780710098153
+Lccn
+85028304
+Ocr_converted
+abbyy-to-hocr 1.1.20
+Ocr_module_version
+0.0.17
+Old_pallet
+IA13280
+Openlibrary_edition
+OL2546425M
+Openlibrary_work
+OL4915855W
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pages
+274
+Ppi
+300
+Republisher_date
+20191214131528
+Republisher_operator
+associate-teresita-fernandez@archive.org
+Republisher_time
+721
+Scandate
+20191212081424
+Scanner
+station46.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780710098153
+Source
+removed
+Tts_version
+3.2-rc-2-g0d7c1ed
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+111
+Views
+7
+Favorites
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station46.cebu
+on December 11, 2019
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://doi.org/10.5284%2F1081808 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Facprof:oso%2F9780198208785.001.0001 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.archwilio.org.uk/arch/query/page.php?watprn=CPAT16124
+TITLE: Heneb Historic Environment Record: CPAT16124
+(opened as https://archwilio.org.uk/her/chi3/report/page.php?watprn=CPAT16124)
+Heneb Historic Environment Record: CPAT16124
+Heneb Historic Environment Record
+The following information has been provided under the terms and conditions of access as detailed on Heneb’s website
+www.heneb.org.uk .
+Copyright is reserved on all data supplied by the Heneb HER Charitable Trust.
+All output resulting from the use of the data must acknowledge the source as follows:
+Derived from information held by the Heneb HER Charitable Trust copyright.
+The data below is intended to be used for information and research only and is not for use as part of a commercial project.
+If you wish to use information derived from material held by the Heneb HER Charitable Trust for publication in printed or multimedia form,
+or to compile resources for commercial use, prior permission must be obtained in writing.
+For further information or to arrange a visit to the HER please send an
+enquiry form
+or email [email protected] .
+Cefnllys
+Primary Reference Number (PRN) : 16124
+Trust : Clwyd Powys
+Community : Penybont
+Unitary authority : Powys
+NGR : SO0853361497
+Site Type (preferred type first) : MULTIPERIOD - SETTLEMENT
+Description :
+1 Location
+1.1 A high and isolated hill dramatically rising within a great loop of the River Ithon is surmounted by the earthwork remains of Cefnllys Castle. The church and settlement that accompanied it lie on a flat spur, akin to a river terrace, projecting westwards towards the river from the base of the hill.
+1.2 Cefnllys is just over 2km east of Llandrindod Wells.
+2 History
+2.1 Though the date of the first earthwork castle at Cefnllys is unknown, there is a documented tradition that Elystan Glodrydd had a castle here in the 10th century. The Mortimers may have thrown up fortifications here in the 12th century to replace the motte and bailey at Din Iethon some two miles to the north. However, other commentators have suggested that the first Norman work on site was the stone fortification erected by Roger Mortimer between 1240 and 1246, it falling to Llewelyn twenty years later in 1262. A more substantial foundation for a new keep at the south-west end of the hill was developed by the Mortimers in about 1273 after the Treaty of Montgomery. The castle was burnt by Glyndwr in 1406. A house was built on the site by a new constable of the castle between 1432 and 1459, and his bard describes the keep as having an octagonal tower. By the time that Leland passed by around 1540 the castle was in ruins.
+2.2 There are references to a medieval borough at Cefnllys (PRN 4246), probably designed to be the chief town of the cantref of Malienydd, though the date of its foundation is not chronicled. Certainly it was in existence by 1297 when a market charter was granted, and by 1304 there were 25 tenants and a mill on the Ithon in the vill of 'Keventhlis'. The prosperity seems to have been short-lived. In 1332 only 20 burgeses were recorded in what was specifically termed a 'borough' and fifty years later 10 burgages had been abandoned.
+2.3 Pontage was one of the tolls recorded in 1304, suggesting a bridge across the Ithon, perhaps where the present 'Shaky Bridge' is sited with tracks leading south and west from it.
+2.4 Lewis indicates that it retained its burghal status into the 19th century. It was one of the five boroughs in Radnorshire that jointly returned a Member of Parliament under the Act of Union in 1536 and, after the abandonment of the castle, the court leet continued to be held at Neuadd, a few hundred metres to the north of the castle site. Williams reported that it was still held there in the early 19th century.
+2.5 An estate map dated to c.1770 shows in addition to Shaky Bridge and the 'ruins of the Old Castle', a few extra houses dispersed around Cefnllys: two east of the church and a couple more north-west of Neuadd.
+3 Buildings and Archaeology
+3.1 It has been suggested that the large bailey of Cefnllys Castle originated as an Iron Age hillfort (PRN 50039; SAM Radnor 8). Though there is little substantive supporting evidence, the location and appearance of the defences would not refute such a view.
+3.2 Further evidence of prehistoric activity may be signalled by a 12m-long mound (PAR 4418; OS old plot 262) on the floodplain of the Ithon which on the basis of its composition has been identified as a 'burnt mound' or cooking place, perhaps of earlier, Bronze Age date.
+3.3 Cefnllys Castle (PAR 50040; SAM Radnor 8), also sometimes known as Castell Glan Ithon, commands the surrounding area. It consists of two mottes and a bailey, the latter having an entrance halfway along its north-west side. Quarrying on the hilltop, where rock outcrops break the surface, has generally had a detrimental effect on the earthworks. The motte at the south-west end is separated from the bailey by a deep ditch, that at the north-east is incorporated within it and is in a badly damaged condition. Haslam refers to fallen masonry over the ridge crest and the former presence of a curtain wall. The NMR refers to a walled enclos
+
+=== SOURCE: https://orapweb.rcahms.gov.uk/coflein/D/DD_2006_021.pdf FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://cpat.org.uk/ycom/radnor/cefnllys.pdf
+https://web.archive.org/web/20201228081829/http://orapweb.rcahms.gov.uk/coflein/D/DD_2006_021.pdf
+https://streetmap.co.uk/grid/308930_261460_110

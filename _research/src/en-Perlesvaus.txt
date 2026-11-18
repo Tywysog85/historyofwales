@@ -1,0 +1,52 @@
+=== SOURCE: https://doi.org/10.1353%2Fart.2015.0035
+TITLE: Project MUSE -- Verification required!
+(opened as https://muse.jhu.edu/verify?url=%2Farticle%2F595378&r=3786970)
+Project MUSE -- Verification required!
+Verification required!
+In order to better serve you and keep this site secure,
+please complete this challenge. If you are trying to perform text/data mining, please contact Customer Service
+for assistance.
+
+=== SOURCE: https://doi.org/10.2307%2F43629557
+TITLE: Client Challenge
+(opened as https://www.jstor.org/stable/10.2307/43629557)
+Client Challenge
+A required part of this site couldn’t load. This may be due to a browser
+extension, network issues, or browser settings. Please check your
+connection, disable any ad blockers, or try using a different browser.
+
+=== SOURCE: https://www.heroofcamelot.com/docs/High-History-of-the-Holy-Graal.pdf FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>
+
+=== SOURCE: https://mcllibrary.org/Graal/ FAILED <urlopen error [Errno 101] Network is unreachable>
+
+=== SOURCE: https://essentiels.bnf.fr/fr/image/263fff73-f812-466e-8117-32f33db2f8b1-perlesvaus-ou-haut-livre-graal
+TITLE: Perlesvaus ou Le Haut livre du Graal | BnF Essentiels
+Accueil
+Images
+Perlesvaus ou Le Haut livre du Graal "> Perlesvaus ou Le Haut livre du Graal
+Image
+Perlesvaus ou Le Haut livre du Graal
+Agrandir
+Fermer
+Le format de l'image est incompatible
+Le roman de Perlesvaus est l’un des plus énigmatiques que nous ait laissés la littérature arthurienne. Roman symbolique et violent, qui représente la lutte du christianisme contre les formes du mal, il se donne pour titre Le Haut livre du Graal , et se prétend écrit sous la dictée d’un ange ! Le roman raconte avant tout comment Perceval venge sa famille et, en se convertissant, parvient à conquérir le Château du Graal, symbole de la rédemption.
+Les spécialistes débattent sur la date de ce roman : dès le début du 13 e siècle, ce qui en ferait l’une des versions les plus anciennes de l’histoire du Graal ou, 1230-1240, c’est-à-dire bien après Robert de Boron et la Queste du Graal ?
+Mots-clés
+Moyen Âge
+Calligraphie
+Littérature
+Europe
+Enluminure et miniature
+Livre manuscrit
+© Château de Chantilly, Bibliothèque du musée Condé
+Date
+1200-1240
+Description technique
+Manuscrit sur parchemin. Veau marbré, relié aux armes de Bourbon-Condé.
+Provenance
+Institut de France, Château de Chantilly, Bibliothèque du musée Condé, Ms. 472
+Lien permanent
+ark:/12148/mm118200256h
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://api.semanticscholar.org/CorpusID:161432430
