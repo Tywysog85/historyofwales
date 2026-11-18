@@ -1,0 +1,11 @@
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Llyfr+Coch+Hergest&format=json&srlimit=50 saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Diarhebion&format=json&srlimit=50 saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Delw+y+Byd&format=json&srlimit=50 saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Brenhinedd+y+Saeson&format=json&srlimit=50 saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Gildas&format=json&srlimit=50 saved
+
+=== RAW: https://cy.wikisource.org/w/api.php?action=query&list=search&srsearch=Einion+Offeiriad&format=json&srlimit=50 saved

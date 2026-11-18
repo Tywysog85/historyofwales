@@ -1,0 +1,1 @@
+{"responseHeader":{"status":0,"QTime":8,"params":{"query":"title:&quot;delw y byd&quot;","qin":"title:(&quot;delw y byd&quot;)","fields":"identifier,title,year,creator","wt":"json","rows":60,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}
