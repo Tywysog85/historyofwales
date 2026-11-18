@@ -118,6 +118,9 @@ The timeline's age chips (`#tl-filter`) stack down the page under 600 px: a one-
 To link person pages to one another (and to a long read) under the dates, add them to `SEE` / `SEE_STORY` in `src/constantine.py`; `see_links()` in build.py shows them.
 When the cloud can't open a source site (archive.org, library.wales, newadvent, stgeorges-windsor.org were all blocked), WebSearch still reads them: search with `site:` and cite the page itself.
 
+### Reading blocked sources in full through the PC (18 November 2026)
+For a long read whose sources the cloud can't reach (museum.wales, Hansard, biography.wales, library.wales, Spectator Archive), start one Remote Control session on the PC with the list of URLs: it saves each page as `NN.html` + `NN.txt` in `_work\<job>\` and an `index.txt`. Stop the session, then `device_stage_files` the `.txt` files into the cloud and read them. One round for the whole job. Used for the Rebecca Riots long read (`src/rebecca.py`).
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.

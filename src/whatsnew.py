@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Rebecca’s Roads: Land, Tolls and Rural Revolt", "Ffyrdd Beca: Tir, Tollau a Gwrthryfel Cefn Gwlad",
+     "A new long read on the Rebecca Riots of 1839 to 1844: why the farmers of the south-west tore down the tollgates, Twm Carnabwth and the gate at Efail-wen, the march on Carmarthen, the price of lime in Parliament, and the law of 1844 that reformed the roads.",
+     "Darlleniad hir newydd am Helyntion Beca 1839 hyd 1844: pam y tynnodd ffermwyr y de-orllewin y tollbyrth i lawr, Twm Carnabwth a chlwyd Efail-wen, yr ymdaith ar Gaerfyrddin, pris y calch yn y Senedd, a deddf 1844 a ddiwygiodd y ffyrdd.",
+     "story-rebecca-riots.html"),
     ("2026-11-18", "Nine more great figures of Welsh history", "Naw arall o fawrion hanes Cymru",
      "New pages on Gwrtheyrn and his son Gwerthefyr Fendigaid, Saint Garmon of the Alleluia victory, Saint Tudful of Merthyr, Saint Tysilio of Meifod, Camber son of Brutus, the lawgiver Dyfnwal Moelmud, Edmund Tudor, father of Henry VII, and Keir Hardie, member for Merthyr.",
      "Tudalennau newydd ar Wrtheyrn a’i fab Gwerthefyr Fendigaid, Sant Garmon a buddugoliaeth Alelwia, Santes Tudful o Ferthyr, Sant Tysilio o Feifod, Camber fab Brutus, y deddfwr Dyfnwal Moelmud, Edmwnd Tudur, tad Harri VII, a Keir Hardie, aelod dros Ferthyr.",
