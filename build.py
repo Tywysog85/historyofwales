@@ -110,6 +110,8 @@ import drowned as DRV  # noqa: E402  (Water and the drowned valleys: its reading
 REF.REFS.update(DRV.REFS)
 import rebecca as RBC  # noqa: E402  (Rebecca’s Roads: its reading list)
 REF.REFS.update(RBC.REFS)
+import eisteddfod as EIS  # noqa: E402  (The Eisteddfod: its reading list, map and table of host towns)
+REF.REFS.update(EIS.REFS)
 import longhouse as LHS  # noqa: E402  (The Welsh longhouse: its reading list)
 REF.REFS.update(LHS.REFS)
 import hallhouse as HHS  # noqa: E402  (The medieval hall-houses: their reading list)
@@ -1893,7 +1895,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "leys", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
-    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
+    ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "drowned-valleys", "epynt", "topic-abroad", "topic-sport"]),
@@ -2242,6 +2244,8 @@ def story_page(x, i):
         x["figs"].update(LEY.figs(geo))
     if x["id"] == "merthyr-rising":  # the map of the iron town of 1831 goes at '!! map' (src/merthyr.py)
         x["figs"]["map"] = MR.merthyr_map(pin_parts, e, bi)
+    if x["id"] == "eisteddfod":  # the map and the year-by-year table of the National's homes (src/eisteddfod.py)
+        x["figs"].update(EIS.figs(pin_map, bi, e))
     if x["id"] == "welsh-revival":  # the census chart goes at '!! chart' in the text (revival_chart())
         x["figs"]["chart"] = revival_chart()
     others = related_ids(x)

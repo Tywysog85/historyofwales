@@ -764,6 +764,10 @@ PAGE["story-copperopolis.html"] = "c:" + _CPOP.TOP + "@50% 50%"
 import rebecca as _RBP
 EXTRA[_RBP.TOP] = _RBP.TOP_CREDIT
 PAGE["story-rebecca-riots.html"] = "c:" + _RBP.TOP + "@50% 50%"
+# The Eisteddfod (src/eisteddfod.py): the Maes from the air, Llŷn and Eifionydd, 2023
+import eisteddfod as _EIP
+EXTRA[_EIP.TOP] = _EIP.TOP_CREDIT
+PAGE["story-eisteddfod.html"] = "c:" + _EIP.TOP + "@50% 50%"
 # The Welsh longhouse (src/longhouse.py): Cilewent at St Fagans
 import longhouse as _LHP
 EXTRA[_LHP.TOP] = _LHP.TOP_CREDIT

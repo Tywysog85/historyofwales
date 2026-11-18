@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Eisteddfod: from Cardigan Castle to the National", "Yr Eisteddfod: o Gastell Aberteifi i’r Genedlaethol",
+     "A new long read on the Eisteddfod, from the Lord Rhys’s two chairs at Cardigan in 1176 to Carmarthen, Caerwys, the Gwyneddigion, Iolo’s Gorsedd, Llangollen 1858, the Chair and the Crown, the Urdd and Llangollen International, with every home of the National Eisteddfod from 1861 to 2026 on a map and in a table.",
+     "Erthygl newydd am yr Eisteddfod, o ddwy gadair yr Arglwydd Rhys yn Aberteifi yn 1176 i Gaerfyrddin, Caerwys, y Gwyneddigion, Gorsedd Iolo, Llangollen 1858, y Gadair a’r Goron, yr Urdd ac Eisteddfod Ryngwladol Llangollen, gyda phob cartref i’r Eisteddfod Genedlaethol o 1861 hyd 2026 ar fap ac mewn tabl.",
+     "story-eisteddfod.html"),
     ("2026-11-18", "Twelve more saints of Wales, each with a page", "Deuddeg arall o seintiau Cymru, tudalen i bob un",
      "The first batch of pages for every saint of Wales: Cynog of Brycheiniog, Collen of Llangollen, Curig of Llangurig, Ursula of Llangwyryfon, Tegla of Llandegla, Twrog of Maentwrog, Tydecho of Mallwyd, Derfel Gadarn, Maelog, Ystyffan of Llansteffan, Gwynog of Llanwnog and Sulien of Corwen and Silian, with their families, churches, wells and feast days.",
      "Y swp cyntaf o dudalennau i bob un o seintiau Cymru: Cynog o Frycheiniog, Collen o Langollen, Curig o Langurig, Wrswla o Langwyryfon, Tegla o Landegla, Twrog o Faentwrog, Tydecho o Fallwyd, Derfel Gadarn, Maelog, Ystyffan o Lansteffan, Gwynog o Lanwnog a Sulien o Gorwen a Silian, gyda’u teuluoedd, eu heglwysi, eu ffynhonnau a’u dyddiau gŵyl.",
