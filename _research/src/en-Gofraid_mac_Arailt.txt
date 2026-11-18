@@ -1,3 +1,0 @@
-=== SOURCE: https://www.oxforddnb.com/display/10.1093/ref:odnb/9780198614128.001.0001/odnb-9780198614128-e-14344 FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F14344 FAILED HTTP Error 403: Forbidden

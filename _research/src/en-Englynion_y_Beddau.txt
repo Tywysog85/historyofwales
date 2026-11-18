@@ -1,5 +1,0 @@
-=== SOURCE: https://web.archive.org/web/20110716214513/http://www.proc.britac.ac.uk/cgi-bin/somsid.cgi?page=53p097&session=639851A&type=header FAILED skipped: web.archive.org keeps failing
-
-=== SOURCE: https://web.archive.org/web/20070321144234/http://www.rhs.ac.uk/bibl/wwwopac.exe FAILED skipped: web.archive.org keeps failing
-
-=== SOURCE: https://novadialetica.blogspot.com/2013/08/versos-dos-tumulos.html FAILED HTTP Error 429: Too Many Requests

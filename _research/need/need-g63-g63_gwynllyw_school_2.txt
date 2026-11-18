@@ -1,3 +1,0 @@
-=== SOURCE: https://www.estyn.gov.wales/provider/6784075 FAILED HTTP Error 404: Not Found
-
-=== SOURCE: https://web.archive.org/web/2021/https://www.estyn.gov.wales/system/files/2021-08/Inspection%20report%20Ysgol%20Gyfun%20Gwynllyw%202019.pdf FAILED Stream has ended unexpectedly

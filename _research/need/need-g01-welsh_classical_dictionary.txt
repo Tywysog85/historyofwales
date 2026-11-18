@@ -1,3 +1,0 @@
-=== SOURCE: https://www.library.wales/discover-learn/digital-exhibitions/printed-material/a-welsh-classical-dictionary FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://www.llyfrgell.cymru/fileadmin/docs_gwefan/new_structure/discover/digital_exhibitions/printed_material/welsh_classical_dictionary/01_intro.pdf FAILED HTTP Error 403: Forbidden

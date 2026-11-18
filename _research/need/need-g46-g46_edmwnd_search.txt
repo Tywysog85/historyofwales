@@ -1,2 +1,0 @@
-=== SOURCE: https://archive.org/advancedsearch.php?q=%22Dafydd+ab+Edmwnd%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=30&output=json
-{"responseHeader":{"status":0,"QTime":16,"params":{"query":"text:"Dafydd ab Edmwnd" OR text:"Dafydd ab Edmwnd" OR text__reviews:"Dafydd ab Edmwnd"","qin":""Dafydd ab Edmwnd"","fields":"identifier,title,year","wt":"json","rows":30,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}
