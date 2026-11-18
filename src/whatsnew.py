@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn", "Dŵr a’r cymoedd a foddwyd: o Efyrnwy a Chwm Elan i Gapel Celyn",
+     "A new long read on the Welsh valleys drowned for English cities: Llanwddyn under Lake Vyrnwy in 1888, the farms of Cwm Elan in 1904 and Capel Celyn in 1965, with new pages on the Cofiwch Dryweryn wall, Meic Stephens and James Mansergh, and a full life of Gwynfor Evans.",
+     "Erthygl newydd am gymoedd Cymru a foddwyd i ddinasoedd Lloegr: Llanwddyn dan Lyn Efyrnwy yn 1888, ffermydd Cwm Elan yn 1904 a Chapel Celyn yn 1965, gyda thudalennau newydd ar fur Cofiwch Dryweryn, Meic Stephens a James Mansergh, a hanes llawn bywyd Gwynfor Evans.",
+     "story-drowned-valleys.html"),
     ("2026-11-18", "The Welsh names of the mountains come home", "Enwau Cymraeg y mynyddoedd yn dod adref",
      "A new long read on how Yr Wyddfa, Eryri and Bannau Brycheiniog are being called by their own names again: the Historia Brittonum’s mountains of Eryri, the National Park votes of 2022 and 2023, the true names of Eryri’s lakes, and the names gathered from people’s memories.",
      "Darlleniad hir newydd ar sut y mae’r Wyddfa, Eryri a Bannau Brycheiniog yn cael eu galw wrth eu henwau eu hunain eto: mynyddoedd Eryri yn yr Historia Brittonum, pleidleisiau’r Parciau Cenedlaethol yn 2022 a 2023, enwau cywir llynnoedd Eryri, a’r enwau a gasglwyd o gof pobl.",

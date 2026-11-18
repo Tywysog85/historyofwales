@@ -729,6 +729,9 @@ EVENTS = sorted(EVENTS + _SVE, key=lambda ev: ev[1])
 # ---------- The Copper Kingdom (src/copper.py): copper bolts, the Parys pennies and the smoke trial ----------
 from copper import EVENTS as _CUE
 EVENTS = sorted(EVENTS + _CUE, key=lambda ev: ev[1])
+# ---------- Water and the drowned valleys (src/drowned.py): Llanwddyn 1888, the Elan Valley water 1904 ----------
+from drowned import EVENTS as _DRVE
+EVENTS = sorted(EVENTS + _DRVE, key=lambda ev: ev[1])
 
 # ---------- The Druids (src/druids.py) ----------
 from druids import EVENTS as _DRE
