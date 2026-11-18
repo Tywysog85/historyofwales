@@ -1,0 +1,5 @@
+=== SOURCE: https://www.lboro.ac.uk/anniversary/pages/history.html FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.paralympicheritage.org.uk/seoul-1988-paralympic-summer-games FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.paralympicheritage.org.uk/athens-2004-paralympic-summer-games FAILED HTTP Error 404: Not Found

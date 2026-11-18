@@ -1,0 +1,85 @@
+=== SOURCE: https://coflein.gov.uk/en/site/33177
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/33177)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Trellech Village;Medieval Borough
+Details
+Images
+Related Sites
+Related Archives
+Title Trellech Village;Medieval Borough
+NPRN 33177
+Map Reference SO50NW
+Grid Reference SO5006005410
+Unitary (Local) Authority Monmouthshire
+Old County Monmouthshire
+Type Of Site TOWN
+Period Medieval, Post Medieval
+Loading Map
+Description Trellech was one of the major towns of medieval Wales, the remains of which have been subject to many excavations (see below). It is most likely that the town was established for the exploitation of local supplies of iron ore and charcoal. Trellech was largely destroyed in 1291, as a result of a raid following a dispute over alleged deer poaching. The Black Death struck in 1340 and again in 1350. Attacks by Owain Glyndwr in the early 1400s further reduced the prosperity of Trellech. Trellech had 378 burgages in 1288, declining through the 14th century and unincorcorated by the 17th century.
+(source:Soulsby 1982 (Monmouth Antiquary 4.3-4 (1981-2)), 41-4)
+The archaeologically investigated areas of the medieval and later town include:
+Area W of church (Nprn15514)
+Area S of village (Nprn300132).
+Associated with:
+Motte/castle (Nprn306480)
+Church (Nprn220997)
+Churchyard cross (Nprn306508)
+Possibly associated with Well (Nprn32405)
+Harold's Stones (Nprn221159)
+Fishponds (Nprn400331)
+Possibly associated with cross (Nprn306488).
+For medieval park see Nprn300337.
+RCAHMW AP945063/46-52; 965072/42-9
+J.Wiles 07.05.04
+
+=== SOURCE: https://coflein.gov.uk/en/site/306480
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/306480)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Tump Terret
+Details
+Images
+Related Sites
+Related Archives
+Title Tump Terret
+NPRN 306480
+Map Reference SO40NE
+Grid Reference SO4998005350
+Unitary (Local) Authority Monmouthshire
+Old County Monmouthshire
+Type Of Site MOTTE
+Period Post Medieval, Medieval
+Loading Map
+Description Tump Terret is a ditched mound, c.36m in diameter and 5.5m high, with the remains of counterscarp to the south. The Castle is mentioned in 1231, and referred to as 'site of' in 1306.
+A geophysical survey in the area of the motte indicated the presence of structural remains in the area of the bailey enclosure to the north and north-east. Structural features on the motte-top are thought to relate to a nineteenth-centuryth century summer house (Soulsby 1982 (Monmouth Antiquary 4.3-4), 41).
+The presence of Court Farm to the south (Nprn43389), may indicate a further enclosure in this area.
+Associated with:
+Trelleck medieval and later borough (Nprn33177).
+Sources:
+Os495card; SO40NE8).
+Hamilton (2002), Archaeology in Wales vol.42, p.143-5.
+Soulsby (1982), Monmouth Antiquary 4.3-4, p.41
+J.Wiles 18.09.02

@@ -1,0 +1,13 @@
+=== SOURCE: https://www.newport.gov.uk/en/Leisure-Tourism/Attractions/Caerleon/Caerleon.aspx
+TITLE: Our city | Newport City Council
+(opened as https://www.newport.gov.uk/our-city)
+Our city
+In this section
+Local statistics
+Our history
+See and do
+Placemaking
+Service updates
+There are currently no updates
+
+=== SOURCE: https://www.visionofbritain.org.uk/travellers/Cambrensis_Tour/7 FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>

@@ -1,0 +1,3 @@
+=== SOURCE: https://www.cardiff.ac.uk/martinevans FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://alumni.christs.cam.ac.uk/martin-evans FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'alumni.christs.cam.ac.uk'. (_ssl.c:1010)>
