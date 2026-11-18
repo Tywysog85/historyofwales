@@ -1,0 +1,161 @@
+"""Proper sources replacing the old Wikipedia chips (Ifan, 17 Nov 2026), group g38: src/event_long_saints.py and src/event_long_today_a.py."""
+CITES = {}
+
+_LLOYD = ("J. E. Lloyd, History of Wales", "J. E. Lloyd, History of Wales")
+_LLOYD_BY = ("John Edward Lloyd (London, 1911)", "John Edward Lloyd (Llundain, 1911)")
+_LLOYD1 = "https://archive.org/stream/historyofwalesfr01lloyuoft/historyofwalesfr01lloyuoft_djvu.txt"
+
+# ---------- Rome lets go ----------
+CITES["g38-zosimus6"] = dict(short=("Zosimus, New History", "Zosimus, New History"),
+    t="Zosimus, New History, book 6 (London: Green and Chaplin, 1814)",
+    by=("Zosimus, translated 1814 (tertullian.org)", "Zosimus, cyfieithiad 1814 (tertullian.org)"),
+    note=("The troops in Britain raised up Marcus, then Gratian, and after them Constantine, who ‘crossed over from Britain’ to Gaul; then the Britons, ‘living no longer under the Roman laws but as they themselves pleased’, ‘took up arms’ for their own protection and freed their cities from the barbarians who besieged them; and Honorius sent ‘letters to the cities of Britain, counselling them to be watchful of their own security’.",
+          "Cododd y milwyr ym Mhrydain Marcus, yna Gratian, ac ar eu hôl Gystennin, a groesodd o Brydain i Âl; yna, gan fyw ‘nid mwyach dan gyfreithiau Rhufain ond fel y mynnent eu hunain’, cododd y Brythoniaid arfau i’w hamddiffyn eu hunain a rhyddhau eu dinasoedd rhag y barbariaid a oedd yn gwarchae arnynt; ac anfonodd Honorius lythyrau at ddinasoedd Prydain yn eu cynghori i wylio dros eu diogelwch eu hunain."),
+    url="https://www.tertullian.org/fathers/zosimus06_book6.htm", lang="en")
+CITES["g38-lloyd-410"] = dict(short=_LLOYD,
+    t="A History of Wales from the Earliest Times to the Edwardian Conquest, vol. I, chapter IV, §1, ‘Britain lost to the Empire’, pp. 91–95",
+    by=_LLOYD_BY,
+    note=("In 406 the garrison of Britain found itself cut off from Rome; Marcus, Gratian and Constantine were made emperor within a few months, and Constantine ‘led his troops across the Channel’ and held a position in Gaul until 411; his was ‘the last’ army ‘which held the province for Rome’; the Britons made their own military arrangements and dismissed the Roman officers, and with the letter in which Honorius ‘in 410 exhorted them to strenuous self-defence’ Roman rule in Britain was ‘for all practical purposes’ at an end.",
+          "Yn 406 cafodd garsiwn Prydain ei dorri i ffwrdd oddi wrth Rufain; gwnaed Marcus, Gratian a Chystennin yn ymerawdwyr o fewn ychydig fisoedd, ac arweiniodd Cystennin ei filwyr dros y Sianel a dal ei afael yng Ngâl hyd 411; ei fyddin ef oedd yr olaf i ddal y dalaith dros Rufain; trefnodd y Brythoniaid eu hamddiffyn eu hunain a diswyddo swyddogion Rhufain, a chyda’r llythyr y bu i Honorius yn 410 eu hannog ynddo i’w hamddiffyn eu hunain yn egnïol, roedd rheolaeth Rhufain ym Mhrydain ar ben i bob pwrpas."),
+    url=_LLOYD1, lang="en")
+CITES["g38-gildas-18"] = dict(short=("Gildas, On the Ruin of Britain", "Gildas, De Excidio Britanniae"),
+    t="Gildas, The Ruin of Britain, section 18, translated by Hugh Williams (Cymmrodorion Record Series, 1899)",
+    by=("Gildas, translated by Hugh Williams (tertullian.org)", "Gildas, cyfieithiad Hugh Williams (tertullian.org)"),
+    note=("‘The Romans, therefore, declare to our country that they could not be troubled too frequently by arduous expeditions of that kind’; ‘they urge the Britons, rather, to accustom themselves to arms, and fight bravely, so as to save with all their might their land, property, wives, children, and, what is greater than these, their liberty and life’.",
+          "Mae’r Rhufeiniaid yn datgan i’n gwlad na ellid eu poeni’n rhy aml gan ymgyrchoedd mor llafurus; maent yn annog y Brythoniaid yn hytrach i ymgyfarwyddo ag arfau ac ymladd yn ddewr, er mwyn achub â’u holl nerth eu tir, eu heiddo, eu gwragedd, eu plant, ac, yn fwy na’r rhain, eu rhyddid a’u bywyd."),
+    url="https://www.tertullian.org/fathers/gildas_02_ruin_of_britain.htm", lang="en")
+
+# ---------- Pelagius ----------
+CITES["g38-ce-pelagius"] = dict(short=("Catholic Encyclopedia", "Catholic Encyclopedia"),
+    t="Pelagius and Pelagianism",
+    by=("Joseph Pohle, The Catholic Encyclopedia, vol. 11 (New York, 1911), New Advent", "Joseph Pohle, The Catholic Encyclopedia, cyf. 11 (Efrog Newydd, 1911), New Advent"),
+    note=("Augustine, Orosius, Prosper and Marius Mercator give Britain as his country, and he was called Brito or Britannicus; Jerome mocked him as a ‘Scot’ (the Scots of those days were the Irish) ‘stuffed with Scottish porridge’; in Rome he had a name for austerity and Augustine called him ‘a saintly man’; in December 415 a synod of fourteen bishops at Diospolis, the ancient Lydda, heard him and discharged him, when he said he needed the help of God, meaning the grace of creation; in 418 the African bishops pressed Pope Zosimus, the Council of Carthage of 1 May 418 condemned Pelagianism, the emperor Honorius banished the Pelagians from the cities of Italy, and Zosimus condemned the two leaders in his Tractoria; about 429 a Gaulish synod sent Germanus of Auxerre and Lupus of Troyes to Britain against the heresy.",
+          "Mae Awstin, Orosius, Prosper a Marius Mercator yn rhoi Prydain yn wlad iddo, a gelwid ef yn Brito neu Britannicus; gwawdiodd Jerôm ef fel ‘Scot’ (Gwyddyl oedd Scotiaid y dyddiau hynny) ‘yn llawn uwd Scotaidd’; yn Rhufain roedd ganddo enw am lymder buchedd a galwodd Awstin ef yn ‘ŵr sanctaidd’; ym mis Rhagfyr 415 gwrandawodd synod o bedwar ar ddeg o esgobion yn Diospolis, yr hen Lydda, arno a’i ryddhau, pan ddywedodd fod angen cymorth Duw arno, gan olygu gras y creu; yn 418 pwysodd esgobion Affrica ar y Pab Zosimus, condemniodd Cyngor Carthago 1 Mai 418 Belagiaeth, alltudiodd yr ymerawdwr Honorius y Pelagiaid o ddinasoedd yr Eidal, a chondemniodd Zosimus y ddau arweinydd yn ei Tractoria; tua 429 anfonodd synod yng Ngâl Garmon o Auxerre a Lupus o Troyes i Brydain yn erbyn yr heresi."),
+    url="https://www.newadvent.org/cathen/11604a.htm", lang="en")
+CITES["g38-bbc-pelagius"] = dict(short=("BBC Radio 4, In Our Time", "BBC Radio 4, In Our Time"),
+    t="In Our Time: The Pelagian Controversy (21 April 2011)",
+    by=("BBC Radio 4, Melvyn Bragg with Martin Palmer, Caroline Humfress and John Milbank", "BBC Radio 4, Melvyn Bragg gyda Martin Palmer, Caroline Humfress a John Milbank"),
+    note=("In the late fourth century a British monk, Pelagius, travelled to Rome, where he became a theologian and teacher, ‘revered for his learning and ascetic lifestyle’; he believed that mankind was not inherently depraved and disputed the necessity of original sin; his most prominent opponent was Augustine of Hippo, and the dispute ended in his condemnation.",
+          "Ar ddiwedd y bedwaredd ganrif teithiodd mynach o Frython, Pelagius, i Rufain, lle daeth yn ddiwinydd ac athro a berchid am ei ddysg a’i fuchedd lem; credai nad oedd dynolryw yn llygredig o’i hanfod a gwadai fod pechod gwreiddiol yn anghenraid; Awstin o Hippo oedd ei wrthwynebydd amlycaf, a daeth y ddadl i ben â’i gondemnio."),
+    url="https://www.bbc.co.uk/programmes/b010dstl", lang="en")
+
+# ---------- The Alleluia victory ----------
+_LBS = ("Lives of the British Saints", "Lives of the British Saints")
+_LBS_BY = ("S. Baring-Gould and J. Fisher (London, Honourable Society of Cymmrodorion, 1907–1913)", "S. Baring-Gould a J. Fisher (Llundain, Anrhydeddus Gymdeithas y Cymmrodorion, 1907–1913)")
+CITES["g38-bg-germanus"] = dict(short=_LBS,
+    t="The Lives of the British Saints, vol. III, pp. 52–68: S. Germanus of Auxerre, and S. Germanus, Bishop of Man",
+    by=_LBS_BY,
+    note=("Constantius, who wrote the Life of Germanus, was a friend of Sidonius Apollinaris and is last named in a letter of 480; his Life was dedicated to Censurius, bishop of Auxerre from 472 to 502. ‘The site of this bloodless victory is supposed to have been Maes Garmon, near Mold in Flintshire.’ The authors hold that the Welsh Garmon was a second Germanus, ‘an Armorican by birth, who died as first Bishop of the Isle of Man’, and that the churches of Llanarmon and Bettws Garmon in Caernarfonshire, the Llanarmons of Denbighshire and Capel Garmon belong to him.",
+          "Roedd Constantius, a ysgrifennodd Fuchedd Garmon, yn gyfaill i Sidonius Apollinaris ac fe’i henwir am y tro olaf mewn llythyr o 480; cyflwynwyd ei Fuchedd i Censurius, esgob Auxerre o 472 hyd 502. ‘Tybir mai Maes Garmon, ger yr Wyddgrug yn Sir y Fflint, oedd safle’r fuddugoliaeth ddi-waed hon.’ Mae’r awduron yn dal mai ail Germanus oedd Garmon y Cymry, ‘Llydawr o’i enedigaeth, a fu farw’n esgob cyntaf Ynys Manaw’, ac mai iddo ef y perthyn eglwysi Llanarmon a Betws Garmon yn Sir Gaernarfon, Llanarmoniaid Sir Ddinbych a Chapel Garmon."),
+    url="https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt", lang="en")
+CITES["g38-constantius"] = dict(short=("Constantius, Life of Germanus", "Constantius, Buchedd Garmon"),
+    t="Constantius of Lyon, The Life of St Germanus of Auxerre, chapters 12–18 and 24 (excerpts, translated in T. Noble and T. Head, Soldiers of Christ, 1994)",
+    by=("Constantius of Lyon, on Vortigern Studies", "Constantius o Lyon, ar Vortigern Studies"),
+    note=("A synod of bishops in Gaul chose Germanus and Lupus to go to Britain against the Pelagian heresy; when the heresy had been stamped out, ‘the bishops visited the shrine of the blessed martyr Alban, to give thanks to God through him’; then ‘the Saxons and the Picts had joined forces to make war upon the Britons’, and ‘the bishops three times chanted the Alleluia’, the army repeated it, and the enemy fled; ‘the intercession of Alban the Martyr’ gave them a calm voyage home.",
+          "Dewisodd synod o esgobion yng Ngâl Garmon a Lupus i fynd i Brydain yn erbyn heresi Pelagius; wedi diddymu’r heresi, ymwelodd yr esgobion â chysegrfa’r merthyr bendigaid Alban i ddiolch i Dduw drwyddo; yna ymunodd y Saeson a’r Pictiaid i ryfela yn erbyn y Brythoniaid, a llafarganodd yr esgobion yr Haleliwia dair gwaith, ailadroddodd y fyddin hi, a ffodd y gelyn; rhoddodd eiriolaeth Alban y Merthyr fordaith dawel adref iddynt."),
+    url="https://www.vortigernstudies.org.uk/artsou/constex.htm", lang="en")
+
+# ---------- Patrick goes to Ireland ----------
+CITES["g38-bbc-banwen"] = dict(short=("BBC News, 2015", "BBC News, 2015"),
+    t="Was St Patrick, patron saint of Ireland, a Welshman? (17 March 2015)",
+    by=("Lucy Ballinger, BBC Wales News", "Lucy Ballinger, BBC Wales News"),
+    note=("Patrick is believed to have come from Bannavem Taburniae, ‘which could be Banwen in Neath Port Talbot’, where a service is held in his honour every year beside a stone set up in 2004; his father Calpurnius was a decurion and a church deacon, his grandfather Potitus a priest, and he lived in a villa with servants; some say he trained at Llantwit Major, founded about 500 by Illtud and ‘believed to be Britain’s earliest centre of learning’.",
+          "Credir i Badrig ddod o Bannavem Taburniae, a allai fod yn Fanwen yng Nghastell-nedd Port Talbot, lle cynhelir gwasanaeth er cof amdano bob blwyddyn wrth garreg a osodwyd yn 2004; roedd ei dad Calpurnius yn ddecurion ac yn ddiacon yn yr eglwys, ei daid Potitus yn offeiriad, a bu’n byw mewn fila gyda gweision; dywed rhai iddo gael ei hyfforddi yn Llanilltud Fawr, a sefydlwyd tua 500 gan Illtud ac y credir mai hi oedd canolfan ddysg gynharaf Prydain."),
+    url="https://www.bbc.co.uk/news/uk-wales-31912199", lang="en")
+CITES["g38-coroticus"] = dict(short=("Patrick, Letter to Coroticus", "Padrig, Llythyr at Coroticus"),
+    t="Letter to the soldiers of Coroticus, sections 1–3 (English translation, Royal Irish Academy)",
+    by=("Saint Patrick’s Confessio, Royal Irish Academy (confessio.ie)", "Saint Patrick’s Confessio, Academi Frenhinol Iwerddon (confessio.ie)"),
+    note=("‘I declare that I, Patrick, – an unlearned sinner indeed – have been established a bishop in Ireland’; ‘the newly baptised and anointed were dressed in white robes’ when the soldiers of Coroticus slew them, and the next day he sent a letter ‘by a holy priest (whom I had taught from infancy), with clerics’.",
+          "‘Datganaf i mi, Padrig – pechadur annysgedig yn wir – gael fy sefydlu’n esgob yn Iwerddon’; roedd y rhai newydd eu bedyddio a’u heneinio wedi’u gwisgo mewn gwyn pan laddodd milwyr Coroticus hwy, a thrannoeth anfonodd lythyr gydag offeiriad sanctaidd (a ddysgodd ef o’i fabandod), ynghyd â chlerigwyr."),
+    url="https://www.confessio.ie/etexts/epistola_english", lang="en")
+CITES["g38-ce-patrick"] = dict(short=("Catholic Encyclopedia", "Catholic Encyclopedia"),
+    t="St. Patrick",
+    by=("Patrick Francis Cardinal Moran, The Catholic Encyclopedia, vol. 11 (New York, 1911), New Advent", "Y Cardinal Patrick Francis Moran, The Catholic Encyclopedia, cyf. 11 (Efrog Newydd, 1911), New Advent"),
+    note=("Palladius had received the Irish mission before Patrick; Patrick came to Ireland, the article reckons, in 433; ‘in 444 a site for a church was granted at Armagh’, and Patrick chose the hill on which the old cathedral of Armagh stands; he founded churches and ‘ordained persons of every grade’; at Tara he ‘is said to have plucked a shamrock from the sward’ to explain the Trinity; he died at Saul on 17 March, 493, ‘some sources say 460 or 461’.",
+          "Roedd Palladius wedi derbyn y genhadaeth i Iwerddon cyn Padrig; daeth Padrig i Iwerddon, yn ôl yr erthygl, yn 433; ‘yn 444 rhoddwyd safle i eglwys yn Armagh’, a dewisodd Padrig y bryn y saif hen eglwys gadeiriol Armagh arno; sefydlodd eglwysi ac urddo pobl o bob gradd; yn Tara dywedir iddo dynnu meillionen o’r glaswellt i egluro’r Drindod; bu farw yn Saul ar 17 Mawrth 493, ‘dywed rhai ffynonellau 460 neu 461’."),
+    url="https://www.newadvent.org/cathen/11554a.htm", lang="en")
+
+# ---------- Brychan; Riothamus ----------
+CITES["g38-bg-brychan"] = dict(short=_LBS,
+    t="The Lives of the British Saints, vol. I, pp. 303–321: S. Brychan",
+    by=_LBS_BY,
+    note=("A legend of Saint Nectan found at Hartland in north Devon lists twenty-four children of Brychan, all of whom, it says, became saints and lived as hermits in Devon and Cornwall; the authors take Merewenna and Morwenna to be one saint, ‘patroness of Marhamchurch and of Morwenstow’.",
+          "Mae chwedl am Sant Nectan a gafwyd yn Hartland yng ngogledd Dyfnaint yn rhestru pedwar ar hugain o blant Brychan, a ddaeth i gyd, meddai, yn seintiau a fu’n byw fel meudwyaid yn Nyfnaint a Chernyw; mae’r awduron yn cymryd mai’r un sant oedd Merewenna a Morwenna, ‘nawddsant Marhamchurch a Morwenstow’."),
+    url="https://archive.org/stream/livesofbritishsa01bariuoft/livesofbritishsa01bariuoft_djvu.txt", lang="en")
+CITES["g38-gregory-2-18"] = dict(short=("Gregory of Tours, II.18", "Gregory o Tours, II.18"),
+    t="History of the Franks, book II, chapter 18 (translated by Ernest Brehaut, 1916)",
+    by=("Gregory of Tours, Internet Medieval Sourcebook, Fordham University", "Gregory o Tours, Internet Medieval Sourcebook, Prifysgol Fordham"),
+    note=("‘The Britanni were driven from Bourges by the Goths, and many were slain at the village of Déols.’",
+          "Gyrrwyd y Brythoniaid o Bourges gan y Gothiaid, a lladdwyd llawer ym mhentref Déols."),
+    url="https://sourcebooks.fordham.edu/basis/gregory-hist.asp", lang="en")
+
+# ---------- Saint Dyfrig ----------
+CITES["g38-life-dubricius"] = dict(short=("Book of Llandaf, Life of Dubricius", "Llyfr Llandaf, Buchedd Dyfrig"),
+    t="The Life of St. Dubricius, from the Book of Llandaf (Liber Landavensis), chapters I–III, in the translation of W. J. Rees (1840)",
+    by=("Book of Llandaf, on Mary Jones’s Celtic Literature Collective", "Llyfr Llandaf, ar Celtic Literature Collective Mary Jones"),
+    note=("Pebiau, king of Ergyng, tried to drown and then to burn his daughter Eurddil when he found her with child, but she was found holding her son at Madle; the king embraced the infant, and at his touch was healed of ‘the incurable disease’ that made him foam at the mouth, and ‘he who at first was as a roaring lion, was now turned to a lamb’; Dubricius grew famous for learning, and scholars came to him, ‘particularly St. Teilo, Samson his disciple’ and many more; he kept two thousand clergy for seven years at Henllan on the Wye, and then founded his house at Mochros.",
+          "Ceisiodd Pebiau, brenin Ergyng, foddi ac yna losgi ei ferch Eurddil pan gafodd hi’n feichiog, ond fe’i cafwyd yn dal ei mab ym Madle; cofleidiodd y brenin y baban, ac wrth ei gyffyrddiad fe’i hiachawyd o’r clefyd anwelladwy a wnâi iddo ewynnu o’i enau, a throdd ‘yr hwn a fu fel llew rhuadwy yn oen’; daeth Dyfrig yn enwog am ei ddysg, a deuai ysgolheigion ato, ‘yn enwedig Teilo Sant, Samson ei ddisgybl’ a llawer eraill; cadwodd ddwy fil o glerigwyr am saith mlynedd yn Henllan ar lan Gwy, ac yna sefydlodd ei dŷ ym Mochros."),
+    url="https://www.maryjones.us/ctexts/dubricius.html", lang="en")
+CITES["g38-geoffrey-9-1"] = dict(short=("Geoffrey of Monmouth", "Sieffre o Fynwy"),
+    t="Histories of the Kings of Britain, book IX, chapter 1 (translated by Sebastian Evans, 1904)",
+    by=("Geoffrey of Monmouth, Everyman edition", "Sieffre o Fynwy, argraffiad Everyman"),
+    note=("After the death of Uther Pendragon the barons of Britain came to Silchester and urged ‘Dubricius, Archbishop of the City of Legions, that he should crown as king Arthur, the late King’s son’; ‘Dubricius therefore … assembled the other prelates, and did invest Arthur with the crown of the realm’, when Arthur ‘was a youth of fifteen years’.",
+          "Wedi marw Uthr Bendragon daeth barwniaid Prydain i Silchester a phwyso ar Ddyfrig, archesgob Dinas y Llengoedd, i goroni Arthur, mab y diweddar frenin, yn frenin; felly casglodd Dyfrig y prelatiaid eraill a gosod coron y deyrnas ar Arthur, pan oedd Arthur yn llanc pymtheg oed."),
+    url="https://archive.org/stream/geoffreyofmonmou00geofuoft/geoffreyofmonmou00geofuoft_djvu.txt", lang="en")
+CITES["g38-ce-dubricius"] = dict(short=("Catholic Encyclopedia", "Catholic Encyclopedia"),
+    t="St. Dubric (Dyfrig, Dubricius)",
+    by=("Leslie Toke, The Catholic Encyclopedia, vol. 5 (New York, 1909), New Advent", "Leslie Toke, The Catholic Encyclopedia, cyf. 5 (Efrog Newydd, 1909), New Advent"),
+    note=("‘He is usually represented holding two crosiers, which signify his jurisdiction over the Sees of Caerleon and Llandaff’; he is first named in a tenth-century manuscript of the Annales Cambriae; he retired to Bardsey and was buried there, and his body was translated by Urban, bishop of Llandaff, to a tomb in the cathedral.",
+          "‘Fe’i dangosir fel arfer yn dal dwy ffon fagl, sy’n arwyddo ei awdurdod dros esgobaethau Caerllion a Llandaf’; fe’i henwir gyntaf mewn llawysgrif o’r ddegfed ganrif o’r Annales Cambriae; ymneilltuodd i Enlli a’i gladdu yno, a symudwyd ei gorff gan Urban, esgob Llandaf, i feddrod yn yr eglwys gadeiriol."),
+    url="https://www.newadvent.org/cathen/05179a.htm", lang="en")
+CITES["g38-geoffrey-9-3"] = dict(short=("Geoffrey of Monmouth", "Sieffre o Fynwy"),
+    t="Histories of the Kings of Britain, book IX, chapters 3–4 (translated by Sebastian Evans, 1904)",
+    by=("Geoffrey of Monmouth, Everyman edition", "Sieffre o Fynwy, argraffiad Everyman"),
+    note=("The Saxons broke their covenant, landed at Totnes, ‘made for the country about Bath and besieged that city’; Arthur hurried south to raise the siege, and before the battle in Somerset ‘the holy Dubric, Archbishop of the City of Legions’ blessed the army from the top of a hill, and Arthur armed himself with his shield Priwen and his sword Caliburn.",
+          "Torrodd y Saeson eu cyfamod, glanio yn Totnes, a mynd am gyffiniau Caerfaddon a gwarchae ar y ddinas honno; brysiodd Arthur tua’r de i godi’r gwarchae, a chyn y frwydr yng Ngwlad yr Haf bendithiodd Dyfrig sanctaidd, archesgob Dinas y Llengoedd, y fyddin o ben bryn, ac arfogodd Arthur ei hun â’i darian Prydwen a’i gleddyf Caledfwlch."),
+    url="https://archive.org/stream/geoffreyofmonmou00geofuoft/geoffreyofmonmou00geofuoft_djvu.txt", lang="en")
+
+# ---------- The school of Illtud ----------
+CITES["g38-bg-illtud"] = dict(short=_LBS, t="The Lives of the British Saints, vol. III, pp. 303–317: S. Illtyd, Abbot, Confessor",
+    by=_LBS_BY,
+    note=("The only Life of Illtud, written after 1107 and before Geoffrey of Monmouth, makes him a soldier and the cousin of King Arthur, and ‘Illtyd is frequently called in Welsh Illtyd Farchog, i.e. the Knight’; he had as scholars Samson, Paul of Léon, Gildas and David; the cross at Llantwit raised by Samson for his soul names ILTUTI, and belongs to a century or two after him; ‘the day on which Illtyd died was November 6’.",
+          "Mae’r unig Fuchedd i Illtud, a ysgrifennwyd ar ôl 1107 a chyn Sieffre o Fynwy, yn ei wneud yn filwr ac yn gefnder i’r Brenin Arthur, a ‘gelwir Illtud yn aml yn Gymraeg yn Illtud Farchog’; roedd Samson, Pol o Léon, Gildas a Dewi yn ddisgyblion iddo; mae’r groes yn Llanilltud a gododd Samson er mwyn ei enaid yn enwi ILTUTI, ac mae’n perthyn i ganrif neu ddwy ar ei ôl; 6 Tachwedd oedd dydd ei farw."),
+    url="https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt", lang="en")
+
+# ---------- Gildas writes ----------
+CITES["g38-bg-gildas"] = dict(short=_LBS, t="The Lives of the British Saints, vol. III, pp. 81–130: S. Gildas, Abbot, Confessor",
+    by=_LBS_BY,
+    note=("Gildas was born in Arecluta, ‘the country on the Clyde’, the son of Caw; besides the Life by Caradog there is a Life by a monk of Rhuys; he was a pupil of Illtud with Samson and Paul, and the Rhuys Life says he went to other schools besides; he settled at Rhuys in Brittany and was its abbot; the authors date his death to 570.",
+          "Ganed Gildas yn Arecluta, ‘y wlad ar afon Clud’, yn fab i Caw; yn ogystal â’r Fuchedd gan Garadog mae Buchedd gan fynach o Rhuys; roedd yn ddisgybl i Illtud gyda Samson a Pol, a dywed Buchedd Rhuys iddo fynd i ysgolion eraill hefyd; ymsefydlodd yn Rhuys yn Llydaw a bu’n abad yno; mae’r awduron yn dyddio ei farw i 570."),
+    url="https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt", lang="en")
+CITES["g38-lloyd-gildasmss"] = dict(short=_LLOYD, t="A History of Wales from the Earliest Times to the Edwardian Conquest, vol. I, note to chapter V § ii: MSS. and Editions of Gildas (pp. 160–161)",
+    by=_LLOYD_BY,
+    note=("Of the surviving manuscripts of Gildas ‘the most important is Cottonian MS. Vitellius A. vi.’, from St Augustine’s abbey, Canterbury, ‘written in the eleventh century’; ‘the first editor of Gildas was the Italian Polydore Vergil’, whose edition ‘appeared in 1525’.",
+          "O lawysgrifau Gildas sydd wedi goroesi, y bwysicaf yw llawysgrif Cotton Vitellius A. vi., o abaty Awstin Sant, Caergaint, a ysgrifennwyd yn yr unfed ganrif ar ddeg; yr Eidalwr Polydore Vergil oedd golygydd cyntaf Gildas, a daeth ei argraffiad allan yn 1525."),
+    url=_LLOYD1, lang="en")
+CITES["g38-gildas-kings"] = dict(short=("Gildas, On the Ruin of Britain", "Gildas, Ar Ddinistr Prydain"),
+    t="Gildas, The Ruin of Britain, sections 28–36, translated by Hugh Williams (Cymmrodorion Record Series, 1899)",
+    by=("Gildas, on tertullian.org", "Gildas, ar tertullian.org"),
+    note=("Gildas speaks in turn to five kings of his day: Constantine, Aurelius Caninus, Vortipor of the Demetae (Dyfed), Cuneglasus and Maglocunus, ‘the island dragon’, and then calls them together ‘the above-named … five’.",
+          "Mae Gildas yn annerch pum brenin ei ddydd yn eu tro: Cystennin, Aurelius Caninus, Gwrthefyr o’r Demetae (Dyfed), Cynlas a Maelgwn, ‘draig yr ynys’, ac yna’n eu galw ynghyd ‘y pump a enwyd uchod’."),
+    url="https://www.tertullian.org/fathers/gildas_02_ruin_of_britain.htm", lang="en")
+
+# ---------- Samson sails to Brittany ----------
+CITES["g38-bg-samson"] = dict(short=_LBS, t="The Lives of the British Saints, vol. IV, pp. 130–170: S. Samson, Bishop, Confessor",
+    by=_LBS_BY,
+    note=("Samson crossed from Cornwall and made his headquarters at Dol, ‘so named from its meadows’, about 544, and Teilo visited him there in 547; from Dol he ruled over the Channel Islands and preached in Guernsey; he signed the decrees of a council at Paris, which Maassen dates between 556 and 573; he died about 565, on 28 July; the cathedral at Dol keeps his well and windows showing him sailing to Armorica and presiding at the council; a legend makes him one of the Seven Saints of Brittany; Athelstan in 933 dedicated the abbey of Milton Abbas in Dorset to SS. Mary, Michael, Samson and Branwaladr, having acquired their relics.",
+          "Croesodd Samson o Gernyw a gwneud ei bencadlys yn Dol, a enwyd felly oherwydd ei dolydd, tua 544, ac ymwelodd Teilo ag ef yno yn 547; o Dol bu ganddo awdurdod dros Ynysoedd y Sianel a phregethodd yn Ynys y Garn; llofnododd ddeddfau cyngor ym Mharis, a ddyddir gan Maassen rhwng 556 a 573; bu farw tua 565, ar 28 Gorffennaf; mae’r eglwys gadeiriol yn Dol yn cadw ei ffynnon a ffenestri sy’n ei ddangos yn hwylio i Lydaw ac yn llywyddu’r cyngor; mae chwedl yn ei wneud yn un o Saith Sant Llydaw; yn 933 cysegrodd Athelstan abaty Milton Abbas yn Dorset i Fair, Mihangel, Samson a Branwaladr, wedi iddo gael eu creiriau."),
+    url="https://archive.org/stream/livesofbritishsa04bariuoft/livesofbritishsa04bariuoft_djvu.txt", lang="en")
+
+# ---------- Cadog at Llancarfan ----------
+CITES["g38-bg-cadog"] = dict(short=_LBS, t="The Lives of the British Saints, vol. II, pp. 14–42: S. Cadoc or Catwg, Abbot, Bishop, Martyr",
+    by=_LBS_BY,
+    note=("The one full Life of Cadog was written by Lifris, son of Bishop Herwald and ‘Archdeacon of Glamorgan and Master of S. Cadoc of Llancarfan’; as a boy Cadog was taught by Tathan at Caerwent ‘in Donatus and Priscian, and other arts’ for twelve years; he studied three years in Ireland; in Brittany he settled on an island in the lagoon entered by the Passage of Etel; the authors’ tentative reckoning has him born about 497 and founding Llancarfan about 518.",
+          "Ysgrifennwyd yr unig Fuchedd lawn i Gadog gan Lifris, mab yr Esgob Herwald, ‘Archddiacon Morgannwg a Meistr Cadog Sant yn Llancarfan’; yn fachgen dysgwyd Cadog gan Dathan yng Nghaerwent ‘yn Donatus a Priscian, a chelfyddydau eraill’ am ddeuddeng mlynedd; astudiodd dair blynedd yn Iwerddon; yn Llydaw ymsefydlodd ar ynys yn y morlyn y deuir iddo drwy Fwlch Etel; yn ôl cyfrif petrus yr awduron fe’i ganed tua 497 a sefydlodd Lancarfan tua 518."),
+    url="https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt", lang="en")
+CITES["g38-bbc-llancarfan"] = dict(short=("BBC News, 2013", "BBC News, 2013"),
+    t="15th Century paintings unveiled to public in Llancarfan (13 December 2013)",
+    by=("Carwyn Jones, BBC News Wales", "Carwyn Jones, BBC News Wales"),
+    note=("Rare fifteenth-century paintings at St Cadoc’s, Llancarfan, found by experts brought in to look into a thin red line of paint on the wall, were being unveiled to the public; they include a huge wall painting of St George and the Dragon and a fresco of the Seven Deadly Sins.",
+          "Roedd paentiadau prin o’r bymthegfed ganrif yn Eglwys Cadog, Llancarfan, a gafwyd gan arbenigwyr a ddaeth i ymchwilio i linell denau goch o baent ar y wal, yn cael eu dadorchuddio i’r cyhoedd; yn eu plith mae paentiad mawr o Sain Siôr a’r Ddraig a ffresgo o’r Saith Pechod Marwol."),
+    url="https://www.bbc.co.uk/news/av/uk-wales-25374914", lang="en")

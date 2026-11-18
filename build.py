@@ -2894,6 +2894,7 @@ def text_page(i):
     listen = LSN.page_player("text", t["id"], t["en"], t["cy"], t["sumEn"], t["sumCy"], pg["pEn"], pg["pCy"], e)   # nothing until it is recorded
     btns = " ".join(f'<a class="btn" href="{u}">{bi(a, c)} →</a>' for u, a, c in pg.get("links", []))
     btns += f' <a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a>'
+    btns = LIB.read_btn(f'text-{t["id"]}.html') + btns   # the text printed in full in the library (src/library.py)
     body = (f'<section class="article"><div class="wrap narrow">{where}{alt}{listen}'
             f'<div class="story prose l-en" lang="en">{prose(pg["pEn"], figs=WT.FIGS, hids=ids)}</div>'
             f'<div class="story prose l-cy" lang="cy">{prose(pg["pCy"], figs=WT.FIGS, hids=ids, cy=True)}</div>'
