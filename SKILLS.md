@@ -126,6 +126,9 @@ When the cloud can't open a source site (archive.org, library.wales, newadvent, 
 ### Reading blocked sources in full through the PC (18 November 2026)
 For a long read whose sources the cloud can't reach (museum.wales, Hansard, biography.wales, library.wales, Spectator Archive), start one Remote Control session on the PC with the list of URLs: it saves each page as `NN.html` + `NN.txt` in `_work\<job>\` and an `index.txt`. Stop the session, then `device_stage_files` the `.txt` files into the cloud and read them. One round for the whole job. Used for the Rebecca Riots long read (`src/rebecca.py`).
 
+### Finding a proper source for a famous fact (18 November 2026)
+When a fact has no proper source, list `slug | fact` lines in a file on the branch and start one Remote Control session on the PC: it web-searches one proper page per fact (never Wikipedia, britishlistedbuildings or genealogy sites), saves each as text with `URL:` on the first line, and pushes. Then cite only what each page really says. 77 of 84 found for the Wikipedia swap (PR #654).
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.
