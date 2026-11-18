@@ -13,9 +13,6 @@ on:
     # 12 noon in the UK: 12:00 UTC in winter (GMT), 11:00 UTC in summer (BST); the "mine" step keeps the right one
     - cron: "0 12 * * 0"
     - cron: "0 11 * * 0"
-  push:
-    branches: ["main", "claude/**"]
-    paths: ["tools/listen_request.json"]
 
 permissions:
   contents: write

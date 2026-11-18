@@ -7,9 +7,11 @@ name: Welsh voices for the play buttons
 # named in tools/voice_request.json (or when started by hand from the Actions tab), so other branches never repeat it.
 on:
   workflow_dispatch:
-  push:
-    branches: ["claude/**"]
-    paths: ["tools/voice_request.json"]
+
+# One run at a time per branch; a second start waits (Actions budget rule, 18 Nov 2026, SKILLS.md).
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref_name }}
+  cancel-in-progress: false
 
 permissions:
   contents: write

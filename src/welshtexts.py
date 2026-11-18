@@ -55,6 +55,14 @@ for _t in TEXTS:
     assert _t["id"] in PAGES, f"welshtexts: no PAGES entry for {_t['id']}"
     assert len(PAGES[_t["id"]]["pEn"]) == len(PAGES[_t["id"]]["pCy"]), f"welshtexts: {_t['id']} has different numbers of English and Welsh paragraphs"
 
+import welshtexts_redprose as _RP  # noqa: E402  the short Red Book prose pieces (Ifan, 18 Nov 2026)
+TEXTS = TEXTS + _RP.TEXTS
+PAGES = {**PAGES, **_RP.PAGES}
+FIGS = {**FIGS, **_RP.FIGS}
+CITES = {**CITES, **_RP.CITES}
+REFS = {**REFS, **_RP.REFS}
+BY_ID.update({t["id"]: t for t in _RP.TEXTS})
+
 # page-top pictures: a picture ref, or the name of another page whose picture to share
 PICS = {t["id"]: t["pic"] for t in TEXTS}
 
