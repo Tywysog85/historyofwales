@@ -28,6 +28,8 @@ import silver as _SVP
 ALL = ALL + _SVP.PEOPLE  # Thomas Bushell and Sir Carbery Pryse (src/silver.py)
 import copper as _CUP
 ALL = ALL + _CUP.PEOPLE  # Jonathan Roose and John Henry Vivian (src/copper.py)
+import constantine as _CON
+ALL = ALL + _CON.PEOPLE  # Constantine the Great and Saint Helena (src/constantine.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]

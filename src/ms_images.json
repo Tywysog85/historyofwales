@@ -1,0 +1,457 @@
+{
+ "peirian": {
+  "ms": "NLW Peniarth MS 50 (Y Cwta Cyfarwydd)",
+  "where": "pp. 36-37 (modern foliation ff. 20v-21r); poem continues to p. 38",
+  "viewer": "https://viewer.library.wales/4686929",
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Peniarth MS 50, pp. 36-37",
+  "files": [
+   [
+    "peirian-1.webp",
+    1184,
+    1200
+   ],
+   [
+    "peirian-2.webp",
+    1065,
+    1200
+   ]
+  ],
+  "notes": "Gwenogvryn Evans, Report I p. 392 lists 'Peiryan vaban peit ti ath letkynt' at MS p. 36; written page numbers visible on images"
+ },
+ "branhorn": {
+  "ms": "NLW Peniarth MS 147",
+  "where": "p. 14 (inner margin: Myrddin and the horn) and p. 15 (margin: horn taken by Hercules)",
+  "viewer": "https://viewer.library.wales/6224524",
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Peniarth MS 147, pp. 14-15",
+  "files": [
+   [
+    "branhorn-1.webp",
+    959,
+    1200
+   ],
+   [
+    "branhorn-2.webp",
+    962,
+    1200
+   ]
+  ],
+  "notes": "Evans, Report I p. 911 prints the notes and gives 'inner margin of p. 14' and 'margin of p. 15'; marginal notes are faint, run vertically and the first line of the p. 14 note sits at the top edge/gutter"
+ },
+ "modron": {
+  "ms": "NLW Peniarth MS 147",
+  "where": "p. 10 (inner margin) running onto p. 11 (outer margin)",
+  "viewer": "https://viewer.library.wales/6224524",
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Peniarth MS 147, pp. 10-11",
+  "files": [
+   [
+    "modron-1.webp",
+    963,
+    1200
+   ],
+   [
+    "modron-2.webp",
+    950,
+    1200
+   ]
+  ],
+  "notes": "Evans, Report I p. 911 prints the tale with note 'On inner margin of p. 10 and outer margin of p. 11'; vertical marginal note read on image"
+ },
+ "march": {
+  "ms": "NLW Peniarth MS 134 (Llyfr Mawr Gruffudd Hiraethog)",
+  "where": "pp. 131-132",
+  "viewer": "https://viewer.library.wales/6106403",
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Peniarth MS 134, pp. 131-132",
+  "files": [
+   [
+    "march-1.webp",
+    1030,
+    1200
+   ],
+   [
+    "march-2.webp",
+    945,
+    1200
+   ]
+  ],
+  "notes": "Evans, Report I (Pen. 134 section) prints the Iarddur/March tale at p. 131; checked on images"
+ },
+ "huan": {
+  "ms": "NLW Peniarth MS 112 (John Jones, Gellilyfdy)",
+  "where": "pp. 880-881",
+  "viewer": "https://viewer.library.wales/4525890",
+  "licence": "http://hdl.handle.net/10107/PublicDomainMark (as given in manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Peniarth MS 112, pp. 880-881",
+  "files": [
+   [
+    "huan-1.webp",
+    987,
+    1200
+   ],
+   [
+    "huan-2.webp",
+    891,
+    1200
+   ]
+  ],
+  "notes": "Canvas labels p. 880/881 in manifest; text at foot of p. 880, ends top of p. 881"
+ },
+ "auguries": {
+  "ms": "NLW Peniarth MS 4 (White Book of Rhydderch); leaf formerly Peniarth MS 12, p. 124, restored to Peniarth 4 (old foliation ccliv)",
+  "where": "f. 58v (both columns) running onto f. 59r col. b",
+  "viewer": "https://viewer.library.wales/4396205",
+  "licence": "http://hdl.handle.net/10107/PublicDomainMark (as given in manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Peniarth MS 4 (Llyfr Gwyn Rhydderch), ff. 58v-59r",
+  "files": [
+   [
+    "auguries-1.webp",
+    1200,
+    1200
+   ],
+   [
+    "auguries-2.webp",
+    1200,
+    1200
+   ]
+  ],
+  "notes": "Evans, Report I p. 325 lists the auguries in Pen. 12 p. 124 (= White Book ff. ccli-cclviii); catalogue says those leaves were restored to Pen. 4; Evans's 1885 note on fol. e says they belong there; text found on f. 58v after Bonedd y Saint"
+ },
+ "troelus": {
+  "ms": "Peniarth MS 106 (formerly Hengwrt 338), hand of John Jones, Gellilyfdy",
+  "where": "p. 1",
+  "viewer": "https://viewer.library.wales/5802600",
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Peniarth MS 106, p. 1",
+  "files": [
+   [
+    "troelus-1.webp",
+    934,
+    1200
+   ]
+  ],
+  "notes": "NLW catalogue record (handle 5802600); p. 1 is the opening of the interlude, a Welsh rendering of Chaucer's opening stanza (the double sorrow of Troilus, from woe to weal and from joy to woe). Server returns max 1200 px long side."
+ },
+ "braint": {
+  "ms": "Peniarth MS 120 (Edward Lhuyd-circle copy of Robert Vaughan's note book, pp. 396-445)",
+  "where": "p. 440",
+  "viewer": "https://viewer.library.wales/4619123",
+  "licence": "http://hdl.handle.net/10107/PublicDomainMark (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Peniarth MS 120, p. 440",
+  "files": [
+   [
+    "braint-1.webp",
+    784,
+    1200
+   ]
+  ],
+  "notes": "RMWL I 732 places the copy of Vaughan's note book at pp. 396-445; found among quotations illustrating 'Brython' (pp. 439-440). Only ONE line of the poem (line iii, which Mary Jones's text attributes to Pen. 120) is on this page, not all five; NLW MS 9094A (Vaughan's own notebook) is not digitised."
+ },
+ "cynddylan": {
+  "ms": "NLW MS 4973B (John Davies of Mallwyd)",
+  "where": "ff. 108r-108v (poem runs on to f. 109v; = 'pp. 108a-109b' in published references)",
+  "viewer": "https://viewer.library.wales/4386283",
+  "licence": "http://hdl.handle.net/10107/PublicDomainMark (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, NLW MS 4973B, ff. 108r-108v",
+  "files": [
+   [
+    "cynddylan-1.webp",
+    908,
+    1200
+   ],
+   [
+    "cynddylan-2.webp",
+    894,
+    1200
+   ]
+  ],
+  "notes": "Published reference 'NLW 4973, pp. 108a-109b'; f.108r carries the rubric Marwnad Cynddylan. This is Marwnad Cynddylan (what the site page describes), not Canu Heledd. f.108v has 'Caerlwytgoed' and Moriael."
+ },
+ "myrddin-wyllt": {
+  "ms": "NLW MS 5276D, part ii (NLW MS 5276iiD), Elis Gruffydd's chronicle",
+  "where": "ff. 395v-396r (modern foliation; = ff. 400v-401r in the older pencil foliation used by Thomas Jones, Etudes celtiques 8 (1959), 'ff. 400b-404b')",
+  "viewer": "https://viewer.library.wales/4392256",
+  "licence": "http://hdl.handle.net/10107/PublicDomainMark (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, NLW MS 5276iiD, ff. 395v-396r",
+  "files": [
+   [
+    "myrddin-wyllt-1.webp",
+    816,
+    1200
+   ],
+   [
+    "myrddin-wyllt-2.webp",
+    798,
+    1200
+   ]
+  ],
+  "notes": "Jones's folio numbers are the older pencil numbers at the foot of each leaf, 5 higher than the modern ones here. Found the five dreams of Gwenddydd on ff. 397r-399v, then went back to where the story opens, at the foot of f. 395v."
+ },
+ "huail": {
+  "ms": "NLW MS 5276D, part ii (NLW MS 5276iiD), Elis Gruffydd's chronicle",
+  "where": "ff. 329v-330r (modern foliation; = ff. 334v-335r in the older foliation cited by Thomas Jones, 1968)",
+  "viewer": "https://viewer.library.wales/4392256",
+  "licence": "http://hdl.handle.net/10107/PublicDomainMark (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, NLW MS 5276iiD, ff. 329v-330r",
+  "files": [
+   [
+    "huail-1.webp",
+    824,
+    1200
+   ],
+   [
+    "huail-2.webp",
+    814,
+    1200
+   ]
+  ],
+  "notes": "src/proper_g83.py cites 'NLW MS 5276D fos. 334v-5r' (Jones). Modern ff. 334v-335r hold Arthur and Lucius instead; applying the same 5-leaf offset seen for Myrddin led to ff. 329v-330r, which hold the Huail tale."
+ },
+ "six-ages": {
+  "ms": "NLW MS 5276D, part i (NLW MS 5276iD), Elis Gruffydd's chronicle. This is the first part, Creation to the Norman Conquest; Mostyn 158 (= NLW MS 3054D) is the later part.",
+  "where": "f. 1r (first surviving leaf, damaged; the very beginning is lost)",
+  "viewer": "https://viewer.library.wales/4397453",
+  "licence": "http://hdl.handle.net/10107/PublicDomainMark (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, NLW MS 5276iD, f. 1r",
+  "files": [
+   [
+    "six-ages-1.webp",
+    797,
+    1200
+   ]
+  ],
+  "notes": "Catalogue record for NLW MS 5276iD (handle 4397453), which says this part is 'imperfect'. f. 1r is the first leaf of the chronicle and holds the days of Creation."
+ },
+ "addaon": {
+  "ms": "Llanstephan MS 27 (The Red Book of Talgarth), National Library of Wales",
+  "where": "ff. 163v-164r",
+  "viewer": "https://viewer.library.wales/4385000",
+  "licence": "http://hdl.handle.net/10107/PublicDomainMark (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Llanstephan MS 27, ff. 163v-164r",
+  "files": [
+   [
+    "addaon-1.webp",
+    840,
+    1200
+   ],
+   [
+    "addaon-2.webp",
+    832,
+    1200
+   ]
+  ],
+  "notes": "Mary Jones's edition gives 'Llan. 27, 163 b'; NLW IIIF manifest 4385000 canvases 336-337 (black-and-white images)."
+ },
+ "knights": {
+  "ms": "Llanstephan MS 28 (Gutun Owain, dated 1455-56), National Library of Wales",
+  "where": "pp. 8-9 (ff. 4v-5r)",
+  "viewer": "https://viewer.library.wales/4524131",
+  "licence": "http://hdl.handle.net/10107/PublicDomainMark (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Llanstephan MS 28, pp. 8-9",
+  "files": [
+   [
+    "knights-1.webp",
+    921,
+    1200
+   ],
+   [
+    "knights-2.webp",
+    926,
+    1200
+   ]
+  ],
+  "notes": "Gwenogvryn Evans, RMWL II.ii p. 462 lists Llanstephan 28 (written by Gutun Owain 1455-56), p. 8 'xxiv marchoc vrddol oedd yn llys arthur'; NLW manifest 4524131 canvases 11-12. The closing part on Arthur's weapons probably runs onto p. 10 (not downloaded). Note the DWB says the 1455/56 dates in this MS may not date the MS itself."
+ },
+ "treasures": {
+  "ms": "Peniarth MS 138, National Library of Wales (c. 1561-68) - a full-text copy at NLW (Cardiff MS 17 is only on microfilm, not digitised)",
+  "where": "p. 370",
+  "viewer": "https://viewer.library.wales/6297134",
+  "licence": "http://creativecommons.org/publicdomain/mark/1.0/ (Public Domain Mark, per manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Peniarth MS 138, p. 370",
+  "files": [
+   [
+    "treasures-1.webp",
+    1007,
+    1200
+   ]
+  ],
+  "notes": "RMWL I p. ~850: Pen. 138 p. 370 'XIII tlws Y. B.- Dyrnwyn gleddef Rydderch hael &c.' (Bromwich's MS K); same order as the site's list; NLW manifest 6297134 canvas 388. Other digitised NLW copies: Peniarth 51 (c.1460, names only, handle 4396882) and Peniarth 77 p. 213 (1576, later 14-item version with Tegau's mantle, handle 1440133)."
+ },
+ "amlyn": {
+  "ms": "Oxford, Jesus College MS. 111 (Red Book of Hergest)",
+  "where": "271r (cols. 1085-1086)",
+  "viewer": "https://digital.bodleian.ox.ac.uk/objects/9bf187bf-f862-4453-bc4f-851f6d3948af/",
+  "licence": "CC BY 4.0 (manifest attribution: '© Jesus College, Oxford. Terms of use: You may reproduce this image under a Creative Commons Attribution (CC BY 4.0) licence. Please include the permalink and an appropriate citation.')",
+  "credit": "Jesus College, Oxford, MS. 111, f. 271r (via Digital Bodleian), CC BY 4.0",
+  "files": [
+   [
+    "amlyn-1.webp",
+    869,
+    1400
+   ]
+  ],
+  "notes": "Digital Bodleian IIIF manifest 9bf187bf..., canvas labelled 271r; tale opens at the top of col. a"
+ },
+ "harleian": {
+  "ms": "London, British Library, Harley MS 3859",
+  "where": "193r (genealogies begin at foot of col. 3, after the Annales Cambriae) and 193v",
+  "viewer": "https://iiif.bl.uk/uv/#?manifest=https://bl.digirati.io/iiif/ark:/81055/vdc_100056055489.0x000001",
+  "licence": "Manifest 'rights'/'Usage terms': 'Public Domain in most countries, other than the UK.' (digitisation funded by The Polonsky Foundation)",
+  "credit": "British Library, Harley MS 3859, ff. 193r-193v",
+  "files": [
+   [
+    "harleian-1.webp",
+    951,
+    1400
+   ],
+   [
+    "harleian-2.webp",
+    951,
+    1400
+   ]
+  ],
+  "notes": "BL catalogue (searcharchives.bl.uk) gives IIIF manifest on bl.digirati.io (works again); canvases f.193r/f.193v; genealogies continue to c. f.195r"
+ },
+ "demensuris": {
+  "ms": "Oxford, Bodleian Library, MS. Auct. F. 4. 32 (St Dunstan's Classbook), Liber Commonei section",
+  "where": "23r (text continues on 23v)",
+  "viewer": "https://digital.bodleian.ox.ac.uk/objects/783d604c-a873-4d64-967a-8140cc0eafa5/",
+  "licence": "CC BY-NC 4.0 (manifest attribution: 'Photo: © Bodleian Libraries, University of Oxford. Terms of use: CC BY-NC 4.0')",
+  "credit": "Bodleian Libraries, University of Oxford, MS. Auct. F. 4. 32, ff. 23r-23v, CC BY-NC 4.0",
+  "files": [
+   [
+    "demensuris-1.webp",
+    1041,
+    1400
+   ],
+   [
+    "demensuris-2.webp",
+    1039,
+    1400
+   ]
+  ],
+  "notes": "Bodleian manifest 783d604c... (via Biblissima); canvas 23r has the incipit rubric and Old Welsh glosses; 23v continues the metrological text and tables"
+ },
+ "lleucu-llwyd": {
+  "ms": "Llanstephan MS 6 (c. 1525)",
+  "where": "pp. 13-14",
+  "viewer": "https://viewer.library.wales/1435107",
+  "licence": "Manifest metadata 'License': 'The National Library of Wales has created and published this digital version of the resource. It may be used for non-commercial purposes while respecting the moral rights of the creators of the digital version.' (no license URL in manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Llanstephan MS 6, pp. 13-14",
+  "files": [
+   [
+    "lleucu-llwyd-1.webp",
+    876,
+    1200
+   ],
+   [
+    "lleucu-llwyd-2.webp",
+    878,
+    1200
+   ]
+  ],
+  "notes": "Gwaith Llywelyn Goch ap Meurig Hen (CBYU 1998) MS list gives witness O = Llst 6, 13; its variants (lle bym gynt hirynt hardd, ym oed) match what is on the page. The poem starts under a boxed rubric (which reads 'dd ap glm ai kant', i.e. Dafydd ap Gwilym) halfway down p. 13."
+ },
+ "sion-y-glyn": {
+  "ms": "Llanstephan MS 7 (early-mid 16th cent.)",
+  "where": "pp. 293-294",
+  "viewer": "https://viewer.library.wales/4577040",
+  "licence": "http://hdl.handle.net/10107/PublicDomainMark (manifest license field)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Llanstephan MS 7, pp. 293-294",
+  "files": [
+   [
+    "sion-y-glyn-1.webp",
+    1042,
+    1200
+   ],
+   [
+    "sion-y-glyn-2.webp",
+    1141,
+    1200
+   ]
+  ],
+  "notes": "Gwenogvryn Evans, Report on MSS in the Welsh Language II.ii (Llst 7, p. 293: 'Mar: John y glynn mab v mlwydd lewis y glynn, Un mab oedd degan i mi'). The poem begins at the foot of p. 293, written as long lines, and fills p. 294."
+ },
+ "sion-eos": {
+  "ms": "Peniarth MS 97 (c. 1605)",
+  "where": "pp. 152-153",
+  "viewer": "https://viewer.library.wales/1434767",
+  "licence": "Manifest metadata 'License': 'The National Library of Wales has created and published this digital version of the resource. It may be used for non-commercial purposes while respecting the moral rights of the creators of the digital version.' (no license URL in manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Peniarth MS 97, pp. 152-153",
+  "files": [
+   [
+    "sion-eos-1.webp",
+    839,
+    1200
+   ],
+   [
+    "sion-eos-2.webp",
+    844,
+    1200
+   ]
+  ],
+  "notes": "Report on MSS in the Welsh Language I (Pen 97 = Hengwrt 366, p. 152: 'Mar: Sion Eos: Drwg i neb a drigo'n ol'). Only the rubric and the first 4 lines are at the foot of p. 152. The poem continues on p. 153 and beyond (the poem runs past p. 153 and was not traced to its end)."
+ },
+ "byd-a-bywyd": {
+  "ms": "Llanstephan MS 6 (c. 1525)",
+  "where": "pp. 111-112",
+  "viewer": "https://viewer.library.wales/1435107",
+  "licence": "Manifest metadata 'License': 'The National Library of Wales has created and published this digital version of the resource. It may be used for non-commercial purposes while respecting the moral rights of the creators of the digital version.' (no license URL in manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Llanstephan MS 6, pp. 111-112",
+  "files": [
+   [
+    "byd-a-bywyd-1.webp",
+    882,
+    1200
+   ],
+   [
+    "byd-a-bywyd-2.webp",
+    889,
+    1200
+   ]
+  ],
+  "notes": "First line 'Pand angall na ddeallwn' (Ford Gron text). Report on MSS in the Welsh Language II (Llst 6, p. 111). The poem starts under a boxed rubric ('Ho ap Ho ai kant', which belongs to the poem before). This early copy has no attribution to Sion Cent on these pages. The poem continues on p. 112 and beyond (the poem runs past p. 112 and was not traced to its end)."
+ },
+ "gwagedd": {
+  "ms": "Llanstephan MS 53, Llyvyr Jams Dwnn (c. 1647)",
+  "where": "pp. 252-253 (old foliation 247 on p. 253)",
+  "viewer": "https://viewer.library.wales/4618570",
+  "licence": "http://hdl.handle.net/10107/PublicDomainMark (manifest license field)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, Llanstephan MS 53, pp. 252-253",
+  "files": [
+   [
+    "gwagedd-1.webp",
+    1116,
+    1200
+   ],
+   [
+    "gwagedd-2.webp",
+    1097,
+    1200
+   ]
+  ],
+  "notes": "First line 'Pruddlawn ydyw'r corff priddlyd' (Ford Gron text; Apocryffa Sion Cent identifies it as 'I wagedd ac oferedd y byd', IGE2). Report on MSS in the Welsh Language II lists it in Llst 53, p. 252 as 'I'r byd ... Dr Sion Kent'. The poem starts at the top of p. 252 and continues on p. 253 and beyond (the poem runs past p. 253 and was not traced to its end)."
+ },
+ "ceiliog-bronfraith": {
+  "ms": "NLW MS 3051D (Mostyn 148), Gwaith prydyddawl amryw hen feirdd (2nd half 16th cent.)",
+  "where": "pp. 698-699",
+  "viewer": "https://viewer.library.wales/1437185",
+  "licence": "Manifest metadata 'License': 'The National Library of Wales has created and published this digital version of the resource. It may be used for non-commercial purposes while respecting the moral rights of the creators of the digital version.' (no license URL in manifest)",
+  "credit": "National Library of Wales / Llyfrgell Genedlaethol Cymru, NLW MS 3051D, pp. 698-699",
+  "files": [
+   [
+    "ceiliog-bronfraith-1.webp",
+    728,
+    1200
+   ],
+   [
+    "ceiliog-bronfraith-2.webp",
+    716,
+    1200
+   ]
+  ],
+  "notes": "The Ford Gron 'Ceiliog Bronfraith' is an extract from Gruffudd Hiraethog's cywydd asking Huw Pilstwn for a thrush ('Un Duw a'i gad, ni ad gam'). The Report on MSS in the Welsh Language lists it in Mostyn 148, p. 698 (='Kowydd i ofyn celiog bronfraith dros Mr Ifans i Huw Pilstwn o Faelor ... Gruffydd Hiraethog'). The Ford Gron's first line 'Cerddor llawengainc hirddydd' is at the foot of p. 698, and the passage goes on through p. 699. The ascription to Gruffudd Hiraethog comes from the Report index and was not seen on these two pages."
+ }
+}

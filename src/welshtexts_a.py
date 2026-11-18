@@ -144,7 +144,7 @@ TEXTS = [
     dict(id="caledfwlch", en="Arthur and Caledfwlch", cy="Arthur a Chaledfwlch", date="Fourteenth or fifteenth century", dateCy="Y bedwaredd neu’r bymthegfed ganrif", era="saints",
          sumEn="The Welsh telling of Arthur’s birth, his boyhood with Cynyr Farfog in Penllyn, and the sword in the stone at Christmas.",
          sumCy="Yr hanes Cymraeg am eni Arthur, ei fachgendod gyda Chynyr Farfog ym Mhenllyn, a’r cleddyf yn y garreg adeg y Nadolig.",
-         kept=("National Library of Wales, Llanstephan MS 201 (NLW MS 1A)", "Llyfrgell Genedlaethol Cymru, Llawysgrif Llansteffan 201 (NLW MS 1A)"), pic="g:land-llyn-tegid"),
+         kept=("National Library of Wales, NLW MS 1A (once Sir John Williams MS 201)", "Llyfrgell Genedlaethol Cymru, Llawysgrif LlGC 1A (gynt Llawysgrif Syr John Williams 201)"), pic="g:land-llyn-tegid"),
     dict(id="oil", en="The Holy Oil", cy="Yr Olew Bendigaid", date="Late Middle Ages", dateCy="Diwedd yr Oesoedd Canol", era="medieval",
          sumEn="A Welsh tale of the oil from heaven with which Arthur was crowned, lost for ages and found again in the days of Thomas Becket.",
          sumCy="Chwedl Gymraeg am yr olew o’r nef yr eneiniwyd Arthur ag ef, a gollwyd am oesoedd ac a gafwyd eto yn nyddiau Thomas Becket.",
@@ -283,7 +283,7 @@ PAGES["huan"] = dict(pEn=[
 ], people=["gwydion", "lleu", "blodeuwedd"], links=[("mabinogi-math.html", "Math son of Mathonwy", "Math fab Mathonwy")])
 
 PAGES["caledfwlch"] = dict(pEn=[
-    "|| Kept in | Llanstephan MS 201 (now NLW MS 1A), with a fragment in Llanstephan MS 4",
+    "|| Kept in | NLW MS 1A (once Sir John Williams MS 201), with a fragment in Llanstephan MS 4",
     "|| Language | Middle Welsh",
     "|| Places | Tintagel, Penllyn, and Caer Fuddai",
     "|| People | Uthr Bendragon, Eigr, Myrddin, Cynyr Farfog, Cai, Archbishop Dyfrig and Arthur",
@@ -297,7 +297,7 @@ PAGES["caledfwlch"] = dict(pEn=[
     "## A Welsh Arthur",
     "What makes this text precious is its setting. Welsh tradition holds that Cai’s home was Caer Gai, near Llanuwchllyn at the head of Llyn Tegid, and here Arthur himself is raised in Penllyn among the people of Meirionnydd, before the sword makes him king of the island of Britain.",
 ], pCy=[
-    "|| Cedwir yn | Llawysgrif Llansteffan 201 (NLW MS 1A bellach), gyda darn yn Llawysgrif Llansteffan 4",
+    "|| Cedwir yn | Llawysgrif LlGC 1A (gynt Llawysgrif Syr John Williams 201), gyda darn yn Llawysgrif Llansteffan 4",
     "|| Iaith | Cymraeg Canol",
     "|| Lleoedd | Tintagel, Penllyn, a Chaer Fuddai",
     "|| Pobl | Uthr Bendragon, Eigr, Myrddin, Cynyr Farfog, Cai, yr Archesgob Dyfrig ac Arthur",
