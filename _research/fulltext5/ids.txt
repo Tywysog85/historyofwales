@@ -1,0 +1,80 @@
+Welsh history books: archive.org scans printed before 1925 (searched 18 November 2026)
+Format: identifier | title | date | volume | page images.  Link: https://archive.org/details/<identifier>
+Folders in this directory hold _djvu.txt (OCR text) and _chocr.html.gz (page-by-page OCR with word positions).
+
+(a) John Hughes, Methodistiaeth Cymru, 1851-56, 3 vols
+methodistiaethcy01hughuoft | Methodistiaeth Cymru | 1851 | vol 1 | 644
+methodistiaethcy02hughuoft | Methodistiaeth Cymru | 1851-56 | vol 2 | 628
+methodistiaethcy03hughuoft | Methodistiaeth Cymru | 1851-56 | vol 3 | 630
+methodistiaethcy0001gany   | Methodistiaeth Cymru | 1851 | vol 1 (second scan) | 636
+
+(b) Alexander Jones (and Samuel Jenkins), The Cymry of '76  -- DOWNLOADED
+cymryof76orwelsh00jone     | The Cymry of '76, or, Welshmen and their descendants of the American Revolution | 1855 | - | 154   [downloaded, main]
+cymruaiphoblcymr00jone     | Cymru a'i phobl. The Cymry of 76 (later edition) | 1894 | - | 194   [downloaded, second]
+cu31924032740197           | The Cymry or, Welshmen and their descendants of the American Revolution | 1855 | - | 150
+cymryorwelshmen00jonegoog  | The Cymry of '76 ... | 1855 | - | 161
+
+(c) Thomas Rees and John Thomas, Hanes Eglwysi Annibynol Cymru, 1871-91, 5 vols
+haneseglwysianni04rees     | Hanes eglwysi annibynol Cymru | 1875 | vol 4 | 548
+(vols 1, 2, 3 and 5 not found on archive.org)
+
+(d) Thomas Price (Carnhuanawc), Literary Remains, 1854-55, 2 vols
+literaryremainso01pric     | The literary remains of the Rev. Thomas Price, Carnhuanawc | 1854 | vol 1 | 436
+literaryremainso02pric     | The literary remains of the Rev. Thomas Price, Carnhuanawc | 1854-55 | vol 2 | 478
+bub_gb_AxoRAAAAYAAJ        | The literary remains of the Rev. Thomas Price, Carnhuanawc (Google scan, volume not stated) | 1854 | ? | 414
+
+(e) Thomas Price (Carnhuanawc), Hanes Cymru, 1842
+hanescymruachen00pricgoog  | Hanes Cymru, a chenedl y Cymry, o'r cynoesoedd hyd at farwolaeth Llewelyn ap Gruffydd | 1842 | - | 842
+
+(f) Rev. William Hughes, A History of the Church of the Cymry  -- DOWNLOADED
+historyofchurcho0000revw_t3x0 | A history of the church of the Cymry | 1894 | - | 472   (no 1892 scan found)
+
+(g) John Williams (ab Ithel), The Ecclesiastical Antiquities of the Cymry, 1844  -- DOWNLOADED
+ecclesiasticalan00willuoft | 1844 | - | 390  [downloaded]
+ecclesiasticalan00will     | 1844 | - | 420  [downloaded]
+ecclesiasticalanti00will   | 1844 | - | 420
+10028368bsb                | 1844 | - | 419
+
+(h) Hanes Cymry Minnesota, Foreston a Lime Springs, Ia., 1895  -- DOWNLOADED
+hanescymryminnes00edwa     | 1895 | - | 670  [downloaded]
+hanescymryminnes00edwa_0   | 1895 | - | 668
+
+(i) Owen Jones (Meudwy Mon), Hanes cenedl y Cymry, 1861  -- DOWNLOADED
+hanescenedlycymr00jone     | 1861 | - | 352  [downloaded]
+hanescenedlycym00jonegoog  | 1861 | - | 339
+
+(j) John Williams, Gomer; or, A brief analysis of the language and knowledge of the ancient Cymry, 1854  -- DOWNLOADED
+gomerorbriefanal00willuoft | 1854 | - | 244  [downloaded]
+gomerorbriefanal00will     | 1854 | - | 236
+gomerorabriefan00willgoog  | 1854 | - | 235
+
+(k) Rhys Prichard, Seren foreu neu Ganwyll y Cymry  -- DOWNLOADED
+serenforeuneugan00pric     | Seren foreu neu Ganwyll y Cymry | 1867 | - | 338  [downloaded]
+yserenforeuneuga00pric     | Y seren foreu: neu ganwyll y Cymry | 1858 | - | 678
+canwyllycymrysef00pric     | Canwyll y Cymry; sef, Gwaith | 1807 | - | 494
+canwyllycymryse00pricgoog  | Canwyll y Cymry | 1807 | - | 488
+bim_eighteenth-century_canwyll-y-cymru-y-ser_prichard-rees_1770 | 1770 | - | 556
+bim_eighteenth-century_canwyll-y-cymrul-canwy_prichard-rees_1776 | 1776 | - | 485
+
+(l) Gwilym Lleyn (William Rowlands), Cambrian Bibliography / Llyfryddiaeth y Cymry, 1869
+cambrianbibliogr00rowluoft | 1869 | - | 796
+cambrianbibliog00rowlgoog  | 1869 | - | 834
+cambrianbibliog00lleygoog  | 1869 | - | 802
+cambrianbibliog00evangoog  | 1869 | - | 794
+cambrianbibliog00prysgoog  | 1869 | - | 826
+b24863270                  | 1869 | - | 822
+10282661bsb                | 1869 | - | 801
+
+(m) Eisteddfod genhedlaethol y Cymry, Caerludd, 1887 / National Eisteddfod of Wales, London, 1887. Rhaglen / Programme  -- djvu.txt downloaded
+eisteddfodgenhed00eistuoft | 1887 | - | 302
+
+(n) William Spurrell, Geiriadur Cymraeg a Saesonaeg / A dictionary of the Welsh language, 1848
+geiriadurcymraeg00spu      | 1848 | - | 414
+geiriadurcymrae00spurgoog  | 1848 | - | 409
+
+(o) Barddas, vol. I (Llandovery, 1862)
+No separate 1862 scan on archive.org. barddas-two-volumes-in-one (dated 1874) contains both volumes (a transcription) -- downloaded.
+barddasoracolle00willgoog  | Barddas (1874 vol. II fragment) | 1874 | - | 172  (already in _research/books/barddas)
+
+(p) Cyfrinach Beirdd Ynys Prydain (Abertawe, 1829)
+Only one scan exists: cyfrinachbeirdd00willgoog (1829, 275 pages), already in _research/books/iolo-cyfrinach-beirdd. No later edition before 1925 found.
