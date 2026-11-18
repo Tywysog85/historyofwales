@@ -1,18 +1,4 @@
-=== SOURCE: https://www.gov.wales/node/42917
-TITLE: Broad objectives: The Independent Commission on the Constitutional Future of Wales | GOV.WALES
-(opened as https://www.gov.wales/independent-commission-constitutional-future-wales/broad-objectives)
-Broad objectives of the Independent Commission on the Constitutional Future of Wales.
-Contents
-Objectives
-The commission had 2 broad objectives:
-To consider and develop options for fundamental reform of the constitutional structures of the United Kingdom, in which Wales remains an integral part
-To consider and develop all progressive principal options to strengthen Welsh democracy and deliver improvements for the people of Wales.
-Working practices
-The commission was co-chaired by Professor Laura McAllister and Dr Rowan Williams. Including the co-chairs, the commission comprised 11 members drawn from a broad range of political opinion and sections of Welsh society. The commission was supported in its work by a secretariat and a panel of experts.
-In carrying out its work the commission developed a programme of inclusive engagement with civic society and the Welsh public to stimulate a national conversation; and commissioned research, analysis and expert opinion through the panel of experts.
-Timetable
-The commission published an interim report on 6 December 2022.
-The Commission published its final report on 18 January 2024.
+=== SOURCE: https://www.gov.wales/node/42917 FAILED The read operation timed out
 
 === SOURCE: https://www.gov.wales/independent-commission-on-the-constitutional-future-of-wales-final-report-foreword-html
 TITLE: Foreword by the co-chairs [HTML] | GOV.WALES
