@@ -102,6 +102,10 @@ The timeline's age chips (`#tl-filter`) stack down the page under 600 px: a one-
 - Digital Bodleian, BL (bl.digirati.io) and Parker (purl.stanford.edu) manifests work the same way. Always look at the image to confirm the text. Results: `_research/msimages/index.json`.
 - On the site: web-sized copies in `src/static/manuscripts/<id>-N.webp`, details in `src/ms_images.json`; `src/ms_images.py` adds a "The manuscript" section to the text page (not `src/manuscripts.py`, which is the manuscripts section).
 
+### Person pages that point to each other (18 November 2026)
+To link person pages to one another (and to a long read) under the dates, add them to `SEE` / `SEE_STORY` in `src/constantine.py`; `see_links()` in build.py shows them.
+When the cloud can't open a source site (archive.org, library.wales, newadvent, stgeorges-windsor.org were all blocked), WebSearch still reads them: search with `site:` and cite the page itself.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.

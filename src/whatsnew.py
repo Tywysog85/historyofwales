@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Constantine, Helena and the Croes Naid", "Cystennin, Elen a’r Groes Naid",
+     "Constantine the Great, proclaimed emperor by the army of Britain at York in 306, and his mother Saint Helena, Elen of Welsh tradition, who found the Cross, now have full pages. A new long read tells the story of the Croes Naid, the piece of the True Cross that was the treasure of the princes of Gwynedd, and how Edward I took it with Llywelyn’s coronet and the crown of Arthur in 1283.",
+     "Mae gan Gystennin Fawr, a gyhoeddwyd yn ymerawdwr gan fyddin Prydain yn Efrog yn 306, a’i fam Santes Elen, Elen traddodiad Cymru, a gafodd y Groes, dudalennau llawn bellach. Mae darlleniad hir newydd yn adrodd hanes y Groes Naid, y darn o’r Wir Groes a oedd yn drysor i dywysogion Gwynedd, a sut y cymerodd Edward I hi gyda thalaith Llywelyn a choron Arthur yn 1283.",
+     "story-croes-naid.html"),
     ("2026-11-18", "The manuscripts themselves on 24 text pages", "Y llawysgrifau eu hunain ar 24 o dudalennau testun",
      "Where a text was never printed before 1925, its page now shows the manuscript itself, photographed by the National Library of Wales, the Bodleian or the British Library: Siôn Cent’s cywyddau, the elegy for Lleucu Llwyd, Amlyn and Amig in the Red Book of Hergest, the Twenty-four Knights in Gutun Owain’s hand and more.",
      "Lle na argraffwyd testun cyn 1925, mae ei dudalen bellach yn dangos y llawysgrif ei hun, wedi’i thynnu gan Lyfrgell Genedlaethol Cymru, y Bodleian neu’r Llyfrgell Brydeinig: cywyddau Siôn Cent, marwnad Lleucu Llwyd, Amlyn ac Amig yn Llyfr Coch Hergest, y Pedwar Marchog ar Hugain yn llaw Gutun Owain a mwy.",
