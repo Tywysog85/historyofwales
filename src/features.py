@@ -444,9 +444,11 @@ import hallhouse as _HH  # Halls of the uchelwyr: the great medieval houses of W
 import cottages as _COT  # Cottages of Wales: the croglofft, the clom wall and the tŷ unnos (src/cottages.py)
 import chapels as _CHP  # Chapels of Wales: from Maesyronnen to the Tabernacl (src/chapels.py)
 import terraces as _TER  # Ironworkers’ terraces: the first homes of industrial Wales (src/terraces.py)
+import gentry as _GEN  # Plas and manor: the great houses of the Welsh gentry (src/gentry.py)
+import oldchurches as _OCH  # Painted walls and carved screens: the old churches of Wales (src/oldchurches.py)
 import silver as _SV  # Silver in the hills: the ‘Welsh Potosi’ and the King’s Mint at Aberystwyth (src/silver.py)
 import welshrevival as _WRV  # Yma o Hyd: how the Welsh language came back (src/welshrevival.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY]
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY]
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):

@@ -1839,3 +1839,8 @@ LINKS["blaenavon"] = [("story-terraces.html", "Stack Square and the ironworkers�
 LINKS["merthyr"] = [("story-terraces.html", "Rhyd-y-car and the ironworkers’ terraces", "Rhyd-y-car a thai teras y gweithwyr haearn")] + LINKS.get("merthyr", [])
 LINKS["stfagans"] = [("story-chapels.html", "Pen-rhiw, the barn that became a chapel", "Pen-rhiw, yr ysgubor a ddaeth yn gapel"),
                      ("story-terraces.html", "Rhyd-y-car: six houses, two hundred years", "Rhyd-y-car: chwe thŷ, dau gan mlynedd")] + LINKS.get("stfagans", [])
+# The great houses of the Welsh gentry and the old churches of Wales (src/gentry.py, src/oldchurches.py)
+LINKS["plasmawr"] = [("story-gentry-houses.html", "Plas and manor: Plas Mawr, Gwydir and the great houses of the Welsh gentry", "Plastai’r uchelwyr: Plas Mawr, Gwydir a thai mawr bonedd Cymru")] + LINKS.get("plasmawr", [])
+LINKS["conwy"] = [("story-gentry-houses.html", "Plas Mawr, Robert Wynn’s great house inside the walls", "Plas Mawr, tŷ mawr Robert Wynn y tu mewn i’r muriau")] + LINKS.get("conwy", [])
+LINKS["pennantmelangell"] = [("story-old-churches.html", "The shrine of Melangell and the old churches of Wales", "Creirfa Melangell a hen eglwysi Cymru")] + LINKS.get("pennantmelangell", [])
+LINKS["stfagans"] = [("story-old-churches.html", "St Teilo’s, the painted church rebuilt at the museum", "Eglwys Sant Teilo, yr eglwys liwgar a ailgodwyd yn yr amgueddfa")] + LINKS.get("stfagans", [])
