@@ -1,4 +1,4 @@
-name: Build and deploy to GitHub Pages
+name: Build and deploy to Cloudflare Pages
 
 # Since 18 Nov 2026 the site is published to Cloudflare from Ifan's PC every two hours, without GitHub Actions
 # (SKILLS.md, "Publishing without GitHub Actions"). So this workflow no longer runs on every push. The daily run keeps the
@@ -10,8 +10,6 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 # A run that has started always finishes (so the site really goes live when many changes are merged close
 # together); newer pushes wait, and GitHub keeps only the newest waiting one, so the last change still goes up.
@@ -130,10 +128,7 @@ jobs:
             git commit -m "Record when new items were added to the site, and the next weekly quiz"
             git pull --rebase origin main && git push origin HEAD:main
           fi
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      # The same site on Cloudflare Pages (SKILLS.md, "Cloudflare Pages"): it sends only the files that changed, and
+      # The site on Cloudflare Pages (SKILLS.md, "Cloudflare Pages"): it sends only the files that changed, and
       # _headers (src/static/_headers) lets browsers keep pictures for 30 days. Its run summary lists what the main
       # addresses answered.
       - name: Put the site on Cloudflare Pages
@@ -144,6 +139,12 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ steps.lb.outputs.acc }}
+      # Tell Bing and other IndexNow search engines which pages changed today (see tools/indexnow.py). It reads the
+      # live site, so it also works on the daily run, when Ifan's PC has done the publishing.
+      - name: Tell search engines about changed pages
+        if: steps.cloudflare.outcome != 'failure'
+        continue-on-error: true
+        run: python3 tools/indexnow.py https://historyofwales.cymru/
       # Last in the build, so it is at the end of the log: what happened to the quiz leaderboard
       - name: Quiz leaderboard report
         if: env.CF_TOKEN != ''
@@ -158,24 +159,3 @@ jobs:
         run: |
           tools/tell_ifan.sh "The website did not go live" \
             "The latest change to the website (or the 04:15 daily rebuild) did not reach historyofwales.cymru. The live site still shows the version before it."
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
-      # Tell Bing and other IndexNow search engines which pages changed today (see tools/indexnow.py).
-      - uses: actions/checkout@v4
-        with:
-          sparse-checkout: |
-            tools/indexnow.py
-            src/seo.py
-            src/routes.py
-          sparse-checkout-cone-mode: false
-      - name: Tell search engines about changed pages
-        continue-on-error: true
-        run: python3 tools/indexnow.py https://historyofwales.cymru/
