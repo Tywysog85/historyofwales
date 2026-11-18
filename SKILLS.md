@@ -452,7 +452,7 @@ Learnt while expanding Arthur's page (`src/arthur.py`).
 
 ### The notes in the top folder (November 2026)
 
-`README.md` says what the site is and where things live. `EDITORIAL.md` holds the owner's rules for how it is written. `STYLE.md` says how it looks, and `SOURCES.md` how facts are checked and cited. `TODO.md` lists the open jobs. `SKILLS.md` is this file. The owner wants them kept clean and tidy: when something changes, edit the line that is there instead of adding a new one at the bottom, delete finished jobs from `TODO.md`, and keep the counts in `README.md` true. A nightly task (7pm) tidies all six and removes unused files.
+`README.md` says what the site is and where things live. `EDITORIAL.md` holds the owner's rules for how it is written. `STYLE.md` says how it looks, and `SOURCES.md` how facts are checked and cited. `TODO.md` lists the open jobs. `SKILLS.md` is this file. The owner wants them kept clean and tidy: when something changes, edit the line that is there instead of adding a new one at the bottom, delete finished jobs from `TODO.md`, and keep the counts in `README.md` true. A nightly task (7pm UK) tidies all six and removes unused files, and merges its own pull request when every check passes. After it reports, every finished project thread is closed (resolved); threads still working or waiting on the owner stay open (Ifan, 18 November 2026).
 
 ### On this day in Welsh history (November 2026)
 
