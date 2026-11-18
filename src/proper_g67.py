@@ -283,8 +283,8 @@ CITES["g67-bbc-catatonia-split"] = dict(short=("BBC News, 2001", "BBC News, 2001
     url="https://news.bbc.co.uk/2/hi/uk_news/wales/1556250.stm", lang="en")
 CITES["g67-indy-cmat"] = dict(short=("The Independent, 2006", "The Independent, 2006"), t="Cerys Matthews: A star is reborn",
     by=("Fiona Sturges, The Independent, 2006 (archived)", "Fiona Sturges, The Independent, 2006 (archif)"),
-    note=("Cerys Matthews was born in Cardiff in 1969, daughter of Philip, an orthopaedic surgeon, and Pauline; the family moved to Swansea when she was seven; she formed Catatonia with Mark Roberts; after the band she moved to Nashville, made Cockahoop (2003), a collection of old and new folk songs, married the producer Seth Riddle in Wales, arriving at the church on a vintage tractor, and in 2006 brought her family home to settle in Pembrokeshire, where her family are from.",
-          "Ganed Cerys Matthews yng Nghaerdydd yn 1969, merch Philip, llawfeddyg orthopedig, a Pauline; symudodd y teulu i Abertawe pan oedd yn saith; ffurfiodd Catatonia gyda Mark Roberts; wedi’r band symudodd i Nashville, gwnaeth Cockahoop (2003), casgliad o ganeuon gwerin hen a newydd, priododd y cynhyrchydd Seth Riddle yng Nghymru, gan gyrraedd yr eglwys ar dractor hynafol, ac yn 2006 daeth â’i theulu adref i ymgartrefu yn Sir Benfro, o ble daw ei theulu."),
+    note=("Cerys Matthews was born in Cardiff in 1969, daughter of Philip, an orthopaedic surgeon, and Pauline; the family moved to Swansea when she was seven; she formed Catatonia with Mark Roberts; after the band she moved to Nashville, made Cockahoop (2003), a collection of old and new folk songs, married the producer Seth Riddle in Wales, arriving at the church on a vintage tractor, and in 2006 brought her family home to settle in Pembrokeshire, where her family are from; among her famous fans were Tom Jones, with whom she duetted on “Baby, It’s Cold Outside”, and the former US President Bill Clinton, for whom she sang folk songs at the Hay festival.",
+          "Ganed Cerys Matthews yng Nghaerdydd yn 1969, merch Philip, llawfeddyg orthopedig, a Pauline; symudodd y teulu i Abertawe pan oedd yn saith; ffurfiodd Catatonia gyda Mark Roberts; wedi’r band symudodd i Nashville, gwnaeth Cockahoop (2003), casgliad o ganeuon gwerin hen a newydd, priododd y cynhyrchydd Seth Riddle yng Nghymru, gan gyrraedd yr eglwys ar dractor hynafol, ac yn 2006 daeth â’i theulu adref i ymgartrefu yn Sir Benfro, o ble daw ei theulu; ymhlith ei hedmygwyr enwog roedd Tom Jones, y canodd ddeuawd gydag ef ar “Baby, It’s Cold Outside”, a chyn-Arlywydd yr Unol Daleithiau Bill Clinton, y canodd ganeuon gwerin iddo yng ngŵyl y Gelli."),
     url="https://web.archive.org/web/20090324091128/http://www.independent.co.uk/news/people/profiles/cerys-matthews-a-star-is-reborn-408779.html", lang="en")
 CITES["g67-bbcw-cmat-dld"] = dict(short=("BBC Wales Music", "BBC Cymru Cerddoriaeth"), t="Cerys Matthews: Don’t Look Down",
     by=("BBC Wales, Music (archived page)", "BBC Cymru, Cerddoriaeth (tudalen archif)"),
@@ -707,3 +707,88 @@ CITES["g67-bbc-lions09"] = dict(short=("BBC Sport, 2009", "BBC Sport, 2009"), t=
     note=("The Lions finished their South Africa tour with a stunning victory in the final Test in Johannesburg, a first-half brace from the Wales wing Shane Williams giving them a 15–6 half-time lead.",
           "Gorffennodd y Llewod eu taith yn Ne Affrica gyda buddugoliaeth syfrdanol yn y prawf olaf yn Johannesburg, dau gais yn yr hanner cyntaf gan asgellwr Cymru, Shane Williams, yn rhoi mantais o 15–6 iddynt ar yr hanner."),
     url="https://news.bbc.co.uk/sport2/hi/rugby_union/8133265.stm", lang="en")
+CITES["g67-playbill-levn"] = dict(short=("Playbill, 2019", "Playbill, 2019"), t="Stage and Screen Star Luke Evans Covers Les Misérables, Cher, More on Debut Album",
+    by=("Playbill", "Playbill"),
+    note=("Luke Evans’s debut album, At Last, out on 22 November, covers songs from Les Misérables, Cher and more; after graduating from the London Studio Centre in 2000 he sang in the West End in Miss Saigon, Rent, Avenue Q, La Cava and Taboo, and he starred as Gaston in the live-action film of Beauty and the Beast.",
+          "Mae albwm cyntaf Luke Evans, At Last, a gyhoeddwyd ar 22 Tachwedd, yn cynnwys caneuon o Les Misérables, gan Cher a mwy; wedi graddio o’r London Studio Centre yn 2000 canodd yn y West End yn Miss Saigon, Rent, Avenue Q, La Cava a Taboo, a serennodd fel Gaston yn ffilm fyw Beauty and the Beast."),
+    url="https://mobile.playbill.com/article/stage-and-screen-star-luke-evans-covers-les-miserables-cher-more-on-debut-album", lang="en")
+CITES["g67-solt-tonys26"] = dict(short=("SOLT, 2026", "SOLT, 2026"), t="Success for British theatre at 2026 Tony Awards nominations",
+    by=("Society of London Theatre, 2026", "Society of London Theatre, 2026"),
+    note=("Luke Evans was nominated for the Tony Award for Best Actor in Richard O’Brien’s Rocky Horror show, which first opened at the Royal Court in 1973; the production received nine nominations, including Best Revival.",
+          "Enwebwyd Luke Evans am Wobr Tony yr Actor Gorau yn sioe Rocky Horror Richard O’Brien, a agorodd gyntaf yn y Royal Court yn 1973; cafodd y cynhyrchiad naw enwebiad, gan gynnwys yr Adfywiad Gorau."),
+    url="https://solt.co.uk/2026-tony-nominations/", lang="en")
+CITES["g67-thr-levn"] = dict(short=("The Hollywood Reporter", "The Hollywood Reporter"), t="‘Beauty and the Beast’ Prequel Series in the Works at Disney+",
+    by=("The Hollywood Reporter", "The Hollywood Reporter"),
+    note=("Josh Gad and Luke Evans, stars of Disney’s 2017 live-action Beauty and the Beast, which grossed more than $1 billion worldwide, were to make a prequel series for Disney+.",
+          "Roedd Josh Gad a Luke Evans, sêr ffilm fyw Disney Beauty and the Beast (2017), a enillodd dros $1 biliwn ledled y byd, i wneud cyfres ragarweiniol i Disney+."),
+    url="https://www.hollywoodreporter.com/tv/tv-news/beauty-beast-prequel-series-works-at-disney-1282859/", lang="en")
+CITES["g67-gwr-kjnk"] = dict(short=("Guinness World Records", "Guinness World Records"), t="Most No.1s on the UK’s Official Classical Artist Albums Chart (female)",
+    by=("Guinness World Records", "Guinness World Records"),
+    note=("Katherine Jenkins topped the UK’s Official Classical Artist Albums Chart for a 13th time when Guiding Light reached No.1 on 30 May 2019, her first chart-topper having been Première in April 2004; on New Year’s Day 2020 Classic FM named her the biggest-selling classical albums artist of the last 20 years.",
+          "Daeth Katherine Jenkins i frig Siart Albymau Artistiaid Clasurol Swyddogol y DU am y 13eg tro pan gyrhaeddodd Guiding Light rif 1 ar 30 Mai 2019, a’i rhif un cyntaf oedd Première yn Ebrill 2004; ar Ddydd Calan 2020 enwodd Classic FM hi’n artist albymau clasurol a werthodd fwyaf yn yr 20 mlynedd diwethaf."),
+    url="https://www.guinnessworldrecords.com/world-records/608956-most-no-1s-on-the-uks-official-classical-artist-albums-chart-female", lang="en")
+CITES["g67-udm-kjnk"] = dict(short=("uDiscover Music", "uDiscover Music"), t="Katherine Jenkins’ Album ‘Cinema Paradiso’ Tops UK Classical Chart",
+    by=("uDiscover Music", "uDiscover Music"),
+    note=("Cinema Paradiso, with a duet with Luke Evans, became Katherine Jenkins’s 14th classical number one; Classic FM had crowned her the number-one selling classical artist of the last 25 years, and Guiding Light had been her 13th classical number one.",
+          "Daeth Cinema Paradiso, gyda deuawd gyda Luke Evans, yn 14eg albwm clasurol rhif un Katherine Jenkins; roedd Classic FM wedi ei choroni’n artist clasurol a werthodd fwyaf yn y 25 mlynedd diwethaf, a Guiding Light oedd ei 13eg rhif un clasurol."),
+    url="https://www.udiscovermusic.com/classical-news/katherine-jenkins-cinema-paradiso-tops-classical-chart", lang="en")
+CITES["g67-indy-kjnk-gstk"] = dict(short=("The Independent, 2022", "The Independent, 2022"), t="Katherine Jenkins sings God Save The King for BBC Radio 4 as Charles III delivers speech",
+    by=("The Independent, September 2022", "The Independent, Medi 2022"),
+    note=("Katherine Jenkins, who sang for the Queen on many occasions, recorded the new national anthem, God Save The King, for BBC Radio 4, calling it a huge honour to sing it for the first time.",
+          "Recordiodd Katherine Jenkins, a ganodd i’r Frenhines droeon, yr anthem genedlaethol newydd, God Save The King, i BBC Radio 4, gan ddweud ei bod yn anrhydedd fawr ei chanu am y tro cyntaf."),
+    url="https://www.independent.co.uk/arts-entertainment/music/news/katherine-jenkins-charles-god-save-the-king-b2164299.html", lang="en")
+CITES["g67-herald-tjam"] = dict(short=("Herald.Wales", "Herald.Wales"), t="Pembrokeshire adventurer Tori James named National Learn Welsh Ambassador",
+    by=("Herald.Wales", "Herald.Wales"),
+    note=("Tori James, adventurer and the first Welsh woman to climb Mount Everest, was one of four ambassadors appointed by the National Centre for Learning Welsh when it launched its Learn Welsh Ambassadors Scheme at the Urdd Eisteddfod on Anglesey on Learners’ Day, 23 May.",
+          "Roedd Tori James, anturiaethwraig a’r Gymraes gyntaf i ddringo Everest, yn un o bedwar llysgennad a benodwyd gan y Ganolfan Dysgu Cymraeg Genedlaethol pan lansiodd ei Chynllun Llysgenhadon Dysgu Cymraeg yn Eisteddfod yr Urdd ar Ynys Môn ar Ddiwrnod y Dysgwyr, 23 Mai."),
+    url="https://herald.wales/west-wales/pembrokeshire/pembrokeshire-adventurer-tori-james-named-national-learn-welsh-ambassador/", lang="en")
+CITES["g67-dp-duffy-brits"] = dict(short=("Daily Post, 2009", "Daily Post, 2009"), t="The Brits: Duffy wins trio of awards",
+    by=("Daily Post (North Wales Live), February 2009", "Daily Post (North Wales Live), Chwefror 2009"),
+    note=("Duffy, 24, from Nefyn, won Brits for British Female Solo Artist, Best Album and British Breakthrough Act; with Mercy she had become the first Welsh woman in 25 years to top the singles chart, and Rockferry sold 4.5 million copies and won a Grammy for Best Pop Vocal Album; the Welsh-speaking singer had appeared on Wawffactor, Welsh television’s answer to Pop Idol, before turning to soul, and left her family home in Gwynedd for London, working part-time in a second-hand shop while writing her first album; critics compared her with Dionne Warwick and Dusty Springfield, and her only musical family link was her grandmother, who played the accordion and danced.",
+          "Enillodd Duffy, 24, o Nefyn, wobrau Brit am yr Artist Unigol Benywaidd Prydeinig, yr Albwm Gorau a’r Act Newydd Prydeinig; gyda Mercy roedd wedi dod y Gymraes gyntaf ers 25 mlynedd ar frig y siart senglau, a gwerthodd Rockferry 4.5 miliwn o gopïau ac ennill Grammy am yr Albwm Lleisiol Pop Gorau; roedd y gantores Gymraeg ei hiaith wedi ymddangos ar Wawffactor, ateb teledu Cymru i Pop Idol, cyn troi at soul, a gadawodd gartref ei theulu yng Ngwynedd am Lundain, gan weithio’n rhan-amser mewn siop ail-law tra’n ysgrifennu ei halbwm cyntaf; cymharodd beirniaid hi â Dionne Warwick a Dusty Springfield, a’i hunig gyswllt cerddorol teuluol oedd ei nain, a chwaraeai’r acordion ac a ddawnsiai."),
+    url="https://www.dailypost.co.uk/news/uk-world-news/brits-duffy-wins-trio-awards-2797208", lang="en")
+CITES["g67-oc-brits09"] = dict(short=("Official Charts", "Official Charts"), t="BRIT Awards 2009: The full list of winners and nominees",
+    by=("Official Charts, 2017", "Official Charts, 2017"),
+    note=("At the 2009 BRIT Awards Duffy won three of her four nominations, including British Album of the Year for Rockferry, the first woman to win three awards in one night; Bernard Butler was British Producer of the Year.",
+          "Yng Ngwobrau BRIT 2009 enillodd Duffy dair o’i phedwar enwebiad, gan gynnwys Albwm Prydeinig y Flwyddyn am Rockferry, y fenyw gyntaf i ennill tair gwobr mewn un noson; Bernard Butler oedd Cynhyrchydd Prydeinig y Flwyddyn."),
+    url="https://officialcharts.com/chart-news/brit-awards-2009-the-full-list-of-winners-and-nominees__18126", lang="en")
+CITES["g67-it-duffy-brits"] = dict(short=("The Irish Times, 2009", "The Irish Times, 2009"), t="Duffy sweeps Brits awards",
+    by=("The Irish Times, February 2009", "The Irish Times, Chwefror 2009"),
+    note=("The Welsh singer Duffy won three Brits, best album for Rockferry, British female and British breakthrough act, ten days after winning the pop vocal album Grammy in the United States; Rockferry was Britain’s top-selling album of 2008, with worldwide sales close to five million.",
+          "Enillodd y gantores o Gymru Duffy dair gwobr Brit, yr albwm gorau am Rockferry, y fenyw Brydeinig a’r act newydd Brydeinig, ddeng niwrnod wedi ennill Grammy yr albwm lleisiol pop yn yr Unol Daleithiau; Rockferry oedd albwm mwyaf poblogaidd Prydain yn 2008, gyda gwerthiant byd-eang o bron i bum miliwn."),
+    url="https://www.irishtimes.com/news/duffy-sweeps-brits-awards-1.836427", lang="en")
+CITES["g67-lions-swil-end"] = dict(short=("British & Irish Lions, 2011", "Llewod Prydain ac Iwerddon, 2011"), t="Shane ends with try",
+    by=("The British & Irish Lions", "Llewod Prydain ac Iwerddon"),
+    note=("The double Lions tourist (2005 and 2009) signed off from Test rugby with a try in the final passage of play against Australia, in front of more than 60,000 at the Millennium Stadium: his 58th for Wales, to go with two for the Lions in the third-Test win over the Springboks; “I couldn’t have scripted it better.”",
+          "Gorffennodd y teithiwr dwbl gyda’r Llewod (2005 a 2009) ei yrfa brawf gyda chais yn symudiad olaf y gêm yn erbyn Awstralia, o flaen dros 60,000 yn Stadiwm y Mileniwm: ei 58fed i Gymru, ynghyd â dau i’r Llewod yn y fuddugoliaeth yn y trydydd prawf dros y Springboks; “Allwn i ddim fod wedi ei sgriptio’n well.”"),
+    url="https://www.lionsrugby.com/en/news/shane-ends-with-try", lang="en")
+CITES["g67-swan-swil"] = dict(short=("Swansea University", "Prifysgol Abertawe"), t="Shane Williams MBE",
+    by=("Swansea University, honorary fellows", "Prifysgol Abertawe, cymrodyr er anrhydedd"),
+    note=("Shane Williams, born on 26 February 1977 in Morriston, Swansea, grew up in Glanamman in the Amman Valley; told at Amman Valley Comprehensive that he was too small for rugby, he played football for Cwmamman United, in goal at his first game; Wales’ record try scorer, he was IRB Player of the Year in 2008, was made an MBE in 2012, presents S4C’s Six Nations programme Y Clwb Rygbi Rhyngwladol, and joined the World Rugby Hall of Fame in November 2016.",
+          "Cafodd Shane Williams, a aned ar 26 Chwefror 1977 yn Nhreforys, Abertawe, ei fagu yng Nglanaman yn Nyffryn Aman; wedi clywed yn Ysgol Gyfun Dyffryn Aman ei fod yn rhy fach i rygbi, chwaraeodd bêl-droed i Cwmamman United, yn y gôl yn ei gêm gyntaf; yn brif sgoriwr ceisiau Cymru, ef oedd Chwaraewr y Flwyddyn yr IRB yn 2008, fe’i gwnaed yn MBE yn 2012, mae’n cyflwyno rhaglen Chwe Gwlad S4C Y Clwb Rygbi Rhyngwladol, ac ymunodd ag Oriel Anfarwolion World Rugby ym mis Tachwedd 2016."),
+    url="https://www.swansea.ac.uk/alumni/honorary-awards/honorary-fellows/shane-williams-mbe/", lang="en")
+CITES["g67-wr-swil"] = dict(short=("World Rugby Hall of Fame", "Oriel Anfarwolion World Rugby"), t="Shane Williams",
+    by=("World Rugby Hall of Fame", "Oriel Anfarwolion World Rugby"),
+    note=("Wales’ record try scorer with 58 tries in 87 Tests, a twice Grand Slam winner, and the first and only Welshman to be named IRB Player of the Year, in 2008; capped four times by the Lions, he scored twice in the winning third Test in South Africa in 2009, and his five tries against Manawatu in 2005 equalled the Lions’ single-game record; he played in three World Cups, scoring six tries in 2007.",
+          "Prif sgoriwr ceisiau Cymru gyda 58 cais mewn 87 gêm brawf, enillydd y Gamp Lawn ddwywaith, a’r Cymro cyntaf a’r unig un i’w enwi’n Chwaraewr y Flwyddyn yr IRB, yn 2008; enillodd bedwar cap i’r Llewod, sgoriodd ddwywaith yn y trydydd prawf buddugol yn Ne Affrica yn 2009, ac roedd ei bum cais yn erbyn Manawatu yn 2005 yn gyfartal â record y Llewod am un gêm; chwaraeodd mewn tri Chwpan y Byd, gan sgorio chwe chais yn 2007."),
+    url="https://world.rugby/halloffame/inductees/706569", lang="en")
+CITES["g67-sky-swil-end"] = dict(short=("Sky Sports, 2011", "Sky Sports, 2011"), t="Wales 18 - 24 Australia - Match Report & Highlights",
+    by=("Sky Sports, 2011", "Sky Sports, 2011"),
+    note=("Shane Williams scored a try with his final touch for Wales, in the closing seconds of his 87th cap, as he bade an emotional farewell to international rugby before a 69,000 crowd at the Millennium Stadium.",
+          "Sgoriodd Shane Williams gais gyda’i gyffyrddiad olaf i Gymru, yn eiliadau olaf ei 87fed cap, wrth ffarwelio’n emosiynol â rygbi rhyngwladol o flaen torf o 69,000 yn Stadiwm y Mileniwm."),
+    url="https://www.skysports.com/rugby-union/wales-vs-australia/50351", lang="en")
+CITES["g67-bi-kjns"] = dict(short=("Big Issue, 2017", "Big Issue, 2017"), t="Stereophonics’ Kelly Jones: “Wales got lied to over Brexit”",
+    by=("Big Issue, 2017", "Big Issue, 2017"),
+    note=("Stereophonics formed in 1992 in Cwmaman; at the band’s London studio hangs a panorama of the village showing the house where Kelly Jones grew up, and a life-size photograph of his father, also a musician, with Roy Orbison, whom he supported in the 1970s; Jones had three grants from the Prince’s Trust to start his music career in the early 1990s.",
+          "Ffurfiwyd Stereophonics yn 1992 yng Nghwmaman; yn stiwdio’r band yn Llundain mae panorama o’r pentref yn dangos y tŷ lle cafodd Kelly Jones ei fagu, a llun maint llawn o’i dad, cerddor hefyd, gyda Roy Orbison, y bu’n ei gefnogi yn y 1970au; cafodd Jones dri grant gan Ymddiriedolaeth y Tywysog i ddechrau ei yrfa gerddorol ar ddechrau’r 1990au."),
+    url="https://www.bigissue.com/interviews/stereophonics-kelly-jones-wales-got-lied-to-over-brexit/", lang="en")
+CITES["g67-bbc-mwil-masters18"] = dict(short=("BBC Sport, 2018", "BBC Sport, 2018"), t="Masters: Mark Selby loses to Mark Williams in first round at Alexandra Palace",
+    by=("BBC Sport, January 2018", "BBC Sport, Ionawr 2018"),
+    note=("Mark Williams, who won the Masters in 1998 and 2003, beat the world number one Mark Selby 6–5 at Alexandra Palace.",
+          "Trechodd Mark Williams, a enillodd y Meistri yn 1998 a 2003, rif un y byd Mark Selby o 6–5 yn Alexandra Palace."),
+    url="https://www.bbc.co.uk/sport/snooker/42683553", lang="en")
+CITES["g67-rte-mwil-xian"] = dict(short=("RTÉ, 2025", "RTÉ, 2025"), t="History-maker Williams demolishes Murphy in Xi’an final",
+    by=("RTÉ Sport, 13 October 2025", "RTÉ Sport, 13 Hydref 2025"),
+    note=("The left-hander, aged 50 and 206 days, beat Shaun Murphy 10–3 to pass the record of his fellow Welshman Ray Reardon as snooker’s oldest ranking title winner; the three-time world champion now had 27 ranking titles and was the first to win in his teens, 20s, 30s, 40s and 50s.",
+          "Trechodd y chwaraewr llaw chwith, yn 50 oed a 206 diwrnod, Shaun Murphy o 10–3 i basio record ei gyd-Gymro Ray Reardon fel enillydd hynaf teitl rancio; roedd gan y pencampwr byd deirgwaith bellach 27 teitl rancio, ac ef oedd y cyntaf i ennill yn ei arddegau, ei 20au, 30au, 40au a’i 50au."),
+    url="https://www.rte.ie/sport/snooker/2025/1013/1538321-history-maker-williams-demolishes-murphy-in-xian-final", lang="en")

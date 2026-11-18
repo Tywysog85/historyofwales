@@ -119,7 +119,7 @@ CITES["lp-pilleth-church"] = src("Coflein", "Coflein", "St Mary’s Church, Pill
                           url="https://coflein.gov.uk/en/site/96544")
 LONG["pilleth"] = dict(
     en=[
-        "On the hills around Bryn Glas, above the little church of Pilleth, Pyllalai, Owain Glyndŵr’s army won a hard-fought victory over the English under Sir Edmund Mortimer, on 22 June 1402.[[cite:lp-pilleth-coflein,bt-brynglas-usk,g19-bradley-pilleth]]",
+        "On the hills around Bryn Glas, above the little church of Pilleth, Pyllalai, Owain Glyndŵr’s army overthrew the English army of Sir Edmund Mortimer on 22 June 1402 and took Mortimer prisoner, a victory that stirred great enthusiasm across Wales.[[cite:lp-pilleth-coflein,bt-brynglas-usk,g19-bradley-pilleth]]",
         "|| Battle of Bryn Glas | 22 June 1402[[cite:lp-pilleth-coflein,k5-ogs-1402]]",
         "|| Welsh name | Pyllalai[[cite:lp-pilleth-coflein]]",
         "|| Church bell | Cast about 1450[[cite:lp-pilleth-church]]",
@@ -136,7 +136,7 @@ LONG["pilleth"] = dict(
         "Pilleth lies near Knighton, close to the border. In the 19th century a burial ground of many of those killed in the battle was found on the hillside above the church, and four Wellingtonia trees were planted to mark it.[[cite:lp-pilleth-coflein,g19-friends-pilleth,g19-bradley-pilleth]]",
     ],
     cy=[
-        "Ar y bryniau o gwmpas Bryn Glas, uwchben eglwys fach Pyllalai, enillodd byddin Owain Glyndŵr fuddugoliaeth galed dros y Saeson dan Syr Edmund Mortimer, ar 22 Mehefin 1402.[[cite:lp-pilleth-coflein,bt-brynglas-usk,g19-bradley-pilleth]]",
+        "Ar y bryniau o gwmpas Bryn Glas, uwchben eglwys fach Pyllalai, trechodd byddin Owain Glyndŵr fyddin Seisnig Syr Edmund Mortimer ar 22 Mehefin 1402 a dal Mortimer yn garcharor, buddugoliaeth a gododd frwdfrydedd mawr drwy Gymru.[[cite:lp-pilleth-coflein,bt-brynglas-usk,g19-bradley-pilleth]]",
         "|| Brwydr Bryn Glas | 22 Mehefin 1402[[cite:lp-pilleth-coflein,k5-ogs-1402]]",
         "|| Enw Cymraeg | Pyllalai[[cite:lp-pilleth-coflein]]",
         "|| Cloch yr eglwys | Bwriwyd tua 1450[[cite:lp-pilleth-church]]",
@@ -223,7 +223,7 @@ LONG["chirk"] = dict(
         "## Castle of the March",
         "Roger Mortimer began the castle after Edward I gave him the lordship of Chirkland, on a plan like Harlech and Beaumaris, with round corner towers and half-round towers along the walls. The plan was larger than what was built, and its towers rise no higher than the walls.[[cite:lp-chirk-coflein,g24-cadw-chirk]]",
         "## The Davies gates",
-        "By 1719 the forecourt had a magnificent set of wrought-iron gates and screen, made by the brothers Robert and John Davies of Bersham. Particularly elaborate, they have since been moved from the forecourt to an entrance of the park.[[cite:lp-chirk-wiki,lp-chirk-coflein]]",
+        "By 1719 the forecourt had a magnificent set of wrought-iron gates and screen, made by the brothers Robert and John Davies of Bersham.[[cite:lp-chirk-wiki,lp-chirk-coflein]] Painted black with gold and crowned with the Myddelton arms, the gates were moved to a park entrance in 1770, and in 1888 they were set up between two lodges at the main Llwyn-y-Cil entrance to the park.[[cite:g75-coflein-chirkgates,lp-chirk-coflein,pl-nt-chirk]]",
         "## Country house",
         "In 1595 Sir Thomas Myddelton bought the castle and lordship for about £5,000, and his family lived here for four hundred years. Inside are a long gallery carved by Thomas Dugdale in 1678 and later work by A. W. N. and E. W. Pugin. For many years it was the home of Lord Howard de Walden, a great patron of drama and music in Wales, who wrote on the folklore of Wales himself.[[cite:g27-dwb-myddelton,g24-cadw-chirk,g75-dp-chirk,lp-chirk-coflein,g24-dwb-howarddewalden]]",
         "## Visiting",
@@ -241,7 +241,7 @@ LONG["chirk"] = dict(
         "## Castell y Mers",
         "Dechreuodd Roger Mortimer y castell wedi i Edward I roi arglwyddiaeth y Waun iddo, ar gynllun tebyg i Harlech a Biwmares, â thyrau crwn ar y corneli a thyrau hanner crwn ar hyd y muriau. Roedd y cynllun yn fwy na’r hyn a godwyd, ac nid yw ei dyrau’n codi’n uwch na’r muriau.[[cite:lp-chirk-coflein,g24-cadw-chirk]]",
         "## Gatiau Davies",
-        "Erbyn 1719 roedd gan y blaengwrt gatiau a sgrin haearn gyr godidog, a wnaed gan y brodyr Robert a John Davies o’r Bers. Maent yn arbennig o gywrain, ac fe’u symudwyd ers hynny o’r blaengwrt i un o fynedfeydd y parc.[[cite:lp-chirk-wiki,lp-chirk-coflein]]",
+        "Erbyn 1719 roedd gan y blaengwrt gatiau a sgrin haearn gyr godidog, a wnaed gan y brodyr Robert a John Davies o’r Bers.[[cite:lp-chirk-wiki,lp-chirk-coflein]] Wedi’u paentio’n ddu ac aur a’u coroni ag arfbais y Myddeltoniaid, symudwyd y gatiau i un o fynedfeydd y parc yn 1770, ac yn 1888 fe’u gosodwyd rhwng dau borthdy wrth brif fynedfa Llwyn-y-Cil i’r parc.[[cite:g75-coflein-chirkgates,lp-chirk-coflein,pl-nt-chirk]]",
         "## Plasty",
         "Yn 1595 prynodd Syr Thomas Myddelton y castell a’r arglwyddiaeth am tua £5,000, a bu ei deulu’n byw yma am bedwar can mlynedd. Y tu mewn mae oriel hir a gerfiwyd gan Thomas Dugdale yn 1678 a gwaith diweddarach gan A. W. N. ac E. W. Pugin. Am flynyddoedd lawer bu’n gartref i’r Arglwydd Howard de Walden, noddwr mawr i’r ddrama a cherddoriaeth yng Nghymru, a ysgrifennai ei hun ar lên gwerin Cymru.[[cite:g27-dwb-myddelton,g24-cadw-chirk,g75-dp-chirk,lp-chirk-coflein,g24-dwb-howarddewalden]]",
         "## Ymweld",
@@ -271,7 +271,7 @@ LONG["tretower"] = dict(
         "## From castle to court",
         "From about 1300 a house beside the castle took over as the family home, and its north range goes back to that time, though it was much altered in the 15th century.[[cite:lp-tretower-coflein,hh-tret-coflein]]",
         "## Glyndŵr in the Usk valley",
-        "In the years of Owain Glyndŵr’s rising Tretower castle was held for the king by James Berkeley, closely beleaguered by Owain’s men. In 1404, the Welsh chronicle tells, the Welsh won another great slaughter of the English at Craig-y-Dorth, between Penclawdd and Monmouth, where most of the English were slain and the rest were chased up to the town gate.[[cite:g72-bradley-1404,g02-annals-owain]]",
+        "In the years of Owain Glyndŵr’s rising Tretower castle was held for the king by James Berkeley, closely beleaguered by Owain’s men.[[cite:g72-bradley-1404]] In 1404 Owain threw himself across the path of the Earl of Warwick’s army at Mynydd Cwm-du, and though hard pressed there and nearly taken, he rallied his men, followed the Earl back to the Herefordshire border and beat him badly at Craig-y-Dorth.[[cite:g75-bradley-cwmdu]] There, the Welsh chronicle tells, the Welsh won another great slaughter of the English, between Penclawdd and Monmouth, where most of the English were slain and the rest were chased up to the town gate.[[cite:g02-annals-owain]]",
         "## The court of the Vaughans",
         "About 1450 Sir William Herbert gave Tretower to his elder half-brother, Sir Roger Vaughan, a grandson of Dafydd Gam, and the court passed to the Vaughans. Tree rings show that its great hall and ranges were built in one programme in the middle of the 15th century, and about 1480 Sir Roger’s son Sir Thomas closed the courtyard with an embattled gatehouse and a wall walk.[[cite:g75-cadw-tretower-lb,hh-tret-gatehouse,g27-dwb-vaughantretower,lp-tretower-coflein]]",
         "## A house of the Welsh gentry",
@@ -289,7 +289,7 @@ LONG["tretower"] = dict(
         "## O gastell i lys",
         "O tua 1300 daeth tŷ wrth ochr y castell yn gartref i’r teulu, ac mae ei res ogleddol yn dyddio o’r adeg honno, er iddi gael ei newid yn fawr yn y 15fed ganrif.[[cite:lp-tretower-coflein,hh-tret-coflein]]",
         "## Glyndŵr yn nyffryn Wysg",
-        "Ym mlynyddoedd gwrthryfel Owain Glyndŵr daliwyd castell Tre-tŵr dros y brenin gan James Berkeley, dan warchae caled gan wŷr Owain. Yn 1404, medd y cronicl Cymraeg, cafodd y Cymry laddfa fawr arall ar y Saeson yng Nghraig-y-Dorth, rhwng Penclawdd a Threfynwy, lle lladdwyd y rhan fwyaf o’r Saeson ac ymlid y gweddill hyd at borth y dref.[[cite:g72-bradley-1404,g02-annals-owain]]",
+        "Ym mlynyddoedd gwrthryfel Owain Glyndŵr daliwyd castell Tre-tŵr dros y brenin gan James Berkeley, dan warchae caled gan wŷr Owain.[[cite:g72-bradley-1404]] Yn 1404 taflodd Owain ei hun ar draws llwybr byddin Iarll Warwick ym Mynydd Cwm-du, ac er iddo gael ei wasgu’n galed yno a bron â’i ddal, casglodd ei wŷr ynghyd, dilynodd yr Iarll yn ôl i ffin swydd Henffordd a’i guro’n drwm yng Nghraig-y-Dorth.[[cite:g75-bradley-cwmdu]] Yno, medd y cronicl Cymraeg, cafodd y Cymry laddfa fawr arall ar y Saeson, rhwng Penclawdd a Threfynwy, lle lladdwyd y rhan fwyaf o’r Saeson ac ymlid y gweddill hyd at borth y dref.[[cite:g02-annals-owain]]",
         "## Llys y Fychaniaid",
         "Tua 1450 rhoddodd Syr William Herbert Dre-tŵr i’w hanner brawd hŷn, Syr Roger Vaughan, ŵyr i Ddafydd Gam, ac aeth y llys i’r Fychaniaid. Dengys cylchoedd coed i’r neuadd fawr a’i rhesi gael eu codi mewn un cynllun ganol y 15fed ganrif, a thua 1480 caeodd Syr Thomas, mab Syr Roger, y cwrt â phorthdy bylchog a rhodfa ar y mur.[[cite:g75-cadw-tretower-lb,hh-tret-gatehouse,g27-dwb-vaughantretower,lp-tretower-coflein]]",
         "## Tŷ bonedd Cymreig",
