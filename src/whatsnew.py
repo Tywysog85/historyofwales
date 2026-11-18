@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Prydydd y Moch, every poem in full", "Prydydd y Moch, pob cerdd yn llawn",
+     "All 33 poems of Llywarch ap Llywelyn, Prydydd y Moch, the chief poet of Llywelyn the Great, are now on the site in full Welsh with long guides: the Great Song and the Little Song to Llywelyn, his warning that gave him his name, his ride to Gwenllian of Caerleon, the war in the south with Rhys Gryg, and his awdl of the hot iron.",
+     "Mae pob un o 33 cerdd Llywarch ap Llywelyn, Prydydd y Moch, pencerdd Llywelyn Fawr, ar y wefan bellach yn Gymraeg llawn gydag arweiniad hir: y Canu Mawr a’r Canu Bychan i Lywelyn, y bygythiad a roddodd iddo’i enw, ei daith at Wenllian o Gaerllion, y rhyfel yn y de gyda Rhys Gryg, ac awdl yr haearn twym.",
+     "text-prydydd-moch-canu-mawr.html"),
     ("2026-11-18", "Chapels of Wales", "Capeli Cymru",
      "How the Welsh built their chapels: Maesyronnen, made from a farmhouse in 1696–97, the barn chapel of Pen-rhiw at St Fagans, and the Tabernacl in Morriston, the Cathedral of Welsh Nonconformity.",
      "Sut y cododd y Cymry eu capeli: Maesyronnen, a wnaed o ffermdy yn 1696–97, capel ysgubor Pen-rhiw yn Sain Ffagan, a’r Tabernacl yn Nhreforys, Cadeirlan Anghydffurfiaeth Gymraeg.",
