@@ -5868,6 +5868,8 @@ BP.register_pictures()
 style += BP.CSS
 import poembox as PB  # noqa: E402  (poems and cynghanedd shown line by line: src/poembox.py, the Dafydd ap Gwilym page)
 style += PB.CSS
+import ms_images as MSI  # noqa: E402  (manuscript pages on text pages: src/ms_images.py)
+style += MSI.CSS
 TPK.setup(globals())
 import family as FAM  # noqa: E402  (family history: family-history.html, src/family.py)
 FAM.setup(globals())
