@@ -42,6 +42,23 @@ for _m in ("town_rich_north", "town_rich_mid", "town_rich_south", "village_rich_
         assert _k not in CITES, f"{_m}: source key {_k} used twice"
         CITES[_k] = _v
 
+# three-minute top-ups (Ifan, 18 November 2026: "all pages are meant to be at least a 3 minute read"): town_more_3min*.py
+# hold ADD["town-<slug>"] = dict(en=[...], cy=[...]) in the long-read format, added to the end of that town's story.
+for _m in ("town_more_3min", "town_more_3min_b", "town_more_3min_c", "town_more_3min_d", "town_more_3min_e", "town_more_3min_f"):
+    try:
+        _mod = __import__(_m)
+    except ModuleNotFoundError as _err:
+        if _err.name != _m:
+            raise
+        continue
+    for _k, _v in _mod.ADD.items():
+        assert _k in LONG and LONG[_k].get("rich"), f"{_m}: {_k} is not a town with a rich page"
+        assert len(_v["en"]) == len(_v["cy"]), f"{_m}: {_k} has {len(_v['en'])} English lines and {len(_v['cy'])} Welsh"
+        LONG[_k] = {**LONG[_k], "en": list(LONG[_k]["en"]) + _v["en"], "cy": list(LONG[_k]["cy"]) + _v["cy"]}
+    for _k, _v in getattr(_mod, "CITES", {}).items():
+        assert _k not in CITES, f"{_m}: source key {_k} used twice"
+        CITES[_k] = _v
+
 # the photo at the top of each town page, picked from Wikimedia Commons (src/town_pics.py)
 import town_pics as _TP  # noqa: E402
 PICS.update({k: v for k, v in _TP.PICS.items() if k not in PICS})
