@@ -1,77 +1,11 @@
 {
- "branch": "",
- "out": "_research/text/buildings4",
- "page_chars": 14000,
+ "branch": "claude/project-thread-xok5sk",
+ "out": "_research/fulltext",
  "items": [
   {
-   "key": "d-plasmawr",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3634",
-    "https://coflein.gov.uk/en/site/16754/",
-    "https://cadw.gov.wales/visit/places-to-visit/plas-mawr-elizabethan-town-house",
-    "https://cadw.gov.wales/visit/places-to-visit/plas-mawr-elizabethan-town-house/history"
-   ]
-  },
-  {
-   "key": "d-gwydir",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3161",
-    "https://www.gwydircastle.co.uk/history",
-    "https://www.gwydircastle.co.uk/"
-   ]
-  },
-  {
-   "key": "d-llancaiach",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13562",
-    "https://www.llancaiachfawr.co.uk/",
-    "https://coflein.gov.uk/en/site/18915/"
-   ]
-  },
-  {
-   "key": "d-plasteg",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7",
-    "https://coflein.gov.uk/en/site/36160/"
-   ]
-  },
-  {
-   "key": "e-teilo",
-   "urls": [
-    "https://museum.wales/stfagans/buildings/st_teilos_church/",
-    "https://museum.wales/articles/1399/A-medieval-church-moves-to-the-Museum/",
-    "https://coflein.gov.uk/en/site/94698/"
-   ]
-  },
-  {
-   "key": "e-partrishow",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6687",
-    "https://coflein.gov.uk/en/site/163422/"
-   ]
-  },
-  {
-   "key": "e-llangar",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=704",
-    "https://cadw.gov.wales/visit/places-to-visit/llangar-old-parish-church",
-    "https://cadw.gov.wales/visit/places-to-visit/llangar-old-parish-church/history"
-   ]
-  },
-  {
-   "key": "e-rug",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=671",
-    "https://cadw.gov.wales/visit/places-to-visit/rug-chapel",
-    "https://cadw.gov.wales/visit/places-to-visit/rug-chapel/history"
-   ]
-  },
-  {
-   "key": "e-melangell",
-   "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7634",
-    "https://heritage.churchinwales.org.uk/church-heritage-record-st-melangel-pennant-melangell-1671",
-    "https://stmelangell.org/the-shrine-church-of-saint-melangell/"
+   "key": "rob-geof",
+   "raw": [
+    "https://archive.org/download/chronicleofkings00geof/chronicleofkings00geof_djvu.xml"
    ]
   }
  ]
