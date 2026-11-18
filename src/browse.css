@@ -71,3 +71,14 @@
 .tlm-go { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem }
 .tlm-x { position: absolute; top: .5rem; right: .6rem; width: 44px; height: 44px; border: 0; background: none; color: var(--ink); font-size: 1.7rem; cursor: pointer }
 @media (max-width: 560px) { .tlm-in { grid-template-columns: 1fr } .tlm-svg { max-width: 11rem; margin: 0 auto } }
+
+/* phones: the timeline's ages stack down the page, one full-width row each, so nobody has to swipe sideways (Ifan, 18 Nov 2026) */
+@media (max-width: 600px) {
+  #tl-filter { display: grid; grid-template-columns: minmax(0, 1fr); gap: .4rem; overflow: visible; -webkit-mask-image: none; mask-image: none; padding-block: 0; margin-block: 0 }
+  #tl-filter .chip { display: flex; align-items: center; gap: .5rem; width: 100%; text-align: left; font-size: .9rem; padding: .55rem .95rem; margin: 0 }
+  #tl-filter .chip:last-child { margin-right: 0 }
+  #tl-filter .chip .c-dates { margin-left: auto }
+  #tl-filter .chip[data-v="all"] { justify-content: center }
+  /* the subject chips below still swipe, but each stays on one line instead of squashing to three */
+  #tl-topic .chip { flex: none; white-space: nowrap }
+}

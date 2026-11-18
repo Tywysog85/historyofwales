@@ -104,7 +104,7 @@
   if (mb) mb.addEventListener("click", function () { setMenu(menu.hidden); });
   /* the phone bar along the bottom (Search, Timeline, Map, Menu): its Menu button opens and closes the same menu */
   if (tbm) tbm.addEventListener("click", function () { setMenu(menu.hidden); });
-  /* the menu's groups are <details>, open in the HTML; on phones all but Explore start folded, so the twelve ages are one tap */
+  /* the menu's groups are <details>, open in the HTML; on phones all but Explore and Read start folded, so the twelve ages are one tap */
   if (menu) {
     var narrow = window.matchMedia && matchMedia("(max-width: 760px)");
     Array.prototype.forEach.call(menu.querySelectorAll("details.menu-group"), function (el) {
