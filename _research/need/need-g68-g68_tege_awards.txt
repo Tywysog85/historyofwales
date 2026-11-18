@@ -1,0 +1,129 @@
+=== SOURCE: https://www.emmys.com/bios/taron-egerton
+TITLE: Taron Egerton | Emmy Awards and Nominations | Television Academy
+(opened as https://www.televisionacademy.com/bios/taron-egerton)
+Home
+>
+Awards
+Taron Egerton
+Taron Egerton
+Performer
+{
+modalOpen = true;
+activeMediaItem('brightcove::6331069737112.jpg');
+});
+">
+{
+modalOpen = true;
+activeMediaItem('assets::Archives/black-bird-900x564.png');
+});
+">
+{
+modalOpen = true;
+activeMediaItem('assets::photos-article/black-bird-1246x780.jpg');
+});
+">
+{
+modalOpen = true;
+activeMediaItem('assets::photos-gallery/pte-2022-0112.jpg');
+});
+">
+Close
+/
+Photo Credit:
+Photo Credit:
+/
+Learn More:
+IMDb
+Taron Egerton
+Performer
+{
+modalOpen = true;
+activeMediaItem('brightcove::6331069737112.jpg');
+});
+">
+{
+modalOpen = true;
+activeMediaItem('assets::Archives/black-bird-900x564.png');
+});
+">
+{
+modalOpen = true;
+activeMediaItem('assets::photos-article/black-bird-1246x780.jpg');
+});
+">
+{
+modalOpen = true;
+activeMediaItem('assets::photos-gallery/pte-2022-0112.jpg');
+});
+">
+0 || honorsCount > 0) || newsCount > 0">
+0 || honorsCount > 0"
+@click.prevent="currentTab = 'awards'" :class="{'active' : currentTab === 'awards'}"
+role="tab" aria-controls="nominations-tab-content">Awards & Nominations
+0"
+@click.prevent="currentTab = 'news'" :class="{'active' : currentTab === 'news'}"
+role="tab" aria-controls="articles-tab-content">News & Features
+0 || honorsCount > 0)">
+1
+Nomination
+Nominee
+Outstanding Lead Actor In A Limited Or Anthology Series Or Movie - 2023
+Taron Egerton , as James Keene
+Black Bird
+Apple TV+
+Apple Studios
+0">
+{ newsCount = 1; })">
+75th Emmy Nominations: Lead Actor In A Limited Or Anthology Series Or Movie
+{ newsCount = 2; })">
+May 7, 2023
+Black Bird Takes Flight
+Learn More:
+IMDb
+Click here if you have updates to this page.
+The Television Academy database lists prime-time Emmy information. Click here to learn more.
+
+=== SOURCE: https://web.archive.org/web/20210516180636/https://www.hollywoodreporter.com/movies/movie-news/box-office-milestone-kingsman-crosses-792369/
+TITLE: Box Office Milestone: ‘Kingsman’ Crosses $400 Million Worldwide – The Hollywood Reporter
+By
+Rebecca Ford
+Plus Icon
+Rebecca Ford
+editor
+optional screen reader
+View All
+April 29, 2015 1:37pm
+Share this article on Facebook
+Share this article on Twitter
+Share this article on Email
+Share this article on Print
+Share this article on Comment
+Share this article on Whatsapp
+Share this article on Linkedin
+Share this article on Reddit
+Share this article on Pinit
+Share this article on Tumblr
+Kingsman: The Secret Service Still - H 2015
+Jaap Buitendijk
+Share this article on Facebook
+Share this article on Twitter
+Share this article on Email
+Share this article on Print
+Share this article on Comment
+Share this article on Whatsapp
+Share this article on Linkedin
+Share this article on Reddit
+Share this article on Pinit
+Share this article on Tumblr
+Matthew Vaughn ‘s Kingsman : The Secret Service has stylishly kicked its way past $400 million worldwide.
+The Colin Firth -starring film, which first hit theaters over the four-day Valentine’s Day and Presidents Day weekend in February, has earned $275.2 million internationally and $126.6 million domestically for a total $401.8 million.
+The film, from 20th Century Fox based on the comic book The Secret Service by Dave Gibbons and Mark Millar, centers on a spy organization that recruits an unrefined street kid ( Taron Egerton ) into the agency’s ultra-competitive training program.
+Fox’s stylish actioner , made for $80 million, is a cultural phenomenon in Asia, earning north of $74.7 million in China and $46.9 million in South Korea.
+Globally, the film is now seated as the No. 26 R-rated film of all time, ahead of Wolf of Wall Street and behind Prometheus . It will pass Prometheus both internationally and worldwide when The Kingsman opens in Japan later this year.
+And there’s probably more Kingsman on the way. Fox is brewing a sequel, but at this time a deal has yet to be sealed with Vaughn.
+THR Newsletters
+Sign up for THR news straight to your inbox every day
+Subscribe
+Sign Up
+
+=== SOURCE: https://www.nytimes.com/2020/01/02/movies/taron-egerton-rocketman-oscars.html FAILED HTTP Error 403: Forbidden

@@ -1,0 +1,36 @@
+=== SOURCE: https://archives.library.wales/index.php/vivian-family-barons-swansea FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://catalogues.royalsociety.org/CalmView/rdf/persons/NA7099
+TITLE: 
+﻿
+Person
+Vivian; John Henry (1785 - 1855)
+Vivian
+John Henry
+1785 - 1855
+Male
+09 August 1785
+10 February 1855
+Marino, near Swansea (1822)
+Career:
+MP for Swansea (1832-1855)
+Fellow
+09/01/1823
+37
+Sources:
+Bulloch's Roll
+International Standard Archival Authority Record for Corporate Bodies, Persons and Families - ISAAR(CPF) - Ottawa 1996 ISBN 0-9696035-3-3
+National Council on Archives, Rules for the Construction of Personal, Place and Corporate Names, 1997
+9 Aug 1785 - 10 Feb 1855
+NA7099
+21/11/2001
+Andyg
+Martind
+21/07/2026
+RS_NET\JonathanB
+Yes
+6324bed1-99e4-47d1-ad43-1e5835f35e61
+
+=== SOURCE: https://discovery.nationalarchives.gov.uk/details/c/F62782
+TITLE: 
+
