@@ -183,8 +183,7 @@ function build(K) {
       [-1.5, 0, 1.4].forEach((o) => { const [x, z] = at(H.s1 - 2.65, (H.t0 + H.t1) / 2 + o); const c = cyl(.05, .04, .15, M.gold, x, yd + .9, z, 8); c.castShadow = false; });
       [[-12.6, 1], [-6.6, -1]].forEach(([t, k]) => { const [x, z] = at(17.8, t); table(x, z, 6.6, .8, RY, y0); const [b1x, b1z] = at(17.8, t - .7 * k); bench(b1x, b1z, 6.2, RY, y0); const [b2x, b2z] = at(17.8, t + .7 * k); bench(b2x, b2z, 6.2, RY, y0); }); }
     // a hanging behind the prince's seat
-    { const hm = new THREE.MeshStandardMaterial({ map: K.hanging("#9c1f1a", "#d4a531", "#e8d9a0", "roundel"), roughness: .95, side: THREE.DoubleSide });
-      hm.map.repeat.set(1.8, .9); const m = new THREE.Mesh(new THREE.PlaneGeometry(4.6, 1.8), hm); const [x, z] = at(sn - H.T / 2 - .03, (H.t0 + H.t1) / 2); m.position.set(x, y0 + .3 + 2.1, z); m.rotation.y = RY + Math.PI / 2; scene.add(m); }
+    { const tm = (H.t0 + H.t1) / 2, [x, z] = at(sn - H.T / 2 - .03, tm), [x2, z2] = at(sn - H.T / 2 - 1.03, tm); K.armsHanging(x, y0 + .3 + 2.2, z, Math.atan2(x2 - x, z2 - z), 3.2, 2.2, "gwynedd", "#2f5a34"); }   // facing down the hall   // the arms of Gwynedd
     { const Lt = new THREE.PointLight(0xffc27a, 2.4, 10, 1.6); const [x, z] = at(H.s1 - 3, (H.t0 + H.t1) / 2); Lt.position.set(x, y0 + 2.6, z); scene.add(Lt); }
   }
 
@@ -204,8 +203,7 @@ function build(K) {
       const [cx, cz] = at(Y.s1 - .3, (Y.t0 + Y.t1) / 2); block(1.0, 2.2, 1.1, M.rubble, cx, wy + 3.4, cz, RY); smoke(cx, wy + 4.6, cz, 3); }
     { const [x, z] = at(16, 10.6); block(2.0, .45, 1.5, M.oak, x, y0 + .23, z, RY); block(1.9, .2, 1.4, M.red, x, y0 + .55, z, RY); block(.25, 1.2, 1.5, M.oak, ...at(15, 10.6), RY);
       const [kx, kz] = at(21.5, 11.4); block(1.1, .6, .6, M.darkwood, kx, y0 + .3, kz, RY); }
-    { const hm = new THREE.MeshStandardMaterial({ map: K.hanging("#2f5a34", "#d4a531", "#e8d9a0", "roundel"), roughness: .95, side: THREE.DoubleSide });
-      hm.map.repeat.set(1.4, .8); const m = new THREE.Mesh(new THREE.PlaneGeometry(3.4, 1.6), hm); const [x, z] = at(19.5, te - Y.T / 2 - .03); m.position.set(x, y0 + 1.9, z); m.rotation.y = RY + Math.PI; scene.add(m); }
+    { const [x, z] = at(19.5, te - Y.T / 2 - .03); K.armsHanging(x, y0 + 1.95, z, RY + Math.PI, 2.2, 1.9, "gwynedd", "#7a1a14"); }
     { const Lt = new THREE.PointLight(0xffc27a, 1.8, 8, 1.6); const [x, z] = at(20, 8.5); Lt.position.set(x, y0 + 2.2, z); scene.add(Lt); }
   }
 
@@ -226,9 +224,8 @@ function build(K) {
   { const yb = shed(-10, 20.5, 7, 5, 2.5, [[[3.5, 1.6]], [], [], []]); const [x, z] = at(-10, 21); smoke(x, yb + 4.6, z, 3); }   // the brewhouse
   shed(30.5, 19, 3, 2.6, 2.1, [[[1.5, .9]], [], [], []]);                                 // the latrine, in the corner by the wall
   // the well, a mounting block, a cart
-  { const [wx, wz] = at(-4, 2); const g = new THREE.CylinderGeometry(1, 1, 1, 16, 1, true), m = new THREE.Mesh(g, M.rubble); m.material.side = THREE.DoubleSide; m.position.set(wx, G(wx, wz) + .2, wz); m.castShadow = true; scene.add(m); posts.push([wx, wz, 1.05]);
-    [-1, 1].forEach((k) => bblock(.14, 1.6, .14, M.oak, wx + k * .85, G(wx, wz) + 1.0, wz, 0)); bblock(1.9, .14, .14, M.oak, wx, G(wx, wz) + 1.8, wz, 0); }
-  { const [cx, cz] = at(-6, -22); const gy = G(cx, cz); block(2.6, .12, 1.4, M.boards, cx, gy + .75, cz, RY); [-1, 1].forEach((k) => { const [wx, wz] = at(-6.1, -22 + k * .8); const wh = cyl(.55, .55, .1, M.darkwood, wx, gy + .55, wz, 14); wh.rotation.set(Math.PI / 2, RY, 0); }); posts.push([cx, cz, 1.4]); }
+  { const [wx, wz] = at(-4, 2); K.well(wx, wz, G, RY); }
+  { const [cx, cz] = at(-6, -22); K.cart(cx, cz, RY + Math.PI / 2, G); }
 
   // ----- the church of St Beuno: a nave and a chancel of the 1100s, the round-headed west door, a bellcote -----
   {
@@ -237,7 +234,7 @@ function build(K) {
     const N = { x0: CH.x - 5.4, x1: CH.x + 5.4, z0: CH.z - 3.35, z1: CH.z + 3.35 }, Cn = { x0: N.x1 - .2, x1: N.x1 + 8.3, z0: CH.z - 3.1, z1: CH.z + 3.1 };
     wallLine(N.x0, N.z0 + T / 2, N.x1, N.z0 + T / 2, y0 + 4.2 - g, T, M.lime, [], g);
     wallLine(N.x0, N.z1 - T / 2, N.x1, N.z1 - T / 2, y0 + 4.2 - g, T, M.lime, [[3.4, 1.2]], g, y0 + 2.2 - g);
-    wallLine(N.x0 + T / 2, N.z0 + T, N.x0 + T / 2, N.z1 - T, y0 + 4.2 - g, T, M.lime, [[3.35 - T, 1.4]], g, y0 + 2.6 - g);
+    wallLine(N.x0 + T / 2, N.z0 + T, N.x0 + T / 2, N.z1 - T, y0 + 4.2 - g, T, M.lime, [[3.35 - T, 1.56]], g, y0 + 3.4 - g);
     wallLine(Cn.x0, Cn.z0 + T / 2, Cn.x1, Cn.z0 + T / 2, y0 + 3.6 - g, T, M.lime, [], g);
     wallLine(Cn.x0, Cn.z1 - T / 2, Cn.x1, Cn.z1 - T / 2, y0 + 3.6 - g, T, M.lime, [[4, .5]], g, y0 + 2.6 - g);
     wallLine(Cn.x1 - T / 2, Cn.z0 + T, Cn.x1 - T / 2, Cn.z1 - T, y0 + 6.2 - g, T, M.lime, [[3.1 - T, .6]], g, y0 + 3.6 - g);
@@ -248,9 +245,26 @@ function build(K) {
     roof((Cn.x0 + Cn.x1) / 2 + .4, CH.z, Cn.x1 - Cn.x0 - .8, Cn.z1 - Cn.z0, y0 + 3.6, 3.2, M.slate, 0, .4, M.lime, T);
     { const bx = N.x0 + T / 2; block(T, 1.8, 1.4, M.lime, bx, y0 + 4.2 + 3.6 + .6, CH.z, 0); const bell = new THREE.Mesh(new THREE.CylinderGeometry(.15, .3, .45, 10), M.iron); bell.position.set(bx, y0 + 4.2 + 3.6 + .5, CH.z); scene.add(bell); }
     // the west door: a round arch of dressed stone, its rings of chevrons and the heads of beasts
-    { const ax = N.x0 - .05, ar = new THREE.Mesh(new THREE.TorusGeometry(.95, .17, 8, 20, Math.PI), M.stone); ar.rotation.y = Math.PI / 2; ar.position.set(ax, y0 + 2.6, CH.z); ar.castShadow = true; scene.add(ar);
-      for (let i = 0; i < 9; i++) { const a = i / 8 * Math.PI, b = new THREE.Mesh(new THREE.SphereGeometry(.11, 8, 6), M.stone); b.position.set(ax - .1, y0 + 2.6 + Math.sin(a) * 1.13, CH.z + Math.cos(a) * 1.13); scene.add(b); }
-      [-1, 1].forEach((k) => bblock(.3, 2.6, .3, M.stone, ax, y0 + 1.3, CH.z + k * .95, 0)); bblock(.1, 2.5, 1.6, M.darkwood, N.x0 + .2, y0 + 1.25, CH.z, 0); }
+    // (Ifan: the door did not fill the arch, and balls stood round it) the opening now rises into the round head, the stone
+    // filling the corners above the springing; voussoirs of dressed stone with a hood over them; the two oak leaves, round-
+    // headed to fit, stand open into the nave
+    { const ax = N.x0 - .05, RA = .78, sp = y0 + 2.6;
+      const ar = new THREE.Mesh(new THREE.TorusGeometry(RA + .17, .17, 8, 24, Math.PI), M.stone); ar.rotation.y = Math.PI / 2; ar.position.set(ax, sp, CH.z); ar.castShadow = true; scene.add(ar);
+      for (let i = 0; i < 13; i++) { const a = (i + .5) / 13 * Math.PI, r = RA + .2; bblock(.2 + (i % 2) * .05, .34, .17, M.stone, ax - .02 - (i % 2) * .03, sp + Math.sin(a) * r, CH.z + Math.cos(a) * r, 0, Math.PI / 2 - a); }   // the voussoirs, alternately set forward
+      const hood = new THREE.Mesh(new THREE.TorusGeometry(RA + .42, .06, 6, 28, Math.PI), M.stone); hood.rotation.y = Math.PI / 2; hood.position.set(ax - .06, sp, CH.z); scene.add(hood);
+      [-1, 1].forEach((k) => { bblock(.3, 2.6, .3, M.stone, ax, y0 + 1.3, CH.z + k * (RA + .15), 0); bblock(.36, .14, .36, M.stone, ax, sp - .07, CH.z + k * (RA + .15), 0); });   // the jambs and their imposts
+      { const shp = new THREE.Shape(); shp.moveTo(-RA, 0); shp.lineTo(-RA, .8); shp.lineTo(RA, .8); shp.lineTo(RA, 0); shp.absarc(0, 0, RA, 0, Math.PI, false);   // the stone over the round head, inside the wall
+        const geo = new THREE.ExtrudeGeometry(shp, { depth: T, bevelEnabled: false }); const m = new THREE.Mesh(geo, M.lime); m.rotation.y = Math.PI / 2; m.position.set(N.x0, sp, CH.z); m.castShadow = m.receiveShadow = true; scene.add(m); }
+      K.doorLeaves(N.x0 + T, y0, CH.z, 0, 1, 1, 0, 2 * RA, 2.6, true, .9); }
+    // inside (Ifan: grass on the floor, bare): a floor of stone flags, a stone bench round the nave walls, the font by the
+    // west door, a step up into the chancel, the stone altar at its east end with its linen and two candles
+    { const fl = (x0, x1, z0, z1, top) => { const b = block(x1 - x0, top - g, z1 - z0, M.stone, (x0 + x1) / 2, (top + g) / 2, (z0 + z1) / 2, 0); b.castShadow = false; b.receiveShadow = true; };
+      fl(N.x0 + T - .02, N.x1, N.z0 + T - .02, N.z1 - T + .02, y0 + .03); fl(Cn.x0, Cn.x1 - T + .02, Cn.z0 + T - .02, Cn.z1 - T + .02, y0 + .2);
+      [N.z0 + T + .2, N.z1 - T - .2].forEach((z) => bblock(N.x1 - N.x0 - 2 * T - 2.2, .42, .4, M.stone, (N.x0 + N.x1) / 2 + .7, y0 + .24, z, 0));
+      { const fx = N.x0 + T + 1.3, fz = CH.z - 1.7; cyl(.25, .3, .55, M.stone, fx, y0 + .3, fz, 12); cyl(.42, .3, .38, M.stone, fx, y0 + .76, fz, 16); const wat = new THREE.Mesh(new THREE.CircleGeometry(.34, 16), M.water); wat.rotation.x = -Math.PI / 2; wat.position.set(fx, y0 + .93, fz); scene.add(wat); posts.push([fx, fz, .5]); }
+      const alx = Cn.x1 - T - .6; block(.8, 1.0, 1.7, M.stone, alx, y0 + .7, CH.z, 0); posts.push([alx, CH.z - .5, .6], [alx, CH.z + .5, .6]);
+      bblock(.84, .02, 1.5, M.lime, alx, y0 + 1.21, CH.z, 0); [-1, 1].forEach((k) => { cyl(.05, .07, .3, M.gold, alx + .1, y0 + 1.37, CH.z + k * .55, 8); cyl(.025, .025, .22, M.lime, alx + .1, y0 + 1.63, CH.z + k * .55, 6); });
+      { const L = new THREE.PointLight(0xffd29a, 1.2, 7, 1.6); L.position.set(alx - .8, y0 + 2.2, CH.z); scene.add(L); } }
     // the churchyard wall, round, and the stones of the graves
     const rr = 24; for (let i = 0; i < 28; i++) { const a0 = i / 28 * 6.283, a1 = (i + 1) / 28 * 6.283; if (i === 13 || i === 0) continue; const x1 = CH.x + 2 + Math.cos(a0) * rr, z1 = CH.z + Math.sin(a0) * rr, x2 = CH.x + 2 + Math.cos(a1) * rr, z2 = CH.z + Math.sin(a1) * rr; const g1 = G(x1, z1), g2 = G(x2, z2), lo = Math.min(g1, g2) - .5; wallSeg(x1, z1, x2, z2, (g1 + g2) / 2 + 1.2 - lo, .7, M.rubble, lo); }   // sunk into the ground, so no gap shows under it on a slope
     for (let i = 0; i < 26; i++) { const a = R() * 6.283, r = 9 + R() * 12, x = CH.x + 2 + Math.cos(a) * r, z = CH.z + Math.sin(a) * r; if (Math.abs(z - CH.z) < 2.5 && x < CH.x) continue; bblock(.5, .7 + R() * .3, .12, M.stone, x, G(x, z) + .3, z, R() * .3); }
@@ -273,20 +287,21 @@ function build(K) {
     const sg = new THREE.PlaneGeometry(40000, 40000); sg.rotateX(-Math.PI / 2);
     const seaM = M.water.clone(); seaM.color.set(0x55747e); seaM.transparent = false;
     const sea = new THREE.Mesh(sg, seaM); sea.position.y = SEA; sea.receiveShadow = true; scene.add(sea);
-    const Pp = [], I = [];
-    let k = 0;
+    const RS = [];
+    const wy = (x, z, ux, uz, wdt) => Math.max(SEA + .05, Math.max(G(x - uz * wdt, z + ux * wdt), G(x, z), G(x + uz * wdt, z - ux * wdt)) + .5);
     for (let i = 0; i < RIVER.length - 1; i++) {
       const [x1, z1] = RIVER[i], [x2, z2] = RIVER[i + 1], L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L, n = Math.ceil(L / 8);
       for (let j = 0; j < n; j++) {
-        const x = x1 + ux * L * j / n, z = z1 + uz * L * j / n, wdt = 3.5 + 18 * smooth(500, 1300, z), y = Math.max(SEA + .05, Math.max(G(x - uz * wdt, z + ux * wdt), G(x, z), G(x + uz * wdt, z - ux * wdt)) + .5);
-        Pp.push(x + uz * wdt, y, z - ux * wdt, x - uz * wdt, y, z + ux * wdt);
-        if (k) { const a = (k - 1) * 2; I.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); } k++;
+        const x = x1 + ux * L * j / n, z = z1 + uz * L * j / n, wdt = 3.5 + 18 * smooth(500, 1300, z);
+        RS.push([x, z, ux, uz, wdt, wy(x, z, ux, uz, wdt)]);
       }
     }
-    const rg = new THREE.BufferGeometry(); rg.setAttribute("position", new THREE.Float32BufferAttribute(Pp, 3)); rg.setIndex(I); rg.computeVertexNormals();
-    const wm = new THREE.Mesh(rg, M.water); wm.material.polygonOffset = true; wm.material.polygonOffsetFactor = -2; scene.add(wm);
-    // stepping stones at the ford
-    for (let i = 0; i < 7; i++) { const x = FORD[0] - 6 + i * 2, z = FORD[1] + (R() - .5) * .6; const st = cyl(.45, .55, .5, M.stone, x, G(x, z) + .6, z, 7); st.castShadow = true; }
+    K.river(RS, G, { x: FORD[0], z: FORD[1], near: 500 });
+    // stepping stones at the ford: rough flat-topped boulders bedded in the river bed, their tops just out of the water,
+    // only where the water is (Ifan: they floated, and two stood on the bank)
+    { const yW = wy(FORD[0], FORD[1], 0, 1, 3.5), sg = new THREE.DodecahedronGeometry(1, 1);
+      for (let i = 0; i < 9; i++) { const x = FORD[0] - 4 + i * .85 + (R() - .5) * .15, z = FORD[1] + (R() - .5) * .4, gb = G(x, z); if (gb > yW - .12) continue;
+        const r = .4 + R() * .08, h = yW + .2 - gb + .15, st = new THREE.Mesh(sg, M.stone); st.scale.set(r, h / 2, r * .9); st.position.set(x, gb - .15 + h / 2, z); st.rotation.y = R() * 6; st.castShadow = st.receiveShadow = true; scene.add(st); } }
   }
 
   // ----- beyond the surveyed land: the island going on to the north and east, the sea to the south and west -----
@@ -371,8 +386,8 @@ function build(K) {
 }
 
 // inside the hall or the chamber
-const indoor = (x, z) => { const [s, t] = loc(x, z); return (s > HALL.s0 + 1 && s < HALL.s1 - 1 && t > HALL.t0 + 1 && t < HALL.t1 - 1) || (s > YST.s0 + .9 && s < YST.s1 - .9 && t > YST.t0 + .9 && t < YST.t1 - .9); };
-const grass = (x, z) => { const [s, t] = loc(x, z), d = sdEnc(s, t); if (d < -2.5 || (d > 2 && d < 7.5)) return false; if (laneDist(x, z) < 3 || riverD(x, z) < 8 || B(x, z) < SEA + 2) return false; return true; };
+const indoor = (x, z) => { const [s, t] = loc(x, z); return (s > HALL.s0 + 1 && s < HALL.s1 - 1 && t > HALL.t0 + 1 && t < HALL.t1 - 1) || (s > YST.s0 + .9 && s < YST.s1 - .9 && t > YST.t0 + .9 && t < YST.t1 - .9) || (x > CH.x - 4.6 && x < CH.x + 13.4 && Math.abs(z - CH.z) < 2.6); };
+const grass = (x, z) => { const [s, t] = loc(x, z), d = sdEnc(s, t); if (d < -2.5 || (d > 2 && d < 7.5)) return false; if (x > CH.x - 6 && x < CH.x + 14.5 && Math.abs(z - CH.z) < 4) return false; if (laneDist(x, z) < 3 || riverD(x, z) < 8 || B(x, z) < SEA + 2) return false; return true; };
 function planExtra(c, P2, k) {
   c.strokeStyle = "rgba(95,122,128,.9)"; c.lineWidth = 6 * k;
   c.beginPath(); RIVER.forEach(([x, z], i) => { const [a, b] = P2(x, z); i ? c.lineTo(a, b) : c.moveTo(a, b); }); c.stroke();

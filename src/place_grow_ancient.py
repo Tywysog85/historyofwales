@@ -138,15 +138,11 @@ GROW["tinkinswood"] = dict(en=[
 ])
 
 GROW["maenceti"] = dict(en=[
-    "## The road over the ridge",
-    "Cefn Bryn rises to 188 metres, the second highest point on Gower. A road runs along it from Cilibion to Reynoldston, once called the Old Coal Road and the Red Road. Its humps and dips come from swallow holes in the limestone beneath, and sheep, wild ponies and cattle wander along it as they please.[[cite:pg-cefnbryn-wiki]]",
     "## Broad Pool",
     "Beneath the ridge, at Cilibion, lies Broad Pool, a large body of fresh water in a shallow basin on the limestone plateau below Cefn Bryn. It is now a nature reserve of the Wildlife Trust of South and West Wales.[[cite:g71-wtsww-broadpool]]",
     "## A land of tombs",
     "In 1956 Gower, the land Maen Ceti looks out over, became the first Area of Outstanding Natural Beauty in the United Kingdom. Other tombs of the first farmers stand across the peninsula, among them the two tombs called Sweyne’s Howes on the eastern side of Rhossili Down, and Parc Cwm in its narrow dry valley, where at least forty people were laid to rest.[[cite:g08-herald-gower,g08-heneb-rhossilidown,lp-parclebreos-coflein]]",
 ], cy=[
-    "## Y ffordd dros y gefnen",
-    "Mae Cefn Bryn yn codi i 188 metr, ail fan uchaf Gŵyr. Mae ffordd yn rhedeg ar ei hyd o Gilibion i Reynoldston, a elwid unwaith yr Hen Ffordd Lo a’r Ffordd Goch. Daw ei thwmpathau a’i phantiau o lyncdyllau yn y calchfaen oddi tani, ac mae defaid, merlod gwyllt a gwartheg yn crwydro ar ei hyd fel y mynnant.[[cite:pg-cefnbryn-wiki]]",
     "## Broad Pool",
     "O dan y gefnen, yng Nghilibion, mae Broad Pool, corff mawr o ddŵr croyw mewn pant bas ar y llwyfandir calchfaen o dan Gefn Bryn. Mae’n warchodfa natur Ymddiriedolaeth Natur De a Gorllewin Cymru heddiw.[[cite:g71-wtsww-broadpool]]",
     "## Gwlad y beddrodau",

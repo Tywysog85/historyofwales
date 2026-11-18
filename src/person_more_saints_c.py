@@ -119,12 +119,12 @@ ADD["mynyddog-mwynfawr"] = dict(en=[
     "## His name",
     "In the Welsh of the poem his name is written Mynydawc Mwynvawr. The Gododdin sings of gosgord mynydawc, the war band of Mynyddog, whose lives were the price of their feast of mead, after a year over mead and great their purpose.[[cite:g29-mj-gododdin-w,g38-gododdin-w]]",
     "## Traprain Law",
-    "One of the places put forward for his court is the great hill of Traprain Law, about 220 metres high, where a hill fort of some forty acres once stood. It is thought to have been the chief stronghold of the Votadini, the people whose kingdom became Gododdin, and perhaps their capital before Din Eiddyn. In 1919 Alexander Curle found there more than twenty-four kilograms of Roman silver, mostly fine table silver with some early Christian pieces, buried in the fifth century: the largest hoard of Roman silver ever found outside the Roman Empire.[[cite:pxk-myn-tl]]",
+    "On the hillfort of Traprain Law in East Lothian, beyond the edge of the Roman Empire, a great treasure was buried in the early fifth century: over 23 kilograms of hacksilver, the biggest hoard of chopped-up Roman silver found anywhere in the Roman world.[[cite:fin3-nms-traprain]]",
 ], cy=[
     "## Ei enw",
     "Yng Nghymraeg y gerdd ysgrifennir ei enw yn Mynydawc Mwynvawr. Mae’r Gododdin yn canu am osgordd Mynyddog, y bu eu bywydau’n bris eu gwledd o fedd, wedi blwyddyn uwch medd a mawr eu harfaeth.[[cite:g29-mj-gododdin-w,g38-gododdin-w]]",
     "## Traprain Law",
-    "Un o’r lleoedd a gynigiwyd ar gyfer ei lys yw bryn mawr Traprain Law, tua 220 metr o uchder, lle safai bryngaer o ryw ddeugain erw gynt. Credir mai hi oedd prif gadarnle’r Votadini, y bobl y daeth eu teyrnas yn Gododdin, ac efallai eu prifddinas cyn Din Eiddyn. Yn 1919 cafodd Alexander Curle yno dros bedwar cilogram ar hugain o arian Rhufeinig, llestri bwrdd cain yn bennaf gyda rhai darnau Cristnogol cynnar, a gladdwyd yn y bumed ganrif: y celc mwyaf o arian Rhufeinig a gafwyd erioed y tu allan i’r Ymerodraeth Rufeinig.[[cite:pxk-myn-tl]]",
+    "Ar fryngaer Traprain Law yn Nwyrain Lothian, y tu hwnt i ffin yr Ymerodraeth Rufeinig, claddwyd trysor mawr yn gynnar yn y bumed ganrif: dros 23 cilogram o arian darniog, y celc mwyaf o arian Rhufeinig wedi’i dorri a gafwyd yn unman yn y byd Rhufeinig.[[cite:fin3-nms-traprain]]",
 ])
 
 # ---------------------------------------------------------------- Gwrthefyr
@@ -172,13 +172,13 @@ CITES["pxk-tal-ll"] = wp("Llanfair Talhaiarn", "Llanfair_Talhaiarn",
 ADD["talhaearn"] = dict(en=[
     "## The greatest of the wise",
     "Talhaearn belongs to the first generation of the poets of Welsh. The History of the Britons names him first of five, Talhaearn Tad Awen, the father of the muse, with Neirin, Taliesin, Blwchfardd and Cian, all famed for poetry in the days of the wars against Ida.[[cite:ho-hb,ps-aneirin]]",
-    "## Hafod y Gân",
-    "The poet who took his name, John Jones, Talhaiarn, lived from 1810 to 1869. The inn where he was born, the Harp at Llanfair Talhaearn, on the banks of the Elwy by its old three-arched bridge, is now called Hafod y Gân, the summer house of song.[[cite:pxk-tal-ll]]",
+    "## Talhaiarn the poet",
+    "The poet who took his name, John Jones, Talhaiarn, was born on 19 January 1810 at the Harp inn in Llanfair Talhaearn. Trained as an architect, he joined Sir Joseph Paxton in 1851 as one of the superintendents of the building of the Crystal Palace, and his fame rests on his songs and light verse, many written for the Welsh airs of John Thomas, Brinley Richards and Owain Alaw.[[cite:g64-dwb-talhaiarn]]",
 ], cy=[
     "## Y mwyaf o’r doethion",
     "Perthyn Talhaearn i genhedlaeth gyntaf beirdd y Gymraeg. Mae Hanes y Brytaniaid yn ei enwi’n gyntaf o bump, Talhaearn Tad Awen, gyda Neirin, Taliesin, Blwchfardd a Chian, i gyd yn enwog am eu prydyddiaeth yn nyddiau’r rhyfeloedd yn erbyn Ida.[[cite:ho-hb,ps-aneirin]]",
-    "## Hafod y Gân",
-    "Bu’r bardd a gymerodd ei enw, John Jones, Talhaiarn, fyw o 1810 hyd 1869. Gelwir y dafarn lle’i ganwyd, y Delyn yn Llanfair Talhaearn, ar lan afon Elwy wrth ei hen bont dri bwa, yn Hafod y Gân bellach.[[cite:pxk-tal-ll]]",
+    "## Talhaiarn y bardd",
+    "Ganed y bardd a gymerodd ei enw, John Jones, Talhaiarn, ar 19 Ionawr 1810 yn nhafarn yr Harp yn Llanfair Talhaearn. Wedi’i hyfforddi’n bensaer, ymunodd â Syr Joseph Paxton yn 1851 yn un o arolygwyr codi’r Palas Grisial, ac ar ei ganeuon a’i ganu ysgafn y gorwedd ei enwogrwydd, llawer ohonynt i alawon Cymreig John Thomas, Brinley Richards ac Owain Alaw.[[cite:g64-dwb-talhaiarn]]",
 ])
 
 # ---------------------------------------------------------------- Cadwallon Lawhir

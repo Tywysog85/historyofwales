@@ -116,19 +116,19 @@ GROW["llanmelin"] = dict(en=[
     "## Unconquered",
     "The Silures first met the Roman army in 47 or 48, and the governor Ostorius Scapula fought them for years. Caratacus led their resistance until he was beaten in AD 51, but the Silures fought on. They fell on the legionary cohorts left to build forts in their land, routed a foraging party and its cavalry, cut off two auxiliary cohorts, and by gifts of spoil and prisoners drew the neighbouring peoples into revolt. When the Roman general was rumoured to have said that their very name should be blotted out, it only fired their rage: on the Silures, Tacitus wrote, neither terror nor mercy had the least effect. Ostorius died, worn out, to the joy of his enemy, and the Silures went on to defeat a legion. Only in campaigns ending about AD 78 did the governor Frontinus bring them under Rome, after a struggle of more than thirty years.[[cite:g40-guest-2022,ro-annals12,g37-lloyd-conquest,ro-agricola]]",
     "## Their name lives on",
-    "The lands of the Silures became the Welsh kingdoms of Gwent, Brycheiniog and Gwynllŵg, and the kings of Gwent gave their sons the name Caradog in honour of Caratacus. The poet Henry Vaughan proudly called himself the Silurist, and the geologist Roderick Murchison named the Silurian period after the rocks of their country.[[cite:pg-silures-wiki]]",
+    "Their market town, Venta Silurum, lives on as Caerwent, and the poet Henry Vaughan proudly called himself the Silurist, to claim kinship with this ancient people of the Britons.[[cite:g43-lloyd-caerwent,g69-pf-vaughan]]",
 ], cy=[
     "## Y Silwriaid",
     "Roedd y Silwriaid yn dal de-ddwyrain Cymru ar hyd Môr Hafren, yn y tiroedd a ddaeth yn Sir Fynwy, Morgannwg a Brycheiniog, â’r Demetae i’r gorllewin a’r Ordoficiaid i’r gogledd. Ysgrifennodd Tacitus am eu hwynebau tywyll a’u gwallt cyrliog, a thybiai fod eu cyndeidiau wedi dod o Sbaen. Efallai fod Llanmelin, yn uchel uwchben Môr Hafren, yn un o’u canolfannau mawr, ac islaw iddi cododd y Rhufeiniaid yn ddiweddarach Venta Silurum, Caerwent, tref farchnad y Silwriaid.[[cite:g31-lloyd-tribes,g43-cadw-llanmelin,g09-cadw-caerwent]]",
     "## Heb eu concro",
     "Cyfarfu’r Silwriaid â’r fyddin Rufeinig gyntaf yn 47 neu 48, a bu’r llywodraethwr Ostorius Scapula’n ymladd â hwy am flynyddoedd. Arweiniodd Caradog eu gwrthsafiad nes ei drechu yn OC 51, ond ymladdodd y Silwriaid ymlaen. Ymosodasant ar y carfanau o lengfilwyr a adawyd i godi caerau yn eu tir, chwalu mintai a oedd yn chwilio am fwyd a’i gwŷr meirch, torri ymaith ddwy garfan gynorthwyol, a thrwy roddion o ysbail a charcharorion denu’r pobloedd cyfagos i wrthryfela. Pan glywyd si fod y cadfridog Rhufeinig wedi dweud y dylid dileu eu henw’n llwyr, dim ond cynnau eu llid a wnaeth: ar y Silwriaid, meddai Tacitus, nid oedd dychryn na thrugaredd yn cael yr effaith leiaf. Bu farw Ostorius, wedi blino’n lân, er llawenydd i’w elyn, ac aeth y Silwriaid ymlaen i drechu lleng. Dim ond mewn ymgyrchoedd a ddaeth i ben tua OC 78 y daeth y llywodraethwr Frontinus â hwy dan Rufain, wedi brwydr o fwy na deng mlynedd ar hugain.[[cite:g40-guest-2022,ro-annals12,g37-lloyd-conquest,ro-agricola]]",
     "## Eu henw’n parhau",
-    "Daeth tiroedd y Silwriaid yn deyrnasoedd Cymreig Gwent, Brycheiniog a Gwynllŵg, a rhoddai brenhinoedd Gwent yr enw Caradog i’w meibion er anrhydedd i Garadog. Galwodd y bardd Henry Vaughan ei hun yn falch yn Silurist, ac enwodd y daearegwr Roderick Murchison y cyfnod Silwraidd ar ôl creigiau eu gwlad.[[cite:pg-silures-wiki]]",
+    "Mae eu tref farchnad, Venta Silurum, yn fyw o hyd fel Caerwent, a galwodd y bardd Henry Vaughan ei hun yn falch yn Silurist, i hawlio perthynas â’r hen bobl hon o’r Brythoniaid.[[cite:g43-lloyd-caerwent,g69-pf-vaughan]]",
 ])
 
 GROW["caerytwr"] = dict(en=[
-    "## The roof of Môn",
-    "Holyhead Mountain, Mynydd Twr in Welsh, rises to about 220 metres, the highest point in the whole county of Môn. It lies about two miles west of the town and falls steeply to the Irish Sea on two sides. Its top is rocky quartzite, its slopes are covered in heather, and on a clear day the Wicklow Mountains of Ireland can be seen across the water.[[cite:pg-holyheadmtn-wiki]]",
+    "## Huts on the mountain",
+    "Holyhead Mountain, Mynydd Twr in Welsh, rises west of the town. On a shelf below its south-east side lies Cytiau’r Gwyddelod, a prehistoric farming village of which some twenty of perhaps fifty buildings can still be seen, most of them round huts, and radiocarbon dates show people living there from the middle of the first millennium BC.[[cite:lp-tymawr-coflein,g72-cadw-holyheadvillage]]",
     "## Stone for the breakwater",
     "The mountain gave the stone for Holyhead’s great breakwater. More than seven million tonnes of quartz rubble came down from it on a railway built for the work, which began in 1848 and was finished in 1873; at 2.4 kilometres it is the longest pier in the British Isles.[[cite:g72-cadw-breakwater]]",
     "## The hammer fighters",
@@ -138,8 +138,8 @@ GROW["caerytwr"] = dict(en=[
     "## Seabirds and seals",
     "Below the fort the cliffs run round to South Stack, where guillemots, razorbills and puffins breed in spring and the rare chough flies along the cliffs all year.[[cite:g72-rspb-southstack]]",
 ], cy=[
-    "## To Môn",
-    "Mae Mynydd Twr yn codi i tua 220 metr, man uchaf sir Fôn gyfan. Mae tua dwy filltir i’r gorllewin o’r dref ac yn disgyn yn serth i Fôr Iwerddon ar ddwy ochr. Cwartsit creigiog yw ei gopa, mae grug dros ei lethrau, ac ar ddiwrnod clir gellir gweld Mynyddoedd Wicklow yn Iwerddon dros y dŵr.[[cite:pg-holyheadmtn-wiki]]",
+    "## Cytiau ar y mynydd",
+    "Mae Mynydd Twr yn codi i’r gorllewin o’r dref. Ar silff islaw ei ochr dde-ddwyreiniol mae Cytiau’r Gwyddelod, pentref ffermio cynhanesyddol y gellir gweld tua ugain o’i hanner cant o adeiladau o hyd, y rhan fwyaf yn gytiau crwn, ac mae dyddiadau radiocarbon yn dangos pobl yn byw yno o ganol y mileniwm cyntaf CC.[[cite:lp-tymawr-coflein,g72-cadw-holyheadvillage]]",
     "## Cerrig i’r morglawdd",
     "Y mynydd a roddodd y cerrig i forglawdd mawr Caergybi. Daeth dros saith miliwn tunnell o rwbel cwarts i lawr ohono ar reilffordd a godwyd i’r gwaith, a ddechreuodd yn 1848 ac a orffennwyd yn 1873; yn 2.4 cilometr dyma’r pier hiraf yn Ynysoedd Prydain.[[cite:g72-cadw-breakwater]]",
     "## Yr ymladdwyr â morthwylion",
@@ -175,13 +175,13 @@ GROW["caerdrewyn"] = dict(en=[
     "In Roman times the Ordovices, whose name means the hammer-men, held the uplands of mid Wales, with the Silures to the south and the Deceangli of Tegeingl to the north-east. Caratacus spent some three years among the Silures and the Ordovices, leading their fight against Rome, and his last battle, in AD 51, was fought at a hill-fort of the Ordovices. In AD 78 they destroyed a squadron of Roman cavalry, and in 1879 the geologist Charles Lapworth named the Ordovician period after them, a people renowned for their resistance to Rome.[[cite:g31-lloyd-tribes,g43-lloyd-caratacus,ro-agricola,g31-ucmp-ordovician]]",
     "## Corwen below",
     "Corwen lies below the fort, in the Dee valley beneath the crags of Creigiau Llangar, and it is proudest of Owain Glyndŵr. He proclaimed himself Prince of Wales at his manor of Glyndyfrdwy nearby on 16 September 1400, and since 2007 a life-size bronze of him on horseback by Colin Spofforth has stood in the Square. The church of St Mael and St Sulien is first named in 1220, and its fabric may be of the twelfth or thirteenth century.[[cite:ct-castlewales-glyn,g24-hp-corwenstatue,g12-newales-statue,g24-cpat-corwen]]",
-    "## Drovers and the railway",
-    "The town grew as a meeting place for cattle drovers, on the old road from London to Holyhead, and its coaching inns still line the main street. The National Eisteddfod came to Corwen in 1919, and in June 2023 the Llangollen Railway opened a station here once more.[[cite:pg-corwen-wiki]]",
+    "## The railway",
+    "The Llangollen Railway, a heritage line kept steaming by its volunteers, runs steam trains through the Dee valley from Llangollen to Corwen.[[cite:g73-llangollenrailway]]",
 ], cy=[
     "## Yr ymladdwyr â morthwylion",
     "Yn oes y Rhufeiniaid roedd yr Ordoficiaid, y mae eu henw’n golygu gwŷr y morthwyl, yn dal ucheldir canolbarth Cymru, â’r Silwriaid i’r de a Deceangli Tegeingl i’r gogledd-ddwyrain. Treuliodd Caradog tua thair blynedd ymhlith y Silwriaid a’r Ordoficiaid, yn arwain eu brwydr yn erbyn Rhufain, ac ymladdwyd ei frwydr olaf, yn OC 51, mewn bryngaer gan yr Ordoficiaid. Yn OC 78 dinistriasant sgwadron o wŷr meirch Rhufeinig, ac yn 1879 enwodd y daearegwr Charles Lapworth y cyfnod Ordofigaidd ar eu hôl, pobl a oedd yn enwog am wrthsefyll Rhufain.[[cite:g31-lloyd-tribes,g43-lloyd-caratacus,ro-agricola,g31-ucmp-ordovician]]",
     "## Corwen islaw",
     "Mae Corwen islaw’r gaer, yn nyffryn Dyfrdwy dan Greigiau Llangar, ac Owain Glyndŵr yw ei balchder mwyaf. Cyhoeddodd ei hun yn Dywysog Cymru yn ei faenor yng Nglyndyfrdwy gerllaw ar 16 Medi 1400, ac ers 2007 mae cerflun efydd maint llawn ohono ar gefn ceffyl gan Colin Spofforth wedi sefyll ar y Sgwâr. Enwir eglwys Sant Mael a Sant Sulien gyntaf yn 1220, ac efallai fod ei hadeiladwaith o’r ddeuddegfed neu’r drydedd ganrif ar ddeg.[[cite:ct-castlewales-glyn,g24-hp-corwenstatue,g12-newales-statue,g24-cpat-corwen]]",
-    "## Porthmyn a’r rheilffordd",
-    "Tyfodd y dref yn fan cyfarfod i borthmyn gwartheg, ar yr hen ffordd o Lundain i Gaergybi, ac mae tafarnau’r goets fawr yn dal ar hyd y stryd fawr. Daeth yr Eisteddfod Genedlaethol i Gorwen yn 1919, ac ym Mehefin 2023 agorodd Rheilffordd Llangollen orsaf yma unwaith eto.[[cite:pg-corwen-wiki]]",
+    "## Y rheilffordd",
+    "Mae Rheilffordd Llangollen, rheilffordd dreftadaeth a gedwir i stemio gan ei gwirfoddolwyr, yn rhedeg trenau stêm drwy ddyffryn Dyfrdwy o Langollen i Gorwen.[[cite:g73-llangollenrailway]]",
 ])

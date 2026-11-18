@@ -233,13 +233,13 @@ CITES["pxt-bar-tr"] = wp("Trepassey", "Trepassey",
 ADD["barti-ddu"] = dict(en=[
     "## Casnewydd Bach",
     "His village of Casnewydd Bach, Little Newcastle, near Fishguard, remembers him with a stone memorial. Barti was born there in 1682, and he is believed to have been the most successful pirate of all, taking more than 400 ships.[[cite:g36-wo-barti]]",
-    "## Trepassey",
-    "The harbour he sailed into in June 1720 is a small fishing community on the south-eastern corner of the Avalon Peninsula of Newfoundland. Jacques Cartier passed through in 1536, and Portuguese sailors called it the River of Roses. In 1928 Amelia Earhart set out from Trepassey as a passenger aboard the Friendship and became the first woman to fly across the Atlantic.[[cite:pxt-bar-tr]]",
+    "## Newfoundland",
+    "In 1720 he sailed into a harbour in Newfoundland, and the crews of more than twenty ships there fled and left them to him. Newfoundland has another link with south-west Wales: in 1928 Amelia Earhart flew from there in the seaplane Friendship, and twenty hours later came down on the water at Burry Port, the first woman ever to fly across the Atlantic.[[cite:g12-wo-barti,g03-bbc-earhart]]",
 ], cy=[
     "## Casnewydd Bach",
     "Mae ei bentref, Casnewydd Bach, ger Abergwaun, yn ei gofio â chofeb garreg. Ganed Barti yno yn 1682, a chredir mai ef oedd y môr-leidr mwyaf llwyddiannus oll, gan gipio dros 400 o longau.[[cite:g36-wo-barti]]",
-    "## Trepassey",
-    "Cymuned bysgota fechan yng nghornel de-ddwyreiniol Penrhyn Avalon yn Newfoundland yw’r harbwr yr hwyliodd iddo ym mis Mehefin 1720. Aeth Jacques Cartier drwyddi yn 1536, a’i henw gan forwyr Portiwgal oedd Afon y Rhosod. Yn 1928 cychwynnodd Amelia Earhart o Trepassey yn deithiwr ar y Friendship, a hi oedd y fenyw gyntaf i hedfan ar draws yr Iwerydd.[[cite:pxt-bar-tr]]",
+    "## Newfoundland",
+    "Yn 1720 hwyliodd i mewn i harbwr yn Newfoundland, a ffodd criwiau dros ugain o longau oedd yno gan eu gadael iddo. Mae gan Newfoundland gysylltiad arall â de-orllewin Cymru: yn 1928 hedfanodd Amelia Earhart oddi yno yn yr awyren fôr Friendship, ac ugain awr yn ddiweddarach disgynnodd ar y dŵr ym Mhorth Tywyn, y fenyw gyntaf erioed i hedfan ar draws yr Iwerydd.[[cite:g12-wo-barti,g03-bbc-earhart]]",
 ])
 
 # ---------------------------------------------------------------- Theophilus Evans
@@ -257,10 +257,10 @@ ADD["theophilus-evans"] = dict(en=[
 # ---------------------------------------------------------------- Lewis Morris
 ADD["lewis-morris"] = dict(en=[
     "## The earliest natives",
-    "Lewis’s brother Richard was the first president of the Cymmrodorion. The society took its name from cynfrodorion, the earliest natives, for the Welsh are the heirs of the ancient Britons. It was revived in 1820 and again in 1873, it published the journal Y Cymmrodor and, from 1897, its Transactions, and it is still based in London, though two-thirds of its members now live in Wales.[[cite:rv-cymmrod-wiki]]",
+    "Lewis’s brother Richard was the first president of the Cymmrodorion, from its founding in London in 1751 until his death in 1779, and Lewis probably devised its name, from cyn-frodorion, the earliest natives. The society was revived in 1820 and again in 1873, its meetings helped bring about the National Library and the National Museum, and it published the Dictionary of Welsh Biography.[[cite:g12-cymm-history]]",
 ], cy=[
     "## Y brodorion cyntaf",
-    "Richard, brawd Lewis, oedd llywydd cyntaf y Cymmrodorion. Cafodd y gymdeithas ei henw o cynfrodorion, y brodorion cyntaf, gan mai’r Cymry yw etifeddion yr hen Frythoniaid. Fe’i hadfywiwyd yn 1820 ac eto yn 1873, cyhoeddodd y cylchgrawn Y Cymmrodor ac, er 1897, ei Thrafodion, ac mae’n dal yn Llundain, er bod dwy ran o dair o’i haelodau yn byw yng Nghymru heddiw.[[cite:rv-cymmrod-wiki]]",
+    "Richard, brawd Lewis, oedd llywydd cyntaf y Cymmrodorion, o’i sefydlu yn Llundain yn 1751 hyd ei farw yn 1779, ac mae’n debyg mai Lewis a ddyfeisiodd ei henw, o cyn-frodorion, y brodorion cyntaf. Adfywiwyd y gymdeithas yn 1820 ac eto yn 1873, helpodd ei chyfarfodydd i esgor ar y Llyfrgell Genedlaethol a’r Amgueddfa Genedlaethol, a chyhoeddodd y Bywgraffiadur Cymreig.[[cite:g12-cymm-history]]",
 ])
 
 # ---------------------------------------------------------------- Daniel Rowland

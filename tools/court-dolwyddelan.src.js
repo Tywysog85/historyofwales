@@ -270,8 +270,7 @@ function build(K) {
     const [cx, cz] = S2(12.5, 8.3); block(1.0, .55, .6, M.darkwood, cx, yU + .28, cz, RY);
     const [dx, dz] = S2(16.2, 7.6); const td = block(1.0, .04, 1.0, M.darkwood, dx, yU + .03, dz, RY); td.castShadow = false; }
   // a hanging on the north wall: the lions of Gwynedd
-  { const [x, z] = S2((sW + sE) / 2, tN + T / 2 + .03), hm = new THREE.MeshStandardMaterial({ map: K.gwyneddArms(), roughness: .95, side: THREE.DoubleSide });
-    const m = new THREE.Mesh(new THREE.PlaneGeometry(1.9, 1.8), hm); m.position.set(x, yU + 2.3, z); m.rotation.y = RY + Math.PI; scene.add(m); }
+  { const [x, z] = S2((sW + sE) / 2, tN + T / 2 + .03); K.armsHanging(x, yU + 2.3, z, RY, 2.2, 2.0, "gwynedd", "#2f5a34"); }   // facing into the room
 
   // ----- the forebuilding and its steps -----
   { const [cx, cz] = S2((PORCH.s0 + PORCH.s1) / 2, (PORCH.t0 + PORCH.t1) / 2);
@@ -446,14 +445,12 @@ function build(K) {
 
   // ----- the water: the Lledr -----
   {
-    const Pp = [], I = [];
-    for (let x = -2500, k = 0; x <= 2500; x += 8, k++) {
-      const z = riverAt(x), y = Math.max(G(x, z - 6), G(x, z), G(x, z + 6)) + .55;
-      Pp.push(x, y, z - 4.4, x, y, z + 4.4);
-      if (k) { const a = (k - 1) * 2; I.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
+    const RS = [];
+    for (let x = -2500; x <= 2500; x += 8) {
+      const z = riverAt(x), y = Math.max(G(x, z - 6), G(x, z), G(x, z + 6)) + .55, dz = riverAt(x + 1) - riverAt(x - 1), L = Math.hypot(2, dz);
+      RS.push([x, z, 2 / L, dz / L, 4.4, y]);
     }
-    const rg = new THREE.BufferGeometry(); rg.setAttribute("position", new THREE.Float32BufferAttribute(Pp, 3)); rg.setIndex(I); rg.computeVertexNormals();
-    const wm = new THREE.Mesh(rg, M.water); wm.material.polygonOffset = true; wm.material.polygonOffsetFactor = -2; scene.add(wm);
+    K.river(RS, G, { near: 600 });
   }
 
   // ----- beyond the surveyed land: the hills going on -----

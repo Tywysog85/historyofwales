@@ -146,7 +146,6 @@ PAGE = {
     "story-industry.html": "g:indu-ffestiniog-rly",
     "story-mac.html": "g:peop-cofia-1282",
     "story-fwa.html": "g:peop-celyn-protest",
-    "person-john-barnard-jenkins.html": "g:peop-liverpool-steals@50% 40%",
     "person-dennis-coslett.html": "g:peop-celyn-line",
     "story-lucius.html": "g:holy-llandaff",
     "story-bran.html": "g:place-harlech",
@@ -155,6 +154,8 @@ PAGE = {
     "story-patrick.html": "g:place-stdavids",
     "story-tryweryn.html": "g:place-celyn@50% 55%",
     "story-epynt.html": "g:place-epynt",
+    "story-place-names-2026.html": "c:Aberdare town centre, (2) 8.15.jpg",
+    "story-welsh-names-return.html": "g:land-yr-wyddfa",
     "story-welsh-not.html": "l:iaith-1966",  # Cymdeithas yr Iaith at Llangefni, 1966 (Geoff Charles), src/art.py LEGEND_PHOTOS
     # legends that have no photograph of their own yet
     "legend-dragons.html": "g:land-dinas-emrys",
@@ -824,3 +825,17 @@ PAGE["place-trefeca.html"] = "c:Coleg Trefeca buildings - geograph.org.uk - 8403
 import constantine as _CONST
 EXTRA[_CONST.TOP] = _CONST.TOP_CREDIT
 PAGE["story-croes-naid.html"] = "c:" + _CONST.TOP + "@50% 50%"
+
+# Water and the drowned valleys (src/drowned.py): the Cofiwch Dryweryn wall at Llanrhystud on the long read, and the
+# pictures of its new places, people and events (shown from Commons until tools/fetch_photos.py keeps copies)
+import drowned as _DRVP
+EXTRA[_DRVP.TOP] = _DRVP.TOP_CREDIT
+PAGE["story-drowned-valleys.html"] = "c:" + _DRVP.TOP + "@50% 55%"
+for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.html", "caban-coch", "50% 50%"),
+                     ("place-cofiwch-dryweryn.html", "wall-2008", "50% 55%"), ("person-james-mansergh.html", "mansergh", "50% 25%"),
+                     ("person-meic-stephens.html", "wall-wide", "50% 55%"),
+                     ("event-llanwddyn-drowned-for-liverpool.html", "llanwddyn", "50% 50%"),
+                     ("event-the-elan-valley-water-opens.html", "garreg-ddu", "50% 50%")):
+    _fig = _DRVP.FIGS[_k]
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+    PAGE[_pg] = "c:" + _fig[0] + "@" + _at

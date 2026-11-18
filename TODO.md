@@ -14,6 +14,13 @@ Open jobs for History of Wales. Tick a job off by deleting it. Keep this list sh
 - **Real recordings for the word buttons.** The words of the day, the phrases on `welsh.html` and the home page words use the device's own voice for now. MP3 files go in `src/static/audio/` (naming rules in `SKILLS.md`, "Welsh word of the day"). Own recordings, or free ones from Lingua Libre on Wikimedia Commons with credits.
 - **Day-out planner through Cysill.** The words of `visit.html`, the 18 ready-made days (`visit-*.html`) and the lines for the great houses and museums in `src/visitplan.py` (14 November 2026) have not been through Cysill yet.
 
+- **After the Wikipedia swap** (18 November 2026, PR #654; full list in project file `wikipedia-swap/full-list.md`):
+  - "A charm to Gwyn ap Nudd" (text-gwyn) lost its words: cite an edition of the Speculum Christiani or take the page down.
+  - A few chips still use weak or changed sites: britishlistedbuildings copies (use Cadw), Wikisource and Commons links, Grace's Guide, a BBC mirror on pages.dev, and old addresses now spam (byig-wlb.org.uk, pmsa.org.uk, wrexhamdiocese.org.uk, GTJ). Grep the chip urls and replace them.
+  - Famous facts dropped for want of a page (Bassey's Banana Boat Song, Burton's Tony, Cale's Hallelujah, Samuel Griffith's High Court and others in the list): put each back as soon as a proper page is found.
+  - On Ifan's PC, delete the finished work folder `_work\wikifetch` (`git worktree remove --force _work\wikifetch`, then `git worktree prune`, in `D:\Website\historyofwales.cymru`) with Ifan's OK: his PC blocked it as a delete.
+  - The unused `wp()` chip definitions (about 3,250) can be deleted, then run `tools/wikipedia_left.py`.
+
 ## Ideas, not started
 
 - More people, events and places for every age.

@@ -981,6 +981,7 @@ LONG["town-pontypridd"] = dict(rich=True, en=[
 
 LONG["town-aberdare"] = dict(rich=True, en=[
     "Aberdare, Aberdâr, where the Dâr meets the Cynon, grew on iron and coal into a town of choirs, chapels and Welsh newspapers. The first National Eisteddfod of the modern series met here in 1861.[[cite:g08-cvhs-chron,in-1819-museum]]",
+    "|| Name recorded | Aberdar 1203, Aberdaar 1349, Aberdayer 1536–39, Aberdare 1578[[cite:pn-morgan-aberdar]]",
     "|| National Eisteddfod | 1861, 1885 and 1956[[cite:g08-cvhs-chron]]",
     "|| Caradog’s choir | Crystal Palace, 1872 and 1873[[cite:pi-carad-dwb,g08-cvhs-chron]]",
     "|| Keir Hardie elected | 1900[[cite:g08-hansard-hardie]]",
@@ -996,6 +997,7 @@ LONG["town-aberdare"] = dict(rich=True, en=[
     "The poet Alun Lewis was born at Cwmaman, and Teddy Morgan, who scored the winning try against New Zealand in 1905, was brought up at Abernant.[[cite:pm-alew-nlw,ic-nzhistory,g08-cvhs-chron,g08-bbc-plaques]]",
 ], cy=[
     "Tyfodd Aberdâr, lle mae’r Dâr yn cwrdd â’r Cynon, ar haearn a glo yn dref o gorau, capeli a phapurau newydd Cymraeg. Cyfarfu’r Eisteddfod Genedlaethol gyntaf yn y gyfres fodern yma yn 1861.[[cite:g08-cvhs-chron,in-1819-museum]]",
+    "|| Enw wedi’i gofnodi | Aberdar 1203, Aberdaar 1349, Aberdayer 1536–39, Aberdare 1578[[cite:pn-morgan-aberdar]]",
     "|| Eisteddfod Genedlaethol | 1861, 1885 a 1956[[cite:g08-cvhs-chron]]",
     "|| Côr Caradog | Palas Grisial, 1872 a 1873[[cite:pi-carad-dwb,g08-cvhs-chron]]",
     "|| Ethol Keir Hardie | 1900[[cite:g08-hansard-hardie]]",
