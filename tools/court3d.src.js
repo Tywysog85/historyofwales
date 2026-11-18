@@ -214,10 +214,12 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
     const set = (t, srgb) => { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.anisotropy = aniso; t.colorSpace = srgb ? THREE.SRGBColorSpace : THREE.NoColorSpace; t.repeat.set(rep2[0], rep2[1]); };
     loader.load(TEX + name + sfx + ".webp", (t) => { set(t, true); mat.map = t; if (o.tint !== undefined) mat.color.set(o.tint); mat.needsUpdate = true; });
     if (o.normal !== false) loader.load(TEX + name + "_n" + sfx + ".webp", (t) => { set(t, false); mat.normalMap = t; mat.normalScale.set(o.n || 1, o.n || 1); mat.needsUpdate = true; });
+    // the scanned roughness: dull in the joints and hollows, a little sheen on worn faces (tools/fetch_court_textures.py)
+    if (o.rough !== false) loader.load(TEX + name + "_r" + sfx + ".webp", (t) => { set(t, false); mat.roughnessMap = t; mat.roughness = o.r || 1; mat.needsUpdate = true; });
   }
   surf(M.stone, "stone"); surf(M.rubble, "stone", { tint: 0xf2f0ea }); surf(M.lime, "lime", { n: .8, rep: [.5, .5] });   /* limewash brushed over rubble: the stones show through */ surf(M.daub, "daub", { n: .7 }); surf(M.thatch, "thatch"); surf(M.slate, "slate", { n: 1.2, rep: [.4, .4] });   // the photographed slates are small: spread them to about 11 cm courses
   surf(M.wood, "oak", { tint: 0xd8c8b4 }); surf(M.oak, "oak", { tint: 0x9a8a7a }); surf(M.darkwood, "oak", { tint: 0x6e6258 });
-  surf(M.logs, "bark", { tint: 0xf4ebe0 }); surf(M.boards, "boards", { tint: 0xe0d0bc }); surf(M.floor, "rushes"); surf(M.bark, "bark", { tint: 0xb0a496 });
+  surf(M.logs, "bark", { tint: 0xf4ebe0 }); surf(M.boards, "boards", { tint: 0xe0d0bc }); surf(M.floor, "rushes", { rough: false }); surf(M.bark, "bark", { tint: 0xb0a496 });
 
   // ---------- helpers for the scene ----------
   const walls = [];   // [x1, z1, x2, z2, half thickness, bottom, top]: what you bump into
@@ -1072,7 +1074,7 @@ if (diffuseColor.a < alphaTest) discard;`);
         const sm = new THREE.Mesh(sg, landM); sm.receiveShadow = true; scene.add(sm);
       }
     };
-    surf(landM, "grass", { n: .55 });
+    surf(landM, "grass", { n: .55, rough: false });
     // the ground's own look: the grass picture at two sizes (so it never shows a repeat), patches of rough, mossy, stony
     // ground (Poly Haven's aerial_grass_rock, CC0) on the steeper slopes and here and there, and slow swells of richer and
     // paler green across the fields, so no two fields are the same shade

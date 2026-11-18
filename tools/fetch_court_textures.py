@@ -8,8 +8,12 @@ runs the way the engine expects (along x for wood, straw down the picture for th
 half size (-s) beside its normal map (_n), in src/static/court/tex/.
 
     python3 tools/fetch_court_textures.py [name ...]
+
+Each set also gets its AO/roughness/metal map (ARM) straight from Poly Haven's own download site where it can be
+reached: the crevices' shade (AO) is worked into the colour picture, and the roughness is saved as <name>_r(-s).webp,
+so stone is dull in its joints and shinier on its faces, worn wood polished where hands and feet go.
 """
-import io, os, sys, urllib.request
+import io, json, os, sys, urllib.request
 import numpy as np
 from PIL import Image
 
@@ -43,6 +47,20 @@ def get(folder, fname):
     return Image.open(path)
 
 
+def arm(ph):
+    """Poly Haven's ARM map (red: ambient occlusion, green: roughness), or None if it cannot be had."""
+    path = os.path.join(CACHE, f"{ph}_arm_1k.jpg")
+    if not os.path.exists(path):
+        try:
+            hdr = {"User-Agent": "Mozilla/5.0"}
+            info = json.load(urllib.request.urlopen(urllib.request.Request(f"https://api.polyhaven.com/files/{ph}", headers=hdr)))
+            data = urllib.request.urlopen(urllib.request.Request(info["arm"]["1k"]["jpg"]["url"], headers=hdr)).read()
+            os.makedirs(CACHE, exist_ok=True); open(path, "wb").write(data)
+        except Exception as e:
+            print("  no ARM map for", ph, e); return None
+    return Image.open(path).convert("RGB")
+
+
 def make(name):
     folder, ph, turn, mean = SETS[name]
     col = get(folder, f"{ph}_diff_1k.jpg").convert("RGB")
@@ -53,6 +71,15 @@ def make(name):
         # the picture turned a quarter left: the slope across it turns too (x, y) -> (-y, x)
         n = np.stack([1 - n[..., 1], n[..., 0], n[..., 2]], -1)
         nor = Image.fromarray((n * 255 + .5).clip(0, 255).astype(np.uint8), "RGB")
+    am = arm(ph)
+    if am is not None and turn: am = am.rotate(90, expand=True)
+    if am is not None:
+        ao = np.asarray(am.resize(col.size, Image.LANCZOS)).astype(np.float32)[..., 0] / 255
+        c = np.asarray(col).astype(np.float32) * (ao[..., None] ** .7)
+        col = Image.fromarray(c.clip(0, 255).astype(np.uint8), "RGB")
+        rough = am.split()[1].resize((1024, 1024), Image.LANCZOS)
+        rough.save(os.path.join(OUT, f"{name}_r.webp"), quality=78, method=6)
+        rough.resize((512, 512), Image.LANCZOS).save(os.path.join(OUT, f"{name}_r-s.webp"), quality=78, method=6)
     if name in UNDER:
         uf, un, shade, relief = UNDER[name]
         sc = np.asarray(get(uf, f"{un}_diff_1k.jpg").convert("L").resize(col.size, Image.LANCZOS)).astype(np.float32) / 255
