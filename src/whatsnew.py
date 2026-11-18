@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The inscribed stones of Wales: every stone in Latin and ogham", "Cerrig arysgrifenedig Cymru: pob carreg mewn Lladin ac ogam",
+     "A new long read on the oldest writing made in Wales, the stones of the age of the saints, with a gallery of all 213 early inscribed stones, county by county: what each one says, where it is today, and a photograph wherever a free one exists.",
+     "Erthygl newydd am yr ysgrifen hynaf a wnaed yng Nghymru, cerrig oes y saint, gydag oriel o bob un o’r 213 o gerrig arysgrifenedig cynnar, sir wrth sir: yr hyn a ddywed pob un, lle mae hi heddiw, a ffotograff lle bynnag y mae un rhydd ar gael.",
+     "story-inscribed.html"),
     ("2026-11-18", "Llywelyn Siôn, the great copyist of Glamorgan", "Llywelyn Siôn, copïwr mawr Morgannwg",
      "A new page on Llywelyn Siôn of Llangewydd near Laleston, poet, crier of the court and the greatest copyist of his age, whose thirteen surviving manuscripts keep the poetry, carols and old prose of sixteenth-century Glamorgan, and whom Iolo Morganwg named as the bard who set the lore of the bards in order.",
      "Tudalen newydd am Llywelyn Siôn o Langewydd ger Trelales, bardd, crïwr llys a chopïwr mwyaf ei oes, y mae ei dair llawysgrif ar ddeg sydd ar ôl yn cadw barddoniaeth, cwndidau a hen ryddiaith Morgannwg yr unfed ganrif ar bymtheg, ac a enwyd gan Iolo Morganwg fel y bardd a roddodd drefn ar ddysg y beirdd.",
