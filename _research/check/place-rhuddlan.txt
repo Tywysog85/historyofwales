@@ -1,0 +1,52 @@
+=== SOURCE: https://coflein.gov.uk/en/site/92914 FAILED HTTP Error 502: Bad Gateway
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14977
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+14977
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+10/11/1994
+Date of Amendment
+Name of Property
+Rhuddlan Castle
+Address
+Location
+Unitary Authority
+Denbighshire
+Community
+Rhuddlan
+Town
+Locality
+Easting
+302489
+Northing
+377913
+Street Side
+SW
+Location
+Prominently sited on the east bank of the River Clwyd to the SE of the town.
+Description
+Broad Class
+Defence
+Period
+History
+Building of the castle at Rhuddlan followed the capture of the borough (originally founded c1073) by Edward I in 1277. Both the town and its existing castle were re-sited, and newly planned as an integral development. Work on the castle began in 1277, and continued until the mid 1280's, with alterations carried out in the early C14. The chief master mason was James of Saint George, and some early C14 work was carried out by Richard of Chester. The castle surrendered to Parliament in 1646, and was slighted in 1648.
+Exterior
+Concentric plan with inner and outer wards. The outer ward is enclosed by a wide dry moat, and is protected to the S by a river wall and tower. The moat was originally crossed at two points - at the Town Gate (the present entrance from Castle Street), and at the SE at the Priory Gate (converted into a turret in 1300). The sides of the moat were revetted in stone, most of which survives. The outer curtain wall is fragmentary, but remains of turrets containing steps leading down to former sallyports in the moat survive. The ward slopes down to the river to the SW, and at its furthest point is the square, 4-storeyed Gillot's Tower, with a postern alongside it. The inner ward is of lozenge plan, and has a single circular tower at the N and S corners, and double-towered gatehouses at the E and W angles. Curtain walls survive to the level of the wall walks between the towers, and have embrasured slits at ground level. The parapets have largely disappeared, but a fragment of battlement survives in the NE wall, and the SW and SE walls retain traces of central corbelled turrets. The towers were 4 storeyed, and the S tower, and the W gatehouse towers survive almost to their full height. E gatehouse has portcullis grooves and gate chases. The original system of loopholes survives in its N guardroom, interrupted to the S by the insertion of a fireplace at the beginning of the C14. Inside the ward, the domestic buildings were of timber, and have all been lost.
+Interior
+Reason for designation
+Scheduled Ancient Monument: Ref. F4.
+Sources
+Howard Colvin, ed. The History of the King's Works, vol. I, 1963, pp318-327;,
+Edward Hubbard, Clwyd. Buildings of Wales series, 1986, pp423--425.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
