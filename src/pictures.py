@@ -761,6 +761,10 @@ PAGE["story-copper-kingdom.html"] = "c:" + _COPP.TOP + "@50% 50%"
 import copperopolis as _CPOP
 EXTRA[_CPOP.TOP] = _CPOP.TOP_CREDIT
 PAGE["story-copperopolis.html"] = "c:" + _CPOP.TOP + "@50% 50%"
+# Rebecca’s Roads (src/rebecca.py): Rebecca and her daughters at a gate, Illustrated London News, 1843
+import rebecca as _RBP
+EXTRA[_RBP.TOP] = _RBP.TOP_CREDIT
+PAGE["story-rebecca-riots.html"] = "c:" + _RBP.TOP + "@50% 50%"
 # The Welsh longhouse (src/longhouse.py): Cilewent at St Fagans
 import longhouse as _LHP
 EXTRA[_LHP.TOP] = _LHP.TOP_CREDIT

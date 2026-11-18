@@ -1038,6 +1038,8 @@ from copper import CITES as _COPPER  # noqa: E402  (The Copper Kingdom, src/copp
 S.update(_COPPER)
 from copperopolis import CITES as _COPPEROPOLIS  # noqa: E402  (Copperopolis, src/copperopolis.py)
 S.update(_COPPEROPOLIS)
+from rebecca import CITES as _REBECCA  # noqa: E402  (Rebecca’s Roads, src/rebecca.py)
+S.update(_REBECCA)
 from longhouse import CITES as _LONGHOUSE  # noqa: E402  (The Welsh longhouse, src/longhouse.py)
 S.update(_LONGHOUSE)
 from hallhouse import CITES as _HALLHOUSE  # noqa: E402  (The medieval hall-houses, src/hallhouse.py)
