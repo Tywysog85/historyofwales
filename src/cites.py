@@ -993,12 +993,12 @@ S = {
 FIRST_CITES = {
     "robert-recorde": "dwb-recorde", "william-jones": "dwb-wjones",
     "pryce-pryce-jones": "pryce-storipowys,dwb-pryce", "william-grove": "grove-aps,dwb-grove",
-    "william-preece": "lavernock-wiki,preece-wiki", "red-lady-of-paviland": "paviland-museum,paviland-oumnh",
+    "william-preece": "g08-bbc-marconi,g21-bbc-marconi-kemp,pi-wpr-dwb", "red-lady-of-paviland": "paviland-museum,paviland-oumnh",
     "madog": "powel-1584", "tom-parry-jones": "dwb-parryjones", "alfred-russel-wallace": "dwb-wallace",
-    "mary-dillwyn": "wiki-dillwyn", "isaac-roberts": "wiki-iroberts", "brian-josephson": "wiki-josephson",
-    "nicole-cooke": "wiki-cooke", "alun-wyn-jones": "wiki-awjones", "jimmy-wilde": "wiki-wilde",
-    "colin-jackson": "wiki-cjackson", "richard-price": "wiki-rprice", "evan-james-williams": "wiki-ejwilliams",
-    "hugh-owen-thomas": "wiki-thomas-splint", "robert-jones-surgeon": "wiki-rjones-surgeon",
+    "mary-dillwyn": "g48-nlw-dillwyn-album,g48-bohata-dillwyn", "isaac-roberts": "g48-bbc-iroberts,g48-jonesbryn-iroberts", "brian-josephson": "g58-cam-josephson,g58-nobel-josephson-facts",
+    "nicole-cooke": "g67-ncoo-site", "alun-wyn-jones": "g18-bbc-awj-retire", "jimmy-wilde": "g52-wshof-wilde,g52-bbc-wilde",
+    "colin-jackson": "g60-wshof-jackson", "richard-price": "g61-mactutor-price,pv-price-dwb", "evan-james-williams": "g54-aber-ejw,pm-ejw-dwb",
+    "hugh-owen-thomas": "g49-rcs-jones,g48-walesonline-hot,pi-hot-dwb", "robert-jones-surgeon": "g49-rcs-jones,g49-pmc-jones",
     "ernest-jones": "wiki-ernestjones",
 }
 
