@@ -38,7 +38,8 @@ _OLD_KEY_P = ("The whole text: the original, then an old English translation", "
 
 def _read(i, ext):
     with open(os.path.join(_DIR, f"{i}.{ext}"), encoding="utf-8") as fh:
-        return fh.read().strip("\n").split("\n")
+        txt = fh.read().strip("\n")
+    return txt.split("\n") if txt.strip() else []      # an empty .en: the original is English, no translation
 
 
 FIGS = {}
@@ -56,8 +57,12 @@ for _f in sorted(os.listdir(_DIR)):
         _kw["key"] = _MINE_KEY_P if _prose else _MINE_KEY
     elif _prose:
         _kw["key"] = _OLD_KEY_P
-    _lab = (("The original", "Y gwreiddiol") if _m.get("lang", "cy") != "cy" else ("The Welsh", "Y Gymraeg"), ("English", "Saesneg"))
-    FIGS[f"wf-{_id}"] = full(tuple(_m["title"]), _cy, _en, tuple(_m["where"]), _m.get("url", ""), labels=_lab, **_kw)
+    _lang = _m.get("lang", "cy")
+    _lab = (("The original", "Y gwreiddiol") if _lang != "cy" else ("The Welsh", "Y Gymraeg"), ("English", "Saesneg"))
+    if not _en:      # written in English (Iolo's 1794 poems): one column, no translation
+        _kw["key"] = ("The whole text, in English as it was written", "Y testun cyfan, yn Saesneg fel yr ysgrifennwyd ef")
+        _lab = (("As printed", "Fel yr argraffwyd"), _lab[1])
+    FIGS[f"wf-{_id}"] = full(tuple(_m["title"]), _cy, _en, tuple(_m["where"]), _m.get("url", ""), labels=_lab, olang=_lang, **_kw)
     _note = NOTES[_m["note"]] if isinstance(_m["note"], str) else tuple(_m["note"])
     _h = ("## The whole text", "## Y testun cyfan") if _prose else ("## The whole poem", "## Y gerdd gyfan")
     EXTRA[_id] = ([_h[0], _note[0], f"!! wf-{_id}"], [_h[1], _note[1], f"!! wf-{_id}"])

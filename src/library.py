@@ -299,6 +299,14 @@ for _b in BOOKS:
     FOR_PAGE.setdefault(_b["about"], (_b, None))
     for _p in _b.get("also", []):
         FOR_PAGE.setdefault(_p, (_b, None))
+# text pages that tell of one part of a book whose JSON is made by a script (so the link cannot live in the JSON)
+for _p, (_bid, _cid) in {"text-dares.html": ("red-book-histories", "dares-1"), "text-arfon.html": ("cyfraith-hywel", "v2-1"),
+                         "text-llyfr-prawf.html": ("cyfraith-hywel", "v3-1"),
+                         "text-gwerth-gwyllt-a-dof.html": ("cyfraith-hywel", "v3-1")}.items():
+    for _b in BOOKS:
+        for _c in (_b["chapters"] if _b["id"] == _bid else []):
+            if _c["id"] == _cid:
+                FOR_PAGE.setdefault(_p, (_b, _c))
 
 
 def read_btn(page):

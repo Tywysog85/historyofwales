@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Lhuyd’s notes of Eryri, Glasynys’s fairy tales and the Triads of Arthur in full", "Nodiadau Lhuyd o Eryri, chwedlau Glasynys a Thrioedd Arthur yn llawn",
+     "More old texts printed whole beside English: Edward Lhuyd’s Welsh notes of 1693 on the tales of Eryri, Glasynys’s tales of the Tylwyth Teg, the englynion of Trystan and Gwalchmai, the Triads of Arthur and his warriors, the descent of the men of the North, how Maelgwn became king, and Iolo Morganwg’s Ode recited on Primrose Hill in 1792.",
+     "Rhagor o hen destunau yn gyfan wrth ochr Saesneg: nodiadau Cymraeg Edward Lhuyd yn 1693 ar chwedlau Eryri, chwedlau Glasynys am y Tylwyth Teg, englynion Trystan a Gwalchmai, Trioedd Arthur a’i wŷr, Bonedd Gwŷr y Gogledd, sut y daeth Maelgwn yn frenin, ac Awdl Iolo Morganwg a adroddwyd ar Fryn y Briallu yn 1792.",
+     "text-lhuyd.html"),
     ("2026-11-18", "Charlemagne, Bevis, St Patrick’s Purgatory and the Seven Sages in full", "Siarlymaen, Bown, Purdan Padric a’r Seith Doethion yn llawn",
      "Four more old Welsh books are now in the library in full, from the Hengwrt manuscripts: the deeds of Charlemagne and Roland, Bown of Hamtwn, St Patrick’s Purgatory with fifteen short holy pieces, and the Seven Sages of Rome, each with the Welsh beside the English printed in 1892.",
      "Mae pedwar hen lyfr Cymraeg arall yn y llyfrgell yn llawn, o lawysgrifau Hengwrt: Campeu Charlymaen a Rolant, Bown o Hamtwn, Purdan Padric gyda phymtheg darn duwiol byr, a Seith Doethion Rufein, pob un â’r Gymraeg wrth ochr y Saesneg a argraffwyd yn 1892.",

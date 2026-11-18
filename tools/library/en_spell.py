@@ -46,6 +46,11 @@ def speller(vocab, own):
                 for v in _edits1(lw):
                     if vocab[v] >= 30:
                         cands[v] = vocab[v]
+            if not cands and len(lw) > 5:          # a scan slip and one more small change
+                for x in _ocr(lw):
+                    for v in _edits1(x):
+                        if vocab[v] >= 60:
+                            cands[v] = vocab[v]
             if not cands and len(lw) > 5:          # two words run together
                 for i in range(2, len(lw) - 1):
                     a, b = lw[:i], lw[i:]
