@@ -267,7 +267,7 @@ FULL = {
         'Yn ethryb cam caerwyd febin',
         'Pell o Fon fain ydwyti dwythwal werin',
         'Esmwyth ysyd yn aserw gyfrin',
-        'Yd endewis enau yn acblysur gwir',
+        'Yd endewis enau yn achlysur gwir',
         'Ar lleferyd gwâr gwery ei lain',
         'Ac er lles Owain hael bual dilin',
         'Dychysgogan Lloegyr rag fy llain',

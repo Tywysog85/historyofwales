@@ -2914,6 +2914,9 @@ def texts_page():
                 main, era="medieval", ld=ld, og_type="website", active="literature.html", track="page:texts")
 
 
+WT_FULL_TOP = []   # old-text pages with a "Read it in full" button at the top (counted for the report)
+
+
 def text_page(i):
     """One old Welsh text that had no page (src/welshtexts_a.py, _b.py, _c.py): its story, its words, its people."""
     t = WT.TEXTS[i]
@@ -2931,10 +2934,29 @@ def text_page(i):
     listen = LSN.page_player("text", t["id"], t["en"], t["cy"], t["sumEn"], t["sumCy"], pg["pEn"], pg["pCy"], e)   # nothing until it is recorded
     btns = " ".join(f'<a class="btn" href="{u}">{bi(a, c)} →</a>' for u, a, c in pg.get("links", []))
     btns += f' <a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a>'
-    btns = LIB.read_btn(f'text-{t["id"]}.html') + btns   # the text printed in full in the library (src/library.py)
-    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}{listen}'
-            f'<div class="story prose l-en" lang="en">{prose(pg["pEn"], figs=WT.FIGS, hids=ids)}</div>'
-            f'<div class="story prose l-cy" lang="cy">{prose(pg["pCy"], figs=WT.FIGS, hids=ids, cy=True)}</div>'
+    p_en, p_cy = prose(pg["pEn"], figs=WT.FIGS, hids=ids), prose(pg["pCy"], figs=WT.FIGS, hids=ids, cy=True)
+    # "Read the poem in full" near the top (Ifan, 18 Nov 2026): to the whole text further down this page, else to the library
+    full_top = ""
+    if '<figure class="pb pf">' in p_en:
+        i0 = p_en.index('<figure class="pb pf">')
+        is_poem = "The whole text" not in p_en[i0:i0 + 600]
+        p_en = p_en.replace('<figure class="pb pf">', '<figure class="pb pf" id="in-full">', 1)
+        p_cy = p_cy.replace('<figure class="pb pf">', '<figure class="pb pf" id="yn-llawn">', 1)
+        lab = ("Read the poem in full", "Darllen y gerdd yn llawn") if is_poem else ("Read it in full", "Darllen y testun yn llawn")
+        full_top = (f'<a class="btn solid l-en" lang="en" href="#in-full">{e(lab[0])} ↓</a>'
+                    f'<a class="btn solid l-cy" lang="cy" href="#yn-llawn">{e(lab[1])} ↓</a>')
+    ref = LIB.full_ref(f'text-{t["id"]}.html')   # the text printed in full in the library (src/library.py)
+    if ref:
+        lab = ("Read the poem in full in the library", "Darllen y gerdd yn llawn yn y llyfrgell") if ref[1] else ("Read it in full in the library", "Darllen y testun yn llawn yn y llyfrgell")
+        if not full_top:
+            lab = (lab[0].replace(" in the library", ""), lab[1].replace(" yn y llyfrgell", ""))
+        full_top += f' <a class="btn{"" if full_top else " solid"}" href="{ref[0]}">{bi(*lab)} →</a>'
+    if full_top:
+        WT_FULL_TOP.append(t["id"])
+        full_top = f'<p class="l-links wt-full">{full_top}</p>'
+    body = (f'<section class="article"><div class="wrap narrow">{where}{alt}{full_top}{listen}'
+            f'<div class="story prose l-en" lang="en">{p_en}</div>'
+            f'<div class="story prose l-cy" lang="cy">{p_cy}</div>'
             f'<p class="l-links">{btns}</p></div></section>')
     ppl = "".join(lit_person_chip(s) for s in pg.get("people", []))
     who = section(f'<div class="ar-circle"><div class="ppl">{ppl}</div></div>', "People of the text", "Pobl y testun") if ppl else ""
