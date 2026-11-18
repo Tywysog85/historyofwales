@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Seven more battles from the Chronicle of the Princes, 1191 to 1257", "Saith brwydr arall o Frut y Tywysogion, 1191 i 1257",
+     "Reading on into the thirteenth century, I have added seven more fights from Brut y Tywysogion, each with its own page: the Lord Rhys at Nevern, Llawhaden razed, Gwerthrynion taken in a week, the night attack at Cilcennin, Llywelyn’s siege of Brecon, the bridge over the Tywi at Carmarthen, and Newport castle broken in 1257.",
+     "Wrth ddarllen ymlaen i’r drydedd ganrif ar ddeg, rwyf wedi ychwanegu saith ymladdfa arall o Frut y Tywysogion, pob un â’i dudalen ei hun: yr Arglwydd Rhys yn Nanhyfer, chwalu Llanhuadain, cipio Gwerthrynion mewn wythnos, yr ymosodiad nos yng Nghilcennin, gwarchae Llywelyn ar Aberhonddu, y bont dros Dywi yng Nghaerfyrddin, a thorri castell Trefdraeth yn 1257.",
+     "battle-the-siege-of-carmarthen-and-the-bridge-on-the-tywi.html"),
     ("2026-11-18", "Nine more battles from the Chronicle of the Princes, 1153 to 1167", "Naw brwydr arall o Frut y Tywysogion, 1153 i 1167",
      "Reading on through Brut y Tywysogion, I have added nine more fights of the age of Owain Gwynedd and the Lord Rhys, each with its own page: Penweddig and Aberafan, Iâl, Llandovery, Einion ab Anarawd at Humphrey’s castle, the earls turning back at Cefn Rhestr, Llandinam, Cilgerran held twice, and Caereinion.",
      "Wrth ddarllen ymlaen drwy Frut y Tywysogion, rwyf wedi ychwanegu naw ymladdfa arall o oes Owain Gwynedd a’r Arglwydd Rhys, pob un â’i dudalen ei hun: Penweddig ac Aberafan, Iâl, Llanymddyfri, Einion ab Anarawd yng nghastell Wmffre, yr ieirll yn troi’n ôl ar Gefn Rhestr, Llandinam, dal Cilgerran ddwywaith, a Chaereinion.",
