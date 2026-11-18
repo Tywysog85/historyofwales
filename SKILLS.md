@@ -224,6 +224,11 @@ When a fact has no proper source, list `slug | fact` lines in a file on the bran
 - `tools/library/make_english2.py <fulltext dir>` rebuilds cymry-of-76, church-of-the-cymry, ecclesiastical-antiquities and gomer from each scan's `_chocr.html.gz` (ABBYY or Tesseract), not the flat `_djvu.txt`: every line has a type size and position, so page heads (page number, or small caps line), footnotes (the bottom run of smaller lines below a gap) and verse (indented, smaller) are dropped or kept by layout. Body size is set per book in `BOOKS`.
 - Chapters: `CH_*` tables (page, opening words → title EN/CY), `HEADS` the book's own "Chapter I." titles; parts of 7k–12k words. Mending: `Mender` (run-together words, en_spell on lower case only, vocab = the other library English books, so runs are the same); `FIX`, `LIE`, `CUTS` (first … last words, or ¶) are all asserted to still match. The script re-runs itself with PYTHONHASHSEED=0 so the speller's ties never change between runs.
 
+### Giles's Documents (Latin), Giles's History and Betham in the library (18 November 2026)
+- `tools/library/make_giles_betham.py <fulltext dir>` reuses make_english2 for three books, two scans voting: `giles-ancient-britons` and `gael-and-cymbri` (englishOnly; a word both scans read alike is never "mended", which keeps Betham's Gaelic), and `giles-documents`, the first `latinOnly=True` book (one column, `lang="la"` per part, "in Latin" buttons and titles in `src/library.py`).
+- Latin: `latin()` puts back the æ the scans lost (Britanniz → Britanniæ, que → quæ); a Greek paragraph under 3 in 4 clean Greek words becomes "[Greek text: see the scan]"; the 118 extracts are numbered in sequence where the scan misreads the numeral.
+- Giles's "Celt" sentences about the Britons and the west are cut (`# celt` in `CUTS`); Betham keeps every "Celt" (he argues the Welsh are not Celts).
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.

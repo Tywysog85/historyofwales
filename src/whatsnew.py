@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Ancient Britons in three old books", "Yr Hen Frythoniaid mewn tri hen lyfr",
+     "Three more books are in the library in full: Betham’s The Gael and Cymbri (1834), which argued that the Cymry were a people of their own; Giles’s History of the Ancient Britons (1847); and his Historical Documents concerning the Ancient Britons, the old Latin sources from Caesar to Gildas, Nennius and Bede.",
+     "Mae tri llyfr arall yn y llyfrgell yn llawn: The Gael and Cymbri Betham (1834), a ddadleuodd fod y Cymry yn bobl ar eu pen eu hunain; History of the Ancient Britons Giles (1847); a’i Historical Documents concerning the Ancient Britons, yr hen ffynonellau Lladin o Gesar i Gildas, Nennius a Beda.",
+     "library-gael-and-cymbri.html"),
     ("2026-11-18", "The inscribed stones of Wales: every stone in Latin and ogham", "Cerrig arysgrifenedig Cymru: pob carreg mewn Lladin ac ogam",
      "A new long read on the oldest writing made in Wales, the stones of the age of the saints, with a gallery of all 213 early inscribed stones, county by county: what each one says, where it is today, and a photograph wherever a free one exists.",
      "Erthygl newydd am yr ysgrifen hynaf a wnaed yng Nghymru, cerrig oes y saint, gydag oriel o bob un o’r 213 o gerrig arysgrifenedig cynnar, sir wrth sir: yr hyn a ddywed pob un, lle mae hi heddiw, a ffotograff lle bynnag y mae un rhydd ar gael.",
