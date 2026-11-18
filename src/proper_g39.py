@@ -170,3 +170,51 @@ CITES["g39-bbc-gt-home"] = dict(short=("BBC News", "BBC News"), t="Geraint Thoma
     note=("Wales officially welcomed home the Tour de France winner: the First Minister, Carwyn Jones, congratulated him at the Senedd in front of more than 3,000 people in Cardiff Bay, and 8,000 fans lined Cardiff’s streets as he rode with young riders to a stage outside the Castle; he was the first Welshman to win the race.",
           "Croesawodd Cymru enillydd y Tour de France adref yn swyddogol: llongyfarchwyd ef gan y Prif Weinidog, Carwyn Jones, yn y Senedd o flaen mwy na 3,000 o bobl ym Mae Caerdydd, a safodd 8,000 o gefnogwyr ar strydoedd Caerdydd wrth iddo seiclo gyda reidwyr ifanc i lwyfan y tu allan i’r Castell; ef oedd y Cymro cyntaf i ennill y ras."),
     url="https://www.bbc.co.uk/news/uk-wales-45114912", lang="en")
+
+CITES["g39-cw-gt-podium"] = dict(short=("Cycling Weekly", "Cycling Weekly"), t="Geraint Thomas proves doubters wrong with another Tour de France podium: ‘Deep down I knew I could still be good’",
+    by=("Cycling Weekly, July 2022", "Cycling Weekly, Gorffennaf 2022"),
+    note=("Thomas was about to finish third in the 2022 Tour, becoming only the ninth person in the sport’s history to finish on all three steps of the race’s podium; he had finished second in the 2019 Tour as defending champion; he finished 8 minutes 13 seconds behind the winner, Jonas Vingegaard.",
+          "Roedd Thomas ar fin gorffen yn drydydd yn Tour 2022, a dod yn ddim ond y nawfed person yn hanes y gamp i orffen ar bob un o dri gris podiwm y ras; roedd wedi gorffen yn ail yn Tour 2019 fel y pencampwr; gorffennodd 8 munud 13 eiliad y tu ôl i’r enillydd, Jonas Vingegaard."),
+    url="https://www.cyclingweekly.com/racing/geraint-thomas-proves-doubters-wrong-with-another-tour-de-france-podium-deep-down-i-knew-i-could-still-be-good", lang="en")
+
+CITES["g39-cn-gt-podium"] = dict(short=("Cyclingnews", "Cyclingnews"), t="Thomas ‘over the moon’ to seal Tour de France podium place",
+    by=("Cyclingnews, July 2022", "Cyclingnews, Gorffennaf 2022"),
+    note=("Three years after his last Tour podium, second behind his teammate Egan Bernal, Thomas sealed third place in 2022 behind Jonas Vingegaard and Tadej Pogačar, completing a career ‘podium sweep’ after his overall win in 2018.",
+          "Dair blynedd wedi’i bodiwm diwethaf yn y Tour, yn ail y tu ôl i’w gyd-aelod Egan Bernal, sicrhaodd Thomas y trydydd safle yn 2022 y tu ôl i Jonas Vingegaard a Tadej Pogačar, gan gwblhau ‘ysgubiad podiwm’ ei yrfa wedi’i fuddugoliaeth yn 2018."),
+    url="https://www.cyclingnews.com/news/thomas-over-the-moon-to-seal-tour-de-france-podium-place/", lang="en")
+
+CITES["g39-cadw-abercastle"] = dict(short=("Cadw", "Cadw"), t="Aberystwyth Castle (listed building 10313, Grade I)",
+    by=("Cadw, listed building full report", "Cadw, adroddiad llawn adeilad rhestredig"),
+    note=("Grade I, designated 1962; begun by Edmund of Lancaster in 1277 as part of Edward I’s Welsh castle building programme; destroyed in the Welsh revolt of 1282; taken by Glyndŵr in 1403 and recaptured by Henry of Monmouth in 1409; slighted in 1645/6; a concentric lozenge-plan castle, its coursed rubble masonry now ruined.",
+          "Gradd I, dynodwyd 1962; dechreuwyd gan Edmwnd o Lancaster yn 1277 yn rhan o raglen adeiladu cestyll Edward I yng Nghymru; dinistriwyd yng ngwrthryfel 1282; cymerwyd gan Lyndŵr yn 1403 ac adenillwyd gan Harri o Fynwy yn 1409; dymchwelwyd yn rhannol yn 1645/6; castell consentrig ar gynllun losin, a’i waith maen bellach yn adfail."),
+    url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10313", lang="en")
+
+CITES["g39-coflein-abercastle"] = dict(short=("Coflein", "Coflein"), t="Aberystwyth Castle (NPRN 86)",
+    by=("RCAHMW, Coflein", "CBHC, Coflein"),
+    note=("By 1636 the castle was largely ruinous, and in 1637 a Royal Mint was established by Thomas Bushell in the castle hall; the castle remains have been much restored and now form part of a public park.",
+          "Erbyn 1636 roedd y castell yn adfail i raddau helaeth, ac yn 1637 sefydlodd Thomas Bushell Fathdy Brenhinol yn neuadd y castell; mae olion y castell wedi’u hadfer yn helaeth ac maent bellach yn rhan o barc cyhoeddus."),
+    url="https://coflein.gov.uk/en/site/86/")
+
+CITES["g39-bho-mines1693"] = dict(short=("Statutes of the Realm", "Statutes of the Realm"), t="William and Mary, 1693: An Act to prevent Disputes and Controversies concerning Royal Mines (5 & 6 Will. & Mar. c. 6)",
+    by=("Statutes of the Realm, vol. 6, British History Online", "Statutes of the Realm, cyf. 6, British History Online"),
+    note=("It recites that an Act of the first year of William and Mary had enacted that no mine of tin, copper, iron or lead should be taken to be a royal mine although gold or silver might be extracted from it, but that doubts and great suits had followed; it enacts that the owners of any mine of copper, tin, iron or lead in England or Wales may hold and work it although it be claimed as a royal mine, and that the Crown may have the ore by paying, within thirty days, £16 a ton for copper ore, £9 for lead ore and 40 shillings for tin or iron ore.",
+          "Mae’n adrodd bod Deddf o flwyddyn gyntaf William a Mari wedi deddfu na fyddai unrhyw fwynfa dun, copr, haearn na phlwm yn cael ei hystyried yn fwynfa frenhinol er y gellid tynnu aur neu arian ohoni, ond bod amheuon ac achosion mawr wedi dilyn; mae’n deddfu y caiff perchnogion unrhyw fwynfa gopr, tun, haearn neu blwm yng Nghymru neu Loegr ei dal a’i gweithio er yr honnir ei bod yn fwynfa frenhinol, ac y caiff y Goron y mwyn drwy dalu, o fewn deg diwrnod ar hugain, £16 y dunnell am fwyn copr, £9 am fwyn plwm a 40 swllt am fwyn tun neu haearn."),
+    url="https://www.british-history.ac.uk/statutes-realm/vol6/pp446-447", lang="en")
+
+CITES["g39-bbc-cermining"] = dict(short=("BBC Mid Wales", "BBC Canolbarth"), t="Ceredigion’s rich mining heritage",
+    by=("Peter Claughton and Michael Freeman, BBC Mid Wales, October 2009", "Peter Claughton a Michael Freeman, BBC Canolbarth Cymru, Hydref 2009"),
+    note=("Silver drove the growth of mining in the sixteenth and seventeenth centuries; in the late 1630s a mint was set up at Aberystwyth to coin locally mined silver; later in the seventeenth century the Crown’s right to silver-bearing ores was challenged, leading to the ‘Mines Royal’ Acts of 1688 and 1693, which restored mineral rights to the landowner; water drove pumping, winding and ore preparation at most mines.",
+          "Arian a yrrodd dwf mwyngloddio yn yr unfed a’r ail ganrif ar bymtheg; ar ddiwedd y 1630au sefydlwyd bathdy yn Aberystwyth i fathu arian a gloddiwyd yn lleol; yn ddiweddarach yn yr ail ganrif ar bymtheg heriwyd hawl y Goron i fwynau a gynhwysai arian, gan arwain at Ddeddfau’r ‘Mwynfeydd Brenhinol’ 1688 a 1693, a adferodd hawliau mwynau i’r tirfeddiannwr; dŵr a yrrai’r pwmpio, y weindio a pharatoi’r mwyn yn y rhan fwyaf o fwynfeydd."),
+    url="http://news.bbc.co.uk/local/midwales/hi/people_and_places/history/newsid_8306000/8306501.stm", lang="en")
+
+CITES["g39-dwb-mackworth"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"), t="MACKWORTH, Sir HUMPHREY (1657-1727), industrialist and parliamentarian",
+    by=("David Williams, Dictionary of Welsh Biography, National Library of Wales", "David Williams, Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
+    note=("He settled at Neath on his marriage in 1686 and developed coal mining there; rich mineral deposits were found in 1690 on the Gogerddan estates, and Sir Carbery Pryse formed a company to work them, which grew in importance in 1693 when the monopoly of the Society of Mines Royal was ended; after Pryse’s death in 1694 Mackworth bought his interests in 1698 for £16,440 and reorganised the enterprise as the Company of Mine Adventurers, chartered in 1704; smelting then grew fast at Neath, between the two sources of ore, Cardiganshire and Cornwall.",
+          "Ymsefydlodd yng Nghastell-nedd ar ei briodas yn 1686 a datblygu’r gwaith glo yno; cafwyd mwynau cyfoethog yn 1690 ar ystadau Gogerddan, a ffurfiodd Syr Carbery Pryse gwmni i’w gweithio, a dyfodd mewn pwysigrwydd yn 1693 pan ddaeth monopoli Cymdeithas y Mwynfeydd Brenhinol i ben; wedi marw Pryse yn 1694 prynodd Mackworth ei fuddiannau yn 1698 am £16,440 ac ad-drefnu’r fenter yn Gwmni’r Mentrwyr Mwyn, a gafodd siarter yn 1704; tyfodd y toddi’n gyflym wedyn yng Nghastell-nedd, rhwng dwy ffynhonnell y mwyn, Sir Aberteifi a Chernyw."),
+    url="https://biography.wales/article/s-MACK-HUM-1657", url_cy="https://bywgraffiadur.cymru/article/c-MACK-HUM-1657")
+
+CITES["g39-boyns-llywernog"] = dict(short=("NLW Journal, via GENUKI", "Cylchgrawn LlGC, drwy GENUKI"), t="The Mines of Llywernog",
+    by=("T. Boyns, National Library of Wales Journal XIX/4 (1976), extracted on GENUKI", "T. Boyns, Cylchgrawn Llyfrgell Genedlaethol Cymru XIX/4 (1976), ar GENUKI"),
+    note=("The history of the Llywernog mines begins in the late eighteenth century, after the landowners had won the rights to the minerals on their land, which had lain with the Crown; at Llywernog a small 20-foot wheel could not drain the mine, and a 40-foot waterwheel, which pumped the mine dry and drove a drawing machine and a crusher, was set to work in May 1862; a mining museum opened there in 1974.",
+          "Mae hanes mwynfeydd Llywernog yn dechrau ddiwedd y ddeunawfed ganrif, wedi i’r tirfeddianwyr ennill yr hawliau i’r mwynau ar eu tir, a fu gan y Goron; yn Llywernog ni allai olwyn fach 20 troedfedd sychu’r fwynfa, a rhoddwyd olwyn ddŵr 40 troedfedd ar waith ym mis Mai 1862, a bwmpiai’r fwynfa’n sych a gyrru peiriant codi a pheiriant malu; agorodd amgueddfa fwyngloddio yno yn 1974."),
+    url="https://www.genuki.org.uk/big/wal/Archives/NLWjournals/Llywernog", lang="en")
