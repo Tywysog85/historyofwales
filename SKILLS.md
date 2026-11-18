@@ -70,6 +70,9 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 ### Leaner notes files (18 November 2026)
 - Every thread reads the notes, so long notes cost usage every time. `CLAUDE.md` (read automatically) holds the key rules on one page; this file holds the current how-tos; the old 370 KB SKILLS.md lives word for word in `notes/skills-archive.md`, found through the index below and read a few lines at a time.
 
+### Realistic 3D courts: the Dinefwr trial (18 November 2026)
+- Holes in the hills, floating trees, striped grass, blocky rocks, photographed skies, braces, wells, carts, bridges and gates: every fix and the rules for the other courts are in the archive, "More courts in 3D", Round 8. Check views with `__court.view([...])`.
+
 ---
 
 ## Index of the archive (`notes/skills-archive.md`)
@@ -188,84 +191,84 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Teacher packs (November 2026): lines 740–744
 - Stories where you choose (November 2026): lines 745–750
 - Llys Rhosyr in 3D (November 2026, rebuilt 14 November): lines 751–765
-- More courts in 3D: Sycharth and the rest (November 2026): lines 766–809
-- Checking the Welsh with Cysill (November 2026): lines 810–826
-- Checking the English with LanguageTool (November 2026): lines 827–834
-- Adding people in batches, and checking quotations when a source site is blocked (November 2026): lines 835–840
-- A circle of linked people pages: Arthur's circle (November 2026): lines 841–848
-- Books from one publisher, checked when their site is blocked: Y Lolfa (November 2026): lines 849–855
-- Helping a first-time visitor choose where to begin (November 2026): lines 856–862
-- A real picture on every page (November 2026): lines 863–870
-- Sources beside the claims (November 2026): lines 871–880
-- Place pages people can visit: the Visiting box (November 2026): lines 881–890
-- A photograph inside a long read (November 2026): lines 891–898
-- Full-length pages for the kings and princes, with sources beside the claims (November 2026): lines 899–903
-- Pictures inside a long read, and a Commons photo for the top of the page (November 2026): lines 904–908
-- A slider that is easy to drag, with a mouse or a finger (November 2026): lines 909–914
-- Themed trails (November 2026): lines 915–924
-- The Mabinogi tale guides (November 2026): lines 925–932
-- Whole cards are links (November 2026): lines 933–942
-- A picture on every card (November 2026): lines 943–949
-- Picture backgrounds for plain panels (November 2026): lines 950–957
-- A set of linked writers' pages, and checking an old book when its site is blocked (November 2026): lines 958–964
-- A page for every old book, from the cards that already exist (November 2026): lines 965–971
-- The home page On this day panel, Daily challenge card and game cards (November 2026): lines 972–981
-- Touch targets and a shorter phone home page (November 2026): lines 982–992
-- A link for every book in the reading lists (November 2026): lines 993–998
-- Speed, accessibility and privacy round (13 November 2026): lines 999–1010
-- Fixing the audit's broken bits: Welsh home page, dead links, titles (November 2026): lines 1011–1019
-- The medieval manuscripts of Wales (November 2026): lines 1020–1027
-- Books from Ifan's shelves and Buy links (November 2026): lines 1028–1036
-- A long read on a place that already has a page: Epynt (November 2026): lines 1037–1043
-- A map beyond Wales, and replacing a long read at the same address (November 2026): lines 1044–1050
-- A map beyond Wales, and the Men of the North (November 2026): lines 1051–1058
-- Adding or splitting an age (November 2026): lines 1059–1067
-- A chart card that opens a long read, and the chart inside the long read (November 2026): lines 1068–1074
-- The place-name decoder (November 2026): lines 1075–1080
-- What the name means, on every page (16 November 2026): lines 1081–1086
-- No repeated wording (13 November 2026): lines 1087–1093
-- Reading the classical writers, and a long read on an age page (13 November 2026): lines 1094–1100
-- A home page that changes every day (14 November 2026): lines 1101–1105
-- A map that works on phones: find first, swipe the ages, tap near a pin (14 November 2026): lines 1106–1112
-- Evidence labels: how we know (14 November 2026): lines 1113–1121
-- Contents, section links and related reading on long reads (14 November 2026): lines 1122–1128
-- Finding your way on the timeline and the long reads (14 November 2026): lines 1129–1136
-- A history page for every town (14 November 2026): lines 1137–1146
-- Plan a day out: a route planner with no map service (14 November 2026): lines 1147–1157
-- Then and now sliders (14 November 2026): lines 1158–1165
-- Stylesheet braces are checked at build time: lines 1166–1168
-- Mountains close behind the castle: lines 1169–1171
-- The weekly quiz and its leaderboard (14 November 2026): lines 1172–1180
-- A guide page with its own module, and a finder that filters by year (14 November 2026): lines 1181–1187
-- Fuller event pages (14 November 2026): lines 1188–1196
-- Fuller person pages (15 November 2026): lines 1197–1204
-- Reading up on GitHub (15 November 2026): lines 1205–1209
-- Long reads and pages read aloud (14 and 15 November 2026): lines 1210–1225
-- Ogham drawn as SVG, and a "write your name in ogham" box (15 November 2026): lines 1226–1228
-- Straight lines measured on the map, drawn on old OS maps (16 November 2026): lines 1229–1235
-- A town map in a long read, and pictures on person pages (16 November 2026): lines 1236–1242
-- The site audit fixes (16 November 2026): lines 1243–1259
-- The second site audit: a lighter home page, steadier reading, a release check (16 November 2026): lines 1260–1268
-- The release check (16 November 2026): lines 1269–1277
-- Sharp pictures (16 November 2026): lines 1278–1285
-- The old Welsh texts: one list of them all, and a page for each one that had none (16 November 2026): lines 1286–1294
-- Poems and cynghanedd on the page (16 November 2026): lines 1295–1301
-- Search you can't miss (17 November 2026): lines 1302–1308
-- Stepping through time: earlier and later events, who lived at the same time (17 November 2026): lines 1309–1313
-- Silver in the hills: a long read written by Ifan (17 November 2026): lines 1314–1319
-- The Copper Kingdom: a second long read written by Ifan (17 November 2026): lines 1320–1326
-- Copyright check and picture credits on every page (17 November 2026): lines 1327–1333
-- Joining places up, and Welsh dates (17 November 2026): lines 1334–1339
-- A page for every battle (17 November 2026): lines 1340–1350
-- Browse everything, A to Z (17 November 2026): lines 1351–1358
-- Phones: a bar along the bottom and a shorter Menu (17 November 2026): lines 1359–1364
-- A smarter page not found (17 November 2026): lines 1365–1371
-- The third site audit: On this day, in-page links, a lighter dragon and books page (17 November 2026): lines 1372–1380
-- The library: the old books in full, Welsh beside English (17 November 2026): lines 1381–1396
-- Historic buildings: the Welsh longhouse (17 November 2026): lines 1397–1402
-- Historic buildings: the section and its guide (batch 2, 17 November 2026): lines 1403–1411
-- Checking the history against the sources (18 November 2026): lines 1412–1417
+- More courts in 3D: Sycharth and the rest (November 2026): lines 766–818
+- Checking the Welsh with Cysill (November 2026): lines 819–835
+- Checking the English with LanguageTool (November 2026): lines 836–843
+- Adding people in batches, and checking quotations when a source site is blocked (November 2026): lines 844–849
+- A circle of linked people pages: Arthur's circle (November 2026): lines 850–857
+- Books from one publisher, checked when their site is blocked: Y Lolfa (November 2026): lines 858–864
+- Helping a first-time visitor choose where to begin (November 2026): lines 865–871
+- A real picture on every page (November 2026): lines 872–879
+- Sources beside the claims (November 2026): lines 880–889
+- Place pages people can visit: the Visiting box (November 2026): lines 890–899
+- A photograph inside a long read (November 2026): lines 900–907
+- Full-length pages for the kings and princes, with sources beside the claims (November 2026): lines 908–912
+- Pictures inside a long read, and a Commons photo for the top of the page (November 2026): lines 913–917
+- A slider that is easy to drag, with a mouse or a finger (November 2026): lines 918–923
+- Themed trails (November 2026): lines 924–933
+- The Mabinogi tale guides (November 2026): lines 934–941
+- Whole cards are links (November 2026): lines 942–951
+- A picture on every card (November 2026): lines 952–958
+- Picture backgrounds for plain panels (November 2026): lines 959–966
+- A set of linked writers' pages, and checking an old book when its site is blocked (November 2026): lines 967–973
+- A page for every old book, from the cards that already exist (November 2026): lines 974–980
+- The home page On this day panel, Daily challenge card and game cards (November 2026): lines 981–990
+- Touch targets and a shorter phone home page (November 2026): lines 991–1001
+- A link for every book in the reading lists (November 2026): lines 1002–1007
+- Speed, accessibility and privacy round (13 November 2026): lines 1008–1019
+- Fixing the audit's broken bits: Welsh home page, dead links, titles (November 2026): lines 1020–1028
+- The medieval manuscripts of Wales (November 2026): lines 1029–1036
+- Books from Ifan's shelves and Buy links (November 2026): lines 1037–1045
+- A long read on a place that already has a page: Epynt (November 2026): lines 1046–1052
+- A map beyond Wales, and replacing a long read at the same address (November 2026): lines 1053–1059
+- A map beyond Wales, and the Men of the North (November 2026): lines 1060–1067
+- Adding or splitting an age (November 2026): lines 1068–1076
+- A chart card that opens a long read, and the chart inside the long read (November 2026): lines 1077–1083
+- The place-name decoder (November 2026): lines 1084–1089
+- What the name means, on every page (16 November 2026): lines 1090–1095
+- No repeated wording (13 November 2026): lines 1096–1102
+- Reading the classical writers, and a long read on an age page (13 November 2026): lines 1103–1109
+- A home page that changes every day (14 November 2026): lines 1110–1114
+- A map that works on phones: find first, swipe the ages, tap near a pin (14 November 2026): lines 1115–1121
+- Evidence labels: how we know (14 November 2026): lines 1122–1130
+- Contents, section links and related reading on long reads (14 November 2026): lines 1131–1137
+- Finding your way on the timeline and the long reads (14 November 2026): lines 1138–1145
+- A history page for every town (14 November 2026): lines 1146–1155
+- Plan a day out: a route planner with no map service (14 November 2026): lines 1156–1166
+- Then and now sliders (14 November 2026): lines 1167–1174
+- Stylesheet braces are checked at build time: lines 1175–1177
+- Mountains close behind the castle: lines 1178–1180
+- The weekly quiz and its leaderboard (14 November 2026): lines 1181–1189
+- A guide page with its own module, and a finder that filters by year (14 November 2026): lines 1190–1196
+- Fuller event pages (14 November 2026): lines 1197–1205
+- Fuller person pages (15 November 2026): lines 1206–1213
+- Reading up on GitHub (15 November 2026): lines 1214–1218
+- Long reads and pages read aloud (14 and 15 November 2026): lines 1219–1234
+- Ogham drawn as SVG, and a "write your name in ogham" box (15 November 2026): lines 1235–1237
+- Straight lines measured on the map, drawn on old OS maps (16 November 2026): lines 1238–1244
+- A town map in a long read, and pictures on person pages (16 November 2026): lines 1245–1251
+- The site audit fixes (16 November 2026): lines 1252–1268
+- The second site audit: a lighter home page, steadier reading, a release check (16 November 2026): lines 1269–1277
+- The release check (16 November 2026): lines 1278–1286
+- Sharp pictures (16 November 2026): lines 1287–1294
+- The old Welsh texts: one list of them all, and a page for each one that had none (16 November 2026): lines 1295–1303
+- Poems and cynghanedd on the page (16 November 2026): lines 1304–1310
+- Search you can't miss (17 November 2026): lines 1311–1317
+- Stepping through time: earlier and later events, who lived at the same time (17 November 2026): lines 1318–1322
+- Silver in the hills: a long read written by Ifan (17 November 2026): lines 1323–1328
+- The Copper Kingdom: a second long read written by Ifan (17 November 2026): lines 1329–1335
+- Copyright check and picture credits on every page (17 November 2026): lines 1336–1342
+- Joining places up, and Welsh dates (17 November 2026): lines 1343–1348
+- A page for every battle (17 November 2026): lines 1349–1359
+- Browse everything, A to Z (17 November 2026): lines 1360–1367
+- Phones: a bar along the bottom and a shorter Menu (17 November 2026): lines 1368–1373
+- A smarter page not found (17 November 2026): lines 1374–1380
+- The third site audit: On this day, in-page links, a lighter dragon and books page (17 November 2026): lines 1381–1389
+- The library: the old books in full, Welsh beside English (17 November 2026): lines 1390–1405
+- Historic buildings: the Welsh longhouse (17 November 2026): lines 1406–1411
+- Historic buildings: the section and its guide (batch 2, 17 November 2026): lines 1412–1420
+- Checking the history against the sources (18 November 2026): lines 1421–1426
 
 **Working together**
 
-- How Ifan works, hero and logo spacing, hero words, short opening screen on computers: lines 1418–1424
+- How Ifan works, hero and logo spacing, hero words, short opening screen on computers: lines 1427–1434
