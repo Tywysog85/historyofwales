@@ -3,6 +3,8 @@ name: Build and deploy to GitHub Pages
 on:
   push:
     branches: [main]
+    # Notes and research files are not part of the site: no deploy for them alone (18 Nov 2026).
+    paths-ignore: ["**.md", "_research/**", "tools/*_in.json", "tools/*_request.json"]
   schedule:
     - cron: "15 4 * * *"   # rebuild every morning so the news feed carries the day's anniversaries
   workflow_dispatch:

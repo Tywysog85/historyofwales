@@ -10,11 +10,11 @@ name: Release check
 # Problems are shown instead as yellow warnings on the run, a list on the run's summary page, and a separate
 # "Release check result" tick or cross on the commit/pull request (a commit status, which GitHub never emails
 # about). The daily tidy's auto-merge still waits while that cross is red. See SKILLS.md, "The release check".
+# Runs ONLY on pull requests to main (and by hand), never on plain pushes to claude/ branches: GitHub turned
+# Actions off for the account on 18 Nov 2026 after 2,300+ runs (SKILLS.md, "Keep Actions runs low").
 on:
   pull_request:
     branches: [main]
-  push:
-    branches: ["claude/**"]
   workflow_dispatch:
 
 permissions:
@@ -22,7 +22,7 @@ permissions:
   statuses: write
 
 concurrency:
-  group: release-check-${{ github.ref }}
+  group: release-check-${{ github.head_ref || github.ref_name }}
   cancel-in-progress: true
 
 jobs:

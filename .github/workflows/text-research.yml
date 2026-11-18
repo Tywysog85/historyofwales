@@ -5,9 +5,11 @@ name: Read up for the fuller pages
 # Only runs on the branch named in the file's "branch" field (or when started by hand). It never fails the run.
 on:
   workflow_dispatch:
-  push:
-    branches: ["claude/**"]
-    paths: ["tools/text_research_in.json"]
+
+# One run at a time per branch; a second start waits (Actions budget rule, 18 Nov 2026, SKILLS.md).
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref_name }}
+  cancel-in-progress: false
 
 permissions:
   contents: write
