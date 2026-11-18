@@ -96,6 +96,8 @@ import slate as SLT  # noqa: E402  (How Welsh Slate Roofed the World: its readin
 REF.REFS.update(SLT.REFS)
 import silver as SV  # noqa: E402  (Silver in the hills: its reading list)
 REF.REFS.update(SV.REFS)
+import constantine as CON  # noqa: E402  (the Croes Naid: its reading list; person pages that link to one another)
+REF.REFS.update(CON.REFS)
 import copper as CU  # noqa: E402  (The Copper Kingdom: its reading list)
 REF.REFS.update(CU.REFS)
 import copperopolis as CPO  # noqa: E402  (Copperopolis: its reading list)
@@ -1354,7 +1356,7 @@ def person_page(p):
     fld = FIELD_LABEL.get(P2.FIELD.get(slug))
     meta = (f'<div class="person-meta"><span>{bi(p[2], date_cy(p[2]))}</span> {EVID.tag(EVID.person_kind(p), bi, EVID.person_src(p))} <span>{bi(p[5], p[6])}</span> <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>'
             + (f' <a href="people.html?field={P2.FIELD[slug]}">{bi(*fld)}</a>' if fld else "") + '</div>' + first_badge(slug))
-    rl = realm_links(f"person-{slug}.html") + ft_link_for_person(f"person-{slug}.html") + saints_links(f"person-{slug}.html") + lit_link(slug)
+    rl = realm_links(f"person-{slug}.html") + ft_link_for_person(f"person-{slug}.html") + saints_links(f"person-{slug}.html") + lit_link(slug) + see_links(slug)
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
     lib_btn = LIB.read_btn(f"person-{slug}.html")   # a life of this person printed in full in the library (src/library.py)
     meta += f'<p class="l-links">{lib_btn}</p>' if lib_btn else ""
@@ -1882,7 +1884,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "wilson-blackett", "unconquered"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "leys", "topic-faith"]),
-    ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys"]),
+    ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
@@ -2643,6 +2645,19 @@ def lit_person_chip(slug):
 
 
 LIT_AGE_OF = {s: a for a in LT.AGES for s in a["people"] if s not in ("gruffudd-ap-cynan", "owain-gwynedd", "yr-arglwydd-rhys", "llywelyn-fawr", "llywelyn-ap-gruffudd", "owain-glyndwr")}
+
+
+def see_links(slug):
+    """Person pages that point to one another, and to a long read on the same story (src/constantine.py SEE, SEE_STORY)."""
+    out = ""
+    for o in CON.SEE.get(slug, []):
+        p = next((x for x in D.PEOPLE if x[0] == o), None)
+        if p:
+            out += f'<a href="person-{o}.html">{bi(p[3], p[4])} →</a>'
+    sid = CON.SEE_STORY.get(slug)
+    if sid:
+        out += f'<a href="story-{sid}.html">{bi(CON.STORY["en"], CON.STORY["cy"])} →</a>'
+    return out
 
 
 def lit_link(slug):

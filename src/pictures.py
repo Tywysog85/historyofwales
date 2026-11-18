@@ -815,3 +815,8 @@ EXTRA["Coleg Trefeca buildings - geograph.org.uk - 8403921.jpg"] = ("Joseph Fren
     "Coleg Trefeca near Talgarth, the house where Howell Harris gathered his community, the Family of Trefeca, in 1752",
     "Coleg Trefeca ger Talgarth, y tŷ lle casglodd Howell Harris ei gymuned, Teulu Trefeca, yn 1752")
 PAGE["place-trefeca.html"] = "c:Coleg Trefeca buildings - geograph.org.uk - 8403921.jpg@50% 45%"
+
+# The Croes Naid (src/constantine.py): Conwy, where the abbey of Aberconwy stood
+import constantine as _CONST
+EXTRA[_CONST.TOP] = _CONST.TOP_CREDIT
+PAGE["story-croes-naid.html"] = "c:" + _CONST.TOP + "@50% 50%"

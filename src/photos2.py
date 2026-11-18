@@ -534,3 +534,9 @@ PERSON_PHOTOS_MORE['carbery-pryse'] = ('Gogerddan estate maps 37 f.64r Cwmsymlog
 PERSON_PHOTOS_MORE['john-henry-vivian'] = ('John Henry Vivian statue, Ferrara Square, Swansea.JPG', 'The statue of John Henry Vivian in Swansea', 'Cerflun John Henry Vivian yn Abertawe', 'Stu’s Images, CC BY-SA 3.0')
 PERSON_PHOTOS_MORE['jonathan-roose'] = ('Paris Mines in the year 1800.jpeg', 'The Parys mines in 1800, drawn by Edward Pugh, where Jonathan Roose was mine captain (National Library of Wales)', 'Mwynfeydd Parys yn 1800, gan Edward Pugh, lle bu Jonathan Roose yn gapten (Llyfrgell Genedlaethol Cymru)', 'Edward Pugh, Public domain')
 PERSON_PHOTOS_MORE['edward-hughes-kinmel'] = ('Kinmael, 1794.jpg', 'Kinmel in 1794, drawn by John Ingleby: the house Edward Hughes bought in 1786 (National Library of Wales)', 'Cinmel yn 1794, gan John Ingleby: y tŷ a brynodd Edward Hughes yn 1786 (Llyfrgell Genedlaethol Cymru)', 'John Ingleby, Public domain')
+
+# Constantine the Great and Saint Helena (src/constantine.py), 18 November 2026
+PERSON_PHOTOS_MORE.update({
+ 'constantine-the-great': ('Statue Constantin 1er York 13.jpg', 'The statue of Constantine outside York Minster, near where the army of Britain proclaimed him emperor in 306', 'Cerflun Cystennin y tu allan i Eglwys Gadeiriol Efrog, ger y fan lle cyhoeddodd byddin Prydain ef yn ymerawdwr yn 306', 'Chabe01, CC BY-SA 4.0'),
+ 'helena': ('A section of Sarn Helen Roman road near Betws-y-Coed - geograph.org.uk - 2299120.jpg', 'Sarn Helen near Betws-y-coed: the road of Elen, the name Welsh tradition shared between Elen of the Hosts and Helena', 'Sarn Helen ger Betws-y-coed: ffordd Elen, yr enw a rannodd traddodiad Cymru rhwng Elen Luyddog a Helena', 'Jeremy Bolwell, CC BY-SA 2.0'),
+})
