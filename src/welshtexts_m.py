@@ -3,7 +3,7 @@
 Ifan (17 November 2026): "i want every old welsh poem on the site. all of them", from the old printed editions. These are
 the 11 poems of the Red Book of Hergest (Jesus College MS 111, written about 1400) in the hub's "red" group that had no
 page yet: the nature poems of wise sayings, the poems of prophecy, and the Gosymddaith of Llefoed Wynebglawr. Each page
-has a short guide of our own and the whole poem: the Welsh as J. Gwenogvryn Evans printed it from the manuscript (1911)
+has a long guide (src/welshtexts_m_guide.py) and the whole poem: the Welsh as J. Gwenogvryn Evans printed it from the manuscript (1911)
 and the English translation made by D. Silvan Evans for W. F. Skene (1868, vol. 1). Both are out of copyright. The texts
 are in src/welshtexts_m_text.py. The five Red Book poems by poets of the princes (group "princes-red") come with the
 Poets of the Princes.
@@ -12,6 +12,7 @@ Every guide says only what the poem itself says, or what the printed editions an
 """
 from person_long_common import src
 from poembox import full
+from welshtexts_m_guide import G as _G
 from refs import P, B
 from welshtexts_m_text import FULL
 
@@ -176,7 +177,8 @@ for _id, (_en, _cy, (_ken, _kcy), _sen, _scy, _a_en, _a_cy, _b_en, _b_cy) in _P.
         f"|| Book | the Red Book of Hergest, poem {_num}",
         f"|| Kind | {_ken}",
         f"|| Length | {len(_t)} lines in the English translation",
-        _a_en, _b_en,
+        "## Who it was for", _G[_id][0],
+        "## What it says", _a_en, _b_en, _G[_id][2],
         f"!! rb-{_id}",
         "## The text on this page",
         _NOTE_EN,
@@ -184,7 +186,8 @@ for _id, (_en, _cy, (_ken, _kcy), _sen, _scy, _a_en, _a_cy, _b_en, _b_cy) in _P.
         f"|| Llyfr | Llyfr Coch Hergest, cerdd {_num}",
         f"|| Math | {_kcy}",
         f"|| Hyd | {len(_t)} o linellau yn y cyfieithiad Saesneg",
-        _a_cy, _b_cy,
+        "## I bwy y canwyd hi", _G[_id][1],
+        "## Beth mae’n ei ddweud", _a_cy, _b_cy, _G[_id][3],
         f"!! rb-{_id}",
         "## Y testun ar y dudalen hon",
         _NOTE_CY,

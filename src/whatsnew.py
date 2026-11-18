@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "A long guide for every poem of the old books", "Arweiniad hir i bob cerdd yn yr hen lyfrau",
+     "All 63 poems from the Book of Taliesin, the Black Book of Carmarthen and the Red Book of Hergest now have a long guide in English and Welsh: who each poem was made for, and what it says, with its best lines quoted.",
+     "Mae gan bob un o’r 63 o gerddi o Lyfr Taliesin, Llyfr Du Caerfyrddin a Llyfr Coch Hergest bellach arweiniad hir yn Gymraeg ac yn Saesneg: i bwy y gwnaed pob cerdd, a beth mae’n ei ddweud, gyda’i llinellau gorau wedi’u dyfynnu.",
+     "text-canu-y-gwynt.html"),
     ("2026-11-18", "The last Poets of the Princes in full", "Beirdd olaf y Tywysogion yn llawn",
      "Hywel Foel’s two awdlau for Owain Goch, ‘a man in a tower’, Gruffudd ab yr Ynad Coch’s two poems to God, and the whole 104 lines of his elegy for Llywelyn ap Gruffudd, each with a long guide: every poem of the Poets of the Princes in the Myvyrian is now on the site in full.",
      "Dwy awdl Hywel Foel i Owain Goch, ‘Gwr yssyt yn twr’, dwy gerdd Gruffudd ab yr Ynad Coch i Dduw, a 104 llinell gyfan ei farwnad i Lywelyn ap Gruffudd, pob un gydag arweiniad hir: mae pob cerdd gan Feirdd y Tywysogion yn y Myvyrian bellach ar y wefan yn llawn.",
