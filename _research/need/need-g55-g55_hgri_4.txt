@@ -1,5 +1,0 @@
-=== SOURCE: https://genome.ch.bbc.co.uk/search/0/20?q=%22Hugh+Griffith%22+Quatermass FAILED HTTP Error 405: Not Allowed
-
-=== SOURCE: https://genome.ch.bbc.co.uk/search/0/20?q=%22Hugh+Griffith%22+Citadel FAILED HTTP Error 405: Not Allowed
-
-=== SOURCE: https://genome.ch.bbc.co.uk/search/0/20?q=%22Hugh+Griffith%22+Clochemerle FAILED HTTP Error 405: Not Allowed

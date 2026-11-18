@@ -1,8 +1,0 @@
-=== SOURCE: https://adb.anu.edu.au/biography/griffith-sir-samuel-walker-445
-TITLE: Australian Dictionary of Biography
-Australian Dictionary of Biography
-Loading
-
-=== SOURCE: https://www.hcourt.gov.au/artworks/portraits-of-chief-justices/sir-samuel-griffith FAILED The read operation timed out
-
-=== SOURCE: https://www.sclqld.org.au/judicial-papers/judicial-profiles/profiles/swgriffith FAILED HTTP Error 403: Forbidden

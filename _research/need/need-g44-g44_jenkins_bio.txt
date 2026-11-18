@@ -1,7 +1,0 @@
-=== SOURCE: https://archiveshub.ac.uk/search/archives/656cc782-8913-3c5e-9af7-109370aacd12 FAILED <urlopen error timed out>
-
-=== SOURCE: https://archivestest.library.wales/index.php/jenkins-john-barnard-1933 FAILED <urlopen error [Errno -2] Name or service not known>
-
-=== SOURCE: https://www.pressreader.com/uk/caernarfon-herald/20190626/281651076642977
-TITLE: PressReader.com - Digital Newspaper & Magazine Subscriptions
-PressReader.com - Digital Newspaper & Magazine Subscriptions
