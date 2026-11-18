@@ -4,15 +4,11 @@
  "redo": true,
  "items": [
   {
-   "key": "myv-saeson",
+   "key": "re-bruts",
    "raw": [
-    "https://archive.org/download/myvyrianarchaiol00joneuoft/myvyrianarchaiol00joneuoft_hocr.html#bytes=75185900-80022230"
-   ]
-  },
-  {
-   "key": "myv-eryr",
-   "raw": [
-    "https://archive.org/download/myvyrianarchaiol00joneuoft/myvyrianarchaiol00joneuoft_hocr.html#bytes=60787892-62172327"
+    "https://archive.org/download/textofbrutsfromr00rhys/textofbrutsfromr00rhys_hocr_pageindex.json.gz",
+    "https://archive.org/metadata/textofbrutsfromr00rhys/files",
+    "https://archive.org/download/textofbrutsfromr00rhys/textofbrutsfromr00rhys_djvu.txt"
    ]
   }
  ]
