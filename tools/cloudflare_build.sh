@@ -1,9 +1,7 @@
 #!/usr/bin/env bash
-# Cloudflare Pages builds the site itself from GitHub with this script (since 18 Nov 2026), so the site keeps
-# updating even when GitHub Actions is paused. Pages project "historyofwales-cymru": build command
-# "bash tools/cloudflare_build.sh", output folder "_site". Builds start from the deploy hook, called every
-# two hours by the small "historyofwales-publish" Worker (tools/publish_worker.js), not on every push:
-# the free plan allows 500 builds a month and main gets 100+ changes on a busy day. See SKILLS.md, "Cloudflare builds".
+# The build command for a Git-connected Cloudflare Pages project (framework None, output "_site"), and the settings
+# the site is built with outside GitHub Actions. Not in use yet: GitHub won't let Cloudflare connect while the account
+# is flagged (18 Nov 2026), so Ifan's PC publishes the site instead. See SKILLS.md, "Publishing without GitHub Actions".
 set -euo pipefail
 # The same settings deploy.yml gives the build (all public: they appear in the pages themselves).
 export SITE_URL="${SITE_URL:-https://historyofwales.cymru/}"
