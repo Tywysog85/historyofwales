@@ -27,6 +27,8 @@ for _a in AGES:  # person_long_<age>.py, and person_long_<age>_b.py and so on fo
             if _err.name != f"person_long_{_a}{_s}":
                 raise
 
+FILES.append(importlib.import_module("person_long_figures"))  # the major figures added 18 November 2026 (src/figures.py)
+
 LONG, CITES = {}, {}
 for _m in FILES:
     for _k, _v in _m.LONG.items():
