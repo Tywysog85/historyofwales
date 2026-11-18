@@ -177,16 +177,14 @@ NAMING_CY = [
 ]
 
 SURNAMES_EN = [
-    "Fixed family names, handed down unchanged from parent to child, came into Wales on the English pattern from the fifteenth century onwards. Under the Tudors the gentry took them first; the custom spread slowly through other families, and in some country districts the old way of ap and ferch lasted into the early nineteenth century.[[cite:fam-wiki-names,fam-museum]]",
-    "When a family settled on a surname, it was usually the father’s name, frozen where it stood. Sometimes the ap or ab stuck to the front of it: ap Hywel became Powell, ap Rhys Price, ab Owain Bowen, ap Rhisiart Pritchard and ap Huw Pugh. Far more often the father’s name simply took an English -s: the children of John became Jones, of Dafydd Davies, of Gwilym Williams, of Ifan Evans.[[cite:fam-wiki-names]]",
-    "That is why so few surnames cover so many Welsh families. Studying the marriage registers of 1813 to 1837, John and Sheila Rowlands found that the ten commonest surnames covered 55.85 per cent of Wales, against 5.15 per cent of England. In Penllyn, around Bala, nearly one person in three was a Jones.[[cite:fam-rowlands]]",
+    "Fixed family names, handed down unchanged from parent to child, came into Wales only about five hundred years ago. Before that, as the long chains of ap names show, what mattered was a man’s descent.[[cite:fam-museum]]",
+    "A handful of surnames covers a great many Welsh families. Studying the marriage registers of 1813 to 1837, John and Sheila Rowlands found that the ten commonest surnames covered 55.85 per cent of Wales, against 5.15 per cent of England. In Penllyn, around Bala, nearly one person in three was a Jones.[[cite:fam-rowlands]]",
     "> Perhaps nine tenths of our countrymen in the principality could be mustered under less than 100 different surnames. | The Registrar General, 1856",
     "It is a mark of how long Wales kept its own way of naming. A Jones, a Davies or a Price today carries in one word the memory of a father whose name was spoken in Welsh.",
 ]
 SURNAMES_CY = [
-    "Daeth enwau teuluol sefydlog, a âi i lawr heb newid o riant i blentyn, i Gymru ar batrwm Lloegr o’r bymthegfed ganrif ymlaen. Dan y Tuduriaid y bonedd a’u cymerodd gyntaf; lledodd yr arfer yn araf drwy deuluoedd eraill, ac mewn rhai ardaloedd gwledig parhaodd yr hen ffordd o ap a ferch hyd ddechrau’r bedwaredd ganrif ar bymtheg.[[cite:fam-wiki-names,fam-museum]]",
-    "Pan setlai teulu ar gyfenw, enw’r tad oedd hwnnw fel arfer, wedi’i rewi yn ei unfan. Weithiau glynai’r ap neu’r ab wrth ei flaen: aeth ap Hywel yn Powell, ap Rhys yn Price, ab Owain yn Bowen, ap Rhisiart yn Pritchard ac ap Huw yn Pugh. Yn llawer amlach cymerodd enw’r tad -s Saesneg: aeth plant John yn Jones, plant Dafydd yn Davies, plant Gwilym yn Williams, plant Ifan yn Evans.[[cite:fam-wiki-names]]",
-    "Dyna pam mae cyn lleied o gyfenwau gan gynifer o deuluoedd Cymru. Wrth astudio cofrestri priodasau 1813 i 1837, canfu John a Sheila Rowlands fod y deg cyfenw mwyaf cyffredin yn cyfrif am 55.85 y cant o Gymru, o’i gymharu â 5.15 y cant o Loegr. Ym Mhenllyn, o gwmpas y Bala, roedd bron un person o bob tri yn Jones.[[cite:fam-rowlands]]",
+    "Daeth enwau teuluol sefydlog, a âi i lawr heb newid o riant i blentyn, i Gymru tua phum can mlynedd yn ôl yn unig. Cyn hynny, fel y dengys y cadwyni hir o enwau ap, tras dyn oedd yn bwysig.[[cite:fam-museum]]",
+    "Mae llond dwrn o gyfenwau yn perthyn i nifer fawr iawn o deuluoedd Cymru. Wrth astudio cofrestri priodasau 1813 i 1837, canfu John a Sheila Rowlands fod y deg cyfenw mwyaf cyffredin yn cyfrif am 55.85 y cant o Gymru, o’i gymharu â 5.15 y cant o Loegr. Ym Mhenllyn, o gwmpas y Bala, roedd bron un person o bob tri yn Jones.[[cite:fam-rowlands]]",
     "> Efallai y gellid casglu naw rhan o ddeg o’n cydwladwyr yn y dywysogaeth dan lai na 100 o gyfenwau gwahanol. | Y Cofrestrydd Cyffredinol, 1856",
     "Mae’n arwydd o ba mor hir y cadwodd Cymru ei ffordd ei hun o enwi. Mae Jones, Davies neu Price heddiw yn cario mewn un gair gof am dad y dywedid ei enw yn Gymraeg.",
 ]
