@@ -460,21 +460,15 @@ PAGES["gwyn"] = dict(pEn=[
     "|| Spoken by | the cunning men and women of Wales, before entering a wood",
     "|| Spoken to | Gwyn ap Nudd, king of Annwfn",
     "Gwyn ap Nudd is one of the great figures of Welsh tradition. In Culhwch and Olwen he is the warrior in whom God has set the spirit of the demons of Annwfn, that they may not destroy the people of this world, and Arthur needs his help to hunt the boar Twrch Trwyth. In the Black Book of Carmarthen he talks with Gwyddno Garanhir of the battles he has seen. In later tradition he is the king of the Tylwyth Teg.[[cite:g65-wcd-gwyn,g45-mj-bbc33]]",
-    "## The words",
-    "A fourteenth-century book of Christian teaching, the Speculum Christiani, sets out to warn against fortune-telling. In doing so it keeps the words that the dewiniaid of Wales said before they went into the woods to seek their visions. They called on the king of the spirits and his queen: ‘Gwyn ap Nudd, you who are yonder in the forest, for the love of your mate, let us come into your dwelling.’[[cite:wt-gwyn-wiki]]",
-    "> Gwyn ap Nudd, you who are yonder in the forest, for the love of your mate, let us come into your dwelling. | The words of the Welsh cunning folk, kept in the Speculum Christiani",
     "## Gwyn in the poets",
-    "These few words show that Gwyn was no figure of books only: the people of Wales spoke to him. The poets knew him too. Dafydd ap Gwilym calls the owl ‘the bird of Gwyn ap Nudd’. The Life of Saint Collen tells how Collen met Gwyn on the hill of Glastonbury and sprinkled holy water over his court.[[cite:g65-wcd-gwyn,g82-vch-collen,wt-mj-collen]]",
+    "The poets knew him too. Dafydd ap Gwilym calls the owl ‘the bird of Gwyn ap Nudd’. The Life of Saint Collen tells how Collen met Gwyn on the hill of Glastonbury and sprinkled holy water over his court.[[cite:g65-wcd-gwyn,g82-vch-collen,wt-mj-collen]]",
 ], pCy=[
     "|| Cedwir yn | y Speculum Christiani, llyfr dysgeidiaeth Lladin o’r bedwaredd ganrif ar ddeg",
     "|| Llefarwyd gan | dynion a menywod hysbys Cymru, cyn mynd i goedwig",
     "|| Llefarwyd wrth | Gwyn ap Nudd, brenin Annwfn",
     "Mae Gwyn ap Nudd yn un o ffigurau mawr traddodiad Cymru. Yn Culhwch ac Olwen ef yw’r rhyfelwr y gosododd Duw ynddo ysbryd cythreuliaid Annwfn, rhag iddynt ddifetha pobl y byd hwn, ac mae Arthur angen ei help i hela’r Twrch Trwyth. Yn Llyfr Du Caerfyrddin mae’n ymddiddan â Gwyddno Garanhir am y brwydrau a welodd. Yn y traddodiad diweddarach ef yw brenin y Tylwyth Teg.[[cite:g65-wcd-gwyn,g45-mj-bbc33]]",
-    "## Y geiriau",
-    "Mae llyfr dysgeidiaeth Gristnogol o’r bedwaredd ganrif ar ddeg, y Speculum Christiani, yn mynd ati i rybuddio rhag dweud ffortiwn. Wrth wneud hynny mae’n cadw’r geiriau a ddywedai dewiniaid Cymru cyn mynd i’r coed i geisio’u gweledigaethau. Galwent ar frenin yr ysbrydion a’i frenhines: ‘Gwyn ap Nudd, ti sydd draw yn y goedwig, er mwyn cariad dy gymar, gad i ni ddod i mewn i’th drigfan.’[[cite:wt-gwyn-wiki]]",
-    "> Gwyn ap Nudd, ti sydd draw yn y goedwig, er mwyn cariad dy gymar, gad i ni ddod i mewn i’th drigfan. | Geiriau dynion hysbys Cymru, a gadwyd yn y Speculum Christiani",
     "## Gwyn yn y beirdd",
-    "Mae’r ychydig eiriau hyn yn dangos nad ffigur llyfrau yn unig oedd Gwyn: siaradai pobl Cymru ag ef. Adwaenai’r beirdd ef hefyd. Geilw Dafydd ap Gwilym y dylluan yn ‘aderyn Gwyn ap Nudd’. Dywed Buchedd Collen sut y cyfarfu Collen â Gwyn ar fryn Ynys Wydrin a thaenellu dŵr swyn dros ei lys.[[cite:g65-wcd-gwyn,g82-vch-collen,wt-mj-collen]]",
+    "Adwaenai’r beirdd ef hefyd. Geilw Dafydd ap Gwilym y dylluan yn ‘aderyn Gwyn ap Nudd’. Dywed Buchedd Collen sut y cyfarfu Collen â Gwyn ar fryn Ynys Wydrin a thaenellu dŵr swyn dros ei lys.[[cite:g65-wcd-gwyn,g82-vch-collen,wt-mj-collen]]",
 ], people=["gwyn-ap-nudd", "gwyddno-garanhir", "dafydd-ap-gwilym"],
     links=[("person-gwyn-ap-nudd.html", "Gwyn ap Nudd", "Gwyn ap Nudd"), ("legend-tylwyth.html", "The Tylwyth Teg", "Y Tylwyth Teg")])
 

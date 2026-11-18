@@ -53,50 +53,50 @@ GROW["stdavids"] = dict(en=[
 
 GROW["offasdyke"] = dict(en=[
     "## Wat’s Dyke",
-    "Offa’s Dyke has a lesser-known neighbour. Wat’s Dyke, Clawdd Wat, runs for about forty miles from Basingwerk Abbey on the Dee estuary, past Oswestry, to Maesbury in Shropshire, never more than three miles from Offa’s Dyke.[[cite:pg-watsdyke-wiki]] Its ditch too is on the west, facing Wales, and it probably marked the boundary between Mercia and the kingdom of Powys; the two dykes run side by side but never meet. Digs at Gobowen, near Oswestry, and at Erddig, near Wrexham, have given scientific dates that place its building in the late eighth or early ninth century.[[cite:g74-coflein-watsdyke,g74-oda-panel13]] The Wat’s Dyke Way, a path of 61 miles opened in 2007, follows it from Llanymynech to Basingwerk.[[cite:pg-watsdyke-wiki]]",
+    "Offa’s Dyke has a lesser-known neighbour, Wat’s Dyke, Clawdd Wat, a bank up to two metres high, made up of several lengths in the country around Wrexham, which runs to the east of Offa’s Dyke.[[cite:g74-coflein-watsdyke]] Its ditch too is on the west, facing Wales, and it probably marked the boundary between Mercia and the kingdom of Powys; the two dykes run side by side but never meet. Digs at Gobowen, near Oswestry, and at Erddig, near Wrexham, have given scientific dates that place its building in the late eighth or early ninth century.[[cite:g74-coflein-watsdyke,g74-oda-panel13]]",
     "## Walking the border",
     "Offa’s Dyke Path, a National Trail of 177 miles, was opened in the summer of 1971. It runs from Sedbury Cliffs, by the Severn near Chepstow, to Prestatyn on the shore of the Irish Sea, often following the dyke itself and crossing the border between Wales and England more than twenty times. On the way it climbs onto Hatterrall Ridge in the Black Mountains and runs over the Clwydian Range, passing Monmouth, Hay-on-Wye, Knighton, Montgomery, Welshpool and Llangollen. To walk it all takes a couple of weeks or more, and the Offa’s Dyke Association, the friends of the path and of the dyke, keeps its Offa’s Dyke Centre at Knighton, Trefyclo.[[cite:g74-nt-odp,g74-oda-panel13]]",
 ], cy=[
     "## Clawdd Wat",
-    "Mae gan Glawdd Offa gymydog llai adnabyddus. Mae Clawdd Wat yn rhedeg am tua deugain milltir o Abaty Dinas Basing ar aber Dyfrdwy, heibio Croesoswallt, i Maesbury yn Swydd Amwythig, byth fwy na thair milltir o Glawdd Offa.[[cite:pg-watsdyke-wiki]] Mae ei ffos yntau ar y gorllewin, yn wynebu Cymru, ac mae’n debyg iddo nodi’r ffin rhwng Mersia a theyrnas Powys; mae’r ddau glawdd yn rhedeg ochr yn ochr ond nid ydynt byth yn cyfarfod. Mae cloddiadau yn Gobowen, ger Croesoswallt, ac yn Erddig, ger Wrecsam, wedi rhoi dyddiadau gwyddonol sy’n gosod ei godi yn niwedd yr wythfed ganrif neu ddechrau’r nawfed.[[cite:g74-coflein-watsdyke,g74-oda-panel13]] Mae Llwybr Clawdd Wat, llwybr 61 milltir a agorwyd yn 2007, yn ei ddilyn o Lanymynech i Ddinas Basing.[[cite:pg-watsdyke-wiki]]",
+    "Mae gan Glawdd Offa gymydog llai adnabyddus, Clawdd Wat, clawdd hyd at ddau fetr o uchder, wedi’i wneud o sawl darn yn y wlad o gwmpas Wrecsam, sy’n rhedeg i’r dwyrain o Glawdd Offa.[[cite:g74-coflein-watsdyke]] Mae ei ffos yntau ar y gorllewin, yn wynebu Cymru, ac mae’n debyg iddo nodi’r ffin rhwng Mersia a theyrnas Powys; mae’r ddau glawdd yn rhedeg ochr yn ochr ond nid ydynt byth yn cyfarfod. Mae cloddiadau yn Gobowen, ger Croesoswallt, ac yn Erddig, ger Wrecsam, wedi rhoi dyddiadau gwyddonol sy’n gosod ei godi yn niwedd yr wythfed ganrif neu ddechrau’r nawfed.[[cite:g74-coflein-watsdyke,g74-oda-panel13]]",
     "## Cerdded y ffin",
     "Agorwyd Llwybr Clawdd Offa, Llwybr Cenedlaethol 177 milltir, yn haf 1971. Mae’n rhedeg o Glogwyni Sedbury, ger afon Hafren wrth Gas-gwent, i Brestatyn ar lan Môr Iwerddon, gan ddilyn y clawdd ei hun yn aml a chroesi’r ffin rhwng Cymru a Lloegr dros ugain gwaith. Ar y ffordd mae’n dringo i Grib y Garth yn y Mynydd Du ac yn rhedeg dros Fryniau Clwyd, heibio Trefynwy, y Gelli Gandryll, Trefyclo, Trefaldwyn, y Trallwng a Llangollen. Mae cerdded y cyfan yn cymryd cwpl o wythnosau neu fwy, ac mae Cymdeithas Clawdd Offa, cyfeillion y llwybr a’r clawdd, yn cadw ei Chanolfan Clawdd Offa yn Nhrefyclo.[[cite:g74-nt-odp,g74-oda-panel13]]",
 ])
 
 GROW["llanilltud"] = dict(en=[
     "## Illtud the Knight",
-    "The Life of Samson calls Illtud a disciple of Bishop Germanus, gifted with the power of foreseeing what was to come.[[cite:g08-dwb-illtud]] The Life of Illtud makes him a soldier who served King Arthur before he turned to the Church, and his teaching is believed to have shaped both Saint David and Saint Patrick.[[cite:sl-rees-illtud,g08-vale-stilltud]] He is remembered as Illtud Farchog, Illtud the Knight, and his feast day is 6 November.[[cite:sa-illtud-wiki]]",
+    "The Life of Samson calls Illtud a disciple of Bishop Germanus, gifted with the power of foreseeing what was to come.[[cite:g08-dwb-illtud]] The Life of Illtud makes him a soldier who served King Arthur before he turned to the Church, and his teaching is believed to have shaped both Saint David and Saint Patrick.[[cite:sl-rees-illtud,g08-vale-stilltud]] He is remembered as Illtud Farchog, Illtud the Knight, and his feast day is 6 November.[[cite:g38-bg-illtud,g28-liturgy-wales]]",
     "## A church of many ages",
-    "Illtud founded his monastery and college here about 500, and it became home to students from across Europe: monks, scholars, and the children of nobles and kings.[[cite:g08-vale-stilltud,g08-dwb-illtud]] Around 1100 the Normans built a parish church on its ruins, and its western chapel is still the oldest part standing. A second church was added to the east in the thirteenth century and given aisles around 1400, and on its walls are medieval paintings of Saint Christopher, from about 1400, of Mary Magdalene and of the Virgin Mary.[[cite:pg-illtudchurch-wiki]]",
+    "Illtud founded his monastery and college here about 500, and it became home to students from across Europe: monks, scholars, and the children of nobles and kings.[[cite:g08-vale-stilltud,g08-dwb-illtud]] The church that stands today was built in the thirteenth century close to where the college had been.[[cite:g08-vale-stilltud]]",
     "## The Galilee chapel",
-    "The Galilee chapel at the west end was endowed by Sir Hugh Raglan around 1470–80 as a chantry, and after the chantries were done away with it lay in ruins for centuries. In November 2013 it was opened again as a home for the carved stones of Illtud’s monastery.[[cite:pg-illtudchurch-wiki]] The stones are some 1,100 to 1,200 years old. Among them are the Houelt Cross, set up by King Hywel ap Rhys for the soul of his father, and the Samson Pillar, raised by Samson the abbot for his own soul and for the souls of Ithel the king, Artmail and Tecan.[[cite:g08-vale-stilltud,st-houelt,st-samson-pillar]]",
+    "The Galilee chapel at the west end now holds the finest collection of early Christian crosses and carved stones in Wales outside the National Museum.[[cite:g83-nct-llanilltud]] The stones are some 1,100 to 1,200 years old. Among them are the Houelt Cross, set up by King Hywel ap Rhys for the soul of his father, and the Samson Pillar, raised by Samson the abbot for his own soul and for the souls of Ithel the king, Artmail and Tecan.[[cite:g08-vale-stilltud,st-houelt,st-samson-pillar]]",
 ], cy=[
     "## Illtud Farchog",
-    "Mae Buchedd Samson yn galw Illtud yn ddisgybl i’r Esgob Garmon, yn meddu ar y ddawn i ragweld yr hyn oedd i ddod.[[cite:g08-dwb-illtud]] Mae Buchedd Illtud yn ei wneud yn filwr a wasanaethodd y Brenin Arthur cyn troi at yr Eglwys, a chredir i’w ddysgeidiaeth lunio Dewi Sant a Sant Padrig ill dau.[[cite:sl-rees-illtud,g08-vale-stilltud]] Fe’i cofir yn Illtud Farchog, a’i ŵyl yw 6 Tachwedd.[[cite:sa-illtud-wiki]]",
+    "Mae Buchedd Samson yn galw Illtud yn ddisgybl i’r Esgob Garmon, yn meddu ar y ddawn i ragweld yr hyn oedd i ddod.[[cite:g08-dwb-illtud]] Mae Buchedd Illtud yn ei wneud yn filwr a wasanaethodd y Brenin Arthur cyn troi at yr Eglwys, a chredir i’w ddysgeidiaeth lunio Dewi Sant a Sant Padrig ill dau.[[cite:sl-rees-illtud,g08-vale-stilltud]] Fe’i cofir yn Illtud Farchog, a’i ŵyl yw 6 Tachwedd.[[cite:g38-bg-illtud,g28-liturgy-wales]]",
     "## Eglwys o lawer oes",
-    "Sefydlodd Illtud ei fynachlog a’i goleg yma tua 500, a daeth yn gartref i fyfyrwyr o bob rhan o Ewrop: mynaich, ysgolheigion, a phlant uchelwyr a brenhinoedd.[[cite:g08-vale-stilltud,g08-dwb-illtud]] Tua 1100 cododd y Normaniaid eglwys blwyf ar ei adfeilion, a’i chapel gorllewinol yw’r rhan hynaf sy’n sefyll o hyd. Ychwanegwyd ail eglwys i’r dwyrain yn y drydedd ganrif ar ddeg a rhoddwyd eiliau iddi tua 1400, ac ar ei muriau mae murluniau canoloesol o Sant Cristoffer, o tua 1400, o Fair Magdalen ac o’r Forwyn Fair.[[cite:pg-illtudchurch-wiki]]",
+    "Sefydlodd Illtud ei fynachlog a’i goleg yma tua 500, a daeth yn gartref i fyfyrwyr o bob rhan o Ewrop: mynaich, ysgolheigion, a phlant uchelwyr a brenhinoedd.[[cite:g08-vale-stilltud,g08-dwb-illtud]] Codwyd yr eglwys sy’n sefyll heddiw yn y drydedd ganrif ar ddeg yn agos at lle bu’r coleg.[[cite:g08-vale-stilltud]]",
     "## Capel Galilea",
-    "Gwaddolwyd capel Galilea yn y pen gorllewinol gan Syr Hugh Raglan tua 1470–80 yn siantri, ac wedi diddymu’r siantrïau bu’n adfail am ganrifoedd. Ym mis Tachwedd 2013 fe’i hagorwyd eto’n gartref i gerrig cerfiedig mynachlog Illtud.[[cite:pg-illtudchurch-wiki]] Mae’r cerrig rhwng 1,100 a 1,200 o flynyddoedd oed. Yn eu plith mae Croes Houelt, a godwyd gan y Brenin Hywel ap Rhys er enaid ei dad, a Philer Samson, a godwyd gan Samson yr abad er ei enaid ei hun ac eneidiau Ithel y brenin, Artmail a Thecan.[[cite:g08-vale-stilltud,st-houelt,st-samson-pillar]]",
+    "Mae capel Galilea yn y pen gorllewinol bellach yn dal y casgliad gorau o groesau a cherrig cerfiedig Cristnogol cynnar yng Nghymru y tu allan i’r Amgueddfa Genedlaethol.[[cite:g83-nct-llanilltud]] Mae’r cerrig rhwng 1,100 a 1,200 o flynyddoedd oed. Yn eu plith mae Croes Houelt, a godwyd gan y Brenin Hywel ap Rhys er enaid ei dad, a Philer Samson, a godwyd gan Samson yr abad er ei enaid ei hun ac eneidiau Ithel y brenin, Artmail a Thecan.[[cite:g08-vale-stilltud,st-houelt,st-samson-pillar]]",
 ])
 
 GROW["enlli"] = dict(en=[
     "## The island itself",
     "Enlli covers about 190 hectares and lies some three kilometres off Llŷn, beyond the headland of Pen y Cil. Its eastern side, Mynydd Enlli, rises steeply from the sea to about 160 metres, while the western side is low, flat farmland, cut into fields by straight banks, with the farmhouses strung along the foot of the mountain.[[cite:g74-heneb-bardsey]]",
-    "## The Bardsey apple",
-    "Beside the house called Plas Bach grows a gnarled old apple tree, found by Ian Sturrock. In 1998 the experts of the National Fruit Collection at Brogdale judged it to be a kind of apple never recorded before, now called the Bardsey Apple, and it may be the last survivor of the monks’ orchard.[[cite:pg-enlli-wiki]]",
-    "## Shearwaters and seals",
-    "About 30,000 pairs of Manx shearwaters nest on Enlli, filling its nights with their calls. More than two hundred grey seals gather around its shores in summer, and the rare chough breeds here. The lighthouse, built by Joseph Nelson, is unusual in Britain for its square tower banded in red and white.[[cite:pg-enlli-wiki]]",
-    "## A chapel, not a harbour",
-    "Between 1870 and 1875 the Newborough estate rebuilt the island’s farms. When the islanders were asked what they needed, they chose a chapel rather than a harbour, and a Methodist chapel was built for them in 1875. The island school was open from 1919 to 1953.[[cite:pg-enlli-wiki]]",
+    "## The kings of Enlli",
+    "In the nineteenth and early twentieth centuries the little community on the island had its own line of kings of Enlli, among them John Williams II and Love Pritchard.[[cite:fin3-dp-enlli]]",
+    "## A haven for wildlife",
+    "Enlli is a National Nature Reserve and a Site of Special Scientific Interest, important both in Wales and far beyond for its wildlife, and the Bardsey Bird and Field Observatory works on the island.[[cite:g79-enlli-trust2008,fin3-dp-enlli]]",
+    "## Farms and fields",
+    "After 1537 the island was left to pirates and raiders until farming and fishing families settled there in the middle of the eighteenth century.[[cite:fin3-dp-enlli]] In 1752 it came to Sir John Wynn of Glynllifon, whose family kept it for some two hundred years, and the neat fields and farmhouses of its western plain are the work of careful Victorian estate management.[[cite:fin3-heneb-bardsey]]",
 ], cy=[
     "## Yr ynys ei hun",
     "Mae Enlli tua 190 hectar ac yn gorwedd rhyw dri chilometr oddi ar Lŷn, y tu hwnt i drwyn Pen y Cil. Mae ei hochr ddwyreiniol, Mynydd Enlli, yn codi’n serth o’r môr i tua 160 metr, a’r ochr orllewinol yn dir fferm isel, gwastad, wedi’i rannu’n gaeau gan gloddiau syth, a’r ffermdai ar hyd troed y mynydd.[[cite:g74-heneb-bardsey]]",
-    "## Afal Enlli",
-    "Wrth ymyl y tŷ a elwir Plas Bach tyf hen goeden afalau gnotiog, a gafwyd gan Ian Sturrock. Yn 1998 barnodd arbenigwyr y Casgliad Ffrwythau Cenedlaethol yn Brogdale ei bod yn fath o afal na chofnodwyd erioed o’r blaen, a elwir bellach yn Afal Enlli, ac efallai mai hi yw’r olaf sydd ar ôl o berllan y mynaich.[[cite:pg-enlli-wiki]]",
-    "## Adar drycin a morloi",
-    "Mae tua 30,000 pâr o adar drycin Manaw yn nythu ar Enlli, gan lenwi ei nosweithiau â’u galwadau. Mae dros ddau gant o forloi llwyd yn ymgasglu o gwmpas ei glannau yn yr haf, ac mae’r frân goesgoch brin yn bridio yma. Mae’r goleudy, a godwyd gan Joseph Nelson, yn anarferol ym Mhrydain am ei dŵr sgwâr â bandiau coch a gwyn.[[cite:pg-enlli-wiki]]",
-    "## Capel, nid harbwr",
-    "Rhwng 1870 a 1875 ailgododd ystâd Niwbwrch ffermydd yr ynys. Pan ofynnwyd i’r ynyswyr beth oedd ei angen arnynt, dewisasant gapel yn hytrach na harbwr, a chodwyd capel Methodistaidd iddynt yn 1875. Roedd ysgol yr ynys ar agor o 1919 hyd 1953.[[cite:pg-enlli-wiki]]",
+    "## Brenhinoedd Enlli",
+    "Yn y bedwaredd ganrif ar bymtheg a dechrau’r ugeinfed roedd gan y gymuned fach ar yr ynys ei llinach ei hun o frenhinoedd Enlli, yn eu plith John Williams II a Love Pritchard.[[cite:fin3-dp-enlli]]",
+    "## Hafan i fywyd gwyllt",
+    "Mae Enlli yn Warchodfa Natur Genedlaethol ac yn Safle o Ddiddordeb Gwyddonol Arbennig, yn bwysig yng Nghymru a thu hwnt am ei bywyd gwyllt, ac mae Gwylfa Adar a Maes Enlli yn gweithio ar yr ynys.[[cite:g79-enlli-trust2008,fin3-dp-enlli]]",
+    "## Ffermydd a chaeau",
+    "Wedi 1537 gadawyd yr ynys i fôr-ladron ac ysbeilwyr nes i deuluoedd ffermio a physgota ymsefydlu yno yng nghanol y ddeunawfed ganrif.[[cite:fin3-dp-enlli]] Yn 1752 daeth i Syr John Wynn o Lynllifon, a’i deulu a’i cadwodd am ryw ddau gan mlynedd, ac mae caeau a ffermdai taclus ei gwastadedd gorllewinol yn waith rheoli ystad gofalus yn oes Fictoria.[[cite:fin3-heneb-bardsey]]",
 ])
 
 GROW["treffynnon"] = dict(en=[
@@ -142,8 +142,6 @@ GROW["deganwy"] = dict(en=[
     "Maelgwn ruled Gwynedd in the second quarter of the sixth century. He was the son of Cadwallon Lawhir and the great-grandson of Cunedda, and his kingdom took in most of north-west Wales with Môn. Gildas called him the dragon of the island, superior to almost all the kings of Britain and more liberal in giving, and the traditions of the saints tell of the many privileges he gave to their churches, among them lands at Llangurig.[[cite:ps-maelgwn,sa-gildas-kings,g62-lbs-curig-grant]]",
     "## The king’s rest",
     "The Annals of Wales record a great death in 547, in which Maelgwn died. By an old Welsh saying he fell into his long sleep in the court of Rhos, just below Degannwy, though tradition also gives his resting place as Ynys Seiriol off Môn, and his son Rhun Hir ruled after him.[[cite:ac-wales,ps-maelgwn,g62-lbs-seiriol,ps-rhun]]",
-    "## Slate and the sea",
-    "In the age of the railways the London and North Western Railway built a quay at Deganwy, where slate brought down by train from Blaenau Ffestiniog was loaded onto coastal steamers. The old wharf is now a marina.[[cite:pg-deganwy-wiki]]",
 ], cy=[
     "## Yr enw",
     "Mae’r enw’n hen. Arx Decantorum, cadarnle’r Decantae, oedd y gaer ar y ddau gopa, ac yma, yn y chweched ganrif, roedd llys Maelgwn Gwynedd.[[cite:g05-coflein-deganwy,ps-maelgwn]]",
@@ -151,8 +149,6 @@ GROW["deganwy"] = dict(en=[
     "Bu Maelgwn yn rheoli Gwynedd yn ail chwarter y chweched ganrif. Roedd yn fab i Gadwallon Lawhir ac yn or-ŵyr i Gunedda, ac roedd ei deyrnas yn cynnwys y rhan fwyaf o ogledd-orllewin Cymru gyda Môn. Galwodd Gildas ef yn ddraig yr ynys, uwch na bron holl frenhinoedd Prydain ac yn haelach ei rodd, ac mae traddodiadau’r saint yn sôn am y breintiau lawer a roddodd i’w heglwysi, yn eu plith diroedd yn Llangurig.[[cite:ps-maelgwn,sa-gildas-kings,g62-lbs-curig-grant]]",
     "## Gorffwysfa’r brenin",
     "Mae Annales Cambriae yn cofnodi marwolaeth fawr yn 547, pan fu farw Maelgwn. Yn ôl hen ddywediad Cymraeg syrthiodd i’w hir hun yn llys Rhos, ychydig islaw Degannwy, er bod traddodiad hefyd yn rhoi ei fan gorffwys ar Ynys Seiriol oddi ar Fôn, a’i fab Rhun Hir a deyrnasodd ar ei ôl.[[cite:ac-wales,ps-maelgwn,g62-lbs-seiriol,ps-rhun]]",
-    "## Llechi a’r môr",
-    "Yn oes y rheilffyrdd cododd Rheilffordd y London and North Western gei yn Neganwy, lle llwythwyd llechi a ddôi i lawr ar y trên o Flaenau Ffestiniog ar agerlongau’r arfordir. Mae’r hen lanfa bellach yn farina.[[cite:pg-deganwy-wiki]]",
 ])
 
 GROW["penmon"] = dict(en=[

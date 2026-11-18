@@ -67,6 +67,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Checking sources the cloud can't open (18 November 2026)
+- Most Welsh official sites (rcahmw.gov.uk, gov.wales, eryri.gov.wales, beacons-npa.gov.uk, cymdeithasenwaulleoedd.cymru, arxiv.org) are blocked from the cloud. Start Remote Control on the PC with a numbered list of URLs and ask for verbatim quotes, dates and "NOT FOUND"; copies go in `_work\placenames` (or a job folder) and are deleted after.
+- Eryri's PDFs are blocked even on the PC's scripts: ask Ifan to download the PDF into `_work`, then have the PC session extract it with pypdf.
+- Cysill the new Welsh the same way: push a temporary `_cysill/*.txt` on the branch, the PC reads it with `git show origin/<branch>:<file>` (no checkout, so `main` stays put for publishing), then remove the folder before merging. Place-name long reads: `src/placenames_news.py`.
+
 ### Scanning slips in the library's English (18 November 2026)
 - `tools/library/fix_slips.py` mends slips left in the library books' English by hand-checked tables (one per book) plus the common ones (Avas→was, tlie→the, arid→and, a footnote number read as ' after a word). Run it after any `make_*.py` rebuild; it can run any number of times.
 - Check doubtful words against the page image: Ifan's PC fetches `archive.org/download/<id>/page/nN_w1500.jpg` (Remote Control), and the hOCR word boxes let you crop just the line. Image nN is hOCR `page_00(N+1)`.
@@ -81,6 +86,15 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - All six engine courts now use it: in `start()` add `mid` (a middle piece of land), `cliffs: true` where there are crags, `sky: { name, az }` (get a sky with `tools/fetch_court_sky.py`, az = its printed bearing) and `K.rocks(list)` for stones.
 - Far trees: their pictures are baked from fuller trees with a second "normal" picture, so they light like round crowns. Leaf pictures need colour in their see-through pixels (else dark outlines); a changed picture needs a new file name (cached 30 days).
 - Never put a `//` comment in the middle of a line with sed: it hides the rest of the line and esbuild fails. Bundle with `--log-level=error` and read the errors.
+
+### Court 3D kit pieces (18 November 2026)
+- `tools/court3d.src.js` gives every court `K.well`, `K.cart`, `K.doorLeaves` (hung on a face, arched or square, open 0–1), `K.river` (flowing water, wet banks, stones, reeds) and `K.armsHanging` (true arms on a folded cloth: `gwynedd`, `deheubarth`, `powys` = Powys Fadog, argent a lion sable). Use these, not flat panels.
+- A hanging's `ry` must face into the room: if its folds show as thin stripes it faces the wall. Check doors and leaves stand on the ground with `shoot.js`-style views before going live.
+
+### Photo-real courts in Blender (18 November 2026)
+- Each court stop also has a 360° picture rendered in Blender Cycles (`src/static/court/pano/<id>-<stop>.webp`); the court page shows "See it as in real life (360°)" once every stop has one. Scripts in `tools/blender/`.
+- Export: bundle `tools/blender/glb.src.js` (court path swapped in) to `_site/court-<id>.js`, then `node tools/blender/export_court.js <page url> <out> <stops>` writes `<out>.glb` + `.cams.json`; `python3 tools/blender/fix_glb.py` fixes NaN rotations. Put the normal bundle back after.
+- Render: `python3 tools/blender/fetch_assets.py`, then `blender -b --python tools/blender/run_all.py -- <glb folder> <out> [ids]` (or bpy 5.3 from pip); `pano_to_still.py` cuts the stills out of the 360°. Long renders go on Ifan's PC.
 
 ### Whole poems on pages that had only a guide (18 November 2026)
 - Ifan: every text page needs the guide, the whole original and an English translation. Put the original in `src/poems_full/<id>.cy` and the English in `<id>.en` (one line per line, a blank line between verses), then add a line to `WORKS` in `src/welshtexts_full.py`. The text goes at the end of the page, under "The whole poem". `mine=True` marks English that is my own, used where nothing was printed before 1925.
@@ -123,6 +137,12 @@ When the cloud can't open a source site (archive.org, library.wales, newadvent, 
 - Ifan's rule: every content page at least 3 minutes, i.e. 551+ words a reader actually reads. `src/short_reads.py` counts them on the built English pages (the write-up only, not menus, captions or source cards) and the build prints a WARNING naming the short pages per section (`SHORT_READS=all` lists every one).
 - People: add text in `src/person_more_3min*.py` (ADD[id], cite prefix p3-); person reading time (`person_long.minutes()`) now leaves out source markers, so the badge matches the check.
 - The cloud cannot reach biography.wales or archive.org: use the research copies on branch `claude/project-thread-j63wma` (`git archive FETCH_HEAD _research | tar x`), `_research/need/` only (`_research/src/` is Wikipedia, never cite it).
+
+### Reading blocked sources in full through the PC (18 November 2026)
+For a long read whose sources the cloud can't reach (museum.wales, Hansard, biography.wales, library.wales, Spectator Archive), start one Remote Control session on the PC with the list of URLs: it saves each page as `NN.html` + `NN.txt` in `_work\<job>\` and an `index.txt`. Stop the session, then `device_stage_files` the `.txt` files into the cloud and read them. One round for the whole job. Used for the Rebecca Riots long read (`src/rebecca.py`).
+
+### Finding a proper source for a famous fact (18 November 2026)
+When a fact has no proper source, list `slug | fact` lines in a file on the branch and start one Remote Control session on the PC: it web-searches one proper page per fact (never Wikipedia, britishlistedbuildings or genealogy sites), saves each as text with `URL:` on the first line, and pushes. Then cite only what each page really says. 77 of 84 found for the Wikipedia swap (PR #654).
 
 ## Index of the archive (`notes/skills-archive.md`)
 

@@ -449,8 +449,10 @@ import oldchurches as _OCH  # Painted walls and carved screens: the old churches
 import silver as _SV  # Silver in the hills: the ‘Welsh Potosi’ and the King’s Mint at Aberystwyth (src/silver.py)
 import constantine as _CON  # The Croes Naid, the cross of the princes of Wales (src/constantine.py)
 import treasures as _TT  # The Thirteen Treasures of the Island of Britain (src/treasures.py)
+import rebecca as _RBC  # Rebecca’s Roads: Land, Tolls and Rural Revolt (src/rebecca.py)
 import welshrevival as _WRV  # Yma o Hyd: how the Welsh language came back (src/welshrevival.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY]
+import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):
@@ -479,6 +481,9 @@ for _s in STORIES:  # the copper long read (src/copper.py), linked from the long
 for _s in STORIES:  # the second copper long read (src/copperopolis.py), linked from the Copper Kingdom, industry and coal
     if _s["id"] in ("copper-kingdom", "industry", "coal"):
         _s["links"] = [("story-copperopolis.html", "Copperopolis: wealth, smoke and the wider world", "Copperopolis: cyfoeth, mwg a’r byd ehangach")] + _s.get("links", [])
+for _s in STORIES:  # the Rebecca Riots long read (src/rebecca.py), linked from the long reads on protest, Merthyr and Tryweryn
+    if _s["id"] in ("protest", "merthyr-rising", "tryweryn"):
+        _s["links"] = _s.get("links", []) + [("story-rebecca-riots.html", "Rebecca’s Roads: Land, Tolls and Rural Revolt", "Ffyrdd Beca: Tir, Tollau a Gwrthryfel Cefn Gwlad")]
 for _s in STORIES:  # the industrial revolution long read, linked from the long reads beside it
     if _s["id"] in ("coal", "firsts", "world", "protest"):
         _s["links"] = [("story-industry.html", "How Wales moved the world: the industrial revolution", "Sut y symudodd Cymru’r byd: y chwyldro diwydiannol")] + _s.get("links", [])

@@ -276,10 +276,9 @@ function build(K) {
     const [x1, z1] = CURT[CURT.length - 2], ux = (KP.x - x1), uz = (KP.z - z1), L = Math.hypot(ux, uz), ry = -Math.atan2(uz, ux);
     const at = (d, o) => [IG.x + ux / L * d - uz / L * o, IG.z + uz / L * d + ux / L * o];
     [-1, 1].forEach((k) => { const [jx, jz] = at(k * 1.45, 0); bblock(.3, 3.65, 2.1, M.rubble, jx, P + 1.8, jz, ry);
-      // the leaf, swung back flat against the inside of the wall beside the opening, filling the opening's height
-      const [lx, lz] = at(k * (1.4 + .69), -CUR.T / 2 - .08), leaf = block(1.38, 3.5, .12, M.boards, lx, P + 1.8, lz, ry); leaf.castShadow = true;
-      for (let j = 0; j < 3; j++) { const [ix, iz] = at(k * (1.4 + .69), -CUR.T / 2 - .15); bblock(1.3, .12, .04, M.iron, ix, P + .6 + j * 1.2, iz, ry); }
       const [hx, hz] = at(k * 1.42, -CUR.T / 2 - .1); bblock(.12, 3.5, .12, M.oak, hx, P + 1.8, hz, ry); });
+    // the two leaves, hung on the posts inside and swung back almost to the wall, as tall as the opening
+    { const [cx, cz] = at(0, -CUR.T / 2 - .1); K.doorLeaves(cx, P, cz, ux / L, uz / L, uz / L, -ux / L, 2.72, 3.48, false, .9, .12); }
     [-1, 1].forEach((k) => { const [x, z] = at(0, k * (CUR.T / 2 + .02)); bblock(3.5, .5, .1, M.rubble, x, P + 3.82, z, ry); });
     { const [x, z] = at(0, 0); bblock(2.9, .08, CUR.T + .02, M.oak, x, P + 3.57, z, ry); }
   }
@@ -311,8 +310,9 @@ function build(K) {
     wallLine(x1, z1, x2, z2, top + .6 - y0, 1.8, M.rubble, [[MG, 2.5]], y0, P + 3.3 - y0); parapet(x1, z1, x2, z2, 1.8, top + .6, side);
     // the middle gate: a gate tower over the way in, its leaves open, and the bridge over the ditch
     const L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L, gx = x1 + ux * MG, gz = z1 + uz * MG, ry = -Math.atan2(uz, ux);
-    [-1, 1].forEach((k) => { bblock(.5, 3.4, 2.4, M.rubble, gx + ux * k * 1.5, P + 1.7, gz + uz * k * 1.5, ry + Math.PI / 2);
-      const leaf = block(.12, 3.0, 1.2, M.boards, gx + ux * k * .65 - uz * -1.2, P + 1.5, gz + uz * k * .65 + ux * -1.2, ry + Math.PI / 2 * 0 + k * .2); leaf.castShadow = true; });
+    [-1, 1].forEach((k) => bblock(.5, 3.4, 2.4, M.rubble, gx + ux * k * 1.5, P + 1.7, gz + uz * k * 1.5, ry));   // the tower's side walls, across the wall's line (they had narrowed the way to a slit)
+    // its leaves hung in the inner face of the opening, thick oak with iron straps, swung back toward the wall (Ifan: they floated)
+    { const lx = gx - uz * .92, lz = gz + ux * .92, ly = Math.min(P, G(lx - ux * 1.2, lz - uz * 1.2), G(lx + ux * 1.2, lz + uz * 1.2)) - .03; K.doorLeaves(lx, ly, lz, ux, uz, -uz, ux, 2.48, P + 3.3 - ly, false, .88, .12); }   // on the ward side
     // the bridge: planks on trestles over the rock-cut ditch, from a stone sill set into the far lip to the gate's sill
     { const xa = BR.x0 - .15, xb = BR.x1 + .4, ya = onBridge(BR.x0 + .01, BR.z, G), yb = onBridge(BR.x1 - .01, BR.z, G) + (onBridge(BR.x1 - .01, BR.z, G) - ya) * .4 / (BR.x1 - BR.x0), Lb = xb - xa, ang = Math.atan2(yb - ya, Lb), yAt = (x) => ya + (yb - ya) * (x - xa) / Lb;
       const dk = block(Lb, .16, BR.w * 2, M.boards, (xa + xb) / 2, (ya + yb) / 2 - .08, BR.z, 0); dk.rotateZ(ang);
@@ -352,8 +352,8 @@ function build(K) {
       table(-6, -7.15, 5.0, .8, 0, P); bench(-6, -7.85, 4.6, 0, P); bench(-6, -6.45, 4.6, 0, P);
       [[-6.5, -11.8], [-3, -11.9], [-7.4, -7.1], [-4.8, -7.2]].forEach(([x, z]) => cyl(.12, .1, .12, M.wood, x, P + .86, z, 8)); }
     // a hanging behind the high table
-    { const hm = new THREE.MeshStandardMaterial({ map: K.hanging("#9c1f1a", "#d4a531", "#e8d9a0", "roundel"), roughness: .95, side: THREE.DoubleSide });
-      hm.map.repeat.set(1.8, .9); const m = new THREE.Mesh(new THREE.PlaneGeometry(4.2, 1.8), hm); m.position.set(H.x0 + .25, P + .3 + 2.0, cz); m.rotation.y = Math.PI / 2; scene.add(m); }
+    // the arms of Deheubarth, of the Lord Rhys and his house: red, a gold lion rampant within a gold border indented
+    K.armsHanging(H.x0 + .25, P + .3 + 2.1, cz, Math.PI / 2, 3.0, 2.2, "deheubarth", "#23413a");
     { const L = new THREE.PointLight(0xffc27a, 2.4, 9, 1.6); L.position.set(-9, P + 2.5, cz); scene.add(L); }
   }
 
@@ -399,7 +399,8 @@ function build(K) {
     { const g = new THREE.RingGeometry(RI - .02, RO + .06, 28, 1), p2 = g.attributes.position, uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, p2.getX(i) / 1.15, p2.getY(i) / 1.15);   // the coping
       const m = new THREE.Mesh(g, M.rubble); m.rotation.x = -Math.PI / 2; m.position.set(wx, top, wz); m.receiveShadow = true; scene.add(m);
       const lip = new THREE.Mesh(new THREE.TorusGeometry(RO + .02, .06, 5, 28), M.rubble); lip.rotation.x = Math.PI / 2; lip.position.set(wx, top - .04, wz); scene.add(lip); }
-    { const w = new THREE.Mesh(new THREE.CircleGeometry(RI, 24), M.water); w.rotation.x = -Math.PI / 2; w.position.set(wx, top - 2.3, wz); scene.add(w);
+    { const wm2 = M.water.clone(); wm2.color.set(0x0d1513); wm2.transparent = false; wm2.roughness = .04;   // the water stands high in the shaft, above the ward's ground (Ifan: grass showed in it)
+      const w = new THREE.Mesh(new THREE.CircleGeometry(RI + .01, 24), wm2); w.rotation.x = -Math.PI / 2; w.position.set(wx, Math.max(P, G(wx, wz)) + .1, wz); scene.add(w);
       const dark = new THREE.Mesh(new THREE.CircleGeometry(RI, 24), new THREE.MeshBasicMaterial({ color: 0x0b0c0b })); dark.rotation.x = -Math.PI / 2; dark.position.set(wx, top - 2.32, wz); scene.add(dark); }
     // the posts stand on the ring, in the middle of its thickness, and carry the roof's ridge beam
     const pr = (RI + RO) / 2, yr = top + 1.75;
@@ -433,7 +434,7 @@ function build(K) {
     { const gy = G(OG.x, OG.z), y0 = gy + 3.4;
       [[-1.9, -1.9], [1.9, -1.9], [-1.9, 1.9], [1.9, 1.9]].forEach(([a, b]) => { const py = G(OG.x + a, OG.z + b) - .5; bblock(.34, y0 - .1 - py, .34, M.oak, OG.x + a, (y0 - .1 + py) / 2, OG.z + b, 0); posts.push([OG.x + a, OG.z + b, .2]); });
       // a tie beam across the front and back under the floor, and braces from the posts up to it
-      [-1.9, 1.9].forEach((a) => { bblock(.3, .3, 4.1, M.oak, OG.x + a, y0 - .26, OG.z, 0); [-1, 1].forEach((k) => bblock(.14, 1.25, .14, M.oak, OG.x + a, y0 - .78, OG.z + k * 1.42, 0, k * .72)); });
+      [-1.9, 1.9].forEach((a) => { bblock(.3, .3, 4.1, M.oak, OG.x + a, y0 - .26, OG.z, 0); [-1, 1].forEach((k) => bblock(.14, 1.36, .14, M.oak, OG.x + a, y0 - .81, OG.z + k * 1.33, 0, -k * Math.PI / 4)); });   // from the post up to the beam, meeting both (Ifan: they stuck out into the air)
       block(4.4, .22, 4.4, M.boards, OG.x, y0, OG.z, 0);
       framedBox(OG.x, OG.z, 4.2, 4.2, 2.2, y0 + .1, 0, { mid: false });
       roof(OG.x, OG.z, 4.2, 4.2, y0 + 2.3, 1.8, M.thatch, Math.PI / 2, .5, M.daub, .2);
@@ -457,27 +458,7 @@ function build(K) {
     // a horse trough, hay, a cart
     block(2.4, .5, .6, M.oak, 92, G(92, -8.8) + .25, -8.8, 0);
     for (let i = 0; i < 3; i++) cyl(.7, .7, 1.1, M.thatch, 74 + i * 1.6, G(74 + i * 1.6, -14) + .55, -14, 12);
-    { const cx = 62, cz = 9, ry = .3, grp = new THREE.Group(), WR = .62, ax = .15;
-      const wy = Math.min(G(...along(cx, cz, ry, ax, -.86)), G(...along(cx, cz, ry, ax, .86))) + WR - .03;   // the axle's height: the lower wheel on the ground
-      grp.position.set(cx, wy, cz); grp.rotation.y = ry; scene.add(grp);
-      const put = (m, x, y, z) => { m.position.set(x, y, z); grp.add(m); return m; };
-      // the axle, right through both hubs
-      put(cyl(.06, .06, 1.95, M.oak, 0, 0, 0, 8), ax, 0, 0).rotation.x = Math.PI / 2;
-      // each wheel: a felloe (the rim) of oak, a hub, and twelve spokes
-      [-1, 1].forEach((k) => { const w = new THREE.Group(); put(w, ax, 0, k * .86);
-        const rim = new THREE.Mesh(new THREE.TorusGeometry(WR - .05, .05, 6, 28), M.darkwood); rim.castShadow = true; w.add(rim);
-        const hub = new THREE.Mesh(new THREE.CylinderGeometry(.11, .11, .26, 10), M.darkwood); hub.rotation.x = Math.PI / 2; hub.castShadow = true; w.add(hub);
-        for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2, sp = new THREE.Mesh(new THREE.BoxGeometry(.035, WR - .14, .045), M.oak); sp.position.set(Math.cos(a) * (WR / 2), Math.sin(a) * (WR / 2), 0); sp.rotation.z = a - Math.PI / 2; sp.castShadow = true; w.add(sp); } });
-      // the bed: two side beams on the axle, cross bearers, boards, and low side rails on short stakes
-      const tilt = Math.atan2(WR - .1, 2.6);   // at rest it tips forward onto its shafts
-      const bed = new THREE.Group(); put(bed, ax, .1, 0); bed.rotation.z = tilt;
-      const bp = (m, x, y, z) => { m.position.set(x, y, z); bed.add(m); return m; };
-      [-1, 1].forEach((k) => { bp(block(2.6, .12, .12, M.oak, 0, 0, 0, 0), -.3, 0, k * .6); bp(block(3.1, .08, .08, M.oak, 0, 0, 0, 0), -1.5, -.02, k * .55); });   // side beams, and the shafts going on forward
-      [-1.4, -.5, .4, .9].forEach((x) => bp(block(.1, .08, 1.3, M.oak, 0, 0, 0, 0), x, .1, 0));
-      bp(block(2.5, .05, 1.36, M.boards, 0, 0, 0, 0), -.3, .165, 0);
-      for (let i = 0; i < 6; i++) [-1, 1].forEach((k) => bp(block(.06, .45, .06, M.oak, 0, 0, 0, 0), -1.45 + i * .46, .4, k * .65));
-      [-1, 1].forEach((k) => [.35, .6].forEach((hh) => bp(block(2.5, .06, .05, M.oak, 0, 0, 0, 0), -.3, hh, k * .66)));
-      posts.push([cx, cz, 1.4]); }
+    K.cart(62, 9, .3, G);
   }
 
   // ----- the crags: bare rock breaking through in the cliffs and the ditches -----
@@ -499,14 +480,12 @@ function build(K) {
 
   // ----- the water: the Tywi -----
   {
-    const Pp = [], I = [];
-    for (let x = -3200, k = 0; x <= 3200; x += 8, k++) {
-      const z = riverAt(x), y = Math.max(G(x, z - 7), G(x, z - 3.5), G(x, z), G(x, z + 3.5), G(x, z + 7), G(x - 6, z), G(x + 6, z)) + .9;
-      Pp.push(x, y, z - 7, x, y, z + 7);
-      if (k) { const a = (k - 1) * 2; I.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
+    const RS = [];
+    for (let x = -3200; x <= 3200; x += 8) {
+      const z = riverAt(x), y = Math.max(G(x, z - 7), G(x, z - 3.5), G(x, z), G(x, z + 3.5), G(x, z + 7), G(x - 6, z), G(x + 6, z)) + .9, dz = riverAt(x + 1) - riverAt(x - 1), L = Math.hypot(2, dz);
+      RS.push([x, z, 2 / L, dz / L, 7, y]);
     }
-    const rg = new THREE.BufferGeometry(); rg.setAttribute("position", new THREE.Float32BufferAttribute(Pp, 3)); rg.setIndex(I); rg.computeVertexNormals();
-    const wm = new THREE.Mesh(rg, M.water); wm.material.polygonOffset = true; wm.material.polygonOffsetFactor = -2; scene.add(wm);
+    K.river(RS, G, { x: 0, z: 200, near: 700 });
   }
 
   // ----- beyond the surveyed land: the hills going on -----

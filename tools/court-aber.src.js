@@ -180,10 +180,8 @@ function build(K) {
   block(2, .3, 2 * HALL.z, M.boards, -HALL.x + 1, g0 + .15, 0);
   table(-HALL.x + 1.35, 0, 4.4, .85, Math.PI / 2, g0 + .3);   // the prince's table on the dais
   block(.9, .5, .75, M.oak, -HALL.x + .55, g0 + .55, 0); block(.12, 1.7, .85, M.oak, -HALL.x + .2, g0 + 1.15, 0); block(.4, .5, .7, M.red, -HALL.x + .6, g0 + .85, 0);
-  const hang = new THREE.Mesh(new THREE.PlaneGeometry(4.6, 2.3), M.green); hang.rotation.y = Math.PI / 2; hang.position.set(-HALL.x + .03, g0 + 2.4, 0); scene.add(hang);
-  { // the arms of Gwynedd on the hanging: four lions passant guardant, gold and red, quartered
-    const p = new THREE.Mesh(new THREE.PlaneGeometry(2.1, 2.0), new THREE.MeshStandardMaterial({ map: K.gwyneddArms(), roughness: .9 })); p.rotation.y = Math.PI / 2; p.position.set(-HALL.x + .05, g0 + 2.4, 0); scene.add(p);
-  }
+  // the arms of Gwynedd (quarterly gold and red, four lions passant guardant counterchanged) on a green cloth hanging in folds
+  K.armsHanging(-HALL.x + .03, g0 + 2.4, 0, Math.PI / 2, 3.4, 2.3, "gwynedd", "#2f5a34");
 
   // the letters on the prince's table: parchment, ink and the seal
   const parch = new THREE.MeshStandardMaterial({ color: 0xe9dcb8, roughness: .9 });
@@ -271,7 +269,7 @@ function build(K) {
   block(.5, .55, .3, M.darkwood, ex + 1.3, G(ex, ez) + .3, ez); block(.55, .12, .22, M.stone, ex + 1.3, G(ex, ez) + .62, ez);
   // firewood and a cart in the yard
   for (let i = 0; i < 12; i++) { const l = cyl(.11, .11, 1.4, M.oak, -18 + (i % 4) * .24, G(-18, 20) + .12 + Math.floor(i / 4) * .21, 20, 7); l.rotation.x = Math.PI / 2; }
-  { const cx = 12, cz = 30, gy = G(cx, cz); block(1.6, .12, 3, M.boards, cx, gy + .8, cz, .4); [-1, 1].forEach((s) => { const w = cyl(.55, .55, .1, M.wood, cx + s * .95 * Math.cos(.4), gy + .55, cz - s * .95 * Math.sin(.4), 12); w.rotation.set(0, .4, Math.PI / 2); }); }
+  K.cart(12, 30, .4 + Math.PI / 2, G);
 
   // ----- the mound, Pen y Mwd, with a look-out on its top: an open platform on four posts -----
   const mt = level(MD.x, MD.z) + M_H;
@@ -377,14 +375,12 @@ function build(K) {
     const sg = new THREE.CircleGeometry(2600, 72); sg.rotateX(-Math.PI / 2);
     const seaM = M.water.clone(); seaM.color.set(0x5d7c86);
     const sea = new THREE.Mesh(sg, seaM); sea.position.y = SEA; sea.receiveShadow = true; scene.add(sea);
-    const P = [], I = [];
-    for (let z = -1150, k = 0; z <= 1250; z += 8, k++) {
-      const x = riverAt(z), y = Math.max(SEA + .05, shape(x, z) + .9);
-      P.push(x - 4.6, y, z, x + 4.6, y, z);
-      if (z > -1150) { const a = (k - 1) * 2; I.push(a, a + 2, a + 1, a + 1, a + 2, a + 3); }
+    const RS = [];
+    for (let z = -1150; z <= 1250; z += 8) {
+      const x = riverAt(z), y = Math.max(SEA + .05, shape(x, z) + .9), dx = riverAt(z + 1) - riverAt(z - 1), L = Math.hypot(2, dx);
+      RS.push([x, z, dx / L, 2 / L, 4.6, y]);
     }
-    const rg = new THREE.BufferGeometry(); rg.setAttribute("position", new THREE.Float32BufferAttribute(P, 3)); rg.setIndex(I); rg.computeVertexNormals();
-    scene.add(new THREE.Mesh(rg, M.water));
+    K.river(RS, shape, { near: 500 });
   }
 
   // ----- beyond the surveyed land: the mountains rising to the Carneddau, and Ynys Môn across the water -----

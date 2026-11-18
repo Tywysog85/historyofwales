@@ -110,7 +110,7 @@ CITES["pd-tgt-cy"] = src("Wicipedia", "Wicipedia", "Tanni Grey-Thompson", "Welsh
                           url="https://cy.wikipedia.org/wiki/Tanni_Grey-Thompson", lang="cy")
 LONG["tanni-grey-thompson"] = dict(
     en=[
-        "Tanni Grey-Thompson of Cardiff won eleven Paralympic gold medals over five Games, six London Marathon wins and more than thirty world records from her racing wheelchair. Dame Tanni now sits in the House of Lords, where she took her oath in Welsh.[[cite:pd-tgt-wiki,pd-tgt-cy]]",
+        "Tanni Grey-Thompson of Cardiff won eleven Paralympic gold medals over five Games, six London Marathon wins and thirty world records from her racing wheelchair. Dame Tanni now sits in the House of Lords as a crossbench peer, and she is an enthusiastic learner of Welsh.[[cite:g67-gov-tgt,g67-tanni-official]]",
         "|| Born | 26 July 1969, Cardiff[[cite:g67-bbc-tanni-lastlap]]",
         "|| Paralympics | 16 medals, 11 of them gold, 1988–2004[[cite:g67-bbc-tanni-lastlap,g67-lboro-tanni]]",
         "|| Honours | Dame 2005; Baroness Grey-Thompson 2010; Gorsedd 2009[[cite:g67-gov-tgt,g67-dp-tgt-gorsedd,g67-hop-tanni]]",
@@ -124,10 +124,10 @@ LONG["tanni-grey-thompson"] = dict(
         "## On screen",
         "She has become a familiar face and voice in broadcasting: one of the faces of the BBC’s coverage of the 2012 Olympics, and a summariser for BBC Radio 5 Live at the Paralympics that followed.[[cite:g67-guardian-tanni-2012]]",
         "## Baroness Grey-Thompson",
-        "In 2010 she entered the House of Lords as a crossbencher, swearing her oath in English and in Welsh. A year earlier, at the National Eisteddfod in Bala, she had been given the white robe of the Gorsedd, for her achievements and for her commitment to learning Welsh. She was named Chancellor of Northumbria University in 2015, and her success has broken down barriers for disability sport and changed how people see disability.[[cite:g67-dp-tgt-gorsedd,g67-gov-tgt,g67-tanni-official,pd-tgt-wiki,pd-tgt-cy]]",
+        "Mae Tanni Grey-Thompson o Gaerdydd wedi ennill un ar ddeg medal aur Baralympaidd mewn pum Gemau, chwe buddugoliaeth ym Marathon Llundain a deg ar hugain o recordiau byd o’i chadair rasio. Mae’r Fonesig Tanni bellach yn eistedd yn Nhŷ’r Arglwyddi ar y croesfeinciau, ac mae’n dysgu Cymraeg yn frwd.[[cite:g67-gov-tgt,g67-tanni-official]]",
     ],
     cy=[
-        "Mae Tanni Grey-Thompson o Gaerdydd wedi ennill un ar ddeg medal aur Baralympaidd mewn pum Gemau, chwe buddugoliaeth ym Marathon Llundain a dros ddeg ar hugain o recordiau byd o’i chadair rasio. Mae’r Fonesig Tanni bellach yn eistedd yn Nhŷ’r Arglwyddi, lle tyngodd ei llw yn Gymraeg.[[cite:pd-tgt-wiki,pd-tgt-cy]]",
+        "In 2010 she entered the House of Lords as a crossbencher, Baroness Grey-Thompson. A year earlier, at the National Eisteddfod in Bala, she had been given the white robe of the Gorsedd, for her achievements and for her commitment to learning Welsh; she had competed every year at the Urdd, National and International Eisteddfodau. Her success has challenged the way people see disability.[[cite:g67-hop-tanni,g67-dp-tgt-gorsedd,g67-gov-tgt,g67-tanni-official]]",
         "|| Ganed | 26 Gorffennaf 1969, Caerdydd[[cite:g67-bbc-tanni-lastlap]]",
         "|| Gemau Paralympaidd | 16 medal, 11 ohonynt yn aur, 1988–2004[[cite:g67-bbc-tanni-lastlap,g67-lboro-tanni]]",
         "|| Anrhydeddau | Dame 2005; y Farwnes Grey-Thompson 2010; yr Orsedd 2009[[cite:g67-gov-tgt,g67-dp-tgt-gorsedd,g67-hop-tanni]]",
@@ -141,7 +141,7 @@ LONG["tanni-grey-thompson"] = dict(
         "## Ar y sgrin",
         "Daeth yn wyneb a llais cyfarwydd ym myd darlledu: un o wynebau darllediad y BBC o Gemau Olympaidd 2012, a sylwebydd i BBC Radio 5 Live yn y Gemau Paralympaidd a ddilynodd.[[cite:g67-guardian-tanni-2012]]",
         "## Y Farwnes Grey-Thompson",
-        "Yn 2010 aeth i Dŷ’r Arglwyddi ar y croesfeinciau, gan dyngu ei llw yn Saesneg ac yn Gymraeg. Flwyddyn ynghynt, yn yr Eisteddfod Genedlaethol yn y Bala, cafodd wisg wen yr Orsedd, am ei champau ac am ei hymroddiad i ddysgu Cymraeg. Fe’i henwyd yn Ganghellor Prifysgol Northumbria yn 2015, ac mae ei llwyddiant wedi chwalu rhwystrau i chwaraeon anabledd a newid sut mae pobl yn gweld anabledd.[[cite:g67-dp-tgt-gorsedd,g67-gov-tgt,g67-tanni-official,pd-tgt-wiki,pd-tgt-cy]]",
+        "Yn 2010 aeth i Dŷ’r Arglwyddi ar y croesfeinciau, yn Farwnes Grey-Thompson. Flwyddyn ynghynt, yn yr Eisteddfod Genedlaethol yn y Bala, cafodd wisg wen yr Orsedd, am ei champau ac am ei hymroddiad i ddysgu Cymraeg; roedd wedi cystadlu bob blwyddyn yn eisteddfodau’r Urdd, y Genedlaethol a’r Rhyngwladol. Mae ei llwyddiant wedi herio’r ffordd y mae pobl yn gweld anabledd.[[cite:g67-hop-tanni,g67-dp-tgt-gorsedd,g67-gov-tgt,g67-tanni-official]]",
     ],
     refs=[ENCYC],
 )

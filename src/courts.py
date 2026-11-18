@@ -16,6 +16,7 @@ RULES (EDITORIAL.md): proud and true. Say what the dig found, what the poet says
 those apart. Kings are kings; Owain Glyndŵr is Prince of Wales.
 """
 import json
+import os
 import re
 
 g = {}
@@ -957,6 +958,7 @@ COURTS = [
 BY_ID = {c["id"]: c for c in COURTS}
 
 UI = dict(
+    drag=("Drag to look all round you", "Llusgwch i edrych o’ch cwmpas"),
     canvas=("A 3D picture of {name}. The stops below tell the same story in words.", "Llun 3D o {name}. Mae’r arosfannau isod yn adrodd yr un hanes mewn geiriau."),
     tour=("Next stop", "Yr arhosfan nesaf"), next=("Next", "Nesaf"), prev=("Back", "Yn ôl"), again=("Back to the start", "Yn ôl i’r dechrau"),
     close=("Close", "Cau"), hide=("Hide", "Cuddio"), show=("Show text", "Dangos y testun"), move=("Drag to move", "Llusgwch i’w symud"), fs=("Full screen", "Sgrin lawn"), soundOn=("Sound on", "Sain ymlaen"), soundOff=("Sound off", "Diffodd y sain"), vol=("Volume", "Lefel y sain"), stop=("Stop {n} of {of}", "Arhosfan {n} o {of}"), src=("Sources", "Ffynonellau"),
@@ -973,15 +975,27 @@ START_JS = """addEventListener("DOMContentLoaded",function(){var s=document.getE
 var cy=document.documentElement.lang==="cy",T=function(p){return cy?p[1]:p[0]},ok=false;try{var c=document.createElement("canvas");ok=!!(window.WebGLRenderingContext&&(c.getContext("webgl2")||c.getContext("webgl")))}catch(e){}
 var n=navigator.connection||{},slow=n.saveData||/(^|-)(2g|3g)$/.test(n.effectiveType||"")||(navigator.deviceMemory&&navigator.deviceMemory<=1);
 function esc(t){return t.replace(/[&<>]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;"}[c]})}
-function pics(){var i=0,st=LLYS.stops,box=document.createElement("div");box.className="ll-ui ll-stills";
-box.innerHTML='<img class="ll-still" alt=""><div class="ll-panel"><p class="ll-n"></p><h2 tabindex="-1"></h2><div class="ll-txt"></div><p class="ll-src"></p><div class="ll-btns"><button type="button" class="btn" data-k="prev">← '+T(LLYS.ui.prev)+'</button><button type="button" class="btn solid" data-k="next">'+T(LLYS.ui.next)+' →</button></div></div>';
-s.appendChild(box);s.classList.add("ready","pics");var im=box.querySelector("img");
-function show(k){i=(k+st.length)%st.length;var q=st[i];im.src="court/"+LLYS.id+"-"+q.id+".webp"+(q.v?"?v="+q.v:"");im.alt=T(q.t);box.querySelector(".ll-n").textContent=T(LLYS.ui.stop).replace("{n}",i+1).replace("{of}",st.length);
+function pano(cv){var gl=cv.getContext("webgl");if(!gl)return null;function sh(t,src){var o=gl.createShader(t);gl.shaderSource(o,src);gl.compileShader(o);return o}
+var pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,"attribute vec2 p;varying vec2 v;void main(){v=p;gl_Position=vec4(p,0.,1.);}"));
+gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,"precision highp float;varying vec2 v;uniform sampler2D t;uniform float yw,pt,f,a;void main(){vec3 d=normalize(vec3(v.x*a*f,v.y*f,-1.));float c=cos(pt),s=sin(pt);d=vec3(d.x,d.y*c-d.z*s,d.y*s+d.z*c);c=cos(yw);s=sin(yw);d=vec3(d.x*c-d.z*s,d.y,d.x*s+d.z*c);gl_FragColor=texture2D(t,vec2(.5+atan(d.x,-d.z)/6.2831853,.5+asin(clamp(d.y,-1.,1.))/3.1415927));}"));
+gl.linkProgram(pr);gl.useProgram(pr);var bf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,bf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+var lp=gl.getAttribLocation(pr,"p");gl.enableVertexAttribArray(lp);gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);var tx=gl.createTexture(),U=function(n){return gl.getUniformLocation(pr,n)};
+var V={yw:0,pt:0,fov:75,ok:false},raf=0;function draw(){raf=0;var w=cv.clientWidth*(devicePixelRatio||1),h=cv.clientHeight*(devicePixelRatio||1);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}gl.viewport(0,0,cv.width,cv.height);
+if(!V.ok)return;gl.uniform1f(U("yw"),V.yw);gl.uniform1f(U("pt"),V.pt);gl.uniform1f(U("f"),Math.tan(V.fov*Math.PI/360));gl.uniform1f(U("a"),cv.width/Math.max(1,cv.height));gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
+function ask(){if(!raf)raf=requestAnimationFrame(draw)}var dn=null;cv.addEventListener("pointerdown",function(e){dn=[e.clientX,e.clientY,V.yw,V.pt];cv.setPointerCapture(e.pointerId)});
+cv.addEventListener("pointermove",function(e){if(!dn)return;var k=V.fov/cv.clientHeight*Math.PI/180;V.yw=dn[2]-(e.clientX-dn[0])*k;V.pt=Math.max(-1.4,Math.min(1.4,dn[3]+(e.clientY-dn[1])*k));ask()});
+cv.addEventListener("pointerup",function(){dn=null});cv.addEventListener("wheel",function(e){e.preventDefault();V.fov=Math.max(35,Math.min(100,V.fov+e.deltaY*.05));ask()},{passive:false});addEventListener("resize",ask);
+return{load:function(src){var im=new Image();im.onload=function(){gl.bindTexture(gl.TEXTURE_2D,tx);gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,im);
+gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.REPEAT);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);V.ok=true;ask()};im.src=src;V.yw=0;V.pt=0;V.fov=75}}}
+function pics(real){var i=0,st=LLYS.stops,box=document.createElement("div");box.className="ll-ui ll-stills"+(real?" ll-real":"");
+box.innerHTML=(real?'<canvas class="ll-still ll-pano"></canvas><p class="ll-drag">'+T(LLYS.ui.drag)+'</p>':'<img class="ll-still" alt="">')+'<div class="ll-panel"><p class="ll-n"></p><h2 tabindex="-1"></h2><div class="ll-txt"></div><p class="ll-src"></p><div class="ll-btns"><button type="button" class="btn" data-k="prev">← '+T(LLYS.ui.prev)+'</button><button type="button" class="btn solid" data-k="next">'+T(LLYS.ui.next)+' →</button></div></div>';
+s.appendChild(box);s.classList.add("ready","pics");var im=box.querySelector("img"),pv=real&&pano(box.querySelector("canvas"));
+function show(k){i=(k+st.length)%st.length;var q=st[i];if(pv)pv.load("court/pano/"+LLYS.id+"-"+q.id+".webp"+(q.pv?"?v="+q.pv:""));else{im.src="court/"+LLYS.id+"-"+q.id+".webp"+(q.v?"?v="+q.v:"");im.alt=T(q.t)}box.querySelector(".ll-n").textContent=T(LLYS.ui.stop).replace("{n}",i+1).replace("{of}",st.length);
 box.querySelector("h2").textContent=T(q.t);box.querySelector(".ll-txt").innerHTML=T(q.p).map(function(p){return"<p>"+esc(p)+"</p>"}).join("");
 box.querySelector(".ll-src").textContent=q.src?T(LLYS.ui.src)+": "+T(q.src).join(" · "):"";box.querySelector('[data-k="prev"]').disabled=i===0;box.querySelector('[data-k="next"]').textContent=(i===st.length-1?T(LLYS.ui.again):T(LLYS.ui.next))+" →"}
 box.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;show(i+(t.dataset.k==="prev"?-1:1));box.querySelector("h2").focus({preventScroll:true})});show(0)}
-pb.onclick=pics;if(!ok){s.classList.add("fail");pics();return}if(slow)s.classList.add("slow");
-b.onclick=function(){b.disabled=true;b.textContent=cy?"Wrthi’n llwytho…":"Loading…";s.classList.add("on");LLYS.cy=cy;import("__JS__").then(function(m){m.start(s,LLYS)}).catch(function(){s.classList.add("fail");pics()})}})"""
+pb.onclick=function(){pics(false)};var rb=document.getElementById("ll-real");if(rb)rb.onclick=function(){pics(true)};if(!ok){s.classList.add("fail");pics(false);return}if(slow)s.classList.add("slow");
+b.onclick=function(){b.disabled=true;b.textContent=cy?"Wrthi’n llwytho…":"Loading…";s.classList.add("on");LLYS.cy=cy;import("__JS__").then(function(m){m.start(s,LLYS)}).catch(function(){s.classList.add("fail");pics(false)})}})"""
 
 
 def setup(build_globals):
@@ -998,6 +1012,19 @@ def _src_name(k, cy):
     if not s:
         return k
     return s["short"][1 if cy else 0]
+
+
+def _has_pano(cid):
+    """True when every stop of the court has its 360° picture rendered in Blender (src/static/court/pano/<id>-<stop>.webp)."""
+    c = BY_ID[cid]
+    return all(os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "static", "court", "pano", f"{cid}-{st['id']}.webp")) for st in c["stops"])
+
+
+def _pano_v(cid, sid):
+    try:
+        return g["_static_fp"](f"court/pano/{cid}-{sid}.webp")
+    except OSError:
+        return ""
 
 
 def _still_v(cid, sid):
@@ -1018,7 +1045,9 @@ def page(c):
     stage = (f'<div class="ll-stage ct" id="ll-stage"><img class="ll-poster" src="court/{cid}-poster.webp?v={_still_v(cid, "poster")}" alt="" width="1200" height="675" loading="lazy" decoding="async">'
              f'<div class="ll-start"><p>{bi("The court is drawn on your device, so it takes a moment to load. On a slow connection, look at it in pictures instead.", "Caiff y llys ei dynnu ar eich dyfais, felly mae’n cymryd eiliad i lwytho. Ar gysylltiad araf, edrychwch arno mewn lluniau yn lle hynny.")}</p>'
              f'<p class="ll-gos"><button type="button" class="btn solid ll-go" id="ll-go">{bi("Enter the court", "Mynd i mewn i’r llys")} →</button> '
-             f'<button type="button" class="btn ll-pics" id="ll-pics">{bi("See it in pictures", "Ei weld mewn lluniau")}</button></p></div>'
+             f'<button type="button" class="btn ll-pics" id="ll-pics">{bi("See it in pictures", "Ei weld mewn lluniau")}</button>'
+             + (f' <button type="button" class="btn solid ll-real" id="ll-real">{bi("See it as in real life (360°)", "Ei weld fel mewn bywyd go iawn (360°)")}</button>' if _has_pano(cid) else '')
+             + '</p></div>'
              f'<p class="ll-fail-msg">{bi("Your browser cannot show 3D here, so here it is in pictures.", "Ni all eich porwr ddangos 3D yma, felly dyma fe mewn lluniau.")}</p></div>'
              f'<p class="muted ll-note">{bi("Pictures drawn in 3D on this site, from the excavation, the records and the poem. See below for what is known and what I have imagined.", "Lluniau 3D a dynnwyd ar y wefan hon, o’r cloddio, y cofnodion a’r gerdd. Gweler isod yr hyn sy’n hysbys a’r hyn a ddychmygais.")}</p>')
     words = "".join(f'<li id="stop-{s["id"]}"><h3>{bi(*s["t"])}</h3>' + "".join(f"<p>{bi(a, b)}</p>" for a, b in zip(*s["p"])) + "</li>" for s in c["stops"])
@@ -1043,7 +1072,7 @@ def page(c):
             + section(f'<ol class="ct-srcs">{srcs}</ol>', "How we know", "Sut y gwyddom")
             + section(other, "More courts in 3D", "Rhagor o lysoedd mewn 3D"))
     data = dict(name=list(c["name"]),
-                stops=[dict(id=s["id"], v=_still_v(cid, s["id"]), t=list(s["t"]), p=[[_plain(x) for x in s["p"][0]], [_plain(x) for x in s["p"][1]]],
+                stops=[dict(id=s["id"], v=_still_v(cid, s["id"]), pv=_pano_v(cid, s["id"]), t=list(s["t"]), p=[[_plain(x) for x in s["p"][0]], [_plain(x) for x in s["p"][1]]],
                             src=[[_src_name(k, False) for k in s["src"]], [_src_name(k, True) for k in s["src"]]]) for s in c["stops"]],
                 ui={k: [v[0].replace("{name}", c["name"][0]), v[1].replace("{name}", c["name"][1])] for k, v in UI.items()})
     v = g["_static_fp"](f"court-{cid}.js")
@@ -1072,6 +1101,8 @@ CSS = """
 .ll-stage.slow .ll-pics { order: -1 }
 .ll-stage.pics .ll-poster, .ll-stage.pics .ll-start, .ll-stage.pics .ll-fail-msg { display: none }
 .ll-still { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover }
+.ll-pano { display: block; touch-action: none; cursor: grab; background: #10141d }
+.ll-drag { position: absolute; left: 50%; top: .8rem; transform: translateX(-50%); margin: 0; padding: .25rem .7rem; border-radius: 99px; background: rgba(16, 20, 29, .7); color: #fff; font-size: .85rem; pointer-events: none }
 .ll-stills .ll-panel { pointer-events: auto }
 @media (max-width: 700px) { .ll-stage.pics { aspect-ratio: auto; display: grid } .ll-stage.pics .ll-stills { position: static; display: grid } .ll-stage.pics .ll-still { position: static; aspect-ratio: 16 / 9; height: auto }
   .ll-stage.pics .ll-panel { position: static; width: auto; max-height: none; border-radius: 0; border: 0 } }
