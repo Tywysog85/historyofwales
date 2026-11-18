@@ -1,11 +1,12 @@
 /* Site search: opens from the magnifier in the menu, or by pressing "/". */
 (function () {
-  var data = null, box = null, last = null;
+  var data = null, box = null, last = null, tv = {};
   var cy = function () { return document.documentElement.classList.contains("cy"); };
   var T = function (en, c) { return cy() ? c : en; };
   var KIND = { era: ["Age", "Oes"], person: ["Person", "Person"], place: ["Place", "Lle"], event: ["Event", "Digwyddiad"], trail: ["Trail", "Llwybr"], page: ["Page", "Tudalen"], story: ["Long read", "Erthygl"], legend: ["Legend", "Chwedl"],
     ruler: ["King or prince", "Brenin neu dywysog"], term: ["A–Z", "A–Y"], town: ["Town or village", "Tref neu bentref"], battle: ["Battle", "Brwydr"], doc: ["Document", "Dogfen"], question: ["Question", "Cwestiwn"], site: ["Historic site", "Safle hanesyddol"], topic: ["Topic guide", "Canllaw pwnc"], map: ["Map", "Map"], text: ["Old text", "Hen destun"], book: ["Old book", "Hen lyfr"] };
   var norm = function (s) { return String(s).toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[’']/g, "").replace(/-/g, " "); };
+  var plain = function (s) { return norm(s).replace(/[^a-z0-9 ]+/g, " ").replace(/\s+/g, " ").trim(); };
   /* Old English spellings and English names, so "Llewellyn", "Glendower" or "Caernarvon" still find the page. Each word also keeps itself. */
   var ALIAS = { llewellyn: "llywelyn", llewelyn: "llywelyn", llewelin: "llywelyn", llywellyn: "llywelyn", llewellin: "llywelyn", glendower: "glyndwr", glendwr: "glyndwr", owen: "owain",
     howel: "hywel", howell: "hywel", hoel: "hywel", griffith: "gruffudd", griffiths: "gruffudd", gruffydd: "gruffudd", gruffyd: "gruffudd", griffin: "gruffudd", rees: "rhys", rice: "rhys", reese: "rhys",
@@ -64,10 +65,12 @@
   function load() {
     if (data) return Promise.resolve(data);
     return fetch("search.json").then(function (r) { return r.json(); }).then(function (d) {
-      var v = {};
+      var v = {}; tv = {};
       d.forEach(function (x) {
         x.n = norm(x.t + " " + x.c); x.n += " " + x.n.replace(/ /g, ""); x.m = norm(x.b[0] + " " + x.b[1] + " " + x.y[0] + " " + (x.a || ""));
         x.n.split(" ").forEach(function (w) { if (w.length > 3) v[w] = 1; });
+        x.tt = [" " + plain(x.t) + " ", " " + plain(x.c) + " "];
+        (x.tt[0] + x.tt[1]).split(" ").forEach(function (w) { if (w) tv[w] = 1; });
       });
       vocab = Object.keys(v); data = d; return d;
     });
@@ -81,11 +84,29 @@
     });
     return best;
   }
-  function run(groups) {
+  /* Titles that match what was typed come first (Ifan, 18 Nov 2026): the exact title, then a title starting with it,
+     then the words together in the title, then the words in the same order. Checked on the English and Welsh titles. */
+  function inOrder(t, ws) {
+    var at = 0;
+    for (var i = 0; i < ws.length; i++) { var j = t.indexOf(" " + ws[i], at); if (j < 0) return false; at = j + ws[i].length + 1; }
+    return true;
+  }
+  function titleBonus(x, phrases) {
+    var got = x.tt.map(function (t) {
+      var best = 0;
+      phrases.forEach(function (p) {
+        var b = t === " " + p + " " ? 60 : t.indexOf(" " + p + " ") === 0 ? 40 : t.indexOf(" " + p + " ") > 0 ? 25 : inOrder(t, p.split(" ")) ? 8 : 0;
+        if (b > best) best = b;
+      });
+      return best;
+    });
+    return Math.max(got[0], got[1]) + (got[0] && got[1] ? 1 : 0);  // a match in both languages wins a tie
+  }
+  function run(groups, phrases) {
     return data.map(function (x) {
       var s = 0;
       for (var i = 0; i < groups.length; i++) { var g = score(x, groups[i]); if (g < 0) return null; s += g; }
-      return [s - rank[x.k] * 0.1, x];
+      return [s + titleBonus(x, phrases) - rank[x.k] * 0.1, x];
     }).filter(Boolean).sort(function (a, b) { return b[0] - a[0]; }).slice(0, 40).map(function (r) { return r[1]; });
   }
   function hits(alts) { if (!data) return true; for (var i = 0; i < data.length; i++) if (score(data[i], alts) >= 0) return true; return false; }
@@ -96,7 +117,7 @@
     var groups = words.map(function (w) { var a = [w]; if (ALIAS[w]) a = a.concat(ALIAS[w].split(" ")); return a; });
     var swapped = [];
     groups = groups.map(function (alts) {
-      if (hits(alts)) return alts;
+      if (hits(alts)) return alts.concat(unmutate(alts[0]).filter(function (u) { return tv[u]; }));  // "Fangor" also finds Bangor
       var w = alts[0], um = unmutate(w).filter(function (u) { return hits([u]); });
       if (um.length) { swapped.push(um[0]); return um; }
       if (w.length < 4) return alts;
@@ -106,7 +127,11 @@
       return alts;
     });
     if (swapped.length) fixed = swapped.join(", ");
-    return run(groups);
+    var typed = plain(q), meant = plain(groups.map(function (a, i) { return a[0] !== words[i] ? a[0] : a[1] || a[0]; }).join(" "));
+    meant = meant.replace(/ (the|of) /g, " ");  // "Llewellyn the Great" means Llywelyn Fawr
+    var phrases = [typed, meant], w0 = typed.split(" ")[0];
+    unmutate(w0).forEach(function (u) { phrases.push(u + typed.slice(w0.length)); });  // "Lywelyn ap Gruffudd" means Llywelyn
+    return run(groups, phrases);
   }
   /* ---------- before anything is typed: recent pages, things to try, and ways to browse (Ifan, 17 Nov 2026) ---------- */
   var RECENT = "hc-recent";
