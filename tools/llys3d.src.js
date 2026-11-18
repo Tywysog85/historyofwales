@@ -241,7 +241,6 @@ export async function start(host, D) {
     for (let i = 0; i < 2600; i++) { x.fillStyle = `rgba(0,0,0,${R() * .08})`; x.fillRect(R() * 256, R() * 256, 1, 3); }
     return tex(c);
   }
-  const hangRed = hanging("#7d1d1a", "#c9962e", "#2f5a3a", "cross"), hangGreen = hanging("#2c4a35", "#c9962e", "#8e2a20", "ring");
   const [liC, lix] = cv(128); lix.fillStyle = "#d8d1c0"; lix.fillRect(0, 0, 128, 128); for (let i = 0; i < 128; i += 2) { lix.fillStyle = "rgba(160,150,130,.12)"; lix.fillRect(i, 0, 1, 128); lix.fillRect(0, i, 128, 1); } blot(lix, 128, 6, "200,190,170", .25, 10, 30);
   const linenTex = tex(liC);
 
@@ -279,6 +278,25 @@ export async function start(host, D) {
   [[0, 0, gold, red], [256, 0, red, gold], [0, 256, red, gold], [256, 256, gold, red]].forEach(([qx, qy, bg, fg]) => { arx.fillStyle = bg; arx.fillRect(qx, qy, 256, 256); lion(arx, qx + 128, qy + 140, 2.9, fg, bg); });
   speck(arx, 512, 4000, "0,0,0", .02, .08, 1, 3);
   const armsTex = tex(arC);
+  // cloth hangings worked with the arms of Gwynedd: a wool ground, a gold braid at top and foot, the shield in the middle,
+  // a fringe (Ifan: proper heraldry, not a pattern)
+  function armsCloth(ground) {
+    const [c, x] = cv(512); x.fillStyle = ground; x.fillRect(0, 0, 512, 512);
+    for (let i = 0; i < 3000; i++) { x.fillStyle = `rgba(${R() < .5 ? "255,255,255" : "0,0,0"},${R() * .05})`; x.fillRect(R() * 512, R() * 512, 1, 2 + R() * 3); }
+    x.fillStyle = "#c79b34"; x.fillRect(0, 18, 512, 16); x.fillRect(0, 456, 512, 16);
+    for (let i = 0; i < 512; i += 6) { x.fillStyle = R() < .5 ? "#b88a2a" : "#8e6a22"; x.fillRect(i, 476, 3, 36); }
+    const sw = 270, sh = 340, sx = 256 - sw / 2, sy = 70, q = (A, C, B, t) => [(1 - t) * (1 - t) * A[0] + 2 * (1 - t) * t * C[0] + t * t * B[0], (1 - t) * (1 - t) * A[1] + 2 * (1 - t) * t * C[1] + t * t * B[1]];
+    const P = [[sx, sy], [sx + sw, sy]]; for (let i = 0; i <= 20; i++) P.push(q([sx + sw, sy + sh * .42], [sx + sw, sy + sh * .86], [256, sy + sh], i / 20)); for (let i = 1; i <= 20; i++) P.push(q([256, sy + sh], [sx, sy + sh * .86], [sx, sy + sh * .42], i / 20));
+    x.save(); x.beginPath(); P.forEach(([a, b], i) => (i ? x.lineTo(a, b) : x.moveTo(a, b))); x.closePath(); x.clip(); x.drawImage(arC, sx, sy, sw, sh * 1.0); x.restore();
+    x.beginPath(); P.forEach(([a, b], i) => (i ? x.lineTo(a, b) : x.moveTo(a, b))); x.closePath(); x.lineWidth = 5; x.strokeStyle = "rgba(40,24,10,.75)"; x.stroke();
+    for (let i = 0; i < 5000; i++) { x.fillStyle = `rgba(0,0,0,${R() * .07})`; x.fillRect(R() * 512, R() * 512, 1, 2); }
+    const t = tex(c); t.wrapT = THREE.ClampToEdgeWrapping; return t;
+  }
+  const hangRed = armsCloth("#7d1d1a"), hangGreen = armsCloth("#2c4a35");
+  // folds: a cloth plane w by h, pleated in soft upright folds
+  const folded = (w, h, rep) => { const g = new THREE.PlaneGeometry(w, h, Math.max(24, Math.round(w * 22)), 4), p = g.attributes.position, uv = g.attributes.uv, n = Math.max(3, Math.round(w / .32));
+    for (let i = 0; i < p.count; i++) { const u = p.getX(i) / w + .5, v = p.getY(i) / h + .5; p.setZ(i, .035 + .03 * Math.sin(u * n * Math.PI * 2) * (.55 + .45 * (1 - v))); uv.setX(i, uv.getX(i) * rep); }
+    g.computeVertexNormals(); return g; };
 
   // the fields around the court, 1.8 km across: pasture, oats, barley and hay in strips (the open fields of the maerdref),
   // fallow, each field ringed by a bank. Drawn on a canvas for the colour of the ground, and the banks are built too (below).
@@ -649,11 +667,11 @@ export async function start(host, D) {
   box(.6, .14, .62, M.red, seatX + .04, .88, hz); box(.06, .9, .6, M.red, seatX - .3, 1.45, hz);
   for (const s of [-1, 1]) { const g = new THREE.SphereGeometry(.09, 10, 8); add(g, M.gold, mtx(seatX - .38, 2.27, hz + s * .34)); }
   // the dorsal: an embroidered hanging behind the dais, and the banner of the arms of Gwynedd above the seat
-  { const g = new THREE.PlaneGeometry(HB.iz1 - HB.iz0 - .2, 2.6); g.rotateY(Math.PI / 2); const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * 3.6, uv.getY(i)); add(g, M.hangR, mtx(dx0 + .04, 1.65, hz)); }
+  { const w = HB.iz1 - HB.iz0 - .2, g = folded(w, 2.6, Math.max(1, Math.round(w / 2.4))); g.rotateY(Math.PI / 2); add(g, M.hangR, mtx(dx0 + .04, 1.65, hz)); }
   { const g = new THREE.PlaneGeometry(1.7, 2.1, 6, 6), p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin(p.getX(i) * 3.4) * .04); g.computeVertexNormals(); g.rotateY(Math.PI / 2); add(g, M.arms, mtx(dx0 + .1, 3.95, hz), true); }
   cyl(.03, .03, 1.9, M.oak, dx0 + .14, 5.0, hz, 6, Math.PI / 2);
   // hangings on the side walls toward the upper end
-  for (const z of [HB.iz0 + .03, HB.iz1 - .03]) for (const [x, m] of [[-25.4, M.hangG], [-21.6, M.hangR]]) { const g = new THREE.PlaneGeometry(2.6, 1.9); const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * 2.6, uv.getY(i) * 1.9); add(g, m, mtx(x, 2.35, z, z < hz ? 0 : Math.PI)); }
+  for (const z of [HB.iz0 + .03, HB.iz1 - .03]) for (const [x, m] of [[-25.4, M.hangG], [-21.6, M.hangR]]) { const g = folded(2.2, 2.0, 1); add(g, m, mtx(x, 2.35, z, z < hz ? 0 : Math.PI)); }
   // shields hung on the posts
   const shieldG = (() => { const s = new THREE.Shape(); s.moveTo(-.3, .32); s.lineTo(.3, .32); s.quadraticCurveTo(.32, -.1, 0, -.42); s.quadraticCurveTo(-.32, -.1, -.3, .32); const g = new THREE.ExtrudeGeometry(s, { depth: .04, bevelEnabled: true, bevelSize: .015, bevelThickness: .015, bevelSegments: 1 }); return g; })();
   const shieldMats = [M.arms, M.red, M.green, M.arms, M.red, M.green, M.arms, M.red];
@@ -714,7 +732,7 @@ export async function start(host, D) {
     box(1.1, .6, .6, M.oak, -1.8, .3, CB.iz0 + .4, 0, .8); box(1.12, .06, .62, M.iron, -1.8, .58, CB.iz0 + .4, 0, .8); solid(-1.8, CB.iz0 + .4, 1.1, .6);
     box(.9, .5, .5, M.oak, -6, .25, CB.iz1 - .35, 0, .8); solid(-6, CB.iz1 - .35, .9, .5);
     box(.55, .45, .5, M.oak, 0, .45, -19.5, 0, .8); box(.08, 1.1, .5, M.oak, -.24, .9, -19.5, 0, .8); box(.5, .1, .5, M.red, .02, .73, -19.5);
-    const g = new THREE.PlaneGeometry(3, 1.8); add(g, M.hangG, mtx(-1.2, 1.9, CB.iz0 + .03));
+    const g = folded(2.2, 2.0, 1); add(g, M.hangG, mtx(-1.2, 1.95, CB.iz0 + .03));
     const br = new THREE.CylinderGeometry(.35, .2, .3, 10, 1, true); add(br, M.iron, mtx(-2.4, .55, -19.4)); cyl(.03, .03, .45, M.iron, -2.4, .2, -19.4, 4);
   }
 

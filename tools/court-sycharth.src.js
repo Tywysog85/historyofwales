@@ -204,8 +204,8 @@ function build(K) {
   block(2, .3, HALL.z1 - HALL.z0 - .4, M.boards, HALL.x0 + 1, MT + .15, hz);
   table(HALL.x0 + 1.25, hz, 4.2, .8, Math.PI / 2, MT + .3);   // the high table on the dais
   block(.9, .5, .7, M.oak, HALL.x0 + .5, MT + .55, hz); block(.12, 1.6, .8, M.oak, HALL.x0 + .2, MT + 1.1, hz); block(.4, .5, .7, M.red, HALL.x0 + .55, MT + .85, hz);
-  const hangM = new THREE.MeshStandardMaterial({ map: hanging("#7a1a14", "#c89a2a", "#e8d9a0", "roundel"), roughness: .95, side: THREE.DoubleSide }); hangM.map.repeat.set(2, 1.4);
-  const hang = new THREE.Mesh(new THREE.PlaneGeometry(3.2, 2.2), hangM); hang.rotation.y = Math.PI / 2; hang.position.set(HALL.x0 + .2, MT + 2.2, hz); scene.add(hang);
+  // the arms of Powys Fadog, Owain's father's house: silver, a black lion rampant, on a red cloth
+  K.armsHanging(HALL.x0 + .2, MT + 2.2, hz, Math.PI / 2, 3.0, 2.2, "powys", "#7a1a14");
   // the household's tables down the long walls, with benches against the walls: kept clear of the fire and the door
   table(.1, HALL.z1 - 1.2, 3.6, .75, 0, MT); bench(.1, HALL.z1 - .52, 3.4, 0, MT);
   table(2.85, HALL.z0 + 1.2, 2.0, .75, 0, MT); bench(2.85, HALL.z0 + .52, 1.9, 0, MT);
@@ -317,8 +317,7 @@ function build(K) {
   const oven = new THREE.Mesh(new THREE.SphereGeometry(1.3, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2), M.stone); oven.position.set(bx, B_Y, bz); oven.castShadow = true; scene.add(oven); posts.push([bx, bz, 1.4]);
   smoke(bx, B_Y + 1.4, bz, 4);
   const wx = Math.cos(SW - .1) * 41, wz = Math.sin(SW - .1) * 41;
-  cyl(.8, .85, .8, M.stone, wx, B_Y + .4, wz, 14); posts.push([wx, wz, .9]);
-  [-1, 1].forEach((s) => block(.12, 1.6, .12, M.oak, wx + s * .75, B_Y + 1.2, wz)); block(1.7, .12, .12, M.oak, wx, B_Y + 2, wz);
+  K.well(wx, wz, () => B_Y, -(SW - .1), .95, M.stone);
   const dx = Math.cos(SW - .3) * 42, dz = Math.sin(SW - .3) * 42;   // clear of the building at the end of the crescent
   // the dovecot, hollow, with its door towards the hall: inside, rows of nesting holes in the wall and the potence, the
   // post in the middle that turns with its ladder so that every nest can be reached
@@ -415,14 +414,12 @@ function build(K) {
     const [dlx, dlz] = [POND.x + Math.sin(POND.a) * (POND.d / 2 + 2.5), POND.z + Math.cos(POND.a) * (POND.d / 2 + 2.5)];
     const dam = block(POND.w + 6, 1.6, 3, new THREE.MeshStandardMaterial({ color: 0x6a8040, roughness: 1 }), dlx, valley(dlx, dlz) + .2, dlz, -POND.a); dam.castShadow = false;
     // the river as a ribbon of water down its channel
-    const P = [], I = [];
-    for (let z = -560, k = 0; z <= 560; z += 8, k++) {
-      const x = riverAt(z), y = shape(x, z) + .9;
-      P.push(x - 4.2, y, z, x + 4.2, y, z);
-      if (z > -560) { const a = (k - 1) * 2; I.push(a, a + 2, a + 1, a + 1, a + 2, a + 3); }
+    const RS = [];
+    for (let z = -560; z <= 560; z += 8) {
+      const x = riverAt(z), y = shape(x, z) + .9, dx = riverAt(z + 1) - riverAt(z - 1), L = Math.hypot(2, dx);
+      RS.push([x, z, dx / L, 2 / L, 4.2, y]);
     }
-    const rg = new THREE.BufferGeometry(); rg.setAttribute("position", new THREE.Float32BufferAttribute(P, 3)); rg.setIndex(I); rg.computeVertexNormals();
-    scene.add(new THREE.Mesh(rg, M.water));
+    K.river(RS, shape, { near: 500 });
   }
 
   // ----- the mill on the Cynllaith, where Pont Sycharth mill later stood -----

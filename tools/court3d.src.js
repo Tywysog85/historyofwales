@@ -274,7 +274,8 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
       cuts.concat([[L, L]]).forEach(([a, b]) => { if (a - at > .05) { const [cx, cz] = P((at + a) / 2); bblock(a - at, hh, t, M.oak, cx, yc, cz, ry); } at = Math.max(at, b); });
     };
     post(.14, .28, y0, y0 + h); post(L - .14, .28, y0, y0 + h);   // the corner posts
-    gaps.forEach(([c, w]) => { [-1, 1].forEach((s) => post(c + s * (w / 2 + .1), .2, y0, y0 + h)); post(c, w + .4, y0 + lintel, y0 + lintel + .2); });
+    // the door posts and the head stand 1.5 cm into the opening, past the daub's own edges, so no two faces lie in one plane (they flickered)
+    gaps.forEach(([c, w]) => { [-1, 1].forEach((s) => post(c + s * (w / 2 + .1 - .015), .23, y0, y0 + h)); post(c, w + .4, y0 + lintel - .015, y0 + lintel + .2); });
     for (let d = st; d < L - st * .6; d += st) {
       if (inGap(d, .18)) { if (lintel && h - lintel > .5) post(d, .16, y0 + lintel + .2, y0 + h); continue; }
       post(d, .16, y0, y0 + h);
@@ -295,19 +296,21 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
   // gaps [distance along, width]; rail = 1 or -1 puts a backing rail on the left or the right of the line
   const logs = [];
   function logWall(x1, z1, x2, z2, h, y0, gaps = [], rail = 0) {
-    const L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L, n = Math.max(1, Math.round(L / .33)), Y = typeof y0 === "function" ? y0 : () => y0;
+    const L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L, n = Math.max(1, Math.round(L / .27)), Y = typeof y0 === "function" ? y0 : () => y0;
     const inGap = (d) => gaps.some(([c, w]) => Math.abs(d - c) < w / 2);
     let run = null; const runs = [];
     for (let i = 0; i < n; i++) {
       const d = (i + .5) * L / n;
       if (inGap(d)) { run = null; continue; }
-      const x = x1 + ux * d, z = z1 + uz * d; logs.push([x, Y(x, z) - .35, z, .15 + R() * .035, h + .35 + (R() - .5) * .3]);
+      const x = x1 + ux * d, z = z1 + uz * d; logs.push([x, Y(x, z) - .35, z, .16 + R() * .03, h + .35 + (R() - .5) * .3]);
       if (!run) { run = [d, d]; runs.push(run); } run[1] = d;
     }
     runs.forEach(([a, b]) => {
       a -= L / n / 2; b += L / n / 2;
       const ax = x1 + ux * a, az = z1 + uz * a, bx = x1 + ux * b, bz = z1 + uz * b, yb = Math.min(Y(ax, az), Y(bx, bz));
       walls.push([ax, az, bx, bz, .2, yb, yb + h]);
+      // the logs stand closer than their width, and a core of boards runs inside them, so no light shows between (Ifan: no gaps)
+      { const ry = -Math.atan2(uz, ux), ya = Math.max(Y(ax, az), Y(bx, bz)) - .3; bblock(b - a - .1, yb + h - .5 - ya, .1, M.darkwood, (ax + bx) / 2, (ya + yb + h - .5) / 2, (az + bz) / 2, ry); }
       if (rail) { const nx = -uz * rail * .24, nz = ux * rail * .24, ry = -Math.atan2(uz, ux); [.25, .62].forEach((f) => bblock(b - a, .14, .1, M.oak, (ax + bx) / 2 + nx, yb + h * f, (az + bz) / 2 + nz, ry)); }
     });
   }
@@ -320,12 +323,13 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
     if (solid) walls.push([x1, z1, x2, z2, t / 2, y0, y0 + h]);
   }
   // a line of wall with gaps: gaps are [distance along, width]; a lintel closes the gap above that height
+  // (the wall over a door fills the gap exactly: overlapping the wall either side put two faces in one plane, and they flickered)
   function wallLine(x1, z1, x2, z2, h, t, mat, gaps = [], y0 = 0, lintel = 0) {
     const L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L;
     let at = 0;
     gaps.slice().sort((a, b) => a[0] - b[0]).forEach(([c, w]) => {
       if (c - w / 2 > at) wallSeg(x1 + ux * at, z1 + uz * at, x1 + ux * (c - w / 2), z1 + uz * (c - w / 2), h, t, mat, y0);
-      if (lintel) { block(w + .1, h - lintel, t, mat, x1 + ux * c, y0 + lintel + (h - lintel) / 2, z1 + uz * c, -Math.atan2(uz, ux)); heads.push([x1 + ux * c, z1 + uz * c, y0, y0 + lintel]); }
+      if (lintel) { block(w, h - lintel, t, mat, x1 + ux * c, y0 + lintel + (h - lintel) / 2, z1 + uz * c, -Math.atan2(uz, ux)); heads.push([x1 + ux * c, z1 + uz * c, y0, y0 + lintel]); }
       at = c + w / 2;
     });
     if (L > at) wallSeg(x1 + ux * at, z1 + uz * at, x2, z2, h, t, mat, y0);
@@ -645,6 +649,211 @@ if (diffuseColor.a < alphaTest) discard;`);
       for (let q = 0; q < 4; q++) { const qx = q % 2, qy = q >> 1, bg = cols[(qx + qy) % 2], fg = cols[(qx + qy + 1) % 2]; c.fillStyle = bg; c.fillRect(qx * h, qy * h, h, h); lionPassant(c, qx * h + h / 2 + h * .025, qy * h + h / 2 + h * .015, h / 136, fg, bg); }
       for (let i = 0; i < size * 18; i++) { c.fillStyle = `rgba(0,0,0,${R() * .06})`; c.fillRect(R() * s, R() * s, 1, 2); }   // the weave
     });
+  }
+
+  // ---------- heraldry: the true arms of each court's house, painted on a shield and worked on a cloth hanging in folds ----------
+  // a lion rampant: standing on the sinister hind foot, facing dexter (to the left), the fore paws raised, the tail curled up; about 120 by 160
+  function lionRampant(c, cx, cy, k, fg) {
+    c.save(); c.translate(cx, cy); c.scale(k, k); c.fillStyle = fg; c.strokeStyle = fg; c.lineCap = "round"; c.lineJoin = "round";
+    const leg = (pts, w0, w1) => { for (let i = 0; i < pts.length - 1; i++) { const t = i / (pts.length - 1); c.lineWidth = w0 + (w1 - w0) * t; c.beginPath(); c.moveTo(...pts[i]); c.lineTo(...pts[i + 1]); c.stroke(); } };
+    const claws = (x, y, a) => { c.lineWidth = 2.2; for (let i = -1; i <= 1; i++) { const b = a + i * .5; c.beginPath(); c.moveTo(x, y); c.quadraticCurveTo(x + Math.cos(b) * 7, y + Math.sin(b) * 7, x + Math.cos(b + .5) * 10, y + Math.sin(b + .5) * 10); c.stroke(); } };
+    // the tail: up from the rump in an S, ending in a tuft
+    c.lineWidth = 5; c.beginPath(); c.moveTo(16, 34); c.bezierCurveTo(44, 30, 46, 0, 32, -14); c.bezierCurveTo(22, -26, 34, -44, 44, -46); c.stroke();
+    c.beginPath(); c.moveTo(42, -44); c.quadraticCurveTo(56, -58, 50, -66); c.quadraticCurveTo(46, -56, 40, -60); c.quadraticCurveTo(44, -52, 36, -50); c.closePath(); c.fill();
+    // the body, upright: deep chest above, narrow waist, the haunch below
+    c.beginPath(); c.moveTo(-20, -30); c.bezierCurveTo(-4, -40, 12, -24, 10, -6); c.bezierCurveTo(8, 8, 22, 22, 20, 38); c.bezierCurveTo(16, 50, 0, 50, -4, 38);
+    c.bezierCurveTo(-8, 24, -10, 10, -16, 0); c.bezierCurveTo(-24, -12, -28, -24, -20, -30); c.fill();
+    // the legs: the sinister hind leg on the ground, the dexter hind leg striking forward, both fore legs raised
+    leg([[10, 36], [14, 56], [6, 70], [-6, 74]], 15, 7); claws(-8, 74, Math.PI * .95);
+    leg([[-2, 34], [-20, 42], [-26, 56], [-38, 60]], 14, 7); claws(-40, 60, Math.PI * .9);
+    leg([[-14, -18], [-34, -30], [-40, -48], [-50, -56]], 12, 6.5); claws(-52, -58, Math.PI * 1.2);
+    leg([[-12, -6], [-34, -6], [-44, -18], [-56, -20]], 11, 6.5); claws(-58, -20, Math.PI * 1.05);
+    // the head with its mane, in profile looking to the left, the tongue out
+    const mx = -22, my = -44; c.beginPath();
+    for (let i = 0; i <= 26; i++) { const a = i / 26 * Math.PI * 2, r = i % 2 ? 13 : 20; c.lineTo(mx + 3 + Math.cos(a) * r, my + Math.sin(a) * r); } c.closePath(); c.fill();
+    c.beginPath(); c.moveTo(mx - 4, my - 10); c.lineTo(mx - 24, my - 4); c.lineTo(mx - 24, my + 2); c.lineTo(mx - 10, my + 4); c.lineTo(mx - 22, my + 8); c.lineTo(mx - 6, my + 12); c.closePath(); c.fill();   // the muzzle and the open jaw
+    c.beginPath(); c.moveTo(mx + 2, my - 14); c.lineTo(mx + 4, my - 26); c.lineTo(mx + 10, my - 14); c.closePath(); c.fill();   // the ear
+    c.restore();
+  }
+  // the outline of a heater shield, as points round it, from the top dexter corner
+  function shieldPts(x, y, w, h, n = 24) {
+    const P = [[x, y], [x + w, y]], q = (A, C, B, t) => [(1 - t) * (1 - t) * A[0] + 2 * (1 - t) * t * C[0] + t * t * B[0], (1 - t) * (1 - t) * A[1] + 2 * (1 - t) * t * C[1] + t * t * B[1]];
+    for (let i = 0; i <= n; i++) P.push(q([x + w, y + h * .42], [x + w, y + h * .86], [x + w / 2, y + h], i / n));
+    for (let i = 1; i <= n; i++) P.push(q([x + w / 2, y + h], [x, y + h * .86], [x, y + h * .42], i / n));
+    return P;
+  }
+  const pathOf = (c, P) => { c.beginPath(); P.forEach(([a, b], i) => (i ? c.lineTo(a, b) : c.moveTo(a, b))); c.closePath(); };
+  const OR = "#d4a531", GU = "#a8241c";
+  // the arms, on a shield at (x, y), w wide and h high:
+  //   gwynedd:    quarterly or and gules, four lions passant guardant counterchanged (Llywelyn ab Iorwerth and his house)
+  //   deheubarth: gules, a lion rampant or within a bordure indented or (the Lord Rhys and the house of Dinefwr)
+  //   powys:      argent, a lion rampant sable (the black lion of Powys Fadog, the house of Owain Glyndŵr's father, lords of Glyndyfrdwy and Cynllaith)
+  function shield(c, kind, x, y, w, h) {
+    const P = shieldPts(x, y, w, h);
+    c.save(); pathOf(c, P); c.clip();
+    if (kind === "gwynedd") {
+      const cols = [OR, GU];
+      for (let q = 0; q < 4; q++) { const qx = q % 2, qy = q >> 1, bg = cols[(qx + qy) % 2], fg = cols[(qx + qy + 1) % 2]; c.fillStyle = bg; c.fillRect(x + qx * w / 2, y + qy * h / 2, w / 2 + 1, h / 2 + 1); lionPassant(c, x + qx * w / 2 + w / 4 + w * .01, y + qy * h / 2 + h * (qy ? .19 : .26), w / 2 / 150, fg, bg); }
+    } else if (kind === "deheubarth") {
+      c.fillStyle = OR; c.fillRect(x, y, w, h);
+      const b = w * .1, I = shieldPts(x + b, y + b, w - 2 * b, h - 2 * b * 1.1);
+      c.fillStyle = GU; pathOf(c, I); c.fill();
+      // the indenting: gold teeth along the inner edge of the bordure, pointing in
+      c.fillStyle = OR; const cxm = x + w / 2, cym = y + h * .45;
+      for (let i = 0; i < I.length; i++) { const [a0, b0] = I[i], [a1, b1] = I[(i + 1) % I.length], L = Math.hypot(a1 - a0, b1 - b0); const m = Math.max(1, Math.round(L / (w * .07)));
+        for (let j = 0; j < m; j++) { const t0 = j / m, t1 = (j + 1) / m, p0 = [a0 + (a1 - a0) * t0, b0 + (b1 - b0) * t0], p1 = [a0 + (a1 - a0) * t1, b0 + (b1 - b0) * t1], mx2 = (p0[0] + p1[0]) / 2, my2 = (p0[1] + p1[1]) / 2, dd = Math.hypot(cxm - mx2, cym - my2) || 1;
+          c.beginPath(); c.moveTo(p0[0] - (cxm - p0[0]) * .01, p0[1] - (cym - p0[1]) * .01); c.lineTo(mx2 + (cxm - mx2) / dd * w * .045, my2 + (cym - my2) / dd * w * .045); c.lineTo(p1[0] - (cxm - p1[0]) * .01, p1[1] - (cym - p1[1]) * .01); c.closePath(); c.fill(); } }
+      lionRampant(c, x + w * .54, y + h * .46, w * .0052, OR);
+    } else {
+      c.fillStyle = "#e9e5db"; c.fillRect(x, y, w, h);
+      lionRampant(c, x + w * .54, y + h * .45, w * .0062, "#1d1b19");
+    }
+    c.restore();
+    // the shield's painted edge and a little shading, as on a real one
+    c.save(); pathOf(c, P); c.lineWidth = w * .018; c.strokeStyle = "rgba(40,24,10,.75)"; c.stroke();
+    const sh = c.createLinearGradient(x, y, x + w, y + h); sh.addColorStop(0, "rgba(255,255,255,.10)"); sh.addColorStop(1, "rgba(0,0,0,.18)"); c.clip(); c.fillStyle = sh; c.fillRect(x, y, w, h); c.restore();
+  }
+  // a hanging of wool cloth, aw by ah in proportion: a plain ground of the house's colour, a gold braid round it, the
+  // shield of arms in the middle (or n shields in a row on a long one), a fringe at the foot, the weave over all
+  const armsCache = new Map();
+  function armsCloth(kind, ground, aw = 1, ah = 1, n = 1) {
+    const key = [kind, ground, aw, ah, n].join(); if (armsCache.has(key)) return armsCache.get(key);
+    const H = 512, W = Math.round(Math.min(2048, H * aw / ah)), cv2 = document.createElement("canvas"); cv2.width = W; cv2.height = H; const c = cv2.getContext("2d");
+    c.fillStyle = ground; c.fillRect(0, 0, W, H);
+    for (let i = 0; i < W * 6; i++) { c.fillStyle = `rgba(${R() < .5 ? "255,255,255" : "0,0,0"},${R() * .05})`; c.fillRect(R() * W, R() * H, 1, 2 + R() * 3); }
+    const br = H * .045; c.strokeStyle = "#c79b34"; c.lineWidth = br; c.strokeRect(br * 1.2, br * 1.2, W - br * 2.4, H - br * 4.2);
+    c.strokeStyle = "rgba(90,60,20,.6)"; c.lineWidth = 2; c.strokeRect(br * .7, br * .7, W - br * 1.4, H - br * 3.2); c.strokeRect(br * 1.7, br * 1.7, W - br * 3.4, H - br * 5.2);
+    for (let x = 0; x < W; x += 6) { c.fillStyle = R() < .5 ? "#b88a2a" : "#8e6a22"; c.fillRect(x, H - br * 1.6, 3, br * 1.6); }   // the fringe
+    const sh = H * .66, sw = sh * .8, gap = (W - n * sw) / (n + 1);
+    for (let i = 0; i < n; i++) shield(c, kind, gap + i * (sw + gap), H * .12, sw, sh);
+    for (let i = 0; i < W * 10; i++) { c.fillStyle = `rgba(0,0,0,${R() * .07})`; c.fillRect(R() * W, R() * H, 1, 2); }   // the weave
+    const t = new THREE.CanvasTexture(cv2); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = aniso; armsCache.set(key, t); return t;
+  }
+  // hang a cloth of arms on a wall: (x, y, z) its middle, facing along ry (its face looks to +z turned by ry), w by h,
+  // in soft vertical folds, from an oak rod on two iron hooks
+  function armsHanging(x, y, z, ry, w, h, kind, ground = "#2f5a34", n = 0) {
+    n = n || Math.max(1, Math.round(w / h / 1.1));
+    const g = new THREE.PlaneGeometry(w, h, Math.max(24, Math.round(w * 22)), 6), p = g.attributes.position, folds = Math.max(3, Math.round(w / .32));
+    for (let i = 0; i < p.count; i++) { const u = (p.getX(i) / w + .5), v = (p.getY(i) / h + .5); p.setZ(i, .04 + .035 * Math.sin(u * folds * Math.PI * 2) * (.55 + .45 * (1 - v)) + .02 * (1 - v)); }
+    g.computeVertexNormals();
+    const m = new THREE.Mesh(g, new THREE.MeshStandardMaterial({ map: armsCloth(kind, ground, w, h, n), roughness: .95, side: THREE.DoubleSide }));
+    m.position.set(x, y, z); m.rotation.y = ry; m.castShadow = m.receiveShadow = true; scene.add(m);
+    const nx = Math.sin(ry), nz = Math.cos(ry), rod = new THREE.Mesh(new THREE.CylinderGeometry(.025, .025, w + .16, 8), M.oak);
+    rod.position.set(x + nx * .05, y + h / 2 + .01, z + nz * .05); rod.rotation.set(0, ry, Math.PI / 2); scene.add(rod);
+    return m;
+  }
+
+  // ---------- a well: a round head of stone on the ground, a shaft going down, water in it, two posts on the head
+  // carrying a windlass with its rope and bucket, and a little roof. G(x, z) is the ground; ry turns it ----------
+  const wellWater = new THREE.MeshStandardMaterial({ color: 0x0d1513, roughness: .04, metalness: 0 });
+  wellWater.userData.water = true; wellWater.userData.env = .9;
+  function well(wx, wz, G, ry = 0, RO = 1.0, mat = null) {
+    mat = mat || M.rubble; const RI = RO - .3, ts = (mat.userData && mat.userData.ts) || 1.15;
+    const ring = []; for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; ring.push(G(wx + Math.cos(a) * RO, wz + Math.sin(a) * RO)); }
+    const inner = []; for (let i = 0; i < 8; i++) { const a = i / 8 * Math.PI * 2; inner.push(G(wx + Math.cos(a) * RI * .8, wz + Math.sin(a) * RI * .8)); } inner.push(G(wx, wz));
+    const gHi = Math.max(...ring), foot = Math.min(...ring) - .35, top = gHi + .75, wet = Math.max(...inner) + .06;
+    const tube = (r, y0, h, facingIn) => { const g = new THREE.CylinderGeometry(r, r, h, 28, 1, true), uv = g.attributes.uv;
+      if (facingIn) { const ix = g.index.array, nn = g.attributes.normal; for (let i = 0; i < ix.length; i += 3) { const t = ix[i]; ix[i] = ix[i + 2]; ix[i + 2] = t; } for (let i = 0; i < nn.count; i++) nn.setXYZ(i, -nn.getX(i), -nn.getY(i), -nn.getZ(i)); }
+      for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * 2 * Math.PI * r / ts, uv.getY(i) * h / ts);
+      const m = new THREE.Mesh(g, mat); m.position.set(wx, y0 + h / 2, wz); m.castShadow = !facingIn; m.receiveShadow = true; scene.add(m); return m; };
+    tube(RO, foot, top - foot, false);                 // the outside of the head, sunk into the ground all round
+    tube(RI, wet - .05, top - wet + .05, true);        // the shaft's stones, facing in, down to the water
+    { const g = new THREE.RingGeometry(RI, RO + .04, 28, 1), p2 = g.attributes.position, uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, p2.getX(i) / ts, p2.getY(i) / ts);   // the coping
+      const m = new THREE.Mesh(g, mat); m.rotation.x = -Math.PI / 2; m.position.set(wx, top, wz); m.receiveShadow = true; scene.add(m); }
+    { const w = new THREE.Mesh(new THREE.CircleGeometry(RI + .01, 28), wellWater); w.rotation.x = -Math.PI / 2; w.position.set(wx, wet, wz); scene.add(w); }   // the water, dark, the sky in it
+    // the posts stand on the head, in the middle of its thickness; the windlass between them, its rope down to the bucket
+    const pr = RO - .15, yr = top + 1.7, ux = Math.cos(ry), uz = -Math.sin(ry);
+    [-1, 1].forEach((k) => { bblock(.16, yr - top + .02, .16, M.oak, wx + ux * k * pr, (yr + top) / 2, wz + uz * k * pr, ry); bblock(.42, .1, .24, M.oak, wx + ux * k * pr, top + .05, wz + uz * k * pr, ry + Math.PI / 2); });
+    { const wl = new THREE.Mesh(new THREE.CylinderGeometry(.09, .09, 2 * pr - .1, 10), M.oak); wl.position.set(wx, top + .95, wz); wl.rotation.set(0, ry, Math.PI / 2); wl.castShadow = true; scene.add(wl);
+      bblock(.05, .35, .05, M.iron, wx + ux * (pr + .14), top + .95 - .17, wz + uz * (pr + .14), ry); bblock(.05, .05, .2, M.iron, wx + ux * (pr + .14), top + .78, wz + uz * (pr + .14) , ry);   // the crank
+      const rope = new THREE.Mesh(new THREE.CylinderGeometry(.012, .012, .55, 5), M.wood); rope.position.set(wx, top + .66, wz); scene.add(rope);
+      const bk = new THREE.Mesh(new THREE.CylinderGeometry(.17, .14, .3, 12), M.darkwood); bk.position.set(wx, top + .25, wz); bk.castShadow = true; scene.add(bk);
+      bblock(.36, .03, .03, M.iron, wx, top + .4, wz, ry); }
+    // the little roof: two boarded slopes on a ridge across the posts
+    bblock(2 * pr + .5, .1, .12, M.oak, wx, yr + .05, wz, ry);
+    [-1, 1].forEach((s) => { const vx = -uz * s, vz = ux * s, b = new THREE.Mesh(boxGeo(2 * pr + .6, .05, .95, M.boards), M.boards); b.position.set(wx + vx * .38, yr + .02, wz + vz * .38); b.rotation.set(0, ry, 0); b.rotateX(s * .62); b.castShadow = true; scene.add(b); });
+    posts.push([wx, wz, RO + .05]);
+    return { top, wet };
+  }
+
+  // ---------- a cart of the court: two spoked wheels on an oak axle, a boarded bed with rails, shafts resting on the ground ----------
+  function cart(cx, cz, ry, G) {
+    const grp = new THREE.Group(), WR = .62, ax = .15;
+    const wy = Math.min(G(...along(cx, cz, ry, ax, -.86)), G(...along(cx, cz, ry, ax, .86))) + WR - .03;   // the axle's height: the lower wheel on the ground
+    grp.position.set(cx, wy, cz); grp.rotation.y = ry; scene.add(grp);
+    const put = (m, x, y, z) => { m.position.set(x, y, z); grp.add(m); return m; };
+    put(cyl(.06, .06, 1.95, M.oak, 0, 0, 0, 8), ax, 0, 0).rotation.x = Math.PI / 2;   // the axle, right through both hubs
+    [-1, 1].forEach((k) => { const w = new THREE.Group(); put(w, ax, 0, k * .86);   // each wheel: the felloes, an iron tyre, a hub, twelve spokes
+      const rim = new THREE.Mesh(new THREE.TorusGeometry(WR - .06, .055, 6, 28), M.darkwood); rim.castShadow = true; w.add(rim);
+      const tyre = new THREE.Mesh(new THREE.TorusGeometry(WR - .01, .018, 4, 32), M.iron); w.add(tyre);
+      const hub = new THREE.Mesh(new THREE.CylinderGeometry(.11, .12, .3, 10), M.darkwood); hub.rotation.x = Math.PI / 2; hub.castShadow = true; w.add(hub);
+      for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2, sp = new THREE.Mesh(new THREE.BoxGeometry(.035, WR - .14, .045), M.oak); sp.position.set(Math.cos(a) * (WR / 2), Math.sin(a) * (WR / 2), 0); sp.rotation.z = a - Math.PI / 2; sp.castShadow = true; w.add(sp); } });
+    const tilt = Math.atan2(WR - .1, 2.6);   // at rest it tips forward onto its shafts
+    const bed = new THREE.Group(); put(bed, ax, .1, 0); bed.rotation.z = tilt;
+    const bx = (w, h, d, mat, x, y, z) => { const m = new THREE.Mesh(boxGeo(w, h, d, mat), mat); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; bed.add(m); return m; };
+    [-1, 1].forEach((k) => { bx(2.6, .12, .12, M.oak, -.3, 0, k * .6); bx(3.1, .08, .08, M.oak, -1.5, -.02, k * .55); });   // side beams, and the shafts going on forward
+    [-1.4, -.5, .4, .9].forEach((x) => bx(.1, .08, 1.3, M.oak, x, .1, 0));
+    bx(2.5, .05, 1.36, M.boards, -.3, .165, 0);
+    for (let i = 0; i < 6; i++) [-1, 1].forEach((k) => bx(.06, .45, .06, M.oak, -1.45 + i * .46, .4, k * .65));
+    [-1, 1].forEach((k) => [.35, .6].forEach((hh) => bx(2.5, .06, .05, M.oak, -.3, hh, k * .66)));
+    posts.push([cx, cz, 1.4]);
+  }
+
+  // ---------- door leaves: two oak leaves of upright boards on ledges, with iron straps, hung in an opening w wide and
+  // h high to the springing (with a round head of radius w/2 above if arch), (cx, y, cz) the middle of its foot on the face
+  // they hang from; (ax, az) along that face, (nx, nz) the way they open; open 0 (shut) to 1 (swung back to the wall) ----------
+  function doorLeaves(cx, y, cz, ax, az, nx, nz, w, h, arch = false, open = .92, t = .1) {
+    const lw = w / 2 - .01, sh = new THREE.Shape();
+    sh.moveTo(0, 0); sh.lineTo(lw, 0);
+    if (arch) { sh.lineTo(lw, h + w / 2 - .02); sh.absarc(w / 2, h, w / 2 - .02, Math.PI / 2, Math.PI, false); } else { sh.lineTo(lw, h); sh.lineTo(0, h); }
+    sh.lineTo(0, 0);
+    const g = new THREE.ExtrudeGeometry(sh, { depth: t, bevelEnabled: false }); g.translate(0, 0, -t / 2);
+    [-1, 1].forEach((k) => {
+      const hx = cx + ax * k * w / 2 + nx * (t / 2 + .02), hz = cz + az * k * w / 2 + nz * (t / 2 + .02);
+      const a0 = Math.atan2(-az * -k, ax * -k), a1 = Math.atan2(-(nz * .97 - k * az * .24), nx * .97 - k * ax * .24);
+      let d = a1 - a0; while (d > Math.PI) d -= 2 * Math.PI; while (d < -Math.PI) d += 2 * Math.PI;
+      const grp = new THREE.Group(); grp.position.set(hx, y, hz); grp.rotation.y = a0 + d * open; scene.add(grp);
+      const m = new THREE.Mesh(g, M.boards); m.castShadow = m.receiveShadow = true; grp.add(m);
+      [.35, h * .5, h - .25].forEach((v) => [-1, 1].forEach((s) => { const st = new THREE.Mesh(new THREE.BoxGeometry(lw * .94, .06, .015), M.iron); st.position.set(lw * .48, v, s * (t / 2 + .008)); grp.add(st); }));
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(.07, .012, 5, 12), M.iron); ring.position.set(lw - .14, h * .45, -(t / 2 + .02)); grp.add(ring);
+    });
+  }
+
+  // ---------- a river: samples down its course [x, z, ux, uz, half width, water height]; the water flows down the line
+  // (ripples drawn out along the current), dark where it is deep; wet earth and stones along the edges, reeds in the
+  // shallows and boulders in the stream near the court (within near of o) ----------
+  const riverM = new THREE.MeshStandardMaterial({ color: 0x1f2e2b, roughness: .06, metalness: 0, transparent: true, opacity: .95 });
+  riverM.userData.water = true; riverM.userData.flow = true; riverM.userData.env = .65;
+  const wetM = new THREE.MeshStandardMaterial({ color: 0xffffff, vertexColors: true, transparent: true, depthWrite: false, roughness: .5 });   // dark and wet at the water, fading out up the bank
+  const pebM = new THREE.MeshStandardMaterial({ color: 0x5e5a51, roughness: .45, flatShading: true });
+  const reedM = new THREE.MeshStandardMaterial({ color: 0x6d7a3c, roughness: .8, side: THREE.DoubleSide });
+  function river(S2, G, o = {}) {
+    const near = o.near || 450, ox = o.x || 0, oz = o.z || 0, P = [], F = [], I = [], B = [], BC = [], BI = [], sg = S2[0][5] >= S2[S2.length - 1][5] ? 1 : -1;   // it flows downhill
+    S2.forEach(([x, z, ux, uz, hw, y], k) => {
+      P.push(x + uz * hw, y, z - ux * hw, x - uz * hw, y, z + ux * hw); F.push(ux * sg, uz * sg, ux * sg, uz * sg);
+      if (k) { const a = (k - 1) * 2; I.push(a, a + 1, a + 2, a + 1, a + 3, a + 2); }
+      // the wet bank each side: from under the water's edge up over the ground a metre and a half
+      [1, -1].forEach((s) => { const px = uz * s, pz = -ux * s, e0 = hw - .4, e2 = hw + 1.6, xm = x + px * (hw + .5), zm = z + pz * (hw + .5);
+        B.push(x + px * e0, y - .12, z + pz * e0, xm, Math.max(G(xm, zm), y - .1) + .04, zm, x + px * e2, G(x + px * e2, z + pz * e2) + .05, z + pz * e2); BC.push(.24, .2, .16, 1, .27, .23, .18, .75, .3, .27, .2, 0); });
+      if (k) { const b0 = (k - 1) * 6, b1 = k * 6; for (const off of [0, 3]) { const a = b0 + off, b = b1 + off; BI.push(a, b, a + 1, a + 1, b, b + 1, a + 1, b + 1, a + 2, a + 2, b + 1, b + 2); } }
+    });
+    const rg = new THREE.BufferGeometry(); rg.setAttribute("position", new THREE.Float32BufferAttribute(P, 3)); rg.setAttribute("flow", new THREE.Float32BufferAttribute(F, 2)); rg.setIndex(I); rg.computeVertexNormals();
+    const wm = new THREE.Mesh(rg, riverM); wm.receiveShadow = true; riverM.polygonOffset = true; riverM.polygonOffsetFactor = -2; scene.add(wm);
+    const bg = new THREE.BufferGeometry(); bg.setAttribute("position", new THREE.Float32BufferAttribute(B, 3)); bg.setAttribute("color", new THREE.Float32BufferAttribute(BC, 4)); bg.setIndex(BI); bg.computeVertexNormals();
+    const bm = new THREE.Mesh(bg, wetM); bm.receiveShadow = true; wetM.polygonOffset = true; wetM.polygonOffsetFactor = -1; wetM.side = THREE.DoubleSide; scene.add(bm);
+    // stones along the edges, half in the water; reeds in clumps in the shallows; a few boulders out in the stream
+    const st = [], rd = [], geoS = new THREE.IcosahedronGeometry(1, 1);
+    S2.forEach(([x, z, ux, uz, hw, y]) => { if (Math.hypot(x - ox, z - oz) > near) return;
+      for (let i = 0; i < 6; i++) { const s = R() < .5 ? 1 : -1, d = hw - .6 + R() * 1.4, al = (R() - .5) * 8, px = x + ux * al + uz * s * d, pz = z + uz * al - ux * s * d, r = .12 + R() * .3;
+        st.push([px, Math.min(G(px, pz), y - .05) + r * .25, pz, r]); }
+      if (R() < .35) { const al = (R() - .5) * 8, d = (R() - .5) * hw * 1.2, px = x + ux * al + uz * d, pz = z + uz * al - ux * d, r = .35 + R() * .45; st.push([px, Math.min(G(px, pz), y - .3) + r * .3, pz, r]); }
+      if (R() < .55) { const s = R() < .5 ? 1 : -1, d = hw - .2 - R() * .9, al = (R() - .5) * 8, cx = x + ux * al + uz * s * d, cz = z + uz * al - ux * s * d;
+        for (let j = 0; j < 14; j++) { const a = R() * 6.3, rr = R() * .5; rd.push([cx + Math.cos(a) * rr, y - .3, cz + Math.sin(a) * rr, .9 + R() * .9]); } } });
+    const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), e = new THREE.Euler(), v = new THREE.Vector3(), sc = new THREE.Vector3();
+    if (st.length) { const im = new THREE.InstancedMesh(geoS, pebM, st.length); st.forEach(([x, y, z, r], i) => { im.setMatrixAt(i, m4.compose(v.set(x, y, z), q.setFromEuler(e.set(R() * 3, R() * 3, R() * 3)), sc.set(r * (1 + R() * .5), r * (.45 + R() * .3), r))); }); im.castShadow = im.receiveShadow = true; scene.add(im); }
+    if (rd.length) { const cg = new THREE.ConeGeometry(.018, 1, 3, 1, true); cg.translate(0, .5, 0); const im = new THREE.InstancedMesh(cg, reedM, rd.length);
+      rd.forEach(([x, y, z, h], i) => im.setMatrixAt(i, m4.compose(v.set(x, y, z), q.setFromEuler(e.set((R() - .5) * .3, R() * 6, (R() - .5) * .3)), sc.set(1, h, 1)))); scene.add(im); }
+    return wm;
   }
 
   // smoke from a hearth or chimney: soft wisps that rise, spread, drift with the wind and thin out
@@ -1023,7 +1232,7 @@ gl_FragColor=vec4(c,1.);}`,
     const o = new THREE.BufferGeometry(); o.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3)); o.setIndex(idx); o.computeVertexNormals(); return o;
   }
 
-  const K = { rocks, surfaceY, noBeasts: !!FOLK.none, THREE, scene, M, R, tex, hanging, gwyneddArms, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, deer, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, cottage, FL, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
+  const K = { rocks, surfaceY, noBeasts: !!FOLK.none, THREE, scene, M, R, tex, hanging, gwyneddArms, armsCloth, armsHanging, shield, well, cart, doorLeaves, river, add, limb, ball, mtxF, person, walker, horse, hound, sheep, cow, goose, deer, DYE, block, bblock, cyl, wallSeg, wallLine, framed, framedBox, logWall, table, bench, along, roof, cottage, FL, trees, fire, smoke, walls, posts, anim, ground, floor, small, reduce, smooth };
   S.build(K);
   growTrees();
   // draw the gathered pieces: one mesh for each material, and one instanced mesh for all the palisade logs
@@ -1395,10 +1604,18 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
   for (int i = 0; i < 5; i++) { float fi = float(i), an = fi * 2.13 + .4; vec2 d = vec2(cos(an), sin(an)); float k = .45 + fi * .62; g += d * cos(dot(d, ww.xz) * k + ctime * (1.1 + fi * .37) + fi * 1.7) * (.055 / (1. + fi * .8)); }
   g *= smoothstep(260., 15., length(vViewPosition));
   normal = normalize((viewMatrix * vec4(normalize(vec3(-g.x, 1., -g.y)), 0.)).xyz); }`);
+          // a river: ripples drawn out along the current and carried down it, finer near, so the water is seen to flow
+          if (m.userData.flow) {
+            sh.vertexShader = "attribute vec2 flow;\nvarying vec2 vFlow;\n" + sh.vertexShader.replace("#include <begin_vertex>", "#include <begin_vertex>\nvFlow = flow;");
+            fs = "varying vec2 vFlow;\n" + fs.replace("normal = normalize((viewMatrix * vec4(normalize(vec3(-g.x, 1., -g.y)), 0.)).xyz); }", `{ vec2 f = normalize(vFlow + vec2(1e-4)), nn = vec2(-f.y, f.x); float fd = smoothstep(120., 4., length(vViewPosition));
+  for (int j = 0; j < 2; j++) { float sc = j == 0 ? 1. : 2.7; vec2 q = vec2(dot(ww.xz, nn) * 1.1, dot(ww.xz, f) * .32 - ctime * (1.3 + float(j) * .6)) * sc; float e = .12;
+    float n0 = csN(q), nx = csN(q + vec2(e, 0.)), ny = csN(q + vec2(0., e)); g += (nn * (nx - n0) + f * (ny - n0)) / e * (.05 / sc) * fd; } }
+  normal = normalize((viewMatrix * vec4(normalize(vec3(-g.x, 1., -g.y)), 0.)).xyz); }`);
+          }
           sh.fragmentShader = CSH + fs.replace("#include <lights_fragment_begin>", "float cmask = cloudShade(-vViewPosition), csh = 1. - .72 * cmask;\n" + LB)
             .replace("#include <aomap_fragment>", "reflectedLight.indirectDiffuse *= 1. - .3 * cmask; reflectedLight.indirectSpecular *= 1. - .3 * cmask;\n#include <aomap_fragment>");
         };
-        m.customProgramCacheKey = () => key + "|cs" + (wet ? "w" : "");
+        m.customProgramCacheKey = () => key + "|cs" + (wet ? "w" : "") + (m.userData.flow ? "f" : "");
         m.needsUpdate = true;
       }
     });
