@@ -179,7 +179,7 @@ LONG["llangeitho"] = dict(
         "## Leaping for joy",
         "The strongest revival came in 1762, with singing, rejoicing and leaping for joy, and William Williams Pantycelyn wrote in its defence. Rowland’s influence reached the young Thomas Charles of Bala, whom he called ‘the Lord’s gift to the North’ in 1785.[[cite:g06-tci-1762,g78-james-giftnorth,pv-charles-dwb]]",
         "## Visiting",
-        "Rowland lies in the village, and in front of Capel Gwynfil stands his marble statue of 1883 by Edward Griffiths of Chester. Nearby is the mansion of Cwrt Mawr, where J. H. Davies gathered the Cwrtmawr Manuscripts, now in the National Library of Wales.[[cite:lp-llangeitho-cy,ag-lb-rowland]]",
+        "Rowland lies in the village, and in front of Capel Gwynfil stands his marble statue of 1883 by Edward Griffiths of Chester. Nearby is Cwrt Mawr, birthplace of the peace campaigner Annie Hughes Griffiths, and the Cwrtmawr Manuscripts gathered by J. H. Davies are now in the National Library of Wales.[[cite:pt-rowland-dwb,ag-lb-rowland,pm-ahg-dwb,g78-nlw-cwrtmawr]]",
     ],
     cy=[
         "Saif Llangeitho yng Ngheredigion, ger Tregaron. Yn y 18fed ganrif hon oedd calon y diwygiad Methodistaidd yng Nghymru, a thyrrai pobl yn eu miloedd o bob rhan o’r wlad i wrando ar Daniel Rowland yn pregethu.[[cite:pt-rowland-dwb,g06-cadw-lb-gwynfil]]",
@@ -197,7 +197,7 @@ LONG["llangeitho"] = dict(
         "## Neidio o lawenydd",
         "Daeth y diwygiad cryfaf yn 1762, â chanu, gorfoleddu a neidio o lawenydd, ac ysgrifennodd William Williams Pantycelyn i’w amddiffyn. Cyrhaeddodd dylanwad Rowland y Thomas Charles ifanc o’r Bala, a alwodd yn ‘rhodd yr Arglwydd i’r Gogledd’ yn 1785.[[cite:g06-tci-1762,g78-james-giftnorth,pv-charles-dwb]]",
         "## Ymweld",
-        "Mae Rowland yn gorwedd yn y pentref, ac o flaen Capel Gwynfil saif ei gerflun marmor o 1883 gan Edward Griffiths o Gaer. Gerllaw mae plasdy’r Cwrt Mawr, lle casglodd J. H. Davies Lawysgrifau Cwrtmawr, sydd bellach yn Llyfrgell Genedlaethol Cymru.[[cite:lp-llangeitho-cy,ag-lb-rowland]]",
+        "Mae Rowland yn gorwedd yn y pentref, ac o flaen Capel Gwynfil saif ei gerflun marmor o 1883 gan Edward Griffiths o Gaer. Gerllaw mae’r Cwrt Mawr, man geni’r ymgyrchydd heddwch Annie Hughes Griffiths, ac mae Llawysgrifau Cwrtmawr, a gasglwyd gan J. H. Davies, bellach yn Llyfrgell Genedlaethol Cymru.[[cite:pt-rowland-dwb,ag-lb-rowland,pm-ahg-dwb,g78-nlw-cwrtmawr]]",
     ],
 )
 

@@ -17,6 +17,7 @@ RELATED = {
     "learning": ["druids", "christianity", "writers"],
     # Rome, the faith and the saints
     "macsen": ["brittany", "caradog", "hen-ogledd"],
+    "croes-naid": ["christianity", "castles", "macsen"],
     "christianity": ["joseph", "lucius", "patrick"],
     "joseph": ["christianity", "lucius", "bran"],
     "lucius": ["christianity", "joseph", "bruts"],
@@ -100,6 +101,7 @@ STORY_SUBJECTS = {
     "caradog": ["britons", "kings", "war"],
     "learning": ["britons", "faith"],
     "macsen": ["britons", "kings", "overseas"],
+    "croes-naid": ["kings", "faith", "war"],
     "christianity": ["faith"],
     "joseph": ["faith"],
     "lucius": ["faith", "kings"],

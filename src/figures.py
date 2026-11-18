@@ -52,3 +52,24 @@ PEOPLE = [
    ["Keir Hardie went down the pit at ten, taught himself to read and write, and organised the miners of Scotland. In 1900 he helped found the Labour Party, and that year Merthyr Tydfil and Aberdare elected him, the first Labour member of parliament from Wales. He sat for Merthyr until his death in 1915."],
    ["Aeth Keir Hardie i lawr y pwll yn ddeg oed, dysgodd ei hun i ddarllen ac ysgrifennu, a threfnodd lowyr yr Alban. Yn 1900 helpodd i sefydlu’r Blaid Lafur, a’r flwyddyn honno etholodd Merthyr Tudful ac Aberdâr ef, yr aelod seneddol Llafur cyntaf o Gymru. Bu’n aelod dros Ferthyr hyd ei farw yn 1915."]),
 ]
+
+# Person pages that point to one another (src/constantine.py SEE, shown by build.py under the dates)
+SEE = {
+    "gwrtheyrn": ["gwerthefyr-fendigaid", "emrys-wledig", "macsen-wledig", "garmon"],
+    "gwerthefyr-fendigaid": ["gwrtheyrn", "garmon", "emrys-wledig"],
+    "garmon": ["gwrtheyrn", "gwerthefyr-fendigaid", "illtud"],
+    "tudful": ["brychan", "dwynwen", "gwladys"],
+    "tysilio": ["brochwel-ysgithrog", "cynan-garwyn", "asa", "deiniol"],
+    "camber": ["dyfnwal-moelmud", "geoffrey-of-monmouth", "owain-glyndwr"],
+    "dyfnwal-moelmud": ["camber", "hywel-dda", "geoffrey-of-monmouth"],
+    "edmund-tudor": ["owain-tudur", "jasper-tudor", "harri-tudur"],
+    "keir-hardie": ["aneurin-bevan", "jim-griffiths"],
+    # and back from the pages already on the site
+    "brychan": ["tudful"], "brochwel-ysgithrog": ["tysilio"], "owain-tudur": ["edmund-tudor"], "jasper-tudor": ["edmund-tudor"],
+    "harri-tudur": ["edmund-tudor"], "macsen-wledig": ["gwrtheyrn"], "emrys-wledig": ["gwrtheyrn"], "hywel-dda": ["dyfnwal-moelmud"],
+    "illtud": ["garmon"],
+}
+import constantine as _CON  # noqa: E402
+for _k, _v in SEE.items():
+    _CON.SEE.setdefault(_k, [])
+    _CON.SEE[_k] += [x for x in _v if x not in _CON.SEE[_k]]

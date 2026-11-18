@@ -79,7 +79,7 @@ LONG["cynfarch-oer"] = dict(
         "## The children of Cynfarch",
         "Urien, the son of Cynfarch, fought the Angles of Bernicia and shut them up for three days and nights on the island of Metcaud, and eight poems of Taliesin are sung to him. Through Urien, Cynfarch was grandfather of Owain, the hero of the Lady of the Fountain, and of Rhun, who baptised the Northumbrians. The genealogies and the Triads also give him a daughter, Efrddyl, the wife of Eliffer and mother of Gwrgi and Peredur.[[cite:g65-wcd-urien,ho-hb,g65-owain,g65-wcd-eliffer]]",
         "## A name that stayed",
-        "Rheged at last passed to Northumbria, perhaps peacefully, when Rhiainfellt, a great-granddaughter of Urien, married Oswiu, king of Northumbria, about 638. But the Britons of Cynfarch’s country left their mark. Cumberland and Cumbria are named after the Cymry, the fellow countrymen, and a study of the people of the British Isles has found that the old population of Rheged left a distinct heritage among the people of Cumbria to this day.[[cite:ps-rheged-wiki]]",
+        "Rheged at last passed to Northumbria, probably gradually and not by conquest, after Rhieinfellt, a great-granddaughter of Urien, married Oswiu, king of Northumbria, about 635. But the Britons of Cynfarch’s country left their mark. Cumberland, the land of the Cymry, the fellow countrymen, still keeps their name, and the People of the British Isles study at Oxford found that a genetic cluster of people in Cumbria today corresponds well to the old kingdom of Rheged.[[cite:g65-wcd-urien,g29-lloyd-cymry,g65-pobi-oxford]]",
     ],
     cy=[
         "Roedd Cynfarch Oer, Cynfarch fab Meirchion, yn un o Wŷr y Gogledd, Brythoniaid yr Hen Ogledd, ac yn dad i Urien, brenin mawr Rheged a folwyd gan Daliesin. Ohono ef y daeth y Cynferchyn, un o dri thŷ mawr Gwŷr y Gogledd, a gofir am eu trichant cleddyf.[[cite:ho-bonedd,g65-wcd-urien]]",
@@ -97,7 +97,7 @@ LONG["cynfarch-oer"] = dict(
         "## Plant Cynfarch",
         "Ymladdodd Urien, mab Cynfarch, yn erbyn Eingl Bernicia a’u cau dridiau a theirnos ar ynys Medgawd, ac mae wyth o gerddi Taliesin wedi’u canu iddo. Drwy Urien, roedd Cynfarch yn daid i Owain, arwr Iarlles y Ffynnon, ac i Rhun, a fedyddiodd wŷr Northumbria. Mae’r achau a’r Trioedd hefyd yn rhoi merch iddo, Efrddyl, gwraig Eliffer a mam Gwrgi a Pheredur.[[cite:g65-wcd-urien,ho-hb,g65-owain,g65-wcd-eliffer]]",
         "## Enw a arhosodd",
-        "Yn y diwedd aeth Rheged i Northumbria, yn heddychlon efallai, pan briododd Rhiainfellt, gor-wyres Urien, ag Oswiu, brenin Northumbria, tua 638. Ond gadawodd Brythoniaid gwlad Cynfarch eu hôl. Mae Cumberland a Cumbria wedi’u henwi ar ôl y Cymry, y cyd-wladwyr, ac mae astudiaeth o bobl Ynysoedd Prydain wedi canfod bod hen boblogaeth Rheged wedi gadael etifeddiaeth arbennig ymhlith pobl Cumbria hyd heddiw.[[cite:ps-rheged-wiki]]",
+        "Yn y diwedd aeth Rheged i Northumbria, yn raddol ac nid trwy goncwest yn ôl pob tebyg, wedi i Rieinfellt, gor-wyres Urien, briodi Oswiu, brenin Northumbria, tua 635. Ond gadawodd Brythoniaid gwlad Cynfarch eu hôl. Mae Cumberland, gwlad y Cymry, y cyd-wladwyr, yn dal i gadw eu henw, a chanfu astudiaeth Pobl Ynysoedd Prydain yn Rhydychen fod clwstwr genetig o bobl yn Cumbria heddiw yn cyfateb yn dda i hen deyrnas Rheged.[[cite:g65-wcd-urien,g29-lloyd-cymry,g65-pobi-oxford]]",
     ],
     refs=[BARTRUM_EWGT, TRIADS, TALIESIN_POEMS, CHARLES_EDWARDS],
 )
