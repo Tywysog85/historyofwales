@@ -159,10 +159,10 @@ LONG = {
     "Codwyd ei harbwr carreg yn 1835, a hwyliodd y llongau a adeiladwyd ar ei thraethau i bob rhan o’r byd. Heddiw mae’n un o’r lleoedd gorau ym Mhrydain i weld dolffiniaid Bae Ceredigion.",
  ]),
  "town-tregaron": dict(era="revival", en=[
-    "The drovers gathered their herds here for the long walk over the mountains to England, and the Talbot was their inn. Twm Siôn Cati, the Welsh Robin Hood, was born nearby about 1530.",
+    "The drovers gathered their herds here for the long walk over the mountains to England, and the Talbot was their inn. Twm Siôn Cati, the Welsh Robin Hood, was born nearby in 1532.",
     "Henry Richard’s statue stands in the square, and the great bog of Cors Caron stretches north of the town.",
  ], cy=[
-    "Casglai’r porthmyn eu gyrroedd yma ar gyfer y daith hir dros y mynyddoedd i Loegr, a’r Talbot oedd eu tafarn. Ganwyd Twm Siôn Cati, Robin Hood Cymru, gerllaw tua 1530.",
+    "Casglai’r porthmyn eu gyrroedd yma ar gyfer y daith hir dros y mynyddoedd i Loegr, a’r Talbot oedd eu tafarn. Ganwyd Twm Siôn Cati, Robin Hood Cymru, gerllaw yn 1532.",
     "Saif cerflun Henry Richard yn y sgwâr, ac mae cors fawr Cors Caron yn ymestyn i’r gogledd o’r dref.",
  ]),
  "town-llanbadarn-fawr": dict(era="saints", en=[

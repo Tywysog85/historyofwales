@@ -35,7 +35,7 @@ GROW["caernarfon"] = dict(en=[
     "## Slate and steam",
     "Slate from the quarries of Dyffryn Nantlle came down to the harbour at the mouth of the Seiont, helped from 1828 by the Nantlle Railway. Today the Welsh Highland Railway runs from a station in the town, opened in 1997 and rebuilt for good in 2019, into the heart of Eryri.[[cite:pg-caernarfontown-wiki]]",
     "## A town of the eisteddfod",
-    "The National Eisteddfod has come to Caernarfon seven times, in 1862, 1894, 1906, 1921, 1935, 1959 and 1979. Galeri, opened in 2004, brings a gallery, concert hall and cinema to the waterside, and among the town’s notable people are Lewis Jones, one of the founders of the Welsh settlement in Patagonia, and the writer Nicander.[[cite:pg-caernarfontown-wiki]]",
+    "The National Eisteddfod has come to Caernarfon nine times, in 1862, 1880, 1886, 1894, 1906, 1921, 1935, 1959 and 1979. Galeri, opened in 2004, brings a gallery, concert hall and cinema to the waterside, and among the town’s notable people are Lewis Jones, one of the founders of the Welsh settlement in Patagonia, and the writer Nicander.[[cite:pg-caernarfontown-wiki]]",
 ], cy=[
     "## Tref y Cofis",
     "Heddiw mae tua 9,850 o bobl yn byw yng Nghaernarfon, y gymuned â’r gyfran uchaf o siaradwyr Cymraeg yn unman yng Nghymru. Gelwir ei phobl yn Gofis, ac mae gan eu tafodiaith eu hunain, y Gofi, eiriau na chlywir yn unman arall.[[cite:pg-caernarfontown-wiki]]",
@@ -44,7 +44,7 @@ GROW["caernarfon"] = dict(en=[
     "## Llechi a stêm",
     "Deuai llechi o chwareli Dyffryn Nantlle i lawr i’r harbwr wrth geg y Seiont, gyda help Rheilffordd Nantlle o 1828. Heddiw mae Rheilffordd Eryri yn rhedeg o orsaf yn y dref, a agorwyd yn 1997 ac a ailgodwyd yn barhaol yn 2019, i ganol Eryri.[[cite:pg-caernarfontown-wiki]]",
     "## Tref yr eisteddfod",
-    "Daeth yr Eisteddfod Genedlaethol i Gaernarfon saith gwaith, yn 1862, 1894, 1906, 1921, 1935, 1959 a 1979. Mae Galeri, a agorodd yn 2004, yn dod ag oriel, neuadd gyngerdd a sinema i lan y dŵr, ac ymhlith pobl nodedig y dref mae Lewis Jones, un o sylfaenwyr y Wladfa ym Mhatagonia, a’r llenor Nicander.[[cite:pg-caernarfontown-wiki]]",
+    "Daeth yr Eisteddfod Genedlaethol i Gaernarfon naw gwaith, yn 1862, 1880, 1886, 1894, 1906, 1921, 1935, 1959 a 1979. Mae Galeri, a agorodd yn 2004, yn dod ag oriel, neuadd gyngerdd a sinema i lan y dŵr, ac ymhlith pobl nodedig y dref mae Lewis Jones, un o sylfaenwyr y Wladfa ym Mhatagonia, a’r llenor Nicander.[[cite:pg-caernarfontown-wiki]]",
 ])
 
 GROW["harlech"] = dict(en=[
