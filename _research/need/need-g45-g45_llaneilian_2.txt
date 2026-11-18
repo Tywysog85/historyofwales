@@ -1,0 +1,3 @@
+=== SOURCE: https://www.walesher1974.org/her/groups/GAT/media/GAT_Reports/GATreport_858_compressed.pdf FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>
+
+=== SOURCE: https://www.pointlynaslighthouse.com/the-lighthouse.php FAILED HTTP Error 403: Forbidden
