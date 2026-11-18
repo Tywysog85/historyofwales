@@ -1,5 +1,0 @@
-=== SOURCE: https://web.archive.org/web/2010/http://news.bbc.co.uk/2/hi/uk_news/politics/wales/8593755.stm FAILED skipped: web.archive.org keeps failing
-
-=== SOURCE: https://web.archive.org/web/2009/http://news.bbc.co.uk/2/hi/uk_news/wales/8113614.stm FAILED skipped: web.archive.org keeps failing
-
-=== SOURCE: https://corp.northumbria.ac.uk/about-us/news-events/news/2015/06/paralympic-champion-named-as-chancellor/ FAILED <urlopen error [Errno 11001] getaddrinfo failed>

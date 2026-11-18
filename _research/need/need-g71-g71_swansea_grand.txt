@@ -1,3 +1,0 @@
-=== SOURCE: https://www.swanseagrand.co.uk/about-us/history FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://coflein.gov.uk/en/site/20000/ FAILED skipped: coflein.gov.uk keeps failing

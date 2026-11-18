@@ -1,4 +1,0 @@
-P = {
-1: ("The station, 5WA, broadcast from a tiny studio above a music shop at 19 Castle Street. Listeners tuned in at five in the evening, and at half past nine the baritone Mostyn Thomas, born in Blaina, sang ‘Dafydd y Garreg Wen’, the first Welsh-language song on the air. Only about two hundred licences had been sold.[[cite:g14-bbc-5wa90]] On 1 March, St David’s Day, came a talk in Welsh, and on 12 December 1924 a relay station opened in Swansea.[[cite:mx-radio2-wiki]]",
-    "Darlledai’r orsaf, 5WA, o stiwdio fach uwchben siop gerdd yn 19 Stryd y Castell. Trodd y gwrandawyr eu setiau ymlaen am bump yr hwyr, ac am hanner awr wedi naw canodd y bariton Mostyn Thomas, a aned ym Mlaenau (Blaina), ‘Dafydd y Garreg Wen’, y gân Gymraeg gyntaf ar yr awyr. Dim ond tua dau gant o drwyddedau a werthwyd.[[cite:g14-bbc-5wa90]] Ar 1 Mawrth, Dydd Gŵyl Dewi, daeth sgwrs yn Gymraeg, ac ar 12 Rhagfyr 1924 agorodd gorsaf gyfnewid yn Abertawe.[[cite:mx-radio2-wiki]]"),
-}

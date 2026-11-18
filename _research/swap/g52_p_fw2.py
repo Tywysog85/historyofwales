@@ -1,6 +1,0 @@
-E = [
-("        \"## Fred Cymry\",\n        \"Before his first professional fight he chose a new name. His first thought was ‘Fred Cymry’, Cymry meaning the Welsh; his future wife Fanny suggested that plain ‘Welsh’ would be easier for Americans. So Freddie Welsh he became, and he carried the name of Wales into every ring he fought in.[[cite:pm-fwel-wiki]]\",",
- "        \"## A name for Wales\",\n        \"As he began his professional career he took a new fighting name. Frederick Hall Thomas became Freddie Welsh, a surname that spoke volumes for his love of his country, and he carried the name of Wales into every ring he fought in.[[cite:g14-bbc-fwelsh,g14-bm-fwelsh]]\","),
-("        \"## Fred Cymry\",\n        \"Cyn ei ornest broffesiynol gyntaf dewisodd enw newydd. Ei syniad cyntaf oedd ‘Fred Cymry’; awgrymodd ei ddarpar wraig Fanny y byddai ‘Welsh’ yn haws i’r Americanwyr. Felly Freddie Welsh y daeth, a chariodd enw Cymru i bob sgwâr y bu’n ymladd ynddo.[[cite:pm-fwel-wiki]]\",",
- "        \"## Enw dros Gymru\",\n        \"Wrth ddechrau ei yrfa broffesiynol cymerodd enw ymladd newydd. Daeth Frederick Hall Thomas yn Freddie Welsh, cyfenw a ddywedai gyfrolau am ei gariad at ei wlad, a chariodd enw Cymru i bob sgwâr y bu’n ymladd ynddo.[[cite:g14-bbc-fwelsh,g14-bm-fwelsh]]\","),
-]

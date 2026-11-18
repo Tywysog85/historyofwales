@@ -1,8 +1,0 @@
-=== SOURCE: https://coflein.gov.uk/en/site/300812/ FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://coflein.gov.uk/en/site/93671/ FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://caveburial.ubss.org.uk/wales/kendrickscave.htm
-TITLE: https://caveburial.ubss.org.uk/gazetteer/wales/kendricks-cave/
-(opened as https://caveburial.ubss.org.uk/wales/kendrickscave.htm/)
-https://caveburial.ubss.org.uk/gazetteer/wales/kendricks-cave/

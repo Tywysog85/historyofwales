@@ -1,7 +1,0 @@
-=== SOURCE: https://discovery-pp.ucl.ac.uk/10116225/1/ensis_report_2010_Bennion_CCW_918.pdf FAILED No module named 'pypdf'
-
-=== SOURCE: https://geoguide.scottishgeologytrust.org/page/57
-TITLE: | GeoGuide
-| GeoGuide
-
-=== SOURCE: https://www.thecgf.com/results/games/1958 FAILED HTTP Error 404: Not Found

@@ -1,4 +1,0 @@
-=== SOURCE: https://www.folklore.org/StoryView.py?story=Mike_Moritz.txt
-
-
-=== SOURCE: https://www.folklore.org/Mike_Moritz.html FAILED HTTP Error 404: The requested content does not exist.

@@ -1,5 +1,0 @@
-=== SOURCE: https://www.assemblywales.org/abthome/abt-nafw/abt-commission/annualreport2007-08/abt-annual-08-4.htm FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.assemblywales.org'. (_ssl.c:1081)>
-
-=== SOURCE: https://www.assemblywales.org/sen-home/sen-projecthistory/sen-project-history-subpage/sen-project-history-2005.htm FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.assemblywales.org'. (_ssl.c:1081)>
-
-=== SOURCE: https://www.assemblywales.org/sen-home/sen-projecthistory/sen-project-history-subpage/sen-project-history-2004.htm FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.assemblywales.org'. (_ssl.c:1081)>

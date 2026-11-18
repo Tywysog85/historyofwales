@@ -1,6 +1,0 @@
-=== SOURCE: https://www.welshcoalmines.co.uk/GlamEast/LewisMerthyr.htm FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
-
-=== SOURCE: https://www.rhonddaheritagepark.com/
-TITLE: Rhondda Heritage Park in Rhondda Cynon Taf
-(opened as https://www.rctcbc.gov.uk/EN/Tourism/RhonddaHeritagePark/SplashScreen.aspx)
-Rhondda Heritage Park in Rhondda Cynon Taf

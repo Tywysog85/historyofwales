@@ -1,3 +1,0 @@
-=== SOURCE: https://narrowgaugerailwaymuseum.org.uk/festiniog-railway/ FAILED HTTP Error 404: Not Found
-
-=== SOURCE: https://collection.sciencemuseumgroup.org.uk/people/cp82768/ffestiniog-railway FAILED HTTP Error 403: Forbidden

@@ -1,3 +1,0 @@
-=== SOURCE: https://www.gutenberg.org/files/1148/1148-h/1148-h.htm FAILED HTTP Error 503: Service Unavailable
-
-=== SOURCE: https://www.gutenberg.org/cache/epub/1092/pg1092.txt FAILED HTTP Error 503: Service Unavailable

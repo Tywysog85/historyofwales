@@ -1,4 +1,0 @@
-FILE="person_long_saints_c"; PAGE="owain-ab-urien"
-EDITS=[(15,
-"Owain’s fame did not die with him. In Welsh he became the hero of Owain, or the Lady of the Fountain, one of the three Welsh romances that go with the Mabinogi, kept in the White Book of Rhydderch and the Red Book of Hergest. The French poet Chrétien de Troyes told the same story as Yvain, the Knight of the Lion, and in the days of chivalry versions of the tale were loved across Europe.[[cite:g64-wcd-owain,g29-bbc-owain,ps-owain-urien-cy]]",
-"Ni fu farw clod Owain gydag ef. Yn Gymraeg daeth yn arwr Owain, neu Iarlles y Ffynnon, un o’r tair rhamant Gymraeg sy’n mynd gyda’r Mabinogi, a gedwir yn Llyfr Gwyn Rhydderch a Llyfr Coch Hergest. Adroddodd y bardd Ffrengig Chrétien de Troyes yr un stori fel Yvain, y Marchog a’r Llew, ac yn oes sifalri roedd fersiynau o’r chwedl yn annwyl drwy Ewrop.[[cite:g64-wcd-owain,g29-bbc-owain,ps-owain-urien-cy]]")]

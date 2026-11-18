@@ -1,8 +1,0 @@
-=== SOURCE: https://www.thesmallesthouseingreatbritain.co.uk/ FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
-
-=== SOURCE: https://www.nationaltrust.org.uk/visit/wales/conwy-suspension-bridge
-TITLE: Radware Page
-Radware Page
-Verifying your browser before proceeding...
-Incident ID:
-9b05741a-cqcf-4eec-9aae-cd4d9b10d5cc

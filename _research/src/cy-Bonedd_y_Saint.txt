@@ -1,1 +1,0 @@
-=== SOURCE: https://welshjournals.llgc.org.uk/browse/viewpage/llgc-id:1277425/llgc-id:1281780/llgc-id:1281783/getText FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'welshjournals.llgc.org.uk'. (_ssl.c:1081)>

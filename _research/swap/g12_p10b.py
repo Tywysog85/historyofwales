@@ -1,8 +1,0 @@
-import sys; sys.path.insert(0,"/tmp/claude-0/-home-user/2fa35971-2b81-55ea-b741-a3dd13195a9e/scratchpad")
-from g12_ed import edits
-edits("Iron at Merthyr", [
- ("Michael Faraday came to see the works in 1819.[[cite:k7-dowlais-wiki]] With his manager John Evans, Guest made Dowlais ‘one of the World’s great industrial concerns’, and in 1835–6 it had orders for railways abroad, among them the Berlin and Leipzig Railway and a railway at St Petersburg.[[cite:k7-dowlais-wiki]]",
-  "Josiah John Guest raised Dowlais from third place at Merthyr to first, ousting Cyfarthfa as the largest and most productive ironworks in the world. By 1840 it had eighteen furnaces, and it employed 1,000 colliers, 1,000 men in the iron mines and 2,500 in the works.[[cite:g12-dwb-guest]] Guest was elected a Fellow of the Royal Society in 1830, and he was the chief promoter and first chairman of the Taff Vale Railway.[[cite:g12-dwb-guest]]"),
- ("Daeth Michael Faraday i weld y gwaith yn 1819.[[cite:k7-dowlais-wiki]] Gyda’i reolwr John Evans, gwnaeth Guest Ddowlais yn ‘one of the World’s great industrial concerns’, un o gwmnïau diwydiannol mawr y byd, ac yn 1835–6 roedd ganddo archebion am reilffyrdd tramor, yn eu plith rheilffordd Berlin a Leipzig a rheilffordd yn St Petersburg.[[cite:k7-dowlais-wiki]]",
-  "Cododd Josiah John Guest Ddowlais o’r trydydd lle ym Merthyr i’r cyntaf, gan ddisodli Cyfarthfa yn waith haearn mwyaf a mwyaf cynhyrchiol y byd. Erbyn 1840 roedd ganddo ddeunaw ffwrnais, ac roedd yn cyflogi 1,000 o lowyr, 1,000 o ddynion yn y pyllau mwyn haearn a 2,500 yn y gwaith.[[cite:g12-dwb-guest]] Etholwyd Guest yn Gymrawd o’r Gymdeithas Frenhinol yn 1830, ac ef oedd prif hyrwyddwr a chadeirydd cyntaf Rheilffordd Dyffryn Taf.[[cite:g12-dwb-guest]]"),
-])

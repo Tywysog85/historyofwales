@@ -1,1 +1,0 @@
-=== SOURCE: https://www.vads.ac.uk/digital/collection/PMSA/id/1229/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>

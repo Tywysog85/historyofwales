@@ -1,1 +1,0 @@
-E = [("R", "slate_en.py", "which threatened the bargain and the men’s control of their own rock.[[cite:sl-wiki-decline]]", "which threatened the bargain and the men’s control of their own rock.[[cite:g12-pcw-lockout,pd-nt-strike]]")]

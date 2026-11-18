@@ -1,3 +1,0 @@
-=== SOURCE: https://cyfraith-hywel.cymru.ac.uk/canllaw-testunau-cyfnerth.php FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'cyfraith-hywel.cymru.ac.uk'. (_ssl.c:1081)>
-
-=== SOURCE: https://web.archive.org/web/20160304230341/http://cyfraith-hywel.cymru.ac.uk/canllaw-testunau-cyfnerth.php FAILED <urlopen error timed out>
