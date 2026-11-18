@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Charlemagne, Bevis, St Patrick’s Purgatory and the Seven Sages in full", "Siarlymaen, Bown, Purdan Padric a’r Seith Doethion yn llawn",
+     "Four more old Welsh books are now in the library in full, from the Hengwrt manuscripts: the deeds of Charlemagne and Roland, Bown of Hamtwn, St Patrick’s Purgatory with fifteen short holy pieces, and the Seven Sages of Rome, each with the Welsh beside the English printed in 1892.",
+     "Mae pedwar hen lyfr Cymraeg arall yn y llyfrgell yn llawn, o lawysgrifau Hengwrt: Campeu Charlymaen a Rolant, Bown o Hamtwn, Purdan Padric gyda phymtheg darn duwiol byr, a Seith Doethion Rufein, pob un â’r Gymraeg wrth ochr y Saesneg a argraffwyd yn 1892.",
+     "library-campeu-charlymaen.html"),
     ("2026-11-18", "Y Seint Greal, the Welsh Holy Grail, in full", "Y Seint Greal yn llawn",
      "The whole of Y Seint Greal, the Welsh story of the Holy Grail from the Hengwrt manuscript, copied about 1400: Galahad, Perceval and the shield of Joseph, in 18 parts, the Welsh beside Robert Williams’s English of 1876.",
      "Y Seint Greal cyfan, stori Gymraeg y Greal Santaidd o lawysgrif Hengwrt, a gopïwyd tua 1400: Galath, Peredur a tharian Josef, mewn 18 rhan, y Gymraeg wrth ochr Saesneg Robert Williams o 1876.",

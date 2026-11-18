@@ -91,6 +91,11 @@ The timeline's age chips (`#tl-filter`) stack down the page under 600 px: a one-
 - The djvu text puts two spaces between words and one inside a word the scan split ("y  my wn"): `close_gaps` joins those when the book knows the word. Then `sure_cy`/`sure_en` (fF, argIwyd, \v for w, running heads), `mend_rare` (beb→heb, rn→m) and `CY_FIX`/`EN_FIX`.
 - Page 21 of the Welsh is cut in half in the scan (a note stands there); chapter CXLVII is a lost leaf of the manuscript.
 
+### Hengwrt MSS. vol. II in the library (18 November 2026)
+- `tools/library/make_hengwrt2.py <selectionsfromhe01willuoft_djvu.txt>` (01 is vol. II, 1892) rebuilds six books: `campeu-charlymaen` (5 pages), `bown-o-hamtwn` (3), `purdan-padric` (5: Purdan Padric and fifteen short holy pieces), `seith-doethion` (1), `lucidar` (4), `ymborth-yr-enaid` (1). Every piece has its English in the volume.
+- Each piece is cut by scan line numbers (`PIECES`, Welsh and English start/end; `DROP` for editors' notes and footnotes), then paired by chapter number. Chapter heads are read loosely (`head_value`: Y→V, T/l→I, n/H→II, O→C, LIL→LII); running heads go by capitals or likeness to `HEADS`. Purdan's English pp. 565–568 are scanned twice (the second copy is used); Welsh pp. 334–335 are unreadable (a note stands there).
+- English mending (`mend_word_en`) tries every c/o→e choice and make_tysilio's slips against the other library books' English (never against these books' own output); `en_spell.py` then mends words the library never uses by the usual scan slips, one small change, or parting two run-together words. The scan's English is poor (2–4% slips left; Lucidar and Ymborth 5–10%), so `lucidar` and `ymborth-yr-enaid` are held back (their JSON is not committed) until a cleaner scan of the English is found.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.
