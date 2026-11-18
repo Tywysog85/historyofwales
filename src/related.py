@@ -18,6 +18,7 @@ RELATED = {
     # Rome, the faith and the saints
     "macsen": ["brittany", "caradog", "hen-ogledd"],
     "croes-naid": ["christianity", "castles", "macsen"],
+    "thirteen-treasures": ["hen-ogledd", "arthur", "croes-naid"],
     "christianity": ["joseph", "lucius", "patrick"],
     "joseph": ["christianity", "lucius", "bran"],
     "lucius": ["christianity", "joseph", "bruts"],
@@ -106,6 +107,7 @@ STORY_SUBJECTS = {
     "learning": ["britons", "faith"],
     "macsen": ["britons", "kings", "overseas"],
     "croes-naid": ["kings", "faith", "war"],
+    "thirteen-treasures": ["kings", "books", "arthur"],
     "christianity": ["faith"],
     "joseph": ["faith"],
     "lucius": ["faith", "kings"],

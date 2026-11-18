@@ -826,6 +826,11 @@ import constantine as _CONST
 EXTRA[_CONST.TOP] = _CONST.TOP_CREDIT
 PAGE["story-croes-naid.html"] = "c:" + _CONST.TOP + "@50% 50%"
 
+# The Thirteen Treasures (src/treasures.py): Dumbarton Rock, the court of Rhydderch Hael
+import treasures as _TT
+EXTRA[_TT.TOP] = EXTRA.get(_TT.TOP, _TT.TOP_CREDIT)
+PAGE["story-thirteen-treasures.html"] = "c:" + _TT.TOP + "@50% 50%"
+
 # Water and the drowned valleys (src/drowned.py): the Cofiwch Dryweryn wall at Llanrhystud on the long read, and the
 # pictures of its new places, people and events (shown from Commons until tools/fetch_photos.py keeps copies)
 import drowned as _DRVP
