@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The inscribed stones of Wales: every stone in Latin and ogham", "Cerrig arysgrifenedig Cymru: pob carreg mewn Lladin ac ogam",
+     "A new long read on the oldest writing made in Wales, the stones of the age of the saints, with a gallery of all 213 early inscribed stones, county by county: what each one says, where it is today, and a photograph wherever a free one exists.",
+     "Erthygl newydd am yr ysgrifen hynaf a wnaed yng Nghymru, cerrig oes y saint, gydag oriel o bob un o’r 213 o gerrig arysgrifenedig cynnar, sir wrth sir: yr hyn a ddywed pob un, lle mae hi heddiw, a ffotograff lle bynnag y mae un rhydd ar gael.",
+     "story-inscribed.html"),
     ("2026-11-18", "Over thirty old books about Wales added to the library", "Dros ddeg ar hugain o hen lyfrau am Gymru yn y llyfrgell",
      "The library has grown again: Skene’s Four Ancient Books, the Iolo Manuscripts and Barddas, Enwogion Cymru, Cymru Fu, the Historie of Cambria of 1584, The Cymry of ’76, an 18th-century chapbook on the thirteen shires of Wales with my own English beside it, and the old Welsh dictionaries from Salesbury to Spurrell.",
      "Mae’r llyfrgell wedi tyfu eto: Four Ancient Books Skene, Iolo Manuscripts a Barddas, Enwogion Cymru, Cymru Fu, Historie of Cambria 1584, The Cymry of ’76, llyfryn o’r ddeunawfed ganrif ar dair sir ar ddeg Cymru gyda fy Saesneg i wrth ei ochr, a’r hen eiriaduron Cymraeg o Salesbury i Spurrell.",

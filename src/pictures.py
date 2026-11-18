@@ -56,6 +56,7 @@ PAGE = {
     "story-druids.html": "g:druid-teaching@50% 30%",
     # The standing stones of Wales long read (src/stones.py)
     "story-stones.html": "c:Carew Cross - geograph.org.uk - 6878650.jpg@50% 30%",
+    "story-inscribed.html": "c:Catamanus Stone, in Llangadwaladr church. November 2018.jpg@50% 50%",
     # The ley lines and cairns of Wales long read (src/leylines.py)
     "story-leys.html": "c:Preseli Hills H2a.jpg@50% 45%",
     # Iron, Power and Protest: Merthyr and the Rising of 1831 (src/merthyr.py)
@@ -360,6 +361,9 @@ EXTRA = {
     # the standing stones of Wales (src/stones.py)
     "Carew Cross - geograph.org.uk - 6878650.jpg": ("Michael Garlick", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0",
            "The Carew Cross, raised for Maredudd ab Edwin, king of Deheubarth", "Croes Caeriw, a godwyd i Faredudd ab Edwin, brenin Deheubarth"),
+    # the inscribed stones of Wales (src/inscribed.py)
+    "Catamanus Stone, in Llangadwaladr church. November 2018.jpg": ("Richard Keatinge", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+           "The stone of King Cadfan, CATAMANUS REX SAPIENTISIMUS, at Llangadwaladr", "Carreg y Brenin Cadfan, CATAMANUS REX SAPIENTISIMUS, yn Llangadwaladr"),
     # the Britons in Brittany (src/brittany.py)
     "Abbaye de Landévennec.jpg": ("Rolf Krahl", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0",
            "The ruins of the abbey of Landévennec, founded by Gwenole", "Adfeilion abaty Landevenneg, a sefydlwyd gan Gwenole"),
