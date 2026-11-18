@@ -529,7 +529,7 @@ CITES["pm-eleanor-cy"] = src("Wicipedia", "Wicipedia", "Elinor de Montfort", "We
 LONG["eleanor-de-montfort"] = dict(
     en=[
         "Eleanor de Montfort was the wife of Llywelyn ap Gruffudd, the last prince of Wales of the old line, and the Princess of Wales and Lady of Snowdon. The daughter of Simon de Montfort and granddaughter of King John, she was promised to Llywelyn as a child, married him by proxy, was seized at sea on her way to Wales and held prisoner for nearly three years, and at last became his bride. She died in 1282 giving birth to their daughter Gwenllian.[[cite:me-eleanor-wiki,pm-eleanor-dwb,pm-eleanor-cy]]",
-        "|| Born | About 1252",
+        "|| Born | About 1258",
         "|| Died | 19 June 1282, Abergwyngregyn",
         "|| Father | Simon de Montfort, earl of Leicester",
         "|| Mother | Eleanor, sister of King Henry III",
@@ -552,7 +552,7 @@ LONG["eleanor-de-montfort"] = dict(
     ],
     cy=[
         "Elinor de Montfort oedd gwraig Llywelyn ap Gruffudd, tywysog olaf Cymru o’r hen linach, a Thywysoges Cymru ac Arglwyddes Eryri. Yn ferch i Simon de Montfort ac yn wyres i’r Brenin John, fe’i haddawyd i Lywelyn yn blentyn, priododd ef drwy ddirprwy, fe’i cipiwyd ar y môr ar ei ffordd i Gymru a’i chadw’n garcharor am bron i dair blynedd, ac o’r diwedd daeth yn briodferch iddo. Bu farw yn 1282 wrth eni eu merch Gwenllian.[[cite:me-eleanor-wiki,pm-eleanor-dwb,pm-eleanor-cy]]",
-        "|| Ganwyd | Tua 1252",
+        "|| Ganwyd | Tua 1258",
         "|| Bu farw | 19 Mehefin 1282, Abergwyngregyn",
         "|| Ei thad | Simon de Montfort, iarll Caerlŷr",
         "|| Ei mam | Eleanor, chwaer y Brenin Harri III",

@@ -777,6 +777,13 @@ EXTRA[_CHPP.TOP] = _CHPP.TOP_CREDIT
 PAGE["story-chapels.html"] = "c:" + _CHPP.TOP + "@50% 55%"
 EXTRA[_TERP.TOP] = _TERP.TOP_CREDIT
 PAGE["story-terraces.html"] = "c:" + _TERP.TOP + "@50% 50%"
+# The gentry houses (src/gentry.py): Plas Mawr; the old churches (src/oldchurches.py): St Teilo's at St Fagans
+import gentry as _GENP
+import oldchurches as _OCHP
+EXTRA[_GENP.TOP] = _GENP.TOP_CREDIT
+PAGE["story-gentry-houses.html"] = "c:" + _GENP.TOP + "@50% 40%"
+EXTRA[_OCHP.TOP] = _OCHP.TOP_CREDIT
+PAGE["story-old-churches.html"] = "c:" + _OCHP.TOP + "@50% 40%"
 _TRET_HALL = _HHP.FIGS["tret-hall"]
 EXTRA[_TRET_HALL[0]] = _TRET_HALL[1:6]
 PAGE["topic-buildings.html"] = "c:" + _TRET_HALL[0]
