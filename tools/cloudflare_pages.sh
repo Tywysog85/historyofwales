@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # Put the built site (_site/) up on Cloudflare Pages, then check the main things answer as they should.
-# Run by .github/workflows/deploy.yml after the build. Needs CLOUDFLARE_API_TOKEN (the GitHub secret, made from the
+# Run by .github/workflows/deploy.yml after the build, only when run by hand (a fallback: Cloudflare builds the site itself). Needs CLOUDFLARE_API_TOKEN (the GitHub secret, made from the
 # "Edit Cloudflare Workers" template, which includes Cloudflare Pages) and CLOUDFLARE_ACCOUNT_ID.
 # The project is made the first time. See SKILLS.md, "Cloudflare Pages".
 #   tools/cloudflare_pages.sh [branch]     (branch "main" = the live site; any other name = a preview address)
 set -uo pipefail
-PROJECT=historyofwales
+# The Git-connected project that serves historyofwales.cymru since 18 Nov 2026 (the old Direct Upload one was "historyofwales").
+PROJECT="${CF_PAGES_PROJECT:-historyofwales-cymru}"
 BRANCH="${1:-main}"
 W="npx --yes wrangler@4.150.0"
 api=https://api.cloudflare.com/client/v4
