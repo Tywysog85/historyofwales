@@ -51,6 +51,7 @@ CY_NAMES = {
     "story-copperopolis": "copperopolis",
     "story-drowned-valleys": "y-cymoedd-boddedig",
     "story-rebecca-riots": "helyntion-beca",
+    "story-eisteddfod": "eisteddfod",
     "story-welsh-longhouse": "y-ty-hir",
     "story-hall-houses": "neuaddau-r-uchelwyr",
     "story-cottages": "bythynnod",

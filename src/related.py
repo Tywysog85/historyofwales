@@ -68,6 +68,7 @@ RELATED = {
     "protest": ["merthyr-rising", "industry", "coal", "tryweryn"],
     "merthyr-rising": ["protest", "industry", "coal"],
     "rebecca-riots": ["protest", "merthyr-rising", "tryweryn"],
+    "eisteddfod": ["iolo", "writers", "language"],
     "world": ["madog", "firsts", "industry"],
     # modern Wales
     "aberfan": ["coal", "tryweryn", "industry"],
@@ -152,6 +153,7 @@ STORY_SUBJECTS = {
     "coal": ["industry"],
     "merthyr-rising": ["industry", "modern"],
     "rebecca-riots": ["industry", "modern"],
+    "eisteddfod": ["books", "language"],
     "firsts": ["industry"],
     "world": ["overseas", "industry"],
     "protest": ["modern"],

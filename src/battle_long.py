@@ -23,8 +23,19 @@ import battle_long_c as _c
 import battle_long_d as _d
 import battle_long_e as _e
 import battle_long_chron1 as _ch1
+import battle_long_chron2 as _ch2
+import battle_long_chron3 as _ch3
 
-FILES = [_a, _b, _c, _d, _e, _ch1]
+FILES = [_a, _b, _c, _d, _e, _ch1, _ch2, _ch3]
+# three-minute write-ups for the battles that had only their short line (Ifan, 18 November 2026: "all pages are meant to
+# be at least a 3 minute read"): battle_long_3min_<a..l>.py, same format
+import importlib as _il  # noqa: E402
+for _x in "abcdefghijkl":
+    try:
+        FILES.append(_il.import_module("battle_long_3min_" + _x))
+    except ModuleNotFoundError as _err:
+        if _err.name != "battle_long_3min_" + _x:
+            raise
 
 LONG, CITES = {}, {}
 for _m in FILES:

@@ -29,6 +29,7 @@ for _a in AGES:  # person_long_<age>.py, and person_long_<age>_b.py and so on fo
                 raise
 
 FILES.append(importlib.import_module("person_long_figures"))  # the major figures added 18 November 2026 (src/figures.py)
+FILES.append(importlib.import_module("saintpages"))  # every Welsh saint with a page (src/saintpages.py)
 
 LONG, CITES = {}, {}
 for _m in FILES:

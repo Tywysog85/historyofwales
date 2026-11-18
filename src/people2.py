@@ -32,6 +32,8 @@ import drowned as _DRVPE
 ALL = ALL + _DRVPE.PEOPLE  # James Mansergh and Meic Stephens (src/drowned.py)
 import figures as _FIG
 ALL = ALL + _FIG.PEOPLE  # major figures found missing in the November 2026 audit (src/figures.py)
+import saintpages as _SPG
+ALL = ALL + _SPG.PEOPLE  # every Welsh saint with a page of their own (src/saintpages.py)
 import constantine as _CON
 ALL = ALL + _CON.PEOPLE  # Constantine the Great and Saint Helena (src/constantine.py)
 

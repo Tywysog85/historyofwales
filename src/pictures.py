@@ -764,6 +764,10 @@ PAGE["story-copperopolis.html"] = "c:" + _CPOP.TOP + "@50% 50%"
 import rebecca as _RBP
 EXTRA[_RBP.TOP] = _RBP.TOP_CREDIT
 PAGE["story-rebecca-riots.html"] = "c:" + _RBP.TOP + "@50% 50%"
+# The Eisteddfod (src/eisteddfod.py): the Maes from the air, Llŷn and Eifionydd, 2023
+import eisteddfod as _EIP
+EXTRA[_EIP.TOP] = _EIP.TOP_CREDIT
+PAGE["story-eisteddfod.html"] = "c:" + _EIP.TOP + "@50% 50%"
 # The Welsh longhouse (src/longhouse.py): Cilewent at St Fagans
 import longhouse as _LHP
 EXTRA[_LHP.TOP] = _LHP.TOP_CREDIT
@@ -844,3 +848,9 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
     _fig = _DRVP.FIGS[_k]
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
     PAGE[_pg] = "c:" + _fig[0] + "@" + _at
+
+# Every Welsh saint with a page (src/saintpages.py): a church or holy well of the saint, shown from Commons.
+import saintpages as _SPGP
+for _k, _v in _SPGP.PICS.items():
+    EXTRA[_v[0]] = tuple(_v[1:6])
+    PAGE[f"person-{_k}.html"] = "c:" + _v[0]
