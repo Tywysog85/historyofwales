@@ -1,5 +1,0 @@
-=== SOURCE: https://core.ac.uk/download/29026505.pdf FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://core.ac.uk/download/29026504.pdf FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://www.heritage.nf.ca/exploration/bristol_vygs.html FAILED <urlopen error timed out>

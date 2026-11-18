@@ -1,7 +1,0 @@
-=== SOURCE: https://www.nantlle.com/mabinogi-saesneg-places-mentioned-in-the-fourth-branch.htm FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.nantlle.com'. (_ssl.c:1081)>
-
-=== SOURCE: https://web.archive.org/web/20120117004103/http://www.applewarrior.com/celticwell/ejournal/lughnasa/storytelling.htm FAILED <urlopen error timed out>
-
-=== SOURCE: https://www.applewarrior.com/celticwell/ejournal/lughnasa/storytelling.htm FAILED HTTP Error 404: Not Found
-
-=== SOURCE: https://clasmerdin.blogspot.com/2009_02_01_archive.html FAILED HTTP Error 429: Too Many Requests

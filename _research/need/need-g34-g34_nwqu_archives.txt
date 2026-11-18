@@ -1,5 +1,0 @@
-=== SOURCE: https://archiveshub.jisc.ac.uk/data/gb219-x/nwqu FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://archiveshub.jisc.ac.uk/data/gb152-nwq FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://archiveshub.ac.uk/search/archives/6b7e3a0f-071e-33ee-b2b5-8387351f5e12 FAILED <urlopen error timed out>

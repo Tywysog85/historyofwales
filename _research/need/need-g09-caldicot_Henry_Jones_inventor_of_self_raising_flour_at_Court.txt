@@ -1,1 +1,0 @@
-=== SOURCE: https://gwentarchives.gov.uk/media/qnmbg4yc/d581-court-house-caldicot.html FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>

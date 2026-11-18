@@ -1,3 +1,0 @@
-=== SOURCE: https://www.gutenberg.org/cache/epub/5160/pg5160.txt FAILED HTTP Error 503: Service Unavailable
-
-=== SOURCE: https://www.gutenberg.org/cache/epub/5160/pg5160.txt#from=250000 FAILED HTTP Error 503: Service Unavailable

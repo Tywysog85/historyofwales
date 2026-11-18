@@ -1,3 +1,0 @@
-=== SOURCE: https://www.rca.ac.uk/more/about-rca/history/ FAILED HTTP Error 404: Not Found
-
-=== SOURCE: https://rca-media2.rca.ac.uk/documents/RCA_Charter_2021.pdf FAILED No module named 'pypdf'

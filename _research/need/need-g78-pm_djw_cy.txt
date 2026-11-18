@@ -1,5 +1,0 @@
-=== SOURCE: https://www.cofiantdj.net/ FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://www.bbc.co.uk/cymrufyw/search?q=Dafydd+Iwan+D.+J.+Williams FAILED HTTP Error 404: Not Found
-
-=== SOURCE: https://www.sain.wales/search?q=Y+W%C3%AAn+na+Phyla+Amser FAILED <urlopen error [Errno 11001] getaddrinfo failed>

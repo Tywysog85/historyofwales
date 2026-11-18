@@ -1,1 +1,0 @@
-=== SOURCE: https://web.archive.org/web/20120402133635/http://kuiters.org/wgj/history/botgardpaxton.html FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>

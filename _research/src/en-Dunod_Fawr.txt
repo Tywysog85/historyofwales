@@ -1,7 +1,0 @@
-=== SOURCE: https://www.library.wales/fileadmin/fileadmin/docs_gwefan/casgliadau/Drych_Digidol/Deunydd_print/Welsh_Classical_Dictionary/05_D-E-F.pdf FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://archaeologydataservice.ac.uk/archives/view/cumberland/contents.cfm?vol_id=742 FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://doi.org/10.1179%2F007817296790175155 FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://web.archive.org/web/20111108032232/http://www.britannia.com/bios/ebk/dunaubpn.html FAILED skipped: web.archive.org keeps failing

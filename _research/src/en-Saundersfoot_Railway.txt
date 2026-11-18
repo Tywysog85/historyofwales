@@ -1,5 +1,0 @@
-=== SOURCE: https://industrialgwent.co.uk/w-b12-pembroke/index.htm#saundersfoot FAILED <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1081)>
-
-=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
-https://www.legislation.gov.uk/ukla/Geo4/10/108/pdfs/ukla_18290108_en.pdf
-https://www.legislation.gov.uk/ukla/Vict/5-6/35/pdfs/ukla_18420035_en.pdf

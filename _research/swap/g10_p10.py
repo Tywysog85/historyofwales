@@ -1,8 +1,0 @@
-import sys; sys.path.insert(0,"/tmp/claude-0/-home-user/2fa35971-2b81-55ea-b741-a3dd13195a9e/scratchpad")
-from g10_ed import edits
-edits("The Vikings driven from Môn", [
-("The Annals of Wales say that he held ‘Maes Osmeliaun’, and Brut y Tywysogion calls the place ‘Maes Ros Meilon’.[[cite:k3-ingimund-wiki]] The Vikings may have settled near Llanbedr-goch, where digging has found signs of farming, crafts and trade, and where there may have been a lord’s centre and a trading place even before Ingimundr came.[[cite:k3-ingimund-wiki]]",
- "The Annals of Wales say that Igmund came to Môn and took Maes Osfeilion, and the Chronicle of the Princes that he came to the island and fought the battle of Rhos Meilon.[[cite:ki-ac,g10-brut]] Not far from Llanbedr-goch, a trading place already old by then, a Viking Age hoard has been linked with Ingimundr and his people, driven out of Dublin in 902.[[cite:k3-lbg-ca]]"),
-("Dywed Annales Cambriae iddo ddal ‘Maes Osmeliaun’, ac mae Brut y Tywysogion yn galw’r lle yn ‘Maes Ros Meilon’.[[cite:k3-ingimund-wiki]] Efallai i’r Llychlynwyr ymsefydlu ger Llanbedr-goch, lle mae cloddio wedi dangos olion ffermio, crefftau a masnach, ac efallai fod yno ganolfan arglwydd a man masnachu hyd yn oed cyn i Ingimundr ddod.[[cite:k3-ingimund-wiki]]",
- "Dywed Annales Cambriae i Igmwnd ddod i Fôn a chymryd Maes Osfeilion, a Brut y Tywysogion iddo ddod i’r ynys ac ymladd brwydr Rhos Meilon.[[cite:ki-ac,g10-brut]] Heb fod ymhell o Lanbedr-goch, man masnachu a oedd eisoes yn hen erbyn hynny, cysylltwyd celc o Oes y Llychlynwyr ag Ingimundr a’i bobl, a yrrwyd o Ddulyn yn 902.[[cite:k3-lbg-ca]]"),
-])

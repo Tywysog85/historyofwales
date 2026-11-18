@@ -1,3 +1,0 @@
-=== SOURCE: https://www.dmm.org.uk/pitwork/html/gresford.htm FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dmm.org.uk'. (_ssl.c:1081)>
-
-=== SOURCE: https://www.dmm.org.uk/ukreport/5358-01.htm FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.dmm.org.uk'. (_ssl.c:1081)>

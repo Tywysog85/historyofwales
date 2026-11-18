@@ -1,3 +1,0 @@
-=== SOURCE: https://www.handbookofmineralogy.org/pdfs/vivianite.pdf FAILED No module named 'pypdf'
-
-=== SOURCE: https://rruff.info/doclib/hom/vivianite.pdf FAILED No module named 'pypdf'

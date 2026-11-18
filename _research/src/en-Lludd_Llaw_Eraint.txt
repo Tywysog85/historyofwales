@@ -1,7 +1,0 @@
-=== SOURCE: https://www.wales.ac.uk/documents/external/cawcs/pcl-moe.pdf FAILED HTTP Error 404: Not Found
-
-=== SOURCE: https://www.joellessacredgrove.com/Celtic/deitiesl-m.html#llud FAILED The read operation timed out
-
-=== SOURCE: https://www.oxfordreference.com/view/10.1093/acref/9780198609674.001.0001/acref-9780198609674-e-3308 FAILED HTTP Error 403: Forbidden
-
-=== SOURCE: https://web.archive.org/web/20010305231612/http://www.paralumun.com/celticgod.htm FAILED skipped: web.archive.org keeps failing

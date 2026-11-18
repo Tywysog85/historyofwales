@@ -1,4 +1,0 @@
-P = {
-3: ("The first message went out under the heading ‘Cenadwri Plant Cymru at Blant yr Holl Fyd trwy gyfrwng y Pellebr Diwifr’, tidings from the children of Wales to the children of the whole world by wireless telegraph, and the same words were sent every year from 1922 to 1927. It hoped that none of them, when they were older, would ever have to show their love for the land of their birth by hating and killing one another. Its day was 18 May, Goodwill Day.[[cite:g14-pcw-neges1927]]",
-    "Aeth y neges gyntaf allan dan y pennawd ‘Cenadwri Plant Cymru at Blant yr Holl Fyd trwy gyfrwng y Pellebr Diwifr’, ac anfonwyd yr un geiriau bob blwyddyn o 1922 hyd 1927. Gobeithiai na fyddai raid i’r un ohonynt, wedi tyfu’n hŷn, fyth ddangos eu cariad at wlad eu genedigaeth drwy gasáu a lladd y naill y llall. Ei diwrnod oedd 18 Mai, Dydd Ewyllys Da.[[cite:g14-pcw-neges1927]]"),
-}

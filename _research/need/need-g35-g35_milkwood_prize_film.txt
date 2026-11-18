@@ -1,5 +1,0 @@
-=== SOURCE: https://web.archive.org/web/20120303114656/http://www.prixitalia.rai.it/2008/pdf/vincitori_edizionipassate_en.pdf FAILED Stream has ended unexpectedly
-
-=== SOURCE: https://www.walesartsreview.org/t-james-jones-on-dylan-thomas/ FAILED <urlopen error timed out>
-
-=== SOURCE: https://web.archive.org/web/20160527111015/http://www.bfi.org.uk/films-tv-people/4ce2b6b96335f FAILED <urlopen error timed out>
