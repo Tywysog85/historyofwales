@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Book of Llandaf in full", "Llyfr Llandaf yn llawn",
+     "The sixth book in the library of the old books in full: the lives of Dyfrig, Teilo and Euddogwy, and the gifts of land by the kings of Glywysing, Gwent and Ergyng with their bounds in Old Welsh, the Latin beside W. J. Rees’s English of 1840.",
+     "Y chweched llyfr yn llyfrgell yr hen lyfrau yn llawn: bucheddau Dyfrig, Teilo ac Euddogwy, a rhoddion tir brenhinoedd Glywysing, Gwent ac Erging gyda’u terfynau yn yr Hen Gymraeg, y Lladin wrth ochr Saesneg W. J. Rees o 1840.",
+     "library-liber-landavensis.html"),
     ("2026-11-18", "The old churches of Wales", "Hen eglwysi Cymru",
      "Five old churches that kept their treasures: St Teilo’s, rebuilt at St Fagans with its wall paintings, the rood screen at Partrishow, Llangar by the Dee, the painted roof of Rug Chapel, and the shrine of Melangell at Pennant Melangell.",
      "Pum hen eglwys a gadwodd eu trysorau: eglwys Sant Teilo, a ailgodwyd yn Sain Ffagan â’i murluniau, croglen Partrisio, Llangar ger Dyfrdwy, to wedi’i beintio Capel y Rug, a chreirfa Melangell ym Mhennant Melangell.",
