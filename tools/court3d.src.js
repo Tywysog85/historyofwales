@@ -356,6 +356,9 @@ gl_FragColor.rgb = mix(gl_FragColor.rgb, fogC, fogFactor);
       const gg = new THREE.ExtrudeGeometry(sh, { depth: gt, bevelEnabled: false });
       gg.attributes.uv.array.forEach((v, i, arr) => { arr[i] = v / 2; });
       const gm = new THREE.Mesh(gg, gableMat); gm.rotation.y = Math.PI / 2; gm.position.set(gx - gt / 2, ey, 0); gm.castShadow = gm.receiveShadow = true; grp.add(gm);
+      // the roof carried over the top of the gable (a verge of slate or thatch), so from the end it reads as a roof, not a stone triangle
+      const ap = rh * (d / 2) / hd, ang = Math.atan2(ap, d / 2), L = Math.hypot(ap, d / 2), vt = mat === M.thatch ? .2 : .16;
+      [1, -1].forEach((s) => { const v = new THREE.Mesh(boxGeo(gt + .3, vt, L, mat), mat); v.position.set(gx, ey + ap / 2 + vt / 2 / Math.cos(ang), s * d / 4); v.rotation.x = s * ang; v.castShadow = v.receiveShadow = true; grp.add(v); });
     });
     return grp;
   }
