@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Over thirty old books about Wales added to the library", "Dros ddeg ar hugain o hen lyfrau am Gymru yn y llyfrgell",
+     "The library has grown again: Skene’s Four Ancient Books, the Iolo Manuscripts and Barddas, Enwogion Cymru, Cymru Fu, the Historie of Cambria of 1584, The Cymry of ’76, an 18th-century chapbook on the thirteen shires of Wales with my own English beside it, and the old Welsh dictionaries from Salesbury to Spurrell.",
+     "Mae’r llyfrgell wedi tyfu eto: Four Ancient Books Skene, Iolo Manuscripts a Barddas, Enwogion Cymru, Cymru Fu, Historie of Cambria 1584, The Cymry of ’76, llyfryn o’r ddeunawfed ganrif ar dair sir ar ddeg Cymru gyda fy Saesneg i wrth ei ochr, a’r hen eiriaduron Cymraeg o Salesbury i Spurrell.",
+     "library-four-ancient-books.html"),
     ("2026-11-18", "The Eisteddfod: from Cardigan Castle to the National", "Yr Eisteddfod: o Gastell Aberteifi i’r Genedlaethol",
      "A new long read on the Eisteddfod, from the Lord Rhys’s two chairs at Cardigan in 1176 to Carmarthen, Caerwys, the Gwyneddigion, Iolo’s Gorsedd, Llangollen 1858, the Chair and the Crown, the Urdd and Llangollen International, with every home of the National Eisteddfod from 1861 to 2026 on a map and in a table.",
      "Erthygl newydd am yr Eisteddfod, o ddwy gadair yr Arglwydd Rhys yn Aberteifi yn 1176 i Gaerfyrddin, Caerwys, y Gwyneddigion, Gorsedd Iolo, Llangollen 1858, y Gadair a’r Goron, yr Urdd ac Eisteddfod Ryngwladol Llangollen, gyda phob cartref i’r Eisteddfod Genedlaethol o 1861 hyd 2026 ar fap ac mewn tabl.",

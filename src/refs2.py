@@ -882,6 +882,9 @@ PAGES["family-history"] = L(
     (W, "John and Sheila Rowlands", "The Distribution of Surnames in Wales", "Nomina 29",
      "Where each Welsh surname was most common, from the marriage registers of 1813–37.", "Ble roedd pob cyfenw Cymreig fwyaf cyffredin, o gofrestri priodasau 1813–37.",
      "https://www.snsbi.org.uk/Nomina_articles/Nomina_29_Rowlands.pdf"),
+    (P, "Thomas Nicholas", "Annals and Antiquities of the Counties and County Families of Wales", "London, two volumes, 1872",
+     "County by county, the history of Wales and the pedigrees of its old families; free to read in full.", "Sir wrth sir, hanes Cymru ac achau ei hen deuluoedd; am ddim i’w ddarllen yn llawn.",
+     "https://archive.org/details/annalsantiquitie01nichuoft"),
     (P, "S. R. Meyrick (ed.)", "Heraldic Visitations of Wales and Part of the Marches between the years 1586 and 1613, by Lewys Dwnn", "Llandovery, two volumes, 1846",
      "The pedigrees of the families of Wales, written down by the deputy herald.", "Achau teuluoedd Cymru, wedi’u hysgrifennu gan y dirprwy herodr."),
     (B, "P. C. Bartrum", "Welsh Genealogies AD 300–1400 and Welsh Genealogies AD 1400–1500", "University of Wales Press, 1974; National Library of Wales, 1983",
@@ -900,3 +903,17 @@ PAGES["family-history"] = L(
 import cymroglyphics as _CG  # noqa: E402
 for _sid, _items in _CG.NEW.items():
     SHELF_EXTRA[_sid] += _items
+
+
+# ---------- Books on Ifan's library list still in copyright or with no scan online (18 Nov 2026) ----------
+SHELF_EXTRA["lit"] += [
+    (B, "W. Jenkyn Thomas", "The Welsh Fairy Book", "T. Fisher Unwin, 1908, with pictures by Willy Pogány",
+     "Tales of Wales for young readers: the Tylwyth Teg, the lake maidens, giants and heroes. The text is still in copyright in the UK until 2030, so it cannot go in the library yet.",
+     "Chwedlau Cymru i ddarllenwyr ifanc: y Tylwyth Teg, morynion y llynnoedd, cewri ac arwyr. Mae’r testun dan hawlfraint yn y DU tan 2030, felly ni all fynd i’r llyfrgell eto."),
+    (P, "Edward Anwyl", "The Gododdin Poems", "Transactions of the Honourable Society of Cymmrodorion, session 1909–10",
+     "Anwyl’s work on the Gododdin of Aneirin. No scan of that volume is online yet; libraries with the Transactions hold it.",
+     "Gwaith Anwyl ar Gododdin Aneirin. Nid oes sgan o’r gyfrol honno ar-lein eto; mae llyfrgelloedd sydd â’r Trafodion yn ei chadw."),
+    (P, "Iolo Morganwg (Edward Williams)", "Salmau yr Eglwys yn yr Anialwch", "Merthyr Tudful, 1812; second part 1827",
+     "Iolo’s own hymns for the Unitarians of Glamorgan, a book of faith and freedom. No scan is online yet; the National Library of Wales holds copies.",
+     "Emynau Iolo ei hun i Undodiaid Morgannwg, llyfr ffydd a rhyddid. Nid oes sgan ar-lein eto; mae copïau gan Lyfrgell Genedlaethol Cymru."),
+]
