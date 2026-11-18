@@ -213,6 +213,9 @@ def town_page(r, i, rows):
             for x in nxt) + "</ul>", "Towns nearby", "Trefi gerllaw")
 
     share = f'<p class="share no-print"><button type="button" class="btn" data-copy="{href(r)}">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>'
+    import library as LIB   # an old book printed in full that belongs to this town (src/library.py)
+    lib = LIB.read_btn(tid + ".html")
+    share = (f'<p class="l-links">{lib}</p>' if lib else "") + share
     main += section(share + g["further"](f"town:{tid}", TWW.wiki(r["en"]))
                     + f'<div class="pager"><a class="btn" href="towns.html">← {bi("All towns and villages", "Pob tref a phentref")}</a>'
                     + f'<a class="btn solid" href="towns.html#tw-{g["RP"].slug(la)}">{bi(f"More in {la}", f"Mwy {yn_lle(la_cy)}")} →</a></div>')
