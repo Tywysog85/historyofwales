@@ -154,6 +154,12 @@ When a fact has no proper source, list `slug | fact` lines in a file on the bran
 - New battles go in as `R(...)` lines in `src/ref_battles.py` (block "Battles found by reading Brut y Tywysogion") and write-ups in `src/battle_long_chron<N>.py` (added to `FILES`). Use the true year with the Brut's year beside it ("1146 (1145 in the Brut)": its years run one behind in the 1140s–1160s).
 - With archive.org and biography.wales blocked, cite the Brut by its library chapter (`brut()` in `battle_long_chron1.py`, quotes read in the JSON) and reuse the DWB cite keys already in `src/cites.py`; leave out any place fact no source in hand gives.
 
+### A page for every Welsh saint (18 November 2026)
+- Work queue: `notes/saints-master.md` (every Lives of the British Saints headword with Welsh churches, its vol:line in the OCR text, status). OCR of all four volumes and Rees: `/mnt/project-files/work/saints-research/` (fetched on the PC: archive.org `livesofbritishsa0Nbariuoft`); brief for helpers there too (`BRIEF.md`).
+- Each batch is `src/saintpages_<n><x>.py` (PEOPLE, LONG, CITES, REGION, LL) plus `src/saintpages_<n>z.py` (PICS: a church or well from Commons, shown as `c:`). `src/saintpages.py` loads them into people2, person_long, pictures and the saints' region lists (linking any saint already listed there).
+- Commons search is 429 from the cloud: one Remote Control round per batch runs `_work\saints\pics.py` on the PC (Commons API, list of `id | search`), then stage `pics<n>.json` and pick by eye.
+- Coordinates only from `wales-places.json` (GeoNames 500+, read from the geonamescache wheel) or `LL`; a llan with no coordinate is named in the text only.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.
