@@ -1,3 +1,0 @@
-=== RAW: https://archive.org/download/chronicleofkings00geof/chronicleofkings00geof_djvu.xml FAILED <urlopen error _ssl.c:1063: The handshake operation timed out>
-
-=== RAW: https://archive.org/download/chronicleofkings00geof/chronicleofkings00geof_hocr.html saved
