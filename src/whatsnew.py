@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-17", "The Lives of the Welsh Saints in full", "Bucheddau’r Saint yn llawn",
+     "The fifth book in the library of the old books in full: the lives of Dewi, Cadog, Illtud, Beuno, Padarn, Gwenfrewi and fifteen more, with Bonedd y Saint and the hymns to Curig, the Latin and the Welsh beside W. J. Rees’s English of 1853.",
+     "Y pumed llyfr yn llyfrgell yr hen lyfrau yn llawn: bucheddau Dewi, Cadog, Illtud, Beuno, Padarn, Gwenfrewi a phymtheg arall, gyda Bonedd y Saint a’r emynau i Gurig, y Lladin a’r Gymraeg wrth ochr Saesneg W. J. Rees o 1853.",
+     "library-lives-of-the-saints.html"),
     ("2026-11-17", "The History of Gruffudd ap Cynan in full", "Hanes Gruffudd ap Cynan yn llawn",
      "The fourth book in the library of the old books in full: the life of Gruffudd ap Cynan, King of Gwynedd, the only life of a Welsh king written in the Middle Ages, the Welsh of Peniarth MS 17 beside Arthur Jones’s English of 1910.",
      "Y pedwerydd llyfr yn llyfrgell yr hen lyfrau yn llawn: buchedd Gruffudd ap Cynan, brenin Gwynedd, yr unig fuchedd brenin o Gymro a ysgrifennwyd yn yr Oesoedd Canol, Cymraeg Llawysgrif Peniarth 17 wrth ochr Saesneg Arthur Jones o 1910.",
