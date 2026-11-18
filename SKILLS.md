@@ -67,6 +67,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### "Read the poem in full" and phone button spacing (18 November 2026)
+- Old-text pages get a solid button under the facts line: to the whole text on the page (`#in-full` / `#yn-llawn`) and/or the library (`library.full_ref`, poem when most paragraphs are verse). Set in `text_page` in build.py; nothing per page.
+- Skene's Welsh OCR read "h" as "b": cb→ch, tb→th, pb→ph, ngb→ngh are never Welsh, so they were fixed in bulk (keep Llongborth).
+- Phone overlap check: a Playwright script at 390 px flags buttons whose boxes touch (<4 px); spacing rules sit at the end of `src/v6.css` (later rules win over extra.css).
+
 ### Checking sources the cloud can't open (18 November 2026)
 - Most Welsh official sites (rcahmw.gov.uk, gov.wales, eryri.gov.wales, beacons-npa.gov.uk, cymdeithasenwaulleoedd.cymru, arxiv.org) are blocked from the cloud. Start Remote Control on the PC with a numbered list of URLs and ask for verbatim quotes, dates and "NOT FOUND"; copies go in `_work\placenames` (or a job folder) and are deleted after.
 - Eryri's PDFs are blocked even on the PC's scripts: ask Ifan to download the PDF into `_work`, then have the PC session extract it with pypdf.

@@ -562,6 +562,17 @@ for _p, (_bid, _cid) in {"text-dares.html": ("red-book-histories", "dares-1"), "
                 FOR_PAGE.setdefault(_p, (_b, _c))
 
 
+def full_ref(page):
+    """(link, is it a poem) for a page whose whole text is in the library, or None: for the "Read the poem in full" button
+    near the top of an old-text page (build.py text_page). A poem when most paragraphs of the part are verse."""
+    hit = FOR_PAGE.get(page)
+    if not hit:
+        return None
+    b, c = hit
+    ps = [p for p in ((c or b["chapters"][0]).get("welsh") or (c or b["chapters"][0]).get("english", [])) if not p.startswith(("@@", "## "))]
+    return (ch_href(b, c) if c else f'library-{b["id"]}.html'), bool(ps) and sum("\n" in p for p in ps) * 2 >= len(ps)
+
+
 def read_btn(page):
     """The solid "Read it in full" button for a page of the site that tells of a book in the library ("" if none)."""
     hit = FOR_PAGE.get(page)
@@ -598,7 +609,7 @@ CSS = """
 .lib-ed{margin:1.4rem 0 0;padding:1rem 1.1rem;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:var(--r);background:var(--card);font-size:.93rem}
 .lib-ed h3{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 .5rem}
 .lib-ed p{margin:.3rem 0}
-.lib-switch{display:none;gap:.4rem;margin:0 0 1rem;flex-wrap:wrap}
+.lib-switch{display:none;gap:.4rem;margin:1.2rem 0 1rem;flex-wrap:wrap}
 .lib-switch button{font:500 .85rem var(--f-mono);padding:.4rem .9rem;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .lib-switch button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#111}
 .lib-cols{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:start;margin-top:1.6rem}
@@ -815,7 +826,7 @@ def chapter_page(b, k):
         o_en, o_cy = ("Latin", "Lladin") if c.get("lang") == "la" else ("Welsh", "Cymraeg")
         switch = (f'<div class="lib-switch" role="group" aria-label="Show‖Dangos"><button type="button" data-v="cy" aria-pressed="false">{bi(o_en, o_cy)}</button>'
                   f'<button type="button" data-v="en" aria-pressed="false">{bi("English", "Saesneg")}</button></div>')
-    about = f'<a class="btn" href="{c["about"]}">{bi(*(c.get("aboutLab") or b.get("aboutLab", ("About this tale", "Am y chwedl hon"))))} →</a> ' if c.get("about") else ""
+    about = f'<a class="btn" href="{c["about"]}">{bi(*(c.get("aboutLab") or b.get("aboutLab", ("About this text", "Am y testun hwn"))))} →</a> ' if c.get("about") else ""
     note = (f'<p class="byline"><span>{bi(b["en"], b["cy"])} · {bi(f"part {k + 1} of {len(b["chapters"])}", f"rhan {k + 1} o {len(b["chapters"])}")}</span>'
             f'<span>{bi(f"{words(c):,} words", f"{words(c):,} o eiriau")}</span></p>')
     body = (f'<section class="article"><div class="wrap">{note}<p class="l-links">{about}<a class="btn" href="library-{b["id"]}.html">{bi("Contents", "Cynnwys")} →</a></p>'

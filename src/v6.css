@@ -1331,3 +1331,8 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .vid-q { width: 100%; max-width: 32rem; font: inherit; padding: .6rem .8rem; border: 1px solid currentColor; border-radius: 8px; background: transparent; color: inherit }
 .vid-jump a { white-space: nowrap }
 @media (max-width: 640px) { .vid-grid { grid-template-columns: 1fr 1fr; gap: .7rem } .vid b { font-size: .92rem; padding: .5rem .55rem .15rem } .vid-m { padding: 0 .55rem .55rem } }
+/* button rows never touch what comes next on a phone (Ifan, 18 Nov 2026: library buttons sat on the Welsh/English toggle) */
+.l-links, .share { margin-bottom: .9rem }
+.refs-all:has(.btn) { display: flex; flex-wrap: wrap; gap: .6rem }
+.refs-all + .refs-all { margin-top: .6rem }
+.share + .pager, .l-links + .pager { margin-top: 1.2rem }

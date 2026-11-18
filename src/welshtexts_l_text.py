@@ -52,7 +52,7 @@ FULL = {
         'Clo kelvid. kant kalan kid. kynvllid greid.',
         'Greid bleit blyghaud. Gretyw detyw duraud. gnaud branduriaeth.',
         'Gur oet eitoel gorvyreol. gordethol doeth.',
-        'Gvytbuil dragon. gosparth brython. gosgyman gvith.',
+        'Gvythuil dragon. gosparth brython. gosgyman gvith.',
         'Gnaud tryganet. gnaud kyhidet. gorsset metveith.',
         'Mettvin kywran. marchauc mitlan. mann meidrolaeth.',
         'Meitrid mur ior. maus pedir pedror. maur cor kyvoeth.',
