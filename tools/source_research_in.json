@@ -1,1647 +1,6768 @@
 {
- "branch": "claude/project-thread-j63wma",
- "out": "_research/need",
- "shards": 10,
+ "branch": "claude/project-thread-lt1m86",
+ "out": "_research/check",
+ "shards": 12,
  "read": 0,
- "chars": 250000,
- "threads": 6,
+ "chars": 30000,
+ "threads": 4,
  "items": [
   {
-   "key": "need-g03-mynachlog_ddu_Waldo_memorial_Rhos_Fach",
+   "key": "event-18-poems",
    "urls": [
-    "https://coflein.gov.uk/en/site/308733"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Dylan-Thomas"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g03-mynachlog_ddu_Waldo_memorial_Rhos_Fach",
+   "key": "event-a-bishop-of-the-britons-in-gaul",
    "urls": [
-    "https://coflein.gov.uk/en/sites/308733"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Council-of-Tours"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g04-bk_llandaf_wiki",
+   "key": "event-a-fort-at-cardiff",
    "urls": [
-    "https://www.library.wales/discover/digital-gallery/manuscripts/the-middle-ages/the-book-of-llandaff/"
+    "https://coflein.gov.uk/en/site/33",
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Cardiff-Castle"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g04-bk_llandaf_wiki",
+   "key": "event-a-fortress-at-usk",
    "urls": [
-    "https://resolve-he.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/text-of-the-book-of-llan-dav-reproduced-from-the-gwysaney-manuscript-edited-by-j-gwenogvryn-evans-with-the-cooperation-of-john-rhys-pp-li-428-with-14-plates-facsimile-reprint-national-library-of-wales-1979-10-by-post-1110-the-llandaff-charters-by-wendy-davies-pp-xi-206-with-1-plate-and-1-map-national-library-of-wales-1979-7-by-post-810-an-early-welsh-microcosm-studies-in-the-llandaff-charters-by-wendy-davies-studies-in-history-series-no-9-pp-xi-208-with-15-maps-royal-historical-society-1978-11/F03C9E5DE8AAF2AB63D9350DB1C846F6"
+    "https://coflein.gov.uk/en/site/93470"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g04-lp_tintern_cy",
+   "key": "event-a-million-welsh-speakers",
    "urls": [
-    "https://biography.wales/article/s-BLAC-JOH-1797"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Welsh-language"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g04-lp_tintern_cy",
+   "key": "event-a-welsh-grammar-in-milan",
    "urls": [
-    "https://www.newadvent.org/cathen/03780c.htm"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Gruffydd-Robert"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g04-k4_rhysend_wiki",
+   "key": "event-a-welsh-king",
    "urls": [
-    "https://biography.wales/article/s-GRUF-APR-1201"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Henry-VII-king-of-England"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g04-k4_rhysend_wiki",
+   "key": "event-a-welsh-prime-minister",
    "urls": [
-    "https://biography.wales/article/s2-GRUF-JOH-1881"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/David-Lloyd-George"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g11-eisteddfod_2003_the_National_Eisteddfod_of_2003_held_on_the",
+   "key": "event-agricola-completes-the-conquest",
    "urls": [
-    "http://news.bbc.co.uk/2/hi/uk_news/wales/2885441.stm",
-    "http://news.bbc.co.uk/2/hi/uk_news/wales/mid_/3139793.stm"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Gnaeus-Julius-Agricola"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g15-welsh_office_functions_and_goronwy_daniel",
+   "key": "event-an-english-prince-of-wales",
    "urls": [
-    "https://beta.nationalarchives.gov.uk/catalogue/id/C26",
-    "https://archives.library.wales/index.php/sir-goronwy-daniel-papers-2",
-    "https://api.parliament.uk/historic-hansard/commons/1966/dec/15/welsh-office-staff"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Edward-II-king-of-England"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g15-flag_1932_caernarfon",
+   "key": "event-asser-writes-alfreds-life",
    "urls": [
-    "https://paperspast.natlib.govt.nz/newspapers/KCC19320308.2.27",
-    "https://paperspast.natlib.govt.nz/newspapers/ST19320309.2.30"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Asser"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g15-flag_emoji_and_1999_bassey",
+   "key": "event-barti-ddu",
    "urls": [
-    "https://blog.emojipedia.org/emoji-flags-approved-for-england-scotland-wales/",
-    "https://www.unicode.org/L2/L2016/16180r-eng-scot-wales-flags.pdf",
-    "https://royalmint.com/link/f42a20f8533a43689c8f9fe414a662f0.aspx"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Bartholomew-Roberts"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g15-cofiwch_aberfan_2017",
+   "key": "event-bomb-at-the-temple-of-peace",
    "urls": [
-    "https://coflein.gov.uk/en/site/305925",
-    "https://coflein.gov.uk/en/site/305925/images"
+    "https://coflein.gov.uk/en/site/11820"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g17-tx_llywydd_wiki_Elis_Thomas_first_Presiding_Officer_1999_201",
+   "key": "event-bryn-cader-faner",
    "urls": [
-    "https://senedd.wales/senedd-now/news/tribute-to-lord-dafydd-elis-thomas/",
-    "https://nation.cymru/news/tributes-paid-to-lord-elis-thomas-first-presiding-officer-of-the-welsh-assembly/"
+    "https://coflein.gov.uk/en/site/302869"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g18-tx_apg_wiki_Cabinet_named_13_May_2026_portfolios_deputy_mini",
+   "key": "event-bryn-terfel-in-cardiff",
    "urls": [
-    "https://www.gov.wales/first-minister-rhun-ap-iorwerth-appoints-his-ministerial-team",
-    "https://www.gov.wales/written-statement-first-minister-announces-ministerial-team",
-    "https://nation.cymru/news/meet-the-new-welsh-government-cabinet-whos-in-and-what-are-their-roles/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Bryn-Terfel"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g18-tx_hrk_wiki_Robson_Kanu_chose_Wales_2010_through_grandmother",
+   "key": "event-builders-of-the-dolmens",
    "urls": [
-    "https://www.getreading.co.uk/sport/football/football-news/hal-robson-kanu-gets-wales-under-21s-4226650",
-    "https://www.goal.com/en/news/how-a-training-ground-joke-led-to-robson-kanus-wales-switch/1l7rdmdi1ay0l1ntxvk0dp3st1",
-    "https://www.fourfourtwo.com/news/robson-kanu-poised-profit-bale-ko"
+    "https://coflein.gov.uk/en/site/101450"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g18-tx_tdf18_wiki_stage_11_La_Rosiere_win_attack_in_last_km_yell",
+   "key": "event-cadwallon-defeats-northumbria",
    "urls": [
-    "https://cyclingweekly.com/news/racing/tour-de-france/geraint-thomas-storms-yellow-jersey-tour-de-france-2018-stage-11-victory-387120",
-    "https://www.rte.ie/sport/cycling/2018/0718/979586-thomas-sprints-into-tour-de-france-lead-martin-sixth"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Cadwallon"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g18-tx_gt2_wiki_Whitchurch_High_School_Maindy_Flyers_Luke_Rowe_j",
+   "key": "event-caer-gybi",
    "urls": [
-    "https://www.cyclingweekly.com/news/21-things-you-didnt-know-about-geraint-thomas",
-    "https://road.cc/content/news/245851-cardiff-paris-geraint-thomass-journey-yellow-jersey",
-    "https://africa.espn.com/olympics/story/_/id/24254384/the-welsh-high-school-breeds-champions-including-geraint-thomas-2018-tour-de-france-winner"
+    "https://coflein.gov.uk/en/site/32990",
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Holyhead"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g18-tx_gt2_wiki_Tour_de_Suisse_2022_first_British_winner",
+   "key": "event-caerwent-town-of-the-silures",
    "urls": [
-    "https://www.expressandstar.com/sport/uk-sports/2022/06/19/geraint-thomas-becomes-first-british-rider-to-win-tour-de-suisse/"
+    "https://coflein.gov.uk/en/site/33166"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g19-g19_brynglas_books",
+   "key": "event-caesar-writes-of-the-druids-of-britain",
    "urls": [
-    "https://powys-society.org/Kavanagh-OwenGlen.html",
-    "https://biography.wales/article/s2-POWY-COW-1872",
-    "https://era.brightminded.com/streaming-service-resource/3-the-battle-of-wales-battlefield-britain/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Druid"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g19-g19_royal_house_mach",
+   "key": "event-canwyll-y-cymry",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8469",
-    "https://coflein.gov.uk/en/site/29929/details"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Rhys-Prichard"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g19-g19_black_death_bbc",
+   "key": "event-caratacus-speaks-in-rome",
    "urls": [
-    "https://www.bbc.co.uk/history/british/middle_ages/black_01.shtml",
-    "https://www.bbc.co.uk/history/british/middle_ages/black_impact_01.shtml",
-    "https://www.bbc.co.uk/bitesize/guides/zfkt6g8/revision/6"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Caratacus"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g19-g19_blackprince",
+   "key": "event-caratacuss-last-stand",
    "urls": [
-    "https://www.westminster-abbey.org/abbey-commemorations/royals/edward-of-woodstock-the-black-prince",
-    "https://archives.history.ac.uk/richardII/black_prince.html",
-    "https://www.canterbury-archaeology.org.uk/?p=1573"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Caratacus"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g19-g19_lawgoch_cymmrodorion",
+   "key": "event-castell-henllys",
    "urls": [
-    "https://archive.org/stream/transactionsofho00hono/transactionsofho00hono_djvu.txt"
+    "https://coflein.gov.uk/en/site/94989"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g20-g20_placenames",
+   "key": "event-caswallon-against-caesar",
    "urls": [
-    "https://www.pembrokeshirecoast.wales/about-the-national-park/culture-and-heritage/place-names/",
-    "https://tenbytowncouncil.co.uk/tenby-town/",
-    "https://web.archive.org/web/20110604221011/http://www.bbc.co.uk/wales/whatsinaname/sites/placenames/pages/milfordhaven.shtml"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Cassivellaunus"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g20-g20_tenby_buildings",
+   "key": "event-conwy-taken-on-good-friday",
    "urls": [
-    "https://www.nationaltrust.org.uk/visit/wales/tudor-merchants-house",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=6169",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=6195"
+    "https://coflein.gov.uk/en/site/121",
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Conwy-Castle"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g20-g20_tenby_sea",
+   "key": "event-copper-from-the-great-orme",
    "urls": [
-    "https://rnli.org/find-my-nearest/lifeboat-stations/tenby-lifeboat-station",
-    "https://www.caldeyislandwales.com/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Great-Orme"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g20-g20_menharlech_song",
+   "key": "event-counties-with-welsh-names",
    "urls": [
-    "https://www.classical-music.com/features/works/welsh-songs/",
-    "https://www.army.mod.uk/learn-and-explore/about-the-army/corps-regiments-and-units/infantry/royal-welsh/regimental-band-and-corps-of-drums-of-the-royal-welsh"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Local-Government-Act-United-Kingdom-1972-effective-1974"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g20-g20_beaufort",
+   "key": "event-cunedda-comes-to-gwynedd",
    "urls": [
-    "https://historyrevealed.com/period/medieval/margaret-beaufort-mother-of-the-tudors",
-    "https://tudorhistory.org/secondary/beaufort/preface.html"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Cunedda-Wledig"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g21-g21_exchange_BBC_Wales_History_blog_Coal_Exchange_from_econo",
+   "key": "event-cwmbran",
    "urls": [
-    "https://www.bbc.co.uk/blogs/waleshistory/2012/01/cardiff_coal_exchange_economic_centre_entertainment_venue.html"
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Cwmbran"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g21-g21_radio_Lavernock_Point_nature_reserve_migrating_birds",
+   "key": "event-dafydd-ap-gwilym",
    "urls": [
-    "https://www.welshwildlife.org/nature-reserves/lavernock-point-penarth",
-    "https://www.welshwildlife.org/sites/default/files/2022-03/Lavernock-Point.pdf"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Dafydd-ap-Gwilym"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_bbc_canrif_bala",
+   "key": "event-dafydd-fights-on",
    "urls": [
-    "https://www.bbc.co.uk/cymru/canrif/1967.shtml",
-    "https://www.bbc.co.uk/cymru/canrif/1997.shtml",
-    "https://www.iaith.cymru/en/projects/language-planning-wales/bala-national-eisteddfod-2009"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/David-ap-Gruffudd"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_dwb_hrjones",
+   "key": "event-dafydd-prince-of-wales",
    "urls": [
-    "https://biography.wales/article/s-JONE-ROB-1894"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/David-ap-Llywelyn"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_pwllheli_eisteddfod",
+   "key": "event-death-at-cilmeri",
    "urls": [
-    "https://www.bbc.co.uk/cymru/canrif/1955.shtml",
-    "https://www.gwynedd.llyw.cymru/en/Council/News/Press-releases/Awst-2023/Trefniadau-ffyrdd-a-theithio-ar-gyfer-Eisteddfod-Genedlaethol-Ll%c5%b7n-ac-Eifionydd.aspx"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Llywelyn-ap-Gruffudd"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_hafan",
+   "key": "event-death-of-saint-david",
    "urls": [
-    "https://www.hafanpwllheli.co.uk/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Saint-David"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_dwb_madocks",
+   "key": "event-deiniol-at-bangor",
    "urls": [
-    "https://biography.wales/article/s-MADO-ALE-1774",
-    "https://www.bbc.co.uk/blogs/waleshistory/2011/12/william_madocks_the_cob_porthmadog.html"
+    "https://coflein.gov.uk/en/site/43727",
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Bangor-Cathedral"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_coflein_porthmadog",
+   "key": "event-escape-from-tenby",
    "urls": [
-    "https://coflein.gov.uk/en/site/401385",
-    "https://coflein.gov.uk/en/site/33029",
-    "https://coflein.gov.uk/en/site/23235"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Jasper-Tudor-duke-of-Bedford"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_cadw_cob_lawrence",
+   "key": "event-fire-at-penyberth",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=85406",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4437",
-    "https://coflein.gov.uk/en/site/17044"
+    "https://coflein.gov.uk/en/site/16699"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_bbc_canrif_1987",
+   "key": "event-frontinus-and-the-silures",
    "urls": [
-    "https://www.bbc.co.uk/cymru/canrif/1987.shtml"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Sextus-Julius-Frontinus"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_blaenau_quarries",
+   "key": "event-geralds-journey",
    "urls": [
-    "https://coflein.gov.uk/en/site/85487",
-    "https://www.nationalgallery.org.uk/about-us/press-and-media/press-releases-archive/manod-the-nation-s-treasure-caves",
-    "https://www.llechwedd.co.uk/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Giraldus-Cambrensis"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_bbc_canrif_1898",
+   "key": "event-gildas-writes",
    "urls": [
-    "https://www.bbc.co.uk/cymru/canrif/1898.shtml"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/De-excidio-et-conquestu-Britanniae"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_bethesda_coop",
+   "key": "event-green-and-white-at-crecy",
    "urls": [
-    "https://calmview.bangor.ac.uk/CalmView/rdf/catalog/PFA/15/7/2/61"
+    "https://web.archive.org/web/2025/https://www.britannica.com/event/Battle-of-Crecy"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_neuadd_ogwen",
+   "key": "event-gruffudd-ap-cynan-rebuilds-gwynedd",
    "urls": [
-    "https://www.neuaddogwen.com/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Gruffudd-ap-Cynan"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_coflein_dinorwig_power",
+   "key": "event-gwynfor-and-s4c",
    "urls": [
-    "https://coflein.gov.uk/en/site/408885/",
-    "https://www.geolsoc.org.uk/GeositesDinorwig"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Richard-Gwynfor-Evans"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_cricieth_visit",
+   "key": "event-gwynfor-evans-elected",
    "urls": [
-    "https://cadw.gov.wales/visit/places-to-visit/criccieth-castle",
-    "https://cadw.gov.wales/more-about-criccieth-castle"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Richard-Gwynfor-Evans"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_cadfan_stone",
+   "key": "event-harlech-and-aberystwyth",
    "urls": [
-    "https://coflein.gov.uk/en/site/302689/",
-    "https://www.peoplescollection.wales/items/13623"
+    "https://coflein.gov.uk/en/site/93729"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_talyllyn",
+   "key": "event-harri-tudur-is-born",
    "urls": [
-    "https://coflein.gov.uk/en/site/34946",
-    "https://www.talyllyn.co.uk/history"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Henry-VII-king-of-England"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_aberdyfi_more",
+   "key": "event-henry-morgan-at-panama",
    "urls": [
-    "https://web.archive.org/web/20140626031911/http://www.outwardbound.net/about-us/history/the-birth-of-outward-bound/",
-    "https://rnli.org/find-my-nearest/lifeboat-stations/aberdovey-lifeboat-station",
-    "https://www.aberdyfi.org/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Henry-Morgan-Welsh-buccaneer"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_maes_gwyddno",
+   "key": "event-hywel-dda-dies",
    "urls": [
-    "https://www.ancienttexts.org/library/celtic/ctexts/bbc38.html"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Hywel-Dda"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_barmouth",
+   "key": "event-hywel-goes-to-rome",
    "urls": [
-    "https://nationaltrust.org.uk/visit/wales/south-snowdonia/our-beginnings-at-dinas-oleu",
-    "https://coflein.gov.uk/en/site/34918",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4897"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Hywel-Dda"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_barmouth_b",
+   "key": "event-hywel-rules-most-of-wales",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4898"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Hywel-Dda"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_trawsfynydd_lake",
+   "key": "event-investiture-at-caernarfon",
    "urls": [
-    "https://coflein.gov.uk/en/site/33605",
-    "https://coflein.gov.uk/cy/safle/415006"
+    "https://coflein.gov.uk/en/site/95318",
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Caernarfon-Castle"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_penrhyndeudraeth",
+   "key": "event-its-not-unusual",
    "urls": [
-    "https://wildlifetrusts.org/nature-reserves/gwaith-powdwr",
-    "https://itv.com/news/wales/2023-04-14/inside-the-quiet-nature-reserve-with-an-explosive-past",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4852"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Tom-Jones"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_castell_deudraeth",
+   "key": "event-joseph-of-arimathea-comes-to-ynys-wydrin",
    "urls": [
-    "https://coflein.gov.uk/en/site/3029",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4841",
-    "https://portmeirion.wales/about/clough-williams-ellis"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Saint-Joseph-of-Arimathea"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_llandudno_tudno",
+   "key": "event-justice-of-south-wales",
    "urls": [
-    "https://llandudno-parish.org.uk/wordpress/st-tudnos-church/history-of-st-tudnos",
-    "https://coflein.gov.uk/en/site/43814"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Rhys-ap-Gruffudd"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_llandudno_resort",
+   "key": "event-keep-the-home-fires-burning",
    "urls": [
-    "https://coflein.gov.uk/en/site/33018",
-    "https://www.mostynestates.co.uk/bringing-llandudno-into-existence-1843-1848/",
-    "https://coflein.gov.uk/en/site/34159"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Ivor-Novello"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_llandudno_more",
+   "key": "event-lhuyd-shows-welsh-has-sister-tongues",
    "urls": [
-    "https://eisteddfod.wales/node/1428",
-    "https://historypoints.org/index.php?page=site-of-alice-liddell-s-holiday-home-west-shore",
-    "https://www.visitwales.com/attraction/historic-site/great-orme-tramway-509397"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Edward-Lhuyd"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_llanrwst",
+   "key": "event-llanelwy",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3612",
-    "https://biography.wales/article/s-WYNN-GWY-1300",
-    "https://coflein.gov.uk/en/site/16919"
+    "https://coflein.gov.uk/en/site/140540"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_betws",
+   "key": "event-lloyd-george-elected",
    "urls": [
-    "https://coflein.gov.uk/en/site/43655",
-    "https://coflein.gov.uk/en/site/23829"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/David-Lloyd-George"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_abergele_history",
+   "key": "event-llywelyn-fawr-dies",
    "urls": [
-    "https://www.abergeletowncouncil.gov.wales/en/history",
-    "https://web.archive.org/web/20130801231755/http://www.cpat.demon.co.uk/projects/longer/churches/conwy/16350.htm",
-    "https://abergelepost.com/penance-stone-st-michaels-church-abergele/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Llywelyn-ap-Iorwerth"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_abergele_gwrych",
+   "key": "event-llywelyn-fawr-supreme",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=231",
-    "https://coflein.gov.uk/en/site/418349",
-    "https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?id=186"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Llywelyn-ap-Iorwerth"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_abergele_hillforts",
+   "key": "event-llywelyn-strikes-back",
    "urls": [
-    "https://coflein.gov.uk/en/site/94799",
-    "https://coflein.gov.uk/en/site/303624?show=all"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Llywelyn-ap-Iorwerth"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g23-g23_ons_towns2021",
+   "key": "event-llywelyn-wins-at-aberconwy",
    "urls": [
-    "https://www.ons.gov.uk/peoplepopulationandcommunity/housing/articles/townsandcitiescharacteristicsofbuiltupareasenglandandwales/census2021"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Llywelyn-ap-Iorwerth"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_chirk",
+   "key": "event-macsen-wledig",
    "urls": [
-    "https://biography.wales/article/s2-SCOT-EVE-1880",
-    "https://maryjones.us/jce/chirk.html"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Magnus-Maximus"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_hawarden_library",
+   "key": "event-madog-sails-west",
    "urls": [
-    "https://www.gladstoneslibrary.org/about/the-history-of-the-library",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15025"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Madog-ab-Owain-Gwynedd"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_llangollen_eisteddfod",
+   "key": "event-madogs-voyage-in-print",
    "urls": [
-    "https://international-eisteddfod.co.uk/?p=10",
-    "https://visitwales.com/product/2173111"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Madog-ab-Owain-Gwynedd"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_holywell_shrine",
+   "key": "event-maredudd-ab-owain",
    "urls": [
-    "https://dioceseofshrewsbury.org/news/holywell-elevated-to-status-of-national-shrine",
-    "https://cathnews.com/2023/11/20/uk-bishops-elevate-st-winefrides-well-to-national-shrine-status/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Maredudd-ap-Owain"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_ruthin_houses",
+   "key": "event-maredudd-ransoms-his-people",
    "urls": [
-    "https://coflein.gov.uk/en/site/27555",
-    "https://peoplescollection.wales/story/1922801"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Maredudd-ap-Owain"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_rhyl",
+   "key": "event-mon-is-saved-by-boudica",
    "urls": [
-    "https://coflein.gov.uk/en/site/34232",
-    "https://coflein.gov.uk/en/site/416370",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14322",
-    "https://coflein.gov.uk/en/site/419001",
-    "https://rhyltowncouncil.org.uk/heritage.html"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Boudicca"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_prestatyn",
+   "key": "event-national-library-and-museum",
    "urls": [
-    "https://coflein.gov.uk/en/site/306722",
-    "https://coflein.gov.uk/en/site/92922",
-    "https://prestatyntc.gov.wales/visit/heritage/the-roman-bath-house/",
-    "https://prestatyntc.gov.wales/visit/heritage/"
+    "https://coflein.gov.uk/en/site/23293",
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/National-Library-of-Wales"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_corwen_statue",
+   "key": "event-natural-selection",
    "urls": [
-    "https://historypoints.org/index.php?page=owain-glyndwr-statue-corwen"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Alfred-Russel-Wallace"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_mold",
+   "key": "event-normans-at-chepstow",
    "urls": [
-    "https://www.britishmuseum.org/collection/object/H_1836-0902-1",
-    "https://coflein.gov.uk/en/site/410276/",
-    "https://www.peoplescollection.wales/discover/query/mold%20eisteddfod%201873"
+    "https://coflein.gov.uk/en/site/95237"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_wrexham_racecourse",
+   "key": "event-offas-dyke",
    "urls": [
-    "https://www.guinnessworldrecords.com/world-records/oldest-international-football-ground",
-    "https://coflein.gov.uk/en/site/414091/",
-    "https://welsh-sports-hall-of-fame.wales/on%20these%20days/faw-is-born-in-wrexham"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Offas-Dyke"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_wrexham_city",
+   "key": "event-one-king-for-all-wales",
    "urls": [
-    "https://news.wrexham.gov.uk/wrexham-becomes-waless-seventh-city/",
-    "https://www.royal.uk/king-and-queen-consort-visit-wrexham"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Gruffudd-ap-Llywelyn"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_stasaph_cathedral",
+   "key": "event-pantycelyns-first-hymns",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1461",
-    "https://stasaphcathedral.wales/cathedral/the-cathedrals-history/",
-    "https://heritage.churchinwales.org.uk/en/church-heritage-record-cathedral-ss-asaph-and-cyndeyrn-st-asaph-1835"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/William-Williams"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_stasaph_mathias",
+   "key": "event-patrick-goes-to-ireland",
    "urls": [
-    "https://biography.wales/article/s10-MATH-JAM-1934",
-    "https://arts.wales/news-and-events/news/north-wales-international-music-festival-2024"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Saint-Patrick"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_denbigh_cadw",
+   "key": "event-patrick-taken-by-irish-raiders",
    "urls": [
-    "https://cadw.gov.wales/visit/places-to-visit/denbigh-castle",
-    "https://cadw.gov.wales/visit/places-to-visit/denbigh-town-walls"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Saint-Patrick"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_flint_census",
+   "key": "event-pembroke-dock",
    "urls": [
-    "https://www.flintshire.gov.uk/en/Resident/Council-and-Democracy/Census-2021.aspx"
+    "https://coflein.gov.uk/en/site/33204"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_gresford_disaster",
+   "key": "event-plaid-cymru-founded",
    "urls": [
-    "https://news.wrexham.gov.uk/266-lives-lost-for-coal-gresford-colliery-disaster-90-years-on/",
-    "https://coflein.gov.uk/en/site/407803/",
-    "https://blog.oup.com/2024/09/remembering-gresford/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Plaid-Cymru"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_gresford_church",
+   "key": "event-pontcysyllte-opens",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1591",
-    "https://faculty.churchinwales.org.uk/CHR/ChurchDetails.aspx?id=3032",
-    "https://www.nationalchurchestrust.org/node/4141"
+    "https://coflein.gov.uk/en/site/34410",
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Pontcysyllte-aqueduct"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_gwyn_gresford",
+   "key": "event-pontcysyllte-world-heritage",
    "urls": [
-    "https://www.newadvent.org/cathen/15612a.htm",
-    "https://www.ruthinhistoryhanesrhuthun.org/broadsheet-73"
+    "https://coflein.gov.uk/en/site/34410",
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Pontcysyllte-aqueduct"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_wrexham_stgiles",
+   "key": "event-prince-of-wales",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1769",
-    "https://coflein.gov.uk/en/site/162808/",
-    "https://media.service.gov.wales/news/historic-church-of-st-giles-nears-end-of-essential-conservation-works"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/prince-of-Wales"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_dwb_powel",
+   "key": "event-protest-at-trefechan-bridge",
    "urls": [
-    "https://biography.wales/article/s-POWE-DAV-1540"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Welsh-Language-Society"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_minera",
+   "key": "event-radio-across-the-sea",
    "urls": [
-    "https://www.wrexhamheritage.wales/minera-lead-mines/",
-    "https://www.nmrs.org.uk/wp-content/uploads/2016/08/bm15.pdf"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/William-Henry-Preece"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_dwb_simwnt",
+   "key": "event-revenge-for-rhodri",
    "urls": [
-    "https://biography.wales/article/s-SIMW-FYC-1530"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Anarawd"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_connahsquay",
+   "key": "event-rhodri-ap-merfyn",
    "urls": [
-    "https://www.siryfflint.gov.uk/cy/PDFFiles/Countryside--Coast/Explore-Wepre-Park-Booklet.pdf",
-    "https://ports.org.uk/port.asp?id=274",
-    "https://nationalhistoricships.org.uk/register/146/kathleen-and-may"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Rhodri-Mawr"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_shotton",
+   "key": "event-rhodri-mawr-defeats-the-vikings",
    "urls": [
-    "https://coflein.gov.uk/en/site/300212/",
-    "https://www.deeside.com/history-shotton-steel-works-deeside",
-    "https://hansard.parliament.uk/Commons/2021-12-01/debates/shotton-steelworks-125th-anniversary"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Rhodri-Mawr"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_ruabon_terracotta",
+   "key": "event-rhodri-mawr-falls",
    "urls": [
-    "https://senedd.wales/visit/our-estate/the-pierhead/history-of-the-pierhead/",
-    "https://news.wrexham.gov.uk/welcome-to-terracottapolis-our-new-exhibition",
-    "https://www.typawb.wales/terracottapolis-local-history/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Rhodri-Mawr"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g24-g24_buckley_jubilee",
+   "key": "event-rhys-ap-tewdwr-falls",
    "urls": [
-    "https://www.buckleytc.gov.wales/?p=4081",
-    "https://buckleysociety.org.uk/jubilee-2/",
-    "https://www.peoplescollection.wales/items/1384186"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Rhys-ap-Tewdwr"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g25-g25_clynnog_ffynnon_beuno",
+   "key": "event-richard-price-and-liberty",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=3759",
-    "https://coflein.gov.uk/en/site/32193"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Richard-Price"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_bosworth_Polydore_Vergil_book_25",
+   "key": "event-robert-owen-at-new-lanark",
    "urls": [
-    "https://web.archive.org/web/20161220064739/http://www.philological.bham.ac.uk/polverg/25eng.html"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Robert-Owen"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_bosworth_battlefield",
+   "key": "event-roman-gold-at-dolaucothi",
    "urls": [
-    "https://historicengland.org.uk/listing/the-list/list-entry/1000004?section=official-list-entry",
-    "https://www.theguardian.com/science/2009/oct/28/battle-bosworth-dig-leicestershire",
-    "https://web.archive.org/web/20210308130200/https://www.bosworthbattlefield.org.uk/site-history/"
+    "https://coflein.gov.uk/en/site/95142"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_bosworth_Richard_III_wounds_and_the_Welsh_poem",
+   "key": "event-senedd-cymru",
    "urls": [
-    "https://www.bbc.co.uk/news/uk-wales-21441319"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/National-Assembly-for-Wales"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_prince_arthur",
+   "key": "event-silex-scintillans",
    "urls": [
-    "https://worcestercathedral.org.uk/heritage/prince-arthur",
-    "https://churchmonumentssociety.org/?p=7223",
-    "https://www.theartnewspaper.com/2002/06/01/the-re-enactment-of-prince-arthurs-1502-obsequies-directed-by-a-vanda-expert-and-the-gladiator-props-man"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Henry-Vaughan"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_richard_amerike",
+   "key": "event-strata-florida",
    "urls": [
-    "https://museums.bristol.gov.uk/narratives.php?irn=2372",
-    "https://www.bbc.co.uk/bristol/content/features/2002/04/29/amerike.shtml",
-    "https://bristol.ac.uk/media-library/sites/history/documents/Cabot%20sample.pdf"
+    "https://coflein.gov.uk/en/site/95764"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_amerike_2",
+   "key": "event-taliesin-sings-for-urien",
    "urls": [
-    "https://www.bbc.co.uk/history/british/tudors/americaname_01.shtml",
-    "https://www.westminster-abbey.org/abbey-commemorations/commemorations/edward-scott"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Taliesin-Welsh-poet"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_carew_castle",
+   "key": "event-tertullian-britons-subject-to-christ",
    "urls": [
-    "https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-1132-1/dissemination/pdf/119/119_270_307.pdf",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5937"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Tertullian"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_caerwys",
+   "key": "event-the-annals-of-wales",
    "urls": [
-    "https://legis.state.pa.us/cfdocs/legis/SpeakerBios/SpeakerBio.cfm?id=139",
-    "https://journals.library.wales/view/1218518/1218519/56",
-    "https://biography.wales/article/s-LLWY-ANG-1780"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Annales-Cambriae"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_court_of_great_sessions",
+   "key": "event-the-bishops-palace-at-st-davids",
    "urls": [
-    "https://archives.library.wales/index.php/court-of-great-sessions-in-wales",
-    "https://hira.hope.ac.uk/3711/1/History%20Compass%20-%202022%20-%20Walliss%20-%20The%20administration%20of%20justice%20in%20Wales%20during%20the%20long%20eighteenth%20century.pdf",
-    "https://discovery.nationalarchives.gov.uk/details/r/C257"
+    "https://coflein.gov.uk/en/site/21633"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_bible_act_1563",
+   "key": "event-the-black-book-of-carmarthen",
    "urls": [
-    "https://www.legislation.gov.uk/aep/Eliz1/5/28/contents"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Black-Book-of-Carmarthen"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_salesbury_dictionary_1547",
+   "key": "event-the-black-death",
    "urls": [
-    "https://editions.mml.ox.ac.uk/editions/dictengwel/"
+    "https://web.archive.org/web/2025/https://www.britannica.com/event/Black-Death"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_jesus_college",
+   "key": "event-the-bluestones-of-preseli",
    "urls": [
-    "https://www.british-history.ac.uk/vch/oxon/vol3/pp264-279",
-    "https://www.jesus.ox.ac.uk/our-community/about-us"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Stonehenge"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_cambriae_typus",
+   "key": "event-the-book-of-aneirin",
    "urls": [
-    "https://www.library.wales/collections/learn-more/maps/early-mapping-of-wales",
-    "https://mappingwelshmarches.ac.uk/?p=158",
-    "https://www.rmg.co.uk/collections/objects/rmgc-object-565352"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/The-Book-of-Aneirin"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_tudur_aled_DWB",
+   "key": "event-the-book-of-llandaf",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Book-of-Llandaff"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-book-of-taliesin",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/The-Book-of-Taliesin"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-book-of-the-three-birds",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Morgan-Llwyd"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-britannia-bridge",
+   "urls": [
+    "https://coflein.gov.uk/en/site/34614",
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Britannia-Bridge"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-carmarthen-eisteddfod",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Dafydd-ap-Edmwnd"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-church-in-wales",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Church-in-Wales"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-circulating-schools",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Griffith-Jones"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-coal-exchange-opens",
+   "urls": [
+    "https://coflein.gov.uk/en/site/31766"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-council-at-aberdyfi",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Llywelyn-ap-Iorwerth"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-council-of-the-silures",
+   "urls": [
+    "https://coflein.gov.uk/en/site/33166"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-court-of-great-sessions",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Court-of-Great-Sessions"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-cymmrodorion",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Cymmrodorion-Society"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-druids-of-mon",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Druid"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-education-act",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Elementary-Education-Act"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-equals-sign",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Robert-Recorde"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-family-at-trefeca",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Howel-Harris"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-fed",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/South-Wales-Miners-Federation"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-ffestiniog-railway-carries-passengers",
+   "urls": [
+    "https://coflein.gov.uk/en/site/34660"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-first-eisteddfod",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/art/eisteddfod"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-first-king-of-all-wales-falls",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Gruffudd-ap-Llywelyn"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-first-million-pound-cheque",
+   "urls": [
+    "https://coflein.gov.uk/en/site/31766"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-first-old-age-pensions",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Old-Age-Pensions-Act-United-Kingdom-1908"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-first-railway-locomotive",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Richard-Trevithick"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-first-welsh-book",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Yn-y-lhyvyr-hwnn"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-first-welsh-dictionary",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/William-Salesbury"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-fortress-at-caerleon",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Caerleon"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-four-branches-are-written",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/The-Four-Branches-of-the-Mabinogi"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-fuel-cell",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/William-Robert-Grove"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-general-strike",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/event/General-Strike-of-1926"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-glamorganshire-canal-opens",
+   "urls": [
+    "https://coflein.gov.uk/en/site/34425",
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Glamorganshire-Canal"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-history-of-the-britons",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Historia-Brittonum"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-history-of-the-kings-of-britain",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Historia-regum-Britanniae"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-lord-rhys",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Rhys-ap-Gruffudd"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-lord-rhys-dies",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Rhys-ap-Gruffudd"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-menai-bridge",
+   "urls": [
+    "https://coflein.gov.uk/en/site/43063",
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Menai-Bridge"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-methodist-revival",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Howel-Harris"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-methodists-break-away",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Presbyterian-Church-of-Wales"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-microphone",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/David-Hughes"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-miners-buy-tower",
+   "urls": [
+    "https://coflein.gov.uk/en/site/91586"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-mumbles-railway",
+   "urls": [
+    "https://coflein.gov.uk/en/site/34832"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-new-testament-in-welsh",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/William-Salesbury"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-nhs",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Aneurin-Bevan"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-penrhyn-lockout",
+   "urls": [
+    "https://coflein.gov.uk/en/site/40564"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-peoples-of-wales",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Silures"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-pillar-of-eliseg",
+   "urls": [
+    "https://coflein.gov.uk/en/site/165274"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-psalms-in-song",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Edmwnd-Prys"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-red-book-of-hergest",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/The-Red-Book-of-Hergest"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-red-dragon-made-official",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/flag-of-Wales"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-siege-of-harlech",
+   "urls": [
+    "https://coflein.gov.uk/en/site/93729"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-silures-defeat-a-legion",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Silures"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-synod-at-llanddewi-brefi",
+   "urls": [
+    "https://coflein.gov.uk/en/site/33044"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-taff-vale-railway",
+   "urls": [
+    "https://coflein.gov.uk/en/site/91550"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-tournament-at-carew",
+   "urls": [
+    "https://coflein.gov.uk/en/site/92709"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-university-of-wales",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/University-of-Wales"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-visions-of-the-sleeping-bard",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Ellis-Wynne"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-the-welsh-bible",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/William-Morgan-Welsh-bishop"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-thomas-button-in-hudson-bay",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Thomas-Button"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-thomas-charless-schools",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Thomas-Charles"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-tinopolis",
+   "urls": [
+    "https://coflein.gov.uk/en/site/33068",
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Llanelli-Wales"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-tintern-abbey",
+   "urls": [
+    "https://coflein.gov.uk/en/site/359",
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Tintern-Abbey"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-treaty-of-montgomery",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Treaty-of-Montgomery"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-trer-ceiri",
+   "urls": [
+    "https://coflein.gov.uk/en/site/95292"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-victory-at-bosworth",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/event/Battle-of-Bosworth-Field"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-victory-at-glasbury",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Gruffudd-ap-Llywelyn"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-victory-at-leominster",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Gruffudd-ap-Llywelyn"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-victory-at-llandudoch",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Rhys-ap-Tewdwr"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-wales-in-magna-carta",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Magna-Carta"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-welsh-for-every-child",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Welsh-language"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-welsh-in-the-census",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Welsh-language"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-welsh-language-act",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Welsh-Language-Act-Wales-1967"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-welsh-language-act-1993",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Welsh-Language-Act-Wales-1993"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-william-at-st-davids",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Rhys-ap-Tewdwr"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-y-gododdin",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Y-Gododdin"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "event-yale",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Elihu-Yale"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-adam-of-usk",
+   "urls": [
+    "https://biography.wales/article/s-ADAM-OFU-1352",
+    "https://www.oxforddnb.com/view/article/98"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-alexander-cordell",
+   "urls": [
+    "https://biography.wales/search?query=Alexander+Cordell&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-alfred-russel-wallace",
+   "urls": [
+    "https://biography.wales/article/s6-WALL-RUS-1823",
+    "https://www.oxforddnb.com/view/article/36700"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-alun-hoddinott",
+   "urls": [
+    "https://biography.wales/article/s10-HODD-ALU-1929",
+    "https://www.oxforddnb.com/view/article/99941"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-alun-wyn-jones",
+   "urls": [
+    "https://biography.wales/search?query=Alun+Wyn+Jones&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-amy-dillwyn",
+   "urls": [
+    "https://biography.wales/article/s12-DILL-AMY-1845",
+    "https://www.oxforddnb.com/view/article/37358"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-anarawd",
+   "urls": [
+    "https://biography.wales/article/s-ANAR-APR-0857",
+    "https://www.oxforddnb.com/view/article/458"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-andrew-vicari",
+   "urls": [
+    "https://biography.wales/article/s15-VACC-GIO-1932"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-aneirin",
+   "urls": [
+    "https://biography.wales/article/s-ANEI-RIN-0550",
+    "https://www.oxforddnb.com/view/article/535"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-aneurin-bevan",
+   "urls": [
+    "https://biography.wales/article/s2-BEVA-ANE-1897",
+    "https://www.oxforddnb.com/view/article/30740"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ann-griffiths",
+   "urls": [
+    "https://biography.wales/article/s-GRIF-ANN-1776",
+    "https://www.oxforddnb.com/view/article/11614"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-anthony-hopkins",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Anthony-Hopkins",
+    "https://biography.wales/search?query=Sir+Anthony+Hopkins&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-arawn",
+   "urls": [
+    "https://biography.wales/search?query=Arawn&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-arianrhod",
+   "urls": [
+    "https://biography.wales/search?query=Arianrhod+ferch+D%C3%B4n&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-arthur",
+   "urls": [
+    "https://biography.wales/search?query=Arthur&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-asser",
+   "urls": [
+    "https://biography.wales/article/s-ASSE-JOH-0909",
+    "https://www.oxforddnb.com/view/article/810"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-augustus-john",
+   "urls": [
+    "https://biography.wales/article/s2-JOHN-EDW-1878",
+    "https://www.oxforddnb.com/view/article/34196"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-bardd-y-brenin",
+   "urls": [
+    "https://biography.wales/article/s-JONE-EDW-1752",
+    "https://www.oxforddnb.com/view/article/14997"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-barry-john",
+   "urls": [
+    "https://biography.wales/search?query=Barry+John&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-barti-ddu",
+   "urls": [
+    "https://biography.wales/article/s-ROBE-BAR-1682",
+    "https://www.oxforddnb.com/view/article/23744"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-bedwyr",
+   "urls": [
+    "https://biography.wales/search?query=Bedwyr+fab+Pedrog&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-beli-mawr",
+   "urls": [
+    "https://biography.wales/search?query=Beli+Mawr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-bertrand-russell",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/35875",
+    "https://biography.wales/search?query=Bertrand+Russell&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-betsi-cadwaladr",
+   "urls": [
+    "https://biography.wales/article/s12-DAVI-ELI-1789",
+    "https://www.oxforddnb.com/view/article/48650"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-betty-campbell",
+   "urls": [
+    "https://biography.wales/article/s14-CAMP-ELI-1934",
+    "https://www.oxforddnb.com/view/article/90000380193"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-beuno",
+   "urls": [
+    "https://biography.wales/article/s-BEUN-O00-0642",
+    "https://www.oxforddnb.com/view/article/2317"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-bill-frost",
+   "urls": [
+    "https://biography.wales/search?query=Bill+Frost&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-billy-hughes",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/34046",
+    "https://biography.wales/search?query=Billy+Hughes&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-billy-meredith",
+   "urls": [
+    "https://biography.wales/article/s2-MERE-WIL-1874",
+    "https://www.oxforddnb.com/view/article/58286"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-blanche-parry",
+   "urls": [
+    "https://biography.wales/article/s7-PARR-BLA-1508",
+    "https://www.oxforddnb.com/view/article/65989"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-bleddyn-ap-cynfyn",
+   "urls": [
+    "https://biography.wales/article/s-BLED-APC-1025",
+    "https://www.oxforddnb.com/view/article/48537"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-blodeuwedd",
+   "urls": [
+    "https://biography.wales/search?query=Blodeuwedd&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-bonnie-tyler",
+   "urls": [
+    "https://biography.wales/search?query=Bonnie+Tyler&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-bran-fendigaid",
+   "urls": [
+    "https://biography.wales/search?query=Br%C3%A2n+the+Blessed&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-branwen",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Branwen",
+    "https://biography.wales/search?query=Branwen+ferch+Ll%C5%B7r&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-brian-josephson",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Brian-Josephson",
+    "https://biography.wales/search?query=Brian+Josephson&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-briog",
+   "urls": [
+    "https://biography.wales/article/s-BRIO-G00-0500"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-brochwel-ysgithrog",
+   "urls": [
+    "https://biography.wales/article/s-BROC-YSG-0502",
+    "https://www.oxforddnb.com/view/article/3466"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-brychan",
+   "urls": [
+    "https://biography.wales/article/s-BRYC-APA-0419",
+    "https://www.oxforddnb.com/view/article/51949"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-bryn-terfel",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Bryn-Terfel",
+    "https://biography.wales/search?query=Sir+Bryn+Terfel&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-brynach",
+   "urls": [
+    "https://biography.wales/article/s-BRYN-ACH-0500",
+    "https://www.oxforddnb.com/view/article/51950"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-buddug",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/2732",
+    "https://biography.wales/search?query=Boudica&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cadell-ap-rhodri",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/4296",
+    "https://biography.wales/search?query=Cadell+ap+Rhodri&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cadfan",
+   "urls": [
+    "https://biography.wales/article/s-CADF-AN0-0550",
+    "https://www.oxforddnb.com/view/article/4313"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cadog",
+   "urls": [
+    "https://biography.wales/article/s-CADO-G00-0497",
+    "https://www.oxforddnb.com/view/article/4306"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cadwaladr",
+   "urls": [
+    "https://biography.wales/search?query=Cadwaladr+Fendigaid&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cadwallon",
+   "urls": [
+    "https://biography.wales/article/s-CADW-APC-0591",
+    "https://www.oxforddnb.com/view/article/4322"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cadwallon-lawhir",
+   "urls": [
+    "https://biography.wales/search?query=Cadwallon+Lawhir&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cai",
+   "urls": [
+    "https://biography.wales/search?query=Cai+fab+Cynyr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-caradog-freichfras",
+   "urls": [
+    "https://biography.wales/search?query=Caradog+Freichfras&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-caradog-griffith-rhys-jones",
+   "urls": [
+    "https://biography.wales/article/s-JONE-RHY-1834",
+    "https://www.oxforddnb.com/view/article/52650"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-caradog-llancarfan",
+   "urls": [
+    "https://biography.wales/article/s-CARA-DOG-1135",
+    "https://www.oxforddnb.com/view/article/4605"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-caradog-prichard",
+   "urls": [
+    "https://biography.wales/article/s10-PRIC-CAR-1904",
+    "https://www.oxforddnb.com/view/article/61284"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-carannog",
+   "urls": [
+    "https://biography.wales/article/s-CARA-APC-0550",
+    "https://www.oxforddnb.com/view/article/4343"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-caratacus",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/4601",
+    "https://biography.wales/search?query=Caratacus&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-carnhuanawc",
+   "urls": [
+    "https://biography.wales/article/s-PRIC-THO-1787",
+    "https://www.oxforddnb.com/view/article/22768"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-carwyn-jones",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Carwyn-Jones",
+    "https://biography.wales/search?query=Carwyn+Jones&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-caswallon",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/4863",
+    "https://biography.wales/search?query=Cassivellaunus&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-catherine-zeta-jones",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Catherine-Zeta-Jones",
+    "https://biography.wales/search?query=Catherine+Zeta-Jones&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-catrin-glyndwr",
+   "urls": [
+    "https://biography.wales/search?query=Catrin+Glynd%C5%B5r&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-catrin-o-ferain",
+   "urls": [
+    "https://biography.wales/article/s-CATR-BER-1534",
+    "https://www.oxforddnb.com/view/article/67988"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cayo-evans",
+   "urls": [
+    "https://biography.wales/article/s10-CAYO-JUL-1937"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ceiriog",
+   "urls": [
+    "https://biography.wales/article/s-HUGH-CEI-1832",
+    "https://www.oxforddnb.com/view/article/14082"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cennydd",
+   "urls": [
+    "https://biography.wales/search?query=Saint+Cennydd&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ceri-richards",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/31602",
+    "https://biography.wales/search?query=Ceri+Richards&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ceridwen",
+   "urls": [
+    "https://biography.wales/search?query=Ceridwen&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cerys-matthews",
+   "urls": [
+    "https://biography.wales/search?query=Cerys+Matthews&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-charlotte-church",
+   "urls": [
+    "https://biography.wales/search?query=Charlotte+Church&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-christmas-evans",
+   "urls": [
+    "https://biography.wales/article/s-EVAN-CHR-1766",
+    "https://www.oxforddnb.com/view/article/8946"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-clara-novello-davies",
+   "urls": [
+    "https://biography.wales/article/s2-DAVI-NOV-1861"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cliff-morgan",
+   "urls": [
+    "https://biography.wales/article/s12-MORG-ISA-1930",
+    "https://www.oxforddnb.com/view/article/109249"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-clive-granger",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/101749",
+    "https://biography.wales/search?query=Sir+Clive+Granger&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-clive-sullivan",
+   "urls": [
+    "https://biography.wales/article/s12-SULL-CLI-1943",
+    "https://www.oxforddnb.com/view/article/75586"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-clough-williams-ellis",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/31839",
+    "https://biography.wales/search?query=Sir+Clough+Williams-Ellis&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-clydno-eidyn",
+   "urls": [
+    "https://biography.wales/search?query=Clydno+Eidyn&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-coel-hen",
+   "urls": [
+    "https://biography.wales/search?query=Coel+Hen&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-colin-jackson",
+   "urls": [
+    "https://biography.wales/search?query=Colin+Jackson&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cranogwen",
+   "urls": [
+    "https://biography.wales/article/s-REES-JAN-1839",
+    "https://www.oxforddnb.com/view/article/48648"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-culhwch",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/art/Kulhwch-and-Olwen",
+    "https://biography.wales/search?query=Culhwch&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cunedda",
+   "urls": [
+    "https://biography.wales/article/s-CUNE-WLE-0380",
+    "https://www.oxforddnb.com/view/article/39297"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cybi",
+   "urls": [
+    "https://biography.wales/article/s-CYBI-APS-0490",
+    "https://www.oxforddnb.com/view/article/6987"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cynan",
+   "urls": [
+    "https://biography.wales/article/s2-JONE-EVA-1895",
+    "https://www.oxforddnb.com/view/article/55461"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cynan-garwyn",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/51393",
+    "https://biography.wales/search?query=Cynan+Garwyn&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cynan-meiriadog",
+   "urls": [
+    "https://biography.wales/search?query=Cynan+Meiriadog&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cynddelw",
+   "urls": [
+    "https://biography.wales/article/s-CYND-BRY-1155",
+    "https://www.oxforddnb.com/view/article/48540"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cyndeyrn",
+   "urls": [
+    "https://biography.wales/article/s1-CYND-EYR-0518",
+    "https://www.oxforddnb.com/view/article/15426"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cynfarch-oer",
+   "urls": [
+    "https://biography.wales/search?query=Cynfarch+Oer&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cynfelyn",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/6939",
+    "https://biography.wales/search?query=Cunobelinus&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cyngen",
+   "urls": [
+    "https://biography.wales/article/s-CYNG-POW-0778",
+    "https://www.oxforddnb.com/view/article/51399"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-d-j-williams",
+   "urls": [
+    "https://biography.wales/article/s2-WILL-JOH-1885",
+    "https://www.oxforddnb.com/view/article/61285"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dafydd-ab-edmwnd",
+   "urls": [
+    "https://biography.wales/article/s-DAFY-ABE-1450",
+    "https://www.oxforddnb.com/view/article/48541"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dafydd-ap-gruffudd",
+   "urls": [
+    "https://biography.wales/article/s-DAFY-APG-1283",
+    "https://www.oxforddnb.com/view/article/7324"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dafydd-ap-gwilym",
+   "urls": [
+    "https://biography.wales/article/s12-DAFY-APG-1340",
+    "https://www.oxforddnb.com/view/article/7210"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dafydd-ap-llywelyn",
+   "urls": [
+    "https://biography.wales/article/s-DAFY-APL-1246",
+    "https://www.oxforddnb.com/view/article/7323"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dafydd-elis-thomas",
+   "urls": [
+    "https://biography.wales/search?query=Dafydd+Elis-Thomas&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dafydd-iwan",
+   "urls": [
+    "https://biography.wales/search?query=Dafydd+Iwan&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dafydd-wigley",
+   "urls": [
+    "https://biography.wales/search?query=Dafydd+Wigley&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dai-rees",
+   "urls": [
+    "https://biography.wales/article/s8-REES-JAM-1913",
+    "https://www.oxforddnb.com/view/article/51548"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-daniel-james-gwyrosydd",
+   "urls": [
+    "https://biography.wales/article/s-JAME-DAN-1847"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-daniel-owen",
+   "urls": [
+    "https://biography.wales/article/s-OWEN-DAN-1836",
+    "https://www.oxforddnb.com/view/article/45943"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dannie-abse",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/108587",
+    "https://biography.wales/search?query=Dannie+Abse&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-david-brunt",
+   "urls": [
+    "https://biography.wales/article/s2-BRUN-DAV-1886",
+    "https://www.oxforddnb.com/view/article/32138"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-david-davies-llandinam",
+   "urls": [
+    "https://biography.wales/article/s-DAVI-DAV-1818",
+    "https://www.oxforddnb.com/view/article/37343"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-david-edward-hughes",
+   "urls": [
+    "https://biography.wales/article/s-HUGH-EDW-1831",
+    "https://www.oxforddnb.com/view/article/14066"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-david-griffiths-missionary",
+   "urls": [
+    "https://biography.wales/article/s-GRIF-DAV-1792",
+    "https://www.oxforddnb.com/view/article/11615"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-david-jones-artist",
+   "urls": [
+    "https://biography.wales/article/s10-JONE-MIC-1895",
+    "https://www.oxforddnb.com/view/article/31294"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-david-thomas-iron",
+   "urls": [
+    "https://biography.wales/article/s-THOM-DAV-1794",
+    "https://www.oxforddnb.com/view/article/49469"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-deiniol",
+   "urls": [
+    "https://biography.wales/article/s-DEIN-IOL-0584",
+    "https://www.oxforddnb.com/view/article/7110"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-desmond-llewelyn",
+   "urls": [
+    "https://biography.wales/article/s12-LLEW-WIL-1914"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dewi-sant",
+   "urls": [
+    "https://biography.wales/article/s-DEWI-SAN-0600",
+    "https://www.oxforddnb.com/view/article/7206"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dic-aberdaron",
+   "urls": [
+    "https://biography.wales/article/s-JONE-ROB-1780",
+    "https://www.oxforddnb.com/view/article/15076"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dic-penderyn",
+   "urls": [
+    "https://biography.wales/article/s-LEWI-RIC-1807",
+    "https://www.oxforddnb.com/view/article/48760"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dogfael",
+   "urls": [
+    "https://biography.wales/article/s-DOGM-SAN-0500",
+    "https://www.oxforddnb.com/view/article/7769"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-donald-davies",
+   "urls": [
+    "https://biography.wales/article/s8-DAVI-WAT-1924",
+    "https://www.oxforddnb.com/view/article/74127"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-duffy",
+   "urls": [
+    "https://biography.wales/search?query=Duffy&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dwynwen",
+   "urls": [
+    "https://biography.wales/search?query=Saint+Dwynwen&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dyfrig",
+   "urls": [
+    "https://biography.wales/article/s-DYFR-SAN-0475",
+    "https://www.oxforddnb.com/view/article/8124"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dylan-ail-don",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Dylan",
+    "https://biography.wales/search?query=Dylan+Eil+Ton&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dylan-thomas",
+   "urls": [
+    "https://biography.wales/article/s10-THOM-MAR-1914",
+    "https://www.oxforddnb.com/view/article/36471"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-edmwnd-prys",
+   "urls": [
+    "https://biography.wales/article/s-PRYS-EDM-1544",
+    "https://www.oxforddnb.com/view/article/22856"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ednyfed-fychan",
+   "urls": [
+    "https://biography.wales/article/s-EDNY-FYC-1246",
+    "https://www.oxforddnb.com/view/article/8509"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-edward-bowen",
+   "urls": [
+    "https://biography.wales/article/s8-BOWE-GEO-1911",
+    "https://www.oxforddnb.com/view/article/49587"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-edward-lhuyd",
+   "urls": [
+    "https://biography.wales/article/s-LHUY-EDW-1660",
+    "https://www.oxforddnb.com/view/article/16633"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-efnysien",
+   "urls": [
+    "https://biography.wales/search?query=Efnysien&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-eigr",
+   "urls": [
+    "https://biography.wales/search?query=Eigr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-eileen-beasley",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/105629",
+    "https://biography.wales/search?query=Eileen+Beasley&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-elaine-morgan",
+   "urls": [
+    "https://biography.wales/article/s12-MORG-NEV-1920"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-eleanor-de-montfort",
+   "urls": [
+    "https://biography.wales/article/s11-ELEA-WRL-1200",
+    "https://www.oxforddnb.com/view/article/19046"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-elffin",
+   "urls": [
+    "https://biography.wales/search?query=Elffin+ap+Gwyddno&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-elfoddw",
+   "urls": [
+    "https://biography.wales/article/s-ELFO-DDW-0809",
+    "https://www.oxforddnb.com/view/article/39235"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-elihu-yale",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/30183",
+    "https://biography.wales/search?query=Elihu+Yale&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-elis-gruffydd",
+   "urls": [
+    "https://biography.wales/article/s-GRUF-ELI-1490",
+    "https://www.oxforddnb.com/view/article/56714"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-elisedd",
+   "urls": [
+    "https://biography.wales/search?query=Elisedd+ap+Gwylog&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-elizabeth-andrews",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/55090",
+    "https://biography.wales/search?query=Elizabeth+Andrews&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-elizabeth-phillips-hughes",
+   "urls": [
+    "https://biography.wales/article/s-HUGH-PHI-1851",
+    "https://www.oxforddnb.com/view/article/37579"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ellis-wynne",
+   "urls": [
+    "https://biography.wales/article/s-WYNN-ELL-1670",
+    "https://www.oxforddnb.com/view/article/30158"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-eluned-morgan",
+   "urls": [
+    "https://biography.wales/search?query=Eluned+Morgan&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-emlyn-williams",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/39950",
+    "https://biography.wales/search?query=Emlyn+Williams&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-emrys-ap-iwan",
+   "urls": [
+    "https://biography.wales/article/s-JONE-AMB-1848",
+    "https://www.oxforddnb.com/view/article/61279"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-emrys-wledig",
+   "urls": [
+    "https://biography.wales/article/s-AMBR-AUR-0475",
+    "https://www.oxforddnb.com/view/article/436"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-enid",
+   "urls": [
+    "https://biography.wales/search?query=Enid+ferch+Ynywl&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-euddogwy",
+   "urls": [
+    "https://biography.wales/article/s-EUDD-OGW-0600",
+    "https://www.oxforddnb.com/view/article/20948"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-evan-james-williams",
+   "urls": [
+    "https://biography.wales/article/s14-WILL-JAM-1903",
+    "https://www.oxforddnb.com/view/article/38131"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-evan-roberts",
+   "urls": [
+    "https://biography.wales/article/s2-ROBE-JOH-1878",
+    "https://www.oxforddnb.com/view/article/46333"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-frances-hoggan",
+   "urls": [
+    "https://biography.wales/article/s11-HOGG-ELI-1843",
+    "https://www.oxforddnb.com/view/article/46422"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-freddie-welsh",
+   "urls": [
+    "https://biography.wales/article/s-THOM-HAL-1886",
+    "https://www.oxforddnb.com/view/article/72753"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gareth-bale",
+   "urls": [
+    "https://biography.wales/search?query=Gareth+Bale&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-geoffrey-of-monmouth",
+   "urls": [
+    "https://biography.wales/article/s-SIEF-OFY-1090",
+    "https://www.oxforddnb.com/view/article/10530"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-george-herbert",
+   "urls": [
+    "https://biography.wales/article/s-HERB-GEO-1593",
+    "https://www.oxforddnb.com/view/article/13025",
+    "http://www.historyofparliamentonline.org/volume/1604-1629/member/herbert-george-1593-1633"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-geraint-evans",
+   "urls": [
+    "https://biography.wales/article/s14-EVAN-LLE-1922",
+    "https://www.oxforddnb.com/view/article/51027"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-geraint-fab-erbin",
+   "urls": [
+    "https://biography.wales/search?query=Geraint+fab+Erbin&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-geraint-thomas",
+   "urls": [
+    "https://biography.wales/search?query=Geraint+Thomas&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gerallt-gymro",
+   "urls": [
+    "https://biography.wales/article/s-GIRA-CAM-1146",
+    "https://www.oxforddnb.com/view/article/10769"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gildas",
+   "urls": [
+    "https://biography.wales/article/s-GILD-AS0-0495",
+    "https://www.oxforddnb.com/view/article/10718"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gilfaethwy",
+   "urls": [
+    "https://biography.wales/search?query=Gilfaethwy+fab+D%C3%B4n&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gillian-clarke",
+   "urls": [
+    "https://biography.wales/search?query=Gillian+Clarke&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-glewlwyd",
+   "urls": [
+    "https://biography.wales/search?query=Glewlwyd+Gafaelfawr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-goewin",
+   "urls": [
+    "https://biography.wales/search?query=Goewin+ferch+Pebin&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gofan",
+   "urls": [
+    "https://biography.wales/search?query=Saint+Gofan&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-grace-williams",
+   "urls": [
+    "https://biography.wales/article/s10-WILL-MAR-1906",
+    "https://www.oxforddnb.com/view/article/55453"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-griffith-jones",
+   "urls": [
+    "https://biography.wales/article/s-JONE-GRI-1683",
+    "https://www.oxforddnb.com/view/article/15006"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gronw-pebr",
+   "urls": [
+    "https://biography.wales/search?query=Gronw+Pebr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gruff-rhys",
+   "urls": [
+    "https://biography.wales/search?query=Gruff+Rhys&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gruffudd-ab-yr-ynad-coch",
+   "urls": [
+    "https://biography.wales/article/s-GRUF-APY-1280"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gruffudd-ap-cynan",
+   "urls": [
+    "https://biography.wales/article/s-GRUF-APC-1055",
+    "https://www.oxforddnb.com/view/article/11693"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gruffudd-ap-llywelyn",
+   "urls": [
+    "https://biography.wales/article/s12-GRUF-APL-1063",
+    "https://www.oxforddnb.com/view/article/11695"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gruffudd-ap-llywelyn-fawr",
+   "urls": [
+    "https://biography.wales/article/s-GRUF-APL-1244",
+    "https://www.oxforddnb.com/view/article/11696"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gruffydd-robert",
+   "urls": [
+    "https://biography.wales/article/s12-ROBE-GRU-1522",
+    "https://www.oxforddnb.com/view/article/23752"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-guto-r-glyn",
+   "urls": [
+    "https://biography.wales/article/s-GUTO-GLY-1440",
+    "https://www.oxforddnb.com/view/article/11794"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gutun-owain",
+   "urls": [
+    "https://biography.wales/article/s-GUTU-OWA-1450",
+    "https://www.oxforddnb.com/view/article/20982"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwalchmai",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Gwalchmei",
+    "https://biography.wales/search?query=Gwalchmai+fab+Gwyar&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwen-john",
+   "urls": [
+    "https://biography.wales/article/s3-JOHN-MAR-1876",
+    "https://www.oxforddnb.com/view/article/37610"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwenallt",
+   "urls": [
+    "https://biography.wales/article/s2-JONE-JAM-1899",
+    "https://www.oxforddnb.com/view/article/61277"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwenddolau",
+   "urls": [
+    "https://biography.wales/search?query=Gwenddolau+ap+Ceidio&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwenfrewi",
+   "urls": [
+    "https://biography.wales/article/s-GWEN-FFR-0600",
+    "https://www.oxforddnb.com/view/article/29729"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwenhwyfar",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Guinevere",
+    "https://biography.wales/search?query=Gwenhwyfar&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwenllian",
+   "urls": [
+    "https://biography.wales/article/s-GWEN-FER-1100"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwenllian-ferch-llywelyn",
+   "urls": [
+    "https://biography.wales/search?query=Gwenllian+ferch+Llywelyn&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwenole",
+   "urls": [
+    "https://biography.wales/search?query=Saint+Gwenole&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwenwynwyn",
+   "urls": [
+    "https://biography.wales/article/s-GWEN-WYN-1216",
+    "https://www.oxforddnb.com/view/article/11806"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwerful-mechain",
+   "urls": [
+    "https://biography.wales/article/s-GWER-MEC-1462",
+    "https://www.oxforddnb.com/view/article/90000369563"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwladys",
+   "urls": [
+    "https://biography.wales/search?query=Saint+Gwladys&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwrthefyr",
+   "urls": [
+    "https://biography.wales/search?query=Gwrthefyr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwyddno-garanhir",
+   "urls": [
+    "https://biography.wales/search?query=Gwyddno+Garanhir&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwydion",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Gwydion",
+    "https://biography.wales/search?query=Gwydion+fab+D%C3%B4n&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwyn-alf-williams",
+   "urls": [
+    "https://biography.wales/article/s8-WILL-ALF-1925",
+    "https://www.oxforddnb.com/view/article/60385"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwyn-ap-nudd",
+   "urls": [
+    "https://biography.wales/search?query=Gwyn+ap+Nudd&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwyn-thomas",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/31753",
+    "https://biography.wales/search?query=Gwyn+Thomas&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwyneth-lewis",
+   "urls": [
+    "https://biography.wales/search?query=Gwyneth+Lewis&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwynfor-evans",
+   "urls": [
+    "https://biography.wales/article/s10-EVAN-RIC-1912",
+    "https://www.oxforddnb.com/view/article/95754"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwynllyw",
+   "urls": [
+    "https://biography.wales/article/s-GWYN-FAR-0466",
+    "https://www.oxforddnb.com/view/article/11818"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-harri-tudur",
+   "urls": [
+    "https://biography.wales/article/s-HENR-KIN-1457",
+    "https://www.oxforddnb.com/view/article/12954"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-harry-secombe",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/75800",
+    "https://biography.wales/search?query=Sir+Harry+Secombe&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-hedd-wyn",
+   "urls": [
+    "https://biography.wales/article/s-EVAN-HUM-1887",
+    "https://www.oxforddnb.com/view/article/60745"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-henry-morgan",
+   "urls": [
+    "https://biography.wales/article/s-MORG-HEN-1635",
+    "https://www.oxforddnb.com/view/article/19224"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-henry-morton-stanley",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/36247",
+    "https://biography.wales/search?query=Sir+Henry+Morton+Stanley&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-henry-richard",
+   "urls": [
+    "https://biography.wales/article/s-RICH-HEN-1812",
+    "https://www.oxforddnb.com/view/article/23527"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-henry-v",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/12952",
+    "https://biography.wales/search?query=Henry+V&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-henry-vaughan",
+   "urls": [
+    "https://biography.wales/article/s-VAUG-HEN-1621",
+    "https://www.oxforddnb.com/view/article/28130"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-howard-winstone",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/74731",
+    "https://biography.wales/search?query=Howard+Winstone&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-howell-harris",
+   "urls": [
+    "https://biography.wales/article/s-HARR-HOW-1714",
+    "https://www.oxforddnb.com/view/article/12392"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-hugh-griffith",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/55467",
+    "https://biography.wales/search?query=Hugh+Griffith&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-hugh-myddelton",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/19683",
+    "http://www.historyofparliamentonline.org/volume/1604-1629/member/myddelton-hugh-1560-1631",
+    "https://biography.wales/search?query=Sir+Hugh+Myddelton&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-hugh-owen-thomas",
+   "urls": [
+    "https://biography.wales/article/s-THOM-OWE-1834",
+    "https://www.oxforddnb.com/view/article/38058"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-humphrey-llwyd",
+   "urls": [
+    "https://biography.wales/article/s12-LLWY-HUM-1527",
+    "https://www.oxforddnb.com/view/article/16867",
+    "http://www.historyofparliamentonline.org/volume/1558-1603/member/lloyd-%28lhuyd%29-humphrey-%29-1527-68"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-hywel-ab-owain",
+   "urls": [
+    "https://biography.wales/article/s-HYWE-ABO-1170",
+    "https://www.oxforddnb.com/view/article/13971"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-hywel-dda",
+   "urls": [
+    "https://biography.wales/article/s-HYWE-DDA-0950",
+    "https://www.oxforddnb.com/view/article/13968"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ian-rush",
+   "urls": [
+    "https://biography.wales/search?query=Ian+Rush&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ian-woosnam",
+   "urls": [
+    "https://biography.wales/search?query=Ian+Woosnam&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-idris-davies",
+   "urls": [
+    "https://biography.wales/article/s2-DAVI-IDR-1905",
+    "https://www.oxforddnb.com/view/article/58768"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-idwal-foel",
+   "urls": [
+    "https://biography.wales/article/s-IDWA-FOE-0942",
+    "https://www.oxforddnb.com/view/article/14355"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-iestyn-ap-gwrgant",
+   "urls": [
+    "https://biography.wales/article/s-IEST-APG-1045",
+    "https://www.oxforddnb.com/view/article/14357"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ieuan-fardd",
+   "urls": [
+    "https://biography.wales/article/s-EVAN-EVA-1731",
+    "https://www.oxforddnb.com/view/article/8955"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ifan-ab-owen-edwards",
+   "urls": [
+    "https://biography.wales/article/s2-EDWA-OWE-1895",
+    "https://www.oxforddnb.com/view/article/55464"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ifor-williams",
+   "urls": [
+    "https://biography.wales/article/s2-WILL-IFO-1881",
+    "https://www.oxforddnb.com/view/article/55457"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-illtud",
+   "urls": [
+    "https://biography.wales/article/s-ILLT-UD0-0475",
+    "https://www.oxforddnb.com/view/article/14365"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ioan-gruffudd",
+   "urls": [
+    "https://biography.wales/search?query=Ioan+Gruffudd&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-iolo-goch",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/14440",
+    "https://biography.wales/search?query=Iolo+Goch&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-iolo-morganwg",
+   "urls": [
+    "https://biography.wales/article/s-WILL-EDW-1747",
+    "https://www.oxforddnb.com/view/article/29498"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-iorwerth-peate",
+   "urls": [
+    "https://biography.wales/article/s6-PEAT-CYF-1901",
+    "https://www.oxforddnb.com/view/article/55462"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-isaac-roberts",
+   "urls": [
+    "https://biography.wales/article/s-ROBE-ISA-1829",
+    "https://www.oxforddnb.com/view/article/35770"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-islwyn",
+   "urls": [
+    "https://biography.wales/article/s-THOM-WIL-1832",
+    "https://www.oxforddnb.com/view/article/27247"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ivor-allchurch",
+   "urls": [
+    "https://biography.wales/article/s11-ALLC-JOH-1929",
+    "https://www.oxforddnb.com/view/article/67350"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ivor-novello",
+   "urls": [
+    "https://biography.wales/article/s2-NOVE-IVO-1893",
+    "https://www.oxforddnb.com/view/article/35264"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-j-e-lloyd",
+   "urls": [
+    "https://biography.wales/article/s2-LLOY-EDW-1861",
+    "https://www.oxforddnb.com/view/article/34568"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-james-dean-bradfield",
+   "urls": [
+    "https://biography.wales/search?query=James+Dean+Bradfield&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-jan-morris",
+   "urls": [
+    "https://biography.wales/article/s15-MORR-JAN-1926"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-jasper-tudor",
+   "urls": [
+    "https://biography.wales/article/s-TUDO-SIA-1431",
+    "https://www.oxforddnb.com/view/article/27796"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-jemima-nicholas",
+   "urls": [
+    "https://biography.wales/search?query=Jemima+Nicholas&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-jim-griffiths",
+   "urls": [
+    "https://biography.wales/article/s6-GRIF-JAM-1890",
+    "https://www.oxforddnb.com/view/article/31175"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-jimmy-wilde",
+   "urls": [
+    "https://biography.wales/article/s2-WILD-JAM-1892",
+    "https://www.oxforddnb.com/view/article/36896"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-joe-calzaghe",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Joe-Calzaghe",
+    "https://biography.wales/search?query=Joe+Calzaghe&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-barnard-jenkins",
+   "urls": [
+    "https://biography.wales/search?query=John+Jenkins&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-cale",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/John-Cale",
+    "https://biography.wales/search?query=John+Cale&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-charles",
+   "urls": [
+    "https://biography.wales/article/s12-CHAR-JOH-1931",
+    "https://www.oxforddnb.com/view/article/94244"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-davies-mallwyd",
+   "urls": [
+    "https://biography.wales/article/s-DAVI-JOH-1567",
+    "https://www.oxforddnb.com/view/article/7246"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-dee",
+   "urls": [
+    "https://biography.wales/article/s-DEE0-JOH-1527",
+    "https://www.oxforddnb.com/view/article/7418"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-evans-waunfawr",
+   "urls": [
+    "https://biography.wales/article/s-EVAN-JOH-1770",
+    "https://www.oxforddnb.com/view/article/41228"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-frost",
+   "urls": [
+    "https://biography.wales/article/s-FROS-JOH-1784",
+    "https://www.oxforddnb.com/view/article/10198"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-gibson",
+   "urls": [
+    "https://biography.wales/article/s-GIBS-JOH-1790",
+    "https://www.oxforddnb.com/view/article/10625"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-hughes-yuzovka",
+   "urls": [
+    "https://biography.wales/article/s-HUGH-JOH-1814"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-jones-seryddwr",
+   "urls": [
+    "https://biography.wales/article/s-JONE-JHN-1818"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-meurig-thomas",
+   "urls": [
+    "https://biography.wales/search?query=Sir+John+Meurig+Thomas&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-morris-jones",
+   "urls": [
+    "https://biography.wales/article/s-MORR-JOH-1864",
+    "https://www.oxforddnb.com/view/article/35120"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-penry",
+   "urls": [
+    "https://biography.wales/article/s-PENR-JOH-1563",
+    "https://www.oxforddnb.com/view/article/21894"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-price",
+   "urls": [
+    "https://biography.wales/article/s-PRIC-JOH-1502",
+    "https://www.oxforddnb.com/view/article/22752",
+    "http://www.historyofparliamentonline.org/volume/1509-1558/member/price-sir-john-15012-55"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-rhys",
+   "urls": [
+    "https://biography.wales/article/s-RHYS-JOH-1840",
+    "https://www.oxforddnb.com/view/article/35734"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-joseph-parry",
+   "urls": [
+    "https://biography.wales/article/s-PARR-JOS-1841",
+    "https://www.oxforddnb.com/view/article/35394"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-jpr-williams",
+   "urls": [
+    "https://biography.wales/search?query=J.+P.+R.+Williams&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-julia-gillard",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Julia-Gillard",
+    "https://biography.wales/search?query=Julia+Gillard&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-julien-macdonald",
+   "urls": [
+    "https://biography.wales/search?query=Julien+Macdonald&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-julius-and-aaron",
+   "urls": [
+    "https://biography.wales/search?query=Julius+and+Aaron&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-karl-jenkins",
+   "urls": [
+    "https://biography.wales/search?query=Sir+Karl+Jenkins&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-kate-roberts",
+   "urls": [
+    "https://biography.wales/article/s10-ROBE-KAT-1891",
+    "https://www.oxforddnb.com/view/article/55465"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-katherine-jenkins",
+   "urls": [
+    "https://biography.wales/search?query=Katherine+Jenkins&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-kelly-jones",
+   "urls": [
+    "https://biography.wales/search?query=Kelly+Jones&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ken-follett",
+   "urls": [
+    "https://biography.wales/search?query=Ken+Follett&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-kyffin-williams",
+   "urls": [
+    "https://biography.wales/article/s10-WILL-KYF-1918",
+    "https://www.oxforddnb.com/view/article/96842"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lady-charlotte-guest",
+   "urls": [
+    "https://biography.wales/article/s-GUES-ELI-1812",
+    "https://www.oxforddnb.com/view/article/24832"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lady-llanover",
+   "urls": [
+    "https://biography.wales/article/s10-HALL-AUG-1802",
+    "https://www.oxforddnb.com/view/article/39088"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lady-rhondda",
+   "urls": [
+    "https://biography.wales/article/s12-THOM-HAI-1883",
+    "https://www.oxforddnb.com/view/article/36479"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-laura-ashley",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/30770",
+    "https://biography.wales/search?query=Laura+Ashley&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lauren-price",
+   "urls": [
+    "https://biography.wales/search?query=Lauren+Price&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lewis-jones-patagonia",
+   "urls": [
+    "https://biography.wales/article/s-JONE-LEW-1836",
+    "https://www.oxforddnb.com/view/article/89948"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lewis-valentine",
+   "urls": [
+    "https://biography.wales/article/s11-VALE-EDW-1893",
+    "https://www.oxforddnb.com/view/article/95349"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lewys-glyn-cothi",
+   "urls": [
+    "https://biography.wales/article/s-LEWI-GLY-1447",
+    "https://www.oxforddnb.com/view/article/16571"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-llefelys",
+   "urls": [
+    "https://biography.wales/search?query=Llefelys+son+of+Beli&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lleu",
+   "urls": [
+    "https://biography.wales/search?query=Lleu+Llaw+Gyffes&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lleurwg",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/17145",
+    "https://biography.wales/search?query=King+Lucius+%28Lleurwg%29&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lloyd-george",
+   "urls": [
+    "https://biography.wales/article/s2-LLOY-DAV-1863",
+    "https://www.oxforddnb.com/view/article/34570"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lludd",
+   "urls": [
+    "https://biography.wales/search?query=Lludd+son+of+Beli&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-llywarch-hen",
+   "urls": [
+    "https://biography.wales/article/s-LLYW-HEN-0550",
+    "https://www.oxforddnb.com/view/article/16872"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-llywelyn-ap-gruffudd",
+   "urls": [
+    "https://biography.wales/article/s-LLYW-APG-1200",
+    "https://www.oxforddnb.com/view/article/16875"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-llywelyn-ap-gruffudd-fychan",
+   "urls": [
+    "https://biography.wales/search?query=Llywelyn+ap+Gruffudd+Fychan&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-llywelyn-ap-seisyll",
+   "urls": [
+    "https://biography.wales/article/s-LLYW-APS-1023",
+    "https://www.oxforddnb.com/view/article/16873"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-llywelyn-bren",
+   "urls": [
+    "https://biography.wales/article/s-LLYW-APG-1317",
+    "https://www.oxforddnb.com/view/article/16876"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-llywelyn-fawr",
+   "urls": [
+    "https://biography.wales/article/s-LLYW-API-1173",
+    "https://www.oxforddnb.com/view/article/16874"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-luke-evans",
+   "urls": [
+    "https://biography.wales/search?query=Luke+Evans&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-luned",
+   "urls": [
+    "https://biography.wales/search?query=Luned&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lynn-davies",
+   "urls": [
+    "https://biography.wales/search?query=Lynn+Davies&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mabon",
+   "urls": [
+    "https://biography.wales/search?query=Mabon+fab+Modron&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-macsen-wledig",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/48295",
+    "https://biography.wales/search?query=Magnus+Maximus&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-madog",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/17763",
+    "https://biography.wales/search?query=Madog+ab+Owain+Gwynedd&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-madog-ap-gruffudd-maelor",
+   "urls": [
+    "https://biography.wales/article/s-MADO-APG-1236",
+    "https://www.oxforddnb.com/view/article/17764"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-madog-ap-llywelyn",
+   "urls": [
+    "https://biography.wales/article/s-MADO-APL-1294",
+    "https://www.oxforddnb.com/view/article/17765"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-madog-ap-maredudd",
+   "urls": [
+    "https://biography.wales/article/s-MADO-APM-1160",
+    "https://www.oxforddnb.com/view/article/17762"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-maelgwn-ap-rhys",
+   "urls": [
+    "https://biography.wales/article/s-MAEL-APR-1170",
+    "https://www.oxforddnb.com/view/article/59912"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-maelgwn-gwynedd",
+   "urls": [
+    "https://biography.wales/article/s-MAEL-GWY-0547",
+    "https://www.oxforddnb.com/view/article/17768"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-malo",
+   "urls": [
+    "https://biography.wales/article/s-MALO-SAN-0550"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-manawydan",
+   "urls": [
+    "https://biography.wales/search?query=Manawydan+fab+Ll%C5%B7r&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-maredudd-ab-owain",
+   "urls": [
+    "https://biography.wales/article/s-MARE-ABO-0999",
+    "https://www.oxforddnb.com/view/article/18040"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-margaret-price",
+   "urls": [
+    "https://biography.wales/article/s14-PRIC-BER-1941",
+    "https://www.oxforddnb.com/view/article/103538"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-marged-ferch-ifan",
+   "urls": [
+    "https://biography.wales/article/s-MARG-VCH-1696",
+    "https://www.oxforddnb.com/view/article/62908"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mark-drakeford",
+   "urls": [
+    "https://biography.wales/search?query=Mark+Drakeford&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mark-hughes",
+   "urls": [
+    "https://biography.wales/search?query=Mark+Hughes&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mark-williams-snooker",
+   "urls": [
+    "https://biography.wales/search?query=Mark+Williams&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-martin-evans",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Martin-Evans",
+    "https://biography.wales/search?query=Sir+Martin+Evans&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-martyn-lloyd-jones",
+   "urls": [
+    "https://biography.wales/article/s12-LLOY-MAR-1899",
+    "https://www.oxforddnb.com/view/article/46322"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mary-dillwyn",
+   "urls": [
+    "https://biography.wales/search?query=Mary+Dillwyn&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mary-hopkin",
+   "urls": [
+    "https://biography.wales/search?query=Mary+Hopkin&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mary-jones",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/70976",
+    "https://biography.wales/search?query=Mary+Jones&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-math",
+   "urls": [
+    "https://biography.wales/search?query=Math+fab+Mathonwy&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-matholwch",
+   "urls": [
+    "https://biography.wales/search?query=Matholwch&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-max-boyce",
+   "urls": [
+    "https://biography.wales/search?query=Max+Boyce&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-meddygon-myddfai",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Physicians-of-Myddvai",
+    "https://biography.wales/search?query=Rhiwallon+and+the+Physicians+of+Myddfai&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-medrawd",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Mordred",
+    "https://biography.wales/search?query=Medrawd&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-megan-lloyd-george",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/34572",
+    "https://biography.wales/search?query=Megan+Lloyd+George&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-meic-stevens",
+   "urls": [
+    "https://biography.wales/search?query=Meic+Stevens&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-meilyr-brydydd",
+   "urls": [
+    "https://biography.wales/article/s-MEIL-BRY-1100",
+    "https://www.oxforddnb.com/view/article/18520"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-melangell",
+   "urls": [
+    "https://biography.wales/search?query=Saint+Melangell&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mered",
+   "urls": [
+    "https://biography.wales/article/s12-EVAN-MER-1919",
+    "https://www.oxforddnb.com/view/article/110012"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mererid-hopwood",
+   "urls": [
+    "https://biography.wales/search?query=Mererid+Hopwood&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-merfyn-frych",
+   "urls": [
+    "https://biography.wales/article/s-MERF-FRY-0844",
+    "https://www.oxforddnb.com/view/article/18587"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-meurig-ap-tewdrig",
+   "urls": [
+    "https://biography.wales/search?query=Meurig+ap+Tewdrig&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-michael-d-jones",
+   "urls": [
+    "https://biography.wales/article/s-JONE-DAN-1822",
+    "https://www.oxforddnb.com/view/article/49170"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-michael-moritz",
+   "urls": [
+    "https://biography.wales/search?query=Sir+Michael+Moritz&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-michael-sheen",
+   "urls": [
+    "https://biography.wales/search?query=Michael+Sheen&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mike-peters",
+   "urls": [
+    "https://biography.wales/search?query=Mike+Peters&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mordaf-hael",
+   "urls": [
+    "https://biography.wales/search?query=Mordaf+Hael&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-morfydd-owen",
+   "urls": [
+    "https://biography.wales/article/s-OWEN-LLW-1891",
+    "https://www.oxforddnb.com/view/article/52649"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-morgan-hen",
+   "urls": [
+    "https://biography.wales/article/s-MORG-HEN-0975",
+    "https://www.oxforddnb.com/view/article/19210"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-morgan-john-rhys",
+   "urls": [
+    "https://biography.wales/article/s-RHYS-JOH-1760",
+    "https://www.oxforddnb.com/view/article/23447"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-morgan-llwyd",
+   "urls": [
+    "https://biography.wales/article/s-LLWY-MOR-1619",
+    "https://www.oxforddnb.com/view/article/16869"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-morgan-mwynfawr",
+   "urls": [
+    "https://biography.wales/article/s-MORG-MWY-0730",
+    "https://www.oxforddnb.com/view/article/19209"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-mynyddog-mwynfawr",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/51402",
+    "https://biography.wales/search?query=Mynyddog+Mwynfawr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-neil-kinnock",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Neil-Kinnock-Baron-Kinnock-of-Bedwellty",
+    "https://biography.wales/search?query=Neil+Kinnock&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-nennius",
+   "urls": [
+    "https://biography.wales/article/s-NENN-IUS-0800",
+    "https://www.oxforddnb.com/view/article/19892"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-nest",
+   "urls": [
+    "https://biography.wales/article/s-DEWI-NES-1120",
+    "https://www.oxforddnb.com/view/article/19905"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-neville-southall",
+   "urls": [
+    "https://biography.wales/search?query=Neville+Southall&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-nicole-cooke",
+   "urls": [
+    "https://biography.wales/search?query=Nicole+Cooke&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-non",
+   "urls": [
+    "https://biography.wales/article/s-NONN-000-0450",
+    "https://www.oxforddnb.com/view/article/20244"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-olwen",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/art/Kulhwch-and-Olwen",
+    "https://biography.wales/search?query=Olwen&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-om-edwards",
+   "urls": [
+    "https://biography.wales/article/s-EDWA-MOR-1858",
+    "https://www.oxforddnb.com/view/article/32984"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-owain-ab-urien",
+   "urls": [
+    "https://biography.wales/search?query=Owain+ab+Urien&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-owain-ap-beli",
+   "urls": [
+    "https://biography.wales/search?query=Owain+ap+Beli&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-owain-cyfeiliog",
+   "urls": [
+    "https://biography.wales/article/s-OWAI-CYF-1130",
+    "https://www.oxforddnb.com/view/article/20981"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-owain-foel",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/49381",
+    "https://biography.wales/search?query=Owain+Foel&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-owain-glyndwr",
+   "urls": [
+    "https://biography.wales/article/s-OWAI-GLY-1354",
+    "https://www.oxforddnb.com/view/article/10816"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-owain-gwynedd",
+   "urls": [
+    "https://biography.wales/article/s-OWAI-GWY-1100",
+    "https://www.oxforddnb.com/view/article/20979"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-owain-lawgoch",
+   "urls": [
+    "https://biography.wales/article/s-OWAI-APT-1378",
+    "https://www.oxforddnb.com/view/article/20983"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-owain-myfyr",
+   "urls": [
+    "https://biography.wales/article/s-JONE-OWE-1741",
+    "https://www.oxforddnb.com/view/article/15065"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-owain-tudur",
+   "urls": [
+    "https://biography.wales/article/s-OWAI-TUD-1400",
+    "https://www.oxforddnb.com/view/article/27797"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-pabo-post-prydain",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/21063",
+    "https://biography.wales/search?query=Pabo+Post+Prydain&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-padarn",
+   "urls": [
+    "https://biography.wales/article/s-PADA-SAN-0560",
+    "https://www.oxforddnb.com/view/article/21078"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-pantycelyn",
+   "urls": [
+    "https://biography.wales/article/s-WILL-WIL-1717",
+    "https://www.oxforddnb.com/view/article/29556"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-parri-ddall",
+   "urls": [
+    "https://biography.wales/article/s-PARR-JOH-1710",
+    "https://www.oxforddnb.com/view/article/21420"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-patrick",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/21562",
+    "https://biography.wales/search?query=Saint+Patrick&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-pelagius",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/21784",
+    "https://biography.wales/search?query=Pelagius&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-peredur",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Peredur-Son-of-Efrawg",
+    "https://biography.wales/search?query=Peredur+fab+Efrog&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-phil-bennett",
+   "urls": [
+    "https://biography.wales/search?query=Phil+Bennett&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-phil-campbell",
+   "urls": [
+    "https://biography.wales/search?query=Phil+Campbell&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-philip-jones-griffiths",
+   "urls": [
+    "https://biography.wales/article/s11-GRIF-JON-1936",
+    "https://www.oxforddnb.com/view/article/99901"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-pol",
+   "urls": [
+    "https://biography.wales/article/s-PAUL-AUR-0475",
+    "https://www.oxforddnb.com/view/article/21592"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-pryce-pryce-jones",
+   "urls": [
+    "https://biography.wales/article/s3-PRYC-PRY-1834",
+    "https://www.oxforddnb.com/view/article/53210"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-pryderi",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Pryderi",
+    "https://biography.wales/search?query=Pryderi&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-prydydd-y-moch",
+   "urls": [
+    "https://biography.wales/article/s-LLYW-APL-1173",
+    "https://www.oxforddnb.com/view/article/16871"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-pwyll",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Pwyll",
+    "https://biography.wales/search?query=Pwyll&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-r-s-thomas",
+   "urls": [
+    "https://biography.wales/article/s12-THOM-STU-1913",
+    "https://www.oxforddnb.com/view/article/74584"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-r-williams-parry",
+   "urls": [
+    "https://biography.wales/article/s2-PARR-WIL-1884",
+    "https://www.oxforddnb.com/view/article/55458"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rachel-barrett",
+   "urls": [
+    "https://biography.wales/article/s12-BARR-RAC-1874",
+    "https://www.oxforddnb.com/view/article/63825"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ralph-steadman",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Ralph-Steadman",
+    "https://biography.wales/search?query=Ralph+Steadman&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ray-gravell",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/99220",
+    "https://biography.wales/search?query=Ray+Gravell&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ray-milland",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/57315",
+    "https://biography.wales/search?query=Ray+Milland&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ray-reardon",
+   "urls": [
+    "https://biography.wales/search?query=Ray+Reardon&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-raymond-williams",
+   "urls": [
+    "https://biography.wales/article/s12-WILL-HEN-1921",
+    "https://www.oxforddnb.com/view/article/39847"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-red-lady-of-paviland",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/106753",
+    "https://biography.wales/search?query=The+Red+Lady+of+Paviland&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhiannon",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Rhiannon",
+    "https://biography.wales/search?query=Rhiannon&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhodri-mawr",
+   "urls": [
+    "https://biography.wales/article/s-RHOD-MAW-0877",
+    "https://www.oxforddnb.com/view/article/23456"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhodri-morgan",
+   "urls": [
+    "https://biography.wales/article/s12-MORG-RHO-1939",
+    "https://www.oxforddnb.com/view/article/90000380313"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhonabwy",
+   "urls": [
+    "https://biography.wales/search?query=Rhonabwy&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhun-ap-maelgwn",
+   "urls": [
+    "https://biography.wales/article/s-RHUN-APM-0550",
+    "https://www.oxforddnb.com/view/article/23458"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhydderch-hael",
+   "urls": [
+    "https://biography.wales/article/s-RHYD-HAE-0590",
+    "https://www.oxforddnb.com/view/article/23459"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhygyfarch",
+   "urls": [
+    "https://biography.wales/article/s-RHYG-YFA-1056",
+    "https://www.oxforddnb.com/view/article/23461"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhys-ap-tewdwr",
+   "urls": [
+    "https://biography.wales/article/s11-RHYS-APT-1093",
+    "https://www.oxforddnb.com/view/article/23463"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhys-ap-thomas",
+   "urls": [
+    "https://biography.wales/article/s-RHYS-APT-1449",
+    "https://www.oxforddnb.com/view/article/23467"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhys-gryg",
+   "urls": [
+    "https://biography.wales/article/s-RHYS-GRY-1234",
+    "https://www.oxforddnb.com/view/article/59914"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhys-gwilym-ap-tudur",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Conwy-Castle",
+    "https://biography.wales/search?query=Rhys+and+Gwilym+ap+Tudur&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhys-prichard",
+   "urls": [
+    "https://biography.wales/article/s-PRIC-RHY-1579",
+    "https://www.oxforddnb.com/view/article/22777"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-richard-amerike",
+   "urls": [
+    "https://biography.wales/search?query=Richard+Amerike&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-richard-burton",
+   "urls": [
+    "https://biography.wales/article/s8-BURT-RIC-1925",
+    "https://www.oxforddnb.com/view/article/30881"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-richard-davies",
+   "urls": [
+    "https://biography.wales/article/s-DAVI-RIC-1501",
+    "https://www.oxforddnb.com/view/article/7255"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-richard-gwyn",
+   "urls": [
+    "https://biography.wales/article/s-GWYN-RIC-1557",
+    "https://www.oxforddnb.com/view/article/29264"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-richard-price",
+   "urls": [
+    "https://biography.wales/article/s-PRIC-RIC-1723",
+    "https://www.oxforddnb.com/view/article/22761"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-richard-roberts-engineer",
+   "urls": [
+    "https://biography.wales/article/s-ROBE-RIC-1789",
+    "https://www.oxforddnb.com/view/article/23770"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-richard-wilson",
+   "urls": [
+    "https://biography.wales/article/s-WILS-RIC-1713",
+    "https://www.oxforddnb.com/view/article/29680"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-richey-edwards",
+   "urls": [
+    "https://biography.wales/search?query=Richey+Edwards&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-riothamus",
+   "urls": [
+    "https://biography.wales/search?query=Riothamus&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-roald-dahl",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/39827",
+    "https://biography.wales/search?query=Roald+Dahl&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rob-brydon",
+   "urls": [
+    "https://biography.wales/search?query=Rob+Brydon&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-robert-jones-surgeon",
+   "urls": [
+    "https://biography.wales/article/s-JONE-ROB-1857",
+    "https://www.oxforddnb.com/view/article/34237"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-robert-owen",
+   "urls": [
+    "https://biography.wales/article/s-OWEN-ROB-1771",
+    "https://www.oxforddnb.com/view/article/21027"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-robert-recorde",
+   "urls": [
+    "https://biography.wales/article/s11-RECO-ROB-1558",
+    "https://www.oxforddnb.com/view/article/23241"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ron-davies",
+   "urls": [
+    "https://biography.wales/search?query=Ron+Davies&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rowan-williams",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Rowan-Williams",
+    "https://biography.wales/search?query=Rowan+Williams&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-roy-jenkins",
+   "urls": [
+    "https://biography.wales/article/s14-JENK-HAR-1920",
+    "https://www.oxforddnb.com/view/article/88739"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ruth-jones",
+   "urls": [
+    "https://biography.wales/search?query=Ruth+Jones&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ryan-davies",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/101155",
+    "https://biography.wales/search?query=Ryan+Davies&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-sam-warburton",
+   "urls": [
+    "https://biography.wales/search?query=Sam+Warburton&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-samson",
+   "urls": [
+    "https://biography.wales/article/s-SAMS-ON0-0485",
+    "https://www.oxforddnb.com/view/article/24599"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-samuel-griffith",
+   "urls": [
+    "https://biography.wales/article/s-GRIF-WAL-1845",
+    "https://www.oxforddnb.com/view/article/52445"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-sarah-siddons",
+   "urls": [
+    "https://biography.wales/article/s-SIDD-SAR-1755",
+    "https://www.oxforddnb.com/view/article/25516"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-saunders-lewis",
+   "urls": [
+    "https://biography.wales/article/s10-LEWI-SAU-1893",
+    "https://www.oxforddnb.com/view/article/55454"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-seiriol",
+   "urls": [
+    "https://biography.wales/article/s-SEIR-IOL-0500",
+    "https://www.oxforddnb.com/view/article/25048"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-shane-williams",
+   "urls": [
+    "https://biography.wales/search?query=Shane+Williams&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-shirley-bassey",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Shirley-Bassey",
+    "https://biography.wales/search?query=Shirley+Bassey&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-sian-phillips",
+   "urls": [
+    "https://biography.wales/search?query=Dame+Si%C3%A2n+Phillips&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-simon-weston",
+   "urls": [
+    "https://biography.wales/search?query=Simon+Weston&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-sir-john-williams",
+   "urls": [
+    "https://biography.wales/article/s-WILL-JOH-1840",
+    "https://www.oxforddnb.com/view/article/95028"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-siwan",
+   "urls": [
+    "https://biography.wales/article/s12-JOAN-TYW-1237",
+    "https://www.oxforddnb.com/view/article/14819"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-stanley-baker",
+   "urls": [
+    "https://biography.wales/article/s12-BAKE-STA-1928",
+    "https://www.oxforddnb.com/view/article/57302"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-steve-jones",
+   "urls": [
+    "https://biography.wales/search?query=Steve+Jones&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-sulien",
+   "urls": [
+    "https://biography.wales/article/s-SULI-EN0-1011",
+    "https://www.oxforddnb.com/view/article/26768"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-t-e-lawrence",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/34440",
+    "https://biography.wales/search?query=T.+E.+Lawrence&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-t-gwynn-jones",
+   "urls": [
+    "https://biography.wales/article/s2-JONE-GWY-1871",
+    "https://www.oxforddnb.com/view/article/37616"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-t-h-parry-williams",
+   "urls": [
+    "https://biography.wales/article/s10-PARR-HER-1887",
+    "https://www.oxforddnb.com/view/article/37835"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-t-llew-jones",
+   "urls": [
+    "https://biography.wales/article/s8-JONE-LLE-1915"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-t-rowland-hughes",
+   "urls": [
+    "https://biography.wales/article/s2-HUGH-ROW-1903",
+    "https://www.oxforddnb.com/view/article/61276"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-talhaearn",
+   "urls": [
+    "https://biography.wales/search?query=Talhaearn+Tad+Awen&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-taliesin",
+   "urls": [
+    "https://biography.wales/article/s-TALI-ESI-0575",
+    "https://www.oxforddnb.com/view/article/26952"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tanni-grey-thompson",
+   "urls": [
+    "https://biography.wales/search?query=Tanni+Grey-Thompson&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-taron-egerton",
+   "urls": [
+    "https://biography.wales/search?query=Taron+Egerton&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tasker-watkins",
+   "urls": [
+    "https://biography.wales/article/s11-WATK-TAS-1918",
+    "https://www.oxforddnb.com/view/article/99120"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tathan",
+   "urls": [
+    "https://biography.wales/article/s-TATH-AN0-0450"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tegau-eurfron",
+   "urls": [
+    "https://biography.wales/search?query=Tegau+Eurfron&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tegid",
+   "urls": [
+    "https://biography.wales/article/s-JONE-JOH-1792",
+    "https://www.oxforddnb.com/view/article/15037"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-teilo",
+   "urls": [
+    "https://biography.wales/article/s-TEIL-SAN-0500",
+    "https://www.oxforddnb.com/view/article/27104"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-terry-matthews",
+   "urls": [
+    "https://biography.wales/search?query=Sir+Terry+Matthews&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tewdrig",
+   "urls": [
+    "https://biography.wales/search?query=Tewdrig+ap+Llywarch&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-theophilus-evans",
+   "urls": [
+    "https://biography.wales/article/s-EVAN-THE-1693",
+    "https://www.oxforddnb.com/view/article/8980"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-thomas-button",
+   "urls": [
+    "https://biography.wales/article/s-BUTT-THO-1634",
+    "https://www.oxforddnb.com/view/article/4235"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-thomas-charles",
+   "urls": [
+    "https://biography.wales/article/s-CHAR-THO-1755",
+    "https://www.oxforddnb.com/view/article/5151"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-thomas-gee",
+   "urls": [
+    "https://biography.wales/article/s-GEE0-THO-1815",
+    "https://www.oxforddnb.com/view/article/46663"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-thomas-jones-pencerrig",
+   "urls": [
+    "https://biography.wales/article/s-JONE-THO-1742",
+    "https://www.oxforddnb.com/view/article/15091"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-thomas-lewis",
+   "urls": [
+    "https://biography.wales/article/s2-LEWI-THO-1881",
+    "https://www.oxforddnb.com/view/article/34520"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-thomas-pennant",
+   "urls": [
+    "https://biography.wales/article/s-PENN-THO-1726",
+    "https://www.oxforddnb.com/view/article/21860"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-thomas-williams-llanidan",
+   "urls": [
+    "https://biography.wales/article/s-WILL-THO-1737",
+    "https://www.oxforddnb.com/view/article/38133",
+    "http://www.historyofparliamentonline.org/volume/1790-1820/member/williams-thomas-1737-1802"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tom-ellis",
+   "urls": [
+    "https://biography.wales/article/s-ELLI-EDW-1859",
+    "https://www.oxforddnb.com/view/article/37394"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tom-jones",
+   "urls": [
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Tom-Jones",
+    "https://biography.wales/search?query=Sir+Tom+Jones&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tom-parry-jones",
+   "urls": [
+    "https://biography.wales/article/s12-JONE-PAR-1935"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tommy-cooper",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/30966",
+    "https://biography.wales/search?query=Tommy+Cooper&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tommy-farr",
+   "urls": [
+    "https://www.oxforddnb.com/view/article/40685",
+    "https://biography.wales/search?query=Tommy+Farr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tori-james",
+   "urls": [
+    "https://biography.wales/search?query=Tori+James&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tudno",
+   "urls": [
+    "https://biography.wales/search?query=Saint+Tudno&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-tudur-aled",
    "urls": [
     "https://biography.wales/article/s-TUDU-ALE-1480",
-    "https://bywgraffiadur.cymru/article/c-TUDU-ALE-1480"
+    "https://www.oxforddnb.com/view/article/318"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_beaumaris_courthouse_1614",
+   "key": "person-tudwal",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5581",
-    "https://coflein.gov.uk/en/site/23134"
+    "https://biography.wales/search?query=Saint+Tudwal&lang[]=en"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_presteigne_shire_hall_and_judges_lodging",
+   "key": "person-twm-carnabwth",
    "urls": [
-    "https://www.judgeslodging.org.uk/our-story/history/",
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=8845"
+    "https://biography.wales/article/s-REES-THO-1806"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_caerwys_town",
+   "key": "person-twm-or-nant",
    "urls": [
-    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=291",
-    "https://opendomesday.org/place/SJ1272/caerwys/",
-    "https://web.archive.org/web/20110708111456/http://www.caerwys-town.com/thomaswynne.html"
+    "https://biography.wales/article/s-EDWA-THO-1739",
+    "https://www.oxforddnb.com/view/article/62647"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_prince_arthur_2_Bacon_History_of_Henry_VII",
+   "key": "person-twm-sion-cati",
    "urls": [
-    "https://archive.org/stream/baconshistoryre00lumbgoog/baconshistoryre00lumbgoog_djvu.txt"
+    "https://biography.wales/article/s-JONE-THO-1530",
+    "https://www.oxforddnb.com/view/article/15087"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g26-g26_prince_arthur_3_Bacon_History_of_Henry_VII",
+   "key": "person-tysul",
    "urls": [
-    "https://archive.org/stream/baconshistoryre00lumbgoog/baconshistoryre00lumbgoog_djvu.txt#from=250000"
+    "https://biography.wales/search?query=Saint+Tysul&lang[]=en"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_richard_gwyn",
+   "key": "person-urien-rheged",
    "urls": [
-    "https://www.newadvent.org/cathen/15612a.htm",
-    "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/gwyn-richard-white-bl",
-    "https://web.archive.org/web/20200927110658/https://www.wrexham-history.com/saint-richard-gwyn-wrexham/"
+    "https://www.oxforddnb.com/view/article/28016",
+    "https://biography.wales/search?query=Urien+Rheged&lang[]=en"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_richard_gwyn_2",
+   "key": "person-uthr-bendragon",
    "urls": [
-    "https://web.archive.org/web/20200804231501/https://catholicchurchourladyandstrichardgwynllanidloes.com/congregation/"
+    "https://www.oxforddnb.com/view/article/28038",
+    "https://biography.wales/search?query=Uthr+Bendragon&lang[]=en"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_aberdulais",
+   "key": "person-vernon-watkins",
    "urls": [
-    "https://www.nationaltrust.org.uk/visit/wales/aberdulais/history-of-aberdulais",
-    "https://www.nationaltrust.org.uk/aberdulais-tin-works-and-waterfall/features/the-waterwheel-at-aberdulais",
-    "https://www.nationaltrust.org.uk/visit/wales/aberdulais"
+    "https://biography.wales/article/s2-WATK-PHI-1906",
+    "https://www.oxforddnb.com/view/article/58903"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_mines_royal_charter_1568",
+   "key": "person-w-h-davies",
    "urls": [
-    "https://archive.org/stream/selectchartersof00selduoft/selectchartersof00selduoft_djvu.txt"
+    "https://biography.wales/article/s-DAVI-HEN-1871",
+    "https://www.oxforddnb.com/view/article/32742"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_powel_and_madog",
+   "key": "person-waldo-williams",
    "urls": [
-    "https://biography.wales/article/s-POWE-DAV-1540",
-    "https://biography.wales/article/s-MADO-OWA-1150"
+    "https://biography.wales/article/s11-WILL-WAL-1904",
+    "https://www.oxforddnb.com/view/article/58905"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_welsh_bible",
+   "key": "person-walter-map",
    "urls": [
-    "https://www.library.wales/discover-learn/digital-exhibitions/books/religious-publications/y-beibl-cyssegr-lan-sef-yr-hen-destament-ar-newydd",
-    "https://www.library.wales/discover-learn/digital-exhibitions/books/religious-publications/y-bibl-cyssegr-lan-sef-yr-hen-destament-ar-newydd",
-    "https://www.library.wales/visit/things-to-do/beibl-i-bawb"
+    "https://biography.wales/article/s-MAP0-WAL-1140",
+    "https://www.oxforddnb.com/view/article/18015"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_welsh_bible_2",
+   "key": "person-william-edwards",
    "urls": [
-    "https://www.historytoday.com/archive/william-morgan-and-welsh-bible",
-    "https://www.cardiff.ac.uk/special-collections/explore/cardiff-rare-books/bibles",
-    "https://www.stdavidscathedral.org.uk/news/first-welsh-bible-be-wales-first-time"
+    "https://biography.wales/article/s-EDWA-WIL-1719",
+    "https://www.oxforddnb.com/view/article/8564"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_new_river_and_hugh_myddelton",
+   "key": "person-william-grove",
    "urls": [
-    "https://www.thelondonarchives.org/blog/a-short-history-of-the-new-river",
-    "https://minorvictorianwriters.org.uk/smiles/c_brindley_2.htm",
-    "https://www.historyofparliamentonline.org/volume/1604-1629/member/myddelton-hugh-1560-1631"
+    "https://biography.wales/article/s-GROV-ROB-1811",
+    "https://www.oxforddnb.com/view/article/11685"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_rowland_vaughan_of_caer_gai",
+   "key": "person-william-herbert",
    "urls": [
-    "https://biography.wales/article/s-VAUG-ROW-1590"
+    "https://biography.wales/article/s-HERB-WIL-1469",
+    "https://www.oxforddnb.com/view/article/13053"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_henry_morgan",
+   "key": "person-william-jones",
    "urls": [
-    "https://old.jamaica-gleaner.com/pages/history/story0063.html",
-    "https://old.jamaica-gleaner.com/pages/history/story0038.htm",
-    "https://www.ucl.ac.uk/lbs/person/view/2146662323"
+    "https://biography.wales/article/s-JONE-WIL-1675",
+    "https://www.oxforddnb.com/view/article/15104"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_later_psalm_versions",
+   "key": "person-william-jones-orientalist",
    "urls": [
-    "https://www.ffolio.wales/products/9781800999312",
-    "https://bible.com/hr/versions/1364-scn-salmau-c%C3%A2n-newydd-2008-gwynn-ap-gwilym",
-    "https://biography.wales/article/s-REES-WIL-1802"
+    "https://www.oxforddnb.com/view/article/15105",
+    "https://biography.wales/search?query=Sir+William+Jones&lang[]=en"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_myddelton_family_DWB_full_text",
+   "key": "person-william-mathias",
    "urls": [
-    "https://biography.wales/article/s-MYDD-ELT-1207"
+    "https://biography.wales/article/s10-MATH-JAM-1934",
+    "https://www.oxforddnb.com/view/article/51229"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_heylyn_shrewsbury_and_ironmongers",
+   "key": "person-william-morgan",
    "urls": [
-    "https://archive.org/stream/annalsofshrewsbu00fishrich/annalsofshrewsbu00fishrich_djvu.txt",
-    "https://archive.org/stream/briefhistoryofwo00nobl/briefhistoryofwo00nobl_djvu.txt"
+    "https://biography.wales/article/s-MORG-WIL-1545",
+    "https://www.oxforddnb.com/view/article/19242"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_ty_william_morgan",
+   "key": "person-william-owen-pughe",
    "urls": [
-    "https://www.gov.uk/government/news/uk-governments-flagship-new-wales-home-named-after-literary-pioneer",
-    "https://www.gov.uk/government/news/uk-government-hub-ty-william-morgan-officially-opened"
+    "https://biography.wales/article/s-PUGH-OWE-1759",
+    "https://www.oxforddnb.com/view/article/22867"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_st_asaph_bible_and_henry_lewis_spelling",
+   "key": "person-william-preece",
    "urls": [
-    "https://www.churchinwales.org.uk/en/news-and-events/historic-royal-maundy-service-takes-place-at-st-asaph-cathedral/",
-    "https://biography.wales/article/s2-LEWI-HEN-1889",
-    "https://biblesociety.org.uk/explore-the-bible/read/cym/BWM/Ps/intro"
+    "https://biography.wales/article/s-PREE-HEN-1834",
+    "https://www.oxforddnb.com/view/article/35605"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_morgan_llwyd_books_and_memory",
+   "key": "person-william-price",
    "urls": [
-    "https://www.library.wales/discover-learn/digital-exhibitions/manuscripts/early-modern-period/morgan-llwyd",
-    "https://biography.wales/article/s2-WILL-WIL-1875",
-    "https://www.peoplescollection.wales/items/1566286"
+    "https://biography.wales/article/s-PRIC-WIL-1800",
+    "https://www.oxforddnb.com/view/article/61784"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_morgan_llwyd_2",
+   "key": "person-william-salesbury",
    "urls": [
-    "https://www.ysgolmorganllwyd.co.uk/",
-    "https://peoplescollection.wales/items/1623011",
-    "https://www.peoplescollection.wales/items/1622791"
+    "https://biography.wales/article/s-SALE-WIL-1520",
+    "https://www.oxforddnb.com/view/article/24546"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_welsh_tract",
+   "key": "person-william-wroth",
    "urls": [
-    "https://archive.org/stream/cu31924010481723/cu31924010481723_djvu.txt",
-    "https://npgallery.nps.gov/NRHP/GetAsset/NHLS/98001194_text",
-    "https://coalcreekaml.com/TheWelshOfTennesseePRESS.htm"
+    "https://biography.wales/article/s-WROT-WIL-1576",
+    "https://www.oxforddnb.com/view/article/30086"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g27-g27_powel_historie_1584_text",
+   "key": "person-yr-arglwydd-rhys",
    "urls": [
-    "https://quod.lib.umich.edu/cgi/t/text/text-idx?c=eebo;cc=eebo;idno=A17946.0001.001;q1=Madoc;rgn=div1;view=reslist;type=simple",
-    "https://quod.lib.umich.edu/e/eebo/A17946.0001.001?view=toc",
-    "https://ota.bodleian.ox.ac.uk/repository/xmlui/handle/20.500.12024/A17946"
+    "https://biography.wales/article/s-RHYS-APG-1132",
+    "https://www.oxforddnb.com/view/article/23464"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_lloyd_vol_I_part_2",
+   "key": "person-ysbaddaden",
    "urls": [
-    "https://archive.org/stream/historyofwalesfr01lloyuoft/historyofwalesfr01lloyuoft_djvu.txt#from=250000"
+    "https://biography.wales/search?query=Ysbaddaden+Bencawr&lang[]=en"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_zosimus_new_history_book_6",
+   "key": "place-aberffraw",
    "urls": [
-    "https://www.tertullian.org/fathers/zosimus06_book6.htm"
+    "https://coflein.gov.uk/en/site/32986"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_pelagius_catholic_encyclopedia",
+   "key": "place-bangor",
    "urls": [
-    "https://www.newadvent.org/cathen/11604a.htm"
+    "https://coflein.gov.uk/en/site/43727",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4027"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_constantius_life_of_germanus_full_page_and_catholic_ency",
+   "key": "place-basingwerk",
    "urls": [
-    "https://www.vortigernstudies.org.uk/artsou/constex.htm",
-    "https://www.newadvent.org/cathen/06472b.htm",
-    "https://www.newadvent.org/cathen/06413f.htm"
+    "https://coflein.gov.uk/en/site/35649",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=505"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_patrick_catholic_encyclopedia_and_letter_to_coroticus",
+   "key": "place-beaumaris",
    "urls": [
-    "https://www.newadvent.org/cathen/11554a.htm",
-    "https://www.confessio.ie/etexts/epistola_english",
-    "https://www.dib.ie/biography/patrick-a7257"
+    "https://coflein.gov.uk/en/site/95769",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5574"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_sidonius_letters_book_III",
+   "key": "place-caerdrewyn",
    "urls": [
-    "https://www.tertullian.org/fathers/sidonius_letters_03_book3.htm",
-    "https://maryjones.us/ctexts/jordanes.html",
-    "https://sourcebooks.fordham.edu/basis/gregory-hist.asp"
+    "https://coflein.gov.uk/en/site/95431"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_gildas_ruin_of_britain_full",
+   "key": "place-caerffili",
    "urls": [
-    "https://www.tertullian.org/fathers/gildas_02_ruin_of_britain.htm"
+    "https://coflein.gov.uk/en/site/94497",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13539"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_life_of_dubricius_from_the_book_of_llandaf_english",
+   "key": "place-caergybi",
    "urls": [
-    "https://www.maryjones.us/ctexts/dubricius.html"
+    "https://coflein.gov.uk/en/site/15607",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5415"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_1_part_4",
+   "key": "place-caerleon",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa01bariuoft/livesofbritishsa01bariuoft_djvu.txt#from=750000"
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Caerleon"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_2_part_1",
+   "key": "place-caernarfon",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt"
+    "https://coflein.gov.uk/en/site/95318",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3814"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_2_part_4",
+   "key": "place-caerytwr",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt#from=750000"
+    "https://coflein.gov.uk/en/site/93839"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_3_part_1",
+   "key": "place-cardigan",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt"
+    "https://coflein.gov.uk/en/site/92314",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10458"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_3_part_2",
+   "key": "place-carewcross",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt#from=250000"
+    "https://coflein.gov.uk/en/site/103458",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5938"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_3_part_4",
+   "key": "place-carregcennen",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt#from=750000"
+    "https://coflein.gov.uk/en/site/103970",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20923"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_4_part_2",
+   "key": "place-castellhenllys",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa04bariuoft/livesofbritishsa04bariuoft_djvu.txt#from=250000"
+    "https://coflein.gov.uk/en/site/94989"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_4_part_3",
+   "key": "place-chepstow",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa04bariuoft/livesofbritishsa04bariuoft_djvu.txt#from=500000"
+    "https://coflein.gov.uk/en/site/95237",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2475"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_dwb_bernard_bishop_of_st_davids_and_dwb_giraldus",
+   "key": "place-chirk",
    "urls": [
-    "https://biography.wales/article/s-BERN-ARD-1148",
-    "https://biography.wales/article/s-GIRA-CAM-1146"
+    "https://coflein.gov.uk/en/site/145757",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=598"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_book_of_the_anchorite_of_llanddewi_brefi_Jesus_College_M",
+   "key": "place-clynnog",
    "urls": [
-    "https://codecs.vanhamel.nl/Oxford,_Jesus_College,_MS_119",
-    "https://archive.org/stream/elucidariumother00joneuoft/elucidariumother00joneuoft_djvu.txt"
+    "https://coflein.gov.uk/en/site/43699",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3758"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_llanddewi_brefi_the_oxen_and_the_name_Brefi",
+   "key": "place-conwy",
    "urls": [
-    "https://www.discoverceredigion.wales/areas-of-ceredigion/cambrian-mountains/communities-of-the-cambrian-mountains/llanddewi-brefi/",
-    "https://www.llanddewibrefi.org/history/",
-    "https://visionofbritain.org.uk/travellers/Borrow/31"
+    "https://coflein.gov.uk/en/site/121",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3250"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_baring_gould_lives_of_the_british_saints_vol_2_part_3",
+   "key": "place-cricieth",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt#from=500000"
+    "https://coflein.gov.uk/en/site/95281",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4396"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_aneurin_owen_ancient_laws_venedotian_code",
+   "key": "place-cwmhir",
    "urls": [
-    "https://archive.org/stream/bub_gb_4_qi_6p1ZucC/bub_gb_4_qi_6p1ZucC_djvu.txt"
+    "https://coflein.gov.uk/en/site/96529",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=8717"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_dream_of_rhonabwy_guest_translation",
+   "key": "place-cymer",
    "urls": [
-    "https://www.maryjones.us/ctexts/rhonabwy.html"
+    "https://coflein.gov.uk/en/site/95420",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4738"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_geoffrey_of_monmouth_history_part_2",
+   "key": "place-dale",
    "urls": [
-    "https://archive.org/stream/geoffreyofmonmou00geofuoft/geoffreyofmonmou00geofuoft_djvu.txt#from=250000"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/Henry-VII-king-of-England"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_geoffrey_vita_merlini",
+   "key": "place-deganwy",
    "urls": [
-    "https://www.sacred-texts.com/neu/eng/vm/vmeng.htm"
+    "https://coflein.gov.uk/en/site/95282",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3365"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_life_of_samson_taylor_1925_translation",
+   "key": "place-dinasbran",
    "urls": [
-    "https://web.archive.org/web/2005/http://www.lamp.ac.uk/celtic/Samson.htm",
-    "https://exploringcelticciv.web.unc.edu/?p=822"
+    "https://coflein.gov.uk/en/site/307064"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_life_of_teilo_from_the_book_of_llandaf_Cult_of_Saints_in",
+   "key": "place-dinasemrys",
    "urls": [
-    "https://saints.wales/wp-content/uploads/2023/01/TeliauiLL.pdf",
-    "https://saints.wales/wp-content/uploads/2023/01/TeliauiVesp.pdf"
+    "https://coflein.gov.uk/en/site/95284"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_liber_landavensis_rees_1840_with_english_translation",
+   "key": "place-dinefwr",
    "urls": [
-    "https://archive.org/stream/liberlandavensi00reesgoog/liberlandavensi00reesgoog_djvu.txt#from=500000"
+    "https://coflein.gov.uk/en/site/425",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11117"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_liber_landavensis_part_2",
+   "key": "place-dolaucothi",
    "urls": [
-    "https://archive.org/stream/liberlandavensi00reesgoog/liberlandavensi00reesgoog_djvu.txt#from=750000"
+    "https://coflein.gov.uk/en/site/95142"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_caerhun",
+   "key": "place-dolbadarn",
    "urls": [
-    "https://coflein.gov.uk/en/site/95640",
-    "https://www.melocki.org.uk/lewis/Wales/w00162.txt"
+    "https://coflein.gov.uk/en/site/93541",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=21854"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_teilo_skull",
+   "key": "place-dolforwyn",
    "urls": [
-    "https://www.llandaffcathedral.org.uk/chapels/",
-    "https://saints.wales/?p=1214"
+    "https://coflein.gov.uk/en/site/300392",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7550"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_teilo_stfagans",
+   "key": "place-dolwyddelan",
    "urls": [
-    "https://www.swanseaandbrecon.churchinwales.org.uk/pontarddulais-pilgrims-return-to-st-teilos"
+    "https://coflein.gov.uk/en/site/95299",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=18253"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_ty_illtud",
+   "key": "place-dryslwyn",
    "urls": [
-    "https://coflein.gov.uk/en/site/96",
-    "https://www.peoplescollection.wales/items/9374"
+    "https://coflein.gov.uk/en/site/100682",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10934"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_dwb_illtud_cy",
+   "key": "place-eliseg",
    "urls": [
-    "https://bywgraffiadur.cymru/article/c-ILLT-UD0-0475"
+    "https://coflein.gov.uk/en/site/165274",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19678"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g28-g28_samson_flail",
+   "key": "place-enlli",
    "urls": [
-    "https://coflein.gov.uk/en/archive/6488297",
-    "https://core.ac.uk/download/1883002.pdf"
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Bardsey-Island"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_jocelyn_kentigern_full",
+   "key": "place-erddig",
    "urls": [
-    "https://sourcebooks.fordham.edu/basis/Jocelyn-LifeofKentigern.asp"
+    "https://coflein.gov.uk/en/site/27130",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1533"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_catholic_enc_kentigern",
+   "key": "place-ewloe",
    "urls": [
-    "https://www.newadvent.org/cathen/08620a.htm"
+    "https://coflein.gov.uk/en/site/94447",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_lloyd_vol1_from250000",
+   "key": "place-harlech",
    "urls": [
-    "https://archive.org/stream/historyofwalesfr01lloyuoft/historyofwalesfr01lloyuoft_djvu.txt#from=250000"
+    "https://coflein.gov.uk/en/site/93729",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=25500"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_lloyd_vol1_from500000",
+   "key": "place-hendygwyn",
    "urls": [
-    "https://archive.org/stream/historyofwalesfr01lloyuoft/historyofwalesfr01lloyuoft_djvu.txt#from=500000"
+    "https://coflein.gov.uk/en/site/462"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_bede_book2_full",
+   "key": "place-kidwelly",
    "urls": [
-    "https://sourcebooks.fordham.edu/basis/bede-book2.asp"
+    "https://coflein.gov.uk/en/site/95633",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11876"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_bede_book3_full",
+   "key": "place-library",
    "urls": [
-    "https://sourcebooks.fordham.edu/basis/bede-book3.asp"
+    "https://coflein.gov.uk/en/site/23293"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_taliesin_urien_owain_poems",
+   "key": "place-llanbadarn",
    "urls": [
-    "https://www.maryjones.us/ctexts/t35.html",
-    "https://www.maryjones.us/ctexts/t44.html",
-    "https://www.maryjones.us/ctexts/t31.html",
-    "https://www.maryjones.us/ctexts/t37.html"
+    "https://coflein.gov.uk/en/site/271",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9832"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_gododdin_text",
+   "key": "place-llandaf",
    "urls": [
-    "https://www.maryjones.us/ctexts/a01.html",
-    "https://www.maryjones.us/ctexts/a01w.html"
+    "https://coflein.gov.uk/en/site/131",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13710"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_rees_lives_from500000_beuno",
+   "key": "place-llanddewibrefi",
    "urls": [
-    "https://archive.org/stream/livesofthecambro00reesuoft/livesofthecambro00reesuoft_djvu.txt#from=500000"
+    "https://coflein.gov.uk/en/site/33044"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_lbs_vol4_from600000_tewdrig",
+   "key": "place-llanelwy",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa04bariuoft/livesofbritishsa04bariuoft_djvu.txt#from=600000"
+    "https://coflein.gov.uk/en/site/140540",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1460"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_melangell_montgomeryshire_collections",
+   "key": "place-llanilltud",
    "urls": [
-    "https://journals.library.wales/view/1264487/1271085/28",
-    "https://journals.library.wales/view/1264487/1271085/40"
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Llantwit-Major"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_offas_dyke_association_recording",
+   "key": "place-llanthony",
    "urls": [
-    "https://offasdyke.org.uk/offas-dyke-association/offas-dyke-centre/display-panel-14"
+    "https://coflein.gov.uk/en/site/95238",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1939"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_vita_merlini_full",
+   "key": "place-maenachwyfan",
    "urls": [
-    "https://www.asnc.cam.ac.uk/research/latin-arthur/texts/text-one/"
+    "https://coflein.gov.uk/en/site/94449"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_guest_kilhwch_olwen",
+   "key": "place-mathrafal",
    "urls": [
-    "https://d.lib.rochester.edu/camelot/text/guest-kilwch-and-olwen"
+    "https://coflein.gov.uk/en/site/306778"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_taliesin_contents_and_urien_poem",
+   "key": "place-menai",
    "urls": [
-    "https://www.maryjones.us/ctexts/llyfrtaliesin.html",
-    "https://www.maryjones.us/ctexts/t32.html"
+    "https://coflein.gov.uk/en/site/43063",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=4049"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_lbs_vol1_from400000_asaph_beuno",
+   "key": "place-merthyr",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa01bariuoft/livesofbritishsa01bariuoft_djvu.txt#from=400000"
+    "https://coflein.gov.uk/en/site/33136"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_lbs_vol2_from0_cadfan_cadwaladr",
+   "key": "place-neathabbey",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt"
+    "https://coflein.gov.uk/en/site/133"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_lbs_vol2_from500000_kentigern",
+   "key": "place-offasdyke",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa02bariuoft/livesofbritishsa02bariuoft_djvu.txt#from=500000"
+    "https://web.archive.org/web/2025/https://www.britannica.com/topic/Offas-Dyke"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_lbs_vol3_from420000_winefred",
+   "key": "place-orme",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt#from=420000"
+    "https://web.archive.org/web/2025/https://www.britannica.com/place/Great-Orme"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_lbs_vol3_from1100000_melangell",
+   "key": "place-pantycelyn",
    "urls": [
-    "https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt#from=1100000"
+    "https://web.archive.org/web/2025/https://www.britannica.com/biography/William-Williams"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
   },
   {
-   "key": "need-g29-g29_melangell_lambs_pennant_tour",
+   "key": "place-parclebreos",
    "urls": [
-    "https://curioustravellers.ac.uk/tinctured-with-the-piety-of-the-place/"
+    "https://coflein.gov.uk/en/site/93072"
    ],
    "wiki": [],
-   "chars": 250000
+   "chars": 30000
+  },
+  {
+   "key": "place-penfro",
+   "urls": [
+    "https://coflein.gov.uk/en/site/94945",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=6314"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-pennantmelangell",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7634"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-penrhyn",
+   "urls": [
+    "https://coflein.gov.uk/en/site/16687",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3659"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-pentreifan",
+   "urls": [
+    "https://coflein.gov.uk/en/site/101450"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-plasmawr",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3634"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-pontcysyllte",
+   "urls": [
+    "https://coflein.gov.uk/en/site/34410",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1601"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-powis",
+   "urls": [
+    "https://coflein.gov.uk/en/site/29858",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7746"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-rhaglan",
+   "urls": [
+    "https://coflein.gov.uk/en/site/93387",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=2101"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-rhuddlan",
+   "urls": [
+    "https://coflein.gov.uk/en/site/92914",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=14977"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-stdavids",
+   "urls": [
+    "https://coflein.gov.uk/en/site/306",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=12537"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-stfagans",
+   "urls": [
+    "https://coflein.gov.uk/en/site/31920"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-strataflorida",
+   "urls": [
+    "https://coflein.gov.uk/en/site/95764",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9913"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-sycharth",
+   "urls": [
+    "https://coflein.gov.uk/en/site/306999"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-talacharn",
+   "urls": [
+    "https://coflein.gov.uk/en/site/17122",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=9627"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-talley",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=15767"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-tintern",
+   "urls": [
+    "https://coflein.gov.uk/en/site/359",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=24037"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-tomenymur",
+   "urls": [
+    "https://coflein.gov.uk/en/site/95476"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-treffynnon",
+   "urls": [
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=426"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-trerceiri",
+   "urls": [
+    "https://coflein.gov.uk/en/site/95292"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-tretower",
+   "urls": [
+    "https://coflein.gov.uk/en/site/16305",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20656"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-tymawrwybrnant",
+   "urls": [
+    "https://coflein.gov.uk/en/site/16966",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=3578"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-vallecrucis",
+   "urls": [
+    "https://coflein.gov.uk/en/site/95205",
+    "https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=19693"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "place-ybere",
+   "urls": [
+    "https://coflein.gov.uk/en/site/93719"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-annie-hughes-griffiths",
+   "urls": [
+    "https://biography.wales/article/s14-ELLI-JAN-1873"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ernest-jones",
+   "urls": [
+    "https://biography.wales/article/s2-JONE-ERN-1879"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwendoline-margaret-davies",
+   "urls": [
+    "https://biography.wales/article/s2-DAVI-ELI-1882"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-w-j-parry",
+   "urls": [
+    "https://biography.wales/article/s-PARR-JOH-1842"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-arafon",
+   "urls": [
+    "https://biography.wales/article/s-WILL-HUG-1848"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-richard-pennant",
+   "urls": [
+    "https://biography.wales/search?query=Richard+Pennant%2C+first+Lord+Penrhyn&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-teyrnon",
+   "urls": [
+    "https://biography.wales/search?query=Teyrnon+Twrf+Liant&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cigfa",
+   "urls": [
+    "https://biography.wales/search?query=Cigfa&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-llwyd-fab-cil-coed",
+   "urls": [
+    "https://biography.wales/search?query=Llwyd+son+of+Cil+Coed&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-elen-luyddog",
+   "urls": [
+    "https://biography.wales/search?query=Elen+of+the+Hosts&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-caw-o-brydyn",
+   "urls": [
+    "https://biography.wales/search?query=Caw+o+Brydyn&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-elli",
+   "urls": [
+    "https://biography.wales/search?query=Saint+Elli&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-eilian",
+   "urls": [
+    "https://biography.wales/search?query=Saint+Eilian&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-pedrog",
+   "urls": [
+    "https://biography.wales/search?query=Saint+Pedrog&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dyfnwal-hen",
+   "urls": [
+    "https://biography.wales/search?query=Dyfnwal+Hen&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-cynon-ap-clydno",
+   "urls": [
+    "https://biography.wales/search?query=Cynon+son+of+Clydno&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-nudd-hael",
+   "urls": [
+    "https://biography.wales/search?query=Nudd+Hael&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-elidir-mwynfawr",
+   "urls": [
+    "https://biography.wales/search?query=Elidir+Mwynfawr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-eliffer-gosgorddfawr",
+   "urls": [
+    "https://biography.wales/search?query=Eliffer+Gosgorddfawr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dunod-fawr",
+   "urls": [
+    "https://biography.wales/search?query=Dunod+Fawr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-asa",
+   "urls": [
+    "https://biography.wales/search?query=Saint+Asaph&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ceredig-ap-gwallog",
+   "urls": [
+    "https://biography.wales/search?query=Ceredig+ap+Gwallog&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-myrddin",
+   "urls": [
+    "https://biography.wales/search?query=Myrddin&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwallog",
+   "urls": [
+    "https://biography.wales/search?query=Gwallog+ap+Lle%C3%ABnog&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhiainfellt",
+   "urls": [
+    "https://biography.wales/search?query=Rhiainfellt&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-onbrawst",
+   "urls": [
+    "https://biography.wales/search?query=Onbrawst&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhun-ab-urien",
+   "urls": [
+    "https://biography.wales/search?query=Rhun+ab+Urien&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-madog-ap-uthr",
+   "urls": [
+    "https://biography.wales/search?query=Madog+ap+Uthr&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-eliwlod",
+   "urls": [
+    "https://biography.wales/search?query=Eliwlod+ap+Madog&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-llacheu",
+   "urls": [
+    "https://biography.wales/search?query=Llacheu+fab+Arthur&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-amr",
+   "urls": [
+    "https://biography.wales/search?query=Amr+fab+Arthur&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwydre",
+   "urls": [
+    "https://biography.wales/search?query=Gwydre+fab+Arthur&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gwrhyr",
+   "urls": [
+    "https://biography.wales/search?query=Gwrhyr+Gwalstawd+Ieithoedd&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-menw",
+   "urls": [
+    "https://biography.wales/search?query=Menw+fab+Teirgwaedd&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-arthgal",
+   "urls": [
+    "https://biography.wales/search?query=Arthgal+ap+Dyfnwal&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-owain-ap-hywel",
+   "urls": [
+    "https://biography.wales/search?query=Owain+ap+Hywel+Dda&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lifris",
+   "urls": [
+    "https://biography.wales/search?query=Lifris+of+Llancarfan&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ieuan-ap-sulien",
+   "urls": [
+    "https://biography.wales/search?query=Ieuan+ap+Sulien&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gruffudd-ap-rhys",
+   "urls": [
+    "https://biography.wales/search?query=Gruffudd+ap+Rhys&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhydderch-ab-ieuan-llwyd",
+   "urls": [
+    "https://biography.wales/search?query=Rhydderch+ab+Ieuan+Llwyd&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-hopcyn-ap-tomos",
+   "urls": [
+    "https://biography.wales/search?query=Hopcyn+ap+Tomos&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-hywel-fychan",
+   "urls": [
+    "https://biography.wales/search?query=Hywel+Fychan+ap+Hywel+Goch&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-hywel-y-fwyall",
+   "urls": [
+    "https://biography.wales/search?query=Sir+Hywel+ap+Gruffudd&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-sion-dafydd-rhys",
+   "urls": [
+    "https://biography.wales/search?query=Si%C3%B4n+Dafydd+Rhys&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-thomas-bushell",
+   "urls": [
+    "https://biography.wales/search?query=Thomas+Bushell&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-ap-john",
+   "urls": [
+    "https://biography.wales/search?query=John+ap+John&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-carbery-pryse",
+   "urls": [
+    "https://biography.wales/search?query=Sir+Carbery+Pryse+of+Gogerddan&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lewis-morris",
+   "urls": [
+    "https://biography.wales/search?query=Lewis+Morris&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-isaac-carter",
+   "urls": [
+    "https://biography.wales/search?query=Isaac+Carter&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-daniel-rowland",
+   "urls": [
+    "https://biography.wales/search?query=Daniel+Rowland&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-goronwy-owen",
+   "urls": [
+    "https://biography.wales/search?query=Goronwy+Owen&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-edward-hughes-kinmel",
+   "urls": [
+    "https://biography.wales/search?query=Edward+Hughes+of+Kinmel&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-jonathan-roose",
+   "urls": [
+    "https://biography.wales/search?query=Jonathan+Roose&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lucy-thomas",
+   "urls": [
+    "https://biography.wales/search?query=Lucy+Thomas&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-john-henry-vivian",
+   "urls": [
+    "https://biography.wales/search?query=John+Henry+Vivian&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-william-crawshay-ii",
+   "urls": [
+    "https://biography.wales/search?query=William+Crawshay+II&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-lewsyn-yr-heliwr",
+   "urls": [
+    "https://biography.wales/search?query=Lewis+Lewis&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-hugh-owen",
+   "urls": [
+    "https://biography.wales/search?query=Sir+Hugh+Owen&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-evan-james",
+   "urls": [
+    "https://biography.wales/search?query=Evan+James+and+James+James&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-george-douglas-pennant",
+   "urls": [
+    "https://biography.wales/search?query=George+Sholto+Douglas-Pennant%2C+second+Lord+Penrhyn&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-llwyd-ap-iwan",
+   "urls": [
+    "https://biography.wales/search?query=Llwyd+ap+Iwan&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-stepney-davies",
+   "urls": [
+    "https://biography.wales/search?query=Thomas+and+Walter+Davies&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-edgar-evans",
+   "urls": [
+    "https://biography.wales/search?query=Edgar+Evans&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-rhys-davies",
+   "urls": [
+    "https://biography.wales/search?query=Rhys+Davies&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-glyn-jones",
+   "urls": [
+    "https://biography.wales/search?query=Glyn+Jones&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-alun-lewis",
+   "urls": [
+    "https://biography.wales/search?query=Alun+Lewis&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-dennis-coslett",
+   "urls": [
+    "https://biography.wales/search?query=Dennis+Coslett&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-gareth-edwards",
+   "urls": [
+    "https://biography.wales/search?query=Sir+Gareth+Edwards&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-david-emanuel",
+   "urls": [
+    "https://biography.wales/search?query=David+Emanuel&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-ross-lovegrove",
+   "urls": [
+    "https://biography.wales/search?query=Ross+Lovegrove&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-patrick-jones",
+   "urls": [
+    "https://biography.wales/search?query=Patrick+Jones&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-david-roberts-swimmer",
+   "urls": [
+    "https://biography.wales/search?query=David+Roberts&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
+  },
+  {
+   "key": "person-jade-jones",
+   "urls": [
+    "https://biography.wales/search?query=Jade+Jones&lang[]=en"
+   ],
+   "wiki": [],
+   "chars": 30000
   }
  ]
 }
