@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Hywel ab Owain Gwynedd’s love poems, and the Hirlas in full", "Cerddi serch Hywel ab Owain Gwynedd, a’r Hirlas yn llawn",
+     "The poems of two princes who were poets, Hywel ab Owain Gwynedd and Owain Cyfeiliog, are now on the site in full Welsh with long guides: Hywel’s ‘My choice’ and ‘I love the summer time’, Owain’s ride around Wales with his war band and the whole Hirlas, with Gwynfardd Brycheiniog’s awdl to the Lord Rhys and Daniel ap Llosgwrn Mew’s elegy for Owain Gwynedd.",
+     "Mae cerddi dau dywysog a oedd yn feirdd, Hywel ab Owain Gwynedd ac Owain Cyfeiliog, ar y wefan bellach yn Gymraeg llawn gydag arweiniad hir: ‘Fy newis i’ a ‘Caraf amser haf’ Hywel, taith Owain o amgylch Cymru gyda’i osgordd a’r Hirlas gyfan, gydag awdl Gwynfardd Brycheiniog i’r Arglwydd Rhys a marwnad Daniel ap Llosgwrn Mew i Owain Gwynedd.",
+     "text-hywel-fy-newis.html"),
     ("2026-11-17", "Cynddelw’s poems to the Lord Rhys, Tysilio and God", "Cerddi Cynddelw i’r Arglwydd Rhys, Tysilio a Duw",
      "Thirty-two more poems of Cynddelw Brydydd Mawr now have pages of their own, each printed whole in Welsh with a long guide: his songs to the Lord Rhys and Owain Cyfeiliog, the young Llywelyn ab Iorwerth and Gwenwynwyn, his song to Saint Tysilio, the privileges of the men of Powys, his lament for his own son, and his deathbed poem to God.",
      "Mae gan dri deg dau yn rhagor o gerddi Cynddelw Brydydd Mawr eu tudalennau eu hunain bellach, pob un yn gyfan yn Gymraeg gydag arweiniad hir: ei ganeuon i’r Arglwydd Rhys ac Owain Cyfeiliog, i Lywelyn ab Iorwerth ifanc ac i Wenwynwyn, Canu Tysilio, Breiniau Gwŷr Powys, ei alar am ei fab ei hun, a’i farwysgafn i Dduw.",
