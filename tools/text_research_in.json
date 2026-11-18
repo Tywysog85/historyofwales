@@ -2,63 +2,13 @@
  "branch": "claude/project-thread-xok5sk",
  "out": "_research/fulltext",
  "redo": true,
- "page_chars": 1500,
  "items": [
   {
-   "key": "rep-repmanuscwelsh02greauoft",
-   "urls": [
-    "https://archive.org/download/repmanuscwelsh02greauoft/repmanuscwelsh02greauoft_djvu.txt"
-   ],
-   "chars": 1500
-  },
-  {
-   "key": "rep-reportonmanuscri22grea",
-   "urls": [
-    "https://archive.org/download/reportonmanuscri22grea/reportonmanuscri22grea_djvu.txt"
-   ],
-   "chars": 1500
-  },
-  {
-   "key": "rep-reportonmanuscri24grea",
-   "urls": [
-    "https://archive.org/download/reportonmanuscri24grea/reportonmanuscri24grea_djvu.txt"
-   ],
-   "chars": 1500
-  },
-  {
-   "key": "rep-reportonmanuscri13grea",
-   "urls": [
-    "https://archive.org/download/reportonmanuscri13grea/reportonmanuscri13grea_djvu.txt"
-   ],
-   "chars": 1500
-  },
-  {
-   "key": "rep-cu31924091752042",
-   "urls": [
-    "https://archive.org/download/cu31924091752042/cu31924091752042_djvu.txt"
-   ],
-   "chars": 1500
-  },
-  {
-   "key": "rep-cu31924091752059",
-   "urls": [
+   "key": "rep2-1",
+   "raw": [
+    "https://archive.org/download/repmanuscwelsh02greauoft/repmanuscwelsh02greauoft_djvu.txt",
     "https://archive.org/download/cu31924091752059/cu31924091752059_djvu.txt"
-   ],
-   "chars": 1500
-  },
-  {
-   "key": "rep-cu31924091752034",
-   "urls": [
-    "https://archive.org/download/cu31924091752034/cu31924091752034_djvu.txt"
-   ],
-   "chars": 1500
-  },
-  {
-   "key": "rep-reportonmanuscr02willgoog",
-   "urls": [
-    "https://archive.org/download/reportonmanuscr02willgoog/reportonmanuscr02willgoog_djvu.txt"
-   ],
-   "chars": 1500
+   ]
   }
  ]
 }

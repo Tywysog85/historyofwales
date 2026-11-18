@@ -1,1 +1,0 @@
-{"responseHeader":{"status":0,"QTime":13,"params":{"query":"title:&quot;brenhinedd y saesson&quot; OR title:&quot;brut y saeson&quot;","qin":"title:(&quot;brenhinedd y saesson&quot;) OR title:(&quot;brut y saeson&quot;)","fields":"identifier,title,year,creator","wt":"json","rows":60,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}
