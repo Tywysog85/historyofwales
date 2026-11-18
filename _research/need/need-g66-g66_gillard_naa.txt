@@ -1,5 +1,5 @@
-=== SOURCE: https://www.naa.gov.au/explore-collection/australias-prime-ministers/julia-gillard/before-office FAILED The read operation timed out
+=== SOURCE: https://www.naa.gov.au/explore-collection/australias-prime-ministers/julia-gillard/before-office FAILED HTTP Error 403: Forbidden
 
 === SOURCE: https://www.naa.gov.au/explore-collection/australias-prime-ministers/julia-gillard FAILED The read operation timed out
 
-=== SOURCE: https://www.naa.gov.au/explore-collection/australias-prime-ministers/julia-gillard/fast-facts FAILED The read operation timed out
+=== SOURCE: https://www.naa.gov.au/explore-collection/australias-prime-ministers/julia-gillard/fast-facts FAILED HTTP Error 403: Forbidden
