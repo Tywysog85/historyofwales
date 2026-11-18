@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Thirteen Treasures of the Island of Britain", "Tri Thlws ar Ddeg Ynys Prydain",
+     "A new long read on each of the Thirteen Treasures of the Old North, from the Welsh manuscripts: Dyrnwyn, the flaming sword of Rhydderch Hael, the hamper of Gwyddno Garanhir, the chariot of Arthur’s son Morgan, the cauldron that would not cook for a coward, Arthur’s mantle, and how Myrddin took them all to the Glass House.",
+     "Ysgrif hir newydd ar bob un o Dri Thlws ar Ddeg yr Hen Ogledd, o’r llawysgrifau Cymraeg: Dyrnwyn, cleddyf fflamllyd Rhydderch Hael, mwys Gwyddno Garanhir, car Morgan mab Arthur, y pair na ferwai fwyd i lwfrddyn, llen Arthur, a sut yr aeth Myrddin â hwy oll i’r Tŷ Gwydr.",
+     "story-thirteen-treasures.html"),
     ("2026-11-18", "Nine more great figures of Welsh history", "Naw arall o fawrion hanes Cymru",
      "New pages on Gwrtheyrn and his son Gwerthefyr Fendigaid, Saint Garmon of the Alleluia victory, Saint Tudful of Merthyr, Saint Tysilio of Meifod, Camber son of Brutus, the lawgiver Dyfnwal Moelmud, Edmund Tudor, father of Henry VII, and Keir Hardie, member for Merthyr.",
      "Tudalennau newydd ar Wrtheyrn a’i fab Gwerthefyr Fendigaid, Sant Garmon a buddugoliaeth Alelwia, Santes Tudful o Ferthyr, Sant Tysilio o Feifod, Camber fab Brutus, y deddfwr Dyfnwal Moelmud, Edmwnd Tudur, tad Harri VII, a Keir Hardie, aelod dros Ferthyr.",

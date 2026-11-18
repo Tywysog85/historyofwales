@@ -820,3 +820,8 @@ PAGE["place-trefeca.html"] = "c:Coleg Trefeca buildings - geograph.org.uk - 8403
 import constantine as _CONST
 EXTRA[_CONST.TOP] = _CONST.TOP_CREDIT
 PAGE["story-croes-naid.html"] = "c:" + _CONST.TOP + "@50% 50%"
+
+# The Thirteen Treasures (src/treasures.py): Dumbarton Rock, the court of Rhydderch Hael
+import treasures as _TT
+EXTRA[_TT.TOP] = EXTRA.get(_TT.TOP, _TT.TOP_CREDIT)
+PAGE["story-thirteen-treasures.html"] = "c:" + _TT.TOP + "@50% 50%"

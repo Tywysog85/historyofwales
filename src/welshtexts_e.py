@@ -399,7 +399,7 @@ PAGES["treasures"] = dict(pEn=[
     "|| Llen Arthur yng Nghernyw | gallai pwy bynnag a fyddai dani weld pawb, ac ni welai neb ef",
     "## Myrddin a’r Tŷ Gwydr",
     "Mae un nodyn yn y llawysgrifau’n adrodd sut yr aeth Myrddin i ofyn i bob perchennog am ei dlws. Cytunodd pawb, pe gallai ennill corn Brân Galed, y câi eu tlysau hwythau hefyd, gan feddwl na fyddai byth yn llwyddo. Ond enillodd Myrddin y corn, ac yna’r gweddill i gyd, ac aeth â hwy i’r Tŷ Gwydr, lle maent hyd byth.[[cite:wt-mj-treasures]]",
-], people=["rhydderch-hael", "gwyddno-garanhir", "myrddin", "arthur"], links=[("text-branhorn.html", "The horn of Brân Galed", "Corn Brân Galed"), ("story-hen-ogledd.html", "The Old North", "Yr Hen Ogledd"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")])
+], people=["rhydderch-hael", "gwyddno-garanhir", "myrddin", "arthur"], links=[("story-thirteen-treasures.html", "The long read: each treasure, its owner and its picture", "Yr ysgrif hir: pob tlws, ei berchennog a’i lun"), ("text-branhorn.html", "The horn of Brân Galed", "Corn Brân Galed"), ("story-hen-ogledd.html", "The Old North", "Yr Hen Ogledd"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")])
 
 PAGES["horses"] = dict(pEn=[
     "|| Copied | about 1250 in the Black Book of Carmarthen; also in Peniarth MS 16 and the Red Book of Hergest",

@@ -1032,6 +1032,8 @@ from silver import CITES as _SILVER  # noqa: E402  (Silver in the hills, src/sil
 S.update(_SILVER)
 from constantine import CITES as _CONSTANTINE  # noqa: E402  (Constantine, Helena and the Croes Naid, src/constantine.py)
 S.update(_CONSTANTINE)
+from treasures import CITES as _TREASURES  # noqa: E402  (The Thirteen Treasures, src/treasures.py)
+S.update(_TREASURES)
 from copper import CITES as _COPPER  # noqa: E402  (The Copper Kingdom, src/copper.py)
 S.update(_COPPER)
 from copperopolis import CITES as _COPPEROPOLIS  # noqa: E402  (Copperopolis, src/copperopolis.py)
