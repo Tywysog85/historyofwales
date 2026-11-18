@@ -1,0 +1,1041 @@
+=== SOURCE: https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/07.html
+TITLE: Clywed Cynghanedd -- Gwers 7
+Clywed Cynghanedd -- Gwers 7
+y wers flaenorol
+cynnwys
+y wers nesaf
+Seithfed Wers cwrs Clywed Cynghanedd
+Y gynghanedd sain
+Rydym wedi sôn llawer am `sain' geiriau o'u clymu gyda'i gilydd
+wrth drafod y cynganeddion. Mae cyfuniad o lafariaid a
+chytseiniaid yn adleisio'i gilydd yn creu odl, sy'n sain sy'n apelio at
+y glust; yn yr un modd mae ailadrodd dilyniant o gytseiniaid o
+gwmpas acenion yn creu sain dymunol. Yn awr, dyma ni'n troi at y
+gynghanedd Sain ei hunan sy'n cyfuno'r ddwy elfen hon - odl a
+chytseinedd. Mae'n gyfuniad, felly, o nodweddion y cynganeddion
+eraill ond mae ei mydryddiaeth yn wahanol. Tra bo'r
+cynganeddion Croes, Traws a Llusg yn rhannu'n ddwy ran, mae'r
+gynghanedd Sain yn rhannu'n dair rhan. Gall hynny fod yn straen
+ar rythm naturiol mewn llinell gweddol fer o saith sillaf ac felly
+rhaid bod yn ofalus bod yr acennu yn gorwedd yn naturiol ar y glust
+a gochel rhag ei gor-ddefnyddio o bosibl.
+Sain gytbwys acennog
+Er mwyn sefydlu'r patrwm, byddai'n werth inni droi yn ôl i edrych
+ar y gynghanedd gyntaf fu dan sylw gennym sef cynghanedd Croes
+Gytbwys Acennog o
+farwnad
+Gruffudd ab Ieuan
+i Tudur Aled :
+merch a gwalch a march a gw^r.
+Gwyddom sut mae hon yn gweithio - mae'n rhannu'n ddwy
+gyda'r prifacenion yn disgyn ar gwalch a gw^r .
+Er mwyn addasu hon yn gynghanedd Sain Gytbwys Acennog,
+rhaid cadw'r ddwy brifacen hon a chadw'r cytseinedd rhyngddynt.
+Ond yn lle ailadrodd yr un cytseiniaid yn y rhan gyntaf,
+yr hyn a wneir mewn cynghanedd Sain yw creu odl fel hyn:
+paun balch a gwalch ydyw'r gw^r.
+Fedrwch chi glywed honno?
+Mae'r llinell yn rhannu'n dair rhan fel hyn:
+paun balch | a gwalch | ydyw'r gw^r
+ALCH ALCH
+g:(lch) (d r)g:(r)
+Mae sillaf olaf yr acen gyntaf yn odli â sillaf olaf yr ail acen:
+balch / gwalch
+ac mae'r gair sy'n ffurfio'r ail acen
+yn cynganeddu'n gytseiniol gyda'r gair sydd yn y brifodl:
+gwalch / gw^r
+gan fynd ar draws y cytseiniaid yn march .
+Mae'r ddau air yn gytbwys ac acennog
+a'r rheiny sy'n penderfynu natur y gynghanedd Sain.
+Mae enwau newydd i'w dysgu ar y prifacenion hyn:
+y rhagodl yw'r brifacen gyntaf;
+gorodl yw'r ail un;
+a'r brifodl yw'r un olaf yr un fath ag arfer.
+Dyma'r patrwm felly:
+paun balch | a gwalch | ydyw'r gw^r
+rhagodl gorodl prifodl
+Gall y rhagodl fod yn acennog fel uchod neu'n ddiacen fel hyn:
+mwyalch, | gwalch | a march a gw^r
+Does dim gwahaniaeth o gwbwl felly os yw'r rhagodl a'r orodl ar yr
+un acen.
+Ymarferiad 1
+Ar ôl chwilio am odlau yn yr ymarferiad,
+adroddwch y tri gair gyda'i gilydd
+a byddwch yn sylwi,
+rwy'n siw^r,
+ar y cytseiniaid sy'n ateb ei gilydd
+ar ddechrau'r orodl a dechrau'r brifodl:
+b: O l b: UW ch
+b: b:
+Fel gyda'r cynganeddion Croes a Thraws,
+does dim rhaid i'r geiriau acennog yn yr orodl a'r brifodl
+fod yn eiriau unsill.
+Gellir defnyddio geiriau deusill neu luosill
+sy'n diweddu'n acennog megis gerllaw
+yn y llinell hon
+i'r ehedydd yn nghywydd
+Dafydd ap Gwilym :
+dos draw | hyd gerllaw | ei llys
+ll: ll:
+Yn y gair gerllaw mae'r acen ar y sillaf olaf,
+ac felly mae'n dilyn yr un patrwm acennu â bol / buwch .
+Os oes clymiad o gytseiniaid yn yr orodl,
+rhaid eu hateb i gyd o flaen y brifodl yn ogystal.
+Sylwch ar y llinell olaf yn y gân werin
+` Cariad cyntaf ':
+Mae prydferthwch ail i Eden
+yn dy fynwes gynnes feinwen
+fwyn gariadus liwus lawen,
+seren syw, clyw di'r claf.
+Syw a clyw yw'r rhagodl a'r orodl
+ac mae'r clymiad cytseiniol cl
+ar ddechrau'r orodl
+yn cael ei ateb gan yr un clymiad yn claf
+ar ddechrau'r brifodl.
+Fel y clywsom gyda'r gynghanedd Groes a'r gynghanedd Draws,
+does dim rhaid i'r cytseiniaid
+fod yn rhan o'r union air sy'n ffurfio'r orodl -
+dim ond bod y gyfatebiaeth yno
+ac nad oes yr un gytsain arall yn torri ar draws y gynghanedd.
+Gellir cysylltu cytseiniaid
+o eiriau eraill gyda'r prifacenion o flaen yr orodl:
+pob llais diwael | yn ael | nant ( Dafydd ap Gwilym )
+n : n:
+neu o flaen y brifodl:
+fel pren onn | mewn bron | heb wraidd ( Wiliam Lly^n )
+br: b r:
+Gyda'r cytseiniaid clwm hyn eto,
+rhaid gochel y bai crych a llyfn.
+Sylwch ar y gwahaniaeth rhwng y ddwy linell hon:
+pwy a glyw y dryw'n y drain
+pwy a glyw y dryw'n ei dir
+Mae dryw / drain yn gyfatebiaeth lawn
+gan fod y clymiad cytseiniol dr
+o flaen yr acen yn y ddau air.
+Mae dryw / dir ,
+fodd bynnag, yn engraifft o grych a llyfn
+gan fod yr acen yn gwahanu'r d a'r r
+yn dir .
+Ymarferiad 2
+Sain o gyswllt
+Fel gyda'r Groes a'r Draws, nid oes rhaid i'r cytseiniaid sy'n cael eu
+hateb rhwng yr orodl a'r brifodl fod yn rhan o'r gair sy'n cario'r
+acen ei hunan. Gallant fod yn perthyn i eiriau o flaen yr acenion
+hynny. Er enghraifft, gyda'r ymarferiad uchod gellid fod wedi
+dewis y dull hwn o ateb y dasg gyntaf:
+mae lleisiau | 'n sarhau | 'r rhai hyn
+rh: rh :
+Mae rhai hyn yn y brifodl yn ateb y sarhau yn yr orodl.
+Gall y cytseiniaid sy'n cael eu defnyddio i ateb y gynghanedd fod
+ymhell iawn o flaen yr acen -
+yn wir, gallant yn hawdd fod yn perthyn i ran flaenorol o'r llinell.
+Sylwch ar y llinell hon o gywydd E. G. Hughes
+i Eifionydd; mae modd ei dadelfennu fel hyn:
+Eben Fardd, | ei ardd | oedd hi
+ARDD | ARDD |
+|dd : | dd :
+Fardd yw'r rhagodl ac ardd yw'r orodl,
+ond lle mae'r gytseinedd?
+Hi yw'r brifodl,
+ac mae mae'r gytsain dd o flaen yr acen honno.
+O sylwi'n fanwl ar sw^n y llinell clywn fod yr dd ar
+ddiwedd fardd yn cyflawni'r gyfatebiaeth
+gan nad oes dim un gytsain,
+dim ond llafariaid rhyngddi a'r acen yn ardd .
+Sain lafarog
+Gellir llunio'r gynghanedd hon heb un gytsain yn cael ei chyfateb
+rhwng yr orodl a'r brifodl. Bydd hynny'n digwydd pan fo
+dechreuad llafarog (neu ddigytsain) i'r orodl a'r brifodl,
+er engraifft:
+ni warafun | un | o'ch dau w^r ( Lewys Glyn Cothi )
+: :
+Ymarferiad 3
+Sain gytbwys ddiacen
+Yn y ffurf hon ar y gynghanedd Sain, mae'r gyfatebiaeth gytseiniol
+rhwng yr orodl a'r brifodl yn dilyn yr un egwyddor â'r
+gyfatebiaeth gytseiniol rhwng yr orffwysfa a'r brifodl mewn Croes
+neu Draws. Mi gofiwch llinell Dafydd ap Gwilym am ei drafferth
+mewn tafarn:
+yn tewi yn y tywyll.
+Pe dewisem tewi a tywyll fel gorodl a phrifodl, byddai angen
+rhagodl i odli â tewi , megis:
+tri yn tewi'n y tywyll,
+neu
+hipi'n tewi'n y tywyll.
+Yn y gân werin,
+` Cariad cyntaf ',
+mae engraifft o'r sain hon yn y llinell:
+Fwyn gariadus | liwus | lawen
+US US
+l :- l :-
+Yn yr engreifftiau hyn,
+fel mae'n digwydd,
+mae trawiad yr acen ar lafariaid -
+tewi / tywyll ,
+liwus / lawen .
+Mae modd cael cytsain neu gytseiniaid rhwng yr acen drom a'r acen ysgafn,
+debyg iawn, a rhaid ateb y rheiny yn llawn, er engraifft:
+bedd / dialedd / dolur ,
+eto / peintio / pontydd .
+Odl o gyswllt
+Wrth gywasgu sillafau fel uchod - hipi+yn=hipi'n - gellir
+ehangu'r dewis o eiriau i greu odlau.
+Er enghraifft, mae gwin a hipi'n yn creu odl
+berffaith i'r glust. Mae hynny'n creu mwy o
+bosibiliadau wrth chwilio am eiriau:
+gwelir ôl geni'r gwanwyn
+IR IR
+mae'r gwawrio'n y don yn dân
+ON ON
+Acen y rhagodl a geiriau lluosill
+Mewn Sain Gytbwys Ddiacen, gall y rhagodl fod yn acennog neu'n
+ddiacen. Gellir cael geiriau lluosill yn yr orodl a'r brifodl hefyd ond
+dim ond y cytseiniaid o boptu'r acen sydd rhaid eu hateb.
+Dadelfennwch y llinellau hyn:
+gwell bedd a gorwedd gwirion ( Dafydd ap Gwilym )
+cas a chymwynas Menai ( Dafydd ap Gwilym )
+byddaf, addefaf, ddifalch ( Tudur Aled )
+Rhys ymlaen ynys Nannau ( Guto'r Glyn )
+Rhisiart aer Edwart ydoedd ( Wiliam Lly^n )
+Rydych wedi sylwi, mae'n siw^r, mai cynghanedd lafarog yw'r un olaf -
+mae Edwart ac ydoedd yn cychwyn yn ddigytsain. Serch
+hynny mae'r gytsain d yn digwydd
+ar ôl yr acen yn Edwart ac mewn
+cynghanedd Sain Gytbwys Ddiacen, mae'n rhaid ateb honno yn y
+brifodl.
+Ailadrodd i greu odl
+Mae ailadrodd yr un gair yn medru creu sw^n hudol i'r glust a
+dyfnhau'r angerdd mewn barddoniaeth ac mae rhyddid i
+ddefnyddio'r un gair i greu dwy odl mewn cynghanedd Sain:
+y mae'r dyn yn ddyn go dda
+golau, golau yw'r galon
+Ymarferiad 4
+Sain anghytbwys ddisgynedig
+Wrth astudio'r gynghanedd Groes Anghytbwys Ddisgynedig,
+daethom ar draws yr enghraifft hon o waith Gutun Owain :
+merch a gwy^r, march a garai.
+Mae'r prifacenion yn disgyn ar gwy^r/garai , gan ofalu bod y
+cytseiniaid o flaen ac ar ôl yr acen yn y sillaf acennog yn yr
+orffwysfa yn cael eu hateb o flaen ac ar ôl yr acen yn y brifodl. Yr un
+patrwm yn union â hyn sydd i acenion yr orodl a'r brifodl mewn
+Sain Anghytbwys Ddisgynedig gan gwblhau'r gynghanedd drwy
+gael odl rhwng diwedd y rhagodl a diwedd yr orodl,
+er engraifft:
+angall | mal dall | a dwyllir ( anhysbys )
+ALL ALL
+d:ll d :ll
+truan | mor wan | yw'r einioes ( Tudur Aled )
+AN AN
+r : n r : n
+Ymarferiad 5
+Sain anghytbwys ddyrchafedig
+Ni ddaethom ar draws y patrwm hwn o acennu wrth ymdrin â'r
+Groes a'r Draws gyffredin. Ond mae'n ffurf boblogaidd iawn ar y
+gynghanedd Sain - y ffurf fwyaf poblogaidd o ddigon arni
+ymhlith y beirdd. Dyma ychydig o enghreifftiau ichi gyfarwyddo
+â'i sain:
+a'r byd yn hyfryd, yn haf ( Dafydd ap Gwilym )
+heb gysgu, heb garu gwin ( Dafydd Bach ap Madog Wladaidd )
+llydan ei darian a'i dir ( Gruffudd Fychan )
+gwae Wynedd gorwedd o'r gw^r ( Gruffudd Llwyd )
+sôn am hen ddynion ydd wyf ( Guto'r Glyn )
+weled na chlicied na chlo ( Iolo Goch )
+Gadewch inni ddadelfennu un ohonynt:
+gwae Wynedd | gorwedd | o'r gw^r
+EDD EDD
+g:r - g: r
+Ffurfir yr odl rhwng y rhagodl a'r orodl gan Wynedd / gorwedd ;
+mae'r orodl yn diweddu gyda sillaf ddiacen -
+g o r-wedd, ac mae'r
+brifodl yn taro sillaf acennog - g: w^ r.
+Mae'r patrwm g :[ acen ]: r i'w
+glywed yn yr orodl ac yn y brifodl a chan fod y mydr yn codi o sillaf
+diacen i sillaf acennog fe'i gelwir yn Sain Anghytbwys Ddyrchafedig .
+Ond gadewch inni edrych ar batrwm un arall o'r llinellau uchod:
+heb gysgu, | heb garu | gwin
+U U
+g:r- g: n
+Mae'r odl eto'n gyflawn rhwng y rhagodl a'r orodl -
+gysgu / garu
+ond dim ond y gytsain o flaen yr acenion sy'n cael ei hateb rhwng yr
+orodl a'r brifodl -
+g aru / g win .
+Mae hyn yn hollol dderbyniol yn y
+math hwn o gynghanedd Sain - gellir dewis ateb y gytsain ar ôl y
+sillaf acennog neu beidio. Astudiwch batrymau'r cytseinedd yn yr
+enghreifftiau uchod ac fe welwch eu bod yn amrywio - mae rhai'n
+ateb y gytsain ar ôl yr acen a rhai'n dewis peidio â gwneud hynny.
+Mae'r naill a'r llall yn berffaith dderbyniol:
+hyfryd / haf ,
+garu / gwin ,
+darian / dir ,
+gorwedd / gw^r ,
+ddynion / ydd wyf ,
+chlicied / chlo .
+Ond os oes clymiad o gytseiniaid yn sownd wrth y sillaf acennog yn
+yr orodl, er engraifft chl icied ,
+rhaid eu hateb yn llawn o flaen y brifodl - chl o ,
+er y gellir gwneud hynny drwy ddefnyddio parau o eiriau ar
+batrwm dd ynion / y dd wyf .
+Os mai gair lluosill fydd yr orodl,
+y gytsain (neu'r clymiad o gytseiniaid) a atebir
+yw'r rhai yn union o flaen yr acen drom,
+er engraifft pe bai'r gair marwolaeth yn orodl,
+y gytsain r fyddai angen ei hateb
+yn y brifodl -
+marwolaeth yr haf ,
+neu
+marwolaeth y wraig
+neu
+marwolaeth rad .
+Gellid gorffen y llinell fel hyn:
+pan ddaeth | marwolaeth | fy mrawd
+AETH AETH
+r: r:
+Ond gellir ymestyn y gyfatebiaeth hefyd i gynnwys yr m
+yn marwolaeth ,
+yn ôl egwyddor Sain o Gyswllt a chael clymiad
+fel hyn yn y brifodl:
+pan ddaeth | marwolaeth | fy mrawd
+AETH AETH
+m r: mr:
+Gadewch inni gydio yn llinell Dafydd ap Gwilym
+a'r byd yn hyfryd, yn haf
+ac edrych ar bosibiliadau'r gynghanedd hon.
+O ollwng y gair haf o'r brifodl,
+mae gennym ddewis o roi sillaf
+acennog yn dechrau gyda h yno,
+neu hepgor yr h a dewis ateb yr n
+yn yn hyfryd yn lle hynny. Mae'r rhain i gyd yn gywir:
+a'r byd | yn hyfryd | ei hwyl
+h: h:
+a'r byd | yn hyfryd | gan haul
+h: h:
+a'r byd | yn hyfryd | i ni
+n : n:
+a'r byd | yn hyfryd | drwy'r nos
+n : n:
+Fel y gwelwch, mae cryn ddewis yn bosibl gyda'r gynghanedd hon
+ac nid oes ryfedd ei bod yn un mor boblogaidd gyda'r beirdd!
+Ymarferiad 6
+Mae Sain Lafarog yn digwydd yn yr aceniad hwn hefyd
+lle na bo cytsain o flaen yr acen yn y rhagodl na'r brifodl, er engraifft:
+bardd llawen | a'i awen | wych
+:-(n) :(ch)
+gw^r unigryw | ydyw | ef
+:(d)- :(f)
+Sain draws
+Mae tuedd ymysg cynganeddwyr erbyn hyn i fenthyca elfen o'r gynghanedd Draws
+i'r gyfatebiaeth mewn cynghanedd Sain,
+hynny yw peidio ag ateb pob un cytsain
+o flaen yr acen yn ail hanner y gyfatebiaeth.
+Mewn cynghanedd Sain Anghytbwys Ddyrchafedig,
+byddai modd cyfiawnhau llinell fel hon, er engraifft:
+bardd llawen | yr awen | gref
+r : (g)r:
+Mae'r r o flaen awen yn cael ei hateb
+gan yr r sydd o flaen yr acen yn gref ,
+ond mae'r gyfatebiaeth yn mynd ar draws yr g
+ar ddechrau'r brifodl.
+Fel gyda'r gynghanedd Draws,
+nid oes modd hepgor cytseiniaid rhag cael eu hateb
+ar ddechrau'r rhan gyntaf,
+serch hynny.
+Felly os oes clymiad cytseiniol ar ddechrau'r odl,
+rhaid eu hateb yn lawn ar ddechrau'r brifodl.
+Ni wnâi hyn mo'r tro:
+bardd rhwyddach, | clyfrach | ei lein
+(c)l:(fr)- l:(n)
+Ac ni fyddai neb yn ymestyn y rheolau i gyfiawnhau
+llinell fel hon chwaith:
+bardd llawen | yr awen | ddewr
+:- (dd):(r)
+Os oes cytain sengl o flaen y brifodl pan fo honno'n acennog,
+rhaid ei hateb ar ddechrau'r orodl;
+pan fo clymiad o gytseiniaid o flaen prifodl acennog,
+gellir mynd ar draws un neu fwy ohonynt
+gan ateb cyn lleied â dim ond un o'r clymiad;
+pan fo'r brifodl yn llafarog,
+gellir llunio Sain Lafarog fel y gwelsom uchod.
+Mae'r rheol rhywfaint yn wahanol pan fo'r brifodl yn ddiacen
+mewn cynghanedd Sain.
+Gan fod rhaid ateb y gytsain neu'r cytseiniaid
+a ddaw rhwng yr acen drom a'r acen ysgafn
+mewn prifodl o'r fath,
+mae modd mynd ar draws cytsain sengl
+o flaen yr acen drom yn y rheiny,
+er engraifft:
+unigryw | ydyw | Nedw
+:d - (n):d-
+unigryw | ydyw | Medwen
+:d - (m):d-
+Dyma engreifftiau cytbwys diacen -
+mae'r un egwyddor yn dal mewn anghytbwys ddisgynedig yn ogystal:
+ni roed | oed | i wên Medwyn
+:d (nm):d -
+I fynd yn ôl at y brifodl acennog mewn cynghanedd Sain,
+mae'n debyg byddai modd cyfiawnhau mynd ar draws cytsain
+o flaen yr acen mewn Sain Anghytbwys Ddyrchafedig
+pe atebid yr un sydd ar ôl yr acen, er engraifft:
+gw^r unigryw | ydyw | Ned
+:d - (n):d
+Ond yn sicr, ni fyddai modd i'r cynganeddwyr
+gael y gorau o ddau fyd drwy hepgor ateb y gytsain ddaw o flaen yr acen
+a'r un a ddaw ar ei hôl. Anghywir hollol fyddai hon:
+gw^r unigryw | ydyw | Nic
+:(d)- (n):(c)
+Ac i gloi'r wers hon ar y gynghanedd Sain, astudiwch y darn isod
+o gywydd gan Gutun Owain sy'n disgrifio pâr o gw^n hela. Sylwch
+fel y mae wedi rhoi sylw manwl i sw^n y cw^n ar drywydd eu prae.
+Mae'r cywydd yn canu ei hunan, yn llawn o fwrlwm yr helfa ac
+mae'n ddiddorol cyfri pa sawl cynghanedd Sain sydd ynddo a
+gweld pa fodd mae'r rheiny'n cynorthwyo i gyfleu'r sw^n a'r
+cynnwrf ar ein clyw ninnau:
+Dau un llais ac edyn y llwyn,
+dau gydwedd mewn dwy gadwyn,
+canu a wnânt i'r cynydd,
+cael gwynt ar helynt yr hydd . . .
+Ymddiddan tuag Annwn
+yn naear coed a wnâi'r cw^n,
+llunio'r gerdd mewn llwyni'r gog
+a llunio angau llwynog.
+Medran fesur y gannon,
+miwsig ar eurig a rôn;
+carol ar ôl yr elain,
+cywydd ar yr hydd yw'r rhain.
+Ymarferiad 7
+y wers flaenorol
+cynnwys
+y wers nesaf
+addasiad
+Gwasg Aredig
+o ddeunydd
+hawlfraint (h)
+Gwasg Carreg Gwalch
+
+=== SOURCE: https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/08.html
+TITLE: Clywed Cynghanedd -- Gwers 8
+Clywed Cynghanedd -- Gwers 8
+y wers flaenorol
+cynnwys
+y wers nesaf
+Wythfed Wers cwrs Clywed Cynghanedd
+Sain o gyswllt
+Mae'r geiriau'n llifo wrth inni siarad - i'r glust nid oes bylchau a
+seibiant fel arfer rhwng un gair a'r nesaf ac mae'r gynghanedd yn
+derbyn hynny. Mae rheolau cerdd dafod yn caniatáu cysylltu
+cytseiniaid un gair â gair arall er mwyn creu odl a hefyd er mwyn
+creu cyfatebiaeth gytseiniol. Gwelsom yn y wers flaenorol bod
+modd defnyddio cytseiniaid mewn geiriau oedd yn perthyn i'r un
+rhan mydryddol o'r gynghanedd er mwyn creu cytseinedd,
+er engraifft:
+dwy fron | mor wynion | â'r od ( Dafydd ap Gwilym )
+ON | ON |
+r : r :
+Ond mae'r rheolau'n caniatáu inni fynd ymhellach na hynny -
+gellir cysylltu cytseiniaid o ddiwedd un rhan o'r gynghanedd â
+dechrau rhan arall er mwyn creu cyfatebiaeth. Ystyriwch y llinell
+hon:
+i ochel | awel | aeaf ( Dafydd ap Gwilym )
+EL | EL |
+:(l) :(f)
+Ar un olwg, Sain Lafarog ydyw a honno'n Gytbwys Ddiacen,
+ond o ynganu'r llinell yn uchel,
+fe glywch fod y gytsain l yn cydio yn
+nechrau'r gair dilynol bob tro:
+i oche(l awe(l aeaf
+Mae'r gytsain l yn cyflawni dwy swydd yn y llinell hon -
+mae'n cwblhau'r odl el rhwng y rhagodl a'r orodl
+ond mae hefyd yn cynnig cyfatebiaeth gytseiniol fel hyn:
+i ochel | awel | aeaf
+(l :-(l : -
+Mae'r gytsain yn cysylltu'i hunan â dechrau'r rhan nesaf a dyna
+greu Sain o Gyswllt. Cysylltir cytsain ar ddechrau un rhan â diwedd
+y rhan flaenorol o dro i dro er mwyn cyflawni'r odl, er engraifft:
+Dafydd ap Rhys | y sy | sant
+YS | y s)
+s: | s:
+Mae'r s ar ddechrau'r brifodl sant
+wedi'i cysylltu â'r orodl sy er
+mwyn odli â'r gair Rhys yn y rhagodl.
+I'r glust, mae hyn yn berffaith dderbyniol.
+Gelwir odl o'r fath yn odl gudd .
+Ymarferiad 1
+Odl gudd mewn cynghanedd lusg
+Yn yr un modd yn union, gellir cael odl gudd, neu odl gysylltben,
+mewn cynghanedd Lusg pan fo cytseiniaid ar ddechrau'r ail ran yn
+cysylltu â diwedd yr orffwysfa er mwyn creu odl â'r goben yn y
+brifodl. Dyma enghreifftiau o'r gynghanedd Lusg o Gyswllt (a
+elwir weithiau'n Lusg Gysylltben):
+dialwr tre | Lywelyn ( Ieuan ap Rhydderch )
+E L) EL
+paun asgell-las | dinasdai ( Dafydd ap Gwilym )
+AS D) ASD
+Gellir cael odl gudd i lunio odl lafarog yn ogystal:
+y mae'r ne | wedi rhewi
+E W EW
+Ymarferiad 2
+Cynghanedd sain gadwynog
+Wrth gyflwyno'r gynghanedd Sain, nodwyd bod ei mydryddiaeth
+yn wahanol gan fod iddi dair rhan. Nodwyd bod hynny'n galw am
+ofal er mwyn creu rythm esmwyth i'r llinell yn ogystal. Mae math
+arall o gynghanedd Sain yn rhannu'n bedair rhan ond gan fod
+hynny'n rhoi straen ychwanegol mewn llinell seithsill, anaml iawn
+y'i defnyddir erbyn heddiw. Disgrifiodd Ithel Ddu y coed
+noethion yn y gaeaf gyda'r llinell hon:
+breichiau gwag felinau gwynt.
+Lle mae'r gynghanedd ynddi? Fel y dywedwyd, mae'n rhannu'n
+bedair rhan a dyma'r dadelfeniad:
+breichiau | gwag | felinau | gwynt
+AU AU
+g : g :
+Mae diwedd y rhan gyntaf yn odli â diwedd y drydedd rhan
+breichiau / felinau ; ar ben hynny, mae prifacenion yr ail a'r
+bedwaredd ran yn cytseinio: gwag / gwynt . Mae'r gynghanedd yn
+cadwyno - yn odli 1 a 3 a chytseinio 2 a 4 ac fe'i gelwir yn Sain
+Gadwynog. Dadelfennwch yr enghreifftiau hyn:
+hael Forfudd merch fedydd Mai ( Dafydd ap Gwilym )
+Derfel a llin Ithel llwyd ( Gutun Owain )
+gan dant glywed moliant glân ( Dafydd ap Gwilym )
+Cynghanedd sain drosgl
+Mewn Sain Anghytbwys Ddyrchafedig ceir cyfatebiaeth rhwng y
+cytseiniaid sy'n union o flaen y sillaf acennog yn yr orodl â'r
+cytseiniaid sydd o flaen yr acen yn y brifodl fel hyn:
+pan ddêl Mai | â'i lifrai | las ( anhysbys )
+AI AI
+l: l:
+Pan fo gair lluosill yn yr orodl, y cytseiniaid sydd o flaen yr acen
+nid y rhai ar ddechrau'r gair sy'n cael eu hateb:
+a bronfraith ddigrifiaith gref ( Dafydd ap Gwilym )
+AITH AITH
+gr: gr:
+Ond mewn Sain Drosgl, yr hyn a geir yw ateb y gytsain ar
+ddechrau 'r gair yn yr orodl. Mae hyn yn drwsgl o safbwynt aceniad
+y llinell a dyna'r esboniad ar ei henw. Er hynny, mae nifer dda o
+enghreifftiau ohoni gan yr hen gywyddwyr er nad yw'n boblogaidd
+iawn bellach. Pan ddisgrifiodd Ithel Ddu goed y gaeaf eto, dyma
+un arall o'i ddarluniau:
+ellyllon, | gweddillion | gwy^dd
+ON ON
+g - : g :
+Mae'r acen yn y gair gweddillion ar y sillaf -ddill-
+ond nid y gytsain dd a atebir
+ond yn hytrach y gytsain g ar ddechrau sillaf diacen
+cyntaf y gair. Dyma enghreifftiau eraill:
+am na bydd dragywydd dro ( Wiliam Lly^n )
+meibion saethyddion y serch ( Ieuan Deulwyn )
+mamaeth tywysogaeth twyll ( Dafydd ap Gwilym )
+Ar dro, wrth gwrs, nid oes cytseiniaid ar ddechrau'r sillaf
+acennog ac felly mae'n hollol reolaidd i ateb y cytseiniaid ar
+ddechrau'r gair lluosill i greu cynghanedd Sain gyffredin fel hyn:
+syrthiais, | llewygais | i'r llawr ( Tudur Aled )
+AIS AIS
+ll : - ll:
+Y gynghanedd groes o gyswllt
+Mae lli naturiol geiriau oddi ar y dafod yn cael ei gydnabod yn y
+gynghanedd Groes yn ogystal a gellir cysylltu cytseiniaid ar
+ddiwedd yr orffwysfa gyda dechrau'r ail ran er mwyn creu
+cyfatebiaeth gyflawn.
+Dyma enghraifft o hynny mewn cynghanedd Groes Gytbwys Acennog:
+gosod y drwg is dy droed ( Tudur Aled )
+Mae'r orffwysfa yn disgyn ar drwg sy'n cael ei ateb gan y brifodl
+draed ond beth am gyfatebiaeth gweddill y llinell?
+gosod y drwg | is dy draed
+g s d dr: s d dr:
+Gwelwn nad yw'r gyfatebiaeth yn gyflawn
+oherwydd mae
+g - s - d - dr
+o flaen yr orffwysfa a dim ond
+s - d - dr o flaen y brifacen.
+Ond mae'r gynghanedd yn cysylltu'r gytsain g
+ar ddiwedd drwg gyda'r sillaf cyntaf yn yr ail ran fel hyn:
+gosod y drw | gis dy draed
+Mae'r gyfatebiaeth yn bodloni'r glust oherwydd hynny a dyma'r
+dadelfeniad:
+gosod y drwg | is dy draed
+g s d dr:(g s d dr:(d)
+Mae'n digwydd mewn Croes Gytbwys Ddiacen hefyd, gan
+ddilyn yr un egwyddor yn union:
+ar y Creawdr | y crïaf ( Guto'r Glyn )
+r cr: -(r cr:(f)
+Mae'r r ar ddiwedd Creawdr
+wedi'i chysylltu â dechrau'r ail ran.
+Ymarferiad 3
+Ymarferiad 4
+Caniateir
+n wreiddgoll
+yng nghyfatebiaeth y Groes o Gyswllt fel
+yn llinell Wiliam Lly^n :
+nid llawen byd | lle ni boch
+n)d ll n b:(d ll n b:
+ond ni ellir cael
+n ganolgoll
+gan y byddai hynny yn dod yng nghanol y gyfatebiaeth, hynny yw gwallus yw:
+hwyl y garol | yn goron
+l g:r-(l (n)g:r-
+Y groes o gyswllt gymhleth
+Pan fo gair neu ymadrodd yn dechrau ac yn diweddu gyda'r un
+gytsain, mae'n haws yn aml iawn orffen y llinell yn gynghanedd
+Groes o Gyswllt nac yn gynghanedd Groes syml gan fod hynny'n
+golygu un gytsain yn llai i'w hateb. Ond mae tuedd yn y beirdd i
+ymorchestu yn eu camp a chymhlethu'r gyfatebiaeth - weithiau
+bydd y cytseiniaid sy'n croesi'r orffwysfa yn cychwyn ar eu taith ar
+neu o flaen yr acen ac mae hynny'n golygu eu bod yn y gyfatebiaeth
+gytseiniol ddwywaith o fewn yr un llinell.
+Dyma enghraifft mewn Croes Gytbwys Acennog:
+agorodd y gw^r | ei ddwy goes
+g r dd g:(r)
+g r dd g:(s)
+Mae'r cytseiniaid g ac r
+yn gw^r yn cael eu cysylltu â dechrau ail ran
+y llinell er mwyn cwblhau'r gyfatebiaeth.
+Mae'r g yn gw^r yn ateb yr
+g yn goes yn y brifodl yn ogystal -
+mae'r un gytsain ddwywaith yn
+y gyfatebiaeth felly a chynghanedd Croes o Gyswllt Gymhleth yw'r
+enw ar y math hwn. Gall ddigwydd yn y Groes Gytbwys Ddiacen
+yn ogystal.
+dawn i dynnu | ei dannau
+d n d:n -
+d n d:n -
+Mae'n digwydd hefyd yn y Groes Anghytbwys Ddisgynedig:
+serch a rois | ar chwaer Esyllt ( Tudur Aled )
+s rch r: s
+s r ch r :s-
+Gan fod y cytseiniaid ar ddiwedd yr orffwysfa yn cael eu hateb ar
+ddiwedd y goben yn y math hon o gynghanedd p'run bynnag,
+mae'r un cytseiniaid yn cael eu gweithio ddwywaith o fewn y
+gyfatebiaeth oherwydd hynny.
+Mae'r s ar ddiwedd rois
+yn ateb yr s ar ddechrau serch
+a'r s yng nghanol Esyllt .
+Nid oedd gan yr hen gywyddwyr fawr o le i'r Groes o Gyswllt
+Gymhleth ond rhoddodd beirdd diweddarach lawer o ffydd yn
+llifeiriant clywadwy ei sain. Erbyn hyn, serch hynny, nid yw mor
+ffasiynol.
+Y gynghanedd gysylltben
+Yn y gynghanedd Groes o Gyswllt, mae cytseiniaid o ddiwedd y
+rhan gyntaf yn cael eu cydio wrth ddechrau'r ail hanner ond yn y
+gynghanedd Gysylltben, mae llythyren neu ddwy sy'n union ar
+ddechrau'r ail hanner yn cael eu cydio wrth ddiwedd y rhan gyntaf
+er mwyn cwblhau'r gyfatebiaeth. Mae'n digwydd mewn
+cynghanedd anghytbwys ddisgynedig, er engraifft
+os daw hi, | nos da i'w hwyneb ( Dafydd ap Gwilym )
+s d h: n)s d h: (b)
+Rhaid i ddiwedd yr orffwysfa fenthyca'r gytsain n o ddechrau'r ail
+hanner er mwyn ateb y cytseiniaid o gwmpas yr acen yng ngoben y
+brifodl - hi'n / hwyneb .
+Ymarferiad 5
+Yn y llinell
+a maen perl mewn parlment ( Gruffudd Hiraethog )
+mae'r gytsain m yn mewn
+yn cyfuno â perl i ateb parlment
+a hefyd yn ateb yr m yn maen ar ddechrau'r llinell.
+Gan fod y gytsain honno yn perthyn i ddwy ran y llinell mae'n
+debyg iawn i'r gynghanedd Groes o Gyswllt Gymhleth - dim ond
+ei bod yn gweithio o chwith!
+Y gynghanedd drychben
+Hyd yma, rydym wedi benthyca llythrennau o eiriau eraill am ein
+bod yn brin ohonynt ar gyfer creu odl neu gytseinedd. Ond gall
+ddigwydd fel arall yn ogystal - gormodedd nid prider sydd y tu ôl
+i'r gynghanedd Drychben . Gwrandewch ar y llinell hon gan
+Tudur Aled :
+a'r dyn crupl er doe'n cropian
+O'i dadelfennu, gwelwn ei bod yn Groes Anghytbwys Ddisgynedig
+ac mae'r gyfatebiaeth fel a ganlyn:
+a'r dyn crupl | er doe'n cropian
+r d n cr:pl | r d n cr:p-(n)
+Mae'r cytseiniaid r-d-n-c-r yn cael eu hateb
+o flaen yr orffwysfa ac o flaen y brifodl.
+Mewn cynghanedd anghytbwys ddisgynedig, rhaid
+ateb y cytseiniaid ar ôl yr acen yn ogystal, ond nid yw'r gyfatebiaeth
+hon yn swnio'n ddilys: crupl / cropian .
+Mae'r l ar ddiwedd yr
+orffwysfa yn amharu arni.
+Yr hyn sy'n digwydd yw bod yr l yn cael ei thorri i ffwrdd
+oddi wrth ddiwedd rhan gyntaf y gynghanedd a'i chydio wrth y
+llafariad ar ddechrau'r gair nesaf ar ddechrau'r ail hanner y llinell:
+a'r dyn crupl | er doe'n cropian
+r d n cr:p|(l) r d n cr:p-(n)
+Caniateir hyn o dan rai amodau -
+ni ellir hollti'r cyfuniadau tynn
+rdd ,
+rth ,
+rch ,
+rff ,
+lch ,
+llt ,
+st ,
+sb ,
+sg ,
+nc ,
+mp
+ac anaml yr holltir nt .
+A dyna'r gynghanedd Drychben -
+cynghanedd sydd â'i phen wedi'i dorri neu'i docio ymaith.
+Fel rheol hefyd, dilynir yr orffwysfa
+gan air sy'n dechrau â llafariad mewn cynghanedd Drychben, er
+nad yw honno'n rheol hollol gaeth.
+Ymarferiad 6
+Fel y gwelwch dim ond mewn rhai cyfuniadau o gytseiniaid y
+mae egwyddor y gynghanedd Drychben yn cael ei chaniatáu.
+Nid yw'r cyfuniadau hynny'n rhy lyfn ac nid yw'n hawdd eu
+hynganu fel y maent. Weithiau bydd llafariad ymwthiol yn dod
+rhyngddynt,
+er engraifft pobl>pobol, llyfr>llyfyr, talm>talwm.
+Dyma'r cyfuniadau lle y digwydd hynny:
+br ,
+bl ,
+dr ,
+dl ,
+dn ,
+fl ,
+fn ,
+fr ,
+ffr ,
+ffl ,
+gr ,
+gl ,
+gn ,
+ls ,
+lm ,
+ml ,
+nt ,
+pl ,
+pr a tl .
+Roedd yr hen gywyddwyr yn arfer defnyddio egwyddor y
+gynghanedd Drychben hefyd er mwyn cael gwared â chytsain
+ddiangen er mwyn creu cynghanedd gyda'r acen ar y llafariaid,
+er engraifft
+sy o'r nef | yn saernïaeth ( Dafydd ap Gwilym )
+s r n:(f (n) s rn: -
+Er mwyn creu cynghanedd rhwng y prifacenion
+ne / nïaeth ,
+rhaid taflu'r gytsain f i ddechrau ail hanner y llinell.
+Ni chymeradwyir y math hwn o gynghanedd Drychben erbyn heddiw.
+y wers flaenorol
+cynnwys
+y wers nesaf
+addasiad
+Gwasg Aredig
+o ddeunydd
+hawlfraint (h)
+Gwasg Carreg Gwalch
+
+=== SOURCE: https://www.cs.ox.ac.uk/people/geraint.jones/rhydychen.org/gwasg.aredig/cynghanedd/gwers/09.html
+TITLE: Clywed Cynghanedd -- Gwers 9
+Clywed Cynghanedd -- Gwers 9
+y wers flaenorol
+cynnwys
+y wers nesaf
+Nawfed Wers cwrs Clywed Cynghanedd
+Englynion
+Bydd rhai weithiau'n fy stopio ar y stryd neu mewn siop ac yn
+tynnu sgwrs gyda mi gan ddweud - ``Wyt ti wedi clywed yr englyn
+yma?'' Ac yna byddant yn dyfynnu rhywbeth tebyg i hyn:
+Capel Garmon garpiog
+Chwain a phigau hirion,
+Pwt o wely bach di-lun
+A phac o ferched budron.
+neu:
+Ysbyty Ifan
+Dau bren bocs,
+Merched a meibion
+Yn gwisgo clogs.
+Wel, mae'n ddigon amlwg nad yw'r rhigymau hyn yn ymdebygu
+i englynion o gwbl ar wahân i un peth - sef eu bod yn fyr. Mesur
+pedair, neu weithiau dair, llinell yw englyn ac mae'n fesur mor
+annwyl gennym ni'r Cymry nes bod yr enw, ar lafar gwlad, wedi
+mynd yn gyfystyr â phob pennill byr yn yr iaith. Dechreuodd y
+mesur ar ei daith dros fil o flynyddoedd yn ôl ac er ei fod yn
+ddigynghanedd i raddau yr adeg honno, mae arnaf ofn bod angen
+cynghanedd ym mhob llinell bellach.
+Erbyn heddiw, gwelir y mesur mewn awdlau ac mewn cyfresi o
+englynion ond y ffurf mwyaf poblogaidd o ddigon arno yw'r
+pennill unigol sy'n sefyll ar ei draed ei hun.
+Yr englyn unodl union
+yw hwnnw ac mae'n fesur hynod o ystwyth. Gall fynegi galar ar
+garreg fedd neu adrodd stori ddoniol mewn ymryson y beirdd; gall
+foli, gall ddychan; gall dynnu llun bach o fyd mawr a gall ddweud
+pethau mawr gyda geiriau bach. Mae'n gryno, mae'n drawiadol ac
+mae'n gofiadwy ac ni ellir ond rhyfeddu bod cynifer o enghreifftiau
+yn cael eu cadw ar gof ac yn aml eu galw yn ôl, fel y bo'r achlysur,
+a'u hadrodd o flaen cwmni dethol. Yn sicr, mae'n un o ryfeddodau
+mydryddol yr iaith Gymraeg. Ond sut mae mynd ati i lunio un?
+Englyn unodl union
+Ar y dechrau, roedd yr englyn unodl union yn un o brif fesurau'r
+awdl. Cenid cadwyn ohonynt gan feirdd yr uchelwyr ar ddechrau
+awdlau fel rheol a phrin iawn yw'r enghreifftiau o englynion unigol
+yn y cyfnod hwnnw. Dyma enghraifft o englyn o gyfres felly o
+waith Dafydd Nanmor .
+Fel cywyddwr yr ydym yn adnabod y
+bardd hwnnw, ond fel bron pob un o'r cywyddwyr eraill, cadwyd
+awdlau o'i waith yn ogystal yn yr hen lawysgrifau.
+Awdl farwnad i Tomas ap Rhys o'r Tywyn yw un o'r rhai a gadwyd o waith
+Dafydd Nanmor
+ac ynddi ceir yr englyn hwn, sy'n mynegi'r galar y mae ei
+deulu agos yn ei deimlo ar ôl colli'r uchelwr:
+Gwae Farged weled dialedd - ei blwyf!
+Gwae ei blant o'i orwedd!
+Gwae Elliw bod ei ddiwedd!
+A gwae Fallt o gau ei fedd.
+Enw mam Tomas ap Rhys oedd Marged ac Elliw a Mallt oedd
+enwau ei ddwy ferch. Yn yr enwau y mae maint y golled. Nid dim
+ond dyn oedd yn arweinydd i'w bobl a fu farw ond mab a thad yn
+ogystal. Bum can mlynedd yn ddiweddarach,
+canodd Dic Jones
+englyn wrth goffáu gw^r arall a fu farw'n ifanc,
+sef Roy Stephens .
+Enw i'r cylch agos a deimlodd yr hiraeth i'r byw yw ei ddull yntau o
+fynegi galar pawb:
+Mae'r awen heb ei chennad, - y mae mam
+O'i mab yn amddifad,
+Y mae cymar heb gariad,
+Y mae dau yn llwm o dad.
+A dyna beth yw traddodiad barddonol clasurol - bod yr un
+geiriau, yr un teimladau, yr un cyfrwng, yr un patrwm yn
+medru bod mor gyfoes a pherthnasol ac ingol heddiw ag
+oedden nhw ganrifoedd yn ôl. Dyna athrylith yr englyn.
+Ond sut mae mynd ati i lunio un?
+Paladr
+ac esgyll
+Er mai mesur byr yw'r englyn, mae dipyn o nerth yn ei ergyd
+yn amlach na pheidio. Yn yr hen ddyddiau, roedd milwyr o
+Gymru yn enwog am eu dawn i drin y bwa saeth - gallai
+llathen o saeth wedi'i hanelu'n gywir gwympo marchog yn ei
+lawn arfogaeth ugeiniau o lathenni i ffwrdd. Does ryfedd i
+fathwyr termau cerdd dafod weld tebygrwydd rhwng mesur
+yr englyn a chrefft y saethwr. Anelu, gollwng a tharo mewn
+cyn lleied o amser â phosibl oedd nod gwy^r y bwa hir; bod yn
+gywir, yn gywrain ac yn gryno yw nod yr englynwr.
+Mewn gwirionedd cyfuniad o ddau fesur yw'r math hwn o
+englyn. Mae'r ddwy linell gyntaf yn fesur a elwir yn
+doddaid byr
+a'r ddwy linell glo yn
+gwpled o gywydd .
+O'u rhoi at ei
+gilydd a'u cynnal ar yr un odl, ceir
+englyn unodl union .
+Gelwir corff pren y saeth yn baladr ,
+a phaladr yw'r term
+ar ddwy linell gyntaf englyn;
+plu neu esgyll yw cynffon y saeth
+ac esgyll yw'r term
+ar gwpled clo englyn yn ogystal.
+Fe daclwn ni'r mesur hwn drwy gydio yn ei gynffon i
+ddechrau. Rydym eisoes yn gyfarwydd â'r cwpled cywydd.
+Dyma ddwy linell olaf englyn
+Dafydd Nanmor :
+Gwae Elliw bod ei ddiwedd!
+A gwae Fallt o gau ei fedd!
+O ddadelfennu'r llinellau, gwelwn fod llinell gyntaf y cwpled yn
+gynghanedd Lusg a'r ail yn gynghanedd Groes. Mae'r un rheol
+yngly^n â lleoliad y gynghanedd Lusg yn y cwpled cywydd yn cyfri
+mewn cwpled olaf englyn yn ogystal - hynny yw ni ellir cael
+cynghanedd Lusg yn y llinell olaf. Gwelwn fod un llinell yn
+diweddu'n acennog a'r llall yn ddiacen a'r brifodl yw -edd .
+Saith sillaf yr un yw hyd y llinellau. Dyna esgyll yr englyn.
+Toddaid byr
+Unwaith eto, fel gyda'r cywydd, pennill o ddwy linell yn odli â'i
+gilydd yw toddaid byr . Gadewch inni dadelfennu enghraifft
+Dafydd Nanmor :
+Gwae Farged weled dialedd - ei blwyf!
+Gwae ei blant o'i orwedd!
+Fe gyfrwn y sillafau i ddechrau arni - mae deg sillaf yn y llinell
+gyntaf a chwe sillaf yn yr ail linell. Ble mae'r odl? Mae diwedd yr ail
+linell yn odli â'r cwpled cywydd sy'n ffurfio'r esgyll -
+orw edd .
+Ond blwyf yw diwedd y llinell gyntaf.
+Serch hynny, mae'r gair o flaen y gwant [-]
+yn cynnal yr un odl, sef dial edd .
+A dyma ni yn cychwyn gweld patrwm.
+Mae'r darn o flaen y gwant yn y llinell
+gyntaf yn llinell o gynghanedd ar ei phen ei hun. Fel mae'n
+digwydd, sain gytbwys ddiacen yw'r enghraifft hon:
+Gwae Farg ed | wel ed | dialedd
+(d : l- | d: l-
+Mae'r gair sy'n ffurfio prifodl y gynghanedd yn y llinell gyntaf yn
+odli â diwedd y tair llinell olynol yn yr englyn. Yn yr enghraifft
+hon, mae'r darn o flaen y gwant yn wyth sillaf - gall hynny
+amrywio o saith sillaf i naw sillaf, ond yr enghreifftiau mwyaf
+lluosog o bell ffordd (a'r rhai mwyaf cyfforddus ar y glust) yw saith
+neu wyth sillaf. Rhaid cael cynghanedd Lusg, Draws, Groes neu
+Sain o flaen y gwant a gall y brifodl ddiweddu'n acennog neu'n
+ddiacen.
+Ar ôl y gwant ceir gair neu eiriau sy'n gwneud cyfanswm y llinell
+gyntaf yn ddecsill. Felly gellir cael rhwng tri sillaf ac un sillaf yma.
+Eto, y nifer mwyaf cyffredin yw dau neu dri sillaf.
+Y gair cyrch
+yw'r enw ar y sillafau hyn ar ôl y gwant gan eu bod yn gorfod cyrchu
+i ddechrau ail linell yr englyn er mwyn creu cynghanedd. Dyma'r
+gyfatebiaeth o'i rhoi ar un linell fel hyn:
+ei blwyf! | Gwae ei blant | o'i orwedd!
+Mae'r gair olaf yn y gair cyrch yn creu'r orffwysfa ac mae gair yng
+nghanol yr ail linell yn creu ail orffwysfa ac yna ceir y brifodl ar
+ddiwedd y llinell. Cyfatebiaeth cytbwys acennog sydd yma a math o
+gynghanedd Draws ydyw:
+ei blwyf! | Gwae ei blant | o'i orwedd!
+bl:(f) |(g) bl:(nt) edd
+Mae'r gynghanedd yn digwydd rhwng ddwy ran gyntaf y llinell a
+chynnal yr odl yn unig a wneir gan y drydedd rhan. Oherwydd
+hynny, fe'i gelwir yn gynghanedd Draws Bengoll .
+Y gynghanedd bengoll
+Mewn englyn, mae'r ail linell bob amser yn diweddu yn ddiacen ac
+fel rheol cynghanedd Draws neu Groes Bengoll a geir rhyngddi a'r
+gair cyrch.
+Gellir cael cyfatebiaeth gytbwys acennog fel yr enghraifft uchod.
+Dyma enghraifft o gynghanedd Groes Bengoll sy'n dilyn yr un
+patrwm acennu:
+- nid af | I dai | yn holl Gymru ( Dafydd Nanmor )
+d : | d : |
+Ceir cyfatebiaeth cytbwys diacen yn ogystal:
+- tra chadarn | Tw^r a cheidwad | arnyn ( Tudur Aled )
+tr ch:d- | t r ch: d - |
+- a galar | Drwy galon | i brydydd ( Dafydd Nanmor )
+g:l- |(dr) g:l- |
+Ceir cyfatebiaeth anghytbwys ddisgynedig:
+- o Fôn | Hyd ar Fynydd | Mynnau ( Dafydd Nanmor )
+f:n | (d r)f:n- |
+- a'm da oll | A'm dillad | a'm harian ( Dafydd Nanmor )
+m d :ll | m d:ll- |
+ac yn wahanol i'r Draws a'r Groes arferol, caniateir cyfatebiaeth
+anghytbwys ddyrchafedig yn y gynghanedd Bengoll:
+- chwiliwch | A chael | union eiriau
+ch: l- | ch: l |
+- â'u dannedd | Yn ei din | ugeintro
+d:n - | (n) d:n |
+- a dysgu | Drwy dasg | nid arholiad
+d:sg- |(dr) d:sg |
+Fel y gwelwch uchod, caniateir
+n wreiddgoll
+ac
+n ganolgoll
+yn y
+gyfatebiaeth yn union fel mewn cynghanedd Draws neu Groes
+arferol. Caniateir hefyd cyfatebiaeth Groes o Gyswllt rhwng y gair
+cyrch a hanner cyntaf yr ail linell:
+- a'r hen dre | Yn drist | wrth ffarwelio
+r n dr:
+r n dr:
+- a'i ddawn oedd | Eu nyddu'n | gain frethyn
+dd n : dd
+dd n:dd -
+- hithau'r iaith | a roes | iddo'i dysteb
+th r : (th r:
+Yn yr un modd, gellir cael cynghanedd Drychben:
+- er caffael | Aur y coffr | a'r allawr ( Dafydd Nanmor )
+r c:ff - | r c:ff(r
+a chynghanedd Gysylltben:
+- a'i frodyr | dan friw | dwfn anaele ( Robert ap Gwilym Ddu )
+fr:(d- |(d n)fr: |
+Mae rhai goddefiadau ychwanegol ar gyfer y gynghanedd Groes
+a Thraws Bengoll - ac mae hynny'n newydd da! Nid oes raid
+poeni bod diwedd yr orffwysfa gyntaf yn proestio gyda diwedd yr
+ail orffwysfa.
+- caer Wynt, | Caer Went | Caerwrangon ( Dafydd Nanmor )
+c r :(nt) | c r :(nt)|
+Caniateir sain rhy debyg hefyd:
+- rhoi ffarwél | Er ffarwelio | eisoes
+r ff r :l | r ff r :l- |
+Yn wir, gellir mynd mor bell â defnyddio yr union un geiriau i
+greu'r gyfatebiaeth:
+- yn canu | Yn canu | fel deryn
+Ond mae rheol yngly^n â pha mor bell i mewn i'r ail linell y mae
+acen yr ail orffwysfa yn disgyn. Pan fo'r gyfatebiaeth yn diweddu'n
+acennog, ni all fod ymhellach na'r drydedd sillaf yn yr ail linell.
+Pan fo'r gyfatebiaeth yn diweddu'n ddiacen, gall sillaf olaf yr ail
+orffwysfa ymestyn hyd y bedwaredd sillaf yn yr ail linell.
+- un gw^r | Eto'n gyrru | arni
+1 2 3 4
+- torrai air | Gyda'r tramp | a'r angel
+1 2 3
+Lleoliad eithaf yr acenion yw'r ddwy enghraifft uchod - nid oes
+raid eu lleoli mor bell â hynny yn rhan gyntaf yr ail linell, debyg
+iawn.
+Bydd y beirdd yn gwgu wrth weld fwy nag un gynghanedd
+Lusg mewn englyn unigol, ond os yw'r englyn yn rhan o gyfres,
+goddefir hynny. Rhaid osgoi'r bai trwm ac ysgafn ym
+mhrifodl yr englyn, er engraifft os yw'r llinell gyntaf yn gorffen gyda'r gair
+cân , bydd rhaid i'r sillaf olaf acennog yn y drydedd neu'r
+bedwaredd linell odli yn ysgafn -
+tân ,
+brân , ar wahân ac ati.
+Byddai'n fai trwm ac ysgafn pe bai'n gorffen yn drwm -
+fel llan , gwan , ffan ac ati.
+Ni ellir ychwaith ddefnyddio'r un un gair ddwywaith
+i lunio odl diwedd llinell mewn englyn,
+er ei bod yn gywir ddefnyddio'r un gair ar ddiwedd tail llinell!
+Ymarferiad 1
+Ymarferiad 2
+Sain bengoll
+Ni ellir cael cynghanedd Lusg rhwng y gair cyrch a'r ail linell
+(er bod rhai'n cychwyn arbrofi gyda hynny ar hyn o bryd)
+ond mae'n bosibl creu Sain Bengoll rhyngddynt.
+I wneud hynny rhaid cael y ddwy odl yn y gair cyrch ei hun,
+er engraifft:
+- al aw 'r gl aw | Ar y gwlith | ben bore
+gl: g l:
+- l aw yn ll aw | Aeth y llanc | a'i gariad
+ll: ll:
+Gelwir y gynghanedd hon yn ` Sain Alun '
+weithiau gan fod y bardd
+Alun Cilie
+yn hoff iawn o'i defnyddio yn ei englynion.
+Ymarferiad 3
+Y gair cyrch yn odli
+Ffordd arall o gael cyfatebiaeth i'r glust rhwng y gair cyrch a
+hanner cyntaf yr ail linell yw drwy gynnal odl rhwng sillaf olaf y
+cyrch a sillaf olaf yr orffwysfa yn yr ail linell. Dyma rai
+enghreifftiau:
+- i Ddyfrdwy | O Gonwy i Gynwyd ( Guto'r Glyn )
+- a'm habad | A'm trwsiad a'm trysor ( Tudur Aled )
+- drwy'r byd | Yn yr y^d a'r adar ( Lewys Glyn Cothi )
+Mae'n ddigon hawdd clywed yr odlau:
+Ddyfrdwy / Gonwy ,
+habad / trwsiad a
+byd / y^d .
+Ond gwrandewch eto ar yr ail linell ar ei
+phen ei hunan, heb y gair cyrch:
+O Gonwy i Gynwyd
+A'm trwsiad a'm trysor
+Yn yr y^d a'r adar
+Mae pob un o'r rhain yn gynghanedd Groes gyflawn. Os dewisir y
+dull hwn o weithio ail linell englyn, rhaid cael cynghanedd ynddi ac
+yna cynnal odl rhwng y sillaf ar ddiwedd yr orffwysfa gyda sillaf ar
+ddiwedd y gair cyrch. Ar un adeg, roedd rhaid i'r gynghanedd yn
+yr ail linell fod yn gynghanedd Groes gyflawn fel yr enghreifftiau
+uchod. Ond dros y blynyddoedd, llaciwyd y rheolau a daeth
+cynghanedd Draws yn dderbyniol yn yr ail linell. Daeth
+cynghanedd Draws gyda chytsain neu gytseiniaid gwreiddgoll ar
+ddechrau'r ail linell yn dderbyniol yn ogystal, er nad yw pawb yn
+cymeradwyo hynny. Ond penderfynodd panel adolygu rheolau
+cerdd dafod Barddas
+gymeradwyo'r holl ffurfiau hyn yn 1977:
+- yn gynnil | Ac yn swil ei solo?
+- yng ngefail | Y dail yn pedoli;
+- yno'n drwch | Y mae llwch a llechi;
+- haen o lwch | Yn dristwch oer drosto;
+Aceniad cynghanedd Sain sydd i'r gyfatebiaeth hon bellach ond
+mae'n werth cofio mai llinell o gynghanedd gytseiniol oedd yr ail
+linell yn wreiddiol gyda'i gorffwysfa yn cynnal yr un odl â diwedd y
+gair cyrch.
+Ymarferiad 4
+Crynhoi
+I grynhoi, dyma brif ofynion mesur yr englyn unodl union: 4 llinell
+gyda nifer y sillafau fel a ganlyn: 10, 6, 7, 7. Gall y llinell gyntaf fod
+â phrifodl acennog neu ddiacen; mae'r brifodl yn yr ail linell yn
+ddiacen a cheir un o bob un yn y drydedd a'r bedwaredd linell heb
+fod wahaniaeth ym mha drefn. Ni chaniateir cynghanedd Lusg
+mewn llinell olaf englyn na dwy ohonynt mewn englyn unigol.
+Mae'r gair cyrch ar ddiwedd y llinell gyntaf yn cynganeddu neu'n
+odli â hanner cyntaf yr ail linell.
+Ymarferiad 5
+Ymarferiad 6
+y wers flaenorol
+cynnwys
+y wers nesaf
+addasiad
+Gwasg Aredig
+o ddeunydd
+hawlfraint (h)
+Gwasg Carreg Gwalch
