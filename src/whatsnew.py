@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Y Seint Greal, the Welsh Holy Grail, in full", "Y Seint Greal yn llawn",
+     "The whole of Y Seint Greal, the Welsh story of the Holy Grail from the Hengwrt manuscript, copied about 1400: Galahad, Perceval and the shield of Joseph, in 18 parts, the Welsh beside Robert Williams’s English of 1876.",
+     "Y Seint Greal cyfan, stori Gymraeg y Greal Santaidd o lawysgrif Hengwrt, a gopïwyd tua 1400: Galath, Peredur a tharian Josef, mewn 18 rhan, y Gymraeg wrth ochr Saesneg Robert Williams o 1876.",
+     "library-seint-greal.html"),
     ("2026-11-18", "Every poem of the Poets of the Princes in English", "Pob cerdd gan Feirdd y Tywysogion yn Saesneg",
      "All 217 poems of the Poets of the Princes, from Meilyr and Cynddelw to the Poet of the Pigs and Bleddyn Fardd, now have an English translation set line by line beside the Welsh, so you can read the praise of Owain Gwynedd, the Lord Rhys and Llywelyn the Great as the court poets made it.",
      "Mae gan bob un o’r 217 o gerddi gan Feirdd y Tywysogion, o Feilyr a Chynddelw i Brydydd y Moch a Bleddyn Fardd, gyfieithiad Saesneg llinell wrth linell wrth ochr y Gymraeg, i chi gael darllen moliant Owain Gwynedd, yr Arglwydd Rhys a Llywelyn Fawr fel y’i gwnaed gan feirdd y llys.",
