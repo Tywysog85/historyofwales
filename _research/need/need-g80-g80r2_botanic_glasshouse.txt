@@ -1,0 +1,5 @@
+=== SOURCE: https://botanicgarden.wales/garden-areas/great-glasshouse/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.fosterandpartners.com/projects/national-botanic-garden-of-wales FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://eisteddfod.wales/archive/eisteddfod-winners/gold-medal-architecture-winners FAILED HTTP Error 404: Not Found

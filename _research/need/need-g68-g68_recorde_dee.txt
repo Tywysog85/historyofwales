@@ -1,0 +1,1 @@
+=== SOURCE: https://mathshistory.st-andrews.ac.uk/Biographies/Recorde/ FAILED <urlopen error [Errno 11001] getaddrinfo failed>

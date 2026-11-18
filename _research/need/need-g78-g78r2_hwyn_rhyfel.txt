@@ -1,0 +1,95 @@
+=== SOURCE: https://web.archive.org/web/2020/https://www.yrysgwrn.com/en/hedd-wyn FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://archive.org/advancedsearch.php?q=title%3A%28Cerddi+Bugail%29&fl[]=identifier&output=json
+{"responseHeader":{"status":0,"QTime":189,"params":{"query":"title:(Cerddi Bugail)","qin":"title:(Cerddi Bugail)","fields":"identifier","wt":"json","start":0}},"response":{"numFound":0,"start":0,"docs":[]}}
+
+=== SOURCE: https://www.bbc.co.uk/search?q=Hedd+Wyn+Rhyfel
+TITLE: 
+(opened as https://www.bbc.co.uk/search?q=Hedd+Wyn+Rhyfel&edgeauth=eyJhbGciOiAiSFMyNTYiLCAidHlwIjogIkpXVCJ9.eyJrZXkiOiAiZmFzdGx5LXVyaS10b2tlbi0xIiwiZXhwIjogMTc5NTAxNDk2MSwibmJmIjogMTc5NTAxNDYwMSwicmVxdWVzdHVyaSI6ICIlMkZzZWFyY2glM0ZxJTNESGVkZCUyQld5biUyQlJoeWZlbCJ9.kQp8BGfqDeFhqs7dBgIKt4wByh_lLPTsN36nrrYeQW4)
+Search the BBC
+Search results for Hedd Wyn Rhyfel
+Chwaraeon Radio Cymru. Mared Griffiths: Cymru, Trawsfynydd a Hedd Wyn. Listen Now Chwaraeon Radio Cymru
+Mared Griffiths: Cymru, Trawsfynydd a Hedd Wyn
+Mared Griffiths yn sgwrsio cyn gemau Cymru'n erbyn Montenegro a'r Weriniaeth Tsiec.
+Published
+4 June
+Site
+Sounds
+Section
+BBC Radio Cymru
+Listen Now
+Datblygiad rhyfela, tua 1250 hyd heddiw
+TGAU Hanes Datblygiad rhyfela, tua 1250 hyd heddiw learning resources for adults, children, parents and teachers.
+Published
+27 May
+Site
+Bitesize
+Section
+Hanes
+Memorial to poet Hedd Wyn vandalised for second time
+Villagers say they are outraged after paint was thrown over a statue of the poet Hedd Wyn.
+Published
+14 June 2022
+Site
+News
+Section
+Wales
+Gerald Williams: Man who kept WW1 poet Hedd Wyn memory alive dies
+Gerald Williams was made an MBE for his "exceptional contribution" to heritage at Yr Ysgwrn.
+Published
+11 June 2021
+Site
+News
+Section
+Wales
+Hedd Wyn: Yr Ysgwrn house wins RICS conservation award
+The house, which underwent a £3m renovation, beat the likes of Canterbury Cathedral to the prize.
+Published
+3 November 2018
+Site
+News
+Section
+Wales
+Hedd Wyn video installation on National Library of Wales
+The installation will take place at the National Library of Wales during the week of Armistice Day.
+Published
+5 October 2017
+Site
+News
+Section
+Wales
+Birkenhead festival marks Hedd Wyn Black Chair centenary
+The poet, from Gwynedd, was killed on the first day of the Battle of Passchendaele on 31 July 1917.
+Published
+9 September 2017
+Site
+News
+Section
+Wales
+Hedd Wyn Black Chair Eisteddfod remembered at festival. Watch Now Hedd Wyn Black Chair Eisteddfod remembered at festival
+The poet, from Gwynedd, was killed on the first day of the Battle of Passchendaele on 31 July 1917.
+Published
+9 September 2017
+Site
+News
+Section
+Wales
+Watch Now
+Hedd Wyn's nephews attend Passchendaele memorial service. Watch Now Hedd Wyn's nephews attend Passchendaele memorial service
+A ceremony is held to remember the Welsh poet who was killed in the Battle of Passchendaele 100 years ago.
+Published
+31 July 2017
+Site
+News
+Section
+Wales
+Watch Now
+Welsh poet Hedd Wyn remembered at Battle of Passchendaele event. Watch Now Welsh poet Hedd Wyn remembered at Battle of Passchendaele event
+Up to 1,000 people from Wales will mark the centenary of the Battle of Passchendaele in Belgium.
+Published
+31 July 2017
+Site
+News
+Section
+Wales
+Watch Now

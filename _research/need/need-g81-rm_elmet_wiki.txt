@@ -1,0 +1,102 @@
+=== SOURCE: https://coflein.gov.uk/en/search?term=Llanaelhaearn
+TITLE: Search - Coflein
+Search - Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Search
+Show
+10 25 50 75 100
+per page
+Map View
+114
+Site
+785
+Archives
+Site Advanced Search
+You have no advanced search rows. Add one by clicking the '+ Add Row' button
++ Add Row Search
+Reset
+Loading Filter Panel
+Sort
+Relevance Title (Ascending) Title (Descending) NPRN (Ascending) NPRN (Descending)
+Online Images Only
+NPRN: 420263
+Cwm, Llanaelhaearn
+DWELLING
+18th Century
+Gwynedd
+2
+0
+NPRN: 422186
+Llanaelhaearn Village
+VILLAGE
+Early Medieval
+Gwynedd
+7
+4
+NPRN: 26508
+Glasfryn, Llanaelhaearn
+DWELLING
+19th Century
+Gwynedd
+18
+9
+NPRN: 401153
+Llanaelhaearn Primary School
+SCHOOL
+19th Century, 20th Century
+Gwynedd
+1
+0
+NPRN: 700040
+Glasfryn Park, Llanaelhaearn
+PARK
+18th Century
+Gwynedd
+0
+0
+NPRN: 86376
+Glasfryn Garden, Llanaelhaearn
+GARDEN
+19th Century
+Gwynedd
+11
+9
+NPRN: 420267
+Ynys-Goch, Llanaelhaearn
+DWELLING
+18th Century
+Gwynedd
+2
+0
+NPRN: 420266
+Bryn Bychan, Llanaelhaearn
+DWELLING
+18th Century
+Gwynedd
+2
+0
+NPRN: 411248
+Woollen Factory, Llanaelhaearn
+WOOLLEN MILL
+Post Medieval
+Gwynedd
+0
+0
+NPRN: 43685
+St Aelhaearn's Church, Llanaelhaearn
+CHURCH
+Medieval, Post Medieval
+Gwynedd
+25
+12
+
+=== SOURCE: https://archive.org/advancedsearch.php?q=Elmetiaco&fl%5B%5D=identifier&fl%5B%5D=title&rows=50&output=json
+{"responseHeader":{"status":0,"QTime":90,"params":{"query":"text:Elmetiaco OR text:Elmetiaco OR text__reviews:Elmetiaco","qin":"Elmetiaco","fields":"identifier,title","wt":"json","rows":50,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}
