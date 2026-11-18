@@ -215,6 +215,12 @@ S = {
         note=("The case for Arthur as Athrwys ap Meurig, king of Gwent and Glamorgan, set out at length.",
               "Yr achos dros Arthur fel Athrwys ap Meurig, brenin Gwent a Morgannwg, wedi’i osod allan yn llawn."),
         url=None, lang="en"),
+    "thomas-1894": dict(
+        short=("Cyrus Thomas, 1894", "Cyrus Thomas, 1894"),
+        t="Report on the Mound Explorations of the Bureau of Ethnology", by=("Cyrus Thomas, Twelfth Annual Report of the Bureau of Ethnology, Smithsonian Institution, Washington, 1894", "Cyrus Thomas, Twelfth Annual Report of the Bureau of Ethnology, Sefydliad Smithsonian, Washington, 1894"),
+        note=("The official report of the finding of the Bat Creek stone in a mound in Loudon County, Tennessee, in 1889.",
+              "Yr adroddiad swyddogol am ddarganfod maen Bat Creek mewn twmpath yn Loudon County, Tennessee, yn 1889."),
+        url=None, lang="en"),
     "powel-1584": dict(
         short=("Historie of Cambria, 1584", "Historie of Cambria, 1584"),
         t="The Historie of Cambria, now called Wales", by=("Humphrey Llwyd, finished and printed by David Powel, London, 1584", "Humphrey Llwyd, wedi’i orffen a’i argraffu gan David Powel, Llundain, 1584"),
