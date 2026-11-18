@@ -5,8 +5,10 @@
   {
    "key": "rob-geof",
    "raw": [
-    "https://archive.org/download/chronicleofkings00geof/chronicleofkings00geof_djvu.xml"
+    "https://archive.org/download/chronicleofkings00geof/chronicleofkings00geof_djvu.xml",
+    "https://archive.org/download/chronicleofkings00geof/chronicleofkings00geof_hocr.html"
    ]
   }
- ]
+ ],
+ "redo": true
 }
