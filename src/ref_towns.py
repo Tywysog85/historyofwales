@@ -54,7 +54,7 @@ TOWNS = {
     "Cynhaliodd Owain Glyndŵr gyngor yma yn 1404. Yn ddiweddarach canolfan y fasnach wlân a rhuthr aur Cymru yn yr 1860au.", ["person-owain-glyndwr.html"]),
   T("Bala", "Y Bala", "the outlet of a lake (where the Dee leaves Llyn Tegid)", "bala, lle mae afon yn gadael llyn",
     "Thomas Charles made Bala the heart of the Sunday schools and the Bible society; Mary Jones walked here for her Bible in 1800. Michael D. Jones planned Y Wladfa here.",
-    "Gwnaeth Thomas Charles y Bala’n galon yr ysgolion Sul a chymdeithas y Beibl; cerddodd Mary Jones yma am ei Beibl yn 1800. Yma y cynlluniodd Michael D. Jones y Wladfa.", ["place-ybala.html", "person-thomas-charles.html", "person-mary-jones.html"]),
+    "Gwnaeth Thomas Charles y Bala’n galon yr ysgolion Sul a chymdeithas y Beibl; cerddodd Mary Jones yma am ei Beibl yn 1800. Yma y cynlluniodd Michael D. Jones y Wladfa.", ["place-ybala.html", "person-thomas-charles.html", "person-mary-jones.html", "story-drowned-valleys.html", "place-celyn.html"]),
   T("Pwllheli", "Pwllheli", "the salt-water pool", "y pwll heli",
     "A borough since 1355. Plaid Cymru was founded here during the National Eisteddfod of August 1925.",
     "Bwrdeistref ers 1355. Sefydlwyd Plaid Cymru yma yn ystod Eisteddfod Genedlaethol Awst 1925.", ["a-z.html#az-plaid"]),
@@ -214,7 +214,7 @@ TOWNS = {
     "Hen dref sirol Sir Faesyfed.", []),
   T("Rhayader", "Rhaeadr Gwy", "the waterfall on the Wye", "rhaeadr ar afon Gwy",
     "The Lord Rhys built a castle here in 1177. The Rebecca rioters broke its toll gates in 1843.",
-    "Cododd yr Arglwydd Rhys gastell yma yn 1177. Torrodd terfysgwyr Beca ei thollbyrth yn 1843.", ["a-z.html#az-rebecca-riots"]),
+    "Cododd yr Arglwydd Rhys gastell yma yn 1177. Torrodd terfysgwyr Beca ei thollbyrth yn 1843.", ["a-z.html#az-rebecca-riots", "story-drowned-valleys.html", "place-elan.html"]),
  ],
  "Ceredigion": [
   T("Aberystwyth", "Aberystwyth", "mouth of the river Ystwyth", "aber afon Ystwyth",

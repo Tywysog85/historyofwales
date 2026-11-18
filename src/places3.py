@@ -1826,6 +1826,24 @@ LINKS["basingwerk"] = LINKS.get("basingwerk", []) + [("place-greenfield.html", "
 PEOPLE["greenfield"] = ["thomas-williams-llanidan", "edward-hughes-kinmel"]
 PEOPLE["parys"] = PEOPLE["parys"] + ["edward-hughes-kinmel"]
 
+# Water and the drowned valleys (src/drowned.py): Lake Vyrnwy, the Elan Valley dams and the Cofiwch Dryweryn wall
+import drowned as _DROWNED
+NEW += [P(*_p) for _p in _DROWNED.PLACES]
+_DRV_LINK = ("story-drowned-valleys.html", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn",
+             "Dŵr a’r cymoedd a foddwyd: o Efyrnwy a Chwm Elan i Gapel Celyn")
+_TRY_LINK = ("story-tryweryn.html", "Cofiwch Dryweryn: the drowning of Capel Celyn", "Cofiwch Dryweryn: boddi Capel Celyn")
+LINKS["vyrnwy"] = [_DRV_LINK, ("event-llanwddyn-drowned-for-liverpool.html", "Llanwddyn drowned for Liverpool, 1888", "Boddi Llanwddyn i Lerpwl, 1888"),
+                   ("place-elan.html", "The Elan Valley dams", "Argaeau Cwm Elan")]
+LINKS["elan"] = [_DRV_LINK, ("event-the-elan-valley-water-opens.html", "The Elan Valley water opens, 1904", "Agor dŵr Cwm Elan, 1904"),
+                 ("town-rhayader.html", "Rhayader", "Rhaeadr Gwy"), ("place-vyrnwy.html", "Lake Vyrnwy and Llanwddyn", "Llyn Efyrnwy a Llanwddyn")]
+LINKS["cofiwch-dryweryn"] = [_TRY_LINK, _DRV_LINK, ("place-celyn.html", "Capel Celyn", "Capel Celyn"),
+                             ("event-cofiwch-dryweryn-across-wales.html", "Cofiwch Dryweryn across Wales, 2019", "Cofiwch Dryweryn ledled Cymru, 2019")]
+LINKS["celyn"] = [_DRV_LINK, ("place-cofiwch-dryweryn.html", "The Cofiwch Dryweryn wall at Llanrhystud", "Mur Cofiwch Dryweryn yn Llanrhystud")] + LINKS.get("celyn", [])
+PEOPLE["vyrnwy"] = []
+PEOPLE["elan"] = ["james-mansergh"]
+PEOPLE["cofiwch-dryweryn"] = ["meic-stephens"]
+PEOPLE["celyn"] = PEOPLE.get("celyn", []) + ["meic-stephens"]
+
 # The Welsh longhouse (src/longhouse.py): Cilewent and Hendre'r-ywydd Uchaf stand at St Fagans
 LINKS["stfagans"] = [("story-welsh-longhouse.html", "The Welsh longhouse: people and cattle under one roof", "Y tŷ hir: pobl a gwartheg dan yr un to")] + LINKS.get("stfagans", [])
 # The medieval hall-houses and the cottages of Wales (src/hallhouse.py, src/cottages.py)

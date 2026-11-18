@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn", "Dŵr a’r cymoedd a foddwyd: o Efyrnwy a Chwm Elan i Gapel Celyn",
+     "A new long read on the Welsh valleys drowned for English cities: Llanwddyn under Lake Vyrnwy in 1888, the farms of Cwm Elan in 1904 and Capel Celyn in 1965, with new pages on the Cofiwch Dryweryn wall, Meic Stephens and James Mansergh, and a full life of Gwynfor Evans.",
+     "Erthygl newydd am gymoedd Cymru a foddwyd i ddinasoedd Lloegr: Llanwddyn dan Lyn Efyrnwy yn 1888, ffermydd Cwm Elan yn 1904 a Chapel Celyn yn 1965, gyda thudalennau newydd ar fur Cofiwch Dryweryn, Meic Stephens a James Mansergh, a hanes llawn bywyd Gwynfor Evans.",
+     "story-drowned-valleys.html"),
     ("2026-11-18", "Nine more great figures of Welsh history", "Naw arall o fawrion hanes Cymru",
      "New pages on Gwrtheyrn and his son Gwerthefyr Fendigaid, Saint Garmon of the Alleluia victory, Saint Tudful of Merthyr, Saint Tysilio of Meifod, Camber son of Brutus, the lawgiver Dyfnwal Moelmud, Edmund Tudor, father of Henry VII, and Keir Hardie, member for Merthyr.",
      "Tudalennau newydd ar Wrtheyrn a’i fab Gwerthefyr Fendigaid, Sant Garmon a buddugoliaeth Alelwia, Santes Tudful o Ferthyr, Sant Tysilio o Feifod, Camber fab Brutus, y deddfwr Dyfnwal Moelmud, Edmwnd Tudur, tad Harri VII, a Keir Hardie, aelod dros Ferthyr.",

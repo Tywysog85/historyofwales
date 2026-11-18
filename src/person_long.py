@@ -89,7 +89,7 @@ def grow(short):
             base = short(k)
             if not base:
                 raise SystemExit(f"src/{_m.__name__}: '{k}' has no short text in src/long.py or data.py")
-            LONG[k] = dict(en=list(base[0]) + list(v["en"]), cy=list(base[1]) + list(v["cy"]))
+            LONG[k] = dict(en=list(base[0]) + list(v["en"]), cy=list(base[1]) + list(v["cy"]), figs=v.get("figs") or {})
 
 
 def check(people):
