@@ -8,6 +8,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The old churches of Wales", "Hen eglwysi Cymru",
+     "Five old churches that kept their treasures: St Teilo’s, rebuilt at St Fagans with its wall paintings, the rood screen at Partrishow, Llangar by the Dee, the painted roof of Rug Chapel, and the shrine of Melangell at Pennant Melangell.",
+     "Pum hen eglwys a gadwodd eu trysorau: eglwys Sant Teilo, a ailgodwyd yn Sain Ffagan â’i murluniau, croglen Partrisio, Llangar ger Dyfrdwy, to wedi’i beintio Capel y Rug, a chreirfa Melangell ym Mhennant Melangell.",
+     "story-old-churches.html"),
+    ("2026-11-18", "Great houses of the Welsh gentry", "Plastai’r uchelwyr",
+     "How the Welsh gentry built under the Tudors and Stuarts: Plas Mawr in Conwy, Gwydir Castle of the Wynns, Llancaiach Fawr with its hidden stairs, and Plas Teg near Mold.",
+     "Sut y cododd uchelwyr Cymru eu tai dan y Tuduriaid a’r Stiwartiaid: Plas Mawr yng Nghonwy, Castell Gwydir y Wyniaid, Llancaiach Fawr a’i grisiau cudd, a Phlas Teg ger yr Wyddgrug.",
+     "story-gentry-houses.html"),
     ("2026-11-18", "Chapels of Wales", "Capeli Cymru",
      "How the Welsh built their chapels: Maesyronnen, made from a farmhouse in 1696–97, the barn chapel of Pen-rhiw at St Fagans, and the Tabernacl in Morriston, the Cathedral of Welsh Nonconformity.",
      "Sut y cododd y Cymry eu capeli: Maesyronnen, a wnaed o ffermdy yn 1696–97, capel ysgubor Pen-rhiw yn Sain Ffagan, a’r Tabernacl yn Nhreforys, Cadeirlan Anghydffurfiaeth Gymraeg.",
