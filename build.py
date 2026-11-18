@@ -110,6 +110,10 @@ import chapels as CHPS  # noqa: E402  (The chapels of Wales: their reading list)
 REF.REFS.update(CHPS.REFS)
 import terraces as TERS  # noqa: E402  (The ironworkers' terraces: their reading list)
 REF.REFS.update(TERS.REFS)
+import gentry as GENS  # noqa: E402  (The great houses of the Welsh gentry: their reading list)
+REF.REFS.update(GENS.REFS)
+import oldchurches as OCHS  # noqa: E402  (The old churches of Wales: their reading list)
+REF.REFS.update(OCHS.REFS)
 import oldbooks as OB  # noqa: E402  (the old books of Wales: a page for every book, book-<id>.html)
 REF2.PAGES.update(OB.REFS)
 import welshtexts as WT  # noqa: E402  (the old Welsh texts: texts.html and a page for every text that had none, text-<id>.html)
@@ -1884,7 +1888,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "epynt", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "welsh-not", "welsh-revival", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
-    ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces"]),
+    ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),
 ]
 
 

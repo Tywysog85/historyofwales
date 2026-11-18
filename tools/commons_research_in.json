@@ -1,34 +1,28 @@
 {
  "branch": "",
- "out": "_research/buildingpics2",
- "per_search": 12,
+ "out": "_research/buildingpics4",
+ "per_search": 10,
  "categories": [
-  "Category:Llwyn-celyn Farmhouse, Llanvihangel Crucorney",
-  "Category:Bryndraenog",
-  "Category:Penrhos Cottage",
-  "Category:Nant Wallter Cottage",
-  "Category:Pen-rhiw Chapel",
-  "Category:Tabernacle Chapel, Morriston",
-  "Category:Stack Square",
-  "Category:Ty Hyll"
+  "Category:Llangar Church",
+  "Category:Rug Chapel (interior)",
+  "Category:Rug Chapel",
+  "Category:St Melangell's Church, Pennant Melangell (interior)",
+  "Category:St Melangell's Church, Pennant Melangell",
+  "Category:St Issui's Church, Partrishow",
+  "Category:St Teilo's Church, St Fagans"
  ],
  "searches": [
-  "Llwyn-celyn Farmhouse filetype:bitmap",
-  "Llwyn Celyn Landmark filetype:bitmap",
-  "Bryndraenog filetype:bitmap",
-  "Penrhos Cottage Maenclochog filetype:bitmap",
-  "Nant Wallter cottage St Fagans filetype:bitmap",
-  "Nantwallter filetype:bitmap",
-  "croglofft filetype:bitmap",
-  "Pen-rhiw chapel St Fagans filetype:bitmap",
-  "Tabernacle Morriston filetype:bitmap",
-  "Stack Square Blaenavon filetype:bitmap",
-  "Tretower Court great hall filetype:bitmap",
-  "Tretower Court courtyard filetype:bitmap",
-  "Rhyd-y-car cottages filetype:bitmap",
-  "thatched cottage Wales St Fagans filetype:bitmap",
-  "Capel Soar-y-mynydd filetype:bitmap",
-  "Butetown Rhymney filetype:bitmap"
+  "St Teilo church St Fagans filetype:bitmap",
+  "St Teilo's Church St Fagans interior filetype:bitmap",
+  "Llandeilo Tal-y-bont church filetype:bitmap",
+  "Partrishow church filetype:bitmap",
+  "Partrishow rood screen filetype:bitmap",
+  "Patricio church filetype:bitmap",
+  "Llangar church filetype:bitmap",
+  "Llangar wall painting filetype:bitmap",
+  "Rug chapel Corwen filetype:bitmap",
+  "Pennant Melangell church filetype:bitmap",
+  "Melangell shrine filetype:bitmap"
  ],
- "max": 220
+ "max": 300
 }
