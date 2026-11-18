@@ -181,6 +181,20 @@ CITES["pw-cew-wiki"] = wp("Cewydd", "Cewydd",
     "Cewydd, a sixth-century saint, the Welsh ‘Rain Saint’, like Medard in France, Gildas in Brittany and Swithin in England; feast 1 July; churches and chapels linked with him at Aberedw and Disserth in Radnorshire, Steynton in Pembrokeshire, Llangewydd near Bridgend, Lancaut near Chepstow and Kewstoke in Somerset.",
     "Cewydd, sant o’r chweched ganrif, ‘Sant y Glaw’ Cymru, fel Medard yn Ffrainc, Gildas yn Llydaw a Swithin yn Lloegr; gŵyl 1 Gorffennaf; eglwysi a chapeli’n gysylltiedig ag ef yn Aberedw a Diserth ym Maesyfed, Steynton yn Sir Benfro, Llangewydd ger Pen-y-bont ar Ogwr, Lancaut ger Cas-gwent a Kewstoke yng Ngwlad yr Haf.")
 
+# More for the 3-minute read (Ifan, 18 November 2026: "all pages are meant to be at least a 3 minute read").
+CITES["p3c-lloyd-north"] = dict(short=("Lloyd, History of Wales, 1911", "Lloyd, History of Wales, 1911"),
+    t="A History of Wales from the Earliest Times to the Edwardian Conquest, vol. I, pp. 163–165 and 183",
+    by=("J. E. Lloyd, Longmans, 1911 (Internet Archive)", "J. E. Lloyd, Longmans, 1911 (Internet Archive)"),
+    note=("The Saxon Genealogies say that against Hussa, king of Bernicia from 585 to 592, ‘the four kings, Urien, Rhydderch the Aged, Gwallog and Morgan, fought’; Lloyd, following Rhys, held that this long struggle most probably created the national name of Cymry: in the face of the English advance the Britons between the Severn and the Forth seem to have cast aside old distinctions and recognised only the common name of ‘Combroges’, ‘fellow-countrymen’, which is still preserved in Cumberland, ‘the land of the Cymry’; the leaders were the men known to tradition as Gwŷr y Gogledd, the Men of the North, among them Urien ap Cynfarch, Gwallog ap Llyenog, Morgan and Rhydderch ap Tudwal, who ‘seem to be real historical personages’; by conquering Elmet and driving King Ceredig from his throne, Edwin removed ‘the chief barrier which parted Deira from the Irish Sea’ and soon made the breach between the Cymry of the North and those of Wales; for Ceredig see Bede, ‘rege Brettonum Cerdice’.",
+          "Dywed Achau’r Saeson i’r ‘pedwar brenin, Urien, Rhydderch Hen, Gwallog a Morgan’ ymladd yn erbyn Hussa, brenin Bernicia o 585 i 592; credai Lloyd, gan ddilyn Rhys, mai’r frwydr hir hon a greodd yr enw cenedlaethol Cymry yn ôl pob tebyg: yn wyneb ymosodiad y Saeson ymddengys i’r Brythoniaid rhwng Hafren a Gweryd roi hen wahaniaethau o’r neilltu ac arddel yr enw cyffredin ‘Combroges’, ‘cyd-wladwyr’, sydd ar gof o hyd yn Cumberland, ‘gwlad y Cymry’; yr arweinwyr oedd y gwŷr a elwir yn Wŷr y Gogledd, yn eu plith Urien ap Cynfarch, Gwallog ap Lleenog, Morgan a Rhydderch ap Tudwal, sy’n ‘ymddangos yn bobl hanesyddol go iawn’; trwy gipio Elfed a gyrru’r Brenin Ceredig o’i orsedd symudodd Edwin ‘y prif rwystr a wahanai Deifr oddi wrth Fôr Iwerddon’ a thorri’r cysylltiad rhwng Cymry’r Gogledd a Chymry Cymru; am Geredig gweler Beda, ‘rege Brettonum Cerdice’, Ceredig brenin y Brythoniaid."),
+    url="https://archive.org/details/historyofwalesfr01lloyuoft", lang="en")
+CITES["p3c-coflein-aliortus"] = dict(short=("Coflein: the Aliortus stone", "Coflein: carreg Aliortus"),
+    t="Aliortvs Stone, Llanaelhaearn Church (NPRN 57658)",
+    by=("Royal Commission on the Ancient and Historical Monuments of Wales, Coflein", "Comisiwn Brenhinol Henebion Cymru, Coflein"),
+    note=("A roughly hewn pillar stone, 1.37 m by 0.32 m, inscribed vertically ALIORTVS ELMETIACO HIC IACET, thought to mean ‘Aliortus of Elmet lies here’; the inscription is thought to date to the fifth or early sixth century; found when extending the churchyard and reset within the north transept of the church about 1865.",
+          "Carreg biler arw, 1.37 m wrth 0.32 m, ag arysgrif ar ei hyd, ALIORTVS ELMETIACO HIC IACET, y credir ei bod yn golygu ‘Yma y gorwedd Aliortus o Elfed’; credir bod yr arysgrif yn dyddio o’r bumed ganrif neu ddechrau’r chweched; fe’i cafwyd wrth helaethu’r fynwent a’i hailosod yn nhransept gogleddol yr eglwys tua 1865."),
+    url="https://coflein.gov.uk/en/site/57658", lang="en")
+
 GROW["ceredig-ap-gwallog"] = dict(en=[
     "## The kingdom of Elfed",
     "Elfed, Elmet, was a kingdom of the Britons that lay around Leeds. Its last king was Ceredig, whom Edwin of Northumbria drove from his throne.[[cite:bt3-lloyd-digoll,ho-hb]]",
@@ -190,6 +204,9 @@ GROW["ceredig-ap-gwallog"] = dict(en=[
     "His house was kin to a saint as well. The genealogies name Dwywai, daughter of Lleenog, or by the later ones of Gwallog son of Lleenog, as the mother of Deiniol, the first bishop of Bangor, whose monastery Maelgwn Gwynedd endowed with lands and privileges.[[cite:g45-lbs-dwywai,g28-bg-deiniol]]",
     "## The fall of Edwin",
     "The king who drove Ceredig out did not keep his gains for long. On 12 October Cadwallon ap Cadfan, king of Gwynedd, with Penda of Mercia, beat and killed Edwin at Heathfield, Hatfield near Doncaster, the battle Welsh tradition calls Meigen, and for a year Cadwallon reigned over the Northumbrians.[[cite:ps-cadwallon,g45-bede2,bt5-bede-3]] The victory was so great that it seemed the hour had come to restore the rule of the Britons over the island.[[cite:ps-cadwallon]]",
+    "## The gateway to the west",
+    "Elfed mattered far beyond its own valleys. Sir John Edward Lloyd, the historian of early Wales, saw it as the chief barrier that parted Deira from the Irish Sea: while Ceredig held it, the Cymry of the North still stood beside the Cymry of Wales, and only after Edwin had taken it could he break the link between them. Bede knew Ceredig too, and names him in Latin ‘Cerdic, king of the Britons’.[[cite:p3c-lloyd-north]]",
+    "The stone of Aliortus is a roughly hewn pillar 1.37 metres tall, with its words cut down its length, and the inscription is thought to date from the fifth or early sixth century. It now stands inside Llanaelhaearn church, in the north transept.[[cite:p3c-coflein-aliortus]]",
 ], cy=[
     "## Teyrnas Elfed",
     "Teyrnas y Brythoniaid o gwmpas Leeds oedd Elfed. Ei brenin olaf oedd Ceredig, a yrrwyd o’i orsedd gan Edwin o Northumbria.[[cite:bt3-lloyd-digoll,ho-hb]]",
@@ -199,6 +216,9 @@ GROW["ceredig-ap-gwallog"] = dict(en=[
     "Roedd ei dŷ’n perthyn i sant hefyd. Mae’r achau’n enwi Dwywai, merch Lleenog, neu yn ôl y rhai diweddarach ferch Gwallog fab Lleenog, yn fam i Ddeiniol, esgob cyntaf Bangor, y gwaddolodd Maelgwn Gwynedd ei fynachlog â thiroedd a breintiau.[[cite:g45-lbs-dwywai,g28-bg-deiniol]]",
     "## Cwymp Edwin",
     "Ni chadwodd y brenin a yrrodd Geredig allan ei enillion yn hir. Ar 12 Hydref curodd a lladdodd Cadwallon ap Cadfan, brenin Gwynedd, gyda Phenda o Fersia, Edwin yn Heathfield, Hatfield ger Doncaster, y frwydr a eilw traddodiad Cymru’n Feigen, ac am flwyddyn teyrnasodd Cadwallon dros y Northumbriaid.[[cite:ps-cadwallon,g45-bede2,bt5-bede-3]] Roedd y fuddugoliaeth mor fawr fel yr ymddangosai fod yr awr wedi dod i adfer rheolaeth y Brythoniaid dros yr ynys.[[cite:ps-cadwallon]]",
+    "## Y porth i’r gorllewin",
+    "Roedd Elfed yn bwysig ymhell y tu hwnt i’w chymoedd ei hun. Gwelai Syr John Edward Lloyd, hanesydd Cymru gynnar, mai hi oedd y prif rwystr a wahanai Deifr oddi wrth Fôr Iwerddon: tra daliai Ceredig hi, safai Cymry’r Gogledd o hyd ochr yn ochr â Chymry Cymru, a dim ond wedi i Edwin ei chipio y gallai dorri’r cysylltiad rhyngddynt. Roedd Beda hefyd yn adnabod Ceredig, ac mae’n ei enwi yn Lladin ‘Cerdic, brenin y Brythoniaid’.[[cite:p3c-lloyd-north]]",
+    "Piler garw 1.37 metr o uchder yw carreg Aliortus, a’i geiriau wedi’u torri ar ei hyd, a chredir bod yr arysgrif yn dyddio o’r bumed ganrif neu ddechrau’r chweched. Saif heddiw y tu mewn i eglwys Llanaelhaearn, yn y transept gogleddol.[[cite:p3c-coflein-aliortus]]",
 ])
 
 GROW["gwallog"] = dict(en=[
@@ -212,6 +232,9 @@ GROW["gwallog"] = dict(en=[
     "The History of the Britons sets the four kings, Urien, Rhydderch, Gwallog and Morgan, against Hussa, king of Bernicia, and the Dictionary of Welsh Biography puts that war at about 590.[[cite:ho-hb,ps-rhydderch]]",
     "## Among Arthur’s best men",
     "His kingdom of Elfed lasted until Edwin of Northumbria seized it and drove out its king, Ceredig.[[cite:ho-hb,bt3-lloyd-digoll]]",
+    "## The Men of the North",
+    "Sir John Edward Lloyd dates the reign of Hussa, the king of Bernicia whom the four kings fought, from 585 to 592. Gwallog, Urien, Rhydderch and Morgan were leaders of the men remembered in Welsh as Gwŷr y Gogledd, the Men of the North, and Lloyd judged that they seem to be real historical people.[[cite:p3c-lloyd-north]]",
+    "Lloyd believed, after John Rhŷs, that this long war gave our nation its name. Facing the English advance, the Britons between the Severn and the Forth seem to have set aside old differences and called one another Combroges, ‘fellow-countrymen’: the Cymry. The name lives on in the north still, in Cumberland, ‘the land of the Cymry’.[[cite:p3c-lloyd-north]]",
 ], cy=[
     "## Barnwr dros Elfed",
     "Cedwir cerddi i Wallog yn Llyfr Taliesin, y llawysgrif a gopïwyd yn hanner cyntaf y bedwaredd ganrif ar ddeg ac sydd heddiw yn Llyfrgell Genedlaethol Cymru. Cyfrifodd Ifor Williams foliant i Wallawg ap Lleenawg ymhlith y dwsin neu fwy o hen gerddi yn y llyfr a all fod yn waith Taliesin ei hun.[[cite:g10-dwb-taliesin,nlw-taliesin]]",
@@ -223,6 +246,9 @@ GROW["gwallog"] = dict(en=[
     "Mae Hanes y Brythoniaid yn gosod y pedwar brenin, Urien, Rhydderch, Gwallog a Morgan, yn erbyn Hussa, brenin Bernicia, ac mae’r Bywgraffiadur yn gosod y rhyfel hwnnw tua 590.[[cite:ho-hb,ps-rhydderch]]",
     "## Ymhlith gwŷr gorau Arthur",
     "Parhaodd ei deyrnas, Elfed, nes i Edwin o Northumbria ei chipio a gyrru allan ei brenin, Ceredig.[[cite:ho-hb,bt3-lloyd-digoll]]",
+    "## Gwŷr y Gogledd",
+    "Mae Syr John Edward Lloyd yn dyddio teyrnasiad Hussa, brenin Bernicia y bu’r pedwar brenin yn ymladd yn ei erbyn, o 585 i 592. Roedd Gwallog, Urien, Rhydderch a Morgan yn arweinwyr ar y gwŷr a gofir yn Gymraeg fel Gwŷr y Gogledd, a barnai Lloyd eu bod yn ymddangos yn bobl hanesyddol go iawn.[[cite:p3c-lloyd-north]]",
+    "Credai Lloyd, gan ddilyn John Rhŷs, mai’r rhyfel hir hwn a roddodd i’n cenedl ei henw. Yn wyneb ymosodiad y Saeson, ymddengys i’r Brythoniaid rhwng Hafren a Gweryd roi hen wahaniaethau o’r neilltu a galw ei gilydd yn Combroges, ‘cyd-wladwyr’: y Cymry. Mae’r enw’n fyw yn y gogledd o hyd, yn Cumberland, ‘gwlad y Cymry’.[[cite:p3c-lloyd-north]]",
 ])
 
 GROW["rhiainfellt"] = dict(en=[

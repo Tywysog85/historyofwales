@@ -101,7 +101,7 @@ def full(title, lines, tr, where, url="", **kw):
 
 
 def _full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then an old English translation", "Y gerdd gyfan: y Gymraeg, yna hen gyfieithiad Saesneg"),
-         labels=(("The Welsh", "Y Gymraeg"), ("English", "Saesneg"))):
+         labels=(("The Welsh", "Y Gymraeg"), ("English", "Saesneg")), olang="cy"):
     """A whole poem printed in full: the Welsh in one column and an old English translation in the other (side by side on a
     computer, one under the other on a phone). The lines are not paired, because an old translation does not always keep
     the poet's lines. Both columns show on the English and the Welsh page. title, where, key and labels are (en, cy) pairs.
@@ -111,7 +111,7 @@ def _full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then
     sw, st = _verses(lines), _verses(tr)
     if tr and len(sw) > 1 and len(sw) == len(st):  # the same number of verses: set each Welsh verse beside its English
         src = (f'<a href="{_e(url)}" target="_blank" rel="noopener">{_bi(where[0], where[1])}</a>' if url else _bi(where[0], where[1]))
-        rows = "".join(f'<div class="pf-cols pf-pair"><p class="pf-o" lang="cy">{"".join(f"<span>{_e(x)}</span>" for x in a)}</p>'
+        rows = "".join(f'<div class="pf-cols pf-pair"><p class="pf-o" lang="{olang}">{"".join(f"<span>{_e(x)}</span>" for x in a)}</p>'
                        f'<p class="pf-t" lang="en">{"".join(f"<span>{_e(x)}</span>" for x in b)}</p></div>' for a, b in zip(sw, st))
         return (f'<figure class="pb pf">{_bi(title[0], title[1], "p", "pb-h")}'
                 f'<p class="pb-key" aria-hidden="true">{_bi(key[0], key[1])}</p>'
@@ -123,7 +123,7 @@ def _full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then
     second = (f'<div class="pf-col"><p class="pf-lab">{_bi(*labels[1])}</p><p class="pf-t" lang="en">{t}</p></div>' if tr else '')
     return (f'<figure class="pb pf">{_bi(title[0], title[1], "p", "pb-h")}'
             f'<p class="pb-key" aria-hidden="true">{_bi(key[0], key[1])}</p>'
-            f'<div class="pf-cols{"" if tr else " pf-one"}"><div class="pf-col"><p class="pf-lab">{_bi(*labels[0])}</p><p class="pf-o" lang="cy">{w}</p></div>'
+            f'<div class="pf-cols{"" if tr else " pf-one"}"><div class="pf-col"><p class="pf-lab">{_bi(*labels[0])}</p><p class="pf-o" lang="{olang}">{w}</p></div>'
             f'{second}</div>'
             f'<figcaption class="pb-src">{src}</figcaption></figure>')
 

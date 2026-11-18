@@ -16,6 +16,7 @@ short text from src/long.py or data.py. The person's portrait stays at the top. 
 reads this text too.
 """
 import importlib
+import re
 
 AGES = ["ancient", "britons", "roman", "saints", "kings", "medieval", "glyndwr", "tudor", "revival", "industrial", "modern", "today"]
 FILES = []
@@ -26,6 +27,8 @@ for _a in AGES:  # person_long_<age>.py, and person_long_<age>_b.py and so on fo
         except ModuleNotFoundError as _err:
             if _err.name != f"person_long_{_a}{_s}":
                 raise
+
+FILES.append(importlib.import_module("person_long_figures"))  # the major figures added 18 November 2026 (src/figures.py)
 
 LONG, CITES = {}, {}
 for _m in FILES:
@@ -49,6 +52,12 @@ for _a in AGES:
         except ModuleNotFoundError as _err:
             if _err.name != f"person_more_{_a}{_s}":
                 raise
+for _s in ("", "_b", "_c", "_d"):  # Ifan, 18 November 2026: "all pages are meant to be at least a 3 minute read"
+    try:
+        MORE.append(importlib.import_module(f"person_more_3min{_s}"))
+    except ModuleNotFoundError as _err:
+        if _err.name != f"person_more_3min{_s}":
+            raise
 for _m in MORE:
     for _k, _v in _m.ADD.items():
         if _k not in LONG:
@@ -106,5 +115,6 @@ def check(people):
 
 
 def minutes(x):
-    words = sum(len(a.split()) for a in x["en"] if not a.startswith("!! "))
+    """The reading time shown on the page: the words a reader reads (source chips and picture keys left out)."""
+    words = sum(len(re.sub(r"\[\[cite:[^\]]*\]\]", " ", a).split()) for a in x["en"] if not a.startswith("!! "))
     return max(1, round(words / 220))

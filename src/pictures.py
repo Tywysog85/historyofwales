@@ -759,6 +759,10 @@ PAGE["story-copper-kingdom.html"] = "c:" + _COPP.TOP + "@50% 50%"
 import copperopolis as _CPOP
 EXTRA[_CPOP.TOP] = _CPOP.TOP_CREDIT
 PAGE["story-copperopolis.html"] = "c:" + _CPOP.TOP + "@50% 50%"
+# Rebecca’s Roads (src/rebecca.py): Rebecca and her daughters at a gate, Illustrated London News, 1843
+import rebecca as _RBP
+EXTRA[_RBP.TOP] = _RBP.TOP_CREDIT
+PAGE["story-rebecca-riots.html"] = "c:" + _RBP.TOP + "@50% 50%"
 # The Welsh longhouse (src/longhouse.py): Cilewent at St Fagans
 import longhouse as _LHP
 EXTRA[_LHP.TOP] = _LHP.TOP_CREDIT
@@ -815,3 +819,8 @@ EXTRA["Coleg Trefeca buildings - geograph.org.uk - 8403921.jpg"] = ("Joseph Fren
     "Coleg Trefeca near Talgarth, the house where Howell Harris gathered his community, the Family of Trefeca, in 1752",
     "Coleg Trefeca ger Talgarth, y tŷ lle casglodd Howell Harris ei gymuned, Teulu Trefeca, yn 1752")
 PAGE["place-trefeca.html"] = "c:Coleg Trefeca buildings - geograph.org.uk - 8403921.jpg@50% 45%"
+
+# The Croes Naid (src/constantine.py): Conwy, where the abbey of Aberconwy stood
+import constantine as _CONST
+EXTRA[_CONST.TOP] = _CONST.TOP_CREDIT
+PAGE["story-croes-naid.html"] = "c:" + _CONST.TOP + "@50% 50%"

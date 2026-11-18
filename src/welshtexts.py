@@ -87,6 +87,10 @@ import welshtexts_full as _WF  # noqa: E402  whole texts added to pages that had
 FIGS = {**FIGS, **_WF.FIGS}
 for _k, (_en, _cy) in _WF.EXTRA.items():
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
+import ms_images as _MS  # noqa: E402  the manuscript pages themselves, for texts never printed before 1925
+FIGS = {**FIGS, **_MS.FIGS}
+for _k, (_en, _cy) in _MS.EXTRA.items():
+    PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
 
 # page-top pictures: a picture ref, or the name of another page whose picture to share
 PICS = {t["id"]: t["pic"] for t in TEXTS}

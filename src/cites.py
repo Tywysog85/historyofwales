@@ -993,13 +993,13 @@ S = {
 FIRST_CITES = {
     "robert-recorde": "dwb-recorde", "william-jones": "dwb-wjones",
     "pryce-pryce-jones": "pryce-storipowys,dwb-pryce", "william-grove": "grove-aps,dwb-grove",
-    "william-preece": "lavernock-wiki,preece-wiki", "red-lady-of-paviland": "paviland-museum,paviland-oumnh",
+    "william-preece": "g08-bbc-marconi,g21-bbc-marconi-kemp,pi-wpr-dwb", "red-lady-of-paviland": "paviland-museum,paviland-oumnh",
     "madog": "powel-1584", "tom-parry-jones": "dwb-parryjones", "alfred-russel-wallace": "dwb-wallace",
-    "mary-dillwyn": "wiki-dillwyn", "isaac-roberts": "wiki-iroberts", "brian-josephson": "wiki-josephson",
-    "nicole-cooke": "wiki-cooke", "alun-wyn-jones": "wiki-awjones", "jimmy-wilde": "wiki-wilde",
-    "colin-jackson": "wiki-cjackson", "richard-price": "wiki-rprice", "evan-james-williams": "wiki-ejwilliams",
-    "hugh-owen-thomas": "wiki-thomas-splint", "robert-jones-surgeon": "wiki-rjones-surgeon",
-    "ernest-jones": "wiki-ernestjones",
+    "mary-dillwyn": "g48-nlw-dillwyn-album,g48-bohata-dillwyn", "isaac-roberts": "g48-bbc-iroberts,g48-jonesbryn-iroberts", "brian-josephson": "g58-cam-josephson,g58-nobel-josephson-facts",
+    "nicole-cooke": "g67-ncoo-site", "alun-wyn-jones": "g18-bbc-awj-retire", "jimmy-wilde": "g52-wshof-wilde,g52-bbc-wilde",
+    "colin-jackson": "g60-wshof-jackson", "richard-price": "g61-mactutor-price,pv-price-dwb", "evan-james-williams": "g54-aber-ejw,pm-ejw-dwb",
+    "hugh-owen-thomas": "g49-rcs-jones,g48-walesonline-hot,pi-hot-dwb", "robert-jones-surgeon": "g49-rcs-jones,g49-pmc-jones",
+    "ernest-jones": "g51-bpas-jones,pm-ejon-dwb",
 }
 
 from princes import CITES as _PRINCES  # noqa: E402  (the kings and princes of Wales, src/princes.py)
@@ -1030,10 +1030,14 @@ from slate import CITES as _SLATE  # noqa: E402  (How Welsh Slate Roofed the Wor
 S.update(_SLATE)
 from silver import CITES as _SILVER  # noqa: E402  (Silver in the hills, src/silver.py)
 S.update(_SILVER)
+from constantine import CITES as _CONSTANTINE  # noqa: E402  (Constantine, Helena and the Croes Naid, src/constantine.py)
+S.update(_CONSTANTINE)
 from copper import CITES as _COPPER  # noqa: E402  (The Copper Kingdom, src/copper.py)
 S.update(_COPPER)
 from copperopolis import CITES as _COPPEROPOLIS  # noqa: E402  (Copperopolis, src/copperopolis.py)
 S.update(_COPPEROPOLIS)
+from rebecca import CITES as _REBECCA  # noqa: E402  (Rebecca’s Roads, src/rebecca.py)
+S.update(_REBECCA)
 from longhouse import CITES as _LONGHOUSE  # noqa: E402  (The Welsh longhouse, src/longhouse.py)
 S.update(_LONGHOUSE)
 from hallhouse import CITES as _HALLHOUSE  # noqa: E402  (The medieval hall-houses, src/hallhouse.py)

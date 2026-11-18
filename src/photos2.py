@@ -446,7 +446,16 @@ PERSON_PHOTOS_MORE = {
 
 # A picture for every person page (site audit, 16 November 2026): the people who had none get the place, church,
 # castle or manuscript most tied to them, picked by eye from tools/commons_research.py results.
-PERSON_PHOTOS_MORE.update({
+PERSON_PHOTOS_MORE.update({  # the major figures added 18 November 2026 (src/figures.py)
+ 'camber': ('Geoffrey of Monmouth, Historia regum Britanniae, dedication.jpg', 'A medieval copy of Geoffrey of Monmouth’s History of the Kings of Britain, which tells how Camber gave his name to Cambria', 'Copi canoloesol o Hanes Brenhinoedd Prydain Sieffre o Fynwy, sy’n adrodd sut y rhoddodd Camber ei enw i Cambria', 'Public domain'),
+ 'dyfnwal-moelmud': ('ChirkCodex.png', 'The Chirk Codex, about 1200, the oldest copy of the Welsh lawbook that honours Dyfnwal Moelmud as the first lawgiver', 'Llawysgrif y Waun, tua 1200, y copi hynaf o’r llyfr cyfraith Cymraeg sy’n anrhydeddu Dyfnwal Moelmud fel y deddfwr cyntaf', 'National Library of Wales, Public domain'),
+ 'gwrtheyrn': ('Vortigern-Dragons.jpg', 'Gwrtheyrn watches the red dragon and the white, in a manuscript of Geoffrey’s history made in the 1400s', 'Gwrtheyrn yn gwylio’r ddraig goch a’r wen, mewn llawysgrif o hanes Sieffre a wnaed yn y 1400au', 'Master of Edward IV, Lambeth Palace Library MS 6, Public domain'),
+ 'gwerthefyr-fendigaid': ('Pillar of Eliseg watercolour.jpg', 'The Pillar of Eliseg, which names the house of Gwrtheyrn, Gwerthefyr’s father, painted for Thomas Pennant’s Tour in Wales', 'Colofn Eliseg, sy’n enwi tŷ Gwrtheyrn, tad Gwerthefyr, wedi’i phaentio ar gyfer Tour in Wales Thomas Pennant', 'Thomas Pennant’s Tour in Wales, National Library of Wales, Public domain'),
+ 'garmon': ('Church of St. Garmon, Llanfechain - geograph.org.uk - 5227276.jpg', 'The church of Saint Garmon at Llanfechain, once Llanarmon ym Mechain', 'Eglwys Sant Garmon yn Llanfechain, gynt Llanarmon ym Mechain', 'Jonathan Thacker, CC BY-SA 2.0'),
+ 'tudful': ('Hen Neuadd y Dref Merthyr.jpg', 'Merthyr Tudful, the town that bears her name: its old town hall', 'Merthyr Tudful, y dref sy’n dwyn ei henw: ei hen neuadd y dref', 'Robin Drayton, CC BY-SA 2.0'),
+ 'tysilio': ('SS Tysilio and Mary, Meifod - geograph.org.uk - 518725.jpg', 'The church of Saints Tysilio and Mary at Meifod, the mother church of Powys', 'Eglwys Tysilio a Mair ym Meifod, mam-eglwys Powys', 'Penny Mayes, CC BY-SA 2.0'),
+ 'edmund-tudor': ('StDavidsCathedral.jpg', 'St Davids Cathedral, where Edmund Tudor lies', 'Eglwys Gadeiriol Tyddewi, lle gorwedd Edmwnd Tudur', 'Chrisrivers, CC BY-SA 3.0'),
+ 'keir-hardie': ('Keir Hardie by George Charles Beresford (1905).jpg', 'Keir Hardie, photographed by George Charles Beresford, 1905', 'Keir Hardie, wedi’i dynnu gan George Charles Beresford, 1905', 'George Charles Beresford, Public domain'),
  'cadwallon-lawhir': ('Aberffraw - geograph.org.uk - 3923739.jpg', 'Aberffraw, the royal seat of the kings of Gwynedd', 'Aberffraw, llys brenhinol brenhinoedd Gwynedd', 'Chris Heaton, CC BY-SA 2.0'),
  'gwenddolau': ('Earthworks and Liddel Strength - geograph.org.uk - 346265.jpg', 'The earthworks of Liddel Strength, near Arthuret, the field of Arfderydd where Gwenddolau fell in 573', 'Gwrthgloddiau Liddel Strength, ger Arthuret, maes Arfderydd lle syrthiodd Gwenddolau yn 573', 'Howard Mattinson, CC BY-SA 2.0'),
  'cynfarch-oer': ('North Britain 547-685.png', 'The kingdoms of the north of Britain in the 500s and 600s, the Old North where Cynfarch ruled', 'Teyrnasoedd gogledd Prydain yn y 500au a’r 600au, yr Hen Ogledd lle teyrnasodd Cynfarch', 'Angusmclellan, CC BY-SA 3.0'),
@@ -534,3 +543,9 @@ PERSON_PHOTOS_MORE['carbery-pryse'] = ('Gogerddan estate maps 37 f.64r Cwmsymlog
 PERSON_PHOTOS_MORE['john-henry-vivian'] = ('John Henry Vivian statue, Ferrara Square, Swansea.JPG', 'The statue of John Henry Vivian in Swansea', 'Cerflun John Henry Vivian yn Abertawe', 'Stu’s Images, CC BY-SA 3.0')
 PERSON_PHOTOS_MORE['jonathan-roose'] = ('Paris Mines in the year 1800.jpeg', 'The Parys mines in 1800, drawn by Edward Pugh, where Jonathan Roose was mine captain (National Library of Wales)', 'Mwynfeydd Parys yn 1800, gan Edward Pugh, lle bu Jonathan Roose yn gapten (Llyfrgell Genedlaethol Cymru)', 'Edward Pugh, Public domain')
 PERSON_PHOTOS_MORE['edward-hughes-kinmel'] = ('Kinmael, 1794.jpg', 'Kinmel in 1794, drawn by John Ingleby: the house Edward Hughes bought in 1786 (National Library of Wales)', 'Cinmel yn 1794, gan John Ingleby: y tŷ a brynodd Edward Hughes yn 1786 (Llyfrgell Genedlaethol Cymru)', 'John Ingleby, Public domain')
+
+# Constantine the Great and Saint Helena (src/constantine.py), 18 November 2026
+PERSON_PHOTOS_MORE.update({
+ 'constantine-the-great': ('Statue Constantin 1er York 13.jpg', 'The statue of Constantine outside York Minster, near where the army of Britain proclaimed him emperor in 306', 'Cerflun Cystennin y tu allan i Eglwys Gadeiriol Efrog, ger y fan lle cyhoeddodd byddin Prydain ef yn ymerawdwr yn 306', 'Chabe01, CC BY-SA 4.0'),
+ 'helena': ('A section of Sarn Helen Roman road near Betws-y-Coed - geograph.org.uk - 2299120.jpg', 'Sarn Helen near Betws-y-coed: the road of Elen, the name Welsh tradition shared between Elen of the Hosts and Helena', 'Sarn Helen ger Betws-y-coed: ffordd Elen, yr enw a rannodd traddodiad Cymru rhwng Elen Luyddog a Helena', 'Jeremy Bolwell, CC BY-SA 2.0'),
+})

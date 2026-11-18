@@ -17,6 +17,7 @@ RELATED = {
     "learning": ["druids", "christianity", "writers"],
     # Rome, the faith and the saints
     "macsen": ["brittany", "caradog", "hen-ogledd"],
+    "croes-naid": ["christianity", "castles", "macsen"],
     "christianity": ["joseph", "lucius", "patrick"],
     "joseph": ["christianity", "lucius", "bran"],
     "lucius": ["christianity", "joseph", "bruts"],
@@ -62,6 +63,7 @@ RELATED = {
     "firsts": ["industry", "world", "coal"],
     "protest": ["merthyr-rising", "industry", "coal", "tryweryn"],
     "merthyr-rising": ["protest", "industry", "coal"],
+    "rebecca-riots": ["protest", "merthyr-rising", "tryweryn"],
     "world": ["madog", "firsts", "industry"],
     # modern Wales
     "aberfan": ["coal", "tryweryn", "industry"],
@@ -100,6 +102,7 @@ STORY_SUBJECTS = {
     "caradog": ["britons", "kings", "war"],
     "learning": ["britons", "faith"],
     "macsen": ["britons", "kings", "overseas"],
+    "croes-naid": ["kings", "faith", "war"],
     "christianity": ["faith"],
     "joseph": ["faith"],
     "lucius": ["faith", "kings"],
@@ -140,6 +143,7 @@ STORY_SUBJECTS = {
     "industry": ["industry"],
     "coal": ["industry"],
     "merthyr-rising": ["industry", "modern"],
+    "rebecca-riots": ["industry", "modern"],
     "firsts": ["industry"],
     "world": ["overseas", "industry"],
     "protest": ["modern"],
