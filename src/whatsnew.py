@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Book of Llandaf in full", "Llyfr Llandaf yn llawn",
+     "The sixth book in the library of the old books in full: the lives of Dyfrig, Teilo and Euddogwy, and the gifts of land by the kings of Glywysing, Gwent and Ergyng with their bounds in Old Welsh, the Latin beside W. J. Rees’s English of 1840.",
+     "Y chweched llyfr yn llyfrgell yr hen lyfrau yn llawn: bucheddau Dyfrig, Teilo ac Euddogwy, a rhoddion tir brenhinoedd Glywysing, Gwent ac Erging gyda’u terfynau yn yr Hen Gymraeg, y Lladin wrth ochr Saesneg W. J. Rees o 1840.",
+     "library-liber-landavensis.html"),
     ("2026-11-18", "Chapels of Wales", "Capeli Cymru",
      "How the Welsh built their chapels: Maesyronnen, made from a farmhouse in 1696–97, the barn chapel of Pen-rhiw at St Fagans, and the Tabernacl in Morriston, the Cathedral of Welsh Nonconformity.",
      "Sut y cododd y Cymry eu capeli: Maesyronnen, a wnaed o ffermdy yn 1696–97, capel ysgubor Pen-rhiw yn Sain Ffagan, a’r Tabernacl yn Nhreforys, Cadeirlan Anghydffurfiaeth Gymraeg.",

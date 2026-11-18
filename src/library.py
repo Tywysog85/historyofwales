@@ -104,6 +104,23 @@ BOOKS = [
               "Y bucheddau, yr achau a’r emynau Cymraeg, yn yr un gyfrol (1853), o lawysgrifau yn yr Amgueddfa Brydeinig, Coleg Iesu, Rhydychen, ac mewn mannau eraill"),
              ("English", "W. J. Rees’s translation, in the same volume (1853)",
               "Cyfieithiad W. J. Rees, yn yr un gyfrol (1853)")]),
+    dict(id="liber-landavensis", en="The Book of Llandaf", cy="Llyfr Llandaf", era="medieval", date="c. 1120–1134", dateCy="tua 1120–1134",
+         about="book-llandaf.html", pic="book-llandaf.html", also=["place-llandaf.html", "town-llandaff.html"], partEn="this chapter", partCy="y bennod hon",
+         orig=("Latin", "Lladin"), labCy=("The Latin and Old Welsh", "Y Lladin a’r Hen Gymraeg"),
+         translator="W. J. Rees", translatorCy="W. J. Rees",
+         labEn=("The English of W. J. Rees", "Saesneg W. J. Rees"),
+         sumEn="The great book of the church of Llandaf in full: the lives of Dyfrig, Teilo and Euddogwy, the grants of land by the kings of Glywysing, Gwent and Ergyng with their bounds in Old Welsh, and the letters of the popes, the Latin beside W. J. Rees’s English of 1840.",
+         sumCy="Llyfr mawr eglwys Llandaf yn llawn: bucheddau Dyfrig, Teilo ac Euddogwy, rhoddion tir brenhinoedd Glywysing, Gwent ac Erging gyda’u terfynau yn yr Hen Gymraeg, a llythyrau’r pabau, y Lladin wrth ochr Saesneg W. J. Rees o 1840.",
+         introEn=["The Book of Llandaf was written at Llandaf in the years about 1120 to 1134, in the time of Bishop Urban. It gathers everything the church of Llandaf held dear: the lives of its three founding saints, Dyfrig, Teilo and Euddogwy; the Privilege of Teilo, the freedoms of his church; and about a hundred and fifty records of gifts of land, made by the kings of Glywysing, Gwent and Ergyng from the sixth century to the eleventh. Most of the grants end with the bounds of the land walked out in Old Welsh, from ford to stone to stream, and with the names of the witnesses, clergy and laity. The manuscript itself is now in the National Library of Wales.",
+                  "Here is the whole of the book as the Rev. William Jenkins Rees, rector of Cascob in Radnorshire, printed it at Llandovery in 1840, the first book of the Welsh Manuscripts Society, from the copies in the libraries of Hengwrt and of Jesus College, Oxford. The Latin, with its Old Welsh names and bounds, stands beside his English, chapter by chapter, as he set it out: the lives first, then the grants bishop by bishop, from Ufelwy and Berthwyn down to Herewald, then the letters of Pope Calixtus, Pope Honorius and Pope Innocent to Bishop Urban. At the end are the old notes of gifts to Teilo written in the margins of the Gospel book of Saint Chad, the gospels that once lay on the altar at Llandeilo.",
+                  "The grants are the heart of the book. King after king, Meurig son of Tewdrig, Morgan, Ithael, Hywel and Gruffudd ap Llywelyn, gives land “to God, and to Saint Dubricius, Saint Teilo and Saint Oudoceus”, for his soul or in penance for a wrong, and the names of hundreds of places in south-east Wales are written down here for the first time. Rees’s own notes are left out. On a phone, the buttons at the top of each page switch between the Latin and the English."],
+         introCy=["Ysgrifennwyd Llyfr Llandaf yn Llandaf tua’r blynyddoedd 1120 i 1134, yn amser yr Esgob Urban. Mae’n casglu popeth a oedd yn annwyl gan eglwys Llandaf: bucheddau ei thri sant sefydlu, Dyfrig, Teilo ac Euddogwy; Braint Teilo, rhyddid ei eglwys; a thua chant a hanner o gofnodion o roddion tir, a wnaed gan frenhinoedd Glywysing, Gwent ac Erging o’r chweched ganrif hyd yr unfed ar ddeg. Daw’r rhan fwyaf o’r rhoddion i ben gyda therfynau’r tir wedi’u cerdded yn yr Hen Gymraeg, o ryd i garreg i nant, a chydag enwau’r tystion, yn glerigwyr ac yn lleygwyr. Mae’r llawysgrif ei hun bellach yn Llyfrgell Genedlaethol Cymru.",
+                  "Dyma’r llyfr cyfan fel yr argraffodd y Parchedig William Jenkins Rees, rheithor Casgob yn Sir Faesyfed, ef yn Llanymddyfri yn 1840, llyfr cyntaf Cymdeithas Llawysgrifau Cymru, o’r copïau yn llyfrgelloedd Hengwrt a Choleg Iesu, Rhydychen. Saif y Lladin, gyda’i henwau a’i therfynau yn yr Hen Gymraeg, wrth ochr ei Saesneg ef, bennod wrth bennod, fel y’i gosododd: y bucheddau yn gyntaf, yna’r rhoddion esgob wrth esgob, o Ufelwy a Berthwyn hyd Herewald, yna llythyrau’r Pab Calixtus, y Pab Honorius a’r Pab Innocent at yr Esgob Urban. Ar y diwedd mae’r hen nodiadau am roddion i Deilo a ysgrifennwyd ar ymylon Llyfr Efengylau Sant Chad, yr efengylau a fu unwaith ar yr allor yn Llandeilo.",
+                  "Y rhoddion yw calon y llyfr. Mae brenin ar ôl brenin, Meurig ap Tewdrig, Morgan, Ithel, Hywel a Gruffudd ap Llywelyn, yn rhoi tir “i Dduw, ac i Sant Dyfrig, Sant Teilo a Sant Euddogwy”, er mwyn ei enaid neu’n benyd am gam, ac ysgrifennir enwau cannoedd o leoedd yn ne-ddwyrain Cymru yma am y tro cyntaf. Gadawyd nodiadau Rees ei hun allan. Ar ffôn, mae’r botymau ar frig pob tudalen yn newid rhwng y Lladin a’r Saesneg."],
+         ed=[("Latin", "The Liber Landavensis, Llyfr Teilo, or the Ancient Register of the Cathedral Church of Llandaff; from MSS. in the libraries of Hengwrt, and of Jesus College, Oxford: with an English translation and explanatory notes, by the Rev. W. J. Rees (Llandovery: William Rees, for the Welsh MSS. Society, 1840)",
+              "The Liber Landavensis, Llyfr Teilo … gan y Parch. W. J. Rees (Llanymddyfri: William Rees, dros Gymdeithas Llawysgrifau Cymru, 1840), o lawysgrifau yn llyfrgelloedd Hengwrt a Choleg Iesu, Rhydychen"),
+             ("English", "W. J. Rees’s translation, in the same volume (1840)",
+              "Cyfieithiad W. J. Rees, yn yr un gyfrol (1840)")]),
 ]
 BY_ID = {b["id"]: b for b in BOOKS}
 
@@ -151,7 +168,8 @@ def read_btn(page):
     if c:
         return (f'<a class="btn solid" href="{ch_href(b, c)}">{bi("Read it in full in the library: " + c["en"] + ", from " + b["en"], "Darllen yn llawn yn y llyfrgell: " + c["cy"] + ", o " + b["cy"])} →</a> ')
     href = f'library-{b["id"]}.html'
-    return (f'<a class="btn solid" href="{href}">{bi("Read " + b["en"] + " in full, the Welsh beside the English", "Darllen " + b["cy"] + " yn llawn, y Gymraeg wrth ochr y Saesneg")} →</a> ')
+    o_en, o_cy = b.get("orig", ("Welsh", "Gymraeg"))
+    return (f'<a class="btn solid" href="{href}">{bi("Read " + b["en"] + " in full, the " + o_en + " beside the English", "Darllen " + b["cy"] + " yn llawn, y " + o_cy + " wrth ochr y Saesneg")} →</a> ')
 
 
 CSS = """
@@ -243,9 +261,9 @@ def hub_page():
                   f'<p class="meta">{bi(b["date"], b["dateCy"])} · {bi(f"{n} parts", f"{n} rhan")} · {bi(f"{w:,} words", f"{w:,} o eiriau")}</p>'
                   f'<p>{bi(b["sumEn"], b["sumCy"])}</p></span></a>')
     intro_en = ["Here the old books of Wales are printed in full: not a summary, not a few lines, but every word, the old Welsh beside the old English translation. They come from editions printed long ago, by the scholars of the nineteenth and early twentieth centuries who first set the manuscripts in type, so they are free for everyone to read.",
-                "More books are being added: Brut y Brenhinedd, the chronicle of the kings, the laws of Hywel Dda and the Book of Llandaf. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
+                "More books are being added: Brut y Brenhinedd, the chronicle of the kings, and the laws of Hywel Dda. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
     intro_cy = ["Yma argreffir hen lyfrau Cymru yn llawn: nid crynodeb, nid ychydig linellau, ond pob gair, yr hen Gymraeg wrth ochr yr hen gyfieithiad Saesneg. Daw’r testunau o argraffiadau a gyhoeddwyd amser maith yn ôl, gan ysgolheigion y bedwaredd ganrif ar bymtheg a dechrau’r ugeinfed a osododd y llawysgrifau mewn teip gyntaf, felly maent yn rhydd i bawb eu darllen.",
-                "Mae rhagor o lyfrau ar y ffordd: Brut y Brenhinedd, cronicl y brenhinoedd, cyfreithiau Hywel Dda a Llyfr Llandaf. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
+                "Mae rhagor o lyfrau ar y ffordd: Brut y Brenhinedd, cronicl y brenhinoedd, a chyfreithiau Hywel Dda. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
     main = (hero("medieval", f'<a href="index.html">{g["SITE"]}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 1050–1600", "tua 1050–1600",
                  "The library: the old books in full", "Y llyfrgell: yr hen lyfrau yn llawn",
                  "The old Welsh books printed whole, the Welsh of the manuscripts beside the old English translations.",
@@ -279,7 +297,7 @@ def book_page(i):
     main = (hero(b["era"], crumbs(), "book", b["date"], b["dateCy"], b["en"] + " in full", b["cy"] + " yn llawn", b["sumEn"], b["sumCy"], art="book")
             + body + contents + section(f'<div class="pager">{pager}</div>'))
     ld = {"@context": "https://schema.org", "@type": "Book", "name": b["en"], "alternateName": b["cy"], "inLanguage": ["cy", "en"], "description": b["sumEn"]}
-    return g["page"](f'library-{b["id"]}.html', f'{b["en"]} in full, Welsh and English · History of Wales', b["sumEn"], main, era=b["era"], ld=ld, active="literature.html", track=f'library:{b["id"]}')
+    return g["page"](f'library-{b["id"]}.html', f'{b["en"]} in full, {b.get("orig", ("Welsh",))[0]} and English · History of Wales', b["sumEn"], main, era=b["era"], ld=ld, active="literature.html", track=f'library:{b["id"]}')
 
 
 def _paras(ps):
@@ -307,9 +325,10 @@ def chapter_page(b, k):
         cols += f'<div class="lib-col eng" lang="en"><h2>{bi(*lab_en)}</h2>{_paras(eng)}</div>'
     switch = ""
     if cym and eng:
-        switch = (f'<div class="lib-switch" role="group" aria-label="Show‖Dangos"><button type="button" data-v="cy" aria-pressed="false">{bi("Welsh", "Cymraeg")}</button>'
+        o_en, o_cy = ("Latin", "Lladin") if c.get("lang") == "la" else ("Welsh", "Cymraeg")
+        switch = (f'<div class="lib-switch" role="group" aria-label="Show‖Dangos"><button type="button" data-v="cy" aria-pressed="false">{bi(o_en, o_cy)}</button>'
                   f'<button type="button" data-v="en" aria-pressed="false">{bi("English", "Saesneg")}</button></div>')
-    about = f'<a class="btn" href="{c["about"]}">{bi(*b.get("aboutLab", ("About this tale", "Am y chwedl hon")))} →</a> ' if c.get("about") else ""
+    about = f'<a class="btn" href="{c["about"]}">{bi(*(c.get("aboutLab") or b.get("aboutLab", ("About this tale", "Am y chwedl hon"))))} →</a> ' if c.get("about") else ""
     note = (f'<p class="byline"><span>{bi(b["en"], b["cy"])} · {bi(f"part {k + 1} of {len(b["chapters"])}", f"rhan {k + 1} o {len(b["chapters"])}")}</span>'
             f'<span>{bi(f"{words(c):,} words", f"{words(c):,} o eiriau")}</span></p>')
     body = (f'<section class="article"><div class="wrap">{note}<p class="l-links">{about}<a class="btn" href="library-{b["id"]}.html">{bi("Contents", "Cynnwys")} →</a></p>'
