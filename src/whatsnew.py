@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The manuscripts themselves on 24 text pages", "Y llawysgrifau eu hunain ar 24 o dudalennau testun",
+     "Where a text was never printed before 1925, its page now shows the manuscript itself, photographed by the National Library of Wales, the Bodleian or the British Library: Siôn Cent’s cywyddau, the elegy for Lleucu Llwyd, Amlyn and Amig in the Red Book of Hergest, the Twenty-four Knights in Gutun Owain’s hand and more.",
+     "Lle na argraffwyd testun cyn 1925, mae ei dudalen bellach yn dangos y llawysgrif ei hun, wedi’i thynnu gan Lyfrgell Genedlaethol Cymru, y Bodleian neu’r Llyfrgell Brydeinig: cywyddau Siôn Cent, marwnad Lleucu Llwyd, Amlyn ac Amig yn Llyfr Coch Hergest, y Pedwar Marchog ar Hugain yn llaw Gutun Owain a mwy.",
+     "text-lleucu-llwyd.html"),
     ("2026-11-18", "Dafydd Nanmor and Tudur Aled in full", "Dafydd Nanmor a Thudur Aled yn llawn",
      "Dafydd Nanmor’s cywydd to Llio’s hair and Tudur Aled’s Wheel of Truth and his poem asking for a horse, from Gorchestion Beirdd Cymru (1773) and Ceinion Llenyddiaeth Gymreig (1876), each beside my English.",
      "Cywydd Dafydd Nanmor i wallt Llio, a Throell y Gwir Tudur Aled a’i gywydd i ofyn march, o Orchestion Beirdd Cymru (1773) a Cheinion Llenyddiaeth Gymreig (1876), pob un wrth ochr fy Saesneg.",
