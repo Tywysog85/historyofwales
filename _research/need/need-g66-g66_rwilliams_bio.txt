@@ -1,4 +1,4 @@
-=== SOURCE: https://magd.cam.ac.uk/node/17 FAILED <urlopen error timed out>
+=== SOURCE: https://magd.cam.ac.uk/node/17 FAILED HTTP Error 404: Not Found
 
 === SOURCE: https://aru.ac.uk/graduation-and-alumni/honorary-award-holders2/rowan-williams
 TITLE: Lord Rowan Williams - ARU
