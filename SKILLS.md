@@ -10,8 +10,8 @@ How things are done on History of Wales. Start with `CLAUDE.md`. This file has t
 
 ## Publishing (as of 18 November 2026)
 
-- **Cloudflare builds the live site itself** from `main` (Pages project `historyofwales-cymru`, build command `bash tools/cloudflare_build.sh`, output `_site`). Automatic builds are off; the Worker `historyofwales-publish` (`tools/publish_worker.js`) starts a build every 2 hours at :15 if `main` changed, and always at 00:15 UTC. **Merged work goes live within about 2 hours.** To publish at once: Cloudflare → Pages project → Deployments → retry the latest, or ask Ifan. Free plan: 500 builds a month, 20,000 files per deploy (about 15,900 now). Archive: "Cloudflare builds", "Cloudflare Pages".
-- Cloudflare builds can't commit back, so **commit `src/added.json` yourself** after building (the build log says "commit it").
+- **Ifan's Mini-PC publishes the live site** to Cloudflare Pages (project `historyofwales`) every 2 hours from 00:15 UK when `main` changed, and always after midnight: scheduled task "History of Wales publish" (`_work\publish\publish.ps1` in the PC copy, log `publish.log` beside it). GitHub Actions is off and GitHub won't let Cloudflare connect (account flagged, 18 Nov 2026). **Merged work goes live within about 2 hours.** To publish at once: Remote Control on the PC, `schtasks /run /tn "History of Wales publish"`. 20,000 files per deploy (about 15,900 now). Archive: "Publishing without GitHub Actions", "Cloudflare Pages".
+- Nothing commits back after a build now, so **commit `src/added.json` yourself** after building (the build log says "commit it").
 - Pictures are cached 30 days (`src/static/_headers`): **a replaced picture needs a new file name.**
 - `deploy.yml` no longer runs on push: daily, and by hand.
 - DNS records are edited at Cloudflare (dash.cloudflare.com → historyofwales.cymru → DNS); 123-reg is only the registrar. One SPF line only: `v=spf1 include:spf.improvmx.com include:spf.brevo.com ~all`. Archive: "Email address", "Custom domain".
@@ -76,6 +76,10 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Far trees: their pictures are baked from fuller trees with a second "normal" picture, so they light like round crowns. Leaf pictures need colour in their see-through pixels (else dark outlines); a changed picture needs a new file name (cached 30 days).
 - Never put a `//` comment in the middle of a line with sed: it hides the rest of the line and esbuild fails. Bundle with `--log-level=error` and read the errors.
 
+### Whole poems on pages that had only a guide (18 November 2026)
+- Ifan: every text page needs the guide, the whole original and an English translation. Put the original in `src/poems_full/<id>.cy` and the English in `<id>.en` (one line per line, a blank line between verses), then add a line to `WORKS` in `src/welshtexts_full.py`. The text goes at the end of the page, under "The whole poem". `mine=True` marks English that is my own, used where nothing was printed before 1925.
+- When both files have the same number of verses, `poembox.full()` sets each verse beside its English. Scans are fetched on Ifan's Mini-PC through Remote Control while Actions is off. `tools/poems/clean_skene.py` gives a rough clean of Skene's OCR.
+
 ---
 
 ### Chip rows that stack on phones (18 November 2026)
@@ -90,7 +94,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - GitHub Pages via GitHub Actions: lines 8–13
 - Emails from GitHub: only real problems (17 November 2026): lines 14–25
 - Cloudflare Pages (16 November 2026): lines 26–34
-- Cloudflare builds (18 November 2026): lines 35–47
+- Publishing without GitHub Actions (18 November 2026): lines 35–47
 - Moving to a new repository: lines 48–51
 - Custom domain (historyofwales.cymru at 123-reg): lines 52–61
 - Keep Actions runs low (18 November 2026): lines 62–70

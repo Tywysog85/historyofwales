@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Stanzas of the Graves in full", "Englynion y Beddau yn llawn",
+     "All 73 verses of Englynion y Beddau from the Black Book of Carmarthen, the Welsh set verse by verse beside the old English of Skene’s Four Ancient Books: the graves of Dylan, Pryderi, Gwalchmai, Bedwyr, Owain ab Urien, Gwrtheyrn and the grave of Arthur that is a wonder of the world.",
+     "Y 73 pennill o Englynion y Beddau o Lyfr Du Caerfyrddin, y Gymraeg bennill wrth bennill wrth ochr hen Saesneg Four Ancient Books Skene: beddau Dylan, Pryderi, Gwalchmai, Bedwyr, Owain ab Urien, Gwrtheyrn a bedd Arthur sy’n anoeth bid.",
+     "text-graves.html"),
     ("2026-11-18", "A long guide for every poem of the old books", "Arweiniad hir i bob cerdd yn yr hen lyfrau",
      "All 63 poems from the Book of Taliesin, the Black Book of Carmarthen and the Red Book of Hergest now have a long guide in English and Welsh: who each poem was made for, and what it says, with its best lines quoted.",
      "Mae gan bob un o’r 63 o gerddi o Lyfr Taliesin, Llyfr Du Caerfyrddin a Llyfr Coch Hergest bellach arweiniad hir yn Gymraeg ac yn Saesneg: i bwy y gwnaed pob cerdd, a beth mae’n ei ddweud, gyda’i llinellau gorau wedi’u dyfynnu.",
