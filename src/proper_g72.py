@@ -1,0 +1,7 @@
+"""Proper sources replacing the old Wikipedia chips (Ifan, 17 Nov 2026), group g72: place_grow_britons, place_grow_glyndwr, place_grow_glyndwr_b, place_grow_industrial, place_grow_industrial_b, place_grow_kings, place_grow_medieval."""
+CITES = {}
+CITES["g72-bbc-r4-orme"] = dict(short=("BBC Radio 4, 2003", "BBC Radio 4, 2003"), t="Unearthing Mysteries, 26 August 2003: Great Orme Head – Britain’s biggest prehistoric mine",
+    by=("BBC Radio 4, programme page (archived)", "BBC Radio 4, tudalen y rhaglen (wedi’i harchifo)"),
+    note=("Aubrey Manning goes down into the Bronze Age mines of the Great Orme, more than 4,000 years old, where several miles of passages have been found: the biggest prehistoric mine in Britain. The miners had no steel tools: they pounded the rock with great stone hammers, softened it with fire and scraped up the ore with tools of bone; some tunnels are so narrow that only a young child could have dug them.",
+          "Mae Aubrey Manning yn mynd i lawr i fwyngloddiau Oes Efydd y Gogarth, dros 4,000 oed, lle cafwyd sawl milltir o dwneli: y mwynglawdd cynhanesyddol mwyaf ym Mhrydain. Nid oedd gan y mwynwyr offer dur: curent y graig â morthwylion carreg mawr, ei meddalu â thân a chrafu’r mwyn ag offer asgwrn; mae rhai twneli mor gul fel mai dim ond plentyn ifanc a allai fod wedi’u cloddio."),
+    url="https://www.bbc.co.uk/radio4/science/unearthingmysteries_20030826.shtml", lang="en")
