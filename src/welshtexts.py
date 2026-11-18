@@ -45,6 +45,12 @@ PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES,
 FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS, **_I.FIGS, **_J.FIGS, **_K.FIGS, **_L.FIGS, **_M.FIGS, **_N.FIGS, **_O.FIGS, **_Q.FIGS, **_R.FIGS, **_S.FIGS, **_T.FIGS, **_U.FIGS, **_V.FIGS, **_W.FIGS}
 CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES, **_I.CITES, **_J.CITES, **_K.CITES, **_L.CITES, **_M.CITES, **_N.CITES, **_O.CITES, **_Q.CITES, **_R.CITES, **_S.CITES, **_T.CITES, **_U.CITES, **_V.CITES, **_W.CITES}
 REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS, **_I.REFS, **_J.REFS, **_K.REFS, **_L.REFS, **_M.REFS, **_N.REFS, **_O.REFS, **_Q.REFS, **_R.REFS, **_S.REFS, **_T.REFS, **_U.REFS, **_V.REFS, **_W.REFS}
+import welshtexts_redprose as _RP  # noqa: E402  the short Red Book prose pieces (Ifan, 18 Nov 2026)
+TEXTS = TEXTS + _RP.TEXTS
+PAGES = {**PAGES, **_RP.PAGES}
+FIGS = {**FIGS, **_RP.FIGS}
+CITES = {**CITES, **_RP.CITES}
+REFS = {**REFS, **_RP.REFS}
 POEMS = _P.POEMS
 for _k, (_en, _cy) in {**_N.EXTRA, **_O.EXTRA, **_Q.EXTRA, **_R.EXTRA, **_S.EXTRA, **_T.EXTRA, **_U.EXTRA, **_V.EXTRA, **_W.EXTRA}.items():  # the whole Welsh text added to pages that were already on the site
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)

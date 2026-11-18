@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Ten more pieces of the Red Book of Hergest", "Deg darn arall o Lyfr Coch Hergest",
+     "Pages for the shorter prose of the Red Book: the words of Gildas, the Image of the World, a chronicle down to Llywelyn Bren, the wise man’s counsel on husbandry, the hosts that went to Llychlyn and Arthur’s grave in Ynys Afallach, the Welsh proverbs, the grammar of the master poets and more, each with its opening and closing words.",
+     "Tudalennau i ryddiaith fyrrach y Llyfr Coch: geiriau Gildas, Delw y Byd, cronicl hyd at Lywelyn Bren, cyngor y doeth ar hwsmonaeth, y lluoedd a aeth i Lychlyn a bedd Arthur yn Ynys Afallach, y diarhebion Cymraeg, gramadeg y penceirddiaid a rhagor, pob un gyda’i eiriau agoriadol a chloi.",
+     "text-red-llychlyn.html"),
     ("2026-11-18", "The Red Book’s histories of Troy and the Saxons", "Hanesion y Llyfr Coch: Troea a’r Saeson",
      "The ninth book in the library: the History of Dares and the fall of Troy, the Chronicle of the Saxons, the years from Gwrtheyrn to King John and the Prophecy of the Eagle, in full in the medieval Welsh of the Red Book of Hergest.",
      "Y nawfed llyfr yn y llyfrgell: Ystorya Dared a chwymp Troea, Brut y Saesson, y blynyddoedd o oes Gwrtheyrn hyd y Brenin Ieuan a Phroffwydoliaeth yr Eryr, yn llawn yng Nghymraeg ganoloesol Llyfr Coch Hergest.",
