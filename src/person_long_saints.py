@@ -160,7 +160,7 @@ CITES["ps-briog-wiki"] = wp("Brioc", "Brioc", "One of the seven founder saints o
 
 LONG["briog"] = dict(
     en=[
-        "Briog, Brioc to the Bretons and Brieuc to the French, was a saint of Ceredigion who crossed the sea and became one of the seven founder saints of Brittany. The town and cathedral of Saint-Brieuc in northern Brittany grew from his monastery, and since 1974 Saint-Brieuc has been twinned with Aberystwyth, in the land where he was born.[[cite:ps-briog,ps-briog-wiki]]",
+        "Briog, Brioc to the Bretons and Brieuc to the French, was a saint of Ceredigion who crossed the sea and became one of the seven founder saints of Brittany. The see of Saint-Brieuc in northern Brittany grew from his foundation, and since 1973 Saint-Brieuc has been twinned with Aberystwyth, in the land where he was born.[[cite:ps-briog,g62-lbs-brioc,g62-pilgrimaps-seven,g62-aber-twinning]]",
         "|| When | The sixth century",
         "|| Born | Corotica, Ceredigion",
         "|| Parents | Cerp and Eldruda",
@@ -178,7 +178,7 @@ LONG["briog"] = dict(
         "In Wales his church is Llandyfrïog in south Ceredigion. And the bond between Ceredigion and the saint’s Brittany lives on: Aberystwyth and Saint-Brieuc have been twin towns since 1973.[[cite:g62-lbs-brioc,ps-briog,g62-aber-twinning]]",
     ],
     cy=[
-        "Roedd Briog, Brieg i’r Llydawiaid a Brieuc i’r Ffrancwyr, yn sant o Geredigion a groesodd y môr a dod yn un o saith sant sefydlu Llydaw. Tyfodd tref ac eglwys gadeiriol Sant-Brieg yng ngogledd Llydaw o’i fynachlog, ac ers 1974 mae Sant-Brieg wedi’i gefeillio ag Aberystwyth, yn y wlad lle ganed ef.[[cite:ps-briog,ps-briog-wiki]]",
+        "Roedd Briog, Brieg i’r Llydawiaid a Brieuc i’r Ffrancwyr, yn sant o Geredigion a groesodd y môr a dod yn un o saith sant sefydlu Llydaw. Tyfodd esgobaeth Sant-Brieg yng ngogledd Llydaw o’i sefydliad ef, ac ers 1973 mae Sant-Brieg wedi’i gefeillio ag Aberystwyth, yn y wlad lle ganed ef.[[cite:ps-briog,g62-lbs-brioc,g62-pilgrimaps-seven,g62-aber-twinning]]",
         "|| Pryd | Y chweched ganrif",
         "|| Ganed | Corotica, Ceredigion",
         "|| Rhieni | Cerp ac Eldruda",
@@ -355,7 +355,7 @@ CITES["ps-pol-wiki"] = wp("Paul Aurelian", "Paul_Aurelian", "First bishop of Lé
 
 LONG["pol"] = dict(
     en=[
-        "Pol, Paulinus Aurelianus in Latin and Paol Aorelian in Breton, was a son of Glamorgan who became the first bishop of Léon and one of the seven founder saints of Brittany. The town of Saint-Pol-de-Léon in Finistère bears his name, and his bell is kept there still.[[cite:ps-pol,ps-pol-wiki]]",
+        "Pol, Paulinus Aurelianus in Latin and Paol Aorelian in Breton, was a son of Glamorgan who became bishop in Léon and one of the seven founder saints of Brittany. The town of Saint-Pol-de-Léon in Finistère bears his name, and his bell is kept there still.[[cite:ps-pol,g62-lbs-paul,g62-pilgrimaps-seven]]",
         "|| When | The late fifth and sixth centuries",
         "|| Father | Perphirius, a count of Penychen in Glamorgan",
         "|| Teacher | Illtud, at Llanilltud Fawr",
@@ -374,7 +374,7 @@ LONG["pol"] = dict(
         "> Preserver of the faith, constant lover of his country, champion of righteousness. | The Paulinus stone from Caeo",
     ],
     cy=[
-        "Roedd Pol, Paulinus Aurelianus yn Lladin a Paol Aorelian yn Llydaweg, yn fab i Forgannwg a ddaeth yn esgob cyntaf Léon ac yn un o saith sant sefydlu Llydaw. Mae tref Kastell-Paol yn Finistère yn dwyn ei enw, a chedwir ei gloch yno o hyd.[[cite:ps-pol,ps-pol-wiki]]",
+        "Roedd Pol, Paulinus Aurelianus yn Lladin a Paol Aorelian yn Llydaweg, yn fab i Forgannwg a ddaeth yn esgob yn Léon ac yn un o saith sant sefydlu Llydaw. Mae tref Kastell-Paol yn Finistère yn dwyn ei enw, a chedwir ei gloch yno o hyd.[[cite:ps-pol,g62-lbs-paul,g62-pilgrimaps-seven]]",
         "|| Pryd | Diwedd y bumed ganrif a’r chweched",
         "|| Tad | Perphirius, iarll o Benychen ym Morgannwg",
         "|| Athro | Illtud, yn Llanilltud Fawr",
@@ -581,7 +581,7 @@ LONG["maelgwn-gwynedd"] = dict(
         "## The court at Deganwy",
         "His chief court was at Deganwy, on the twin-peaked rock at the mouth of the Conwy, near Llanrhos, where his bards sang his praise. Even Gildas tells of the minstrels who sang of Maelgwn, a glimpse of a royal hall where Welsh poetry was honoured and rewarded.[[cite:ps-maelgwn,lp-deganwy-coflein]]",
         "## The chair on the tide",
-        "A favourite tale tells how Maelgwn became chief over the other kings. Each was to sit on a chair on the shore as the tide came in, and the one who stayed seated longest would rule over the rest. The sea drove the others from their chairs, but Maelgwn had had his own chair made so that it would float, and he outlasted them all.[[cite:ps-maelgwn-cy]]",
+        "A favourite tale, set down in the Welsh laws, tells how Maelgwn became chief over the other kings. The men of every part of Wales met on the sands of the Dyfi estuary, since called Traeth Maelgwn, to settle who should be supreme king, and each was to sit in a chair as the tide came in. The sea drove the others from their places, but Maeldaf Hynaf of Meirionnydd had made Maelgwn a chair of waxed wings that floated, and he alone held his ground.[[cite:g62-wcd-maeldaf,g62-lloyd1-maelgwn]]",
         "## The long sleep in the court of Rhos",
         "Maelgwn died in the great mortality of 547, recorded in the Annales Cambriae, which an old Welsh saying calls his long sleep in the court of Rhos. Tradition says he was buried on Ynys Seiriol, off the eastern tip of Anglesey. His son Rhun followed him as king.[[cite:sa-ac,ps-maelgwn,g62-lbs-seiriol,ps-rhun]]",
     ],
@@ -605,7 +605,7 @@ LONG["maelgwn-gwynedd"] = dict(
         "## Y llys yn Negannwy",
         "Roedd ei brif lys yn Negannwy, ar y graig ddau gopa wrth geg afon Conwy, ger Llanrhos, lle canai ei feirdd ei foliant. Mae hyd yn oed Gildas yn sôn am y beirdd a ganai am Faelgwn, cip ar neuadd frenhinol lle câi barddoniaeth Gymraeg ei pharchu a’i gwobrwyo.[[cite:ps-maelgwn,lp-deganwy-coflein]]",
         "## Y gadair ar y llanw",
-        "Mae hoff chwedl yn adrodd sut y daeth Maelgwn yn ben ar y brenhinoedd eraill. Roedd pob un i eistedd ar gadair ar y traeth wrth i’r llanw ddod i mewn, a’r un a arhosai ar ei gadair hwyaf fyddai’n rheoli’r gweddill. Gyrrodd y môr y lleill o’u cadeiriau, ond roedd Maelgwn wedi cael gwneud ei gadair ei hun fel y byddai’n nofio, a pharhaodd yn hwy na phob un ohonynt.[[cite:ps-maelgwn-cy]]",
+        "Mae hoff chwedl, a gofnodwyd yn y cyfreithiau Cymreig, yn adrodd sut y daeth Maelgwn yn ben ar y brenhinoedd eraill. Cyfarfu gwŷr pob rhan o Gymru ar dywod aber Dyfi, a elwir byth er hynny yn Draeth Maelgwn, i benderfynu pwy a ddylai fod yn frenin pennaf, ac roedd pob un i eistedd mewn cadair wrth i’r llanw ddod i mewn. Gyrrodd y môr y lleill o’u lle, ond roedd Maeldaf Hynaf o Feirionnydd wedi gwneud i Faelgwn gadair o adenydd cwyr a nofiai, ac ef yn unig a ddaliodd ei dir.[[cite:g62-wcd-maeldaf,g62-lloyd1-maelgwn]]",
         "## Yr hir hun yn llys Rhos",
         "Bu farw Maelgwn yn y farwolaeth fawr yn 547, a gofnodir yn yr Annales Cambriae, a eilw hen ddywediad Cymraeg yn hir hun yn llys Rhos. Dywed traddodiad iddo gael ei gladdu ar Ynys Seiriol, ger pen dwyreiniol Môn. Dilynodd ei fab Rhun ef yn frenin.[[cite:sa-ac,ps-maelgwn,g62-lbs-seiriol,ps-rhun]]",
     ],
@@ -641,7 +641,7 @@ LONG["dyfrig"] = dict(
         "## Brefi and Enlli",
         "He was at the great synod of Llanddewi Brefi, about 545, and with Deiniol he persuaded David to come to it; Gerald of Wales says that there Dyfrig gave up his honours to David. Worn at last by illness and old age, he went to Ynys Enlli, off the tip of Llŷn, to live as a hermit, and there he died and was buried. Centuries later, in May 1120, his body was carried to Llandaf.[[cite:g62-lbs-dyfrig,ps-dyfrig,g28-dyfrig-life]]",
         "## The crowning of Arthur",
-        "In Geoffrey of Monmouth’s History of the Kings of Britain it is Dyfrig who sets the crown on Arthur’s head, and Tennyson brought him into the Idylls of the King. He is shown in pictures holding two crosiers, to show his rule over the two sees of Caerleon and Llandaf.[[cite:ps-dyfrig-wiki]]",
+        "In Geoffrey of Monmouth’s History of the Kings of Britain it is Dyfrig who sets the crown on Arthur’s head.[[cite:g38-geoffrey-9-1]] He is shown in pictures holding two crosiers, to show his rule over the two sees of Caerleon and Llandaf.[[cite:g38-ce-dubricius]] Tennyson brought him into the Idylls of the King.[[cite:ps-dyfrig-wiki]]",
         "## His churches",
         "Churches still bear his name at Hentland, Ballingham, Whitchurch and St Devereux in Herefordshire, at Porlock on the Somerset coast, at Gwenddwr in Brecknockshire and Llanfaches in Gwent, and in Cardiff, and with Peter, Teilo and Euddogwy he is a patron of Llandaf Cathedral. His feast is kept on 14 November.[[cite:g28-bg-dyfrig,ps-dyfrig]]",
     ],
@@ -663,7 +663,7 @@ LONG["dyfrig"] = dict(
         "## Brefi ac Enlli",
         "Roedd yn synod fawr Llanddewi Brefi, tua 545, a chyda Deiniol perswadiodd Ddewi i ddod iddi; dywed Gerallt Gymro i Ddyfrig ildio’i anrhydeddau yno i Ddewi. Wedi’i lethu o’r diwedd gan afiechyd a henaint, aeth i Ynys Enlli, ger blaen Llŷn, i fyw’n feudwy, ac yno y bu farw ac y claddwyd ef. Ganrifoedd wedyn, ym Mai 1120, cludwyd ei gorff i Landaf.[[cite:g62-lbs-dyfrig,ps-dyfrig,g28-dyfrig-life]]",
         "## Coroni Arthur",
-        "Yn Hanes Brenhinoedd Prydain gan Sieffre o Fynwy, Dyfrig sy’n gosod y goron ar ben Arthur, a daeth Tennyson ag ef i’r Idylls of the King. Fe’i dangosir mewn lluniau yn dal dwy ffon fugail, i ddangos ei awdurdod dros ddwy esgobaeth Caerllion a Llandaf.[[cite:ps-dyfrig-wiki]]",
+        "Yn Hanes Brenhinoedd Prydain gan Sieffre o Fynwy, Dyfrig sy’n gosod y goron ar ben Arthur.[[cite:g38-geoffrey-9-1]] Fe’i dangosir mewn lluniau yn dal dwy ffon fugail, i ddangos ei awdurdod dros ddwy esgobaeth Caerllion a Llandaf.[[cite:g38-ce-dubricius]] Daeth Tennyson ag ef i’r Idylls of the King.[[cite:ps-dyfrig-wiki]]",
         "## Ei eglwysi",
         "Mae eglwysi’n dwyn ei enw o hyd yn Hentland, Ballingham, Whitchurch a St Devereux yn Swydd Henffordd, yn Porlock ar arfordir Gwlad yr Haf, yng Ngwenddwr ym Mrycheiniog a Llanfaches yng Ngwent, ac yng Nghaerdydd, a chyda Phedr, Teilo ac Euddogwy mae’n un o nawddsaint Eglwys Gadeiriol Llandaf. Cedwir ei ŵyl ar 14 Tachwedd.[[cite:g28-bg-dyfrig,ps-dyfrig]]",
     ],
@@ -922,7 +922,7 @@ LONG["tysul"] = dict(
         "## Of the house of Ceredig",
         "His full name was Tysul ap Corun ap Ceredig ap Cunedda, and Carannog was his brother. His grandfather Ceredig was the king who gave his name to the kingdom of Ceredigion, and Tysul was a cousin of Dewi Sant, another of Ceredig’s grandsons, through his son Sant.[[cite:g62-lbs-tyssul,g62-lbs-carannog]]",
         "## Llandysul on the Teifi",
-        "In his own country of Ceredigion, Tysul is remembered in the church of Llandysul, which dates from the thirteenth century.[[cite:ps-tysul-wiki,ps-tysul-cy]]",
+        "In his own country of Ceredigion, Tysul is remembered in the church of Llandysul by the River Teifi, which dates from the thirteenth to the fifteenth centuries; its tall tower is said to be of the thirteenth.[[cite:g62-cadw-llandysul,g62-lbs-tyssul]]",
         "## The church on the hillside",
         "Far to the north-east, near Montgomery, his old church stood on a hillside south-east of the village of Llandyssil. Its remains still lie within a roughly round graveyard that is in use to this day. The old church was famed for its timber belfry, and when a new church was built on the other side of the village in 1863–6, the people strongly opposed its pulling down. Only its south porch survives, and a memorial window of 1902 in Montgomery church shows Tysul as a bishop holding the old church in his hands.[[cite:g62-cadw-oldtyssil,g62-lbs-tyssul]]",
         "## His feast",
@@ -937,7 +937,7 @@ LONG["tysul"] = dict(
         "## O dŷ Ceredig",
         "Ei enw llawn oedd Tysul ap Corun ap Ceredig ap Cunedda, ac roedd Carannog yn frawd iddo. Ei daid Ceredig oedd y brenin a roddodd ei enw i deyrnas Ceredigion, ac roedd Tysul yn gefnder i Ddewi Sant, ŵyr arall i Geredig, drwy ei fab Sant.[[cite:g62-lbs-tyssul,g62-lbs-carannog]]",
         "## Llandysul ar lan Teifi",
-        "Yn ei wlad ei hun, Ceredigion, cofir Tysul yn eglwys Llandysul, sy’n dyddio o’r drydedd ganrif ar ddeg.[[cite:ps-tysul-wiki,ps-tysul-cy]]",
+        "Yn ei wlad ei hun, Ceredigion, cofir Tysul yn eglwys Llandysul ger afon Teifi, sy’n dyddio o’r drydedd ganrif ar ddeg i’r bymthegfed; dywedir bod ei thŵr tal o’r drydedd ganrif ar ddeg.[[cite:g62-cadw-llandysul,g62-lbs-tyssul]]",
         "## Yr eglwys ar y llethr",
         "Ymhell i’r gogledd-ddwyrain, ger Trefaldwyn, safai ei hen eglwys ar lechwedd i’r de-ddwyrain o bentref Llandysul. Mae ei holion yn gorwedd o hyd o fewn mynwent fras gron a ddefnyddir hyd heddiw. Roedd yr hen eglwys yn enwog am ei chlochdy pren, a phan godwyd eglwys newydd yr ochr arall i’r pentref yn 1863–6, roedd y bobl yn gryf yn erbyn ei thynnu i lawr. Dim ond ei phorth deheuol sydd wedi goroesi, ac mae ffenestr goffa o 1902 yn eglwys Trefaldwyn yn dangos Tysul yn esgob yn dal yr hen eglwys yn ei ddwylo.[[cite:g62-cadw-oldtyssil,g62-lbs-tyssul]]",
         "## Ei ŵyl",

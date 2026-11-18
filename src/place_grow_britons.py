@@ -100,14 +100,14 @@ GROW["castellhenllys"] = dict(en=[
     "## The people of Dyfed",
     "The Demetae lived in the south-west, in a land roughly the same as the later Dyfed, and their name lives on in it: Demetia, wrote Thomas Morgan in 1887, is simply Dyfed in Latin. The old province took in Pembrokeshire, Carmarthenshire and Cardiganshire, and in Morgan’s day the old people of Pembrokeshire still called their county Dyfed. The Greek geographer Ptolemy names two towns of the Demetae, Moridunum, now Carmarthen, and Luentinum, at the gold mines of Dolaucothi.[[cite:g09-morgan-handbook,g31-lloyd-tribes,g40-lloyd1,g72-rb-demetae]]",
     "## Many small forts",
-    "Hillforts are very many in the south-west of Wales, but most are small like Castell Henllys, under 1.2 hectares. In 2018 a chariot burial, the first ever found in southern Britain, came to light at Llanstadwell, also in Pembrokeshire, from the second half of the first century AD.[[cite:pg-prewales-bi-wiki]]",
+    "Castell Henllys is a small fort, an oval of about half a hectare. In 2018 another small fort, of 0.9 hectares, was found at Jordanston, Llanstadwell, also in Pembrokeshire, and in 2019 a chariot burial was dug beside it, the first ever found in Wales and southern Britain, from the second half of the first century AD.[[cite:henllys-atlas,g72-coflein-jordanston,g72-mw-chariot]]",
 ], cy=[
     "## Cerrig ffon dafl a cherrig miniog",
     "Y tu ôl i’r rhagfur cafodd y cloddwyr storfa o filoedd o gerrig ffon dafl, yn barod i’r amddiffynwyr. Disodlwyd y rhes o feini miniog unionsyth y tu allan i’r porth, fel un yng Ngharn Alw, gan y clawdd a’r ffos tua 300 CC. Daeth adroddiad llawn cyntaf Harold Mytum ar y cloddio allan yn 2013, ac mae’r ganolfan yn cael ei rhedeg gydag Archaeoleg Cambria a Phrifysgol Efrog.[[cite:lp-henllys-coflein]]",
     "## Pobl Dyfed",
     "Roedd y Demetae yn byw yn y de-orllewin, mewn gwlad debyg i’r Dyfed ddiweddarach, ac mae eu henw’n parhau ynddi: Dyfed yn Lladin yw Demetia, meddai Thomas Morgan yn 1887. Roedd yr hen dalaith yn cynnwys Sir Benfro, Sir Gaerfyrddin a Sir Aberteifi, ac yn nyddiau Morgan roedd hen bobl Sir Benfro’n dal i alw eu sir yn Ddyfed. Mae’r daearyddwr Groegaidd Ptolemi’n enwi dwy o drefi’r Demetae, Moridunum, sef Caerfyrddin heddiw, a Luentinum, wrth fwyngloddiau aur Dolaucothi.[[cite:g09-morgan-handbook,g31-lloyd-tribes,g40-lloyd1,g72-rb-demetae]]",
     "## Llawer o gaerau bach",
-    "Mae bryngaerau’n niferus iawn yn ne-orllewin Cymru, ond mae’r rhan fwyaf yn fach fel Castell Henllys, dan 1.2 hectar. Yn 2018 daeth claddedigaeth cerbyd, y gyntaf erioed a gafwyd yn ne Prydain, i’r golwg yn Llanstadwell, hefyd yn Sir Benfro, o ail hanner y ganrif gyntaf OC.[[cite:pg-prewales-bi-wiki]]",
+    "Caer fach yw Castell Henllys, hirgrwn o tua hanner hectar. Yn 2018 cafwyd caer fach arall, o 0.9 hectar, yn Jordanston, Llanstadwell, hefyd yn Sir Benfro, ac yn 2019 cloddiwyd claddedigaeth cerbyd wrth ei hymyl, y gyntaf a gafwyd erioed yng Nghymru a de Prydain, o ail hanner y ganrif gyntaf OC.[[cite:henllys-atlas,g72-coflein-jordanston,g72-mw-chariot]]",
 ])
 
 GROW["llanmelin"] = dict(en=[
@@ -130,44 +130,44 @@ GROW["caerytwr"] = dict(en=[
     "## The roof of Môn",
     "Holyhead Mountain, Mynydd Twr in Welsh, rises to about 220 metres, the highest point in the whole county of Môn. It lies about two miles west of the town and falls steeply to the Irish Sea on two sides. Its top is rocky quartzite, its slopes are covered in heather, and on a clear day the Wicklow Mountains of Ireland can be seen across the water.[[cite:pg-holyheadmtn-wiki]]",
     "## Stone for the breakwater",
-    "The mountain gave the stone for Holyhead’s great breakwater. About seven million tons were quarried from its north-east side to build it, and at nearly two and a half kilometres it is the longest breakwater in Britain. A brickworks on the mountain, which closed in 1973, made special bricks for it.[[cite:pg-holyheadmtn-wiki]]",
+    "The mountain gave the stone for Holyhead’s great breakwater. More than seven million tonnes of quartz rubble came down from it on a railway built for the work, which began in 1848 and was finished in 1873; at 2.4 kilometres it is the longest pier in the British Isles.[[cite:g72-cadw-breakwater]]",
     "## The hammer fighters",
     "The fort’s builders lived in the days before Rome, and in Roman times the Ordovices, whose name means the hammer-men, held the uplands of mid Wales. In AD 78 Agricola crushed them in their hills and crossed the strait to Môn, which was given up to him. Their memory lives on in the rocks themselves: in 1879 the geologist Charles Lapworth named the Ordovician period of the earth’s history after them, a people renowned for their resistance to Rome.[[cite:g31-lloyd-tribes,g37-lloyd-conquest,g31-ucmp-ordovician]]",
     "## Forts of Môn",
     "Caer y Twr is one of the great hillforts of the Iron Age, which began in Wales around 800 BC: more than six hundred Welsh hills are still crowned with such enclosures of earth and stone, all raised by hand. This one is large, about 6.8 hectares, its wall still 4.3 metres wide at the base, and on its highest point stood a tower, used in Roman times, perhaps a watchtower linked with the fort of Caer Gybi on the cliffs below.[[cite:g02-cadw-prehistoric,lp-caerytwr-coflein,g37-cadw-caergybi]]",
     "## Seabirds and seals",
-    "Below the fort the cliffs run round to South Stack, where puffins, stonechats and oystercatchers nest, and grey seals swim offshore in summer.[[cite:pg-holyheadmtn-wiki]]",
+    "Below the fort the cliffs run round to South Stack, where guillemots, razorbills and puffins breed in spring and the rare chough flies along the cliffs all year.[[cite:g72-rspb-southstack]]",
 ], cy=[
     "## To Môn",
     "Mae Mynydd Twr yn codi i tua 220 metr, man uchaf sir Fôn gyfan. Mae tua dwy filltir i’r gorllewin o’r dref ac yn disgyn yn serth i Fôr Iwerddon ar ddwy ochr. Cwartsit creigiog yw ei gopa, mae grug dros ei lethrau, ac ar ddiwrnod clir gellir gweld Mynyddoedd Wicklow yn Iwerddon dros y dŵr.[[cite:pg-holyheadmtn-wiki]]",
     "## Cerrig i’r morglawdd",
-    "Y mynydd a roddodd y cerrig i forglawdd mawr Caergybi. Chwarelwyd tua saith miliwn tunnell o’i ochr ogledd-ddwyreiniol i’w godi, ac yn bron i ddau gilometr a hanner o hyd dyma’r morglawdd hiraf ym Mhrydain. Gwnaeth gwaith brics ar y mynydd, a gaeodd yn 1973, frics arbennig ar ei gyfer.[[cite:pg-holyheadmtn-wiki]]",
+    "Y mynydd a roddodd y cerrig i forglawdd mawr Caergybi. Daeth dros saith miliwn tunnell o rwbel cwarts i lawr ohono ar reilffordd a godwyd i’r gwaith, a ddechreuodd yn 1848 ac a orffennwyd yn 1873; yn 2.4 cilometr dyma’r pier hiraf yn Ynysoedd Prydain.[[cite:g72-cadw-breakwater]]",
     "## Yr ymladdwyr â morthwylion",
     "Roedd adeiladwyr y gaer yn byw yn y dyddiau cyn Rhufain, ac yn oes y Rhufeiniaid roedd yr Ordoficiaid, y mae eu henw’n golygu gwŷr y morthwyl, yn dal ucheldir canolbarth Cymru. Yn OC 78 trechodd Agricola hwy yn eu bryniau a chroesi’r culfor i Fôn, ac ildiwyd yr ynys iddo. Mae eu cof yn byw yn y creigiau eu hunain: yn 1879 enwodd y daearegwr Charles Lapworth gyfnod Ordofigaidd hanes y ddaear ar eu hôl, pobl a oedd yn enwog am wrthsefyll Rhufain.[[cite:g31-lloyd-tribes,g37-lloyd-conquest,g31-ucmp-ordovician]]",
     "## Caerau Môn",
     "Mae Caer y Twr yn un o fryngaerau mawr Oes yr Haearn, a ddechreuodd yng Nghymru tua 800 CC: mae dros chwe chant o fryniau Cymru’n dal i gael eu coroni gan glostiroedd fel hyn o bridd a cherrig, pob un wedi’i godi â llaw. Mae hon yn fawr, tua 6.8 hectar, a’i mur yn dal yn 4.3 metr o led wrth ei sail, ac ar ei man uchaf safai tŵr, a ddefnyddiwyd yn oes y Rhufeiniaid, gwylfa efallai a oedd yn gysylltiedig â chaer Caer Gybi ar y clogwyni islaw.[[cite:g02-cadw-prehistoric,lp-caerytwr-coflein,g37-cadw-caergybi]]",
     "## Adar y môr a morloi",
-    "Islaw’r gaer mae’r clogwyni’n mynd ymlaen at Ynys Lawd, lle mae palod, clochdaroedd y cerrig a phiod y môr yn nythu, a morloi llwyd yn nofio oddi ar y lan yn yr haf.[[cite:pg-holyheadmtn-wiki]]",
+    "Islaw’r gaer mae’r clogwyni’n mynd ymlaen at Ynys Lawd, lle mae heligogod, llursod a phalod yn nythu yn y gwanwyn a’r frân goesgoch brin yn hedfan ar hyd y clogwyni drwy’r flwyddyn.[[cite:g72-rspb-southstack]]",
 ])
 
 GROW["tymawr"] = dict(en=[
     "## Thousands of years on the mountain",
-    "The huts at the foot of Holyhead Mountain keep traces of the walls of their fields, and standing stones rise nearby. Finds here show people on this spot from the Middle Stone Age, through the New Stone Age and the Bronze Age, and on into the Iron Age. The mountain above them, about 220 metres high, is the highest point in all of Môn.[[cite:pg-holyheadmtn-wiki]]",
+    "About twenty of perhaps fifty buildings survive at the foot of Holyhead Mountain, mostly round hut foundations, some with stone benches and basins inside. Roman coins and pottery found here once made people think them Roman, but they are much older, a farming settlement used for many generations, and the Bronze Age standing stones of Penrhosfeilw stand a little over a mile away.[[cite:g72-cadw-holyheadvillage,lp-tymawr-coflein]]",
     "## Houses of stone",
     "The settlement here once had perhaps fifty buildings, round houses of stone mostly six to ten metres across, with walled yards and terraces, and radiocarbon dates show people living here from the middle of the first millennium BC, on into Roman times. Din Llugwy, on the east coast of Môn, is another fine example: a farming village of round huts and rectangular buildings inside a thick stone wall, lived in during the late Roman period and perhaps since the Iron Age.[[cite:lp-tymawr-coflein,g25-cadw-dinllugwy]]",
     "## South Stack",
     "Below the village stands South Stack lighthouse, on a rock cut off from Holy Island by thirty metres of surging sea. A light was first asked for in 1665, but its lamp was first lit on 9 February 1809. Designed by Daniel Alexander for Trinity House, its tower is 28 metres tall, and its light, 60 metres above high water, reaches 24 nautical miles, flashing every ten seconds. Its keepers were withdrawn in 1984, and it is now watched over from Trinity House’s centre at Harwich.[[cite:g23-trinity-southstack]]",
     "## Stanley of Penrhos",
-    "William Owen Stanley, who first dug the huts, is remembered in Holyhead’s church of St Cybi. A chapel designed by Sir Gilbert Scott was added there for him in 1897, with a life-size figure of him in marble by Hamo Thornycroft.[[cite:pg-cybichurch-wiki]]",
+    "William Owen Stanley is remembered in Holyhead’s church of St Cybi, which stands inside the walls of a Roman fort. A south chapel was added there in 1896–97 to hold his monument, a white marble effigy between two angels by Hamo Thornycroft.[[cite:g72-cadw-cybi,g72-coflein-cybi]]",
 ], cy=[
     "## Miloedd o flynyddoedd ar y mynydd",
-    "Mae’r cytiau wrth droed Mynydd Twr yn cadw olion waliau eu caeau, ac mae meini hirion yn codi gerllaw. Mae’r darganfyddiadau yma’n dangos pobl ar y fan hon o Oes Ganol y Cerrig, drwy Oes Newydd y Cerrig a’r Oes Efydd, ac ymlaen i Oes yr Haearn. Y mynydd uwch eu pennau, tua 220 metr o uchder, yw’r man uchaf ym Môn i gyd.[[cite:pg-holyheadmtn-wiki]]",
+    "Mae tua ugain o efallai hanner cant o adeiladau wedi goroesi wrth droed Mynydd Twr, sylfeini cytiau crwn yn bennaf, rhai â meinciau a basnau carreg y tu mewn. Gwnaeth darnau arian a chrochenwaith Rhufeinig a gafwyd yma i bobl feddwl unwaith mai Rhufeinig oeddent, ond maent yn llawer hŷn, anheddiad ffermio a ddefnyddiwyd am genedlaethau lawer, ac mae meini hirion Penrhosfeilw o’r Oes Efydd ychydig dros filltir i ffwrdd.[[cite:g72-cadw-holyheadvillage,lp-tymawr-coflein]]",
     "## Tai o garreg",
     "Efallai fod gan yr anheddiad hwn hanner cant o adeiladau ar un adeg, tai crynion o garreg rhwng chwech a deg metr ar draws gan mwyaf, â buarthau caeedig a therasau, ac mae dyddiadau radiocarbon yn dangos pobl yn byw yma o ganol y mileniwm cyntaf CC, ymlaen i oes y Rhufeiniaid. Mae Din Llugwy, ar arfordir dwyreiniol Môn, yn enghraifft wych arall: pentref ffermio o gytiau crynion ac adeiladau hirsgwar o fewn mur carreg trwchus, y bu pobl yn byw ynddo yn y cyfnod Rhufeinig hwyr ac efallai ers Oes yr Haearn.[[cite:lp-tymawr-coflein,g25-cadw-dinllugwy]]",
     "## Ynys Lawd",
     "Islaw’r pentref saif goleudy Ynys Lawd, ar graig a dorrwyd oddi wrth Ynys Gybi gan ddeg metr ar hugain o fôr cythryblus. Gofynnwyd am olau yma gyntaf yn 1665, ond goleuwyd ei lamp gyntaf ar 9 Chwefror 1809. Wedi’i gynllunio gan Daniel Alexander i Trinity House, mae ei dŵr yn 28 metr o uchder, ac mae ei olau, 60 metr uwchben y penllanw, yn cyrraedd 24 milltir fôr, gan fflachio bob deg eiliad. Tynnwyd ei geidwaid yn ôl yn 1984, ac mae’n cael ei wylio bellach o ganolfan Trinity House yn Harwich.[[cite:g23-trinity-southstack]]",
     "## Stanley o Benrhos",
-    "Mae William Owen Stanley, a gloddiodd y cytiau gyntaf, yn cael ei gofio yn eglwys Sant Cybi yng Nghaergybi. Ychwanegwyd capel wedi’i gynllunio gan Syr Gilbert Scott yno iddo yn 1897, â cherflun marmor maint llawn ohono gan Hamo Thornycroft.[[cite:pg-cybichurch-wiki]]",
+    "Mae William Owen Stanley yn cael ei gofio yn eglwys Sant Cybi yng Nghaergybi, sy’n sefyll o fewn muriau caer Rufeinig. Ychwanegwyd capel deheuol yno yn 1896–97 i ddal ei gofeb, delw farmor wen rhwng dau angel gan Hamo Thornycroft.[[cite:g72-cadw-cybi,g72-coflein-cybi]]",
 ])
 
 GROW["caerdrewyn"] = dict(en=[

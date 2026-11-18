@@ -132,7 +132,7 @@ LONG["trefeca"] = dict(
         "## The colleges",
         "In 1768 the Countess of Huntingdon opened a college for preachers at Trefeca, and John Wesley came to Trefeca in 1769. In 1842 the Calvinistic Methodists opened a college in Harris’s old home, and the college built the present chapel.[[cite:g12-cadw-trefecaisaf,pv-harris-dwb,g12-cadw-trefeca]]",
         "## Visiting",
-        "Coleg Trefeca is today a centre of the Presbyterian Church of Wales, with the Howell Harris Museum, open by appointment. Harris lies by the altar of Talgarth church, where some 20,000 people are said to have come to his funeral in 1773.[[cite:rv-trefeca-wiki,pv-harris-cy,rv-harris-wiki]]",
+        "Coleg Trefeca is today the lay training centre of the Presbyterian Church of Wales, with a museum on the site. Harris died on 21 July 1773 and lies by the altar rails of Talgarth church, and a letter from Trefeca says that not fewer than twenty thousand people came to his burial.[[cite:g12-cadw-trefeca,pv-harris-dwb,g61-morgan-harris-funeral]]",
     ],
     cy=[
         "Saif Trefeca wrth droed y Mynydd Du, ger Talgarth. Yma y ganed ac y bu byw Howel Harris, y pregethwr teithiol cyntaf yng Nghymru, ac yma yn 1752 y casglodd Deulu Trefeca, cymuned Gristnogol o ffermwyr, crefftwyr ac argraffwyr.[[cite:g02-trefeca,pv-harris-dwb,g61-morgan-harris,g12-cadw-trefeca]]",
@@ -151,7 +151,7 @@ LONG["trefeca"] = dict(
         "## Y colegau",
         "Yn 1768 agorodd Iarlles Huntingdon goleg i bregethwyr yn Nhrefeca, a daeth John Wesley i Drefeca yn 1769. Yn 1842 agorodd y Methodistiaid Calfinaidd goleg yn hen gartref Harris, a’r coleg a gododd y capel presennol.[[cite:g12-cadw-trefecaisaf,pv-harris-dwb,g12-cadw-trefeca]]",
         "## Ymweld",
-        "Heddiw mae Coleg Trefeca yn ganolfan i Eglwys Bresbyteraidd Cymru, ag Amgueddfa Howel Harris, ar agor drwy apwyntiad. Mae Harris yn gorwedd wrth allor eglwys Talgarth, lle dywedir i tua 20,000 o bobl ddod i’w angladd yn 1773.[[cite:rv-trefeca-wiki,pv-harris-cy,rv-harris-wiki]]",
+        "Heddiw Coleg Trefeca yw canolfan hyfforddi lleygwyr Eglwys Bresbyteraidd Cymru, ag amgueddfa ar y safle. Bu farw Harris ar 21 Gorffennaf 1773 ac mae’n gorwedd wrth reiliau allor eglwys Talgarth, a dywed llythyr o Drefeca fod dim llai nag ugain mil o bobl wedi dod i’w gladdu.[[cite:g12-cadw-trefeca,pv-harris-dwb,g61-morgan-harris-funeral]]",
     ],
 )
 
@@ -177,7 +177,7 @@ LONG["llangeitho"] = dict(
         "## The chapel at Llangeitho",
         "In 1760 a chapel of clom and thatch was built for Rowland in the village, and it became known throughout Wales; a larger chapel followed in 1764, when he lost his curacy, and the present Capel Gwynfil in 1813–15. As early as 1743 George Whitefield wrote that he had seen perhaps ten thousand there at seven in the morning.[[cite:g06-cadw-lb-gwynfil,ag-lb-rowland,g06-tci-1762]]",
         "## Leaping for joy",
-        "The strongest revival came in 1762, with rejoicing, dancing and leaping for joy, and William Williams Pantycelyn wrote in its defence. Among those turned by Rowland’s preaching was the young Thomas Charles of Bala.[[cite:lp-llangeitho-wiki,pv-charles-wiki]]",
+        "The strongest revival came in 1762, with singing, rejoicing and leaping for joy, and William Williams Pantycelyn wrote in its defence. Rowland’s influence reached the young Thomas Charles of Bala, whom he called ‘the Lord’s gift to the North’ in 1785.[[cite:g06-tci-1762,g78-james-giftnorth,pv-charles-dwb]]",
         "## Visiting",
         "Rowland lies in the village, and in front of Capel Gwynfil stands his marble statue of 1883 by Edward Griffiths of Chester. Nearby is the mansion of Cwrt Mawr, where J. H. Davies gathered the Cwrtmawr Manuscripts, now in the National Library of Wales.[[cite:lp-llangeitho-cy,ag-lb-rowland]]",
     ],
@@ -195,7 +195,7 @@ LONG["llangeitho"] = dict(
         "## Y capel yn Llangeitho",
         "Yn 1760 codwyd capel o glom a gwellt i Rowland yn y pentref, a daeth yn adnabyddus drwy Gymru; dilynodd capel mwy yn 1764, pan gollodd ei guradiaeth, a Chapel Gwynfil presennol yn 1813–15. Mor gynnar ag 1743 ysgrifennodd George Whitefield iddo weld efallai ddeng mil yno am saith o’r gloch y bore.[[cite:g06-cadw-lb-gwynfil,ag-lb-rowland,g06-tci-1762]]",
         "## Neidio o lawenydd",
-        "Daeth y diwygiad cryfaf yn 1762, â gorfoleddu, dawnsio a neidio o lawenydd, ac ysgrifennodd William Williams Pantycelyn i’w amddiffyn. Ymhlith y rhai a drowyd gan bregethu Rowland roedd y Thomas Charles ifanc o’r Bala.[[cite:lp-llangeitho-wiki,pv-charles-wiki]]",
+        "Daeth y diwygiad cryfaf yn 1762, â chanu, gorfoleddu a neidio o lawenydd, ac ysgrifennodd William Williams Pantycelyn i’w amddiffyn. Cyrhaeddodd dylanwad Rowland y Thomas Charles ifanc o’r Bala, a alwodd yn ‘rhodd yr Arglwydd i’r Gogledd’ yn 1785.[[cite:g06-tci-1762,g78-james-giftnorth,pv-charles-dwb]]",
         "## Ymweld",
         "Mae Rowland yn gorwedd yn y pentref, ac o flaen Capel Gwynfil saif ei gerflun marmor o 1883 gan Edward Griffiths o Gaer. Gerllaw mae plasdy’r Cwrt Mawr, lle casglodd J. H. Davies Lawysgrifau Cwrtmawr, sydd bellach yn Llyfrgell Genedlaethol Cymru.[[cite:lp-llangeitho-cy,ag-lb-rowland]]",
     ],

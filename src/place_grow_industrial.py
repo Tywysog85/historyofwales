@@ -38,16 +38,16 @@ GROW["merthyr"] = dict(en=[
     "## A Welsh-speaking town",
     "In 1801 Merthyr, with some 7,000 people, was the largest town in Wales, and it stayed the largest until about 1860, though it lacked even piped water and toilets.[[cite:te-rhyd-museum,g09-mw-rhydycar]]",
     "## After the iron",
-    "In October 1948 Hoover opened its washing machine factory at Pentrebach with 350 workers, and by the middle of the 1970s it gave work to nearly 5,000.[[cite:pg-merthyrtown-wiki]]",
+    "On 12 October 1948 Hoover opened its washing machine factory at Pentrebach, a great step towards new kinds of work in the valley after the long unemployment that followed the fall of the iron industry.[[cite:g72-pcw-hoover]]",
     "## Viaducts, boxers and the Martyrs",
-    "The Cefn Coed viaduct, the third largest in Wales, carries the Taff Trail on its way between Cardiff and Brecon. Among the people of Merthyr are the boxers Howard Winstone and Johnny Owen and the designer Laura Ashley, who was born here, and the town’s football club, the Martyrs, plays at Penydarren Park.[[cite:pg-merthyrtown-wiki]]",
+    "The Cefn Coed viaduct, fifteen arches on a curve, 235 metres long and built in 1866, now carries the Taff Trail. Among the people of Merthyr are the boxers Howard Winstone and Johnny Owen, and the designer Laura Ashley was born in Dowlais.[[cite:g72-coflein-cefnviaduct,g72-cadw-cefnviaduct,g15-bbc-winstone,g72-dwb-johnnyowen,g56-dwb-lashley]]",
 ], cy=[
     "## Tref Gymraeg ei hiaith",
     "Yn 1801 Merthyr, gyda rhyw 7,000 o bobl, oedd y dref fwyaf yng Nghymru, ac arhosodd felly hyd tua 1860, er nad oedd ganddi hyd yn oed ddŵr pibell na thoiledau.[[cite:te-rhyd-museum,g09-mw-rhydycar]]",
     "## Wedi’r haearn",
-    "Yn Hydref 1948 agorodd Hoover ei ffatri peiriannau golchi ym Mhentre-bach gyda 350 o weithwyr, ac erbyn canol y 1970au rhoddai waith i bron 5,000.[[cite:pg-merthyrtown-wiki]]",
+    "Ar 12 Hydref 1948 agorodd Hoover ei ffatri peiriannau golchi ym Mhentre-bach, cam mawr tuag at waith o fathau newydd yn y cwm wedi’r diweithdra hir a ddilynodd gwymp y diwydiant haearn.[[cite:g72-pcw-hoover]]",
     "## Traphontydd, paffwyr a’r Merthyron",
-    "Mae traphont Cefn Coed, y drydedd fwyaf yng Nghymru, yn cario Llwybr Taf ar ei ffordd rhwng Caerdydd ac Aberhonddu. Ymhlith pobl Merthyr mae’r paffwyr Howard Winstone a Johnny Owen a’r dylunydd Laura Ashley, a aned yma, ac mae clwb pêl-droed y dref, y Merthyron, yn chwarae ar Barc Penydarren.[[cite:pg-merthyrtown-wiki]]",
+    "Mae traphont Cefn Coed, pymtheg bwa ar dro, 235 metr o hyd ac a godwyd yn 1866, yn cario Llwybr Taf heddiw. Ymhlith pobl Merthyr mae’r paffwyr Howard Winstone a Johnny Owen, a ganed y dylunydd Laura Ashley yn Nowlais.[[cite:g72-coflein-cefnviaduct,g72-cadw-cefnviaduct,g15-bbc-winstone,g72-dwb-johnnyowen,g56-dwb-lashley]]",
 ])
 
 CITES["pg-blaenavontown-wiki"] = wp("Blaenavon", "Blaenavon",
@@ -62,7 +62,7 @@ GROW["blaenavon"] = dict(en=[
     "## A school in a brother’s memory",
     "Thomas Hill and Samuel Hopkins built St Peter’s Church in 1804 and gave it to the parish, and Thomas Hill lies in a vault beside it. Beside the church stand the school buildings, in the same mock-Gothic style, built and endowed in 1816 in memory of Samuel Hopkins for the education of the ironworkers.[[cite:g09-cadw-stpeter,g72-ggat-blaenavon]]",
     "## Books and rugby",
-    "In 2003 Blaenafon became the second book town of Wales, after Hay-on-Wye. Rugby players born here include Terry Cobner and Ken Jones, who was an Olympic athlete as well, and the town’s clubs include Blaenavon RFC and Forgeside RFC.[[cite:pg-blaenavontown-wiki]]",
+    "In 2003 Blaenafon became a book town, following Hay-on-Wye. Among the rugby players born here was Ken Jones, who began with his local side and was an Olympic athlete as well, winning silver in the relay in 1948.[[cite:g72-bbc-booktown,g09-bbc-kenjones,g15-whof-kenjones]]",
     "## The railway on the hill",
     "The volunteer-run Pontypool and Blaenavon Railway sets out from Furnace Sidings and calls at Big Pit Halt and at the Whistle Inn halt at Garn yr Erw. The town’s High Level station had closed in 1941, and the last train left Blaenafon Low Level in April 1962.[[cite:pg-blaenavontown-wiki]]",
 ], cy=[
@@ -73,7 +73,7 @@ GROW["blaenavon"] = dict(en=[
     "## Ysgol er cof am frawd",
     "Cododd Thomas Hill a Samuel Hopkins Eglwys Sant Pedr yn 1804 a’i rhoi i’r plwyf, ac mae Thomas Hill yn gorwedd mewn claddgell wrth ei hochr. Wrth ymyl yr eglwys saif adeiladau’r ysgol, yn yr un arddull Gothig ffug, a godwyd ac a waddolwyd yn 1816 er cof am Samuel Hopkins i addysgu’r gweithwyr haearn.[[cite:g09-cadw-stpeter,g72-ggat-blaenavon]]",
     "## Llyfrau a rygbi",
-    "Yn 2003 daeth Blaenafon yn ail dref lyfrau Cymru, ar ôl y Gelli Gandryll. Ymhlith y chwaraewyr rygbi a aned yma mae Terry Cobner a Ken Jones, a oedd hefyd yn athletwr Olympaidd, ac mae clybiau’r dref yn cynnwys Blaenafon a Forgeside.[[cite:pg-blaenavontown-wiki]]",
+    "Yn 2003 daeth Blaenafon yn dref lyfrau, gan ddilyn y Gelli Gandryll. Ymhlith y chwaraewyr rygbi a aned yma roedd Ken Jones, a ddechreuodd gyda’r tîm lleol ac a oedd hefyd yn athletwr Olympaidd, gan ennill arian yn y ras gyfnewid yn 1948.[[cite:g72-bbc-booktown,g09-bbc-kenjones,g15-whof-kenjones]]",
     "## Y rheilffordd ar y bryn",
     "Mae Rheilffordd Pont-y-pŵl a Blaenafon, a redir gan wirfoddolwyr, yn cychwyn o Furnace Sidings ac yn galw yn Arhosfa’r Pwll Mawr ac yn arhosfa’r Whistle Inn yng Ngarn yr Erw. Roedd gorsaf High Level y dref wedi cau yn 1941, a gadawodd y trên olaf Blaenafon Low Level yn Ebrill 1962.[[cite:pg-blaenavontown-wiki]]",
 ])
@@ -145,14 +145,14 @@ CITES["pg-blackbook-wiki"] = wp("Black Book of Carmarthen", "Black_Book_of_Carma
 
 GROW["library"] = dict(en=[
     "## Robert Vaughan’s Hengwrt",
-    "The heart of the Peniarth manuscripts was gathered by Robert Vaughan of Hengwrt, near Dolgellau, who lived from about 1592 to 1667. In the 19th century the collection was kept at Peniarth, near Llanegryn; William Watkin Edward Wynne inherited it in 1859, and in 1898 it was sold to Sir John Williams.[[cite:pg-peniarth-wiki,pg-blackbook-wiki]]",
+    "The heart of the Peniarth manuscripts was gathered by Robert Vaughan of Hengwrt, near Dolgellau, who lived from about 1592 to 1667. The collection stayed at Hengwrt until 1859, when it passed by will to William Watkin Edward Wynne of Peniarth, and Sir John Williams’s purchase of the Hengwrt-Peniarth library helped bring the National Library to Aberystwyth.[[cite:g72-dwb-rvaughan,nlw-black]]",
     "Its treasures include Peniarth MS 6, of the second half of the thirteenth century, which holds the earliest fragments of Branwen and Manawydan from the Four Branches of the Mabinogi, and the Book of Taliesin, copied by a single scribe in the first half of the fourteenth century.[[cite:nlw-pen6,nlw-taliesin]]",
     "## Peniarth Manuscript 1",
     "The Black Book of Carmarthen is numbered Peniarth MS 1. It is thought to be the work of a single scribe writing at different times of his life before and about 1250, which makes it one of the earliest surviving manuscripts written wholly in Welsh, on 54 leaves of vellum only 17 by 12.5 centimetres. Its name comes from the colour of its binding and from the Priory of St John at Carmarthen.[[cite:g03-nlw-black,g05-bbc-black2015]]",
     "Sir John Price found it with the treasurer of St Davids Cathedral. It is the first Welsh text to name Arthur and Myrddin, and among its poems are Englynion y Beddau, the Stanzas of the Graves. In 2015 Professor Paul Russell and Myriah Williams of Cambridge used ultraviolet light to bring back writing and drawings erased from its margins in the sixteenth century, among them two faces and a page of medieval Welsh verse not seen before.[[cite:nlw-black,g05-bbc-black2015,g28-bb-beddau]]",
 ], cy=[
     "## Hengwrt Robert Vaughan",
-    "Casglwyd calon llawysgrifau Peniarth gan Robert Vaughan o Hengwrt, ger Dolgellau, a fu fyw o tua 1592 hyd 1667. Yn y 19eg ganrif cedwid y casgliad ym Mheniarth, ger Llanegryn; etifeddodd William Watkin Edward Wynne ef yn 1859, ac yn 1898 fe’i gwerthwyd i Syr John Williams.[[cite:pg-peniarth-wiki,pg-blackbook-wiki]]",
+    "Casglwyd calon llawysgrifau Peniarth gan Robert Vaughan o Hengwrt, ger Dolgellau, a fu fyw o tua 1592 hyd 1667. Arhosodd y casgliad yn Hengwrt hyd 1859, pan aeth trwy ewyllys i William Watkin Edward Wynne o Beniarth, a bu pryniant Syr John Williams o lyfrgell Hengwrt-Peniarth yn help i ddod â’r Llyfrgell Genedlaethol i Aberystwyth.[[cite:g72-dwb-rvaughan,nlw-black]]",
     "Ymhlith ei thrysorau mae Llawysgrif Peniarth 6, o ail hanner y drydedd ganrif ar ddeg, sy’n cynnwys y darnau cynharaf o Branwen a Manawydan o Bedair Cainc y Mabinogi, a Llyfr Taliesin, a gopïwyd gan un ysgrifydd yn hanner cyntaf y bedwaredd ganrif ar ddeg.[[cite:nlw-pen6,nlw-taliesin]]",
     "## Llawysgrif Peniarth 1",
     "Llawysgrif Peniarth 1 yw Llyfr Du Caerfyrddin. Credir mai gwaith un ysgrifydd ydyw, yn ysgrifennu ar wahanol adegau yn ei fywyd cyn tua 1250 ac o gwmpas hynny, sy’n ei gwneud yn un o’r llawysgrifau cynharaf sydd wedi goroesi a ysgrifennwyd yn gyfan gwbl yn Gymraeg, ar 54 dalen o femrwn dim ond 17 wrth 12.5 centimetr. Daw ei enw o liw ei rwymiad ac o Briordy Sant Ioan yng Nghaerfyrddin.[[cite:g03-nlw-black,g05-bbc-black2015]]",

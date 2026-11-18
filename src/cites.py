@@ -999,7 +999,7 @@ FIRST_CITES = {
     "nicole-cooke": "g67-ncoo-site", "alun-wyn-jones": "g18-bbc-awj-retire", "jimmy-wilde": "g52-wshof-wilde,g52-bbc-wilde",
     "colin-jackson": "g60-wshof-jackson", "richard-price": "g61-mactutor-price,pv-price-dwb", "evan-james-williams": "g54-aber-ejw,pm-ejw-dwb",
     "hugh-owen-thomas": "g49-rcs-jones,g48-walesonline-hot,pi-hot-dwb", "robert-jones-surgeon": "g49-rcs-jones,g49-pmc-jones",
-    "ernest-jones": "wiki-ernestjones",
+    "ernest-jones": "g51-bpas-jones,pm-ejon-dwb",
 }
 
 from princes import CITES as _PRINCES  # noqa: E402  (the kings and princes of Wales, src/princes.py)
