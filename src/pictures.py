@@ -244,6 +244,7 @@ PAGE = {
     "books-and-authors.html": "g:place-library",
     "further-reading.html": "g:place-library",
     "online-sources.html": "g:place-library",
+    "videos.html": "g:place-caerleon",
     "documents.html": "g:trea-llywelyn-seal",
     "symbols.html": "g:trea-lovespoon",
     "play.html": "g:place-caerleon",
