@@ -151,6 +151,21 @@ BOOKS = [
               "Testunau Cymraeg Dull Gwynedd, Dull Dyfed a Dull Gwent fel yr argraffwyd hwy gan Aneurin Owen yn Ancient Laws and Institutes of Wales (Llundain: Comisiynwyr y Cofnodion Cyhoeddus, 1841), cyfrol gyntaf yr argraffiad wythplyg"),
              ("English", "Aneurin Owen’s translation, in the same volume (1841)",
               "Cyfieithiad Aneurin Owen, yn yr un gyfrol (1841)")]),
+    dict(id="red-book-histories", en="The Red Book’s histories of Troy and the Saxons", cy="Hanesion y Llyfr Coch: Troea a’r Saeson", era="medieval",
+         date="copied c. 1382–1410", dateCy="copïwyd tua 1382–1410", welshOnly=True,
+         about="book-red.html", pic="book-red.html", also=[], partEn="the whole of it", partCy="y cyfan",
+         sumEn="The shorter histories of the Red Book of Hergest in full, in its own medieval Welsh: the History of Dares and the fall of Troy, the Chronicle of the Saxons, the count of years from Gwrtheyrn to King John, and the Prophecy of the Eagle.",
+         sumCy="Hanesion byrrach Llyfr Coch Hergest yn llawn, yn ei Gymraeg canoloesol ei hun: Ystorya Dared a chwymp Troea, Brut y Saesson, cyfrif y blynyddoedd o oes Gwrtheyrn hyd y Brenin Ieuan, a Phroffwydoliaeth yr Eryr.",
+         introEn=["The Red Book of Hergest, written for Hopcyn ap Tomas of Ynysforgan near Swansea about 1400, opens with the story of Troy. Ystorya Dared is the Welsh telling of the history said to have been written by Dares the Phrygian, a Trojan who saw the war: Jason and the Argonauts, the first sack of Troy, Paris carrying Helen away, the long siege, Hector and Achilles, and the fall of the city. It stands first because the Britons counted Brutus, great-grandson of Aeneas, as their founder, so the history of Troy was the first chapter of their own.",
+                  "After the Brut of the kings and the chronicle of the princes the Red Book has two short histories of its own. Brut y Saesson, the Chronicle of the Saxons, runs from Cadwaladr the Blessed to 1382, the sixth year of Richard II, telling the kings of England beside the deeds of the Welsh princes; the Red Book holds the oldest copy of it. The second counts the years from the age of Gwrtheyrn and Arthur’s victory at Badon down to King John. To these is added the Prophecy of the Eagle, which the eagle spoke at Shaftesbury while the town was being built, as the Brut tells; the Red Book’s own copy has never been printed, so the copy here is the one the Myvyrian Archaiology printed in 1870 from a manuscript in London.",
+                  "The Welsh is printed as the Red Book has it, in its own spelling: u and v often stand for w and f, k for c, and a small word is often joined to the next (aelwit for a elwit). John Rhys and J. Gwenogvryn Evans printed the Red Book letter by letter in 1890; the scan of their book reads some letters wrongly, and these have been put right where the sense is plain. No old English translation of these pieces was ever printed, so they are given in Welsh alone."],
+         introCy=["Mae Llyfr Coch Hergest, a ysgrifennwyd i Hopcyn ap Tomas o Ynysforgan ger Abertawe tua 1400, yn agor â stori Troea. Ystorya Dared yw’r fersiwn Cymraeg o’r hanes y dywedir i Dared o Ffrygia ei ysgrifennu, gŵr o Droea a welodd y rhyfel: Iason a’r Argonawtiaid, y dinistr cyntaf ar Droea, Paris yn dwyn Helen, y gwarchae hir, Hector ac Achil, a chwymp y ddinas. Mae’n sefyll yn gyntaf am fod y Brythoniaid yn cyfrif Brutus, gorwyr Aeneas, yn sylfaenydd iddynt, felly hanes Troea oedd pennod gyntaf eu hanes eu hunain.",
+                  "Ar ôl Brut y Brenhinedd a Brut y Tywysogion mae gan y Llyfr Coch ddau hanes byr ei hun. Mae Brut y Saesson yn rhedeg o Gadwaladr Fendigaid hyd 1382, chweched flwyddyn Rhisiart II, gan adrodd brenhinoedd Lloegr wrth ochr gweithredoedd tywysogion Cymru; yn y Llyfr Coch y mae’r copi hynaf ohono. Mae’r ail yn cyfrif y blynyddoedd o oes Gwrtheyrn a buddugoliaeth Arthur ym Maddon hyd y Brenin Ieuan. Ychwanegir atynt Broffwydoliaeth yr Eryr, a lefarodd yr eryr yng Nghaer Septon tra adeiladwyd y dref, fel y dywed y Brut; ni argraffwyd copi’r Llyfr Coch ei hun erioed, felly’r copi yma yw’r un a argraffodd y Myvyrian Archaiology yn 1870 o lawysgrif yn Llundain.",
+                  "Argraffwyd y Gymraeg fel y mae yn y Llyfr Coch, yn ei orgraff ei hun: mae u a v yn aml yn sefyll am w ac f, k am c, a chysylltir gair bach yn aml â’r nesaf (aelwit am a elwit). Argraffodd John Rhys a J. Gwenogvryn Evans y Llyfr Coch lythyren wrth lythyren yn 1890; mae sgan eu llyfr yn darllen rhai llythrennau’n anghywir, a chywirwyd y rhain lle mae’r ystyr yn eglur. Ni argraffwyd hen gyfieithiad Saesneg o’r darnau hyn erioed, felly fe’u rhoddir yn Gymraeg yn unig."],
+         ed=[("Welsh", "Ystorya Dared, Brut y Saesson and ‘O oes Gwrtheyrn Gwrtheneu’ from The Text of the Bruts from the Red Book of Hergest, edited by John Rhys and J. Gwenogvryn Evans (Oxford, 1890), pp. 1–39 and 385–406",
+              "Ystorya Dared, Brut y Saesson ac ‘O oes Gwrtheyrn Gwrtheneu’ o The Text of the Bruts from the Red Book of Hergest, golygwyd gan John Rhys a J. Gwenogvryn Evans (Rhydychen, 1890), tt. 1–39 a 385–406"),
+             ("Welsh", "Proffwydoliaeth yr Eryr from The Myvyrian Archaiology of Wales (Denbigh: Thomas Gee, 1870), p. 561",
+              "Proffwydoliaeth yr Eryr o The Myvyrian Archaiology of Wales (Dinbych: Thomas Gee, 1870), t. 561")]),
 ]
 BY_ID = {b["id"]: b for b in BOOKS}
 
@@ -199,6 +214,8 @@ def read_btn(page):
         return (f'<a class="btn solid" href="{ch_href(b, c)}">{bi("Read it in full in the library: " + c["en"] + ", from " + b["en"], "Darllen yn llawn yn y llyfrgell: " + c["cy"] + ", o " + b["cy"])} →</a> ')
     href = f'library-{b["id"]}.html'
     o_en, o_cy = b.get("orig", ("Welsh", "Gymraeg"))
+    if b.get("welshOnly"):
+        return (f'<a class="btn solid" href="{href}">{bi("Read " + b["en"] + " in full, in the medieval Welsh", "Darllen " + b["cy"] + " yn llawn, yn y Gymraeg ganoloesol")} →</a> ')
     return (f'<a class="btn solid" href="{href}">{bi("Read " + b["en"] + " in full, the " + o_en + " beside the English", "Darllen " + b["cy"] + " yn llawn, y " + o_cy + " wrth ochr y Saesneg")} →</a> ')
 
 
@@ -291,9 +308,9 @@ def hub_page():
                   f'<p class="meta">{bi(b["date"], b["dateCy"])} · {bi(f"{n} parts", f"{n} rhan")} · {bi(f"{w:,} words", f"{w:,} o eiriau")}</p>'
                   f'<p>{bi(b["sumEn"], b["sumCy"])}</p></span></a>')
     intro_en = ["Here the old books of Wales are printed in full: not a summary, not a few lines, but every word, the old Welsh beside the old English translation. They come from editions printed long ago, by the scholars of the nineteenth and early twentieth centuries who first set the manuscripts in type, so they are free for everyone to read.",
-                "More books are being added: the prose of the Red Book of Hergest. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
+                "Where no old English translation was ever printed, as with the shorter histories of the Red Book of Hergest, the Welsh is given alone. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
     intro_cy = ["Yma argreffir hen lyfrau Cymru yn llawn: nid crynodeb, nid ychydig linellau, ond pob gair, yr hen Gymraeg wrth ochr yr hen gyfieithiad Saesneg. Daw’r testunau o argraffiadau a gyhoeddwyd amser maith yn ôl, gan ysgolheigion y bedwaredd ganrif ar bymtheg a dechrau’r ugeinfed a osododd y llawysgrifau mewn teip gyntaf, felly maent yn rhydd i bawb eu darllen.",
-                "Mae rhagor o lyfrau ar y ffordd: rhyddiaith Llyfr Coch Hergest. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
+                "Lle na argraffwyd hen gyfieithiad Saesneg erioed, fel gyda hanesion byrrach Llyfr Coch Hergest, rhoddir y Gymraeg ar ei phen ei hun. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
     main = (hero("medieval", f'<a href="index.html">{g["SITE"]}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 1050–1600", "tua 1050–1600",
                  "The library: the old books in full", "Y llyfrgell: yr hen lyfrau yn llawn",
                  "The old Welsh books printed whole, the Welsh of the manuscripts beside the old English translations.",
@@ -327,7 +344,8 @@ def book_page(i):
     main = (hero(b["era"], crumbs(), "book", b["date"], b["dateCy"], b["en"] + " in full", b["cy"] + " yn llawn", b["sumEn"], b["sumCy"], art="book")
             + body + contents + section(f'<div class="pager">{pager}</div>'))
     ld = {"@context": "https://schema.org", "@type": "Book", "name": b["en"], "alternateName": b["cy"], "inLanguage": ["cy", "en"], "description": b["sumEn"]}
-    return g["page"](f'library-{b["id"]}.html', f'{b["en"]} in full, {b.get("orig", ("Welsh",))[0]} and English · History of Wales', b["sumEn"], main, era=b["era"], ld=ld, active="literature.html", track=f'library:{b["id"]}')
+    langs = "in Welsh" if b.get("welshOnly") else f'{b.get("orig", ("Welsh",))[0]} and English'
+    return g["page"](f'library-{b["id"]}.html', f'{b["en"]} in full, {langs} · History of Wales', b["sumEn"], main, era=b["era"], ld=ld, active="literature.html", track=f'library:{b["id"]}')
 
 
 def _paras(ps):

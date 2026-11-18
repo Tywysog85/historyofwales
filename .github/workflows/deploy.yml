@@ -1,8 +1,9 @@
 name: Build and deploy to GitHub Pages
 
+# Since 18 Nov 2026 the site is published to Cloudflare from Ifan's PC every two hours, without GitHub Actions
+# (SKILLS.md, "Publishing without GitHub Actions"). So this workflow no longer runs on every push. The daily run keeps the
+# quiz Worker, src/added.json and IndexNow up to date; run it by hand ("Run workflow") to put the site up from GitHub.
 on:
-  push:
-    branches: [main]
   schedule:
     - cron: "15 4 * * *"   # rebuild every morning so the news feed carries the day's anniversaries
   workflow_dispatch:
@@ -137,7 +138,7 @@ jobs:
       # addresses answered.
       - name: Put the site on Cloudflare Pages
         id: cloudflare
-        if: env.CF_TOKEN != '' && github.ref == 'refs/heads/main'
+        if: env.CF_TOKEN != '' && github.ref == 'refs/heads/main' && github.event_name == 'workflow_dispatch'
         continue-on-error: true
         run: tools/cloudflare_pages.sh main
         env:

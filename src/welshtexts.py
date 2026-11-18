@@ -38,20 +38,55 @@ import welshtexts_s as _T
 import welshtexts_t as _U
 import welshtexts_u as _V
 import welshtexts_v as _W
+import welshtexts_w as _X
+import welshtexts_x as _Y
 import welshtexts_poems as _P
 
-TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS + _H.TEXTS + _I.TEXTS + _J.TEXTS + _K.TEXTS + _L.TEXTS + _M.TEXTS + _N.TEXTS + _O.TEXTS + _Q.TEXTS + _R.TEXTS + _S.TEXTS + _T.TEXTS + _U.TEXTS + _V.TEXTS + _W.TEXTS
-PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES, **_H.PAGES, **_I.PAGES, **_J.PAGES, **_K.PAGES, **_L.PAGES, **_M.PAGES, **_N.PAGES, **_O.PAGES, **_Q.PAGES, **_R.PAGES, **_S.PAGES, **_T.PAGES, **_U.PAGES, **_V.PAGES, **_W.PAGES}
-FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS, **_I.FIGS, **_J.FIGS, **_K.FIGS, **_L.FIGS, **_M.FIGS, **_N.FIGS, **_O.FIGS, **_Q.FIGS, **_R.FIGS, **_S.FIGS, **_T.FIGS, **_U.FIGS, **_V.FIGS, **_W.FIGS}
-CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES, **_I.CITES, **_J.CITES, **_K.CITES, **_L.CITES, **_M.CITES, **_N.CITES, **_O.CITES, **_Q.CITES, **_R.CITES, **_S.CITES, **_T.CITES, **_U.CITES, **_V.CITES, **_W.CITES}
-REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS, **_I.REFS, **_J.REFS, **_K.REFS, **_L.REFS, **_M.REFS, **_N.REFS, **_O.REFS, **_Q.REFS, **_R.REFS, **_S.REFS, **_T.REFS, **_U.REFS, **_V.REFS, **_W.REFS}
+TEXTS = _A.TEXTS + _B.TEXTS + _C.TEXTS + _D.TEXTS + _E.TEXTS + _F.TEXTS + _G.TEXTS + _H.TEXTS + _I.TEXTS + _J.TEXTS + _K.TEXTS + _L.TEXTS + _M.TEXTS + _N.TEXTS + _O.TEXTS + _Q.TEXTS + _R.TEXTS + _S.TEXTS + _T.TEXTS + _U.TEXTS + _V.TEXTS + _W.TEXTS + _X.TEXTS + _Y.TEXTS
+PAGES = {**_A.PAGES, **_B.PAGES, **_C.PAGES, **_D.PAGES, **_E.PAGES, **_F.PAGES, **_G.PAGES, **_H.PAGES, **_I.PAGES, **_J.PAGES, **_K.PAGES, **_L.PAGES, **_M.PAGES, **_N.PAGES, **_O.PAGES, **_Q.PAGES, **_R.PAGES, **_S.PAGES, **_T.PAGES, **_U.PAGES, **_V.PAGES, **_W.PAGES, **_X.PAGES, **_Y.PAGES}
+FIGS = {**_A.FIGS, **_B.FIGS, **_C.FIGS, **_D.FIGS, **_E.FIGS, **_F.FIGS, **_G.FIGS, **_H.FIGS, **_I.FIGS, **_J.FIGS, **_K.FIGS, **_L.FIGS, **_M.FIGS, **_N.FIGS, **_O.FIGS, **_Q.FIGS, **_R.FIGS, **_S.FIGS, **_T.FIGS, **_U.FIGS, **_V.FIGS, **_W.FIGS, **_X.FIGS, **_Y.FIGS}
+CITES = {**_A.CITES, **_B.CITES, **_C.CITES, **_D.CITES, **_E.CITES, **_F.CITES, **_G.CITES, **_H.CITES, **_I.CITES, **_J.CITES, **_K.CITES, **_L.CITES, **_M.CITES, **_N.CITES, **_O.CITES, **_Q.CITES, **_R.CITES, **_S.CITES, **_T.CITES, **_U.CITES, **_V.CITES, **_W.CITES, **_X.CITES, **_Y.CITES}
+REFS = {**_A.REFS, **_B.REFS, **_C.REFS, **_D.REFS, **_E.REFS, **_F.REFS, **_G.REFS, **_H.REFS, **_I.REFS, **_J.REFS, **_K.REFS, **_L.REFS, **_M.REFS, **_N.REFS, **_O.REFS, **_Q.REFS, **_R.REFS, **_S.REFS, **_T.REFS, **_U.REFS, **_V.REFS, **_W.REFS, **_X.REFS, **_Y.REFS}
 POEMS = _P.POEMS
-for _k, (_en, _cy) in {**_N.EXTRA, **_O.EXTRA, **_Q.EXTRA, **_R.EXTRA, **_S.EXTRA, **_T.EXTRA, **_U.EXTRA, **_V.EXTRA, **_W.EXTRA}.items():  # the whole Welsh text added to pages that were already on the site
+for _k, (_en, _cy) in {**_N.EXTRA, **_O.EXTRA, **_Q.EXTRA, **_R.EXTRA, **_S.EXTRA, **_T.EXTRA, **_U.EXTRA, **_V.EXTRA, **_W.EXTRA, **_X.EXTRA, **_Y.EXTRA}.items():  # the whole Welsh text added to pages that were already on the site
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
 BY_ID = {t["id"]: t for t in TEXTS}
 for _t in TEXTS:
     assert _t["id"] in PAGES, f"welshtexts: no PAGES entry for {_t['id']}"
     assert len(PAGES[_t["id"]]["pEn"]) == len(PAGES[_t["id"]]["pCy"]), f"welshtexts: {_t['id']} has different numbers of English and Welsh paragraphs"
+
+import welshtexts_redprose as _RP  # noqa: E402  the short Red Book prose pieces (Ifan, 18 Nov 2026)
+TEXTS = TEXTS + _RP.TEXTS
+PAGES = {**PAGES, **_RP.PAGES}
+FIGS = {**FIGS, **_RP.FIGS}
+CITES = {**CITES, **_RP.CITES}
+REFS = {**REFS, **_RP.REFS}
+BY_ID.update({t["id"]: t for t in _RP.TEXTS})
+import os as _os  # noqa: E402
+import poembox as _PB  # noqa: E402
+_EN_DIR = _os.path.join(_os.path.dirname(__file__), "poems_en")
+# My own English for the Poets of the Princes (Ifan, 18 Nov 2026): src/poems_en/<id>.en, the same number of lines as the
+# Welsh, a blank line between groups; the Welsh is split at the same places so each group sits beside its English.
+for _f in sorted(_os.listdir(_EN_DIR)) if _os.path.isdir(_EN_DIR) else []:
+    _id = _f[:-3]
+    _key = f"gg-{_id}"
+    _en = open(_os.path.join(_EN_DIR, _f), encoding="utf-8").read().strip("\n").split("\n")
+    _title, _w, _tr, _where, _url, _kw = _PB.ARGS[FIGS[_key]]
+    _w = [x for x in _w if x]
+    assert len([x for x in _en if x]) == len(_w), f"poems_en/{_f}: {len([x for x in _en if x])} English lines, {len(_w)} Welsh"
+    _it = iter(_w)
+    _w2 = [next(_it) if x else "" for x in _en]
+    FIGS[_key] = _PB.full(_title, _w2, _en, (_where[0] + "; English translation my own", _where[1] + "; cyfieithiad Saesneg gennyf i"), _url,
+                          key=("The whole poem: the Welsh, then my English translation", "Y gerdd gyfan: y Gymraeg, yna fy nghyfieithiad Saesneg"))
+    PAGES[_id] = dict(PAGES[_id],
+                      pEn=[x.replace("No English translation stands beside it: the guide at the top of the page says what the poem is about.",
+                                     "No English translation was printed before 1925, so the English beside it is my own, made for this page: close and plain, and in the hardest lines a careful best reading.") for x in PAGES[_id]["pEn"]],
+                      pCy=[x.replace("Nid oes cyfieithiad Saesneg wrth ei ochr: mae’r arweiniad ar ben y dudalen yn dweud am beth y mae’r gerdd.",
+                                     "Ni argraffwyd cyfieithiad Saesneg cyn 1925, felly fy nghyfieithiad i yw’r Saesneg wrth ei ochr, a wnaed i’r dudalen hon: agos a phlaen, ac yn y llinellau anoddaf y darlleniad gorau y gallaf ei roi.") for x in PAGES[_id]["pCy"]])
+import welshtexts_full as _WF  # noqa: E402  whole texts added to pages that had only a guide (Ifan, 18 Nov 2026)
+FIGS = {**FIGS, **_WF.FIGS}
+for _k, (_en, _cy) in _WF.EXTRA.items():
+    PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
 
 # page-top pictures: a picture ref, or the name of another page whose picture to share
 PICS = {t["id"]: t["pic"] for t in TEXTS}

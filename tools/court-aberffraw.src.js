@@ -151,7 +151,10 @@ function build(K) {
     // the gate: two posts of stone, a lintel, and the oak leaves standing open
     const ry = RY;
     [-1, 1].forEach((k) => { const [jx, jz] = at(GATE_S + k * 1.75, -ht); bblock(.5, 3.4, 1.4, M.rubble, jx, L0 + 1.7, jz, ry);
-      const [lx, lz] = at(GATE_S + k * .8, -ht + 1.1), leaf = block(1.5, 2.6, .12, M.boards, lx, L0 + 1.35, lz, ry + k * 1.25); leaf.castShadow = true; });
+      // each leaf hung on the inside corner of its post, swung right back into the yard
+      const [lx, lz] = at(GATE_S + k * 1.43, -ht + .7 + .76), leaf = block(1.5, 2.6, .12, M.boards, lx, L0 + 1.35, lz, ry + Math.PI / 2); leaf.castShadow = true;
+      const [sx, sz] = at(GATE_S + k * 1.345, -ht + .7 + .72); [.5, 2.2].forEach((hy) => block(1.4, .12, .05, M.darkwood, sx, L0 + hy, sz, ry + Math.PI / 2));   // iron straps
+    });
     { const [lx, lz] = at(GATE_S, -ht); block(4.3, .5, 1.4, M.oak, lx, L0 + 3.15, lz, ry); roof(lx, lz, 4.6, 1.8, L0 + 3.4, .9, M.thatch, ry, .3, M.oak, .2); }
   }
 
@@ -377,7 +380,7 @@ function planExtra(c, P2, k) {
 
 export function start(host, D) {
   return run(host, D, {
-    STOPS, START, land: LAND, fine: 300, fineAt: [-30, 20], fineMore: [[160, -150, 120]], shape, floor, blocked, colour, build, bound: 1500, seed: 1230, shadow: 80, far: 16000,
+    STOPS, START, land: LAND, mid: 1600, sky: { name: "kloofendal_48d_partly_cloudy_puresky", az: 34.2 }, fine: 300, fineAt: [-30, 20], fineMore: [[160, -150, 120]], shape, floor, blocked, colour, build, bound: 1500, seed: 1230, shadow: 80, far: 16000,
     indoor, grass, grassAt: { x: -20, z: 20, r: 220 }, plan: { x: -40, z: 50, r: 150 }, planExtra, harp: { x: W(25, -9.7)[0], z: W(25, -9.7)[1], r: 8 }, sea: .5,
     people: true, birds: { kind: "gull", x: -100, z: 300, r: 500 }, flock: { x: -420, z: -380 }, kennel: { x: W(4, -4)[0], z: W(4, -4)[1] }, water: (x, z) => riverD(x, z),
     look: { fog: 0xc9d3d8, fogNear: 400, fogFar: 14000, top: 0x7aa0c4, mid: 0xc0cdd6, low: 0xd8e0e4, sun: [-30, 55, 45], sunI: 2.15, hemi: .95, exposure: 1.0 },

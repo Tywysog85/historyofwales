@@ -78,7 +78,29 @@ def links(items):
         f'<a class="pb-link" href="{_e(h)}">{_bi(a, b, "b")}{_bi(c, d, "small")}</a>' for h, a, b, c, d in items) + "</div>")
 
 
-def full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then an old English translation", "Y gerdd gyfan: y Gymraeg, yna hen gyfieithiad Saesneg"),
+def _verses(lines):
+    """Split lines into verses at the blank lines."""
+    out, cur = [], []
+    for x in lines:
+        if x:
+            cur.append(x)
+        elif cur:
+            out.append(cur)
+            cur = []
+    return out + ([cur] if cur else [])
+
+
+ARGS = {}  # figure html -> the arguments it was made from, so a translation can be added later (src/welshtexts.py)
+
+
+def full(title, lines, tr, where, url="", **kw):
+    """A whole poem in full: see _full. Remembers its arguments in ARGS."""
+    html = _full(title, lines, tr, where, url, **kw)
+    ARGS[html] = (title, lines, tr, where, url, kw)
+    return html
+
+
+def _full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then an old English translation", "Y gerdd gyfan: y Gymraeg, yna hen gyfieithiad Saesneg"),
          labels=(("The Welsh", "Y Gymraeg"), ("English", "Saesneg"))):
     """A whole poem printed in full: the Welsh in one column and an old English translation in the other (side by side on a
     computer, one under the other on a phone). The lines are not paired, because an old translation does not always keep
@@ -86,8 +108,17 @@ def full(title, lines, tr, where, url="", key=("The whole poem: the Welsh, then 
     With no translation (tr empty) the Welsh stands alone in one column."""
     if not tr and key[0].startswith("The whole poem: the Welsh, then"):
         key = ("The whole poem in Welsh", "Y gerdd gyfan yn Gymraeg")
-    w = "".join(f"<span>{_e(x)}</span>" for x in lines)
-    t = "".join(f"<span>{_e(x)}</span>" for x in tr)
+    sw, st = _verses(lines), _verses(tr)
+    if tr and len(sw) > 1 and len(sw) == len(st):  # the same number of verses: set each Welsh verse beside its English
+        src = (f'<a href="{_e(url)}" target="_blank" rel="noopener">{_bi(where[0], where[1])}</a>' if url else _bi(where[0], where[1]))
+        rows = "".join(f'<div class="pf-cols pf-pair"><p class="pf-o" lang="cy">{"".join(f"<span>{_e(x)}</span>" for x in a)}</p>'
+                       f'<p class="pf-t" lang="en">{"".join(f"<span>{_e(x)}</span>" for x in b)}</p></div>' for a, b in zip(sw, st))
+        return (f'<figure class="pb pf">{_bi(title[0], title[1], "p", "pb-h")}'
+                f'<p class="pb-key" aria-hidden="true">{_bi(key[0], key[1])}</p>'
+                f'<div class="pf-cols pf-heads"><p class="pf-lab">{_bi(*labels[0])}</p><p class="pf-lab">{_bi(*labels[1])}</p></div>'
+                f'{rows}<figcaption class="pb-src">{src}</figcaption></figure>')
+    w = "".join(f"<span>{_e(x)}</span>" if x else '<span class="pf-gap"></span>' for x in lines)
+    t = "".join(f"<span>{_e(x)}</span>" if x else '<span class="pf-gap"></span>' for x in tr)
     src = (f'<a href="{_e(url)}" target="_blank" rel="noopener">{_bi(where[0], where[1])}</a>' if url else _bi(where[0], where[1]))
     second = (f'<div class="pf-col"><p class="pf-lab">{_bi(*labels[1])}</p><p class="pf-t" lang="en">{t}</p></div>' if tr else '')
     return (f'<figure class="pb pf">{_bi(title[0], title[1], "p", "pb-h")}'
@@ -132,7 +163,10 @@ CSS = """
 .prose .pf-o, .prose .pf-t { margin: 0; display: grid; gap: .3rem }
 .pf-o span { font-family: var(--f-display); font-size: 1.05rem; line-height: 1.35; color: var(--ink) }
 .pf-t span { font-size: .95rem; line-height: 1.4; color: var(--muted) }
+.pf-o span.pf-gap, .pf-t span.pf-gap { height: .5rem }  /* a gap between verses */
 @media (max-width: 640px) { .pf-cols { grid-template-columns: 1fr } }
+.pf-pair { padding: .55rem 0; border-top: 1px dashed var(--line) } .pf-heads .pf-lab { margin-bottom: .2rem }
+@media (max-width: 640px) { .pf-pair { gap: .35rem } .pf-pair .pf-t { padding-left: .8rem; border-left: 2px solid var(--line) } .pf-heads { display: none } }
 @media print { .prose figure.pb, .prose figure.cg { break-inside: avoid; background: none } .cg-c1, .cg-c2, .cg-c3, .cg-c4, .cg-c5, .cg-c6, .cg-c7 { color: #111 } }
 @media print { .prose figure.pf { break-inside: auto } }
 """

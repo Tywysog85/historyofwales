@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Put the built site (_site/) up on Cloudflare Pages, then check the main things answer as they should.
-# Run by .github/workflows/deploy.yml after the build. Needs CLOUDFLARE_API_TOKEN (the GitHub secret, made from the
+# Run by .github/workflows/deploy.yml after the build, only when run by hand (a fallback: since 18 Nov 2026 the site is published from Ifan's PC, SKILLS.md "Publishing without GitHub Actions"). Needs CLOUDFLARE_API_TOKEN (the GitHub secret, made from the
 # "Edit Cloudflare Workers" template, which includes Cloudflare Pages) and CLOUDFLARE_ACCOUNT_ID.
 # The project is made the first time. See SKILLS.md, "Cloudflare Pages".
 #   tools/cloudflare_pages.sh [branch]     (branch "main" = the live site; any other name = a preview address)

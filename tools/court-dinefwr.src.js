@@ -169,7 +169,7 @@ const START = { x: 184, z: -16, yaw: Math.PI / 2 - .1 };
 
 // ---------- the buildings ----------
 function build(K) {
-  const { THREE, scene, M, R, block, bblock, cyl, wallLine, wallSeg, roof, trees, fire, smoke, posts, walls, ground, table, bench, person, horse, hound, sheep, cow, goose, framedBox, logWall, DYE } = K;
+  const { THREE, scene, M, R, block, bblock, cyl, wallLine, wallSeg, roof, trees, fire, smoke, posts, walls, ground, table, bench, person, horse, hound, sheep, cow, goose, framedBox, logWall, DYE, along } = K;
   // people going about: in the town under the castle, on the road from the east, and between the gates
   K.walker([[180, 2], [125, -40], [60, -66], [10, -92], [-40, -88]], { woman: true, tunic: K.DYE.weld, veil: K.DYE.linen }, .9);
   K.walker([[600, -40], [300, -8], [180, 2]], { tunic: K.DYE.brown, hose: K.DYE.grey, hood: K.DYE.fawn }, 1.1);
@@ -204,13 +204,25 @@ function build(K) {
       for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * c / ts, uv.getY(i) * hh / ts);
       const m = new THREE.Mesh(g, M.rubble); m.position.set(x, P + KROOM + hh / 2, z); m.castShadow = m.receiveShadow = true; scene.add(m); }
     // the passage through the wall, and the round room inside: its floor and ceiling of boards, a brazier, a table and benches
-    { const ry = -KDA, mid = (KP.rin + r) / 2, L = r - KP.rin + .1, [mx, mz] = [x + KD[0] * mid, z + KD[1] * mid], nx = -KD[1], nz = KD[0], y = P + KROOM;
+    // the passage's lining ends inside the drum's curve, not standing out of it
+    { const ry = -KDA, mid = (KP.rin - .05 + r - .07) / 2, L = r - .07 - KP.rin + .05, [mx, mz] = [x + KD[0] * mid, z + KD[1] * mid], nx = -KD[1], nz = KD[0], y = P + KROOM;
       bblock(L, .2, 1.4, M.boards, mx, y - .1, mz, ry);
       [-1, 1].forEach((k) => bblock(L, 2.15, .3, M.rubble, mx + nx * k * .8, y + 1.07, mz + nz * k * .8, ry));
       bblock(L, .3, 1.9, M.rubble, mx, y + 2.3, mz, ry);
-      bblock(.07, 2.0, 1.1, M.darkwood, x + KD[0] * (KP.rin + .35) + nx * .55, y + 1.0, z + KD[1] * (KP.rin + .35) + nz * .55, ry + 1.2);   // the door, open
-      const wg = new THREE.CylinderGeometry(KP.rin, KP.rin, 3.9, 30, 1, true), wuv = wg.attributes.uv, wts = (M.rubble.userData && M.rubble.userData.ts) || 2; for (let i = 0; i < wuv.count; i++) wuv.setXY(i, wuv.getX(i) * 2 * Math.PI * KP.rin / wts, wuv.getY(i) * 3.9 / wts);
-      const wall = new THREE.Mesh(wg, M.rubble.clone()); wall.material.side = THREE.DoubleSide; wall.position.set(x, y + 1.95, z); scene.add(wall);
+      // the door, swung back flat against the room's wall beside the doorway, so the way out stays open and light
+      { const ph = KDA + (.65 + .58) / KP.rin, rr = KP.rin - .06, px = x + Math.cos(ph) * rr, pz = z + Math.sin(ph) * rr;
+        bblock(1.1, 2.0, .07, M.darkwood, px, y + 1.0, pz, -Math.atan2(Math.cos(ph), -Math.sin(ph)));
+        [.35, 1.65].forEach((hy) => bblock(1.0, .06, .02, M.iron, px - Math.cos(ph) * .045, y + hy, pz - Math.sin(ph) * .045, -Math.atan2(Math.cos(ph), -Math.sin(ph)))); }
+      // the room's wall: limewashed plaster over the rubble, as the insides of such towers were, facing inwards; its
+      // doorway left open (the same gap as the drum's outside)
+      { const th = Math.PI / 2 - KDA, gap = .65 / KP.rin, wg = new THREE.CylinderGeometry(KP.rin, KP.rin, 3.9, 40, 1, true, th + gap, Math.PI * 2 - 2 * gap), wuv = wg.attributes.uv;
+        for (let i = 0; i < wuv.count; i++) wuv.setXY(i, wuv.getX(i) * 2 * Math.PI * KP.rin / 2.4, wuv.getY(i) * 3.9 / 2.4);
+        const ix = wg.index.array; for (let i = 0; i < ix.length; i += 3) { const t = ix[i]; ix[i] = ix[i + 2]; ix[i + 2] = t; }
+        const nn = wg.attributes.normal; for (let i = 0; i < nn.count; i++) nn.setXYZ(i, -nn.getX(i), -nn.getY(i), -nn.getZ(i));
+        const wall = new THREE.Mesh(wg, M.lime); wall.position.set(x, y + 1.95, z); wall.receiveShadow = true; scene.add(wall);
+        // a plain timber door frame on the room side
+        [-1, 1].forEach((k) => bblock(.14, 2.1, .16, M.oak, x + KD[0] * (KP.rin + .02) + nx * k * .72, y + 1.05, z + KD[1] * (KP.rin + .02) + nz * k * .72, ry + Math.PI / 2));
+        bblock(1.6, .16, .16, M.oak, x + KD[0] * (KP.rin + .02), y + 2.12, z + KD[1] * (KP.rin + .02), ry + Math.PI / 2); }
       [y + .01, y + 3.9].forEach((yy, i) => { const d = new THREE.Mesh(new THREE.CircleGeometry(KP.rin + .05, 30), M.boards); d.rotation.x = i ? Math.PI / 2 : -Math.PI / 2; d.position.set(x, yy, z); d.receiveShadow = true; scene.add(d); });
       bblock(.7, .5, .7, M.rubble, x + 1.2, y + .25, z, 0); K.FL.add(x + 1.2, y + .52, z, .4);
       table(x - 1, z + .2, 2.4, .9, Math.PI / 2, y); bench(x - 1.75, z + .2, 2.2, Math.PI / 2, y); bench(x - .25, z + .2, 2.2, Math.PI / 2, y);
@@ -230,15 +242,16 @@ function build(K) {
       walls.push([x + Math.cos(a0) * (r - .35), z + Math.sin(a0) * (r - .35), x + Math.cos(a1) * (r - .35), z + Math.sin(a1) * (r - .35), .2, yT + .1, yT + 2]); }
     // loops lighting the floors, and the door at first-floor level on the west, facing into the ward
     [[.4, P + 6.2], [1.6, P + 8.8], [2.6, P + 6.2], [3.6, P + 9.6], [4.6, P + 7.4], [5.4, P + 9.6]].forEach(([a, y]) => shutter(x + Math.cos(a) * (r + .03), y, z + Math.sin(a) * (r + .03), .22, 1.0, -a + Math.PI / 2));
-    { const a = Math.PI * 1.05, dx = x + Math.cos(a) * (r + .04), dz = z + Math.sin(a) * (r + .04);
-      bblock(1.5, .3, .3, M.rubble, dx, P + 6.75, dz, -a + Math.PI / 2); }
+
     // the timber stair up to it, from the north, against the tower
     { const sx = x - r - 1.3;
       for (let i = 0; i < 16; i++) bblock(1.1, .08, .34, M.oak, sx, P + .3 + i * .28, z - 6.4 + i * .36, 0);
       { const run = 15 * .36 + .5, rise = 15 * .28 + .3, L = Math.hypot(run, rise), rx = -Math.atan2(rise, run);   // the two strings the treads are housed in
         [-1, 1].forEach((sd) => bblock(.08, .3, L, M.oak, sx + sd * .58, P + .3 + 15 * .28 / 2 - .12, z - 6.4 + 15 * .36 / 2, 0, rx)); }
       [[-6.4, .4], [-3.6, 2.6], [-.6, 4.6], [.4, 4.6]].forEach(([dz, hh]) => { bblock(.18, hh, .18, M.oak, sx - .5, P + hh / 2, z + dz, 0); bblock(.18, hh, .18, M.oak, sx + .5, P + hh / 2, z + dz, 0); });
-      bblock(1.6, .14, 1.5, M.boards, sx + .2, P + 4.65, z - .6, 0);
+      // the landing runs right to the tower's face, level with the doorway's floor; joists under it into the wall
+      bblock(2.15, .14, 1.5, M.boards, sx + .5, P + 4.65, z - .6, 0);
+      [-.55, .55].forEach((dz2) => bblock(2.1, .16, .14, M.oak, sx + .5, P + 4.5, z - .6 + dz2, 0));
       }   // the stair and landing are walked on (floor() above)
     // the watch fire's brazier on the top, and a light within
     const L = new THREE.PointLight(0xffc27a, 1.4, 6, 1.6); L.position.set(x, P + 5.5, z); scene.add(L);
@@ -300,16 +313,21 @@ function build(K) {
     const L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L, gx = x1 + ux * MG, gz = z1 + uz * MG, ry = -Math.atan2(uz, ux);
     [-1, 1].forEach((k) => { bblock(.5, 3.4, 2.4, M.rubble, gx + ux * k * 1.5, P + 1.7, gz + uz * k * 1.5, ry + Math.PI / 2);
       const leaf = block(.12, 3.0, 1.2, M.boards, gx + ux * k * .65 - uz * -1.2, P + 1.5, gz + uz * k * .65 + ux * -1.2, ry + Math.PI / 2 * 0 + k * .2); leaf.castShadow = true; });
-    // the bridge: planks on trestles over the rock-cut ditch
-    const n = 6;
-    for (let i = 0; i < n; i++) {
-      const xa = BR.x0 + (BR.x1 - BR.x0) * i / n, xb = BR.x0 + (BR.x1 - BR.x0) * (i + 1) / n, ya = onBridge(xa + .01, BR.z, G), yb = onBridge(xb - .01, BR.z, G), Lb = xb - xa;
-      const dk = block(Lb + .05, .16, BR.w * 2, M.boards, (xa + xb) / 2, (ya + yb) / 2 - .08, BR.z, 0); dk.rotateZ(Math.atan2(yb - ya, Lb));
-      [-1, 1].forEach((k) => { const pz = BR.z + k * (BR.w - .1), gy = G(xa, pz);
-        if (ya - gy > .4) cyl(.15, .17, ya - gy + .5, M.oak, xa, (ya + gy) / 2 - .25, pz, 7);
-        cyl(.06, .06, 1.1, M.oak, xa, ya + .55, pz, 6);
-        const rl = block(Lb + .05, .09, .09, M.oak, (xa + xb) / 2, (ya + yb) / 2 + 1.05, pz, 0); rl.rotateZ(Math.atan2(yb - ya, Lb)); });
-    }
+    // the bridge: planks on trestles over the rock-cut ditch, from a stone sill set into the far lip to the gate's sill
+    { const xa = BR.x0 - .15, xb = BR.x1 + .4, ya = onBridge(BR.x0 + .01, BR.z, G), yb = onBridge(BR.x1 - .01, BR.z, G) + (onBridge(BR.x1 - .01, BR.z, G) - ya) * .4 / (BR.x1 - BR.x0), Lb = xb - xa, ang = Math.atan2(yb - ya, Lb), yAt = (x) => ya + (yb - ya) * (x - xa) / Lb;
+      const dk = block(Lb, .16, BR.w * 2, M.boards, (xa + xb) / 2, (ya + yb) / 2 - .08, BR.z, 0); dk.rotateZ(ang);
+      // the stringers under the deck, and the sill stone at the far end, bedded in the ground
+      [-1, 1].forEach((k) => { const sg = block(Lb, .24, .2, M.oak, (xa + xb) / 2, (ya + yb) / 2 - .28, BR.z + k * (BR.w - .25), 0); sg.rotateZ(ang); });
+      { const gy = G(xb - .3, BR.z); block(1.1, yb - .4 - (gy - .5), BR.w * 2 + .4, M.rubble, xb - .45, (yb - .4 + gy - .5) / 2, BR.z, 0); }
+      // trestles: a cross beam under the stringers, and two legs down to the ditch floor, every 2.5 m or so
+      for (let x = xa + 2.4; x < xb - 1.5; x += 2.45) {
+        const yd = yAt(x) - .4; block(.22, .22, BR.w * 2 + .3, M.oak, x, yd - .11, BR.z, 0);
+        [-1, 1].forEach((k) => { const pz = BR.z + k * (BR.w - .05), gy = G(x, pz) - .4; if (yd - gy > .2) cyl(.13, .15, yd - gy, M.oak, x, (yd + gy) / 2, pz, 8); });
+      }
+      // hand rails: posts at both ends and between, a rail along their tops all the way, and a lower rail
+      [-1, 1].forEach((k) => { const pz = BR.z + k * (BR.w - .08), n = Math.ceil(Lb / 1.8);
+        for (let i = 0; i <= n; i++) { const x = xa + .12 + (Lb - .24) * i / n, y = yAt(x); bblock(.1, 1.12, .1, M.oak, x, y + .5, pz, 0); }
+        [1.05, .55].forEach((hh) => { const rl = block(Lb - .1, .09, .08, M.oak, (xa + xb) / 2, (ya + yb) / 2 + hh, pz, 0); rl.rotateZ(ang); }); }); }
   }
 
   // ----- the hall: timber on stone footings, with its hearth in the middle and the dais at the west end -----
@@ -342,10 +360,20 @@ function build(K) {
   // ----- lean-to sheds against the west curtain: the kitchen and its store -----
   function leanTo(x1, z1, x2, z2, depth, h, side, y) {
     const L = Math.hypot(x2 - x1, z2 - z1), ux = (x2 - x1) / L, uz = (z2 - z1) / L, nx = -uz * side, nz = ux * side, o0 = CUR.T / 2, o1 = o0 + depth;
-    for (let d = 0; d <= L + .01; d += L / Math.max(1, Math.round(L / 3))) { const px = x1 + ux * d + nx * o1, pz = z1 + uz * d + nz * o1; bblock(.22, h - .2, .22, M.oak, px, y + (h - .2) / 2, pz, 0); posts.push([px, pz, .15]); }
-    const cx = (x1 + x2) / 2 + nx * (o0 + o1) / 2, cz = (z1 + z2) / 2 + nz * (o0 + o1) / 2, ry = -Math.atan2(uz, ux), pitch = Math.atan2(1.0, depth);
-    const rf = block(L + .4, .14, Math.hypot(depth + .4, 1.0), M.thatch, cx, y + h + .5, cz, ry); rf.rotation.set(0, ry, 0); rf.rotateX(-side * pitch);
-    const rb = block(L + .3, .1, Math.hypot(depth + .3, 1.0), M.boards, cx, y + h + .38, cz, ry); rb.rotation.set(0, ry, 0); rb.rotateX(-side * pitch);
+    // posts up to the wall plate at the eaves; the plate along their tops; rafters from a timber laid against the wall
+    // (on stone corbels) down over the plate; boards on the rafters and thatch on the boards, running into the wall face
+    // and out past the plate: every piece rests on the one under it (Ifan saw the roof float over posts that missed it)
+    const rise = 1.1, k = rise / depth, ry = -Math.atan2(uz, ux), psi = Math.atan2(nx, nz), th = Math.atan(k);
+    const at = (d, o) => [x1 + ux * d + nx * o, z1 + uz * d + nz * o];
+    const ypl = y + h, U = (o) => ypl + .2 + (o1 - o) * k;   // the underside of the rafters at o
+    for (let d = 0; d <= L + .01; d += L / Math.max(1, Math.round(L / 3))) { const [px, pz] = at(d, o1); bblock(.22, h + .3, .22, M.oak, px, y + (h - .3) / 2, pz, 0); posts.push([px, pz, .15]); }
+    { const [px, pz] = at(L / 2, o1); bblock(L + .3, .2, .22, M.oak, px, ypl + .1, pz, ry); }                      // the wall plate
+    { const [px, pz] = at(L / 2, o0 + .1); bblock(L + .3, .2, .2, M.oak, px, U(o0 + .1) - .1, pz, ry);             // the wall timber, on corbels
+      for (let d = .3; d < L; d += 2.2) { const [cx2, cz2] = at(d, o0 + .1); bblock(.3, .22, .3, M.rubble, cx2, U(o0 + .1) - .31, cz2, ry); } }
+    const oa = o0, ob = o1 + .55, lenS = (ob - oa) / Math.cos(th), ymid = (o) => U(o);
+    for (let d = .15; d <= L + .01; d += L / Math.max(1, Math.round(L / .9))) { const [rx, rz] = at(d, (oa + ob) / 2); bblock(.1, .14, lenS, M.oak, rx, ymid((oa + ob) / 2) + .07, rz, psi, th); }
+    { const om = (oa + ob) / 2, [bx, bz] = at(L / 2, om); bblock(L + .3, .04, lenS, M.boards, bx, ymid(om) + .16, bz, psi, th);
+      const tf = block(L + .5, .28, lenS + .1, M.thatch, bx, ymid(om) + .32, bz, 0); tf.rotation.set(th, psi, 0, "YXZ"); }
     return [nx, nz];
   }
   {
@@ -361,8 +389,30 @@ function build(K) {
   // the bakehouse oven in the north-east corner of the ward, and the well
   { const ox = 12.5, oz = -9; const oven = new THREE.Mesh(new THREE.SphereGeometry(1.3, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2), M.rubble); oven.position.set(ox, P, oz); oven.castShadow = true; scene.add(oven); posts.push([ox, oz, 1.35]);
     block(.8, .7, .2, M.darkwood, ox - 1.3, P + .35, oz + .2, Math.PI / 2); smoke(ox, P + 1.4, oz, 3); }
-  { const wx = -4, wz = 5; drum(wx, wz, 1.0, 1.0, P - .3, 1.0, M.rubble, 16); posts.push([wx, wz, 1.05]);
-    [-1, 1].forEach((k) => bblock(.14, 1.6, .14, M.oak, wx + k * .85, P + 1.2, wz, 0)); bblock(1.9, .14, .14, M.oak, wx, P + 2.0, wz, 0); }
+  { const wx = -4, wz = 5, RO = 1.05, RI = .68, top = P + .78, foot = Math.min(G(wx - RO, wz), G(wx + RO, wz), G(wx, wz - RO), G(wx, wz + RO)) - .3;
+    drum(wx, wz, RO, RO, foot, top - foot, M.rubble, 28); posts.push([wx, wz, 1.1]);
+    { const g = new THREE.CylinderGeometry(RI, RI, 2.6, 24, 1, true), ix = g.index.array, nn = g.attributes.normal, uv = g.attributes.uv;   // the shaft, its stones facing in
+      for (let i = 0; i < ix.length; i += 3) { const t = ix[i]; ix[i] = ix[i + 2]; ix[i + 2] = t; }
+      for (let i = 0; i < nn.count; i++) nn.setXYZ(i, -nn.getX(i), -nn.getY(i), -nn.getZ(i));
+      for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * 2 * Math.PI * RI / 1.15, uv.getY(i) * 2.6 / 1.15);
+      const m = new THREE.Mesh(g, M.rubble); m.position.set(wx, top - 1.3, wz); m.receiveShadow = true; scene.add(m); }
+    { const g = new THREE.RingGeometry(RI - .02, RO + .06, 28, 1), p2 = g.attributes.position, uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, p2.getX(i) / 1.15, p2.getY(i) / 1.15);   // the coping
+      const m = new THREE.Mesh(g, M.rubble); m.rotation.x = -Math.PI / 2; m.position.set(wx, top, wz); m.receiveShadow = true; scene.add(m);
+      const lip = new THREE.Mesh(new THREE.TorusGeometry(RO + .02, .06, 5, 28), M.rubble); lip.rotation.x = Math.PI / 2; lip.position.set(wx, top - .04, wz); scene.add(lip); }
+    { const w = new THREE.Mesh(new THREE.CircleGeometry(RI, 24), M.water); w.rotation.x = -Math.PI / 2; w.position.set(wx, top - 2.3, wz); scene.add(w);
+      const dark = new THREE.Mesh(new THREE.CircleGeometry(RI, 24), new THREE.MeshBasicMaterial({ color: 0x0b0c0b })); dark.rotation.x = -Math.PI / 2; dark.position.set(wx, top - 2.32, wz); scene.add(dark); }
+    // the posts stand on the ring, in the middle of its thickness, and carry the roof's ridge beam
+    const pr = (RI + RO) / 2, yr = top + 1.75;
+    [-1, 1].forEach((k) => { bblock(.16, yr - top + .05, .16, M.oak, wx + k * pr, (yr + top) / 2, wz, 0); bblock(.5, .12, .2, M.oak, wx + k * pr, top + .06, wz, 0); });
+    bblock(2 * pr + .5, .14, .14, M.oak, wx, yr + .05, wz, 0);
+    roof(wx, wz, 2 * pr + .3, 1.3, yr - .32, .5, M.boards, 0, .15);
+    // the windlass between the posts, its handle, the rope down to the bucket on the coping
+    { const wl = cyl(.1, .1, 2 * pr - .16, M.oak, wx, top + .95, wz, 10); wl.rotation.z = Math.PI / 2;
+      bblock(.06, .4, .06, M.iron, wx + pr + .14, top + .8, wz, 0); bblock(.06, .06, .26, M.iron, wx + pr + .14, top + .62, wz + .1, 0);
+      const bx = wx + .2, bz = wz + RI + .15; cyl(.17, .14, .3, M.wood, bx, top + .15, bz, 12); bblock(.02, .02, .34, M.iron, bx, top + .38, bz, 0);
+      const rx = wx + .2, ry0 = top + .95, rope = new THREE.Mesh(new THREE.CylinderGeometry(.015, .015, 1, 5), M.oak); const a = new THREE.Vector3(rx, ry0 - .1, wz), b = new THREE.Vector3(bx, top + .4, bz), mid = a.clone().add(b).multiplyScalar(.5);
+      rope.position.copy(mid); rope.scale.y = a.distanceTo(b); rope.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.clone().sub(a).normalize()); scene.add(rope);
+      for (let i = 0; i < 6; i++) { const t = new THREE.Mesh(new THREE.TorusGeometry(.115, .018, 4, 12), M.oak); t.rotation.y = Math.PI / 2; t.position.set(rx - .25 + i * .07, ry0, wz); scene.add(t); } } }
 
   // ----- the outer ward: walls on the upper terrace, a palisade on the bank round the lower; its buildings -----
   {
@@ -374,16 +424,22 @@ function build(K) {
     // the palisade on the bank round the lower terrace, with the gate on the causeway
     const Y = (x, z) => G(x, z);
     logWall(72, zN(72), OG.x - 1.5, zN(OG.x) + 3, 3.4, Y, [], 1);
-    logWall(OG.x - 1.5, zN(OG.x) + 3, OG.x, OG.z, 3.4, Y, [[Math.hypot(OG.x - OG.x + 1.5, OG.z - zN(OG.x) - 3) - 1.6, 3.2]], 1);
-    logWall(OG.x, OG.z, OG.x - 1.5, zS(OG.x) - 3, 3.4, Y, [[1.6, 3.2]], 1);
+    logWall(OG.x - 1.5, zN(OG.x) + 3, OG.x - 1.9, OG.z - 2.12, 3.4, Y, [], 1);
+    logWall(OG.x - 1.9, OG.z + 2.12, OG.x - 1.5, zS(OG.x) - 3, 3.4, Y, [], 1);
+    // the sides of the way through the gate tower: the palisade goes on between its posts, so there is no gap
+    [-1, 1].forEach((k) => logWall(OG.x - 1.75, OG.z + k * 2.12, OG.x + 1.75, OG.z + k * 2.12, 3.1, Y, [], 0));
     logWall(OG.x - 1.5, zS(OG.x) - 3, 72, zS(72), 3.4, Y, [], -1);
     // the outer gate: a timber tower over the way in
     { const gy = G(OG.x, OG.z), y0 = gy + 3.4;
-      [[-1.9, -1.9], [1.9, -1.9], [-1.9, 1.9], [1.9, 1.9]].forEach(([a, b]) => { bblock(.32, 3.6, .32, M.oak, OG.x + a, gy + 1.6, OG.z + b, 0); posts.push([OG.x + a, OG.z + b, .2]); });
+      [[-1.9, -1.9], [1.9, -1.9], [-1.9, 1.9], [1.9, 1.9]].forEach(([a, b]) => { const py = G(OG.x + a, OG.z + b) - .5; bblock(.34, y0 - .1 - py, .34, M.oak, OG.x + a, (y0 - .1 + py) / 2, OG.z + b, 0); posts.push([OG.x + a, OG.z + b, .2]); });
+      // a tie beam across the front and back under the floor, and braces from the posts up to it
+      [-1.9, 1.9].forEach((a) => { bblock(.3, .3, 4.1, M.oak, OG.x + a, y0 - .26, OG.z, 0); [-1, 1].forEach((k) => bblock(.14, 1.25, .14, M.oak, OG.x + a, y0 - .78, OG.z + k * 1.42, 0, k * .72)); });
       block(4.4, .22, 4.4, M.boards, OG.x, y0, OG.z, 0);
       framedBox(OG.x, OG.z, 4.2, 4.2, 2.2, y0 + .1, 0, { mid: false });
       roof(OG.x, OG.z, 4.2, 4.2, y0 + 2.3, 1.8, M.thatch, Math.PI / 2, .5, M.daub, .2);
-      [-1, 1].forEach((k) => { const leaf = block(.12, 3.0, 1.5, M.boards, OG.x - 2.3, gy + 1.5, OG.z + k * 2.15, k * .6 + Math.PI / 2); leaf.castShadow = true; }); }
+      // the two leaves, hung on the inner posts and swung back flat against the palisade inside, as tall as the opening
+      [-1, 1].forEach((k) => { const lz = OG.z + k * 2.85, ly = G(OG.x - 2.12, lz); const leaf = block(.12, y0 - .3 - ly, 1.45, M.boards, OG.x - 2.12, (y0 - .3 + ly) / 2, lz, 0); leaf.castShadow = true;
+        [.25, .75].forEach((f) => bblock(.04, .12, 1.4, M.iron, OG.x - 2.2, ly + (y0 - .3 - ly) * f, lz, 0)); }); }
     // the buildings: a stable, a smithy, a bakehouse and a barn, of timber on low stone footings, thatched
     const shed = (cx, cz, w, d, h, door, o = {}) => {
       const y = lowest([[cx - w / 2, cz - d / 2], [cx + w / 2, cz - d / 2], [cx - w / 2, cz + d / 2], [cx + w / 2, cz + d / 2]]) + .02;
@@ -401,7 +457,27 @@ function build(K) {
     // a horse trough, hay, a cart
     block(2.4, .5, .6, M.oak, 92, G(92, -8.8) + .25, -8.8, 0);
     for (let i = 0; i < 3; i++) cyl(.7, .7, 1.1, M.thatch, 74 + i * 1.6, G(74 + i * 1.6, -14) + .55, -14, 12);
-    { const cx = 62, cz = 9, gy = G(cx, cz); block(2.6, .12, 1.4, M.boards, cx, gy + .75, cz, .3); [-1, 1].forEach((k) => { const wh = cyl(.55, .55, .1, M.darkwood, cx - .1 + Math.sin(.3) * k * .8, gy + .55, cz + Math.cos(.3) * k * .8, 14); wh.rotation.set(Math.PI / 2, .3, 0); }); posts.push([cx, cz, 1.4]); }
+    { const cx = 62, cz = 9, ry = .3, grp = new THREE.Group(), WR = .62, ax = .15;
+      const wy = Math.min(G(...along(cx, cz, ry, ax, -.86)), G(...along(cx, cz, ry, ax, .86))) + WR - .03;   // the axle's height: the lower wheel on the ground
+      grp.position.set(cx, wy, cz); grp.rotation.y = ry; scene.add(grp);
+      const put = (m, x, y, z) => { m.position.set(x, y, z); grp.add(m); return m; };
+      // the axle, right through both hubs
+      put(cyl(.06, .06, 1.95, M.oak, 0, 0, 0, 8), ax, 0, 0).rotation.x = Math.PI / 2;
+      // each wheel: a felloe (the rim) of oak, a hub, and twelve spokes
+      [-1, 1].forEach((k) => { const w = new THREE.Group(); put(w, ax, 0, k * .86);
+        const rim = new THREE.Mesh(new THREE.TorusGeometry(WR - .05, .05, 6, 28), M.darkwood); rim.castShadow = true; w.add(rim);
+        const hub = new THREE.Mesh(new THREE.CylinderGeometry(.11, .11, .26, 10), M.darkwood); hub.rotation.x = Math.PI / 2; hub.castShadow = true; w.add(hub);
+        for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2, sp = new THREE.Mesh(new THREE.BoxGeometry(.035, WR - .14, .045), M.oak); sp.position.set(Math.cos(a) * (WR / 2), Math.sin(a) * (WR / 2), 0); sp.rotation.z = a - Math.PI / 2; sp.castShadow = true; w.add(sp); } });
+      // the bed: two side beams on the axle, cross bearers, boards, and low side rails on short stakes
+      const tilt = Math.atan2(WR - .1, 2.6);   // at rest it tips forward onto its shafts
+      const bed = new THREE.Group(); put(bed, ax, .1, 0); bed.rotation.z = tilt;
+      const bp = (m, x, y, z) => { m.position.set(x, y, z); bed.add(m); return m; };
+      [-1, 1].forEach((k) => { bp(block(2.6, .12, .12, M.oak, 0, 0, 0, 0), -.3, 0, k * .6); bp(block(3.1, .08, .08, M.oak, 0, 0, 0, 0), -1.5, -.02, k * .55); });   // side beams, and the shafts going on forward
+      [-1.4, -.5, .4, .9].forEach((x) => bp(block(.1, .08, 1.3, M.oak, 0, 0, 0, 0), x, .1, 0));
+      bp(block(2.5, .05, 1.36, M.boards, 0, 0, 0, 0), -.3, .165, 0);
+      for (let i = 0; i < 6; i++) [-1, 1].forEach((k) => bp(block(.06, .45, .06, M.oak, 0, 0, 0, 0), -1.45 + i * .46, .4, k * .65));
+      [-1, 1].forEach((k) => [.35, .6].forEach((hh) => bp(block(2.5, .06, .05, M.oak, 0, 0, 0, 0), -.3, hh, k * .66)));
+      posts.push([cx, cz, 1.4]); }
   }
 
   // ----- the crags: bare rock breaking through in the cliffs and the ditches -----
@@ -413,13 +489,7 @@ function build(K) {
       RK.push([x, z, .6 + R() * R() * 2.8]);
     }
     for (let i = 0; i < 30; i++) { const x = DX + (R() - .5) * 5, z = -20 + R() * 44; if (Math.abs(z - BR.z) < 3) continue; RK.push([x, z, .5 + R() * 1.2]); }
-    const rg = new THREE.DodecahedronGeometry(1, 0), rm = new THREE.MeshStandardMaterial({ color: 0x9c998f, roughness: .95, flatShading: true });
-    const im = new THREE.InstancedMesh(rg, rm, RK.length), m4 = new THREE.Matrix4(), qn = new THREE.Quaternion(), eu = new THREE.Euler(), col = new THREE.Color();
-    RK.forEach(([x, z, k], i) => {
-      m4.compose(new THREE.Vector3(x, G(x, z) - k * .4, z), qn.setFromEuler(eu.set(R() * .6, R() * 6.3, R() * .6)), new THREE.Vector3(k * (1 + R() * .6), k * (.45 + R() * .4), k * (.8 + R() * .5)));
-      im.setMatrixAt(i, m4); col.setHSL(.09 + R() * .04, .07 + R() * .05, .4 + R() * .12); im.setColorAt(i, col);
-    });
-    im.castShadow = im.receiveShadow = true; scene.add(im);
+    K.rocks(RK.map(([x, z, k]) => [x, z, k * .7]));
   }
 
   // ----- the Welsh town, perhaps on the flat ground north of the castle, and huts on the meadows -----
@@ -538,7 +608,7 @@ function planExtra(c, P2, k) {
 
 export function start(host, D) {
   return run(host, D, {
-    STOPS, START, land: LAND, fine: 260, fineAt: [50, 2], shape, floor, blocked, colour, build, bound: 900, seed: 1250, shadow: 90, far: 9000,
+    STOPS, START, land: LAND, fine: 260, fineAt: [50, 2], mid: 1600, cliffs: true, sky: { name: "kloofendal_48d_partly_cloudy_puresky", az: 34.2 }, shape, floor, blocked, colour, build, bound: 900, seed: 1250, shadow: 90, far: 9000,
     indoor, grass, grassAt: { x: 50, z: 0, r: 170 }, plan: { x: 48, z: 3, r: 80 }, planExtra, harp: { x: -9, z: -9.5, r: 7 },
     people: true, birds: { kind: "rook", x: 40, z: -60, r: 420 }, flock: { x: 380, z: -330 }, kennel: { x: 4, z: -2 }, water: (x, z) => Math.abs(z - riverAt(x)),
     look: { fog: 0xc8d0d2, fogNear: 300, fogFar: 9000, top: 0x7f9fbd, mid: 0xc1ccd4, low: 0xd6dde0, sun: [-35, 58, 40], sunI: 2.1, hemi: .9, exposure: 1.0 },
