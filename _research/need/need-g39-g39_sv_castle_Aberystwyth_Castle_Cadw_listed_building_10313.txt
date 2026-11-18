@@ -1,0 +1,53 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=10313
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+10313
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+14/09/1962
+Date of Amendment
+Name of Property
+Aberystwyth Castle
+Address
+Location
+Unitary Authority
+Ceredigion
+Community
+Aberystwyth
+Town
+Locality
+Easting
+257956
+Northing
+281531
+Street Side
+Location
+Occupying the promontory of SW of the town centre.
+Description
+Broad Class
+Defence
+Period
+History
+Begun by Edmund of Lancaster in 1277 as part of Edward I’s Welsh Castle building programme. The labour force was mainly recruited from the west of England by Master Williams of March. Destroyed by Gruffydd ap Meredydd and Rhys ap Maelgwm in the Welsh revolt of 1282 and cost a total of £4,300. Taken by Glyndwr in 1403, recaptured by Henry of Monmouth in 1409, slighted in 1645/6.
+Exterior
+Concentric walled lozenge plan castle with dry moat to W, round corner towers to inner and outer wards; ruined coursed rubble masonry. Remains of Porth Mawr to E with footings of the hall to SW.
+To W lies the more complete inner gate tower with outer gate beyond; twin apsidal tower gateway with pointed entrance, portcullis chase, crenellated parapet and splayed stair turret to N. SW end has dungeon, mural tower to S side of inner ward.
+Now converted to recreational use with Druid Circle from 1916 Eisteddfod. Grounds laid out by John Probart architect of Shrewsbury ca 1800.
+Retaining wall to N has a terrace below, with Victorian crescent shaped 8-bay shelter with ornamented cast-iron columns.
+Interior
+Reason for designation
+Sources
+Archaeological Cambrensis, 1897, pp151-152;,
+A Chronological Summary of the Chief Events in the History of the Castle of Aberystwyth (1853);,
+P S Fry, "The David and Charles Book of Castles", pp 323-324;,
+Lewis, "Born on a Perilous Rock", p. 194,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export

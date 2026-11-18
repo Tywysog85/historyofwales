@@ -1,0 +1,88 @@
+=== SOURCE: https://coflein.gov.uk/en/site/403930
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/403930)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Henry Richards Statue
+Details
+Images
+Related Sites
+Related Archives
+Title Henry Richards Statue
+NPRN 403930
+Map Reference SN65NE
+Grid Reference SN6805659687
+Unitary (Local) Authority Ceredigion
+Old County Cardiganshire
+Type Of Site STATUE
+Period Post Medieval
+Loading Map
+Description 1893 bronze memorial statue by Albert Toft of London (1869-1949), cast by Moore of Thames Ditton. Memorial to Henry Richard (1812-88), native of Tregaron, Liberal MP for Merthyr, called 'the Member for Wales' and 'the apostle of Peace'.
+Source: Cadw list description
+SLE 06/2006
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=18476
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+18476
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+10/06/1997
+Date of Amendment
+Name of Property
+Henry Richard Memorial
+Address
+Location
+Unitary Authority
+Ceredigion
+Community
+Tregaron
+Town
+Tregaron
+Locality
+Tregaron
+Easting
+268059
+Northing
+259687
+Street Side
+Location
+Situated in the centre of the square in Tregaron.
+Description
+Broad Class
+Commemorative
+Period
+History
+1893 memorial statue by Albert Toft of London (1869-1949), cast by Moore of Thames Ditton. Memorial to Henry Richard (1812-88), native of Tregaron, Liberal MP for Merthyr, called 'the Member for Wales' and 'the apostle of Peace'.
+Exterior
+Bronze statue, 2.6 m (8' 6"), of Richard standing to speak, in everyday clothes, holding sheaf of papers headed 'PEACE' in one hand, spectacles in other. Granite 2.9 m (9' 6") pedestal with moulded cornice and plinth, inscribed 'Henry Richard A.S. Ganwyd Ebrill 3 1812 Bu Farw Awst 20 1888'. Also two affixed bronze plaques detailing Richard's achievements, one in Welsh, one in English. Surrounding low railing of 8 ornate iron posts with battered panelled sides and bulbous finials, scrolled low cast-iron panels and chains between posts.
+Interior
+Reason for designation
+Listed as the focal point of the town, a statue of historical interest, and artistic merit, by one of the sculptors associated with the New Sculpture movement of 1880-1914.
+Sources
+Carmarthen Journal 23/8/1893;,
+V. Rees Mid Western Wales 1971 68;,
+Howell & Beazley Companion Guide to S. Wales 1977 72;,
+B. Read Victorian Sculpture 1982 351-2.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://artuk.org/discover/artworks/henry-richard-18121888-272031 FAILED HTTP Error 403: Forbidden
