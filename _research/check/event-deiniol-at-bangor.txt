@@ -1,0 +1,3 @@
+=== SOURCE: https://coflein.gov.uk/en/site/43727 FAILED The read operation timed out
+
+=== SOURCE: https://web.archive.org/web/2025/https://www.britannica.com/place/Bangor-Cathedral FAILED <urlopen error timed out>
