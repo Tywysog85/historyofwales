@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The poems of Dafydd ap Gwilym in the library", "Cerddi Dafydd ap Gwilym yn y llyfrgell",
+     "The first printed book of Dafydd ap Gwilym, the Barddoniaeth of 1789 gathered by Owen Jones and William Owen Pughe, is now in the library in full: 262 poems in the Welsh of 1789, each linked to the same poem in the modern Swansea edition where it has one.",
+     "Mae llyfr printiedig cyntaf Dafydd ap Gwilym, Barddoniaeth 1789 a gasglwyd gan Owen Jones a William Owen Pughe, bellach yn y llyfrgell yn llawn: 262 o gerddi yng Nghymraeg 1789, pob un â dolen i’r un gerdd yng ngolygiad modern Abertawe lle mae ganddo un.",
+     "library-barddoniaeth-dafydd-ab-gwilym.html"),
     ("2026-11-18", "Coelbren y Beirdd: the letters cut on wood", "Coelbren y Beirdd: y llythrennau a dorrwyd ar bren",
      "A new long read on the alphabet of the bards that Iolo Morganwg had from the old bards of Glamorgan, the peithynen it was cut on, Dafydd ap Gwilym’s picture of the poet as a carpenter going to the woods, and the ogham stones of early Wales.",
      "Erthygl newydd am wyddor y beirdd a gafodd Iolo Morganwg gan hen feirdd Morgannwg, y beithynen y torrwyd hi arni, darlun Dafydd ap Gwilym o’r bardd fel saer yn mynd i’r coed, a meini ogam Cymru gynnar.",
