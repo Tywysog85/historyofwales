@@ -455,3 +455,31 @@ CITES["g55-npt-rmil-exhib"] = dict(short=("Neath Port Talbot Council, 2026", "Cy
     note=("The plaque was nominated by Neath Antiquarian Society, whose chairman Jonathan Davies said that Milland was proud of being from Neath and was known to have said: ‘When people say to me. You are English. I tell them I’m not English. I’m Welsh. Call me British if you like but never, never call me English’.",
           "Enwebwyd y plac gan Gymdeithas Hynafiaethol Castell-nedd, a dywedodd ei chadeirydd Jonathan Davies fod Milland yn falch o ddod o Gastell-nedd ac y gwyddys iddo ddweud: ‘When people say to me. You are English. I tell them I’m not English. I’m Welsh. Call me British if you like but never, never call me English’."),
     url="https://www.npt.gov.uk/council/newsroom/press-releases/article/?id=8109", lang="en")
+
+# Gwynfor Evans (second round)
+CITES["g55-nation-jmmorris"] = dict(short=("Nation.Cymru, 2020", "Nation.Cymru, 2020"), t="Tryweryn monument sculptor John Meirion Morris dies age 84 (21 September 2020)",
+    by=("Nation.Cymru", "Nation.Cymru"),
+    note=("The sculptor John Meirion Morris of Llanuwchllyn, one of Wales’s most prominent, was known for his busts of Ray Gravell, Gwynfor Evans and others, and for his design for a Tryweryn monument; he received the Glyndŵr Award in 2001.",
+          "Roedd y cerflunydd John Meirion Morris o Lanuwchllyn, un o rai amlycaf Cymru, yn adnabyddus am ei benddelwau o Ray Gravell, Gwynfor Evans ac eraill, ac am ei gynllun i gofeb Tryweryn; derbyniodd Wobr Glyndŵr yn 2001."),
+    url="https://nation.cymru/culture/tryweryn-monument-sculptor-john-meirion-morris-dies-age-84/", lang="en")
+
+# Hugh Griffith (second round)
+CITES["g55-dwb-elenroger"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgraffiadur Cymreig"), t="Jones, Elen Roger (1908–1999), actress and teacher",
+    by=("Gwen Saunders Jones (2016)", "Gwen Saunders Jones (2016)"),
+    note=("Elen Roger Jones was born in 1908 at Marian-glas, Anglesey, daughter of William Griffith, secretary of the Anglesey Education Committee, and his wife Mary; two years after her sister Siarlot came her brother Hugh Griffith (1912–1980), the world-famous actor who won an Oscar for Ben-Hur; on the wall of the Old School in Marian-glas, where the village held its concerts, plays and competitive meetings, is a plaque commemorating her brother; she herself became well known as an actress on radio, stage and television, not least as ‘Hannah Hallelujah’ in Minafon.",
+          "Ganed Elen Roger Jones yn 1908 ym Marian-glas, Môn, merch William Griffith, ysgrifennydd Pwyllgor Addysg Môn, a’i wraig Mary; ddwy flynedd wedi ei chwaer Siarlot daeth ei brawd Hugh Griffith (1912–1980), yr actor byd-enwog a enillodd Oscar am Ben-Hur; ar wal yr Hen Ysgol ym Marian-glas, lle cynhaliai’r pentref ei gyngherddau, ei ddramâu a’i gyfarfodydd cystadleuol, mae plac yn coffáu ei brawd; daeth hithau’n adnabyddus fel actores ar y radio, y llwyfan a’r teledu, nid lleiaf fel ‘Hannah Hallelujah’ yn Minafon."),
+    url="https://biography.wales/article/s11-JONE-ROG-1908", lang="en")
+
+# Gwyn Thomas (second round)
+CITES["g55-lsw-gwth"] = dict(short=("Learned Society of Wales, 2013", "Cymdeithas Ddysgedig Cymru, 2013"), t="Gwyn Thomas in the Kingdom of the Chip (31 October 2013)",
+    by=("The Learned Society of Wales", "Cymdeithas Ddysgedig Cymru"),
+    note=("A centenary evening at Barry: Gwyn Thomas was one of Wales’s most prolific writers, broadcasters and public intellectuals, who once described his work as ‘Chekov with chips’; born in Cymmer, Porth, and educated at Oxford, he moved to Barry in the 1940s and taught Spanish at Barry County Boys’ School for some twenty years; Professors Dai Smith and Peter Stead were both taught by him there, and Dai Smith wrote that the ‘blessing of laughter’ of being taught by Gwyn ‘has lit up my whole life’.",
+          "Noson canmlwyddiant yn y Barri: roedd Gwyn Thomas yn un o awduron, darlledwyr a deallusion cyhoeddus mwyaf toreithiog Cymru, a ddisgrifiodd ei waith unwaith fel ‘Chekov with chips’; ganed yn y Cymer, Porth, ac addysgwyd yn Rhydychen, symudodd i’r Barri yn y 1940au a dysgu Sbaeneg yn Ysgol Sir y Bechgyn y Barri am ryw ugain mlynedd; bu’r Athrawon Dai Smith a Peter Stead ill dau yn ddisgyblion iddo yno, ac ysgrifennodd Dai Smith fod ‘bendith chwerthin’ cael ei ddysgu gan Gwyn ‘wedi goleuo fy holl fywyd’."),
+    url="https://www.learnedsociety.wales/events-archive/events-2013-14/gwyn-thomas-in-the-kingdom-of-the-chip/", lang="en")
+
+# Dylan Thomas (second round)
+CITES["g55-dt-xmas"] = dict(short=("DylanThomas.com", "DylanThomas.com"), t="A Child’s Christmas in Wales",
+    by=("Ian Rees (2015) and Charlotte Rogers (2018), Dylan Thomas Centre", "Ian Rees (2015) a Charlotte Rogers (2018), Canolfan Dylan Thomas"),
+    note=("Written first as ‘Memories of Christmas’ for BBC Wales’s Children’s Hour (broadcast 16 December 1945), then combined with ‘Conversation about Christmas’ as A Child’s Christmas in Wales, published by Harper’s Bazaar in December 1950; Dylan recorded it for Caedmon Records in New York on 22 February 1952, and that recording of his resonant voice is still played on radio stations around the world; visitors from all over the world tell the Dylan Thomas Centre it has become part of their family’s Christmas.",
+          "Fe’i hysgrifennwyd gyntaf fel ‘Memories of Christmas’ ar gyfer Awr y Plant BBC Cymru (darlledwyd 16 Rhagfyr 1945), yna’i chyfuno â ‘Conversation about Christmas’ yn A Child’s Christmas in Wales, a gyhoeddwyd gan Harper’s Bazaar ym mis Rhagfyr 1950; recordiodd Dylan hi i Caedmon Records yn Efrog Newydd ar 22 Chwefror 1952, ac mae’r recordiad hwnnw o’i lais soniarus yn dal i gael ei chwarae ar orsafoedd radio ar draws y byd; mae ymwelwyr o bedwar ban yn dweud wrth Ganolfan Dylan Thomas iddi ddod yn rhan o Nadolig eu teulu."),
+    url="https://www.dylanthomas.com/blog/a-childs-christmas-in-wales/", lang="en")
