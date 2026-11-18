@@ -67,6 +67,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Checking sources the cloud can't open (18 November 2026)
+- Most Welsh official sites (rcahmw.gov.uk, gov.wales, eryri.gov.wales, beacons-npa.gov.uk, cymdeithasenwaulleoedd.cymru, arxiv.org) are blocked from the cloud. Start Remote Control on the PC with a numbered list of URLs and ask for verbatim quotes, dates and "NOT FOUND"; copies go in `_work\placenames` (or a job folder) and are deleted after.
+- Eryri's PDFs are blocked even on the PC's scripts: ask Ifan to download the PDF into `_work`, then have the PC session extract it with pypdf.
+- Cysill the new Welsh the same way: push a temporary `_cysill/*.txt` on the branch, the PC reads it with `git show origin/<branch>:<file>` (no checkout, so `main` stays put for publishing), then remove the folder before merging. Place-name long reads: `src/placenames_news.py`.
+
 ### Scanning slips in the library's English (18 November 2026)
 - `tools/library/fix_slips.py` mends slips left in the library books' English by hand-checked tables (one per book) plus the common ones (Avas→was, tlie→the, arid→and, a footnote number read as ' after a word). Run it after any `make_*.py` rebuild; it can run any number of times.
 - Check doubtful words against the page image: Ifan's PC fetches `archive.org/download/<id>/page/nN_w1500.jpg` (Remote Control), and the hOCR word boxes let you crop just the line. Image nN is hOCR `page_00(N+1)`.

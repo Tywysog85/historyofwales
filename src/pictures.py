@@ -155,6 +155,8 @@ PAGE = {
     "story-patrick.html": "g:place-stdavids",
     "story-tryweryn.html": "g:place-celyn@50% 55%",
     "story-epynt.html": "g:place-epynt",
+    "story-place-names-2026.html": "c:Aberdare town centre, (2) 8.15.jpg",
+    "story-welsh-names-return.html": "g:land-yr-wyddfa",
     "story-welsh-not.html": "l:iaith-1966",  # Cymdeithas yr Iaith at Llangefni, 1966 (Geoff Charles), src/art.py LEGEND_PHOTOS
     # legends that have no photograph of their own yet
     "legend-dragons.html": "g:land-dinas-emrys",
