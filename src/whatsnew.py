@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Twelve more saints of Wales, each with a page", "Deuddeg arall o seintiau Cymru, tudalen i bob un",
+     "The first batch of pages for every saint of Wales: Cynog of Brycheiniog, Collen of Llangollen, Curig of Llangurig, Ursula of Llangwyryfon, Tegla of Llandegla, Twrog of Maentwrog, Tydecho of Mallwyd, Derfel Gadarn, Maelog, Ystyffan of Llansteffan, Gwynog of Llanwnog and Sulien of Corwen and Silian, with their families, churches, wells and feast days.",
+     "Y swp cyntaf o dudalennau i bob un o seintiau Cymru: Cynog o Frycheiniog, Collen o Langollen, Curig o Langurig, Wrswla o Langwyryfon, Tegla o Landegla, Twrog o Faentwrog, Tydecho o Fallwyd, Derfel Gadarn, Maelog, Ystyffan o Lansteffan, Gwynog o Lanwnog a Sulien o Gorwen a Silian, gyda’u teuluoedd, eu heglwysi, eu ffynhonnau a’u dyddiau gŵyl.",
+     "person-collen.html"),
     ("2026-11-18", "Seven more battles from the Chronicle of the Princes, 1191 to 1257", "Saith brwydr arall o Frut y Tywysogion, 1191 i 1257",
      "Reading on into the thirteenth century, I have added seven more fights from Brut y Tywysogion, each with its own page: the Lord Rhys at Nevern, Llawhaden razed, Gwerthrynion taken in a week, the night attack at Cilcennin, Llywelyn’s siege of Brecon, the bridge over the Tywi at Carmarthen, and Newport castle broken in 1257.",
      "Wrth ddarllen ymlaen i’r drydedd ganrif ar ddeg, rwyf wedi ychwanegu saith ymladdfa arall o Frut y Tywysogion, pob un â’i dudalen ei hun: yr Arglwydd Rhys yn Nanhyfer, chwalu Llanhuadain, cipio Gwerthrynion mewn wythnos, yr ymosodiad nos yng Nghilcennin, gwarchae Llywelyn ar Aberhonddu, y bont dros Dywi yng Nghaerfyrddin, a thorri castell Trefdraeth yn 1257.",

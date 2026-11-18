@@ -844,3 +844,9 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
     _fig = _DRVP.FIGS[_k]
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
     PAGE[_pg] = "c:" + _fig[0] + "@" + _at
+
+# Every Welsh saint with a page (src/saintpages.py): a church or holy well of the saint, shown from Commons.
+import saintpages as _SPGP
+for _k, _v in _SPGP.PICS.items():
+    EXTRA[_v[0]] = tuple(_v[1:6])
+    PAGE[f"person-{_k}.html"] = "c:" + _v[0]
