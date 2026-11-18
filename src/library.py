@@ -554,6 +554,21 @@ BOOKS = [
                   "Dyma argraffiad 1867 yn gyfan yn ei Gymraeg ei hun, mewn un rhan ar bymtheg, gyda phob cân dan ei rhif a’i theitl ei hun a’r penillion wedi’u gosod fesul llinell fel y mae’r llyfr yn eu hargraffu. Gadawyd allan y nodiadau ar waelod y dudalen a’r mynegeion. Darllenwyd y testun o sgan; rwyf wedi trwsio llithriadau arferol y sganiwr drwy reol, gan gadw’r hen orgraff, ac mae’r caniadau’n darllen yn dda, ond mae sgan tudalennau olaf yr Hanes yn wael ac mae rhai geiriau yno’n dal yn anghywir: os gwelwch un, rhowch wybod i mi. Mewn ychydig fannau lle mae’r Hanes yn ailadrodd chwedl angharedig am y Ficer, ei deulu neu ffigurau eraill o hanes Cymru, rwyf wedi gadael y geiriau allan a nodi’r bwlch â …"],
          ed=[("Welsh", "Seren Foreu neu Ganwyll y Cymry; sef Gwaith Prydyddol y Parch. Rhys Prichard, M.A., gynt Ficer Llanymddyfri; ynghyd a nodiadau eglurhaol, a bywgraphiad yr awdwr, by the late Rev. Rice Rees, B.D., of St David’s College, Lampeter; third edition (Wrexham: Hughes and Son, 56 Hope Street; London: Simpkin, Marshall and Co., 1867). Scan: archive.org/details/serenforeuneugan00pric",
               "Seren Foreu neu Ganwyll y Cymry; sef Gwaith Prydyddol y Parch. Rhys Prichard, M.A., gynt Ficer Llanymddyfri; ynghyd a nodiadau eglurhaol, a bywgraphiad yr awdwr, gan y diweddar Barch. Rice Rees, B.D., o Goleg Dewi Sant, Llanbedr; trydydd argraphiad (Wrecsam: Hughes and Son, 56 Hope Street; Llundain: Simpkin, Marshall and Co., 1867). Sgan: archive.org/details/serenforeuneugan00pric")]),
+    dict(id="barddoniaeth-dafydd-ab-gwilym", en="Barddoniaeth Dafydd ab Gwilym: the poems of Dafydd ap Gwilym (1789)", cy="Barddoniaeth Dafydd ab Gwilym (1789)", era="medieval",
+         date="c. 1340–1400, printed 1789", dateCy="tua 1340–1400, argraffwyd 1789", welshOnly=True, welshIn=("the Welsh of 1789", "Cymraeg 1789"),
+         about="person-dafydd-ap-gwilym.html", pic="person-dafydd-ap-gwilym.html", aboutBookLab=("About Dafydd ap Gwilym", "Am Dafydd ap Gwilym"),
+         also=["person-owain-myfyr.html", "person-william-owen-pughe.html", "person-iolo-morganwg.html"], claims=["person-dafydd-ap-gwilym.html"],
+         partEn="this part of Barddoniaeth Dafydd ab Gwilym", partCy="y rhan hon o Farddoniaeth Dafydd ab Gwilym",
+         sumEn="Barddoniaeth Dafydd ab Gwilym, the first printed book of the poems of Dafydd ap Gwilym, greatest of the poets of Wales: all 246 numbered poems and the sixteen of the Ychwanegiad, with the editors’ address, from the London edition of 1789, in full, in its own Welsh.",
+         sumCy="Barddoniaeth Dafydd ab Gwilym, y llyfr printiedig cyntaf o gerddi Dafydd ap Gwilym, pennaf o feirdd Cymru: y 246 o gerddi rhifedig ac un ar bymtheg yr Ychwanegiad, gydag anerchiad y golygyddion, o argraffiad Llundain 1789, yn gyfan, yn ei Gymraeg ei hun.",
+         introEn=["Dafydd ap Gwilym, of Brogynin in the parish of Llanbadarn Fawr, sang in the fourteenth century, and no poet of Wales has been loved more. For four hundred years his cywyddau lived in the mouths of the people and in the books that copyists wrote out by hand, until two Welshmen in London, Owen Jones (Owain Myfyr), the furrier who gave his fortune to the old literature of Wales, and William Owen (later William Owen Pughe), gathered them from the manuscripts, with help from Iolo Morganwg, and printed them in 1789. It was the first printed collection of his poems, and it put his whole world before the reader: Ifor Hael of Basaleg, his generous patron; Dyddgu and Morfudd, the women he sang to; the birds, the wind and the summer that he sends as messengers of love; his verse quarrel with Gruffudd Gryg; and the poems of faith at the end of his life.",
+                  "The editors gathered the work from the books of the Morris brothers of Anglesey and from many other manuscripts, choosing, as they say in their address, the best reading for purity of language, sense and cynghanedd. Later scholars, reading every manuscript afresh, have found that some poems in the book are the work of other poets, and the modern edition of the poems, from Swansea University, is free to read at dafyddapgwilym.net. Here is the book of 1789 as its editors printed it, the first door through which the world came to know Dafydd’s verse.",
+                  "Here is the whole of the 1789 edition in its own Welsh, in seven parts: the editors’ address, all 246 poems under the book’s own numbers and titles, with its section heads, and the sixteen poems of the Ychwanegiad, the additions that reached the editors too late to stand in their places. The English life of the bard and the English glossary at the end are left out. The text is read from two scans, the 1789 book itself and the Liverpool reprint of 1873, word by word, keeping the 1789 spelling; where the 1789 scan was torn I have taken the word from the reprint. The verse reads well, but a few words in a hundred are still scanning slips: if you see one, please tell me."],
+         introCy=["Canodd Dafydd ap Gwilym, o Frogynin ym mhlwyf Llanbadarn Fawr, yn y bedwaredd ganrif ar ddeg, ac ni charwyd yr un o feirdd Cymru yn fwy. Am bedwar can mlynedd bu ei gywyddau fyw ar dafod y bobl ac yn y llyfrau a gopïwyd â llaw, nes i ddau Gymro yn Llundain, Owen Jones (Owain Myfyr), y crwynwr a roddodd ei gyfoeth i hen lên Cymru, a William Owen (William Owen Pughe yn ddiweddarach), eu casglu o’r llawysgrifau, gyda chymorth Iolo Morganwg, a’u hargraffu yn 1789. Hwn oedd y casgliad printiedig cyntaf o’i gerddi, a gosododd ei fyd cyfan gerbron y darllenydd: Ifor Hael o Fasaleg, ei noddwr hael; Dyddgu a Morfudd, y merched y canodd iddynt; yr adar, y gwynt a’r haf a anfonai’n llateion serch; ei ymryson ar gân â Gruffudd Gryg; a cherddi’r ffydd ar ddiwedd ei oes.",
+                  "Casglodd y golygyddion y gwaith o lyfrau’r Morrisiaid o Fôn ac o lawer llawysgrif arall, gan ddewis, fel y dywedant yn eu hanerchiad, y darlleniad gorau o ran purdeb iaith, synnwyr a chynghanedd. Wrth ddarllen pob llawysgrif o’r newydd, mae ysgolheigion diweddarach wedi canfod mai gwaith beirdd eraill yw rhai o’r cerddi yn y llyfr, ac mae’r golygiad modern o’r cerddi, gan Brifysgol Abertawe, i’w ddarllen yn rhad ar dafyddapgwilym.net. Dyma lyfr 1789 fel y’i hargraffwyd gan ei olygyddion, y drws cyntaf y daeth y byd drwyddo i adnabod cerddi Dafydd.",
+                  "Dyma argraffiad 1789 yn gyfan yn ei Gymraeg ei hun, mewn saith rhan: anerchiad y golygyddion, y 246 o gerddi dan rifau a theitlau’r llyfr ei hun, gyda phenawdau ei adrannau, ac un ar bymtheg cerdd yr Ychwanegiad, a ddaeth i law’r golygyddion yn rhy hwyr i sefyll yn eu lle. Gadawyd allan fuchedd Saesneg y bardd a’r eirfa Saesneg ar y diwedd. Darllenwyd y testun o ddau sgan, llyfr 1789 ei hun ac adargraffiad Lerpwl 1873, air wrth air, gan gadw orgraff 1789; lle’r oedd sgan 1789 wedi’i rwygo cymerais y gair o’r adargraffiad. Mae’r cerddi’n darllen yn dda, ond mae ambell air ym mhob cant yn llithriad sganio o hyd: os gwelwch un, rhowch wybod i mi."],
+         ed=[("Welsh", "Barddoniaeth Dafydd ab Gwilym. O grynhoad Owen Jones, a William Owen (Llundain: argraphwyd gan H. Baldwin, 1789). Scans: archive.org/details/bim_eighteenth-century_barddoniaeth-dafydd-ab-g_dafydd-ap-gwilym_1789 (the 1789 book) and archive.org/details/barddoniaethdafy00dafy (the Liverpool reprint, ed. Cynddelw, I. Foulkes, 1873)",
+              "Barddoniaeth Dafydd ab Gwilym. O grynhoad Owen Jones, a William Owen (Llundain: argraphwyd gan H. Baldwin, 1789). Sganiau: archive.org/details/bim_eighteenth-century_barddoniaeth-dafydd-ab-g_dafydd-ap-gwilym_1789 (llyfr 1789) ac archive.org/details/barddoniaethdafy00dafy (adargraffiad Lerpwl, gol. Cynddelw, I. Foulkes, 1873)")]),
 ]
 BY_ID = {b["id"]: b for b in BOOKS}
 
@@ -578,7 +593,7 @@ def ch_href(b, c):
 
 
 def words(c):
-    return sum(len(p.split()) for p in c.get("welsh", []) + c.get("english", []))
+    return sum(len(p.split()) for p in c.get("welsh", []) + c.get("english", []) if not p.startswith("@@"))
 
 
 # the chapter of a book that a page of the site tells of: {"mabinogi-pwyll.html": (book, chapter)}, for "Read it in full" links
@@ -642,6 +657,7 @@ CSS = """
 .lib-switch button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#111}
 .lib-cols{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:start;margin-top:1.6rem}
 .lib-col .verse{padding-left:1.2rem;border-left:3px solid var(--line,#ddd)}
+.lib-mod{font-size:.85rem;margin:-.5rem 0 .8rem;opacity:.85}
 .lib-cols.one{grid-template-columns:minmax(0,46rem)}
 .lib-col h2{font-family:var(--f-mono);font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 .9rem;padding-bottom:.5rem;border-bottom:1px solid var(--line)}
 .lib-col p{margin:0 0 1em;line-height:1.75;font-size:1.04rem}
@@ -823,7 +839,12 @@ def book_page(i):
 def _paras(ps):
     out = ""
     for p in ps:
-        if p.startswith("## "):
+        if p.startswith("@@modern "):   # the same poem in a modern edition (link_dafydd.py)
+            n, en, cy = p[9:].split("|")
+            out += (f'<p class="lib-mod"><a href="{e(en)}" target="_blank" rel="noopener">{bi(f"The modern Swansea edition: poem {n}", f"Golygiad modern Abertawe: cerdd {n}")} ↗</a></p>')
+        elif p == "@@notmodern":
+            out += f'<p class="lib-mod">{bi("Not among the poems of the modern Swansea edition.", "Nid yw ymhlith cerddi golygiad modern Abertawe.")}</p>'
+        elif p.startswith("## "):
             out += f"<h3>{e(p[3:])}</h3>"
         elif "\n" in p:   # a poem: its lines kept
             out += f'<p class="verse">{"<br>".join(e(x) for x in p.split(chr(10)))}</p>'

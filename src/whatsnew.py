@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The poems of Dafydd ap Gwilym in the library", "Cerddi Dafydd ap Gwilym yn y llyfrgell",
+     "The first printed book of Dafydd ap Gwilym, the Barddoniaeth of 1789 gathered by Owen Jones and William Owen Pughe, is now in the library in full: 262 poems in the Welsh of 1789, each linked to the same poem in the modern Swansea edition where it has one.",
+     "Mae llyfr printiedig cyntaf Dafydd ap Gwilym, Barddoniaeth 1789 a gasglwyd gan Owen Jones a William Owen Pughe, bellach yn y llyfrgell yn llawn: 262 o gerddi yng Nghymraeg 1789, pob un â dolen i’r un gerdd yng ngolygiad modern Abertawe lle mae ganddo un.",
+     "library-barddoniaeth-dafydd-ab-gwilym.html"),
     ("2026-11-18", "Over thirty old books about Wales added to the library", "Dros ddeg ar hugain o hen lyfrau am Gymru yn y llyfrgell",
      "The library has grown again: Skene’s Four Ancient Books, the Iolo Manuscripts and Barddas, Enwogion Cymru, Cymru Fu, the Historie of Cambria of 1584, The Cymry of ’76, an 18th-century chapbook on the thirteen shires of Wales with my own English beside it, and the old Welsh dictionaries from Salesbury to Spurrell.",
      "Mae’r llyfrgell wedi tyfu eto: Four Ancient Books Skene, Iolo Manuscripts a Barddas, Enwogion Cymru, Cymru Fu, Historie of Cambria 1584, The Cymry of ’76, llyfryn o’r ddeunawfed ganrif ar dair sir ar ddeg Cymru gyda fy Saesneg i wrth ei ochr, a’r hen eiriaduron Cymraeg o Salesbury i Spurrell.",
