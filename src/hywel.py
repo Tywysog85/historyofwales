@@ -7,7 +7,7 @@
 #   "|| Left | Right"       a row of a two-column table (rows next to each other make one table)
 
 STORY = dict(id="hywel", era="kings", art="book", mins=12,
-  people=["hywel-dda"], places=["hendygwyn"], events=["The laws of Hywel Dda"],
+  people=["hywel-dda", "dyfnwal-moelmud"], places=["hendygwyn"], events=["The laws of Hywel Dda"],
   en="Hywel Dda and the laws of Wales", cy="Hywel Dda a chyfraith Cymru",
   sumEn="The king Wales remembers as the Good, and the law that carried his name for six hundred years: fair to women, merciful to the hungry, and built on making peace.",
   sumCy="Y brenin a gofia Cymru fel Hywel Dda, a’r gyfraith a ddygodd ei enw am chwe chan mlynedd: teg i fenywod, trugarog wrth y newynog, ac wedi’i hadeiladu ar wneud heddwch.",

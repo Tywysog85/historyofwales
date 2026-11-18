@@ -28,6 +28,8 @@ import silver as _SVP
 ALL = ALL + _SVP.PEOPLE  # Thomas Bushell and Sir Carbery Pryse (src/silver.py)
 import copper as _CUP
 ALL = ALL + _CUP.PEOPLE  # Jonathan Roose and John Henry Vivian (src/copper.py)
+import figures as _FIG
+ALL = ALL + _FIG.PEOPLE  # major figures found missing in the November 2026 audit (src/figures.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]

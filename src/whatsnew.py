@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Nine more great figures of Welsh history", "Naw arall o fawrion hanes Cymru",
+     "New pages on Gwrtheyrn and his son Gwerthefyr Fendigaid, Saint Garmon of the Alleluia victory, Saint Tudful of Merthyr, Saint Tysilio of Meifod, Camber son of Brutus, the lawgiver Dyfnwal Moelmud, Edmund Tudor, father of Henry VII, and Keir Hardie, member for Merthyr.",
+     "Tudalennau newydd ar Wrtheyrn a’i fab Gwerthefyr Fendigaid, Sant Garmon a buddugoliaeth Alelwia, Santes Tudful o Ferthyr, Sant Tysilio o Feifod, Camber fab Brutus, y deddfwr Dyfnwal Moelmud, Edmwnd Tudur, tad Harri VII, a Keir Hardie, aelod dros Ferthyr.",
+     "person-gwrtheyrn.html"),
     ("2026-11-18", "Dafydd Nanmor and Tudur Aled in full", "Dafydd Nanmor a Thudur Aled yn llawn",
      "Dafydd Nanmor’s cywydd to Llio’s hair and Tudur Aled’s Wheel of Truth and his poem asking for a horse, from Gorchestion Beirdd Cymru (1773) and Ceinion Llenyddiaeth Gymreig (1876), each beside my English.",
      "Cywydd Dafydd Nanmor i wallt Llio, a Throell y Gwir Tudur Aled a’i gywydd i ofyn march, o Orchestion Beirdd Cymru (1773) a Cheinion Llenyddiaeth Gymreig (1876), pob un wrth ochr fy Saesneg.",
