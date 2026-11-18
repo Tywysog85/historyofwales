@@ -1,17 +1,12 @@
 {
- "branch": "",
- "out": "_research/text/buildings3",
- "page_chars": 14000,
+ "branch": "claude/project-thread-xok5sk",
+ "out": "_research/fulltext",
  "items": [
   {
-   "key": "c-unnos",
-   "urls": [
-    "https://bangor.ac.uk/iswe/squatter-settlement-on-newtown-mountain",
-    "https://journals.library.wales/view/1093205/1093441/48",
-    "https://journals.library.wales/view/1093205/1094650/93",
-    "https://coflein.gov.uk/en/site/402595/",
-    "https://coflein.gov.uk/en/site/410446/",
-    "https://heneb.org.uk/hcla/gower/welsh-moor-and-forest-common/"
+   "key": "llandaf-xml",
+   "raw": [
+    "https://archive.org/download/liberlandavensi00reesgoog/liberlandavensi00reesgoog_djvu.xml",
+    "https://archive.org/download/liberlandavensi00reesgoog/liberlandavensi00reesgoog_page_numbers.json"
    ]
   }
  ]
