@@ -62,6 +62,10 @@ FIGS = {**FIGS, **_RP.FIGS}
 CITES = {**CITES, **_RP.CITES}
 REFS = {**REFS, **_RP.REFS}
 BY_ID.update({t["id"]: t for t in _RP.TEXTS})
+import welshtexts_full as _WF  # noqa: E402  whole texts added to pages that had only a guide (Ifan, 18 Nov 2026)
+FIGS = {**FIGS, **_WF.FIGS}
+for _k, (_en, _cy) in _WF.EXTRA.items():
+    PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
 
 # page-top pictures: a picture ref, or the name of another page whose picture to share
 PICS = {t["id"]: t["pic"] for t in TEXTS}
