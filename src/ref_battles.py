@@ -1373,6 +1373,43 @@ R("caereinion1167", "Caereinion castle", "Castell Caereinion", 1167, "1167 (1166
   "Gyrrodd tywysogion Gwynedd a Deheubarth Owain Cyfeiliog ar ffo a rhannu Caereinion a Thafolwern. Daeth yn ôl gyda byddin Normanaidd, cipio castell Caereinion a’i losgi.",
   "welsh", "o", ["person-owain-gwynedd.html", "person-yr-arglwydd-rhys.html"])
 
+# Batch 3, 1191–1257 (Brut years as they stand).
+R("nevern1191", "Nevern castle taken", "Cipio castell Nanhyfer", 1191, "1191", "1191", (52.026, -4.796), "medieval",
+  "The Lord Rhys against the FitzMartin lords of Cemaes", "Yr Arglwydd Rhys yn erbyn arglwyddi FitzMartin Cemaes",
+  "The Lord Rhys took the castle of Nevern and won Cemaes back for Deheubarth. It held for the rest of his life; only after his death did the FitzMartins return and build a new castle at Newport.",
+  "Cipiodd yr Arglwydd Rhys gastell Nanhyfer ac ennill Cemaes yn ôl i Ddeheubarth. Daliodd am weddill ei oes; dim ond wedi ei farw y daeth y FitzMartiniaid yn ôl a chodi castell newydd yn Nhrefdraeth.",
+  "normans", "w", ["person-yr-arglwydd-rhys.html"])
+R("llawhaden1193", "Llawhaden castle razed", "Chwalu castell Llanhuadain", 1193, "1193", "1193", (51.822, -4.802), "medieval",
+  "Hywel Sais and Maelgwn’s war band against the Flemings", "Hywel Sais a theulu Maelgwn yn erbyn y Fflemiaid",
+  "Hywel Sais, son of the Lord Rhys, had Llawhaden pulled down. The Flemings fell on the Welsh without warning and drove them off, but the Welsh came straight back and razed the castle to the ground.",
+  "Parodd Hywel Sais, mab yr Arglwydd Rhys, dynnu Llanhuadain i lawr. Ymosododd y Fflemiaid yn ddirybudd a’u gyrru ymaith, ond daeth y Cymry yn ôl ar unwaith a chwalu’r castell i’r llawr.",
+  "normans", "w", ["person-yr-arglwydd-rhys.html", "person-maelgwn-ap-rhys.html"])
+R("gwerthrynion1202", "Gwerthrynion castle taken", "Cipio castell Gwerthrynion", 1202, "July 1202 · place not certain", "Gorffennaf 1202 · lle ansicr", None, "medieval",
+  "The Welsh against Roger Mortimer’s garrison", "Y Cymry yn erbyn gwarchodlu Roger Mortimer",
+  "The Welsh attacked Roger Mortimer’s castle of Gwerthrynion, forced the garrison to give it up within the week and burned it to the ground.",
+  "Ymosododd y Cymry ar gastell Roger Mortimer yng Ngwerthrynion, gorfodi’r gwarchodlu i’w roi i fyny o fewn yr wythnos a’i losgi i’r llawr.",
+  "normans", "w", ["person-llywelyn-fawr.html"])
+R("cilcennin1209", "Cilcennin: the night attack", "Cilcennin: yr ymosodiad nos", 1209, "1209 (as the Brut gives it)", "1209 (fel y rhydd y Brut)", (52.208, -4.165), "medieval",
+  "Rhys Ieuanc and Owain ap Gruffudd against Maelgwn ap Rhys and his French and Welsh army", "Rhys Ieuanc ac Owain ap Gruffudd yn erbyn Maelgwn ap Rhys a’i fyddin o Ffrancod a Chymry",
+  "The young grandsons of the Lord Rhys chose three hundred men and fell by night on their uncle Maelgwn’s great army at Cilcennin, killing many, taking prisoners and putting the rest to flight.",
+  "Dewisodd wyrion ifanc yr Arglwydd Rhys dri chant o wŷr ac ymosod liw nos ar fyddin fawr eu hewythr Maelgwn yng Nghilcennin, gan ladd llawer, dal carcharorion a gyrru’r gweddill ar ffo.",
+  "welsh normans", "o", ["person-maelgwn-ap-rhys.html"])
+R("brecon1233", "Llywelyn’s siege of Brecon", "Gwarchae Llywelyn ar Aberhonddu", 1233, "1233", "1233", (51.950, -3.392), "medieval",
+  "Llywelyn ab Iorwerth against the castles of Brycheiniog and the border", "Llywelyn ab Iorwerth yn erbyn cestyll Brycheiniog a’r gororau",
+  "Llywelyn besieged Brecon castle for a month with siege engines and burned the town, then on his way home burned Clun, Welshpool and Oswestry and razed the Red Castle.",
+  "Gwarchaeodd Llywelyn ar gastell Aberhonddu am fis gyda pheiriannau a llosgi’r dref, yna ar ei ffordd adref llosgodd Glun, y Trallwng a Chroesoswallt a bwrw’r Castell Coch i’r llawr.",
+  "english normans", "o", ["person-llywelyn-fawr.html"])
+R("carmarthen1233", "The siege of Carmarthen and the bridge on the Tywi", "Gwarchae Caerfyrddin a’r bont ar Dywi", 1233, "1233", "1233", (51.856, -4.307), "medieval",
+  "The princes of Deheubarth, Llywelyn’s army and the earl of Pembroke against the king’s garrison", "Tywysogion Deheubarth, byddin Llywelyn ac iarll Penfro yn erbyn gwarchodlu’r brenin",
+  "The princes of the south besieged Carmarthen for three months and bridged the Tywi, until armed sailors came up on the tide and broke the bridge. Rhys Gryg was mortally wounded in the attack.",
+  "Gwarchaeodd tywysogion y de ar Gaerfyrddin am dri mis a chodi pont dros Dywi, nes i longwyr arfog ddod i fyny gyda’r llanw a thorri’r bont. Clwyfwyd Rhys Gryg yn angheuol yn yr ymosodiad.",
+  "english", "o", ["person-rhys-gryg.html", "person-llywelyn-fawr.html"])
+R("trefdraeth1257", "Newport castle broken", "Torri castell Trefdraeth", 1257, "Summer 1257", "Haf 1257", (52.016, -4.833), "medieval",
+  "Maredudd ap Rhys and Rhys Fychan against the lords of Cemaes", "Maredudd ap Rhys a Rhys Fychan yn erbyn arglwyddi Cemaes",
+  "In the year Llywelyn ap Gruffudd won Cemaes, Maredudd ap Rhys and Rhys Fychan broke Newport castle together, burned Rhos to the walls of Haverford and took a castle in Glamorgan.",
+  "Ym mlwyddyn goresgyn Cemaes gan Lywelyn ap Gruffudd, torrodd Maredudd ap Rhys a Rhys Fychan gastell Trefdraeth gyda’i gilydd, llosgi Rhos hyd furiau Hwlffordd a chipio castell ym Morgannwg.",
+  "normans", "w", ["person-llywelyn-ap-gruffudd.html"])
+
 # Who each battle was against, for the filter on battles.html. A battle can be against more than one.
 AGAINST = {
     "rome": ("Rome", "Rhufain"), "saxons": ("Saxons and Angles", "Saeson ac Eingl"), "vikings": ("Vikings", "Llychlynwyr"),
