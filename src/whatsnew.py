@@ -8,6 +8,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Welsh names of the mountains come home", "Enwau Cymraeg y mynyddoedd yn dod adref",
+     "A new long read on how Yr Wyddfa, Eryri and Bannau Brycheiniog are being called by their own names again: the Historia Brittonum’s mountains of Eryri, the National Park votes of 2022 and 2023, the true names of Eryri’s lakes, and the names gathered from people’s memories.",
+     "Darlleniad hir newydd ar sut y mae’r Wyddfa, Eryri a Bannau Brycheiniog yn cael eu galw wrth eu henwau eu hunain eto: mynyddoedd Eryri yn yr Historia Brittonum, pleidleisiau’r Parciau Cenedlaethol yn 2022 a 2023, enwau cywir llynnoedd Eryri, a’r enwau a gasglwyd o gof pobl.",
+     "story-welsh-names-return.html"),
+    ("2026-11-18", "New light on old place-names", "Goleuni newydd ar hen enwau lleoedd",
+     "What 2026 brought to the study of Welsh place-names: old maps of every county online, Richard Morgan’s half a million old spellings, a study of whether names fit the land, and over 7,000 names from local memory. With Aberdâr followed from 1203 to today.",
+     "Yr hyn a ddaeth â 2026 i astudio enwau lleoedd Cymru: hen fapiau pob sir ar-lein, hanner miliwn o hen sillafiadau Richard Morgan, astudiaeth a yw enwau’n gweddu i’r tir, a thros 7,000 o enwau o’r cof lleol. Gydag Aberdâr wedi’i dilyn o 1203 hyd heddiw.",
+     "story-place-names-2026.html"),
     ("2026-11-18", "Nine more great figures of Welsh history", "Naw arall o fawrion hanes Cymru",
      "New pages on Gwrtheyrn and his son Gwerthefyr Fendigaid, Saint Garmon of the Alleluia victory, Saint Tudful of Merthyr, Saint Tysilio of Meifod, Camber son of Brutus, the lawgiver Dyfnwal Moelmud, Edmund Tudor, father of Henry VII, and Keir Hardie, member for Merthyr.",
      "Tudalennau newydd ar Wrtheyrn a’i fab Gwerthefyr Fendigaid, Sant Garmon a buddugoliaeth Alelwia, Santes Tudful o Ferthyr, Sant Tysilio o Feifod, Camber fab Brutus, y deddfwr Dyfnwal Moelmud, Edmwnd Tudur, tad Harri VII, a Keir Hardie, aelod dros Ferthyr.",

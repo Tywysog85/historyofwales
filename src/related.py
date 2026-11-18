@@ -46,6 +46,8 @@ RELATED = {
     "language": ["welsh-not", "welsh-revival", "celts"],
     "welsh-not": ["language", "welsh-revival", "revival"],
     "welsh-revival": ["welsh-not", "language", "revival"],
+    "place-names-2026": ["welsh-names-return", "language", "welsh-revival"],
+    "welsh-names-return": ["place-names-2026", "welsh-revival", "language"],
     "iolo": ["druids", "celts", "writers"],
     # industry and the wider world
     "industry": ["coal", "slate-roofing-the-world", "firsts"],
@@ -138,6 +140,8 @@ STORY_SUBJECTS = {
     "language": ["language"],
     "welsh-not": ["language"],
     "welsh-revival": ["language"],
+    "place-names-2026": ["language"],
+    "welsh-names-return": ["language", "modern"],
     "iolo": ["books", "language"],
     "industry": ["industry"],
     "coal": ["industry"],

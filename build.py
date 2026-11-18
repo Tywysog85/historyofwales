@@ -4328,7 +4328,8 @@ def welsh_page():
                       "How Welsh sounds", "Sut mae’r Gymraeg yn swnio")
             + section(f'<div class="chips cyw-jump">{jump}</div>{secs}', "Beginner’s phrases", "Ymadroddion i ddechreuwyr")
             + section(note + f'<p class="more-row" style="margin-top:2rem"><a class="btn" href="index.html#language">{bi("Place-name decoder", "Datgodiwr enwau lleoedd")} →</a> '
-                      f'<a class="btn" href="story-language.html">{bi("How the language survived", "Sut y goroesodd yr iaith")} →</a> <a class="btn" href="pairs.html">{bi("Word pairs game", "Gêm parau geiriau")} →</a></p>'))
+                      f'<a class="btn" href="story-language.html">{bi("How the language survived", "Sut y goroesodd yr iaith")} →</a> <a class="btn" href="pairs.html">{bi("Word pairs game", "Gêm parau geiriau")} →</a> '
+                      f'<a class="btn" href="story-welsh-names-return.html">{bi("The Welsh names of the mountains", "Enwau Cymraeg y mynyddoedd")} →</a></p>'))
     return page("welsh.html", "Learn Welsh · History of Wales", "A Welsh word of the day with its history, and the beginner’s phrases every visitor to Wales needs, with sound guides.",
                 main, era="modern", og_type="website", active="welsh.html", extra=WELSH_SCRIPT)
 # ---------- saints of Wales (src/saints.py) ----------
