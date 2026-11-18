@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Hywel ab Owain Gwynedd’s love poems, and the Hirlas in full", "Cerddi serch Hywel ab Owain Gwynedd, a’r Hirlas yn llawn",
+     "The poems of two princes who were poets, Hywel ab Owain Gwynedd and Owain Cyfeiliog, are now on the site in full Welsh with long guides: Hywel’s ‘My choice’ and ‘I love the summer time’, Owain’s ride around Wales with his war band and the whole Hirlas, with Gwynfardd Brycheiniog’s awdl to the Lord Rhys and Daniel ap Llosgwrn Mew’s elegy for Owain Gwynedd.",
+     "Mae cerddi dau dywysog a oedd yn feirdd, Hywel ab Owain Gwynedd ac Owain Cyfeiliog, ar y wefan bellach yn Gymraeg llawn gydag arweiniad hir: ‘Fy newis i’ a ‘Caraf amser haf’ Hywel, taith Owain o amgylch Cymru gyda’i osgordd a’r Hirlas gyfan, gydag awdl Gwynfardd Brycheiniog i’r Arglwydd Rhys a marwnad Daniel ap Llosgwrn Mew i Owain Gwynedd.",
+     "text-hywel-fy-newis.html"),
     ("2026-11-18", "The Lives of the Welsh Saints in full", "Bucheddau’r Saint yn llawn",
      "The fifth book in the library of the old books in full: the lives of Dewi, Cadog, Illtud, Beuno, Padarn, Gwenfrewi and fifteen more, with Bonedd y Saint and the hymns to Curig, the Latin and the Welsh beside W. J. Rees’s English of 1853.",
      "Y pumed llyfr yn llyfrgell yr hen lyfrau yn llawn: bucheddau Dewi, Cadog, Illtud, Beuno, Padarn, Gwenfrewi a phymtheg arall, gyda Bonedd y Saint a’r emynau i Gurig, y Lladin a’r Gymraeg wrth ochr Saesneg W. J. Rees o 1853.",
