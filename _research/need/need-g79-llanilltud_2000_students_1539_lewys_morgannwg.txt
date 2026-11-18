@@ -1,0 +1,5 @@
+=== SOURCE: https://www.illtudsgalileechapel.org.uk/britains-earliest-centre-of-learning/saint-illtud/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.illtudsgalileechapel.org.uk'. (_ssl.c:1010)>
+
+=== SOURCE: https://web.archive.org/web/20150924033649/http://www.illtudsgalileechapel.org.uk/britains-earliest-centre-of-learning/saint-illtud/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.illtudsgalileechapel.org.uk/britains-earliest-centre-of-learning/the-celtic-crosses/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.illtudsgalileechapel.org.uk'. (_ssl.c:1010)>

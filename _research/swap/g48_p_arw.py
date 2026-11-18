@@ -1,0 +1,16 @@
+FILE="person_long_industrial_c"; PAGE="alfred-russel-wallace"
+EDITS=[
+(0,"Alfred Russel Wallace was born at Usk, and he became a naturalist in the hills and valleys of Wales. In the Malay Archipelago he found, on his own, the theory of evolution by natural selection, and his paper was read beside Charles Darwin’s in London in 1858. He was called the father of biogeography, and the line that divides the animals of Asia from those of Australia still bears his name.[[cite:pi-arw-dwb,g32-abbey-wallace]]",
+ "Ganed Alfred Russel Wallace ym Mrynbuga, a daeth yn naturiaethwr ym mryniau a chymoedd Cymru. Yn Ynysfor Malay daeth o hyd, ar ei ben ei hun, i ddamcaniaeth esblygiad drwy ddethol naturiol, a darllenwyd ei bapur ochr yn ochr â phapur Charles Darwin yn Llundain yn 1858. Fe’i galwyd yn dad bioddaearyddiaeth, ac mae’r llinell sy’n rhannu anifeiliaid Asia oddi wrth rai Awstralia yn dal i ddwyn ei enw.[[cite:pi-arw-dwb,g32-abbey-wallace]]"),
+(9,"In these years he began to learn Welsh. He went to services in the chapels and lodged with Welsh-speaking families, among them the family at Bryn Coch near Neath.[[cite:pi-arw-dwb]]",
+ "Yn y blynyddoedd hyn dechreuodd ddysgu Cymraeg. Âi i oedfaon yn y capeli a lletyai gyda theuluoedd Cymraeg, yn eu plith y teulu ym Mryn Coch ger Castell-nedd.[[cite:pi-arw-dwb]]"),
+(11,"It was at Neath that his love of nature took hold. He studied botany, became joint-curator of the town’s museum and lectured on science at the new Mechanics’ Institute, whose building, finished in 1847, he designed himself. In 1847 he published his first scientific note, on a rare beetle he had found in the upper Neath valley.[[cite:pi-arw-dwb,g32-cadw-neathmi]]",
+ "Yng Nghastell-nedd y gafaelodd ei gariad at fyd natur. Astudiodd fotaneg, daeth yn gyd-guradur amgueddfa’r dref a darlithiodd ar wyddoniaeth yn Sefydliad newydd y Gweithwyr, adeilad a orffennwyd yn 1847 ac a gynlluniwyd ganddo ef ei hun. Yn 1847 cyhoeddodd ei nodyn gwyddonol cyntaf, am chwilen brin a gafodd yn rhan uchaf cwm Nedd.[[cite:pi-arw-dwb,g32-cadw-neathmi]]"),
+(13,"In 1848 he sailed for South America with his friend Henry Walter Bates, and spent four years on the Amazon and the Rio Negro. From 1854 to 1862 he travelled through the Malay Archipelago, collecting and studying the animals of island after island.[[cite:pi-arw-dwb,g32-abbey-wallace]]",
+ "Yn 1848 hwyliodd i Dde America gyda’i gyfaill Henry Walter Bates, a threuliodd bedair blynedd ar yr Amason a’r Rio Negro. O 1854 hyd 1862 teithiodd drwy Ynysfor Malay, yn casglu ac yn astudio anifeiliaid ynys ar ôl ynys.[[cite:pi-arw-dwb,g32-abbey-wallace]]"),
+(14,"There he worked out the theory of evolution by natural selection, independently of Charles Darwin. He sent his essay to Darwin, and on 1 July 1858 the two papers were read together at the Linnean Society in London.[[cite:pi-arw-dwb,g32-smith-ternate]]",
+ "Yno y gweithiodd allan ddamcaniaeth esblygiad drwy ddethol naturiol, yn annibynnol ar Charles Darwin. Anfonodd ei ysgrif at Darwin, ac ar 1 Gorffennaf 1858 darllenwyd y ddau bapur gyda’i gilydd yn y Gymdeithas Linneaidd yn Llundain.[[cite:pi-arw-dwb,g32-smith-ternate]]"),
+(16,("keys","pi-arw-dwb"),("keys","pi-arw-dwb")),
+(19,("keys","pi-arw-dwb"),("keys","pi-arw-dwb")),
+(21,("keys","pi-arw-dwb,g32-abbey-wallace"),("keys","pi-arw-dwb,g32-abbey-wallace")),
+]

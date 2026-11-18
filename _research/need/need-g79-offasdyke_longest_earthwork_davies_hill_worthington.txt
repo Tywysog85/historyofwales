@@ -1,0 +1,7 @@
+=== SOURCE: https://web.archive.org/web/20151006110053/http://www.cpat.org.uk/offa/what.htm FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20160303181015/http://www.cpat.org.uk/offa/offrev.htm FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.cpat.org.uk/offa/what.htm FAILED HTTP Error 410: Gone
+
+=== SOURCE: https://www.cpat.org.uk/offa/offrev.htm FAILED HTTP Error 410: Gone

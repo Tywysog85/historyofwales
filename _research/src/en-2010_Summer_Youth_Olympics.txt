@@ -1,0 +1,123 @@
+=== SOURCE: https://www.academia.edu/5285382 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20100815191057/http://www.bbc.co.uk/news/10978576 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.bbc.co.uk/news/10978576
+TITLE: Youth Olympic games gamble for Singapore - BBC News
+Image caption, The games budget has trebled since Singapore won hosting rights
+By Sharanjit Leyl BBC Asia Business Report, Singapore
+The first ever Youth Olympic games opened in Singapore this weekend with an elaborate ceremony featuring over 7,000 young performers dancing on a floating platform and several fireworks displays over the course of the two hour show.
+The event features around 3,600 athletes aged between 14 to 18 from 204 countries.
+They will compete in the same 26 sports that are represented in the current summer Olympics.
+'Once in a lifetime'
+The games were the brainchild of the President of the International Olympic Committee (IOC), Jacques Rogge, who said before the opening ceremony on Saturday that he felt like an expectant father awaiting the birth of a child.
+Image caption, The event will be a memorable experience for its young competitors
+It was a culmination of his long-term desire to create a global sporting event for young people.
+For athletes like 15-year old Jeffrey Lightfoot, who was one of the torchbearers, it's a chance to fulfil a childhood goal.
+The aptly named Lightfoot is the captain of the Singapore youth football team. He has been playing soccer competitively since he was seven.
+"It's a once in a lifetime opportunity," he says.
+"It's a very rare chance to be playing for Singapore and playing for these big Youth Olympic games, because you can only go to the Youth Olympics once in your life."
+Budget questions
+But behind the hopes of the young athletes are worries over mounting costs and how much interest there would be in these new games.
+Singapore won the bid to host the games in a tight race with Moscow more than two years ago, and the government has spent nearly $290m (£186m) on them.
+That's three times above the original budget of around $90m which was submitted to the IOC.
+It's sparked criticism on internet blogs, one of the few places Singaporeans can voice their frustrations within the tightly-controlled city-state.
+The government minister in charge of spending on the games, Vivian Balakrishnan, is unapologetic.
+"If I could rewind time, with the benefit of hindsight, I should have budgeted a larger amount in the first place," he says.
+"But the real question is if I knew that it was going to cost this amount, would I still have proceeded to bid for the games? The answer is a definite 'yes'."
+Mr Balakrishnan, the Minister of Community Development, Youth and Sports sees it as a chance to extend Singapore's image as an efficient globally connected city.
+"I think this is not a trifling amount," he admits.
+"But it is an amount that will give us value for money in terms of positioning ourselves, in terms of marketing ourselves, in terms of making sure we are on everyone's radar screen the next time they make an investment decision, the next time they decide to site an international or regional headquarters or the next time they decide to expand their business."
+Slow sponsor take-up
+But, unlike the summer Olympics where the numbers of viewers tuning in from all around the world is more or less known, the fact it is the first time the Youth Olympic games are being held means a risk for both governments and sponsors undertaking the cost.
+Ng Ser Miang, the chairman of the Singapore Youth Olympics Organising Committee admits that it was a struggle at first to find companies to spend the money because the games are a first.
+"In the case of sponsors, it was slow in the take-up," he says.
+"But I think once they know the concept and they understand what these youth Olympics games is all about, we had a good response.
+"We managed to raise about 60 million Singapore dollars and I think what is good is that they agree that this is a case where they should promote the games more than their own products."
+And that is precisely what a number of the sponsors have done.
+'Out on a limb'
+Coca Cola says it the longest serving continuous corporate sponsor of the main Olympic Games.
+And according to its public affairs director in Singapore, June Kong-Dhanabalan, the goal of the company is to "help raise the awareness and excitement of the games and make some genuine consumer connections".
+For the Youth Olympics, Coca Cola has provided cash and products - including more than 1.5 million cans and bottles of its various beverages.
+Ms Dhanabalan adds that Coca Cola stands behind the Singaporean organising committee's decision in going "out on a limb".
+No targets
+Also going out on a limb with these new games is Procter & Gamble.
+Unlike Coca Cola, they are a new sponsor, having just signed up with the IOC in a 10-year deal last month.
+Image caption, Procter & Gamble has helped with costs for participants' families
+But they had some prior experience, sponsoring Team America at the Winter Olympics in Vancouver this year.
+Marc Pritchard, P&G's global branding chief, says that campaign brought in $100m of extra sales for their products, a number which met with their targets.
+However they, like other sponsor
+
+=== SOURCE: https://www.singapore2010.sg/public/sg2010/en/en_about_us/en_youth_olympics_games.html FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.todayonline.com/Sports/EDC100731-0000092/Swim-sensation-Phelps-and-lightning-Bolt-will-miss-Youth-Olympics FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.olympic.org/uk/news/olympic_news/full_story_uk.asp?id=2491 FAILED The read operation timed out
+
+=== SOURCE: https://www.channelnewsasia.com/stories/singaporelocalnews/view/305988/1/.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://news.asiaone.com/News/Education/Story/A1Story20080803-80282.html FAILED <urlopen error [Errno 104] Connection reset by peer>
+
+=== SOURCE: https://www.channelnewsasia.com/stories/specialreport/news/308278_61/1/.html FAILED HTTP Error 404: Not Found
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.gamesbids.com/cgi-bin/news/viewnews.cgi?category=1&id=1200925222
+https://www.channelnewsasia.com/stories/singaporelocalnews/view/338888/1/.html
+https://www.channelnewsasia.com/stories/specialreport/news/336931_61/1/.html
+https://www.channelnewsasia.com/stories/specialreport/news/331768_61/1/.html
+https://www.channelnewsasia.com/stories/specialreport/news/331751_61/1/.html
+https://www.singapore2010.sg/public/sg2010/en/en_news/en_media_releases/en_20090626_fairmont_singapore_is_the_official_hotel_to_host_singapore2010.html
+https://app.mfa.gov.sg/pr/read_content.asp?View,15185,
+https://seattletimes.nwsource.com/html/sports/2012622369_apolyyoutholympics.html
+https://www.singapore2010.sg/public/sg2010/en/en_venues/en_compvenues/en_the_float_marina_bay.html
+https://aroundtherings.com/articles/view.aspx?id=35307
+https://www.lta.gov.sg/doc/Brochure-Youth%20Olympic%20Lane.pdf
+https://www.singapore2010.sg/public/sg2010/en/en_venues/en_yov.html
+https://aroundtherings.com/articles/view.aspx?id=34950
+https://www.singapore2010.sg/public/dms/online-docs/20080729_Logo_Competition_Press_Release.pdf
+https://www.channelnewsasia.com/stories/singaporelocalnews/view/363595/1/.html
+https://singapore2010.sg/public/sg2010/en/en_newsletter/en_happenings/en_20100107_19_hp02_vote_for_the_first_yog_design.html/
+https://www.singapore2010.sg/public/sg2010/en/en_mascot/en_mascot_home.html
+https://www.channelnewsasia.com/stories/singaporelocalnews/view/1045851/1/.html
+https://www.singapore2010.sg/public/sg2010/en/en_youth_olympic_flame/en_torch.html
+https://www.straitstimes.com/BreakingNews/Singapore/Story/STIStory_566195.html
+https://www.straitstimes.com/BreakingNews/Singapore/Story/STIStory_566249.html
+https://blogs.straitstimes.com/2010/8/14/yog-opening-ceremony
+https://www.channelnewsasia.com/stories/singaporelocalnews/view/1047354/1/.html
+https://www.straitstimes.com/BreakingNews/Singapore/Story/STIStory_566598.html
+https://www.straitstimes.com/BreakingNews/Sport/Story/STIStory_565701.html
+https://blogs.straitstimes.com/2010/8/14/yog-opening-ceremony-part-2
+https://www.singapore2010.sg/public/sg2010/en/en_news/en_media_releases/en_20100814_specifications_of_the_cauldron.html
+https://www.todayonline.com/YOG/EDC100817-0000092/Toughest-fight-of-my-life
+https://www.olympic.org/Documents/Reference_documents_Factsheets/The_Youth_Olympic_Games.pdf
+https://www.china.org.cn/sports/2010-08/19/content_20741816.htm
+https://www.todayonline.com/YOG/EDC100814-0000088/Out-of-the-way-mate,-we-want-to-be-top-of-the-pile
+https://www.singapore2010.sg/public/sg2010/en/en_news/en_media_releases/en_20100705_sales_of_singapore2010_closing_ceremony_tickets.html
+https://www.singapore2010.sg/public/sg2010/en/en_news/en_stories/en_20100827_Memories_relived_and_volunteers_get_a_standing_ovation.html
+https://www.singapore2010.sg/public/sg2010/en/en_news/en_stories/en_20100827_thank_you_goodbye_and_see_you_at_nanjing_2014.html
+https://aroundtherings.com/articles/view.aspx?id=35025
+https://www.singapore2010.sg/public/sg2010/en/en_culture_education.html
+https://www.singapore2010.sg/public/sg2010/en/en_news/en_media_releases/en_20081030_1st_yog_learning_centre_now_open.html
+https://www.singapore2010.sg/public/sg2010/en/en_about_us/en_yog_learning_centre.html
+https://www.singapore2010.sg/public/sg2010/en/en_news/en_media_releases/en_20100812_singapore2010_broadcasters/MainPar/0/text_files/file0/broadcasters_v13_august_2010.pdf
+https://www.todayonline.com/Singapore/EDC100819-0000113/A-lesson-in-responsibility
+https://www.todayonline.com/YOG/EDC100817-0000080/Soleimani-was-confident-of-gold
+https://www.universalsports.com/news/article/newsid=488745.html
+https://www.todayonline.com/Sports/EDC100908-0000085/No-Fifa-investigation-yet-over-Bolivias-alleged-use-of-overage-players
+https://www.olympic.org/en/content/YOG/
+https://web.archive.org/web/20121213221737/http://www.singapore2010.sg/public/sg2010/en.html
+https://web.archive.org/web/20130117034300/http://www.singapore2010.sg/public/sg2010/en/en_sports/en_sports_results.html
+https://www.singapore2010.sg/public/sg2010/en/en_sports/en_sports_results.html
+https://entertainment.xin.msn.com/en/tv/channel-5/programmes/yog/article.aspx?cp-documentid=4277630
+https://web.archive.org/web/20080801102240/http://www.olympic.org/uk/news/olympic_news/full_story_uk.asp?id=2491
+https://web.archive.org/web/20100817171125/http://www.straitstimes.com/BreakingNews/Sport/Story/STIStory_565701.html
+https://web.archive.org/web/20100709055552/http://www.singapore2010.sg/public/sg2010/en/en_news/en_media_releases/en_20100705_sales_of_singapore2010_closing_ceremony_tickets.html
+https://web.archive.org/web/20100830195247/http://www.singapore2010.sg/public/sg2010/en/en_news/en_stories/en_20100827_Memories_relived_and_volunteers_get_a_standing_ovation.html
+https://web.archive.org/web/20100830172342/http://www.singapore2010.sg/public/sg2010/en/en_news/en_stories/en_20100827_thank_you_goodbye_and_see_you_at_nanjing_2014.html
+https://stillmed.olympic.org/media/Document%20Library/OlympicOrg/Games/YOG/Summer-YOG/YOG-Singapore-2010-Youth-Olympic-Games/Sports-Programme-Athletes-Quotas-and-Age-Group-Singapore-2010.pdf#_ga=1.257949448.287555447.1471012647
+https://www.google.com/hostednews/afp/article/ALeqM5iMQcNpyBUMC5dN-q-adqw-ux051Q
+https://www.google.com/hostednews/ap/article/ALeqM5hlHRBpQshSiSvyHSWpTMe9CypVBA?docId=e9b428a7828a40e5852737979946a7b0
+https://web.archive.org/web/20100817155609/http://www.olympic.org/Documents/Reference_documents_Factsheets/The_Youth_Olympic_Games.pdf
+https://www.nytimes.com/2010/08/17/sports/17iht-YOUTH.html
+https://web.archive.org/web/20100817002257/http://blogs.straitstimes.com/2010/8/14/yog-opening-ceremony
+https://web.archive.org/web/20100817011009/http://blogs.straitstimes.com/2010/8/14/yog-opening-ceremony-part-2

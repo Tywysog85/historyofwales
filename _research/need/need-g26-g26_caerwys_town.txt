@@ -1,0 +1,392 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=291
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+291
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+06/11/1962
+Date of Amendment
+Name of Property
+Church of St Michael
+Address
+Location
+Unitary Authority
+Flintshire
+Community
+Caerwys
+Town
+Locality
+Caerwys
+Easting
+312738
+Northing
+372860
+Street Side
+Location
+At the centre of a large square churchyard on the SW side of the town, with the main entrance from Pen y Cefn Road.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+The church is first mentioned in 1244 but the earliest parts of the present building are late C13, comprising nave and tower, from approximately the time when Caerwys was granted its borough status in 1290. The present chancel was added in the C14. The N aisle is later still but was modified in the late C15 or C16 when the present N aisle roof was constructed. The tower was heightened probably in 1687 and repaired in 1769. Restoration in 1894-5, by W.H. Spaull of Oswestry, included replacement of wooden piers to the N aisle arcade by the present 2-bay chancel arcade, although a single arch between nave and N aisle was retained. The W porch and SW vestry are both dated 1904.
+Exterior
+A mixed but mainly Perpendicular and Tudor-Gothic style church. The nave and slightly narrower 3-bay chancel are of equal length and are under a single roof. In addition there is a SW vestry, W porch, and a N aisle under a separate roof with the tower at its W end. Of rubble-stone walls with yellow freestone dressings, and slate roof behind coped gables. The nave has a single C14 2-light S window with cusped lights, while the SW vestry has a 2-light Perpendicular S window. The chancel roof has crested ridge tiles to its 2 E bays only (reflecting the internal shortening of the chancel in the early C20). It has 2 hooded 2-light square-headed windows with sunk spandrels, with a 2-light Perpendicular window further R, all partly renewed. Beneath the R-hand window is a stone tablet with Latin inscription commemorating Robert Evans of Caerwys (d 1582). The SE angle has a diagonal buttress. The 5-light late C19 Perpendicular E window has arched tracery lights, and a hood mould. A stepped buttress is between chancel and N aisle, with diagonal buttress to the NE angle. The N aisle has a Perpendicular 5-light E window under a 4-centred head with cinquefoiled lights. Beneath the window are concrete steps to the boiler room. On the N side is a 2-light square-headed window at the E end, which has cusped lights, while in the centre is a renewed similar 2-light window but with arched lights, both windows having sunk spandrels. At the W end is a pointed doorway with boarded door enriched by studs and with original handle and escutcheon, inscribed 'TP RW 1780'. On the E side of the tower is the creasing of the earlier N aisle roof, of steeper pitch.
+The 4-stage unbuttressed tower is battered at the base, and is of rubble stone with bigger dressed quoins. The lower 2 stages have narrow slits in the W and N faces. The third stage has, in each face, a C17 2-light window with sunk spandrels and cusped lights. The C17 upper stage is slightly narrower, and is above a thin band. The W and E faces have round clock faces of 1913, above which are the 2-light belfry windows with sunk spandrels and louvres, and the embattled parapet. The W window of the nave, above the porch, is a 2-light Perpendicular window of C19 form. The porch has a moulded lintel and double iron gates. Inside, the W door to the nave has a Tudor arch and boarded door with strap hinges.
+Interior
+The nave has a 4-bay arched-brace roof incorporating medieval timber. Beyond the simple plastered chancel arch the chancel has a 3-bay collar-beam roof with cusped raking struts and principals on corbels. The S side of the sanctuary has a C14 cinquefoiled tomb recess with a broken effigy of a woman of late C13 or early C14, traditionally said to be the wife of Dafydd ap Gruffydd, brother of Llewelyn Fawr. A 2-bay N chancel arcade, of 1894-5, has an octagonal pier and 2 orders of chamfer. A lower and narrower arch is further L in the nave. The N aisle has a restored late medieval 8½-bay arched-brace roof, on the S side resting on late C19 stone corbels. The SW vestry has a pointed doorway, which was the main entrance to the church before the W porch was added.
+In early C20 reorganisation of the interior the chancel is effectively now only the 2 E bays, including the sanctuary in the E bay, and is separated from what is in ritual terms the nave by a low panelled screen. It incorporates panels re-used from family pews, including 2 inscribed 'WHM 1682', and another 'HG 1684', as well as vine trails and a quatrefoil frieze re-used from the cornice of the late-medieval chancel roof and noted by Sir Stephen Glynne c1839. The polygonal pulpit is an integral part of the dado and also incorporates re-used woodwork. The octagonal font has disc ornament to the facets, the E of which is inscribed '1661 INIR', and has an iron-bound cover. It is in the N aisle against the W tower wall where fragments of C14 sepulchral slabs were set up in 1904. The N aisle has 2 Decalogue boards and a Royal Arms of George I. The chancel reredos, a 1914-18 memorial, has canopied niches with figures of saints, in late medieval style.
+Many windows have stained glass. In the chancel the E window of 1908 shows the Crucifixion and is by Joseph Bell & Son of Bristol. The SE window has medieval fragments; the middle window in the S wall is a war memorial with SS David and George and the SW window depicts Mary and Elizabeth, dated 1936 by Henry Dearle of Morris & Co of London. In the N aisle the E window shows the Ascension, of c1923, while the N window shows the presentation of Jesus at the Temple, of c1920. In the nave the S window shows the Annunciation, c1936. The W window, by Celtic Studios of Swansea of 1959, depicts the presentation of the royal decree to hold an Eisteddfod at Caerwys in 1523.
+There are also numerous memorial tablets. The chief are a pair of contemporary classical wall tablets on the nave S wall. Both have slate inscription panels to freestone tablets with cherubs at the base. The tablet on the W side has a broken segmental pediment with cartouche and commemorates Thomas Lewis (d 1751), while the tablet on the E side has an open pediment and commemorates Samuel Mostyn (d 1751).
+Reason for designation
+Listed grade II* as a substantial medieval church with interior medieval detail including roofs and tomb recess, and substantial post-medieval work including the fine tower.
+Sources
+Flintshire Record Office, NT1632, record of stained glass in Flintshire churches;,
+Hubbard, Edward, The Buildings of Wales: Clwyd, 1986, pp 335-6;,
+Seaborne, Malcolm, 'Victorian and later stained glass in Flintshire churches', Flintshire Historical Society Journal 35, 1999, pp 136, 141;,
+Smith, Peter, Houses of the Welsh Countryside, 2nd ed 1988, map 55;,
+Clwyd-Powys Archaeological Trust, Welsh Historic Churches Project.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://opendomesday.org/place/SJ1272/caerwys/
+TITLE: Caerwys | Domesday Book
+f
+Caerwys | Domesday Book
+Open Domesday
+by Anna Powell-Smith
+☰
+Map
+Book
+Places
+People
+Caerwys
+Caerwys was a settlement in Domesday Book,
+in the hundred of Ati's Cross and the county of Cheshire .
+Waste in 1066.
+Waste when acquired by current owner.
+-->
+It had a recorded population of
+2.3 households in 1086, putting it in the smallest 20% of settlements recorded in Domesday (NB: 2.3 households is an estimate, since multiple places are mentioned in the same entry).
+Robert of Rhuddlan .
+-->
+-->
+Land of
+Robert of Rhuddlan
+Households
+Households --> :
+6 smallholders.
+1 slave.
+Land and resources
+Ploughland :
+1 ploughland.
+Total plough teams: 1.0
+-->
+Other resources :
+Woodland 40 * 40 perches.
+Valuation
+Annual value to lord :
+15 shillings in 1086.
+Owners
+Tenant-in-chief in 1086 :
+Robert of Rhuddlan .
+Lord in 1086 :
+Robert of Rhuddlan .
+Lord in 1066 :
+Earl Edwin .
+Other information
+Waste in 1066.
+Waste when acquired by current owner.
+Head of manor: Rhuddlan.
+-->
+This entry mentions multiple places :
+Caerwys ;
+Cyrchynan ;
+Llan Elwy .
+Phillimore reference :
+Cheshire FT2,5
+View on page: Cheshire folio 14 »
+Caerwys
+×
+See on original page »
+-->
+×
+Close
+The status of households depended on their land and resources. The largest groups recorded are:
+Villagers and freemen : around 40% of households, villani , socmani and franci homines were small-scale landholders, owning on average 30 acres of land, and two oxen for ploughing.
+Smallholders and cottagers : around 35% of households, bordarii and cotarii owned about 5 acres of land on average and might have had a share in the villagers' plough teams.
+Slaves : around 10% of households, servi owned no land of their own, belonged to the lord, and may have been used as ploughmen.
+Domesday records the heads of families, so the total population was probably around five times larger.
+Other households are sometimes noted, including priests, widows, burgesses (townspeople), and Frenchmen (probably a local military presence).
+For more information, see the Hull Domesday Project's guide to the peasantry and occupations .
+Arable land was recorded in different units, including:
+Ploughlands, carucates, hides : A ploughland ( terra carucis or carucata ) was the area that could be ploughed by eight oxen in a year. Generally around 120 acres, though the area varied depending on the quality of the land. Learn more .
+Plough teams : Groups of eight oxen (which indicated how much land could be ploughed): sometimes belonging to the peasants and sometimes to the lord.
+Other taxable resources were also recorded, including:
+Woodland: Usually quantified by the number of pigs it supported. About 15% of the country was forested in 1086.
+Meadow and pasture : Used to graze animals, typically sheep.
+Mills : Water mills were the main source of power besides oxen: more than 6,000 are recorded in Domesday.
+Fisheries and salthouses : Important economic resources: the salt industry is the most fully documented industry in Domesday. Tax on fisheries was often paid in fish.
+For more information, see the Hull Domesday Project's guide to manors and to weights and measures .
+Livestock was not consistently counted in Domesday Book. It is mainly recorded in Essex, Norfolk and Suffolk, and sometimes in Cornwall, Devon, Dorset and Somerset.
+Where livestock is recorded, it counts only the animals belonging to the lord.
+Nonetheless, sheep, goats, cows, pigs, cattle, and cobs (horses) are all recorded in substantial numbers. Sheep are by far the most numerous animal recorded.
+For more information, see the Hull Domesday Project's guide to livestock .
+Most entries record the total annual value of the estate in 1086 and 1066. This was probably to help the Crown calculate how much tax the lord should be charged.
+Some estates gain in value between 1066 and 1086: others lose value, and some are wiped out entirely.
+For more information, see the Hull Domesday Project's guide to taxation and tax assessment .
+Domesday carefully records the owners of each manor (estate) in 1086, as these were the people liable for tax. All land was ultimately owned by the Crown, but held by lords, who provided military resources or tax in return.
+Tenant-in-chief in 1086 : The main landholders listed in Domesday Book. Either King William himself, or one of around 1,400 people who held land directly from the Crown, mostly Norman knights.
+Lord in 1086 : The immediate lord over the peasants after the Conquest. Sometimes the same as the tenant-in-chief, sometimes a tenant granted the estate in return for tax.
+Domesday also records the equivalent owners before the Conquest in 1066. For more information, see the Hull Domesday Project's guide to landholding .
+Waste: Estates described as "waste" paid no tax. About 10% of all the estates in Domesday are waste. Most are in the North or on the Welsh Borders, and were probably destroyed in fighting after the Conquest. For more information, see the Hull Domesday Project's guide to waste .
+Phillimore reference : The section number in the Phillimore translation of Domesday Book, from which this information is taken. Consult the Phillimore translation for the full text.
+About .
+API .
+Maps and site by Anna Powell-Smith . Domesday data created by Professor J.J.N. Palmer and team.
+
+=== SOURCE: https://web.archive.org/web/20110708111456/http://www.caerwys-town.com/thomaswynne.html
+TITLE: Caerwys - Thomas Wynne
+Caerwys - Thomas Wynne
+10 captures
+24 May 2006 - 11 Dec 2024
+Jun
+JUL
+Aug
+08
+2010
+2011
+2012
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20110708111456/http://www.caerwys-town.com/thomaswynne.html
+Cyngor Tref
+Caerwys
+Town Council
+Thomas Wynne
+1627-1692
+From cover of book written by Dr. Thomas Wynne, titled:
+"Work For A Cooper. Being An Answer to Libel, Written by Thomas Wynne"
+Thomas Wynne was baptised on the 27th July, 1627
+at Bron Fadog, Ysceifiog, just outside the Town of Caerwys. He was brought up
+in the Anglican faith, his father died when he was six years of age, he did
+not have a higher level education as his mother could not afford it after the
+death of her husband - so she apprenticed him as a cooper - a barrel maker.
+Thomas Wynne often played truant to watch surgeons at work, dressing wounds
+and setting bones.
+Wynne Coat of Arms
+The 11th Century Coat of Arms of Ednowain Bendow - Head of the 13th Tribe of
+Wales - an Ancestor of Thomas Wynne
+He was also
+interested in the art of bleeding and this was furthered by Richard Moore
+of Shrewsbury - a Quaker who taught him anatomy.
+Thomas Wynne married twice, first in 1655 at 28 years of age, to a Quaker;
+Martha Buttall, from Wrexham, and later Elizabeth Chorley Rowden Maude from
+Rainhill, Lancashire.
+In 1659 at the age of 32 years he qualified as a Barbour Surgeon - and was
+able to amputate limbs without administering anaesthetic. The patients were
+usually given alcohol and made to bite on a piece of wood or cloth, together
+with the help of others holding the patient down the limb would be amputated !
+The practice was held in Caerwys where he also purchased a house.
+Thomas Wynne was one of 128 traders in England and Wales to be issued
+with tokens for payment - Wynne's token was a brass penny, which bore
+a design of a towel, a pair of forceps and flanked by a set of teeth.
+During the time Thomas Wynne was studying he changed his faith to Quakerism
+- which was outlawed and everyone at that time was ordered to attend the
+local church. Thomas secretly held Quaker meetings in his home at Bron Fadog
+and in ' secretly selected ' houses in Caerwys. He was arrested on many
+occasions and spent various periods in prison for his religious belief.
+The longest time was in Ruthin Goal.
+William Penn
+In the early 1680's
+Thomas met William Penn through his Quaker faith and they became
+very good friends. There is evidence that Thomas also spent time
+in prison for his religious belief in the London area and it is
+assumed that this is where his friendship with William Penn began.
+William Penn purchased property in the village of Llandyrnog, Near
+Denbigh ( which is still owned by descendants of William Penn ),
+some eight miles from Caerwys and Penn frequently visited Caerwys
+to see Thomas and he became a popular figure within the town.
+In 1681 King Charles
+gave William Penn many thousands of acres of land in the ' Newfoundland ' now
+know as the United States of America. William Penn made Thomas Wynne his
+Personal Physician and on the 30th August, 1682, they both sailed on '
+The Welcome ' to the Newfoundland. The journey took just over eleven weeks.
+The ship reached its destination on the 27th October, 1682 and docked at the
+Dutch settlement in New Castle, Delaware. Many of the passengers on the
+Welcome were of the Quaker faith and records indicate that some were from
+the North Wales area - with addresses in Holywell, Abergele and Anglesey.
+Charles II
+The original street pattern of Philadelphia ( The City of Brotherly love -
+an apt name for the utopia sought by so many persecuted Quakers ), was
+designed on the cruciform or rectilinear street pattern of Caerwys -
+with the middle, where the straight streets run north and south, east and
+west. William Penn named a street in Thomas Wynne's honour - Wynne Street,
+but Penn changed this to Chestnut Street in 1684 - just as a street named
+Holme Street, was changed to Mulberry and Pool to Walnut. William Penn
+insisted that streets running east and west were named after ' forest trees
+- things that spontaneously grew in the countryside ' The positioning of
+houses in the centre of the plots, giving ample gardens and orchards or fields
+' that it may be a Greene County Towne, which will never be burnt and always
+be wholesome - William Penn
+The Delaware
+Indians - known as the Lenni Lenape Indians were a cause of concern to
+the State. Thomas Wynne was foremost in helping them and he was also witness
+to many treaties that gave them lands along the Delaware River. The Indians
+treated Wynne as their friend.
+Thomas Wynne became a politician, he was selected Speaker of the Provincial
+Assembly, Commissioned as a Justice of the Courts of Sussex County, in the
+State of Delaware, appointed a Justice of The Peace and a Provincial Judge
+until his death in 1692
+As time went by many
+more people made the long journey and settled in an area which became known
+as the ' Welsh Tract ' and the Townships were named; Caernarvon, Cumru,
+Brecknock, Radnor, Haverford, Merion, Gwynedd and Tredyffrin. Eventually
+the Welsh tracts of land aggregated over thirty thousand acres but mostly
+in the area of Wyomissing and Cacoosing Creeks, including various areas
+around Philadelphia and the suburbs.
+In 1711 the Great Valley Church - Tredyffrin was founded ' Town in the
+Valley ' At the same time Welsh Anglicans were becoming prominent in
+Philadelphia and the Welsh Society of Philadelphia was subsequently
+founded in 1729. The society is the oldest ethnic society of its kind
+in the United States of America. Councillor Phillip Parry of Caerwys
+is an honorary member of the society.
+There were many properties built in Philadelphia and the State of
+Pennsylvania which resembled houses in the Caerwys area.
+Maes - y - Coed
+Home of Bishop Wynne
+Similar house in Pennsylvania
+Bron Fadoc - Wales
+Original Wynnestay - Philadelphia
+Thomas Wynne
+purchased 1000 acres of land in the Old Lancaster Road area of Philadelphia,
+east of City Avenue, Near Merion Turnpike - around 1690. Thomas Wynne
+built his home and named it ' Wynnstay ' situated on Woodbine Avenue.
+The property is still standing and is open to the public to visit.
+Wynnstay was the first stone house to be built in the State of
+Pennsylvania.
+Wynnestay, Philadelphia
+Please click below to visit the website
+www.wynnestay.com
+At first the Welsh
+language was a major tongue in the street of Philadelphia. Even to-day
+the area flourishes with Welsh speakers and Welsh name places such as;
+Capel Dewi Sant, Rehoboth Capel Cymraeg, Gwynedd Meeting House, Bala
+Avenue a housing estate named Denbigh and a school named Llanelwy
+( St.Asaph ) Girls School. Various local business are named; Berwyn
+Village Shops ( Shopping Mall ), Berwyn Pizza, Bryn Mawr, and a Post
+Office called Cardiff.
+Visit by Mayor of Caerwys - to celebrate the historical connection between Caerwys and Philadelphia
+During late February and
+early March in 1991, Councillor Phillip Parry, as Mayor of Caerwys
+made a visit to Philadelphia to attend the St. David's Day
+celebrations and dinner held by the Philadelphia Welsh Society.
+The visit was primarily in relation to the historical connection
+between Philadelphia and Caerwys - through Thomas Wynne.
+Councillor Parry attended over 20 functions during his two week
+visit, in New York, Philadelphia and at various events in the
+States of Pennsylvania, Maryland and Delaware.
+One Local Council area is named Borough of North Wales and the
+local Police force is aptly named North Wales Police.
+North Wales Police sign -
+Montgomery County, Pennsylvania
+Mayor of Caerwys
+Phillip Parry presents Philadelphia Police Chief William Williams
+with a framed message from the North Wales Police Chief Constable
+The Police Chief of
+North Wales, Montgomery County in America, being presented with the
+' Badges and buttons of office ' of the North Wales Police in Wales
+The visit to Philadelphia started with a reception in the Sheridan
+Hotel which had been arranged by the Welsh Society Of Philadelphia.
+The Sheridan Hotel housed the original declaration signed by the then
+President Ronald Regan, granting both William and Hannah Penn,
+honorary American Citizenship
+Reception at The Sheridan Hotel, Philadelphia
+Elaine Peden ( The William Penn Lady )
+and Mayor Phillip Parry in the Sheridan Board Room - in the background
+the original declaration signed by President Ronald Regan ( Elaine
+arranged many of the official visits for Phillip )
+The following day a reception was
+held in the Philadelphia City Hall, where Councillor Parry exchanged gifts
+with the Mayor of Philadelphia and also received two citations from The
+Commonwealth of Pennsylvania and the House of Representatives. One such
+citation read; ' The House of Representatives of the Commonwealth of
+Pennsylvania extends greetings to the Mayor of Caerwys; Councillor
+R. Phillip Parry, upon his visit to this Commonwealth and expresses
+sincere gratitude for the special insight of common aspects of
+Pennsylvanian heritage and the rich history of Caerwys in North Wales;
+and offers its hope that the Mayor will enjoy the sights of Pennsylvania
+and the hospitality of its citizens and furthermore witness the rich,
+enduring influence of Welsh settlers in the Commonwealth.
+After the formalities in City Hall Councillor Phillip Parry laid a
+wreath on the Welsh Plaque situated outside City Hall - to respect
+the achievements of the Welsh influence in Philadelphia and Pennsylvania
+in general
+Phillip receiving ' The
+Liberty Bell ' from the Mayor's representative
+Being introduced in City Hall by Councilwoman Joan Specter
+Philadelphia Fire and
+Rescue Service
+During Councillor
+Phillip Parry's visit there was a disastrous fire in a skyscraper in
+which many fire fighters lost their lives. Councillor Parry visited
+the Philadelphia Fire Station with members of the Welsh Society, to
+offer condolences and as a mark of respect. Phillip returned to
+Philadelphia a week later to carry out more functions and was
+presented with the ' American Star Badge ' by the Fire Service and
+was made an honorary member of the Philadelphia Fire and Rescue
+Service.
+Phillip receives the
+' American Star Badge ' of The Philadelphia Fire & Rescue Service and
+is also made an Honorary Member of the Service
+The ' replica ' of
+The Welcome sails down the Delaware River towards ' Penn's Landing '
+Councillor
+Phillip Parry visited America again and was a guest at the
+celebrations held in Philadelphia in 1997, when an re-enactment
+of the arrival of The Welcome took place in Philadelphia. A replica
+boat of The Welcome sailed along the Delaware river and docked in an
+area now called Penn's Landing. On board the Welcome were actors
+dressed as William Penn, his wife Hannah, including Thomas Wynne,
+together with other passengers in period dress.
+The boat
+was cheered by thousands of people as it sailed down river to Penn's
+Landing. The Welcome and its passengers were greeted by Local
+Dignitaries, including descendants of the Lenni Lenape Indians -
+many of whom were wearing traditional dress. Phillip Parry met
+many of the current descendants of the Lenni Lenape including the
+present Chief.
+The 'Welcome' arrives
+at Penn's Landing
+Elaine Peden, Phillip
+Parry, ' Hannah and William Penn '
+Councillor Phillip
+Parry meets the Chief of the Lenni Lenape Indians and various
+descendants.
+Becky Wynn - Thill
+7th Great Granddaughter of Thomas Wynne
+Becky Wynn -Thill, is the 7th Great Granddaughter of Thomas Wynne and
+also the Webmaster of the caerwys-town Web - Site.
+Becky and her family reside in Richardson, in the State of Texas,
+America, where she is the Founder and Director of the Wynne Genealogy Society.
+The Caerwys Town Council are extremely grateful to Becky for her expertise
+and help in the creation of this Web Site.
+Becky has a personal genealogy Web Site and included in this site is a tremendous amount of history and information in respect of Thomas Wynne and of his ancestral home Bron Fadog, including his life and times in America - please click on the links below for further information;
+Thomas Wynne & Bron Fadog Information
+http://freepages.genealogy.rootsweb.com/~ttg13/bronfadoc.html
+More information and pictures of Bron Fadog
+http://freepages.genealogy.rootsweb.com/~ttg13/bronfadoc2.html
+Becky's home page
+http://freepages.genealogy.rootsweb.com/~ttg13/
+Copyright 2005
+Web Master Becky Wynn Thill, ttg-inc@comcast.net

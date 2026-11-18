@@ -1,0 +1,68 @@
+=== SOURCE: https://bywgraffiadur.cymru/article/c-GROV-ROB-1811
+TITLE: GROVE, Syr WILLIAM ROBERT (1811 - 1896), gwyddonydd a chyfreithiwr | Y Bywgraffiadur Cymreig
+(opened as https://bywgraffiadur.cymru/article/c-GROV-ROB-1811.html)
+GROVE, Syr WILLIAM ROBERT (1811 - 1896), gwyddonydd a chyfreithiwr | Y Bywgraffiadur Cymreig
+Dolen -->
+Argraffu
+Cyfeirnodi
+GROVE, Syr WILLIAM ROBERT (1811 - 1896), gwyddonydd a chyfreithiwr
+Enw: William Robert Grove
+Dyddiad geni: 1811
+Dyddiad marw: 1896
+Priod: May Emma Maria Grove (née Powles)
+Rhiant: Anne Grove (née Bevan)
+Rhiant: John Grove
+Rhyw: Gwryw
+Galwedigaeth: gwyddonydd a chyfreithiwr
+Maes gweithgaredd: Cyfraith; Gwyddoniaeth a Mathemateg
+Awdur: Griffith Milwyn Griffiths
+Ganwyd 11 Gorffennaf 1811 yn Abertawe, mab i John Grove ac Anne (gynt Bevan). Aeth i Goleg Brasenose, Rhydychen, a graddiodd B.A. 1832, M.A. 1835. Cafodd radd D.C.L. yn 1875 a LL.D., Caergrawnt, yn 1879. Ym mis Tachwedd 1831 aeth i Lincoln's Inn a daeth yn fargyfreithiwr yn Nhachwedd 1835. Tueddai yn gryf at wyddoniaeth ac enillodd fri mawr am ei ymchwiliadau gwyddonol. Daeth yn aelod o'r Royal Institution yn 1835 ac yn is-lywydd yn 1844. Etholwyd ef yn F.R.S. yn 1840. O 1840 hyd 1847 bu'n athro yn y London Institution, ac yn 1847 cafodd fathodyn y Royal Society. Yn 1853 gwnaed ef yn Q.C., ac am rai blynyddoedd bu'n gysylltiedig â chylchdeithiau cyfreithiol De Cymru a Chaer. Bu'n farnwr o 1871 hyd 1887. Gwnaed ef yn farchog yn 1872 ac yn aelod o'r Cyfrin Gyngor ar ei ymddiswyddiad yn 1887. Yn 1837 priododd May Emma Maria, merch John Diston Powles, Summit House, Middlesex; bu hi farw yn 1879. Bu ef farw yn Llundain, 1 Awst 1896.
+Awdur
+Griffith Milwyn Griffiths
+Ffynonellau
+Oxford Dictionary of National Biography (Supp.)
+Darllen Pellach
+Colin Matheson, The Glamorgan Historian , 9 (1973), 96-104
+Iwan Rhys Morus, William Robert Grove: Victorian gentleman of science (Cardiff 2017)
+John Wilson, William Wilson, James M. Wilson, William Robert Grove: the lawyer who invented the fuel cell (Metolius Ltd. 2007)
+Placiau glas Abertawe: William Grove
+Erthygl Wicipedia: William Robert Grove
+Gweithiau
+William Robert Grove, On the correlation of physical forces (London 1846)
+Dolenni Ychwanegol
+VIAF: 37697176
+Wikidata: Q561117
+Dyddiad cyhoeddi: 1953
+Hawlfraint Erthygl: http://rightsstatements.org/page/InC/1.0/
+Dolen -->
+Argraffu
+Cyfeirnodi
+Mae'r Bywgraffiadur Cymreig yn cael ei ddarparu gan Lyfrgell Genedlaethol Cymru a Chanolfan Uwchefrydiau Cymreig a Cheltaidd Prifysgol Cymru. Mae ar gael am ddim ac nid yw'n derbyn cymorth grant. Byddai cyfraniad ariannol yn ein helpu i gynnal a gwella'r wefan er mwyn i ni fedru parhau i gydnabod Cymry sydd wedi gwneud cyfraniad nodedig i fywyd yng Nghymru a thu hwnt.
+Ewch i'n tudalen codi arian am ragor o wybodaeth.
+Cyfrannu
+Arddull APA
+×
+Griffiths, G. M., (1953). GROVE, Syr WILLIAM ROBERT (1811 - 1896), gwyddonydd a chyfreithiwr. Y Bywgraffiadur Cymreig . Adferwyd 2 Maw 2026, o https://bywgraffiadur.cymru/article/c-GROV-ROB-1811
+Copïo i'r clipfwrdd
+-->
+
+=== SOURCE: https://doi.org/10.1093/ref:odnb/11685 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://ask.bibsys.no/ask/action/result?cmd=&kilde=biblio&cql=bs.autid+%3D+90358687&feltselect=bs.autid FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://nla.gov.au/anbd.aut-an35284999
+TITLE: Making sure you're not a bot!
+(opened as https://trove.nla.gov.au/search/category/people?keyword=entityId%3A%22anbd.aut-an35284999%22)
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+You are seeing this because the administrator of this website has set up Anubis to protect the server against the scourge of AI companies aggressively scraping websites. This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.
+Anubis is a compromise. Anubis uses a Proof-of-Work scheme in the vein of Hashcash, a proposed proof-of-work scheme for reducing email spam. The idea is that at individual scales the additional load is ignorable, but at mass scraper levels it adds up and makes scraping much more expensive.
+Ultimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== SOURCE: https://catalogo.bne.es/uhtbin/authoritybrowse.cgi?action=display&authority_id=XX1291424 FAILED HTTP Error 404: 
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://viewer.library.wales/4791715#?c=&m=&s=&cv=&manifest=https://damsssl.llgc.org.uk/iiif/2.0/4791715/manifest.json&xywh=-787,-204,3883,4072
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/

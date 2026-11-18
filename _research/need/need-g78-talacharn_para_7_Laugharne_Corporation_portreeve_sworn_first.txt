@@ -1,0 +1,109 @@
+=== SOURCE: https://www.laugharnecorporation.co.uk/ FAILED <urlopen error [Errno 11001] getaddrinfo failed>
+
+=== SOURCE: https://coflein.gov.uk/en/search?term=Laugharne
+TITLE: Search - Coflein
+Search - Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Search
+Show
+10 25 50 75 100
+per page
+Map View
+181
+Site
+827
+Archives
+Site Advanced Search
+You have no advanced search rows. Add one by clicking the '+ Add Row' button
++ Add Row Search
+Reset
+Loading Filter Panel
+Sort
+Relevance Title (Ascending) Title (Descending) NPRN (Ascending) NPRN (Descending)
+Online Images Only
+NPRN: 102151
+Laugharne Harbour;Laugharne Pill
+FINDSPOT
+Neolithic
+Carmarthenshire
+10
+8
+NPRN: 417699
+Laugharne School
+SCHOOL
+21st Century
+Carmarthenshire
+8
+4
+NPRN: 516034
+Laugharne Sands
+SEASCAPE
+Multiperiod
+Carmarthenshire
+0
+0
+NPRN: 519122
+Gosport, Laugharne
+HARBOUR
+Medieval
+Maritime
+0
+0
+NPRN: 402843
+Laugharne Rugby-Football Ground, Laugharne
+SPORTS GROUND
+Modern
+Carmarthenshire
+1
+0
+NPRN: 40734
+Laugharne Saltworks
+SALT WORKS
+Post Medieval
+Carmarthenshire
+1
+0
+NPRN: 516027
+Laugharne Spit
+SEASCAPE
+Multiperiod
+Carmarthenshire
+0
+0
+NPRN: 519120
+Ford, Laugharne
+FORD
+Post Medieval
+Maritime
+0
+0
+NPRN: 40663
+Laugharne Limekiln
+LIME KILN
+Post Medieval
+Carmarthenshire
+1
+0
+NPRN: 17122
+The Boathouse, Laugharne
+HOUSE
+Post Medieval
+Carmarthenshire
+9
+3
+
+=== SOURCE: https://www.visitwales.com/search?keys=Laugharne%20corporation
+TITLE: Search | VisitWales
+Try some of these popular searches
+Activities
+Accommodation
+Attractions
+Events

@@ -1,0 +1,104 @@
+=== SOURCE: https://www.lillingtonparishchurch.org/index.php?p=1_9_The-Slate-Connection
+TITLE: Lillington Parish Church
+Home
+Whatever your age or background, we hope this church will be a place where you can explore faith and find friendship.
+Happy Christmas!
+Hear the Christmas story at Saint Mary Magdalene's.
+We have Christmas services and celebrations for all ages.
+See the Events page for all the details.
+-->
+Happy Easter
+Christ is Risen!
+ALLELUIA!
+-->
+Join Us for Worship
+at Line 16 with the background image path **** -->
+-->
+-->
+Join us for worship in church or online . Our broadcast services are
+Streamed Live
+Check out the St Mary Magdalene podcast channel Beyond the Pew ! Jack and Jacob's latest interviews are available here . You can also find them under 'Streaming' on the main menu.
+-->
+Download Booklets for streamed services from the Service Booklets page. Catch up with anything you missed recently on our Twitch channel .
+To join our Mailing List please Contact Us.
+We want to know how we could communicate better with you, and would love to have your thoughts. Here is a short Communications Survey where you can let us know.
+Sunday 15th November
+Second before Advent
+9.30am Holy Communion (In church and online )
+Share in the breaking of bread in church or at home
+11:15am Worship for All (In church)
+11:15am All Age Communion (In church)
+-->
+11:15am All Age Communion with Sunday Club followed by Bring & Share Lunch (In church)
+-->
+No evening service this week
+6:00pm Evening Sevice (In church)
+-->
+6:00pm Youth Group for Y7 to Y11 (Octagon)
+-->
+Wednesday 18th November
+10.00am Holy Communion (In church and online )
+10:00am Morning Prayer (In church and online )
+-->
+Sunday 22nd November
+Christ the King
+9.30am Holy Communion (In church and online )
+Share in the breaking of bread in church or at home
+11:15am Worship for All (In church)
+11:15am All Age Communion with Sunday Club followed by Bring & Share Lunch (In church)
+-->
+11:15am Sunday Club and Community Lunch (In church)
+-->
+No evening service this week
+6:00pm Evening Service (In church)
+-->
+6:00pm Youth Group for Y7 to Y11 (Octagon)
+-->
+Notices
+-->
+-->
+-->
+-->
+-->
+-->
+-->
+-->
+-->
+Download the weekly notices for Sunday 15th November in the Handout .
+Octotots meet in the Octagon every Thursday in termtime at 10.30am.
+Octotots are on holiday this week. We will be back next Thursday at 10.30am.
+-->
+There's news about our Children and Families project in Hester's latest Newsletter .
+-->
+Save the date - Saturday 5th December - Christmas Fair from 10am to 1pm.
+See our Vacancies and Volunteering page for paid and unpaid opportunities at St Mary Magdalene's.
+-->
+For more Events and news see this month's Parish Magazine and our Facebook page.
+Safeguarding Policy
+Details of the church Safeguarding Officer and a copy of our safeguarding policy can be found on our Safeguarding page.
+Church Opening
+The church is open during public service times, and can also be visited by arrangement with the Church Office when the office is open on Mondays, Tuesdays, Wednesdays and Thursdays between 9:30am and 12noon.
+Love Lillington
+Love Lillington is a community initiative based at St Mary Magdalene's, providing help to people in need who live within our parish. See this page for more information.
+Can You Help?
+Food parcel items on the current Warwick District Foodbank list include: tinned custard, noodles, jam, pasta sauce , please no baked beans, pasta, tea bags or rice at present. Money can be donated via Charity Checkout .
+Prayer For The Week
+God, our refuge and strength,
+Bring near the day when wars shall cease and poverty and pain shall end,
+That earth may know the peace of heaven.
+In your mercy, Lord, hear our prayers.
+-->
+-->
+statement in -->
+DailyVerses.net
+
+=== SOURCE: https://www.tqsi.info/genealogy/getperson.php?personID=I1797&tree=stedman_uk FAILED <urlopen error [Errno -3] Temporary failure in name resolution>
+
+=== SOURCE: https://www.llechicymru.info/IQPEntrepreneurs.english.htm FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>
+
+=== SOURCE: https://www.llechwedd-slate-caverns.co.uk/ FAILED <urlopen error [Errno 111] Connection refused>
+
+=== SOURCE: https://www.welsh-slate.com/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.welsh-slate.com'. (_ssl.c:1081)>
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://id.oclc.org/worldcat/entity/E39PBJckPJBY8FJG6HBgBHH9jC

@@ -1,0 +1,128 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=9383
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+9383
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+03/12/1951
+Date of Amendment
+Name of Property
+Carmarthenshire County Museum (formerly Bishop's Palace)
+Address
+Location
+Unitary Authority
+Carmarthenshire
+Community
+Abergwili
+Town
+Locality
+Abergwili
+Easting
+244091
+Northing
+220969
+Street Side
+S
+Location
+At the E end of the village, in its own grounds on the NE side of the parish church, on the S side of the A40.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+The Bishops Palace was founded by Bishop Barlow of St Davids, appointed in 1536, who adapted a former college as his residence. Barlow had intended to move the cathedral from St Davids to Carmarthen, then the principal town of south-west Wales. Later, Bishop Laud (bishop 1621-6) built a chapel, consecrated in 1625, while a survey of 1713 indicates that buildings were ranged around a quadrangle in a cloister-type plan. The palace was substantially rebuilt in Elizabethan style by Bishop Jenkinson (1825-40) but was mostly destroyed by a fire in 1902. It was rebuilt in 1903-7 by W D Caroe, architect, closely following the former plan and detail. The chapel was consecrated in 1925. It remained an episcopal residence until 1972, since when it has been converted to a museum.
+Exterior
+Elizabethan style former palace of 2 storeys with attic, comprising a long W-facing entrance range with S, E and a N service range around a former courtyard now roofed and forming a top-lit stair hall. Walls are roughcast, with mainly wooden mullioned or sash windows. The slate roof, with overhanging eaves, is hipped behind the entrance range and has roughcast stacks with octagonal shafts.
+In the symmetrical 9-window entrance front the central and outer bays are brought forward under shaped gables. The central bay has an ashlar porch with clasping polygonal buttresses that are panelled above an impost band. A Tudor-arched entrance has spandrels with crosses in shields. An embattled parapet has central shield with cross, surmounted by a bishop's mitre. Side walls have pointed windows. The main entrance has double half-glazed doors under a pointed overlight. The porch is flanked by narrow cross windows. In the upper storey is a 3-light transomed window with a hood mould framing a tympanum with shield and mitre in high relief. A 3-light attic window incorporates 2-pane sashes, and beneath the apex is another shield and mitre.
+Either side of the central bay are 3 cross windows grouped 1+2, with corresponding flat-roof dormers. The R-hand has an additional small 2-pane sash window in the lower storey. The outer sides have pointed doorways with panelled doors and overlights, each recessed beneath a corbel table. The outer bays project further forward than the central bay. They have 3-light transomed windows in each storey, of which the upper has a hood mould framing a tympanum with shield and mitre in high relief. The attic has mullioned windows similar to the central bay.
+In its 3-window S end wall the entrance range has narrow and tall 2-pane sashes and dormer window to the R. A 4-window return elevation to the rear, where the entrance range projects beyond the line of the S wing, has 8-pane sash windows and 2-light flat-roof dormer to the R. The S wing, incorporating a first-floor chapel, is 6-window with an asymmetrical accent provided by full-height canted bays to the L of centre and set back from the R end, which have parapets with notional crenellations. The L-hand bay window, which forms the central element of the chapel, has a 3-light window and shafts below a sill band, and behind the parapet is a pyramidal roof with metal finial. It is flanked by 2 windows which have dressed stone surrounds and cusped heads. In the lower storey are 12-pane sashes, paired to the bay windows, and with paired 8-pane sashes in the upper storey of the R-hand bay window.
+The 5-window E wing has canted full-height outer bays with parapets similar to the S wing. Bay windows are paired 8-pane sashes in the upper storey and paired 12-pane sashes below. The L-hand has a half-glazed door with overlight. Between, the windows are also paired 8-pane sashes in the upper storey but the lower storey has triple 12-pane sashes. The asymmetrical N service wing incorporates earlier work that survived the fire of 1902, although retaining the pattern of 8-pane windows in the upper storey and 12-pane below. At the L end is an oval tablet with shield and mitre in low relief. To its R are windows in each storey, then a half-lit door with small-pane overlight, non-aligned windows and an oval tablet with coat of arms, and a canted bay window in the lower storey with parapet. Further R are earlier 12-pane sash windows.
+A service yard on the NW side of the palace has buildings ranged around it with pebble-dashed walls. It is entered through replaced doors on the N side, in an L-shaped wall attached to the entrance range. The buildings include, on the E side, a dairy and larder with louvred openings.
+Interior
+The central hall is lit by a domed lantern supported on broad arches. The quarter-turn stairs and landing have square newels and fret-cut balusters. The chapel has been retained as a museum exhibit. It has a 3-bay boarded wagon roof, incorporating king-post trusses with curved struts. The altar has a wood-panelled reredos with shallow blind statue niches R and L. Benches are placed sideways and face each other across a central aisle. They have panelled fronts and moulded ends with shell finials. A cusped round-headed niche to the L-hand wall has a brass plaque commemorating the consecration of the chapel.
+Reason for designation
+Listed for its special historic interest and for its architectural interest as a largely unaltered Edwardian Bishop's Palace, with fine chapel interior.
+Sources
+James, Terence, 'The Bishops Palace and Collegiate Church, Abergwili', Carmarthenshire Antiquary 16, 1980, pp 19-43.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=117
+TITLE: Historic Parks & Gardens - Full Report - HeritageBill Cadw Assets - Reports
+Historic Parks & Gardens - Full Report - HeritageBill Cadw Assets - Reports
+Registered Historic Park & Garden
+Details
+Reference Number
+PGW(Dy)59(CAM)
+Name
+Bishop's Palace, Abergwili
+Grade
+II
+Date of Designation
+01/02/2022
+Status
+Designated
+Location
+Unitary Authority
+Carmarthenshire
+Community
+Abergwili
+Easting
+244241
+Northing
+220896
+Broad Class
+Gardens, Parks and Urban Spaces
+Site Type
+Landscape park; informal garden; walled kitchen garden
+Main phases of construction
+1581 - 1627; early 18th century; 1801 - 03; 1825 - 40; 1970s
+Description
+Summary Description and Reason for Designation
+The Bishop’s Palace is located above the north bank of the Afon Tywi and its flood-plain, to the east of Carmarthen. It is registered for the historical interest of its nineteenth century woodland garden with its rich arboreal flora, on a site with a long history of landscape development around a religious establishment. There is, additionally, group value with the Grade II Listed former Bishop’s Palace (LB 9383), entrance lodge (LB 81932), the walls of the enclosed garden (LB 81930), and the nearby Church of St David (LB 81928).
+The garden occupies a roughly triangular area, widest at its west end and tapering to the east end. It is bounded on the north side by a rubble stone wall about 1.7m-2 m high, on the west by a stone wall up to about 1.5m high, and along its curving south and south-east side by a substantial ha-ha consisting of a roughly-coursed stone wall 2m high, with an external ditch. Beyond it, on the floodplain, is an area of parkland.
+The Old Palace is at the west end of the grounds and is approached from the north along a short drive from an entrance and lodge on the old A40 road to a forecourt in front of the palace.
+The ground is mostly level, with a drop to a lower level at the south end, near and parallel to the south-east boundary. Towards the east end of the garden, where it narrows, the ground slopes steeply from north to south. The grounds west of the palace, around the drive area, and also to the south-west, are heavily planted with evergreen trees and shrubs, native and exotic.
+Lawns surround the house to the north, east and south of the house. To the south there are mixed specimen trees, deciduous and coniferous, including a huge Cedar of Lebanon. From the drive a winding path leads eastwards across an extensive lawn dotted with specimen trees such as a tulip tree, London Plane and mature conifers. A wooded area along the north boundary also contains specimen trees. North of the house is a more formal, circular area with cross paths.
+The north-west corner of the garden, to the west of the Bishop’s Palace, is now separate belonging to the present bishop’s residence, a building dating to 1978. Its garden consists mainly of a large lawn to the south of the house with some large specimen trees, including Scots pine, oak and beech. The lawn runs down to the north side of the kitchen garden. This is roughly square, bounded by stone walls up to 3m high lined with brick except on the south. The interior is grassed over though parts appear to be under cultivation. There are relict fruit trees, and a row of old apple trees is planted parallel to the west wall. Against the east wall are the footings of a glasshouse against the wall. Towards the west side is an overgrown area with wall footings suggesting a former building. Beyond the wall here is the churchyard.
+Close to the east end of the garden a flight of stone steps lead down over the ha-ha to the park beyond. The ornamental landscaping of the palace extends beyond the garden onto the flood plain of the Tywi where a large, level grass field is ornamented with two mature specimen trees. To the south-east is a curving lake called the Bishop’s Pond, a classic oxbow lake, tree-fringed and partly filled with water lilies and reeds.
+The Tywi Gateway Trust are managing a programme of restoration and enhancement at the Bishop’s Park, including the installation of a new gardens, bringing the walled garden back into production and improving access to the meadow.
+Setting - The site’s proximity to the the river floodplain gives the house and garden a parkland setting.
+Significant views – The position of the Bishop’s Palace allowed views across the garden to the east and south across the river and the countryside beyond.
+Sources:
+Cadw Historic Assets Database
+Google satellite imagery, accessed 05.08.2021.
+Cadw : Registered Historic Park & Garden [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://images.saints.wales/site/327
+TITLE: Works at Carmarthenshire County Museum, Abergwili, Carmarthenshire in Imaging the Saints in Wales
+Works at Carmarthenshire County Museum, Abergwili, Carmarthenshire in Imaging the Saints in Wales
+Browse the database
+Advanced search
+Back to last search results
+Carmarthenshire County Museum, Abergwili, Carmarthenshire
+Museum
+Housed in the former Palace of the Bishops of St Davids. Medieval in origin (as a college of clergy) it was extensively remodelled by successive bishops in the nineteenth century. Repaired 1904-7 by W.D. Caröe, after a fire in 1903. Caröe extensively remodelled the chapel, which had previously been restored by Bishop William Laud in the 1620s.
+view on the National Monuments Record (Coflein)
+People associated with this site
+as architect: W. D. Caröe
+Works at this site:
+St Joseph
+Carmarthenshire County Museum, Abergwili, Carmarthenshire
+N.B.Position of marker is approximate and does not necessarily show the exact location of the site.
+Site OS Grid Ref: SN440209
+Search for further information about Carmarthenshire County Museum, Abergwili, Carmarthenshire on Google
+View this site on the Imaging the Bible in Wales database
+Website and database development: Technoleg Taliesin
+Design: Martin Crampin
+Website and database development: Technoleg Taliesin Design: Martin Crampin
+© 2023-2026 If you would like more information about the project, or have comments on our work, please contact us at seintiau@cymru.ac.uk

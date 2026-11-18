@@ -1,0 +1,305 @@
+=== SOURCE: https://coflein.gov.uk/en/site/16250/ FAILED The read operation timed out
+
+=== SOURCE: https://coflein.gov.uk/en/site/92191/ FAILED skipped: coflein.gov.uk keeps failing
+
+=== SOURCE: https://www.oxforddnb.com/view/article/45838, FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.british-history.ac.uk/topographical-dict/wales
+TITLE: A Topographical Dictionary of Wales | British History Online
+A Topographical Dictionary of Wales
+Fourth edition, originally published in two volumes. Contains detailed topographical accounts of places, parishes and counties in Wales, arranged alphabetically.
+Topographical Dictionaries .
+This free content was digitised by double rekeying . All rights reserved.
+Citation:
+BHO
+Chicago
+MLA
+Samuel Lewis, A Topographical Dictionary of Wales (London, 1849), British History Online https://www.british-history.ac.uk/topographical-dict/wales [accessed 17 November 2026].
+Samuel Lewis, A Topographical Dictionary of Wales (London, 1849), British History Online , accessed November 17, 2026,
+https://www.british-history.ac.uk/topographical-dict/wales.
+Samuel Lewis. A Topographical Dictionary of Wales (London, 1849), British History Online . Web. 17 November 2026. https://www.british-history.ac.uk/topographical-dict/wales.
+Table of Contents
+Title
+Page(s)
+Preface
+iii-vii
+Corrections and additions
+viii
+Abbey - Aberfraw
+1-12
+Abergele - Ambleston
+12-25
+Amlwch - Atpar
+25-52
+Bachelden - Barmouth
+52-68
+Barry - Bettesfield
+68-81
+Bettws - Blaenau
+81-88
+Blaencaron - Bolbro
+88-92
+Bonvilston - Brecknockshire
+92-125
+Bretton - Broadlane
+125-130
+Broncastellan - Buckley
+130-134
+Builth - Bwnneiaid
+134-139
+Cacca-Dutton - Capel Bettws
+139-150
+Capel-Callwen - Cardiff
+150-158
+Cardigan - Carew
+158-180
+Carmarthen - Carmarthenshire
+180-202
+Carnarvon - Carnarvonshire
+202-228
+Cargiwch - Ceirchiog
+228-238
+Cellan - Cheriton
+238-241
+Chirk - Clocaenog
+241-248
+Cloigin - Colva
+249-253
+Colwinstone - Cosheston
+253-262
+Cowbridge - Crickhowel
+262-273
+Crinow - Cwmrheidol
+273-276
+Cwntoyddwr - Cyvronnydd
+276-278
+Dale - St. David's
+278-288
+Denbigh - Denbighshire
+288-304
+Denio - Donatt's, Welsh St
+304-317
+Dothie-Camddwr - Dyserth
+317-320
+Edern - Eidda
+320-328
+Eireas - Eyton
+328-332
+Fagan's, St. - Flemingston
+332-338
+Flint - Freystrop
+338-356
+Gaer - Gelludie
+356-358
+Gelly - Glyn
+358-385
+Glyn-Amman - Granston
+385-388
+Greenfield - Gwider
+388-393
+Gwiller - Gyfin
+393-396
+Halghston - Hawarden
+396-411
+Hay - Herbrandston
+411-418
+Heyop - Holyhead
+418-430
+Holywell - Hyssington
+430-440
+Iddole - Is-Y-Graig
+440-443
+Jeffreston - Jordanston
+443-445
+Kegidock - Killey
+445-456
+Killymaenllwyd - Knighton
+456-459
+Laleston - Lawrenny
+459-473
+Leadbrook Major - Llanarth
+473-478
+Llanarthney - Llanbedrog
+478-493
+Llanberis - Llandaff
+493-505
+Llandanwg - Llanddyvnan
+505-511
+Llandeau - Llandewy-Aberarth
+511-524
+Llandewy-Brevi - Llandovery
+524-536
+Llandow - Llandyvrydog
+536-559
+Llanedarn - Llanelweth
+1-14
+Llanenddwyn - Llangain
+14-24
+Llangammarch - Llangennech
+24-36
+Llangennith - Llangorse
+36-47
+Llangorwen - Llangwyvan
+47-55
+Llangybi - Llaniestyn
+56-69
+Llanigon - Llanlligan
+69-75
+Llanlluan - Llanrhwydrus
+75-85
+Llanrhychwyn - Llansawel
+85-98
+Llansilin - Llanvabon
+98-111
+Llanvachreth - Llanvagdalen
+111-115
+Llanvair - Llanvalteg
+115-124
+Llanvaredd - Llanvigan
+124-129
+Llanvihangel - Llanvillo
+129-147
+Llanvlewin - Llanwnda
+147-157
+Llanwnnen - Llanycil
+157-165
+Llanycywys - Llewesog
+165-172
+Llowes - Lythan's, St.
+172-179
+Machynlleth - Mancott
+179-186
+Manerdivy - Meivod
+186-196
+Meliden - Miawst
+196-213
+Michael-Church - Monkton
+213-223
+Montgomery - Montgomeryshire
+223-238
+Moor - Mynwere
+238-242
+Nangle - Newborough
+242-255
+Newbridge - Nottage
+255-271
+Overton - Oystermouth
+271-274
+Painscastle - Pembrokeshire
+274-299
+Penalley - Penmaen
+299-308
+Penmark - Pentir
+308-318
+Pentraeth - Prendergast
+318-324
+Prestatyn - Pyle
+324-330
+Quarter-Mawr
+331
+Radnor - Radnorshire
+331-345
+Radyr - Rhuddlan
+345-356
+Rhwngdwy-Clydach - Ryton
+356-368
+St Asaph - Stansty
+368-374
+Steynton - Swydd
+374-384
+Tach-Lleuan - Thomas, St.
+384-396
+Threap-Wood - Tremaen
+396-405
+Tremerchion - Tythegston
+405-414
+Uppington - Uzmaston
+414-416
+Vaenol - Vynne
+416-419
+Walton - Wygvair
+419-438
+Yerbeston - Y Vaenor Isav
+438-446
+
+=== SOURCE: https://archive.org/details/makingrulingclas00jenk_765 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://archive.org/details/makingrulingclas00jenk_765/page/n198 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.largeimages.bgs.ac.uk/iip/mapsportal.html?id=1001707 FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.largeimages.bgs.ac.uk'. (_ssl.c:1081)>
+
+=== SOURCE: https://www.cpat.org.uk/projects/longer/histland/midwye/1093.htm
+TITLE: Clwyd-Powys Archaeological Trust - Projects - Historic Landscapes - Middle Wye -
+(opened as https://heneb.org.uk/archive/cpat/projects/longer/histland/midwye/1093.htm)
+Clwyd-Powys Archaeological Trust - Projects - Historic Landscapes - Middle Wye -
+Cymraeg / English
+The Middle Wye Historic Landscape
+Character area map
+Historic Landscape Characterisation
+The Middle Wye:
+Ffostyll
+Gwernyfed and Talgarth, Powys
+(HLCA 1093)
+Small, isolated church settlement at Llanelieu surrounded by lower hill land at the foot of the Black Mountains with dispersed farmsteads in a landscape of wooded slopes and large polygonal fields perhaps first enclosed early post-medieval period.
+Historic background
+Early prehistoric activity is represented by an adjacent pair of Neolithic long cairns at Ffostyll, together with several former Bronze Age round barrows and a possible stone circle no longer visible above ground, and a possible recently identified barrow. Prehistoric settlement is suggested by several flintwork scatters, notably in the vicinity of the Ffostyll long cairns. The fabric of the church dedicated to St Ellyw at Llanelieu dates to about the 13th century though it lies within a large circular churchyard and is associated with two cross-incised stones of 7th- to 9th-century date, suggesting that the church formed part of a pre-conquest nucleated bond settlement. Following the Norman conquest the area formed part of the sub-lordship of Talgarth and after the Act of Union in 1536 it fell within the hundred of Talgarth . In the mid 19th century the area formed part of the tithe parishes of Bronllys, Glasbury, Llanelieu, and Talgarth.
+Key historic landscape characteristics
+The area occupies predominantly facing north-west lower hill land, between a height of 150-350m above Ordnance Datum. The soils are mostly well-drained fine reddish loams (Milford Series), overlying sandstone. The present-day land-use is largely pastoral, with areas of remnant ancient semi-natural broad-leaved woodland surviving on steeper slopes at Park Wood and Bradwys.
+The small nucleated church settlement of Llanelieu, at the head of the steep-sided valley of Cwm Rhyd-Ellywe, includes a cluster of stone-built farm complexes including Llanelieu Court and Ty-du. These probably originated from the amalgamation of smaller holdings in the later medieval period, though the farmhouse at Llanelieu Court has two arched doorways which possibly survive from a 14th-century monastic cell of Llanthony Priory based at Llanelieu. Settlement in the surrounding countryside is predominantly represented by medium to large-sized farms of 18th-century origin, generally associated with springs or streams, and characteristically, as at Ffostyll, originally with stone farmhouses and outbuildings.
+The agricultural landscape is characterized by a series of large polygonal fields, just below the unenclosed Common Land of Rhos Fach Common and Rhos Fawr Common, generally defined by low-cut multi-species hedges, with large banks revetted with drystone or orthostatic walling defining the margins of the common. There are recent stone clearance banks along some roadside verges.
+Many of the twisting lanes, hollow-ways and footpaths cross the area are probably of considerable antiquity, linking the lowland farms in the valley of the Llynfi below, with the upland pastures of the Black Mountains above and running through distinct hollow-ways up to 3m deep on steeply sloping ground. On the flatter, higher ground the lanes are straighter and were probably only formalised when the land was first enclosed.
+Former industry in the area is represented by former limekilns of probable post-medieval date recorded in Park Wood and to the north of Gwernllwyd Farm. Other limekilns north of Cwm Pwll-y-wrach and to the south-west of Llanelieu are suggested by the field-names Cae rodin and Cae y roden from Cae'r odyn ('kiln field') recorded as field-names in the mid 19th-century Tithe schedule.
+Sources
+Bevan & Sothern 1991;
+Cadw 1995a;
+Cadw 1995c;
+Haslam 1976;
+Jenkinson 1997;
+Jones & Smith 1964;
+Powys Sites and Monuments Record;
+Silvester 1999a;
+Silvester & Dorling 1993;
+Soil Survey 1983;
+Williams 1976
+For further information please contact the Clwyd-Powys Archaeological Trust at this address , or link to the Countryside Council for Wales ' web site at www.ccw.gov.uk .
+Privacy and cookies
+
+=== SOURCE: https://doi.org/10.1080%2F00681288.1878.11887910 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.cpat.org.uk/ycom/bbnp/talgarth.pdf
+https://www.tandfonline.com/doi/abs/10.1080/00681288.1878.11887910?journalCode=yjba17
+https://www.bbc.co.uk/news/special/election2011/region/html/19844.stm
+https://www.bbc.co.uk/programmes/p00ky85t
+https://www.gtj.org.uk/en/item1/8630
+https://neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=3&b=5939279&c=talgarth&d=14&e=16&g=415622&i=1001x1003x1004&m=0&r=1&s=1213472036312&enc=1
+https://www.blackmountainsgliding.co.uk/
+https://www.geograph.org.uk/photo/295546
+https://www.talgarthtowncouncil.co.uk/TalgarthTC/councillors-15628.aspx
+https://www.electionscentre.co.uk/wp-content/uploads/2015/06/Powys-1995-2012.pdf
+https://www.powys.gov.uk/nc/en/elections/view-election-results/2017-county-council-elections/brecknockshire-results/
+https://www.talgarthanddistricthistoricalsociety.co.uk/
+https://www.geograph.org.uk/search.php?i=5973424
+https://www.talgarthtowncouncil.co.uk/
+https://www.talgarthwalkingfestival.org/
+https://www.transportxtra.com/publications/local-transport-today/news/5348/a479-talgarth-relief-road-and-a438-bronllys-bypass-powys/
+https://www.ghostsigns.co.uk/2018/06/evans-jones-ricketts-restoration-in-talgarth-mid-wales/
+https://talgarthmill.com/watermill.html
+https://talgarth.fyinetwork.co.uk/my,29972-TALGARTH-TOWN-TWINNING-ASSOCIATION
+https://web.archive.org/web/20080327034238/http://www.gtj.org.uk/en/item1/8630
+https://swga.org.uk/wp-content/uploads/2020/01/BlackMountains.pdf
+https://welshwildlife-6aa7.kxcdn.com/wp-content/uploads/2018/02/PlyWleaflet.pdf
+https://web.archive.org/web/20180129080645/http://www.powys.gov.uk/nc/en/elections/view-election-results/2017-county-council-elections/brecknockshire-results/
+https://www.beacons-npa.gov.uk/wp-content/uploads/oldsite/the-authority/planning/strategy-and-policy/spg-and-dc-guidance-notes/Talgarth%20Development%20Brief.pdf
+https://www.nationalchurchestrust.org/church/st-gwendoline-talgarth
+https://www.genuki.org.uk/big/wal/BRE/Gaz1868.html
+https://www.earlybritishkingdoms.com/bios/brychbbg.html
+https://historypoints.org/index.php?page=tower-hotel-talgarth
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=6636
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=6615
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=87795
+https://www.breconcottages.com/guides/horse-riding-brecon-beacons
+https://www.visitmidwales.co.uk/information/product-catch-all/talgarth-p1727971#:~:text=About,foot%20of%20the%20Black%20Mountains
+https://id.oclc.org/worldcat/entity/E39PBJtmmJ8DxYgrBVPYPrYByd
+https://www.nli.org.il/en/authorities/987007562286505171
+https://streetmap.co.uk/grid/315000_233000_140

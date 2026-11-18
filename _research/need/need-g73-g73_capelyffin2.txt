@@ -1,0 +1,5 @@
+=== SOURCE: https://web.archive.org/web/20080706143038/http://www.wayonhigh.org.uk/church_capel.html FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+
+=== SOURCE: https://web.archive.org/web/2021/https://www.guildjosephdominic.org.uk/index.php/2020/10/24/gills-later-homes/ FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+
+=== SOURCE: https://web.archive.org/web/20100302184240/http://cistercian-way.newport.ac.uk/place.asp?PlaceID=342 FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>

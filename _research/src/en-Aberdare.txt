@@ -1,0 +1,776 @@
+=== SOURCE: https://newspapers.library.wales/view/3089159/3089162/21 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://newspapers.library.wales/view/3576279/3576283/29 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://newspapers.library.wales/view/4344986/4344992/64/football FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://newspapers.library.wales/view/3090555/3090558/38/an%20old%20mountaineer FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/view/article/58577 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/newencyclopaedia2009ency/page/27
+TITLE: The New Encyclopaedia Britannica : Encyclopaedia Britannica, inc : Free Download, Borrow, and Streaming : Internet Archive
+(opened as https://archive.org/details/newencyclopaedia2009ency)
+The New Encyclopaedia Britannica
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The New Encyclopaedia Britannica
+by
+Encyclopaedia Britannica, inc
+Publication date
+2010
+Topics
+Encyclopedias and dictionaries
+Publisher
+Chicago : Encyclopaedia Britannica, Inc.
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Volume
+2009
+Item Size
+2.5G
+Includes bibliographical references and index
+v. 1-12. Micropaedia : Ready reference -- v. 13-29. Macropaedia : Knowledge in depth -- v. [30] Propaedia : Outline of knowledge : guide to the Britannica -- v. [31] Index, A-K -- v. [32] Index, L-Z
+Notes
+some content may be lost due to the binding of the book.
+Access-restricted-item
+true
+Addeddate
+2012-12-27 14:51:12
+Bookplateleaf
+0002
+Boxid
+IA164208
+Camera
+Canon EOS 5D Mark II
+City
+Chicago
+Donor
+cityofsausalitolibrary
+Edition
+15th ed.
+External-identifier
+urn:oclc:record:1036802284
+urn:lcp:newencyclopaedia2009ency:lcpdf:73d8dcaa-f504-410a-8c37-7d0d52e617ab
+urn:lcp:newencyclopaedia2009ency:epub:4810fb6f-1b57-4cfb-95a1-74f567c7a900
+Extramarc
+University of Alberta Libraries
+Foldoutcount
+0
+Identifier
+newencyclopaedia2009ency
+Identifier-ark
+ark:/13960/t3bz7hk96
+Invoice
+11
+Isbn
+9781593398378
+1593398379
+Lccn
+2008934270
+38012082
+97060425
+Ocr
+ABBYY FineReader 8.0
+Ocr_converted
+abbyy-to-hocr 1.1.11
+Ocr_module_version
+0.0.14
+Openlibrary
+OL24447878M
+Openlibrary_edition
+OL24447878M
+Openlibrary_work
+OL15483262W
+Page-progression
+lr
+Page_number_confidence
+99
+Page_number_module_version
+1.0.5
+Pages
+890
+Ppi
+350
+Related-external-id
+urn:isbn:0852293607
+urn:lccn:78075143
+urn:oclc:488200143
+urn:oclc:5882411
+urn:oclc:633139005
+urn:oclc:645065248
+urn:oclc:715936934
+urn:oclc:823268513
+urn:oclc:823268521
+urn:oclc:823268984
+urn:oclc:872239643
+urn:oclc:872239749
+urn:isbn:0852293054
+urn:lccn:74025488
+urn:oclc:1987417
+urn:oclc:318302199
+urn:oclc:836995186
+urn:isbn:0852293151
+urn:lccn:75039088
+urn:oclc:174184628
+urn:oclc:174184646
+urn:oclc:174184648
+urn:oclc:174184651
+urn:oclc:174184655
+urn:oclc:174184666
+urn:oclc:174184668
+urn:oclc:174184675
+urn:oclc:174184678
+urn:oclc:174184686
+urn:oclc:174184690
+urn:oclc:174184693
+urn:oclc:174184699
+urn:oclc:174184704
+urn:oclc:174184713
+urn:oclc:174184722
+urn:oclc:174184725
+urn:oclc:174184726
+urn:oclc:174184732
+urn:oclc:174184757
+urn:oclc:174184762
+urn:oclc:174184764
+urn:oclc:174184773
+urn:oclc:174184778
+urn:oclc:174184893
+urn:oclc:174184900
+urn:oclc:174184902
+urn:oclc:174184915
+urn:oclc:174184918
+urn:oclc:174184927
+urn:oclc:174311416
+urn:oclc:174311536
+urn:oclc:174311548
+urn:oclc:174311558
+urn:oclc:174311565
+urn:oclc:174311570
+urn:oclc:174311604
+urn:oclc:174311608
+urn:oclc:174311610
+urn:oclc:174311611
+urn:oclc:174314284
+urn:oclc:174315063
+urn:oclc:174315066
+urn:oclc:174315072
+urn:oclc:174315080
+urn:oclc:174315083
+urn:oclc:174315085
+urn:oclc:174315128
+urn:oclc:174315261
+urn:oclc:174315401
+urn:oclc:174315404
+urn:oclc:174315491
+urn:oclc:174315496
+urn:oclc:174315498
+urn:oclc:174315503
+urn:oclc:174315505
+urn:oclc:174315511
+urn:oclc:174315514
+urn:oclc:174315519
+urn:oclc:174315524
+urn:oclc:174381266
+urn:oclc:174381271
+urn:oclc:174381273
+urn:oclc:174381275
+urn:oclc:174381282
+urn:oclc:174381292
+urn:oclc:174381299
+urn:oclc:174381301
+urn:oclc:174381311
+urn:oclc:174381321
+urn:oclc:174381683
+urn:oclc:174381684
+urn:oclc:174381689
+urn:oclc:174381693
+urn:oclc:174381703
+urn:oclc:174381707
+urn:oclc:174381708
+urn:oclc:174381714
+urn:oclc:174381719
+urn:oclc:174381724
+urn:oclc:174381728
+urn:oclc:174381743
+urn:oclc:174381750
+urn:oclc:174381757
+urn:oclc:174381759
+urn:oclc:174382129
+urn:oclc:174382139
+urn:oclc:174382142
+urn:oclc:174382152
+urn:oclc:174382165
+urn:oclc:176876675
+urn:oclc:179706703
+urn:oclc:179706705
+urn:oclc:179706719
+urn:oclc:179706721
+urn:oclc:179706722
+urn:oclc:179706731
+urn:oclc:179706737
+urn:oclc:179706738
+urn:oclc:179706751
+urn:oclc:179706756
+urn:oclc:179706758
+urn:oclc:179706767
+urn:oclc:179706771
+urn:oclc:179706773
+urn:oclc:179706776
+urn:oclc:179706779
+urn:oclc:179706781
+urn:oclc:179706785
+urn:oclc:179706788
+urn:oclc:179706791
+urn:oclc:179706794
+urn:oclc:179706800
+urn:oclc:179706805
+urn:oclc:179706808
+urn:oclc:179706809
+urn:oclc:179706811
+urn:oclc:179706818
+urn:oclc:179706820
+urn:oclc:179706822
+urn:oclc:179706835
+urn:oclc:2707221
+urn:oclc:613601164
+urn:oclc:613601582
+urn:oclc:633251669
+urn:oclc:650412676
+urn:oclc:802553327
+urn:oclc:861294769
+urn:oclc:174269096
+urn:oclc:466842167
+urn:oclc:466842188
+urn:oclc:466842200
+urn:isbn:0852293305
+urn:lccn:77075638
+urn:oclc:3583026
+urn:oclc:471593138
+urn:oclc:471593350
+urn:oclc:473605043
+urn:oclc:474584864
+urn:oclc:493000700
+urn:oclc:493398589
+urn:oclc:493398
+
+=== SOURCE: https://archive.org/details/wales18801980reb0000morg
+TITLE: Wales 1880-1980 : rebirth of a nation : Morgan, Kenneth O : Free Download, Borrow, and Streaming : Internet Archive
+Wales 1880-1980 : rebirth of a nation
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Wales 1880-1980 : rebirth of a nation
+by
+Morgan, Kenneth O
+Publication date
+1982
+Topics
+Pays de Galles -- Histoire -- 19e siècle , Wales -- History , Wales , Pays de Galles -- Histoire -- 20e siècle , Pays de Galles - Histoire - 19e siècle , Pays de Galles - Histoire - 20e siècle , Wales, 1880-1980 , Pays de Galles -- Histoire -- 19e siecle , Pays de Galles -- Histoire -- 20e siecle , Pays de Galles - Histoire - 19e siecle , Pays de Galles - Histoire - 20e siecle
+Publisher
+Oxford : Oxford University Press
+Collection
+trent_university ; internetarchivebooks ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.6G
+xiii, 463 pages ; 20 cm
+Originally published: Oxford : Clarendon, 1981
+Includes bibliographical references (pages 422-445) and index
+Access-restricted-item
+true
+Addeddate
+2019-04-29 05:53:11
+Bookplateleaf
+0008
+Boxid
+IA1189915
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+trent
+External-identifier
+urn:lcp:wales18801980reb0000morg:lcpdf:47519f10-728d-44a9-97bc-bdaac08ae976
+urn:lcp:wales18801980reb0000morg:epub:ff982efc-2ba3-46ca-a670-248a66e0427d
+urn:oclc:record:1514750603
+Foldoutcount
+0
+Grant_report
+Arcadia #4117
+Identifier
+wales18801980reb0000morg
+Identifier-ark
+ark:/13960/t4xh76r0f
+Invoice
+1853
+Isbn
+0198217609
+9780198217602
+Ocr_converted
+abbyy-to-hocr 1.1.20
+Ocr_module_version
+0.0.17
+Old_pallet
+IA13938
+Openlibrary_edition
+OL19821119M
+Openlibrary_work
+OL1928561W
+Page_number_confidence
+100
+Page_number_module_version
+1.0.5
+Pages
+486
+Ppi
+300
+Republisher_date
+20190430174432
+Republisher_operator
+associate-hena-dalida@archive.org
+Republisher_time
+548
+Scandate
+20190429081533
+Scanner
+station19.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780198217602
+Source
+removed
+Tts_version
+2.1-final-2-gcbbe5f4
+Worldcat (source edition)
+16549599
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+309
+Views
+6
+Favorites
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Trent University Library Donation
+Internet Archive Books
+Uploaded by
+station19.cebu
+on April 29, 2019
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/chapelsinvalleys0000rees
+TITLE: Chapels in the valley : a study in the sociology of Welsh nonconformity : Rees, D. Ben (David Ben) : Free Download, Borrow, and Streaming : Internet Archive
+Chapels in the valley : a study in the sociology of Welsh nonconformity
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Chapels in the valley : a study in the sociology of Welsh nonconformity
+by
+Rees, D. Ben (David Ben)
+Publication date
+1975
+Topics
+Coal miners -- Wales -- Aberdare , Sociology, Christian -- Wales -- Aberdare , Aberdare, Wales -- Religious life and customs , Aberdare, Wales -- Social conditions
+Publisher
+Upton : Ffynnon Press
+Collection
+trent_university ; internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+726.7M
+222 p., [16] p. of plates : 23 cm
+Includes index
+Bibliography: p. 216-218
+Access-restricted-item
+true
+Addeddate
+2019-08-29 01:01:23
+Bookplateleaf
+0003
+Boxid
+IA1650311
+Camera
+Sony Alpha-A6300 (Control)
+External-identifier
+urn:oclc:record:1148196335
+urn:lcp:chapelsinvalleys0000rees:lcpdf:d76ff9dc-97ec-4c60-aee3-c51b71ad64a7
+urn:lcp:chapelsinvalleys0000rees:epub:e6494459-3acd-4a1f-bb7d-5a3495726459
+Foldoutcount
+0
+Grant_report
+Arcadia
+Identifier
+chapelsinvalleys0000rees
+Identifier-ark
+ark:/13960/t4rk29v3q
+Invoice
+1853
+Isbn
+0902158082
+Lccn
+76368793 //r85
+Ocr_converted
+abbyy-to-hocr 1.1.20
+Ocr_module_version
+0.0.17
+Old_pallet
+IA13749
+Openlibrary_edition
+OL4941374M
+Openlibrary_work
+OL14870263W
+Page_number_confidence
+95
+Page_number_module_version
+1.0.5
+Pages
+244
+Ppi
+300
+Republisher_date
+20190831102200
+Republisher_operator
+associate-loida-sulit@archive.org
+Republisher_time
+476
+Scandate
+20190829023951
+Scanner
+station23.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+trent
+Scribe3_search_id
+0116301507129
+Tts_version
+2.1-final-6-g58a4a27
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+82
+Previews
+4
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Trent University Library Donation
+Internet Archive Books
+Uploaded by
+station23.cebu
+on August 29, 2019
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/b20421850
+TITLE: Report to the General Board of Health on a preliminary inquiry into the sewerage, drainage, and supply of water, and the sanitary condition of the inhabitants of the inhabitants of the parish of Aberdare in the county of Glamorgan [electronic resource] : Rammell, Thomas Webster : Free Download, Borrow, and Streaming : Internet Archive
+Report to the General Board of Health on a preliminary inquiry into the sewerage, drainage, and supply of water, and the sanitary condition of the inhabitants of the inhabitants of the parish of Aberdare in the county of Glamorgan [electronic resource]
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Report to the General Board of Health on a preliminary inquiry into the sewerage, drainage, and supply of water, and the sanitary condition of the inhabitants of the inhabitants of the parish of Aberdare in the county of Glamorgan [electronic resource]
+by
+Rammell, Thomas Webster ; Great Britain. General Board of Health
+Publication date
+1853
+Topics
+Public Health , Sanitation , Water Supply
+Publisher
+London : Printed by George E. Eyre and William Spottiswoode ... for Her Majesty's Stationery Office
+Collection
+wellcomelibrary ; ukmhl ; medicalheritagelibrary ; europeanlibraries ; medicallibrary
+Contributor
+Wellcome Library
+Language
+English
+Rights
+This work is available under the Creative Commons, Public Domain Mark
+Item Size
+249.9M
+At head of title: Public Health Act (11 & 12 Vict. Cap. 63)
+Notes
+Title and copyright are on cover. Very tight gutters
+Addeddate
+2014-10-20 13:02:28.832495
+Associated-names
+Great Britain. General Board of Health
+Barcode
+22101928214
+Bookplateleaf
+0008
+Collection_added
+medicallibrary
+External-identifier
+urn:oclc:record:903997414
+Foldout_seconds
+732
+Foldoutcount
+1
+Identifier
+b20421850
+Identifier-ark
+ark:/13960/t3vt4ps6n
+Invoice
+1008
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Openlibrary_edition
+OL33065910M
+Openlibrary_work
+OL24875447W
+Page-progression
+lr
+Page_number_confidence
+73
+Page_number_module_version
+1.0.3
+Pages
+35
+Ppi
+300
+Scandate
+20141029104712
+Scanningcenter
+euston
+Shelfmark
+16326
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+757
+Views
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+BACKUP download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+REPUBLISHER PROXY TAR download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TEXT download
+download 1 file
+TITLE PAGE DETECTION LOG download
+download 1 file
+TORRENT download
+download 1 file
+TTSCRIBE PREIMAGE ZIP download
+download 31 Files
+download 17 Original
+SHOW ALL
+IN COLLECTIONS
+Wellcome Library
+UK Medical Heritage Library
+Medical Heritage Library
+European Libraries
+Medical Library
+Uploaded by
+associate-rosie-curran@archive.org
+on October 20, 2014
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://legislation.gov.uk/uksi/1981/1738/made
+https://legislation.gov.uk/uksi/2016/1156/made
+https://doi.org/10.1093%2Fref:odnb%2F58577
+https://lux.collections.yale.edu/view/place/c4917631-abc9-42e1-9fd9-3c161a9a6de2
+https://www.visitwales.com/destinations/south-wales/south-wales-valleys/things-see-and-do-aberdare
+https://www.bbc.co.uk/cymrufyw/32834409
+https://www.bbc.co.uk/news/uk-wales-south-east-wales-26191876
+https://www.bbc.co.uk/news/wales/south_east_wales
+https://www.walesonline.co.uk/news/local-news/once-thriving-aberdare-jewish-community-recognised-8549278
+https://www.walesonline.co.uk/sports/rugby-league-news/2008/01/01/r-league-jones-did-the-double-over-nz-91466-20301567
+https://www.walesonline.co.uk/news/local-news/it-like-preparing-royal-visit-10567023
+https://www.stfagansaberdare.co.uk/
+https://www.geograph.org.uk/search.php?i=2734169
+https://www.electionscentre.co.uk/wp-content/uploads/2015/06/Rhondda-Cyon-Taff-1995-2012.pdf
+https://www.rctcbc.gov.uk/EN/Council/Votingandelections/Electionresults/CountyBoroughCouncilElections2017.aspx
+https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/adhocs/009305populationestimatesforparishesinenglandandwalesmid2002tomid2017
+https://www.oxfordreference.com/view/10.1093/acref/9780198609674.001.0001/acref-9780198609674-e-1369
+https://www.cvhs.org.uk/timeline/chron.html
+https://www.rctcbc.gov.uk/en/relateddocuments/publications/planning/aberdareconservationarea/aberdareconservationareaappraisalandmanagementplan.pdf
+https://datasyllwr.llgc.org.uk/journals/pdf/AWJBQ013004.pdf
+https://web.archive.org/web/20150923204659/http://www.clickonwales.org/wp-content/uploads/4_Factfile_Settlements.pdf
+https://www.clickonwales.org/wp-content/uploads/4_Factfile_Settlements.pdf
+https://digidol.llgc.org.uk/METS/SEW00002g/frames?div=1&subdiv=0&locale=en&mode=reference
+https://web.archive.org/web/20160804232758/http://www.stelvanschurchaberdare.com/church-architecture.html
+https://web.archive.org/web/20170914001036/http://www.comisiynyddygymraeg.cymru/English/Policy,%20research%20and%20data/Census%20Data/Pages/2011CensusresultsbyCommunity.aspx
+https://www.comisiynyddygymraeg.cymru/English/Policy,%20research%20and%20data/Census%20Data/Pages/2011CensusresultsbyCommunity.aspx
+https://welshnewspapers.llgc.org.uk/en/page/view/3090874/ART17
+https://www.npor.org.uk/cgi-bin/Rsearch.cgi?Fn=Rsearch&rec_index=P00388
+https://welshnewspapers.llgc.org.uk/en/page/view/3578004/ART31
+https://welshnewspapers.llgc.org.uk/en/page/view/3578920/ART17
+https://www.britishlistedbuildings.co.uk/wa-21368-saron-independent-chapel-aberaman
+https://papuraunewyddcymru.llgc.org.uk/en/page/view/3578662/ART58
+https://www.ukunitarians.org.uk/aberdare/history.htm
+https://welshnewspapers.llgc.org.uk/en/page/view/3089330/ART23
+https://web.archive.org/web/20171010124413/http://www.allgolds.net/
+https://allgolds.net/
+https://datasyllwr.llgc.org.uk/journals/pdf/AWJBR007006.pdf
+https://datasyllwr.llgc.org.uk/journals/pdf/AWJAJ003030.pdf
+https://datasyllwr.llgc.org.uk/journals/pdf/AWJAJ003057.pdf
+https://datasyllwr.llgc.org.uk/journals/pdf/AWJAJ015075.pdf
+https://datasyllwr.llgc.org.uk/journals/pdf/AWJBR013004.pdf
+https://www.thepyramid.info/stats/updownyear.htm
+https://www.welshathletics.org/en/facility/view/ron-jones-stadium
+https://aberdarecricketclub.co.uk/pages/history
+https://www.rl1908.com/Kangaroos/1908.htm
+https://web.archive.org/web/20080523141841/http://www.rl1908.com/Kangaroos/1908.htm
+https://ghostarchive.org/archive/20221009/https://datasyllwr.llgc.org.uk/journals/pdf/AWJBR007006.pdf
+https://ghostarchive.org/archive/20221009/https://datasyllwr.llgc.org.uk/journals/pdf/AWJAJ003030.pdf
+https://ghostarchive.org/archive/20221009/https://datasyllwr.llgc.org.uk/journals/pdf/AWJAJ003057.pdf
+https://ghostarchive.org/archive/20221009/https://datasyllwr.llgc.org.uk/journals/pdf/AWJAJ015075.pdf
+https://ghostarchive.org/archive/20221009/https://datasyllwr.llgc.org.uk/journals/pdf/AWJBR013004.pdf
+https://www.visionofbritain.org.uk/unit/10155794
+https://www.rctcbc.gov.uk/EN/Council/CouncillorsCommitteesandMeetings/CommunityTownCouncilsandCouncillors.aspx
+https://www.cvhs.org.uk/RIP_history/sports.html
+https://id.oclc.org/worldcat/entity/E39PBJghv4x7kD8qdDMMR4TvHC
+https://www.nomisweb.co.uk/sources/census_2011_ks/report?compare=1119885767
+https://www.nli.org.il/en/authorities/987007477959105171
+https://www.cvhs.org.uk/Eisteddfodau/Chapters/Chapter_03.pdf
+https://web.archive.org/web/20141129100147/http://welshnewspapers.llgc.org.uk/en/page/view/3090874/ART17
+https://web.archive.org/web/20131202221251/http://www.ukunitarians.org.uk/aberdare/history.htm

@@ -1,0 +1,5 @@
+=== SOURCE: https://www.alangeorge.co.uk/penydarren.htm FAILED <urlopen error [SSL: RECORD_LAYER_FAILURE] record layer failure (_ssl.c:1081)>
+
+=== SOURCE: https://www.alangeorge.co.uk/penydarren_ironworks.htm FAILED <urlopen error [SSL: RECORD_LAYER_FAILURE] record layer failure (_ssl.c:1081)>
+
+=== SOURCE: https://www.alangeorge.co.uk/PenydarrenLocomotive.htm FAILED <urlopen error [SSL: RECORD_LAYER_FAILURE] record layer failure (_ssl.c:1081)>

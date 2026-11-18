@@ -1,0 +1,139 @@
+=== SOURCE: https://www.coflein.gov.uk/en/site/32042/details/PARLIAMENT+HOUSE,+MAENGWYN+STREET;SENEDD-DY,+HEOL+MAENGWYN/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://archaeologydataservice.ac.uk/archives/view/vag_dendro/full_record.cfm?rn=2 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.canolfanglyndwr.org/murlun.php FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.cofiadurcahcymru.org.uk/arch/cpat/english/cpat_interface.html FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.britishlistedbuildings.co.uk/wa-8429-owain-glyndwr-s-parliament-house-heol-maen
+TITLE: Owain Glyndwr's Parliament House, Machynlleth, Powys
+(opened as https://britishlistedbuildings.co.uk/300008429-owain-glyndwrs-parliament-house-machynlleth)
+Owain Glyndwr's Parliament House, Machynlleth, Powys
+📢 Prefer not to see adverts? Become a supporter and we'll turn them off
+Owain Glyndwr's Parliament House
+A Grade I Listed Building in Machynlleth, Powys
+More Photos »
+Approximate Location Map
+Large Map »
+Coordinates
+Latitude: 52.5909 / 52°35'27"N
+Longitude: -3.8494 / 3°50'57"W
+OS Eastings: 274816
+OS Northings: 300841
+OS Grid: SH748008
+Mapcode National: GBR 92.9WBT
+Mapcode Global: WH57G.V44K
+Plus Code: 9C4RH5R2+96
+Entry Name: Owain Glyndwr's Parliament House
+Listing Date: 19 January 1952
+Grade: I
+Source: Cadw
+Source ID: 8429
+Building Class: Civil
+Also known as: Parliament House
+Old Parliament Building
+Parliament House, Machynlleth
+ID on this website: 300008429
+Location: Set into a continuous row of frontages midway along the street, opposite the enterance to Plas Macynlleth and to the left of the Owain Glyndwr Institute.
+County: Powys
+Community: Machynlleth
+Community: Machynlleth
+Built-Up Area: Machynlleth
+Traditional County: Montgomeryshire
+Tagged with:
+Building
+Legislative house
+Independent museum
+History
+Traditionally this is the building where Owain Glyndwr held a parliament in 1404 after being crowned Prince of Wales however origins of this structure are probably later and the site of the parliament is undocumented. The existing building may be C15 in origin but has been extensively rebuilt particulary by David Davies of Llandinam who purchased it in 1906; re opened 20th February 1912. He aimed to provide a social centre for the town. The present rubble exterior is an interpretation of its C15 appearance (pre-1911 photographs showing it to have been storeyed).
+Exterior
+6 bays with narrow voussoirs to 2 and 3-light windows (diamond leaded glazing) and to the tall boarded and studded door near the left end. Tall slate roof with rubble end chimney stacks. Vertical masonry break to right of centre at ground floor level. Set back to the right is a pointed arch gateway, with pitched slate roof and boarded gates linking the Parliament House to the Institute. 8-bay 2-storey rear with steps at right end up to arched enterance with gable over. Hipped dormer roofs over 3 tall 1st floor windows, paired to left and similar diamond leaded glazing. 4 windows to centre over pointed arch main rear enterance, more acutely pointed window to right. Various masonary breaks and fossils visible.
+The garden is above the level of the Parliament House and the terrace is bordered by low wall with ball finials.
+Interior
+The interior is now an exibition centre. Lofted at both ends with 2 service rooms in line. Winding stairs to E end with panelled dado, tall newel finials and barley twist balusters. Arched collar trusses (of C15 type) to open bays with through purlins; three bays with windbraces. Lofted bays have tie beam and queen strut trusses and small windows. Central partition formerly with screen to base; exhibition boards hide wall panelling. Fireplace below E end loft; formerly screen below to W end where the wattle and daub is partly exposed.
+Reasons for Listing
+Listed Grade I because of the great importance to Welsh history.
+Group value with neighbouring listed items.
+External Links
+Owain Glyndŵr's Parliament House at Wikipedia
+Owain Glyndŵr's Parliament House official website
+Wikidata Q17743387
+External links are from the relevant listing authority and, where applicable, Wikidata.
+Wikidata IDs may be related buildings as well as this specific building. If you want to add or update a link, you
+will need to do so by editing the Wikidata entry.
+Recommended Books
+Somerset: North and Bristol: The Buildings of England (Pevsner Architectural Guides) (Pevsner Architectural Guides: Buildings of England)
+Devon (Pevsner Buildings of England)
+Bedfordshire, Huntingdonshire, and Peterborough (Pevsner Architectural Guides): Written by Charles O'Brien, 2014 Edition, Publisher: Yale University Press [Hardcover]
+Planning (Listed Buildings and Conservation Areas) Act 1990
+Derbyshire (Pevsner Architectural Guides) (Pevsner Architectural Guides: Buildings of England)
+Bristol (Pevsner Architectural Guides: City Guides)
+Other nearby listed buildings
+II
+Owain Glyndwr Institute
+To right of the Parliament House, opposite the entrance to Plas Machynlleth.
+II
+Gates and gate Piers at Northen Drive entry to Plas Machynlleth
+Closing the northern entrance to the northern approach to the Plas, known as Plas Drive, set back from Nos 62 and 64.
+II
+Including attached wall flanking drive
+Midway along the street at the eastern side of the northern entrance to the drive to Plas Machynlleth.
+II
+NO.65 Heol Maengwyn, Powys
+Prominently sited midway along the street immediately to left of the Parliament House.
+II
+including attached Wall Flanking Drive
+Midway along the street at the western side of the northern entrance to the drive to Plas Machynlleth.
+II
+NO.63 Heol Maengwyn, Powys
+Prominently sited midway along the street immediately to left of the Parliament House.
+II
+NO.61 Heol Maengwyn, Powys
+Prominently sit
+
+=== SOURCE: https://www.canolfanowainglyndwr.org/
+TITLE: Heritage Centre | Canolfan & Senedd-dy Owain Glyndwr, Machynlleth | Cymru
+English
+CROESO!
+Canolfan Cymunedol, Threftadaeth & Diwylliant
+Heritage Centre - Cafe & Shop - Community Events & Businesses
+BOTWM RHODD
+Adre/Home: Welcome
+Amdanom
+Canolfan & Senedd-dy Owain Glyndŵr
+Mae Canolfan Owain Glyndŵr yn ganolbwynt ar gyfer gweithgareddau cymunedol, hanesyddol a ddiwylliannol. Leolwyd ar Heol Maengwyn, brif stryd Machynlleth. Mae'r Ganolfan yn cael ei rhedeg gan bwyllgor brwdfrydig o wirfoddolwyr, os hoffech chi chwarae rhan cysylltwch â ni.
+E-BOSTIWCH I HOLI AM YMUNO A'R PWYLLGOR
+MWY AM HANES Y GANOLFAN
+Adre/Home: About
+YMWELD
+Dewch draw i Heol Maengwyn, Machynlleth i weld ni. Mae’r Ganolfan yn agored i bawb ac yn ganolbwynt i’r gymuned yn ogystal â chyrchfan ar gyfer ymwelwyr.
+Adre/Home: Services
+Y Senedd-dy
+Adeilad Hanesyddol
+Mae Senedd-dy Owain Glyndŵr yn un o adeiladau hanesyddol pwysicaf Cymru. Gallwch ymweld â'r atyniad hynod ddiddorol a'r yma, a'i siop lyfrau rhwng 10.30y.b a 3.30y.p ar Ddydd Mercher, Gwener & Sadwrn, neu ar gyfer grwpiau mawr, ar unrhyw adeg trwy drefniant blaenorol ar e-bost: ​ helo@canolfanowainglyndwr.org
+​
+Rydym hefyd yn croesawu ymweliadau ysgol yn ystod y tymor ysgol.
+Mae mynediad am ddim, heblaw bod angen gwneud trefniadau arbennig ar gyfer grwpiau o flaen llaw, ond gwerthfawrogwn unrhyw gyfraniad tuag at elusen Canolfan Owain Glyndŵr Cyf. er mwyn cynnal a chadw'r adeilad.
+MWY AM GWEITHGAREDDAU'R SENEDD-DY
+​
+BOTWM RHODD
+Caffi Glynd Ŵ r
+Bwyd, Coffi a Chacennau
+Yng Nghaffi Glynd ŵ r allwch fwynhau ystod eang o fyrbrydau, prif brydau a chacennau cartref. Mae yna opsiynau llysieuol blasus bob amser ar y fwydlen a defnyddiwyd cynnyrch lleol pryd bynnag y bo modd. Mwynhewch croeso cynnes ddydd Llun i ddydd Sul o 9.00 y.b tan 4.30 y.p.
+Cysylltwch a'r Caffi 01654 701539
+Y Ganolfan
+Cymdeithasu Cymunedol
+Mae'r Canolfan yn gweithredu fel hwb gymunedol fywiog ar gyfer bob math o ddigwyddiadau. Gallwch gwrdd, ymlacio, neu ddysgu sgil newydd, yn ogystal â llogi ystafell ar gyfer eich digwyddiad cymdeithasol, dosbarth neu fusnes. Mae croeso i bawb.
+WEITHGAREDDAU'R GANOLFAN
+BWCIO YSTAFELL
+Priodu
+Hoffech chi cynnal eich diwrnod arbennig ar safle Sennedd cyntaf Cymru? Cliciwch YMA am fwy o manylion.
+Adre/Home: Image
+Digwyddiadau
+Cynhelir sawl digwyddiad yn ystod y flwyddyn ewch i'n tudalen DIGWYDDIADAU am y wybodaeth ddiweddaraf.
+Adre/Home: Opening Hours
+CYSYLLTWCH
+Canolfan Owain Glyndŵr, Heol Maengwyn, Machynlleth, Powys, SY20 8EE
+helo@canolfanowainglyndwr.org
+Adre/Home: Contact

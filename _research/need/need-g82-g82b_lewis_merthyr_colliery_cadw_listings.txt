@@ -1,0 +1,158 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13120
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+13120
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+16/08/1984
+Date of Amendment
+Name of Property
+Former Lewis Merthyr Colliery Bertie pithead, headframe, tram circuit and tippler
+Address
+Location
+Unitary Authority
+Rhondda Cynon Taff
+Community
+Trehafod
+Town
+Locality
+Trehafod
+Easting
+303957
+Northing
+191132
+Street Side
+N
+Location
+Located at NW corner of complex
+Description
+Broad Class
+Industrial
+Period
+History
+Lewis Merthyr Colliery was established in the mid 1870s by W T Lewis (later Lord Merthyr) as an amalgamation of the Coedcae and Hafod collieries, both established in 1850. The present buildings are grouped around 3 shafts sunk c1880 and c1890. By c1900 the colliery was one of the largest in Wales producing a million tons of coal a year. It was taken over by Powell Duffryn in 1929 and the National Coal Board in 1947. It closed in 1983 and subsequently has been redeveloped as the Rhondda Heritage Park. The site contains one of the most complete groups of colliery buildings remaining in Wales. The Bertie pithead and headframe were built c1878. The shaft served as the downcast shaft for ventilation and was used for coal production.
+Exterior
+A stone and brick pitbank covered by a corrugated roof through which rises a lattice girder headframe with a steel framed tippler W. Pitbank formed of plinth of rubble sandstone with irregular openings giving access to service tunnels; arches and stone steps in revetment wall N. E side has round arched access doorway to shaft at base of pitbank and steps. Superstructure of brick and corrugated metal. Building is jettied at rear with jack arched floor. Tram circuit and pit cage in situ inside cover building; also 2 hoppers for loading 'stowing material' into drams. Headframe of wrought iron lattice girder type rises through roof with 4 splayed legs over shaft and 2 sweeping supports from the axle of the sheaves to plinths butting N wall of adjacent winding engine house; these are connected to the head frame legs by diagonal braces. Sheaves are surrounded by maintenance platform to which there is access by ladder and are covered by a steel gantry for lifting equipment. The tippler, to NW of cover building, consists of a steel A frame with plated hopper and raised cabin. It raised coal drams and inverted them to tip contents into a hopper under which wagons were placed.
+Interior
+Reason for designation
+Listed grade II* as a rare surviving pitbank complete with cover building and particularly rare tippler, for having the oldest headframe remaining in Wales, and for group value in this important colliery complex.
+Sources
+J Cornwell, Rhondda Collieries, Vol. 1 (1987),
+RCAHM Wales, Collieries of Wales (1995),
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13121
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+13121
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+16/08/1984
+Date of Amendment
+Name of Property
+Former Lewis Merthyr Colliery Trefor pithead and headframe
+Address
+Location
+Unitary Authority
+Rhondda Cynon Taff
+Community
+Trehafod
+Town
+Locality
+Trehafod
+Easting
+303994
+Northing
+191143
+Street Side
+N
+Location
+Located on the N side of the complex, the eastern of the 2 pitheads.
+Description
+Broad Class
+Industrial
+Period
+History
+Lewis Merthyr Colliery was established in the mid 1870s by W T Lewis (later Lord Merthyr) as an amalgamation of the Coedcae and Hafod Collieries both established in 1850. The present buildings are grouped around 2 shafts sunk c1880 and c1890. By c1900 the colliery was one of the largest in Wales producing a million tons of coal a year. It was taken over by Powell Duffryn in 1929 and the National Coal Board in 1947. It closed in 1983 and subsequently has been redeveloped as the Rhondda Heritage Park. The site contains one of the most complete groups of colliery buildings remaining in Wales. The Trefor pitbank and headframe were built c1890. The shaft served as the upcast shaft for ventilation and was used for winding men and materials.
+Exterior
+A stone and brick pitbank covered by a wrought iron trussed corrugated roof through which rises a lattice girder headframe. Pitbank formed of plinth of rubble and rockfaced sandstone with irregular openings and arches to service tunnels, and curving sides of fan passage leading from shaft to fan house on E side. Parts of superstructure above pit bank are of brick, some new, but cover building is largely of corrugated iron on a wrought iron frame, typical of collieries of this period. Airlock doors and heavy wooden guillotine gates and knocking irons still in situ. Headframe rising through roof is of wrought iron lattice girder type with 4 splayed legs over shaft and 2 sweeping supports from the axle of the sheaves to stone plinths butting N wall of adjacent winding engine house; these connected to legs by diagonal braces. Maintenance platform surrounds sheaves with access by ladder up SW leg. Interior of headframe contains later steel plate air lock.
+Interior
+Interior of headframe contains later steel plate air lock.
+Reason for designation
+Listed Grade II* as a rare surviving pitbank complete with cover building, for having one of the oldest headframes remaining in Wales, and for group value in this important colliery complex.
+Sources
+J Cornwell, Rhondda Collieries, Vol. 1 (1987),
+RCAHM Wales, Collieries of Wales (1995),
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=13119
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+13119
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+16/08/1984
+Date of Amendment
+Name of Property
+Former Lewis Merthyr Colliery lamproom and fan house
+Address
+Location
+Unitary Authority
+Rhondda Cynon Taff
+Community
+Trehafod
+Town
+Trehafod
+Locality
+Trehafod
+Easting
+303979
+Northing
+191140
+Street Side
+N
+Location
+Located between the 2 headframes at the N side of the main colliery yard.
+Description
+Broad Class
+Industrial
+Period
+History
+Lewis Merthyr Colliery was established in the mid 1870s by W T Lewis (later Lord Merthyr) as an amalgamation of the Coedcae and Hafod Collieries both established in 1850. The present buildings are grouped around 2 shafts sunk c1880 and c1890. By c1900 the colliery was one of the largest in Wales producing a million tons of coal a year. It was taken over by Powell Duffryn in 1929 and the National Coal Board in 1947. It closed in 1983 and subsequently has been redeveloped as the Rhondda Heritage Park. The site contains one of the most complete groups of colliery buildings remaining in Wales. The lamproom was built originally as a turbine house and now contains lamp recharging racks; fan house and evasee were added in 1950s with Scirocco fan which replaced the Schiele fan in the earlier Fan House.
+Exterior
+Of rubble sandstone with protruding brick dressings and a Welsh slate roof. A single main storey rectangular gabled building of 4 bays to sides 2 to gable ends. S elevation has 2 tiers of semicircular windows with multipane/radial glazing, brick surrounds and concrete sills; round headed doorway to left (W) with fanlight and double plank doors. Gable ends E and W have single round window in apex and 2 semicircular below. N elevation has full height windows with multipane metal framed glazing and second door; basement has cambered arched windows and door. Attached NW is the fan house built of stone and brick with metal casing of fan and part chamfered brick evasee with corbelled top.
+Interior
+The lamproom is open to the metal framed roof with arcading above the lower bays. Travelling crane by Herbert Morris of Loughborough. Steps lead down to quarry tiled ground floor which is partly divided by metal partitions into offices and secure storage areas; adjacent are racks for recharging lamps. Steps down to fan house which contains a 1950s electric motor by David Brown and Sons and a Scirocco fan within its metal casing although fan not accessible at time of inspection January 1996.
+Reason for designation
+Listed for its rare surviving Scirocco fan, as an unusually complete lamp room, and for group value in this important colliery complex.
+Sources
+J Cornwell, Rhondda Collieries, Vol. 1 (1987),
+RCAHM Wales, Collieries of Wales (1995),
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export

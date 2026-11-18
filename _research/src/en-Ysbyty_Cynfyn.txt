@@ -1,0 +1,42 @@
+=== SOURCE: https://parish.churchinwales.org.uk/d845/churches/ysbyty-cynfyn/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://streetmap.co.uk/grid/275290_279050_110
+TITLE: Streetmap.co.uk - Map of 275290,279050
+(opened as https://streetmap.co.uk/map?x=275290&y=279050&z=110&sv=275290,279050&st=4&mapp=map&searchp=ids)
+Streetmap.co.uk - Map of 275290,279050
+Skip to navigation
+-->
+-->
+Map key | Location is at 275290,279050 | Click here to convert coordinates. | Click here to toggle map adverts
+-->
+-->
+-->
+-->
+-->
+-->
+-->
+500m
+-->
+Search Tips | Route Finder -->
+-->
+-->
+Add a location
+|
+Advertise
+|
+Contact Us
+Book a Hotel
+|
+Disclaimer
+|
+Advertise on Streetmap
+|
+How to link to us
+|
+Consent Preferences
+Search location 275290,279050 is at 52.395219004146085,-3.8342261498133205
+© All Technology Copyright Streetmap EU Ltd 2026 | This data may not be reproduced in any form without permission.
+This site includes mapping data licenced from Open Street Map , Collins Bartholomew & © Crown copyright and database rights 2026 Ordnance Survey (100049162) .
+-->
+.
+-->

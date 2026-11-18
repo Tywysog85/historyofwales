@@ -1,0 +1,150 @@
+=== SOURCE: https://bywgraffiadur.cymru/article/c8-BOWE-GEO-1911
+TITLE: BOWEN, EDWARD GEORGE (1911-1991), datblygydd radar, a radio-seryddwr cynnar | Y Bywgraffiadur Cymreig
+(opened as https://bywgraffiadur.cymru/article/c8-BOWE-GEO-1911.html)
+BOWEN, EDWARD GEORGE (1911-1991), datblygydd radar, a radio-seryddwr cynnar | Y Bywgraffiadur Cymreig
+Dolen -->
+Argraffu
+Cyfeirnodi
+BOWEN, EDWARD GEORGE (1911-1991), datblygydd radar, a radio-seryddwr cynnar
+Enw: Edward George Bowen
+Dyddiad geni: 1911
+Dyddiad marw: 1991
+Rhyw: Gwryw
+Galwedigaeth: datblygydd radar, a radio-seryddwr cynnar
+Maes gweithgaredd: Gwyddoniaeth a Mathemateg
+Awdur: Mary Auronwy James
+Ganed Edward (Eddie) Bowen, yr ieuengaf o bedwar plentyn George Bowen (gweithiwr dur mewn gwaith tun) ac Ellen Ann (ganed Owen), ar 14 Ionawr 1911 yn y Gocyd, Abertawe, Morgannwg. Mynychodd Ysgol Elfennol Sgeti ac enillodd ysgoloriaethau i Municipal Secondary School, Abertawe ac i Goleg y Brifysgol, Abertawe, gan ennill gradd BSc (Ffiseg, anrhydedd dosbarth 1af, 1930), ynghyd â gradd MSc yn 1931 am ymchwil trwy gyfrwng pelydrau-X i adeiledd aloion tun-antimony. Cafodd ysgoloriaeth ymchwil leol a'i galluogodd i weithio am ddwy flynedd o dan gyfarwyddyd yr Athro E. V. Appleton, Coleg y Brenin, Prifysgol Llundain.
+Treuliodd ran o 1933-34 yn gweithio yng Ngorsaf Ymchwil Radio'r Labordy Ffisegol Cenedlaethol yn Slough ar offer pelydrau cathod i benderfynu o ba gyfeiriad y deuai signal a dderbynnid ganddo, ar gyfer gradd PhD Prifysgol Llundain (1934), pryd y sylwyd arno gan R. A. Watson-Watt. O ganlyniad cafodd fynd yn un o dîm o bump i Orford ness i gynllunio ac adeiladu offer radar arbrofol yn dilyn y llwyddiant a gafwyd ym mis Chwefror 1935 i ddangos bod awyren yn adlewyrchu tonnau radio. Erbyn dechrau'r flwyddyn 1936 gellid lleoli awyrennau hyd at gan milltir i ffwrdd, gan arwain at gychwyn codi cadwyn o orsafoedd radar.
+Wrth i'r tîm y perthynai iddo gynyddu bu'n rhaid symud i Bawdsey Manor. Aeth i'r afael â'r dasg ymddangosiadol amhosibl o roi offer radar mewn awyren. Cafodd y datblygiad yn radar awyrennau i allu torri ar draws awyrennau eraill a'i ddatblygiad hefyd i ddarganfod llongau tanfor effaith nodedig ar ein gallu i ennill Brwydr Prydain (Battle of Britain) a Brwydr yr Iwerydd (Battle of the Atlantic). Ar sail hyn penodwyd ef yn OBE (1941), a derbyniodd Fedal Rhyddid Taleithiau Unedig yr Amerig (1947).
+Ym mis Awst 1940 aeth ar ddirprwyaeth i Daleithiau Unedig yr Amerig a Chanada yn un o saith o dan arweiniad Henry Tizard gyda gwybodaeth am offer radar ac enghraifft gynnar o fagnetron cau, oedd newydd ei ddyfeisio ym Mhrifysgol Birmingham, i ddatblygu radar centimedr-don. Treuliodd ddwy flynedd yn ymweld ag amryw labordai gan annog y defnydd o donfeddi byrrach, a chynorthwyodd gychwyn y datblygiad o radar microdon yn arf rhyfel. O ganlyniad cydweithiodd â Sefydliad Technolegol Massachusetts (MIT) i agor Labordy Pelydriadau yn 1943 ac ysgrifennodd y bras-gynllun cyntaf o ragofynion y gyfundrefn.
+Yn 1943 gwahoddwyd ef i ymuno â Labordy Ffiseg Radio yn perthyn i Gyfundrefn Ymchwil Wyddonol a Diwydiannol y Gymanwlad (CSIRO)(Radiophysics Laboratory of the Commonwealth Scientific and Industrial Research Organisation) yn Awstralia. Cyrhaeddodd Sydney Ddydd Calan 1944, a daeth yn Bennaeth Adran Ffiseg-radio Sydney ym mis Mai 1946.
+Ar ddiwedd y rhyfel trodd ei sylw at faterion an-filitaraidd o bwys i Awstralia. Un oedd radio-seryddiaeth a dyfodd o chwilfrydedd ynglyn â'r derbynyddion radar a analluogwyd gan belydrau o'r haul. Cafodd Awstralia delesgop radio mwyaf pwerus y byd o ganlyniad i'w ran mewn cynllunio'r offer a'i ymdrechion i ddod o hyd i arian i'w adeiladu. Cyfrannodd Sefydliad Rockefeller a Chorfforaeth Carnegie arian mawr tuag at y gost yn arwydd o'u ffydd yn ei allu fel gwyddonydd. Codwyd y telesgop radio 210 troedfedd yn Parkes, New South Wales, ar adeg arbennig o gyfleus i raglen ofod Taleithiau Unedig America gan gymryd rhan allweddol yn rhaglen glanio Apollo ar y lleuad gan Weinyddiaeth Genedlaethol Awyrenneg a'r Gofod (NASA) a galluogi gwylwyr teledu byd-eang weld dyn yn cerdded am y tro cyntaf ar y lleuad.
+Prosiect arall wedi'r rhyfel oedd cael cymylau i lawio. Yn dilyn yr astudiaeth a wnaed yn yr Amerig o ffiseg creu cymylau a chychwyn glawio, gwnaeth ymdrech arbennig yn 1947 i gael mwy o law yn y Snowy Mountains, a New England, Awstralia, gan barhau â'r prosiect wedi iddo ymddeol yn 1971.
+Ymgymerodd ag o leiaf ddau weithgaredd ymchwil arall: 1. defnyddio dull o dorri cyflenwad ynni'n guriadau cyson i gyflymu gronynnau elfennol; a 2. gwaith trylwyr ar sut i ddarganfod y ffordd wrth deithio drwy'r awyr gan arwain at lunio'r Offer Mesur Pellter (DME), a fabwysiadwyd yn y pen draw i'w ddefnyddio gan bob awyren sifil yn hedfan ar hyd llwybrau o fewn Awstralia. Enillodd ei waith yn perfeithio'r modd o ddod ag awyrennau yn ôl i dir wedi nos wobr Thurlow gan Academi Peirianneg Cenedlaethol yr Amerig yn 1950, yr anrhydedd mwyaf gan yr American Institute of Navigation. Derbyniodd hefyd radd DSc Prifysgol Sydney (1957), ac etholwyd ef yn Gymrawd Coleg y Brifysgol yn Abertawe, a Choleg y Brenin Llundain (1981).
+Dyrchafwyd ef yn CBE yn 1962 ac etholwyd ef yn Gymrawd o'r Gymdeithas Frenhinol yn 1975. 
+
+=== SOURCE: https://web.archive.org/web/20160313061849/https://janus.lib.cam.ac.uk/db/node.xsp?id=EAD/GBR/0014/EGBN;recurse=1 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://doi.org/10.1093/ref:odnb/49587 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.subbrit.org.uk/rsg/sites/b/bawdsey/
+TITLE: Bawdsey Rotor Radar Station – Subterranea Britannica
+(opened as https://www.subbrit.org.uk/sites/bawdsey-rotor-radar-station/)
+Written by Nick Catford on 19 September 2003.
+HISTORY
+In 1935 Bawdsey Manor Estate in Suffolk was selected as the site for a new research station for the development of radio direction finding and the Manor House, close to Bawdsey Quay was taken over for this purpose. Following this research, the first Chain Home radar station was developed on the site being handed over to the RAF in May 1937, two years later 15 Chain Home stations were available for use around the coast.
+Bawdsey continued in the forefront of the expansion of the radar network with an AMES Type 2 Chain Home Low on a 200 foot platform on the southern (No 4 of 4) transmitter mast. (each mast was 350' high). Towards the end of 1941 Coastal Defence Radar was established making Bawdsey the only site in the UK with three types of radar (CH, CHL and CD) in operation. By August 1943 Coastal Defence was changed to an AMES Type 55 Chain Home Extra Low (CHEL), again this was mounted on a 200 foot platform on the northern (No 1) transmitter mast.
+Bawdsey is listed as being operational with both CH and CHEL in 1948. In 1950, the station was chosen to participate in the ROTOR programme which should have been operational by January 1952. Work on the R3 two level underground control centre at the northern end of the site began late in 1950. Bawdsey was designated a GCI/E site utilising 1 Type 7 Mk3 on an R7 building remotely sited on Alderton Marshes , 2km north east of the site.
+The following radars were planned for the ‘A’ site:
+1 Remote Type 7 Mk 3 with T79 IFF
+3 Type 13 mounted on 9' high concrete plinths
+2 Type 13 mounted on 12' high concrete plinths
+1 Type 13 on a 25' mounted on a 25' gantry (4 of the above are Mk 6 with IFF the other 2 are Mk 7 without IFF)
+1 Type 14 Mk 8 mounted on a 9' high concrete plinth
+1 Type 14 Mk 9 mounted on a 25' gantry
+1 Type 54 Mk 3 mounted on a 200' tower
+There was a transmitter and receiver site at Shottisham and married quarters in Alderton village.
+In February 1953 an American (Bendix enginers supervised these UK installations) AN/FPS-3 ‘search’ radar was installed using an air ministry wooden hut as the R3 bunker was not yet complete. The new control centre wasn’t ready until 1954 although the station was already operational. In July of that year links were established between the UK and French reporting systems allowing two way extension of radar cover over Europe.
+Bawdsey was manned by 144 Signals Unit from 11 Group and together with 6 other station in the Easter Sector it offered cover from 30 minutes before dawn to 30 minutes after sunset; there was no night cover.
+In 1958 an AMES Type 80 Mk 3 (Green Garlic) was installed together with 2 AN/FPS-6 US made ‘Height Finding’ radars. The AN/FPS-3 was retained as a standby as was the Remote Type 7 on Alderton Marshes.
+In October 1962 the 1st AMES Type 84 L Band radar came on line.
+In January 1963 Bloodhound SAGW (Surface to air guided weapons) were regrouped under Master Radar Station status at Bawdsey and Patrington but in June 1964 Bawdsey lost its Master Radar station Status and became a satellite to Neatishead. This status was regained in February 1966 following the disastrous fire in the R3 control centre at Neatishead.
+By 1972 the Type 54 had been removed and a reflector for a microwave link was attached to the tower. The microwave link brought live radar feed from the Type 84 and Type 85 radar’s at RAF Neatishead. In 1974 Neatishead resumed Master Radar Station status from Bawdsey on the completion of the installation of the Standby Early Warning & Control System (SLEWC).
+The following March Bawdsey closed and was placed on care and maintenance. In 1977 the ROTOR period plinths, Type 80 modulator building and 200' Type 54 tower were demolished.
+In August 1979 Bawdsey reopened as a Bloodhound Mk2 surface to air missile (SAM) site operated by C flight of No 85 Squadron. It was divided into 2 missile sections, each equipped with 6 launchers and a Type 87 fire control radar. The Type 84 modulator building (R17) was retained as a crew room and store for Bloodhound armament handling flight. A new control room was established in the R3 bunker to administer the missile control site. The new storage sheds and storage bays and protective wall are all of Bloodhound origin.
+From 1984 - 85 Strike Command’s (UKAIR) Interim Alternative War HQ was established in the R3 operations block while a new Strike Command Bunker was being built at High Wycombe, during the construction period the bunker at Bawdsey was given a short new lease of life. The R3 was given a refit and much new (temporary) equipment was installed. At this time the central operations room was altered and a new control cabin installed above. When the new bunker at High Wycombe was ready the team pulled out of Bawdsey, their equipment was stripped and the bunker was abandoned.
+In 1988 two Type 87 radar heads were removed and replaced by 2 Type 86 Radar Caravans mounted on platforms on top of the Type 87 plinths.
+O
+
+=== SOURCE: https://www.science.org.au/fellows/memoirs/bowen.html FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://ask.bibsys.no/ask/action/result?cmd=&kilde=biblio&cql=bs.autid+%3D+90061243&feltselect=bs.autid FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0210499&CON_LNG=ENG
+TITLE: AUT - Full View of Record
+AUT - Full View of Record
+Databases of the National Library CR
+Base: AUT
+Logout
+|
+Login
+|
+Databases
+|
+Partial bases
+|
+Preferences
+|
+Feedback
+|
+Help
+Search / Browse
+|
+Results list
+|
+Previous searches
+|
+My e-Shelf
+|
+History
+|
+Add to Basket
+|
+Save / Mail
+AUT - Full View of Record
+Choose format:
+Standard
+--
+MARC
+--
+Name tags
+Record 1 out of 1
+Control no.
+xx0210499
+Heading
+Bowen, E. G., 1911-1991
+Seen from
+Bowen, Edward George Taffy, 1911-1991
+Bowen, Edward George, 1911-1991
+Associated country
+Velká Británie
+Field of activity
+fyzika ; astronomie
+Occupation
+fyzici
+Language
+angličtina
+Biogr./Hist. data
+Britský fyzik, který významně přispěl k rozvoji radaru.
+Source
+Radar : Grundlagen und Anwendung / Hrsg. von Edward George Bowen ; Übersetz. G. Raenike, 1960 - odkaz viz
+LC (Names), cit. 1. 2. 2017 - autoritní podoba, odkaz viz, biografické údaje
+www(Wikipedia, The Free Encyclopedia), cit. 1. 2. 2017 - biografické údaje, odkaz viz, životní data
+More info
+Wikipedie (Edward George Bowen)
+Wikidata
+ISNI
+Permalink
+http://aleph.nkp.cz/F/?func=direct&doc_number=000941233&local_base=AUT
+System no.
+000941233
+More info:
+© 2015 Ex Libris
+The National Library of the Czech Republic makes its databases available as open data under the CC0 license
+
+=== SOURCE: https://web.archive.org/web/20101221001505/http://science.org.au/fellows/memoirs/bowen.html FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://nla.gov.au/anbd.aut-an35738237
+TITLE: Making sure you're not a bot!
+(opened as https://trove.nla.gov.au/search/category/people?keyword=entityId%3A%22anbd.aut-an35738237%22)
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+You are seeing this because the administrator of this website has set up Anubis to protect the server against the scourge of AI companies aggressively scraping websites. This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.
+Anubis is a compromise. Anubis uses a Proof-of-Work scheme in the vein of Hashcash, a proposed proof-of-work scheme for reducing email spam. The idea is that at individual scales the additional load is ignorable, but at mass scraper levels it adds up and makes scraping much more expensive.
+Ultimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/
+https://ci.nii.ac.jp/author/DA02740460?l=en

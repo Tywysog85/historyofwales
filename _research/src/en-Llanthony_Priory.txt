@@ -1,0 +1,418 @@
+=== SOURCE: https://coflein.gov.uk/en/site/95238 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1939
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+1939
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+09/01/1956
+Date of Amendment
+Name of Property
+Llanthony Priory
+Address
+Location
+Unitary Authority
+Monmouthshire
+Community
+Crucorney
+Town
+Abergavenny
+Locality
+Llanthony
+Easting
+328854
+Northing
+227872
+Street Side
+Location
+In Llanthony village in the Vale of Eywas.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Llanthony was a priory of Augustinian Canons that was founded c1108-1118 but after 1136 there was a gradual move to the new settlement of Llanthony Secunda at Gloucester. A church was dedicated to St John the Baptist in 1108. This had been built by Hugh de Lacy who earlier had built a hermitage on the supposed site of a Chapel founded by St David himself. This church may however be the forerunner of the present Church of St David (qv). The priory church is mostly late C12 and early C13, and was hardly built before the Priory was in decline following Welsh raids. There were several other changes of fortune before Dissolution in 1538. Meanwhile the English cell flourished so much that in 1481 the original Llanthony was reduced to that of a priory cell of Llanthony Secunda, reversing the previous relationship between the two priories. The estate was purchased by Walter Savage Landor in 1809 for £20,000, and it may be that he did some work on this building, but the ruins suffered from extensive stone robbing over the centuries and evidence of this can be seen in nearby buildings. The Buck brothers recorded the appearance of the Priory in 1732, but there has been considerable change since then. The east front fell in the late C18; the south front in 1803; the south nave arcade in 1837; the tower was largely demolished by the Llanthony estate in the mid C19. The estate was dismembered finally in 1963 when the Abbey was bought by the present owners the Knight family who had been the Landor agents for more than a century and had lived in the Priory. The ruins were now placed in the guardianship of the Secretary of State for Wales and are maintained by Cadw. A programme of excavation and consolidation of the ruins began in 1978.
+Exterior
+The surviving ruins of the Priory are built of local red sandstone ashlar and rubble with much surviving carved work. They form the whole of the church ground plan, most of the west end; the walling and entry below the west window and both the towers to three stages; the north nave arcade with triforium; the west wall of the crossing tower; a lot of the south transept, a little of the north transept, and varying heights of walling to the east end. The north and south aisles hardly survive at all. The nave is said to have still been unroofed in 1504, but whether this means it never had a roof is not known; it may just mean that it was unvaulted and had a timber roof. To the south of this are the vaulted entry to the cloister (slype) and the base walling of the Chapter House. These survivals are of two distinct architectural characters. The east end and the transepts are Transitional and date from c1175-1200; there was a grant for this work from Henry II. The nave and west end are Early English and date from c1200-1220. The Chapter House dates from the mid C13 in a rather later Early English style.
+Characteristics of the design are the two storey elevations, the arched windows framed by Romanesque colonnettes at the east end, and the very typical lancets and multi shafting at the west end where the West Country style is most evident and includes concave backed niches. Also continuously moulded north arcade. The nave has six even bays west of the crossing and then two wider bays going into the west front. Waterholding bases feature to the colonnettes both in the nave and in the Chapter House, which also had a five order recessed entrance.
+The only surviving vaults are the two bay rib vault in the eastern entry (slype), and in the undercroft to the Prior's Lodging now the Abbey Hotel (qv).
+Interior
+Reason for designation
+Grade I as an important medieval monastic ruin with high quality surviving detail.
+Scheduled Ancient Monument MmOO4 (Mon.).
+Sources
+Sir Joseph Bradney, A History of Monmouthshire, The Hundred of Abergavenny, 1906, p.237.,
+D H Evans, Further excavation and fieldwork at Llanthony Priory, Gwent, Proceedings of the Monmouthshire Antiquarian Society, 1983-4, of particular use is the dated plan of the ruins on p.48.,
+Cadw, Scheduled Ancient Monument description.,
+Information on site.,
+Information from the owner,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://archive.org/details/giraldicambrensi06gira/page/36/mode/2up
+TITLE: Giraldi Cambrensis opera : Giraldus, Cambrensis, 1146?-1223? : Free Download, Borrow, and Streaming : Internet Archive
+Giraldi Cambrensis opera
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+Giraldi Cambrensis opera
+by
+Giraldus, Cambrensis, 1146?-1223? ; Brewer, J. S. (John Sherren), 1810-1879 ; Dimock, James Francis, 1811-1876 ; Warner, George F. (George Frederic), Sir, 1845-1936
+Publication date
+1861
+Publisher
+London : Longman, Green, Longman, & Roberts
+Collection
+pimslibrary ; toronto ; university_of_toronto
+Contributor
+PIMS - University of Toronto
+Language
+Latin
+Volume
+6
+Item Size
+434.7M
+Imprint varies. Vol.8, London : Printed for H.M.S.O. by Eyre & Spottiswoode
+Includes bibliographical references and indexes
+27
+Addeddate
+2011-07-05 23:54:38
+Associated-names
+Brewer, J. S. (John Sherren), 1810-1879; Dimock, James Francis, 1811-1876; Warner, George F. (George Frederic), Sir, 1845-1936
+Bookplateleaf
+0003
+Call number
+28002288
+Camera
+Canon EOS 5D Mark II
+External-identifier
+urn:oclc:record:1045603467
+Foldoutcount
+0
+Identifier
+giraldicambrensi06gira
+Identifier-ark
+ark:/13960/t57d3sg1w
+Lccn
+a 28002288
+Ocr_converted
+abbyy-to-hocr 1.1.37
+Ocr_module_version
+0.0.21
+Page-progression
+lr
+Page_number_confidence
+88
+Page_number_module_version
+1.0.3
+Pages
+376
+Ppi
+300
+Scandate
+20110707182138
+Scanner
+scribe17.toronto.archive.org
+Scanningcenter
+uoft
+Worldcat (source edition)
+923896
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+5,523
+Views
+6
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+download 1 file
+B/W PDF download
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 25 Files
+download 11 Original
+SHOW ALL
+IN COLLECTIONS
+PIMS - University of Toronto
+University of Toronto
+Uploaded by
+AlexAitken
+on July 5, 2011
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://doi.org/10.2307%2Fjj.14491513.11
+TITLE: Client Challenge
+(opened as https://www.jstor.org/stable/10.2307/jj.14491513.11)
+Client Challenge
+A required part of this site couldn’t load. This may be due to a browser
+extension, network issues, or browser settings. Please check your
+connection, disable any ad blockers, or try using a different browser.
+
+=== SOURCE: https://www.visionofbritain.org.uk/text/chap_page.jsp?t_id=Cambrensis_Tour&c_id=5 FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.breconbeaconsparksociety.org/The%20Beacon/pstbWalterSavageLandor.htm FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20071212035323/http://www.breconbeaconsparksociety.org/The%20Beacon/pstbWalterSavageLandor.htm
+TITLE: Walter Savage Landor
+Walter Savage Landor
+26 captures
+05 Feb 2007 - 18 Dec 2025
+Nov
+DEC
+Jan
+12
+2006
+2007
+2008
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20071212035323/http://www.breconbeaconsparksociety.org:80/The%20Beacon/pstbWalterSavageLandor.htm
+Cymdeithas Parc
+Bannau Brycheiniog
+Brecon Beacons
+Park Society
+www.breconbeaconsparksociety.org
+The article shown
+below is from the Summer 2006 edition of
+THE
+BEACON
+WALTER SAVAGE LANDOR 1775 TO 1864
+a very brief outline of a long life by
+JOHN SANSOM
+(Note: this is the
+last article that John Sansom wrote for the Beacon before his untimely death in
+June 2006)
+During the 19th century Walter Savage Landor was a celebrated man of letters.
+The estate he recklessly purchased at Llanthony remained in his family for a century beyond his death. Today he is little known and very seldom read.
+To tell the truth he was little read in his own day but was much admired by a discerning circle of friends that included Southey, Dickens and the
+Brownings.
+PLANTING
+His contact with Llanthony lasted from 1807 to 1814 during which time he
+was more often absent. In 1814 he fled the country to escape paying crippling libel damages and to escape his creditors. His family then tended the estate.
+Despite his short stay his impact on the valley from Llanthony southward is significant and can still be experienced. He planted very many sweet
+chestnut trees and larches and some of former remain to this day and it is likely that
+the roadside larches, known locally as 'Landor Larches' were part of his work.
+Several years ago a roadside sweet chestnut had to be cut down and my wife and I happened to walk past the exposed stump of the trunk. We counted the
+tree rings. It took some time because there were so many. I can't recall
+the final total but it was enough for us to conclude that it was part of Landor's
+planting. A passing cyclist who we later saw asked us for the final score and we
+were bewildered for a moment until he said he had seen us very preoccupied by a tree stump and had guessed our purpose. Landor also planted, if his word
+is to be believed, thousands of cedars but all of these must have been harvested.
+In 1812 he wrote in a letter to the poet Robert Southey
+Homeward I turn; o'er Hatterils (sic) rocks
+I see my trees, I hear my flocks.
+Where alders mourned their fruitless bed
+Ten thousand cedars raise their head.
+And from Segovia's hills remote
+My sheep enrich my neighbour's cote
+The wide and easy road I lead
+Where never paced the harnessed
+steed................
+BUILDING A HOUSE AND DAYLIGHT
+ROBBERY
+He built a house for himself of which but little remains, in Cwm
+Siarpal, half a mile north of the priory. The house was to be approached by a
+magnificent avenue starting from a bridge he commissioned at Lower Henllan.
+If this avenue was ever built there is no evidence of its existence today although the
+bridge (to which there is no public access) is still there.
+His time at Llanthony was not happy. He was ill served by lawyers
+and builders alike. A deadly combination to be sure. He summed up his opinion
+of his lawyers in the following outburst of doggerel:
+If the devil, a mighty old omnibus driver
+Saw an omnibus driving downhill to a river
+And saved any couple to share his own cab
+1 really do think t'would be Gabell &
+Gabb.
+Guess the name of his solicitors!
+He described his house building problems in a letter of the 25th June
+1812: 'My house here has once been taken down and once fallen down of its own accord. I am building it again and hope to complete it before the end of
+September. It is situated on the edge of a dingle in which there is a
+little rill of water overshadowed by a vast variety of trees. I have a dining room 28x22
+and 14 feet high, drawing room and library 18 square. 6 family bedrooms and 6 servants; but in the Abbey which is a quarter of a mile off however - I can make
+up a few more beds and there I intend to have my offices. I shall live on very little - I should even if I were not obliged. - I planted last year 300
+acres (of woodland) and shall plant as many this.
+Apparently the house was not taken down by his consent. Thieves
+pillaged the stone during the protracted building process. In 1831 the major part
+of the house was demolished and it is reported that the stone was salvaged to carry
+out work at Alltyrynys in the Monnow valley just north of Pandy.
+PROBLEMS WITH THE NATIVES
+The 'agent' he appointed on the advice and recommendation of his good
+friend Robert Southey turned against him. His plans to introduce a school to the
+valley based at the priory were thwarted by the bishop of St David's in whose See Llanthony then fell. The bishop's reasons for not allowing it (it
+would have been on consecrated ground) were plainly specious and absurd and reflected
+the view that it was safer not to educate the peasants.
+A letter written to the Bishop in 1809 is worth quoting for the quality of
+its invective.
+'If drunkenness, idleness mischief and r
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1939
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+1939
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+09/01/1956
+Date of Amendment
+Name of Property
+Llanthony Priory
+Address
+Location
+Unitary Authority
+Monmouthshire
+Community
+Crucorney
+Town
+Abergavenny
+Locality
+Llanthony
+Easting
+328854
+Northing
+227872
+Street Side
+Location
+In Llanthony village in the Vale of Eywas.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Llanthony was a priory of Augustinian Canons that was founded c1108-1118 but after 1136 there was a gradual move to the new settlement of Llanthony Secunda at Gloucester. A church was dedicated to St John the Baptist in 1108. This had been built by Hugh de Lacy who earlier had built a hermitage on the supposed site of a Chapel founded by St David himself. This church may however be the forerunner of the present Church of St David (qv). The priory church is mostly late C12 and early C13, and was hardly built before the Priory was in decline following Welsh raids. There were several other changes of fortune before Dissolution in 1538. Meanwhile the English cell flourished so much that in 1481 the original Llanthony was reduced to that of a priory cell of Llanthony Secunda, reversing the previous relationship between the two priories. The estate was purchased by Walter Savage Landor in 1809 for £20,000, and it may be that he did some work on this building, but the ruins suffered from extensive stone robbing over the centuries and evidence of this can be seen in nearby buildings. The Buck brothers recorded the appearance of the Priory in 1732, but there has been considerable change since then. The east front fell in the late C18; the south front in 1803; the south nave arcade in 1837; the tower was largely demolished by the Llanthony estate in the mid C19. The estate was dismembered finally in 1963 when the Abbey was bought by the present owners the Knight family who had been the Landor agents for more than a century and had lived in the Priory. The ruins were now placed in the guardianship of the Secretary of State for Wales and are maintained by Cadw. A programme of excavation and consolidation of the ruins began in 1978.
+Exterior
+The surviving ruins of the Priory are built of local red sandstone ashlar and rubble with much surviving carved work. They form the whole of the church ground plan, most of the west end; the walling and entry below the west window and both the towers to three stages; the north nave arcade with triforium; the west wall of the crossing tower; a lot of the south transept, a little of the north transept, and varying heights of walling to the east end. The north and south aisles hardly survive at all. The nave is said to have still been unroofed in 1504, but whether this means it never had a roof is not known; it may just mean that it was unvaulted and had a timber roof. To the south of this are the vaulted entry to the cloister (slype) and the base walling of the Chapter House. These survivals are of two distinct architectural characters. The east end and the transepts are Transitional and date from c1175-1200; there was a grant for this work from Henry II. The nave and west end are Early English and date from c1200-1220. The Chapter House dates from the mid C13 in a rather later Early English style.
+Characteristics of the design are the two storey elevations, the arched windows framed by Romanesque colonnettes at the east end, and the very typical lancets and multi shafting at the west end where the West Country style is most evident and includes concave backed niches. Also continuously moulded north arcade. The nave has six even bays west of the crossing and then two wider bays going into the west front. Waterholding bases feature to the colonnettes both in the nave and in the Chapter House, which also had a five order recessed entrance.
+The only surviving vaults are the two bay rib vault in the eastern entry (slype), and in the undercroft to the Prior's Lodging now the Abbey Hotel (qv).
+Interior
+Reason for designation
+Grade I as an important medieval monastic ruin with high quality surviving detail.
+Scheduled Ancient Monument MmOO4 (Mon.).
+Sources
+Sir Joseph Bradney, A History of Monmouthshire, The Hundred of Abergavenny, 1906, p.237.,
+D H Evans, Further excavation and fieldwork at Llanth
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1940
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+1940
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+09/01/1956
+Date of Amendment
+Name of Property
+Abbey Hotel
+Address
+Location
+Unitary Authority
+Monmouthshire
+Community
+Crucorney
+Town
+Abergavenny
+Locality
+Llanthony
+Easting
+328832
+Northing
+227873
+Street Side
+Location
+Built into the west range of Llanthony Priory.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+The building which is now Abbey Hotel has late-medieval (?late C15) monastic origins and was possibly part of the Prior's lodgings, as well as incorporating the south-west tower of the Priory. Following the Dissolution it passed into secular use and was remodelled in the earlier C19 (see engraving by John Varley) perhaps by the poet and essayist Walter Savage Landor who purchased Llanthony in 1809 for £20,000. However his restoration plans are reported to have been short-lived as he ran out of money.
+Llanthony was a priory of Augustinian Canons that was founded c1108-1118 but after 1136 there was a gradual move to the new settlement of Llanthony Secunda at Gloucester. The priory church is late C12. The English cell flourished so much that in 1481 the original Llanthony was reduced to that of a priory cell of Llanthony Secunda, reversing the previous relationship between the two priories. It therefore seems an unlikely time to be building a new Prior's lodging but the evidence of the building suggests that the priory's fortunes were not all lost, although its value at Dissolution in 1536 was only £100.
+The present building is largely picturesque early C19 in character, although the earlier origins are clear. The four storey part is however a direct adaptation of the south-west tower of the Priory Church into a four storey wing. The two houses (this one and Court Farm) are connected internally and must reflect the arrangements in the period of ownership by Walter Savage Landor (1809-1864). This was the home farm for the Llanthony Estate and he lived here himself 1809-1811 while he was building his new house. When he left for Bath and Italy the house became the resident Agent's house, and this position was in the Knight family for more than a century. The last agent bought the house and the Abbey at the Estate sale in 1963, and his widow lives here still.
+Exterior
+Mostly coursed squared red sandstone with ashlar quoins, but the medieval parts are ashlar, and this is particularly the south west tower of the Priory which is incorporated into the hotel, stone tile roofs. The building is partly two storeys and attic, and partly four storeys (the south -west tower|). The hotel is a curious building in that it appears to have two rear elevations, which, like Court Farmhouse, may reflect a reversal of the house when it changed from farmhouse to public house, maybe in the C18.
+The entrance front now faces east into the Priory ruins as befits a hotel set up to cater for the visitors. This is a low two storeys with a high steeply pitched roof. The ground floor is partly hidden by an open pentice on a four bay timber frame and with a Welsh slate roof. Behind this are two part glazed double doors with elliptically arched heads. To the left of this a paired 6 over 6 sash, and to the left of that but at a higher level another one. In the roof are three sloping topped dormers with 3 over 2 sashes, each is at a differerent level in the roof which suggests floors at different levels, inevitable in the conversion of a medieval building to domestic use. Centrally placed rebuilt red brick chimney. The present ridge line is considerably lower than the medieval ridge line which is ghosted onto the south-west tower. The left hand upper floors are approached up a flight of steps to a door in a lean-to. The paired sash windows are the main living room of this part. The hotel is the right hand part with the undercroft and the tower. The south gable has a lean-to against it and two small C20 windows above.
+The west elevation onto the garden is much plainer, with a half dormer breaking the eaves line and one in the roof as above.
+At the north end the building incorporates the south-west tower of the Priory. This is probably early C13, and is four storeys with a room on each floor. The south wall rising above the main range is blind and is topp
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1938
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=1941
+https://www.ewyaslacy.org.uk/doc.php?d=rs_lty_0001

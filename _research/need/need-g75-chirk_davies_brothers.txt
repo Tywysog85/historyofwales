@@ -1,0 +1,56 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=1315
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+1315
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+04/01/1966
+Date of Amendment
+Name of Property
+Chirk Castle Gates, Screen and Piers
+Address
+Location
+Unitary Authority
+Wrexham
+Community
+Chirk
+Town
+Wrexham
+Locality
+Chirk Castle
+Easting
+328104
+Northing
+337681
+Street Side
+W
+Location
+The screen stands on the skyline at the Llwyn-y-Cil entrance to Chirk Castle Park at the end of Station Avenue, and set back from the right-angled bend.
+Description
+Broad Class
+Gardens, Parks and Urban Spaces
+Period
+History
+Centre part (without piers and side screens) was begun in 1712; designed and executed for Sir Richard Myddleton, 3rd baronet, by Robert and John Davies, ironsmiths of Croes Foel, Bersham. This was incorporated in an enlarged scheme of 1718-21 by the Davies brothers for the forecourt screen to the Castle. The centrepiece (with gates lengthened) and short lengths of side screen were moved in 1770-1 to New Hall Lodge entrance to the park. Resited, with the screen lengthened with additional panels on the present site in 1888 after the closure to wheeled traffic of the old Cardiff to Chester road through the park.
+Exterior
+Intricate cast and wrought ironwork, painted black with gold highlights. Composition of massive openwork piers with sedent wolf finials in lead, twin carriage gates with side panels and rich heraldic overthrow containing the Myddelton arms. Flanking pedestrian gates; screen railings on dwarf ashlar walls with roll-moulded copings and outer stone piers with acorn finials. Exceptional ironwork detailing includes Corinthian capitals to open piers incorporating vine tendrils and coronets with balustraded bases. Scrolled supports to heraldic overthrow embellished with bird, flower and foliage ornaments; urn finials and sunburst supporter to top rail. Intricate scrolled foliage, masks etc to carriage gates; spear finials and simpler scrollwork crestings to side gates and railings. For much of their life, the gates have been painted white highlighted with gold.
+Gates removed for repair on inspection, January 1998.
+Interior
+Reason for designation
+Included at Grade I as regarded as the finest of all the Davies brothers ironwork, and comparable to Jean Tijou's work at Hampton Court.
+Sources
+Edwards I, Davies Brothers Gatesmiths, 1977, pp30-41;,
+Hubbard E, Clwyd, Buildings of Wales series, 1986, p127;,
+Hurdsman C N, A History of the Parish of Chirk, 1996, pp56-61.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://biography.wales/article/s-DAVI-ROB-1675 FAILED HTTP Error 404: Not Found

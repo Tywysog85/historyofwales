@@ -1,0 +1,437 @@
+=== SOURCE: https://pase.ac.uk/pase/?list=person&detail=person&detailid=3155
+TITLE: PASE
+Search
+View
+Selecting 'Persons' or 'Factoids' in the 'View' section will determine whether the list will display Persons or Factoids and will also influence which data is searched and filtered using the options below.
+">
+Persons
+Factoids
+Include
+The PASE database contains extensive data drawn from Domesday book and from numismatic sources. Very often, however, these sources provide us with very little information beyond the fact that an individual existed.
+To exclude these two types of sources from the result list, untick the boxes provided above the categories.">
+Coin data
+Domesday data
+Search Text
+One may use the search text box to search for terms included in the persons/factoids data. The list returned will then be that of all persons/factoids whose records contain the text entered into the search box.
+">
+Filters
+Persons lists terms that directly characterise individuals, such as Name, Occupation, and Education.
+Source provides an alphabetical list of the sources from which PASE data is drawn — so that it is possible to view, for example, only persons recorded in Domesday Book.
+Possession provides information about people's possessions, e.g. their land, money, or other belongings.
+Location lists all localities, by shire or settlement, with which persons in the database are associated.
+Event provides a list of events in which the persons in the database are involved, organised into five smaller sub-categories.
+Date lists all the dates covered in the database, by subdivisions (early, middle, and late) of centuries (vi - xii). The dates given are all floreat dates, so that, e.g., 'l ix' indicates persons known to be alive during the late ninth century.
+">
+Go back
+Please select a Person or Factoid from the list to view more detailed information
+Visit the Help section for more information about how to use the PASE database
+Loading...
+
+=== SOURCE: https://sourcebooks.fordham.edu/basis/bede-jarrow.asp
+TITLE: Internet History Sourcebooks: Medieval Sourcebook
+Internet History Sourcebooks: Medieval Sourcebook
+Home | Ancient History Sourcebook | Medieval Sourcebook | Modern History Sourcebook | Byzantine Studies Page
+Other History Sourcebooks: African | East Asian | Indian | Islamic | Jewish | Lesbian and Gay | Science | Women's | Global
+IHSP
+Medieval History
+Selected Sources
+Full Text Sources
+Saints' Lives
+Law Texts
+Maps
+Medieval Films
+Search
+Help
+Selected Sources Sections
+Studying History
+End of Rome
+Byzantium
+Islam
+Roman Church
+Early Germans
+Anglo-Saxons
+Celtic World
+Carolingians
+10 C Collapse
+Economic Life
+Crusades
+Empire & Papacy
+France
+England
+Celtic States
+Nordic Europe
+Iberia
+Italy
+Eastern Europe
+Intellectual Life
+Medieval Church
+Jewish Life
+Social History
+Sex & Gender
+States & Society
+Renaissance
+Reformation
+Exploration
+IHSP Credits
+Medieval Sourcebook:
+Bede: The Lives of The Holy Abbots of Weremouth and Jarrow
+Benedict, Ceolfrid, Easterwine, Sigfrid, and Huetberht
+Author
+Bede was born in 673, in Northumberland, became a monk and
+died at Jarrow in 735. His modern feast day is May 25. He was
+one of the most important intellects, and most prolific writers
+of his time. Among his other accomplishments was in becoming the
+only Englishman in Dante's Divine Comedy . His most important
+work his is History of the English Church and People , but
+he wrote many others - biblical commentaries and hagiography in
+particular.
+The Saints
+Bede's Lives of the Abbots , written sometime after 716,
+given here complete in the translation by J.A. Giles, is both
+a short account of their lives and a local history of the monasteries
+by one of their inhabitants, who was also the era's greatest historian.
+It is thus of major interest.
+THE pious servant of Christ, Biscop, called Benedict, with the
+assistance of the Divine grace, built a monastery in honour of
+the most holy of the apostles, St. Peter, near the mouth of the
+river Were, on the north side. The venerable and devout king of
+that nation, Egfrid, contributed the land; and Biscop, for the
+space of sixteen years, amid innumerable perils in journeying
+and in illness, ruled this monastery with the same piety which
+stirred him up to build it. If I may use the words of the blessed
+Pope Gregory, in which he glorifies the life of the abbot of the
+same name, he was a man of a venerable life, blessed (Benedictus)
+both in grace and in name; having the mind of an adult even from
+his childhood, surpassing his age by his manners, and with a soul
+addicted to no false pleasures. He was descended from a noble
+lineage of the Angles, and by corresponding dignity of mind worthy
+to be exalted into the company of the angels. Lastly, he was the
+minister of King Oswy, and by his gift enjoyed an estate suitable
+to his rank; but at the age of twenty five years he despised a
+transitory wealth, that he might obtain that which is eternal.
+He made light of a temporal warfare with a donative that will
+decay, that he might serve under the true King, and earn an everlasting
+kingdom in the heavenly city. He left his home, his kinsmen and
+country, for the sake of Christ and his Gospel, that he might
+receive a hundredfold and enjoy everlasting life: he disdained
+to submit to carnal nuptials, that he might be able to follow
+the Lamb bright with the of chastity in the heavenly kingdoms:
+he refused the father of mortal children in the flesh, being foreordained
+of Christ to educate for Him in spiritual doctrine immortal children
+in heaven.
+Having therefore left his country, he came to Rome, and took care
+to visit and worship in the body the resting. places of the remains
+of the holy Apostles, towards whom he had always been inflamed
+with holy love. When he returned home, he did not cease to love
+and venerate, and to preach to all he could the precepts of ecclesiastical
+life which he had seen. At this time Alfrid, son of the above-named
+King Oswy, being about to visit Rome, to worship at the gates
+of the holy Apostles, took him as the companion of his journey.
+When the king, his father diverted him from this intention, and
+made him reside in his own country and kingdom; yet, like a youth
+of good promise, accomplishing the journey which he had under
+taken, Biscop returned with the greatest expedition to Rome, in
+the time of Pope Vitalian, of blessed memory; and there having
+extracted no little sweetness of whole some learning, as he had
+done previously, after some months he went to the island of Lerins,
+where he joined himself to the company of monks, received the
+tonsure, and, having taken the vow, observed the regular discipline
+with due solicitude; and when he had for two years been instructed
+in the suitable learning of the monastic life, he determined,
+in love for that first of the Apostles, St. Peter, to return to
+the city which was hallowed by his remains.
+Not long after, a merchant-vessel arrived, which enabled him to
+gratify his wish. At that time, Egbert, king of Kent, had sent
+out of Britain a man who had been elected to the office of bishop,
+Wighard by na
+
+=== SOURCE: https://sourcebooks.fordham.edu/sbook.asp
+TITLE: Internet History Sourcebooks: Medieval Sourcebook
+Internet History Sourcebooks: Medieval Sourcebook
+Home | Ancient History Sourcebook | Medieval Sourcebook | Modern History Sourcebook | Byzantine Studies Page
+Other History Sourcebooks: African | East Asian | Indian | Islamic | Jewish | Lesbian and Gay | Science | Women's | Global
+IHSP
+Medieval History
+Selected Sources
+Full Text Sources
+Saints' Lives
+Law Texts
+Maps
+Medieval Films
+Search
+Help
+Selected Sources Sections
+Studying History
+End of Rome
+Byzantium
+Islam
+Roman Church
+Early Germans
+Anglo-Saxons
+Celtic World
+Carolingians
+10 C Collapse
+Economic Life
+Crusades
+Empire & Papacy
+France
+England
+Celtic States
+Nordic Europe
+Iberia
+Italy
+Eastern Europe
+Intellectual Life
+Medieval Church
+Jewish Life
+Social History
+Sex & Gender
+States & Society
+Renaissance
+Reformation
+Exploration
+IHSP Credits
+Internet Medieval Sourcebook
+Editor: Paul Halsall
+The Internet Medieval Sourcebook is located at
+the
+Fordham University Center for
+Medieval Studies .
+Sourcebook Contents
+The Internet Medieval Sourcebook is organized as three main index
+pages, with a number of supplementary indices. Each individual section is still large -
+an organizational goal here is to avoid incessant "clicking" to get between
+pages and to information.
+Selected Sources
+This is the main entry to the resources here. It consists of links
+to an organized "index of selected and excerpted texts for teaching
+purposes." For teachers who wish to refer students to the Sourcebook ,
+this page is the best starting point.
+Full Text Sources
+Full texts of medieval sources arranged according to type.
+Saints' Lives
+Devoted to Ancient, Medieval and Byzantine hagiographical sources.
+Sourcebook Themes
+The following consist of thematically based subsets of
+texts entirely taken from the three main Sourcebooks along
+with documents from the subsidiary source-books
+Travelers' Accounts
+Travelers' accounts of their journeys and the lands they visit are
+important sources in understanding the past. As outsiders, travelers often note
+aspects of a culture that are too commonplace for local commentators to mention. More than
+this, travelers often provide some insight into how their own society understood itself in
+relation to other cultures. Most of these are medieval accounts.
+Legal History: Ancient and Medieval
+Online Medieval Sources Bibliography
+The Online Medieval Sources Bibliography is a different project than the Internet Medieval Sourcebook but is also located at the Fordham Center for Medieval Studies. It provides detailed information about modern editions - both in print and online - of medieval primary sources. The goal is to help users find the sources and editions that are most suited to their needs.
+Bad Links
+1. This project is both very large and fairly old
+in Internet terms. At the time it was begun (1996), it was not clear
+that web sites [and the documents made available there] would often turn out to be
+transient. As a result there is a process called "link rot" - which means that a "broken link" is a result of someone having taken down a web page. In some cases some websites have simply reorganized sub-directories without creating forwarding links. Efforts have been made to cull all bad links, but some are likely to occur in the future.
+2. All links to documents at Fordham/Internet History Sourcebooks Project should be working. For off-site texts/resources a back-up link had been given to an impression of the text/document at the The Internet Archive/Way Back Machine .
+3. Users may attempt to locate texts not currently available, or where the links have changed via The Internet Archive/Way Back Machine . Alternately, a search via Google may locate another site where the document is available.
+Supplementary Resources
+Help!
+A help page, on use of the Sourcebook, for research
+questions, and on use of the Internet..
+Selected Secondary Sources
+A Section of the Sourcebook devoted to secondary articles on the subjects covered
+by the source documents. Its arrangement mirrors that of the primary source pages.
+Medieval Source Projects
+A Section of the Sourcebook devoted to presentation at this site, or links to other
+sites, of projects (longer papers, dissertations, theses) which are based on and/or
+include editions of primary sources.
+Medieval Legal History
+A Section of the Sourcebook bringing together, and organizing, all the texts on the
+history of law.
+Livre des Sources Médiévales
+A Section of the Sourcebook devoted to texts available in French. This section
+begins life with an ample selection of over 150 etexts from the middle ages until the end
+of the Ancien Regime. Most are in French, but some are in Latin, Langue d'oc and Langue
+d'oil. Other texts will be added as they are submitted. Since I read French fluently, but
+write it with less facility, I welcome collaboration on this part of the project.
+Libro de Fuentes medievales de Internet
+A Section of the Sourcebook devoted to texts available in Spanish. There are only a
+few available at the moment, but as they are submitte
+
+=== SOURCE: https://www.ccel.org/ccel/bede/history
+TITLE: Work info: Bede's Ecclesiastical History of England - Christian Classics Ethereal Library
+Work info: Bede's Ecclesiastical History of England -
+Christian Classics Ethereal Library
+Bede's Ecclesiastical History of England
+by The Venerable Bede
+Summary
+Read this work
+The Ecclesiastical History of England
+examines the religious and political history of the
+Anglo-Saxons from the fifth century to 731 AD. St. Bede's
+historical survey opens with a broad outline of Roman
+Britain's geography and history. St. Bede pays special
+attention to the disagreement between Roman and Celtic
+Christians, the dates and locations of significant events
+in the Christian calendar, and political upheaval during
+the 600's. St. Bede collected information from a variety
+of monasteries, early Church and government writings, and
+the oral histories of Rome and Britain. This book is
+useful to people looking for a brief survey of religious
+and political figures and events in Anglo-Saxon history.
+Readers should recognize that St. Bede's religious and
+political biases are subtly reflected in his
+historiography, diminishing its objectivity. Nonetheless,
+his Ecclesiastical History of England is one of the most
+important texts of the Anglo-Saxon history. The book's
+historical import is evidenced by the fact that nearly 200 hand written
+copies were produced in the Middle Ages. St. Bede's text has since been
+translated into several different languages.
+Emmalon
+Davis
+CCEL Staff Writer
+Popularity
+84%
+Available formats
+Read online
+HTML
+Portable Network Graphics
+Read on mobile
+ePub for iPhone
+ePub
+Kindle eBook
+Download
+PDF
+Microsoft Word html w/markup
+Theological Markup Language (XML)
+Unicode Text (utf-8)
+Reviews
+Goodreads reviews for Bede's Ecclesiastical History of
+Reviews from Goodreads.com
+About The Venerable Bede
+View author page »
+Wikipedia
+Source: Wikipedia
+Born: January 1, AD 673
+Died: May 25, AD 735
+Related topics:
+Biography,
+Bede,--the Venerable, Saint,--673-735,
+Church history,
+Anglo-Saxons,
+Christian saints,
+…
+VIEWNAME is
+workInfo
+Log in
+| Register
+| Browse
+| Bibles
+| About
+| Copyright
+| Privacy
+| Contact
+| Give
+Hosted on the campus of
+×
+
+=== SOURCE: https://www.ccel.org/
+TITLE: Home - Christian Classics Ethereal Library
+Home -
+Christian Classics Ethereal Library
+Show only:
+Any genre
+Bibles
+Biographies
+Creeds and Catechisms
+Commentaries
+Christian Life
+Fiction
+Histories
+Hymns
+Reference
+Sermons
+Literature
+Liturgical books
+Apologetics
+Early Church
+Philosophy
+Theology
+Mysticism
+Language Tools
+Books only
+Classics only
+Sort by:
+Relevance
+Title
+Popularity
+Author
+Date
+Update
+Currently showing:
+Christian Life results
+sorted by Popularity
+CCEL Search results
+Practice of the Presence of God: The Best Rule of Holy Life
+by
+Lawrence, Brother (Nicholas Herman, c. 1605-1691)
+Brother Lawrence is one of the most admired and imitated sons of the Catholic church. He worked for a time as a soldier before entering the Discalced Carmelite Prior in Paris.
+Read online
+Lawrence, Brother (Nicholas Herman, c. 1605-1691)
+Carmelite lay brother
+Read online
+Normal Christian Life
+by
+Nee, Watchman (1903-1972)
+Many consider this exposition of the first few chapters of Romans a Christian classic. In it, Nee defines and describes good Christian living, deriving insights from his reading of Paul's letter.
+Read online
+Nee, Watchman (1903-1972)
+Chinese evangelist and author
+Read online
+Spiritual Exercises of St. Ignatius of Loyola
+by
+Ignatius of Loyola, St (1491-1556)
+Written by the founder of the Society of Jesus, the Spiritual Exercises of St. Ignatius is a powerful book. Derived mostly from St. Ignatius' conversion experiences in 1521-3, Spiritual Exercises has provided guidance and encouragement to its readers for several hundred years.
+Read online
+Ignatius of Loyola, St (1491-1556)
+Spanish churchman, Founder of the Jesuits
+Read online
+Introduction to the Devout Life
+by
+Francis of Sales, St. (1567-1622)
+Do I need to go into full-time ministry to live a truly Christian life? Am I really a Christian if I'm not out preaching the gospel in dangerous places where people have never heard of Christ? Can secular work benefit the kingdom of God? All Christians struggle to discern God's call on their life, but God does call all to live a Christ-centered life.
+Read online
+Francis of Sales, St. (1567-1622)
+Bishop of Geneva and a leader of the counter-reformation
+Read online
+Morning and Evening: Daily Readings
+by
+Spurgeon, Charles Haddon (1834-1892)
+Organized by month, this devotional has a morning and evening meditation for every day of the year. Although these devotions are short in length, they are filled with spiritual goodness.
+Read online
+Spurgeon, Charles Haddon (1834-1892)
+Baptist preacher
+Read online
+‹
+1
+2
+3
+4
+5
+6
+7
+8
+›
+VIEWNAME is
+CCELHome3
+Log in
+| Register
+| Browse
+| Bibles
+| About
+| Copyright
+| Privacy
+| Contact
+| Give
+Hosted on the campus of
+×
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://riponcathedral.org.uk/wp-content/uploads/2023/07/Cathedral-Royals-in-Ripon-FINAL.pdf

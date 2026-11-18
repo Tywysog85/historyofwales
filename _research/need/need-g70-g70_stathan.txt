@@ -1,0 +1,62 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=13166
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+13166
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+22/02/1963
+Date of Amendment
+Name of Property
+Church of St Athan
+Address
+Location
+Unitary Authority
+Vale of Glamorgan
+Community
+St. Athan
+Town
+Barry
+Locality
+St Athan
+Easting
+301701
+Northing
+168003
+Street Side
+E
+Location
+In the centre of St Athan village.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Probably late C12 in origin, but there is little evidence of this on the outside of the building since the features are all C14 or C15, or of the late C19. The nave, the chancel, and the tower crossing are C13, while the transepts are C14, or at least C14 reconstructions. The porch and the upper part of the tower are probably C15. There was a Victorian restoration in 1888 when a new roof was provided for the north transept and vestry, and a restoration of the chancel in 1890 with a new window by W Martin. There seems to have been little change since that date apart from the adaptation of the vestry to boiler room in the late C20.
+Exterior
+Built of local limestone rubble with dressed quoins, varied stone for the window tracery, the Victorian ones probably Bath stone, Welsh slate roofs. Cruciform plan, with nave, chancel, south porch, north and south transepts, central crossing tower, boiler room.
+The nave west gable has a large 3-light Decorated window with interesting tracery and cusped trefoils in the head. C15 doorway below with 2-centred head and fillet dripmould, replacement double doors with Victorian ironwork. Two 2-light Decorated windows with quatrefoil head in the north wall. Two more on the south wall flanking the porch, all these have Y-tracery, and appear to be Bath stone and are therefore Victorian. The porch has a medieval roof with arched braces and a collar purlin, and a 2-centred entrance arch with a triple chamfered doorway with fillet hoodmould within.
+The south transept has a 3-light square headed window with reticulated tracery on either wall, the one on the east wall has two rows of reticulation, the one on the west wall is said to be a Victorian insertion. The south gable has a 3-light reticulated window with quatrefoils above, its hoodmould with headstops. Coped gable with cross.
+The chancel has a C13 priest's door below with four lancets above, but this upper part of the wall is evidently rebuilt and the windows are Victorian. The east gable has a 3-light Decorated style window with quatrefoils which dates from 1890. Coped gable with apex cross. The north wall is blind and mostly covered by a lean-to boiler room, an extended Victorian vestry which has two pointed arch doors and three small windows, tall stack above and behind.
+North transept as south one except that both windows have two rows of reticulation and the gable is uncoped.
+The crossing tower has diagonal buttresses which are only visible above the roofs. Single round-headed bell-chamber openings with their heads obscured by the clock faces. Machicolated and castellated parapet with small corner pinnacles.
+Interior
+The interior is plastered and painted throughout. The nave roof is an open wagon ceiled above collar level with pine boards. It was clearly reroofed in the Victorian restoration but the rafters themselves are probably C15 athough repaired. Three bay Victorian roof to chancel, which has arch braced collar trusses. Plainer Victorian principal rafter roofs to transepts. All the furnishings are Victorian apart from the extremely unusual tulip shaped font which is presumably early medieval, it is of Sutton stone, perhaps C13. Of the Victorian furnishings the communion rail is noteworthy. Widened crossing arches on the east and west, all are plain. Squints into the chancel from the transepts. The north transept, now used as a vestry, is plain.
+The south transept is the outstanding feature of the church with its two major monuments to the de Berkerolles family of East Orchard (qv). The primary one is to Sir Roger de Berkerolles (died 1351) and his wife, which stands in a flamboyant ogee arched niche under the south window. The coloured figures lie on a chest which is decorated with painted figures, representing monks and laity, on the sides, the bright colouring is of apparently mid C20 date. The secondary monument is to Sir William de Berkerolles (died 1327 and father of Sir Roger) and his wife. This is more damaged but is also coloured, and has painted relief figures round the chest. This tomb may have been the earlier and moved by the son, or it could be an afterthought. The bells (not seen) are four recast in 1919 and two others added at that time.
+Reason for designation
+Included and highly graded as a fine medieval church which has exceptional medieval monuments in the south transept.
+Sources
+John Newman, The Buildings of Wales, Glamorgan, Penguin Books, 1995, pps 547-8.,
+St. Athan Tithe Map, 1839, Glamorgan County Reference Library, Bridgend.,
+G R Orrin, Medieval Churches of the Vale of Glamorgan, D Brown and Sons, 1988, pps 327-33.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/en/site/170 FAILED The read operation timed out

@@ -1,0 +1,328 @@
+=== SOURCE: https://archive.org/details/lastrisingnewpor0000jone_a9t4/page/150/mode/2up?q=westgate
+TITLE: The last rising : the Newport Chartist insurrection of 1839 : Jones, David, 1941 February 15- : Free Download, Borrow, and Streaming : Internet Archive
+(opened as https://archive.org/details/lastrisingnewpor0000jone_a9t4/mode/2up?q=westgate)
+The last rising : the Newport Chartist insurrection of 1839
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The last rising : the Newport Chartist insurrection of 1839
+by
+Jones, David, 1941 February 15-
+Publication date
+1999
+Topics
+Chartism -- Wales -- Newport (Newport) -- History , Newport Uprising, Newport, Wales, 1839 , Émeutes de Newport, Newport, Gwent, Pays de Galles, 1839 , Chartism , Newport (Newport, Wales) -- History , Wales -- Newport
+Publisher
+Cardiff : University of Wales Press
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+969.9M
+273 pages : 23 cm
+Originally published: Oxford: Clarendon, 1985
+Includes index
+Includes bibliographical references (pages 232-264) and index
+Access-restricted-item
+true
+Addeddate
+2022-08-04 17:01:11
+Autocrop_version
+0.0.14_books-20220331-0.2
+Bookplateleaf
+0006
+Boxid
+IA40634917
+Camera
+USB PTP Class Camera
+Collection_set
+printdisabled
+External-identifier
+urn:lcp:lastrisingnewpor0000jone_a9t4:lcpdf:fa6aeb34-38af-4354-adb7-53f1ec93905d
+urn:oclc:record:1345626383
+urn:lcp:lastrisingnewpor0000jone_a9t4:epub:114fdf3c-6e0e-45ac-becd-60980a363e5d
+Foldoutcount
+0
+Identifier
+lastrisingnewpor0000jone_a9t4
+Identifier-ark
+ark:/13960/s2vcnrfpb4t
+Invoice
+1652
+Isbn
+070831452X
+9780708314524
+0708314511
+9780708314517
+Ocr
+tesseract 5.2.0-1-gc42a
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9499
+Ocr_module_version
+0.0.16
+Ocr_parameters
+-l eng
+Old_pallet
+IA-NS-2000785
+Openlibrary_edition
+OL11197079M
+Openlibrary_work
+OL2871972W
+Page_number_confidence
+95
+Page_number_module_version
+1.0.5
+Pages
+298
+Pdf_module_version
+0.0.19
+Ppi
+360
+Rcs_key
+24143
+Republisher_date
+20220804205954
+Republisher_operator
+associate-cecelia-atil@archive.org
+Republisher_time
+127
+Scandate
+20220803222025
+Scanner
+station38.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780708314524
+Tts_version
+5.2-initial-90-g3e70aadf
+Worldcat (source edition)
+41259268
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+186
+Previews
+5
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station38.cebu
+on August 3, 2022
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/newport-rising/1839-newp-ris/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.nationalarchives.gov.uk/pathways/citizenship/struggle_democracy/lovell.htm FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://doi.org/10.7765%2F9781526142078.00010
+TITLE: John Frost (1841)–John Watkins
+(opened as https://chooser.crossref.org/?doi=10.7765%2F9781526142078.00010)
+John Frost (1841)–John Watkins
+John Frost (1841)–John Watkins
+Publication
+Chartist drama
+Record type
+Book chapter
+Published
+10 June 2020
+DOI
+https://doi.org/10.7765/9781526142078.00010
+Editors
+Gregory Vargo
+The publisher of this work supports multiple
+resolution . The work is available from the following locations:
+manchesterhive.com
+degruyter.com
+cambridge.org
+degruyter.com
+debug
+{'doi': '10.7765/9781526142078.00010', 'member_id': '4230', 'member': 'Manchester University Press', 'container-title': 'Chartist drama', 'primary-resource': 'https://www.manchesterhive.com/view/9781526142078/9781526142078.00010.xml', 'tld': 'manchesterhive.com', 'clearbit-logo': '/static/no_logo.svg', 'coaccess': [], 'multiple-resolution': [{'url': 'https://www.degruyter.com/document/doi/10.7765/9781526142078.00010/html', 'tld': 'degruyter.com', 'clearbit-logo': '/static/no_logo.svg'}, {'url': 'https://www.cambridge.org/core/product/identifier/9781526142078%23c2/type/book_part', 'tld': 'cambridge.org', 'clearbit-logo': '/static/no_logo.svg'}, {'url': 'https://www.degruyter.com/document/doi/10.7765/9781526142078.00010/html', 'tld': 'degruyter.com', 'clearbit-logo': '/static/no_logo.svg'}], 'type': 'BOOK CHAPTER', 'published_date': '10 June 2020', 'publication': 'Chartist drama', 'title': 'John Frost (1841)–John Watkins', 'name': None, 'id': None, 'location': None, 'display_doi': 'https://doi.org/10.7765/9781526142078.00010', 'grant_info': None, 'grant_info_funders': None, 'grant_info_funder_ids': '', 'grant_info_type': None, 'multiple_lead_investigators': [], 'multiple_co_lead_investigators': [], 'multiple_investigators': [], 'finances': [], 'project_description': None, 'award_amount': None, 'award_start': None, 'funding_scheme': None, 'internal_award_number': None, 'editors': 'Gregory Vargo', 'authors': None, 'chairs': None, 'supplementary_ids': None}
+https://doi.org/10.7765/9781526142078.00010
+JSON
+XML
+
+=== SOURCE: https://lux.collections.yale.edu/view/concept/8264d306-e04e-410d-8bb7-5741203efcbd FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.bbc.co.uk/news/uk-wales-17278034
+TITLE: Newport Chartist mural artwork faces demolition - BBC News
+Image caption, The mural depicts a fatal confrontation between democracy protesters and troops at Newport's Westgate Hotel in 1839
+By Nick Dermody BBC Wales News
+A 35m (115ft) mural depicting Newport's historic role in democratic reform is to be pulled down to make way for a £100m city centre shopping development.
+The artwork, detailing the 1839 Chartist uprising, is a mosaic of 200,000 pieces of tile and glass at entrance to John Frost Square.
+Completed in 1978, it first faced the axe in 2009 but a scheme planned at that time was scrapped.
+A public consultation on four options for its replacement has now closed.
+Councillors are considering the responses but the local authority is adamant the mural as it stands will have to be demolished as part of the city centre's redevelopment proposals.
+The mural celebrates the bloody rebellion led by the Chartist leader John Frost, a magistrate and mayor of Newport who was forced out of office for his radical views.
+A champion of universal suffrage, he led a march of around 3,000 people in to the town and a confrontation with troops positioned at the Westgate Hotel which left many protesters dead.
+Frost was convicted of treason and sentenced to be hanged, drawn and quartered but this was commuted to transportation.
+He survived and later returned to Britain, where he continued to campaign for political reform until his death aged 93.
+The mural depicting the uprising's story was created by the artist Kenneth Budd.
+Image caption, The artwork, finished in 1978, is to be demolished to make way for a shopping development
+Newport council has £50,000 to provide an alternative artwork elsewhere in the city but says recreating the whole thing would cost four times as much and so that is not an option.
+The public was asked to comment on four options.
+The first was to recreate the mural on ceramic tiles in the stairwell of the central library at a cost of £22,000, the second was to commission the artist's son to recreate one section of the original mural up to a value of £50,000.
+A third option was to create a re-interpretation of the mural at other city centre sites while the last choice was to create an alternative Chartist-themed artwork, such as a stone feature.
+Oliver Budd, who holds the copyright to the mosaic mural, said his father researched the rebellion story for four months before creating his designs.
+Image caption, Kenneth Budd is seen here polishing a bronze dragon, now by Newport castle
+He said: "He said that everything had to be exactly right, especially as there were so many experts on this bit of local history.
+"He worked with the museum people to get the story right. There are lots of chartist items of clothing and weaponry you can see in the mural that are actually in the museum."
+Mr Budd said his father worked on hundreds of metre-square panels at his Kent workshop, which were then fixed into place on the subway and grouted.
+He joined his father five years after the mural was completed and then worked with him until his father's death.
+Mr Budd added: "I would like to see the image retained in some form or other. It is a great work of art and is also educative and attractive.
+"I also understand that it was development that brought the mural to Newport to start with, and so it will have to change as changes occur."
+The city's cabinet member for leisure and culture, Mike Hamilton, is to make a decision on which option to go for, taking the consultation results in to account.
+A council report stated: "It is impossible to preserve the original mural so we have to look at alternative options for future interpretations."
+More on this story
+City's shopping plan moves ahead
+Published
+14 December 2011
+City centre fears at shop exodus
+Published
+12 November 2011
+Related internet links
+Newport Civic Society
+Newport City Council
+The BBC is not responsible for the content of external sites.
+
+=== SOURCE: https://www.bbc.co.uk/news/uk-wales-south-east-wales-24386566
+TITLE: Newport Chartist mural: Protest as demolition takes place - BBC News
+Figure caption, Footage from a photographer as demolition work started
+A giant artwork in the centre of Newport is being demolished days after attempts to have it preserved failed.
+Campaigners had planned to hold a protest this weekend at the site of the mural, which depicts the 1839 Chartist uprising in the city.
+But barely a fortnight after heritage body Cadw declined to list the 1970s mosaic, the diggers have moved in.
+Newport council has said moving the mural would cost £600,000 and might not work.
+Around 20 people joined a protest after demolition work started at the site of the mural in a city centre subway off John Frost Square on Thursday afternoon.
+It followed failed attempts to preserve the 35m (115ft) mosaic, which is being removed as part of a £100m shopping centre development.
+Protesters shouted at workers as work started, before barriers were pulled down and some people rushed through.
+The mural was created in 1978 by artist Kenneth Budd who used 200,000 pieces of tile and glass.
+More than 2,500 signed a petition urging it to be saved.
+Image caption, The mural depicts a fatal confrontation between democracy protesters and troops at Newport's Westgate Hotel in 1839
+The demolition comes after Wales' heritage body Cadw said the artwork did not meet its "special architectural interest" criteria for listing.
+The artwork faced demolition in 2009 under a previous development proposal that was later scrapped.
+But current plans for the Friars Walk shopping centre remain on track prompting The Twentieth Century Society, a charity that champions buildings and public art, to call for its preservation.
+Henrietta Billings, senior conservation adviser for the society, said: "The Twentieth Century Society is shocked and deeply saddened to see the destruction of the Chartist mural - started by Newport Council today.
+"The speed with which the demolition has begun ahead of the public demonstration planned in support of the mural this weekend is startling.
+'Real risks'
+"Future generations will look back on this day with great regret. It is without doubt one of Wales' best pieces of post war public art."
+The council called in consultants who advised that moving the art work would cost at least £600,000.
+The report also said there were "real risks that the mural would not survive such a move".
+But this is disputed by campaigners.
+Image caption, Protesters gathered as the demolition of the mural began
+Retired history teacher Susan Agland said: "The council only had one quote on how much the work would cost.
+"As the work would have needed public money, they should have had more than one quote for it."
+"The mural means a lot to a lot of people. Children learn from it. Parents would explain the pictures to them, telling them what happened here 170-odd years ago and how we're supposed to have democracy now because of the Chartists.
+"I don't think the council has handled this at all well."
+Campaigners had planned a protest at the site this weekend to show their anger the mural's loss.
+However, Newport West MP Paul Flynn said that while the demolition of the mural was a "loss", there were Chartist statues in the middle of the city and another mural.
+He told BBC Radio Wales' Good Evening Wales that Chartism was about much more than a mural, adding: "It's a whole series of ideas and aspirations, principles that will continue to be commemorated in Newport."
+Newport council said it recognised the importance of the city's Chartist history and was working towards a "new commemoration" that would be "in a more accessible location".
+"The mural is a modern-day depiction of an historical event that happened in Newport and has served to remind us of Newport's past, but we must now focus on Newport's future," the council said.
+More on this story
+Attempts to save city mural fail
+Published
+18 September 2013
+City's subway mural listing bid
+Published
+31 May 2013
+City's historic mosaic faces axe
+Published
+13 March 2012
+City's shopping plan moves ahead
+Published
+14 December 2011
+City centre fears at shop exodus
+Published
+12 November 2011
+Related internet links
+The Twentieth Century Society
+Newport Civic Society
+Newport City Council
+The BBC is not responsible for the content of external sites.
+
+=== SOURCE: https://www.independent.co.uk/voices/columnists/the-destruction-of-the-newport-chartist-mural-is-a-needless-and-casual-act-of-cultural-vandalism-8858692.html
+TITLE: The destruction of the Newport Chartist Mural is a needless and casual act of cultural vandalism | The Independent | The Independent
+Swipe for next article
+Become an Independent member to bookmark this article
+Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.
+Join today
+Already a member?
+Log in
+Sometimes the tide of stupid gets so great you can hardly catch your breath.
+Yesterday, two days before a planned protest, and over thirty years after it was created, men wearing high-visibility jackets took a small digger to the Chartist mural near Frost Square in Newport.
+The 35m (115ft) mosaic, which commemorates the 1839 Chartist uprising in the city, was created in 1978 by the artist Kenneth Budd. It was made of 200,000 individual pieces of tile and glass.
+In a matter of hours the men with the high-visibility jackets and the little digger had torn it down to help make way for a £100m shopping centre development.
+Nothing should stand in the way of progress, you might say. Newport can certainly use the jobs and the investment, you might also say.
+The mural, you might say, was hidden away in an unlovely part of the city - a city which marks its Chartist history elsewhere with statues and indeed another mural. So what? You might say.
+Well, nothing. Aside from the fact that there was a small and ever growing number of people extremely angry about the planned demolition of an art work that was seen as a valuable reminder of Newport's radical past; and that there had been a petition of 2,500 signatures calling for it to be saved; and that there was a protest planned for Saturday in order to draw public attention to the fight to save the mural; there was also the council's much-disputed claim that moving the mural would cost £600k.
+Also, as pictures emerged of the demolition yesterday questions were being raised about whether the mural was actually attached to the car park wall behind it as had been originally claimed.
+There were also questions about the speed at which the demolition took place - even managing to surprise some councillors who appeared to be unaware the demolition was due to take place yesterday.
+Aside from that isn't it striking symbolism?
+The sweeping aside, in an undignified and disrespectful manner, of a much-loved work of art commemorating Newport's proud Chartist history, only to replace it with a shopping centre.
+First slated for demolition in 2009 the mural escaped the little digger and the men in their colourful vests after a previous planned development was scrapped. Not so this time.
+Cadw, the Welsh Government's historic environment service, had dismissed calls to protect the mural saying that "it fell short of the criteria to be listed at the national level on grounds of its special architectural interest."
+They also added, rather strangely, that the mural's position (near John Frost square) "had no specific association between the location of the mural and the Chartist uprising.”
+The manner of the demolition, as amateurish and cack-handed as it appeared in video published yesterday was hugely insulting to those that opposed its removal who were gearing up for a protest on Saturday. Many have described the destruction of the mural as simple vandalism.
+Should Newport's history make way for its future, of course - if that is absolutely necessary.
+But if both can be preserved and the needless destruction of the past is simply to make the ushering in of a glossy new retail wasteland quicker and cheaper, shouldn't the council be stopping to think a little bit more?
+The council's decision to simply destroy the mural despite the opposition and despite the disputes over the safety of it and difficulty of removing it will live long in the memory of some Newport residents.
+And, given the outrage and anger manifested today, if the council were planning to avoid a PR disaster this weekend when the protesters were set to make their voices heard during the Newport food festival, they must be sorely disappointed by the furore.
+In a statement a spokesperson for Newport City Council said the: "The mural is a modern day depiction of an historical event that happened in Newport and has served to remind us of Newport’s past, but we must now focus on Newport’s future.
+"CADW has determined NOT to list the mural as it fell short of the criteria to be listed at the national level on grounds of its lack of special architectural interest.
+"The current Chartist mural is in a very precarious position, as it is attached to the wall of the multi-storey car park which is extremely unsafe. The council has had to take immediate action with regards to pre-demolition preparations and safety precautions.
+"Major demolition work will be starting at the end of this month.
+"The council is committed to commissioning an alternative solution to commemorate the Chartist movement and will be consulting with the public on the nature of this different form of celebration shortly."
+So the replacement for the mural will be decided on by the communities of Newport, a claim likely to be undermined by t
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.walesonline.co.uk/whats-on/arts-culture-news/newport-rising-chartist-mural-uprising-17196726
+https://www.victorianweb.org/history/hist3.html
+https://sites.google.com/site/chartistnewport/newport_chartist_mural_archive
+https://www.southwalesargus.co.uk/news/10718062.Anger_as_Newport_council_demolish_Chartist_Mural/
+https://www.southwalesargus.co.uk/news/10788679.UPDATED__Michael_Sheen_to_help_found_Chartist_trust_in_Newport/
+https://www.bioeddie.co.uk/ebbw-vale/chartists.htm
+https://www.thepeoplescharter.co.uk/
+https://www.southwalesargus.co.uk/news/17771763.jack-whitehall-finds-newport-ancestor-bbc-show-think/
+https://www.thegenealogist.co.uk/featuredarticles/2019/who-do-you-think-you-are/jack-and-michael-whitehall-1141/
+https://www.degruyter.com/document/doi/10.7765/9781526142078.00010/pdf?licenseType=restricted
+https://www.nli.org.il/en/authorities/987007529292505171
+https://www.southwalesargus.co.uk/news/17739717.rebellions-pillow-mints-nightclubs-newports-legendary-westgate-hotel/

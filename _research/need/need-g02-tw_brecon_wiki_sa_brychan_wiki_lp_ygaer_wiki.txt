@@ -1,0 +1,94 @@
+=== SOURCE: https://heneb.org.uk/archive/cpat/ycom/bbnp/brecon.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://heneb.org.uk/archive/cpat/ycom/breck/brecon.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.beacons-npa.gov.uk/wp-content/uploads/Approved-Brecon-Conservation-Area-Appraisal.pdf
+(a PDF: https://www.beacons-npa.gov.uk/wp-content/uploads/Approved-Brecon-Conservation-Area-Appraisal.pdf)
+
+=== SOURCE: https://coflein.gov.uk/en/site/92001
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/92001)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Brecon Gaer Roman Fort
+Details
+Images
+Related Sites
+Related Archives
+Title Brecon Gaer Roman Fort
+NPRN 92001
+Map Reference SO02NW
+Grid Reference SO0034029660
+Unitary (Local) Authority Powys
+Old County Brecknockshire
+Type Of Site FORT
+Period Roman
+Loading Map
+Description Brecon Gaer is a Roman auxiliary fort represented by a round-angled rectangular walled enclosure about 195m WNW-ESE by 146m (2.8ha). It was extensively excavated between 1924 and 1925 by Mortimer Wheeler whilst he was at the National Museum of Wales (Wheeler 1926; re-evaluated by Simpson 1963, 16-37; Jarrett 1968) with some more recent work (Casey 1970). A large area around the fort has recently been subject to geophysical survey on behalf of the Clwyd-Powis Archaeological Trust.
+The fort was occupied by a unit of cavalry, some 500 strong, in the late first and earlier second century. Some form of occupation continued through to the end of the Roman period, although it is unsure what this involved.
+Initially a turf and timber fort, the wall, gates and the buildings of the central range were rebuilt in stone. The internal buildings included a small bath house and a large 'riding school' or drill hall. There was an extensive extramural settlement that included several official buildings and many 'strip buildings' laid out on a network of streets. Stone funerary monuments found to the north indicate the site of a cemetery.
+The remains of the west, south & east gates have been consolidated and remain on view.
+Sources: Wheeler 1926 'The Roman Fort near Brecon' (Y Cymmrodor 37 1926)
+Simpson in Archaeologia Cambrensis 112 (1963), 13-76
+Jarrett in the Bulletin of the Board of Celtic Studies 22.4 (1968), 426-432
+'The Roman Frontier in Wales' 2nd edition (1969), 48-51
+Casey in Archaeologia Cambrensis 120 (1970), 91-101
+RCAHMW 1986 Brecknock Inventory Volume I.2, 135-146
+John Wiles, RCAHMW, 5 December 2007.
+Resources Download Type Source Description pdf CPATP - Clwyd-Powys Archaeological Trust Project Archives Clwyd Powys Archaeological Trust report no. 1017: 'Brecon Gaer, Aberyscir, Powys - Archaeological Investigations, Interim Report.' Prepared by R. Hankinson of CPAT for Cadw in November 2009. Project no. 1590. pdf CPAT - Clwyd-Powys Archaeological Trust Reports Clwyd-Powys Archaeological Trust Report No 1487 entitled: 'Brecon Gaer (Br001): Archaeological investigation and recording' prepared by Willam Logan and Richard Hankinson 2017. pdf CPATP - Clwyd-Powys Archaeological Trust Project Archives Clwyd Powys Archaeological Trust report no. 1052: 'Brecon Gaer, Aberyscir, Powys - Archaeological Investigations, Interim Report.' Prepared by R Hankinson for Cadw in March 2011.
+
+=== SOURCE: https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-3493-1/dissemination/164-2015/05-ArchCamb164-Hankinson_et_al-089-130.pdf
+(a PDF: https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-3493-1/dissemination/164-2015/05-ArchCamb164-Hankinson_et_al-089-130.pdf)
+
+=== SOURCE: https://biography.wales/article/s-PRIC-HUG-1495
+TITLE: PRICE, HUGH (1495? - 1574), founder and first benefactor of Jesus College, Oxford | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-PRIC-HUG-1495.html)
+PRICE, HUGH (1495? - 1574), founder and first benefactor of Jesus College, Oxford | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+PRICE, HUGH (1495? - 1574), founder and first benefactor of Jesus College, Oxford
+Name: Hugh Price
+Date of birth: 1495?
+Date of death: 1574
+Parent: Rhys ap Rhys
+Gender: Male
+Occupation: founder and first benefactor of Jesus College, Oxford
+Area of activity: Education; Philanthropy
+Author: Idris Llewelyn Foster
+Born at Brecon, son of Rhys ap Rhys. He was educated at Oxford and took the degree of doctor of canon law in 1526. Price was appointed first prebendary of Rochester in 1541, and he held the prebend until his death. In 1571 he became treasurer of S. Davids cathedral. Towards the end of his life he decided to devote his money and estate to the establishing of a new college in Oxford, and he petitioned queen Elizabeth. By letters patent of 27 June 1571, the new society was given its charter of incorporation as a college - the first college to be founded in Oxford after the Reformation. In the charter, the queen herself is named as foundress of the college, and Hugh Price is described as the original benefactor. According to Price's will, however, it is clear that he considered himself to be the founder; he left land to the value of £60 per annum to the college. He died in August 1574 (his will, dated 8 August, was proved 31 August), and was buried in Brecon priory.
+Author
+Professor Idris Llewelyn Foster , (1911 - 1984)
+Sources
+Anthony Wood, Athenae Oxonienses … to which are added The Fasti (1813–20), i
+Theophilus Jones, Edwin Davies, Joseph Russell Bailey, History of the County of Brecknock (1909-1930), ii, 144-6
+The English historical review , 1895
+Hardy, Jesus College (1899), 1899
+Oxford Dictionary of National Biography
+Further Reading
+Wikipedia Article: Hugh Price
+Additional Links
+Wikidata: Q5932383
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Foster, I. Ll., (1959). PRICE, HUGH (1495? - 1574), founder and first benefactor of Jesus College, Oxford. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-PRIC-HUG-1495
+Copy to Clipboard
+-->

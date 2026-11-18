@@ -1,0 +1,93 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5413
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+5413
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+26/09/1951
+Date of Amendment
+Name of Property
+St Cybi's Church
+Address
+Location
+Unitary Authority
+Isle of Anglesey
+Community
+Holyhead
+Town
+Locality
+Holyhead
+Easting
+224714
+Northing
+382620
+Street Side
+Location
+In chuchyard overlooking inner harbour, entered by archway from Market Square.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Church traditionally founded by St Cybi within the walls of a fort of the late Roman period. Present building dates mainly from late C15/early C16 rebuilding. Late C15 chancel incorporating C13 masonry; transepts (circa 1480), N aisle (circa 1500), S aisle and porch with stair turret (circa 1520). C17 tower. Early C19 vestry to N of tower. Restoration of 1877-1879 by Sir Gilbert Scott. South (Stanley) chapel of 1896-97.
+Exterior
+Brown stone; mainly late Perpendicular style with battlemented parapets. Two-stage W tower has pyramidal roof (C18 weather vane dated 1753), embattled parapet, louvred openings to upper stage, square-headed doorway to S. Elaborate south porch has battlemented parapets, stepped buttresses with finials to E and W angles, moulded string courses and plinth, 4-centred doorway with traceried spandrels; E and W windows with 4-centred arches, 3 lights of 5-foil ogee heads, tracery over, transom with cusped lights below. Entrance doorway 4-centred with hoodmould and decorated frame (carved decoration to spandrels includes heraldic shield). Wall above doorway has elaborate relief carving including a trinity beneath tiered canopy, to each side, arms of Llywarch ap Bran (to R in wreath of twisted cord), rest of wall has panels of tracery designs enclosed by arch of trefoil cusping. Fan vaulting (of 1877-79) carried by angle shafts with moulded capitals and bases (S side), and angle niches (N side). S aisle has 2 windows each of 3 trefoil lights, perpendicular tracery heads. In angle between aisle and S transept, polygonal stair turret with (C19) steep pyramidal roof, band of quatrefoil decoration below, slit windows. South transept has battlemented parapet (finials to angles) with sculptural reliefs including angel, lions, mitred heads, fantastic beasts; band of sunk quatrefoil decoration below. Two-light window has trefoil lights; between window and gable, sundial (dated 1813). South chapel (1896-7) has 2 broad 2-light windows to S (W of these C16 moved from chancel), and broad 3-light window to E. Lancet at return to chancel. E end of chancel. E end of chancel has diagonal buttresses (C19) and window (2-centred arch) of three cusped lights with intersecting tracery in head, hoodmould over. N wall of chancel has two lancets, and small C16 window with segmental head. North transept has battlemented parapets; to E, 4-centred window with 3 trefoiled lights; to N, 4-centred window with 2 trefoiled lights. North aisle has two 3-cusped light windows with perpendicular tracery; N doorway with 4-centred arch. Small vestry in angle between aisle and tower.
+Stanley chapel (to S of chancel) Italian marble monument with angles and effigy by Hamo Thorneycroft. Window by Morris & Co, designed by Sir E Burne-Jones Roofs restored 1813-14, and 1877-79, mostly re-using old moulded timbers.
+Interior
+Nave of 3 bays, 4-centred arches (S arcade at higher level). Round arch to tower. Four-centred arches to transepts and crossing. Rough semi-circular chancel arch. E wall of N transept has late C15 painting of Tudor rose. In S transept reset C12 stones with chevrons.
+Reason for designation
+Listed Grade I as an outstanding late medieval church in North Wales.
+Group value with Capel y Bedd and Upper Churchyard walls.
+Sources
+RCAHMWales and Monmouthshire, An Inventory of the Ancient Monuments in Anglesey, 1937, pp28-31.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/en/site/27500
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/27500)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+St Cybi's Church, Holyhead
+Details
+Images
+Related Sites
+Related Archives
+Title St Cybi's Church, Holyhead
+NPRN 27500
+Map Reference SH28SW
+Grid Reference SH2471482620
+Unitary (Local) Authority Isle of Anglesey
+Old County Anglesey
+Type Of Site CHURCH
+Period Medieval, Post Medieval
+Loading Map
+Description The church of St Cybi, Holyhead, was refered to as a clas, a Welsh monastic community, in 1282 and was later a college of a provost and twelve cannons. The college was disolved in 1548, since when the church has been parochial.
+The present building consists of a short aisled nave of three bays, crossing with trancepts, a long chancel and south chapel, west tower and south porch. The long thirteenth century chancel is the earliest part. The trancepts, aisles and porch were added between about 1480 and 1520. The west tower is seventeenth century and the south chapel was added in 1896-7. The nave, aisles, transepts and porch have splendid crenelated parapets with pinnacles. The tower has two tall plain stages and a low pyramidal roof or spire. The fine sixteenth century south doorway has a plethora of heraldry and beasts, and the wall above is lined with flowing tracery around a relief-carved figure. At the sides are canopied niches without their statues.
+The church stands within the walls of what is thought to be a Roman stronghold (NPRN 15607). The eastern towers, overlooking the harbour, are thought to have been rebuilt in the medieval period and the enclosure may have served as a fortified precinct. The nave of a smaller church, Eglwys-y-Bedd (NPRN 43590) stands in the southern part of the enclosure. The present building is fourteenth century, but it is thought to have replaced an earlier structure.
+Inside, the monument to W.O. Stanley, of 1884, is an exceptional piece of Late Victorian sculpture by Hamo Thornycroft, who was passed the commission originally offered to G. F. Watts. Seen through a bronze arabesque screen, a white marble effigy on an Italian Renaissance chest is set against a dark eastern wall between two angels with dramatically spread wings, offering a wreath and a torch.
+Remains of frescoes have been found in the interior, including a Tudor rose in a border, and Royal Arms boards from 1817 that superceded an earlier framed Hanoverian arms in the north aisle. There is also a reused armorial pew front.
+The site of Ffynnon Cybi, St Cybi's well (NPRN 32171) lies 112m to the north-north-west.
+Sources include:
+RCAHM Anglesey Inventory (1937), 28-31
+Haslam, Orbach and Voelcker (2009), The Buildings of Wales: Gwynedd. Pevsner Architectural Guide, page 129.
+Richard Suggett, Painted Temples: Wallpaintings and Rood-screens in Welsh Churches, 1200–1800, (RCAHMW 2021), pp. 19, 226.
+RCAHMW 2021

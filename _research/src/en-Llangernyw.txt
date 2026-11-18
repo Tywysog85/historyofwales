@@ -1,0 +1,52 @@
+=== SOURCE: https://www.academia.edu/127089896/The_Lost_Land_of_the_Cornovii FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.neighbourhood.statistics.gov.uk/dissemination/viewFullDataset.do;jsessionid=ac1f930b30d5949f8001401f4363ae9beb81c0a9b241?instanceSelection=03070&productId=779&$ph=60_61&datasetInstanceId=3070&startColumn=1&numberOfColumns=8&containerAreaId=790561&nsjs=true&nsck=true&nssvg=false&nswid=1280 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.cpat.demon.co.uk/projects/longer/churches/conwy/16790.htm FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.cpat.demon.co.uk/projects/longer/churches/conwy/16869.htm FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.visionofbritain.org.uk/place/6389 FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.britishlistedbuildings.co.uk/wales/conwy/llangernyw FAILED skipped: www.britishlistedbuildings.co.uk keeps failing
+
+=== SOURCE: https://www.clwydfhs.org.uk/eglwysi/gwytherin.htm
+TITLE: Gwytherin | Clwyd Family History
+(opened as https://www.clwydfhs.org.uk/en/churches/gwytherin-2022-08-29)
+Gwytherin
+Home >
+Churches >
+Gwytherin
+St. Winifred
+Santes Gwenfrewi
+Ordnance Survey Reference:
+SJ 877614
+Listed:
+Grade II
+Pre-1974 county:
+Denbighshire
+1974 to 1996 county:
+Clwyd
+Post-1996 county:
+Conwy
+Gwytherin is one of the ancient parishes of Denbighshire ; and has been described as " remote and mountainous ". It is divided into two townships, Is-llan and Uwch-llan . At one time, there were two other townships, Pennant and Cornwal .
+According to legend, St. Winifred, after leaving Holywell , became Abbess of a convent at Gwytherin .
+The original church appears to have been founded by St. Eleri. It was re-built at some early period, and re-dedicated in the name of St. James. This building eventually became very dilapidated, and was taken down in 1867. The new church, which was consecrated on 3 June 1869, was dedicated to St. Winifred.
+St. Winifred's church closed in 2005, and is now a Historic Centre and Creative Arts Studio.
+• • •
+For family history information about the church and parish, visit the GENUKI Gwytherin page.
+Churches
+
+=== SOURCE: https://www.clwydfhs.org.uk/eglwysi/llangernyw.htm FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.genuki.org.uk/big/wal/DEN/Gwytherin/index.html FAILED <urlopen error [Errno 101] Network is unreachable>
+
+=== SOURCE: https://www.genuki.org.uk/big/wal/DEN/Llangernyw/index.html FAILED skipped: www.genuki.org.uk keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.neighbourhood.statistics.gov.uk/dissemination/LeadAreaSearch.do?a=7&c=llannefydd+community&d=16&r=1&i=1001&m=0&s=1366042318379&enc=1&areaSearchText=Llangernyw&areaSearchType=16&extendedList=true&searchAreas=
+https://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11127904&c=LL28+4HT&d=16&e=62&g=6489511&i=1001x1003x1032x1004&o=362&m=0&r=0&s=1432230730035&enc=1
+https://www.ukcensusdata.com/llangernyw-w05000132#sthash.0liFEqv3.dpbs
+https://www.geograph.org.uk/gridref/SH8767
+https://www.nomisweb.co.uk/sources/census_2011_ks/report?compare=W00000849
+https://streetmap.co.uk/grid/287400_367500_120

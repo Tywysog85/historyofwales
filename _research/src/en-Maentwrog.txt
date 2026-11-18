@@ -1,0 +1,177 @@
+=== SOURCE: https://www.coflein.gov.uk/en/site/302918/details/MAEN+TWROG,+STONE+PILLAR/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.bbc.co.uk/wales/northwest/sites/history/pages/plastanybwlch.shtml FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.genuki.org.uk/big/wal/MER/Maentwrog/
+TITLE: GENUKI: Maentwrog, Merionethshire
+Maentwrog
+Archives & Libraries ◬
+Bibliography
+Business & Commerce Records
+Cemeteries ◬
+Census ◬
+Church History
+Church Records
+Churches
+Civil Registration ◬
+Description & Travel
+Emigration & Immigration ◬
+Gazetteers
+Genealogy
+History
+Land & Property
+Maps
+Merchant Marine ◬
+Newspapers ◬
+Occupations
+Poor Houses, Poor Law ◬
+Schools ◬
+Societies ◬
+"MAENTWROG, a parish in the hundred of Ardudwy, county Merioneth, 8 miles N.E. of Harlech, and 15 N.W. of Dolgelly. Tan-y-Bwlch is its post town. It is situated on the Roman road Sarn Helen, at the foot of Moelwyn, and is watered by the river Dwyryd. Here are slate quarries, and some of the people are employed at stocking knitting. The living is a curacy annexed to the rectory* of Festiniog, in the diocese of Bangor. The church is dedicated to St. Twrog. It contains a monument to Archdeacon Prys, who once held this living, and translated the Psalter into the Welsh tongue. The charities amount to about £3 per annum. Coins and other Roman remains have been found." [From The National Gazetteer of Great Britain and Ireland (1868) - Transcribed by Colin Hinson ©2003]
+Bibliography
+Ambrose, W. Cofiant y Parch. Samuel Jones, Maentwrog : yn nghydag amrywiol o'i bregethau. Dolgellau : Argraffwyd gan Evan Jones, 1845. 96p
+Brown, Roger L. The parish of Ffestiniog with Maentwrog : the tribulations of three nineteenth century incumbents. Journal of the Merioneth Historical and Record Society 10 (1987/88), p. 241-8
+Ellis, Jane C. O felin Maentwrog i'r 'Castle Bakery'. Fferm a Thyddyn 14 (1994), p. 25-6
+Hughes, Gwyndaf. House on a hill : a history of Plas Tan y Bwlch and the Maentwrog Valley . Maentwrog : Snowdonia National Park Study Centre, 1989. 48p
+Register of persons entitled to vote as parochial electors for the parish of Maentwrog (No. 49) in the County of Merioneth, between the 31st day of December, 1906, and the 1st day of January, 1908 . Aberystwyth : J. J. Gibson Cambrian News Office, [1908?] p208-213
+Williams, Gareth H. Lord Newborough and Mr Madocks' 'very fortunate circumstance' : a chapter in the development of slate transport in the vale of Maentwrog. Industrial Gwynedd 2 (1997), p. 26-33.
+Williams, Griffith. Yr hynod William Ellis, Maentwrog, sir Feirionydd . Hughes and Son, 1875.
+Business & Commerce Records
+Details of extant records on Archives Network Wales for the following;
+Oakeley Arms Hotel, Tan-y-bwlch, [Maentwrog] Visitors' Books 1842 - 1931 "........ it is known that it existed in 1763 when quarter sessions records note that William Rowland of Tan-y-bwlch lived there........."
+Churches
+Anglican
+St Twrog & St Mary, Maentwrog
+Congregational / Independent
+Glanywern Independent Chapel, Glanywern
+Methodist
+Gellilydan Calvinistic Methodist Chapel, Maentwrog
+Maentwrog Isaf Chapel (Calvinistic Methodist), Maentwrog
+Maentwrog Uchaf Welsh Calvinistic Methodist Chapel, Maentwrog
+Seion Methodist Chapel (Wesleyan), Maentwrog
+Roman Catholic
+Holy Cross Roman Catholic Church, Gellilydan
+Tannery, Now Holycross Roman Catholic Church, Gellilydan
+Other
+Ty Nant Mission Church;Ty Nant School, Gellilydan
+Church History
+Church and chapel data from The Religious census of 1851 : A Calendar of the returns relating to Wales, Vol 11, North Wales . Ed. by Ieuan Gwynedd Jones, UWP, 1981. The names given towards the end of each entry are those of the informants.
+Parish statistics; Area 5465 acres; Population 433 males, 461 females, total 894
+The returns for this parish are missing
+Places of worship for Independents and Calvinistic and Wesleyan Methodists (Lewis 1849 )
+See Welsh Chapels and Churches for a photograph of
+St Twrog's Church
+Utica Welsh Ind chapel, Trawsfynydd ( in Maentwrog parish)
+Rees, Thomas & John Thomas Hanes Eglwysi Annibynnol Cymru (History of the Welsh Independent Churches), 4 volumes (published 1871+). The Maentwrog section (in Welsh) has been extracted with translation by Eleri Rowlands (3/2021). Also that for Utica chapel which appears to be in this parish - with translation by Maureen Saycell (April 2011)
+Church Records
+Joyce Hinde has supplied a list of Parish Registers held at Merioneth Record Office .
+BTs for 1742-1851 (with gaps) & 1893 Contributed by Alwyn Humphreys
+Details of extant records on Archives Network Wales for the following;
+Eglwys Maentwrog Isaf [CM], cofysgrifau (records) 1872-1976 " Yn 1872 cafwyd tir ym Maentwrog gan Mr Oakley, Tanybwlch, ac fe adeiladwyd capel arno a fedrai ddal cant ac wythdeg o bobl. Codwyd y capel ar godiad tir ar y ffordd o bentref Maentwrog i gyfeiriad Ffestiniog........"
+Description & Travel
+People's Collection Wales - aerial photograph of Maentwrog Hydro Electric Power Station 1996
+Maentwrog - on Wikipedia
+Various landscapes - on the People's Collection Wales site
+You can see pictures of Maentwrog which are provided by:
+Geograph
+Flickr
+Gazetteers
+MAENTWROG (MAEN-TWROG), a parish in the hundred of ARDUDWY, county of MERIONETH, NORTH WALES, 18 miles (N. N. W.) from Dolgelley, containing 745 inhabitants. This parish derives it
+
+=== SOURCE: https://www.plastanybwlch.com/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)>
+
+=== SOURCE: https://www.eryri-npa.co.uk/snowdonia/census/community_1e.php?community_id=37 FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.megalithic.co.uk/article.php?sid=12442
+TITLE: Maen Twrog Standing Stone, Gwynedd | Megalithic Portal
+Maen Twrog Standing Stone Gwynedd
+Submitted by TimPrevett on Saturday, 10 September 2005 Page Views: 12297
+Neolithic and Bronze Age Site Name: Maen Twrog Alternative Name: St Twrog's Stone; Maentwrog
+Country: Wales County: Gwynedd Type: Standing Stone (Menhir)
+Nearest Town: Maentwrog
+Map Ref: SH66404060
+Latitude: 52.946104N Longitude: 3.989773W
+Condition: 5 Perfect
+4 Almost Perfect
+3 Reasonable but with some damage
+2 Ruined but still recognisable as an ancient site
+1 Pretty much destroyed, possibly visible as crop marks
+0 No data.
+-1 Completely destroyed
+🔒
+Ambience: 5 Superb
+4 Good
+3 Ordinary
+2 Not Good
+1 Awful
+0 No data.
+🔒
+Access: 5 Can be driven to, probably with disabled access
+4 Short walk on a footpath
+3 Requiring a bit more of a walk
+2 A long walk
+1 In the middle of nowhere, a nightmare to find
+0 No data.
+4
+Accuracy: 5 co-ordinates taken by GPS or official recorded co-ordinates
+4 co-ordinates scaled from a detailed map
+3 co-ordinates scaled from a bad map
+2 co-ordinates of the nearest village
+1 co-ordinates of the nearest town
+0 no data
+5
+14 photos by 5 photographers
+In The Old Stones Book: p.240
+NEW: View this site on our 3D globe map ›
+Internal Links:
+External Links:
+Contribute! (tap for more)
+· NEW: I have visited
+· I would like to visit
+· Submit an Image
+· Add a description
+· Give accurate position
+· Add a comment or news about this site
+This site has 2 logs from visitors (tap for more)
+I have visited · I would like to visit
+cactus_chris visited on 23rd Jun 2025
+AngieLake have visited here
+This site has 3 comments or news updates (tap for more)
+Click to view comments at bottom of this page
+Maen Twrog submitted by Johnny : Maen Twrog (St Twrog's Stone), Gwynedd. GR: SH 664 406). This ancient stone may or may not be of prehistoric origin. It is of particular interest due to the legend that it was thrown by St Twrog at a "pagan altar" which stood on the site now occupied by the church. The Saint's thumb and finger marks are still detectable on the stone! ( Vote or comment on this photo )
+The smooth, cylindrical shape of Maen Twrog stone, not from the locality, may or may not be of prehistoric origin.
+This ancient stone is of particular interest due to the legend that it was thrown from a nearby mountainside by the giant St Twrog, smashing a "Pagan altar" which stood on the site now occupied by the church, upon its landing.
+The Saint's thumb and finger marks are still detectable on the stone! You may be viewing yesterday's version of this page. To see the most up to date information please register for a free account .
+Contributor Bio for TimPrevett : Based in Warrington, contributing since 2012. Favourite site: Taversoe Tuick. Occupation: Creative Media.
+Maen Twrog submitted by Postman : Not sure why I haven't posted these already. ( Vote or comment on this photo )
+Maen Twrog submitted by postman : Stained glass window at St Twrog's church, is that the menhir his hand rests upon. ( 3 comments - Vote or comment on this photo )
+Maen Twrog submitted by Postman : April 2009 ( Vote or comment on this photo )
+Maen Twrog submitted by TimPrevett : The smooth, cylindrical shape of Maen Twrog. This stone, not from the locality, was reputed to have been thrown from a nearby mountainside by the giant St Twrog, smashing a Pagan altar upon landing. His hand prints are supposed to be the indentations upon the top of the stone Ancient yews are in this churchyard, and the church, instead of having the usual church bells, has Tubular Bells. The Churc... ( 4 comments - Vote or comment on this photo )
+Maen Twrog submitted by cactus_chris : 20250623--Maen Twrog, St Twrog's Church, Maentwrog, Wales ( Vote or comment on this photo )
+Maen Twrog submitted by Postman : January 2013
+Maen Twrog submitted by Postman
+Maen Twrog submitted by AngieLake : Hi PerkyPuffin. This is the only other shot I had that might be of help to you.
+Maen Twrog submitted by postman : This embroidery was hanging in the church when we went and is by St Twrog's Womens Fellowship
+Maen Twrog submitted by AngieLake : Maen Twrog is quite a plain stone but the legends are amusing.
+Maen Twrog submitted by AngieLake : Maen Twrog in October 2009.
+Maen Twrog submitted by AngieLake : Maen Twrog and the church, where it stands beside the corner of the building to the right, here.
+Maen Twrog submitted by TimPrevett : The smooth, cylindrical shape of Maen Twrog. This stone, not from the locality, was reputed to have been thrown from a nearby mountainside by the giant St Twrog, smashing a Pagan altar upon landing. His hand prints are supposed to be the indentations upon the top of the stone Ancient yews are in this churchyard, and the church, instead of having the usual church bells, has Tubular Bells. The Churc...
+Do not use the above information on other web sites or publications without permission of the contributor.
+Click here to see more info for this site
+Log in or create a free account to see nearby ancient sites our visitors rate highly
+All Nearby sites
+Clic
+
+=== SOURCE: https://www.llechicymru.info/IQPMeirionnydd.english.htm FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1081)>
+
+=== SOURCE: https://www.magnoxnorthsites.com/about-us/our-sites/wylfa/maentwrog-hydroelectric-power-station FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11126233&c=LL41+3AQ&d=16&e=62&g=6489257&i=1001x1003x1032x1004&o=362&m=0&r=0&s=1431947106918&enc=1 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.hymnary.org/text/yr_arglwydd_yw_fy_mugail_clau FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.geograph.org.uk/search.php?i=3497813
+https://web.archive.org/web/20110203041300/http://www.magnoxnorthsites.com/about-us/our-sites/wylfa/maentwrog-hydroelectric-power-station
+https://id.oclc.org/worldcat/entity/E39PBJm97WWV9cbyjYtYGPR3Qq
+https://streetmap.co.uk/grid/266500_340500_120

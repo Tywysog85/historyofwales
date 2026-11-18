@@ -1,0 +1,302 @@
+=== SOURCE: https://web.archive.org/web/20120817023022/http://www.legislation.gov.uk/uksi/2007/1269/contents/made FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://hansard.parliament.uk/Commons/1998-01-20/debates/1b6d1022-b22f-4e89-b9ea-090f8b676910/TheAssembly FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.scottish.parliament.uk/business/research/briefings-04/sb04-60.pdf FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>
+
+=== SOURCE: https://web.archive.org/web/20090621035503/http://www.scottish.parliament.uk/business/research/briefings-04/sb04-60.pdf FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://senedd.wales/visit/exhibitions/senedd-artworks/three-maps-of-wales/
+TITLE: Three Maps of Wales
+Three Maps of Wales
+Published 01/03/2021
+| Last Updated 30/06/2026
+|
+Reading Time
+minutes
+Three Maps of Wales by celebrated sculptor and blacksmith Angharad Pearce Jones are on permanent display in the Senedd, allowing visitors to learn about the Senedd and the Members who represent them.
+The maps were created using steel from Port Talbot’s TATA plant at the sculptor’s workshop near Brynamman, in keeping with her commitment to using Welsh materials and craftsmanship for her work.
+Two of the maps encourage people to discover the Senedd’s constituencies and the Members who represent them. The third map is a striking work of art which celebrates Wales’ landscape, as mountains, hills and valleys form waves on the surface.
+The maps are accompanied by 16 ‘Representing you’ booklets. Displayed in a bespoke publication holder made by the artist, they explain which Members represent the different constituencies of Wales. You can also find your Members using the Senedd’s Find a Member Search .
+Artist Comments
+“Technically, the largest map was a challenge because of all the layers of sheet steel needed to build up the mountains and landscape. Each sheet is individually cut, and care is needed to find each piece and place them together to gradually build up the mountain peaks and form the valleys.”
+The sculpture weighs a quarter of a tonne and measures two meters width by a little over two meters in height. It is set on wheels so it can be displayed in other parts of the Senedd, and people are encouraged to touch the steel, to feel the mountain ranges and follow the route of the valleys and the dramatic coastline.
+“I feel that I’ve got to know and appreciate Wales anew, every inch of the country. I hope people will feel the same and appreciate the beauty of the land, the waves of the mountain ranges and the shape of the country in a way that isn’t possible on a map or sat nav.”
+Helpful Links
+Find a Member of the Senedd
+chevron_right
+Sign up to updates from Senedd committees
+chevron_right
+Senedd Now
+chevron_right
+Glossary
+chevron_right
+Related
+No results were found
+You might also be interested in
+Exhibitions at the Senedd
+Exhibitions at the Senedd showcase the very best of Wales, ranging from partnerships with key national organisations to projects developed with Welsh communities.
+Senedd Artworks
+Since the Senedd first opened, artists and designers have been commissioned to create engaging pieces of art for the building. Find out more about them here.
+Virtual tour of the Senedd
+Wherever you are in the world, step inside and explore the Senedd with a virtual tour.
+
+=== SOURCE: https://web.archive.org/web/20221123092719/https://senedd.wales/visit/exhibitions/senedd-artworks/three-maps-of-wales/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://senedd.wales/
+TITLE: Senedd Cymru | Welsh Parliament
+Find a Member of the Senedd
+chevron_right
+Find and sign a petition
+chevron_right
+Open Senedd calendar
+chevron_right
+Welcome to the Senedd
+Your Senedd, working for you.
+Find out who your Members are, how the Senedd works, and ways to get involved.
+Start here
+chevron_right
+About the Senedd
+The Welsh Parliament is the democratically elected body that represents the interests of Wales and its people.
+Commonly known as the Senedd, it makes laws for Wales, agrees Welsh taxes and holds the Welsh Government to account.
+Find out more
+chevron_right
+Topics
+Agriculture, Forestry and Food
+chevron_right
+Includes rural affairs, food production, and woodland management
+Animal welfare
+chevron_right
+Includes a range of areas of animal welfare matters
+Business, Economy and Finance
+chevron_right
+Includes trade, labour market and economic development
+Brexit
+chevron_right
+Matters relating to the UK's exit from the European Union and the potential impacts for Wales
+Children and Young People
+chevron_right
+Includes children’s rights and well-being
+Communities and Housing
+chevron_right
+Includes housing standards, community safety and tackling poverty
+Constitution
+chevron_right
+Includes constitutional and legislative matters
+COVID-19
+chevron_right
+The latest coronavirus information including news, committee inquiries, research and analysis
+Culture
+chevron_right
+Includes arts, heritage and media
+Education
+chevron_right
+Includes the curriculum, teaching and qualifications
+Energy
+chevron_right
+Including energy generation and energy efficiency
+Environment
+chevron_right
+Includes climate change, water and flooding
+Equality and Human Rights
+chevron_right
+The latest from across the Senedd on equality and human rights.
+Health and Care Services
+chevron_right
+Includes public health, mental health and the NHS in Wales
+International
+chevron_right
+Includes International Relations
+Justice
+chevron_right
+Includes matters relating to justice
+Local Government
+chevron_right
+Includes local government reform, elections and the Local Government settlement for Wales
+Marine and Fisheries
+chevron_right
+Includes marine protected areas and any vessel-owning or vessel-operating fishing businesses in Wales
+Media and Communications
+chevron_right
+The latest from across the Senedd on media and communications
+Planning
+chevron_right
+Includes all areas of planning policy including building regulations
+Social Care
+chevron_right
+Includes children's social care, services for older people and support for carers
+Technology
+chevron_right
+includes artificial intelligence, digital infrastructure, and technology regulation
+Trade
+chevron_right
+Transport
+chevron_right
+Includes roads, highways, public transport and ports
+Welsh Language
+chevron_right
+Includes Welsh medium education, the Welsh Language Commissioner and Welsh Language Strategies
+chevron_right
+Show more topics
+Show fewer topics
+Latest
+What is the Welsh Government's Draft Budget?
+The Ceremonial Opening – What happens on the day?
+Ceremonial Opening of the Seventh Senedd
+What is the Ceremonial Opening of the Senedd?
+Recruitment of a Non-Executive Member for the Wales Audit Office
+A view from the Llywydd: democracy at work
+More news stories
+chevron_right
+Featured
+Find Members of the Senedd
+Search Members by constituency, region or party.
+Explore your Senedd
+Watch Senedd TV
+Watch live and archived coverage of Plenary and committees.
+What's on
+Calendar
+chevron_left
+chevron_right
+Calendar filters
+Meetings
+Events
+Committees
+Plenary
+Exhibitions
+View full calendar
+chevron_right
+chevron_right
+More
+Less
+calendar entries
+What's On
+Join us at the Senedd for free exhibitions and family-friendly activities, all in the heart of Cardiff Bay.
+Virtual tour of the Senedd
+Wherever you are in the world, step inside and explore the Senedd with a virtual tour.
+
+=== SOURCE: https://senedd.wales/senedd-now/news/members-return-to-the-siambr-after-redevelopment/
+TITLE: Members return to the Siambr after redevelopment
+Members return to the Siambr after redevelopment
+Published 24/02/2026
+| Last Updated 26/02/2026
+|
+Reading Time
+minutes
+Members of the Senedd are returning to the Siambr on Tuesday 24 February after a year long redevelopment project to expand the iconic circular debating chamber in preparation for the election of 36 additional Members on 7 May 2026.
+The upgrade marks the most significant physical change to the Senedd building since it opened 20 years ago on 1 March 2006, and symbolises the most substantial development in Welsh devolution.
+For the past year, Members have met in the debating chamber in the Tŷ Hywel building behind the Senedd. With work now complete, that space will return to the Senedd’s education and visitor programme, to host sessions for schools and community groups.
+Llywydd of the Senedd, Rt Hon Elin Jones MS, said:
+“This return to the Siambr marks an important milestone for our Senedd. Our debating chamber has been transformed to meet the needs of a larger parliament and a new era of Welsh democracy as we look ahead to the election on 7 May. This is a building shaped around openness, sustainability and the people we serve, and the changes reflect the next chapter in our democratic journey.”
+The Members return to the Siambr to meet in Plenary at 1:30pm on Tuesday 24 February. The first item on the agenda will be the weekly First Minister’s Questions session, and can be watched live on Senedd.tv
+Preparing for 96 Members
+The Siambr has been expanded to accommodate 96 Members using removable back wall sections that were incorporated into the original design two decades ago.
+The redesigned Siambr includes:
+36 additional desks
+Improved accessibility, with all internal steps removed
+Upgraded broadcasting and ICT systems
+The Senedd has been widely praised for its environmental design - designed for natural light, natural ventilation, low carbon heating and cooling, and extensive rainwater harvesting. It holds BREEAM Excellent status and continues to operate with sustainability at its core.
+The Siambr expansion honours that commitment by:
+Reusing Welsh oak from original Members’ desks
+Refurbishing and reusing existing oak doors
+Using slate from the same Welsh quarry as the 2006 construction
+Commissioning primarily Welsh-based contractors
+The redesign was overseen by RSHP, the architects behind the original award winning building, ensuring the expansion stays faithful to the iconic design.
+Ivan Harbour, Senior Design Director, RSHP said:
+“Twenty-five years ago, we set out to create an emblematic home for Welsh democracy, with the Siambr at its heart, designed to encourage the public to witness and engage with political life. Today, this sensitive expansion, planned for all those years ago, allows the Siambr to accommodate more Members of the Senedd while preserving its openness, transparency, and the original spirit of participation that has shaped the Senedd’s identity.”
+Since 2006 the Senedd has been recognised internationally, including honours such as the RIBA National Award, Civic Trust Award, and the Chicago Athenaeum International Award, and was shortlisted for the RIBA Stirling Prize.
+A milestone year
+The return to the expanded Siambr comes as the Senedd marks 20 years since the building first opened, and as Wales prepares for one of the most significant elections in its history.
+Along with the additional 36 Members, there is a new electoral system and 16 new constituencies which they will represent. On polling day on 7 May, voters will be asked to choose one party or independent candidate to represent them. Six Members will represent each constituency, chosen through a proportional list system.
+From 1 March 2006 to today, the Senedd building has stood as a global symbol of Welsh democracy, transparency, and sustainable design. The 2026 Siambr redevelopment ensures it will continue to meet the needs of a modern and growing parliament long into the future.
+More on this story
+Learn about the election on 7 May 2026
+Read more about the Senedd building
+Visit the Senedd
+Topics
+Senedd Election
+Llywydd
+Plenary
+Helpful Links
+Find a Member of the Senedd
+chevron_right
+Sign up to updates from Senedd committees
+chevron_right
+Senedd Now
+chevron_right
+Glossary
+chevron_right
+Related
+No results were found
+You might also be interested in
+Explore your Senedd
+Watch Senedd TV
+Watch live and archived coverage of Plenary and committees.
+Media Resources
+Contact information for our News Team, media requests and all the latest news.
+
+=== SOURCE: https://www.ukcle.ac.uk/resources/nations/wales/wales/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://web.archive.org/web/20110717133923/http://www.ukcle.ac.uk/resources/nations/wales/wales/ FAILED skipped: web.archive.org keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.daapspace.daap.uc.edu/~larsongr/Larsonline/Passive_Solar_files/WelshAssemb.pdf
+https://machaut.uchicago.edu/?resource=Webster's&word=oriel&use1913=on&use1828=on
+https://web.archive.org/web/20090821020438/http://machaut.uchicago.edu/?resource=Webster's
+https://web.archive.org/web/20111007213804/http://www.daapspace.daap.uc.edu/~larsongr/Larsonline/Passive_Solar_files/WelshAssemb.pdf
+https://www.bl.uk/onlinegallery/takingliberties/staritems/31lawsofhyweldda.html
+https://web.archive.org/web/20161101204841/http://www.bl.uk/onlinegallery/takingliberties/staritems/31lawsofhyweldda.html
+https://www.bbc.co.uk/wales/southeast/sites/coast/walk_printout/index.shtml
+https://www.bbc.co.uk/bbcfour/audiointerviews/profilepages/rogersr2.shtml
+https://www.bbc.co.uk/wales/southeast/sites/coast/walk_printout/
+https://www.bbc.co.uk/wales/southeast/panoramics/pages/pierhead.shtml
+https://web.archive.org/web/20060529141657/http://www.bbc.co.uk/wales/southeast/sites/coast/walk_printout/index.shtml
+https://web.archive.org/web/20080516214157/http://www.bbc.co.uk/bbcfour/audiointerviews/profilepages/rogersr2.shtml
+https://www.bbc.co.uk/news/uk-wales-31868336
+https://www.bbc.co.uk/news/special/politics97/devolution/wales/briefing/79referendums.shtml
+https://web.archive.org/web/20010503234457/https://www.bbc.co.uk/politics97/devolution/wales/briefing/79referendums.shtml/#Wales
+https://web.archive.org/web/20040406060331/http://www.bbc.co.uk/wales/southeast/panoramics/pages/pierhead.shtml
+https://news.bbc.co.uk/2/hi/uk_news/wales/4754894.stm
+https://news.bbc.co.uk/2/hi/uk_news/wales/1975227.stm
+https://news.bbc.co.uk/2/hi/uk_news/wales/4553603.stm
+https://news.bbc.co.uk/1/hi/wales/7411199.stm
+https://news.bbc.co.uk/2/hi/uk_news/wales/4686944.stm
+https://news.bbc.co.uk/2/hi/events/wales_99/the_welsh_assembly/310031.stm
+https://news.bbc.co.uk/2/hi/uk_news/wales/643309.stm
+https://news.bbc.co.uk/2/hi/uk_news/wales/1443958.stm
+https://news.bbc.co.uk/1/hi/wales/7789990.stm
+https://news.bbc.co.uk/2/hi/uk_news/wales/south_east/8535383.stm
+https://news.bbc.co.uk/2/hi/uk_news/wales/7359846.stm
+https://news.bbc.co.uk/democracylive/hi/guides/newsid_8052000/8052008.stm
+https://www.bbc.co.uk/programmes/b01mzk7b
+https://www.independent.co.uk/news/people/pandora/pandora-sex-and-the-senedd-814058.html
+https://www.walesonline.co.uk/news/welsh-politics/welsh-politics-news/2008/03/03/new-name-for-assembly-former-home-91466-20550655/
+https://www.walesonline.co.uk/news/wales-news/tm_objectid=16674446&method=full&siteid=50082&headline=-no-hiding-place--in-senedd-name_page.html
+https://www.walesonline.co.uk/news/wales-news/2009/09/29/new-plans-for-pierhead-building-91466-24804107/
+https://web.archive.org/web/20090517035321/http://www.walesonline.co.uk/news/wales-news/tm_objectid=16674446&method=full&siteid=50082&headline=-no-hiding-place--in-senedd-name_page.html
+https://www.walesonline.co.uk/news/wales-news/senedd-expensive-yes-final-iconic-2138153
+https://www.walesonline.co.uk/news/wales-news/100000-spent-senedd-repairs-2006-2142534
+https://www.dailypost.co.uk/news/north-wales-news/repair-bills-flagship-senedd-top-2696314
+https://randd.defra.gov.uk/Document.aspx?Document=SD12018_4129_FRP.pdf
+https://www.rcgp.org.uk/docs/ISS_SUMM97_09.DOC
+https://www.assemblywales.org/sen-home/sen-projecthistory/sen-project-history-subpage/sen-project-history-1998-2001-link-2
+https://www.assemblywales.org/keyevents-e_-_for_internet_-_master.rtf
+https://www.assemblywales.org/sen-home/sen-projecthistory/sen-project-history-assembly-debates/sen-project-history-assembly-debates-statement-180101-link-2
+https://www.assemblywales.org/sen-home/sen-projecthistory/sen-project-history-assembly-debates/sen-project-history-assembly-debates-210600-link-2
+https://www.assemblywales.org/sen-home/sen-projecthistory/rop-170701-e-2.pdf-link
+https://www.assemblywales.org/N0000000000000000000000000009092.pdf
+https://www.assemblywales.org/sen-home/sen-projecthistory/sen-project-history-subpage/sen-project-history-2002.htm
+https://www.assemblywales.org/sen-home/sen-projecthistory/sen-project-history-subpage/sen-project-history-2003.htm
+https://new.wales.gov.uk/news/archivepress/officefirstminspress/firstminpress2004/706238/?lang=en
+https://www.assemblywales.org/sen-home/sen-projecthistory/sen-project-history-subpage/sen-project-history-openeing-the-senedd-link-2
+https://www.assemblywales.org/sen-home/sen-environmental-features/sen-environmental-features-sustainability.htm
+https://www.assemblywales.org/the_senedd_-_working_with_the_environment_2.24mb.pdf
+https://www.assemblywales.org/sen-home/sen-about-senedd/sen-about-senedd-hall-link-2
+https://www.assemblywales.org/sen-home/sen-about-senedd/sen-about-senedd-chamber.htm
+https://www.channel4.com/4homes/architecture/riba-stirling-prize/riba-stirling-prize-2006/shortlist-08-06-23_p_2.html
+https://www.channel4.com/4homes/architecture/riba-stirling-prize/riba-stirling-prize-2007/aj-s-top-50-08-06-24_p_4.html
+https://www.statutelaw.gov.uk/content.aspx?LegType=S.I.+(All+UK)&PageNumber=1&BrowseLetter=N&NavFrom=1&parentActiveTextDocId=3329520&ActiveTextDocId=3329520&filesize=41636
+https://www.assemblywales.org/sen-home/sen-projecthistory/sen-project-history-subpage/sen-project-history-2004.htm
+https://www.assemblywales.org/sen-home/sen-projecthistory/sen-project-history-subpage/sen-project-history-2005.htm
+https://www.mjncolston.co.uk/projects/view/4
+https://new.wales.gov.uk/news/archivepress/localgovculpress/locgovpress2001/754041/;jsessionid=KVVyJNHSR1hcK2wcslL5nvH5djVylPr222QG2Jns7LlvYpJY3ymb!293070954?lang=en

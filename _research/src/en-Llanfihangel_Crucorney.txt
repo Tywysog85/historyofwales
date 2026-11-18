@@ -1,0 +1,127 @@
+=== SOURCE: https://www.coflein.gov.uk/en/site/45109/images/LLWYN-CELYN/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.coflein.gov.uk/en/site/401612/details/PEN-Y-CLAWDD+COURT,+GARDENS,+LLANVIHANGEL+CRUCORNEY/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.walesonline.co.uk/whats-on/food-drink-news/search-oldest-pub-wales-14829901
+TITLE: In search of the oldest pub in Wales | Wales Online
+In search of the oldest pub in Wales
+Many pubs make the historic claim of being the oldest in the country - but getting to the bottom of which one is the oldest is harder than it sounds
+Add to preferred sources
+Comments
+What's On
+Joshua Knapman Newport Audience Editor
+19:42, 28 Jun 2018 Updated 19:43, 28 Jun 2018
+One night alone in the ,most haunted place in Wales,
+Almost everyone in Wales who loves a good beer has a story about the time they drank in Wales' oldest pub.
+‌
+‌
+But chances are, that oldest pub differs from person to person and story to story.
+‌
+With numerous pubs making the claim - and all sorts of rumours and Chinese whispers flying around - it's difficult to pin down exactly which pub in Wales is actually the oldest.
+But that didn't stop us trying.
+"Finding the oldest pub in Wales is a challenge," said Richard Suggett​, senior investigator at the Royal Commission on the Ancient and Historical Monuments of Wales, in Aberystwyth.
+"It is always difficult tracing the history of a pub, especially in a town, as pubs frequently changed their names.
+‌
+"The well-known Murenger in Newport, for example, was called The Fleur-De-Lis in the 18th century."
+‌
+READ MORE : The secret brewery battle that could kill Wales' booming beer scene
+He added: "The second difficulty is dating a building, especially if it has been much altered.
+"Only if some significant architectural detail survives, can one give an approximate date.
+‌
+"To date a building exactly one has to turn to the science of dendrochronology or tree-ring dating.
+"Despite these difficulties, there are several contenders for the title of the oldest pub in Wales."
+‌
+The conception of the British pub - in the sense of a public place were people gathered to drink alcohol - dates back to the Roman times.
+However back then, these "tabernae" were more like shops and primarily offered wine. Over the years this evolved and ale became the main product, with the word tabernae also evolving, becoming tavern.
+‌
+We've found a number of Welsh boozers that could lay claim to the title, to find out how legitimate these claims are.
+These are the main contenders.
+‌
+Skirrid Inn, near Abergavenny
+‌
+A pub with a ghoulish past, the Skirrid is often linked with ghost stories and creepy over-night stays.
+But it is also said to date back around 900 years, with links with Shakespeare and Owain Glyndwr.
+‌
+According to popular conception, the inn opened around the year 1110 but some claim this has been exhaggerated. There are many dubious claims from the inn, most of which can neither be verified as true or false.
+The current owner, Geoff Fiddler, described the task of finding Wales' oldest pub as a "mission impossible". But he's more than happy to discuss his historic boozer with me.
+‌
+They've just had a sign put up that reads: "Welcome to Wales' oldest inn". A bold claim, but the 59-year-old says it's mostly from word of mouth.
+Even the date 1110, has no official record. Yet, it's still recognised - and generally accepted to be the oldest Welsh watering hole.
+‌
+Geoff's been in charge of the Skirrid for the last 13 years.
+He said: "A lot of it is folklore.
+‌
+"We've had a historian here, he said that most of what you see here now is Elizabethan and, to use his phrase, he said 'if you scratch the surface, I'm sure it goes back a lot further'."
+Geoff, the landlord at the Skirrid Inn
+‌
+Geoff adds that in their leaflets and literature "we've got 1110" but when asked if it's been confirmed by anyone, he said "no, it would be impossible, I think."
+The criteria for oldest pub is tricky. It's not as simple as Googling a date. There are things to consider like whether an old building has always been a pub, licencing dates, and record keeping.
+‌
+Plenty of pubs are in old buildings but only become pubs more recently. The Skirrid, according to Geoff, has always been a pub, with various uses for the upstairs rooms.
+"There was a courtroom upstairs," he said.
+‌
+"The reason I came here was because the fantastic history.
+‌
+"There are so many myths that the Skirrid appears in - including the rallying of Owain Glyndwr to ransack [a town] four miles away.
+"So, again, you're going back to the 1300s."
+‌
+Geoff said: "It's generally accepted as being very old."
+Blue Anchor, Aberthaw
+(Image: Blue Anchor Inn)
+‌
+According to Richard Coleman, the son of Jeremy Coleman who's one of the current owners, the Blue Anchor Inn was established in 1130.
+While he says they've never claimed to be the oldest, they are one of the oldest.
+‌
+He added that others claim to date back to the 12th century but a lot of them have been rebuilt on the same site.
+Richard, who's now a bar manager and the fourth-generation of Coleman to work at the pub said: "Apart from a forced closure in 2004 (due to a serious fire which destroyed the thatched roof) the Blue Anchor Inn has traded almost continuously as a public house since 1380."
+‌
+According to the British Listed Buildings website , the Blue Anchor is said to "date from the 14th ce
+
+=== SOURCE: https://freepages.genealogy.rootsweb.com/~familyalbum/krucorny.htm FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.britishlistedbuildings.co.uk/wa-1926-pen-y-clawdd-court-crucorney FAILED The read operation timed out
+
+=== SOURCE: https://neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11122512&c=Crucorney&d=16&e=62&g=6496608&i=1001x1003x1032x1004&m=0&r=1&s=1428059783601&enc=1 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.ukcensusdata.com/crucorney-w05000796#sthash.G0Vk94wU.dpbs FAILED The read operation timed out
+
+=== SOURCE: https://www.britishlistedbuildings.co.uk/wa-1943-church-of-st-michael-crucorney#.VxAxxasn-4I FAILED skipped: www.britishlistedbuildings.co.uk keeps failing
+
+=== SOURCE: https://llanvihangelcourt.com/events/
+TITLE: Events - Llanvihangel Court
+(opened as https://www.llanvihangelcourt.com/events.html)
+Events - Llanvihangel Court
+Llanvihangel Court
+About
+Welcome
+History
+Visit
+Get in Touch
+Upcoming Events 2019
+We will post any upcoming events on this page and you can also look at, our open house dates on the visit page . Please check back soon!
+​PREVIOUS EVENTS
+2018
+10th - 15th August - Open House
+Discover the rich history of Llanvihangel Court on a guided tour and while away some time in the delightful gardens. See the visiting page for more details.
+9th June - Under Milk Wood
+11th-25th May - Open house
+2017
+9th & 10th December - Christmas Fair
+​18th August - Under Milk Wood (Theatr Silures)
+24th June - A Midsummer Night's Dream (The Handlebards)
+Under Milk Wood - This Saturday!
+Architectural Alterations by the Arnolds
+​During Nicholas Arnold's lifetime and his son John, several alterations and embellishments were made to the house, in addition to the building of the stables. Principal amongst these was the building of the Southern Annexe in about 1673, which contains the magnificent staircase made of yew wood.
+In addition a central doorway was introduced into the Hall in place of a previous side entry via a screened passage. Long mullioned windows with drip-stones, replaced the square Tudor ones on the North Front, all changes reflecting architectural trends at that time. As a consequence of the changes to the Great Hall, the space ceased to be the communal living space it had been, a typical development during this period.
+Into the present day
+Llanvihangel Court Llanvihangel Court has had numerous owners of the years, from Victorians who added eccentric add-ons such as Egyptian Rooms, to later owners such as the Bennetts who athe turn of the 20th Century restored the house to its Tudor appearance.
+There is of course much history beside the above and you can visit the house and gardens for a guided tour in the dates outlined on the Visiting page .
+
+=== SOURCE: https://www.landmarktrust.org.uk/our-landmarks/properties/Llwyn-Celyn-16170 FAILED HTTP Error 403: Forbidden
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.jim-shead.com/waterways/sdoc.php?wpage=PNRC0341
+https://www.crucorney.wales/community-council
+https://www.geograph.org.uk/photo/669359
+https://web.archive.org/web/20160424174909/http://www.landmarktrust.org.uk/our-landmarks/properties/Llwyn-Celyn-16170
+https://streetmap.co.uk/grid/332500_220600_120

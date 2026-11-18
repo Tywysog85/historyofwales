@@ -1,0 +1,107 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=10251
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+10251
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+21/07/1961
+Date of Amendment
+10/11/2021
+Name of Property
+University College of Wales Old College Building
+Address
+Location
+Unitary Authority
+Ceredigion
+Community
+Aberystwyth
+Town
+Locality
+Easting
+258069
+Northing
+281707
+Street Side
+NW
+Location
+Dominating the southern end of the town's seafront; railed and grassed forecourt to seaward side.
+Description
+Broad Class
+Education
+Period
+History
+The History of the Old College starts with “Castle House”, which was built by John Nash in 1794 for Uvedale Price as a picturesque villa, enlarged by E H Martineau in 1858. In 1864 the railway entrepreneur Tomas Savin purchased it with the intention of creating a hotel of unprecedented grandeur. To create this John Pollard Seddon (1827-1906) was commissioned as architect and George Jones of Aberystwyth supervised the building, which progressed at a remarkable speed. The Castle Hotel opened in June 1865 but financial troubles soon set in and it was put up for sale. Despite having cost £80,000 it was finally sold to a committee to form the University of Wales in March 1867 for £10,000. In April Seddon was commissioned to convert the hotel into a College; opened in October 1872. In July 1885 the building was severely damaged by fire; Seddon and partner John Coates Carter (1859-1927) repaired the College with builders Messrs S Belham and Co of London. In 1893 the Quadrangle was roofed. In 1894 Nash’s villa was demolished and replaced by a new central block by C A Ferguson of London who also built the science wing in 1896. The move up to Penglais Hill began in 1970s.
+Exterior
+Asymmetrical and irregularly planned High Victorian eclectic building, Gothic inspired but stylistically very individual. 2,3 and 4 - storey and basement ranges with taller connecting stair towers. Mainly dressed rubble masonry, greyer ashlar to Ferguson range. Steep pitch slate roofs with swept eaves; polygonal and cylindrical stone chimney stacks.
+Starting at the NE end; broad gable end with 5-light stepped lancet 3rd floor window over lobed tripartite bow window extended to left with rounded corner tower. Dwarf gallery parapet over metal frame windows with marble colonettes and various punched foil tracery heads. 3-bays set back to right with quatrefoil parapet and blind panelling to tall chimney stack. Advanced lower 2-storey bay with convex front to 1st floor and 5-light bow to ground floor, Gothic door to right; similar details to 2-bay range set back to right with steep attic gables and 2-storey bay windows, stepped out to ground floor. Front stepped back to right beyond canopied niche to angle; splayed end to right with foliage bracket cill. Clustered cylindrical stack links with Seddon room, oval shaped range derived from the apse of St Etienne at Caen; curved steep slate roof with end conical tourelles and machicolated cornice. Grouped lancets to 1st floor, ground floor windows set flat in arched recesses with punched plate tracery tympani. Polygonal stair turret and angle porch to right with pediment over entrance. 4-storey and basement 2 + 3 window gabled and heavily glazed 1896 block, taller to left; mostly square framed small-pane mullioned windows with varied detail. Triple lancet window to right gable end over lower 2-storey, 9-bay range at the SW end of the College; before the fire it had a timber framed 1st floor. Venetian window inspired tripartite glazing with continuous hoodmoulds, stepped cill to end window. This range is terminated at splayed SW end by Romantic Castle type cylindrical tower with triple conical roofs over machicolated cornice and 3 mosaic panels based upon designs by C F A Voysey, depicting Archimedes to centre, probably intended for a different academy.
+Irregular SW end to King Street side, with one curve sided triangle window, clustered chimney stack and gabled doorway. Splayed back to right with large circular structure (based upon a medieval chapter house?) with tall corbelled chimney stack. Steps back and forward to narrow 5-storey range with convex front and crenelated parapet; linked ogee recesses to 4th floor, 2nd and 3rd floors combined with heavily cusped windows - influence of late Spanish Gothic. Plain staircase range to right linking with 4-storey main entrance range with wide overhanging eaves to galleried top storey with cusped timber frame windows. Advanced lower floors canted forward at centre with quatrefoil parapet, similar banding below trefoil headed 3rd floor windows. 1st and ground floors dominated by exceptional triangular porte-cochere offset to right; tall S and E facing gables with parapet carried to the front on broad pier by lively castellated spirelet; shields in trefoil headed recesses to gables, sexpartite vault within, framed cinquefoil over tripartite entrance. 6 storey curving stair turret to right with crenelated parapet and ogee machicolation, tall 2-light bar tracery window to base with flanking canopied niches; similar 7-storey winding stair turret to right. Plainer 5-storey and attic gabled NE range stepped forward with cill bands, 2nd and 3rd floors combined in alternate bays. Modern structures adjoining at right hand end between Old College and Theological College.
+Interior
+Similarly eclectic interior focused on the long rectangular 3-storey Quad with part glazed barrel 6-bay roof and pendant bosses; galleried to 2nd floor on SE side and 1st floor on NW side, punched tracery to bracketed gallery fronts, splayed across the corners. Multi-corbelled minstrel's gallery to NE end; Gothic doors and windows; tripartite opening with marble piers to cantilevered imperial staircase with muscular newel posts.
+Below minstrel's gallery is a bronze statue on Gothic pedestal of Thomas Edward Ellis A S by Goscombe John (1903); unsigned similar statue to other end of Rt Hon Henry Austin, Baron Aberdare, first chancellor of the University College of Wales. Main imperial staircase lies to right of the main entrance, Gothic detail, quadripartite ribbed vault and tripartite screen to top. Later broad openwell staircase to SW, staircases and Quad reached off corridor which curves around the ''0'' plan Seddon Room opposite main entrance; rounded SE side and exterior of NW side, springers suggest that it was intended to have a vault now with modern acoustic ceiling; triple arched arcade to entrance side balanced by full height windows opposite with small rose windows flanked by trefoils to tympani.
+Splayed angles glazed to NW side and decoration to other side. French medieval style fireplace to either end with coned hoods, crenellated and dog tooth cornice and marble columns with fleur de lys capitals; iron canopy over grate to NE end.
+Reason for designation
+Listed for exceptional architectural and historic interest. The building was never completed to JP Seddon’s designs but remains a particularly important example of that style so loved by wealthy Victorian patrons and so imaginatively created by architects of the period. Group value with other listed items in King Street, New Promenade and Laura Place.
+Sources
+The Slave Trade and the British Empire: an audit of commemoration in Wales (https://gov.wales/slave-trade-and-british-empire-audit-commemoration-wales), Welsh Government, 2020
+A History of Wales, Davies, John, 2007
+Lord Aberdare and the Royal Niger Company, Chamberlain, M.E., 1966
+Coflein – Castle House, King St, Aberystwyth,
+D Ellis, "The College by the Sea", (1928) pp.29-46;,
+Lewis, "Born on a Perilous Rock", pp.171-181;,
+National Monuments Record.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://biography.wales/article/s-NICH-THO-1816
+TITLE: NICHOLAS, THOMAS (1816 - 1879), Congregational minister, theological college tutor, and historian | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-NICH-THO-1816.html)
+NICHOLAS, THOMAS (1816 - 1879), Congregational minister, theological college tutor, and historian | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+NICHOLAS, THOMAS (1816 - 1879), Congregational minister, theological college tutor, and historian
+Name: Thomas Nicholas
+Date of birth: 1816
+Date of death: 1879
+Gender: Male
+Occupation: Congregational minister, theological college tutor, and historian
+Area of activity: Education; History and Culture; Literature and Writing; Religion
+Author: William Llewelyn Davies
+Born 17 February 1816 at Troed-y-rhiw, near Trefgarn Chapel, Solva, Pembrokeshire, and educated at the Lancashire College, Manchester, and in Germany (M.A., Ph.D., Gottingen). He was Congregational minister at Stroud, Gloucestershire (1847), and, later, at Eignbrook, Hereford before he was appointed (1856) tutor in Biblical literature and mental and moral sciences at the Presbyterian College, Carmarthen.
+In 1863 he settled in London, and thereafter, with the aid of Sir Hugh Owen , the first lord Aberdare , the Rev. David Thomas , Stockwell, and others, he promoted a scheme for the furtherance of higher education in Wales, Nicholas becoming secretary of the movement which led eventually to the founding of the first University College in Wales at Aberystwyth in 1872; before that came about, however, Nicholas had disagreed with some of the promoters and had resigned (for details see Iwan Morgan in The College by the Sea , Aberystwyth, 1928, particularly 257-66).
+In the meantime he had been busy writing and publishing (a) Middle and High Class Schools, and University Education for Wales , 1863, a work which exerted considerable influence in Wales at the time; ( b ) Pedigree of the English People , 1868, and other editions - for particulars of the lawsuit which followed on the publication of this work see Iwan Morgan , op. cit., and NLW MS 3097E ; ( c ) Annals and Antiquities of the Counties and County Families of Wales , two vols. - the 1872 edition is still a useful source book; ( d ) History and Antiquities of the County of Glamorgan and its Families , 1874 - this is the Glamorgan portion of ( c ), separately published. He also produced, in 1860, an edition of Mathias Maurice , Social Religion Exemplify'd , whilst, in the autumn of 1878, he was editing for the press the English edition of Baedeker's London . Futher details of his career can be learnt from the Nicholas MSS. (now NLW MSS 3091-3106 ); note, e.g. a journal ( NLW MS 3091B ) kept by him in 1838 which includes notes on a preaching tour from Trefgarn to Liverpool and back undertaken by Nicholas and James Evan(s) (Caereinion, 1814 - 1842), and legal letters and papers, 1876-77 ( NLW MS 3106E ) relating to Lonsdale House School, Bridgwater, in which Nicholas was co-partner.
+He died, unmarried, at 156 Cromwell Road, London, 14 May, 1879, and was buried in Hammersmith cemetery ( Edwin Poole , The illustrated history and biography of Brecknockshire , 308).
+Author
+Sir William Llewelyn Davies , (1887 - 1952)
+Sources
+Oxford Dictionary of National Biography
+T. R. Roberts, Eminent Welshmen: a short biographical dictionary of Welshmen... from the earliest times to the present (1908)
+Y Geninen , 1901, 129
+Handlist of Manuscripts in the National Library of Wales , i, 266-7
+The Congregational Year Book , 1881
+The Homilist , 1877, 456 ff.
+and the sources mentioned in the article
+Additional Links
+VIAF: 3236643
+Wikidata: Q18735322
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC-RUU/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Davies, W. Ll., (1959). NICHOLAS, THOMAS (1816 - 1879), Congregational minister, theological college tutor, and historian. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-NICH-THO-1816
+Copy to Clipboard
+-->

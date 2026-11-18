@@ -1,0 +1,2 @@
+P = {11: ("The young party grew up in a Wales that wanted its own voice on the air. In the 1930s many in Wales asked for a Welsh broadcasting region, with programmes in both Welsh and English, and after a long campaign the Welsh Region began in 1937.[[cite:g14-bbc-medhurst]]",
+    "Tyfodd y blaid ifanc mewn Cymru a fynnai ei llais ei hun ar yr awyr. Yn y 1930au gofynnodd llawer yng Nghymru am ranbarth darlledu Cymreig, â rhaglenni yn Gymraeg ac yn Saesneg, ac wedi ymgyrch hir dechreuodd y Rhanbarth Cymreig yn 1937.[[cite:g14-bbc-medhurst]]")}

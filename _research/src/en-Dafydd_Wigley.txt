@@ -1,0 +1,104 @@
+=== SOURCE: https://peerages.historyofparliamentonline.org/people/2361
+TITLE: Peerages: Person - Dafydd Wynne Wigley
+Dafydd Wynne Wigley
+Dafydd Wynne Wigley
+.
+Beamish Person Id : 2361
+Wigley (Barony) in the Peerage of the United Kingdom
+Letters Patent
+Letters patent issued on 2011-01-19
+To Dafydd Wynne Wigley :
+Lord Wigley
+External identifiers
+Wikidata link: Q333600
+MNIS link: 547
+Rush Id link: 704
+All people
+
+=== SOURCE: https://api.parliament.uk/historic-hansard/people/mr-dafydd-wigley
+TITLE: Mr Dafydd Wigley (Hansard)
+(opened as https://api.parliament.uk/historic-hansard/people/mr-dafydd-wigley/index.html)
+Mr Dafydd Wigley (Hansard)
+Search Help
+HANSARD 1803–2005
+→
+People (W)
+Mr Dafydd Wigley
+April 1, 1943 -
+Constituencies
+Caernarvon February 28, 1974 - June 9, 1983
+Caernarfon June 9, 1983 - June 7, 2001
+Contributions
+First recorded, on March 18, 1974 ECONOMIC SITUATION Commons
+By year, 13169 in total:
+1974
+1975
+1976
+1977
+1978
+1979
+1980
+1981
+1982
+1983
+1984
+1985
+1986
+1987
+1988
+1989
+1990
+1991
+1992
+1993
+1994
+1995
+1996
+1997
+1998
+1999
+2000
+2001
+Last recorded, on May 11, 2001 After Clause 4 Commons
+Information presented on this page was prepared from the XML source files, together with information from the History of Parliament Trust, the work of Leigh Rayment and public sources. The means by which names are recognised means that errors may remain in the data presented.
+Noticed a typo? | Report other issues | © UK Parliament
+
+=== SOURCE: https://hansard.parliament.uk/lords/2011-01-24/debates/1101246000414/IntroductionLordWigley/ FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://hansard.parliament.uk/Lords/2011-01-27/debates/11012761000733/Tourism#contribution-11012761000210 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://hansard.parliament.uk/search/MemberContributions?memberId=547 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20111012143156/http://www.parliament.uk/biographies/dafydd-wigley/58064 FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://id.parliament.uk/udn2HMye FAILED The read operation timed out
+
+=== SOURCE: https://www.parliament.uk/biographies/commons/member/547 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.wales.ac.uk/newpages/EXTERNAL/E1413.asp FAILED HTTP Error 404: Not Found
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.bangor.ac.uk/news/full-ori.php.en?Id=599
+https://web.archive.org/web/20131101123230/http://www.bangor.ac.uk/news/full-ori.php.en?Id=599
+https://web.archive.org/web/20060925052850/http://www.wales.ac.uk/newpages/EXTERNAL/E1413.asp
+https://www.bangor.ac.uk/news/2023-12-11-actor-musician-and-politicians-to-be-honoured-at-bangor-universitys-winter
+https://www.bbc.co.uk/news/uk-wales-12259637
+https://www.bbc.co.uk/news/uk-wales-11795372
+https://news.bbc.co.uk/2/hi/uk_news/wales/7186636.stm
+https://news.bbc.co.uk/2/hi/events/wales_99/the_welsh_assembly/302460.stm
+https://www.bbc.com/news/uk-wales-12259637
+https://www.bbc.com/news/uk-wales-politics-61750588
+https://www.bbc.com/news/uk-wales-68187286
+https://www.bbc.com/news/uk-politics-31023166
+https://www.bbc.com/news/articles/c4gz11l7lero
+https://www.walesonline.co.uk/news/wales-news/wigleys-lords-appointment-nearly-three-1886881
+https://www.dailypost.co.uk/news/north-wales-news/university-honour-for-dafydd-wigley-2935409
+https://www.dailypost.co.uk/news/north-wales-news/dafydd-wigley-withdraws-lords-nomination-2777834
+https://www.dailypost.co.uk/business/business-news/dafydd-wigley-honoured-bangor-university-2828131
+https://www.thegazette.co.uk/Edinburgh/issue/26895/page/147
+https://id.oclc.org/worldcat/entity/E39PBJdWTpTCGGb33jPMmhmmVC
+https://openlibrary.org/works/OL502202A?mode=all
+https://opac.sbn.it/nome/SBTV023673
+https://www.theyworkforyou.com/peer/10635
+https://www.opensanctions.org/entities/Q333600
+https://www.ukwhoswho.com/view/article/oupww/whoswho/U39776

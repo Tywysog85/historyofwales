@@ -1,0 +1,227 @@
+=== SOURCE: https://coflein.gov.uk/en/site/32138/ FAILED HTTP Error 502: Bad Gateway
+
+=== SOURCE: https://members.parliament.uk/constituency/4500/location FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://lux.collections.yale.edu/view/place/e62cb5c2-8420-45dd-b6fd-ef7de34e7b06 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://news.bbc.co.uk/1/hi/wales/mid/3648967.stm
+TITLE: BBC NEWS | UK | Wales | Mid | Town curfew decision delayed
+(opened as http://news.bbc.co.uk/2/hi/uk_news/wales/mid_/3648967.stm)
+BBC NEWS | UK | Wales | Mid | Town curfew decision delayed
+Home
+News
+Sport
+Radio
+TV
+Weather
+Languages
+[an error occurred while processing this directive]
+Low graphics | Accessibility help
+One-Minute World News
+News services
+Your news when you want it
+News Front Page
+Africa
+Americas
+Asia-Pacific
+Europe
+Middle East
+South Asia
+UK
+England
+Northern Ireland
+Scotland
+Wales
+UK Politics
+Education
+Magazine
+Business
+Health
+Science & Environment
+Technology
+Entertainment
+Also in the news
+-----------------
+Video and Audio
+-----------------
+Programmes
+Have Your Say
+In Pictures
+Country Profiles
+Special Reports
+Election 2007
+-->
+RELATED BBC SITES
+SPORT
+WEATHER
+ON THIS DAY
+EDITORS' BLOG
+Last Updated: Thursday, 22 April, 2004, 09:03 GMT 10:03 UK
+E-mail this to a friend
+Printable version
+Town curfew decision delayed
+The town council is looking at an old byelaw to bring in a curfew
+Youngsters in a small town in Powys could soon face a night time curfew under an ancient bye-law after complaints about rowdy behaviour.
+However, Presteigne town council will have to wait until at least next month before it knows whether it can go ahead with the proposal.
+Meeting on Wednesday night, members were told a new official was looking at the application.
+Some in the town say a curfew is unnecessary.
+Town mayor Peggy Fraser-Scott said of the bad behaviour: "A lot of it is very petty but some of it is malicious.
+"We feel we should nip it in the bud."
+The town mayor says the rowdy behaviour must be 'nipped in the bud'
+Youngsters using skateboards and rollerblades on the town streets after dark is also part of the problem.
+But newsagent Maureen Beers thought the issue has been exaggerated.
+"I don't get any vandalism in the shop or petty thieving," she said.
+"You get a bit of noise outside in the street but I don't think it's a big problem."
+Mrs Fraser-Scott said the town council asked Powys council's legal department to look at the issue.
+They were told on Wednesday that a new official has been appointed who will look into the request, but she is currently inundated with work.
+Members hope to have an answer at their next meeting in May.
+E-mail this to a friend
+Printable version
+Mid Wales
+Find out more about what is going on across the region
+SEE ALSO:
+Skateboarders could face curfew
+24 Mar 04
+|
+Mid
+Curfew targets disruptive youths
+19 Apr 04
+|
+Wear
+Teenage curfew 'reduced disorder'
+19 Apr 04
+|
+Cumbria
+RELATED INTERNET LINKS:
+Presteigne Town Council
+The BBC is not responsible for the content of external internet sites
+TOP MID WALES STORIES
+Gypsy family is allowed to stay
+Woman killed in motorcycle crash
+Chilean honour for bells clergy
+PRODUCTS AND SERVICES
+E-mail news
+Mobiles
+Alerts
+News feeds
+Podcasts
+News Front Page
+|
+Africa
+|
+Americas
+|
+Asia-Pacific
+|
+Europe
+|
+Middle East
+|
+South Asia
+UK
+|
+Business
+|
+Entertainment
+|
+Science/Nature
+|
+Technology
+|
+Health
+Have Your Say
+|
+In Pictures
+|
+Week at a Glance
+|
+Country Profiles
+|
+In Depth
+|
+Programmes
+BBC Copyright Notice
+MMIX
+Back to top ^^
+Help
+Privacy and cookies policy
+News sources
+About the BBC
+Contact us
+
+=== SOURCE: https://www.bbc.co.uk/wales/mid/sites/presteigne/pages/keith_parker.shtml FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20050526190542/http://www.bbc.co.uk/wales/mid/sites/presteigne/pages/keith_parker.shtml FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.sheepmusic.info/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.applegate.co.uk/indexes/towns/all-presteigne.htm
+TITLE: Businessmagnet acquires Applegate.co.uk | Businessmagnet
+(opened as https://www.businessmagnet.co.uk/businessmagnet-acquires-applegate.htm)
+Businessmagnet acquires Applegate.co.uk | Businessmagnet
+Businessmagnet acquires Applegate.co.uk domain
+Expanding our UK B2B marketplace reach
+Stevenage, UK -
+19 September 2025: Businessmagnet, one of the UK's leading B2B search and supplier discovery platforms, has acquired the domain Applegate.co.uk. The purchase strengthens Businessmagnet's position as a trusted destination for professionals seeking industrial products, services, and suppliers across the UK.
+The acquisition of Applegate.co.uk will allow Businessmagnet to preserve and enhance well-established discovery paths for buyers while offering suppliers broader visibility and higher-intent traffic.
+"Bringing Applegate.co.uk under the Businessmagnet umbrella advances our mission to make industrial sourcing faster, clearer, and more reliable for UK businesses." said Daniel French, Co-Founder. "We're investing in a seamless transition so users who have historically relied on Applegate can benefit from Businessmagnet's
+modern search experience and vetted supplier network."
+What users and suppliers can expect
+Continuity of access: Visitors to Applegate.co.uk will be guided to relevant categories and supplier listings on Businessmagnet.
+Improved discovery: Enhanced search, richer content, and streamlined quote requests help buyers make decisions with confidence.
+Broader reach for suppliers: Existing and new suppliers benefit from consolidated demand and improved lead quality.
+Businessmagnet will continue optimising mapped landing pages to ensure minimal disruption and long-term SEO value for industry categories and supplier profiles.
+For Applegate advertisers: how to re-enable your advertising on Businessmagnet
+Whether you previously advertised on Applegate or you're returning to Businessmagnet, getting your listings live is quick:
+Find or claim your company profile
+Using the search bar at the top of this page, select 'company' in the drop-down and search for your company name. Click your company name in the suggested search result list.
+If a profile already exists and there is a registered controller: In the update this page section of the profile click
+Log In
+If a profile already exists and there is not a registered controller: In the Is This Your Business section of the profile click +Register Here and follow the instructions to take control of the profile.
+If you can't find your company listed, click on
+Register Here to create a new profile.
+Refresh your listings
+Once logged in you can add categories, keywords, your company logo, company description, opening hours, payment methods and a product image to maximise visibility.
+Choose your advertising plan
+Pick from flexible packages designed for different goals.
+You can start with a monthly payment plan and upgrade anytime.
+Verify & go live
+Confirm your company details, service areas, and contact settings.
+Publish to activate your placements across relevant categories. Our editorial team will cross reference your profile, and confirm once approved and live on the platform.
+Need help?
+If you're an existing or returning advertiser, give our friendly team a call on
+0870 350 7767 to review migration options, pricing, and bundle offers. You can also
+Schedule a call where we will call you back.
+Our onboarding specialists will assist best practices for categories, keywords, and visibility settings.
+You can also
+Compare Our Packages
+or visit our
+Advertising Configurator
+here.
+Tips to maximise performance
+Complete your profile (logo, description, product image, certifications). Our algorithm further promotes profiles with additional content.
+Target the right categories and add precise keywords buyers actually search.
+
+=== SOURCE: https://www.smr.herefordshire.gov.uk/post-medieval/railways/king_prest.htm FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.kington.org.uk/site/Kington/history.asp FAILED HTTP Error 404: Not Found
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://history.powys.org.uk/history/prest/morgan1.html
+https://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11127696&c=LD8+2HD&d=16&e=62&g=6491224&i=1001x1003x1032x1004&m=0&r=0&s=1446383009458&enc=1
+https://maps.google.com/maps/ms?ie=UTF8&hl=en&t=k&msa=0&msid=106041594637890717105.00044e978df6f588355fe&ll=52.246827,-2.973518&spn=0.068421,0.179901&z=13
+https://web.archive.org/web/20061209235930/http://www.kington.org.uk/site/Kington/history.asp
+https://www.geograph.org.uk/photo/98030
+https://web.archive.org/web/20070415161957/http://www.applegate.co.uk/indexes/towns/all-presteigne.htm
+https://www.telegraph.co.uk/motoring/main.jhtml?xml=/motoring/2006/04/29/mnbatt29.xml
+https://www.nomisweb.co.uk/reports/localarea?compare=K05000005
+https://web.archive.org/web/20160304205217/http://www.neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11127696&c=LD8+2HD&d=16&e=62&g=6491224&i=1001x1003x1032x1004&m=0&r=0&s=1446383009458&enc=1
+https://web.archive.org/web/20060716145631/http://www.telegraph.co.uk/motoring/main.jhtml?xml=/motoring/2006/04/29/mnbatt29.xml
+https://ukfree.tv/transmitters/tv/Presteigne
+https://www.britishpapers.co.uk/wales/county-times/
+https://www.britishpapers.co.uk/wales/brecon-radnor-express/
+https://www.nli.org.il/en/authorities/987009294045905171
+https://www.presteignefestival.com/
+https://www.judgeslodging.org.uk/
+https://www.presteigne.org.uk/
+https://streetmap.co.uk/grid/331500_264500_120

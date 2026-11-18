@@ -1,0 +1,3 @@
+=== SOURCE: https://www.cbc.ca/news/canada/british-columbia/deck-the-halls-christmas-song-began-as-competitive-welsh-new-year-s-eve-drinking-song-1.2878170 FAILED The read operation timed out
+
+=== SOURCE: https://balladindex.org/Ballads/FSWB382A.html FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>

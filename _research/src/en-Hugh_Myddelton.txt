@@ -1,0 +1,92 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/19683 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: http://www.historyofparliamentonline.org/volume/1604-1629/member/myddelton-hugh-1560-1631 FAILED HTTP Error 401: Unauthorized
+
+=== SOURCE: https://biography.wales/article/s3-MYDD-ELT-1207 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.oxforddnb.com/help/subscribe#public FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.histparl.ac.uk/volume/1604-1629/member/myddelton-hugh-1560-1631 FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.histparl.ac.uk'. (_ssl.c:1081)>
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F19683 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://lux.collections.yale.edu/view/person/bd9e4558-8b8e-4500-abb1-c4b30ff659cf FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.scienceandsociety.co.uk/results.asp?image=10198877&wwwflag=2&imagepos=4
+TITLE: 
+(opened as https://www.scienceandsociety.co.uk/preview.asp?image=10198877&wwwflag=2&imagepos=4)
+{{ screenReaderAnnouncement }}
+Customize your license by selecting usage options below. The price will update automatically based on your selections.
+If you cannot find your use, please use the item request form to receive a quote.
+Item ID:
+{{ itemId }}
+Media Type:
+{{ mediaType }}
+Need Help?
+For assistance with license calculations or custom requirements:
+Call: (+44) (0) 20 7942 4400
+Email: picture.library@sciencemuseum.ac.uk
+View License Terms
+
+=== SOURCE: https://home.clara.net/wfha/wales/tallis/descr/denbigh.htm FAILED <urlopen error [Errno 111] Connection refused>
+
+=== SOURCE: https://www.waterhistory.org/histories/london/
+TITLE: WaterHistory.org
+WaterHistory.org
+Water-related Infrastructure in Medieval London Water-related Infrastructure in Medieval London Click Here for a
+PDF (printer friendly) version ABSTRACT: There were elements of London's historic water and wastewater system which were
+very innovative. In the area of water supply two innovations stand out: (1) the contribution of
+private capital and enterprise to the construction and operation of major projects and (2) the use of
+water-wheels under London Bridge to power pumps and lift water for municipal and commercial use. The
+major disadvantage of the water supply system was its over-dependence on wood and lead. These
+construction materials made it an early victim of the Great Fire of 1666. In the area of wastewater
+and pollution control, a key innovation was the enactment of creative laws which attempted to improve
+sanitation and control the flow of pollutants. Unfortunately there was not a distinct separation
+between water and wastewater systems. This led to serious contamination of some London's water supply
+sources. INTRODUCTION The Great Fire of 1666 was reported to have started in a dark, narrow lane in the older section of the
+city near London Bridge. It spread much more quickly than city officials were capable of controlling.
+Early impressions of the fire were not always accurate. Samuel Pepys in his famous diary writes that he
+was awaken by a maid-servant who informed him of a fire in the city. He got out of bed and went to a window
+to inspect the scene. Convincing himself that the fire was not a threat, he returned to bed. Pepys'
+impression of the Great Fire was soon to change. For students of London's infrastructure, the Great Fire represents a significant benchmark. The destruction
+inflicted by the inferno was so complete that few of the secular buildings in the older section survived. Not
+only did the fire cause destruction to buildings but it also destroyed much of the city's infrastructure. A
+major fire is always a significant test for water systems, but in an era of wood and lead pipes, wood water-wheels,
+wood engines, wood pumps, and lead-lined cisterns, it was also a threat to the integrity of water structures.
+Because the destruction caused by the Great Fire was so devastating, it represents a convenient ending point for
+a survey of London's historic water-related infrastructure. To help understand London's water-based systems, this paper will examine: (1) the general evolution of the
+culinary and wastewater systems; (2) the impact the various systems had on daily life; (3) the operation and
+maintenance problems of the systems; and (4) the general technological advances which were made. SOURCES OF INFORMATION A variety of first-hand written material concerning water-related utilities and general living conditions in
+London is available. Unlike ancient Rome, however, there is not a great deal of archeological evidence on which
+to draw ( Grimes , 1968). Few medieval secular buildings in London have survived
+to the present. The Great Fire cleared much of the city and prepared it for rebuilding in brick and stone by Sir
+Christopher Wren and others ( Dorn and Mark , 1981). In addition, many of the
+buildings which survived the fire did not survive the drastic reconstructions of the nineteenth century. For
+example, London Bridge was torn down in 1831. Because of the dearth of structural remains, written records provide the key source of information.
+City, company, and other records provide remarkable insights into the period. These records have been
+exhaustively reviewed by such specialty historians as Home (1931),
+Rudden (1985), Sabine (1937),
+and Bell (1951) and this paper relies heavily on their work. The most famous first-hand account of life in mid-seventeenth century is provided by Samuel Pepys.
+His lengthy diary, which was written in shorthand, contains detailed descriptions of the life of a man
+in his 20's and 30's engaged in important public service. Pepys was a high-level bureaucrat in the
+English government who witnessed the chief events of his day including major changes in government, a
+devastating outbreak of the plague, the Great Fire, and a war with Holland. Luckily for us, Pepys was
+observant and articulate. His account of the Great Fire is one of the most poignant pieces in the
+English language. Figure 1. Samuel Pepys was 33 when he sat for this portrait in 1666, the year of the Great Fire (National Portrait Gallery, London). Figure 2. An engraving depicts a heavily wrapped Pepys slealthy making his way through London streets during the Great Plague of 1665. (Granger Collection). Pepys in his diary was brutally honest and bares his shortcomings for all to see. Because of his
+remarkable candor, an irresistible air of bedroom farce clings to him. He describes his marital infidelities
+in a strange jumble of languages that deceives no one. Describing one dalliance, he wrote: "had mon
+plaisir avec elle." But his personal behavior should not detract from his contrib
+
+=== SOURCE: https://www.fotolibra.com/gallery/848369/monument-to-myddelton-great-amwell/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.shelford.org/walks/newriver.pdf
+https://web.archive.org/web/20120404132808/http://www.fotolibra.com/gallery/848369/monument-to-myddelton-great-amwell/
+https://web.archive.org/web/20120425083751/http://msla.co.uk/Sir_Hugh_Myddelton.pdf
+https://data.bibliotheken.nl/id/thes/p302297898
+https://www.britannica.com/biography/Sir-Hugh-Myddelton-1st-Baronet
+https://id.oclc.org/worldcat/entity/E39PBJmtCppJKV6VCtmxwWPbBP
+https://www.deutsche-digitale-bibliothek.de/person/gnd/124200664
+https://www.deutsche-biographie.de/124200664.html?language=en
+https://wikipedialibrary.wmflabs.org/partners/88/
+https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ntk20251273243&CON_LNG=ENG

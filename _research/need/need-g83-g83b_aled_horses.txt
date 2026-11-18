@@ -1,0 +1,4 @@
+=== SOURCE: https://bywgraffiadur.cymru/pdf/c-TUDU-ALE-1480.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://archive.org/advancedsearch.php?q=title%3A%28gwaith+tudur+aled%29&fl%5B%5D=identifier&rows=10&output=json
+{"responseHeader":{"status":0,"QTime":216,"params":{"query":"title:(gwaith tudur aled)","qin":"title:(gwaith tudur aled)","fields":"identifier","wt":"json","rows":10,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}

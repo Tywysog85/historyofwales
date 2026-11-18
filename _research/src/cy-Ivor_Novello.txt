@@ -1,0 +1,165 @@
+=== SOURCE: https://bywgraffiadur.cymru/article/c2-NOVE-IVO-1893 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://doi.org/10.1093/ref:odnb/35264 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://libris.kb.se/auth/228305
+TITLE: Ivor Novello, 1893-1951 | Libris
+(opened as https://libris.kb.se/mkz13lt50bznm67)
+På den här sidan
+Nationalitet/verksamhetsland Storbritannien Identifikator ISNI 0000 0000 8136 1238
+Fler detaljer
+Relaterat
+svg]:transition-transform hover:[&>svg]:translate-x-1 svelte-1jkp80">Författare/upphov: Ivor Novello (2+ träffar )
+Ivor Novello , 1893-1951 ( Kompositör )
+S. S. Wilson , 1887-1970 ( Översättare )
+David Slattery-Christy , 1959-
+Ivor Novello , 1893-1951
+Ivor Novello ( Kompositör )
+Ivor Novello ( Kompositör )
+Ivor Novello ( Kompositör )
+Ivor Novello , 1898-1951 ( Kompositör )
+Visa fler (+2)
+Ivor Novello , 1898-1951 ( Kompositör )
+Visa fler (+2)
+svg]:transition-transform hover:[&>svg]:translate-x-1 svelte-1jkp80">Ämne: Ivor Novello (8 träffar )
+Michael Williams , 1971-
+Walter James Macqueen-Pope , 1888-1960
+Sandy Wilson , 1924-
+Paul Webb , 1959-
+James Harding
+Peter Noble
+Peter Noble , 1917-
+David Slattery-Christy , 1959-
+Ivor Novello , 1893-1951
+Detaljer
+kontrollnummer 228305
+Resursens ID / Permalänk: https://libris.kb.se/mkz13lt50bznm67#it
+Ladda ner metadata: JSON-LD (öppnas i nytt fönster) · Turtle (öppnas i nytt fönster) · RDF/XML (öppnas i nytt fönster)
+Visa metadata i
+Libris katalogisering (öppnas i nytt fönster)
+ⓘ Licensvillkor (öppnas i nytt fönster)
+
+=== SOURCE: https://ask.bibsys.no/ask/action/result?cmd=&kilde=biblio&cql=bs.autid+%3D+99030642&feltselect=bs.autid FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://nla.gov.au/anbd.aut-an35392520
+TITLE: Making sure you're not a bot!
+(opened as https://trove.nla.gov.au/search/category/people?keyword=entityId%3A%22anbd.aut-an35392520%22)
+Making sure you're not a bot!
+Loading...
+Anubis could not load its JavaScript. The server may be overloaded. Please reload the page to try again.
+You are seeing this because the administrator of this website has set up Anubis to protect the server against the scourge of AI companies aggressively scraping websites. This can and does cause downtime for the websites, which makes their resources inaccessible for everyone.
+Anubis is a compromise. Anubis uses a Proof-of-Work scheme in the vein of Hashcash, a proposed proof-of-work scheme for reducing email spam. The idea is that at individual scales the additional load is ignorable, but at mass scraper levels it adds up and makes scraping much more expensive.
+Ultimately, this is a placeholder solution so that more time can be spent on fingerprinting and identifying headless browsers (EG: via how they do font rendering) so that the challenge proof of work page doesn't need to be presented to users that are much more likely to be legitimate.
+Please note that Anubis requires the use of modern JavaScript features that plugins like JShelter will disable. Please disable JShelter or other such plugins for this domain.
+
+=== SOURCE: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=pna2012692394&CON_LNG=ENG
+TITLE: AUT - Full View of Record
+AUT - Full View of Record
+Databases of the National Library CR
+Base: AUT
+Logout
+|
+Login
+|
+Databases
+|
+Partial bases
+|
+Preferences
+|
+Feedback
+|
+Help
+Search / Browse
+|
+Results list
+|
+Previous searches
+|
+My e-Shelf
+|
+History
+|
+Add to Basket
+|
+Save / Mail
+AUT - Full View of Record
+Choose format:
+Standard
+--
+MARC
+--
+Name tags
+Record 1 out of 1
+Control no.
+pna2012692394
+Heading
+Novello, Ivor, 1893-1951
+Seen from
+Skutečné jméno: Davies, David Ivor, 1893-1951
+Biogr./Hist. data
+Velšský skladatel, textař, libretista a herec.
+Source
+My secret heart (CD)
+LC (Names), cit. 3. 4. 2012
+www(Wikipedia, the free encyclopedia), cit. 3. 4. 2012
+More info
+Wikipedie (Ivor Novello)
+Wikidata
+ISNI
+Permalink
+http://aleph.nkp.cz/F/?func=direct&doc_number=000692394&local_base=AUT
+System no.
+000692394
+More info:
+© 2015 Ex Libris
+The National Library of the Czech Republic makes its databases available as open data under the CC0 license
+
+=== SOURCE: https://catalogo.bne.es/uhtbin/authoritybrowse.cgi?action=display&authority_id=XX1168072 FAILED HTTP Error 404: 
+
+=== SOURCE: https://www.jdwetherspoon.com/pub-histories/the-ivor-davies-cardiff/
+TITLE: The Ivor Davies - J D Wetherspoon
+Pub history
+The Ivor Davies
+This is named after the actor, songwriter and composer known as Ivor Novello. He was born Ivor Davies, in 1893, at 95 Cowbridge Road East, where a plaque bears the inscription: This boy became a Ruritanian King, who gave his people dreams and songs to sing.
+243–249 Cowbridge Road East, Cardiff, CF11 9AN
+This is named after the actor, songwriter and composer known as Ivor Novello. He was born Ivor Davies, in 1893, at 95 Cowbridge Road East, where a plaque bears the inscription: This boy became a Ruritanian King, who gave his people dreams and songs to sing.
+Framed collection of photographs of Ivor Davies and his family.
+Top: An early movie, Carnival. Left: above, baby Ivor with “mam”, below, parents, “Mam” and “Dave” in 1928.
+Above: Ivor starring in The Rat, 1925.
+Framed photographs and text about two Cardiff-born cultural and political figures.
+The text reads: Sir William Goscombe John was born in what is now Gray Street, off Llandaff Road, in 1860, and attended Canton National School.
+His many works in Cardiff include the statues of St David, in the city hall, and Joyance, in thompson’s Park. In 1911, John was knighted for services to Welsh culture, and received the Freedom of the City of Cardiff in 1936.
+George Thomas was elected for Cardiff Central in 1946, later becoming Secretary for Wales, and Viscount Tonypandy. He is best remembered as Speaker of the House of Commons, and his cry of “Order! Order!”
+Top: Sir William Goscombe John, 1936
+Above: left, “Joyance” in Thompson’s Park, right, John in 1899.
+Right: George Thomas.
+Framed prints and text about chronicling the development of the small rural settlement of Canton.
+The text reads: Until the 1830s, canton was a small rural settlement of around fifty houses, home to some 200 people. Most of them worked on the land.
+Forty years later, the population had risen to 10,000 and by the end of the 19th century is had reached 40,000. This was almost entirely due to the development of Cardiff as Britain’s largest coal port , a process begun by the 2nd Marquis of Bute, who has been described as “the Father of Modern Cardiff”.
+Cardiff expanded at an enormous pace, absorbing Canton and other nearby settlements. The arrival of the railway, and the setting up of cheap municipal transport services, all contributed to the development of the Canton area.
+In 1875, Canton became part of the Borough of Cardiff, although by this time the area was virtually a town itself. It had a market, the County Police headquarters, and two major employers – the railway depot and the paper mill. It also had three schools, founded by some of its several places of worship.
+Canton’s first school was the 1856 National School on Leckwith Road, whilst the earliest place of worship was the Welsh-language Llandaff Road Baptist Church which opened three years earlier.
+Top: right, The 2nd Maquis of Bute, left, Coal Port,
+Left: The old days – a rural scene.
+Framed drawings and text about various early residents of Canton.
+The text reads: One of the grandest of Canton’s houses, Preswylfa was built in 1867 for the coal magnate Lewis Davis. The house was bought in 1870 by Charles Thompson, head of the
+Spiller flour business.
+According to the Earl of Plymouth, the Thompson family did “more in the way of generous benefaction than probably any other family in South Wales”.
+Charles’ son, James, left money to buy University College a sports ground off Llandaff Road, and to fund a convalescent home for “Tired Mothers and Sick Children”.
+His brothers Charles and Herbert helped buy Llandaff Fields for public recreation, while Charles gave his garden to the people of Cardiff as Thompson’s Park.
+Top: Preswylfa.
+Above: Lewis Davis.
+Left, Above, Charles Thompson (Junior), below, Herbert Thompson.
+Framed drawings and text about Llandaff Cathedral.
+The text reads: Llandaff Cathedral served as the Parish Church for Canton until 1855. In that year, the Church of St John the Evangelist was constructed, although the building was not completed until1871. St John’s was designed by John Pritchard, the architect who restored and partially rebuilt the Cathedral.
+A church founded by St Teilo stood in Llandaff from the 6th century. The present building was begun 600 years later by Bishop urban. Construction finished in the 1400s. After King Henry VIII closed the monasteries, the Cathedral fell into disrepair.
+Pritchard’s restoration work was undone in World War II. Another major rebuilding followed, which added what many consider the Cathedral’s crowning glory – Jacob Epstein’s figure Christ in Majesty.
+Top: Llandaff Cathedral, 1770
+Right: The restored Cathedral, 1861
+Left: top, Christ in Majesty, below, St John’s Church.
+External photograph of the building – main entrance.
+The pub’s sign, featuring an illustration of Ivor Davies.
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/

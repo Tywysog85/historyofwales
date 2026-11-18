@@ -1,0 +1,192 @@
+=== SOURCE: https://bywgraffiadur.cymru/article/c8-DAVI-WAT-1924
+TITLE: DAVIES, DONALD WATTS (1924-2000), arloeswr cyfrifiadureg ddigidol, ac arloeswr y dull o drosglwyddo data bob yn damaid (packet switching) | Y Bywgraffiadur Cymreig
+(opened as https://bywgraffiadur.cymru/article/c8-DAVI-WAT-1924.html)
+DAVIES, DONALD WATTS (1924-2000), arloeswr cyfrifiadureg ddigidol, ac arloeswr y dull o drosglwyddo data bob yn damaid (packet switching) | Y Bywgraffiadur Cymreig
+Dolen -->
+Argraffu
+Cyfeirnodi
+DAVIES, DONALD WATTS (1924-2000), arloeswr cyfrifiadureg ddigidol, ac arloeswr y dull o drosglwyddo data bob yn damaid (packet switching)
+Enw: Donald Watts Davies
+Dyddiad geni: 1924
+Dyddiad marw: 2000
+Rhyw: Gwryw
+Galwedigaeth: arloeswr cyfrifiadureg ddigidol, ac arloeswr y dull o drosglwyddo data bob yn damaid (packet switching)
+Maes gweithgaredd: Gwyddoniaeth a Mathemateg
+Awdur: Mary Auronwy James
+Ganed Donald Davies (a'i chwaer efaill, Marion Ivey) ar 7 Mehefin 1924 yn Nhreorci, Cwm Rhondda, Morgannwg, yn fab i John Davies (clerc mewn pwll glo a fu farw Gorffennaf 1925), a Hilda (ganed Stebbens), o Portsmouth. Dychwelodd y fam weddw a'i phlant ifainc i Portsmouth. Aeth Donald i'r Portsmouth Boys' Southern Secondary School; mudodd yr ysgol i Brockenhurst yn 1939. Yng Ngholeg Gwyddoniaeth a Thechnoleg Ymerodrol Llundain (Imperial College of Science and Technology, London), ac yn Aelod Cyswllt o'r Royal College of Science (ARCS) enillodd radd BSc (Ffiseg, anrhydedd dosbarth 1af) yn 1943.
+Yna dechreuodd ar ei gyfnod o Wasanaeth Cenedlaethol a phenodwyd ef i weithio ar y bom atomig o dan (Syr) Rudolf E. Peierls yn Birmingham. Ei arolygwr oedd y drwg-enwog Klaus Fuchs, a golygai gofynion ei waith iddo weithio yn safle'r Imperial Chemical Industries (ICI) yn Billingham, lle'r oeddynt yn datblygu cyfarpar i wahanu 235U. Ar ddiwedd y rhyfel defnyddiodd y flwyddyn oedd yn weddill o'i Ysgoloriaeth Wladol i gael gradd BSc mewn Mathemateg (dosbarth 1af) yn 1947 cyn derbyn cymorthdal gan yr Adran Ymchwil Gwyddonol a Diwidiannol (DSIR) i weithio yn y Labordy Ffisegol Cenedlaethol (NPL) ar gynllunio a defnyddio cyfrifiadur electronig arbrofol ACE. Gwnaeth lawer o gyfraniadau i'r gwaith, yn arbennig ddarnau electrobeiriannol ar gyfer mewnosod ac allbynnu trwy ddefnyddio cardiau tyllog Hollerith.
+Yn 1954 derbyniodd Gymrodoriaeth Harkness i astudio yn Unol Daleithiau America. Yn anffodus dewisodd fynd i Sefydliad Technolegol Massachusetts/(MIT), lle y darganfu na châi ymgymryd â gwaith cyfrifiadurol cyfrinachol, felly aeth i India ar ran y Cenhedloedd Unedig i ymchwilio i gais gan Sefydliad Ystadegol India am gyllid i brynu offer gan Undeb y Gweriniaethau Sofiet Sosialaidd (USSR). Dychwelodd yn 1955 i'r Labordy Ffisegol Cenedlaethol (NPL) i gynllunio a gwneud cryotronau, sef darnau switsio a ddefnyddia'r nodwedd o dra-dargludedd i wneud cyfrifiaduron cyflym iawn, ond methwyd â goresgyn y problemau peirianegol. Disgwylid iddo hefyd arwain tîm bach yn datblygu rhaglenni i gyfieithu Rwseg, ond nid oedd bryd hynny beiriant a allai ddarllen testun geiriol, a gwelwyd ei bod yn ddrutach mewnosod y gwreiddiol na'i gyfieithu'n uniongyrchol.
+Yn y 1960au dechreuwyd gwasanaeth o osod cyfrifiaduron mawr i nifer o ddefnyddwyr rannu amser ar-lein. Sylwodd nad oedd yr amserau afreolaidd a gymerai'r negeseuon rhwng y dyfnyddiwr a'r peiriant yn cyd-fynd â chylchedau switsiedig o ystod penodedig y rhwydwaith teleffôn a gludai'r data. Ystyriai ef mai'r math o rwydwaith a oedd ei angen oedd un a drafodai'r deunydd a drosglwyddid fel cyfres o negeseuon byr. Galwodd hyn yn 'gyfnewid pacedi' (packet switching) a pharhawyd â gwaith arloesol yn y maes hwn yn NPL am ddeng mlynedd.
+Tua 1975 trodd ei sylw at y defnydd ymarferol o gryptograffeg i ddiogelu gwybodaeth ar gyfrifiaduron. Paratôdd y cynllun diogelwch sylfaenol, a bu'n ymwneud â modiwlau a allai wrthsefyll ymyrraeth wrth gadw a throsglwyddo'r nodau cryptograffig. Rhwng popeth gwnaeth gyfraniad sylweddol at fecaneiddio prosesau meddwl cysylltiedig â chyfieithu, derbyn ymateb, adnabod llais, damcaniaeth dysgu, adnabod patrymau, seiberneteg, a rhesymu awtomatig. Cofir ef yn bennaf am y syniad syml ac, ymhen hir a hwyr, rymus o drosglwyddo gwybodaeth yn bacedi, y paratowyd cynllun eithaf cyflawn ohono'n gynnar iawn ganddo ef a'i gydweithwyr. Ymddeolodd o'r gwasanaeth sifil gwyddonol yn 1984. Am y pymtheng mlynedd nesaf bu'n gynghorydd cynlluniau dyfeisiau diogelu i ddiwydiannau ariannol a'r cyfryngau.
+Yn 1969 cyflwynodd gwrs o naw darlith teirawr yr un yn Siapan, a derbyniodd y John Player Award gan Gymdeithas Gyfrifiadurol Prydain am ei waith ar y prosiect hwn. Derbyniodd lawer o wobrau ac anrhydeddau, gan gynnwys Gwobr Syr John Lubbock mewn Mathemateg (1946), John von Neumann Society's Award, Budapest (1985), ei ethol yn Gymrodor Hyglod Cymdeithas Cyfrifiadurol Prydain (1975), a Dsc er Anrhydedd (Salford, 1989). Penodwyd ef yn CBE yn 1983 a'i ethol yn Gymrawd o'r Gymdeithas Frenhinol yn 1987.
+Cyhoeddodd Digital Techniques (1963); gyda Derek Barber, Communication Networks for Computers (1973) a ddaeth yn glasur; gyda Barber, Price a Solomonides, Computer Networks and their Protocols (1979), a oedd yn gyfraniad pwysig iawn yn y maes hwn; Security for Computer Networks (1984; 1989); a llyfrau eraill a phapu
+
+=== SOURCE: https://doi.org/10.1093/ref:odnb/74127 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://wbo.llgc.org.uk/cy/c8-DAVI-WAT-1924.html
+TITLE: DAVIES, DONALD WATTS (1924-2000), arloeswr cyfrifiadureg ddigidol, ac arloeswr y dull o drosglwyddo data bob yn damaid (packet switching) | Y Bywgraffiadur Cymreig
+(opened as https://bywgraffiadur.cymru/article/c8-DAVI-WAT-1924.html)
+DAVIES, DONALD WATTS (1924-2000), arloeswr cyfrifiadureg ddigidol, ac arloeswr y dull o drosglwyddo data bob yn damaid (packet switching) | Y Bywgraffiadur Cymreig
+Dolen -->
+Argraffu
+Cyfeirnodi
+DAVIES, DONALD WATTS (1924-2000), arloeswr cyfrifiadureg ddigidol, ac arloeswr y dull o drosglwyddo data bob yn damaid (packet switching)
+Enw: Donald Watts Davies
+Dyddiad geni: 1924
+Dyddiad marw: 2000
+Rhyw: Gwryw
+Galwedigaeth: arloeswr cyfrifiadureg ddigidol, ac arloeswr y dull o drosglwyddo data bob yn damaid (packet switching)
+Maes gweithgaredd: Gwyddoniaeth a Mathemateg
+Awdur: Mary Auronwy James
+Ganed Donald Davies (a'i chwaer efaill, Marion Ivey) ar 7 Mehefin 1924 yn Nhreorci, Cwm Rhondda, Morgannwg, yn fab i John Davies (clerc mewn pwll glo a fu farw Gorffennaf 1925), a Hilda (ganed Stebbens), o Portsmouth. Dychwelodd y fam weddw a'i phlant ifainc i Portsmouth. Aeth Donald i'r Portsmouth Boys' Southern Secondary School; mudodd yr ysgol i Brockenhurst yn 1939. Yng Ngholeg Gwyddoniaeth a Thechnoleg Ymerodrol Llundain (Imperial College of Science and Technology, London), ac yn Aelod Cyswllt o'r Royal College of Science (ARCS) enillodd radd BSc (Ffiseg, anrhydedd dosbarth 1af) yn 1943.
+Yna dechreuodd ar ei gyfnod o Wasanaeth Cenedlaethol a phenodwyd ef i weithio ar y bom atomig o dan (Syr) Rudolf E. Peierls yn Birmingham. Ei arolygwr oedd y drwg-enwog Klaus Fuchs, a golygai gofynion ei waith iddo weithio yn safle'r Imperial Chemical Industries (ICI) yn Billingham, lle'r oeddynt yn datblygu cyfarpar i wahanu 235U. Ar ddiwedd y rhyfel defnyddiodd y flwyddyn oedd yn weddill o'i Ysgoloriaeth Wladol i gael gradd BSc mewn Mathemateg (dosbarth 1af) yn 1947 cyn derbyn cymorthdal gan yr Adran Ymchwil Gwyddonol a Diwidiannol (DSIR) i weithio yn y Labordy Ffisegol Cenedlaethol (NPL) ar gynllunio a defnyddio cyfrifiadur electronig arbrofol ACE. Gwnaeth lawer o gyfraniadau i'r gwaith, yn arbennig ddarnau electrobeiriannol ar gyfer mewnosod ac allbynnu trwy ddefnyddio cardiau tyllog Hollerith.
+Yn 1954 derbyniodd Gymrodoriaeth Harkness i astudio yn Unol Daleithiau America. Yn anffodus dewisodd fynd i Sefydliad Technolegol Massachusetts/(MIT), lle y darganfu na châi ymgymryd â gwaith cyfrifiadurol cyfrinachol, felly aeth i India ar ran y Cenhedloedd Unedig i ymchwilio i gais gan Sefydliad Ystadegol India am gyllid i brynu offer gan Undeb y Gweriniaethau Sofiet Sosialaidd (USSR). Dychwelodd yn 1955 i'r Labordy Ffisegol Cenedlaethol (NPL) i gynllunio a gwneud cryotronau, sef darnau switsio a ddefnyddia'r nodwedd o dra-dargludedd i wneud cyfrifiaduron cyflym iawn, ond methwyd â goresgyn y problemau peirianegol. Disgwylid iddo hefyd arwain tîm bach yn datblygu rhaglenni i gyfieithu Rwseg, ond nid oedd bryd hynny beiriant a allai ddarllen testun geiriol, a gwelwyd ei bod yn ddrutach mewnosod y gwreiddiol na'i gyfieithu'n uniongyrchol.
+Yn y 1960au dechreuwyd gwasanaeth o osod cyfrifiaduron mawr i nifer o ddefnyddwyr rannu amser ar-lein. Sylwodd nad oedd yr amserau afreolaidd a gymerai'r negeseuon rhwng y dyfnyddiwr a'r peiriant yn cyd-fynd â chylchedau switsiedig o ystod penodedig y rhwydwaith teleffôn a gludai'r data. Ystyriai ef mai'r math o rwydwaith a oedd ei angen oedd un a drafodai'r deunydd a drosglwyddid fel cyfres o negeseuon byr. Galwodd hyn yn 'gyfnewid pacedi' (packet switching) a pharhawyd â gwaith arloesol yn y maes hwn yn NPL am ddeng mlynedd.
+Tua 1975 trodd ei sylw at y defnydd ymarferol o gryptograffeg i ddiogelu gwybodaeth ar gyfrifiaduron. Paratôdd y cynllun diogelwch sylfaenol, a bu'n ymwneud â modiwlau a allai wrthsefyll ymyrraeth wrth gadw a throsglwyddo'r nodau cryptograffig. Rhwng popeth gwnaeth gyfraniad sylweddol at fecaneiddio prosesau meddwl cysylltiedig â chyfieithu, derbyn ymateb, adnabod llais, damcaniaeth dysgu, adnabod patrymau, seiberneteg, a rhesymu awtomatig. Cofir ef yn bennaf am y syniad syml ac, ymhen hir a hwyr, rymus o drosglwyddo gwybodaeth yn bacedi, y paratowyd cynllun eithaf cyflawn ohono'n gynnar iawn ganddo ef a'i gydweithwyr. Ymddeolodd o'r gwasanaeth sifil gwyddonol yn 1984. Am y pymtheng mlynedd nesaf bu'n gynghorydd cynlluniau dyfeisiau diogelu i ddiwydiannau ariannol a'r cyfryngau.
+Yn 1969 cyflwynodd gwrs o naw darlith teirawr yr un yn Siapan, a derbyniodd y John Player Award gan Gymdeithas Gyfrifiadurol Prydain am ei waith ar y prosiect hwn. Derbyniodd lawer o wobrau ac anrhydeddau, gan gynnwys Gwobr Syr John Lubbock mewn Mathemateg (1946), John von Neumann Society's Award, Budapest (1985), ei ethol yn Gymrodor Hyglod Cymdeithas Cyfrifiadurol Prydain (1975), a Dsc er Anrhydedd (Salford, 1989). Penodwyd ef yn CBE yn 1983 a'i ethol yn Gymrawd o'r Gymdeithas Frenhinol yn 1987.
+Cyhoeddodd Digital Techniques (1963); gyda Derek Barber, Communication Networks for Computers (1973) a ddaeth yn glasur; gyda Barber, Price a Solomonides, Computer Networks and their Protocols (1979), a oedd yn gyfraniad pwysig iawn yn y maes hwn; Security for Computer Networks (1984; 1989); a llyfrau eraill a phapu
+
+=== SOURCE: https://ask.bibsys.no/ask/action/result?cmd=&kilde=biblio&cql=bs.autid+%3D+8049854&feltselect=bs.autid FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://id.ndl.go.jp/auth/ndlna/00437320
+TITLE: Davies, Donald Watts, -2000 - Web NDL Authorities
+Davies, Donald Watts, -2000 - Web NDL Authorities
+Web NDL Authorities
+国立国会図書館典拠データ検索・提供サービス
+詳細情報へ移動 Skip to detailed info
+▸ English
+ヘルプ Help
+Davies, Donald Watts, -2000
+詳細情報
+国立国会図書館典拠ID National Diet Library Authority ID 00437320
+典拠種別 Type of Authority
+個人名 Personal Names
+名称/タイトル Name / Title
+Davies, Donald Watts, -2000
+没年 Date of Death
+2000
+関連リンク Related Links
+n81132128 (LCNAME) ;
+NDL|00437320 (VIAF)
+出典 Sources
+コンピュータネットワークとプロトコル
+LCCN: n81132128
+作成日 Date Created
+1997-03-31
+最終更新日 Last Updated
+2024-01-22T10:36:58
+外部サイトへのリンク External Link
+他形式のデータ Other formats
+RDF/XML形式 RDF/XML format , RDF/Turtle形式 RDF/Turtle format , JSON-LD形式 JSON-LD format
+国立国会図書館のサービス Online Services at the NDL
+以下のリンクボタンから国立国会図書館サーチで検索ができます。 You can search NDL bibliographic records for the following headings:
+著者名検索 Author
+件名検索 Subject
+国立国会図書館ホーム National Diet Library Home
+国立国会図書館サーチ NDL Search
+Web NDL Authoritiesについて About Web NDL Authorities
+お問い合わせ Contact Us
+Copyright © National Diet Library. All Rights Reserved.
+
+=== SOURCE: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=xx0053717&CON_LNG=ENG
+TITLE: AUT - Full View of Record
+AUT - Full View of Record
+Databases of the National Library CR
+Base: AUT
+Logout
+|
+Login
+|
+Databases
+|
+Partial bases
+|
+Preferences
+|
+Feedback
+|
+Help
+Search / Browse
+|
+Results list
+|
+Previous searches
+|
+My e-Shelf
+|
+History
+|
+Add to Basket
+|
+Save / Mail
+AUT - Full View of Record
+Choose format:
+Standard
+--
+MARC
+--
+Name tags
+Record 1 out of 1
+Control no.
+xx0053717
+Heading
+Davies, Donald Watts, 1924-2000
+Seen from
+Davies, D. W. (Donald Watts), 1924-2000
+Davies, Donald W. (Donald Watts), 1924-2000
+Biogr./Hist. data
+Britský počítačový odborník, autor publikací o ochraně dat.
+Source
+Davies, D. W. - Price, W. L.: Security for computer networks
+LC (Names) - autoritní forma, odkazy viz
+www(The history of computing project) - biografické údaje
+More info
+http://www.thocp.net/biographies/davies_donald.htm
+Wikipedie (Donald Davies)
+Wikidata
+ISNI
+Permalink
+http://aleph.nkp.cz/F/?func=direct&doc_number=000367064&local_base=AUT
+System no.
+000367064
+More info:
+© 2015 Ex Libris
+The National Library of the Czech Republic makes its databases available as open data under the CC0 license
+
+=== SOURCE: https://ci.nii.ac.jp/author/DA00771598?l=en
+TITLE: CiNii Books Author - Davies, Donald Watts
+CiNii Books Author - Davies, Donald Watts
+Book & Journal
+Author
+Content
+Additional updates to integrate CiNii Books functionality
+Davies, Donald Watts
+ID:DA00771598
+Alias Name
+Davies, D. W. (Donald Watts)
+Davies, Donald W. (Donald Watts)
+Search authors sharing the same name
+Search Results 1-10 of 10
+Search this author
+VIAF
+KAKEN — Researchers
+J-GLOBAL
+researchmap
+Google Scholar
+Google
+Yahoo! JAPAN
+Related Authors
+Price, W. L.
+Lampson, Butler W.
+Paul, Manfred
+Siegert, H. J.
+Advanced Course on Distributed Systems--Architecture and Implementation (1980 : Technische Universität München)
+Technische Universität München. Institut für Informatik
+EUROCRYPT
+International Association for Cryptologic Research
+富永, 英義
+上園, 忠弘
+Page Top
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/

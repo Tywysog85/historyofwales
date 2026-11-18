@@ -1,0 +1,97 @@
+=== SOURCE: https://doi.org/10.1093/ref:odnb/31753 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://doi.org/10.1093%2Fref:odnb%2F31753 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://aleph.nkp.cz/F/?func=find-c&local_base=aut&ccl_term=ica=ola2003172176&CON_LNG=ENG
+TITLE: AUT - Full View of Record
+AUT - Full View of Record
+Databases of the National Library CR
+Base: AUT
+Logout
+|
+Login
+|
+Databases
+|
+Partial bases
+|
+Preferences
+|
+Feedback
+|
+Help
+Search / Browse
+|
+Results list
+|
+Previous searches
+|
+My e-Shelf
+|
+History
+|
+Add to Basket
+|
+Save / Mail
+AUT - Full View of Record
+Choose format:
+Standard
+--
+MARC
+--
+Name tags
+Record 1 out of 1
+Control no.
+ola2003172176
+Heading
+Thomas, Gwyn, 1913-1981
+Biogr./Hist. data
+Britský spisovatel a dramatik.
+Source
+Encyklopédia spisovateľov sveta
+LC (Names)
+www(Encyclopaedia Britannica)
+More info
+Wikipedie (Gwyn Thomas (novelist))
+Wikidata
+ISNI
+Permalink
+http://aleph.nkp.cz/F/?func=direct&doc_number=000172176&local_base=AUT
+System no.
+000172176
+More info:
+© 2015 Ex Libris
+The National Library of the Czech Republic makes its databases available as open data under the CC0 license
+
+=== SOURCE: https://catalogo.bne.es/uhtbin/authoritybrowse.cgi?action=display&authority_id=XX4747776 FAILED HTTP Error 404: 
+
+=== SOURCE: https://www.nytimes.com/1981/04/19/obituaries/gwyn-thomas-67-dies-wrote-of-welsh-miners.html
+TITLE: Gwyn Thomas, 67, Dies; Wrote of Welsh Miners - The New York Times
+Gwyn Thomas, 67, Dies; Wrote of Welsh Miners
+https://www.nytimes.com/1981/04/19/obituaries/gwyn-thomas-67-dies-wrote-of-welsh-miners.html
+Share full article
+Advertisement
+SKIP ADVERTISEMENT
+Credit... The New York Times Archives
+See the article in its original context from
+April 19, 1981 , Section 1 , Page 24 Buy Reprints
+New York Times subscribers* enjoy full access to TimesMachine—view over 150 years of New York Times journalism, as it originally appeared.
+Subscribe
+*Does not include Games-only or Cooking-only subscribers.
+About the Archive
+This is a digitized version of an article from The Times’s print archive, before the start of online publication in 1996. To preserve these articles as they originally appeared, The Times does not alter, edit or update them.
+Occasionally the digitization process introduces transcription errors or other problems; we are continuing to work to improve these archived versions.
+Gwyn Thomas, an author who wove the ordinary people of his native South Wales into stories, novels and plays, died at his home in Cardiff, Wales, on Tuesday, The Times of London reported today. He was 67 years old.
+Mr. Thomas wrote 16 books, 6 plays including ''The Keep,'' a London stage success in 1960, and an autobiography, ''A Few Selected Exits,'' in 1968.
+His most widely read and acclaimed books were his early novels and collections of short stories, notably ''All Things Betray Thee,'' ''The Alone to the Alone'' and ''The World Cannot Hear You.''
+In his stories, ''the voters'' - the people of the Rhondda coalmining valleys where he grew up - struggled to find a little happiness in a mundane existence blighted by poverty, strikes, unemployment and uncaring officials.
+Mr. Thomas was the youngest of 12 children of a jobless miner who was born in the United States. He is survived by his wife.
+A version of this article appears in print on , Section 1 , Page 24 of the National edition with the headline: Gwyn Thomas, 67, Dies; Wrote of Welsh Miners . Order Reprints | Today’s Paper | Subscribe
+Share full article
+Related Content
+Advertisement
+SKIP ADVERTISEMENT
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/
+https://www.oup.com/oxforddnb/info/freeodnb/libraries/

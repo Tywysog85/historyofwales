@@ -1,0 +1,3 @@
+=== SOURCE: https://www.bbc.co.uk/news/uk-wales-south-west-wales-23046474 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.swanseamuseum.co.uk/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.swanseamuseum.co.uk'. (_ssl.c:1010)>

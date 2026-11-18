@@ -1,0 +1,215 @@
+=== SOURCE: https://icarus.umkc.edu/sandbox/perseus/pecs/page.9.a.php FAILED <urlopen error timed out>
+
+=== SOURCE: https://fathom.lib.uchicago.edu/1/777777122543/
+TITLE: Astrology in Ancient Rome: Poetry, Prophecy and Power
+Astrology in Ancient Rome: Poetry, Prophecy and Power
+About the Digital
+Collection: History
+of Fathom | Technical
+Information | Copyright
+and Restrictions | Home
+Browse the Archive
+Search by Keyword
+Astrology in Ancient Rome: Poetry, Prophecy and Power
+by David Wray
+y main focus will be on an ancient Roman long poem and a set of questions surrounding it. The poem is a didactic (instructional) work on astrology. Its title is Astronomica , and it was written in the first and second decades of the first century of our era by a poet named Marcus Manilius, of whose life we know nothing whatsoever. Greatly admired by such modern figures as Goethe and Leibniz, the Astronomica is a poem that literally almost no one reads today, not even specialists in Latin literature. There are several reasons for this, but certainly one reason lies in the nineteenth and twentieth century view of astrology as "pseudo-science" and an embarrassing blemish on the faces of our classical forebears, whose images were to be kept as shiny and clean as possible. There has been some good European scholarship on Manilius in recent years, especially by Italian scholars, but in English there is still no book-length study.
+Unknown as Manilius is, I suspect that many of you have heard his name recently, in the Tom Stoppard play The Invention of Love , about the life of A. E. Housman. Manilius' Astronomica is the text that Housman edited over a period of many years and dedicated to Moses Jackson, a friend from school that Housman never got over. Housman's edition did not win new readers for Manilius' poem, to say the least. Housman liked to say that Manilius' great talent was "doing sums in verse"--meaning that Manilius seemed to take a virtuosic pride in the fact that he could describe complicated astrological diagrams in Latin verse meter, and this is true. Housman also liked to point out that you cannot cast an astrological chart by using Manilius' poem as a textbook. This is true as well. But then, it's also true that Virgil, writing in the generation before Manilius, had written a didactic poem on farming, called the Georgics , and certainly nobody could ever have thought that Virgil's elegant and complex poetic masterpiece was supposed to be a manual for real farmers on real farms. In fact, the Georgics was almost certainly the chief model Manilius had in mind in writing his own didactic poem, so there is at least that much reason to think that Manilius' aim, like Virgil's was not so much instructional as artistic.
+Manilius' poem is in five books, with about eight or nine hundred verses to a book. Book 1 gives an overview of all the visible constellations. Book 2 describes the signs of the zodiac and the different "aspects," or geometric angles, of their relations to each other (and just as in modern astrology, 60 degree angles or "trines" are good, while 90 degree "squares" and 180 degree "oppositions" are generally bad). Book 3 gives a system of what astrologers call "houses": areas of human life governed by the twelve sections of the heavens. In Manilius' system these areas are Home, War, Business, Law, Marriage, Wealth, Dangers, Social Class, Children, Character, Health and Success. The third book also discusses what modern astrologers call "ascendants" or rising signs, and at a certain point this book flirts with the possibility of revealing the great secret that true astrologers were thought in antiquity to possess: namely, the method of predicting a person's fated life span. Book 4 describes the qualities of specific degrees of the 360 degree circle of the zodiac and also explains which regions of the inhabited world are governed by which astrological signs (Italy is governed by Libra, if you're curious, and Greece is under Virgo). Book 5 is concerned with "paranatellonta." These are the constellations outside the zodiac whose rising and setting also exercise influence over human life. This fifth book probably includes some material drawn from systems of astrology much earlier than the one practiced in the Hellenistic Mediterranean. Manilius seems to know quite a bit about non-Greek constellations, and he probably had access to one or more Egyptian sources in Greek translation.
+And there you have the book, in a summary that doesn't do anything near justice to its richness and complexity. Here are some of the questions I want to ask. First, and most importantly: based on our historical, literary and material evidence, what political role, if any, did astrology play at Rome during the passage from republic to empire? Other questions to be touched on more briefly in the course of our inquiry include these: What was ancient astrology like? From what sources did it come to Rome? How did it work? What social role did astrologers play and what was the range of attitudes people had toward them?
+Prophecy and Roman politics Before I turn to this set of questions, I'd like to say something about the reasons why a literary type like me, decidedl
+
+=== SOURCE: https://perlineamvalli.wordpress.com/2013/12/29/plv-inscriptions-birdoswald/
+TITLE: PLV Inscriptions (Birdoswald) | Per Lineam Valli
+Introduction
+Unsurprisingly, the principal garrison unit at Birdoswald, cohors I Aelia Dacorum , dominates the inscriptions from the site. A fine series of altars dedicated to Jupiter preserves the names of some of the commanders of the unit.
+Inventory
+RIB 1872: Deo Cocidio / coh(ors) I Aelia / [Dacorum c(ui) p(raeest)] / [Tere]ntius / Valerianus / [trib(unus) v(otum) s(olvit) l(ibens) m(erito)] (‘For the god Cocidius, the First Cohort of Aelian Dacians, which is commanded by the tribune Terentius Valerianus, willingly and deservedly fulfilled a vow’). Altar found before 1695, probably at Birdoswald. Source: RIB I p.577
+RIB 1873
+RIB 1873: Deae / Fortu/nae (‘For the goddess Fortuna’). Altar found before 1758 built into Birdoswald farmhouse. Source: RIB I p.577
+RIB 1874
+RIB 1874: I(ovi) O(ptimo) M(aximo) / co(hors) I Aelia / Dacorum / qu(i)b(us) pr(a)eest / Ammonius / Victorinus / trib(unus) (‘For Iupiter Best and Greatest, the First Aelian Cohort of Dacians, commanded by Ammonius Victorinus, tribune (set this up)’). Altar found at Birdoswald before 1758. Source: RIB I p.577
+RIB 1875
+RIB 1875: I(ovi) O(ptimo) M(aximo) / [co]h(ors) I Ael(ia) Dac/[orum] c(ui) p(rae)est / [A]urelius Fa(u)s/[t]us trib(unus) / [Pe]rpetuo / co(n)s(ule) (‘For Iupiter Best and Greatest, the First Aelian Cohort of Dacians, commanded by Aurelius Faustus, tribune (set this up) in the consulship of Perpetuus’). Altar found at Birdoswald before 1600. Perpetuus was consul in AD 237. Source: RIB I pp.577-8
+RIB 1876: I(ovi) O(ptimo) M(aximo) / [c]oh(ors) I Ael(ia) Da[c(orum)] / c(uius) c(uram) agit A/urel(ius) Sa[t]urn[inus (‘For Iupiter Best and Greatest, the First Cohort of Aelian Dacians under the command of Aurelius Saturninus (set this up)’). Altar found 1599 at Willowford farm house. Now lost. Source: RIB I pp.578-9
+RIB 1877
+RIB 1877: I(ovi) O(ptimo) M(aximo) / c[o]h(ors) I / Aelia / Daco[r]/um Aug(usta) / [cui] p(raeest) Aur(elius) / […] (‘For Iupiter Best and Greatest the First Aelian Cohort of Dacians, called Augusta, which is commanded by Aurelius […] (set this up)’). Altar found before 1868 at Birdoswald. Source: RIB I p.579
+RIB 1878: [I(ovi)] O(ptimo) M(aximo) / [coh(ors) I A]el(ia) Da/[corum] c(ui) p(raeest) F[l(avius)] / [… (‘For Iupiter Best and Greatest, the First Aelian Cohort of Dacians, which is commanded by Flavius […] (set this up)’). Altar found before 1894 in Greenhead. Source: RIB I p.579
+RIB 1879
+RIB 1879: I(ovi) O(ptimo) [M(aximo)] / [coh(ors) I Ael(ia)] / Dac(orum) cu[i pr]/aeest […] / Funisul[an]/us Vetto[ni]/anus t[ri]/b(unus) v(otum) [s(olvit)] l(ibens) m(erito) (‘For Iupiter Best and Greatest, the First Aelian Cohort of Dacians which is commanded by the tribune [.] Funisulanus Vettonianus, willingly and deservedly fulfilled a vow’). Altar found 1861 in Scaleby church. Source: RIB I p.579
+RIB 1880
+RIB 1880: I(ovi) O(ptimo) M(aximo) / coh(ors) I Ael(ia) Da/cor(um) c(uius) c(uram) a(git) Iul(ius) / Marcelli/nus |(centurio) leg(ionis) II / Aug(ustae) (‘For Iupiter Best and Greatest, the First Cohort of Aelian Dacians under the temporary command of Iulius Marcellinus, centurion of the Second Legion Augusta, (set this up)’). Altar found in the face of the cliff above Underheugh Farm. Source: RIB I p.579
+RIB 1881
+RIB 1881: I(ovi) O(ptimo) M(aximo) / c(o)ho(rs) I A[el(ia)] / Dac(orum) cui p[rae]/est Iuliu[s] / Saturnin[us] / tribun[us] (‘For Iupiter Best and Greatest, the First Cohort of Aelian Dacians under the command of Iulius Saturninus, tribune, (set this up)’). Altar found in 1744 in the SE corner of the clerestory passage of Lanercost Priory. Source: RIB I p.579
+RIB 1882
+RIB 1882: I(ovi) O(ptimo) M(aximo) / et n(umini) Aug(usti) / coh(ors) I Ael(ia) / Dac(orum) c(ui) p(raeest) M(arcius) / Gallicus / trib(unus) (‘For Iupiter Best and Greatest and the spirit of the Emperor, the First Aelian Cohort of Dacians, cammanded by the tribune Marcius Gallicus, (set this up)’). Altar found before 1852 ‘at Waterhead’ (in which parish Birdoswald is located). Source: RIB I p.580
+RIB 1883: I(ovi) O(ptimo) M(aximo) / coh(ors) I Ael(ia) Dac(orum) / Postumi[ana] / c(ui) p(raeest) Marc(ius) / Gallicus / trib(unus) (‘For Iupiter Best and Greatest, the First Aelian Cohort of Dacians, called Postumus’, which is commanded by the tribune Marcius Gallicus, (set this up)’). Altar found 1746 100 yds E of Birdoswald. Now lost. Source: RIB I p.580
+RIB 1884: [I(ovi) O(ptimo) M(aximo)] / [coh(ors) I] Ael(ia) [Daco]/[rum] c(ui) p(raeest) Do[mit]/[ius H]onor[atus] / tri[b(unus)] (‘For Iupiter Best and Greatest, the First Aelian Cohort of Dacians, commanded by the tribune Domitius Honoratus, (set this up)’). Altar found before 1898 in the northern outbuilding at Birdoswald. Now lost. Source: RIB I p.580
+RIB 1885
+RIB 1885: Deo / Co[c]i[dio] // I(ovi) O(ptimo) M(aximo) / coh(ors) I Ael(ia) D[a]c(orum) / Tetricianoru/m c(ui) p(raeest) Pomp[on]/[i]us D[eside]/rat[us …] / t[rib(unus) (‘For the god Cocidius // For Iupiter Best and Greatest, the First A
+
+=== SOURCE: https://legioiiavg.nl/
+TITLE: Legio Secunda Augusta
+Welkom bij Legio II Avgvsta
+De vrijwilligers van Legio II Augusta zetten zich in om de geschiedenis van ons land te laten zien. Wij beelden het Romeinse en inheemse leven van ongeveer de 1e eeuw n.C. uit.
+Wij zetten graag ons kamp en onze displays op om aan het publiek te tonen hoe het er vroeger uitgezien kan hebben. Door middel van ambachten, maar ook door middel van shows en presentaties tonen wij onze replica’s, het resultaat van ons onderzoek en de laatste inzichten.
+Naast een grote groep Romeinse legionairs, bestaat onze vereniging ook uit een hoop Romeinse en inheemse burgers, die allerlei ambachten en activiteiten tonen.
+Deze diversiteit maakt een optreden van Legio Secunda Augusta tot een kleurrijk en leerzaam schouwspel voor jong en oud, met voor iedereen wel iets interessants om naar te luisteren, naar te vragen of gewoon om naar te kijken.
+In overleg kan uit die diversiteit ook gekozen worden naar gelang de gelegenheid. Neem voor meer informatie contact op via ons contactformulier.
+Meedoen?
+Schoolbezoeken
+Vragen of inhuren?
+Agenda
+5 & 6-10 2024: Geneeskunde weekend Archeon
+meer info
+2 & 3-11-2024 PreHistorisch Dorp
+meer info
+8 & 9-06-2025 Römer- und Germanentagen Kalkriese
+meer info
+3 t/m 16-08-2025 Internationaal Romeinen Festival
+meer info
+Schrijf je in als Romeinse legionair en doe mee met onze demonstraties. Samen met de rest van je tentgenoten verdiep je je in de uitrusting en het leven als soldaat.
+Doe mee!
+Schrijf je in als Romeinse legionair en doe mee met onze demonstraties. Samen met de rest van je tentgenoten verdiep je je in de uitrusting en het leven als soldaat.
+Doe mee!
+Schrijf je in als Romeinse legionair en doe mee met onze demonstraties. Samen met de rest van je tentgenoten verdiep je je in de uitrusting en het leven als soldaat.
+Doe mee!
+Romeinen nodig?
+Heb je een leuk evenement in gedachten – bel ons gerust om te kijken wat we kunnen bijdragen!
+Neem contact op
+Schoolbezoeken
+We komen ook graag langs op scholen om uitleg te geven over de Romeinse tijd. Hierbij organiseren we een programma op maat!
+Meer info
+Vragen?
+Interesse om de vereniging uit te nodigen voor een optreden? Of allicht zin om een keer mee te draaien met de club?
+Neem Contact op
+Zin om een Romeins of inheems burger uit te beelden? Er is van alles mogelijk – denk aan ambachten, koken, shows, handwerken.
+Doe mee!
+Zin om een Romeins of inheems burger uit te beelden? Er is van alles mogelijk – denk aan ambachten, koken, shows, handwerken.
+Doe mee!
+Zin om een Romeins of inheems burger uit te beelden? Er is van alles mogelijk – denk aan ambachten, koken, shows, handwerken.
+Doe mee!
+
+=== SOURCE: https://www.legiiavg.co.uk/
+TITLE: Roman Living History | England, UK | Legiosecundaaugusta
+Who
+are legiiavg?
+LEGIO SECUNDA AUGUSTA is an ancient Roman living history group based in southern England. We focus on the late first early second century and travel throughout the UK and Europe to entertain and educate people of all ages in a fun, exciting way.
+
+=== SOURCE: https://web.archive.org/web/20050405164400/http://www.spqr.co.nz/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://romaninscriptionsofbritain.org/inscriptions/2203
+TITLE: RIB 2203. Distance Slab of the Second Legion | Roman Inscriptions of Britain
+RIB 2203. Distance Slab of the Second Legion | Roman Inscriptions of Britain
+RIB 2202
+RIB 2204
+RIB 2203. Distance Slab of the Second Legion
+https://romaninscriptionsofbritain.org/inscriptions/2203
+Support
+Type of object
+Commemorative tablet
+Material
+Buff sandstone
+Dimensions
+W 0.711 × H 0.508 m
+Site
+Duntocher
+Find context
+On the line of the Antonine Wall on the north bank of Duntocher Burn, about 275
+m. west of Duntocher fort.
+Find date
+Some time between 1826 and 1844
+Modern location
+Now in the Hunterian, Glasgow.
+Institution/acc. #
+Hunterian Museum : Archaeology & Ethnography Collections: GLAHM F.10
+Text field
+Style of lettering
+In capital letters.
+Letter heights
+(not specified)
+Text
+Origin of text
+Duntocher
+Text type
+Building (distance), Commemorative
+Date
+(no indication)
+Edition
+Edition
+Diplomatic
+Continuous Edition
+leg(io) II Aug(usta) f(ecit) p(edum) IIII (milia) CXL
+LEG II AVG ‣ F ‣ P IIII CXL
+leg(io) | II |Aug(usta) f(ecit) |p(edum) IIII (milia) CXL
+Apparatus
+4. cxi , Stuart; cxl , J. Macd.
+Translation
+The Second Legion Augusta built 4140 feet.
+Commentary and notes
+For a similar legend and decoration see RIB 2204 .
+Bibliography
+CIL vii 1138
+EE ix p. 629
+Stuart Caledonia Romana (1845) 295 pl. viii 1
+Stuart Caledonia Romana (ed. 2, 1852) 298 pl. viii 1
+J. Macdonald Tit. Hunt. 30 no. 7 pl. xiii 1
+G. Macdonald RWS (1934) 386 no. 12 pl. lxvii 1
+Keppie Hunterian (1998) no. 12, 84, fig. and Pl. VII
+Canmore 43306
+Trismegistos 156696
+Epigraphische Datenbank Heidelberg (EDH) HD071328
+RIB 2202
+RIB 2204
+Page generated: 2026-10-13 09:47:49 Z
+Report an error
+| Linked Data
+Share on
+RIB 2203 - Drawn by R.G.C., 1922.
+× Close
+Close
+Findspot (or origin) of RIB 2203. Distance Slab of the Second Legion
+× Close
+Close
+Permalink copied
+×
+The permalink for this inscription has been copied to your clipboard.
+Close
+Modal title
+× Close
+Close
+× Close
+Close
+Report an error
+× Close
+Close
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://babel.hathitrust.org/cgi/pt?id=uc1.b3760345;view=2up;seq=544;size=200
+https://vimeo.com/220970107
+https://romaninscriptionsofbritain.org/inscriptions/2204
+https://babel.hathitrust.org/cgi/pt?id=uc1.b3760345;view=2up;seq=548;size=200
+https://vimeo.com/210769129
+https://www.livius.org/le-lh/legio/ii_augusta.html
+https://www.livius.org/articles/legion/legio-ii-augusta/
+https://news.exeter.gov.uk/remains-of-roman-defences-discovered-under-exeter-s-bus-station-site/
+https://www.worldhistory.org/Legio_II_Augusta/
+https://publications.dainst.org/journals/index.php/mm/article/view/3433
+https://romaninscriptionsofbritain.org/inscriptions/320
+https://web.archive.org/web/20141007080310/http://www.livius.org/le-lh/legio/ii_augusta.html
+https://web.archive.org/web/20240610062407/https://news.exeter.gov.uk/remains-of-roman-defences-discovered-under-exeter-s-bus-station-site/
+https://web.archive.org/web/20160721223212/http://www.legiiavg.co.uk/
+https://edcs.hist.uzh.ch/de/search?citation=CIL+02,+02423
+https://edcs.hist.uzh.ch/de/search?citation=CIL+08,+17881
+https://edcs.hist.uzh.ch/de/search?citation=CIL+07,+00098
+https://edcs.hist.uzh.ch/de/search?citation=CIL+11,+04182
+https://edcs.hist.uzh.ch/de/search?citation=CIL+07,+00480
+https://edcs.hist.uzh.ch/de/search?citation=CIL+13,+03162
+https://edcs.hist.uzh.ch/de/search?citation=CIL+07,+00107
+https://edcs.hist.uzh.ch/de/search?citation=CIL+07,+00095
+https://edcs.hist.uzh.ch/de/search?citation=CIL+02,+00266
+https://edcs.hist.uzh.ch/de/search?citation=CIL+11,+00020
+https://edcs.hist.uzh.ch/de/search?citation=CIL+03,+00971
+https://edcs.hist.uzh.ch/de/search?citation=AE+1925,+00126
+https://edcs.hist.uzh.ch/de/search?citation=AE+1955,+00174
+https://edcs.hist.uzh.ch/de/search?citation=AE+1961,+00320
+https://edcs.hist.uzh.ch/de/search?citation=AE+1965,+00240

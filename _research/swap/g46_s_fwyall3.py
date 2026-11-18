@@ -1,0 +1,4 @@
+P = {
+16: ("Iolo Goch made a cywydd in praise of Sir Hywel that paints a vivid picture of life in Criccieth Castle in his day, and he counted Hywel among his leading patrons. When Hywel died in 1381, two more poets, Rhisierdyn and Gruffudd ap Maredudd, mourned him in elegies that still survive, so that the knight of the axe was remembered in Welsh verse as well as in the tales of his wars.[[cite:g23-dwb-hywel-fwyall,g46-dwb-iolo,g46-gsr-rhisierdyn]]",
+     "Canodd Iolo Goch gywydd i foli Syr Hywel sy’n rhoi darlun byw o fywyd yng nghastell Cricieth yn ei ddydd, ac roedd Hywel ymhlith ei brif noddwyr. Pan fu farw Hywel yn 1381, galarodd dau fardd arall, Rhisierdyn a Gruffudd ap Maredudd, amdano mewn marwnadau sydd ar glawr o hyd, fel y cofiwyd marchog y fwyell mewn barddoniaeth Gymraeg yn ogystal ag yn hanesion ei ryfeloedd.[[cite:g23-dwb-hywel-fwyall,g46-dwb-iolo,g46-gsr-rhisierdyn]]"),
+}

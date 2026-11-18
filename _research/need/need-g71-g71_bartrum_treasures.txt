@@ -1,0 +1,1 @@
+=== SOURCE: https://www.persee.fr/doc/ecelt_0373-1928_1963_num_10_2_1372 FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>

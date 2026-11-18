@@ -1,0 +1,5 @@
+=== SOURCE: https://www.rct.uk/collection/69058 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.itv.com/news/wales/2020-04-28/tributes-paid-to-prince-charles-welsh-language-tutor-dr-tedi-millward FAILED The read operation timed out
+
+=== SOURCE: https://www.itv.com/news/2020-04-28/tedi-millward-welsh-nationalist-and-prince-charles-tutor-dies/ FAILED The read operation timed out

@@ -1,0 +1,5 @@
+=== SOURCE: https://amlwchhistory.co.uk/?p=1009 FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+
+=== SOURCE: https://cyngortrefamlwch.co.uk/ FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+
+=== SOURCE: https://web.archive.org/web/2020/https://www.copperkingdom.co.uk/ FAILED skipped: web.archive.org keeps failing

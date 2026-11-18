@@ -1,0 +1,3 @@
+=== SOURCE: https://archive.org/download/welshwarsofedwar00morruoft/welshwarsofedwar00morruoft_djvu.txt FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://archive.org/details/welshwarsofedwar00morruoft FAILED HTTP Error 404: Not Found

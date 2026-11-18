@@ -1,0 +1,257 @@
+=== SOURCE: https://coflein.gov.uk/en/site/93827/details/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/93827)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Bryn Celli Ddu Chambered Tomb
+Details
+Images
+Related Sites
+Related Archives
+Title Bryn Celli Ddu Chambered Tomb
+NPRN 93827
+Map Reference SH57SW
+Grid Reference SH5076170185
+Unitary (Local) Authority Isle of Anglesey
+Old County Anglesey
+Type Of Site CHAMBERED TOMB
+Period Neolithic
+Loading Map
+Description 1. Bryn Celli Ddu is a Late Neolithic passage grave in the European Atlantic tradition, excavated and partly restored in the mid to late 1920s by W J Hemp (Hemp 1930). It comprises an outer circular stone kerb c. 26m diameter, with an inner stone arc, both of which encircle a simple passage tomb whose entrance lies on the east side. Hemps' original hypothesis, that the tomb was built within a ruined henge, is nowadays seen as problematic.
+The passage tomb is one of the finest of its kind in Wales. The c.7m long inturned forecourt and stone-lined entrance passage gives access to a central polygonal chamber made of large slabs. In the north angle of the chamber is a 1.7m high smoothed stone pillar, interpreted as a 'protectress' or tomb guardian in the style of Breton tombs, or a phallic symbol. One of the chamber stones bears a small spiral carving which is probably Neolithic. A solar alignment on midsummer sunrise, first postulated by Sir Norman Lockyer in 1909, was finally proven and documented by Dr Steve Burrow of the National Museum Wales in 2005. A central pit contained the most richly decorated Neolithic carved stone in Wales. The original is in the National Museum Wales, with a cast on site.
+Bryn Celli Ddu sits at the heart of a ritual landscape, with a plough-levelled cairn just to the south (NPRN 309540), a standing stone to the south-west (NPRN 302503) and a cup-marked rock to the west (NPRN 415847). The arrangement of the passage tomb and style of the carvings has similarities with the passage tomb of Barclodiad y Gawres on western Anglesey (NPRN 95545).
+Key sources:
+Hemp, W.J. 1930. The chambered cairn of Bryn Celli Ddu. Archaeologia 80, 179-214.
+Burrow, S. 2010. Bryn Celli Ddu Passgae Tomb, Anglesey: Alignment, Construction, Date, and Ritual, Proceedings of the Prehistoric Society 76, pp. 249-270.
+T. Driver, RCAHMW, 25th Jan 2012.
+2. Excavations were carried out alongside the monument on a Bronze Age cairn by Dr Seren Griffiths from the University of Central Lancashire, for Cadw, 2017-2019. 'UCLan students and staff led by Dr Seren Griffiths have been working on understanding the multi-phase landscape around the Bryn Celli Ddu passage tomb. The passage tomb has a solar alignment, so that during the summer solstice the sun rises and shoots down the passage tomb to illuminate the chamber. Photogrammetry, laser scanning and excavation by the team have identified important early features and discovered new rock art panels. Bryn Celli is an internationally renowned monument with several phases of development, including rare Mesolithic evidence, and possibly a very early henge monument. The team have also recently laser scanned the nearby passage tomb at Barclodiad y Gawres to record and analyse the rock art, contributing to the re-interpretation of the monument' (Text from: https://www.uclan.ac.uk/about_us/case_studies/bryn-celli-ddu-passage-tomb.php).
+Find out more:
+Griffiths, S. Edwards, B., Wilson, A., Reynolds, Ff. and Stanford, A. 2016. Bryn Celli Ddu passage tomb revisited. Antiquity project gallery 349
+T. Driver, RCAHMW, July 2019.
+Resources Download Type Source Description pdf AWP - Archaeology Wales Project Archives Report from an Archaeological Watching Brief of Bryn Celli Ddu, Llanddaniel. Report no: 1676. Project code: 2610. Dated 2018.
+
+=== SOURCE: https://coflein.gov.uk/en/site/408570/details/ FAILED The read operation timed out
+
+=== SOURCE: https://coflein.gov.uk/en/site/302503/details/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/302503)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Stone South-West of Bryn Celli Ddu;Bryn Celli Ddu Standing Stone
+Details
+Images
+Related Sites
+Related Archives
+Title Stone South-West of Bryn Celli Ddu;Bryn Celli Ddu Standing Stone
+NPRN 302503
+Map Reference SH57SW
+Grid Reference SH5061570105
+Unitary (Local) Authority Isle of Anglesey
+Old County Anglesey
+Type Of Site STONE
+Period Bronze Age
+Loading Map
+Description A roughly rectangular boulder lies in a field some 150m south-west of the Bryn Celli Ddu chambered tomb (NPRN 93827). The stone is 1.88m long and 0.4m high and stands 1.3m high. It is not depicted on early editions of the OS County series (Anglesey XIX.13 1889-1917) and may be a comparatively recent clearance stone.
+Source: RCAHM Anglesey Inventory (1937), 45
+John Wiles 08.08.07.
+This stone is now a Scheduled Ancient Monument (AN085) and lies 385 south-east of Tyddyn-Bach Standing Stone (NPRN: 302504, SAM: AN084).
+RCAHMW, Feb 2012.
+
+=== SOURCE: https://coflein.gov.uk/en/site/415847/details/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/415847)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Bryn Celli Ddu, Cup-Marked Rock to West of
+Details
+Images
+Related Sites
+Related Archives
+Title Bryn Celli Ddu, Cup-Marked Rock to West of
+NPRN 415847
+Map Reference SH57SW
+Grid Reference SH5062070240
+Unitary (Local) Authority Isle of Anglesey
+Old County Anglesey
+Type Of Site CUP MARKED STONE
+Period Bronze Age, Neolithic
+Loading Map
+Description Substantial natural outcrop, lying some 140m west of Bryn Celli Ddu tomb (NPRN 93827) and 130m north of a standing stone (NPRN 302503). The outcrop has up to 28 cupmarks on its surface, clustered into different groups. Identified by George Nash and a team from the University of Bristol.
+See: Nash et. al. 2005, Archaeology in Wales 45, pp. 11-16.
+T. Driver, RCAHMW, 25th Jan 2012.
+
+=== SOURCE: https://cadw.gov.wales/about-us/news/hidden-soil
+TITLE: Hidden in the soil | Cadw
+Bryn Celli Ddu Chambered Tomb
+Published
+12 Jun 2019
+Digging reveals new insights of long-lost site in Bryn Celli Ddu landscape.
+Archaeologists return to uncover a prehistoric ritual landscape that includes a Bronze Age cairn, potentially larger than its famous neighbour Bryn Celli Ddu, a 5,000-year-old passage tomb aligned with the summer solstice sunrise on Anglesey.
+The famous Welsh passage tomb might not be as recognisable as Stonehenge, but it possesses a similar alignment where the stones line up with the sun on the longest day of summer. By building the long passage at Bryn Celli Ddu, the sun can creep along it into the far reaches of the inner chamber, an atmospheric moment that many never forget.
+Excavation now suggests that the site had significance for prehistoric people that lasted for millennia after the earth mound was raised over a stone passage chamber.
+The monument has an evocative Welsh name, which translates as ‘The Mound in the Dark Grove’ and was first excavated in 1865 and then completely reconstructed in the 1920s, but excavations over the last five summers – with members of the public joining archaeologists – have uncovered a rich landscape of archaeological remains, covering more than 5,000 years of human activity.
+The work has uncovered 12 examples of rock art carvings, all in the landscape around Bryn Celli Ddu, along with a pit filled with pottery and worked stone tools.
+Excavations this year continue to uncover evidence of a long-lost prehistoric burial cairn just meters away from Bryn Celli Ddu, as archaeologists peel back the layers to reveal the monument. Radiocarbon dating has given a date of 1,900 BC, with finds of flint tools and a double kerb of large stones, some of them weighing over a tonne each.
+Pupils from local primary school Llanddaniel Fab and several others from across Anglesey have been given special access to the site learning about life in their area 5,000 years ago.
+Through a series of talks and workshops by on-site archaeologists, as well as witnessing first-hand the discovery of artefacts, it is hoped that the pupils come away from the experience with a deeper understanding and appreciation of their local history as a result of the project.
+Artists are also taking part and responding to Bryn Celli Ddu in new ways. John Abell, a Welsh prizewinning printmaker and artist, is working to create new woodcut prints. Abell’s distinctive motifs, intertwining fact with folk memory has a persuasive sense of storytelling, bringing the past and present alive using a beguiling visual language.
+The project is keen to offer those with an interest in history the opportunity to learn more about the archaeology of the island and have arranged a series of events to coincide with the project. The dig will run from 8 June to 7 July.
+Minister for Culture, Tourism and Sport, Lord Dafydd Elis-Thomas, said: “During Wales’s Year of Discovery, we continue to develop new ways of engaging the people of Wales and beyond with our country’s rich heritage. Hosting this excavation and events at Bryn Celli Ddu is an excellent way to encourage a deeper understanding of one of Wales’s most impressive prehistoric sites. I hope that local people and visitors alike will be inspired to explore Bryn Celli Ddu this summer, find out about the new archaeological results, and make the most of the free activities and events taking place this June.”
+The Bryn Celli Ddu landscape project is led by the Welsh Government’s historic environment service, Cadw, University of Central Lancashire and Manchester Met University, along with members of the local community and archaeology students.
+Events' Listing
+21 June: 11.00pm at Bryn Celli Ddu
+Bryn Celli Ddu, Llanddaniel Fab, LL61 6EQ
+Stargazing at Bryn Celli Ddu
+Tickets available from via Eventbrite here
+£10 a ticket.
+22 June: 11am – 4pm at Bryn Celli Ddu
+Bryn Celli Ddu, Llanddaniel Fab, LL61 6EQ
+Open Day at Bryn Celli Ddu
+Onsite tours of excavation and prehistoric living history.
+Free entry, all welcome.
+At Oriel Môn
+21 June: 6.30pm at Oriel Môn
+Oriel Môn, Llangefni, Anglesey, LL77 7TQ
+Public lecture by Professor Mike Parker Pearson: 'Stonehenge and Wales'
+Free entry: tickets available from Oriel Môn on 01248 724444
+22 June, 11am – 4pm at Oriel Môn
+Oriel Môn, Llangefni, Anglesey, LL77 7TQ
+Open Day at Oriel Môn with displays and activities.
+Free entry, all welcome.
+On until the 23 June at Oriel Môn
+Oriel Môn, Llangefni, Anglesey, LL77 7TQ
+Archaeological Discoveries Exhibition.
+Free entry, all welcome.
+Share this page
+
+=== SOURCE: https://www.britarch.ac.uk/BA/ba89/news.shtml#item1 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.museumwales.ac.uk/rhagor/article/1969 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20140714144426/http://www.museumwales.ac.uk/rhagor/article/1969
+TITLE: The burial tombs of Stone Age Wales | Rhagor | National Museum Wales
+The burial tombs of Stone Age Wales | Rhagor | National Museum Wales
+9 captures
+14 Jul 2014 - 06 Dec 2024
+Jun
+JUL
+Aug
+14
+2013
+2014
+2015
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20140714144426/http://www.museumwales.ac.uk/rhagor/article/1969
+You are here: Explore Our Collections > The burial tombs of Stone Age Wales
+Cymraeg
+Skip to menu
+Skip to content
+Accesskeys
+Visit our museums
+Explore our collections
+Curatorial & Research
+About us
+Learning
+What's On
+-->
+« Back to Rhagor homepage
+The burial tombs of Stone Age Wales
+Common Culture
+(Click to enlarge)
+Bryn Celli Ddu (Anglesey) is one of the best preserved passage tombs in Wales. Image: Cadw (Crown copyright).
+5,500 years ago a common culture spread around the Atlantic coast of Europe linking Brittany, Cornwall, Wales, southern Scotland and Ireland.
+Today, evidence of this culture survives in the form of passage tombs - circular burial mounds pierced by stone-lined passages that open into central chambers.
+Stone Age Crematoriums
+(Click to enlarge)
+Plan of Bryn Celli Ddu showing the passage way leading into the centre of the circular mound.
+These tombs were built by early farming communities to house the cremated remains of their dead and were used for generations. They must have been important landmarks that linked the living with their ancestors.
+Within Wales, passage tombs are best seen on Anglesey where two important examples are sufficiently well-preserved to allow public access - Barclodiad y Gawres and Bryn Celli Ddu.
+Barclodiad y Gawres ('the apronful of the giantess') was built with a main chamber flanked by three side-chambers in which the dead would have been placed. In the centre of the main chamber was a hearth from which a fire would have illuminated the tomb during rituals.
+Witches brew and spiral artwork
+(Click to enlarge)
+Carved stone inside the chamber of Barclodiad y Gawres (Anglesey). The style of carving in this passage tomb is common to many tombs in Ireland.
+To the surprise of the archaeologists excavating the site, the hearth contained a strange mix of reptile, fish and amphibian bones. While the reason for this 'witches brew' will never be known, one important insight into the culture of these tomb builders is the strange artwork that is pecked into the rocks that line the passage and chamber. These designs include spirals and strange meandering zig-zag patterns.
+On their own they might be dismissed as a whim of the builders, but this type of design is also found within other passage tombs as far afield as Ireland and Brittany.
+A similarly patterned stone was found at Bryn Celli Ddu (Anglesey). However, here the stone was discovered lying face down in a pit beneath the tomb's chamber where it must have been buried before tomb building began. Was it buried in order to sanctify the site, or was it buried to hide it away? - another unanswered mystery.
+The passage tombs on Anglesey are not the only ones in Wales. Other examples are known from Gwynedd and Pembrokeshire, although these are less well-preserved.
+Grand ambitions
+(Click to enlarge)
+Decorated stone found beneath Bryn Celli Ddu (Anglesey). 1.5m (4.9 feet) high. The swirling patterns on this stone are typical of passage tomb art.
+The largest and most complex passage tombs occur in Ireland. The tombs at Newgrange and Knowth show how grand the ambitions of the tomb builders could be.
+At Knowth the central tomb is accompanied by a cemetery of at least 18 smaller examples, while at Newgrange skilled engineers precisely aligned the passage way with the mid-winter sunrise.
+In all of the areas where passage tombs appear they are built to slightly different designs, but there is sufficient similarity between them all to indicate that the Irish Sea was a thriving highway at the end of the Stone Age, with communities from Brittany to Scotland sharing both ideas and ways of respecting the dead.
+Background Reading
+(Click to enlarge)
+Newgrange, Co. Meath (Ireland), with pit circle in foreground. The reconstructed passage tomb at Newgrange is one of several massive tombs in the Boyne Valley. Image © Steve Burrow.
+The Tomb Builders: In Wales 4000-3000BC by Steve Burrow. National Museum Wales Books (2006)
+Barclodiad y Gawres: the excavation of a megalithic chamber tomb in Anglesey , 1952-1953 by T. G. E. Powell and G. E. Daniel. Liverpool University Press (1956).
+Irish Passage Graves: Neolithic tomb builders in Ireland and Britain 2500BC by M. Herity. Dublin University Press (1974).
+'The chambered cairn of Bryn Celli Ddu' by W. J. Hemp. In Archaeologia Cambrensis vol. 86, p216-58 (1931).
+Article Date: 14 May 2007
+Share:
+Enable sharing buttons (uses cookies )
+Show comments
+---
+Leave a comment
+Themes
+Death & Burial , Excavation & Discovery , Megaliths & Supertombs , The Stone Age & Early Humans , Traditions , Wealth & Income
+Related
+Article
+The megalithic tombs of Stone Age Wales
+The Stone Age tombs of south-east Wales
+National Museum Wales Books
+T
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.walesonline.co.uk/news/wales-news/i-marked-winter-solstice-welsh-25806649
+https://www.dailypost.co.uk/whats-on/whats-on-news/anglesey-join-druids-summer-solstice-7288597
+https://www.pegasusarchive.org/ancientbritain/bryn_celli_ddu.htm
+https://cadw.wales.gov.uk/daysout/bryn-celli-ddu-burial-chamber/?lang=en
+https://www.archaeologyuk.org/ba/ba89/news.shtml#item1
+https://www.photographers-resource.co.uk/A_heritage/ancient/HBT/LG/Bryn_celli_ddu.htm
+https://www.songsfromstones.co.uk/map/index.php
+https://www.rupertsoskin.com/news-1380
+https://web.archive.org/web/20040810074947/http://www.anima.demon.co.uk/sites/sh505703.html
+https://web.archive.org/web/20150923173717/http://www.archaeologyuk.org/ba/ba89/news.shtml#item1
+https://www.geograph.org.uk/search.php?i=3568870
+https://web.archive.org/web/20100730030632/http://www.songsfromstones.co.uk/map/index.php
+https://heritagetogether.org/
+https://heritagetogether.org/gallery/displayimage.php?album=97&pid=7661#top_display_media
+https://heritagetogether.org/gallery/displayimage.php?album=97&pid=856#top_display_media
+https://vimeo.com/193908804
+https://bryncellidduarchaeology.wordpress.com/2017/02/05/the-blueschist-stone-pillar-inside-bryn-celli-ddu/
+https://www.archwilio.org.uk/arch/query/page.php?watprn=GAT2694&dbname=gat&tbname=core
+https://bryncellidduarchaeology.wordpress.com/the-bryn-celli-ddu-rock-art-project/

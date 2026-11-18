@@ -1,0 +1,90 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=5730
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+5730
+Building Number
+1
+Grade
+II
+Status
+Designated
+Date of Designation
+15/10/1979
+Date of Amendment
+Name of Property
+Trinity House
+Address
+1 Stryd Fawr / High Street
+Location
+Unitary Authority
+Isle of Anglesey
+Community
+Menai Bridge
+Town
+Menai Bridge
+Locality
+Easting
+255702
+Northing
+372079
+Street Side
+Location
+In a prominent location on the corner of the High Street and Uxbridge Square, forming part of a terrace in the main centre of the town.
+Description
+Broad Class
+Domestic
+Period
+History
+Late C19 house and commercial premises. Formerly a butchers, now an off-license. The shop was built at the height of the town's growth, following the building of the Menai Suspension Bridge in 1826.
+Exterior
+Purpose-built as a shop with accommodation over. Two storey and attic, comprising 2 principle bays, with a narrower bay to the right housing the entrance to the upper accommodation. Frontage of red brick with yellow brick dressings, now painted. Mansard slate roof with modillioned eaves cornice, yellow and red brick stacks. Shop to left has contemporary frontage with horned 4 pane sash windows flanking central half-glazed door. A framework of half columns with common iron grille and blind box over and 2 canted oriel windows with 4-pane sashes above. Panelled door to accommodation to right, with 4-pane sash window over. Two pedimented dormers in roof.
+Interior
+The ground floor shop is said to contain a tiled frieze with painted motif of grazing cattle. This is no longer visible, being hidden by shop fittings, but most of the frieze is said to be intact, with some tiles being stored on the premises.
+Reason for designation
+Listed as a relatively unaltered example of a commercial premises purpose-built in the late C19 in a prominent location in the town.
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://heritage.churchinwales.org.uk/church-heritage-record-st-eilian-llaneilian-2535
+TITLE: St Eilian, Llaneilian - CHC Church
+St Eilian, Llaneilian - CHC Church
+
+=== SOURCE: https://coflein.gov.uk/en/site/302480
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/302480)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Ffynnon Eilian
+Details
+Images
+Related Sites
+Related Archives
+Title Ffynnon Eilian
+NPRN 302480
+Map Reference SH49SE
+Grid Reference SH4657093296
+Unitary (Local) Authority Isle of Anglesey
+Old County Anglesey
+Type Of Site WELL CHAPEL
+Period Medieval
+Loading Map
+Description NAR SH49SE1
+Water issues from a fissure in a north-facing crag in the cliffs close to the point where a nameless stream tumbles into the sea. This was the well of Eilian, saint of the nearby church and was said to have been visited on the saint's day.
+There are traces of a rectangular building at the foot of the crag, some 6.0m east-west by 4.0m. This may have been a well chapel.
+Sources: RCAHM Anglesey Inventory (1937), 61
+Jones 'Holy Wells of Wales' (1954), 101-2, 141
+John Wiles 05.09.07

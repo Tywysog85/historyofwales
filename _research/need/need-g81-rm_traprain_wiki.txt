@@ -1,0 +1,5 @@
+=== SOURCE: https://archive.org/advancedsearch.php?q=%22Treasure+of+Traprain%22&fl%5B%5D=identifier&fl%5B%5D=title&rows=50&output=json
+{"responseHeader":{"status":0,"QTime":299,"params":{"query":"text:"Treasure of Traprain" OR text:"Treasure of Traprain" OR text__reviews:"Treasure of Traprain"","qin":""Treasure of Traprain"","fields":"identifier,title","wt":"json","rows":50,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}
+
+=== SOURCE: https://archive.org/advancedsearch.php?q=Traprain+AND+Curle+AND+silver&fl%5B%5D=identifier&fl%5B%5D=title&rows=50&output=json
+{"responseHeader":{"status":0,"QTime":52,"params":{"query":"(text:Traprain OR text:Traprain OR text__reviews:Traprain) AND (text:Curle OR text:Curle OR text__reviews:Curle) AND (text:silver OR text:silver OR text__reviews:silver)","qin":"Traprain AND Curle AND silver","fields":"identifier,title","wt":"json","rows":50,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}

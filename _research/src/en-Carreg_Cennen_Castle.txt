@@ -1,0 +1,94 @@
+=== SOURCE: https://coflein.gov.uk/en/site/103970
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/103970)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Carreg Cennen Castle
+Details
+Images
+Related Sites
+Related Archives
+Title Carreg Cennen Castle
+NPRN 103970
+Map Reference SN61NE
+Grid Reference SN6678919075
+Unitary (Local) Authority Carmarthenshire
+Old County Carmarthenshire
+Type Of Site CASTLE
+Period Post Medieval, Medieval
+Loading Map
+Description Carreg Cennen was the centre of the Welsh commote of Is-Cennen before the Anglo-Norman incursions. During the twelfth and thirteenth centuries it was part of the inheritance of the princes of Deheubarth and it is probable that construction of the castle took place between 1287 and 1321. Owned by the Giffard family from 1283, it remained with them until 1299 when John Giffard II was executed for his part in the baronial rising against Hugh Despenser in 1321. Ownership changed hands between various lords, until it was granted in 1340 to Henry lord of Kidwelly (later Duke of Lancaster), and thence it passed to the crown on the accession of Henry IV. In 1403 Carreg Cennen was taken by Owain Glyndwr. The castle was rendered unusable in 1462 by Yorkists after its involvement in the Wars of the Roses. In the nineteenth century Earl Cawdor carried out extensive conservation work.
+Carreg Cennen consists of a strongly walled and towered square court about 28-33m across resting on a precipice to the south. Although built in one operation the towers are all of different shapes; circular, polygonal and square. There is a great twin towered gatehouse on the north side and a splendid range of apartments on the east side of the court. The outer court had small round towers at its corners and a small gatehouse. A long walled passage leads from the inner court to a natural cave beneath the outer court (NPRN 84030). The mouth of the cave is fitted out as a dovecot.
+Ancient human remains have been found in the stalagmite accretions within the cave and several Roman coins and other objects have been recovered from the scree beneath its mouth as well as from the castle proper (NPRN 84005).
+Source: Lewis, J.M. 2006. Carreg Cennen Castle. Cardiff: Cadw: Welsh Historic Monuments.
+Cadw Listing database record number 20923
+RCAHMW, 11 March 2008
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=20923
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+20923
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+24/11/1998
+Date of Amendment
+Name of Property
+Carreg Cennen Castle
+Address
+Location
+Unitary Authority
+Carmarthenshire
+Community
+Dyffryn Cennen
+Town
+Llandeilo
+Locality
+Trapp
+Easting
+266814
+Northing
+219093
+Street Side
+Location
+Spectacularly set on a crag over the upper Cennen valley, approached from Carreg Cennen Farm, about 1.5 km E of Trap.
+Description
+Broad Class
+Defence
+Period
+History
+Ruins of a large castle with Welsh origins but rebuilt after 1283 by John Giffard of Brimpsfield, Glos., and his son John. The elder Giffard held it until 1299, except that the crown took it over 1287-9 during the rising of Rhys ap Maredudd. The Giffards also held Llandovery Castle. John Giffard II was executed for his part in the baronial rising against Edward II's favourite Hugh Despenser in 1321. Held by Despenser until his execution and then by various lords until 1340 when it was granted to Henry later Duke of Lancaster, then lord of Kidwelly, and thence it passed with the Lancaster estates to the crown on the accession of Henry IV. It seems likely that most of the building happened after 1287 and before 1321, but documentary accounts are not available. Certainly in form it follows the innovations introduced by Edward I in his Welsh castle building. Accounts of repairs in 1369 suggest that it was then very neglected, as were many other Welsh castles in the C14.
+Carreg Cennen was the centre of the Welsh commote of Is-Cennen before the Anglo-Norman incursions, and Roman coins have been found. In the C12 and C13 the site was part of the inheritance of the princes of Deheubarth: the Lord Rhys and Rhys Fychan. The first written record in 1248 says that Rhys Fychan had obtained the castle back from the English, he was driven out in 1257 by his uncle Maredudd ap Rhys, and he in turn lost it to Edward I in 1277. It was captured by the forces of Llywelyn ap Gruffudd in 1282, and lost again 1283. The castle was taken by Owain Glyndwr in the uprising of 1403 and the walls were said to have been `completely destroyed'. The castle was involved in the Wars of the Roses on the Lancastrian side and therefore rendered unusable by the Yorkists in 1462. Earl Cawdor (1817-98) undertook extensive conservation works in the C19, restoring several of the wall walks and repairing many of the openings.
+Exterior
+Castle, rubble stone with some ashlar dressings. Square inner ward with N gatehouse, round NW tower, rounded NE tower and chapel tower in centre of E side. The S and W sides rise sheer from the cliff. Two-storey hall range against the E wall. This part was built first, then shortly after followed the Barbican in front of the gatehouse and flight of steps up from the E, and shortly after that the Outer Ward extending out to the N and E.
+The Barbican approach is by a series of steps with drawbridges to the square tower with drawbridge over the ditch to the gatehouse. This was double-towered with spurred bases to half-octagonal towers and of 3 storeys. The NW tower had an upper floor possibly only accessible from a wall-gallery. The NE tower was vaulted at ground floor. E side had main rooms, storage in ground floor, kitchen, hall and solar above. From the hall a mural stair led up to the chapel at second floor level, within the square E tower.
+Curtain walls to W and S, that to W badly ruined, the S preseved to full height. Curved SW corner, not a proper tower. Vaulted passage from SE corner to cave below E outer ward. The Outer Ward defences are much reduced, a lime-kiln survives in the E part.
+Interior
+Reason for designation
+One of the outstanding castles of Britain.
+Scheduled Ancient Monument Cm 1.
+Sources
+Archaeologia Cambrensis 1857, pp 335-49; 1858 pp 10-15; 1950 pp 77-8;,
+Cadw guide book;,
+J.M. Lewis, Carreg Cennen Castle, 1990.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== (could not list the links cited by https://en.wikipedia.org/wiki/Carreg_Cennen_Castle: HTTP Error 429: Too Many Requests)

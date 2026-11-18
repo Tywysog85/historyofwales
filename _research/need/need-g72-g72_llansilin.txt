@@ -1,0 +1,281 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=638
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+638
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+04/01/1966
+Date of Amendment
+Name of Property
+Church of St Silin
+Address
+Location
+Unitary Authority
+Powys
+Community
+Llansilin
+Town
+Locality
+Llansilin village
+Easting
+320965
+Northing
+328185
+Street Side
+E
+Location
+At centre of Llansilin village. Stone-walled churchyard with iron gates at west to High Street; prominent War Memorial of Celtic Cross form; sundial.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Llansilin was in origin a 'clas' church, and in the closing years of the C13 was named as 'ecclesia Si Egedii de Kynlleith', the head of the deanery of Cynllaith. Vicars are recorded from 1334. It has been suggested by Ralegh Radford that the form of the early church was cruciform with an aisled nave; though recent archaeological investigations have thrown doubt on this. Surviving early details include a C13 lancet in the south wall, two blocked doorways (at west of north aisle and in south side) and reused early arcade capitals. The latter details are a link stylistically to Valle Crucis. This period has left only minor traces as the church was substantially rebuilt in the C15. It has been suggested the church was ruined in the early C15 at the same time as the destruction of Sycharth. The north aisle is the original nave and the part originally dedicated to St Silin; the present nave, or part of it, was formerly dedicated to St Mary. An alternative mediaeval dedication to St Giles (considered equivalent to Silin or Egidius) has been recorded.
+The church was rebuilt in unequal double-naved form c.1500. Civil War damage in 1646 included the destruction of the east window and the rood loft figures. A timber-framed spire was erected but was burned down in 1813. A south porch was added in 1771, the west gallery was repaired in 1777-8 and the interior was fitted up with box pews, some bearing the date 1782. The Royal Arms are displayed on the north aisle wall and it was stated in 1813 that the Lord's Prayer was painted on the chancel walls.
+The C19 work started with the construction of a west tower in 1832 for £522, including stairs for access to the west gallery, and the removal of the south porch in 1864. The west gallery (which had been used by musicians) was retained as an organ gallery. The principal restoration was undertaken in the 1890s at the time of the Rev. David Davies (vicar 1876-1901) to the design of Arthur Baker, architect, of Kensington, in collaboration with Harold Hughes, architect, of Bangor. This entailed the removal of the box pews, the provision of 322 free sittings and the formation of a vestry at north-east behind the resited organ. The contractor was Mr Clark of Birmingham. Stall carving by Bridgeman of Lichfield; tiles by Edwards of Ruabon.
+Exterior
+A church of double-naved form in local variegated sandstone and shaley stone; masonry dressings in sandstone or other freestone mostly dating from the C19 restoration. The masonry is generally uncoursed quasi-rubble. The north and east walls of the north aisle are battered at foot. The south wall reveals several major building periods progressing from east to west, and includes a small setback a little right of centre with prominent quoins. Slate roofs with red tile ridges. Coped gables at east and west with overlapping copings and small Celtic-cross finials at apexes. The tower added at the west in 1832 is in variously coloured sandstone, doubtless intended as a good colour match for the mediaeval masonry but in regularly coursed work weathering differently and with ashlar buttresses of apparently lighter colour.
+The east window of the present nave is of four lights in Perpendicular style, of slightly drop-arch form; two sub-arches above transom; tracery and main lights cusped; thin label mould with ends turned out. The adjacent east window of the north aisle is also in Perpendicular style, with four cusped lights and sub-lights above, without transom, and with a high sill level.
+In the south wall, from east to west, are a two-light window with trefoiled lights and sunken spandrils; a narrow lancet with hollow chamfers, possibly reset; a C19 window of two cinquefoiled lights; another C19 window of three cinquefoiled ogee lights centred above a mediaeval two-order doorway with heavy rolls in brown sandstone (roughly reconstructed [ex situ?] in drop-arch form) with an oak door showing Civil War bullet holes; and a C19 two-light window with round heads. In the north wall, from east to west, are a lean-to shed, a two-light window with cinquefoiled heads and sunk spandrils, and a C19 two-light window with foliated label moulding. At the west of the north aisle is a C19 two-light window in a former door opening.
+The tower is of three storeys with crocket-finial angle buttresses to the top storey merging into gabled crossed buttresses beneath. The parapet is crenellated and corbelled. Slight offset at the base of the top storey. Plain single light belfry openings on all sides, with a sill string to west. Single light to west in the ringers' storey, with simple hood mould and sill string course. Plain main west doorway with simple hood mould and outer iron gates.
+A stone memorial to Huw Morus, against the south wall, was put up in 1874 to replace the worn stone written about by George Borrow in Wild Wales.
+Interior
+The church is entered by the west porch in the base of the tower. The porch is stone-flagged and there is a stone staircase (to the gallery and tower) at left. The tower has bells and a clock of 1848.
+Pointed door to nave, entering beneath the timber support structure of the gallery. The exceptional quality of this church is evident in the first view of the nave and chancel. The nave roof is of four bays with arch-braced collar beam trusses with cusped struts and windbraces. The nave is a little wider than the north aisle (which was the original nave), from which it is separated by an arcade of four pointed arches on octagonal piers. The nave and aisle are stone flagged and planned as one for the purpose of setting out the pews, which are separated by two main passages, a passage at rear and a passage to the south door. Panelled pews with carved top rail and ends. C18 pulpit to right, with sound-board. At the chancel steps, centrally, is a fine brass chandelier, known as the Seren Silin, made by Richard Roberts of Birmingham, a native of Llansilin, in 1824; it has a lowering mechanism.
+The west gallery is supported by a late mediaeval timber frame (large timbers, cusped braces - possibly reused from a rood screen?) Above the west gallery is a Commandments board with Moses and Aaron, painted on canvas, which was formerly in the chancel of the north nave; it carries the names of late C18 churchwardens. The gallery balustrade has C18 splat balusters. Beneath the gallery is a poor-box dated 1661. Above the gallery hangs a timber chandelier of the C17. At east end of the north aisle are two preserved box pews, and a low screen to the vestry formed of reused box-pew wainscot. C17 font and cover at the west end of the nave.
+Small step up to chancel. The chancel is paved in red quarry tiles with strips of encaustic tiles. Its high point is the three-bays of C15 celure of barrel form with traceried panels (originally there was a similar celure to both chancels). It is tied by three large chamfered and stopped beams with cusped struts above. Double choirstalls each side by Baker, incorporating reused carved C17 wainscot. Organ at left, complete with original hand-blowing lever and indicator. Vestry to north, at the nave floor level.
+Two steps up to sanctuary, with a hardwood Communion rail without gate. Carolean altar table, one end uncarved. Panelling on full width of the east wall with returns each side.
+Monuments include a Baroque carved memorial on the south wall to Sir William Williams of Glascoed, Speaker of the Commons, with urns, arms, cherubs and pilasters, 1700. Another large Baroque memorial on the north wall is to David Morris of Penybont, with an inscription detailing the history of his property, 1719, a splendid example of the use made of church memorials to publicise title. This memorial has a fine wrought iron grille at the foot and a plaster coving above. Display of former box-pew brass nameplates on wall of north aisle. Also on the north aisle wall are the Royal Arms, in plaster, now painted white, but paradoxically those of Queen Anne post-1707 together with a Foulkes monument of 1762, in time of George III, evidently put up at the same time. Was this an anti-Hanoverian gesture?
+The east window features the four Evangelists and the Ascension, by Powell and Sons. The east window of the north aisle (installed 1875) commemorates Huw Morris of Eos Ceiriog, Royalist satirical poet, d.1705 (buried in churchyard).
+Reason for designation
+Listed at grade I as a church preserving unusually fine C15 and some earlier fabric, plus important post-mediaeval features, and which has undergone sensitive restoration by Baker in the C19 leading to a result of exceptional character.
+Sources
+E Beazley & P Howell, Companion Guide to North Wales (1975), p.267;,
+G Borrow, Wild Wales (Everyman ed., 1906) p.388ff,
+E Hubbard, Clwyd (Buildings of Wales Series, 1986) pp.241-2;,
+K E Jones, Llansilin Parish Church (church leaflet, 1990);,
+Lloyd-Williams and Underwood, Architectural Antiquities and Village Churches of Denbighshire (1872) no. 49;,
+S Glynne, 'Notes on Historic Churches' in Archaeologia Cambrensis (1884) pp.190-91 (written 1853);,
+C A Ralegh Radford in Archaeologia Cambrensis CXV (1966);,
+P Smith, Houses of the Welsh Countryside (1988) Map 55;,
+D R Thomas, History of St Asaph (1906-13) III p.17;,
+Byegones, 17 8 1932;,
+Royal Commission on Historic Monuments, Inventory of Denbighshire (1914) p156;,
+CPAT Church report (SMR PRN 101080);,
+Arthur Baker, Plan of Church 1890, in church.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cpat.org.uk/Archive/churches/montgom/101080.htm
+TITLE: Clwyd-Powys Archaeological Trust - Projects - Longer - Historic Churches - Montgomeryshire Churches Survey - Llansilin
+(opened as https://heneb.org.uk/archive/cpat/Archive/churches/montgom/101080.htm)
+Clwyd-Powys Archaeological Trust - Projects - Longer - Historic Churches - Montgomeryshire Churches Survey - Llansilin
+Cymraeg / English
+------->
+Back Home
+Index to Montgomeryshire Churches survey
+Montgomeryshire Churches Survey
+Church of St Silin , Llansilin
+Llansilin Church is in the Diocese of St Asaph, in the community of Llansilin in the county of Powys. It is located at Ordnance Survey national grid reference SJ2096428184.
+At one time it was dedicated to St Giles.
+The church is recorded in the CPAT Historic Environment Record as number 101080 and this number should be quoted in all correspondence.
+Summary
+Llansilin is a double-naved church dedicated to St Silin, and originally a clas foundation. Remains of a 13thC cruciform building are still visible, and the complicated sequence evidenced by masonry changes has been unravelled by Ralegh Radford. Most of
+the architectural features are Perpendicular, but there are two blocked doorways of earlier date and a 13thC lancet. Its tower is much later, constructed in 1832. Perhaps the only medieval fittings are an early cross-incised altar stone and some of the
+roof beams, but there is a good range of 17thC and 18thC wooden furnishings including a dug-out chest, a pillar poorbox, an altar table, a font cover, as well as the west gallery. The early 18thC plaster Royal Arms, and several interesting memorials should
+also be mentioned. The churchyard is large and sub-oval, perhaps with an earlier or inner circuit still discernible. There is a sundial of 1717 and a few 18thC ledgers.
+A complicated church which has the Perpendicular as its dominant style but with earlier features.
+North aisle shows some differences in masonry between its west wall and those on the north and east. The former has an earlier doorway, thought to be Early English, the latter pair a batter which is not present in the chancel to the south. The windows are
+Perpendicular though much renewed.
+The south nave and chancel show several phases of walling in the south front. That at the extreme east is obviously the earliest, that next to it has a re-set lancet, the only pre-Perpendicular window in this south cell. The rest of the wall could be
+15thC, but the angles appear to have been rebuilt, as does the gable at the east end.
+The tower dates to 1832.
+In 1966 C.A.R. Radford defined a sequence which in simplified form is as follows:
+i) cruciform church of first quarter of the 13thC, the date in keeping with clas status. Surviving features include fragments of a doorway and the wall in which it was set, namely the present west wall of the north aisle; a now blocked doorway
+reconstructed in the south wall; a lancet now re-set in the south wall; the western respond of the arcade between aisle and nave, and a fragment of the capital on the east respond.
+Radford adduced that the west wall of the north aisle was originally the west wall of the 13thC nave, and that the extreme east of the south wall was part of the south transept of a cruciform church. The south transept originally extended further east, the
+original chancel lay some metres further east, the north transept and north wall have disappeared completely, the present north wall is on the line of the north arcade of the cruciform church and the present arcade is on the line of the south arcade.
+ii) chapel added in the angle between the south transept and south aisle of the cruciform church. Evidenced by masonry change, and by chamfered inset of its west wall. Date of addition is uncertain but might bear some relationship to the decorated capital
+of the eastern respond of the present arcade which is thought to be early 14thC.
+iii) church laid waste probably in time of Owain Glyndwr at the beginning of 15thC. Remodelled in Perpendicular style. Much of east and north of church levelled and new double-naved structure constructed using some old masonry and some earlier
+architectural features. Building completed soon after 1500.
+iv) tower added in 19thC.
+While there is little to fault in this sequence, some aspects still need to be explained. The putative cruciform church was a much larger structure than the present building, with its eastern arm projecting well beyond the present east wall. However, a few
+metres east of the present chancel, the ground drops away noticeably - the absence of any sign of a building platform, and the fact that the chancel would have been constructed on a slope yet has left no signs is surprising. Secondly, the north aisle has a
+battered base and its east wall has a different alignment to that of the chancel. Both features suggest that the two naves were not built at the same time (contra Radford). Thirdly, the re-use of only a short section of the south wall of the south transept
+(though to almost its full height) is surprising. Why was the east wall not utilised? Fourthly, the proposed round-headed archway subsequently converted to a Gothic arch in the south wall implies Norman architectural detail, but this merits no comment in
+Radford's analysis.
+Parts of the following description are quoted from the 1986 publication The Buildings of Wales: Clwyd by Edward Hubbard
+History
+Llansilin is known to have been a clas establishment in the early medieval era. The foundation charter of St John's Hospital at Oswestry which is attributed to the period 1210-1215 refers to the clergy of Llansilin, confirming its collegiate status.
+In the Taxatio of 1254 it is referred to as 'Ecclesia de Llansilyn' with a value of �3 6s 8d, while in its 1291 successor it is 'Ecclia de Lanfylyn' with a value of �20 6s 8d, the chief church in the commote of Cynllaith.
+In keeping with its mother church status, Ralegh Radford posited an early 13thC cruciform church, with aisled nave, comparable with the somewhat earlier example at Tywyn, Meirioneth.
+In the past the north chancel was dedicated to St Silin, but this was superseded by the Lady Chapel on the south as the main chancel. However, there are indications, too, that during the Middle Ages the church was re-dedicated to St Giles.
+During the Civil War in 1646 initial attempts were made to fortify the church; the east window is said to have been destroyed at this time together with an image of St Silin in the chancel and figures on the rood loft.
+The south porch was added in 1771, the gallery repaired in 1777-1778.
+In 1813 it is recorded that the Lord's Prayer was painted on the walls of the chancel over the pews.
+A tower was built at the west end in 1832, replacing a timber-framed spire that had burned down in 1813.
+Glynne visited Llansilin in 1853. His notes indicate that the building was Perpendicular except for the one lancet in the south wall. At the time there was still a west gallery and pews.
+The south porch taken down in 1864, the south doorway restored and a window inserted above it; north window perhaps added at this time?
+Restoration in 1890 at a cost of �1700 was by Arthur Baker and included repairs to walls necessitating underpinning, the windows including raising the east window sill in the chancel by two feet, and the doors; church re-floored and re-seated. The plaster
+ceiling was taken down exposing the 15thC arched-braced roof of the south nave, and the wagon ceiling at its east end; a fragment of the carved rood beam also came to light. Drainage works were also undertaken.
+Architecture
+Llansilin church comprises a nave and chancel, a north aisle of similar length but narrower, and a west tower attached to the nave. It is oriented fractionally south of west.
+Fabrics: 'A' is of multi-coloured masonry (buff, grey, brown etc) including small and medium-sized lumps of sandstone of different degrees of coarseness, shale, occasional lumps of quartz and slabs of slate; many rounded pebblestones; uncoursed.
+'B' of pink and brown blocks and slabs of sandstone; some slabs used in levelling courses; more uniform than 'A'.
+'C' of regular blocks of pinkish shaley sandstone; regular coursing.
+'D' of blocks of varied coloured sandstone, less regular in appearance than 'C'.
+'E' is of irregular shale and sandstone lumps of variegated colour, medium and occasionally smaller sized stone with little coursing.
+'F' is of thin slabs of iron-stained shale plus blocks and rounded lumps of grey, brown and buff shale and sandstone; one slab of limestone.
+Roof: slates with red clay ridge tiles. Stone cross finials at east end of chancel and at ends of aisle.
+Drainage: concrete drain around north side including tower. Nothing obvious on other sides.
+Exterior
+Tower. General. In 'D'. Chamfered plinth on north and south side, not west; angle buttresses that give way to diagonal buttresses in second stage. This second stage is inset from a chamfer rather than a string course. Battlemented parapet with string
+course below and ornamented pinnacles at the corners. Weathercock on roof.
+North wall: plain, two-centred, louved window for belfry.
+East wall: in 'D', but perhaps recently cleaned and re-pointed; plain and uncrenellated parapet. Standard belfry window.
+South wall: as north side but high up in the first stage are two projecting corbels, not now supporting anything.
+West wall: two-centred doorway, the hoodmould with head-stops; outer, 18thC decorative iron gates in front of the wooden doors. Above the doorway a two-centred window with simple hoodmould. Second stage of tower has a clock face, the clock by Thomas
+Benjamin and Co. dated 1848. Then a string course and finally a standard belfry window.
+North Aisle. General. In 'A' and 'B', with the base slightly battered. Remnant plaster on the walls.
+North wall: battered base below the current ground level but revealed in drainage trench; bottom 1m or so including batter in 'B', the rest of wall in 'A'. Also at north-west angle are protruding foundation stones beneath batter - most in evidence at the
+angle itself but extending for 4m+ eastwards. From the west end: i) quoins at the north-west angle in dressed pink sandstone. ii) two-light Victorian window, cusped lancet lights and continuous hoodmould with foliate stops, the dressings of yellow
+freestone; perhaps added in 1864. A few signs of being inset. iii) rectangular window of two, two-centred cinquefoiled lights with sunken spandrels, hollow chamfers to jambs, in grey and sandy yellow freestone. None of this is entirely convincing as
+medieval stonework, except perhaps for a couple of jamb stones, and an earlier sill, slightly narrower, is left in situ beneath. iv) lean-to with chimney, slit windows of bricks, and wide doors on the east with a re-used wooden lintel.
+East wall: as north wall, with the batter in 'B', and 'A' above; batter stops abruptly before aisle gives way to chancel. Two-centred window with three cinquefoiled lights and panels above, hollow chamfers but no hoodmould; mullions replaced, but rest may
+be original though not particularly weathered.
+West wall: the masonry does not appear to be exactly as that in the north wall with more blocks and some coursing, and no recognisable distinction between lowest masonry and that above; but classed as 'A'. Blocked doorway with pinkish sandstone dressings
+for the jambs, not unlike the nearby quoins; base of doorway higher than present ground level. The arch has been removed during the insertion of a rectangular window in grey and buff sandstone which has two, two-centred lights with trefoil tracery:
+original. Above the window is a block of sandstone with worn decoration.
+Nave and Chancel. General. Not differentiated externally. There are indications that the roof has been raised; originally it was the same height as the north aisle.
+East wall: on a fractionally different alignment to east wall of north aisle. Dominated by large east window with two-centred arch with simple hoodmould; four cusped lights with transom, sub-arches and panels above. The freestone dressings do not look
+original. Masonry to south and above window is 'E' with only sparse remnants of plaster, but to the north the plaster is much more in evidence, suggesting that there may have been rebuilding and cleaning, perhaps at the time that the window was renewed;
+south-east angle rebuilt with chamfered concrete foundation at base. This is carried on as unchamfered concrete along the whole length of the chancel east wall. High up, in gable, the wall is inset also suggesting rebuilding, and clear indications, too,
+that the roof raised by 0.5m or so.
+South wall: reveals a complex of features including five windows, a blocked doorway and at least four constructional phases. Features from the east end are: i) south-east angle with some stonework of modern appearance, mixed with older material. ii) a
+short length of wall to a butt joint. Quoins at its western extremity show it to be earlier than the adjacent walling to west; quoins of pink, grey and buff sandstone. Masonry is similar to 'A' but with some slightly larger blocks. Evidence of heightening
+about 0.5m below eaves. Set in this wall is a rectangular window with two, two-centred cusped lights, sunken spandrels: a Perpendicular window in grey freestone except for its renewed mullion. iii) the next stretch of wall is in 'F' with some courses
+giving a zoned effect to the wall face; quoins of well-dressed grey sandstone. At its juncture with the next section of walling, there is an inset at window sill level, but this appears only on what would have been the west face of the cell whose south
+face is incorporated into the south wall of present structure. In the wall one lancet window with slightly hollowed chamfers, grey dressings. Note that this window is not central to this section of the wall and is thought to be reset. iv) a section of
+walling in what is probably 'A'. First comes a rectangular window with two, two-centred, cinquefoiled lights; the spandrels have lights in them and only the occasional jamb stone looks original. Next a blocked two-centred doorway of two orders with 'heavy
+fully-engaged column(s) worked on the angle' (Ralegh Radford), all in brown sandstone - inconsistencies in the setting of some of the archstones demonstrate that this was not its original form and Ralegh Radford argued that it was formerly a wider,
+round-headed arch. Above this is a rectangular three-light window with foiled ogees, entirely renewed, perhaps even a new build. v) to the west of the door by c.0.5m is what may be a butt joint running as high as the window top. Conversely this could mark
+the edge of the porch erected in 1771. vi) new section of walling is in 'A' but with some larger blocks and more rounded stones than iv). In this a rectangular window, the two lights with round heads, and angular chamfers to the jambs and lintel; some
+replacement of the dressings. vii) possible rebuilding of the south-west angle, a vertical joint line visible on the south wall and linking with a horizontal masonry change below the eaves.
+Interior
+Porch. General. Set beneath the tower. Floor of stone slabs; walls plastered and painted; flat ceiling with joists painted over.
+North wall: flight of stone stairs to the west gallery; otherwise plain.
+East wall: simple two-centred arch with chamfered jambs.
+South wall: notice boards and bench.
+North Aisle. General. Stone flag floors, mainly new but at least three graveslabs used at west end of aisle and several others in front of vestry partition (see below); benches on wooden block flooring, flush with aisle stones on south side, raised on
+north side. In line with the third column the east end is partitioned off with a low screen and curtains to form a vestry and organ chamber; this has wooden block floor. Walls plastered and painted but dressed stone of windows and arcade is bare; heating
+pipes and radiators along north wall. Roof of seven bays with arch-braced collar trusses springing from walls (though a wall plate is visible beneath the paint of the north wall), with cusped raking struts and rafters. The three western trusses are
+different: the westernmost is a cambered tie-beam with large raking struts all set into the wall; the next two lack struts and cusping. Furthermore, while the bays generally have two tiers of cusped windbraces and two sets of purlins, the western two bays
+have only a single tier of larger windbraces and a single purlin. Easternmost bay has three heavily ornamented purlins (one a ridge purlin) which presumably once supported a wagon roof over the altar.
+North wall: two splayed windows, and near east end a grating in the wall now hidden behind a cupboard; its purpose unknown. Several 18thC and later memorials, plaster coat-of-arms and a fine benefaction board, recently restored.
+East wall: splayed window with stained glass of 19thC date.
+South wall: four-bay Perpendicular arcade with thick octagonal pillars and capitals, on bases of similar size. Broad two-centred arches of two orders, but many of the voussoirs are thought to have been re-used from higher, narrower arches. The western
+respond rests on large irregular basal foundation stone; the others appear to be similar. The western respond has decorated capital with roughly carved stiff-leaf foliage. The capital of the most easterly pillar is decorated with fleurons. Eastern respond
+has a fragment of its original capital with stiff-leaf foliage decoration.
+West wall: splayed window only.
+Nave. General. Flagged floors, with one graveslab near the font, but no others noticed. Benches on flush wooden block flooring, except for a few at rear which are raised. Walls as the north aisle. Roof of four bays, higher and wider but generally similar
+to those in north aisle; note mortice holes in the southern arch bracing of the three most westerly trusses. At the western end a gallery is supported on chamfered and stopped wooden columns, and at its north and south ends pillars with cusped raking
+supports.
+North wall: three bays of the arcade as noted in north aisle.
+East wall: step up to chancel and also large tie-beam set forward of chancel.
+South wall: wall face has outward lean almost as far east as the chancel step where the face is stepped in from window sill level upwards, and becomes near vertical; matches the similar offset externally. Three splayed windows and a simple cambered reveal
+to the embrasure of former south doorway; two 19thC marble memorials.
+West wall: gallery. Above this but currently inaccessible is a commandments board with painted figures.
+Chancel. General. One step up from nave, two steps to sanctuary and altar. Floor tiled with regular encaustic patterns, and carpet over; at least one vault beneath floor. Walls as nave. Roof has three chamfered tie-beams the westernmost one higher than
+the others and representing the rood beam which supported the rood. From each, vertical cusped struts run up to support a highly ornate wagon ceiling with purlins decorated with bands of vine trail, and cusped and traceried panels; original. At the east
+end the purlins are supported on two long wall posts which run down on either side of the east window.
+North wall: two bays of the arcade as described under north aisle, plus a marble memorial of 1810. In the sanctuary pew panelling around wall, and this runs round the east wall as a backdrop to altar.
+East wall: large stained glass window, the embrasure splayed.
+South wall: two splayed windows, the sill of that lighting the sanctuary a massive worked block of stone which is reported to be the old altar slab discovered in 1890. Also a 18thC memorial and a 20thC brass.
+Churchyard
+Llansilin churchyard is a large sub-oval enclosure. It has clearly been encroached upon on the north side by the former National School building of 1823 and its associated plot. There is also a possibility of an earlier, smaller enclosure, eccentric to the
+present yard (see below: Earthworks). The ground drops gently from north to south and also beyond the church falls away to the east.
+It is well kept and is used for contemporary burial.
+Boundary: mortared stone wall on west and south, and on south-east and east a retaining wall. On north is the encroachment and then a stone wall and on the north-west, the stone wall lies inside a hedge; and it is beyond this, perhaps the original line(?),
+that there is a drop (see below).
+Monuments: fairly well packed on south and south-west, less dense to north; some including modern burials to east yet the outer part of the eastern sector is apparently devoid of marked burials. There are early 18thC ledgers (or perhaps earlier) near east
+wall of chancel but many of these are too worn to be clearly legible.
+Furniture: sundial with square plate, worn inscription indicating the gift of John Lloyd in 1717, and gnomon; set on pillar with chamfered edges and stops at the base, the surviving part of the medieval churchyard cross.
+Earthworks: raised on most sides with drops to the outer ground surface ranging from c.0.4m on the south-west to around 1.5m on south. Surrounding the church is a curvilinear scarp bank much less than 1m high on the south, east and north-east, probably an
+earlier boundary.
+Ancillary features: double and single iron gates on the west; double iron gates at north-west corner. Tarmac paths.
+Vegetation: ancient yews around east and north sides, about ten in all. Pines, conifers and deciduous trees throughout the churchyard.
+Sources consulted
+CPAT Field Visit: 22 April 1997
+Crossley 1946, 39
+Faculty 1889 St Asaph (NLW) -- restoration of church
+Glynne 1884, 190
+Hubbard 1986, 241
+Jones 1990
+Lloyd Williams and Underhill 1872. pl 46
+NMR Aberyswyth
+Quinquennial Review 1987
+Radford 1966
+Thomas 1913, 17
+Click here to view full project bibliography
+Please note that many rural churches are closed to the public at certain times. It is advisable to check when the church will be open before visiting. Information about access, or how to contact parish clergy, can often be obtained from the relevant Diocesan Office which can be found through the Church in Wales website . Further information about Llansilin Church may also be found on the St Asaph Diocese website .
+The CPAT Montgomeryshire Churches Survey Project was funded by Cadw as part of an all Wales survey of medieval parish churches.
+This HTML page has been generated from the Cadw Churches Survey database & CPAT's Regional Historic Environment Record - 17/07/2007 ( 22:02:05 ).
+Further information about this and other churches surveyed is available from the Regional Historic Environment Record, Clwyd Powys Archaeological Trust, Curatorial Section, 41 Broad Street, Welshpool, Powys, SY21 7RR tel - (01938) 553670, fax - (01938) 552179, email - [email protected] , website - www.cpat.org.uk .
+Privacy and cookies
+
+=== SOURCE: https://heneb.org.uk/archive/cpat/ycom/mont/llansilin.pdf FAILED No module named 'pypdf'
+
+=== SOURCE: https://biography.wales/article/s-MORY-HUW-1622
+TITLE: MORYS, HUW (Eos Ceiriog; 1622 - 1709), poet | Dictionary of Welsh Biography
+(opened as https://biography.wales/article/s-MORY-HUW-1622.html)
+MORYS, HUW (Eos Ceiriog; 1622 - 1709), poet | Dictionary of Welsh Biography
+Link -->
+Print
+Cite
+MORYS, HUW (Eos Ceiriog; 1622 - 1709), poet
+Name: Huw Morys
+Pseudonym: Eos Ceiriog
+Date of birth: 1622
+Date of death: 1709
+Parent: Morris ap John ap John ab Ednyfed
+Gender: Male
+Occupation: poet
+Area of activity: Poetry
+Author: David Jenkins
+Second son of Morris ap John ap John ab Ednyfed of Hafodgynfor in the parish of Llangollen, Denbighshire. Although he spent the greater part of his long life at Pontymeibion, in the parish of Llansilin, it appears that Huw was not born there as is generally supposed, but that he moved there with his father and family about the year 1647. We know that his grandfather, John ap John, owned certain lands in the commotes of Rhiwlas and Hafodgynfor, at the time of his marriage to Gwen, daughter of Thomas ap Llywelyn ap John of Rhiwlas. As far as we know the poet had two brothers, John, his senior (it appears that Huw made his home with him), and Humphrey, his junior. We have no proof that he received a better schooling than was the common lot of boys of his locality, though it is possible that he attended either the free school at Oswestry, or Ruthin grammar school. In a poem 'Ar ofyn gostegion yn amser Cromwel', the poet complains of his seven years' apprenticeship to learn a trade, and this appears to be the only evidence in support of the oft-quoted tradition that he was apprenticed to a tanner at Gwaliau in Overton, Flintshire. It is said that he forsook his apprenticeship and returned home to assist his father on the farm. That he was well patronised by the gentry of Llansilin and district is amply proved in his poems, for time and again he acknowledges his indebtedness to Sir William Williams (1634 - 1700), Glasgoed (Speaker of the House of Commons), the Myddelton family of Chirk castle, William Owen of Brogyntyn, and others. Huw was ever an ardent churchman, and a staunch royalist. He was warden of Llansilin parish church, and alternately criticised the 'Wrexham Committee,' and sang the praises of the royalist cause with great gusto. He escaped the rough treatment experienced by William Phylip of Ardudwy, and Rowland Vaughan , Caer-gai, by adopting a much more careful (and subtle) means of criticising his opponents during the Commonwealth period - he resorted to the method used in the vaticinatory poems of the 15th century of giving his characters the names of appropriate animals. Huw Morys wrote his poems so that they could be sung to popular tunes, and thus became well known throughout Wales. He was buried 31 August 1709 on the south side of Llansilin parish church. In the church wall above his grave there is a stained glass window whereon are inscribed his famous englynion cyffes (confessional verses), while another memorial window to him may be seen in the east wall. In front of Pontymeibion farmhouse a memorial in stone has been erected.
+Huw wrote many cywyddau after the patterns set by the poets of the 15th century, but they lack the power and majestic touch common to the poems of classicists like Tudur Aled . His feat was to bring into vogue a new metre based on the well-established free accented metres but also containing perfect cynghanedd. In form and content it appears to be more akin to the strict metres of the cywyddwyr than to the poetry generally called 'free verse.' At first, through the use of internal rhyme and consonance, each stanza of a poem was full of cynghanedd sain. This was further developed until each poem became an intricate metrical pattern, in which the musical effect of rhyme and consonance became more important than the content. Elegies, love poems, 'request' poems, as well as 'May' and 'Christmas' carols were written to this pattern, and as Huw Morys was pre-eminent among this school of poets (he may indeed have been the originator) this type of poetry has often been named after him. His best known poem, true to form, is the 'Elegy to Barbara Myddelton.' Huw Morys also wrote at least two interludes dealing with 'The Civil War' and 'The Prodigal Son,' and there are also extant a few poems which suggest that he wrote a third interlude entitled 'Y Cogiwr' (The Swindler).
+In 1823 a collection of his poems was published in two volumes by Walter Davies (Gwallter Mechain) entitled Eos Ceiriog, sef casgliad o bêr ganiadau Huw Morus.… This contains but two-thirds of his poems which have survived, and the text does not always compare favourably with the readings of the best manuscripts, of which Cwrtmawr MS 224B (now in the N.L.W.) may be principally in the poet's own hand. A selection of his work was published also by O. M. Edwards in the ' Cyfres y Fil ' series.
+Author
+Dr David Jenkins , (1912 - 2002)
+Sources
+Personal research
+Further Reading
+T. R. Roberts, Huw Morus (Eos Ceiriog) ei fywyd a'i waith (Newport 1910)
+Wikipedia Article: Huw Morus
+Works
+Huw Morys, Ymddiddan rhwng y gwir Brotestant a'r Eglwys (Mwythig 1707)
+Huw Morys, Y rhyfeddod mwyaf yn yr oes hon: a weithiodd Duw ar ferch ieuangc yn Sîr Ddinbŷch yn y flwyddyn o oed Jesu 1705 (Mwythig 1706?)
+Additional Links
+Wikidata: Q5951270
+Published date: 1959
+Article Copyright: http://rightsstatements.org/page/InC/1.0/
+Link -->
+Print
+Cite
+The Dictionary of Welsh Biography is provided by The National Library of Wales and the University of Wales Centre for Advanced Welsh and Celtic Studies. It is free to use and does not receive grant support. A donation would help us maintain and improve the site so that we can continue to acknowledge Welsh men and women who have made notable contributions to life in Wales and beyond.
+Find out more on our sponsorship page .
+Donate
+APA Citation
+×
+Jenkins, D., (1959). MORYS, HUW (Eos Ceiriog; 1622 - 1709), poet. Dictionary of Welsh Biography . Retrieved 20 Jan 2026, from https://biography.wales/article/s-MORY-HUW-1622
+Copy to Clipboard
+-->

@@ -1,0 +1,9 @@
+=== SOURCE: https://www.yrysgwrn.com/en/hedd-wyn
+TITLE: One moment, please...
+One moment, please...
+Please wait while your request is being verified...
+
+=== SOURCE: https://www.bbc.co.uk/cymrufyw/search?q=Hedd+Wyn+Rhyfel FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://archive.org/advancedsearch.php?q=Cerddi+r+Bugail&fl[]=identifier&output=json
+{"responseHeader":{"status":0,"QTime":389,"params":{"query":"((text:Cerddi OR text:Cerddi OR text__reviews:Cerddi)(text:Bugail OR text:Bugail OR text__reviews:Bugail)) OR (text:"Cerddi r Bugail" OR text:"Cerddi r Bugail" OR text__reviews:"Cerddi r Bugail")","qin":"Cerddi r Bugail","fields":"identifier","wt":"json","start":0}},"response":{"numFound":1,"start":0,"docs":[{"identifier":"lonfain0000prit"}]}}

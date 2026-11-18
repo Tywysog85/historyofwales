@@ -1,0 +1,477 @@
+=== SOURCE: https://coflein.gov.uk/en/site/95633
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/95633)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Kidwelly Castle, Kidwelly
+Details
+Images
+Related Sites
+Related Archives
+Title Kidwelly Castle, Kidwelly
+NPRN 95633
+Map Reference SN40NW
+Grid Reference SN4089707049
+Unitary (Local) Authority Carmarthenshire
+Old County Carmarthenshire
+Type Of Site CASTLE
+Period Medieval
+Loading Map
+Description Kidwelly Castle is an imposing ruin, situated on a scarp above the upper tidal limit of the Gwendraeth Fach Estuary. It was built for Roger, Bishop of Salisbury (1102-1139) as the centre of a significant lordship comprising the commote of Cydweli. The castle was established between 1106 and 1115, at the same time as the Benedictine Priory, now St Mary's Church (NPRN 301847), located some 180m south (upstream, on the other opposite side of the estuary). The priory was also contemporary with Capel Cadog (NPRN 418), some 360m to its north-north-east. By the 1130s the castle was held by Maurice de Londres, Lord of Ogmore, Glamorgan. The castle was held by the familiy until 1216, although there were intervening periods when the castle was in Welsh hands, following its capture. In the 1160s the castle was held by the Lord Rhys (Rhys ap Gruffudd), and it is thought that the earliest survivig piece of masonry in the outer curtain wall may date to this time. In the early thirteenth century the castle passed to the Chaworth family. In 1283 the king granted Kidwelly to William de Valence, Earl of Pembroke (died 1296), but on his death it reverted to the Chaworth heiress, Matilda (who married Henry Earl of Lancaster in 1345). The castle passed to John of Gaunt, Earl of Lancater in 1362.
+The castle is a Grade I listed building, considered one of the finest castles in Wales. Roger's castle consisted of a D shaped ringwork (the line of which dictated the position of the later outer curtain wall), constructed of earth and timber. The south-west section held the small medieval walled borough (NPRN 33065). The castle gardens (NPRN 79038) occupied its north-east section, which, with the castle itself, is a Scheduled Ancient Monument. No trace remains of the original castle buildings. The castle's square inner ward was the first phase of building work carried out by the Chaworth family. It has a circular tower at each corner and is thought to have been completed by 1283, when the king stayed for several days. The existing hall and chapel were built slightly later than the original internal buildings, about which little is known. The castle's outer ward, constructed around 1270-1290, consists of a D shaped enclosure with north and south gates and three D shaped towers. It is thought that William de Valance continued building work in the late thirteenth century. The outer curtain wall was rebuilt at around 1300, with only part of the central section retained. The remains of this run from the tower closest to the great gatehouse to the north gate and the adjacent (collapsed) tower, where it meets the inner ward's north tower. In the late fourteenth century a new hall with solar was constructed along the inner ward's east side, with a new kitchen opposite. The chapel was built around this time, in a tower projecting down the scarp below the south-east tower. The outer ward's towers and curtain walls had their tops raised at this time. The inner ward's north-east and both west towers were heightened.
+It seems likely that the court walls were never visible from outside the castle, being overshaddowed by the outer wall. This would have effected the visual and symbolic impact of the four great towers, each one sufficient to signal lordship at a lesser castle. The castle was maintained into the sixteenth century.
+Sources include:
+Cadw, Guide to Kidwelly Castle, revised 4th edition (2007)
+John Wiles, RCAHMW, 26 Janiuary 2008
+Resources Download Type Source Description pdf HRS - Heritage Recording Services Wales Project Archives Report of an Archaeological Watching Brief during works to the Visitors Car Park, Kidwelly Castle, Kidwelly, produced by Richard Scott Jones of Heritage Recording Service Wales, January 2024. Report no: 277.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11876
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+11876
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+12/05/1963
+Date of Amendment
+Name of Property
+Kidwelly Castle
+Address
+Location
+Unitary Authority
+Carmarthenshire
+Community
+Kidwelly
+Town
+Kidwelly
+Locality
+Kidwelly/Cydweli
+Easting
+240897
+Northing
+207049
+Street Side
+Location
+Situated on a bluff above W bank of Gwendraeth Fach, across river from modern town centre.
+Description
+Broad Class
+Defence
+Period
+History
+Norman castle founded c1106 by Bishop Roger of Salisbury. Maurice de Londres was Lord of Kidwelly at time of the uprising of the Lady Gwenllian 1136. Control passed back to the Welsh under the Lord Rhys c1159, and Rhys is said to have built a castle at Kidwelly in 1190. In Norman hands by 1201, retaken by Rhys Grug 1215 and by Llywelyn the Great 1231. Norman control re-established by 1244 when the de Londres heiress Hawise (d1274) married Patrick de Chaworth (d1258). Pain de Chaworth (d1279) rebuilt inner ward of castle after his return from the Eighth Crusade, 1273. Passed in 1283 to an infant heiress, betrothed 1291 to Henry, son of Edward I's brother Edmund of Lancaster. Under Henry (d1345) and his son Henry, 1st Duke of Lancaster, (d1361) the castle was probably completed. Under royal control from 1399. Besieged 1403 by Henry Dwnn during the Glyndwr uprising. Granted to Sir Rhys ap Thomas after 1485 but reverted to crown 1531. In decay by early C17, owned by the Vaughans of Golden Grove from 1630 to 1927 when the Earl of Cawdor gave it to the state. Excavations 1930-1 by Sir C. Fox and C.A.R. Radford.
+Originally a semi-circular ringwork of c1106, square stone inner ward with four round corner towers built in 1270s. Hall added to E side c1298, and chapel projecting from SE tower possibly of same date. In early C14 outer walls with 4 towers and a small N gatehouse replaced the palisade, and the towers of the inner ward were raised. Large main S gatehouse was begun in earlier C14 but not complete when damaged in Glyndwr uprising 1403, finished 1422. Domestic additions c1485-1525.
+Exterior
+Rubble stone, mainly millstone grit boulders with sandstone, and some Sutton limestone for dressings. Twin-towered S gatehouse of massive scale. Semi-circular outer ward wall facing W with four towers, one collapsed, and square inner ward with four corner towers linked by straight stretches of curtain wall to SE corner of gatehouse and NE end of outer ward wall. SW tower has domed vault. Hall against E side of inner ward. Fine polygonal-ended chapel projecting E from inner ward SE tower, with cross-gabled sacristy tower to S. Kitchen of c1500 in SW corner. In outer ward are two large gabled ranges, the Tudor Hall, against W wall of inner ward, c1500, and another in NE corner N of NE tower of inner ward, probably of same date.
+Interior
+Reason for designation
+Listed as one of the finest castles in Wales. Scheduled Ancient Monument.
+Sources
+J.R. Kenyon, Kidwelly Castle (Guide book), 1986;,
+C.A.R. Radford, Kidwelly Castle (Guide book), 1952;,
+H.M. Colvin ed., History of the King's Works, 1963 685-7;,
+Archaeologia, 1933 93-138.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://cadw.gov.wales/daysout/kidwellycastle/?lang=en
+TITLE: Kidwelly Castle | Cadw
+(opened as https://cadw.gov.wales/visit/places-to-visit/kidwelly-castle?lang=en)
+Norman stronghold is a match for the greatest castles of Wales
+See Kidwelly Castle rising above the river Gwendraeth on a misty morning and prepare to be amazed. This is the medieval fortress of everyone’s dreams.
+That’s probably why it appears in the very first scene of ‘Monty Python and the Holy Grail’. But it would have been no laughing matter to attack this military stronghold.
+Kidwelly began in the early 12th century as a Norman ‘ringwork’ castle made of wood and protected only by an earthen bank and ditch. Not surprisingly it was under constant attack by Welsh princes including the Lord Rhys, who captured it in 1159.
+Four decades later the Normans were back in charge. By the 1280s the Chaworth brothers, powerful Marcher lords, had created the stone ‘castle within a castle’ that still stands today.
+Imagine being a Welsh attacker. First you had to conquer the great gatehouse with its drawbridge and portcullis, a hail of arrows and rocks raining down on you. Breach these outer defences and you were faced by the four towers of the inner ward. No way forward – and nowhere to hide. A true killing zone.
+After centuries of see-sawing conflict between Norman invaders and native princes Kidwelly was now a match for any castle in Wales. The gatehouse added by the Duchy of Lancaster was the icing on the cake. Even the forces of Owain Glyndŵr couldn’t break through.
+How to visit
+purchase your admission tickets on arrival or book online to save 5%*
+view our opening times and prices below
+check Welsh Government health & safety advice before visiting.
+*Booking online guarantees the best price for your visit. Online ticket prices include a 5% discount and are non-refundable.
+More about Kidwelly Castle
+Gallery
+Expand image
+Expand image
+Expand image
+Expand image
+Y neuadd a heulfa / The hall and solar
+Y ward allanol / The outer ward
+Y ward fewnol / The inner ward
+Ystafell fewnol yn y porthdy / Interior room in the gatehouse
+Y ward fewnol / The inner ward
+Y ward fewnol / The inner ward
+Previous image
+Next image
+Close image gallery
+Opening times & prices
+Opening times
+1st March
+- 30th June
+9.30am-5pm
+1st July
+- 31st August
+9.30am-6pm
+1st September
+- 31st October
+9.30am-5pm
+1st November
+- 28th February
+10am-4pm
+Last admission 30 minutes before closing
+Closed 24, 25, 26 December and 1 January
+Please note: during extreme weather conditions we may need to close monuments at short notice, please check our social media channels before visiting to ensure the site is open and safe to visit.
+Facebook @Cadw | X @cadwwales
+Prices
+1st September 2026
+- 31st March 2027
+Category
+Price
+Members
+- Join now
+Free
+Adult
+£8.90
+Family (2 adults & up to 3 children)
+£28.50
+Family (1 adult & up to 3 children)
+£19.60
+Disabled person and companion
+Free
+Juniors (Aged 5-17) / Students*
+£6.20
+Seniors (Aged 65+)
+£8.00
+Cadw £1 ticket – for those on Universal Credit and other named benefits
+All children under 5 receive free entry.
+*Student photo ID card is required to be shown on entry
+Blue Light Card holders and HM Armed Forces & Veterans receive 10% off individual admission (not available online).
+Visitor information
+Facilities
+Access guide
+Please read our accessibility guidance for information on how to plan your visit.
+Kidwelly Castle — Access Guide
+Baby changing
+Toilets available with baby changing facilities.
+Bikes access
+Bike storage area available in car park or close to site.
+Car park
+Approx. 11 parking spaces on site.
+There is a large free parking area a short walk from the monument with 1 dedicated disabled space.
+Disabled person access
+There is an incline to main entrance. Access is on a wide concrete path with a non slip surface, which leads on to a wooden slatted bridge.
+There is wheelchair/buggy access in visitor centre and the monument.
+Access to upper levels of monument is limited to walkers.
+Dogs welcome
+Dogs on short leads welcome to access ground floor levels of the site.
+EV charging points
+Two Type 2 (22kW) electric charge points available in castle car park — charges for use apply.
+Portable hearing
+A portable induction loop is available.
+Toilets
+Visitor toilets are available at this site.
+Walking difficulty
+Terrain: Level 2 – Easy
+Features
+Exhibition
+On-site exhibition within monument.
+Gift shop
+Gift shop at this site offering a range of products and guidebooks.
+Venue hire
+This site is available to hire for events, filming and exhibitions.
+Resources
+Guidebook
+Site guidebook available to purchase in the visitor centre.
+Our online shop is in development and will be available later in 2026.
+Restrictions
+Drone policy
+Please read our policy information about flying drones at Cadw monuments: read the guidance
+No smoking
+Smoking is not permitted.
+Schools
+School visits
+To book your free self-led education visit to this site, follow these simple steps in our self-led education visits section .
+While you're there, check out our free learning resources to help with your time travel adventure!
+Health & Safety
+Health & Safety
+There is a sloped ent
+
+=== SOURCE: https://web.archive.org/web/20180812005718/http://cadw.gov.wales/daysout/kidwellycastle/?lang=en FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://cadw.gov.wales/more-about-kidwelly-castle
+TITLE: More about Kidwelly Castle | Cadw
+The invading Normans took only a few years to conquer England after the Battle of Hastings in 1066.
+But Wales held out for two-and-a-half centuries.
+Kidwelly Castle is a symbol of this enduring conflict. And it was here in 1136 that a warrior princess turned herself into one of Welsh history’s greatest heroines.
+Gwenllian was authentic Welsh royalty – sister of the northern prince Owain Gwynedd and wife of Gruffudd ap Rhys, lord of Deheubarth. But she definitely didn’t live the life of a pampered princess.
+Under constant threat from the Normans she was forced to hide away in the deep forests, where she raised four sons. Her husband was busy building an army and plotting lightning raids. But he chose the wrong time to head north for help.
+In his absence Maurice de Londres, lord of Kidwelly Castle, began to gather forces for a counter-attack. He had to be stopped. So Gwenllian donned her battledress and entered the field herself. She was ‘like some second Queen of the Amazons’, said the admiring historian Gerald of Wales. Some call her the Welsh Boudicca – the only woman to lead a medieval Welsh army into battle.
+But they were no match for the Normans. She was captured and beheaded for treason. It’s said a spring welled up where she died – still known as Maes Gwenllian, or the Field of Gwenllian.
+Her death wasn’t in vain. She inspired a popular uprising that swept the Normans out of West Wales. Finally true poetic justice was achieved by her youngest son, Rhys ap Gruffudd, who was just four years old when his mother died.
+The Lord Rhys, as he was later known, captured Kidwelly Castle in 1159 and was recognised by King Henry II as the undisputed ruler of the region. But his death in 1197 provoked a power struggle. Just four years later the castle was back in Anglo-Norman hands.
+You can pay tribute to brave and beautiful Princess Gwenllian at her monument near the castle gatehouse. You might even spot the headless ghost that’s reputed to stalk the grounds.
+
+=== SOURCE: https://archive.org/details/struggleformaste0000carp/mode/1up
+TITLE: The struggle for mastery : Britain 1066-1284 : Carpenter, David (David A.) : Free Download, Borrow, and Streaming : Internet Archive
+The struggle for mastery : Britain 1066-1284
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The struggle for mastery : Britain 1066-1284
+by
+Carpenter, David (David A.)
+Publication date
+2004
+Topics
+Normans -- Wales -- History , Normans , Great Britain -- History -- Medieval period, 1066-1485 , Great Britain -- History -- Norman period, 1066-1154 , Great Britain -- History -- Angevin period, 1154-1216 , Great Britain -- History -- Henry III, 1216-1272 , Great Britain -- History -- Edward I, 1272-1307 , Wales -- History -- 1063-1284 , Great Britain -- History -- Anglo-Norman period, 1066-1204 , Grande-Bretagne -- 1066-1688 , Great Britain , Wales
+Publisher
+London ; New York : Penguin Books
+Collection
+internetarchivebooks ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.3G
+xxiv, 615 pages : 20 cm
+[This] is [an] account of the tumultuous centuries that saw a profound reshaping of Britain - between the Norman invasion of England and the conquest of Wales under Edward I. As Norman and Anglo-Saxon peoples integrated, a new English identity emerged. Yet while their monarchs concentrated on defending a continental empire. Britain's other rulers developed their own plans for mastery. The Welsh struggled both to throw back Norman conquerors and establish dominion over one another, and the Scottish kings expanded their territory and forged a state powerful enough to repulse English invasion. Interweaving the shifting fortunes of British rulers with the wider transformation of economics, languages, politics, and social and religious life, [the author] provides an ... understanding of the momentous era of Medieval Britain. -Back cover
+Originally published: London: Allen Lane, 2003
+Includes bibliographical references (pages 541-567) and index
+The peoples of Britain -- The economies of Britain -- The Norman Conquest of England, 1066-87 -- Wales, Scotland and the Normans, 1058-94 -- Britain and the Anglo-Norman realm, 1087-1135 -- Britain remodelled: King Stephen, 1135-54, King David, 1124-53, and the Welsh rulers -- King Henry II, Britain and Ireland, 1154-89 -- Richard the Lionheart, 1189-99, and William the Lion, 1165-1214 -- The reign of King John, 1199-1216 -- The minority of Henry III and its sequel, 1216-34, Llywelyn the Great, 1194-1240, and Alexander II, 1214-49 -- Britain during the personal rule of King Henry III, 1234-58 -- The tribulations of Henry III, the triumphs of Alexander III and Llywelyn, Prince of Wales, 1255-72 -- Structures of society -- Church, religion, literacy and learning -- King Edward I: the Parliamentary State -- Wales and Scotland: conquest and coexistence
+Notes
+map text are cut and some pages text are cut like leaf 560-561,562-563
+Access-restricted-item
+true
+Addeddate
+2021-02-08 19:01:02
+Boxid
+IA40057212
+Camera
+USB PTP Class Camera
+Collection_set
+printdisabled
+External-identifier
+urn:oclc:record:1245817539
+urn:lcp:struggleformaste0000carp:lcpdf:9c88b54d-7a8b-460b-bfff-022720d18de7
+urn:lcp:struggleformaste0000carp:epub:914d1a50-c5d5-426a-b57b-65ca5ba9e94a
+Foldoutcount
+0
+Grant_report
+Arcadia #4281
+Identifier
+struggleformaste0000carp
+Identifier-ark
+ark:/13960/t1qg8tw4z
+Invoice
+2089
+Isbn
+0140148248
+9780140148244
+Ocr
+tesseract 4.1.1
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+1.0000
+Ocr_module_version
+0.0.11
+Ocr_parameters
+-l eng
+Old_pallet
+IA-NS-2000226
+Openlibrary_edition
+OL7348814M
+Openlibrary_work
+OL1872293W
+Page_number_confidence
+98
+Page_number_module_version
+1.0.5
+Pages
+646
+Pdf_module_version
+0.0.7
+Ppi
+300
+Rcs_key
+24143
+Republisher_date
+20210208171442
+Republisher_operator
+associate-queeny-veroy@archive.org
+Republisher_time
+755
+Scandate
+20210204182424
+Scanner
+station46.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+0140148248
+Source
+removed
+Tts_version
+4.2-initial-97-g35291955
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+845
+Views
+31
+Favorites
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station46.cebu
+on February 4, 2021
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://www.british-film-locations.com/Monty-Python-and-the-Holy-Grail-1975 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.owain-glyndwr.wales/timeline/timeline_1403.html
+TITLE: OwainGlyndwr - Timeline - 1403
+﻿
+OwainGlyndwr - Timeline - 1403
+February 22 nd , 1403 - The town of Hope was liberated by Glyndŵr’s men.
+May 15 th , 1403 - Prince Henry - the son of Henry IV - destroyed Glyndŵr's homes at Sycharth and Glyndyfrdwy.
+June 1403 - Prince Henry ordered the bailiffs in the Hundred of Wirral to prohibit the sale of grain or provisions to the Welshmen of Flint or other parts of Wales.
+June 24 th , 1403 - The Welsh of Brycheiniog attacked Brecon Castle.
+July 3 rd , 1403 - After they had put Llandovery Castle under siege, Glyndŵr’s army continued down the Towy valley.
+July 3 rd , 1403 - At Llandeilo Fawr Glyndŵr joined up with Henry Dwn who had attacked Dinefwr Castle.
+July 5 th , 1403 - Glyndŵr and 800 men attacked Carreg Cennen Castle, which was defended by John Scudamore.
+July 1403 - Glyndŵr took the castles of Dryslwyn, Llansteffan and Newcastle Emlyn - and also Carmarthen on July 6 th .
+July 8 th , 1403 - Glyndŵr visited Hopcyn ap Tomas ab Einion in Laugharne for advice as he was a ‘master of Brut’.
+July 11 th , 1403 - Lord Carew’s men defeated part of Glyndŵr’s army near St Clears.
+July 21 st , 1403 - The Battle of Shrewsbury.
+July/August 1403 - Glyndŵr moved through South Wales and Hywel Gwynedd attacked in the North.
+August 13 th , 1403 - Henry Dwn and his son led an attack on Kidwelly Castle.
+September 24 th , 1403 – Henry IV arrived at Carmarthen on a ‘Royal Expedition’.
+November - A French fleet joined Glyndŵr in attacking Caernarfon Castle.
+By December 1403 - Glyndŵr controlled almost the whole of Wales.
+Event
+Images (Rollover)
+Cymraeg
+Timeline - 1403
+Navigate
+Timeline - Concise
+Timeline - Pre 1400
+Timeline - 1400
+Timeline - 1401
+Timeline - 1402
+Timeline - 1403
+Timeline - 1404
+Timeline - 1405
+Timeline - 1406-1409
+Timeline - 1410-1416
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=11876
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+11876
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+12/05/1963
+Date of Amendment
+Name of Property
+Kidwelly Castle
+Address
+Location
+Unitary Authority
+Carmarthenshire
+Community
+Kidwelly
+Town
+Kidwelly
+Locality
+Kidwelly/Cydweli
+Easting
+240897
+Northing
+207049
+Street Side
+Location
+Situated on a bluff above W bank of Gwendraeth Fach, across river from modern town centre.
+Description
+Broad Class
+Defence
+Period
+History
+Norman castle founded c1106 by Bishop Roger of Salisbury. Maurice de Londres was Lord of Kidwelly at time of the uprising of the Lady Gwenllian 1136. Control passed back to the Welsh under the Lord Rhys c1159, and Rhys is said to have built a castle at Kidwelly in 1190. In Norman hands by 1201, retaken by Rhys Grug 1215 and by Llywelyn the Great 1231. Norman control re-established by 1244 when the de Londres heiress Hawise (d1274) married Patrick de Chaworth (d1258). Pain de Chaworth (d1279) rebuilt inner ward of castle after his return from the Eighth Crusade, 1273. Passed in 1283 to an infant heiress, betrothed 1291 to Henry, son of Edward I's brother Edmund of Lancaster. Under Henry (d1345) and his son Henry, 1st Duke of Lancaster, (d1361) the castle was probably completed. Under royal control from 1399. Besieged 1403 by Henry Dwnn during the Glyndwr uprising. Granted to Sir Rhys ap Thomas after 1485 but reverted to crown 1531. In decay by early C17, owned by the Vaughans of Golden Grove from 1630 to 1927 when the Earl of Cawdor gave it to the state. Excavations 1930-1 by Sir C. Fox and C.A.R. Radford.
+Originally a semi-circular ringwork of c1106, square stone inner ward with four round corner towers built in 1270s. Hall added to E side c1298, and chapel projecting from SE tower possibly of same date. In early C14 outer walls with 4 towers and a small N gatehouse replaced the palisade, and the towers of the inner ward were raised. Large main S gatehouse was begun in earlier C14 but not complete when damaged in Glyndwr uprising 1403, finished 1422. Domestic additions c1485-1525.
+Exterior
+Rubble stone, mainly millstone grit boulders with sandstone, and some Sutton limestone for dressings. Twin-towered S gatehouse of massive scale. Semi-circular outer ward wall facing W with four towers, one collapsed, and square inner ward with four corner towers linked by straight stretches of curtain wall to SE corner of gatehouse and NE end of outer ward wall. SW tower has domed vault. Hall against E side of inner ward. Fine polygonal-ended chapel projecting E from inner ward SE tower, with cross-gabled sacristy tower to S. Kitchen of c1500 in SW corner. In outer ward are two large gabled ranges, the Tudor Hall, against W wall of inner ward, c1500, and another in NE corner N of NE tower of inner ward, probably of same date.
+Interior
+Reason for designation
+Listed as one of the finest castles in Wales. Scheduled Ancient Monument.
+Sources
+J.R. Kenyon, Kidwelly Castle (Guide book), 1986;,
+C.A.R. Radford, Kidwelly Castle (Guide book), 1952;,
+H.M. Colvin ed., History of the King's Works, 1963 685-7;,
+Archaeologia, 1933 93-138.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://web.archive.org/web/20210127184631/http://www.british-film-locations.com/Monty-Python-and-the-Holy-Grail-1975
+https://www.robinofsherwood.org/SA/ros_locations.html

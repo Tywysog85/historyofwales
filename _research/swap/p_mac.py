@@ -1,0 +1,23 @@
+F="/home/user/historyofwales/src/event_long_modern_b.py"
+R=[
+("In the early hours of 10 February 1963 a bomb put out the transformer that powered the works at Tryweryn. It was the first act of Mudiad Amddiffyn Cymru, the Movement for the Defence of Wales.[[cite:mb-mac-wiki]]",
+ "In the early hours of 10 February 1963 a bomb put out the transformer that powered the works at Tryweryn. It was planted by the three young men of Mudiad Amddiffyn Cymru, the Movement for the Defence of Wales, formed that winter.[[cite:g15-bbc-mac2023,g15-walesonline-owainwilliams]]"),
+("Yn oriau mân 10 Chwefror 1963 dinistriodd bom y newidydd a roddai drydan i’r gwaith yn Nhryweryn. Hon oedd gweithred gyntaf Mudiad Amddiffyn Cymru.[[cite:mb-mac-wiki]]",
+ "Yn oriau mân 10 Chwefror 1963 dinistriodd bom y newidydd a roddai drydan i’r gwaith yn Nhryweryn. Fe’i gosodwyd gan dri gŵr ifanc Mudiad Amddiffyn Cymru, a ffurfiwyd y gaeaf hwnnw.[[cite:g15-bbc-mac2023,g15-walesonline-owainwilliams]]"),
+("|| Founded | 1962, at Owain Williams’s café in Pwllheli","|| Founded | Early 1963"),
+("|| Sefydlwyd | 1962, yng nghaffi Owain Williams ym Mhwllheli","|| Sefydlwyd | Dechrau 1963"),
+("The three had watched Wales speak with one voice against the drowning of Cwm Tryweryn, and be ignored. MAC was formed in 1962 at Owain Williams’s café in Pwllheli out of that anger.[[cite:mb-mac-wiki]][[cite:mb-tryweryn-wiki]]",
+ "The three had watched Wales speak with one voice against the drowning of Cwm Tryweryn, and be ignored. Owain Williams believed that only a drastic step could halt the dam and awaken ordinary people to a new national spirit, and early in 1963 he, Emyr Llewelyn and John Albert Jones formed MAC.[[cite:g15-nlw-ymgyrchu,g15-walesonline-owainwilliams,g15-bbc-mac2023]]"),
+("Roedd y tri wedi gweld Cymru’n siarad ag un llais yn erbyn boddi Cwm Tryweryn, a’i hanwybyddu. O’r dicter hwnnw y ffurfiwyd MAC yn 1962 yng nghaffi Owain Williams ym Mhwllheli.[[cite:mb-mac-wiki]][[cite:mb-tryweryn-wiki]]",
+ "Roedd y tri wedi gweld Cymru’n siarad ag un llais yn erbyn boddi Cwm Tryweryn, a’i hanwybyddu. Credai Owain Williams mai dim ond cam llym a allai atal yr argae a deffro pobl gyffredin i ysbryd cenedlaethol newydd, ac yn gynnar yn 1963 ffurfiodd ef, Emyr Llewelyn a John Albert Jones MAC.[[cite:g15-nlw-ymgyrchu,g15-walesonline-owainwilliams,g15-bbc-mac2023]]"),
+("## The example of Penyberth","## Through the snow"),
+("## Esiampl Penyberth","## Drwy’r eira"),
+("Emyr Llywelyn wanted a protest that would speak for itself, after the example of the fire at Penyberth in 1936. The bomb was set for a quarter past three in the morning, and it cut the power to the site.[[cite:mb-mac-wiki]]",
+ "On the night of 9 February the three drove through a blizzard, and near Cwmtirmynach a passing driver helped push their car out of the snow. They timed the bomb for the early hours so that no one would be hurt, and at a quarter past three in the morning it destroyed the transformer that powered the whole site.[[cite:g15-bbc-mac2023,g15-walesonline-owainwilliams]]"),
+("Roedd Emyr Llywelyn am brotest a fyddai’n siarad drosti ei hun, ar batrwm y tân ym Mhenyberth yn 1936. Gosodwyd y bom i ffrwydro am chwarter wedi tri y bore, a thorrodd y pŵer i’r safle.[[cite:mb-mac-wiki]]",
+ "Ar noson 9 Chwefror gyrrodd y tri drwy storm o eira, a ger Cwmtirmynach helpodd gyrrwr a âi heibio i wthio’u car o’r lluwch. Amserwyd y bom ar gyfer oriau mân y bore fel na châi neb ei anafu, ac am chwarter wedi tri dinistriodd y newidydd a roddai drydan i’r safle cyfan.[[cite:g15-bbc-mac2023,g15-walesonline-owainwilliams]]"),
+("Emyr Llywelyn was sent to prison for a year in March 1963, and Owain Williams for a year that July. John Albert Jones was given three years’ probation.[[cite:mb-mac-wiki]]",
+ "Emyr Llywelyn was arrested within a week, refused to name the others, and was sent to prison for a year. On the day he was sentenced the other two blew up a pylon at Gellilydan, and in the end Owain Williams too was given a year in prison, and John Albert Jones three years’ probation.[[cite:g15-walesonline-owainwilliams,g15-bbc-mac2023]]"),
+("Anfonwyd Emyr Llywelyn i garchar am flwyddyn ym mis Mawrth 1963, ac Owain Williams am flwyddyn y mis Gorffennaf hwnnw. Cafodd John Albert Jones dair blynedd o brawf.[[cite:mb-mac-wiki]]",
+ "Arestiwyd Emyr Llywelyn o fewn wythnos; gwrthododd enwi’r lleill, ac fe’i hanfonwyd i garchar am flwyddyn. Ar y diwrnod y’i dedfrydwyd chwythodd y ddau arall beilon yng Ngellilydan, ac yn y diwedd cafodd Owain Williams yntau flwyddyn o garchar, a John Albert Jones dair blynedd o brawf.[[cite:g15-walesonline-owainwilliams,g15-bbc-mac2023]]"),
+]

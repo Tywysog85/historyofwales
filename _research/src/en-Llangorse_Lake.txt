@@ -1,0 +1,184 @@
+=== SOURCE: https://www.gutenberg.org/dirs/etext97/dscwl10.txt FAILED HTTP Error 503: Service Unavailable
+
+=== SOURCE: https://www.gutenberg.org/ebooks/1092 FAILED HTTP Error 503: Service Unavailable
+
+=== SOURCE: https://www.britarch.ac.uk/ba/ba84/feat3.shtml FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://doi.org/10.1039%2Fb912827a FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.bbc.co.uk/news/uk-wales-mid-wales-13265742
+TITLE: Hundreds of water voles released near Llangorse Lake - BBC News
+Image caption, Water voles are an endangered species
+Hundreds of endangered water voles have been released near a Powys lake in a project to boost their numbers.
+Four hundred have set up home in an area close to Llangorse Lake, near Brecon, during the past year, and a further 100 will be released soon.
+It is claimed that only one water vole had been seen in the area for nearly a decade before the project started.
+They were once common in the UK, but their numbers declined in the 1990s and, by 2005, 90% had disappeared.
+But the furry animal is showing signs of a comeback. Last year a survey by the Environment Agency said its recovery had been stimulated by an improvement in river water quality.
+It also cited success in the control of the water voles' main predator - mink.
+Brecon Beacons National Park has been working with Brecknock Wildlife Trust and the Environment Agency to boost water vole numbers, and the mammals released near Brecon were bred at specialist stations.
+Another 100 will be released in the next two weeks in the ongoing programme to save the mammals.
+The park said the reintroduction project had "far-reaching and long-term benefits for the biodiversity of Llangorse Lake".
+Howard Morgan, a Brecon Beacons National Park Authority warden, said: "This project has far-reaching and long-term benefits for the biodiversity of Llangorse Lake and the Brecon Beacons National Park.
+"It demonstrates our commitment to providing a safe and protected habitat for some of our smallest and most threatened furry residents."
+Water voles are widespread elsewhere in Europe, living in the banks of slow moving rivers, streams and other waterways.
+Margaret Underwood, a member of the park authority with an interest in biodiversity, said: "Without our help water voles face a very uncertain future so this reintroduction programme gives them at the very least a fighting chance to bounce back."
+Stuart Craxford of the Environment Agency said it was looking to release more water voles at other suitable sites in Wales.
+"To complement the releases, we're improving the network of drainage ditches around Llangorse, as well as creating new ponds and undertaking tree management work," he said.
+"This will encourage the plant growth that provides the ideal habitat, essential cover and food that water voles need."
+More on this story
+Wildlife area proposals opposed
+Published
+1 April 2011
+Two ponds for water vole habitat
+Published
+9 November 2010
+Water voles make a comeback in UK
+Published
+18 June 2010
+Around the BBC
+BBC Nature - European water vole
+Related internet links
+Brecon Beacons National Park Authority
+The BBC is not responsible for the content of external sites.
+
+=== SOURCE: https://www.brecon-beacons.com/llangorse-lake.htm FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.cfztv.org/llan.htm FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.geograph.org.uk/photo/595151
+TITLE: Llyn Llangors and the Brecon Beacons © Duncan Hawley :: Geograph Britain and Ireland
+Llyn Llangors and the Brecon Beacons © Duncan Hawley :: Geograph Britain and Ireland
+Geograph - photograph every grid square
+2005
+SO1527 : Llyn Llangors and the Brecon Beacons
+taken 21 years ago , near to Llangors , Powys, Wales
+Llyn Llangors and the Brecon Beacons
+View from the summit of the ridge on Cockit Hill looking WSW across to Llangors Lake and the Brecon Beacons. What a view!
+© Copyright Duncan Hawley and
+licensed for reuse under this Creative Commons Licence .
+Licensing
+Download
+Share...
+Share this photo via Twitter
+Share this photo via Bluesky
+Share this photo via Mastodon
+Share this photo via Facebook
+Share this photo via Pinterest
+Share this photo via Flipboard
+Share this photo via email/e-card
+Grab a Stamped/Watermarked Image
+Mark
+👍🏻
+Like Image
+👍🏻
+Like Description
+Update Information
+Contact Contributor
+Category:
+Lake
+This photo is linked from:
+Automatic Clusters :
+· Cockit Hill [3]
+· Brecon Beacons [2]
+· Llyn [2]
+·
+TIP: Click the map for more Large scale mapping
+Grid Square
+SO1527 , 12 images ( more nearby
+🔍 )
+Photographer
+Duncan Hawley ( more nearby )
+Date Taken
+Sunday, 3 July, 2005 ( more nearby )
+Submitted
+Thursday, 25 October, 2007
+Subject Location
+OSGB36:
+SO 15 27
+Copy
+[1000m precision]
+WGS84: 51:56.3738N 3:13.8367W
+Copy
+View Direction
+West-southwest (about 247 degrees)
+NW
+N
+NE
+W
+Go
+E
+SW
+S
+SE
+Discuss SO1527
+View this location on ...
+Geograph Coverage Map (includes OSM etc)
+Geograph Links Page
+Open in Google Maps
+Navigate to location with Google Maps
+Open in Google Earth Pro
+Open in Google Earth for Web
+Open in Bing Maps
+Navigate with Google Maps
+Lookup nearest Postcode
+Image classification (about) :
+Supplemental image
+This page has been viewed about 769 times
+☰
+Home
+View
+Search
+Marked Images
+Maps
+Browser
+Explore
+Showcase
+New Images
+Collections
+Interact
+Games
+Discussions
+Blog
+Contributors
+Submit
+Statistics
+Leaderboards
+General
+FAQ
+Help Pages
+Sitemap
+Contact Us
+Support Us
+sponsored by
+🔍︎
+You are not logged in
+|
+login
+|
+register
+Page updated at 20:13
+Report a Concern
+|
+Cookies
+|
+Credits
+|
+Terms of Service
+|
+Get Involved
+
+=== SOURCE: https://www.geograph.org.uk/search.php?i=2732255 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20061112045821/http://www.brecon-beacons.com/llangorse-lake.htm FAILED skipped: web.archive.org keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.advnture.com/news/biggest-pike-britain
+https://pubmed.ncbi.nlm.nih.gov/20082030
+https://www.llangorselake.co.uk/Llangorse-Lake-Depth-Map.pdf
+https://www.channel4.com/history/microsites/T/timeteam/snapshot_crannogs.html
+https://www.jncc.gov.uk/ProtectedSites/SACselection/SAC.asp?EUCode=UK0012985
+https://www.google.com/search?as_eq=wikipedia&q=%22Llangorse+Lake%22
+https://www.google.com/search?tbm=nws&q=%22Llangorse+Lake%22+-wikipedia&tbs=ar:1
+https://www.google.com/search?&q=%22Llangorse+Lake%22&tbs=bkt:s&tbm=bks
+https://www.google.com/search?tbs=bks:1&q=%22Llangorse+Lake%22+-wikipedia
+https://scholar.google.com/scholar?q=%22Llangorse+Lake%22

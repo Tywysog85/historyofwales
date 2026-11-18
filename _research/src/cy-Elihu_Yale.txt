@@ -1,0 +1,53 @@
+=== SOURCE: https://doi.org/10.1093/ref:odnb/30183 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.getty.edu/vow/ULANFullDisplay?find=&role=&nation=&subjectid=500449460
+TITLE: ULAN Full Record Display (Getty Research)
+ULAN Full Record Display (Getty Research)
+Research Home
+Tools Union List of Artist Names Full Record Display
+Click the icon to view the hierarchy.
+Semantic View ( JSON , JSONLD , RDF , N3/Turtle , N-Triples )
+ID: 500449460
+Page Link: http://vocab.getty.edu/page/ulan/500449460
+Record Type: Person
+Yale, Elihu (British merchant and philanthropist, 1649-1721)
+Names:
+Yale, Elihu ( preferred , U , index )
+Elihu Yale ( U , display )
+Nationalities:
+British (modern) ( preferred )
+American
+Roles:
+merchant ( preferred )
+philanthropist
+politician
+owner
+Gender: male
+Birth and Death Places:
+Born: Boston (Suffolk county, Massachusetts, United States) (inhabited place)
+Died: London (Greater London, England, United Kingdom) (inhabited place)
+Events:
+active:
+London (Greater London, England, United Kingdom) (inhabited place)
+List/Hierarchical Position:
+....
+Persons
+........
+Yale, Elihu ( I, U )
+Biographies:
+(British merchant and philanthropist, 1649-1721) ..... [ VP Preferred ]
+(British owner, 1649-1721) ..... [ PROV ]
+Additional Names:
+Sources and Contributors:
+Elihu Yale ........ [ PROV , VP ]
+......................
+Provenance Index Databases, Authority file (1985-)
+Yale, Elihu ........ [ PROV Preferred ]
+........................
+Provenance Index Databases, Authority file (1985-)
+The J. Paul Getty Trust
+© 2004 J. Paul Getty Trust
+Terms of Use / Privacy Policy / Contact Us
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://global.oup.com/oxforddnb/info/freeodnb/libraries/

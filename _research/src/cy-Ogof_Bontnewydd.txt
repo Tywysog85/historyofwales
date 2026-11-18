@@ -1,0 +1,70 @@
+=== SOURCE: https://www.coflein.gov.uk/en/site/306687/details/BONT+NEWYDD+CAVE;BONT-NEWYDD+CAVE;+PONTNEWYDD+CAVE/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20120819173945/http://www.coflein.gov.uk/en/site/306687/details/BONT+NEWYDD+CAVE;BONT-NEWYDD+CAVE;+PONTNEWYDD+CAVE/
+TITLE: BONT NEWYDD CAVE;BONT-NEWYDD CAVE; PONTNEWYDD CAVE | Site Details | Coflein
+BONT NEWYDD CAVE;BONT-NEWYDD CAVE; PONTNEWYDD CAVE | Site Details | Coflein
+9 captures
+19 Aug 2012 - 23 Jan 2025
+Jul
+AUG
+Sep
+19
+2011
+2012
+2013
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20120819173945/http://www.coflein.gov.uk/en/site/306687/details/BONT+NEWYDD+CAVE%3BBONT-NEWYDD+CAVE%3B+PONTNEWYDD+CAVE/
+Cymraeg
+Home
+How to use Coflein
+Contact
+Comisiwn Brenhinol Henebion Cymru
+Coflein
+Quick Search
+Advanced Search
+Map search
+New Mapping (Beta Version)
+BONT NEWYDD CAVE;BONT-NEWYDD CAVE; PONTNEWYDD CAVE
+Site Details
+Site Details
+Online Images (1)
+Associated Collection Records (7)
+NPRN
+306687
+Map Reference
+SJ07SW
+Grid Reference
+SJ01527102
+Unitary (Local) Authority
+Denbighshire
+Old County
+Denbighshire
+Community
+Cefnmeiriadog
+Type of Site
+CAVE
+Broad Class
+Domestic
+Period
+Palaeolithic
+Site Description
+1. A limestone cave, now (1959) walled in, excavated 1872 and 1978, producing flints, animal remains and a hominid tooth.
+(source OS 495 card; SJ07SW14)
+J.Wiles 14.10.2002
+2. The site of excavations by Stephen Aldhouse-Green of the National Museum Wales, producing the oldest dated hominid remains in Wales. These comprise jaw fragments and teeth of Lower Paleolithic early Neanderthals dating from c.225,000 years ago. Also contemporary tools comprising handaxes, sharp Levallois-type flakes and scrapers.
+T. Driver, RCAHMW, 25th June 2008.
+Crown Copyright 2012 Privacy & Cookies
+
+=== SOURCE: https://sites.google.com/site/cavesofnortheastwales/5-archaeological-caves
+TITLE: Google Drive: Sign-in
+(opened as https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/cavesofnortheastwales/5-archaeological-caves&followup=https://sites.google.com/site/cavesofnortheastwales/5-archaeological-caves&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S1477503264:1794946283127459)
+Google Drive: Sign-in
+Sign in
+to continue to Google Drive
+
+=== SOURCE: https://web.archive.org/web/20150928141858/https://sites.google.com/site/cavesofnortheastwales/5-archaeological-caves FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.cymrufu.com/article.shtml?id=22 FAILED <urlopen error [Errno -2] Name or service not known>

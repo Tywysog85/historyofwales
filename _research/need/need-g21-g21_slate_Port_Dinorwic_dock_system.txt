@@ -1,0 +1,91 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=17380
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+17380
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+03/10/1996
+Date of Amendment
+15/08/2024
+Name of Property
+Dock System at Y Felinheli
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Y Felinheli
+Town
+Y Felinheli
+Locality
+Port Dinorwic
+Easting
+252786
+Northing
+367930
+Street Side
+Location
+Below village of Felinheli, aligned roughly E-W, curving slightly to follow line of natural inlet, the whole system some 500m long.
+Description
+Broad Class
+Maritime
+Period
+History
+Complete dock system with entrance lock, long dock crossed by bascule bridge and graving-dock at upper end, converted from a tidal inlet of Afon Heulyn, previously partially used as a quay. It was designed and supervised by Frank Oswell BA (Associate Member, Institution of Civil Engineers), at a cost of £18,527. Lock-gates and cast-iron bollards by Cleghorn & Wilkinson, Northwich; the bridge was constructed by Pearson & Knowles, based in Warrington. Work began in April 1897 and was completed in December 1900.
+Port Dinorwic was successively developed and enlarged from the 1790s by the Assheton-Smith family of Vaynol, owners of the Dinorwic slate quarry, Llanberis. Their quarries produced by late 1890s almost one quarter of the entire output of Welsh slate. The outer end of the system probably incorporates stonework from the quays of the 1820s.
+Exterior
+Dock system approx 500m long, following line of former natural inlet. At outer (W) end of system is entrance lock in dressed grey stone; 2 lock gates in wood with walkways over having railings consisting of iron posts and chains. Inner dock walls in red brick with massive stone capstones and dressings (some capstones replaced in concrete); ladders set into dock sides. Dock broadens inside lock before narrowing at single-leaf bascule bridge. Steel bridge pivots at S end (modified with an electric drive motor in 1912); sloping parapets become (at S end) semi-circular with teeth which engage with raising mechanism. E of bridge, the dock curves and varies in width, following line of the natural inlet. At inner end of system is dry dock, or graving-dock, sealed by steel caisson. Dry-dock has stepped side-walls and polygonal E end.
+Interior
+Reason for designation
+A remarkable example of a complete dock-system built to service a Welsh industry of world importance.
+Sources
+Port Dinorwic Docks, Frank Oswell BA, January 1902
+Information from Dr John Roberts FREng FICE FIStructE Chartered Engineer, 15 July 2024
+R. Chambers Jones, Felinheli, 1992, pp45-6;,
+J Lindsay, A History of the North Wales Slate Industry, Newton Abbot,1974;,
+A J Richards, A Gazeteer of the Welsh Slate Industry, Capel Garmon, 1991;,
+Ordnance Survey Maps, 1889, 1900, 1916.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/en/site/302076
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/302076)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Y Felinheli Harbour: Dock System; Port Dinorwic Harbour
+Details
+Images
+Related Sites
+Related Archives
+Title Y Felinheli Harbour: Dock System; Port Dinorwic Harbour
+NPRN 302076
+Map Reference SH56NW
+Grid Reference SH5277567921
+Unitary (Local) Authority Gwynedd
+Old County Caernarfonshire
+Type Of Site DOCK
+Period 20th Century, Modern
+Loading Map
+Description Wharves for the shipping of slate from the Dinorwic slate quarries were established along the narrow estuary of the Afon Heilyn from the late 18th century. The dock was constructed between 1897-1900, designed and overseen by civil engineer Frank Oswell. The 350 metre-long dock was crossed by a single-leaf bascule bridge, at the site where there had been a swing bridge across the estuary. At the end of the dock were ship-repair facilities with a graving-dock, with stepped sides and a polygonal inner end and formerly closed by an iron caisson. Some of the quayside bollards and lock sluice operating gear are marked 'Cleghorn & Wilkinson, Engineers, Northwich'. The dock is now a marina, with new housing on the south side of the upper basin.
+W J Crompton, RCAHMW, 28 October 2009.
+Port Dinorwic Docks, Proceedings of the Institution of Civil Engineers, Vol. 147, 1902.
+Term Engineering Studio, Proposed Renovation and Repair Works - Port Dinorwic Bascule Bridge, 2024

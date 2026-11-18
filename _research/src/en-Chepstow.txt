@@ -1,0 +1,400 @@
+=== SOURCE: https://www.oxforddnb.com/view/article/7283 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.bgs.ac.uk/downloads/start.cfm?id=2916 FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.bgs.ac.uk/lexicon/lexicon.cfm?pub=BRL
+TITLE: BGS Lexicon of Named Rock Units - Result Details
+(opened as https://webapps.bgs.ac.uk/lexicon/lexicon.cfm?pub=BRL)
+The BGS Lexicon of Named Rock Units — Result Details
+Black Rock Limestone Subgroup
+Computer Code:
+BRL
+Preferred Map Code:
+notEntered
+Status Code:
+Full
+Age range:
+Courceyan Substage (CF)
+— Chadian Substage (CI)
+Lithological Description:
+Thin- to thick-bedded, dark grey to black, foetid, fine- to coarse-grained skeletal [mainly crinoid] packstones with subordinate thin beds of shaly argillaceous skeletal packstone and mudstone. Widespread burrowing. Tractional structures and silicified limestones characterise the lowermost part of the Subgroup. Unit of ooidal limestone [Brofiscin Oolite Formation] developed in lower part in Gower, Vale of Glamorgan and east crop of the South Wales Coalfield. The upper part of the Formation is dolomitized in the south, while along the southern and eastern crop of the South Wales Coalfield and in the Monmouth and Chepstow area, the entire Formation is dolomitized. Tuffs developed in the lower part of the Subgroup in the Weston super Mare areas [Middle Hope Volcanic Member]. Subgroup represents deposition in an inner to mid ramp setting with local ooid shoal development.
+Definition of Lower Boundary:
+Conformable and taken at the gradational incoming of dark grey fine- to coarse-grained skeletal packstones with scattered mudstone partings of the Subgroup above the interbedded mudstones and skeletal packstones [Cwymyniscoy Mudstone Formation] of the Avon Group.
+Definition of Upper Boundary:
+The top of the Subgroup is taken at the sharp contact between the dolomitised packstones of the Subgroup and the overlying oolitic grainstones or dolomitised oolite of the Gully Oolite Formation. In the south the junction appears conformable but in the north a thin red clay overlying a palaeokarstic surface is locally present; in such cases the top is taken at the top of the red clay. In the eastern Mendip Hills it is taken at the incoming of pale grey coarse crinoidal limestones of the Vallis Limestone Formation, above the dolomitised packstones of the underlying Black Rock Limestone Subgroup. Little is known about this contact, which needs further investigation. In the Bristol area the top is taken at the junction of the sparsely crinoidal dolomites of the Black Rock Subgroup and the crinoidal limestones of the overlying Sub-Oolite Bed of the Gully Oolite Formation. Little is known about this contact, which needs further investigation.
+Thickness:
+500m in the southern Vale of Glamorgan, thinning northwards to 70m in the Monmouth area. 365m in the eastern Mendip Hills, thinning northwards to 158m at Bristol and 104m to the north of Bristol at Cromhall.
+Geographical Limits:
+South Pembrokshire [SM 19 90], Gower [SS 50 90], southeast crop of the South Wales Coalfield [ST 17 85], Vale of Glamorgan [ST 00 74], Monmouth and Chepstow [ST 53 93], and Bristol [ST 60 74], areas and the Mendip Hills [ST 50 53]. In Wales, passes northwards into the Clydach Valley Subgroup.
+Parent Unit:
+Pembroke Limestone Group (PEMB)
+Previous Name(s):
+Penmaen Burrows Limestone Formation [Obsolete Name And Code: See FPL And BHL]
+(PBL)
+Black Rock Group [Obsolete Name And Code: Use BRL]
+(BPGP)
+Blucks Pool Limestone [Obsolete Name And Code: Use BRL]
+(BPL)
+Black Rock Dolomite Formation [Obsolete Name And Code: See BRL]
+(BRD)
+Black Rock Limestone Formation [Obsolete Name and Code: Use BRL]
+(-1389)
+Alternative Name(s):
+none recorded or not applicable
+Stratotypes:
+Type Section
+Burrington Coombe (east and west Twin Valleys), Somerset.
+Partial Type Section
+Black Rocks Quarry and crags, immediately west of Durham Down, on the north side of the Avon Gorge, Bristol. Section is 158m thick and comprises dark thin to thick bedded skeletal packstones with shaly partings that become dolomitised in the upper 30m [Black Rock Dolomite of the literature]. Incomplete section with a gap between the basal contact with the Avon Group and the lowermost part of the Black Rock Limestone Subgroup, and another gap in the dolomitized sequence at the top of the Subgroup. The upper contact with the Gully Oolite Formation is seen, but no Sub-Oolite Bed is present at this locality.
+Reference(s):
+George, T N, Johnson, G A L, Mitchell, M, Prentice, J E, Ramsbottam, W H C, Sevastopulo, G D, and Wilson, R B. 1976. A correlation of the Dinantian rocks of the British Isles. Special Report of the Geological Society of London, No. 7.
+Waters, C N, Waters, R A, Barclay, W J, and Davies, J R. 2009. Lithostratigraphical framework for Carboniferous successions of Southern Great Britain (Onshore). British Geological Survey Research Report, RR/09/01. 184pp.
+Waters, C N, Browne, M A E, Dean, M T and Powell, J H. 2007. Lithostratigraphical framework for Carboniferous successions of Great Britain (Onshore). British Geological Survey Research Report, RR/07/01.
+Kellaway, G A and Welch, F B A. 1955. The Upper Old Red Sandstone and Lower Carboniferous rocks of the Bristol and the Mendips compared with those of Chepstow and the Forest of Dean. Bulletin of the Geological Survey of 
+
+=== SOURCE: https://www.bgs.ac.uk/lexicon/lexicon.cfm?pub=HBO
+TITLE: BGS Lexicon of Named Rock Units - Result Details
+(opened as https://webapps.bgs.ac.uk/lexicon/lexicon.cfm?pub=HBO)
+The BGS Lexicon of Named Rock Units — Result Details
+Hunts Bay Oolite Subgroup
+Computer Code:
+HBO
+Preferred Map Code:
+notEntered
+Status Code:
+Full
+Age range:
+Arundian Substage (CJ)
+— Holkerian Substage (CQ)
+Lithological Description:
+Mainly ooidal limestones, with subordinate skeletal, peloidal and oncolitic limestones and calcite mudstones. Mainly dolomitised on the southeast and east crop of the South Wales Coalfield.
+Definition of Lower Boundary:
+The base of the Subgroup is gradational and taken at the incoming of a predominantly oolitic grainstone sequence, locally with units of calcite mudstone, above the skeletal packstones or skeletal/peloidal/oolitic packstone/grainstones of the underlying High Tor Limestone Formation.
+Definition of Upper Boundary:
+In the Vale of Glamorgan the top is taken at the sharp contact, defined by a palaeokarstic surface, between the heterolithic lithologies of the Subgroup and the overlying partially dolomitised sandy skeletal packstones and the calcareous sandstones of the Pant Mawr Sandstone Member [Oxwich Head Limestone Formation]. In the Gower and Pembrokeshire it is taken at the palaeokarstic surface separating the heterolithic lithologies of the Subgroup from the mottled and pseudobrecciated skeletal packstones of the overlying Oxwich Head Limestone Formation.
+Thickness:
+245m in central Vale of Glamorgan thinning northwards to a feather edge in the Forest of Dean.
+Geographical Limits:
+Pembroke [SM 97 03], Tenby [SN 13 01], Gower [SS 50 90], Vale of Glamorgan [ST 00 74], east crop of the South Wales Coalfield [ST 17 85] and Monmouth and Chepstow [ST 53 93] areas. Passes eastwards into the Clifton Down Limestone Formation of south Pembrokeshire [SM 99 01] and northwards in South Wales into the Dowlais Limestone Formation.
+Parent Unit:
+Pembroke Limestone Group (PEMB)
+Previous Name(s):
+Hunts Bay Group [Obsolete Name and Code: Use HBO]
+(-3459)
+Hunts Bay Oolite Formation [Obsolete Name and Code: Use HBO]
+(-3460)
+Drybrook Limestone Formation [Obsolete Name And Code: Use HBO]
+(DL)
+Drybrook Limestone
+(-874)
+Hunts Bay Oolite Group [Obsolete Name and Code: Use HBO]
+(-4087)
+Clifton Down Group [Obsolete Name And Code: See PEMB]
+(CDGP)
+Alternative Name(s):
+none recorded or not applicable
+Stratotypes:
+Type Section
+Cliffs and foreshore reefs between Bacon Hole and Pwll ddu Head, Southgate, Gower, South Wales. Entire unit present apart from a few minor exposure gaps and comprises a lower oolitic dominated unit [Cornelly Oolite Formation] and an upper heterolithic unit of peritidal limestones (Stormy Limestone Formation). Contacts with the underlying High Tor Limestone and overlying Oxwich Head Limestone seen.
+Reference(s):
+Waters, C N, Waters, R A, Barclay, W J, and Davies, J R. 2009. Lithostratigraphical framework for Carboniferous successions of Southern Great Britain (Onshore). British Geological Survey Research Report, RR/09/01. 184pp.
+Kellaway, G A and Welch, F B A. 1955. The Upper Old Red Sandstone and Lower Carboniferous rocks of the Bristol and the Mendips compared with those of Chepstow and the Forest of Dean. Bulletin of the Geological Survey of Great Britain, No.9, p.1-21.
+Wilson, D, Davies, J R, Fletcher, C J N, and Smith, M. 1990. The Geology of the South Wales Coalfield, part VI the Country around Bridgend. Memoir of the British Geological Survey, 1:50 000 Geological Sheets 261 and 262 (England and Wales).
+1:50K maps on which the lithostratigraphical unit is found, and map code used:
+E263
+E262
+E247
+E246
+Another Query ?
+
+=== SOURCE: https://www.ggat.org.uk/cadw/historic_landscape/wye_valley/english/wyevalley_002.htm
+TITLE: Lower Wye Valley HLCA002
+(opened as https://heneb.org.uk/archive/ggat/cadw/historic_landscape/wye_valley/english/wyevalley_002.htm)
+Lower Wye Valley HLCA002
+The Glamorgan-Gwent Archaeological Trust Ltd.
+Home
+Main Map
+Historic Landscape Characterisation Archive
+Gelligaer Common
+The Gwent Levels
+The Rhondda
+Blaenavon
+Merthyr Tydfil
+Clydach Gorge
+Mynydd Margam
+Kenfig & Merthyr Mawr
+Llancarfan
+Lower Wye Valley
+Map
+HLCA 001-010
+HLCA 011-020
+HLCA 021-030
+HLCA 031-040
+Historical Processes, Themes and Background
+Summary
+Sources
+Gower
+Cymraeg
+Character Areas
+HLCA 001 The River Wyes
+HLCA 003 Chepstow
+HLCA 004 Piercefield Park Ancient Woodland
+HLCA 005 Piercefield Park
+HLCA 006 The Kymin
+HLCA 007 Livox Farm
+HLCA 008 Reddings Farm
+HLCA 009 Tintern Ancient Woodland & Barbadoes Hill
+HLCA 010 Dixton Transport Corridor
+Lower Wye Valley
+002 Chepstow Transport Corridor
+HLCA 002 Chepstow Transport Corridor
+Communication and coastal maritime corridor: bridges; footbridges; railway bridges; riverfront and intertidal features, ports/docks; slipway; industrial Archaeology; public and industrial railway; relict/buried Archaeology: Prehistoric settlement; and Roman funerary and ritual (cremations). Back to map
+Click here for character area map
+Historic Background
+The historic landscape area of the Chepstow Transport Corridor consists of an area of working dockside to the south of the main town of Chepstow; dockside warehousing and a major railway line dominate the area. Although the focal point of the area is just below Chepstow it continues farther south as a narrow strip encompassing the riverbank and railway line to the mouth of the Wye at its confluence with the River Severn.
+The earliest evidence for activity in the area is a series of cave deposits that date to the Upper Palaeolithic found at St Peter's Cave (PRN 02216g, SAM MM160). A number of cremations and associated burial wares of Roman date have also been found.
+In the medieval period the area was enclosed by the medieval town or Port Wall (PRN 01186g, NPRN 302128, LB 2477, SAM MM002) and though largely orchards and open burgage plots, as a result formed part of the core medieval settlement of Chepstow.
+The post-medieval period saw many changes, which ultimately altered the earlier character of the area. The construction of the South Wales Railway, a branch of the Great Western Railway, took place following authorisation by an Act of Parliament in 1845 and is first visible in historic mapping from the 1846 tithe map of the area; the line itself (from Chepstow to Swansea) which caused the first breach in the medieval Port Wall within the area was not opened, however, until 1850 and the Wye Bridge at Chepstow was only completed in 1852. Chepstow Station was opened in 1850, and the Wye Valley line opened in 1876 connecting Chepstow to Monmouth until its closure in 1964 (Barry 1980).
+The tithe map of 1846 lists much of the riverfront land as belonging to the Beaufort estate. Study of historic mapping with coverage of the area reveals a number of industrial features including a tramway following the line of the South Wales Railway visible until the Third Edition (1921) OS map. The First Edition OS map also shows a quarry adjacent to and just inside the Port Wall, as well Chepstow Mill (corn), reservoir, mill house and Bonded Yard with nearby landing stage, and two goods sheds and a nursery. A cattle market was added by the turn of the nineteenth/twentieth century.
+Chepstow Mill, also described as a steam flourmill, was built in 1851 by Robert Sharpe, a railway contractor, and later became the Fairfield Mabey Works (PRN 04453g, NPRN 2856). The works were offered for sale in 1858 and were purchased by Parnall and Co. of Newport; later in the 1890s the works were converted to a malting by the Cardiff Malting Company. The building was used during the First World War as a billet, or offices, for the Royal Engineers, who at the time were working on the riverfront at the National Shipyard Number One (Rainsbury 1989).
+Shipbuilding became an important aspect of the area's history during the First World War (1914-18) when the focus of the industry moved to the area south of the railway line from its former focus closer to Chepstow Bridge: in 1916 the Standard Shipbuilding Company established a shipyard and the medieval Port Wall was partially demolished to make way for the enlarged shipyards and associated railway sidings. The government nationalised the yard in 1917 as 'Number One' of three National Shipyards serving the war effort located in the wider area. The Monmouth Shipbuilding Company purchased the National Shipyard Number One in 1920. The remains of the disused dockyards dominate the area to this day.
+Historic Landscape Characteristics
+Chepstow Transport Corridor is characterised primarily as a communication corridor and riverside industrial area, with the remains of once extensive WWI dockyards. A series of communication links run through this area, including an industrial and public railway line, the South Wales Railway constructed in 1846, that runs southwest-northeast through the area and was original
+
+=== SOURCE: https://www.bbc.co.uk/wales/southeast/sites/celts/pages/bulwarks.shtml FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://news.bbc.co.uk/local/southeastwales/low/people_and_places/arts_and_culture/newsid_8534000/8534144.stm
+TITLE: BBC - South East Wales - Chepstow's Widders take morris dance to France
+(opened as http://news.bbc.co.uk/local/southeastwales/low/people_and_places/arts_and_culture/newsid_8534000/8534144.stm)
+BBC - South East Wales - Chepstow's Widders take morris dance to France
+BBC - South East Wales / ARTS & CULTURE
+BBC Local
+|
+South East Wales
+|
+Things to do
+|
+People & Places
+|
+TV & Radio
+|
+11:37 GMT, Thursday, 25 February 2010
+Chepstow's Widders take morris dance to France
+A group of morris dancers from Chepstow have been invited to represent Wales in a Celtic music festival in France. The Widders - a 'border morris' group of 30 members formed in 2001 - are due to attend the International Summer Carnival in Steenvoorde, northern France.
+Border morris dancers from the Welsh - English borders would traditionally dance to supplement their meagre incomes. They would usually come together at Christmas and Easter time.
+Dancers wear hats and jackets decorated with rags and ribbons and leg bells and usually dance with sticks.
+Traditionally, border dancers would quite often blacken their faces as a means of disguise because the dancing was a form of begging which was frowned upon.
+Today, border morris dancing is enjoying a revival and the Widders perform regularly at festivals throughout the Spring and Summer and meet up every week between April and September in Caldicot to practise their dancing, sing, play music and enjoy themselves.
+When the group formed in 2001, some of the members were bikers. The name Widders was suggested by one of the biker contingent who said they looked like the 'Black Widows', a bike gang from the Clint Eastwood film 'Every Which Way But Loose'.
+The phrase 'ween am the widders' - Chepstow dialect for 'we are the widows' - was coined and so the The Widders border morris team were born.
+Mike Lewis, founder member of the Widders, says that a typical performance consists of 12 dances.
+The dancers are accompanied by one melodeon player, two drummers, a banjo and a guitar player. He describes their dancing as dynamic and energetic, a mixture of polkas and hornpipes.
+The group was thrilled to receive an invitation to perform at the International Summer Carnival in Steenvoorde in Flanders in April after organisers spotted their website and were impressed by their unique style of dancing.
+They'll also hold dance workshops for local children during the carnival.
+The festival is well know for its procession of giants, large characters created to commemorate celebrated local historical figures.
+This year's festival will be a celebration of Celtic arts and music. The French government is contributing towards the cost of the group attending the festival and they'll be staying with French families.
+The Widders will be performing the Mari Lwyd (Grey Mare) during the festival. The Mari Lwyd is a traditional new year's celebration associated with south east Wales. The Mari Lwyd is a mare's skull attached to a pole and covered by sheets concealing the people carrying it.
+The Mari Lwyd is traditionally carried around a village by a group who visit houses singing songs. The residents of the house and the Mari group often take part in a rhyme contest or 'pwnco'.
+Each January The Widders meet with a group of English wassailers on the bridge in Chepstow and sing and dance before performing the traditional pwnco at Chepstow castle.
+Mike Lewis admits that the Widders are really looking forward to their trip to Steenvoorde.
+"As a group we're really honoured to represent Wales in France. We're gong to perform the Mari Lwyd whilst we're there and we'll be holding dance workshops so that local children can learn our dances."
+E-mail this to a friend
+The Widders
+BBC South East Wales - Two Rivers Folk Festival
+BBC Local
+|
+South East Wales
+|
+Things to do
+|
+People & Places
+|
+TV & Radio
+|
+People & Places Contents:
+Nature & Outdoors
+|
+History
+|
+Religion & Ethics
+|
+Arts & Culture
+|
+Music
+
+=== SOURCE: https://news.bbc.co.uk/1/hi/wales/south_east/4939738.stm
+TITLE: BBC NEWS | UK | Wales | South East Wales | 'Bravest sailor' honoured by town
+(opened as http://news.bbc.co.uk/2/hi/uk_news/wales/south_east/4939738.stm)
+BBC NEWS | UK | Wales | South East Wales | 'Bravest sailor' honoured by town
+Home
+News
+Sport
+Radio
+TV
+Weather
+Languages
+[an error occurred while processing this directive]
+Low graphics | Accessibility help
+One-Minute World News
+News services
+Your news when you want it
+News Front Page
+Africa
+Americas
+Asia-Pacific
+Europe
+Middle East
+South Asia
+UK
+England
+Northern Ireland
+Scotland
+Wales
+UK Politics
+Education
+Magazine
+Business
+Health
+Science & Environment
+Technology
+Entertainment
+Also in the news
+-----------------
+Video and Audio
+-----------------
+Programmes
+Have Your Say
+In Pictures
+Country Profiles
+Special Reports
+Election 2007
+-->
+RELATED BBC SITES
+SPORT
+WEATHER
+ON THIS DAY
+EDITORS' BLOG
+Last Updated: Tuesday, 25 April 2006, 06:14 GMT 07:14 UK
+E-mail this to a friend
+Printable version
+'Bravest sailor' honoured by town
+Williams was recalled to action in the war (Picture Chepstow Museum)
+The bravery of a Chepstow sailor awarded the Victoria Cross at Gallipoli in Turkey in 1915 was being marked at a service in the town.
+William Williams died in the arms of his commanding officer who said he was the "bravest sailor he had ever met".
+He jumped into the sea braving gun fire to help other troops ashore before he was killed.
+Members of the seaman's family were expected at the Chepstow Anzac Day service.
+Able Seaman Williams, who was 34 and single, died exactly 91 years ago, on 25 April, 1915.
+He later became one of only 39 people to receive the VC in the Gallipoli campaign, which saw 100,000 allied lives lost.
+He stood alongside the commander of the HMS River Clyde, Captain Edward Unwin, and two other sailors, chest deep in the sea holding a rope keeping the drifting lighters together and helping two battalions to disembark at Gallipoli's V beach.
+A picture of the events hangs in the church (Picture Chepstow Museum)
+The official entry in the Register of VCs says: "He was eventually dangerously wounded and later killed by a shell whilst his rescue was being effected by his commander who described him as the bravest sailor he had ever met".
+Henry Benjamin, treasurer of Chepstow Royal Naval Association, which is organising Tuesday's memorial said they had been holding the service for the last five years.
+"It's one of about 10 held around the UK, but unique in Wales," said Mr Benjamin, adding they believed the bravery of the seaman, who was a reservist called up for action had to be recorded.
+He said members of the sailor's family, some who live in nearby Caldicot, attend the memorial each year.
+Williams' commander stood with him in the sea (Picture Chepstow Museum)
+Chepstow museum has a large display dedicated to AS Williams - the town's only Victoria Cross winner in World War I.
+Museum curator Ann Rainsbury said the sailor, who was born in Shropshire, had been recommended for his bravery before Gallipoli, including while serving in South Africa and China.
+"He had joined as a boy sailor and come out of the Navy in 1910, " she said.
+"His service expired in September 1910 and he transferred to the Royal Fleet Reserve but he was recalled to active service in August 1914, and died on 25 April, 1915 at V beach in Gallipoli".
+Before he was recalled, Williams was in the police force in Newport, St Mellons and Risca, and also worked at the Orb steel works in Newport.
+There are two memorials to the sailor in Chepstow - a painting showing his bravery at Gallipoli in St Mary's Church as well as a gun from a German submarine presented by King George V.
+The actual VC which King George presented to Williams' father in 1916 is now in private ownership.
+E-mail this to a friend
+Printable version
+South East Wales
+Find out more about what is going on across the region
+SEE ALSO:
+Gallipoli dead honoured by Queen
+25 Apr 05 |
+UK
+Gallipoli dead remembered at dawn
+25 Apr 05 |
+Europe
+Gallipoli: Heat and thirst
+03 Nov 98 |
+World War I
+RELATED BBC LINKS:
+History - Battle of Gallipoli
+RELATED INTERNET LINKS:
+Chepstow Museum
+The BBC is not responsible for the content of external internet sites
+TOP SOUTH EAST WALES STORIES
+Forced marriages 'at record high'
+Stud farm benefits duo caught out
+How a flooded Cardiff would look
+PRODUCTS AND SERVICES
+E-mail news
+Mobiles
+Alerts
+News feeds
+Podcasts
+BBC Copyright Notice
+MMIX
+Back to top ^^
+Help
+Privacy and cookies policy
+News sources
+About the BBC
+Contact us
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://lux.collections.yale.edu/view/place/352d1614-f544-4698-b529-889d2df5d5d2
+https://news.bbc.co.uk/local/southeastwales/hi/people_and_places/arts_and_culture/newsid_8105000/8105855.stm
+https://www.theguardian.com/environment/2018/jun/13/chepstow-wales-celebrates-plastic-free-status-with-plastic-banner
+https://www.independent.co.uk/life-style/popular-vegetables-veg-spinach-beans-b2176079.html
+https://www.walesonline.co.uk/news/local-news/chepstow/2011/12/18/how-welsh-stars-will-be-spending-christmas-91466-29971551/
+https://www.walesonline.co.uk/business/business-news/mabey-bridge-chepstow-site-close-9609057
+https://www.walesonline.co.uk/news/politics/monmouthshire-local-elections-2022-live-23844574
+https://www.cadw.wales.gov.uk/default.asp?id=6&lang=en&PlaceId=52
+https://www.channel4.com/history/microsites/E/extremearchaeology/prog_chepstow.html
+https://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/St_Marys_Church_4.aspx
+https://herefordshire.greatbritishlife.co.uk/article/the-most-important-portin-wales-chepstow-7027/
+https://freepages.genealogy.rootsweb.ancestry.com/~familyalbum/kchepst1.htm
+https://anws.llgc.org.uk/cgi-bin/anw/fulldesc_nofr?inst_id=36&coll_id=76763&expand=
+https://anws.llgc.org.uk/cgi-bin/anw/search2?coll_id=76791&inst_id=36&term=Local%20government%20%7C%20Wales%20%7C%20Monmouth
+https://www.southwalesargus.co.uk/news/gwentnews/9379895.Chepstow_firm_unveils___9_million_factory/
+https://www.chepstowtowncrier.org.uk/chepstow-chamber-of-commerce.asp
+https://www.chepstowtowncrier.org.uk/
+https://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/Local_Produce_Markets_3.aspx
+https://docs.google.com/viewer?a=v&q=cache:JPNKkJPFo2kJ:www.planningpolicy.monmouthshire.gov.uk/download/downloads/id/678/settlement_background_paper_chepstow_june_2011+Monmouthshire+ldp+statistics+chepstow&hl=en&gl=uk&pid=bl&srcid=ADGEEShwgd1TPUW9rGptv_yB5I-jTlEvrb15ZrWkihyyYxfWM9Fdd28cnen2W1ZsIaYT_4xkEWvyNYoNC_dypTE7kiMYbmIJNYcrbKHYQT8uTt3d_MgdJhmsu_5lo20AgO41gZ5loasR&sig=AHIEtbRolNPG1tZ_uFOqcAwKnlW9xJ0_Hw
+https://edinburghnews.scotsman.com/uk/-Rail-delays-after-landslide.5822158.jp
+https://www.wales.nhs.uk/documents/agwnhsfin02.pdf
+https://www.churchinwales.org.uk/parishholding/monmouth/m159-en
+https://www.myguidebritain.com/chepstow
+https://www.chepstowshow.co.uk/
+https://www.chepsoc.co.uk/
+https://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/Chepstow_Museum_4.aspx
+https://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/Events__and__Activities__3.aspx
+https://chepstowtwinning.wordpress.com/about/
+https://www.chepstow-racecourse.co.uk/about-us/news-details.php?newsid=70
+https://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/Recreational__and__Social_3.aspx
+https://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/Sporting_Opportunities_3.aspx
+https://www.gbrathletics.com/ic/xc.htm
+https://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/Other_Close_Attractions_4.aspx
+https://www.tripadvisor.ca/Attractions-g190753-Activities-Chepstow_Monmouthshire_Southern_Wales_Wales.html
+https://www.britishlistedbuildings.co.uk/wales/monmouthshire/chepstow
+https://cadw.wales.gov.uk/daysout/chepstow-castle/?lang=en
+https://www.wyevalleywalk.org/content.php?nID=6&ws=1
+https://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/The_Port_Wall__4.aspx
+https://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/The_Town_Gate_4.aspx
+https://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/Chepstows_Bridges_4.aspx
+https://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/Chepstow_Racecourse__4.aspx
+https://arcw.llgc.org.uk/anw/get_collection.php?inst_id=39&coll_id=10482&expand=
+https://www.sedburypark.co.uk/eleanor_ormerod.htm
+https://www.southwalesargus.co.uk/li/townguides/729794.Chepstow/
+https://www.cricinfo.com/england/content/player/19097.html
+https://www.soccer.mistral.co.uk/books/bdf1a.pdf
+https://www.football.co.uk/cardiff_city/players/paul_parry_25760.shtml
+https://chepstowwassailmari.co.uk/
+https://www.chepstowfestival.co.uk/
+https://www.thewidders.co.uk/
+https://www.worcesternews.co.uk/news/9002337.Morris_dancers_prove_a_huge_pull_for_Upton_Folk_Festival/
+https://www.golfsmissinglinks.co.uk/index.php/wales-64/1029-chepstow-golf-club-monmouthshire
+https://cymgymcasgwent.weebly.com/
+https://chepstowbaptist.org.uk/history.htm
+https://www.chepstowmethodist.org.uk/churchhistory.html
+https://neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11121858&c=Chepstow&d=16&e=62&g=6496660&i=1001x1003x1032x1004&m=0&r=1&s=1428068939616&enc=1
+https://www.southwalesargus.co.uk/news/14142498.Chepstow_installations_firm_closes__32_jobs_lost/?ref=mr&lp=8
+https://web.archive.org/web/20070927195247/http://www.cadw.wales.gov.uk/default.asp?id=6&lang=en&PlaceId=52
+https://web.archive.org/web/20120409235600/http://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/St_Marys_Church_4.aspx
+https://web.archive.org/web/20120305115635/http://www.chepstow.co.uk/Core/Chepstow-Town-Council/Pages/Local_Produce_Markets_3.aspx

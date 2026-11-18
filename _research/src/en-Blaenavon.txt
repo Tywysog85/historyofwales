@@ -1,0 +1,110 @@
+=== SOURCE: https://www.francisfrith.com/search/wales/gwent/blaenavon/photos/blaenavon_photos.htm FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.gtj.org.uk/en/item1/6476
+TITLE: Rubbish Removal & Waste Collection in London & the UK | RecycleZone
+(opened as https://www.recyclezone.org.uk/)
+Rubbish Removal &
+Waste Clearance
+Services
+IN LONDON & THE UK
+Tel: 020 3951 0083
+90% of the junk we
+collect is recycled
+Reasonable waste
+disposal prices
+Searching for ‘Rubbish Removal Near Me’?
+We are your fast and reliable waste collection company.
+Same day rubbish removal services
+Call us now or book online 24 hours a day
+Waste disposal services throughout the UK
+No call out charge
+Free, no obligation junk clearance quotes offered
+Waste carrier license certified
+Builders waste removal options
+Fully trusted and vetted team
+We aim to meet all of your
+rubbish removal needs.
+We offer all kinds of junk disposal, from clearing away any unwanted heavy appliances, to garden or domestic waste collection . No matter how big or small, our expert rubbish collection team will take your rubbish off your hands in no time.
+When it comes to waste removal, you need a team who can make a collection quickly
+– that means hiring a local rubbish removal company.
+Our team is on-hand every day of the week to help you remove and dispose of your waste safely. Whether you are based in central London, Cardiff, Glasgow, or Cornwall, we are your go-to rubbish collection service.
+Safe, Eco-Friendly Waste Removal
+We will remove your waste safely, efficiently, and effectively without requiring you to lift a finger. Rest assured, we pledge to remove all waste in an eco-friendly manner, and you can trust us to dispose of rubbish to the appropriate locations. This includes preventing over 90% of our waste from going to a landfill site.
+How does our rubbish collection service work?
+If you are interested in getting rubbish removal prices/a quote for your home or business premises, we are more than happy to assist. Also, with our website it is incredibly easy to do so. Follow the steps below to select the rubbish removal services that suit your needs and use our online booking system. Alternatively, if you have any queries about our waste removal services, do not hesitate to contact our friendly team.
+Junk removal services:
+Trade/Commercial waste clearance
+House waste clearance
+Office waste clearance
+After builders rubbish disposal
+Bulky waste removal
+Sofa collection and disposal
+Mattress removal and disposal
+WEEE collection, management and disposal
+Garden waste collection
+Rubbish recycling
+Man and van collections
+Bin collection
+Skip hire
+Using our rubbish removal service in 3 easy steps:
+1
+Order your waste clearance service via our online booking portal.
+2
+We will come to your property and collect your waste.
+3
+We will dispose of your waste to the appropriate locations – ensuring everything is recycled where possible.
+Please note that our pricing structure is based on the weight of your rubbish (measured in cubic yards), labour, loading, transport and waste disposal and recycling centres fees. Feel free to get in touch to get free waste collection costs.
+Why Choose RecycleZone?
+Put simply, we are end of tenancy cleaning , waste management and disposal experts. We have carried out thousands of successful rubbish clearances for businesses of all sizes and at properties all across the country.
+Our commitment to ethical rubbish collection means that we successfully recycle on average 90% of all the waste that we pick up. We guarantee that if your items are in good condition and can’t be accepted by one of your local free pick-up charities (like Sue Ryder or Debra ), we will explore all avenues in recycling it properly and keeping it out of landfill.
+Our mission is to offer the very best and most affordable waste clearance service at a convenient time for you. We understand that you might have work and/or family commitments which mean that you need your rubbish cleared at a particular time. So, we offer same day junk collections. Give us a call or use our online booking form at the best time for you and our team will be there shortly.
+Frequently Asked Questions (FAQ)
+Will I need to load the rubbish myself?
+Never. Our waste collection vans come with a friendly and helpful team who will do all of the loading work and even sweep the area once it has been cleared.
+Do you cover all of the UK?
+We have yet to have an enquiry that we could not help with. Whilst we might have to work with you if you live in a particularly remote or unique area, we are one of the most flexible and accommodating rubbish removal companies in the UK.
+Do you offer evening and weekend clearances?
+We certainly do. Many of our clients can’t have their rubbish collected during the day because of prior commitments. So, we can collect your rubbish in the evenings or at the weekend when you are home.
+How much will a local rubbish removal cost?
+The exact cost will depend on how much rubbish you have to be collected, if you have any bulky items which need clearing (like white goods or building waste) and when you want your junk picked up. A standard domestic waste clearance will cost between £60 and £150.
+A commercial waste collection will cost slightly more but will still be time and co
+
+=== SOURCE: https://sites.google.com/site/blaenavonlhs/
+TITLE: Google Drive: Sign-in
+(opened as https://accounts.google.com/v3/signin/identifier?continue=https://sites.google.com/site/blaenavonlhs/&followup=https://sites.google.com/site/blaenavonlhs/&osid=1&passive=1209600&service=wise&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-651313749:1794946248639001)
+Google Drive: Sign-in
+Sign in
+to continue to Google Drive
+
+=== SOURCE: https://www.world-heritage-blaenavon.org.uk/whs-info/nomination/iron/ironworks.htm FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>
+
+=== SOURCE: https://www.inprint.co.uk/thebookguide/shops/wales/blaenafon_booktown_fails.php FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.inprint.co.uk'. (_ssl.c:1081)>
+
+=== SOURCE: https://neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11120820&c=blaenavon&d=16&e=62&g=6496299&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1385403632472&enc=1 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://neighbourhood.statistics.gov.uk/dissemination/LeadTableView.do?a=7&b=11120820&c=blaenavon&d=16&e=61&g=6496299&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1385738913152&enc=1&dsFamilyId=2491 FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.golfsmissinglinks.co.uk/index.php/wales-64/303-blaenavon-golf-club-forge-side-torfaen FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://www.questia.com/read/1G1-342132737/going-underground-big-pit-national-coal-museum-is FAILED <urlopen error timed out>
+
+=== SOURCE: https://www.torfaen.gov.uk/en/LeisureParksEvents/TourismTravel/Towntwinning/Town-Twinning.aspx FAILED HTTP Error 404: Not Found
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://web.archive.org/web/20121023140012/http://www.inprint.co.uk/thebookguide/shops/wales/blaenafon_booktown_fails.php
+https://web.archive.org/web/20051025060529/http://www.blaenavon.gov.uk/
+https://www.geograph.org.uk/photo/271941
+https://www.geograph.org.uk/photo/470291
+https://web.archive.org/web/20131203025030/http://neighbourhood.statistics.gov.uk/dissemination/LeadTableView.do?a=7&b=11120820&c=blaenavon&d=16&e=61&g=6496299&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1385738913152&enc=1&dsFamilyId=2491
+https://web.archive.org/web/20131202234518/http://neighbourhood.statistics.gov.uk/dissemination/LeadKeyFigures.do?a=7&b=11120820&c=blaenavon&d=16&e=62&g=6496299&i=1001x1003x1032x1004&o=362&m=0&r=1&s=1385403632472&enc=1
+https://web.archive.org/web/20160808102435/https://www.questia.com/read/1G1-342132737/going-underground-big-pit-national-coal-museum-is
+https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=15278
+https://web.archive.org/web/20140825102247/http://sites.google.com/site/blaenavonlhs/
+https://id.oclc.org/worldcat/entity/E39PCjHWWKcbjMWBG6fR9c3yBd
+https://www.nli.org.il/en/authorities/987007535296705171
+https://www.visitblaenavon.co.uk/en/visit-blaenavon/places-to-visit/saint-peters-church
+https://streetmap.co.uk/grid/325500_209500_120
+https://www.visionofbritain.org.uk/unit/10045757/cube/TOT_POP
+https://www.capeli.org.uk/uploads/newsletter_41.pdf
+https://www.welshcoalmines.co.uk/
+https://www.channel4.com/history/microsites/T/timeteam/archive/2001ba.html

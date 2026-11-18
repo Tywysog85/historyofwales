@@ -1,0 +1,58 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=3759
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+3759
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+29/05/1968
+Date of Amendment
+Name of Property
+Ffynnon Beuno
+Address
+Location
+Unitary Authority
+Gwynedd
+Community
+Clynnog
+Town
+Caernarfon
+Locality
+Clynnog-fawr
+Easting
+241325
+Northing
+349450
+Street Side
+SE
+Location
+The well stands at the SW end of the village, close to the main road, and reached by a short path from the main road to Llanaelhaearn.
+Description
+Broad Class
+Water Supply and Drainage
+Period
+History
+The well is of early origin, and apparently honoured through the medieval period. The surrounding walls were probably reconstructed in the late C18 or C19. It was observed by Leland, (Itinerary C16) and had a high reputation for the part it could play in obtaining a cure for epilepsy. The afflicted would bathe in the well and sleep overnight on a bed of rushes placed on the saint's tomb in St Beuno's Chapel. The waters were also taken, with the additions of scrapings from the columns of the chapel, to cure eye problems. It is reputed that heifers were once sacrificed at the well - an interesting survival of pre-Chrisitan ritual.
+Exterior
+A square stone lined well at the foot of sloping farmland, surrounded on three sides by 2 steps and a continuous stone bench built against the NE and SW enclosing stone walls. These are approximately 2m high, perhaps rebuilt, and have triangular copings. The entrance faces NW to the road and is furnished with a C19 iron gate approached by 4 steps.
+Interior
+There are three rectangular recesses in the side walls, probably for the bathers' clothing and possessions. The well measures 2.3m square, and the water, which still flows, is c350mm deep, overflowing through the NW wall to a gully running down to the roadside.
+Reason for designation
+Included at grade II* as a substantial structure which survives virtually intact, where the internal bathing arrangements can be clearly appreciated; an excellent example of a holy well of Wales (with associated pre-Christian traditions) and a well documented history of use up to as late as the late C18.
+Sources
+Bord J and C, Sacred Waters, 1985, p178;,
+Hughes H and North H L, The Old Churches of Snowdonia, p278 (plan);,
+Pennant T, Tours in Wales, Vol II, p385 (1810 ed p 397);,
+Jones F, The Holy Wells of Wales, 1954, p148 (1992 ed), 148;,
+RCAHMW, Inventory of the Ancient Monuments of Caernarvonshire, Vol II Central, 1960, monument 869, pp56-7 and plan, fig 48.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/en/site/32193 FAILED The read operation timed out

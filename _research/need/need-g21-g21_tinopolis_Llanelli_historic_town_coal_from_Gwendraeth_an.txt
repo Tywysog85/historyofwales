@@ -1,0 +1,3 @@
+=== SOURCE: https://www.dyfedarchaeology.org.uk/wp/wp-content/uploads/historic-towns-2020/EPRN_125663_LLANELLI.pdf FAILED HTTP Error 302: The HTTP server returned a redirect error that would lead to an infinite loop.
+The last 30x error message was:
+Found

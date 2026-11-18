@@ -1,0 +1,729 @@
+=== SOURCE: https://archive.org/details/britishlions0000grif
+TITLE: British Lions : Griffiths, John, 1952 April 8- : Free Download, Borrow, and Streaming : Internet Archive
+British Lions
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+British Lions
+by
+Griffiths, John, 1952 April 8-
+Publication date
+1990
+Topics
+Lions (Rugby team) -- History , Lions (Rugby Union team) , Rugby football -- Great Britain -- History , Rugby football , Great Britain , Rugby Union football History
+Publisher
+Swindon : Crowood
+Collection
+internetarchivebooks ; printdisabled ; inlibrary
+Contributor
+Internet Archive
+Language
+English
+Item Size
+732.0M
+[224] pages : 30 cm
+Notes
+Cut-off text on some pages due text runs into the gutter.
+Access-restricted-item
+true
+Addeddate
+2022-03-08 22:13:41
+Bookplateleaf
+0004
+Boxid
+IA40382624
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+printdisabled
+External-identifier
+urn:oclc:record:1310603073
+urn:lcp:britishlions0000grif:lcpdf:b45df67d-3031-4bc2-943c-376d8883ac5c
+urn:lcp:britishlions0000grif:epub:e6c773c3-70f3-4a68-9dd9-8c5f8e76f042
+Foldoutcount
+0
+Identifier
+britishlions0000grif
+Identifier-ark
+ark:/13960/s27tg07fkkf
+Invoice
+1652
+Isbn
+1852235411
+9781852235413
+Ocr
+tesseract 5.0.0-1-g862e
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.7763
+Ocr_module_version
+0.0.15
+Ocr_parameters
+-l eng
+Old_pallet
+IA-NS-1200201
+Openlibrary_edition
+OL8973118M
+Openlibrary_work
+OL5347165W
+Page_number_confidence
+94
+Page_number_module_version
+1.0.5
+Pages
+234
+Pdf_module_version
+0.0.18
+Ppi
+360
+Rcs_key
+24143
+Republisher_date
+20220310081331
+Republisher_operator
+associate-hena-dalida@archive.org;associate-ritzell-pardillo@archive.org
+Republisher_time
+475
+Scandate
+20220228072539
+Scanner
+station28.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9781852235413
+Tts_version
+4.5-initial-80-gce32ee1e
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+74
+Previews
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station28.cebu
+on February 28, 2022
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/allblacksinwales0000unse
+TITLE: All Blacks in Wales : john billot : Free Download, Borrow, and Streaming : Internet Archive
+All Blacks in Wales
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+All Blacks in Wales
+by
+john billot
+Publication date
+1972
+Publisher
+ron jones publications
+Collection
+internetarchivebooks ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+768.4M
+Access-restricted-item
+true
+Autocrop_version
+0.0.17_books-serials-20230720-0.3
+Bookplateleaf
+0004
+Boxid
+IA41354414
+Camera
+USB PTP Class Camera
+External-identifier
+urn:lcp:allblacksinwales0000unse:epub:de5e02a2-271f-4592-80fc-4248300e0a2c
+urn:lcp:allblacksinwales0000unse:lcpdf:376bab1b-f723-4a0b-b484-60840522f85d
+Foldoutcount
+0
+Identifier
+allblacksinwales0000unse
+Identifier-ark
+ark:/13960/s2h6drttx63
+Isbn
+9780950162317
+Metasource_catalog
+openlibrary
+Noindex
+true
+Ocr
+tesseract 5.3.0-6-g76ae
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+1.0000
+Ocr_module_version
+0.0.21
+Ocr_parameters
+-l eng
+Old_pallet
+IA-CB-2000317
+Openlibrary_edition
+OL50977385M
+Openlibrary_work
+OL37777865W
+Page-progression
+lr
+Page_number_confidence
+88
+Page_number_module_version
+1.0.5
+Pages
+284
+Pdf_degraded
+invalid-jp2-headers
+Pdf_module_version
+0.0.25
+Ppi
+360
+Rcs_key
+27010
+Republisher_date
+20240723113132
+Republisher_operator
+associate-iverey-amoin@archive.org
+Republisher_time
+465
+Scandate
+20240710160723
+Scanner
+station31.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+bwb
+Scribe3_search_id
+KT-707-907
+Tts_version
+6.7-initial-115-g8e543b5f
+Show More
+Show Less
+plus-circle Add Review
+comment
+Reviews
+1
+View
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station31.cebu
+on July 10, 2024
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/phoenixbookofint0000grif
+TITLE: The Phoenix book of international rugby records : Griffiths, John, 1952 April 8- : Free Download, Borrow, and Streaming : Internet Archive
+The Phoenix book of international rugby records
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The Phoenix book of international rugby records
+by
+Griffiths, John, 1952 April 8-
+Publication date
+1987
+Topics
+Rugby football -- Tournaments -- History , Rugby football -- Tournaments , Rugby Union football International matches, to 1987
+Publisher
+London : Phoenix House
+Collection
+internetarchivebooks ; inlibrary ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.4G
+640 unnumbered pages ; 30 cm
+Notes
+Obscured text at back cover due to sticker
+Access-restricted-item
+true
+Addeddate
+2022-03-10 01:09:32
+Bookplateleaf
+0004
+Boxid
+IA40419509
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+printdisabled
+External-identifier
+urn:oclc:record:1311035646
+urn:lcp:phoenixbookofint0000grif:lcpdf:19f10950-e923-4b7c-96fe-35153c58af77
+urn:lcp:phoenixbookofint0000grif:epub:4e3afdcc-48af-4e6e-8f5c-7f45e6d7d018
+Foldoutcount
+0
+Identifier
+phoenixbookofint0000grif
+Identifier-ark
+ark:/13960/s2dhnn9q31b
+Invoice
+1652
+Isbn
+0460070037
+9780460070034
+Ocr
+tesseract 5.0.0-1-g862e
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.7979
+Ocr_module_version
+0.0.15
+Ocr_parameters
+-l eng
+Old_pallet
+IA-NS-1200201
+Openlibrary_edition
+OL15051725M
+Openlibrary_work
+OL5528119W
+Page_number_confidence
+0
+Page_number_module_version
+1.0.5
+Pages
+562
+Pdf_module_version
+0.0.18
+Ppi
+360
+Rcs_key
+24143
+Republisher_date
+20220309200740
+Republisher_operator
+associate-ronil-villaceran@archive.org
+Republisher_time
+1378
+Scandate
+20220301004210
+Scanner
+station28.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780460070034
+Tts_version
+4.5-initial-80-gce32ee1e
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+102
+Previews
+3
+Favorites
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station28.cebu
+on February 28, 2022
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/internationalrug0000godw
+TITLE: The International Rugby Championship 1883-1983 : Godwin, Terry : Free Download, Borrow, and Streaming : Internet Archive
+The International Rugby Championship 1883-1983
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The International Rugby Championship 1883-1983
+by
+Godwin, Terry
+Publication date
+1984
+Topics
+Rugby football -- Tournaments -- History , Rugby Union football International matches, to 1983
+Publisher
+London : Willow
+Collection
+internetarchivebooks ; printdisabled
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.4G
+498 p. : 25 cm
+Access-restricted-item
+true
+Autocrop_version
+0.0.17_books-serials-20230720-0.3
+Bookplateleaf
+0004
+Boxid
+IA41228510
+Camera
+USB PTP Class Camera
+Col_number
+COL-2833
+External-identifier
+urn:lcp:internationalrug0000godw:epub:486fc5fa-e60b-47b1-9d6c-3008cf4a0d55
+urn:lcp:internationalrug0000godw:lcpdf:e9d83027-c840-4ad5-a54d-a43b1305c0de
+Foldoutcount
+0
+Identifier
+internationalrug0000godw
+Identifier-ark
+ark:/13960/s2qds7bzcbk
+Isbn
+000218060X
+Lccn
+gb 83042331
+Noindex
+true
+Ocr
+tesseract 5.3.0-6-g76ae
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+0.9918
+Ocr_module_version
+0.0.21
+Ocr_parameters
+-l eng
+Old_pallet
+IA-OL-2000040
+Openlibrary_edition
+OL19969239M
+Openlibrary_work
+OL5011157W
+Page-progression
+lr
+Page_number_confidence
+94
+Page_number_module_version
+1.0.3
+Pages
+522
+Pdf_module_version
+0.0.23
+Ppi
+360
+Rcs_key
+24143
+Republisher_date
+20240207175042
+Republisher_operator
+associate-cora-suan@archive.org
+Republisher_time
+156
+Scandate
+20240205070529
+Scanner
+station45.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+9780002180603
+Tts_version
+6.5-initial-117-g859c1211
+Worldcat (source edition)
+59798796
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+13
+Views
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station45.cebu
+on February 5, 2024
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/barryjohnstory0000john
+TITLE: The Barry John story : John, Barry : Free Download, Borrow, and Streaming : Internet Archive
+The Barry John story
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+The Barry John story
+by
+John, Barry
+Publication date
+1974
+Topics
+John, Barry , Rugby football
+Publisher
+London, Collins
+Collection
+internetarchivebooks ; printdisabled ; inlibrary
+Contributor
+Internet Archive
+Language
+English
+Item Size
+386.2M
+190 p., [16] p. of plates. 22 cm
+Includes index
+Notes
+Torn on leaf 2 inherent from the book
+Access-restricted-item
+true
+Addeddate
+2020-12-10 02:30:14
+Boxid
+IA40001312
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+printdisabled
+External-identifier
+urn:oclc:record:1244228870
+urn:lcp:barryjohnstory0000john:lcpdf:6f560788-3138-419a-bd96-d21aa21352af
+urn:lcp:barryjohnstory0000john:epub:dff443d7-4146-490f-805c-33ae72bfcdf2
+Foldoutcount
+0
+Grant_report
+Arcadia #4281
+Identifier
+barryjohnstory0000john
+Identifier-ark
+ark:/13960/t16n2z610
+Invoice
+2089
+Isbn
+0002160110
+Lccn
+74167007
+Ocr
+tesseract 4.1.1
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+1.0000
+Ocr_module_version
+0.0.7
+Ocr_parameters
+-l eng
+Old_pallet
+IA19882
+Openlibrary_edition
+OL5095299M
+Openlibrary_work
+OL6237091W
+Page_number_confidence
+83
+Page_number_module_version
+1.0.5
+Pages
+218
+Pdf_module_version
+0.0.20
+Ppi
+300
+Rcs_key
+24143
+Republisher_date
+20201121183423
+Republisher_operator
+associate-mariorenier-teano@archive.org
+Republisher_time
+358
+Scandate
+20201120092356
+Scanner
+station07.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+isbn
+Scribe3_search_id
+0002160110
+Tts_version
+4.2-initial-96-gec740589
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+48
+Previews
+1
+Favorite
+Purchase options
+Better World Books
+DOWNLOAD OPTIONS
+No suitable files to display here.
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station07.cebu
+on November 20, 2020
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://archive.org/details/touchofglory100y0000rich
+https://archive.org/details/fieldsofpraiseof0000smit
+https://archive.org/details/barbariansoffici0000star
+https://archive.org/details/welshrugbycrowni0000thom
+https://archive.org/details/illustratedhisto0000thom
+https://www.bbc.co.uk/cymrufyw/54431260
+https://www.bbc.com/newyddion/54431260
+https://www.wru.wales/2020/04/on-this-day-phil-bennetts-first-start-at-no10/
+https://nla.gov.au/anbd.aut-an35247568
+https://id.ndl.go.jp/auth/ndlna/00444740
+https://ci.nii.ac.jp/author/DA05584587?l=en

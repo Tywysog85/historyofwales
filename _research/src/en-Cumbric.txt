@@ -1,0 +1,484 @@
+=== SOURCE: https://archive.org/details/etymologicaldict00macb
+TITLE: An etymological dictionary of the Gaelic language : Macbain, Alexander, 1855-1907 : Free Download, Borrow, and Streaming : Internet Archive
+An etymological dictionary of the Gaelic language
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+An etymological dictionary of the Gaelic language
+by
+Macbain, Alexander, 1855-1907
+Publication date
+1911
+Topics
+Языкознание//Словари , Gaelic language , Names, Gaelic
+Publisher
+Stirling : E. Mackay
+Collection
+internet-books
+Contributor
+Library Genesis
+Language
+English
+Item Size
+196.0M
+I ordered this book early on when I began studying Scottish Gaelic, as I wanted a resource to look up words that were not available in my textbooks. On several occasions I've found that the word I was looking for was simply not in the dictionary. This dictionary does contain interesting words which likely have cultural links to Scotland, for example instead of having the word "cow" they might have fifteen different words of variation, with meanings like "newborn cow with spots" and other very specific forms. While these translations were interesting from a cultural perspective, this book simply did not deliver when I was looking for a word that I would use in real conversation. Unfortunately this book is simply too outdated for use as a primary learner's dictionary.
+I recommend instead MacLennan's Pronouncing & Etymological Gaelic-English/English-Gaelic Dictionary, which also has outstanding pronunciation help, in addition to more relevant vocabulary.
+Issue: 0
+Edition: 2nd Edition
+"First edition 1896"
+Includes bibliographical references: p. [xiii]-xvi
+27 31
+Addeddate
+2013-08-20 04:47:30
+City
+Glasgow
+Edition
+2nd rev. ed.
+External-identifier
+urn:libgen:311000/e69f37d3a33165dbc52041b3744914e6
+Foldoutcount
+0
+Identifier
+etymologicaldict00macb
+Identifier-ark
+ark:/13960/t59c8sn57
+Isbn
+0901771686
+Noindex
+true
+Ocr
+ABBYY FineReader 8.0
+Pages
+277
+Ppi
+300
+Related-external-id
+urn:isbn:0828833427
+urn:oclc:232724422
+urn:oclc:247803298
+urn:isbn:0901771694
+urn:oclc:315029439
+urn:oclc:59981480
+Scandate
+2000-01-01 05:00:00
+Worldcat (source edition)
+185790895
+Show More
+Show Less
+Full catalog record
+MARCXML
+plus-circle Add Review
+comment
+Reviews
+633
+Views
+4
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+ABBYY GZ download
+Generate
+DAISY
+For users with print-disabilities
+Generate
+EPUB
+download 1 file
+FULL TEXT download
+download 1 file
+ITEM CDX INDEX download
+download 1 file
+ITEM CDX META-INDEX download
+download 1 file
+ITEM TILE download
+download 1 file
+JPEG download
+download 1 file
+OCLC XISBN JSON download
+download 1 file
+PDF download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TORRENT download
+download 1 file
+WARC CDX INDEX download
+download 1 file
+WEB ARCHIVE GZ download
+download 27 Files
+download 17 Original
+SHOW ALL
+IN COLLECTIONS
+Internet Books
+Uploaded by
+Aaron Ximm
+on August 20, 2013
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://archive.org/details/englishrivername0000eile/page/330/
+TITLE: English River-Names : Eilert Ekwall : Free Download, Borrow, and Streaming : Internet Archive
+English River-Names
+Bookreader Item Preview
+remove-circle
+Share or Embed This Item
+Share to Twitter
+Share to Facebook
+Share to Reddit
+Share to Tumblr
+Share to Pinterest
+Share via email
+Copy Link
+Want more?
+Advanced embedding details, examples, and help !
+Favorite
+Share
+Flag
+Flag this item for
+Graphic Violence
+Explicit Sexual Content
+Hate Speech
+Misinformation/Disinformation
+Marketing/Phishing/Advertising
+Misleading/Inaccurate/Missing Metadata
+texts
+English River-Names
+by
+Eilert Ekwall
+Publication date
+1928-01-01
+Publisher
+Oxford at the Clarendon Press
+Collection
+internetarchivebooks
+Contributor
+Internet Archive
+Language
+English
+Item Size
+1.2G
+Addeddate
+2023-05-27 21:08:37
+Autocrop_version
+0.0.15_books-20220331-0.2
+Bookplateleaf
+0004
+Boxid
+IA40952902
+Camera
+Sony Alpha-A6300 (Control)
+Collection_set
+printdisabled
+External-identifier
+urn:lcp:englishrivername0000eile:epub:a9d2bc0c-a810-4a37-9ff7-85305e8d14cb
+urn:lcp:englishrivername0000eile:lcpdf:248f3f79-b2be-4262-b83c-a6b1e95970f3
+Foldoutcount
+0
+Identifier
+englishrivername0000eile
+Identifier-ark
+ark:/13960/s2hm8mpw5b2
+Invoice
+1652
+Metasource_catalog
+openlibrary
+Ocr
+tesseract 5.3.0-3-g9920
+Ocr_detected_lang
+en
+Ocr_detected_lang_conf
+1.0000
+Ocr_detected_script
+Latin
+Ocr_detected_script_conf
+1.0000
+Ocr_module_version
+0.0.21
+Ocr_parameters
+-l eng
+Old_pallet
+IA409425
+Openlibrary_edition
+OL46894743M
+Openlibrary_work
+OL11070636W
+Page-progression
+lr
+Page_number_confidence
+98
+Page_number_module_version
+1.0.3
+Pages
+590
+Pdf_module_version
+0.0.23
+Ppi
+360
+Rcs_key
+24143
+Republisher_date
+20230527224914
+Republisher_operator
+associate-mavanessa-cando@archive.org
+Republisher_time
+996
+Scandate
+20230526033707
+Scanner
+station27.cebu.archive.org
+Scanningcenter
+cebu
+Scribe3_search_catalog
+bwb
+Scribe3_search_id
+KS-095-029
+Tts_version
+5.7-initial-22-g1996d085
+Show More
+Show Less
+plus-circle Add Review
+comment
+Reviews
+1,190
+Views
+8
+Favorites
+DOWNLOAD OPTIONS
+download 1 file
+CHOCR download
+download 1 file
+CLOTH COVER DETECTION LOG download
+Generate
+DAISY
+For users with print-disabilities
+download 1 file
+EPUB download
+download 1 file
+FULL TEXT download
+download 1 file
+HOCR download
+download 1 file
+ITEM TILE download
+download 1 file
+OCR PAGE INDEX download
+download 1 file
+OCR SEARCH TEXT download
+download 1 file
+PAGE NUMBERS JSON download
+download 1 file
+PDF download
+download 1 file
+PNG download
+download 1 file
+REPUBLISHER FINAL PROCESSING LOG download
+download 1 file
+REPUBLISHER INITIAL PROCESSING LOG download
+download 1 file
+SINGLE PAGE ORIGINAL JP2 TAR download
+download 1 file
+SINGLE PAGE PROCESSED JP2 ZIP download
+download 1 file
+TITLE PAGE DETECTION LOG download
+download 1 file
+TORRENT download
+download 29 Files
+download 11 Original
+SHOW ALL
+IN COLLECTIONS
+Internet Archive Books
+Uploaded by
+station27.cebu
+on May 25, 2023
+SIMILAR ITEMS (based on metadata)
+Terms of Service (last updated 12/31/2014)
+
+=== SOURCE: https://www.dsl.ac.uk/
+TITLE: Dictionaries of the Scots Language
+(opened as https://dsl.ac.uk/)
+Dictionaries of the Scots Language
+DSL
+Dictionaries of the Scots Language
+Dictionars o the Scots Leid
+Home
+About us
+Our Publications
+100 Favourite Scots Words
+100 Scots Words from Outlander
+DSL Online
+Scottish National Dictionary
+A Dictionary of the Older Scottish Tongue
+Concise Scots Dictionary
+Essential Scots Dictionary
+Concise English-Scots Dictionary
+Essential English-Scots Dictionary online
+Essential Scots-English Dictionary online
+Scots Dictionary for Schools app
+Słownik podstawowy szkocko-polski / Essential Scots-Polish Dictionary
+Pocket Scots Dictionary
+Dictionary of Scottish Building
+Scots Thesaurus
+Scots predictive keyboard
+Scots Word of the Week
+MacWordle
+The works of J. K. Annand
+AITKEN100
+Other publications
+About Scots
+What is Scots?
+A language or a dialect?
+Scots: an outline history
+History of Scots to 1700
+Phonetic description
+Jobs
+Support Us
+Menu
+Home
+About us
+Our Publications
+100 Favourite Scots Words
+100 Scots Words from Outlander
+DSL Online
+Scottish National Dictionary
+A Dictionary of the Older Scottish Tongue
+Concise Scots Dictionary
+Essential Scots Dictionary
+Concise English-Scots Dictionary
+Essential English-Scots Dictionary online
+Essential Scots-English Dictionary online
+Scots Dictionary for Schools app
+Słownik podstawowy szkocko-polski / Essential Scots-Polish Dictionary
+Pocket Scots Dictionary
+Dictionary of Scottish Building
+Scots Thesaurus
+Scots predictive keyboard
+Scots Word of the Week
+MacWordle
+The works of J. K. Annand
+AITKEN100
+Other publications
+About Scots
+What is Scots?
+A language or a dialect?
+Scots: an outline history
+History of Scots to 1700
+Phonetic description
+Jobs
+Support Us
+Search help Advanced search
+Scots Word of the Week: Dowie
+Copyright Bob Dewar
+DSL Online brings together the two major historical dictionaries of the Scots language:
+Modern Scots (after 1700)
+in The Scottish National Dictionary (SND)
+Older Scots (before 1700)
+in A Dictionary of the Older Scottish Tongue (DOST)
+Make a donation to our work!
+Press ‘donate’ to support us using PayPal. Other payment options are available here
+How to use DSL Online
+Learn how to start using the dictionaries
+Newsletter
+Sign up for our biannual Newsletter
+For a truly unique gift,
+sponsor your favourite Scots word here
+-->
+Top
+Copyright | Privacy Policy
+DSL Data Version 3.1
+Website hosted by the
+University of Glasgow
+Supported by the
+Scottish Government
+Dictionaries of the Scots Language SCIO
+We are a Scottish Charity (SC032910)
+
+=== SOURCE: https://clog.glasgow.ac.uk/ojs/index.php/JSNS/article/view/279
+TITLE: The problem of th in Northern Brittonic place-names | The Journal of Scottish Name Studies
+(opened as https://clog.glasgow.ac.uk/ojs/index.php/JSNS/en/article/view/279)
+The problem of th in Northern Brittonic place-names
+Authors
+Neil Whalley
+Downloads
+pdf
+Published
+2022-05-19
+Issue
+Vol. 15 (2021): The Journal of Scottish Name Studies
+Section
+Articles
+
+=== SOURCE: https://www.theglasgowstory.com/story.php?id=TGSAG
+TITLE: TheGlasgowStory: Early times to 1560: Neighbourhoods
+(opened as https://www.theglasgowstory.com/story/?id=TGSAG)
+TheGlasgowStory: Early times to 1560: Neighbourhoods
+TheGlasgowStory
+Skip Navigation / Jump to
+Content
+B eginnings
+R ising Burgh
+I ndustrial Revolution
+S econd City of the Empire
+N o Mean City
+M odern Times
+Themes
+Everyday Life
+Culture & Leisure
+Learning & Beliefs
+Trade & Communications
+Industry & Technology
+Buildings & Cityscape
+Neighbourhoods Balornock
+Cathcart
+Govan
+Partick
+Provan Hall
+The Barony
+The Gorbals
+The Regality
+Personalities
+New Opportunities Fund Lottery Funded
+Enrich UK Lottery Funded
+Beginnings: Early times to 1560
+Neighbourhoods
+By Simon Taylor
+Not only are place-names an important part of any city's distinctive character, they are also often our oldest record of a place, providing unique evidence for landscape and society stretching back over the last 1,500 years or more.
+Cumbric
+The first thing place-names tell us about a place is what languages have been spoken there over the centuries. Glasgow and its neighbourhoods, like most other places in Scotland, have a complicated language history. The earliest language to be spoken in and around Glasgow that has left us important place-names is Cumbric, a British language closely related to modern Welsh. Cumbric gives us names such as Glasgow itself (green hollow), Partick (little grove), Govan (small hill, perhaps referring to the now vanished Doomster Hill), Balornock ( Buthlornoc in 1186, the residence of, or more probably the church dedicated to, a man with the Cumbric name Louernoc), and Possil (place of rest).
+Barlanark is also Cumbric; the second element is related to the Welsh llanerc (clearing in a wood), found also in the place-name Lanark. An early reference to a place called Pathelanerhc (early 12th century), which is probably Barlanark, shows that the first element is from a Cumbric word related to the Welsh baedd ("boar" - with the double dd pronounced as in the in English), found also in Bathgate "boar wood". It would therefore mean something like "boar-clearing" or "clearing frequented by boars". Barmulloch is another Cumbric place-name which has ended up with Bar- as its first element. This is earlier Badermonoc , one of the lands granted to the church of Glasgow by Malcolm IV (1153-1165), and meaning "house or dwelling-place of the monks". Other Cumbric names are Cathcart, "wood on the River Cart"; Kelvin, "reed river", containing a Cumbric word related to the Welsh celefyn (reed, stalk, stem), and Molendinar, a"mill-burn".
+The Cumbric language was dying out by the 11th century, which means that Cumbric place-names take us directly back to the first millennium of our era. From the names mentioned above we can recreate a Glasgow landscape of open country, interspersed with woodland through at least some of which roamed wild boar, with enough arable farming to warrant water-driven milling. It appears to have been a landscape inhabited by speakers of Cumbric, a language akin to Welsh, some of whom were not only Christian but also living in monastic communities. A remarkable survival of this landscape is the green hollow below Glasgow Cathedral, the feature which gave Glasgow its name.
+Gaelic
+In the 11th century at the latest Cumbric was being replaced by Gaelic, the language of the expanding kingdom of Alba or Scotland. The Kingdom's heartlands were in the eastern lowlands north of the Forth, but since the 10th century it had been moving its frontier southwards into Lothian and from the early 11th century into Strathclyde.
+The bulk of the place-names of the neighbourhoods of Glasgow were either coined by Gaelic-speakers or adapted to Gaelic from Cumbric. An early Gaelic name is Polmadie, containing Gaelic poll "pool", but which in areas where Gaelic replaced Cumbric usually means "burn" or "stream". From a late 12th century form, Polmacde , it is clear that the middle element is Gaelic mac (of (the) sons). The third element could be either the personal name Daigh, or the Gaelic Dè (of God), referring to an early religious establishment beside the burn. A remarkable feature of this place-name is how the original stress-pattern has survived, even centuries after its meaning ceased to be understood by those using it locally. It is still pronounced "pawmaDEE" (with a half stress on "paw" and full stress on "dee"), exactly as it would have been stressed in Gaelic.
+Another Gaelic word dail ) means a haugh or low-lying land by a river. Haughs were important hay-producing units in the middle ages. It is quite common to find them dedicated to saints, usually because some or all of the produce from this land was given to a church dedicated to the named saint. A name on the Clyde containing dail is Dalbeth, with the qualifying element beith ("birch"), while another is Dalmarnock, a Gaelic place-name meaning "the haugh of St Ernéne or Ernoc". This is the same name, and probably the same saint, as is found in Kilmarnock, and Baldernock (earlier Buthernok ), a parish in the Lennox only a few kilometres to the north, both of which mean "church o
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://theses.gla.ac.uk/6285/7/2015RhysPhD.pdf
+https://eprints.gla.ac.uk/135558/1/135558.pdf
+https://www.dil.ie/
+https://cumbraek.wordpress.com/
+https://www.cumbric.org/
+https://spns.org.uk/wp-content/uploads/2020/05/Alan_James_Brittonic_Language_in_the_Old_North_BLITON_Volume_II_Dictionary_2020_Edition.pdf
+https://spns.org.uk/wp-content/uploads/2024/04/Alan_James_Brittonic_Language_in_the_Old_North_BLITON_Volume_I_Introduction_Bibliography_etc._2024_edition-2.pdf
+https://spns.org.uk/wp-content/uploads/2024/04/Alan_James_Brittonic_Language_in_the_Old_North_BLITON_Volume_II_Dictionary_2024_edition-2.pdf
+https://spns.org.uk/resources/bliton
+https://old-north.co.uk/wordpress/?page_id=74
+https://old-north.co.uk/wordpress/?page_id=40
+https://kernowek.net/kernowak-revision-16.pdf

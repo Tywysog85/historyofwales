@@ -1,0 +1,162 @@
+=== SOURCE: https://nojitter.com/ai-collaboration/mitel-turns-50-it-s-a-long-way-from-the-lawnmower-industry
+TITLE: Mitel Turns 50 – It’s a Long Way From the Lawnmower Industry
+(opened as https://www.nojitter.com/ai-collaboration/mitel-turns-50-it-s-a-long-way-from-the-lawnmower-industry)
+Newsletter Sign-Up
+Newsletter Sign-Up
+AI & Automation
+Related Topics
+AI Voice
+Workflow Automation
+Recent in AI & Automation
+See All AI & Automation
+Sponsored Content Fixing voice fraud and deepfakes without losing customers Fixing voice fraud and deepfakes without losing customers
+Oct 1, 2026 5 Min Read
+AI & Automation Why hybrid systems work for connecting CX agents to knowledge Why hybrid systems work for connecting CX agents to knowledge by Beth Schultz
+Sep 29, 2026 3 Min Read
+Infrastructure
+Related Topics
+Cloud Infrastructure
+Network Technology
+Telecommunication Technology
+On-Premises
+Hybrid
+Recent in Infrastructure
+See All Infrastructure
+Infrastructure Why eSIM holds the key to unlocking true mobile UCaaS Why eSIM holds the key to unlocking true mobile UCaaS by Jon Arnold
+Sep 14, 2026 13 Min Read
+Infrastructure Twilio beats Q2 revenue forecast by 11% Twilio beats Q2 revenue forecast by 11% by Hannah Warfel
+Aug 10, 2026 1 Min Read
+Digital Workplace
+Related Topics
+UCaaS
+AI Collaboration
+Assistants & Copilots
+Video Conferencing
+Team Messaging
+Employee Experience
+Workspace
+Recent in Digital Workplace
+See All Digital Workplace
+AI & Automation Why hybrid systems work for connecting CX agents to knowledge Why hybrid systems work for connecting CX agents to knowledge by Beth Schultz
+Sep 29, 2026 3 Min Read
+AI & Automation AI agents need identities, not just permissions AI agents need identities, not just permissions by Terri Coles
+Sep 29, 2026 8 Min Read
+Data Management
+Related Topics
+Data Privacy
+Data Governance
+Recent in Data Management
+See All Data Management
+AI & Automation Why hybrid systems work for connecting CX agents to knowledge Why hybrid systems work for connecting CX agents to knowledge by Beth Schultz
+Sep 29, 2026 3 Min Read
+Data Management Frontline knowledge is the missing data layer for enterprise AI Frontline knowledge is the missing data layer for enterprise AI by Nathan Eddy
+Sep 28, 2026 4 Min Read
+Contact Centers
+Related Topics
+CCaaS
+Customer Experience
+CRM
+Virtual Agents
+Recent in Contact Centers
+See All Contact Centers
+AI & Automation Why hybrid systems work for connecting CX agents to knowledge Why hybrid systems work for connecting CX agents to knowledge by Beth Schultz
+Sep 29, 2026 3 Min Read
+AI & Automation AI agents need identities, not just permissions AI agents need identities, not just permissions by Terri Coles
+Sep 29, 2026 8 Min Read
+More
+Related Topics
+Resource Library
+Online Events
+Live Events
+White Papers
+Newsletter
+Advertise With Us
+About Us
+Meet the Editors
+Partner Perspectives
+No Jitter Resource Library
+AI Collaboration
+News
+Mitel Turns 50 – It’s a Long Way From the Lawnmower Industry
+Mitel deserves to be applauded for being a backbone for enabling crucial communications for all business sides across the verticals for decades.
+Zeus Kerravala June 12, 2023
+4 Min Read
+On June 8, 1973, Mike Cowpland and Terry Matthews embarked on a new adventure. The pair had departed Bell Northern Research (BNR) with a non-compete in hand, so instead of creating a telecom company, they founded Mike and Terry Lawnmowers, also known as Mitel. There is some debate as to whether Mitel shipped any lawnmowers, but the one thing that is known is that shortly after, the clock ran out on the non-compete. The newly formed telecom company started competing for business with BNR, and the company we all know as Mitel was born.
+As an analyst, I have had a long history with Mitel and have seen the company go through many ups and downs, but throughout it all, I’ve also found Mitel to be very innovative. The image below, from Mitel, shows most of their firsts or near firsts, throughout the years. Below are the notable ones I remember; some are on here, and some are not.
+First Auto-VPN phone
+In the early 2000s, Mitel released a telecommuter phone that, when plugged into the network, would automatically connect to the company headquarters system. Mitel’s then head of strategic marketing, the late Simon Gwatkin, sent several out to different analysts. I recall plugging it in, having it come online in a few minutes, and instantly having the ability to four digital dial Gwatkin and many UC analysts.
+First PBX Vendor to Embrace IP
+When upstart companies like Cisco and 3Com started selling IP systems, most “legacy” vendors half-heartedly supported the trend by IP enabling their TDM PBX. I recall being at Mitel’s HQ when then CEO, Don Smith, told a group of analysts that the company would be diverting most of its R&D to IP systems. He believed IP was the future and let the company's money do the talking.
+Released the Navigator Phone “Bar”
+In the mid-2000s, Mitel unveiled a bar that clipped to the bottom of a monitor to replace the desk phone. At the time, Mitel also sold turrets into the financial services industry, and the Navigator was designed for telephony-heavy workers that needed space on their desks, like call centers. The product flopped, but what I liked about it is that Mitel understood that telephony could be delivered in alternative form factors. PC calling is proof of that, but Mitel was far too early to market.
+First to Virtualize its IP PBX
+Late in the decade of the 2000s, Mitel ported its IP PBX to run VMware’s virtual machines. At the time, there was great skepticism about virtualizing call control. I recall being told several times it could not be done. That year, Mitel appeared as an exhibitor at VMworld and demonstrated that it could work, and today, every vendor supports VMware. In the mid-2000s, Mitel was also the first to operate in hybrid cloud mode.
+Led the integrated UC / CC industry vision
+In 2013 Mitel acquired contact center provider, PrarieFyre and then in 2014 bought Oaysis, a supplier of call recording and quality metric tools for contact centers. Shortly after that Mitel began evangelizing the concept of integrated UC/CC. PrarieFyre was a good product for small businesses but could not help Mitel with its move into larger companies.
+First to support Microsoft
+Shortly after Microsoft launched Live Communication Server (LCS), Mitel announced a partnership with them. Microsoft’s technology was unproven, but Mitel was banking that the Redmond-based software company would make a dent in the industry. LCS, which became OCS flopped and then Microsoft eventually acquired Skype to bolster its call control. Had LCS worked, who knows where the partnership may have led.
+Buying Mavenir
+The Mavenir acquisition was the right move but a decade too early. In 2015, Mitel ponied up $650M to buy Mavenir, a manufacturer of telco-based mobile infrastructure. At the time, the deal left many scratching their heads, but then CEO Rich McBee, had the vision of building unified communications (UC) and/or contact center (CC) capabilities directly into the mobile network. The vision was right, as mobile integration is now a reality (which is why Ericsson bought Vonage). Mitel’s Mavenir purchase didn’t work out because the market wasn’t ready, and mobile networks were not yet cloud-native, making integration slow and time-consuming.
+Enterprise Acquisitions
+Under McBee, Mitel began rolling up the enterprise communications space when it purchased Aastra and then ShoreTel. The former gave Mitel share, and ShoreTel was designed to let Mitel jump-start its cloud business. The vision was right, but ShoreTel’s cloud platform, Sky, had reliability and scale issues. If Sky had worked as advertised, Mitel could have been one of the market leaders in unified communications as a service (UCaaS).
+Fifty Years Later…
+Today, after 50 years, the company focuses on what it does best: building innovative unified communications (UC) solutions. While UCaaS captures many headlines, UC remains a massive market for the foreseeable future, where Mitel acts as a clear leader and consolidator. Like everyone else, the company has had its share of successes and misses. Still, Mitel deserves to be applauded for being a backbone for enabling crucial communications for all business sides across the verticals for decades.
+I’m looking forward to seeing what the next decade brings.
+Happy 50th Birthday Mitel.
+About the Author
+Zeus Kerravala
+Zeus Kerravala is the founder and principal analyst of ZK Research, offering strategic and tactical advice to IT professionals, vendors, and investors. His research draws on interviews, surveys, and vendor briefings, providing a 360-degree view of the tech landscape. He shares insights through traditional channels and social media and is frequently quoted in the press and speaks at major industry events. Prior to founding ZK Research, Kerravala was a Senior VP at Yankee Group and held senior IT roles at GTP and Ferris, Baker Watts. He holds a B.Sc. in Physics and Mathematics from the University of Victoria
+See more from Zeus Kerravala
+Editor's Spotlight
+Ccaas
+How Air Canada Tapped Amazon Connect to Modernize Its Contact Center Operations
+How Air Canada Tapped Amazon Connect to Modernize Its Contact Center Operations
+Dec 16, 2024
+Ccaas
+How Talkdesk Delivers for Vertical Industries
+How Talkdesk Delivers for Vertical Industries
+Dec 5, 2024
+ICMI Contact Center Expo
+Join us to solve critical operational challenges alongside a community of peers who speak your language. Save $300 on your conference pass with Promo Code CX26.
+Learn More
+
+=== SOURCE: https://obj.ca/end-of-an-era-terry-matthews-board-members-bid-farewell-to-mitel-following-2b-acquisition
+TITLE: End of an era: Terry Matthews, board members bid farewell to Mitel following $2B acquisition | Ottawa Business Journal
+(opened as https://obj.ca/end-of-an-era-terry-matthews-board-members-bid-farewell-to-mitel-following-2b-acquisition/)
+Techopia
+End of an era: Terry Matthews, board members bid farewell to Mitel following $2B acquisition
+By Craig Lord
+December 4, 2018
+terry
+Share
+Copy URL
+Email
+Facebook
+X
+Linkedin
+Prefer us on Google
+Get Paywall Bypass Link
+Get Our Email Newsletter
+Local news about the companies, people and issues that impact business in Ottawa and beyond delivered to your email inbox.
+The kingpin of Mitel, and some would argue the whole of Kanata North, has left his chairman role at the company he co-founded more than 45 years ago after the telecom firm announced last week its $2-billion acquisition by Searchlight Capital has closed.
+As Mitel’s run as an independent Ottawa firm comes to an end, the company’s board of directors has resigned, with CFO Steve Spooner as well as vice-presidents Gregory Hiscock and Stavros Pethakas joining the board of the amalgamated company. CEO Rich McBee and the rest of the management team will remain with the firm.
+A Mitel spokesperson has confirmed that leaves former chairman Terry Matthews without a role at the enterprise communications firm.
+The Wales-born entrepreneur co-founded Mitel in 1972 with partner Michael Cowpland. He would go on to found Newbridge Networks, investment firm Wesley Clover International and more than 100 other firms between then and now, all the while remaining involved at Mitel. The tech magnate also owns KRP Properties, the Brookstreet Hotel and the Marshes Golf Club in Kanata.
+Advertisement
+With Searchlight’s acquisition, Mitel’s second run on the public markets has also come to an end. McBee told OBJ earlier this year that a return to private operations will allow the company to focus on its long-term strategy of converting on-premise customers to its cloud-based solution.
+Mitel shareholders voted 98 per cent in favour of the acquisition this past summer, which would see Searchlight purchase Mitel at a cost of US$11.15 per share.
+“We are pleased to have completed the transaction and are excited for Mitel to begin this new chapter,” said McBee in a statement.
+“Searchlight shares our vision to continue our move-to-the-cloud strategy, and we look forward to working with them to accelerate our strategy and drive the next phase of success for our customers, partners and employees.”
+Social
+Habitat for Humanity Greater Ottawa’s 21st Annual Steel Toes...
+OBJ360 Content Marketing
+How uOttawa’s Faculty of Science is accelerating innovation and...
+OBJ360 Content Marketing
+Ottawa Youth Service Year: A Canadian first to benefit...
+Ending Employment: New Decisions, Practical Lessons
+VIDEO
+See more videos ...
+
+=== SOURCE: https://www.itworldcanada.com/?p=18079 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://www.britishtelephones.com/mitelhis.htm FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>

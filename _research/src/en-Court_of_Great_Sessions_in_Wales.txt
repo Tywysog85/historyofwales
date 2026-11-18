@@ -1,0 +1,117 @@
+=== SOURCE: https://www.earlymodernweb.org.uk/waleslaw/gfintro.htm
+TITLE: Wales and the Law
+Wales and the Law
+Early Modern Resources
+Wales and the Law
+HOME
+The Court of Great Sessions
+The Court of Great Sessions was formally established in 1543 by Act of Parliament (an Act which came to be known as
+the 'Second Act of Union'; the 'First' had been passed in 1536). This divided Wales into thirteen shires (which
+would form the basis of local government until 1974), of which twelve formed the circuits of the new courts. There
+were four circuits: Chester (comprising Flintshire, Denbighshire and Montgomeryshire);
+North Wales (Anglesey, Caernarfonshire and Merioneth); Brecon (Breconshire, Glamorgan,
+Radnorshire); Carmarthen (Carmarthenshire, Cardiganshire, Pembrokeshire). Monmouthshire
+was added to the Oxford circuit of the English Assizes (and so its records are held in the PRO). In fact, the Great
+Sessions had already begun operating before the Act was passed, during 1541; the court would play a major role in the legal
+life of Wales until its abolition in 1830. The Sessions met twice a year in each county, in around April/May and
+August/September, administering English law - officially, in English, although the extensive use of interpreters would
+represent an acknowledgement of linguistic realities throughout its existence. It was a powerful institution: it covered
+both criminal and civil actions, on the civil side, it enjoyed the same powers within Wales as King's Bench and Common Pleas (and
+it also had an equity jurisdiction) in England, and its criminal jurisdiction was equivalent to the English counties'
+assizes. In other words, it was the main court for the prosecution of felonies and serious misdemeanours in Wales for
+almost three centuries, especially as the once-powerful Council of the Marches in Wales became
+increasingly feeble in the seventeenth century (it was abolished altogether after 1688).
+The gaol files
+The gaol files are the principal record of the Crown, or criminal, work of the courts, one file for each session held. In
+some respects, the contents of the gaol files will be entirely familiar to anyone who has researched the English
+assizes. The main 'formal' record of prosecution, as in the English courts, is the indictment, written in Latin until
+1733 and in English thereafter (although some indictments contain Welsh, in cases of seditious libel or slander where
+recording the exact form of spoken words was important). The indictment is well known to historians of English
+crime, as are its problems. Trial outcomes may be noted on indictments, on jury lists and/or on gaol
+calendars; the latter (and sometimes jury lists) also regularly record sentencing decisions. From the eighteenth
+century, there is an increasing amount of information in other documents within the records
+relating to prisoners, sentences and transportation.
+However, what distinguishes the gaol files from many English assize records is the extensive survival of less formal records. In particular, examinations and depositions have survived from early dates and in substantial numbers on some circuits. There are also substantial numbers of recognizances (bonds for the appearance of prosecutors, witnesses and offenders), petitions,
+'articles of misdemeanour', jury presentments (especially in the seventeenth century), jury lists and gaol calendars, as well as coroners' inquests. 'Depositions', 'examinations' (and 'informations') were created at early stages in the prosecution of a criminal offence. Accusers, witnesses and accused gave their verbal accounts of the events in questions to one or more magistrates (or sometimes a coroner, in the case of homicide investigations). At the time, or shortly after, a written record was made, either by the examining officer or possibly his secretary. So, they are not verbatim reports of witness testimony. Moreover, in the case of Wales, many will originally have been given in Welsh and translated into English, and it is very rarely possible to detect this. Nevertheless, they give insights into early modern crimes and offenders that other records can rarely rival; additionally, they often contain a wealth of incidental detail relating to everyday life and beliefs.
+Survival rates from the different circuits vary, however. Worst are those of the North
+Wales circuit, with almost nothing before the eighteenth century; the Carmarthen circuit records are very patchy,
+while the Chester and Brecon circuits have the best survival rates. The disruptions of the Civil Wars mean that for many counties there are large gaps during the 1640s and, to a lesser extent, the 1650s as well. For examinations, the Chester circuit (particularly Denbighshire and Montgomeryshire) has the
+richest and earliest deposits. The largest published sample of the contents of the gaol files is Murray Ll Chapman (ed), Criminal proceedings in the Montgomeryshire court
+of Great Sessions: transcripts of Commonwealth gaol files (Aberystwyth, 1996). The essential reference guide
+is Glyn Parry's Guide to the records of Great Sessio
+
+=== SOURCE: https://owain.vaughan.com/1535c26/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1081)>
+
+=== SOURCE: https://www.llgc.org.uk/sesiwn_fawr/index_s.htm FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://web.archive.org/web/20120204133823/http://owain.vaughan.com/1535c26/
+TITLE: Laws in Wales Act 1535
+Laws in Wales Act 1535
+76 captures
+18 Jan 2007 - 01 Nov 2025
+Jan
+FEB
+Mar
+04
+2011
+2012
+2013
+success
+fail
+About this capture
+TIMESTAMPS
+The Wayback Machine - https://web.archive.org/web/20120204133823/http://owain.vaughan.com/1535c26/
+A.D. 1535 Anno vicesimo septimo Henrici VIII c. 26
+Concerning the Laws to be used in Wales
+CONTENTS
+I Preamble
+II The Laws of England shall be used in Wales
+III Reformation of Marcher Lordships — Monmouthshire
+IV Justice in Monmouthshire
+V Brecknockshire
+VI Radnorshire
+VII Montgomeryshire
+VIII Denbighshire
+IX Chancery and Exchequer at Brecknock and Denbigh
+X Justice used in Brecknock, Radnor, Montgomery and Denbigh
+XI Towns annexed to the County of Salop
+XII Towns annexed to the County of Hereford
+XIII Towns annexed to the County of Gloucester
+XIV Towns annexed to the County of Glamorgan
+XV Justice in Glamorganshire
+XVI Towns annexed to the County of Kayermarthen
+XVII Towns annexed to the County of Pembroke
+XVIII Towns annexed to the County of Cardigan
+XIX Towns annexed to the County of Merioneth
+XX Courts kept in English Language
+XXI Power of Sheriffs to put every misruled Person under common Mainprise
+XXII Certificate of Recognizance in Monmouthshire
+XXIII Certificate of Recognizance in Brecknock, Radnor, Mountgomery and Denbigh
+XXIV Appearance of them which are bound.
+XXV Lords Marcher shall have Half of the Forfeiture of Tenants.
+XXVI Commissions to divide the Shires of Wales into Hundreds.
+XXVII Commissions to inquire into the Laws and Customs of Wales.
+XXVIII Two Knights for the Shire of Monmouth, and one Burgess for the Town.
+XXIX Knights and Burgesses for the Parliament in Wales, and their Fees.
+XXX Lords Marchers shall keep their Liberties.
+XXXI The Customs of North Wales and the County Palatine of Lancaster saved.
+XXXII A reservation of Patents.
+XXXIII Earl of Worcester Justice of Glamorgan.
+XXXIV 26 H. 8. c.6.
+XXXV Lands partable.
+XXXVI The King may suspend or revoke this Statute.
+XXXVII The King may erect in Wales so many Courts and Justices, &c. as he will.
+XXXVIII The Office of Prothonotary and Clerk of the Crown.
+XXXIX Lord Ferrers's Offices in Wales referred.
+The Causes why a Diversity hath been made between the King's Subjects of England and Wales
+I.
+'A LBEIT the Dominion, Principality and Country of Wales justly and righteously is, and ever hath been incorporated, annexed, united and subject to and under the Imperial Crown of this Realm, as a very Member and Joint of the same, wherefore the King's most Royal Majesty of meer Droit, and very Right, is very Head, King, Lord and Ruler;'
+(2) 'yet notwithstanding, because that in the same Country, Principality and Dominion, divers Rights, Usages, Laws and Customs be far discrepant from the Laws and Customs of this Realm,'
+(3) 'and also because that the People of the same Dominion have, and do daily use a Speech nothing like, ne consonant to the natural Mother Tongue used within this Realm,'
+(4) 'some rude and ignorant People have made Distinction and Diversity between the King's Subjects of this Realm, and his Subjects of the said Dominion and Principality of Wales , whereby great Discord, Variance, Debate, Division, Murmur and Sedition hath grown between his said Subjects;'
+(5) His Highness therefore of a singular Zeal, Love and Favour that he beareth towards his Subjects of his said Dominion of Wales, minding and intending to reduce them to the perfect Order, Notice and Knowledge of his Laws of this Realm, and utterly to extirp all and singular the sinister Usages and Customs differing from the same, and to bring the said Subjects of this his Realm, and of his said Dominion of Wales, to an amicable Concord and Unity, hath by the deliberate Advice, Consent and Agreement of the Lords Spiritual and Temporal and the Commons, in this present Parliament assembled, and by the Authority of the same, ordained, enacted and established, That his said Country or Dominion of Wales shall be, stand and continue for ever from henceforth incorporated, united and annexed to and with this his Realm of England ;
+All Persons born in Wales shall enjoy all Liberty as other Subjects in England do
+(6) and that all and singular Person and Persons, born and to be born in the said Principality, Country or Dominion of Wales, shall have, enjoy and inherit all and singular Freedoms, Liberties, Rights, Privileges and Laws within this Realm, and other King's Dominions, as other the King's Subjects naturally born within the same have, enjoy and inherit.
+The Laws of England shall be used in Wales.
+II.
+And that all and singular Person and Persons inheritable to any Manors, Lands, Tenements, Rents, Reversions, Services or other Hereditaments, which shall descend after the Feast of All-Saints next coming, within the said Principality, Country or Dominion of Wales , or within any particular Lordship, Part or Parcel of the said Country or Dominion of Wales , shall for ever, from and after the said Feast of All-Saints , inherit and be inheritable to the s

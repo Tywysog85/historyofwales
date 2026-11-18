@@ -1,0 +1,59 @@
+=== SOURCE: https://www.coflein.gov.uk/en/site/408706/details/LLANERCHAERON+DESERTED+MEDIEVAL+SETTLEMENT/
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/408706)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Llanerchaeron Deserted Medieval Settlement
+Details
+Images
+Related Sites
+Related Archives
+Title Llanerchaeron Deserted Medieval Settlement
+NPRN 408706
+Map Reference SN46SE
+Grid Reference SN4800060000
+Unitary (Local) Authority Ceredigion
+Old County Cardiganshire
+Type Of Site HUT
+Period Medieval
+Loading Map
+Description Deserted medieval settlement sited betwen the present Plas Llanerchaeron and St Non's parish church. Partially excavated in 2001; see the report by Nicky Evans, 'The Llanerchaeron Estate before Emparkment', Archaeology in Wales 43 (2003), pp. 25-32. Finds in 'Building C' include an Edward III penny of the Treaty Period, 1363-69, and the base of a jug of baluster form used as a floor repair (photographed by RCAHMW). RFS/RCAHMW/2009.
+
+=== SOURCE: https://www.coflein.gov.uk%7Croyal/ FAILED <urlopen error [Errno -2] Name or service not known>
+
+=== SOURCE: https://www.coflein.gov.uk/en/site/3024/images/LLANAERON;+LLANERCHAERON+HOUSE/ FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20120219104750/http://www.coflein.gov.uk/pdf/CPG168/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.lamp.ac.uk/news/press_releases/2010/dig-with-a-difference.htm FAILED <urlopen error [Errno 104] Connection reset by peer>
+
+=== SOURCE: https://web.archive.org/web/20110611221858/http://www.lamp.ac.uk/news/press_releases/2010/dig-with-a-difference.htm FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://www.nationaltrust.org.uk/main/w-ar3_s_wal.pdf FAILED HTTP Error 404: Not Found
+
+=== SOURCE: https://web.archive.org/web/20090908233945/http://www.nationaltrust.org.uk/main/w-chl/w-countryside_environment/w-nature/w-nature-orchards-spring.htm FAILED skipped: web.archive.org keeps failing
+
+=== OTHER LINKS CITED (not read; ask for them in "urls" to read them)
+https://www.nationaltrust.org.uk/main/w-chl/w-countryside_environment/w-nature/w-nature-orchards-spring.htm
+https://www.nationaltrust.org.uk/llanerchaeron
+https://web.archive.org/web/20080907024143/http://www.nationaltrust.org.uk/main/w-ar3_s_wal.pdf
+https://web.archive.org/web/20100509032553/http://www.nationaltrust.org.uk/main/w-selfsufficientestate.pdf
+https://www.nationaltrust.org.uk/place-pages/208/pages/opening-times-calendar
+https://news.bbc.co.uk/2/hi/uk_news/wales/mid_/8634384.stm
+https://www.genuki.org.uk/big/wal/CGN/LlannerchAeron/Kellys1895.html
+https://www.gardens-wales.co.uk/
+https://www.urdd.org/eisteddfod/cambrian/2009-10-07+Ymddiriedolaeth_Genedlaethol_Llanerchaeron.pdf
+https://www.urdd.org/eisteddfod/cambrian.php?lng=en
+https://www.britishlistedbuildings.co.uk/wa-10715-llanerchaeron-including-rear-service-cour/photos
+https://www.britishlistedbuildings.co.uk/wa-10715
+https://cadwpublic-api.azurewebsites.net/reports/parkgarden/FullReport?lang=en&id=114

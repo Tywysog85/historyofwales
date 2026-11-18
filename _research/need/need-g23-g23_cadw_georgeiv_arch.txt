@@ -1,0 +1,52 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=5773
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+5773
+Building Number
+Grade
+II*
+Status
+Designated
+Date of Designation
+11/03/1993
+Date of Amendment
+Name of Property
+George IV Arch
+Address
+Location
+Unitary Authority
+Isle of Anglesey
+Community
+Holyhead
+Town
+Locality
+Salt Island
+Easting
+225244
+Northing
+382909
+Street Side
+Location
+Situated within the security zone of the Port of Holyhead, to the east of the Harbour Office and Customs House and facing the end of the Admiralty Pier.
+Description
+Broad Class
+Commemorative
+Period
+History
+Built 1822-24 by Thomas Harrison (1744-1829), architect of Chester. Commemorates George IV’s landing at Holyhead on 7th August 1821 en route for Ireland; the royal yacht was delayed by bad weather and eventually the King had to travel on the new post-office steam packet, a decision that earned him popularity. Public subscription paid for this monument and it was inserted into the 1821 scheme designed by the renowned engineer John Rennie; this resulted from an Act of Parliament to improve the harbour and it included Admiralty Pier, Harbour Office and Customs House. In 1821 Harrison apparently told C R Cockerell that he had first proposed an Egyptian design which he felt was "better conceived".
+Exterior
+Doric structure in the form of a gateway, although traditionally it is known as the Triumphal Arch. It reflects Harrison’s interest in Greek architecture (eg. he made many drawings based on the Propylea of the Athenian Acropolis); the unfluted columns however are not true Greek Doric. It is built of Mona marble from Red Wharf quarry and comprises two pairs of columns set between antae, forming a central cobbled carriage-way flanked by narrower footways. Other Classical detail includes Doric cornice and frieze with guttae and mutules. The frieze is broken on both sides by inscribed panels in Welsh facing the town and Latin facing the pier. George IV’s visit to Edinburgh the following year coincided with the laying of the foundation stone of a grander Greek Revival monument, the National Monument on Calton Hill.
+Interior
+Reason for designation
+Group value with Admiralty Pier and listed buildings thereon.
+Graded II* as fine Welsh example of a classical monument by this prominent architect, and as part of important 1820’s harbour group.
+Sources
+S Lewis, A Topographical Dictionary of Wales...., vol 1 (1842).,
+W J Sivewright (ed.), Civil Engineering Heritage, Wales & Western England, p.7 & 8, (1986),
+Exhibition Catalogue of work of Thomas Harrison ‘The Modest Genius’ Chester, 1977.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export

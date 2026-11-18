@@ -1,0 +1,109 @@
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=216
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+216
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+30/01/1968
+Date of Amendment
+Name of Property
+Parish Church of St Ffraid
+Address
+Location
+Unitary Authority
+Conwy
+Community
+Llansanffraid Glan Conwy
+Town
+Locality
+Llansanffraid Glan Conwy
+Easting
+280400
+Northing
+376100
+Street Side
+N
+Location
+Centrally located within the village, opposite the Church Hall and Glan Conwy school. Set in walled churchyard retaining some good monuments and a sundial dated 1736.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Early site, associated with the Celtic St Ffraid. The present church, by John Welch of 1839-40, replaces a Perpendicular, double-naved predecessor. Broad and aisleless, the church is loosely conceived in an (unsuccessful) Romanesque style. The interior furnishings were replaced in Jacobean style in a restoration of 1907-8 by Hoare and Wheeler for the Jones-Mortimer family.
+Exterior
+Of snecked rubble with local limestone detailing, on a moulded plinth; slate roof with coped, kneelered and simply-corbelled gable parapets, stone crosses to E and W gable apexes. Continuous nave and chancel of 6 bays with curious lancet-type windows with chamfered jambs and unchamfered arched heads; flat buttresses between the bays with clasping buttresses at the corners. Tall projecting bell towers to W front flanking an advanced, single-storey gabled porch. The towers have shaved corners up to the bell storey where they are stopped; chamfered cill-course beneath tall arched openings, as before; dentilated cornice and shallow, pyramidal stone roofs. Further, narrower openings to central storey; these with leaded glazing. The porch is slightly recessed between the towers and has a slate roof and stone coped parapet gable, corbelled as before. Wide, double-arched entrance with chamfered jambs and voussoirs alternately chamfered and plain to give a curious geometrical appearance; wooden double doors. Lighting the upper nave, an arched W window with 2-light plate tracery. Gabled altar recess to E end, similar to the porch and with clasping buttresses; plate tracery E window. Simple pitched-roofed vestry to N side with a later flat-roofed extension adjoining to E.
+Interior
+6 bay hall interior with wide roof trusses. These consist of tie beams braced onto wall posts carried on plain corbels, with collars braced onto queen posts, these in turn supporting king posts at the apex; Jacobean style geometric pendants . Simple oak pews and parquet flooring and a simple (recut) Perpendicular stone font with good Jacobean style oak font cover. Fine oak pulpit in similar style with arched-panelled upper section, carved and moulded cornice and linenfold base. The W window has good figurative stained glass of c.1500, re-used, probably from the Medieval church. Heraldic glass to first and second nave windows from W on the N, and first from W on the S sides, the latter attributed to Evans; further window on the S side by Charles Clutterbuck, dated 1846. Large inscribed funerary tablet with arcaded border decoration (originally the top of a table-tomb), set into the S wall towards the E; this comes from the earlier church and commemorates Ellen, wife of Edmund Williams of Conway, d. 1643. 3 further table-tomb fragments of similar date and with heraldic carvings are set into the same wall at the W end, though they are unrelated to the Williams tomb fragment. Simple Gothick mural tablet to Thomas Jones of Kilglassyn (d.1772) and his sons, erected post 1835; simple tablet to William Williams, rector (d. 1867).
+Imposing Jacobean style tripartite chancel screen with central and outer depressed-arched openings; the central one has a triple-arched overthrow, the outer ones heraldic shield overthrows with strapwork brackets and finials. Moulded classical entablature and diminutive ionic pilasters; carved spandrels and pendants to triple-arched open upper screen sections. The screen returns eastwards on both sides, each consisting of an arcade of 5 upper arches with a wide opening at the end. The N screen encloses a large organ by Blacket and Howden of Newcastle, Glasgow and Cardiff, the S side contains seating. Choirstalls within chancel with scrolled bench ends and urn finials. Raised altar behind convex altar rails with barley-twist balusters. Segmental double-arched opening to altar recess with roll-moulded detailing. Twin-light plate tracery E window within with figurative glass again by Clutterbuck. Plain linenfold panelled retable and altar, the latter with carved panels. Large Perpendicular style wall tablet to the venerable Hugh Chambres Jones of Brynsteddford, Archdeacon of Essex, and his sister; cusped Tudor-arched niche with returned label with foliate returns.
+Reason for designation
+A second-quarter C19 parish church in a prominent village location, retaining interesting features from the earlier church and with good-quality early C20 furnishings.
+Sources
+Hubbard, Clwyd, Buildings of Wales Series, 1986, 239.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://coflein.gov.uk/en/site/12501 FAILED The read operation timed out
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=17030
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+17030
+Building Number
+Grade
+II
+Status
+Designated
+Date of Designation
+05/01/1996
+Date of Amendment
+Name of Property
+Bryn Eisteddfod
+Address
+Location
+Unitary Authority
+Conwy
+Community
+Llansanffraid Glan Conwy
+Town
+Locality
+Bryn Eisteddfod
+Easting
+280701
+Northing
+376833
+Street Side
+Location
+Located on a bend off the B 5381 2km NE of Llansanffraid Glan Conwy village.
+Description
+Broad Class
+Domestic
+Period
+History
+An early site on elevated ground at the mouth of the Conwy estuary; the name derives from a putative druidic stone, said traditionally to have served as seat for the elders during meetings. The original house on the site, called Pen-y-bryn until the mid C18, survives in fragment as the subsidiary house Bwthyn-y-Bryn. This is of mid-late C17 date and had primary associations with the Roberts family. In 1761 the estate was leased to Canon John Jones and his wife Grace Chambres. He built the main house probably in the 1760s as a fashionable 5-bay brick house on three floors; certainly the house is in existence by 1776 when it appears on an estate map. His grandson, the Venerable Hugh Chambres Jones, Archdeacon of Essex, inherited in 1833 and immediately set about remodelling the house in simple stuccoed Tudor style; plans and elevations by Richard Cash of Liverpool survive, relating to this intervention. Various later alterations include minor service additions of c.1890 and an inter-war extension carried out for Edward Blackburn Esq. by S. Colwyn Ffoulkes, architect of Colwyn Bay.
+Exterior
+The C18 core is T-shaped and of brick; the 1830s extensions are of rubble and were added to the S, changing the orientation of the main (garden) front and at the same time creating a Y-plan. 2 stories plus attics to the main front with a further, basement level to the rear. All facades are stuccoed with plain cill-bands; slated roofs with overhanging eaves, deep verges and pierced, decorative bargeboards. Plain stacks with off-set chimneys grouped in threes and fours; contemporary ceramic pots. The garden front is basically symmetrical and consists of a storied, canted bay, extruded centrally between flanking angled ranges; these have similar storied bays to their gable ends. Mostly contemporary 12-pane recessed sash windows, though those to the ground-floor bay of the R wing are 20-pane, and elsewhere there are some late C19 plain sash replacements. Early C20 gabled leaded dormer to the roof of the R angled range. In front of the central bay, a single-storey canted porch addition, following the profile of the existing bay. By Colwyn Ffoulkes and attributable to the late 1920s. Central double French doors, stepped up and with moulded sandstone architrave; multipane flanking steel-framed windows, half-glazed double inner doors. Flat roof with stone-coped parapet and plain ball finials.
+The rear elevation has a projecting full-height cross-wing with an entrance at basement level via an enclosed porch. It opens out onto a part-cobbled and part rock-cut service court; contemporary 6-panel door. Adjoining to the W, and extruded between this projection and the L arm of the garden front, a ground floor and basement addition also by Colwyn Ffoulkes. This has single and tripartite steel-framed windows with concrete returned labels; flat roof with stone-coped parapet. a simple single-storey service extension of c.1890.
+Interior
+Entrance hall with moulded architraves to windows and doors, with similar cornice; 6-panelled doors. Segmental arches lead to the stairwell (L) and the dining room and services (R). Drawing room to L off stairwell, with reeded cornice with foliate bosses; panelled reveals and shutters. 1760s stairwell with dogleg stair. This has a swept mahogany rail with oak stick balusters, risers and treads; shaped tread ends and scrolled octagonal post at rail end. Large framed panels in moulded plaster to walls with contemporary dentilated cornice. Later C19 glazed top-light. Small contemporary service door of 2 panels with L-shaped hinges leads off at landing. Beyond, a back stair of tight well-type, as before, though simpler; further 4 and 6-panel doors.
+C19 bell rack to basement. Late C19 former kitchen with tiled floor and ceramic tiled dado; built-in cast iron range, glazed louvre to ceiling. Similar pantry off with slate shelving.
+Reason for designation
+A late Regency house of unusual plan form and with mid-Georgian core.
+Group value with other listed items at Bryn Eisteddfod.
+Sources
+Jones-Mortimer archive, Hartsheath, Clwyd,,
+Information from owner,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export

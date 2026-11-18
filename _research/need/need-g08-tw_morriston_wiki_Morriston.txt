@@ -1,0 +1,109 @@
+=== SOURCE: https://coflein.gov.uk/en/site/19363
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/19363)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Morris Castle
+Details
+Images
+Related Sites
+Related Archives
+Title Morris Castle
+NPRN 19363
+Map Reference SS69NE
+Grid Reference SS6596096400
+Unitary (Local) Authority Swansea
+Old County Glamorgan
+Type Of Site WORKERS HOUSING
+Period Post Medieval, 18th Century
+Loading Map
+Description Morris Castle is an early multi-storey block of workers' housing (comprising twenty-four apartments), built between 1768 and 1775 by the coal magnate, John Morris, to house some of the colliers who worked at Treboeth Level. The castle was constructed on high ground on Cnap-llwyd common. The block is built of local sandstone and embellished with string courses of copper slag and some brick work.
+The building originally consisted of four square corner towers, connected by lower ranges to form a quadrangle. Each tower contained a basement and two storeys. It is likely that twenty-four families lived in the castle and it was still occupied in 1814. By 1880 the castle was abandoned and it was in ruins.
+Sources:
+Stephen Hughes and Paul Reynolds (1989) 'A Guide to the Industrial Archaeology of the Swansea Region' Association for Industrial Archaeology.
+Stephen Hughes (2000) `Copperopolis, Landscapes of the Early Industrial Period in Swansea? RCAHMW 4,126
+Claire Parry, RCAHMW, 26 October 2011.
+
+=== SOURCE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=11744
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+11744
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+30/09/1993
+Date of Amendment
+Name of Property
+Capel Tabernacle
+Address
+Location
+Unitary Authority
+Swansea
+Community
+Morriston
+Town
+Locality
+Easting
+266953
+Northing
+197818
+Street Side
+Location
+On NE corner of Woodfield Street and Crown Street; on prominent sloping site, visible from large area to E of community. Set in yard with low stone wall with iron railings and gates.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+Grand chapel of 1870-72. Known as 'The Cathedral of Welsh Nonconformity'.
+By John Humphreys, architect, of Morriston; builder Daniel Edwards, builder and tinplate manufacturer, of Morriston. Originally known as New Libanus Chapel.
+Exterior
+Brown rock-faced stone, pale freestone dressings and string courses, slate roofs. Eclectic style with references to Classical, and Northern Italian medieval styles. Slightly advanced pedimented temple front has three bays with giant order of 4 pairs of unfluted Corinthian columns; wider central bay has elliptical arch, round arches to outer bays, medallions in spandrels. Heavily dentilled pediment has freestone band, and pierced roundel in tympanum and is surmounted by tabernacle as pinnacle. Central arch of front encloses two 2-light upper floor windows with arcading below; round arch of main entrance encloses 2 round-headed doorways and has round window in head. Outer arches of front each have single round-arched window to upper floor, and round-arched doorway with arcade of windows above. To L of temple front is tall round-headed window to projecting staircase tower. To R of front is engaged square tower with octagonal steeple, round headed 2-light windows to upper stage, clocks, aedicules with Italianate 2-light round-headed windows with louvres; lowest (stair tower) stage has tall round-headed window to front, and paired tall round-headed windows to side; also to side, entrance doorway with stone surround.
+This entrance doorway links to forecourt by ramped stairway with pierced balustrade, archway to storage/service area beneath. Similar arrangement at N staircase tower.
+Side elevations have pierced parapets and four tall shallow arches each enclosing, at upper floor level, two 2-light round-headed windows (pierced roundel above); at ground floor level, triple round-headed window, at basement level, segmental arches with paired segmentally-headed small-pane sash windows. End bays to E are narrower with single upper floor window below which is shallow projection overlapping with adjacent bay and containing paired windows, and entrance doorway with stone steps (pierced balustrade) down to ground level.
+Rear of building has 2 pairs of small windows in gable; central shallow projection with monopitch roof, two 2-light windows to each side at upper floor level; round-headed windows to ground floor level.
+Interior
+Magnificent interior includes shallow elliptical ceiling with ribs on polygonal corbels and elaborate panelling. Intruded corners to staircases (front). Continuous gallery with balustrade supported on iron columns with crocketed capitals, stencilled decoration to coving, boarded front surmounted by filigree work; gallery sweeps down behind pulpit; organ console to front of choir benches, organ to rear with Gothic case, further detached banks of organ pipes to corners of chapel; entrances to staircases beside. Stained glass to windows to sides of organ. Large convex pulpit with pierced arcading and balustraded stair to each side; convex balustrade to set fawr enclosure. Pitch pine benches, those to front arranged round pulpit concentrically. To rear of pulpit doors to service rooms. Basement schoolroom.
+Reason for designation
+Graded I as perhaps most ambitious grand chapel in Wales with striking exterior presence, and virtually unaltered interior and fittings.
+Sources
+T L Evans, Y Cathedral Anghydffurfiol Cymraeg, 1972.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== SOURCE: https://www.morristontabernacl.org/history.php
+TITLE: Morriston Tabernacle
+English
+Tabernacle Chapel has been at the heart of Morriston for generations,
+known for its unique heritage, music tradition, and place within the
+community. While essential building works continue to address ongoing dry
+rot issues, the Chapel is currently open only for limited events.
+We are preparing a new website to better share our story, history, and
+future plans. Until then, this page will serve as the primary point of
+information.
+Thank you for your understanding and support during this period of restoration.
+Cymraeg
+Mae Capel y Tabernacl wedi bod yng nghanol Treforys ers cenedlaethau,
+yn hysbys am ei hetifeddiaeth unigryw, traddodiad cerddorol, a’i le o fewn y gymuned.
+Tra bod gwaith adeiladu hanfodol yn parhau i fynd i’r afael â materion pydredd sych cyfredol,
+mae’r Capel ar hyn o bryd ar agor dim ond ar gyfer digwyddiadau cyfyngedig.
+Rydym yn paratoi gwefan newydd i rannu ein stori, ein hanes, a’n cynlluniau ar gyfer y dyfodol yn well.
+Tan hynny, bydd y dudalen hon yn gwasanaethu fel y pwynt gwybodaeth allweddol.
+Diolch am eich dealltwriaeth a’ch cefnogaeth yn ystod y cyfnod adfer hwn.

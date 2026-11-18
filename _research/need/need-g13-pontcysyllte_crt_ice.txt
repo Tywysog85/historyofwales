@@ -1,0 +1,26 @@
+=== SOURCE: https://canalrivertrust.org.uk/canals-and-rivers/llangollen-canal/history-of-the-llangollen-canal
+TITLE: History of the Llangollen Canal | Canal & River Trust
+History of the Llangollen Canal
+The Llangollen Canal was designed by two outstanding figures in the history of civil engineering.
+William Jessop and Thomas Telford, who used new techniques to cut through rugged terrain and cross two valleys.
+Their great aqueducts, tunnels, bridges, cuttings and embankments, most of which can still be seen today, marked a significant stage in the evolution of transport. This was an outstanding engineering feat for its time and the Pontcysyllte Aqueduct alone took more than ten years to complete, with the final stone being laid in 1805 at a total cost of £38,499 (£38 million today).
+The Llangollen Canal we see today is quite unlike what the original promoter's intended. The Ellesmere Canal Act of 1793 was to link the River Mersey to the River Severn at Shrewsbury, past Chirk, Ruabon and Wrexham to the Dee at Chester, then continuing to the Mersey at what was to become Ellesmere Port .
+Branches to the limestone quarries of Llanymynech and the town of Whitchurch were also proposed. Its purposes were to be a trunk route joining the three rivers, to provide an outlet of the coal and iron industries of Denbighshire, and to enable limestone to be distributed to fertilise the farmlands of north Shropshire.
+Financial difficulties
+The part north of Chester was built first. Next, some of the intended canals south of where the Dee was to be crossed by Pontcysyllte Aqueduct were constructed, including the branch to Llanymynech and much of the branch towards Whitchurch — the canal company then ran out of money. The plans had to be altered.
+The Ruabon to Chester section was abandoned, as was the canal into Shrewsbury; instead, the Whitchurch branch was extended to meet the Chester Canal at Hurleston Junction. A new source of water was needed, so a navigable feeder was built from the north end of Pontcysyllte Aqueduct, past Llangollen to the Dee at Horseshoe Falls.
+The canal was mainly used to transport limestone from Llanymynech and Pontcysyllte to limekilns along the canal and to its Prees branch and later following the opening of the Birmingham & Liverpool Junction Canal to the ironworks of East Shropshire.
+This group of canals became part of the Shropshire Union in 1845, and soon afterwards was leased to the London & North Western Railway. Traffic peaked in the 1860s, then slowly declined, ceasing in the 1930s.
+A bright future
+The Llangollen Canal was closed by Act of Parliament in 1944, following a second act it was able to stay open for a further ten years to supply water to various industries. An enterprising manager negotiated with the water company serving south Cheshire for them to obtain their water from the Dee, using the canal as an open pipeline. By the time this came into effect in 1959, the canal was becoming popular with holidaymakers, and the future of the canal was assured.
+Canal pioneers
+Discover those responsible for some of the most notable and innovative structures along our canals.
+Llangollen Canal
+Discover more about the Llangollen Canal
+Last Edited: 4 December 2025
+Stay connected
+Sign up to our newsletter and discover how we protect canals and help nature thrive
+
+=== SOURCE: https://www.ice.org.uk/what-is-civil-engineering/what-do-civil-engineers-do/pontcysyllte-aqueduct FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://gracesguide.co.uk/Pontcysyllte_Aqueduct FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'gracesguide.co.uk'. (_ssl.c:1081)>
