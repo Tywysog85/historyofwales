@@ -3,7 +3,8 @@ FULL = {
     'llygad-gwr-gruffudd-maelor': [
         'Ysyt yn argluyt eurglet ganllau',
         'Yssaut y gynnelu ardelu vrthau',
-        'Ysyaun difygul oe uygythyau dul',
+        'Ys da y gampeu heb guympau yn afyrdul',
+        'Ysyaun difygul oe uygythyau',
         'Grymus vthyr yn ruthyr yn anreithyau',
         'Greddyf ddiletyf ddilesc urth gymrau',
         'Gruffut eur dilut duylau egored',
@@ -61,6 +62,7 @@ FULL = {
         'A mi mal athro ethrylithawc',
         'Myfyr yw ynof cof cadeiryawc',
         'Prydaf yn ddyfnaf ytt ddeifnyawc powys',
+        'Pryduerth dy gynnwys gennhyf nerthawc',
         'Ys keffych ys kyffuryf enwawc',
         'Wrth dy not uod yn gyuoethawc',
         'Ac yn y gorffen gorffawc anrydet',
@@ -422,6 +424,7 @@ FULL = {
         'Rhag deulin fy Arglwydd',
     ],
     'elidir-rhodri-ab-owain': [
+        'Da ym goreu Mair fal yn maeth culwydd',
         'Celfyddyd wasanaeth',
         'Colofn nef nestig meidraeth',
         'Meidradur llafur pob llawnaeth',
