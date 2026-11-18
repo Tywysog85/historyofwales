@@ -55,6 +55,7 @@ RELATED = {
     "silver-and-lead": ["industry", "slate-roofing-the-world", "merthyr-rising"],
     "copper-kingdom": ["copperopolis", "industry", "silver-and-lead"],
     "copperopolis": ["copper-kingdom", "industry", "protest"],
+    "drowned-valleys": ["tryweryn", "mac", "fwa", "epynt"],
     "welsh-longhouse": ["hall-houses", "cottages", "epynt"],
     "hall-houses": ["welsh-longhouse", "cottages", "glyndwr"],
     "cottages": ["welsh-longhouse", "slate-roofing-the-world", "terraces"],
@@ -70,11 +71,11 @@ RELATED = {
     "world": ["madog", "firsts", "industry"],
     # modern Wales
     "aberfan": ["coal", "tryweryn", "industry"],
-    "tryweryn": ["mac", "epynt", "revival"],
+    "tryweryn": ["drowned-valleys", "mac", "epynt", "revival"],
     "epynt": ["tryweryn", "aberfan", "welsh-revival"],
     "revival": ["tryweryn", "welsh-revival", "mac"],
-    "mac": ["fwa", "tryweryn", "revival"],
-    "fwa": ["mac", "tryweryn", "revival"],
+    "mac": ["fwa", "tryweryn", "drowned-valleys", "revival"],
+    "fwa": ["mac", "tryweryn", "drowned-valleys", "revival"],
 }
 
 
@@ -119,6 +120,7 @@ STORY_SUBJECTS = {
     "silver-and-lead": ["industry", "war"],
     "copper-kingdom": ["industry", "britons"],
     "copperopolis": ["industry", "overseas"],
+    "drowned-valleys": ["industry", "modern"],
     "welsh-longhouse": ["buildings"],
     "hall-houses": ["buildings"],
     "cottages": ["buildings"],

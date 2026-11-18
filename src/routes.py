@@ -49,6 +49,7 @@ CY_NAMES = {
     "story-silver-and-lead": "arian-a-phlwm",
     "story-copper-kingdom": "teyrnas-y-copr",
     "story-copperopolis": "copperopolis",
+    "story-drowned-valleys": "y-cymoedd-boddedig",
     "story-rebecca-riots": "helyntion-beca",
     "story-welsh-longhouse": "y-ty-hir",
     "story-hall-houses": "neuaddau-r-uchelwyr",
