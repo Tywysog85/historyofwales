@@ -433,6 +433,7 @@ import mabinogi as _MBG  # The Mabinogi: the books that kept the tales (src/mabi
 import hen_ogledd as _HO  # Yr Hen Ogledd, the Old North (src/hen_ogledd.py)
 import brittany as _BZH  # Llydaw: how the Britons made a second Britain (src/brittany.py)
 import druids as _DRU  # The Druids: when Europe came to Britain to learn (src/druids.py)
+import inscribed as _INS  # The inscribed stones of Wales: every stone in Latin and ogham (src/inscribed.py)
 import stones as _STN  # The standing stones of Wales: meini hirion, ogham stones and great crosses (src/stones.py)
 import leylines as _LEY  # Lines across the land: the ley lines and cairns of Wales (src/leylines.py)
 import merthyr as _MR  # Iron, Power and Protest: Merthyr and the Rising of 1831 (src/merthyr.py)
@@ -456,7 +457,7 @@ import eisteddfod as _EIS  # The Eisteddfod: from Cardigan Castle to the Nationa
 import coins as _CNS  # Coins found in Wales: the gold of the Britons, Hywel’s penny and the princes’ mints (src/coins.py)
 import welshrevival as _WRV  # Yma o Hyd: how the Welsh language came back (src/welshrevival.py)
 import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY] + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY]
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY] + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY]
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):

@@ -202,6 +202,11 @@ When a fact has no proper source, list `slug | fact` lines in a file on the bran
 - `tools/library/make_cymrufu.py <cymrufuyncynwysh00foul_djvu.txt>` rebuilds `cymru-fu.json` (Welsh only, 20 parts, `PARTS` by first piece; Llewelyn cut in two). One scan: every capital line is a page head and dropped unless `HEADS` (scan line → title, piece or sub-heading) or `KEEP` names it; `LINE_FIX` for "Gan Glasynys." lines; `TABLE` for the Môn fines.
 - Poems: a run of 3+ short lines (< 52) each opening with a capital. Mending: `sure()` (ẃ→ŵ, à→â, U/ü→ll, j→y, Eh→Rh, cli→ch, tli→th), then `Mender` (variants against the book's own counts and the library's Welsh, ext capped at 20 so medieval spellings don't win; `KEEPW` guards real 1862 words such as tynu, gweli, clud). About 4% of words are still slips.
 
+### Two scans of one verse book: Barddoniaeth Dafydd ab Gwilym (1789) (18 November 2026)
+- `tools/library/make_dafydd.py <barddoniaethdafy00dafy_djvu.txt> <bim_…_1789_djvu.txt>` rebuilds `barddoniaeth-dafydd-ab-gwilym.json` (7 parts, "## XII. Title", "## Ychwanegiad I. Title"). The 1789 scan (ECCO, ſ often read f, some pages twice) leads; the 1873 reprint only votes (it adds and reorders poems).
+- Lines are paired by exact anchors, a fuzzy DP in the gaps, then a trigram search for out-of-order poems (`repair`); words vote (`Voter.choose`: f→s, lost drop capital, B's word if known). Poem count is checked against B's own numbers read in rising order; misread titles in `TITLES`.
+- Then `tools/library/link_dafydd.py` adds a line under each poem: `@@modern N|url_en|url_cy` (from `dafydd_modern.tsv`, matched by first line with difflib on a spelling-folded skeleton, ≥0.75 plus a few by hand) or `@@notmodern`; `library._paras` draws them. The Swansea list came from the PC (cloud blocked).
+
 ### Welsh books from the hOCR letter boxes: Hanes Cenedl y Cymry (1861), Seren Foreu (1867) (18 November 2026)
 - `tools/library/chocr_lines.py` reads an ABBYY `_chocr.html.gz` into lines (page, box, type size, text) and drops note marks printed high (a letter whose foot stands above the line's base), leaving a space where one was.
 - `make_hanescenedl.py <…_chocr.html.gz>`: one "## " per darlith, long ones cut evenly (`pieces`), short ones joined; footnotes = a gap then a marked/leading-space line; `BookMender` adds tb→th, I→ll etc. to `CF.Mender`. `make_seren.py`: poem heads by roman number (`number()` mends misread numerals), black-letter titles from the index in `HEADS`, `HEADFIX`/`TEXTFIX` for heads and lines, stanza numbers dropped, two columns split at the widest x gap per page.
@@ -211,9 +216,18 @@ When a fact has no proper source, list `slug | fact` lines in a file on the bran
 - When the OCR is useless (small 1700s chapbooks), read the archive.org page JPGs with the Read tool, one page at a time (1400 px is enough; crop a line with Pillow to tell long s from f by the crossbar). Make a contact sheet of thumbnails first to see where the book starts and ends in a bound volume.
 - Keep the Welsh as printed in a hand file (`tools/library/tairsir_cy.txt`: "## " heads, blank line between stanzas, long s → s, margin Bible refs left out, catchwords/page heads/stanza numbers dropped) and my English in a twin file with the same lines; `tools/library/make_tairsir.py` checks they line up and cuts parts at named heads (`PARTS`). Book label `labEn=("My own English translation", ...)`.
 
+### Sources and a picture through the PC when the cloud is blocked (18 November 2026)
+- biography.wales, archive.org and Commons are blocked from the cloud. Start Remote Control on `D:\Website` with a short brief: save the pages as text and the Commons original into `_work\<job>\`, then stop it and stage the files with the folder tools.
+- Turn the photo into site copies in the cloud with `pid()` and the two `thumbnail()` sizes from `tools/fetch_photos.py`, and add its line to `src/photo_files.json`. Example: Llywelyn Siôn (Laleston church).
+
 ### English books read from the page layout (hOCR) (18 November 2026)
 - `tools/library/make_english2.py <fulltext dir>` rebuilds cymry-of-76, church-of-the-cymry, ecclesiastical-antiquities and gomer from each scan's `_chocr.html.gz` (ABBYY or Tesseract), not the flat `_djvu.txt`: every line has a type size and position, so page heads (page number, or small caps line), footnotes (the bottom run of smaller lines below a gap) and verse (indented, smaller) are dropped or kept by layout. Body size is set per book in `BOOKS`.
 - Chapters: `CH_*` tables (page, opening words → title EN/CY), `HEADS` the book's own "Chapter I." titles; parts of 7k–12k words. Mending: `Mender` (run-together words, en_spell on lower case only, vocab = the other library English books, so runs are the same); `FIX`, `LIE`, `CUTS` (first … last words, or ¶) are all asserted to still match. The script re-runs itself with PYTHONHASHSEED=0 so the speller's ties never change between runs.
+
+### Giles's Documents (Latin), Giles's History and Betham in the library (18 November 2026)
+- `tools/library/make_giles_betham.py <fulltext dir>` reuses make_english2 for three books, two scans voting: `giles-ancient-britons` and `gael-and-cymbri` (englishOnly; a word both scans read alike is never "mended", which keeps Betham's Gaelic), and `giles-documents`, the first `latinOnly=True` book (one column, `lang="la"` per part, "in Latin" buttons and titles in `src/library.py`).
+- Latin: `latin()` puts back the æ the scans lost (Britanniz → Britanniæ, que → quæ); a Greek paragraph under 3 in 4 clean Greek words becomes "[Greek text: see the scan]"; the 118 extracts are numbered in sequence where the scan misreads the numeral.
+- Giles's "Celt" sentences about the Britons and the west are cut (`# celt` in `CUTS`); Betham keeps every "Celt" (he argues the Welsh are not Celts).
 
 ### A long read where each picture has its markings table: coins (18 November 2026)
 - `src/coins.py` (+ `_en`/`_cy`): after each `!! picture`, `|| Front | …`, `|| Back | …` rows read the coin, so no build hook is needed.
@@ -418,6 +432,11 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **Working together**
 
 - How Ifan works, hero and logo spacing, hero words, short opening screen on computers: lines 1427–1434
+
+### Every early inscribed stone: CISP mirror and stone-by-stone photos (18 November 2026)
+- UCL's CISP pages now answer 404; a full copy is at `linkedopenogham.github.io/cisp-recovery/cisp/database/stone/<id>.html` (id = cisp_id lower case, "/" → "_"). Blocked from the cloud: read it on the PC by Remote Control.
+- The gallery (`src/inscribed.py`, `story-inscribed.html`) reads `src/inscribed_stones.tsv` (one line a stone: reading, date, where now, Commons file). Add a photo by filling the Commons columns; only a file whose title, description or category names that stone.
+- Getting a long table off the PC when the folder tools are blocked: have the Remote Control session send it back as message text in chunks under 40,000 characters, then check the line count per group.
 
 ### Videos page and listing YouTube channels (18 November 2026)
 - `videos.html` (/en/videos, /cy/videos) lists films from YouTube channels Ifan chose, from `src/videos.json` (`videos_page()` in `build.py`, blurbs in `VIDEO_BLURBS`). Links only, nothing embedded; stills from `i.ytimg.com`, lazy.

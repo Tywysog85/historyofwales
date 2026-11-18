@@ -88,6 +88,8 @@ import related as REL  # noqa: E402  (related reading at the end of every long r
 REF.REFS.update(DRU.REFS)
 import stones as ST  # noqa: E402  (the standing stones long read: map pins, reading list)
 REF.REFS.update(ST.REFS)
+import inscribed as INS  # noqa: E402  (the inscribed stones of Wales: the gallery of every stone, src/inscribed.py)
+REF.REFS.update(INS.REFS)
 import leylines as LEY  # noqa: E402  (the ley lines long read: OS maps, measured lines, reading list)
 REF.REFS.update(LEY.REFS)
 import merthyr as MR  # noqa: E402  (Merthyr and the Rising of 1831: the map of the iron town, reading list)
@@ -1895,7 +1897,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "caradog", "macsen"]),
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
-    ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "leys", "topic-faith"]),
+    ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead"]),
@@ -2242,6 +2244,8 @@ def story_page(x, i):
     if x["id"] == "stones":  # the map of the stones, the ogham alphabet and the name box (src/stones.py)
         x["figs"].update({"map": pin_map(ST.PINS, "st", "Map of the standing stones of Wales‖Map o feini hirion Cymru"),
                           "ogham-key": ogham_key(), "ogham-name": ogham_name()})
+    if x["id"] == "inscribed":  # the gallery of every early inscribed stone, county by county (src/inscribed.py)
+        x["figs"]["gallery"] = INS.figs(bi, e)
     if x["id"] == "leys":  # the Wales map of the lines, the OS map of each line and its list of sites (src/leylines.py)
         x["figs"].update(LEY.figs(geo))
     if x["id"] == "merthyr-rising":  # the map of the iron town of 1831 goes at '!! map' (src/merthyr.py)

@@ -1,0 +1,214 @@
+cisp_id	site	county	now	ecmw	reading	language	date	commons_file	author	licence	licence_url	width	height	match_note
+ARFYN/1	Arfryn	Anglesey	Bodedern church		ERCAGNI	Latin (name only)	475-525
+CAPEN/1	Capel Eithin	Anglesey	lost		DEVORIGI	Latin (name only)	500-633
+LGFN2/1	Capel Heilyn, Llanfegni	Anglesey	lost	25	[HIC] IACIT | SORIS	Latin	400-533
+HENEG/1	Heneglwys	Anglesey	Heneglwys church	5	--]ILIUS:CU[--] | [-]NIMA REQUICIT [--	Latin	1100-1199
+LBABO/1	Llanbabo	Anglesey	field gate near Llanol farm, Llanbabo	6	E/T/TORIGIH[ICIACE^IT]	Latin	467-533
+LFAEL/1	Llanfaelog	Anglesey	Llanfaelog church	10	MAILIS	Latin (name only)	400-533
+LFAEL/2	Llanfaelog	Anglesey	field at Bodfeddan, Llanfaelog	9	CVNOGVS{I} | HIC IACIT	Latin	500-533	Bodfeddan Inscribed Stone, Anglesey, 2015.jpg	RobinLeicester	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0	2000	1125	stone in field; inscription faint
+LGADW/1	Llangadwaladr	Anglesey	Llangadwaladr church	13	CATAMANUS | REXSAPIENTISI | MUSOPINATISIM |US OMNIUMREG | UM	Latin	625	Catamanus Stone, in Llangadwaladr church. November 2018.jpg	Richard Keatinge	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0	4032	1960	inscribed face
+LSADW/1	Llansadwrn	Anglesey	Llansadwrn church	32	HICBEATU[-] | SATURNINUSSE[-- | [-]ACIT:ETSU/ASA | CONIUX:PA[--	Latin	527-537
+CBRNW/1	Llantrisaint, Capel Bronwen	Anglesey	Gwynedd Museum, Bangor	33	-]IV/A | SA/NCTISSI | MAMVLIER | [H]ICIACITQVE | FVITAMA/TI | [S]SCONIVXBI | VOTISIFAM/VLS | DISACERDOSE/TV/ASSOPA/VLINIA/NDOCO / GNATIONEETOMNI | V/MCIVIV/MAD…	Latin	550-599
+LTRIS/1	Llantrisant	Anglesey	lost	34	OBARRUS | CONBURRI | ICIACIT	Latin	500-599
+NBRGH/1	Newborough	Anglesey	Llangaffo church	35	--]VI | RNIN | FILIUS | CUURIS | CINI | ERE | XIT | HUNC | LAPI | DEM	Latin	600-899
+LGFNI/1	Old Church, Llangefni	Anglesey	Llangefni old church porch	26	CULIDORI | IACIT | ETORVVITE | MULIER | SECUNDI	Latin	400-499	Celtic grave marker, St Cyngar's church, Llangefni - geograph.org.uk - 1738536.jpg	Eirian Evans	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	480	640	inscribed face (480px)
+PRHOS/1	Penrhos-Lligwy	Anglesey	Penrhos-Lligwy church	39	HICIACIT | MACCU{I}{D}ECCETI	Latin	500-599	The Maccudecceti stone - St. Michael's Church, Penrhoslligwy - Geograph-2370372-by-Meirion.jpg	Meirion	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	4000	3000	inscribed face
+ABCAR/1	Abercar	Brecknock	St Tydfil church, Merthyr Tydfil	41	[.]NNICCIFIL/IVS | [.]ICIACIT{SE}CVRIINHOCTVMVLO	Latin	500-599
+ABCAR/2	Abercar	Brecknock	lost	40	--]ETAFILI[--	Latin	400-533
+ABHYD/1	Aberhydfer	Brecknock	Llywel church		[..]CIVS | [...]VS: | [..]AV[R] | [.A]NVS[--	Latin+ogham	400-499	Aberhydfer Ogam stone Llywel.jpg	Thunderbirds12345	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0	3024	4032	whole stone
+CRCKH/1	Crickhowell	Brecknock	Brecknock Museum, Brecon	43	TUR{*}[I]LI	Latin+ogham	500-599
+DFYNG/1	Defynnog	Brecknock	Defynnog church	44	--][T][--][Q][--][D][--	Latin+ogham	400-533	Old stone, with an Ogham inscription, Defynnog Church, Breconshire.jpg	Thunderbirds12345	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0	1536	2048	whole stone
+LDDTY/1	Llanddetty	Brecknock	Llanddetty church	46	+GURDON | {S}ACER{D}O{S}	Latin	800-899
+LDDEW/1	Llanddew	Brecknock	Llanddew church	46a	WALMIE	Latin	1000-1199
+LDYFL/1	Llandyfaelog-fach	Brecknock	Llandyfaelog Fach church	49	+BRIAMAIL | FLOU	Latin (name only)	950-999
+LDYFL/2	Llandyfaelog-fach	Brecknock	unknown	50	CATVC	uncertain
+LFRYN/1	Llanfrynach	Brecknock	lost	55	CO[--	uncertain	600-899
+LGORS/1	Llangors	Brecknock	Llangors church	60	HICIACET[S]IWERDFILIVS | VVLMER	Latin	1000-1199
+LGORS/2	Llangors	Brecknock	Llangors church	59	+ GURCI+BLEDR[U]S	Latin (name only)	800-999
+LHAML/1	Llanhamlach	Brecknock	Llanhamlach church	61	IOHANNIS || [LHAML/1/2]	Latin	700-899
+LLLEO/1	Llanlleonfel	Brecknock	Llanlleonfel church	62	[ITUMULOLAPIDIS]IOR | UERTRUALLAUNQ | SEPULCRIS+IUDICII | ADUENTUMSPECTAT | IPACETREMDUM	Latin	600-899
+NANTC/1	Nant Crew	Brecknock	Nant Crew farmyard, Vaynor		[C]AMA[G]LIHICI{A}CI/TNI II	Latin	400-599
+NANTD/1	Nant-ddu, Vaynor	Brecknock	lost	66	TIR[--]VS | CATIRI	Latin	400-533
+PATRS/1	Patrishow	Brecknock	Patrishow church	67	MENHIRMEFECITI~TE~POREGENILLIN	Latin	1060
+TCSTL/1	Pentre Poeth Farm	Brecknock	British Museum, London	71	MAQ[O]TR[O]NISAL[O]C[O]DNI	Latin+ogham	400-533
+CRAI/1	Pentrey Goch Garreg	Brecknock	lost	42	B[M--]S[--]N[--]N[--]N	Latin+ogham	400-533
+SCETH/1	Scethrog	Brecknock	roadside, Scethrog (Brecon-Bwlch road)	68	--]FILIVSVICTORINI	Latin	500-599
+TALYB/1	Talybont	Brecknock	lost	69	HILIIETI	Latin	600-899
+LFIC1/1	Tir Gwenlli	Brecknock	Llanfihangel Cwm Du church (buttress)	54	C{A}T{A}CVSHICI{A}CIT | FILIVSTEGER{N}ACVS	Latin	566-633
+TRLLW/1	Trallwng	Brecknock	Trallwng church	70	CUNCAENNIFIILFFETO	Latin+ogham	400-533
+VAENR/1	Vaenor	Brecknock	lost	72	+INNOMINEDISUMIFILUS	Latin	600-899
+PONTS/1	Ystrad mountain	Brecknock	Cwm Criban, Pontsticill	67a	--]Q[--]T[--]C[--]D[--	Latin+ogham	400-599	The inscribed stone of Pontsticill - geograph.org.uk - 1652485.jpg	Gareth James	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	480	640	whole stone (480px)
+YFLL1/1	Ystradfellte	Brecknock	beside Sarn Helen, Ystradfellte (Maen Madog)	73	{D}ERV{A}C{I}F/ILIV{S} | IV{S}{T}{I}ICI{A}CIT	Latin	400-533	Maen Madoc standing stone - geograph.org.uk - 4393754.jpg	Gareth James	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	4000	3000	stone beside Sarn Helen
+YFLL2/1	Ystradfellte	Brecknock	Cyfarthfa Castle Museum, Merthyr Tydfil	74	GLUVOCA	ogham	400-599
+YGYNL/1	Ystradgynlais	Brecknock	Ystradgynlais church	75	ADIVNE	Latin (name only)	500-699
+YGYNL/2	Ystradgynlais	Brecknock	Ystradgynlais church	76	HICIA{C}IT	Latin	500-599
+BARDS/1	Bardsey Island	Caernarvonshire	Wesleyan chapel, Bardsey	82	--]MARCVELIO	Latin	900-1099
+BDAFN/1	Bodafon	Caernarvonshire	Eglwys-rhos church, Llandudno	83	SANC/T | A/NVS | SACRI | ISIS	Latin	400-533
+ADARN/1	Capel Anelog	Caernarvonshire	Aberdaron church	77	M/ER{A}CIVS | PB~R~ | HIC | I{A}CIT	Latin	400-533	Anelog Stones C6th, St Hywyn's, Aberdaron - geograph.org.uk - 7833212.jpg	Brian Deegan	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	2000	1334	both Anelog stones together
+ADARN/2	Capel Anelog	Caernarvonshire	Aberdaron church	78	SENACVS | PR~S~B | HICI{A}CIT | C/V/M/M/V/LTITV | DN/EM | FR{A}TRV/M	Latin	900-1099	Anelog Stones C6th, St Hywyn's, Aberdaron - geograph.org.uk - 7833212.jpg	Brian Deegan	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	2000	1334	both Anelog stones together
+LAEL1/1	Llanaelhaiarn	Caernarvonshire	Llanaelhaearn churchyard	86	MELITV	Latin (name only)	400-533	Bedd Melitus Eglwys S Aelhaearn Llanaelhaearn The Grave of Melitus - geograph.org.uk - 588731.jpg	Alan Fryer	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	640	428	inscribed face
+LAEL2/1	Llanaelhaiarn	Caernarvonshire	Llanaelhaiarn church	87	AHORTVSEIMETIACO | HICIACIT	Latin	400-533
+LFGLN/1	Llanfaglan	Caernarvonshire	Llanfaglan church	89	FILILOVERNII | ANATEMORI	Latin	400-599
+LGIAN/1	Llangian	Caernarvonshire	Llangian churchyard	92	MEL/IMEDICI | FILIMARTINI | IACIT	Latin	400-499	Melus Stone, Llangian (48322740802).jpg	Tom Parnell from Scottish Borders, Scotland	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	3483	5224	whole stone
+LLNR2/1	Llannor, Churchyard	Caernarvonshire	Llannor church porch	95	FIGVLINIFILI | LOCV[--]TI | HICIACIT	Latin	500-599
+LLNR3/1	Llannor, Pempris Farm	Caernarvonshire	Ashmolean; shown at Plas Glyn-y-Weddw	96	VIN[--]	Latin (name only)	500-599	Cofadail Feddrodol - Sepulchral Monument - geograph.org.uk - 668053.jpg	Alan Fryer	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	640	428	inscribed face
+LLNR3/2	Llannor, Pempris Farm	Caernarvonshire	Ashmolean; shown at Plas Glyn-y-Weddw	97	ICAENALIFILI | ETERNOHICIACIT	Latin	500-599	Cofadail Feddrodol - Sepulchral Monument - geograph.org.uk - 668150.jpg	Alan Fryer	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	640	428	inscribed face
+LLNR1/1	Llannor, Penprys Farm	Caernarvonshire	lost	94	DERVONHICIACET	Latin	400-533
+BRYNK/1	Llystyngwyn	Caernarvonshire	Llystyn-gwyn farmyard	84	ICORIFILIV[.] | POTENTI | NI	Latin+ogham	500-599
+PMCH1/1	Penmachno	Caernarvonshire	Penmachno church	101	CARA/VSIVS | HICIACIT | INHOCCON | GERIESLA | PIDVM	Latin	400-533	The Carausius Stone at St Tudclud's Church Penmachno (1).jpg	Richard Hoare	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	2472	3296	inscribed face
+PMCH1/2	Penmachno	Caernarvonshire	Penmachno church	102	ORIAICIACIT	Latin	400-533
+PMCH1/3	Penmachno	Caernarvonshire	Penmachno church	103	CA/NTIORIHICIACIT | VEN/E{D}OTISCIVEFVIT | [C]ONSOBRINO ||| MA[--]LI | MAGISTRAT{I}	Latin	400-533
+PMCH2/1	Penmachno, Eagles Hotel	Caernarvonshire	Penmachno church	104	IIHAVIIOKI || INTEP | IVST | CON	Latin	540
+PMRFA/1	Penmorfa	Caernarvonshire	shelter at Penmorfa church	105	F/ILICVN/ALIPI | CVN/ACI[..]IACIT | --]BECCV/RI	Latin	500-599
+TFLYS/1	Treflys	Caernarvonshire	Treflys church	106	IACONVSF/IL/IMIN{I} | IACIT	Latin	500-599
+HENFN/1	Henfynyw	Cardigan	Henfynyw church	108	TIGEIR[N]	Latin (name only)	600-899
+LARTH/1	Llanarth	Cardigan	Llanarth church	110	C	Latin+ogham	400-533
+LDEWA/1	Llanddewi-aber-arth	Cardigan	Llanddewi Aber-arth church porch	113	[--] | [--] | [--] | [--] | [--] | [--]	Latin	800-999
+LDEWB/1	Llanddewi-Brefi	Cardigan	Llanddewi Brefi church	115	[D]A/LLVS | [D]VMELVS	Latin (name only)	500-599
+LDEWB/2	Llanddewi-Brefi	Cardigan	Llanddewi Brefi church wall	116	+HICIACETIDNERTFILIVSIACOBI | QVIOCCISVSFVITPROPTERPREDAM | SANCTIDAVVID	Latin	500-599
+LDEWB/3	Llanddewi-Brefi	Cardigan	Llanddewi Brefi church	120	GENLISINIBT~DS~	Latin	600-899
+LDYSL/1	Llandysul	Cardigan	Llandysul church	121	VELVOR | HLIM | BRCHO	Latin+ogham	500-599
+LLLYR/1	Llanllyr House	Cardigan	garden at Llanllyr House	124	TEMUICUCOITOC | ACIONINUATO | CASFILIUSASA | ITTMEITCII[--	Latin	600-650
+LWNNW/1	Llanwnnws	Cardigan	Llanwnnws churchyard	125	{XPS} || Q/ICUNQ; | EXPLI | CAV~IT | H~NO~ | DE/TB | ENE | DIXIONE | MPROANI | MAHIROID | IL FILIUS | CARO | TINN	Latin	800-850
+LGWYR/1	Maesllyn Farm	Cardigan	National Museum Cardiff	122	DOMNICI | IACITF/ILIVS | BRA/VECCI	Latin	400-533
+PBRYN/1	Penbryn	Cardigan	field near Penbryn (Corbalengi stone)	126	CORBALENGIIACIT | ORDOVS	Latin	400-533	Corbalengi Stone - geograph.org.uk - 7368118.jpg	Sandy Gerrard	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	1600	1200	whole stone
+RHDDL/1	Rhyddlan	Cardigan	garden of High Mead House, Llanybydder	127	TRENAC ||| CATLO	Latin+ogham	400-533
+SLIAN/1	Silian	Cardigan	Silian church	128	BANDVSIACIT	Latin	400-533
+TGARN/1	Tregaron	Cardigan	National Museum Cardiff	133	ENEVIRI	Latin (name only)	600-899
+TGARN/2	Tregaron	Cardigan	National Museum Cardiff	132	POT/E{N}I{N}A | M/{V}LIIER	Latin	500-599
+CDWYR/1	Castell Dwyran	Carmarthenshire	Carmarthenshire Museum	138	MEMORIA | VOTEPORIGIS | PROTICTORIS	Latin	540-550	Memoria.Voteporigis.Protictoris.jpg	Edward Laws	Public domain	https://creativecommons.org/publicdomain/mark/1.0/	1200	947	19th-c. illustration of the stone
+CNWYL/1	Cynwyl Gaeo	Carmarthenshire	Carmarthenshire Museum	139	SE/RV/ATURFIDA/EI | PATRIEQSEMPER | AMATORHICPAULIN | USIACITCU/LTORPIENT{I} | SIMUSA/EQUI	Latin	550
+CNWYL/2	Cynwyl Gaeo	Carmarthenshire	Carmarthenshire Museum	140	TALO[R]{I} | ADVEN[T]{I} | MAQU[ERIG]{I} | FILIU[S]	Latin	500-599
+CNWYL/3	Cynwyl Gaeo	Carmarthenshire	Cynwyl Gaeo church	141	[R^P]EG[--] | FILIVSNV[--]INTII	Latin	500-599
+EGLWC/1	Eglwys Gymyn	Carmarthenshire	Eglwys Gymyn church	142	AVITORIA | FILIACVNIGNI	Latin+ogham	400-533
+EGRMT/1	Egremont	Carmarthenshire	Llandysilio church	143	NANIACVI	Latin (name only)	500-599
+LANEY/1	Llanarthney	Carmarthenshire	Llanarthne church porch	147	+MERCI ET [GRA]CE MO[RE]DIC | ELMON[F]ECIT H:C CRUCEM	Latin	1000-1133
+LBOID/1	Llanboidy	Carmarthenshire	lost	148	ECHAD{I} | FI[--]ITOCUS	Latin	466-599
+LBOID/2	Llanboidy	Carmarthenshire	Llanboidy church	149	MAVOHE{N}I | FIL{I}LV{N}AR{I} | HCCOD{I}FUS	Latin	566-599
+LBOID/3	Llanboidy	Carmarthenshire	lost		--]TVM[--	Latin
+LDWKE/1	Llandawke	Carmarthenshire	Llandawke church	150	B{A}RRIVEND{I} | FILIU{S} VENDUB{A}RI	Latin+ogham	400-533	St Odoceus' Church, Llandawke, sixth century inscribed stone.jpg	Ken Day	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0	4200	1908	inscribed face
+LDEIO/1	Llandeilo Fawr	Carmarthenshire	lost	153	--]IACETCVRCAGNVS | [--]VRIVIFILI[V]S	Latin	400-533
+NEWCH/1	Llanfihangel Croesfeini	Carmarthenshire	Carmarthenshire Museum	172	CVNEGN{I}	Latin (name only)	400-533
+NEWCH/2	Llanfihangel Croesfeini	Carmarthenshire	Carmarthenshire Museum	171	SEVERI{N}I | FILI[VS] SEVERI	Latin	400-533
+LFIHA/1	Llanfihangel-ar-arth	Carmarthenshire	Llanfihangel-ar-arth church	157	HICIACIT | VLCAGNVSFIVS | SENOMAGL{I}	Latin	400-533
+LFYNY/1	Llanfynydd	Carmarthenshire	National Museum Cardiff	159	EIUDON	Latin (name only)	900-999	NMW - Eiudon-Kreuz.jpg	Wolfgang Sauber	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0	1712	2560	whole cross-shaft in museum
+LGELR/1	Llangeler	Carmarthenshire	Llangeler church	160	DE[CAB]ARBALOM | FI[L]IUS BROCAGN{I}[--	Latin+ogham	466-599
+LSADY/1	Llansadyrnin	Carmarthenshire	Llansadyrnin church porch	166	TOTAVAL{I} | FILIVS DOTHO | RANTI	Latin	500-599
+SISHM/1	Llansaint	Carmarthenshire	Llansaint church	174	VENNISETL{I} | FILIERCAGN{I}	Latin+ogham	400-533
+SISHM/2	Llansaint	Carmarthenshire	Llansaint church	175	CIMESETL{I}[--] | AVICATI[--	Latin (name only)	400-533
+LWNIO/1	Llanwinio	Carmarthenshire	Carmarthenshire Museum	169	BIAD{I} | ACIBO6IBE | VE	Latin+ogham	400-599
+LLLWY/1	Maes Nonni	Carmarthenshire	High Mead House, Llanybydder	164	HEUTR | EN	Latin (name only)	600-899
+MRTHR/1	Merthyr	Carmarthenshire	Merthyr church porch	170	CATURUG{I} | FILILOVERNAC{I}	Latin	466-599
+AGWIL/1	Pant Deuddwr	Carmarthenshire	lost	136	CORBAGN{I} | FILIUSAC[--	Latin	400-599
+AGWIL/2	Pant Deuddwr	Carmarthenshire	lost		ECHAD | FI{*}OCUS	Latin
+HENLL/1	Parc y Maen	Carmarthenshire	field (Parc y Maen) near Parciau, Henllan Amgoed	144	CM/ENVEND{A}N{I} | FILIB{A}RCUN{I}	Latin+ogham	500-599	Carreg Qvenvendani Stone - geograph.org.uk - 4375572.jpg	Alan Richards	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	640	453	stone in field
+CLOCG/1	Bedd Emlyn	Denbighshire	National Museum Cardiff	176	S[U]B[E]L[I]N[O] | [TO]VISACI	Latin+ogham	400-533
+GWYTH/1	Gwytherin	Denbighshire	Gwytherin churchyard	177	VINNEM/ASLI KILI | SENEM/ASLI	Latin	400-533	Stone Alignment, St Winnifred's Church, Gwytherin - geograph.org.uk - 3800540.jpg	Chris Andrews	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	999	989	row of 4 stones incl. this one
+LGERN/1	Llangernyw	Denbighshire	farm at Llangernyw		VERE[--]	Latin (name only)	400-633
+LRHAI/1	Llanrhaeadr-ym-Mochnant	Denbighshire	Llanrhaeadr-ym-Mochnant church	181	+XPI CON FILIUS DETEN FECIT	Latin	800-999
+LTYSL/1	Llantysilio-y-Ial	Denbighshire	Pillar of Eliseg, near Valle Crucis	182	+CONCENNFILIUSCATTELICATTELI | FILIUSBROHCMAILBROHMAILFILIUS | ELISEGELISEGFILIUSGUOILLAUC | CONCENNITAQUEPRONEPOSELISEG | EDIFICAVITHUNCLAPIDEMPROAVO | SUOELI…	Latin	800-850	Colofn Eliseg - Eliseg's Column; near Abaty Glyn y Groes (Valle Crucis Abbey),Llangollen, Wales; erected by Cyngen ap Cadell (died 855), king of Powys 02.jpg	Llywelyn2000	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0	5184	3888	pillar (text now worn away)
+PTREF/1	Pentrefoelas	Denbighshire	Pentrefoelas Hall	183	BROH{O}M/AGLI- | IAM IC IA{C}IT | ET UXOR EIUS CA/UNE	Latin+ogham	400-533
+CRWYS/1	Plas-yn-Rhos	Flintshire	Whitford church	184	HICI{A}CETMVLI |ERBONANOBILI	Latin	500-599
+BAGLN/1	Baglan	Glamorgan	Baglan church	191	+BRANCUF	Latin (name only)	800-899
+RSOLV/1	Bryncyneithwyn	Glamorgan	National Museum Cardiff	265	PROP | ARAVI | TGAIC | [--]	Latin	950-1099
+TIRPH/1	Capel Brithdir	Glamorgan	National Museum Cardiff	270	TEGERNA | CUSFILI | USMARTI | HICIACIT	Latin+ogham	600-650
+LILTE/1	Capel Llanilltern	Glamorgan	Llanilltern church	214	VENDVMAGL{I} | HICIACIT	Latin	550-699
+FCHRW/1	Cefn Gelli-gaer	Glamorgan	Cefn Gelligaer moorland	197	TEFROITI	Latin	600-899	Inscribed stone, Gelligaer Common - geograph.org.uk - 1966862.jpg	John Lord	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	3296	2472	stone on the moor
+COYCH/1	Coychurch	Glamorgan	Coychurch church	193	EBISSAR | [--] | [--] | [--]	Latin	900-1099
+COYCH/2	Coychurch	Glamorgan	Coychurch church	194	EBI | SAR	Latin (name only)	1000-1133
+PRTT3/1	Croft Farm, Port Talbot	Glamorgan	National Museum Cardiff	260	CRU | X | || {XPI} ||| GELUGUI | N	Latin+Old Welsh	725-775
+MARG3/1	Cwrt-y-defaid Farm, Margam	Glamorgan	Margam Stones Museum	236	[--]ILQUICI | [--] | [--]	Latin	900-1099	Margam Stones 12 Cross of Ilquici.JPG	RobinLeicester	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0	800	1167	whole cross (museum no. 12)
+MARG3/2	Cwrt-y-defaid Farm, Margam	Glamorgan	Margam Stones Museum	237	:ILCIFECIT: | HANCCRUCE | M:INNOMIN | E:DI~SUMMI	Latin	900-1099	Margam Stones 11 Cross of Ilci.JPG	RobinLeicester	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0	800	1264	whole cross (museum no. 11)
+KENFG/1	Eglwys Nynnydd, Kenfig	Glamorgan	Margam Stones Museum	198	{**} IA ||| HQDDNAHCDNgGOA	Latin+ogham	525-575	Margam Stones 2 Pumpeius stone.JPG	RobinLeicester	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0	1960	3132	whole stone (museum no. 2)
+KENFG/2	Eglwys Nynnydd, Kenfig	Glamorgan	Margam Stones Museum	200	INOMINE [--] | FCA[--]CAT | FECITHANC | [ ]ANIMA | [--]EE[..]	Latin	966-1099	Margam Stones 10 Cartwheel cross.JPG	RobinLeicester	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0	709	1225	whole cross (museum no. 10)
+HIRWN/1	Hirwaun Common	Glamorgan	lost		ERECOR | MAGLORI | CVNIIAC | FICIT	Latin	400-499
+LCRFN/1	Llancarfan	Glamorgan	St Cadoc church, Llancarfan	204	D | || X{*}:STER	Latin	1000-1199
+LDOUG/1	Llandough	Glamorgan	Llandough churchyard	206	URBICI	Latin	950-1050	Irbic Cross, St Dochdwy's Church, Llandough.jpg	Ben Meyrick	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	6048	8064	whole pillar
+LGYFL/1	Llangyfelach	Glamorgan	Llangyfelach church	211	CRUX:X~P~I~	Latin	800-899
+LMADC/1	Llanmadoc	Glamorgan	Llanmadoc church	215	VECTIF/IL/IVS | GV/ANHICIACIT	Latin	400-533
+LNRDN/1	Llanrhidian	Glamorgan	lost		MA[G--]B[--]	Latin
+LTWIT/1	Llantwit Major	Glamorgan	Galilee chapel, Llantwit Major church	220	NINOMINEDIPATRISET | PERETURSANTDIANC | [C]RUCEMHOUELAPROPE | ABITPROANIMARESP[-- | [R]ESEUS[--]	Latin	866-899	Llantwit Major - St Illtud's Church - Houelt Cross - geograph.org.uk - 6660886.jpg	Colin Smith	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	2576	5141	whole cross
+LTWIT/2	Llantwit Major	Glamorgan	Galilee chapel, Llantwit Major church	222	+SAM | SON | POSUIT | HANCCR | UCEM || PROA | NMIAEI | US+	Latin	966-999	Llantwit Major - St Illtud's Church - Samson Cross - geograph.org.uk - 6660898.jpg	Colin Smith	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	2576	4793	whole cross (Samson's Cross)
+LTWIT/3	Llantwit Major	Glamorgan	Galilee chapel, Llantwit Major church	223	INNOM | INEDISU | MMIINCI | PITCRU | XSAL | VATO | RISQUA | EPREPA | RAVIT | SAMSO | NIAPA | TIPRO | ANIMA | SUAE/TP | ROANI | MAIU | THAHE | LOREX | E/TART | …	Latin	900-1099	Abbott Samson's Pillar Cross.jpg	RobinLeicester	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0	985	1673	whole pillar (Samson's Pillar)
+LOUGH/1	Loughor	Glamorgan	Swansea Museum	228	[L--]ASIC	ogham	400-533
+PRTT2/1	Lower Court, Port Talbot	Glamorgan	Margam Stones Museum	259	TO || ME	Latin (name only)	700-899
+MARG2/1	Margam Abbey	Glamorgan	Margam Stones Museum	231	CRUX:{XP~I}: | +ENNIAUN: | {P}ANIMA: | GUORGORE/T: | FECIT:	Latin	850-899	Margam Stones 5 Cross of Einion.JPG	RobinLeicester	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0	800	1504	whole cross (museum no. 5)
+MARG2/2	Margam Abbey	Glamorgan	Margam Stones Museum	233	INOMI | NEDIS | UMI: | CRUX | CRITDI | PROP | ARABIT | GRUTNE | PROANMA | AHEST:	Latin	900-999	Margam Stones 6 Cross of Grutne.JPG	RobinLeicester	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0	1063	1809	whole cross (museum no. 6)
+MARG2/3	Margam Abbey	Glamorgan	Margam Stones Museum	234	CON | BELIN | FUIT | [--] | [--] || [--]	Latin	850-950	Margam Stones 7 Cross of Conbelin.JPG	RobinLeicester	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0	800	1280	whole cross (museum no. 7)
+MARG1/1	Margam Mountain	Glamorgan	Margam Stones Museum	229	BODVOC{I}HICI{A}CIT | F/IL/IVSC{A}TOTIGIRNI | PRONEPVSETERN{A}L/I | VEDOM{A}V{I}	Latin	500-599	Margam Stones 3 Bodvoc stone.JPG	RobinLeicester	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0	800	1519	original stone (museum no. 3)
+MMAWR/1	Merthyr Mawr	Glamorgan	Merthyr Mawr churchyard	238	PAVLI[-- | FILIM[.--	Latin	400-533
+MTDFL/1	Merthyr Tydfil	Glamorgan	St Tydfil church, Merthyr Tydfil	248	ARTBEU	Latin (name only)	700-899
+NEWCA/1	Newcastle-Bridgend	Glamorgan	St Leonard church, Newcastle (Bridgend)	253	HIC:[--] | QVIQVE || | [NIVN] | [--]EIVS ||| C[G]E[R]ER[T]FECIT:LAPIDES | EMIT:HU[--]PVM:LAPIDES	Latin	1000-1125
+OGMOR/1	Ogmore Castle	Glamorgan	National Museum Cardiff	255	ER[C^T]I[--] | QUODDEO | ARTHMAIL | AGRUMDA | T/ANGLIGUIS | E/T[N^H]ERTT/A/N | E/TFILIEPILI	Latin	1000-1099
+PYFAI/1	Pen-y-fai, Bridgend	Glamorgan	National Museum Cardiff		[--] | [--] | [--] | [--]	uncertain	900-999
+PRTT1/1	Port Talbot	Glamorgan	Margam Stones Museum	258	IMPC | FLAVA | [D]MAXI | MINO | INVIC | TOAVG | GVS	Latin	309-313	Margam Stones 1 Roman Milestone A.JPG	RobinLeicester	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0	800	1304	the stone itself: Maximinus face
+MMWR2/1	River Ogwr, Merthyr Mawr	Glamorgan	St Roque's Chapel, Merthyr Mawr	239	--]NBELANI | POSSUITHANC | CRUCEMPRO | ANIMAEIUS | SCIGLIUISSI | HERTE[I]BOE/T | FRATRISEIU | SE/TPATE/R | EIUSAME | PREPARA | TUS+S[T^C]IL[G]OO	Latin	1000-1099
+SVNSS/1	Seven Sisters	Glamorgan	Swansea Museum	268	M/ACARITI{N}{I}F/IL/IBERIC	Latin	500-550
+PRTT4/1	Upper Court Farm, Port Talbot	Glamorgan	Margam Stones Museum	261	FEC[-- | || [T^C][-- | U[T--	Latin	1050-1099
+MMWR3/1	Whitney Farm, Merthyr Mawr	Glamorgan	St Roque's Chapel, Merthyr Mawr	240	INOMINEDI~PAT | RISE/TFILISPERI | TUS[--] | [--] | [--] | [--] || | [--] | [--] | [--] | [--]A[--]EUS | POST[--] | [--]CAISTO[--]GRE[A] | CIAMADPRO | PRIUM[--]…	Latin	1000-1099
+BARM1/1	Barmouth	Merionethshire	Barmouth (Llanaber) church	271	A/ETERN[-- | ET | A/ETE/RN/E	Latin	400-533
+BARM2/1	Barmouth, Ceilwart Isa Farm	Merionethshire	Barmouth (Llanaber) church	272	CA/ELEXTI | MONEDO | RIGI	Latin (name only)	400-533
+FESTG/1	Ffestiniog; Beddau Gwyr Ardudwy	Merionethshire	lost	277	FERRVCI HIC IACIT	Latin	400-533
+LLNDG/1	Llandanwg	Merionethshire	Llandanwg church	278	IN EAV V--I | I[..]APP {***}	Latin	400-533
+LLNDG/2	Llandanwg	Merionethshire	Llandanwg church	279	E9VE{*}TRINOMINE	Latin	500-599
+LLNFR/1	Llanfor	Merionethshire	Llanfor church porch	282	CA/VOSENIARSII	Latin (name only)	400-533
+LUWCH/1	Llanuwchllyn	Merionethshire	lost	283	HECIACETSALVIANVSBVRGOCAVIFILIVSCVPETIAN	Latin	400-599
+LYMWD/1	Llanymawddwy	Merionethshire	lost	284	FILIAESALVIAN{I} | HICIACITVERIM/ATE | VXSORTEGERNACI | ETFILIEEIVSONERAT{I} | [.....]CIT | RIGOHEN/E | [--] | [--	Latin	500-599
+MWROG/1	Tomen-y-Mur	Merionethshire	lost	285	DM | BARRECT{I} | CARANTI	Latin	400-499
+TWYN1/1	Towyn	Merionethshire	lost	286	PASCENT	Latin (name only)	400-533
+TWYN1/2	Towyn	Merionethshire	St Cadfan church, Tywyn	287	[C/T]ENGRUICIMALTEDGU | ADGAN | ANTERUNCDUBUTMARCIAU | CUNBENCELEN{*} | TRICET | NITANAM | MOZT | CICPE | TUAR | MC | ERTRI	Old Welsh	600-899	Beddfaen Cymraeg o'r 8fed ganrif.jpg	Eleri James	Public domain	https://creativecommons.org/publicdomain/mark/1.0/	1372	2511	inscribed face
+TRAWS/1	Trawsfynydd	Merionethshire	National Museum Cardiff	289	PORIVS | HICINTV/M/VLOIACIT | HOMO PIANVSFVIT	Latin	466-533	Porius stone of Trawsfyndd, 6th century. Wellcome L0005191.jpg	Wellcome Collection	CC BY 4.0	https://creativecommons.org/licenses/by/4.0	1667	1204	old illustration of the stone
+TRWSF/1	Trawsfynydd	Merionethshire	Gwynedd Museum, Bangor		[RI]GELLA HI[.-- | FILIATVN[.]CC[--	Latin	500-699
+LNFYL/1	Llanerfyl	Montgomeryshire	Llanerfyl church	294	HIC[..] | TVM[.]LOIA | CITR[.]STA/E | CEFILIAPA | TERNINI | ANIXIIII:N | PA[..]	Latin	466-533
+BRAW2/1	Brawdy, Brawdy Farm	Pembrokeshire	Brawdy church	297	MAC{V}TRE[-- | FILICATOM/AG[--	Latin	400-533
+BRAW3/1	Brawdy, Cas Wilia Farm	Pembrokeshire	Brawdy church porch	298	N[--]N[U^E][G^O/N^G]FAC	Latin+ogham	500-599
+BRAW1/1	Brawdy, Castle Villa	Pembrokeshire	Brawdy church porch	296	TEQLOGQ[.]	ogham	400-533
+BRAW4/1	Brawdy, Rickardston Hall Farm	Pembrokeshire	Brawdy church porch	299	BRIACIF/IL{I} | V[--]G{I}	Latin	500-599
+BRIDL/1	Bridell	Pembrokeshire	Bridell churchyard	300	NEQASAGROMMAQIMUCOINECI	ogham (Irish)	400-599
+CALDY/1	Caldey Island	Pembrokeshire	St Illtud priory church, Caldey	301	MAGL[I]DUBAR ||| [--] ||| [--]QI	Latin+ogham	400-599	The Caldey Stone - geograph.org.uk - 8051230.jpg	Andy Stephenson	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	1360	2048	whole stone
+CAREW/1	Carew Castle	Pembrokeshire	roadside by Carew Castle	303	MAYGIT | EUTRE | CETTE	Latin	1033-1035	CroesMareduddAbEdwin2.jpg	LinguisticDemographer at English Wikipedia	Public domain	https://creativecommons.org/publicdomain/mark/1.0/	812	2264	west face with inscription panel
+CILGN/1	Cilgerran	Pembrokeshire	Cilgerran churchyard	305	TRENAGUSUMAQIMAQITRENI	Latin+ogham	500-599	Ogham Stone, Cilgerran.jpg	Plucas58	Public domain	https://creativecommons.org/publicdomain/mark/1.0/	1536	2048	whole stone
+CLYDI/1	Clydai	Pembrokeshire	Clydai church	306	ETTER[.--]V[--]TOR	Latin+ogham	400-533	St. Clydai's Church - the Eturnus Stone - geograph.org.uk - 4882146.jpg	welshbabe	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	2576	1932	whole stone
+CLYDI/2	Clydai	Pembrokeshire	Clydai church	307	SOL/INI | F/IL/IVSVEN{D}ONI	Latin	466-533	St. Clydai's Church - the Solinus Stone - geograph.org.uk - 4882152.jpg	welshbabe	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	2576	1932	whole stone
+CLYDI/3	Clydai	Pembrokeshire	Clydai church	308	DOBLOTUCISI	Latin+ogham	400-533	St. Clydai's Church - the Dobiducus Stone - geograph.org.uk - 4882156.jpg	welshbabe	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	2576	1932	whole stone
+JRDNS/1	Jordanston, Llangwarren House	Pembrokeshire	stable corner, Llangwarren House	312	DOVAGNI	Latin+ogham	400-533
+LDEIL/1	Llandeilo	Pembrokeshire	Llandeilo (Pembs) churchyard gate	313	[--]DAGELLIMACVCAV[.--	Latin+ogham	400-533
+LDEIL/2	Llandeilo	Pembrokeshire	Llandeilo (Pembs) churchyard gate	314	COIMAG{N}I | F/IL/I | CAVETI	Latin	500-599
+LDYSI/1	Llandysilio West	Pembrokeshire	Llandysilio West church	315	CLUTORIGI | FIL/IPA/VLINI | M/ARINILATIO	Latin	400-533
+LDYSI/2	Llandysilio West	Pembrokeshire	Llandysilio West church	316	EUOLE{N}VS | F/IL{I} | LITOGENI | HICIACIT	Latin	566-599
+LDYSI/3	Llandysilio West	Pembrokeshire	Llandysilio West church	317	--]RIAT[--	Latin	500-599
+LFRN1/1	Llanfrynach	Pembrokeshire	lost	320	TAVUS{I}FI[--]{I}[--	uncertain	400-599
+LFRN2/1	Llanfrynach, Mynydd Stambar	Pembrokeshire	Glandwr Baptist chapel graveyard	319	IGw[.]SS[.]GwASIG[N.]	ogham	400-533	Ogham Stone Glandwr - geograph.org.uk - 3155479.jpg	chris whitehouse	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	2448	3264	whole stone
+LNGAN/1	Llangan	Pembrokeshire	field NE of Llangan church	322	CANV	Latin
+LYCHR/1	Llanychaer	Pembrokeshire	lost	335	MACVDECETI | FILIVS EONOCAN	Latin	500-599
+MNCLO/1	Maenclochog, Temple Druid	Pembrokeshire	Cenarth churchyard	345	CVRCAGN{I} | F/ILIANDAGELL{I}	Latin	400-533
+MTHRY/1	Mathry	Pembrokeshire	Mathry church porch	346	[MAC] | C/VDICCL | {F}ILI/V{S} | C/ATIC | V/V{S}	Latin+ogham	400-533
+MELIN/1	Meline, Rhos Dywyrch	Pembrokeshire	lost	349	[HICIACIT--] | [--BRAN--]	Latin	400-533
+NBRTH/1	Narberth North	Pembrokeshire	lost	352	ROT{I}F/ILIUS | [..]STACAT{I}	Latin	566-599
+NEVRN/1	Nevern	Pembrokeshire	Nevern church	353	MAGLICUNASMAQICLUT[--	Latin+ogham	400-533	Maglocunus Stone - geograph.org.uk - 6266327.jpg	Eirian Evans	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	4000	3000	inscribed face
+NEVRN/2	Nevern	Pembrokeshire	Nevern churchyard	354	VITALIANI	Latin+ogham	400-533	Vitalianus Inscribed Stone - geograph.org.uk - 7232040.jpg	Kevin Waterhouse	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	2894	4141	whole stone
+NEVRN/3	Nevern	Pembrokeshire	Nevern churchyard	360	AN | H:EH	Latin	600-1099	Nevern High Cross from the East.jpg	Martinvl	CC BY 4.0	https://creativecommons.org/licenses/by/4.0	1780	3419	whole cross
+PALLY/1	Penally	Pembrokeshire	lost	365	HECESTCRUX | QUAMA/EDIFICA | UITMAILDOMNAC | L[--]T[...--]	Latin	900-933
+PUNCH/1	Puncheston	Pembrokeshire	lost	369	CVNISCVSFIL/I | NEMAGL/I	Latin	500-599
+RAMSY/1	Ramsey Island	Pembrokeshire	National Museum Cardiff		S[.]TVRNBIV	Latin (name only)	700-899
+SPTTL/1	Spittal	Pembrokeshire	Spittal church porch	402	EV/ALIFILIDENO | CV/NIOVENDE | M/ATEREIVS	Latin	400-533	Incised stone, Spittal - geograph.org.uk - 309735.jpg	ceridwen	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	480	640	inscribed face (480px)
+SDOGM/1	St Dogmaels Abbey	Pembrokeshire	St Dogmaels Abbey church	384	SAGRAMNIMAQICVNATAMI	Latin+ogham	400-533	Llandudoch - St Dogmaels - Saint Thomas' Church Stone 06.jpg	Llywelyn2000	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0	3672	4896	whole stone
+SDOGM/2	St Dogmaels Abbey	Pembrokeshire	St Dogmaels church	387	D || I	Latin	600-899
+SDOGW/1	St Dogwells, Little Trefgarne	Pembrokeshire	St Dogwells churchyard	390	OTGENS	Latin+ogham	500-599	Ogham stone, St Dogwells - geograph.org.uk - 436754.jpg	ceridwen	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	480	640	whole stone (480px)
+SEDRN/1	St Edrens	Pembrokeshire	St Edrins church	392	{A} || {W~} || ||| {X~P~C~} || | {IHC}	Greek letters	900-1099
+SEDRN/2	St Edrens	Pembrokeshire	St Edrins church	393	[.] || {W~} | [..]C || [..]C	Greek letters	900-1099
+SNCL2/1	St Nicholas	Pembrokeshire	St Nicholas church	401	T/VNCCETACEVX | SORDAA/RIHICIA | CIT	Latin	500-599
+SNCL1/1	St Nicholas, Llandrudian Farm	Pembrokeshire	St Nicholas church	400	PAA{N}{I}	Latin	400-533
+SNCL1/2	St Nicholas, Llandrudian Farm	Pembrokeshire	St Nicholas church	399	{N}ES{I}	Latin (name only)	400-533
+SBRID/1	St. Brides	Pembrokeshire	lost		AVVOAS	Latin (name only)	1550-1599
+SDAV4/1	St. David's, Bishop's Palace	Pembrokeshire	St Davids Cathedral		{A} | {W}	Greek letters	900-999
+SDAV1/1	St. David's, Carnhedryn-uchaf Farm	Pembrokeshire	Carnhedryn chapel-of-ease porch	370	RINACI | NOMENA	Latin	400-533	Inscribed stone, Llanhywel - geograph.org.uk - 425506.jpg	ceridwen	CC BY-SA 2.0	https://creativecommons.org/licenses/by-sa/2.0	480	640	inscribed face (480px)
+SDAV3/1	St. David's, Cathedral	Pembrokeshire	St Davids Cathedral	379	+DAUID[-- | --]XIT[-- | --]RCA[-- | --]B{*}T[-- | --]TD[-- | UIDI	Latin	900-1199
+SDAV3/2	St. David's, Cathedral	Pembrokeshire	St Davids Cathedral	380	{A} || {W~} | {I~H~C} || {X~P~C}	Greek letters	800-999
+SDAV3/3	St. David's, Cathedral	Pembrokeshire	St Davids Cathedral	382	{A} || {W} | {IH~S} || {X~P~S}	Greek letters+Latin	1078-1080	Abraham Stone, St Davids Cathedral, Wales.jpg	Unknown author	Public domain	https://creativecommons.org/publicdomain/mark/1.0/	216	409	whole slab (small, 216px)
+SDAV3/4	St. David's, Cathedral	Pembrokeshire	St Davids Cathedral	383	SVEHTAM || MARCVS || LVC[AS] || [I]OHANES	Latin (name only)	1140
+SDAV2/1	St. David's, Pen Arthur Farm	Pembrokeshire	St Davids Cathedral	376	{XPS} | GURMARC	Latin+Old Welsh	800-999
+SISML/1	St. Ismael's	Pembrokeshire	Scolton Manor Museum		{*} | V{*}L	Latin+Old Welsh
+SPOLE/1	Stackpole Elidyr	Pembrokeshire	Stackpole Elidor church	403	CANTORIS{I} | FILIFANN[V^A]C{I}	Latin	400-533
+STNTN/1	Steynton	Pembrokeshire	Steynton church	404	GENDILI	Latin+ogham	400-533
+WLTNW/1	Walton West	Pembrokeshire	Walton West church		{A}~ || {W}~ | {I~H~C~} || {X~P~C~}	Greek letters	900-1099

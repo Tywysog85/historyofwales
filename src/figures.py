@@ -51,6 +51,11 @@ PEOPLE = [
    "Y glöwr o Swydd Lanark a sefydlodd y Blaid Lafur ac a ddaeth yn 1900 yn aelod seneddol Llafur cyntaf Cymru, dros Ferthyr Tudful, a’i gwasanaethu hyd ei farw yn 1915.",
    ["Keir Hardie went down the pit at ten, taught himself to read and write, and organised the miners of Scotland. In 1900 he helped found the Labour Party, and that year Merthyr Tydfil and Aberdare elected him, the first Labour member of parliament from Wales. He sat for Merthyr until his death in 1915."],
    ["Aeth Keir Hardie i lawr y pwll yn ddeg oed, dysgodd ei hun i ddarllen ac ysgrifennu, a threfnodd lowyr yr Alban. Yn 1900 helpodd i sefydlu’r Blaid Lafur, a’r flwyddyn honno etholodd Merthyr Tudful ac Aberdâr ef, yr aelod seneddol Llafur cyntaf o Gymru. Bu’n aelod dros Ferthyr hyd ei farw yn 1915."]),
+ P("llywelyn-sion", "tudor", "1540–c. 1615", "Llywelyn Siôn", "Llywelyn Siôn", "The great copyist of Glamorgan", "Copïwr mawr Morgannwg", "", "words",
+   "Poet, farmer and crier of the court from Llangewydd near Laleston, and the greatest professional copyist of his age. Thirteen of his manuscripts survive, and Iolo Morganwg named him as the bard who set in order the lore of the bards of Glamorgan.",
+   "Bardd, amaethwr a chrïwr llys o Langewydd ger Trelales, a chopïwr proffesiynol mwyaf ei oes. Erys tair ar ddeg o’i lawysgrifau, ac enwodd Iolo Morganwg ef fel y bardd a roddodd drefn ar ddysg beirdd Morgannwg.",
+   ["Llywelyn Siôn was born in 1540 at Llangewydd, in the parish of Laleston near Bridgend. He was a poet and a farmer, for a time a crier in the courts, and by trade a copyist of manuscripts, the greatest of his age. Thanks to him much of the poetry of sixteenth-century Glamorgan survives."],
+   ["Ganed Llywelyn Siôn yn 1540 yn Llangewydd, ym mhlwyf Trelales ger Pen-y-bont ar Ogwr. Roedd yn fardd ac yn amaethwr, am gyfnod yn grïwr mewn llys barn, ac wrth ei grefft yn gopïwr llawysgrifau, y mwyaf yn ei oes. Diolch iddo ef y goroesodd llawer o farddoniaeth Morgannwg yr unfed ganrif ar bymtheg."]),
 ]
 
 # Person pages that point to one another (src/constantine.py SEE, shown by build.py under the dates)
@@ -68,8 +73,11 @@ SEE = {
     "brychan": ["tudful"], "brochwel-ysgithrog": ["tysilio"], "owain-tudur": ["edmund-tudor"], "jasper-tudor": ["edmund-tudor"],
     "harri-tudur": ["edmund-tudor"], "macsen-wledig": ["gwrtheyrn"], "emrys-wledig": ["gwrtheyrn"], "hywel-dda": ["dyfnwal-moelmud"],
     "illtud": ["garmon"],
+    "llywelyn-sion": ["iolo-morganwg", "gruffydd-robert"],
+    "iolo-morganwg": ["llywelyn-sion"], "gruffydd-robert": ["llywelyn-sion"],
 }
 import constantine as _CON  # noqa: E402
 for _k, _v in SEE.items():
     _CON.SEE.setdefault(_k, [])
     _CON.SEE[_k] += [x for x in _v if x not in _CON.SEE[_k]]
+_CON.SEE_STORY.setdefault("llywelyn-sion", "coelbren")  # his page points to the Coelbren long read
