@@ -162,10 +162,10 @@ LONG = {
  ]),
  "town-aberdaron": dict(era="saints", en=[
     "Pilgrims rested and ate at Y Gegin Fawr, the great kitchen, before the crossing to Enlli, and it was said that three pilgrimages to Enlli were worth one to Rome. In 1115 Gruffudd ap Rhys took sanctuary in the church of St Hywyn on the beach.",
-    "Dic Aberdaron, the wandering scholar who taught himself more than a dozen languages, was born here in 1780.",
+    "Dic Aberdaron, the wandering scholar who taught himself more than a dozen languages, was born here in 1779.",
  ], cy=[
     "Gorffwysai’r pererinion a bwyta yn Y Gegin Fawr cyn croesi i Enlli, a dywedid bod tair pererindod i Enlli’n werth un i Rufain. Yn 1115 cymerodd Gruffudd ap Rhys noddfa yn eglwys Sant Hywyn ar y traeth.",
-    "Ganwyd Dic Aberdaron, yr ysgolhaig crwydrol a ddysgodd ei hun dros ddwsin o ieithoedd, yma yn 1780.",
+    "Ganwyd Dic Aberdaron, yr ysgolhaig crwydrol a ddysgodd ei hun dros ddwsin o ieithoedd, yma yn 1779.",
  ]),
  "town-trawsfynydd": dict(era="modern", en=[
     "Above the lake stands Tomen y Mur, a Roman fort with its own small amphitheatre. In the Fourth Branch of the Mabinogi it is Mur Castell, the court of Lleu Llaw Gyffes.",

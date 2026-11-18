@@ -1833,3 +1833,9 @@ LINKS["tretower"] = [("story-hall-houses.html", "Halls of the uchelwyr: the grea
 LINKS["llanthony"] = [("story-hall-houses.html", "Llwyn Celyn, the hall of 1420 on Llanthony’s lands", "Llwyn Celyn, neuadd 1420 ar dir Llanddewi Nant Hodni")] + LINKS.get("llanthony", [])
 LINKS["stfagans"] = [("story-cottages.html", "Cottages of Wales: Llainfadyn and Nant Wallter", "Bythynnod Cymru: Llainfadyn a Nant Wallter"),
                      ("topic-buildings.html", "Houses and buildings of Wales", "Tai ac adeiladau Cymru")] + LINKS.get("stfagans", [])
+# The chapels of Wales and the ironworkers' terraces (src/chapels.py, src/terraces.py)
+LINKS["llanfaches"] = [("story-chapels.html", "Chapels of Wales: from Maesyronnen to the Tabernacl", "Capeli Cymru: o Faesyronnen i’r Tabernacl")] + LINKS.get("llanfaches", [])
+LINKS["blaenavon"] = [("story-terraces.html", "Stack Square and the ironworkers’ terraces", "Stack Square a thai teras y gweithwyr haearn")] + LINKS.get("blaenavon", [])
+LINKS["merthyr"] = [("story-terraces.html", "Rhyd-y-car and the ironworkers’ terraces", "Rhyd-y-car a thai teras y gweithwyr haearn")] + LINKS.get("merthyr", [])
+LINKS["stfagans"] = [("story-chapels.html", "Pen-rhiw, the barn that became a chapel", "Pen-rhiw, yr ysgubor a ddaeth yn gapel"),
+                     ("story-terraces.html", "Rhyd-y-car: six houses, two hundred years", "Rhyd-y-car: chwe thŷ, dau gan mlynedd")] + LINKS.get("stfagans", [])
