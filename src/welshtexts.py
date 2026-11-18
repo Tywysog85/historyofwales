@@ -62,6 +62,27 @@ FIGS = {**FIGS, **_RP.FIGS}
 CITES = {**CITES, **_RP.CITES}
 REFS = {**REFS, **_RP.REFS}
 BY_ID.update({t["id"]: t for t in _RP.TEXTS})
+import os as _os  # noqa: E402
+import poembox as _PB  # noqa: E402
+_EN_DIR = _os.path.join(_os.path.dirname(__file__), "poems_en")
+# My own English for the Poets of the Princes (Ifan, 18 Nov 2026): src/poems_en/<id>.en, the same number of lines as the
+# Welsh, a blank line between groups; the Welsh is split at the same places so each group sits beside its English.
+for _f in sorted(_os.listdir(_EN_DIR)) if _os.path.isdir(_EN_DIR) else []:
+    _id = _f[:-3]
+    _key = f"gg-{_id}"
+    _en = open(_os.path.join(_EN_DIR, _f), encoding="utf-8").read().strip("\n").split("\n")
+    _title, _w, _tr, _where, _url, _kw = _PB.ARGS[FIGS[_key]]
+    _w = [x for x in _w if x]
+    assert len([x for x in _en if x]) == len(_w), f"poems_en/{_f}: {len([x for x in _en if x])} English lines, {len(_w)} Welsh"
+    _it = iter(_w)
+    _w2 = [next(_it) if x else "" for x in _en]
+    FIGS[_key] = _PB.full(_title, _w2, _en, (_where[0] + "; English translation my own", _where[1] + "; cyfieithiad Saesneg gennyf i"), _url,
+                          key=("The whole poem: the Welsh, then my English translation", "Y gerdd gyfan: y Gymraeg, yna fy nghyfieithiad Saesneg"))
+    PAGES[_id] = dict(PAGES[_id],
+                      pEn=[x.replace("No English translation stands beside it: the guide at the top of the page says what the poem is about.",
+                                     "No English translation was printed before 1925, so the English beside it is my own, made for this page: close and plain, and in the hardest lines a careful best reading.") for x in PAGES[_id]["pEn"]],
+                      pCy=[x.replace("Nid oes cyfieithiad Saesneg wrth ei ochr: mae’r arweiniad ar ben y dudalen yn dweud am beth y mae’r gerdd.",
+                                     "Ni argraffwyd cyfieithiad Saesneg cyn 1925, felly fy nghyfieithiad i yw’r Saesneg wrth ei ochr, a wnaed i’r dudalen hon: agos a phlaen, ac yn y llinellau anoddaf y darlleniad gorau y gallaf ei roi.") for x in PAGES[_id]["pCy"]])
 import welshtexts_full as _WF  # noqa: E402  whole texts added to pages that had only a guide (Ifan, 18 Nov 2026)
 FIGS = {**FIGS, **_WF.FIGS}
 for _k, (_en, _cy) in _WF.EXTRA.items():

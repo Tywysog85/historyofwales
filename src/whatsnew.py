@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Twenty-three old poems and texts printed whole", "Tair ar hugain o hen gerddi a thestunau yn gyfan",
+     "The whole of Iolo Goch’s Sycharth, the dialogue of Llywelyn and Gwrnerth, Elaeth’s poems, the Horses of Arthur’s court, the Welsh tales of Walter Map in Latin, and more, each beside its English; and 28 poems of the Poets of the Princes, from Meilyr and Gwalchmai to Hywel ab Owain Gwynedd, now with an English translation line by line.",
+     "Sycharth gyfan Iolo Goch, ymddiddan Llywelyn a Gwrnerth, cerddi Elaeth, Meirch llys Arthur, chwedlau Cymreig Walter Map yn Lladin, a mwy, pob un wrth ochr ei Saesneg; a 28 o gerddi Beirdd y Tywysogion, o Feilyr a Gwalchmai i Hywel ab Owain Gwynedd, bellach gyda chyfieithiad Saesneg llinell wrth linell.",
+     "text-sycharth.html"),
     ("2026-11-18", "The Stanzas of the Graves in full", "Englynion y Beddau yn llawn",
      "All 73 verses of Englynion y Beddau from the Black Book of Carmarthen, the Welsh set verse by verse beside the old English of Skene’s Four Ancient Books: the graves of Dylan, Pryderi, Gwalchmai, Bedwyr, Owain ab Urien, Gwrtheyrn and the grave of Arthur that is a wonder of the world.",
      "Y 73 pennill o Englynion y Beddau o Lyfr Du Caerfyrddin, y Gymraeg bennill wrth bennill wrth ochr hen Saesneg Four Ancient Books Skene: beddau Dylan, Pryderi, Gwalchmai, Bedwyr, Owain ab Urien, Gwrtheyrn a bedd Arthur sy’n anoeth bid.",
