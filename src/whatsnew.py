@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Nine more great figures of Welsh history", "Naw arall o fawrion hanes Cymru",
+     "New pages on Gwrtheyrn and his son Gwerthefyr Fendigaid, Saint Garmon of the Alleluia victory, Saint Tudful of Merthyr, Saint Tysilio of Meifod, Camber son of Brutus, the lawgiver Dyfnwal Moelmud, Edmund Tudor, father of Henry VII, and Keir Hardie, member for Merthyr.",
+     "Tudalennau newydd ar Wrtheyrn a’i fab Gwerthefyr Fendigaid, Sant Garmon a buddugoliaeth Alelwia, Santes Tudful o Ferthyr, Sant Tysilio o Feifod, Camber fab Brutus, y deddfwr Dyfnwal Moelmud, Edmwnd Tudur, tad Harri VII, a Keir Hardie, aelod dros Ferthyr.",
+     "person-gwrtheyrn.html"),
     ("2026-11-18", "Constantine, Helena and the Croes Naid", "Cystennin, Elen a’r Groes Naid",
      "Constantine the Great, proclaimed emperor by the army of Britain at York in 306, and his mother Saint Helena, Elen of Welsh tradition, who found the Cross, now have full pages. A new long read tells the story of the Croes Naid, the piece of the True Cross that was the treasure of the princes of Gwynedd, and how Edward I took it with Llywelyn’s coronet and the crown of Arthur in 1283.",
      "Mae gan Gystennin Fawr, a gyhoeddwyd yn ymerawdwr gan fyddin Prydain yn Efrog yn 306, a’i fam Santes Elen, Elen traddodiad Cymru, a gafodd y Groes, dudalennau llawn bellach. Mae darlleniad hir newydd yn adrodd hanes y Groes Naid, y darn o’r Wir Groes a oedd yn drysor i dywysogion Gwynedd, a sut y cymerodd Edward I hi gyda thalaith Llywelyn a choron Arthur yn 1283.",

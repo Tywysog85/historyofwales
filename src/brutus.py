@@ -15,7 +15,7 @@
 # links = buttons at the end of the long read (story_more_links in build.py drops a story- link whose long read is not built).
 
 STORY = dict(id="brutus", era="ancient", art="ship", mins=14,
-  people=["geoffrey-of-monmouth", "gerallt-gymro", "harri-tudur"],
+  people=["geoffrey-of-monmouth", "gerallt-gymro", "harri-tudur", "camber", "dyfnwal-moelmud"],
   events=["Brutus comes to the Island of Britain", "The History of the Kings of Britain"],
   links=[("story-wilson-blackett.html", "Alan Wilson and Baram Blackett, who went looking for the kings of the Brut", "Alan Wilson a Baram Blackett, a aeth i chwilio am frenhinoedd y Brut"),
          ("documents.html#doc-robert3", "Owain Glyndŵr’s letter to the King of Scotland", "Llythyr Owain Glyndŵr at Frenin yr Alban"),

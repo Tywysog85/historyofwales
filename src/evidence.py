@@ -67,8 +67,9 @@ PERSON_RECORDED = {
     "caswallon", "cynfelyn",  # Caesar; the coins and the Roman writers
     "caratacus", "buddug", "macsen-wledig", "pelagius",
     "riothamus", "patrick", "gildas", "maelgwn-gwynedd", "samson",
+    "garmon",  # Germanus of Auxerre: Prosper of Aquitaine and the Life by Constantius, of his own century
 }
-PERSON_CHRONICLE = {"madog"}  # Madog ab Owain Gwynedd
+PERSON_CHRONICLE = {"madog", "camber"}  # Madog ab Owain Gwynedd; Camber son of Brutus (Geoffrey)
 PERSON_ARCHAEOLOGY = {"red-lady-of-paviland"}
 
 
