@@ -1499,7 +1499,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     const rc = new THREE.Raycaster(); rc.setFromCamera(new THREE.Vector2(nx, ny), camera);
     return rc.intersectObjects(scene.children, true).slice(0, 3).map((h) => ({ d: +h.distance.toFixed(1), p: [h.point.x, h.point.y, h.point.z].map((v) => +v.toFixed(1)), type: h.object.type, geo: h.object.geometry && h.object.geometry.type, mat: Object.keys(M).find((k) => M[k] === h.object.material) || (h.object.material && h.object.material.type), n: h.object.isInstancedMesh ? h.object.count : undefined }));
   }
-  const api = { dbg: { walls, posts, bump, floor }, goStop, me, check, pick, ground: floor, folk: FOLK, soft, view: (v) => { fixed = v; snapF = true; }, panel: (on) => { panel.hidden = !on; ui.style.display = on ? "" : "none"; showMarks = on; } };
+  const api = { dbg: { walls, posts, bump, floor, scene, camera }, goStop, me, check, pick, ground: floor, folk: FOLK, soft, view: (v) => { fixed = v; snapF = true; }, panel: (on) => { panel.hidden = !on; ui.style.display = on ? "" : "none"; showMarks = on; } };
   host.__court = api;
   return api;
 }
