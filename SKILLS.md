@@ -229,6 +229,12 @@ When a fact has no proper source, list `slug | fact` lines in a file on the bran
 - Latin: `latin()` puts back the æ the scans lost (Britanniz → Britanniæ, que → quæ); a Greek paragraph under 3 in 4 clean Greek words becomes "[Greek text: see the scan]"; the 118 extracts are numbered in sequence where the scan misreads the numeral.
 - Giles's "Celt" sentences about the Britons and the west are cut (`# celt` in `CUTS`); Betham keeps every "Celt" (he argues the Welsh are not Celts).
 
+### A long read where each picture has its markings table: coins (18 November 2026)
+- `src/coins.py` (+ `_en`/`_cy`): after each `!! picture`, `|| Front | …`, `|| Back | …` rows read the coin, so no build hook is needed.
+- Coin photos: Commons PAS uploads (`FindID` in the name; search `intitle:FindID` + county). Credit the recorder, never the "Celtic Coin Index" name in the page's own words.
+- Give a legend only where the record or source gives it; otherwise describe the design.
+- Brut chips: `battle_long_chron1.brut(chapter, years, en, cy)`.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.

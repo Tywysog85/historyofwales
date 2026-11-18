@@ -843,6 +843,11 @@ PAGE["story-thirteen-treasures.html"] = "c:" + _TT.TOP + "@50% 50%"
 
 # Water and the drowned valleys (src/drowned.py): the Cofiwch Dryweryn wall at Llanrhystud on the long read, and the
 # pictures of its new places, people and events (shown from Commons until tools/fetch_photos.py keeps copies)
+# Coins found in Wales (src/coins.py): the Llanfaches hoard at the top of the long read
+import coins as _CNSP
+EXTRA[_CNSP.TOP] = _CNSP.TOP_CREDIT
+PAGE["story-coins.html"] = "c:" + _CNSP.TOP + "@50% 50%"
+
 import drowned as _DRVP
 EXTRA[_DRVP.TOP] = _DRVP.TOP_CREDIT
 PAGE["story-drowned-valleys.html"] = "c:" + _DRVP.TOP + "@50% 55%"

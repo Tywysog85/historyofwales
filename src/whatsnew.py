@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Coins found in Wales, and how to read them", "Darnau arian a gafwyd yng Nghymru, a sut i’w darllen",
+     "A new long read on the coins found in Wales, the older the better: the gold staters of the Britons from Llangoed on Anglesey, Caradog’s CARA coins, the Llanfaches and Rogiet hoards, Carausius quoting Virgil, Macsen Wledig, the one penny of Hywel Dda, and the princes’ mint at Rhuddlan, with every marking read.",
+     "Erthygl hir newydd ar y darnau arian a gafwyd yng Nghymru, gorau po hynaf: staterau aur y Brythoniaid o Langoed ym Môn, darnau CARA Caradog, celciau Llanfaches a Rogiet, Carausius yn dyfynnu Fyrsil, Macsen Wledig, unig geiniog Hywel Dda, a bathdy’r tywysogion yn Rhuddlan, gyda phob marc wedi’i ddarllen.",
+     "story-coins.html"),
     ("2026-11-18", "The Ancient Britons in three old books", "Yr Hen Frythoniaid mewn tri hen lyfr",
      "Three more books are in the library in full: Betham’s The Gael and Cymbri (1834), which argued that the Cymry were a people of their own; Giles’s History of the Ancient Britons (1847); and his Historical Documents concerning the Ancient Britons, the old Latin sources from Caesar to Gildas, Nennius and Bede.",
      "Mae tri llyfr arall yn y llyfrgell yn llawn: The Gael and Cymbri Betham (1834), a ddadleuodd fod y Cymry yn bobl ar eu pen eu hunain; History of the Ancient Britons Giles (1847); a’i Historical Documents concerning the Ancient Britons, yr hen ffynonellau Lladin o Gesar i Gildas, Nennius a Beda.",
