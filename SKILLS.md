@@ -86,6 +86,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 ### Chip rows that stack on phones (18 November 2026)
 The timeline's age chips (`#tl-filter`) stack down the page under 600 px: a one-column grid in the last block of `src/browse.css`, each chip a full-width flex row with the dates pushed right (`margin-left: auto`). Wider screens keep the swipe row. Use the same block for any other chip row Ifan wants stacked.
 
+### Y Seint Greal in the library (18 November 2026)
+- `tools/library/make_greal.py <selectionsfromhe02willuoft_djvu.txt>` rebuilds `src/library_texts/seint-greal.json` (18 pages, `PAGES`). The id says 02 but it is vol. I (1876); 01 is vol. II. Williams prints all the Welsh, then all his English, both in the same 255 numbered chapters ("IV. —"), so they pair by number; misread heads (XXXVIL, OCX, GUI) are read loosely but must run in order.
+- The djvu text puts two spaces between words and one inside a word the scan split ("y  my wn"): `close_gaps` joins those when the book knows the word. Then `sure_cy`/`sure_en` (fF, argIwyd, \v for w, running heads), `mend_rare` (beb→heb, rn→m) and `CY_FIX`/`EN_FIX`.
+- Page 21 of the Welsh is cut in half in the scan (a note stands there); chapter CXLVII is a lost leaf of the manuscript.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.
