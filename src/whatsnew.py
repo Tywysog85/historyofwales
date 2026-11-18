@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Bleddyn Fardd, Gruffudd ap Gwrgenau and Phylip Brydydd in full", "Bleddyn Fardd, Gruffudd ap Gwrgenau a Phylip Brydydd yn llawn",
+     "Twenty-two more poems of the princes in full Welsh with long guides: Bleddyn Fardd’s elegies for Llywelyn, the last prince, and his brothers Dafydd and Owain Goch, Gruffudd ap Gwrgenau’s grief for his friends, and Phylip Brydydd standing up for the chief poets at the court of Rhys Ieuanc at Llanbadarn Fawr.",
+     "Dwy gerdd ar hugain arall gan Feirdd y Tywysogion yn Gymraeg llawn gydag arweiniad hir: marwnadau Bleddyn Fardd i Lywelyn, y tywysog olaf, a’i frodyr Dafydd ac Owain Goch, galar Gruffudd ap Gwrgenau am ei gyfeillion, a Phylip Brydydd yn sefyll dros y penceirddiaid yn llys Rhys Ieuanc yn Llanbadarn Fawr.",
+     "text-bleddyn-marwnad-llywelyn.html"),
     ("2026-11-18", "The Laws of Hywel Dda in full", "Cyfraith Hywel Dda yn llawn",
      "The eighth book in the library of the old books in full: the laws of Wales as Hywel Dda gave them, in all three of their old forms, the laws of Gwynedd, Dyfed and Gwent, the Welsh beside Aneurin Owen’s English of 1841.",
      "Yr wythfed llyfr yn llyfrgell yr hen lyfrau yn llawn: cyfraith Cymru fel y rhoddodd Hywel Dda hi, yn ei thair hen ffurf, cyfraith Gwynedd, Dyfed a Gwent, y Gymraeg wrth ochr Saesneg Aneurin Owen o 1841.",

@@ -108,11 +108,11 @@ _WHO = {
 
 _POETS = {
     "lg": ("Llygad Gŵr", "Llygad Gŵr",
-           "Llygad Gŵr sang in the second half of the 1200s. Four of his poems survive: two to "
+           "Llygad Gŵr sang in the second half of the 1200s. His poems in the old books include two to "
            "Gruffudd ap Madog, lord of Powys Fadog, one to Gruffudd’s son Llywelyn, and a sequence of five awdlau to Llywelyn ap "
            "Gruffudd, prince of Wales, which calls him ‘Gwir urenin kymry’, the true king of the Welsh. Llygad Gŵr, ‘a man’s eye’, is a "
            "byname, and nothing more is known of him than his poems." + _C,
-           "Canai Llygad Gŵr yn ail hanner y 1200au. Mae pedair o’i gerddi wedi goroesi: dwy i "
+           "Canai Llygad Gŵr yn ail hanner y 1200au. Mae ei gerddi yn yr hen lyfrau’n cynnwys dwy i "
            "Ruffudd ap Madog, arglwydd Powys Fadog, un i Lywelyn fab Gruffudd, a chyfres o bum awdl i Lywelyn ap Gruffudd, tywysog "
            "Cymru, sy’n ei alw’n ‘Gwir urenin kymry’. Llysenw yw Llygad Gŵr, ac ni wyddys dim mwy amdano na’i gerddi." + _C),
     "es": ("Elidir Sais", "Elidir Sais",
@@ -167,10 +167,10 @@ _RBJ = ("The Red Book of Hergest keeps another copy of the second half of this p
 # id: (EN, CY, date, for EN, for CY, who, poet, sum EN, sum CY, a EN, a CY, b EN, b CY, people, picture)
 _P = {
     "llygad-gwr-gruffudd-maelor": ("Llygad Gŵr’s awdl to Gruffudd of Maelor", "Awdl Llygad Gŵr i Ruffudd ap Madog o Faelor", "grm", _GRM, _GRMC, "grmadog", "lg",
-        "Thirty-five lines on one rhyme for the lord of Maelor: open-handed, near the land of Tysilio, and terror of the English at Carreg Hofa.",
-        "Pymtheg llinell ar hugain ar un odl i arglwydd Maelor: hael ei law, ger tir Tysilio, a dychryn y Saeson yng Ngharreg Hofa.",
-        "‘Ysyt yn argluyt eurglet ganllau’, there is a lord with a golden sword, a stay to his people: so the poem opens, and every one of its thirty-five lines ends on the same sound. He is ‘Gruffut eur dilut duylau egored’, golden Gruffudd, never held back, with open hands, the hero of Maelor, ‘Guaur maelaur’. It is fine for his poet to be at his side, ‘Kanyd hart y uart uod y urthau’; his poets are never poor, and no tongue is idle in his praise.",
-        "‘Ysyt yn argluyt eurglet ganllau’, mae’r gerdd yn agor, ac mae pob un o’i phymtheg llinell ar hugain yn gorffen ar yr un sain. Ef yw ‘Gruffut eur dilut duylau egored’, ‘Guaur maelaur’. ‘Kanyd hart y uart uod y urthau’; ‘Nyd anheirt yu ueirt’, ac ‘Nyd annaud tafaud diuyd itau’.",
+        "An awdl on one rhyme for the lord of Maelor: open-handed, near the land of Tysilio, and terror of the English at Carreg Hofa.",
+        "Awdl ar un odl i arglwydd Maelor: hael ei law, ger tir Tysilio, a dychryn y Saeson yng Ngharreg Hofa.",
+        "‘Ysyt yn argluyt eurglet ganllau’, there is a lord with a golden sword, a stay to his people: so the poem opens, and line after line ends on the same sound, ‘-au’. He is ‘Gruffut eur dilut duylau egored’, golden Gruffudd, never held back, with open hands, the hero of Maelor, ‘Guaur maelaur’. It is fine for his poet to be at his side, ‘Kanyd hart y uart uod y urthau’; his poets are never poor, and no tongue is idle in his praise.",
+        "‘Ysyt yn argluyt eurglet ganllau’, mae’r gerdd yn agor, ac mae llinell ar ôl llinell yn gorffen ar yr un sain, ‘-au’. Ef yw ‘Gruffut eur dilut duylau egored’, ‘Guaur maelaur’. ‘Kanyd hart y uart uod y urthau’; ‘Nyd anheirt yu ueirt’, ac ‘Nyd annaud tafaud diuyd itau’.",
         "Then his wars. He gives a feast to the ravens of Bernicia, ‘coeluein brein bryneich’, the poets’ old name for the English. He rules near the land of Tysilio, the saint of Meifod, ‘ker tir Tyssilyau’, and the poem names Carreg Hofa, a castle on the border of Powys, as a place of his triumph, with the English raiders put to flight, ‘Raud saesson lladron’. He is wise and fine, the stay of Powys, a flawless dragon, ‘Dinam ddreig dragon’. It ends with a prayer: ‘Duu o nef a uo nerth itau’, may God of heaven be his strength.",
         "Yna ei ryfeloedd. Mae’n rhoi gwledd i’r brain, ‘Aruyt coeluein brein bryneich dreissyau’, hen enw’r beirdd am y Saeson. Mae’n rheoli ‘ker tir Tyssilyau’, tir sant Meifod, ac mae’r gerdd yn enwi ‘carrec oua’, castell ar ffin Powys, yn lle ei fuddugoliaeth, gyda ‘Raud saesson lladron’. Mae’n ‘Doeth a choeth’, yn amddiffynfa Powys, yn ‘Dinam ddreig dragon’. Mae’n gorffen â gweddi: ‘Duu o nef a uo nerth itau’.",
         ["madog-ap-gruffudd-maelor"], "g:place-llangollen"),
@@ -223,10 +223,10 @@ _P = {
         "Cyn i’r dywarchen las gau drosto mae’r bardd yn gwybod nad yw ‘Gloes angeu nid anghyfarwydd’, a bod yr haelion yn aros yn hir yn y bedd. Mae’n gorffen â dymuniad: ‘Ys bwyf yn oed dyn dengmlwydd ar hugain / Rhag deulin fy Arglwydd’. Dywedai’r hen athrawon y codai’r holl feirw yn oed Crist yn ei anterth, ac mae’r bardd yn gofyn am sefyll yno felly.",
         [], "g:trea-red-book"),
     "elidir-rhodri-ab-owain": ("Elidir Sais’s elegy for Rhodri ab Owain", "Marwnad Rhodri ab Owain gan Elidir Sais", "95", "Rhodri ab Owain Gwynedd", "Rhodri ab Owain Gwynedd", "rhodri", "es",
-        "An elegy that starts in heaven, with the five loaves and the fishes, and comes down to grief for a son of Owain Gwynedd who gave horses and harness.",
-        "Marwnad sy’n dechrau yn y nef, gyda’r pum torth a’r pysgod, ac yn dod i lawr at alar am fab i Owain Gwynedd a roddai feirch a seirch.",
-        "‘Celfyddyd wasanaeth / Colofn nef’: the poem opens with God, the pillar of heaven, the maker of every good work, and the poet asks to be placed in the kingdom of heaven, ‘Lleha fi fy rhi yn rhyolaeth nef’. He remembers the miracle of the five loaves and the fishes, ‘Y pum torth ar pysg’, when Christ shared out a fair portion to a great crowd. His lord’s riches no tongue could tell.",
-        "‘Celfyddyd wasanaeth / Colofn nef’: mae’r gerdd yn agor â Duw, ac mae’r bardd yn gofyn ‘Lleha fi fy rhi yn rhyolaeth nef’. Mae’n cofio ‘Y pum torth ar pysg pysgaduriaeth gwyr’, pan ‘Cyfran deg ei dygiaw a wnaeth’ i lu mawr. ‘Cyfoethau fy rhen nis rhydraeth tafawd’.",
+        "An elegy that starts with Mary and heaven, with the five loaves and the fishes, and comes down to grief for a son of Owain Gwynedd who gave horses and harness.",
+        "Marwnad sy’n dechrau gyda Mair a’r nef, gyda’r pum torth a’r pysgod, ac yn dod i lawr at alar am fab i Owain Gwynedd a roddai feirch a seirch.",
+        "After a first line to Mary, ‘Da ym goreu Mair’, the poem turns to God, ‘Celfyddyd wasanaeth / Colofn nef’, the pillar of heaven, the maker of every good work, and the poet asks to be placed in the kingdom of heaven, ‘Lleha fi fy rhi yn rhyolaeth nef’. He remembers the miracle of the five loaves and the fishes, ‘Y pum torth ar pysg’, when Christ shared out a fair portion to a great crowd. His lord’s riches no tongue could tell.",
+        "Ar ôl llinell gyntaf i Fair, ‘Da ym goreu Mair’, mae’r gerdd yn troi at Dduw, ‘Celfyddyd wasanaeth / Colofn nef’, ac mae’r bardd yn gofyn ‘Lleha fi fy rhi yn rhyolaeth nef’. Mae’n cofio ‘Y pum torth ar pysg pysgaduriaeth gwyr’, pan ‘Cyfran deg ei dygiaw a wnaeth’ i lu mawr. ‘Cyfoethau fy rhen nis rhydraeth tafawd’.",
         "Then the grief: ‘Hir ydd wyf oddnwyf yn alaeth’, long have I been without joy, in mourning; ‘Gwae brydain’, woe to Britain for its rightful lord. Rhodri was the giver of harness and horses for riding, ‘Rhoddi seirch a meirch marchogaeth’, and the humbler of England. ‘Och Dduw a ddaw ef etwaeth’, O God, will he come again? No living man has his own way; God has the victory. It ends with a prayer: Lord of heaven, take this lord into your lordship, ‘Argledr hwn ith arglwyddiaeth’.",
         "Yna’r galar: ‘Hir ydd wyf oddnwyf yn alaeth’; ‘Gwae brydain am briodoriaeth’. Roedd Rhodri’n ‘Rhoddi seirch a meirch marchogaeth’, ac yn ‘Echwng Lloegr’. ‘Och Dduw a ddaw ef etwaeth’. ‘Dyn yn fyw ni fedd oi arfaeth / Duw a fedd oi fuddugoliaeth’. Mae’n gorffen â gweddi: ‘Arglwydd nef nodded ddarparaeth / Argledr hwn ith arglwyddiaeth’.",
         ["owain-gwynedd"], "g:place-aberffraw"),
