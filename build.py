@@ -55,6 +55,7 @@ import realm_rich as RR  # noqa: E402  (fuller kingdom pages: sourced sections a
 import trees as TR  # noqa: E402
 import cymraeg as CYM  # noqa: E402
 import saints as SA  # noqa: E402
+import saints_rich as SAR  # noqa: E402  (fuller saints' region pages, src/saints_rich.py)
 import onthisday as OTD  # noqa: E402
 import arthur as AR  # noqa: E402
 import mabinogion as MB  # noqa: E402
@@ -4579,7 +4580,8 @@ def saints_region_page(r, i):
     kings = (f'<a class="btn" href="kings-{r["realm"]}.html">{bi("Kings of " + REALM[r["realm"]]["en"], "Brenhinoedd " + REALM[r["realm"]]["cy"])} →</a>' if r["realm"] in REALM else "")
     main = (hero(r["era"], f'<a href="index.html">{SITE}</a> / <a href="saints.html">{bi("Saints of Wales", "Seintiau Cymru")}</a>', "cross",
                  r["span"], cy_dates(r["span"]), t_en, t_cy, r["subEn"], r["subCy"], art=r["art"])
-            + section(paras(r["introEn"], r["introCy"]), top=True)
+            + section(paras(r["introEn"], r["introCy"])
+                      + (prose_bi(SAR.ADD[r["id"]]["en"], SAR.ADD[r["id"]]["cy"], "story prose") if r["id"] in SAR.ADD else ""), top=True)
             + (section(f'<div class="s-grid">{story_card(STORY["brittany"], True)}</div>', "The full story", "Y stori lawn") if r["id"] == "llydaw" else "")
             + section(f'<ol class="era-events royal">{"".join(saint_li(x, r) for x in r["saints"])}</ol><p class="note-box" style="margin-top:2rem">{bi(SA.NOTE["en"], SA.NOTE["cy"])}</p>', "The saints", "Y saint")
             + section(saints_map_block(r["id"]), "Their llannau on the map", "Eu llannau ar y map")
