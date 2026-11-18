@@ -27,12 +27,26 @@ sub=$(echo "$info" | python3 -c 'import json,sys; print(json.load(sys.stdin)["re
 domains=$(echo "$info" | python3 -c 'import json,sys; print(" ".join(json.load(sys.stdin)["result"].get("domains") or []))')
 echo "Project address: https://$sub  (domains: $domains)"
 
+# Free plan limit: 20,000 files in one deployment (SKILLS.md, "Cloudflare Pages"). Warn well before it.
+files=$(find _site -type f | wc -l)
+echo "Files in the site: $files (Cloudflare's limit is 20,000)"
+[ "$files" -gt 18000 ] && echo "::warning title=Cloudflare Pages::$files files, close to the 20,000 limit"
+
 # Only changed files are sent: Cloudflare keeps every file by its fingerprint.
-out=$($W pages deploy _site --project-name "$PROJECT" --branch "$BRANCH" --commit-dirty=true 2>&1)
-code=$?
-echo "$out" | tail -n 25
+# A short network blip ("fetch failed") stopped the deploy on 18 Nov 2026, so try up to 4 times, waiting longer each time.
+for try in 1 2 3 4; do
+  out=$($W pages deploy _site --project-name "$PROJECT" --branch "$BRANCH" --commit-dirty=true 2>&1)
+  code=$?
+  echo "$out" | tail -n 25
+  [ $code -eq 0 ] && break
+  if [ $try -lt 4 ]; then
+    wait=$((try * 20))
+    echo "::warning title=Cloudflare Pages::Upload try $try failed, trying again in $wait seconds"
+    sleep $wait
+  fi
+done
 if [ $code -ne 0 ]; then
-  echo "::error title=Cloudflare Pages::The upload failed (see the log above)"
+  echo "::error title=Cloudflare Pages::The upload failed 4 times (see the log above)"
   exit 1
 fi
 url=$(echo "$out" | grep -o "https://[a-z0-9.-]*\.pages\.dev" | tail -1)
