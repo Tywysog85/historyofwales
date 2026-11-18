@@ -1,0 +1,153 @@
+=== PAGE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=704
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+704
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+20/10/1966
+Date of Amendment
+Name of Property
+Church of All Saints
+Address
+Location
+Unitary Authority
+Denbighshire
+Community
+Cynwyd
+Town
+Locality
+Llangar
+Easting
+306354
+Northing
+342452
+Street Side
+Location
+In a rural location on the E banks of the River Dee, and set down from B4401. The church is set in a large churchyard, the stone boundary wall probably C18, and with many contemporary table tombs.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+A church was first recorded here in 1291, but the surviving fabric appears to be no earlier than the C14. It may have been enlarged to the W as there is a joint in the S wall near the porch, but wall painting evidence suggests that this also occurred in the C14. Substantial rebuilding of the external walls took place in the early C17, probably between 1615 and 1620. The S porch is dated 1617. The windows are C17-18, and are unusual for the continuation of the Perpendicular- and Tudor-styles at this late date. The W wall, prone to subsidence, has been rebuilt several times including in the early C18. Major restoration work was undertaken in 1974 as the church had fallen into disrepair, following its replacement by a new church in Cynwyd in 1856. This included construction of a large stone buttress along the N wall, obscuring a small window to the chancel.
+Exterior
+Single-chamber nave and chancel, W bellcote and S porch. Constructed of large blocks of white-washed random stone under a slate roof with raised stone copings and kneelers. The windows, mainly replaced in the C18, have moulded stone mullions and flat heads with quarry glazing. Gabled porch to L of centre, also with raised stone copings and kneelers. The entrance is under a cambered head of stone voussoirs, and contains an early boarded door with iron hinges and studs, and evidence of painting. Two-light window to L, and 3-light window to R of porch. Small single-light window to far R with segmental head and hollow moulding, medieval but with rebuilt jambs.
+The E end has a C17 3-light Perpendicular-style window with round-arched head. The L-hand side of the N elevation is supported by a large late C20 stone buttress, the eaves projecting over it in the form of a catslide. This has obscured a small window lighting the chancel. To the R is a round-arched doorway with monolithic stone head containing a boarded door; it may have been rebuilt in its original position. To its L and lighting the nave is a 3-light mullioned window of C18 date, which replaced an earlier narrower window. To the far R are 2 window openings blocked in the early C18, one at a high level. A raked half-dormer with 3-light window lights the gallery. The rebuilt W end has a wide gabled bell-cote and a former 3-light window reduced to one light, the outer lights infilled with stone.
+The single-bay porch has chamfered purlins with ogee stops and stone side benches. The S doorway, probably in its original position, has a replaced shallow-pointed arched head, and contains an early boarded door with iron hinges with chevron decoration, studs and engraved roundels. One of the door jambs is dated 1617. A further inscription in the porch reads 'EI CHW 1664', whilst a collar truss reads 'GW 1702', and probably reflects the reroofing of the porch.
+Interior
+Undivided nave and chancel with gallery to W end. Six-bay roof to nave, partly restored with new wood during the 1974 restoration. The 2 bays over the gallery were altered in the C17-18 and are divided by a collar-beam truss. C15 arch-braced roof over the remaining 4 bays with diagonal struts above the braces. Cusped windbraces, except to W bay; 2nd brace from E has a dentilled soffit. Two rows of purlins, wooden wall-plate. Flagstone floor. The furnishings are mainly C18, with some panelling reused from the C17: Irregular box pews to N side, some with fine Jacobean decoration, that to centre reading 'I. H. 1711' and relating to the Hughes family of Gwerclas. Open wooden benches to S side, in between which is a wood-panelled triple combination of pulpit, reading desk and clerk's desk, also partly reused from former furnishings. Font set into wall to L of porch, a tall bowl, said to be late medieval. Large W gallery reached by spiral stone steps in NW corner. Seating on simple wooden benches of C18 date, and also an enclosure. These benches were mainly for the choir and there is a fine pyramidal music stand. The wood panelled gallery front has a moulded handrail and is plastered to the outer side. Underneath the gallery is a cross-beam with medium chamfer, supported to the L by a tapering stone pier possibly the base of a preaching cross.
+The chancel is ceiled by a C15 canopy of honour, though only a small part of the original survives. Fine C18 wooden altar rail with turned balusters; wood panelled reredos. The panelling continues around SE angle of chancel forming a small boxed enclosure, the door reading 'The Rector 1841'. Bench of 1768 to L of altar. To its L, on N wall, is a small pointed-arched door to a cupboard, inside which is a narrow blocked light, said to have been a squint. The box pews continue from the nave into the chancel; one has an arched head to the rear and reads 'W. J. Cefn Cymer, 1759.' The E window has a small area of stained glass to the top, in the form of flowers. It is flanked by Welsh decalogue boards.
+The interior has a particularly fine series of wall paintings, undertaken in at least 8 overlapping phases. The N wall includes a depiction of a bishop with hagiography to the rear, possibly representing Jerusalem; this is C14 and Flemish-influenced. Scenes to the L are probably C15; one figure is thought to be St Christopher. To the L of the porch on the S side is another C14 scene including a human head. A wild beast depicting one of the Seven Deadly Sins is to the R of the pulpit, above which are letter inscriptions of c1600. Two further beasts can also be made out. One of the clearest paintings is on the N wall adjacent to the gallery front; a figure of Death of C18 date. The plastered gallery front is decorated with classical-style roundels with a blind arch between and biblical references. These are also C18 and were painted by George Pritchard.
+Reason for designation
+Listed grade I as a fine medieval and post-medieval church untouched by Victorian restoration, which retains exceptional medieval wall paintings, along with a rare and complete arrangement of C18 furnishings.
+Sources
+Beverley Smith, J. & Beverley Smith, L, History of Merioneth, 2001, Vol II, Chapter 8 by Andrew Davidson, pp 358-60, 381.,
+Cadw: Welsh Historic Monuments, Guide to Rug Chapel, Llangar Church and Gwydir Uchaf Chapel, 1993.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== PAGE: https://cadw.gov.wales/visit/places-to-visit/llangar-old-parish-church
+Free entry
+Opening times
+CLOSED
+1st September
+- 1st May
+View all opening times
+Visitor information
+LL21 9BT
+No smoking
+Drone policy
+View all visitor information visitor information
+Visitor notice
+Llangar Old Church  is open on selected dates as part of our guided tours programme from May to August each year.  These tours provide a unique opportunity to explore the site with expert insights into its history and significance.
+Find out more and book tickets
+The writing’s on the wall
+Llangar’s origins are lost in the mist of time. But we do know that a place of worship stood here in medieval times. One of Wales’ hidden gems, it’s located in splendid isolation overlooking the River Dee. But what’s so valuable about it?
+Like nearby Rug Chapel, Llangar gives little hint of what lies within.
+Its plain exterior hides a jewel-like interior adorned with stunning wall paintings from the 14th and 15th centuries uncovered during restoration, depicting everything from a spear-carrying skeleton to the Seven Deadly Sins. You can also admire the old beams, minstrel’s gallery, elaborate box pews and stone font.
+Opening times & prices
+Opening times
+1st September
+- 1st May
+CLOSED
+Visitor information
+Facilities
+Walking difficulty
+Terrain: Level 2 – Easy
+Features
+Venue hire
+This site is available to hire for events, filming and exhibitions.
+Restrictions
+No smoking
+Smoking is not permitted.
+Drone policy
+Please read our policy information about flying drones at Cadw monuments:  read the guidance
+Health & Safety
+Health & Safety
+Care and attention must be paid when visiting this monument. The grounds outside are exposed to the natural elements and maybe slippery or muddy underfoot. Appropriate footwear for the season must be considered prior to your visit.
+Built historic environments are sometimes uneven underfoot with steps that are narrow, steep with varying step height. Care must be paid when accessing upper levels and mezzanine / balcony spaces.
+There are often high thresholds and low door frames when passing into and through indoor spaces. We kindly ask that any handrail provided is used appropriately and there is no climbing upon or within the monument.
+Guardrails have been installed to prevent access to any areas of the site that we have deemed as dangerous or to prevent falls in specific areas. Please do not climb over or through any fixed installation.
+As with all ancient monuments there is always a risk of stones being dislodged in bad weather, however, we manage this through extensive monitoring.
+Climbing may result in serious injury .
+There are several wild plants and flowers, although these are great pollinators, they may be poisonous to visitors and animals, we strongly advise you not to touch or allow dogs to eat any vegetation.
+There may be shared access or neighbouring farmland that may involve the presence of grazing cattle or farm animals.
+Please watch our health & safety film before visiting Cadw sites.
+Iechyd a Diogelwch / Health and Safety
+Please report any anti-social behaviour such as climbing, setting fires, graffiti etc. to CadwAccidentsReports@gov.wales
+The following signs can be found around the site at key areas of risk, please pay attention where appropriate.
+Steep and uneven steps
+Slippery or uneven surfaces
+Falling masonry
+Directions
+Google Map
+Road
+Road:
+Follow A5 north-west towards B4401. 2km/1.2mls S. West of Corwen.
+Limited parking in Cynwyd lay-by on B4401. The church is a walk of 300m/ 330 yards off the B4401. Look for the brown sign for Eglwys Llangar Church and follow the footpath until you reach the churchyard.
+Rail
+Rail:
+Wrexham 35km/22mls Chester - Shrewsbury line. For further information, please contact: Traveline Cymru on 0800 464 0000 or National Rail Enquiries on 08457 48 49 50
+Bus
+Bus:
+2km/1.2mls, service 94 Wrexham - Dolgellau - Barmouth. For further information, please contact: Traveline Cymru on 0800 464 0000 or National Rail Enquiries on 08457 48 49 50
+Postcode LL21 9BT
+what3words: ///outlined.slung.limped
+what3words - parking: ///flitting.packet.safari
+Other places nearby
+View all Cadw places on a map
+Rug Chapel
+Extravagant private chapel of an arch Royalist who clung to the old ways
+0.89 miles from Llangar Old Church
+Closed
+Derwen Cross
+Preaching cross with striking Christian carvings that has stood the test of time
+5.15 miles from Llangar Old Church
+Open
+Eliseg's Pillar
+Unpicking the mysteries of this early Christian cross
+8.71 miles from Llangar Old Church
+Open
+View all Cadw places on a map
+(mobile link)
+Related
+Rug Chapel
+Llangar Old Parish Church venue hire
+Unlimited access to Wales' past
+Join Cadw for as little as £2.00 a month and gain unlimited access to over 100 historical sites.
+Join Cadw today
+Enjoy the many benefits of Cadw membership
+10% off Cadw gift shops
+50% off entry to English Heritage and Historic Scotland sites
+FREE entry to English Heritage and Historic Scotland on renewal
+FREE entry to Manx National Heritage properties
+FREE membership pack including car sticker and full colour map
+
+=== PAGE: https://cadw.gov.wales/visit/places-to-visit/llangar-old-parish-church/history FAILED HTTP Error 404: Not Found

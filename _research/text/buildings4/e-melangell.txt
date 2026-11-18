@@ -1,0 +1,246 @@
+=== PAGE: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=7634
+Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+Full Report for Listed Buildings
+The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later.
+Summary Description
+Reference Number
+7634
+Building Number
+Grade
+I
+Status
+Designated
+Date of Designation
+31/01/1953
+Date of Amendment
+Name of Property
+Church of St Melangell
+Address
+Location
+Unitary Authority
+Powys
+Community
+Llangynog
+Town
+Locality
+Cwm Pennant
+Easting
+302420
+Northing
+326550
+Street Side
+Location
+In the upper part of Cwm Pennant, close to the confluence of Cwm Nant-ewyn. Preaching cross shaft in churchyard, reused as sundial pillar. Stone churchyard wall with lychgate and stile.
+Description
+Broad Class
+Religious, Ritual and Funerary
+Period
+History
+In a legend of high importance in Welsh tradition, the origins of St Melangell''''''''s church are traced to the C7/C8, when St Melangell (Latinised as Monacella), was thought to have saved a hare hunted by Brochwel, a Prince of Powys. The legend is represented in the frieze from the C15 screen. The Celtic dedication of the church, the rounded form of the churchyard and the location all point to pre-mediaeval origins. The legend also tells that St Melangell founded a nunnery here, but it did not survive to the start of mediaeval records.
+Graves have been revealed underlying the north side and the apse of the present building. The present structure starts as a stone-built church probably built by Rhirid Flaidd, d.1189, perhaps including the shrine. The ''''''''ecclesia de Pennant'''''''' is first recorded in 1254. By this time it probably consisted of nave and long chancel possibly as one cell plus an apse which covered a prominent grave. (These latter important features have been revealed by excavation.) Pilgrimage to the shrine of St Melangell, a fine Norman monument dated architecturally to 1160-70, was well established by the C15; the shrine may have been in the chancel or in the apse; it was probably broken up in the Reformation. The font is also late C12 Norman, much worn.
+The church has been much altered. A tower and belfry were probably added in the C17. Reconstruction of most of the north wall (and probably the west and much of the south) is recorded by a stone of 1635(?) with the initials TV.WP. The porch is dated 1737. A stone dated 1738(?) dates the south wall of the chancel. The former cell-y-bedd (grave chamber) against the east wall, replacing an earlier apse, was constructed in 1751. It had no communication with the church, but was entered directly from the churchyard; it was used as a vestry until the 1830s and as a schoolroom until superseded by the village school in Llangynog shortly after 1870. Inside, the nave roof is of the C15, and the rood screen and loft and its carving of the legend are probably of the same date, though relocated (the rood-loft was removed in the 1720s.) A window was inserted in the wall west of the porch to light the west gallery in 1721, but neither the window nor the gallery now survive. Glynne, visiting in 1848, found a mean exterior but some points of interest, noting especially ex-situ Norman architectural features built into the south wall. Inside he noted the carvings representing the legend of St Melangell, also the surviving rood screen with four compartments each side.
+The church was restored in 1876-7 by Benjamin Lay of Welshpool, including the complete rebuilding of the tower. New windows were inserted in the south wall (east and west of the porch) and in the north wall. Wall paintings revealed during this work were not preserved, but the wood carvings representing the legend of St Melangell were removed to the front of the west gallery. During further restorations in 1951 the cell-y-bedd or grave chamber was refloored and the foundations of the earlier apse discovered. The shrine was reconstructed from fragments remaining in the walls of the church and the lychgate.
+Following threats of demolition the church underwent a major programme of research and restoration in 1989-92, at a cost of £130,000, including the removal of the cell-y-bedd and its replacement by a small apse representing the Norman apse. The church was reordered by R B Heaton. The screen was moved about 2½ m west and placed on a stone plinth, and the beam and traceried loft formerly on the west gallery were restored in front of it. The space above was boarded, providing a surface upon which to display a bronze Corpus Christi on the nave side, by the artist Katherine Fuller. On the other (chancel) side are the Creed, Commandments and Lord''''''''s Prayer taken from the plaster of the east wall; a C19 replica is in the church tower. These texts are now only now visible within the chancel when looking west. The Norman font was removed to the south door. The most important change was the rebuilding of St. Melangell''''''''s shrine in the centre of the chancel, reusing all available original stone carvings. The C18 altar rails were moved and altered to make access to the shrine easier. The programme included touristic objectives and the fitting of the tower base as a shop and its upper storey as a gallery for local history and similar displays.
+Exterior
+A small church in quasi-coursed local slate masonry of many periods with slate roof and tile ridges. Original Norman masonry survives around the south door and in the west part of the north wall of the nave. The church consists of nave and chancel hardly differentiated externally, a west tower, south porch, and a recently reconstructed eastern apse. The chancel roof has a small stone eastern cross of Celtic form. Plain verges to chancel and porch roofs. The tower has a truncated pyramid roof with metal hips and a timber belfry opening; above this a second pyramid roof with an iron weathervane. Half-conical roof to the apse.
+In the south side are one reset C15 three-light and three C19 two-light windows with trefoil heads, and in the north side a similar C19 window of two lights. Small Norman light in north side. Two small tower lights. Three small round-headed lights to apse. The porch has a semicircular outer arch with slight label course above; above the doorway is a stone with the date 1737, and the date 1763 appears on the gates. The inner doorway is Norman, tall and narrow, with oak doors dated 1737 on the lock.
+Interior
+Entered by the south porch, the interior is long and narrow and conspicuously divided by the restored rood screen with dominant solid boarding above. Nave with four bays of roofing, with arch-braced collar beam trusses and V struts, the panels above the collar beam cusped. Red and black quarry tile floor. Two banks of plain pews. Panelled pulpit at left, on restored base. Fine rood screen with wide centre panel and four panels each side; filigree carving in the panel heads; rood loft with carved beam and cornice, the front in eleven panels also with filigree carved heads. Benefaction board displayed beside the south door; Royal Arms on the west wall. Wooden candelabrum of 1733.
+Small step up to chancel. Flagged floor; three-bay barrel ceiling; simple altar rails, relocated and altered; C14 effigies at left and right; memorial at left of John Thomas [1729] and others of Llechwedd-y-garth in figured marble with broken pediment. On the east side of the partition above the restored rood is displayed the plaster painting of the Creed, Ten Commandments and Lord''''''''s Prayer in Welsh in a nowy-headed panel including two cherubs, one winged and carrying a cloth with the words ''''''''ofnwch Dduw'''''''', the other with a huge round shield inscribed ''''''''a chedwch ei orchymynni''''''''. Painting at the head of the panel has deteriorated but may contain a Hebrew inscription. The panel is dated 1791 by vestry minutes. To the east of the chancel there is a re-opened doorway to the apse. The apse has a half-domed ceiling and a cobbled floor.
+The chancel is dominated by the reconstructed shrine, about 3 m tall, standing on six short Romanesque columns carrying little arches on their abaci. The upper stage is reconstructed as rectangular relic chest, clad in silk cloth between projecting bands, and the roof part is under a similar drape. Two tall opposed gables each with six tiers of dove-wing or leaf crockets. In the reconstruction care has been taken to differentiate between original masonry and restoration. The altar stands against the west side of the shrine, and similar cloth is used as its frontal.
+Reason for designation
+Listed at grade I as a church of early mediaeval origins, extensively restored, but retaining in reconstructed form a Norman grave monument regarded as the earliest surviving Romanesque shrine in northern Europe.
+Sources
+S Glynne, ''''''''Notes on Older Churches'''''''' in Archaeologia Cambrensis 1885 (written 1848);,
+T W Hancock, ''''''''Pennant Melangell'''''''' in Montgomershire Collections vols 10-12 (1877-9);,
+R Haslam, Powys (Buildings of Wales Series, 1979) pp. 180-82;,
+C A Ralegh Radford & W J Kemp, ''''''''Pennant Melangell'''''''' in Archaeologia Cambrensis (1959) pp. 81-113;,
+Montgomeryshire Collections 82 (1994) special issue, passim;,
+Royal Commission on Historic Monuments, Inventory of Montgomeryshire (1911) pp. 108-9;,
+NMR File Montgomeryshire Ecclesiastical SJ02NW & Additional file;,
+CPAT Montgomeryshire Churches Survey.,
+Cadw : Full Report for Listed Buildings [ Records 1 of 1 ]
+Export
+
+=== PAGE: https://heritage.churchinwales.org.uk/church-heritage-record-st-melangel-pennant-melangell-1671
+St Melangel, Pennant Melangell - CHC Church
+Core Details Location Building Interior Churchyard Significance Environment Audit
+St Melangel, Pennant Melangell
+Name:
+The name or dedication of the church.
+St Melangel, Pennant Melangell
+Record Type:
+This identifies the church type. Most churches are parish churches which means they serve a specific parish or area. Other types such as chapel, daughter and mission are mostly historic designations as many are now also parish churches. Please note that former churches are no longer used for worhsip and may be in private ownership.
+Chapel of Ease
+Church code:
+A unique identification number given to every church.
+1671
+Diocese:
+The name of the diocese in which the church is located.
+St Asaph
+Archdeaconry:
+The name of the archdeaconry in which the church is located.
+Montgomery
+Parish:
+This is the legal name of the parish as given by the Church Commissioners.
+Please enter a number
+Statutory Designation Information
+Listed Building?
+There are 3 levels of listing: Grade I, II* & II. The majority of buildings which are of special interest are Grade II. A much smaller number of particularly important buildings are listed as Grade II*. Buildings of exceptional interest (approx 2% of the total number of listed buildings) are Grade I.
+This is a Grade I Listed Building
+Scheduled Monument?
+Ancient monuments and archaeological remains of national importance are protected by law. Cadw, the Welsh Government’s historic environment service is responsible for compiling a schedule (list) of these ancient monuments, some of which can be found in churches and churchyards. Examples can include churchyard crosses and the archaeological remains of previous churches or buildings on the site.
+There is no Scheduled Monument within the curtilage or precinct
+National Park
+There are three National Parks in Wales: Snowdonia, Pembrokeshire Coast and Brecon Beacons. These protect 20 percent of the land in Wales, including precious landscapes, habitats, villages and heritage sites.
+The church is not in a National Park
+Conservation Area
+There are over 500 conservation areas in Wales. They are designated by local planning authorities for their special architectural and historic interest.
+The church is not in a Conservation Area
+Please enter a number
+Buildings At Risk Status
+On Buildings At Risk Register?
+The Buildings at Risk register is managed by Cadw (the Welsh Government’s historic environment service) in order to identify the number and type of listed buildings at risk in Wales.
+This church is not on the Buildings at Risk Register
+Approximate Date
+Approximate Date:
+It is often extremely difficult to determine a precise date of construction for a church as many have been extensively altered over time. Church Heritage Cymru therefore shows a date range within which a church is believed to have been constructed. The dates are as follows:  Early Medieval (pre 1066),  Medieval (post 1066 to 1540),  Post Medieval (1540 to 1837),  Victorian/Pre WWI  (1837 to 1914) and  Modern (post 1914).
+Medieval
+Exterior Image
+Work in progress - can you help ?
+Summary Description
+This is a very brief summary of the church's main features. More  detailed nformation can be found in the other fields and pages (tabs) in this database.
+Work in progress - can you help ?
+Visiting and Facilities
+Useful information is displayed here for people wishing to visit the church. This may include things like opening hours, catering & toilet facilities, parking, etc.
+The church is open for worship.
+Work in progress - can you help ?
+Church Website
+Church Website:
+If the church has its own website the details will be displayed here.
+Work in progress - can you help ?
+Sources and Further Information
+Any further sources of information for the church will be listed here (eg. links to other historic databases).
+View information on worship and access at this church on the Church In Wales web site
+RCAHMW (2004) Coflein http://www.coflein.gov.uk/en/site/160381/details/ [Digital Archive/Document]
+https://www.coflein.gov.uk/
+CPAT (2016) Historic Environment Record http://www.cofiadurcahcymru.org.uk/arch/query/page.php?prn=CPAT14 [Digital Archive/Document]
+CPAT (2016) Welsh Historic Churches Survey http://www.cpat.demon.co.uk\projects\longer\churches\montgom\19470.htm [Digital Archive/Document]
+http://www.cpat.demon.co.uk/projects/longer/churches/idxall.htm
+This is the Ordnance Survey (OS) reference for the location of the church. Some locations will be approximate as this data is continuously being refined and updated.
+Grid Reference: SJ 023 264
+To zoom into an area hold the SHIFT key down then click and drag a rectangle.
+Church address
+Address
+Missing help text - to be added by an administrator
+Work in progress - can you help ?
+Administrative Area
+Unitary Authority:
+This is the name of the Local Authoirity within which the church is located.
+Powys - Powys
+Location and Setting
+This describes how the church relates to its immediate and wider environment, sometimes called its setting. It describes how the church contributes to its landscape or townscape and how these things collectively contribute to the character of the area.
+Pennant Melangell lies at the head of the Tennant valley, a beautiful cwm below the Berwyn Mountains, 3.5 km west of Llangynog and 31 km from Oswestry.
+Route Planner Directions, traffic and maps  AA
+Church Plan
+Work in progress - can you help ?
+Ground Plan Description and Dimensions
+Ground Plan
+This is a description of the ground plan of the church.
+Work in progress - can you help ?
+Dimensions
+If known, the dimensions (measurements) of the church ground plan will be displayed here.
+Work in progress - can you help ?
+Footprint of Church buildings (m 2 ):
+If the footrprint (area) of the church is known, it will be displayed here.
+Work in progress - can you help ?
+Description of Archaeology and History
+A description of the history and archaeology of the church and its site.
+This church is the most thoroughly studies church in Montgomeryshire and reference should be made to ‘The Montgomeryshire Collection 1994 (available off the internet at Welsh Journals Online).
+Monacella was an Irish Saint, who, left Ireland possibly to escape an arranged marriage, she (now known in Welsh as Melangell settled in this area and she founded a nunnery in the C7.  Brochwel, Prince of Powys was out hunting and came upon her protecting a hare with her skirt (she is now the patron Saint of Hares).  The story was depicted on a C15 screen.  Her burial is now celebrated in an exceptional Romanesque shrine (reconstructed in 1958).  The first documentary record for the church was in the Norwich taxation of 1254 when the church had a value of £1-6s-8d and in the Lincoln taxation of 1291 with a value of £14-3s-4d  By the C15 the shrine to the saint had become a centre of pilgrimage.  The shrine was destroyed at the reformation and part built into the lychgate.  Inscribed texts were put on the plastered internal wall in the late C16.  Probably in the C15 a tower was added with a newel stair (spiral stair with a supporting pillar) on its south east corner with a timber belfry all in typical Montgomeryshire style.  In 1751 restoration round the shrine took place and the slab marking the saint’s grave was set in a cobbled floor above a stone edged grave.  The building was used as a vestry until the 1830s and a school room until the restoration of 1876-7.  At this restoration the tower was rebuilt, a window inserted by the pulpit (replacing the priest’s door), open benches replaced the old oak pews, the 1791 reredos was replaced by a replica painted on wooden boards in 1866.   Benjamin Lay of Welshpool was the architect.
+Major restoration took place in 1989- 92 (at a cost of £130,000) alongside the Clwyd Powys Archaeological Trust.  New foundations were laid for the apse and three new sandstone lancets installed.  The screen was moved to the west beneath the eastern most surviving C15 roof truss and set on al ow plinth.  The beam and traceried balustrade from the west gallery were moved in one piece and set between the walls in front of the chancel screen.  This revealed the dressings of a C12 lancet window.  The shrine was rebuilt using original fragments of carved stone.  The C18 altar rails were refashioned to allow better access around the shrine.  The font was re-sited near the south door and C18 panelling from the former box pews was re-fixed in the nave.  The ground floor of the tower was converted into a tower. In 1994 the south side of the church was repointed.
+Buildings of Wales – Powys 2013
+Cadw Listings Notice
+The Welsh Academy Encyclopaedia of Wales
+CPAT Montgomeryshire Churches Survey
+Exterior Description
+A description of the exterior of the church and the main features of the churchyard.
+A Nave and chancel in one with a half conical eastern apse and a west end tower, the church was constructed with waterworn pebblestones, medium to larger slabs and red sedimentary stone, and grey shales.  The roof is slated with stone ridge tiles and the base of a cross finial at the east end.  The porch has black ceramic ridge tiles.  The tower is a two-story construction has a pyramidal roof topped by a squat belfry and an iron weather vane.  The church show some limewash.
+References
+Buildings of Wales – Powys 2013
+Cadw Listings Notice
+CPAT Montgomeryshire Churches Survey
+Architects, Artists and Associated People/Organisations
+Information about any noteable architects, artists, people, or events associated with the church.
+Work in progress - can you help ?
+Building Fabric and Features
+Information about any important features and building fabric.
+Work in progress - can you help ?
+Building Materials
+If known, a list of the church's major building material/s will be displayed here.
+Work in progress - can you help ?
+Interior Image
+Work in progress - can you help ?
+Interior Description
+This section gives a general description of the interior of the church. Further details of any important internal fixtures and fittings will be listed below.
+The porch has red and black floor tiles, whitewashed walls and a painted and panelled ceiling.  On the south side is the north door to the church.  The tower is now a shop, one step up from the nave, with a modern slate slabbed floor and modern wood panelled walls with the original stonework still visible above.  On the first floor the north wall has a panel from 1886 with the Ten Commandants, Creed and Lord’s Prayer in Welsh.  The nave  has new red and black tiles in the walkways with raised wooden planks beneath the seating area.  Round the font are reused coloured mosaic tiles.  The walls are plastered and painted beneath a C15 roof with four trusses forming four bays rising from wall tops; moulded arch-braced collar trusses with cusped raking struts and exposed rafters and through purlins.  A modern figure of Christ has been attached to the most easterly truss above the rood loft.
+One step up from the nave leads into the chancel with stone flagged floors, plastered walls and a wagon ceiling of large plastered panels with moulded oak ribs; beneath which are two tie-beams with raking struts forming three bays; each bay contains two rows of six panels, the wagon roof is modern by the tie-beam trusses are earlier but post-medieval.  In the centre of the of the room is the reconstructed Romanesque shrine with altar in front of it.  On the west side of the chancel is the screen and above it conserved wall paintings of the Creed removed from the original east wall in 1989/92. The east wall gives access, through a round-headed archway, into the apse.  This is two steps down.  There is a large and rough grave slab to one side with new cobbled floor around. The shrine is about 3m tall, standing on six short Romanesque colums carrying little arches on their abaci.  The upper stage is a reconstructed relic chest, clad in silk cloth between projecting ands and the roof part is under similar drapes.  Two opposed gables each with six tiers of dove-wing or leaf-crockets.  The reconstruction has taken care to differentiate between original and restoration in the masonry.
+The wall of the apse are plastered and painted with three deeply spayed round headed embrasures.
+The font is probably late C12, a plain tapering tub with flat moulded bands at top and base and a roll moulding round the centre.   The screen is late C15 now with bronze figure of Christ by Kathleen Fuller.  The pulpit is C18 as are the Royal Arms and Benefaction Board.  There is a corona candelabrum in turned wood dated 1733 while the altar rails are Regency.
+There is one bell by John Taylor
+References
+Cadw Listings Notice
+CPAT Montgomeryshire Churches Survey
+Buildings of Wales – Powys 2013
+A National Bell Register - George Dawson's Website - Homestead
+Internal Fixtures and Fittings
+Information about the church's important internal fixtures and fittings.
+Work in progress - can you help ?
+Portable Furnishings and Artworks
+Information about the church's important moveable items and artworks.
+Work in progress - can you help ?
+Ecology
+A description of the ecology of the churchyard.
+Work in progress - can you help ?
+Ecological Designations
+Missing help text - to be added by an administrator
+The everyday wildlife of burial grounds means much to those who visit and cherish them but many burial grounds are so rich in wildlife that they should be designated and specially protected. Few have the legal protection of a Site of Special Scientific Interest (SSSI) or, in the case of local authority owned cemeteries, Local Nature Reserve. This makes it even more important that they are cared for and protected by the people looking after them.
+Many have a non-statutory designation as a recognition of their importance. These non-statutory designations have a variety of names in different regions including Local Wildlife Site, County Wildlife Site, Site of Importance for Nature Conservation or Site of Nature Conservation Import
+
+=== PAGE: https://stmelangell.org/the-shrine-church-of-saint-melangell/
+The Shrine Church of Saint  Melangell  is one of the loveliest small churches in Britain and one of the most remote.   The Church is a Grade 1 listed building and there has been a Christian Church here for over 1200 years . Set  in a place of great beauty deep in the Berwyn Mountains,  t he church stands in a round churchyard, once a Bronze Age site, ringed by ancient yew trees estimated to be two thousand years old. Parts of the building date from the 12th Century though the most recent, a rebuilding of the apse on its original foundations, was completed only in 1990. The impression is still that of a simple Norman church,  well love d  and beautified over the years.
+The Setting
+Saint  Melangell’s  Church is found in Pennant  Melangell , (Pennant mean s  ‘head of the  stream’) . The Church is  surrounded by  the Berwyn mountain range and sits near to the end of the  deep bowl of the valley, with the waterfall  and valley end  beyond .
+Originally, the  medieval  Parish of  Melangell  was vast ,  covering much of  the  upper Tanat valley   to the North and the area  towards  Llanwddyn  and  Llanrhaeadr-ym-Mochnant   in the South.  At that time, the village  was larger and included two inns. Today, there are only three houses remaining near the church and a  further handful scattered around the valley.
+The Churchyard
+The Churchyard is almost circular and has been used since ancient times.  Bronze age burial pits  have b e en found with remains carbon dated to between 1000 and 1500 BC .
+There are four Yew trees here which were examined by The Conservation Foundation  and certified to be around 2000 years old. To the North of the  churchyard , another was planted to commemorate the restoration of the church in 1878.
+The Lych-gate is thought to date from the late sixteenth to early seventeenth century.  Faint text f ound on  the South-east internal face ha s  been reproduced and the slate plaque mounted  above the Lych-gate which reads:
+Tuedda’n  bur at  Weddi  –  dy  galon
+Gwylia   wrth   addoli,
+A  duw   unig  Daioni
+Yma’n   dda   anrhyedda  di.
+(T urn purely to prayer, Keep your heart for worship, Here give the honour due.  To God the only goodness)
+Gravestones dating from 1680 can be found for many of the families across the parish; including prominent families such as the Davies of Trefechain; Thomas and Davies families of Llechweddygarth; the Roberts and Ffoulkes families of Cwmllech; the Evans of Plas Du and Jones of Blaen y Cwm.
+The   harpist  Nanci  Richards  wa s buried here  in 1979 close to her teacher Tom Lloyd. She was born  and died in the valley .
+We also have a small number of War Graves in the churchyard. A sub page has been created with details of the graves and biographies of those buried there, which can be found here .
+The Exterior of the Church
+The church building has a complex history (more details can be found in our guidebook), with many periods of extension , rebuilding and renovation over the centuries.  It is though that the existing stone church replaced an earlier wooden structure.
+The Ap s e
+The curve d  apse  to be fo und to the east of the church has a particularly interesting history.  A square structure stood in its place until 1989, which was used a schoolroom, then a vestry, although it was k nown as the ‘Cell y  bedd ’ or grave chamber. This structure became unsafe and when  it was decided to rebuild it, the  original  curved foundations were discovered . A decision was made to  controversially  rebuild in the original shape but using the existing stones .
+The Nave
+The oldest remaining features of the building from the eleventh century are the doorway and narrow lancet window in the North wall  with ashlar surround.
+The font dates to the twelfth century and is also thought to have been made  for the original building.
+Many of the other features date from an extensive restoration of 1876-77 .
+To the east, a fifteenth century rood screen crosses the span of the whole church . This was moved and its accompanying figures of Christ, Vi r gin  M ary and Saint John  lost after the reformation. It was returned to what is believed to be its former position and a new gallery constructed in the 1989 renovations.
+The oak screen  which crossed the church below the rood screen is from the fifteenth century; each panel carved from a single piece of oak.  Here you will find carved friezes of oak leaves, vine leaves, roses, a hand, a mythical bird and a ‘green man’ as we ll as a depiction of the legend of St Melangell.
+The Shrine
+The Shrine of Saint  Melangell  is thought to have been constructed around 1160-70  to house the relics of the Saint.  In 1561, the shrine was ordered to be  demolished. Stones from the shrine were built into the  Lych  gate and into parts of the wall  of the nave, (rediscovered in 1894) . Some of the stones were recovered and the shrine was rebuilt in 1989 in its present position in the chancel , with any missing stones being clearly identified by the concrete used to avoid  any  con fusion  by  their replacement.
+The relics of Saint  Melangell
+In the cell y  bedd , you will find a raised stone which marks where the Saint was thought to have been buried. During an excavation in 1958, skeletal remains  were found  beneath the floor of the cell y  bedd  (and further fragments in 1989). A lead  casket containing the bones was examined by an  orthopaedic  surgeon who identified them as being from a wom a n around 5ft tall. These have b een placed in the reconstructed shrine.
+Other interesting and unique features
+Above the oak screen in the chancel there hangs a  large  eighteenth century  reredos  panel , painted on plaster . It dep i cts the ten commandments, Apostles’ creed and Lord’s prayer in Welsh . This was discovered covered by a  Victorian  copy in wood  (now to be found in the tower). The figures depicted on it are unique in Wales.
+The carved  recum b e nt  effigies on either side of the chancel spent many years in the churchyard and  were only returned to the church in 1876-77, so have suffered much weathering.  The  fourteen th  century  female figure (to the South), represents St  Melangell , with two hares to her sides . The male effigy  dates to 1315   depicting   Madog  a b  lorwerth ,  who is also  know  as  lorwerth   Dryndwyn  – Edward of the broken nose . He was the  el dest son of Owain Gwynedd.  He is said to have been slain in the hills above Pennant.
+There are many other curious and interesting finds within the church. These include fragments of  stenciled  designs beli e ved to be  medieval  in origin; the rare and unusual 1733 candelabrum;  carv ings in stone  by  Meical  watts  of  Melangell  and the hare;  memoria l tablet s  and sculptures ; a nd  ‘the  giants rib’ – a whale’s rib of unknown origin  but much speculation .
+The Shrine Church of Saint Melangell has always been a Pilgrims’ Church, and visitors come from all over Britain and  around the world .  There are no endowments  or  financial support from Church or State. We hope that you will want to contribute to the upkeep of this beautiful building and to the ministry here.
+Pennant  Melangell  is a place beyond words and far from the rush of 21st century life; a place where God speaks in the silence and where all people have an opportunity to experience a sense of the Holy. The restored church is open daily for prayer and worship . We  welcome all pilgrims and visitors and look forward to  meeting  you on your pilgrimage and hope you will take away a lasting sense of the peace of Christ.
