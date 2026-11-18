@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "The Ancient Britons in three old books", "Yr Hen Frythoniaid mewn tri hen lyfr",
+     "Three more books are in the library in full: Betham’s The Gael and Cymbri (1834), which argued that the Cymry were a people of their own; Giles’s History of the Ancient Britons (1847); and his Historical Documents concerning the Ancient Britons, the old Latin sources from Caesar to Gildas, Nennius and Bede.",
+     "Mae tri llyfr arall yn y llyfrgell yn llawn: The Gael and Cymbri Betham (1834), a ddadleuodd fod y Cymry yn bobl ar eu pen eu hunain; History of the Ancient Britons Giles (1847); a’i Historical Documents concerning the Ancient Britons, yr hen ffynonellau Lladin o Gesar i Gildas, Nennius a Beda.",
+     "library-gael-and-cymbri.html"),
     ("2026-11-18", "The poems of Dafydd ap Gwilym in the library", "Cerddi Dafydd ap Gwilym yn y llyfrgell",
      "The first printed book of Dafydd ap Gwilym, the Barddoniaeth of 1789 gathered by Owen Jones and William Owen Pughe, is now in the library in full: 262 poems in the Welsh of 1789, each linked to the same poem in the modern Swansea edition where it has one.",
      "Mae llyfr printiedig cyntaf Dafydd ap Gwilym, Barddoniaeth 1789 a gasglwyd gan Owen Jones a William Owen Pughe, bellach yn y llyfrgell yn llawn: 262 o gerddi yng Nghymraeg 1789, pob un â dolen i’r un gerdd yng ngolygiad modern Abertawe lle mae ganddo un.",
