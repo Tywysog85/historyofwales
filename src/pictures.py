@@ -770,6 +770,13 @@ EXTRA[_HHP.TOP] = _HHP.TOP_CREDIT
 PAGE["story-hall-houses.html"] = "c:" + _HHP.TOP + "@50% 45%"
 EXTRA[_COTP.TOP] = _COTP.TOP_CREDIT
 PAGE["story-cottages.html"] = "c:" + _COTP.TOP + "@50% 50%"
+# The chapels (src/chapels.py): Maesyronnen; the ironworkers' terraces (src/terraces.py): Rhyd-y-car
+import chapels as _CHPP
+import terraces as _TERP
+EXTRA[_CHPP.TOP] = _CHPP.TOP_CREDIT
+PAGE["story-chapels.html"] = "c:" + _CHPP.TOP + "@50% 55%"
+EXTRA[_TERP.TOP] = _TERP.TOP_CREDIT
+PAGE["story-terraces.html"] = "c:" + _TERP.TOP + "@50% 50%"
 _TRET_HALL = _HHP.FIGS["tret-hall"]
 EXTRA[_TRET_HALL[0]] = _TRET_HALL[1:6]
 PAGE["topic-buildings.html"] = "c:" + _TRET_HALL[0]

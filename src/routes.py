@@ -52,6 +52,8 @@ CY_NAMES = {
     "story-welsh-longhouse": "y-ty-hir",
     "story-hall-houses": "neuaddau-r-uchelwyr",
     "story-cottages": "bythynnod",
+    "story-chapels": "capeli",
+    "story-terraces": "tai-teras",
 }
 INDEX = {v[2]: k for k, v in SECTIONS.items() if v[2]}   # "people" -> "person"
 STAY = {"404.html"}   # served by GitHub for any missing address, so it stays at the top
