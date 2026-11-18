@@ -1,0 +1,297 @@
+URL: https://medievalchester.ac.uk/texts/facing/wp_04.html
+TITLE: Mapping Medieval Chester: Elegy for a Poet killed near Chester
+Mapping Medieval Chester: Elegy for a Poet killed near Chester
+C15 Map of Chester (Harley MS 1046, f. 173)
+Mapping Medieval Chester
+Shield device
+Banner subtitle
+Home
+About
+Context
+Digital Map
+Texts
+Indexes
+Blog
+Help
+Language:
+English
+Cymraeg
+Texts
+Introduction
+Life of Saint Werburge
+De Laude Cestrie
+A Poem from Higden's Polychronicon
+Welsh Poems to Chester
+Introduction
+Metre
+Poets
+Poems
+Text display:
+Reading
+Facing Texts
+Scholarly
+Download as TEI XML
+Elegy for a Poet killed near Chester - Tudur Aled (attrib. doubtful)
+Edited by Helen Fulton
+In two manuscripts, Pen. 80 and BL Add. 14975, this poem has been mixed
+up with another poem by Tudur Aled. The first four lines in these
+manuscripts, beginning Sensio alarch Sain Silin , belong to the
+other poem and I have therefore omitted them. For further notes on the
+confusion of the two poems, see Jones
+1926 , 336.
+The poem is ostensibly about the murder of a young poet on the way from
+Anglesey (Môn) to Chester, and, if taken literally, suggests
+the violence endemic to the roads of north Wales. It can be compared to
+a similar poem by Dafydd ab Edmwnd (fl. c. 1450-1498) lamenting the
+death of a harpist, Siôn Eos, who was hanged at Chirk for killing a man
+in a pub brawl. However, it can also be read as a metaphor of poetic
+competition: the poet was “killed” by being eliminated from the
+competition by those who ridiculed his verse. The poet mourns the fact
+that this is likely to be the end of his poetic career.
+If Tudur Aled is not the author, and it seems unlikely that he is despite
+this attribution in a number of late manuscripts, then it is hard to
+date the poem though it is certainly not early. It is possible that the
+poem, read metaphorically, may be referring to one or other of the
+earliest formal eisteddfodau. Two were held at Caerwys in north-east
+Wales (Flintshire), close to Mold and not far from Chester, in 1523 and
+again in 1567 ( Thomas 1968 ; Edwards, 1990 ). The aim of the
+Eisteddfod was to award certificates to master poets so that they could
+be distinguished from ordinary minstrels and entertainers who were not
+trained in the traditional bardic skills. Failure to be awarded the
+certificate must have meant the “death” of poetic ambition, and more
+importantly, the loss of any ability to earn money from composing
+praise-poems to patrons.
+Author:
+Tudur Aled (attrib.
+doubtful)
+Metre:
+Cywydd
+Manuscripts:
+BL Add. 14964 , 123b
+BL Add. 14975 , 269b
+(main source)
+NLW 2033B , 73b
+NLW Peniarth 80 , 115
+Printed Text:
+Jones, 1926 , 617
+Marwnad i Gaerlleon
+Elegy for a Poet Killed near Chester
+1 Du sy ar feirdd da Sir
+Fôn ,
+1
+Du sy gwbl i’r disgyblion;
+2
+Du arnom fu’r diwrnawd
+Friw bronn freuber o wawd.
+5 Dirwy fu’r adwy ar wėr,
+Distrywiwyd ystoriawyr,
+Diwreiddio’n iaith drwy ddwyn oedd,
+Dwyn dadl a dwned
+3
+ydoedd.
+Mae isod ynfformasiwn,
+4
+10 Medd talm am a wyddiad hwn.
+Ni wybu’r un, ni bu rad,
+Beth oedd bethau a wyddiad.
+Yn iach canu’n Uwch
+Conwy ,
+5
+Hwyr y gwnâ mab ryw gân mwy.
+15 Ystaeniwyd y testuniaw:
+Ys da gwnâi osteg
+6
+â naw,
+Nid âi gam yn wawd gymell,
+Nid eiliai neb awdl yn well,
+Gwŷdd fyr oedd i gywydd
+7
+fo -
+20 Eiddilach oedd wŷdd
+Iolo
+8
+,
+Eisiau gwawd eos y gwŷdd.
+Ef a’r awen yn friwydd,
+Eos im oedd, nid oes mwy.
+Acw o Wynedd uwch Conwy ,
+25 O llas fo, colles y farn,
+Fo las gwawd felys gadarn.
+Dyn ifanc aed i nefoedd,
+Aelod y gerdd dafod
+9
+oedd.
+Och na bawn ucho yn y bedd
+30 Ddoe o’i flaen o ddwy flynedd.
+Mae deigr hallt im digio rhawg,
+Rhy hidl, na bâi hir hoedlawg.
+Brau doeth, lle bwriwyd ieithydd
+Bwriadau ffeils im, brawd ffydd.
+35 Bwriwyd oedd o brydyddion
+Ban friwai arf ben i fron,
+Bwrw dieiddil brydyddiaeth:
+Ni bu rwyg arf na briw gwaeth.
+Gŵr o Fôn ag arf
+wynias
+40 Ger bron Caer Llion a’i llas.
+Da Wiliam
+10
+a’i dialodd,
+Dyna bwnc a wnaeth Duw’n bodd.
+Dir aruthr, ar dŵr
+Eryr
+11
+Di-lesg y dialai wŵr.
+45 Mae olew ar wallt melyn,
+Mae aur ar bridd Mair o’r
+bryn .
+12
+Merthyr gwyn Mair aeth a’r gŵr
+Oll at Duw a’i lletywr:
+Yno ydd aeth, awenydd oedd,
+50 Awn i’w ofyn i nefoedd .
+1 A black day for the good poets of
+Anglesey ,
+1
+all is black for their apprentices;
+2
+a black day for me was
+the injury to the generous heart of poetry.
+5 A tax on men was the loss,
+historians were destroyed,
+our language was uprooted by stealing,
+debate and grammar
+3
+were taken away.
+There is information
+4
+below,
+10 a certain authority for those who knew him.
+No single person could know, there was no excuse,
+all the things that he knew.
+Singing lustily in Uwch
+Conwy ,
+5
+one evening a lad makes some louder song.
+15 The insulting was uncalled-for:
+well he made an opening
+6
+of nine verses,
+he did not go wrong in the compulsory poetry,
+no-one composed a better awdl,
+a compact structure was his cywydd
+7
+-
+20
+Iolo’s structure
+8
+was more feeble,
+lacking the poetry of the nightingale of the woods.
+He and his muse in the brushwood,
+he was a nightingale to me, there’s nothing more.
+Over there from Gwynedd Uwch
+Conwy ,
+25 if he’s been killed, he lost the judgement,
+poetry, sweet and strong, has been killed.
+This young man, may he go to heaven,
+he was a member of the poetry profession.
+9
+Alas that I could not be up there in the grave
+30 yesterday, ahead of him by two years.
+Salt tears, too copious, will worry me for a long time to come,
+because he did not live long.
+Delicate and wise, where the linguist was struck down
+I had false intentions, a brother in the faith.
+35 He was thrown out from the poets
+when a weapon shattered him from head to chest,
+casting out robust poetry:
+no weapon’s injury or wound could be worse.
+A man from Anglesey with a savage
+weapon
+40 killed him near Chester .
+It was good that William
+10
+avenged him,
+that was a point which God made willingly.
+A cruel land, on the tower of the
+Eagle
+11
+men would take revenge whole-heartedly.
+45 There is oil on yellow hair,
+there is gold on the grave at Mary on the
+Hill .
+12
+A fair martyr, Mary went with the
+man
+to God and his host:
+there he went, he had a poetic gift,
+50 and I would go to claim him for heaven
+Footnotes
+1.
+Sir Fôn ,
+Anglesey: in the far north-west of Wales, and presumably the home of
+the 'dead' poet. Back to context...
+2.
+disgyblion , ‘apprentices’: the
+name given to bardic apprentices who studied under the master
+craftsmen. Back to context...
+3.
+dwned , ‘grammar’: the word comes from the
+Latin name Donatus, a fourth-century grammarian whose books of Latin
+grammar were standard text-books for men of learning throughout the
+Middle Ages. The Welsh word encompasses more than grammar on its
+own, signifying the study of language and prosody as an art in
+themselves, and implying a high level of intellectual knowledge and
+learning. Back to context...
+4.
+ynfformasiwn , ‘information’: this
+English borrowing is not attested in the Geiriadur Prifysgol
+Cymru ( University of Wales Dictionary )
+and this may be its earliest attestation in Welsh. In its borrowed
+form, the word suggests a technical meaning associated with English
+legal processes in towns such as Chester. Back to context...
+5.
+Uwch Conwy : this is the area of
+north Wales west of the river Conwy, defining that part of the old
+kingdom of Gwynedd which was held by Llywelyn ap Gruffudd and his
+brother Owain, the last independent princes of Wales, until
+Llywelyn’s death in 1282. In the Middle Ages, it was one of the
+least anglicised areas of Wales. The same area is mentioned in line
+24. Back to context...
+6.
+gosteg , ‘opening’: this is a
+technical term from poetic composition and has no exact translation.
+Apprentices were required to know a certain number of these
+sequences of music and/or verse. Back to context...
+7.
+awdl , cywydd : these
+are particular bardic metres which also signify poems composed in
+those metres. See the notes to metres. Back to context...
+8.
+Iolo : this is probably a reference
+to Iolo Goch, the fourteenth-century poet who was famous for his
+praise-poetry. Back to context...
+9.
+cerdd dafod , ‘poetry profession’: the
+term literally means ‘speech-craft’ and refers to the total set of
+rules and conventions governing bardic practice. Back to context...
+10.
+Wiliam , ‘William’: possibly a fellow-poet. The
+well-known poets Wiliam Llŷn and Wiliam Cynwal both took part in the
+Caerwys Eisteddfod of 1567, and it was sponsored by William Mostyn
+who was appointed by the Royal Commission to provide
+trophies. Back to context...
+11.
+tŵr Eryr, ‘tower of the Eagle’:
+this is one of the towers in Caernarfon Castle in north-west Wales,
+not far from Anglesey. Caernarfon castle was built by Edward I as
+part of his military occupation of north Wales and was therefore a
+symbol of English oppression. Back to context...
+12.
+Mair o’r Bryn , ‘St Mary on the
+Hill': one of the churches in Chester. It appears that the dead poet
+is buried there, having been annointed with oil. Back to context...
+© 2008
+Resp: CCH
+Powered by
+xMod 1.3

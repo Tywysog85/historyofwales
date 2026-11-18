@@ -1,0 +1,112 @@
+URL: https://archives.library.wales/index.php/llyfr-colan
+TITLE: Llyfr Colan, - National Library of Wales Archives and Manuscripts
+Llyfr Colan, - National Library of Wales Archives and Manuscripts
+Quick search
+File Peniarth MS 30 [RESTRICTED ACCESS]. - Llyfr Colan,
+Peniarth Manuscripts Collection
+Llyfr Colan,
+Identity area
+Reference code
+Peniarth MS 30 [RESTRICTED ACCESS].
+Title
+Llyfr Colan,
+Date(s)
+[mid-13 cent.]. (Creation)
+Level of description
+File
+Extent and medium
+90 ff. (foliated v ff. + 85 ff.) : vellum ; 194 x 149 mm. Bound in leather.
+Context area
+Repository
+Llyfrgell Genedlaethol Cymru = The National Library of Wales
+Archival history
+Immediate source of acquisition or transfer
+Content and structure area
+Scope and content
+A version of the Laws of Hywel Dda by a single scribe dating from the mid 13th century.
+Appraisal, destruction and scheduling
+Accruals
+System of arrangement
+Conditions of access and use area
+Conditions governing access
+Access to the original manuscript by authorised permission only. Readers are directed to use surrogate copies.
+Conditions governing reproduction
+Usual copyright laws apply.
+Language of material
+Script of material
+Language and script notes
+Welsh.
+Physical characteristics and technical requirements
+Finding aids
+A detailed list of the manuscript's contents may be found in J. Gwenogvryn Evans, Report on Manuscripts in the Welsh Language, vol. I (London, 1898-1905), 361-362.
+Generated finding aid
+peniarth-manuscripts-collection.pdf
+Allied materials area
+Existence and location of originals
+Existence and location of copies
+Digital version available http://hdl.handle.net/10107/6036167 (January 2023)
+Available on microfilm at the Library.
+Related units of description
+Related descriptions
+Notes area
+Note
+Formerly Hengwrt MS 12.
+Note
+Preferred citation: Peniarth MS 30 [RESTRICTED ACCESS].
+Alternative identifier(s)
+Virtua system control number
+vtls004441027
+Access points
+Subject access points
+Place access points
+Name access points
+Genre access points
+Description control area
+Description identifier
+Institution identifier
+Llyfrgell Genedlaethol Cymru = The National Library of Wales
+Rules and/or conventions used
+Status
+Level of detail
+Dates of creation revision deletion
+Language(s)
+Script(s)
+Sources
+Digital object metadata
+URL
+https://hdl.handle.net/10107/6036167
+Latitude
+Longitude
+Media type
+Image
+Mime-type
+image/jpeg
+Filesize
+4.1 KiB
+Uploaded
+December 5, 2023 12:17 PM
+Digital object (External URI) rights area
+Digital object (Reference) rights area
+Digital object (Thumbnail) rights area
+Accession area
+Request
+Clipboard
+Add
+Explore
+Reports
+Browse as list
+Browse digital objects
+Export
+Dublin Core 1.1 XML
+EAD 2002 XML
+Finding aid
+Download
+Related subjects
+Related people and organizations
+Related genres
+Related places
+Physical storage
+Microform:
+$h - MEICRO PENIARTH MS 30.
+Text:
+Peniarth MS 30 [RESTRICTED ACCESS]; $z - Access to the original manuscript by authorised permission only. Readers are directed to use surrogate copies..
