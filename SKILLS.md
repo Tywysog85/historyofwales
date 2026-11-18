@@ -67,6 +67,12 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Scanning slips in the library's English (18 November 2026)
+- `tools/library/fix_slips.py` mends slips left in the library books' English by hand-checked tables (one per book) plus the common ones (Avas→was, tlie→the, arid→and, a footnote number read as ' after a word). Run it after any `make_*.py` rebuild; it can run any number of times.
+- Check doubtful words against the page image: Ifan's PC fetches `archive.org/download/<id>/page/nN_w1500.jpg` (Remote Control), and the hOCR word boxes let you crop just the line. Image nN is hOCR `page_00(N+1)`.
+- Keep the translator's own wording, spelling and headings ("Book the First", "chace", "prophecied"). Roberts's double quotes are his own marks for words supplied from another copy: keep them.
+- Not yet done: the Laws (`cyfraith-hywel`) English has scrambled tables, and the Hengwrt books are known to be poor (see above).
+
 ### Leaner notes files (18 November 2026)
 - Every thread reads the notes, so long notes cost usage every time. `CLAUDE.md` (read automatically) holds the key rules on one page; this file holds the current how-tos; the old 370 KB SKILLS.md lives word for word in `notes/skills-archive.md`, found through the index below and read a few lines at a time.
 
