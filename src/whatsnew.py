@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Prydydd y Moch, every poem in full", "Prydydd y Moch, pob cerdd yn llawn",
+     "All 33 poems of Llywarch ap Llywelyn, Prydydd y Moch, the chief poet of Llywelyn the Great, are now on the site in full Welsh with long guides: the Great Song and the Little Song to Llywelyn, his warning that gave him his name, his ride to Gwenllian of Caerleon, the war in the south with Rhys Gryg, and his awdl of the hot iron.",
+     "Mae pob un o 33 cerdd Llywarch ap Llywelyn, Prydydd y Moch, pencerdd Llywelyn Fawr, ar y wefan bellach yn Gymraeg llawn gydag arweiniad hir: y Canu Mawr a’r Canu Bychan i Lywelyn, y bygythiad a roddodd iddo’i enw, ei daith at Wenllian o Gaerllion, y rhyfel yn y de gyda Rhys Gryg, ac awdl yr haearn twym.",
+     "text-prydydd-moch-canu-mawr.html"),
     ("2026-11-18", "Hywel ab Owain Gwynedd’s love poems, and the Hirlas in full", "Cerddi serch Hywel ab Owain Gwynedd, a’r Hirlas yn llawn",
      "The poems of two princes who were poets, Hywel ab Owain Gwynedd and Owain Cyfeiliog, are now on the site in full Welsh with long guides: Hywel’s ‘My choice’ and ‘I love the summer time’, Owain’s ride around Wales with his war band and the whole Hirlas, with Gwynfardd Brycheiniog’s awdl to the Lord Rhys and Daniel ap Llosgwrn Mew’s elegy for Owain Gwynedd.",
      "Mae cerddi dau dywysog a oedd yn feirdd, Hywel ab Owain Gwynedd ac Owain Cyfeiliog, ar y wefan bellach yn Gymraeg llawn gydag arweiniad hir: ‘Fy newis i’ a ‘Caraf amser haf’ Hywel, taith Owain o amgylch Cymru gyda’i osgordd a’r Hirlas gyfan, gydag awdl Gwynfardd Brycheiniog i’r Arglwydd Rhys a marwnad Daniel ap Llosgwrn Mew i Owain Gwynedd.",
