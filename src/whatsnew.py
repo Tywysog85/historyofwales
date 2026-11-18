@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-18", "Dafydd Benfras, every poem in full", "Dafydd Benfras, pob cerdd yn llawn",
+     "All the poems of Dafydd Benfras are now on the site in full Welsh with long guides: his elegies for Llywelyn the Great and his sons Gruffudd and Dafydd, his lament for all three, his song counting the raids of Llywelyn ap Gruffudd, and his lines by the winter sea: ‘I never knew how to speak English’. Einion ap Gwgon’s song of Llywelyn’s war of 1215 is here too.",
+     "Mae holl gerddi Dafydd Benfras ar y wefan bellach yn Gymraeg llawn gydag arweiniad hir: ei farwnadau i Lywelyn Fawr a’i feibion Gruffudd a Dafydd, ei alarnad am y tri, ei gân yn cyfrif cyrchoedd Llywelyn ap Gruffudd, a’i linellau ger môr y gaeaf: ‘Ni wybum erioed medru Saesneg’. Mae cân Einion ap Gwgon am ryfel Llywelyn yn 1215 yma hefyd.",
+     "text-benfras-marwnad-tri.html"),
     ("2026-11-18", "Prydydd y Moch, every poem in full", "Prydydd y Moch, pob cerdd yn llawn",
      "All 33 poems of Llywarch ap Llywelyn, Prydydd y Moch, the chief poet of Llywelyn the Great, are now on the site in full Welsh with long guides: the Great Song and the Little Song to Llywelyn, his warning that gave him his name, his ride to Gwenllian of Caerleon, the war in the south with Rhys Gryg, and his awdl of the hot iron.",
      "Mae pob un o 33 cerdd Llywarch ap Llywelyn, Prydydd y Moch, pencerdd Llywelyn Fawr, ar y wefan bellach yn Gymraeg llawn gydag arweiniad hir: y Canu Mawr a’r Canu Bychan i Lywelyn, y bygythiad a roddodd iddo’i enw, ei daith at Wenllian o Gaerllion, y rhyfel yn y de gyda Rhys Gryg, ac awdl yr haearn twym.",
