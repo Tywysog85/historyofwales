@@ -85,6 +85,25 @@ BOOKS = [
               "The History of Gruffydd ap Cynan: the Welsh text with translation, introduction, and notes gan Arthur Jones (Manceinion: Gwasg y Brifysgol, 1910): testun Llawysgrif Peniarth 17 (Llyfrgell Genedlaethol Cymru), wedi’i gwblhau o Lawysgrif Peniarth 267"),
              ("English", "Arthur Jones’s translation, in the same volume (1910)",
               "Cyfieithiad Arthur Jones, yn yr un gyfrol (1910)")]),
+    dict(id="lives-of-the-saints", en="The Lives of the Welsh Saints", cy="Bucheddau’r Saint", era="medieval", date="c. 1090–1350", dateCy="tua 1090–1350",
+         about="saints.html", pic="place-llanddewibrefi.html", partEn="this life", partCy="y fuchedd hon",
+         aboutLab=("About this life", "Am y fuchedd hon"),
+         translator="W. J. Rees", translatorCy="W. J. Rees",
+         labEn=("The English of W. J. Rees", "Saesneg W. J. Rees"),
+         sumEn="Twenty-one lives and records of the saints in full: Dewi, Cadog, Illtud, Beuno, Padarn, Cybi, Gwenfrewi, Brynach, Tathyw and more, with the pedigrees of the saints and the hymns to Curig, the Latin and the Welsh beside W. J. Rees’s English of 1853.",
+         sumCy="Un ar hugain o fucheddau a chofnodion y saint yn llawn: Dewi, Cadog, Illtud, Beuno, Padarn, Cybi, Gwenfrewi, Brynach, Tathyw a mwy, gyda Bonedd y Saint a’r emynau i Gurig, y Lladin a’r Gymraeg wrth ochr Saesneg W. J. Rees o 1853.",
+         introEn=["The saints of Wales lived in the fifth and sixth centuries, in the age after Rome, when the Britons kept the Christian faith alive in the west. Five hundred years later the churches they founded wrote down their lives: Rhygyfarch of Llanbadarn wrote the life of Dewi about 1095, Lifris of Llancarfan the life of Cadog, and other clerks the lives of Illtud, Padarn, Gwynllyw, Cybi, Brynach, Carannog and Tathyw. Most of these Latin lives were copied into one great book about the year 1200, which is now in the British Library (Cotton Vespasian A. xiv). In the fourteenth century the lives of Dewi and Beuno were turned into Welsh, in the Book of the Anchorite of Llanddewi Brefi.",
+                  "Here is the whole of the book in which the Rev. William Jenkins Rees, rector of Cascob in Radnorshire, gathered them for the Welsh Manuscripts Society in 1853: twenty-one lives and records, each in its own tongue, Latin or Welsh, beside his English. Beside the Welsh saints are three lives the Welsh read and copied, of Catherine and Margaret and of the Irish saints Aidan of Ferns and Brendan the voyager; the pedigrees of the saints, Bonedd y Saint; the account of Brychan and his many children; the six Welsh hymns to the martyr Curig; and a short history of the Britons and their church.",
+                  "The lives are full of wonders: springs that rise where a saint’s blood falls, wolves turned to stone, a wild stag tamed by Illtud. They are also the oldest records of many Welsh churches and of the lands given to them, with the names of kings and witnesses. Each life has a page of its own, with Rees’s chapter titles where he gave them. On a phone, the buttons at the top of each page switch between the original and the English."],
+         introCy=["Bu saint Cymru fyw yn y bumed a’r chweched ganrif, yn yr oes wedi Rhufain, pan gadwodd y Brythoniaid y ffydd Gristnogol yn fyw yn y gorllewin. Bum can mlynedd yn ddiweddarach ysgrifennodd yr eglwysi a sefydlwyd ganddynt eu bucheddau: ysgrifennodd Rhygyfarch o Lanbadarn fuchedd Dewi tua 1095, Lifris o Lancarfan fuchedd Cadog, a chlerigwyr eraill fucheddau Illtud, Padarn, Gwynllyw, Cybi, Brynach, Carannog a Thathyw. Copïwyd y rhan fwyaf o’r bucheddau Lladin hyn i un llyfr mawr tua’r flwyddyn 1200, sydd bellach yn y Llyfrgell Brydeinig (Cotton Vespasian A. xiv). Yn y bedwaredd ganrif ar ddeg troswyd bucheddau Dewi a Beuno i’r Gymraeg, yn Llyfr Ancr Llanddewi Brefi.",
+                  "Dyma’r cyfan o’r llyfr y casglodd y Parchedig William Jenkins Rees, rheithor Casgob yn Sir Faesyfed, hwy ynddo i Gymdeithas Llawysgrifau Cymru yn 1853: un ar hugain o fucheddau a chofnodion, pob un yn ei iaith ei hun, Lladin neu Gymraeg, wrth ochr ei Saesneg ef. Ochr yn ochr â saint Cymru mae tair buchedd a ddarllenai ac a gopïai’r Cymry, rhai Catrin a Margred a seintiau Iwerddon Aeddan o Ferns a Brendan y mordwywr; Bonedd y Saint; hanes Brychan a’i blant niferus; chwe emyn Cymraeg i Gurig ferthyr; a hanes byr y Brythoniaid a’u heglwys.",
+                  "Mae’r bucheddau’n llawn rhyfeddodau: ffynhonnau’n codi lle syrth gwaed sant, bleiddiaid wedi’u troi’n garreg, carw gwyllt wedi’i ddofi gan Illtud. Hwy hefyd yw’r cofnodion hynaf o lawer o eglwysi Cymru ac o’r tiroedd a roddwyd iddynt, gydag enwau brenhinoedd a thystion. Mae gan bob buchedd ei thudalen ei hun, gyda theitlau penodau Rees lle rhoddodd ef hwy. Ar ffôn, mae’r botymau ar frig pob tudalen yn newid rhwng y gwreiddiol a’r Saesneg."],
+         ed=[("Latin", "Lives of the Cambro British Saints, of the fifth and immediate succeeding centuries, from ancient Welsh & Latin MSS. in the British Museum and elsewhere, with English translations and explanatory notes, by the Rev. W. J. Rees (Llandovery: William Rees, for the Welsh MSS. Society, 1853): the Latin lives chiefly from Cotton MS Vespasian A. xiv (British Library)",
+              "Lives of the Cambro British Saints … gan y Parch. W. J. Rees (Llanymddyfri: William Rees, dros Gymdeithas Llawysgrifau Cymru, 1853): y bucheddau Lladin yn bennaf o Lawysgrif Cotton Vespasian A. xiv (y Llyfrgell Brydeinig)"),
+             ("Welsh", "The Welsh lives, pedigrees and hymns, in the same volume (1853), from manuscripts in the British Museum, Jesus College, Oxford, and elsewhere",
+              "Y bucheddau, yr achau a’r emynau Cymraeg, yn yr un gyfrol (1853), o lawysgrifau yn yr Amgueddfa Brydeinig, Coleg Iesu, Rhydychen, ac mewn mannau eraill"),
+             ("English", "W. J. Rees’s translation, in the same volume (1853)",
+              "Cyfieithiad W. J. Rees, yn yr un gyfrol (1853)")]),
 ]
 BY_ID = {b["id"]: b for b in BOOKS}
 
@@ -116,8 +135,8 @@ def words(c):
 FOR_PAGE = {}
 for _b in BOOKS:
     for _c in _b["chapters"]:
-        if _c.get("about"):
-            FOR_PAGE.setdefault(_c["about"], (_b, _c))
+        for _p in ([_c["about"]] if _c.get("about") else []) + _c.get("also", []):
+            FOR_PAGE.setdefault(_p, (_b, _c))
     FOR_PAGE.setdefault(_b["about"], (_b, None))
     for _p in _b.get("also", []):
         FOR_PAGE.setdefault(_p, (_b, None))
@@ -224,9 +243,9 @@ def hub_page():
                   f'<p class="meta">{bi(b["date"], b["dateCy"])} · {bi(f"{n} parts", f"{n} rhan")} · {bi(f"{w:,} words", f"{w:,} o eiriau")}</p>'
                   f'<p>{bi(b["sumEn"], b["sumCy"])}</p></span></a>')
     intro_en = ["Here the old books of Wales are printed in full: not a summary, not a few lines, but every word, the old Welsh beside the old English translation. They come from editions printed long ago, by the scholars of the nineteenth and early twentieth centuries who first set the manuscripts in type, so they are free for everyone to read.",
-                "More books are being added: Brut y Brenhinedd, the chronicle of the kings, the laws of Hywel Dda, the Book of Llandaf and the lives of the saints. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
+                "More books are being added: Brut y Brenhinedd, the chronicle of the kings, the laws of Hywel Dda and the Book of Llandaf. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
     intro_cy = ["Yma argreffir hen lyfrau Cymru yn llawn: nid crynodeb, nid ychydig linellau, ond pob gair, yr hen Gymraeg wrth ochr yr hen gyfieithiad Saesneg. Daw’r testunau o argraffiadau a gyhoeddwyd amser maith yn ôl, gan ysgolheigion y bedwaredd ganrif ar bymtheg a dechrau’r ugeinfed a osododd y llawysgrifau mewn teip gyntaf, felly maent yn rhydd i bawb eu darllen.",
-                "Mae rhagor o lyfrau ar y ffordd: Brut y Brenhinedd, cronicl y brenhinoedd, cyfreithiau Hywel Dda, Llyfr Llandaf a bucheddau’r saint. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
+                "Mae rhagor o lyfrau ar y ffordd: Brut y Brenhinedd, cronicl y brenhinoedd, cyfreithiau Hywel Dda a Llyfr Llandaf. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
     main = (hero("medieval", f'<a href="index.html">{g["SITE"]}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 1050–1600", "tua 1050–1600",
                  "The library: the old books in full", "Y llyfrgell: yr hen lyfrau yn llawn",
                  "The old Welsh books printed whole, the Welsh of the manuscripts beside the old English translations.",
@@ -283,14 +302,14 @@ def chapter_page(b, k):
     lab_en = c.get("labEn") or b.get("labEn") or ("The English of " + b.get("translator", "Lady Charlotte Guest"), "Saesneg " + b.get("translatorCy", "yr Arglwyddes Charlotte Guest"))
     cols = ""
     if cym:
-        cols += f'<div class="lib-col cym" lang="cy"><h2>{bi(*lab_cy)}</h2>{_paras(cym)}</div>'
+        cols += f'<div class="lib-col cym" lang="{c.get("lang", "cy")}"><h2>{bi(*lab_cy)}</h2>{_paras(cym)}</div>'
     if eng:
         cols += f'<div class="lib-col eng" lang="en"><h2>{bi(*lab_en)}</h2>{_paras(eng)}</div>'
     switch = ""
     if cym and eng:
         switch = (f'<div class="lib-switch" role="group" aria-label="Show‖Dangos"><button type="button" data-v="cy" aria-pressed="false">{bi("Welsh", "Cymraeg")}</button>'
                   f'<button type="button" data-v="en" aria-pressed="false">{bi("English", "Saesneg")}</button></div>')
-    about = f'<a class="btn" href="{c["about"]}">{bi("About this tale", "Am y chwedl hon")} →</a> ' if c.get("about") else ""
+    about = f'<a class="btn" href="{c["about"]}">{bi(*b.get("aboutLab", ("About this tale", "Am y chwedl hon")))} →</a> ' if c.get("about") else ""
     note = (f'<p class="byline"><span>{bi(b["en"], b["cy"])} · {bi(f"part {k + 1} of {len(b["chapters"])}", f"rhan {k + 1} o {len(b["chapters"])}")}</span>'
             f'<span>{bi(f"{words(c):,} words", f"{words(c):,} o eiriau")}</span></p>')
     body = (f'<section class="article"><div class="wrap">{note}<p class="l-links">{about}<a class="btn" href="library-{b["id"]}.html">{bi("Contents", "Cynnwys")} →</a></p>'
