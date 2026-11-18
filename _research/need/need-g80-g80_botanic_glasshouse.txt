@@ -1,0 +1,5 @@
+=== SOURCE: https://web.archive.org/web/20160202071553/http://www.gardenofwales.org.uk/wp-content/uploads/2010/04/Great-Glasshouse-Factfile.pdf FAILED No module named 'pypdf'
+
+=== SOURCE: https://web.archive.org/web/20111105124030/http://www.gardenofwales.org.uk/about-2/history-of-the-gardens/ FAILED skipped: web.archive.org keeps failing
+
+=== SOURCE: https://web.archive.org/web/20210124111413/https://eisteddfod.wales/archive/eisteddfod-winners/gold-medal-architecture-winners FAILED skipped: web.archive.org keeps failing

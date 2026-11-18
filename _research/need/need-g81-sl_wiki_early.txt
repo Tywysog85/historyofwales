@@ -1,0 +1,5 @@
+=== SOURCE: https://www.penmorfa.com/Slate/ FAILED <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1010)>
+
+=== SOURCE: https://www.portpenrhyn.co.uk/history.html FAILED The read operation timed out
+
+=== SOURCE: https://quarriesandbeyond.org/articles_and_books/pdf/saturday_magazine_england_9-8-1832.pdf FAILED No module named 'pypdf'

@@ -1,0 +1,39 @@
+=== SOURCE: https://coflein.gov.uk/en/site/303957
+TITLE: English – Coflein
+(opened as https://coflein.gov.uk/en/sites/303957)
+English – Coflein
+Cymraeg
+Accessibility
+Home
+About
+Search
+Galleries
+Map
+Help
+Contact / Order
+Site Record
+Search Results
+Carmarthen Roman Amphitheatre
+Details
+Images
+Related Sites
+Related Archives
+Title Carmarthen Roman Amphitheatre
+NPRN 303957
+Map Reference SN42SW
+Grid Reference SN4194620666
+Unitary (Local) Authority Carmarthenshire
+Old County Carmarthenshire
+Type Of Site AMPHITHEATRE
+Period Roman
+Loading Map
+Description Carmarthen Roman amphitheatre is constructed against a hill. Half is now consolidated and partially reconstructed following excavation.
+Sources: Jones 1969 (Carm. Ant. 5), 2-5 [3-4];
+Little 1971 (Carm. Ant. 7), 58-61.
+Associated with:
+Roman town (Nprn94432).
+J.Wiles 27.08.04
+
+=== SOURCE: https://icarus.umkc.edu/sandbox/perseus/pecs/page.3065.a.php FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
+
+=== SOURCE: https://web.archive.org/web/20130927134721/http://www.discovercarmarthenshire.com/did-you-know/amphitheatre.html FAILED skipped: web.archive.org keeps failing

@@ -1,0 +1,3 @@
+=== SOURCE: https://doi.org/10.1080/00665983.1967.11078309 FAILED HTTP Error 403: Forbidden
+
+=== SOURCE: https://coflein.gov.uk/media/77/614/dca03.pdf FAILED No module named 'pypdf'

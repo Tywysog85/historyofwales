@@ -1,0 +1,3 @@
+=== SOURCE: https://screenandsound.llgc.org.uk/cronfa/title.php?titleno=165 FAILED <urlopen error [Errno 11001] getaddrinfo failed>
+
+=== SOURCE: https://www.llechicymru.info/index.english.htm FAILED <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1010)>
