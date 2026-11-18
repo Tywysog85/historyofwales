@@ -216,6 +216,10 @@ When a fact has no proper source, list `slug | fact` lines in a file on the bran
 - When the OCR is useless (small 1700s chapbooks), read the archive.org page JPGs with the Read tool, one page at a time (1400 px is enough; crop a line with Pillow to tell long s from f by the crossbar). Make a contact sheet of thumbnails first to see where the book starts and ends in a bound volume.
 - Keep the Welsh as printed in a hand file (`tools/library/tairsir_cy.txt`: "## " heads, blank line between stanzas, long s → s, margin Bible refs left out, catchwords/page heads/stanza numbers dropped) and my English in a twin file with the same lines; `tools/library/make_tairsir.py` checks they line up and cuts parts at named heads (`PARTS`). Book label `labEn=("My own English translation", ...)`.
 
+### Sources and a picture through the PC when the cloud is blocked (18 November 2026)
+- biography.wales, archive.org and Commons are blocked from the cloud. Start Remote Control on `D:\Website` with a short brief: save the pages as text and the Commons original into `_work\<job>\`, then stop it and stage the files with the folder tools.
+- Turn the photo into site copies in the cloud with `pid()` and the two `thumbnail()` sizes from `tools/fetch_photos.py`, and add its line to `src/photo_files.json`. Example: Llywelyn Siôn (Laleston church).
+
 ### English books read from the page layout (hOCR) (18 November 2026)
 - `tools/library/make_english2.py <fulltext dir>` rebuilds cymry-of-76, church-of-the-cymry, ecclesiastical-antiquities and gomer from each scan's `_chocr.html.gz` (ABBYY or Tesseract), not the flat `_djvu.txt`: every line has a type size and position, so page heads (page number, or small caps line), footnotes (the bottom run of smaller lines below a gap) and verse (indented, smaller) are dropped or kept by layout. Body size is set per book in `BOOKS`.
 - Chapters: `CH_*` tables (page, opening words → title EN/CY), `HEADS` the book's own "Chapter I." titles; parts of 7k–12k words. Mending: `Mender` (run-together words, en_spell on lower case only, vocab = the other library English books, so runs are the same); `FIX`, `LIE`, `CUTS` (first … last words, or ¶) are all asserted to still match. The script re-runs itself with PYTHONHASHSEED=0 so the speller's ties never change between runs.
@@ -422,6 +426,11 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **Working together**
 
 - How Ifan works, hero and logo spacing, hero words, short opening screen on computers: lines 1427–1434
+
+### Every early inscribed stone: CISP mirror and stone-by-stone photos (18 November 2026)
+- UCL's CISP pages now answer 404; a full copy is at `linkedopenogham.github.io/cisp-recovery/cisp/database/stone/<id>.html` (id = cisp_id lower case, "/" → "_"). Blocked from the cloud: read it on the PC by Remote Control.
+- The gallery (`src/inscribed.py`, `story-inscribed.html`) reads `src/inscribed_stones.tsv` (one line a stone: reading, date, where now, Commons file). Add a photo by filling the Commons columns; only a file whose title, description or category names that stone.
+- Getting a long table off the PC when the folder tools are blocked: have the Remote Control session send it back as message text in chunks under 40,000 characters, then check the line count per group.
 
 ### Videos page and listing YouTube channels (18 November 2026)
 - `videos.html` (/en/videos, /cy/videos) lists films from YouTube channels Ifan chose, from `src/videos.json` (`videos_page()` in `build.py`, blurbs in `VIDEO_BLURBS`). Links only, nothing embedded; stills from `i.ytimg.com`, lazy.

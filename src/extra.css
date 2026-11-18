@@ -288,3 +288,18 @@ a.chip { text-decoration: none; color: inherit }
 /* the words at the top keep clear of a framed picture on the right (it is never wider than 30vw) */
 @media (min-width: 701px) { .era-hero:has(> .hero-art.framed) > .wrap > * { max-width: calc(100% - 30vw - 2.5rem) } }
 .shelf-chips .chip[aria-current] { background: var(--ink); color: var(--night); border-color: var(--ink); font-weight: 700 }
+/* the gallery of every early inscribed stone (src/inscribed.py, story-inscribed.html) */
+.ins-gallery { margin: 1.5rem 0 }
+.ins-key { font-size: .9rem; opacity: .8 }
+.ins-county { margin: 2rem 0 .8rem; font-size: 1.25rem }
+.ins-county small { font-size: .8rem; font-weight: 400; opacity: .75; margin-left: .4rem }
+.ins-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 1rem }
+.ins-stone { border: 1px solid var(--line, rgba(127,127,127,.3)); border-radius: 8px; padding: .6rem; font-size: .88rem; min-width: 0 }
+.ins-stone.ins-ogham { border-left: 4px solid var(--gold) }
+.ins-pic img { width: 100%; height: 13rem; object-fit: cover; border-radius: 6px; display: block; background: rgba(127,127,127,.12) }
+.ins-credit { display: block; font-size: .72rem; opacity: .75; margin-top: .25rem }
+.ins-nopic { display: flex; align-items: center; height: 6rem; padding: .6rem; border-radius: 6px; background: rgba(127,127,127,.1); font-size: .8rem; font-style: italic }
+.ins-stone h4 { margin: .5rem 0 .2rem; font-size: 1rem }
+.ins-num { font-size: .75rem; font-weight: 400; opacity: .7; white-space: nowrap }
+.ins-read { font-family: Georgia, "Times New Roman", serif; letter-spacing: .04em; overflow-wrap: anywhere; margin: .2rem 0 }
+.ins-meta, .ins-now { margin: .15rem 0; opacity: .85 }
