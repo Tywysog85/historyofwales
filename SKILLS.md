@@ -75,6 +75,9 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 
 ---
 
+### Chip rows that stack on phones (18 November 2026)
+The timeline's age chips (`#tl-filter`) stack down the page under 600 px: a one-column grid in the last block of `src/browse.css`, each chip a full-width flex row with the dates pushed right (`margin-left: auto`). Wider screens keep the swipe row. Use the same block for any other chip row Ifan wants stacked.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.
