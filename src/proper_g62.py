@@ -342,3 +342,15 @@ CITES["g62-cadw-llandysul"] = dict(short=("Cadw", "Cadw"), t="Church of St Tysul
     note=("A parish church of the thirteenth to fifteenth centuries by the River Teifi, altered 1829–31 and restored 1873–4; its fine tall west tower is said to be of the thirteenth century, with fifteenth-century details and a rubble barrel vault, rare in Cardiganshire; an inscribed Romano-British stone is reset in the tower, and an ancient cross-inscribed stone found near Coedfoel is built into the Lady Chapel altar; the church is said to have been thatched until 1783. Listed Grade II* in 1964.",
           "Eglwys blwyf o’r drydedd ganrif ar ddeg i’r bymthegfed ger afon Teifi, a newidiwyd 1829–31 a’i hadfer 1873–4; dywedir bod ei thŵr gorllewinol tal, cain, o’r drydedd ganrif ar ddeg, gyda manylion o’r bymthegfed a chladdgell faril o rwbel, peth prin yng Ngheredigion; mae carreg Rufeinig-Brydeinig ag arysgrif wedi’i hailosod yn y tŵr, ac mae hen garreg â chroes arni a gafwyd ger Coedfoel yn rhan o allor Capel Mair; dywedir bod to gwellt ar yr eglwys tan 1783. Rhestrwyd yn Radd II* yn 1964."),
     url="https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?lang=en&id=10574", lang="en")
+
+CITES["g62-mineralsnet-vivianite"] = dict(short=("Minerals.net", "Minerals.net"), t="The mineral vivianite",
+    by=("Minerals.net", "Minerals.net"),
+    note=("Vivianite is a well-known phosphate mineral whose colour comes from its iron, and which darkens on exposure to light; the finest crystals are transparent dark green; it is named in honour of John Henry Vivian (1785–1855).",
+          "Mae vivianite yn fwyn ffosffad adnabyddus y daw ei liw o’r haearn sydd ynddo, ac sy’n tywyllu yn y golau; mae’r crisialau gorau’n wyrdd tywyll tryloyw; fe’i henwir er anrhydedd i John Henry Vivian (1785–1855)."),
+    url="https://www.minerals.net/mineral/vivianite.aspx", lang="en")
+
+CITES["g62-tennyson-idylls"] = dict(short=("Tennyson, Idylls of the King", "Tennyson, Idylls of the King"), t="Idylls of the King: The Coming of Arthur; The Marriage of Geraint; Geraint and Enid",
+    by=("Alfred, Lord Tennyson, Project Gutenberg eBook 610", "Alfred, Arglwydd Tennyson, e-lyfr Project Gutenberg 610"),
+    note=("In The Coming of Arthur the King is married to Guinevere ‘by Dubric the high saint, Chief of the church in Britain’, and ‘holy Dubric spread his hands and spake, “Reign ye, and live and love”’; in The Marriage of Geraint, Geraint and Enid are wedded at Caerleon ‘by the hands of Dubric, the high saint’; in Geraint and Enid, Edyrn says ‘oft I talked with Dubric, the high saint’, who subdued him to gentleness.",
+          "Yn The Coming of Arthur priodir y Brenin â Gwenhwyfar gan ‘Dubric the high saint, Chief of the church in Britain’, a ‘holy Dubric spread his hands and spake, “Reign ye, and live and love”’; yn The Marriage of Geraint priodir Geraint ac Enid yng Nghaerllion ‘by the hands of Dubric, the high saint’; yn Geraint and Enid dywed Edyrn ‘oft I talked with Dubric, the high saint’, a’i dofodd i addfwynder."),
+    url="https://www.gutenberg.org/ebooks/610", lang="en")

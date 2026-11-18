@@ -257,7 +257,7 @@ GROW["llanelwy"] = dict(en=[
     "## Asaph and the coals",
     "Asaph was a son of Sawyl Penuchel. As a boy, it is told, he carried burning coals in his apron without harm. He was made bishop in 573, after the battle of Arfderydd, Llanasa keeps his name, and he died in 596, by tradition on 1 May.[[cite:g63-lbs-asaph,g63-ce-asaph,g24-stasaph-history]]",
     "## Bishop William Morgan",
-    "After his Bible, William Morgan gave the Welsh the Book of Common Prayer in their own tongue in 1599.[[cite:pg-wmorgan-wiki]] He became bishop here in 1601 and died on 10 September 1604, and in 2019 the UK Government’s new building in Cardiff was named Tŷ William Morgan in his honour.[[cite:g74-dwb-wmorgan,g27-govuk-tywm2019]]",
+    "After his Bible, William Morgan gave the Welsh their Book of Common Prayer of 1599, with the help of John Davies.[[cite:g27-gtj-rudimenta]] He became bishop here in 1601 and died on 10 September 1604, and in 2019 the UK Government’s new building in Cardiff was named Tŷ William Morgan in his honour.[[cite:g74-dwb-wmorgan,g27-govuk-tywm2019]]",
     "## The building through time",
     "The choir was probably built about 1239, the central tower was added in 1391 and 1392, and the restoration was completed under Bishop Redman in 1482. The fine canopied stalls, the only ones of their kind left in Wales, may be the work of William Frankelin, and George Gilbert Scott restored the cathedral between 1867 and 1875.[[cite:lp-llanelwy-coflein,g24-cadw-stasaph-cathedral]]",
 ], cy=[
@@ -266,7 +266,7 @@ GROW["llanelwy"] = dict(en=[
     "## Asaff a’r marwor",
     "Roedd Asaff yn fab i Sawyl Penuchel. Yn fachgen, meddir, cariodd farwor llosg yn ei ffedog heb niwed. Fe’i gwnaed yn esgob yn 573, wedi brwydr Arfderydd, mae Llanasa’n cadw ei enw, a bu farw yn 596, yn ôl traddodiad ar 1 Mai.[[cite:g63-lbs-asaph,g63-ce-asaph,g24-stasaph-history]]",
     "## Yr Esgob William Morgan",
-    "Wedi ei Feibl, rhoddodd William Morgan y Llyfr Gweddi Gyffredin i’r Cymry yn eu hiaith eu hunain yn 1599.[[cite:pg-wmorgan-wiki]] Daeth yn esgob yma yn 1601 a bu farw ar 10 Medi 1604, ac yn 2019 enwyd adeilad newydd Llywodraeth y DU yng Nghaerdydd yn Dŷ William Morgan er anrhydedd iddo.[[cite:g74-dwb-wmorgan,g27-govuk-tywm2019]]",
+    "Wedi ei Feibl, rhoddodd William Morgan Lyfr Gweddi Gyffredin 1599 i’r Cymry, gyda help John Davies.[[cite:g27-gtj-rudimenta]] Daeth yn esgob yma yn 1601 a bu farw ar 10 Medi 1604, ac yn 2019 enwyd adeilad newydd Llywodraeth y DU yng Nghaerdydd yn Dŷ William Morgan er anrhydedd iddo.[[cite:g74-dwb-wmorgan,g27-govuk-tywm2019]]",
     "## Yr adeilad dros y canrifoedd",
     "Codwyd y gangell tua 1239 mae’n debyg, ychwanegwyd y tŵr canolog yn 1391 a 1392, a chwblhawyd yr adfer dan yr Esgob Redman yn 1482. Efallai mai gwaith William Frankelin yw’r seddau cysgodlenni gwych, yr unig rai o’u bath sydd ar ôl yng Nghymru, ac adferodd George Gilbert Scott yr eglwys gadeiriol rhwng 1867 a 1875.[[cite:lp-llanelwy-coflein,g24-cadw-stasaph-cathedral]]",
 ])

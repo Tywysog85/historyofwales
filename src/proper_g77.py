@@ -125,3 +125,8 @@ CITES["g77-dwb-tparry"] = dict(short=("Dictionary of Welsh Biography", "Y Bywgra
     note=("Among his works in his Bangor years were a translation of Eliot’s Murder in the Cathedral as Lladd wrth yr allor (1948) and the verse play Llywelyn Fawr (1954), ‘which’, in his own words, ‘is much better as poetry than drama’.",
           "Ymhlith ei weithiau yn ei flynyddoedd ym Mangor roedd cyfieithiad o Murder in the Cathedral Eliot, Lladd wrth yr allor (1948), a’r ddrama fydryddol Llywelyn Fawr (1954), ‘sy’n llawer gwell fel barddoniaeth nag fel drama’, yn ei eiriau ei hun."),
     url="https://biography.wales/article/s6-PARR-THO-1904", lang="en")
+CITES["g77-coxe-striguil"] = dict(short=("Coxe’s Monmouthshire", "Coxe ar Sir Fynwy"), t="An Historical Tour in Monmouthshire, chapter 5: Striguil Castle",
+    by=("William Coxe, An Historical Tour in Monmouthshire (London, 1801), Internet Archive", "William Coxe, An Historical Tour in Monmouthshire (Llundain, 1801), Internet Archive"),
+    note=("Coxe argues against the opinion of Leland and Camden that the small castle of Striguil near Penhow gave its name to Chepstow: that castle was not anciently called Striguil, ‘whereas Chepstow was distinguished at a very early period by that appellation’; the earls of Pembroke were styled of ‘Chepstow, or Striguil’.",
+          "Mae Coxe yn dadlau yn erbyn barn Leland a Camden mai castell bach Striguil ger Penhow a roddodd ei enw i Gas-gwent: ni elwid y castell hwnnw’n Striguil gynt, ‘tra bod Cas-gwent yn cael ei adnabod wrth yr enw hwnnw o gyfnod cynnar iawn’; gelwid ieirll Penfro yn ieirll ‘Chepstow, or Striguil’."),
+    url="https://archive.org/stream/historicaltourin00coxe/historicaltourin00coxe_djvu.txt", lang="en")

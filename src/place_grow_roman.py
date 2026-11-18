@@ -167,14 +167,14 @@ GROW["moridunum"] = dict(en=[
     "## Castle, priory and poems",
     "Henry I founded the castle about 1106. In 1215 Llywelyn the Great took it within five days and razed it, and in 1223 William Marshal took it back; in 1233 the town was granted the right to build a wall. Owain Glyndŵr took the town and its castle in 1403. There were two medieval towns, Old Carmarthen and New Carmarthen, an Anglo-Norman town of the early twelfth century, and a priory and a friary were founded. The Black Book of Carmarthen, written by one scribe before and about 1250 and linked with the Priory of St John the Evangelist and Teulyddog, is one of the earliest manuscripts written only in Welsh, and holds poems in the voice of Myrddin. About 1450 an eisteddfod was held here under Gruffudd ap Nicolas, where Dafydd ab Edmwnd won the silver chair.[[cite:g05-dat-carmarthen,g03-brut-carmarthen,g19-bradley-south,g03-nlw-black,g05-cltexts-myrddin,g20-dwb-gapn]]",
     "## Merlin’s Oak",
-    "An old saying held that Carmarthen would fall if Merlin’s Oak ever came down. When the tree died, it was dug up, and pieces of it are kept in the town museum.[[cite:pg-carmarthen-wiki]]",
+    "An oak tree in Priory Street was said to have been enchanted by Merlin, and the old saying held that when Merlin’s Oak fell, the town would fall with it.[[cite:g73-wo-merlinsoak]]",
 ], cy=[
     "## Y dref hynaf yng Nghymru",
     "Mae Caerfyrddin yn hawlio mai hi yw’r dref hynaf yng Nghymru. Mae ei gwreiddiau yng nghaer Rufeinig Moridunum, a godwyd yn 75 OC, a chafodd cloddio hyd i’w hadeiladau dinesig ac amffitheatr; roedd yn un o ddim ond dwy dref Rufeinig yng Nghymru. Mae Ptolemi’n enwi dwy dref y Demetae: Moridunum, prifddinas y llwyth yn ôl pob tebyg, a Luentinum, wrth fwyngloddiau aur Dolaucothi.[[cite:g03-coflein-carmarthen,g05-dat-carmarthen,g72-rb-demetae]]",
     "## Castell, priordy a cherddi",
     "Sefydlodd Harri I y castell tua 1106. Yn 1215 cipiodd Llywelyn Fawr ef o fewn pum niwrnod a’i fwrw i’r llawr, ac yn 1223 fe’i hadfeddiannwyd gan William Marshal; yn 1233 cafodd y dref yr hawl i godi mur. Cipiodd Owain Glyndŵr y dref a’i chastell yn 1403. Roedd dwy dref ganoloesol, Hen Gaerfyrddin a Chaerfyrddin Newydd, tref Eingl-Normanaidd o ddechrau’r ddeuddegfed ganrif, a sefydlwyd priordy a brodordy. Mae Llyfr Du Caerfyrddin, a ysgrifennwyd gan un copïydd cyn ac oddeutu 1250 ac sy’n gysylltiedig â Phriordy Sant Ioan yr Efengylydd a Theulyddog, yn un o’r llawysgrifau cynharaf a ysgrifennwyd yn Gymraeg yn unig, ac mae’n dal cerddi yn llais Myrddin. Tua 1450 cynhaliwyd eisteddfod yma dan Ruffudd ap Nicolas, lle enillodd Dafydd ab Edmwnd y gadair arian.[[cite:g05-dat-carmarthen,g03-brut-carmarthen,g19-bradley-south,g03-nlw-black,g05-cltexts-myrddin,g20-dwb-gapn]]",
     "## Derwen Myrddin",
-    "Dywedai hen ddywediad y syrthiai Caerfyrddin pe dôi Derwen Myrddin i lawr byth. Pan fu farw’r goeden, fe’i codwyd, a chedwir darnau ohoni yn amgueddfa’r dref.[[cite:pg-carmarthen-wiki]]",
+    "Dywedid bod derwen yn Heol y Prior wedi’i swyno gan Fyrddin, a dywedai’r hen ddywediad y syrthiai’r dref pan syrthiai Derwen Myrddin.[[cite:g73-wo-merlinsoak]]",
 ])
 
 GROW["dinlligwy"] = dict(en=[

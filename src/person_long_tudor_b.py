@@ -80,7 +80,7 @@ CITES["pt-dee-wiki"] = wp("John Dee", "John_Dee",
 
 LONG["john-dee"] = dict(
     en=[
-        "Dr John Dee, grandson of Bedo Ddu of Radnorshire, was one of the most learned men in Europe: mathematician, astronomer, geographer and navigator, adviser and teacher to Queen Elizabeth I. He built the greatest library in England, he taught the captains of the voyages of discovery, and he was the first to speak of a “British Empire”.[[cite:pt-dee-dwb,pt-dee-cy,pt-dee-wiki]]",
+        "Dr John Dee, grandson of Bedo Ddu of Radnorshire, was one of the most learned men in Europe: mathematician, astronomer, geographer and navigator, and adviser to Queen Elizabeth I. He built one of the greatest libraries in Europe, he taught navigation to the merchant adventurers, and he was the first to speak of a “British Empire”.[[cite:pt-dee-dwb,g68-gdn-dee-rcp,g68-rmg-dee]]",
         "|| Born | 13 July 1527, London",
         "|| Family | Of Nant-y-groes, Pilleth, Radnorshire",
         "|| Studied | Cambridge and Louvain",
@@ -94,7 +94,7 @@ LONG["john-dee"] = dict(
         "## A brilliant young scholar",
         "He took his degree at St John’s College, Cambridge, in 1544 or 1545, and in 1546 he was one of the first fellows of the new Trinity College, where a giant mechanical beetle he made for Aristophanes’ play Peace amazed the audience. At Louvain, from 1546 to 1550, he came to know Gemma Frisius and the great map-maker Mercator, whose globes he brought home to Cambridge, and then he lectured on mathematics in Paris with great distinction and success. He turned down lectureships at Paris and, in 1554, at Oxford.[[cite:pt-dee-dwb,g68-rmg-dee]]",
         "## The greatest library in England",
-        "In 1556 Dee laid before Queen Mary a plan to save the old books, manuscripts and records of the kingdom and found a national library. When it was not taken up, he built his own at his house at Mortlake. It held many Welsh volumes, it was as good as the university libraries, and it became the greatest in England, a centre of learning that drew scholars from far and wide.[[cite:pt-dee-wiki,pt-dee-cy]]",
+        "At his house at Mortlake Dee gathered a library of some 4,000 volumes, one of the biggest and most remarkable in Europe, and he seems to have read every book in it, questioning as he went. It was a centre of learning, where he lectured to students and where, it is imagined, the queen herself came to visit. While he was abroad in the 1580s half of it was carried off, and more than a hundred of his books are now kept by the Royal College of Physicians.[[cite:g68-gdn-dee-rcp,g68-rmg-dee]]",
         "## Adviser to the queen",
         "When Elizabeth came to the throne, Dee became her adviser in science and chose the day of her coronation. She called him her philosopher, and he knew her chief ministers, Cecil and Walsingham. Some say that in his letters to the queen he signed himself with the figures 007, and that Ian Fleming took the idea for James Bond from him.[[cite:pt-dee-wiki,pt-dee-cy,pt-dee-dwb]]",
         "## Navigator and the British Empire",
@@ -105,7 +105,7 @@ LONG["john-dee"] = dict(
         "In 1595 the queen made him warden of the college at Manchester, where he served until 1604. He died in December 1608, a man of undoubted skill and learning in mathematics and astronomy.[[cite:pt-dee-dwb]]",
     ],
     cy=[
-        "Roedd Dr John Dee, ŵyr i Bedo Ddu o Sir Faesyfed, yn un o ddynion mwyaf dysgedig Ewrop: mathemategydd, seryddwr, daearyddwr a mordwywr, cynghorydd ac athro i’r Frenhines Elisabeth I. Cododd lyfrgell fwyaf Lloegr, dysgodd gapteiniaid y mordeithiau darganfod, ac ef oedd y cyntaf i sôn am “Ymerodraeth Brydeinig”.[[cite:pt-dee-dwb,pt-dee-cy,pt-dee-wiki]]",
+        "Roedd Dr John Dee, ŵyr i Bedo Ddu o Sir Faesyfed, yn un o ddynion mwyaf dysgedig Ewrop: mathemategydd, seryddwr, daearyddwr a mordwywr, a chynghorydd i’r Frenhines Elisabeth I. Cododd un o lyfrgelloedd mwyaf Ewrop, dysgodd fordwyo i’r anturiaethwyr masnach, ac ef oedd y cyntaf i sôn am “Ymerodraeth Brydeinig”.[[cite:pt-dee-dwb,g68-gdn-dee-rcp,g68-rmg-dee]]",
         "|| Ganed | 13 Gorffennaf 1527, Llundain",
         "|| Ei deulu | O Nant-y-groes, Pilale, Sir Faesyfed",
         "|| Astudiodd | Caergrawnt a Louvain",
@@ -119,7 +119,7 @@ LONG["john-dee"] = dict(
         "## Ysgolhaig ifanc disglair",
         "Graddiodd yng Ngholeg St John, Caergrawnt, yn 1544 neu 1545, ac yn 1546 roedd yn un o gymrodyr cyntaf Coleg newydd y Drindod, lle rhyfeddodd y gynulleidfa at chwilen fecanyddol enfawr a wnaeth ar gyfer drama Aristophanes, Heddwch. Yn Louvain, o 1546 hyd 1550, daeth i adnabod Gemma Frisius a’r mapiwr mawr Mercator, a daeth â’i globau adref i Gaergrawnt, ac yna darlithiodd ar fathemateg ym Mharis gyda bri a llwyddiant mawr. Gwrthododd ddarlithyddiaethau ym Mharis ac, yn 1554, yn Rhydychen.[[cite:pt-dee-dwb,g68-rmg-dee]]",
         "## Llyfrgell fwyaf Lloegr",
-        "Yn 1556 gosododd Dee gerbron y Frenhines Mari gynllun i achub hen lyfrau, llawysgrifau a chofnodion y deyrnas a sefydlu llyfrgell genedlaethol. Pan na dderbyniwyd y cynllun, cododd ei lyfrgell ei hun yn ei dŷ ym Mortlake. Roedd ynddi lawer o gyfrolau Cymraeg, roedd gystal â llyfrgelloedd y prifysgolion, a daeth yn fwyaf Lloegr, yn ganolfan dysg a ddenai ysgolheigion o bell ac agos.[[cite:pt-dee-wiki,pt-dee-cy]]",
+        "Yn ei dŷ ym Mortlake casglodd Dee lyfrgell o ryw 4,000 o gyfrolau, un o’r mwyaf a’r hynotaf yn Ewrop, ac mae’n debyg iddo ddarllen pob llyfr ynddi, gan holi wrth fynd. Roedd yn ganolfan dysg, lle darlithiai i fyfyrwyr ac, yn ôl y dychymyg, lle deuai’r frenhines ei hun i ymweld. Tra oedd dramor yn y 1580au cariwyd hanner y llyfrgell ymaith, a chedwir dros gant o’i lyfrau heddiw gan Goleg Brenhinol y Meddygon.[[cite:g68-gdn-dee-rcp,g68-rmg-dee]]",
         "## Cynghorydd i’r frenhines",
         "Pan ddaeth Elisabeth i’r orsedd, daeth Dee yn gynghorydd gwyddonol iddi a dewisodd ddydd ei choroni. Galwai hi ef yn athronydd iddi, ac adwaenai ei phrif weinidogion, Cecil a Walsingham. Dywed rhai iddo lofnodi ei lythyrau at y frenhines â’r rhifolion 007, ac mai ganddo ef y cafodd Ian Fleming y syniad am James Bond.[[cite:pt-dee-wiki,pt-dee-cy,pt-dee-dwb]]",
         "## Mordwywr a’r Ymerodraeth Brydeinig",

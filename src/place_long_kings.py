@@ -74,7 +74,7 @@ LONG["maenachwyfan"] = dict(
         "## A cross of the coast",
         "For a Christian monument it has Viking roots: its design was shaped by the Norse seafarers who came to this part of Wales. This coast was a border land, the Perfeddwlad, “the middle country”, where some Vikings came from the sea to settle.[[cite:g10-cadw-maenachwyfan,g76-cpat-flint]]",
         "## Pennant’s cross",
-        "Lhuyd first described the cross for the 1695 edition of Camden’s Britannia, and the Flintshire antiquary Thomas Pennant, whose home was close by, brought it to wide notice in his Tours in Wales. It probably still stands where it was first set up, its base stone now sunk beneath the soil.[[cite:lp-maenachwyfan-wiki,lp-maenachwyfan-cy]]",
+        "Thomas Pennant, writing of his own parish of Whiteford in his Tour in Wales, described it as a cross “of an elegant form and sculpture”, twelve feet high, its base let into another stone, with a naked figure holding a spear below its round head and the rest “covered with very beautiful fret-work”. He called it the stone of lamentation, for penances were often finished before such pillars with weeping, and he judged it “evidently a Christian monument”. The annotator of Camden’s Britannia had written of it before him, but would not guess its age.[[cite:g76-pennant-tour]]",
     ],
     cy=[
         "Saif Maen Achwyfan ar ei ben ei hun mewn cae ger Chwitffordd yn Sir y Fflint. Wedi’i cherfio o un bloc o garreg tua mil o flynyddoedd yn ôl a 3.4 metr o uchder, hi yw’r groes olwyn dalaf ym Mhrydain.[[cite:g10-cadw-maenachwyfan,g76-coflein-achwyfan,g76-cadw-sam-fl005,pl-cadw-maenachwyfan]]",
@@ -88,7 +88,7 @@ LONG["maenachwyfan"] = dict(
         "## Croes yr arfordir",
         "I heneb Gristnogol mae ganddi wreiddiau Llychlynnaidd: lluniwyd ei chynllun gan y morwyr o Lychlyn a ddaeth i’r rhan hon o Gymru. Tir y ffin oedd yr arfordir hwn, y Berfeddwlad, lle daeth rhai o’r Llychlynwyr dros y môr i ymsefydlu.[[cite:g10-cadw-maenachwyfan,g76-cpat-flint]]",
         "## Croes Pennant",
-        "Lhuyd a ddisgrifiodd y groes gyntaf i argraffiad 1695 o Britannia Camden, a dygodd hynafiaethydd Sir y Fflint Thomas Pennant, yr oedd ei gartref gerllaw, hi i sylw eang yn ei Tours in Wales. Mae’n debyg ei bod yn dal i sefyll lle y’i codwyd gyntaf, a’i charreg sylfaen bellach wedi suddo dan y pridd.[[cite:lp-maenachwyfan-wiki,lp-maenachwyfan-cy]]",
+        "Disgrifiodd Thomas Pennant hi yn ei Tour in Wales, wrth sôn am ei blwyf ei hun, Chwitffordd: croes “o ffurf a cherfiad cain”, deuddeg troedfedd o uchder, ei sylfaen wedi’i gosod mewn carreg arall, ffigur noeth â gwaywffon yn ei law o dan ei phen crwn, a’r gweddill “wedi’i orchuddio â gwaith plethog hardd iawn”. Galwodd hi’n faen y galar, gan y gorffennid penydiau’n aml o flaen pileri o’r fath gydag wylo, a barnodd ei bod “yn amlwg yn gofeb Gristnogol”. Roedd golygydd Britannia Camden wedi ysgrifennu amdani o’i flaen, heb fentro dyfalu ei hoed.[[cite:g76-pennant-tour]]",
     ],
 )
 
