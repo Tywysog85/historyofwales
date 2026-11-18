@@ -273,7 +273,7 @@ function build(K) {
     // and the two leaves of the gate standing open against the inside of the palisade
     const gxo = Math.cos(SW) * Ro, gzo = Math.sin(SW) * Ro, ry = -SW - Math.PI / 2;
     const px = Math.cos(SW + Math.PI / 2), pz = Math.sin(SW + Math.PI / 2), qx = Math.cos(SW), qz = Math.sin(SW);
-    [[-1, -1], [-1, 1], [1, -1], [1, 1]].forEach(([a, b]) => { const x = gxo + px * a * 2 + qx * b * 1.3, z = gzo + pz * a * 2 + qz * b * 1.3; block(.36, 6.1, .36, M.oak, x, B_Y + 3.05, z); posts.push([x, z, .3]); });
+    [[-1, -1], [-1, 1], [1, -1], [1, 1]].forEach(([a, b]) => { const x = gxo + px * a * 2 + qx * b * 1.3, z = gzo + pz * a * 2 + qz * b * 1.3; const fy = Math.min(B_Y, K.ground(x, z)) - .3; block(.36, B_Y + 6.1 - fy, .36, M.oak, x, (B_Y + 6.1 + fy) / 2, z); posts.push([x, z, .3]); });   // down into the ground (Ifan: the posts stood clear of it)
     [-1, 1].forEach((b) => bblock(4.4, .3, .3, M.oak, gxo + qx * b * 1.3, B_Y + 3.75, gzo + qz * b * 1.3, ry));   // the beams the floor rests on
     for (let k = -3; k <= 3; k++) bblock(.18, .2, 3.0, M.oak, gxo + px * k * .62, B_Y + 4.0, gzo + pz * k * .62, ry);   // the joists
     bblock(4.6, .08, 3.2, M.boards, gxo, B_Y + 4.14, gzo, ry);                                                           // the floor
@@ -282,10 +282,11 @@ function build(K) {
     [-1, 1].forEach((s2) => {   // the gate leaves: boards on ledges and a brace, hung on the jambs, opened inward
       const hx = gxo + px * s2 * 1.8, hz2 = gzo + pz * s2 * 1.8, th = 1.32, dx = -s2 * px * Math.cos(th) - qx * Math.sin(th), dz = -s2 * pz * Math.cos(th) - qz * Math.sin(th);
       const cx = hx + dx * .9, cz = hz2 + dz * .9, lry = -Math.atan2(dz, dx);
-      bblock(1.75, 3.0, .09, M.boards, cx, B_Y + 1.55, cz, lry);
-      [.6, 2.5].forEach((yy) => bblock(1.6, .16, .07, M.oak, cx - dz * .08, B_Y + yy, cz + dx * .08, lry));
-      bblock(1.95, .14, .07, M.oak, cx - dz * .08, B_Y + 1.55, cz + dx * .08, lry, 0, -s2 * .95);
-      block(.26, 3.6, .26, M.oak, hx, B_Y + 1.8, hz2); posts.push([hx, hz2, .2]);   // the jamb
+      const ly = Math.min(B_Y, K.ground(cx, cz), K.ground(hx, hz2)) + .03, lh = B_Y + 3.05 - ly;   // the leaf reaches down to the ground under it
+      bblock(1.75, lh, .09, M.boards, cx, ly + lh / 2, cz, lry);
+      [.25, .85].forEach((f) => bblock(1.6, .16, .07, M.oak, cx - dz * .08, ly + lh * f, cz + dx * .08, lry));
+      bblock(1.95, .14, .07, M.oak, cx - dz * .08, ly + lh / 2, cz + dx * .08, lry, 0, -s2 * .95);
+      const jy = Math.min(B_Y, K.ground(hx, hz2)) - .3; block(.26, B_Y + 3.6 - jy, .26, M.oak, hx, (B_Y + 3.6 + jy) / 2, hz2); posts.push([hx, hz2, .2]);   // the jamb
     });
   }
   // the ranges round the bailey: lodgings, kitchen and bakehouse, stables, each framed and roofed in slate
