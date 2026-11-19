@@ -106,6 +106,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - For a "was it really so?" question, search `cites.S` notes first (Tacitus, Lloyd 1911, Cadw, Coflein, Heneb were all there); add only the few new sources (`rr-*` in `src/againstrome.py`) after a web search. End with an honest section (what goes against the idea) and a "What the evidence says" answer to each question.
 - Two threads writing linked long reads: each puts the other's `story-….html` in `links=` straight away; the build hides it until the other page exists.
 
+### A science long read that backs up a Welsh tradition: where the first Britons came from (19 November 2026)
+- Tell the tradition first in its own voice (Brutus, as on the Arthur pages), then each line of evidence in its own section with the paper's own numbers, then a "How the evidence fits the tradition" section that sets claim beside claim, ending with the one allowed line "Other historians may see it differently."
+- Papers: cite the journal DOI (`fb-*` in `src/firstbritons.py`), checked by web search of the abstract and the university's news page. Where the paper uses "Celtic", write "the language of the Britons".
+- Gutenberg, LacusCurtius and Fordham are blocked from the cloud: tell an old author's words in your own words with the chapter, and quote only what is already on the site or checked word for word.
+
 ### Google Search Console warnings (19 November 2026)
 - Never mark a past happening as schema.org `Event`, even nested in `about`: Google treats Events as things to attend and asks for startDate, organizer etc. Battle pages now use `about: Thing` plus `contentLocation` (src/battlepages.py).
 - To check the sitemap: pull every `<loc>` from the live sitemap-*.xml files and `curl -I` them with `xargs -P 16`; all should be 200. Do the same for the 301 targets in `_site/_redirects` (skip `:slug` lines).

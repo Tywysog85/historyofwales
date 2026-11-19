@@ -887,6 +887,11 @@ EXTRA[_SUNSP.TOP] = _SUNSP.TOP_CREDIT
 PAGE["story-sun-stones.html"] = "c:" + _SUNSP.TOP + "@50% 50%"
 for _fig in _SUNSP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import firstbritons as _FBRP
+EXTRA[_FBRP.TOP] = _FBRP.TOP_CREDIT
+PAGE["story-first-britons.html"] = "c:" + _FBRP.TOP + "@50% 50%"
+for _fig in _FBRP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 import againstrome as _AGRP
 EXTRA[_AGRP.TOP] = _AGRP.TOP_CREDIT
 PAGE["story-wales-against-rome.html"] = "c:" + _AGRP.TOP + "@50% 50%"

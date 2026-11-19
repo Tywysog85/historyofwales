@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Where the first Britons came from: the evidence of the ground and the story of Brutus", "O ble y daeth y Brythoniaid cyntaf: tystiolaeth y tir a stori Brutus",
+     "A new long read: Welsh tradition holds that the Britons came from Troy by way of Gaul in the days of Brutus. Ancient DNA tells of farmers from Anatolia, the Beaker people from beyond the Black Sea and a great crossing from Gaul around 1000 BC, and British tin reached the Mediterranean in the age of Troy.",
+     "Erthygl newydd: mae traddodiad Cymru yn dal i’r Brythoniaid ddod o Gaerdroea drwy Âl yn nyddiau Brutus. Mae DNA hynafol yn sôn am ffermwyr o Anatolia, pobl y Bicer o’r tu hwnt i’r Môr Du a chroesiad mawr o Âl tua 1000 CC, a chyrhaeddodd tun Prydain Fôr y Canoldir yn oes Caerdroea.",
+     "story-first-britons.html"),
     ("2026-11-19", "Wales against Rome: thirty years of war, and a lighter hold than you might think", "Cymru yn erbyn Rhufain: deng mlynedd ar hugain o ryfel, a gafael ysgafnach nag y tybiwch",
      "A new long read: Rome took the lowlands of Britain in four years and needed more than thirty for Wales. The Silures who wore out a governor, the Ordovices, Môn attacked twice, and how lightly Rome held most of Wales, with only two towns, few villas and forts emptied within two generations.",
      "Erthygl newydd: cipiodd Rhufain iseldiroedd Prydain mewn pedair blynedd ac roedd angen mwy na deng mlynedd ar hugain arni i gipio Cymru. Y Silwriaid a lethodd lywodraethwr, yr Ordoficiaid, Môn dan ymosodiad ddwywaith, a pha mor ysgafn y daliodd Rhufain y rhan fwyaf o Gymru, gyda dim ond dwy dref, ychydig filâu a chaerau a wagiwyd o fewn dwy genhedlaeth.",
