@@ -1111,6 +1111,8 @@ from civilwar import CITES as _CWC  # noqa: E402  (The Civil War in Wales, src/c
 S.update(_CWC)
 from peace import CITES as _PEACEC  # noqa: E402  (The voice of Wales for peace, src/peace.py)
 S.update(_PEACEC)
+from sunstones import CITES as _SUNSC  # noqa: E402  (Built to the sun, src/sunstones.py)
+S.update(_SUNSC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
 S.update(_LTRSC)
 from blackox import CITES as _BOXC  # noqa: E402  (The Black Ox Bank, src/blackox.py)

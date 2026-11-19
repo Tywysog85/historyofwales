@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Built to the sun: the stones and tombs of Wales that face the solstice", "Wedi’u codi at yr haul: meini a beddrodau Cymru sy’n wynebu’r heuldro",
+     "A new long read: Bryn Celli Ddu on Ynys Môn, built five thousand years ago so that the midsummer sunrise shines into its chamber; the Preseli bluestones of Stonehenge; Waun Mawn, Bedd Arthur and Gors Fawr; and Iolo Morganwg’s midsummer Gorsedd of 1792.",
+     "Erthygl newydd: Bryn Celli Ddu ar Ynys Môn, a godwyd bum mil o flynyddoedd yn ôl fel bod codiad haul canol haf yn tywynnu i’w siambr; cerrig gleision y Preseli yng Nghôr y Cewri; Waun Mawn, Bedd Arthur a Gors Fawr; a Gorsedd ganol haf Iolo Morganwg yn 1792.",
+     "story-sun-stones.html"),
     ("2026-11-19", "The voice of Wales for peace, 1848–1938", "Llais Cymru dros heddwch, 1848–1938",
      "A new long read: Henry Richard of Tregaron, the Apostle of Peace; the world’s first department of international politics at Aberystwyth; the children’s Message of Peace and Goodwill; the 390,296 women who signed for peace; and the Temple of Peace, opened by a mother from Dowlais.",
      "Erthygl newydd: Henry Richard o Dregaron, Apostol Heddwch; adran gwleidyddiaeth ryngwladol gyntaf y byd yn Aberystwyth; Neges Heddwch ac Ewyllys Da y plant; y 390,296 o fenywod a lofnododd dros heddwch; a’r Deml Heddwch, a agorwyd gan fam o Ddowlais.",
