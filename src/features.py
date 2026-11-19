@@ -442,6 +442,7 @@ import slate as _SLT  # How Welsh Slate Roofed the World – and Why Bethesda Wa
 import copper as _CU  # The Copper Kingdom: Anglesey’s red mountain and the furnaces of Swansea (src/copper.py)
 import copperopolis as _CPO  # Copperopolis: wealth, smoke and the wider world (src/copperopolis.py)
 import wool as _WOOL  # Wool, flannel and the looms of Wales (src/wool.py)
+import ww2 as _WW2  # Wales at War, 1939–1945 and The Blitz on Wales (src/ww2.py)
 import iron as _IRON  # Iron and tinplate (src/iron.py)
 import letters as _LTRS  # The lost letters of Welsh (src/letters.py)
 import blackox as _BOX  # The Black Ox Bank and the Black Sheep Bank (src/blackox.py)
@@ -461,7 +462,7 @@ import eisteddfod as _EIS  # The Eisteddfod: from Cardigan Castle to the Nationa
 import coins as _CNS  # Coins found in Wales: the gold of the Britons, Hywel’s penny and the princes’ mints (src/coins.py)
 import welshrevival as _WRV  # Yma o Hyd: how the Welsh language came back (src/welshrevival.py)
 import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _IRON.STORY, _BOX.STORY] + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY]
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _BOX.STORY, _IRON.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY]
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):
@@ -522,3 +523,7 @@ for _s in STORIES:  # the lost letters long read (src/letters.py), linked from t
 for _s in STORIES:  # the coins long read (src/coins.py), linked from Hywel Dda, Caradog, Macsen and the silver mines
     if _s["id"] in ("hywel", "caradog", "macsen", "silver-and-lead"):
         _s["links"] = _s.get("links", []) + [("story-coins.html", "Coins found in Wales: the gold of the Britons, Hywel’s penny and the princes’ mints", "Darnau arian a gafwyd yng Nghymru: aur y Brythoniaid, ceiniog Hywel a bathdai’r tywysogion")]
+
+for _s in STORIES:  # the Wales at War long reads (src/ww2.py), linked from Epynt and the twentieth-century long reads
+    if _s["id"] in ("epynt", "welsh-not", "language"):
+        _s["links"] = _s.get("links", []) + [("story-wales-at-war.html", "Wales at War, 1939–1945", "Cymru yn y Rhyfel, 1939–1945")]

@@ -173,6 +173,11 @@ The timeline's age chips (`#tl-filter`) stack down the page under 600 px: a one-
 - Digital Bodleian, BL (bl.digirati.io) and Parker (purl.stanford.edu) manifests work the same way. Always look at the image to confirm the text. Results: `_research/msimages/index.json`.
 - On the site: web-sized copies in `src/static/manuscripts/<id>-N.webp`, details in `src/ms_images.json`; `src/ms_images.py` adds a "The manuscript" section to the text page (not `src/manuscripts.py`, which is the manuscripts section).
 
+### Wales at War: a draft "topic hub" built as a long read (19 November 2026)
+- Ifan's AI blueprint asked for a hub at /en/topics/second-world-war; topic guides here are gathered automatically (`src/ref_topics.py`), so the hub is a long read (`src/ww2.py`, `ww2_en.py`, `ww2_cy.py`, two stories in one file, corrections at the top) and the War topic links it (`reads=` plus one intro line).
+- Facts from bbc.co.uk, coflein, swansea.gov.uk, llandaffcathedral.org.uk can't be fetched from the cloud, but WebSearch with `allowed_domains` reads them; figures found only on Wikipedia-type pages were left out.
+- A story id in `RELATED` must be a real long read (there is no "modern" story).
+
 ### Lost letters: sources the cloud can't reach, without staging (19 November 2026)
 - Long read `src/letters.py` (+ `_en`, `_cy`), sources listed at the top. library.wales now sits behind a bot check: the PC session opened the pages in its in-app browser and saved the text.
 - When `device_stage_files` is blocked, the PC session puts the `.txt` files on the thread's `claude/` branch from a temporary `git worktree` (never touching the main checkout), and the cloud fetches the branch; delete the `_research/` folder before merging.
