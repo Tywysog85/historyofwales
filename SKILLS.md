@@ -69,7 +69,7 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 
 ### Listen audio host (19 November 2026)
 - Since GitHub flagged the account (18 Nov) the repo and its releases are hidden from the public, so the Worker route broke ("the sound could not be loaded" everywhere). Audio now lives in Cloudflare Pages project `historyofwales-audio` as `<release>/<file>`; `src/listen.py` AUDIO_HOST is the default LISTEN_URL.
-- Upload from the PC: `python tools/audio_host.py _work/audio` (downloads only new files, using Git's sign-in; releases are found by tag, as the release list comes back empty) then `npx wrangler pages deploy _work/audio --project-name historyofwales-audio --branch main`. Do this after every recording run.
+- Upload from the PC: `python tools/audio_host.py _work/audio` (downloads only new files, using Git's sign-in; releases are found by tag, as the release list comes back empty) then `npx wrangler pages deploy _work/audio --project-name historyofwales-audio --branch main`. Do this after every recording run. (Creating the project needed `wrangler pages project create historyofwales-audio --production-branch main --force` once: wrangler 4.150 otherwise makes a Workers project.)
 - If a sound file still fails, listen.js hides the Listen box and buttons instead of showing an error.
 - Weekly recording is now Mondays 10 AM UK (listen.yml) and waits while `wait_for_5min` is true in tools/listen_request.json (Ifan: no new audio until every page is a 5-minute read). Actions is off while the account is flagged, so it may need to run on the PC instead.
 
