@@ -320,7 +320,8 @@ def year_label(ev, cy=False):
         return f"{pre}{abs(y):,} {'CC' if cy else 'BC'}"
     if y < 1000:
         return f"{pre}{y} OC" if cy else f"{pre}AD {y}"   # "AD 560", as the pages write it (Ifan, 19 Nov 2026); Welsh keeps "560 OC"
-    return f"{pre}{y}" + (f"–{end}" if end else "")
+    rng = f"{y}" + (f"–{end}" if end else "")
+    return f"{pre}{rng}" if cy else f"{pre}AD {rng}"   # every English year AD too: "AD 1282" (Ifan, 19 Nov 2026: "Ad on later too"); Welsh writes 1282 plain
 
 
 def src(s):
