@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The Black Ox Bank, and David Jones of Llandovery", "Banc yr Eidion Du, a David Jones o Lanymddyfri",
+     "A new long read on Banc yr Eidion Du, the drovers’ bank that David Jones opened in the back of the King’s Head at Llandovery in 1799: its black ox notes, trusted in west Wales above the Bank of England, its grandsons and its branches, the ox still on the cheques after Lloyds, and its cousin the Black Sheep Bank of Aberystwyth and Tregaron, whose notes were counted in sheep. With a new page on David Jones himself.",
+     "Darlleniad hir newydd am Fanc yr Eidion Du, banc y porthmyn a agorodd David Jones yng nghefn y King’s Head yn Llanymddyfri yn 1799: ei bapurau â’r eidion du, yr ymddiriedai gorllewin Cymru ynddynt yn fwy na Banc Lloegr, ei wyrion a’i ganghennau, yr eidion ar y sieciau o hyd wedi dyfodiad Lloyds, a’i gefnder Banc y Ddafad Ddu yn Aberystwyth a Thregaron, y cyfrifid ei bapurau mewn defaid. Gyda thudalen newydd ar David Jones ei hun.",
+     "story-black-ox-bank.html"),
     ("2026-11-19", "Iron and tinplate", "Haearn a thunplat",
      "A new long read on Welsh iron and tinplate: Hanbury’s rolling mill and the first tinplate at Pontypool, the four great works of Merthyr, Trevithick’s first railway journey, the Rising of 1831 and Dic Penderyn, Dowlais steel and Tinopolis, and the McKinley tariff of 1890. With new pages on Richard Crawshay, John Hanbury, Cyfarthfa Castle, the Dowlais ironworks and the Kidwelly tinplate works.",
      "Darlleniad hir newydd am haearn a thunplat Cymru: melin rolio Hanbury a’r tunplat cyntaf ym Mhont-y-pŵl, pedwar gwaith mawr Merthyr, taith reilffordd gyntaf Trevithick, Gwrthryfel 1831 a Dic Penderyn, dur Dowlais a Thre’r Sosban, a thariff McKinley 1890. Gyda thudalennau newydd ar Richard Crawshay, John Hanbury, Castell Cyfarthfa, gwaith haearn Dowlais a gwaith tunplat Cydweli.",

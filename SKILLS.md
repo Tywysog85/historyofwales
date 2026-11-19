@@ -178,6 +178,10 @@ The timeline's age chips (`#tl-filter`) stack down the page under 600 px: a one-
 - When `device_stage_files` is blocked, the PC session puts the `.txt` files on the thread's `claude/` branch from a temporary `git worktree` (never touching the main checkout), and the cloud fetches the branch; delete the `_research/` folder before merging.
 - Old Welsh letters can be typed in Unicode: Ỻ ỻ (Middle Welsh ll), Ỽ ỽ (Middle Welsh v), đ.
 
+### Black Ox Bank: journals without text, and research files pushed from the PC (19 November 2026)
+- Welsh Journals pages with no text layer: the PC reads the page images through the National Library's IIIF service (`iiif.llyfrgell.cymru/manifests/2.0/<issue id>/manifest.json`, then `iiif.llyfrgell.cymru/iiif/<image id>/full/1500,/0/default.jpg`). Archives Hub, the British Museum and the Wayback Machine block scripts on the PC but open in its in-app browser.
+- When this thread can't stage PC files, the PC pushes them from a throwaway clone in `_work\` to `_research/<job>/` on the `claude/` branch (main copy untouched); remove before merging. Long read `src/blackox.py`; person page `person_long_industrial_l.py`.
+
 ### Iron and tinplate: checking a draft's map pins and "places to visit" (19 November 2026)
 - Same pattern as wool (`src/iron.py`, `iron_en.py`, `iron_cy.py`, corrections at the top; new pages in `person_long_industrial_k.py`, `place_long_industrial_f.py`, `event_long_industrial_g.py`).
 - Check a draft's coordinates with WebSearch ("<site> latitude longitude"; Cadw listings give exact points): two of four pins were 0.5–1 km off. Check every "place to visit" is open now (Kidwelly museum closed in 2017).

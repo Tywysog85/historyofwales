@@ -53,6 +53,7 @@ CY_NAMES = {
     "story-wool-and-the-looms": "gwlan-gwlanen-a-r-gwyddiau",
     "story-iron-and-tinplate": "haearn-a-thunplat",
     "story-lost-letters": "llythrennau-coll-y-gymraeg",
+    "story-black-ox-bank": "banc-yr-eidion-du",
     "story-coins": "hen-ddarnau-arian",
     "story-rebecca-riots": "helyntion-beca",
     "story-eisteddfod": "eisteddfod",

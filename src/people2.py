@@ -32,6 +32,8 @@ import drowned as _DRVPE
 ALL = ALL + _DRVPE.PEOPLE  # James Mansergh and Meic Stephens (src/drowned.py)
 import wool as _WOOLPE
 ALL = ALL + _WOOLPE.PEOPLE  # J. Geraint Jenkins (src/wool.py)
+import blackox as _BOXPE
+ALL = ALL + _BOXPE.PEOPLE  # David Jones of Llandovery (src/blackox.py)
 import iron as _IRONPE
 ALL = ALL + _IRONPE.PEOPLE  # Richard Crawshay, John Hanbury (src/iron.py)
 import figures as _FIG
