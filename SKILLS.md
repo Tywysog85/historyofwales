@@ -444,7 +444,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Joining places up, and Welsh dates (17 November 2026): lines 1343–1348
 - A page for every battle (17 November 2026): lines 1349–1359
 - Browse everything, A to Z (17 November 2026): lines 1360–1367
-- Phones: a bar along the bottom and a shorter Menu (17 November 2026): lines 1368–1373
+- Phones: a bar along the bottom and a shorter Menu (17 November 2026): lines 1368–1373 (since 19 Nov every Menu group starts open on phones too; the `mg-keep` folding was removed)
 - A smarter page not found (17 November 2026): lines 1374–1380
 - The third site audit: On this day, in-page links, a lighter dragon and books page (17 November 2026): lines 1381–1389
 - The library: the old books in full, Welsh beside English (17 November 2026): lines 1390–1405
