@@ -129,6 +129,8 @@ import sunstones as SUNS  # noqa: E402  (Built to the sun: its reading list)
 REF.REFS.update(SUNS.REFS)
 import againstrome as AGR  # noqa: E402  (Wales against Rome: its reading list)
 REF.REFS.update(AGR.REFS)
+import firstbritons as FBR  # noqa: E402  (Where the first Britons came from: its reading list)
+REF.REFS.update(FBR.REFS)
 import worldchangers as WCH  # noqa: E402  (Welsh people who changed the world: its reading list)
 REF.REFS.update(WCH.REFS)
 import letters as LTRS  # noqa: E402  (The lost letters of Welsh: its reading list)
@@ -1944,7 +1946,7 @@ def page_refs(path):
 # ---------- the Bookshelf (bookshelf.html): every work from every reading list, gathered and grouped ----------
 SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes; the first section to claim a work keeps it)
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10"]),
-    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "caradog", "macsen", "hillforts", "wales-against-rome", "crymych-fort"]),
+    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "first-britons", "caradog", "macsen", "hillforts", "wales-against-rome", "crymych-fort"]),
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith"]),

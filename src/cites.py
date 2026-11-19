@@ -1115,6 +1115,8 @@ from sunstones import CITES as _SUNSC  # noqa: E402  (Built to the sun, src/suns
 S.update(_SUNSC)
 from againstrome import CITES as _AGRC  # noqa: E402  (Wales against Rome, src/againstrome.py)
 S.update(_AGRC)
+from firstbritons import CITES as _FBRC  # noqa: E402  (Where the first Britons came from, src/firstbritons.py)
+S.update(_FBRC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
 S.update(_LTRSC)
 from crymychfort import CITES as _CRYFC  # noqa: E402  (The Roman fort near Crymych, src/crymychfort.py)
