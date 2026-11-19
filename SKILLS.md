@@ -67,6 +67,10 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Buttons readers can't miss; Show all / Clear all chips (19 November 2026)
+- Map page: "Plan a day out" is a filled red bar (`.near-plan`, src/map_section.html, v6.css) right under the town search. `nearPlan()` in src/app.js sets its link to `visit.html?from=<town>` (or `?from=@lat,lon` for Use my location); Clear resets it.
+- Sites and castles maps: "Show all" / "Clear all" (`.cm-all`, src/refpages.py, build.py, castles.js) so a reader can clear everything, then tap one kind.
+
 ### Book lists grouped by kind, oldest first (19 November 2026)
 - `src/bookorder.py`: `year_of(date line)` reads the first year or century ("c. 1250", "13th century", "1470s"); `oldest_first(list, key)` sorts by it.
 - Library: each book sits in a group in `SHELVES` (src/library.py); a book not named there goes in "Later books". `YEAR` fixes a book whose date line has no usable year. Prev/next follow the same order.

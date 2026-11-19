@@ -291,7 +291,7 @@
     var s = findStart(st.from);
     if (!s) {
       err.hidden = false;
-      err.textContent = T("We could not find “" + st.from + "”. Try a nearby town, or use your location.", "Methwyd dod o hyd i “" + st.from + "”. Rhowch gynnig ar dref gerllaw, neu defnyddiwch eich lleoliad.");
+      err.textContent = T("I could not find “" + st.from + "”. Try a nearby town, or use your location.", "Methwyd dod o hyd i “" + st.from + "”. Rhowch gynnig ar dref gerllaw, neu defnyddiwch eich lleoliad.");
       outEl.innerHTML = "";
       return;
     }

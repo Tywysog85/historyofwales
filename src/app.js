@@ -1233,6 +1233,18 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     you.setAttribute("transform", "translate(" + xy[0].toFixed(1) + " " + xy[1].toFixed(1) + ")");
     you.innerHTML = '<circle r="9"/><circle class="in" r="3.5"/><text x="0" y="-15" text-anchor="middle">' + esc(T("You", "Chi")) + "</text>";
   }
+  /* the big "Plan a day out" button starts the planner from the town typed, or from the reader's location */
+  function nearPlan(from, name) {
+    var a = document.getElementById("near-plan"); if (!a) return;
+    a.setAttribute("href", (a.getAttribute("href") || "visit.html").split("?")[0] + (from ? "?from=" + encodeURIComponent(from) : ""));
+    var sub = document.getElementById("near-plan-sub");
+    if (sub && !sub.dataset.orig) sub.dataset.orig = sub.innerHTML;
+    if (sub && from) sub.textContent = T("Starting from " + name + ": the best order, drive times and a map to print", "Man cychwyn: " + name + ". Y drefn orau, amseroedd gyrru a map i’w argraffu");
+  }
+  function nearPlanReset() {
+    var a = document.getElementById("near-plan"), sub = document.getElementById("near-plan-sub"); if (!a) return;
+    a.setAttribute("href", a.getAttribute("href").split("?")[0]); if (sub && sub.dataset.orig) sub.innerHTML = sub.dataset.orig;
+  }
   function nearFound(at) { nearAt = at; nearN = NEAR_STEP; var r = nearRows(); if (r.length) selectPlace(r[0][1].id); renderNear(); }
   if (document.getElementById("near-form")) {
     $("#near-form").addEventListener("submit", function (ev) {
@@ -1241,6 +1253,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (!t) { nearAt = null; renderNear(); $("#near-msg").textContent = T("Sorry, I don’t know that town yet. Try a nearby larger town.", "Mae’n ddrwg gen i, dw i ddim yn adnabod y dref honno eto. Rhowch gynnig ar dref fwy gerllaw."); return; }
       $("#near-in").blur();  /* phones: put the keyboard away so the list shows */
       nearFound({ lat: t[2], lon: t[3], name: T(t[0], t[1]) });
+      nearPlan(t[0], T(t[0], t[1]));
     });
     $("#near-geo").onclick = function () {
       var msg = $("#near-msg");
@@ -1250,12 +1263,13 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         var la = pos.coords.latitude, lo = pos.coords.longitude, out = la < 51.2 || la > 53.6 || lo < -5.8 || lo > -2.5;
         if (out) { la = Math.min(53.45, Math.max(51.38, la)); lo = Math.min(-2.75, Math.max(-5.3, lo)); }
         nearFound({ lat: la, lon: lo, name: T("you", "chi") });
+        nearPlan("@" + la.toFixed(4) + "," + lo.toFixed(4), T("where you are", "eich lleoliad chi"));
         if (out) msg.textContent = T("You seem to be outside Wales, so here is the nearest corner of it.", "Mae’n ymddangos eich bod y tu allan i Gymru, felly dyma’r gornel agosaf ati.");
       }, function () { msg.textContent = T("Location wasn’t shared. Type your town instead.", "Ni rannwyd eich lleoliad. Teipiwch eich tref yn lle hynny."); }, { timeout: 10000, maximumAge: 600000 });
     };
     $("#near-browse").onclick = function () { nearOpen = true; nearN = NEAR_STEP; renderNear(); var f = $("#near-list .near-go"); if (f) f.focus(); };
     $("#near-more").onclick = function () { var n = nearN; nearN += NEAR_STEP * 2; renderNear(); var f = $$("#near-list .near-go")[n]; if (f) f.focus(); };
-    $("#near-hide").onclick = function () { nearOpen = false; nearAt = null; nearN = NEAR_STEP; $("#near-msg").textContent = ""; $("#near-in").value = ""; renderNear(); $("#near-browse").focus(); };
+    $("#near-hide").onclick = function () { nearPlanReset(); nearOpen = false; nearAt = null; nearN = NEAR_STEP; $("#near-msg").textContent = ""; $("#near-in").value = ""; renderNear(); $("#near-browse").focus(); };
     /* choosing from the list lights the pin, opens its card, and on phones brings the map into view */
     $("#near-list").addEventListener("click", function (ev) {
       var b = ev.target.closest(".near-go"); if (!b) return;

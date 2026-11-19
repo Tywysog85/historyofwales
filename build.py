@@ -5585,6 +5585,7 @@ def castles_page():
             f'<ul id="cm-res" class="cm-res" role="listbox" hidden></ul></div>'
             f'<div class="cm-btns"><button type="button" class="btn" id="cm-near">{bi("Castles near me", "Cestyll yn agos ataf")}</button>'
             f'<button type="button" class="btn ghost" id="cm-rand">{bi("Surprise me", "Synnwch fi")}</button></div>'
+            f'<div class="cm-all"><button type="button" class="btn ghost" data-all="1">{bi("Show all", "Dangos y cyfan")}</button><button type="button" class="btn ghost" data-all="0">{bi("Clear all", "Clirio’r cyfan")}</button><span class="muted">{bi("Clear all, then tap one kind to see only that", "Cliriwch y cyfan, yna tapiwch un math i weld hwnnw’n unig")}</span></div>'
             f'<div class="cm-chips" role="group" aria-label="Who built them‖Pwy a’u cododd">{chips}</div></div>')
     mapbox = (f'<div class="cm-wrap">{tool}<div class="cm-map" id="cm-map" tabindex="0" aria-label="Map of the castles of Wales‖Map o gestyll Cymru">'
               f'<noscript><p>{bi("The map needs JavaScript. Every castle is listed below.", "Mae angen JavaScript ar y map. Rhestrir pob castell isod.")}</p></noscript>'
