@@ -129,6 +129,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - `tools/court3d.src.js` gives every court `K.well`, `K.cart`, `K.doorLeaves` (hung on a face, arched or square, open 0–1), `K.river` (flowing water, wet banks, stones, reeds) and `K.armsHanging` (true arms on a folded cloth: `gwynedd`, `deheubarth`, `powys` = Powys Fadog, argent a lion sable). Use these, not flat panels.
 - A hanging's `ry` must face into the room: if its folds show as thin stripes it faces the wall. Check doors and leaves stand on the ground with `shoot.js`-style views before going live.
 
+### 3D tour pictures always match the 3D (19 November 2026)
+- Ifan's rule: whenever a court's 3D changes, retake its stop pictures. Build once, serve `_site` (`python3 -m http.server 8765 -d _site`), then `node tools/court_stills.js http://localhost:8765 <ids>` (aber aberffraw dinefwr dolwyddelan glyndyfrdwy sycharth llys; none = all). It shoots every stop from the live 3D, writes the webp files and records the 3D's fingerprint in `tools/court_stills.json`.
+- `build.py` stops at the end if a court's bundle (`src/static/court-<id>.js`, `llys3d.js`) no longer matches that record. About 2 minutes a stop on the cloud computer (software 3D): run it in the background. Llys Rhosyr's `JS_V` is raised by the script.
+- Pictures made in Blender instead: `node tools/court_stills.js --stamp <ids>`. Posters (aerial overviews) are kept.
+
 ### Photo-real courts in Blender (18 November 2026)
 - Each court stop also has a 360° picture rendered in Blender Cycles (`src/static/court/pano/<id>-<stop>.webp`); the court page shows "See it as in real life (360°)" once every stop has one. Scripts in `tools/blender/`.
 - Export: bundle `tools/blender/glb.src.js` (court path swapped in) to `_site/court-<id>.js`, then `node tools/blender/export_court.js <page url> <out> <stops>` writes `<out>.glb` + `.cams.json`; `python3 tools/blender/fix_glb.py` fixes NaN rotations. Put the normal bundle back after.

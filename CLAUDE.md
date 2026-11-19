@@ -38,6 +38,7 @@ Every thread costs Ifan usage, so work lean:
 - Never cite Wikipedia. Real picture on every page. Sources beside claims and a reference list on every content page.
 - Editorial rules are in `EDITORIAL.md` and must always be kept, including: nothing negative about figures of Welsh history; never call the Welsh "Celts"; King Arthur is never called myth or legend; evidence labels are only "early chronicle", "archaeology", "recorded"; the site speaks as "I", not "we".
 - No emails Ifan doesn't need: every workflow job has `continue-on-error: true`, except the three that open one issue for him on a real failure (`SKILLS.md`, "Emails from GitHub").
+- Whenever a 3D court tour changes, retake its stop pictures with `tools/court_stills.js` (the build stops otherwise).
 - Listen audio is recorded at most once a week.
 - Close (resolve) every thread as soon as its work is finished.
 
