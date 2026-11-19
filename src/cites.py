@@ -1109,6 +1109,8 @@ from lawsacts import CITES as _LWAC  # noqa: E402  (Law and union: the Laws in W
 S.update(_LWAC)
 from civilwar import CITES as _CWC  # noqa: E402  (The Civil War in Wales, src/civilwar.py)
 S.update(_CWC)
+from peace import CITES as _PEACEC  # noqa: E402  (The voice of Wales for peace, src/peace.py)
+S.update(_PEACEC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
 S.update(_LTRSC)
 from blackox import CITES as _BOXC  # noqa: E402  (The Black Ox Bank, src/blackox.py)
