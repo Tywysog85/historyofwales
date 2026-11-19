@@ -36,6 +36,8 @@ import blackox as _BOXPE
 ALL = ALL + _BOXPE.PEOPLE  # David Jones of Llandovery (src/blackox.py)
 import iron as _IRONPE
 ALL = ALL + _IRONPE.PEOPLE  # Richard Crawshay, John Hanbury (src/iron.py)
+import ww2 as _WW2PE
+ALL = ALL + _WW2PE.PEOPLE  # Lynette Roberts (src/ww2.py)
 import figures as _FIG
 ALL = ALL + _FIG.PEOPLE  # major figures found missing in the November 2026 audit (src/figures.py)
 import saintpages as _SPG

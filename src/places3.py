@@ -1892,3 +1892,10 @@ LINKS["plasmawr"] = [("story-gentry-houses.html", "Plas and manor: Plas Mawr, Gw
 LINKS["conwy"] = [("story-gentry-houses.html", "Plas Mawr, Robert Wynn’s great house inside the walls", "Plas Mawr, tŷ mawr Robert Wynn y tu mewn i’r muriau")] + LINKS.get("conwy", [])
 LINKS["pennantmelangell"] = [("story-old-churches.html", "The shrine of Melangell and the old churches of Wales", "Creirfa Melangell a hen eglwysi Cymru")] + LINKS.get("pennantmelangell", [])
 LINKS["stfagans"] = [("story-old-churches.html", "St Teilo’s, the painted church rebuilt at the museum", "Eglwys Sant Teilo, yr eglwys liwgar a ailgodwyd yn yr amgueddfa")] + LINKS.get("stfagans", [])
+
+# Wales at War (src/ww2.py): the Italian chapel at Henllan Bridge
+import ww2 as _WW2PL
+NEW += [P(*_p) for _p in _WW2PL.PLACES]
+LINKS["henllan-chapel"] = [("story-home-front-wales.html", "The Home Front in Wales, 1939–1945", "Y Ffrynt Cartref yng Nghymru, 1939–1945"),
+                           ("story-wales-at-war.html", "Wales at War, 1939–1945", "Cymru yn y Rhyfel, 1939–1945"),
+                           ("topic-war.html", "War and defence: the topic guide", "Rhyfel ac amddiffyn: y canllaw pwnc")]

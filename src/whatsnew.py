@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The Italian chapel at Henllan and Lynette Roberts", "Capel yr Eidalwyr yn Henllan a Lynette Roberts",
+     "New pages for the chapel Italian prisoners of war made at Henllan Bridge, painted by Mario Ferlito, and for Lynette Roberts, the poet of Llanybri; and a guide to tracing a family’s war in Wales.",
+     "Tudalennau newydd i’r capel a wnaeth carcharorion rhyfel Eidalaidd ym Mhont Henllan, wedi’i baentio gan Mario Ferlito, ac i Lynette Roberts, bardd Llanybri; a chanllaw i olrhain rhyfel teulu yng Nghymru.",
+     "place-henllan-chapel.html"),
     ("2026-11-19", "The Black Ox Bank, and David Jones of Llandovery", "Banc yr Eidion Du, a David Jones o Lanymddyfri",
      "A new long read on Banc yr Eidion Du, the drovers’ bank that David Jones opened in the back of the King’s Head at Llandovery in 1799: its black ox notes, trusted in west Wales above the Bank of England, its grandsons and its branches, the ox still on the cheques after Lloyds, and its cousin the Black Sheep Bank of Aberystwyth and Tregaron, whose notes were counted in sheep. With a new page on David Jones himself.",
      "Darlleniad hir newydd am Fanc yr Eidion Du, banc y porthmyn a agorodd David Jones yng nghefn y King’s Head yn Llanymddyfri yn 1799: ei bapurau â’r eidion du, yr ymddiriedai gorllewin Cymru ynddynt yn fwy na Banc Lloegr, ei wyrion a’i ganghennau, yr eidion ar y sieciau o hyd wedi dyfodiad Lloyds, a’i gefnder Banc y Ddafad Ddu yn Aberystwyth a Thregaron, y cyfrifid ei bapurau mewn defaid. Gyda thudalen newydd ar David Jones ei hun.",
