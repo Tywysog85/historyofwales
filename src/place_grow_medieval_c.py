@@ -273,3 +273,21 @@ GROW["cymer"] = dict(en=[
     "## Llwybr Mawddach",
     "Mae’r hen reilffordd ar hyd glan ddeheuol yr aber bellach yn Llwybr Mawddach, 9.5 milltir o lwybr i gerddwyr a beicwyr o Ddolgellau i’r Bermo, sy’n gorffen dros y bont reilffordd ar draws ceg yr aber.[[cite:g73-mawddachtrail]]",
 ])
+
+# Five-minute read for Powis Castle (Ifan, 19 November 2026: Google quotes this page)
+GROW["powis"]["en"] += [
+    "## Owain Cyfeiliog, prince and poet",
+    "The princes who held this ridge were poets and patrons as well as soldiers. Owain Cyfeiliog, lord of Cyfeiliog from 1149 and later of southern Powys, stood with Owain Gwynedd against Henry II in 1165, and Gerald of Wales named him among the three princes of Wales famed for justice, wisdom and moderation.[[cite:dwb-owain-cyfeiliog]] He was a fine poet too. The Red Book of Hergest heads his great poem ‘Hirlas owein. Owein kyveiliawc ehun ae cant’, ‘the Hirlas of Owain; Owain Cyfeiliog himself sang it’, and each verse begins ‘Dywallaw di’r corn’, pour the horn, as the prince calls for the long blue drinking horn to be carried to his warriors one by one.[[cite:g83-evans-hirlas]]",
+    "## Strata Marcella",
+    "In 1170 Owain founded the Cistercian abbey of Strata Marcella, Ystrad Marchell, near Y Trallwng. About 1195 he handed his lands to his son and retired to the abbey, and he died there in 1197.[[cite:dwb-owain-cyfeiliog]] His son Gwenwynwyn was a generous friend to the monks, and the National Library of Wales still keeps his charters to the abbey, from 1185 to 1207.[[cite:pm-gwenwynwyn-dwb]] Three hundred years later the abbey was still a home of Welsh poetry: twenty-three poems survive to its abbot Dafydd ab Owain, by at least fourteen poets.[[cite:fin3-gutorglyn-dafydd]]",
+    "## Powys Wenwynwyn",
+    "Gwenwynwyn followed his father in 1195, and when he won Arwystli in 1197 almost all the land between the Tanat and the Severn, reaching into the valleys of the Dyfi and the upper Wye, came under his rule. From then on it was called Powys Wenwynwyn, broadly the old county of Montgomery, while the north became Powys Fadog, after Madog ap Gruffudd Maelor. In his early years Gwenwynwyn made the boldest bid for the leadership of Wales ever made by a prince of the royal house of Powys, and his name is still written across the map of mid Wales.[[cite:pm-gwenwynwyn-dwb]]",
+]
+GROW["powis"]["cy"] += [
+    "## Owain Cyfeiliog, tywysog a bardd",
+    "Roedd y tywysogion a ddaliai’r grib hon yn feirdd a noddwyr yn ogystal â milwyr. Safodd Owain Cyfeiliog, arglwydd Cyfeiliog o 1149 ac wedyn de Powys, gydag Owain Gwynedd yn erbyn Harri II yn 1165, ac enwodd Gerallt Gymro ef ymhlith tri thywysog Cymru a oedd yn enwog am gyfiawnder, doethineb a chymedroldeb.[[cite:dwb-owain-cyfeiliog]] Roedd yn fardd gwych hefyd. Mae Llyfr Coch Hergest yn rhoi’r pennawd ‘Hirlas owein. Owein kyveiliawc ehun ae cant’ i’w gerdd fawr, ac mae pob pennill yn dechrau ‘Dywallaw di’r corn’, wrth i’r tywysog alw am gario’r corn yfed hirlas at ei ryfelwyr bob yn un.[[cite:g83-evans-hirlas]]",
+    "## Ystrad Marchell",
+    "Yn 1170 sefydlodd Owain abaty Sistersaidd Ystrad Marchell, ger y Trallwng. Tua 1195 trosglwyddodd ei diroedd i’w fab ac ymneilltuo i’r abaty, a bu farw yno yn 1197.[[cite:dwb-owain-cyfeiliog]] Bu ei fab Gwenwynwyn yn gyfaill hael i’r mynaich, ac mae Llyfrgell Genedlaethol Cymru yn dal i gadw ei siarteri i’r abaty, o 1185 hyd 1207.[[cite:pm-gwenwynwyn-dwb]] Dri chan mlynedd yn ddiweddarach roedd yr abaty’n gartref i farddoniaeth Gymraeg o hyd: mae tair cerdd ar hugain wedi goroesi i’w abad Dafydd ab Owain, gan o leiaf bedwar bardd ar ddeg.[[cite:fin3-gutorglyn-dafydd]]",
+    "## Powys Wenwynwyn",
+    "Dilynodd Gwenwynwyn ei dad yn 1195, a phan enillodd Arwystli yn 1197 daeth bron yr holl dir rhwng Tanat a Hafren, gan ymestyn i ddyffrynnoedd Dyfi a Gwy uchaf, dan ei awdurdod. O hynny ymlaen fe’i gelwid yn Bowys Wenwynwyn, yn fras hen sir Drefaldwyn, a daeth y gogledd yn Bowys Fadog, ar ôl Madog ap Gruffudd Maelor. Yn ei flynyddoedd cynnar gwnaeth Gwenwynwyn y cais mwyaf beiddgar am arweinyddiaeth Cymru a wnaed erioed gan dywysog o dŷ brenhinol Powys, ac mae ei enw wedi’i ysgrifennu ar draws map canolbarth Cymru o hyd.[[cite:pm-gwenwynwyn-dwb]]",
+]
