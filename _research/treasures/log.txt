@@ -1,0 +1,19 @@
+src-00.txt http://digidol.llgc.org.uk/METS/BRY00043/frames?div=14&subdiv=0&locale=en&mode=reference
+src-01.txt http://www.maryjones.us/ctexts/13.html
+src-02.txt http://www.maryjones.us/ctexts/branhorn.html
+src-03.txt https://books.google.com/books?id=K2euBwAAQBAJ&pg=PA258
+src-04.txt https://books.google.com/books?id=V2muBwAAQBAJ&pg=PT346
+src-06.txt https://books.google.com/books?id=gZ1ZAAAAMAAJ&dq=Tegau+caradoc
+src-07.txt https://books.google.com/books?id=hf6zAAAAQBAJ&pg=PA72
+src-09.txt https://journals.library.wales/view/2686334/2686629/9#?m=18&cv=8&xywh=-1536%2C920%2C7273%2C2773
+src-10.txt https://journals.library.wales/view/2686334/2687268/15#?m=40&cv=14&xywh=-1081%2C277%2C5791%2C2208
+src-12.txt https://www.persee.fr/doc/ecelt_0373-1928_1959_num_8_2_1317
+mj-13.txt https://www.maryjones.us/ctexts/13.html
+mj-appendix17.txt https://maryjones.us/jce/appendix17.html
+persee-search.txt https://www.persee.fr/search?q=%22Tri+Thlws%22
+roman-britain.txt https://www.roman-britain.co.uk/classical-references/welsh-celtic-literature/thirteen-treasures-of-the-island-of-britain
+bardic ids ['imslp-bardic-museum-jones-edward', 'The_Bardic_Museum']
+bardic imslp-bardic-museum-jones-edward PMLP324795-BardicMuseum_music_djvu.txt hits=0
+bardic The_Bardic_Museum BardicMuseum_djvu.txt hits=5
+guest ids ['india.history.resource.77846']
+guest india.history.resource.77846 77846_djvu.txt hits=17
