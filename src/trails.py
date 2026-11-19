@@ -35,7 +35,7 @@ TRAILS = [
            "This trail visits the saints, their churches and their holy wells."],
   introCy=["Roedd Cymru’n wlad y saint ymhell cyn i Loegr droi’n Gristnogol. Sefydlodd mynachod a meudwyaid y llannau sy’n dal i gario eu henwau, a thynnodd eu ffynhonnau bererinion am fil o flynyddoedd.",
            "Mae’r llwybr hwn yn ymweld â’r saint, eu heglwysi a’u ffynhonnau sanctaidd."],
-  items=[("story", "christianity", "From 36 AD", "O 36 OC"), ("event", "Julius and Aaron"), ("person", "dyfrig"), ("event", "The school of Illtud"),
+  items=[("story", "christianity", "From AD 36", "O 36 OC"), ("event", "Julius and Aaron"), ("person", "dyfrig"), ("event", "The school of Illtud"),
          ("event", "Death of Saint David"), ("event", "Beuno at Clynnog Fawr"), ("legend", "gwenffrewi", "Treffynnon", "Treffynnon"),
          ("legend", "melangell", "Pennant Melangell", "Pennant Melangell"), ("legend", "dwynwen", "Ynys Llanddwyn", "Ynys Llanddwyn"),
          ("page", "saints.html", "saints", "68 saints", "68 o saint", "Saints of Wales", "Seintiau Cymru",
@@ -69,7 +69,7 @@ TRAILS = [
            "Dilynwch ffordd y llengoedd o ryfel Caradog i Facsen Wledig, yr ymerawdwr y mae Cymru’n ei gofio fel un o’i phobl ei hun."],
   items=[("event", "Caradog fights the invasion"), ("event", "Caratacus speaks in Rome"), ("event", "The Silures defeat a legion"), ("event", "Rome attacks Ynys Môn"),
          ("event", "Môn is saved by Boudica"), ("event", "The fortress at Caerleon"), ("event", "The fort of Segontium"), ("event", "Roman gold at Dolaucothi"),
-         ("event", "Caerwent, town of the Silures"), ("story", "macsen", "383 AD", "383 OC")]),
+         ("event", "Caerwent, town of the Silures"), ("story", "macsen", "AD 383", "383 OC")]),
 
  dict(id="mabinogi", en="The Mabinogi landscape", cy="Tirwedd y Mabinogi", ill="mtn",
   introEn=["The tales of the Mabinogion are set in real places across Wales, from Arberth in Dyfed to Harlech, Ardudwy and Dinas Emrys.",

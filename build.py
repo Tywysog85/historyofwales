@@ -319,7 +319,7 @@ def year_label(ev, cy=False):
     if y < 0:
         return f"{pre}{abs(y):,} {'CC' if cy else 'BC'}"
     if y < 1000:
-        return f"{pre}{y} {'OC' if cy else 'AD'}"
+        return f"{pre}{y} OC" if cy else f"{pre}AD {y}"   # "AD 560", as the pages write it (Ifan, 19 Nov 2026); Welsh keeps "560 OC"
     return f"{pre}{y}" + (f"–{end}" if end else "")
 
 
@@ -434,7 +434,7 @@ PRINT_CSS = """
 
 NAV_MAIN = [("timeline.html", "Timeline", "Llinell amser"), ("index.html#chapters", "Ages", "Oesoedd"), ("map.html", "Map", "Map"),
             ("people.html", "People", "Pobl"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("play.html", "Play", "Chwarae"),
-            ("welsh.html", "Cymraeg", "Cymraeg")]
+            ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]  # was "Cymraeg", which read as "switch to Welsh" (Ifan, 19 Nov 2026)
 # the row of links in the top bar on wide screens; the rest of the site is in the Menu, in groups
 NAV_TOP = NAV_MAIN  # Ifan wants the same links along the top bar as in the big Menu list
 # the Menu's side panel: (heading EN, heading CY, links)

@@ -49,6 +49,7 @@ html.js .rv.in, html.rv-all .rv { opacity: 1; transform: none }
 @media (max-width: 1119px) { .nav .nav-inline { display: none } }
 /* every topic stays in the bar on every page and at every desktop width, beside the site name: the words and gaps are kept small enough to fit the 1185 px row in both languages */
 @media (min-width: 1120px) { .nav .nav-inline { gap: 0 .95rem; margin-right: .3rem } .nav .nav-inline a { font-size: .9rem } .nav a.brand { font-size: 1.15rem } .nav .wrap { gap: .5rem } }
+@media (min-width: 1120px) and (max-width: 1179px) { html.cy .nav .nav-inline { gap: 0 .7rem } }  /* "Dysgu Cymraeg" is longer than "Cymraeg" was (19 Nov 2026) */
 @media (max-width: 560px) { .menu-btn .l-en, .menu-btn .l-cy { display: none !important } .menu-btn { padding: .7rem .75rem } .brand { font-size: 1.15rem } .brand svg { width: 1.3rem; height: 1.3rem } .lang button, .lang a { padding: .2rem .5rem } .nav .wrap { gap: .4rem } }
 /* the narrowest phones (320 px): a smaller name and tighter spacing so the Menu button is never cut off (outside review, 19 Nov 2026) */
 @media (max-width: 360px) { .nav .wrap { gap: .3rem; padding-inline: 10px } .brand { font-size: 1rem } .brand svg { width: 1.1rem; height: 1.1rem } .lang button, .lang a { padding: .2rem .4rem } .menu-btn { padding: .65rem .65rem } }
