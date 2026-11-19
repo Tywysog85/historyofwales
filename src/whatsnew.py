@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Twelve more saints of Wales", "Deuddeg arall o seintiau Cymru",
+     "The second batch of saints’ pages: Ffraid of the Llansanffraid churches, Ciwa of Llangiwa, Ffinan of Llanffinan, Teyrnog of Llandyrnog, Ufelwy, Cyngar of Llangefni and Yr Hob, Lleuddad abbot of Enlli, Elined of Slwch, Amwn Ddu, father of Samson, Ceinwen, Cynidr of Llangynidr and Glasbury, and Peulin, teacher of Dewi and Teilo.",
+     "Ail swp tudalennau’r saint: Ffraid eglwysi Llansanffraid, Ciwa o Langiwa, Ffinan o Lanffinan, Teyrnog o Landyrnog, Ufelwy, Cyngar o Langefni a’r Hob, Lleuddad abad Enlli, Elined o’r Slwch, Amwn Ddu, tad Samson, Ceinwen, Cynidr o Langynidr a’r Clas ar Wy, a Pheulin, athro Dewi a Theilo.",
+     "person-peulin.html"),
     ("2026-11-18", "Coins found in Wales, and how to read them", "Darnau arian a gafwyd yng Nghymru, a sut i’w darllen",
      "A new long read on the coins found in Wales, the older the better: the gold staters of the Britons from Llangoed on Anglesey, Caradog’s CARA coins, the Llanfaches and Rogiet hoards, Carausius quoting Virgil, Macsen Wledig, the one penny of Hywel Dda, and the princes’ mint at Rhuddlan, with every marking read.",
      "Erthygl hir newydd ar y darnau arian a gafwyd yng Nghymru, gorau po hynaf: staterau aur y Brythoniaid o Langoed ym Môn, darnau CARA Caradog, celciau Llanfaches a Rogiet, Carausius yn dyfynnu Fyrsil, Macsen Wledig, unig geiniog Hywel Dda, a bathdy’r tywysogion yn Rhuddlan, gyda phob marc wedi’i ddarllen.",

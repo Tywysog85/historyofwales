@@ -863,5 +863,8 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
 # Every Welsh saint with a page (src/saintpages.py): a church or holy well of the saint, shown from Commons.
 import saintpages as _SPGP
 for _k, _v in _SPGP.PICS.items():
+    if isinstance(_v, str):  # a picture already on the site ("g:<gallery id>", "q:<place photo id>" ...)
+        PAGE[f"person-{_k}.html"] = _v
+        continue
     EXTRA[_v[0]] = tuple(_v[1:6])
     PAGE[f"person-{_k}.html"] = "c:" + _v[0]
