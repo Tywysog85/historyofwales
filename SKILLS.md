@@ -67,6 +67,12 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Reader-journey checks from the outside review (19 November 2026)
+- `node tools/journey_check.js [address]` (site served on port 8765 by default) checks: a filter and a planned day survive EN/CY, the menu keeps Tab inside and Esc returns focus, no header overflow at 320 px, teacher pack print colours, "Spotted a mistake?" names the real address, Where in Wales? by keyboard, People search, the timeline's "Choose an age". Run it after changing any of these.
+- EN/CY carry `?…` and `#…` across (SWITCH_JS in `src/welshpages.py`); features that keep choices in the address get this free. The mistake email gets `location.href` when pressed (`site.js`).
+- Print: `PRINT_CSS` in `build.py` takes off shadows and darkens the hero; teacher packs sit in `.pk-page` with their own print rules (`src/teachpacks.py`); answer keys open for printing.
+- Phones load 1024 px mountain textures (`eryri-c-m`, `eryri-n-m`, made by `tools/bake_eryri.py`); hero3d.js was patched by hand to match `tools/land3d.src.js` (v=11).
+
 ### Google Search Console warnings (19 November 2026)
 - Never mark a past happening as schema.org `Event`, even nested in `about`: Google treats Events as things to attend and asks for startDate, organizer etc. Battle pages now use `about: Thing` plus `contentLocation` (src/battlepages.py).
 - To check the sitemap: pull every `<loc>` from the live sitemap-*.xml files and `curl -I` them with `xargs -P 16`; all should be 200. Do the same for the 301 targets in `_site/_redirects` (skip `:slug` lines).

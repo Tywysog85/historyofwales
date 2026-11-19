@@ -79,6 +79,11 @@
   #tl-filter .chip:last-child { margin-right: 0 }
   #tl-filter .chip .c-dates { margin-left: auto }
   #tl-filter .chip[data-v="all"] { justify-content: center }
+  /* the "Choose an age" button that folds the list (app.js tlPick) */
+  .tl-pick { display: flex; align-items: center; gap: .4rem; width: 100%; font: inherit; font-size: .95rem; padding: .7rem 1rem; border-radius: 999px; border: 1px solid var(--line); background: var(--slate); color: var(--ink); cursor: pointer; text-align: left }
+  .tl-pick b { font-weight: 700 } .tl-pick i { margin-left: auto; font-style: normal; transition: transform .2s }
+  .tl-pick[aria-expanded="true"] i { transform: rotate(180deg) }
+  #tl-filter.tl-folded, .tl-pick[hidden] { display: none }
   /* the subject chips below still swipe, but each stays on one line instead of squashing to three */
   #tl-topic .chip { flex: none; white-space: nowrap }
 }

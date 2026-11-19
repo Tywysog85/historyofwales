@@ -405,6 +405,13 @@ PRINT_CSS = """
   section { padding-block: 12pt !important; break-inside: avoid-page }
   .sheet-print { break-before: page }
   a { color: #111; text-decoration: none }
+  /* screen effects off on paper: no glows or shadows, and the hero's pale words made dark (outside review, 19 Nov 2026) */
+  *, *::before, *::after { text-shadow: none !important; box-shadow: none !important }
+  .era-hero, .era-hero.has-art { background: #fff !important; color: #111 !important; padding-block: 0 10pt !important }
+  .era-hero h1, .era-hero.has-art h1 { color: #111 !important; font-size: 26pt !important; max-width: none; animation: none !important; opacity: 1 !important }
+  .era-hero .lede, .era-hero.has-art .lede, .era-hero .span, .era-hero .crumbs, .era-hero .crumbs a { color: #222 !important; animation: none !important }
+  h2, h3, .sub-h { break-after: avoid; page-break-after: avoid }
+  b, strong { color: #000 }
 }
 """
 

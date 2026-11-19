@@ -72,6 +72,10 @@
     var all = P.PL.map(function (p) { return [p[1], p[2], p[3], p[4], "place-" + p[0] + ".html"]; }).concat(P.TW.map(function (t) { return [t[0], t[1], t[2], t[3], ""]; }));
     var newGame = function () { G = { r: 0, total: 0, qs: shuffle(all).slice(0, 5), guess: null, pts: 0, km: 0 }; };
     newGame();
+    /* keyboard play (outside review, 19 Nov 2026): Tab to the map, arrow keys move a marker, Enter guesses; the result is read out */
+    var kx = 300, ky = 336, live = document.createElement("p");
+    live.className = "sr-only"; live.setAttribute("role", "status"); live.setAttribute("aria-live", "polite");
+    root.parentNode.insertBefore(live, root.nextSibling);
     render = function () {
       if (G.r >= 5) {
         var s = G.total, msg = s >= 400 ? T("Outstanding. You could draw the map yourself.", "Rhagorol. Gallech dynnu’r map eich hun.") : s >= 300 ? T("Da iawn! You know your way around.", "Da iawn! Rydych chi’n adnabod y wlad.") : s >= 150 ? T("Not bad. The map on the home page will help.", "Ddim yn ddrwg. Bydd y map ar yr hafan o gymorth.") : T("Wales is bigger than it looks. Try again.", "Mae Cymru’n fwy nag y mae’n edrych. Rhowch gynnig arall.");
@@ -88,15 +92,27 @@
         marks = '<line class="link" x1="' + gp[0] + '" y1="' + gp[1] + '" x2="' + xy[0] + '" y2="' + xy[1] + '"/><circle class="guess" cx="' + gp[0] + '" cy="' + gp[1] + '" r="7"/><circle class="real" cx="' + xy[0] + '" cy="' + xy[1] + '" r="9"/><text x="' + (xy[0] + (right ? -14 : 14)) + '" y="' + (xy[1] + 4) + '" text-anchor="' + (right ? "end" : "start") + '">' + esc(T(q[0], q[1])) + "</text>";
       }
       root.innerHTML = '<div class="q-top"><span>' + T("Round", "Rownd") + " " + (G.r + 1) + " / 5</span> <span>" + T("Score", "Sgôr") + " " + G.total + "</span></div><h2>" + T("Where is ", "Ble mae ") + '<span style="color:var(--gold)">' + esc(T(q[0], q[1])) + "</span>?</h2>" +
-        '<p class="g-note" aria-live="polite">' + (done ? "<b style=\"color:var(--ink)\">" + (G.km < 1 ? T("Spot on", "Yn union") : Math.round(G.km) + " km " + T("away", "i ffwrdd")) + "</b> · +" + G.pts + " " + T("points", "pwynt") : T("Tap the map where you think it is.", "Tapiwch y map lle credwch ei fod.")) + "</p>" +
-        '<svg class="g-map" id="g-map" viewBox="-20 -20 640 712" role="img" aria-label="' + T("Map of Wales", "Map Cymru") + '"><path class="land" d="' + P.OUT + '"/>' + marks + "</svg>" +
+        '<p class="g-note">' + (done ? "<b style=\"color:var(--ink)\">" + (G.km < 1 ? T("Spot on", "Yn union") : Math.round(G.km) + " km " + T("away", "i ffwrdd")) + "</b> · +" + G.pts + " " + T("points", "pwynt") : T("Tap the map where you think it is.", "Tapiwch y map lle credwch ei fod.") + '<span class="g-kb"> ' + T("With a keyboard: Tab to the map, move the marker with the arrow keys (hold Shift for big steps) and press Enter.", "Gyda bysellfwrdd: Tab i’r map, symudwch y marciwr â’r bysellau saeth (daliwch Shift am gamau mawr) a phwyswch Enter.") + "</span>") + "</p>" +
+        '<svg class="g-map" id="g-map" viewBox="-20 -20 640 712" ' + (done ? 'role="img" aria-label="' + T("Map of Wales", "Map Cymru") + '"' : 'tabindex="0" role="application" aria-roledescription="' + T("map", "map") + '" aria-label="' + T("Map of Wales. Move the marker with the arrow keys, then press Enter to guess where ", "Map Cymru. Symudwch y marciwr â’r bysellau saeth, yna pwyswch Enter i ddyfalu ble mae ") + esc(T(q[0], q[1])) + T(" is.", ".") + '"') + '><path class="land" d="' + P.OUT + '"/>' + marks +
+        (done ? "" : '<g class="kb-mark" id="kb-mark" transform="translate(' + kx + " " + ky + ')"><circle r="11"/><path d="M-18 0H-6M6 0H18M0 -18V-6M0 6V18"/></g>') + "</svg>" +
         (done ? '<div class="g-row"><button type="button" class="btn solid" id="m-next">' + (G.r < 4 ? T("Next place", "Lle nesaf") : T("See my score", "Gweld fy sgôr")) + " →</button>" + (q[4] ? '<a class="btn" href="' + q[4] + '">' + T("Read about it", "Darllen amdano") + "</a>" : "") + "</div>" : "");
       var svg = $("#g-map");
-      if (!done) svg.addEventListener("click", function (e) {
-        var pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; var p = pt.matrixTransform(svg.getScreenCTM().inverse()), ll = unproj(p.x, p.y);
+      var guess = function (ll) {
         G.guess = ll; G.km = km(ll[0], ll[1], q[2], q[3]); G.pts = Math.round(100 * Math.exp(-G.km / 45)); G.total += G.pts; render(); var n = $("#m-next"); if (n) n.focus({ preventScroll: true });
+        live.textContent = (G.km < 1 ? T("Spot on", "Yn union") : Math.round(G.km) + " km " + T("away", "i ffwrdd")) + ". +" + G.pts + " " + T("points", "pwynt") + ". " + T("Score", "Sgôr") + " " + G.total + ".";
+      };
+      if (!done) svg.addEventListener("click", function (e) {
+        var pt = svg.createSVGPoint(); pt.x = e.clientX; pt.y = e.clientY; var p = pt.matrixTransform(svg.getScreenCTM().inverse());
+        guess(unproj(p.x, p.y));
       });
-      var nx = $("#m-next"); if (nx) nx.onclick = function () { G.r++; G.guess = null; render(); root.scrollIntoView({ block: "start", behavior: "auto" }); };
+      if (!done) svg.addEventListener("keydown", function (e) {
+        var st = e.shiftKey ? 40 : 10, mk = $("#kb-mark");
+        if (e.key === "ArrowLeft") kx -= st; else if (e.key === "ArrowRight") kx += st; else if (e.key === "ArrowUp") ky -= st; else if (e.key === "ArrowDown") ky += st;
+        else if (e.key === "Enter" || e.key === " ") { e.preventDefault(); guess(unproj(kx, ky)); return; } else return;
+        e.preventDefault(); kx = Math.max(-10, Math.min(610, kx)); ky = Math.max(-10, Math.min(682, ky));
+        if (mk) mk.setAttribute("transform", "translate(" + kx + " " + ky + ")");
+      });
+      var nx = $("#m-next"); if (nx) nx.onclick = function () { G.r++; G.guess = null; kx = 300; ky = 336; render(); root.scrollIntoView({ block: "start", behavior: "auto" }); };
     };
   }
 

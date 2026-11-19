@@ -95,7 +95,7 @@ CY_HEAD = ('<base href="../">\n<script>(function(){var P=location.pathname,S=loc
            'if(/^[^:\\/?#]+\\.html([?#].*)?$/.test(h))a.setAttribute("href","cy/"+h.replace(/^index\\.html/,""))},true)})()</script>\n')
 
 # EN / CY are real links to the other page's address (so they can be copied, opened in a new tab and followed by search
-# engines). Pressing one remembers the choice and keeps the reader's place (#…) on the other page.
+# engines). Pressing one remembers the choice and keeps the reader's place (#…) and choices (?…, such as filters or a planned day out) on the other page.
 SWITCH_BUTTONS = ('<button type="button" id="lang-en" aria-pressed="true">EN</button>'
                   '<button type="button" id="lang-cy" aria-pressed="false">CY</button>')
 
@@ -114,7 +114,7 @@ SWITCH_JS = ('<script>(function(){var d=document,here=d.documentElement.lang==="
              'try{if(localStorage.getItem("hc-cyask"))ask=0;else if(ask)localStorage.setItem("hc-cyask","1")}catch(e){ask=0}if(ask)want="cy"}'
              'd.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[data-lang]");if(!a)return;'
              'try{localStorage.setItem("hc-lang",a.dataset.lang)}catch(x){}'
-             'if(a.dataset.lang!==here&&location.hash&&a.getAttribute("href").indexOf("#")<0)a.setAttribute("href",a.getAttribute("href")+location.hash)});'
+             'var h=a.getAttribute("href");if(a.dataset.lang!==here&&h.search(/[?#]/)<0&&(location.search||location.hash))a.setAttribute("href",h+location.search+location.hash)});'
              'var o=d.getElementById("lang-"+want);'
              'if(!o||want===here)return;try{if(sessionStorage.getItem("hc-hint"))return}catch(e){}'
              'var cy=want==="cy",b=d.createElement("div");b.className="lang-hint no-print";b.lang=want;'

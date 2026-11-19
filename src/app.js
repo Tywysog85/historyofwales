@@ -375,7 +375,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
         /* the 3D scene starts downloading once the page itself has loaded, so the words, fonts and pictures come first on a slow phone */
         var go3 = function () {
-          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=10"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
+          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=11"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
           setTimeout(function () { if (!(window.HCD3 && HCD3.ready)) window.HCD3_WANT = 0; if (!(window.HCL3 && HCL3.ready)) { window.HCL3_WANT = 0; cl.remove(); } }, 15000);
         };
         if (document.readyState === "complete") go3(); else window.addEventListener("load", go3, { once: true });
@@ -668,6 +668,21 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     el.onclick = function (ev) { var b = ev.target.closest(".chip"); if (!b) return; tlTopic = tlTopic === b.dataset.v ? "" : b.dataset.v; renderTimeline(); };
     chipRowKeep(el, sl);
   }
+  /* phones: the stacked list of ages folds behind one "Choose an age" button, which opens it and names the age chosen,
+     so the events start near the top of the page (outside review, 19 Nov 2026) */
+  var tlPickOn = false;
+  function tlPick(tf) {
+    var b = $("#tl-pick"), now = $("#tl-pick-now"); if (!b || !now) return;
+    var E = tlEra === "all" ? null : ERA[tlEra];
+    now.textContent = E ? T(E.en, E.cy) : T("All", "Y cyfan");
+    if (tlPickOn) return; tlPickOn = true;
+    var mq = window.matchMedia && matchMedia("(max-width: 600px)");
+    var set = function (open) { b.setAttribute("aria-expanded", open); tf.classList.toggle("tl-folded", !open && !!(mq && mq.matches)); };
+    var fit = function () { b.hidden = !(mq && mq.matches); set(false); };
+    fit(); if (mq && mq.addEventListener) mq.addEventListener("change", fit);
+    b.addEventListener("click", function () { var open = b.getAttribute("aria-expanded") !== "true"; set(open); if (open) { var c = tf.querySelector('[aria-pressed="true"]') || tf.querySelector(".chip"); if (c) c.focus(); } });
+    tf.addEventListener("click", function (e) { if (mq && mq.matches && e.target.closest(".chip")) { set(false); b.focus({ preventScroll: true }); } });
+  }
   function renderTimeline() {
     var counts = {}; EVENTS.forEach(function (e) { counts[e[E_ERA]] = (counts[e[E_ERA]] || 0) + 1; });
     if (!HAS_TL) {
@@ -678,6 +693,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var tf = $("#tl-filter"), tsl = tf.scrollLeft;
     chips(tf, tlEra, setTlEra, counts);
     chipRowKeep(tf, tsl);
+    tlPick(tf);
     topicChips();
     $("#tl-q").placeholder = T("e.g. 1282, Hywel, Tryweryn", "e.e. 1282, Hywel, Tryweryn");
     if (tlQ) tlFind(false);
@@ -964,6 +980,19 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   var P_PAGE = !!(document.getElementById("people-grid") && document.getElementById("people-grid").dataset.all);  /* people.html: show everyone */
   var pEra = "all", pAll = P_PAGE, pField = "all";
   try { var qf = new URLSearchParams(location.search).get("field"); if (qf && (qf === "first" || (D.PFIELDS || []).some(function (f) { return f[0] === qf; }))) pField = qf; } catch (e) {}
+  /* Search these people (outside review, 19 Nov 2026): part of a name, in English or Welsh, accents optional; kept in the
+     address (?q=) so it is still there on coming back from a biography, and on the other language's page */
+  var pQ = "", fold = function (x) { return String(x || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase(); };
+  function nameOk(p) { if (!pQ) return true; var q = fold(pQ).trim(); return !q || (fold(p[3]) + " | " + fold(p[4])).indexOf(q) >= 0; }
+  (function () {
+    var qi = document.getElementById("people-q"); if (!qi) return;
+    try { pQ = new URLSearchParams(location.search).get("q") || ""; } catch (e) {}
+    qi.value = pQ; qi.placeholder = T("Part of a name, like Llywelyn or Gwen", "Rhan o enw, fel Llywelyn neu Gwen");
+    qi.addEventListener("input", function () {
+      pQ = qi.value; renderPeople();
+      try { var u = new URL(location.href); if (pQ.trim()) u.searchParams.set("q", pQ.trim()); else u.searchParams.delete("q"); history.replaceState(history.state, "", u.pathname + u.search + u.hash); } catch (e) {}
+    });
+  })();
   function fieldOk(p) { return pField === "all" || (pField === "first" ? !!(D.PFIRST || {})[p[0]] : (D.PFIELD || {})[p[0]] === pField); }
   function fieldChips() {
     var el = $("#people-field"); if (!el || !D.PFIELDS) return;
@@ -978,11 +1007,12 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var counts = {}; PEOPLE.forEach(function (p) { counts[p[1]] = (counts[p[1]] || 0) + 1; });
     chips($("#people-filter"), pEra, function (v) { pEra = v; renderPeople(); }, counts);
     fieldChips();
-    var list = PEOPLE.filter(function (p) { return (pEra === "all" || p[1] === pEra) && fieldOk(p); }), total = list.length;
-    var short = pEra === "all" && pField === "all" && !pAll;
+    var list = PEOPLE.filter(function (p) { return (pEra === "all" || p[1] === pEra) && fieldOk(p) && nameOk(p); }), total = list.length;
+    var short = pEra === "all" && pField === "all" && !pAll && !pQ.trim();
     if (short) list = D.FEATURED.slice(0, matchMedia("(max-width: 700px)").matches ? 6 : 12).map(function (s) { return PEOPLE.filter(function (p) { return p[0] === s; })[0]; }).filter(Boolean);
     $("#people-count").textContent = short ? T(list.length + " of " + total + " people", list.length + " o " + total + " o bobl") : total + " " + T("people", "o bobl");
     var more = $("#people-more"); more.hidden = P_PAGE || pEra !== "all" || pField !== "all"; more.textContent = pAll ? T("Show fewer", "Dangos llai") : T("Show all " + PEOPLE.length + " people", "Dangos pob un o’r " + PEOPLE.length);
+    if (!list.length && pQ.trim()) { $("#people-grid").innerHTML = '<p class="muted">' + esc(T("No one here matches “" + pQ.trim() + "”. Try fewer letters, or choose Every age and Every field.", "Does neb yma’n cyfateb i “" + pQ.trim() + "”. Rhowch gynnig ar lai o lythrennau, neu dewiswch Pob oes a Pob maes.")) + "</p>"; return; }
     $("#people-grid").innerHTML = list.map(function (p) {
       var name = T(p[3], p[4]), other = lang === "en" ? p[4] : p[3], link = "person-" + p[0] + ".html", ph = D.PPH[p[0]];
       return '<article class="plaque wl-card" data-era="' + p[1] + '"><div class="top-row"><span class="ava" aria-hidden="true">' + initials(p[3]) + (ph ? '<img src="' + ph + '" alt="" width="96" height="96" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">' : "") + '</span><div><span class="dates">' + esc(T(p[2], (D.PDCY || {})[p[0]] || p[2])) + "</span><h3>" + esc(name) + '</h3></div></div><span class="epi">' + esc(T(p[5], p[6])) + (other !== name ? " · " + esc(other) : "") + "</span>" + ((D.PFIRST || {})[p[0]] ? '<span class="first-tag">★ ' + esc(T(D.PFIRST[p[0]][1], D.PFIRST[p[0]][2])) + "</span>" : "") + eviTag((D.PEVK || {})[p[0]] || "r", D.PSRC && D.PSRC[p[0]]) + "<p>" + esc(T(p[7], p[8])) + '</p><a class="wl" href="' + link + '">' + esc(name) + "</a></article>";
