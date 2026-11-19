@@ -87,9 +87,15 @@ import welshtexts_full as _WF  # noqa: E402  whole texts added to pages that had
 FIGS = {**FIGS, **_WF.FIGS}
 for _k, (_en, _cy) in _WF.EXTRA.items():
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
+import treasures_text as _TT  # noqa: E402  the fuller page on the Thirteen Treasures text (Ifan, 19 Nov 2026)
+FIGS = {**FIGS, **_TT.FIGS}
+CITES = {**CITES, **_TT.CITES}
+REFS["text-treasures"] = dict(items=_TT.REFS + [i for i in REFS["text-treasures"]["items"] if i not in _TT.REFS])
 import ms_images as _MS  # noqa: E402  the manuscript pages themselves, for texts never printed before 1925
 FIGS = {**FIGS, **_MS.FIGS}
 for _k, (_en, _cy) in _MS.EXTRA.items():
+    if _k == "treasures":  # printed in 1802; the page shows the manuscript in its own words (src/treasures_text.py)
+        continue
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
 
 # page-top pictures: a picture ref, or the name of another page whose picture to share
