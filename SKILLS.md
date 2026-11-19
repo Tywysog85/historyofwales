@@ -67,6 +67,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### 3D tour pictures always match the 3D (19 November 2026)
+- Ifan's rule: whenever a court's 3D changes, retake its stop pictures. Build once, serve `_site` (`python3 -m http.server 8765 -d _site`), then `node tools/court_stills.js http://localhost:8765 <ids>` (aber aberffraw dinefwr dolwyddelan glyndyfrdwy sycharth llys; none = all). It shoots every stop from the live 3D, writes the webp files and records the 3D's fingerprint in `tools/court_stills.json`.
+- `build.py` stops at the end if a court's bundle (`src/static/court-<id>.js`, `llys3d.js`) no longer matches that record. About 2 minutes a stop on the cloud computer (software 3D): run it in the background. Llys Rhosyr's `JS_V` is raised by the script.
+- Pictures made in Blender instead: `node tools/court_stills.js --stamp <ids>`. Posters (aerial overviews) are kept.
+
 ### Listen audio host (19 November 2026)
 - Since GitHub flagged the account (18 Nov) the repo and its releases are hidden from the public, so the Worker route broke ("the sound could not be loaded" everywhere). Audio now lives in Cloudflare Pages project `historyofwales-audio` as `<release>/<file>`; `src/listen.py` AUDIO_HOST (https://audio.historyofwales.cymru, custom domain: the pages.dev address ignores Range, which iPhones need) is the default LISTEN_URL. The player asks for a `.mp4` twin of each `.m4a` (audio_host.py makes them): .m4a isn't cached by Cloudflare, and only a cached file answers Range.
 - Upload from the PC: `python tools/audio_host.py _work/audio` (downloads only new files, using Git's sign-in; releases are found by tag, as the release list comes back empty) then `npx wrangler pages deploy _work/audio --project-name historyofwales-audio --branch main`. Do this after every recording run. (Creating the project needed `wrangler pages project create historyofwales-audio --production-branch main --force` once: wrangler 4.150 otherwise makes a Workers project.)

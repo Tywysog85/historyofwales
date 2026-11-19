@@ -6052,6 +6052,19 @@ style += FAM.CSS
 RIDE.setup(globals())
 COURTS.setup(globals())
 style += COURTS.CSS
+
+
+def _court_stills_check():
+    """Ifan's rule (19 Nov 2026): whenever a 3D tour changes, its stop pictures are retaken from the 3D. tools/court_stills.js
+    records each 3D bundle's fingerprint in tools/court_stills.json when it retakes the pictures; stop if one no longer matches."""
+    import json as _j
+    stamp = _j.load(open(os.path.join(ROOT, "tools", "court_stills.json"), encoding="utf-8"))
+    stale = [cid for cid in [c["id"] for c in COURTS.COURTS] + ["llys"]
+             if stamp.get(cid) != _static_fp("llys3d.js" if cid == "llys" else f"court-{cid}.js")]
+    if stale:
+        raise SystemExit("STOP: the 3D of " + ", ".join(stale) + " changed but its stop pictures were not retaken. Serve _site and run "
+                         "node tools/court_stills.js http://localhost:8765 " + " ".join(stale) + " (SKILLS.md, \"3D tour pictures\").")
+
 LLYS.setup(globals())
 style += LLYS.CSS
 import visitplan as VP  # noqa: E402  (plan a day out: visit.html and the ready-made days, visit-<area>.html; src/visitplan.py, src/static/visitplan.js)
@@ -6295,6 +6308,7 @@ def main():
         PX.check_missing()  # every page has a picture of its own, never its age's stock picture (src/pictures.py)
     SHORT.warn(out)  # every content page at least a three-minute read (src/short_reads.py)
     print(f"Built {len(pages)} pages -> {out}")
+    _court_stills_check()  # after the build, so _site is there to retake the pictures from
 
 
 if __name__ == "__main__":
