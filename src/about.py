@@ -135,7 +135,10 @@ def has_contact():
 
 def report_href(path="", title=""):
     """A link that opens an email (or the form) with the page already filled in."""
-    url = g["BASE_URL"] + path if path else g["BASE_URL"]
+    # the page's real address (/en/visit), not its old file name (visit.html): outside review, 19 Nov 2026.
+    # site.js swaps in the address the reader is really on (Welsh page, filters, a planned day) when the link is pressed.
+    import routes
+    url = g["BASE_URL"].rstrip("/") + routes.url_for(path) if path.endswith(".html") else g["BASE_URL"] + path
     if CORRECTIONS_EMAIL:
         subj = "Correction: " + (title or "History of Wales")
         body = f"Page: {url}\n\nWhat is wrong:\n\n\nWhere I read the right answer (a book, a source or a link), if you have one:\n\n"
@@ -155,7 +158,7 @@ def page_info(path, title, first=None):
     if first:
         pub = sep + bi("First published", "Cyhoeddwyd gyntaf") + f' <time datetime="{first}">{bi(g["_news_date"](first), g["_news_date"](first, True))}</time>'
     upd = sep + bi("Last updated", "Diweddarwyd ddiwethaf") + f' <time datetime="{LM_ISO}">{bi(LM_EN, LM_CY)}</time>'
-    links = ((f'<a href="{e(report_href(path, t))}" rel="nofollow">{bi("Spotted a mistake? Tell me", "Wedi gweld camgymeriad? Rhowch wybod")}</a>' if has_contact() else "")
+    links = ((f'<a class="pi-report" href="{e(report_href(path, t))}" rel="nofollow">{bi("Spotted a mistake? Tell me", "Wedi gweld camgymeriad? Rhowch wybod")}</a>' if has_contact() else "")
              + f'<a href="about.html">{bi("About this site", "Am y wefan hon")}</a>')
     if path == "about.html":
         links = ""

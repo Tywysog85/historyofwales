@@ -225,7 +225,9 @@ try {
      half-size colour dims the snow and half-size relief loses the gullies (side-by-side renders, 13 November 2026). */
   const SM = Math.min(screen.width, screen.height) <= 600 || screen.width * (window.devicePixelRatio || 1) <= 1600 ? "-m" : "";
   let rockT = null, moor = null;
-  img.onload = () => Promise.all(["eryri-c.webp", "eryri-n.webp", "detail.webp", "rock.webp", "rock-n.webp"].map(ld)).then((t) => {
+  /* phones get the mountains' colour and relief at 1024 px instead of 2048 (about 380 KB less; outside review, 19 Nov 2026) */
+  const EM = Math.min(screen.width, screen.height) <= 600 ? "-m" : "";
+  img.onload = () => Promise.all(["eryri-c" + EM + ".webp", "eryri-n" + EM + ".webp", "detail.webp", "rock.webp", "rock-n.webp"].map(ld)).then((t) => {
     [t[3], t[4]].forEach((q) => { q.wrapS = q.wrapT = THREE.RepeatWrapping; q.anisotropy = 8; }); t[3].colorSpace = THREE.SRGBColorSpace;
     const h = readHeights(img); land.add(buildLand(h, t[0], t[1], t[2], t[3], t[4])); rockT = { rock: t[3], rockN: t[4] }; moor = buildMoor(rockT); fort.add(moor);
     camL.position.set(EYE[0], heightAt(h, EYE[0], EYE[1]) + 40, EYE[1]); camL.lookAt(SUMMIT); camL.updateMatrixWorld(true);

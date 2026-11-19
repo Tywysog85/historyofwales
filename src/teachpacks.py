@@ -234,7 +234,7 @@ def pack_page(i, era):
     more = ('<ul class="pk-places">' + "".join(f'<li><a href="story-{x["id"]}.html"><b>{bi(x["en"], x["cy"])}</b></a> · {bi(x["sumEn"], x["sumCy"])}</li>' for x in reads[:6]) + "</ul>") if reads else ""
 
     nxt = D.ERAS[(i + 1) % len(D.ERAS)]
-    main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="teachers.html">{bi("For teachers", "I athrawon")}</a>', era["ill"],
+    main = '<div class="pk-page">' + (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="teachers.html">{bi("For teachers", "I athrawon")}</a>', era["ill"],
                  f'Teacher pack {i + 1} of {len(D.ERAS)} · {era["spanEn"]}', f'Pecyn athrawon {i + 1} o {len(D.ERAS)} · {era["spanCy"]}', era["en"], era["cy"],
                  "A printable pack for the Curriculum for Wales: questions, key words, a timeline, people, places, a source to study, activities for each progression step and a quiz.",
                  "Pecyn i’w argraffu ar gyfer y Cwricwlwm i Gymru: cwestiynau, geiriau allweddol, llinell amser, pobl, lleoedd, ffynhonnell i’w hastudio, gweithgareddau ar gyfer pob cam cynnydd a chwis.",
@@ -250,7 +250,7 @@ def pack_page(i, era):
             + section(g["quiz_sheet"](era), "Quiz sheet", "Taflen gwis")
             + (section(more, "Long reads for older pupils and teachers", "Erthyglau i ddisgyblion hŷn ac athrawon") if more else "")
             + section(f'<div class="pager"><a class="btn" href="teachers.html">← {bi("All teacher packs", "Pob pecyn athrawon")}</a>'
-                      f'<a class="btn solid" href="pack-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>'))
+                      f'<a class="btn solid" href="pack-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>')) + "</div>"
     ld = {"@context": "https://schema.org", "@type": "LearningResource", "name": f'{era["en"]}: teacher pack', "learningResourceType": "Lesson plan",
           "educationalLevel": "Primary and secondary", "inLanguage": ["en", "cy"], "teaches": era["en"],
           "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by-nc/4.0/"}
@@ -302,6 +302,15 @@ CSS = """
 .pk-list a b { font-family: var(--f-display); font-weight: 400; font-size: 1.35rem }
 .pk-list a small { color: var(--muted) }
 @media print {
+  /* a teacher pack on paper: dark text, plain modest headings, each part on fresh ground (outside review, 19 Nov 2026) */
+  .pk-page, .pk-page p, .pk-page li, .pk-page dd, .pk-page dt, .pk-page td, .pk-page th, .pk-page .muted, .pk-page .pk-epi, .pk-page .pk-tl p { color: #111 !important }
+  .pk-page .pk-d, .pk-page .pk-tl time, .pk-page .pk-list a span { color: #333 !important }
+  .pk-page .sub-h { font-size: 16pt !important; line-height: 1.2; margin: 0 0 8pt; color: #000 !important; border-bottom: 1px solid #999; padding-bottom: 3pt }
+  .pk-page .pk-box h2, .pk-page .pk-box h3, .pk-page .pk-person h3 { font-size: 12.5pt !important; color: #000 !important }
+  .pk-page .pk-source blockquote { background: #fff !important; font-size: 12pt; border-left-color: #555 }
+  .pk-page section { padding-block: 8pt !important }
+  .pk-page .answers-key { break-before: page; color: #111 }
+  .pk-page .answers-key summary { color: #000; font-weight: 700; list-style: none }
   .pk-box, .pk-person, .pk-list a { background: #fff !important; break-inside: avoid }
   .pk-card { border-color: #888; break-inside: avoid }
   .pk-tl li { break-inside: avoid }

@@ -95,15 +95,35 @@
 
   /* ---------- menu ---------- */
   var mb = $("#menu-btn"), menu = $("#menu"), tbm = $(".tabbar [data-menu]");
-  function setMenu(open) {
+  /* While the menu is open, Tab stays among its links and the buttons that close it (outside review, 19 Nov 2026);
+     closing it puts focus back on the button that opened it. */
+  var opener = null;
+  function shown(el) { return el && el.getClientRects().length > 0; }
+  function trapList() {
+    var a = [];
+    if (shown(mb)) a.push(mb);
+    $$('a[href], button, input, select, summary, [tabindex]:not([tabindex="-1"])', menu).forEach(function (el) { if (shown(el) && !el.disabled) a.push(el); });
+    if (shown(tbm)) a.push(tbm);
+    return a;
+  }
+  function setMenu(open, from) {
     if (!mb || !menu) return;
+    var was = !menu.hidden, ae = d.activeElement;
     menu.hidden = !open; mb.setAttribute("aria-expanded", open); root.classList.toggle("menu-open", open);
     if (tbm) tbm.setAttribute("aria-expanded", open);
-    if (open) menu.scrollTop = 0;
+    if (open) { menu.scrollTop = 0; opener = from || mb; }
+    else if (was && opener && ae !== opener && (!ae || ae === d.body || menu.contains(ae))) { try { opener.focus(); } catch (e) {} }
   }
-  if (mb) mb.addEventListener("click", function () { setMenu(menu.hidden); });
+  if (mb) mb.addEventListener("click", function () { setMenu(menu.hidden, mb); });
   /* the phone bar along the bottom (Search, Timeline, Map, Menu): its Menu button opens and closes the same menu */
-  if (tbm) tbm.addEventListener("click", function () { setMenu(menu.hidden); });
+  if (tbm) tbm.addEventListener("click", function () { setMenu(menu.hidden, tbm); });
+  d.addEventListener("keydown", function (e) {
+    if (e.key !== "Tab" || !menu || menu.hidden) return;
+    var a = trapList(); if (!a.length) return;
+    var i = a.indexOf(d.activeElement), n = e.shiftKey ? i - 1 : i + 1;
+    if (i < 0) n = e.shiftKey ? a.length - 1 : 0;
+    e.preventDefault(); a[(n + a.length) % a.length].focus();
+  });
   /* the menu's groups are <details>, open in the HTML; on phones all but Explore and Read start folded, so the twelve ages are one tap */
   if (menu) {
     var narrow = window.matchMedia && matchMedia("(max-width: 760px)");
@@ -113,7 +133,20 @@
     });
   }
   if (menu) menu.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
-  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && !menu.hidden) { setMenu(false); mb.focus(); } });
+  d.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu && !menu.hidden) { var o = opener || mb; setMenu(false); o.focus(); } });
+
+  /* "Spotted a mistake?": the email names the address the reader is really on, with its language, filters or planned day */
+  d.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a.pi-report, a[data-report]");
+    if (!a || a.getAttribute("href").indexOf("mailto:") !== 0) return;
+    var h = a.getAttribute("href"), m = /[?&]body=Page%3A%20([^%]*(?:%(?!0A)[0-9A-F]{2}[^%]*)*)/i.exec(h);
+    if (m) a.setAttribute("href", h.replace(m[1], encodeURIComponent(location.href)));
+  }, true);
+
+  /* printing: the answers to worksheets and quiz sheets go on paper too, then fold away again */
+  var folded = [];
+  window.addEventListener("beforeprint", function () { folded = $$("details.answers-key:not([open])"); folded.forEach(function (x) { x.open = true; }); });
+  window.addEventListener("afterprint", function () { folded.forEach(function (x) { x.open = false; }); folded = []; });
 
   /* ---------- scroll progress + back to top ---------- */
   var bar = $("#progress"), top = $("#to-top"), tick = false;
