@@ -102,6 +102,10 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Pictures: look in `src/photo_files.json` (local copies) with credits from `src/commons_credits.json` before going to Commons, which answers 429 from here.
 - Theories (Waun Mawn, Gors Fawr, Thom, star lines) go in clearly as theories, with who put them forward and who answered. Files: `src/sunstones.py`, `_en`, `_cy`.
 
+### A long read that answers Ifan's question with the evidence: Wales against Rome (19 November 2026)
+- For a "was it really so?" question, search `cites.S` notes first (Tacitus, Lloyd 1911, Cadw, Coflein, Heneb were all there); add only the few new sources (`rr-*` in `src/againstrome.py`) after a web search. End with an honest section (what goes against the idea) and a "What the evidence says" answer to each question.
+- Two threads writing linked long reads: each puts the other's `story-….html` in `links=` straight away; the build hides it until the other page exists.
+
 ### Google Search Console warnings (19 November 2026)
 - Never mark a past happening as schema.org `Event`, even nested in `about`: Google treats Events as things to attend and asks for startDate, organizer etc. Battle pages now use `about: Thing` plus `contentLocation` (src/battlepages.py).
 - To check the sitemap: pull every `<loc>` from the live sitemap-*.xml files and `curl -I` them with `xargs -P 16`; all should be 200. Do the same for the 301 targets in `_site/_redirects` (skip `:slug` lines).

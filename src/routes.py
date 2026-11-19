@@ -66,6 +66,7 @@ CY_NAMES = {
     "story-lost-letters": "llythrennau-coll-y-gymraeg",
     "story-voice-for-peace": "llais-dros-heddwch",
     "story-sun-stones": "meini-ar-haul",
+    "story-wales-against-rome": "cymru-yn-erbyn-rhufain",
     "story-changed-the-world": "cymry-a-newidiodd-y-byd",
     "story-black-ox-bank": "banc-yr-eidion-du",
     "story-long-drove": "y-daith-hir",

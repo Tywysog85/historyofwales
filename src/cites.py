@@ -1113,6 +1113,8 @@ from peace import CITES as _PEACEC  # noqa: E402  (The voice of Wales for peace,
 S.update(_PEACEC)
 from sunstones import CITES as _SUNSC  # noqa: E402  (Built to the sun, src/sunstones.py)
 S.update(_SUNSC)
+from againstrome import CITES as _AGRC  # noqa: E402  (Wales against Rome, src/againstrome.py)
+S.update(_AGRC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
 S.update(_LTRSC)
 from blackox import CITES as _BOXC  # noqa: E402  (The Black Ox Bank, src/blackox.py)

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Wales against Rome: thirty years of war, and a lighter hold than you might think", "Cymru yn erbyn Rhufain: deng mlynedd ar hugain o ryfel, a gafael ysgafnach nag y tybiwch",
+     "A new long read: Rome took the lowlands of Britain in four years and needed more than thirty for Wales. The Silures who wore out a governor, the Ordovices, Môn attacked twice, and how lightly Rome held most of Wales, with only two towns, few villas and forts emptied within two generations.",
+     "Erthygl newydd: cipiodd Rhufain iseldiroedd Prydain mewn pedair blynedd ac roedd angen mwy na deng mlynedd ar hugain arni i gipio Cymru. Y Silwriaid a lethodd lywodraethwr, yr Ordoficiaid, Môn dan ymosodiad ddwywaith, a pha mor ysgafn y daliodd Rhufain y rhan fwyaf o Gymru, gyda dim ond dwy dref, ychydig filâu a chaerau a wagiwyd o fewn dwy genhedlaeth.",
+     "story-wales-against-rome.html"),
     ("2026-11-19", "Built to the sun: the stones and tombs of Wales that face the solstice", "Wedi’u codi at yr haul: meini a beddrodau Cymru sy’n wynebu’r heuldro",
      "A new long read: Bryn Celli Ddu on Ynys Môn, built five thousand years ago so that the midsummer sunrise shines into its chamber; the Preseli bluestones of Stonehenge; Waun Mawn, Bedd Arthur and Gors Fawr; and Iolo Morganwg’s midsummer Gorsedd of 1792.",
      "Erthygl newydd: Bryn Celli Ddu ar Ynys Môn, a godwyd bum mil o flynyddoedd yn ôl fel bod codiad haul canol haf yn tywynnu i’w siambr; cerrig gleision y Preseli yng Nghôr y Cewri; Waun Mawn, Bedd Arthur a Gors Fawr; a Gorsedd ganol haf Iolo Morganwg yn 1792.",
