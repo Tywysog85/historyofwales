@@ -67,6 +67,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Book lists grouped by kind, oldest first (19 November 2026)
+- `src/bookorder.py`: `year_of(date line)` reads the first year or century ("c. 1250", "13th century", "1470s"); `oldest_first(list, key)` sorts by it.
+- Library: each book sits in a group in `SHELVES` (src/library.py); a book not named there goes in "Later books". `YEAR` fixes a book whose date line has no usable year. Prev/next follow the same order.
+- The old books of Wales, Books and authors (each kind) and Further reading are sorted oldest first by the date shown.
+
 ### Reader-journey checks from the outside review (19 November 2026)
 - `node tools/journey_check.js [address]` (site served on port 8765 by default) checks: a filter and a planned day survive EN/CY, the menu keeps Tab inside and Esc returns focus, no header overflow at 320 px, teacher pack print colours, "Spotted a mistake?" names the real address, Where in Wales? by keyboard, People search, the timeline's "Choose an age". Run it after changing any of these.
 - EN/CY carry `?…` and `#…` across (SWITCH_JS in `src/welshpages.py`); features that keep choices in the address get this free. The mistake email gets `location.href` when pressed (`site.js`).

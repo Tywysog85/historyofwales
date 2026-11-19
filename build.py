@@ -59,6 +59,7 @@ import saints_rich as SAR  # noqa: E402  (fuller saints' region pages, src/saint
 import onthisday as OTD  # noqa: E402
 import arthur as AR  # noqa: E402
 import mabinogion as MB  # noqa: E402
+import bookorder as BO  # noqa: E402  (book lists oldest first)
 import literature as LT  # noqa: E402  (literature.html, books.html, triads.html)
 import laws as LW  # noqa: E402  (the Laws of Hywel Dda page, laws.html)
 import people2 as P2  # noqa: E402
@@ -2047,7 +2048,7 @@ def bookshelf_page():
     def group(items):
         out = ""
         for kind, en, cy in REF_KINDS:
-            xs = [it for it in items if it[0] == kind]
+            xs = BO.oldest_first([it for it in items if it[0] == kind], lambda it: it[3])   # oldest first by the date shown
             if xs:
                 out += f'<h3>{bi(en, cy)}</h3><ul>{"".join(li(it) for it in xs)}</ul>'
         return out
@@ -2784,6 +2785,8 @@ LT.DOORS.insert(next(i for i, d in enumerate(LT.DOORS) if d[0] == "books.html") 
                 ("manuscripts.html", "The medieval manuscripts of Wales", "Llawysgrifau canoloesol Cymru",
                  "Every great book written by hand in medieval Wales, and where to read it online.", "Pob llyfr mawr a ysgrifennwyd â llaw yng Nghymru’r Oesoedd Canol, a ble i’w ddarllen ar-lein.", "trea-st-chad"))
 BOOK_ERAS = {"earliest": "saints", "four": "medieval", "great": "medieval", "more": "medieval", "print": "tudor", **OB.MSS.ERAS}
+for _g in LT.BOOK_GROUPS:   # each group oldest first, by the date on its card (Ifan, 19 November 2026)
+    _g["books"] = BO.oldest_first(_g["books"], lambda b: b["date"])
 ALL_BOOKS = [(b, g) for g in LT.BOOK_GROUPS for b in g["books"]]
 
 
@@ -4988,7 +4991,7 @@ def reading_page():
     n = len(D.READING)
     main = (hero("tudor", f'<a href="index.html">{SITE}</a>', "book", "Further reading", "Darllen pellach", "The best books on Welsh history", "Y llyfrau gorau ar hanes Cymru",
                  f"The {n} books we would hand anyone who wants to know the story of Wales.", f"Y {n} llyfr y byddem yn eu rhoi i unrhyw un sydd am wybod stori Cymru.", art="book")
-            + section(f'<div class="narrow"><section class="refs"><ul>{"".join(li(r) for r in D.READING)}</ul></section>'
+            + section(f'<div class="narrow"><section class="refs"><ul>{"".join(li(r) for r in BO.oldest_first(D.READING, lambda r: r["n"]))}</ul></section>'
                       f'<p class="refs-all"><a class="btn solid" href="books-and-authors.html">{bi("Every book on the site, with its authors, period by period", "Pob llyfr ar y wefan, gyda’u hawduron, fesul cyfnod")} →</a></p>'
                       f'<p class="refs-all"><a class="btn" href="online-sources.html">{bi("The best websites on Welsh history", "Y gwefannau gorau ar hanes Cymru")} →</a> <a class="btn" href="videos.html">{bi("Videos on Welsh history", "Fideos am hanes Cymru")} →</a></p></div>', top=True))
     return page("further-reading.html", "Further reading: the best books on Welsh history · History of Wales",
