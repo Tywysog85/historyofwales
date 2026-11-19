@@ -904,3 +904,9 @@ for _k, _v in _SPGP.PICS.items():
         continue
     EXTRA[_v[0]] = tuple(_v[1:6])
     PAGE[f"person-{_k}.html"] = "c:" + _v[0]
+
+import ww2 as _WW2P  # Wales at War and The Blitz on Wales (src/ww2.py)
+for _fig in _WW2P.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+PAGE["story-wales-at-war.html"] = "c:" + _WW2P.HUB_TOP + "@50% 50%"
+PAGE["story-blitz-on-wales.html"] = "c:" + _WW2P.BLITZ_TOP + "@50% 40%"
