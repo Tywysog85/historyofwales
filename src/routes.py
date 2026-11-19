@@ -173,10 +173,23 @@ HEAD = '<base href="/">\n' + shim()
 _CY_HEAD = re.compile(r'<base href="\.\./">\n<script>\(function\(\)\{var P=location\.pathname.*?</script>\n', re.S)
 
 
+_CHARSET = '<meta charset="utf-8">\n'
+
+
 def _head(doc):
     if _CY_HEAD.search(doc):
-        return _CY_HEAD.sub(lambda m: HEAD, doc, count=1)
-    return re.sub(r"(<head\b[^>]*>\n?)", lambda m: m.group(1) + HEAD, doc, count=1)
+        doc = _CY_HEAD.sub(lambda m: HEAD, doc, count=1)
+    else:
+        doc = re.sub(r"(<head\b[^>]*>\n?)", lambda m: m.group(1) + HEAD, doc, count=1)
+    return charset_first(doc)
+
+
+def charset_first(doc):
+    """<meta charset> must sit in the first 1024 bytes (fourth audit, 19 Nov 2026): put it first in <head>, before the router."""
+    if _CHARSET not in doc[:20000]:
+        return doc
+    doc = doc.replace(_CHARSET, "", 1)
+    return re.sub(r"(<head\b[^>]*>\n?)", lambda m: m.group(1) + _CHARSET, doc, count=1)
 
 
 def relocate(pages, base_url):

@@ -1,16 +1,17 @@
 // Faster repeat visits, and the site still opens offline.
-// - Pages (HTML) are fetched fresh when online and served from the cache when offline.
+// - Pages (HTML) are fetched fresh when online and served from the cache when offline; a page never visited falls back to
+//   the home page in its own language (only "/" and "/cy/" are kept ahead: "/index.html" answers with a redirect).
 // - Files with a version in their address (site.js?v=…, hero3d.js?v=7) never change under that address,
 //   so they come straight from the cache once fetched (cache first).
 // - Pictures, fonts and the 3D files come from the cache at once and are checked in the background,
 //   so a picture that is replaced under the same name shows from the next visit (stale while revalidate).
 // - Sound files are left alone: browsers ask for them in pieces, which a cache cannot answer.
-const PAGES = "history-of-wales-v7";
+const PAGES = "history-of-wales-v8";
 const FILES = "history-of-wales-files-1";
 const MAX_FILES = 600; // oldest files are dropped past this, so the cache never grows without end
 const ASSET = /\.(?:webp|jpe?g|png|gif|svg|ico|glb|gz|woff2?|css|js|webmanifest)$/i;
 
-self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(PAGES).then((c) => c.addAll(["./", "./index.html"]))); });
+self.addEventListener("install", (e) => { self.skipWaiting(); e.waitUntil(caches.open(PAGES).then((c) => c.addAll(["./", "./cy/"]))); });
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== PAGES && k !== FILES).map((k) => caches.delete(k)))));
   self.clients.claim();
@@ -46,5 +47,5 @@ self.addEventListener("fetch", (e) => {
   e.respondWith(fetch(req).then((res) => {
     if (res.ok && res.type === "basic") { const copy = res.clone(); caches.open(PAGES).then((c) => c.put(req, copy)); }
     return res;
-  }).catch(() => caches.match(req).then((r) => r || caches.match("./index.html"))));
+  }).catch(() => caches.match(req).then((r) => r || caches.match(url.pathname.startsWith("/cy/") ? "./cy/" : "./"))));  // offline: Welsh pages fall back to the Welsh home
 });

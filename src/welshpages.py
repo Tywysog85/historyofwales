@@ -231,7 +231,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         lede = _first(cy, r'<p class="lede"[^>]*>(.*?)</p>') or _first(cy, r'<main id="main">.*?<p\b[^>]*>(.{80,}?)</p>')
         en_title = _first(doc, r"<title>(.*?)</title>")
         if name == "index.html" or not h1:
-            title = en_title.replace("History of Wales", "Hanes Cymru") if name != "index.html" else "Hanes Cymru: hanes Cymru o’r dechrau hyd heddiw"
+            title = en_title.replace("History of Wales", "Hanes Cymru") if name != "index.html" else "Hanes Cymru: o’r bobl gyntaf hyd heddiw"
         else:
             title = h1 if "Hanes Cymru" in h1 else f"{h1} · Hanes Cymru"
         title = tidy_title(title)
@@ -260,6 +260,9 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         cy = _cy_links(cy, name)
         cy = _with_switch_js(cy.replace(SWITCH_BUTTONS, _switch(en_href_from_cy, cy_href, "cy"), 1))  # after _cy_links, so EN stays English
         cy = cy.replace("<head>\n", "<head>\n" + CY_HEAD, 1)
+        cy = cy.replace('<link rel="manifest" href="manifest.webmanifest">', '<link rel="manifest" href="manifest-cy.webmanifest">', 1)  # installs as Hanes Cymru, opens /cy/
+        cy = cy.replace('<link rel="alternate" type="application/atom+xml" title="History of Wales: what’s new and on this day"',
+                        '<link rel="alternate" type="application/atom+xml" hreflang="en" title="Hanes Cymru: beth sy’n newydd (yn Saesneg)"', 1)  # the one feed is in English
         out["cy/" + name] = cy
     _unique_titles(out, tidy_title)
     return out

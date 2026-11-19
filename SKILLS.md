@@ -67,9 +67,9 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
-### Buttons readers can't miss; Show all / Clear all chips (19 November 2026)
+### Buttons readers can't miss; "All" chip first (19 November 2026)
 - Map page: "Plan a day out" is a filled red bar (`.near-plan`, src/map_section.html, v6.css) right under the town search. `nearPlan()` in src/app.js sets its link to `visit.html?from=<town>` (or `?from=@lat,lon` for Use my location); Clear resets it.
-- Sites and castles maps: "Show all" / "Clear all" (`.cm-all`, src/refpages.py, build.py, castles.js) so a reader can clear everything, then tap one kind.
+- Chip sets that start with everything on (sites and castles maps, the day-out planner's kinds) start with a lit "All"/"Y cyfan" chip and every kind unlit (Ifan: like the timeline's ages). Tap a kind to see only it, more to add, All to reset (`.cm-allchip` in castles.js, `.vp-kall` in visitplan.js). Never a Clear all button.
 
 ### Book lists grouped by kind, oldest first (19 November 2026)
 - `src/bookorder.py`: `year_of(date line)` reads the first year or century ("c. 1250", "13th century", "1470s"); `oldest_first(list, key)` sorts by it.
@@ -514,3 +514,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 ### Checking old poems quoted in Barddas (18 November 2026)
 - sacred-texts.com is blocked for the cloud and Cloudflare-blocks PowerShell on the PC: in the Remote Control session, read it in the in-app browser. Barddas now lives at sacred-texts.com/book/the-barddas-of-iolo-morganwg-vol-i/...
 - To check a Dafydd ap Gwilym line, download all 171 poems from dafyddapgwilym.net and grep (allow for modern spelling); quote Swansea's own translation, not Barddas's. GPC (geiriadur.ac.uk) gives dated first uses of a word. Used for `src/coelbren.py`.
+
+### Technical audit fixes (19 November 2026)
+- `<meta charset>` is moved first in `<head>` by `routes.charset_first()` (must be in the first 1,024 bytes). Welsh pages use `manifest-cy.webmanifest`; sw.js keeps "/" and "/cy/" for offline (raise `PAGES` when the precache changes).
+- `seo.tidy_title()` cuts any title over 65 characters at a break, else at a word with "…". The timeline lists every event in its HTML (`_tl_ssr()` in build.py); app.js replaces it.
+- Security headers in `src/static/_headers` (HSTS without includeSubDomains, frame-ancestors 'self', Permissions-Policy with geolocation=(self) for the "near me" buttons). Page-top photos get their caption as alt text (`pictures._alt`).

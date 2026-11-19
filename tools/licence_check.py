@@ -66,7 +66,7 @@ def main():
             ii = (p.get("imageinfo") or [{}])[0]
             md = ii.get("extmetadata", {})
             val = lambda k: strip(md.get(k, {}).get("value", ""))  # noqa: E731
-            rec.update(by=val("Artist"), credit=val("Credit")[:200], lic=val("LicenseShortName"), licu=val("LicenseUrl"),
+            rec.update(by=val("Artist"), credit=val("Credit")[:200], lic=val("LicenseShortName"), licu=val("LicenseUrl").replace("http://", "https://", 1),
                        terms=val("UsageTerms")[:200], attr=val("AttributionRequired"), restr=val("Restrictions"))
             if val("NonFree") and val("NonFree").lower() not in ("false", "0", ""):
                 rec["nonfree"] = True
