@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Where the first Britons came from: the evidence of the ground and the story of Brutus", "O ble y daeth y Brythoniaid cyntaf: tystiolaeth y tir a stori Brutus",
+     "A new long read: Welsh tradition holds that the Britons came from Troy by way of Gaul in the days of Brutus. Ancient DNA tells of farmers from Anatolia, the Beaker people from beyond the Black Sea and a great crossing from Gaul around 1000 BC, and British tin reached the Mediterranean in the age of Troy.",
+     "Erthygl newydd: mae traddodiad Cymru yn dal i’r Brythoniaid ddod o Gaerdroea drwy Âl yn nyddiau Brutus. Mae DNA hynafol yn sôn am ffermwyr o Anatolia, pobl y Bicer o’r tu hwnt i’r Môr Du a chroesiad mawr o Âl tua 1000 CC, a chyrhaeddodd tun Prydain Fôr y Canoldir yn oes Caerdroea.",
+     "story-first-britons.html"),
     ("2026-11-19", "The Roman fort near Crymych and the camp of Macsen Wledig", "Y gaer Rufeinig ger Crymych a gwersyll Macsen Wledig",
      "A new long read: the Roman fort found beside Crymych in 2024, a short ride from Frenni Fawr where the Dream of Macsen Wledig places the emperor’s camp, with its granaries, stylus, kiln and leat, its builder Frontinus, and coins from Macsen’s own years.",
      "Erthygl newydd: y gaer Rufeinig a gafwyd ger Crymych yn 2024, daith fer o Frenni Fawr lle mae Breuddwyd Macsen Wledig yn gosod gwersyll yr ymerawdwr, gyda’i hysguboriau, ei phin ysgrifennu, ei hodyn a’i ffrwd, ei hadeiladwr Frontinus, a darnau arian o flynyddoedd Macsen ei hun.",
