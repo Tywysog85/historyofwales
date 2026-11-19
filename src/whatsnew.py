@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Iron and tinplate", "Haearn a thunplat",
+     "A new long read on Welsh iron and tinplate: Hanbury’s rolling mill and the first tinplate at Pontypool, the four great works of Merthyr, Trevithick’s first railway journey, the Rising of 1831 and Dic Penderyn, Dowlais steel and Tinopolis, and the McKinley tariff of 1890. With new pages on Richard Crawshay, John Hanbury, Cyfarthfa Castle, the Dowlais ironworks and the Kidwelly tinplate works.",
+     "Darlleniad hir newydd am haearn a thunplat Cymru: melin rolio Hanbury a’r tunplat cyntaf ym Mhont-y-pŵl, pedwar gwaith mawr Merthyr, taith reilffordd gyntaf Trevithick, Gwrthryfel 1831 a Dic Penderyn, dur Dowlais a Thre’r Sosban, a thariff McKinley 1890. Gyda thudalennau newydd ar Richard Crawshay, John Hanbury, Castell Cyfarthfa, gwaith haearn Dowlais a gwaith tunplat Cydweli.",
+     "story-iron-and-tinplate.html"),
     ("2026-11-19", "More coins found in Wales, and more inscribed stones", "Rhagor o ddarnau arian a gafwyd yng Nghymru, a rhagor o gerrig arysgrifedig",
      "Eleven more coins on the coins long read, each with its markings read: CATTI’s gold, Constantine from Powys, Gratian and Theodosius from Macsen’s story, a Coenwulf penny, Simond of Rhuddlan, Mary I’s ‘rose without a thorn’ and the plume coins of the King’s Mint at Aberystwyth; and six more stones pictured in the inscribed stones gallery, among them Cantiori of Penmachno and Llanfaglan.",
      "Un ar ddeg o ddarnau arian eraill yn y darlleniad hir ar ddarnau arian, a’u marciau wedi’u darllen: aur CATTI, Cystennin o Bowys, Gratian a Theodosius o hanes Macsen, ceiniog Coenwulf, Simond o Ruddlan, ‘rhosyn heb ddraen’ Mari I a darnau’r plu o Fathdy’r Brenin yn Aberystwyth; a chwe charreg arall â llun yn oriel y cerrig arysgrifedig, yn eu plith Cantiori Penmachno a Llanfaglan.",

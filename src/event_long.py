@@ -34,13 +34,14 @@ import event_long_industrial_c as _industrial_c
 import event_long_industrial_d as _industrial_d
 import event_long_industrial_e as _industrial_e
 import event_long_industrial_f as _industrial_f  # the wool long read (src/wool.py)
+import event_long_industrial_g as _industrial_g  # the iron and tinplate long read (src/iron.py)
 import event_long_modern_a as _modern_a
 import event_long_modern_b as _modern_b
 import event_long_modern_c as _modern_c
 import event_long_today_a as _today_a
 import event_long_today_b as _today_b
 
-FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _dafydd, _tudor, _tudor_b, _revival, _revival_b, _industrial_a, _industrial_b, _industrial_c, _industrial_d, _industrial_e, _industrial_f, _modern_a, _modern_b, _modern_c, _today_a, _today_b]
+FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _dafydd, _tudor, _tudor_b, _revival, _revival_b, _industrial_a, _industrial_b, _industrial_c, _industrial_d, _industrial_e, _industrial_f, _industrial_g, _modern_a, _modern_b, _modern_c, _today_a, _today_b]
 
 LONG, CITES = {}, {}
 for _m in FILES:
