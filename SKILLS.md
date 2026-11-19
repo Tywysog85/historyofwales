@@ -169,6 +169,11 @@ The timeline's age chips (`#tl-filter`) stack down the page under 600 px: a one-
 - Digital Bodleian, BL (bl.digirati.io) and Parker (purl.stanford.edu) manifests work the same way. Always look at the image to confirm the text. Results: `_research/msimages/index.json`.
 - On the site: web-sized copies in `src/static/manuscripts/<id>-N.webp`, details in `src/ms_images.json`; `src/ms_images.py` adds a "The manuscript" section to the text page (not `src/manuscripts.py`, which is the manuscripts section).
 
+### Wool and flannel: a pasted draft long read with its own pages (19 November 2026)
+- Same pattern as the drowned valleys (`src/wool.py`, `wool_en.py`, `wool_cy.py`, corrections listed at the top). New person/place/event write-ups went in new files the loaders already look for: `person_long_industrial_j.py`, `place_long_industrial_e.py`, and `event_long_industrial_f.py` (added to `FILES` in `src/event_long.py`). Person files stop at suffix `_n`, place files at `_h`.
+- `figs={...}` ("!! key" pictures) work on person pages only; place and event pages take just the page-top picture (`PAGE` in `src/pictures.py`).
+- Commons answered 429 all afternoon: look in `src/photo_files.json` / `src/commons_credits.json` first, as many photos already have a local copy. A story `art=` must be a key of `MOTIF` in `src/art.py`.
+
 ### Drowned valleys: a draft long read, Commons pictures without downloads (18 November 2026)
 - A draft from another AI tool goes in like Ifan's own long reads (`src/drowned.py`, `drowned_en.py`, `drowned_cy.py`), with every correction listed at the top of `drowned.py`; check the draft against pages the site already has (here Tryweryn, MAC, FWA) and link to them instead of repeating them.
 - Commons downloads 429 from the cloud, but the Commons API search and imageinfo calls work if paced (retry after a few seconds). A page-top picture can be `"c:<Commons file>"` with an `EXTRA` credit in `src/pictures.py`: it shows from Commons until "Fetch photos" keeps a copy, and it also clears the "no picture of their own" stop for new places, people and events.

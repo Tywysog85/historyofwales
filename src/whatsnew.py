@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Wool, flannel and the looms of Wales", "Gwlân, gwlanen a gwyddiau Cymru",
+     "A new long read on the Welsh woollen trade: the fulling mills and the cloth markets of the border, Newtown, ‘the Leeds of Wales’, the Llanidloes rising of 1839, Pryce Jones and the first mail order in the world, and the mills of the Teifi that clothed the coalfield. With new pages on J. Geraint Jenkins, the National Wool Museum and the Newtown Textile Museum.",
+     "Darlleniad hir newydd am fasnach wlân Cymru: y pandai a marchnadoedd brethyn y ffin, y Drenewydd, ‘Leeds Cymru’, gwrthryfel Llanidloes yn 1839, Pryce Jones a’r archebu drwy’r post cyntaf yn y byd, a melinau Teifi a ddilladodd y maes glo. Gyda thudalennau newydd ar J. Geraint Jenkins, Amgueddfa Wlân Cymru ac Amgueddfa Decstilau’r Drenewydd.",
+     "story-wool-and-the-looms.html"),
     ("2026-11-19", "Twelve more saints of Wales", "Deuddeg arall o seintiau Cymru",
      "The second batch of saints’ pages: Ffraid of the Llansanffraid churches, Ciwa of Llangiwa, Ffinan of Llanffinan, Teyrnog of Llandyrnog, Ufelwy, Cyngar of Llangefni and Yr Hob, Lleuddad abbot of Enlli, Elined of Slwch, Amwn Ddu, father of Samson, Ceinwen, Cynidr of Llangynidr and Glasbury, and Peulin, teacher of Dewi and Teilo.",
      "Ail swp tudalennau’r saint: Ffraid eglwysi Llansanffraid, Ciwa o Langiwa, Ffinan o Lanffinan, Teyrnog o Landyrnog, Ufelwy, Cyngar o Langefni a’r Hob, Lleuddad abad Enlli, Elined o’r Slwch, Amwn Ddu, tad Samson, Ceinwen, Cynidr o Langynidr a’r Clas ar Wy, a Pheulin, athro Dewi a Theilo.",

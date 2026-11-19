@@ -860,6 +860,20 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
     PAGE[_pg] = "c:" + _fig[0] + "@" + _at
 
+import wool as _WOOLP
+EXTRA[_WOOLP.TOP] = _WOOLP.TOP_CREDIT
+PAGE["story-wool-and-the-looms.html"] = "c:" + _WOOLP.TOP + "@50% 45%"
+for _pg, _k in (("place-wool-museum.html", "cambrian-mills"), ("place-newtown-textile-museum.html", "newtown"),
+                ("person-j-geraint-jenkins.html", "cambrian-mills"), ("event-the-mills-of-the-west.html", "cambrian-mills"),
+                ("event-the-national-wool-museum-is-founded.html", "cambrian-mills")):
+    _fig = _WOOLP.FIGS[_k]
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+    PAGE[_pg] = "c:" + _fig[0] + "@50% 50%"
+for _k in ("station", "warehouse"):
+    _fig = _WOOLP.FIGS[_k]
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+PAGE["event-the-llanidloes-rising.html"] = "c:Llanidloes Great Oak Street.jpg"
+
 # Every Welsh saint with a page (src/saintpages.py): a church or holy well of the saint, shown from Commons.
 import saintpages as _SPGP
 for _k, _v in _SPGP.PICS.items():
