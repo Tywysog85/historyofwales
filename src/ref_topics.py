@@ -79,7 +79,7 @@ TOPICS = [
     "Yn y Rhyfel Byd Cyntaf cipiodd yr Adran Gymreig (38ain) Goed Mametz, ac enillodd y bardd Hedd Wyn gadair Eisteddfod 1917 bum wythnos wedi iddo syrthio yn Pilckem. Cedwir eu cof yn Yr Ysgwrn, ym Mametz ac yng nghofebion pob tref a phentref yng Nghymru.",
     "Yn yr Ail Ryfel Byd daeth yr awyrennau bomio am borthladdoedd Caerdydd, Abertawe a Doc Penfro, cafodd dau gan mil o faciwîs gartref yng Nghymru, glaniodd 2il Fataliwn Cyffinwyr De Cymru ar Draeth Gold ar Ddiwrnod D, y Gwarchodlu Cymreig oedd y cyntaf i mewn i Frwsel, ac enillodd yr Is-gapten Tasker Watkins Groes Fictoria yn Normandi."],
    people=["caratacus", "cadwallon", "owain-gwynedd", "gwenllian", "yr-arglwydd-rhys", "llywelyn-fawr", "llywelyn-ap-gruffudd", "madog-ap-llywelyn", "owain-lawgoch", "hywel-y-fwyall", "owain-glyndwr", "rhys-gwilym-ap-tudur", "harri-tudur", "rhys-ap-thomas", "jemima-nicholas", "hedd-wyn", "tasker-watkins", "alun-lewis", "simon-weston"],
-   reads=["battles.html", "castles.html", "story-unconquered.html", "story-glyndwr.html", "story-longbow.html", "story-castles.html", "story-wales-at-war.html", "story-blitz-on-wales.html"],
+   reads=["battles.html", "castles.html", "story-unconquered.html", "story-glyndwr.html", "story-longbow.html", "story-castles.html", "story-wales-at-war.html", "story-blitz-on-wales.html", "story-home-front-wales.html", "story-welsh-regiments-1944.html"],
    az=["hillfort", "offas-dyke", "teulu", "penteulu", "longbow", "motte", "welsh-castles", "iron-ring", "glyndwr-rising", "welsh-guards"],
    faq=["caradog", "normans", "so-many-castles", "gwenllian", "1282", "glyndwr", "lawgoch", "longbow", "fishguard", "hedd-wyn"],
    docs=["tacitus", "snowdon1282", "indenture"],
