@@ -124,11 +124,10 @@
     if (i < 0) n = e.shiftKey ? a.length - 1 : 0;
     e.preventDefault(); a[(n + a.length) % a.length].focus();
   });
-  /* the menu's groups are <details>, open in the HTML; on phones all but Explore and Read start folded, so the twelve ages are one tap */
+  /* the menu's groups are <details>, open in the HTML; every group starts open on phones too (Ifan, 19 Nov 2026), and a tap folds one */
   if (menu) {
     var narrow = window.matchMedia && matchMedia("(max-width: 760px)");
     Array.prototype.forEach.call(menu.querySelectorAll("details.menu-group"), function (el) {
-      if (narrow && narrow.matches && !el.classList.contains("mg-keep")) el.open = false;
       el.addEventListener("toggle", function () { if (!el.open && !(narrow && narrow.matches)) el.open = true; });
     });
   }
