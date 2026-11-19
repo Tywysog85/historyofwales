@@ -193,7 +193,7 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 ### Technical audit fixes (19 November 2026)
 - `<meta charset>` is moved first in `<head>` by `routes.charset_first()` (must be in the first 1,024 bytes). Welsh pages use `manifest-cy.webmanifest`; sw.js keeps "/" and "/cy/" for offline (raise `PAGES` when the precache changes).
 - `seo.tidy_title()` cuts any title over 65 characters at a break, else at a word with "…". The timeline lists every event in its HTML (`_tl_ssr()` in build.py); app.js replaces it.
-- Every English year label reads "AD 560", "AD 1282" (`year_label`, app.js `yearLabel` and the year dial, quiz options in `weeklyquiz.py`, age spans at the end of `src/data.py`); Welsh: "560 OC", plain "1282". Top bar: "Learn Welsh" / "Dysgu Cymraeg".
+- Years before 1000 read "AD 560" in English, later years plain "1282" (`year_label`, app.js `yearLabel`), "560 OC" in Welsh. Ifan tried AD on every year (PR #719) and changed his mind the same evening. Top bar: "Learn Welsh" / "Dysgu Cymraeg".
 - Security headers in `src/static/_headers` (HSTS without includeSubDomains, frame-ancestors 'self', Permissions-Policy with geolocation=(self) for the "near me" buttons). Page-top photos get their caption as alt text (`pictures._alt`).
 
 ### A person's own book as the source (19 November 2026)
