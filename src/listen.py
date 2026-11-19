@@ -159,11 +159,12 @@ def _mins(s):
 
 
 RELEASE_URL = "https://github.com/Tywysog85/historyofwales/releases/download/"
-# The sound is not part of the website (GitHub Pages holds 1 GB at most). It stays on the repository's releases and
-# reaches the reader through the site's Cloudflare Worker (worker/src/index.js, /listen/<release>/<file>), which sends
-# it as audio/mp4 with seeking (Range) allowed. deploy.yml gives the build the Worker's address in LISTEN_URL; without
-# it (a build on a computer) the player uses the release's own address, which plays in most browsers.
-LISTEN_URL = os.environ.get("LISTEN_URL", "").strip().rstrip("/")
+# The sound is not part of the website (too many big files). Since GitHub flagged the account (18 Nov 2026) the
+# releases are hidden from the public, so the Worker could no longer fetch them and every Listen box said "the sound
+# could not be loaded" (19 Nov). The files now live in their own Cloudflare Pages project, historyofwales-audio,
+# as <release>/<file> (uploaded from Ifan's PC: SKILLS.md, "Listen audio host"). LISTEN_URL can still point elsewhere.
+AUDIO_HOST = "https://historyofwales-audio.pages.dev"
+LISTEN_URL = (os.environ.get("LISTEN_URL", "").strip() or AUDIO_HOST).rstrip("/")
 LABELS = {"story": ("Listen to this long read", "Gwrando ar yr erthygl hon"),
           "page": ("Listen to this page", "Gwrando ar y dudalen hon")}
 

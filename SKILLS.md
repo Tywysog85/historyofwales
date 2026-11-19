@@ -67,6 +67,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Listen audio host (19 November 2026)
+- Since GitHub flagged the account (18 Nov) the repo and its releases are hidden from the public, so the Worker route broke ("the sound could not be loaded" everywhere). Audio now lives in Cloudflare Pages project `historyofwales-audio` as `<release>/<file>`; `src/listen.py` AUDIO_HOST is the default LISTEN_URL.
+- Upload from the PC: `python tools/audio_host.py _work/audio` (downloads only new files, using Git's sign-in; releases are found by tag, as the release list comes back empty) then `npx wrangler pages deploy _work/audio --project-name historyofwales-audio --branch main`. Do this after every recording run.
+- If a sound file still fails, listen.js hides the Listen box and buttons instead of showing an error.
+
 ### Buttons readers can't miss; "All" chip first (19 November 2026)
 - Map page: "Plan a day out" is a filled red bar (`.near-plan`, src/map_section.html, v6.css) right under the town search. `nearPlan()` in src/app.js sets its link to `visit.html?from=<town>` (or `?from=@lat,lon` for Use my location); Clear resets it.
 - Chip sets that start with everything on (sites and castles maps, the day-out planner's kinds) start with a lit "All"/"Y cyfan" chip and every kind unlit (Ifan: like the timeline's ages). Tap a kind to see only it, more to add, All to reset (`.cm-allchip` in castles.js, `.vp-kall` in visitplan.js). Never a Clear all button.
