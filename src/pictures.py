@@ -911,7 +911,10 @@ for _fig in _IRONP.FIGS.values():
 
 import bluebooks as _BBP  # The Blue Books of 1847 (src/bluebooks.py)
 PAGE["story-blue-books.html"] = "c:" + _BBP.TOP + "@50% 30%"
-for _fig in list(_BBP.FIGS.values()) + [_BBP.WN_FIG]:
+for _pg, _fig, _pos in (("person-ieuan-gwynedd.html", _BBP.FIGS["ieuan"], "50% 25%"), ("person-jane-williams-ysgafell.html", _BBP.FIGS["jane"], "50% 20%"),
+                       ("person-r-j-derfel.html", _BBP.FIGS["derfel"], "50% 30%")):
+    PAGE[_pg] = "c:" + _fig[0] + "@" + _pos
+for _fig in list(_BBP.FIGS.values()) + [_BBP.WN_FIG] + list(_BBP.PFIGS.values()):
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 
 import lawsacts as _LWAP  # Law and union: the Laws in Wales Acts (src/lawsacts.py)

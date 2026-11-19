@@ -79,6 +79,43 @@ FIGS = {
                   "The Old College, Aberystwyth, where the University College of Wales opened on 16 October 1872",
                   "Yr Hen Goleg, Aberystwyth, lle agorodd Coleg Prifysgol Cymru ar 16 Hydref 1872", 3999, 2519),
 }
+# Pictures for the three person pages (src/person_long_industrial_m.py)
+PFIGS = {
+    "bryntynoriad": _f("Bryntynoriad (Ieuan Gwynedd).jpg", "From Ysgrifau bywgraphiadol gan Ieuan Gwynedd", _PD,
+                       "Bryn Tynoriad, near Dolgellau, where Ieuan Gwynedd was born in 1820",
+                       "Bryn Tynoriad, ger Dolgellau, lle ganed Ieuan Gwynedd yn 1820", 1379, 1054),
+    "groeswen": _f("Monument to Evan Jones ('Ieuan Gwynedd'), July 2020.jpg", "No Swan So Fine", _SA4,
+                   "The monument over Ieuan Gwynedd’s grave at Groes-wen, raised with the pennies of the women of Wales",
+                   "Y gofeb uwch bedd Ieuan Gwynedd yn y Groes-wen, a godwyd â cheiniogau merched Cymru", 1536, 2048),
+    "derfel75": _f("Robert Jones Derfel (1824-1905) NLW3364553.jpg", "John Thomas, about 1875, National Library of Wales", _PD,
+                   "R. J. Derfel photographed by John Thomas about 1875",
+                   "R. J. Derfel, wedi’i dynnu gan John Thomas tua 1875", 353, 551),
+}
+# The three people's short entries (people2.py adds PEOPLE; the fuller pages are in src/person_long_industrial_m.py)
+from people2a import P as _P
+PEOPLE = [
+ _P("ieuan-gwynedd", "industrial", "1820–1852", "Ieuan Gwynedd", "Ieuan Gwynedd", "Defender of Wales against the Blue Books", "Amddiffynnwr Cymru rhag y Llyfrau Gleision", "", "words",
+    "Evan Jones of Dolgellau, Independent minister and journalist, who answered the Blue Books of 1847 fact by fact and founded Y Gymraes, a magazine for the women of Wales.",
+    "Evan Jones o Ddolgellau, gweinidog gyda’r Annibynwyr a newyddiadurwr, a atebodd Lyfrau Gleision 1847 ffaith wrth ffaith ac a sefydlodd Y Gymraes, cylchgrawn i ferched Cymru.",
+    ["Evan Jones was born near Dolgellau in 1820 and became minister of Saron, Tredegar, in 1845. His defence of Wales against the Blue Books was the great work of his life.",
+     "In 1850 he founded Y Gymraes for the women of Wales. He died at Cardiff in 1852, aged thirty-one, and the women of Wales raised his monument at Groes-wen."],
+    ["Ganed Evan Jones ger Dolgellau yn 1820 a daeth yn weinidog Saron, Tredegar, yn 1845. Ei amddiffyniad o Gymru rhag y Llyfrau Gleision oedd prif waith ei fywyd.",
+     "Yn 1850 sefydlodd Y Gymraes i ferched Cymru. Bu farw yng Nghaerdydd yn 1852, yn un ar ddeg ar hugain oed, a chododd merched Cymru ei gofeb yn y Groes-wen."]),
+ _P("jane-williams-ysgafell", "industrial", "1806–1885", "Jane Williams (Ysgafell)", "Jane Williams (Ysgafell)", "Historian of Wales", "Hanesydd Cymru", "", "words",
+    "Historian and writer who learnt Welsh at Talgarth, answered the Blue Books in Artegall (1848), wrote down the life of Betsi Cadwaladr and wrote A History of Wales (1869).",
+    "Hanesydd ac awdur a ddysgodd Gymraeg yn Nhalgarth, a atebodd y Llyfrau Gleision yn Artegall (1848), a gofnododd fywyd Betsi Cadwaladr ac a ysgrifennodd A History of Wales (1869).",
+    ["Jane Williams was born in Chelsea in 1806 of a Montgomeryshire family from Ysgafell, and grew up at Neuadd Felen near Talgarth, where she learnt Welsh.",
+     "She answered the Blue Books in Artegall (1848), edited Carnhuanawc’s Literary Remains, wrote down the autobiography of Betsi Cadwaladr (1857) and published A History of Wales (1869)."],
+    ["Ganed Jane Williams yn Chelsea yn 1806 o deulu o Sir Drefaldwyn a hanai o Ysgafell, ac fe’i magwyd yn Neuadd Felen ger Talgarth, lle dysgodd Gymraeg.",
+     "Atebodd y Llyfrau Gleision yn Artegall (1848), golygodd Literary Remains Carnhuanawc, cofnododd hunangofiant Betsi Cadwaladr (1857) a chyhoeddodd A History of Wales (1869)."]),
+ _P("r-j-derfel", "industrial", "1824–1905", "R. J. Derfel", "R. J. Derfel", "Poet who named the Treachery of the Blue Books", "Y bardd a enwodd Frad y Llyfrau Gleision", "", "words",
+    "Poet, preacher and bookseller from Llandderfel who made his home in Manchester, named the reports of 1847 Brad y Llyfrau Gleision (1854) and became one of the first Welsh socialists.",
+    "Bardd, pregethwr a llyfrwerthwr o Landderfel a wnaeth ei gartref ym Manceinion, a enwodd adroddiadau 1847 yn Frad y Llyfrau Gleision (1854) ac a ddaeth yn un o’r sosialwyr Cymreig cyntaf.",
+    ["Robert Jones was born near Llandderfel in 1824, took the name Derfel and made his life in Manchester. In 1854 he published Brad y Llyfrau Gleision, a play in verse that gave the Blue Books their Welsh name.",
+     "A Baptist preacher and Welsh bookseller, he became a socialist under the influence of Robert Owen and wrote in Welsh to win his people to it. He died in Manchester in 1905."],
+    ["Ganed Robert Jones ger Llandderfel yn 1824, cymerodd yr enw Derfel a gwnaeth ei fywyd ym Manceinion. Yn 1854 cyhoeddodd Brad y Llyfrau Gleision, drama fydryddol a roes eu henw Cymraeg i’r Llyfrau Gleision.",
+     "Yn bregethwr gyda’r Bedyddwyr ac yn llyfrwerthwr Cymraeg, daeth yn sosialydd dan ddylanwad Robert Owen ac ysgrifennodd yn Gymraeg i ennill ei bobl ati. Bu farw ym Manceinion yn 1905."]),
+]
 # A second Welsh Not for the Welsh Not long read's new section (src/welshnot.py adds it to its FIGS).
 WN_FIG = ("Welsh Not (Capel Pen-rhiw).png", "Amgueddfa Cymru – Museum Wales", _BY4[0], _BY4[1],
           "A Welsh Not in the collection of Amgueddfa Cymru – Museum Wales, cut with the letters W.N.",
@@ -87,13 +124,16 @@ WN_FIG = ("Welsh Not (Capel Pen-rhiw).png", "Amgueddfa Cymru – Museum Wales", 
 TOP = FIGS["cover"][0]
 
 STORY = dict(id="blue-books", era="industrial", art="book", mins=10, figs=FIGS,
-  people=["hugh-owen", "henry-richard", "lady-llanover"],
+  people=["ieuan-gwynedd", "jane-williams-ysgafell", "r-j-derfel", "hugh-owen", "henry-richard", "lady-llanover"],
   events=["The Treachery of the Blue Books", "Newport and Rebecca", "A university for Wales"],
   links=[("story-welsh-not.html", "The Welsh Not: how they tried to wipe out our language, and how Wales fought back", "Y Welsh Not: sut y ceisiwyd difa ein hiaith, a sut yr ymladdodd Cymru’n ôl"),
          ("event-the-treachery-of-the-blue-books.html", "The Treachery of the Blue Books, on the timeline", "Brad y Llyfrau Gleision, ar y llinell amser"),
          ("story-rebecca-riots.html", "Rebecca’s Roads: Land, Tolls and Rural Revolt", "Ffyrdd Beca: Tir, Tollau a Gwrthryfel Cefn Gwlad"),
          ("event-newport-and-rebecca.html", "The Newport Rising, 1839", "Gwrthryfel Casnewydd, 1839"),
          ("event-a-university-for-wales.html", "A university for Wales: Aberystwyth, 1872", "Prifysgol i Gymru: Aberystwyth, 1872"),
+         ("person-ieuan-gwynedd.html", "Ieuan Gwynedd", "Ieuan Gwynedd"),
+         ("person-jane-williams-ysgafell.html", "Jane Williams (Ysgafell)", "Jane Williams (Ysgafell)"),
+         ("person-r-j-derfel.html", "R. J. Derfel", "R. J. Derfel"),
          ("person-hugh-owen.html", "Sir Hugh Owen", "Syr Hugh Owen"),
          ("story-language.html", "How the Welsh language survived", "Sut y goroesodd y Gymraeg")],
   en="The Blue Books of 1847: Brad y Llyfrau Gleision",
@@ -104,7 +144,7 @@ STORY = dict(id="blue-books", era="industrial", art="book", mins=10, figs=FIGS,
 
 # ---------------------------------------------------------------- reading list
 REFS = {
- "blue-books": dict(dwb=["hugh-owen", "henry-richard"], items=[
+ "blue-books": dict(dwb=["hugh-owen", "henry-richard", "ieuan-gwynedd", "jane-williams-ysgafell", "r-j-derfel"], items=[
    (_O, "Commissioners of Inquiry into the State of Education in Wales", "Reports of the Commissioners of Inquiry into the State of Education in Wales", "3 parts, London, 1847",
     "The Blue Books themselves, by Lingen, Symons and Johnson.", "Y Llyfrau Gleision eu hunain, gan Lingen, Symons a Johnson.",
     "https://archive.org/details/reportsofcommiss00greaiala"),
