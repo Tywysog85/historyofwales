@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The Roman fort near Crymych and the camp of Macsen Wledig", "Y gaer Rufeinig ger Crymych a gwersyll Macsen Wledig",
+     "A new long read: the Roman fort found beside Crymych in 2024, a short ride from Frenni Fawr where the Dream of Macsen Wledig places the emperor’s camp, with its granaries, stylus, kiln and leat, its builder Frontinus, and coins from Macsen’s own years.",
+     "Erthygl newydd: y gaer Rufeinig a gafwyd ger Crymych yn 2024, daith fer o Frenni Fawr lle mae Breuddwyd Macsen Wledig yn gosod gwersyll yr ymerawdwr, gyda’i hysguboriau, ei phin ysgrifennu, ei hodyn a’i ffrwd, ei hadeiladwr Frontinus, a darnau arian o flynyddoedd Macsen ei hun.",
+     "story-crymych-fort.html"),
     ("2026-11-19", "The dust veil and the Yellow Plague", "Y llen lwch a’r Fad Felen",
      "A new long read on the dark years of AD 536 to 547: the sun that went dim, what the tree rings and the ice cores show of two great eruptions, the hungry years, the Yellow Plague that took Maelgwn Gwynedd and sent Teilo to Brittany, and whether it made the Britons leave the towns.",
      "Darlleniad hir newydd ar flynyddoedd tywyll 536 i 547 OC: yr haul a bylodd, yr hyn y mae cylchoedd y coed a chreiddiau’r iâ yn ei ddangos o ddau ffrwydrad mawr, y blynyddoedd newynog, y Fad Felen a aeth â Maelgwn Gwynedd ac a yrrodd Teilo i Lydaw, ac a wnaeth i’r Brythoniaid adael y trefi.",
