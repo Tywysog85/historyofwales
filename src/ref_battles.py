@@ -1462,6 +1462,9 @@ VS = {
     "boulogne1940": "germany", "cassino1944": "germany", "korea1951": "abroad", "helmand2009": "abroad",
 }
 VS.update(_RAID_VS)
+for _b in BATTLES:  # the Civil War battles point on to the Civil War long read (src/civilwar.py)
+    if _b["id"] in ("montgomery1644", "colbymoor", "denbighgreen", "raglan1646", "harlech1647", "stfagans", "pembroke1648", "dalarhir", "redhill1648", "highnam1643"):
+        _b["see"] = _b["see"] + ["story-civil-war.html"]
 for _b in BATTLES:
     _b["vs"] = VS[_b["id"]].split()
     assert all(v in AGAINST for v in _b["vs"]), _b["id"]

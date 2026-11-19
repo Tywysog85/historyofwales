@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The Civil War in Wales, 1642–1660", "Y Rhyfel Cartref yng Nghymru, 1642–1660",
+     "A new section on the Civil War in Wales: four long reads, from the choice of 1642 and the sieges of Raglan, Conwy and Harlech to Poyer’s stand at Pembroke, St Fagans and the Puritan years, with new pages on Rowland Laugharne, John Poyer, Sir John Owen, the Marquess of Worcester, Archbishop John Williams, the Earl of Carbery and Golden Grove.",
+     "Adran newydd ar y Rhyfel Cartref yng Nghymru: pedwar darlleniad hir, o ddewis 1642 a gwarchaeau Rhaglan, Conwy a Harlech i safiad Poyer ym Mhenfro, Sain Ffagan a’r blynyddoedd Piwritanaidd, gyda thudalennau newydd ar Rowland Laugharne, John Poyer, Syr John Owen, Ardalydd Caerwrangon, yr Archesgob John Williams, Iarll Carbery a’r Gelli Aur.",
+     "story-civil-war.html"),
     ("2026-11-19", "Iolo Morganwg, in his own words", "Iolo Morganwg, yn ei eiriau ei hun",
      "Iolo Morganwg’s page is now a six-minute read: his boyhood in his own words from his book of 1794, his wandering years in England and Kent, the peace of the Gorsedd and its first meeting in Wales on Stalling Down in 1795, his home at Flemingston, and his papers in print.",
      "Mae tudalen Iolo Morganwg bellach yn ddarlleniad chwe munud: ei blentyndod yn ei eiriau ei hun o’i lyfr yn 1794, ei flynyddoedd crwydro yn Lloegr a Chaint, heddwch yr Orsedd a’i chyfarfod cyntaf yng Nghymru ar Fryn Owain yn 1795, ei gartref yn Nhrefflemin, a’i bapurau mewn print.",

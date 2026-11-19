@@ -1899,3 +1899,10 @@ NEW += [P(*_p) for _p in _WW2PL.PLACES]
 LINKS["henllan-chapel"] = [("story-home-front-wales.html", "The Home Front in Wales, 1939–1945", "Y Ffrynt Cartref yng Nghymru, 1939–1945"),
                            ("story-wales-at-war.html", "Wales at War, 1939–1945", "Cymru yn y Rhyfel, 1939–1945"),
                            ("topic-war.html", "War and defence: the topic guide", "Rhyfel ac amddiffyn: y canllaw pwnc")]
+
+# The Civil War in Wales (src/civilwar.py): Golden Grove (Gelli Aur), home of the Earl of Carbery
+import civilwar as _CWPL
+NEW += [P(*_p) for _p in _CWPL.PLACES]
+LINKS["golden-grove"] = [("story-civil-war.html", "The Civil War in Wales, 1642–1660", "Y Rhyfel Cartref yng Nghymru, 1642–1660"),
+                         ("person-richard-vaughan-carbery.html", "Richard Vaughan, Earl of Carbery", "Richard Vaughan, Iarll Carbery"),
+                         ("story-kingdom-divided.html", "A kingdom divided: Wales and the coming of the Civil War", "Teyrnas ranedig: Cymru a dyfodiad y Rhyfel Cartref")]
