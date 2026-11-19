@@ -7,7 +7,7 @@ set -euo pipefail
 export SITE_URL="${SITE_URL:-https://historyofwales.cymru/}"
 export GOATCOUNTER="${GOATCOUNTER:-historyofwales}"
 export LEADERBOARD_URL="${LEADERBOARD_URL:-https://historyofwales-quiz.historyofwales.workers.dev}"
-export LISTEN_URL="${LISTEN_URL:-https://historyofwales-audio.pages.dev}"
+export LISTEN_URL="${LISTEN_URL:-https://audio.historyofwales.cymru}"
 export EMAIL_FORM="${EMAIL_FORM:-https://d28aeba3.sibforms.com/serve/MUIFAPDBYFv6E05HJ9Fc49REwHP6xPF5JvrfH99Y76JelFHFetBwPILzCw1nNHcZ93WkB4n_D-CU6XmIwEcjWdHFzPYuj5Lh9LzADGQZENmqLztJJ9mUtxe_b5oCuqXMoCHtjOiCLR69AEAhha6pzHRz8AneZ19ZGkT1IaNhZgFzHaYswONGHzrWF4mPjPPrbhianGIthb_Xl9MDAQ==}"
 echo "Branch: ${CF_PAGES_BRANCH:-?}  commit: ${CF_PAGES_COMMIT_SHA:-?}"
 python3 --version

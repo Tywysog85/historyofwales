@@ -28,6 +28,8 @@ HEADERS = """# The Listen audio of historyofwales.cymru (tools/audio_host.py). F
   X-Content-Type-Options: nosniff
 /*.m4a
   Content-Type: audio/mp4
+/*.mp4
+  Content-Type: audio/mp4
 """
 INDEX = "<!doctype html><meta charset=utf-8><title>History of Wales audio</title>" \
         "<p>The sound files of <a href=\"https://historyofwales.cymru/\">historyofwales.cymru</a>.</p>\n"
@@ -87,6 +89,19 @@ def main():
                 print(f"  {fetched} downloaded so far", flush=True)
     (out / "_headers").write_text(HEADERS, encoding="utf-8")
     (out / "index.html").write_text(INDEX, encoding="utf-8")
+    # without a 404.html, Pages answers a missing file with index.html as "200", which Cloudflare would then keep
+    (out / "404.html").write_text("<!doctype html><meta charset=utf-8><title>Not found</title><p>No such sound file.</p>\n",
+                                  encoding="utf-8")
+    # a .mp4 twin of every .m4a (src/listen.py plays the .mp4: Cloudflare caches that kind, so Range works)
+    for p in out.glob("*/*.m4a"):
+        twin = p.with_suffix(".mp4")
+        if not twin.exists() or twin.stat().st_size != p.stat().st_size:
+            twin.unlink(missing_ok=True)
+            try:
+                os.link(p, twin)
+            except OSError:
+                import shutil
+                shutil.copyfile(p, twin)
     have = {(p.parent.name, p.name) for p in out.glob("*/*.m4a")}
     missing = sorted(needed - have)
     print(f"Downloaded {fetched}, already there {kept}; {len(have)} files in {out}.")
