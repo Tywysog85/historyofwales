@@ -67,6 +67,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Google Search Console warnings (19 November 2026)
+- Never mark a past happening as schema.org `Event`, even nested in `about`: Google treats Events as things to attend and asks for startDate, organizer etc. Battle pages now use `about: Thing` plus `contentLocation` (src/battlepages.py).
+- To check the sitemap: pull every `<loc>` from the live sitemap-*.xml files and `curl -I` them with `xargs -P 16`; all should be 200. Do the same for the 301 targets in `_site/_redirects` (skip `:slug` lines).
+- "Page with redirect" for old addresses and `.html` addresses is expected; "Not found" for pages removed on purpose is too. Ifan presses "Validate fix" in Search Console afterwards.
+
 ### Site search: what you typed comes first (18 November 2026)
 - `src/static/search.js` `titleBonus()` adds to the word score when the English or Welsh title is the query (+60), starts with it (+40), holds it as a phrase (+25) or holds the words in order (+8). Also tried: the alias/corrected spelling, the query without "the"/"of", and a mutated first word undone ("Lywelyn", "Fangor").
 - Test without a browser: build once, then run search.js in Node with stub `document`/`fetch` reading `_site/search.json` and call `window.HCsearch.find(q)`. About 3 ms a query.

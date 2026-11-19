@@ -473,9 +473,9 @@ def battle_page(b, have):
     if long:
         desc = next(a for a in long["en"] if not a.startswith(("## ", "!! ", "> ", "|| ")))
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": name, "alternativeHeadline": b["cy"], "description": b["tEn"],
-          "inLanguage": ["en", "cy"], "about": {"@type": "Event", "name": b["en"]}}
+          "inLanguage": ["en", "cy"], "about": {"@type": "Thing", "name": b["en"]}}
     if b["geo"]:
-        ld["about"]["location"] = {"@type": "Place", "geo": {"@type": "GeoCoordinates", "latitude": b["geo"][0], "longitude": b["geo"][1]}}
+        ld["contentLocation"] = {"@type": "Place", "geo": {"@type": "GeoCoordinates", "latitude": b["geo"][0], "longitude": b["geo"][1]}}
     return page(h, title, desc, main, era=age, ld=ld, active="reference.html", track=f"battle:{b['id']}")
 
 
