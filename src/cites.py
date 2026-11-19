@@ -1117,6 +1117,8 @@ from againstrome import CITES as _AGRC  # noqa: E402  (Wales against Rome, src/a
 S.update(_AGRC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
 S.update(_LTRSC)
+from hillforts import CITES as _HFC  # noqa: E402  (The hill forts of Wales, src/hillforts.py)
+S.update(_HFC)
 from dustveil import CITES as _DUSTVC  # noqa: E402  (The dust veil and the Yellow Plague, src/dustveil.py)
 S.update(_DUSTVC)
 from blackox import CITES as _BOXC  # noqa: E402  (The Black Ox Bank, src/blackox.py)

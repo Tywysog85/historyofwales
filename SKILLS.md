@@ -223,6 +223,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - For a long read about people who already have pages, reuse their cite keys: list a person's keys from their `person_long_*.py` entry, then print the notes (`python3 -c "import sys; sys.path.insert(0,'src'); import cites; print(cites.S['pv-price-dwb']['note'][0])"`) and write only what the notes say. No new CITES needed (`src/worldchangers.py`).
 - Pictures the same way: when Commons answers 429, take the file name from `PERSON_PHOTOS_MORE` (`src/photos2.py`) or `src/photos.py`, its size from `src/photo_files.json` and its credit from `src/commons_credits.json`.
 
+### Researching when the cloud can't open web pages (hill forts, 19 November 2026)
+- WebFetch and curl could not reach Coflein, Museum Wales or Gerald's text, but `WebSearch` reads them: ask for the facts of one record per search, and block wikipedia.org.
+- First list the site's checked cite keys on the subject (loop over `cites.S`, match the place names in `t` and `note`) and reuse them; new keys only for what is missing (`src/hillforts.py`).
+- Commons file names for pictures: `WebSearch` with `allowed_domains=["commons.wikimedia.org"]` gives the exact file, maker, licence and size; a file not kept on the site is shown from Commons and drops out quietly if the name is wrong.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.
