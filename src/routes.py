@@ -64,6 +64,7 @@ CY_NAMES = {
     "story-blue-books": "brad-y-llyfrau-gleision",
     "story-laws-in-wales-acts": "y-deddfau-uno",
     "story-lost-letters": "llythrennau-coll-y-gymraeg",
+    "story-dust-veil": "y-llen-lwch-a-r-fad-felen",
     "story-voice-for-peace": "llais-dros-heddwch",
     "story-sun-stones": "meini-ar-haul",
     "story-wales-against-rome": "cymru-yn-erbyn-rhufain",

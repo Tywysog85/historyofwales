@@ -448,6 +448,7 @@ import bluebooks as _BB  # The Blue Books of 1847: Brad y Llyfrau Gleision (src/
 import lawsacts as _LWA  # Law and union: the Laws in Wales Acts (src/lawsacts.py)
 import civilwar as _CW  # The Civil War in Wales, 1642–1660: four long reads (src/civilwar.py)
 import letters as _LTRS  # The lost letters of Welsh (src/letters.py)
+import dustveil as _DUSTV  # The dust veil and the Yellow Plague (src/dustveil.py)
 import drovers as _DROV  # The drovers: three long reads (src/drovers.py)
 import blackox as _BOX  # The Black Ox Bank and the Black Sheep Bank (src/blackox.py)
 import drowned as _DRV  # Water and the drowned valleys: from Vyrnwy and Cwm Elan to Capel Celyn (src/drowned.py)
@@ -470,7 +471,7 @@ import sunstones as _SUNS  # Built to the sun: the stones and tombs of Wales tha
 import againstrome as _AGR  # Wales against Rome (src/againstrome.py)
 import worldchangers as _WCH  # Welsh people who changed the world (src/worldchangers.py)
 import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY] + [_WCH.STORY, _SUNS.STORY, _AGR.STORY]
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _DUSTV.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY] + [_WCH.STORY, _SUNS.STORY, _AGR.STORY]
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):
@@ -550,3 +551,6 @@ for _s in STORIES:  # the Wales at War long reads (src/ww2.py), linked from Epyn
 for _s in STORIES:  # the Civil War long reads (src/civilwar.py), linked from the chapels, the Laws in Wales Acts, the gentry houses and the silver mines
     if _s["id"] in ("chapels", "laws-in-wales-acts", "gentry-houses", "silver-and-lead", "castles"):
         _s["links"] = _s.get("links", []) + [("story-civil-war.html", "The Civil War in Wales, 1642–1660", "Y Rhyfel Cartref yng Nghymru, 1642–1660")]
+for _s in STORIES:  # the dust veil and Yellow Plague long read (src/dustveil.py), linked from the long reads on Brittany, Arthur and the Old North
+    if _s["id"] in ("brittany", "arthur", "hen-ogledd", "learning"):
+        _s["links"] = _s.get("links", []) + [("story-dust-veil.html", "The dust veil and the Yellow Plague: the dark years of AD 536 to 547", "Y llen lwch a’r Fad Felen: blynyddoedd tywyll 536 i 547 OC")]
