@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The dust veil and the Yellow Plague", "Y llen lwch a’r Fad Felen",
+     "A new long read on the dark years of AD 536 to 547: the sun that went dim, what the tree rings and the ice cores show of two great eruptions, the hungry years, the Yellow Plague that took Maelgwn Gwynedd and sent Teilo to Brittany, and whether it made the Britons leave the towns.",
+     "Darlleniad hir newydd ar flynyddoedd tywyll 536 i 547 OC: yr haul a bylodd, yr hyn y mae cylchoedd y coed a chreiddiau’r iâ yn ei ddangos o ddau ffrwydrad mawr, y blynyddoedd newynog, y Fad Felen a aeth â Maelgwn Gwynedd ac a yrrodd Teilo i Lydaw, ac a wnaeth i’r Brythoniaid adael y trefi.",
+     "story-dust-veil.html"),
     ("2026-11-19", "Built to the sun: the stones and tombs of Wales that face the solstice", "Wedi’u codi at yr haul: meini a beddrodau Cymru sy’n wynebu’r heuldro",
      "A new long read: Bryn Celli Ddu on Ynys Môn, built five thousand years ago so that the midsummer sunrise shines into its chamber; the Preseli bluestones of Stonehenge; Waun Mawn, Bedd Arthur and Gors Fawr; and Iolo Morganwg’s midsummer Gorsedd of 1792.",
      "Erthygl newydd: Bryn Celli Ddu ar Ynys Môn, a godwyd bum mil o flynyddoedd yn ôl fel bod codiad haul canol haf yn tywynnu i’w siambr; cerrig gleision y Preseli yng Nghôr y Cewri; Waun Mawn, Bedd Arthur a Gors Fawr; a Gorsedd ganol haf Iolo Morganwg yn 1792.",
