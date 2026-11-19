@@ -102,6 +102,10 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Pictures: look in `src/photo_files.json` (local copies) with credits from `src/commons_credits.json` before going to Commons, which answers 429 from here.
 - Theories (Waun Mawn, Gors Fawr, Thom, star lines) go in clearly as theories, with who put them forward and who answered. Files: `src/sunstones.py`, `_en`, `_cy`.
 
+### A long read that answers Ifan's question with the evidence: Wales against Rome (19 November 2026)
+- For a "was it really so?" question, search `cites.S` notes first (Tacitus, Lloyd 1911, Cadw, Coflein, Heneb were all there); add only the few new sources (`rr-*` in `src/againstrome.py`) after a web search. End with an honest section (what goes against the idea) and a "What the evidence says" answer to each question.
+- Two threads writing linked long reads: each puts the other's `story-….html` in `links=` straight away; the build hides it until the other page exists.
+
 ### Google Search Console warnings (19 November 2026)
 - Never mark a past happening as schema.org `Event`, even nested in `about`: Google treats Events as things to attend and asks for startDate, organizer etc. Battle pages now use `about: Thing` plus `contentLocation` (src/battlepages.py).
 - To check the sitemap: pull every `<loc>` from the live sitemap-*.xml files and `curl -I` them with `xargs -P 16`; all should be 200. Do the same for the 301 targets in `_site/_redirects` (skip `:slug` lines).
@@ -218,6 +222,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 ### A long read built from sources the site already has (Welsh people who changed the world, 19 November 2026)
 - For a long read about people who already have pages, reuse their cite keys: list a person's keys from their `person_long_*.py` entry, then print the notes (`python3 -c "import sys; sys.path.insert(0,'src'); import cites; print(cites.S['pv-price-dwb']['note'][0])"`) and write only what the notes say. No new CITES needed (`src/worldchangers.py`).
 - Pictures the same way: when Commons answers 429, take the file name from `PERSON_PHOTOS_MORE` (`src/photos2.py`) or `src/photos.py`, its size from `src/photo_files.json` and its credit from `src/commons_credits.json`.
+
+### Researching when the cloud can't open web pages (hill forts, 19 November 2026)
+- WebFetch and curl could not reach Coflein, Museum Wales or Gerald's text, but `WebSearch` reads them: ask for the facts of one record per search, and block wikipedia.org.
+- First list the site's checked cite keys on the subject (loop over `cites.S`, match the place names in `t` and `note`) and reuse them; new keys only for what is missing (`src/hillforts.py`).
+- Commons file names for pictures: `WebSearch` with `allowed_domains=["commons.wikimedia.org"]` gives the exact file, maker, licence and size; a file not kept on the site is shown from Commons and drops out quietly if the name is wrong.
 
 ## Index of the archive (`notes/skills-archive.md`)
 
