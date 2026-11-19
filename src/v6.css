@@ -133,6 +133,7 @@ html.menu-open { overflow: hidden }
 .hero .sub p.intro { justify-self: start; background: rgba(10,13,21,.8); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border: 1px solid rgba(236,233,225,.1);
   border-radius: 12px; padding: .7rem .95rem; margin-left: -.95rem; text-shadow: 0 1px 2px rgba(6,8,14,.8) }
 @media (max-width: 640px) {
+  .hero .intro-more { display: none }  /* phones show the first and last sentences of the introduction */
   .hero .sub p.intro { margin-left: -.6rem; margin-right: -.6rem; padding: .6rem .6rem }
 }
 /* the second and third ways in were see-through over the moor; now they are nearly solid */
