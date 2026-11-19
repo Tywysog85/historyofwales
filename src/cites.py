@@ -1101,6 +1101,8 @@ from wool import CITES as _WOOLC  # noqa: E402  (Wool, flannel and the looms of 
 S.update(_WOOLC)
 from iron import CITES as _IRONC  # noqa: E402  (Iron and tinplate, src/iron.py)
 S.update(_IRONC)
+from lawsacts import CITES as _LWAC  # noqa: E402  (Law and union: the Laws in Wales Acts, src/lawsacts.py)
+S.update(_LWAC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
 S.update(_LTRSC)
 from coins import CITES as _COINS  # noqa: E402  (Coins found in Wales, src/coins.py)

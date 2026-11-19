@@ -178,6 +178,11 @@ The timeline's age chips (`#tl-filter`) stack down the page under 600 px: a one-
 - When `device_stage_files` is blocked, the PC session puts the `.txt` files on the thread's `claude/` branch from a temporary `git worktree` (never touching the main checkout), and the cloud fetches the branch; delete the `_research/` folder before merging.
 - Old Welsh letters can be typed in Unicode: Ỻ ỻ (Middle Welsh ll), Ỽ ỽ (Middle Welsh v), đ.
 
+### Two pasted drafts made one long read, with a before-and-after map: the Laws in Wales Acts (19 November 2026)
+- Ifan sent two drafts on one subject (the Tudor Acts; Cyfraith Hywel to the Acts): one long read (`src/lawsacts.py`, `_en`, `_cy`, corrections at the top), its lead-in kept short and linked to `laws.html` and `story-hywel.html` instead of repeating them.
+- A map in a long read without build.py helpers: `lawsacts.maps(bi, e)` draws SVG from `src/geo/la.json` + `shires.json` (council areas grouped like `src/kingdoms.py`), hooked at `!! maps` in `story_page()`, its CSS added with `style += LWA.CSS`. Weight label centroids by absolute ring area (some outlines run the other way).
+- legislation.gov.uk, biography.wales and historyofparliamentonline.org don't resolve from the cloud: read them through WebSearch.
+
 ### Iron and tinplate: checking a draft's map pins and "places to visit" (19 November 2026)
 - Same pattern as wool (`src/iron.py`, `iron_en.py`, `iron_cy.py`, corrections at the top; new pages in `person_long_industrial_k.py`, `place_long_industrial_f.py`, `event_long_industrial_g.py`).
 - Check a draft's coordinates with WebSearch ("<site> latitude longitude"; Cadw listings give exact points): two of four pins were 0.5–1 km off. Check every "place to visit" is open now (Kidwelly museum closed in 2017).

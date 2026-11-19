@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Law and union: the Laws in Wales Acts", "Cyfraith ac uno: y Deddfau Uno",
+     "A new long read on the law of Wales, from six hundred years of Cyfraith Hywel and the Statute of Rhuddlan to the two Acts of 1536 and 1543 that drew the thirteen shires, gave Wales its members of Parliament and its own Great Sessions, and the Welsh Bible that followed. With Sir John Price, the first Welsh book, and a before-and-after map of the Principality, the March and the thirteen shires.",
+     "Darlleniad hir newydd ar gyfraith Cymru, o chwe chan mlynedd o Gyfraith Hywel a Statud Rhuddlan i’r ddwy Ddeddf yn 1536 a 1543 a luniodd y tair sir ar ddeg, a roddodd i Gymru ei haelodau seneddol a’i Sesiwn Fawr ei hun, a’r Beibl Cymraeg a ddaeth wedyn. Gyda Syr John Prys, y llyfr Cymraeg cyntaf, a map cyn ac wedi o’r Dywysogaeth, y Mers a’r tair sir ar ddeg.",
+     "story-laws-in-wales-acts.html"),
     ("2026-11-19", "Iron and tinplate", "Haearn a thunplat",
      "A new long read on Welsh iron and tinplate: Hanbury’s rolling mill and the first tinplate at Pontypool, the four great works of Merthyr, Trevithick’s first railway journey, the Rising of 1831 and Dic Penderyn, Dowlais steel and Tinopolis, and the McKinley tariff of 1890. With new pages on Richard Crawshay, John Hanbury, Cyfarthfa Castle, the Dowlais ironworks and the Kidwelly tinplate works.",
      "Darlleniad hir newydd am haearn a thunplat Cymru: melin rolio Hanbury a’r tunplat cyntaf ym Mhont-y-pŵl, pedwar gwaith mawr Merthyr, taith reilffordd gyntaf Trevithick, Gwrthryfel 1831 a Dic Penderyn, dur Dowlais a Thre’r Sosban, a thariff McKinley 1890. Gyda thudalennau newydd ar Richard Crawshay, John Hanbury, Castell Cyfarthfa, gwaith haearn Dowlais a gwaith tunplat Cydweli.",
