@@ -17,6 +17,7 @@ written here (the introductions); the old texts themselves are printed as they w
 """
 import json
 import os
+import bookorder as BO
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 g = {}
@@ -527,6 +528,27 @@ def _load(bid):
 for _b in BOOKS:
     _b["chapters"] = _load(_b["id"])
 BOOKS = [b for b in BOOKS if b["chapters"]]   # a book shows only once its words are in
+
+# The library is grouped by kind, each group oldest first by the date of the work itself (Ifan, 19 November 2026).
+# A new book goes into one group here; YEAR is only for a book whose date line has no year that sorts it right.
+SHELVES = [
+    ("histories", "Chronicles and histories", "Croniclau a hanesion",
+     ["brut-tysilio", "brut-tywysogion", "hanes-gruffudd-ap-cynan", "red-book-histories"]),
+    ("laws", "Laws and medicine", "Cyfraith a meddygaeth", ["cyfraith-hywel", "meddygon-myddfai"]),
+    ("saints", "The saints and the faith", "Y saint a’r ffydd",
+     ["lives-of-the-saints", "liber-landavensis", "purdan-padric", "lucidar", "ymborth-yr-enaid"]),
+    ("poetry", "Poetry", "Barddoniaeth",
+     ["four-ancient-books", "barddoniaeth-dafydd-ab-gwilym", "seren-foreu", "dagrau-yr-awen", "iolo-poems-1794"]),
+    ("prose", "Prose and romance", "Rhyddiaith a rhamant",
+     ["mabinogion", "campeu-charlymaen", "bown-o-hamtwn", "seith-doethion", "seint-greal"]),
+    ("later", "Later books about Wales and its past", "Llyfrau diweddarach am Gymru a’i gorffennol", []),   # anything not named above
+]
+YEAR = {"brut-tysilio": 0, "purdan-padric": 1300, "ymborth-yr-enaid": 1360, "seint-greal": 1380}
+_KIND = {bid: sid for sid, _, _, ids in SHELVES for bid in ids}
+for _b in BOOKS:
+    _b["shelf"] = _KIND.get(_b["id"], "later")
+    _b["year"] = YEAR.get(_b["id"], BO.year_of(_b["date"]))
+BOOKS.sort(key=lambda b: ([s[0] for s in SHELVES].index(b["shelf"]), b["year"]))   # prev/next on each book follow this order too
 for _b in BOOKS:
     for _c in _b["chapters"]:
         assert _c.get("welsh") or _c.get("english"), f"library: {_b['id']}/{_c['id']} has no words"
@@ -706,7 +728,7 @@ def register_pictures():
         PX.PAGE.setdefault(f'library-{b["id"]}.html', ref)
         for c in b["chapters"]:
             PX.PAGE.setdefault(ch_href(b, c), (PX.for_page(c["about"]) if c.get("about") else None) or ref)
-    PX.PAGE.setdefault("library.html", PX.for_page(BOOKS[0]["pic"]) if BOOKS else "g:trea-red-book")
+    PX.PAGE.setdefault("library.html", PX.for_page(BY_ID["mabinogion"]["pic"]) if "mabinogion" in BY_ID else "g:trea-red-book")
 
 
 def editions(b):
@@ -777,20 +799,24 @@ def _cards(items):
 
 def _dicts_html():
     cards = "".join(f'<a class="lib-book" href="https://archive.org/details/{i}" target="_blank" rel="noopener"><span class="tx"><h3>{e(t)}</h3>'
-                    f'<p class="meta">{e(a)} · {e(d)}</p><p>{bi(en, cy)}</p></span></a>' for a, t, d, en, cy, i in DICTS)
-    return (f'<h2>{bi("The old Welsh dictionaries", "Yr hen eiriaduron Cymraeg")}</h2>'
+                    f'<p class="meta">{e(a)} · {e(d)}</p><p>{bi(en, cy)}</p></span></a>' for a, t, d, en, cy, i in BO.oldest_first(DICTS, lambda x: x[2]))
+    return (f'<h2 id="dictionaries">{bi("The old Welsh dictionaries", "Yr hen eiriaduron Cymraeg")}</h2>'
             f'<p>{bi("Each opens the full scan of the old printing on the Internet Archive, free to read page by page. For the meanings of old words today, scholars use Geiriadur Prifysgol Cymru, the University of Wales dictionary, free online at geiriadur.ac.uk.", "Mae pob un yn agor sgan llawn o’r hen argraffiad ar yr Internet Archive, am ddim i’w ddarllen fesul tudalen. Am ystyron hen eiriau heddiw, mae ysgolheigion yn defnyddio Geiriadur Prifysgol Cymru, am ddim ar-lein yn geiriadur.ac.uk.")}</p>'
             f'<div class="lib-books">{cards}</div>'
             f'<p class="l-links"><a class="btn" href="https://geiriadur.ac.uk/" target="_blank" rel="noopener">{bi("Geiriadur Prifysgol Cymru", "Geiriadur Prifysgol Cymru")} ↗</a></p>'
             f'<h2 id="scans">{bi("More old books, to read as scans", "Rhagor o hen lyfrau, i’w darllen fel sganiau")}</h2>'
             f'<p>{bi("These books are too large, or their old type too hard for a clean text, to set out here page by page, so each opens the full scan on the Internet Archive.", "Mae’r llyfrau hyn yn rhy fawr, neu eu hen deip yn rhy anodd i destun glân, i’w gosod yma fesul tudalen, felly mae pob un yn agor y sgan llawn ar yr Internet Archive.")}</p>'
-            f'<div class="lib-books">{_cards(SCANS)}</div>')
+            f'<div class="lib-books">{_cards(BO.oldest_first(SCANS, lambda x: x[2]))}</div>')
 
 
 def hub_page():
     hero, section, page, card_pic = g["hero"], g["section"], g["page"], g["card_pic"]
-    cards = ""
+    cards, shelf = "", None
     for b in BOOKS:
+        if b["shelf"] != shelf:   # a heading for each kind of book (SHELVES)
+            shelf = b["shelf"]
+            _, hen, hcy, _ = next(s for s in SHELVES if s[0] == shelf)
+            cards += ("</div>" if cards else "") + f'<h2 id="{shelf}">{bi(hen, hcy)}</h2><div class="lib-books">'
         pic = card_pic(f'library-{b["id"]}.html') or card_pic(b["pic"])
         img = f'<img src="{pic[0]}" alt="" loading="lazy" decoding="async" style="object-position:{pic[1]}" onerror="this.remove()">' if pic else ""
         n = len(b["chapters"])
@@ -806,7 +832,10 @@ def hub_page():
                  "The library: the old books in full", "Y llyfrgell: yr hen lyfrau yn llawn",
                  "The old Welsh books printed whole, the Welsh of the manuscripts beside the old English translations.",
                  "Yr hen lyfrau Cymraeg wedi’u hargraffu’n gyfan, Cymraeg y llawysgrifau wrth ochr yr hen gyfieithiadau Saesneg.", art="book")
-            + section(g["paras"](intro_en, intro_cy) + f'<div class="lib-books">{cards}</div>' + _dicts_html()
+            + section(g["paras"](intro_en, intro_cy)
+                      + '<nav class="chips l-jump" aria-label="Kinds of book‖Mathau o lyfr">' + "".join(f'<a class="chip" href="#{sid}">{bi(en, cy)}</a>' for sid, en, cy, _ in SHELVES if any(b["shelf"] == sid for b in BOOKS))
+                      + f'<a class="chip" href="#dictionaries">{bi("Dictionaries", "Geiriaduron")}</a><a class="chip" href="#scans">{bi("Scans", "Sganiau")}</a></nav>'
+                      + cards + "</div>" + _dicts_html()
                       + f'<p class="l-links"><a class="btn solid" href="texts.html">{bi("The old Welsh texts", "Yr hen destunau Cymraeg")} →</a> '
                       + f'<a class="btn" href="books.html">{bi("The old books of Wales", "Hen lyfrau Cymru")} →</a> '
                       + f'<a class="btn" href="manuscripts.html">{bi("Every medieval Welsh manuscript", "Pob llawysgrif Gymraeg ganoloesol")} →</a></p>', top=True))
