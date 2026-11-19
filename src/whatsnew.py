@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The Home Front in Wales and the Welsh regiments, 1939–1945", "Y Ffrynt Cartref yng Nghymru a chatrodau Cymru, 1939–1945",
+     "Two more long reads on Wales in the Second World War: the home front, from the evacuees and the 40,000 at the Bridgend munitions works to the Italian chapel at Henllan and the great escape from Island Farm; and the Welsh regiments from Gold Beach and Tasker Watkins’s Victoria Cross to ’s-Hertogenbosch, Cassino and Kohima.",
+     "Dau ddarlleniad hir arall am Gymru yn yr Ail Ryfel Byd: y ffrynt cartref, o’r faciwîs a’r 40,000 yng ngwaith arfau Pen-y-bont ar Ogwr i gapel yr Eidalwyr yn Henllan a’r ddihangfa fawr o Island Farm; a chatrodau Cymru o Draeth Gold a Chroes Fictoria Tasker Watkins i ’s-Hertogenbosch, Cassino a Kohima.",
+     "story-home-front-wales.html"),
     ("2026-11-19", "Law and union: the Laws in Wales Acts", "Cyfraith ac uno: y Deddfau Uno",
      "A new long read on the law of Wales, from six hundred years of Cyfraith Hywel and the Statute of Rhuddlan to the two Acts of 1536 and 1543 that drew the thirteen shires, gave Wales its members of Parliament and its own Great Sessions, and the Welsh Bible that followed. With Sir John Price, the first Welsh book, and a before-and-after map of the Principality, the March and the thirteen shires.",
      "Darlleniad hir newydd ar gyfraith Cymru, o chwe chan mlynedd o Gyfraith Hywel a Statud Rhuddlan i’r ddwy Ddeddf yn 1536 a 1543 a luniodd y tair sir ar ddeg, a roddodd i Gymru ei haelodau seneddol a’i Sesiwn Fawr ei hun, a’r Beibl Cymraeg a ddaeth wedyn. Gyda Syr John Prys, y llyfr Cymraeg cyntaf, a map cyn ac wedi o’r Dywysogaeth, y Mers a’r tair sir ar ddeg.",
