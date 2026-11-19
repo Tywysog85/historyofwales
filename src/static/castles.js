@@ -263,6 +263,18 @@
       drawLabels();
     });
   });
+  /* Show all / Clear all: clear, then tap one kind to see only that (Ifan, 19 Nov 2026) */
+  Array.prototype.forEach.call(document.querySelectorAll(".cm-all [data-all]"), function (a) {
+    a.addEventListener("click", function () {
+      var on = a.getAttribute("data-all") === "1";
+      Array.prototype.forEach.call(document.querySelectorAll(".cm-chip"), function (b) {
+        var g = +b.getAttribute("data-g"); shown[g] = on;
+        b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
+        gLayer[g].style.display = on ? "" : "none";
+      });
+      drawLabels();
+    });
+  });
 
   /* ---------- search ---------- */
   var q = document.getElementById("cm-q"), res = document.getElementById("cm-res");

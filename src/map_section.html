@@ -13,6 +13,13 @@
         <datalist id="near-towns"></datalist>
         <button type="submit" class="btn" data-cy="Chwilio">Find</button>
       </form>
+      <!-- Plan a day out, big and filled under the town search so it can't be missed; app.js carries the typed town or location into the planner (Ifan, 19 Nov 2026) -->
+      <a class="near-plan" id="near-plan" href="visit.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor"/></svg>
+        <span class="np-t"><b><span class="l-en" lang="en">Plan a day out</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan</span></b>
+        <small id="near-plan-sub"><span class="l-en" lang="en">Castles, courts, abbeys and museums in the best order, with drive times and a map to print</span><span class="l-cy" lang="cy">Cestyll, llysoedd, abatai ac amgueddfeydd yn y drefn orau, gydag amseroedd gyrru a map i’w argraffu</span></small></span>
+        <span class="np-go" aria-hidden="true">→</span>
+      </a>
       <p class="near-msg" id="near-msg" aria-live="polite"></p>
       <ol class="near-list" id="near-list"></ol>
       <div class="near-more">

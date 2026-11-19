@@ -788,6 +788,7 @@ def sites_page(have):
             f'<ul id="cm-res" class="cm-res" role="listbox" hidden></ul></div>'
             f'<div class="cm-btns"><button type="button" class="btn" id="cm-near">{bi("Sites near me", "Safleoedd yn agos ataf")}</button>'
             f'<button type="button" class="btn ghost" id="cm-rand">{bi("Surprise me", "Synnwch fi")}</button></div>'
+            f'<div class="cm-all"><button type="button" class="btn ghost" data-all="1">{bi("Show all", "Dangos y cyfan")}</button><button type="button" class="btn ghost" data-all="0">{bi("Clear all", "Clirio’r cyfan")}</button><span class="muted">{bi("Clear all, then tap one kind to see only that", "Cliriwch y cyfan, yna tapiwch un math i weld hwnnw’n unig")}</span></div>'
             f'<div class="cm-chips" role="group" aria-label="Kinds of site‖Mathau o safle">{chips}</div></div>')
     mapbox = (f'<div class="cm-wrap">{tool}<div class="cm-map" id="cm-map" tabindex="0" aria-label="Map of the historic sites of Wales‖Map o safleoedd hanesyddol Cymru">'
               f'<noscript><p>{bi("The map needs JavaScript. The sites you can visit are listed below.", "Mae angen JavaScript ar y map. Rhestrir y safleoedd y gallwch ymweld â nhw isod.")}</p></noscript>'
