@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The voice of Wales for peace, 1848–1938", "Llais Cymru dros heddwch, 1848–1938",
+     "A new long read: Henry Richard of Tregaron, the Apostle of Peace; the world’s first department of international politics at Aberystwyth; the children’s Message of Peace and Goodwill; the 390,296 women who signed for peace; and the Temple of Peace, opened by a mother from Dowlais.",
+     "Erthygl newydd: Henry Richard o Dregaron, Apostol Heddwch; adran gwleidyddiaeth ryngwladol gyntaf y byd yn Aberystwyth; Neges Heddwch ac Ewyllys Da y plant; y 390,296 o fenywod a lofnododd dros heddwch; a’r Deml Heddwch, a agorwyd gan fam o Ddowlais.",
+     "story-voice-for-peace.html"),
     ("2026-11-19", "Ieuan Gwynedd, Jane Williams and R. J. Derfel", "Ieuan Gwynedd, Jane Williams ac R. J. Derfel",
      "New pages for three people who answered the Blue Books of 1847: Ieuan Gwynedd, the minister from Dolgellau who answered them fact by fact and founded Y Gymraes; Jane Williams (Ysgafell), who wrote Artegall, a history of Wales and the life of Betsi Cadwaladr; and R. J. Derfel, the poet who named them Brad y Llyfrau Gleision.",
      "Tudalennau newydd i dri a atebodd Lyfrau Gleision 1847: Ieuan Gwynedd, y gweinidog o Ddolgellau a’u hatebodd ffaith wrth ffaith ac a sefydlodd Y Gymraes; Jane Williams (Ysgafell), a ysgrifennodd Artegall, hanes Cymru a bywyd Betsi Cadwaladr; ac R. J. Derfel, y bardd a’u henwodd yn Frad y Llyfrau Gleision.",
