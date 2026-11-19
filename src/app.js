@@ -428,7 +428,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (!moved && Math.abs(dx) > 5) { moved = true; nav.classList.add("drag"); }
       if (moved) { m.scrollLeft = down.s - dx; sync(); var h = half(); if (m.scrollLeft <= 0) down.s += shift(h); else if (m.scrollLeft >= h) down.s += shift(-h); pos = m.scrollLeft; }
     }
-    function drop() { if (!down) return; down = null; if (moved) { setTimeout(function () { nav.classList.remove("drag"); }, 0); rest(); } }
+    function drop() { if (!down) return; down = null; if (moved) { setTimeout(function () { nav.classList.remove("drag"); moved = false; }, 0); rest(); } }  // moved clears after the click it cancels, so a drag that ends off a word never swallows the next tap
     nav.addEventListener("pointerdown", function (e) { if (e.pointerType !== "mouse" || e.button) return; grab(e.clientX, under && under.contains(e.target) ? -1 : 1); });
     window.addEventListener("pointermove", function (e) { if (down && down.mouse !== false) drag(e.clientX); });
     window.addEventListener("pointerup", drop);
@@ -1287,7 +1287,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $(".mh-go", MH).setAttribute("aria-label", T("Find", "Chwilio")); $("#mh-geo").setAttribute("aria-label", T("Use my location", "Defnyddio fy lleoliad"));
     var res = $("#mh-res"), you = document.getElementById("mh-you");
     $$(".map-teaser .pin.hl").forEach(function (g) { g.classList.toggle("hl", false); });
-    if (!mhAt) { res.innerHTML = ""; if (you) you.setAttribute("hidden", ""); return; }
+    if (!mhAt) { res.innerHTML = ""; if (you) you.style.display = "none"; return; }
     var near = PLACES.map(function (p) { return [km(mhAt.lat, mhAt.lon, p.lat, p.lon), p]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 3);
     $("#mh-msg").textContent = T("The nearest historic places to ", "Y lleoedd hanesyddol agosaf at ") + mhAt.name + ":";
     res.innerHTML = near.map(function (x) {
@@ -1297,7 +1297,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     }).join("");
     if (you) {
       var xy = proj(mhAt.lat, mhAt.lon);
-      you.toggleAttribute("hidden", false);
+      you.style.display = "";  // SVG has no hidden attribute (fourth audit, 19 Nov 2026)
       you.setAttribute("transform", "translate(" + xy[0].toFixed(1) + " " + xy[1].toFixed(1) + ")");
       you.innerHTML = '<circle class="ring" r="22"/><circle r="12"/><circle class="in" r="5"/><text x="0" y="-26" text-anchor="middle">' + esc(T("You", "Chi")) + "</text>";
     }

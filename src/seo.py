@@ -73,7 +73,7 @@ def title_for(path, title):
     return title
 
 
-ENDINGS = (SUFFIX, " · Hanes Cymru", " · The old books of Wales", " · Hen lyfrau Cymru")
+ENDINGS = (SUFFIX, " · Hanes Cymru", " · The old books of Wales", " · Hen lyfrau Cymru", " · The old Welsh texts", " · Hen destunau Cymru")
 
 
 def tidy_title(title, limit=65):
@@ -85,9 +85,11 @@ def tidy_title(title, limit=65):
         if len(title) > limit and title.endswith(end):
             title = title[: -len(end)]
     if len(title) > limit + 1:
-        cuts = [m.start() for m in re.finditer(r"(?:, |: | and )(?=[a-zà-ÿŵŷ’])", title) if 20 <= m.start() <= limit]  # not inside a list of names
+        cuts = [m.start() for m in re.finditer(r"(?:, |: | and )(?=[a-zà-ÿŵŷ’])| \(| – ", title) if 20 <= m.start() <= limit]  # not inside a list of names
         if cuts:
             title = title[: max(cuts)]
+    if len(title) > limit + 1:   # no natural break: cut at a word (fourth audit, 19 Nov 2026: library titles ran to 201 characters)
+        title = title[: limit - 1].rsplit(" ", 1)[0].rstrip(" ,;:–—-·(") + "…"
     return title
 
 

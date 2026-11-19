@@ -14,14 +14,12 @@
 .cm-btns .btn { flex: 1; justify-content: center }
 .cm-btns .btn { padding: .65rem 1.1rem; font-size: .9rem }
 .cm-chips { display: flex; flex-wrap: wrap; gap: .45rem }
-.cm-all { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; margin-bottom: -.1rem }
-.cm-all .btn { padding: .35rem .9rem; font-size: .85rem; border: 1px solid var(--line) }
-.cm-all .muted { font-size: .8rem }
 .cm-chip { font: 500 .85rem var(--f-body); color: var(--ink); background: transparent; border: 1px solid var(--line); border-radius: 999px; padding: .4rem .85rem; cursor: pointer; display: inline-flex; gap: .5rem; align-items: center; transition: opacity .2s, border-color .2s, background .2s }
 .cm-chip b { font: 600 .75rem var(--f-mono); color: var(--muted) }
 .cm-chip.on { border-color: color-mix(in srgb, var(--gc) 70%, transparent); background: color-mix(in srgb, var(--gc) 12%, transparent) }
-.cm-chip:not(.on) { opacity: .5 }
-.cm-chip:not(.on) i { background: transparent; box-shadow: inset 0 0 0 2px var(--gc) }
+.cm-chips:not(.is-all) .cm-chip:not(.on):not(.cm-allchip) { opacity: .5 }
+.cm-chips:not(.is-all) .cm-chip:not(.on) i { background: transparent; box-shadow: inset 0 0 0 2px var(--gc) }
+.cm-allchip.on { background: var(--ink); color: var(--night); border-color: var(--ink) }
 
 .cm-wrap { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); grid-template-areas: "map tools" "map side"; grid-template-rows: auto 1fr; gap: 1rem 1.25rem; align-items: start }
 .cm-map { grid-area: map }

@@ -3,3 +3,6 @@
 # would otherwise send /x.html on to /x first). build.py adds the rules for old page addresses below them (src/routes.py).
 /googleb4b93346f82eac6d.html /googleb4b93346f82eac6d 200
 /yandex_3e8cc9c1dbdb13bf.html /yandex_3e8cc9c1dbdb13bf 200
+# One address per home page (fourth audit, 19 Nov 2026): /cy/index.html and /en/index.html go to /cy/ and /.
+/cy/index.html /cy/ 301
+/en/index.html / 301

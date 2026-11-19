@@ -780,7 +780,7 @@ def sites_page(have):
                           far=["You look to be a long way from Wales. Here are the nearest sites all the same.", "Mae’n ymddangos eich bod ymhell o Gymru. Dyma’r safleoedd agosaf er hynny."]))
     n_all, n_visit = len(rows), sum(r["visit"] for r in rows)
     counts = [sum(1 for r in rows if r["cat"] == c[0]) for c in ST.CATS]
-    chips = "".join(f'<button type="button" class="cm-chip on" data-g="{i}" aria-pressed="true" style="--gc:{c[3]}"><i></i>{bi(c[1], c[2])} <b>{counts[i]:,}</b></button>' for i, c in enumerate(ST.CATS))
+    chips = "".join(f'<button type="button" class="cm-chip" data-g="{i}" aria-pressed="false" style="--gc:{c[3]}"><i></i>{bi(c[1], c[2])} <b>{counts[i]:,}</b></button>' for i, c in enumerate(ST.CATS))
     gcss = "".join(f".g{i}{{--gc:{c[3]}}}" for i, c in enumerate(ST.CATS))
     legend = "".join(f'<li style="--gc:{c[3]}"><i></i><span>{bi(c[1], c[2])}</span><small>{bi(c[4], c[5])}</small></li>' for c in ST.CATS)
     tool = (f'<div class="cm-tools"><div class="cm-search"><label class="sr-only" for="cm-q">{bi("Find a site", "Chwilio am safle")}</label>'
@@ -788,8 +788,7 @@ def sites_page(have):
             f'<ul id="cm-res" class="cm-res" role="listbox" hidden></ul></div>'
             f'<div class="cm-btns"><button type="button" class="btn" id="cm-near">{bi("Sites near me", "Safleoedd yn agos ataf")}</button>'
             f'<button type="button" class="btn ghost" id="cm-rand">{bi("Surprise me", "Synnwch fi")}</button></div>'
-            f'<div class="cm-all"><button type="button" class="btn ghost" data-all="1">{bi("Show all", "Dangos y cyfan")}</button><button type="button" class="btn ghost" data-all="0">{bi("Clear all", "Clirio’r cyfan")}</button><span class="muted">{bi("Clear all, then tap one kind to see only that", "Cliriwch y cyfan, yna tapiwch un math i weld hwnnw’n unig")}</span></div>'
-            f'<div class="cm-chips" role="group" aria-label="Kinds of site‖Mathau o safle">{chips}</div></div>')
+            f'<div class="cm-chips is-all" role="group" aria-label="Kinds of site‖Mathau o safle">'+f'<button type="button" class="cm-chip cm-allchip on" data-all aria-pressed="true">{bi("All", "Y cyfan")}</button>{chips}</div></div>')
     mapbox = (f'<div class="cm-wrap">{tool}<div class="cm-map" id="cm-map" tabindex="0" aria-label="Map of the historic sites of Wales‖Map o safleoedd hanesyddol Cymru">'
               f'<noscript><p>{bi("The map needs JavaScript. The sites you can visit are listed below.", "Mae angen JavaScript ar y map. Rhestrir y safleoedd y gallwch ymweld â nhw isod.")}</p></noscript>'
               f'<div class="cm-zoom"><button type="button" id="cm-in" aria-label="Zoom in‖Chwyddo i mewn">+</button><button type="button" id="cm-out" aria-label="Zoom out‖Chwyddo allan">−</button>'
@@ -842,10 +841,10 @@ DESK = [  # href, English, Welsh, English line, Welsh line, era colour
     ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D", "Walk through the royal halls of medieval Wales.", "Cerddwch drwy neuaddau brenhinol Cymru’r Oesoedd Canol.", "medieval"),
     ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion", "Every ruler of every Welsh kingdom, in order.", "Pob rheolwr ym mhob teyrnas Gymreig, yn eu trefn.", "kings"),
     ("family-trees.html", "Royal family trees", "Coed teulu brenhinol", "From Rhodri Mawr to Harri Tudur.", "O Rhodri Mawr i Harri Tudur.", "kings"),
-    ("castles.html", "Castles map", "Map y cestyll", "All 827 castle sites in Wales and who built them.", "Pob un o’r 827 o safleoedd cestyll yng Nghymru a phwy a’u cododd.", "medieval"),
+    ("castles.html", "Castles map", "Map y cestyll", "All {castles} castle sites in Wales and who built them.", "Pob un o’r {castles} o safleoedd cestyll yng Nghymru a phwy a’u cododd.", "medieval"),
     ("saints.html", "Saints of Wales", "Seintiau Cymru", "The saints, their feast days and the llannau named after them.", "Y seintiau, eu gwyliau a’r llannau a enwyd ar eu hôl.", "saints"),
-    ("timeline.html", "The timeline", "Y llinell amser", "Over 400 events from 230,000 years ago to today.", "Dros 400 o ddigwyddiadau o 230,000 o flynyddoedd yn ôl hyd heddiw.", "modern"),
-    ("people.html", "Famous people", "Pobl enwog", "322 people from every age of Welsh history.", "322 o bobl o bob oes yn hanes Cymru.", "industrial"),
+    ("timeline.html", "The timeline", "Y llinell amser", "{events} events from 230,000 years ago to today.", "{events} o ddigwyddiadau o 230,000 o flynyddoedd yn ôl hyd heddiw.", "modern"),
+    ("people.html", "Famous people", "Pobl enwog", "{people} people from every age of Welsh history.", "{people} o bobl o bob oes yn hanes Cymru.", "industrial"),
     ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda", "The law of Wales for six hundred years.", "Cyfraith Cymru am chwe chan mlynedd.", "kings"),
     ("onthisday.html", "On this day", "Ar y dydd hwn", "What happened on every day of the year.", "Beth ddigwyddodd ar bob diwrnod o’r flwyddyn.", "medieval"),
     ("names.html", "Welsh surnames", "Cyfenwau Cymraeg", "What Welsh surnames mean and where they come from.", "Beth mae cyfenwau Cymraeg yn ei olygu ac o ble maent yn dod.", "saints"),
@@ -859,6 +858,8 @@ def desk_page(have):
     for h, en, cy, den, dcy, era in DESK:
         if not exists(h, have):
             continue
+        n = dict(people=len(g["D"].PEOPLE), events=len(g["D"].EVENTS), castles=g["N_CASTLES"])   # counted at build time, never typed in (fourth audit, 19 Nov 2026)
+        den, dcy = den.format(**n), dcy.format(**n)
         cards += (f'<a href="{h}" style="--c:{g["COL"][era]}"><span class="n">{bi("Look up", "Chwilio")}</span><b>{bi(en, cy)}</b>'
                   f'<span class="d">{bi(den, dcy)}</span></a>')
     big = (f'<button type="button" class="ref-big-search" data-search>{g["SEARCH_SVG"]}'
