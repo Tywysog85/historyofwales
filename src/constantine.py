@@ -185,10 +185,14 @@ SEE = {
     "macsen-wledig": ["constantine-the-great", "helena"],
     "elen-luyddog": ["helena", "constantine-the-great"],
     "coel-hen": ["helena", "constantine-the-great"],
+    "rowland-jones": ["william-owen-pughe", "theophilus-evans", "edward-lhuyd"],   # src/rowlandjones.py
+    "william-owen-pughe": ["rowland-jones"],
+    "theophilus-evans": ["rowland-jones"],
 }
 # The long read that each person page points to (build.py, in the same line)
 SEE_STORY = {
     "helena": "croes-naid", "llywelyn-ap-gruffudd": "croes-naid", "dafydd-ap-gruffudd": "croes-naid",
+    "rowland-jones": "celts",
 }
 
 

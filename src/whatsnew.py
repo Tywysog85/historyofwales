@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Rowland Jones of Llŷn", "Rowland Jones o Lŷn",
+     "A new page on Rowland Jones (1722–1774), the lawyer from Llŷn who held that Welsh comes down from the first language of mankind, through Gomer, grandson of Noah, with his five books on language, from The Origin of Language and Nations (1764) to The Io-Triads (1773).",
+     "Tudalen newydd am Rowland Jones (1722–1774), y cyfreithiwr o Lŷn a ddaliai fod y Gymraeg yn disgyn o iaith gyntaf dynolryw, drwy Gomer, ŵyr Noa, gyda’i bum llyfr ar iaith, o The Origin of Language and Nations (1764) hyd The Io-Triads (1773).",
+     "person-rowland-jones.html"),
     ("2026-11-19", "The hill forts of Wales", "Bryngaerau Cymru",
      "A new long read: the stone towns of Tre’r Ceiri, Garn Boduan and Garn Fadryn, Caer y Tŵr, Caer Drewyn and Pen y Gaer with its field of sharp stones, Caer Caradog above Cerrigydrudion, the great banks of Penycloddiau and Llanymynech, and the kings who went back up the hills after Rome, at Dinas Powys, Deganwy and Dinas Emrys.",
      "Erthygl newydd: trefi cerrig Tre’r Ceiri, Garn Boduan a Garn Fadryn, Caer y Tŵr, Caer Drewyn a Phen y Gaer a’i maes o gerrig miniog, Caer Caradog uwchben Cerrigydrudion, cloddiau mawr Penycloddiau a Llanymynech, a’r brenhinoedd a aeth yn ôl i fyny’r bryniau wedi Rhufain, yn Ninas Powys, Degannwy a Dinas Emrys.",
