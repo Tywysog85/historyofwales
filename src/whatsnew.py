@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The dust veil and the Yellow Plague", "Y llen lwch a’r Fad Felen",
+     "A new long read on the dark years of AD 536 to 547: the sun that went dim, what the tree rings and the ice cores show of two great eruptions, the hungry years, the Yellow Plague that took Maelgwn Gwynedd and sent Teilo to Brittany, and whether it made the Britons leave the towns.",
+     "Darlleniad hir newydd ar flynyddoedd tywyll 536 i 547 OC: yr haul a bylodd, yr hyn y mae cylchoedd y coed a chreiddiau’r iâ yn ei ddangos o ddau ffrwydrad mawr, y blynyddoedd newynog, y Fad Felen a aeth â Maelgwn Gwynedd ac a yrrodd Teilo i Lydaw, ac a wnaeth i’r Brythoniaid adael y trefi.",
+     "story-dust-veil.html"),
     ("2026-11-19", "The voice of Wales for peace, 1848–1938", "Llais Cymru dros heddwch, 1848–1938",
      "A new long read: Henry Richard of Tregaron, the Apostle of Peace; the world’s first department of international politics at Aberystwyth; the children’s Message of Peace and Goodwill; the 390,296 women who signed for peace; and the Temple of Peace, opened by a mother from Dowlais.",
      "Erthygl newydd: Henry Richard o Dregaron, Apostol Heddwch; adran gwleidyddiaeth ryngwladol gyntaf y byd yn Aberystwyth; Neges Heddwch ac Ewyllys Da y plant; y 390,296 o fenywod a lofnododd dros heddwch; a’r Deml Heddwch, a agorwyd gan fam o Ddowlais.",
