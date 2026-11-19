@@ -561,6 +561,50 @@ for _p, (_bid, _cid) in {"text-dares.html": ("red-book-histories", "dares-1"), "
             if _c["id"] == _cid:
                 FOR_PAGE.setdefault(_p, (_b, _c))
 
+# more pages of the site that tell of a book in the library (Ifan, 19 Nov 2026: "add a big Read in full button near
+# top" of every page that discusses a text in the library): page -> (book id, chapter id or None for the whole book).
+# The first group wins over an earlier link (a Mabinogion legend goes to the Mabinogion, not to Cymru Fu).
+TOP_FIRST = {"legend-pwyll.html": ("mabinogion", "pwyll"), "legend-branwen.html": ("mabinogion", "branwen"),
+             "legend-manawydan.html": ("mabinogion", "manawydan"), "legend-blodeuwedd.html": ("mabinogion", "math"),
+             "legend-culhwch.html": ("mabinogion", "culhwch"), "legend-lludd.html": ("mabinogion", "lludd"),
+             "legend-macsen.html": ("mabinogion", "macsen"), "legend-owain.html": ("mabinogion", "owain"),
+             "legend-taliesin.html": ("mabinogion", "taliesin")}
+TOP_MORE = {
+    "laws.html": ("cyfraith-hywel", None), "event-the-laws-of-hywel-dda.html": ("cyfraith-hywel", None),
+    "topic-law.html": ("cyfraith-hywel", None), "books-and-authors-law.html": ("cyfraith-hywel", None),
+    "book-boston.html": ("cyfraith-hywel", None), "book-peniarth-28.html": ("cyfraith-hywel", None),
+    "book-chirk.html": ("cyfraith-hywel", None), "event-hywel-dda-dies.html": ("cyfraith-hywel", None),
+    "event-the-book-of-iorwerth.html": ("cyfraith-hywel", "v1"), "place-hendygwyn.html": ("cyfraith-hywel", "d1"),
+    "event-the-black-book-of-carmarthen.html": ("four-ancient-books", "1"),
+    "event-the-book-of-aneirin.html": ("four-ancient-books", "3"), "event-y-gododdin.html": ("four-ancient-books", "3"),
+    "event-the-book-of-taliesin.html": ("four-ancient-books", "4"), "event-armes-prydein.html": ("four-ancient-books", "4"),
+    "event-taliesin-sings-for-urien.html": ("four-ancient-books", None),
+    "event-the-red-book-of-hergest.html": ("red-book-histories", None),
+    "event-the-mabinogion-in-english.html": ("mabinogion", None), "event-the-four-branches-are-written.html": ("mabinogion", None),
+    "story-mabinogi.html": ("mabinogion", None), "trail-mabinogi.html": ("mabinogion", None),
+    "person-lady-charlotte-guest.html": ("mabinogion", None),
+    "event-the-history-of-the-britons.html": ("giles-documents", "nennius-1"), "event-gildas-writes.html": ("giles-documents", "gildas-1"),
+    "event-the-history-of-the-kings-of-britain.html": ("brut-tysilio", None),
+    "event-brutus-comes-to-the-island-of-britain.html": ("brut-tysilio", None),
+    "event-the-book-of-llandaf.html": ("liber-landavensis", None),
+    "event-the-life-of-saint-david.html": ("lives-of-the-saints", "david-latin"),
+    "event-canwyll-y-cymry.html": ("seren-foreu", None),
+    "event-madogs-voyage-in-print.html": ("historie-cambria", None), "event-the-first-map-of-wales.html": ("historie-cambria", None),
+    "town-myddfai.html": ("meddygon-myddfai", None), "story-coelbren.html": ("barddas", None),
+    "book-jesus-20.html": ("seith-doethion", None),
+}
+_BK = {b["id"]: b for b in BOOKS}
+for _p, (_bid, _cid) in list(TOP_FIRST.items()) + list(TOP_MORE.items()):
+    _b = _BK.get(_bid)
+    _c = next((c for c in _b["chapters"] if c["id"] == _cid), None) if _b and _cid else None
+    if _b and (_c or not _cid):
+        if _p in TOP_FIRST:
+            FOR_PAGE[_p] = (_b, _c)
+        else:
+            FOR_PAGE.setdefault(_p, (_b, _c))
+    else:
+        print(f"WARNING library: {_p} points to {_bid}/{_cid}, which is not in the library")
+
 
 def full_ref(page):
     """(link, is it a poem) for a page whose whole text is in the library, or None: for the "Read the poem in full" button
@@ -573,14 +617,21 @@ def full_ref(page):
     return (ch_href(b, c) if c else f'library-{b["id"]}.html'), bool(ps) and sum("\n" in p for p in ps) * 2 >= len(ps)
 
 
+def _the(t):
+    """'The Laws of Hywel Dda' -> 'the Laws of Hywel Dda', inside a sentence."""
+    return "the " + t[4:] if t.startswith("The ") else t
+
+
 def read_btn(page):
     """The solid "Read it in full" button for a page of the site that tells of a book in the library ("" if none)."""
     hit = FOR_PAGE.get(page)
-    if not hit or page.startswith("mabinogi"):
+    if not hit or page.startswith("mabinogi-"):
         return ""
     b, c = hit
+    b = dict(b, en=_the(b["en"]), cy=b["cy"][0].lower() + b["cy"][1:] if b["cy"].startswith("Y ") else b["cy"])
     if c:
-        return (f'<a class="btn solid" href="{ch_href(b, c)}">{bi("Read it in full in the library: " + c["en"] + ", from " + b["en"], "Darllen yn llawn yn y llyfrgell: " + c["cy"] + ", o " + b["cy"])} →</a> ')
+        o_cy = "o’r " + b["cy"][2:] if b["cy"].startswith("y ") else "o " + b["cy"]
+        return (f'<a class="btn solid" href="{ch_href(b, c)}">{bi("Read it in full in the library: " + c["en"] + ", from " + b["en"], "Darllen yn llawn yn y llyfrgell: " + c["cy"] + ", " + o_cy)} →</a> ')
     href = f'library-{b["id"]}.html'
     o_en, o_cy = b.get("orig", ("Welsh", "Gymraeg"))
     if b.get("welshOnly"):
@@ -860,3 +911,16 @@ def pages():
         for k in range(len(b["chapters"])):
             out[ch_href(b, b["chapters"][k])] = chapter_page(b, k)
     return out
+
+
+# pages that show the button their own way near the top already (build.py): old texts, the library, people, Mabinogion tales
+TOP_SKIP = ("text-", "library-", "person-", "mabinogi-")
+
+
+def top_btn(page):
+    """The big "Read it in full" button row that page() in build.py puts just under the title of any page that tells
+    of a book in the library (Ifan, 19 Nov 2026), or ""."""
+    if page.startswith(TOP_SKIP):
+        return ""
+    b = read_btn(page)
+    return f'<p class="l-links wt-full rf-top">{b}</p>' if b else ""

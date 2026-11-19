@@ -1348,3 +1348,6 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 .pp-search label { font-weight: 600; font-size: .92rem }
 .pp-search input { font: inherit; padding: .65rem .9rem; border-radius: 999px; border: 1px solid var(--line); background: var(--slate); color: var(--ink) }
 .pp-search input:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px }
+/* the big "Read it in full" button in the title block of a page that tells of a book in the library (Ifan, 19 Nov 2026) */
+.era-hero .rf-top { margin: 1.2rem 0 .4rem }
+.rf-top .btn { font-size: 1.05rem; padding: .8rem 1.3rem; max-width: 100%; white-space: normal; text-align: left; border-radius: 1.4rem }
