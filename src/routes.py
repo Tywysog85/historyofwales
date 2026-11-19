@@ -68,6 +68,7 @@ CY_NAMES = {
     "story-voice-for-peace": "llais-dros-heddwch",
     "story-sun-stones": "meini-ar-haul",
     "story-changed-the-world": "cymry-a-newidiodd-y-byd",
+    "story-hillforts": "bryngaerau-cymru",
     "story-black-ox-bank": "banc-yr-eidion-du",
     "story-long-drove": "y-daith-hir",
     "story-end-of-the-drove": "diwedd-y-daith",

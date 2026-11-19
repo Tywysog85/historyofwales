@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The hill forts of Wales", "Bryngaerau Cymru",
+     "A new long read: the stone towns of Tre’r Ceiri, Garn Boduan and Garn Fadryn, Caer y Tŵr, Caer Drewyn and Pen y Gaer with its field of sharp stones, Caer Caradog above Cerrigydrudion, the great banks of Penycloddiau and Llanymynech, and the kings who went back up the hills after Rome, at Dinas Powys, Deganwy and Dinas Emrys.",
+     "Erthygl newydd: trefi cerrig Tre’r Ceiri, Garn Boduan a Garn Fadryn, Caer y Tŵr, Caer Drewyn a Phen y Gaer a’i maes o gerrig miniog, Caer Caradog uwchben Cerrigydrudion, cloddiau mawr Penycloddiau a Llanymynech, a’r brenhinoedd a aeth yn ôl i fyny’r bryniau wedi Rhufain, yn Ninas Powys, Degannwy a Dinas Emrys.",
+     "story-hillforts.html"),
     ("2026-11-19", "The dust veil and the Yellow Plague", "Y llen lwch a’r Fad Felen",
      "A new long read on the dark years of AD 536 to 547: the sun that went dim, what the tree rings and the ice cores show of two great eruptions, the hungry years, the Yellow Plague that took Maelgwn Gwynedd and sent Teilo to Brittany, and whether it made the Britons leave the towns.",
      "Darlleniad hir newydd ar flynyddoedd tywyll 536 i 547 OC: yr haul a bylodd, yr hyn y mae cylchoedd y coed a chreiddiau’r iâ yn ei ddangos o ddau ffrwydrad mawr, y blynyddoedd newynog, y Fad Felen a aeth â Maelgwn Gwynedd ac a yrrodd Teilo i Lydaw, ac a wnaeth i’r Brythoniaid adael y trefi.",

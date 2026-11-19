@@ -469,8 +469,9 @@ import welshrevival as _WRV  # Yma o Hyd: how the Welsh language came back (src/
 import peace as _PEACE  # The voice of Wales for peace, 1848–1938 (src/peace.py)
 import sunstones as _SUNS  # Built to the sun: the stones and tombs of Wales that face the solstice (src/sunstones.py)
 import worldchangers as _WCH  # Welsh people who changed the world (src/worldchangers.py)
+import hillforts as _HF  # The hill forts of Wales (src/hillforts.py)
 import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _DUSTV.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY] + [_WCH.STORY, _SUNS.STORY]
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _DUSTV.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY] + [_WCH.STORY, _SUNS.STORY] + [_HF.STORY]
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):
@@ -533,6 +534,9 @@ for _s in STORIES:  # the iron and tinplate long read (src/iron.py), linked from
 for _s in STORIES:  # the Laws in Wales Acts long read (src/lawsacts.py), linked from the long reads on Hywel, the language and the lost letters
     if _s["id"] in ("hywel", "language", "lost-letters", "welsh-not"):
         _s["links"] = _s.get("links", []) + [("story-laws-in-wales-acts.html", "Law and union: from the Law of Hywel to the Laws in Wales Acts of 1536 and 1543", "Cyfraith ac uno: o Gyfraith Hywel i Ddeddfau Cyfreithiau yng Nghymru 1536 a 1543")]
+for _s in STORIES:  # the hill forts long read (src/hillforts.py), linked from Caradog, the Britons and the castles
+    if _s["id"] in ("caradog", "celts", "druids", "castles", "macsen", "dust-veil"):
+        _s["links"] = _s.get("links", []) + [("story-hillforts.html", "The hill forts of Wales: from Tre’r Ceiri and Caer Caradog to the courts of the kings", "Bryngaerau Cymru: o Dre’r Ceiri a Chaer Caradog i lysoedd y brenhinoedd")]
 for _s in STORIES:  # the lost letters long read (src/letters.py), linked from the long reads on the language and the old books
     if _s["id"] in ("language", "welsh-revival", "bruts", "writers"):
         _s["links"] = _s.get("links", []) + [("story-lost-letters.html", "The lost letters of Welsh: from the scribes’ pens to William Morgan’s Bible", "Llythrennau coll y Gymraeg: o bin y copïwr i Feibl William Morgan")]
