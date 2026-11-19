@@ -872,6 +872,11 @@ EXTRA[_LTRSP.TOP] = _LTRSP.TOP_CREDIT
 PAGE["story-lost-letters.html"] = "c:" + _LTRSP.TOP + "@50% 30%"
 for _fig in _LTRSP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import peace as _PEACEP
+EXTRA[_PEACEP.TOP] = _PEACEP.TOP_CREDIT
+PAGE["story-voice-for-peace.html"] = "c:" + _PEACEP.TOP + "@50% 50%"
+for _fig in _PEACEP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 import wool as _WOOLP
 EXTRA[_WOOLP.TOP] = _WOOLP.TOP_CREDIT
 PAGE["story-wool-and-the-looms.html"] = "c:" + _WOOLP.TOP + "@50% 45%"
@@ -909,6 +914,14 @@ for _pg, _k in (("person-richard-crawshay.html", "crawshay"), ("person-john-hanb
 for _fig in _IRONP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 
+import bluebooks as _BBP  # The Blue Books of 1847 (src/bluebooks.py)
+PAGE["story-blue-books.html"] = "c:" + _BBP.TOP + "@50% 30%"
+for _pg, _fig, _pos in (("person-ieuan-gwynedd.html", _BBP.FIGS["ieuan"], "50% 25%"), ("person-jane-williams-ysgafell.html", _BBP.FIGS["jane"], "50% 20%"),
+                       ("person-r-j-derfel.html", _BBP.FIGS["derfel"], "50% 30%")):
+    PAGE[_pg] = "c:" + _fig[0] + "@" + _pos
+for _fig in list(_BBP.FIGS.values()) + [_BBP.WN_FIG] + list(_BBP.PFIGS.values()):
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+
 import lawsacts as _LWAP  # Law and union: the Laws in Wales Acts (src/lawsacts.py)
 PAGE["story-laws-in-wales-acts.html"] = "c:" + _LWAP.TOP + "@50% 40%"
 for _fig in _LWAP.FIGS.values():
@@ -933,3 +946,24 @@ PAGE["story-researching-the-war.html"] = "c:" + _WW2P.RESEARCH_TOP + "@50% 50%"
 PAGE["place-henllan-chapel.html"] = "c:" + _WW2P.FIGS["henllan"][0] + "@50% 50%"
 PAGE["person-lynette-roberts.html"] = "c:Beach and village houses at Llansteffan - geograph.org.uk - 4155352.jpg@50% 50%"
 PAGE["story-welsh-regiments-1944.html"] = "c:" + _WW2P.DDAY_TOP + "@50% 30%"
+
+import civilwar as _CWP  # The Civil War in Wales (src/civilwar.py): four long reads, the place and event pages
+import chapels as _CHPP
+for _fig in _CWP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+for _pg, (_k, _pos) in _CWP.TOPS.items():
+    PAGE[_pg] = "c:" + _CWP.FIGS[_k][0] + "@" + _pos
+for _pg, _file in (("event-the-council-at-ludlow-falls-silent.html", _CWP.FIGS["ludlow"][0]), ("event-poyer-is-shot.html", _CWP.FIGS["pembroke"][0]),
+                   ("event-the-propagation-act.html", _CHPP.TOP), ("event-the-act-of-uniformity.html", _CHPP.FIGS["maesint"][0])):
+    PAGE[_pg] = "c:" + _file + "@50% 50%"
+EXTRA[_CHPP.TOP] = _CHPP.TOP_CREDIT
+EXTRA[_CHPP.FIGS["maesint"][0]] = tuple(_CHPP.FIGS["maesint"][1:6])
+# The six Civil War people and Golden Grove: their pictures (src/civilwar.py PHOTOS), with credits
+_CWLIC = {"Public domain": ("Public domain", _PD), "CC BY-SA 4.0": ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0"),
+          "CC BY-SA 3.0": ("CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0")}
+for _pid, (_file, _en, _cy, _credit) in _CWP.PHOTOS.items():
+    _by, _, _lic = _credit.rpartition(", ")
+    if _file not in EXTRA:
+        EXTRA[_file] = (_by or "Unknown artist", _CWLIC[_lic][0], _CWLIC[_lic][1], _en, _cy)
+    PAGE[f"person-{_pid}.html"] = "c:" + _file + "@50% 25%"
+PAGE["place-golden-grove.html"] = "c:" + _CWP.PHOTOS["richard-vaughan-carbery"][0] + "@50% 25%"

@@ -72,7 +72,8 @@
         var p = audio.play(); if (p && p.catch) p.catch(function () {});
         return;
       }
-      box.classList.add("err"); box.querySelector(".ls-txt small").setAttribute("data-err", T("the sound could not be loaded", "methwyd llwytho’r sain"));
+      if (navigator.onLine === false) { box.classList.add("err"); box.querySelector(".ls-txt small").setAttribute("data-err", T("the sound could not be loaded", "methwyd llwytho’r sain")); return; }
+      gone();
     });
     more.hidden = false;
     addHere(); makeMini(); session();
@@ -170,8 +171,20 @@
     d.body.appendChild(mini);
     if ("IntersectionObserver" in window) new IntersectionObserver(function (es) { boxSeen = es[0].isIntersecting; spy(); }).observe(box);
   }
+  // the sound file is missing (or its host is down): take the Listen box and buttons away rather than show a
+  // player that cannot play (19 Nov 2026)
+  var dead = false;
+  function gone() {
+    dead = true;
+    try { audio.pause(); } catch (e) {}
+    box.hidden = true; box.style.display = "none";
+    if (top) top.hidden = true, top.style.display = "none";
+    if (mini) mini.remove(), mini = null;
+    Array.prototype.forEach.call(d.querySelectorAll(".ls-here"), function (b) { b.remove(); });
+    try { if ("mediaSession" in navigator) navigator.mediaSession.metadata = null; } catch (e) {}
+  }
   function spy() {
-    if (!mini) return;
+    if (!mini || dead) return;
     var show = !boxSeen && audio && (!audio.paused || audio.currentTime > 0) && !audio.ended;
     mini.hidden = !show;
     d.body.classList.toggle("ls-on", !!show);

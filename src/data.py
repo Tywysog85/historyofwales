@@ -738,6 +738,9 @@ EVENTS = sorted(EVENTS + _WOOLE, key=lambda ev: ev[1])
 # ---------- Iron and tinplate (src/iron.py): tinplate at Pontypool (1720s), the McKinley tariff (1890) ----------
 from iron import EVENTS as _IRONE
 EVENTS = sorted(EVENTS + _IRONE, key=lambda ev: ev[1])
+# ---------- The Civil War in Wales (src/civilwar.py): Ludlow 1641–42, Poyer 1649, the Propagation Act 1650, Uniformity 1662 ----------
+from civilwar import EVENTS as _CWE
+EVENTS = sorted(EVENTS + _CWE, key=lambda ev: ev[1])
 
 # ---------- The Druids (src/druids.py) ----------
 from druids import EVENTS as _DRE
@@ -762,9 +765,3 @@ if _repeats(p[0] for p in PEOPLE):
     raise SystemExit(f"data.py: the same person is listed twice: {_repeats(p[0] for p in PEOPLE)}")
 if _repeats(ev[5] for ev in EVENTS):
     raise SystemExit(f"data.py: two events share a title, give each its own: {_repeats(ev[5] for ev in EVENTS)}")
-
-
-# ---------- every English year is AD: "AD 1100 – 1282" (Ifan, 19 Nov 2026: "Ad on later too"); Welsh spans stay as they are ----------
-for _x in ERAS:
-    if _x["spanEn"][:1].isdigit() and "BC" not in _x["spanEn"]:
-        _x["spanEn"] = "AD " + _x["spanEn"]

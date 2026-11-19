@@ -36,6 +36,10 @@ import blackox as _BOXPE
 ALL = ALL + _BOXPE.PEOPLE  # David Jones of Llandovery (src/blackox.py)
 import iron as _IRONPE
 ALL = ALL + _IRONPE.PEOPLE  # Richard Crawshay, John Hanbury (src/iron.py)
+import bluebooks as _BBPE
+ALL = ALL + _BBPE.PEOPLE  # Ieuan Gwynedd, Jane Williams (Ysgafell), R. J. Derfel (src/bluebooks.py)
+import civilwar as _CWPE
+ALL = ALL + _CWPE.PEOPLE  # Laugharne, Poyer, Sir John Owen, Worcester, Archbishop Williams, Carbery (src/civilwar.py)
 import ww2 as _WW2PE
 ALL = ALL + _WW2PE.PEOPLE  # Lynette Roberts (src/ww2.py)
 import figures as _FIG

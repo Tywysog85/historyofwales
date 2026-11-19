@@ -129,7 +129,7 @@ def setup(build_globals):
 
 def page():
     bi, section, hero, SITE, e = g["bi"], g["section"], g["hero"], g["SITE"], g["e"]
-    top = hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="era-medieval.html">{bi("The age of the princes", "Oes y tywysogion")}</a>', "book",
+    top = hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Map", "Map")}</a> / <a href="courts.html">{bi("The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D")}</a>', "book",
                "Walk through it in 3D", "Cerddwch drwyddo mewn 3D", "Llys Rhosyr: the court of the princes", "Llys Rhosyr: llys y tywysogion",
                "Step inside a royal court of Gwynedd as it might have looked in the days of Llywelyn Fawr. Walk the great hall, sit by the hearth and stand before the prince’s seat.",
                "Camwch i mewn i un o lysoedd brenhinol Gwynedd fel y gallai fod wedi edrych yn nyddiau Llywelyn Fawr. Cerddwch y neuadd fawr, eisteddwch wrth yr aelwyd a sefwch o flaen sedd y tywysog.",
@@ -168,7 +168,7 @@ def page():
           "geo": {"@type": "GeoCoordinates", "latitude": 53.16, "longitude": -4.37}}
     return g["page"]("llys-rhosyr.html", "Llys Rhosyr in 3D: walk through a court of the princes of Gwynedd · History of Wales",
                      "Walk through Llys Rhosyr, a royal court of the princes of Gwynedd on Ynys Môn, in 3D: the great hall, the hearth, the prince’s seat and the chamber, with the story of each.",
-                     main, era="medieval", ld=ld, active="play.html", track="game:llys", extra=extra)
+                     main, era="medieval", ld=ld, active="map.html", track="game:llys", extra=extra)
 
 
 CSS = """
