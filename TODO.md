@@ -23,7 +23,7 @@ Open jobs for History of Wales. Tick a job off by deleting it. Keep this list sh
 
 ## In progress
 
-- **Every Welsh saint a page** (Ifan, 18 November 2026): batch 1 live (12 saints). Work queue and status: `notes/saints-master.md`; how: SKILLS.md "A page for every Welsh saint". About 400 left to check and write, in batches of 12.
+- **Every Welsh saint a page** (Ifan, 18 November 2026; one batch of 12 each night at 1:05 AM): batches 1–2 live (24 saints). Work queue and status: `notes/saints-master.md`; how: SKILLS.md "A page for every Welsh saint". About 400 left to check and write, in batches of 12.
 
 ## Ideas, not started
 
