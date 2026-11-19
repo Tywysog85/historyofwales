@@ -878,6 +878,18 @@ for _k in ("station", "warehouse"):
     _fig = _WOOLP.FIGS[_k]
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 PAGE["event-the-llanidloes-rising.html"] = "c:Llanidloes Great Oak Street.jpg"
+import iron as _IRONP  # Iron and tinplate (src/iron.py): the long read and its new pages
+EXTRA[_IRONP.TOP] = _IRONP.TOP_CREDIT
+PAGE["story-iron-and-tinplate.html"] = "c:" + _IRONP.TOP + "@50% 50%"
+for _pg, _k in (("person-richard-crawshay.html", "crawshay"), ("person-john-hanbury.html", "hanbury"),
+                ("place-cyfarthfa-castle.html", "castle"), ("place-dowlais-ironworks.html", "engine"),
+                ("place-kidwelly-tinplate.html", "kidwelly"), ("event-tinplate-at-pontypool.html", "treforest"),
+                ("event-the-mckinley-tariff.html", "kidwelly")):
+    _fig = _IRONP.FIGS[_k]
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+    PAGE[_pg] = "c:" + _fig[0] + ("@50% 25%" if _k in ("crawshay", "hanbury") else "@50% 50%")
+for _fig in _IRONP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 
 # Every Welsh saint with a page (src/saintpages.py): a church or holy well of the saint, shown from Commons.
 import saintpages as _SPGP

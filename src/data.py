@@ -735,6 +735,9 @@ EVENTS = sorted(EVENTS + _DRVE, key=lambda ev: ev[1])
 # ---------- Wool, flannel and the looms of Wales (src/wool.py): Llanidloes 1839, the mills of the west, the Wool Museum 1976 ----------
 from wool import EVENTS as _WOOLE
 EVENTS = sorted(EVENTS + _WOOLE, key=lambda ev: ev[1])
+# ---------- Iron and tinplate (src/iron.py): tinplate at Pontypool (1720s), the McKinley tariff (1890) ----------
+from iron import EVENTS as _IRONE
+EVENTS = sorted(EVENTS + _IRONE, key=lambda ev: ev[1])
 
 # ---------- The Druids (src/druids.py) ----------
 from druids import EVENTS as _DRE

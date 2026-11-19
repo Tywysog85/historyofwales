@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Iron and tinplate", "Haearn a thunplat",
+     "A new long read on Welsh iron and tinplate: Hanbury’s rolling mill and the first tinplate at Pontypool, the four great works of Merthyr, Trevithick’s first railway journey, the Rising of 1831 and Dic Penderyn, Dowlais steel and Tinopolis, and the McKinley tariff of 1890. With new pages on Richard Crawshay, John Hanbury, Cyfarthfa Castle, the Dowlais ironworks and the Kidwelly tinplate works.",
+     "Darlleniad hir newydd am haearn a thunplat Cymru: melin rolio Hanbury a’r tunplat cyntaf ym Mhont-y-pŵl, pedwar gwaith mawr Merthyr, taith reilffordd gyntaf Trevithick, Gwrthryfel 1831 a Dic Penderyn, dur Dowlais a Thre’r Sosban, a thariff McKinley 1890. Gyda thudalennau newydd ar Richard Crawshay, John Hanbury, Castell Cyfarthfa, gwaith haearn Dowlais a gwaith tunplat Cydweli.",
+     "story-iron-and-tinplate.html"),
     ("2026-11-19", "The lost letters of Welsh", "Llythrennau coll y Gymraeg",
      "A new long read on how medieval Welsh was written: the Black Book’s ‘Y beteu ae gulich y glav’, with no dd and v for w, the joined ll and looped v of the scribes, the first printed alphabet of 1546, William Salesbury’s đ, and how William Morgan’s Bible of 1588 gave us the spelling we write today.",
      "Darlleniad hir newydd am sut yr ysgrifennid y Gymraeg ganol: ‘Y beteu ae gulich y glav’ y Llyfr Du, heb dd ac â v am w, ll gydiedig a v ddolennog y copïwyr, yr wyddor argraffedig gyntaf yn 1546, đ William Salesbury, a sut y rhoddodd Beibl William Morgan yn 1588 yr orgraff a ysgrifennwn heddiw inni.",
