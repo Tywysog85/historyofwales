@@ -35,8 +35,8 @@
 #  - Welsh addresses: /cy/erthyglau/ as for every Welsh long read (the draft's /cy/pynciau/second-world-war is not Welsh).
 # Pictures: Wikimedia Commons copies the site already has (src/photo_files.json).
 
-from ww2_en import HUB as _HEN, BLITZ as _BEN, HOME as _MEN, DDAY as _DEN
-from ww2_cy import HUB as _HCY, BLITZ as _BCY, HOME as _MCY, DDAY as _DCY
+from ww2_en import HUB as _HEN, BLITZ as _BEN, HOME as _MEN, DDAY as _DEN, RESEARCH as _REN
+from ww2_cy import HUB as _HCY, BLITZ as _BCY, HOME as _MCY, DDAY as _DCY, RESEARCH as _RCY
 from refs import P as _O, B as _B, W as _W, JOHN_DAVIES, JOHNES
 
 _C = "https://creativecommons.org/licenses/"
@@ -98,6 +98,7 @@ HUB_TOP = FIGS["brussels"][0]
 BLITZ_TOP = FIGS["swansea"][0]
 HOME_TOP = FIGS["evacuees"][0]
 DDAY_TOP = FIGS["tasker"][0]
+RESEARCH_TOP = FIGS["memorial"][0]
 
 _LINKS_WAR = [
     ("event-the-evacuees-arrive.html", "The evacuees arrive, 1939", "Y faciwîs yn cyrraedd, 1939"),
@@ -113,12 +114,15 @@ _LINKS_WAR = [
 
 STORIES = [
     dict(id="wales-at-war", era="modern", art="sword", mins=10, figs=FIGS,
-         people=["tasker-watkins", "alun-lewis", "dylan-thomas", "vernon-watkins", "gwynfor-evans", "aneurin-bevan", "ifan-ab-owen-edwards"],
-         places=["epynt"],
+         people=["tasker-watkins", "alun-lewis", "dylan-thomas", "vernon-watkins", "lynette-roberts", "gwynfor-evans", "aneurin-bevan", "ifan-ab-owen-edwards"],
+         places=["epynt", "henllan-chapel"],
          events=["The evacuees arrive", "The Swansea Blitz", "Welsh in the courts", "The clearing of Epynt"],
          links=[("story-blitz-on-wales.html", "The Blitz on Wales: Pembroke Dock, Cardiff and Swansea", "Blits Cymru: Doc Penfro, Caerdydd ac Abertawe"),
                 ("story-home-front-wales.html", "The Home Front in Wales, 1939–1945", "Y Ffrynt Cartref yng Nghymru, 1939–1945"),
-                ("story-welsh-regiments-1944.html", "The Welsh regiments from D-Day to Kohima", "Catrodau Cymru o Ddiwrnod D i Kohima")] + _LINKS_WAR,
+                ("story-welsh-regiments-1944.html", "The Welsh regiments from D-Day to Kohima", "Catrodau Cymru o Ddiwrnod D i Kohima"),
+                ("story-researching-the-war.html", "Tracing a family’s war in Wales", "Olrhain rhyfel teulu yng Nghymru"),
+                ("place-henllan-chapel.html", "The Italian chapel, Henllan Bridge", "Capel yr Eidalwyr, Pont Henllan"),
+                ("person-lynette-roberts.html", "Lynette Roberts, poet of Llanybri", "Lynette Roberts, bardd Llanybri")] + _LINKS_WAR,
          en="Wales at War, 1939–1945", cy="Cymru yn y Rhyfel, 1939–1945",
          sumEn="How the Second World War reached every corner of Wales: the evacuees, the bombing of the ports, the Land Army and the Bevin Boys, the Welsh regiments from Normandy to Burma, the poets, and the new Wales that came out of it.",
          sumCy="Sut y cyrhaeddodd yr Ail Ryfel Byd bob cornel o Gymru: y faciwîs, bomio’r porthladdoedd, Byddin y Tir a Bechgyn Bevin, catrodau Cymru o Normandi i Burma, y beirdd, a’r Gymru newydd a ddaeth ohono.",
@@ -138,12 +142,14 @@ STORIES = [
          sumCy="Y nosweithiau y llosgodd porthladdoedd Cymru: tân olew Llanreath yn Noc Penfro, noson waethaf Caerdydd a Blitz y Tair Noson ar Abertawe, a’r bobl a safodd eu tir.",
          pEn=_BEN, pCy=_BCY),
     dict(id="home-front-wales", era="modern", art="terrace", mins=9, figs=FIGS,
-         people=["gwynfor-evans", "ifan-ab-owen-edwards", "henry-richard"],
-         places=["epynt"],
+         people=["gwynfor-evans", "ifan-ab-owen-edwards", "henry-richard", "lynette-roberts"],
+         places=["epynt", "henllan-chapel"],
          events=["The evacuees arrive", "Welsh in the courts", "The clearing of Epynt"],
          links=[("story-wales-at-war.html", "Wales at War, 1939–1945", "Cymru yn y Rhyfel, 1939–1945"),
                 ("story-blitz-on-wales.html", "The Blitz on Wales: Pembroke Dock, Cardiff and Swansea", "Blits Cymru: Doc Penfro, Caerdydd ac Abertawe"),
-                ("story-welsh-regiments-1944.html", "The Welsh regiments from D-Day to Kohima", "Catrodau Cymru o Ddiwrnod D i Kohima")] + _LINKS_WAR,
+                ("story-welsh-regiments-1944.html", "The Welsh regiments from D-Day to Kohima", "Catrodau Cymru o Ddiwrnod D i Kohima"),
+                ("place-henllan-chapel.html", "The Italian chapel, Henllan Bridge", "Capel yr Eidalwyr, Pont Henllan"),
+                ("person-lynette-roberts.html", "Lynette Roberts, poet of Llanybri", "Lynette Roberts, bardd Llanybri")] + _LINKS_WAR,
          en="The Home Front in Wales, 1939–1945", cy="Y Ffrynt Cartref yng Nghymru, 1939–1945",
          sumEn="The evacuees who learned Welsh, the ration book, the Land Girls, the 40,000 at the Bridgend munitions works, the Bevin Boys, the Italian chapel at Henllan, the great escape from Island Farm and the Americans in west Wales.",
          sumCy="Y faciwîs a ddysgodd Gymraeg, y llyfr dogni, Merched y Tir, y 40,000 yng ngwaith arfau Pen-y-bont ar Ogwr, Bechgyn Bevin, capel yr Eidalwyr yn Henllan, y ddihangfa fawr o Island Farm a’r Americanwyr yng ngorllewin Cymru.",
@@ -160,6 +166,38 @@ STORIES = [
          sumEn="The soldiers of Wales in the last years of the war: Gold Beach on D-Day, Tasker Watkins’s Victoria Cross, the Welsh Guards into Brussels, the liberation of ’s-Hertogenbosch, the Reichswald, Cassino and Kohima.",
          sumCy="Milwyr Cymru ym mlynyddoedd olaf y rhyfel: Traeth Gold ar Ddiwrnod D, Croes Fictoria Tasker Watkins, y Gwarchodlu Cymreig i mewn i Frwsel, rhyddhau ’s-Hertogenbosch, y Reichswald, Cassino a Kohima.",
          pEn=_DEN, pCy=_DCY),
+    dict(id="researching-the-war", era="modern", art="book", mins=6, figs=FIGS,
+         people=["alun-lewis"],
+         places=[],
+         events=["The evacuees arrive"],
+         links=[("story-wales-at-war.html", "Wales at War, 1939–1945", "Cymru yn y Rhyfel, 1939–1945"),
+                ("story-home-front-wales.html", "The Home Front in Wales, 1939–1945", "Y Ffrynt Cartref yng Nghymru, 1939–1945"),
+                ("story-welsh-regiments-1944.html", "The Welsh regiments from D-Day to Kohima", "Catrodau Cymru o Ddiwrnod D i Kohima"),
+                ("story-blitz-on-wales.html", "The Blitz on Wales: Pembroke Dock, Cardiff and Swansea", "Blits Cymru: Doc Penfro, Caerdydd ac Abertawe"),
+                ("topic-war.html", "War and defence: the topic guide", "Rhyfel ac amddiffyn: y canllaw pwnc")],
+         en="Tracing a family’s war in Wales", cy="Olrhain rhyfel teulu yng Nghymru",
+         sumEn="Where to start when you want to know what a grandfather, a great-aunt or an evacuee did in the Second World War: the war graves, the war diaries at Kew, the service records, the regimental museums, the record offices and the memorials, with one name followed step by step.",
+         sumCy="Ble i ddechrau pan fynnwch wybod beth a wnaeth taid, hen fodryb neu faciwî yn yr Ail Ryfel Byd: beddau’r rhyfel, y dyddiaduron rhyfel yn Kew, y cofnodion gwasanaeth, yr amgueddfeydd catrodol, yr archifdai a’r cofebion, gydag un enw wedi’i ddilyn gam wrth gam.",
+         pEn=_REN, pCy=_RCY),
+]
+
+# ---------------------------------------------------------------- part 3: a new person and a new place (the fuller
+# pages are in src/person_long_ww2.py and src/place_long_modern_b.py)
+from people2a import P as _P
+PEOPLE = [
+ _P("lynette-roberts", "modern", "1909–1995", "Lynette Roberts", "Lynette Roberts", "Poet of Llanybri", "Bardd Llanybri", "", "words",
+    "Poet born in Buenos Aires of Welsh descent who made her home at Llanybri in 1939 and wrote there some of the boldest poems of the Second World War, published by T. S. Eliot at Faber.",
+    "Bardd a aned yn Buenos Aires o dras Gymreig, a wnaeth ei chartref yn Llanybri yn 1939 ac a ysgrifennodd yno rai o gerddi mwyaf beiddgar yr Ail Ryfel Byd, a gyhoeddwyd gan T. S. Eliot yn Faber.",
+    ["Lynette Roberts was born in Buenos Aires in 1909 and married the poet Keidrych Rhys at Llansteffan in 1939, with Dylan Thomas as best man.",
+     "From Tŷ Gwyn at Llanybri she wrote Poems (1944) and Gods with Stainless Ears (1951), and she is buried in Llanybri churchyard."],
+    ["Ganed Lynette Roberts yn Buenos Aires yn 1909 a phriododd y bardd Keidrych Rhys yn Llansteffan yn 1939, gyda Dylan Thomas yn was priodas.",
+     "O Dŷ Gwyn yn Llanybri ysgrifennodd Poems (1944) a Gods with Stainless Ears (1951), ac mae wedi’i chladdu ym mynwent Llanybri."]),
+]
+# (id, en, cy, era, lat, lon, year, ill, wiki, dEn, dCy): Cadw listing 17608 gives 52.0356 N, 4.3972 W
+PLACES = [
+ ("henllan-chapel", "The Italian chapel, Henllan Bridge", "Capel yr Eidalwyr, Pont Henllan", "modern", 52.0356, -4.3972, "1943", "cross", "",
+  "The chapel Italian prisoners of war made from a Nissen hut at the Henllan Bridge camp in the Teifi valley, painted by Mario Ferlito; the only church decorated by prisoners of war left on the British mainland.",
+  "Y capel a wnaeth carcharorion rhyfel Eidalaidd o gwt Nissen yng ngwersyll Pont Henllan yn Nyffryn Teifi, wedi’i baentio gan Mario Ferlito; yr unig eglwys a addurnwyd gan garcharorion rhyfel sydd ar ôl ar dir mawr Prydain."),
 ]
 
 # ---------------------------------------------------------------- reading lists (refs.py REFS)
@@ -202,6 +240,29 @@ REFS = {
          "The war memorials of every town and village in Wales, and the names on them.",
          "Cofebion rhyfel pob tref a phentref yng Nghymru, a’r enwau arnynt.",
          "https://www.iwm.org.uk/memorials"),
+    ]),
+    "researching-the-war": dict(items=[
+        _CWGC,
+        (_W, "The National Archives", "British Army operations in the Second World War", "nationalarchives.gov.uk",
+         "How to find a unit’s war diary at Kew.", "Sut i gael hyd i ddyddiadur rhyfel uned yn Kew.",
+         "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-operations-second-world-war/"),
+        (_W, "The National Archives", "British Army soldiers of the Second World War", "nationalarchives.gov.uk",
+         "Where the service records of the soldiers are, and how to ask for them.", "Ble mae cofnodion gwasanaeth y milwyr, a sut i ofyn amdanynt.",
+         "https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-in-service-after-1918/"),
+        (_W, "GOV.UK", "Request records of deceased service personnel", "gov.uk",
+         "Applying to the Ministry of Defence for a service record.", "Gwneud cais i’r Weinyddiaeth Amddiffyn am gofnod gwasanaeth.",
+         "https://www.gov.uk/guidance/request-records-of-deceased-service-personnel"),
+        (_W, "Archives Wales", "The record offices of Wales", "archives.wales",
+         "Every county record office, with its catalogue.", "Pob archifdy sirol, gyda’i gatalog.",
+         "https://archives.wales/organisation/"),
+        (_W, "Imperial War Museums", "War Memorials Register", "iwm.org.uk",
+         "The war memorials of every town and village in Wales, and the names on them.",
+         "Cofebion rhyfel pob tref a phentref yng Nghymru, a’r enwau arnynt.",
+         "https://www.iwm.org.uk/memorials"),
+        (_W, "People’s Collection Wales", "People’s Collection Wales", "peoplescollection.wales",
+         "Photographs, objects and memories of the war in Wales.", "Ffotograffau, gwrthrychau ac atgofion o’r rhyfel yng Nghymru.",
+         "https://www.peoplescollection.wales/"),
+        JOHNES,
     ]),
     "home-front-wales": dict(dwb=["gwynfor-evans", "ifan-ab-owen-edwards"], items=[
         JOHN_DAVIES, _MWH,
@@ -475,4 +536,54 @@ CITES = dict([
          "Lieutenant Alun Lewis, 6th Battalion, South Wales Borderers, died on 5 March 1944, aged 28, and lies in Taukkyan War Cemetery.",
          "Bu farw’r Is-gapten Alun Lewis, 6ed Bataliwn Cyffinwyr De Cymru, ar 5 Mawrth 1944, yn 28 oed, ac mae’n gorwedd ym Mynwent Ryfel Taukkyan.",
          url="https://www.cwgc.org/find-records/find-war-dead/casualty-details/2086909/alun-lewis/"),
+    _src("rg-cwgc", "CWGC", "CWGC", "Find War Dead",
+         "Commonwealth War Graves Commission", "Comisiwn Beddau Rhyfel y Gymanwlad",
+         "A free database of the Commonwealth dead of the two world wars, service men and women and civilians killed by enemy action, searchable by name, unit and cemetery, giving rank, unit, date of death, grave or memorial and often the next of kin.",
+         "Cronfa ddata rad ac am ddim o feirw’r Gymanwlad yn y ddau ryfel byd, aelodau’r lluoedd a sifiliaid a laddwyd gan y gelyn, y gellir chwilio ynddi wrth enw, uned a mynwent, yn rhoi rheng, uned, dyddiad marw, bedd neu gofeb ac yn aml y perthynas agosaf.",
+         url="https://www.cwgc.org/find-records/find-war-dead/"),
+    _src("rg-tna-ops", "National Archives", "Yr Archifau Cenedlaethol", "British Army operations in the Second World War",
+         "The National Archives research guide", "Canllaw ymchwil yr Archifau Cenedlaethol",
+         "Unit war diaries are arranged by theatre of war, among them WO 169 for the Middle East, WO 171 for north-west Europe from 1944 and WO 172 for south-east Asia; search the catalogue by unit name and number; most are not online, so visit Kew or order copies.",
+         "Trefnir dyddiaduron rhyfel unedau yn ôl maes y rhyfel, yn eu plith WO 169 i’r Dwyrain Canol, WO 171 i ogledd-orllewin Ewrop o 1944 a WO 172 i dde-ddwyrain Asia; chwiliwch y catalog wrth enw a rhif yr uned; nid yw’r rhan fwyaf ar-lein, felly ymwelwch â Kew neu archebwch gopïau.",
+         url="https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-operations-second-world-war/"),
+    _src("rg-tna-soldiers", "National Archives", "Yr Archifau Cenedlaethol", "British Army soldiers of the Second World War",
+         "The National Archives research guide", "Canllaw ymchwil yr Archifau Cenedlaethol",
+         "Since February 2021 the Ministry of Defence has been transferring British Army soldiers’ service records to The National Archives, around 9.3 million records, a transfer expected to be complete in 2027; not all are yet searchable in the catalogue.",
+         "Ers mis Chwefror 2021 mae’r Weinyddiaeth Amddiffyn wedi bod yn trosglwyddo cofnodion gwasanaeth milwyr y Fyddin Brydeinig i’r Archifau Cenedlaethol, tua 9.3 miliwn o gofnodion, a disgwylir i’r trosglwyddo fod yn gyflawn yn 2027; ni ellir chwilio pob un yn y catalog eto.",
+         url="https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/british-army-soldiers-in-service-after-1918/"),
+    _src("rg-gov-records", "GOV.UK", "GOV.UK", "Request records of deceased service personnel",
+         "Ministry of Defence", "Y Weinyddiaeth Amddiffyn",
+         "Immediate next of kin, or researchers, can apply for a deceased person’s service records, giving the full name, date of birth, service number if known and a death certificate; results usually take a few months and can take up to a year.",
+         "Gall y perthynas agosaf, neu ymchwilwyr, wneud cais am gofnodion gwasanaeth person a fu farw, gan roi’r enw llawn, y dyddiad geni, y rhif gwasanaeth os yw’n hysbys a thystysgrif marwolaeth; fel arfer daw’r canlyniad ymhen ychydig fisoedd, a gall gymryd hyd at flwyddyn.",
+         url="https://www.gov.uk/guidance/request-records-of-deceased-service-personnel"),
+    _src("rg-nlw-newspapers", "National Library of Wales", "Llyfrgell Genedlaethol Cymru", "Welsh Newspapers Online",
+         "National Library of Wales", "Llyfrgell Genedlaethol Cymru",
+         "Welsh Newspapers Online gives free access to some 15 million articles from more than 120 newspapers published in Wales between 1804 and 1919; the Library holds the newspapers of later years in its collections.",
+         "Mae Papurau Newydd Cymru Arlein yn rhoi mynediad rhad ac am ddim i tua 15 miliwn o erthyglau o dros 120 o bapurau newydd a gyhoeddwyd yng Nghymru rhwng 1804 a 1919; mae’r Llyfrgell yn cadw papurau newydd blynyddoedd diweddarach yn ei chasgliadau.",
+         url="https://www.library.wales/catalogues-searching/about-our-collections/printed-materials/newspapers"),
+    _src("rg-archives-wales", "Archives Wales", "Archifau Cymru", "Organisations",
+         "Archives and Records Council Wales", "Cyngor Archifau a Chofnodion Cymru",
+         "The list of the record offices and archives of Wales, county by county, with their addresses and catalogues.",
+         "Y rhestr o archifdai ac archifau Cymru, fesul sir, gyda’u cyfeiriadau a’u catalogau.",
+         url="https://archives.wales/organisation/"),
+    _src("rg-newa", "Archives Wales", "Archifau Cymru", "Denbighshire Archives Service and Flintshire Record Office become North East Wales Archives",
+         "Archives Wales, 10 August 2020", "Archifau Cymru, 10 Awst 2020",
+         "Denbighshire Archives at Ruthin and Flintshire Record Office at Hawarden joined in 2020 as North East Wales Archives; each branch holds its own collections.",
+         "Unodd Archifau Sir Ddinbych yn Rhuthun ac Archifdy Sir y Fflint ym Mhenarlâg yn 2020 yn Archifau Gogledd-ddwyrain Cymru; mae pob cangen yn dal ei chasgliadau ei hun.",
+         url="https://archives.wales/2020/08/10/denbighshire-archives-service-and-flintshire-record-office-become-north-east-wales-archives/"),
+    _src("rg-iwm-memorials", "Imperial War Museums", "Amgueddfeydd Rhyfel Ymerodrol", "War Memorials Register",
+         "Imperial War Museums", "Amgueddfeydd Rhyfel Ymerodrol",
+         "A register of the war memorials of the United Kingdom, from village crosses to chapel tablets and rolls of honour, with the names recorded on many of them.",
+         "Cofrestr o gofebion rhyfel y Deyrnas Unedig, o groesau pentref i lechi capel a rholiau anrhydedd, gyda’r enwau a gofnodir ar lawer ohonynt.",
+         url="https://www.iwm.org.uk/memorials"),
+    _src("rg-rwf", "RWF Museum", "Amgueddfa’r RWF", "The Royal Welch Fusiliers Museum",
+         "Royal Welch Fusiliers Museum, Caernarfon Castle", "Amgueddfa’r Ffiwsilwyr Cymreig Brenhinol, Castell Caernarfon",
+         "The regimental museum of the Royal Welch Fusiliers, in Caernarfon Castle, with its archives and the regiment’s history.",
+         "Amgueddfa gatrodol y Ffiwsilwyr Cymreig Brenhinol, yng Nghastell Caernarfon, gyda’i harchifau a hanes y gatrawd.",
+         url="https://www.rwfmuseum.org.uk/"),
+    _src("rg-firingline", "Firing Line", "Firing Line", "Firing Line: Cardiff Castle Museum of the Welsh Soldier",
+         "Firing Line, Cardiff Castle", "Firing Line, Castell Caerdydd",
+         "The museum of the Welsh soldier in Cardiff Castle, keeping the collections of 1st The Queen’s Dragoon Guards and of the Royal Welsh, among them the Welch Regiment.",
+         "Amgueddfa’r milwr Cymreig yng Nghastell Caerdydd, yn cadw casgliadau Gwarchodlu Dragŵn 1af y Frenhines a’r Cymry Brenhinol, yn eu plith y Gatrawd Gymreig.",
+         url="https://www.firingline.org.uk/"),
 ])

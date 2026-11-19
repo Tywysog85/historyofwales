@@ -643,10 +643,17 @@ def hero_img(ref, frame=False):
             SH.SMALL.setdefault(p["src"], (real[0], real[0], "page top, shown framed"))
         phone = " framed-phone" if real[0] < 390 or real[1] < 240 else ""
         return (f'<img class="scene photo hero-blur{phone}" src="{p["small"]}" alt="" decoding="async" style="object-fit:cover;object-position:{p["pos"]}">'
-                f'<img class="hero-frame{phone}" src="{p["src"]}" width="{p["w"]}" height="{p["h"]}" alt="" decoding="async" fetchpriority="high" '
+                f'<img class="hero-frame{phone}" src="{p["src"]}" width="{p["w"]}" height="{p["h"]}" alt="{_alt(p)}" decoding="async" fetchpriority="high" '
                 f'style="--fh:{p["h"]}px;--r:{p["h"] / p["w"]:.4f}">')
     return (f'<img class="scene photo" src="{p["src"]}" srcset="{p["small"]} 600w, {p["src"]} {p["w"]}w" sizes="100vw" '
-            f'width="{p["w"]}" height="{p["h"]}" alt="" decoding="async" fetchpriority="high" style="object-fit:cover;object-position:{p["pos"]}">')
+            f'width="{p["w"]}" height="{p["h"]}" alt="{_alt(p)}" decoding="async" fetchpriority="high" style="object-fit:cover;object-position:{p["pos"]}">')
+
+
+def _alt(p):
+    """The page-top picture says what it shows (second review, 19 Nov 2026): its caption, "English‖Cymraeg", and each
+    page keeps its own half (src/welshpages.py, attr_lang). Cards and blurred copies stay alt="": the words beside them say it."""
+    en, cy = (_esc(p["en"]) or "").replace("‖", " "), (_esc(p["cy"] or p["en"]) or "").replace("‖", " ")
+    return f"{en}‖{cy}" if en else ""
 
 
 def card_img(path, era=None, sizes="(max-width: 700px) 100vw, 40vw"):
@@ -922,4 +929,7 @@ for _fig in _WW2P.FIGS.values():
 PAGE["story-wales-at-war.html"] = "c:" + _WW2P.HUB_TOP + "@50% 50%"
 PAGE["story-blitz-on-wales.html"] = "c:" + _WW2P.BLITZ_TOP + "@50% 40%"
 PAGE["story-home-front-wales.html"] = "c:" + _WW2P.HOME_TOP + "@50% 50%"
+PAGE["story-researching-the-war.html"] = "c:" + _WW2P.RESEARCH_TOP + "@50% 50%"
+PAGE["place-henllan-chapel.html"] = "c:" + _WW2P.FIGS["henllan"][0] + "@50% 50%"
+PAGE["person-lynette-roberts.html"] = "c:Beach and village houses at Llansteffan - geograph.org.uk - 4155352.jpg@50% 50%"
 PAGE["story-welsh-regiments-1944.html"] = "c:" + _WW2P.DDAY_TOP + "@50% 30%"

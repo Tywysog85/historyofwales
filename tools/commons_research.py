@@ -78,7 +78,7 @@ def main():
             md = ii.get("extmetadata", {})
             v = lambda k: strip(md.get(k, {}).get("value", ""))
             found.append(dict(title=pg["title"], why=where.get(pg["title"], ""), w=ii.get("width"), h=ii.get("height"), mime=ii.get("mime"),
-                              licence=v("LicenseShortName"), licence_url=v("LicenseUrl"), artist=v("Artist"), credit=v("Credit"),
+                              licence=v("LicenseShortName"), licence_url=v("LicenseUrl").replace("http://", "https://", 1), artist=v("Artist"), credit=v("Credit"),
                               desc=v("ImageDescription")[:600], date=v("DateTimeOriginal")[:80], thumb=ii.get("thumburl")))
     for n, f in enumerate(found):
         f["n"] = n
@@ -226,7 +226,7 @@ def people(ppl, out, min_px=0):
             ii = (pg.get("imageinfo") or [{}])[0]
             md = ii.get("extmetadata", {})
             v = lambda k: strip(md.get(k, {}).get("value", ""))
-            d = dict(w=ii.get("width"), h=ii.get("height"), mime=ii.get("mime"), licence=v("LicenseShortName"), licence_url=v("LicenseUrl"),
+            d = dict(w=ii.get("width"), h=ii.get("height"), mime=ii.get("mime"), licence=v("LicenseShortName"), licence_url=v("LicenseUrl").replace("http://", "https://", 1),
                      artist=v("Artist")[:200], desc=v("ImageDescription")[:400], date=v("DateTimeOriginal")[:60], thumb=ii.get("thumburl"), missing=pg.get("missing", False))
             info[pg["title"]] = d
             info[back.get(pg["title"], pg["title"])] = d

@@ -442,7 +442,7 @@ NAV_GROUPS = [
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
     ("Explore", "Archwilio", [("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"),
-                              ("castles.html", "Castles map", "Map y cestyll"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"),
+                              ("castles.html", "Castles map", "Map y cestyll"), ("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"),
                               ("trails.html", "Themed trails", "Llwybrau thema"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"),
                               ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn")]),
     ("Read", "Darllen", [("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"),
@@ -567,7 +567,7 @@ def nav(active="", skip="#main", home=False):
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
             f'<ul class="nav-inline">{main}</ul>' +
-            f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: pages you have read‖Eich taith: y tudalennau a ddarllenoch" aria-label="0 pages read: your journey‖Eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" pathLength="100" stroke-dasharray="0 100"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("read", "wedi’u darllen")}</span></a>'
+            f'<a class="journey-chip" href="journey.html" id="journey-chip" data-total="{JOURNEY_TOTAL}" title="Your journey: pages you have read‖Eich taith: y tudalennau a ddarllenoch" aria-label="0 read: your journey‖0 wedi’u darllen: eich taith"><span class="jc-ring"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="15" class="tr"/><circle cx="18" cy="18" r="15" class="fg" id="journey-ring" pathLength="100" stroke-dasharray="0 100"/></svg><b id="journey-n">0</b></span><span class="jc-l" aria-hidden="true">{bi("read", "wedi’u darllen")}</span></a>'
             f'<button type="button" class="search-btn" data-search aria-label="Search‖Chwilio">{SEARCH_SVG}<span class="sb-l" aria-hidden="true">{bi("Search", "Chwilio")}</span></button>'
              '<div class="lang" role="group" aria-label="Language‖Iaith"><button type="button" id="lang-en" aria-pressed="true">EN</button><button type="button" id="lang-cy" aria-pressed="false">CY</button></div>'
             f'<button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Menu‖Dewislen" data-news="{WN.NEWS[0][0]}"><span class="bars" aria-hidden="true"><i></i><i></i></span>{bi("Menu", "Dewislen")}</button></div></nav>'
@@ -1794,9 +1794,9 @@ LAW_LINKED = {"people": {"hywel-dda", "llywelyn-ap-gruffudd"}, "places": {"hendy
 
 def laws_card():
     return (f'<a class="s-card rv lead" href="laws.html" data-era="kings"><span class="art">{PX.card_img("laws.html") or A.scene("book", COL["kings"])}</span>'
-            f'<span class="txt"><span class="span">{bi("The big page", "Y dudalen fawr")} · {bi("15 chapters, pictures and a quiz", "15 pennod, lluniau a chwis")}</span><h3>{bi("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")}</h3>'
+            f'<div class="txt"><span class="span">{bi("The big page", "Y dudalen fawr")} · {bi("15 chapters, pictures and a quiz", "15 pennod, lluniau a chwis")}</span><h3>{bi("The Laws of Hywel Dda", "Cyfreithiau Hywel Dda")}</h3>'
             f'<p>{bi("Everything about Cyfraith Hywel: the gathering at Whitland, the three lawbooks, galanas and sarhaed, women and marriage, the worth of everything, and the manuscripts with their pictures.", "Popeth am Gyfraith Hywel: y cynulliad yn Hendy-gwyn, y tri llyfr cyfraith, galanas a sarhaed, menywod a phriodas, gwerth pob peth, a’r llawysgrifau a’u lluniau.")}</p>'
-            f'</span></a>')
+            f'</div></a>')
 
 
 def story_feature(kind, key):
@@ -1811,8 +1811,8 @@ def prose_bi(en, cy, cls="prose", figs=None):
 
 def story_card(x, lead=False, attrs=""):
     return (f'<a class="s-card rv{" lead" if lead else ""}" href="story-{x["id"]}.html" data-era="{x["era"]}"{attrs}><span class="art">{PX.card_img(f"story-{x['id']}.html", x["era"]) or A.scene(x["art"], COL[x["era"]])}</span>'
-            f'<span class="txt"><span class="span">{bi("Long read", "Erthygl")} · {x["mins"]} {bi("min", "mun")}{new_tag("story", x["id"])}</span><h3>{bi(x["en"], x["cy"])}</h3><p>{bi(x["sumEn"], x["sumCy"])}</p>'
-            f'</span></a>')
+            f'<div class="txt"><span class="span">{bi("Long read", "Erthygl")} · {x["mins"]} {bi("min", "mun")}{new_tag("story", x["id"])}</span><h3>{bi(x["en"], x["cy"])}</h3><p>{bi(x["sumEn"], x["sumCy"])}</p>'
+            f'</div></a>')
 
 
 def new_tag(kind, i, ids=None):
@@ -1836,7 +1836,7 @@ def just_added(kind, items, href, title, key=lambda x: x["id"], n=4, h_en="Just 
 
 def legend_card(x):
     return (f'<a class="l-card rv" href="legend-{x["id"]}.html" data-era="{x["era"]}"><span class="art">{A.photo_scene(x["art"], small=True) or PX.card_img(f"legend-{x['id']}.html", x["era"]) or A.scene(x["art"], COL[x["era"]])}</span>'
-            f'<span class="txt"><span class="span">{e(x["place"])}{new_tag("legend", x["id"])}</span><h3>{bi(x["en"], x["cy"])}</h3><p>{bi(x["sumEn"], x["sumCy"])}</p></span></a>')
+            f'<div class="txt"><span class="span">{e(x["place"])}{new_tag("legend", x["id"])}</span><h3>{bi(x["en"], x["cy"])}</h3><p>{bi(x["sumEn"], x["sumCy"])}</p></div></a>')
 
 
 def story_more_links(x):
@@ -1933,7 +1933,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
-    ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "topic-abroad", "topic-sport"]),
+    ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "researching-the-war", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "lost-letters", "welsh-not", "welsh-revival", "place-names-2026", "welsh-names-return", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),
 ]
@@ -2263,8 +2263,8 @@ def era_card(eid):
     """A card for one of the twelve ages, in the long-read card's style (whole card is the link)."""
     era = ERA[eid]
     return (f'<a class="s-card rv" href="era-{eid}.html" data-era="{eid}"><span class="art">{PX.card_img(f"era-{eid}.html", eid) or A.scene(ERA_ART[eid], COL[eid])}</span>'
-            f'<span class="txt"><span class="span">{bi("The age", "Yr oes")} · {bi(era["spanEn"], era["spanCy"])}</span><h3>{bi(era["en"], era["cy"])}</h3><p>{bi(era["blurbEn"], era["blurbCy"])}</p>'
-            f'</span></a>')
+            f'<div class="txt"><span class="span">{bi("The age", "Yr oes")} · {bi(era["spanEn"], era["spanCy"])}</span><h3>{bi(era["en"], era["cy"])}</h3><p>{bi(era["blurbEn"], era["blurbCy"])}</p>'
+            f'</div></a>')
 
 
 def story_page(x, i):
@@ -5203,7 +5203,7 @@ def ssr_map_teaser():
                 f'<tspan class="l-en" lang="en">{e(en)}</tspan><tspan class="l-cy" lang="cy">{e(cy)}</tspan></text></g>')
     return (f'<a class="map-teaser" href="map.html" aria-label="Open the map of Wales‖Agor map Cymru">'
             f'<svg viewBox="-40 -30 680 735" aria-hidden="true" focusable="false"><path class="land" d="{geo["outline"]}"/>'
-            f'<g class="pins">{ssr_pins(None, links=False, labels=False)}</g><g class="mlabs">{lbl}</g><g class="you" id="mh-you" hidden></g></svg></a>')
+            f'<g class="pins">{ssr_pins(None, links=False, labels=False)}</g><g class="mlabs">{lbl}</g><g class="you" id="mh-you" style="display:none"></g></svg></a>')
 
 
 def map_link_cards():
@@ -5254,7 +5254,7 @@ assert set(ERA_Q) == {x["id"] for x in D.ERAS}, "every age needs a question in E
 POSTER_SIZES = "(max-width: 700px) 200px, 40vw"
 AGES_HTML = "".join(
     f'<a class="poster" href="era-{x["id"]}.html" data-era="{x["id"]}">{PX.card_img(f"era-{x['id']}.html", sizes=POSTER_SIZES) or A.scene(ERA_ART[x["id"]], COL[x["id"]])}<span class="shade"></span><span class="rn"><span class="vh">{bi("Age", "Oes")} </span>{ROMAN[i]}<span class="vh">: </span></span>'
-    f'<span class="txt"><span class="span">{bi(x["spanEn"], x["spanCy"])}</span><h3>{bi(x["en"], x["cy"])}</h3><span class="q">{bi(*ERA_Q[x["id"]])}</span><p>{bi(x["blurbEn"], x["blurbCy"])}</p></span></a>'
+    f'<div class="txt"><span class="span">{bi(x["spanEn"], x["spanCy"])}</span><h3>{bi(x["en"], x["cy"])}</h3><span class="q">{bi(*ERA_Q[x["id"]])}</span><p>{bi(x["blurbEn"], x["blurbCy"])}</p></div></a>'
     for i, x in enumerate(D.ERAS))
 # The scrolling words band under the hero (Ifan, 14 Nov 2026). Each word is a link to its page and is painted with a picture
 # (src/static/mq/<key>.webp, made by tools/make_marquee_pictures.py). The top row drifts one way; the row under it drifts the
@@ -5302,7 +5302,7 @@ MARQUEE2 = "".join(f'<a href="{u}" draggable="false" tabindex="-1">{bi(a, b)}</a
 HERO_NAME = ""
 
 
-def fill(fragment, active="", skip="#chapters", home=False):
+def fill(fragment, active="", skip="#main", home=False):
     return (fragment.replace("__NAV__", nav(active, skip, home)).replace("__SEARCHFIELD__", search_field()).replace("__HERONAME__", HERO_NAME).replace("__FOOTER__", footer()).replace("__AGES__", AGES_HTML).replace("__MARQUEE__", MARQUEE).replace("__MARQUEE2__", MARQUEE2)
             .replace("__STORIES__", "".join(story_card(x, k == 0) for k, x in enumerate(home_stories())))
             .replace("__NSTORIES__", str(len(F.STORIES))).replace("__NPEOPLE__", str(len(D.PEOPLE))).replace("__NPLACES__", str(len(D.PLACES)))
@@ -5351,6 +5351,22 @@ TL_MAP = (f'<dialog class="tl-map" id="tl-map" aria-labelledby="tlm-h"><div clas
           f'<p class="tlm-go"><a class="btn solid" id="tlm-place" href="#">{bi("Read about the place", "Darllen am y lle")} →</a> '
           f'<a class="btn" id="tlm-big" href="map.html">{bi("Open the big map", "Agor y map mawr")}</a></p></div></div></dialog>')
 tl_fragment = tl_fragment.replace("<!--TLMAP-->", TL_MAP, 1)
+# Every event is in the page itself, not only drawn by app.js (fourth audit, 19 Nov 2026): with scripts off, or for a
+# search engine, the timeline still lists each event with a link to its page, and /timeline#era-roman finds its age.
+# app.js replaces this list with the full one (filters, summaries, map buttons) as soon as it runs.
+def _tl_ssr():
+    out, last = [], None
+    for i, ev in enumerate(D.EVENTS):
+        if ev[0] != last:
+            E = ERA[ev[0]]
+            out.append(f'<li class="era-head" id="era-{E["id"]}" data-era="{E["id"]}"><span class="eyebrow">{bi(E["spanEn"], E["spanCy"])}</span><h3>{bi(E["en"], E["cy"])}</h3></li>')
+            last = ev[0]
+        out.append(f'<li class="ev" data-era="{ev[0]}"><time>{bi(year_label(ev), year_label(ev, True))}</time><h4><a href="event-{EP.SLUG[i]}.html">{bi(ev[5], ev[6])}</a></h4></li>')
+    return "".join(out)
+
+
+tl_fragment = tl_fragment.replace('<ol class="events" id="events"></ol>', f'<ol class="events" id="events">{_tl_ssr()}</ol>', 1)
+tl_fragment = tl_fragment.replace('<h3 id="tlm-h"></h3>', f'<h3 id="tlm-h">{bi("On the map", "Ar y map")}</h3>', 1)
 _qz_hero = (f'<header class="era-hero has-art" id="top" data-era="kings"><div class="hero-art">{A.scene("book", COL["kings"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="play.html" data-cy="Chwarae">Play</a></p>'
             '<p class="span" data-cy="Cwis">Quiz</p>'
             '<h1 data-cy="Faint wyddoch chi?">How much do you know?</h1><p class="lede" data-cy="Deg cwestiwn o’r llinell amser a’r bobl. Mae pob cwis yn wahanol.">Ten questions drawn from the timeline and the people. Every round is different.</p></div></header>')
@@ -5592,7 +5608,7 @@ def castles_page():
     n_all = len(rows)
     counts = {g["id"]: sum(1 for r in rows if r["g"] == g["id"]) for g in CS.GROUPS}
 
-    chips = "".join(f'<button type="button" class="cm-chip on" data-g="{i}" aria-pressed="true" style="--gc:{g["col"]}"><i></i>{bi(g["en"], g["cy"])} <b>{counts[g["id"]]}</b></button>'
+    chips = "".join(f'<button type="button" class="cm-chip" data-g="{i}" aria-pressed="false" style="--gc:{g["col"]}"><i></i>{bi(g["en"], g["cy"])} <b>{counts[g["id"]]}</b></button>'
                     for i, g in enumerate(CS.GROUPS))
     gcss = "".join(f".g{i}{{--gc:{g['col']}}}" for i, g in enumerate(CS.GROUPS))
     legend = "".join(f'<li style="--gc:{g["col"]}"><i></i><span>{bi(g["en"], g["cy"])}</span><small>{bi(g["sumEn"], g["sumCy"])}</small></li>' for g in CS.GROUPS)
@@ -5602,8 +5618,7 @@ def castles_page():
             f'<ul id="cm-res" class="cm-res" role="listbox" hidden></ul></div>'
             f'<div class="cm-btns"><button type="button" class="btn" id="cm-near">{bi("Castles near me", "Cestyll yn agos ataf")}</button>'
             f'<button type="button" class="btn ghost" id="cm-rand">{bi("Surprise me", "Synnwch fi")}</button></div>'
-            f'<div class="cm-all"><button type="button" class="btn ghost" data-all="1">{bi("Show all", "Dangos y cyfan")}</button><button type="button" class="btn ghost" data-all="0">{bi("Clear all", "Clirio’r cyfan")}</button><span class="muted">{bi("Clear all, then tap one kind to see only that", "Cliriwch y cyfan, yna tapiwch un math i weld hwnnw’n unig")}</span></div>'
-            f'<div class="cm-chips" role="group" aria-label="Who built them‖Pwy a’u cododd">{chips}</div></div>')
+            f'<div class="cm-chips is-all" role="group" aria-label="Who built them‖Pwy a’u cododd">'+f'<button type="button" class="cm-chip cm-allchip on" data-all aria-pressed="true">{bi("All", "Y cyfan")}</button>{chips}</div></div>')
     mapbox = (f'<div class="cm-wrap">{tool}<div class="cm-map" id="cm-map" tabindex="0" aria-label="Map of the castles of Wales‖Map o gestyll Cymru">'
               f'<noscript><p>{bi("The map needs JavaScript. Every castle is listed below.", "Mae angen JavaScript ar y map. Rhestrir pob castell isod.")}</p></noscript>'
               f'<div class="cm-zoom"><button type="button" id="cm-in" aria-label="Zoom in‖Chwyddo i mewn">+</button><button type="button" id="cm-out" aria-label="Zoom out‖Chwyddo allan">−</button>'
@@ -5991,7 +6006,7 @@ def not_found_page():
                       + '<p style="display:flex;flex-wrap:wrap;gap:.6rem"><button type="button" class="btn solid" data-search>' + bi("Search the site", "Chwilio’r wefan") + "</button>"
                       + "".join(f'<a class="btn" href="{h}">{bi(a, b)}</a>' for h, a, b in links) + "</p>", top=True))
     doc = page("404.html", "Page not found · History of Wales", "This page could not be found. Search the history of Wales, or start from the timeline, the people or the map.", main, era="medieval", og_type="website", extra=f"<script>{NOT_FOUND_JS}</script>")
-    doc = doc.replace("<head>\n", f'<head>\n<base href="{base}">\n<meta name="robots" content="noindex">\n', 1)
+    doc = doc.replace('<head>\n<meta charset="utf-8">\n', f'<head>\n<meta charset="utf-8">\n<base href="{base}">\n<meta name="robots" content="noindex">\n', 1)
     # The 404 page has no address of its own, so it keeps both languages. A missing /cy/ address opens in Welsh, and a space
     # between each English/Welsh pair keeps the page source from reading "Skip to contentNeidio i’r cynnwys".
     doc = doc.replace('try{if(localStorage.getItem("hc-lang")==="cy")', 'try{if(/^\\/cy\\//.test(location.pathname)||localStorage.getItem("hc-lang")==="cy")', 1)

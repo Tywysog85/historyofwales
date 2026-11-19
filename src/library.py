@@ -924,7 +924,7 @@ def chapter_page(b, k):
             + body + section(f'<div class="pager">{pager}</div>'))
     ld = {"@context": "https://schema.org", "@type": "Chapter", "name": c["en"] if eo else c["cy"], "alternateName": c["cy"] if eo else c["en"], "inLanguage": ["la"] if b.get("latinOnly") else ["en"] if eo else ["cy", "en"],
           "isPartOf": {"@type": "Book", "name": b["en"], "alternateName": b["cy"]}}
-    title = f'{c["en"]} · {b["en"]} in {lw_en} · History of Wales' if eo else f'{c["cy"]} ({c["en"]}) in full · {b["en"]} · History of Wales'
+    title = f'{b["en"]}: {c["en"]} · History of Wales'   # book first, the chapter after; seo.tidy_title cuts it to fit (fourth audit, 19 Nov 2026)
     return g["page"](ch_href(b, c), title, sub_en, main, era=b["era"], ld=ld, active="literature.html",
                      track=f'library:{b["id"]}:{c["id"]}', extra=SWITCH_JS if switch else "")
 

@@ -255,26 +255,29 @@
   }
 
   /* ---------- filters ---------- */
-  Array.prototype.forEach.call(document.querySelectorAll(".cm-chip"), function (b) {
-    b.addEventListener("click", function () {
-      var g = +b.getAttribute("data-g"); shown[g] = !shown[g];
-      b.classList.toggle("on", shown[g]); b.setAttribute("aria-pressed", shown[g]);
+  /* "All" first and lit, the kinds unlit; tap a kind to see only that, tap more to add them, tap All to see everything
+     again (Ifan, 19 Nov 2026: like the ages on the timeline). */
+  var pick = {}, allChip = document.querySelector(".cm-allchip"), chipRow = document.querySelector(".cm-chips");
+  function applyPick() {
+    var any = Object.keys(pick).length > 0;
+    Array.prototype.forEach.call(document.querySelectorAll(".cm-chip[data-g]"), function (b) {
+      var g = +b.getAttribute("data-g"), on = !!pick[g];
+      shown[g] = !any || on;
+      b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
       gLayer[g].style.display = shown[g] ? "" : "none";
-      drawLabels();
+    });
+    if (allChip) { allChip.classList.toggle("on", !any); allChip.setAttribute("aria-pressed", !any); }
+    if (chipRow) chipRow.classList.toggle("is-all", !any);
+    drawLabels();
+  }
+  Array.prototype.forEach.call(document.querySelectorAll(".cm-chip[data-g]"), function (b) {
+    b.addEventListener("click", function () {
+      var g = +b.getAttribute("data-g");
+      if (pick[g]) delete pick[g]; else pick[g] = 1;
+      applyPick();
     });
   });
-  /* Show all / Clear all: clear, then tap one kind to see only that (Ifan, 19 Nov 2026) */
-  Array.prototype.forEach.call(document.querySelectorAll(".cm-all [data-all]"), function (a) {
-    a.addEventListener("click", function () {
-      var on = a.getAttribute("data-all") === "1";
-      Array.prototype.forEach.call(document.querySelectorAll(".cm-chip"), function (b) {
-        var g = +b.getAttribute("data-g"); shown[g] = on;
-        b.classList.toggle("on", on); b.setAttribute("aria-pressed", on);
-        gLayer[g].style.display = on ? "" : "none";
-      });
-      drawLabels();
-    });
-  });
+  if (allChip) allChip.addEventListener("click", function () { pick = {}; applyPick(); });
 
   /* ---------- search ---------- */
   var q = document.getElementById("cm-q"), res = document.getElementById("cm-res");
