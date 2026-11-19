@@ -179,7 +179,7 @@ LONG["silures52"] = dict(
 CITES["b3a-menai-timeline"] = dict(
     short=("Menai Heritage", "Treftadaeth Menai"), t="Menai Bridge Town Timeline",
     by=("Menai Heritage, Menai Bridge", "Treftadaeth Menai, Porthaethwy"),
-    note=("‘61 AD – Romans first cross Menai Strait. This was probably close to what is now Beaumaris. There is a recorded account of this by Tacitus, a Roman writer.’",
+    note=("‘AD 61 – Romans first cross Menai Strait. This was probably close to what is now Beaumaris. There is a recorded account of this by Tacitus, a Roman writer.’",
           "61 OC – y Rhufeiniaid yn croesi’r Fenai am y tro cyntaf, yn ôl pob tebyg yn agos at Fiwmares heddiw; mae hanes am hyn gan Tacitus, awdur Rhufeinig."),
     url="https://menaibridges.co.uk/history/menai-bridge-timeline/", lang="en")
 

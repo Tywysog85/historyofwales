@@ -203,7 +203,7 @@ ADD["cynfarch-oer"] = dict(en=[
 
 # ---------------------------------------------------------------- Eliffer Gosgorddfawr
 CITES["pxa-eli-eb"] = wp("Eboracum", "Eboracum",
-    "Eboracum was founded in 71 AD when Cerialis and the Ninth Legion built a military fortress; it became the capital of northern Britain, Britannia Inferior; the emperor Septimius Severus died there in 211; in 306 the emperor Constantius I died there and his son Constantine was instantly proclaimed as successor by the troops in the fortress; its name is efrog in Welsh.",
+    "Eboracum was founded in AD 71 when Cerialis and the Ninth Legion built a military fortress; it became the capital of northern Britain, Britannia Inferior; the emperor Septimius Severus died there in 211; in 306 the emperor Constantius I died there and his son Constantine was instantly proclaimed as successor by the troops in the fortress; its name is efrog in Welsh.",
     "Sefydlwyd Eboracum yn 71 OC pan gododd Cerialis a’r Nawfed Leng gaer filwrol; daeth yn brifddinas gogledd Prydain, Britannia Inferior; bu farw’r ymerawdwr Septimius Severus yno yn 211; yn 306 bu farw’r ymerawdwr Constantius I yno a chyhoeddwyd ei fab Cystennin yn olynydd ar unwaith gan filwyr y gaer; Efrog yw ei henw yn Gymraeg.")
 CITES["pxa-eli-pe"] = wp("Three Welsh Romances", "Three_Welsh_Romances",
     "Peredur survives in four manuscripts from the 14th century; it is associated with Chrétien de Troyes’ unfinished Perceval, the Story of the Grail, but differs from it in notable ways, most notably the absence of the grail.",

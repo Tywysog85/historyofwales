@@ -524,4 +524,5 @@ Line numbers are fixed: the archive does not change except for entries added at 
 ### Technical audit fixes (19 November 2026)
 - `<meta charset>` is moved first in `<head>` by `routes.charset_first()` (must be in the first 1,024 bytes). Welsh pages use `manifest-cy.webmanifest`; sw.js keeps "/" and "/cy/" for offline (raise `PAGES` when the precache changes).
 - `seo.tidy_title()` cuts any title over 65 characters at a break, else at a word with "…". The timeline lists every event in its HTML (`_tl_ssr()` in build.py); app.js replaces it.
+- Dates before 1000 read "AD 560" in English (`year_label`, app.js `yearLabel`), "560 OC" in Welsh. Top bar: "Learn Welsh" / "Dysgu Cymraeg".
 - Security headers in `src/static/_headers` (HSTS without includeSubDomains, frame-ancestors 'self', Permissions-Policy with geolocation=(self) for the "near me" buttons). Page-top photos get their caption as alt text (`pictures._alt`).

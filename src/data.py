@@ -2,12 +2,12 @@
 # Text inside strings uses curly quotes ‘ ’ so it never clashes with code quotes.
 
 ERAS = [
-  dict(id="ancient", en="Ancient Wales", cy="Cymru Hynafol", spanEn="230,000 BC – 600 AD", spanCy="230,000 CC – 600 OC", ill="dolmen",
+  dict(id="ancient", en="Ancient Wales", cy="Cymru Hynafol", spanEn="230,000 BC – AD 600", spanCy="230,000 CC – 600 OC", ill="dolmen",
     blurbEn="Ice-age hunters, tomb builders, hillfort tribes and the long shadow of Rome.",
     blurbCy="Helwyr oes yr iâ, codwyr beddrodau, llwythau’r bryngaerau a chysgod hir Rhufain.",
     storyEn=[
       "People reached the land we call Wales long before it was an island. Neanderthals sheltered at Pontnewydd Cave in Denbighshire around 230,000 years ago, and modern humans buried a young man in red ochre at Paviland on Gower some 33,000 years ago. As the ice retreated, farmers arrived, cleared woodland and raised great stone tombs such as Pentre Ifan and Bryn Celli Ddu.",
-      "Bronze Age miners dug kilometres of tunnels for copper on the Great Orme, and by the Iron Age the hills were crowned with forts held by tribes the Romans would name: the Silures, Ordovices, Demetae and Deceangli. Rome needed some thirty years to subdue them, attacking the druids on Ynys Môn in 60 AD. When the legions left, saints such as Dewi founded churches, and the Brittonic speech of these people began to turn into Welsh."],
+      "Bronze Age miners dug kilometres of tunnels for copper on the Great Orme, and by the Iron Age the hills were crowned with forts held by tribes the Romans would name: the Silures, Ordovices, Demetae and Deceangli. Rome needed some thirty years to subdue them, attacking the druids on Ynys Môn in AD 60. When the legions left, saints such as Dewi founded churches, and the Brittonic speech of these people began to turn into Welsh."],
     storyCy=[
       "Cyrhaeddodd pobl y tir a alwn yn Gymru ymhell cyn iddo fod yn ynys. Cysgododd Neanderthaliaid yn Ogof Bontnewydd yn Sir Ddinbych tua 230,000 o flynyddoedd yn ôl, a chladdodd bodau dynol modern ddyn ifanc mewn ocr coch ym Mhafiland ar Benrhyn Gŵyr tua 33,000 o flynyddoedd yn ôl. Wrth i’r iâ gilio, daeth ffermwyr i glirio’r coedwigoedd a chodi beddrodau mawr o gerrig fel Pentre Ifan a Bryn Celli Ddu.",
       "Cloddiodd mwynwyr Oes yr Efydd gilometrau o dwneli i chwilio am gopr ar y Gogarth, ac erbyn Oes yr Haearn roedd caerau ar ben y bryniau, yn nwylo llwythau y byddai’r Rhufeiniaid yn eu henwi: y Silwriaid, yr Ordofigiaid, y Demetae a’r Deceangli. Cymerodd Rhufain tua deng mlynedd ar hugain i’w trechu, gan ymosod ar y derwyddon ar Ynys Môn yn 60 OC. Pan adawodd y llengoedd, sefydlodd seintiau fel Dewi eglwysi, a dechreuodd iaith Frythoneg y bobl hyn droi’n Gymraeg."]),
@@ -61,7 +61,7 @@ EVENTS = [
   "The British king, fighting with the Silures and Ordovices, is defeated by Rome and later betrayed.",
   "Mae’r brenin Brythonig, yn ymladd gyda’r Silwriaid a’r Ordofigiaid, yn cael ei drechu gan Rufain ac yna’n cael ei fradychu.",0,"","Caratacus"),
  ("ancient",60,0,0,"","Rome attacks Ynys Môn","Rhufain yn ymosod ar Ynys Môn",
-  "Roman troops cross the Menai Strait to destroy the druids’ stronghold. Wales is under Roman control by about 78 AD.",
+  "Roman troops cross the Menai Strait to destroy the druids’ stronghold. Wales is under Roman control by about AD 78.",
   "Mae milwyr Rhufain yn croesi’r Fenai i ddinistrio cadarnle’r derwyddon. Erbyn tua 78 OC mae Cymru dan reolaeth Rhufain.",1,"","Wales_in_the_Roman_era"),
  ("ancient",383,0,0,"","Macsen Wledig","Macsen Wledig",
   "Magnus Maximus, a commander in Britain, is proclaimed emperor and becomes a founding figure in Welsh legend.",
