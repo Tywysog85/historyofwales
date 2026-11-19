@@ -1,0 +1,99 @@
+URL: https://cadwpublic-api.azurewebsites.net/reports/listedbuilding/FullReport?id=82880
+TITLE: Listed Buildings - Full Report - HeritageBill Cadw Assets - Reports
+
+Full Report for Listed Buildings
+
+ The list description is not intended to be a complete inventory of what is listed: it is principally intended to aid identification. By law, the definition of a listed building includes the entire building and (i) any structure or object that is fixed to the said building and ancillary to it and (ii) any other structure or object that forms part of the land and has done so since before 1 July 1948, and was within the curtilage of the building, and ancillary to it, on the date on which said building was first included in the list, or on 1 January 1969, whichever was later. 
+
+Summary Description
+
+Reference Number
+
+ 82880 
+
+Building Number
+
+ 14   
+
+Grade
+
+ II   
+
+Status
+
+ Designated   
+
+Date of Designation
+
+18/06/2004   
+
+Date of Amendment
+
+Name of Property
+
+ Gates and railings to Prospect House (Lloyds Bank)   
+
+Address
+
+ 14 High Street   
+
+Location
+
+Unitary Authority
+
+ Carmarthenshire   
+
+Community
+
+ Llandovery   
+
+Town
+
+Locality
+
+Easting
+
+ 276870   
+
+Northing
+
+ 234374   
+
+Street Side
+
+ S   
+
+Location
+
+ Situated in front of forecourt to bank, some 80m E of junction with Stone Street.   
+
+Description
+
+Broad Class
+
+ Commercial   
+
+Period
+
+History
+
+ Gatepiers and railings to Prospect House used from 1903 as the head office of David Jones & Co Bank, the former Bank of the Black Ox founded in 1799. The piers and rails may be of 1903 as inscribed with memorial inscription to David Jones, the bank founder. The bank became part of Lloyds Bank in 1909.   
+
+Exterior
+
+ Gatepiers and low walls of squared rubble stone, the piers with flat caps inscribed with commemorative inscription and rounded top stones, the walls with chamfered ashlar coping and low cast-iron railings. The railings have cast-iron finials matched on broad double gates which have finials above top rail and mid rail (over dog bars). Top rails are ramped down from hanging stile. The right wall curves back. Inscription on caps reads on left pier: 'In memory of David Jones of Blaenos Born 1758 Founded the Bank 1799', and on right: 'He was High Sheriff of Carmarthen 182? and died 1839'.   
+
+Interior
+
+Reason for designation
+
+ Included as formal piers and railings of group value with the bank.   
+
+Sources
+
+Dyfed Cultural Services Dept, Llandeilo, Llandovery and the upper Tywi valley, 1991, p 114., 
+
+ Cadw : Full Report for Listed Buildings 
+ [ Records 1 of 1 ]
+
+Export

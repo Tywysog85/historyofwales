@@ -1,0 +1,30 @@
+PICTURES (Wikimedia Commons) — file name | author | licence | width x height | what it shows
+Checked through the Commons API on 19 Nov 2026 (categories "Llandovery Bank", "Aberystwyth and Tregaron Bank", "Banknotes of Wales", "Kings Head Inn, Llandovery", "Lloyds Bank branches in Wales" and keyword searches).
+
+1. BLACK OX BANK / LLANDOVERY BANK BANKNOTE
+NONE ON COMMONS. No file of a Llandovery Bank (David Jones & Co.) note or cheque exists there under any name I tried (Llandovery Bank, Black Ox, Banc yr Eidion Du, Eidion Du, David Jones & Co, Llandovery bank note/cheque).
+Non-Commons options: British Museum CIB.7193 (£10, 1800), CIB.7188 (£1, 1811), 1981,1122.325 (£5 specimen) — see 18.txt; BM images are usually CC BY-NC-SA 4.0, so check the licence on the object page before use. Museum Wales cheque 49.113 (1875) — 06.txt ("By permission of Amgueddfa Cymru").
+
+2. ABERYSTWYTH & TREGARON BANK (BLACK SHEEP) NOTE
+File:Aberystwith and Tregaron Bank, £2 banknote.jpg | Anatiomaros | CC BY-SA 4.0 | 1124x602 | £2 note, "Aberystwith & Tregaron Bank, Cardiganshire", No. D63, Aberystwith 10 Jany 1814, "For Evans, Jones, Davies & Co.", vignette of a row of sheep at left (I viewed it: genuine early note, a printed reproduction/scan). Commons description: "Banc y Ddafad Ddu, dwy bunt". BEST CHOICE.
+File:Banc y Ddafad Ddu Printed 1810 - 1814 Bank of Wales.png | "Banc y Ddafad Ddu - Chief Treasury of Wales" | CC0 | 2200x1120 | WARNING, MISLABELLED: I viewed it — it is NOT an 1810-14 note. It is a 5 Swllt note of "Cwmni y Ddafad Ddu Gymreig Cyfyngedig" (formerly Prif Trysorfa Cymru Cyfyngedig), Llandudno, with the Menai bridge, a black bull/ox at right, a TWO PENCE revenue stamp and "CANCELLED ... DEC 1970", artist credit "Francis Llewelyn ... 1969". It is Richard Williams's 1969-71 imitation (see 21.txt). Do not use as a Black Sheep Bank note.
+
+3. KING'S HEAD / OLD BLACK OX BANK BUILDING, LLANDOVERY
+File:Location of the former Black Ox Bank, Llandovery - geograph.org.uk - 3159594.jpg | Jaggery (geograph.org.uk) | CC BY-SA 2.0 | 640x464 | "Location of the former Black Ox Bank, Llandovery", taken 2011-06-05 (I could not view the image: Commons rate-limited me). Category: Llandovery Bank.
+File:The former Llandovery, bank Llandovery.jpg | Jaggery (geograph; crop of the file above) | CC BY-SA 2.0 | 480x315 | crop of the same photo.
+File:The Kings Head, Llanymddyfri (8286323253).jpg | John Thomas (1838-1905), photographer; National Library of Wales | No restrictions (NLW Flickr Commons) | 605x434 | "Y King's Head, Llanymddyfri", glass negative c.1885, NLW ref jth02526. Old photo, good for period feel.
+File:Llanymddyfri 08 Kings Head.JPG | Llywelyn2000 | CC BY-SA 3.0 | 3648x2048 | King's Head Inn, listed building, 2013. Largest modern photo.
+File:Kings Head Inn, Llandovery - geograph.org.uk - 5522695.jpg | Stephen McKay | CC BY-SA 2.0 | 1280x851 | King's Head Inn, 2017.
+File:The King's Head Inn, Market Square, Llandovery - geograph.org.uk - 4042916.jpg | Christine Matthews | CC BY-SA 2.0 | 1024x780 | King's Head Inn, Market Square, 2014.
+File:Kings Head Inn, Llandovery - geograph.org.uk - 2957009.jpg | Philip Halling | CC BY-SA 2.0 | 1024x680 | King's Head Inn, 2012.
+File:Kings Head Inn, Llandovery - geograph.org.uk - 1508750.jpg | Pauline Eccles | CC BY-SA 2.0 | 640x480 | King's Head Inn, 2009; caption says originally single-storey, top storey added under Charles I.
+File:Kings Head Inn, Llandovery - geograph.org.uk - 3185830.jpg | Jaggery | CC BY-SA 2.0 | 640x545 | King's Head Inn, 2011.
+File:Inside the King's Head Inn, Llandovery - geograph.org.uk - 7147023.jpg | Jeff Gogarty | CC BY-SA 2.0 | 1600x1200 | interior of the King's Head, 2022.
+
+4. LLOYDS BANK, LLANDOVERY (PROSPECT HOUSE) / BLACK OX PLAQUE
+File:Plaque outside Lloyds Bank, Llandovery - geograph.org.uk - 7147003.jpg | Jeff Gogarty | CC BY-SA 2.0 | 1200x1600 | Blue bilingual plaque of Llandovery Town Council. I viewed it; it reads: "Here in 1799 was established THE BLACK OX BANK by the drover, DAVID JONES of Blaen-nos (1756-1840). In 1909 it became part of Lloyds Bank, which kept an image of a black ox on its cheques for several more years." (Welsh: "Yma yn 1799 sefydlwyd BANC YR EIDION DU gan y porthmon, DAVID JONES, Blaen-nos (1756-1840)..."). Taken 2022-03-26. EXCELLENT for the page.
+File:High street bank, Llandovery - geograph.org.uk - 1508807.jpg | Pauline Eccles | CC BY-SA 2.0 | 640x480 | Prospect House, the Lloyds Bank building (taken 2009-09-19). Caption: Bank of the Black Ox founded 1799 by drover David Jones; "The site of the Bank of the Black Ox was at the rear of the Kings Head Inn."
+No Commons photo shows a Lloyds black horse sign in Llandovery specifically.
+Related: File:Lloyds Bank Lampeter - geograph.org.uk - 6178726.jpg | Jaggery | CC BY-SA 2.0 | 1600x1450 | Lloyds Bank, Lampeter (the Black Ox's Lampeter branch town, from 1831/1839).
+
+NOTE: plaque gives David Jones's dates as 1756-1840 and home as Blaen-nos; DWB has no article on him (see 01.txt); R. O. Roberts (22.txt) and Archives Hub (03.txt) say he died 1839.

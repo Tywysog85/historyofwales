@@ -1,0 +1,33 @@
+URL: https://www.britishmuseum.org/collection/search?keyword=Llandovery&keyword=bank
+(read in the in-app browser; search list plus six object records, each record URL given below)
+TITLE: Collection search | British Museum - Llandovery Bank notes
+
+SEARCH: "Llandovery" + "bank" = 24 results. Banknotes with Issuer: Llandovery Bank, issued in Llandovery:
+CIB.7197 (no date); 1981,1122.325 specimen (1800-1899, made by Rowe & Osborne); CIB.7196 (1809); CIB.7195 (1809); CIB.7194 (1808); CIB.52914 (1800-1899); CIB.7188 (1811); CIB.7192 (1809); CIB.7293 (1811-1812); CIB.52909 (1800-1850); CIB.7190 (1809); CIB.7189 (1800-1899); CIB.7191 (1800-1899); CIB.7193 (1800); CIB.52910 (1803); CIB.52913 (1800-1899); CIB.52912 (1800-1899); CIB.52911 (1809); CIB.52915 (1800-1899, issued in Wales); CIB.52916 (1812, damaged, "forged note").
+Also letters CIB.7198 (1814) and CIB.7401 (1812).
+
+---
+https://www.britishmuseum.org/collection/object/C_CIB-7193
+banknote. Museum number CIB.7193. Denomination: pound 10. Description: Banknote (whole). Vignette of cow, at left. Blank with handwritten annotations. Issuer: Llandovery Bank. Production date: 1800. Issued in: Llandovery. Paper. 186 x 103 mm. Bibliography: Eagleton & Manolopoulou 2010, Paper money of England and Wales (893). Not on display. Donated by ifs School of Finance, 2009 (on loan from ifs School of Finance, previously Chartered Institute of Bankers, 1987-2009). Department: Money and Medals. Serial number 4572.
+
+---
+https://www.britishmuseum.org/collection/object/C_CIB-7188
+banknote. CIB.7188. Denomination: pound 1. Banknote (whole). Vignette of cow, at left. Blank, with handwritten annotations. Issuer: Llandovery Bank. 1811. Issued in Llandovery. 191 x 106 mm. Eagleton & Manolopoulou 2010 (886). Not on display. Donated by ifs School of Finance, 2009. Serial number V420.
+
+---
+https://www.britishmuseum.org/collection/object/C_1981-1122-325
+banknote; specimen. 1981,1122.325. Denomination: pound 5. Banknote. Specimen (whole). Vignette of cow at left. Blank. Made by: Rowe & Osborne. Issuer: Llandovery Bank. 1800-1899. Issued in Llandovery. 198 x 111 mm. Eagleton & Manolopoulou 2010 (887). Acquired 1981. Not on display.
+
+---
+https://www.britishmuseum.org/collection/object/C_CIB-52916
+banknote. CIB.52916. Damaged banknote. Note saying 'forged note.' 1812. Banknote 168 x 91 mm; note 76 x 56 mm. Curator's comments: Originally housed with letter in CIB.7401. Eagleton & Manolopoulou 2010 (878). Named in inscription: Llandovery Bank. Donated by ifs School of Finance, 2009.
+
+---
+https://www.britishmuseum.org/collection/object/C_CIB-7401
+letter. CIB.7401. Letter concerning damaged note (whole). Letter. Address and handwritten annotation. 1812. 300 x 182 mm. Curator's comments: Damaged banknote CIB.52916. Eagleton & Manolopoulou 2010 (879). Named in inscription: Llandovery Bank. ifs School of Finance loan/donation.
+
+---
+https://www.britishmuseum.org/collection/object/C_CIB-7198
+letter. CIB.7198. Letter concerning half a banknote. Envelope. 1814. 182 x 114 mm. Eagleton & Manolopoulou 2010 (880). Representation of: Llandovery Bank. ifs School of Finance loan/donation.
+
+NOTE: the BM catalogue describes the Llandovery vignette as a "cow"; it is the bank's black ox.

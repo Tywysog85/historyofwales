@@ -1,0 +1,5 @@
+URL: https://biography.wales/ (browse index A-Z)
+TITLE: Dictionary of Welsh Biography — NO ARTICLE on the Aberystwyth and Tregaron Bank, its partners (John Evans, Joseph Jones, William Davies) or drovers' banks generally
+
+What I checked: the same full scan of all 152 DWB browse pages (see 01.txt) for "bank", "drover", "porthmon/porthmyn", "Tregaron", "Llandovery/Llanymddyfri". The only drover in the index is MORRIS, Edward (1607-1689), poet and drover, of Perthi Llwydion (no banking). No entry for the Black Sheep Bank partners. Web searches on biography.wales for "Tregaron Bank", "Black Sheep" returned only unrelated people.
+The best scholarly substitute is R. O. Roberts in the Welsh History Review 1992 (22.txt), which discusses both banks and the "drover-founded bank" tradition.

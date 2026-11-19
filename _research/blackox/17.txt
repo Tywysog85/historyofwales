@@ -1,0 +1,27 @@
+URL: https://www.britishmuseum.org/collection/object/C_CIB-7081
+(read in the in-app browser)
+TITLE: banknote | British Museum
+
+banknote
+Object Type: banknote
+Museum number: CIB.7081
+Denomination: pound 2
+Description: Banknote. (whole). Vignette of two sheep, at left. Watermark.
+Producer name: Made by: Pickett
+Authority: Issuer: Aberystwyth & Tregaron Bank
+Production date: 1814
+Production place: Issued in: Aberystwyth (Europe: British Isles: Wales: Ceredigion: Aberystwyth)
+Materials: paper
+Dimensions: Length: 185.000 millimetres; Width: 94.000 millimetres
+Bibliographic references: Eagleton & Manolopoulou 2010 / Paper money of England and Wales (33)
+Location: Not on display
+Subjects: mammal
+Associated names: Issuer: Aberystwyth & Tregaron Bank
+Acquisition name: Donated by: ifs School of Finance
+Acquisition date: 2009
+Acquisition notes: On loan from ifs School of Finance (previously Chartered Institute of Bankers) between 1987 and 2009.
+Department: Money and Medals
+Registration number: CIB.7081
+Banknote serial number: C457
+
+(See also 10.txt: Google Arts & Culture record of a BM £2 note of 1814, registration CIB.7084, 184 x 94 mm, made by J&G Pickett.)
