@@ -163,7 +163,7 @@ RELEASE_URL = "https://github.com/Tywysog85/historyofwales/releases/download/"
 # releases are hidden from the public, so the Worker could no longer fetch them and every Listen box said "the sound
 # could not be loaded" (19 Nov). The files now live in their own Cloudflare Pages project, historyofwales-audio,
 # as <release>/<file> (uploaded from Ifan's PC: SKILLS.md, "Listen audio host"). LISTEN_URL can still point elsewhere.
-AUDIO_HOST = "https://historyofwales-audio.pages.dev"
+AUDIO_HOST = "https://audio.historyofwales.cymru"  # the historyofwales-audio Pages project; its pages.dev address ignores Range, which iPhones need
 LISTEN_URL = (os.environ.get("LISTEN_URL", "").strip() or AUDIO_HOST).rstrip("/")
 LABELS = {"story": ("Listen to this long read", "Gwrando ar yr erthygl hon"),
           "page": ("Listen to this page", "Gwrando ar y dudalen hon")}
@@ -172,7 +172,10 @@ LABELS = {"story": ("Listen to this long read", "Gwrando ar yr erthygl hon"),
 def src_of(m):
     rel = m.get("release") or "listen"
     if LISTEN_URL:
-        return f'{LISTEN_URL}/{rel}/{m["file"]}?v={m["hash"]}'
+        # the audio host keeps a .mp4 copy of each .m4a: Cloudflare caches .mp4 by default, and only a cached file
+        # answers Range (jumping about), which iPhones need (19 Nov 2026)
+        f = m["file"][:-4] + ".mp4" if LISTEN_URL == AUDIO_HOST and m["file"].endswith(".m4a") else m["file"]
+        return f'{LISTEN_URL}/{rel}/{f}?v={m["hash"]}'
     return f'{RELEASE_URL}{rel}/{m["file"]}'
 
 

@@ -444,6 +444,7 @@ import copperopolis as _CPO  # Copperopolis: wealth, smoke and the wider world (
 import wool as _WOOL  # Wool, flannel and the looms of Wales (src/wool.py)
 import ww2 as _WW2  # Wales at War, 1939–1945 and The Blitz on Wales (src/ww2.py)
 import iron as _IRON  # Iron and tinplate (src/iron.py)
+import bluebooks as _BB  # The Blue Books of 1847: Brad y Llyfrau Gleision (src/bluebooks.py)
 import lawsacts as _LWA  # Law and union: the Laws in Wales Acts (src/lawsacts.py)
 import civilwar as _CW  # The Civil War in Wales, 1642–1660: four long reads (src/civilwar.py)
 import letters as _LTRS  # The lost letters of Welsh (src/letters.py)
@@ -465,7 +466,7 @@ import eisteddfod as _EIS  # The Eisteddfod: from Cardigan Castle to the Nationa
 import coins as _CNS  # Coins found in Wales: the gold of the Britons, Hywel’s penny and the princes’ mints (src/coins.py)
 import welshrevival as _WRV  # Yma o Hyd: how the Welsh language came back (src/welshrevival.py)
 import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + _CW.STORIES
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):
@@ -531,6 +532,9 @@ for _s in STORIES:  # the Laws in Wales Acts long read (src/lawsacts.py), linked
 for _s in STORIES:  # the lost letters long read (src/letters.py), linked from the long reads on the language and the old books
     if _s["id"] in ("language", "welsh-revival", "bruts", "writers"):
         _s["links"] = _s.get("links", []) + [("story-lost-letters.html", "The lost letters of Welsh: from the scribes’ pens to William Morgan’s Bible", "Llythrennau coll y Gymraeg: o bin y copïwr i Feibl William Morgan")]
+for _s in STORIES:  # the Blue Books long read (src/bluebooks.py), linked from the long reads on the Welsh Not, the language, Rebecca, protest and the revival
+    if _s["id"] in ("welsh-not", "language", "rebecca-riots", "protest", "welsh-revival", "merthyr-rising", "chapels"):
+        _s["links"] = [("story-blue-books.html", "The Blue Books of 1847: Brad y Llyfrau Gleision", "Llyfrau Gleision 1847: Brad y Llyfrau Gleision")] + _s.get("links", [])
 for _s in STORIES:  # the coins long read (src/coins.py), linked from Hywel Dda, Caradog, Macsen and the silver mines
     if _s["id"] in ("hywel", "caradog", "macsen", "silver-and-lead"):
         _s["links"] = _s.get("links", []) + [("story-coins.html", "Coins found in Wales: the gold of the Britons, Hywel’s penny and the princes’ mints", "Darnau arian a gafwyd yng Nghymru: aur y Brythoniaid, ceiniog Hywel a bathdai’r tywysogion")]

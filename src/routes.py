@@ -61,6 +61,7 @@ CY_NAMES = {
     "story-kingdom-divided": "teyrnas-ranedig",
     "story-war-in-the-valleys": "y-rhyfel-yn-y-cymoedd",
     "story-second-war": "yr-ail-ryfel",
+    "story-blue-books": "brad-y-llyfrau-gleision",
     "story-laws-in-wales-acts": "y-deddfau-uno",
     "story-lost-letters": "llythrennau-coll-y-gymraeg",
     "story-black-ox-bank": "banc-yr-eidion-du",
