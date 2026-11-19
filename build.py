@@ -117,6 +117,8 @@ import ww2 as WW2  # noqa: E402  (Wales at War and The Blitz on Wales: their rea
 REF.REFS.update(WW2.REFS)
 import iron as IRON  # noqa: E402  (Iron and tinplate: its reading list)
 REF.REFS.update(IRON.REFS)
+import bluebooks as BB  # noqa: E402  (The Blue Books of 1847: its reading list)
+REF.REFS.update(BB.REFS)
 import lawsacts as LWA  # noqa: E402  (Law and union: the Laws in Wales Acts, its reading list and its map)
 REF.REFS.update(LWA.REFS)
 import letters as LTRS  # noqa: E402  (The lost letters of Welsh: its reading list)
@@ -1935,7 +1937,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "researching-the-war", "topic-abroad", "topic-sport"]),
-    ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "lost-letters", "welsh-not", "welsh-revival", "place-names-2026", "welsh-names-return", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
+    ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "lost-letters", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),
 ]
 

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The Blue Books of 1847, and the Victorian schoolroom", "Llyfrau Gleision 1847, a’r ystafell ddosbarth Fictoraidd",
+     "A new long read on Brad y Llyfrau Gleision: the inquiry William Williams asked for, the three commissioners who spoke no Welsh, and how Ieuan Gwynedd, Jane Williams, Thomas Phillips and R. J. Derfel answered them, with Y Gymraes, Hugh Owen’s schools and the university at Aberystwyth. And the Welsh Not long read now tells what went on inside the Victorian schoolroom.",
+     "Darlleniad hir newydd ar Frad y Llyfrau Gleision: yr ymchwiliad y gofynnodd William Williams amdano, y tri chomisiynydd heb air o Gymraeg, a sut yr atebodd Ieuan Gwynedd, Jane Williams, Thomas Phillips ac R. J. Derfel hwy, gyda’r Gymraes, ysgolion Hugh Owen a’r brifysgol yn Aberystwyth. Ac mae’r darlleniad hir ar y Welsh Not bellach yn adrodd beth a ddigwyddai yn yr ystafell ddosbarth Fictoraidd.",
+     "story-blue-books.html"),
     ("2026-11-19", "Iolo Morganwg, in his own words", "Iolo Morganwg, yn ei eiriau ei hun",
      "Iolo Morganwg’s page is now a six-minute read: his boyhood in his own words from his book of 1794, his wandering years in England and Kent, the peace of the Gorsedd and its first meeting in Wales on Stalling Down in 1795, his home at Flemingston, and his papers in print.",
      "Mae tudalen Iolo Morganwg bellach yn ddarlleniad chwe munud: ei blentyndod yn ei eiriau ei hun o’i lyfr yn 1794, ei flynyddoedd crwydro yn Lloegr a Chaint, heddwch yr Orsedd a’i chyfarfod cyntaf yng Nghymru ar Fryn Owain yn 1795, ei gartref yn Nhrefflemin, a’i bapurau mewn print.",
