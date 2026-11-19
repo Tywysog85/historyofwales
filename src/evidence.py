@@ -241,8 +241,8 @@ def tag(kind, bi, src=None):
     # hidden brackets, so a screen reader (or a copy) gives "Pontnewydd (archaeology)", not "Pontnewyddarchaeology"
     if not src:
         return f'<span class="evi" data-k="{kind}"><span class="vh"> (</span>{bi(en, cy)}<span class="vh">)</span></span>'
-    return (f'<span class="evi" data-k="{kind}"><span class="vh"> (</span>{bi(en, cy)}<span class="vh">:</span></span>'
-            f'<span class="evi-src"><span aria-hidden="true">· </span>{bi(*src)}<span class="vh">)</span></span>')
+    return (f'<span class="evi" data-k="{kind}"><span class="vh"> (</span>{bi(en, cy)}<span class="vh">: </span></span>'
+            f'<span class="evi-src">{bi(*src)}<span class="vh">)</span></span>')
 
 
 def key(bi):
@@ -274,6 +274,7 @@ CSS = """
 .evi[data-k="r"] { color: #9fb8d8 }
 .evi-key { font-size: .88rem; color: var(--muted); line-height: 1.8; margin: .4rem 0 1rem }
 .evi-key .evi { margin: 0 .15rem }
+.evi-src::before { content: "· "; content: "· " / "" }
 .evi-src { font-size: .74rem; font-weight: 400; font-style: italic; color: var(--muted); margin-left: .35rem; letter-spacing: 0; text-transform: none; line-height: 1.35 }
 .pk-card .evi-src { display: block; text-align: center; margin: .25rem 0 0 }
 .plaque > .evi-src { margin: -.2rem 0 0 }

@@ -6,8 +6,8 @@ from people2a import P
 PEOPLE = [
  # ---------- Ancient Wales ----------
  P("red-lady-of-paviland", "ancient", "c. 31,000 BC", "The Red Lady of Paviland", "Dynes Goch Pafiland", "The oldest ceremonial burial in western Europe", "Y gladdedigaeth seremonïol hynaf yng ngorllewin Ewrop", "Red_Lady_of_Paviland", "heroes",
-   "A young man laid to rest with red ochre, ivory and shells in a cave on Gower some 33,000 years ago: the oldest known ceremonial burial in western Europe.",
-   "Gŵr ifanc a gladdwyd gydag ocr coch, ifori a chregyn mewn ogof ar Benrhyn Gŵyr tua 33,000 o flynyddoedd yn ôl: y gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop.",
+   "A young man laid to rest with red ochre, ivory and shells in a cave on Gower some 33,000 years ago (about 31,000 BC): the oldest known ceremonial burial in western Europe.",
+   "Gŵr ifanc a gladdwyd gydag ocr coch, ifori a chregyn mewn ogof ar Benrhyn Gŵyr tua 33,000 o flynyddoedd yn ôl (tua 31,000 CC): y gladdedigaeth seremonïol hynaf y gwyddys amdani yng ngorllewin Ewrop.",
    ["In 1823 the geologist William Buckland dug in Goat’s Hole at Paviland, high in the cliffs of Gower, and found a skeleton stained deep red. Beside it lay rods and rings of mammoth ivory and pierced shells. Buckland thought the bones were a woman’s, and the name the Red Lady stuck.",
     "Modern study shows he was a young man of about twenty-one, buried some 33,000 years ago, when Wales was a cold plain and the sea lay far away. Someone dressed him, coloured him with ochre and laid treasures with him. He is the oldest known ceremonial burial in western Europe, and the first named person in the long story of Wales."],
    ["Yn 1823 bu’r daearegwr William Buckland yn cloddio yn Nhwll yr Afr ym Mhafiland, yn uchel yng nghlogwyni Gŵyr, a chafodd sgerbwd wedi’i liwio’n goch tywyll. Wrth ei ochr roedd gwiail a modrwyau o ifori mamoth a chregyn wedi’u tyllu. Credai Buckland mai esgyrn menyw oedden nhw, a glynodd yr enw y Ddynes Goch.",

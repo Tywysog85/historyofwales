@@ -4292,7 +4292,7 @@ def family_trees_page():
                 main, era="kings", ld=ld, og_type="website", active="kings.html", track="kings:trees", extra=FT_JS)
 
 # ---------- Welsh word of the day and beginner's phrases (src/cymraeg.py, src/welsh.js) ----------
-WELSH_JS_VER = 4  # raise whenever src/welsh.js changes, so browsers fetch the new copy
+WELSH_JS_VER = 5  # raise whenever src/welsh.js changes, so browsers fetch the new copy
 AUDIO_DIR = os.path.join(SRC, "static", "audio")
 AUDIO_FILES = sorted(f[:-4] for f in os.listdir(AUDIO_DIR) if f.endswith(".mp3")) if os.path.isdir(AUDIO_DIR) else []
 LL_CREDITS = json.loads(read("audio_credits.json")) if os.path.exists(os.path.join(SRC, "audio_credits.json")) else {}
@@ -4900,7 +4900,7 @@ def ssr_today():
     more = (f'<button type="button" class="otd-more" data-otd="more">+{len(hit) - len(shown)} {bi("more on this day", "arall ar y dydd hwn")}</button>' if len(hit) > len(shown) else "")
     bg = f'<img class="otd-bg" src="{e(pic)}" alt="" loading="lazy" decoding="async">' if pic else ""
     return (f'<div class="otd-head">{bg}'
-            f'<p class="otd-date" data-md="{day.month:02d}-{day.day:02d}"><span class="d">{day.day}</span> <span class="m">{bi(*MONTHS[m])}</span> <span class="lab">{bi("Today", "Heddiw")}</span></p>'
+            f'<p class="otd-date" data-md="{day.month:02d}-{day.day:02d}"><span class="lab">{bi("Today", "Heddiw")}<span class="vh">, </span></span><span class="d">{day.day}</span> <span class="m">{bi(*MONTHS[m])}</span></p>'
             f'<span class="otd-nav"><button type="button" data-otd="-1" aria-label="Day before‖Y diwrnod cynt">‹</button><button type="button" data-otd="1" aria-label="Next day‖Y diwrnod nesaf">›</button></span></div>'
             f'<div class="otd-week" role="group" aria-label="Choose a day‖Dewiswch ddiwrnod">{week}</div>'
             f'<div class="otd-body" aria-live="polite">{note}<ul class="otd-rows">{"".join(otd_home_row(r, near) for r in shown)}</ul>{more}</div>'
@@ -5106,7 +5106,7 @@ def ssr_online():
 
 def ssr_words():
     """Today's ten (app.js picks the same ten by the visitor's date and adds the play buttons)."""
-    return "".join(f'<li><b>{e(w[0])}</b><span class="say">{e(w[1])}</span><span>{bi(w[2], w[3])}</span></li>' for w in DY.window(WORD_POOL, HOME_DAY, HOME_WORDS))
+    return "".join(f'<li><b lang="cy">{e(w[0])}</b><span class="say">{e(w[1])}</span><span>{bi(w[2], w[3])}</span></li>' for w in DY.window(WORD_POOL, HOME_DAY, HOME_WORDS))
 
 
 def home_people():
