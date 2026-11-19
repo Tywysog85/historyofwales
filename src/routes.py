@@ -57,6 +57,7 @@ CY_NAMES = {
     "story-welsh-regiments-1944": "catrodau-cymru-1944",
     "story-researching-the-war": "olrhain-rhyfel-teulu",
     "story-iron-and-tinplate": "haearn-a-thunplat",
+    "story-blue-books": "brad-y-llyfrau-gleision",
     "story-laws-in-wales-acts": "y-deddfau-uno",
     "story-lost-letters": "llythrennau-coll-y-gymraeg",
     "story-black-ox-bank": "banc-yr-eidion-du",

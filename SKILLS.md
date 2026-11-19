@@ -102,6 +102,10 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Which page goes to which book: `library.FOR_PAGE` (book/chapter `about`/`also`), plus `TOP_MORE` (adds) and `TOP_FIRST` (overrides) in src/library.py. Add a page there, nothing else.
 - To find candidates: count mentions of each book's name in the built `_site/en` pages (main text only, refs stripped), then pick pages *about* the text, not ones that only cite it.
 
+### Two pasted drafts, one new long read and one expanded: the Blue Books and the Welsh Not (19 November 2026)
+- When a pasted draft covers a page the site already has (the Welsh Not, 18 minutes), add a section to that long read instead of a second page; keep the new sources and the corrections list in the new long read's file (`src/bluebooks.py`) and import a shared picture from there (`WN_FIG`).
+- Commons API answers from the cloud (with a User-Agent and retries, 1.5 s apart); use it to check a picture's licence and size before using it. An NLW scan reprinted by the Ministry of Education (1948) is OGL 3.0.
+
 ### Wales at War: a draft "topic hub" built as a long read (19 November 2026)
 - Ifan's AI blueprint asked for a hub at /en/topics/second-world-war; topic guides here are gathered automatically (`src/ref_topics.py`), so the hub is a long read (`src/ww2.py`, `ww2_en.py`, `ww2_cy.py`, two stories in one file, corrections at the top) and the War topic links it (`reads=` plus one intro line).
 - Facts from bbc.co.uk, coflein, swansea.gov.uk, llandaffcathedral.org.uk can't be fetched from the cloud, but WebSearch with `allowed_domains` reads them; figures found only on Wikipedia-type pages were left out.

@@ -909,6 +909,11 @@ for _pg, _k in (("person-richard-crawshay.html", "crawshay"), ("person-john-hanb
 for _fig in _IRONP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 
+import bluebooks as _BBP  # The Blue Books of 1847 (src/bluebooks.py)
+PAGE["story-blue-books.html"] = "c:" + _BBP.TOP + "@50% 30%"
+for _fig in list(_BBP.FIGS.values()) + [_BBP.WN_FIG]:
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+
 import lawsacts as _LWAP  # Law and union: the Laws in Wales Acts (src/lawsacts.py)
 PAGE["story-laws-in-wales-acts.html"] = "c:" + _LWAP.TOP + "@50% 40%"
 for _fig in _LWAP.FIGS.values():

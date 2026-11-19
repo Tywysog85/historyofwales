@@ -46,7 +46,8 @@ RELATED = {
     "bruts": ["brutus", "writers", "mabinogi"],
     # the language
     "language": ["welsh-not", "welsh-revival", "celts"],
-    "welsh-not": ["language", "welsh-revival", "revival"],
+    "welsh-not": ["blue-books", "language", "welsh-revival"],
+    "blue-books": ["welsh-not", "language", "rebecca-riots"],
     "welsh-revival": ["welsh-not", "language", "revival"],
     "place-names-2026": ["welsh-names-return", "language", "welsh-revival"],
     "welsh-names-return": ["place-names-2026", "welsh-revival", "language"],
@@ -176,6 +177,7 @@ STORY_SUBJECTS = {
     "bruts": ["books"],
     "language": ["language"],
     "welsh-not": ["language"],
+    "blue-books": ["language", "industry"],
     "welsh-revival": ["language"],
     "place-names-2026": ["language"],
     "welsh-names-return": ["language", "modern"],

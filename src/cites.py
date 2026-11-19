@@ -1103,6 +1103,8 @@ from ww2 import CITES as _WW2C  # noqa: E402  (Wales at War and The Blitz on Wal
 S.update(_WW2C)
 from iron import CITES as _IRONC  # noqa: E402  (Iron and tinplate, src/iron.py)
 S.update(_IRONC)
+from bluebooks import CITES as _BBC  # noqa: E402  (The Blue Books of 1847 and the Welsh Not's schoolroom section, src/bluebooks.py)
+S.update(_BBC)
 from lawsacts import CITES as _LWAC  # noqa: E402  (Law and union: the Laws in Wales Acts, src/lawsacts.py)
 S.update(_LWAC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
