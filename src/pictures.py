@@ -878,6 +878,12 @@ for _k in ("station", "warehouse"):
     _fig = _WOOLP.FIGS[_k]
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 PAGE["event-the-llanidloes-rising.html"] = "c:Llanidloes Great Oak Street.jpg"
+import blackox as _BOXP  # The Black Ox Bank (src/blackox.py): the long read and David Jones of Llandovery
+EXTRA[_BOXP.TOP] = _BOXP.TOP_CREDIT
+PAGE["story-black-ox-bank.html"] = "c:" + _BOXP.TOP + "@50% 50%"
+PAGE["person-david-jones-llandovery.html"] = "c:" + _BOXP.FIGS["plaque"][0] + "@50% 40%"
+for _fig in _BOXP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 import iron as _IRONP  # Iron and tinplate (src/iron.py): the long read and its new pages
 EXTRA[_IRONP.TOP] = _IRONP.TOP_CREDIT
 PAGE["story-iron-and-tinplate.html"] = "c:" + _IRONP.TOP + "@50% 50%"

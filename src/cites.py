@@ -1107,6 +1107,8 @@ from lawsacts import CITES as _LWAC  # noqa: E402  (Law and union: the Laws in W
 S.update(_LWAC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
 S.update(_LTRSC)
+from blackox import CITES as _BOXC  # noqa: E402  (The Black Ox Bank, src/blackox.py)
+S.update(_BOXC)
 from coins import CITES as _COINS  # noqa: E402  (Coins found in Wales, src/coins.py)
 S.update(_COINS)
 from longhouse import CITES as _LONGHOUSE  # noqa: E402  (The Welsh longhouse, src/longhouse.py)

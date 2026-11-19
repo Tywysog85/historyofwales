@@ -534,7 +534,7 @@ TERMS = [
  A("drovers", "Drovers (porthmyn)", "Porthmyn",
    "The men who walked Welsh cattle, sheep and even geese to the markets of England. They carried news, money and letters, and founded banks such as the Black Ox Bank of Llandovery.",
    "Y dynion a gerddai wartheg, defaid a hyd yn oed gwyddau Cymru i farchnadoedd Lloegr. Cariasant newyddion, arian a llythyrau, a sefydlu banciau fel Banc yr Eidion Du yn Llanymddyfri.",
-   ["topic-countryside.html"]),
+   ["topic-countryside.html", "story-black-ox-bank.html", "person-david-jones-llandovery.html"]),
  A("ceffyl-pren", "Ceffyl pren", "Ceffyl pren",
    "‘The wooden horse’: a rough folk court held at night, where a crowd shamed a wrongdoer. The Rebecca rioters used its customs.",
    "Llys gwerin garw a gynhelid liw nos, lle cywilyddiai torf ddrwgweithredwr. Defnyddiodd terfysgwyr Rebeca ei arferion.",

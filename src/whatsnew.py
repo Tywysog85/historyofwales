@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The Black Ox Bank, and David Jones of Llandovery", "Banc yr Eidion Du, a David Jones o Lanymddyfri",
+     "A new long read on Banc yr Eidion Du, the drovers’ bank that David Jones opened in the back of the King’s Head at Llandovery in 1799: its black ox notes, trusted in west Wales above the Bank of England, its grandsons and its branches, the ox still on the cheques after Lloyds, and its cousin the Black Sheep Bank of Aberystwyth and Tregaron, whose notes were counted in sheep. With a new page on David Jones himself.",
+     "Darlleniad hir newydd am Fanc yr Eidion Du, banc y porthmyn a agorodd David Jones yng nghefn y King’s Head yn Llanymddyfri yn 1799: ei bapurau â’r eidion du, yr ymddiriedai gorllewin Cymru ynddynt yn fwy na Banc Lloegr, ei wyrion a’i ganghennau, yr eidion ar y sieciau o hyd wedi dyfodiad Lloyds, a’i gefnder Banc y Ddafad Ddu yn Aberystwyth a Thregaron, y cyfrifid ei bapurau mewn defaid. Gyda thudalen newydd ar David Jones ei hun.",
+     "story-black-ox-bank.html"),
     ("2026-11-19", "The Home Front in Wales and the Welsh regiments, 1939–1945", "Y Ffrynt Cartref yng Nghymru a chatrodau Cymru, 1939–1945",
      "Two more long reads on Wales in the Second World War: the home front, from the evacuees and the 40,000 at the Bridgend munitions works to the Italian chapel at Henllan and the great escape from Island Farm; and the Welsh regiments from Gold Beach and Tasker Watkins’s Victoria Cross to ’s-Hertogenbosch, Cassino and Kohima.",
      "Dau ddarlleniad hir arall am Gymru yn yr Ail Ryfel Byd: y ffrynt cartref, o’r faciwîs a’r 40,000 yng ngwaith arfau Pen-y-bont ar Ogwr i gapel yr Eidalwyr yn Henllan a’r ddihangfa fawr o Island Farm; a chatrodau Cymru o Draeth Gold a Chroes Fictoria Tasker Watkins i ’s-Hertogenbosch, Cassino a Kohima.",

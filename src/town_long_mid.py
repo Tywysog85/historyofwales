@@ -368,7 +368,7 @@ PEOPLE = {
     "town-newport-pembrokeshire": ["brynach", "yr-arglwydd-rhys"],
     "town-narberth": ["rhiannon"],
     "town-carmarthen": ["myrddin", "gwynfor-evans"],
-    "town-llandovery": ["llywelyn-ap-gruffudd-fychan"],
+    "town-llandovery": ["llywelyn-ap-gruffudd-fychan", "david-jones-llandovery"],
     "town-kidwelly": ["gruffudd-ap-rhys"],
     "town-whitland": ["hywel-dda", "yr-arglwydd-rhys"],
     "town-ammanford": ["jim-griffiths"],

@@ -58,6 +58,7 @@ CY_NAMES = {
     "story-iron-and-tinplate": "haearn-a-thunplat",
     "story-laws-in-wales-acts": "y-deddfau-uno",
     "story-lost-letters": "llythrennau-coll-y-gymraeg",
+    "story-black-ox-bank": "banc-yr-eidion-du",
     "story-coins": "hen-ddarnau-arian",
     "story-rebecca-riots": "helyntion-beca",
     "story-eisteddfod": "eisteddfod",
