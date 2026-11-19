@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The great Welsh dictionaries, from Salesbury to Silvan Evans", "Y geiriaduron Cymraeg mawr, o Salesbury i Silvan Evans",
+     "A new long read: the word-gatherers of Welsh, from William Salesbury’s first dictionary of 1547 and John Davies’s Dictionarium Duplex to Thomas Jones’s Y Gymraeg yn ei Disgleirdeb of 1688, Richards, Walters, Pughe, Spurrell and Silvan Evans, with every dictionary to read in full in the library.",
+     "Erthygl newydd: casglwyr geiriau’r Gymraeg, o eiriadur cyntaf William Salesbury yn 1547 a Dictionarium Duplex John Davies i Y Gymraeg yn ei Disgleirdeb Thomas Jones yn 1688, Richards, Walters, Pughe, Spurrell a Silvan Evans, gyda phob geiriadur i’w ddarllen yn llawn yn y llyfrgell.",
+     "story-welsh-dictionaries.html"),
     ("2026-11-19", "Rowland Jones of Llŷn", "Rowland Jones o Lŷn",
      "A new page on Rowland Jones (1722–1774), the lawyer from Llŷn who held that Welsh comes down from the first language of mankind, through Gomer, grandson of Noah, with his five books on language, from The Origin of Language and Nations (1764) to The Io-Triads (1773).",
      "Tudalen newydd am Rowland Jones (1722–1774), y cyfreithiwr o Lŷn a ddaliai fod y Gymraeg yn disgyn o iaith gyntaf dynolryw, drwy Gomer, ŵyr Noa, gyda’i bum llyfr ar iaith, o The Origin of Language and Nations (1764) hyd The Io-Triads (1773).",

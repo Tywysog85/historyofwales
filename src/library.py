@@ -753,8 +753,8 @@ DICTS = [
      "bim_early-english-books-1475-1640_a-dictonary-in-englyshe-_salesbury-william_1547"),
     ("John Davies of Mallwyd", "Antiquae Linguae Britannicae … Dictionarium Duplex", "1632", "The great Welsh–Latin and Latin–Welsh dictionary, the foundation of Welsh scholarship for two hundred years.",
      "Y geiriadur mawr Cymraeg–Lladin a Lladin–Cymraeg, sylfaen ysgolheictod Cymraeg am ddau gan mlynedd.", "b30321372"),
-    ("Thomas Jones", "The British Language in its Lustre", "1688", "An English–Welsh dictionary from the almanac-maker of Shrewsbury, to help the Welsh read and write their own tongue.",
-     "Geiriadur Saesneg–Cymraeg gan wneuthurwr almanaciau’r Amwythig, i helpu’r Cymry i ddarllen ac ysgrifennu eu hiaith eu hun.",
+    ("Thomas Jones", "Y Gymraeg yn ei Disgleirdeb: The British Language in its Lustre", "1688", "A pocket Welsh–English dictionary from the almanac-maker of Tre’r Ddôl, made for ordinary readers, to help the Welsh read, write and spell their own tongue and English.",
+     "Geiriadur poced Cymraeg–Saesneg gan wneuthurwr almanaciau o Dre’r Ddôl, i ddarllenwyr cyffredin, i helpu’r Cymry i ddarllen, ysgrifennu a sillafu eu hiaith eu hun a’r Saesneg.",
      "bim_early-english-books-1641-1700_the-british-language-its_jones-thomas-of-shrewb_1688"),
     ("Thomas Richards", "Antiquae Linguae Britannicae Thesaurus", "1753", "The Welsh–English thesaurus of the curate of Coychurch, with the old words of the poets.",
      "Thesawrws Cymraeg–Saesneg curad Llangrallo, gyda hen eiriau’r beirdd.", "bim_eighteenth-century_antiqu-lingu-britannic_richards-thomas_1753"),
@@ -767,6 +767,21 @@ DICTS = [
      "Geiriadur Cymraeg–Saesneg hwylus argraffydd Caerfyrddin, gyda gramadeg o’r iaith Gymraeg ar y dechrau; am ganrif, yr un yr estynnai’r rhan fwyaf o gartrefi ac ysgolion Cymru amdano.", "geiriadurcymraeg00spu"),
     ("D. Silvan Evans", "A Dictionary of the Welsh Language, part 1", "1887", "The great scholarly dictionary of the Victorian age, issued in parts until the editor’s death.",
      "Geiriadur ysgolheigaidd mawr oes Victoria, a gyhoeddwyd fesul rhan hyd farwolaeth y golygydd.", "dictionarywelsh00unkngoog"),
+    # added with the long read on the Welsh dictionaries (src/dictionaries.py, 19 Nov 2026)
+    ("D. Silvan Evans", "A Dictionary of the Welsh Language, volume II, parts 3 and 4", "1887–1906", "The letters C and D of Silvan Evans’s great dictionary.",
+     "Y llythrennau C a D yng ngeiriadur mawr Silvan Evans.", "adictionarywels00unkngoog"),
+    ("D. Silvan Evans", "A Dictionary of the Welsh Language, parts 4 and 5", "1887–1906", "The last parts, finished after the editor’s death and reaching into the letter E.",
+     "Y rhannau olaf, a orffennwyd wedi marw’r golygydd ac sy’n cyrraedd i mewn i’r llythyren E.", "dictionaryofwels45evan"),
+    ("John Roderick and John Williams", "The English and Welch Dictionary", "1737", "The English–Welsh dictionary begun by Siôn Rhydderch, the Shrewsbury printer and almanac-maker, and finished by John Williams.",
+     "Y geiriadur Saesneg–Cymraeg a ddechreuwyd gan Siôn Rhydderch, argraffydd a gwneuthurwr almanaciau’r Amwythig, ac a orffennwyd gan John Williams.", "englishandwelch00conggoog"),
+    ("William Evans", "A New English–Welsh Dictionary", "1771", "The Carmarthen dictionary ‘containing all words necessary for reading an English author’.",
+     "Geiriadur Caerfyrddin ‘containing all words necessary for reading an English author’.", "anewenglishwels00evangoog"),
+    ("Thomas Charles", "Geiriadur Ysgrythyrol", "1863 (first 1805)", "Thomas Charles of Bala’s Welsh dictionary of the Bible, its words, people and places, in an American printing for the Welsh of the United States.",
+     "Geiriadur Beiblaidd Cymraeg Thomas Charles o’r Bala, ei eiriau, ei bobl a’i leoedd, mewn argraffiad Americanaidd i Gymry’r Unol Daleithiau.", "geiriadurysgryth00char"),
+    ("D. Silvan Evans", "An English and Welsh Dictionary", "1852–1858", "Silvan Evans’s English–Welsh dictionary in two volumes, printed at Denbigh by Thomas Gee.",
+     "Geiriadur Saesneg–Cymraeg Silvan Evans mewn dwy gyfrol, a argraffwyd yn Ninbych gan Thomas Gee.", "anenglishandwel00evangoog"),
+    ("William Spurrell", "An English–Welsh Pronouncing Dictionary", "1853", "Spurrell’s English–Welsh companion to his Welsh–English dictionary, first printed in 1853, with notes on the sounds of English and the roots of English words.",
+     "Cymar Saesneg–Cymraeg Spurrell i’w eiriadur Cymraeg–Saesneg, a argraffwyd gyntaf yn 1853, gyda nodiadau ar seiniau’r Saesneg a gwreiddiau geiriau Saesneg.", "englishwelshpron00spur"),
 ]
 
 # Other big old books, read as scans (Ifan, 18 Nov 2026)
@@ -946,10 +961,33 @@ def pages():
 TOP_SKIP = ("text-", "library-", "person-", "mabinogi-")
 
 
+# pages about a book that is on the shelves as a scan (DICTS, SCANS), not in full text: page -> (link, label EN, label CY).
+# A link that is not a page of the site opens the Internet Archive scan (src/dictionaries.py, Ifan 19 Nov 2026).
+SCAN_TOP = {
+    "event-the-first-welsh-dictionary.html": ("bim_early-english-books-1475-1640_a-dictonary-in-englyshe-_salesbury-william_1547",
+        "Read it in full: Salesbury’s dictionary of 1547, page by page", "Darllen yn llawn: geiriadur Salesbury o 1547, fesul tudalen"),
+    "event-john-daviess-dictionary.html": ("b30321372",
+        "Read it in full: the Dictionarium Duplex of 1632, page by page", "Darllen yn llawn: y Dictionarium Duplex o 1632, fesul tudalen"),
+    "story-welsh-dictionaries.html": ("library.html#dictionaries",
+        "Read the old Welsh dictionaries in full, in the library", "Darllen yr hen eiriaduron Cymraeg yn llawn, yn y llyfrgell"),
+}
+
+
+def scan_btn(page):
+    """The solid "Read it in full" button for a page about a book kept as a scan ("" if none)."""
+    hit = SCAN_TOP.get(page)
+    if not hit:
+        return ""
+    href, en, cy = hit
+    if ".html" in href:
+        return f'<a class="btn solid" href="{href}">{bi(en, cy)} →</a> '
+    return f'<a class="btn solid" href="https://archive.org/details/{href}" target="_blank" rel="noopener">{bi(en, cy)} ↗</a> '
+
+
 def top_btn(page):
     """The big "Read it in full" button row that page() in build.py puts just under the title of any page that tells
     of a book in the library (Ifan, 19 Nov 2026), or ""."""
     if page.startswith(TOP_SKIP):
         return ""
-    b = read_btn(page)
+    b = read_btn(page) or scan_btn(page)
     return f'<p class="l-links wt-full rf-top">{b}</p>' if b else ""

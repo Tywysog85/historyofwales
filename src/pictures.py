@@ -877,6 +877,11 @@ EXTRA[_CRYFP.TOP] = _CRYFP.TOP_CREDIT
 PAGE["story-crymych-fort.html"] = "c:" + _CRYFP.TOP + "@50% 50%"
 for _fig in _CRYFP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import dictionaries as _WDICTP
+EXTRA[_WDICTP.TOP] = _WDICTP.TOP_CREDIT
+PAGE["story-welsh-dictionaries.html"] = "c:" + _WDICTP.TOP + "@50% 50%"
+for _fig in _WDICTP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 import hillforts as _HFP
 EXTRA[_HFP.TOP] = _HFP.TOP_CREDIT
 PAGE["story-hillforts.html"] = "c:" + _HFP.TOP + "@50% 50%"
