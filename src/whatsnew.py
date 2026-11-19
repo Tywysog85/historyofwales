@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Aberdyfi, Branwen and Powis Castle, told at length", "Aberdyfi, Branwen a Chastell Powys, yn llawn",
+     "Three pages that readers find through Google are now full five-minute reads: the council at Aberdyfi, with the winter march of 1215 and who was given what; Branwen, with the cauldron of rebirth, the forest on the sea and the seven who came home; and Powis Castle, with Owain Cyfeiliog’s Hirlas and the abbey of Strata Marcella.",
+     "Mae tair tudalen y mae darllenwyr yn eu cael drwy Google bellach yn ddarlleniad llawn o bum munud: y cyngor yn Aberdyfi, gydag ymgyrch gaeaf 1215 a phwy a gafodd beth; Branwen, gyda Phair y Dadeni, y goedwig ar y môr a’r saith a ddaeth adref; a Chastell Powys, gyda Hirlas Owain Cyfeiliog ac abaty Ystrad Marchell.",
+     "event-the-council-at-aberdyfi.html"),
     ("2026-11-19", "The Roman fort near Crymych and the camp of Macsen Wledig", "Y gaer Rufeinig ger Crymych a gwersyll Macsen Wledig",
      "A new long read: the Roman fort found beside Crymych in 2024, a short ride from Frenni Fawr where the Dream of Macsen Wledig places the emperor’s camp, with its granaries, stylus, kiln and leat, its builder Frontinus, and coins from Macsen’s own years.",
      "Erthygl newydd: y gaer Rufeinig a gafwyd ger Crymych yn 2024, daith fer o Frenni Fawr lle mae Breuddwyd Macsen Wledig yn gosod gwersyll yr ymerawdwr, gyda’i hysguboriau, ei phin ysgrifennu, ei hodyn a’i ffrwd, ei hadeiladwr Frontinus, a darnau arian o flynyddoedd Macsen ei hun.",
