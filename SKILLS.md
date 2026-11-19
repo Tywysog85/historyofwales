@@ -199,6 +199,12 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 ### A person's own book as the source (19 November 2026)
 - When the cloud can't reach biography.wales or other sites, a person's own words may already be on the site: grep `src/library_texts/<book>.json` (e.g. `iolo-poems-1794.json`, the preface with Iolo's life story) and cite the book with `src()` and its archive.org scan. Used to bring Iolo Morganwg's page to 6 minutes (`src/person_grow_revival.py`, cite prefix `p5-`).
 
+### A multi-page section from Ifan's drafts (Civil War, 19 November 2026)
+- One module (`src/civilwar.py`) holds STORIES (texts in `civilwar_en.py`/`civilwar_cy.py`, line for line), PEOPLE, PHOTOS, PLACES, EVENTS, REFS, CITES; fuller pages go in the next free `person_long_<age>_<x>.py`, `place_long_<age>_<x>.py`, `event_long_<age>_<x>.py` (add the last to FILES in event_long.py).
+- Hooks: cites, data, features (+links in), people2, photos2, pictures (EXTRA + PAGE for every new page), places3, related (RELATED + STORY_SUBJECTS), build.py REFS, routes CY_NAMES, ref_topics reads, ref_battles `see`.
+- A draft's "hub" becomes a long read; visiting guide folds into a "Where to see it" section; trails wait for a multiple of 6. Every correction to the draft is listed in the module's header.
+- Story `art` must be a key of art.MOTIF (there is no "crown").
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.

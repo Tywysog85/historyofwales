@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The Civil War in Wales, 1642–1660", "Y Rhyfel Cartref yng Nghymru, 1642–1660",
+     "A new section on the Civil War in Wales: four long reads, from the choice of 1642 and the sieges of Raglan, Conwy and Harlech to Poyer’s stand at Pembroke, St Fagans and the Puritan years, with new pages on Rowland Laugharne, John Poyer, Sir John Owen, the Marquess of Worcester, Archbishop John Williams, the Earl of Carbery and Golden Grove.",
+     "Adran newydd ar y Rhyfel Cartref yng Nghymru: pedwar darlleniad hir, o ddewis 1642 a gwarchaeau Rhaglan, Conwy a Harlech i safiad Poyer ym Mhenfro, Sain Ffagan a’r blynyddoedd Piwritanaidd, gyda thudalennau newydd ar Rowland Laugharne, John Poyer, Syr John Owen, Ardalydd Caerwrangon, yr Archesgob John Williams, Iarll Carbery a’r Gelli Aur.",
+     "story-civil-war.html"),
     ("2026-11-19", "The Blue Books of 1847, and the Victorian schoolroom", "Llyfrau Gleision 1847, a’r ystafell ddosbarth Fictoraidd",
      "A new long read on Brad y Llyfrau Gleision: the inquiry William Williams asked for, the three commissioners who spoke no Welsh, and how Ieuan Gwynedd, Jane Williams, Thomas Phillips and R. J. Derfel answered them, with Y Gymraes, Hugh Owen’s schools and the university at Aberystwyth. And the Welsh Not long read now tells what went on inside the Victorian schoolroom.",
      "Darlleniad hir newydd ar Frad y Llyfrau Gleision: yr ymchwiliad y gofynnodd William Williams amdano, y tri chomisiynydd heb air o Gymraeg, a sut yr atebodd Ieuan Gwynedd, Jane Williams, Thomas Phillips ac R. J. Derfel hwy, gyda’r Gymraes, ysgolion Hugh Owen a’r brifysgol yn Aberystwyth. Ac mae’r darlleniad hir ar y Welsh Not bellach yn adrodd beth a ddigwyddai yn yr ystafell ddosbarth Fictoraidd.",

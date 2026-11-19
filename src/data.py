@@ -738,6 +738,9 @@ EVENTS = sorted(EVENTS + _WOOLE, key=lambda ev: ev[1])
 # ---------- Iron and tinplate (src/iron.py): tinplate at Pontypool (1720s), the McKinley tariff (1890) ----------
 from iron import EVENTS as _IRONE
 EVENTS = sorted(EVENTS + _IRONE, key=lambda ev: ev[1])
+# ---------- The Civil War in Wales (src/civilwar.py): Ludlow 1641–42, Poyer 1649, the Propagation Act 1650, Uniformity 1662 ----------
+from civilwar import EVENTS as _CWE
+EVENTS = sorted(EVENTS + _CWE, key=lambda ev: ev[1])
 
 # ---------- The Druids (src/druids.py) ----------
 from druids import EVENTS as _DRE

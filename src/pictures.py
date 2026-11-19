@@ -938,3 +938,24 @@ PAGE["story-researching-the-war.html"] = "c:" + _WW2P.RESEARCH_TOP + "@50% 50%"
 PAGE["place-henllan-chapel.html"] = "c:" + _WW2P.FIGS["henllan"][0] + "@50% 50%"
 PAGE["person-lynette-roberts.html"] = "c:Beach and village houses at Llansteffan - geograph.org.uk - 4155352.jpg@50% 50%"
 PAGE["story-welsh-regiments-1944.html"] = "c:" + _WW2P.DDAY_TOP + "@50% 30%"
+
+import civilwar as _CWP  # The Civil War in Wales (src/civilwar.py): four long reads, the place and event pages
+import chapels as _CHPP
+for _fig in _CWP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+for _pg, (_k, _pos) in _CWP.TOPS.items():
+    PAGE[_pg] = "c:" + _CWP.FIGS[_k][0] + "@" + _pos
+for _pg, _file in (("event-the-council-at-ludlow-falls-silent.html", _CWP.FIGS["ludlow"][0]), ("event-poyer-is-shot.html", _CWP.FIGS["pembroke"][0]),
+                   ("event-the-propagation-act.html", _CHPP.TOP), ("event-the-act-of-uniformity.html", _CHPP.FIGS["maesint"][0])):
+    PAGE[_pg] = "c:" + _file + "@50% 50%"
+EXTRA[_CHPP.TOP] = _CHPP.TOP_CREDIT
+EXTRA[_CHPP.FIGS["maesint"][0]] = tuple(_CHPP.FIGS["maesint"][1:6])
+# The six Civil War people and Golden Grove: their pictures (src/civilwar.py PHOTOS), with credits
+_CWLIC = {"Public domain": ("Public domain", _PD), "CC BY-SA 4.0": ("CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0"),
+          "CC BY-SA 3.0": ("CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0")}
+for _pid, (_file, _en, _cy, _credit) in _CWP.PHOTOS.items():
+    _by, _, _lic = _credit.rpartition(", ")
+    if _file not in EXTRA:
+        EXTRA[_file] = (_by or "Unknown artist", _CWLIC[_lic][0], _CWLIC[_lic][1], _en, _cy)
+    PAGE[f"person-{_pid}.html"] = "c:" + _file + "@50% 25%"
+PAGE["place-golden-grove.html"] = "c:" + _CWP.PHOTOS["richard-vaughan-carbery"][0] + "@50% 25%"

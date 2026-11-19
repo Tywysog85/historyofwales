@@ -1107,6 +1107,8 @@ from bluebooks import CITES as _BBC  # noqa: E402  (The Blue Books of 1847 and t
 S.update(_BBC)
 from lawsacts import CITES as _LWAC  # noqa: E402  (Law and union: the Laws in Wales Acts, src/lawsacts.py)
 S.update(_LWAC)
+from civilwar import CITES as _CWC  # noqa: E402  (The Civil War in Wales, src/civilwar.py)
+S.update(_CWC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
 S.update(_LTRSC)
 from blackox import CITES as _BOXC  # noqa: E402  (The Black Ox Bank, src/blackox.py)
