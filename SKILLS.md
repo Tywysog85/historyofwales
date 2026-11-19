@@ -97,6 +97,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Print: `PRINT_CSS` in `build.py` takes off shadows and darkens the hero; teacher packs sit in `.pk-page` with their own print rules (`src/teachpacks.py`); answer keys open for printing.
 - Phones load 1024 px mountain textures (`eryri-c-m`, `eryri-n-m`, made by `tools/bake_eryri.py`); hero3d.js was patched by hand to match `tools/land3d.src.js` (v=11).
 
+### A long read when the sources' own sites are blocked: the sun stones (19 November 2026)
+- Cadw, Coflein, the National Park and Gutenberg are blocked from the cloud computer. First search the site's own sources (`cites.S`) for the subject: they were checked when added, and their notes hold the facts. Check anything new by web search, and leave out what can't be confirmed (Maeshowe here).
+- Pictures: look in `src/photo_files.json` (local copies) with credits from `src/commons_credits.json` before going to Commons, which answers 429 from here.
+- Theories (Waun Mawn, Gors Fawr, Thom, star lines) go in clearly as theories, with who put them forward and who answered. Files: `src/sunstones.py`, `_en`, `_cy`.
+
 ### Google Search Console warnings (19 November 2026)
 - Never mark a past happening as schema.org `Event`, even nested in `about`: Google treats Events as things to attend and asks for startDate, organizer etc. Battle pages now use `about: Thing` plus `contentLocation` (src/battlepages.py).
 - To check the sitemap: pull every `<loc>` from the live sitemap-*.xml files and `curl -I` them with `xargs -P 16`; all should be 200. Do the same for the 301 targets in `_site/_redirects` (skip `:slug` lines).
@@ -448,3 +453,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 **Working together**
 
 - How Ifan works, hero and logo spacing, hero words, short opening screen on computers: lines 1427–1434
+
+### Checking Commons file names and sources when the cloud is blocked (19 November 2026)
+- From the cloud, `curl` to Commons gives 429 and archive.org, CELT and most journals are refused. A `web-fetch` helper can still read the Commons API (`list=search`, then `prop=imageinfo&iiprop=size|extmetadata`) and return exact file names, makers, licences and sizes; Commons files go in a long read's `FIGS` and are shown from `Special:FilePath`.
+- A `general-purpose` helper with web search checked the facts for the dust veil long read (`src/dustveil.py`) and caught three slips in the brief (Edix Hill not Edington, Ilopango now dated 431, the 536 glass is McCormick's). List such corrections in the module header.

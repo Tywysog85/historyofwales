@@ -266,6 +266,9 @@ ADD["The henges of Llandygái"] = dict(en=[
     "Y ffurf gywir ar yr enw yw Llandygái, gyda’r acen yn dangos bod y pwyslais ar y sillaf olaf. Ychydig o leoedd yng Nghymru sydd wedi bod yn fannau ymgynnull cyhyd: o neuaddau pren y ffermwyr cyntaf, drwy’r henebion ac eglwys y sant, hyd at bentref heddiw.",
 ])
 
+ADD["Bryn Celli Ddu"]["en"].append("Bryn Celli Ddu is the tomb in Wales most surely proven to face the sun. How it was proven, and the other stones and tombs of Wales that may line up with the sun, from the Preseli bluestones to Gors Fawr, are in the long read Built to the sun: the stones and tombs of Wales that face the solstice.")
+ADD["Bryn Celli Ddu"]["cy"].append("Bryn Celli Ddu yw’r beddrod yng Nghymru y profwyd gyda’r sicrwydd mwyaf ei fod yn wynebu’r haul. Mae sut y’i profwyd, a’r meini a’r beddrodau eraill yng Nghymru a all fod yn cyd-fynd â’r haul, o gerrig gleision y Preseli i Gors Fawr, yn yr erthygl Wedi’u codi at yr haul: meini a beddrodau Cymru sy’n wynebu’r heuldro.")
+
 ADD["The bluestones of Preseli"] = dict(en=[
     "## The stones at Stonehenge",
     "Stonehenge is built of two kinds of stone, the great sarsens and the smaller bluestones. The bluestones are of rhyolite, spotted dolerite and other rocks, and they have long been linked with the Preseli Hills of west Wales, more than 200 kilometres away; some have now been traced to the quarries of Craig Rhos-y-felin and Carn Goedog.[[cite:g40-snoeck-2018]] In about 2500 BC they were set up in a double arc between the sarsens, and two or three hundred years later they were moved again, into a circle and an inner oval.[[cite:g40-eh-stonehenge]]",
