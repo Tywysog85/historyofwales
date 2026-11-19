@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The lost letters of Welsh", "Llythrennau coll y Gymraeg",
+     "A new long read on how medieval Welsh was written: the Black Book’s ‘Y beteu ae gulich y glav’, with no dd and v for w, the joined ll and looped v of the scribes, the first printed alphabet of 1546, William Salesbury’s đ, and how William Morgan’s Bible of 1588 gave us the spelling we write today.",
+     "Darlleniad hir newydd am sut yr ysgrifennid y Gymraeg ganol: ‘Y beteu ae gulich y glav’ y Llyfr Du, heb dd ac â v am w, ll gydiedig a v ddolennog y copïwyr, yr wyddor argraffedig gyntaf yn 1546, đ William Salesbury, a sut y rhoddodd Beibl William Morgan yn 1588 yr orgraff a ysgrifennwn heddiw inni.",
+     "story-lost-letters.html"),
     ("2026-11-19", "Wool, flannel and the looms of Wales", "Gwlân, gwlanen a gwyddiau Cymru",
      "A new long read on the Welsh woollen trade: the fulling mills and the cloth markets of the border, Newtown, ‘the Leeds of Wales’, the Llanidloes rising of 1839, Pryce Jones and the first mail order in the world, and the mills of the Teifi that clothed the coalfield. With new pages on J. Geraint Jenkins, the National Wool Museum and the Newtown Textile Museum.",
      "Darlleniad hir newydd am fasnach wlân Cymru: y pandai a marchnadoedd brethyn y ffin, y Drenewydd, ‘Leeds Cymru’, gwrthryfel Llanidloes yn 1839, Pryce Jones a’r archebu drwy’r post cyntaf yn y byd, a melinau Teifi a ddilladodd y maes glo. Gyda thudalennau newydd ar J. Geraint Jenkins, Amgueddfa Wlân Cymru ac Amgueddfa Decstilau’r Drenewydd.",

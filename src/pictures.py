@@ -860,6 +860,11 @@ for _pg, _k, _at in (("place-vyrnwy.html", "vyrnwy", "50% 50%"), ("place-elan.ht
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
     PAGE[_pg] = "c:" + _fig[0] + "@" + _at
 
+import letters as _LTRSP
+EXTRA[_LTRSP.TOP] = _LTRSP.TOP_CREDIT
+PAGE["story-lost-letters.html"] = "c:" + _LTRSP.TOP + "@50% 30%"
+for _fig in _LTRSP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 import wool as _WOOLP
 EXTRA[_WOOLP.TOP] = _WOOLP.TOP_CREDIT
 PAGE["story-wool-and-the-looms.html"] = "c:" + _WOOLP.TOP + "@50% 45%"
