@@ -877,6 +877,11 @@ EXTRA[_DUSTVP.TOP] = _DUSTVP.TOP_CREDIT
 PAGE["story-dust-veil.html"] = "c:" + _DUSTVP.TOP + "@50% 50%"
 for _fig in _DUSTVP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import sunstones as _SUNSP
+EXTRA[_SUNSP.TOP] = _SUNSP.TOP_CREDIT
+PAGE["story-sun-stones.html"] = "c:" + _SUNSP.TOP + "@50% 50%"
+for _fig in _SUNSP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 import peace as _PEACEP
 EXTRA[_PEACEP.TOP] = _PEACEP.TOP_CREDIT
 PAGE["story-voice-for-peace.html"] = "c:" + _PEACEP.TOP + "@50% 50%"

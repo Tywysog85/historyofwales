@@ -97,6 +97,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Print: `PRINT_CSS` in `build.py` takes off shadows and darkens the hero; teacher packs sit in `.pk-page` with their own print rules (`src/teachpacks.py`); answer keys open for printing.
 - Phones load 1024 px mountain textures (`eryri-c-m`, `eryri-n-m`, made by `tools/bake_eryri.py`); hero3d.js was patched by hand to match `tools/land3d.src.js` (v=11).
 
+### A long read when the sources' own sites are blocked: the sun stones (19 November 2026)
+- Cadw, Coflein, the National Park and Gutenberg are blocked from the cloud computer. First search the site's own sources (`cites.S`) for the subject: they were checked when added, and their notes hold the facts. Check anything new by web search, and leave out what can't be confirmed (Maeshowe here).
+- Pictures: look in `src/photo_files.json` (local copies) with credits from `src/commons_credits.json` before going to Commons, which answers 429 from here.
+- Theories (Waun Mawn, Gors Fawr, Thom, star lines) go in clearly as theories, with who put them forward and who answered. Files: `src/sunstones.py`, `_en`, `_cy`.
+
 ### Google Search Console warnings (19 November 2026)
 - Never mark a past happening as schema.org `Event`, even nested in `about`: Google treats Events as things to attend and asks for startDate, organizer etc. Battle pages now use `about: Thing` plus `contentLocation` (src/battlepages.py).
 - To check the sitemap: pull every `<loc>` from the live sitemap-*.xml files and `curl -I` them with `xargs -P 16`; all should be 200. Do the same for the 301 targets in `_site/_redirects` (skip `:slug` lines).
