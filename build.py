@@ -123,6 +123,8 @@ import letters as LTRS  # noqa: E402  (The lost letters of Welsh: its reading li
 REF.REFS.update(LTRS.REFS)
 import blackox as BOX  # noqa: E402  (The Black Ox Bank: its reading list)
 REF.REFS.update(BOX.REFS)
+import drovers as DROV  # noqa: E402  (The drovers: the reading lists of its three long reads)
+REF.REFS.update(DROV.REFS)
 import rebecca as RBC  # noqa: E402  (Rebecca’s Roads: its reading list)
 REF.REFS.update(RBC.REFS)
 import eisteddfod as EIS  # noqa: E402  (The Eisteddfod: its reading list, map and table of host towns)
@@ -1930,7 +1932,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts"]),
-    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
+    ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "lost-letters", "welsh-not", "welsh-revival", "place-names-2026", "welsh-names-return", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),

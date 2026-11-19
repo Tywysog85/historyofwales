@@ -884,6 +884,11 @@ PAGE["story-black-ox-bank.html"] = "c:" + _BOXP.TOP + "@50% 50%"
 PAGE["person-david-jones-llandovery.html"] = "c:" + _BOXP.FIGS["plaque"][0] + "@50% 40%"
 for _fig in _BOXP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import drovers as _DROVP  # The drovers (src/drovers.py): its three long reads
+for _fig in _DROVP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+for _sid, _k in _DROVP.TOPS.items():
+    PAGE["story-" + _sid + ".html"] = "c:" + _DROVP.FIGS[_k][0] + "@50% 50%"
 import iron as _IRONP  # Iron and tinplate (src/iron.py): the long read and its new pages
 EXTRA[_IRONP.TOP] = _IRONP.TOP_CREDIT
 PAGE["story-iron-and-tinplate.html"] = "c:" + _IRONP.TOP + "@50% 50%"
