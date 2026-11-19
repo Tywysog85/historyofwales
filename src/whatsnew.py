@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The Home Front in Wales and the Welsh regiments, 1939–1945", "Y Ffrynt Cartref yng Nghymru a chatrodau Cymru, 1939–1945",
+     "Two more long reads on Wales in the Second World War: the home front, from the evacuees and the 40,000 at the Bridgend munitions works to the Italian chapel at Henllan and the great escape from Island Farm; and the Welsh regiments from Gold Beach and Tasker Watkins’s Victoria Cross to ’s-Hertogenbosch, Cassino and Kohima.",
+     "Dau ddarlleniad hir arall am Gymru yn yr Ail Ryfel Byd: y ffrynt cartref, o’r faciwîs a’r 40,000 yng ngwaith arfau Pen-y-bont ar Ogwr i gapel yr Eidalwyr yn Henllan a’r ddihangfa fawr o Island Farm; a chatrodau Cymru o Draeth Gold a Chroes Fictoria Tasker Watkins i ’s-Hertogenbosch, Cassino a Kohima.",
+     "story-home-front-wales.html"),
     ("2026-11-19", "Wales at War, 1939–1945", "Cymru yn y Rhyfel, 1939–1945",
      "Two new long reads on the Second World War in Wales: the evacuees, the Land Army, the Bevin Boys, the Italian chapel at Henllan and the Welsh regiments from Gold Beach and Brussels to Kohima; and the Blitz on Wales, from the Llanreath oil fire at Pembroke Dock to Cardiff’s worst night and the Three Nights in Swansea.",
      "Dau ddarlleniad hir newydd am yr Ail Ryfel Byd yng Nghymru: y faciwîs, Byddin y Tir, Bechgyn Bevin, capel yr Eidalwyr yn Henllan a chatrodau Cymru o Draeth Gold a Brwsel i Kohima; a Blits Cymru, o dân olew Llanreath yn Noc Penfro i noson waethaf Caerdydd a’r Tair Noson yn Abertawe.",

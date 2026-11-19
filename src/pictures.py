@@ -905,3 +905,5 @@ for _fig in _WW2P.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 PAGE["story-wales-at-war.html"] = "c:" + _WW2P.HUB_TOP + "@50% 50%"
 PAGE["story-blitz-on-wales.html"] = "c:" + _WW2P.BLITZ_TOP + "@50% 40%"
+PAGE["story-home-front-wales.html"] = "c:" + _WW2P.HOME_TOP + "@50% 50%"
+PAGE["story-welsh-regiments-1944.html"] = "c:" + _WW2P.DDAY_TOP + "@50% 30%"
