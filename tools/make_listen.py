@@ -424,7 +424,7 @@ def main():
         cap = float(request().get("max_pounds", 15))
         print(f"This run: {p['count']} files, {p['chars']:,} characters, about £{p['pounds']:.2f} (cap £{cap:.0f}).")
         if p.get("left_for_next_week"):
-            print(f"{p['left_for_next_week']} more files are over this week's cap and wait for next Sunday's run.")
+            print(f"{p['left_for_next_week']} more files are over this week's cap and wait for next Monday's run.")
         if p["pounds"] > cap:
             raise SystemExit(f"STOPPED: about £{p['pounds']:.2f} is over the £{cap:.0f} cap. Nothing was recorded. "
                              f"To go ahead, raise \"max_pounds\" in tools/listen_request.json for this one run.")
