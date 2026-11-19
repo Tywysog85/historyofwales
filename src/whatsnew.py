@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The great Welsh dictionaries, from Salesbury to Silvan Evans", "Y geiriaduron Cymraeg mawr, o Salesbury i Silvan Evans",
+     "A new long read: the word-gatherers of Welsh, from William Salesbury’s first dictionary of 1547 and John Davies’s Dictionarium Duplex to Thomas Jones’s Y Gymraeg yn ei Disgleirdeb of 1688, Richards, Walters, Pughe, Spurrell and Silvan Evans, with every dictionary to read in full in the library.",
+     "Erthygl newydd: casglwyr geiriau’r Gymraeg, o eiriadur cyntaf William Salesbury yn 1547 a Dictionarium Duplex John Davies i Y Gymraeg yn ei Disgleirdeb Thomas Jones yn 1688, Richards, Walters, Pughe, Spurrell a Silvan Evans, gyda phob geiriadur i’w ddarllen yn llawn yn y llyfrgell.",
+     "story-welsh-dictionaries.html"),
     ("2026-11-19", "Where the first Britons came from: the evidence of the ground and the story of Brutus", "O ble y daeth y Brythoniaid cyntaf: tystiolaeth y tir a stori Brutus",
      "A new long read: Welsh tradition holds that the Britons came from Troy by way of Gaul in the days of Brutus. Ancient DNA tells of farmers from Anatolia, the Beaker people from beyond the Black Sea and a great crossing from Gaul around 1000 BC, and British tin reached the Mediterranean in the age of Troy.",
      "Erthygl newydd: mae traddodiad Cymru yn dal i’r Brythoniaid ddod o Gaerdroea drwy Âl yn nyddiau Brutus. Mae DNA hynafol yn sôn am ffermwyr o Anatolia, pobl y Bicer o’r tu hwnt i’r Môr Du a chroesiad mawr o Âl tua 1000 CC, a chyrhaeddodd tun Prydain Fôr y Canoldir yn oes Caerdroea.",
