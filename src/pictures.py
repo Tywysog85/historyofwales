@@ -1002,3 +1002,8 @@ for _pid, (_file, _en, _cy, _credit) in _CWP.PHOTOS.items():
         EXTRA[_file] = (_by or "Unknown artist", _CWLIC[_lic][0], _CWLIC[_lic][1], _en, _cy)
     PAGE[f"person-{_pid}.html"] = "c:" + _file + "@50% 25%"
 PAGE["place-golden-grove.html"] = "c:" + _CWP.PHOTOS["richard-vaughan-carbery"][0] + "@50% 25%"
+
+import rowlandjones as _RJP  # Rowland Jones of Llŷn (src/rowlandjones.py): Llanbedrog church at the top of his page
+PAGE["person-rowland-jones.html"] = "c:" + _RJP.TOP + "@50% 45%"
+for _fig in _RJP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])

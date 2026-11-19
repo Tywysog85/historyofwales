@@ -38,6 +38,8 @@ import iron as _IRONPE
 ALL = ALL + _IRONPE.PEOPLE  # Richard Crawshay, John Hanbury (src/iron.py)
 import bluebooks as _BBPE
 ALL = ALL + _BBPE.PEOPLE  # Ieuan Gwynedd, Jane Williams (Ysgafell), R. J. Derfel (src/bluebooks.py)
+import rowlandjones as _RJPE
+ALL = ALL + _RJPE.PEOPLE  # Rowland Jones of Llŷn, scholar of the first language (src/rowlandjones.py)
 import civilwar as _CWPE
 ALL = ALL + _CWPE.PEOPLE  # Laugharne, Poyer, Sir John Owen, Worcester, Archbishop Williams, Carbery (src/civilwar.py)
 import ww2 as _WW2PE

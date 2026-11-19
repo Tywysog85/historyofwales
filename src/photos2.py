@@ -554,3 +554,4 @@ PERSON_PHOTOS_MORE.update({
 # The Civil War in Wales (src/civilwar.py), 19 November 2026
 from civilwar import PHOTOS as _CWPH  # noqa: E402
 PERSON_PHOTOS_MORE.update(_CWPH)
+PERSON_PHOTOS_MORE['rowland-jones'] = ('Llanbedrog - Church of St Pedrog Grade II*, Llanbedrog, Gwynedd 01.jpg', 'The church of St Pedrog at Llanbedrog in Llŷn, the parish of Bachellyn, where Rowland Jones grew up (there is no portrait of him)', 'Eglwys Sant Pedrog yn Llanbedrog yn Llŷn, plwyf Bachellyn, lle magwyd Rowland Jones (nid oes llun ohono)', 'Llywelyn2000, CC BY-SA 4.0')

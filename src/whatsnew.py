@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Rowland Jones of Llŷn", "Rowland Jones o Lŷn",
+     "A new page on Rowland Jones (1722–1774), the lawyer from Llŷn who held that Welsh comes down from the first language of mankind, through Gomer, grandson of Noah, with his five books on language, from The Origin of Language and Nations (1764) to The Io-Triads (1773).",
+     "Tudalen newydd am Rowland Jones (1722–1774), y cyfreithiwr o Lŷn a ddaliai fod y Gymraeg yn disgyn o iaith gyntaf dynolryw, drwy Gomer, ŵyr Noa, gyda’i bum llyfr ar iaith, o The Origin of Language and Nations (1764) hyd The Io-Triads (1773).",
+     "person-rowland-jones.html"),
     ("2026-11-19", "Aberdyfi, Branwen and Powis Castle, told at length", "Aberdyfi, Branwen a Chastell Powys, yn llawn",
      "Three pages that readers find through Google are now full five-minute reads: the council at Aberdyfi, with the winter march of 1215 and who was given what; Branwen, with the cauldron of rebirth, the forest on the sea and the seven who came home; and Powis Castle, with Owain Cyfeiliog’s Hirlas and the abbey of Strata Marcella.",
      "Mae tair tudalen y mae darllenwyr yn eu cael drwy Google bellach yn ddarlleniad llawn o bum munud: y cyngor yn Aberdyfi, gydag ymgyrch gaeaf 1215 a phwy a gafodd beth; Branwen, gyda Phair y Dadeni, y goedwig ar y môr a’r saith a ddaeth adref; a Chastell Powys, gyda Hirlas Owain Cyfeiliog ac abaty Ystrad Marchell.",
