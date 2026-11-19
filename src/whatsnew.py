@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The hill forts of Wales", "Bryngaerau Cymru",
+     "A new long read: the stone towns of Tre’r Ceiri, Garn Boduan and Garn Fadryn, Caer y Tŵr, Caer Drewyn and Pen y Gaer with its field of sharp stones, Caer Caradog above Cerrigydrudion, the great banks of Penycloddiau and Llanymynech, and the kings who went back up the hills after Rome, at Dinas Powys, Deganwy and Dinas Emrys.",
+     "Erthygl newydd: trefi cerrig Tre’r Ceiri, Garn Boduan a Garn Fadryn, Caer y Tŵr, Caer Drewyn a Phen y Gaer a’i maes o gerrig miniog, Caer Caradog uwchben Cerrigydrudion, cloddiau mawr Penycloddiau a Llanymynech, a’r brenhinoedd a aeth yn ôl i fyny’r bryniau wedi Rhufain, yn Ninas Powys, Degannwy a Dinas Emrys.",
+     "story-hillforts.html"),
     ("2026-11-19", "Welsh people who changed the world", "Cymry a newidiodd y byd",
      "A new long read: the equals sign and π, the family of languages, Richard Price the Apostle of Freedom, the Bible Society born of a plea from Bala, Robert Owen’s nursery schools, the first fuel cell, natural selection, the healers, the NHS, airborne radar and the packets that carry the internet.",
      "Erthygl newydd: yr arwydd hafal a π, teulu’r ieithoedd, Richard Price Apostol Rhyddid, y Feibl Gymdeithas a anwyd o ble o’r Bala, ysgolion meithrin Robert Owen, y gell danwydd gyntaf, detholiad naturiol, yr iachawyr, y Gwasanaeth Iechyd, radar yn yr awyr a’r pecynnau sy’n cario’r rhyngrwyd.",

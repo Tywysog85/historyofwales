@@ -1113,6 +1113,8 @@ from peace import CITES as _PEACEC  # noqa: E402  (The voice of Wales for peace,
 S.update(_PEACEC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
 S.update(_LTRSC)
+from hillforts import CITES as _HFC  # noqa: E402  (The hill forts of Wales, src/hillforts.py)
+S.update(_HFC)
 from blackox import CITES as _BOXC  # noqa: E402  (The Black Ox Bank, src/blackox.py)
 S.update(_BOXC)
 from drovers import CITES as _DROVC  # noqa: E402  (The drovers, src/drovers.py)
