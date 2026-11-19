@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Ieuan Gwynedd, Jane Williams and R. J. Derfel", "Ieuan Gwynedd, Jane Williams ac R. J. Derfel",
+     "New pages for three people who answered the Blue Books of 1847: Ieuan Gwynedd, the minister from Dolgellau who answered them fact by fact and founded Y Gymraes; Jane Williams (Ysgafell), who wrote Artegall, a history of Wales and the life of Betsi Cadwaladr; and R. J. Derfel, the poet who named them Brad y Llyfrau Gleision.",
+     "Tudalennau newydd i dri a atebodd Lyfrau Gleision 1847: Ieuan Gwynedd, y gweinidog o Ddolgellau a’u hatebodd ffaith wrth ffaith ac a sefydlodd Y Gymraes; Jane Williams (Ysgafell), a ysgrifennodd Artegall, hanes Cymru a bywyd Betsi Cadwaladr; ac R. J. Derfel, y bardd a’u henwodd yn Frad y Llyfrau Gleision.",
+     "person-ieuan-gwynedd.html"),
     ("2026-11-19", "The Civil War in Wales, 1642–1660", "Y Rhyfel Cartref yng Nghymru, 1642–1660",
      "A new section on the Civil War in Wales: four long reads, from the choice of 1642 and the sieges of Raglan, Conwy and Harlech to Poyer’s stand at Pembroke, St Fagans and the Puritan years, with new pages on Rowland Laugharne, John Poyer, Sir John Owen, the Marquess of Worcester, Archbishop John Williams, the Earl of Carbery and Golden Grove.",
      "Adran newydd ar y Rhyfel Cartref yng Nghymru: pedwar darlleniad hir, o ddewis 1642 a gwarchaeau Rhaglan, Conwy a Harlech i safiad Poyer ym Mhenfro, Sain Ffagan a’r blynyddoedd Piwritanaidd, gyda thudalennau newydd ar Rowland Laugharne, John Poyer, Syr John Owen, Ardalydd Caerwrangon, yr Archesgob John Williams, Iarll Carbery a’r Gelli Aur.",
