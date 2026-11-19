@@ -14,7 +14,7 @@
   var DAY_CY = ["Dydd Sul", "Dydd Llun", "Dydd Mawrth", "Dydd Mercher", "Dydd Iau", "Dydd Gwener", "Dydd Sadwrn"];
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  function bi(en, cy, tag) { tag = tag || "span"; return "<" + tag + ' class="l-en" lang="en">' + en + "</" + tag + "><" + tag + ' class="l-cy" lang="cy">' + cy + "</" + tag + ">"; }
+  function bi(en, cy, tag) { tag = tag || "span"; return "<" + tag + ' class="l-en" lang="en">' + en + "</" + tag + "> <" + tag + ' class="l-cy" lang="cy">' + cy + "</" + tag + ">"; }
   function slug(w) { return w.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
 
   /* ---------- sound: a real recording if there is one, otherwise the device's voice ---------- */

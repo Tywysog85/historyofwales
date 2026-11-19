@@ -630,8 +630,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     }
     var pic = (shown.filter(function (r) { return r[9] && r[9].slice(0, 2) !== "i:"; })[0] || [])[9];  // the first real picture, or none
     $("#today-box").innerHTML = '<div class="otd-head">' + (pic ? '<img class="otd-bg" src="' + esc(pic) + '" alt="" decoding="async">' : "") +
-      '<p class="otd-date"><span class="d">' + +day.slice(3) + '</span> <span class="m">' + T(MONTHS_EN[m], MONTHS_CY[m]) + '</span> <span class="lab">' +
-      (isToday ? T("Today", "Heddiw") : '<button type="button" class="otd-back" data-otd="today">' + T("Back to today", "Yn ôl i heddiw") + "</button>") + "</span></p>" +
+      '<p class="otd-date"><span class="lab">' +
+      (isToday ? T("Today", "Heddiw") + '<span class="vh">, </span>' : '<button type="button" class="otd-back" data-otd="today">' + T("Back to today", "Yn ôl i heddiw") + "</button> ") + '</span><span class="d">' + +day.slice(3) + '</span> <span class="m">' + T(MONTHS_EN[m], MONTHS_CY[m]) + "</span></p>" +
       '<span class="otd-nav"><button type="button" data-otd="-1" aria-label="' + T("Day before", "Y diwrnod cynt") + '">‹</button><button type="button" data-otd="1" aria-label="' + T("Next day", "Y diwrnod nesaf") + '">›</button></span></div>' +
       '<div class="otd-week" role="group" aria-label="' + T("Choose a day", "Dewiswch ddiwrnod") + '">' + week + "</div>" +
       '<div class="otd-body" aria-live="polite">' + (hit.length ? "" : '<p class="otd-near">' + T("Nothing we know of happened on exactly this day. Here are the nearest dates.", "Ni wyddom am ddim a ddigwyddodd ar union y diwrnod hwn. Dyma’r dyddiadau agosaf.") + "</p>") +
@@ -647,7 +647,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var l = D.EVL && D.EVL[k]; if (!l) return "";
     var src = keys && D.SRCN ? [0, 1].map(function (n) { return keys.split("+").map(function (x) { return (D.SRCN[x] || [])[n] || ""; }).join("; "); }) : null;
     if (!src) return '<span class="evi" data-k="' + k + '"><span class="vh"> (</span>' + esc(T(l[0], l[1])) + '<span class="vh">)</span></span>';
-    return '<span class="evi" data-k="' + k + '"><span class="vh"> (</span>' + esc(T(l[0], l[1])) + '<span class="vh">:</span></span><span class="evi-src"><span aria-hidden="true">· </span>' + esc(T(src[0], src[1])) + '<span class="vh">)</span></span>';
+    return '<span class="evi" data-k="' + k + '"><span class="vh"> (</span>' + esc(T(l[0], l[1])) + '<span class="vh">: </span></span><span class="evi-src">' + esc(T(src[0], src[1])) + '<span class="vh">)</span></span>';
   }
 
   /* ---------- Timeline ---------- */
@@ -1085,7 +1085,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       }).join("") + "</div>";
     }).join("");
     out.innerHTML = html || '<p style="color:var(--muted)">' + T("Type a Welsh place name above.", "Teipiwch enw lle uchod.") + "</p>";
-    $("#dec-samples").innerHTML = '<span class="eyebrow" style="align-self:center;margin-right:.25rem">' + T("Try", "Rhowch gynnig ar") + "</span>" + P.samples.map(function (s) { return '<button type="button" data-s="' + esc(s) + '">' + esc(s) + "</button>"; }).join("");
+    $("#dec-samples").innerHTML = '<span class="eyebrow" style="align-self:center;margin-right:.25rem">' + T("Try one:", "Rhowch gynnig ar un:") + "</span>" + P.samples.map(function (s) { return '<button type="button" data-s="' + esc(s) + '">' + esc(s) + "</button>"; }).join("");
   }
   document.addEventListener("pn:ready", renderDecoder);
   $("#dec-in").addEventListener("input", renderDecoder);
@@ -1117,7 +1117,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   function renderWords() {
     var play = canSpeak || D.AUDIO && D.AUDIO.length;
     $("#words").innerHTML = WORDS_TODAY.map(function (i) { var w = D.WORDS[i];
-      return "<li><b>" + esc(w[0]) + '</b><span class="say"><span class="g">' + w[1].split(" ").map(function (x) { return "<i>" + esc(x) + "</i>"; }).join(" ") + "</span>" + (play ? '<button type="button" class="play" data-w="' + i + '" aria-label="' + T("Hear ", "Clywed ") + esc(w[0]) + '">▶</button>' : "") + "</span><span>" + esc(T(w[2], w[3])) + "</span></li>";
+      return '<li><b lang="cy">' + esc(w[0]) + '</b><span class="say"><span class="g">' + w[1].split(" ").map(function (x) { return "<i>" + esc(x) + "</i>"; }).join(" ") + "</span>" + (play ? '<button type="button" class="play" data-w="' + i + '" aria-label="' + T("Hear ", "Clywed ") + esc(w[0]) + '">▶</button>' : "") + "</span><span>" + esc(T(w[2], w[3])) + "</span></li>";
     }).join("");
   }
   $("#words").addEventListener("click", function (ev) { var b = ev.target.closest(".play"); if (b) sayWord(D.WORDS[+b.dataset.w]); });
