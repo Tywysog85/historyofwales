@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Wales at War, 1939–1945", "Cymru yn y Rhyfel, 1939–1945",
+     "Two new long reads on the Second World War in Wales: the evacuees, the Land Army, the Bevin Boys, the Italian chapel at Henllan and the Welsh regiments from Gold Beach and Brussels to Kohima; and the Blitz on Wales, from the Llanreath oil fire at Pembroke Dock to Cardiff’s worst night and the Three Nights in Swansea.",
+     "Dau ddarlleniad hir newydd am yr Ail Ryfel Byd yng Nghymru: y faciwîs, Byddin y Tir, Bechgyn Bevin, capel yr Eidalwyr yn Henllan a chatrodau Cymru o Draeth Gold a Brwsel i Kohima; a Blits Cymru, o dân olew Llanreath yn Noc Penfro i noson waethaf Caerdydd a’r Tair Noson yn Abertawe.",
+     "story-wales-at-war.html"),
     ("2026-11-19", "Iron and tinplate", "Haearn a thunplat",
      "A new long read on Welsh iron and tinplate: Hanbury’s rolling mill and the first tinplate at Pontypool, the four great works of Merthyr, Trevithick’s first railway journey, the Rising of 1831 and Dic Penderyn, Dowlais steel and Tinopolis, and the McKinley tariff of 1890. With new pages on Richard Crawshay, John Hanbury, Cyfarthfa Castle, the Dowlais ironworks and the Kidwelly tinplate works.",
      "Darlleniad hir newydd am haearn a thunplat Cymru: melin rolio Hanbury a’r tunplat cyntaf ym Mhont-y-pŵl, pedwar gwaith mawr Merthyr, taith reilffordd gyntaf Trevithick, Gwrthryfel 1831 a Dic Penderyn, dur Dowlais a Thre’r Sosban, a thariff McKinley 1890. Gyda thudalennau newydd ar Richard Crawshay, John Hanbury, Castell Cyfarthfa, gwaith haearn Dowlais a gwaith tunplat Cydweli.",
