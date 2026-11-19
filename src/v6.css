@@ -1351,3 +1351,14 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 /* the big "Read it in full" button in the title block of a page that tells of a book in the library (Ifan, 19 Nov 2026) */
 .era-hero .rf-top { margin: 1.2rem 0 .4rem }
 .rf-top .btn { font-size: 1.05rem; padding: .8rem 1.3rem; max-width: 100%; white-space: normal; text-align: left; border-radius: 1.4rem }
+
+/* "Read his poems" on a poet's page (src/poet_poems.py) */
+.poet-poems { clear: both; background: var(--card); border: 1px solid var(--line); border-radius: var(--r); padding: 1.2rem 1.35rem 1.3rem; margin: 1.4rem 0 1.8rem }
+.poet-poems h2 { margin: 0 0 .35rem; font-size: 1.45rem }
+.poet-poems h3 { margin: 1.1rem 0 .4rem; font-size: 1.05rem }
+.poet-poems .pp-intro { margin: 0 0 .6rem; opacity: .85 }
+.poet-poems .l-links { margin: .4rem 0 .2rem }
+.pp-every { font-size: .85rem; font-weight: 500; margin-left: .4rem; white-space: nowrap }
+.pp-list { columns: 2 17rem; column-gap: 2rem; margin: 0; padding-left: 1.6rem }
+.pp-list li { break-inside: avoid; padding: .18rem 0 }
+.pp-more summary { cursor: pointer; font-weight: 600; margin: .5rem 0 .3rem; padding: .3rem 0 }

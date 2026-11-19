@@ -125,6 +125,7 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Ifan: every text page needs the guide, the whole original and an English translation. Put the original in `src/poems_full/<id>.cy` and the English in `<id>.en` (one line per line, a blank line between verses), then add a line to `WORKS` in `src/welshtexts_full.py`. The text goes at the end of the page, under "The whole poem". `mine=True` marks English that is my own, used where nothing was printed before 1925.
 - When both files have the same number of verses, `poembox.full()` sets each verse beside its English. Scans are fetched on Ifan's Mini-PC through Remote Control while Actions is off. `tools/poems/clean_skene.py` gives a rough clean of Skene's OCR.
 - Poets of the Princes pages: put my English in `src/poems_en/<id>.en`, exactly one line per Welsh line, blank lines between groups; `welshtexts.py` rebuilds the `gg-<id>` box and marks it "English translation my own". Latin works set `"lang": "la"` in the `.json`.
+- A poet's page shows "Read his poems" near the top (`src/poet_poems.py`, Ifan 19 Nov 2026): add the poet's slug to `POETS` with the `WT.POEMS`/`WT.GROUPS` list(s) that hold his poems (a word from the English title picks him out of a shared list) and any library book or chapters.
 
 ---
 
@@ -448,7 +449,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Joining places up, and Welsh dates (17 November 2026): lines 1343–1348
 - A page for every battle (17 November 2026): lines 1349–1359
 - Browse everything, A to Z (17 November 2026): lines 1360–1367
-- Phones: a bar along the bottom and a shorter Menu (17 November 2026): lines 1368–1373
+- Phones: a bar along the bottom and a shorter Menu (17 November 2026): lines 1368–1373 (since 19 Nov every Menu group starts open on phones too; the `mg-keep` folding was removed)
 - A smarter page not found (17 November 2026): lines 1374–1380
 - The third site audit: On this day, in-page links, a lighter dragon and books page (17 November 2026): lines 1381–1389
 - The library: the old books in full, Welsh beside English (17 November 2026): lines 1390–1405
