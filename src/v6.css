@@ -423,6 +423,7 @@ html.menu-open { overflow: hidden }
 .prose table.kv th, .prose table.kv td { text-align: left; vertical-align: top; padding: .6rem .8rem .6rem 0; border-bottom: 1px solid rgba(255,255,255,.14) }
 .prose table.kv th { width: 42%; font-weight: 600; color: #9aa0ad }
 .prose table.kv td { color: var(--ink) }
+.prose table.kv .cite-w, .prose table.kv .cite { white-space: normal }  /* long source names wrap inside a table on phones, never push the page sideways */
 .behind { margin-top: 2.5rem; background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--c); border-radius: 0 16px 16px 0; padding: 1.4rem 1.6rem; display: grid; gap: .7rem }
 .behind .eyebrow { color: var(--c) }
 .behind p:last-child { color: #d0d3da; line-height: 1.7 }

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Welsh people who changed the world", "Cymry a newidiodd y byd",
+     "A new long read: the equals sign and π, the family of languages, Richard Price the Apostle of Freedom, the Bible Society born of a plea from Bala, Robert Owen’s nursery schools, the first fuel cell, natural selection, the healers, the NHS, airborne radar and the packets that carry the internet.",
+     "Erthygl newydd: yr arwydd hafal a π, teulu’r ieithoedd, Richard Price Apostol Rhyddid, y Feibl Gymdeithas a anwyd o ble o’r Bala, ysgolion meithrin Robert Owen, y gell danwydd gyntaf, detholiad naturiol, yr iachawyr, y Gwasanaeth Iechyd, radar yn yr awyr a’r pecynnau sy’n cario’r rhyngrwyd.",
+     "story-changed-the-world.html"),
     ("2026-11-19", "The voice of Wales for peace, 1848–1938", "Llais Cymru dros heddwch, 1848–1938",
      "A new long read: Henry Richard of Tregaron, the Apostle of Peace; the world’s first department of international politics at Aberystwyth; the children’s Message of Peace and Goodwill; the 390,296 women who signed for peace; and the Temple of Peace, opened by a mother from Dowlais.",
      "Erthygl newydd: Henry Richard o Dregaron, Apostol Heddwch; adran gwleidyddiaeth ryngwladol gyntaf y byd yn Aberystwyth; Neges Heddwch ac Ewyllys Da y plant; y 390,296 o fenywod a lofnododd dros heddwch; a’r Deml Heddwch, a agorwyd gan fam o Ddowlais.",
