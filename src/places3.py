@@ -1843,6 +1843,18 @@ PEOPLE["vyrnwy"] = []
 PEOPLE["elan"] = ["james-mansergh"]
 PEOPLE["cofiwch-dryweryn"] = ["meic-stephens"]
 PEOPLE["celyn"] = PEOPLE.get("celyn", []) + ["meic-stephens"]
+# Wool, flannel and the looms of Wales (src/wool.py): the National Wool Museum and the Newtown Textile Museum
+import wool as _WOOLPL
+NEW += [P(*_p) for _p in _WOOLPL.PLACES]
+_WOOL_LINK = ("story-wool-and-the-looms.html", "Wool, flannel and the looms of Wales: from the border markets to mail order",
+              "Gwlân, gwlanen a gwyddiau Cymru: o farchnadoedd y ffin i archebu drwy’r post")
+LINKS["wool-museum"] = [_WOOL_LINK, ("event-the-mills-of-the-west.html", "The mills of the west, 1890s", "Melinau’r gorllewin, y 1890au"),
+                        ("event-the-national-wool-museum-is-founded.html", "The National Wool Museum is founded, 1976", "Sefydlu Amgueddfa Wlân Cymru, 1976")]
+LINKS["newtown-textile-museum"] = [_WOOL_LINK, ("town-newtown.html", "Newtown", "Y Drenewydd"),
+                                   ("event-mail-order-is-born.html", "Mail order is born", "Geni archebu drwy’r post"),
+                                   ("event-the-llanidloes-rising.html", "The Llanidloes rising, 1839", "Gwrthryfel Llanidloes, 1839")]
+PEOPLE["wool-museum"] = ["j-geraint-jenkins"]
+PEOPLE["newtown-textile-museum"] = ["pryce-pryce-jones", "robert-owen"]
 
 # The Welsh longhouse (src/longhouse.py): Cilewent and Hendre'r-ywydd Uchaf stand at St Fagans
 LINKS["stfagans"] = [("story-welsh-longhouse.html", "The Welsh longhouse: people and cattle under one roof", "Y tŷ hir: pobl a gwartheg dan yr un to")] + LINKS.get("stfagans", [])

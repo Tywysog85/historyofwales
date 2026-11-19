@@ -732,6 +732,9 @@ EVENTS = sorted(EVENTS + _CUE, key=lambda ev: ev[1])
 # ---------- Water and the drowned valleys (src/drowned.py): Llanwddyn 1888, the Elan Valley water 1904 ----------
 from drowned import EVENTS as _DRVE
 EVENTS = sorted(EVENTS + _DRVE, key=lambda ev: ev[1])
+# ---------- Wool, flannel and the looms of Wales (src/wool.py): Llanidloes 1839, the mills of the west, the Wool Museum 1976 ----------
+from wool import EVENTS as _WOOLE
+EVENTS = sorted(EVENTS + _WOOLE, key=lambda ev: ev[1])
 
 # ---------- The Druids (src/druids.py) ----------
 from druids import EVENTS as _DRE

@@ -30,6 +30,8 @@ import copper as _CUP
 ALL = ALL + _CUP.PEOPLE  # Jonathan Roose and John Henry Vivian (src/copper.py)
 import drowned as _DRVPE
 ALL = ALL + _DRVPE.PEOPLE  # James Mansergh and Meic Stephens (src/drowned.py)
+import wool as _WOOLPE
+ALL = ALL + _WOOLPE.PEOPLE  # J. Geraint Jenkins (src/wool.py)
 import figures as _FIG
 ALL = ALL + _FIG.PEOPLE  # major figures found missing in the November 2026 audit (src/figures.py)
 import saintpages as _SPG
