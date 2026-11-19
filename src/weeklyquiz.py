@@ -142,7 +142,7 @@ def q_year(P, r, rng):
             break
     xs = sorted([y] + wrong)
     return dict(k="year", tw=[_date(r[0], None, False), _date(r[0], None, True)], h=["In which year did this happen?", "Ym mha flwyddyn y digwyddodd hyn?"],
-                t=[_blank(r[3]), _blank(r[4])], c=[_blank(r[5]), _blank(r[6])], o=[[str(x), str(x)] for x in xs], a=xs.index(y),
+                t=[_blank(r[3]), _blank(r[4])], c=[_blank(r[5]), _blank(r[6])], o=[[f"AD {x}", str(x)] for x in xs], a=xs.index(y),
                 x=[f"{_date(r[0], y, False)}. {r[5]}", f"{_date(r[0], y, True)}. {r[6]}"], l=r[7], p=P.page_pic(r))
 
 

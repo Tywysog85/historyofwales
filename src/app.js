@@ -25,7 +25,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var y = e[E_Y], c = e[E_C] ? "c. " : "", end = e[E_END] ? "–" + e[E_END] : "";
     if (y < 0) return c + fmt(y) + " " + T("BC", "CC");
     if (y < 1000) return T(c + "AD " + y, c + y + " OC");  // "AD 560" (Ifan, 19 Nov 2026); Welsh keeps "560 OC"
-    return c + y + end;
+    return T(c + "AD " + y + end, c + y + end);  // "AD 1282" too (Ifan, 19 Nov 2026); Welsh writes 1282 plain
   }
   var reduce = window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches;
   /* A slow connection (Ifan, 13 Nov 2026: "slow phones just show a picture of the dragon"): the 3D scene (about 2.7 MB) is not
@@ -775,7 +775,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   }
   function showYear(e) {
     var to = e[E_Y], from = shownYear, el = $("#dial-yr"), st = null;
-    function paint(v) { var neg = v < 0, a = Math.round(Math.abs(v)); el.innerHTML = (e[E_C] ? '<small style="margin:0 .1em 0 0">c. </small>' : "") + (!neg && a < 1000 && lang !== "cy" ? "<small>AD </small>" : "") + fmt(a) + (neg ? "<small> " + T("BC", "CC") + "</small>" : (a < 1000 && lang === "cy" ? "<small> OC</small>" : "")); }  // real spaces, so it reads "c. 230,000 BC" aloud
+    function paint(v) { var neg = v < 0, a = Math.round(Math.abs(v)); el.innerHTML = (e[E_C] ? '<small style="margin:0 .1em 0 0">c. </small>' : "") + (!neg && lang !== "cy" ? "<small>AD </small>" : "") + fmt(a) + (neg ? "<small> " + T("BC", "CC") + "</small>" : (a < 1000 && lang === "cy" ? "<small> OC</small>" : "")); }  // real spaces, so it reads "c. 230,000 BC" aloud
     if (yrAnim) cancelAnimationFrame(yrAnim);
     if (reduce || from === to) { shownYear = to; paint(to); return; }
     function f(ts) { if (!st) st = ts; var p = Math.min(1, (ts - st) / 550), k = 1 - Math.pow(1 - p, 3); var v = from + (to - from) * k; shownYear = v; paint(v); if (p < 1) yrAnim = requestAnimationFrame(f); else { shownYear = to; paint(to); } }
