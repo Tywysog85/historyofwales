@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Wales at War, 1939–1945", "Cymru yn y Rhyfel, 1939–1945",
+     "Two new long reads on the Second World War in Wales: the evacuees, the Land Army, the Bevin Boys, the Italian chapel at Henllan and the Welsh regiments from Gold Beach and Brussels to Kohima; and the Blitz on Wales, from the Llanreath oil fire at Pembroke Dock to Cardiff’s worst night and the Three Nights in Swansea.",
+     "Dau ddarlleniad hir newydd am yr Ail Ryfel Byd yng Nghymru: y faciwîs, Byddin y Tir, Bechgyn Bevin, capel yr Eidalwyr yn Henllan a chatrodau Cymru o Draeth Gold a Brwsel i Kohima; a Blits Cymru, o dân olew Llanreath yn Noc Penfro i noson waethaf Caerdydd a’r Tair Noson yn Abertawe.",
+     "story-wales-at-war.html"),
     ("2026-11-19", "More coins found in Wales, and more inscribed stones", "Rhagor o ddarnau arian a gafwyd yng Nghymru, a rhagor o gerrig arysgrifedig",
      "Eleven more coins on the coins long read, each with its markings read: CATTI’s gold, Constantine from Powys, Gratian and Theodosius from Macsen’s story, a Coenwulf penny, Simond of Rhuddlan, Mary I’s ‘rose without a thorn’ and the plume coins of the King’s Mint at Aberystwyth; and six more stones pictured in the inscribed stones gallery, among them Cantiori of Penmachno and Llanfaglan.",
      "Un ar ddeg o ddarnau arian eraill yn y darlleniad hir ar ddarnau arian, a’u marciau wedi’u darllen: aur CATTI, Cystennin o Bowys, Gratian a Theodosius o hanes Macsen, ceiniog Coenwulf, Simond o Ruddlan, ‘rhosyn heb ddraen’ Mari I a darnau’r plu o Fathdy’r Brenin yn Aberystwyth; a chwe charreg arall â llun yn oriel y cerrig arysgrifedig, yn eu plith Cantiori Penmachno a Llanfaglan.",

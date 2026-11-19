@@ -51,6 +51,8 @@ CY_NAMES = {
     "story-copperopolis": "copperopolis",
     "story-drowned-valleys": "y-cymoedd-boddedig",
     "story-wool-and-the-looms": "gwlan-gwlanen-a-r-gwyddiau",
+    "story-wales-at-war": "cymru-yn-y-rhyfel",
+    "story-blitz-on-wales": "blits-cymru",
     "story-lost-letters": "llythrennau-coll-y-gymraeg",
     "story-coins": "hen-ddarnau-arian",
     "story-rebecca-riots": "helyntion-beca",
