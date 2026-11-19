@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Law and union: the Laws in Wales Acts", "Cyfraith ac uno: y Deddfau Uno",
+     "A new long read on the law of Wales, from six hundred years of Cyfraith Hywel and the Statute of Rhuddlan to the two Acts of 1536 and 1543 that drew the thirteen shires, gave Wales its members of Parliament and its own Great Sessions, and the Welsh Bible that followed. With Sir John Price, the first Welsh book, and a before-and-after map of the Principality, the March and the thirteen shires.",
+     "Darlleniad hir newydd ar gyfraith Cymru, o chwe chan mlynedd o Gyfraith Hywel a Statud Rhuddlan i’r ddwy Ddeddf yn 1536 a 1543 a luniodd y tair sir ar ddeg, a roddodd i Gymru ei haelodau seneddol a’i Sesiwn Fawr ei hun, a’r Beibl Cymraeg a ddaeth wedyn. Gyda Syr John Prys, y llyfr Cymraeg cyntaf, a map cyn ac wedi o’r Dywysogaeth, y Mers a’r tair sir ar ddeg.",
+     "story-laws-in-wales-acts.html"),
     ("2026-11-19", "Wales at War, 1939–1945", "Cymru yn y Rhyfel, 1939–1945",
      "Two new long reads on the Second World War in Wales: the evacuees, the Land Army, the Bevin Boys, the Italian chapel at Henllan and the Welsh regiments from Gold Beach and Brussels to Kohima; and the Blitz on Wales, from the Llanreath oil fire at Pembroke Dock to Cardiff’s worst night and the Three Nights in Swansea.",
      "Dau ddarlleniad hir newydd am yr Ail Ryfel Byd yng Nghymru: y faciwîs, Byddin y Tir, Bechgyn Bevin, capel yr Eidalwyr yn Henllan a chatrodau Cymru o Draeth Gold a Brwsel i Kohima; a Blits Cymru, o dân olew Llanreath yn Noc Penfro i noson waethaf Caerdydd a’r Tair Noson yn Abertawe.",

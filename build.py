@@ -117,6 +117,8 @@ import ww2 as WW2  # noqa: E402  (Wales at War and The Blitz on Wales: their rea
 REF.REFS.update(WW2.REFS)
 import iron as IRON  # noqa: E402  (Iron and tinplate: its reading list)
 REF.REFS.update(IRON.REFS)
+import lawsacts as LWA  # noqa: E402  (Law and union: the Laws in Wales Acts, its reading list and its map)
+REF.REFS.update(LWA.REFS)
 import letters as LTRS  # noqa: E402  (The lost letters of Welsh: its reading list)
 REF.REFS.update(LTRS.REFS)
 import rebecca as RBC  # noqa: E402  (Rebecca’s Roads: its reading list)
@@ -1925,7 +1927,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "topic-faith"]),
     ("princes", "Princes, castles and Owain Glyndŵr", "Tywysogion, cestyll ac Owain Glyndŵr", ["era-medieval", "era-glyndwr", "castles", "glyndwr", "longbow", "battles", "battle-*", "documents", "topic-war", "nest", "rhys", "croes-naid"]),
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
-    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead"]),
+    ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "blitz-on-wales", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "lost-letters", "welsh-not", "welsh-revival", "place-names-2026", "welsh-names-return", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
@@ -2275,6 +2277,8 @@ def story_page(x, i):
         x["figs"].update(LEY.figs(geo))
     if x["id"] == "merthyr-rising":  # the map of the iron town of 1831 goes at '!! map' (src/merthyr.py)
         x["figs"]["map"] = MR.merthyr_map(pin_parts, e, bi)
+    if x["id"] == "laws-in-wales-acts":  # the before-and-after map of the Principality, the March and the thirteen shires (src/lawsacts.py)
+        x["figs"] = dict(x["figs"], maps=LWA.maps(bi, e))
     if x["id"] == "eisteddfod":  # the map and the year-by-year table of the National's homes (src/eisteddfod.py)
         x["figs"].update(EIS.figs(pin_map, bi, e))
     if x["id"] == "welsh-revival":  # the census chart goes at '!! chart' in the text (revival_chart())
@@ -3869,6 +3873,7 @@ def wales_in_10_page():
 
 style += read("wales10.css")
 style += read("thennow.css")  # then and now sliders (src/thennow.py)
+style += LWA.CSS  # the before-and-after map of the Laws in Wales Acts long read (src/lawsacts.py)
 
 
 # ---------- kings and princes (src/royal.py) ----------

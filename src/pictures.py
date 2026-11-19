@@ -891,6 +891,11 @@ for _pg, _k in (("person-richard-crawshay.html", "crawshay"), ("person-john-hanb
 for _fig in _IRONP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 
+import lawsacts as _LWAP  # Law and union: the Laws in Wales Acts (src/lawsacts.py)
+PAGE["story-laws-in-wales-acts.html"] = "c:" + _LWAP.TOP + "@50% 40%"
+for _fig in _LWAP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+
 # Every Welsh saint with a page (src/saintpages.py): a church or holy well of the saint, shown from Commons.
 import saintpages as _SPGP
 for _k, _v in _SPGP.PICS.items():
