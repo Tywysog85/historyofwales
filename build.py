@@ -127,10 +127,16 @@ import peace as PEACE  # noqa: E402  (The voice of Wales for peace: its reading 
 REF.REFS.update(PEACE.REFS)
 import sunstones as SUNS  # noqa: E402  (Built to the sun: its reading list)
 REF.REFS.update(SUNS.REFS)
+import againstrome as AGR  # noqa: E402  (Wales against Rome: its reading list)
+REF.REFS.update(AGR.REFS)
+import firstbritons as FBR  # noqa: E402  (Where the first Britons came from: its reading list)
+REF.REFS.update(FBR.REFS)
 import worldchangers as WCH  # noqa: E402  (Welsh people who changed the world: its reading list)
 REF.REFS.update(WCH.REFS)
 import letters as LTRS  # noqa: E402  (The lost letters of Welsh: its reading list)
 REF.REFS.update(LTRS.REFS)
+import crymychfort as CRYF  # noqa: E402  (The Roman fort near Crymych: its reading list)
+REF.REFS.update(CRYF.REFS)
 import hillforts as HFS  # noqa: E402  (The hill forts of Wales: its reading list)
 REF.REFS.update(HFS.REFS)
 import dustveil as DUSTV  # noqa: E402  (The dust veil and the Yellow Plague: its reading list)
@@ -1275,6 +1281,7 @@ def tale_page(t, i):
     full = LIB.FOR_PAGE.get(f'mabinogi-{t["id"]}.html')
     if full and full[1]:   # the whole tale, the Welsh beside Lady Charlotte Guest's English (src/library.py)
         links = f'<a class="btn solid" href="{LIB.ch_href(*full)}">{bi("Read the whole tale, the Welsh beside the English", "Darllen y chwedl gyfan, y Gymraeg wrth ochr y Saesneg")} →</a> ' + links.replace("btn solid", "btn")
+    links += "".join(f'<a class="btn" href="{h}">{bi(en, cy)} →</a> ' for h, en, cy in t.get("links", []))  # extra links on a tale (e.g. a long read)
     links += (f'<a class="btn" href="story-mabinogi.html">{bi("The books that kept the tales", "Y llyfrau a gadwodd y chwedlau")} →</a> '
               f'<a class="btn" href="mabinogion.html">{bi("All the tales", "Pob chwedl")} →</a>')
     body = (f'<section class="article"><div class="wrap narrow"><p class="byline"><span>{bi(grp[1], grp[2])}</span></p>'
@@ -1939,7 +1946,7 @@ def page_refs(path):
 # ---------- the Bookshelf (bookshelf.html): every work from every reading list, gathered and grouped ----------
 SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes; the first section to claim a work keeps it)
     ("start", "Start here: the whole story", "Dechrau yma: yr hanes cyfan", ["general", "wales-in-10"]),
-    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "caradog", "macsen", "hillforts"]),
+    ("britons", "The Britons and Rome", "Y Brythoniaid a Rhufain", ["era-ancient", "era-britons", "era-roman", "druids", "celts", "brutus", "first-britons", "caradog", "macsen", "hillforts", "wales-against-rome", "crymych-fort"]),
     ("kings", "Kings, kingdoms and the Old North", "Brenhinoedd, teyrnasoedd a’r Hen Ogledd", ["era-saints", "era-kings", "kings", "coins", "kings-*", "family-trees", "arthur", "arthur-circle", "hen-ogledd", "thirteen-treasures", "wilson-blackett", "unconquered"]),
     ("law", "The laws of Hywel Dda", "Cyfreithiau Hywel Dda", ["laws", "hywel", "topic-law"]),
     ("saints", "Saints, learning and faith", "Seintiau, dysg a ffydd", ["dust-veil", "christianity", "joseph", "lucius", "patrick", "saints", "saints-*", "learning", "brittany", "stones", "inscribed", "leys", "sun-stones", "topic-faith"]),

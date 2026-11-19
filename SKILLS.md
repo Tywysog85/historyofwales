@@ -102,6 +102,15 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Pictures: look in `src/photo_files.json` (local copies) with credits from `src/commons_credits.json` before going to Commons, which answers 429 from here.
 - Theories (Waun Mawn, Gors Fawr, Thom, star lines) go in clearly as theories, with who put them forward and who answered. Files: `src/sunstones.py`, `_en`, `_cy`.
 
+### A long read that answers Ifan's question with the evidence: Wales against Rome (19 November 2026)
+- For a "was it really so?" question, search `cites.S` notes first (Tacitus, Lloyd 1911, Cadw, Coflein, Heneb were all there); add only the few new sources (`rr-*` in `src/againstrome.py`) after a web search. End with an honest section (what goes against the idea) and a "What the evidence says" answer to each question.
+- Two threads writing linked long reads: each puts the other's `story-….html` in `links=` straight away; the build hides it until the other page exists.
+
+### A science long read that backs up a Welsh tradition: where the first Britons came from (19 November 2026)
+- Tell the tradition first in its own voice (Brutus, as on the Arthur pages), then each line of evidence in its own section with the paper's own numbers, then a "How the evidence fits the tradition" section that sets claim beside claim, ending with the one allowed line "Other historians may see it differently."
+- Papers: cite the journal DOI (`fb-*` in `src/firstbritons.py`), checked by web search of the abstract and the university's news page. Where the paper uses "Celtic", write "the language of the Britons".
+- Gutenberg, LacusCurtius and Fordham are blocked from the cloud: tell an old author's words in your own words with the chapter, and quote only what is already on the site or checked word for word.
+
 ### Google Search Console warnings (19 November 2026)
 - Never mark a past happening as schema.org `Event`, even nested in `about`: Google treats Events as things to attend and asks for startDate, organizer etc. Battle pages now use `about: Thing` plus `contentLocation` (src/battlepages.py).
 - To check the sitemap: pull every `<loc>` from the live sitemap-*.xml files and `curl -I` them with `xargs -P 16`; all should be 200. Do the same for the 301 targets in `_site/_redirects` (skip `:slug` lines).
@@ -462,3 +471,7 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - archive.org, Gutenberg and biography.wales are blocked from the cloud: Remote Control on the PC searched archive.org (`advancedsearch.php`), saved each scan's `_djvu.txt`/`_chocr.html.gz`, title pages, Commons photos with `credits.json` and the DWB text, and pushed them to the branch under `_research/<job>/` (one commit, deleted before merge).
 - ECCO scans (`bim_eighteenth-century_…`) read the long s as ſ (just make it s) but can lose lines on damaged pages; Google scans (`…goog`) keep every line but read ſ as f and have no chocr. `tools/library/make_rowland.py` lets the Google text lead (paragraphs from short lines), mends the long s with `make_english_books.Mender`, lets the ECCO scan vote only where the stretch is the same length (`strict_vote`), then tries the usual slips on unknown words (`fix_word`: ft→ct, fl→ss, rn→m …).
 - Pictures from the PC: make site copies with `pid()` and the two `thumbnail()` sizes, add lines to `src/photo_files.json` and `src/commons_credits.json` (keep `indent=0`, never re-sort `src/source_links.json`).
+### Fact-checking a news article the cloud cannot open (Crymych fort, 19 November 2026)
+- The Conversation, Nation.Cymru, the Irish Times and most news sites are refused from the cloud and by `web-fetch` helpers. `WebSearch` (mode "extended") still returns the key sentences; grep `src/` for the article's URL too, as an earlier thread may have cited it with its facts in the note.
+- The Mabinogion full text in `src/library_texts/mabinogion.json` is the quickest way to quote Guest's exact words.
+- Tale guide pages (`mabinogi-*.html`) now take `links=[(href, en, cy)]` in their `T(...)` entry for extra buttons, like legend pages.

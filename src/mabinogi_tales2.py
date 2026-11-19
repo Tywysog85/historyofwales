@@ -101,7 +101,7 @@ TALES = [
    ]),
 
  T(id="macsen", group="native", n=("A native tale", "Chwedl frodorol"), cy="Breuddwyd Macsen Wledig", en="The Dream of Macsen Wledig",
-   legend="legend-macsen.html", era="roman", pic="place-segontium", figs=[FIG_WHITE_MACSEN],
+   legend="legend-macsen.html", era="roman", links=[("story-crymych-fort.html", "The Roman fort near Crymych and Macsen’s camp", "Y gaer Rufeinig ger Crymych a gwersyll Macsen")], pic="place-segontium", figs=[FIG_WHITE_MACSEN],
    sumEn="An emperor of Rome dreams of a maiden in a fort across the sea, finds her at Caernarfon, and builds her three strongholds and the roads between them. Wales has kept him as Macsen Wledig ever since.",
    sumCy="Mae ymerawdwr Rhufain yn breuddwydio am forwyn mewn caer dros y môr, yn ei chael yng Nghaernarfon, ac yn codi tair caer iddi a’r ffyrdd rhyngddynt. Mae Cymru wedi’i gadw fel Macsen Wledig byth er hynny.",
    pEn=["|| The tale | The Dream of Macsen Wledig",
@@ -125,6 +125,7 @@ TALES = [
         "Macsen gave Elen’s brothers his host, and they went out to win lands for themselves. They fought for years, and Cynan chose to stay in the land they had won, and Gadeon went home to Britain. Cynan and his men made their home there, and that land was called Llydaw, Brittany, and its people kept the language of the Island of Britain. ‘And this dream is called the Dream of Macsen Wledig, emperor of Rome. And here it ends.’",
         "## The history behind the tale",
         "Magnus Maximus was a Roman general in Britain, perhaps from Spain, whom the army raised to emperor in 383. He crossed to Gaul with the soldiers of Britain, ruled the West from Trier for five years, and was killed in 388. Welsh tradition never forgot him: the kings of Powys and of other Welsh kingdoms counted him among their forefathers, and the Pillar of Eliseg near Llangollen names ‘Maximus’ in its pedigree. Caernarfon really was a Roman fort, Segontium, and in 1283 Edward I, it is said, reburied a body found there that was believed to be Macsen himself. Breton tradition remembers Cynan Meiriadog as the founder of the Bretons, and the roads called Sarn Helen still cross Wales from north to south.",
+        "The Dream also tells how the emperor went hunting from Carmarthen and pitched his tent on top of Frenni Fawr, a place called Cadair Facsen ever since. In 2024 a Roman fort was found beside Crymych, a short ride from that summit, with coins of Macsen’s own years.[[cite:cf-merrony]]",
         "> And for that reason the roads are called the roads of Elen of the Hosts. | The Dream of Macsen Wledig"],
    pCy=["|| Y chwedl | Breuddwyd Macsen Wledig",
         "|| Ei phobl | Macsen Wledig, ymerawdwr Rhufain; Elen Luyddog; ei thad Eudaf; ei brodyr Cynan a Gadeon",
@@ -147,6 +148,7 @@ TALES = [
         "Rhoddodd Macsen ei lu i frodyr Elen, ac aethant allan i ennill tiroedd iddynt eu hunain. Buont yn ymladd am flynyddoedd, a dewisodd Cynan aros yn y wlad a enillasant, ac aeth Gadeon adref i Brydain. Gwnaeth Cynan a’i wŷr eu cartref yno, a galwyd y wlad honno’n Llydaw, a chadwodd ei phobl iaith Ynys Prydain. ‘A gelwir y breuddwyd hwn yn Freuddwyd Macsen Wledig, ymerawdwr Rhufain. Ac yma y terfyna.’",
         "## Yr hanes y tu ôl i’r chwedl",
         "Cadfridog Rhufeinig ym Mhrydain oedd Magnus Maximus, o Sbaen efallai, a godwyd yn ymerawdwr gan y fyddin yn 383. Croesodd i Gâl gyda milwyr Prydain, rheoli’r Gorllewin o Trier am bum mlynedd, a’i ladd yn 388. Nid anghofiodd traddodiad Cymru ef byth: cyfrifai brenhinoedd Powys a theyrnasoedd eraill ef ymysg eu cyndadau, ac mae Piler Eliseg ger Llangollen yn enwi ‘Maximus’ yn ei achau. Caer Rufeinig oedd Caernarfon mewn gwirionedd, Segontium, ac yn 1283, meddir, ailgladdodd Edward I gorff a gafwyd yno y credid mai Macsen ei hun ydoedd. Mae traddodiad Llydaw yn cofio Cynan Meiriadog fel sylfaenydd y Llydawiaid, ac mae’r ffyrdd a elwir yn Sarn Helen yn croesi Cymru o’r gogledd i’r de o hyd.",
+        "Mae’r Breuddwyd hefyd yn adrodd sut yr aeth yr ymerawdwr i hela o Gaerfyrddin a chodi ei babell ar ben Frenni Fawr, lle a elwir yn Gadair Facsen byth er hynny. Yn 2024 cafwyd caer Rufeinig ger Crymych, daith fer o’r copa hwnnw, gyda darnau arian o flynyddoedd Macsen ei hun.[[cite:cf-merrony]]",
         "> Ac am hynny y gelwir hwy yn Ffyrdd Elen Luyddog. | Breuddwyd Macsen Wledig"],
    people=["macsen-wledig", "elen-luyddog", "cynan-meiriadog", "beli-mawr"],
    places=[
