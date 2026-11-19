@@ -466,3 +466,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 ### Checking Commons file names and sources when the cloud is blocked (19 November 2026)
 - From the cloud, `curl` to Commons gives 429 and archive.org, CELT and most journals are refused. A `web-fetch` helper can still read the Commons API (`list=search`, then `prop=imageinfo&iiprop=size|extmetadata`) and return exact file names, makers, licences and sizes; Commons files go in a long read's `FIGS` and are shown from `Special:FilePath`.
 - A `general-purpose` helper with web search checked the facts for the dust veil long read (`src/dustveil.py`) and caught three slips in the brief (Edix Hill not Edington, Ilopango now dated 431, the 536 glass is McCormick's). List such corrections in the module header.
+
+### Fact-checking a news article the cloud cannot open (Crymych fort, 19 November 2026)
+- The Conversation, Nation.Cymru, the Irish Times and most news sites are refused from the cloud and by `web-fetch` helpers. `WebSearch` (mode "extended") still returns the key sentences; grep `src/` for the article's URL too, as an earlier thread may have cited it with its facts in the note.
+- The Mabinogion full text in `src/library_texts/mabinogion.json` is the quickest way to quote Guest's exact words.
+- Tale guide pages (`mabinogi-*.html`) now take `links=[(href, en, cy)]` in their `T(...)` entry for extra buttons, like legend pages.

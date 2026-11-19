@@ -1119,6 +1119,8 @@ from firstbritons import CITES as _FBRC  # noqa: E402  (Where the first Britons 
 S.update(_FBRC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
 S.update(_LTRSC)
+from crymychfort import CITES as _CRYFC  # noqa: E402  (The Roman fort near Crymych, src/crymychfort.py)
+S.update(_CRYFC)
 from hillforts import CITES as _HFC  # noqa: E402  (The hill forts of Wales, src/hillforts.py)
 S.update(_HFC)
 from dustveil import CITES as _DUSTVC  # noqa: E402  (The dust veil and the Yellow Plague, src/dustveil.py)
