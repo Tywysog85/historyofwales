@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Aberdyfi, Branwen and Powis Castle, told at length", "Aberdyfi, Branwen a Chastell Powys, yn llawn",
+     "Three pages that readers find through Google are now full five-minute reads: the council at Aberdyfi, with the winter march of 1215 and who was given what; Branwen, with the cauldron of rebirth, the forest on the sea and the seven who came home; and Powis Castle, with Owain Cyfeiliog’s Hirlas and the abbey of Strata Marcella.",
+     "Mae tair tudalen y mae darllenwyr yn eu cael drwy Google bellach yn ddarlleniad llawn o bum munud: y cyngor yn Aberdyfi, gydag ymgyrch gaeaf 1215 a phwy a gafodd beth; Branwen, gyda Phair y Dadeni, y goedwig ar y môr a’r saith a ddaeth adref; a Chastell Powys, gyda Hirlas Owain Cyfeiliog ac abaty Ystrad Marchell.",
+     "event-the-council-at-aberdyfi.html"),
     ("2026-11-19", "Where the first Britons came from: the evidence of the ground and the story of Brutus", "O ble y daeth y Brythoniaid cyntaf: tystiolaeth y tir a stori Brutus",
      "A new long read: Welsh tradition holds that the Britons came from Troy by way of Gaul in the days of Brutus. Ancient DNA tells of farmers from Anatolia, the Beaker people from beyond the Black Sea and a great crossing from Gaul around 1000 BC, and British tin reached the Mediterranean in the age of Troy.",
      "Erthygl newydd: mae traddodiad Cymru yn dal i’r Brythoniaid ddod o Gaerdroea drwy Âl yn nyddiau Brutus. Mae DNA hynafol yn sôn am ffermwyr o Anatolia, pobl y Bicer o’r tu hwnt i’r Môr Du a chroesiad mawr o Âl tua 1000 CC, a chyrhaeddodd tun Prydain Fôr y Canoldir yn oes Caerdroea.",
