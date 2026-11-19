@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The lost letters of Welsh", "Llythrennau coll y Gymraeg",
+     "A new long read on how medieval Welsh was written: the Black Book’s ‘Y beteu ae gulich y glav’, with no dd and v for w, the joined ll and looped v of the scribes, the first printed alphabet of 1546, William Salesbury’s đ, and how William Morgan’s Bible of 1588 gave us the spelling we write today.",
+     "Darlleniad hir newydd am sut yr ysgrifennid y Gymraeg ganol: ‘Y beteu ae gulich y glav’ y Llyfr Du, heb dd ac â v am w, ll gydiedig a v ddolennog y copïwyr, yr wyddor argraffedig gyntaf yn 1546, đ William Salesbury, a sut y rhoddodd Beibl William Morgan yn 1588 yr orgraff a ysgrifennwn heddiw inni.",
+     "story-lost-letters.html"),
     ("2026-11-19", "The Thirteen Treasures: the text and its copies", "Y Tri Thlws ar Ddeg: y testun a’i gopïau",
      "The page on Tri Thlws ar Ddeg Ynys Prydain now tells the story of the text itself: Gwilym Tew’s oldest copy of about 1460, the thirty-two manuscript copies, how the list changed from copy to copy, Edward Jones’s Bardic Museum of 1802, Lady Charlotte Guest, the treasures in Culhwch, Peredur and Rhonabwy, and Myrddin’s Glass House on Enlli, with nine new pictures.",
      "Mae’r dudalen ar Dri Thlws ar Ddeg Ynys Prydain yn awr yn adrodd hanes y testun ei hun: copi hynaf Gwilym Tew o tua 1460, y deuddeg copi ar hugain mewn llawysgrif, sut y newidiodd y rhestr o gopi i gopi, Bardic Museum Edward Jones yn 1802, yr Arglwyddes Charlotte Guest, y tlysau yn Culhwch, Peredur a Rhonabwy, a Thŷ Gwydr Myrddin yn Enlli, gyda naw llun newydd.",
