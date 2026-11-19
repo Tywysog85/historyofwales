@@ -1,0 +1,12 @@
+URL: (no page found) - search log for claim 1
+TITLE: John Owen, drover, 1765 - "case and opinion of John Madocks" - NOT FOUND in any online catalogue
+
+Searched on 19 November 2026:
+- Archives Hub (archiveshub.jisc.ac.uk, which carries Anglesey Archives / Archifau Ynys Môn and Bangor University catalogues): "drover Madocks", "\"John Owen\" drover", "drover \"case and opinion\"" - 0 results each.
+- The National Archives Discovery (also indexes Gwynedd and Anglesey record offices): "drover Owen cattle" limited to 1760-1770 - 0 results; "Madocks drover" - 3 unrelated results (Chancery Price v Williams 1810-11, C 13/655/5 and C 13/661/32, naming a Radnorshire drover; a Chester mayor's file of 1614).
+- Web searches (standard and extended) for John Owen + drover + 1765 + Madocks + Anglesey + £2,000 / Smithfield / Barnet: nothing. Bangor University CalmView has an unrelated 1670 suit William Williams v John Owen over a cow (PEN/5/2/736).
+- archives.wales has no catalogue search at a guessable address (the site search returned a 404 page).
+
+Background only: John Madocks (d. 1794), barrister of Lincoln's Inn and later KC, was the father of William Madocks of Porthmadog - plausible as the counsel giving an "opinion" in 1765, but no record ties him to a drover John Owen.
+
+Verdict: the 1765 document, the £2,000 of Anglesey cattle on credit, and the Smithfield/Barnet sales could not be confirmed, and I could not find whether any such paper is in Gwynedd Archives or Anglesey Archives. It probably comes from a printed book (e.g. Colyer, The Welsh Cattle Drovers, or Hughes, Wales and the Drovers) citing a document by reference number; it needs the book's footnote to trace it.

@@ -1,0 +1,280 @@
+URL: https://www.hiddeneurope.co.uk/the-magazine/issues/hidden-europe-17/the-road-to-abergwesyn/
+TITLE: hidden europe | The road to Abergwesyn
+
+hidden europe | The road to Abergwesyn
+
+$url = $subpage->get("redirect_url|url");
+Home
+About
+The Magazine
+Letter from Europe
+Notes
+
+$treeMenu->render($options); ?>
+
+© 2005–2024 hidden europe
+
+Home About The Magazine Letter from Europe Notes
+
+Back Up Top
+
+hidden europe 17
+The road to Abergwesyn
+by Nicky Gardner
+
+The old drovers' road from Tregaron across the Cambrian mountains drops down into the Irfon Valley (photo © hidden europe).
+">
+Picture above:
+The old drovers' road from Tregaron across the Cambrian mountains drops down into the Irfon Valley (photo © hidden europe).
+
+Home
+The Magazine
+hidden europe 17
+The road to Abergwesyn
+
+Summary
+
+The tides in the Mawddach estuary never come too early. Nor too late. The rain never beats too hard on the road to Abergwesyn. hidden europe editor Nicky Gardner celebrates the communities in rural Wales where she once lived.
+
+-->
+
+hidden europe 17
+/ Feature
+/ By Nicky Gardner
+/ 2 Comments / 875
+
+Over the last couple of years, we have explored and reported from communities across Europe. Always trying to distil the essence of a place, whether it be an abandoned township in Spitsbergen, a rural village in Sicily or a bustling street market in Sarajevo. But the texts in hidden europe rarely reveal anything of their authors. The personality behind the pen lies largely hidden.
+
+The unattributed texts in hidden europe are, almost without exception, written by Nicky Gardner. So what of her? In a break with our usual practice, I invited Nicky to write about an area of Europe that has very palpably influenced her feelings for remote rural communities and her understanding of landscape. Nicky has lived and worked in some remarkably obscure places — but the wild moors and mountains of Wales, and the villages of the Welsh valleys, are full of happy associations for her (Susanne Kries, joint editor of hidden europe).
+
+So, just for once, a more personal piece written in a tone and style that is very different from regular hidden europe writing. I hope you like it. If you are blessed with a Welsh accent (or can affect one) and read the piece aloud, you’ll hear it at its best.
+
+J ust as the sun set, I caught a glimpse of peat red rills, of deep fissures in the slate, and rough-hewn steps in the rock. There was a moment, just as dusk slipped into night, when the birds fell silent. Even the call of the curlew faded. I was a thousand miles from Wales, but that night I dreamt of Wales. I stood on the bank of the Teifi as it meanders around Tregaron; I touched the heather-clad Cambrian grits, and stumbled up the ancient pony track that edges its way into the heart of the Rhinog mountains.
+
+I have not lived in Wales for years. Yet Wales still haunts me. Ever more with every passing year. I return from time to time for another fleeting encounter with the Welsh hills, to watch the sandbanks grow on the Mawddach as the tide runs out at dawn on a summer morning, and to drive the old drovers' road from Tregaron over to Abergwesyn. That narrow strip of worn tarmac, little more than a dozen miles in all, is my favourite road in all the world. The road, the communities at either end of the route, and the scattered farmsteads along the way, are the very epitome of Welsh-speaking Wales.
+Time does not dim the Welsh landscapes of the mind. On the contrary, the gaunt outline of Cadair Idris grows more vivid by the day.
+
+Time does not dim the Welsh landscapes of the mind. On the contrary, the gaunt outline of Cadair Idris grows more vivid by the day, and still I could recite, flawlessly even, the names of all the railway stations on the route to Pwllheli. For me, the Welsh landscape is a reference point, a sort of homestead that gives meaning and value to a hundred other territories. Small towns from Sicily to Sweden become outposts in a heavenly schema that pivots on Machynlleth. Cymru is everywhere. The Matterhorn reminds me of Cnicht, that happy little triangular peak that overlooks Cwm Croesor and the golden sands of Traeth Bach.
+Moments across Europe become shades of a Welsh past: a sugary milk shake from a kiosk in the Crimea, where a woman with a smile mutters grazie to all her customers, is more than just a cold drink in the Black Sea sunshine. It becomes a kind of Eucharistic cup that commemorates a coke float from Leno Conti’s café in Lampeter. A drink in memory of the Teifi, the Tywi and a hundred other Welsh rivers. A drink in memory of a hundred wet Welsh afternoons happily spent in small town cafés from Dolgellau to Dowlais.
+
+This is more than mere hiraeth . Of course there is the sweet tristesse of memory, of lost friends and of a thousand missed opportunities. But there is something else besides. For me, as I travel the by-ways of our continent, Europe becomes Wales — and Wales becomes Europe.
+
+In the depths of last winter, on one of those bitterly cold January days when icicles hang down from the eaves, I travelled through the hill country of Thuringia - an area of eastern Germany which has a legacy of slatemining. Even the bus shelters have neat slate roofs. Villages nestle in little clefts in the hills and for an hour or two German Cursdorf became Welsh Bethesda. I dozed on the little train that ran through narrow valleys where the hillsides tilted ever sharper and snow hung heavy on all the trees. Then, as the train bumped to a halt in Lauscha, I suddenly awoke and thought I was in Llanberis. Slate and slag nuance many European landscapes, and in Germany’s Slate Mountains (called the Schiefergebirge in German) there is more than a hint of Blaenau. Squint a little, ignore the yellow gold streak of the fire salamanders and the snuffling of the wild boar, and look, just look, that wisp of smoke curling over the slope on the other side of the valley might even be the steam train chuffing up from Porthmadog.
+
+In my regular meanderings around Europe - journeys that might in a typical year move irregularly from Andalucía to Karelia, from the Hebrides to the Hellespont - and in the allegorical journeys of my dreams, Wales is the ultimate reference point, the alpha and the omega. All Europe is full of Welsh visual allusions. Does not the Lago Bianco at the top of the Bernina Pass in Switzerland have a hint of Snowdon’s Glaslyn in the summer sun? And in Slovenia, are not Piran’s harbour walls, and its elegant little square behind, a welcome echo of Aberaeron on the coast of Ceredigion? The Sabbath singing that wafts with the misty Faroese haar across the harbour at Tórshavn is a faint echo of an Abergwesyn Sunday. Unaccompanied male voices in an Orthodox church in Russia become unwitting ambassadors for Wales.
+The church at Talyllychau in Carmarthenshire (photo © Marilyn Barbone)
+
+It is not just churches that remind me of Wales. Consider Europe’s old synagogues - marvellously evocative places, many of which sadly no longer resound to the chanting of the psalms. Happily, the Zion temple in Oradea is still used by the Romanian town’s small kehillah . The domes of the synagogue are a fabulous sight. Like all the other Zion synagogues around Europe, the Oradea temple begs visitors to remember the congregations lost in Shoah. But for me they touch another chord - one that links all the Zions, Horebs and Rehoboths that stand tucked away in Welsh valleys, tiny chapels that were once the lifeblood of communities, but now have their doors locked, silent witnesses to Wales’ rich nonconformist past.
+
+Theodore Herzl may have wandered the streets of Vienna and dreamt of one Zion. I sat last week on the early evening tram as the rain lashed down on the Hofburg Palace and dreamt of a dozen Zions: in Blaenafon, in Llanidloes and the little Zion chapel at Aberfan where on a cold October day in 1966 an entire community gathered to decide how best to keep the memories and bury the small bodies of the more than a hundred children who died the morning the colliery waste tip swept down Merthyr Mountain onto the village school. One Zion mourns the lost communities of Jewish Europe. In Aberfan, another Zion still mourns a lost generation. Arglwydd, arwain trwy’r anialwch .
+Day slips into evening as the road dips down past mossy banks and slate walls. I pull off the road and look into the valley below.
+
+The young and fit don’t often go to Frantiskovy Lázne. It is a small spa town in the Czech Republic, where the old go to soothe the aches and pains of troubled lives. Frantiskovy Lázne is a deliciously perfect place, an appeal to order and good sense. Manicured gardens, statues, terraces and viewpoints. Places where you can watch the pace of small town life. In the bubbling fountains of the Czech spa town, I hear echoes of Portmeirion, a Welsh village that is a little symphony of Italianate flair, nestling in a lush cove on the edge of Tremadog Bay. Portmeirion is the happiest of Utopias, a gentle folly, created by the engagingly eccentric architect Clough Williams- Ellis. I love Portmeirion, when I have it to myself. But across Europe I run across other little Utopias. Frantiskovy Lázne is one. Portmeirion’s creator argued that every decent man and woman deserves a few years of easy, carefree living before they die. Too true. I would like those years to be in Wales, but if the aches and pains of life take their toll, then Františkovy Lázn? might fit the bill.
+
+The tides in the Mawddach estuary never come too early. Nor too late. The rain never beats too hard on the road to Abergwesyn. In the patter of the rain there are voices. Voices of the drovers who for generations trod these trails urging their sheep to market. Walking through the hills of Trás-os-Montes (the name in Portuguese means ‘Beyond the Mountains’), the path tracks down to a little river. I stop at a ford, its waters swollen by the rain that still falls heavily. This could be one of the headwaters of the Tywi. Abergwesyn might be just over the hill. But no, this is Portugal.
+
+High on a mountain road in the Slovakian Tatras, I stop by an abandoned mine. Gaunt gable ends and roofless shells for cottages. I trace a single word in the dust that lies thick on an old slate. Cymru. All the while, ring ouzels snap for fear that I might disturb their young. Day slips into evening, as the road dips down past mossy banks and slate walls. I pull off the road and look into the valley below. I count the lights of isolated farms. And then I dream of Wales.
+
+I dream of places where hart’s tongue and spleenwort creep over long neglected pitheads. Of the chapels barred and shut. Of the curves of the Teifi. Of coke floats and Conti’s. Of the time I waited at Llanwrda’s little railway platform for the slow train that never came. Of the red phone box that stands lonesome sentinel on the mountain road. Of the ghosts of the drovers who still walk the road to Abergwesyn.
+
+In time I shall be called to the Great Confession. And I shall stand up and say with pride: “Yes, I lived in Wales. To be sure, I knew the road to Abergwesyn”. And so one should, for where’s the guilt in that? For all roads, surely, lead to Abergwesyn.
+BOX
+More than just a road
+The road to Abergwesyn is both allegorical and real. In my mind it stands for all that is so special about rural Wales — that sense of wildness coupled with intimacy, a hint of the exotic mixed in with the familiar. There are a dozen other Welsh mountain roads which are similar, but the Abergwesyn road, where once Welsh shepherds from Tregaron drove their sheep to market, is still my favourite. The makings of hidden europe are on the road to Abergwesyn, with its steep hills, ancient fords and deliciously beautiful views.
+
+You can walk from Tregaron to Abergwesyn in about five hours allowing for a little idling along the way. Choose a mid-winter day when rain threatens and you’ll have this old drovers’ road to yourself. But go prepared. This is wild country, and there is little by way of shelter along the way — just a single red telephone box at about the midway point of the route (with a telephone that never seems to work!). Just south of the road at Dolgoch is a bunkhouse for hikers, managed by the Elenydd Wilderness Hostels Trust. For details see www.elenydd-hostels.co.uk.
+
+I have taken the road from Tregaron to Abergwesyn in winter and never met a single soul along the way. Summer is another matter. The road can attract tourists by the car load — sometimes with drivers who are not so competent at handling the road’s tight bends and steep hills. Other places mentioned in the text are widely scattered across rural Wales — mainly in areas of the country where Welsh is still widely spoken. Many locations are shown on our map on page 41. These are all amazing places. Even the old ironworks village of Dowlais in the autumn drizzle has a curious appeal. And to catch the tide sweeping under the railway bridge into the Mawddach estuary on a spring morning is a Welsh experience beyond compare. NG
+
+Text © 2009-2026 Nicky Gardner. All rights reserved.
+
+Author
+
+Nicky Gardner
+writer and editor
+
+Visit profile
+
+Tags
+United Kingdom Wales
+
+Magazine issue
+
+hidden europe 17
+
+Articles in this issue
+
+Editorial hidden europe 17 Editorial
+By hidden europe
+
+Welcome to hidden europe 17. hidden europe magazine visits islands in the Venetian lagoon, takes the road to Abergwesyn, explores European borders in Moresnet, defines literary cartography and travels pilgrim paths in Spain.
+
+Read on
+
+Spain: la vía de la plata Feature
+By Laurence Mitchell
+
+The Via de la Plata is one of Spain's ancient trading routes. It served Roman interests and then developed into one of the most important pilgrim trails to Santiago de Compostela. Laurence Mitchell heads north from Seville along the old camino.
+
+Read on
+
+Venice: the islands of the mad Feature
+By Michelle Lovric
+
+Venice has a long tradition of exiling her problems to preserve her serenity. Gunpowder, lunatics, lepers and amputees had no place in the heart of the city. Michelle Lovric visits the islands of the lagoon in search of hidden Venice.
+
+Read on
+
+Belgian border business: Moresnet Feature
+By Nicky Gardner
+
+The easternmost parts of Belgium are home to a linguistic minority that rarely gets a mention in the Flemish-Walloon debate. For here the lingua franca is German. The border region is full of curiosities as we find when we visit Moresnet and the Venn Railway.
+
+Read on
+
+The road to Abergwesyn Feature
+By Nicky Gardner
+
+The tides in the Mawddach estuary never come too early. Nor too late. The rain never beats too hard on the road to Abergwesyn. hidden europe editor Nicky Gardner celebrates the communities in rural Wales where she once lived.
+
+Read on
+
+Evoking a sense of place: literary cartography Perspective
+By Nicky Gardner
+
+Real travel does not always mean going to far-flung and exotic places. Is it not more a question of seeing the world differently? We take a look at how places acquire meaning and, along the way, reflect on the literary cartography that lies at the heart of hidden europe.
+
+Read on
+
+Enough to make you eat your words Consuming matters
+By Nicky Gardner
+
+Ever been completely fazed by a foreign menu? Are there shepherds in shepherd's pie in England? And do they really eat toads in Yorkshire? We look at how the food on our plate says a lot about national identity.
+
+Read on
+
+Building the future: Berlin's Hansa Quarter Special spaces
+By Nicky Gardner
+
+A visit to the showpiece urban developments of the mid-1950s in both halves of Berlin is one of the city's great free attractions. We look at the legacy of the West Berlin 1957 Interbau exhibition and compare it with Karl-Marx-Allee in East Berlin.
+
+Read on
+
+Cartographic visions of a changing Europe Maps
+By Nicky Gardner
+
+Successive editions of The Times Atlas of the World (over 112 years) reveal a changing Europe. In the newly published 2007 edition, the continent seems somehow tamer than it did in 1895. But there are also some innovations in the new edition!
+
+Read on
+
+Silk maps Fashion
+By Nicky Gardner
+
+During the Second World War, aircrew on British planes were issued with a silk scarf that had a map of the area for which they were bound. We look at how map scarves are making a comeback.
+
+Read on
+
+The hundred euro challenge: how far can you travel? Money matters
+By Nicky Gardner
+
+We take a look at some of Europe best-value train tickets. How about Bratislava to Vladivostok for 100 EUR return? The train really can be cheaper than the plane. Take a look!
+
+Read on
+
+Double enigma People
+By Nicky Gardner
+
+Who cracked the code? We look at two street sculptures, one in England and the other in Poland that tell a tale of mathematical ingenuity.
+
+Read on
+
+Mapping the skies: the Swedish island of Ven Message in a bottle
+By Nicky Gardner
+
+The astronomer Tycho Brahe arrived on the island of Ven with a stipend from the Danish king and an artificial nose. We report from the island where Tycho lived with his pet moose.
+
+Read on
+
+Devoutly Bosnian Snippet
+By hidden europe
+
+Supernatural revelation or mere stunt? The small town of Medugorje in western Herzegovina is the focus for some extraordinary devotional antics, as Catholics flock to the mountain valley where the Virgin Mary is said to have appeared.
+
+Read on
+
+Hidden Yerevan Snippet
+By Karlos Zurutuza
+
+Karlos Zurutuza, a regular contributor to hidden europe, tracks down an intriguing church in the heart of Yerevan, capital of Armenia.
+
+Read on
+
+Crossing the Urals Snippet
+By hidden europe
+
+What about the most northerly railway route across the Ural Mountains? Way up north in the Nenets regions, the train to Labytnangi makes the Trans-Siberian route over the Urals seem rather tame.
+
+Read on
+
+Alchemy in Brussels Snippet
+By hidden europe
+
+The Grand Place in Brussels seem the epitome of peace. But does it house some hidden messages? Some say that a great cosmic tussle finds expression in the architecture. A Masonic tale from the Belgian capital.
+
+Read on
+
+Palindromic puzzles Snippet
+By hidden europe
+
+Surely the most bizarrely eccentric article we have ever published. We take a look at European communities with palindromic place names. From Eye to Eze and Sarras to Serres!
+
+Read on
+
+Preview hidden europe 18 Preview
+By hidden europe
+
+a look ahead at hidden europe 18 to be published on 7 January 2008
+
+Read on
+
+Blog post: 4 May 2025
+Related blog post
+What’s in a name? From Eryri to Everest
+
+The names of places and topographical features do not appear by accident. Examine a placename and there is often a good story about its origins and meaning. Paul Scraton takes to the Welsh hills to explore this theme.
+
+Read now →
+
+hidden europe 2: Perspective
+Related article
+The case of sheet 116
+by Nicky Gardner
+
+Hooked on maps! A nostalgic look back at Ordnance Survey's (OS) one-inch Sheet 116 Dolgellau.
+
+Read now →
+
+hidden europe 7: Snippet
+Related article
+Europe's steepest road
+by hidden europe
+
+the road signs warn of a gradient of forty per cent. We track down an improbably steep hill on the Welsh coast
+
+Read now →
+
+Close
+
+The Exotic in the Everyday
+
+hidden europe is a curated collection of words in print and online that focuses on offbeat places. We criss-cross the continent to bring our readers some of Europe’s finest travel writing.
+
+Information
+
+Member access
+Contact hidden europe
+hidden europe privacy notice
+Sitemap
+Legal stuff
+
+copyright © 2005-2026 hidden europe
