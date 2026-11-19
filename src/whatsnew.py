@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The drovers of Wales: three new long reads", "Porthmyn Cymru: tair erthygl newydd",
+     "Three new long reads on y porthmyn, the drovers who walked the black cattle of Wales to London for three hundred years: The long drove, from the licence the law demanded to the cues on the cattle, the corgis, the fairs of Llandegla and Barnet, and the drovers’ banks; The end of the drove, from the tollgates and the railways to the cattle plague of 1866 and the Welsh Black Cattle Society; and Walking the drovers’ roads, from Tregaron over the mountain to Abergwesyn, Llandegla and the Rhydspence on the border.",
+     "Tair erthygl newydd am y porthmyn, a gerddai wartheg duon Cymru i Lundain am dri chan mlynedd: Y daith hir, o’r drwydded a fynnai’r gyfraith i bedolau’r gwartheg, y corgwn, ffeiriau Llandegla a Barnet, a banciau’r porthmyn; Diwedd y daith, o’r tollbyrth a’r rheilffyrdd i bla’r gwartheg yn 1866 a Chymdeithas Gwartheg Duon Cymreig; a Cherdded ffyrdd y porthmyn, o Dregaron dros y mynydd i Abergwesyn, Llandegla a’r Rhydspence ar y ffin.",
+     "story-long-drove.html"),
     ("2026-11-19", "The Italian chapel at Henllan and Lynette Roberts", "Capel yr Eidalwyr yn Henllan a Lynette Roberts",
      "New pages for the chapel Italian prisoners of war made at Henllan Bridge, painted by Mario Ferlito, and for Lynette Roberts, the poet of Llanybri; and a guide to tracing a family’s war in Wales.",
      "Tudalennau newydd i’r capel a wnaeth carcharorion rhyfel Eidalaidd ym Mhont Henllan, wedi’i baentio gan Mario Ferlito, ac i Lynette Roberts, bardd Llanybri; a chanllaw i olrhain rhyfel teulu yng Nghymru.",

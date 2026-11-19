@@ -1109,6 +1109,8 @@ from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, s
 S.update(_LTRSC)
 from blackox import CITES as _BOXC  # noqa: E402  (The Black Ox Bank, src/blackox.py)
 S.update(_BOXC)
+from drovers import CITES as _DROVC  # noqa: E402  (The drovers, src/drovers.py)
+S.update(_DROVC)
 from coins import CITES as _COINS  # noqa: E402  (Coins found in Wales, src/coins.py)
 S.update(_COINS)
 from longhouse import CITES as _LONGHOUSE  # noqa: E402  (The Welsh longhouse, src/longhouse.py)

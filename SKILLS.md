@@ -183,6 +183,12 @@ The timeline's age chips (`#tl-filter`) stack down the page under 600 px: a one-
 - When `device_stage_files` is blocked, the PC session puts the `.txt` files on the thread's `claude/` branch from a temporary `git worktree` (never touching the main checkout), and the cloud fetches the branch; delete the `_research/` folder before merging.
 - Old Welsh letters can be typed in Unicode: Ỻ ỻ (Middle Welsh ll), Ỽ ỽ (Middle Welsh v), đ.
 
+### Checking Ifan's drafts: the drovers (19 November 2026)
+- Ifan's pasted drafts become pages in the site's own format (STORY dicts, `|| ` facts, `## `, `!! `), never the draft's URLs; one fact list per draft, checked one by one, and the wrong ones listed in the module's header note (`src/drovers.py`).
+- Archwilio records open directly: `https://www.archwilio.org.uk/arch/query/page.php?dbname=cpat&tbname=core&watprn=CPAT140752`. Historic England and Archives Hub refuse the cloud: read them through the PC's in-app browser.
+- Old statutes and books: Dalton's Country Justice (Archives of Maryland reprint), Walter Davies 1810 and Pennant on archive.org; London Gazette pages for 19th-century orders.
+- Several long reads in one module: `STORIES` list, `REFS` per id, `TOPS` for the top pictures (pictures.py loops over them).
+
 ### Black Ox Bank: journals without text, and research files pushed from the PC (19 November 2026)
 - Welsh Journals pages with no text layer: the PC reads the page images through the National Library's IIIF service (`iiif.llyfrgell.cymru/manifests/2.0/<issue id>/manifest.json`, then `iiif.llyfrgell.cymru/iiif/<image id>/full/1500,/0/default.jpg`). Archives Hub, the British Museum and the Wayback Machine block scripts on the PC but open in its in-app browser.
 - When this thread can't stage PC files, the PC pushes them from a throwaway clone in `_work\` to `_research/<job>/` on the `claude/` branch (main copy untouched); remove before merging. Long read `src/blackox.py`; person page `person_long_industrial_l.py`.
