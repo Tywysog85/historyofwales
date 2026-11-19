@@ -170,7 +170,7 @@ TEXTS = [
     dict(id="treasures", en="The Thirteen Treasures of the Island of Britain", cy="Tri Thlws ar Ddeg Ynys Prydain", date="Written down in the 1400s and 1500s", dateCy="Ysgrifennwyd yn y 1400au a’r 1500au", era="medieval",
          sumEn="The wonders of the heroes of the North: the flaming sword of Rhydderch the Generous, the hamper of Gwyddno, the chessboard that plays by itself and the mantle of Arthur.",
          sumCy="Rhyfeddodau arwyr y Gogledd: cleddyf fflamllyd Rhydderch Hael, mwys Gwyddno, y wyddbwyll sy’n chwarae ohoni ei hun a llen Arthur.",
-         kept=("Cardiff MS 17 and other copies", "Llawysgrif Caerdydd 17 a chopïau eraill"), pic="p:rhydderch-hael"),
+         kept=("Peniarth MS 51 and thirty-one other copies", "Llawysgrif Peniarth 51 ac un copi ar ddeg ar hugain arall"), pic="p:rhydderch-hael"),
     dict(id="horses", en="The Triads of the Horses", cy="Trioedd y Meirch", date="Copied about 1250", dateCy="Copïwyd tua 1250", era="medieval",
          sumEn="The famous horses of the Island of Britain and the heroes who rode them, kept in threes in the Black Book of Carmarthen.",
          sumCy="Meirch enwog Ynys Prydain a’r arwyr a’u marchogodd, wedi’u cadw fesul tri yn Llyfr Du Caerfyrddin.",
@@ -359,47 +359,9 @@ PAGES["addaon"] = dict(pEn=[
     "Yna daw’r cyngor ei hun. Gofynnodd y bardd i offeiriaid y byd, ei esgobion a’i ynadon, beth sydd orau i’r enaid, a’r ateb yw’r Pader a’r Credo bendigaid. Rho ddillad i’r noeth a bwyd i’r newynog. Paid â bod yn fuan i ddigio na chwennych cynnen; cadw dy bwyll a phaid â chwennych twyll; paid â lladd na niweidio neb. Os na fynni ddrwg, gwna dda.[[cite:wt-mj-addaon]]",
 ], people=["taliesin"], links=[("book-talgarth.html", "The Red Book of Talgarth", "Llyfr Coch Talgarth"), ("text-clywaid.html", "The stanzas of ‘Have you heard?’", "Englynion y Clywaid"), ("person-taliesin.html", "Taliesin", "Taliesin")])
 
-PAGES["treasures"] = dict(pEn=[
-    "|| Written down | in the 1400s and 1500s; the oldest copies give only the names",
-    "|| Title | Tri Thlws ar Ddeg Ynys Prydain, ‘which were in the North’",
-    "|| Edited | by Rachel Bromwich, in Trioedd Ynys Prydein",
-    "The Thirteen Treasures belonged to the kings and heroes of the Old North, the British kingdoms between the Clyde and the Pennines. The list was copied many times in the fifteenth and sixteenth centuries. The oldest copies give only the names; later scribes added what each treasure could do.[[cite:g71-mj-treasures,wt-mj-treasures]]",
-    "## The thirteen",
-    "|| Dyrnwyn | the sword of Rhydderch Hael: drawn by a man of noble blood, it burst into flame from hilt to tip",
-    "|| The hamper of Gwyddno Garanhir | food for one man put in it became food for a hundred",
-    "|| The horn of Brân Galed | whatever drink was wished for was found in it",
-    "|| The chariot of Morgan Mwynfawr | it carried its rider wherever he wished, and quickly",
-    "|| The halter of Clydno Eiddyn | tied at the foot of his bed, it brought whatever horse he wished for",
-    "|| The knife of Llawfrodedd the horseman | it served twenty-four men at table",
-    "|| The cauldron of Dyrnwch the giant | it would not boil meat for a coward, but boiled it quickly for a brave man",
-    "|| The whetstone of Tudwal Tudglyd | a sword sharpened on it by a brave man would kill whoever it touched",
-    "|| The coat of Padarn Beisrudd | it fitted a man of noble birth, and no one else",
-    "|| The crock and the dish of Rhygenydd the cleric | whatever food was wished for was found in them",
-    "|| The chessboard of Gwenddolau son of Ceidio | a board of gold with men of silver, which played by themselves",
-    "|| The mantle of Arthur in Cornwall | whoever was under it could see everyone, and no one could see him",
-    "## Myrddin and the Glass House",
-    "One note in the manuscripts tells how Myrddin went to ask every owner for his treasure. They all agreed that if he could win the horn of Brân Galed he could have theirs too, thinking he never would. But Myrddin won the horn, and then all the rest, and took them to the Glass House, where they remain for ever.[[cite:wt-mj-treasures]]",
-], pCy=[
-    "|| Ysgrifennwyd | yn y 1400au a’r 1500au; dim ond yr enwau sydd yn y copïau hynaf",
-    "|| Teitl | Tri Thlws ar Ddeg Ynys Prydain, ‘a oedd yn y Gogledd’",
-    "|| Golygwyd | gan Rachel Bromwich, yn Trioedd Ynys Prydein",
-    "Roedd y Tri Thlws ar Ddeg yn eiddo i frenhinoedd ac arwyr yr Hen Ogledd, y teyrnasoedd Brythonig rhwng afon Clud a’r Pennines. Copïwyd y rhestr lawer gwaith yn y bymthegfed a’r unfed ganrif ar bymtheg. Dim ond yr enwau sydd yn y copïau hynaf; ychwanegodd copïwyr diweddarach beth y gallai pob tlws ei wneud.[[cite:g71-mj-treasures,wt-mj-treasures]]",
-    "## Y tri ar ddeg",
-    "|| Dyrnwyn | cleddyf Rhydderch Hael: o’i dynnu gan ŵr bonheddig, torrai’n fflam o’r carn i’r blaen",
-    "|| Mwys Gwyddno Garanhir | rhoid bwyd i un gŵr ynddo a cheid bwyd i gant",
-    "|| Corn Brân Galed | ceid ynddo ba ddiod bynnag a ddymunid",
-    "|| Car Morgan Mwynfawr | cludai ei farchog i ble bynnag y mynnai, a hynny’n fuan",
-    "|| Cebystr Clydno Eiddyn | o’i glymu wrth droed ei wely, dygai ba farch bynnag a ddymunai",
-    "|| Cyllell Llawfrodedd Farchog | gwasanaethai bedwar gŵr ar hugain wrth y bwrdd",
-    "|| Pair Dyrnwch Gawr | ni ferwai gig i lwfrddyn, ond berwai’n fuan i ŵr dewr",
-    "|| Hogalen Tudwal Tudglyd | lladdai cleddyf a hogid arni gan ŵr dewr bwy bynnag a gyffyrddai",
-    "|| Pais Padarn Beisrudd | ffitiai ŵr bonheddig, a neb arall",
-    "|| Gren a dysgl Rhygenydd Ysgolhaig | ceid ynddynt ba fwyd bynnag a ddymunid",
-    "|| Gwyddbwyll Gwenddolau fab Ceidio | bwrdd aur a gwŷr arian, a chwaraeai ohonynt eu hunain",
-    "|| Llen Arthur yng Nghernyw | gallai pwy bynnag a fyddai dani weld pawb, ac ni welai neb ef",
-    "## Myrddin a’r Tŷ Gwydr",
-    "Mae un nodyn yn y llawysgrifau’n adrodd sut yr aeth Myrddin i ofyn i bob perchennog am ei dlws. Cytunodd pawb, pe gallai ennill corn Brân Galed, y câi eu tlysau hwythau hefyd, gan feddwl na fyddai byth yn llwyddo. Ond enillodd Myrddin y corn, ac yna’r gweddill i gyd, ac aeth â hwy i’r Tŷ Gwydr, lle maent hyd byth.[[cite:wt-mj-treasures]]",
-], people=["rhydderch-hael", "gwyddno-garanhir", "myrddin", "arthur"], links=[("story-thirteen-treasures.html", "The long read: each treasure, its owner and its picture", "Yr ysgrif hir: pob tlws, ei berchennog a’i lun"), ("text-branhorn.html", "The horn of Brân Galed", "Corn Brân Galed"), ("story-hen-ogledd.html", "The Old North", "Yr Hen Ogledd"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")])
+# The Thirteen Treasures page grew into its own file (Ifan, 19 Nov 2026): src/treasures_text.py
+from treasures_text import PAGE as _TT_PAGE  # noqa: E402
+PAGES["treasures"] = _TT_PAGE
 
 PAGES["horses"] = dict(pEn=[
     "|| Copied | about 1250 in the Black Book of Carmarthen; also in Peniarth MS 16 and the Red Book of Hergest",
