@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Iolo Morganwg, in his own words", "Iolo Morganwg, yn ei eiriau ei hun",
+     "Iolo Morganwg’s page is now a six-minute read: his boyhood in his own words from his book of 1794, his wandering years in England and Kent, the peace of the Gorsedd and its first meeting in Wales on Stalling Down in 1795, his home at Flemingston, and his papers in print.",
+     "Mae tudalen Iolo Morganwg bellach yn ddarlleniad chwe munud: ei blentyndod yn ei eiriau ei hun o’i lyfr yn 1794, ei flynyddoedd crwydro yn Lloegr a Chaint, heddwch yr Orsedd a’i chyfarfod cyntaf yng Nghymru ar Fryn Owain yn 1795, ei gartref yn Nhrefflemin, a’i bapurau mewn print.",
+     "person-iolo-morganwg.html"),
     ("2026-11-19", "The drovers of Wales: three new long reads", "Porthmyn Cymru: tair erthygl newydd",
      "Three new long reads on y porthmyn, the drovers who walked the black cattle of Wales to London for three hundred years: The long drove, from the licence the law demanded to the cues on the cattle, the corgis, the fairs of Llandegla and Barnet, and the drovers’ banks; The end of the drove, from the tollgates and the railways to the cattle plague of 1866 and the Welsh Black Cattle Society; and Walking the drovers’ roads, from Tregaron over the mountain to Abergwesyn, Llandegla and the Rhydspence on the border.",
      "Tair erthygl newydd am y porthmyn, a gerddai wartheg duon Cymru i Lundain am dri chan mlynedd: Y daith hir, o’r drwydded a fynnai’r gyfraith i bedolau’r gwartheg, y corgwn, ffeiriau Llandegla a Barnet, a banciau’r porthmyn; Diwedd y daith, o’r tollbyrth a’r rheilffyrdd i bla’r gwartheg yn 1866 a Chymdeithas Gwartheg Duon Cymreig; a Cherdded ffyrdd y porthmyn, o Dregaron dros y mynydd i Abergwesyn, Llandegla a’r Rhydspence ar y ffin.",

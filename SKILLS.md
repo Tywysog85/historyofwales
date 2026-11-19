@@ -530,3 +530,6 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - `seo.tidy_title()` cuts any title over 65 characters at a break, else at a word with "…". The timeline lists every event in its HTML (`_tl_ssr()` in build.py); app.js replaces it.
 - Every English year label reads "AD 560", "AD 1282" (`year_label`, app.js `yearLabel` and the year dial, quiz options in `weeklyquiz.py`, age spans at the end of `src/data.py`); Welsh: "560 OC", plain "1282". Top bar: "Learn Welsh" / "Dysgu Cymraeg".
 - Security headers in `src/static/_headers` (HSTS without includeSubDomains, frame-ancestors 'self', Permissions-Policy with geolocation=(self) for the "near me" buttons). Page-top photos get their caption as alt text (`pictures._alt`).
+
+### A person's own book as the source (19 November 2026)
+- When the cloud can't reach biography.wales or other sites, a person's own words may already be on the site: grep `src/library_texts/<book>.json` (e.g. `iolo-poems-1794.json`, the preface with Iolo's life story) and cite the book with `src()` and its archive.org scan. Used to bring Iolo Morganwg's page to 6 minutes (`src/person_grow_revival.py`, cite prefix `p5-`).
