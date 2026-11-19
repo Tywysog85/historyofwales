@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Wales against Rome: thirty years of war, and a lighter hold than you might think", "Cymru yn erbyn Rhufain: deng mlynedd ar hugain o ryfel, a gafael ysgafnach nag y tybiwch",
+     "A new long read: Rome took the lowlands of Britain in four years and needed more than thirty for Wales. The Silures who wore out a governor, the Ordovices, Môn attacked twice, and how lightly Rome held most of Wales, with only two towns, few villas and forts emptied within two generations.",
+     "Erthygl newydd: cipiodd Rhufain iseldiroedd Prydain mewn pedair blynedd ac roedd angen mwy na deng mlynedd ar hugain arni i gipio Cymru. Y Silwriaid a lethodd lywodraethwr, yr Ordoficiaid, Môn dan ymosodiad ddwywaith, a pha mor ysgafn y daliodd Rhufain y rhan fwyaf o Gymru, gyda dim ond dwy dref, ychydig filâu a chaerau a wagiwyd o fewn dwy genhedlaeth.",
+     "story-wales-against-rome.html"),
     ("2026-11-19", "The hill forts of Wales", "Bryngaerau Cymru",
      "A new long read: the stone towns of Tre’r Ceiri, Garn Boduan and Garn Fadryn, Caer y Tŵr, Caer Drewyn and Pen y Gaer with its field of sharp stones, Caer Caradog above Cerrigydrudion, the great banks of Penycloddiau and Llanymynech, and the kings who went back up the hills after Rome, at Dinas Powys, Deganwy and Dinas Emrys.",
      "Erthygl newydd: trefi cerrig Tre’r Ceiri, Garn Boduan a Garn Fadryn, Caer y Tŵr, Caer Drewyn a Phen y Gaer a’i maes o gerrig miniog, Caer Caradog uwchben Cerrigydrudion, cloddiau mawr Penycloddiau a Llanymynech, a’r brenhinoedd a aeth yn ôl i fyny’r bryniau wedi Rhufain, yn Ninas Powys, Degannwy a Dinas Emrys.",

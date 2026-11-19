@@ -67,6 +67,7 @@ CY_NAMES = {
     "story-dust-veil": "y-llen-lwch-a-r-fad-felen",
     "story-voice-for-peace": "llais-dros-heddwch",
     "story-sun-stones": "meini-ar-haul",
+    "story-wales-against-rome": "cymru-yn-erbyn-rhufain",
     "story-changed-the-world": "cymry-a-newidiodd-y-byd",
     "story-hillforts": "bryngaerau-cymru",
     "story-black-ox-bank": "banc-yr-eidion-du",
