@@ -56,6 +56,7 @@ CY_NAMES = {
     "story-home-front-wales": "y-ffrynt-cartref",
     "story-welsh-regiments-1944": "catrodau-cymru-1944",
     "story-iron-and-tinplate": "haearn-a-thunplat",
+    "story-laws-in-wales-acts": "y-deddfau-uno",
     "story-lost-letters": "llythrennau-coll-y-gymraeg",
     "story-coins": "hen-ddarnau-arian",
     "story-rebecca-riots": "helyntion-beca",
