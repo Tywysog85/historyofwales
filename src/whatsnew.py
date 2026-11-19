@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "The Roman fort near Crymych and the camp of Macsen Wledig", "Y gaer Rufeinig ger Crymych a gwersyll Macsen Wledig",
+     "A new long read: the Roman fort found beside Crymych in 2024, a short ride from Frenni Fawr where the Dream of Macsen Wledig places the emperor’s camp, with its granaries, stylus, kiln and leat, its builder Frontinus, and coins from Macsen’s own years.",
+     "Erthygl newydd: y gaer Rufeinig a gafwyd ger Crymych yn 2024, daith fer o Frenni Fawr lle mae Breuddwyd Macsen Wledig yn gosod gwersyll yr ymerawdwr, gyda’i hysguboriau, ei phin ysgrifennu, ei hodyn a’i ffrwd, ei hadeiladwr Frontinus, a darnau arian o flynyddoedd Macsen ei hun.",
+     "story-crymych-fort.html"),
     ("2026-11-19", "Wales against Rome: thirty years of war, and a lighter hold than you might think", "Cymru yn erbyn Rhufain: deng mlynedd ar hugain o ryfel, a gafael ysgafnach nag y tybiwch",
      "A new long read: Rome took the lowlands of Britain in four years and needed more than thirty for Wales. The Silures who wore out a governor, the Ordovices, Môn attacked twice, and how lightly Rome held most of Wales, with only two towns, few villas and forts emptied within two generations.",
      "Erthygl newydd: cipiodd Rhufain iseldiroedd Prydain mewn pedair blynedd ac roedd angen mwy na deng mlynedd ar hugain arni i gipio Cymru. Y Silwriaid a lethodd lywodraethwr, yr Ordoficiaid, Môn dan ymosodiad ddwywaith, a pha mor ysgafn y daliodd Rhufain y rhan fwyaf o Gymru, gyda dim ond dwy dref, ychydig filâu a chaerau a wagiwyd o fewn dwy genhedlaeth.",
