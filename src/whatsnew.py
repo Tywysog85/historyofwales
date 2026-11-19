@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-19", "Built to the sun: the stones and tombs of Wales that face the solstice", "Wedi’u codi at yr haul: meini a beddrodau Cymru sy’n wynebu’r heuldro",
+     "A new long read: Bryn Celli Ddu on Ynys Môn, built five thousand years ago so that the midsummer sunrise shines into its chamber; the Preseli bluestones of Stonehenge; Waun Mawn, Bedd Arthur and Gors Fawr; and Iolo Morganwg’s midsummer Gorsedd of 1792.",
+     "Erthygl newydd: Bryn Celli Ddu ar Ynys Môn, a godwyd bum mil o flynyddoedd yn ôl fel bod codiad haul canol haf yn tywynnu i’w siambr; cerrig gleision y Preseli yng Nghôr y Cewri; Waun Mawn, Bedd Arthur a Gors Fawr; a Gorsedd ganol haf Iolo Morganwg yn 1792.",
+     "story-sun-stones.html"),
     ("2026-11-19", "Welsh people who changed the world", "Cymry a newidiodd y byd",
      "A new long read: the equals sign and π, the family of languages, Richard Price the Apostle of Freedom, the Bible Society born of a plea from Bala, Robert Owen’s nursery schools, the first fuel cell, natural selection, the healers, the NHS, airborne radar and the packets that carry the internet.",
      "Erthygl newydd: yr arwydd hafal a π, teulu’r ieithoedd, Richard Price Apostol Rhyddid, y Feibl Gymdeithas a anwyd o ble o’r Bala, ysgolion meithrin Robert Owen, y gell danwydd gyntaf, detholiad naturiol, yr iachawyr, y Gwasanaeth Iechyd, radar yn yr awyr a’r pecynnau sy’n cario’r rhyngrwyd.",

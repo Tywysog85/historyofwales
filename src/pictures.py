@@ -872,6 +872,11 @@ EXTRA[_LTRSP.TOP] = _LTRSP.TOP_CREDIT
 PAGE["story-lost-letters.html"] = "c:" + _LTRSP.TOP + "@50% 30%"
 for _fig in _LTRSP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import sunstones as _SUNSP
+EXTRA[_SUNSP.TOP] = _SUNSP.TOP_CREDIT
+PAGE["story-sun-stones.html"] = "c:" + _SUNSP.TOP + "@50% 50%"
+for _fig in _SUNSP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 import peace as _PEACEP
 EXTRA[_PEACEP.TOP] = _PEACEP.TOP_CREDIT
 PAGE["story-voice-for-peace.html"] = "c:" + _PEACEP.TOP + "@50% 50%"
