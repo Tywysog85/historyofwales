@@ -600,6 +600,13 @@ def footer():
 
 def page(path, title, desc, main_html, era=None, og_type="article", ld=None, active="", track="", extra=""):
     main_html = PX.dress(path, era, main_html)
+    rf = LIB.top_btn(path)   # the big "Read it in full" button just under the title (src/library.py, Ifan 19 Nov 2026)
+    if rf:   # in the title block, under the line that sums the page up, so it shows on the first screen
+        i = main_html.find('<p class="lede">')
+        j = main_html.find("</p>", i) + 4 if i >= 0 and i < main_html.find("</header>") else -1
+        if j < 4:
+            j = main_html.find('<p class="share-row">')
+        main_html = (main_html[:j] + rf + main_html[j:]) if j >= 0 else (f'<section class="tight"><div class="wrap narrow">{rf}</div></section>' + main_html)
     card = card_for(path, title, desc, era)
     first = first_published(path)
     ld_html = SEO.ld_script(SEO.page_ld(BASE_URL, path, title, desc, og_type, ld, main_html, card, published=first))
@@ -2269,7 +2276,6 @@ def story_page(x, i):
     meta = f'<p class="byline"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span><a href="era-{x["era"]}.html">{bi(era["en"], era["cy"])}</a><button type="button" class="copy" data-copy="story-{x["id"]}.html">{bi("Copy link", "Copïo’r ddolen")}</button></p>'
     main = (hero(x["era"], f'<a href="index.html">{SITE}</a> / <a href="stories.html">{bi("Long reads", "Erthyglau")}</a>', "book", "Long read", "Erthygl", x["en"], x["cy"], x["sumEn"], x["sumCy"], art=x["art"])
             + f'<section class="article"><div class="wrap narrow">{meta}{LSN.player(x, e)}{story_toc(x, ids)}{story_body(x, ids)}' + (f'<p><a class="btn solid" href="firsts.html">★ {bi("Every Welsh world first, with the people behind them", "Pob un o’r pethau a wnaeth Cymru gyntaf, a’r bobl y tu ôl iddynt")} →</a></p>' if x["id"] == "firsts" else "")
-              + (f'<p class="l-links">{LIB.read_btn("story-" + x["id"] + ".html")}</p>' if LIB.read_btn("story-" + x["id"] + ".html") else "")
               + story_more_links(x)
               + (f'<p><a class="btn solid" href="laws.html">{bi("Much more on the law: the big page on the Laws of Hywel Dda, with the manuscripts and a quiz", "Llawer mwy am y gyfraith: y dudalen fawr ar Gyfreithiau Hywel Dda, gyda’r llawysgrifau a chwis")} →</a></p>' if x["id"] == "hywel" else "") + refs_block(x["id"]) + '</div></section>'
             + after + (section(f'<div class="mb-figs">{"".join(lit_fig(f) for f in x["figs"])}</div>', "Pictures", "Lluniau") if isinstance(x.get("figs"), list) and x["figs"] else "")
@@ -2366,12 +2372,10 @@ def legend_listen(x):
 
 def legend_page(x, i):
     nxt = F.LEGENDS[(i + 1) % len(F.LEGENDS)]
-    full = LIB.read_btn(f'legend-{x["id"]}.html')   # the old telling, printed in full in the library (src/library.py)
     behind = prose_bi(x["hRichEn"], x["hRichCy"]) if x.get("hRichEn") else f'<p>{bi(x["hEn"], x["hCy"])}</p>'
     main = (hero(x["era"], f'<a href="index.html">{SITE}</a> / <a href="legends.html">{bi("Legends", "Chwedlau")}</a>', "book", x["place"], x["place"], x["en"], x["cy"], x["sumEn"], x["sumCy"], art=x["art"], photo=True)
             + f'<section class="article"><div class="wrap narrow">{legend_listen(x)}{prose_bi(x["pEn"], x["pCy"], "prose tale")}'
               f'<div class="behind"><p class="eyebrow">{bi(x.get("hLabelEn", "The history behind the legend"), x.get("hLabelCy", "Yr hanes y tu ôl i’r chwedl"))}</p>{behind}</div>'
-              + (f'<p class="l-links">{full}</p>' if full else "")
               + (f'<p class="l-links">' + "".join(f'<a class="btn" href="{h}">{bi(en, cy)} →</a>' for h, en, cy in x["links"]) + '</p>' if x.get("links") else "") +
               f'<p class="byline"><button type="button" class="copy" data-copy="legend-{x["id"]}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>{legend_credit(x["art"])}</div></section>'
             + set_block(f"legend:{x['id']}")

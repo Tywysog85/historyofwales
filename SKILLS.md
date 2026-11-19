@@ -82,6 +82,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - `src/static/search.js` `titleBonus()` adds to the word score when the English or Welsh title is the query (+60), starts with it (+40), holds it as a phrase (+25) or holds the words in order (+8). Also tried: the alias/corrected spelling, the query without "the"/"of", and a mutated first word undone ("Lywelyn", "Fangor").
 - Test without a browser: build once, then run search.js in Node with stub `document`/`fetch` reading `_site/search.json` and call `window.HCsearch.find(q)`. About 3 ms a query.
 
+### Big "Read it in full" button under the title (19 November 2026)
+- Any page that tells of a book in the library gets the solid button in its title block, under the summary line: `page()` in build.py calls `library.top_btn(path)`; old texts, people, Mabinogion tales and library pages skip it (they have their own).
+- Which page goes to which book: `library.FOR_PAGE` (book/chapter `about`/`also`), plus `TOP_MORE` (adds) and `TOP_FIRST` (overrides) in src/library.py. Add a page there, nothing else.
+- To find candidates: count mentions of each book's name in the built `_site/en` pages (main text only, refs stripped), then pick pages *about* the text, not ones that only cite it.
+
 ### "Read the poem in full" and phone button spacing (18 November 2026)
 - Old-text pages get a solid button under the facts line: to the whole text on the page (`#in-full` / `#yn-llawn`) and/or the library (`library.full_ref`, poem when most paragraphs are verse). Set in `text_page` in build.py; nothing per page.
 - Skene's Welsh OCR read "h" as "b": cb→ch, tb→th, pb→ph, ngb→ngh are never Welsh, so they were fixed in bulk (keep Llongborth).
