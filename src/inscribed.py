@@ -7,7 +7,7 @@
 # Project, read from its recovery mirror on linkedopenogham.github.io because the UCL pages now answer 404), 213 stones,
 # with the reading, language, date and where the stone is now as CISP gives them. Pictures: Wikimedia Commons only,
 # matched stone by stone on Ifan's PC (Commons is blocked from the cloud) and accepted only when the file's title,
-# description or category names that stone; 53 of 213 have one. No picture is drawn or borrowed for the rest: the card
+# description or category names that stone; 59 of 213 have one. No picture is drawn or borrowed for the rest: the card
 # says so and links to the stone's record. More photos can be added to the tsv as they are found.
 # House rules (EDITORIAL.md): ogham is an Irish-derived alphabet used in Britain; the Britons and the Cymry, never
 # "Celts" (the CISP project's own name is given as published).
