@@ -18,8 +18,6 @@ BOOKS = [
      "https://openlibrary.org/books/OL14949719M/When_was_Wales"),
     ("Gwyn A. Williams", "When Was Wales? A History of the Welsh",
      "https://openlibrary.org/books/OL14949719M/When_was_Wales"),
-    ("Geraint H. Jenkins", "A Concise History of Wales",
-     "https://www.cambridge.org/core/books/concise-history-of-wales/353F60F13D445595973DDB9430EBCB70"),
     ("Wendy Davies", "Wales in the Early Middle Ages",
      "https://openlibrary.org/books/OL3279132M/Wales_in_the_Early_Middle_Ages"),
     ("Roger Turvey", "The Welsh Princes, 1063–1283",

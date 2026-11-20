@@ -5,7 +5,7 @@ Kings are kings and princes are princes. Where only Welsh tradition tells a thin
 Siôn Cati), it is told as "Welsh tradition holds".
 """
 from refs import P, B, W, JOHN_DAVIES, LAND_OF_MY_FATHERS, CADW
-from refs2 import (GLANMOR, GHJ_FOUND, GWYN_WILLIAMS, CONCISE, PARRY, JOHNSTON, GUIDE, ENCYC, BOWEN, DWB, NLW,
+from refs2 import (GLANMOR, GHJ_FOUND, GWYN_WILLIAMS, PARRY, JOHNSTON, GUIDE, ENCYC, BOWEN, DWB, NLW,
                    LOFMARK, OXF_VERSE)
 
 C = "https://creativecommons.org/licenses/"

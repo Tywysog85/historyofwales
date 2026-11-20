@@ -5,7 +5,7 @@ The Red Lady of Paviland has her own full page in the Stone Age (event_long_anci
 how she was found in 1823, in its own words, and leans on the same sources.
 """
 from refs import P, B, W, JOHN_DAVIES, CADW
-from refs2 import (GWYN_WILLIAMS, CONCISE, ENCYC, DWB, NLW, MERTHYR, PREHIST, GUEST, IGJ)
+from refs2 import (GWYN_WILLIAMS, ENCYC, DWB, NLW, MERTHYR, PREHIST, GUEST, IGJ)
 from event_long_revival import JENKINS_CHARLES, HTE, GJW_IOLO
 
 C = "https://creativecommons.org/licenses/"
@@ -422,7 +422,7 @@ LONG["The Mumbles Railway"] = dict(
         "Daeth stêm i’r lein yn y 1870au a thramiau trydan yn 1929. Caeodd y rheilffordd ar 5 Ionawr 1960, fwy na 150 o flynyddoedd wedi ei theithwyr cyntaf.[[cite:g13-coflein-mumblesrly,g13-pcw-mumbles,g13-vsb-mumbles]]",
         "!! map",
     ],
-    refs=[ENCYC, JOHN_DAVIES, CONCISE],
+    refs=[ENCYC, JOHN_DAVIES],
 )
 
 
