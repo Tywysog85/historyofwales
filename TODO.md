@@ -17,7 +17,6 @@ Open jobs for History of Wales. Tick a job off by deleting it. Keep this list sh
 - **Wales for peace long read through Cysill.** The Welsh of `src/peace_cy.py` and the Welsh notes in `src/peace.py` (19 November 2026) have not been through Cysill yet. Also welcome: person pages for Gwilym Davies (1879–1955) and Lord Davies (1880–1944), and timeline events for 1873 (arbitration motion) and 1938 (Temple of Peace opens).
 - **Changed the world long read through Cysill.** The Welsh of `src/worldchangers_cy.py` and the captions in `src/worldchangers.py` (19 November 2026) have not been through Cysill yet. Offered to Ifan: person pages for Thomas Jones (1810–1849), who first wrote down the Khasi language, and William Morgan (1750–1833), Richard Price’s nephew, the actuary he trained.
 - **Day-out planner through Cysill.** The words of `visit.html`, the 18 ready-made days (`visit-*.html`) and the lines for the great houses and museums in `src/visitplan.py` (14 November 2026) have not been through Cysill yet.
-
 - **After the Wikipedia swap** (18 November 2026, PR #654; full list in project file `wikipedia-swap/full-list.md`):
   - A few chips still use weak or changed sites: britishlistedbuildings copies (use Cadw), Wikisource and Commons links, Grace's Guide, a BBC mirror on pages.dev, and old addresses now spam (byig-wlb.org.uk, pmsa.org.uk, wrexhamdiocese.org.uk, GTJ). Grep the chip urls and replace them.
   - Famous facts dropped for want of a page (Bassey's Banana Boat Song, Burton's Tony, Cale's Hallelujah, Samuel Griffith's High Court and others in the list): put each back as soon as a proper page is found.
@@ -27,7 +26,6 @@ Open jobs for History of Wales. Tick a job off by deleting it. Keep this list sh
 ## In progress
 
 - **Every Welsh saint a page** (Ifan, 18 November 2026; one batch of 12 each night at 1:05 AM): batches 1–2 live (24 saints). Work queue and status: `notes/saints-master.md`; how: SKILLS.md "A page for every Welsh saint". About 400 left to check and write, in batches of 12.
-
 - **Dictionary of Welsh Biography people** (Ifan, 20 November 2026): 367 important people without a page, ranked in `notes/dwb-people-todo.md`. Daily from Mon 23 Nov 10 AM: 8 a day to 30 Nov, then 20 a day.
 - **Coflein historic sites** (Ifan, 20 November 2026): 190 sites people visit without a page, ranked in `notes/coflein-sites-todo.md`. Same daily run: 4 a day to 30 Nov, then 10 a day.
 
