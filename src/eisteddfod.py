@@ -429,8 +429,6 @@ REFS = {
    (_B, "Hywel Teifi Edwards", "The Eisteddfod", "University of Wales Press, 1990 (Writers of Wales)",
     "The short history of the Eisteddfod by its great historian; reissued in 2016.", "Hanes byr yr Eisteddfod gan ei hanesydd mawr; argraffiad newydd 2016.",
     "https://uwp.co.uk/book/the-eisteddfod"),
-   (_B, "Geraint H. Jenkins (ed.)", "A Rattleskull Genius: The Many Faces of Iolo Morganwg", "University of Wales Press, 2005",
-    "Iolo, the Gorsedd and all he gave Wales.", "Iolo, yr Orsedd a’r cyfan a roddodd i Gymru."),
    (_W, "The National Eisteddfod", "Eisteddfod locations", "eisteddfod.wales",
     "Every home of the National since 1880.", "Pob cartref i’r Genedlaethol er 1880.", "https://eisteddfod.wales/node/1428"),
    (_W, "Amgueddfa Cymru", "The Beginnings of the National Eisteddfod", "museum.wales",

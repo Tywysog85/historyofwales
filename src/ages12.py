@@ -495,7 +495,5 @@ def refs(R):
                        "How the Welsh of the 1700s rediscovered their history, poetry and music.", "Sut yr ailddarganfu Cymry’r 1700au eu hanes, eu barddoniaeth a’u cerddoriaeth."),
                       (B, "Derec Llwyd Morgan", "The Great Awakening in Wales", "Epworth Press, 1988",
                        "The Methodist revival of Harris, Rowland and Pantycelyn.", "Diwygiad Methodistaidd Harris, Rowland a Phantycelyn."),
-                      (B, "Geraint H. Jenkins (ed.)", "A Rattleskull Genius: The Many Faces of Iolo Morganwg", "University of Wales Press, 2005",
-                       "Iolo Morganwg, poet, scholar and founder of the Gorsedd, seen from every side.", "Iolo Morganwg, bardd, ysgolhaig a sylfaenydd yr Orsedd, o bob ochr."),
                       R.DWB),
     }
