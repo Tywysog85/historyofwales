@@ -116,6 +116,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Papers: cite the journal DOI (`fb-*` in `src/firstbritons.py`), checked by web search of the abstract and the university's news page. Where the paper uses "Celtic", write "the language of the Britons".
 - Gutenberg, LacusCurtius and Fordham are blocked from the cloud: tell an old author's words in your own words with the chapter, and quote only what is already on the site or checked word for word.
 
+### Checking old books for "Celt" through the PC, and a long read of witnesses (20 November 2026)
+- archive.org is refused from the cloud: write a search-and-count script (`advancedsearch.php`, each hit's `_djvu.txt`, regex `celt|kelt…` with 90-character samples into `summary.json`), put it in `_work\<job>\` with `device_commit_files`, and have Remote Control run it and push the texts you need to a throwaway `claude/<job>-research` branch.
+- Read the samples, not the counts: OCR hits like "Celtrensis" (Chester) or "celtbrem" are not Celts. A book that calls the Britons or their church Celtic is named as a source with its scan link, never put in the library; clean ones too big for a text go on the `SCANS` shelf (src/library.py).
+- Haddan and Stubbs vol. I (1869) and Giles's Historical Documents (in the library) hold every early witness to the British church in its own Latin or Greek: check a church-father claim there (`src/firstchurch.py`).
+
 ### Google Search Console warnings (19 November 2026)
 - Never mark a past happening as schema.org `Event`, even nested in `about`: Google treats Events as things to attend and asks for startDate, organizer etc. Battle pages now use `about: Thing` plus `contentLocation` (src/battlepages.py).
 - To check the sitemap: pull every `<loc>` from the live sitemap-*.xml files and `curl -I` them with `xargs -P 16`; all should be 200. Do the same for the 301 targets in `_site/_redirects` (skip `:slug` lines).

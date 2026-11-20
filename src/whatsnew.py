@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-20", "Among the first churches in the world: the books that tell of the British church", "Ymhlith eglwysi cyntaf y byd: y llyfrau sy’n sôn am eglwys y Brythoniaid",
+     "A new long read: where it is written that the church of the Britons was one of the first in the world, from Tertullian, Origen and the bishops at Arles to Gildas, Bede, the councils of Constance and Basel and Archbishop Ussher, with five old books on the subject added to the library.",
+     "Erthygl newydd: ble mae’n ysgrifenedig fod eglwys y Brythoniaid yn un o’r rhai cyntaf yn y byd, o Tertullian, Origen ac esgobion Arles i Gildas, Beda, cynghorau Konstanz a Basel a’r Archesgob Ussher, gyda phum hen lyfr ar y pwnc wedi’u hychwanegu at y llyfrgell.",
+     "story-first-church.html"),
     ("2026-11-19", "The great Welsh dictionaries, from Salesbury to Silvan Evans", "Y geiriaduron Cymraeg mawr, o Salesbury i Silvan Evans",
      "A new long read: the word-gatherers of Welsh, from William Salesbury’s first dictionary of 1547 and John Davies’s Dictionarium Duplex to Thomas Jones’s Y Gymraeg yn ei Disgleirdeb of 1688, Richards, Walters, Pughe, Spurrell and Silvan Evans, with every dictionary to read in full in the library.",
      "Erthygl newydd: casglwyr geiriau’r Gymraeg, o eiriadur cyntaf William Salesbury yn 1547 a Dictionarium Duplex John Davies i Y Gymraeg yn ei Disgleirdeb Thomas Jones yn 1688, Richards, Walters, Pughe, Spurrell a Silvan Evans, gyda phob geiriadur i’w ddarllen yn llawn yn y llyfrgell.",

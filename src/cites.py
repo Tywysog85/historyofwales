@@ -1117,6 +1117,8 @@ from againstrome import CITES as _AGRC  # noqa: E402  (Wales against Rome, src/a
 S.update(_AGRC)
 from firstbritons import CITES as _FBRC  # noqa: E402  (Where the first Britons came from, src/firstbritons.py)
 S.update(_FBRC)
+from firstchurch import CITES as _FCHC  # noqa: E402  (Among the first churches in the world, src/firstchurch.py)
+S.update(_FCHC)
 from letters import CITES as _LTRSC  # noqa: E402  (The lost letters of Welsh, src/letters.py)
 S.update(_LTRSC)
 from crymychfort import CITES as _CRYFC  # noqa: E402  (The Roman fort near Crymych, src/crymychfort.py)
