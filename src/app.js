@@ -1051,7 +1051,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       return '<i class="' + k + '">' + (st.done ? g[i] : "") + "</i>";
     }).join("");
     $("#daily-sub").textContent = st.done ? (st.win ? T("Solved in " + g.length + ". A new event at midnight.", "Wedi’i datrys mewn " + g.length + ". Digwyddiad newydd am hanner nos.") : T("The answer was " + ans + ". A new event at midnight.", "Yr ateb oedd " + ans + ". Digwyddiad newydd am hanner nos."))
-      : g.length ? T((6 - g.length) + " guesses left. Keep going!", (6 - g.length) + " cynnig ar ôl. Daliwch ati!") : T("Six guesses. A new event every midnight.", "Chwe chynnig. Her newydd bob hanner nos.");
+      : g.length ? T((6 - g.length) + " guesses left. Keep going!", (6 - g.length) + " cynnig ar ôl. Daliwch ati!") : T("A new event every midnight, UK time.", "Her newydd bob hanner nos, amser y DU.");
     $(".b-daily").classList.toggle("done", !!st.done);
   }
 

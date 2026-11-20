@@ -81,6 +81,9 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Telling real review problems from text-extraction artefacts (20 November 2026)
+Outside reviews often read the page as plain text, so "54.4%54.4%", "C y m r u" and run-together links appear. Fetch the live page (`curl -s https://historyofwales.cymru/`), drop the `l-cy` spans, strip tags, and grep for the quoted words; then look at the markup itself (aria-label, role="img", `<title>`). Only change what is wrong in the markup or the words. A stale date or old wording the reviewer quotes usually means they saw an old cached copy: compare with the live `data-md` date first.
+
 ### Third outside review: ids, titles, offline, planner (20 November 2026)
 - `build.py` `unique_ids()` makes repeated ids on a page unique (name-2…) and prints how many pages had them; `unique_titles_en()` gives clashing English titles their h1, ", saint" or ": the text".
 - `welshpages._cy_bread()` puts Welsh addresses and names in a Welsh page's breadcrumb data. Welsh "Spotted a mistake?" emails get Welsh subject and prompts in `site.js`.
