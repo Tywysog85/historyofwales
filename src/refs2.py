@@ -35,8 +35,6 @@ BARTRUM_EWGT = (P, "P. C. Bartrum (ed.)", "Early Welsh Genealogical Tracts", "Un
                 "The old pedigrees of the kings and saints of Wales, from the manuscripts.", "Hen achau brenhinoedd a seintiau Cymru, o’r llawysgrifau.")
 GLANMOR = (B, "Glanmor Williams", "Recovery, Reorientation and Reformation: Wales c.1415–1642", "Clarendon Press, 1987",
            "Wales from Glyndŵr to the Civil War: the Tudors, the Acts of Union and the Welsh Bible.", "Cymru o Glyndŵr i’r Rhyfel Cartref: y Tuduriaid, y Deddfau Uno a’r Beibl Cymraeg.")
-GHJ_FOUND = (B, "Geraint H. Jenkins", "The Foundations of Modern Wales: Wales 1642–1780", "Clarendon Press, 1987",
-             "The age of the circulating schools, the Methodist revival and the first Welsh books for the people.", "Oes yr ysgolion cylchynol, y diwygiad Methodistaidd a’r llyfrau Cymraeg cyntaf i’r werin.")
 KOM = (B, "Kenneth O. Morgan", "Rebirth of a Nation: Wales 1880–1980", "Oxford University Press and University of Wales Press, 1981",
        "Modern Wales, from the Liberal age to the eve of devolution.", "Cymru fodern, o oes y Rhyddfrydwyr hyd at drothwy datganoli.")
 MERTHYR = (B, "Gwyn A. Williams", "The Merthyr Rising", "Croom Helm, 1978",
@@ -233,8 +231,7 @@ PAGES = {
                     "The Welsh Bible that gave the language its standard written form.", "Y Beibl Cymraeg a roddodd i’r iaith ei ffurf ysgrifenedig safonol."),
                    BOWEN, GLANMOR,
                    (B, "Ralph A. Griffiths and Roger S. Thomas", "The Making of the Tudor Dynasty", "Alan Sutton, 1985",
-                    "The Welsh family that won the crown at Bosworth.", "Y teulu Cymreig a enillodd y goron yn Bosworth."),
-                   GHJ_FOUND),
+                    "The Welsh family that won the crown at Bosworth.", "Y teulu Cymreig a enillodd y goron yn Bosworth.")),
     "era-industrial": L(AH_JOHN, MERTHYR, RHONDDA, IGJ, QUARRY, KOM),
     "era-modern": L(KOM, JOHNES, FED,
                     (B, "John Davies", "Broadcasting and the BBC in Wales", "University of Wales Press, 1994",
@@ -500,8 +497,6 @@ SHELF_EXTRA = {
          "Four and a half centuries in one volume.", "Pedair canrif a hanner mewn un gyfrol."),
         (B, "Prys Morgan", "The Eighteenth Century Renaissance", "Christopher Davies, 1981",
          "The great revival of Welsh learning, poetry and pride in the 1700s.", "Adfywiad mawr dysg, barddoniaeth a balchder Cymreig yn y 1700au."),
-        (B, "Geraint H. Jenkins", "Literature, Religion and Society in Wales, 1660–1730", "University of Wales Press, 1978",
-         "The Welsh books that taught a nation to read.", "Y llyfrau Cymraeg a ddysgodd genedl i ddarllen."),
         (B, "Eifion Evans", "Daniel Rowland and the Great Evangelical Awakening in Wales", "Banner of Truth Trust, 1985",
          "The preacher of Llangeitho and the Methodist revival.", "Pregethwr Llangeitho a’r diwygiad Methodistaidd."),
     ],

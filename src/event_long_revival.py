@@ -6,7 +6,7 @@ holds". Edward Lhuyd's "Celtic" was his name for a family of languages, never fo
 the Cymry. John Evans went to look for the "Welsh Indians" (EDITORIAL.md, Madog).
 """
 from refs import P, B, W, JOHN_DAVIES, LAND_OF_MY_FATHERS, CADW, LHUYD
-from refs2 import (GHJ_FOUND, GWYN_WILLIAMS, PARRY, JOHNSTON, ENCYC, DWB, NLW, MERTHYR)
+from refs2 import (GWYN_WILLIAMS, PARRY, JOHNSTON, ENCYC, DWB, NLW, MERTHYR)
 
 C = "https://creativecommons.org/licenses/"
 SA3, SA4, SA2, SA25, BY3, BY4, BY2 = (
@@ -343,7 +343,7 @@ LONG["Lhuyd shows Welsh has sister tongues"] = dict(
         "!! lily",
         "Bu farw yn ei ystafell yn yr Ashmolean ar 30 Mehefin 1709, yn ddim ond 49 oed, a’i gladdu yn Eil y Cymry yn eglwys San Mihangel.[[cite:g36-ashmolean-lhwyd,pv-lhuyd-dwb]]",
     ],
-    refs=[LHUYD, LHWYD_BK, GHJ_FOUND],
+    refs=[LHUYD, LHWYD_BK, JOHN_DAVIES],
 )
 
 LONG["The Mirror of the First Ages"] = dict(
@@ -380,7 +380,7 @@ LONG["The Mirror of the First Ages"] = dict(
         "## Theophilus Evans",
         "Bedyddiwyd Evans ym mis Chwefror 1693, yn fab i Charles Evans o Ben-y-wenallt ger Castellnewydd Emlyn, a’i ordeinio’n ddiacon yn 1717 ac yn offeiriad yn 1718. O 1738 bu’n dal Llangamarch ym Mrycheiniog. Dywedir mai ef a ganfu rinwedd iachusol dyfroedd Llanwrtyd. Bu farw ar 11 Medi 1767.[[cite:pt-theo-dwb]]",
     ],
-    refs=[PARRY, JOHNSTON, GHJ_FOUND],
+    refs=[PARRY, JOHNSTON, JOHN_DAVIES],
 )
 
 LONG["Printing comes to Wales"] = dict(
@@ -413,7 +413,7 @@ LONG["Printing comes to Wales"] = dict(
         "## I Gaerfyrddin",
         "Tua 1725 symudodd Carter ei wasg i Gaerfyrddin. Priododd Ann Lewis yng Nghenarth yn 1721 a’i gladdu yn eglwys San Pedr, Caerfyrddin, ar 4 Mai 1741.[[cite:rv-carter-dwb]]",
     ],
-    refs=[LIBRI, GHJ_FOUND, DWB],
+    refs=[LIBRI, JOHN_DAVIES, DWB],
 )
 
 LONG["Yale"] = dict(
@@ -531,7 +531,7 @@ LONG["The circulating schools"] = dict(
         "Ganed Jones ym Mhant-yr-efel ym mhlwyf Penboyr, Sir Gaerfyrddin, yn 1683 a daeth yn rheithor Llanddowror yn 1716, lle arhosodd am weddill ei oes. Trwy ei bregethu y daeth Daniel Rowland i’r ffydd, ac fe’i hystyrir yn rhagflaenydd y diwygiad Methodistaidd yng Nghymru.[[cite:g36-dwb-gjones,g03-bbc-gjones,ag-dwb-rowland]]",
         "Bu farw yng nghartref Madam Bevan yn Nhalacharn ar 8 Ebrill 1761, yn 77 oed, ac mae’n gorwedd yn eglwys Llanddowror.[[cite:g36-dwb-gjones]]",
     ],
-    refs=[GHJ_FOUND, JOHN_DAVIES, DWB],
+    refs=[JOHN_DAVIES, DWB],
 )
 
 LONG["The Methodist revival"] = dict(
@@ -568,7 +568,7 @@ LONG["The Methodist revival"] = dict(
         "## Pobl wedi’u newid",
         "Bu farw Harris ar 21 Gorffennaf 1773 a’i gladdu ger canllaw’r allor yn eglwys Talgarth. Bu farw Rowland ar 16 Hydref 1790 ac mae’n gorwedd yn Llangeitho.[[cite:pv-harris-dwb,ag-dwb-rowland]]",
     ],
-    refs=[TUDUR_HARRIS, GHJ_FOUND, JOHN_DAVIES],
+    refs=[TUDUR_HARRIS, JOHN_DAVIES],
 )
 
 LONG["Pantycelyn’s first hymns"] = dict(
@@ -643,7 +643,7 @@ LONG["Charts of the Welsh coast"] = dict(
         "Fe’i bedyddiwyd ar 2 Mawrth 1701, mab hynaf Morris ap Rhisiart Morris o blwyf Llanfihangel Tre’r Beirdd ym Môn, a’r hynaf o’r pedwar brawd Morris: Lewis, Richard, William a John.[[cite:pt-lmorris-dwb]]",
         "Roedd yn fardd hefyd, fel Llewelyn Ddu o Fôn, a phan sefydlodd ei frawd Richard y Cymmrodorion yn 1751, breuddwydiai Lewis am ei gwneud yn academi i Gymru. Yn ddiweddarach bu’n gweithio ym mwyngloddiau plwm Ceredigion. Bu farw ar 11 Ebrill 1765 ac mae’n gorwedd yn Llanbadarn Fawr.[[cite:pt-lmorris-dwb,g12-dwb-lmorris]]",
     ],
-    refs=[ENCYC, DWB, GHJ_FOUND],
+    refs=[ENCYC, DWB, JOHN_DAVIES],
 )
 
 LONG["The Cymmrodorion"] = dict(
@@ -678,7 +678,7 @@ LONG["The Cymmrodorion"] = dict(
         "## Ar waith o hyd",
         "Cyfarfu ail Gymdeithas y Cymmrodorion o 1820 hyd 1843, ac adferwyd y gymdeithas yn 1873, ochr yn ochr â Chymdeithas yr Eisteddfod Genedlaethol. Mae wedi cyhoeddi Y Cymmrodor er 1875 a’i Thrafodion er 1893, ac er 1883 mae ei medal wedi anrhydeddu oes o wasanaeth i Gymru.[[cite:g36-cymm-history,g12-cymm-history]]",
     ],
-    refs=[ENCYC, GHJ_FOUND, JOHN_DAVIES],
+    refs=[ENCYC, JOHN_DAVIES],
 )
 
 LONG["The family at Trefeca"] = dict(
@@ -716,7 +716,7 @@ LONG["The family at Trefeca"] = dict(
         "Agorodd Iarlles Huntingdon goleg yn Nhrefeca-isaf yn 1768 i hyfforddi pregethwyr. Yn 1842 agorodd coleg y Methodistiaid Calfinaidd yn hen gartref Harris, a chodi’r capel presennol. Heddiw Coleg Trefeca yw canolfan hyfforddi lleygwyr Eglwys Bresbyteraidd Cymru, gydag amgueddfa ar y safle.[[cite:g12-cadw-trefeca,pv-harris-dwb]]",
         "!! stone",
     ],
-    refs=[TUDUR_HARRIS, GHJ_FOUND, CADW],
+    refs=[TUDUR_HARRIS, JOHN_DAVIES, CADW],
 )
 
 LONG["Iron at Merthyr"] = dict(
@@ -964,7 +964,7 @@ LONG["Thomas Charles’s schools"] = dict(
         "Rhoddodd hefyd i Gymru ei Eiriadur Ysgrythyrol, o 1805. Bu farw ar 5 Hydref 1814 ac mae’n gorwedd yn Llanycil, ger Llyn Tegid.[[cite:rv-charles-dwb]]",
         "!! llanycil",
     ],
-    refs=[JENKINS_CHARLES, GHJ_FOUND, JOHN_DAVIES],
+    refs=[JENKINS_CHARLES, JOHN_DAVIES],
 )
 
 LONG["The Corwen eisteddfod"] = dict(
@@ -1004,7 +1004,7 @@ LONG["The Corwen eisteddfod"] = dict(
         "Sefydlwyd y gymdeithas yn Llundain yn 1770, ac Owain Myfyr, ei llywydd o 1771 a sawl tro wedyn, oedd ei henaid. Cyhoeddodd gerddi Dafydd ap Gwilym yn 1789 a’r Myvyrian Archaiology o 1801, a thrwy ei heisteddfodau yn 1789 rhoddodd i’r eisteddfod ei ffurf fodern.[[cite:pv-myfyr-dwb,g36-cymm-history]]",
         "!! stones",
     ],
-    refs=[HTE, GHJ_FOUND, JOHN_DAVIES],
+    refs=[HTE, JOHN_DAVIES],
 )
 
 LONG["The first Gorsedd"] = dict(

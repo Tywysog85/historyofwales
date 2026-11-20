@@ -269,9 +269,6 @@ EVENTS = [
 ]
 
 # ---------------------------------------------------------------- reading lists
-JENKINS = (_B, "Geraint H. Jenkins", "The Foundations of Modern Wales: Wales 1642–1780", "Clarendon Press and University of Wales Press, 1987",
-           "The war, the Puritan years and the century after, told by the leading historian of early modern Wales.",
-           "Y rhyfel, y blynyddoedd Piwritanaidd a’r ganrif wedyn, gan brif hanesydd Cymru’r cyfnod modern cynnar.")
 PHILLIPS = (_O, "John Roland Phillips", "Memoirs of the Civil War in Wales and the Marches, 1642–1649", "Longmans, Green, London, 1874 (two volumes)",
             "The great old history of the war in Wales, with the letters and reports of the day printed in full.",
             "Hen hanes mawr y rhyfel yng Nghymru, gyda llythyrau ac adroddiadau’r dydd wedi’u hargraffu’n llawn.")
@@ -292,14 +289,14 @@ _CADW = (_W, "Cadw", "Raglan, Harlech, Denbigh and Conwy castles", "cadw.gov.wal
          "The castles of the war, their sieges and how to visit them.", "Cestyll y rhyfel, eu gwarchaeau a sut i ymweld â hwy.",
          "https://cadw.gov.wales/visit/places-to-visit/raglan-castle")
 REFS = {
- "civil-war": dict(dwb=["morgan-llwyd", "william-wroth", "henry-vaughan"], items=[PHILLIPS, LAWS, ACTS, JENKINS, BOWEN, JOHN_DAVIES, _DWB, _CADW]),
+ "civil-war": dict(dwb=["morgan-llwyd", "william-wroth", "henry-vaughan"], items=[PHILLIPS, LAWS, ACTS, BOWEN, JOHN_DAVIES, _DWB, _CADW]),
  "kingdom-divided": dict(dwb=["william-wroth", "morgan-llwyd"], items=[
    (_B, "Lloyd Bowen", "Dismantling prerogative government: the Council in the Marches and the Long Parliament", "English Historical Review 122 (2007), 1258–1286",
     "How the court at Ludlow was brought down in 1641 and 1642.", "Sut y dygwyd y llys yn Llwydlo i lawr yn 1641 a 1642.",
     "https://orca.cardiff.ac.uk/id/eprint/32539/"),
-   PHILLIPS, JENKINS, JOHN_DAVIES, _DWB]),
- "war-in-the-valleys": dict(items=[PHILLIPS, LAWS, JENKINS, JOHN_DAVIES, _DWB, _CADW]),
- "second-war": dict(dwb=["morgan-llwyd", "henry-vaughan", "john-ap-john"], items=[ACTS, LAWS, PHILLIPS, BOWEN, JENKINS, JOHN_DAVIES, _DWB]),
+   PHILLIPS, JOHN_DAVIES, _DWB]),
+ "war-in-the-valleys": dict(items=[PHILLIPS, LAWS, JOHN_DAVIES, _DWB, _CADW]),
+ "second-war": dict(dwb=["morgan-llwyd", "henry-vaughan", "john-ap-john"], items=[ACTS, LAWS, PHILLIPS, BOWEN, JOHN_DAVIES, _DWB]),
 }
 
 # ---------------------------------------------------------------- the sources beside the claims (cites.py adds them)
