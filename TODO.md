@@ -27,6 +27,9 @@ Open jobs for History of Wales. Tick a job off by deleting it. Keep this list sh
 
 - **Every Welsh saint a page** (Ifan, 18 November 2026; one batch of 12 each night at 1:05 AM): batches 1–2 live (24 saints). Work queue and status: `notes/saints-master.md`; how: SKILLS.md "A page for every Welsh saint". About 400 left to check and write, in batches of 12.
 
+- **Dictionary of Welsh Biography people** (Ifan, 20 November 2026): 367 important people without a page, ranked in `notes/dwb-people-todo.md`. Daily from Mon 23 Nov 10 AM: 8 a day to 30 Nov, then 20 a day.
+- **Coflein historic sites** (Ifan, 20 November 2026): 190 sites people visit without a page, ranked in `notes/coflein-sites-todo.md`. Same daily run: 4 a day to 30 Nov, then 10 a day.
+
 ## Ideas, not started
 
 - More people, events and places for every age.
