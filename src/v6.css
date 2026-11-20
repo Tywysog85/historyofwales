@@ -1380,3 +1380,13 @@ section > .wrap > * + h2:not([class])::before { content: ""; position: absolute;
 section > .wrap > h2:not([class]) + p { margin-top: .8rem; max-width: 70ch; color: var(--muted); line-height: 1.6 }
 section > .wrap > h2:not([class]) + p + .lib-books { margin-top: 1.4rem }
 section > .wrap > .l-jump + h2:not([class]) { margin-top: clamp(2rem, 5vw, 3rem) }
+/* "Books and writings" on each author's page (src/author_books.py, 20 Nov 2026) */
+.author-books .ab-list { list-style: none; padding: 0; margin: .6rem 0 0 }
+.author-books .ab-list li { padding: .55rem 0; border-bottom: 1px solid rgba(255,255,255,.08) }
+.author-books .ab-y { display: inline-block; min-width: 6.5rem; color: var(--gold); font-variant-numeric: tabular-nums; margin-right: .4rem }
+.author-books cite { font-style: italic }
+.author-books a { color: inherit; text-decoration-color: var(--gold) }
+.author-books .ab-tag { font-size: .78rem; color: #9aa0ad; margin-left: .3rem }
+.author-books .ref-n { display: block; margin-top: .15rem; font-size: .9rem; color: #b4b9c4 }
+.author-books .ref-buy { display: block; margin-top: .2rem; font-size: .8rem; color: #9aa0ad } .author-books .ref-buy a { color: var(--gold); text-decoration: none }
+@media print { .author-books .ref-n, .author-books .ab-y { color: #000 } .author-books .ref-buy { display: none } }
