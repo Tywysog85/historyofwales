@@ -199,6 +199,7 @@ for _ev in D.EVENTS:  # any other event page shows its own place's picture at th
     if _ev[10] and "place-" + _ev[10] in GP.GALLERY:
         PX.PAGE.setdefault(EP.href(_ev), "g:place-" + _ev[10])
 import authors as AU  # noqa: E402  (the authors on the Books and authors page)
+import author_books as AUB  # noqa: E402  (the "Books and writings" box on each author's page, Ifan 20 Nov 2026)
 import ylolfa as YLF  # noqa: E402  (Y Lolfa books: the "Y Lolfa" section of the Books and authors page)
 import cymroglyphics as CGL  # noqa: E402  (Wilson and Blackett's shop: the "Cymroglyphics" section of the Books and authors page)
 F.STORIES = AD.newest("story", F.STORIES)  # long reads: the newest first everywhere (index, home page)
@@ -1409,6 +1410,22 @@ def top_dup(slug):
     return " top-dup" if own and PX.framed(path, ref) else ""
 
 
+_AB_READY = []
+
+
+def author_books(slug):
+    """The "Books and writings" box (src/author_books.py), with the reading-list books by the same author added once."""
+    if not _AB_READY:
+        items = [it for v in list(REF.REFS.values()) + list(REF2.PAGES.values()) if v for it in v["items"]]
+        items += [it for ex in REF2.SHELF_EXTRA.values() for it in ex]
+        AUB.setup(D.PEOPLE, items)
+        _AB_READY.append(1)
+
+    def shop(who, title):
+        return buyl(who, title)
+    return AUB.box(slug, bi, e, shop)
+
+
 def person_page(p):
     slug, eid = p[0], p[1]
     era = ERA[eid]
@@ -1441,6 +1458,7 @@ def person_page(p):
     listen = LSN.page_player("person", slug, p[3], p[4], p[7], p[8], long_en, long_cy, e)   # nothing until it is recorded
     main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
             + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait" + top_dup(slug), "person-" + slug) + NM.person_box(slug, bi) + PP.box(slug, bi, e) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
+            + author_books(slug)
             + PERSON_EXTRA.get(slug, lambda: "")()
             + arthur_circle(slug)
             + mabinogi_circle(slug)

@@ -254,6 +254,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - `tools/library/make_kymry.py <djvu.txt>`: one Google scan, no hOCR: blank-line blocks are paragraphs, page furniture dropped, page-split paragraphs joined, `make_english2.Mender` mends, a capital R misread as E/B/H is put back from the other books' words (delete the book's own JSON first, or the Mender learns its slips). One chapter per era.
 - A book that argues the Welsh are NOT Celts passes the library rule (Betham, Morgan). A person whose own book is only on the scans shelf gets the "Read it in full" button from `SCAN_TOP` (build.py person_page calls `scan_btn`).
 
+### Every author's books on their own page (20 November 2026)
+- `src/author_books.py`: `W[person slug]` = (date, title as published, note EN, note CY, link). Link: `library-<id>.html`, `book-<id>.html`, `text-<id>.html`, `ia:<archive.org id>` or `https://…`; none and 1850 or later gets Buy links.
+- `author_books()` in build.py draws the "Books and writings" box after the main part of each person page, oldest first, and adds reading-list books whose author line is the person's exact name (`NOT_AUTO` skips namesakes).
+- A book calling the Welsh Celtic may be named there, never put in the library. To add a writer, add one line to `W`; the build warns on a slug with no page.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.
