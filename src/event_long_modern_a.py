@@ -3,7 +3,7 @@ clearing of Epynt, 1914–1940): see src/event_long.py for the format.
 Every source in CITES was opened and read before it went in (EDITORIAL.md, "Sources beside the claims").
 """
 from refs import P, B, W, JOHN_DAVIES
-from refs2 import (GWYN_WILLIAMS, CONCISE, ENCYC, DWB, KOM, FED)
+from refs2 import (GWYN_WILLIAMS, ENCYC, DWB, KOM, FED)
 from event_long_industrial_c import GRIGG_LG
 
 C = "https://creativecommons.org/licenses/"

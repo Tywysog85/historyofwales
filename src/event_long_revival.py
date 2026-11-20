@@ -6,7 +6,7 @@ holds". Edward Lhuyd's "Celtic" was his name for a family of languages, never fo
 the Cymry. John Evans went to look for the "Welsh Indians" (EDITORIAL.md, Madog).
 """
 from refs import P, B, W, JOHN_DAVIES, LAND_OF_MY_FATHERS, CADW, LHUYD
-from refs2 import (GHJ_FOUND, GWYN_WILLIAMS, CONCISE, PARRY, JOHNSTON, ENCYC, DWB, NLW, MERTHYR)
+from refs2 import (GHJ_FOUND, GWYN_WILLIAMS, PARRY, JOHNSTON, ENCYC, DWB, NLW, MERTHYR)
 
 C = "https://creativecommons.org/licenses/"
 SA3, SA4, SA2, SA25, BY3, BY4, BY2 = (
