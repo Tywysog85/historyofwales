@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-20", "Iron at Llyn Fawr and the coming from Troy", "Haearn yn Llyn Fawr a’r dyfodiad o Gaerdroea",
+     "A new part of the long read on where the first Britons came from: the Llyn Fawr hoard from the Rhondda, with some of the first iron in Britain, made about 675 BC; Alan Wilson and Baram Blackett’s dating of Troy to about 650 BC; and how the new metal and skills fit a smaller company of incomers from Troy.",
+     "Rhan newydd o’r erthygl ar o ble y daeth y Brythoniaid cyntaf: celc Llyn Fawr o’r Rhondda, gyda pheth o’r haearn cyntaf ym Mhrydain, a wnaed tua 675 CC; dyddiad Alan Wilson a Baram Blackett i Gaerdroea, tua 650 CC; a sut mae’r metel a’r crefftau newydd yn cyd-fynd â chwmni llai o newydd-ddyfodiaid o Gaerdroea.",
+     "story-first-britons.html"),
     ("2026-11-20", "Did Pytheas call the Britons Celts? What Strabo really wrote", "A alwodd Pytheas y Brythoniaid yn Geltiaid? Beth a ysgrifennodd Strabo",
      "A new long read on the 2025 claim that the explorer Pytheas called the Britons “Keltoi” about 320 BC: the one passage, Strabo 2.1.18, read in its own Greek, where the word is Hipparchus’s guess and Strabo answers, “though I think they are Britons”.",
      "Erthygl newydd ar honiad 2025 i’r fforiwr Pytheas alw’r Brythoniaid yn “Keltoi” tua 320 CC: yr un darn, Strabo 2.1.18, wedi’i ddarllen yn ei Roeg ei hun, lle mae’r gair yn ddyfaliad gan Hipparchus a Strabo’n ateb, “ond credaf i mai Brythoniaid ydynt”.",

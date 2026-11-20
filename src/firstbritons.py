@@ -20,6 +20,9 @@
 #    check a translation word for word). Probert's triad wording checked against the Wikisource copy of his 1823 book.
 # Already on the site (cites.S): Historia Brittonum (Giles), Geoffrey (Evans), Paviland, Goldcliff, Tinkinswood,
 # Tŷ Newydd, the bluestones, the Mold cape, the Great Orme (Williams and Le Carlier de Veslud, Antiquity 2019).
+# 20 November 2026 (Ifan): added "Iron at Llyn Fawr, about 650 BC": Wilson and Blackett's Trojan War of 650 BC (Trafford
+# 2009), the Llyn Fawr hoard (Museum Wales collection pages, Fox 1939), and Ifan's view that the Trojans were a smaller
+# company of incomers; the DNA (Patterson 2022) shows no second great wave then. Hallstatt = a continental style.
 # Left out on purpose: Alan Wilson's lost tribes and Mesopotamia claims (the coordinator's brief).
 # House rules (EDITORIAL.md): Britons and the Cymry, never "Celts"; "AD" only before 1000; "I" voice.
 
@@ -61,13 +64,16 @@ FIGS = {
     "brut": _f("Brut y Brenhinedd, folio 1v (4781276).jpg", "National Library of Wales", _CC0,
                "A page of Brut y Brenhinedd, the Welsh Chronicle of the Kings that begins with Brutus",
                "Tudalen o Brut y Brenhinedd, y cronicl Cymraeg sy’n dechrau gyda Brutus", 707, 883),
+    "llynfawr": _f("Amgueddfa Cymru - bronze & iron tools and weapons - 38626.jpeg", "Amgueddfa Cymru – Museum Wales", _SA4,
+                   "Bronze and iron things from the Llyn Fawr hoard, buried about 2,700 years ago: harness discs, axes, sickles and, on the right, the new iron weapons",
+                   "Pethau efydd a haearn o gelc Llyn Fawr, a gladdwyd tua 2,700 o flynyddoedd yn ôl: disgiau harnais, bwyeill, crymanau ac, ar y dde, yr arfau haearn newydd", 4000, 3191),
 }
 TOP = "Bryn Celli Ddu Burial Chamber 20171019 west side with replica of pattern stone.jpg"
 TOP_CREDIT = ("Otter", "CC BY-SA 4.0", _SA4[1],
               "Bryn Celli Ddu on Ynys Môn, raised by the farming people of the New Stone Age",
               "Bryn Celli Ddu ar Ynys Môn, a godwyd gan bobl ffermio Oes Newydd y Cerrig")
 
-STORY = dict(id="first-britons", era="ancient", art="ship", mins=11, figs=FIGS,
+STORY = dict(id="first-britons", era="ancient", art="ship", mins=13, figs=FIGS,
   people=["geoffrey-of-monmouth", "iolo-morganwg"],
   places=["tinkinswood", "pentreifan", "brynceliddu", "barclodiad", "orme", "paviland"],
   events=["Brutus comes to the Island of Britain"],
@@ -76,11 +82,12 @@ STORY = dict(id="first-britons", era="ancient", art="ship", mins=11, figs=FIGS,
          ("story-copper-kingdom.html", "The copper kingdom", "Teyrnas y copr"),
          ("story-stones.html", "The standing stones of Wales", "Meini hirion Cymru"),
          ("story-hillforts.html", "The hill forts of Wales", "Bryngaerau Cymru"),
-         ("story-bruts.html", "The Welsh Bruts", "Y Brutiau Cymraeg")],
+         ("story-bruts.html", "The Welsh Bruts", "Y Brutiau Cymraeg"),
+         ("story-wilson-blackett.html", "Alan Wilson and Baram Blackett", "Alan Wilson a Baram Blackett")],
   en="Where the first Britons came from: the evidence of the ground and the story of Brutus",
   cy="O ble y daeth y Brythoniaid cyntaf: tystiolaeth y tir a stori Brutus",
-  sumEn="Welsh tradition holds that the Britons came from Troy, by way of Gaul, in the days of Brutus. Ancient DNA tells of farmers from Anatolia, the Beaker people from beyond the Black Sea, and a great crossing from Gaul around 1000 BC, while British tin reached the Mediterranean in the age of Troy. How the evidence fits the story.",
-  sumCy="Mae traddodiad Cymru yn dal i’r Brythoniaid ddod o Gaerdroea, drwy Âl, yn nyddiau Brutus. Mae DNA hynafol yn sôn am ffermwyr o Anatolia, pobl y Bicer o’r tu hwnt i’r Môr Du, a chroesiad mawr o Âl tua 1000 CC, tra cyrhaeddodd tun Prydain Fôr y Canoldir yn oes Caerdroea. Sut mae’r dystiolaeth yn cyd-fynd â’r stori.",
+  sumEn="Welsh tradition holds that the Britons came from Troy, by way of Gaul, in the days of Brutus. Ancient DNA tells of farmers from Anatolia, the Beaker people from beyond the Black Sea, and a great crossing from Gaul around 1000 BC, while British tin reached the Mediterranean in the age of Troy, and the first iron in Britain, found at Llyn Fawr in the Rhondda, came from the continent around 650 BC. How the evidence fits the story.",
+  sumCy="Mae traddodiad Cymru yn dal i’r Brythoniaid ddod o Gaerdroea, drwy Âl, yn nyddiau Brutus. Mae DNA hynafol yn sôn am ffermwyr o Anatolia, pobl y Bicer o’r tu hwnt i’r Môr Du, a chroesiad mawr o Âl tua 1000 CC, tra cyrhaeddodd tun Prydain Fôr y Canoldir yn oes Caerdroea, a daeth yr haearn cyntaf ym Mhrydain, a gafwyd yn Llyn Fawr yn y Rhondda, o’r cyfandir tua 650 CC. Sut mae’r dystiolaeth yn cyd-fynd â’r stori.",
   pEn=_EN, pCy=_CY)
 
 # ---------------------------------------------------------------- reading list
@@ -113,6 +120,13 @@ REFS = {
     "British tin in the eastern Mediterranean in the 1200s and 1100s BC. Free to read.",
     "Tun Prydain yn nwyrain Môr y Canoldir yn y 1200au a’r 1100au CC. Am ddim i’w ddarllen.",
     "https://doi.org/10.1371/journal.pone.0218326"),
+   (_B, "Alan Wilson and Baram Blackett", "The Trojan War of 650 BC: Fractured History", "Trafford Publishing, 2009",
+    "Their case for dating the war at Troy to about 650 BC.",
+    "Eu hachos dros ddyddio rhyfel Caerdroea i tua 650 CC."),
+   (_W, "Amgueddfa Cymru – Museum Wales", "Early Iron Age iron sword, Llyn Fawr", "Collections Online",
+    "One of the first iron swords made in Britain, from the Llyn Fawr hoard.",
+    "Un o’r cleddyfau haearn cyntaf a wnaed ym Mhrydain, o gelc Llyn Fawr.",
+    "https://museum.wales/collections/online/object/a6a923f6-c921-3668-bd34-24410e281f55"),
  ]),
 }
 
@@ -168,4 +182,25 @@ CITES = dict([
          "translated by William Probert, 1823", "cyfieithiad William Probert, 1823",
          "The first of the three pillars of the nation of the Isle of Britain: Hu the Mighty, who brought the nation of the Cambrians first to the Isle of Britain, from the Summer Country called Defrobani, where Constantinople now stands.",
          "Y cyntaf o dair colofn cenedl Ynys Prydain: Hu Gadarn, a ddaeth â chenedl y Cymry gyntaf i Ynys Prydain, o Wlad yr Haf a elwir Deffrobani, lle saif Caergystennin heddiw."),
+    _src("fb-wilson", "Wilson and Blackett, 2009", "Wilson a Blackett, 2009",
+         "The Trojan War of 650 BC: Fractured History",
+         "Alan Wilson and Baram Blackett, Trafford Publishing, 2009", "Alan Wilson a Baram Blackett, Trafford Publishing, 2009",
+         "The two historians set the war at Troy around 650 BC rather than around 1200 BC, which brings the Trojans’ road west, and the coming of Brutus, into the centuries after it.",
+         "Mae’r ddau hanesydd yn gosod rhyfel Caerdroea tua 650 CC yn hytrach na thua 1200 CC, sy’n dod â thaith y Troiaid tua’r gorllewin, a dyfodiad Brutus, i’r canrifoedd ar ei ôl."),
+    _src("fb-llynfawr-sword", "Amgueddfa Cymru: Llyn Fawr iron sword", "Amgueddfa Cymru: cleddyf haearn Llyn Fawr",
+         "Early Iron Age iron sword, Llyn Fawr, Rhigos", "Amgueddfa Cymru – Museum Wales, Collections Online", "Amgueddfa Cymru, Casgliadau Ar-lein",
+         "Made about 2,700 years ago at the very beginning of the Iron Age, by a smith still trying out the new metal, who hammered the iron so that it would look as if it had been cast in bronze; part of the Llyn Fawr hoard, Hallstatt C.",
+         "Wedi’i wneud tua 2,700 o flynyddoedd yn ôl ar ddechrau cyntaf Oes yr Haearn, gan of a oedd yn dal i roi cynnig ar y metel newydd, ac a forthwyliodd yr haearn fel y byddai’n edrych fel petai wedi’i fwrw mewn efydd; rhan o gelc Llyn Fawr, Hallstatt C.",
+         url="https://museum.wales/collections/online/object/a6a923f6-c921-3668-bd34-24410e281f55"),
+    _src("fb-llynfawr-cauldron", "Amgueddfa Cymru: Llyn Fawr cauldron", "Amgueddfa Cymru: pair Llyn Fawr",
+         "Early Iron Age bronze cauldron, Llyn Fawr", "Amgueddfa Cymru – Museum Wales, Collections Online", "Amgueddfa Cymru, Casgliadau Ar-lein",
+         "A bronze cauldron of the Early Iron Age from the hoard buried in the peat of Llyn Fawr, kept by the National Museum in Cardiff.",
+         "Pair efydd o Oes gynnar yr Haearn o’r celc a gladdwyd ym mawn Llyn Fawr, yng ngofal yr Amgueddfa Genedlaethol yng Nghaerdydd.",
+         url="https://museum.wales/collections/online/object/67fac2d9-634f-3388-8ca9-58edb2373764"),
+    _src("fb-fox-llynfawr", "Fox, 1939", "Fox, 1939",
+         "A second cauldron and an iron sword from the Llyn Fawr hoard, Rigos, Glamorganshire",
+         "Cyril Fox, The Antiquaries Journal 19 (1939)", "Cyril Fox, The Antiquaries Journal 19 (1939)",
+         "The report of the second cauldron and the iron sword found at Llyn Fawr, and their place in the hoard.",
+         "Yr adroddiad ar yr ail bair a’r cleddyf haearn a gafwyd yn Llyn Fawr, a’u lle yn y celc.",
+         url="https://www.cambridge.org/core/journals/antiquaries-journal/article/abs/second-cauldron-and-an-iron-sword-from-the-llyn-fawr-hoard-rhigos-glamorganshire/3884F8913F372DE489F49D79AE792AB2"),
 ])
