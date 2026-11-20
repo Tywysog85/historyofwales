@@ -771,6 +771,16 @@ DICTS = [
 
 # Other big old books, read as scans (Ifan, 18 Nov 2026)
 SCANS = [
+    ("Matthew Parker", "De Antiquitate Britannicae Ecclesiae", "London, 1572", "On the Antiquity of the British Church, by the archbishop of Canterbury, in Latin: the church of the Britons that was there long before Augustine came.",
+     "Am Hynafiaeth yr Eglwys Frythonig, gan archesgob Caergaint, yn Lladin: eglwys y Brythoniaid a oedd yno ymhell cyn i Awstin ddod.", "bim_early-english-books-1475-1640_de-antiquitate-britannic_parker-matthew-abp_1572"),
+    ("James Ussher", "Britannicarum Ecclesiarum Antiquitates", "Dublin, 1639", "The Antiquities of the British Churches: every witness to the faith in Britain, from the first preaching to Pelagius and Garmon, gathered by the archbishop of Armagh, in Latin.",
+     "Hynafiaethau’r Eglwysi Brythonig: pob tyst i’r ffydd ym Mhrydain, o’r pregethu cyntaf hyd Pelagius a Garmon, wedi’u casglu gan archesgob Armagh, yn Lladin.", "bub_gb_VwEVG8kIXzcC"),
+    ("Henry Spelman", "Concilia, Decreta, Leges, Constitutiones, volume I", "London, 1639", "The councils of the churches of Britain, beginning with the British church before the English came, in Latin.",
+     "Cynghorau eglwysi Prydain, gan ddechrau gyda’r eglwys Frythonig cyn i’r Saeson ddod, yn Lladin.", "bim_early-english-books-1475-1640_concilia-decreta-leges_spelman-sir-henry_1639"),
+    ("Thomas Fuller", "The Church-History of Britain, volume I", "1655; this edition 1868", "Book I tells of the first preaching of the faith among the Britons, Lucius, the martyrs and the British bishops.",
+     "Mae Llyfr I yn sôn am bregethu cyntaf y ffydd ymhlith y Brythoniaid, Lleurwg, y merthyron a’r esgobion Brythonig.", "churchhistoryofb01fulluoft"),
+    ("Theophilus Evans", "Drych y Prif Oesoedd", "Shrewsbury, 1716", "The first edition of the best-loved history book in Welsh; its second part tells of the preaching of the gospel in Britain.",
+     "Argraffiad cyntaf y llyfr hanes mwyaf annwyl yn y Gymraeg; mae’r ail ran yn sôn am bregethu’r efengyl ym Mhrydain.", "bim_eighteenth-century_drych-y-prif-oesoedd-yn-_evans-theophilus_1716"),
     ("Edward Lhuyd", "Archaeologia Britannica, volume I: Glossography", "Oxford, 1707", "Lhuyd’s great comparison of the languages of Wales, Cornwall, Brittany, Ireland and Scotland, from his travels through them all; the book in which he first called these languages ‘Celtic’.",
      "Cymhariaeth fawr Lhuyd o ieithoedd Cymru, Cernyw, Llydaw, Iwerddon a’r Alban, o’i deithiau drwyddynt i gyd; y llyfr lle galwodd yr ieithoedd hyn yn ‘Geltaidd’ gyntaf.", "archaeologiabrit00lhuy"),
     ("Thomas Nicholas", "Annals and Antiquities of the Counties and County Families of Wales, volume I", "London, 1872", "County by county, the history of Wales and the pedigrees of its old families.",

@@ -70,6 +70,7 @@ CY_NAMES = {
     "story-sun-stones": "meini-ar-haul",
     "story-wales-against-rome": "cymru-yn-erbyn-rhufain",
     "story-first-britons": "y-brythoniaid-cyntaf",
+    "story-first-church": "yr-eglwys-gyntaf",
     "story-changed-the-world": "cymry-a-newidiodd-y-byd",
     "story-hillforts": "bryngaerau-cymru",
     "story-black-ox-bank": "banc-yr-eidion-du",

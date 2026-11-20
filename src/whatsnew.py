@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-20", "Among the first churches in the world: the books that tell of the British church", "Ymhlith eglwysi cyntaf y byd: y llyfrau sy’n sôn am eglwys y Brythoniaid",
+     "A new long read: where it is written that the church of the Britons was one of the first in the world, from Tertullian, Origen and the bishops at Arles to Gildas, Bede, the councils of Constance and Basel and Archbishop Ussher, with five old books on the subject added to the library.",
+     "Erthygl newydd: ble mae’n ysgrifenedig fod eglwys y Brythoniaid yn un o’r rhai cyntaf yn y byd, o Tertullian, Origen ac esgobion Arles i Gildas, Beda, cynghorau Konstanz a Basel a’r Archesgob Ussher, gyda phum hen lyfr ar y pwnc wedi’u hychwanegu at y llyfrgell.",
+     "story-first-church.html"),
     ("2026-11-19", "Rowland Jones of Llŷn", "Rowland Jones o Lŷn",
      "A new page on Rowland Jones (1722–1774), the lawyer from Llŷn who held that Welsh comes down from the first language of mankind, through Gomer, grandson of Noah, with his five books on language, from The Origin of Language and Nations (1764) to The Io-Triads (1773).",
      "Tudalen newydd am Rowland Jones (1722–1774), y cyfreithiwr o Lŷn a ddaliai fod y Gymraeg yn disgyn o iaith gyntaf dynolryw, drwy Gomer, ŵyr Noa, gyda’i bum llyfr ar iaith, o The Origin of Language and Nations (1764) hyd The Io-Triads (1773).",
