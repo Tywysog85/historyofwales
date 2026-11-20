@@ -401,8 +401,6 @@ _MYV = (P, "Owen Jones, Iolo Morganwg and William Owen Pughe (eds)", "The Myvyri
 _GJW = (B, "G. J. Williams", "Iolo Morganwg", "University of Wales Press, 1956",
         "The great study of Iolo’s life and work, by the scholar who knew his manuscripts best.",
         "Yr astudiaeth fawr o fywyd a gwaith Iolo, gan yr ysgolhaig a adwaenai ei lawysgrifau orau.")
-_JENKINS = (B, "Geraint H. Jenkins (ed.)", "A Rattleskull Genius: The Many Faces of Iolo Morganwg", "University of Wales Press, 2005",
-            "Iolo the poet, the radical, the stonemason and the scholar.", "Iolo’r bardd, y radical, y saer maen a’r ysgolhaig.")
 _BARTRUM = (B, "P. C. Bartrum (ed.)", "Early Welsh Genealogical Tracts", "University of Wales Press, 1966",
             "The Harleian genealogies, Bonedd Gwŷr y Gogledd and Bonedd y Saint, edited together.",
             "Achau Harley, Bonedd Gwŷr y Gogledd a Bonedd y Saint, wedi’u golygu gyda’i gilydd.")
@@ -430,5 +428,5 @@ REFS = {
     "text-cattwg": dict(items=[_MYV, (P, "Taliesin Williams (ed.)", "Iolo Manuscripts", "Welsh Manuscripts Society, Llandovery, 1848",
                                        "A selection from Iolo’s collections, made by his son.", "Detholiad o gasgliadau Iolo, a wnaed gan ei fab."), _GJW]),
     "text-iolo-poems": dict(items=[(P, "Edward Williams (Iolo Morganwg)", "Poems, Lyric and Pastoral", "two volumes, London, 1794",
-                                    "Iolo’s English poems, with his notes on the bards and the Gorsedd.", "Cerddi Saesneg Iolo, gyda’i nodiadau ar y beirdd a’r Orsedd."), _JENKINS, _GJW]),
+                                    "Iolo’s English poems, with his notes on the bards and the Gorsedd.", "Cerddi Saesneg Iolo, gyda’i nodiadau ar y beirdd a’r Orsedd."), _GJW]),
 }

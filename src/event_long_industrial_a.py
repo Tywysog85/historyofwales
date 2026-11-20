@@ -6,7 +6,7 @@ how she was found in 1823, in its own words, and leans on the same sources.
 """
 from refs import P, B, W, JOHN_DAVIES, CADW
 from refs2 import (GWYN_WILLIAMS, CONCISE, ENCYC, DWB, NLW, MERTHYR, PREHIST, GUEST, IGJ)
-from event_long_revival import JENKINS_CHARLES, HTE, RATTLESKULL
+from event_long_revival import JENKINS_CHARLES, HTE, GJW_IOLO
 
 C = "https://creativecommons.org/licenses/"
 SA3, SA4, SA2, SA25, SA1, BY3, BY4, BY2, BY25 = (
@@ -592,7 +592,7 @@ LONG["The Gorsedd joins the Eisteddfod"] = dict(
         "O 1819 hyd 1858 cynhaliwyd Gorseddau yn yr eisteddfodau taleithiol. Roedd eisteddfod Ab Ithel yn Llangollen yn 1858 yn drobwynt, ac yn 1861 cyfarfu’r Eisteddfod Genedlaethol a’r Orsedd gyntaf yn Aberdâr.[[cite:in-1819-museum]]",
         "!! 1884",
     ],
-    refs=[HTE, RATTLESKULL, ENCYC],
+    refs=[HTE, GJW_IOLO, ENCYC],
 )
 
 LONG["The Red Lady is found"] = dict(
