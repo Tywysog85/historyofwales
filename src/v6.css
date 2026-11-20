@@ -129,11 +129,12 @@ html.menu-open { overflow: hidden }
 }
 @media (prefers-reduced-motion: reduce) { .begin { animation: none } .begin-card, .begin-card i { transition: none } }
 /* ---------- site audit, November 2026: steadier reading over the moving scene, a shorter opening on phones, and the beginner's overview beside the ways in ---------- */
+@media (min-width: 641px) { .hero .intro-phone { display: none } }  /* computers show the longer introduction */
 /* the introduction sits on its own dark backing, so it reads the same whatever part of the mountains or sky is behind it */
 .hero .sub p.intro { justify-self: start; background: rgba(10,13,21,.8); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); border: 1px solid rgba(236,233,225,.1);
   border-radius: 12px; padding: .7rem .95rem; margin-left: -.95rem; text-shadow: 0 1px 2px rgba(6,8,14,.8) }
 @media (max-width: 640px) {
-  .hero .intro-more { display: none }  /* phones show the first and last sentences of the introduction */
+  .hero .intro-pc { display: none }  /* phones show Ifan's shorter phone introduction */
   .hero .sub p.intro { margin-left: -.6rem; margin-right: -.6rem; padding: .6rem .6rem }
 }
 /* the second and third ways in were see-through over the moor; now they are nearly solid */
