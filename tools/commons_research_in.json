@@ -1,28 +1,20 @@
 {
- "branch": "",
- "out": "_research/buildingpics4",
- "per_search": 10,
+ "branch": "claude/project-thread-smlsq1",
+ "out": "_research/llynfawr",
+ "per_search": 12,
  "categories": [
-  "Category:Llangar Church",
-  "Category:Rug Chapel (interior)",
-  "Category:Rug Chapel",
-  "Category:St Melangell's Church, Pennant Melangell (interior)",
-  "Category:St Melangell's Church, Pennant Melangell",
-  "Category:St Issui's Church, Partrishow",
-  "Category:St Teilo's Church, St Fagans"
+  "Category:Llyn Fawr hoard",
+  "Category:Llyn Fawr",
+  "Category:Llyn Fawr (Rhondda Cynon Taf)"
  ],
  "searches": [
-  "St Teilo church St Fagans filetype:bitmap",
-  "St Teilo's Church St Fagans interior filetype:bitmap",
-  "Llandeilo Tal-y-bont church filetype:bitmap",
-  "Partrishow church filetype:bitmap",
-  "Partrishow rood screen filetype:bitmap",
-  "Patricio church filetype:bitmap",
-  "Llangar church filetype:bitmap",
-  "Llangar wall painting filetype:bitmap",
-  "Rug chapel Corwen filetype:bitmap",
-  "Pennant Melangell church filetype:bitmap",
-  "Melangell shrine filetype:bitmap"
+  "Llyn Fawr hoard filetype:bitmap",
+  "Llyn Fawr cauldron filetype:bitmap",
+  "Llyn Fawr sword filetype:bitmap",
+  "Llyn Fawr Rhigos filetype:bitmap",
+  "Llyn Fawr geograph filetype:bitmap",
+  "Hallstatt sword National Museum Cardiff filetype:bitmap",
+  "Iron Age cauldron National Museum Cardiff filetype:bitmap"
  ],
- "max": 300
+ "files": []
 }
