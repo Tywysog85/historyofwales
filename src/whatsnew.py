@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-20", "Did Pytheas call the Britons Celts? What Strabo really wrote", "A alwodd Pytheas y Brythoniaid yn Geltiaid? Beth a ysgrifennodd Strabo",
+     "A new long read on the 2025 claim that the explorer Pytheas called the Britons “Keltoi” about 320 BC: the one passage, Strabo 2.1.18, read in its own Greek, where the word is Hipparchus’s guess and Strabo answers, “though I think they are Britons”.",
+     "Erthygl newydd ar honiad 2025 i’r fforiwr Pytheas alw’r Brythoniaid yn “Keltoi” tua 320 CC: yr un darn, Strabo 2.1.18, wedi’i ddarllen yn ei Roeg ei hun, lle mae’r gair yn ddyfaliad gan Hipparchus a Strabo’n ateb, “ond credaf i mai Brythoniaid ydynt”.",
+     "story-pytheas.html"),
     ("2026-11-20", "The authors who said the Cymry are not Celts", "Yr awduron a ddywedodd nad Celtiaid yw’r Cymry",
      "New pages on Sir William Betham, Sharon Turner, Simon James and John Collis, and a fuller page on William Owen Pughe: from the herald who wrote in 1834 that the Welsh are not Celts to the archaeologists who showed that no ancient writer called the Britons Celts, with their old books added to the library.",
      "Tudalennau newydd ar Syr William Betham, Sharon Turner, Simon James a John Collis, a thudalen lawnach ar William Owen Pughe: o’r herodr a ysgrifennodd yn 1834 nad Celtiaid yw’r Cymry hyd yr archaeolegwyr a ddangosodd na alwodd yr un awdur hynafol y Brythoniaid yn Geltiaid, gyda’u hen lyfrau wedi’u hychwanegu at y llyfrgell.",

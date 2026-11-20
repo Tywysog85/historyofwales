@@ -902,6 +902,11 @@ EXTRA[_FCHP.TOP] = _FCHP.TOP_CREDIT
 PAGE["story-first-church.html"] = "c:" + _FCHP.TOP + "@50% 50%"
 for _fig in _FCHP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import pytheas as _PYTP
+EXTRA[_PYTP.TOP] = _PYTP.TOP_CREDIT
+PAGE["story-pytheas.html"] = "c:" + _PYTP.TOP + "@50% 50%"
+for _fig in _PYTP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 import firstbritons as _FBRP
 EXTRA[_FBRP.TOP] = _FBRP.TOP_CREDIT
 PAGE["story-first-britons.html"] = "c:" + _FBRP.TOP + "@50% 50%"
