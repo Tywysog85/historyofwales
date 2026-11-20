@@ -240,7 +240,7 @@ def _place_tile(d, p):
 def _map(r):
     """A small map of Wales with the town marked, linking to the towns map."""
     x, y = g["RP"].wales_xy(r["lat"], r["lon"])
-    return (f'<a class="tn-map" href="towns.html#{r["id"]}" aria-label="{e(r["en"])}: on the map of towns">'
+    return (f'<a class="tn-map" href="towns.html#{r["id"]}" aria-label="{e(r["en"])}: on the map of towns‖{e(r["cy"])}: ar fap y trefi">'
             f'<svg viewBox="-20 -20 640 711" aria-hidden="true"><path class="land" d="{g["geo"]["outline"]}"/>'
             f'<circle class="h" cx="{x:.1f}" cy="{y:.1f}" r="26"/><circle class="d" cx="{x:.1f}" cy="{y:.1f}" r="9"/></svg>'
             f'<span>{bi("On the map of towns", "Ar fap y trefi")} →</span></a>')

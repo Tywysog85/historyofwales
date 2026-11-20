@@ -153,8 +153,8 @@ add("Q1235495", "welsh", "Llywelyn ap Gruffudd, Prince of Wales", "Llywelyn ap G
     "Fe’i codwyd gan Dywysog Cymru ar grib uwchben afon Hafren, gyda thref Gymreig newydd wrth ei ymyl, yng ngolwg castell y brenin yn Nhrefaldwyn.",
     ["person-llywelyn-ap-gruffudd.html"])
 add("Q1377263", "welsh", "Gruffudd ap Gwenwynwyn, prince of Powys Wenwynwyn", "Gruffudd ap Gwenwynwyn, tywysog Powys Wenwynwyn", "c. 1280s",
-    "Castell Coch, the red castle, built by a prince of Powys and lived in ever since: more than 700 years a home, with famous terraced gardens.",
-    "Castell Coch, a godwyd gan un o dywysogion Powys ac y bu pobl yn byw ynddo byth ers hynny: yn gartref ers dros 700 mlynedd, gyda gerddi teras enwog.")
+    "Y Castell Coch at Welshpool, the red castle (not Castell Coch near Cardiff), built by a prince of Powys and lived in ever since: more than 700 years a home, with famous terraced gardens.",
+    "Y Castell Coch yn y Trallwng (nid Castell Coch ger Caerdydd), a godwyd gan un o dywysogion Powys ac y bu pobl yn byw ynddo byth ers hynny: yn gartref ers dros 700 mlynedd, gyda gerddi teras enwog.")
 add("Q3399905", "welsh", "The kings and princes of Powys", "Brenhinoedd a thywysogion Powys", "9th–13th century",
     "Mathrafal was the chief royal court of Powys. A motte and a great earthwork enclosure mark the site by the Banwy.",
     "Mathrafal oedd prif lys brenhinol Powys. Mae mwnt a chlostir gwrthglawdd mawr yn nodi’r safle ger afon Banwy.",

@@ -347,7 +347,7 @@ def mini_map(b):
         return ""
     RP = g["RP"]
     x, y = RP.wales_xy(*b["geo"])
-    return (f'<figure class="bp-map"><svg class="tw-map bt-map" viewBox="-20 -20 640 711" role="img" aria-label="{e(b["en"])}: where it was fought">'
+    return (f'<figure class="bp-map"><svg class="tw-map bt-map" viewBox="-20 -20 640 711" role="img" aria-label="{e(b["en"])}: where it was fought‖{e(b["cy"])}: lle’r ymladdwyd hi">'
             f'<path class="land" d="{g["geo"]["outline"]}"/><g class="bt-dot bt-{b["win"]}" transform="translate({x:.1f} {y:.1f})">'
             f'<circle class="ring" r="26"/><path class="d" d="M-9 -9L9 9M9 -9L-9 9"/></g></svg>'
             f'<figcaption>{bi("Where it was fought", "Lle’r ymladdwyd hi")} · <a href="battles.html#b-{b["id"]}">{bi("All the battles on the map", "Yr holl frwydrau ar y map")} →</a></figcaption></figure>')
