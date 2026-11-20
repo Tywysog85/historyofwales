@@ -54,7 +54,7 @@ for _a in AGES:
         except ModuleNotFoundError as _err:
             if _err.name != f"person_more_{_a}{_s}":
                 raise
-for _s in ("", "_b", "_c", "_d"):  # Ifan, 18 November 2026: "all pages are meant to be at least a 3 minute read"
+for _s in ("", "_b", "_c", "_d", "_e"):  # Ifan, 18 November 2026: "all pages are meant to be at least a 3 minute read"
     try:
         MORE.append(importlib.import_module(f"person_more_3min{_s}"))
     except ModuleNotFoundError as _err:
