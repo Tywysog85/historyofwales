@@ -76,6 +76,8 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 `D:\Website\historyofwales.cymru` is a real Git clone that updates itself daily at 19:15 UK (scheduled task, `_work\daily\update-historyofwales.ps1`, log `_work\daily\daily.log`). Work folders on the PC go in `_work\` inside it (git-excluded) and are deleted when finished. Git work on the PC needs a Remote Control session. Archive: "Keeping the PC copy updated and tidy".
 
+**Welsh letters on the PC (20 Nov 2026):** Windows consoles use cp1252, so printing a letter like ẏ or ŵ crashed `build.py` (UnicodeEncodeError). `build.py` now reconfigures stdout/stderr to UTF-8 with `errors="replace"`, and every PC job script sets `PYTHONUTF8=1` and `PYTHONIOENCODING=utf-8`. Any new Python script run on the PC should do the same.
+
 ---
 
 ## New skills
