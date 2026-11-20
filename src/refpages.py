@@ -811,7 +811,7 @@ def sites_page(have):
                 f"Mae’r map hwn yn dangos pob un o’r {n_all:,} o henebion cofrestredig, y safleoedd a warchodir gan y gyfraith fel y pwysicaf yng Nghymru. Hidlwch yn ôl math, chwyddwch i mewn i’ch ardal chi, neu tapiwch “Safleoedd yn agos ataf” i weld beth sydd ar garreg eich drws."]
     note = bi("Contains public sector information licensed under the Open Government Licence v3.0: Cadw’s scheduled monuments and guardianship sites, from DataMapWales. The kinds are grouped for this site. Relief from open elevation data (Mapzen Terrarium).",
               "Yn cynnwys gwybodaeth sector cyhoeddus a drwyddedir dan y Drwydded Llywodraeth Agored v3.0: henebion cofrestredig a safleoedd gwarcheidiaeth Cadw, o MapDataCymru. Grwpiwyd y mathau ar gyfer y wefan hon. Tirwedd o ddata uchder agored (Mapzen Terrarium).")
-    main = (g["hero"]("ancient", crumbs(), "dolmen", f"{n_all:,} sites", f"{n_all:,} o safleoedd", "Historic sites map", "Map safleoedd hanesyddol",
+    main = (g["hero"]("ancient", f'<a href="index.html">{g["SITE"]}</a> / <a href="sites.html" aria-current="page">{bi("Places", "Lleoedd")}</a>', "dolmen", f"{n_all:,} sites", f"{n_all:,} o safleoedd", "Historic sites map", "Map safleoedd hanesyddol",
                       "Every protected ancient monument in Wales on one map: cromlechs, standing stones, hillforts, Roman forts, carved stones, abbeys, castles and industry.",
                       "Pob heneb hynafol warchodedig yng Nghymru ar un map: cromlechi, meini hirion, bryngaerau, caerau Rhufeinig, cerrig cerfiedig, abatai, cestyll a diwydiant.", art="dolmen")
             + f'<style>{g["read"]("castles.css")}{gcss}</style><section class="cm-sec" id="map"><div class="wrap">{mapbox}</div></section>'
@@ -824,7 +824,7 @@ def sites_page(have):
           "description": f"An interactive map of {n_all} scheduled monuments in Wales.", "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": g["BASE_URL"]}}
     return g["page"]("sites.html", "Historic sites of Wales: interactive map · History of Wales",
                      f"An interactive map of all {n_all:,} scheduled monuments in Wales: burial chambers, standing stones, hillforts, Roman forts, inscribed stones, abbeys, castles and industrial sites, with the sites near you.",
-                     main, era="ancient", ld=ld, og_type="website", active="reference.html", track="page:sites", extra=extra)
+                     main, era="ancient", ld=ld, og_type="website", active="sites.html", track="page:sites", extra=extra)
 
 
 # ---------- the look-it-up desk ----------
