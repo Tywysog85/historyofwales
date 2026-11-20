@@ -463,20 +463,25 @@ NAV_MAIN = [("timeline.html", "Timeline", "Llinell amser"), ("index.html#chapter
             ("people.html", "People", "Pobl"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("play.html", "Play", "Chwarae"),
             ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]  # was "Cymraeg", which read as "switch to Welsh" (Ifan, 19 Nov 2026)
 # the row of links in the top bar on wide screens; the rest of the site is in the Menu, in groups
-NAV_TOP = NAV_MAIN  # Ifan wants the same links along the top bar as in the big Menu list
+# The top bar (Ifan, 20 Nov 2026): Ages and Play off (both still in the Menu), Literature (the library of old books in full) and Places on, in alphabetical order
+# left to right. Welsh pages sort by the Welsh words (Welsh alphabet: ch after c, ll after l), so each language has its own order.
+NAV_TOP = [("welsh.html", "Learn Welsh", "Dysgu Cymraeg"), ("legends.html", "Legends", "Chwedlau"), ("library.html", "Literature", "Llenyddiaeth"),
+           ("stories.html", "Long reads", "Erthyglau"), ("map.html", "Map", "Map"), ("people.html", "People", "Pobl"),
+           ("sites.html", "Places", "Lleoedd"), ("timeline.html", "Timeline", "Llinell amser")]
+NAV_TOP_CY = ["legends.html", "welsh.html", "stories.html", "library.html", "sites.html", "timeline.html", "map.html", "people.html"]  # Chwedlau, Dysgu, Erthyglau, Llenyddiaeth, Lleoedd, Llinell, Map, Pobl
 # the Menu's side panel: (heading EN, heading CY, links)
 NAV_GROUPS = [
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
-    ("Explore", "Archwilio", [("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"),
+    ("Explore", "Archwilio", [("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("play.html", "Play: games and quizzes", "Chwarae: gemau a chwisiau"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("questions.html", "Quick answers", "Atebion cyflym"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"),
                               ("castles.html", "Castles map", "Map y cestyll"), ("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"),
                               ("trails.html", "Themed trails", "Llwybrau thema"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"),
-                              ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn")]),
+                              ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu")]),
     ("Read", "Darllen", [("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"),
-                         ("literature.html", "Literature and old books", "Llên a hen lyfrau"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
+                         ("literature.html", "Literature and old books", "Llên a hen lyfrau"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("documents.html", "Key documents", "Dogfennau allweddol"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
                          ("books-and-authors.html", "Books and authors", "Llyfrau ac awduron"), ("videos.html", "Videos", "Fideos"), ("whatsnew.html", "What’s new", "Beth sy’n newydd")]),
     ("Cymraeg", "Cymraeg", [("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]),
-    ("You", "Chi", [("journey.html", "Your journey", "Eich taith"), ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("about.html", "About this site", "Am y wefan hon")]),
+    ("You", "Chi", [("journey.html", "Your journey", "Eich taith"), ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("online-sources.html", "The best websites on Welsh history", "Y gwefannau gorau ar hanes Cymru"), ("about.html", "About this site", "Am y wefan hon")]),
 ]
 NAV_MORE = [x[:3] for g in NAV_GROUPS for x in g[2]]  # the same links as one flat list
 SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
@@ -579,7 +584,10 @@ def nav(active="", skip="#main", home=False):
         if de is None:
             return li(h, a, b)
         return f'<li><a href="{h}"{" class=on aria-current=page" if active == h else ""}>{bi(a, b)} <span class="m-dates">{bi(de, dc)}</span></a></li>'
-    main = "".join(li(*x) for x in NAV_TOP)
+    def li_one(h, t, lang):
+        return f'<li class="l-{lang}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}>{e(t)}</a></li>'
+    top_cy = {h: (h, a, b) for h, a, b in NAV_TOP}
+    main = "".join(li_one(h, a, "en") for h, a, b in NAV_TOP) + "".join(li_one(h, top_cy[h][2], "cy") for h in NAV_TOP_CY)
     big = li("index.html", "Home", "Hafan", 1) + "".join(li(h, a, b, i + 2) for i, (h, a, b) in enumerate(NAV_MAIN))
     # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
     # On phones site.js folds all but Explore and Read (Read open so What’s new shows, Ifan 18 Nov 2026), so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
