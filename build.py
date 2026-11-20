@@ -5159,22 +5159,22 @@ def online_page():
 
 # ---------- Videos (Ifan, 18 November 2026): history channels on YouTube, src/videos.json ----------
 VIDEO_BLURBS = {
-    "UCTQ5F2RP9IE43ul3dduY95g": ("Talks and films by Alan Wilson and Baram Blackett, the Cardiff historians who made the ancient British records, the two King Arthurs and the Coelbren alphabet the work of their lives.",
-                                 "Sgyrsiau a ffilmiau gan Alan Wilson a Baram Blackett, haneswyr Caerdydd a wnaeth hen gofnodion y Brytaniaid, y ddau Frenin Arthur a gwyddor y Coelbren yn waith eu bywydau."),
+    "UCTQ5F2RP9IE43ul3dduY95g": ("Talks and videos by Alan Wilson and Baram Blackett, the Cardiff historians who made the ancient British records, the two King Arthurs and the Coelbren alphabet the work of their lives.",
+                                 "Sgyrsiau a fideos gan Alan Wilson a Baram Blackett, haneswyr Caerdydd a wnaeth hen gofnodion y Brytaniaid, y ddau Frenin Arthur a gwyddor y Coelbren yn waith eu bywydau."),
     "UCOzZPfVPqYWKMqm7f7pyPaQ": ("Britain’s Hidden History, begun by K. Ross Broadstock and carried on by its members: walks to the old sites of south Wales, readings from Wilson and Blackett, and talks on Coelbren, King Arthur and the ancient Britons.",
                                  "Britain’s Hidden History, a ddechreuwyd gan K. Ross Broadstock ac a gariwyd ymlaen gan ei aelodau: teithiau i hen safleoedd de Cymru, darlleniadau o Wilson a Blackett, a sgyrsiau am y Coelbren, y Brenin Arthur a’r hen Frytaniaid."),
-    "UCA0fNrK9GWJilYwGncU6yCA": ("Caleb Howells, the author of two history books, takes one question at a time: the kings of Wales, King Arthur and his family, the Britons and the end of Roman Britain. Here are his films on the history of Wales and Britain.",
-                                 "Mae Caleb Howells, awdur dau lyfr hanes, yn mynd i’r afael ag un cwestiwn ar y tro: brenhinoedd Cymru, y Brenin Arthur a’i deulu, y Brytaniaid a diwedd Prydain Rufeinig. Dyma ei ffilmiau ar hanes Cymru a Phrydain."),
+    "UCA0fNrK9GWJilYwGncU6yCA": ("Caleb Howells, the author of two history books, takes one question at a time: the kings of Wales, King Arthur and his family, the Britons and the end of Roman Britain. Here are his videos on the history of Wales and Britain.",
+                                 "Mae Caleb Howells, awdur dau lyfr hanes, yn mynd i’r afael ag un cwestiwn ar y tro: brenhinoedd Cymru, y Brenin Arthur a’i deulu, y Brytaniaid a diwedd Prydain Rufeinig. Dyma ei fideos ar hanes Cymru a Phrydain."),
     "UC22uGvImj3o7m9Zf11jEDkg": ("A history channel made in Powys: the medieval kingdoms of Wales, lost kings, sunken lands and forgotten corners of the history of Wales.",
                                  "Sianel hanes a wnaed ym Mhowys: teyrnasoedd canoloesol Cymru, brenhinoedd coll, tiroedd a foddwyd a chorneli anghofiedig o hanes Cymru."),
 }
 
 
 def videos_page():
-    """videos.html: films on the history of Wales from four YouTube channels Ifan chose. Each film is a link to YouTube
+    """videos.html: videos on the history of Wales from four YouTube channels Ifan chose. Each video is a link to YouTube
     (nothing is embedded, so no YouTube cookies); the pictures are YouTube's own small stills, loaded only when seen."""
     chans = json.loads(read("videos.json"))
-    first = 12   # newest films shown as pictures; the rest in a plain list under them
+    first = 12   # newest videos shown as pictures; the rest in a plain list under them
 
     def item(v, card):
         u = f'https://www.youtube.com/watch?v={v["id"]}'
@@ -5191,29 +5191,29 @@ def videos_page():
         en, cy = VIDEO_BLURBS.get(c["id"], ("", ""))
         vs = c["videos"]
         rest = vs[first:]
-        body += (f'<section class="vid-ch" id="{e(c["id"])}"><h2>{e(c["name"])}</h2><p>{bi(en, cy)}</p>'
-                 f'<p><a class="btn" href="{e(c["url"])}" target="_blank" rel="noopener">{bi("Open the channel on YouTube", "Agor y sianel ar YouTube")} ↗</a></p>'
+        body += (f'<section class="vid-ch" id="{e(c["id"])}"><h2>{e(c["name"])}</h2><p class="vid-about">{bi(en, cy)}</p>'
+                 f'<p class="vid-open"><a class="btn" href="{e(c["url"])}" target="_blank" rel="noopener">{bi("Open the channel on YouTube", "Agor y sianel ar YouTube")} ↗</a></p>'
                  f'<ul class="vid-grid">{"".join(item(v, True) for v in vs[:first])}</ul>'
-                 + (f'<details class="vid-more"><summary>{bi(f"All {len(vs)} films from this channel", f"Pob un o’r {len(vs)} ffilm o’r sianel hon")}</summary>'
+                 + (f'<details class="vid-more"><summary>{bi(f"All {len(vs)} videos from this channel", f"Pob un o’r {len(vs)} fideo o’r sianel hon")}</summary>'
                     f'<ul class="vid-list">{"".join(item(v, False) for v in rest)}</ul></details>' if rest else "")
                  + "</section>")
-    jump = " · ".join(f'<a href="#{e(c["id"])}">{e(c["name"])}</a>' for c in chans)
-    intro = (f'<p>{bi("These are films about the history of Wales and the ancient Britons from four channels on YouTube that I enjoy. Each picture opens the film on YouTube in a new tab. The newest films come first.", "Dyma ffilmiau am hanes Cymru a’r hen Frytaniaid o bedair sianel ar YouTube rwy’n eu mwynhau. Mae pob llun yn agor y ffilm ar YouTube mewn tab newydd. Daw’r ffilmiau mwyaf newydd yn gyntaf.")}</p>'
-             f'<p>{bi("The films are the work of their makers, and the views in them are theirs. For the story told on this site, start with", "Gwaith eu gwneuthurwyr yw’r ffilmiau, a’u barn hwy sydd ynddynt. Am yr hanes a adroddir ar y wefan hon, dechreuwch gyda")} '
+    jump = "".join(f'<a href="#{e(c["id"])}">{e(c["name"])}</a>' for c in chans)
+    intro = (f'<p>{bi("These are videos about the history of Wales and the ancient Britons from four channels on YouTube that I enjoy. Each picture opens the video on YouTube in a new tab. The newest videos come first.", "Dyma fideos am hanes Cymru a’r hen Frytaniaid o bedair sianel ar YouTube rwy’n eu mwynhau. Mae pob llun yn agor y fideo ar YouTube mewn tab newydd. Daw’r fideos mwyaf newydd yn gyntaf.")}</p>'
+             f'<p>{bi("The videos are the work of their makers, and the views in them are theirs. For the story told on this site, start with", "Gwaith eu gwneuthurwyr yw’r fideos, a’u barn hwy sydd ynddynt. Am yr hanes a adroddir ar y wefan hon, dechreuwch gyda")} '
              f'<a href="wales-in-10.html">{bi("Wales in 10 minutes", "Cymru mewn 10 munud")}</a>{bi(", the", ", y")} <a href="timeline.html">{bi("Timeline", "Llinell amser")}</a> '
              f'{bi("or", "neu")} <a href="person-arthur.html">{bi("King Arthur", "y Brenin Arthur")}</a>.</p>'
              f'<p class="vid-jump">{jump}</p>'
-             f'<p><input type="search" class="vid-q" placeholder="Search the films, for example Arthur or Gwynedd‖Chwilio’r ffilmiau, er enghraifft Arthur neu Gwynedd" aria-label="Search the films‖Chwilio’r ffilmiau"></p>'
-             f'<p class="vid-none" hidden>{bi("No film matches those words.", "Does dim ffilm yn cyfateb i’r geiriau hynny.")}</p>')
+             f'<p class="vid-search"><input type="search" class="vid-q" placeholder="Search the videos, for example Arthur or Gwynedd‖Chwilio’r fideos, er enghraifft Arthur neu Gwynedd" aria-label="Search the videos‖Chwilio’r fideos"></p>'
+             f'<p class="vid-none" hidden>{bi("No video matches those words.", "Does dim fideo yn cyfateb i’r geiriau hynny.")}</p>')
     js = ('<script>(function(){var q=document.querySelector(".vid-q");if(!q)return;q.addEventListener("input",function(){var w=q.value.trim().toLowerCase(),n=0;'
           'document.querySelectorAll("[data-t]").forEach(function(li){var ok=!w||li.getAttribute("data-t").indexOf(w)>-1;li.hidden=!ok;if(ok)n++});'
           'document.querySelectorAll(".vid-more").forEach(function(d){d.open=!!w});document.querySelector(".vid-none").hidden=n>0})})()</script>')
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "Watch", "Gwylio", "Videos on the history of Wales", "Fideos am hanes Cymru",
-                 f"{total} films from four YouTube channels: King Arthur, the old kings of Wales, the ancient Britons and the hidden places of Wales.",
-                 f"{total} o ffilmiau o bedair sianel YouTube: y Brenin Arthur, hen frenhinoedd Cymru, yr hen Frytaniaid a lleoedd cudd Cymru.", art="book")
-            + section(f'<div class="narrow">{intro}</div>{body}{js}', top=True))
+                 f"{total} videos from four YouTube channels: King Arthur, the old kings of Wales, the ancient Britons and the hidden places of Wales.",
+                 f"{total} o fideos o bedair sianel YouTube: y Brenin Arthur, hen frenhinoedd Cymru, yr hen Frytaniaid a lleoedd cudd Cymru.", art="book")
+            + section(f'<div class="narrow vid-intro">{intro}</div>{body}{js}', top=True))
     return page("videos.html", "Videos on the history of Wales · History of Wales",
-                f"{total} films on the history of Wales from four YouTube channels: King Arthur, the old kings of Wales, the ancient Britons and the hidden places of Wales.",
+                f"{total} videos on the history of Wales from four YouTube channels: King Arthur, the old kings of Wales, the ancient Britons and the hidden places of Wales.",
                 main, era="today", track="videos")
 
 
