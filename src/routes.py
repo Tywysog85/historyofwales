@@ -66,6 +66,7 @@ CY_NAMES = {
     "story-lost-letters": "llythrennau-coll-y-gymraeg",
     "story-dust-veil": "y-llen-lwch-a-r-fad-felen",
     "story-crymych-fort": "y-gaer-rufeinig-ger-crymych",
+    "story-welsh-dictionaries": "y-geiriaduron-cymraeg",
     "story-voice-for-peace": "llais-dros-heddwch",
     "story-sun-stones": "meini-ar-haul",
     "story-wales-against-rome": "cymru-yn-erbyn-rhufain",

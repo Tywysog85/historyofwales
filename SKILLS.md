@@ -97,6 +97,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Print: `PRINT_CSS` in `build.py` takes off shadows and darkens the hero; teacher packs sit in `.pk-page` with their own print rules (`src/teachpacks.py`); answer keys open for printing.
 - Phones load 1024 px mountain textures (`eryri-c-m`, `eryri-n-m`, made by `tools/bake_eryri.py`); hero3d.js was patched by hand to match `tools/land3d.src.js` (v=11).
 
+### Books kept as scans get a "Read it in full" button too: the Welsh dictionaries (19 November 2026)
+- Dictionaries are too big for the library's page-by-page text, so they sit on the shelf as Internet Archive scans (`DICTS` in `src/library.py`). A page about one gets the solid button under its title from `SCAN_TOP` in `src/library.py` (page → archive.org id, or a page of the site such as `library.html#dictionaries`); `top_btn` uses it when no full-text book matches.
+- archive.org and Commons are blocked from the cloud: find scan ids with WebSearch `allowed_domains=["archive.org"]`, and DWB facts with `allowed_domains=["biography.wales","bywgraffiadur.cymru"]`. Long read: `src/dictionaries.py` (+ `_en`, `_cy`).
+- Keep `||` fact-table rows short (a few words each side): long values pushed the page sideways on phones.
+
 ### A long read when the sources' own sites are blocked: the sun stones (19 November 2026)
 - Cadw, Coflein, the National Park and Gutenberg are blocked from the cloud computer. First search the site's own sources (`cites.S`) for the subject: they were checked when added, and their notes hold the facts. Check anything new by web search, and leave out what can't be confirmed (Maeshowe here).
 - Pictures: look in `src/photo_files.json` (local copies) with credits from `src/commons_credits.json` before going to Commons, which answers 429 from here.
