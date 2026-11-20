@@ -5,7 +5,7 @@ Kings are kings and princes are princes. Where only Welsh tradition tells a thin
 Siôn Cati), it is told as "Welsh tradition holds".
 """
 from refs import P, B, W, JOHN_DAVIES, LAND_OF_MY_FATHERS, CADW
-from refs2 import (GLANMOR, GHJ_FOUND, GWYN_WILLIAMS, PARRY, JOHNSTON, GUIDE, ENCYC, BOWEN, DWB, NLW,
+from refs2 import (GLANMOR, GWYN_WILLIAMS, PARRY, JOHNSTON, GUIDE, ENCYC, BOWEN, DWB, NLW,
                    LOFMARK, OXF_VERSE)
 
 C = "https://creativecommons.org/licenses/"
@@ -1328,7 +1328,7 @@ LONG["The first chapel at Llanfaches"] = dict(
         "Ymhlith y rhai a ddenwyd i Lanfaches roedd y Morgan Llwyd ifanc, y deffrowyd ei ffydd gan bregethu Cradock yn Wrecsam ac a’i dilynodd yno.[[cite:pt-mllwyd-dwb]]",
         "Dilynodd Walter Cradock Wroth yn weinidog yn 1642. Saif capel y Tabernacl yn Llanfaches heddiw, wedi’i ail-lunio yn 1924 pan ychwanegwyd neuadd goffa William Wroth, a dywedir bod darnau o’r capel cyntaf yn ei wal ddeheuol.[[cite:lp-llanfaches-coflein]]",
     ],
-    refs=[GHJ_FOUND, GLANMOR, JOHN_DAVIES],
+    refs=[GLANMOR, JOHN_DAVIES],
 )
 
 LONG["Battle of St Fagans"] = dict(
@@ -1363,7 +1363,7 @@ LONG["Battle of St Fagans"] = dict(
         "## Wedi’r frwydr",
         "Ciliodd Laugharne i ymuno â Poyer ym Mhenfro, a gwarchaeodd Horton ar Powell yn Ninbych-y-pysgod. Daeth Cromwell ei hun i warchae ar Benfro. Daliodd y castell hyd 11 Gorffennaf, a dim ond wedyn y gallai Cromwell frysio tua’r gogledd yn erbyn yr Albanwyr.[[cite:g27-bcw-1648]]",
     ],
-    refs=[GAUNT, GHJ_FOUND, JOHN_DAVIES],
+    refs=[GAUNT, JOHN_DAVIES],
 )
 
 LONG["Silex Scintillans"] = dict(
@@ -1439,7 +1439,7 @@ LONG["The Book of the Three Birds"] = dict(
         "Parhaodd ei waith. Cyhoeddodd Prifysgol Cymru ei weithiau mewn dwy gyfrol, yn 1899 a 1908, ac yn 1963 daeth drama John Gwilym Jones, Hanes Rhyw Gymro, ag ef i lwyfan yr Eisteddfod Genedlaethol yn Llandudno, gyda Ryan Davies yn Morgan Llwyd.[[cite:pt-mllwyd-dwb,g27-pcw-hanes]]",
         "Bu farw Llwyd ym Mehefin 1659 ac mae’n gorwedd ym mynwent yr Anghydffurfwyr yn Rhos-ddu, Wrecsam, lle dadorchuddiwyd cofeb iddo yn 1912.[[cite:pt-mllwyd-dwb]]",
     ],
-    refs=[WYNN_LLWYD, PARRY, GHJ_FOUND],
+    refs=[WYNN_LLWYD, PARRY, JOHN_DAVIES],
 )
 
 LONG["Henry Morgan at Panama"] = dict(
@@ -1515,7 +1515,7 @@ LONG["Canwyll y Cymry"] = dict(
         "Argraffodd Stephen Hughes benillion crefyddol y ficer fesul rhan, yn 1659 ac eto yn 1672, cyn eu dwyn ynghyd yn 1681. Daeth Canwyll y Cymry mor bwysig i bobl Cymru â Thaith y Pererin.[[cite:tu-prichard-dwb,g27-gtj-candle]]",
         "!! book",
     ],
-    refs=[PARRY, GHJ_FOUND, DWB],
+    refs=[PARRY, JOHN_DAVIES, DWB],
 )
 
 LONG["The Welsh Tract"] = dict(
@@ -1549,6 +1549,6 @@ LONG["The Welsh Tract"] = dict(
         "A gadawodd y Cymry eu henwau ar y tir. Eu trefgorddau cyntaf oedd Merion, Haverford a Radnor, gydag ymsefydlwyr Merion yn dod yn bennaf o gyffiniau’r Bala, a pharhawyd i alw’r tair yn Great Welsh Tract adeg Chwyldro America. Mae tŷ cwrdd y Cyfeillion a ddechreuodd y Cymry yn Merion tua 1695 yn dal i gael ei ddefnyddio.[[cite:g27-glenn-merion,g27-nhl-merion]]",
         "!! radnor",
     ],
-    refs=[BROWNING, GHJ_FOUND, ENCYC],
+    refs=[BROWNING, JOHN_DAVIES, ENCYC],
 )
 
