@@ -566,10 +566,8 @@ SHELF_EXTRA = {
          "The poet of the hill farms and the Welsh soul.", "Bardd y ffermydd mynydd ac enaid Cymru."),
     ],
     "lang": [
-        (B, "Geraint H. Jenkins (ed.)", "Language and Community in the Nineteenth Century", "University of Wales Press, 1998",
-         "Welsh at its height as the language of a working nation.", "Y Gymraeg ar ei hanterth fel iaith cenedl o weithwyr."),
-        (B, "Geraint H. Jenkins and Mari A. Williams (eds)", "‘Let’s Do Our Best for the Ancient Tongue’: The Welsh Language in the Twentieth Century", "University of Wales Press, 2000",
-         "The century of the fight for Welsh.", "Canrif y frwydr dros y Gymraeg."),
+        (B, "Janet Davies", "The Welsh Language: A History", "University of Wales Press, 2014",
+         "A short, clear history of Welsh from Brittonic to today.", "Hanes byr a chlir y Gymraeg o’r Frythoneg hyd heddiw."),
     ],
     "life": [
         (B, "Angela V. John", "By the Sweat of Their Brow: Women Workers at Victorian Coal Mines", "Croom Helm, 1980",

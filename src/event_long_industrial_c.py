@@ -24,10 +24,9 @@ def fig(f, by, lic, en, cy, w, h):
 GRIGG_LG = (B, "John Grigg", "The Young Lloyd George", "Eyre Methuen, 1973",
             "Lloyd George’s life from Llanystumdwy to the Treasury.",
             "Bywyd Lloyd George o Lanystumdwy i’r Trysorlys.")
-JENKINS_LANG = (B, "Geraint H. Jenkins (ed.)", "Language and Community in the Nineteenth Century",
-                "University of Wales Press, 1998",
-                "The Welsh language in the century of the census and the chapel.",
-                "Y Gymraeg yng nghanrif y cyfrifiad a’r capel.")
+JANET_DAVIES_LANG = (B, "Janet Davies", "The Welsh Language: A History", "University of Wales Press, 2014",
+                "A short, clear history of Welsh from Brittonic to today.",
+                "Hanes byr a chlir y Gymraeg o’r Frythoneg hyd heddiw.")
 GWYNN_UW = (B, "J. Gwynn Williams", "The University of Wales, 1893–1939", "University of Wales Press, 1997",
             "The federal university of Wales in its first half-century.",
             "Prifysgol ffederal Cymru yn ei hanner canrif gyntaf.")
@@ -288,7 +287,7 @@ LONG["Welsh in the census"] = dict(
         "Roedd mwy na hanner miliwn o bobl yng Nghymru, 508,036 ohonynt, heb iaith ond y Gymraeg.[[cite:ic-census1891]]",
         "Symudodd llawer o Gymry Cymraeg o’r wlad i’r maes glo am waith.[[cite:ic-agor-lang]]",
     ],
-    refs=[JENKINS_LANG, JOHN_DAVIES, ENCYC],
+    refs=[JANET_DAVIES_LANG, JOHN_DAVIES, ENCYC],
 )
 
 LONG["The University of Wales"] = dict(

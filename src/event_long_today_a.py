@@ -5,7 +5,7 @@ Every source in CITES was opened and read before it went in (EDITORIAL.md, "Sour
 from refs import P, B, W, JOHN_DAVIES, JOHNES
 from refs2 import (ENCYC, KOM)
 from ylolfa import (TRYWERYN_DAWN)
-from event_long_modern_c import (ABERFAN_BOOK, ANCIENT_TONGUE)
+from event_long_modern_c import (ABERFAN_BOOK, JANET_DAVIES_LANG)
 
 C = "https://creativecommons.org/licenses/"
 SA3, SA4, SA2, SA25, SA1, BY3, BY4, BY2, BY25 = (
@@ -759,5 +759,5 @@ LONG["Welsh made official"] = dict(
         "## Wedi’i ennill gan yr ymgyrchwyr",
         "Galwodd Helen Mary Jones o Blaid Cymru y datganiad plaen o statws swyddogol yn naid enfawr a hanesyddol ymlaen.[[cite:g17-bbc-measure-vote]]",
     ],
-    refs=[ANCIENT_TONGUE, SENEDD_SITE],
+    refs=[JANET_DAVIES_LANG, SENEDD_SITE],
 )

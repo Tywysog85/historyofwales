@@ -6,7 +6,7 @@ from refs import P, B, W, JOHNES
 from refs2 import (ENCYC)
 from ylolfa import (TRYWERYN_DAWN)
 from event_long_modern_a import (DAVIES_PLAID, HUGHES_EPYNT)
-from event_long_modern_c import (ANCIENT_TONGUE)
+from event_long_modern_c import (JANET_DAVIES_LANG)
 from event_long_today_a import (WALES_SAYS_YES, SENEDD_SITE)
 
 C = "https://creativecommons.org/licenses/"
@@ -424,7 +424,7 @@ LONG["A million Welsh speakers"] = dict(
         "Yn 2025 pasiodd y Senedd ddeddf sy’n glynu wrth y nod o filiwn o siaradwyr o leiaf, gyda’r nod i bob disgybl adael yr ysgol yn gallu defnyddio’r Gymraeg yn annibynnol.[[cite:wr-act2025]]",
         "!! maesd26",
     ],
-    refs=[GOV_WALES, ANCIENT_TONGUE],
+    refs=[GOV_WALES, JANET_DAVIES_LANG],
 )
 
 LONG["Geraint Thomas wins the Tour"] = dict(
@@ -894,5 +894,5 @@ LONG["A Cabinet that meets in Welsh"] = dict(
         "## Ei nodau cyntaf",
         "“Dyma lywodraeth gweithredu, llywodraeth i bawb, a llywodraeth syniadau newydd,” meddai’r Prif Weinidog. Ei nodau cyntaf oedd rhestrau aros byrrach, help i deuluoedd gyda chostau byw, swyddi da, safonau uwch yn yr ysgolion a mynd i’r afael â thlodi plant.[[cite:tb-cabinet-gov]]",
     ],
-    refs=[GOV_WALES, ANCIENT_TONGUE],
+    refs=[GOV_WALES, JANET_DAVIES_LANG],
 )
