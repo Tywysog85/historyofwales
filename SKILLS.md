@@ -81,6 +81,9 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Offline page, Welsh map labels, page-specific mistake link (20 November 2026)
+`sw.js` `offlinePage()` builds a small bilingual "not saved for offline reading" page (retry button, home, the last 40 saved pages) instead of showing the home page. Attribute labels take `English‖Cymraeg` (split per language by `welshpages.attr_lang`); SVG `<text>` uses two elements with class `l-en` / `l-cy`. The footer's "Report a mistake on this page" is a mailto with `data-report`, so `site.js` fills in the reader's real address.
+
 ### Telling real review problems from text-extraction artefacts (20 November 2026)
 Outside reviews often read the page as plain text, so "54.4%54.4%", "C y m r u" and run-together links appear. Fetch the live page (`curl -s https://historyofwales.cymru/`), drop the `l-cy` spans, strip tags, and grep for the quoted words; then look at the markup itself (aria-label, role="img", `<title>`). Only change what is wrong in the markup or the words. A stale date or old wording the reviewer quotes usually means they saw an old cached copy: compare with the live `data-md` date first.
 

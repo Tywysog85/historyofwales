@@ -606,8 +606,15 @@ COPYRIGHT_OWNER_CY = "Hanes Cymru"
 
 
 def footer():
+    import about as AB  # noqa: E402  (imported lower down too; the footer is built earlier)
+    import urllib.parse
+    # "Report a mistake on this page": an email with the page filled in; site.js puts in the address the reader is really on
+    report = ("mailto:" + AB.CORRECTIONS_EMAIL + "?" + urllib.parse.urlencode(
+        {"subject": "Correction: History of Wales", "body": f"Page: {BASE_URL}\n\nWhat is wrong:\n\n\nWhere I read the right answer (a book, a source or a link), if you have one:\n\n"},
+        quote_via=urllib.parse.quote)) if AB.CORRECTIONS_EMAIL else "about.html#corrections"
+
     def col(title_en, title_cy, links):
-        return f'<details class="fcol" open><summary class="eyebrow">{bi(title_en, title_cy)}</summary><ul>' + "".join(f'<li><a href="{h}">{bi(a, b)}</a></li>' for h, a, b in links) + "</ul></details>"
+        return f'<details class="fcol" open><summary class="eyebrow">{bi(title_en, title_cy)}</summary><ul>' + "".join((f'<li><a href="{e(report)}" data-report>{bi(a, b)}</a></li>' if h == "report" else f'<li><a href="{h}">{bi(a, b)}</a></li>') for h, a, b in links) + "</ul></details>"
     # Each list is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
     # On phones site.js closes them, so the footer is four tappable headings instead of 1,600 px of links.
     eras_col = (f'<details class="fcol" open><summary class="eyebrow">{bi("The twelve ages", "Y deuddeg oes")}</summary><ul>' + "".join(
@@ -617,7 +624,7 @@ def footer():
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
             ("teachers.html", "For teachers", "I athrawon"), ("index.html#sources", "Sources", "Ffynonellau"), ("further-reading.html", "Further reading", "Darllen pellach"), ("videos.html", "Videos", "Fideos"),
-            ("about.html", "About this site", "Am y wefan hon"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau"), ("about.html#corrections", "Report a mistake", "Rhoi gwybod am gamgymeriad")]
+            ("about.html", "About this site", "Am y wefan hon"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau"), ("report", "Report a mistake on this page", "Rhoi gwybod am gamgymeriad ar y dudalen hon"), ("about.html#corrections", "How I put mistakes right", "Sut rwy’n cywiro camgymeriadau")]
     play = [("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quiz", "Cwis"), ("map-game.html", "Where in Wales?", "Ble yng Nghymru?"), ("names.html", "Welsh names", "Enwau Cymraeg"),
             ("play.html", "All games", "Pob gêm"), ("journey.html", "Your journey", "Eich taith")]
     yr = datetime.date.today().year
@@ -4805,7 +4812,7 @@ def firsts_page():
         return len(rows), '<div class="firsts">' + "".join(c for _, c in sorted(rows, key=lambda r: r[0])) + "</div>"
     nw, world = cards("world")
     nh, home = cards("wales")
-    chips = ('<div class="chips firsts-filter no-print" role="group" aria-label="Filter firsts by field">'
+    chips = ('<div class="chips firsts-filter no-print" role="group" aria-label="Filter firsts by field‖Hidlo’r pethau cyntaf yn ôl maes">'
              f'<button type="button" class="chip" data-v="all" aria-pressed="true">{bi("All", "Y cyfan")}</button>'
              + "".join(f'<button type="button" class="chip" data-v="{k}" aria-pressed="false">{bi(en, cy)}</button>' for k, en, cy in P2.FIELDS
                        if any(P2.FIELD.get(s) == k for s in P2.FIRSTS)) + "</div>")
@@ -5039,7 +5046,7 @@ def ssr_chart():
     X = lambda y: l + (y - x0) / (x1 - x0) * (w - l - r)
     Y = lambda v: t + (1 - v / ymax) * (h - t - b)
     n = lambda v: f"{v:.1f}".rstrip("0").rstrip(".")
-    s = (f'<svg class="chart" viewBox="0 0 {w} {h}" width="100%" style="min-width:420px" role="img" aria-label="Line chart: Welsh speakers fell from {C[0][1]}% in {C[0][0]} to {C[-1][1]}% in {C[-1][0]}">'
+    s = (f'<svg class="chart" viewBox="0 0 {w} {h}" width="100%" style="min-width:420px" role="img" aria-label="Line chart: Welsh speakers fell from {C[0][1]}% in {C[0][0]} to {C[-1][1]}% in {C[-1][0]}‖Siart linell: syrthiodd canran siaradwyr Cymraeg o {C[0][1]}% yn {C[0][0]} i {C[-1][1]}% yn {C[-1][0]}">'
          '<defs><linearGradient id="gArea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2453d" stop-opacity=".35"/><stop offset="1" stop-color="#e2453d" stop-opacity="0"/></linearGradient></defs>')
     for v in (0, 20, 40, 60):
         s += f'<line class="grid" x1="{l}" x2="{w - r}" y1="{n(Y(v))}" y2="{n(Y(v))}"/><text x="{l - 6}" y="{n(Y(v) + 3.5)}" text-anchor="end">{v}%</text>'
@@ -5259,10 +5266,12 @@ def ssr_pins(sel="caernarfon", links=True, labels=True):
     for p in D.PLACES:
         x, y = _proj(p["lat"], p["lon"])
         right = x > 430
-        lbl = f'<text class="lbl" x="{-14 if right else 14}" y="4" text-anchor="{"end" if right else "start"}">{e(p["en"])}</text>' if labels else ""
+        ta = f'x="{-14 if right else 14}" y="4" text-anchor="{"end" if right else "start"}"'
+        lbl = ((f'<text class="lbl l-en" {ta}>{e(p["en"])}</text><text class="lbl l-cy" {ta}>{e(p["cy"])}</text>' if p.get("cy") and p["cy"] != p["en"]
+                else f'<text class="lbl" {ta}>{e(p["en"])}</text>') if labels else "")
         g = (f'<g class="pin{" sel" if p["id"] == sel else ""}" data-era="{p["era"]}" data-pid="{p["id"]}" transform="translate({x:.1f} {y:.1f})">'
              f'<circle class="halo" r="20"/><circle class="dot" r="7"/>{lbl}</g>')
-        out += f'<a href="place-{p["id"]}.html" aria-label="{e(p["en"])}">{g}</a>' if links else g
+        out += f'<a href="place-{p["id"]}.html" aria-label="{e(p["en"])}‖{e(p.get("cy") or p["en"])}">{g}</a>' if links else g
     return out
 
 
@@ -5315,7 +5324,7 @@ def map_link_cards():
              ("map.html#kingdoms", "era-kings.html", f"{len(D.KINGDOMS)} moments in time", f"{len(D.KINGDOMS)} adeg mewn amser", "The kingdoms", "Y teyrnasoedd",
               "Gwynedd, Powys, Deheubarth and the rest, as the borders changed.", "Gwynedd, Powys, Deheubarth a’r lleill, wrth i’r ffiniau newid.", "kings"),
              ("castles.html", "castles.html", f"{N_CASTLES:,} castles", f"{N_CASTLES:,} o gestyll", "The castles", "Y cestyll",
-              "Every castle in Wales, Welsh-built and Norman, on one map.", "Pob castell yng Nghymru, rhai Cymreig a Normanaidd, ar un map.", "tudor")]
+              "Every recorded castle site in Wales, Welsh-built and Norman, on one map.", "Pob safle castell a gofnodwyd yng Nghymru, rhai Cymreig a Normanaidd, ar un map.", "tudor")]
     out = ""
     for href, pic, n_en, n_cy, t_en, t_cy, d_en, d_cy, era in cards:
         out += (f'<a class="mh-card" href="{href}" data-era="{era}"><span class="mh-pic">{PX.card_img(pic, era) or ""}</span>'
@@ -5761,8 +5770,8 @@ def castles_page():
     note = bi("Castle sites come from Wikidata, which draws on the Cadw and Coflein records of Wales (free CC0 data). Builders and stories are written for this site. Some early dates are approximate. Photographs are from Wikimedia Commons; each is credited beside it. Relief from open elevation data (Mapzen Terrarium).",
               "Daw’r safleoedd cestyll o Wikidata, sy’n tynnu ar gofnodion Cadw a Coflein (data rhydd CC0). Ysgrifennwyd yr adeiladwyr a’r straeon ar gyfer y wefan hon. Mae rhai dyddiadau cynnar yn fras. Daw’r ffotograffau o Wikimedia Commons; mae cydnabyddiaeth wrth bob un. Tirwedd o ddata uchder agored (Mapzen Terrarium).")
     main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "castle", f"{n_all} castle sites", f"{n_all} o safleoedd cestyll", "The castles of Wales", "Cestyll Cymru",
-                 "Every castle in Wales on one map: who built it, when, and the story it tells. The castles of the Welsh princes are in red.",
-                 "Pob castell yng Nghymru ar un map: pwy a’i cododd, pryd, a’r stori sydd ganddo. Mae cestyll tywysogion Cymru mewn coch.", art="castle")
+                 "Every recorded castle site in Wales on one map, from great stone castles to earth mottes, ringworks and tower houses: who built it, when, and the story it tells. The castles of the Welsh princes are in red.",
+                 "Pob safle castell a gofnodwyd yng Nghymru ar un map, o gestyll mawr o gerrig i fwntiau pridd, cylchfuriau a thai tŵr: pwy a’i cododd, pryd, a’r stori sydd ganddo. Mae cestyll tywysogion Cymru mewn coch.", art="castle")
             + f'<style>{read("castles.css")}{gcss}</style><section class="cm-sec" id="map"><div class="wrap">{mapbox}</div></section>'
             + section(paras(intro_en, intro_cy), top=True)
             + section(f'<p class="lede">{bi("From Dolwyddelan to Dinas Brân, the princes of Wales built in stone to guard their lands. These are the castles they left.", "O Ddolwyddelan i Ddinas Brân, cododd tywysogion Cymru mewn carreg i warchod eu tiroedd. Dyma’r cestyll a adawsant.")}</p><div class="cm-feats">{feat}</div>',

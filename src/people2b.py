@@ -99,7 +99,7 @@ PEOPLE = [
    ["Ganed David Thomas ger Castell-nedd a daeth yn rheolwr gwaith haearn Ynyscedwyn yng Nghwm Tawe. Ni losgai glo carreg caled y maes glo gorllewinol yn ddigon poeth i doddi haearn, nes yn 1837, gan ddefnyddio’r chwythiad poeth newydd, i Thomas a’r perchennog George Crane lwyddo.",
     "Yn 1839 hwyliodd Thomas i Bennsylvania, lle’r oedd digonedd o lo carreg, ac yn 1840 cynhyrchodd ei ffwrnais yn Catasauqua haearn ag ef ar raddfa fawr. Tyfodd ei waith yn un o’r mwyaf yn America, ac fe’i hanrhydeddir yno fel tad diwydiant haearn glo carreg America."],
    first=("world", "First to smelt iron successfully with anthracite coal, Ynyscedwyn 1837", "Y cyntaf i doddi haearn yn llwyddiannus â glo carreg, Ynyscedwyn 1837", 1837)),
- P("hugh-owen", "industrial", "1808–1881", "Sir Hugh Owen", "Syr Hugh Owen", "Builder of Welsh education", "Adeiladydd addysg Cymru", "Hugh_Owen_(educationist)", "learning",
+ P("hugh-owen", "industrial", "1804–1881", "Sir Hugh Owen", "Syr Hugh Owen", "Builder of Welsh education", "Adeiladydd addysg Cymru", "Hugh_Owen_(educationist)", "learning",
    "Anglesey-born campaigner who did more than anyone to give Wales its schools, its first university college and the modern National Eisteddfod.",
    "Ymgyrchydd o Fôn a wnaeth fwy na neb i roi i Gymru ei hysgolion, ei choleg prifysgol cyntaf a’r Eisteddfod Genedlaethol fodern.",
    ["Hugh Owen was born at Y Foel, Llangeinwen, in Môn and spent his working life as a civil servant in London. In his spare hours he gave himself to the education of Wales. In 1843 he called on the people to found British Schools, and hundreds were opened across the country.",
