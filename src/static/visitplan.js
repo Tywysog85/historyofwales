@@ -207,6 +207,10 @@
       var s = S[j], p = [s.lat, s.lon], d = drive(prev, p), m = miles(roadKm(prev, p));
       t += d; road += d; mi += m;
       lis.push('<li class="vp-drive">' + T(d + " min drive, about " + m + (m > 1 ? " miles" : " mile"), d + " munud yn y car, tua " + m + " milltir") + "</li>");
+      if (lunch && t >= 690 && t + s.m > 810) {   /* a long visit across lunchtime: eat first (keep in step with visitplan.py) */
+        lis.push('<li class="vp-mark vp-lunch"><time>' + hm(t) + "</time><span>" + T("Lunch break, " + LUNCH + " min", "Egwyl ginio, " + LUNCH + " munud") + "</span></li>");
+        t += LUNCH; lunch = false;
+      }
       lis.push(stopLi(s, n + 1, t, t + s.m));
       t += s.m;
       if (lunch && t >= 735) {

@@ -638,6 +638,62 @@ def footer():
             f'<button type="button" class="to-top" id="to-top" aria-label="Back to top‖Yn ôl i’r brig" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>')
 
 
+_ID = re.compile(r'(\sid=")([^"]+)(")')
+DUP_IDS = []   # pages whose ids repeated (made unique below); the build reports them
+
+
+def unique_ids(path, html):
+    """Every id once per page: a repeat becomes name-2, name-3..., so #links still reach the first one (outside review, 20 Nov 2026)."""
+    seen = {}
+    def fix(m):
+        k = m.group(2)
+        n = seen.get(k, 0) + 1
+        seen[k] = n
+        return m.group(0) if n == 1 else f"{m.group(1)}{k}-{n}{m.group(3)}"
+    parts = re.split(r"(<script\b.*?</script>)", html, flags=re.S)   # ids written inside scripts are left alone
+    out = "".join(x if x.startswith("<script") else _ID.sub(fix, x) for x in parts)
+    if out != html:
+        DUP_IDS.append(path)
+    return out
+
+
+def unique_titles_en(pages):
+    """Two English pages with one title (Sulien and Sulien Sant, a long read and its text, the parts of a library book):
+    each says what it is, so tabs, bookmarks and search results tell them apart (outside review, 20 Nov 2026)."""
+    TT = re.compile(r"<title>(.*?)</title>", re.S)
+    sfx = " · History of Wales"
+    def set_title(doc, t):
+        doc = TT.sub(lambda m: "<title>" + html.escape(t, quote=False) + "</title>", doc, count=1)
+        return re.sub(r'<meta property="og:title" content="[^"]*">', lambda m: f'<meta property="og:title" content="{html.escape(t)}">', doc, count=1)
+    def h1_en(doc):
+        m = re.search(r"<h1[^>]*>(.*?)</h1>", doc, re.S)
+        if not m:
+            return ""
+        en = re.search(r'class="l-en[^"]*" lang="en">(.*?)</span>', m.group(1), re.S)
+        return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", en.group(1) if en else m.group(1)))).strip()
+    seen = {}
+    for name, doc in pages.items():
+        m = TT.search(doc)
+        if m:
+            seen.setdefault(html.unescape(m.group(1)), []).append(name)
+    for t, names in seen.items():
+        if len(names) < 2:
+            continue
+        base = t[: -len(sfx)] if t.endswith(sfx) else t
+        base = base.rstrip("…").rstrip()
+        for name in names:
+            h = h1_en(pages[name])
+            if name.startswith("person-") and name.endswith("-sant.html"):
+                new = base + ", saint"
+            elif name.startswith("text-") and any(n.startswith("story-") for n in names):
+                new = base + ": the text"
+            elif h and h.lower() not in base.lower():
+                new = f"{h} · {base}"
+            else:
+                continue
+            pages[name] = set_title(pages[name], SEO.tidy_title(new + (sfx if t.endswith(sfx) else "")))
+
+
 def page(path, title, desc, main_html, era=None, og_type="article", ld=None, active="", track="", extra=""):
     main_html = PX.dress(path, era, main_html)
     rf = LIB.top_btn(path)   # the big "Read it in full" button just under the title (src/library.py, Ifan 19 Nov 2026)
@@ -6236,7 +6292,11 @@ def main():
         print(f"_listen/pages.json: {len(LSN.PAGES)} pages")
         return
     shared_files = shared_assets(pages)
+    unique_titles_en(pages)
     pages = WP.split(pages, BASE_URL, LANG_BOOT, LANG_TOGGLE, SEO.tidy_title, SEO.tidy_desc)  # English pages and their Welsh twins in cy/
+    pages = {name: unique_ids(name, text) if name.endswith(".html") else text for name, text in pages.items()}   # after the split: each language on its own
+    if DUP_IDS:   # made unique after the split; listed so the source can be tidied one day
+        print(f"Repeated ids made unique on {len(DUP_IDS)} page(s): " + ", ".join(sorted(DUP_IDS)[:8]) + (" …" if len(DUP_IDS) > 8 else ""))
     pages = {name: CITE.render(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # sources beside the claims
     pages = {name: PCR.add(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # credits for card pictures (src/piccredits.py)
     card_jobs = share_cards(pages) if CARDS_ON else {}   # a share picture for every page, in English and Cymraeg
