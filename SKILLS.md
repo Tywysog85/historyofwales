@@ -67,6 +67,12 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Third outside review: ids, titles, offline, planner (20 November 2026)
+- `build.py` `unique_ids()` makes repeated ids on a page unique (name-2…) and prints how many pages had them; `unique_titles_en()` gives clashing English titles their h1, ", saint" or ": the text".
+- `welshpages._cy_bread()` puts Welsh addresses and names in a Welsh page's breadcrumb data. Welsh "Spotted a mistake?" emails get Welsh subject and prompts in `site.js`.
+- `sw.js`: offline home-page fallback only for pages, data fails plainly; page cache capped at 300. Newsletter says "couldn't confirm" when Brevo's answer can't be read.
+- Planner: a long visit across lunchtime gets lunch first (`visitplan.py` and `visitplan.js` together).
+
 ### 3D tour pictures always match the 3D (19 November 2026)
 - Ifan's rule: whenever a court's 3D changes, retake its stop pictures. Build once, serve `_site` (`python3 -m http.server 8765 -d _site`), then `node tools/court_stills.js http://localhost:8765 <ids>` (aber aberffraw dinefwr dolwyddelan glyndyfrdwy sycharth llys; none = all). It shoots every stop from the live 3D, writes the webp files and records the 3D's fingerprint in `tools/court_stills.json`.
 - `build.py` stops at the end if a court's bundle (`src/static/court-<id>.js`, `llys3d.js`) no longer matches that record. About 2 minutes a stop on the cloud computer (software 3D): run it in the background. Llys Rhosyr's `JS_V` is raised by the script.

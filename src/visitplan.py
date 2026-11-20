@@ -476,6 +476,10 @@ def timeline(sites, route, start, t0=600, length="day"):
         t += d
         road += d
         mi += miles(k)
+        if lunch and t >= 690 and t + sites[j]["m"] > 810:   # a long visit across lunchtime: eat first (outside review, 20 Nov 2026)
+            rows.append(("lunch", t))
+            t += LUNCH
+            lunch = False
         rows.append(("stop", j, t, t + sites[j]["m"], d, miles(k)))
         t += sites[j]["m"]
         if lunch and t >= 735:

@@ -16,6 +16,7 @@ The EN / CY switch is a pair of links to the other page, so each language has an
 in that language for anyone. The reader's choice is remembered, but only ever offered, never forced (see HOME_PREF).
 """
 import html as _html
+import json
 import re
 
 SKIP = {"404.html"}  # pages with no Welsh twin (the Google check file is not built here)
@@ -154,6 +155,33 @@ def _cy_links(doc, name):
     return _outside_scripts(doc, lambda t: _LINK.sub(fix, t))
 
 
+def _cy_bread(doc, base_url):
+    """The breadcrumb trail in a Welsh page's structured data: Welsh addresses and the Welsh names shown on the page
+    (outside review, 20 Nov 2026: Welsh pages pointed Google at the English ones)."""
+    m = re.search(r'\{"@type":"BreadcrumbList","itemListElement":\[(.*?)\]\}', doc)
+    if not m:
+        return doc
+    shown = re.search(r'<p class="crumbs">(.*?)</p>', doc, re.S)
+    names = [_text(x) for x in re.findall(r'<(?:a|span)\b[^>]*class="l-cy"[^>]*>(.*?)</span>', shown.group(1), re.S)] if shown else []
+    items = re.findall(r'\{"@type":"ListItem","position":(\d+),"name":("(?:[^"\\]|\\.)*"),"item":"([^"]*)"\}', m.group(1))
+    if not items:
+        return doc
+    out = []
+    for i, (pos, nm, url) in enumerate(items):
+        if url.startswith(base_url) and not url.startswith(base_url + "cy/"):
+            url = base_url + "cy/" + url[len(base_url):]
+        if i == 0:
+            nm = '"Hanes Cymru"'
+        elif len(names) == len(items) - 1 and i < len(items) - 1:
+            nm = json.dumps(names[i], ensure_ascii=False)
+        elif i == len(items) - 1:
+            t = re.search(r"<title>(.*?)</title>", doc, re.S)
+            if t:
+                nm = json.dumps(_html.unescape(t.group(1)).split(" · ")[0].strip(), ensure_ascii=False)
+        out.append(f'{{"@type":"ListItem","position":{pos},"name":{nm},"item":"{url}"}}')
+    return doc[:m.start(1)] + ",".join(out) + doc[m.end(1):]
+
+
 def _outside_scripts(doc, fn):
     out, pos = [], 0
     for r in _RAW.finditer(doc):
@@ -257,6 +285,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
                             f'"@id":"{cy_url}#webpage","url":"{cy_url}","name":"Hanes Cymru · History of Wales"', 1)
             cy = cy.replace('"inLanguage":["en-GB","cy"],"primaryImageOfPage"', '"inLanguage":"cy","primaryImageOfPage"', 1)
             cy = cy.replace('aria-label="Cymru: the history of Wales"><em class="sr-only">The history of Wales: </em>', 'aria-label="Cymru: hanes Cymru"><em class="sr-only">Hanes Cymru: </em>', 1)
+        cy = _cy_bread(cy, base_url)
         cy = _cy_links(cy, name)
         cy = _with_switch_js(cy.replace(SWITCH_BUTTONS, _switch(en_href_from_cy, cy_href, "cy"), 1))  # after _cy_links, so EN stays English
         cy = cy.replace("<head>\n", "<head>\n" + CY_HEAD, 1)

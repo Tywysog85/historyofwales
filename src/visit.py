@@ -232,7 +232,7 @@ VISIT = {
     "senghennydd": V("town", "", "", "open", note=("The Welsh National Mining Memorial stands in the village.", "Saif Cofeb Genedlaethol Glowyr Cymru yn y pentref.")),
     "penyberth": V("private", "", "", "outside"),
     "talacharn": V("town", "", "", "open", note=("Dylan Thomas’s Boathouse and writing shed are on the cliff path above the estuary.", "Mae Tŷ Cychod Dylan Thomas a’i sied ysgrifennu ar lwybr y clogwyn uwchben yr aber.")),
-    "stadiwm": V(("the Principality Stadium", "Stadiwm Principality"), "", "", "ticket", note=("Matches and stadium tours are ticketed.", "Mae tocynnau i’r gemau a’r teithiau o amgylch y stadiwm.")),
+    "stadiwm": V(("the Principality Stadium", "Stadiwm Principality"), "https://principalitystadium.wales/tours", "CF10 1NS", "ticket", note=("Matches and stadium tours are ticketed, and there are no tours on match and event days.", "Mae tocynnau i’r gemau a’r teithiau o amgylch y stadiwm, a does dim teithiau ar ddiwrnodau gemau a digwyddiadau.")),
     "trefflemin": V("church", "", "", "church"),
     "llanfairpwll": V("town", "", "", "open"),
     "bethlehem": V("town", "", "", "open"),

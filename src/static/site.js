@@ -140,6 +140,12 @@
     if (!a || a.getAttribute("href").indexOf("mailto:") !== 0) return;
     var h = a.getAttribute("href"), m = /[?&]body=Page%3A%20([^%]*(?:%(?!0A)[0-9A-F]{2}[^%]*)*)/i.exec(h);
     if (m) a.setAttribute("href", h.replace(m[1], encodeURIComponent(location.href)));
+    /* Welsh pages: the email's subject and prompts in Welsh too (outside review, 20 Nov 2026) */
+    if (d.documentElement.lang === "cy" || d.documentElement.classList.contains("cy")) {
+      var at = a.getAttribute("href"), to = at.slice(0, at.indexOf("?")), t = (d.title || "").split(" · ")[0];
+      a.setAttribute("href", to + "?subject=" + encodeURIComponent("Cywiriad: " + (t || "Hanes Cymru")) + "&body=" +
+        encodeURIComponent("Tudalen: " + location.href + "\n\nBeth sy’n anghywir:\n\n\nLle darllenais yr ateb cywir (llyfr, ffynhonnell neu ddolen), os oes gennych un:\n\n"));
+    }
   }, true);
 
   /* printing: the answers to worksheets and quiz sheets go on paper too, then fold away again */
@@ -339,7 +345,7 @@
 /* ---------- weekly email sign-up (the form in follow_box, build.py) ----------
    Sends the form to Brevo in the background and says thank you in its place, so the reader stays on the page.
    Brevo answers with JSON ({success: true} or a list of errors). If the browser will not let us read the answer,
-   the email has still been sent (a form post needs no permission), so that counts as done too. */
+   the email has most likely been sent (a form post needs no permission), but the reader is told it couldn't be confirmed. */
 (function () {
   var d = document, cy = function () { return d.documentElement.classList.contains("cy"); };
   var T = function (en, c) { return cy() ? c : en; };
@@ -353,10 +359,16 @@
             "Diolch, rydych chi wedi ymuno! Daw’r e-bost cyntaf ddydd Llun."), "ok");
       try { if (window.goatcounter && goatcounter.count) goatcounter.count({ path: "email-signup", title: "Weekly email sign-up", event: true }); } catch (e) {}
     }
+    function unsure() {
+      /* sent, but no answer could be read: keep the address in the box so the reader can try again (outside review, 20 Nov 2026) */
+      busy = false; btn.disabled = false; f.classList.remove("f-busy");
+      say(T("Your address has been sent, but I couldn’t confirm it from here. If no email arrives on Monday, please try again.",
+            "Mae’ch cyfeiriad wedi’i anfon, ond allwn i ddim cadarnhau hynny o’r fan hon. Os na ddaw e-bost ddydd Llun, rhowch gynnig arall arni."), "");
+    }
     function fail() {
       busy = false; btn.disabled = false; f.classList.remove("f-busy");
       say(T("Sorry, that didn’t go through. Please check the address and try again.",
-            "Mae’n ddrwg gennym, ni weithiodd hynny. Gwiriwch y cyfeiriad a rhowch gynnig arall arni."), "err");
+            "Mae’n ddrwg gen i, ni weithiodd hynny. Gwiriwch y cyfeiriad a rhowch gynnig arall arni."), "err");
     }
     f.addEventListener("submit", function (ev) {
       if (!window.fetch || !window.FormData) return;  /* very old browsers: the plain post to Brevo */
@@ -367,9 +379,10 @@
       busy = true; btn.disabled = true; f.classList.add("f-busy");
       say(T("Signing you up…", "Wrthi’n eich ychwanegu…"), "");
       fetch(f.action + (f.action.indexOf("?") < 0 ? "?" : "&") + "isAjax=1", { method: "POST", body: new FormData(f) })
-        .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
-        .then(function (j) { if (j && j.success) done(); else fail(); })
-        .catch(function () { if (navigator.onLine === false) fail(); else done(); });
+        .then(function (r) { return r.json().catch(function () { return { unsure: r.ok }; }); })
+        .then(function (j) { if (j && j.success) done(); else if (j && j.unsure) unsure(); else fail(); })
+        /* the browser would not let us read Brevo's answer: the address was most likely sent, but I can't be sure, so say so */
+        .catch(function () { if (navigator.onLine === false) fail(); else unsure(); });
     });
   });
 })();
