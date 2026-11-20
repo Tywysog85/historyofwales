@@ -393,3 +393,8 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Checking Commons file names and sources when the cloud is blocked (19 November 2026): lines 1753–1755
 - 1700s books from two kinds of archive.org scan, and research files through the PC (19 November 2026): lines 1757–1760
 - Fact-checking a news article the cloud cannot open (Crymych fort, 19 November 2026): lines 1762–1765
+
+### Reading blocked sources through the PC's built-in browser, and a long read that answers an article (20 November 2026)
+- When the cloud cannot reach a site (Perseus, LacusCurtius, arXiv, university portals), open it in the built-in browser on Ifan's PC (`Claude_Browser` tools) and pull the text with `javascript_tool` (`document.body.innerText`, slice around a key word). arXiv papers have a readable `arxiv.org/html/<id>` page.
+- Wiley and some university file stores sit behind a robot check: never try to pass it. Take the abstract, licence, pages and reference list from `api.crossref.org/works/<doi>`, and say on the page that the case is given from the author's own summary.
+- Pattern (story-pytheas, `src/pytheas.py`): the claim told fairly in the author's own words, then the ancient text quoted in Greek/Latin with a translation, point-by-point answer, the one allowed "Other historians may see it differently."
