@@ -11,6 +11,14 @@ Environment:
 import datetime, html, json, os, re, sys, shutil, zlib
 from xml.sax.saxutils import escape as xesc
 
+# Welsh letters such as ŷ or ẏ must never crash the build when a Windows console
+# (cp1252) cannot show them: print them as UTF-8, and replace any that still can't be shown.
+for _stream in (sys.stdout, sys.stderr):
+    try:
+        _stream.reconfigure(encoding="utf-8", errors="replace")
+    except Exception:
+        pass
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 sys.path.insert(0, SRC)
