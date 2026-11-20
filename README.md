@@ -83,6 +83,8 @@ Visitors are counted with [GoatCounter](https://www.goatcounter.com), which uses
 
 Photos are linked from Wikimedia Commons in `src/photos.py`. The gallery's pictures are stored on the site itself (`src/static/gallery/`), with the photographer and licence of each in `src/gallery_photos.py`; when a place or person has a gallery picture, their page uses it. Pages without a photo show a picture drawn in code by `src/art.py`. Use only photos you own or that carry a free licence, and credit the photographer and licence on the page.
 
+Wikimedia, Geograph and archive.org are blocked from Claude's cloud computer, so pictures are fetched by Ifan's PC: see "Jobs on the Mini-PC" and "More picture sources when Commons has nothing" in `SKILLS.md` (`tools/book_pictures.py` cuts engravings out of the library's old books).
+
 ## Credits for artwork
 
 - **Dragon of the flag** (castle flag, and the stand-in sky dragon): vector artwork from the [flag-icons](https://github.com/lipis/flag-icons) project, MIT licence, copyright (c) 2013 Panayiotis Lipiridis.
