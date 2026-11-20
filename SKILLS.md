@@ -82,6 +82,9 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Top bar in A to Z order, per language; finding pages missing from Menu (20 November 2026)
+`NAV_TOP` in build.py is the top bar (English A to Z); `NAV_TOP_CY` gives the Welsh order (Welsh alphabet: ch after c, ll after l). Each item is an `<li class="l-en">` or `l-cy`, so each language page keeps only its own row. To find section pages not reachable from home, top bar or Menu: list `_site/en/*.html` and check which are not linked from `_site/index.html` (the Menu is on every page). Check the bar at 1120 px in both languages (no wrap).
+
 ### Offline page, Welsh map labels, page-specific mistake link (20 November 2026)
 `sw.js` `offlinePage()` builds a small bilingual "not saved for offline reading" page (retry button, home, the last 40 saved pages) instead of showing the home page. Attribute labels take `English‖Cymraeg` (split per language by `welshpages.attr_lang`); SVG `<text>` uses two elements with class `l-en` / `l-cy`. The footer's "Report a mistake on this page" is a mailto with `data-report`, so `site.js` fills in the reader's real address.
 
