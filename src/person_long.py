@@ -64,7 +64,8 @@ for _m in MORE:
     for _k, _v in _m.ADD.items():
         if _k not in LONG:
             raise SystemExit(f"src/{_m.__name__}: '{_k}' has no write-up in src/person_long_*.py to add to")
-        LONG[_k] = dict(LONG[_k], en=list(LONG[_k]["en"]) + list(_v["en"]), cy=list(LONG[_k]["cy"]) + list(_v["cy"]))
+        LONG[_k] = dict(LONG[_k], en=list(LONG[_k]["en"]) + list(_v["en"]), cy=list(LONG[_k]["cy"]) + list(_v["cy"]),
+                        figs=dict(LONG[_k].get("figs") or {}, **(_v.get("figs") or {})))
     for _k, _v in getattr(_m, "CITES", {}).items():
         if _k in CITES:
             raise SystemExit(f"src/{_m.__name__}: source key '{_k}' is used twice")
