@@ -243,6 +243,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - First list the site's checked cite keys on the subject (loop over `cites.S`, match the place names in `t` and `note`) and reuse them; new keys only for what is missing (`src/hillforts.py`).
 - Commons file names for pictures: `WebSearch` with `allowed_domains=["commons.wikimedia.org"]` gives the exact file, maker, licence and size; a file not kept on the site is shown from Commons and drops out quietly if the name is wrong.
 
+### A library book from a flat scan text, and a scan button on a person page (R. W. Morgan, 20 November 2026)
+- When the folder tools are refused, have Remote Control push the PC's downloads to a throwaway `claude/<job>-assets` branch under `_research/`, then `git fetch origin <branch>` and `git archive FETCH_HEAD _research/<job> | tar -x`; never merge it.
+- `tools/library/make_kymry.py <djvu.txt>`: one Google scan, no hOCR: blank-line blocks are paragraphs, page furniture dropped, page-split paragraphs joined, `make_english2.Mender` mends, a capital R misread as E/B/H is put back from the other books' words (delete the book's own JSON first, or the Mender learns its slips). One chapter per era.
+- A book that argues the Welsh are NOT Celts passes the library rule (Betham, Morgan). A person whose own book is only on the scans shelf gets the "Read it in full" button from `SCAN_TOP` (build.py person_page calls `scan_btn`).
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.

@@ -1017,3 +1017,9 @@ import rowlandjones as _RJP  # Rowland Jones of Llŷn (src/rowlandjones.py): Lla
 PAGE["person-rowland-jones.html"] = "c:" + _RJP.TOP + "@50% 45%"
 for _fig in _RJP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+
+# R. W. Morgan (src/person_long_industrial_n.py, 20 November 2026); shown from Commons until fetch_photos keeps a copy
+PAGE["person-r-w-morgan.html"] = "c:Y Punch Cymraeg cartoon, April 1858.jpg"
+EXTRA["Y Punch Cymraeg cartoon, April 1858.jpg"] = ("Ellis Owen Ellis, Y Punch Cymraeg, 1858 (National Library of Wales)", "Public domain", _PD,
+    "Y Punch Cymraeg, April 1858: R. W. Morgan, champion of Welsh in the churches and schools of Wales, drives out three bishops who could not speak Welsh",
+    "Y Punch Cymraeg, Ebrill 1858: R. W. Morgan, pencampwr y Gymraeg yn eglwysi ac ysgolion Cymru, yn gyrru allan dri esgob na fedrent siarad Cymraeg")
