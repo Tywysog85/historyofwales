@@ -253,6 +253,11 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - `tools/library/make_kymry.py <djvu.txt>`: one Google scan, no hOCR: blank-line blocks are paragraphs, page furniture dropped, page-split paragraphs joined, `make_english2.Mender` mends, a capital R misread as E/B/H is put back from the other books' words (delete the book's own JSON first, or the Mender learns its slips). One chapter per era.
 - A book that argues the Welsh are NOT Celts passes the library rule (Betham, Morgan). A person whose own book is only on the scans shelf gets the "Read it in full" button from `SCAN_TOP` (build.py person_page calls `scan_btn`).
 
+### Pages for authors from a research run, and a sixteenth person_long file (20 November 2026)
+- One fetch script (archive.org `advancedsearch` + `_djvu.txt` with "Celt" and "Cimbri/Cymry" samples, Commons `generator=search` with thumbs) went to `_work\cymryauthors\` by `device_commit_files`; Remote Control ran it and pushed the results to a throwaway `claude/cymryauthors-research` branch (`git archive FETCH_HEAD _research/... | tar -x`). Copy is `/mnt/project-files/cymry-authors/fetch_cymry_authors.py`.
+- `src/person_long.py` now reads person files up to the `_o` suffix (Betham and Turner in `person_long_industrial_o.py`, James and Collis in `person_long_today_o.py`). A modern author with no free photo can take a picture of the book their work is about (Collis: Lhuyd's Archaeologia Britannica).
+- Read the "Celt" samples before shelving: Turner's Vindication speaks of "the Celtic population of Gaul and Britain" (scans shelf + `SCAN_TOP`), Pughe's 1803 grammar has no "Celt" at all (dictionary shelf).
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.

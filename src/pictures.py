@@ -1023,3 +1023,18 @@ PAGE["person-r-w-morgan.html"] = "c:Y Punch Cymraeg cartoon, April 1858.jpg"
 EXTRA["Y Punch Cymraeg cartoon, April 1858.jpg"] = ("Ellis Owen Ellis, Y Punch Cymraeg, 1858 (National Library of Wales)", "Public domain", _PD,
     "Y Punch Cymraeg, April 1858: R. W. Morgan, champion of Welsh in the churches and schools of Wales, drives out three bishops who could not speak Welsh",
     "Y Punch Cymraeg, Ebrill 1858: R. W. Morgan, pencampwr y Gymraeg yn eglwysi ac ysgolion Cymru, yn gyrru allan dri esgob na fedrent siarad Cymraeg")
+
+# The "Cymry not Celts" authors (src/person_long_industrial_o.py, src/person_long_today_o.py, 20 November 2026); shown from Commons
+_SA4 = "https://creativecommons.org/licenses/by-sa/4.0/"
+PAGE["person-william-betham.html"] = "c:Athenaeum Portraits (BM 1870,0514.1788).jpg"
+EXTRA["Athenaeum Portraits (BM 1870,0514.1788).jpg"] = ("William Drummond after Daniel Maclise, Athenaeum Portraits, about 1836 (British Museum)", "Public domain", _PD,
+    "Sir William Betham, Ulster King of Arms, drawn by Daniel Maclise", "Syr William Betham, Ulster King of Arms, wedi’i dynnu gan Daniel Maclise")
+PAGE["person-sharon-turner.html"] = "c:Sharon Turner by Sir Martin Archer Shee.jpg"
+EXTRA["Sharon Turner by Sir Martin Archer Shee.jpg"] = ("Sir Martin Archer Shee (National Portrait Gallery, London)", "Public domain", _PD,
+    "Sharon Turner, historian of the first Britons", "Sharon Turner, hanesydd y Brythoniaid cyntaf")
+PAGE["person-simon-james.html"] = "c:Simon James at Beaumont Hamel 1.jpg"
+EXTRA["Simon James at Beaumont Hamel 1.jpg"] = ("Simon T. James", "CC BY-SA 4.0", _SA4,
+    "Simon James, archaeologist, at Beaumont-Hamel, 2016", "Simon James, archaeolegydd, yn Beaumont-Hamel, 2016")
+PAGE["person-john-collis.html"] = "c:Archæologia Britannica 6.jpg"
+EXTRA["Archæologia Britannica 6.jpg"] = ("Edward Lhuyd, Archaeologia Britannica, 1707 (National Library of Scotland)", "CC BY-SA 2.5", "https://creativecommons.org/licenses/by-sa/2.5/",
+    "The title page of Edward Lhuyd’s Archaeologia Britannica (1707), where the name ‘Celtic’ for the island languages began", "Wynebddalen Archaeologia Britannica Edward Lhuyd (1707), lle dechreuodd yr enw ‘Celtaidd’ ar ieithoedd yr ynysoedd")

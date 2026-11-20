@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-20", "The authors who said the Cymry are not Celts", "Yr awduron a ddywedodd nad Celtiaid yw’r Cymry",
+     "New pages on Sir William Betham, Sharon Turner, Simon James and John Collis, and a fuller page on William Owen Pughe: from the herald who wrote in 1834 that the Welsh are not Celts to the archaeologists who showed that no ancient writer called the Britons Celts, with their old books added to the library.",
+     "Tudalennau newydd ar Syr William Betham, Sharon Turner, Simon James a John Collis, a thudalen lawnach ar William Owen Pughe: o’r herodr a ysgrifennodd yn 1834 nad Celtiaid yw’r Cymry hyd yr archaeolegwyr a ddangosodd na alwodd yr un awdur hynafol y Brythoniaid yn Geltiaid, gyda’u hen lyfrau wedi’u hychwanegu at y llyfrgell.",
+     "person-william-betham.html"),
     ("2026-11-20", "Joseph of Arimathea, and seventeen pages readers find on Google, made longer", "Joseff o Arimathea, a dwy ar bymtheg o dudalennau y mae darllenwyr yn eu cael ar Google, yn hwy",
      "Joseph of Arimathea’s coming to Ynys Wydrin is now a full ten-minute read, from Gildas and William of Malmesbury to Archbishop Ussher and the Nanteos Cup. Seventeen more pages that people find through Google are now five-minute reads: Port Eynon, Talley, Y Felinheli, Milford Haven, Bridgend, Aberdare, Overton, Tonypandy, the Gododdin, Phil Bennett, Waldo Williams, the 1953 win over the All Blacks, the Book of Aneirin, the Black Death, the rising of Rhys ap Maredudd, Welsh for every child and Strata Florida.",
      "Mae dyfodiad Joseff o Arimathea i Ynys Wydrin bellach yn ddarlleniad llawn o ddeg munud, o Gildas a William o Malmesbury i’r Archesgob Ussher a Chwpan Nanteos. Mae dwy ar bymtheg o dudalennau eraill y mae pobl yn eu cael drwy Google bellach yn ddarlleniadau o bum munud: Porth Einon, Talyllychau, y Felinheli, Aberdaugleddau, Pen-y-bont ar Ogwr, Aberdâr, Owrtyn, Tonypandy, y Gododdin, Phil Bennett, Waldo Williams, buddugoliaeth 1953 dros y Crysau Duon, Llyfr Aneirin, y Pla Du, gwrthryfel Rhys ap Maredudd, Cymraeg i bob plentyn ac Ystrad Fflur.",

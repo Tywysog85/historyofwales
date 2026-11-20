@@ -457,7 +457,7 @@ BOOKS = [
     dict(id="gael-and-cymbri", en="The Gael and Cymbri", cy="The Gael and Cymbri: y Gael a’r Cymry",
          era="ancient", date="1834", dateCy="1834", englishOnly=True,
          about="story-celts.html", pic="story-celts.html", aboutBookLab=("The Welsh and the name ‘Celt’", "Y Cymry a’r enw ‘Celt’"),
-         also=["story-celts.html", "topic-language.html", "era-britons.html"],
+         also=["story-celts.html", "topic-language.html", "era-britons.html"], claims=["person-william-betham.html"],
          labEn=("Sir William Betham’s words", "Geiriau Syr William Betham"), partEn="this part of the book", partCy="y rhan hon o’r llyfr",
          sumEn="The Gael and Cymbri (1834), by Sir William Betham, in full: the book that argued from the very build of the Welsh and Irish languages that the Cymry are a people of their own, not ‘Celts’, in English.",
          sumCy="The Gael and Cymbri (1834), gan Syr William Betham, yn llawn: y llyfr a ddadleuodd o adeiladwaith yr ieithoedd Cymraeg a Gwyddeleg eu hunain mai pobl ar eu pennau eu hunain yw’r Cymry, nid ‘Celtiaid’, yn Saesneg.",
@@ -778,6 +778,11 @@ DICTS = [
     ("William Owen Pughe", "A Welsh and English Dictionary, volume 1", "1803", "Pughe’s great dictionary, made with the help of Iolo Morganwg and the London Welsh.",
      "Geiriadur mawr Pughe, a wnaed gyda chymorth Iolo Morganwg a Chymry Llundain.", "b2932662x_0001"),
     ("William Owen Pughe", "A Welsh and English Dictionary, volume 2", "1803", "The second volume of Pughe’s dictionary.", "Ail gyfrol geiriadur Pughe.", "b2932662x_0002"),
+    # added with the pages on the "Cymry not Celts" authors (src/person_long_industrial_o.py, 20 Nov 2026)
+    ("William Owen Pughe", "A Grammar of the Welsh Language", "1803", "Pughe’s grammar of the language of the Cymry, from the old British letters to the verbs, with examples from the old poets.",
+     "Gramadeg Pughe o iaith y Cymry, o’r hen lythrennau Brythonig hyd y berfau, gydag enghreifftiau o’r hen feirdd.", "10588724bsb"),
+    ("William Owen Pughe", "A Dictionary of the Welsh Language, second edition, volume 1", "1832", "The second edition, printed by Thomas Gee at Denbigh, with the grammar at the front; under Cymro he explains the name of the Cymry.",
+     "Yr ail argraffiad, a argraffwyd gan Thomas Gee yn Ninbych, gyda’r gramadeg ar y dechrau; dan Cymro mae’n esbonio enw’r Cymry.", "10810897bsb"),
     ("William Spurrell", "Geiriadur Cymraeg a Saesonaeg", "1848", "The handy Welsh–English dictionary of the Carmarthen printer, with a grammar of the Welsh language at the front; for a century the one most Welsh homes and schools reached for.",
      "Geiriadur Cymraeg–Saesneg hwylus argraffydd Caerfyrddin, gyda gramadeg o’r iaith Gymraeg ar y dechrau; am ganrif, yr un yr estynnai’r rhan fwyaf o gartrefi ac ysgolion Cymru amdano.", "geiriadurcymraeg00spu"),
     ("D. Silvan Evans", "A Dictionary of the Welsh Language, part 1", "1887", "The great scholarly dictionary of the Victorian age, issued in parts until the editor’s death.",
@@ -801,6 +806,10 @@ DICTS = [
 
 # Other big old books, read as scans (Ifan, 18 Nov 2026)
 SCANS = [
+    ("Sharon Turner", "The History of the Anglo-Saxons, volume I", "London, 1807", "Book I tells of the Cymry, the first people of Britain, sprung from the Kimmerians, and of the Kelts as a separate branch.",
+     "Mae Llyfr I yn sôn am y Cymry, pobl gyntaf Prydain, a darddodd o’r Cimeriaid, ac am y Celtiaid fel cangen ar wahân.", "10225735bsb"),
+    ("Sharon Turner", "A Vindication of the Genuineness of the Ancient British Poems of Aneurin, Taliesin, Llywarch Hen, and Merdhin", "London, 1803", "An English historian’s defence of the Cynfeirdd as the true poets of the sixth century, with specimens of the poems in Welsh and English.",
+     "Amddiffyniad hanesydd o Sais o’r Cynfeirdd fel gwir feirdd y chweched ganrif, gydag enghreifftiau o’r cerddi yn Gymraeg ac yn Saesneg.", "bib_fict_995662"),
     ("Matthew Parker", "De Antiquitate Britannicae Ecclesiae", "London, 1572", "On the Antiquity of the British Church, by the archbishop of Canterbury, in Latin: the church of the Britons that was there long before Augustine came.",
      "Am Hynafiaeth yr Eglwys Frythonig, gan archesgob Caergaint, yn Lladin: eglwys y Brythoniaid a oedd yno ymhell cyn i Awstin ddod.", "bim_early-english-books-1475-1640_de-antiquitate-britannic_parker-matthew-abp_1572"),
     ("James Ussher", "Britannicarum Ecclesiarum Antiquitates", "Dublin, 1639", "The Antiquities of the British Churches: every witness to the faith in Britain, from the first preaching to Pelagius and Garmon, gathered by the archbishop of Armagh, in Latin.",
@@ -991,6 +1000,8 @@ TOP_SKIP = ("text-", "library-", "person-", "mabinogi-")
 # pages about a book that is on the shelves as a scan (DICTS, SCANS), not in full text: page -> (link, label EN, label CY).
 # A link that is not a page of the site opens the Internet Archive scan (src/dictionaries.py, Ifan 19 Nov 2026).
 SCAN_TOP = {
+    "person-sharon-turner.html": ("bib_fict_995662",
+        "Read it in full: his Vindication of the Ancient British Poems (1803), page by page", "Darllen yn llawn: ei Vindication of the Ancient British Poems (1803), fesul tudalen"),
     "event-the-first-welsh-dictionary.html": ("bim_early-english-books-1475-1640_a-dictonary-in-englyshe-_salesbury-william_1547",
         "Read it in full: Salesbury’s dictionary of 1547, page by page", "Darllen yn llawn: geiriadur Salesbury o 1547, fesul tudalen"),
     "event-john-daviess-dictionary.html": ("b30321372",
