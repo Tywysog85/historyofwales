@@ -290,6 +290,10 @@ Outside reviews often read the page as plain text, so "54.4%54.4%", "C y m r u" 
 - `src/person_long.py` now reads person files up to the `_o` suffix (Betham and Turner in `person_long_industrial_o.py`, James and Collis in `person_long_today_o.py`). A modern author with no free photo can take a picture of the book their work is about (Collis: Lhuyd's Archaeologia Britannica).
 - Read the "Celt" samples before shelving: Turner's Vindication speaks of "the Celtic population of Gaul and Britain" (scans shelf + `SCAN_TOP`), Pughe's 1803 grammar has no "Celt" at all (dictionary shelf).
 
+### Real-reader stats from GoatCounter (20 November 2026)
+- `tools/goatcounter_stats.py` reads the GoatCounter API (pages, referrers, countries, events) with the read-only key in the PC's user env var `GOATCOUNTER_TOKEN` (never in git).
+- The cloud is blocked from goatcounter.com: ask the PC with `tools/pc_jobs.json` job `stats` (returns `notes/goatcounter-latest.json`), or run the tool by Remote Control. Details: `notes/goatcounter.md`.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.
