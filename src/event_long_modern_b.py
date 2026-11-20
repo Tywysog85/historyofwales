@@ -3,7 +3,7 @@ at Llyn Celyn, 1941–1965): see src/event_long.py for the format.
 Every source in CITES was opened and read before it went in (EDITORIAL.md, "Sources beside the claims").
 """
 from refs import P, B, W, JOHN_DAVIES, JOHNES
-from refs2 import (CONCISE, ENCYC, DWB, KOM, LOFMARK)
+from refs2 import (ENCYC, DWB, KOM, LOFMARK)
 from ylolfa import (FIGHT_FREEDOM, TRYWERYN_DAWN, TRYWERYN_AWAKES, DREAM_FREEDOM, GWYNFOR_PORTRAIT)
 from event_long_industrial_b import FIELDS_OF_PRAISE
 from event_long_modern_a import FERRIS

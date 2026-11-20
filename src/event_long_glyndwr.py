@@ -5,7 +5,7 @@ Owain Glyndŵr was proclaimed Prince of Wales and is called prince; kings are ki
 thing (Owain's last years, his grave), it is told as "Welsh tradition holds".
 """
 from refs import P, B, W, CADW, JOHN_DAVIES, R_R_DAVIES_AGE, ADAM_USK, LAND_OF_MY_FATHERS, MABINOGION
-from refs2 import (REVOLT, GLANMOR, GWYN_WILLIAMS, CONCISE, JOHNSTON, TALIESIN_POEMS, HUWS, PARRY, GUIDE, ENCYC,
+from refs2 import (REVOLT, GLANMOR, GWYN_WILLIAMS, JOHNSTON, TALIESIN_POEMS, HUWS, PARRY, GUIDE, ENCYC,
                    OXF_VERSE, CLANCY, BOWEN, LLOYD, DWB)
 
 C = "https://creativecommons.org/licenses/"

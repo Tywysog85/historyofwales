@@ -17,8 +17,6 @@ ENCYC = (B, "John Davies, Nigel Jenkins, Menna Baines and Peredur I. Lynch (eds)
          "Everything Welsh from A to Z; also in Welsh as Gwyddoniadur Cymru.", "Popeth Cymreig o A i Y; hefyd yn Gymraeg fel Gwyddoniadur Cymru.")
 GWYN_WILLIAMS = (B, "Gwyn A. Williams", "When Was Wales? A History of the Welsh", "Penguin, 1985",
                  "A passionate history of the Welsh as a people.", "Hanes angerddol o’r Cymry fel pobl.")
-CONCISE = (B, "Geraint H. Jenkins", "A Concise History of Wales", "Cambridge University Press, 2007",
-           "The whole story in one short, well-illustrated book.", "Yr hanes cyfan mewn un llyfr byr, llawn lluniau.")
 LLOYD = (B, "J. E. Lloyd", "A History of Wales from the Earliest Times to the Edwardian Conquest", "Longmans, two volumes, 1911",
          "The founding modern history of independent Wales.", "Sylfaen yr hanes modern am Gymru annibynnol.")
 WD_EMW = (B, "Wendy Davies", "Wales in the Early Middle Ages", "Leicester University Press, 1982",
@@ -215,7 +213,7 @@ PAGES = {
                 "Where Welsh surnames come from, from ap and ab to Jones and Pritchard.", "O ble y daw cyfenwau Cymreig, o ap ac ab i Jones a Pritchard."),
                PLACENAMES, BARTRUM_EWGT),
     "legends": L(MABINOGION, GUEST, TREVELYAN, TRIADS),
-    "general": L(JOHN_DAVIES, LAND_OF_MY_FATHERS, GWYN_WILLIAMS, CONCISE,
+    "general": L(JOHN_DAVIES, LAND_OF_MY_FATHERS, GWYN_WILLIAMS,
                  (B, "Jan Morris", "The Matter of Wales: Epic Views of a Small Country", "Oxford University Press, 1984",
                   "Wales, its history and its people, by a writer who loved them.", "Cymru, ei hanes a’i phobl, gan awdur a’u carai."),
                  ENCYC, DWB),

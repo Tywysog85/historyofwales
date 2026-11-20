@@ -4,7 +4,7 @@ fifteenth century, and the Welsh lords who brought the Tudors to the throne. See
 before it went in; chips from other files (gl-*, pg-*, me-*, ps-*) are shared across the site.
 """
 from refs import REFS, P, B, BRUT_Y_TYWYSOGYON, JOHN_DAVIES, LAND_OF_MY_FATHERS, R_R_DAVIES_AGE, MABINOGION, ADAM_USK
-from refs2 import LLOYD, ENCYC, HUWS, PARRY, GUIDE, TURVEY, GWYN_WILLIAMS, CONCISE, OXF_VERSE, CLANCY, REVOLT, JOHNSTON, GLANMOR, JBS
+from refs2 import LLOYD, ENCYC, HUWS, PARRY, GUIDE, TURVEY, GWYN_WILLIAMS, OXF_VERSE, CLANCY, REVOLT, JOHNSTON, GLANMOR, JBS
 from person_long_common import wp, dwb, src
 
 CITES = {}

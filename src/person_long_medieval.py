@@ -4,7 +4,7 @@ and Deheubarth, the Poets of the Princes, and the writers, healers and women of 
 before it went in; chips from other files (ki-*, ho-*, ps-*) are shared across the site.
 """
 from refs import REFS, P, B, GEOFFREY, TRIADS, LLANDAFF, BRUT_Y_TYWYSOGYON, JOHN_DAVIES, LAND_OF_MY_FATHERS, GERALD, R_R_DAVIES_AGE, MABINOGION
-from refs2 import BARTRUM_EWGT, LLOYD, MAUND, WD_EMW, WD_POWER, LAW_JENKINS, LAW_WOMEN, ENCYC, HUWS, PARRY, GUIDE, TURVEY, GWYN_WILLIAMS, CONCISE, OXF_VERSE, CLANCY, BROMWICH_ARTHUR
+from refs2 import BARTRUM_EWGT, LLOYD, MAUND, WD_EMW, WD_POWER, LAW_JENKINS, LAW_WOMEN, ENCYC, HUWS, PARRY, GUIDE, TURVEY, GWYN_WILLIAMS, OXF_VERSE, CLANCY, BROMWICH_ARTHUR
 from person_long_common import wp, dwb, src
 
 CITES = {}

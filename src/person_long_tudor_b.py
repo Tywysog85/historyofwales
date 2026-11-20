@@ -4,7 +4,7 @@ Renaissance, the Welsh Bible of 1588, and the makers of Elizabethan Wales. See s
 before it went in; chips from other files (tu-*, gl-*, pg-*, me-*) are shared across the site.
 """
 from refs import REFS, P, B, BRUT_Y_TYWYSOGYON, JOHN_DAVIES, LAND_OF_MY_FATHERS, R_R_DAVIES_AGE, MABINOGION
-from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, CONCISE, OXF_VERSE, JOHNSTON, GLANMOR, BOWEN
+from refs2 import ENCYC, HUWS, PARRY, GUIDE, GWYN_WILLIAMS, OXF_VERSE, JOHNSTON, GLANMOR, BOWEN
 from person_long_common import wp, dwb, src
 
 CITES = {}

@@ -4,7 +4,7 @@ gentry, the keepers of the old books, and Owain Glyndŵr and his men. See src/pe
 before it went in; chips from other files (gl-*, me-*, ps-*) are shared across the site.
 """
 from refs import REFS, P, B, BRUT_Y_TYWYSOGYON, JOHN_DAVIES, LAND_OF_MY_FATHERS, R_R_DAVIES_AGE, MABINOGION, ADAM_USK
-from refs2 import LLOYD, ENCYC, HUWS, PARRY, GUIDE, TURVEY, GWYN_WILLIAMS, CONCISE, OXF_VERSE, CLANCY, REVOLT, JOHNSTON, GLANMOR, JBS
+from refs2 import LLOYD, ENCYC, HUWS, PARRY, GUIDE, TURVEY, GWYN_WILLIAMS, OXF_VERSE, CLANCY, REVOLT, JOHNSTON, GLANMOR, JBS
 from person_long_common import wp, dwb, src, fig, PD, SA2
 from poembox import links as _links
 
@@ -213,7 +213,7 @@ LONG["dafydd-ap-gwilym"] = dict(
         "Galarodd ei gyd-feirdd amdano mewn marwnadau, Iolo Goch yn eu plith. Yn ôl traddodiad Cymreig claddwyd ef yn Ystrad Fflur, dan ywen y canodd y bardd Gruffudd Gryg gerdd iddi, ac mae cofeb iddo yn yr abaty heddiw; mae Abaty Talyllychau hefyd yn hawlio ei fedd. Heddiw gellir darllen ei holl gerddi yn y golygiad a wnaed ym Mhrifysgol Abertawe, ac fe’i darllenir a’i garu yng Nghymru hyd heddiw.[[cite:pg-dafydd-dwb,g06-cadw-strata,dg-net-auth]]",
         "!! more",
     ],
-    refs=[PARRY, OXF_VERSE, JOHNSTON, CONCISE],
+    refs=[PARRY, OXF_VERSE, JOHNSTON, JOHN_DAVIES],
 )
 CITES["pg-iolo-wiki"] = wp("Iolo Goch", "Iolo_Goch",
                           "Iolo Goch (about 1320 to about 1398), ‘Iolo the Red’, medieval Welsh poet who addressed poems to Owain Glyndŵr among others; son of Ithel Goch ap Cynwrig, born in the manor of Lleweni in the Vale of Clwyd, where his father held land near Denbigh; one of the finest masters of the cywydd; his chief patron was Ithel ap Robert, archdeacon of St Asaph, who lived near Caerwys; he wrote a poem to Edward III that shows a detailed knowledge of places and battles in England, Ireland and France, possibly in 1347; one of his three poems for Owain Glyndŵr gives a vivid description of Owain’s hall at Sycharth, and they were made before Owain’s rising; he also made the notable poem Y Llafurwr, ‘The Labourer’.",

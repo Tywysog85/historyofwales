@@ -6,7 +6,7 @@ holds". Edward Lhuyd's "Celtic" was his name for a family of languages, never fo
 the Cymry. John Evans went to look for the "Welsh Indians" (EDITORIAL.md, Madog).
 """
 from refs import P, B, W, JOHN_DAVIES, LAND_OF_MY_FATHERS, CADW, LHUYD
-from refs2 import (GHJ_FOUND, GWYN_WILLIAMS, CONCISE, PARRY, JOHNSTON, ENCYC, DWB, NLW, MERTHYR)
+from refs2 import (GHJ_FOUND, GWYN_WILLIAMS, PARRY, JOHNSTON, ENCYC, DWB, NLW, MERTHYR)
 
 C = "https://creativecommons.org/licenses/"
 SA3, SA4, SA2, SA25, BY3, BY4, BY2 = (
@@ -57,10 +57,9 @@ JENKINS_CHARLES = (B, "D. E. Jenkins", "The Life of the Rev. Thomas Charles of B
 HTE = (B, "Hywel Teifi Edwards", "The Eisteddfod", "University of Wales Press (Writers of Wales), 1990",
        "The story of the eisteddfod, from the Gwyneddigion to the National.",
        "Hanes yr eisteddfod, o’r Gwyneddigion i’r Genedlaethol.")
-RATTLESKULL = (B, "Geraint H. Jenkins (ed.)", "A Rattleskull Genius: The Many Faces of Iolo Morganwg",
-               "University of Wales Press, 2005",
-               "Essays on Iolo Morganwg, the stonemason of Glamorgan who gave Wales the Gorsedd.",
-               "Ysgrifau ar Iolo Morganwg, saer maen Morgannwg a roddodd yr Orsedd i Gymru.")
+GJW_IOLO = (B, "G. J. Williams", "Iolo Morganwg: y gyfrol gyntaf", "Gwasg Prifysgol Cymru, 1956",
+            "The classic Welsh life of Iolo Morganwg, the stonemason of Glamorgan who gave Wales the Gorsedd.",
+            "Y cofiant Cymraeg clasurol i Iolo Morganwg, saer maen Morgannwg a roddodd yr Orsedd i Gymru.")
 ROWSON = (B, "Stephen Rowson and Ian L. Wright", "The Glamorganshire and Aberdare Canals", "Black Dwarf, 2001–2004",
           "The canal from Merthyr to Cardiff, lock by lock, in two volumes.",
           "Y gamlas o Ferthyr i Gaerdydd, fesul loc, mewn dwy gyfrol.")
@@ -1047,7 +1046,7 @@ LONG["The first Gorsedd"] = dict(
         "!! circle",
         "Bu farw Iolo yn Nhrefflemin ar 18 Rhagfyr 1826, yn 79 oed.[[cite:lp-trefflemin-dwb]]",
     ],
-    refs=[RATTLESKULL, HTE, JOHN_DAVIES],
+    refs=[GJW_IOLO, HTE, JOHN_DAVIES],
 )
 
 LONG["The Glamorganshire Canal opens"] = dict(
