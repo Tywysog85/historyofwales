@@ -526,7 +526,7 @@ WORDS = [
  ["Cymru", "KUM-ree", "Wales", "y wlad"], ["Cymraeg", "kum-RAYG", "the Welsh language", "yr iaith"], ["Croeso", "KROY-so", "welcome", "cyfarchiad"],
  ["Diolch", "DEE-olkh", "thank you", "gair o werthfawrogiad"], ["Hiraeth", "HEER-eyeth", "a longing for home that has no English word", "dyhead am gartref, heb air Saesneg amdano"],
  ["Iechyd da", "YEH-khid DAH", "good health, cheers", "llwncdestun"], ["Cwtch", "kutch", "a cuddle, or a cosy place", "cofleidiad, neu le clyd"],
- ["Eisteddfod", "eye-STETH-vod", "a festival of poetry and music, held since 1176", "gŵyl farddoniaeth a cherddoriaeth, ers 1176"],
+ ["Eisteddfod", "eye-STETH-vod", "a festival of poetry and music, first held at Cardigan in 1176", "gŵyl farddoniaeth a cherddoriaeth, a gynhaliwyd gyntaf yn Aberteifi yn 1176"],
  ["Senedd", "SEN-eth", "parliament", "cynulliad deddfu"], ["Cofiwch Dryweryn", "KOV-ee-ookh druh-WER-in", "remember Tryweryn", "slogan ar waliau ledled Cymru"],
 ]
 
