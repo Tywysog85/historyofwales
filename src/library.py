@@ -755,7 +755,7 @@ def editions(b):
 
 
 def crumbs(b=None):
-    s = f'<a href="index.html">{g["SITE"]}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a> / <a href="library.html">{bi("The library", "Y llyfrgell")}</a>'
+    s = f'<a href="index.html">{g["SITE"]}</a> / <a href="library.html">{bi("Library", "Llyfrgell")}</a>'
     if b:
         s += f' / <a href="library-{b["id"]}.html">{bi(b["en"], b["cy"])}</a>'
     return s
@@ -879,7 +879,7 @@ def hub_page():
                 "Where no old English translation was ever printed, as with the shorter histories of the Red Book of Hergest, the Welsh is given alone. A few are old books written in English about Wales, its history, its folklore and its poetry, and these are given in English alone. The poems of the old books have pages of their own, named one by one on the list of old Welsh texts."]
     intro_cy = ["Yma argreffir hen lyfrau Cymru yn llawn: nid crynodeb, nid ychydig linellau, ond pob gair, yr hen Gymraeg wrth ochr yr hen gyfieithiad Saesneg. Daw’r testunau o argraffiadau a gyhoeddwyd amser maith yn ôl, gan ysgolheigion y bedwaredd ganrif ar bymtheg a dechrau’r ugeinfed a osododd y llawysgrifau mewn teip gyntaf, felly maent yn rhydd i bawb eu darllen.",
                 "Lle na argraffwyd hen gyfieithiad Saesneg erioed, fel gyda hanesion byrrach Llyfr Coch Hergest, rhoddir y Gymraeg ar ei phen ei hun. Mae ambell un yn hen lyfr a ysgrifennwyd yn Saesneg am Gymru, ei hanes, ei llên gwerin a’i barddoniaeth, a rhoddir y rheini yn Saesneg yn unig. Mae gan gerddi’r hen lyfrau eu tudalennau eu hunain, wedi’u henwi fesul un ar restr yr hen destunau Cymraeg."]
-    main = (hero("medieval", f'<a href="index.html">{g["SITE"]}</a> / <a href="literature.html">{bi("Literature", "Llenyddiaeth")}</a>', "book", "c. 1050–1600", "tua 1050–1600",
+    main = (hero("medieval", f'<a href="index.html">{g["SITE"]}</a> / <a href="library.html" aria-current="page">{bi("Library", "Llyfrgell")}</a>', "book", "c. 600–1904", "tua 600–1904",
                  "The library: the old books in full", "Y llyfrgell: yr hen lyfrau yn llawn",
                  "The old Welsh books printed whole, the Welsh of the manuscripts beside the old English translations.",
                  "Yr hen lyfrau Cymraeg wedi’u hargraffu’n gyfan, Cymraeg y llawysgrifau wrth ochr yr hen gyfieithiadau Saesneg.", art="book")
@@ -893,7 +893,7 @@ def hub_page():
     ld = {"@context": "https://schema.org", "@type": "CollectionPage", "headline": "The library: the old books of Wales in full", "inLanguage": ["en", "cy"]}
     return g["page"]("library.html", "The library: the old Welsh books in full · History of Wales",
                      "The old books of Wales printed in full, the medieval Welsh beside the old English translations: the Mabinogion and more.",
-                     main, era="medieval", ld=ld, og_type="website", active="literature.html", track="page:library")
+                     main, era="medieval", ld=ld, og_type="website", active="library.html", track="page:library")
 
 
 def book_page(i):
@@ -921,7 +921,7 @@ def book_page(i):
             + body + contents + section(f'<div class="pager">{pager}</div>'))
     ld = {"@context": "https://schema.org", "@type": "Book", "name": b["en"], "alternateName": b["cy"], "inLanguage": ["la"] if b.get("latinOnly") else ["en"] if eo else ["cy", "en"], "description": b["sumEn"]}
     langs = "in Welsh" if b.get("welshOnly") else "in Latin" if b.get("latinOnly") else "in English" if eo else f'{b.get("orig", ("Welsh",))[0]} and English'
-    return g["page"](f'library-{b["id"]}.html', f'{b["en"]} in full, {langs} · History of Wales', b["sumEn"], main, era=b["era"], ld=ld, active="literature.html", track=f'library:{b["id"]}')
+    return g["page"](f'library-{b["id"]}.html', f'{b["en"]} in full, {langs} · History of Wales', b["sumEn"], main, era=b["era"], ld=ld, active="library.html", track=f'library:{b["id"]}')
 
 
 def _paras(ps):
@@ -976,7 +976,7 @@ def chapter_page(b, k):
     ld = {"@context": "https://schema.org", "@type": "Chapter", "name": c["en"] if eo else c["cy"], "alternateName": c["cy"] if eo else c["en"], "inLanguage": ["la"] if b.get("latinOnly") else ["en"] if eo else ["cy", "en"],
           "isPartOf": {"@type": "Book", "name": b["en"], "alternateName": b["cy"]}}
     title = f'{b["en"]}: {c["en"]} · History of Wales'   # book first, the chapter after; seo.tidy_title cuts it to fit (fourth audit, 19 Nov 2026)
-    return g["page"](ch_href(b, c), title, sub_en, main, era=b["era"], ld=ld, active="literature.html",
+    return g["page"](ch_href(b, c), title, sub_en, main, era=b["era"], ld=ld, active="library.html",
                      track=f'library:{b["id"]}:{c["id"]}', extra=SWITCH_JS if switch else "")
 
 

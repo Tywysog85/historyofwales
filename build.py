@@ -459,16 +459,28 @@ PRINT_CSS = """
 """
 
 
-NAV_MAIN = [("timeline.html", "Timeline", "Llinell amser"), ("index.html#chapters", "Ages", "Oesoedd"), ("map.html", "Map", "Map"),
-            ("people.html", "People", "Pobl"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("play.html", "Play", "Chwarae"),
-            ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]  # was "Cymraeg", which read as "switch to Welsh" (Ifan, 19 Nov 2026)
 # the row of links in the top bar on wide screens; the rest of the site is in the Menu, in groups
-# The top bar (Ifan, 20 Nov 2026): Ages and Play off (both still in the Menu), Literature (the library of old books in full) and Places on, in alphabetical order
+# The top bar (Ifan, 20 Nov 2026): Ages, Play and Learn Welsh off (all still in the Menu), Library, Literature and Places on, in alphabetical order
 # left to right. Welsh pages sort by the Welsh words (Welsh alphabet: ch after c, ll after l), so each language has its own order.
-NAV_TOP = [("welsh.html", "Learn Welsh", "Dysgu Cymraeg"), ("legends.html", "Legends", "Chwedlau"), ("library.html", "Literature", "Llenyddiaeth"),
+NAV_TOP = [("legends.html", "Legends", "Chwedlau"), ("library.html", "Library", "Llyfrgell"), ("literature.html", "Literature", "Llenyddiaeth"),
            ("stories.html", "Long reads", "Erthyglau"), ("map.html", "Map", "Map"), ("people.html", "People", "Pobl"),
            ("sites.html", "Places", "Lleoedd"), ("timeline.html", "Timeline", "Llinell amser")]
-NAV_TOP_CY = ["legends.html", "welsh.html", "stories.html", "library.html", "sites.html", "timeline.html", "map.html", "people.html"]  # Chwedlau, Dysgu, Erthyglau, Llenyddiaeth, Lleoedd, Llinell, Map, Pobl
+NAV_TOP_CY = ["legends.html", "stories.html", "literature.html", "sites.html", "timeline.html", "library.html", "map.html", "people.html"]  # Chwedlau, Erthyglau, Llenyddiaeth, Lleoedd, Llinell, Llyfrgell, Map, Pobl
+# The Menu's big list: the top bar plus Ages, Play and Learn Welsh ("Cymraeg" read as "switch to Welsh", Ifan 19 Nov 2026), sorted per language in nav()
+NAV_MAIN = NAV_TOP + [("index.html#chapters", "Ages", "Oesoedd"), ("play.html", "Play", "Chwarae"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
+
+
+def cy_key(w):
+    """Sort key for the Welsh alphabet: ch, dd, ff, ng, ll, ph, rh, th are single letters."""
+    order = ["a", "b", "c", "ch", "d", "dd", "e", "f", "ff", "g", "ng", "h", "i", "j", "l", "ll", "m", "n", "o", "p", "ph", "r", "rh", "s", "t", "th", "u", "w", "y"]
+    w, out = w.lower(), []
+    while w:
+        two = w[:2]
+        if two in order and two != w[:1]:
+            out.append(order.index(two)); w = w[2:]
+        else:
+            out.append(order.index(w[0]) if w[0] in order else 100 + ord(w[0])); w = w[1:]
+    return out
 # the Menu's side panel: (heading EN, heading CY, links)
 NAV_GROUPS = [
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
@@ -588,7 +600,11 @@ def nav(active="", skip="#main", home=False):
         return f'<li class="l-{lang}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}>{e(t)}</a></li>'
     top_cy = {h: (h, a, b) for h, a, b in NAV_TOP}
     main = "".join(li_one(h, a, "en") for h, a, b in NAV_TOP) + "".join(li_one(h, top_cy[h][2], "cy") for h in NAV_TOP_CY)
-    big = li("index.html", "Home", "Hafan", 1) + "".join(li(h, a, b, i + 2) for i, (h, a, b) in enumerate(NAV_MAIN))
+    # The Menu's big list (what phones see first): Home, then every top-bar link plus Ages, Play and Learn Welsh, A to Z in each language (Ifan, 20 Nov 2026)
+    def big_one(h, t, lang, n):
+        return f'<li class="l-{lang}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}><span class="n">{n:02d}</span>{e(t)}</a></li>'
+    big = li("index.html", "Home", "Hafan", 1) + "".join(big_one(h, a, "en", i + 2) for i, (h, a, b) in enumerate(sorted(NAV_MAIN, key=lambda x: x[1].lower())))
+    big += "".join(big_one(h, b, "cy", i + 2) for i, (h, a, b) in enumerate(sorted(NAV_MAIN, key=lambda x: cy_key(x[2]))))
     # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
     # On phones site.js folds all but Explore and Read (Read open so What’s new shows, Ifan 18 Nov 2026), so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
     more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
@@ -1529,7 +1545,7 @@ def person_page(p):
         body = (f'<p class="byline ev-mins"><span>{x["mins"]} {bi("minute read", "munud o ddarllen")}</span></p>'
                 + story_toc(x, ids, ("On this page", "Ar y dudalen hon")) + story_body(x, ids))
     listen = LSN.page_player("person", slug, p[3], p[4], p[7], p[8], long_en, long_cy, e)   # nothing until it is recorded
-    main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
+    main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="people.html">{bi("People", "Pobl")}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', era["ill"], p[2], date_cy(p[2]), p[3], p[4], p[7], p[8], art=ERA_ART[eid])
             + section(listen + meta + photo_fig(PH.PERSON_PHOTOS.get(slug), "portrait" + top_dup(slug), "person-" + slug) + NM.person_box(slug, bi) + PP.box(slug, bi, e) + body + f'<p class="share no-print"><button type="button" class="btn" data-copy="person-{slug}.html">{bi("Copy link to share", "Copïo dolen i’w rhannu")}</button></p>' + further(f"person:{slug}", p[9]), top=True)
             + author_books(slug)
             + PERSON_EXTRA.get(slug, lambda: "")()
@@ -1665,7 +1681,7 @@ def place_page(pl):
     coded = any(a.startswith(("## ", "> ", "|| ")) for a in long_en)
     body = prose_bi(long_en, long_cy, cls="story prose") if coded else paras(long_en, long_cy)
     listen = LSN.page_player("place", pid, pl["en"], pl["cy"], pl["dEn"], pl["dCy"], long_en, long_cy, e) if long_en else ""
-    main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', pl["ill"], era["en"], era["cy"], pl["en"], pl["cy"], pl["dEn"], pl["dCy"], art=ERA_ART[eid])
+    main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="sites.html">{bi("Places", "Lleoedd")}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', pl["ill"], era["en"], era["cy"], pl["en"], pl["cy"], pl["dEn"], pl["dCy"], art=ERA_ART[eid])
             + section(listen + meta + photo_fig(PH.PLACE_PHOTOS.get(pid), "", "place-" + pid) + NM.place_box(pid, bi) + body + visit_box(pl) + place_people(pid) + further(f"place:{pid}", pl["src"]), top=True)
             + (section(TN.place_block(pid), "Then and now", "Ddoe a heddiw") if pid in TN.BY_PLACE else "")
             + story_feature("places", pid)
@@ -2482,7 +2498,7 @@ def stories_index():
 
     def attrs(x):
         return f' data-subj="{" ".join(subj[x["id"]])}" data-time="{story_length(x["mins"])}"'
-    main = (hero("kings", f'<a href="index.html">{SITE}</a>', "book", "Long reads", "Erthyglau", "The stories behind the dates", "Y straeon y tu ôl i’r dyddiadau",
+    main = (hero("kings", f'<a href="index.html">{SITE}</a> / <a href="stories.html" aria-current="page">{bi("Long reads", "Erthyglau")}</a>', "book", "Long reads", "Erthyglau", "The stories behind the dates", "Y straeon y tu ôl i’r dyddiadau",
                  "Essays on the big questions of Welsh history. Each one shows how long it takes to read.", "Erthyglau ar gwestiynau mawr hanes Cymru. Mae amser darllen pob un wedi’i nodi.", art="book")
             + section(f'<h2 class="sr-only">{bi("All long reads", "Pob erthygl")}</h2>{filters}<div class="s-grid" id="s-all">{"".join(story_card(x, k == 0, attrs(x)) for k, x in enumerate(F.STORIES))}</div>', top=True))
     return page("stories.html", "Long reads · History of Wales", "Essays on Welsh history: castles, the language, the laws of Hywel Dda, coal, protest and the Welsh across the world.", main, era="kings", og_type="website", active="stories.html",
@@ -2518,7 +2534,7 @@ def legend_page(x, i):
 
 
 def legends_index():
-    main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "Legends", "Chwedlau", "Legends of Wales", "Chwedlau Cymru",
+    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="legends.html" aria-current="page">{bi("Legends", "Chwedlau")}</a>', "book", "Legends", "Chwedlau", "Legends of Wales", "Chwedlau Cymru",
                  f"{len(F.LEGENDS)} old tales, retold for reading aloud, each with the real history behind it.", f"{len(F.LEGENDS)} o hen chwedlau, wedi’u hadrodd o’r newydd i’w darllen ar goedd, pob un â’r hanes go iawn y tu ôl iddi.", art="dragons",
                  extra='<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#{g["ids"][0]}-set">{bi(g["en"], g["cy"])}</a>' for g in F.LEGEND_GROUPS) + '</nav>')
             + (section(just_added("legend", F.LEGENDS, lambda x: f'legend-{x["id"]}.html', lambda x: (x["en"], x["cy"]), h_en="Newest legends", h_cy="Y chwedlau diweddaraf"), top=True) if AD.recent("legend", F.LEGENDS) else "")
@@ -2857,7 +2873,7 @@ def literature_page():
                  + f'</div><div class="lit-side">{lit_fig(a["pic"])}</div></div>'
                  + (f'<div style="margin-top:2.4rem" id="cynghanedd"><h3 class="sub-h">{bi("What is cynghanedd?", "Beth yw cynghanedd?")}</h3>{cynghanedd_box()}</div>' if a["id"] == "uchelwyr" else "")
                  + '</div></section>')
-    main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "From c. 600 to today", "O tua 600 hyd heddiw", "The literature of Wales", "Llenyddiaeth Cymru",
+    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="literature.html" aria-current="page">{bi("Literature", "Llenyddiaeth")}</a>', "book", "From c. 600 to today", "O tua 600 hyd heddiw", "The literature of Wales", "Llenyddiaeth Cymru",
                  "Fourteen hundred years of poetry and prose: the first poets of the Old North, the bards of the princes, Dafydd ap Gwilym, the Bible of 1588, the hymns and the chair poems of today.",
                  "Pedwar can mlynedd ar ddeg o farddoniaeth a rhyddiaith: beirdd cyntaf yr Hen Ogledd, beirdd y tywysogion, Dafydd ap Gwilym, Beibl 1588, yr emynau a cherddi’r gadair heddiw.", art="book", extra=jump)
             + f'<style>{LIT_CSS}</style>'
@@ -5460,7 +5476,7 @@ def app_page(path, title, desc, hero_html, section_file, active, skip):
     return fill(h + b, active, skip)
 
 
-_tl_hero = (f'<header class="era-hero has-art" id="top" data-era="kings"><div class="hero-art">{A.scene("arches", COL["kings"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a></p>'
+_tl_hero = (f'<header class="era-hero has-art" id="top" data-era="kings"><div class="hero-art">{A.scene("arches", COL["kings"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="timeline.html" aria-current="page" data-cy="Llinell amser">Timeline</a></p>'
             '<p class="span" data-cy="230,000 CC – heddiw">230,000 BC – today</p>'
             '<h1 data-cy="Llinell amser">Timeline</h1><p class="lede" data-cy="Holl hanes Cymru mewn dyddiadau. Sgroliwch drwy’r oesoedd neu dewiswch un.">The whole history of Wales in dates. Scroll through the ages, or pick one.</p>__SEARCHFIELD__</div></header>')
 tl_fragment = app_page("timeline.html", "Timeline · History of Wales", "Every date in the history of Wales, from 230,000 BC to today, in English and Cymraeg.", _tl_hero, "timeline_section.html", "timeline.html", "#timeline")
@@ -5492,14 +5508,14 @@ _qz_hero = (f'<header class="era-hero has-art" id="top" data-era="kings"><div cl
             '<p class="span" data-cy="Cwis">Quiz</p>'
             '<h1 data-cy="Faint wyddoch chi?">How much do you know?</h1><p class="lede" data-cy="Deg cwestiwn o’r llinell amser a’r bobl. Mae pob cwis yn wahanol.">Ten questions drawn from the timeline and the people. Every round is different.</p></div></header>')
 quiz_fragment = app_page("quiz.html", "Quiz · History of Wales", "A quiz on the history of Wales: ten questions, different every time, plus the timeline challenge.", _qz_hero, "quiz_section.html", "play.html", "#quiz")
-_pp_hero = (f'<header class="era-hero has-art" id="top" data-era="industrial"><div class="hero-art">{A.scene("terrace", COL["industrial"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a></p>'
+_pp_hero = (f'<header class="era-hero has-art" id="top" data-era="industrial"><div class="hero-art">{A.scene("terrace", COL["industrial"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="people.html" aria-current="page" data-cy="Pobl">People</a></p>'
             '<p class="span" data-cy="O tua 31,000 CC hyd heddiw">From c. 31,000 BC to today</p>'
             '<h1 data-cy="Y rhai a luniodd Gymru">The people who shaped Wales</h1>'
             f'<p class="lede"><span class="l-en" lang="en">{len(D.PEOPLE)} people from every age: kings and princes, poets, saints, scientists, inventors, explorers, singers, actors, sporting heroes and reformers. Each one has a page of their own and a link you can share.</span>'
             f'<span class="l-cy" lang="cy">{len(D.PEOPLE)} o bobl o bob oes: brenhinoedd a thywysogion, beirdd, seintiau, gwyddonwyr, dyfeiswyr, fforwyr, cantorion, actorion, arwyr y campau a diwygwyr. Mae gan bob un ei dudalen ei hun a dolen y gallwch ei rhannu.</span></p>__SEARCHFIELD__</div></header>')
 people_fragment = app_page("people.html", "Famous Welsh people · History of Wales", f"{len(D.PEOPLE)} famous Welsh people from every age of Welsh history: kings, princes, poets, saints, scientists, inventors, singers and sporting heroes, each with their own page.",
                            _pp_hero, "people_section.html", "people.html", "#people")
-_mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medieval"><div class="hero-art">{A.scene("castle", COL["medieval"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a></p>'
+_mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medieval"><div class="hero-art">{A.scene("castle", COL["medieval"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="map.html" aria-current="page" data-cy="Map">Map</a></p>'
             '<p class="span" data-cy="Map">Map</p>'
             '<h1 data-cy="Lle digwyddodd">Where it happened</h1>'
             # phones show only the first sentence (.lede-rest is hidden there), so the town search is reached sooner (site audit, November 2026)
