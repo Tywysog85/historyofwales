@@ -490,7 +490,6 @@ def refs(R):
                       R.GLANMOR),
      "era-revival": L((P, "Griffith Jones", "Welch Piety", "London, yearly from 1737",
                        "Griffith Jones’s own yearly reports on the circulating schools.", "Adroddiadau blynyddol Griffith Jones ei hun ar yr ysgolion cylchynol."),
-                      R.GHJ_FOUND,
                       (B, "Prys Morgan", "The Eighteenth Century Renaissance", "Christopher Davies, 1981",
                        "How the Welsh of the 1700s rediscovered their history, poetry and music.", "Sut yr ailddarganfu Cymry’r 1700au eu hanes, eu barddoniaeth a’u cerddoriaeth."),
                       (B, "Derec Llwyd Morgan", "The Great Awakening in Wales", "Epworth Press, 1988",

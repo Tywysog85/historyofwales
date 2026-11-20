@@ -51,11 +51,9 @@ TAYLOR_CASTLES = (B, "Arnold Taylor", "The Welsh Castles of Edward I", "Hambledo
 TOWER_STRENGTH = (B, "Tyrone O’Sullivan", "Tower of Strength", "Mainstream, 2001",
                   "The miners’ leader tells how Tower was saved.",
                   "Arweinydd y glowyr yn adrodd sut yr achubwyd y Tŵr.")
-ANCIENT_TONGUE = (B, "Geraint H. Jenkins and Mari A. Williams (eds)",
-                  "“Let’s Do Our Best for the Ancient Tongue”: The Welsh Language in the Twentieth Century",
-                  "University of Wales Press, 2000",
-                  "The language through the twentieth century, from schools to broadcasting.",
-                  "Yr iaith drwy’r ugeinfed ganrif, o’r ysgolion i ddarlledu.")
+JANET_DAVIES_LANG = (B, "Janet Davies", "The Welsh Language: A History", "University of Wales Press, 2014",
+                "A short, clear history of Welsh from Brittonic to today.",
+                "Hanes byr a chlir y Gymraeg o’r Frythoneg hyd heddiw.")
 
 
 
@@ -324,7 +322,7 @@ LONG["Welsh Language Act"] = dict(
         "## Adroddiad Hughes Parry",
         "Tyfodd o adroddiad Hughes Parry yn 1965 ar statws cyfreithiol y Gymraeg, a gosododd mewn cyfraith am y tro cyntaf yr egwyddor o gydraddoldeb rhwng y Gymraeg a’r Saesneg.[[cite:g16-dwb-hughesparry,g16-bbc-act1967]]",
     ],
-    refs=[ANCIENT_TONGUE, KOM, JOHN_DAVIES],
+    refs=[JANET_DAVIES_LANG, KOM, JOHN_DAVIES],
 )
 
 LONG["The Aberfan Tribunal reports"] = dict(
@@ -733,7 +731,7 @@ LONG["Radio Cymru"] = dict(
         "## O ran amser i drwy’r dydd",
         "Ar y dechrau dim ond yn y boreau yr oedd Radio Cymru ar yr awyr, ond erbyn 2007 roedd ei rhaglenni’n rhedeg o bump y bore hyd un y nos. Ers Ionawr 2018 mae Radio Cymru 2 ar yr awyr wrth ei hochr.[[cite:g16-bbc-rc30,g16-bbc-rc2-2018]]",
     ],
-    refs=[ANCIENT_TONGUE, ENCYC],
+    refs=[JANET_DAVIES_LANG, ENCYC],
 )
 
 LONG["Devolution rejected"] = dict(
@@ -849,7 +847,7 @@ LONG["S4C goes on air"] = dict(
         "Dechreuodd S4C ar 1 Tachwedd 1982, ddwy flynedd wedi i safiad Gwynfor droi’r llywodraeth.[[cite:g36-bbc-gwynfor2005]]",
         "!! egin2",
     ],
-    refs=[ANCIENT_TONGUE, GWYNFOR_PORTRAIT, JOHN_DAVIES],
+    refs=[JANET_DAVIES_LANG, GWYNFOR_PORTRAIT, JOHN_DAVIES],
 )
 
 
@@ -967,7 +965,7 @@ LONG["Welsh for every child"] = dict(
         "## Ysgolion cyfrwng Cymraeg",
         "Yn 2015/16 roedd tua 7,700 o blant ym mhob grŵp blwyddyn, 22 y cant ohonynt, mewn addysg cyfrwng Cymraeg, a’r nod yw codi hynny tuag at 40 y cant erbyn 2050.[[cite:g36-wg-welshined]]",
     ],
-    refs=[ANCIENT_TONGUE, JOHNES],
+    refs=[JANET_DAVIES_LANG, JOHNES],
 )
 
 LONG["Bryn Terfel in Cardiff"] = dict(
@@ -1044,7 +1042,7 @@ LONG["Welsh Language Act 1993"] = dict(
         "## Cadw hen hawliau",
         "Cymerodd y Ddeddf le Deddf 1967, a ddiddymwyd ar 21 Rhagfyr 1993, a chadwodd yr hawl i siarad Cymraeg yn y llys. Ymhen amser ildiodd y Bwrdd ei hun ei le i Gomisiynydd y Gymraeg, dan Fesur 2011 sy’n rhoi statws swyddogol i’r Gymraeg yng Nghymru.[[cite:g16-leg-act1993-enacted,g16-leg-act1967,g17-leg-measure2011]]",
     ],
-    refs=[ANCIENT_TONGUE, JOHNES],
+    refs=[JANET_DAVIES_LANG, JOHNES],
 )
 
 LONG["A world record"] = dict(

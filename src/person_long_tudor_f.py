@@ -4,7 +4,7 @@ src/civilwar.py; bt4-*, b3i-*, g27-*, g80-* and lp-* are the battle, place and R
 Nothing negative about the figures of Welsh history; no Wikipedia.
 """
 from refs import JOHN_DAVIES
-from civilwar import JENKINS, PHILLIPS, LAWS, BOWEN, _DWB, _CADW
+from civilwar import PHILLIPS, LAWS, BOWEN, _DWB, _CADW
 
 CITES = {}
 LONG = {}
@@ -56,7 +56,7 @@ LONG["rowland-laugharne"] = dict(
         "## Cadfridog y gorllewin",
         "Ymladdodd Laugharne ar ddwy ochr y Rhyfel Cartref, ac yn y ddwy ymladdodd dros bobl ei wlad ei hun: yn gyntaf i ddal Sir Benfro yn erbyn byddin Frenhinol o’r tu allan i Gymru, ac yna dros y dynion heb eu talu a fu’n gwasanaethu dano. Mae maes ei fuddugoliaeth ar Ros Colby yn dir fferm agored o hyd ger Cas-wis, ac mae muriau Castell Penfro, a ddaliodd ddwywaith, yn dal i sefyll uwchben y dref.[[cite:g20-cadw-pembroke]] Adroddir hanes llawn ei ymgyrchoedd yn Memoirs of the Civil War in Wales and the Marches (1874) gan John Roland Phillips, sy’n argraffu llawer o’i lythyrau ei hun.[[cite:bt4-phillips1]]",
     ],
-    refs=[PHILLIPS, LAWS, BOWEN, _DWB, JENKINS, JOHN_DAVIES],
+    refs=[PHILLIPS, LAWS, BOWEN, _DWB, JOHN_DAVIES],
 )
 
 LONG["john-poyer"] = dict(
@@ -104,7 +104,7 @@ LONG["john-poyer"] = dict(
         "## Cofio Poyer",
         "Gŵr tref oedd John Poyer, nid arglwydd mawr, a safodd yn gyntaf dros ei dref ac yna dros y milwyr a fu’n gwasanaethu gydag ef. Mae Castell Penfro, a ddaliodd am chwe blynedd, yn dal i sefyll ar ben y dref, ac mae ei orthwr crwn mawr yn un o’r gorau yng Nghymru.[[cite:g20-cadw-pembroke]] Adroddir ei hanes cyfan, a hanes y Rhyfel Cartref yn Sir Benfro, gan yr hanesydd Lloyd Bowen yn John Poyer, the Civil Wars in Pembrokeshire and the British Revolutions (2020).[[cite:cw-dwb-poyer]]",
     ],
-    refs=[BOWEN, PHILLIPS, LAWS, _DWB, JENKINS, JOHN_DAVIES],
+    refs=[BOWEN, PHILLIPS, LAWS, _DWB, JOHN_DAVIES],
 )
 
 LONG["sir-john-owen"] = dict(
@@ -154,7 +154,7 @@ LONG["sir-john-owen"] = dict(
         "Pan ddaeth y brenin yn ôl yn 1660 gwnaed Owen yn is-lyngesydd Gogledd Cymru.[[cite:bt4-owen-dwb]] Bu farw yn 1666. Yn hen eglwys Sant Beuno ym Mhenmorfa fe’i coffeir gan gofeb alabastr hardd, gwaith Robert Wynne o Ruthun, a godwyd tua 1700 gan ei wyres.[[cite:cw-ffc-penmorfa]] Cyfeillion yr Eglwysi Digyfaill sy’n gofalu am yr eglwys heddiw.",
         "Milwr a gadwodd ei air hyd y diwedd, yn yr hen ffordd Gymreig, oedd Syr John Owen. Adroddir ei hanes yn llawn yn Memoirs of the Civil War in Wales and the Marches (1874) gan John Roland Phillips, sy’n argraffu ei lythyrau o Gonwy.[[cite:bt4-phillips1]]",
     ],
-    refs=[PHILLIPS, _DWB, _CADW, JENKINS, JOHN_DAVIES],
+    refs=[PHILLIPS, _DWB, _CADW, JOHN_DAVIES],
 )
 
 LONG["henry-somerset-worcester"] = dict(
@@ -202,7 +202,7 @@ LONG["henry-somerset-worcester"] = dict(
         "## Rhaglan heddiw",
         "Mae adfeilion mawr Rhaglan, gyda’r Tŵr Mawr a’i ffos wedi’i rwygo’n agored pan ddinistriwyd y castell wedi’r gwarchae, yng ngofal Cadw ac ar agor i ymwelwyr.[[cite:g80-cadw-raglan-visit,g80-cadw-raglan-lb]] Dyma’r lle gorau yng Nghymru i deimlo mawredd achos y brenin, a’i gost. Adroddir hanes y gwarchae, gyda’r llythyrau a fu rhwng yr ardalydd a chadfridogion y Senedd, yn Memoirs of the Civil War in Wales and the Marches (1874) gan John Roland Phillips.[[cite:bt4-phillips1]]",
     ],
-    refs=[PHILLIPS, _CADW, _DWB, JENKINS, JOHN_DAVIES],
+    refs=[PHILLIPS, _CADW, _DWB, JOHN_DAVIES],
 )
 
 LONG["john-williams-archbishop"] = dict(
@@ -248,7 +248,7 @@ LONG["john-williams-archbishop"] = dict(
         "## Cymro mawr",
         "Roedd John Williams yn un o Gymry mwyaf dawnus ei ganrif, yn ysgolhaig, yn adeiladydd ac yn wladweinydd a gyrhaeddodd swyddi uchaf y deyrnas ac a ddaeth adref serch hynny. Adroddir ei fywyd gan Dew Roberts yn Mitre and Musket (1938), a’i le yn y rhyfel yng ngogledd Cymru gan John Roland Phillips yn ei Memoirs of the Civil War in Wales and the Marches (1874).[[cite:cw-dwb-williams,bt4-phillips1]]",
     ],
-    refs=[PHILLIPS, _DWB, JENKINS, JOHN_DAVIES],
+    refs=[PHILLIPS, _DWB, JOHN_DAVIES],
 )
 
 LONG["richard-vaughan-carbery"] = dict(
@@ -294,5 +294,5 @@ LONG["richard-vaughan-carbery"] = dict(
         "## Cofio Carbery",
         "Cofir Richard Vaughan orau fel y cyfaill a’r noddwr a gadwodd awdur mawr yn ddiogel mewn amser caled, ac am y llyfrau a ddaeth o’i dŷ. Mae’r Gelli Aur, gyda’i phlasty diweddarach a’i pharcdir, yn dal i edrych i lawr dros ddyffryn Tywi.[[cite:cw-cadw-goldengrove]]",
     ],
-    refs=[JENKINS, LAWS, _DWB, JOHN_DAVIES],
+    refs=[LAWS, _DWB, JOHN_DAVIES],
 )

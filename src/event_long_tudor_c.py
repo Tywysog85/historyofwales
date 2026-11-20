@@ -2,7 +2,7 @@
 adds the events themselves to the timeline), 19 November 2026. See src/event_long.py for the format. The cw-* chips are
 in src/civilwar.py; the rest are chips already on the site. Nothing negative about the figures of Welsh history.
 """
-from civilwar import FIGS as _CF, PHILLIPS, BOWEN, ACTS, JENKINS, LAWS, _DWB
+from civilwar import FIGS as _CF, PHILLIPS, BOWEN, ACTS, LAWS, _DWB
 from chapels import TOP as _MTOP, TOP_CREDIT as _MC, FIGS as _CHF
 from refs import JOHN_DAVIES
 
@@ -54,7 +54,7 @@ LONG["The Council at Ludlow falls silent"] = dict(
         "## Castell Llwydlo heddiw",
         "Mae Castell Llwydlo yn dal i sefyll uwchben y dref ac afon Tefeidiad, a gellir ymweld â’i neuadd fawr a llety’r arglwyddi lywyddion. Mae’n lle sy’n perthyn i hanes Cymru gymaint ag i hanes Lloegr: am fwy na chanrif, yno yr eisteddai llywodraeth Cymru.",
     ],
-    refs=[BOWEN, JENKINS, JOHN_DAVIES],
+    refs=[BOWEN, JOHN_DAVIES],
 )
 
 LONG["Poyer is shot"] = dict(
@@ -150,7 +150,7 @@ LONG["The Propagation Act"] = dict(
         "## Yr hyn a adawodd y Ddeddf",
         "Dim ond tair blynedd y parhaodd y Taenu, ond newidiodd ffydd Cymru. Anfonodd bregethwyr i bob cwr o’r wlad, rhoddodd eu nerth cyntaf i’r eglwysi cynnull, a gwnaeth y Gymraeg yn un o ieithoedd pregethu Piwritanaidd. Pan gaewyd yr eglwysi i’r Piwritaniaid yn 1662, aeth y cynulleidfaoedd a gasglwyd ganddynt ymlaen i gyfarfod mewn tai ac ysguboriau, ac ohonynt hwy, ymhen amser, y daeth capeli Cymru.[[cite:cw-brady-1662,lp-llanfaches-coflein]]",
     ],
-    refs=[ACTS, JENKINS, _DWB, JOHN_DAVIES],
+    refs=[ACTS, _DWB, JOHN_DAVIES],
 )
 
 LONG["The Act of Uniformity"] = dict(
@@ -198,5 +198,5 @@ LONG["The Act of Uniformity"] = dict(
         "## Goddefiad, a’r capeli",
         "Yn 1689, wedi’r chwyldro a ddaeth â William a Mari i’r orsedd, caniataodd Deddf Goddefiad i Anghydffurfwyr addoli mewn tai cwrdd trwyddedig. O gwmpas Llanfaches yn unig trwyddedwyd rhyw ddeg ar hugain o dai i bregethu, ac yn 1715 roedd gan yr eglwys 236 o aelodau.[[cite:lp-llanfaches-coflein]] Maesyronnen, uwchben y Clas-ar-Wy, ffermdy a wnaed yn gapel a’i gofrestru i addoli yn 1696, yw’r adeilad pwysicaf o’r blynyddoedd hyn sy’n dal i sefyll.[[cite:g11-cadw-maesyronnen]] O dai felly y tyfodd capeli Cymru, a daeth yr hanes a ddechreuodd ar Ŵyl Bartholomew 1662 i ben yng Nghymru’r capeli, yr emynau a’r ysgolion Sul.",
     ],
-    refs=[JENKINS, _DWB, JOHN_DAVIES],
+    refs=[_DWB, JOHN_DAVIES],
 )

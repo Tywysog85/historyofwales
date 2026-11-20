@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-20", "The authors who said the Cymry are not Celts", "Yr awduron a ddywedodd nad Celtiaid yw’r Cymry",
+     "New pages on Sir William Betham, Sharon Turner, Simon James and John Collis, and a fuller page on William Owen Pughe: from the herald who wrote in 1834 that the Welsh are not Celts to the archaeologists who showed that no ancient writer called the Britons Celts, with their old books added to the library.",
+     "Tudalennau newydd ar Syr William Betham, Sharon Turner, Simon James a John Collis, a thudalen lawnach ar William Owen Pughe: o’r herodr a ysgrifennodd yn 1834 nad Celtiaid yw’r Cymry hyd yr archaeolegwyr a ddangosodd na alwodd yr un awdur hynafol y Brythoniaid yn Geltiaid, gyda’u hen lyfrau wedi’u hychwanegu at y llyfrgell.",
+     "person-william-betham.html"),
     ("2026-11-20", "Owain Myfyr, the patron who printed the treasures of Wales", "Owain Myfyr, y noddwr a argraffodd drysorau Cymru",
      "A fuller page on Owen Jones, Owain Myfyr, the London furrier from Llanfihangel Glyn Myfyr who founded the Gwyneddigion, gave the eisteddfod its modern form at Corwen and Bala in 1789, and paid for the Myvyrian Archaiology of Wales with Iolo Morganwg and William Owen Pughe.",
      "Tudalen lawnach ar Owen Jones, Owain Myfyr, y crwynwr o Lanfihangel Glyn Myfyr yn Llundain a sefydlodd y Gwyneddigion, a roddodd i’r eisteddfod ei ffurf fodern yng Nghorwen a’r Bala yn 1789, ac a dalodd am y Myvyrian Archaiology of Wales gydag Iolo Morganwg a William Owen Pughe.",
