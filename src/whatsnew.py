@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-20", "Joseph of Arimathea, and seventeen pages readers find on Google, made longer", "Joseff o Arimathea, a dwy ar bymtheg o dudalennau y mae darllenwyr yn eu cael ar Google, yn hwy",
+     "Joseph of Arimathea’s coming to Ynys Wydrin is now a full ten-minute read, from Gildas and William of Malmesbury to Archbishop Ussher and the Nanteos Cup. Seventeen more pages that people find through Google are now five-minute reads: Port Eynon, Talley, Y Felinheli, Milford Haven, Bridgend, Aberdare, Overton, Tonypandy, the Gododdin, Phil Bennett, Waldo Williams, the 1953 win over the All Blacks, the Book of Aneirin, the Black Death, the rising of Rhys ap Maredudd, Welsh for every child and Strata Florida.",
+     "Mae dyfodiad Joseff o Arimathea i Ynys Wydrin bellach yn ddarlleniad llawn o ddeg munud, o Gildas a William o Malmesbury i’r Archesgob Ussher a Chwpan Nanteos. Mae dwy ar bymtheg o dudalennau eraill y mae pobl yn eu cael drwy Google bellach yn ddarlleniadau o bum munud: Porth Einon, Talyllychau, y Felinheli, Aberdaugleddau, Pen-y-bont ar Ogwr, Aberdâr, Owrtyn, Tonypandy, y Gododdin, Phil Bennett, Waldo Williams, buddugoliaeth 1953 dros y Crysau Duon, Llyfr Aneirin, y Pla Du, gwrthryfel Rhys ap Maredudd, Cymraeg i bob plentyn ac Ystrad Fflur.",
+     "event-joseph-of-arimathea-comes-to-ynys-wydrin.html"),
     ("2026-11-20", "R. W. Morgan, historian of the Kymry, and Bardd y Brenin’s Relicks", "R. W. Morgan, hanesydd y Cymry, a Relicks Bardd y Brenin",
      "A new page on R. W. Morgan, Môr Meirion of Tregynon, who wrote The British Kymry and said plainly that the Cymry are not Celts, with his book now in full in the library; and a fuller page on Edward Jones, Bardd y Brenin, and his Relicks of the Welsh Bards of 1784.",
      "Tudalen newydd ar R. W. Morgan, Môr Meirion o Dregynon, a ysgrifennodd The British Kymry ac a ddywedodd yn blaen nad Celtiaid yw’r Cymry, gyda’i lyfr bellach yn llawn yn y llyfrgell; a thudalen lawnach ar Edward Jones, Bardd y Brenin, a’i Relicks of the Welsh Bards o 1784.",

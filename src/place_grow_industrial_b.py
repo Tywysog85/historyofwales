@@ -182,3 +182,58 @@ GROW["lavernock"] = dict(en=[
     "Mae Ynys Echni, yr ynys a atebodd Marconi, yn rhan o Gymru, yn ninas Caerdydd a phlwyf y Santes Fair. Daw ei henw Saesneg holm o’r Norseg am ynys mewn afon, ac ar ddiwedd y 6ed ganrif deuai Sant Cadog yno’n fynych i weddïo’n dawel, yn enwedig yn y Grawys.[[cite:g72-cardiffharbour-flatholm,g72-coflein-flatholm]]",
     "Arhosodd Gytha, mam y Brenin Harold, ar yr ynys yn 1067 cyn mynd ymlaen i St Omer. Mae golau wedi llosgi yno ers 1737, gorffennwyd batrïau gynnau yn 1869, ac o 1883 hyd y 1930au cadwai ysbyty ynysu ar yr ynys golera’r llongau draw o Gaerdydd.[[cite:g72-cardiffharbour-flatholm,g72-coflein-flatholm]]",
 ])
+
+# Five-minute read for Tonypandy (Ifan, 20 November 2026: Google sends readers to this page). Cite prefix: pg5-.
+CITES["pg5-pc-tonypandy"] = dict(short=("People’s Collection Wales", "Casgliad y Werin Cymru"),
+    t="Tonypandy, 1910",
+    by=("People’s Collection Wales", "Casgliad y Werin Cymru"),
+    note=("The Cambrian Combine dispute and the night of 7–8 November 1910: the crowds at the Glamorgan Colliery, Llwynypia, the police from outside the valley, and the death of the miner Samuel Rhys (also written Rays) from a blow to the head.",
+          "Anghydfod y Cambrian Combine a noson 7–8 Tachwedd 1910: y torfeydd wrth Lofa’r Glamorgan, Llwynypia, yr heddlu o’r tu allan i’r cwm, a marw’r glöwr Samuel Rhys (a ysgrifennir hefyd Rays) o ergyd i’w ben."),
+    url="https://www.peoplescollection.wales/content/tonypandy-1910")
+CITES["pg5-nation-tonypandy"] = dict(short=("Nation.Cymru", "Nation.Cymru"),
+    t="Remembering the Tonypandy Riots (part two)",
+    by=("Nation.Cymru", "Nation.Cymru"),
+    note=("The inquest jury found that Samuel Rays died of injuries received on 8 November from a blunt instrument; Keir Hardie told the Commons, on the word of the strike committee, that it had been a blow from a police truncheon; nearly 80 police and over 500 others were hurt.",
+          "Dyfarnodd rheithgor y cwest i Samuel Rays farw o anafiadau a gafodd ar 8 Tachwedd gan erfyn di-fin; dywedodd Keir Hardie yn Nhŷ’r Cyffredin, ar air pwyllgor y streic, mai ergyd o bastwn plismon a fu; anafwyd bron 80 o heddlu a thros 500 o bobl eraill."),
+    url="https://nation.cymru/culture/part-two-remembering-the-tonypandy-riots/", lang="en")
+CITES["pg5-rct-trail"] = dict(short=("Rhondda Cynon Taf heritage trail", "Llwybr treftadaeth Rhondda Cynon Taf"),
+    t="Tonypandy (Rhondda heritage trail)",
+    by=("Rhondda Cynon Taf County Borough Council", "Cyngor Bwrdeistref Sirol Rhondda Cynon Taf"),
+    note=("Tonypandy’s place in the Rhondda: the Cambrian Combine strike, the Glamorgan Colliery at Llwynypia, Dunraven Street and the shops, and the town as the meeting place of the valley.",
+          "Lle Tonypandy yn y Rhondda: streic y Cambrian Combine, Glofa’r Glamorgan yn Llwynypia, Stryd Dunraven a’r siopau, a’r dref fel man cyfarfod y cwm."),
+    url="http://webapps.rhondda-cynon-taf.gov.uk/heritagetrail/english/rhondda/tonypandy.html", lang="en")
+CITES["pg5-smith-riots"] = dict(short=("Dai Smith, Llafur 1973", "Dai Smith, Llafur 1973"),
+    t="David Smith, ‘From Riots to Revolt: Tonypandy and the Miners’ Next Step’",
+    by=("in Wales 1880–1914, ed. Trevor Herbert and Gareth Elwyn Jones (University of Wales Press, 1988); first published 1973", "yn Wales 1880–1914, gol. Trevor Herbert a Gareth Elwyn Jones (Gwasg Prifysgol Cymru, 1988); cyhoeddwyd gyntaf 1973"),
+    note=("How the Cambrian Combine strike led to the Unofficial Reform Committee and its pamphlet The Miners’ Next Step, published at Tonypandy in 1912, and to the national strike for a minimum wage that year.",
+          "Sut yr arweiniodd streic y Cambrian Combine at y Pwyllgor Diwygio Answyddogol a’i bamffled The Miners’ Next Step, a gyhoeddwyd yn Nhonypandy yn 1912, ac at y streic genedlaethol am isafswm cyflog y flwyddyn honno."),
+    url=None, lang="en")
+
+GROW["tonypandy"]["en"] += [
+    "## The night of 7 November",
+    "On the night of 7 November 1910 the striking men gathered at the Glamorgan Colliery in Llwynypia, the last pit still working, to bring the work there to a stop. Police brought in from outside the valley drove them back with truncheons, and the next day, 8 November, the trouble spread into the main street of Tonypandy.[[cite:pg5-pc-tonypandy,pg5-rct-trail]]",
+    "No full count of the hurt was ever made, but nearly 80 police and more than 500 others were injured. A miner, Samuel Rhys, was struck on the head and died a few days later. The inquest jury found that he died from a blow of some blunt instrument, but could not say how. Keir Hardie, MP for Merthyr, told the Commons, on the word of the strike committee, that it was a blow from a police truncheon.[[cite:pg5-nation-tonypandy]]",
+    "## Only thirteen in the dock",
+    "For all the talk of riot, the men stood together. Thousands had been in the streets, but only thirteen miners, men from Gilfach Goch, were brought to trial, and the valley marched in their support.[[cite:pg5-nation-tonypandy]] The Rhondda remembered the strike as a stand for a fair wage, made by men who worked the hardest seams in Wales for the coal that drove the world’s ships.",
+    "## The Miners’ Next Step",
+    "The strike ended in August 1911, but the ideas born in it went on. Young miners of the Rhondda formed the Unofficial Reform Committee, and in 1912 they published at Tonypandy a pamphlet called The Miners’ Next Step, which asked that the men in the pits should run their own union and, in time, their own industry.[[cite:pg5-smith-riots]]",
+    "That same year the miners of all Britain came out together for a minimum wage, and Parliament passed the Coal Mines (Minimum Wage) Act of 1912. What the men of the Ely Pit had asked for in their hard seam, a fair wage for work in abnormal places, became the law of the land.[[cite:pg5-smith-riots]]",
+    "## Remembering 1910",
+    "Tonypandy’s name became known across Britain because of those months, and the town has kept the memory with pride. The story is told today on the Rhondda heritage trail, from the Glamorgan Colliery at Llwynypia to Dunraven Street.[[cite:pg5-rct-trail,pg5-nation-tonypandy]]",
+    "## We Live",
+    "Lewis Jones, born in Clydach Vale just above Tonypandy, went to work at the coal face of the Cambrian Colliery in 1911, the year the strike ended. His novel Cwmardy follows a mining family through the Cambrian Combine strike and the years of struggle up to 1926, and its sequel, We Live, carried the story on; it was published in 1939, after his death. Between them the two books gave the people of Tonypandy a voice of their own in the literature of Wales.[[cite:g22-dwb-lewisjones]]",
+]
+GROW["tonypandy"]["cy"] += [
+    "## Noson 7 Tachwedd",
+    "Ar noson 7 Tachwedd 1910 ymgasglodd y streicwyr wrth Lofa’r Glamorgan yn Llwynypia, yr unig bwll a weithiai o hyd, i atal y gwaith yno. Gyrrodd heddlu a ddygwyd o’r tu allan i’r cwm hwy’n ôl â phastynau, a thrannoeth, 8 Tachwedd, lledodd yr helynt i brif stryd Tonypandy.[[cite:pg5-pc-tonypandy,pg5-rct-trail]]",
+    "Ni wnaed cyfrif llawn o’r rhai a anafwyd erioed, ond anafwyd bron 80 o heddlu a thros 500 o bobl eraill. Trawyd glöwr, Samuel Rhys, ar ei ben a bu farw ychydig ddyddiau wedyn. Dyfarnodd rheithgor y cwest iddo farw o ergyd gan ryw erfyn di-fin, ond ni allai ddweud sut. Dywedodd Keir Hardie, AS Merthyr, yn Nhŷ’r Cyffredin, ar air pwyllgor y streic, mai ergyd o bastwn plismon a fu.[[cite:pg5-nation-tonypandy]]",
+    "## Dim ond tri ar ddeg yn y doc",
+    "Er yr holl sôn am derfysg, safodd y dynion gyda’i gilydd. Bu miloedd ar y strydoedd, ond dim ond tri ar ddeg o lowyr, dynion o Gilfach Goch, a ddygwyd i brawf, a gorymdeithiodd y cwm i’w cefnogi.[[cite:pg5-nation-tonypandy]] Cofiai’r Rhondda y streic fel safiad dros gyflog teg, gan ddynion a weithiai wythiennau caletaf Cymru am y glo a yrrai longau’r byd.",
+    "## The Miners’ Next Step",
+    "Daeth y streic i ben ym mis Awst 1911, ond aeth y syniadau a anwyd ynddi rhagddynt. Ffurfiodd glowyr ifanc y Rhondda y Pwyllgor Diwygio Answyddogol, ac yn 1912 cyhoeddasant yn Nhonypandy bamffled o’r enw The Miners’ Next Step, a ofynnai i’r dynion yn y pyllau redeg eu hundeb eu hunain ac, ymhen amser, eu diwydiant eu hunain.[[cite:pg5-smith-riots]]",
+    "Yr un flwyddyn daeth glowyr Prydain gyfan allan gyda’i gilydd am isafswm cyflog, a phasiodd y Senedd Ddeddf Pyllau Glo (Isafswm Cyflog) 1912. Daeth yr hyn a ofynnodd dynion Pwll yr Ely amdano yn eu gwythïen galed, cyflog teg am waith mewn mannau annormal, yn gyfraith gwlad.[[cite:pg5-smith-riots]]",
+    "## Cofio 1910",
+    "Daeth enw Tonypandy yn adnabyddus drwy Brydain oherwydd y misoedd hynny, ac mae’r dref wedi cadw’r cof gyda balchder. Adroddir y stori heddiw ar lwybr treftadaeth y Rhondda, o Lofa’r Glamorgan yn Llwynypia i Stryd Dunraven.[[cite:pg5-rct-trail,pg5-nation-tonypandy]]",
+    "## We Live",
+    "Aeth Lewis Jones, a aned yng Nghwm Clydach ychydig uwchben Tonypandy, i weithio ar dalcen glo Glofa’r Cambrian yn 1911, y flwyddyn y daeth y streic i ben. Mae ei nofel Cwmardy yn dilyn teulu o lowyr drwy streic y Cambrian Combine a blynyddoedd y frwydr hyd 1926, ac aeth ei dilyniant, We Live, â’r stori ymlaen; fe’i cyhoeddwyd yn 1939, wedi ei farw. Rhwng y ddau lyfr cafodd pobl Tonypandy lais eu hunain yn llên Cymru.[[cite:g22-dwb-lewisjones]]",
+]
