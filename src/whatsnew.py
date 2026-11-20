@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-20", "Owain Myfyr, the patron who printed the treasures of Wales", "Owain Myfyr, y noddwr a argraffodd drysorau Cymru",
+     "A fuller page on Owen Jones, Owain Myfyr, the London furrier from Llanfihangel Glyn Myfyr who founded the Gwyneddigion, gave the eisteddfod its modern form at Corwen and Bala in 1789, and paid for the Myvyrian Archaiology of Wales with Iolo Morganwg and William Owen Pughe.",
+     "Tudalen lawnach ar Owen Jones, Owain Myfyr, y crwynwr o Lanfihangel Glyn Myfyr yn Llundain a sefydlodd y Gwyneddigion, a roddodd i’r eisteddfod ei ffurf fodern yng Nghorwen a’r Bala yn 1789, ac a dalodd am y Myvyrian Archaiology of Wales gydag Iolo Morganwg a William Owen Pughe.",
+     "person-owain-myfyr.html"),
     ("2026-11-20", "Joseph of Arimathea, and seventeen pages readers find on Google, made longer", "Joseff o Arimathea, a dwy ar bymtheg o dudalennau y mae darllenwyr yn eu cael ar Google, yn hwy",
      "Joseph of Arimathea’s coming to Ynys Wydrin is now a full ten-minute read, from Gildas and William of Malmesbury to Archbishop Ussher and the Nanteos Cup. Seventeen more pages that people find through Google are now five-minute reads: Port Eynon, Talley, Y Felinheli, Milford Haven, Bridgend, Aberdare, Overton, Tonypandy, the Gododdin, Phil Bennett, Waldo Williams, the 1953 win over the All Blacks, the Book of Aneirin, the Black Death, the rising of Rhys ap Maredudd, Welsh for every child and Strata Florida.",
      "Mae dyfodiad Joseff o Arimathea i Ynys Wydrin bellach yn ddarlleniad llawn o ddeg munud, o Gildas a William o Malmesbury i’r Archesgob Ussher a Chwpan Nanteos. Mae dwy ar bymtheg o dudalennau eraill y mae pobl yn eu cael drwy Google bellach yn ddarlleniadau o bum munud: Porth Einon, Talyllychau, y Felinheli, Aberdaugleddau, Pen-y-bont ar Ogwr, Aberdâr, Owrtyn, Tonypandy, y Gododdin, Phil Bennett, Waldo Williams, buddugoliaeth 1953 dros y Crysau Duon, Llyfr Aneirin, y Pla Du, gwrthryfel Rhys ap Maredudd, Cymraeg i bob plentyn ac Ystrad Fflur.",

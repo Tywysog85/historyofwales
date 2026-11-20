@@ -124,6 +124,7 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 ### Five-minute top-ups for pages found on Google (20 November 2026)
 - Five minutes = 1,100+ words by `short_reads.words` on the built EN page (`round()` rounds 4.5 down). Measure a sample: `python3 -c "import sys; sys.path.insert(0,'src'); import short_reads as s; print(s.words(open('_site/en/towns/x.html').read()))"`.
 - New top-up files the loaders already list: `town_more_5min.py`, `event_more_5min{,_b}.py`, `person_more_3min_e.py`, `realm_more_3min_c.py` (cite prefixes t5-, e5-, j10-, p5-, r5-). A place may be grown once only: append with `GROW[id]["en"] += [...]` at the end of its file.
+- A `person_more_*.py` ADD entry can now carry `figs={...}` (same tuple as person_long) and use `!! key` lines; the loader merges them into the page (Owain Myfyr, `person_more_revival_b.py`, 20 Nov).
 - WebSearch with `allowed_domains` (coflein, cadw, rnli, peoplescollection, british-history, biography.wales, library.wales, council sites) gave checkable facts; bbc.co.uk is refused as a domain.
 
 ### Google Search Console warnings (19 November 2026)
