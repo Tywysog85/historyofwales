@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-20", "R. W. Morgan, historian of the Kymry, and Bardd y Brenin’s Relicks", "R. W. Morgan, hanesydd y Cymry, a Relicks Bardd y Brenin",
+     "A new page on R. W. Morgan, Môr Meirion of Tregynon, who wrote The British Kymry and said plainly that the Cymry are not Celts, with his book now in full in the library; and a fuller page on Edward Jones, Bardd y Brenin, and his Relicks of the Welsh Bards of 1784.",
+     "Tudalen newydd ar R. W. Morgan, Môr Meirion o Dregynon, a ysgrifennodd The British Kymry ac a ddywedodd yn blaen nad Celtiaid yw’r Cymry, gyda’i lyfr bellach yn llawn yn y llyfrgell; a thudalen lawnach ar Edward Jones, Bardd y Brenin, a’i Relicks of the Welsh Bards o 1784.",
+     "person-r-w-morgan.html"),
     ("2026-11-20", "Among the first churches in the world: the books that tell of the British church", "Ymhlith eglwysi cyntaf y byd: y llyfrau sy’n sôn am eglwys y Brythoniaid",
      "A new long read: where it is written that the church of the Britons was one of the first in the world, from Tertullian, Origen and the bishops at Arles to Gildas, Bede, the councils of Constance and Basel and Archbishop Ussher, with five old books on the subject added to the library.",
      "Erthygl newydd: ble mae’n ysgrifenedig fod eglwys y Brythoniaid yn un o’r rhai cyntaf yn y byd, o Tertullian, Origen ac esgobion Arles i Gildas, Beda, cynghorau Konstanz a Basel a’r Archesgob Ussher, gyda phum hen lyfr ar y pwnc wedi’u hychwanegu at y llyfrgell.",

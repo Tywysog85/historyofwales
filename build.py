@@ -1428,6 +1428,7 @@ def person_page(p):
     rl = realm_links(f"person-{slug}.html") + ft_link_for_person(f"person-{slug}.html") + saints_links(f"person-{slug}.html") + lit_link(slug) + see_links(slug)
     meta += f'<p class="realm-links">{rl}</p>' if rl else ""
     lib_btn = LIB.read_btn(f"person-{slug}.html")   # a life of this person printed in full in the library (src/library.py)
+    lib_btn = lib_btn or LIB.scan_btn(f"person-{slug}.html")   # or his own book kept as a scan (SCAN_TOP)
     lib_btn = PP.jump(slug, bi) + lib_btn   # a poet: straight down to his poems (src/poet_poems.py)
     meta += f'<p class="l-links">{lib_btn}</p>' if lib_btn else ""
     coded = any(a.startswith(("## ", "> ", "|| ")) for a in long_en)

@@ -555,3 +555,4 @@ PERSON_PHOTOS_MORE.update({
 from civilwar import PHOTOS as _CWPH  # noqa: E402
 PERSON_PHOTOS_MORE.update(_CWPH)
 PERSON_PHOTOS_MORE['rowland-jones'] = ('Llanbedrog - Church of St Pedrog Grade II*, Llanbedrog, Gwynedd 01.jpg', 'The church of St Pedrog at Llanbedrog in Llŷn, the parish of Bachellyn, where Rowland Jones grew up (there is no portrait of him)', 'Eglwys Sant Pedrog yn Llanbedrog yn Llŷn, plwyf Bachellyn, lle magwyd Rowland Jones (nid oes llun ohono)', 'Llywelyn2000, CC BY-SA 4.0')
+PERSON_PHOTOS_MORE['r-w-morgan'] = ('Y Punch Cymraeg cartoon, April 1858.jpg', 'Y Punch Cymraeg, April 1858: R. W. Morgan, champion of Welsh in the churches and schools of Wales, drives out three bishops who could not speak Welsh (National Library of Wales)', 'Y Punch Cymraeg, Ebrill 1858: R. W. Morgan, pencampwr y Gymraeg yn eglwysi ac ysgolion Cymru, yn gyrru allan dri esgob na fedrent siarad Cymraeg (Llyfrgell Genedlaethol Cymru)', 'Ellis Owen Ellis, Public domain')
