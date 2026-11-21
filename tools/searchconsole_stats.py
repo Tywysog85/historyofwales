@@ -133,6 +133,7 @@ def sums(rows):
 
 
 def row_list(rows, name):
+    rows = sorted(rows, key=lambda r: (-r["impressions"], -r["clicks"], r["keys"][0]))
     return [{name: r["keys"][0], "clicks": int(r["clicks"]), "impressions": int(r["impressions"]),
              "position": round(r["position"], 1)} for r in rows]
 
