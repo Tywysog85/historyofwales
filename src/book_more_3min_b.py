@@ -71,20 +71,6 @@ ADD["ricemarch-psalter"] = dict(en=[
     "Nid oedd gan Rygyfarch athro ond ei dad, ac eto enillodd enw eang am ddysg, a bu farw yn 1099, yn ddeugain a dwy oed. Erys cerdd Ladin o’i eiddo am helyntion Deheubarth wedi cyrch y Normaniaid yn 1093 mewn llawysgrif yn Llundain. Bu Ieuan yr arlunydd fyw hyd 30 Mawrth 1137, a’i alw’n archoffeiriad Llanbadarn ac yn ‘ddoethaf o’r doethion’, a daeth eu brawd Daniel yn archddiacon Powys.[[cite:bk3b-lloyd2-sulien]]",
 ])
 
-ADD["yny"] = dict(en=[
-    "## The Tree of Vices",
-    "Much of the little book is taken up with the Tree of Vices, a lesson on the sins, set out in Welsh.[[cite:bk-yny-nlw]] A few months after it came William Salesbury’s Dictionary in Englyshe and Welshe of 1547, the first Welsh and English dictionary, and between them these two books began the story of printing in Welsh.[[cite:g26-mml-dict]]",
-    "## A man of Brecon and of the bards",
-    "Sir John Prise was the son of Rhys ap Gwilym of Brecknock and of the same family as the poet Hywel ap Dafydd ap Ieuan ap Rhys Llwyd, and all his life he kept close to the tradition of the bards. He studied law at Oxford and the Middle Temple, and by about 1530 he was one of Thomas Cromwell’s officers in the king’s service. He made his home at St Guthlac’s Priory in Hereford, served as sheriff of Brecknock and of Herefordshire and sat in Parliament for Hereford and for Ludlow. He married Joan Williamson, and they had eleven children.[[cite:pt-price-dwb]]",
-    "He was one of the first collectors of manuscripts of Welsh interest, and he left his Welsh books to Thomas Vaughan of Glamorgan. A manuscript in his own hand, now at Balliol College, Oxford, holds Welsh poetry, including poems in his praise by Lewys Morgannwg and Gruffudd Hiraethog. He died at Hereford on 15 October 1555.[[cite:pt-price-dwb]]",
-], cy=[
-    "## Pren y Pechodau",
-    "Mae Pren y Pechodau, gwers ar y pechodau wedi’i gosod yn Gymraeg, yn llenwi llawer o’r llyfr bach.[[cite:bk-yny-nlw]] Ychydig fisoedd wedyn daeth Dictionary in Englyshe and Welshe William Salesbury yn 1547, y geiriadur Cymraeg a Saesneg cyntaf, a rhwng y ddau lyfr hyn dechreuodd hanes argraffu yn Gymraeg.[[cite:g26-mml-dict]]",
-    "## Gŵr o Frycheiniog ac o blith y beirdd",
-    "Mab Rhys ap Gwilym o Frycheiniog oedd Syr Siôn Prys, ac o’r un teulu â’r bardd Hywel ap Dafydd ap Ieuan ap Rhys Llwyd, a thrwy ei oes cadwodd yn agos at draddodiad y beirdd. Astudiodd y gyfraith yn Rhydychen ac yn y Deml Ganol, ac erbyn tua 1530 roedd yn un o swyddogion Thomas Cromwell yng ngwasanaeth y brenin. Gwnaeth ei gartref ym Mhriordy San Gutlac yn Henffordd, bu’n siryf Brycheiniog a swydd Henffordd ac eisteddodd yn y Senedd dros Henffordd a thros Lwydlo. Priododd Joan Williamson, a chawsant un ar ddeg o blant.[[cite:pt-price-dwb]]",
-    "Roedd yn un o’r casglwyr cyntaf o lawysgrifau o ddiddordeb Cymreig, a gadawodd ei lyfrau Cymraeg i Thomas Vaughan o Forgannwg. Mae llawysgrif yn ei law ei hun, sydd bellach yng Ngholeg Balliol, Rhydychen, yn dal barddoniaeth Gymraeg, gan gynnwys cerddi i’w foli gan Lewys Morgannwg a Gruffudd Hiraethog. Bu farw yn Henffordd ar 15 Hydref 1555.[[cite:pt-price-dwb]]",
-])
-
 ADD["lewys-glyn-cothi"] = dict(en=[
     "## The poet as scribe",
     "Peniarth 109 is not the only book in Lewys’s hand. Much of his poetry survives in his own writing, and his manuscripts show that he knew the art of heraldry well, which is why the arms of his patrons stand beside their poems. He also wrote a few columns of the Red Book of Hergest, the greatest of all the medieval Welsh books, and the White Book of Hergest, lost in a fire early in the nineteenth century, is said to have been written largely by him.[[cite:pg-lewys-dwb]]",

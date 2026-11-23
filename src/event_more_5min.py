@@ -136,30 +136,6 @@ _c("e5-ggat-wye", ("Glamorgan-Gwent Archaeological Trust", "Ymddiriedolaeth Arch
    "Yn Nhyndyrn dechreuodd y dirywiad gyda’r Pla Du yn 1348–9.",
    "https://ggat.org.uk/cadw/historic_landscape/wye_valley/english/wyevalley_013.htm")
 
-ADD["The Black Death"] = dict(en=[
-    "## ‘The pestilence’",
-    "No one at the time called it the Black Death. To the clerks who kept the accounts of the Welsh lordships it was simply pestilencia, the pestilence, and when William Rees went through their rolls and extents in 1920 he found that word again and again, set down beside a mill that had lost its tenants or a farm that no one would take.[[cite:e5-rees-records,k5-rees-1920]]",
-    "## Empty holdings",
-    "The records tell the story one holding at a time. Land fell into the lord’s hands because no heir was left alive to pay the dues of inheritance. In Eifionydd, in Gwynedd, a whole township stood empty, and the accounts noted that it had lain vacant ever since the pestilence.[[cite:e5-rees-records]] In Anglesey, at Malltraeth, rents could not be gathered for lack of tenants, and on the border at Whittington the mills earned half of what they had.[[cite:k5-rees-1920]]",
-    "## A careful historian",
-    "William Rees was careful with his evidence. He warned that a fall in rent proves little on its own, unless the record itself puts it down to the pestilence, and so he built his account only on entries that named the plague. That care is why his study, the first to follow the disease through Wales lordship by lordship, is still the starting point for anyone who wants to know what happened here.[[cite:e5-rees-records]]",
-    "## Gower and the Wye",
-    "The marks of those years can still be read in the land. In Gower the archaeologists of the Glamorgan-Gwent Archaeological Trust think that the shrinking of some of the old nucleated villages may have begun in the late Middle Ages, in the years of the Black Death and the troubles that followed it.[[cite:e5-ggat-gower]] On the Wye, the same Trust dates the start of Tintern Abbey’s long decline to the plague of 1348–9.[[cite:e5-ggat-wye]]",
-    "## The people who carried on",
-    "What stands out in the records is how the people of Wales held on. Mills were worked again, empty lands were let to new tenants, and the families who survived took up farms their neighbours had left. Ieuan Gethin did not live to see it, but the Welsh he wrote in, the language of his lament, came through the pestilence with the people, and Iolo Goch and the poets who came after were soon singing in it with new life.[[cite:gl-carlin]]",
-], cy=[
-    "## ‘Y pla’",
-    "Ni alwodd neb ar y pryd ef yn Bla Du. I’r clercod a gadwai gyfrifon arglwyddiaethau Cymru pestilencia ydoedd, y pla, a phan aeth William Rees drwy eu rholiau a’u stentiau yn 1920 cafodd y gair hwnnw dro ar ôl tro, wedi’i nodi wrth ymyl melin a gollodd ei thenantiaid neu fferm na fynnai neb ei chymryd.[[cite:e5-rees-records,k5-rees-1920]]",
-    "## Daliadau gwag",
-    "Mae’r cofnodion yn adrodd yr hanes fesul daliad. Syrthiodd tir i ddwylo’r arglwydd am nad oedd etifedd ar ôl yn fyw i dalu tollau etifeddu. Yn Eifionydd, yng Ngwynedd, safai tref gyfan yn wag, a nododd y cyfrifon iddi fod yn wag byth ers y pla.[[cite:e5-rees-records]] Ym Môn, ym Malltraeth, ni ellid casglu rhenti o ddiffyg tenantiaid, ac ar y ffin yn Whittington enillai’r melinau hanner yr hyn a enillent gynt.[[cite:k5-rees-1920]]",
-    "## Hanesydd gofalus",
-    "Roedd William Rees yn ofalus gyda’i dystiolaeth. Rhybuddiodd mai ychydig a brawf gostyngiad mewn rhent ar ei ben ei hun, oni bai fod y cofnod ei hun yn ei briodoli i’r pla, ac felly adeiladodd ei hanes ar gofnodion a enwai’r pla yn unig. Dyna pam mai ei astudiaeth ef, y gyntaf i ddilyn yr haint drwy Gymru fesul arglwyddiaeth, yw’r man cychwyn o hyd i unrhyw un sydd am wybod beth a ddigwyddodd yma.[[cite:e5-rees-records]]",
-    "## Gŵyr a’r Gwy",
-    "Gellir darllen ôl y blynyddoedd hynny yn y tir o hyd. Yng Ngŵyr mae archaeolegwyr Ymddiriedolaeth Archaeolegol Morgannwg-Gwent yn credu y gallai crebachu rhai o’r hen bentrefi clwm fod wedi dechrau ar ddiwedd yr Oesoedd Canol, ym mlynyddoedd y Pla Du a’r helyntion a’i dilynodd.[[cite:e5-ggat-gower]] Ar lan Gwy, mae’r un Ymddiriedolaeth yn dyddio dechrau dirywiad hir Abaty Tyndyrn i bla 1348–9.[[cite:e5-ggat-wye]]",
-    "## Y bobl a ddaliodd ati",
-    "Yr hyn sy’n amlwg yn y cofnodion yw sut y daliodd pobl Cymru eu tir. Gweithiwyd y melinau eto, gosodwyd tiroedd gwag i denantiaid newydd, a chymerodd y teuluoedd a oroesodd y ffermydd a adawyd gan eu cymdogion. Ni fu Ieuan Gethin fyw i weld hynny, ond daeth y Gymraeg yr ysgrifennodd ynddi, iaith ei farwnad, drwy’r pla gyda’r bobl, a chyn hir roedd Iolo Goch a’r beirdd a ddaeth ar ei ôl yn canu ynddi â bywyd newydd.[[cite:gl-carlin]]",
-])
-
 # ---------------------------------------------------------------- The rising of Rhys ap Maredudd
 _c("e5-dwb-rhys", DWB, "RHYS ap MAREDUDD (died 1292), lord of Dryslwyn in Ystrad Tywi", DWB,
    "In 1282 Llywelyn ap Gruffudd raised grievances on Rhys’s behalf against the royal officers in west Wales; later the royal officials of the shire irked him, and he had a feud with the Giffards of Is Cennen; he rose on 8 June 1287.",
@@ -181,26 +157,6 @@ _c("e5-cadw-dryslwyn", ("Cadw", "Cadw"), "Castell Dryslwyn (visit page)", ("Cadw
    "The siege of 1287 lasted about two weeks, as siege engines and sappers worked at the defences; the king had sent 11,000 men.",
    "Parhaodd gwarchae 1287 tua phythefnos, wrth i beiriannau gwarchae a chloddwyr weithio ar yr amddiffynfeydd; roedd y brenin wedi anfon 11,000 o wŷr.",
    "https://cadw.gov.wales/visit/places-to-visit/castell-dryslwyn")
-
-ADD["The rising of Rhys ap Maredudd"] = dict(en=[
-    "## The king across the sea",
-    "Rhys chose his moment well. When he rose on 8 June 1287, Edward I was far away in Gascony, his duchy in France, and the kingdom was in the hands of his regent, the earl of Cornwall.[[cite:e5-cadw-gwynedd-plan,e5-dwb-rhys]]",
-    "## Old grievances",
-    "His quarrel with the Crown was not new. As long ago as 1282 Llywelyn ap Gruffudd, Prince of Wales, had set down Rhys’s grievances against the royal officers of west Wales among the wrongs he laid before the king. After the war the officials of the new shire went on troubling him, and he had a long feud with the Giffards, the English lords of Is Cennen, whose castle he took in the first days of the rising.[[cite:e5-dwb-rhys]]",
-    "## The great lords sent against him",
-    "It took the greatest lords of the March to face him. Gilbert de Clare, earl of Gloucester, was given wide powers to put the rising down, and Edmund Mortimer of Wigmore was called on again and again to act against Rhys through 1287 and 1288.[[cite:e5-dwb-clare,e5-dwb-mortimer]] Cadw tells how the siege of Dryslwyn itself went on for about two weeks, while the siege engines battered and the sappers dug at the walls.[[cite:e5-cadw-dryslwyn]]",
-    "## Whispers of Ireland",
-    "Even after Dryslwyn and Newcastle Emlyn had fallen, Rhys was not taken. There were whispers that Gilbert de Clare himself would let him slip away to the Clare lands in Ireland, and for years the lord of Ystrad Tywi stayed free in the land of his fathers.[[cite:e5-dwb-clare]] He was a great-grandson of the Lord Rhys, and he fought for the inheritance of Deheubarth to the end.[[cite:e5-dwb-rhys]]",
-], cy=[
-    "## Y brenin dros y môr",
-    "Dewisodd Rhys ei adeg yn dda. Pan gododd ar 8 Mehefin 1287 roedd Edward I ymhell i ffwrdd yng Ngasgwyn, ei ddugiaeth yn Ffrainc, a’r deyrnas yn nwylo’i raglaw, iarll Cernyw.[[cite:e5-cadw-gwynedd-plan,e5-dwb-rhys]]",
-    "## Hen gwynion",
-    "Nid oedd ei gweryl â’r Goron yn newydd. Mor bell yn ôl â 1282 roedd Llywelyn ap Gruffudd, Tywysog Cymru, wedi cofnodi cwynion Rhys yn erbyn swyddogion y brenin yng ngorllewin Cymru ymhlith y camweddau a osododd gerbron y brenin. Wedi’r rhyfel aeth swyddogion y sir newydd ati i’w flino o hyd, ac roedd ganddo gynnen hir â’r Giffardiaid, arglwyddi Seisnig Is Cennen, y cipiodd eu castell yn nyddiau cyntaf y gwrthryfel.[[cite:e5-dwb-rhys]]",
-    "## Yr arglwyddi mawr a anfonwyd yn ei erbyn",
-    "Bu’n rhaid cael arglwyddi mwyaf y Mers i’w wynebu. Rhoddwyd pwerau eang i Gilbert de Clare, iarll Caerloyw, i ddarostwng y gwrthryfel, a galwyd ar Edmund Mortimer o Wigmore dro ar ôl tro i weithredu yn erbyn Rhys drwy 1287 a 1288.[[cite:e5-dwb-clare,e5-dwb-mortimer]] Mae Cadw yn adrodd i warchae Dryslwyn ei hun bara tua phythefnos, tra bu’r peiriannau gwarchae yn pwnio a’r cloddwyr yn tyllu dan y muriau.[[cite:e5-cadw-dryslwyn]]",
-    "## Sibrydion am Iwerddon",
-    "Hyd yn oed wedi i Ddryslwyn a Chastellnewydd Emlyn syrthio, ni ddaliwyd Rhys. Sibrydwyd y byddai Gilbert de Clare ei hun yn gadael iddo ddianc i diroedd y Clareaid yn Iwerddon, ac am flynyddoedd arhosodd arglwydd Ystrad Tywi yn rhydd yng ngwlad ei dadau.[[cite:e5-dwb-clare]] Roedd yn or-ŵyr i’r Arglwydd Rhys, ac ymladdodd dros etifeddiaeth Deheubarth hyd y diwedd.[[cite:e5-dwb-rhys]]",
-])
 
 # ---------------------------------------------------------------- Welsh for every child
 _c("e5-carms-dewisant", ("Carmarthenshire County Council", "Cyngor Sir Gâr"), "Scrutiny report on Ysgol Gymraeg Dewi Sant, Llanelli", ("Carmarthenshire County Council, Democratic Services", "Cyngor Sir Gâr, Gwasanaethau Democrataidd"),
@@ -322,24 +278,6 @@ ADD["The Book of Aneirin"]["en"] += [
 ADD["The Book of Aneirin"]["cy"] += [
     "## Un o’r Pedwar Llyfr Hynafol",
     "Mae Llyfr Aneirin yn un o Bedwar Llyfr Hynafol Cymru, gyda Llyfr Du Caerfyrddin, Llyfr Taliesin a Llyfr Coch Hergest. Gyda’i gilydd maent yn dal y rhan fwyaf o’r farddoniaeth Gymraeg hynaf sydd wedi goroesi, ac mae’r Llyfrgell Genedlaethol wedi dangos y pedwar ochr yn ochr fel eiconau’r genedl.[[cite:e5-nlw-4books]] O’r pedwar, Llyfr Aneirin yw’r lleiaf, llyfr y gellid ei lithro i boced côt, ac eto mae’n cadw’r gerdd y mae llawer yn ei chyfrif yr hynaf yn yr iaith Gymraeg.[[cite:e5-nlw-aneirin-exh]]",
-]
-
-ADD["The Black Death"]["en"] += [
-    "## The poet’s last lines",
-    "Ieuan Gethin wrote while the sickness was all around him, and he died in March or April of 1349. His poem is one of the very few voices from inside Wales in that spring. ‘Woe is me of the shilling in the arm-pit,’ he wrote; ‘it is seething, terrible, wherever it may come.’ He set down what he saw with the exactness of a craftsman, the swelling like an apple or the head of an onion, so that nearly seven centuries later a reader can still see the pestilence through the eyes of a Welsh poet who met it face to face.[[cite:gl-carlin]]",
-]
-ADD["The Black Death"]["cy"] += [
-    "## Llinellau olaf y bardd",
-    "Ysgrifennodd Ieuan Gethin tra oedd yr haint o’i gwmpas ym mhobman, a bu farw ym Mawrth neu Ebrill 1349. Mae ei gerdd yn un o’r ychydig iawn o leisiau o’r tu mewn i Gymru yn y gwanwyn hwnnw. Gwae fi o’r swllt yn y gesail, ysgrifennodd; mae’n berwi, yn ofnadwy, lle bynnag y daw. Cofnododd yr hyn a welodd â manylder crefftwr, y chwydd fel afal neu ben nionyn, fel y gall darllenydd, bron saith canrif yn ddiweddarach, weld y pla drwy lygaid bardd o Gymro a’i cyfarfu wyneb yn wyneb.[[cite:gl-carlin]]",
-]
-
-ADD["The rising of Rhys ap Maredudd"]["en"] += [
-    "## Dryslwyn today",
-    "The ruins on the hill still tell the story of Rhys’s lordship. In the later thirteenth century, the Royal Commission records, two more walled courts were added on the north-east slopes, reaching down to the borough on the lower summit, so that castle and town together covered the whole long ridge above the Tywi.[[cite:e5-coflein-dryslwyn]] The castle has been excavated and its walls made safe for visitors, and Cadw now cares for it.[[cite:e5-coflein-dryslwyn,e5-cadw-dryslwyn]] From the top the visitor looks out over the Vale of Tywi, the heart of the old kingdom of Deheubarth, which Rhys ap Maredudd held for the line of the Lord Rhys and for which he fought until he could fight no more.[[cite:e5-dwb-rhys]]",
-]
-ADD["The rising of Rhys ap Maredudd"]["cy"] += [
-    "## Dryslwyn heddiw",
-    "Mae’r adfeilion ar y bryn yn dal i adrodd hanes arglwyddiaeth Rhys. Yn niwedd y drydedd ganrif ar ddeg, yn ôl y Comisiwn Brenhinol, ychwanegwyd dau gwrt caerog arall ar y llethrau gogledd-ddwyreiniol, yn ymestyn i lawr at y fwrdeistref ar y copa isaf, fel bod y castell a’r dref gyda’i gilydd yn gorchuddio’r grib hir gyfan uwchben Tywi.[[cite:e5-coflein-dryslwyn]] Cloddiwyd y castell a gwnaed ei furiau’n ddiogel i ymwelwyr, ac mae Cadw yn gofalu amdano heddiw.[[cite:e5-coflein-dryslwyn,e5-cadw-dryslwyn]] O’r copa mae’r ymwelydd yn edrych dros Ddyffryn Tywi, calon hen deyrnas Deheubarth, a ddaliodd Rhys ap Maredudd dros linach yr Arglwydd Rhys ac yr ymladdodd drosti nes na allai ymladd mwy.[[cite:e5-dwb-rhys]]",
 ]
 
 ADD["Welsh for every child"]["en"] += [
