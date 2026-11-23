@@ -83,6 +83,9 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Keeping an author off the Books and authors shelf (23 November 2026)
+The shelf (books-and-authors*.html) gathers every page's reference list. To keep an author's books off it but still on their own person page, add the name exactly as written in the refs to `OFF_SHELF` in build.py (now: Rowland Jones, who called the Welsh Celts).
+
 ### Fixing faults in a 3D court from screenshots (Llys Rhosyr, 23 November 2026)
 - Shoot views straight from the 3D: serve `_site`, Playwright with swiftshader, `LLYS3D.view(x, y, z, lookX, lookY, lookZ, fov)` (the first view after start is lost to the opening fly-in: shoot a dummy first). `LLYS3D.pick(nx, ny)` names the material under a point; to find a stray piece, list the vertices of each scene mesh inside a box.
 - Flicker (z-fighting) comes from two faces in the same place: the voussoir ring and the wall over an arched door, a footing's end and a doorway's side, a zero-height box over a full-height gap. Move one 1 to 3 cm, or don't make it.
