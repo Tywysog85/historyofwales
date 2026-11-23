@@ -189,6 +189,16 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 ### Checking every kind of page on phones (23 November 2026)
 - Serve `_site` (`python3 -m http.server` inside it) and run a Playwright script at 320 and 360px over every top-level page plus one page from each folder, EN and CY (~150 pages, about a minute). Flag: page wider than the screen, elements past the right edge, any box with `overflow-x: auto` that is wider than itself (a sideways row), and buttons/links under 30px tall.
 - Rule (Ifan): chip and card rows wrap down the page on phones, never one swiping row. Fixes live at the end of `src/v6.css` and `src/browse.css`; very long words break via `overflow-wrap`. Before/after pictures: screenshot the live site first, then the local build.
+### Mending scan slips in library poems by asking other scans (23 November 2026)
+- `tools/library/vote_slips.py <book> <welsh|english> <mode> <other scans' djvu.txt...>`: each word is found in the other scans of the SAME edition by its two neighbours each side; only that scan's reading of the same printed word can replace it (never new wording). `--dry --log x.tsv` first, read the log in context, put wrong votes in `HAND`.
+- English: needs a word list (dwyl `words_alpha.txt`, fetched to scratch); long s (f) mended where only the s word is English; line-break hyphens joined. Welsh: two or more other scans must agree; Skene's special w (d, C, O, G, 6) and c/e swaps are left alone; `--nu` for books already made by voting.
+- Other scans: archive.org advancedsearch by title (Google copies `...skengoog`, ECCO `bim_eighteenth-century_...`). Check a doubtful vote on the page picture: `BookReader/BookReaderImages.php?zip=...&file=..._NNNN.jp2&scale=2`, page found by `fulltext/inside.php?item_id=..&q=word`.
+- Re-run it after any make_*.py rebuild of four-ancient-books, iolo-poems-1794 or barddoniaeth-dafydd-ab-gwilym.
+### A chart page drawn from data already on the site (Who ruled Wales when?, 23 November 2026)
+- `chart_page()` in `build.py` reads `src/royal.py` only (REALMS, MOST, PRINCES): no ruler is typed twice. Page `kings-chart.html` = /en/kings/chart.
+- Bars: CSS only, `left`/`width` as % of AD 400 to 1420; an overlay box (`.rc-ov`) starts where the track starts, so a band (1055–1063) lines up on PC and phone.
+- Centuries go down the page, kingdoms are cards in a grid (two a row on phones). Names link to a person page if one has that name, else the ruler's anchor on the kingdom page (`ruler_anchor`).
+- Filter chips hide cards with `hidden`; `.chip` sets `display`, so add `.chip[hidden] { display: none }`.
 
 ## Older entries
 
@@ -197,3 +207,8 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 ### Phone screenshots need a local server (23 Nov 2026)
 - Pages start with `<base href="/">`, so opening `_site/*.html` as `file://` loads no CSS (the page lays out 1,400px wide and every size looks wrong). Always serve `_site` with `python3 -m http.server` and screenshot `http://localhost:<port>/`.
 - Home intro text sizes live at the end of `src/v6.css` (`.hero .sub p.intro`): phones .88rem, computers 1.12rem/1.2rem. Change the size only; the words are Ifan's.
+
+### Sweeping archive.org for Library books (23 November 2026)
+- Search: `https://archive.org/advancedsearch.php` with `q=(title:(cymry) OR title:("ancient britons")) AND mediatype:texts AND date:[1500-01-01 TO 1899-12-31]`, `fl[]=identifier,title,creator,date`, `rows=200`, `output=json` (works straight from the cloud). Drop ids the repo already has (grep `archive.org/details/` in src).
+- No-Celts check: `python3 -I tools/library/celt_check.py <dir> <id> ...` uses the metadata API to find each `_djvu.txt` (the `bim_` scans have other file names), then prints the Celt/Kelt hits with their context. Read the context: Celts meaning only the Gauls, or a rebuttal (Roberts, Pughe, Morgan), passes.
+- Shortlist of 23 Nov: /mnt/project-files/library-sweep/cymry-books-shortlist-23nov.md.

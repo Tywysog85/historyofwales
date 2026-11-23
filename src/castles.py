@@ -206,7 +206,7 @@ add("Q3403691", "welsh", "The princes of Deheubarth; rebuilt in stone after 1283
 add("Q3395294", "welsh", "Yr Arglwydd Rhys rebuilt it in stone", "Yr Arglwydd Rhys a’i hailgododd mewn carreg", "1171",
     "At Christmas 1176 the Lord Rhys held the first recorded eisteddfod here, with a chair for the best poet and another for the best musician.",
     "Adeg Nadolig 1176 cynhaliodd yr Arglwydd Rhys yr eisteddfod gyntaf a gofnodwyd yma, gyda chadair i’r bardd gorau ac un arall i’r cerddor gorau.",
-    ["place-cardigan.html", "person-yr-arglwydd-rhys.html"])
+    ["place-cardigan.html", "event-the-first-eisteddfod.html", "battle-hywel-and-cynan-at-cardigan.html", "battle-cardigan-and-cilgerran-taken.html", "battle-william-marshal-retakes-cardigan-and-carmarthen.html", "person-yr-arglwydd-rhys.html"])
 add("Q5049668", "welsh", "Seisyll ap Dyfnwal, lord of Gwent Uwch Coed", "Seisyll ap Dyfnwal, arglwydd Gwent Uwch Coed", "12th century",
     "The moated court of Seisyll ap Dyfnwal near Llanofer. Seisyll and his followers were murdered by William de Braose at Abergavenny at Christmas 1175, and Gwent remembered them.",
     "Llys ffosog Seisyll ap Dyfnwal ger Llanofer. Llofruddiwyd Seisyll a’i ddilynwyr gan William de Braose yn y Fenni adeg Nadolig 1175, a chofiodd Gwent amdanynt.")
@@ -225,7 +225,7 @@ add("Q3398574", "welsh", "Maredudd ab Ieuan ap Robert", "Maredudd ab Ieuan ap Ro
 add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Earl of Pembroke", "Syr William ap Thomas a’i fab William Herbert, Iarll Penfro", "from 1435",
     "A palace-castle raised by Welsh lords. William ap Thomas was the Blue Knight of Gwent; his son was the first Welshman made an earl, and young Harri Tudur grew up here.",
     "Castell-palas a godwyd gan arglwyddi o Gymry. William ap Thomas oedd y Marchog Glas o Went; ei fab oedd y Cymro cyntaf i’w wneud yn iarll, a magwyd Harri Tudur ifanc yma.",
-    ["place-rhaglan.html", "person-harri-tudur.html"])
+    ["place-rhaglan.html", "person-william-ap-thomas.html", "person-william-herbert.html", "person-henry-somerset-worcester.html", "battle-the-siege-of-raglan.html", "person-harri-tudur.html"])
 add("Q7838880", "welsh", "Sir Roger Vaughan", "Syr Roger Vaughan", "15th century",
     "A Welsh gentleman’s courtyard house beside the older castle. The Vaughans of Tretower were patrons of the Welsh poets.",
     "Tŷ cwrt bonheddwr o Gymro wrth ymyl yr hen gastell. Roedd Fychaniaid Tretŵr yn noddwyr i feirdd Cymru.")
@@ -250,14 +250,14 @@ add("Q756815", "crown", "Edward I, with Master James of St George", "Edward I, g
 add("Q1585938", "crown", "Edward I", "Edward I", "1277–1282",
     "The river Clwyd was straightened to bring ships to its walls. The Statute of Rhuddlan of 1284 was sealed here.",
     "Sythwyd afon Clwyd i ddod â llongau at ei muriau. Seliwyd Statud Rhuddlan 1284 yma.",
-    ["place-rhuddlan.html"])
+    ["place-rhuddlan.html", "battle-morfa-rhuddlan.html", "battle-harolds-war-on-gruffudd-ap-llywelyn.html", "battle-the-siege-of-rhuddlan.html", "event-statute-of-rhuddlan.html"])
 add("Q1428846", "crown", "Edward I", "Edward I", "from 1277",
     "The first of Edward’s castles in Wales, a day’s march from Chester, with a great tower standing apart from the rest.",
     "Y cyntaf o gestyll Edward yng Nghymru, daith diwrnod o Gaer, gyda thŵr mawr yn sefyll ar wahân i’r gweddill.")
 add("Q319745", "crown", "Edward I", "Edward I", "from 1277",
-    "Owain Glyndŵr took it in 1404 and held it until 1408. In the Civil War it housed a royal mint for Welsh silver.",
-    "Cipiodd Owain Glyndŵr ef yn 1404 a’i ddal tan 1408. Yn y Rhyfel Cartref roedd bathdy brenhinol yma ar gyfer arian Cymru.",
-    ["person-owain-glyndwr.html"])
+    "The Welsh took it in 1282, and Owain Glyndŵr held it from 1404 until 1408. From 1637 to 1642 it housed a royal mint for Welsh silver.",
+    "Cipiodd y Cymry ef yn 1282, a daliodd Owain Glyndŵr ef o 1404 tan 1408. O 1637 hyd 1642 roedd bathdy brenhinol yma ar gyfer arian Cymru.",
+    ["place-aberystwyth-castle.html", "battle-aberystwyth-and-the-castles-of-the-south.html", "battle-aberystwyth-and-harlech-retaken.html", "battle-owain-takes-harlech-and-aberystwyth.html", "event-the-kings-mint-at-aberystwyth.html", "person-owain-glyndwr.html"])
 add("Q4986692", "crown", "Edward I, on an earlier Norman motte", "Edward I, ar fwnt Normanaidd cynharach", "1277",
     "Only the great earthworks remain. Llywelyn ap Gruffudd fell at Cilmeri, three miles away, on 11 December 1282.",
     "Dim ond y gwrthgloddiau mawr sy’n aros. Syrthiodd Llywelyn ap Gruffudd yng Nghilmeri, dair milltir i ffwrdd, ar 11 Rhagfyr 1282.",
@@ -265,7 +265,7 @@ add("Q4986692", "crown", "Edward I, on an earlier Norman motte", "Edward I, ar f
 add("Q3400816", "crown", "Henry III", "Harri III", "from 1223",
     "In the Treaty of Montgomery, 1267, Henry III recognised Llywelyn ap Gruffudd as Prince of Wales; Llywelyn did homage at the ford of Rhyd Chwima below.",
     "Yng Nghytundeb Trefaldwyn, 1267, cydnabu Harri III Lywelyn ap Gruffudd yn Dywysog Cymru; talodd Llywelyn wrogaeth wrth ryd Rhyd Chwima islaw.",
-    ["person-llywelyn-ap-gruffudd.html"])
+    ["place-montgomery-castle.html", "event-treaty-of-montgomery.html", "battle-montgomery.html", "battle-montgomery-castle-taken.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q18019468", "crown", "Henry III", "Harri III", "1241",
     "Built on a limestone crag to hold Tegeingl. Llywelyn ap Gruffudd took it and pulled it down in 1263.",
     "Fe’i codwyd ar graig galchfaen i ddal Tegeingl. Cipiodd Llywelyn ap Gruffudd ef a’i dynnu i lawr yn 1263.",
@@ -359,7 +359,8 @@ add("Q7859519", "norman", "Robert of Rhuddlan", "Robert o Ruddlan", "1073",
     ["person-gruffudd-ap-llywelyn.html"])
 add("Q1186885", "norman", "Henry de Lacy, Earl of Lincoln", "Henry de Lacy, Iarll Lincoln", "from 1282",
     "Built over the court of Dafydd ap Gruffudd, with a triple-towered gatehouse.",
-    "Fe’i codwyd dros lys Dafydd ap Gruffudd, gyda phorthdy tri thŵr.")
+    "Fe’i codwyd dros lys Dafydd ap Gruffudd, gyda phorthdy tri thŵr.",
+    ["place-denbigh-castle.html", "battle-denbigh-green.html", "person-humphrey-llwyd.html", "person-dafydd-ap-gruffudd.html"])
 add("Q3403676", "norman", "Begun by Dafydd ap Gruffudd; finished by Reginald de Grey", "Dechreuwyd gan Ddafydd ap Gruffudd; fe’i gorffennwyd gan Reginald de Grey", "from 1277",
     "Owain Glyndŵr’s rising began with an attack on Ruthin in September 1400.",
     "Dechreuodd gwrthryfel Owain Glyndŵr gydag ymosodiad ar Ruthun ym Medi 1400.",

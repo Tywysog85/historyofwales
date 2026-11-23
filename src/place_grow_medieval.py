@@ -33,30 +33,6 @@ CITES["pg-caerphilly-wiki"] = wp("Caerphilly", "Caerphilly",
     "Caerffili means ‘the fort of Ffili’; tradition says St Ffili, son of St Cenydd, built a fort here; the Romans built a fort about AD 75, and a 1963 excavation showed it was held until the middle of the 2nd century; Gruffydd ap Rhys was the last Welsh lord of the cantref of Senghenydd before it fell to Gilbert de Clare; in 1583 Thomas Lewis leased the castle and took stone from it to build his manor, the Van; the Lewis family, who claimed descent from Ifor Bach, left the Van in the mid-18th century after buying St Fagans Castle; the town, at the southern end of the Rhymney valley 7 miles north of Cardiff, beyond Caerphilly Mountain, had 41,402 people in 2011; it gave its name to Caerphilly cheese; the Big Cheese festival has been held around the castle every summer since 1998; the National Eisteddfod came here in 1950; Tommy Cooper grew up in the town and has a statue in the Twyn; the castle has been a filming location for Merlin and Doctor Who.",
     "Ystyr Caerffili yw ‘caer Ffili’; yn ôl traddodiad cododd Sant Ffili, mab Sant Cenydd, gaer yma; cododd y Rhufeiniaid gaer tua 75 OC, a dangosodd cloddiad 1963 iddi gael ei dal hyd ganol yr 2il ganrif; Gruffudd ap Rhys oedd arglwydd Cymreig olaf cantref Senghennydd cyn iddo syrthio i Gilbert de Clare; yn 1583 cymerodd Thomas Lewis y castell ar brydles a chymryd cerrig ohono i godi ei faenordy, y Fan; gadawodd teulu Lewis, a hawliai ddisgyn o Ifor Bach, y Fan ganol y 18fed ganrif wedi prynu Castell Sain Ffagan; roedd 41,402 o bobl yn y dref, ar ben deheuol cwm Rhymni 7 milltir i’r gogledd o Gaerdydd, dros Fynydd Caerffili, yn 2011; rhoddodd ei henw i gaws Caerffili; cynhelir gŵyl y Caws Mawr o gwmpas y castell bob haf ers 1998; daeth yr Eisteddfod Genedlaethol yma yn 1950; magwyd Tommy Cooper yn y dref ac mae cerflun ohono yn y Twyn; bu’r castell yn lleoliad ffilmio i Merlin a Doctor Who.")
 
-GROW["cardigan"] = dict(en=[
-    "## Ceredig’s land",
-    "Cardigan takes its English name from Ceredigion, the land that Ceredig ap Cunedda is said to have carved out for himself, whose borders the old county of Cardigan kept. Its Welsh name, Aberteifi, the mouth of the Teifi, is the name the chronicle gives the castle the Lord Rhys built here.[[cite:g72-lloyd-ceredigion,g02-brut-cardigan]]",
-    "## A great port",
-    "Cardigan was a seaport from the first. In the eighteenth and nineteenth centuries the port of Cardigan had charge of Newport, Fishguard, Aberaeron, Aberporth and New Quay as well, with 291 registered vessels between them in 1833, and shipbuilding was an important trade.[[cite:g02-dat-cardigan]]",
-    "## Shire Hall, gaol and Guildhall",
-    "In 1764 the Shire Hall was founded at the south end of the High Street for the assize courts, which were held there until 1889, with a corn market on its lower floor; its clock face bears the date 1844.[[cite:g72-cadw-cardiganshirehall]]",
-    "## A town of eisteddfodau",
-    "Cardigan has kept faith with the Lord Rhys, who in 1176 held a great festival at his castle here, with contests for poets and musicians and two chairs for the victors. The National Eisteddfod came to the town in 1976, eight hundred years after his festival, and there the adjudicators favoured Dic Jones’s awdl ‘Gwanwyn’.[[cite:g02-brut-cardigan,g02-dwb-dicjones]]",
-    "## The castle reborn",
-    "Early in the nineteenth century Castle Green House was built within the walls, taking in the largest of the castle’s towers. Ceredigion County Council bought the site in 2003, and after a long campaign and a £12 million restoration the castle opened to the public on 15 April 2015.[[cite:lp-cardigan-coflein,g02-bbc-cardigancastle,g02-cardigancastle-history]]",
-], cy=[
-    "## Tir Ceredig",
-    "Mae Aberteifi yn cael ei henw Saesneg o Geredigion, y tir y dywedir i Geredig ap Cunedda ei gerfio iddo’i hun, ac y cadwodd hen sir Aberteifi ei ffiniau. Ei henw Cymraeg, Aberteifi, aber afon Teifi, yw’r enw a rydd y cronicl i’r castell a gododd yr Arglwydd Rhys yma.[[cite:g72-lloyd-ceredigion,g02-brut-cardigan]]",
-    "## Porthladd mawr",
-    "Roedd Aberteifi’n borthladd o’r dechrau. Yn y ddeunawfed a’r bedwaredd ganrif ar bymtheg roedd porthladd Aberteifi’n gyfrifol hefyd am Drefdraeth, Abergwaun, Aberaeron, Aberporth a Cheinewydd, gyda 291 o longau cofrestredig rhyngddynt yn 1833, ac roedd adeiladu llongau’n grefft bwysig.[[cite:g02-dat-cardigan]]",
-    "## Neuadd y Sir, carchar a Neuadd y Dref",
-    "Yn 1764 sefydlwyd Neuadd y Sir ym mhen deheuol y Stryd Fawr i’r brawdlysoedd, a gynhaliwyd yno hyd 1889, â marchnad ŷd ar ei llawr isaf; mae wyneb ei chloc yn dwyn y dyddiad 1844.[[cite:g72-cadw-cardiganshirehall]]",
-    "## Tref yr eisteddfodau",
-    "Mae Aberteifi wedi cadw’n ffyddlon i’r Arglwydd Rhys, a gynhaliodd ŵyl fawr yn ei gastell yma yn 1176, gyda chystadlaethau i feirdd a cherddorion a dwy gadair i’r buddugwyr. Daeth yr Eisteddfod Genedlaethol i’r dref yn 1976, wyth can mlynedd wedi ei ŵyl ef, ac yno ffafriodd y beirniaid awdl ‘Gwanwyn’ Dic Jones.[[cite:g02-brut-cardigan,g02-dwb-dicjones]]",
-    "## Y castell yn cael bywyd newydd",
-    "Ddechrau’r bedwaredd ganrif ar bymtheg codwyd Castle Green House o fewn y muriau, gan gynnwys y mwyaf o dyrau’r castell. Prynodd Cyngor Sir Ceredigion y safle yn 2003, ac wedi ymgyrch hir ac adferiad gwerth £12 miliwn agorodd y castell i’r cyhoedd ar 15 Ebrill 2015.[[cite:lp-cardigan-coflein,g02-bbc-cardigancastle,g02-cardigancastle-history]]",
-])
-
 GROW["cilmeri"] = dict(en=[
     "## Prince of Wales by treaty",
     "Llywelyn was a grandson of Llywelyn Fawr, a son of Gruffudd and of Senena. In 1257 the Welsh defeated an English army at Coed Llathen and Cymerau, and in 1258 the other princes did homage to him and he took the title Prince of Wales. By the Treaty of Montgomery in 1267 Henry III recognised him as Prince of Wales; in return Llywelyn agreed to pay the Crown 25,000 marks in yearly instalments.[[cite:g05-dwb-llew2,g07-coflein-llathen,g07-lloyd-montgomery,g72-lloyd-montgomery]]",

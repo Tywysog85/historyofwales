@@ -77,49 +77,6 @@ LONG["abermenai1144"] = dict(
 )
 
 # ---------------------------------------------------------------- Cardigan, 1145
-LONG["cardigan1145"] = dict(
-    people=["hywel-ab-owain", "owain-gwynedd"],
-    refs=REFS,
-    en=[
-        "In 1145 two young sons of Owain Gwynedd, Hywel and Cynan, led the men of Gwynedd south against Cardigan, the castle at the mouth of the Teifi that was still in Norman hands. The Brut says that after ‘a most severe battle’ they won the day, and came home with great spoil.[[cite:ch1-brut-cardigan,pm-hywel-dwb]]",
-        "## Ceredigion and Gwynedd",
-        "Ceredigion had been in Norman hands for most of the years since 1093, when the French came into Dyfed and Ceredigion and fortified castles there.[[cite:bt5-brut-1093]] In 1136 Owain Gwynedd and his brother Cadwaladr won it back. They took the five northern castles and beat the foreign settlers at Crug Mawr, near Cardigan. The town of Cardigan was sacked, but the castle, which could be supplied by sea, held out.[[cite:g04-dwb-cadwaladr]]",
-        "So the land was Welsh again, but its chief castle was not. In 1139 Owain gave the south of Ceredigion to his son Hywel, and the castle by the Teifi stood in the middle of Hywel’s share.[[cite:pm-hywel-dwb]]",
-        "## Two brothers",
-        "Hywel was the son of Owain Gwynedd by Pyfog, an Irishwoman. He is remembered most as a poet, the finest lyric poet of his day, free of the rules of the court poets. He sang of love and of the beauty of his own Gwynedd, and eight of his poems survive.[[cite:pm-hywel-dwb]] Cynan was his half-brother, one of the many sons of Owain Gwynedd.[[cite:pm-hywel-dwb,g04-dwb-owaingwynedd]]",
-        "The year before, Hywel had driven his uncle Cadwaladr out of Ceredigion, and in 1144 the two were reconciled. With the north of the country quiet, the brothers could turn to the south.[[cite:pm-hywel-dwb]]",
-        "## The battle at Cardigan",
-        "The chronicle tells it in a few strong words.",
-        "> And then, Howel, son of Owain, and his brother, Cynan, ravaged Aberteivi; and after there had been a most severe battle, and they had obtained the victory, they returned back, with an immense booty. | Brut y Tywysogion, the year 1144, translated by John Williams ab Ithel",
-        "The Welsh of the Red Book calls it ‘brwydyr arwdost’, a rough and bitter battle.[[cite:ch1-brut-cardigan]] The Dictionary of Welsh Biography says the brothers tried to storm the castle itself.[[cite:pm-hywel-dwb]] The walls held, as they had in 1136, but in the field around Cardigan the men of Gwynedd won.",
-        "## The Normans come back to Dyfed",
-        "The same year the Normans made a new push in the south-west. The chronicle goes on: Hugh de Mortimer seized Rhys ap Hywel and put him in prison, and Earl Gilbert, son of Gilbert, came into Dyfed, subdued the country and built the castle of Carmarthen and another castle in the land of the son of Uchdryd.[[cite:ch1-brut-cardigan]]",
-        "The answer came quickly. The next year Hywel rode south again, this time to join his cousin Cadell ap Gruffudd of Deheubarth, and together they took Carmarthen, Llansteffan and Wiston.[[cite:pm-hywel-dwb]]",
-        "## Cardigan won at last",
-        "Cardigan itself was won by the house of Deheubarth. In the great rising of 1164 and 1165 the Lord Rhys, Hywel’s cousin, took Ceredigion and Emlyn with the castles of Cardigan and Cilgerran, and held them for life. He rebuilt Cardigan in the new style, and in 1176 held there the gathering of poets and musicians that is remembered as the first eisteddfod.[[cite:g07-dwb-rhys]]",
-        "The fight of 1145 was one step on that road. Every year of war in those decades taught the castles by the Teifi that the Welsh would keep coming back.",
-    ],
-    cy=[
-        "Yn 1145 arweiniodd dau o feibion ifanc Owain Gwynedd, Hywel a Chynan, wŷr Gwynedd tua’r de yn erbyn Aberteifi, y castell wrth aber Teifi a oedd yn nwylo’r Normaniaid o hyd. Dywed y Brut iddynt gael y fuddugoliaeth wedi ‘brwydyr arwdost’, a dod adref ag ysbail fawr.[[cite:ch1-brut-cardigan,pm-hywel-dwb]]",
-        "## Ceredigion a Gwynedd",
-        "Bu Ceredigion yn nwylo’r Normaniaid am y rhan fwyaf o’r blynyddoedd ers 1093, pan ddaeth y Ffrancod i Ddyfed a Cheredigion a chadarnhau cestyll yno.[[cite:bt5-brut-1093]] Yn 1136 enillodd Owain Gwynedd a’i frawd Cadwaladr hi’n ôl. Cipiasant y pum castell gogleddol a threchu’r gwladychwyr estron yng Nghrug Mawr, ger Aberteifi. Ysbeiliwyd tref Aberteifi, ond daliodd y castell, y gellid dod â chyflenwad iddo dros y môr.[[cite:g04-dwb-cadwaladr]]",
-        "Felly roedd y wlad yn Gymreig eto, ond nid ei phrif gastell. Yn 1139 rhoddodd Owain dde Ceredigion i’w fab Hywel, a safai’r castell ar lan Teifi yng nghanol cyfran Hywel.[[cite:pm-hywel-dwb]]",
-        "## Dau frawd",
-        "Roedd Hywel yn fab i Owain Gwynedd o Byfog, Gwyddeles. Fel bardd y’i cofir fwyaf, bardd telynegol gorau ei ddydd, yn rhydd o reolau beirdd y llys. Canodd am serch ac am harddwch ei Wynedd ei hun, ac mae wyth o’i gerddi wedi goroesi.[[cite:pm-hywel-dwb]] Hanner brawd iddo oedd Cynan, un o feibion niferus Owain Gwynedd.[[cite:pm-hywel-dwb,g04-dwb-owaingwynedd]]",
-        "Y flwyddyn cynt roedd Hywel wedi gyrru ei ewythr Cadwaladr allan o Geredigion, ac yn 1144 cymododd y ddau. Â gogledd y wlad yn dawel, gallai’r brodyr droi tua’r de.[[cite:pm-hywel-dwb]]",
-        "## Y frwydr yn Aberteifi",
-        "Mae’r cronicl yn ei hadrodd mewn ychydig eiriau cryfion.",
-        "> Ac yna y diffeithawd Howel uab Owein a Chynan y vrawt Aberteiui. A gwedy bot brwydyr arwdost, a chael o nadunt y vudugolyaeth yd ymchoelassant drachefynn a diruawr anreith gantunt. | Brut y Tywysogion, Llyfr Coch Hergest, y flwyddyn 1144",
-        "Brwydr arw a thost oedd hi felly.[[cite:ch1-brut-cardigan]] Dywed y Bywgraffiadur Cymreig i’r brodyr geisio ymosod ar y castell ei hun.[[cite:pm-hywel-dwb]] Daliodd y muriau, fel y gwnaethant yn 1136, ond yn y maes o amgylch Aberteifi gwŷr Gwynedd a orfu.",
-        "## Y Normaniaid yn dychwelyd i Ddyfed",
-        "Yr un flwyddyn gwthiodd y Normaniaid eto yn y de-orllewin. Mae’r cronicl yn mynd yn ei flaen: daliodd Hugh de Mortimer Rys ap Hywel a’i garcharu, a daeth Gilbert iarll, mab Gilbert arall, i Ddyfed, darostwng y wlad ac adeiladu castell Caerfyrddin a chastell arall ym Mab Uchdryd.[[cite:ch1-brut-cardigan]]",
-        "Daeth yr ateb yn fuan. Y flwyddyn ganlynol aeth Hywel tua’r de eto, y tro hwn i ymuno â’i gefnder Cadell ap Gruffudd o Ddeheubarth, a gyda’i gilydd cipiasant Gaerfyrddin, Llansteffan a Chas-wis.[[cite:pm-hywel-dwb]]",
-        "## Ennill Aberteifi o’r diwedd",
-        "Teulu Deheubarth a enillodd Aberteifi ei hun. Yng ngwrthryfel mawr 1164 a 1165 cipiodd yr Arglwydd Rhys, cefnder Hywel, Geredigion ac Emlyn gyda chestyll Aberteifi a Chilgerran, a’u dal am ei oes. Ailadeiladodd Aberteifi yn y dull newydd, ac yn 1176 cynhaliodd yno’r cynulliad o feirdd a cherddorion a gofir fel yr eisteddfod gyntaf.[[cite:g07-dwb-rhys]]",
-        "Un cam ar y ffordd honno oedd ymladd 1145. Dysgodd pob blwyddyn o ryfel yn y degawdau hynny i’r cestyll ar lan Teifi y byddai’r Cymry yn dal i ddod yn ôl.",
-    ],
-)
-
 # ---------------------------------------------------------------- Dinweiler and Carmarthen, 1146
 LONG["carmarthen1146"] = dict(
     people=["hywel-ab-owain", "yr-arglwydd-rhys", "gruffudd-ap-rhys"],

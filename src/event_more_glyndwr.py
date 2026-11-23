@@ -28,42 +28,6 @@ CITES["k5-palace-wiki"] = wp("St Davids Bishop’s Palace", "St_Davids_Bishop%27
     "Llys yr Esgob, Tyddewi; the site goes back to the 6th century; the monastery was raided at least ten times by Norse raiders over four centuries; William the Conqueror is said to have come as a pilgrim in 1081; the work of a series of ‘builder bishops’; Edward I came on pilgrimage in 1284, and Bishop Thomas Bek (1280–1293) built the chapel in the south-west corner, the hall, the private rooms and the gate; Bishop Richard Milbourne sought a licence to pull down some buildings in 1616, and by 1678 the palace was thought beyond repair; Ralph A. Griffiths calls the cathedral and palace ‘one of the most significant sites in the history of Christianity in the British Isles, and one of the earliest’, and a place ‘where Welsh Christianity and nationalism are entwined’; the gate into the cathedral close, Porth-y-Tŵr, dates from about 1300 and stands whole; the restoration of 2003 to October 2009 was shortlisted for a Europa Nostra award; J. M. W. Turner drew it twice in his South Wales Sketchbook of 1795, now part of the Turner Bequest at the Tate; Grade I listed, an open-air theatre, more than 300,000 visitors a year.",
     "Llys yr Esgob, Tyddewi; mae’r safle’n mynd yn ôl i’r 6g; ysbeiliwyd y fynachlog o leiaf ddeg gwaith gan ysbeilwyr Llychlynnaidd dros bedair canrif; dywedir i Wiliam Goncwerwr ddod yno’n bererin yn 1081; gwaith cyfres o ‘esgobion adeiladwyr’; daeth Edward I ar bererindod yn 1284, a chododd yr Esgob Thomas Bek (1280–1293) y capel yn y gornel dde-orllewinol, y neuadd, yr ystafelloedd preifat a’r porth; ceisiodd yr Esgob Richard Milbourne drwydded i ddymchwel rhai adeiladau yn 1616, ac erbyn 1678 tybid na ellid trwsio’r llys; dywed Ralph A. Griffiths fod yr eglwys gadeiriol a’r llys yn ‘un o’r safleoedd pwysicaf yn hanes Cristnogaeth yn Ynysoedd Prydain, ac un o’r cynharaf’, ac yn fan ‘lle mae Cristnogaeth a chenedlaetholdeb Cymru wedi’u plethu’; mae porth y clos, Porth-y-Tŵr, o tua 1300 ac yn gyfan; rhoddwyd yr adfer rhwng 2003 a Hydref 2009 ar restr fer gwobr Europa Nostra; tynnodd J. M. W. Turner ddau lun ohono yn ei South Wales Sketchbook yn 1795, sydd bellach yn rhan o Gymynrodd Turner yn y Tate; Gradd I, theatr awyr agored, dros 300,000 o ymwelwyr y flwyddyn.")
 
-ADD["Statute of Rhuddlan"] = dict(en=[
-    "## An ordinance of the king",
-    "The Statute of Rhuddlan was also called the Statute of Wales, Statutum Walliae. It was not an act of Parliament but the king’s own charter ‘to all his subjects of his land of Snowdon’, made after the laws and customs of Wales had been ‘diligently heard and fully understood’ before him and his nobles.[[cite:g19-bowen-statute]]",
-    "## New lordships",
-    "After the conquest Edward made new lordships of the March in the north-east (Clwyd). He gave Chirkland to Roger Mortimer, and at Holt on the Dee a new castle was raised as the centre of another new lordship.[[cite:lp-chirk-coflein,g19-coflein-dinasbran]] In Powys, Gruffudd ap Gwenwynwyn was given back his lands.[[cite:g19-coflein-powis]]",
-    "## An exchequer at Caernarfon",
-    "Anglesey, Caernarfon and Merioneth were made shires under the Justice of Snowdon, whose seat was at Caernarfon, with courts of chancery and exchequer for North Wales. Flint, made from the cantref of Tegeingl, Maelor Saesneg and Hope, was to answer to the Justice of Chester.[[cite:g19-bowen-statute]]",
-    "## The south and the March",
-    "In the south the shires of Cardigan and Carmarthen were put under the Justice of West Wales, with his chancery and exchequer at Carmarthen. Sheriffs, coroners and bailiffs of the commotes were brought in to keep the law, and each sheriff held a county court every month.[[cite:g19-bowen-statute]]",
-    "## The commotes go on",
-    "Twice a year the sheriff held his tourn in every commote, and the freeholders of the commote came before him. The commote was chosen, Ivor Bowen wrote, because it was the most ancient division of Welsh land, named already in the laws of Hywel Dda.[[cite:g19-bowen-statute]]",
-    "## Welsh ways in the courts",
-    "Some Welsh ways were kept. Land was still shared equally among the sons, as it had been beyond memory, and personal actions were tried by the Welsh laws, as the people were used to. In a case of debt, if the other side failed to come to three county courts, judgment could be had without them. Daughters could now inherit their father’s land if there was no son, and a widow had a third of her husband’s lands.[[cite:g19-bowen-statute]]",
-    "## The Parliament House",
-    "Parliament House stands at the corner of Parliament Street and High Street in Rhuddlan. A stone in its gable names it as ‘the remains of the building where Edward I held his parliament A.D. 1283, in which was passed the Statute of Rhuddlan’, and the old wall keeps a blocked thirteenth-century doorway, probably brought from the castle.[[cite:g19-cadw-parliamenthouse]]",
-    "## Laid to rest in 1887",
-    "Long after the Acts of the 1530s had taken its place, the Statute was formally repealed by the Statute Law Revision Act of 1887.[[cite:g19-bowen-statute,g19-slra-1887]] The castle where it was proclaimed stands by the Clwyd, and Edward had the river diverted for more than two miles so that ships could reach it by a deep-water channel.[[cite:g19-cadw-rhuddlan-2017]]",
-], cy=[
-    "## Ordinhad y brenin",
-    "Gelwid Statud Rhuddlan hefyd yn Statud Cymru, Statutum Walliae. Nid deddf Seneddol mohoni ond siarter y brenin ei hun ‘i’w holl ddeiliaid yn ei dir yn Eryri’, a wnaed wedi i gyfreithiau ac arferion Cymru gael eu ‘clywed yn ddyfal a’u deall yn llawn’ ger ei fron ef a’i bendefigion.[[cite:g19-bowen-statute]]",
-    "## Arglwyddiaethau newydd",
-    "Wedi’r goncwest gwnaeth Edward arglwyddiaethau newydd yn y Mers yn y gogledd-ddwyrain (Clwyd). Rhoddodd y Waun i Roger Mortimer, ac yn Holt ar afon Dyfrdwy codwyd castell newydd yn ganolfan arglwyddiaeth newydd arall.[[cite:lp-chirk-coflein,g19-coflein-dinasbran]] Ym Mhowys, cafodd Gruffudd ap Gwenwynwyn ei diroedd yn ôl.[[cite:g19-coflein-powis]]",
-    "## Siecr yng Nghaernarfon",
-    "Gwnaed Môn, Caernarfon a Meirionnydd yn siroedd dan Ustus Eryri, a’i sedd yng Nghaernarfon, gyda llysoedd siawnsri a siecr i Ogledd Cymru. Roedd y Fflint, a wnaed o gantref Tegeingl, Maelor Saesneg a’r Hob, i ateb i Ustus Caer.[[cite:g19-bowen-statute]]",
-    "## Y de a’r Mers",
-    "Yn y de rhoddwyd siroedd Aberteifi a Chaerfyrddin dan Ustus Gorllewin Cymru, a’i siawnsri a’i siecr yng Nghaerfyrddin. Daeth siryfion, crwneriaid a beilïaid y cymydau i gadw’r gyfraith, a chynhaliai pob siryf lys sir bob mis.[[cite:g19-bowen-statute]]",
-    "## Y cymydau’n parhau",
-    "Ddwywaith y flwyddyn cynhaliai’r siryf ei dwrn ym mhob cwmwd, a deuai rhydd-ddeiliaid y cwmwd ger ei fron. Dewiswyd y cwmwd, meddai Ivor Bowen, am mai ef oedd rhaniad hynaf tir Cymru, a enwir eisoes yng nghyfreithiau Hywel Dda.[[cite:g19-bowen-statute]]",
-    "## Ffyrdd Cymreig yn y llysoedd",
-    "Cadwyd rhai o ffyrdd Cymru. Rhennid y tir yn gyfartal rhwng y meibion o hyd, fel er cyn cof, a bernid achosion personol yn ôl cyfraith Cymru, fel yr arferai’r bobl. Mewn achos o ddyled, os methai’r ochr arall â dod i dri llys sir, gellid cael dyfarniad hebddynt. Gallai merched bellach etifeddu tir eu tad os nad oedd mab, a châi gweddw draean tiroedd ei gŵr.[[cite:g19-bowen-statute]]",
-    "## Tŷ’r Senedd",
-    "Saif Tŷ’r Senedd ar gornel Stryd y Senedd a’r Stryd Fawr yn Rhuddlan. Mae carreg yn ei dalcen yn ei enwi’n ‘weddillion yr adeilad lle cynhaliodd Edward I ei senedd yn 1283, lle pasiwyd Statud Rhuddlan’, ac mae’r hen fur yn cadw drws o’r drydedd ganrif ar ddeg, wedi’i gau, a ddaeth o’r castell yn ôl pob tebyg.[[cite:g19-cadw-parliamenthouse]]",
-    "## Ei ddiddymu yn 1887",
-    "Ymhell wedi i Ddeddfau’r 1530au gymryd ei lle, diddymwyd y Statud yn ffurfiol gan Ddeddf Diwygio Cyfraith Statud 1887.[[cite:g19-bowen-statute,g19-slra-1887]] Saif y castell lle y’i cyhoeddwyd wrth afon Clwyd, a pharodd Edward ddargyfeirio’r afon am fwy na dwy filltir fel y gallai llongau ei gyrraedd ar hyd sianel ddofn.[[cite:g19-cadw-rhuddlan-2017]]",
-])
-
 ADD["Madog ap Llywelyn’s revolt"] = dict(en=[
     "## His father’s son",
     "Madog was the son of Llywelyn ap Maredudd, the last lord of Meirionnydd, who died in 1263. After 1282 Madog came home to Wales and was given lands in Anglesey.[[cite:pg-madog-dwb]]",
