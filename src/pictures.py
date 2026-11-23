@@ -882,6 +882,11 @@ EXTRA[_WDICTP.TOP] = _WDICTP.TOP_CREDIT
 PAGE["story-welsh-dictionaries.html"] = "c:" + _WDICTP.TOP + "@50% 50%"
 for _fig in _WDICTP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import glyndwrwar as _GWARP  # Glyndŵr’s War of Independence and the Pennal Letter: pictures already on the event pages
+PAGE["story-glyndwr-war.html"] = "g:person-owain-glyndwr"
+PAGE["story-pennal-letter.html"] = "c:" + _GWARP.FIGS["copy"][0] + "@50% 35%"
+for _fig in _GWARP.FIGS.values():
+    EXTRA.setdefault(_fig[0], (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5]))
 import readers as _RDRP
 EXTRA[_RDRP.TOP] = _RDRP.TOP_CREDIT
 PAGE["story-nation-of-readers.html"] = "c:" + _RDRP.TOP + "@50% 50%"

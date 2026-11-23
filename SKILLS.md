@@ -154,6 +154,9 @@ YouTube now answers from the cloud: `pip install --user yt-dlp`, then `yt-dlp --
 ### Mending broken outside links (23 November 2026)
 Add the address to `src/linkfix.py`: MOVED (new page, or a web.archive.org copy; find one with `https://archive.org/wayback/available?url=...`), GONE (link taken off, source words kept). The build applies it to every page. Welsh Dictionary of Welsh Biography ids differ from English (s2- → c4-, s1- → c3-, s- → c1-): try c/c1–c15 prefixes on bywgraffiadur.cymru and add to DWB_CY. "No such website" can be the PC's name look-up hiccuping: test from the cloud before changing; the checker now asks twice.
 
+### Two long reads in one file, and the Pennal Letter's full text (23 November 2026)
+`src/glyndwrwar.py` holds two long reads as `STORIES` (like `civilwar.py`), with words in `_en.py`/`_cy.py` and its own CITES and REFS. A long read that lists event names in `events` is linked from those event pages automatically. The whole Pennal Letter, English and Welsh (translation of 1910), is on Canolfan Owain Glyndŵr's old site via `https://web.archive.org/web/2020/http://www.canolfanglyndwr.org/pennal-2.php` (add `?lang=cy&` for Welsh). Bradley's 1901 life of Owain is on archive.org as `owenglyndwrlasts00brad` (djvu.txt download works when Gutenberg is down).
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.

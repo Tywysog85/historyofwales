@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Owain Glyndŵr’s War of Independence, and the Pennal Letter", "Rhyfel Annibyniaeth Owain Glyndŵr, a Llythyr Pennal",
+     "Two new long reads: the whole story of Owain’s war from Glyndyfrdwy to the prince in the mountains, with the parliaments, the French alliance and the Tripartite Indenture, and the Pennal Letter of 1406 article by article, with its archbishop at St Davids, its Welsh-speaking clergy and its two universities.",
+     "Dwy erthygl newydd: holl hanes rhyfel Owain o Lyndyfrdwy hyd at y tywysog yn y mynyddoedd, gyda’r seneddau, y cynghrair â Ffrainc a’r Cytundeb Tridarn, a Llythyr Pennal 1406 fesul erthygl, gyda’i archesgob yn Nhyddewi, ei glerigwyr Cymraeg a’i ddwy brifysgol.",
+     "story-glyndwr-war.html"),
     ("2026-11-23", "A nation of readers: how the Welsh Bible taught Wales to read", "Cenedl o ddarllenwyr: sut y dysgodd y Beibl Cymraeg Gymru i ddarllen",
      "A new long read: from William Morgan’s Bible of 1588 and the little Bible of 1630 to Griffith Jones’s circulating schools, Madam Bevan, Thomas Charles, the Sunday schools and Mary Jones, the story of how the Welsh became one of the most literate peoples in Europe.",
      "Erthygl newydd: o Feibl William Morgan yn 1588 a’r Beibl Bach yn 1630 i ysgolion cylchynol Griffith Jones, Madam Bevan, Thomas Charles, yr ysgolion Sul a Mary Jones, hanes sut y daeth y Cymry yn un o bobloedd mwyaf llythrennog Ewrop.",

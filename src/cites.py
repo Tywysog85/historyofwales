@@ -1129,6 +1129,8 @@ from dictionaries import CITES as _WDICTC  # noqa: E402  (The great Welsh dictio
 S.update(_WDICTC)
 from readers import CITES as _RDRC  # noqa: E402  (A nation of readers: the Welsh Bible and literacy, src/readers.py)
 S.update(_RDRC)
+from glyndwrwar import CITES as _GWARC  # noqa: E402  (Glyndŵr’s War of Independence and the Pennal Letter, src/glyndwrwar.py)
+S.update(_GWARC)
 from hillforts import CITES as _HFC  # noqa: E402  (The hill forts of Wales, src/hillforts.py)
 S.update(_HFC)
 from dustveil import CITES as _DUSTVC  # noqa: E402  (The dust veil and the Yellow Plague, src/dustveil.py)
