@@ -106,29 +106,6 @@ GROW["powis"] = dict(en=[
     "Yr enwau cynharaf ar y dref, mewn cofnodion o 1253–4, yw Capella de Trallu’g a’r Lladin Pola, ac ysgrifennodd Leland yr enw Welshpool gyntaf tua 1530. Efallai i dywysogion Powys wneud y fwrdeistref mor gynnar â’r 1240au, cofnodir marchnad yma yn 1252, a galwodd Leland hi’r farchnad orau ym Mhowys. Heddiw mae Rheilffordd Ysgafn fach y Trallwng a Llanfair yn cychwyn o Raven Square.[[cite:g02-cpat-welshpool,g02-wllr]]",
 ])
 
-GROW["kidwelly"] = dict(en=[
-    "## One of the oldest boroughs",
-    "The town of Cydweli stands on the Gwendraeth Fach, where the castle looks down on the tidal limit of its estuary. It was made a borough about 1115, one of the oldest in Wales, and by the end of the thirteenth century the inner town had its walls and gateways.[[cite:lp-kidwelly-coflein,g03-kidwelly-tc-history]]",
-    "## Gwenllian’s field",
-    "Gwenllian was a sister of Owain Gwynedd, and in 1136 she led her husband’s army while he was away in the north seeking help. The field of her battle, Maes Gwenllian, lies about two kilometres north-east of the castle, and her monument stands near the castle gatehouse.[[cite:pm-gwenllian-dwb,g04-cadw-kidwelly-more,g04-coflein-maesgwenllian]]",
-    "## Glyndŵr at the gate",
-    "On 13 August 1403, in Owain Glyndŵr’s rising, Henry Dwn and his son led an attack on the castle, but even Glyndŵr’s forces could not break through the great gatehouse that the Duchy of Lancaster had added. Below the castle stands St Mary’s, once the church of a Benedictine priory founded between 1107 and 1115, and listed as the largest parish church in south-west Wales (Dyfed), with a fine broach spire.[[cite:k5-ogs-1403,g70-cadw-kidwelly-visit,g03-coflein-kidwelly-church]]",
-    "## Tinplate",
-    "In 1737 a tinplate works was set up at Cydweli, the second earliest in the kingdom, and between 1766 and 1768 Thomas Kymer built a canal three miles long to carry coal from his pits to a dock near the town. Kymer’s old dock was restored in the 1980s with a short stretch of the canal.[[cite:g03-kidwelly-tc-history,g03-kidwelly-tc-quay]]",
-    "## The town today",
-    "The Gothic proportions of the Town Hall show the town’s prosperity in Victorian times. Ray Gravell was born in Cydweli in 1951, and he won 23 caps for Wales at rugby, two Grand Slams among them.[[cite:g03-kidwelly-tc-history,g03-bbc-gravell]]",
-], cy=[
-    "## Un o’r bwrdeistrefi hynaf",
-    "Saif tref Cydweli ar y Wendraeth Fach, lle mae’r castell yn edrych i lawr ar derfyn llanw ei haber. Fe’i gwnaed yn fwrdeistref tua 1115, un o’r hynaf yng Nghymru, ac erbyn diwedd y drydedd ganrif ar ddeg roedd gan y dref fewnol ei muriau a’i phyrth.[[cite:lp-kidwelly-coflein,g03-kidwelly-tc-history]]",
-    "## Maes Gwenllian",
-    "Roedd Gwenllian yn chwaer i Owain Gwynedd, ac yn 1136 arweiniodd fyddin ei gŵr tra oedd ef i ffwrdd yn y gogledd yn ceisio help. Mae maes ei brwydr, Maes Gwenllian, tua dau gilometr i’r gogledd-ddwyrain o’r castell, ac mae ei chofeb yn sefyll ger porthdy’r castell.[[cite:pm-gwenllian-dwb,g04-cadw-kidwelly-more,g04-coflein-maesgwenllian]]",
-    "## Glyndŵr wrth y porth",
-    "Ar 13 Awst 1403, yng ngwrthryfel Owain Glyndŵr, arweiniodd Henry Dwn a’i fab ymosodiad ar y castell, ond ni allai hyd yn oed luoedd Glyndŵr dorri drwy’r porthdy mawr a ychwanegodd Dugiaeth Caerhirfryn. Islaw’r castell saif Eglwys y Santes Fair, eglwys priordy Benedictaidd a sefydlwyd rhwng 1107 a 1115 gynt, a restrwyd fel yr eglwys blwyf fwyaf yn ne-orllewin Cymru (Dyfed), â meindwr broch hardd.[[cite:k5-ogs-1403,g70-cadw-kidwelly-visit,g03-coflein-kidwelly-church]]",
-    "## Tunplat",
-    "Yn 1737 sefydlwyd gwaith tunplat yng Nghydweli, yr ail gynharaf yn y deyrnas, a rhwng 1766 a 1768 cododd Thomas Kymer gamlas dair milltir o hyd i gludo glo o’i byllau i doc ger y dref. Adferwyd hen doc Kymer yn y 1980au gyda darn byr o’r gamlas.[[cite:g03-kidwelly-tc-history,g03-kidwelly-tc-quay]]",
-    "## Y dref heddiw",
-    "Mae cyfrannau Gothig Neuadd y Dref yn dangos llewyrch y dref yn oes Victoria. Ganed Ray Gravell yng Nghydweli yn 1951, ac enillodd 23 cap dros Gymru mewn rygbi, gyda dwy Gamp Lawn yn eu plith.[[cite:g03-kidwelly-tc-history,g03-bbc-gravell]]",
-])
 
 GROW["vallecrucis"] = dict(en=[
     "## Guto’r Glyn",

@@ -46,13 +46,6 @@ ADD["nest"] = dict(en=[
 CITES["pxm-gwl-ki"] = wp("Kidwelly Castle", "Kidwelly_Castle",
     "The castle overlooks the River Gwendraeth and the town of Kidwelly; in 1106 Roger, bishop of Salisbury, was made lord of the cantref of Kidwelly, and the castle was built soon after; the present stone castle was most likely begun in the 1270s; the great gatehouse was begun in 1388–89 and finally completed in 1422; it appears in Monty Python and the Holy Grail (1975), in the first scene after the titles; it was taken into state care in 1927 and is managed by Cadw.",
     "Mae’r castell yn edrych dros afon Gwendraeth a thref Cydweli; yn 1106 gwnaed Roger, esgob Caersallog, yn arglwydd cantref Cydweli, a chodwyd y castell yn fuan wedyn; dechreuwyd y castell carreg presennol yn y 1270au yn fwyaf tebyg; dechreuwyd y porthdy mawr yn 1388–89 a’i gwblhau o’r diwedd yn 1422; mae’n ymddangos yn Monty Python and the Holy Grail (1975), yn yr olygfa gyntaf wedi’r teitlau; daeth i ofal y wladwriaeth yn 1927 a Cadw sy’n ei reoli.")
-ADD["gwenllian"] = dict(en=[
-    "## Kidwelly Castle",
-    "The castle Gwenllian marched against rises above the river Gwendraeth at Kidwelly. Roger, bishop of Salisbury, founded it about 1106 as a ringwork of timber behind an earthen bank and ditch, and Maurice de Londres held it at the time of her rising in 1136. The stone castle within a castle that stands today was built in the 1270s, and its great gatehouse was finished in 1422. Cadw cares for it, and filmgoers know it from the very first scene of Monty Python and the Holy Grail.[[cite:g04-cadw-kidwelly,g70-cadw-kidwelly-visit]]",
-], cy=[
-    "## Castell Cydweli",
-    "Mae’r castell y gorymdeithiodd Gwenllian yn ei erbyn yn codi uwchben afon Gwendraeth yng Nghydweli. Sefydlodd Roger, esgob Caersallog, ef tua 1106 yn gastell cylchog o bren y tu ôl i glawdd pridd a ffos, a Maurice de Londres oedd yn ei ddal adeg ei gwrthryfel yn 1136. Codwyd y castell carreg sy’n sefyll heddiw, castell o fewn castell, yn y 1270au, a gorffennwyd ei borthdy mawr yn 1422. Cadw sy’n gofalu amdano, ac mae gwylwyr ffilm yn ei adnabod o olygfa gyntaf un Monty Python and the Holy Grail.[[cite:g04-cadw-kidwelly,g70-cadw-kidwelly-visit]]",
-])
 
 # ---------------------------------------------------------------- Madog ap Maredudd
 CITES["pxm-mad-mf"] = wp("Meifod", "Meifod",

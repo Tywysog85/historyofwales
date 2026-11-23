@@ -475,50 +475,6 @@ LONG["coedgrwyne"] = dict(
     ],
 )
 
-LONG["maesgwenllian"] = dict(
-    people=["gwenllian", "gruffudd-ap-rhys", "gruffudd-ap-cynan", "yr-arglwydd-rhys"],
-    refs=REFS,
-    en=[
-        "In 1136, while her husband rode to Gwynedd for help, Gwenllian, daughter of Gruffudd ap Cynan, led an army against the Norman castle of Kidwelly. She fell in battle just north of the town, with her son Morgan, and the field where she died has been called Maes Gwenllian ever since.[[cite:pm-gwenllian-dwb,b3f-lloyd-1136,b3f-gerald-lochor]]",
-        "## A daughter of Gwynedd",
-        "Gwenllian was a daughter of Gruffudd ap Cynan, king of Gwynedd, and his wife Angharad, daughter of Owain ab Edwin. Owain Gwynedd and Cadwaladr were her brothers. Shortly after 1116 she married Gruffudd ap Rhys, the heir of Deheubarth.[[cite:pm-gwenllian-dwb,g04-cadw-kidwelly-more]]",
-        "They made their home in Caeo, in the upper valley of the Cothi, the land Henry I had allowed Gruffudd after his rising. There their sons were born: Maredudd, Rhys, Morgan and Maelgwn. Cadw tells how Gwenllian raised them in the deep forests, under constant threat from the Normans.[[cite:b3f-lloyd-1116,g04-cadw-kidwelly-more]]",
-        "## The rising of 1136",
-        "When Henry I died, the south rose. On New Year’s Day 1136 the men of Brycheiniog won the first victory of the revolt in Gower. Gruffudd ap Rhys saw that the hour had come, left his wife and sons in Ystrad Tywi, and hurried north to seek help from her father, Gruffudd ap Cynan, and her brothers.[[cite:b3f-lloyd-1136,b3f-barbier-1136]]",
-        "## The march on Kidwelly",
-        "While he was away, Gwenllian took command of his household troops. With her sons Morgan and Maelgwn she marched on Kidwelly.[[cite:b3f-barbier-1136,b3f-lloyd-1136]]",
-        "Kidwelly was the strongest Norman hold in that country. Bishop Roger of Salisbury had founded it about 1106 as a ringwork of earth and timber on the scarp above the Gwendraeth Fach, and by 1136 its lord was Maurice de Londres.[[cite:g04-cadw-kidwelly,lp-kidwelly-coflein]]",
-        "Gerald of Wales, writing fifty years later, compared her to the queen of the Amazons and called her ‘a second Penthesilea’, the warrior queen of the Greek stories. He knew the place well: in 1188 he rode past Kidwelly with Archbishop Baldwin, crossing the Llwchwr and the Gwendraeth on the way. Cadw adds that she was the only woman known to have led a medieval Welsh army into battle.[[cite:b3f-gerald-lochor,g04-cadw-kidwelly-more]]",
-        "A little north of the town, Maurice de Londres came out against her with Geoffrey, the bishop’s constable.[[cite:b3f-lloyd-1136,b3f-gerald-lochor]] The fight went against the Welsh. Her son Morgan was slain, and her son Maelgwn was taken prisoner.[[cite:b3f-gerald-lochor]]",
-        "Gwenllian herself was killed fighting outside the town, and many of her followers died with her.[[cite:pm-gwenllian-dwb,b3f-gerald-lochor]]",
-        "## Remembered",
-        "Lloyd, the great historian of medieval Wales, wrote that patriotism has lovingly kept her memory in the name the battlefield still bears, Maes Gwenllian. In Colt Hoare’s day a tower of Kidwelly castle was still called Tŵr Gwenllian, and a spring is said to have welled up where she died.[[cite:b3f-lloyd-1136,b3f-gerald-lochor,g04-cadw-kidwelly-more]]",
-        "Her name has been linked with the Welsh battle cry ‘Revenge for Gwenllian!’, and the Kidwelly Local History Society calls her a national heroine. Her monument stands near the castle gatehouse.[[cite:g50-klhs-gwenllian,g04-cadw-kidwelly-more]]",
-        "## Her sons",
-        "Gruffudd ap Rhys fought at Crug Mawr that year and died in 1137, mourned by the Brut as ‘the light and strength and gentleness of the men of South Wales’.[[cite:g04-dwb-grhys,b3f-brut-1137]]",
-        "Her son Rhys was four when his father died. At thirteen he was fighting beside his brother Maredudd, and he grew up to rebuild the kingdom of Deheubarth as the Lord Rhys. In the ten years after 1146 the old kingdom was won back, the Clares driven from Ceredigion and the Cliffords from Cantref Bychan, and in 1159 Rhys took Kidwelly, the castle his mother had marched against.[[cite:pm-rhys-dwb,g04-cadw-kidwelly-more]]",
-    ],
-    cy=[
-        "Yn 1136, tra marchogai ei gŵr i Wynedd am gymorth, arweiniodd Gwenllian, merch Gruffudd ap Cynan, fyddin yn erbyn castell Normanaidd Cydweli. Syrthiodd mewn brwydr ychydig i’r gogledd o’r dref, gyda’i mab Morgan, a gelwir y maes lle bu farw yn Faes Gwenllian byth er hynny.[[cite:pm-gwenllian-dwb,b3f-lloyd-1136,b3f-gerald-lochor]]",
-        "## Merch o Wynedd",
-        "Roedd Gwenllian yn ferch i Ruffudd ap Cynan, brenin Gwynedd, a’i wraig Angharad, merch Owain ab Edwin. Roedd Owain Gwynedd a Chadwaladr yn frodyr iddi. Yn fuan wedi 1116 priododd Ruffudd ap Rhys, etifedd Deheubarth.[[cite:pm-gwenllian-dwb,g04-cadw-kidwelly-more]]",
-        "Gwnaethant eu cartref yng Nghaeo, yn nyffryn uchaf Cothi, y tir a ganiataodd Harri I i Ruffudd wedi ei wrthryfel. Yno ganwyd eu meibion: Maredudd, Rhys, Morgan a Maelgwn. Mae Cadw’n adrodd sut y magodd Gwenllian hwy yn y fforestydd dyfnion, dan fygythiad cyson y Normaniaid.[[cite:b3f-lloyd-1116,g04-cadw-kidwelly-more]]",
-        "## Gwrthryfel 1136",
-        "Pan fu farw Harri I, cododd y de. Ar Ddydd Calan 1136 enillodd gwŷr Brycheiniog fuddugoliaeth gyntaf y gwrthryfel yng Ngŵyr. Gwelodd Gruffudd ap Rhys fod yr awr wedi dod, gadawodd ei wraig a’i feibion yn Ystrad Tywi, a brysio tua’r gogledd i geisio cymorth ei thad hi, Gruffudd ap Cynan, a’i brodyr.[[cite:b3f-lloyd-1136,b3f-barbier-1136]]",
-        "## Y daith ar Gydweli",
-        "Tra oedd ef i ffwrdd, cymerodd Gwenllian arweiniad ar ei osgordd. Gyda’i meibion Morgan a Maelgwn gorymdeithiodd ar Gydweli.[[cite:b3f-barbier-1136,b3f-lloyd-1136]]",
-        "Cydweli oedd cadarnle Normanaidd cryfaf y wlad honno. Roedd yr Esgob Roger o Salisbury wedi’i sefydlu tua 1106 yn gylchfur o bridd a phren ar y llethr uwchben y Wendraeth Fach, ac erbyn 1136 ei harglwydd oedd Maurice de Londres.[[cite:g04-cadw-kidwelly,lp-kidwelly-coflein]]",
-        "Cymharodd Gerallt Gymro, yn ysgrifennu hanner can mlynedd wedyn, hi â brenhines yr Amasoniaid a’i galw’n ‘ail Benthesilea’, y frenhines ryfelgar yn hanesion Groeg. Roedd yn adnabod y lle’n dda: yn 1188 marchogodd heibio i Gydweli gyda’r Archesgob Baldwin, gan groesi Llwchwr a’r Wendraeth ar y ffordd. Ychwanega Cadw mai hi oedd yr unig wraig y gwyddys iddi arwain byddin Gymreig yr Oesoedd Canol i frwydr.[[cite:b3f-gerald-lochor,g04-cadw-kidwelly-more]]",
-        "Ychydig i’r gogledd o’r dref daeth Maurice de Londres allan yn ei herbyn gyda Geoffrey, cwnstabl yr esgob.[[cite:b3f-lloyd-1136,b3f-gerald-lochor]] Aeth yr ymladd yn erbyn y Cymry. Lladdwyd ei mab Morgan, a chymerwyd ei mab Maelgwn yn garcharor.[[cite:b3f-gerald-lochor]]",
-        "Lladdwyd Gwenllian ei hun yn ymladd y tu allan i’r dref, a bu farw llawer o’i dilynwyr gyda hi.[[cite:pm-gwenllian-dwb,b3f-gerald-lochor]]",
-        "## Ei chofio",
-        "Ysgrifennodd Lloyd, hanesydd mawr Cymru’r Oesoedd Canol, fod gwladgarwch wedi cadw ei chof yn annwyl yn yr enw sydd gan faes y frwydr o hyd, Maes Gwenllian. Yn nyddiau Colt Hoare roedd tŵr yng nghastell Cydweli’n dal i gael ei alw’n Dŵr Gwenllian, a dywedir i ffynnon darddu lle bu farw.[[cite:b3f-lloyd-1136,b3f-gerald-lochor,g04-cadw-kidwelly-more]]",
-        "Cysylltwyd ei henw â chri ryfel y Cymry ‘Dial am Gwenllian!’, a geilw Cymdeithas Hanes Lleol Cydweli hi’n arwres genedlaethol. Saif ei chofeb ger porthdy’r castell.[[cite:g50-klhs-gwenllian,g04-cadw-kidwelly-more]]",
-        "## Ei meibion",
-        "Ymladdodd Gruffudd ap Rhys yng Nghrug Mawr y flwyddyn honno a bu farw yn 1137, a galarodd y Brut amdano fel goleuni, cadernid a thynerwch gwŷr y De.[[cite:g04-dwb-grhys,b3f-brut-1137]]",
-        "Roedd ei mab Rhys yn bedair oed pan fu farw ei dad. Yn dair ar ddeg roedd yn ymladd wrth ochr ei frawd Maredudd, a thyfodd i ailadeiladu teyrnas Deheubarth fel yr Arglwydd Rhys. Yn y deng mlynedd wedi 1146 enillwyd yr hen deyrnas yn ôl, gyrrwyd teulu Clare o Geredigion a theulu Clifford o’r Cantref Bychan, ac yn 1159 cipiodd Rhys Gydweli, y castell y gorymdeithiasai ei fam yn ei erbyn.[[cite:pm-rhys-dwb,g04-cadw-kidwelly-more]]",
-    ],
-)
 
 # ---------------------------------------------------------------- Carmarthen, 1137
 CITES.update({

@@ -433,46 +433,6 @@ LONG["Tintern Abbey"] = dict(
     refs=[CADW, JOHN_DAVIES, ENCYC],
 )
 
-LONG["Gwenllian and the Great Revolt"] = dict(
-    top="g:person-gwenllian",
-    figs={
-        "memorial": fig("Kidwelly, Memorial celebrating Gwenllian one of Wales's greatest heroines - geograph.org.uk - 7052682.jpg",
-                        "Michael Garlick", SA2,
-                        "The memorial to Gwenllian at Kidwelly, celebrating one of the great heroines of Wales.",
-                        "Y gofeb i Wenllian yng Nghydweli, yn dathlu un o arwresau mawr Cymru.", 5845, 3896),
-    },
-    en=[
-        "In 1136 Wales rose against the Normans. While her husband Gruffudd ap Rhys was away in the north gathering help, Princess Gwenllian led an army against the Norman fortress of Kidwelly.[[cite:pm-gwenllian-dwb,g07-coflein-gwenllian]]",
-        "|| Who | Gwenllian, daughter of Gruffudd ap Cynan",
-        "|| Where | Near Kidwelly, at the place now called Maes Gwenllian",
-        "|| Against | Maurice de Londres",
-        "## Like the queen of the Amazons",
-        "> His wife Gwenliana (like the queen of the Amazons, and a second Penthesilea) led an army into these parts. | Gerald of Wales, The Journey through Wales",
-        "She was beaten and killed, and her son Morgan fell beside her. Her son Maelgwn was taken prisoner.[[cite:gerald-itin-kidwelly,g07-coflein-gwenllian,pm-gwenllian-dwb]]",
-        "!! memorial",
-        "## Her name on the land",
-        "Her people did not forget her. The place where she fell is still called Maes Gwenllian, Gwenllian’s Field, and a monument to the battle stands outside the gate of Kidwelly Castle.[[cite:pm-gwenllian-dwb,g07-coflein-gwenllian]]",
-        "## The revolt goes on",
-        "That autumn her husband and her brothers Owain and Cadwaladr routed the Normans at Crug Mawr. Her son Rhys grew up to be the Lord Rhys.[[cite:g07-coflein-crug,bt-brut-1136,pm-gwenllian-dwb]]",
-        "!! cast-kidwelly",
-    ],
-    cy=[
-        "Yn 1136 cododd Cymru yn erbyn y Normaniaid. Tra oedd ei gŵr Gruffudd ap Rhys i ffwrdd yn y Gogledd yn casglu cymorth, arweiniodd y dywysoges Gwenllian fyddin yn erbyn caer Normanaidd Cydweli.[[cite:pm-gwenllian-dwb,g07-coflein-gwenllian]]",
-        "|| Pwy | Gwenllian, merch Gruffudd ap Cynan",
-        "|| Ble | Ger Cydweli, yn y lle a elwir heddiw Maes Gwenllian",
-        "|| Yn erbyn | Maurice de Londres",
-        "## Fel brenhines yr Amasoniaid",
-        "> Arweiniodd ei wraig Gwenllian (fel brenhines yr Amasoniaid, ac ail Penthesilea) fyddin i’r parthau hyn. | Gerallt Gymro, Hanes y Daith drwy Gymru",
-        "Fe’i trechwyd a’i lladd, a syrthiodd ei mab Morgan wrth ei hochr. Daliwyd ei mab Maelgwn yn garcharor.[[cite:gerald-itin-kidwelly,g07-coflein-gwenllian,pm-gwenllian-dwb]]",
-        "!! memorial",
-        "## Ei henw ar y tir",
-        "Nid anghofiodd ei phobl hi. Gelwir y lle y syrthiodd hi yn Faes Gwenllian hyd heddiw, ac mae cofeb i’r frwydr y tu allan i borth Castell Cydweli.[[cite:pm-gwenllian-dwb,g07-coflein-gwenllian]]",
-        "## Y gwrthryfel yn mynd rhagddo",
-        "Yr hydref hwnnw trechodd ei gŵr a’i brodyr Owain a Chadwaladr y Normaniaid yng Nghrug Mawr. Tyfodd ei mab Rhys i fod yn Arglwydd Rhys.[[cite:g07-coflein-crug,bt-brut-1136,pm-gwenllian-dwb]]",
-        "!! cast-kidwelly",
-    ],
-    refs=[GERALD, LLOYD, TURVEY],
-)
 
 LONG["Victory at Crug Mawr"] = dict(
     top="map",
