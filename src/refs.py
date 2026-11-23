@@ -254,7 +254,10 @@ REFS = {
          "Hanes y bwa hir o fryniau Cymru i Agincourt."),
         (B, "Matthew Strickland and Robert Hardy", "The Great Warbow: From Hastings to the Mary Rose", "Sutton, 2005",
          "The fullest history of the longbow, with the evidence of the longbows found on the Mary Rose.",
-         "Hanes llawnaf y bwa hir, gyda thystiolaeth y bwâu hir a gafwyd ar y Mary Rose.")]),
+         "Hanes llawnaf y bwa hir, gyda thystiolaeth y bwâu hir a gafwyd ar y Mary Rose."),
+        (B, "J. E. Morris", "The Welsh Wars of Edward I", "Clarendon Press, Oxford, 1901",
+         "The Welsh longbowmen of Gwent and Glamorgan in the armies of Edward I, from the pay rolls.",
+         "Saethwyr bwa hir Gwent a Morgannwg ym myddinoedd Edward I, o’r rholiau tâl.")]),
 
     "learning": dict(dwb=["illtud", "samson", "cadog", "dewi-sant", "asser"], items=[
         CAESAR,
@@ -273,7 +276,10 @@ REFS = {
          "Yr hyn a ddywed yr hen awduron a’r archaeoleg wrthym am y derwyddon."),
         (B, "E. L. Ellis", "The University College of Wales, Aberystwyth, 1872–1972", "University of Wales Press, 1972",
          "The college the people of Wales paid for in pennies.",
-         "Y coleg a dalwyd amdano â cheiniogau pobl Cymru.")]),
+         "Y coleg a dalwyd amdano â cheiniogau pobl Cymru."),
+        (B, "S. Baring-Gould and John Fisher", "The Lives of the British Saints", "Honourable Society of Cymmrodorion, four volumes, 1907–1913",
+         "The saints of Wales and their schools, Illtud, Cadog and Dewi among them.",
+         "Saint Cymru a’u hysgolion, Illtud, Cadog a Dewi yn eu plith.")]),
 
     "unconquered": dict(dwb=["rhodri-mawr", "llywelyn-ap-gruffudd", "owain-glyndwr"], items=[
         BRUT_Y_TYWYSOGYON, GERALD,
