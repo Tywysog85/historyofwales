@@ -57,22 +57,6 @@ GROW["garthcelyn"] = dict(en=[
     "Er cof amdani sefydlodd Llywelyn frodordy Ffransisgaidd yn Llan-faes, dros y culfor o’i lys, lle claddwyd hi. Safodd am dri chan mlynedd nes ei gau yn 1538, a’r flwyddyn wedyn tynnwyd ei adeiladau i lawr a chludwyd ei gerrig ymaith.[[cite:g05-gat-llanfaes,g05-monwales-llanfaes]]",
 ])
 
-GROW["dolwyddelan"] = dict(en=[
-    "## Gwyddelan’s meadow",
-    "The village name means the meadow of Gwyddelan, an Irish missionary who came to Britain about 600 and, it is said, set up a preaching cross on a hill near the church. In Victorian times the name was often written Dolyddelen, and the books of Elis o’r Nant, born in the parish in 1841, were printed in the village under that name.[[cite:g24-hp-dolwyddelan,g73-dwb-elisornant]]",
-    "## Maredudd ab Ieuan’s church",
-    "St Gwyddelan’s Church was built about 1500 by Maredudd ab Ieuan, Meredith Wynne, who had leased Dolwyddelan Castle and went on to buy Gwydir. Most of the church is still of his time: two windows keep their sixteenth-century glass, an old beam in the chancel is carved with the Dolwyddelan Dragon, and its handbell, dated to about 800, is one of the few Irish bells of that age to survive.[[cite:g24-hp-dolwyddelan,g30-dwb-wynn]]",
-    "## Under Moel Siabod",
-    "The castle stands on the southern slopes of Moel Siabod. Below it, Pont Sarn-Ddu, a clapper bridge of eight spans over the Lledr, is also known as the Roman Bridge, for it carried the old Roman road from Ffestiniog to Dolwyddelan, and its piers may be medieval or older.[[cite:g30-cadw-sam-dolw,g24-cadw-sarnddu]]",
-], cy=[
-    "## Dôl Gwyddelan",
-    "Ystyr enw’r pentref yw dôl Gwyddelan, cenhadwr o Iwerddon a ddaeth i Brydain tua 600 ac a gododd, meddir, groes bregethu ar fryn ger yr eglwys. Yn oes Victoria fe’i hysgrifennid yn aml yn Dolyddelen, ac argraffwyd llyfrau Elis o’r Nant, a aned yn y plwyf yn 1841, yn y pentref dan yr enw hwnnw.[[cite:g24-hp-dolwyddelan,g73-dwb-elisornant]]",
-    "## Eglwys Maredudd ab Ieuan",
-    "Codwyd Eglwys Gwyddelan tua 1500 gan Faredudd ab Ieuan, Meredith Wynne, a oedd wedi prydlesu Castell Dolwyddelan ac a aeth ymlaen i brynu Gwydir. Mae’r rhan fwyaf o’r eglwys yn dal o’i gyfnod ef: mae dwy ffenestr yn cadw eu gwydr o’r unfed ganrif ar bymtheg, mae hen drawst yn y gangell wedi’i gerfio â Draig Dolwyddelan, ac mae ei chloch law, a ddyddiwyd i tua 800, yn un o’r ychydig glychau Gwyddelig o’r oes honno sydd wedi goroesi.[[cite:g24-hp-dolwyddelan,g30-dwb-wynn]]",
-    "## Dan Foel Siabod",
-    "Saif y castell ar lethrau deheuol Moel Siabod. Islaw iddo, gelwir Pont Sarn-Ddu, pont lechfaen o wyth rhychwant dros afon Lledr, hefyd yn Roman Bridge, gan iddi gludo’r hen ffordd Rufeinig o Ffestiniog i Ddolwyddelan, a gall ei phileri fod yn ganoloesol neu’n hŷn.[[cite:g30-cadw-sam-dolw,g24-cadw-sarnddu]]",
-])
-
 GROW["llysrhosyr"] = dict(en=[
     "## Niwbwrch, the new borough",
     "In English the village is Newborough, and the place was once called Rhosyr. In 1294 Edward I moved the people of Llan-faes, in the east of Môn, to make way for his new castle and town of Beaumaris, and they founded the new borough here, which gained its charter in 1303. In the sixteenth century Niwbwrch was the county town of Anglesey.[[cite:g73-coflein-newborough,g05-gat-llanfaes]]",

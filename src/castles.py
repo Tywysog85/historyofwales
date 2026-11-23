@@ -79,7 +79,7 @@ add("Q1048693", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Io
 add("Q2369922", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "c. 1210–1240",
     "Its square keep guards the old road through Eryri from the Conwy valley. Welsh tradition holds that Llywelyn himself was born close by.",
     "Mae ei orthwr sgwâr yn gwarchod yr hen ffordd drwy Eryri o ddyffryn Conwy. Yn ôl traddodiad Cymru ganed Llywelyn ei hun gerllaw.",
-    ["person-llywelyn-fawr.html"])
+    ["place-dolwyddelan.html", "battle-dolwyddelan.html", "person-llywelyn-fawr.html", "event-llywelyn-fawr-supreme.html", "event-dafydd-fights-on.html"])
 add("Q13131953", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th century",
     "The first castle at Dolwyddelan, a rocky knoll in the valley floor. Welsh tradition holds that Llywelyn ab Iorwerth was born here about 1173.",
     "Castell cyntaf Dolwyddelan, bryncyn creigiog ar lawr y dyffryn. Yn ôl traddodiad Cymru ganed Llywelyn ab Iorwerth yma tua 1173.",
@@ -87,7 +87,7 @@ add("Q13131953", "welsh", "The princes of Gwynedd", "Tywysogion Gwynedd", "12th 
 add("Q2078555", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "c. 1220–1230",
     "Its round tower, built in the Welsh princes’ own style, stands over Llyn Padarn at the foot of the Llanberis Pass. Turner painted it in 1800.",
     "Mae ei dŵr crwn, yn null tywysogion Cymru eu hunain, yn sefyll uwchben Llyn Padarn wrth droed Bwlch Llanberis. Peintiodd Turner ef yn 1800.",
-    ["place-dolbadarn.html", "person-llywelyn-fawr.html"])
+    ["place-dolbadarn.html", "person-llywelyn-ap-gruffudd.html", "battle-bryn-derwin.html", "person-dafydd-ap-gruffudd.html", "person-llywelyn-fawr.html"])
 add("Q1139896", "welsh", "Llywelyn ab Iorwerth, enlarged by Llywelyn ap Gruffudd", "Llywelyn ab Iorwerth, a’i helaethwyd gan Llywelyn ap Gruffudd", "c. 1230–1260s",
     "The twin-towered gatehouse on its headland over Tremadog Bay is the princes’ work. Owain Glyndŵr’s men took the castle in 1404.",
     "Gwaith y tywysogion yw’r porthdy dau dŵr ar y penrhyn uwchben Bae Tremadog. Cipiodd gwŷr Owain Glyndŵr y castell yn 1404.",

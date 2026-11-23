@@ -142,22 +142,6 @@ GROW["strataflorida"] = dict(en=[
 ])
 
 
-GROW["dolbadarn"] = dict(en=[
-    "## Llyn Padarn",
-    "The castle looks over Llyn Padarn, and in July 1958 the rowing races of the British Empire and Commonwealth Games, held in Wales that year, were rowed on its waters, the finals in rough water.[[cite:fin3-rowing1958]]",
-    "## From lake to sea",
-    "At its south-eastern end the lake joins Llyn Peris, now the lower lake of the Dinorwig pumped-storage power station, into which water runs down from Marchlyn Mawr through tunnels deep under Elidir. In the eighteenth century Marged vch Ifan lived at Penllyn at the foot of Llyn Padarn, ferrying copper ore down the lake in boats she built herself.[[cite:g72-coflein-dinorwigpower,pv-marged-dwb]]",
-    "## Llanberis",
-    "Below the castle lies Llanberis, at the foot of Yr Wyddfa. The Llanberis Path, the longest and most gradual of the main paths to the summit, begins here.[[cite:fin3-dp-snowdonpaths]]",
-], cy=[
-    "## Llyn Padarn",
-    "Mae’r castell yn edrych dros Lyn Padarn, ac ym mis Gorffennaf 1958 rhwyfwyd rasys Gemau’r Ymerodraeth Brydeinig a’r Gymanwlad, a gynhaliwyd yng Nghymru y flwyddyn honno, ar ei ddyfroedd, a’r rowndiau terfynol ar ddŵr garw.[[cite:fin3-rowing1958]]",
-    "## O’r llyn i’r môr",
-    "Yn ei ben de-ddwyreiniol mae’r llyn yn ymuno â Llyn Peris, sydd bellach yn llyn isaf gorsaf bŵer storio-pwmp Dinorwig, y mae dŵr yn rhedeg iddo o Farchlyn Mawr drwy dwneli’n ddwfn dan Elidir. Yn y ddeunawfed ganrif roedd Marged vch Ifan yn byw ym Mhenllyn ar droed Llyn Padarn, yn cludo mwyn copr ar hyd y llyn mewn cychod a wnaeth ei hun.[[cite:g72-coflein-dinorwigpower,pv-marged-dwb]]",
-    "## Llanberis",
-    "Islaw’r castell mae Llanberis, wrth droed yr Wyddfa. Mae Llwybr Llanberis, yr hiraf a’r mwyaf graddol o’r prif lwybrau i’r copa, yn cychwyn yma.[[cite:fin3-dp-snowdonpaths]]",
-])
-
 GROW["ybere"] = dict(en=[
     "## Edward’s little town",
     "Llywelyn ab Iorwerth built Castell y Bere in 1221 to guard the southern edge of his lands, and it surrendered to Edward I in April 1283. Its ruins still show two long D-shaped towers of a kind typical of Welsh castles, and a carefully defended entrance with ditches and two gate-towers. Edward set up a small borough beside it, but after the Welsh rising of 1294–5 neither castle nor town was used again.[[cite:lp-ybere-coflein]]",
