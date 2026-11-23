@@ -126,7 +126,9 @@ REF.REFS.update(LWA.REFS)
 import civilwar as CW  # noqa: E402  (The Civil War in Wales: its reading lists)
 REF.REFS.update(CW.REFS)
 import peace as PEACE  # noqa: E402  (The voice of Wales for peace: its reading list)
+import petitionguide as PGUIDE  # noqa: E402  (Find the women behind the peace petition: its reading list)
 REF.REFS.update(PEACE.REFS)
+REF.REFS.update(PGUIDE.REFS)
 import sunstones as SUNS  # noqa: E402  (Built to the sun: its reading list)
 REF.REFS.update(SUNS.REFS)
 import againstrome as AGR  # noqa: E402  (Wales against Rome: its reading list)
@@ -1168,6 +1170,7 @@ def date_cy(d):
     for a, b in (("from ", "o "), ("rebuilt ", "ailgodwyd "), (" onwards", " ymlaen"), ("keep ", "gorthwr "), ("(stone tower)", "(tŵr carreg)"), ("by ", "erbyn ")):
         t = re.sub(r"(?<![\w])" + re.escape(a.strip()) + (r"(?=\s|$)" if a.endswith(" ") or a.startswith(" ") else ""), b.strip(), t)
     t = re.sub(r"\bborn ", "ganed ", t)
+    t = re.sub(r"\bdied ", "bu farw ", t)
     t = re.sub(r"(^|[\s–(])b\. ", r"\1g. ", t)
     t = re.sub(r"(^|[\s–(])d\. ", r"\1m. ", t)
     t = re.sub(r"(^|[\s–(])c\. ", r"\1tua ", t)
@@ -1502,7 +1505,7 @@ def life_span(dates):
         return (nums[0] - 30, (nums[-1] if len(nums) > 1 else nums[0]) + 20)
     if t.startswith(("born", "b.")):
         return (nums[0], min(nums[0] + 85, datetime.date.today().year))
-    if t.startswith("d."):
+    if t.startswith(("d.", "died")):
         return (nums[0] - 60, nums[0])
     if len(nums) >= 2:
         return (nums[0], nums[-1])
@@ -1637,8 +1640,12 @@ def person_ld_dates(slug, dates):
         born, died = m.groups()
     elif re.fullmatch(r"born \d{3,4}", dates):
         born = dates[5:]
-    elif re.fullmatch(r"d\. \d{3,4}", dates):
-        died = dates[3:]
+    elif re.fullmatch(r"(?:d\.|died) \d{3,4}", dates):
+        died = dates.split()[-1]
+    elif re.fullmatch(r"c\. \d{3,4}–\d{3,4}", dates):   # "c. 1512–1558": the death year is sure (site check, 23 Nov 2026)
+        died = dates.split("–")[1]
+    elif re.fullmatch(r"\d{3,4}–c\. \d{3,4}", dates):
+        born = dates.split("–")[0]
     out = {}
     for key, y, kind in (("birthDate", born, "born"), ("deathDate", died, "died")):
         if not y:
@@ -2135,7 +2142,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("lit", "Poets, old books and legends", "Beirdd, hen lyfrau a chwedlau", ["literature", "eisteddfod", "books", "texts", "text-*", "library", "library-*", "triads", "mabinogion", "mabinogi", "mabinogi-tales", "mabinogi-people", "mabinogi-*", "legends", "legend-*", "bran", "symbols", "iolo", "coelbren", "topic-music", "trail-song"]),
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
-    ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "voice-for-peace", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "researching-the-war", "topic-abroad", "topic-sport"]),
+    ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "voice-for-peace", "peace-petition-guide", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "researching-the-war", "topic-abroad", "topic-sport"]),
     ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "lost-letters", "welsh-dictionaries", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),
 ]
@@ -2536,7 +2543,7 @@ def story_page(x, i):
         x["figs"].update(EIS.figs(pin_map, bi, e))
     if x["id"] == "welsh-revival":  # the census chart goes at '!! chart' in the text (revival_chart())
         x["figs"]["chart"] = revival_chart()
-    if x["id"] == "voice-for-peace":  # the printable research record for the peace petition goes at '!! record' (src/peace.py)
+    if x["id"] == "peace-petition-guide":  # the printable research record for the peace petition goes at '!! record' (src/peace.py)
         x["figs"]["record"] = PEACE.record(bi)
     others = related_ids(x)
     ids = head_ids(x)

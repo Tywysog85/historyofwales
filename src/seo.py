@@ -74,6 +74,12 @@ TITLES = {
     "place-chirk.html": "Chirk Castle (Castell y Waun): history of the border castle",
     "legend-dragons.html": "The red dragon and the white: how Wales got its dragon",
     "place-stadiwm.html": "Principality Stadium, Cardiff: the national stadium of Wales",
+    # five englynion with one long name: the search title gives each poem's own words (site check, 23 Nov 2026)
+    "text-pb-maredudd-aestromrut.html": "Y Prydydd Bychan to Maredudd ab Owain: the red shield",
+    "text-pb-maredudd-prut.html": "Y Prydydd Bychan to Maredudd ab Owain: the pillar of the Welsh",
+    "text-pb-maredudd-oesuyrr.html": "Y Prydydd Bychan to Maredudd ab Owain: the wisdom of Uthr’s son",
+    "text-pb-maredudd-gwalch.html": "Y Prydydd Bychan to Maredudd ab Owain: the hawk of Tewdwr’s line",
+    "text-pb-maredudd-fragment.html": "Y Prydydd Bychan to Maredudd ab Owain: a fragment",
 }
 DESCS = {   # hand-written search descriptions for the same pages (under 160 characters)
     "event-tonypandy-riots.html": "In November 1910 striking miners of the Rhondda clashed with police at Tonypandy, and troops were sent into the valleys. The story of the riots.",
@@ -93,6 +99,9 @@ TITLES_CY = {
     "town-port-eynon.html": "Porth Einon (Port Eynon), Gŵyr: hanes a’r enw",
     "place-chirk.html": "Castell y Waun (Chirk): hanes y castell ar y ffin",
     "legend-dragons.html": "Y ddraig goch a’r ddraig wen: sut cafodd Cymru ei draig",
+    # one chapter in two old histories: the title says which book (site check, 23 Nov 2026)
+    "library-historie-cambria-dafydd-ab-owain.html": "Dafydd ab Owain a Llywelyn ab Iorwerth (Historie of Cambria, 1584)",
+    "library-wynne-history-wales-dafydd-ab-owain.html": "Dafydd ab Owain a Llywelyn ab Iorwerth (William Wynne, 1697)",
     "timeline.html": "Llinell amser hanes Cymru: 230,000 CC hyd heddiw",
     "people.html": "Pobl enwog Cymru o bob oes",
     "map.html": "Map hanes Cymru: safleoedd hanesyddol a theyrnasoedd",
@@ -103,6 +112,10 @@ TITLES_CY = {
     "names.html": "Cyfenwau Cymreig a’u hystyr",
 }
 
+
+# Pages Google shows, retitled to be clicked (Ifan, 23 Nov 2026): src/seo_gsc.py wins over the entries above.
+from seo_gsc import T as _T, D as _D, TC as _TC, DC as DESCS_CY
+TITLES.update(_T); DESCS.update(_D); TITLES_CY.update(_TC)
 
 # First words of a "what they are known for" line that keep their capital after the name and a colon.
 _KEEP_CAP = set("""Alfred’s Arthur’s Augusta British Briton Cadog Cadog’s Cadwaladr Conwy’s Dracula Dracula’r Edward Falklands Germanus Garmon

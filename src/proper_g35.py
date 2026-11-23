@@ -58,7 +58,7 @@ CITES["g35-llangollen-history"] = dict(
     url="https://international-eisteddfod.co.uk/about-us/history/", lang="en")
 
 CITES["g35-new-llangollen"] = dict(
-    short=("North East Wales", "Gogledd Ddwyrain Cymru"), t="The Story of the Llangollen International Eisteddfod",
+    short=("North East Wales (Clwyd)", "Gogledd Ddwyrain Cymru (Clwyd)"), t="The Story of the Llangollen International Eisteddfod",
     by=("North East Wales tourism (northeastwales.wales)", "Twristiaeth Gogledd Ddwyrain Cymru (northeastwales.wales)"),
     note=("Today the festival draws around 4,000 performers from dozens of countries each year, with audiences of tens of thousands, in a week of music and dance; it is still supported by local volunteers.",
           "Heddiw daw tua 4,000 o berfformwyr o ddwsinau o wledydd i’r ŵyl bob blwyddyn, a chynulleidfaoedd o ddegau o filoedd, mewn wythnos o gerddoriaeth a dawns; gwirfoddolwyr lleol sy’n ei chynnal o hyd."),

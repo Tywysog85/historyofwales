@@ -7,7 +7,7 @@
 from people2a import P
 
 PEOPLE = [
- P("cadwgan-ap-bleddyn", "kings", "d. 1111", "Cadwgan ap Bleddyn", "Cadwgan ap Bleddyn", "King of Powys", "Brenin Powys", "", "rulers",
+ P("cadwgan-ap-bleddyn", "kings", "died 1111", "Cadwgan ap Bleddyn", "Cadwgan ap Bleddyn", "King of Powys", "Brenin Powys", "", "rulers",
    "The son of Bleddyn ap Cynfyn who ruled Powys and Ceredigion, beat the Normans at Coed Yspwys in 1094 and stood with Gruffudd ap Cynan in the defence of Môn.",
    "Mab Bleddyn ap Cynfyn a reolodd Bowys a Cheredigion, a orchfygodd y Normaniaid yng Nghoed Yspwys yn 1094 ac a safodd gyda Gruffudd ap Cynan i amddiffyn Môn.",
    ["Cadwgan ap Bleddyn was king of Powys in the years when the Normans tried to take all Wales. In 1094 he routed a Norman army at Coed Yspwys, and in 1098 he defended Môn with Gruffudd ap Cynan before both crossed to Ireland and came home again.",
@@ -21,7 +21,7 @@ PEOPLE = [
     "Dryslwyn fell after a hard siege and Emlyn in January 1288, but Rhys stayed free in the hills until 1291. He was put to death at York in 1292. Bleddyn Fardd praised him as the eagle of Carmarthen and the brave dragon of Deheubarth."],
    ["Daliai Rhys ap Maredudd Ddryslwyn, y castell mwyaf yng Nghymru a godwyd gan arglwydd Cymreig, ac fe’i cydnabuwyd yn arglwydd Ystrad Tywi wedi 1283. Dan bwysau swyddogion y brenin, cododd ar 8 Mehefin 1287 a chipio Dinefwr, Carreg Cennen a Llanymddyfri.",
     "Syrthiodd Dryslwyn wedi gwarchae caled ac Emlyn yn Ionawr 1288, ond bu Rhys yn rhydd yn y bryniau hyd 1291. Fe’i dienyddiwyd yn Efrog yn 1292. Canodd Bleddyn Fardd ei glod fel eryr Caerfyrddin a dewrddraig Deheubarth."]),
- P("gruffudd-llwyd", "medieval", "d. 1335", "Sir Gruffudd Llwyd", "Syr Gruffudd Llwyd", "Knight and sheriff of Gwynedd", "Marchog a siryf yng Ngwynedd", "", "heroes",
+ P("gruffudd-llwyd", "medieval", "died 1335", "Sir Gruffudd Llwyd", "Syr Gruffudd Llwyd", "Knight and sheriff of Gwynedd", "Marchog a siryf yng Ngwynedd", "", "heroes",
    "The great-grandson of Ednyfed Fychan who was the first Welshman to serve widely as sheriff in North Wales, and who took Chirk, Holt and Welshpool in 1322.",
    "Gorwyr Ednyfed Fychan a fu’r Cymro cyntaf i wasanaethu’n helaeth yn siryf yng Ngogledd Cymru, ac a gipiodd y Waun, yr Holt a’r Trallwng yn 1322.",
    ["Sir Gruffudd Llwyd of Tregarnedd in Môn, of the line of Ednyfed Fychan, was a knight of Edward of Caernarfon and for seventeen years raised Welsh soldiers for the wars in Flanders and Scotland. He was sheriff of Caernarfonshire, Anglesey and Merioneth.",

@@ -25,6 +25,8 @@ Open jobs for History of Wales. Tick a job off by deleting it. Keep this list sh
   - On Ifan's PC, delete the finished work folder `_work\wikifetch` (`git worktree remove --force _work\wikifetch`, then `git worktree prune`, in `D:\Website\historyofwales.cymru`) with Ifan's OK: his PC blocked it as a delete.
   - The unused `wp()` chip definitions (about 3,250) can be deleted, then run `tools/wikipedia_left.py`.
 
+- **Left for later from the site check of 23 November 2026:** copy the 157 pictures that still load from commons.wikimedia.org (202 pages: saints, the people list, the inscribed stones, some home cards) onto the site with `tools/fetch_photos.py`; split or add "show more" to the longest lists (`/en/people/`, `/en/picture-credits`, `/en/onthisday`); trim the home page's picture weight (about 1 MB without the 3D: smaller thumbnails, fewer at first on phones). Also the Harlech 3D viewer has no Welsh version and no site header (its labels are Ifan's, English only).
+
 ## In progress
 
 - **Every Welsh saint a page** (Ifan, 18 and 19 November 2026; all by 1 December): batches 1–3 live (77 saints; batch 3 of 53 on 23 Nov). Daily run at 10 AM, 23–30 Nov, about 44 a run. Work queue and status: `notes/saints-master.md` (307 "to write" left on 23 Nov, some still to mark "not Welsh"); how: SKILLS.md "A page for every Welsh saint".

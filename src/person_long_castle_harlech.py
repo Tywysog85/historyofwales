@@ -97,7 +97,7 @@ LONG["james-of-st-george"] = dict(
         "Money ran short and trouble in Scotland called the king away, and by the 1320s the work had petered out. The south gatehouse and the six great towers of the inner ward never reached their full height.[[cite:g05-cadw-beaumaris-visit]] Even so, Cadw calls Beaumaris ‘perhaps the supreme achievement of the greatest military architect of the age’.[[cite:g05-cadw-beaumaris-visit]]",
         "-> place-beaumaris.html | Beaumaris",
         "## Last years",
-        "James served the king in Scotland too, notably at Linlithgow.[[cite:ha-tay-rhud]] In 1295 he was granted a pension for life, together with the manor of Mostyn in north-east Wales.[[cite:ha-tay-james,ha-tay-rhud]]",
+        "James served the king in Scotland too, notably at Linlithgow.[[cite:ha-tay-rhud]] In 1295 he was granted a pension for life, together with the manor of Mostyn in north-east Wales (Clwyd).[[cite:ha-tay-james,ha-tay-rhud]]",
         "In May 1309 the manor was described as ‘late of Master James of St George, deceased’.[[cite:ha-tay-james]] Arnold Taylor gave his dates as about 1235 to 1308.[[cite:ha-tay-caern]]",
         "## His castles today",
         "Beaumaris, Harlech, and the castles and town walls of Caernarfon and Conwy now make one World Heritage Site. UNESCO counts them among the ‘finest examples of late 13th century and early 14th century military architecture in Europe’, the work of James of St George.[[cite:mc-castles-unesco]]",

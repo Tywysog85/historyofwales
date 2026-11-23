@@ -71,6 +71,7 @@ CY_NAMES = {
     "story-glyndwr-war": "rhyfel-annibyniaeth-glyndwr",
     "story-pennal-letter": "llythyr-pennal",
     "story-voice-for-peace": "llais-dros-heddwch",
+    "story-peace-petition-guide": "canllaw-deiseb-heddwch",
     "story-sun-stones": "meini-ar-haul",
     "story-wales-against-rome": "cymru-yn-erbyn-rhufain",
     "story-first-britons": "y-brythoniaid-cyntaf",

@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="en">
 <head>
-<base target="_blank">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
 <meta name="description" content="Explore an interactive reconstruction of Harlech Castle above the medieval coast around 1325.">
+<link rel="canonical" href="https://historyofwales.cymru/recon/harlech/">
 <title>Harlech Castle, circa 1325</title>
 <style>
 :root{color-scheme:dark;--paper:#f1eadb;--muted:#cdc4b5;--bronze:#e5ba79;--panel:#1a211c;--edge:#d9ccb44b;--sans:system-ui,sans-serif;--serif:Georgia,'Times New Roman',serif}
@@ -69,6 +69,14 @@ THE SOFTWARE.
 -->
 </head>
 <body>
+<div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:#16221f url(poster.webp) center/cover no-repeat">
+<div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
+<p style="margin:0 0 4px;color:#f0cf98;font-size:.85rem;letter-spacing:.08em">My own 3D reconstruction · Ifan</p>
+<p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">Harlech Castle in about 1325</p>
+<button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
+<p style="margin:10px 0 14px;font-size:.85rem">About 24 MB to load: best on Wi-Fi.</p>
+<p style="margin:0;font-size:.9rem"><a href="https://historyofwales.cymru/en/places/harlech#in-3d" style="color:#edca90">← Harlech Castle page</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
+</div></div>
 <canvas id="scene" tabindex="0" aria-label="Interactive 3D reconstruction of Harlech Castle. Use the pointer to orbit, or arrow keys to pan." aria-describedby="hint"></canvas>
 <header>
   <div class="identity"><p>Castell Harlech · c. 1325</p><h1>Harlech Castle</h1></div>
@@ -112,20 +120,27 @@ THE SOFTWARE.
 <script type="application/octet-stream" id="sky-data" data-parts="1"></script>
 <script>
 /* History of Wales: the model and sky come in pieces (Cloudflare takes no file over 25 MiB); put them back, then start
-   the viewer. tools/add_recon.py wrote this. */
-(async function () {
-  var V = "2cec523f41", el = document.querySelectorAll("script[data-parts]");
-  try {
-    await Promise.all([].map.call(el, async function (s) {
-      var n = +s.dataset.parts, bits = [];
-      for (var i = 0; i < n; i++) bits.push(fetch(s.id + "." + i + ".txt?v=" + V).then(function (r) { if (!r.ok) throw r.status; return r.text(); }));
-      s.textContent = (await Promise.all(bits)).join("");
-    }));
-  } catch (err) {
-    var l = document.getElementById("loading"); if (l) l.textContent = "The 3D could not load. Please check your connection and try again.";
-    return;
+   the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
+   tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
+(function () {
+  var V = "2cec523f41", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  async function go() {
+    if (gate) gate.remove();
+    try {
+      await Promise.all([].map.call(el, async function (s) {
+        var n = +s.dataset.parts, bits = [];
+        for (var i = 0; i < n; i++) bits.push(fetch(s.id + "." + i + ".txt?v=" + V).then(function (r) { if (!r.ok) throw r.status; return r.text(); }));
+        s.textContent = (await Promise.all(bits)).join("");
+      }));
+    } catch (err) {
+      var l = document.getElementById("loading"); if (l) l.textContent = "The 3D could not load. Please check your connection and try again.";
+      return;
+    }
+    var a = document.createElement("script"); a.src = "app.js?v=" + V; document.body.appendChild(a);
   }
-  var a = document.createElement("script"); a.src = "app.js?v=" + V; document.body.appendChild(a);
+  var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  if (!gate || framed || location.hash === "#go") go();
+  else document.getElementById("hw-go").addEventListener("click", go);
 })();
 </script>
 </body>

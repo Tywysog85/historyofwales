@@ -937,6 +937,11 @@ EXTRA[_PEACEP.TOP] = _PEACEP.TOP_CREDIT
 PAGE["story-voice-for-peace.html"] = "c:" + _PEACEP.TOP + "@50% 50%"
 for _fig in _PEACEP.FIGS.values():
     EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
+import petitionguide as _PGP
+EXTRA[_PGP.TOP] = _PGP.TOP_CREDIT
+PAGE["story-peace-petition-guide.html"] = "c:" + _PGP.TOP + "@50% 30%"
+for _fig in _PGP.FIGS.values():
+    EXTRA[_fig[0]] = (_fig[1], _fig[2], _fig[3], _fig[4], _fig[5])
 import worldchangers as _WCHP
 EXTRA[_WCHP.TOP] = _WCHP.TOP_CREDIT
 PAGE["story-changed-the-world.html"] = "c:" + _WCHP.TOP + "@50% 50%"
