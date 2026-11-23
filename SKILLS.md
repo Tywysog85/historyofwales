@@ -159,3 +159,7 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 - `tools/library/make_myvyrian.py <myvyrianarchaiol00joneuoft_hocr.html>` makes Division I (poetry, pp. 1–382, `PARTS` by printed page). Page numbers from the running heads (leaf = page + 37); notes are smaller type (x_size < 42); the right column starts near 0.44 W; a wider gap is a new stanza; a line in small letters ends the line before.
 - Then `vote_slips.py myvyrian-archaiology welsh poem <jone_djvu.txt> <jone00_djvu.txt> --freq`: the three scans share slips, so `--freq` keeps a vote only where the book and the library's Welsh back the new word. Small-caps titles and "ai cant" lines are mended by hand (`HEAD_WORDS`, `HEAD_FIX`, `PARA_FIX`).
 - Still to do: Division II (Triads, Bonedd y Saint, the Bruts, pp. 383–750) and III (wisdom, proverbs, laws, music, pp. 751–1270); Brut Tysilio is already its own book.
+
+### A long read with a new Commons picture, from the cloud (24 November 2026)
+- Commons answered from the cloud this time: add an `EXTRA` line and a `PAGE` line in `src/pictures.py` ("c:<file>"), build, then `python3 tools/fetch_photos.py` saves the WebP copies; commit them with `src/photo_files.json`. If it gets 429, use the GitHub route.
+- A timeline event in a long read's `EVENTS` makes its own event page, which must pass the five-minute check too: leave `EVENTS` empty unless the event has a long text (src/wallace.py).

@@ -396,7 +396,6 @@ events/llywelyn-strikes-back
 events/llywelyn-wins-at-aberconwy
 events/mac-strikes-at-tryweryn
 events/macsen-wledig
-events/madog-ap-llywelyns-revolt
 events/madog-sails-west
 events/madogs-voyage-in-print
 events/maelgwn-and-the-yellow-plague

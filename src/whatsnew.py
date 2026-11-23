@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-24", "William Wallace and the Britons: the Scottish hero called “the Welshman”", "William Wallace a’r Brythoniaid: arwr yr Alban a elwid “y Cymro”",
+     "A new long read: the hero of Stirling Bridge signed himself Willelmus Wallensis, William the Welshman. The Britons of Strathclyde who spoke the sister tongue of Welsh, the family that may have come north from Oswestry, the seal that names his father, and the king who fought Wales and Scotland alike.",
+     "Erthygl newydd: llofnododd arwr Pont Stirling ei hun yn Willelmus Wallensis, Gwilym y Cymro. Brythoniaid Ystrad Clud a siaradai chwaer-iaith y Gymraeg, y teulu a allai fod wedi dod i’r gogledd o Groesoswallt, y sêl sy’n enwi ei dad, a’r brenin a ymladdodd yn erbyn Cymru a’r Alban fel ei gilydd.",
+     "story-wallace.html"),
     ("2026-11-23", "The presidents of America with Welsh roots", "Arlywyddion America o dras Gymreig",
      "A new long read on the American presidents claimed for Wales: Thomas Jefferson, whose family came ‘from near the mountain of Snowdon’, James Monroe, whose mother was of a Welsh family, and the rest of the list checked one by one, with my honest count.",
      "Darlleniad hir newydd am arlywyddion America a hawliwyd i Gymru: Thomas Jefferson, y daeth ei deulu ‘o gyffiniau’r Wyddfa’, James Monroe, yr oedd ei fam o deulu Cymreig, a gweddill y rhestr wedi’i gwirio fesul un, gyda’m cyfrif gonest.",

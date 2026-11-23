@@ -79,6 +79,7 @@ CY_NAMES = {
     "story-first-britons": "y-brythoniaid-cyntaf",
     "story-pytheas": "pytheas-a-r-brythoniaid",
     "story-first-church": "yr-eglwys-gyntaf",
+    "story-wallace": "william-wallace-a-r-brythoniaid",
     "story-changed-the-world": "cymry-a-newidiodd-y-byd",
     "story-hillforts": "bryngaerau-cymru",
     "story-black-ox-bank": "banc-yr-eidion-du",

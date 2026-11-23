@@ -159,6 +159,7 @@ PAGE = {
     "story-joseph.html": "c:Glastonbury Abbey Ruins 2.JPG",
     "story-aberfan.html": "g:place-aberfan",
     "story-patrick.html": "g:place-stdavids",
+    "story-wallace.html": "c:Wallace Monument, Stirling, Scotland-LCCN2002695056.jpg@50% 40%",  # the Wallace Monument, Library of Congress photochrom
     "story-tryweryn.html": "g:place-celyn@50% 55%",
     "story-epynt.html": "g:place-epynt",
     "story-place-names-2026.html": "c:Aberdare town centre, (2) 8.15.jpg",
@@ -757,6 +758,8 @@ import town_pics as _TP  # noqa: E402
 EXTRA.update({k: v for k, v in _TP.EXTRA.items() if k not in EXTRA})
 
 # The Juvencus manuscript itself, for its book page and its card (Ifan, 16 November 2026)
+EXTRA["Wallace Monument, Stirling, Scotland-LCCN2002695056.jpg"] = ("Detroit Publishing Company, Library of Congress", "Public domain", _PD,
+    "The Wallace Monument above Stirling, a photochrom of about 1890 to 1900", "Cofeb Wallace uwchben Stirling, ffotocrom tua 1890 i 1900")
 EXTRA["Juvencus cryptogram.jpg"] = ("Cambridge University Library, MS Ff.4.42", "Public domain", _PD,
     "A page of the Juvencus manuscript, with the cryptogram of Bishop Cyfeilliog, 9th century",
     "Tudalen o lawysgrif Juvencus, gyda chryptogram yr Esgob Cyfeilliog, y nawfed ganrif")
