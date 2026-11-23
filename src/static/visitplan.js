@@ -347,23 +347,32 @@
     st.p = null; st.x = []; st.nf = 0;
     go(true);
   });
-  document.getElementById("vp-q").addEventListener("input", function () { delete this.dataset.at; });
+  document.getElementById("vp-q").addEventListener("input", function () { delete this.dataset.at; var g = document.getElementById("vp-geo"); if (g) g.hidden = true; });
   document.getElementById("vp-loc").addEventListener("click", function () {
-    var b = this, err = document.getElementById("vp-err");
-    if (!navigator.geolocation) return;
-    b.disabled = true;
-    navigator.geolocation.getCurrentPosition(function (p) {
-      b.disabled = false;
-      var at = "@" + p.coords.latitude.toFixed(2) + "," + p.coords.longitude.toFixed(2);   // to about a kilometre: enough for a day out, and kept on your device
+    /* the device's real location (site.js, hwFindMe, 23 Nov 2026): it used to give up silently, or plan from a rough guess outside Wales and find nothing */
+    var b = this, err = document.getElementById("vp-err"), note = document.getElementById("vp-geo"), label = b.innerHTML;
+    function say(el, m) { if (el) { el.hidden = !m; el.textContent = m || ""; } }
+    say(err, ""); say(note, "");
+    if (!window.hwFindMe) { say(err, T("Your location could not be found. Type a town instead.", "Methwyd canfod eich lleoliad. Teipiwch dref yn lle hynny.")); return; }
+    b.disabled = true; b.textContent = T("Finding you…", "Yn chwilio amdanoch…");
+    hwFindMe(D.t, function (at) {
+      b.disabled = false; b.innerHTML = label;
       var q = document.getElementById("vp-q");
-      q.value = T("My location", "Fy lleoliad"); q.dataset.at = at;
-      fromForm(); st.from = at; st.p = null; st.x = []; st.nf = 0;
+      if (at.mine) {
+        var ll = "@" + at.lat.toFixed(2) + "," + at.lon.toFixed(2);   // to about a kilometre: enough for a day out, and kept on your device
+        q.value = T("My location", "Fy lleoliad"); q.dataset.at = ll;
+        fromForm(); st.from = ll;
+      } else {
+        q.value = at.name; delete q.dataset.at;
+        fromForm(); st.from = at.name;
+      }
+      st.p = null; st.x = []; st.nf = 0;
       go(true);
-    }, function () {
-      b.disabled = false;
-      err.hidden = false;
-      err.textContent = T("Your location could not be found. Type a town instead.", "Methwyd canfod eich lleoliad. Teipiwch dref yn lle hynny.");
-    }, { timeout: 10000, maximumAge: 600000 });
+      say(note, at.note);
+    }, function (m) {
+      b.disabled = false; b.innerHTML = label;
+      say(err, m);
+    });
   });
   outEl.addEventListener("click", function (ev) {
     var b = ev.target.closest("button");

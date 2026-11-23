@@ -345,8 +345,8 @@
       else flyTo(rows[list[0][1]][3], rows[list[0][1]][4], maxW() / 3);
     }, function () {
       nearBtn.disabled = false;
-      nearMsg("We could not get your location. Check that location is allowed for this site.", "Ni allem gael eich lleoliad. Gwiriwch fod lleoliad wedi’i ganiatáu i’r wefan hon.");
-    }, { enableHighAccuracy: false, timeout: 12000, maximumAge: 600000 });
+      nearMsg("I could not get your location. Check that Location is turned on and allowed for this site.", "Methais gael eich lleoliad. Gwiriwch fod Lleoliad ymlaen ac wedi’i ganiatáu i’r wefan hon.");
+    }, { enableHighAccuracy: true, timeout: 20000, maximumAge: 0 });   // a real fix, not a cached rough guess (23 Nov 2026)
   });
   function nearMsg(en, c) { card.innerHTML = '<p class="eyebrow">' + bi("Near you", "Yn agos atoch") + "</p><p>" + bi(en, c) + "</p>"; }
 
