@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Twelve new pages from the Dictionary of Welsh Biography and Coflein", "Deuddeg tudalen newydd o’r Bywgraffiadur a Coflein",
+     "Eight new lives: Cadwgan ap Bleddyn, king of Powys; Rhys ap Maredudd of Dryslwyn; Sir Gruffudd Llwyd; Gruffudd Young, Owain Glyndŵr’s chancellor; and the poets Gwalchmai ap Meilyr, Dafydd Benfras, Madog Benfras and Siôn Cent. And four new places: Ewenny Priory, St Dogmaels Abbey, Brecon Cathedral and the royal crannog of the kings of Brycheiniog on Llyn Syfaddan.",
+     "Wyth bywyd newydd: Cadwgan ap Bleddyn, brenin Powys; Rhys ap Maredudd o’r Dryslwyn; Syr Gruffudd Llwyd; Gruffudd Young, canghellor Owain Glyndŵr; a’r beirdd Gwalchmai ap Meilyr, Dafydd Benfras, Madog Benfras a Siôn Cent. A phedwar lle newydd: Priordy Ewenni, Abaty Llandudoch, Eglwys Gadeiriol Aberhonddu a chrannog brenhinol brenhinoedd Brycheiniog ar Lyn Syfaddan.",
+     "place-llangorse-crannog.html"),
     ("2026-11-23", "Twelve old books of the Cymry and the Ancient Britons in the library", "Deuddeg hen lyfr am y Cymry a’r Hen Frytaniaid yn y llyfrgell",
      "Twelve more old books to read in full as scans, from Humphrey Llwyd’s Breviary of Britayne and Sir John Price’s Defence of the British History, both of 1573, and John Davies’s Welsh grammar of 1621, to Peter Roberts’s Sketch of the Early History of the Cymry, or Ancient Britons (1803), Probert’s Ancient Laws of Cambria (1823), Drych y Prif Oesoedd in English (1834) and R. W. Morgan’s Hanes yr Hen Gymry (1860).",
      "Deuddeg hen lyfr arall i’w darllen yn llawn fel sganiau, o Breviary of Britayne Humphrey Llwyd ac Amddiffyn Hanes y Brytaniaid gan Syr John Prys, y ddau o 1573, a gramadeg Cymraeg John Davies o 1621, hyd Sketch of the Early History of the Cymry, or Ancient Britons gan Peter Roberts (1803), Ancient Laws of Cambria gan Probert (1823), Drych y Prif Oesoedd yn Saesneg (1834) a Hanes yr Hen Gymry R. W. Morgan (1860).",
