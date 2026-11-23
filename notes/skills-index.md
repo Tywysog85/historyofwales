@@ -283,3 +283,32 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Checking Commons file names and sources when the cloud is blocked (19 November 2026): lines 1753–1755
 - 1700s books from two kinds of archive.org scan, and research files through the PC (19 November 2026): lines 1757–1760
 - Fact-checking a news article the cloud cannot open (Crymych fort, 19 November 2026): lines 1762–1765
+
+**Moved from New skills (23 November 2026, evening tidy)**
+
+- Famous old poems, one file per poem (23 November 2026): lines 1821–1824
+- Ifan's 3D reconstructions (23 November 2026): lines 1826–1829
+- Five-minute build check (23 November 2026): lines 1831–1834
+- Keeping an author off the Books and authors shelf (23 November 2026): lines 1836–1837
+- Fixing faults in a 3D court from screenshots (Llys Rhosyr, 23 November 2026): lines 1839–1843
+- Ten-minute castle sets, one file per castle (23 November 2026): lines 1845–1848
+- Deep-link sub-headings and link buttons in long text (23 November 2026): lines 1850–1851
+- A printable form inside a long read; sites that block robots; phone overflow (23 November 2026): lines 1853–1856
+- Home hero and words band tidy (23 November 2026): lines 1858–1859
+- Listing a YouTube channel from the cloud, and English/Welsh pairs (Cadw videos, 23 November 2026): lines 1861–1862
+- Renaming an event, a ground with no place page, and events that link as a set (23 November 2026): lines 1864–1868
+- Mending broken outside links (23 November 2026): lines 1870–1871
+- Two long reads in one file, and the Pennal Letter's full text (23 November 2026): lines 1873–1874
+- "Use my location" that finds the real place (23 November 2026): lines 1876–1879
+- Naming the Welsh region beside a bare area (23 November 2026): lines 1881–1884
+- Phone-only rows in the Menu, numbers without gaps (23 November 2026): lines 1886–1887
+- Ages bar above the timeline; a swipe row that widened the phone page (23 November 2026): lines 1889–1890
+- A landing page outside the Menu, and timeline dates with no short page (Welsh overseas, 23 November 2026): lines 1892–1895
+- Sport pages in their own file, and checking facts when news sites are blocked (Calzaghe, Johnny Owen, 23 November 2026): lines 1897–1900
+- Ten-minute rewrite of an event page from an old book's own text (Welsh Tract, 23 November 2026): lines 1902–1905
+- Third-review fixes: progress labels, Cite, per-language structured data (23 November 2026): lines 1907–1912
+- Google titles and descriptions (23 November 2026): lines 1914–1917
+- Google pages to ten minutes; companion intros for old texts (23 November 2026): lines 1919–1922
+- Phone screenshots need a local server (23 Nov 2026): lines 1924–1926
+- Sweeping archive.org for Library books (23 November 2026): lines 1928–1931
+- Old books from the Bavarian State Library's own OCR (Peter Roberts 1803, 23 November 2026): lines 1933–1935

@@ -46,22 +46,3 @@ GROW["machynlleth"] = dict(en=[
 ])
 
 
-GROW["rhuddlan"] = dict(en=[
-    "## The red bank",
-    "Rhuddlan joins rhudd, red, and glan, a bank, for the town stands on the red banks of the Clwyd. People were here very early: in 2021 archaeologists announced more than 300 stone tools and other finds from a camp by the river more than 9,000 years old, on a par with the oldest Middle Stone Age site known in Wales.[[cite:g09-morgan-handbook,g72-bbc-rhuddlan-tools]]",
-    "## Twthill and the burh",
-    "Rhuddlan was the stronghold of Gruffudd ap Llywelyn, king of all Wales, and in 1073, at King William’s command, a Norman castle was built on its site and given to Robert of Rhuddlan, a cousin of Earl Hugh of Chester. Its motte still stands at Twthill, the site of the town’s first castle.[[cite:g11-lloyd-north,g72-bbc-rhuddlan-tools]]",
-    "## The coins of the princes",
-    "By the time of Domesday Book in 1086, the little Norman borough at Rhuddlan had eighteen burgesses, brought in to serve the garrison, and they had their own church, their own mint, and their mills and fisheries on the Clwyd.[[cite:g11-lloyd-north]]",
-    "## People of Rhuddlan",
-    "Among the people of Rhuddlan is the photographer Philip Jones Griffiths, born here on 18 February 1936, a Welsh speaker who took up the camera at fourteen and whose pictures of the Vietnam War changed photojournalism.[[cite:pm-pjg-dwb,g72-indy-pjg]]",
-], cy=[
-    "## Y lan goch",
-    "Mae Rhuddlan yn cyfuno rhudd a glan, oherwydd saif y dref ar lannau cochion afon Clwyd. Roedd pobl yma’n gynnar iawn: yn 2021 cyhoeddodd archaeolegwyr dros 300 o offer carreg a darganfyddiadau eraill o wersyll wrth yr afon dros 9,000 oed, ochr yn ochr â’r safle hynaf o Oes Ganol y Cerrig sy’n hysbys yng Nghymru.[[cite:g09-morgan-handbook,g72-bbc-rhuddlan-tools]]",
-    "## Twthill a’r dref gaerog",
-    "Rhuddlan oedd cadarnle Gruffudd ap Llywelyn, brenin Cymru gyfan, ac yn 1073, ar orchymyn y Brenin Wiliam, codwyd castell Normanaidd ar ei safle a’i roi i Robert o Ruddlan, cefnder i’r Iarll Hugh o Gaer. Saif ei fwnt o hyd yn Twthill, safle castell cyntaf y dref.[[cite:g11-lloyd-north,g72-bbc-rhuddlan-tools]]",
-    "## Arian y tywysogion",
-    "Erbyn Llyfr Domesday yn 1086, roedd gan fwrdeistref fechan y Normaniaid yn Rhuddlan ddeunaw o fwrdeisiaid, a ddygwyd yno i wasanaethu’r garsiwn, ac roedd ganddynt eu heglwys eu hunain, eu bathdy eu hunain, a’u melinau a’u pysgodfeydd ar afon Clwyd.[[cite:g11-lloyd-north]]",
-    "## Pobl Rhuddlan",
-    "Ymhlith pobl Rhuddlan mae’r ffotograffydd Philip Jones Griffiths, a aned yma ar 18 Chwefror 1936, siaradwr Cymraeg a gydiodd yn y camera yn bedair ar ddeg oed ac y newidiodd ei luniau o Ryfel Fietnam ffotonewyddiaduraeth.[[cite:pm-pjg-dwb,g72-indy-pjg]]",
-])

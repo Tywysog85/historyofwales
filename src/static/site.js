@@ -144,10 +144,12 @@
     if (i < 0) n = e.shiftKey ? a.length - 1 : 0;
     e.preventDefault(); a[(n + a.length) % a.length].focus();
   });
-  /* the menu's groups are <details>, open in the HTML; every group starts open on phones too (Ifan, 19 Nov 2026), and a tap folds one */
+  /* the menu's groups are <details>, open in the HTML so wide screens and no-JavaScript readers see every link; on phones they start folded */
   if (menu) {
     var narrow = window.matchMedia && matchMedia("(max-width: 760px)");
     Array.prototype.forEach.call(menu.querySelectorAll("details.menu-group"), function (el) {
+      /* phones: the six headings (and the ages) start folded, one tap opens each (the mega menu plan, Ifan 21 Nov 2026) */
+      if (narrow && narrow.matches) el.open = false;
       el.addEventListener("toggle", function () { if (!el.open && !(narrow && narrow.matches)) el.open = true; });
     });
   }
@@ -193,7 +195,7 @@
     if (!("IntersectionObserver" in window) || reduce) { els.forEach(function (el) { el.classList.add("in"); }); return; }
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
+    }, { rootMargin: "0px 0px -4% 0px", threshold: 0 });  /* threshold 0: a tall block (the twelve age cards) shows as soon as its top edge is on screen (Ifan, 23 Nov 2026) */
     els.forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 70 + "ms"; io.observe(el); });
   }
   reveal();
@@ -593,6 +595,10 @@
       var la = best.coords.latitude, lo = best.coords.longitude, acc = best.coords.accuracy || 0, at = { lat: la, lon: lo, name: T("you", "chi"), mine: true, note: "" };
       var near = null, nd = 1e9;
       (towns || []).forEach(function (t) { if (/^(Chester|Shrewsbury|Hereford)$/.test(t[0])) return; var d = km(la, lo, t[2], t[3]); if (d < nd) { nd = d; near = t; } });
+      /* A rough fix outside Wales is almost always a computer guessing from its internet connection (the internet company's
+         address, often in England), not the reader really being there (Ifan, near Llanwrtyd Wells, was sent to Chepstow, 23 Nov 2026). */
+      if (near && nd > 35 && acc > 5000) return fail(T("Your device couldn’t tell where you really are. It only guessed from your internet connection, and that guess is outside Wales, which is usually the internet company’s address, not yours. Please type your town instead. On a computer, turning on Location (Windows: Settings, Privacy & security, Location) and using Wi-Fi gives a better fix; phones use GPS.",
+        "Methodd eich dyfais â dweud ble rydych chi go iawn. Dim ond dyfalu o’ch cysylltiad rhyngrwyd wnaeth hi, ac mae’r dyfaliad hwnnw y tu allan i Gymru, sef cyfeiriad y cwmni rhyngrwyd fel arfer, nid eich un chi. Teipiwch eich tref yn lle hynny. Ar gyfrifiadur, mae troi Lleoliad ymlaen (Windows: Settings, Privacy & security, Location) a defnyddio Wi-Fi yn rhoi gwell canlyniad; mae ffonau’n defnyddio GPS."));
       if (near && nd > 35) {
         var tn = T(near[0], near[1]);
         at = { lat: near[2], lon: near[3], name: tn, mine: false, note: T("You seem to be outside Wales, so I’ve started from " + tn + ", the nearest town in Wales.", "Mae’n ymddangos eich bod y tu allan i Gymru, felly dw i wedi dechrau o’r dref agosaf yng Nghymru: " + tn + ".") };

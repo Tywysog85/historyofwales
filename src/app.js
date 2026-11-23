@@ -36,7 +36,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   var STILL_IMG = { land: null, dragon: null, ref: null };
   /* how the pictures were taken (tools: see SKILLS.md "Still pictures of the 3D land"): w = page width, d = pixels per CSS pixel,
      h = hero height, b = how far the bottom of the picture runs below the row of figures (p) or the hero's foot (w) */
-  var STILL_REF = { p: { w: 390, d: 1.5, h: 1191, b: 220 }, w: { w: 1440, d: 1.5, h: 612, b: 0 } };
+  var STILL_REF = { p: { w: 390, d: 1.5, h: 1191, b: 220 }, w: { w: 1440, d: 1.5, h: 650, b: 0 } };
   var MONTHS_EN = ["January","February","March","April","May","June","July","August","September","October","November","December"];
   var MONTHS_CY = ["Ionawr","Chwefror","Mawrth","Ebrill","Mai","Mehefin","Gorffennaf","Awst","Medi","Hydref","Tachwedd","Rhagfyr"];
 
@@ -160,7 +160,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
          haze by day: a light grey mist read as a flat grey sheet behind the castle at night (Ifan, 13 Nov 2026), so keep it dark. */
       var vm = cx.createLinearGradient(0, eb - eh * 0.7, 0, H), mistC = mixHex(mixHex(SKY.sky[2], SKY.sky[1], 0.45), mixHex("#262b3d", "#444d68", SKY.sun), 0.7), vc = hex(mistC).join(",");
       vm.addColorStop(0, "rgba(" + vc + ",0)"); vm.addColorStop(0.34, "rgba(" + vc + ",.9)"); vm.addColorStop(0.55, "rgba(" + vc + ",1)"); vm.addColorStop(1, SKY.sky[3]); cx.fillStyle = vm; cx.fillRect(0, eb - eh * 0.7, W, H);
-      if (STILLP) drawStillLand(stacked);
+      /* the still and the 3D are never drawn together: they never line up exactly (the 3D moves with the scroll and the screen size),
+         and the two castles showed two flags (Ifan, 23 Nov 2026). The 3D takes over at once, with no fade, when the still was showing. */
+      if (STILLP && !(L3 && HCL3.shown)) drawStillLand(stacked);
       if (L3) {
         if (!FLAG) FLAG = flagArt(); /* the mountains stand close behind the castle (Ifan, 14 Nov 2026): on phones and in phone desktop mode they are drawn 1.2 times bigger and lower, and the moor melts away sooner (fade, metres from the eye) so little flat ground shows between the castle and the mountains */
         var mk = stacked ? 1.2 : 1, mdy = stacked ? 0.1 : 0.02;
@@ -365,17 +367,17 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
         SLOW = true;
         var narrowS = Math.min(innerWidth, screen.width) < 1100, sky = SKY.sun > 0.5 ? "day" : "night";
         STILL_IMG.ref = narrowS ? STILL_REF.p : STILL_REF.w;
-        var li = new Image(); li.onload = function () { STILL_IMG.land = li; }; li.onerror = function () { STILL_IMG.failed = 1; }; li.src = "hero-land-" + (narrowS ? "p" : "w") + "-" + sky + ".webp?v=2"; /* raise v whenever the still pictures are retaken: sw.js serves cached files first */
+        var li = new Image(); li.onload = function () { STILL_IMG.land = li; }; li.onerror = function () { STILL_IMG.failed = 1; }; li.src = "hero-land-" + (narrowS ? "p" : "w") + "-" + sky + ".webp?v=4"; /* raise v whenever the still pictures are retaken: sw.js serves cached files first */
         var di = new Image(); di.onload = function () { STILL_IMG.dragon = di; }; di.src = "dragon-red.webp?v=2";
       } else if (gl3 && !lowMem && !(navigator.connection && navigator.connection.saveData)) {
         window.HCD3_WANT = window.HCL3_WANT = 1;
         var narrowP = Math.min(innerWidth, screen.width) < 1100; STILL_IMG.ref = narrowP ? STILL_REF.p : STILL_REF.w;
-        var lp = new Image(); lp.onload = function () { STILL_IMG.land = lp; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (SKY.sun > 0.5 ? "day" : "night") + ".webp?v=2"; /* the preview: same file and number as the still pictures below */
+        var lp = new Image(); lp.onload = function () { STILL_IMG.land = lp; cl.style.transition = "none"; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (SKY.sun > 0.5 ? "day" : "night") + ".webp?v=4"; /* the preview: same file and number as the still pictures below */
         var c3 = document.createElement("canvas"); c3.id = "sky3d"; c3.setAttribute("aria-hidden", "true"); cv.after(c3);
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
         /* the 3D scene starts downloading once the page itself has loaded, so the words, fonts and pictures come first on a slow phone */
         var go3 = function () {
-          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=11"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
+          var s3 = document.createElement("script"); s3.type = "module"; s3.src = "hero3d.js?v=13"; /* raise the number whenever hero3d.js changes, so browsers fetch the new one */ s3.onerror = function () { window.HCD3_WANT = window.HCL3_WANT = 0; c3.remove(); cl.remove(); }; document.head.appendChild(s3);
           setTimeout(function () { if (!(window.HCD3 && HCD3.ready)) window.HCD3_WANT = 0; if (!(window.HCL3 && HCL3.ready)) { window.HCL3_WANT = 0; cl.remove(); } }, 15000);
         };
         if (document.readyState === "complete") go3(); else window.addEventListener("load", go3, { once: true });
@@ -396,55 +398,40 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   } else { window.addEventListener("scroll", function () { if (window.scrollY < H) draw(); }, { passive: true }); }
   size();
 
-  /* ---------- Word strip: two rows. The top row drifts by itself and can be dragged, swiped or scrolled either way;
-     the gold row under it always moves the opposite way (dragging or swiping the gold row works too, the other way round). */
+  /* ---------- Word strip: the six Menu headings drift by themselves and can be dragged, swiped or wheeled either way.
+     It moves with a GPU transform on the track, not by scrolling, so it glides at any speed with no stutter (Ifan, 23 Nov 2026:
+     "this is stuttering, fix it"; scrolling snaps to whole pixels and repaints the picture-painted words every frame).
+     On phones the words stand still, two a row (v6.css), and nothing moves. */
   (function () {
     var m = document.getElementById("marquee"); if (!m) return;
-    var nav = m.parentNode, under = nav.querySelector(".mq-under"), tr2 = under && under.firstElementChild;
-    var tr = m.firstElementChild, hold = false, idle = 0, pos = 0, down = null, moved = false, last = 0, h2 = 0, seen = 0, off = 0;
-    function half() { return tr.children[tr.children.length / 2].offsetLeft - tr.children[0].offsetLeft; }
-    /* the gold row is four copies of the same words, so it loops after a quarter of its width. It follows how far the top
-       row has moved (not where it is), so the top row's jump back to the start each loop doesn't show in the gold row. */
-    function sync() {
-      var d = m.scrollLeft - seen; seen = m.scrollLeft;
-      if (!tr2) return; if (!h2) h2 = tr2.scrollWidth / 4; if (h2 <= 0) return;
-      off = ((off + d) % h2 + h2) % h2; tr2.style.transform = "translate3d(" + (off - h2).toFixed(1) + "px,0,0)";
-    }
-    function shift(by) { var b = m.scrollLeft; m.scrollLeft = b + by; seen += m.scrollLeft - b; return m.scrollLeft - b; }
-    function wrap() { var h = half(); if (h <= 0) return; if (m.scrollLeft >= h) shift(-h); else if (m.scrollLeft <= 0) shift(h); pos = m.scrollLeft; }
+    var nav = m.parentNode, tr = m.firstElementChild, off = 0, hold = false, idle = 0, down = null, moved = false, last = 0, H = 0;
+    function half() { var k = tr.children[tr.children.length / 2]; return k && k.offsetParent ? k.offsetLeft - tr.children[0].offsetLeft : 0; }
+    function still() { return tr.scrollWidth <= m.clientWidth + 2 || half() <= 0; }
+    function put() { if (H > 0) off = ((off % H) + H) % H; tr.style.transform = "translate3d(" + (-off).toFixed(2) + "px,0,0)"; }
     function rest(ms) { idle = performance.now() + (ms || 2500); }
-    m.addEventListener("scroll", function () { if (Math.abs(m.scrollLeft - pos) > 2) { wrap(); } sync(); }, { passive: true });
-    window.addEventListener("resize", function () { h2 = 0; sync(); }, { passive: true });
+    function measure() { H = half(); if (still()) { H = 0; tr.style.transform = ""; } else put(); }
+    window.addEventListener("resize", measure, { passive: true }); measure();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
     nav.addEventListener("pointerenter", function (e) { if (e.pointerType === "mouse") hold = true; });
     nav.addEventListener("pointerleave", function () { hold = false; rest(600); });
-    m.addEventListener("touchstart", function () { rest(4000); }, { passive: true });
-    m.addEventListener("touchmove", function () { rest(4000); }, { passive: true });
-    m.addEventListener("wheel", function () { rest(); }, { passive: true });
-    nav.addEventListener("focusin", function () { hold = true; }); nav.addEventListener("focusout", function () { hold = false; rest(); });
-    /* mouse drag on either row; a finger on the gold row (the top row scrolls natively) */
-    function grab(x, sign) { down = { x: x, s: m.scrollLeft, k: sign }; moved = false; }
-    function drag(x) {
-      var dx = (x - down.x) * down.k;
+    nav.addEventListener("focusin", function (e) { hold = true; if (!H) return; var a = e.target.closest && e.target.closest("a"); if (a) { off = a.offsetLeft - 40; put(); } });
+    nav.addEventListener("focusout", function () { hold = false; rest(); });
+    m.addEventListener("wheel", function (e) { if (!H || Math.abs(e.deltaX) <= Math.abs(e.deltaY)) return; e.preventDefault(); off += e.deltaX; put(); rest(); }, { passive: false });
+    /* drag with a mouse or a finger; a finger moving up or down still scrolls the page (touch-action: pan-y in v6.css) */
+    nav.addEventListener("pointerdown", function (e) { if (!H || (e.pointerType === "mouse" && e.button)) return; down = { x: e.clientX, o: off }; moved = false; rest(4000); });
+    window.addEventListener("pointermove", function (e) {
+      if (!down) return; var dx = e.clientX - down.x;
       if (!moved && Math.abs(dx) > 5) { moved = true; nav.classList.add("drag"); }
-      if (moved) { m.scrollLeft = down.s - dx; sync(); var h = half(); if (m.scrollLeft <= 0) down.s += shift(h); else if (m.scrollLeft >= h) down.s += shift(-h); pos = m.scrollLeft; }
-    }
-    function drop() { if (!down) return; down = null; if (moved) { setTimeout(function () { nav.classList.remove("drag"); moved = false; }, 0); rest(); } }  // moved clears after the click it cancels, so a drag that ends off a word never swallows the next tap
-    nav.addEventListener("pointerdown", function (e) { if (e.pointerType !== "mouse" || e.button) return; grab(e.clientX, under && under.contains(e.target) ? -1 : 1); });
-    window.addEventListener("pointermove", function (e) { if (down && down.mouse !== false) drag(e.clientX); });
-    window.addEventListener("pointerup", drop);
-    if (under) {
-      under.addEventListener("touchstart", function (e) { grab(e.touches[0].clientX, -1); down.mouse = false; rest(4000); }, { passive: true });
-      under.addEventListener("touchmove", function (e) { if (down) { drag(e.touches[0].clientX); rest(4000); } }, { passive: true });
-      under.addEventListener("touchend", drop, { passive: true });
-    }
+      if (moved) { off = down.o - dx; put(); rest(4000); }
+    });
+    function drop() { if (!down) return; down = null; if (moved) { setTimeout(function () { nav.classList.remove("drag"); moved = false; }, 0); rest(); } }  // moved clears after the click it cancels
+    window.addEventListener("pointerup", drop); window.addEventListener("pointercancel", drop);
     nav.addEventListener("click", function (e) { if (moved) { e.preventDefault(); moved = false; } }, true);
     nav.addEventListener("dragstart", function (e) { e.preventDefault(); });
-    m.scrollLeft = pos = 1; seen = m.scrollLeft; sync();
     if (reduce) return;
     requestAnimationFrame(function step(t) {
       var dt = Math.min(50, t - (last || t)); last = t;
-      if (!hold && !down && t > idle) { pos += dt * 0.04; var h = half(); if (h > 0 && pos >= h) { pos -= h; shift(-h); } m.scrollLeft = pos; sync(); }
-      else pos = m.scrollLeft;
+      if (H && !hold && !down && t > idle) { off += dt * 0.04; put(); }
       requestAnimationFrame(step);
     });
   })();
@@ -654,7 +641,10 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   var tlEra = "all", tlTopic = "", evEls = [], active = -1, shownYear = EVENTS[0][E_Y], yrAnim = null;
   function setTlEra(v) { tlEra = v; renderTimeline(); }
   /* subject pills under the ages (site audit, November 2026): "Turning points" keeps the filled markers only;
-     a subject keeps the events its topic guide would list (build.py TLT, EVT). Tap again to show everything. */
+     a subject keeps the events its topic guide would list (build.py TLT, EVT).
+     Since 23 Nov 2026 (Ifan): "All" first, then Turning points, then the subjects A to Z in the page's language;
+     one at a time (a tap on another swaps it, "All" shows everything); a tap scrolls down to the events kept,
+     and the age cards count only those events, so the change can be seen at once. */
   function tlKeep(e, i) {
     if (!tlTopic) return true;
     if (tlTopic === "key") return !!e[E_KEY];
@@ -662,10 +652,16 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
   }
   function topicChips() {
     var el = $("#tl-topic"); if (!el || !D.TLT) return;
-    var sl = el.scrollLeft, n = function (k) { var c = 0; EVENTS.forEach(function (e, i) { if ((tlEra === "all" || e[E_ERA] === tlEra) && (k === "key" ? e[E_KEY] : D.EVT[i] && D.EVT[i].indexOf(+k) >= 0)) c++; }); return c; };
-    var opts = [["key", T("Turning points", "Trobwyntiau")]].concat(D.TLT.map(function (t, k) { return [String(k), T(t[1], t[2])]; }));
+    var sl = el.scrollLeft, n = function (k) { var c = 0; EVENTS.forEach(function (e, i) { if ((tlEra === "all" || e[E_ERA] === tlEra) && (k === "" || (k === "key" ? e[E_KEY] : D.EVT[i] && D.EVT[i].indexOf(+k) >= 0))) c++; }); return c; };
+    var key = function (w) { w = w.replace(/^(The|Yr?) /, ""); return lang === "cy" ? w.replace(/^Ch/, "Cz") : w; };  /* Welsh A to Z: Ch comes after C */
+    var subj = D.TLT.map(function (t, k) { return [String(k), T(t[1], t[2])]; }).sort(function (a, b) { return key(a[1]).localeCompare(key(b[1]), lang); });
+    var opts = [["", T("All", "Y cyfan")], ["key", T("Turning points", "Trobwyntiau")]].concat(subj);
     el.innerHTML = opts.map(function (o) { var c = n(o[0]); return c || tlTopic === o[0] ? '<button type="button" class="chip tl-subj" data-v="' + o[0] + '" aria-pressed="' + (tlTopic === o[0]) + '">' + esc(o[1]) + ' <span class="c-dates">' + c + "</span></button>" : ""; }).join("");
-    el.onclick = function (ev) { var b = ev.target.closest(".chip"); if (!b) return; tlTopic = tlTopic === b.dataset.v ? "" : b.dataset.v; renderTimeline(); };
+    el.onclick = function (ev) {
+      var b = ev.target.closest(".chip"); if (!b) return;
+      if (tlTopic !== b.dataset.v) { tlTopic = b.dataset.v; renderTimeline(); }
+      var first = $("#events li"); if (first) goTo(first);
+    };
     chipRowKeep(el, sl);
   }
   /* the list of ages folds behind one "Choose an age" button, which opens it and names the age chosen,
@@ -710,7 +706,8 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $("#tl-count").textContent = n + " " + T("events", "digwyddiad");
     evEls = $$("#events .ev"); active = -1;
     $("#dial-bar").innerHTML = ERAS.map(function (E) { return '<div data-era="' + E.id + '" style="--n:' + counts[E.id] + '" title="' + esc(T(E.en, E.cy)) + '"><i></i></div>'; }).join("");
-    renderAgesBar(counts);
+    var kept = {}; EVENTS.forEach(function (e, i) { if (tlKeep(e, i)) kept[e[E_ERA]] = (kept[e[E_ERA]] || 0) + 1; });
+    renderAgesBar(tlTopic ? kept : counts);
     onScroll();
   }
   /* ---------- Timeline: ages bar (Ifan, 21 Nov 2026) ----------

@@ -111,25 +111,6 @@ GROW["pennal"] = dict(en=[
     "Hanai Llywelyn Goch ap Meurig Hen, a ganodd farwnad Lleucu, o’r teulu uchelwrol a gysylltir â Nannau ym Meirionnydd, ac mae ei gerddi’n rhedeg o tua 1350 i’r wythdegau. Roedd yn gyfaill agos i Iolo Goch, a ganodd ei farwnad, ac ymddengys mai’r ddau ohonynt a arloesodd y cywydd newydd yng ngogledd Cymru. Golygwyd ei waith gan Dafydd Johnston yn 1998.[[cite:g72-gllg,g46-dwb-iolo]]",
 ])
 
-GROW["chirk"] = dict(en=[
-    "## The moor and the Ceiriog",
-    "Y Waun means the moor, while the English name, Chirk, is thought to be an early English form of the river name Ceiriog, first written in 1164–5 as Castelli de Chirc. The town lies on the northern lip of the Ceiriog valley, 14 km south-south-west of Wrecsam, and the canal aqueduct passes into England at its southern end.[[cite:g72-cpat-chirk,g17-cadw-chirk-aq]]",
-    "## Aqueduct and viaduct",
-    "The Llangollen Canal crosses the Ceiriog valley on Thomas Telford’s aqueduct, begun in 1796, side by side with the railway viaduct of 1846–48, before it plunges into the Chirk Tunnel. The aqueduct is part of the Pontcysyllte World Heritage Site, and the little Glyn Valley Tramway, built to carry rock and slate from the Ceiriog quarries, first ended at Gledrid Wharf on the canal nearby.[[cite:g17-cadw-chirk-aq,g17-cadw-chirk-via,g17-cadw-chirk-tun,g72-whs-chirk]]",
-    "## The church of Tysilio",
-    "The parish church of St Mary was probably founded in the late twelfth century, and there are hints of a link with the Welsh holy man St Tysilio. It began as a chapel of the mother church at Llangollen, and before 1275 it passed to Valle Crucis Abbey, which held it until the Dissolution.[[cite:g72-cpat-chirk]]",
-    "## Coal, coaches and football",
-    "Chirk lies on the old road from London to Holyhead, and coal was dug around it. The great footballer Billy Meredith was born here in 1874 and left school at twelve to work as a pony driver at Black Park Colliery. Chirk’s own club won the Welsh Cup five times between 1887 and 1894, and Meredith later won it with them.[[cite:g72-cpat-chirk,g49-bbc-meredith,pi-bmer-dwb]]",
-], cy=[
-    "## Y waun a’r Ceiriog",
-    "Ystyr Y Waun yw’r rhostir, tra credir mai ffurf Saesneg gynnar ar enw’r afon Ceiriog yw’r enw Saesneg, Chirk, a ysgrifennwyd gyntaf yn 1164–5 fel Castelli de Chirc. Saif y dref ar ymyl ogleddol dyffryn Ceiriog, 14 km i’r de-dde-orllewin o Wrecsam, ac mae’r draphont ddŵr yn croesi i Loegr yn ei phen deheuol.[[cite:g72-cpat-chirk,g17-cadw-chirk-aq]]",
-    "## Traphont ddŵr a thraphont reilffordd",
-    "Mae Camlas Llangollen yn croesi dyffryn Ceiriog ar draphont ddŵr Thomas Telford, a ddechreuwyd yn 1796, ochr yn ochr â thraphont reilffordd 1846–48, cyn plymio i Dwnnel y Waun. Mae’r draphont ddŵr yn rhan o Safle Treftadaeth y Byd Pontcysyllte, a daeth Tramffordd fach Dyffryn Glyn, a godwyd i gludo cerrig a llechi o chwareli Ceiriog, i ben gyntaf yng Nglanfa Gledrid ar y gamlas gerllaw.[[cite:g17-cadw-chirk-aq,g17-cadw-chirk-via,g17-cadw-chirk-tun,g72-whs-chirk]]",
-    "## Eglwys Tysilio",
-    "Sefydlwyd eglwys blwyf y Santes Fair ddiwedd y ddeuddegfed ganrif mae’n debyg, ac mae awgrymiadau o gysylltiad â’r gŵr sanctaidd Cymreig Sant Tysilio. Dechreuodd fel capel i’r fam eglwys yn Llangollen, a chyn 1275 aeth i Abaty Glyn y Groes, a’i daliodd hyd y Diddymu.[[cite:g72-cpat-chirk]]",
-    "## Glo, coetsys a phêl-droed",
-    "Saif y Waun ar yr hen ffordd o Lundain i Gaergybi, a chloddiwyd glo o’i chwmpas. Ganed y pêl-droediwr mawr Billy Meredith yma yn 1874, a gadawodd yr ysgol yn ddeuddeg oed i weithio’n yrrwr merlod ym Mhwll Black Park. Enillodd clwb y Waun ei hun Gwpan Cymru bum gwaith rhwng 1887 a 1894, ac enillodd Meredith ef gyda hwy yn nes ymlaen.[[cite:g72-cpat-chirk,g49-bbc-meredith,pi-bmer-dwb]]",
-])
 
 GROW["tretower"] = dict(en=[
     "## The first hall",

@@ -9,7 +9,7 @@
 ::view-transition-new(root) { animation: vt-in .34s ease both }
 @keyframes vt-out { to { opacity: 0 } }
 @keyframes vt-in { from { opacity: 0; transform: translateY(10px) } }
-.narrow { max-width: 47rem }
+.narrow { max-width: var(--wrap) }  /* every page the same width as the wide pages, so the text widens out on big screens (Ifan, 23 Nov 2026) */
 .muted { color: var(--muted) }
 .more-row { margin-top: 1.75rem; display: flex; flex-wrap: wrap; gap: .75rem }
 .btn.ghost { border-color: transparent; padding-inline: .6rem }
@@ -72,6 +72,14 @@ html.js .rv.in, html.rv-all .rv { opacity: 1; transform: none }
 .menu-group .eyebrow { margin-bottom: .3rem }
 .menu-group .menu-more a { font-size: 1rem; padding: .4rem 0 }
 @media (max-width: 420px) { .menu-groups { grid-template-columns: 1fr } }
+/* The mega menu (Ifan, 21 and 23 Nov 2026): six headings with every section page. On wide screens the big list is narrower and the
+   headings sit in three columns; the Books and authors topics are set in under their heading, smaller. */
+@media (min-width: 1100px) {
+  .menu .wrap { grid-template-columns: minmax(0, .8fr) minmax(0, 2.4fr) }
+  .menu-big a { font-size: clamp(1.8rem, 3vw, 2.6rem) }
+  .menu-groups { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.4rem 2rem }
+}
+.menu-more .m-sub a { font-size: .86rem !important; padding: .22rem 0 .22rem .9rem !important; color: #aab0bb; border-bottom: 0 }
 .menu-more a { display: block; text-decoration: none; padding: .5rem 0; font-size: 1.1rem; color: #cfd2d8; border-bottom: 1px solid rgba(46,54,71,.5) }
 .menu-more a:hover { color: var(--dragon) }
 .menu-note { color: var(--muted); font-size: .9rem; margin-top: 1rem; max-width: 22rem }
@@ -164,7 +172,8 @@ html.menu-open { overflow: hidden }
    (.mq-under, taken out 23 Nov 2026) was moved by app.js the opposite way. Each top word is painted with its own picture (src/static/mq/, made by
    tools/make_marquee_pictures.py); a pale wash over the picture keeps the letters light enough to read on the dark band. */
 .marquee { position: relative; border-block: 1px solid var(--line); padding-block: 1rem .9rem; background: var(--night); -webkit-user-select: none; user-select: none; -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent); mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent) }
-.mq-top { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; cursor: grab; overscroll-behavior-x: contain }
+.mq-top { overflow: hidden; cursor: grab; touch-action: pan-y }
+.marquee .track { will-change: transform; backface-visibility: hidden }  /* moved by a GPU transform in app.js, so it glides without stutter */
 .mq-top::-webkit-scrollbar { display: none }
 .marquee .track { display: flex; align-items: center; gap: 1.6rem; width: max-content; padding-inline: 1.1rem; font-family: var(--f-display); font-size: clamp(2.35rem, 6vw, 4.3rem); line-height: 1; white-space: nowrap }
 .marquee.drag, .marquee.drag .mq-top { cursor: grabbing }
@@ -391,7 +400,7 @@ html.menu-open { overflow: hidden }
 
 /* ---------- illustrated page headers ---------- */
 .era-hero { position: relative; overflow: hidden; isolation: isolate }
-.era-hero.has-art { background: var(--night); min-height: min(68vh, 40rem); display: grid; align-items: end }
+.era-hero.has-art { background: var(--night); min-height: min(44vh, 26rem); display: grid; align-items: end }
 .hero-art { position: absolute; inset: 0; z-index: -1 }
 .hero-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,14,22,.9), rgba(11,14,22,.45) 55%, rgba(11,14,22,.1)), linear-gradient(transparent 55%, var(--night)) }
 .hero-art:has(.photo)::after { background: linear-gradient(90deg, rgba(11,14,22,.78), rgba(11,14,22,.3) 60%, rgba(11,14,22,.12)), linear-gradient(transparent 50%, var(--night)) } /* photographs: enough veil for the words, light enough to see the picture */
@@ -400,8 +409,8 @@ html.menu-open { overflow: hidden }
 .hero-credit a { color: inherit; text-decoration: underline; text-underline-offset: 2px }
 .ph-credit { font-size: .8rem; color: var(--muted); margin-top: 1.2rem } .ph-credit a { color: inherit }
 .hero-art:has(image)::after { background: linear-gradient(90deg, rgba(11,14,22,.5), rgba(11,14,22,.15) 55%, rgba(11,14,22,.05)), linear-gradient(transparent 55%, var(--night)) } /* lighter veil where the art holds a picture (the dragons), so the picture is not dulled */
-.era-hero.has-art .wrap { width: 100%; padding-block: clamp(5rem, 12vw, 9rem) clamp(2.5rem, 6vw, 4rem) }
-.era-hero.has-art h1 { font-size: clamp(2.8rem, 8vw, 6rem); max-width: 16ch; text-shadow: 0 2px 30px rgba(0,0,0,.5) }
+.era-hero.has-art .wrap { width: 100%; padding-block: clamp(4.5rem, 7vw, 5.5rem) clamp(1.5rem, 3vw, 2.25rem) }  /* a smaller page head, so the story starts sooner (Ifan, 23 Nov 2026) */
+.era-hero.has-art h1 { font-size: clamp(2.3rem, 4.6vw, 3.6rem); max-width: 24ch; text-shadow: 0 2px 30px rgba(0,0,0,.5) }
 .era-hero.has-art .lede { color: #d5d7dd; font-size: clamp(1.05rem, 1.6vw, 1.25rem); max-width: 42rem }
 .era-hero h1 { animation: h-in .9s var(--ease) both }
 .era-hero .lede, .era-hero .span { animation: h-in .9s .12s var(--ease) both }
@@ -627,8 +636,8 @@ footer .big span { color: var(--red) }
 @media (max-width: 700px) {
   .era-hero.has-art { min-height: 0 }
   .era-hero.has-art .hero-art { bottom: auto; height: 15rem }
-  .era-hero.has-art .wrap { padding-block: 8.5rem 1.75rem }
-  .era-hero.has-art h1 { font-size: clamp(2.4rem, 11vw, 3.4rem) }
+  .era-hero.has-art .wrap { padding-block: 6.5rem 1.4rem }
+  .era-hero.has-art h1 { font-size: clamp(2rem, 8.5vw, 2.7rem) }
   .era-hero.has-art .lede { font-size: 1.02rem }
 }
 /* the badge toast holds a link */
@@ -940,10 +949,19 @@ a.wl-go:focus-visible { outline: none }
 
 /* ---------- A shorter home page on phones (November 2026) ---------- */
 @media (max-width: 700px) {
-  /* the timeline's twelve age chips: one row to swipe, like the people filters, instead of ten stacked rows */
-  #tl-teaser { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; max-width: 100%; -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent) }
-  #tl-teaser::-webkit-scrollbar { display: none }
-  #tl-teaser .chip { flex: none }
+  /* the timeline's twelve age chips: two a row, going down the page, never a row that scrolls sideways (Ifan, 23 Nov 2026) */
+  #tl-teaser { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem; max-width: 100% }
+  #tl-teaser .chip > i { position: absolute; left: .6rem; top: 50% }
+  #tl-teaser .chip { position: relative; flex-direction: column; justify-content: center; gap: .1rem; text-align: center; white-space: normal; min-height: 48px; border-radius: 14px; padding: .5rem .6rem; font-size: .92rem; line-height: 1.25 }
+  /* the words band under the hero: the six Menu headings two a row, standing still, instead of a sideways strip (Ifan, 23 Nov 2026) */
+  .marquee { -webkit-mask-image: none; mask-image: none; padding-block: .9rem }
+  .mq-top { overflow: visible; cursor: auto }
+  .marquee .track { transform: none !important; will-change: auto }
+  .marquee .track { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: auto; gap: .5rem 1rem; white-space: normal; font-size: clamp(1.45rem, 6.4vw, 1.9rem); line-height: 1.15; opacity: 1 }
+  .marquee .track > i, .marquee .track a[aria-hidden] { display: none }
+  .marquee .track a { padding: .35rem 0; border-bottom: 1px solid var(--line) }
+  /* EN / CY: a bigger pair to tap on phones (Ifan, 23 Nov 2026) */
+  .nav .lang button, .nav .lang a { min-height: 40px; min-width: 44px; padding: .3rem .65rem !important; font-size: .95rem; display: inline-flex; align-items: center; justify-content: center }
   /* further reading: the first four books and four websites, and a button for the rest (site.js adds it) */
   html.js .clip-list:not(.open) > li:nth-child(n+5) { display: none }
 }
@@ -1408,7 +1426,7 @@ section > .wrap > .l-jump + h2:not([class]) { margin-top: clamp(2rem, 5vw, 3rem)
 .hero .sub { margin-top: .5rem }
 .hero .sub p.intro { font-size: 1.12rem; line-height: 1.5 }
 @media (min-width: 1100px) { .hero .wrap { padding-top: .9rem } .hero .sub p.intro { font-size: 1.2rem } }
-@media (max-width: 640px) { .hero .sub p.intro { font-size: 1rem; line-height: 1.48 } }
+@media (max-width: 640px) { .hero .sub p.intro { font-size: .88rem; line-height: 1.45 } }  /* phones: smaller intro (Ifan, 20 Nov 2026) */
 
 /* reading progress labels, the carry-on button, quiet pop-ups (third outside review, 20 Nov 2026; site.js) */
 .rp { display: table; justify-self: start; align-self: start; width: max-content; max-width: 100%; margin-top: .55rem; padding: .18rem .6rem; border-radius: 999px; font: 600 .68rem var(--f-mono); letter-spacing: .05em; text-transform: uppercase; border: 1px solid var(--line); color: var(--muted); background: transparent; position: static }
@@ -1437,3 +1455,53 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 @media (max-width: 600px) { #map .map-legend .c-dates, .sf-row .c-dates { display: none } }
 .toast { width: max-content }
 @media (max-width: 700px) { .cc-row { grid-template-columns: repeat(auto-fill, minmax(5.6rem, 1fr)); gap: .5rem } }
+/* ---------- Home: the ways in under the intro (Ifan, 21 Nov 2026: pc-home-buttons and phone-home mock-ups) ----------
+   Two pill buttons side by side (Wales in 10 minutes, filled; The twelve ages, outlined), the search box, then three slim cards. */
+.begin-pills { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: .8rem }
+.begin .pill { display: inline-flex; align-items: center; gap: .5rem; min-height: 48px; padding: .65rem 1.4rem; border-radius: 999px; text-decoration: none; font-weight: 700; font-size: 1.02rem;
+  color: #ece9e1; border: 1.5px solid rgba(236,233,225,.55); background: rgba(11,14,22,.55); transition: background .2s, border-color .2s, transform .2s }
+.begin .pill-main { color: #10131b; background: #ece9e1; border-color: #ece9e1 }
+.begin .pill i { font-style: normal; transition: transform .25s var(--ease, ease) }
+.begin .pill:hover, .begin .pill:focus-visible { border-color: #fff; transform: translateY(-1px) }
+.begin .pill-main:hover, .begin .pill-main:focus-visible { background: #fff }
+.begin .pill:hover i { transform: translateX(3px) }
+.begin .begin-card { padding: .75rem 2.1rem .75rem .85rem; grid-template-rows: auto auto }
+.begin .begin-card svg { width: 1.5rem; height: 1.5rem }
+.begin .begin-card .b-t { font-size: 1rem }
+.begin .begin-card .b-s { font-size: .84rem }
+.begin .begin-card i { top: 50%; translate: 0 -50% }
+@media (max-width: 640px) { .begin-pills { flex-direction: column; align-items: flex-start } .begin .pill { font-size: 1.05rem } }
+@media (prefers-reduced-motion: reduce) { .begin .pill, .begin .pill i { transition: none } }
+/* the intro sits straight on the picture, with no dark box behind it (Ifan, 23 Nov 2026); a soft shadow round the letters keeps it easy to read */
+.hero .sub p.intro { background: none; -webkit-backdrop-filter: none; backdrop-filter: none; border: 0; box-shadow: none; padding-inline: 0;
+  text-shadow: 0 1px 2px rgba(5,7,12,.95), 0 0 12px rgba(5,7,12,.85), 0 0 28px rgba(5,7,12,.7) }
+/* The twelve ages on computers and tablets: twelve big picture cards, every one open in full, three a row going down the page
+   (two a row on tablets), never folded strips or a row that scrolls sideways (Ifan, 23 Nov 2026). Phones keep their list. */
+@media (min-width: 641px) {
+  .posters, .posters:hover, .posters:focus-within { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; height: auto; overflow: visible; margin-inline: 0; padding-inline: 0; scroll-snap-type: none }
+  .posters .poster, .posters .poster:hover, .posters .poster:focus-visible { flex: none; height: clamp(26rem, 34vw, 31rem); min-width: 0 }
+  .posters .poster h3, .posters .poster:hover h3 { writing-mode: horizontal-tb; rotate: none; white-space: normal; align-self: auto; font-size: clamp(1.45rem, 2.1vw, 1.9rem) }
+  .posters .poster .span, .posters .poster:hover .span { position: static; writing-mode: horizontal-tb; rotate: none; font-size: .78rem }
+  .posters .poster .rn, .posters .poster:hover .rn { left: 1.1rem; font-size: 2.4rem }
+  .posters .poster .txt, .posters .poster:hover .txt { padding-left: 1.1rem }
+  .posters .poster :is(p, .go, .q) { max-height: none; opacity: 1; min-width: 0 }
+}
+@media (min-width: 641px) and (max-width: 900px) { .posters, .posters:hover, .posters:focus-within { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+/* Computers: a slightly shorter ages heading (one line), so the tops of the twelve age cards show sooner (Ifan, 23 Nov 2026: "only tighten it a little") */
+@media (min-width: 1100px) {
+  main.home > #chapters { padding-top: calc(var(--home-gap) * .8) }
+  #chapters .head h2 { font-size: clamp(2.4rem, 3.6vw, 3.4rem) }
+  #chapters .head { margin-bottom: 1.2rem }
+}
+/* Phones: the six headings as neat picture cards, two a row, all the same size, with the words in plain ivory on a darkened
+   picture instead of picture-painted letters (Ifan, 23 Nov 2026: "have these set out and organised better") */
+@media (max-width: 700px) {
+  .marquee .track { gap: .55rem; font-size: 1.12rem; line-height: 1.2 }
+  @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .marquee .track a, .marquee .track a:hover, .marquee .track a:focus-visible {
+      color: #f4efe4; -webkit-text-fill-color: #f4efe4; -webkit-background-clip: border-box; background-clip: border-box;
+      background-image: linear-gradient(180deg, rgba(9,12,19,.25), rgba(9,12,19,.85)), var(--mq) }
+  }
+  .marquee .track a { display: flex; align-items: flex-end; min-height: 5.2rem; padding: .7rem .75rem; border: 1px solid var(--line); border-radius: 12px;
+    background-color: var(--slate, #161b27); background-size: cover; background-position: center; font-weight: 600; text-shadow: 0 1px 3px rgba(0,0,0,.7); transform: none }
+}

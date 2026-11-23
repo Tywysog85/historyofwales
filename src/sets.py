@@ -152,7 +152,7 @@ SETS = [
      "The four tales at the heart of the Mabinogion.",
      "Y pedair chwedl wrth galon y Mabinogion.",
      ["legend:pwyll", "legend:branwen", "legend:manawydan", "legend:blodeuwedd"]),
-    ("old-tales", "Arthur and the old tales", "Arthur a’r hen chwedlau",
+    ("old-tales", "Arthur and the old books", "Arthur a’r hen lyfrau",
      "The sleeping king, the emperor’s dream and the hunt for the great boar.",
      "Y brenin sy’n cysgu, breuddwyd yr ymerawdwr a hela’r twrch mawr.",
      ["legend:arthur", "legend:owain", "legend:culhwch", "legend:macsen", "legend:taliesin", "legend:lludd", "legend:dragons"]),
