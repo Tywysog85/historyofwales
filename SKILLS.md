@@ -183,6 +183,11 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - Grep existing cite notes first: most claims already have a key. Rewrite in place so the read flows; fold add-on blocks (e.g. `event_more_*` ADD) into the main text.
 - Revert `src/quiz_weeks.json` after a build. Only one build at a time (memory).
 
+### Dictionary of Welsh Biography and Coflein texts from the PC (23 November 2026)
+- biography.wales, coflein.gov.uk, cadw.gov.wales and archive.org can all be blocked from a cloud session (curl and WebFetch alike). Write the list of people and sites into `_research/request-<name>.md` on your branch, push, and start Remote Control on `D:\Website` asking it to clone the branch into `_work\<name>`, save each article as plain text (URL on line 1) in `_research/<name>/`, push, and delete the folder. 12 items took about 15 minutes.
+- The Dictionary's search page doesn't answer scripts, but its A–Z browse pages do (the PC found article ids there). Each article has an English and a Welsh version: fetch both, and write the Welsh page from the Welsh one. Cite the article with `src()` and its own URL (`dwb()` needs a `source_links.json` entry).
+- Daily lists: `notes/dwb-people-todo.md`, `notes/coflein-sites-todo.md` (castles there are left to the castles plan).
+
 ### The five-minute floor: one top-up file per helper (23 November 2026)
 - `src/five_<batch>.py` holds `ADD["<kind>:<key>"] = dict(en, cy)` + `CITES`; `src/five.py` loads them all and each page type's loader appends them (kinds: person, event (English title), place, town (town-<slug>), battle (id), book, legend, realm (/kings/), saints (region), trail). Cites are registered by `_five()` in cites.py.
 - One file per helper means helpers never touch the same file. Target 1,200 built words (`short_reads.words`); measure every page with it after one build.
@@ -199,6 +204,11 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - Bars: CSS only, `left`/`width` as % of AD 400 to 1420; an overlay box (`.rc-ov`) starts where the track starts, so a band (1055–1063) lines up on PC and phone.
 - Centuries go down the page, kingdoms are cards in a grid (two a row on phones). Names link to a person page if one has that name, else the ruler's anchor on the kingdom page (`ruler_anchor`).
 - Filter chips hide cards with `hidden`; `.chip` sets `display`, so add `.chip[hidden] { display: none }`.
+
+### Filter buttons that visibly do something (timeline subjects, 23 November 2026)
+- A filter whose results sit far below the buttons looks broken on a phone: after a tap, scroll to the first result (`goTo($("#events li"))` in `topicChips()`, `src/app.js`), and make other counts on screen (the age cards) follow the filter.
+- Order: "All" first, then any special button, then A to Z in the page's language (`localeCompare(.., lang)`, skipping "The"/"Y"/"Yr"; in Welsh "Ch" sorts after "Cy"). One chosen at a time; tapping the chosen one again does nothing.
+- Quick check without a 4-minute rebuild: `git diff src/app.js | patch _site/app.js`, then Playwright on `python3 -m http.server`.
 
 ## Older entries
 

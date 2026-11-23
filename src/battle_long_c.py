@@ -153,45 +153,6 @@ LONG["moydog"] = dict(
 )
 
 # ---------------------------------------------------------------- Agincourt, 1415
-LONG["agincourt"] = dict(
-    people=["gwladys"],
-    en=[
-        "On St Crispin’s Day, 25 October 1415, near the village of Azincourt in northern France, a small, tired English army beat the chivalry of France. Longbowmen, English and Welsh, made up by far the greater part of Henry V’s army, and among the dead that day was Dafydd Gam of Brecon.[[cite:bt3-wylie-hv,bt3-gam-dwb]]",
-        "## The longbowmen of Wales",
-        "The longbow had been the weapon of South Wales for centuries. Gerald of Wales saw the arrows of Gwent driven through an oak door four fingers thick.[[cite:bt-gerald-bow]] Many of the longbowmen who sailed with the Earl of Arundel in 1415 were Welshmen. By the time the army had marched from Harfleur, the king’s chaplain counted only 900 men-at-arms and 5,000 longbowmen fit to fight, and the longbowmen drove sharpened stakes into the ground before them to turn the French horses.[[cite:bt3-wylie-hv]]",
-        "## Dafydd Gam",
-        "Dafydd ap Llywelyn ap Hywel was called Gam, from the Welsh cam, because he squinted or had lost an eye. His father, Llywelyn ap Hywel Fychan, was a Brecknock landowner of the stock of Einion Sais, whose castle stood at Pen-pont on the river Usk.[[cite:bt3-gam-dwb]] Henry Bolingbroke had long held the lordship of Brecon through his marriage to Mary de Bohun, and when he became King Henry IV, Dafydd served him as a king’s esquire, and so stood against Owain Glyndŵr in the great war. He went to France with Henry V in 1415, bringing a company of three longbowmen.[[cite:bt3-gam-dwb,bt3-wylie-hv]]",
-        "## The battle",
-        "The French men-at-arms came on through the mud, and at the first shock the English line was driven back a full spear’s length. But the men-at-arms rallied, and the longbowmen poured ‘a fast and fearful hail’ of arrows into the flanks and rear of the French. When their arrows were spent they flung down their bows and fell on the tired Frenchmen with swords, mauls and hatchets.[[cite:bt3-wylie-hv]] All agreed, wrote the historian J. H. Wylie, that ‘the honours rested with the English archers’, who broke the French charge with their stakes and struck the blow that decided the day.[[cite:bt3-wylie-hv]]",
-        "## Saving the king",
-        "Legends soon gathered round the death of this mighty fighter, and by Tudor times it was told that he had saved the king’s life. What is certain is that he fell on the field. Only six or seven English knights are known to have died at Agincourt, and Dafydd was one of them, for the chronicles count him among the men knighted on the field that day. With him, it is said, fell his son-in-law Roger Vaughan of Tretower, and another son-in-law, Walter Lloyd of Brecon, died there too.[[cite:bt3-gam-dwb,bt3-wylie-hv]]",
-        "## Star of Abergavenny",
-        "Dafydd’s daughter Gwladys married Sir William ap Thomas, the knight who built Raglan Castle, and through her Dafydd was the forefather of all the Herberts. His descendants took the surname Games, and for two and a half centuries they were leading men of Brycheiniog, at Aberbrân, Newton near Brecon, Tre-gaer, Buckland and Penderyn.[[cite:bt3-wylie-hv,bt3-gam-dwb]] They were known for their support of the Welsh poets. Huw Cae Llwyd, the poet from Llandderfel who made his home in Brycheiniog and Morgannwg, sang the praises of the Gams with the Havards, the Vaughans and the Herberts.[[cite:bt5-huwcae-dwb]]",
-        "## Davy Gam and the leek",
-        "Shakespeare put ‘Davy Gam, esquire’ among the fallen whose names are read to the king in Henry V (Act 4, Scene 8).[[cite:bt3-henryv]] In the scene before it, Fluellen, the Welsh captain of the play, reminds Henry, the king born at Monmouth, of the leek.[[cite:bt3-henryv]]",
-        "> The Welshmen did good service in a garden where leeks did grow, wearing leeks in their Monmouth caps, which, your Majesty know, to this hour is an honorable badge of the service. | Fluellen, in Shakespeare’s Henry V, Act 4, Scene 7",
-        "‘I wear it for a memorable honor’, the king answers in the play, ‘for I am Welsh, you know, good countryman.’ And Fluellen replies: ‘All the water in Wye cannot wash your Majesty’s Welsh plood out of your pody.’[[cite:bt3-henryv]]",
-    ],
-    cy=[
-        "Ar ddydd Sant Crispin, 25 Hydref 1415, ger pentref Azincourt yng ngogledd Ffrainc, trechodd byddin fechan, flinedig o Loegr farchogion Ffrainc. Saethwyr bwa hir, yn Saeson ac yn Gymry, oedd y rhan fwyaf o lawer o fyddin Harri V, ac ymhlith y meirw y diwrnod hwnnw roedd Dafydd Gam o Aberhonddu.[[cite:bt3-wylie-hv,bt3-gam-dwb]]",
-        "## Saethwyr bwa hir Cymru",
-        "Y bwa hir oedd arf De Cymru ers canrifoedd. Gwelodd Gerallt Gymro saethau Gwent wedi’u gyrru drwy ddrws derw bedwar bys o drwch.[[cite:bt-gerald-bow]] Cymry oedd llawer o’r saethwyr bwa hir a hwyliodd gydag Iarll Arundel yn 1415. Erbyn i’r fyddin orymdeithio o Harfleur, dim ond 900 o wŷr arfog a 5,000 o saethwyr bwa hir abl i ymladd a gyfrifodd caplan y brenin, a gyrrodd y saethwyr bwa hir bolion miniog i’r ddaear o’u blaen i droi meirch Ffrainc.[[cite:bt3-wylie-hv]]",
-        "## Dafydd Gam",
-        "Galwyd Dafydd ap Llywelyn ap Hywel yn Gam, o’r gair cam, am ei fod yn llygatgam neu wedi colli llygad. Roedd ei dad, Llywelyn ap Hywel Fychan, yn dirfeddiannwr ym Mrycheiniog o dras Einion Sais, a safai ei gastell ym Mhen-pont ar afon Wysg.[[cite:bt3-gam-dwb]] Roedd Harri Bolingbroke wedi dal arglwyddiaeth Aberhonddu ers tro drwy ei briodas â Mary de Bohun, a phan ddaeth yn Frenin Harri IV gwasanaethodd Dafydd ef fel ysgwier y brenin, ac felly safodd yn erbyn Owain Glyndŵr yn y rhyfel mawr. Aeth i Ffrainc gyda Harri V yn 1415, gan ddod â mintai o dri saethwr bwa hir.[[cite:bt3-gam-dwb,bt3-wylie-hv]]",
-        "## Y frwydr",
-        "Daeth gwŷr arfog Ffrainc ymlaen drwy’r llaid, ac ar y gwrthdrawiad cyntaf gyrrwyd rheng Lloegr yn ôl hyd gwaywffon. Ond ymunodd y gwŷr arfog eto, a thywalltodd y saethwyr bwa hir genllysg cyflym a dychrynllyd o saethau i ystlysau a chefn y Ffrancod. Pan ddaeth eu saethau i ben taflasant eu bwâu i lawr a disgyn ar y Ffrancod blinedig â chleddyfau, gyrdd a bwyeill.[[cite:bt3-wylie-hv]] Roedd pawb yn cytuno, ysgrifennodd yr hanesydd J. H. Wylie, mai i’r saethwyr yr oedd yr anrhydedd, hwy a dorrodd ruthr Ffrainc â’u bolion ac a darodd yr ergyd a enillodd y dydd.[[cite:bt3-wylie-hv]]",
-        "## Achub y brenin",
-        "Buan y casglodd chwedlau o gwmpas marw’r ymladdwr nerthol hwn, ac erbyn oes y Tuduriaid adroddid iddo achub bywyd y brenin. Yr hyn sy’n sicr yw iddo syrthio ar y maes. Dim ond chwech neu saith o farchogion Lloegr y gwyddys iddynt farw yn Agincourt, ac roedd Dafydd yn un ohonynt, oherwydd mae’r croniclau’n ei gyfrif ymhlith y gwŷr a urddwyd yn farchogion ar y maes y diwrnod hwnnw. Gydag ef, meddir, syrthiodd ei fab-yng-nghyfraith Roger Vaughan o Dretŵr, a bu farw mab-yng-nghyfraith arall, Walter Lloyd o Aberhonddu, yno hefyd.[[cite:bt3-gam-dwb,bt3-wylie-hv]]",
-        "## Seren y Fenni",
-        "Priododd Gwladys, merch Dafydd, â Syr Wiliam ap Thomas, y marchog a gododd Gastell Rhaglan, a thrwyddi hi roedd Dafydd yn hynafiad i’r holl Herbertiaid. Cymerodd ei ddisgynyddion y cyfenw Games, ac am ddwy ganrif a hanner buont yn wŷr blaenllaw ym Mrycheiniog, yn Aberbrân, Newton ger Aberhonddu, Tre-gaer, Buckland a Phenderyn.[[cite:bt3-wylie-hv,bt3-gam-dwb]] Roeddent yn adnabyddus am eu nawdd i feirdd Cymru. Canodd Huw Cae Llwyd, y bardd o Landderfel a wnaeth ei gartref ym Mrycheiniog a Morgannwg, glodydd y Gemiaid gyda’r Hafardiaid, y Fychaniaid a’r Herbertiaid.[[cite:bt5-huwcae-dwb]]",
-        "## Davy Gam a’r genhinen",
-        "Rhoddodd Shakespeare ‘Davy Gam, esquire’ ymhlith y meirw y darllenir eu henwau i’r brenin yn Henry V (Act 4, Golygfa 8).[[cite:bt3-henryv]] Yn yr olygfa cynt mae Fluellen, capten Cymreig y ddrama, yn atgoffa Harri, y brenin a aned yn Nhrefynwy, am y genhinen.[[cite:bt3-henryv]]",
-        "> Gwnaeth y Cymry wasanaeth da mewn gardd lle tyfai cennin, yn gwisgo cennin yn eu capiau Mynwy, sydd, fel y gŵyr eich Mawrhydi, hyd heddiw yn fathodyn anrhydeddus o’r gwasanaeth. | Fluellen, yn Henry V Shakespeare, Act 4, Golygfa 7",
-        "‘Fe’i gwisgaf er anrhydedd cofiadwy’, ateba’r brenin yn y ddrama, ‘oherwydd Cymro wyf, wyddoch chi, fy nghydwladwr da.’ Ac ateba Fluellen: ‘Ni all holl ddŵr Gwy olchi gwaed Cymreig eich Mawrhydi o’ch corff.’[[cite:bt3-henryv]]",
-    ],
-)
-
-
 CITES = {
     "bt3-henryv": dict(short=("Shakespeare, Henry V", "Shakespeare, Henry V"), t="The Life of King Henry the Fifth, Act 4, Scenes 7 and 8",
         by=("William Shakespeare, first printed 1600; Folger Shakespeare edition", "William Shakespeare, argraffwyd gyntaf 1600; argraffiad Folger Shakespeare"),
