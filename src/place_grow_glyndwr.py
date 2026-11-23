@@ -64,25 +64,6 @@ GROW["machynlleth"] = dict(en=[
     "Codwyd y bont sy’n cario’r brif ffordd dros y Ddyfi yn y bedwaredd ganrif ar bymtheg, a chymeradwywyd pont newydd wrth ei hochr yn 2019. Mae tŵr cloc y dref, 23.7 metr o uchder ac wedi’i orffen yn 1874 ar draul pobl y dref, yn tra-arglwyddiaethu ar y nenlinell ac yn arwydd Machynlleth, ac agorodd Laura Ashley ei siop gyntaf un yn 35 Heol Maengwyn yn 1961.[[cite:g72-golwg-dyfibridge,g02-bbc-machclock,g02-bbc-lauraashley]]",
 ])
 
-GROW["conwy"] = dict(en=[
-    "## The chief water",
-    "Conwy takes its Welsh name from its river, and the name has been read as the chief water, or as cain and wy, the fair water: from gwy or wy, water, most Welsh rivers take their names. People born inside the walls are called Jackdaws, after the birds that nest in the medieval ramparts, and they had their own society for more than a century.[[cite:g09-morgan-handbook,g72-bbc-jackdaws]]",
-    "## The smallest house",
-    "On the quay stands the Smallest House in Britain, one of the sights of the town along with the castle, the walls and Plas Mawr.[[cite:g72-visitwales-conwy]]",
-    "## Inside the walls",
-    "Aberconwy House, built in the fourteenth century, is the only medieval merchant’s house in Conwy to have come through the town’s long and stormy history. The parish church of St Mary is a spacious, venerable building with Norman work, a richly carved oak screen and the monument of Nicholas Hookes, said to have been the forty-first child of his father and himself the father of twenty-seven. Llywelyn the Great was buried in the abbey here in 1240, for it was the burial place of the princes of Gwynedd, until Edward I moved the monks to Maenan.[[cite:g72-visitwales-conwy,g72-lewis-conway]]",
-    "## Telford and Stephenson",
-    "Thomas Telford’s suspension bridge, begun in 1822 and opened on 1 July 1826 in place of the ancient ferry, still crosses the river. Beside it stands Robert Stephenson’s great iron tubular bridge, built for the Chester and Holyhead railway in the 1840s.[[cite:g72-lewis-conway,g32-clark-1849]]",
-], cy=[
-    "## Y dŵr pennaf",
-    "Mae Conwy’n cymryd ei henw o’i hafon, a darllenwyd yr enw fel y dŵr pennaf, neu fel cain a gwy, y dŵr teg: o gwy neu wy, dŵr, y daw enwau’r rhan fwyaf o afonydd Cymru. Gelwir y rhai a aned y tu mewn i’r muriau yn Jac-dos, ar ôl yr adar sy’n nythu yn y rhagfuriau canoloesol, a bu ganddynt eu cymdeithas eu hunain am dros ganrif.[[cite:g09-morgan-handbook,g72-bbc-jackdaws]]",
-    "## Y tŷ lleiaf",
-    "Ar y cei saif y Tŷ Lleiaf ym Mhrydain, un o olygfeydd y dref ochr yn ochr â’r castell, y muriau a Phlas Mawr.[[cite:g72-visitwales-conwy]]",
-    "## Y tu mewn i’r muriau",
-    "Tŷ Aberconwy, a godwyd yn y bedwaredd ganrif ar ddeg, yw unig dŷ masnachwr canoloesol Conwy i ddod drwy hanes hir a stormus y dref. Mae eglwys blwyf y Santes Fair yn adeilad helaeth, hybarch â gwaith Normanaidd, sgrin dderw gerfiedig gyfoethog a chofeb Nicholas Hookes, a ddywedir oedd yr unfed plentyn a deugain i’w dad ac ef ei hun yn dad i saith ar hugain. Claddwyd Llywelyn Fawr yn yr abaty yma yn 1240, oherwydd hwn oedd man claddu tywysogion Gwynedd, nes i Edward I symud y mynaich i Faenan.[[cite:g72-visitwales-conwy,g72-lewis-conway]]",
-    "## Telford a Stephenson",
-    "Mae pont grog Thomas Telford, a ddechreuwyd yn 1822 ac a agorwyd ar 1 Gorffennaf 1826 yn lle’r hen fferi, yn croesi’r afon o hyd. Wrth ei hymyl saif pont diwb haearn fawr Robert Stephenson, a godwyd i Reilffordd Caer a Chaergybi yn y 1840au.[[cite:g72-lewis-conway,g32-clark-1849]]",
-])
 
 GROW["beaumaris"] = dict(en=[
     "## The town by the castle",

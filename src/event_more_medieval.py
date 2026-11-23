@@ -1308,41 +1308,6 @@ ADD["Treaty of Montgomery"] = dict(en=[
     "Ers dyfodiad y Normaniaid ni chyrhaeddodd unrhyw dywysog Cymreig y fath uchder o awdurdod, a dilynodd naw mlynedd o rym diwrthwynebiad.[[cite:g05-lloyd-1267]] Safodd y cytundeb hyd 1277, pan gymerodd Cytundeb Aberconwy ei le.[[cite:g05-lloyd-1277]]",
 ])
 
-ADD["Treaty of Aberconwy"] = dict(en=[
-    "## The road to war",
-    "In 1274 Llywelyn’s brother Dafydd and Gruffydd ap Gwenwynwyn of Powys went to England, where the king sheltered them. In September 1275 Edward came to Chester and summoned Llywelyn to do homage there, and the prince did not go; he would do homage, he said, if a safe place were offered.[[cite:g05-lloyd-1277]]",
-    "## Armies from every side",
-    "From November 1276 the king’s forces worked out of Chester, Montgomery and Carmarthen. In the summer Edward himself moved from Chester along the coast road, building strongholds at Flint and Rhuddlan as he went, while a fleet from the Cinque Ports beset Anglesey and burned its harvest.[[cite:g05-lloyd-1277]]",
-    "## Dolforwyn besieged",
-    "In 1277 Roger Mortimer laid siege to the prince’s new castle of Dolforwyn, and took it after two weeks.[[cite:g02-cadw-dolforwyn]] Within its walls stood an aisled hall and a room with two round ovens, and its contents were listed in an inventory of 1321–2.[[cite:g05-cadw-dolforwyn]]",
-    "## Weighing up Gwynedd",
-    "At one stage of the war it was proposed to make Dafydd and Owain Goch princes of Gwynedd in Llywelyn’s place. In the end Llywelyn kept both his title and his heartland.[[cite:g05-lloyd-1277]]",
-    "## The terms in full",
-    "Peace was made on 7 November 1277. Llywelyn kept his title and Gwynedd west of the Conwy, with the homage of five Welsh lords, but he lost the Perfeddwlad. The king gave Dafydd Rhufoniog and Dyffryn Clwyd, with the lordship of Hope, and soon afterwards Edward let go the yearly payment of 1,000 marks for Anglesey.[[cite:g05-lloyd-1277]] After the war Llywelyn set his brother Owain Goch free and made him lord over part of Llŷn, and Owain is thought to have died before 1282.[[cite:g05-dwb-owaingoch]]",
-    "## Christmas in London",
-    "At Christmas 1277 Llywelyn did homage to Edward in London.[[cite:g05-dwb-eleanor]] After that Christmas Eleanor de Montfort, his bride, was set free, and she went home to Wales with him.[[cite:pm-eleanor-dwb]]",
-    "## The abbey by the river",
-    "The treaty takes its name from Aberconwy, where Llywelyn sealed it at the Cistercian abbey. His grandfather Llywelyn the Great had taken the habit there shortly before his death and was buried there, and his uncle Dafydd was buried there in 1246. In 1283 Edward I quartered at the abbey, and about 1283–4 he made the monks move to Maenan, some seven miles away.[[cite:g05-monwales-aberconwy]]",
-    "## A builder from Savoy",
-    "After the war Edward began a new castle at Rhuddlan in 1277, with Master James of St George as chief master mason, and town and castle were moved and newly planned together.[[cite:g05-cadw-rhuddlan]] Before coming to Wales Master James had served Philip of Savoy.[[cite:g05-cadw-beaumaris]] Flint, begun the same year, was one of the first of Edward’s castles in Wales.[[cite:g05-cadw-flint-more]]",
-], cy=[
-    "## Y ffordd i ryfel",
-    "Yn 1274 aeth Dafydd, brawd Llywelyn, a Gruffudd ap Gwenwynwyn o Bowys i Loegr, lle cawsant loches gan y brenin. Ym Medi 1275 daeth Edward i Gaer a galw Llywelyn i wneud gwrogaeth yno, ac nid aeth y tywysog; byddai’n gwneud gwrogaeth, meddai, pe cynigid lle diogel iddo.[[cite:g05-lloyd-1277]]",
-    "## Byddinoedd o bob tu",
-    "O Dachwedd 1276 bu lluoedd y brenin yn gweithio o Gaer, Trefaldwyn a Chaerfyrddin. Yn yr haf symudodd Edward ei hun o Gaer ar hyd ffordd yr arfordir, gan godi amddiffynfeydd yn y Fflint a Rhuddlan ar ei ffordd, tra gwarchaeodd llynges o’r Pum Porthladd ar Fôn a llosgi ei chynhaeaf.[[cite:g05-lloyd-1277]]",
-    "## Gwarchae ar Ddolforwyn",
-    "Yn 1277 gwarchaeodd Roger Mortimer ar gastell newydd y tywysog yn Nolforwyn, a’i gipio ymhen pythefnos.[[cite:g02-cadw-dolforwyn]] O fewn ei furiau safai neuadd ag eiliau ac ystafell â dwy ffwrn gron, a rhestrwyd ei gynnwys mewn rhestr o 1321–2.[[cite:g05-cadw-dolforwyn]]",
-    "## Pwyso a mesur Gwynedd",
-    "Ar un adeg yn y rhyfel cynigiwyd gwneud Dafydd ac Owain Goch yn dywysogion Gwynedd yn lle Llywelyn. Yn y diwedd cadwodd Llywelyn ei deitl a’i gadarnle.[[cite:g05-lloyd-1277]]",
-    "## Y telerau’n llawn",
-    "Gwnaed heddwch ar 7 Tachwedd 1277. Cadwodd Llywelyn ei deitl a Gwynedd i’r gorllewin o Gonwy, gyda gwrogaeth pum arglwydd o Gymru, ond collodd y Berfeddwlad. Rhoddodd y brenin Rufoniog a Dyffryn Clwyd i Ddafydd, gydag arglwyddiaeth yr Hob, ac yn fuan wedyn rhoddodd Edward y gorau i’r tâl blynyddol o 1,000 o farciau am Fôn.[[cite:g05-lloyd-1277]] Wedi’r rhyfel rhyddhaodd Llywelyn ei frawd Owain Goch a’i wneud yn arglwydd ar ran o Lŷn, a thybir i Owain farw cyn 1282.[[cite:g05-dwb-owaingoch]]",
-    "## Nadolig yn Llundain",
-    "Adeg Nadolig 1277 gwnaeth Llywelyn wrogaeth i Edward yn Llundain.[[cite:g05-dwb-eleanor]] Wedi’r Nadolig hwnnw rhyddhawyd Eleanor de Montfort, ei briod, ac aeth adref i Gymru gydag ef.[[cite:pm-eleanor-dwb]]",
-    "## Yr abaty wrth yr afon",
-    "Mae’r cytundeb yn cael ei enw o Aberconwy, lle seliodd Llywelyn ef yn yr abaty Sistersaidd. Roedd ei daid Llywelyn Fawr wedi cymryd abid yno ychydig cyn ei farw ac wedi ei gladdu yno, a chladdwyd ei ewythr Dafydd yno yn 1246. Yn 1283 lletyodd Edward I yn yr abaty, a thua 1283–4 gorfododd y mynaich i symud i Faenan, tua saith milltir i ffwrdd.[[cite:g05-monwales-aberconwy]]",
-    "## Adeiladydd o Safwy",
-    "Wedi’r rhyfel dechreuodd Edward gastell newydd yn Rhuddlan yn 1277, gyda Meistr James o St George yn brif saer maen, a symudwyd y dref a’r castell a’u cynllunio o’r newydd gyda’i gilydd.[[cite:g05-cadw-rhuddlan]] Cyn dod i Gymru roedd Meistr James wedi gwasanaethu Philip o Safwy.[[cite:g05-cadw-beaumaris]] Roedd y Fflint, a ddechreuwyd yr un flwyddyn, yn un o gestyll cyntaf Edward yng Nghymru.[[cite:g05-cadw-flint-more]]",
-])
 
 ADD["Llywelyn marries Eleanor"] = dict(en=[
     "## A daughter of Montfort",
@@ -1530,41 +1495,6 @@ ADD["The elegy for Llywelyn"] = dict(en=[
     "Golygodd Rhian M. Andrews ei gerddi yn Gwaith Bleddyn Fardd a beirdd eraill ail hanner y drydedd ganrif ar ddeg, a gyhoeddwyd yng Nghaerdydd yn 1996.[[cite:k4-elegy-nation]] Ysgrifennodd Lloyd mai i genhedlaeth bell y perthynai gweld na fu byw’r Tywysog olaf yn ofer, ond iddo, drwy waith ei fywyd, helpu i adeiladu’n gadarn wead parhaol cenedligrwydd Cymru.[[cite:bt-irfon-lloyd]]",
 ])
 
-ADD["Edward’s ring of iron"] = dict(en=[
-    "## Flint and Rhuddlan",
-    "Flint, begun in 1277, was one of the first castles Edward built in Wales, and there his ‘Iron Ring’ of fortresses across north Wales began.[[cite:g05-cadw-flint-more]] At Rhuddlan town and castle were planned afresh together, and the castle was built from 1277 to the mid 1280s, with James of St George as chief mason. Its inner ward is a lozenge, with gatehouses of two towers at its east and west angles.[[cite:g05-cadw-rhuddlan]] Rhuddlan had been a stronghold of the Welsh king Gruffudd ap Llywelyn, and in 1073 a Norman castle was built on its site.[[cite:g11-lloyd-north]]",
-    "## Master James",
-    "Master James came from Savoy, where he had served Philip of Savoy and designed for him the fortress palace of Saint-Georges-d’Espéranche.[[cite:g05-cadw-beaumaris]] He was Edward’s chief military engineer, ‘the greatest military architect of the age’.[[cite:g05-cadw-harlech,mc-castles-unesco]] As master of the king’s works in Wales he worked on Harlech, Conwy and Caernarfon, and probably on Beaumaris too.[[cite:g05-cadw-beaumaris]]",
-    "## Harlech",
-    "When work on Harlech began in May 1283, the sea reached the foot of its cliffs.[[cite:lp-harlech-coflein]] Harlech was built mainly between 1283 and 1289, at a recorded cost of about £9,500. At the foot of its rock the Gate-next-the-Sea let supplies be landed by ship, and a walled track, the Way from the Sea, climbed to the castle. Master James himself was made its first constable in 1290, on a salary of 100 marks a year.[[cite:g05-cadw-harlech]]",
-    "## Conwy and the abbey of the princes",
-    "At Conwy stood the abbey of Aberconwy, where Llywelyn ab Iorwerth and his son Dafydd were buried and where the Treaty of Aberconwy had been sealed. Edward quartered at the abbey in the spring of 1283, and about 1283–4 he made the monks move to Maenan, some seven miles away.[[cite:g05-monwales-aberconwy]] Castle and town were built as a single whole, and the castle was finished in 1287 after a little over four years.[[cite:lp-conwy-coflein]]",
-    "## Caernarfon and Macsen",
-    "Caernarfon stands near the Roman fort of Segontium, founded in AD 77, which appears in the Dream of Macsen Wledig, and the banded stone of the castle’s towers recalls the walls of Constantinople, a play on that Dream.[[cite:lp-caernarfon-coflein]] Edward and Queen Eleanor first came to Caernarfon in the summer of 1283, and on 25 April 1284 their son Edward, later Edward II, was born there.[[cite:g05-cadw-caernarfon-more]]",
-    "## Timbers from Dolbadarn",
-    "In 1284 some of the timber of Llywelyn Fawr’s castle of Dolbadarn was taken to Caernarfon for Edward’s new castle there.[[cite:g05-cadw-dolbadarn]]",
-    "## Beaumaris, the fair marsh",
-    "Beaumaris was built on the ‘beau mareys’, the ‘beautiful marsh’, beside the Menai, and it was begun in 1295, the last of Edward’s castles in Wales.[[cite:g05-cadw-beaumaris-visit,g05-cadw-beaumaris]] Edward moved the unwilling burgesses of Llan-faes to Rhosyr, so that his new town could take their trade.[[cite:g05-gat-llanfaes]] For lack of money and with trouble in Scotland the work had petered out by the 1320s, and the castle was never finished.[[cite:g05-cadw-beaumaris-visit]]",
-    "## Under the Statute",
-    "The Statute of Wales was enacted at Rhuddlan on the Sunday in Mid-Lent, 1284. Under it land was still shared equally among sons, as it always had been, and personal actions were still tried by Welsh law, though criminal cases followed English law.[[cite:g05-bowen-statutes]] It created the shires of Flint, Caernarfon, Anglesey, Merioneth, Cardigan and Carmarthen, and the system it set up lasted until 1536.[[cite:g05-cadw-rhuddlan-more]]",
-], cy=[
-    "## Y Fflint a Rhuddlan",
-    "Roedd y Fflint, a ddechreuwyd yn 1277, yn un o’r cestyll cyntaf a gododd Edward yng Nghymru, ac yno y dechreuodd ei ‘Gylch Haearn’ o gaerau ar draws y gogledd.[[cite:g05-cadw-flint-more]] Yn Rhuddlan cynlluniwyd y dref a’r castell o’r newydd gyda’i gilydd, a chodwyd y castell o 1277 hyd ganol yr 1280au, gyda James o St George yn brif saer maen. Mae ei ward fewnol ar ffurf losin, gyda phyrth dau dŵr yn ei honglau dwyreiniol a gorllewinol.[[cite:g05-cadw-rhuddlan]] Bu Rhuddlan yn gadarnle i’r brenin Cymreig Gruffudd ap Llywelyn, ac yn 1073 codwyd castell Normanaidd ar ei safle.[[cite:g11-lloyd-north]]",
-    "## Meistr James",
-    "Daeth Meistr James o Safwy, lle bu yng ngwasanaeth Philip o Safwy gan gynllunio iddo balas caerog Saint-Georges-d’Espéranche.[[cite:g05-cadw-beaumaris]] Ef oedd prif beiriannydd milwrol Edward, ‘pensaer milwrol mwyaf yr oes’.[[cite:g05-cadw-harlech,mc-castles-unesco]] Fel meistr gwaith y brenin yng Nghymru bu’n gweithio ar Harlech, Conwy a Chaernarfon, ac yn ôl pob tebyg ar Fiwmares hefyd.[[cite:g05-cadw-beaumaris]]",
-    "## Harlech",
-    "Pan ddechreuwyd y gwaith ar Harlech ym Mai 1283, cyrhaeddai’r môr droed y clogwyni.[[cite:lp-harlech-coflein]] Codwyd Harlech yn bennaf rhwng 1283 a 1289, am gost gofnodedig o tua £9,500. Wrth droed ei graig roedd Porth-nesaf-at-y-Môr yn gadael i gyflenwadau gael eu glanio o longau, a dringai llwybr muriog, y Ffordd o’r Môr, at y castell. Gwnaed Meistr James ei hun yn gwnstabl cyntaf iddo yn 1290, ar gyflog o 100 marc y flwyddyn.[[cite:g05-cadw-harlech]]",
-    "## Conwy ac abaty’r tywysogion",
-    "Yng Nghonwy safai abaty Aberconwy, lle claddwyd Llywelyn ab Iorwerth a’i fab Dafydd a lle seliwyd Cytundeb Aberconwy. Arhosodd Edward yn yr abaty yng ngwanwyn 1283, a thua 1283–4 gorfododd y mynachod i symud i Faenan, ryw saith milltir i ffwrdd.[[cite:g05-monwales-aberconwy]] Codwyd y dref a’r castell fel un cyfanwaith, a gorffennwyd y castell yn 1287 wedi ychydig dros bedair blynedd.[[cite:lp-conwy-coflein]]",
-    "## Caernarfon a Macsen",
-    "Saif Caernarfon ger caer Rufeinig Segontium, a sefydlwyd yn OC 77, sy’n ymddangos ym Mreuddwyd Macsen Wledig, ac mae cerrig rhesog tyrau’r castell yn adleisio muriau Caergystennin, chwarae ar y Breuddwyd hwnnw.[[cite:lp-caernarfon-coflein]] Daeth Edward a’r Frenhines Elinor i Gaernarfon gyntaf yn haf 1283, ac ar 25 Ebrill 1284 ganed eu mab Edward, Edward II wedyn, yno.[[cite:g05-cadw-caernarfon-more]]",
-    "## Coed o Ddolbadarn",
-    "Yn 1284 aed â pheth o goed castell Llywelyn Fawr yn Nolbadarn i Gaernarfon ar gyfer castell newydd Edward yno.[[cite:g05-cadw-dolbadarn]]",
-    "## Biwmares, y gors deg",
-    "Codwyd Biwmares ar y ‘beau mareys’, y ‘gors hardd’, ger y Fenai, ac fe’i dechreuwyd yn 1295, yr olaf o gestyll Edward yng Nghymru.[[cite:g05-cadw-beaumaris-visit,g05-cadw-beaumaris]] Symudodd Edward fwrdeisiaid anfodlon Llan-faes i Rosyr, fel y gallai ei dref newydd gymryd eu masnach.[[cite:g05-gat-llanfaes]] Oherwydd prinder arian a thrafferthion yn yr Alban roedd y gwaith wedi dod i ben erbyn yr 1320au, ac ni orffennwyd y castell erioed.[[cite:g05-cadw-beaumaris-visit]]",
-    "## Dan y Statud",
-    "Deddfwyd Statud Cymru yn Rhuddlan ar Sul Canol y Grawys, 1284. Dano roedd tir yn dal i gael ei rannu’n gyfartal rhwng meibion, fel erioed, ac roedd achosion personol yn dal i gael eu barnu wrth gyfraith Cymru, er mai cyfraith Lloegr a ddilynid mewn achosion troseddol.[[cite:g05-bowen-statutes]] Creodd siroedd y Fflint, Caernarfon, Môn, Meirionnydd, Aberteifi a Chaerfyrddin, a pharhaodd y drefn a sefydlodd hyd 1536.[[cite:g05-cadw-rhuddlan-more]]",
-])
 
 ADD["Dafydd fights on"] = dict(en=[
     "## Holding out",
