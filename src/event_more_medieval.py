@@ -1065,6 +1065,8 @@ ADD["Victory at Bryn Derwin"] = dict(en=[
     "Owain spent many years in confinement, probably in the round tower at Dolbadarn.[[cite:g05-dwb-owaingoch,g05-coflein-dolbadarn]] After the war of 1277 Llywelyn released him and made him lord over part of Llŷn, and he is thought to have died before 1282.[[cite:g05-dwb-owaingoch]]",
     "## Dolbadarn",
     "At the foot of the Llanberis Pass, at the tip of Llyn Padarn, stands Dolbadarn, one of the castles Llywelyn the Great began to guard the passes into Eryri. It controlled the main road through the pass and the cattle pastures around it, and its round keep, added in the 1230s, had a door guarded, unusually, by a portcullis.[[cite:g05-coflein-dolbadarn]] Many artists painted it, Turner among them. In 1284 some of its timber was taken to Caernarfon for Edward I’s new castle there.[[cite:g05-cadw-dolbadarn]]",
+    "-> battle-bryn-derwin.html | The battle of Bryn Derwin in full",
+    "-> place-dolbadarn.html | Castell Dolbadarn",
 ], cy=[
     "## Pedwar brawd",
     "Llywelyn oedd ail fab Gruffudd ap Llywelyn a Senena. Owain Goch oedd yr hynaf, ac roedd Dafydd a Rhodri yn iau.[[cite:g05-dwb-llew2,g05-dwb-owaingoch,g05-dwb-dafydd3]] Fe geir Llywelyn gyntaf yn 1245 ymhlith y gwŷr blaenllaw o gwmpas ei ewythr Dafydd, efallai fel ei etifedd dewisedig, ac fe’i gelwir weithiau’n Llywelyn II.[[cite:g05-dwb-llew2]] Roedd gan y brodyr chwaer, Gwladus, a briododd Rhys ap Rhys Mechyll.[[cite:pm-gllew-dwb]]",
@@ -1082,6 +1084,8 @@ ADD["Victory at Bryn Derwin"] = dict(en=[
     "Bu Owain yn hir dan glo, yn y tŵr crwn yn Nolbadarn yn ôl pob tebyg.[[cite:g05-dwb-owaingoch,g05-coflein-dolbadarn]] Wedi rhyfel 1277 rhyddhaodd Llywelyn ef a’i wneud yn arglwydd ar ran o Lŷn, a thybir iddo farw cyn 1282.[[cite:g05-dwb-owaingoch]]",
     "## Dolbadarn",
     "Wrth droed Bwlch Llanberis, ym mhen Llyn Padarn, saif Dolbadarn, un o’r cestyll a ddechreuodd Llywelyn Fawr i warchod y bylchau i Eryri. Rheolai’r brif ffordd drwy’r bwlch a’r porfeydd gwartheg o’i gwmpas, ac roedd porthcwlis, yn anarferol, yn gwarchod drws ei orthwr crwn, a ychwanegwyd yn yr 1230au.[[cite:g05-coflein-dolbadarn]] Fe’i peintiwyd gan lawer o artistiaid, Turner yn eu plith. Yn 1284 aed â pheth o’i goed i Gaernarfon i gastell newydd Edward I yno.[[cite:g05-cadw-dolbadarn]]",
+    "-> battle-bryn-derwin.html | Brwydr Bryn Derwin yn llawn",
+    "-> place-dolbadarn.html | Castell Dolbadarn",
 ])
 
 ADD["Victory at Cadfan"] = dict(en=[
