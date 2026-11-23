@@ -39,12 +39,32 @@
   var RANKS = [[0, "Newcomer", "Newydd-ddyfodiad"], [3, "Apprentice", "Prentis"], [12, "Storyteller", "Cyfarwydd"], [30, "Bard", "Bardd"], [60, "Chief bard", "Pencerdd"], [100, "Prince of history", "Tywysog hanes"]];
   function rank(n) { var r = RANKS[0]; RANKS.forEach(function (x) { if (n >= x[0]) r = x; }); return r; }
   var toasts = [], toasting = false;
-  function say(icon, text, href) { toasts.push([icon, text, href || "journey.html"]); if (!toasting) nextToast(); }
+  /* Badge and card pop-ups (third outside review, 20 Nov 2026): never over the words while someone reads. On a page with
+     a long text they wait until the reader reaches the end; anyone can turn them off (the × on a pop-up, or the
+     journey page), and the journey circle then just shows a dot. */
+  function muted() { try { return localStorage.getItem("hc-quiet") === "1"; } catch (e) { return false; } }
+  function reading() { var p = $(".prose"); if (!p) return false; var h = d.documentElement.scrollHeight - innerHeight; return h > 0 && window.scrollY / h < 0.9; }
+  function dot() { var c = $("#journey-chip"); if (c) c.classList.add("has-new"); }
+  function say(icon, text, href) {
+    if (muted()) { dot(); return; }
+    toasts.push([icon, text, href || "journey.html"]);
+    if (!toasting) nextToast();
+  }
+  var waiting = false;
   function nextToast() {
+    if (reading()) {   /* hold them until the end of the text */
+      toasting = true; dot();
+      if (!waiting) { waiting = true; addEventListener("scroll", function w() { if (!reading()) { removeEventListener("scroll", w); waiting = false; nextToast(); } }, { passive: true }); }
+      return;
+    }
     var t = toasts.shift(); toasting = !!t; if (!t) return;
     var a = d.createElement("div"); a.className = "toast"; a.setAttribute("role", "status");
-    a.innerHTML = '<a href="' + t[2] + '"><i aria-hidden="true">' + t[0] + "</i><span>" + t[1] + "</span></a>";
-    d.body.appendChild(a); setTimeout(function () { a.remove(); nextToast(); }, 4300);
+    a.innerHTML = '<a href="' + t[2] + '"><i aria-hidden="true">' + t[0] + "</i><span>" + t[1] + '</span></a><button type="button" class="toast-x" aria-label="' +
+      T("Turn off these pop-ups", "Diffodd y negeseuon hyn") + '" title="' + T("Turn off these pop-ups", "Diffodd y negeseuon hyn") + '">×</button>';
+    d.body.appendChild(a);
+    var gone = false, bye = function () { if (gone) return; gone = true; a.remove(); nextToast(); };
+    a.querySelector(".toast-x").addEventListener("click", function () { try { localStorage.setItem("hc-quiet", "1"); } catch (e) {} toasts = []; dot(); bye(); });
+    setTimeout(bye, 4300);
   }
   function toast(b) { say(b[1], T("Badge earned: ", "Bathodyn newydd: ") + T(b[2], b[3])); }
   /* ---------- collectable cards: each set on the page (.cset) is painted from the journey ---------- */
@@ -199,8 +219,11 @@
       return '<details class="j-group"' + (gi < 3 ? " open" : "") + "><summary><b>" + T(g.en, g.cy) + "</b><span>" + seen + " / " + g.items.length + '</span><div class="j-bar"><i style="width:' + (seen / g.items.length * 100) + '%"></i></div></summary><ul class="j-list">' +
         g.items.map(function (it) { return '<li><a href="' + it[3] + '"' + (j.v[g.k + ":" + it[0]] ? ' class="seen"' : "") + ">" + T(it[1], it[2]) + "</a></li>"; }).join("") + "</ul></details>";
     }).join("");
-    h += '<p class="more-row"><a class="btn solid" href="play.html">' + T("Play a game", "Chwarae gêm") + ' →</a><button type="button" class="btn" id="j-reset">' + T("Start again", "Dechrau eto") + "</button></p>";
+    h += '<p class="more-row"><a class="btn solid" href="play.html">' + T("Play a game", "Chwarae gêm") + ' →</a><button type="button" class="btn" id="j-quiet" aria-pressed="' + muted() + '">' +
+      (muted() ? T("Turn badge pop-ups back on", "Troi’r negeseuon bathodyn yn ôl ymlaen") : T("Turn off badge pop-ups", "Diffodd y negeseuon bathodyn")) + '</button><button type="button" class="btn" id="j-reset">' + T("Start again", "Dechrau eto") + "</button></p>";
     jr.innerHTML = h;
+    var jc = $("#journey-chip"); if (jc) jc.classList.remove("has-new");
+    $("#j-quiet").onclick = function () { try { if (muted()) localStorage.removeItem("hc-quiet"); else localStorage.setItem("hc-quiet", "1"); } catch (e) {} renderJourney(); };
     $("#j-reset").onclick = function () { if (confirm(T("Clear your journey and badges on this device?", "Clirio eich taith a’ch bathodynnau ar y ddyfais hon?"))) { try { localStorage.removeItem(KEY); } catch (e) {} renderJourney(); paintChip(load()); } };
   }
   renderJourney();
@@ -423,7 +446,7 @@
 
 /* ---------- long reads: contents list, section links and the "where am I" bar (November 2026) ----------
    build.py (story_toc, head_ids) gives every section of a long read an id and puts a contents list near the top.
-   On phones a very long list (over 12 sections) starts closed. Once the reader has scrolled past it, a small bar at the foot of the screen names
+   On phones the list starts closed (a tap opens it). Once the reader has scrolled past it, a small bar at the foot of the screen names
    the section they are in (3 / 9) and leads back to the list. The # beside a heading copies a link to that section. */
 (function () {
   var d = document, toc = d.querySelector("nav.toc"), cy = d.documentElement.classList.contains("cy");
@@ -436,7 +459,11 @@
   });
   if (!toc) return;
   var det = toc.querySelector("details"), links = toc.querySelectorAll(".toc-list a");
-  if (det && links.length > 12 && window.matchMedia && matchMedia("(max-width: 700px)").matches && !location.hash) det.open = false;
+  /* On phones the contents list starts closed, so the story begins on the first screen; a tap opens it, and choosing a
+     section folds it again (third outside review, 20 Nov 2026). Computers keep it open. */
+  var phone = window.matchMedia && matchMedia("(max-width: 700px)");
+  if (det && phone && phone.matches && !location.hash) det.open = false;
+  toc.addEventListener("click", function (e) { if (e.target.closest(".toc-list a") && det && phone && phone.matches) det.open = false; });
   var heads = Array.prototype.slice.call(d.querySelectorAll(".prose h2[id]"));
   if (heads.length < 2) return;
   var ends = d.querySelectorAll("section.article"), end = ends[ends.length - 1];
@@ -466,4 +493,82 @@
   }
   addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(update); } }, { passive: true });
   addEventListener("resize", update); update();
+})();
+
+/* ---------- reading progress: Visited, Continue, Finished (third outside review, 20 Nov 2026) ----------
+   On a page with a long text, how far the reader got is kept on this device only ("hc-read": address -> per cent),
+   under the page's address in both languages. Coming back half-way, a small button offers to carry on from there.
+   Links to those pages in lists and cards get a small label after their words (never on top of them). */
+(function () {
+  var d = document, root = d.documentElement, KEY = "hc-read";
+  var T = function (en, c) { return root.classList.contains("cy") ? c : en; };
+  function get() { try { return JSON.parse(localStorage.getItem(KEY) || "{}") || {}; } catch (e) { return {}; } }
+  function put(m) { try { var k = Object.keys(m); if (k.length > 600) k.slice(0, k.length - 600).forEach(function (x) { delete m[x]; }); localStorage.setItem(KEY, JSON.stringify(m)); } catch (e) {} }
+  function norm(p) { return (p || "").replace(/\/index(\.html)?$/, "/").replace(/\.html$/, "").replace(/\/+$/, "/") || "/"; }
+  var here = norm(location.pathname), alts = [here];
+  Array.prototype.forEach.call(d.querySelectorAll('link[rel="alternate"][hreflang="en"], link[rel="alternate"][hreflang="cy"]'), function (l) {
+    try { var p = norm(new URL(l.href).pathname); if (alts.indexOf(p) < 0) alts.push(p); } catch (e) {}
+  });
+  var prose = d.querySelector(".prose");
+  var M = get();
+  function label(v) {
+    return v >= 90 ? ["fin", T("Finished", "Wedi gorffen")] : v >= 10 ? ["cont", T("Continue", "Parhau") + " · " + v + "%"] : ["vis", T("Visited", "Wedi ymweld")];
+  }
+  if (prose) {
+    var saved = M[here], best = saved || 0, tick = false;
+    function frac() { var h = root.scrollHeight - innerHeight; return h > 0 ? Math.round(Math.min(1, window.scrollY / h) * 100) : 100; }
+    function store() {
+      var v = frac(); if (v <= best && M[here] !== undefined) return;
+      best = Math.max(best, v); M = get(); alts.forEach(function (p) { M[p] = Math.max(M[p] || 0, best); }); put(M);
+    }
+    store();
+    addEventListener("scroll", function () { if (!tick) { tick = true; setTimeout(function () { tick = false; store(); }, 400); } }, { passive: true });
+    if (saved >= 10 && saved < 90 && !location.hash) {
+      var b = d.createElement("button"); b.type = "button"; b.className = "resume no-print";
+      b.innerHTML = '<span aria-hidden="true">↓</span> ' + T("Carry on reading where you left off", "Parhau i ddarllen o’r lle y gadawsoch") + " <small>" + saved + "%</small>";
+      var spot = d.querySelector("nav.toc") || prose;
+      spot.parentNode.insertBefore(b, spot);
+      b.addEventListener("click", function () {
+        var h = root.scrollHeight - innerHeight; window.scrollTo({ top: h * saved / 100, behavior: "smooth" }); b.remove();
+      });
+      addEventListener("scroll", function gone() { if (frac() >= saved) { b.remove(); removeEventListener("scroll", gone); } }, { passive: true });
+    }
+  }
+  /* labels on links to pages already opened */
+  var keys = Object.keys(M); if (!keys.length) return;
+  var CARDS = "main a[href].card, main .grid a[href], main .cards a[href], main a[href][class*='card'], main .lr-list a[href], main .story-grid a[href]";
+  Array.prototype.forEach.call(d.querySelectorAll(CARDS), function (a) {
+    if (a.querySelector(".rp") || a.closest("nav.toc")) return;
+    var p; try { p = norm(new URL(a.href, location.href).pathname); } catch (e) { return; }
+    if (p === here || M[p] === undefined) return;
+    var l = label(M[p]), s = d.createElement("span");
+    s.className = "rp rp-" + l[0]; s.textContent = l[1];
+    (a.querySelector(".txt") || a).appendChild(s);
+  });
+})();
+
+/* "Cite this page" at the foot of an article: its own address, its title in the page's language and the day it was read */
+(function () {
+  var d = document, box = d.querySelector(".pi-cite"); if (!box) return;
+  var cy = d.documentElement.classList.contains("cy");
+  var can = d.querySelector('link[rel="canonical"]'), url = can ? can.href : location.href.split("#")[0];
+  var h1 = d.querySelector("main h1") || d.querySelector("h1");
+  var t = (h1 ? h1.textContent.replace(/\s+/g, " ").trim() : "") || String(d.title || "").split(" · ")[0].trim();
+  var now = new Date(), M = cy ? ["Ionawr", "Chwefror", "Mawrth", "Ebrill", "Mai", "Mehefin", "Gorffennaf", "Awst", "Medi", "Hydref", "Tachwedd", "Rhagfyr"]
+    : ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+  var day = now.getDate() + " " + M[now.getMonth()] + " " + now.getFullYear();
+  Array.prototype.forEach.call(box.querySelectorAll(".ct-txt > span"), function (s) {
+    var w = s.classList.contains("l-cy");
+    if (t) s.querySelector(".ct-t").textContent = t;
+    s.querySelector(".ct-u").textContent = url;
+    s.querySelector(".ct-a").textContent = w ? " (gwelwyd " + day + ")" : " (accessed " + day + ")";
+  });
+  var btn = box.querySelector(".ct-copy");
+  btn.addEventListener("click", function () {
+    var s = box.querySelector(".ct-txt > span:not([hidden])"), txt = (s ? s.textContent : box.querySelector(".ct-txt").textContent).trim();
+    function done() { var o = btn.innerHTML; btn.textContent = cy ? btn.dataset.doneCy : btn.dataset.doneEn; setTimeout(function () { btn.innerHTML = o; }, 1800); }
+    try { navigator.clipboard.writeText(txt).then(done, function () {}); } catch (e) {
+      var r = d.createRange(); r.selectNodeContents(box.querySelector(".ct-txt")); var sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+    }
+  });
 })();
