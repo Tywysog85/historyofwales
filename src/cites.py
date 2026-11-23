@@ -192,8 +192,8 @@ S = {
     "bethlehem-radio": dict(
         short=("Vatican Radio, 2012", "Radio’r Fatican, 2012"),
         t="Thousands flock to post a Christmas card from Bethlehem", by=("Vatican Radio, 18 December 2012", "Radio’r Fatican, 18 Rhagfyr 2012"),
-        note=("People come from all over the UK and abroad to the post office at Bethlehem, Carmarthenshire, for its Christmas handstamp; Royal Mail says thousands use it.",
-              "Daw pobl o bob rhan o’r Deyrnas Unedig a thramor i swyddfa bost Bethlehem, Sir Gâr, am ei stamp Nadolig; mae’r Post Brenhinol yn dweud bod miloedd yn ei ddefnyddio."),
+        note=("People come from all over the UK and abroad, from America and Australia too, to the post office at Bethlehem, Carmarthenshire, for its Christmas handstamp of an angel and a harp with greetings in English and Welsh; about 30,000 letters were expected that year; the postmaster, Mike Williams, said ‘This is a very busy time for our Bethlehem branch’; Royal Mail says thousands use it.",
+              "Daw pobl o bob rhan o’r Deyrnas Unedig a thramor, o America ac Awstralia hefyd, i swyddfa bost Bethlehem, Sir Gâr, am ei stamp Nadolig ag angel a thelyn a chyfarchion yn Saesneg ac yn Gymraeg; disgwylid tua 30,000 o lythyrau’r flwyddyn honno; dywedodd y postfeistr, Mike Williams, fod hwn yn gyfnod prysur iawn i’r gangen; mae’r Post Brenhinol yn dweud bod miloedd yn ei ddefnyddio."),
         url="https://www.archivioradiovaticana.va/storico/2012/12/18/thousands_flock_to_post_a_christmas_card_from_bethlehem/in2-648766", lang="en"),
 
     # ---------- the traditions: their own sources ----------
@@ -932,12 +932,6 @@ S = {
         note=("“Established in September 1915, the branch of the Women’s Institute in Llanfairpwllgwyngyll is the oldest in Britain.” It met first in a cottage, then in the iron hall by the tollhouse.",
               "Sefydlwyd y gangen ym mis Medi 1915, a hi yw’r hynaf ym Mhrydain. Cyfarfu gyntaf mewn bwthyn, yna yn y neuadd haearn wrth y tollty."),
         url="https://coflein.gov.uk/en/site/420753"),
-    "bethlehem-wikishire": dict(
-        short=("Wikishire", "Wikishire"),
-        t="Bethlehem, Carmarthenshire", by=("Wikishire", "Wikishire"),
-        note=("Once Dyffryn Ceidrich; named after its chapel in the Methodist revival; the Christmas postmark gained national attention around 1965; Carn Goch hillfort above.",
-              "Dyffryn Ceidrych gynt; cafodd ei enw gan ei gapel yn y diwygiad Methodistaidd; daeth y stamp Nadolig i sylw’r genedl tua 1965; bryngaer Carn Goch uwchben."),
-        url="https://wikishire.co.uk/wiki/Bethlehem,_Carmarthenshire", lang="en"),
     "pyg-wiki": dict(
         short=("Wikipedia", "Wikipedia"),
         t="Pen-y-Gwryd", by=("Wikipedia", "Wikipedia"),

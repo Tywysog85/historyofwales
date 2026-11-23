@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Fourteen more of the pages people search for, in full", "Pedair ar ddeg arall o’r tudalennau y mae pobl yn chwilio amdanynt, yn llawn",
+     "Ten-minute reads in English and Welsh: Blaenau Ffestiniog, Rhayader, Pontypridd, Barry and Burry Port; Catherine Zeta-Jones and Cerys Matthews; St Patrick; Richard Pennant of Penrhyn; the kingdoms of the Gododdin and Dyfed; Tonypandy; Bethlehem in the Tywi valley; and Manawydan son of Llŷr.",
+     "Deng munud o ddarllen yn Saesneg a Chymraeg: Blaenau Ffestiniog, Rhaeadr Gwy, Pontypridd, y Barri a Phorth Tywyn; Catherine Zeta-Jones a Cerys Matthews; Sant Padrig; Richard Pennant o’r Penrhyn; teyrnasoedd y Gododdin a Dyfed; Tonypandy; Bethlehem yn Nyffryn Tywi; a Manawydan fab Llŷr.",
+     "person-patrick.html"),
     ("2026-11-23", "Twenty-six popular pages made fuller", "Chwech ar hugain o dudalennau poblogaidd yn llawnach",
      "Five-minute reads or more, in English and Welsh, for some of the most-visited pages: the towns of Gorseinon, Port Talbot, Pembroke, Harlech, Merthyr Tydfil, Llantrisant, Llanfihangel-yng-Ngwynfa, Llanfair Caereinion, Llanwrtyd Wells, Cardigan, Buckley and Llanrhaeadr-ym-Mochnant; Chirk, Llangollen, the Menai, Penrhyn, Aberfan and the National Library; and the founding of the Urdd, Under Milk Wood, the fuel cell, the Llangollen International Eisteddfod, Y Gododdin, the king who became prince, and the cup wins of Cardiff City and Swansea.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg, i rai o’r tudalennau mwyaf poblogaidd: trefi Gorseinon, Port Talbot, Penfro, Harlech, Merthyr Tudful, Llantrisant, Llanfihangel-yng-Ngwynfa, Llanfair Caereinion, Llanwrtyd, Aberteifi, Bwcle a Llanrhaeadr-ym-Mochnant; y Waun, Llangollen, y Fenai, Penrhyn, Aberfan a’r Llyfrgell Genedlaethol; a sefydlu’r Urdd, Dan y Wenallt, y gell danwydd, Eisteddfod Ryngwladol Llangollen, Y Gododdin, y brenin a ddaeth yn dywysog, a buddugoliaethau cwpan Caerdydd ac Abertawe.",

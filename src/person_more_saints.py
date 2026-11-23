@@ -18,17 +18,6 @@ CITES["pxs-pat"] = wp("Saint Patrick", "Saint_Patrick",
 CITES["pxs-pat-cy"] = cyw("Sant Padrig",
     "Churches dedicated to Patrick in Wales include St Patrick’s, Cardiff; St Patrick’s, Llyswyry, Newport (1962–3); the Church of St David and St Patrick, Haverfordwest (1871–2); Our Lady and St Patrick, Maesteg; St Patrick’s, Pencarreg; and St Patrick’s, Llanbadrig, Anglesey.",
     "Ymhlith yr eglwysi a gysegrwyd i Badrig yng Nghymru mae Eglwys Sant Padrig, Caerdydd; Eglwys Sant Padrig, Llyswyry, Casnewydd (1962–3); Eglwys Dewi Sant a Sant Padrig, Hwlffordd (1871–2); Eglwys Ein Harglwyddes a Sant Padrig, Maesteg; Eglwys Sant Padrig, Pencarreg; ac Eglwys Sant Padrig, Llanbadrig, Ynys Môn.")
-ADD["patrick"] = dict(en=[
-    "## A Welsh name",
-    "Patrick’s names carry a clue to his British birth. Tírechán, quoting Ultan, who died in 656, gives them as Magonius, Succetus and Patricius, and Sucat is generally agreed to be the Welsh hygad, ready for battle, warlike. His own Confession and his Letter to Coroticus, written in old age, are accepted as genuine.[[cite:g28-bg-patrick,g28-ce-patrick]]",
-    "## His church on Anglesey",
-    "In Wales his oldest church is Llanbadrig on Anglesey. Its font is of the twelfth century, and the church is named in the Norwich Taxation of 1254. In 1884 Henry, third Lord Stanley of Alderley, who had taken up the Muslim faith, paid for a complete restoration, and its coloured glass and tiles are said to reflect his faith.[[cite:g25-lb-llanbadrig]]",
-], cy=[
-    "## Enw Cymraeg",
-    "Mae enwau Padrig yn rhoi cliw i’w enedigaeth Frythonig. Mae Tírechán, gan ddyfynnu Ultan, a fu farw yn 656, yn eu rhoi fel Magonius, Succetus a Patricius, a chytunir yn gyffredinol mai’r gair Cymraeg hygad, parod i’r gad, rhyfelgar, yw Sucat. Derbynnir ei Gyffes ei hun a’i Lythyr at Coroticus, a ysgrifennodd yn ei henaint, yn waith dilys.[[cite:g28-bg-patrick,g28-ce-patrick]]",
-    "## Ei eglwys ym Môn",
-    "Yng Nghymru ei eglwys hynaf yw Llanbadrig ym Môn. O’r ddeuddegfed ganrif y mae ei bedyddfaen, ac enwir yr eglwys yn Nhrethiad Norwich 1254. Yn 1884 talodd Henry, trydydd Arglwydd Stanley o Alderley, a oedd wedi troi at y ffydd Fwslimaidd, am adferiad llwyr, a dywedir bod ei gwydr lliw a’i theils yn adlewyrchu ei ffydd.[[cite:g25-lb-llanbadrig]]",
-])
 
 # ---------------------------------------------------------------- Tathan
 CITES["pxs-tat-mac"] = wp("Llanvaches", "Llanvaches",
