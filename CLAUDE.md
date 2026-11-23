@@ -26,6 +26,7 @@ Every thread costs Ifan usage, so work lean:
 - For checks across many pages, check a sample (a few of each kind), not every page, unless Ifan asks for a full check.
 - Group the work: one branch and one pull request per job, commits pushed in batches.
 - Keep GitHub Actions runs low (Actions was switched off on 18 Nov 2026 after 2,300+ runs): nothing runs on a push to a `claude/` branch, research workflows are started by hand once per batch, never add a `push:` trigger on `claude/**`. See `SKILLS.md`, "Keep Actions runs low".
+- **Size limits (Ifan, 23 November 2026, always):** `CLAUDE.md` stays under 150 lines; project memory (`MEMORY.md`) stays at 60 to 80 short lines. Move detail to side files (`SKILLS.md`, `notes/`), read only when needed.
 - Keep these notes short. New skills go in `SKILLS.md` as short entries (at most 6 lines); detail that is no longer needed goes to the archive, not into this file.
 
 ## Standing rules
