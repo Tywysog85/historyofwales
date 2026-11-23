@@ -410,3 +410,6 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Checking Commons file names and sources when the cloud is blocked (19 November 2026): lines 1753–1755
 - 1700s books from two kinds of archive.org scan, and research files through the PC (19 November 2026): lines 1757–1760
 - Fact-checking a news article the cloud cannot open (Crymych fort, 19 November 2026): lines 1762–1765
+
+### Phone-only rows in the Menu, numbers without gaps (23 November 2026)
+To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_one()` in `nav()`, build.py); v6.css hides `.menu-big .m-desk` up to 760 px. The row numbers on phones come from a CSS counter (`counter(mb, decimal-leading-zero)`), so hidden rows leave no gap. Bottom bar (`tabbar` in `nav()`) is now Search, Timeline, Ages (`index.html#chapters`, `AGES_SVG`), Menu.

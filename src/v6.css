@@ -1284,7 +1284,7 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 }
 
 /* ---------- phones: a bar along the bottom, and a shorter Menu (Ifan, 17 Nov 2026) ----------
-   Search, Timeline, Map and Menu sit under the thumb on every page up to 760 px wide. --tb is the bar's height;
+   Search, Timeline, Ages and Menu sit under the thumb on every page up to 760 px wide. --tb is the bar's height;
    everything else fixed to the bottom of the screen (back to top, Listen player, contents pill, toasts) sits above it.
    The 3D courts and the ride keep the whole screen, so the bar is left off them. */
 :root { --tb: 0px }
@@ -1316,6 +1316,12 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
   /* the Menu: smaller headline links, and each group is a heading to tap, Explore left open */
   .menu { padding-bottom: calc(var(--tb) + 2rem) }
   .menu-big a { font-size: clamp(1.5rem, 7vw, 2rem); padding: .32rem 0 }
+  .menu-big .m-desk { display: none }
+  /* numbers count again without the hidden rows, so there is no gap (hidden rows do not count) */
+  .menu-big { counter-reset: mb }
+  .menu-big li { counter-increment: mb }
+  .menu-big .n { font-size: 0 }
+  .menu-big .n::before { content: counter(mb, decimal-leading-zero); font-size: .75rem }
   .menu-groups { grid-template-columns: 1fr; gap: 0 }
   .menu-group { border-top: 1px solid var(--line) }
   .menu-group:last-child { border-bottom: 1px solid var(--line) }
