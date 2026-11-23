@@ -2623,7 +2623,7 @@ def stories_index():
 
     def attrs(x):
         return f' data-subj="{" ".join(subj[x["id"]])}" data-time="{story_length(x["mins"])}"'
-    main = (hero("kings", f'<a href="index.html">{SITE}</a> / <a href="stories.html" aria-current="page">{bi("Long reads", "Erthyglau")}</a>', "book", "Long reads", "Erthyglau", "The stories behind the dates", "Y straeon y tu ôl i’r dyddiadau",
+    main = (hero("kings", f'<a href="index.html">{SITE}</a> / <a href="stories.html" aria-current="page">{bi("Long reads", "Erthyglau")}</a>', "book", "The stories behind the dates", "Y straeon y tu ôl i’r dyddiadau", "Long reads", "Erthyglau",
                  "Essays on the big questions of Welsh history. Each one shows how long it takes to read.", "Erthyglau ar gwestiynau mawr hanes Cymru. Mae amser darllen pob un wedi’i nodi.", art="book")
             + section(f'<h2 class="sr-only">{bi("All long reads", "Pob erthygl")}</h2>{filters}<div class="s-grid" id="s-all">{"".join(story_card(x, k == 0, attrs(x)) for k, x in enumerate(F.STORIES))}</div>', top=True))
     return page("stories.html", "Long reads · History of Wales", "Essays on Welsh history: castles, the language, the laws of Hywel Dda, coal, protest and the Welsh across the world.", main, era="kings", og_type="website", active="stories.html",
@@ -2659,7 +2659,7 @@ def legend_page(x, i):
 
 
 def legends_index():
-    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="legends.html" aria-current="page">{bi("Legends", "Chwedlau")}</a>', "book", "Legends", "Chwedlau", "Legends of Wales", "Chwedlau Cymru",
+    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="legends.html" aria-current="page">{bi("Legends", "Chwedlau")}</a>', "book", "Legends of Wales", "Chwedlau Cymru", "Legends", "Chwedlau",
                  f"{len(F.LEGENDS)} old tales, retold for reading aloud, each with the real history behind it.", f"{len(F.LEGENDS)} o hen chwedlau, wedi’u hadrodd o’r newydd i’w darllen ar goedd, pob un â’r hanes go iawn y tu ôl iddi.", art="dragons",
                  extra='<nav class="chips l-jump" aria-label="Sections‖Adrannau">' + "".join(f'<a class="chip" href="#{g["ids"][0]}-set">{bi(g["en"], g["cy"])}</a>' for g in F.LEGEND_GROUPS) + '</nav>')
             + (section(just_added("legend", F.LEGENDS, lambda x: f'legend-{x["id"]}.html', lambda x: (x["en"], x["cy"]), h_en="Newest legends", h_cy="Y chwedlau diweddaraf"), top=True) if AD.recent("legend", F.LEGENDS) else "")
@@ -2998,7 +2998,7 @@ def literature_page():
                  + f'</div><div class="lit-side">{lit_fig(a["pic"])}</div></div>'
                  + (f'<div style="margin-top:2.4rem" id="cynghanedd"><h3 class="sub-h">{bi("What is cynghanedd?", "Beth yw cynghanedd?")}</h3>{cynghanedd_box()}</div>' if a["id"] == "uchelwyr" else "")
                  + '</div></section>')
-    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="literature.html" aria-current="page">{bi("Literature", "Llenyddiaeth")}</a>', "book", "From c. 600 to today", "O tua 600 hyd heddiw", "The literature of Wales", "Llenyddiaeth Cymru",
+    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="literature.html" aria-current="page">{bi("Literature", "Llenyddiaeth")}</a>', "book", "The literature of Wales, from c. 600 to today", "Llenyddiaeth Cymru, o tua 600 hyd heddiw", "Literature", "Llenyddiaeth",
                  "Fourteen hundred years of poetry and prose: the first poets of the Old North, the bards of the princes, Dafydd ap Gwilym, the Bible of 1588, the hymns and the chair poems of today.",
                  "Pedwar can mlynedd ar ddeg o farddoniaeth a rhyddiaith: beirdd cyntaf yr Hen Ogledd, beirdd y tywysogion, Dafydd ap Gwilym, Beibl 1588, yr emynau a cherddi’r gadair heddiw.", art="book", extra=jump)
             + f'<style>{LIT_CSS}</style>'
@@ -3568,7 +3568,7 @@ def game_page(path, kind, era, title_en, title_cy, sub_en, sub_cy, art, desc, wi
 
 
 def play_index():
-    main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "Play", "Chwarae", "Test yourself", "Profwch eich hun",
+    main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "book", "Test yourself", "Profwch eich hun", "Play", "Chwarae",
                  "Games and adventures drawn from the history on this site. Scores, streaks and badges are kept on your own device.", "Gemau ac anturiaethau wedi’u seilio ar yr hanes ar y wefan hon. Cedwir sgoriau, rhediadau a bathodynnau ar eich dyfais eich hun.", art="dragons")
             + section(f'<h2 class="sr-only">{bi("All games", "Pob gêm")}</h2><div class="play-grid">{play_cards()}</div>', top=True)
             + section(f'<div class="pager"><a class="btn" href="journey.html">{bi("See your journey and badges", "Gweld eich taith a’ch bathodynnau")} →</a></div>'))
@@ -4820,8 +4820,8 @@ def welsh_page():
             credits += "</details>"
     note = (f'<div class="cyw-note"><p>{bi("Every speaker button plays real Welsh: a Welsh speaker’s own recording where one has been shared on Lingua Libre, and otherwise Bangor University’s Welsh voice. You hear the same sound on every phone and computer.", "Mae pob botwm sain yn chwarae Cymraeg go iawn: recordiad siaradwr Cymraeg lle mae un wedi’i rannu ar Lingua Libre, a llais Cymraeg Prifysgol Bangor fel arall. Rydych chi’n clywed yr un sain ar bob ffôn a chyfrifiadur.")}</p>'
             f'<p>{bi("In the sound guides, capital letters show the stressed syllable, kh is the ch of loch, and hl is the Welsh ll.", "Yn y canllawiau sain, mae priflythrennau’n dangos y sillaf acennog, kh yw ch yn loch, a hl yw’r ll Gymraeg.")}</p>{credits}</div>')
-    main = (hero("modern", f'<a href="index.html">{SITE}</a> / <a href="index.html#language">{bi("Language", "Iaith")}</a>', "book", "Learn Welsh", "Dysgu Cymraeg",
-                 "Speak a little Cymraeg", "Siaradwch ychydig o Gymraeg",
+    main = (hero("modern", f'<a href="index.html">{SITE}</a> / <a href="index.html#language">{bi("Language", "Iaith")}</a>', "book", "Speak a little Cymraeg", "Siaradwch ychydig o Gymraeg",
+                 "Learn Welsh", "Dysgu Cymraeg",
                  "The language of Taliesin, Hywel Dda and Glyndŵr is spoken every day in Wales. Start with a word a day and the phrases every visitor needs.",
                  "Mae iaith Taliesin, Hywel Dda a Glyndŵr i’w chlywed bob dydd yng Nghymru. Dechreuwch gyda gair y dydd a’r ymadroddion y mae pob ymwelydd eu hangen.", art="book")
             + section('<div class="wotd" data-wotd aria-live="polite"><noscript>Word of the day needs JavaScript.</noscript></div>', top=True)
@@ -5806,8 +5806,8 @@ _qz_hero = (f'<header class="era-hero has-art" id="top" data-era="kings"><div cl
             '<h1 data-cy="Faint wyddoch chi?">How much do you know?</h1><p class="lede" data-cy="Deg cwestiwn o’r llinell amser a’r bobl. Mae pob cwis yn wahanol.">Ten questions drawn from the timeline and the people. Every round is different.</p></div></header>')
 quiz_fragment = app_page("quiz.html", "Quiz · History of Wales", "A quiz on the history of Wales: ten questions, different every time, plus the timeline challenge.", _qz_hero, "quiz_section.html", "play.html", "#quiz")
 _pp_hero = (f'<header class="era-hero has-art" id="top" data-era="industrial"><div class="hero-art">{A.scene("terrace", COL["industrial"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="people.html" aria-current="page" data-cy="Pobl">People</a></p>'
-            '<p class="span" data-cy="O tua 31,000 CC hyd heddiw">From c. 31,000 BC to today</p>'
-            '<h1 data-cy="Y rhai a luniodd Gymru">The people who shaped Wales</h1>'
+            '<p class="span" data-cy="Y rhai a luniodd Gymru, o tua 31,000 CC hyd heddiw">The people who shaped Wales, from c. 31,000 BC to today</p>'
+            '<h1 data-cy="Pobl">People</h1>'
             f'<p class="lede"><span class="l-en" lang="en">{len(D.PEOPLE)} people from every age: kings and princes, poets, saints, scientists, inventors, explorers, singers, actors, sporting heroes and reformers. Each one has a page of their own and a link you can share.</span>'
             f'<span class="l-cy" lang="cy">{len(D.PEOPLE)} o bobl o bob oes: brenhinoedd a thywysogion, beirdd, seintiau, gwyddonwyr, dyfeiswyr, fforwyr, cantorion, actorion, arwyr y campau a diwygwyr. Mae gan bob un ei dudalen ei hun a dolen y gallwch ei rhannu.</span></p>__SEARCHFIELD__</div></header>')
 people_fragment = app_page("people.html", "Famous Welsh people · History of Wales", f"{len(D.PEOPLE)} famous Welsh people from every age of Welsh history: kings, princes, poets, saints, scientists, inventors, singers and sporting heroes, each with their own page.",
