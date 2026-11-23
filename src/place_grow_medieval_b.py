@@ -109,21 +109,6 @@ GROW["dryslwyn"] = dict(en=[
     "Ar y bryn uwchben Llanarthne saif Tŵr Paxton, ffoledd a godwyd o 1805 hyd 1809 i Syr William Paxton o Neuadd Middleton gan Samuel Pepys Cockerell a’i gyflwyno i Nelson a’i fuddugoliaethau. Mae yng ngofal yr Ymddiriedolaeth Genedlaethol ac yn edrych dros Ddyffryn Tywi, ac mae hen ystad Paxton bellach yn Ardd Fotaneg Genedlaethol Cymru.[[cite:g06-cadw-pg-paxton,g06-cadw-lb-paxton,g06-walesonline-paxton]]",
 ])
 
-GROW["carregcennen"] = dict(en=[
-    "## The Wars of the Roses",
-    "In 1454 and 1455 the castle was repaired and garrisoned at the command of Gruffudd ap Nicolas, and in the Wars of the Roses it held for the Lancastrian side. For that reason the Yorkists made it unusable in 1462, so that it could not be held again.[[cite:g20-dwb-gapn,g03-cadw-carregcennen]]",
-    "## A farm and a castle",
-    "Today the castle stands above a working farm with livestock, and visitors park by the castle farm and walk up to it. It is a jointly managed site, not staffed by Cadw, and it keeps its own opening times.[[cite:g73-cadw-ccennen-visit,g73-ccc-farm]]",
-    "## Longhorns and tea",
-    "The farm keeps pedigree Longhorn cattle, and there are tea rooms and a craft shop. Within the walls, visitors enter by an elaborate barbican overlooked by twin towers, and can explore the natural cave and the vaulted passage cut into the cliff face. Readers of Countryfile magazine voted it the most romantic ruin in Wales.[[cite:g73-ccc-farm,g73-cadw-ccennen-visit]]",
-], cy=[
-    "## Rhyfeloedd y Rhos",
-    "Yn 1454 a 1455 trwsiwyd y castell a gosodwyd garsiwn ynddo ar orchymyn Gruffudd ap Nicolas, ac yn Rhyfeloedd y Rhosynnau safodd gyda’r Lancastriaid. Am hynny gwnaeth yr Iorciaid ef yn amhosibl ei ddefnyddio yn 1462, fel na ellid ei ddal eto.[[cite:g20-dwb-gapn,g03-cadw-carregcennen]]",
-    "## Fferm a chastell",
-    "Heddiw saif y castell uwchben fferm weithiol â da byw, ac mae ymwelwyr yn parcio wrth fferm y castell ac yn cerdded i fyny ato. Safle a reolir ar y cyd ydyw, heb staff Cadw, ac mae’n cadw ei amseroedd agor ei hun.[[cite:g73-cadw-ccennen-visit,g73-ccc-farm]]",
-    "## Gwartheg hirgorn a the",
-    "Mae’r fferm yn cadw gwartheg Hirgorn pedigri, ac mae ystafelloedd te a siop grefftau. O fewn y muriau, mae ymwelwyr yn mynd i mewn drwy farbican cywrain dan gysgod dau dŵr, a gallant archwilio’r ogof naturiol a’r rhodfa fwaog a dorrwyd i wyneb y graig. Pleidleisiodd darllenwyr cylchgrawn Countryfile mai dyma’r adfail mwyaf rhamantus yng Nghymru.[[cite:g73-ccc-farm,g73-cadw-ccennen-visit]]",
-])
 
 GROW["ewloe"] = dict(en=[
     "## The battle in the woods",

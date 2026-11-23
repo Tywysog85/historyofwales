@@ -202,7 +202,7 @@ add("Q4516540", "welsh", "Maredudd ap Rhys Gryg", "Maredudd ap Rhys Gryg", "c. 1
 add("Q3403691", "welsh", "The princes of Deheubarth; rebuilt in stone after 1283", "Tywysogion Deheubarth; fe’i hailgodwyd mewn carreg wedi 1283", "13th century",
     "On a crag ninety metres above the Cennen, with a passage cut down into a cave. Local tradition holds that the first castle was built by Urien, a knight of Arthur’s court.",
     "Ar graig naw deg metr uwchben afon Cennen, gyda thramwyfa wedi’i thorri i lawr i ogof. Yn ôl traddodiad lleol codwyd y castell cyntaf gan Urien, un o farchogion llys Arthur.",
-    ["story-arthur.html"])
+    ["place-carregcennen.html", "event-owain-glyndwr-at-carreg-cennen.html", "person-rhys-gryg.html", "story-arthur.html"])
 add("Q3395294", "welsh", "Yr Arglwydd Rhys rebuilt it in stone", "Yr Arglwydd Rhys a’i hailgododd mewn carreg", "1171",
     "At Christmas 1176 the Lord Rhys held the first recorded eisteddfod here, with a chair for the best poet and another for the best musician.",
     "Adeg Nadolig 1176 cynhaliodd yr Arglwydd Rhys yr eisteddfod gyntaf a gofnodwyd yma, gyda chadair i’r bardd gorau ac un arall i’r cerddor gorau.",
@@ -318,7 +318,7 @@ add("Q1774870", "norman", "Gerald of Windsor; rebuilt by William Marshal the you
 add("Q1585849", "norman", "Roger, Bishop of Salisbury", "Roger, Esgob Caersallog", "1106",
     "In 1136 the princess Gwenllian led a Welsh army against Kidwelly and fell in battle nearby, at Maes Gwenllian.",
     "Yn 1136 arweiniodd y dywysoges Gwenllian fyddin Gymreig yn erbyn Cydweli a syrthio mewn brwydr gerllaw, ym Maes Gwenllian.",
-    ["person-gwenllian.html"])
+    ["place-kidwelly.html", "person-gwenllian.html", "battle-maes-gwenllian.html", "event-gwenllian-and-the-great-revolt.html", "battle-kidwelly.html"])
 add("Q911714", "norman", "Norman lords; made a Tudor mansion by Sir John Perrot", "Arglwyddi Normanaidd; fe’i gwnaed yn blasty Tuduraidd gan Syr John Perrot", "12th century; 1580s",
     "The Lord Rhys met Henry II here in 1172 and was made justice of all south Wales.",
     "Cyfarfu’r Arglwydd Rhys â Harri II yma yn 1172 a’i wneud yn ustus ar holl dde Cymru.",
