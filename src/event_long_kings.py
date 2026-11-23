@@ -1236,41 +1236,6 @@ LONG["The first king of all Wales falls"] = dict(
     refs=[DWB_GRUFFUDD, BRUT_ITHEL, MAUND, CHARLES_EDWARDS],
 )
 
-LONG["Normans at Chepstow"] = dict(
-    top="g:place-chepstow",
-    figs={
-        "tower": fig("The Great Tower at Chepstow Castle - geograph.org.uk - 8152567.jpg", "Phil Brandon Hunter", SA2,
-                     "The Great Tower of Chepstow, probably finished by about 1090.", "Tŵr Mawr Cas-gwent, a orffennwyd tua 1090 mae’n debyg.", 3840, 2880),
-    },
-    en=[
-        "A year after Hastings, the Norman lord William FitzOsbern began a castle on the cliffs above the Wye at Chepstow. It was one of the first Norman strongholds in Wales.[[cite:g11-cadw-chepstow,g11-coflein-chepstow,g11-dwb-fitzosbern]]",
-        "|| When | Begun in 1067",
-        "|| Built for | William FitzOsbern",
-        "|| In the care of | Cadw, since 1984",
-        "## The Great Tower",
-        "Its Great Tower may have been raised for William the Conqueror himself, perhaps when he came to South Wales in 1081, and Roman tile is built into its walls.[[cite:g11-coflein-chepstow,g11-cadw-chepstow-lb,g09-ggat-wye003]]",
-        "!! tower",
-        "## The Normans come to Wales",
-        "Castles were how the Normans held land in Wales. Within thirty years they were building them across the south and west, and the Welsh were tearing them down again.[[cite:ki-brut-late]]",
-        "## Later lords",
-        "Later Chepstow was held by Gilbert de Clare and then by William Marshal, who built its great gatehouse. The doors of the gatehouse are dated by their tree rings to no later than the 1190s.[[cite:g09-ggat-wye003,g11-coflein-chepstow,g11-cadw-chepstow-lb]]",
-    ],
-    cy=[
-        "Flwyddyn wedi Hastings, dechreuodd yr arglwydd Normanaidd William FitzOsbern godi castell ar y clogwyni uwch afon Gwy yng Nghas-gwent. Roedd yn un o gadarnleoedd Normanaidd cyntaf Cymru.[[cite:g11-cadw-chepstow,g11-coflein-chepstow,g11-dwb-fitzosbern]]",
-        "|| Pryd | Dechreuwyd yn 1067",
-        "|| Codwyd i | William FitzOsbern",
-        "|| Yng ngofal | Cadw, ers 1984",
-        "## Y Tŵr Mawr",
-        "Efallai mai i Wilym Goncwerwr ei hun y codwyd ei Dŵr Mawr, pan ddaeth i Dde Cymru yn 1081 o bosibl, ac mae teils Rhufeinig yn ei waliau.[[cite:g11-coflein-chepstow,g11-cadw-chepstow-lb,g09-ggat-wye003]]",
-        "!! tower",
-        "## Y Normaniaid yn dod i Gymru",
-        "Cestyll oedd y ffordd y daliai’r Normaniaid dir yng Nghymru. O fewn deng mlynedd ar hugain roeddent yn eu codi ar draws y de a’r gorllewin, a’r Cymry yn eu chwalu eto.[[cite:ki-brut-late]]",
-        "## Arglwyddi diweddarach",
-        "Yn ddiweddarach daliwyd Cas-gwent gan Gilbert de Clare ac yna gan William Marshal, a gododd ei borthdy mawr. Mae cylchoedd pren drysau’r porthdy yn eu dyddio i ddim hwyrach na’r 1190au.[[cite:g09-ggat-wye003,g11-coflein-chepstow,g11-cadw-chepstow-lb]]",
-    ],
-    refs=[CADW, COFLEIN, R_R_DAVIES_AGE],
-)
-
 LONG["Bleddyn ap Cynfyn"] = dict(
     top="mathrafal",
     figs={
