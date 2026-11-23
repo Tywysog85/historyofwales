@@ -2509,7 +2509,8 @@ def read_next(path, era, main_html):
     if not picks or score(picks[-1]) < 0.3:
         return ""
     cards = "".join(story_card(y) for y in picks) + (era_card(era) if len(picks) == 3 else "")
-    return section(f'<div class="s-grid four">{cards}</div>', "Read next on this subject", "Darllen nesaf ar y pwnc hwn")
+    # the marker stops the five-minute word count here, so the cards never count as the page's own words (src/short_reads.py)
+    return "<!--read-next-->" + section(f'<div class="s-grid four">{cards}</div>', "Read next on this subject", "Darllen nesaf ar y pwnc hwn")
 
 
 def story_page(x, i):
