@@ -78,34 +78,6 @@ _c("t5-cadw-map-talley", ("Cadw", "Cadw"), "Wales history map: Talley Abbey", ("
    "Dywedir mai yma y gorwedd y bardd Dafydd ap Gwilym, dan yr ywen ym mynwent yr eglwys.",
    "https://cadw.gov.wales/visit/best-history/wales-history-map")
 
-ADD["town-talley"] = dict(en=[
-    "## From Amiens to Talyllychau",
-    "The first canons of Talley came from the abbey of St John at Amiens, in the north of France. Because Amiens was so far away, the care of the Welsh house was later given to the abbey of Halesowen in Worcestershire, and later again to Welbeck in Nottinghamshire, both houses of the same order.[[cite:t5-vch-welbeck]] The great church did not rise quite as first planned: Cadw tells that a long and costly dispute with the monks of Whitland meant the canons had to scale down their plans.[[cite:t5-cadw-talley]]",
-    "## The canons’ churches",
-    "The Lord Rhys gave his canons a living as well as a home. Much of the wealth of the ancient monastery of St Teilo at Llandeilo Fawr went to Talley,[[cite:t5-coflein-talley]] and Rhys gave them the chapelry of Llanwrda and the chapel of St Sadwrn at Llansadwrn. About 1215 the great church of Llandeilo Fawr itself was given to the abbey.[[cite:t5-dat-llansadwrn]] So the canons served the churches of the valleys of the Tywi and the Dulais as well as praying in their own choir.",
-    "## Dissolved in 1536",
-    "Talley Abbey was closed in 1536, and its lands, with the churches of Llansadwrn and Llanwrda, passed to the crown.[[cite:t5-dat-llansadwrn]] The choir and presbytery of the abbey church carried on as the church of the parish for more than two hundred years after that, until the people of Talley built a new church for themselves in 1772–3.[[cite:t5-coflein-talley]]",
-    "## St Michael’s church",
-    "The church of St Michael stands in the northern part of the old abbey precinct, and it was built with stone taken from the ruined abbey church.[[cite:t5-coflein-talleychurch]] Samuel Lewis wrote that it was raised at the cost of the parishioners, mostly from the ruins of the abbey.[[cite:t5-lewis-talley]] Inside, it keeps the box pews made for it in 1773, where each family of the parish had its own enclosed seat.[[cite:t5-coflein-talleychurch]]",
-    "## Dafydd ap Gwilym",
-    "Talley has a proud claim on the greatest poet of medieval Wales. It is said that Dafydd ap Gwilym, who sang of love, of the birds and of the summer woods, lies buried here, beneath the yew tree in the churchyard.[[cite:t5-cadw-map-talley]]",
-    "## Visiting today",
-    "The ruins are in the care of Cadw and open to visitors. The two tall walls of the crossing tower still stand above the lakes, in the quiet valley that the Lord Rhys chose for his canons.[[cite:t5-cadw-talley]]",
-], cy=[
-    "## O Amiens i Dalyllychau",
-    "Daeth canoniaid cyntaf Talyllychau o abaty Sant Ioan yn Amiens, yng ngogledd Ffrainc. Am fod Amiens mor bell, rhoddwyd gofal y tŷ Cymreig yn ddiweddarach i abaty Halesowen yn swydd Gaerwrangon, ac wedyn i Welbeck yn swydd Nottingham, dau dŷ o’r un urdd.[[cite:t5-vch-welbeck]] Ni chododd yr eglwys fawr yn union fel y cynlluniwyd gyntaf: dywed Cadw fod anghydfod hir a chostus â mynaich Hendy-gwyn wedi golygu bod rhaid i’r canoniaid leihau eu cynlluniau.[[cite:t5-cadw-talley]]",
-    "## Eglwysi’r canoniaid",
-    "Rhoddodd yr Arglwydd Rhys fywoliaeth i’w ganoniaid yn ogystal â chartref. Aeth llawer o gyfoeth hen fynachlog Teilo Sant yn Llandeilo Fawr i Dalyllychau,[[cite:t5-coflein-talley]] a rhoddodd Rhys iddynt gapelyddiaeth Llanwrda a chapel Sant Sadwrn yn Llansadwrn. Tua 1215 rhoddwyd eglwys fawr Llandeilo Fawr ei hun i’r abaty.[[cite:t5-dat-llansadwrn]] Felly bu’r canoniaid yn gwasanaethu eglwysi dyffrynnoedd Tywi a Dulais yn ogystal â gweddïo yn eu côr eu hunain.",
-    "## Ei ddiddymu yn 1536",
-    "Caewyd Abaty Talyllychau yn 1536, ac aeth ei diroedd, gydag eglwysi Llansadwrn a Llanwrda, i’r goron.[[cite:t5-dat-llansadwrn]] Parhaodd côr a phresbyteri eglwys yr abaty yn eglwys y plwyf am fwy na dau gan mlynedd wedi hynny, nes i bobl Talyllychau godi eglwys newydd iddynt eu hunain yn 1772–3.[[cite:t5-coflein-talley]]",
-    "## Eglwys San Mihangel",
-    "Saif eglwys San Mihangel yn rhan ogleddol hen glos yr abaty, ac fe’i codwyd â cherrig a gymerwyd o eglwys adfeiliedig yr abaty.[[cite:t5-coflein-talleychurch]] Ysgrifennodd Samuel Lewis iddi gael ei chodi ar draul y plwyfolion, yn bennaf o adfeilion yr abaty.[[cite:t5-lewis-talley]] Y tu mewn, mae’n cadw’r seddau bocs a wnaed iddi yn 1773, lle roedd gan bob teulu yn y plwyf ei sedd gaeedig ei hun.[[cite:t5-coflein-talleychurch]]",
-    "## Dafydd ap Gwilym",
-    "Mae gan Dalyllychau hawl falch ar fardd mwyaf Cymru’r Oesoedd Canol. Dywedir bod Dafydd ap Gwilym, a ganodd am gariad, am yr adar ac am goed yr haf, wedi’i gladdu yma, dan yr ywen ym mynwent yr eglwys.[[cite:t5-cadw-map-talley]]",
-    "## Ymweld heddiw",
-    "Mae’r adfeilion yng ngofal Cadw ac ar agor i ymwelwyr. Mae dwy wal uchel tŵr y groesfa yn dal i sefyll uwchben y llynnoedd, yn y dyffryn tawel a ddewisodd yr Arglwydd Rhys i’w ganoniaid.[[cite:t5-cadw-talley]]",
-])
-
 # ---------------------------------------------------------------- Milford Haven
 _c("t5-dwb-greville", ("DWB", "Y Bywgraffiadur"), "Greville, Charles Francis (1749–1809), founder of Milford Haven town", DWB,
    "Agent and heir of his uncle Sir William Hamilton, who had a private Act in 1790 to develop his property in the manors of Hubberston and Pill; Hamilton invited several families of American Quakers to settle at Milford.",
@@ -195,24 +167,6 @@ _c("t5-coflein-brynypys", ("Coflein", "Coflein"), "Bryn y Pys Hall, Overton", CO
    "Plasty a godwyd tua 1739, a ailfodelwyd sawl gwaith ac a ddymchwelwyd yn 1956; datblygwyd yr ystad yn fawr o tua 1850, pan brynwyd hi gan Edmund Peel.",
    "https://coflein.gov.uk/en/site/35721/")
 
-ADD["town-overton-on-dee"] = dict(en=[
-    "## One of the Seven Wonders of Wales",
-    "Overton’s yews are famous across Wales. There are twenty-one of them, planted around the edge of the churchyard, and the oldest, probably the great tree by the north entrance, now heavily propped, may have been growing since the twelfth century, when the first church was built here. They are counted among the Seven Wonders of Wales.[[cite:t5-cadw-overton-yews]]",
-    "The Seven Wonders come from an old rhyme, written by an English visitor whose name is lost and well known in the eighteenth century:[[cite:t5-visitwales-wonders]] ‘Pistyll Rhaeadr and Wrexham steeple, Snowdon’s mountain without its people, Overton yew trees, St Winefride’s wells, Llangollen bridge and Gresford bells.’ Four of the seven, Wrexham, Overton, Gresford and Llangollen, stand within a few miles of one another in the north-east.",
-    "## A village above the Dee",
-    "Overton stands about seven miles south-east of Wrexham, on top of a steep wooded bank high above the river. The burgesses of Edward’s borough had their long plots of land along the roads that now lead to Wrexham and to Shrewsbury. Several of the listed houses on the High Street were built about 1800, and the heart of the village has been a conservation area since 1971.[[cite:t5-wrexham-overton-ca]]",
-    "## Bryn-y-pys and the Peels",
-    "Just outside the village lay the estate of Bryn-y-pys, whose mansion was built about 1739 and remodelled many times. About 1850 the estate was bought by Edmund Peel, and under him it was greatly improved.[[cite:t5-coflein-brynypys]] The village remembered him well: the Memorial Home on Wrexham Road was built in 1905 in his memory, and the Georgian gateway of the estate, with its piers of dressed sandstone, still stands and is listed.[[cite:t5-wrexham-overton-ca]] The mansion itself was pulled down in 1956.[[cite:t5-coflein-brynypys]]",
-], cy=[
-    "## Un o Saith Rhyfeddod Cymru",
-    "Mae ywennod Owrtyn yn enwog ledled Cymru. Mae un ar hugain ohonynt, wedi’u plannu o amgylch ymyl y fynwent, ac efallai fod yr hynaf, y goeden fawr wrth y fynedfa ogleddol mae’n debyg, sydd bellach wedi’i phropio’n drwm, yn tyfu ers y ddeuddegfed ganrif, pan godwyd yr eglwys gyntaf yma. Fe’u cyfrifir ymhlith Saith Rhyfeddod Cymru.[[cite:t5-cadw-overton-yews]]",
-    "Daw’r Saith Rhyfeddod o hen rigwm, a ysgrifennwyd gan ymwelydd o Sais y collwyd ei enw ac a oedd yn adnabyddus yn y ddeunawfed ganrif:[[cite:t5-visitwales-wonders]] ‘Pistyll Rhaeadr and Wrexham steeple, Snowdon’s mountain without its people, Overton yew trees, St Winefride’s wells, Llangollen bridge and Gresford bells.’ Mae pedwar o’r saith, Wrecsam, Owrtyn, Gresffordd a Llangollen, o fewn ychydig filltiroedd i’w gilydd yn y gogledd-ddwyrain.",
-    "## Pentref uwchben afon Dyfrdwy",
-    "Saif Owrtyn tua saith milltir i’r de-ddwyrain o Wrecsam, ar ben glan goediog serth yn uchel uwchben yr afon. Roedd gan fwrdeisiaid bwrdeistref Edward eu lleiniau hir o dir ar hyd y ffyrdd sydd bellach yn arwain i Wrecsam ac i’r Amwythig. Codwyd nifer o dai rhestredig y Stryd Fawr tua 1800, ac mae calon y pentref yn ardal gadwraeth ers 1971.[[cite:t5-wrexham-overton-ca]]",
-    "## Bryn-y-pys a’r teulu Peel",
-    "Ychydig y tu allan i’r pentref roedd ystad Bryn-y-pys, a’i phlasty wedi’i godi tua 1739 a’i ailfodelu sawl gwaith. Tua 1850 prynwyd yr ystad gan Edmund Peel, a than ei ofal ef fe’i gwellwyd yn fawr.[[cite:t5-coflein-brynypys]] Cofiai’r pentref ef yn dda: codwyd y Cartref Coffa ar Ffordd Wrecsam yn 1905 er cof amdano, ac mae porth Sioraidd yr ystad, a’i bileri o dywodfaen nadd, yn dal i sefyll ac yn rhestredig.[[cite:t5-wrexham-overton-ca]] Tynnwyd y plasty ei hun i lawr yn 1956.[[cite:t5-coflein-brynypys]]",
-])
-
 # ---------------------------------------------------------------- Y Felinheli
 _c("t5-coflein-moelydon-ferry", ("Coflein", "Coflein"), "Moel-y-Don Ferry Crossing, Menai Straits", COFLEIN,
    "The straits narrow here and the point was a crossing through the Middle Ages; the ferry between Moel-y-don and Y Felinheli began in the sixteenth century when the Llanidan ferry moved here; in the eighteenth century its boat carried fifteen men and ten horses; it ran until October 1935.",
@@ -235,37 +189,12 @@ _c("t5-mw-padarn", ("Museum Wales", "Amgueddfa Cymru"), "Padarn railway, photogr
    "Caeodd Rheilffordd Padarn ar 3 Tachwedd 1961.",
    "https://museum.wales/collections/online/object/75193b1b-328c-3171-a982-1a8f2707894c/Padarn-railway-photograph/")
 
-ADD["town-y-felinheli"] = dict(en=[
-    "## The Moel-y-don ferry",
-    "The Menai narrows opposite Y Felinheli, and people have crossed the water here since the Middle Ages. In the sixteenth century the old Llanidan ferry moved to a crossing between Moel-y-don on the Anglesey shore and Y Felinheli. In the eighteenth century its boat could carry fifteen men and ten horses at a time, and the ferry kept running until October 1935.[[cite:t5-coflein-moelydon-ferry]]",
-    "## The victory at Moel-y-don",
-    "In the autumn of 1282 an English army that had taken Anglesey built a bridge of boats across the Menai, to strike at the heart of Gwynedd from behind. On 6 November Luke de Tany led his men across it onto the mainland shore, and there the tide turned behind them. The men of Llywelyn ap Gruffudd fell on them: some were killed where they stood, and many drowned trying to get back to the boats. It was the greatest blow the English suffered in the whole war of 1282, and it has always carried the name of Moel-y-don, though some now think the bridge stood a little further north.[[cite:t5-coflein-moelydon-battle]]",
-    "## The Padarn Railway",
-    "The slate that made Y Felinheli a port came down from the quarries by rail. The Padarn Railway, built to a gauge of four feet, opened in 1843, and ran from the Dinorwic quarries along the shore of Llyn Padarn.[[cite:t5-coflein-padarn]] At Penscoins, above the harbour, the loaded wagons were let down a steep incline by their own weight to the wharves at the water’s edge.[[cite:t5-coflein-penscoins]] For more than a century the trains carried slate and quarrymen, until the railway closed on 3 November 1961.[[cite:t5-mw-padarn]]",
-], cy=[
-    "## Fferi Moel-y-don",
-    "Mae’r Fenai’n culhau gyferbyn â’r Felinheli, ac mae pobl wedi croesi’r dŵr yma ers yr Oesoedd Canol. Yn yr unfed ganrif ar bymtheg symudodd hen fferi Llanidan i groesfan rhwng Moel-y-don ar lan Môn a’r Felinheli. Yn y ddeunawfed ganrif gallai ei chwch gludo pymtheg dyn a deg ceffyl ar y tro, a bu’r fferi’n rhedeg hyd fis Hydref 1935.[[cite:t5-coflein-moelydon-ferry]]",
-    "## Y fuddugoliaeth ym Moel-y-don",
-    "Yn hydref 1282 cododd byddin Seisnig a oedd wedi cipio Môn bont o gychod ar draws y Fenai, i daro calon Gwynedd o’r tu ôl. Ar 6 Tachwedd arweiniodd Luke de Tany ei wŷr drosti i lan y tir mawr, ac yno trodd y llanw y tu ôl iddynt. Ymosododd gwŷr Llywelyn ap Gruffudd arnynt: lladdwyd rhai lle safent, a boddodd llawer wrth geisio mynd yn ôl at y cychod. Dyma’r ergyd fwyaf a gafodd y Saeson yn holl ryfel 1282, ac mae wedi dwyn enw Moel-y-don erioed, er bod rhai bellach yn credu bod y bont ychydig ymhellach i’r gogledd.[[cite:t5-coflein-moelydon-battle]]",
-    "## Rheilffordd Padarn",
-    "Daeth y llechi a wnaeth y Felinheli’n borthladd i lawr o’r chwareli ar y rheilffordd. Agorodd Rheilffordd Padarn, ar led o bedair troedfedd, yn 1843, a rhedai o chwareli Dinorwig ar hyd glan Llyn Padarn.[[cite:t5-coflein-padarn]] Yn Penscoins, uwchben yr harbwr, gollyngid y wagenni llawn i lawr inclein serth gan eu pwysau eu hunain i’r ceiau ar fin y dŵr.[[cite:t5-coflein-penscoins]] Am fwy na chanrif bu’r trenau’n cludo llechi a chwarelwyr, nes i’r rheilffordd gau ar 3 Tachwedd 1961.[[cite:t5-mw-padarn]]",
-])
-
 
 # ---------------------------------------------------------------- second helpings, to pass five minutes
 _c("t5-coflein-culver", ("Coflein", "Coflein"), "Culver Hole dovecote, Port Eynon (NPRN 37514)", COFLEIN,
    "The high narrow mouth of a cave in a tide-flooded cleft is closed by a massive wall of mortared limestone rubble about 19 m high; a doorway about 4 m above the beach leads to the lowest of four inner platforms, and the inner face at every stage is honeycombed with tiers of square nesting boxes; certainly used as a pigeon-house, medieval in date.",
    "Caeir ceg uchel gul ogof mewn hollt y mae’r llanw’n ei llenwi gan wal enfawr o rwbel calchfaen wedi’i forteru, tua 19 m o uchder; mae drws tua 4 m uwchben y traeth yn arwain i’r isaf o bedwar llwyfan mewnol, ac mae wyneb mewnol y wal ar bob lefel yn llawn rhesi o flychau nythu sgwâr; fe’i defnyddiwyd yn sicr yn golomendy, ac mae’n ganoloesol.",
    "https://coflein.gov.uk/en/site/37514/")
-
-ADD["town-talley"]["en"][2:2] = [
-    "## Mary and John the Baptist",
-    "The abbey was dedicated to the Blessed Virgin Mary and to St John the Baptist, and its full name in the records is the Abbey of the Blessed Virgin and St John the Baptist at Talley.[[cite:t5-coflein-talley]] The canons who lived here were priests, not monks, and they wore white habits, which is why the people of Wales and England alike called them the White Canons. They kept the hours of prayer in their choir and went out to serve the churches that belonged to them.[[cite:t5-vch-welbeck]]",
-]
-ADD["town-talley"]["cy"][2:2] = [
-    "## Mair ac Ioan Fedyddiwr",
-    "Cysegrwyd yr abaty i’r Forwyn Fair Fendigaid ac i Sant Ioan Fedyddiwr, a’i enw llawn yn y cofnodion yw Abaty’r Forwyn Fendigaid a Sant Ioan Fedyddiwr yn Nhalyllychau.[[cite:t5-coflein-talley]] Offeiriaid oedd y canoniaid a fu’n byw yma, nid mynaich, a gwisgent abidau gwyn, a dyna pam y galwai pobl Cymru a Lloegr fel ei gilydd hwy y Canoniaid Gwyn. Cadwent oriau gweddi yn eu côr ac aent allan i wasanaethu’r eglwysi a berthynai iddynt.[[cite:t5-vch-welbeck]]",
-]
 
 _c("t5-coflein-stkatherine", ("Coflein", "Coflein"), "St Katherine’s Church, Milford Haven", COFLEIN,
    "Built 1803–8 as the centrepiece of Greville’s new town, perhaps to the design of Jean-Louis Barrallier or his son; in the porch an Egyptian urn of porphyry, meant by Greville as its font, and a piece of the mainmast of L’Orient, the French flagship at the Battle of the Nile; nave extended in 1906–7.",
@@ -303,29 +232,11 @@ _c("t5-coflein-overton-church", ("Coflein", "Coflein"), "St Mary’s Church, Ove
    "A first stone church at the end of the twelfth century, a larger church at the end of the fourteenth, the chancel of 1710, and the north aisle widened in 1819; the churchwardens’ accounts of 1814 pay for the Royal Arms.",
    "Eglwys garreg gyntaf ar ddiwedd y ddeuddegfed ganrif, eglwys fwy ar ddiwedd y bedwaredd ganrif ar ddeg, cangell 1710, a’r eil ogleddol wedi’i lledu yn 1819; mae cyfrifon wardeiniaid 1814 yn talu am Arfau’r Brenin.",
    "https://coflein.gov.uk/en/site/310517/")
-ADD["town-overton-on-dee"]["en"] += [
-    "## The story of St Mary’s",
-    "St Mary’s has grown with the town around it. The first stone church here was built at the end of the twelfth century, and a larger one rose on the same ground at the end of the fourteenth.[[cite:t5-coflein-overton-church]] The oldest written record of it comes from 1402, when Overton was still a chapelry of the old mother church of Bangor Is-y-coed, the church of the great monastery of the Britons that Bede wrote of.[[cite:t5-cpat-overton-church]] The chancel was added in 1710, and in 1819 the north aisle was widened to hold the growing village.[[cite:t5-coflein-overton-church]]",
-]
-ADD["town-overton-on-dee"]["cy"] += [
-    "## Hanes eglwys y Santes Fair",
-    "Mae eglwys y Santes Fair wedi tyfu gyda’r dref o’i chwmpas. Codwyd yr eglwys garreg gyntaf yma ar ddiwedd y ddeuddegfed ganrif, a chododd un fwy ar yr un tir ar ddiwedd y bedwaredd ganrif ar ddeg.[[cite:t5-coflein-overton-church]] Daw’r cofnod ysgrifenedig hynaf ohoni o 1402, pan oedd Owrtyn yn dal yn gapelyddiaeth i hen fam-eglwys Bangor Is-y-coed, eglwys mynachlog fawr y Brythoniaid yr ysgrifennodd Beda amdani.[[cite:t5-cpat-overton-church]] Ychwanegwyd y gangell yn 1710, ac yn 1819 lledwyd yr eil ogleddol i ddal y pentref a oedd yn tyfu.[[cite:t5-coflein-overton-church]]",
-]
 
 _c("t5-coflein-vaynol", ("Coflein", "Coflein"), "Vaynol Hall, Vaynol Park", COFLEIN,
    "The estate passed to the Crown when the Williams line ended in 1696, was granted before 1723 to John Smith MP, Chancellor of the Exchequer and Speaker of the House of Commons, and in 1764 was let to Thomas Assheton of Cheshire, who took the name Smith; it grew enormously on the wealth of the Dinorwic slate quarries; much was sold by Sir Michael Duff in 1967 and the rest after his death in 1980.",
    "Aeth yr ystad i’r Goron pan ddaeth llinach Williams i ben yn 1696, fe’i rhoddwyd cyn 1723 i John Smith AS, Canghellor y Trysorlys a Llefarydd Tŷ’r Cyffredin, ac yn 1764 fe’i gosodwyd i Thomas Assheton o Swydd Gaer, a gymerodd yr enw Smith; tyfodd yn aruthrol ar gyfoeth chwareli llechi Dinorwig; gwerthwyd llawer gan Syr Michael Duff yn 1967 a’r gweddill wedi ei farw yn 1980.",
    "https://coflein.gov.uk/en/site/96228/")
-ADD["town-y-felinheli"]["en"][2:2] = [
-    "## The Vaynol estate",
-    "The port was the creation of the Vaynol estate, whose park lies just along the shore towards Bangor. When the old line of the Williams family of Vaynol ended in 1696 the estate passed to the Crown, and it was later granted to John Smith, Speaker of the House of Commons. In 1764 it was let to Thomas Assheton of Cheshire, who took the name Smith, and his family, the Assheton-Smiths, grew rich on the slate of Dinorwig.[[cite:t5-coflein-vaynol]]",
-    "Quarry, railway and port worked as one great business, and the wealth of the slate enlarged the estate enormously. The family held it for two hundred years, until Sir Michael Duff sold much of it in 1967, and the rest was sold after his death in 1980.[[cite:t5-coflein-vaynol]] The quays they built are still the heart of the village.",
-]
-ADD["town-y-felinheli"]["cy"][2:2] = [
-    "## Ystad y Faenol",
-    "Creadigaeth ystad y Faenol oedd y porthladd, a’i pharc ar hyd y lan tua Bangor. Pan ddaeth hen linach teulu Williams o’r Faenol i ben yn 1696 aeth yr ystad i’r Goron, ac yn ddiweddarach fe’i rhoddwyd i John Smith, Llefarydd Tŷ’r Cyffredin. Yn 1764 fe’i gosodwyd i Thomas Assheton o Swydd Gaer, a gymerodd yr enw Smith, a daeth ei deulu, yr Assheton-Smithiaid, yn gyfoethog ar lechi Dinorwig.[[cite:t5-coflein-vaynol]]",
-    "Gweithiai’r chwarel, y rheilffordd a’r porthladd fel un busnes mawr, a chwyddodd cyfoeth y llechi’r ystad yn aruthrol. Daliodd y teulu hi am ddau gan mlynedd, nes i Syr Michael Duff werthu llawer ohoni yn 1967, a gwerthwyd y gweddill wedi ei farw yn 1980.[[cite:t5-coflein-vaynol]] Y ceiau a godwyd ganddynt yw calon y pentref o hyd.",
-]
 
 # ---------------------------------------------------------------- last top-ups
 _c("t5-cpat-maelor-transport", ("CPAT, Maelor Saesneg", "CPAT, Maelor Saesneg"), "Maelor Saesneg: transport and communication",
@@ -333,14 +244,6 @@ _c("t5-cpat-maelor-transport", ("CPAT, Maelor Saesneg", "CPAT, Maelor Saesneg"),
    "Overton Bridge is a two-arched road bridge of red sandstone over the Dee, built in 1813, replacing an earlier ferry; a ferry also joined Erbistock to the eastern bank near a ford by the church, in use into the early twentieth century.",
    "Pont ffordd ddwy fwa o dywodfaen coch dros afon Dyfrdwy yw Pont Owrtyn, a godwyd yn 1813 yn lle fferi gynharach; roedd fferi hefyd yn cysylltu Erbistog â’r lan ddwyreiniol ger rhyd wrth yr eglwys, a fu’n cael ei defnyddio hyd ddechrau’r ugeinfed ganrif.",
    "https://cpat.org.uk/projects/longer/histland/maelor/mstransp.htm")
-ADD["town-overton-on-dee"]["en"] += [
-    "## Overton Bridge",
-    "Before there was a bridge, travellers crossed the Dee below Overton by ferry. The bridge of two lofty arches that Samuel Lewis admired was built of red sandstone in 1813, and it replaced that ferry. Downstream, a ferry still joined Erbistock to the eastern bank near a ford by the church until the early twentieth century, so the river was crossed by boat here for hundreds of years.[[cite:t5-cpat-maelor-transport]]",
-]
-ADD["town-overton-on-dee"]["cy"] += [
-    "## Pont Owrtyn",
-    "Cyn bod pont, croesai teithwyr afon Dyfrdwy islaw Owrtyn ar fferi. Codwyd y bont o ddau fwa uchel a edmygodd Samuel Lewis o dywodfaen coch yn 1813, ac fe ddisodlodd y fferi honno. I lawr yr afon, roedd fferi’n dal i gysylltu Erbistog â’r lan ddwyreiniol ger rhyd wrth yr eglwys hyd ddechrau’r ugeinfed ganrif, felly croeswyd yr afon mewn cwch yma am gannoedd o flynyddoedd.[[cite:t5-cpat-maelor-transport]]",
-]
 
 _c("t5-dwb-llywelyn2", ("DWB", "Y Bywgraffiadur"), "Llywelyn ap Gruffudd (‘Llywelyn the Last’), Prince of Wales (died 1282)", DWB,
    "While campaigning in the Builth region Llywelyn was killed on 11 December 1282.",
@@ -350,22 +253,4 @@ _c("t5-pc-felinheli-drydock", PC, "Dry dock, Port Dinorwic (Felinheli)", PC,
    "The dry dock at Port Dinorwic, where ships were repaired; before the railway the slates came to the quayside by horse and horse-drawn tram.",
    "Y doc sych yn y Felinheli, lle trwsid llongau; cyn y rheilffordd deuai’r llechi i’r cei gyda cheffyl a thram ceffyl.",
    "https://www.peoplescollection.wales/items/29125")
-ADD["town-y-felinheli"]["en"] += [
-    "## After Moel-y-don",
-    "The victory on the Menai shore did not end the war of 1282. Five weeks later Llywelyn ap Gruffudd went south to rally the men of the middle march, and on 11 December he was killed near Builth.[[cite:t5-dwb-llywelyn2]] But the men who fought on this shore had won the greatest Welsh victory of that last war, and the name of Moel-y-don, across the water from Y Felinheli, is remembered for it still.[[cite:t5-coflein-moelydon-battle]]",
-    "## The quarry’s own ships",
-    "Before the railway came, the slates were brought down to the quay by horse and by horse-drawn tram. Later the ships that carried the slate away were mended in the dry dock of Port Dinorwic, so that the village had dockers and shipwrights as well as sailors and quarrymen.[[cite:t5-pc-felinheli-drydock]]",
-]
-ADD["town-y-felinheli"]["cy"] += [
-    "## Wedi Moel-y-don",
-    "Ni ddaeth y fuddugoliaeth ar lan y Fenai â rhyfel 1282 i ben. Bum wythnos yn ddiweddarach aeth Llywelyn ap Gruffudd tua’r de i gynnull gwŷr y canolbarth, ac ar 11 Rhagfyr fe’i lladdwyd ger Llanfair-ym-Muallt.[[cite:t5-dwb-llywelyn2]] Ond roedd y dynion a ymladdodd ar y lan hon wedi ennill buddugoliaeth Gymreig fwyaf y rhyfel olaf hwnnw, ac fe gofir enw Moel-y-don, dros y dŵr o’r Felinheli, amdani o hyd.[[cite:t5-coflein-moelydon-battle]]",
-    "## Llongau’r chwarel ei hun",
-    "Cyn i’r rheilffordd ddod, deuid â’r llechi i lawr i’r cei gyda cheffyl a thram ceffyl. Yn ddiweddarach trwsid y llongau a gludai’r llechi i ffwrdd yn noc sych y Felinheli, fel bod gan y pentref ddocwyr a seiri llongau yn ogystal â morwyr a chwarelwyr.[[cite:t5-pc-felinheli-drydock]]",
-]
 
-ADD["town-talley"]["en"] += [
-    "From its founding in the 1180s to its closing in 1536, the canons of Talley served these valleys for some three hundred and fifty years, the only house of their order in all of Wales.[[cite:t5-coflein-talley]]",
-]
-ADD["town-talley"]["cy"] += [
-    "O’i sefydlu yn y 1180au hyd ei gau yn 1536, bu canoniaid Talyllychau yn gwasanaethu’r dyffrynnoedd hyn am ryw dri chant a hanner o flynyddoedd, yr unig dŷ o’u hurdd yng Nghymru gyfan.[[cite:t5-coflein-talley]]",
-]

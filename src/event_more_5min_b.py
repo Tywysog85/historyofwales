@@ -128,6 +128,8 @@ ADD["Joseph of Arimathea comes to Ynys Wydrin"] = dict(en=[
     "## The cup that came to Wales",
     "Welsh tradition holds that the abbey’s greatest treasure did not go to the king. It tells that seven monks of Glastonbury carried a small wooden cup, the cup of Joseph, to the Cistercian abbey of Strata Florida, Ystrad Fflur, in the hills of Ceredigion, and that when Strata Florida was closed in its turn the cup passed to the Powell family at Nanteos, near Aberystwyth, who kept it for generations and lent it to the sick who came to drink from it. The Nanteos Cup was put on show at the National Library of Wales in 2016.[[cite:j10-nlw-nanteos]]",
     "Other historians may see the story of Joseph differently. But from Gildas, who set the coming of the faith under Tiberius, to Gerald, Caradog, Rhygyfarch and the Welsh writers of the nineteenth century, the Britons and the Welsh have held that the faith came to this island early, and that it came first to them, at Ynys Wydrin.",
+    "I tell the whole story of Joseph, from the tomb in Jerusalem to the cup at Strata Florida, in my long read.",
+    "-> story-joseph.html | Read the long read: Joseph of Arimathea comes to Britain",
 ], cy=[
     "## Ym mlynyddoedd olaf Tiberius",
     "Brython yw’r tyst hynaf oll. Dywed Gildas, a ysgrifennai yn y chweched ganrif, mai ‘ym mlynyddoedd olaf Tiberius Cesar, fel y gwyddom’ y danfonodd Crist, y gwir Haul, ei belydrau, ei ddysgeidiaeth, gyntaf i’r ynys hon, a oedd yn rhynnu dan rew ac ymhell o haul yr wybren.[[cite:j10-gildas-tiberius]] Bu farw Tiberius yn 37 OC, ychydig flynyddoedd yn unig wedi’r Croeshoeliad. Felly daliai hanesydd y Brythoniaid eu hunain i’r ffydd gyrraedd yr ynys hon yn oes yr apostolion, yr union genhedlaeth y perthynai Joseff o Arimathea iddi.",
@@ -163,4 +165,6 @@ ADD["Joseph of Arimathea comes to Ynys Wydrin"] = dict(en=[
     "## Y cwpan a ddaeth i Gymru",
     "Mae traddodiad Cymru yn dal na aeth trysor mwyaf yr abaty i’r brenin. Dywed i saith o fynachod Glastonbury gario cwpan bach o bren, cwpan Joseff, i abaty Sistersaidd Ystrad Fflur ym mryniau Ceredigion, a phan gaewyd Ystrad Fflur yn ei thro i’r cwpan fynd i deulu’r Powelliaid yn Nanteos, ger Aberystwyth, a’i cadwodd am genedlaethau a’i fenthyg i’r cleifion a ddeuai i yfed ohono. Arddangoswyd Cwpan Nanteos yn Llyfrgell Genedlaethol Cymru yn 2016.[[cite:j10-nlw-nanteos]]",
     "Gall haneswyr eraill weld stori Joseff yn wahanol. Ond o Gildas, a osododd ddyfodiad y ffydd dan Tiberius, hyd at Gerallt, Caradog, Rhygyfarch ac awduron Cymreig y bedwaredd ganrif ar bymtheg, mae’r Brythoniaid a’r Cymry wedi dal i’r ffydd ddod i’r ynys hon yn gynnar, ac iddi ddod gyntaf atynt hwy, yn Ynys Wydrin.",
+    "Rwy’n adrodd hanes cyfan Joseff, o’r bedd yn Jerwsalem hyd at y cwpan yn Ystrad Fflur, yn fy narlleniad hir.",
+    "-> story-joseph.html | Darllenwch y darlleniad hir: Joseff o Arimathea yn dod i Brydain",
 ])

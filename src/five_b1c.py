@@ -155,39 +155,6 @@ ADD["event:Y Gododdin"] = dict(
 )
 
 
-ADD["town:town-llanwrtyd-wells"] = dict(
-    en=[
-        "## The stinking well",
-        "In Welsh the spring was called Ffynnon Ddrewllyd, the stinking well, from the smell of its water. Samuel Lewis wrote in 1849 that it flowed over a rich bed of sulphur, with some iron and a little sea salt in it too, and that chemists who had tested it held it to be second to none of its kind in Europe. It was taken for complaints of the skin and the stomach, and since 1732 families had come every summer to drink it.[[cite:f1c-lewis-llanwrtyd]]",
-        "The visitors stayed at Dôl-y-coed, about a mile below Dinas, a spacious old house of the Jones family that was always open to families coming for the waters. It had been enlarged for them, guests were boarded on moderate terms, and its grounds and the wooded country around were much admired. The village by the Irfon, Lewis said, had been greatly improved since the virtue of the water became known.[[cite:f1c-lewis-llanwrtyd]]",
-        "Lewis described the parish around it too. The Irfon runs through its centre, fed by four smaller streams, the Cerdin, Cledan, Cledwiail and Henog, and the vale of the Irfon was full of pleasant scenery, though the land towards Carmarthenshire is high and bare. Dinas, an old seat of the Lloyd family near the church, stood on a rise looking out over the wooded valley.[[cite:f1c-lewis-llanwrtyd]]",
-        "## Weavers of the Irfon",
-        "Wool was the other living of the valley. In 1849 a large factory at Llanwrtyd carried the making of woollen cloth through every stage, from the raw fleece to the finished cloth ready for market.[[cite:f1c-lewis-llanwrtyd]]",
-        "One of the old mills of the district can still be seen at work. Esgair Moel woollen mill was built near Llanwrtyd in 1760, and Isaac Williams was its weaver from 1880 to 1932, making carthenni, shawls and flannel. In 1949 it was taken down and carried to St Fagans, where it opened to the public in 1952, one of the first buildings to come to the national museum, and the museum’s weaver still washes, dyes, combs, spins and weaves the wool there. The word flannel itself most likely comes from the Welsh gwlanen.[[cite:wl-mw-esgair,lp-stfagans-coflein]]",
-        "## Over the mountain to Tregaron",
-        "Llanwrtyd stands at the foot of one of the great roads of the drovers. From Tregaron and Llanddewi Brefi they brought cattle, sheep and even geese over the mountain to Abergwesyn on the long walk to England, covering about twenty miles a day, with London and Smithfield, then the largest livestock market in the world, as the chief end of the journey.[[cite:bx-fuw]]",
-        "The road was marked on Emanuel Bowen’s wall map of south Wales in 1729, running from Beulah to Abergwesyn, along the Irfon and over the Tywi to Tregaron.[[cite:dr-archwilio-bowen]] Today the mountain road from Llanwrtyd Wells to Tregaron is twenty miles of single track, with a steep run of hairpin bends called the Devil’s Staircase.[[cite:dr-visitmw]] On Drygarn Fawr, the highest point of Abergwesyn Common, an old drove road eight to ten metres wide still crosses the hill past cairns of the Bronze Age.[[cite:dr-coflein]] One writer has called the road from Tregaron to Abergwesyn his favourite road in all the world, and the farms along it ‘the very epitome of Welsh-speaking Wales’.[[cite:lr3-hidden]]",
-        "## A school and a historian",
-        "In 1783 Margaret Jones of Great Queen Street, London, who had been born in the parish, left £300 to found a free school at Llanwrtyd, kept in the vestry room, and more money to clothe and feed the poor. She even left £50 so that the trustees could hold a feast every 1 November. Of the three Sunday schools in the parish, one belonged to the Established Church and two to the chapels.[[cite:f1c-lewis-llanwrtyd]]",
-        "Theophilus Evans’s learning stayed in the family. His daughter Elinor was the mother of Theophilus Jones, born at Brecon in 1759, who spent much of his boyhood at Llwyn Einion, his grandfather’s home at Llangamarch, inherited old documents from him, and grew up to be a historian of Brecknockshire himself.[[cite:g12-dwb-theojones]]",
-    ],
-    cy=[
-        "## Y ffynnon ddrewllyd",
-        "Yn Gymraeg gelwid y ffynnon yn Ffynnon Ddrewllyd, o achos arogl ei dŵr. Ysgrifennodd Samuel Lewis yn 1849 ei bod yn llifo dros wely cyfoethog o sylffwr, gydag ychydig o haearn a mymryn o halen y môr ynddi hefyd, a bod cemegwyr a’i profodd yn ei chyfrif heb ei hail o’i bath yn Ewrop. Fe’i hyfid at anhwylderau’r croen a’r stumog, ac er 1732 deuai teuluoedd bob haf i’w hyfed.[[cite:f1c-lewis-llanwrtyd]]",
-        "Arhosai’r ymwelwyr yn Nôl-y-coed, tua milltir islaw Dinas, hen dŷ eang teulu Jones a oedd bob amser ar agor i deuluoedd a ddeuai at y dyfroedd. Roedd wedi’i helaethu ar eu cyfer, câi gwesteion lety am bris rhesymol, ac edmygid ei diroedd a’r wlad goediog o’i chwmpas yn fawr. Roedd y pentref ar lan yr Irfon, meddai Lewis, wedi’i wella’n fawr ers i rinwedd y dŵr ddod yn hysbys.[[cite:f1c-lewis-llanwrtyd]]",
-        "Disgrifiodd Lewis y plwyf o’i gwmpas hefyd. Mae’r Irfon yn rhedeg drwy ei ganol, a phedair ffrwd lai yn ei bwydo, y Cerdin, y Cledan, y Cledwiail a’r Henog, ac roedd dyffryn Irfon yn llawn golygfeydd hyfryd, er bod y tir tua sir Gaerfyrddin yn uchel a moel. Safai Dinas, hen gartref teulu Lloyd ger yr eglwys, ar godiad tir yn edrych dros y dyffryn coediog.[[cite:f1c-lewis-llanwrtyd]]",
-        "## Gwehyddion yr Irfon",
-        "Gwlân oedd bywoliaeth arall y dyffryn. Yn 1849 roedd ffatri fawr yn Llanwrtyd yn gwneud brethyn gwlân drwy bob cam, o’r cnu amrwd hyd y brethyn gorffenedig yn barod i’r farchnad.[[cite:f1c-lewis-llanwrtyd]]",
-        "Gellir gweld un o hen felinau’r ardal yn gweithio o hyd. Codwyd melin wlân Esgair Moel ger Llanwrtyd yn 1760, ac Isaac Williams oedd ei gwehydd o 1880 hyd 1932, yn gwneud carthenni, siolau a gwlanen. Yn 1949 fe’i tynnwyd i lawr a’i chludo i Sain Ffagan, lle’r agorodd i’r cyhoedd yn 1952, un o’r adeiladau cyntaf i ddod i’r amgueddfa genedlaethol, ac mae gwehydd yr amgueddfa yn dal i olchi, lliwio, cribo, nyddu a gwehyddu’r gwlân yno. Mae’r gair Saesneg flannel ei hun yn dod, yn fwy na thebyg, o’r Gymraeg gwlanen.[[cite:wl-mw-esgair,lp-stfagans-coflein]]",
-        "## Dros y mynydd i Dregaron",
-        "Saif Llanwrtyd wrth droed un o ffyrdd mawr y porthmyn. O Dregaron a Llanddewi Brefi deuent â gwartheg, defaid a hyd yn oed wyddau dros y mynydd i Abergwesyn ar y daith hir i Loegr, tua ugain milltir y dydd, a Llundain a Smithfield, marchnad dda byw fwyaf y byd ar y pryd, yn brif nod y daith.[[cite:bx-fuw]]",
-        "Roedd y ffordd ar fap wal Emanuel Bowen o dde Cymru yn 1729, yn rhedeg o’r Beulah i Abergwesyn, ar hyd yr Irfon a thros y Tywi i Dregaron.[[cite:dr-archwilio-bowen]] Heddiw mae ffordd y mynydd o Lanwrtyd i Dregaron yn ugain milltir o lôn sengl, â rhes serth o droeon pin gwallt a elwir yn Risiau’r Diafol.[[cite:dr-visitmw]] Ar Ddrygarn Fawr, man uchaf Comin Abergwesyn, mae hen ffordd borthmyn wyth i ddeg metr o led yn dal i groesi’r bryn heibio i garneddau o’r Oes Efydd.[[cite:dr-coflein]] Mae un awdur wedi galw’r ffordd o Dregaron i Abergwesyn yn hoff ffordd iddo yn yr holl fyd, a’r ffermydd ar ei hyd yn ‘hanfod y Gymru Gymraeg’.[[cite:lr3-hidden]]",
-        "## Ysgol a hanesydd",
-        "Yn 1783 gadawodd Margaret Jones o Great Queen Street, Llundain, a aned yn y plwyf, £300 i sefydlu ysgol rad yn Llanwrtyd, a gedwid yn ystafell y festri, a rhagor o arian i ddilladu a bwydo’r tlodion. Gadawodd hyd yn oed £50 er mwyn i’r ymddiriedolwyr gael gwledd bob 1 Tachwedd. O’r tair ysgol Sul yn y plwyf, roedd un yn perthyn i’r Eglwys Wladol a dwy i’r capeli.[[cite:f1c-lewis-llanwrtyd]]",
-        "Arhosodd dysg Theophilus Evans yn y teulu. Ei ferch Elinor oedd mam Theophilus Jones, a aned yn Aberhonddu yn 1759, a dreuliodd lawer o’i blentyndod yn Llwyn Einion, cartref ei daid yn Llangamarch, a etifeddodd hen ddogfennau ganddo, ac a dyfodd i fod yn hanesydd sir Frycheiniog ei hun.[[cite:g12-dwb-theojones]]",
-    ],
-)
-
 
 ADD["town:town-cardigan"] = dict(
     en=[
@@ -248,39 +215,6 @@ ADD["place:penrhyn"] = dict(
     ],
 )
 
-
-ADD["town:town-buckley"] = dict(
-    en=[
-        "## The battle in the wood",
-        "The ambush of 1157 shook a king. As Henry II plunged into the forest, the skirmishers of Dafydd and Cynan fell on him, and, in J. E. Lloyd’s words, ‘for a little while the fate of king and kingdom trembled in the balance’. Eustace fitz John, constable of Chester, and Robert of Courcy were killed, and when a rumour spread that the king himself was dead, Henry of Essex threw down the royal standard and fled.[[cite:b3f-lloyd-1157]]",
-        "The old writers place the fight in different woods: Gerald of Wales in a narrow wooded pass near Coleshill, the Peniarth 20 Brut in Hawarden Wood, and Powel at Coed Eulo. It most likely took place between Dinas Basing and Hawarden, near Ewloe.[[cite:g07-coflein-coleshill,b3f-lloyd-1157]] A plaque set in sandstone now marks the battle of Ewloe, in the wood near the ruins of the castle.[[cite:g07-bbc-ewloe-plaque]]",
-        "Owain fell back towards St Asaph, and in the end, ever prudent, he made peace: he did homage, gave hostages and gave up Tegeingl. He gave Glossop to Basingwerk Abbey, perhaps, Lloyd thought, in thanks for his escape in the woods of Coleshill, and within a few years Owain’s reign, in Lloyd’s words, ‘ends as brilliantly as it had begun’.[[cite:b3f-lloyd-1157]]",
-        "## Llywelyn’s castle in the wood",
-        "Ewloe Castle stands on a narrow ridge above the Wepre Brook, where two streams meet, built of the local yellow sandstone. Ewloe was the site of the princes’ manor, and the castle may stand on a place first fortified in earth and timber by Owain Gwynedd or by Llywelyn the Great.[[cite:g04-coflein-ewloe,g04-cadw-ewloe-lb]]",
-        "The only record of the castle from its own time is a report sent to Edward II in 1311 by Payn Tibotot, justice of Chester, who wrote that by 1257 Llywelyn ap Gruffudd had won Ewloe back from the English and built a castle in the wood. It was one of the last castles built by the native princes of Wales. Its curtain wall, once about fifteen feet high, enclosed an upper and a lower ward, and the Welsh Tower had two floors over a basement, with a hall lit by a single lancet window.[[cite:g77-castlewales-ewloe,g04-cadw-ewloe-lb]]",
-        "Llywelyn was master of this border for years. In 1264 he met Simon de Montfort at Hawarden to make peace, and the next year Montfort made Henry III hand Hawarden castle over to him.[[cite:t3a-lewis-hawarden]]",
-        "Today Cadw calls the castle by its Welsh name, Castell Ewloe, in English as well as in Welsh.[[cite:g04-cadw-names]] The ruins and their land have passed to a local farmer, but the castle stays in Cadw’s care and can still be reached freely on foot through Wepre Park.[[cite:g77-dp-ewloe]]",
-        "## Down to the Dee",
-        "Buckley’s wares went down to the river and beyond. In 1734 Kinderley and Company won an act of parliament to improve the navigation of the Dee, and a new channel from Chester to the estuary, through Saltney marsh, was finished in 1737; between 1754 and 1790 the company enclosed more than 3,000 acres north of the river, now the township of Sealand.[[cite:g24-lewis-hawarden-works]]",
-        "After the New Cut the trade passed to Connah’s Quay, which grew up on the Dee with a direct rail link to the coal mines and potteries of Buckley, and by the middle of Victoria’s reign it was a busy port with a thriving shipbuilding trade of its own.[[cite:g24-ports-cq]]",
-        "Jonathan Catherall, the potter who built Buckley’s chapel, carried his faith beyond the town as well: he helped to found the Independent causes at Bagillt and Holywell.[[cite:g24-dwb-catherall]]",
-    ],
-    cy=[
-        "## Y frwydr yn y coed",
-        "Ysgydwodd cyrch 1157 frenin. Wrth i Harri II blymio i’r goedwig, ymosododd ysgarmeswyr Dafydd a Chynan arno, ac, yng ngeiriau J. E. Lloyd, ‘am ychydig roedd tynged brenin a theyrnas yn y fantol’. Lladdwyd Eustace fitz John, cwnstabl Caer, a Robert of Courcy, a phan aeth si ar led fod y brenin ei hun wedi marw, taflodd Henry of Essex y faner frenhinol i lawr a ffoi.[[cite:b3f-lloyd-1157]]",
-        "Mae’r hen awduron yn gosod yr ymladd mewn coedwigoedd gwahanol: Gerallt Gymro mewn bwlch cul coediog ger Cwnsyllt, Brut Peniarth 20 yng Nghoed Penarlâg, a Powel yng Nghoed Eulo. Mae’n fwyaf tebyg mai rhwng Dinas Basing a Phenarlâg, ger Ewlo, y digwyddodd.[[cite:g07-coflein-coleshill,b3f-lloyd-1157]] Mae plac wedi’i osod mewn tywodfaen bellach yn nodi brwydr Ewlo, yn y coed ger adfeilion y castell.[[cite:g07-bbc-ewloe-plaque]]",
-        "Ciliodd Owain tua Llanelwy, ac yn y diwedd, yn ddoeth fel erioed, gwnaeth heddwch: talodd wrogaeth, rhoddodd wystlon ac ildiodd Degeingl. Rhoddodd Glossop i Abaty Dinas Basing, efallai, meddai Lloyd, i ddiolch am ddianc yng nghoedydd Cwnsyllt, ac o fewn ychydig flynyddoedd mae teyrnasiad Owain, yng ngeiriau Lloyd, ‘yn gorffen mor ddisglair ag y dechreuodd’.[[cite:b3f-lloyd-1157]]",
-        "## Castell Llywelyn yn y coed",
-        "Saif Castell Ewlo ar grib gul uwchben nant Wepre, lle mae dwy ffrwd yn cwrdd, wedi’i godi o’r tywodfaen melyn lleol. Ewlo oedd safle maenor y tywysogion, ac efallai fod y castell yn sefyll ar lle a gadarnhawyd gyntaf â phridd a phren gan Owain Gwynedd neu gan Lywelyn Fawr.[[cite:g04-coflein-ewloe,g04-cadw-ewloe-lb]]",
-        "Yr unig gofnod o’r castell o’i oes ei hun yw adroddiad a anfonwyd at Edward II yn 1311 gan Payn Tibotot, ustus Caer, a ysgrifennodd fod Llywelyn ap Gruffudd erbyn 1257 wedi ennill Ewlo yn ôl oddi ar y Saeson a chodi castell yn y coed. Roedd yn un o’r cestyll olaf a gododd tywysogion brodorol Cymru. Amgylchynai ei lenfur, tua phymtheg troedfedd o uchder ar un adeg, ward uchaf ac isaf, ac roedd gan y Tŵr Cymreig ddau lawr uwchben islawr, â neuadd wedi’i goleuo gan un ffenestr lansed.[[cite:g77-castlewales-ewloe,g04-cadw-ewloe-lb]]",
-        "Bu Llywelyn yn feistr ar y gororau hyn am flynyddoedd. Yn 1264 cyfarfu â Simon de Montfort ym Mhenarlâg i drafod heddwch, a’r flwyddyn wedyn gwnaeth Montfort i Harri III drosglwyddo castell Penarlâg iddo.[[cite:t3a-lewis-hawarden]]",
-        "Heddiw mae Cadw yn galw’r castell wrth ei enw Cymraeg, Castell Ewloe, yn Saesneg yn ogystal ag yn Gymraeg.[[cite:g04-cadw-names]] Mae’r adfeilion a’u tir wedi mynd i ffermwr lleol, ond mae’r castell yn dal yng ngofal Cadw a gellir cerdded ato’n rhydd o hyd drwy Barc Wepre.[[cite:g77-dp-ewloe]]",
-        "## I lawr at afon Dyfrdwy",
-        "Âi nwyddau Bwcle i lawr at yr afon a thu hwnt. Yn 1734 enillodd Kinderley a’i Gwmni ddeddf seneddol i wella mordwyo ar afon Dyfrdwy, a gorffennwyd sianel newydd o Gaer i’r aber, drwy gors Saltney, yn 1737; rhwng 1754 a 1790 amgaeodd y cwmni dros 3,000 o erwau i’r gogledd o’r afon, sef trefgordd Sealand heddiw.[[cite:g24-lewis-hawarden-works]]",
-        "Ar ôl y Toriad Newydd symudodd y fasnach i Gei Connah, a dyfodd ar lan afon Dyfrdwy â chyswllt rheilffordd uniongyrchol â phyllau glo a chrochendai Bwcle, ac erbyn canol oes Victoria roedd yn borthladd prysur â diwydiant adeiladu llongau ffyniannus ei hun.[[cite:g24-ports-cq]]",
-        "Aeth Jonathan Catherall, y crochenydd a gododd gapel Bwcle, â’i ffydd y tu hwnt i’r dref hefyd: helpodd i sefydlu achosion yr Annibynwyr ym Magillt a Threffynnon.[[cite:g24-dwb-catherall]]",
-    ],
-)
 
 
 ADD["town:town-llanrhaeadr-ym-mochnant"] = dict(
