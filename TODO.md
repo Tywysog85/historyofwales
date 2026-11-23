@@ -2,6 +2,8 @@
 
 Open jobs for History of Wales. Tick a job off by deleting it. Keep this list short and current.
 
+**The whole list of everything still to do, by date, is `notes/master-list.md`** (Ifan, 23 November 2026). Start there.
+
 ## Waiting on the owner
 
 - **Photo check.** The photos of places, people and castles were picked by file name and have not been looked at. Any that are wrong should be swapped. The owner's own photos are welcome.
