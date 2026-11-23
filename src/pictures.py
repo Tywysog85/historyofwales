@@ -181,6 +181,7 @@ PAGE = {
     "legend-arthur.html": "g:anci-maen-ceti",
     # the ages of kings and the saints of each kingdom
     "kings.html": "g:place-eliseg",
+    "kings-chart.html": "g:place-dinefwr",
     "kings-gwynedd.html": "g:place-aberffraw",
     "kings-powys.html": "g:place-mathrafal",
     "kings-deheubarth.html": "g:place-dinefwr",
