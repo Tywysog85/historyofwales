@@ -1880,6 +1880,7 @@ a.chap { text-decoration: none; color: inherit }
 """
 EXTRA_PAGE_CSS += read("welsh.css")
 EXTRA_PAGE_CSS += read("laws.css")  # laws.html
+EXTRA_PAGE_CSS += PEACE.CSS  # the peace petition research record (story-voice-for-peace.html)
 style += EXTRA_PAGE_CSS
 
 # ---------- new feature pages ----------
@@ -2436,6 +2437,8 @@ def story_page(x, i):
         x["figs"].update(EIS.figs(pin_map, bi, e))
     if x["id"] == "welsh-revival":  # the census chart goes at '!! chart' in the text (revival_chart())
         x["figs"]["chart"] = revival_chart()
+    if x["id"] == "voice-for-peace":  # the printable research record for the peace petition goes at '!! record' (src/peace.py)
+        x["figs"]["record"] = PEACE.record(bi)
     others = related_ids(x)
     ids = head_ids(x)
     era = ERA[x["era"]]

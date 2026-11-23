@@ -409,6 +409,7 @@ PERSON_PHOTOS_MORE = {
  'john-barnard-jenkins': ('John_Barnard_Jenkins.png', 'John Jenkins, photographed by Alfred Cannan', 'John Jenkins, llun gan Alfred Cannan', 'Alfred Cannan, CC BY 4.0'),
  'william-mathias': ("Bedd_William_Mathias'_grave_-_geograph.org.uk_-_2854101.jpg", 'William Mathias’s grave at St Asaph Cathedral', 'Bedd William Mathias wrth Eglwys Gadeiriol Llanelwy', 'Tiger, CC BY-SA 2.0'),
  'dennis-coslett': ('Dennis_Coslett.jpg', 'Dennis Coslett, photographed by Alfred Cannan', 'Dennis Coslett, llun gan Alfred Cannan', 'Alfred Cannan, CC BY 4.0'),
+ 'johnny-owen': ('Johnny_Owen_statue,_Merthyr_Tydfil.jpg', 'The statue of Johnny Owen by James Done in Merthyr Tydfil', 'Cerflun Johnny Owen gan James Done ym Merthyr Tudful', '14GTR, CC BY-SA 4.0'),
  'howard-winstone': ('Howard_Winstone_1966.jpg', 'Howard Winstone in 1966', 'Howard Winstone yn 1966', 'Public domain'),
  'clive-sullivan': ('Cardiff_Bay_Rugby_Codebreakers_(1).jpg', 'The Rugby Codebreakers statue in Cardiff Bay, with Clive Sullivan among the three', 'Cerflun y Torwyr Côd ym Mae Caerdydd, gyda Clive Sullivan yn un o’r tri', 'Sionk, CC BY-SA 4.0'),
  'phil-bennett': ('Phil_Bennett.jpg', 'Phil Bennett', 'Phil Bennett', 'Stefano Delfrate, CC BY-SA 2.0'),
