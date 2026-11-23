@@ -842,42 +842,6 @@ ADD["The council at Aberdyfi"] = dict(en=[
     "Bu Aberdyfi’n borthladd prysur, a heddiw mae’n ganolfan brysur i hwylio a chwaraeon dŵr.[[cite:g05-visitwales-aberdyfi]] Yn y pentref yr agorodd yr Outward Bound Trust ei chanolfan gyntaf un.[[cite:g05-countryfile-aberdovey]]",
 ])
 
-ADD["Llywelyn Fawr supreme"] = dict(en=[
-    "## The men behind the treaty",
-    "Ednyfed Fychan, who had followed Gwyn ab Ednywain as seneschal about 1215, first appears in the records in connection with the Peace of Worcester in 1218, and from then on he takes first place among Llywelyn’s counsellors and envoys.[[cite:g05-lloyd-rule]]",
-    "## Wyrion Eden",
-    "For his service Llywelyn gave Ednyfed lands in Anglesey, Nantconwy, Arllechwedd Uchaf and Creuddyn. He also freed all the descendants of Ednyfed’s grandfather from every due but service in war, a tenure known as that of Wyrion Eden.[[cite:pm-ednyfed-dwb]]",
-    "## An heir agreed",
-    "In 1220 Henry III’s government gave its sanction to Llywelyn’s son Dafydd as his heir, and in 1222 Pope Honorius III added his support.[[cite:g05-dwb-dafydd1]]",
-    "## Castles of stone",
-    "Llywelyn built castles of stone to hold Gwynedd. He began Castell y Bere in 1221 to guard the southern edge of his lands, and with Dolwyddelan and Dolbadarn it held the main roads through Snowdonia. He built Criccieth, most likely in the 1230s, as the centre of the commote of Eifionydd.[[cite:lp-ybere-coflein,lp-dolbadarn-coflein,lp-cricieth-coflein]] At the Bere the way in was guarded by ditches and two gate-towers, each with its own drawbridge and portcullis, and among its towers are two long D-shaped towers of a kind found in Welsh castles.[[cite:lp-ybere-coflein]] Criccieth stands on a lone crag washed by the sea.[[cite:lp-cricieth-coflein]] In the spring of 1404 Owain Glyndŵr took it, and it was destroyed and never rebuilt.[[cite:gl-ogs-1404,lp-cricieth-coflein]] Dolwyddelan began as a squat stone keep on a rocky outcrop above the Lledr valley, and its keep is still entered at first-floor level by a flight of stone steps.[[cite:ct-coflein-dolwyddelan,g05-cadw-dolwyddelan]]",
-    "## Against the Marshal",
-    "In 1220 Llywelyn fought William Marshal. He destroyed the castles of Narberth and Wiston and burned Haverfordwest, and agreed to give up an attack on Pembroke for £100. Early in 1223 he took the castles of Kinnerley and Whittington in Shropshire.[[cite:g05-lloyd-1220]]",
-    "## The campaign of 1231",
-    "In 1231 he burned the new settlement at Montgomery, Radnor, Hay and Brecon, razed Neath, took Kidwelly, and won Cardigan back. Henry III came with an army and spent the summer building a stone castle at Painscastle, but did little to humble him.[[cite:g05-lloyd-1220]]",
-    "## The Peace of Middle",
-    "On 21 June 1234 the Peace of Middle gave a truce of two years, and Llywelyn kept Cardigan and Builth. The truce was renewed every year until his death.[[cite:g05-lloyd-1220]]",
-    "## From north Wales to Aberffraw",
-    "Until the spring of 1230 his official style had been princeps Norwalliae, prince of north Wales.[[cite:g05-lloyd-rule]] Aberffraw, in his new title, was one of the three royal seats of Wales named by Gerald of Wales, with ‘Dinevor, in South Wales’ and ‘Pengwern, in Powys’.[[cite:gerald-desc-4]]",
-], cy=[
-    "## Y gwŷr y tu ôl i’r cytundeb",
-    "Mae Ednyfed Fychan, a ddilynodd Wyn ab Ednywain yn ddistain tua 1215, yn ymddangos gyntaf yn y cofnodion yng nghyswllt Heddwch Caerwrangon yn 1218, ac o hynny ymlaen mae ar flaen cynghorwyr a chenhadon Llywelyn.[[cite:g05-lloyd-rule]]",
-    "## Wyrion Eden",
-    "Am ei wasanaeth rhoddodd Llywelyn diroedd i Ednyfed ym Môn, Nantconwy, Arllechwedd Uchaf a’r Creuddyn. Rhyddhaodd hefyd holl ddisgynyddion taid Ednyfed o bob dyletswydd ond gwasanaeth mewn rhyfel, y ddaliadaeth a elwir yn eiddo Wyrion Eden.[[cite:pm-ednyfed-dwb]]",
-    "## Cytuno ar etifedd",
-    "Yn 1220 cymeradwyodd llywodraeth Harri III Ddafydd, mab Llywelyn, yn etifedd iddo, ac yn 1222 ychwanegodd y Pab Honorius III ei gefnogaeth.[[cite:g05-dwb-dafydd1]]",
-    "## Cestyll o garreg",
-    "Cododd Llywelyn gestyll o garreg i ddal Gwynedd. Dechreuodd Gastell y Bere yn 1221 i warchod ymyl deheuol ei diroedd, a chyda Dolwyddelan a Dolbadarn daliai brif ffyrdd Eryri. Cododd Gricieth, yn y 1230au yn fwyaf tebygol, yn ganolfan i gwmwd Eifionydd.[[cite:lp-ybere-coflein,lp-dolbadarn-coflein,lp-cricieth-coflein]] Yn y Bere gwarchodid y fynedfa gan ffosydd a dau dŵr porth, pob un â’i bont godi a’i borthcwlis ei hun, ac ymhlith ei dyrau mae dau dŵr hir ar ffurf D o fath a geir mewn cestyll Cymreig.[[cite:lp-ybere-coflein]] Saif Cricieth ar graig unig a olchir gan y môr.[[cite:lp-cricieth-coflein]] Yng ngwanwyn 1404 cipiodd Owain Glyndŵr ef, ac fe’i dinistriwyd ac ni chafodd ei ailgodi.[[cite:gl-ogs-1404,lp-cricieth-coflein]] Gorthwr carreg isel ar frigiad creigiog uwchben dyffryn Lledr oedd Dolwyddelan ar y dechrau, ac eir i’w orthwr o hyd ar lefel y llawr cyntaf ar hyd grisiau carreg.[[cite:ct-coflein-dolwyddelan,g05-cadw-dolwyddelan]]",
-    "## Yn erbyn y Marshal",
-    "Yn 1220 ymladdodd Llywelyn yn erbyn William Marshal. Dinistriodd gestyll Arberth a Chas-wis a llosgi Hwlffordd, a chytuno i beidio ag ymosod ar Benfro am £100. Yn gynnar yn 1223 cipiodd gestyll Kinnerley a Whittington yn Swydd Amwythig.[[cite:g05-lloyd-1220]]",
-    "## Ymgyrch 1231",
-    "Yn 1231 llosgodd yr anheddiad newydd yn Nhrefaldwyn, Maesyfed, Y Gelli ac Aberhonddu, chwalu Castell-nedd, cipio Cydweli, ac ennill Aberteifi yn ôl. Daeth Harri III â byddin a threulio’r haf yn codi castell carreg yng Nghastell Paen, ond ni wnaeth fawr i’w ddarostwng.[[cite:g05-lloyd-1220]]",
-    "## Heddwch Middle",
-    "Ar 21 Mehefin 1234 rhoddodd Heddwch Middle gadoediad o ddwy flynedd, a chadwodd Llywelyn Aberteifi a Buellt. Adnewyddwyd y cadoediad bob blwyddyn hyd ei farw.[[cite:g05-lloyd-1220]]",
-    "## O ogledd Cymru i Aberffraw",
-    "Hyd wanwyn 1230 ei deitl swyddogol oedd princeps Norwalliae, tywysog gogledd Cymru.[[cite:g05-lloyd-rule]] Roedd Aberffraw, yn ei deitl newydd, yn un o dair sedd frenhinol Cymru a enwyd gan Gerallt Gymro, gyda Dinefwr yn y De a Phengwern ym Mhowys.[[cite:gerald-desc-4]]",
-])
-
 ADD["Llywelyn Fawr dies"] = dict(en=[
     "## His last years",
     "Joan died at the court of Aber in February 1237.[[cite:g05-brut]] In his father’s last, failing years Dafydd took the reins of government more and more.[[cite:g05-dwb-dafydd1,pm-gllew-dwb]] The gathering of the princes at Strata Florida, where they swore fealty to Dafydd, met on 19 October 1238.[[cite:dnb-llywelyn-ab-iorwerth]]",
@@ -1450,34 +1414,3 @@ ADD["The elegy for Llywelyn"] = dict(en=[
 ])
 
 
-ADD["Dafydd fights on"] = dict(en=[
-    "## Holding out",
-    "After Llywelyn’s death his brother Dafydd kept up the resistance into 1283.[[cite:g05-stephenson]] Dolwyddelan fell to Edward’s forces in January 1283.[[cite:g05-cadw-dolwyddelan]] With Dolbadarn and Castell y Bere it had guarded the main routes through Eryri, and Tomen Castell nearby was probably the birthplace of Llywelyn Fawr.[[cite:ct-coflein-dolwyddelan,ct-coflein-tomen]]",
-    "## A man of courage",
-    "Dafydd played a prominent and courageous part in the final war, and he was a man of exceptional courage and personal charm.[[cite:g05-dwb-dafydd3]]",
-    "## The siege of the Bere",
-    "Castell y Bere stands on a jagged rocky outcrop in the Dysynni valley at the foot of Cader Idris. Its entrance, with two gatehouses and drawbridges, was extremely advanced for its time, even by the standards of English castles, a testament to the ingenuity of its Welsh builders.[[cite:g05-cadw-ybere]] Llywelyn Fawr had founded it in 1221 to guard the southern edge of his lands. It surrendered to Edward in April 1283, and after the Welsh rising of 1294–5 neither the castle nor the borough beside it stayed in use.[[cite:lp-ybere-coflein]]",
-    "## Dolbadarn and Aber",
-    "By the spring Dafydd was in the north at Dolbadarn, his mountain stronghold, and a month before he was betrayed he was writing letters there as Prince of Wales.[[cite:g05-dwb-dafydd3]] Aber had been his brother’s seat, where Gwenllian was born, and it was on Bera mountain nearby that Dafydd was taken.[[cite:ct-coflein-aber]]",
-    "## Taken in June",
-    "He was taken in June 1283, tried at Shrewsbury, and put to death there on 3 October.[[cite:g05-dwb-dafydd3,g05-stephenson]]",
-    "## Prince for seven months",
-    "After Llywelyn’s death Dafydd held out as prince until the following June.[[cite:g05-dwb-dafydd3]] His sons were held at Bristol castle, where Llywelyn died a prisoner in 1288 and Owain was still held in 1305, and his many daughters ended their days in nunneries.[[cite:g05-dwb-dafydd3]]",
-    "## The flame not out",
-    "Wales did not forget its princes. When the people of Wales rose in 1294, Madog ap Llywelyn, a kinsman of the house of Aberffraw, put himself at the head of the men of the north and claimed the title of Prince of Wales, and through the winter of 1294–5 they kept Edward on the defensive near Conwy.[[cite:pg-madog-dwb]] Owain Lawgoch, born about 1330, a great-nephew of Llywelyn ap Gruffudd, won fame as a leader of soldiers in the service of France and held himself the lineal heir of the two Llywelyns. His expedition of 1372, begun with a notable proclamation of his claims, reached Guernsey, and his name left a deep mark on Wales. He was killed at Mortagne in July 1378 and buried at Saint-Léger.[[cite:g05-dwb-lawgoch]]",
-], cy=[
-    "## Dal ati",
-    "Wedi marw Llywelyn daliodd ei frawd Dafydd ati i wrthsefyll i mewn i 1283.[[cite:g05-stephenson]] Syrthiodd Dolwyddelan i luoedd Edward ym mis Ionawr 1283.[[cite:g05-cadw-dolwyddelan]] Gyda Dolbadarn a Chastell y Bere bu’n gwarchod y prif ffyrdd drwy Eryri, ac yn Nhomen Castell gerllaw, yn ôl pob tebyg, y ganed Llywelyn Fawr.[[cite:ct-coflein-dolwyddelan,ct-coflein-tomen]]",
-    "## Gŵr dewr",
-    "Chwaraeodd Dafydd ran amlwg a dewr yn y rhyfel olaf, ac roedd yn ŵr o ddewrder eithriadol a swyn personol.[[cite:g05-dwb-dafydd3]]",
-    "## Gwarchae’r Bere",
-    "Saif Castell y Bere ar frigiad creigiog garw yn nyffryn Dysynni wrth droed Cadair Idris. Roedd ei fynedfa, â dau borthdy a phontydd codi, yn hynod flaengar am ei chyfnod, hyd yn oed yn ôl safonau cestyll Lloegr, yn dyst i ddyfeisgarwch ei adeiladwyr Cymreig.[[cite:g05-cadw-ybere]] Roedd Llywelyn Fawr wedi’i sefydlu yn 1221 i warchod ffin ddeheuol ei diroedd. Ildiodd i Edward ym mis Ebrill 1283, ac wedi gwrthryfel Cymru yn 1294–5 ni pharhaodd y castell na’r fwrdeistref wrth ei ymyl mewn defnydd.[[cite:lp-ybere-coflein]]",
-    "## Dolbadarn ac Aber",
-    "Erbyn y gwanwyn roedd Dafydd yn y gogledd yn Nolbadarn, ei gadarnle yn y mynyddoedd, a fis cyn ei fradychu roedd yn ysgrifennu llythyrau yno fel Tywysog Cymru.[[cite:g05-dwb-dafydd3]] Aber oedd llys ei frawd, lle ganed Gwenllian, ac ar fynydd y Bera gerllaw y daliwyd Dafydd.[[cite:ct-coflein-aber]]",
-    "## Ei ddal ym Mehefin",
-    "Daliwyd ef ym Mehefin 1283, a’i brofi yn Amwythig a’i ddienyddio yno ar 3 Hydref.[[cite:g05-dwb-dafydd3,g05-stephenson]]",
-    "## Tywysog am saith mis",
-    "Wedi marw Llywelyn daliodd Dafydd ati fel tywysog hyd y Mehefin canlynol.[[cite:g05-dwb-dafydd3]] Cadwyd ei feibion yng nghastell Bryste, lle bu farw Llywelyn yn garcharor yn 1288 ac roedd Owain yn dal yno yn 1305, a threuliodd ei ferched niferus weddill eu hoes mewn lleiandai.[[cite:g05-dwb-dafydd3]]",
-    "## Y fflam heb ddiffodd",
-    "Nid anghofiodd Cymru ei thywysogion. Pan gododd pobl Cymru yn 1294, rhoddodd Madog ap Llywelyn, câr i dŷ Aberffraw, ei hun ar flaen gwŷr y gogledd a hawlio’r teitl Tywysog Cymru, a thrwy aeaf 1294–5 cadwasant Edward ar yr amddiffynnol ger Conwy.[[cite:pg-madog-dwb]] Enillodd Owain Lawgoch, a aned tua 1330, gor-nai i Lywelyn ap Gruffudd, fri fel arweinydd milwyr yng ngwasanaeth Ffrainc, a daliai mai ef oedd etifedd llinach y ddau Lywelyn. Cyrhaeddodd ei ymgyrch yn 1372, a ddechreuwyd â chyhoeddiad nodedig o’i hawliau, Ynys y Garn, a gadawodd ei enw argraff ddofn ar Gymru. Fe’i lladdwyd ym Mortagne ym mis Gorffennaf 1378 a’i gladdu yn Saint-Léger.[[cite:g05-dwb-lawgoch]]",
-])
