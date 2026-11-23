@@ -5813,8 +5813,8 @@ _pp_hero = (f'<header class="era-hero has-art" id="top" data-era="industrial"><d
 people_fragment = app_page("people.html", "Famous Welsh people · History of Wales", f"{len(D.PEOPLE)} famous Welsh people from every age of Welsh history: kings, princes, poets, saints, scientists, inventors, singers and sporting heroes, each with their own page.",
                            _pp_hero, "people_section.html", "people.html", "#people")
 _mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medieval"><div class="hero-art">{A.scene("castle", COL["medieval"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="map.html" aria-current="page" data-cy="Lleoedd a Theyrnasoedd">Places and Kingdoms</a></p>'
-            '<p class="span" data-cy="Lleoedd a Theyrnasoedd">Places and Kingdoms</p>'
-            '<h1 data-cy="Lle digwyddodd">Where it happened</h1>'
+            '<p class="span" data-cy="Lle digwyddodd">Where it happened</p>'
+            '<h1 data-cy="Lleoedd a Theyrnasoedd">Places and Kingdoms</h1>'   # the section's name is the big title, as on every other page (Ifan, 23 Nov 2026)
             # phones show only the first sentence (.lede-rest is hidden there), so the town search is reached sooner (site audit, November 2026)
             f'<p class="lede"><span class="l-en" lang="en">{len(D.PLACES)} historic places on one map of Wales.<span class="lede-rest"> Choose a pin to read the story behind the place, switch to Kingdoms to watch the map of Wales change, or type your town to find the history near you.</span></span>'
             f'<span class="l-cy" lang="cy">{len(D.PLACES)} o leoedd hanesyddol ar un map o Gymru.<span class="lede-rest"> Dewiswch bin i ddarllen y stori y tu ôl i’r lle, newidiwch i’r teyrnasoedd i weld map Cymru’n newid, neu teipiwch eich tref i ganfod yr hanes yn eich ymyl.</span></span></p>'
