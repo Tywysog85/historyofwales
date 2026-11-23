@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Denbigh and Aberystwyth castles, in full", "Cestyll Dinbych ac Aberystwyth, yn llawn",
+     "Six more ten-minute pages: Denbigh, the court of Dafydd ap Gruffudd where the war of 1282 began, with Humphrey Llwyd, the Denbigh map-maker, and the battle of Denbigh Green and the long siege of 1646; and Aberystwyth, with the Welsh capture of the castle in 1282, the war of 1294 and 1295, and Owain Glyndŵr’s years there until 1409.",
+     "Chwe tudalen deng munud arall: Dinbych, llys Dafydd ap Gruffudd lle dechreuodd rhyfel 1282, gyda Humphrey Llwyd, y mapiwr o Ddinbych, a brwydr Lawnt Dinbych a gwarchae hir 1646; ac Aberystwyth, gyda chipio’r castell gan y Cymry yn 1282, rhyfel 1294 a 1295, a blynyddoedd Owain Glyndŵr yno hyd 1409.",
+     "place-denbigh-castle.html"),
     ("2026-11-23", "Raglan and Rhuddlan castles, in full", "Cestyll Rhaglan a Rhuddlan, yn llawn",
      "Ten more ten-minute pages: Raglan, the great Welsh house of Gwent, with William ap Thomas, the Blue Knight of Gwent, William Herbert, the first Welsh-born earl, the Marquess of Worcester and the siege of 1646; and Rhuddlan on the Clwyd, with the battle of Morfa Rhuddlan in AD 796, Gruffudd ap Llywelyn’s court and Harold’s war of 1063, Owain Gwynedd’s siege of 1167 and the Statute of Rhuddlan.",
      "Deg tudalen deng munud arall: Rhaglan, plasty mawr Cymreig Gwent, gyda Wiliam ap Tomas, y Marchog Glas o Went, Wiliam Herbert, yr iarll cyntaf a aned yng Nghymru, Ardalydd Caerwrangon a gwarchae 1646; a Rhuddlan ar lan Clwyd, gyda brwydr Morfa Rhuddlan yn 796 OC, llys Gruffudd ap Llywelyn a rhyfel Harold yn 1063, gwarchae Owain Gwynedd yn 1167 a Statud Rhuddlan.",
