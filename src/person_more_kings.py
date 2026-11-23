@@ -151,17 +151,6 @@ ADD["llywelyn-ap-seisyll"] = dict(en=[
 CITES["pxg-sul-pd"] = wp("St Padarn’s Church, Llanbadarn Fawr", "St_Padarn%27s_Church,_Llanbadarn_Fawr",
     "The church was said to have been rebuilt after serious fire damage around 1257–1265; it is some 163 feet long and the largest mediaeval church in mid-Wales; the former parish covered over 240 square miles; the tower is supported on four massive columns; one bell was cast in 1749 by Rudhall; it is a Grade I listed building; the south transept, Capel y Dre, was built 1985–1988 to designs by Peter Lord and includes ‘Sulien’s room’, with lettered text from the Elegy of Rhygyfarch.",
     "Dywedir i’r eglwys gael ei hailgodi wedi difrod tân difrifol tua 1257–1265; mae tua 163 troedfedd o hyd a hi yw’r eglwys ganoloesol fwyaf yng nghanolbarth Cymru; roedd yr hen blwyf dros 240 milltir sgwâr; saif y tŵr ar bedair colofn enfawr; bwriwyd un gloch yn 1749 gan Rudhall; mae’n adeilad rhestredig Gradd I; codwyd y transept deheuol, Capel y Dre, yn 1985–1988 i gynlluniau Peter Lord ac ynddo mae ‘ystafell Sulien’, â geiriau o Farwnad Rhygyfarch wedi’u llythrennu.")
-ADD["sulien"] = dict(en=[
-    "## The church of Padarn",
-    "The great church where Sulien taught still stands on the site of Padarn’s monastery. The church of today is probably of the thirteenth century, with a chancel remodelled in the fifteenth, at the heart of an old parish of 240 square miles, the largest in Wales. In Sulien’s day Llanbadarn was a famous centre of learning under him and his four sons, and the church is listed Grade I.[[cite:g02-cadw-llanbadarn,lp-llanbadarn-coflein]]",
-    "## Sulien’s room",
-    "Between 1985 and 1988 the south transept was refitted to the designs of Peter Lord, with work by a number of craftspeople, as an exhibition around the two old crosses of the church.[[cite:g02-cadw-llanbadarn,pk-sulien-dwb]]",
-], cy=[
-    "## Eglwys Padarn",
-    "Mae’r eglwys fawr lle bu Sulien yn dysgu yn sefyll o hyd ar safle mynachlog Padarn. O’r drydedd ganrif ar ddeg, mae’n debyg, y daw’r eglwys sydd yno heddiw, gyda changell a ailwampiwyd yn y bymthegfed, yng nghanol hen blwyf o 240 milltir sgwâr, y mwyaf yng Nghymru. Yn nydd Sulien roedd Llanbadarn yn ganolfan dysg enwog dano ef a’i bedwar mab, ac mae’r eglwys wedi’i rhestru’n Radd I.[[cite:g02-cadw-llanbadarn,lp-llanbadarn-coflein]]",
-    "## Ystafell Sulien",
-    "Rhwng 1985 a 1988 ailddodrefnwyd y transept deheuol i gynlluniau Peter Lord, gyda gwaith gan nifer o grefftwyr, yn arddangosfa o amgylch dwy hen groes yr eglwys.[[cite:g02-cadw-llanbadarn,pk-sulien-dwb]]",
-])
 
 # ---------------------------------------------------------------- Ieuan ap Sulien
 CITES["pxg-ieu-rp"] = wp("Ricemarch Psalter", "Ricemarch_Psalter",

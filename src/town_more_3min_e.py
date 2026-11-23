@@ -399,24 +399,6 @@ _c("t3e-uwtsd-taldir", ("UWTSD repository", "Storfa PCYDDS"), "Are the Bretons F
    "Daeth Taldir a’i gyd-awdur Vallée i Eisteddfod Genedlaethol Caerdydd 1899 gyda dirprwyaeth o Lydaw, ac ymhlith y bobl a gwrddon nhw oedd y Fonesig Herbert, a’u croesawodd i Lanofer; atgoffai eu hymweliad o daith La Villemarqué a’r Llydawyr i’r Fenni yn 1838; yng ngherdd Taldir ‘An Diou Vag’ (Y ddau gwch) daw llong newydd i’r golwg gydag Augusta Hall, Arglwyddes Llanofer, wrth ei llyw, a elwir yn wir frenhines y Llydawyr, a Chymru’n wir wlad iddynt; cyflwynwyd ei gerdd ‘Ffarwél i Gymru’ i’r Fonesig Herbert, Llanofer.",
    "https://repository.uwtsd.ac.uk/id/eprint/1511/1/Taldir%20repository%20version%20%281%29.pdf")
 
-ADD["town-llanover"] = dict(en=[
-    "## The church of St Gofor",
-    "The village church, now St Bartholomew’s, was first the church of Gofor, a hermit counted among the saints of Gwent. His cell there is still pointed out, and he is believed to lie under a heavy carved stone laid in the church doorway inside the porch. His feast, Gŵyl Gofor, fell on 9 May. In the Book of Llandaf the name of the place is written Lanmouor.[[cite:t3e-lbs-gofor]]",
-    "In the grounds of Llanover is Ffynnon Over, the saint’s well, with eight more springs around it, each flowing a different way until they meet in one bath.[[cite:t3e-lbs-gofor]]",
-    "## The Llanover manuscripts",
-    "Lady Llanover kept at Llanover the great collection of papers of Iolo Morganwg, and scholars went to the Llanover manuscripts for the history of the saints and bards of Wales: Iolo’s notes on St Illtud, a copy of the Book of Twrog, poems of the Glamorgan bard Thomas ab Ieuan ap Rhys, and an account of St Tydfil of Merthyr.[[cite:t3e-lbs-llanover-mss,pi-llan-dwb]] When the old medical book of the Physicians of Myddfai was printed in 1861, it was taken from manuscripts in the libraries of Jesus College, Oxford, of Tonn, and of Llanover.[[cite:t3e-wellcome-myddfai]]",
-    "## Queen of the Bretons",
-    "Llanover was loved in Brittany too. In 1838 the Breton scholar La Villemarqué and a party of Bretons came to Abergavenny, and in 1899 a new Breton delegation came to the National Eisteddfod in Cardiff and was welcomed at Llanover by Lady Herbert. The young Breton poet Taldir wrote of a ship coming over the sea with Augusta Hall, Lady Llanover, at its helm, and called her the true queen of the Bretons, and Wales their true country. He dedicated his poem Farewell to Wales to Lady Herbert of Llanover.[[cite:t3e-uwtsd-taldir]]",
-], cy=[
-    "## Eglwys Sant Gofor",
-    "Eglwys Gofor oedd eglwys y pentref gyntaf, sydd bellach yn eglwys Sant Bartholomew. Meudwy oedd Gofor a gyfrifid ymhlith saint Gwent. Dangosir ei gell yno o hyd, a chredir ei fod yn gorwedd dan garreg gerfiedig drom yn nrws yr eglwys y tu mewn i’r portsh. Syrthiai ei ŵyl, Gŵyl Gofor, ar 9 Mai. Yn Llyfr Llandaf ysgrifennir enw’r lle yn Lanmouor.[[cite:t3e-lbs-gofor]]",
-    "Yn nhir Llanofer mae Ffynnon Over, ffynnon y sant, ag wyth ffynnon arall o’i chwmpas, pob un yn llifo i gyfeiriad gwahanol nes iddynt gwrdd mewn un baddon.[[cite:t3e-lbs-gofor]]",
-    "## Llawysgrifau Llanofer",
-    "Cadwai Arglwyddes Llanofer gasgliad mawr papurau Iolo Morganwg yn Llanofer, ac âi ysgolheigion at lawysgrifau Llanofer am hanes saint a beirdd Cymru: nodiadau Iolo ar Sant Illtud, copi o Lyfr Twrog, cerddi bardd Morgannwg Thomas ab Ieuan ap Rhys, a hanes Santes Tudful o Ferthyr.[[cite:t3e-lbs-llanover-mss,pi-llan-dwb]] Pan argraffwyd hen lyfr meddygol Meddygon Myddfai yn 1861, fe’i codwyd o lawysgrifau yn llyfrgelloedd Coleg Iesu, Rhydychen, y Ton, a Llanofer.[[cite:t3e-wellcome-myddfai]]",
-    "## Brenhines y Llydawyr",
-    "Roedd Llanofer yn annwyl yn Llydaw hefyd. Yn 1838 daeth yr ysgolhaig o Lydaw La Villemarqué a chriw o Lydawyr i’r Fenni, ac yn 1899 daeth dirprwyaeth newydd o Lydaw i’r Eisteddfod Genedlaethol yng Nghaerdydd a chael croeso yn Llanofer gan y Fonesig Herbert. Ysgrifennodd y bardd ifanc o Lydaw Taldir am long yn dod dros y môr gydag Augusta Hall, Arglwyddes Llanofer, wrth ei llyw, a’i galw’n wir frenhines y Llydawyr, a Chymru’n wir wlad iddynt. Cyflwynodd ei gerdd Ffarwél i Gymru i’r Fonesig Herbert o Lanofer.[[cite:t3e-uwtsd-taldir]]",
-])
-
 # ---------------------------------------------------------------- Gelligaer
 _lloyd("t3e-lloyd-gelligaer-fort", "I",
        "In the hills north of Cardiff was a smaller Roman station of some three and a half acres near the church of Gelligaer, whose walls and gateways are remarkably well preserved; an account of the digging of 1900 says the raised sill of one gateway was ‘as fresh to-day as when the camp was abandoned sixteen or seventeen centuries ago’, showing the hollows worn by the chariot wheels, the sockets of the great doors and the hole for the great bolt; close by, a road called Heol Adda runs along the ridge towards the fort near Brecon; the fort was dug by the Cardiff Naturalists’ Society in 1899–1901 and described by John Ward in The Roman Fort of Gellygaer (1903).",
@@ -849,26 +831,6 @@ _c("t3e-blackbook-elgan", ("Black Book of Carmarthen (1906)", "Llyfr Du Caerfyrd
    "The name of Elgan, who figures in the line of the sixth-century kings of Dyfed, is kept in Trallwng Elgan, in the upper hamlet of Talley parish, and he figures as one of the four princes of the adjoining parish of Llansawel; Erbin and Elgan are in the same line, and the grave of Dywel ab Erbin is in the Plain of Caeo.",
    "Cedwir enw Elgan, sy’n ymddangos yn llinach brenhinoedd Dyfed yn y chweched ganrif, yn Nhrallwng Elgan, yn rhan uchaf plwyf Talyllychau, ac mae’n ymddangos yn un o bedwar tywysog plwyf cyfagos Llansawel; mae Erbin ac Elgan yn yr un llinach, ac mae bedd Dywel ab Erbin ym Maes Caeo.",
    "https://archive.org/stream/blackbookofcarma00evanuoft/blackbookofcarma00evanuoft_djvu.txt")
-
-ADD["town-talley"] = dict(en=[
-    "## A Welsh house near Dinefwr",
-    "The Lord Rhys, who welcomed many kinds of religious life, brought the White Canons into his lands and set their house at Talyllychau, not far from his royal seat at Dinefwr. The historian J. E. Lloyd was sure its canons were Welshmen, men of the land around them.[[cite:t3e-lloyd-talley-iorwerth]]",
-    "## Abbot Iorwerth, bishop of St Davids",
-    "In 1215 the chapter of St Davids chose Iorwerth, abbot of Talley, as their bishop, all of one voice, and with the support of Llywelyn the Great. His pure Welsh blood was one of the main reasons he was chosen. King John, who had hoped for a bishop of his own, had to accept him a few days after he sealed Magna Carta.[[cite:t3e-lloyd-talley-iorwerth]]",
-    "Even Gerald of Wales, who had wanted the office himself, admitted that Iorwerth was a good and simple man. He served St Davids well, making peace between Welsh and English in time of war, reforming the services of the cathedral, and probably carrying on its building.[[cite:t3e-lloyd-talley-iorwerth]]",
-    "In 1217, when Llywelyn the Great had crossed the Western Cleddau and was ready to attack Haverford, it was Iorwerth, the canon of Talley, who stepped in for peace. He persuaded Llywelyn to turn back once the townsmen had given him twenty-four hostages as a pledge.[[cite:t3e-lloyd-talley-iorwerth]]",
-    "## Trallwng Elgan",
-    "The canons’ lands reached into the hills. Trallwng Elgan, a township in the north of the parish, belonged to them, and its name remembers Elgan, who appears in the line of the kings of Dyfed in the sixth century and is named as one of the four princes of neighbouring Llansawel. Over the hill, in the plain of Caeo, the old Stanzas of the Graves in the Black Book of Carmarthen place the grave of Dywel ab Erbin, of the same royal line.[[cite:t3e-lloyd-talley-iorwerth,t3e-blackbook-elgan]]",
-], cy=[
-    "## Tŷ Cymreig ger Dinefwr",
-    "Daeth yr Arglwydd Rhys, a groesawai sawl math o fywyd crefyddol, â’r Canoniaid Gwynion i’w diroedd a gosod eu tŷ yn Nhalyllychau, heb fod ymhell o’i sedd frenhinol yn Ninefwr. Roedd yr hanesydd J. E. Lloyd yn sicr mai Cymry oedd ei ganoniaid, dynion o’r wlad o’u cwmpas.[[cite:t3e-lloyd-talley-iorwerth]]",
-    "## Yr Abad Iorwerth, esgob Tyddewi",
-    "Yn 1215 dewisodd cabidwl Tyddewi Iorwerth, abad Talyllychau, yn esgob, yn unfrydol, a chyda chefnogaeth Llywelyn Fawr. Roedd ei waed Cymreig pur yn un o’r prif resymau dros ei ddewis. Bu’n rhaid i’r Brenin John, a obeithiai am esgob o’i ddewis ei hun, ei dderbyn ychydig ddyddiau wedi iddo selio’r Siarter Fawr.[[cite:t3e-lloyd-talley-iorwerth]]",
-    "Cyfaddefodd hyd yn oed Gerallt Gymro, a fynnai’r swydd ei hun, fod Iorwerth yn ddyn da a syml. Gwasanaethodd Dyddewi yn dda, gan gymodi rhwng Cymry a Saeson adeg rhyfel, diwygio gwasanaethau’r eglwys gadeiriol, a pharhau ei hadeiladu mae’n debyg.[[cite:t3e-lloyd-talley-iorwerth]]",
-    "Yn 1217, pan oedd Llywelyn Fawr wedi croesi’r Cleddau Wen ac yn barod i ymosod ar Hwlffordd, Iorwerth, canon Talyllychau, a gamodd i mewn dros heddwch. Perswadiodd Lywelyn i droi’n ôl unwaith i wŷr y dref roi pedwar ar hugain o wystlon iddo yn ernes.[[cite:t3e-lloyd-talley-iorwerth]]",
-    "## Trallwng Elgan",
-    "Cyrhaeddai tiroedd y canoniaid i’r bryniau. Roedd Trallwng Elgan, trefgordd yng ngogledd y plwyf, yn eiddo iddynt, ac mae ei henw’n cofio Elgan, sy’n ymddangos yn llinach brenhinoedd Dyfed yn y chweched ganrif ac a enwir yn un o bedwar tywysog Llansawel gerllaw. Dros y bryn, ym Maes Caeo, mae hen Englynion y Beddau yn Llyfr Du Caerfyrddin yn gosod bedd Dywel ab Erbin, o’r un llinach frenhinol.[[cite:t3e-lloyd-talley-iorwerth,t3e-blackbook-elgan]]",
-])
 
 # ---------------------------------------------------------------- Llanwddyn
 _LBS3 = "https://archive.org/stream/livesofbritishsa03bariuoft/livesofbritishsa03bariuoft_djvu.txt"
