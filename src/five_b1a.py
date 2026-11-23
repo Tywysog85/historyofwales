@@ -93,32 +93,6 @@ ADD["place:library"] = dict(
     ],
 )
 
-ADD["place:menai"] = dict(
-    en=[
-        "## The battle of Porthaethwy",
-        "The first written record of the town is a battle: in 1194 Llywelyn ap Iorwerth defeated his uncle Rhodri at Porthaethwy.[[cite:g23-menai-timeline]] A hundred years later, in 1294, a Crown survey valued the ferry at £2 13s 4d a year. Its main crossing ran from a pier near Ynys y Moch, where the bridge’s main pier stands now, to the rocks below Bodlondeb on the mainland.[[cite:g23-coflein-porthaethwy-ferry]]",
-        "Further along the strait, at Moel-y-don, another ferry crossed the narrows from the sixteenth century; in the eighteenth century its boat carried fifteen men and ten horses, and it ran until October 1935.[[cite:t5-coflein-moelydon-ferry]]",
-        "## Making and mending the chains",
-        "The iron for Telford’s chains came from Hazledine’s foundry near Shrewsbury and was greased with warm linseed oil, and 150 men hauled the central chain up from its raft.[[cite:g13-pcw-menai]] Each chain was made of links of five wrought-iron bars, ten feet long, every piece was tested under strain before it was used, and the bolts that hold the chains in the rock are six inches thick.[[cite:g13-drewry-menai]] A steel road replaced the wooden one in 1893.[[cite:g13-pcw-menai]]",
-        "Nearly two hundred years on, in October 2022, the bridge was closed suddenly when tests showed problems with its hangers, and after about four months it reopened to vehicles of up to 7.5 tonnes.[[cite:g13-bbc-menai-reopens]]",
-        "## Under the bridge by airship",
-        "To mark the Armistice of 1918 Major Thomas Elmhirst flew his Sea Scout Zero airship from RNAS Llangefni down to the strait and steered it under Telford’s bridge, with his friend Gordon Campbell VC beside him. It is still the only time an airship has been flown under a bridge.[[cite:g13-dailypost-airship]]",
-        "## Ships and a poet",
-        "From 1850 the ships of the Davies family of the town carried emigrants to America and Canada.[[cite:g23-menai-timeline]] The town had its own poet too: John Evans of Menai Bridge, Y Bardd Cocos, made the four lions of the Britannia Bridge famous in a rhyme, ‘Pedwar llew tew / Heb ddim blew / Dau ’ochr yma / A dau ’ochr drew’. Since the bridge was rebuilt after 1970 the lions stand too low to be seen from the road, but the two on the Anglesey side can be reached along the Anglesey Coastal Path.[[cite:tm5-dp-lions]]",
-    ],
-    cy=[
-        "## Brwydr Porthaethwy",
-        "Brwydr yw’r cofnod ysgrifenedig cyntaf o’r dref: yn 1194 trechodd Llywelyn ap Iorwerth ei ewythr Rhodri ym Mhorthaethwy.[[cite:g23-menai-timeline]] Ganrif yn ddiweddarach, yn 1294, prisiodd arolwg y Goron y fferi’n £2 13s 4c y flwyddyn. Rhedai ei phrif groesfan o bier ger Ynys y Moch, lle saif prif biler y bont heddiw, at y creigiau islaw Bodlondeb ar y tir mawr.[[cite:g23-coflein-porthaethwy-ferry]]",
-        "Ymhellach ar hyd y Fenai, ym Moel-y-don, croesai fferi arall y culfor o’r unfed ganrif ar bymtheg; yn y ddeunawfed ganrif cariai ei chwch bymtheg o ddynion a deg ceffyl, a rhedodd hyd fis Hydref 1935.[[cite:t5-coflein-moelydon-ferry]]",
-        "## Gwneud a thrwsio’r cadwyni",
-        "Daeth yr haearn ar gyfer cadwyni Telford o ffowndri Hazledine ger Amwythig a’i iro ag olew had llin cynnes, a thynnodd 150 o ddynion y gadwyn ganol i fyny o’i rafft.[[cite:g13-pcw-menai]] Gwnaed pob cadwyn o ddolenni o bum bar o haearn gyr, deg troedfedd o hyd, profwyd pob darn dan straen cyn ei ddefnyddio, ac mae’r bolltau sy’n dal y cadwyni yn y graig yn chwe modfedd o drwch.[[cite:g13-drewry-menai]] Daeth ffordd ddur yn lle’r un bren yn 1893.[[cite:g13-pcw-menai]]",
-        "Bron i ddau gan mlynedd yn ddiweddarach, ym mis Hydref 2022, caewyd y bont yn sydyn pan ddangosodd profion broblemau gyda’i chrogwyr, ac wedi tua phedwar mis ailagorodd i gerbydau hyd at 7.5 tunnell.[[cite:g13-bbc-menai-reopens]]",
-        "## O dan y bont mewn llong awyr",
-        "I nodi Cadoediad 1918 hedfanodd yr Uwchgapten Thomas Elmhirst ei long awyr Sea Scout Zero o RNAS Llangefni i lawr at y Fenai a’i llywio o dan bont Telford, gyda’i gyfaill Gordon Campbell VC wrth ei ochr. Dyma’r unig dro o hyd i long awyr gael ei hedfan o dan bont.[[cite:g13-dailypost-airship]]",
-        "## Llongau a bardd",
-        "O 1850 cariai llongau teulu Davies y dref ymfudwyr i America a Chanada.[[cite:g23-menai-timeline]] Roedd gan y dref ei bardd ei hun hefyd: gwnaeth John Evans o Borthaethwy, y Bardd Cocos, bedwar llew Pont Britannia’n enwog mewn rhigwm, ‘Pedwar llew tew / Heb ddim blew / Dau ’ochr yma / A dau ’ochr drew’. Ers ailgodi’r bont wedi 1970 mae’r llewod yn rhy isel i’w gweld o’r ffordd, ond gellir cyrraedd y ddau ar ochr Môn ar hyd Llwybr Arfordir Ynys Môn.[[cite:tm5-dp-lions]]",
-    ],
-)
 
 ADD["town:town-harlech"] = dict(
     en=[
@@ -151,30 +125,6 @@ ADD["town:town-harlech"] = dict(
     ],
 )
 
-ADD["place:aberfan"] = dict(
-    en=[
-        "## The warning of 1963",
-        "Three years before the disaster, on 24 July 1963, the borough engineer wrote that the slurry being tipped behind Pantglas Schools was so fluid, and the slope so steep, ‘that it could not possibly stay in position in the winter time or during periods of heavy rain’.[[cite:g30-nuff-let1963]]",
-        "## The Tribunal",
-        "On 26 October 1966 Cledwyn Hughes, Secretary of State for Wales, appointed a Tribunal of Inquiry under Sir Herbert Edmund Davies, a Welshman born and bred in a neighbouring valley, with Tasker Watkins as its counsel.[[cite:g30-nuff-tribunal,g16-hansard-aberfan1967,g55-nuffield-aberfan]] It sat for 76 days, heard 136 witnesses and examined 300 exhibits, the longest inquiry of its kind in Britain until then, and its report was published on 3 August 1967.[[cite:g16-gov-aberfaninquiry]]",
-        "S. O. Davies, member of parliament for Merthyr Tydfil, who lived ‘in the shadow of its consequences’, fought in the House of Commons in 1968 against taking money from the village to clear the tips, calling it ‘a cruel thing to take that money from that village after that appalling disaster’.[[cite:g38-hansard-sodavies]]",
-        "## A welcome at Llangrannog",
-        "Wales gathered round the village. In 1967 families from Aberfan stayed at the Urdd camp at Llangrannog free of charge, and later they gave the camp a trampoline.[[cite:ma-llangrannog-urdd,mx-llangr-urdd2]]",
-        "## Sixty years on",
-        "For the sixtieth anniversary, on 21 October 2026, the memorial service was held at Aberfan Cemetery at 9.15 in the morning.[[cite:aberfan-merthyr-60]] The King, the Queen and the Prince of Wales came to the memorial garden, and the King spoke of ‘stories of heartbreak, but also of heroism’; at Ynysowen school stands the Memorial Tree, its clock set at 9.13.[[cite:aberfan-pa-60]]",
-    ],
-    cy=[
-        "## Rhybudd 1963",
-        "Dair blynedd cyn y trychineb, ar 24 Gorffennaf 1963, ysgrifennodd peiriannydd y fwrdeistref fod y slyri a domennid y tu ôl i Ysgolion Pantglas mor llifeiriol, a’r llethr mor serth, ‘na allai o bosibl aros yn ei le yn y gaeaf nac ar adegau o law trwm’.[[cite:g30-nuff-let1963]]",
-        "## Y Tribiwnlys",
-        "Ar 26 Hydref 1966 penododd Cledwyn Hughes, Ysgrifennydd Gwladol Cymru, Dribiwnlys Ymchwiliad dan Syr Herbert Edmund Davies, Cymro a aned ac a fagwyd mewn cwm cyfagos, gyda Tasker Watkins yn gwnsler iddo.[[cite:g30-nuff-tribunal,g16-hansard-aberfan1967,g55-nuffield-aberfan]] Eisteddodd am 76 diwrnod, clywodd 136 o dystion ac archwiliodd 300 o arddangosion, yr ymchwiliad hiraf o’i fath ym Mhrydain hyd hynny, a chyhoeddwyd ei adroddiad ar 3 Awst 1967.[[cite:g16-gov-aberfaninquiry]]",
-        "Brwydrodd S. O. Davies, aelod seneddol Merthyr Tudful, a fyw ‘yng nghysgod ei ganlyniadau’, yn Nhŷ’r Cyffredin yn 1968 yn erbyn cymryd arian oddi ar y pentref i glirio’r tomenni, gan alw hynny’n ‘beth creulon i gymryd yr arian hwnnw oddi ar y pentref hwnnw wedi’r trychineb ofnadwy hwnnw’.[[cite:g38-hansard-sodavies]]",
-        "## Croeso yn Llangrannog",
-        "Ymgasglodd Cymru o gwmpas y pentref. Yn 1967 arhosodd teuluoedd o Aberfan yng ngwersyll yr Urdd yn Llangrannog yn rhad ac am ddim, ac wedyn rhoesant drampolîn i’r gwersyll.[[cite:ma-llangrannog-urdd,mx-llangr-urdd2]]",
-        "## Trigain mlynedd yn ddiweddarach",
-        "Ar gyfer y trigeinfed pen-blwydd, ar 21 Hydref 2026, cynhaliwyd y gwasanaeth coffa ym Mynwent Aberfan am 9.15 y bore.[[cite:aberfan-merthyr-60]] Daeth y Brenin, y Frenhines a Thywysog Cymru i’r ardd goffa, a soniodd y Brenin am ‘straeon o dorcalon, ond hefyd o arwriaeth’; yn ysgol Ynysowen saif y Goeden Goffa, a’i chloc wedi’i osod ar 9.13.[[cite:aberfan-pa-60]]",
-    ],
-)
 
 ADD["town:town-merthyr-tydfil"] = dict(
     en=[

@@ -97,6 +97,12 @@ for _k, (_en, _cy) in _MS.EXTRA.items():
     if _k == "treasures":  # printed in 1802; the page shows the manuscript in its own words (src/treasures_text.py)
         continue
     PAGES[_k] = dict(PAGES[_k], pEn=PAGES[_k]["pEn"] + _en, pCy=PAGES[_k]["pCy"] + _cy)
+import textintro as _TI  # noqa: E402  companion introductions before the old texts (Ifan, 23 Nov 2026), src/textintro_*.py
+CITES = {**CITES, **_TI.CITES}
+for _k, _v in _TI.INTRO.items():
+    if _k not in PAGES:
+        raise SystemExit(f"src/textintro_*.py: no old-text page '{_k}' to introduce")
+    PAGES[_k] = _TI.insert(PAGES[_k], _v)
 
 # page-top pictures: a picture ref, or the name of another page whose picture to share
 PICS = {t["id"]: t["pic"] for t in TEXTS}

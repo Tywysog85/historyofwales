@@ -68,17 +68,7 @@ ADD["aneirin"] = dict(en=[
     "Yn y Llyfrgell Genedlaethol yn Aberystwyth tynnwyd lluniau o’r llyfr ac yna cafodd ei atgyweirio a’i ailrwymo, ac yn 2013 rhoddodd y Llyfrgell bob tudalen ar-lein, yr olaf o Bedwar Llyfr Hynafol Cymru i fynd ar-lein.[[cite:g05-bbc-aneirin2013]]",
 ])
 
-ADD["taliesin"] = dict(en=[
-    "## The twelve songs of Taliesin",
-    "Of all the poems in the book, about a dozen, the Canu Taliesin, to Urien, his son Owain, Gwallawg and Cynan Garwyn, are held to be the work of the historical Taliesin. Among the others are the death-song of Cunedda and Armes Prydein Fawr, a prophecy of the tenth century.[[cite:g10-dwb-taliesin,tl-evans10,armes-williams]]",
-    "## Read it today",
-    "J. Gwenogvryn Evans printed a facsimile and text of the book in 1910, line for line as the scribe wrote it, and the National Library of Wales shows its pages online.[[cite:tl-evans10,g10-dwb-taliesin,nlw-taliesin]]",
-], cy=[
-    "## Deuddeg cân Taliesin",
-    "O’r holl gerddi yn y llyfr, derbynnir tua dwsin, Canu Taliesin, i Urien, ei fab Owain, Gwallawg a Chynan Garwyn, yn waith y Taliesin hanesyddol. Ymhlith y lleill mae Marwnad Cunedda ac Armes Prydein Fawr, proffwydoliaeth o’r ddegfed ganrif.[[cite:g10-dwb-taliesin,tl-evans10,armes-williams]]",
-    "## Ei ddarllen heddiw",
-    "Argraffodd J. Gwenogvryn Evans ffacsimili a thestun o’r llyfr yn 1910, llinell am linell fel yr ysgrifennodd y copïydd ef, ac mae Llyfrgell Genedlaethol Cymru yn dangos ei dudalennau ar-lein.[[cite:tl-evans10,g10-dwb-taliesin,nlw-taliesin]]",
-])
+# ADD["taliesin"] was folded into PAGES["taliesin"] in src/oldbooks_a.py (23 November 2026); its cites stay.
 
 ADD["red"] = dict(en=[
     "## Hergest Court",
