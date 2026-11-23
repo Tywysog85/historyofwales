@@ -134,22 +134,3 @@ GROW["ewloe"] = dict(en=[
     "Codwyd y Tŵr Cymreig siâp D gan Lywelyn Fawr, mae’n debyg, rywbryd wedi 1210, ac ychwanegwyd y llenfuriau a’r tŵr crwn gorllewinol gan Lywelyn ap Gruffudd bron drigain mlynedd yn ddiweddarach. Wedi’r rhyfel ag Edward I syrthiodd i’r Saeson ac ni ddefnyddiwyd ef fel cadarnle byth wedyn.[[cite:g04-cadw-ewloe,g04-coflein-ewloe]]",
 ])
 
-GROW["dinasbran"] = dict(en=[
-    "## The fire of 1277",
-    "When Edward I’s war came in 1277, Henry de Lacy, Earl of Lincoln, came against Dinas Brân for the king. The Welsh defenders set fire to the castle before he took it, so that the English could make no use of it. Yet the damage was not great, and Edward I kept a garrison here for a short time.[[cite:g73-coflein-dinasbran,g70-cpat-dinasbran]]",
-    "## Left to the crows",
-    "After the death of Llywelyn ap Gruffudd in 1282 a new castle was built at Holt, on the Dee, as the centre of the lordship, and Dinas Brân was never repaired but left to fall into ruin.[[cite:g73-coflein-dinasbran,g19-coflein-dinasbran,g70-cpat-dinasbran]]",
-    "## Chastiel Bran",
-    "A castle called Chastiel Bran appears at the start of the romance of Fulk FitzWarin, which survives in a French manuscript of about 1320 and reflects a lost romance of the late thirteenth century. There King Bran, son of Donwal, rebuilt the town, but an evil spirit in the shape of the giant Geomagog despoiled it by night, until the knight Payn Peverel overcame it by the virtue of the cross on his shield.[[cite:g73-dwb-fitzwarin,g73-kempwelch-fulk]]",
-    "## The Eglwyseg rocks",
-    "Behind the hill rise the Eglwyseg Rocks. The castle is cared for by Denbighshire County Council with the help of Cadw, and the steep path up from the lane takes fifteen to twenty-five minutes each way.[[cite:g73-coflein-dinasbran,g70-cpat-dinasbran]]",
-], cy=[
-    "## Tân 1277",
-    "Pan ddaeth rhyfel Edward I yn 1277, daeth Henry de Lacy, Iarll Lincoln, yn erbyn Dinas Brân dros y brenin. Rhoddodd yr amddiffynwyr Cymreig y castell ar dân cyn iddo ei gipio, fel na allai’r Saeson ei ddefnyddio. Eto nid oedd y difrod yn fawr, a bu gan Edward I garsiwn yma am gyfnod byr.[[cite:g73-coflein-dinasbran,g70-cpat-dinasbran]]",
-    "## Wedi’i adael i’r brain",
-    "Wedi marw Llywelyn ap Gruffudd yn 1282 codwyd castell newydd yn Holt, ar afon Dyfrdwy, yn ganolfan i’r arglwyddiaeth, ac ni thrwsiwyd Dinas Brân byth ond ei adael i fynd yn adfail.[[cite:g73-coflein-dinasbran,g19-coflein-dinasbran,g70-cpat-dinasbran]]",
-    "## Chastiel Bran",
-    "Mae castell o’r enw Chastiel Bran yn ymddangos ar ddechrau rhamant Fulk FitzWarin, sydd wedi goroesi mewn llawysgrif Ffrangeg o tua 1320 ac sy’n adlewyrchu rhamant goll o ddiwedd y drydedd ganrif ar ddeg. Yno ailgododd y Brenin Brân fab Dyfnwal y dref, ond ysbeiliai ysbryd drwg ar ffurf y cawr Geomagog hi liw nos, nes i’r marchog Payn Peverel ei drechu trwy rinwedd y groes ar ei darian.[[cite:g73-dwb-fitzwarin,g73-kempwelch-fulk]]",
-    "## Creigiau Eglwyseg",
-    "Y tu ôl i’r bryn mae creigiau Eglwyseg yn codi. Mae’r castell dan ofal Cyngor Sir Ddinbych gyda help Cadw, ac mae’r llwybr serth i fyny o’r lôn yn cymryd rhwng chwarter awr a phum munud ar hugain bob ffordd.[[cite:g73-coflein-dinasbran,g70-cpat-dinasbran]]",
-])

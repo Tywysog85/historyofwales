@@ -147,7 +147,7 @@ add("Q3398523", "welsh", "Dafydd ap Gruffudd", "Dafydd ap Gruffudd", "1278–128
 add("Q1226281", "welsh", "Gruffudd ap Madog, prince of Powys Fadog", "Gruffudd ap Madog, tywysog Powys Fadog", "c. 1260",
     "Crowning the hill above Llangollen. Its name, the fortress of Brân, is joined in Welsh tradition to Brân the Blessed.",
     "Ar gopa’r bryn uwchben Llangollen. Mae ei enw, caer Brân, ynghlwm yn nhraddodiad Cymru wrth Fendigeidfran.",
-    ["place-llangollen.html", "legend-branwen.html"])
+    ["place-dinasbran.html", "event-gruffudd-ap-madog-and-powys-fadog.html", "person-madog-ap-gruffudd-maelor.html", "place-llangollen.html", "legend-branwen.html"])
 add("Q1235495", "welsh", "Llywelyn ap Gruffudd, Prince of Wales", "Llywelyn ap Gruffudd, Tywysog Cymru", "1273",
     "Built by the Prince of Wales on a ridge above the Severn, with a new Welsh town beside it, in sight of the king’s castle at Montgomery.",
     "Fe’i codwyd gan Dywysog Cymru ar grib uwchben afon Hafren, gyda thref Gymreig newydd wrth ei ymyl, yng ngolwg castell y brenin yn Nhrefaldwyn.",
