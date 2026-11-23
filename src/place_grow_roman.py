@@ -177,26 +177,3 @@ GROW["moridunum"] = dict(en=[
     "Dywedid bod derwen yn Heol y Prior wedi’i swyno gan Fyrddin, a dywedai’r hen ddywediad y syrthiai’r dref pan syrthiai Derwen Myrddin.[[cite:g73-wo-merlinsoak]]",
 ])
 
-GROW["dinlligwy"] = dict(en=[
-    "## The great capstone",
-    "The Lligwy burial chamber, a short walk away, is a late Neolithic tomb roofed by a mighty capstone some 5.5 metres long and 4.6 metres wide, weighing an estimated 25 tons, one of the biggest in Britain.[[cite:g25-cadw-llugwytomb]]",
-    "## Bones and shells",
-    "When the chamber was dug in 1908, the bones of men, women and children were found in it, with animal bones, shells, flints, pottery and a bone pin.[[cite:g25-cadw-llugwytomb]]",
-    "## Capel Lligwy",
-    "The little chapel nearby is a ruin of the 1100s in a lonely spot above Lligwy Bay, probably built in stone on the site of an older timber church, and likely all that is left of a sizeable community. Cadw calls it Capel Llugwy.[[cite:g25-cadw-capelllugwy]]",
-    "## A long-lived kind of home",
-    "Din Lligwy, with its two round huts and rectangular buildings inside a thick stone wall, dates from the late Roman period, though traces outside the wall suggest people were here from the Iron Age. On Yr Eifl, at Tre’r Ceiri, more than 150 stone houses were lived in from the Iron Age into Roman times, the earliest round and the latest roughly rectangular. On Môn itself, on the steep hill of Bwrdd Arthur, or Din Sylwy, near Llangoed, two ramparts of loose stones enclose the foundations of oval buildings.[[cite:g25-cadw-dinllugwy,g31-nmw-trerceiri,g73-lewis-bwrddarthur]]",
-    "## A farming community",
-    "Coins, pottery and glass found at Din Lligwy date the settlement to the 3rd and 4th centuries. It was most likely a farming community, and its rectangular buildings may have been barns and workshops. The walled enclosure covers more than a quarter of a football pitch, and it is in Cadw’s care, 1.2 km north of Llanallgo.[[cite:g25-cadw-dinllugwy]]",
-], cy=[
-    "## Y maen capan mawr",
-    "Beddrod o ddiwedd Oes Newydd y Cerrig yw Siambr Gladdu Lligwy, dafliad carreg i ffwrdd, â maen capan anferth drosto, tua 5.5 metr o hyd a 4.6 metr o led, yn pwyso tua 25 tunnell yn ôl amcangyfrif, un o’r mwyaf ym Mhrydain.[[cite:g25-cadw-llugwytomb]]",
-    "## Esgyrn a chregyn",
-    "Pan gloddiwyd y siambr yn 1908, cafwyd ynddi esgyrn dynion, menywod a phlant, gydag esgyrn anifeiliaid, cregyn, cerrig fflint, crochenwaith a phin asgwrn.[[cite:g25-cadw-llugwytomb]]",
-    "## Capel Lligwy",
-    "Adfail o’r 1100au yw’r capel bach gerllaw, mewn man unig uwchlaw Traeth Lligwy, a godwyd mewn carreg ar safle eglwys bren hŷn yn ôl pob tebyg, ac mae’n debyg mai dyma’r cyfan sydd ar ôl o gymuned go fawr. Mae Cadw yn ei alw’n Gapel Llugwy.[[cite:g25-cadw-capelllugwy]]",
-    "## Math o gartref hirhoedlog",
-    "Mae Din Lligwy, â’i dau gwt crwn a’i hadeiladau petryal o fewn mur carreg trwchus, yn perthyn i ddiwedd y cyfnod Rhufeinig, er bod olion y tu allan i’r mur yn awgrymu bod pobl yma ers Oes yr Haearn. Ar yr Eifl, yn Nhre’r Ceiri, bu pobl yn byw mewn mwy na 150 o dai carreg o Oes yr Haearn i’r cyfnod Rhufeinig, y cynharaf yn grwn a’r diweddaraf yn fras betryal. Ym Môn ei hun, ar fryn serth Bwrdd Arthur, neu Ddin Sylwy, ger Llangoed, mae dau ragfur o gerrig rhydd yn amgáu sylfeini adeiladau hirgrwn.[[cite:g25-cadw-dinllugwy,g31-nmw-trerceiri,g73-lewis-bwrddarthur]]",
-    "## Cymuned o ffermwyr",
-    "Mae darnau arian, crochenwaith a gwydr a gafwyd yn Din Lligwy yn dyddio’r anheddiad i’r 3edd a’r 4edd ganrif. Cymuned o ffermwyr oedd yma yn ôl pob tebyg, a gall mai ysguboriau a gweithdai oedd yr adeiladau petryal. Mae’r lloc caerog yn fwy na chwarter maint cae pêl-droed, ac mae yng ngofal Cadw, 1.2 km i’r gogledd o Lanallgo.[[cite:g25-cadw-dinllugwy]]",
-])
