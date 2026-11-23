@@ -23,12 +23,12 @@ def _ws(title, slug, note_en, note_cy):
 
 
 _WS = "https://cy.wikisource.org/wiki/"
-_FG = _WS + "Y_Cywyddwyr_Llyfrau'r_Ford_Gron/"
+_FG = _WS + "Y_Cywyddwyr_Llyfrau%27r_Ford_Gron/"
 _GI = _WS + "Gwaith_Iolo_Goch/"
 
 
 def _fg(key, title, page, note_en, note_cy):
-    return key, _ws(title, "Y_Cywyddwyr_Llyfrau'r_Ford_Gron/" + page, note_en, note_cy)
+    return key, _ws(title, "Y_Cywyddwyr_Llyfrau%27r_Ford_Gron/" + page, note_en, note_cy)
 
 
 def _gi(key, title, page, note_en, note_cy):
@@ -46,7 +46,7 @@ CITES = dict([
                         "Iolo Goch, ei noddwr Ithel ap Robert, a’i gerddi i Owain Glyndŵr.")),
     _gi("cw-iolo-life-ws", "Gwaith Iolo Goch: Iolo Goch", "Iolo_Goch", "Thomas Matthews’s account of Iolo’s family, schooling and teachers.",
         "Hanes teulu Iolo, ei addysg a’i athrawon gan Thomas Matthews."),
-    ("cw-ford-ws", _ws("Y Cywyddwyr (Llyfrau’r Ford Gron)", "Y_Cywyddwyr_Llyfrau'r_Ford_Gron", "John Eilian’s little book of the cywyddwyr, with the text of most of the poems on these pages.",
+    ("cw-ford-ws", _ws("Y Cywyddwyr (Llyfrau’r Ford Gron)", "Y_Cywyddwyr_Llyfrau%27r_Ford_Gron", "John Eilian’s little book of the cywyddwyr, with the text of most of the poems on these pages.",
                        "Llyfr bach John Eilian ar y cywyddwyr, gyda thestun y rhan fwyaf o’r cerddi ar y tudalennau hyn.")),
     _fg("cw-sycharth-ws", "Sycharth, Llys Owain Glyn Dŵr", "Sycharth,_Llys_Owain_Glyn_Dwr", "The whole text of Iolo Goch’s Sycharth.", "Testun cyfan Sycharth Iolo Goch."),
     _gi("cw-achau-ws", "Achau Owen Glyn Dŵr", "Achau_Owen_Glyn_Dwr", "The whole text of Iolo Goch’s poem of Owain’s lineage.", "Testun cyfan cywydd achau Owain gan Iolo Goch."),

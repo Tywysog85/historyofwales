@@ -24,6 +24,7 @@ import welshpages as WP  # noqa: E402
 import routes as ROUTES  # noqa: E402  (page addresses like /en/places/caernarfon: src/routes.py)
 import listen as LSN  # noqa: E402  (long reads read aloud: src/listen.py, src/static/listen.js)
 import cites as CITE  # noqa: E402  (sources beside the claims: [[cite:...]] markers, src/cites.py)
+import linkfix as LF  # noqa: E402  (mends broken links to other websites: src/linkfix.py)
 import booklinks as BL  # noqa: E402  (a checked web page for books in the reading lists, src/booklinks.py)
 import llys as LLYS  # noqa: E402  (Llys Rhosyr in 3D: llys-rhosyr.html, src/llys.py, tools/llys3d.src.js -> src/static/llys3d.js)
 import courts as COURTS  # noqa: E402  (more courts in 3D: court-<id>.html, src/courts.py, tools/court-<id>.src.js)
@@ -143,6 +144,8 @@ import crymychfort as CRYF  # noqa: E402  (The Roman fort near Crymych: its read
 REF.REFS.update(CRYF.REFS)
 import dictionaries as WDICT  # noqa: E402  (The great Welsh dictionaries: its reading list)
 REF.REFS.update(WDICT.REFS)
+import readers as RDR  # noqa: E402  (A nation of readers: its reading list)
+REF.REFS.update(RDR.REFS)
 import hillforts as HFS  # noqa: E402  (The hill forts of Wales: its reading list)
 REF.REFS.update(HFS.REFS)
 import dustveil as DUSTV  # noqa: E402  (The dust veil and the Yellow Plague: its reading list)
@@ -1875,6 +1878,7 @@ a.chap { text-decoration: none; color: inherit }
 """
 EXTRA_PAGE_CSS += read("welsh.css")
 EXTRA_PAGE_CSS += read("laws.css")  # laws.html
+EXTRA_PAGE_CSS += PEACE.CSS  # the peace petition research record (story-voice-for-peace.html)
 style += EXTRA_PAGE_CSS
 
 # ---------- new feature pages ----------
@@ -1913,6 +1917,13 @@ def prose(pars, cls="prose", figs=None, hids=None, cy=False):
             out += f'<h2 id="{h}">{e(a[3:])}<a class="h-link" href="#{h}" aria-label="{lab}" title="{lab}">#</a></h2>'
         elif a.startswith("## "):
             out += f"<h2>{e(a[3:])}</h2>"
+        elif a.startswith("### "):  # a smaller heading inside a section, "### Heading {#anchor}": a deep link, not in the contents list
+            t, _, hid = a[4:].partition(" {#")
+            hid = hid.rstrip("}").strip()
+            out += f'<h3 id="{e(hid)}">{e(t)}</h3>' if hid else f"<h3>{e(t)}</h3>"
+        elif a.startswith("-> "):  # a link line, "-> page.html#anchor | words": one button in the text
+            h, _, t = a[3:].partition(" | ")
+            out += f'<p class="l-links"><a class="btn" href="{e(h.strip())}">{e(t.strip())} →</a></p>'
         elif a.startswith("> "):
             q, _, c = a[2:].partition(" | ")
             out += f'<blockquote class="pq"><p>{e(q)}</p>' + (f"<cite>{e(c)}</cite>" if c else "") + "</blockquote>"
@@ -2071,7 +2082,7 @@ SHELF = [  # (id, heading EN, heading CY, the reading lists whose works it takes
     ("tudor", "From the Tudors to the Methodists", "O’r Tuduriaid i’r Methodistiaid", ["era-tudor", "era-revival", "silver-and-lead", "laws-in-wales-acts", "civil-war", "kingdom-divided", "war-in-the-valleys", "second-war"]),
     ("industry", "Iron, coal, slate and the sea", "Haearn, glo, llechi a’r môr", ["era-industrial", "industry", "coal", "merthyr-rising", "aberfan", "protest", "slate-roofing-the-world", "copper-kingdom", "copperopolis", "rebecca-riots", "wool-and-the-looms", "black-ox-bank", "long-drove", "end-of-the-drove", "drovers-roads", "iron-and-tinplate", "penrhyn-dispute", "topic-industry", "trail-coal", "trail-sea", "firsts", "topic-science"]),
     ("modern", "Modern Wales and the Welsh abroad", "Cymru fodern a’r Cymry ar wasgar", ["era-modern", "era-today", "revival", "mac", "fwa", "world", "madog", "tryweryn", "drowned-valleys", "epynt", "wales-at-war", "voice-for-peace", "changed-the-world", "blitz-on-wales", "home-front-wales", "welsh-regiments-1944", "researching-the-war", "topic-abroad", "topic-sport"]),
-    ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "lost-letters", "welsh-dictionaries", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
+    ("lang", "The Welsh language, names and places", "Yr iaith Gymraeg, enwau a lleoedd", ["language", "lost-letters", "welsh-dictionaries", "nation-of-readers", "welsh-not", "blue-books", "welsh-revival", "place-names-2026", "welsh-names-return", "topic-language", "welsh", "names", "family-history", "towns", "maps", "sites"]),
     ("life", "Women and everyday life", "Menywod a bywyd bob dydd", ["topic-women", "trail-women", "topic-countryside", "topic-buildings", "welsh-longhouse", "hall-houses", "cottages", "chapels", "terraces", "gentry-houses", "old-churches"]),
 ]
 
@@ -2424,6 +2435,8 @@ def story_page(x, i):
         x["figs"].update(EIS.figs(pin_map, bi, e))
     if x["id"] == "welsh-revival":  # the census chart goes at '!! chart' in the text (revival_chart())
         x["figs"]["chart"] = revival_chart()
+    if x["id"] == "voice-for-peace":  # the printable research record for the peace petition goes at '!! record' (src/peace.py)
+        x["figs"]["record"] = PEACE.record(bi)
     others = related_ids(x)
     ids = head_ids(x)
     era = ERA[x["era"]]
@@ -6340,6 +6353,7 @@ def main():
         print(f"Repeated ids made unique on {len(DUP_IDS)} page(s): " + ", ".join(sorted(DUP_IDS)[:8]) + (" …" if len(DUP_IDS) > 8 else ""))
     pages = {name: CITE.render(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # sources beside the claims
     pages = {name: PCR.add(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # credits for card pictures (src/piccredits.py)
+    pages = {name: LF.fix(text) if isinstance(text, str) else text for name, text in pages.items()}  # broken outside links mended (src/linkfix.py)
     card_jobs = share_cards(pages) if CARDS_ON else {}   # a share picture for every page, in English and Cymraeg
     sm, marks = SEO.sitemap(BASE_URL, pages)   # every page, with the date it last changed and its pictures
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")

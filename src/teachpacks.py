@@ -153,7 +153,8 @@ PACKS = {
               [("Interview a grandparent or neighbour about Welsh in school when they were young. Compare with today.", "Holwch nain, taid neu gymydog am y Gymraeg yn yr ysgol pan oeddent yn ifanc. Cymharwch â heddiw."),
                ("Make a ‘Cofiwch Dryweryn’ display: what happened at Capel Celyn, and how did Wales respond?", "Gwnewch arddangosfa ‘Cofiwch Dryweryn’: beth ddigwyddodd yng Nghapel Celyn, a sut ymatebodd Cymru?")],
               [("Study Saunders Lewis’s Tynged yr Iaith of 1962. What did he ask for, and what changed in the next twenty years?", "Astudiwch Dynged yr Iaith Saunders Lewis yn 1962. Am beth y gofynnodd, a beth newidiodd yn yr ugain mlynedd nesaf?"),
-               ("Why did Wales vote no to an Assembly in 1979 and yes in 1997? Use the event pages and the documents page.", "Pam y pleidleisiodd Cymru na i Gynulliad yn 1979 ac ie yn 1997? Defnyddiwch dudalennau’r digwyddiadau a thudalen y dogfennau.")]],
+               ("Why did Wales vote no to an Assembly in 1979 and yes in 1997? Use the event pages and the documents page.", "Pam y pleidleisiodd Cymru na i Gynulliad yn 1979 ac ie yn 1997? Defnyddiwch dudalennau’r digwyddiadau a thudalen y dogfennau."),
+               ("Search the Welsh Women’s Peace Petition of 1923–24 for your school’s own streets, using the guide in the long read ‘The voice of Wales for peace’. What can the names tell you, and what can they not?", "Chwiliwch Ddeiseb Heddwch Menywod Cymru 1923–24 am strydoedd eich ysgol chi, gan ddefnyddio’r canllaw yn yr erthygl ‘Llais Cymru dros heddwch’. Beth all yr enwau ei ddweud wrthych, a beth na allant?")]],
         doc="tynged"),
     "today": dict(
         big=("Since 1999 Wales has made more and more of its own laws through its Senedd. Welsh has official status, the Future Generations Act asks every public body to think of people not yet born, and Wales has the first coast path around a whole country.",

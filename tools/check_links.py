@@ -78,7 +78,14 @@ def ask(url):
             except urllib.error.URLError as e:
                 reason = e.reason
                 if isinstance(reason, socket.gaierror):
-                    result = ("dns", 0, str(reason))
+                    # Ask once more after a pause: on 20 Nov 2026 about 20 working websites (perseids.org, classicfm.com,
+                    # josephparry.org...) were listed as "no such website" because the PC's name look-up hiccuped.
+                    time.sleep(5)
+                    try:
+                        socket.getaddrinfo(host, 443)
+                        result = ("error", 0, "name look-up failed once, then worked")
+                    except OSError:
+                        result = ("dns", 0, str(reason))
                     break
                 result = ("error", 0, str(reason)[:120])
             except Exception as e:  # timeouts, bad certificates, dropped connections
