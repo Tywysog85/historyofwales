@@ -113,22 +113,6 @@ CITES["lg3-lludd"] = dict(short=("Lludd and Llefelys", "Cyfranc Lludd a Llefelys
     note=("Lludd had the Island measured, found the central point in Oxford, and set there a pit with a cauldron of the best mead under a covering of satin; the two dragons fought, fell, drank the mead and slept; Lludd folded the covering round them and hid them in a stone chest (kistvaen) in the securest place he had in Snowdon, ‘after that this spot was called Dinas Emreis, but before that, Dinas Ffaraon’. The notes: the earliest independent copy is in the White Book of Rhydderch.",
           "Parodd Lludd fesur yr Ynys, cael y canolbwynt yn Rhydychen, a gosod yno bwll a phair o’r medd gorau dan orchudd o bali; ymladdodd y ddwy ddraig, syrthio, yfed y medd a chysgu; plygodd Lludd y gorchudd amdanynt a’u cuddio mewn cistfaen yn y lle diogelaf a oedd ganddo yn Eryri, ac wedi hynny gelwid y lle yn Ddinas Emrys, a chyn hynny yn Ddinas Ffaraon. Y nodiadau: mae’r copi annibynnol cynharaf yn Llyfr Gwyn Rhydderch."),
     url="https://maryjones.us/ctexts/lludd.html", lang="en")
-ADD["dragons"] = dict(en=[
-    "## Emrys Wledig",
-    "In the Historia Brittonum the boy tells Gwrtheyrn, ‘I am called Ambrosius’, that is Emrys Wledig, and the king gives him the stronghold together with all the kingdoms of the western side of Britain. The same book calls Ambrosius ‘king among all the kings of the British nation’, and tradition places his stronghold at Dinas Emrys.[[cite:lg3-wcd-emrys]]",
-    "## Myrddin Emrys",
-    "Geoffrey of Monmouth kept the boy without a father but called him Merlinus, once ‘Merlinus who was also called Ambrosius’, and the Welsh Brut y Brenhinedd names him Myrddin Emrys.[[cite:lg3-wcd-emrys]]",
-    "## Lludd’s dragons",
-    "Another Welsh text, Cyfranc Lludd a Llefelys, kept in the White Book of Rhydderch, tells how the dragons first came to the hill. King Lludd had the island measured, found its centre at Oxford, and caught the two fighting dragons there with a cauldron of the best mead. When they slept he folded a covering of satin round them and hid them in a stone chest in the safest place he had in Eryri. Until then, it says, the place was called Dinas Ffaraon, and after that Dinas Emrys.[[cite:lg3-lludd]]",
-], cy=[
-    "## Emrys Wledig",
-    "Yn yr Historia Brittonum dywed y bachgen wrth Wrtheyrn, ‘Ambrosius y’m gelwir’, sef Emrys Wledig, ac mae’r brenin yn rhoi iddo’r gaer ynghyd â holl deyrnasoedd ochr orllewinol Prydain. Mae’r un llyfr yn galw Ambrosius yn ‘frenin ymhlith holl frenhinoedd cenedl y Brytaniaid’, ac mae traddodiad yn gosod ei gaer yn Ninas Emrys.[[cite:lg3-wcd-emrys]]",
-    "## Myrddin Emrys",
-    "Cadwodd Sieffre o Fynwy’r bachgen heb dad ond ei alw’n Merlinus, ac unwaith yn ‘Merlinus a elwid hefyd Ambrosius’, ac mae Brut y Brenhinedd yn Gymraeg yn ei enwi’n Fyrddin Emrys.[[cite:lg3-wcd-emrys]]",
-    "## Dreigiau Lludd",
-    "Mae testun Cymraeg arall, Cyfranc Lludd a Llefelys, a gedwir yn Llyfr Gwyn Rhydderch, yn adrodd sut y daeth y dreigiau i’r bryn gyntaf. Parodd y Brenin Lludd fesur yr ynys, cael ei chanol yn Rhydychen, a dal y ddwy ddraig a ymladdai yno â phair o’r medd gorau. Pan gysgasant plygodd orchudd o bali amdanynt a’u cuddio mewn cistfaen yn y lle diogelaf a oedd ganddo yn Eryri. Hyd hynny, meddai, Dinas Ffaraon oedd enw’r lle, ac wedi hynny Dinas Emrys.[[cite:lg3-lludd]]",
-])
-
 # ---------------------------------------------------------------- Branwen
 CITES["lg3-wcd-matholwch"] = dict(short=_WCD, t="A Welsh Classical Dictionary: Matholwch", by=_WCD_BY,
     note=("Branwen bore Matholwch a son, Gwern; to appease Brân, Matholwch promised the kingship of Ireland to Gwern, and Brân accepted it, but war broke out again, and of the British host only seven survived. An early by-form of the name, Mallolwch, occurs in the fragment of ‘Branwen’ in Peniarth MS 6 and in Gogynfeirdd poetry; the name came to be used for any Irish king of old, as in the Life of St Collen.",
