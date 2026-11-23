@@ -1,0 +1,10 @@
+{
+    "id":  "search-report-test-2311",
+    "branch":  "claude/project-thread-u1mipp",
+    "finished":  "2026-11-23T20:32:44",
+    "results":  {
+                    "stats":  "ok, pushed.        1  listen-druids-cy |  | Saved notes/goatcounter-latest.json",
+                    "search":  "ok, pushed. Devices:    desktop 1570, mobile 604, tablet 22 |  | Saved notes/searchconsole-latest.json"
+                },
+    "log":  "_work\\jobs\\jobs.log on the PC"
+}
