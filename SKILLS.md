@@ -151,6 +151,9 @@ YouTube now answers from the cloud: `pip install --user yt-dlp`, then `yt-dlp --
 - `VENUE` in `src/eventpages.py`: a ground with no place page (e.g. Cardiff Arms Park) shown under "Where it happened" with the towns and map around it. `SET_OF`: events that all link to each other (Wales's wins over the All Blacks).
 - One-off event write-ups can have their own `src/event_long_<name>.py` (e.g. `event_long_nz2026.py`), added to `FILES` in `src/event_long.py`.
 
+### Mending broken outside links (23 November 2026)
+Add the address to `src/linkfix.py`: MOVED (new page, or a web.archive.org copy; find one with `https://archive.org/wayback/available?url=...`), GONE (link taken off, source words kept). The build applies it to every page. Welsh Dictionary of Welsh Biography ids differ from English (s2- → c4-, s1- → c3-, s- → c1-): try c/c1–c15 prefixes on bywgraffiadur.cymru and add to DWB_CY. "No such website" can be the PC's name look-up hiccuping: test from the cloud before changing; the checker now asks twice.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.
