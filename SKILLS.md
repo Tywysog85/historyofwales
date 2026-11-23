@@ -184,6 +184,11 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 ### Checking every kind of page on phones (23 November 2026)
 - Serve `_site` (`python3 -m http.server` inside it) and run a Playwright script at 320 and 360px over every top-level page plus one page from each folder, EN and CY (~150 pages, about a minute). Flag: page wider than the screen, elements past the right edge, any box with `overflow-x: auto` that is wider than itself (a sideways row), and buttons/links under 30px tall.
 - Rule (Ifan): chip and card rows wrap down the page on phones, never one swiping row. Fixes live at the end of `src/v6.css` and `src/browse.css`; very long words break via `overflow-wrap`. Before/after pictures: screenshot the live site first, then the local build.
+### Mending scan slips in library poems by asking other scans (23 November 2026)
+- `tools/library/vote_slips.py <book> <welsh|english> <mode> <other scans' djvu.txt...>`: each word is found in the other scans of the SAME edition by its two neighbours each side; only that scan's reading of the same printed word can replace it (never new wording). `--dry --log x.tsv` first, read the log in context, put wrong votes in `HAND`.
+- English: needs a word list (dwyl `words_alpha.txt`, fetched to scratch); long s (f) mended where only the s word is English; line-break hyphens joined. Welsh: two or more other scans must agree; Skene's special w (d, C, O, G, 6) and c/e swaps are left alone; `--nu` for books already made by voting.
+- Other scans: archive.org advancedsearch by title (Google copies `...skengoog`, ECCO `bim_eighteenth-century_...`). Check a doubtful vote on the page picture: `BookReader/BookReaderImages.php?zip=...&file=..._NNNN.jp2&scale=2`, page found by `fulltext/inside.php?item_id=..&q=word`.
+- Re-run it after any make_*.py rebuild of four-ancient-books, iolo-poems-1794 or barddoniaeth-dafydd-ab-gwilym.
 
 ## Older entries
 
