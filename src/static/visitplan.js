@@ -372,6 +372,7 @@
     }, function (m) {
       b.disabled = false; b.innerHTML = label;
       say(err, m);
+      var q = document.getElementById("vp-q"); if (q && q.dataset.at) { q.value = ""; delete q.dataset.at; } if (q) q.focus();
     });
   });
   outEl.addEventListener("click", function (ev) {

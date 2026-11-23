@@ -131,7 +131,7 @@ Add the address to `src/linkfix.py`: MOVED (new page, or a web.archive.org copy;
 
 ### "Use my location" that finds the real place (23 November 2026)
 - One helper, `hwFindMe(towns, ok, fail)` in `src/static/site.js`, serves the home map, the Map page and the day planner: it watches for up to 8 seconds with `enableHighAccuracy: true, maximumAge: 0` and keeps the closest fix (a quick cached call on a PC often gets an internet-connection guess miles out).
-- Fix rougher than 2 km: still used, with a plain note to type a town instead. Nearest Welsh town over 35 km away: starts from that town and says so. Refused, off or too slow: a message saying how to turn Location on.
+- Fix rougher than 2 km: still used, with a plain note to type a town instead. Nearest Welsh town over 35 km away: if the fix is rough (over 5 km) it is an internet-connection guess, so it asks for a town instead; if precise, it starts from that town and says so. Refused, off or too slow: a message saying how to turn Location on.
 - Test with Playwright `newContext({ geolocation: {latitude, longitude, accuracy}, permissions: ['geolocation'] })`; no permissions = refused.
 
 ### Naming the Welsh region beside a bare area (23 November 2026)
