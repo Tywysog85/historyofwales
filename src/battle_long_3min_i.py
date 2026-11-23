@@ -537,48 +537,6 @@ LONG["denbighgreen"] = dict(
     ],
 )
 
-# ---------------------------------------------------------------- Red Hill, Beaumaris, 1648
-LONG["redhill1648"] = dict(
-    people=[],
-    refs=REFS,
-    en=[
-        "## Môn for the King",
-        "Beaumaris castle was begun in 1295, the last link in Edward I’s ring of castles along the coast of north Wales. In 1403 the men of Owain Glyndŵr took it and held it for two years, and the town and port grew into the money and shipping centre of Anglesey.[[cite:lp-beaumaris-coflein]]",
-        "When the Civil War came, Thomas Cheadle put men and powder into the castle in 1642 to hold it for the King. From 1643 Thomas Bulkeley, soon to be Lord Bulkeley, was its governor, and his son Colonel Bulkeley and the gentlemen of the county held it until 1646, when they gave it up to General Mytton on honourable terms.[[cite:b3i-lewis-beaumaris]]",
-        "## The rising of 1648",
-        "Two years later the King was a prisoner, and in 1648, as risings broke out across the land, the people of Anglesey rose for him as one.[[cite:b3i-lewis-beaumaris]] On the mainland Sir John Owen of Clenennau had already raised Merioneth and Caernarfonshire for the King, until he was taken on the shore at Y Dalar Hir near Bangor on 5 June.[[cite:bt4-owen-dwb]] Mytton himself wrote that had his men not won that day, almost all North Wales would have been lost.[[cite:bt4-phillips2-dalar]]",
-        "Parliament sent Mytton against the island. When his army appeared on Penmaen Mawr, the people of Beaumaris watched from Beaumaris Green and answered with every show of defiance.[[cite:b3i-lewis-beaumaris]]",
-        "Mytton crossed over. Near Cadnant his men skirmished with the troop of horse of Major Hugh Pennant, and on the morning after the landing they met at Orsedd Migin. From there they marched on Beaumaris by way of Red Park, and drew up in order of battle on the hill.[[cite:b3i-lewis-beaumaris]]",
-        "## The fight at Red Hill",
-        "The islanders, under Colonel Bulkeley and Colonel Roger Whitely, drew up in the fields below the hill, with the town’s own company under Captain Sanders. When the Parliament men attacked, they were ‘resolutely repulsed by the town’s company’ and charged by the island’s horse.[[cite:b3i-lewis-beaumaris]]",
-        "But the rest of the King’s foot gave way, and the Royalists were overpowered by numbers. The islanders were scattered, and their commanders and most of the officers went into the castle.[[cite:b3i-lewis-beaumaris]]",
-        "In the town the fight went on. The men posted in the church climbed onto the roof and the steeple and fired down on the attackers, and killed a good number, three of the Parliament’s officers among them.[[cite:b3i-lewis-beaumaris]]",
-        "## To save the prisoners",
-        "When Mytton had entered the town, he sent word to the castle demanding Colonel Bulkeley and Colonel Whitely. Unless they gave themselves up, he said, he would put to death the prisoners he had taken that day, about four hundred of them. The two colonels, ‘to prevent the effusion of blood’, came out at once. They were held at the Old Place, the Bulkeley house in Beaumaris, until they were ransomed.[[cite:b3i-lewis-beaumaris]]",
-        "The garrison, too weak to hold out against so great a force, soon gave up the castle on honourable terms, and Mytton was made its governor.[[cite:b3i-lewis-beaumaris]] By the articles of 2 October 1648 the people of Anglesey were to pay £7,000.[[cite:bt4-phillips2-dalar]]",
-        "## The last stand in Wales",
-        "Pembroke had fallen to Cromwell on 11 July, and Môn stood for the King long after the rest of the south had laid down its arms.[[cite:g20-cadw-pembroke]] Red Hill itself is named by Samuel Lewis among the gentlemen’s houses near Beaumaris. At the Restoration the keeping of the castle went back to the Bulkeleys: Viscount Bulkeley, in Samuel Lewis’s words, had been ‘ennobled in reward for his sufferings’.[[cite:b3i-lewis-beaumaris]]",
-    ],
-    cy=[
-        "## Môn dros y Brenin",
-        "Dechreuwyd castell Biwmares yn 1295, y ddolen olaf yng nghylch cestyll Edward I ar hyd arfordir y gogledd. Yn 1403 cipiodd gwŷr Owain Glyndŵr ef a’i ddal am ddwy flynedd, a thyfodd y dref a’r porthladd yn ganolfan arian a llongau Môn.[[cite:lp-beaumaris-coflein]]",
-        "Pan ddaeth y Rhyfel Cartref, rhoddodd Thomas Cheadle wŷr a phowdr yn y castell yn 1642 i’w ddal dros y Brenin. O 1643 Thomas Bulkeley, a wnaed yn Arglwydd Bulkeley yn fuan, oedd ei lywodraethwr, a daliodd ei fab y Cyrnol Bulkeley a boneddigion y sir ef hyd 1646, pan ildiasant ef i’r Cadfridog Mytton ar delerau anrhydeddus.[[cite:b3i-lewis-beaumaris]]",
-        "## Gwrthryfel 1648",
-        "Ddwy flynedd yn ddiweddarach roedd y Brenin yn garcharor, ac yn 1648, wrth i wrthryfeloedd dorri allan ar draws y wlad, cododd pobl Môn drosto fel un gŵr.[[cite:b3i-lewis-beaumaris]] Ar y tir mawr roedd Syr John Owen o Glenennau eisoes wedi codi Meirionnydd a Sir Gaernarfon dros y Brenin, nes ei ddal ar y traeth yn Y Dalar Hir ger Bangor ar 5 Mehefin.[[cite:bt4-owen-dwb]] Ysgrifennodd Mytton ei hun, oni bai i’w wŷr ennill y diwrnod hwnnw, y collid bron y cyfan o Ogledd Cymru.[[cite:bt4-phillips2-dalar]]",
-        "Anfonodd y Senedd Mytton yn erbyn yr ynys. Pan ymddangosodd ei fyddin ar Benmaen-mawr, gwyliodd pobl Biwmares o Lawnt Biwmares ac ateb â phob arwydd o herfeiddiad.[[cite:b3i-lewis-beaumaris]]",
-        "Croesodd Mytton drosodd. Ger Cadnant bu ei wŷr yn sgarmesu â marchoglu’r Uwchgapten Hugh Pennant, a bore trannoeth y glanio daethant ynghyd yn Orsedd Migin. Oddi yno gorymdeithiasant ar Fiwmares drwy Red Park, a ffurfio’n rhengoedd brwydr ar y bryn.[[cite:b3i-lewis-beaumaris]]",
-        "## Yr ymladd ar Red Hill",
-        "Safodd yr ynyswyr, dan y Cyrnol Bulkeley a’r Cyrnol Roger Whitely, yn y caeau islaw’r bryn, gyda chwmni’r dref ei hun dan y Capten Sanders. Pan ymosododd gwŷr y Senedd, fe’u gyrrwyd yn ôl yn benderfynol gan gwmni’r dref, a rhuthrodd marchogion yr ynys arnynt.[[cite:b3i-lewis-beaumaris]]",
-        "Ond ildiodd gweddill gwŷr traed y Brenin, a threchwyd y Brenhinwyr gan rif mwy. Gwasgarwyd yr ynyswyr, ac aeth eu cadlywyddion a’r rhan fwyaf o’r swyddogion i mewn i’r castell.[[cite:b3i-lewis-beaumaris]]",
-        "Yn y dref aeth yr ymladd yn ei flaen. Dringodd y gwŷr a osodwyd yn yr eglwys i’r to ac i’r tŵr a thanio i lawr ar yr ymosodwyr, a lladd nifer dda, gan gynnwys tri o swyddogion y Senedd.[[cite:b3i-lewis-beaumaris]]",
-        "## I arbed y carcharorion",
-        "Wedi i Mytton fynd i mewn i’r dref, anfonodd neges i’r castell yn mynnu’r Cyrnol Bulkeley a’r Cyrnol Whitely. Oni bai iddynt ildio, meddai, byddai’n lladd y carcharorion a ddaliodd y diwrnod hwnnw, tua phedwar cant ohonynt. Daeth y ddau gyrnol allan ar unwaith, ‘i atal tywallt gwaed’. Fe’u cadwyd yn yr Hen Blas, tŷ teulu Bulkeley ym Miwmares, nes talu pridwerth amdanynt.[[cite:b3i-lewis-beaumaris]]",
-        "Ildiodd y gwarchodlu, a oedd yn rhy wan i ddal allan yn erbyn llu mor fawr, y castell yn fuan ar delerau anrhydeddus, a gwnaed Mytton yn llywodraethwr arno.[[cite:b3i-lewis-beaumaris]] Dan erthyglau 2 Hydref 1648 roedd pobl Môn i dalu £7,000.[[cite:bt4-phillips2-dalar]]",
-        "## Y safiad olaf yng Nghymru",
-        "Roedd Penfro wedi syrthio i Cromwell ar 11 Gorffennaf, a safodd Môn dros y Brenin ymhell wedi i weddill y de roi’r arfau i lawr.[[cite:g20-cadw-pembroke]] Mae Samuel Lewis yn enwi Red Hill ei hun ymhlith tai’r boneddigion ger Biwmares. Adeg yr Adferiad aeth gofal y castell yn ôl i’r Bulkeleys: roedd yr Is-iarll Bulkeley, yng ngeiriau Samuel Lewis, wedi’i ddyrchafu’n arglwydd ‘yn wobr am ei ddioddefaint’.[[cite:b3i-lewis-beaumaris]]",
-    ],
-)
-
 # ---------------------------------------------------------------- Harlech, the last castle, 1647
 
 # ---------------------------------------------------------------- The siege of Raglan, 1646
