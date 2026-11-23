@@ -9,11 +9,11 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at https://histo
 | Any change to the words on the site | `EDITORIAL.md` (always, before writing text) |
 | How the site looks | `STYLE.md` |
 | Which sources to trust, how to cite | `SOURCES.md` |
-| How things are done, step by step | `SKILLS.md` (current how-tos, then an index of `notes/skills-archive.md`) |
+| How things are done, step by step | `SKILLS.md` (current how-tos); older entries via `notes/skills-index.md` |
 | Which file holds what | the table in `README.md` |
 | Open jobs | `TODO.md` |
 
-`notes/skills-archive.md` is about 370 KB. **Never read it whole**: find the entry in the index at the end of `SKILLS.md` and read only those lines.
+`notes/skills-archive.md` is about 430 KB. **Never read it whole**: find the entry in `notes/skills-index.md` and read only those lines.
 
 ## Saving usage (Ifan's rule, 18 November 2026)
 
@@ -44,4 +44,4 @@ Every thread costs Ifan usage, so work lean:
 
 ## The daily 7 PM tidy
 
-The daily tidy of these notes and unused files follows the "Saving usage" rules too: no helpers or at most 3, it checks only what changed since the last tidy (`git log` since its last PR), keeps `CLAUDE.md` to one page and `SKILLS.md` under about 40 KB by moving old entries word for word to the end of `notes/skills-archive.md` (updating the index), and never deletes the archive or any editorial rule.
+The daily tidy of these notes and unused files follows the "Saving usage" rules too: no helpers or at most 3, it checks only what changed since the last tidy (`git log` since its last PR), keeps `CLAUDE.md` to one page and `SKILLS.md` under about 40 KB by moving old entries word for word to the end of `notes/skills-archive.md` (adding them to `notes/skills-index.md`), and never deletes the archive or any editorial rule.

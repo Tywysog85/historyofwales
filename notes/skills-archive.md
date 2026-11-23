@@ -1763,3 +1763,57 @@ When a fact has no proper source, list `slug | fact` lines in a file on the bran
 - The Conversation, Nation.Cymru, the Irish Times and most news sites are refused from the cloud and by `web-fetch` helpers. `WebSearch` (mode "extended") still returns the key sentences; grep `src/` for the article's URL too, as an earlier thread may have cited it with its facts in the note.
 - The Mabinogion full text in `src/library_texts/mabinogion.json` is the quickest way to quote Guest's exact words.
 - Tale guide pages (`mabinogi-*.html`) now take `links=[(href, en, cy)]` in their `T(...)` entry for extra buttons, like legend pages.
+
+### Top bar in A to Z order, per language; finding pages missing from Menu (20 November 2026)
+`NAV_TOP` in build.py is the top bar (English A to Z); `NAV_TOP_CY` gives the Welsh order (Welsh alphabet: ch after c, ll after l). Each item is an `<li class="l-en">` or `l-cy`, so each language page keeps only its own row. To find section pages not reachable from home, top bar or Menu: list `_site/en/*.html` and check which are not linked from `_site/index.html` (the Menu is on every page). Check the bar at 1120 px in both languages (no wrap).
+
+### Offline page, Welsh map labels, page-specific mistake link (20 November 2026)
+`sw.js` `offlinePage()` builds a small bilingual "not saved for offline reading" page (retry button, home, the last 40 saved pages) instead of showing the home page. Attribute labels take `English‖Cymraeg` (split per language by `welshpages.attr_lang`); SVG `<text>` uses two elements with class `l-en` / `l-cy`. The footer's "Report a mistake on this page" is a mailto with `data-report`, so `site.js` fills in the reader's real address.
+
+### Telling real review problems from text-extraction artefacts (20 November 2026)
+Outside reviews often read the page as plain text, so "54.4%54.4%", "C y m r u" and run-together links appear. Fetch the live page (`curl -s https://historyofwales.cymru/`), drop the `l-cy` spans, strip tags, and grep for the quoted words; then look at the markup itself (aria-label, role="img", `<title>`). Only change what is wrong in the markup or the words. A stale date or old wording the reviewer quotes usually means they saw an old cached copy: compare with the live `data-md` date first.
+
+### Third outside review: ids, titles, offline, planner (20 November 2026)
+- `build.py` `unique_ids()` makes repeated ids on a page unique (name-2…) and prints how many pages had them; `unique_titles_en()` gives clashing English titles their h1, ", saint" or ": the text".
+- `welshpages._cy_bread()` puts Welsh addresses and names in a Welsh page's breadcrumb data. Welsh "Spotted a mistake?" emails get Welsh subject and prompts in `site.js`.
+- `sw.js`: offline home-page fallback only for pages, data fails plainly; page cache capped at 300. Newsletter says "couldn't confirm" when Brevo's answer can't be read.
+- Planner: a long visit across lunchtime gets lunch first (`visitplan.py` and `visitplan.js` together).
+
+### Checking old books for "Celt" through the PC, and a long read of witnesses (20 November 2026)
+- archive.org is refused from the cloud: write a search-and-count script (`advancedsearch.php`, each hit's `_djvu.txt`, regex `celt|kelt…` with 90-character samples into `summary.json`), put it in `_work\<job>\` with `device_commit_files`, and have Remote Control run it and push the texts you need to a throwaway `claude/<job>-research` branch.
+- Read the samples, not the counts: OCR hits like "Celtrensis" (Chester) or "celtbrem" are not Celts. A book that calls the Britons or their church Celtic is named as a source with its scan link, never put in the library; clean ones too big for a text go on the `SCANS` shelf (src/library.py).
+- Haddan and Stubbs vol. I (1869) and Giles's Historical Documents (in the library) hold every early witness to the British church in its own Latin or Greek: check a church-father claim there (`src/firstchurch.py`).
+
+### Five-minute top-ups for pages found on Google (20 November 2026)
+- Five minutes = 1,100+ words by `short_reads.words` on the built EN page (`round()` rounds 4.5 down). Measure a sample: `python3 -c "import sys; sys.path.insert(0,'src'); import short_reads as s; print(s.words(open('_site/en/towns/x.html').read()))"`.
+- New top-up files the loaders already list: `town_more_5min.py`, `event_more_5min{,_b}.py`, `person_more_3min_e.py`, `realm_more_3min_c.py` (cite prefixes t5-, e5-, j10-, p5-, r5-). A place may be grown once only: append with `GROW[id]["en"] += [...]` at the end of its file.
+- A `person_more_*.py` ADD entry can now carry `figs={...}` (same tuple as person_long) and use `!! key` lines; the loader merges them into the page (Owain Myfyr, `person_more_revival_b.py`, 20 Nov).
+- WebSearch with `allowed_domains` (coflein, cadw, rnli, peoplescollection, british-history, biography.wales, library.wales, council sites) gave checkable facts; bbc.co.uk is refused as a domain.
+
+### A library book from a flat scan text, and a scan button on a person page (R. W. Morgan, 20 November 2026)
+- When the folder tools are refused, have Remote Control push the PC's downloads to a throwaway `claude/<job>-assets` branch under `_research/`, then `git fetch origin <branch>` and `git archive FETCH_HEAD _research/<job> | tar -x`; never merge it.
+- `tools/library/make_kymry.py <djvu.txt>`: one Google scan, no hOCR: blank-line blocks are paragraphs, page furniture dropped, page-split paragraphs joined, `make_english2.Mender` mends, a capital R misread as E/B/H is put back from the other books' words (delete the book's own JSON first, or the Mender learns its slips). One chapter per era.
+- A book that argues the Welsh are NOT Celts passes the library rule (Betham, Morgan). A person whose own book is only on the scans shelf gets the "Read it in full" button from `SCAN_TOP` (build.py person_page calls `scan_btn`).
+
+### Every author's books on their own page (20 November 2026)
+- `src/author_books.py`: `W[person slug]` = (date, title as published, note EN, note CY, link). Link: `library-<id>.html`, `book-<id>.html`, `text-<id>.html`, `ia:<archive.org id>` or `https://…`; none and 1850 or later gets Buy links.
+- `author_books()` in build.py draws the "Books and writings" box after the main part of each person page, oldest first, and adds reading-list books whose author line is the person's exact name (`NOT_AUTO` skips namesakes).
+- A book calling the Welsh Celtic may be named there, never put in the library. To add a writer, add one line to `W`; the build warns on a slug with no page.
+
+### Pages for authors from a research run, and a sixteenth person_long file (20 November 2026)
+- One fetch script (archive.org `advancedsearch` + `_djvu.txt` with "Celt" and "Cimbri/Cymry" samples, Commons `generator=search` with thumbs) went to `_work\cymryauthors\` by `device_commit_files`; Remote Control ran it and pushed the results to a throwaway `claude/cymryauthors-research` branch (`git archive FETCH_HEAD _research/... | tar -x`). Copy is `/mnt/project-files/cymry-authors/fetch_cymry_authors.py`.
+- `src/person_long.py` now reads person files up to the `_o` suffix (Betham and Turner in `person_long_industrial_o.py`, James and Collis in `person_long_today_o.py`). A modern author with no free photo can take a picture of the book their work is about (Collis: Lhuyd's Archaeologia Britannica).
+- Read the "Celt" samples before shelving: Turner's Vindication speaks of "the Celtic population of Gaul and Britain" (scans shelf + `SCAN_TOP`), Pughe's 1803 grammar has no "Celt" at all (dictionary shelf).
+
+### Real-reader stats from GoatCounter (20 November 2026)
+- `tools/goatcounter_stats.py` reads the GoatCounter API (pages, referrers, countries, events) with the read-only key in the PC's user env var `GOATCOUNTER_TOKEN` (never in git).
+- The cloud is blocked from goatcounter.com: ask the PC with `tools/pc_jobs.json` job `stats` (returns `notes/goatcounter-latest.json`), or run the tool by Remote Control. Details: `notes/goatcounter.md`.
+
+### Reading blocked sources through the PC's built-in browser, and a long read that answers an article (20 November 2026)
+- When the cloud cannot reach a site (Perseus, LacusCurtius, arXiv, university portals), open it in the built-in browser on Ifan's PC (`Claude_Browser` tools) and pull the text with `javascript_tool` (`document.body.innerText`, slice around a key word). arXiv papers have a readable `arxiv.org/html/<id>` page.
+- Wiley and some university file stores sit behind a robot check: never try to pass it. Take the abstract, licence, pages and reference list from `api.crossref.org/works/<doi>`, and say on the page that the case is given from the author's own summary.
+- Pattern (story-pytheas, `src/pytheas.py`): the claim told fairly in the author's own words, then the ancient text quoted in Greek/Latin with a translation, point-by-point answer, the one allowed "Other historians may see it differently."
+
+### Search Console numbers from the PC (21 November 2026)
+- `tools/searchconsole_stats.py` reads Google Search Console (impressions, clicks, place, searches, pages) with a read-only service-account key kept only on the Mini-PC (`%USERPROFILE%\.secrets\historyofwales-searchconsole.json`). It signs Google's token itself, so no pip installs.
+- From the cloud: `tools/pc_jobs.json` job `search` (PC `_work\jobs\pc-fetch.ps1`) returns `notes/searchconsole-latest.json`. Setup and new keys: `notes/searchconsole.md`.
