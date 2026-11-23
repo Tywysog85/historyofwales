@@ -1284,21 +1284,6 @@ CITES["t3b-pcnp-millbay"] = dict(short=("Pembrokeshire Coast National Park", "Pa
           "Wedi glanio ym Mae’r Felin gorymdeithiodd Harri Tudur tua Hwlffordd, gan ennill cefnogaeth ar y ffordd; roedd Rhys ap Thomas o Gaeriw wedi addunedu i’r Brenin Rhisiart III mai ‘dros fy mol’ yn unig y glaniai Harri yng Nghymru, ac felly, medd y stori, gorweddodd dan bont Mullock a gadael i Harri a’i wŷr gerdded drosto, ac wedyn daeth â byddin o wŷr wedi’u hyfforddi’n dda i Harri; erbyn Bosworth roedd gwŷr Harri tua 5,000; urddwyd Rhys yn farchog ar faes y gad."),
     url="https://www.pembrokeshirecoast.wales/about-the-national-park/culture-and-heritage/land-of-legends/mill-bay/", lang="en")
 
-ADD["town-milford-haven"] = dict(en=[
-    "## Two swords",
-    "Aberdaugleddau is the mouth of the two Cleddau rivers, the Cleddau Fawr and the Cleddau Fach, and dau gleddyf means ‘two swords’, for the two rivers, T. Morgan wrote, run like two swords into the haven. He thought the English name a translation of Rhydyfelin, the ford by the mill of the priory, which stood within a mile of the town.[[cite:t3b-morgan-milford]]",
-    "## Pill Priory and Hubberston",
-    "Long before the town, a priory was founded in the late 12th century at the head of Hubberston Pill, a tidal creek, by the lord of Pill and Roch, and the church of Hubberston and the chapel of St Catherine, where the town now stands, belonged to it. Hubberston was a fishing village, and a packet boat sailed regularly from there to Waterford in Ireland. A painting of 1776 in the National Museum of Wales shows the fleet at anchor in Hubberston Road.[[cite:t3b-heneb-pill]]",
-    "## Over my belly",
-    "From Mill Bay in 1485 Henry Tudor marched to Haverfordwest, gathering men as he went. Rhys ap Thomas had vowed that Henry would land in Wales only ‘over my belly’, and so, it is told, he lay down under Mullock bridge and let Henry and his men march over him, before bringing his own well-trained army to Henry’s side.[[cite:t3b-pcnp-millbay]]",
-], cy=[
-    "## Dau gleddyf",
-    "Aberdaugleddau yw aber y ddwy afon Cleddau, Cleddau Fawr a Chleddau Fach, ac mae’r ddwy afon, ysgrifennodd T. Morgan, yn rhedeg fel dau gleddyf i’r hafan. Credai mai cyfieithiad o Rydyfelin yw’r enw Saesneg, y rhyd wrth felin y priordy, a safai o fewn milltir i’r dref.[[cite:t3b-morgan-milford]]",
-    "## Priordy Pill a Hubberston",
-    "Ymhell cyn y dref, sefydlwyd priordy ddiwedd y 12fed ganrif ym mhen Hubberston Pill, cilfach lanw, gan arglwydd Pill a Roch, ac roedd eglwys Hubberston a chapel y Santes Catrin, lle saif y dref heddiw, yn perthyn iddo. Pentref pysgota oedd Hubberston, ac roedd llong bost yn hwylio’n rheolaidd oddi yno i Waterford yn Iwerddon. Mae paentiad o 1776 yn Amgueddfa Genedlaethol Cymru yn dangos y llynges wrth angor yn Hubberston Road.[[cite:t3b-heneb-pill]]",
-    "## Dros fy mol",
-    "O Fae’r Felin yn 1485 gorymdeithiodd Harri Tudur i Hwlffordd, gan gasglu gwŷr wrth fynd. Roedd Rhys ap Thomas wedi addunedu mai ‘dros fy mol’ yn unig y glaniai Harri yng Nghymru, ac felly, medd y stori, gorweddodd dan bont Mullock a gadael i Harri a’i wŷr gerdded drosto, cyn dod â’i fyddin ei hun, wedi’i hyfforddi’n dda, i ochr Harri.[[cite:t3b-pcnp-millbay]]",
-])
 
 
 # ---------------------------------------------------------------- Narberth
