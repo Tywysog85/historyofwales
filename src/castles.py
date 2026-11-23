@@ -225,7 +225,7 @@ add("Q3398574", "welsh", "Maredudd ab Ieuan ap Robert", "Maredudd ab Ieuan ap Ro
 add("Q2630723", "welsh", "Sir William ap Thomas and his son William Herbert, Earl of Pembroke", "Syr William ap Thomas a’i fab William Herbert, Iarll Penfro", "from 1435",
     "A palace-castle raised by Welsh lords. William ap Thomas was the Blue Knight of Gwent; his son was the first Welshman made an earl, and young Harri Tudur grew up here.",
     "Castell-palas a godwyd gan arglwyddi o Gymry. William ap Thomas oedd y Marchog Glas o Went; ei fab oedd y Cymro cyntaf i’w wneud yn iarll, a magwyd Harri Tudur ifanc yma.",
-    ["place-rhaglan.html", "person-harri-tudur.html"])
+    ["place-rhaglan.html", "person-william-herbert.html", "battle-the-siege-of-raglan.html", "person-harri-tudur.html"])
 add("Q7838880", "welsh", "Sir Roger Vaughan", "Syr Roger Vaughan", "15th century",
     "A Welsh gentleman’s courtyard house beside the older castle. The Vaughans of Tretower were patrons of the Welsh poets.",
     "Tŷ cwrt bonheddwr o Gymro wrth ymyl yr hen gastell. Roedd Fychaniaid Tretŵr yn noddwyr i feirdd Cymru.")
