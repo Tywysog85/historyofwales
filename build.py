@@ -469,11 +469,12 @@ PRINT_CSS = """
 
 
 # the row of links in the top bar on wide screens; the rest of the site is in the Menu, in groups
-# The top bar (Ifan, 23 Nov 2026): Ages, Timeline, Library, Literature, Long reads, People, Map, Places, Legends, left to right,
+# The top bar (Ifan, 23 Nov 2026): Ages, Timeline, Library, Literature, Long reads, People, Places and Kingdoms, Scheduled
+# Monuments Map (renamed from Map and Places, Ifan 23 Nov 2026), Legends, left to right,
 # the same order in both languages. Play and Learn Welsh stay in the Menu.
 NAV_TOP = [("index.html#chapters", "Ages", "Oesoedd"), ("timeline.html", "Timeline", "Llinell amser"), ("library.html", "Library", "Llyfrgell"),
            ("literature.html", "Literature", "Llenyddiaeth"), ("stories.html", "Long reads", "Erthyglau"), ("people.html", "People", "Pobl"),
-           ("map.html", "Map", "Map"), ("sites.html", "Places", "Lleoedd"), ("legends.html", "Legends", "Chwedlau")]
+           ("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"), ("legends.html", "Legends", "Chwedlau")]
 NAV_TOP_CY = [h for h, a, b in NAV_TOP]  # same order as English (Ifan, 23 Nov 2026)
 # The Menu's big list: the top bar plus Ages, Play and Learn Welsh ("Cymraeg" read as "switch to Welsh", Ifan 19 Nov 2026), sorted per language in nav()
 NAV_MAIN = NAV_TOP + [("play.html", "Play", "Chwarae"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
@@ -507,7 +508,7 @@ NAV_GROUPS = [
                          ("timeline.html", "Timeline", "Llinell amser"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu"), ("journey.html", "Your journey", "Eich taith"),
                          ("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("topics.html", "Topic guides", "Canllawiau pwnc"), ("stories.html", "Long reads", "Erthyglau"),
                          ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")]),
-    ("Places and Maps", "Lleoedd a Mapiau", [("map.html", "Map of Wales", "Map Cymru"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("sites.html", "Historic sites map", "Map safleoedd hanesyddol"),
+    ("Places and Maps", "Lleoedd a Mapiau", [("map.html", "Places and Kingdoms", "Lleoedd a Theyrnasoedd"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("sites.html", "Scheduled Monuments Map", "Map Henebion Cofrestredig"),
                          ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("trails.html", "Themed trails", "Llwybrau thema"),
                          ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("place-harlech.html#in-3d", "Harlech Castle in 3D", "Castell Harlech mewn 3D"),
                          ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400"), ("welsh-overseas.html", "The Welsh overseas", "Y Cymry tramor")]),
@@ -629,7 +630,8 @@ def nav(active="", skip="#main", home=False):
             return li(h, a, b)
         return f'<li><a href="{h}"{" class=on aria-current=page" if active == h else ""}>{bi(a, b)} <span class="m-dates">{bi(de, dc)}</span></a></li>'
     def li_one(h, t, lang):
-        return f'<li class="l-{lang}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}>{e(t)}</a></li>'
+        two = " two" if len(t) > 16 else ""   # the long map names fold onto two lines so every topic still fits the bar (23 Nov 2026)
+        return f'<li class="l-{lang}{two}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}>{e(t)}</a></li>'
     top_cy = {h: (h, a, b) for h, a, b in NAV_TOP}
     main = "".join(li_one(h, a, "en") for h, a, b in NAV_TOP) + "".join(li_one(h, top_cy[h][2], "cy") for h in NAV_TOP_CY)
     # The Menu's big list (what phones see first): Home, then every top-bar link plus Ages, Play and Learn Welsh, A to Z in each language (Ifan, 20 Nov 2026)
@@ -651,7 +653,8 @@ def nav(active="", skip="#main", home=False):
     tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
               f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
               + tab("index.html#chapters", "Ages", "Oesoedd", AGES_SVG) + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) +
-              f'<button type="button" class="tb" data-menu aria-controls="menu" aria-expanded="false"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></button></nav>')
+              f'<a class="tb" href="a-z.html" data-menu role="button" aria-controls="menu" aria-expanded="false"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></a></nav>')
+    # Menu on the phone bar is a link to the A to Z, so it still works when scripts do not run (audit, 23 Nov 2026); site.js opens the menu instead
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
             f'<ul class="nav-inline">{main}</ul>' +
@@ -1737,7 +1740,7 @@ def place_page(pl):
     coded = any(a.startswith(("## ", "> ", "|| ")) for a in long_en)
     body = prose_bi(long_en, long_cy, cls="story prose") if coded else paras(long_en, long_cy)
     listen = LSN.page_player("place", pid, pl["en"], pl["cy"], pl["dEn"], pl["dCy"], long_en, long_cy, e) if long_en else ""
-    main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="sites.html">{bi("Places", "Lleoedd")}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', pl["ill"], era["en"], era["cy"], pl["en"], pl["cy"], pl["dEn"], pl["dCy"], art=ERA_ART[eid])
+    main = (hero(eid, f'<a href="index.html">{SITE}</a> / <a href="sites.html">{bi("Scheduled Monuments Map", "Map Henebion Cofrestredig")}</a> / <a href="era-{eid}.html">{bi(era["en"], era["cy"])}</a>', pl["ill"], era["en"], era["cy"], pl["en"], pl["cy"], pl["dEn"], pl["dCy"], art=ERA_ART[eid])
             + section(listen + meta + photo_fig(PH.PLACE_PHOTOS.get(pid), "", "place-" + pid) + NM.place_box(pid, bi) + body + R3D.place_block(pid, bi, e) + visit_box(pl) + place_people(pid) + further(f"place:{pid}", pl["src"]), top=True)
             + (section(TN.place_block(pid), "Then and now", "Ddoe a heddiw") if pid in TN.BY_PLACE else "")
             + story_feature("places", pid)
@@ -3569,7 +3572,7 @@ def courts_page():
     """/en/courts/ (/cy/llysoedd/): every court of the princes in 3D on one page, so the folder's own address is a real page
     and the Menu has one place to send people (Ifan, 16 November 2026: every page easy to find)."""
     courts = TOURS
-    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Map", "Map")}</a>', "book", "In 3D", "Mewn 3D",
+    main = (hero("medieval", f'<a href="index.html">{SITE}</a> / <a href="map.html">{bi("Places and Kingdoms", "Lleoedd a Theyrnasoedd")}</a>', "book", "In 3D", "Mewn 3D",
                  "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D",
                  "Walk into the halls where the kings and princes of Wales held court, rebuilt in 3D from the excavations, the records and the poems.",
                  "Cerddwch i mewn i’r neuaddau lle cynhaliodd brenhinoedd a thywysogion Cymru eu llys, wedi’u hailgodi mewn 3D o’r cloddio, y cofnodion a’r cerddi.", art="castle")
@@ -5699,8 +5702,9 @@ AGES_HTML = "".join(
 # (src/static/mq/<key>.webp, made by tools/make_marquee_pictures.py). It drifts by itself (the gold second row was taken out,
 # Ifan 21 Nov 2026). Between the words fly a little red dragon and a daffodil,
 # turn and turn about, so keep an even number of words or two dragons meet where the band loops.
-# Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the six headings of the Menu, each painted with one of the pictures.
-MARQ = [("People and History", "Pobl a Hanes", "people.html", "people"), ("Places and Maps", "Lleoedd a Mapiau", "maps.html", "places"),
+# Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the six headings of the Menu, each painted with one of the pictures;
+# the Places and Maps card became the Scheduled Monuments Map (sites.html), Ifan 23 Nov 2026.
+MARQ = [("People and History", "Pobl a Hanes", "people.html", "people"), ("Scheduled Monuments Map", "Map Henebion Cofrestredig", "sites.html", "places"),
         ("Books and Sources", "Llyfrau a Ffynonellau", "library.html", "books"), ("Family and Language", "Teulu ac Iaith", "family-history.html", "family"),
         ("Play and Learning", "Chwarae a Dysgu", "play.html", "play"), ("Media and Site", "Cyfryngau a’r Wefan", "videos.html", "media")]
 assert len(MARQ) % 2 == 0, "the words band needs an even number of words (dragon, daffodil, dragon...)"
@@ -5801,12 +5805,13 @@ _pp_hero = (f'<header class="era-hero has-art" id="top" data-era="industrial"><d
             f'<span class="l-cy" lang="cy">{len(D.PEOPLE)} o bobl o bob oes: brenhinoedd a thywysogion, beirdd, seintiau, gwyddonwyr, dyfeiswyr, fforwyr, cantorion, actorion, arwyr y campau a diwygwyr. Mae gan bob un ei dudalen ei hun a dolen y gallwch ei rhannu.</span></p>__SEARCHFIELD__</div></header>')
 people_fragment = app_page("people.html", "Famous Welsh people · History of Wales", f"{len(D.PEOPLE)} famous Welsh people from every age of Welsh history: kings, princes, poets, saints, scientists, inventors, singers and sporting heroes, each with their own page.",
                            _pp_hero, "people_section.html", "people.html", "#people")
-_mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medieval"><div class="hero-art">{A.scene("castle", COL["medieval"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="map.html" aria-current="page" data-cy="Map">Map</a></p>'
-            '<p class="span" data-cy="Map">Map</p>'
+_mp_hero = (f'<header class="era-hero has-art map-hero" id="top" data-era="medieval"><div class="hero-art">{A.scene("castle", COL["medieval"])}</div><div class="wrap"><p class="crumbs"><a href="index.html" data-cy="Hanes Cymru">History of Wales</a> / <a href="map.html" aria-current="page" data-cy="Lleoedd a Theyrnasoedd">Places and Kingdoms</a></p>'
+            '<p class="span" data-cy="Lleoedd a Theyrnasoedd">Places and Kingdoms</p>'
             '<h1 data-cy="Lle digwyddodd">Where it happened</h1>'
             # phones show only the first sentence (.lede-rest is hidden there), so the town search is reached sooner (site audit, November 2026)
             f'<p class="lede"><span class="l-en" lang="en">{len(D.PLACES)} historic places on one map of Wales.<span class="lede-rest"> Choose a pin to read the story behind the place, switch to Kingdoms to watch the map of Wales change, or type your town to find the history near you.</span></span>'
             f'<span class="l-cy" lang="cy">{len(D.PLACES)} o leoedd hanesyddol ar un map o Gymru.<span class="lede-rest"> Dewiswch bin i ddarllen y stori y tu ôl i’r lle, newidiwch i’r teyrnasoedd i weld map Cymru’n newid, neu teipiwch eich tref i ganfod yr hanes yn eich ymyl.</span></span></p>'
+            '<p class="map-other"><span class="l-en" lang="en">This map holds the famous places of Welsh history with their stories, and the old kingdoms. For every scheduled (protected) monument in Wales, see </span><span class="l-cy" lang="cy">Mae’r map hwn yn dangos lleoedd enwog hanes Cymru a’u hanes, a’r hen deyrnasoedd. Am bob heneb gofrestredig (warchodedig) yng Nghymru, gweler </span><a href="sites.html"><span class="l-en" lang="en">the Scheduled Monuments Map</span><span class="l-cy" lang="cy">y Map Henebion Cofrestredig</span></a>.</p>'
             '<p class="more-row"><a class="btn" href="visit.html"><span class="l-en" lang="en">Plan a day out among them →</span><span class="l-cy" lang="cy">Cynlluniwch ddiwrnod allan yn eu plith →</span></a> <a class="btn" href="courts.html"><span class="l-en" lang="en">The princes’ courts in 3D →</span><span class="l-cy" lang="cy">Llysoedd y tywysogion mewn 3D →</span></a></p>__SEARCHFIELD__</div></header>')
 map_fragment = app_page("map.html", "Map of Wales · History of Wales", f"An interactive map of Welsh history: {len(D.PLACES)} historic places with their stories, the kingdoms of Wales through time, and the history near you.",
                         _mp_hero, "map_section.html", "map.html", "#map")
@@ -5819,11 +5824,18 @@ def wrap_doc(fragment):
             + LANG_BOOT + "\n" + fragment[:i] + "\n</head>\n<body>\n" + fragment[i:] + "\n</body>\n</html>\n")
 
 
+def _role_bio(role, bio):
+    """Role and short life for search: the role only once when the life already starts with it (audit, 23 Nov 2026)."""
+    if bio.lower().startswith(role.lower().rstrip(".")):
+        return bio
+    return role + ". " + bio
+
+
 def search_index():
     def yl(ev):
         return [year_label(ev), year_label(ev, True)]
     items = [dict(k="era", t=x["en"], c=x["cy"], u=f"era-{x['id']}.html", y=[x["spanEn"], x["spanCy"]], b=[x["blurbEn"], x["blurbCy"]], e=x["id"]) for x in D.ERAS]
-    items += [dict(k="person", t=p[3], c=p[4], u=f"person-{p[0]}.html", y=[p[2], date_cy(p[2])], b=[p[5] + ". " + p[7], p[6] + ". " + p[8]], e=p[1]) for p in D.PEOPLE]
+    items += [dict(k="person", t=p[3], c=p[4], u=f"person-{p[0]}.html", y=[p[2], date_cy(p[2])], b=[_role_bio(p[5], p[7]), _role_bio(p[6], p[8])], e=p[1]) for p in D.PEOPLE]
     items += [dict(k="place", t=p["en"], c=p["cy"], u=f"place-{p['id']}.html", y=[p["year"], date_cy(p["year"])], b=[p["dEn"], p["dCy"]], e=p["era"]) for p in D.PLACES]
     items += EP.search_items()  # every event, each to its own page (src/eventpages.py)
     items += [dict(k="trail", t=t["en"], c=t["cy"], u=f"trail-{t['id']}.html", y=["Trail", "Llwybr"], b=[t["introEn"][0], t["introCy"][0]], e="medieval") for t in L.TRAILS]

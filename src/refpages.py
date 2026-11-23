@@ -54,7 +54,7 @@ _GENERAL = {
     "legends.html": ("Legends", "Chwedlau"), "wales-in-10.html": ("Wales in 10 minutes", "Cymru mewn 10 munud"), "trails.html": ("Themed trails", "Llwybrau thema"),
     "literature.html": ("The literature of Wales", "Llenyddiaeth Cymru"), "books.html": ("The old books of Wales", "Hen lyfrau Cymru"), "triads.html": ("The Welsh Triads", "Trioedd Ynys Prydain"),
     "a-z.html": ("The A–Z of Welsh history", "A–Y hanes Cymru"), "questions.html": ("Quick answers", "Atebion cyflym"), "towns.html": ("Towns and villages", "Trefi a phentrefi"),
-    "battles.html": ("Battles of Wales", "Brwydrau Cymru"), "documents.html": ("Key documents", "Dogfennau allweddol"), "sites.html": ("Historic sites map", "Map safleoedd hanesyddol"),
+    "battles.html": ("Battles of Wales", "Brwydrau Cymru"), "documents.html": ("Key documents", "Dogfennau allweddol"), "sites.html": ("Scheduled Monuments Map", "Map Henebion Cofrestredig"),
     "maps.html": ("Maps through time", "Mapiau drwy’r oesoedd"), "reference.html": ("Look it up", "Chwilio’r hanes"),
     "topics.html": ("Topic guides", "Canllawiau pwnc"),
 }
@@ -819,10 +819,10 @@ def sites_page(have):
                 f"Pam mae gan y map hwn {n_cas:,} o gestyll a muriau trefi a gan fap y cestyll {n_cas_map:,} o safleoedd cestyll: dim ond henebion cofrestredig a ddangosir yma, y safleoedd a warchodir gan y gyfraith. Mae map y cestyll yn dangos pob safle castell yn y cofnodion, wedi’i gofrestru neu beidio, o gestyll mawr o gerrig i fwntiau glaswelltog mewn cae a chestyll y mae pobl yn byw ynddynt o hyd."]
     note = bi("Contains public sector information licensed under the Open Government Licence v3.0: Cadw’s scheduled monuments and guardianship sites, from DataMapWales. The kinds are grouped for this site. Relief from open elevation data (Mapzen Terrarium).",
               "Yn cynnwys gwybodaeth sector cyhoeddus a drwyddedir dan y Drwydded Llywodraeth Agored v3.0: henebion cofrestredig a safleoedd gwarcheidiaeth Cadw, o MapDataCymru. Grwpiwyd y mathau ar gyfer y wefan hon. Tirwedd o ddata uchder agored (Mapzen Terrarium).")
-    main = (g["hero"]("ancient", f'<a href="index.html">{g["SITE"]}</a> / <a href="sites.html" aria-current="page">{bi("Places", "Lleoedd")}</a>', "dolmen", f"{n_all:,} sites", f"{n_all:,} o safleoedd", "Historic sites map", "Map safleoedd hanesyddol",
+    main = (g["hero"]("ancient", f'<a href="index.html">{g["SITE"]}</a> / <a href="sites.html" aria-current="page">{bi("Scheduled Monuments Map", "Map Henebion Cofrestredig")}</a>', "dolmen", f"{n_all:,} sites", f"{n_all:,} o safleoedd", "Scheduled Monuments Map", "Map Henebion Cofrestredig",
                       "Every protected ancient monument in Wales on one map: cromlechs, standing stones, hillforts, Roman forts, carved stones, abbeys, castles and industry.",
                       "Pob heneb hynafol warchodedig yng Nghymru ar un map: cromlechi, meini hirion, bryngaerau, caerau Rhufeinig, cerrig cerfiedig, abatai, cestyll a diwydiant.", art="dolmen")
-            + f'<style>{g["read"]("castles.css")}{gcss}</style><section class="cm-sec" id="map"><div class="wrap">{mapbox}</div></section>'
+            + f'<style>{g["read"]("castles.css")}{gcss}</style><section class="cm-sec" id="map"><div class="wrap">{mapbox}<p class="map-other">{bi("This map holds every scheduled (protected) monument in Wales. For the famous places with their stories, and the old kingdoms, see ", "Mae’r map hwn yn dangos pob heneb gofrestredig (warchodedig) yng Nghymru. Am y lleoedd enwog a’u hanes, a’r hen deyrnasoedd, gweler ")}<a href="map.html">{bi("Places and Kingdoms", "Lleoedd a Theyrnasoedd")}</a>.</p></div></section>'
             + g["section"]("".join(f"<p>{bi(a, b)}</p>" for a, b in zip(intro_en, intro_cy)), top=True)
             + g["section"](f'<p class="lede">{bi(f"The {n_visit} sites in the care of Cadw, open to visit, area by area.", f"Y {n_visit} o safleoedd yng ngofal Cadw, ar agor i ymwelwyr, fesul ardal.")}</p><div class="cm-lists">{lists}</div>'
                            f'<p style="margin-top:1.4rem"><a class="btn" href="castles.html">{bi("The castles map", "Map y cestyll")} →</a> <a class="btn" href="maps.html">{bi("Maps through time", "Mapiau drwy’r oesoedd")} →</a></p>'

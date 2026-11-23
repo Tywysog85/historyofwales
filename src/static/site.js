@@ -136,7 +136,9 @@
   }
   if (mb) mb.addEventListener("click", function () { setMenu(menu.hidden, mb); });
   /* the phone bar along the bottom (Search, Timeline, Map, Menu): its Menu button opens and closes the same menu */
-  if (tbm) tbm.addEventListener("click", function () { setMenu(menu.hidden, tbm); });
+  if (tbm) tbm.addEventListener("click", function (e) { e.preventDefault(); setMenu(menu.hidden, tbm); });
+  /* it is a link to the A to Z for phones without scripts: Space opens it like a button */
+  if (tbm) tbm.addEventListener("keydown", function (e) { if (e.key === " ") { e.preventDefault(); setMenu(menu.hidden, tbm); } });
   d.addEventListener("keydown", function (e) {
     if (e.key !== "Tab" || !menu || menu.hidden) return;
     var a = trapList(); if (!a.length) return;

@@ -131,6 +131,12 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Castle hill blended into the land: `RIDGE_A` and the long skirt in the crag part of `tools/land3d.src.js`; rebuild hero3d.js (`npx esbuild`, three 0.160), raise `hero3d.js?v=`, retake `hero-land-*.webp`.
 - "Read next on this subject" on every subject page (Ifan, 23 Nov 2026): `read_next()` in `build.py`, called from `page()` for article, profile and place pages. Picks the 3 long reads sharing the most rare names with the page (+ any it links to), then the age card. Skip a page with `_RN_SKIP`; long reads keep their own list (`src/related.py`).
 
+### Outside audit fixes (23 November 2026)
+- The build now checks the site's own full addresses (`https://historyofwales.cymru/...`) in source notes too (`check()` in `src/routes.py`); a wrong spelling stops the build. Old wrong addresses get a 301 line in `src/static/_redirects`.
+- No-script fallbacks: put `<noscript>` with `l-en`/`l-cy` spans (not `data-cy`, which only takes plain text). The phone bar's Menu is a link to the A to Z; `site.js` stops the link and opens the menu.
+- Top bar labels longer than 16 letters get `li.two` and fold onto two lines (`src/v6.css`); check 1120, 1280 and 1600 px in both languages, since the bar row is about 1185 px at most.
+- Phone dragon height: `drawDragon()` in `src/app.js` (narrow `sy0`/`ey` and the wingtip clearance).
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
