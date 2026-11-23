@@ -617,6 +617,7 @@ import celts as _CE  # Britons, not Celts: Edward Lhuyd and the name 'Celtic' (s
 import madog as _MD  # Prince Madog's voyage to America and the Welsh Indians (src/madog.py)
 import caradog as _CR  # King Caradog (Caratacus) against Rome, and his family in Rome (src/caradog.py)
 import patrick as _PT  # Saint Patrick, the Briton from Wales (src/patrick.py)
+import wallace as _WAL  # William Wallace and the Britons (src/wallace.py)
 import christianity as _CH  # The coming of Christianity: the first Christians, Joseph, Lucius, Brân (src/christianity.py)
 import macsen as _MX  # Macsen Wledig, the emperor from Britain (src/macsen.py)
 import nest as _NS  # Nest ferch Rhys, princess of Deheubarth (src/nest.py)
@@ -680,7 +681,7 @@ import firstchurch as _FCH  # Among the first churches in the world (src/firstch
 import worldchangers as _WCH  # Welsh people who changed the world (src/worldchangers.py)
 import hillforts as _HF  # The hill forts of Wales (src/hillforts.py)
 import placenames_news as _PNN  # Place-name research in 2026, and the Welsh names of the mountains (src/placenames_news.py)
-STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _DUSTV.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY, _PGUIDE.STORY] + [_WCH.STORY, _SUNS.STORY, _AGR.STORY, _FBR.STORY, _FCH.STORY, _PYT.STORY] + [_HF.STORY] + [_CRYF.STORY] + [_WDICT.STORY] + [_RDR.STORY] + _GWAR.STORIES
+STORIES = STORIES + [_arthur, _P.GLYNDWR] + _P2.STORIES + _P3.STORIES + [_IO.STORY, _CB.STORY, _WB.STORY, _BR.STORY, _CE.STORY, _MD.STORY, _CR.STORY, _MX.STORY, _NS.STORY, _RH.STORY] + _CH.STORIES + [_PT.STORY, _WAL.STORY, _AF.STORY, _TW.STORY, _EP.STORY] + _MAC.STORIES + [_WN.STORY] + [_IN.STORY] + [_MBG.STORY] + [_WRT.STORY, _BRT.STORY] + [_BZH.STORY] + [_HO.STORY] + [_WRV.STORY] + [_DRU.STORY] + [_STN.STORY, _INS.STORY] + [_LEY.STORY] + [_PDS.STORY] + [_MR.STORY] + [_SLT.STORY] + [_SV.STORY] + [_CU.STORY, _CPO.STORY] + [_DRV.STORY, _WOOL.STORY, _LTRS.STORY, _DUSTV.STORY, _BOX.STORY, _IRON.STORY, _LWA.STORY] + _WW2.STORIES + [_LH.STORY, _HH.STORY, _COT.STORY, _CHP.STORY, _TER.STORY, _GEN.STORY, _OCH.STORY] + [_CON.STORY] + [_TT.STORY] + [_RBC.STORY] + _PNN.STORIES + [_EIS.STORY] + [_CNS.STORY] + _DROV.STORIES + [_BB.STORY] + _CW.STORIES + [_PEACE.STORY, _PGUIDE.STORY] + [_WCH.STORY, _SUNS.STORY, _AGR.STORY, _FBR.STORY, _FCH.STORY, _PYT.STORY] + [_HF.STORY] + [_CRYF.STORY] + [_WDICT.STORY] + [_RDR.STORY] + _GWAR.STORIES
 # the long reads on the language and on protest point on to the Welsh Not long read (src/welshnot.py)
 for _s in STORIES:
     if _s["id"] in ("language", "revival", "protest"):

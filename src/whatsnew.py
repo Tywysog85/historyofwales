@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-24", "William Wallace and the Britons: the Scottish hero called “the Welshman”", "William Wallace a’r Brythoniaid: arwr yr Alban a elwid “y Cymro”",
+     "A new long read: the hero of Stirling Bridge signed himself Willelmus Wallensis, William the Welshman. The Britons of Strathclyde who spoke the sister tongue of Welsh, the family that may have come north from Oswestry, the seal that names his father, and the king who fought Wales and Scotland alike.",
+     "Erthygl newydd: llofnododd arwr Pont Stirling ei hun yn Willelmus Wallensis, Gwilym y Cymro. Brythoniaid Ystrad Clud a siaradai chwaer-iaith y Gymraeg, y teulu a allai fod wedi dod i’r gogledd o Groesoswallt, y sêl sy’n enwi ei dad, a’r brenin a ymladdodd yn erbyn Cymru a’r Alban fel ei gilydd.",
+     "story-wallace.html"),
     ("2026-11-23", "Five Welsh lives: Lord Davies, Gwilym Davies, Thomas Jones of the Khasi Hills, Geraint H. Jenkins and William Morgan", "Pum bywyd Cymreig: yr Arglwydd Davies, Gwilym Davies, Thomas Jones Bryniau Khasia, Geraint H. Jenkins a William Morgan",
      "New ten-minute lives of Lord Davies, who gave Wales the Temple of Peace; Gwilym Davies, who sent the first Message of Peace and Goodwill from the children of Wales; Thomas Jones, the miller from Montgomeryshire who gave the Khasi people their alphabet; and the historian Geraint H. Jenkins, with a fuller life of Bishop William Morgan and his Bible of 1588.",
      "Hanesion deng munud newydd am yr Arglwydd Davies, a roddodd y Deml Heddwch i Gymru; Gwilym Davies, a anfonodd Neges Heddwch ac Ewyllys Da gyntaf plant Cymru; Thomas Jones, y melinydd o Sir Drefaldwyn a roddodd eu gwyddor i bobl Khasi; a’r hanesydd Geraint H. Jenkins, gyda hanes llawnach yr Esgob William Morgan a’i Feibl yn 1588.",

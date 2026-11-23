@@ -703,6 +703,10 @@ EVENTS = sorted(EVENTS + _CHE, key=lambda ev: ev[1])
 from patrick import EVENTS as _PTE
 EVENTS = sorted(EVENTS + _PTE, key=lambda ev: ev[1])
 
+# ---------- William Wallace and the Britons (src/wallace.py) ----------
+from wallace import EVENTS as _WLE
+EVENTS = sorted(EVENTS + _WLE, key=lambda ev: ev[1])
+
 # ---------- The Aberfan disaster, 1966 (src/aberfan.py) ----------
 from aberfan import EVENTS as _AFE
 EVENTS = sorted(EVENTS + _AFE, key=lambda ev: ev[1])

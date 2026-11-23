@@ -43,6 +43,8 @@ ADD["Madog ap Llywelyn’s revolt"] = dict(en=[
     "When the earl of Warwick fell on a great gathering of the Welsh by night, the chronicler Trivet tells, they planted the butts of their spears in the ground and turned the points against the charging horsemen.[[cite:g19-morris-1294]] In March Madog led a force into Powys and met Warwick at Maes Moydog in Caereinion. He escaped into the hills of Snowdonia and stayed free until he gave himself up to John de Havering, late in July or early in August 1295.[[cite:pg-madog-dwb]]",
     "## Prince of Wales",
     "Madog was a fifth cousin of Llywelyn ap Gruffudd, and that kinship with the old royal house of Aberffraw moved him to lead, as ‘Prince of Wales’.[[cite:pg-madog-dwb]] In the west the Welsh rose under a young man named Maelgwn, around Pembroke and Cardigan, and in Glamorgan under Morgan.[[cite:g19-morris-1294]] After his surrender Madog was taken to London, and though he was not put to death, what became of him is not known.[[cite:pg-madog-dwb]]",
+    "## Scotland Takes Heart",
+    "While Edward was held down in Wales through the winter of 1294 and 1295, the Scots made their treaty with France in October 1295. The next year Edward turned north, and in 1297 William Wallace and Andrew Moray rose against him. Wallace himself bore an old name for the Britons, Wallensis, the Welshman.",
 ], cy=[
     "## Mab ei dad",
     "Roedd Madog yn fab i Lywelyn ap Maredudd, arglwydd olaf Meirionnydd, a fu farw yn 1263. Wedi 1282 daeth Madog adref i Gymru a chael tiroedd ym Môn.[[cite:pg-madog-dwb]]",
@@ -58,6 +60,8 @@ ADD["Madog ap Llywelyn’s revolt"] = dict(en=[
     "Pan ymosododd iarll Warwig ar gynulliad mawr o’r Cymry liw nos, medd y croniclydd Trivet, plannasant fonion eu gwaywffyn yn y ddaear a throi’r blaenau yn erbyn y marchogion a ruthrai arnynt.[[cite:g19-morris-1294]] Ym mis Mawrth arweiniodd Madog lu i Bowys a chyfarfod â Warwig ym Maes Moydog yng Nghaereinion. Dihangodd i fryniau Eryri ac aros yn rhydd nes iddo ildio i John de Havering, ddiwedd Gorffennaf neu ddechrau Awst 1295.[[cite:pg-madog-dwb]]",
     "## Tywysog Cymru",
     "Roedd Madog yn bumed cefnder i Lywelyn ap Gruffudd, a’r berthynas honno â hen dŷ brenhinol Aberffraw a’i symbylodd i arwain, fel ‘Tywysog Cymru’.[[cite:pg-madog-dwb]] Yn y gorllewin cododd y Cymry dan ŵr ifanc o’r enw Maelgwn, o gwmpas Penfro ac Aberteifi, ac ym Morgannwg dan Forgan.[[cite:g19-morris-1294]] Wedi iddo ildio aed â Madog i Lundain, ac er na roddwyd ef i farwolaeth, ni wyddys beth a ddaeth ohono.[[cite:pg-madog-dwb]]",
+    "## Yr Alban yn Codi Calon",
+    "Tra oedd Edward wedi ei glymu yng Nghymru drwy aeaf 1294 a 1295, gwnaeth yr Albanwyr eu cytundeb â Ffrainc yn Hydref 1295. Y flwyddyn ganlynol trodd Edward tua’r gogledd, ac yn 1297 cododd William Wallace ac Andrew Moray yn ei erbyn. Dygai Wallace ei hun hen enw ar y Brythoniaid, Wallensis, y Cymro.",
 ])
 
 ADD["An English Prince of Wales"] = dict(en=[
