@@ -253,7 +253,8 @@ add("Q1585938", "crown", "Edward I", "Edward I", "1277–1282",
     ["place-rhuddlan.html", "battle-morfa-rhuddlan.html", "battle-harolds-war-on-gruffudd-ap-llywelyn.html", "battle-the-siege-of-rhuddlan.html", "event-statute-of-rhuddlan.html"])
 add("Q1428846", "crown", "Edward I", "Edward I", "from 1277",
     "The first of Edward’s castles in Wales, a day’s march from Chester, with a great tower standing apart from the rest.",
-    "Y cyntaf o gestyll Edward yng Nghymru, daith diwrnod o Gaer, gyda thŵr mawr yn sefyll ar wahân i’r gweddill.")
+    "Y cyntaf o gestyll Edward yng Nghymru, daith diwrnod o Gaer, gyda thŵr mawr yn sefyll ar wahân i’r gweddill.",
+    ["place-flint-castle.html", "battle-hawarden.html", "event-richard-ii-at-flint.html", "town-flint.html"])
 add("Q319745", "crown", "Edward I", "Edward I", "from 1277",
     "The Welsh took it in 1282, and Owain Glyndŵr held it from 1404 until 1408. From 1637 to 1642 it housed a royal mint for Welsh silver.",
     "Cipiodd y Cymry ef yn 1282, a daliodd Owain Glyndŵr ef o 1404 tan 1408. O 1637 hyd 1642 roedd bathdy brenhinol yma ar gyfer arian Cymru.",

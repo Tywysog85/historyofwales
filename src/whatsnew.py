@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Flint Castle, in full", "Castell y Fflint, yn llawn",
+     "Three more ten-minute pages: Flint, the first of Edward I’s castles in Wales, with its great tower standing apart; Dafydd ap Gruffudd’s rising on Palm Sunday 1282 at Hawarden, Flint and Rhuddlan; and Richard II taken at Flint in 1399, with Owain Glyndŵr’s attack on the town in 1400. All 24 big castles now have their ten-minute pages.",
+     "Tair tudalen deng munud arall: y Fflint, y cyntaf o gestyll Edward I yng Nghymru, a’i dŵr mawr yn sefyll ar wahân; gwrthryfel Dafydd ap Gruffudd ar Sul y Blodau 1282 ym Mhenarlâg, y Fflint a Rhuddlan; a dal Rhisiart II yn y Fflint yn 1399, gydag ymosodiad Owain Glyndŵr ar y dref yn 1400. Mae gan bob un o’r 24 castell mawr eu tudalennau deng munud bellach.",
+     "place-flint-castle.html"),
     ("2026-11-23", "Dinas Brân and Monmouth castles, in full", "Cestyll Dinas Brân a Threfynwy, yn llawn",
      "Six more ten-minute pages: Dinas Brân above Llangollen, castle of the princes of Powys Fadog, with Madog ap Gruffudd Maelor and Powys Fadog in the wars of 1257 to 1282; and Monmouth, birthplace of Henry V, with the fight at Grosmont in 1233 and Agincourt, where Dafydd Gam and the longbowmen of Gwent fought.",
      "Chwe thudalen deng munud arall: Dinas Brân uwchben Llangollen, castell tywysogion Powys Fadog, gyda Madog ap Gruffudd Maelor a Phowys Fadog yn rhyfeloedd 1257 i 1282; a Threfynwy, man geni Harri V, gyda’r ymladd yn y Grysmwnt yn 1233 ac Agincourt, lle bu Dafydd Gam a saethwyr bwa hir Gwent yn ymladd.",

@@ -118,6 +118,9 @@ MORE_PLACES = [
  _p("monmouth-castle", "Monmouth Castle", "Castell Trefynwy", "medieval", 51.8128, -2.7167, "1067", "castle", "Monmouth_Castle",
     "William fitz Osbern’s castle where the Wye meets the Monnow: the home of the Breton lords and their priory, where Geoffrey of Monmouth grew up, the scene of the Earl Marshal’s fights of 1233, and the birthplace of Henry V in 1386.",
     "Castell William fitz Osbern lle mae Gwy yn cwrdd â Mynwy: cartref yr arglwyddi o Lydaw a’u priordy, lle magwyd Sieffre o Fynwy, maes brwydrau’r Iarll Marshal yn 1233, a man geni Harri V yn 1386."),
+ _p("flint-castle", "Flint Castle", "Castell y Fflint", "medieval", 53.2503, -3.1297, "1277", "castle", "Flint_Castle",
+    "Edward I’s first castle of the war of 1277, on its rock by the Dee estuary, with its great tower standing apart in its own moat: attacked in Dafydd ap Gruffudd’s rising of 1282, the place where Richard II was taken in 1399, and slighted after the Civil War.",
+    "Castell cyntaf Edward I yn rhyfel 1277, ar ei graig ger aber Dyfrdwy, a’i dŵr mawr yn sefyll ar wahân yn ei ffos ei hun: ymosodwyd arno yng ngwrthryfel Dafydd ap Gruffudd yn 1282, yma y daliwyd Rhisiart II yn 1399, a’i ddatgymalu wedi’r Rhyfel Cartref."),
 ]
 
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)
