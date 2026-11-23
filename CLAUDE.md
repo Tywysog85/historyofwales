@@ -41,6 +41,7 @@ Every thread costs Ifan usage, so work lean:
 - No emails Ifan doesn't need: every workflow job has `continue-on-error: true`, except the three that open one issue for him on a real failure (`SKILLS.md`, "Emails from GitHub").
 - Whenever a 3D court tour changes, retake its stop pictures with `tools/court_stills.js` (the build stops otherwise).
 - Listen audio is recorded at most once a week.
+- **Phones: go down the page, not across** (Ifan, 23 Nov 2026): card rows, chip and filter rows and similar lists wrap down the page (a grid, e.g. two a row), never a row that scrolls sideways.
 - Close (resolve) every thread as soon as its work is finished.
 
 ## The daily 7 PM tidy
