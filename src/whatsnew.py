@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Fifty-three more saints of Wales", "Hanner cant a thri yn rhagor o saint Cymru",
+     "Fifty-three more saints now have pages of their own, in English and Welsh, each with their family, churches, wells and feast days: among them Hywyn of Aberdaron, Trillo of Rhos, Peris of Nant Peris, Cynhafal, Cynwyl, Canna of Llangan, Baruc of Barry, Edern of Bodedern and Meugan.",
+     "Mae gan hanner cant a thri yn rhagor o saint eu tudalen eu hunain bellach, yn Saesneg a Chymraeg, pob un gyda’i deulu, ei eglwysi, ei ffynhonnau a’i wyliau: yn eu plith Hywyn o Aberdaron, Trillo o Ros, Peris o Nant Peris, Cynhafal, Cynwyl, Canna o Langan, Baruc o’r Barri, Edern o Fodedern a Meugan.",
+     "person-trillo.html"),
     ("2026-11-23", "Kidwelly and Carreg Cennen castles, in full", "Cestyll Cydweli a Charreg Cennen, yn llawn",
      "Eight more ten-minute pages: Kidwelly, with Gwenllian ferch Gruffudd, the battle of Maes Gwenllian in 1136, the great Welsh revolt of 1136 and 1137, and Owain Glyndŵr’s attacks of 1403; and Carreg Cennen on its crag, with Rhys Gryg, prince of Deheubarth, and Glyndŵr’s siege of 1403 told from the keeper’s own letter.",
      "Wyth tudalen deng munud arall: Cydweli, gyda Gwenllian ferch Gruffudd, brwydr Maes Gwenllian yn 1136, gwrthryfel mawr y Cymry yn 1136 a 1137, ac ymosodiadau Owain Glyndŵr yn 1403; a Charreg Cennen ar ei chraig, gyda Rhys Gryg, tywysog Deheubarth, a gwarchae Glyndŵr yn 1403 wedi’i adrodd o lythyr y ceidwad ei hun.",
