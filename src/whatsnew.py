@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Introductions for four great old texts", "Cyflwyniadau i bedwar hen destun mawr",
+     "Four of the old texts people find on Google now open with an introduction of their own, in English and Welsh, before the words themselves: the Dialogue of Arthur and the Eagle; the Book of Iorwerth, the law of Gwynedd; the Juvencus manuscript with the oldest written Welsh verse; and the Physicians of Myddfai.",
+     "Mae pedwar o’r hen destunau y mae pobl yn eu cael ar Google bellach yn agor gyda chyflwyniad eu hunain, yn Saesneg a Chymraeg, cyn y geiriau eu hunain: Ymddiddan Arthur a’r Eryr; Llyfr Iorwerth, cyfraith Gwynedd; llawysgrif Juvencus gyda’r pennill Cymraeg ysgrifenedig hynaf; a Meddygon Myddfai.",
+     "text-eagle.html"),
     ("2026-11-23", "Aberfan, Pont y Borth, Cilmeri and Llangollen told in full", "Aberfan, Pont y Borth, Cilmeri a Llangollen yn llawn",
      "Ten-minute reads in English and Welsh for more of the places people search for: Aberfan; Porthaethwy and Telford’s bridge over the Menai; Irfon Bridge and Cilmeri, where Llywelyn ap Gruffudd fell in 1282; Llangollen and its International Eisteddfod; Brymbo; and the Book of Taliesin with Cad Goddeu, the Battle of the Trees. The old texts of Maelgwn, Llywelyn Fardd’s song to Cadfan and Bleddyn Fardd now have introductions of their own.",
      "Deng munud o ddarllen yn Saesneg a Chymraeg i ragor o’r lleoedd y mae pobl yn chwilio amdanynt: Aberfan; Porthaethwy a phont Telford dros y Fenai; Pont Irfon a Chilmeri, lle syrthiodd Llywelyn ap Gruffudd yn 1282; Llangollen a’i Heisteddfod Ryngwladol; Brymbo; a Llyfr Taliesin gyda Chad Goddeu. Mae gan hen destunau Maelgwn, canu Llywelyn Fardd i Gadfan a Bleddyn Fardd gyflwyniadau eu hunain bellach.",
