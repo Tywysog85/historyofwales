@@ -75,7 +75,7 @@ TOP_CREDIT = ("Rhion Pritchard", "Public domain", _PD[1],
               "Bryn Celli Ddu on Ynys Môn, the tomb built about 3000 BC to face the midsummer sunrise",
               "Bryn Celli Ddu ar Ynys Môn, y beddrod a godwyd tua 3000 CC i wynebu codiad haul canol haf")
 
-STORY = dict(id="sun-stones", era="ancient", art="dolmen", mins=11, figs=FIGS,
+STORY = dict(id="sun-stones", era="ancient", art="dolmen", mins=13, figs=FIGS,
   people=["iolo-morganwg"],
   places=["brynceliddu", "barclodiad", "pentreifan", "tinkinswood", "maenceti"],
   events=["Bryn Celli Ddu", "The bluestones of Preseli"],
@@ -84,8 +84,8 @@ STORY = dict(id="sun-stones", era="ancient", art="dolmen", mins=11, figs=FIGS,
          ("person-iolo-morganwg.html", "Iolo Morganwg", "Iolo Morganwg")],
   en="Built to the sun: the stones and tombs of Wales that face the solstice",
   cy="Wedi’u codi at yr haul: meini a beddrodau Cymru sy’n wynebu’r heuldro",
-  sumEn="Five thousand years ago the first farmers of Môn built Bryn Celli Ddu so that the midsummer sunrise would shine into its heart. From there to the Preseli bluestones of Stonehenge, Gors Fawr and Iolo’s midsummer Gorsedd: what is proven, and what is still a theory.",
-  sumCy="Bum mil o flynyddoedd yn ôl cododd ffermwyr cyntaf Môn Fryn Celli Ddu fel y byddai codiad haul canol haf yn tywynnu i’w galon. Oddi yno at gerrig gleision y Preseli yng Nghôr y Cewri, Gors Fawr a Gorsedd ganol haf Iolo: beth a brofwyd, a beth sy’n dal yn ddamcaniaeth.",
+  sumEn="Five thousand years ago the first farmers of Môn built Bryn Celli Ddu so that the midsummer sunrise would shine into its heart. From there to the Preseli bluestones of Stonehenge, Gors Fawr, the tombs of Glamorgan and the stars over the south, and Iolo’s midsummer Gorsedd: what is proven, and what is still a theory.",
+  sumCy="Bum mil o flynyddoedd yn ôl cododd ffermwyr cyntaf Môn Fryn Celli Ddu fel y byddai codiad haul canol haf yn tywynnu i’w galon. Oddi yno at gerrig gleision y Preseli yng Nghôr y Cewri, Gors Fawr, beddrodau Morgannwg a’r sêr dros y de, a Gorsedd ganol haf Iolo: beth a brofwyd, a beth sy’n dal yn ddamcaniaeth.",
   pEn=_EN, pCy=_CY)
 
 # ---------------------------------------------------------------- reading list
