@@ -505,44 +505,6 @@ LONG["carmarthen1403"] = dict(
     ],
 )
 
-LONG["kidwelly1403"] = dict(
-    people=["owain-glyndwr", "rhys-ap-thomas"],
-    refs=REFS,
-    en=[
-        "Kidwelly, the great castle above the Gwendraeth, was a target of Owain Glyndŵr’s southern campaign of 1403. Henry Dwn of Kidwelly and his son attacked it in June, again on 13 August, and again late in the year with French and Breton soldiers, and the town and the country round were laid waste.[[cite:g20-ogs-pembs,k5-ogs-1403]]",
-        "## A castle within a castle",
-        "Kidwelly began about 1106 as a ringwork of earth and timber raised by Bishop Roger of Salisbury, the centre of a lordship over the commote of Cydweli.[[cite:g04-cadw-kidwelly,lp-kidwelly-coflein]] It was under constant attack from the Welsh princes. The Lord Rhys held it from about 1159, Rhys Gryg took it again in 1215, and Llywelyn the Great in 1231.[[cite:g04-cadw-kidwelly,g70-cadw-kidwelly-visit]]",
-        "Kidwelly is remembered, too, for Gwenllian. Maurice de Londres was lord of the castle at the time of her rising in 1136, and Maes Gwenllian, a mile to the north, still keeps her name.[[cite:g04-cadw-kidwelly,g03-kidwelly-tc-history]]",
-        "By the 1280s the Chaworth brothers had built the stone castle that stands today, the ‘castle within a castle’: a square inner ward with four round towers inside an outer curtain. The great south gatehouse, begun in the earlier fourteenth century, was not finished until 1422.[[cite:g70-cadw-kidwelly-visit,g04-cadw-kidwelly]] Beside the castle stood the borough, founded about 1115 and walled with gateways by the end of the thirteenth century, and the Benedictine priory, founded about 1110 as a cell of Sherborne.[[cite:g03-kidwelly-tc-history,b3h-mw-kidwelly]]",
-        "## Henry Dwn rises",
-        "In 1403 Owain wrote to Henry Dwn of Kidwelly, asking his help against the English strongholds of south-west Wales. Dwn and his son attacked Kidwelly in June and Dinefwr on 2 July, and Dwn was beside Owain when Carmarthen fell a few days later.[[cite:b3h-ogs-carm]]",
-        "Owain held himself sure of the castles of Kidwelly, Gower and Glamorgan, for, as an English letter put it, the same countries ‘had undertake the seges of hem til thei ben wonnen’. After Carmarthen he moved with 8,240 spearmen to take the castle of Kidwelly, until news of a strong force from Pembrokeshire under Baron Carew turned him west towards St Clears.[[cite:b3h-wylie-1403]] Bradley too tells how Owain and most of his army moved on to the great castle of Kidwelly near the mouth of the Tywi.[[cite:g19-bradley-south]]",
-        "The siege went on without him. On 13 August Henry Dwn and his son led the attack on Kidwelly again.[[cite:k5-ogs-1403,g20-ogs-pembs]]",
-        "## French and Bretons",
-        "In the autumn help came from over the sea. On 4 October 1403 the constable of Kidwelly wrote to the king that French and Bretons had landed in Carmarthen Bay and been joined by the Welsh. They had destroyed the crops all round the castle and town. Many of the king’s people had fled with their wives and families into England, and others had run into the castle in fear of their lives.[[cite:b3h-wylie-kidwelly]]",
-        "The castle walls had been breached. That October Cardiff castle too was known to be in great peril, and the garrison of Lampeter was holding out against famine.[[cite:b3h-wylie-kidwelly]] The records of the priory note that in 1403 the whole area was laid waste.[[cite:b3h-mw-kidwelly]] Yet the forces of Owain could not break through the great gatehouse.[[cite:g70-cadw-kidwelly-visit]]",
-        "## After the siege",
-        "The people of Kidwelly repaired the breaches in their walls and on 1 December received the king’s thanks. The Duke of York was made lieutenant of South Wales, with Kidwelly among the castles in his charge beside Carmarthen, Cardigan, Dinefwr, Dryslwyn, Newcastle Emlyn and Carreg Cennen, and with 250 men-at-arms and 780 longbowmen under his command. So many men were needed to hold the south against Owain.[[cite:b3h-wylie-kidwelly]]",
-        "Kidwelly still sent its men to war in the next century. At Edgecote in 1469 Henry Dwnn of Kidwelly, an old soldier of the French wars, fell with the Welsh army of William Herbert.[[cite:b3h-evans-edgecote]] After 1485 the castle was granted to Sir Rhys ap Thomas, who added new rooms to it.[[cite:g04-cadw-kidwelly]]",
-    ],
-    cy=[
-        "Roedd Cydweli, y castell mawr uwchben y Gwendraeth, yn un o dargedau ymgyrch ddeheuol Owain Glyndŵr yn 1403. Ymosododd Henry Dwn o Gydweli a’i fab arno ym mis Mehefin, eto ar 13 Awst, ac eto’n hwyr yn y flwyddyn gyda milwyr o Ffrainc a Llydaw, ac anrheithiwyd y dref a’r wlad o’i chwmpas.[[cite:g20-ogs-pembs,k5-ogs-1403]]",
-        "## Castell o fewn castell",
-        "Dechreuodd Cydweli tua 1106 fel cylchfur o bridd a phren a godwyd gan yr Esgob Roger o Salisbury, canolfan arglwyddiaeth dros gwmwd Cydweli.[[cite:g04-cadw-kidwelly,lp-kidwelly-coflein]] Roedd dan ymosodiad cyson gan dywysogion Cymru. Daliodd yr Arglwydd Rhys ef o tua 1159, ei gipio eto gan Rys Gryg yn 1215, a chan Lywelyn Fawr yn 1231.[[cite:g04-cadw-kidwelly,g70-cadw-kidwelly-visit]]",
-        "Cofir Cydweli hefyd am Wenllian. Maurice de Londres oedd arglwydd y castell adeg ei chyrch yn 1136, ac mae Maes Gwenllian, filltir i’r gogledd, yn cadw’i henw o hyd.[[cite:g04-cadw-kidwelly,g03-kidwelly-tc-history]]",
-        "Erbyn y 1280au roedd y brodyr Chaworth wedi codi’r castell carreg sy’n sefyll heddiw, y ‘castell o fewn castell’: ward fewnol sgwâr â phedwar tŵr crwn y tu mewn i lenfur allanol. Ni orffennwyd y porthdy mawr deheuol, a ddechreuwyd yn gynharach yn y bedwaredd ganrif ar ddeg, tan 1422.[[cite:g70-cadw-kidwelly-visit,g04-cadw-kidwelly]] Wrth ymyl y castell safai’r fwrdeistref, a sefydlwyd tua 1115 ac a gafodd furiau a phyrth erbyn diwedd y drydedd ganrif ar ddeg, a’r priordy Benedictaidd, a sefydlwyd tua 1110 yn gell i Sherborne.[[cite:g03-kidwelly-tc-history,b3h-mw-kidwelly]]",
-        "## Henry Dwn yn codi",
-        "Yn 1403 ysgrifennodd Owain at Henry Dwn o Gydweli i ofyn am ei help yn erbyn cadarnleoedd Seisnig de-orllewin Cymru. Ymosododd Dwn a’i fab ar Gydweli ym mis Mehefin ac ar Ddinefwr ar 2 Gorffennaf, ac roedd Dwn wrth ochr Owain pan syrthiodd Caerfyrddin ychydig ddyddiau wedyn.[[cite:b3h-ogs-carm]]",
-        "Credai Owain fod cestyll Cydweli, Gŵyr a Morgannwg yn sicr iddo, oherwydd, fel y dywedodd llythyr Saesneg, roedd yr union wledydd hynny wedi ymgymryd â’u gwarchae nes eu hennill. Wedi Caerfyrddin symudodd gydag 8,240 o waywffyn i gipio castell Cydweli, nes i newydd am lu cryf o Benfro dan y Barwn Carew ei droi tua’r gorllewin at Sanclêr.[[cite:b3h-wylie-1403]] Mae Bradley hefyd yn adrodd sut yr aeth Owain a’r rhan fwyaf o’i fyddin ymlaen at gastell mawr Cydweli ger aber y Tywi.[[cite:g19-bradley-south]]",
-        "Aeth y gwarchae ymlaen hebddo. Ar 13 Awst arweiniodd Henry Dwn a’i fab yr ymosodiad ar Gydweli eto.[[cite:k5-ogs-1403,g20-ogs-pembs]]",
-        "## Ffrancwyr a Llydawiaid",
-        "Yn yr hydref daeth help dros y môr. Ar 4 Hydref 1403 ysgrifennodd cwnstabl Cydweli at y brenin fod Ffrancwyr a Llydawiaid wedi glanio ym Mae Caerfyrddin ac wedi ymuno â’r Cymry. Roeddent wedi difetha’r cnydau o amgylch y castell a’r dref. Roedd llawer o bobl y brenin wedi ffoi gyda’u gwragedd a’u teuluoedd i Loegr, ac eraill wedi rhedeg i’r castell mewn ofn am eu bywydau.[[cite:b3h-wylie-kidwelly]]",
-        "Roedd muriau’r castell wedi’u bylchu. Y mis Hydref hwnnw gwyddid bod castell Caerdydd hefyd mewn perygl mawr, ac roedd gwarchodlu Llanbedr yn dal allan yn erbyn newyn.[[cite:b3h-wylie-kidwelly]] Noda cofnodion y priordy fod yr holl ardal wedi’i hanrheithio yn 1403.[[cite:b3h-mw-kidwelly]] Eto ni allai lluoedd Owain dorri drwy’r porthdy mawr.[[cite:g70-cadw-kidwelly-visit]]",
-        "## Wedi’r gwarchae",
-        "Trwsiodd pobl Cydweli y bylchau yn eu muriau a chael diolch y brenin ar 1 Rhagfyr. Gwnaed Dug Efrog yn rhaglaw De Cymru, gyda Chydweli ymhlith y cestyll yn ei ofal ochr yn ochr â Chaerfyrddin, Aberteifi, Dinefwr, Dryslwyn, Castellnewydd Emlyn a Charreg Cennen, a chyda 250 o wŷr arfog a 780 o saethwyr bwa hir dan ei orchymyn. Cymaint o wŷr oedd eu hangen i ddal y de yn erbyn Owain.[[cite:b3h-wylie-kidwelly]]",
-        "Roedd Cydweli yn dal i anfon ei gwŷr i ryfel yn y ganrif nesaf. Yn Banbri yn 1469 syrthiodd Henry Dwnn o Gydweli, hen filwr o ryfeloedd Ffrainc, gyda byddin Gymreig William Herbert.[[cite:b3h-evans-edgecote]] Wedi 1485 rhoddwyd y castell i Syr Rhys ap Thomas, a ychwanegodd ystafelloedd newydd ato.[[cite:g04-cadw-kidwelly]]",
-    ],
-)
 
 # ---- batch 5: Glamorgan, Gwent and Herefordshire, 1403–1404 ----
 
