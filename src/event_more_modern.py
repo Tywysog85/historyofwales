@@ -336,6 +336,8 @@ ADD["The women’s peace petition"] = dict(en=[
 
 ADD["The women’s peace petition"]["en"].append("The petition was one part of a longer story, from Henry Richard of Tregaron and the Peace Society to the Temple of Peace in Cardiff, told in the long read The voice of Wales for peace, 1848–1938.")
 ADD["The women’s peace petition"]["cy"].append("Un rhan o stori hirach oedd y ddeiseb, o Henry Richard o Dregaron a’r Gymdeithas Heddwch i’r Deml Heddwch yng Nghaerdydd, a adroddir yn yr erthygl Llais Cymru dros heddwch, 1848–1938.")
+ADD["The women’s peace petition"]["en"].append("If you would like to look for a grandmother or a whole street among the names, my guide Find the women behind the peace petition shows how to search them, read the handwriting and check what you find.")
+ADD["The women’s peace petition"]["cy"].append("Os hoffech chwilio am nain neu fam-gu, neu stryd gyfan, ymhlith yr enwau, mae fy nghanllaw Dod o hyd i’r menywod y tu ôl i’r ddeiseb heddwch yn dangos sut i’w chwilio, darllen y llawysgrifen a gwirio’r hyn a ganfyddwch.")
 
 # ---------------------------------------------------------------- Plaid Cymru founded
 CITES["mx-plaid2-wiki"] = wp("History of Plaid Cymru: background and foundation", "History_of_Plaid_Cymru",
