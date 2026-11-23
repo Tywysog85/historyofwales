@@ -160,9 +160,9 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
          haze by day: a light grey mist read as a flat grey sheet behind the castle at night (Ifan, 13 Nov 2026), so keep it dark. */
       var vm = cx.createLinearGradient(0, eb - eh * 0.7, 0, H), mistC = mixHex(mixHex(SKY.sky[2], SKY.sky[1], 0.45), mixHex("#262b3d", "#444d68", SKY.sun), 0.7), vc = hex(mistC).join(",");
       vm.addColorStop(0, "rgba(" + vc + ",0)"); vm.addColorStop(0.34, "rgba(" + vc + ",.9)"); vm.addColorStop(0.55, "rgba(" + vc + ",1)"); vm.addColorStop(1, SKY.sky[3]); cx.fillStyle = vm; cx.fillRect(0, eb - eh * 0.7, W, H);
-      /* the 3D land moves a little with the scroll and the still does not, so once the 3D has started to show, a scrolled page drops
-         the still at once: drawn together mid-fade they showed two flags on the castle (Ifan, 23 Nov 2026) */
-      if (STILLP && !(L3 && HCL3.shown && Math.abs(sy) > 1)) drawStillLand(stacked);
+      /* the still and the 3D are never drawn together: they never line up exactly (the 3D moves with the scroll and the screen size),
+         and the two castles showed two flags (Ifan, 23 Nov 2026). The 3D takes over at once, with no fade, when the still was showing. */
+      if (STILLP && !(L3 && HCL3.shown)) drawStillLand(stacked);
       if (L3) {
         if (!FLAG) FLAG = flagArt(); /* the mountains stand close behind the castle (Ifan, 14 Nov 2026): on phones and in phone desktop mode they are drawn 1.2 times bigger and lower, and the moor melts away sooner (fade, metres from the eye) so little flat ground shows between the castle and the mountains */
         var mk = stacked ? 1.2 : 1, mdy = stacked ? 0.1 : 0.02;
@@ -372,7 +372,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       } else if (gl3 && !lowMem && !(navigator.connection && navigator.connection.saveData)) {
         window.HCD3_WANT = window.HCL3_WANT = 1;
         var narrowP = Math.min(innerWidth, screen.width) < 1100; STILL_IMG.ref = narrowP ? STILL_REF.p : STILL_REF.w;
-        var lp = new Image(); lp.onload = function () { STILL_IMG.land = lp; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (SKY.sun > 0.5 ? "day" : "night") + ".webp?v=4"; /* the preview: same file and number as the still pictures below */
+        var lp = new Image(); lp.onload = function () { STILL_IMG.land = lp; cl.style.transition = "none"; }; lp.src = "hero-land-" + (narrowP ? "p" : "w") + "-" + (SKY.sun > 0.5 ? "day" : "night") + ".webp?v=4"; /* the preview: same file and number as the still pictures below */
         var c3 = document.createElement("canvas"); c3.id = "sky3d"; c3.setAttribute("aria-hidden", "true"); cv.after(c3);
         var cl = document.createElement("canvas"); cl.id = "land3d"; cl.setAttribute("aria-hidden", "true"); cv.after(cl);
         /* the 3D scene starts downloading once the page itself has loaded, so the words, fonts and pictures come first on a slow phone */
