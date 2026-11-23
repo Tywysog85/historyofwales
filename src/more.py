@@ -261,6 +261,9 @@ EVENTS_MORE = [
  ("industrial",1648,0,0,"","The siege of Chepstow","Gwarchae Cas-gwent",
   "Sir Nicholas Kemeys of Cefn Mabli seizes Chepstow Castle for the king; Cromwell takes the town on 11 May, and on 25 May Colonel Ewer’s guns breach the wall and Kemeys is killed rather than yield.",
   "Mae Syr Nicholas Kemeys o Gefn Mabli yn cipio Castell Cas-gwent dros y brenin; mae Cromwell yn cipio’r dref ar 11 Mai, ac ar 25 Mai mae gynnau’r Cyrnol Ewer yn torri’r mur a lleddir Kemeys yn hytrach nag ildio.",0,"chepstow",""),
+ ("medieval",1403,0,0,"07-05","Owain Glyndŵr at Carreg Cennen","Owain Glyndŵr yng Ngharreg Cennen",
+  "John Skidmore, keeper of Carreg Cennen, writes from the rock on 5 July 1403 that the whole country has risen for Owain Glyndŵr and that he cannot leave the castle to carry the news himself.",
+  "Mae John Skidmore, ceidwad Carreg Cennen, yn ysgrifennu o’r graig ar 5 Gorffennaf 1403 fod y wlad gyfan wedi codi dros Owain Glyndŵr ac na all adael y castell i gario’r newydd ei hun.",0,"carregcennen",""),
 ]
 
 # (slug, era, dates, nameEn, nameCy, epiEn, epiCy, bioEn, bioCy, wikiTitle, after_slug, moreEn, moreCy)
