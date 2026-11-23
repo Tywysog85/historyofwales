@@ -572,3 +572,47 @@
     }
   });
 })();
+
+/* ---------- "Use my location" (23 Nov 2026) ----------
+   Shared by the home map, the Map page and the day planner. It asks for the device's best fix (GPS on phones, Wi-Fi on computers)
+   instead of taking a quick cached guess, waits up to 8 seconds for a close one, and says plainly when the fix is only rough
+   (a computer with no location service often only knows its internet connection, which can be many miles out).
+   hwFindMe(towns, ok, fail): towns are [en, cy, lat, lon]. If the nearest town in Wales is over 35 km away you are outside Wales,
+   so it starts from that town instead and says so. ok({lat, lon, name, mine, note}); fail(message). */
+(function () {
+  var cy = function () { return document.documentElement.classList.contains("cy"); };
+  var T = function (en, c) { return cy() ? c : en; };
+  function km(a, b, c, d) { var r = Math.PI / 180, x = Math.sin((c - a) * r / 2), y = Math.sin((d - b) * r / 2); return 12742 * Math.asin(Math.sqrt(x * x + Math.cos(a * r) * Math.cos(c * r) * y * y)); }
+  window.hwFindMe = function (towns, ok, fail) {
+    var g = navigator.geolocation;
+    if (!g || window.isSecureContext === false) return fail(T("This browser can’t share your location. Type your town instead.", "Ni all y porwr hwn rannu’ch lleoliad. Teipiwch eich tref yn lle hynny."));
+    var best = null, id = null, done = false, wait;
+    function stop() { done = true; clearTimeout(wait); if (id != null) g.clearWatch(id); }
+    function finish() {
+      if (done || !best) return; stop();
+      var la = best.coords.latitude, lo = best.coords.longitude, acc = best.coords.accuracy || 0, at = { lat: la, lon: lo, name: T("you", "chi"), mine: true, note: "" };
+      var near = null, nd = 1e9;
+      (towns || []).forEach(function (t) { if (/^(Chester|Shrewsbury|Hereford)$/.test(t[0])) return; var d = km(la, lo, t[2], t[3]); if (d < nd) { nd = d; near = t; } });
+      if (near && nd > 35) {
+        var tn = T(near[0], near[1]);
+        at = { lat: near[2], lon: near[3], name: tn, mine: false, note: T("You seem to be outside Wales, so I’ve started from " + tn + ", the nearest town in Wales.", "Mae’n ymddangos eich bod y tu allan i Gymru, felly dw i wedi dechrau o’r dref agosaf yng Nghymru: " + tn + ".") };
+      }
+      if (acc > 2000) at.note += (at.note ? " " : "") + T("Your device could only give a rough guess of where you are (to within about " + Math.round(acc / 1000) + " km), so it may be wrong. If it is, type your town instead.",
+        "Dim ond amcan bras o ble rydych chi y gallai eich dyfais ei roi (o fewn tua " + Math.round(acc / 1000) + " km), felly gall fod yn anghywir. Os felly, teipiwch eich tref yn lle hynny.");
+      ok(at);
+    }
+    function failed(e) {
+      if (done) return; if (best) return finish(); stop();
+      fail(e && e.code === 1 ? T("Location is not allowed for this site. To allow it, tap the padlock or settings icon beside the web address and turn Location on, or type your town instead.", "Nid yw lleoliad wedi’i ganiatáu i’r wefan hon. I’w ganiatáu, tapiwch y clo neu’r eicon gosodiadau wrth ymyl y cyfeiriad gwe a throi Lleoliad ymlaen, neu teipiwch eich tref yn lle hynny.")
+        : e && e.code === 3 ? T("Finding your location took too long. Try again outdoors or by a window, or type your town instead.", "Roedd canfod eich lleoliad yn cymryd gormod o amser. Rhowch gynnig arall arni y tu allan neu wrth ffenest, neu teipiwch eich tref yn lle hynny.")
+        : T("Your device couldn’t work out where you are. Check that Location is turned on in its settings, or type your town instead.", "Methodd eich dyfais â chanfod ble rydych chi. Gwiriwch fod Lleoliad wedi’i droi ymlaen yn y gosodiadau, neu teipiwch eich tref yn lle hynny."));
+    }
+    try {
+      id = g.watchPosition(function (p) {
+        if (!best || p.coords.accuracy < best.coords.accuracy) best = p;
+        if (best.coords.accuracy <= 150) finish();
+      }, failed, { enableHighAccuracy: true, maximumAge: 0, timeout: 20000 });
+    } catch (e) { return failed(null); }
+    wait = setTimeout(function () { if (best) finish(); else wait = setTimeout(function () { failed({ code: 3 }); }, 17000); }, 8000);
+  };
+})();
