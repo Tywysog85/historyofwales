@@ -1347,40 +1347,6 @@ LONG["The Carmarthen eisteddfod"] = dict(
     refs=[PARRY, GUIDE, JOHNSTON],
 )
 
-LONG["Harri Tudur is born"] = dict(
-    top="castle",
-    figs={
-        "castle": fig("Pembroke Castle (4702569).jpg", "William Daniell", PD,
-                      "Pembroke Castle, where Harri Tudur was born, painted by William Daniell",
-                      "Castell Penfro, lle ganed Harri Tudur, paentiad gan William Daniell", 1200, 747),
-    },
-    en=[
-        "On 28 January 1457 Harri Tudur was born at Pembroke Castle. His mother was Margaret Beaufort, and his father, Edmund Tudor, had died at Carmarthen on 3 November 1456, before his son was born.[[cite:g31-dwb-henry7,g20-dwb-edmund]]",
-        "|| Born | Pembroke Castle, 28 January 1457",
-        "|| Father | Edmund Tudor, son of Owain Tudur",
-        "|| Hailed as | The Mab Darogan, the son of prophecy",
-        "## A Welsh boy at Pembroke",
-        "His uncle Jasper, earl of Pembroke, had made Pembroke his home after Edmund died, and he took charge of the boy’s upbringing. Later Harri lived in the household of William Herbert at Raglan.[[cite:gl-jasper-dwb,g31-dwb-henry7,g20-cadw-pembroke,gl-raglan-cadw]]",
-        "!! person-harri-tudur",
-        "## The son of prophecy",
-        "Harri came of the Tudors of Anglesey, and through his grandfather Owain Tudur of the old royal families of Wales, and the Welsh did not forget it. When he won the crown, it was felt that Wales had won back her old independence, as the bards had foretold.[[cite:g31-dwb-henry7]]",
-        "Marching through Wales to Bosworth in 1485 he flew the red dragon of Cadwaladr, and after the victory he presented it at St Paul’s in London. He named a son Arthur.[[cite:g15-bbc-flagwar,g15-visitwales-dragon,g31-dwb-henry7]]",
-    ],
-    cy=[
-        "Ar 28 Ionawr 1457 ganed Harri Tudur yng nghastell Penfro. Ei fam oedd Margaret Beaufort, ac roedd ei dad, Edmwnd Tudur, wedi marw yng Nghaerfyrddin ar 3 Tachwedd 1456, cyn geni ei fab.[[cite:g31-dwb-henry7,g20-dwb-edmund]]",
-        "|| Ganed | Castell Penfro, 28 Ionawr 1457",
-        "|| Tad | Edmwnd Tudur, mab Owain Tudur",
-        "|| Fe’i galwyd | Y Mab Darogan",
-        "## Bachgen o Gymro ym Mhenfro",
-        "Roedd ei ewythr Siasbar, iarll Penfro, wedi gwneud Penfro’n gartref wedi marw Edmwnd, a chymerodd ofal magu’r bachgen. Yn ddiweddarach bu Harri’n byw ar aelwyd Wiliam Herbert yn Rhaglan.[[cite:gl-jasper-dwb,g31-dwb-henry7,g20-cadw-pembroke,gl-raglan-cadw]]",
-        "!! person-harri-tudur",
-        "## Y Mab Darogan",
-        "Deuai Harri o Duduriaid Môn, a thrwy ei daid Owain Tudur o hen deuluoedd brenhinol Cymru, ac ni anghofiodd y Cymry hynny. Pan enillodd y goron, teimlid fod Cymru wedi adennill ei hen annibyniaeth, fel y proffwydodd y beirdd.[[cite:g31-dwb-henry7]]",
-        "Wrth orymdeithio drwy Gymru i Bosworth yn 1485 chwifiodd ddraig goch Cadwaladr, ac wedi’r fuddugoliaeth cyflwynodd hi yn eglwys Sant Paul yn Llundain. Galwodd fab iddo yn Arthur.[[cite:g15-bbc-flagwar,g15-visitwales-dragon,g31-dwb-henry7]]",
-    ],
-    refs=[GRIFFITHS_TUDOR, GLANMOR, DWB],
-)
-
 LONG["The siege of Harlech"] = dict(
     top="shore",
     figs={

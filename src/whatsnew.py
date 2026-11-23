@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Pembroke and Chepstow castles, in full", "Cestyll Penfro a Chas-gwent, yn llawn",
+     "Nine more ten-minute pages: Pembroke, with its siege of 1096, the birth of Harri Tudur in 1457, Jasper Tudor, John Poyer and the siege of 1648; and Chepstow, the first stone castle in Wales, told from the side of the kingdom of Gwent, with the Normans’ coming in 1067 and the siege of 1648.",
+     "Naw tudalen deng munud arall: Penfro, gyda’i gwarchae yn 1096, geni Harri Tudur yn 1457, Siasbar Tudur, John Poyer a gwarchae 1648; a Chas-gwent, y castell carreg cyntaf yng Nghymru, wedi’i adrodd o ochr teyrnas Gwent, gyda dyfodiad y Normaniaid yn 1067 a gwarchae 1648.",
+     "place-penfro.html"),
     ("2026-11-23", "Introductions for four great old texts", "Cyflwyniadau i bedwar hen destun mawr",
      "Four of the old texts people find on Google now open with an introduction of their own, in English and Welsh, before the words themselves: the Dialogue of Arthur and the Eagle; the Book of Iorwerth, the law of Gwynedd; the Juvencus manuscript with the oldest written Welsh verse; and the Physicians of Myddfai.",
      "Mae pedwar o’r hen destunau y mae pobl yn eu cael ar Google bellach yn agor gyda chyflwyniad eu hunain, yn Saesneg a Chymraeg, cyn y geiriau eu hunain: Ymddiddan Arthur a’r Eryr; Llyfr Iorwerth, cyfraith Gwynedd; llawysgrif Juvencus gyda’r pennill Cymraeg ysgrifenedig hynaf; a Meddygon Myddfai.",

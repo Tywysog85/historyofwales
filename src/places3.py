@@ -1652,7 +1652,7 @@ PEOPLE.update({
  "rhuddlan": ["gruffudd-ap-llywelyn"],
  "caerffili": ["llywelyn-ap-gruffudd", "llywelyn-bren"],
  "rhaglan": ["william-herbert", "guto-r-glyn"],
- "penfro": ["harri-tudur", "jasper-tudor"],
+ "penfro": ["harri-tudur", "jasper-tudor", "john-poyer"],
  "penmynydd": ["owain-tudur", "harri-tudur", "rhys-ap-tudur", "gwilym-ap-tudur"],
  "tymawrwybrnant": ["william-morgan"],
  "tretower": ["roger-vaughan"],
