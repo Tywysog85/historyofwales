@@ -171,3 +171,7 @@ try:
 except ModuleNotFoundError as _err:
     if _err.name != "trail_more_3min":
         raise
+
+# Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py, added after the text above
+import five as _five  # noqa: E402
+_five.merge(ADD, "trail")

@@ -107,6 +107,14 @@ for _m in GROWN:
             raise SystemExit(f"src/{_m.__name__}: source key '{_k}' is used twice")
         CITES[_k] = _v
 
+# Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py: added now for people written up above, in grow() for the rest
+import five as _five  # noqa: E402
+_FIVE_DONE = set()
+for _k, _v in _five.adds("person").items():
+    if _k in LONG:
+        LONG[_k] = dict(LONG[_k], en=list(LONG[_k]["en"]) + list(_v["en"]), cy=list(LONG[_k]["cy"]) + list(_v["cy"]))
+        _FIVE_DONE.add(_k)
+
 
 def grow(short):
     """Write up each person in a person_grow file: their short text (short(id) -> (en, cy)) followed by the new text."""
@@ -118,6 +126,12 @@ def grow(short):
             if not base:
                 raise SystemExit(f"src/{_m.__name__}: '{k}' has no short text in src/long.py or data.py")
             LONG[k] = dict(en=list(base[0]) + list(v["en"]), cy=list(base[1]) + list(v["cy"]), figs=v.get("figs") or {})
+    for k, v in _five.adds("person").items():  # five-minute top-ups for the people written up just above
+        if k not in _FIVE_DONE:
+            if k not in LONG:
+                raise SystemExit(f"src/five_*.py: person '{k}' has no write-up to add to")
+            LONG[k] = dict(LONG[k], en=list(LONG[k]["en"]) + list(v["en"]), cy=list(LONG[k]["cy"]) + list(v["cy"]))
+            _FIVE_DONE.add(k)
 
 
 def check(people):
