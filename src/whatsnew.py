@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Myrddin’s apple trees and six more Black Book poems, each on its own page", "Afallennau Myrddin a chwe cherdd arall o’r Llyfr Du, pob un ar ei thudalen ei hun",
+     "Seven poems of the Black Book of Carmarthen now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: the Apple Trees, the Birch Trees and the Oianau of Myrddin, the dialogue of Myrddin and Taliesin, the Tenby poem, Geraint son of Erbin at Llongborth, and Llym awel.",
+     "Mae gan saith o gerddi Llyfr Du Caerfyrddin dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: Afallennau, Bedwenni ac Oianau Myrddin, ymddiddan Myrddin a Thaliesin, cerdd Dinbych, Geraint fab Erbin yn Llongborth, a Llym awel.",
+     "text-yr-afallennau.html"),
     ("2026-11-23", "Preiddeu Annwfn, Cad Goddau and fourteen more Taliesin poems, each on its own page", "Preiddeu Annwfn, Cad Goddau a phedair ar ddeg yn rhagor o gerddi Taliesin, pob un ar ei dudalen ei hun",
      "The great poems of the Book of Taliesin now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: Arthur’s voyage in Preiddeu Annwfn, the battle of the trees, Armes Prydein, Taliesin’s first greeting, the chairs of Teyrnon and Ceridwen, the praise of Tenby, the song for Cynan Garwyn, and the death-songs of Cunedda, Uthr Bendragon and Dylan son of the Wave.",
      "Mae gan gerddi mawr Llyfr Taliesin dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: mordaith Arthur ym Mhreiddeu Annwfn, Cad Goddau, Armes Prydein, Prif Gyfarch Taliesin, cadeiriau Teyrnon a Cheridwen, Edmyg Dinbych, y gân i Gynan Garwyn, a marwnadau Cunedda, Uthr Bendragon a Dylan Eil Ton.",
