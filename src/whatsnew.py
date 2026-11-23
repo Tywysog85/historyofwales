@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "The Welsh at Monte Cassino, 1944", "Y Cymry yn Monte Cassino, 1944",
+     "A new long read on the soldiers of Wales in the four battles for Monte Cassino: the 3rd Welsh Guards in the snow on Monte Cerasola, in the ruins of the town and on Monte Piccolo, Theo Davies on Castle Hill, Welsh on the wireless, and the graves and memorials that keep their names.",
+     "Darlleniad hir newydd am filwyr Cymru ym mhedair brwydr Monte Cassino: 3ydd Bataliwn y Gwarchodlu Cymreig yn yr eira ar Monte Cerasola, yn adfeilion y dref ac ar Monte Piccolo, Theo Davies ar Fryn y Castell, Cymraeg ar y radio, a’r beddau a’r cofebion sy’n cadw eu henwau.",
+     "story-welsh-at-cassino.html"),
     ("2026-11-23", "The poetry of the Myvyrian Archaiology in full, in the library", "Barddoniaeth y Myvyrian Archaiology yn gyfan, yn y llyfrgell",
      "The Myvyrian Archaiology of Wales, the great treasury of the old literature of Wales printed by Owain Myfyr, Iolo Morganwg and William Owen Pughe in 1801, is now in the library: all its poetry, in twenty parts, from the Gododin of Aneirin and the songs of Taliesin to the Poets of the Princes and the poets of the 1300s, in its own Welsh.",
      "Mae’r Myvyrian Archaiology of Wales, trysorfa fawr hen lenyddiaeth Cymru a argraffwyd gan Owain Myfyr, Iolo Morganwg a William Owen Pughe yn 1801, yn y llyfrgell bellach: ei barddoniaeth i gyd, mewn ugain rhan, o Gododdin Aneirin a chaneuon Taliesin hyd Feirdd y Tywysogion a beirdd y 1300au, yn ei Chymraeg ei hun.",
