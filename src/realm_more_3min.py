@@ -156,22 +156,6 @@ ADD["rhos"] = dict(en=[
     "Yn yr unfed ganrif ar ddeg tiroedd Hywel ab Ithel oedd Rhos a Rhufoniog, nes i Robert o Ruddlan eu cipio a chodi castell yn Negannwy ar safle’r hen gaer Frythonig. Eto yno y syrthiodd Robert i’r Cymry. Ar 3 Gorffennaf, medd J. E. Lloyd, glaniodd tair llong Gymreig islaw’r Gogarth, a phan aeth Robert i lawr y llwybr serth i gwrdd â’u criwiau, gydag un marchog a heb arfwisg, fe’i trawyd i lawr ar y traeth, a hwyliodd y llongau adref tua’r gorllewin. Degannwy oedd prif gaer yr ardal nes i Edward I godi Conwy dros yr afon.[[cite:r3a-lloyd2-degannwy,r3a-lloyd1-rhos]]",
 ])
 
-ADD["ergyng"] = dict(en=[
-    "## Kings in the charters",
-    "The Book of Llandaf is the chief record of Ergyng’s kings. Its charters name Erb as king of Gwent and Ergyng, and as the giver of Cil Hal to Dubricius, Saint Dyfrig. His son Peibio had sons named Cynfyn, Cinust and Gwyddci, and the Life of Dubricius tells that Peibio made his grandson heir to Madle and to the whole island called Ynys Efrddyl, after the child’s mother.[[cite:r3a-wcd-erb-peibio]]",
-    "Cynfyn ap Peibio appears as king in a grant of land to bishop Aeddan, a disciple of Dubricius, and in a charter of bishop Elwystl, and the historian Wendy Davies dates his reign to about 595 to 605. He was the father of Gwrgan, king of Ergyng, whom two Llandaf charters call Gurcantus Magnus, Gwrgan the Great, grandfather of Athrwys ap Meurig.[[cite:r3a-wcd-cynfyn-gwrgan]]",
-    "## Saints and borders",
-    "Offa’s Dyke stops short of Ergyng: for reasons that can only be guessed, Offa set no barrier between himself and the men of Ewias and Ergyng. The Welsh saints were honoured throughout the district. Saint David had a great church at Much Dewchurch, Kenderchurch was the lann cinitir of the Book of Llandaf, and Dyfrig’s group of churches held the loyalty of the people along the winding banks of the Wye.[[cite:r3a-lloyd1-erging]]",
-    "In 915 a Viking fleet from Brittany sailed into the Severn, swept across Gwent and Glywysing and reached as far as Ergyng, where, not many miles from Hereford, they took Bishop Cyfeiliog of Llandaf captive. King Edward paid a ransom of forty pounds for his release, and the Vikings at last withdrew by way of Dyfed to Ireland. There is fairly good evidence that the early bishops of Llandaf held authority in Ergyng.[[cite:r3a-lloyd1-915]]",
-], cy=[
-    "## Brenhinoedd yn y siarteri",
-    "Llyfr Llandaf yw prif gofnod brenhinoedd Ergyng. Mae ei siarteri’n enwi Erb yn frenin Gwent ac Ergyng, ac yn rhoddwr Cil Hal i Ddyfrig Sant. Roedd gan ei fab Peibio feibion o’r enw Cynfyn, Cinust a Gwyddci, a dywed Buchedd Dyfrig i Beibio wneud ei ŵyr yn etifedd Madle a’r holl ynys a elwir Ynys Efrddyl, ar ôl mam y plentyn.[[cite:r3a-wcd-erb-peibio]]",
-    "Mae Cynfyn ap Peibio yn frenin mewn rhodd o dir i’r esgob Aeddan, disgybl i Ddyfrig, ac mewn siarter yr esgob Elwystl, ac mae’r hanesydd Wendy Davies yn dyddio ei deyrnasiad i tua 595 i 605. Ef oedd tad Gwrgan, brenin Ergyng, a elwir mewn dwy o siarteri Llandaf yn Gurcantus Magnus, Gwrgan Fawr, taid Athrwys ap Meurig.[[cite:r3a-wcd-cynfyn-gwrgan]]",
-    "## Seintiau a ffiniau",
-    "Mae Clawdd Offa yn dod i ben cyn cyrraedd Ergyng: am resymau na ellir ond eu dyfalu, ni chododd Offa rwystr rhyngddo a gwŷr Ewias ac Ergyng. Perchid y seintiau Cymreig drwy’r fro. Roedd gan Ddewi Sant eglwys fawr yn Much Dewchurch, Kenderchurch oedd lann cinitir Llyfr Llandaf, a chadwai cylch eglwysi Dyfrig deyrngarwch y bobl ar hyd glannau troellog Gwy.[[cite:r3a-lloyd1-erging]]",
-    "Yn 915 hwyliodd llynges o Lychlynwyr o Lydaw i’r Hafren, ysgubo drwy Went a Glywysing a chyrraedd hyd Ergyng, lle, ychydig filltiroedd o Henffordd, y cymerwyd yr Esgob Cyfeiliog o Landaf yn gaeth. Talodd y Brenin Edward bridwerth o ddeugain punt i’w ryddhau, ac o’r diwedd aeth y Llychlynwyr ymaith drwy Ddyfed i Iwerddon. Mae tystiolaeth go dda fod esgobion cynnar Llandaf yn dal awdurdod yn Ergyng.[[cite:r3a-lloyd1-915]]",
-])
-
 ADD["meirionnydd"] = dict(en=[
     "## Meirion’s portion",
     "The Harleian genealogies tell that Tybion, Cunedda’s eldest son, died in Manaw Gododdin and did not come south with his father and brothers, and that his son Meirion divided the lands among his uncles. The old tract called Hanesyn Hen puts it plainly: Meirion shared out the lands, and the cantref called after his name, Meirionnydd, came to him as his own portion.[[cite:r3a-wcd-meirion]]",
