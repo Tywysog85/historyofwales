@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Madog: the poets, Humphrey Llwyd and John Dee", "Madog: y beirdd, Humphrey Llwyd a John Dee",
+     "The story of Prince Madog’s voyage now has Maredudd ap Rhys’s own four lines of the 1400s, ‘Madog wych, mwyedig wedd’, the lost Madoc of the Flemish poet Willem, Humphrey Llwyd’s Cronica Walliae of 1559, and John Dee taking his rolls to the queen at Richmond in October 1580.",
+     "Mae stori mordaith y Tywysog Madog bellach yn cynnwys pedair llinell Maredudd ap Rhys ei hun o’r 1400au, ‘Madog wych, mwyedig wedd’, Madoc coll y bardd Ffleminaidd Willem, Cronica Walliae Humphrey Llwyd yn 1559, a John Dee yn mynd â’i roliau at y frenhines yn Richmond ym mis Hydref 1580.",
+     "story-madog.html#what-the-old-poets-said"),
     ("2026-11-23", "The Welsh Tract in Pennsylvania, in full", "Y Tir Cymreig ym Mhennsylvania, yn llawn",
      "The Welsh Tract is now a ten-minute read: the Quakers of Meirionnydd and Maldwyn who held to their faith through prison, the voyage of the Lyon in 1682 and Dr Edward Jones’s letter home to Bala, Thomas Lloyd of Dolobran governing Pennsylvania, the fight for a Welsh Barony, Rowland Ellis of Bryn Mawr, Ellis Pugh’s Annerch i’r Cymru of 1721, the first Welsh book printed in America, and the Welsh names still on the map.",
      "Mae’r Tir Cymreig bellach yn ddarlleniad deng munud: Crynwyr Meirionnydd a Maldwyn a ddaliodd at eu ffydd drwy garchar, mordaith y Lyon yn 1682 a llythyr Dr Edward Jones adref i’r Bala, Thomas Lloyd o Ddolobran yn llywodraethu Pennsylvania, yr ymdrech dros Farwniaeth Gymreig, Rowland Ellis o Fryn Mawr, Annerch i’r Cymru Ellis Pugh yn 1721, y llyfr Cymraeg cyntaf a argraffwyd yn America, a’r enwau Cymraeg sydd ar y map o hyd.",
