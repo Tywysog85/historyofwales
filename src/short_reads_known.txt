@@ -40,7 +40,6 @@ battles/cefn-digoll
 battles/cefn-rhestr-the-earls-turn-back
 battles/cefnllys-taken
 battles/ceri
-battles/cetill
 battles/chester
 battles/cilcennin-the-night-attack
 battles/cilgerran-held-twice
@@ -157,7 +156,6 @@ battles/mount-carno
 battles/mynydd-carn
 battles/mynydd-hyddgen
 battles/namur
-battles/narberth-and-wiston
 battles/nevern-castle-taken
 battles/newport-castle-broken
 battles/offas-raids
@@ -185,7 +183,6 @@ battles/shrewsbury-1403
 battles/slaughter-in-gwent
 battles/st-davids-burned
 battles/st-davids-raided-by-the-english
-battles/stalling-down-bryn-owain
 battles/strathcarron
 battles/strathclyde-laid-waste
 battles/suvla-bay-gallipoli
@@ -247,12 +244,9 @@ battles/ystrad-peithyll
 books/annales
 books/bardd-cwsc
 books/basingwerk
-books/bible
 books/black
 books/boston
-books/brut-tywysogion
 books/classbook
-books/computus
 books/cwta-cyfarwydd
 books/de-trinitate
 books/drych
@@ -261,7 +255,6 @@ books/historia
 books/jesus-20
 books/laws
 books/lewys-glyn-cothi
-books/llanbeblig
 books/llandaf
 books/llandeilo
 books/llanstephan-1
@@ -300,7 +293,6 @@ events/another-grand-slam
 events/armes-prydein
 events/art-in-kendricks-cave
 events/asser-writes-alfreds-life
-events/back-at-the-world-cup
 events/barclodiad-y-gawres
 events/barry-docks-open
 events/barti-ddu
@@ -327,7 +319,6 @@ events/canwyll-y-cymry
 events/caradog-fights-the-invasion
 events/caratacus-speaks-in-rome
 events/caratacuss-last-stand
-events/cardiff-becomes-a-city
 events/cardiffs-first-dock
 events/castell-henllys
 events/charts-of-the-welsh-coast
@@ -499,7 +490,6 @@ events/the-bretons-at-the-gorsedd
 events/the-caergwrle-bowl
 events/the-caerwys-eisteddfod
 events/the-carmarthen-eisteddfod
-events/the-church-in-wales
 events/the-circulating-schools
 events/the-clearing-of-epynt
 events/the-coal-exchange-opens
@@ -535,7 +525,6 @@ events/the-first-old-age-pensions
 events/the-first-welsh-book
 events/the-first-welsh-dictionary
 events/the-first-welsh-earl
-events/the-first-welsh-medium-secondary-school
 events/the-fort-of-segontium
 events/the-four-branches-are-written
 events/the-free-wales-army-at-llyn-celyn
@@ -560,7 +549,6 @@ events/the-language-petition
 events/the-last-invasion-of-britain
 events/the-letters-come-to-epynt
 events/the-life-of-saint-david
-events/the-llanelli-riots
 events/the-llanidloes-rising
 events/the-lord-rhys-dies
 events/the-mabinogion-in-english
@@ -613,7 +601,6 @@ events/the-university-of-wales
 events/the-victory-at-badon
 events/the-vikings-driven-from-mon
 events/the-visions-of-the-sleeping-bard
-events/the-wales-coast-path
 events/the-wales-millennium-centre
 events/the-war-of-1282-begins
 events/the-welsh-bible
@@ -660,12 +647,9 @@ events/y-beibl-bach
 events/yale
 events/yes-to-devolution
 kings/brycheiniog
-kings/ceredigion
-kings/elfed
 kings/glywysing
 kings/gwent
 kings/powys
-kings/rheged
 kings/rhos
 kings/ystrad-clud
 legends/cadair
@@ -674,10 +658,8 @@ legends/dwynwen
 legends/gwenffrewi
 legends/lludd
 legends/llynyfan
-legends/macsen
 legends/melangell
 legends/owain
-legends/taliesin
 legends/twm
 legends/tylwyth
 mabinogion/geraint
@@ -764,7 +746,6 @@ people/ceredig-ap-gwallog
 people/ceri-richards
 people/ceridwen
 people/cewydd
-people/charlotte-church
 people/christmas-evans
 people/cigfa
 people/ciwa
@@ -821,7 +802,6 @@ people/deifer
 people/deiniol
 people/dennis-coslett
 people/derfel
-people/desmond-llewelyn
 people/dic-aberdaron
 people/doged
 people/dogfael
@@ -866,7 +846,6 @@ people/elizabeth-andrews
 people/elizabeth-phillips-hughes
 people/elli
 people/ellis-wynne
-people/eluned-morgan
 people/emlyn-williams
 people/emrys-ap-iwan
 people/emrys-wledig
@@ -888,7 +867,6 @@ people/george-douglas-pennant
 people/george-herbert
 people/geraint-evans
 people/geraint-fab-erbin
-people/geraint-thomas
 people/gilfaethwy
 people/gillian-clarke
 people/glewlwyd
@@ -1071,12 +1049,10 @@ people/meilyr-brydydd
 people/melangell
 people/menw
 people/mered
-people/mererid-hopwood
 people/merfyn-frych
 people/meugan
 people/meurig-ap-tewdrig
 people/michael-moritz
-people/michael-sheen
 people/mike-peters
 people/mor
 people/mordaf-hael
@@ -1170,7 +1146,6 @@ people/sarah-siddons
 people/seiriol
 people/selyf
 people/shane-williams
-people/shirley-bassey
 people/sian-phillips
 people/simon-weston
 people/sion-dafydd-rhys
@@ -1254,7 +1229,6 @@ places/barclodiad
 places/basingwerk
 places/bigpit
 places/blaenavon
-places/botanic
 places/caerdrewyn
 places/caergybi
 places/caerytwr
@@ -1295,7 +1269,6 @@ places/llandaf
 places/llanddewibrefi
 places/llanddowror
 places/llanelwy
-places/llanfairpwll
 places/llangeitho
 places/llanmelin
 places/llanthony
@@ -1314,7 +1287,6 @@ places/moridunum
 places/nanhyfer
 places/neathabbey
 places/newtown-textile-museum
-places/offasdyke
 places/pantycelyn
 places/parclebreos
 places/parys
@@ -1887,7 +1859,6 @@ towns/myddfai
 towns/mynachlog-ddu
 towns/narberth
 towns/neath
-towns/nefyn
 towns/nelson
 towns/nevern
 towns/new-quay
@@ -1931,7 +1902,6 @@ towns/shotton
 towns/six-bells
 towns/st-davids
 towns/st-dogmaels
-towns/st-fagans
 towns/swansea
 towns/talgarth
 towns/talysarn
