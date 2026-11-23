@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Thirty more pages made fuller", "Deg ar hugain yn rhagor o dudalennau yn llawnach",
+     "Five-minute reads or more, in English and Welsh: Mountain Ash, St Clears, St Donats, Rhyl, St Asaph and Llanfihangel Crucorney; Cynfelyn and Tom Parry Jones; the songs of Heledd, the Ricemarch Psalter, Peniarth 16 and the Black Book of Chirk; Blodeuwedd; Rhwng Gwy a Hafren and the saints of Ceredigion; the saints and sport trails; St Fagans, Gerald’s journey, the escape from Tenby, Nest’s sons in Ireland, Dafydd and Llywelyn as princes of Wales, Caerleon, the Abbey Works, Pembroke Dock, the Menai Bridge, Rebecca at Newport, John Jenkins and free prescriptions.",
+     "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: Aberpennar, Sanclêr, Sain Dunwyd, y Rhyl, Llanelwy a Llanfihangel Crucornau; Cynfelyn a Tom Parry Jones; canu Heledd, Sallwyr Rhygyfarch, Peniarth 16 a Llyfr Du’r Waun; Blodeuwedd; Rhwng Gwy a Hafren a seintiau Ceredigion; llwybrau’r seintiau a’r chwaraeon; Sain Ffagan, taith Gerallt, y ddihangfa o Ddinbych-y-pysgod, meibion Nest yn Iwerddon, Dafydd a Llywelyn yn dywysogion Cymru, Caerllion, Gwaith yr Abaty, Doc Penfro, Pont y Borth, Rebeca yng Nghasnewydd, John Jenkins a phresgripsiynau am ddim.",
+     "legend-blodeuwedd.html"),
     ("2026-11-23", "Harlech Castle in 3D, my own reconstruction", "Castell Harlech mewn 3D, fy ailgread fy hun",
      "I have built Harlech in 3D as it stood in about 1325: the great gatehouse, the inner ward, the outer wall round the rock and the steps down to the Water Gate on the sea. Walk round it on the Harlech page, or find it under Map with the princes’ courts in 3D.",
      "Rwyf wedi adeiladu Harlech mewn 3D fel yr oedd tua 1325: y porthdy mawr, y ward fewnol, y mur allanol o amgylch y graig a’r grisiau i lawr at Borth y Dŵr ar y môr. Crwydrwch o’i amgylch ar dudalen Harlech, neu dewch o hyd iddo dan Map gyda llysoedd y tywysogion mewn 3D.",
