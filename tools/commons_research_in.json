@@ -1,18 +1,13 @@
 {
  "branch": "claude/project-thread-3kc0l6",
- "out": "_research/fivepeople",
- "per_search": 8,
+ "out": "_research/fivepeople2",
+ "per_search": 6,
  "categories": [
   "Category:Temple of Peace, Cardiff",
-  "Category:Gregynog Hall",
-  "Category:Tŷ Mawr Wybrnant",
-  "Category:Sohra",
-  "Category:Khasi people",
-  "Category:Llanrhaeadr-ym-Mochnant",
-  "Category:William Morgan Bible",
   "Category:Lavernock Point",
   "Category:Bedlinog",
-  "Category:Llandinam"
+  "Category:Cherrapunji",
+  "Category:Plas Dinam"
  ],
  "searches": [
   "Thomas Jones missionary Khasi filetype:bitmap",
@@ -37,7 +32,14 @@
   "Bible translators memorial St Asaph filetype:bitmap",
   "William Morgan Bible 1588 filetype:bitmap",
   "Llanrhaeadr-ym-Mochnant church filetype:bitmap",
-  "Penmachno church filetype:bitmap"
+  "Penmachno church filetype:bitmap",
+  "Thomas Jones Khasi missionary memorial filetype:bitmap",
+  "Nongsawlia church filetype:bitmap",
+  "Mawsmai Sohra filetype:bitmap",
+  "David Davies Llandinam 1880 portrait filetype:bitmap",
+  "Gwilym Davies Urdd filetype:bitmap",
+  "Hugh Owen Building Aberystwyth filetype:bitmap",
+  "Swansea City Vetch Field filetype:bitmap"
  ],
- "max": 300
+ "max": 250
 }
