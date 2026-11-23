@@ -453,3 +453,10 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - `curl -sL https://archive.org/download/<id>/<id>_djvu.txt` worked straight from the cloud (Glenn's Merion in the Welsh Tract, 1896); grep the joined text for dates, letters and council records, and cite the book with a note saying exactly what it shows.
 - To make a page read like a book, rewrite `LONG[title]` whole in `event_long_<age>.py` and delete its `ADD[title]` top-up in `event_more_<age>.py` (keep the CITES). A `!! key` repeating the `top=` picture is skipped, so don't use it.
 - New cites for one page can sit in their own `src/proper_<prefix>.py` (`cites.py` loads every `proper_*.py`): here `proper_wt.py`, prefix wt-.
+
+### Third-review fixes: progress labels, Cite, per-language structured data (23 November 2026)
+- Reading progress: site.js keeps `hc-read` (address -> % read, both languages) on pages with `.prose`; cards get a `.rp` label (Visited / Continue · n% / Finished) inside `.txt`, never on top; a "Carry on reading" button sits above the contents. Badge pop-ups wait for the end of a long text; `hc-quiet` (× on a pop-up, or the journey page) turns them off.
+- Cite this page: `cite_box()` in src/about.py, on `og_type="article"` pages; site.js fills in the address, the h1 and today's date.
+- Structured data: `_ld_lang()` in src/welshpages.py sets inLanguage en-GB / cy and the Welsh headline and description on Welsh pages.
+- Search: results inside a bigger page carry `w` (that page's name), shown instead of "Page" (search_index in build.py).
+- The top bar's "Search" word shows from 470px (from 420px it pushed the page sideways).

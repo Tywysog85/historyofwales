@@ -752,7 +752,7 @@ def page(path, title, desc, main_html, era=None, og_type="article", ld=None, act
     if rk and not path.startswith("story-") and path != "wales-in-10.html":
         main_html += f'<section class="tight page-refs"><div class="wrap narrow">{refs_block(rk, rintro)}</div></section>'
     if path != "404.html":
-        main_html += AB.page_info(path, title, first)   # written by, first published, last updated, report a mistake (src/about.py)
+        main_html += AB.page_info(path, title, first, cite=og_type == "article")   # written by, first published, last updated, report a mistake (src/about.py)
     if 'class="listen ' in main_html and "listen.js" not in extra:   # a page read aloud (src/listen.py)
         extra += f'<script src="listen.js?v={_static_fp("listen.js")}" defer></script>\n'
     return f'''<!doctype html>
@@ -5630,6 +5630,16 @@ def search_index():
     # the old Welsh texts and the old books each have a page of their own (Ifan, 17 Nov 2026: so search and Browse everything find them)
     items += [dict(k="text", t=t["en"], c=t["cy"], u=f'text-{t["id"]}.html', y=[t["date"], t["dateCy"]], b=[t["sumEn"], t["sumCy"]], e=t["era"]) for t in WT.TEXTS]
     items += [dict(k="book", t=b["en"], c=b["cy"], u=f'book-{b["id"]}.html', y=[b["date"], b["dateCy"]], b=[b["en_t"], b["cy_t"]], e=b.get("era") or "medieval") for b, _g in ALL_BOOKS]
+    # Clearer results (third outside review, 20 Nov 2026): a result that is one part of a bigger page ("Saint Dyfrig" on
+    # Saints of Gwent, a castle on the castles map) names that page in its top line instead of a bare "Page" or "Place",
+    # so two results with the same title can be told apart. search.js shows w in place of the kind.
+    whole = {x["u"]: (x["t"], x["c"]) for x in items if "#" not in x["u"]}
+    whole["castles.html"] = ("On the castles map", "Ar fap y cestyll")
+    for x in items:
+        if "#" in x["u"] and x["k"] in ("page", "place"):
+            w = whole.get(x["u"].split("#")[0])
+            if w and w[0] != x["t"]:
+                x["w"] = list(w)
     return items
 
 
@@ -5811,9 +5821,19 @@ def castles_page():
     intro_en = ["Wales is often called the castle capital of the world. More than six hundred castles were raised here in the Middle Ages, more for its size than in any other country in Europe.",
                 "Some were built to conquer Wales. Many were built by the Welsh to defend it: the princes of Gwynedd, Powys and Deheubarth raised stone castles in their own style, with D-shaped and round towers, on crags that guard the passes into their lands.",
                 "This map shows every castle site I could find in the records, from the great fortresses of Edward I to grassy mounds in a field. Tap a dot to see who built it."]
+    try:   # the historic sites map counts only scheduled castles, so its number is smaller (third outside review, 20 Nov 2026)
+        n_sched = sum(1 for r in RP.site_rows() if r["cat"] == "castles")
+    except Exception:
+        n_sched = 0
+    if n_sched:
+        intro_en.append(f"Why the historic sites map has fewer: it shows only scheduled monuments, the sites the law protects, and {n_sched:,} of those are castles and town walls. "
+                        f"This map has {len(rows):,} castle sites, scheduled or not, including mottes and ringworks in fields and castles that are still lived in.")
     intro_cy = ["Gelwir Cymru’n aml yn brifddinas cestyll y byd. Codwyd mwy na chwe chant o gestyll yma yn yr Oesoedd Canol, mwy am ei maint nag mewn unrhyw wlad arall yn Ewrop.",
                 "Codwyd rhai i goncro Cymru. Codwyd llawer gan y Cymry i’w hamddiffyn: cododd tywysogion Gwynedd, Powys a Deheubarth gestyll carreg yn eu dull eu hunain, gyda thyrau siâp D a thyrau crwn, ar greigiau sy’n gwarchod y bylchau i mewn i’w tiroedd.",
                 "Mae’r map hwn yn dangos pob safle castell y gallwn ei ganfod yn y cofnodion, o gaerau mawr Edward I i dwmpathau glaswelltog mewn cae. Tapiwch ddot i weld pwy a’i cododd."]
+    if n_sched:
+        intro_cy.append(f"Pam mae gan fap y safleoedd hanesyddol lai: dim ond henebion cofrestredig a ddangosir yno, y safleoedd a warchodir gan y gyfraith, ac mae {n_sched:,} o’r rheini’n gestyll ac yn furiau trefi. "
+                        f"Mae gan y map hwn {len(rows):,} o safleoedd cestyll, wedi’u cofrestru neu beidio, gan gynnwys mwntiau a chylchfuriau mewn caeau a chestyll y mae pobl yn byw ynddynt o hyd.")
     note = bi("Castle sites come from Wikidata, which draws on the Cadw and Coflein records of Wales (free CC0 data). Builders and stories are written for this site. Some early dates are approximate. Photographs are from Wikimedia Commons; each is credited beside it. Relief from open elevation data (Mapzen Terrarium).",
               "Daw’r safleoedd cestyll o Wikidata, sy’n tynnu ar gofnodion Cadw a Coflein (data rhydd CC0). Ysgrifennwyd yr adeiladwyr a’r straeon ar gyfer y wefan hon. Mae rhai dyddiadau cynnar yn fras. Daw’r ffotograffau o Wikimedia Commons; mae cydnabyddiaeth wrth bob un. Tirwedd o ddata uchder agored (Mapzen Terrarium).")
     main = (hero("medieval", f'<a href="index.html">{SITE}</a>', "castle", f"{n_all} castle sites", f"{n_all} o safleoedd cestyll", "The castles of Wales", "Cestyll Cymru",

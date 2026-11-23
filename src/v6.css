@@ -1229,10 +1229,11 @@ a:hover > .card-ban img, .wl-card:hover > .card-ban img { transform: scale(1.04)
 }
 
 /* ---------- Search you can't miss (Ifan, 17 Nov 2026) ----------
+   Its word shows from 470px: from 420px the bar was 16–30px wider than a phone and the page slid sideways (third outside review).
    The top bar button says "Search" wherever there is room, and the home, Timeline, People and Map pages have a big
    search box (search_field() in build.py). Both open the site search in src/static/search.js. */
 .search-btn .sb-l { display: none; font-size: .88rem; font-weight: 500 }
-@media (min-width: 420px) and (max-width: 1119px), (min-width: 1300px) {
+@media (min-width: 470px) and (max-width: 1119px), (min-width: 1300px) {
   .search-btn { width: auto; display: inline-flex; align-items: center; gap: .45rem; padding: 0 .95rem 0 .8rem }
   .search-btn .sb-l { display: inline }
 }
@@ -1411,3 +1412,23 @@ section > .wrap > .l-jump + h2:not([class]) { margin-top: clamp(2rem, 5vw, 3rem)
 .hero .sub p.intro { font-size: 1.12rem; line-height: 1.5 }
 @media (min-width: 1100px) { .hero .wrap { padding-top: .9rem } .hero .sub p.intro { font-size: 1.2rem } }
 @media (max-width: 640px) { .hero .sub p.intro { font-size: 1rem; line-height: 1.48 } }
+
+/* reading progress labels, the carry-on button, quiet pop-ups (third outside review, 20 Nov 2026; site.js) */
+.rp { display: table; justify-self: start; align-self: start; width: max-content; max-width: 100%; margin-top: .55rem; padding: .18rem .6rem; border-radius: 999px; font: 600 .68rem var(--f-mono); letter-spacing: .05em; text-transform: uppercase; border: 1px solid var(--line); color: var(--muted); background: transparent; position: static }
+.rp-cont { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 55%, var(--line)) }
+.rp-fin { color: var(--e-modern); border-color: color-mix(in srgb, var(--e-modern) 55%, var(--line)) }
+.rp-fin::before { content: "✓ " }
+.s-card .rp, .l-card .rp { margin: .7rem 0 0 }
+.resume { display: flex; align-items: center; gap: .5rem; width: 100%; margin: 0 0 1.4rem; padding: .75rem 1rem; min-height: 44px; border-radius: 14px; border: 1px solid color-mix(in srgb, var(--gold) 55%, var(--line)); background: var(--card); color: var(--ink); font: 600 .95rem var(--f-body, inherit); text-align: left; cursor: pointer }
+.resume small { margin-left: auto; font: 500 .75rem var(--f-mono); color: var(--muted) }
+.resume:hover { border-color: var(--gold) }
+.toast { pointer-events: auto }
+.toast-x { flex: none; margin-left: .2rem; width: 2rem; height: 2rem; border-radius: 50%; border: 0; background: transparent; color: inherit; font-size: 1.2rem; line-height: 1; cursor: pointer; opacity: .7 }
+.toast-x:hover, .toast-x:focus-visible { opacity: 1; background: rgba(0,0,0,.12) }
+.journey-chip.has-new .jc-ring::after { content: ""; position: absolute; top: 0; right: 0; width: .6rem; height: .6rem; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 2px var(--night) }
+@media print { .resume, .rp { display: none !important } }
+.pi-cite { margin-top: 1rem }
+.pi-cite summary { cursor: pointer; display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; color: var(--ink) }
+.pi-cite .ct-box { display: flex; flex-wrap: wrap; gap: .8rem; align-items: flex-start; margin-top: .4rem; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: 14px; background: var(--card) }
+.pi-cite .ct-txt { flex: 1 1 18rem; min-width: 0; margin: 0; font-size: .95rem; line-height: 1.55; overflow-wrap: anywhere; user-select: all }
+@media print { .pi-cite { display: none } }

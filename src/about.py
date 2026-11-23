@@ -151,8 +151,23 @@ def report_href(path="", title=""):
     return "about.html#corrections"
 
 
-def page_info(path, title, first=None):
-    """The author, dates and 'Spotted a mistake?' strip at the foot of a page. first: ISO date first published, or None."""
+def cite_box(path, title):
+    """'Cite this page' (third outside review, 20 Nov 2026): a ready-made reference for a school essay or a book, with a
+    copy button. site.js puts in the page's own address, its title in the page's language and today's date."""
+    import routes
+    en, cy = author()
+    url = g["BASE_URL"].rstrip("/") + routes.url_for(path) if path.endswith(".html") else g["BASE_URL"] + path
+    t = e(title)
+    txt_en = f'{e(en)}, “<span class="ct-t">{t}</span>”, <i>History of Wales</i>, last updated {LM_EN}, <span class="ct-u">{e(url)}</span><span class="ct-a"></span>.'
+    txt_cy = f'{e(cy)}, ‘<span class="ct-t">{t}</span>’, <i>Hanes Cymru</i>, diweddarwyd {LM_CY}, <span class="ct-u">{e(url)}</span><span class="ct-a"></span>.'
+    return (f'<details class="pi-cite"><summary>{bi("Cite this page", "Dyfynnu’r dudalen hon")}</summary>'
+            f'<div class="ct-box"><p class="ct-txt"><span class="l-en" lang="en">{txt_en}</span><span class="l-cy" lang="cy">{txt_cy}</span></p>'
+            f'<button type="button" class="btn ct-copy" data-done-en="Copied" data-done-cy="Wedi copïo">{bi("Copy", "Copïo")}</button></div></details>')
+
+
+def page_info(path, title, first=None, cite=False):
+    """The author, dates and 'Spotted a mistake?' strip at the foot of a page. first: ISO date first published, or None.
+    cite: add 'Cite this page' (pages that are articles)."""
     en, cy = author()
     t = title.replace(" · History of Wales", "")
     sep = ' <span class="pi-sep" aria-hidden="true">·</span> '
@@ -163,10 +178,11 @@ def page_info(path, title, first=None):
     upd = sep + bi("Last updated", "Diweddarwyd ddiwethaf") + f' <time datetime="{LM_ISO}">{bi(LM_EN, LM_CY)}</time>'
     links = ((f'<a class="pi-report" href="{e(report_href(path, t))}" rel="nofollow">{bi("Spotted a mistake? Tell me", "Wedi gweld camgymeriad? Rhowch wybod")}</a>' if has_contact() else "")
              + f'<a href="about.html">{bi("About this site", "Am y wefan hon")}</a>')
+    citebox = cite_box(path, t) if cite and path != "about.html" else ""
     if path == "about.html":
         links = ""
     return (f'{OPEN}<section class="pinfo"><div class="wrap"><p class="pi-who">{who}{pub}{upd}</p>'
-            f'<p class="pi-links">{links}</p></div></section>{CLOSE}')
+            f'<p class="pi-links">{links}</p>{citebox}</div></section>{CLOSE}')
 
 
 def fill_dates(doc, iso):
