@@ -440,25 +440,6 @@ ADD["town-briton-ferry"] = dict(en=[
 ])
 
 # ---------------------------------------------------------------- Chepstow
-ADD["town-chepstow"] = dict(en=[
-    "## The Civil War",
-    "In the Civil War Chepstow Castle was held for the king, and Sir Nicholas Kemeys of Cefn Mabli, made a baronet in 1642, was killed defending it. Afterwards the castle became a prison: the regicide Harry Marten was kept there for twenty years. William Coxe, touring Monmouthshire in 1801, heard that Marten’s guards sometimes let him visit St Pierre, where Thomas Lewis, a loyal royalist, made him welcome all the same, and that Marten gave him his portrait in thanks.[[cite:g72-coxe-chepstow]]",
-    "## Where the long walks begin",
-    "Two of the great walking routes of Wales start here. The Wye Valley Walk follows the river for 136 miles from the uplands of mid Wales and ends in the shadow of Chepstow’s clifftop castle. Offa’s Dyke Path, opened in the summer of 1971, runs 177 miles along the border from Sedbury Cliffs near Chepstow, on the Severn, to Prestatyn on the north coast.[[cite:g11-wvw,g11-nt-offa]]",
-    "## Chepstow races",
-    "Racing at the present course began in 1926, in the grounds of the Piercefield Park estate, and a huge crowd came to the first meeting on 9 August. In 1933 Gordon Richards rode eleven winners in a row here. Since 1949 Chepstow has been the home of the Welsh Grand National, first run in 1895, now the great race of the day after Christmas.[[cite:g11-chepstow-racecourse]]",
-    "## Eddie Parris",
-    "John ‘Eddie’ Parris was born in 1911 and grew up at Pwllmeyric, by Chepstow, and played for Chepstow Town as a teenager before joining Bradford Park Avenue. In December 1931, against Ireland in Belfast, the winger became the first black footballer to play for Wales.[[cite:g11-faw-parris]]",
-], cy=[
-    "## Y Rhyfel Cartref",
-    "Yn y Rhyfel Cartref daliwyd Castell Cas-gwent dros y brenin, a lladdwyd Syr Nicholas Kemeys o Gefn Mabli, a wnaed yn farwnig yn 1642, wrth ei amddiffyn. Wedyn daeth y castell yn garchar: cadwyd y brenin-laddwr Harry Marten yno am ugain mlynedd. Clywodd William Coxe, ar ei daith trwy Sir Fynwy yn 1801, fod gwarchodwyr Marten weithiau’n gadael iddo ymweld â St Pierre, lle croesawyd ef serch hynny gan Thomas Lewis, brenhinwr ffyddlon, ac i Marten roi ei bortread iddo yn ddiolch.[[cite:g72-coxe-chepstow]]",
-    "## Lle mae’r teithiau hir yn cychwyn",
-    "Mae dau o lwybrau cerdded mawr Cymru yn cychwyn yma. Mae Llwybr Dyffryn Gwy yn dilyn yr afon am 136 milltir o ucheldir canolbarth Cymru ac yn gorffen yng nghysgod castell Cas-gwent ar ben y clogwyn. Mae Llwybr Clawdd Offa, a agorwyd yn haf 1971, yn rhedeg 177 milltir ar hyd y ffin o Glogwyni Sedbury ger Cas-gwent, ar Hafren, i Brestatyn ar arfordir y gogledd.[[cite:g11-wvw,g11-nt-offa]]",
-    "## Rasys Cas-gwent",
-    "Dechreuodd rasio ar y cwrs presennol yn 1926, ar dir stad Piercefield, a daeth tyrfa enfawr i’r cyfarfod cyntaf ar 9 Awst. Yn 1933 marchogodd Gordon Richards un ar ddeg o enillwyr yn olynol yma. Ers 1949 Cas-gwent yw cartref Grand National Cymru, a redwyd gyntaf yn 1895, sydd bellach yn ras fawr y diwrnod wedi’r Nadolig.[[cite:g11-chepstow-racecourse]]",
-    "## Eddie Parris",
-    "Ganed John ‘Eddie’ Parris yn 1911 a’i fagu ym Mhwllmeurig, ger Cas-gwent, a chwaraeodd i Chepstow Town yn ei arddegau cyn ymuno â Bradford Park Avenue. Ym mis Rhagfyr 1931, yn erbyn Iwerddon ym Melffast, daeth yr asgellwr y pêl-droediwr du cyntaf i chwarae dros Gymru.[[cite:g11-faw-parris]]",
-])
 
 # ---------------------------------------------------------------- Clydach
 CITES["t3c-pcw-llangiwg"] = dict(short=("People’s Collection Wales", "Casgliad y Werin Cymru"), t="Time Line, Llangiwg and neighbouring parishes",
@@ -1506,17 +1487,6 @@ CITES["t3c-brackla-rof"] = dict(short=("Brackla Ordnance (local history website)
           "Roedd Pen-y-bont yn dref bwysig yn yr Ail Ryfel Byd, yn gartref i Ffatri Arfau Brenhinol ROF 53, ar y tir a orchuddir bellach gan Ystad Ddiwydiannol Pen-y-bont, Ystad Ddiwydiannol Bracla a Bryn Bracla; wedi’r rhyfel, wrth i’r Rhyfel Oer ddechrau, dewiswyd Bryn Bracla yn fan y llywodraethid Cymru ohono pe deuai dinistr niwclear, a chadwodd y twneli dan y bryn y rôl honno am 30 mlynedd."),
     url="https://web.archive.org/web/20141218140824/http://www.bracklaordnance.co.uk/", lang="en")
 
-ADD["town-bridgend"] = dict(en=[
-    "## Newcastle’s gate",
-    "The finest thing at Newcastle is its gate, a late Romanesque arch built wholly of dressed stone, its round outer arch carved with roll mouldings and framing an inner arch decorated with rows of small pellets. Square towers jut from the curtain wall around the enclosure. The castle seems to have been lived in until late in the 1500s, and in 1718 Samuel Edwin of Llanmihangel Place bought it.[[cite:t3c-coflein-newcastle]]",
-    "## ROF 53 and Brackla Hill",
-    "In the Second World War Bridgend was home to the Royal Ordnance Factory ROF 53, spread across the land where the Bridgend and Brackla industrial estates stand now. When the Cold War began, the tunnels under Brackla Hill were chosen as the place from which Wales would be governed after a nuclear attack, a role they kept for thirty years.[[cite:t3c-brackla-rof]]",
-], cy=[
-    "## Porth y Castell Newydd",
-    "Y peth gorau yn y Castell Newydd yw ei borth, bwa Romanésg hwyr wedi’i godi’n gyfan gwbl o gerrig nadd, ei fwa allanol crwn wedi’i gerfio â mowldinau rholyn ac yn fframio bwa mewnol wedi’i addurno â rhesi o belenni bach. Mae tyrau sgwâr yn ymwthio o’r llenfur o amgylch y lloc. Ymddengys i bobl fyw yn y castell hyd ddiwedd y 1500au, ac yn 1718 fe’i prynwyd gan Samuel Edwin o Lanfihangel Place.[[cite:t3c-coflein-newcastle]]",
-    "## ROF 53 a Bryn Bracla",
-    "Yn yr Ail Ryfel Byd roedd Pen-y-bont yn gartref i Ffatri Arfau Brenhinol ROF 53, a ymestynnai dros y tir lle saif ystadau diwydiannol Pen-y-bont a Bracla heddiw. Pan ddechreuodd y Rhyfel Oer, dewiswyd y twneli dan Fryn Bracla yn fan y llywodraethid Cymru ohono wedi ymosodiad niwclear, rôl a gadwasant am ddeng mlynedd ar hugain.[[cite:t3c-brackla-rof]]",
-])
 
 # ---------------------------------------------------------------- Llandaff
 LLC = ("Llandaff Cathedral", "Eglwys Gadeiriol Llandaf")
@@ -1638,21 +1608,6 @@ CITES["t3c-rcto-hardie"] = dict(short=("Rhondda Cynon Taff Online", "Rhondda Cyn
           "Dadorchuddiwyd penddelw efydd o Keir Hardie yn Rock Grounds, Aberdâr, ym mlwyddyn canmlwyddiant y Blaid Lafur; rhoddodd Llywodraeth India y gwenithfaen y saif arno, i gydnabod fod Hardie yn un o hyrwyddwyr cynnar annibyniaeth India."),
     url="https://web.archive.org/web/20071202131837/http://www.rhonddacynontaffonline.co.uk/2006/12/03/keir-hardie-memorial-unveiled-in-aberdare/", lang="en")
 
-ADD["town-aberdare"] = dict(en=[
-    "## Chapels and song",
-    "The first chapel of the dissenters in the Cynon Valley was founded in 1751 at Hen Dŷ Cwrdd, the Old Meeting House, in Trecynon, and its roots reach back to about 1650. After the revival of 1859 the singing festivals at Bethania chapel and the Temperance Hall began the cymanfa ganu as an unbroken Welsh tradition, and in 1904 Evan Roberts preached at Bryn Seion, Trecynon, as his revival spread across Wales.[[cite:t3c-cvhs-chapels]]",
-    "## Co-op, park and cinema",
-    "The first Co-operative society and shop in Wales opened at Cwmbach on 8 March 1860. Aberdare Park was laid out in 1869 over about fifty acres of the old Hirwaun common, and William Haggar, the pioneer of cinema in Wales, opened his Coliseum Bioscope on the market yard in 1910.[[cite:t3c-cvhs-firsts]]",
-    "## Hardie remembered",
-    "In 2006 a bronze bust of Keir Hardie was unveiled at Rock Grounds. It stands on granite given by the Government of India, in honour of his early stand for Indian independence.[[cite:t3c-rcto-hardie]]",
-], cy=[
-    "## Capeli a chân",
-    "Sefydlwyd capel cyntaf yr anghydffurfwyr yng Nghwm Cynon yn 1751 yn Hen Dŷ Cwrdd, Trecynon, ac mae ei wreiddiau’n ymestyn yn ôl i tua 1650. Wedi diwygiad 1859 dechreuodd y gwyliau canu yng nghapel Bethania a Neuadd y Dirwest y gymanfa ganu yn draddodiad Cymreig di-dor, ac yn 1904 pregethodd Evan Roberts ym Mryn Seion, Trecynon, wrth i’w ddiwygiad ymledu drwy Gymru.[[cite:t3c-cvhs-chapels]]",
-    "## Co-op, parc a sinema",
-    "Agorodd y gymdeithas a’r siop Gydweithredol gyntaf yng Nghymru yng Nghwm-bach ar 8 Mawrth 1860. Gosodwyd Parc Aberdâr yn 1869 ar tua hanner can erw o hen gomin Hirwaun, ac agorodd William Haggar, arloeswr y sinema yng Nghymru, ei Coliseum Bioscope ar iard y farchnad yn 1910.[[cite:t3c-cvhs-firsts]]",
-    "## Cofio Hardie",
-    "Yn 2006 dadorchuddiwyd penddelw efydd o Keir Hardie yn Rock Grounds. Saif ar wenithfaen a roddwyd gan Lywodraeth India, er anrhydedd i’w safiad cynnar dros annibyniaeth India.[[cite:t3c-rcto-hardie]]",
-])
 
 # ---------------------------------------------------------------- Caerleon
 CITES["t3c-dailypost-caerleonport"] = dict(short=("Daily Post", "Daily Post"), t="Romans who conquered Wales may have landed at Caerleon",

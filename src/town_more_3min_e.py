@@ -279,23 +279,6 @@ _morgan("t3e-morgan-einion",
         "Gorseinon: cors, a bog, and Einion, the name of a descendant of Howel the Good who twice led an army into Gower and probably camped here on his way; Port Eynon also keeps his name; Einion means ‘our leader’.",
         "Gorseinon: cors ac Einion, enw un o ddisgynyddion Hywel Dda a arweiniodd fyddin ddwywaith i Ŵyr ac a wersyllodd yma ar ei ffordd mae’n debyg; mae Porth Einon hefyd yn cadw ei enw; ystyr Einion yw ‘ein harweinydd’.")
 
-ADD["town-port-eynon"] = dict(en=[
-    "## Einion’s haven",
-    "The village keeps the name of a prince of the house of Hywel Dda. Brut y Tywysogion records that in 968 Gower was laid waste by Einion son of Owain, and that in 976 he came against Gower a second time. Thomas Morgan, writing on Welsh place-names, says that both Port Eynon and Gorseinon keep his name, and that Einion means ‘our leader’.[[cite:t3e-brut-einion-gower,t3e-morgan-einion]]",
-    "## The church of St Cattwg",
-    "The parish church is dedicated to St Cadog, or Catwg, the great teacher of Llancarfan. Port Eynon is the most westerly of the Glamorgan churches named for him, a line that runs from Pentyrch and Gelligaer through Llancarfan and Llanmaes to the end of the Gower peninsula.[[cite:t3e-lbs-cadoc-churches]]",
-    "## The men who found Paviland",
-    "It was two men of Port Eynon who first looked into Goat’s Hole. In the summer of 1822 the village surgeon, Daniel Davies, and the curate, the Reverend John Davies, explored the cave and found the tusk of a mammoth. The cave faces the sea in the limestone cliff, cannot be seen from the land, and can be reached only at low water. They told the Talbots of Penrice Castle, and on 27 December 1822 Miss Mary Theresa Talbot found more bones there, which brought William Buckland to Gower in January.[[cite:g40-ba-paviland,g13-buckland-1823]]",
-    "Buckland found bones of elephant, rhinoceros, bear, hyaena, wolf, horse and deer, and beside the stained skeleton forty or fifty pieces of ivory rods and two handfuls of small shells. Today it is known that the burial was a healthy young man of 25 to 30, about 1.74 metres tall. The chemistry of his bones shows that he ate much food from the sea, gathered on a coast that was then about 100 kilometres away. The stone tools in the cave span from about 40,000 to about 13,000 years ago, so hunters came back to this shelter for thousands of years.[[cite:g13-buckland-1823,g40-ba-paviland]]",
-], cy=[
-    "## Hafan Einion",
-    "Mae’r pentref yn cadw enw tywysog o dŷ Hywel Dda. Cofnoda Brut y Tywysogion i Ŵyr gael ei anrheithio yn 968 gan Einion fab Owain, ac iddo ddod yn erbyn Gŵyr yr eilwaith yn 976. Dywed Thomas Morgan, wrth ysgrifennu am enwau lleoedd Cymru, fod Porth Einon a Gorseinon ill dau yn cadw ei enw, ac mai ystyr Einion yw ‘ein harweinydd’.[[cite:t3e-brut-einion-gower,t3e-morgan-einion]]",
-    "## Eglwys Sant Cattwg",
-    "Mae eglwys y plwyf wedi’i chysegru i Sant Cadog, neu Gatwg, athro mawr Llancarfan. Porth Einon yw’r fwyaf gorllewinol o eglwysi Morgannwg a enwyd ar ei ôl, llinell sy’n rhedeg o Bentyrch a Gelli-gaer drwy Lancarfan a Llan-faes i ben draw penrhyn Gŵyr.[[cite:t3e-lbs-cadoc-churches]]",
-    "## Y dynion a gafodd hyd i Bafiland",
-    "Dau ddyn o Borth Einon a edrychodd gyntaf i Dwll yr Afr. Yn haf 1822 archwiliodd meddyg y pentref, Daniel Davies, a’r ciwrad, y Parchedig John Davies, yr ogof a chael ysgithr mamoth. Mae’r ogof yn wynebu’r môr yn y clogwyn calchfaen, ni ellir ei gweld o’r tir, a dim ond ar drai y gellir ei chyrraedd. Dywedasant wrth deulu Talbot, Castell Pen-rhys, ac ar 27 Rhagfyr 1822 cafodd Miss Mary Theresa Talbot ragor o esgyrn yno, a ddaeth â William Buckland i Ŵyr ym mis Ionawr.[[cite:g40-ba-paviland,g13-buckland-1823]]",
-    "Cafodd Buckland esgyrn eliffant, rhinoseros, arth, udfil, blaidd, ceffyl a charw, ac wrth ymyl y sgerbwd lliw ddeugain neu hanner cant o ddarnau o wiail ifori a dau ddyrnaid o gregyn bach. Heddiw fe wyddys mai gŵr ifanc iach 25 i 30 oed oedd y gladdedigaeth, tua 1.74 metr o daldra. Dengys cemeg ei esgyrn iddo fwyta llawer o fwyd o’r môr, wedi’i gasglu ar arfordir a oedd bryd hynny tua 100 cilometr i ffwrdd. Mae’r offer carreg yn yr ogof yn ymestyn o tua 40,000 i tua 13,000 o flynyddoedd yn ôl, felly daeth helwyr yn ôl i’r lloches hon am filoedd o flynyddoedd.[[cite:g13-buckland-1823,g40-ba-paviland]]",
-])
 
 # ---------------------------------------------------------------- Trehafod
 _c("t3e-cadw-lm-bertie", ("Cadw listing", "Rhestru Cadw"), "Former Lewis Merthyr Colliery Bertie pithead, headframe, tram circuit and tippler (13120)",
