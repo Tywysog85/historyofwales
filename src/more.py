@@ -264,6 +264,9 @@ EVENTS_MORE = [
  ("medieval",1403,0,0,"07-05","Owain Glyndŵr at Carreg Cennen","Owain Glyndŵr yng Ngharreg Cennen",
   "John Skidmore, keeper of Carreg Cennen, writes from the rock on 5 July 1403 that the whole country has risen for Owain Glyndŵr and that he cannot leave the castle to carry the news himself.",
   "Mae John Skidmore, ceidwad Carreg Cennen, yn ysgrifennu o’r graig ar 5 Gorffennaf 1403 fod y wlad gyfan wedi codi dros Owain Glyndŵr ac na all adael y castell i gario’r newydd ei hun.",0,"carregcennen",""),
+ ("medieval",1257,0,1282,"","Gruffudd ap Madog and Powys Fadog","Gruffudd ap Madog a Phowys Fadog",
+  "Gruffudd ap Madog, lord of Dinas Brân, joins Llywelyn ap Gruffudd in 1257 and stands by him until 1269; in 1277 the castle’s Welsh garrison burns it rather than yield, and in 1282 it falls to the Earl of Surrey.",
+  "Mae Gruffudd ap Madog, arglwydd Dinas Brân, yn ymuno â Llywelyn ap Gruffudd yn 1257 ac yn sefyll gydag ef hyd 1269; yn 1277 mae garsiwn Cymreig y castell yn ei losgi yn hytrach na’i ildio, ac yn 1282 mae’n syrthio i Iarll Surrey.",0,"dinasbran",""),
 ]
 
 # (slug, era, dates, nameEn, nameCy, epiEn, epiCy, bioEn, bioCy, wikiTitle, after_slug, moreEn, moreCy)
