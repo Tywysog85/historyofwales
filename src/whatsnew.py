@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Fifty-three more saints of Wales", "Hanner cant a thri yn rhagor o saint Cymru",
+     "Fifty-three more saints now have pages of their own, in English and Welsh, each with their family, churches, wells and feast days: among them Hywyn of Aberdaron, Trillo of Rhos, Peris of Nant Peris, Cynhafal, Cynwyl, Canna of Llangan, Baruc of Barry, Edern of Bodedern and Meugan.",
+     "Mae gan hanner cant a thri yn rhagor o saint eu tudalen eu hunain bellach, yn Saesneg a Chymraeg, pob un gyda’i deulu, ei eglwysi, ei ffynhonnau a’i wyliau: yn eu plith Hywyn o Aberdaron, Trillo o Ros, Peris o Nant Peris, Cynhafal, Cynwyl, Canna o Langan, Baruc o’r Barri, Edern o Fodedern a Meugan.",
+     "person-trillo.html"),
     ("2026-11-23", "Raglan and Rhuddlan castles, in full", "Cestyll Rhaglan a Rhuddlan, yn llawn",
      "Ten more ten-minute pages: Raglan, the great Welsh house of Gwent, with William ap Thomas, the Blue Knight of Gwent, William Herbert, the first Welsh-born earl, the Marquess of Worcester and the siege of 1646; and Rhuddlan on the Clwyd, with the battle of Morfa Rhuddlan in AD 796, Gruffudd ap Llywelyn’s court and Harold’s war of 1063, Owain Gwynedd’s siege of 1167 and the Statute of Rhuddlan.",
      "Deg tudalen deng munud arall: Rhaglan, plasty mawr Cymreig Gwent, gyda Wiliam ap Tomas, y Marchog Glas o Went, Wiliam Herbert, yr iarll cyntaf a aned yng Nghymru, Ardalydd Caerwrangon a gwarchae 1646; a Rhuddlan ar lan Clwyd, gyda brwydr Morfa Rhuddlan yn 796 OC, llys Gruffudd ap Llywelyn a rhyfel Harold yn 1063, gwarchae Owain Gwynedd yn 1167 a Statud Rhuddlan.",
