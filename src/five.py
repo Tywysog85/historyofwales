@@ -3,8 +3,10 @@ expanding the pages to 10 minutes plus").
 
 Each src/five_<batch>.py holds ADD["<kind>:<key>"] = dict(en=[...], cy=[...]) in the long-read format (paragraphs,
 "## " headings, [[cite:...]] marks) and its own CITES. <kind> is person (person id), event (English event title),
-place (place id), town (town-<slug>) or battle (battle id). The text is added to the end of that page's write-up by
-its own loader (person_long, event_long, place_long, town_long, battle_long); CITES are added in src/cites.py.
+place (place id), town (town-<slug>), battle (battle id), book (book id), legend (legend id), realm (kingdom id, the
+/kings/ pages), saints (region id) or trail (trail id): the page's name in its address for the last five. The text is
+added to the end of that page's write-up by its own loader (person_long, event_long, place_long, town_long,
+battle_long, book_rich, legend_rich, realm_rich, saints_rich, trail_rich); CITES are added in src/cites.py.
 One file per helper batch, so no two helpers ever edit the same file.
 """
 import glob
@@ -14,13 +16,14 @@ import os
 _HERE = os.path.dirname(os.path.abspath(__file__))
 MODS = [importlib.import_module(os.path.basename(f)[:-3]) for f in sorted(glob.glob(os.path.join(_HERE, "five_*.py")))]
 
+KINDS = ("person", "event", "place", "town", "battle", "book", "legend", "realm", "saints", "trail")
 ADD, CITES = {}, {}
 for _m in MODS:
     for _k, _v in _m.ADD.items():
         if _k in ADD:
             raise SystemExit(f"src/{_m.__name__}: '{_k}' is topped up twice")
-        if ":" not in _k or _k.split(":", 1)[0] not in ("person", "event", "place", "town", "battle"):
-            raise SystemExit(f"src/{_m.__name__}: '{_k}' must start person:, event:, place:, town: or battle:")
+        if ":" not in _k or _k.split(":", 1)[0] not in KINDS:
+            raise SystemExit(f"src/{_m.__name__}: '{_k}' must start with one of {KINDS} and a colon")
         if len(_v["en"]) != len(_v["cy"]):
             raise SystemExit(f"src/{_m.__name__}: '{_k}' has {len(_v['en'])} English lines and {len(_v['cy'])} Welsh")
         ADD[_k] = _v
@@ -42,3 +45,11 @@ def append(long, kind, where):
         if k not in long:
             raise SystemExit(f"src/five_*.py: {kind} '{k}' has no write-up in {where} to add to")
         long[k] = dict(long[k], en=list(long[k]["en"]) + list(v["en"]), cy=list(long[k]["cy"]) + list(v["cy"]))
+
+
+def merge(add, kind, en="en", cy="cy"):
+    """Add each top-up of this kind to the end of add[key] (an ADD or RICH table of the rich-line pages)."""
+    for k, v in adds(kind).items():
+        o = add.setdefault(k, {en: [], cy: []})
+        o[en] = list(o.get(en, [])) + list(v["en"])
+        o[cy] = list(o.get(cy, [])) + list(v["cy"])
