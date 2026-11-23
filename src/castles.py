@@ -75,7 +75,7 @@ def add(q, g, ben, bcy, d, nen, ncy, links=()):
 add("Q1048693", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "1221",
     "Built on a rock in the Dysynni valley beneath Cadair Idris to guard the south of Gwynedd. It held out for Dafydd ap Gruffudd until April 1283.",
     "Fe’i codwyd ar graig yn nyffryn Dysynni dan Gadair Idris i warchod de Gwynedd. Daliodd allan dros Ddafydd ap Gruffudd tan Ebrill 1283.",
-    ["place-ybere.html", "person-llywelyn-fawr.html"])
+    ["place-ybere.html", "battle-castell-y-bere.html", "person-llywelyn-fawr.html", "event-dafydd-fights-on.html"])
 add("Q2369922", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "c. 1210–1240",
     "Its square keep guards the old road through Eryri from the Conwy valley. Welsh tradition holds that Llywelyn himself was born close by.",
     "Mae ei orthwr sgwâr yn gwarchod yr hen ffordd drwy Eryri o ddyffryn Conwy. Yn ôl traddodiad Cymru ganed Llywelyn ei hun gerllaw.",
@@ -91,7 +91,7 @@ add("Q2078555", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Io
 add("Q1139896", "welsh", "Llywelyn ab Iorwerth, enlarged by Llywelyn ap Gruffudd", "Llywelyn ab Iorwerth, a’i helaethwyd gan Llywelyn ap Gruffudd", "c. 1230–1260s",
     "The twin-towered gatehouse on its headland over Tremadog Bay is the princes’ work. Owain Glyndŵr’s men took the castle in 1404.",
     "Gwaith y tywysogion yw’r porthdy dau dŵr ar y penrhyn uwchben Bae Tremadog. Cipiodd gwŷr Owain Glyndŵr y castell yn 1404.",
-    ["person-llywelyn-fawr.html", "person-llywelyn-ap-gruffudd.html"])
+    ["place-cricieth.html", "person-llywelyn-fawr.html", "person-llywelyn-ap-gruffudd.html", "person-hywel-y-fwyall.html"])
 add("Q2969121", "welsh", "The princes of Gwynedd; later rebuilt by Henry III", "Tywysogion Gwynedd; fe’i hailgodwyd wedyn gan Harri III", "6th–13th century",
     "Welsh tradition holds that Maelgwn Gwynedd kept his court on these twin hills by the Conwy in the 500s. Llywelyn ap Gruffudd destroyed Henry III’s castle here in 1263.",
     "Yn ôl traddodiad Cymru cadwai Maelgwn Gwynedd ei lys ar y ddau fryn hyn ger afon Conwy yn y 500au. Dinistriodd Llywelyn ap Gruffudd gastell Harri III yma yn 1263.",
