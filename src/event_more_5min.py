@@ -184,25 +184,6 @@ _c("e5-hwb-1416", ("Hwb, Welsh Government", "Hwb, Llywodraeth Cymru"), "14 to 16
    "Mae’r Gymraeg yn rhan orfodol o’r cwricwlwm ym mhob blwyddyn ysgol, gan gynnwys Blynyddoedd 10 ac 11; mewn ysgolion cyfrwng Saesneg gall dysgwyr sefyll TGAU Cymraeg Craidd a wnaed i Gymru.",
    "https://hwb.gov.wales/curriculum-for-wales/14-to-16-learning-guidance/")
 
-ADD["Welsh for every child"] = dict(en=[
-    "## Llanelli, St David’s Day 1947",
-    "Before the Act of 1988 there were the parents and councils who would not wait. On St David’s Day 1947 Ysgol Gymraeg Dewi Sant opened its doors in Llanelli, the first designated Welsh-medium school in Wales supported entirely by a local education authority. It began with 34 pupils; today it has more than 440.[[cite:e5-carms-dewisant,e5-gov-review]]",
-    "One of its early pupils was Deian Hopkin, who grew up to be Sir Deian Hopkin, a historian of Wales.[[cite:e5-nlw-hopkin]] Where Aberystwyth had shown in 1939 what a Welsh school could do, Llanelli showed in 1947 that a council could run one, and the authorities of Wales followed one after another.[[cite:e5-gov-review]]",
-    "## A curriculum made in Wales",
-    "Thirty-three years after the Education Reform Act, the Senedd wrote a curriculum of its own. The Curriculum and Assessment (Wales) Act 2021 set one framework for learners from 3 to 16, and made Welsh and English mandatory elements of it. English is required only from the age of 7, so that schools are free to immerse their youngest learners wholly in Welsh.[[cite:e5-gov-caw2021]]",
-    "Welsh is now a mandatory subject for every learner from 3 to 16, and the new curriculum reaches every year group by September 2026.[[cite:e5-gov-annual2022]] It stays compulsory right to the end of school, in Years 10 and 11 as well, and in English-medium schools pupils can take a new qualification made for Wales, GCSE Core Cymraeg.[[cite:e5-hwb-1416]]",
-    "## From one law to the next",
-    "Put together, the dates tell a story of steady gains. In 1947 a single council school taught through Welsh; in 1988 Welsh was written into the curriculum of every school in Wales; in 1999 it reached the last years of compulsory school; and in 2021 Wales made its own law, with Welsh at the heart of it from the nursery class onward.[[cite:e5-carms-dewisant,mc-era1988,e5-gov-caw2021]] Each step was won by people who believed that every child in Wales had a right to the language of Wales.",
-], cy=[
-    "## Llanelli, Dydd Gŵyl Dewi 1947",
-    "Cyn Deddf 1988 roedd y rhieni a’r cynghorau na fynnent aros. Ar Ddydd Gŵyl Dewi 1947 agorodd Ysgol Gymraeg Dewi Sant ei drysau yn Llanelli, yr ysgol Gymraeg ddynodedig gyntaf yng Nghymru i’w chefnogi’n llwyr gan awdurdod addysg lleol. Dechreuodd gyda 34 o ddisgyblion; heddiw mae ganddi fwy na 440.[[cite:e5-carms-dewisant,e5-gov-review]]",
-    "Un o’i disgyblion cynnar oedd Deian Hopkin, a dyfodd yn Syr Deian Hopkin, hanesydd Cymru.[[cite:e5-nlw-hopkin]] Lle dangosodd Aberystwyth yn 1939 beth y gallai ysgol Gymraeg ei wneud, dangosodd Llanelli yn 1947 y gallai cyngor gynnal un, a dilynodd awdurdodau Cymru y naill ar ôl y llall.[[cite:e5-gov-review]]",
-    "## Cwricwlwm a wnaed yng Nghymru",
-    "Dair blynedd ar ddeg ar hugain wedi Deddf Diwygio Addysg, ysgrifennodd y Senedd gwricwlwm ei hun. Gosododd Deddf Cwricwlwm ac Asesu (Cymru) 2021 un fframwaith i ddysgwyr o 3 i 16 oed, a gwneud y Gymraeg a’r Saesneg yn elfennau gorfodol ohono. Dim ond o 7 oed y mae’r Saesneg yn ofynnol, fel bod ysgolion yn rhydd i drochi eu dysgwyr ieuengaf yn llwyr yn y Gymraeg.[[cite:e5-gov-caw2021]]",
-    "Mae’r Gymraeg bellach yn bwnc gorfodol i bob dysgwr o 3 i 16 oed, ac mae’r cwricwlwm newydd yn cyrraedd pob blwyddyn erbyn Medi 2026.[[cite:e5-gov-annual2022]] Mae’n aros yn orfodol hyd ddiwedd yr ysgol, ym Mlynyddoedd 10 ac 11 hefyd, ac mewn ysgolion cyfrwng Saesneg gall disgyblion sefyll cymhwyster newydd a wnaed i Gymru, TGAU Cymraeg Craidd.[[cite:e5-hwb-1416]]",
-    "## O un ddeddf i’r nesaf",
-    "O’u gosod ochr yn ochr, mae’r dyddiadau’n adrodd hanes o ennill cyson. Yn 1947 un ysgol cyngor a ddysgai drwy’r Gymraeg; yn 1988 ysgrifennwyd y Gymraeg i gwricwlwm pob ysgol yng Nghymru; yn 1999 cyrhaeddodd flynyddoedd olaf yr ysgol orfodol; ac yn 2021 gwnaeth Cymru ei chyfraith ei hun, gyda’r Gymraeg wrth ei chalon o’r dosbarth meithrin ymlaen.[[cite:e5-carms-dewisant,mc-era1988,e5-gov-caw2021]] Enillwyd pob cam gan bobl a gredai fod gan bob plentyn yng Nghymru hawl i iaith Cymru.",
-])
 
 # ---------------------------------------------------------------- Strata Florida
 _c("e5-nlw-nanteos", NLW, "Discover the ‘Holy Grail’ at the National Library of Wales (press release, 2016)", NLW,
@@ -218,23 +199,6 @@ _c("e5-cadw-sft", ("Cadw", "Cadw"), "Partnership to revive Strata Florida", ("Ca
    "O 1 Ebrill 2025 mae Cadw ac Ymddiriedolaeth Ystrad Fflur yn rheoli’r abaty gyda’i gilydd am gyfnod prawf, a’r ganolfan ymwelwyr wedi ailagor.",
    "https://cadw.gov.wales/about-us/news/partnership-to-revive-strata-florida")
 
-ADD["Strata Florida"] = dict(en=[
-    "## The Nanteos Cup",
-    "One treasure of Ystrad Fflur is said to have outlived the abbey itself. The Nanteos Cup is a fragile piece of dark wood, all that is left of a mazer, a medieval drinking bowl. Tradition holds that it came from Strata Florida to the Powell family of Nanteos, near Aberystwyth, when the abbey was dissolved, and one story tells of seven monks who fled over the hills with it and found shelter at Nanteos.[[cite:e5-nlw-nanteos]]",
-    "Some came to believe it was the cup of the Last Supper itself. From the nineteenth century it was said to heal, and the family lent it to the sick, who left a deposit such as a gold watch to make sure it came home; many, it is said, nibbled the rim in hope of a cure. The cup still belongs to the family, and since 2016 the National Library of Wales in Aberystwyth has cared for it and shown it to the public.[[cite:e5-nlw-nanteos]]",
-    "## Mynachlog Fawr",
-    "Beside the ruins stands the farmhouse of Mynachlog Fawr, ‘the great monastery’. Part of it was built in the sixteenth century from the remains of the monks’ refectory, and in 1670–80 it was rebuilt as a gentry mansion; it is now listed at Grade II*.[[cite:e5-sft-mynachlog]] The Strata Florida Trust has been bringing the farm back to life: the Beudy, the old cowshed, became a community space and the Trust’s offices in 2019, Tŷ Pair, the detached kitchen, and its cart-shed opened to the public in 2021, and in 2026 the house itself was made safe and its painted parlour conserved.[[cite:e5-sft-mynachlog]]",
-    "## A new beginning",
-    "Since 1 April 2025 Cadw and the Strata Florida Trust have looked after the abbey together, and the visitor centre beside the ruins has opened again.[[cite:e5-cadw-sft]] More than eight hundred years after the white monks came from Whitland, Ystrad Fflur is once more a place where the people of Ceredigion gather to keep the history of Wales.[[cite:e5-cadw-sft,g07-cadw-strata]]",
-], cy=[
-    "## Cwpan Nanteos",
-    "Dywedir i un o drysorau Ystrad Fflur oroesi’r abaty ei hun. Darn bregus o bren tywyll yw Cwpan Nanteos, y cyfan sydd ar ôl o fasarnen, powlen yfed ganoloesol. Yn ôl traddodiad daeth o Ystrad Fflur i deulu Powell Nanteos, ger Aberystwyth, pan ddiddymwyd yr abaty, ac mae un stori’n sôn am saith mynach a ffodd dros y bryniau ag ef a chael lloches yn Nanteos.[[cite:e5-nlw-nanteos]]",
-    "Daeth rhai i gredu mai cwpan y Swper Olaf ei hun ydoedd. O’r bedwaredd ganrif ar bymtheg dywedid ei fod yn iacháu, a rhoddai’r teulu ef ar fenthyg i gleifion, a adawai ernes fel oriawr aur i sicrhau y deuai adref; dywedir i lawer gnoi’r ymyl yn y gobaith o wellhad. Mae’r cwpan yn eiddo i’r teulu o hyd, ac er 2016 mae Llyfrgell Genedlaethol Cymru yn Aberystwyth wedi gofalu amdano a’i ddangos i’r cyhoedd.[[cite:e5-nlw-nanteos]]",
-    "## Mynachlog Fawr",
-    "Wrth ymyl yr adfeilion saif ffermdy Mynachlog Fawr. Codwyd rhan ohono yn yr unfed ganrif ar bymtheg o weddillion ffreutur y mynachod, ac yn 1670–80 fe’i hailgodwyd yn blasty bonedd; mae bellach wedi’i restru’n Radd II*.[[cite:e5-sft-mynachlog]] Mae Ymddiriedolaeth Ystrad Fflur wedi bod yn dod â’r fferm yn ôl yn fyw: daeth y Beudy yn ofod cymunedol ac yn swyddfeydd yr Ymddiriedolaeth yn 2019, agorodd y Tŷ Pair, y gegin ar wahân, a’i gartws i’r cyhoedd yn 2021, ac yn 2026 gwnaed y tŷ ei hun yn ddiogel a gwarchod ei barlwr paentiedig.[[cite:e5-sft-mynachlog]]",
-    "## Dechrau newydd",
-    "Er 1 Ebrill 2025 mae Cadw ac Ymddiriedolaeth Ystrad Fflur wedi gofalu am yr abaty gyda’i gilydd, ac mae’r ganolfan ymwelwyr wrth yr adfeilion wedi ailagor.[[cite:e5-cadw-sft]] Fwy nag wyth can mlynedd wedi i’r mynachod gwyn ddod o Hendy-gwyn, mae Ystrad Fflur unwaith eto’n fan lle mae pobl Ceredigion yn ymgynnull i gadw hanes Cymru.[[cite:e5-cadw-sft,g07-cadw-strata]]",
-])
 
 # ---------------------------------------------------------------- extra sections to reach a full five minutes on the page's own timer
 _c("e5-nlw-4books", NLW, "4 Books: Welsh Icons United (exhibition panels)", NLW,
@@ -280,22 +244,4 @@ ADD["The Book of Aneirin"]["cy"] += [
     "Mae Llyfr Aneirin yn un o Bedwar Llyfr Hynafol Cymru, gyda Llyfr Du Caerfyrddin, Llyfr Taliesin a Llyfr Coch Hergest. Gyda’i gilydd maent yn dal y rhan fwyaf o’r farddoniaeth Gymraeg hynaf sydd wedi goroesi, ac mae’r Llyfrgell Genedlaethol wedi dangos y pedwar ochr yn ochr fel eiconau’r genedl.[[cite:e5-nlw-4books]] O’r pedwar, Llyfr Aneirin yw’r lleiaf, llyfr y gellid ei lithro i boced côt, ac eto mae’n cadw’r gerdd y mae llawer yn ei chyfrif yr hynaf yn yr iaith Gymraeg.[[cite:e5-nlw-aneirin-exh]]",
 ]
 
-ADD["Welsh for every child"]["en"] += [
-    "## Schools by the Welsh they teach",
-    "In 2020 the Welsh Government asked an independent review to look again at how schools are described by the Welsh they teach, and it set down the history in a few lines: the first designated Welsh-medium school in Llanelli in 1947, and the first Welsh-medium secondary school, Ysgol Glan Clwyd, in Rhyl in 1956.[[cite:e5-gov-review]] Its work led on to the three language categories for schools in the law of 2025.[[cite:g16-gov-act2025]]",
-    "The school where the council story began is still growing. In April 2025 Carmarthenshire County Council began work to test a site beside Llanelli Leisure Centre for a new building for Ysgol Gymraeg Dewi Sant, nearly eighty years after its first 34 pupils sat down to learn in Welsh.[[cite:e5-carms-newschool,e5-carms-dewisant]]",
-]
-ADD["Welsh for every child"]["cy"] += [
-    "## Ysgolion yn ôl y Gymraeg a ddysgant",
-    "Yn 2020 gofynnodd Llywodraeth Cymru i adolygiad annibynnol edrych o’r newydd ar sut y disgrifir ysgolion yn ôl y Gymraeg a ddysgant, a chofnododd yr hanes mewn ychydig linellau: yr ysgol Gymraeg ddynodedig gyntaf yn Llanelli yn 1947, a’r ysgol uwchradd Gymraeg gyntaf, Ysgol Glan Clwyd, yn y Rhyl yn 1956.[[cite:e5-gov-review]] Arweiniodd ei waith at y tri chategori iaith i ysgolion yng nghyfraith 2025.[[cite:g16-gov-act2025]]",
-    "Mae’r ysgol lle dechreuodd hanes y cynghorau yn dal i dyfu. Ym mis Ebrill 2025 dechreuodd Cyngor Sir Gâr waith i brofi safle wrth Ganolfan Hamdden Llanelli ar gyfer adeilad newydd i Ysgol Gymraeg Dewi Sant, bron wyth deg mlynedd wedi i’w 34 disgybl cyntaf eistedd i ddysgu yn Gymraeg.[[cite:e5-carms-newschool,e5-carms-dewisant]]",
-]
 
-ADD["Strata Florida"]["en"] += [
-    "## Digging at Ystrad Fflur",
-    "The Strata Florida Trust was set up as a charity in 2006, and in 2016 it bought the farm of Mynachlog Fawr. Its work grew out of a programme of archaeological and historical research that began here in 1999, as part of the training of students at the university in Lampeter.[[cite:e5-sft-about]] Professor David Austin directs the Strata Florida Project, and for twenty years the excavations have gone on, now as a public dig that anyone may join.[[cite:e5-uwtsd-austin,e5-sft-dig]] In the Trust’s own words, the abbey stands in a landscape of immense spiritual importance to the Welsh people for a thousand years.[[cite:e5-sft-about]]",
-]
-ADD["Strata Florida"]["cy"] += [
-    "## Cloddio yn Ystrad Fflur",
-    "Sefydlwyd Ymddiriedolaeth Ystrad Fflur yn elusen yn 2006, ac yn 2016 prynodd fferm Mynachlog Fawr. Tyfodd ei gwaith o raglen o ymchwil archaeolegol a hanesyddol a ddechreuodd yma yn 1999, yn rhan o hyfforddiant myfyrwyr y brifysgol yn Llanbedr Pont Steffan.[[cite:e5-sft-about]] Yr Athro David Austin sy’n cyfarwyddo Prosiect Ystrad Fflur, ac ers ugain mlynedd mae’r cloddio wedi mynd yn ei flaen, bellach fel cloddfa gyhoeddus y caiff unrhyw un ymuno â hi.[[cite:e5-uwtsd-austin,e5-sft-dig]] Yng ngeiriau’r Ymddiriedolaeth ei hun, saif yr abaty mewn tirwedd o bwys ysbrydol aruthrol i’r Cymry ers mil o flynyddoedd.[[cite:e5-sft-about]]",
-]
