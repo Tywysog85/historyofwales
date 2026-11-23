@@ -57,7 +57,7 @@ FIGS = {
 from oldchurches_en import P as _EN  # noqa: E402
 from oldchurches_cy import P as _CY  # noqa: E402
 
-STORY = dict(id="old-churches", era="medieval", art="cross", mins=10, figs=FIGS,
+STORY = dict(id="old-churches", era="medieval", art="cross", mins=11, figs=FIGS,
   people=["teilo", "melangell", "brochwel-ysgithrog"],
   places=["stfagans", "pennantmelangell"],
   events=["Melangell at Pennant"],
