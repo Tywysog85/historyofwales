@@ -925,48 +925,6 @@ CITES["b3e-morgan-gelli"] = _morgan("Gellyswick (Pembrokeshire)",
     "‘Gellyswick. — Another hybrid. Gelly, a grove; wick, a creek or bay.’",
     "Gellyswick: enw cymysg arall; gelli, llwyn; wick, cilfach neu fae.")
 
-# ---------------------------------------------------------------- the siege of Pembroke, 1096
-LONG["pembroke1096"] = dict(
-    people=["nest", "gerallt-gymro"],
-    refs=REFS,
-    en=[
-        "In 1096, at the height of the great Welsh rising, Uchtryd ab Edwin and Hywel ap Goronwy, with the war band of Cadwgan ap Bleddyn, laid siege to Pembroke, the one Norman castle left standing in Dyfed. Its keeper, Gerald of Windsor, held out with a mixture of courage and cunning, and the Welsh went home with great booty but without the castle.[[cite:b3e-brut-1094,b3e-lloyd-407,b3e-gerald-pembroke]]",
-        "## The castle on the rock",
-        "Pembroke stands on the point of a cliff-girt promontory between two tidal inlets of Milford Haven.[[cite:lp-penfro-coflein]] Gerald of Wales explained the name: it stands ‘on an oblong rocky eminence, extending with two branches from Milford Haven, from whence it derived the name of Penbroch, which signifies the head of the æstuary’.[[cite:b3e-gerald-pembroke]]",
-        "Arnulf of Montgomery, son of Earl Roger, was given Dyfed in 1093 and made Pembroke his capital. His castle was a ‘slender fortress with stakes and turf’, but it stood on a site of great natural strength, and it was the only castle in Dyfed and Ceredigion, apart from Rhyd-y-gors, that the Welsh did not throw down in 1094.[[cite:b3e-lloyd-400,b3e-gerald-pembroke,b3e-brut-1092]]",
-        "## The besiegers",
-        "Hywel ap Goronwy was a grandson of Cadwgan ap Elystan Glodrydd, of the house that held Buellt and the land between the Wye and the Severn. Uchtryd ab Edwin and his brother Owain were said to descend from Owain ap Hywel Dda.[[cite:b3e-lloyd-406n]] With them came many other leaders and the war band of Cadwgan ap Bleddyn, the leader of the rising.[[cite:b3e-brut-1094]]",
-        "> Uchtryd, son of Edwin, and Howel, son of Goronwy, with many others, marched and fought against the castle of Pembroke, despoiled it of all its cattle, ravaged the whole country, and with an immense booty returned home. | Brut y Tywysogion, the year 1094, " + AB,
-        "## Gerald’s stratagems",
-        "The siege was a notable one, and many stories were told of it in later years.[[cite:b3e-lloyd-407]] Gerald of Wales, the keeper’s own grandson, tells the best of them. When fifteen soldiers slipped away from the castle by night in a small boat, Gerald gave their arms and estates the next morning to their armour-bearers and made them knights.[[cite:b3e-gerald-pembroke]]",
-        "When the food was nearly gone, the keeper ‘caused four hogs, which yet remained, to be cut into small pieces and thrown down to the enemy from the fortifications’, so that the Welsh would think the castle well stocked. The next day he had a letter under his own seal dropped near the house of Wilfrid, bishop of St Davids. It said there would be no need to ask Earl Arnulf for help for four months to come.[[cite:b3e-gerald-pembroke]]",
-        "Lloyd thought the bishop was staying at Lamphey, some two miles away, and noted that Wilfrid did not fail to pass the letter on to the Welsh leaders.[[cite:b3e-lloyd-407]] In Gerald’s telling, when its contents were known ‘the troops abandoned the siege of the castle, and retired to their own homes’.[[cite:b3e-gerald-pembroke]]",
-        "## A turning point",
-        "‘This failure to capture Pembroke was a turning-point in the history of the South Welsh revolt,’ Lloyd wrote. It left the Normans a base from which to win back the south-west.[[cite:b3e-lloyd-407]] Pembroke never fell to the Welsh.[[cite:g11-lloyd-struggle]]",
-        "## Gerald and Nest",
-        "Gerald’s father, Walter fitz Other, was castellan of Windsor at the time of Domesday.[[cite:g04-gerald-pembroke]] To strengthen his hold, Gerald married Nest, daughter of Rhys ap Tewdwr, the last king of Deheubarth, about 1100. In 1105 Henry I gave him the custody of Pembroke.[[cite:b3e-lloyd-415,pm-nest-dwb]]",
-        "Their children included William, Maurice and David FitzGerald, and a daughter Angharad, mother of Giraldus Cambrensis, Gerallt Gymro, the writer who told this story.[[cite:pm-nest-dwb]] The great round keep that crowns Pembroke today was built about 1204, long after the siege, by William Marshal and his sons.[[cite:g20-cadw-pembroke]]",
-    ],
-    cy=[
-        "Yn 1096, ar anterth gwrthryfel mawr y Cymry, gwarchaeodd Uchdryd ab Edwin a Hywel ap Goronwy, gyda theulu Cadwgan ap Bleddyn, ar Benfro, yr unig gastell Normanaidd a adawyd yn sefyll yn Nyfed. Daliodd ei geidwad, Gerallt o Windsor, ei dir drwy gymysgedd o ddewrder a chyfrwystra, ac aeth y Cymry adref gydag anrhaith fawr ond heb y castell.[[cite:b3e-brut-1094,b3e-lloyd-407,b3e-gerald-pembroke]]",
-        "## Y castell ar y graig",
-        "Saif Penfro ar flaen penrhyn â chlogwyni o’i amgylch rhwng dwy gilfach lanw o Aberdaugleddau.[[cite:lp-penfro-coflein]] Esboniodd Gerallt Gymro’r enw: saif ar ddarn hirgul o graig sy’n ymestyn â dwy gangen o Aberdaugleddau, ac oddi yno y cafodd yr enw Penbroch, ‘pen yr aber’.[[cite:b3e-gerald-pembroke]]",
-        "Cafodd Arnulf o Montgomery, mab yr Iarll Roger, Ddyfed yn 1093 a gwneud Penfro’n brifddinas iddo. ‘Caer fain o bolion a thywyrch’ oedd ei gastell, ond safai ar safle cadarn iawn o ran natur, a hwn oedd yr unig gastell yn Nyfed a Cheredigion, heblaw Rhyd-y-gors, na fwriodd y Cymry i lawr yn 1094.[[cite:b3e-lloyd-400,b3e-gerald-pembroke,b3e-brut-1092]]",
-        "## Y gwarchaewyr",
-        "Roedd Hywel ap Goronwy yn ŵyr i Gadwgan ab Elystan Glodrydd, o’r tŷ a ddaliai Buellt a’r tir rhwng Gwy a Hafren. Dywedid fod Uchdryd ab Edwin a’i frawd Owain yn disgyn o Owain ap Hywel Dda.[[cite:b3e-lloyd-406n]] Gyda hwy daeth llawer o arweinwyr eraill a theulu Cadwgan ap Bleddyn, arweinydd y gwrthryfel.[[cite:b3e-brut-1094]]",
-        "> Yny vlwydyn honno y kyrchawd Ychtrut uab Etwin a Howel uab Goronw a llawer o bennaetheu ereill gyt ac wynt, ac ymlad o teulu Kadwgawn uab Bledyn, y gastell Penuro, ae hyspeilaw oe holl anifeileit, a diffeithaw yr holl wlat, a chyt a diruawr anreith yd ymchoelassant adref. | Brut y Tywysogion, " + AB_CY + ", y flwyddyn 1094",
-        "## Ystrywiau Gerallt",
-        "Bu’n warchae nodedig, ac adroddwyd llawer stori amdano mewn blynyddoedd diweddarach.[[cite:b3e-lloyd-407]] Gerallt Gymro, ŵyr y ceidwad ei hun, sy’n adrodd y gorau ohonynt. Pan sleifiodd pymtheg o filwyr o’r castell liw nos mewn cwch bach, rhoddodd Gerallt eu harfau a’u tiroedd fore trannoeth i’w hysweiniaid a’u gwneud yn farchogion.[[cite:b3e-gerald-pembroke]]",
-        "Pan oedd y bwyd bron ar ben, peri i’r ceidwad dorri pedwar mochyn a oedd ar ôl yn ddarnau mân a’u taflu at y gelyn o’r muriau, fel y tybiai’r Cymry fod digon yn y castell. Drannoeth peri gollwng llythyr dan ei sêl ei hun ger tŷ Wilfrid, esgob Tyddewi. Dywedai na fyddai angen gofyn help gan yr Iarll Arnulf am bedwar mis i ddod.[[cite:b3e-gerald-pembroke]]",
-        "Tybiai Lloyd fod yr esgob yn aros yn Llandyfái, rhyw ddwy filltir i ffwrdd, a nododd na fethodd Wilfrid â throsglwyddo’r llythyr i arweinwyr y Cymry.[[cite:b3e-lloyd-407]] Yn hanes Gerallt, pan ddaeth ei gynnwys yn hysbys rhoes y fyddin y gorau i’r gwarchae a mynd adref.[[cite:b3e-gerald-pembroke]]",
-        "## Trobwynt",
-        "Methiant cipio Penfro, ysgrifennodd Lloyd, oedd trobwynt hanes gwrthryfel y De. Gadawodd i’r Normaniaid ganolfan i ailennill y de-orllewin ohoni.[[cite:b3e-lloyd-407]] Ni syrthiodd Penfro erioed i’r Cymry.[[cite:g11-lloyd-struggle]]",
-        "## Gerallt a Nest",
-        "Roedd tad Gerallt, Walter fitz Other, yn gastellydd Windsor adeg Domesday.[[cite:g04-gerald-pembroke]] I gryfhau ei afael, priododd Gerallt Nest, merch Rhys ap Tewdwr, brenin olaf Deheubarth, tua 1100. Yn 1105 rhoddodd Harri I geidwadaeth Penfro iddo.[[cite:b3e-lloyd-415,pm-nest-dwb]]",
-        "Ymhlith eu plant roedd William, Maurice a David FitzGerald, a merch, Angharad, mam Giraldus Cambrensis, Gerallt Gymro, yr awdur a adroddodd yr hanes hwn.[[cite:pm-nest-dwb]] Codwyd y gorthwr crwn mawr sy’n coroni Penfro heddiw tua 1204, ymhell wedi’r gwarchae, gan William Marshal a’i feibion.[[cite:g20-cadw-pembroke]]",
-    ],
-)
-
 # ---------------------------------------------------------------- Gerald of Windsor’s raid, 1097
 LONG["gerald1097"] = dict(
     people=["gerallt-gymro", "nest"],

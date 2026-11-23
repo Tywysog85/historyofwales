@@ -302,7 +302,7 @@ add("Q525635", "norman", "William FitzOsbern", "William FitzOsbern", "c. 1067",
 add("Q1422235", "norman", "Arnulf de Montgomery; the great keep by William Marshal", "Arnulf de Montgomery; y gorthwr mawr gan William Marshal", "1093; keep c. 1200",
     "Harri Tudur was born here in 1457, the Welshman who became King Henry VII.",
     "Ganed Harri Tudur yma yn 1457, y Cymro a ddaeth yn Frenin Harri VII.",
-    ["place-penfro.html", "person-harri-tudur.html"])
+    ["place-penfro.html", "person-harri-tudur.html", "person-jasper-tudor.html", "person-john-poyer.html", "battle-the-siege-of-pembroke.html", "battle-the-siege-of-pembroke-1648.html"])
 add("Q1508342", "norman", "The de Barri family", "Teulu de Barri", "12th century",
     "Birthplace of Gerallt Gymro, Gerald of Wales, about 1146. He called Manorbier the pleasantest spot in Wales.",
     "Man geni Gerallt Gymro tua 1146. Galwodd Faenorbŷr y llecyn hyfrytaf yng Nghymru.",
