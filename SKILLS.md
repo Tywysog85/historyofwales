@@ -192,3 +192,8 @@ Older and longer entries are in `notes/skills-archive.md` (never read it whole).
 ### Phone screenshots need a local server (23 Nov 2026)
 - Pages start with `<base href="/">`, so opening `_site/*.html` as `file://` loads no CSS (the page lays out 1,400px wide and every size looks wrong). Always serve `_site` with `python3 -m http.server` and screenshot `http://localhost:<port>/`.
 - Home intro text sizes live at the end of `src/v6.css` (`.hero .sub p.intro`): phones .88rem, computers 1.12rem/1.2rem. Change the size only; the words are Ifan's.
+
+### Sweeping archive.org for Library books (23 November 2026)
+- Search: `https://archive.org/advancedsearch.php` with `q=(title:(cymry) OR title:("ancient britons")) AND mediatype:texts AND date:[1500-01-01 TO 1899-12-31]`, `fl[]=identifier,title,creator,date`, `rows=200`, `output=json` (works straight from the cloud). Drop ids the repo already has (grep `archive.org/details/` in src).
+- No-Celts check: `python3 -I tools/library/celt_check.py <dir> <id> ...` uses the metadata API to find each `_djvu.txt` (the `bim_` scans have other file names), then prints the Celt/Kelt hits with their context. Read the context: Celts meaning only the Gauls, or a rebuttal (Roberts, Pughe, Morgan), passes.
+- Shortlist of 23 Nov: /mnt/project-files/library-sweep/cymry-books-shortlist-23nov.md.
