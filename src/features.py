@@ -7,7 +7,7 @@
 import hywel as _HY  # Hywel Dda long read (src/hywel.py)
 
 STORIES = [
- dict(id="castles", era="medieval", art="castle", mins=11,
+ dict(id="castles", era="medieval", art="castle", mins=13,
   en="Why does Wales have so many castles?", cy="Pam mae cymaint o gestyll yng Nghymru?",
   sumEn="More than 800 castle sites in a country you can drive across in an afternoon. Each one is a record of somebody trying to take Wales, or to hold it.",
   sumCy="Mwy nag 800 o safleoedd cestyll mewn gwlad y gallwch yrru ar ei thraws mewn prynhawn. Mae pob un yn gofnod o rywun yn ceisio cipio Cymru, neu ei dal.",
@@ -108,7 +108,7 @@ STORIES = [
 
  _HY.STORY,
 
- dict(id="coal", era="industrial", art="pit", mins=10,
+ dict(id="coal", era="industrial", art="pit", mins=12,
   links=[("story-aberfan.html", "Aberfan, 21 October 1966: the village that never forgot its children", "Aberfan, 21 Hydref 1966: y pentref nad anghofiodd ei blant")],
   en="Coal: the fuel of an empire, and its price", cy="Glo: tanwydd ymerodraeth, a’i bris",
   sumEn="In 1913 the valleys of south Wales powered navies and railways across the world. A century later the last deep mine had closed. This is what coal built, and what it cost.",
@@ -178,7 +178,7 @@ STORIES = [
    "Mae’r rhan fwyaf o’r pennau pyllau wedi mynd ac mae’r cymoedd yn wyrdd eto. Gwnaed Blaenafon, lle tyfodd haearn a glo gyda’i gilydd, yn Safle Treftadaeth y Byd yn 2000.[[cite:g76-cadw-blaenavon]] Mae Pwll Mawr, sydd bellach yn Amgueddfa Lofaol Cymru, yn dal i fynd ag ymwelwyr 90 metr dan ddaear, mewn helmedau a lamp drom ar y gwregys, dan arweiniad dynion a fu unwaith yn gweithio’r gwythiennau.[[cite:g72-mw-bigpittour]]",
    "Gadawodd y maes glo ei lais hefyd. Daeth Idris Davies yn fardd y cymoedd glofaol, a galwodd T. S. Eliot, a ddewisodd ei Selected Poems, ei waith y cofnod barddonol gorau a wyddai amdano o gyfnod arbennig mewn lle arbennig.[[cite:pm-idav-dwb]] Cododd y glowyr danwydd ymerodraeth â’u dwylo, ac â’r ceiniogau a oedd dros ben codasant lyfrgelloedd, corau a gwasanaeth iechyd y mae Prydain gyfan yn ei rannu heddiw. Dyna, lawn cymaint â’r glo, yr hyn a roddodd y cymoedd i’r byd."]),
 
- dict(id="protest", era="medieval", art="torch", mins=10,
+ dict(id="protest", era="medieval", art="torch", mins=13,
   en="A nation of protest", cy="Cenedl o brotestwyr",
   sumEn="A red flag in Merthyr, farmers in petticoats smashing tollgates, an army of Chartists marching on Newport. Nineteenth-century Wales did not go quietly.",
   sumCy="Baner goch ym Merthyr, ffermwyr mewn peisiau’n malu tollbyrth, byddin o Siartwyr yn gorymdeithio ar Gasnewydd. Nid aeth Cymru’r bedwaredd ganrif ar bymtheg yn dawel.",
@@ -243,7 +243,7 @@ STORIES = [
    "Pan gynlluniodd Lerpwl foddi Cwm Tryweryn, galwodd papur Y Seren yn 1956 ar ‘ysbryd Beca’, ac mae enw Rebeca wedi dychwelyd dro ar ôl tro.[[cite:rr-bangor]] Yn 1962 arweiniodd darlith radio Saunders Lewis, Tynged yr Iaith, at sefydlu Cymdeithas yr Iaith Gymraeg,[[cite:mx-slewis-dwb]] a’i phrotest gyntaf oedd eistedd i lawr ar Bont Trefechan yn Aberystwyth ar 2 Chwefror 1963, gan atal y traffig a galw am statws swyddogol i’r Gymraeg.[[cite:dv-trefechan]] Ddau ddegawd yn ddiweddarach daeth streic y glowyr yn 1984.",
    "O’r faner goch ym Merthyr i’r bont yn Nhrefechan, anaml yr oedd y rhai a gymerodd ran yn bwerus, ac anaml yn gyfoethog. Dioddefodd llawer ohonynt o’r herwydd. Ond mae’r bleidlais, y bleidlais gudd, ffyrdd rhydd, degwm teg a Chymraeg â statws swyddogol i gyd yn bethau a fynnwyd unwaith ar strydoedd Cymru cyn eu hysgrifennu yn y gyfraith. Dadlau â grym yw un o’r edafedd hynaf yn stori Cymru, ac un o’r rhai mwyaf balch."]),
 
- dict(id="world", era="modern", art="ship", mins=10,
+ dict(id="world", era="modern", art="ship", mins=12,
   en="Wales and the wider world", cy="Cymru a’r byd mawr",
   sumEn="Welsh is spoken in Argentina, a city in Ukraine was founded by a man from Merthyr, and Cardiff’s docks drew people from fifty nations. The history of Wales does not stop at its borders.",
   sumCy="Siaredir Cymraeg yn yr Ariannin, sefydlwyd dinas yn Wcráin gan ŵr o Ferthyr, a denodd dociau Caerdydd bobl o hanner cant o wledydd. Nid yw hanes Cymru’n gorffen wrth ei ffiniau.",
