@@ -224,6 +224,8 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - Menu headings live in `NAV_GROUPS` (build.py): the twelve ages, then Ifan's six (People and history, Places and maps, Books and sources, Family and language, Play and learning, Media and site), every section page under one. A 4th item `"sub"` sets a link in under the one above, smaller (the Books and authors topics, `BA_TOPICS`). Wide screens: three columns; phones: headings start folded (site.js).
 - Home ways in (`src/head.html`): two pill buttons, search box, three slim cards. The intro has no dark box, just a soft text-shadow.
 - Phones: the words band (`.marquee`) and timeline age chips are grids two a row, never a sideways strip.
+- The words band glides by a GPU transform on `.track` (app.js), never by scrollLeft: scrolling snaps to whole pixels and repaints the picture-painted words, which stuttered (Ifan, 23 Nov).
+- Night grade: castle stone `color` cooled (0.8, 0.85, 1.0), crag and moor colours cooled, moonlight on the castle 2.3 at night, and a third finer rock grain (/115) on the mountain crags for crispness.
 - Castle hill blended into the land: `RIDGE_A` and the long skirt in the crag part of `tools/land3d.src.js`; rebuild hero3d.js (`npx esbuild`, three 0.160), raise `hero3d.js?v=`, retake `hero-land-*.webp`.
 
 ## Older entries
