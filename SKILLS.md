@@ -162,6 +162,11 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - `page(..., cy=(Welsh title, Welsh description))` gives the cy/ twin its own; without it the Welsh page takes its h1 and first real paragraph (`_lede_cy` in welshpages.py skips crumbs and picture credits).
 - `SEO.with_role(name, tagline, suffix)` makes people's titles "Name: what they were known for". `tidy_desc` now ends on a whole sentence when one of 90+ characters fits.
 
+### Google pages to ten minutes; companion intros for old texts (23 November 2026)
+- Pick pages from `notes/searchconsole-latest.json` (`pages`, most impressions first); measure each English page's built words with `short_reads.words` (target 2,230+). Queue: project file `google-pages/queue.md`.
+- Helpers: 5 pages each, no build (one build per batch by the thread); they fold `ADD`/`GROW`/`five_b1*` add-ons into the main text. Check `git log origin/main` first: the castles thread may already have done a page.
+- Old texts (`/en/texts/`): never change the translation; add a companion intro in a new `src/textintro_<batch>.py` as `INTRO["<id>"] = dict(en=[...], cy=[...], at=None)` with its own `CITES`. `src/textintro.py` loads them and `welshtexts.py` inserts them after the opening `|| ` rows (`at=n`: after n lines).
+
 ### Bringing long reads to ten minutes with helpers (23 November 2026)
 - Measure with `short_reads.words` on the built page (it counts chip labels too, about 300–500 words over the bare text); aim for 2,300 built words and set `mins` = round(words/220). Old `mins` were set by hand and often wrong.
 - Helpers in their own worktrees, grouped so no two edit one file; each merges the thread branch first (worktrees start on an old base). A module with no `CITES` needs one plus an import in `src/cites.py`, or put keys in a new `src/proper_<name>.py` (loaded automatically).
