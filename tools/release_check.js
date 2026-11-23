@@ -111,7 +111,7 @@ function checkLinks() {
 
 /* ---------- 3–6. in the browser ---------- */
 const PAGES = [
-  ["home", "/"], ["home-cy", "/cy/"], ["timeline", "/en/timeline"], ["map", "/en/map"],
+  ["home", "/"], ["home-cy", "/cy/"], ["timeline", "/en/timeline"], ["map", "/en/places/"],
   ["person", "/en/people/owain-glyndwr"], ["person-cy", "/cy/pobl/owain-glyndwr"], ["long-read", "/en/long-reads/welsh-not"], ["teachers", "/en/teachers"],
 ];
 async function browser(origin, lastSel) {

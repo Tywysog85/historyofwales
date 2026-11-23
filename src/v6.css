@@ -1513,3 +1513,9 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 .nav .nav-inline li.two a { white-space: normal; display: inline-block; max-width: 8em; line-height: 1.12; text-align: center; padding: .15rem 0 }
 @media (min-width: 1120px) { .nav .nav-inline, html.cy .nav .nav-inline { gap: 0 .6rem } .nav .nav-inline a, html.cy .nav .nav-inline a { font-size: .84rem } .journey-chip .jc-l, .search-btn .sb-l { display: none } }
 @media (min-width: 1120px) and (max-width: 1199px) { .nav .nav-inline, html.cy .nav .nav-inline { gap: 0 .45rem } .nav .nav-inline a, html.cy .nav .nav-inline a { font-size: .8rem } .nav .nav-inline li.two a { max-width: 8em } }
+
+/* The Menu's big list: numbers stay on one line ("08", not 0 over 8) and words never break in the middle ("Monuments");
+   a long name wraps at its spaces only (Ifan, 23 Nov 2026). */
+.menu-big a { overflow-wrap: normal; word-break: normal; hyphens: manual }
+.menu-big .n { flex: none; white-space: nowrap; overflow-wrap: normal }
+.menu-groups a, .menu-more a { overflow-wrap: normal; word-break: normal }
