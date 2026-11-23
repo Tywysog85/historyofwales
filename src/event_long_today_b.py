@@ -616,7 +616,7 @@ LONG["The slate landscape, World Heritage"] = dict(
         'charles': fig('Penrhyn Slate Quarry (1534231).jpg', 'Geoff Charles', SA4, 'Penrhyn Slate Quarry, photographed by Geoff Charles', 'Chwarel Lechi’r Penrhyn, wedi’i thynnu gan Geoff Charles', 1822, 1200),
     },
     en=[
-        "In July 2021 the slate landscape of north-west Wales was inscribed by UNESCO as a World Heritage Site, the UK’s thirty-third.[[cite:g13-bbc-slatewhs,sl-unesco]]",
+        "In July 2021 the slate landscape of north-west Wales (Gwynedd) was inscribed by UNESCO as a World Heritage Site, the UK’s thirty-third.[[cite:g13-bbc-slatewhs,sl-unesco]]",
         "|| Inscribed | 28 July 2021",
         "|| Parts | Six",
         "|| Railways | Ffestiniog and Talyllyn",
@@ -630,7 +630,7 @@ LONG["The slate landscape, World Heritage"] = dict(
         "!! charles",
     ],
     cy=[
-        "Ym mis Gorffennaf 2021 rhoddwyd tirwedd llechi gogledd-orllewin Cymru gan UNESCO ar Restr Treftadaeth y Byd, y trydydd safle ar ddeg ar hugain yn y Deyrnas Unedig.[[cite:g13-bbc-slatewhs,sl-unesco]]",
+        "Ym mis Gorffennaf 2021 rhoddwyd tirwedd llechi gogledd-orllewin Cymru (Gwynedd) gan UNESCO ar Restr Treftadaeth y Byd, y trydydd safle ar ddeg ar hugain yn y Deyrnas Unedig.[[cite:g13-bbc-slatewhs,sl-unesco]]",
         "|| Ar y Rhestr | 28 Gorffennaf 2021",
         "|| Rhannau | Chwech",
         "|| Rheilffyrdd | Ffestiniog a Thalyllyn",

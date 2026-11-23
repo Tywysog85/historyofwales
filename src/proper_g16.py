@@ -87,8 +87,8 @@ CITES["g16-bbc-nsm2024"] = dict(short=("BBC News, 2024", "BBC News, 2024"), t="N
     url="https://www.bbc.com/news/articles/cdd09g2z2z4o", lang="en")
 CITES["g16-bbc-slatewhs"] = dict(short=("BBC News, 2021", "BBC News, 2021"), t="Wales’ slate landscape wins World Heritage status",
     by=("BBC News, July 2021", "BBC News, Gorffennaf 2021"),
-    note=("The slate landscape of north-west Wales became the UK’s 33rd UNESCO World Heritage Site; the bid leader Dafydd Wigley addressed the committee by video link from the National Slate Museum in Llanberis.",
-          "Daeth tirwedd lechi gogledd-orllewin Cymru yn 33ain Safle Treftadaeth y Byd UNESCO yn y DU; anerchodd arweinydd y cais, Dafydd Wigley, y pwyllgor drwy gyswllt fideo o’r Amgueddfa Lechi Genedlaethol yn Llanberis."),
+    note=("The slate landscape of north-west Wales (Gwynedd) became the UK’s 33rd UNESCO World Heritage Site; the bid leader Dafydd Wigley addressed the committee by video link from the National Slate Museum in Llanberis.",
+          "Daeth tirwedd lechi gogledd-orllewin Cymru (Gwynedd) yn 33ain Safle Treftadaeth y Byd UNESCO yn y DU; anerchodd arweinydd y cais, Dafydd Wigley, y pwyllgor drwy gyswllt fideo o’r Amgueddfa Lechi Genedlaethol yn Llanberis."),
     url="https://www.bbc.co.uk/news/uk-wales-57986167", lang="en")
 CITES["g16-irr-firequeen"] = dict(short=("Industrial Railway Record, 1970", "Industrial Railway Record, 1970"), t="Fire Queen",
     by=("A. R. Etherington, The Industrial Railway Record no. 29, February 1970, pp. 202–203", "A. R. Etherington, The Industrial Railway Record rhif 29, Chwefror 1970, tt. 202–203"),

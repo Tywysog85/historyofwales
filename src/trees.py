@@ -321,7 +321,7 @@ TREES = [
   introEn="Bleddyn ap Cynfyn and his heirs, who ruled Powys from Mathrafal. After 1160 the line divided into Powys Wenwynwyn in the south and Powys Fadog in the north, whose heir was Owain Glyndŵr.",
   introCy="Bleddyn ap Cynfyn a’i etifeddion, a reolodd Bowys o Fathrafal. Wedi 1160 rhannodd y llinach yn Bowys Wenwynwyn yn y de a Phowys Fadog yn y gogledd, ac Owain Glyndŵr oedd ei hetifedd."),
  dict(id="gwent", root=GWENT, realm="glywysing", era="saints", en="Gwent and Glywysing: the house of Tewdrig", cy="Gwent a Glywysing: tŷ Tewdrig",
-  introEn="The kings of the south-east, from the saint-king Tewdrig to Athrwys ap Meurig, whom Welsh tradition holds was Arthur.",
+  introEn="The kings of the south-east (Gwent and Morgannwg), from the saint-king Tewdrig to Athrwys ap Meurig, whom Welsh tradition holds was Arthur.",
   introCy="Brenhinoedd y de-ddwyrain, o’r sant-frenin Tewdrig i Athrwys ap Meurig, sef Arthur yn ôl traddodiad Cymru."),
  dict(id="coeling", root=COELING, realm="rheged", era="saints", en="The Coeling: the Men of the North", cy="Y Coeling: Gwŷr y Gogledd",
   introEn="Bonedd Gwŷr y Gogledd, the descent of the Men of the North, kept in Wales for a thousand years: Urien and Owain of Rheged, Llywarch Hen, Clydno Eidyn, Gwenddolau, Pabo Post Prydain and Saint Deiniol, all of one line.",

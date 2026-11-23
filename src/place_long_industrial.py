@@ -167,7 +167,7 @@ LONG["dinorwig"] = dict(
         "## The quarry grows",
         "The ‘Great New Quarry’ of Dinorwig was opened in 1787 and was worked by the Assheton Smith family of the Faenol estate, who from the 1790s built up the wharves and docks of Port Dinorwic, Y Felinheli, on the Menai Strait, from which the slate went out by sea.[[cite:g16-mw-storyofslate,g16-coflein-dinorwic,g21-cadw-felinheli,g21-coflein-felinheli]]",
         "## Slate for the world",
-        "In 1898 the slate trade of Wales reached its peak, with 17,000 men producing 485,000 tons, and by the late 19th century north-west Wales made about a third of the world’s roofing slates.[[cite:g12-mw-slate,slate-unesco]]",
+        "In 1898 the slate trade of Wales reached its peak, with 17,000 men producing 485,000 tons, and by the late 19th century north-west Wales (Gwynedd) made about a third of the world’s roofing slates.[[cite:g12-mw-slate,slate-unesco]]",
         "## The caban",
         "In the caban the quarrymen gathered to eat their meals and to discuss all sorts of subjects, often in heated debate. The President of the Caban was elected by his fellow workers, an unpaid office, and his was the final word.[[cite:lp-dinorwig-caban]]",
         "## A son of Llanberis",

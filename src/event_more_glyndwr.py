@@ -32,7 +32,7 @@ ADD["Statute of Rhuddlan"] = dict(en=[
     "## An ordinance of the king",
     "The Statute of Rhuddlan was also called the Statute of Wales, Statutum Walliae. It was not an act of Parliament but the king’s own charter ‘to all his subjects of his land of Snowdon’, made after the laws and customs of Wales had been ‘diligently heard and fully understood’ before him and his nobles.[[cite:g19-bowen-statute]]",
     "## New lordships",
-    "After the conquest Edward made new lordships of the March in the north-east. He gave Chirkland to Roger Mortimer, and at Holt on the Dee a new castle was raised as the centre of another new lordship.[[cite:lp-chirk-coflein,g19-coflein-dinasbran]] In Powys, Gruffudd ap Gwenwynwyn was given back his lands.[[cite:g19-coflein-powis]]",
+    "After the conquest Edward made new lordships of the March in the north-east (Clwyd). He gave Chirkland to Roger Mortimer, and at Holt on the Dee a new castle was raised as the centre of another new lordship.[[cite:lp-chirk-coflein,g19-coflein-dinasbran]] In Powys, Gruffudd ap Gwenwynwyn was given back his lands.[[cite:g19-coflein-powis]]",
     "## An exchequer at Caernarfon",
     "Anglesey, Caernarfon and Merioneth were made shires under the Justice of Snowdon, whose seat was at Caernarfon, with courts of chancery and exchequer for North Wales. Flint, made from the cantref of Tegeingl, Maelor Saesneg and Hope, was to answer to the Justice of Chester.[[cite:g19-bowen-statute]]",
     "## The south and the March",
@@ -49,7 +49,7 @@ ADD["Statute of Rhuddlan"] = dict(en=[
     "## Ordinhad y brenin",
     "Gelwid Statud Rhuddlan hefyd yn Statud Cymru, Statutum Walliae. Nid deddf Seneddol mohoni ond siarter y brenin ei hun ‘i’w holl ddeiliaid yn ei dir yn Eryri’, a wnaed wedi i gyfreithiau ac arferion Cymru gael eu ‘clywed yn ddyfal a’u deall yn llawn’ ger ei fron ef a’i bendefigion.[[cite:g19-bowen-statute]]",
     "## Arglwyddiaethau newydd",
-    "Wedi’r goncwest gwnaeth Edward arglwyddiaethau newydd yn y Mers yn y gogledd-ddwyrain. Rhoddodd y Waun i Roger Mortimer, ac yn Holt ar afon Dyfrdwy codwyd castell newydd yn ganolfan arglwyddiaeth newydd arall.[[cite:lp-chirk-coflein,g19-coflein-dinasbran]] Ym Mhowys, cafodd Gruffudd ap Gwenwynwyn ei diroedd yn ôl.[[cite:g19-coflein-powis]]",
+    "Wedi’r goncwest gwnaeth Edward arglwyddiaethau newydd yn y Mers yn y gogledd-ddwyrain (Clwyd). Rhoddodd y Waun i Roger Mortimer, ac yn Holt ar afon Dyfrdwy codwyd castell newydd yn ganolfan arglwyddiaeth newydd arall.[[cite:lp-chirk-coflein,g19-coflein-dinasbran]] Ym Mhowys, cafodd Gruffudd ap Gwenwynwyn ei diroedd yn ôl.[[cite:g19-coflein-powis]]",
     "## Siecr yng Nghaernarfon",
     "Gwnaed Môn, Caernarfon a Meirionnydd yn siroedd dan Ustus Eryri, a’i sedd yng Nghaernarfon, gyda llysoedd siawnsri a siecr i Ogledd Cymru. Roedd y Fflint, a wnaed o gantref Tegeingl, Maelor Saesneg a’r Hob, i ateb i Ustus Caer.[[cite:g19-bowen-statute]]",
     "## Y de a’r Mers",
@@ -757,7 +757,7 @@ ADD["Battle of Bryn Glas"] = dict(en=[
 
 ADD["Owain sweeps the south"] = dict(en=[
     "## The road south",
-    "Early in 1403 Owain’s men freed the town of Hope in the north-east, and on 24 June the Welsh of Brycheiniog attacked Brecon Castle.[[cite:k5-ogs-1403]] Then Owain marched down the Tywi valley.[[cite:g19-bradley-1403]]",
+    "Early in 1403 Owain’s men freed the town of Hope in the north-east (Clwyd), and on 24 June the Welsh of Brycheiniog attacked Brecon Castle.[[cite:k5-ogs-1403]] Then Owain marched down the Tywi valley.[[cite:g19-bradley-1403]]",
     "## Oaths in Carmarthenshire",
     "As he came, all the gentry of Carmarthenshire rose and joined him.[[cite:g19-bradley-south]]",
     "## Carreg Cennen",
@@ -776,7 +776,7 @@ ADD["Owain sweeps the south"] = dict(en=[
     "Henry IV reached Carmarthen on a royal expedition on 24 September, and in November a French fleet joined Owain in an attack on Caernarfon Castle.[[cite:k5-ogs-1403]]",
 ], cy=[
     "## Y ffordd i’r de",
-    "Yn gynnar yn 1403 rhyddhaodd gwŷr Owain dref yr Hob yn y gogledd-ddwyrain, ac ar 24 Mehefin ymosododd Cymry Brycheiniog ar gastell Aberhonddu.[[cite:k5-ogs-1403]] Yna gorymdeithiodd Owain i lawr dyffryn Tywi.[[cite:g19-bradley-1403]]",
+    "Yn gynnar yn 1403 rhyddhaodd gwŷr Owain dref yr Hob yn y gogledd-ddwyrain (Clwyd), ac ar 24 Mehefin ymosododd Cymry Brycheiniog ar gastell Aberhonddu.[[cite:k5-ogs-1403]] Yna gorymdeithiodd Owain i lawr dyffryn Tywi.[[cite:g19-bradley-1403]]",
     "## Llwon yn sir Gaerfyrddin",
     "Wrth iddo ddod, cododd holl fonedd sir Gaerfyrddin ac ymuno ag ef.[[cite:g19-bradley-south]]",
     "## Carreg Cennen",

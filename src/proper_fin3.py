@@ -36,8 +36,8 @@ CITES["fin3-star-erddig"] = dict(short=("Shropshire Star", "Shropshire Star"), t
 
 CITES["fin3-cadw-croeslwyd"] = dict(short=("Cadw scheduled monument", "Heneb gofrestredig Cadw"), t="Cross on Croes Lwyd Farm, Raglan (scheduled monument MM156)",
     by=("Cadw scheduled monument description, as published by Ancient Monuments UK", "Disgrifiad Cadw o’r heneb gofrestredig, fel y’i cyhoeddwyd gan Ancient Monuments UK"),
-    note=("A free-standing medieval cross in a cottage garden on Broom Lane, Raglan, scheduled in 1962: an octagonal shaft 1.2 m high and a worn, short-armed cross head about 0.5 m high, carved from one stone; one of the few crosses in south-east Wales whose shaft and head survived the Reformation.",
-          "Croes ganoloesol ar ei phen ei hun mewn gardd bwthyn ar Broom Lane, Rhaglan, a gofrestrwyd yn 1962: coes wythochrog 1.2 m o uchder a phen croes treuliedig â breichiau byr tua 0.5 m o uchder, wedi’u cerfio o un garreg; un o’r ychydig groesau yn ne-ddwyrain Cymru y goroesodd eu coes a’u pen y Diwygiad."),
+    note=("A free-standing medieval cross in a cottage garden on Broom Lane, Raglan, scheduled in 1962: an octagonal shaft 1.2 m high and a worn, short-armed cross head about 0.5 m high, carved from one stone; one of the few crosses in south-east Wales (Gwent and Morgannwg) whose shaft and head survived the Reformation.",
+          "Croes ganoloesol ar ei phen ei hun mewn gardd bwthyn ar Broom Lane, Rhaglan, a gofrestrwyd yn 1962: coes wythochrog 1.2 m o uchder a phen croes treuliedig â breichiau byr tua 0.5 m o uchder, wedi’u cerfio o un garreg; un o’r ychydig groesau yn ne-ddwyrain Cymru (Gwent a Morgannwg) y goroesodd eu coes a’u pen y Diwygiad."),
     url="https://ancientmonuments.uk/129165-cross-on-croes-lwyd-farm-raglan", lang="en")
 
 CITES["fin3-nwpw-site"] = dict(short=("North Wales Pilgrim’s Way", "Taith Pererin Gogledd Cymru"), t="Taith Pererin Gogledd Cymru ~ North Wales Pilgrim’s Way",

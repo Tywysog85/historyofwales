@@ -83,6 +83,12 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Fixing faults in a 3D court from screenshots (Llys Rhosyr, 23 November 2026)
+- Shoot views straight from the 3D: serve `_site`, Playwright with swiftshader, `LLYS3D.view(x, y, z, lookX, lookY, lookZ, fov)` (the first view after start is lost to the opening fly-in: shoot a dummy first). `LLYS3D.pick(nx, ny)` names the material under a point; to find a stray piece, list the vertices of each scene mesh inside a box.
+- Flicker (z-fighting) comes from two faces in the same place: the voussoir ring and the wall over an arched door, a footing's end and a doorway's side, a zero-height box over a full-height gap. Move one 1 to 3 cm, or don't make it.
+- Curved faces of an extruded arch: set their texture by angle times radius (and depth), or the stones stretch. Furniture: `chair()` and `trestle()` build real joinery; metal with high `metalness` and no reflections draws black, keep iron near .35.
+- A light at the height of a table top leaves the top black: raise it. Retake the stop pictures with `tools/court_stills.js ... llys` afterwards.
+
 ### Deep-link sub-headings and link buttons in long text (23 November 2026)
 `prose()` (build.py) now takes `"### Heading {#anchor}"` (an h3 with a fixed id, same id in EN and CY, not in "On this page") and `"-> page.html#anchor | words"` (one link button inside the text). listen.py skips the link lines. Used for the Newport Rising "What the records tell us" section and its cross-links from A nation of protest and the Westgate. Hansard 1839 is at api.parliament.uk/historic-hansard (take slugs from the sitting index); Gwent Archives' Chartist guide PDF and People's Collection Wales "Newport Chartists vol./p." pages hold the trial papers.
 
@@ -167,6 +173,11 @@ Add the address to `src/linkfix.py`: MOVED (new page, or a web.archive.org copy;
 - One helper, `hwFindMe(towns, ok, fail)` in `src/static/site.js`, serves the home map, the Map page and the day planner: it watches for up to 8 seconds with `enableHighAccuracy: true, maximumAge: 0` and keeps the closest fix (a quick cached call on a PC often gets an internet-connection guess miles out).
 - Fix rougher than 2 km: still used, with a plain note to type a town instead. Nearest Welsh town over 35 km away: starts from that town and says so. Refused, off or too slow: a message saying how to turn Location on.
 - Test with Playwright `newContext({ geolocation: {latitude, longitude, accuracy}, permissions: ['geolocation'] })`; no permissions = refused.
+
+### Naming the Welsh region beside a bare area (23 November 2026)
+- "South-east Wales" / "y de-ddwyrain" etc. get the region once per paragraph: (Gwent and Morgannwg / Gwent a Morgannwg), (Dyfed), (Gwynedd), (Clwyd). Welsh mutations count: ne-, dde-, ngogledd-, ogledd-.
+- Skip it when the paragraph already names a place or kingdom there, in directions (to the, from the, a wall or corner), headings, quotes, source titles, and when it means Britain, Cornwall/Devon or the Old North.
+- Script used: regex scan of `src/**/*.py` with those filters, then a hand check of every bare "the south-east" before writing (218 added on 23 Nov).
 
 ## Index of the archive (`notes/skills-archive.md`)
 
@@ -444,6 +455,11 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 
 ### Ages bar above the timeline; a swipe row that widened the phone page (23 November 2026)
 `<nav class="tl-ages">` in `src/timeline_section.html`, filled by `renderAgesBar()` in app.js ("Timeline: ages bar") from `ERAS`, so it follows ages12.py. Each tile links to `#era-<id>`; `agesJump()` clears a filter that hides that age, then scrolls; `agesMark()` (called from `setActive`) lights the age you are reading. The coloured strip in the year box (`#dial-bar`) jumps too. CSS in `src/browse.css`. Lesson: a `.vh` (position absolute) span inside an `overflow-x: auto` row escapes the row unless the row is `position: relative`, and on phones that silently zooms the whole page out (check `innerWidth` stays 390 on an iPhone 13).
+
+### A landing page outside the Menu, and timeline dates with no short page (Welsh overseas, 23 November 2026)
+- `src/overseas.py` builds `welsh-overseas.html` (/en/welsh-overseas): a top-level page needs no SECTIONS entry; findable() is met by links from the topic guide, A to Z and quick answers (titles in `refpages._GENERAL`). Its reading list is `refs2.PAGES["welsh-overseas"]`.
+- `eventpages.FOLD` {event title: slug}: a dated timeline event that is told in full elsewhere gets no short page; its links open that event page (every new page 10 minutes).
+- Person pages written by helpers in parallel each go in their own file (`person_long_overseas_a/b/c.py`, loaded by name in person_long.py), so no two edit one file.
 
 ### Sport pages in their own file, and checking facts when news sites are blocked (Calzaghe, Johnny Owen, 23 November 2026)
 - Boxers' ten-minute pages live in `src/person_long_boxers.py` (loaded in `person_long.py` FILES); add Monday's boxers there. A person's old write-up and top-ups are removed when the page is rewritten, keeping their CITES for reuse.

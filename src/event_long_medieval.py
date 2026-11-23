@@ -1648,7 +1648,7 @@ LONG["Treaty of Aberconwy"] = dict(
         "Yn haf 1277 daeth Edward am Eryri ar hyd ffordd yr arfordir o Gaer, gan godi amddiffynfeydd yn y Fflint a Rhuddlan. Llosgodd llynges o’r Pum Porthladd gynhaeaf Môn, gan fygwth Llywelyn â newyn.[[cite:g07-lloyd-1277]]",
         "!! edward",
         "## Yr amodau",
-        "Cadwodd Llywelyn y teitl Tywysog Cymru, gyda Gwynedd i’r gorllewin o Gonwy ac arglwyddiaeth ar bum arglwyddiaeth fechan o amgylch Eryri. Cafodd ei frawd Dafydd diroedd y brenin yn y gogledd-ddwyrain, a rhyddhawyd ei frawd Owain Goch o’r diwedd a’i wneud yn arglwydd ar ran o Lŷn.[[cite:g07-dwb-llywg,g07-dwb-dafyddg,g07-dwb-owaingoch]]",
+        "Cadwodd Llywelyn y teitl Tywysog Cymru, gyda Gwynedd i’r gorllewin o Gonwy ac arglwyddiaeth ar bum arglwyddiaeth fechan o amgylch Eryri. Cafodd ei frawd Dafydd diroedd y brenin yn y gogledd-ddwyrain (Clwyd), a rhyddhawyd ei frawd Owain Goch o’r diwedd a’i wneud yn arglwydd ar ran o Lŷn.[[cite:g07-dwb-llywg,g07-dwb-dafyddg,g07-dwb-owaingoch]]",
         "## Heddwch am ychydig",
         "Y flwyddyn ganlynol, ar 13 Hydref 1278, priododd Llywelyn Elinor de Montfort yng Nghaerwrangon, a’r brenin yno, a theyrnasodd yn ei flaen yng Ngwynedd fel Tywysog Cymru.[[cite:g07-dwb-llywg]]",
     ],

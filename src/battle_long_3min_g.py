@@ -108,7 +108,7 @@ LONG["narberth1220"] = dict(
     people=["llywelyn-fawr", "rhys-gryg"],
     refs=REFS,
     en=[
-        "In the first days of September 1220 Llywelyn ab Iorwerth led a great army into the south-west and threw down the castles of Narberth and Wiston, which the Flemings of Rhos had built against the Welsh. In five days he went round the whole of Rhos and Daugleddau, and the Flemings had to ask him for a truce.[[cite:b3g-brut-1220,b3g-lloyd-1220]]",
+        "In the first days of September 1220 Llywelyn ab Iorwerth led a great army into the south-west (Dyfed) and threw down the castles of Narberth and Wiston, which the Flemings of Rhos had built against the Welsh. In five days he went round the whole of Rhos and Daugleddau, and the Flemings had to ask him for a truce.[[cite:b3g-brut-1220,b3g-lloyd-1220]]",
         "## The Flemings of Rhos",
         "The Flemings had come to Dyfed a century before. About 1107, when the sea had drowned part of their own coast, Henry I gave them the land of Rhos, where Pembroke, Tenby and Haverford now stand.[[cite:g03-laws-flemings]] Haverford castle was first built about 1110 by Tancred the Fleming, and in 1213 King John granted it to William Marshal, Earl of Pembroke.[[cite:g03-hwtc-about]]",
         "Gerald of Wales called them a brave and hardy people, skilled in trade and in making woollen cloth, and ‘ever most hostile to the Welsh’.[[cite:b3e-gerald-flemings]] Wiston, Cas-wis, was one of their castles; the Welsh princes had fought over it as early as 1146.[[cite:ch1-brut-wiston]]",

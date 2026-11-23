@@ -140,7 +140,7 @@ CITES = dict([
          "Eric Ghey, Nancy Edwards, Robert Johnston and Rachel Pope, Internet Archaeology 23 (2007)",
          "Eric Ghey, Nancy Edwards, Robert Johnston a Rachel Pope, Internet Archaeology 23 (2007)",
          "A study of the round houses of Wales: settlements first enclosed in the first millennium BC were, by the Roman period, both open and enclosed; the north-west has mostly stone- and clay-built houses, and most stone-walled houses of Iron Age date probably carry on into the Roman period.",
-         "Astudiaeth o dai crwn Cymru: erbyn y cyfnod Rhufeinig roedd aneddiadau a gaewyd gyntaf yn y mileniwm cyntaf CC yn agored ac yn gaeedig; tai o gerrig a chlai sydd fwyaf yn y gogledd-orllewin, a pharhaodd y rhan fwyaf o dai muriau cerrig Oes yr Haearn i’r cyfnod Rhufeinig yn ôl pob tebyg.",
+         "Astudiaeth o dai crwn Cymru: erbyn y cyfnod Rhufeinig roedd aneddiadau a gaewyd gyntaf yn y mileniwm cyntaf CC yn agored ac yn gaeedig; tai o gerrig a chlai sydd fwyaf yn y gogledd-orllewin (Gwynedd), a pharhaodd y rhan fwyaf o dai muriau cerrig Oes yr Haearn i’r cyfnod Rhufeinig yn ôl pob tebyg.",
          url="https://intarch.ac.uk/journal/issue23/1/4.html"),
     _src("rr-cadw-dinlligwy", "Cadw", "Cadw", "More about Din Lligwy Hut Group", "Cadw, Welsh Government", "Cadw, Llywodraeth Cymru",
          "A Romano-British enclosure of stone-built huts, with coins and pottery of the third and fourth centuries; its people were local Britons who lived in round houses while taking up much of the Roman way of life.",

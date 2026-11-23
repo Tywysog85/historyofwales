@@ -383,6 +383,7 @@ PAGES = {
                    REFS["world"]["items"][0], YLF.WALES_SEA, ENCYC),
 }
 PAGES["topic-law"] = PAGES["laws"]
+PAGES["welsh-overseas"] = dict(REFS["world"], dwb=["michael-d-jones", "lewis-jones-patagonia", "edwyn-cynrig-roberts"])  # the Welsh overseas landing page (src/overseas.py)
 PAGES["trail-song"] = PAGES["topic-music"]
 PAGES["trail-women"] = PAGES["topic-women"]
 
@@ -668,7 +669,7 @@ SHELF_EXTRA["kings"] += [
      "The great Welsh historian goes looking for Arthur, with the BBC series of the same name.", "Yr hanesydd mawr o Gymro yn mynd i chwilio am Arthur, gyda chyfres y BBC o’r un enw.",
      "https://openlibrary.org/books/OL927220M/Excalibur"),
     (B, "Alan Wilson and Baram Blackett", "Arthur the War King", "1982–83; Cymroglyphics digital edition",
-     "Arthur as a real king of the Britons of the south-east.", "Arthur fel brenin go iawn ar Frythoniaid y de-ddwyrain.",
+     "Arthur as a real king of the Britons of the south-east (Gwent and Morgannwg).", "Arthur fel brenin go iawn ar Frythoniaid y de-ddwyrain.",
      "https://www.cymroglyphics.com/index.php?route=product/product&product_id=111"),
     (B, "Alan Wilson and Baram Blackett", "Arthur and the Charters of the Kings", "1981",
      "The Llandaff charters and the kings of Gwent and Glamorgan.", "Siarteri Llandaf a brenhinoedd Gwent a Morgannwg.",
