@@ -128,7 +128,7 @@ _ll("ct-lloyd-1176", "A History of Wales, ch. XV, pp. 548–549 and notes",
      "pencerdd’, with gifts from ‘the bounteous giver of the feast’; the musical chair went to one of Rhys’s own subjects and "
      "the poetic honours to the men of Gwynedd; ‘North and South joined to do honour in this memorable gathering to the prince "
      "whose gifts of leadership had made him the first Welshman of his time’; the original of the Brut, a contemporary "
-     "chronicle, is the authority for the event.",
+     "chronicle, is the authority for the event; the later Gwentian Brut is the sole authority for eisteddfodau in 1107 (for 1109) and 1135 (for 1136).",
      "Dathlwyd yr ŵyl fawr a gynhaliodd yr Arglwydd Rhys adeg Nadolig 1176 yng nghastell newydd Aberteifi, ac mae o ddiddordeb "
      "arbennig fel achlysur yr Eisteddfod gyntaf y mae cofnod dibynadwy ohoni; nid yw’r enw’n cael ei ddefnyddio, ond mae ei "
      "nodweddion yn ddigamsyniol: fe’i cyhoeddwyd ddeuddeng mis ymlaen llaw, yn ôl arfer a ddilynir o hyd, gyda chystadleuwyr o "
@@ -137,7 +137,7 @@ _ll("ct-lloyd-1176", "A History of Wales, ch. XV, pp. 548–549 and notes",
      "oedd pob gwobr, wedi’i hawgrymu, yn ddiau, gan y gadair a enillai’r pencerdd, gyda rhoddion gan noddwr hael y wledd; aeth "
      "cadair y gerdd i un o ddeiliaid Rhys ei hun a chlod y beirdd i wŷr Gwynedd; unodd y Gogledd a’r De yn y cynulliad cofiadwy "
      "hwn i anrhydeddu’r tywysog a oedd, drwy ei ddawn i arwain, yn Gymro cyntaf ei oes; cronicl cyfoes, gwreiddiol y Brut, yw’r "
-     "awdurdod am y digwyddiad."))
+     "awdurdod am y digwyddiad; y Brut Gwentaidd diweddarach yw’r unig awdurdod am eisteddfodau yn 1107 (am 1109) a 1135 (am 1136)."))
 _ll("ct-lloyd-pencerdd", "A History of Wales, ch. XIV, pp. 530–531",
     ("In the Welsh laws the ‘bardd teulu’ was the chief minstrel of the court, one of its twenty-four officers, whose duties "
      "towards the household troops included singing ‘The Monarchy of Pictland’ before the ranks arrayed for battle; the "
