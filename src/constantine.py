@@ -188,8 +188,14 @@ SEE = {
     "rowland-jones": ["william-owen-pughe", "theophilus-evans", "edward-lhuyd"],   # src/rowlandjones.py
     "william-owen-pughe": ["rowland-jones"],
     "theophilus-evans": ["rowland-jones"],
-    "joe-calzaghe": ["lauren-price", "johnny-owen", "howard-winstone"],   # src/person_long_boxers.py
-    "johnny-owen": ["howard-winstone", "joe-calzaghe", "lauren-price"],
+    "joe-calzaghe": ["lauren-price", "johnny-owen", "howard-winstone", "jimmy-wilde", "freddie-welsh"],   # src/person_long_boxers.py
+    "johnny-owen": ["howard-winstone", "joe-calzaghe", "lauren-price", "jimmy-wilde"],
+    "lauren-price": ["joe-calzaghe", "johnny-owen", "howard-winstone", "jimmy-wilde"],
+    "freddie-welsh": ["jim-driscoll", "jimmy-wilde", "tommy-farr", "joe-calzaghe"],   # src/person_long_boxers_b.py
+    "jim-driscoll": ["freddie-welsh", "jimmy-wilde", "tommy-farr", "howard-winstone"],
+    "jimmy-wilde": ["jim-driscoll", "freddie-welsh", "tommy-farr", "howard-winstone", "joe-calzaghe"],
+    "tommy-farr": ["jimmy-wilde", "jim-driscoll", "howard-winstone", "johnny-owen"],
+    "howard-winstone": ["johnny-owen", "jimmy-wilde", "joe-calzaghe", "tommy-farr", "lauren-price"],
 }
 # The long read that each person page points to (build.py, in the same line)
 SEE_STORY = {
