@@ -498,6 +498,8 @@ NAV_GROUPS = [
 NAV_MORE = [x[:3] for g in NAV_GROUPS for x in g[2]]  # the same links as one flat list
 SEARCH_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
 TIMELINE_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="6" cy="12" r="2.2" fill="currentColor"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><circle cx="18" cy="12" r="2.2" fill="currentColor"/><path d="M6 6v3M12 15v3M18 6v3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
+# Ages: three stacked layers, like the layers of time
+AGES_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 8l10 5 10-5-10-5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m2 12 10 5 10-5M2 16l10 5 10-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>'
 MAP_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 4v13.5M15 6.5V20" stroke="currentColor" stroke-width="2"/></svg>'
 
 
@@ -601,19 +603,21 @@ def nav(active="", skip="#main", home=False):
     top_cy = {h: (h, a, b) for h, a, b in NAV_TOP}
     main = "".join(li_one(h, a, "en") for h, a, b in NAV_TOP) + "".join(li_one(h, top_cy[h][2], "cy") for h in NAV_TOP_CY)
     # The Menu's big list (what phones see first): Home, then every top-bar link plus Ages, Play and Learn Welsh, A to Z in each language (Ifan, 20 Nov 2026)
+    # On phones Ages and Play are left out of this list (Ages has its own button in the bottom bar; Ifan, 21 Nov 2026): CSS hides .m-desk up to 760 px.
     def big_one(h, t, lang, n):
-        return f'<li class="l-{lang}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}><span class="n">{n:02d}</span>{e(t)}</a></li>'
+        desk = " m-desk" if h in ("index.html#chapters", "play.html") else ""
+        return f'<li class="l-{lang}{desk}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}><span class="n">{n:02d}</span>{e(t)}</a></li>'
     big = li("index.html", "Home", "Hafan", 1) + "".join(big_one(h, a, "en", i + 2) for i, (h, a, b) in enumerate(sorted(NAV_MAIN, key=lambda x: x[1].lower())))
     big += "".join(big_one(h, b, "cy", i + 2) for i, (h, a, b) in enumerate(sorted(NAV_MAIN, key=lambda x: cy_key(x[2]))))
     # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
     # On phones site.js folds all but Explore and Read (Read open so What’s new shows, Ifan 18 Nov 2026), so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
     more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
-    # Phones get a bar along the bottom with the four things people reach for most: Search, Timeline, Map and Menu.
+    # Phones get a bar along the bottom with the four things people reach for most: Search, Timeline, Ages and Menu (Ifan, 21 Nov 2026).
     def tab(h, a, b, icon):
         return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span>{bi(a, b)}</span></a>'
     tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
               f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
-              + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) + tab("map.html", "Map", "Map", MAP_SVG) +
+              + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) + tab("index.html#chapters", "Ages", "Oesoedd", AGES_SVG) +
               f'<button type="button" class="tb" data-menu aria-controls="menu" aria-expanded="false"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></button></nav>')
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
@@ -5394,16 +5398,13 @@ AGES_HTML = "".join(
     f'<div class="txt"><span class="span">{bi(x["spanEn"], x["spanCy"])}</span><h3>{bi(x["en"], x["cy"])}</h3><span class="q">{bi(*ERA_Q[x["id"]])}</span><p>{bi(x["blurbEn"], x["blurbCy"])}</p></div></a>'
     for i, x in enumerate(D.ERAS))
 # The scrolling words band under the hero (Ifan, 14 Nov 2026). Each word is a link to its page and is painted with a picture
-# (src/static/mq/<key>.webp, made by tools/make_marquee_pictures.py). The top row drifts one way; the row under it drifts the
-# other way with other words (MARQ2), smaller and gold. Between the words fly a little red dragon and a daffodil,
+# (src/static/mq/<key>.webp, made by tools/make_marquee_pictures.py). It drifts by itself (the gold second row was taken out,
+# Ifan 21 Nov 2026). Between the words fly a little red dragon and a daffodil,
 # turn and turn about, so keep an even number of words or two dragons meet where the band loops.
-MARQ = [("Castles", "Cestyll", "story-castles.html", "castles"), ("Kings", "Brenhinoedd", "kings.html", "kings"),
-        ("Poets", "Beirdd", "trail-poets.html", "poets"), ("Saints", "Seintiau", "saints.html", "saints"),
-        ("Princes", "Tywysogion", "era-medieval.html", "princes"), ("Dragons", "Dreigiau", "legend-dragons.html", "dragons"),
-        ("Coal", "Glo", "story-coal.html", "coal"), ("Slate", "Llechi", "place-dinorwig.html", "slate"),
-        ("Song", "Cân", "trail-song.html", "song"), ("Language", "Iaith", "story-language.html", "language"),
-        ("Rebels", "Gwrthryfelwyr", "story-protest.html", "rebels"),
-        ("Legends", "Chwedlau", "legends.html", "legends")]
+# Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the six headings of the Menu, each painted with one of the pictures.
+MARQ = [("People and history", "Pobl a hanes", "people.html", "people"), ("Places and maps", "Lleoedd a mapiau", "maps.html", "places"),
+        ("Books and sources", "Llyfrau a ffynonellau", "library.html", "books"), ("Family and language", "Teulu ac iaith", "family-history.html", "family"),
+        ("Play and learning", "Chwarae a dysgu", "play.html", "play"), ("Media and site", "Cyfryngau a’r wefan", "videos.html", "media")]
 assert len(MARQ) % 2 == 0, "the words band needs an even number of words (dragon, daffodil, dragon...)"
 _MQ_DAFF = ('<svg class="mq-daff" viewBox="0 0 32 32"><path d="M15 31c.6-6 .8-10 1-14" stroke="#4f9a4a" stroke-width="2" fill="none" stroke-linecap="round"/>'
             '<path d="M16 26c-3-1-6-3-7-6 3 0 6 2 7 5" fill="#4f9a4a"/>'
@@ -5416,22 +5417,9 @@ def _mq_sep(i):
     return f'<i aria-hidden="true">{_MQ_DRAGON if i % 2 == 0 else _MQ_DAFF}</i>'
 
 
-# The gold row under it: more ways in, in the page's own language (English on English pages, Welsh on Welsh pages; Ifan,
-# 17 Nov 2026). It used to show the top row's words in the other language; these are different words so nothing repeats.
-MARQ2 = [("3D tours", "Teithiau 3D", "courts.html"), ("Long reads", "Erthyglau", "stories.html"),
-         ("Battles", "Brwydrau", "battles.html"), ("Laws", "Cyfreithiau", "laws.html"),
-         ("Druids", "Derwyddon", "story-druids.html"), ("Mabinogi", "Mabinogi", "mabinogion.html"),
-         ("Manuscripts", "Llawysgrifau", "manuscripts.html"), ("Symbols", "Symbolau", "symbols.html"),
-         ("Towns", "Trefi", "towns.html"), ("Maps", "Mapiau", "maps.html"), ("Books", "Llyfrau", "books-and-authors.html"),
-         ("Family history", "Hanes teulu", "family-history.html"), ("Quizzes", "Cwisiau", "quiz.html")]
-assert not {a for a, *_ in MARQ2} & {a for a, *_ in MARQ}, "the two rows of the words band must not repeat a word"
-
-
 # two copies of the top row so it can loop for ever; the second copy is hidden from screen readers and the Tab key.
-# The gold row is hidden from screen readers and the Tab key (its pages are all in the menu and on the section pages).
 MARQUEE = "".join(f'<a class="mq-{k}" href="{u}" draggable="false">{bi(a, b)}</a>{_mq_sep(i)}' for i, (a, b, u, k) in enumerate(MARQ)) + \
     "".join(f'<a class="mq-{k}" href="{u}" draggable="false" tabindex="-1" aria-hidden="true">{bi(a, b)}</a>{_mq_sep(i)}' for i, (a, b, u, k) in enumerate(MARQ))
-MARQUEE2 = "".join(f'<a href="{u}" draggable="false" tabindex="-1">{bi(a, b)}</a><i></i>' for a, b, u in MARQ2) * 4
 
 
 # The "History of Wales" / "Hanes Cymru" line above the big Cymru was removed at Ifan's request (14 Nov 2026); the logo and the
@@ -5440,7 +5428,7 @@ HERO_NAME = ""
 
 
 def fill(fragment, active="", skip="#main", home=False):
-    return (fragment.replace("__NAV__", nav(active, skip, home)).replace("__SEARCHFIELD__", search_field()).replace("__HERONAME__", HERO_NAME).replace("__FOOTER__", footer()).replace("__AGES__", AGES_HTML).replace("__MARQUEE__", MARQUEE).replace("__MARQUEE2__", MARQUEE2)
+    return (fragment.replace("__NAV__", nav(active, skip, home)).replace("__SEARCHFIELD__", search_field()).replace("__HERONAME__", HERO_NAME).replace("__FOOTER__", footer()).replace("__AGES__", AGES_HTML).replace("__MARQUEE__", MARQUEE)
             .replace("__STORIES__", "".join(story_card(x, k == 0) for k, x in enumerate(home_stories())))
             .replace("__NSTORIES__", str(len(F.STORIES))).replace("__NPEOPLE__", str(len(D.PEOPLE))).replace("__NPLACES__", str(len(D.PLACES)))
             .replace("__NCASTLES_FMT__", f"{N_CASTLES:,}").replace("__NCASTLES__", str(N_CASTLES))

@@ -83,6 +83,9 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Home hero and words band tidy (23 November 2026)
+The words band is MARQ in build.py (one row now; the gold MARQ2 row is gone): six Menu headings, each with a picture class `.mq-<key>` in v6.css that reuses a `src/static/mq/*.webp`. Hero gap under "Cymru" and intro size are the last block of v6.css. To check CSS only, append the changed rules to `_site/site.css` and screenshot, no rebuild.
+
 ### Top bar in A to Z order, per language; finding pages missing from Menu (20 November 2026)
 `NAV_TOP` in build.py is the top bar (English A to Z); `NAV_TOP_CY` gives the Welsh order (Welsh alphabet: ch after c, ll after l). Each item is an `<li class="l-en">` or `l-cy`, so each language page keeps only its own row. To find section pages not reachable from home, top bar or Menu: list `_site/en/*.html` and check which are not linked from `_site/index.html` (the Menu is on every page). Check the bar at 1120 px in both languages (no wrap).
 
@@ -412,3 +415,6 @@ Line numbers are fixed: the archive does not change except for entries added at 
 - Checking Commons file names and sources when the cloud is blocked (19 November 2026): lines 1753–1755
 - 1700s books from two kinds of archive.org scan, and research files through the PC (19 November 2026): lines 1757–1760
 - Fact-checking a news article the cloud cannot open (Crymych fort, 19 November 2026): lines 1762–1765
+
+### Phone-only rows in the Menu, numbers without gaps (23 November 2026)
+To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_one()` in `nav()`, build.py); v6.css hides `.menu-big .m-desk` up to 760 px. The row numbers on phones come from a CSS counter (`counter(mb, decimal-leading-zero)`), so hidden rows leave no gap. Bottom bar (`tabbar` in `nav()`) is now Search, Timeline, Ages (`index.html#chapters`, `AGES_SVG`), Menu.
