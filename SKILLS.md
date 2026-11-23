@@ -93,6 +93,11 @@ The shelf (books-and-authors*.html) gathers every page's reference list. To keep
 - Curved faces of an extruded arch: set their texture by angle times radius (and depth), or the stones stretch. Furniture: `chair()` and `trestle()` build real joinery; metal with high `metalness` and no reflections draws black, keep iron near .35.
 - A light at the height of a table top leaves the top black: raise it. Retake the stop pictures with `tools/court_stills.js ... llys` afterwards.
 
+### Ten-minute castle sets, one file per castle (23 November 2026)
+- Each big castle's pages live in `src/{place,event,battle,person}_long_castle_<castle>.py`, loaded by name from the `CASTLES` list in `place_long.py`, `event_long.py`, `battle_long.py` and `person_long.py`. Helpers each take one castle, so no two edit one file; old `LONG`/`GROW`/`ADD` entries are cut whole (CITES kept).
+- Brief for helpers: `/mnt/project-files/castles-plan/helper-brief.md`; plan and counts: `castles-plan.md` beside it. Several castles had place pages under other ids (`cricieth`, `ybere`, `caerffili`): grep data.py, places2.py, places3.py first. New castles go in `places2.py` MORE_PLACES with a `photos.py` PLACE_PHOTOS line and a link in the `castles.py` entry.
+- Merging helper branches: `whatsnew.py` NEWS and `person_grow_medieval.py`'s empty-GROW tuple conflict often; keep both NEWS lines, and drop every rewritten person from the tuple.
+
 ### Deep-link sub-headings and link buttons in long text (23 November 2026)
 `prose()` (build.py) now takes `"### Heading {#anchor}"` (an h3 with a fixed id, same id in EN and CY, not in "On this page") and `"-> page.html#anchor | words"` (one link button inside the text). listen.py skips the link lines. Used for the Newport Rising "What the records tell us" section and its cross-links from A nation of protest and the Westgate. Hansard 1839 is at api.parliament.uk/historic-hansard (take slugs from the sitting index); Gwent Archives' Chartist guide PDF and People's Collection Wales "Newport Chartists vol./p." pages hold the trial papers.
 
