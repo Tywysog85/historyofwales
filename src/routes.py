@@ -56,6 +56,7 @@ CY_NAMES = {
     "story-home-front-wales": "y-ffrynt-cartref",
     "story-welsh-regiments-1944": "catrodau-cymru-1944",
     "story-welsh-at-cassino": "y-cymry-yn-cassino",
+    "story-welsh-presidents": "arlywyddion-o-dras-gymreig",
     "story-researching-the-war": "olrhain-rhyfel-teulu",
     "story-iron-and-tinplate": "haearn-a-thunplat",
     "story-civil-war": "y-rhyfel-cartref",

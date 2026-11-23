@@ -145,6 +145,7 @@ PAGE = {
     "story-wilson-blackett.html": "g:anci-maen-ceti",
     "story-brutus.html": "g:trea-red-book",
     "story-celts.html": "g:person-edward-lhuyd@50% 15%",
+    "story-welsh-presidents.html": "g:land-yr-wyddfa",  # Jefferson: "from near the mountain of Snowdon"
     "story-madog.html": "g:land-south-stack",
     "story-caradog.html": "g:person-caratacus",
     "story-macsen.html": "g:place-segontium",
