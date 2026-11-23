@@ -591,41 +591,6 @@ LONG["Owain Gwynedd"] = dict(
     refs=[GERALD, LLOYD, TURVEY],
 )
 
-LONG["The Lord Rhys"] = dict(
-    top="portrait",
-    figs={
-        "portrait": fig("Rice ap Gryffydd, Prince of Wales.jpg", "Jean Pierre Victor Dartiguenave", PD,
-                        "The Lord Rhys as an artist imagined him, from the collections of the National Library of Wales.",
-                        "Yr Arglwydd Rhys fel y dychmygodd arlunydd ef, o gasgliadau’r Llyfrgell Genedlaethol.", 1200, 1642),
-    },
-    en=[
-        "In 1155 Rhys ap Gruffudd, the son of Gwenllian, became ruler of Deheubarth. He was in his early twenties. In Welsh he is Yr Arglwydd Rhys, the Lord Rhys.[[cite:g07-dwb-rhys]]",
-        "|| Born | About 1132",
-        "|| Parents | Gruffudd ap Rhys and Gwenllian",
-        "|| Ruled | Deheubarth, 1155 to 1197",
-        "## Hard years",
-        "In 1158 Henry II took Ceredigion and much of Ystrad Tywi from him. In the great rising of 1164–5 Rhys seized Ceredigion and Emlyn, with the castles of Cardigan and Cilgerran, and in 1165 he stood with Owain Gwynedd against Henry’s great army.[[cite:g07-dwb-rhys,bt-crogen-brut]]",
-        "!! portrait",
-        "## Builder and patron",
-        "He built castles in the new style at Dinefwr and Cardigan. He founded Talley Abbey, protected Whitland, and Strata Florida was almost his own creation.[[cite:g07-dwb-rhys]]",
-        "## Head and shield",
-        "When he died in 1197 the chronicle called him “the head and shield and strength of the South and of all Wales”.[[cite:g07-brut-1197]]",
-    ],
-    cy=[
-        "Yn 1155 daeth Rhys ap Gruffudd, mab Gwenllian, yn rheolwr y Deheubarth. Roedd yn ei ugeiniau cynnar. Yn Gymraeg ef yw’r Arglwydd Rhys.[[cite:g07-dwb-rhys]]",
-        "|| Ganed | Tua 1132",
-        "|| Rhieni | Gruffudd ap Rhys a Gwenllian",
-        "|| Teyrnasu | Y Deheubarth, 1155 hyd 1197",
-        "## Blynyddoedd caled",
-        "Yn 1158 cymerodd Harri II Geredigion a llawer o Ystrad Tywi oddi arno. Yng ngwrthryfel mawr 1164–5 cipiodd Rhys Geredigion ac Emlyn, gyda chestyll Aberteifi a Chilgerran, ac yn 1165 safodd gydag Owain Gwynedd yn erbyn byddin fawr Harri.[[cite:g07-dwb-rhys,bt-crogen-brut]]",
-        "!! portrait",
-        "## Adeiladwr a noddwr",
-        "Cododd gestyll o’r math newydd yn Ninefwr ac Aberteifi. Sefydlodd Abaty Talyllychau, rhoddodd ei nawdd i Hendy-gwyn, ac Ystrad Fflur oedd ei greadigaeth ef i bob pwrpas.[[cite:g07-dwb-rhys]]",
-        "## Pen a tharian",
-        "Pan fu farw yn 1197 galwodd y cronicl ef yn ben a tharian a chadernid y Deheubarth a holl Gymru.[[cite:g07-brut-1197]]",
-    ],
-    refs=[TURVEY, LLOYD, R_R_DAVIES_AGE],
-)
 
 LONG["The ambush at Coed Eulo"] = dict(
     top="gillett",

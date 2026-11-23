@@ -333,41 +333,6 @@ LONG["Statute of Rhuddlan"] = dict(
     refs=[BOWEN, R_R_DAVIES_AGE, JOHN_DAVIES],
 )
 
-LONG["The rising of Rhys ap Maredudd"] = dict(
-    top="g:cast-dryslwyn",
-    figs={
-        "old": fig("Drysllwyn Castle with Gronger Hill.jpeg", "James Baker, engraved by J. Bluck", PD,
-                   "Dryslwyn Castle on its hill above the Tywi, in an engraving of the late 18th century",
-                   "Castell Dryslwyn ar ei fryn uwchben afon Tywi, mewn engrafiad o ddiwedd y ddeunawfed ganrif", 900, 687),
-    },
-    en=[
-        "Rhys ap Maredudd, lord of Dryslwyn in Ystrad Tywi, was a great-grandson of the Lord Rhys. In 1277 he had to give up Dinefwr, the old royal seat of Deheubarth, though he kept Dryslwyn.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn]]",
-        "|| Prince’s line | Great-grandson of the Lord Rhys",
-        "|| Home | Dryslwyn Castle",
-        "|| Rose | 1287",
-        "## A promise not kept",
-        "Rhys stood with Edward I in 1277 and again in 1282–83, and after the war he was recognised as lord of Ystrad Tywi, with the homage of the Welsh lords of north Carmarthenshire. But Dinefwr was not given back, and Rhys made Dryslwyn, on its isolated hill above the Tywi, his chief home. He enlarged it until it was the largest castle in Wales built by a Welsh lord.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn,g19-cadw-dryslwyn-visit]]",
-        "!! old",
-        "## Ystrad Tywi rises",
-        "On 8 June 1287, while the earl of Cornwall ruled as regent, Rhys rose. His men overran Is Cennen, drove out the Giffards and swept through west Wales as far as Llanbadarn. It took a great royal army of some 11,000 men, with siege engines and sappers, to bring down Dryslwyn about 5 September, and still Rhys fought on.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn-visit]]",
-        "His last stronghold, Newcastle Emlyn, fell on 20 January 1288. Rhys stayed free, and in 1289 the king still feared he might escape to Ireland. He was caught at last and put to death at York in 1292.[[cite:g19-dwb-rhysapm]]",
-        "!! cast-carreg-cennen",
-    ],
-    cy=[
-        "Roedd Rhys ap Maredudd, arglwydd Dryslwyn yn Ystrad Tywi, yn or-ŵyr i’r Arglwydd Rhys. Yn 1277 bu’n rhaid iddo ildio Dinefwr, hen lys brenhinol y Deheubarth, er iddo gadw Dryslwyn.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn]]",
-        "|| Llinach | Gor-ŵyr i’r Arglwydd Rhys",
-        "|| Cartref | Castell Dryslwyn",
-        "|| Cododd | 1287",
-        "## Addewid heb ei gadw",
-        "Bu Rhys gydag Edward I yn 1277 ac eto yn 1282–83, ac wedi’r rhyfel fe’i cydnabuwyd yn arglwydd Ystrad Tywi, gyda gwrogaeth arglwyddi Cymreig gogledd sir Gaerfyrddin. Ond ni roddwyd Dinefwr yn ôl iddo, a gwnaeth Rhys Ddryslwyn, ar ei fryn unig uwchben afon Tywi, yn brif gartref. Fe’i helaethodd nes mai hwn oedd y castell mwyaf yng Nghymru a godwyd gan arglwydd Cymreig.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn,g19-cadw-dryslwyn-visit]]",
-        "!! old",
-        "## Ystrad Tywi yn codi",
-        "Ar 8 Mehefin 1287, a Iarll Cernyw yn rheoli fel rhaglyw, cododd Rhys. Goresgynnodd ei wŷr Is Cennen, gyrru’r Giffardiaid allan ac ysgubo drwy orllewin Cymru hyd Lanbadarn. Bu’n rhaid cael byddin frenhinol fawr o ryw 11,000 o wŷr, gyda pheiriannau gwarchae a chloddwyr, i gwympo Dryslwyn tua 5 Medi, a daliodd Rhys ati o hyd.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn-visit]]",
-        "Syrthiodd ei gadarnle olaf, Castellnewydd Emlyn, ar 20 Ionawr 1288. Arhosodd Rhys yn rhydd, ac yn 1289 roedd y brenin yn dal i ofni y gallai ddianc i Iwerddon. Fe’i daliwyd o’r diwedd a’i ddienyddio yng Nghaerefrog yn 1292.[[cite:g19-dwb-rhysapm]]",
-        "!! cast-carreg-cennen",
-    ],
-    refs=[R_R_DAVIES_AGE, JOHN_DAVIES, DWB],
-)
 
 LONG["Madog ap Llywelyn’s revolt"] = dict(
     top="g:place-caernarfon",

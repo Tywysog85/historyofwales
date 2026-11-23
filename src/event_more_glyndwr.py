@@ -64,35 +64,6 @@ ADD["Statute of Rhuddlan"] = dict(en=[
     "Ymhell wedi i Ddeddfau’r 1530au gymryd ei lle, diddymwyd y Statud yn ffurfiol gan Ddeddf Diwygio Cyfraith Statud 1887.[[cite:g19-bowen-statute,g19-slra-1887]] Saif y castell lle y’i cyhoeddwyd wrth afon Clwyd, a pharodd Edward ddargyfeirio’r afon am fwy na dwy filltir fel y gallai llongau ei gyrraedd ar hyd sianel ddofn.[[cite:g19-cadw-rhuddlan-2017]]",
 ])
 
-ADD["The rising of Rhys ap Maredudd"] = dict(en=[
-    "## Lord of the Cantref Mawr",
-    "Rhys was a grandson of Rhys Gryg, and he came into Dryslwyn in 1271. In 1277 he made his peace with Edward, giving up the castle of Dinefwr but keeping Dryslwyn, and after 1283 he was named lord of Ystrad Tywi, with the homage of the Welsh lords of north Carmarthenshire.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn]]",
-    "## Dryslwyn",
-    "Dryslwyn stands on a lone hill above the Tywi. It was built in the 1220s by Rhys Gryg, a son of the Lord Rhys, and came down through his son Maredudd, who added a second hall and a middle ward, to his grandson Rhys.[[cite:g19-cadw-dryslwyn,lp-dryslwyn-coflein]] It was the largest castle in Wales built by a Welsh lord, and it is counted among the most important castles ever built for one.[[cite:g19-cadw-dryslwyn]]",
-    "Under Rhys the castle grew again, perhaps after the war of 1282–83. An apartment block and a chapel were added, the gatehouse was rebuilt and an outer ward was made, and a large settlement grew up beside the walls.[[cite:g19-cadw-dryslwyn]]",
-    "## Dinefwr given up",
-    "Rhys had given up Dinefwr in 1277.[[cite:g19-dwb-rhysapm]] It stood on a lofty summit above the Tywi, the royal seat of the princes of South Wales. Gerald of Wales tells how, when Henry II sent a knight to spy it out, a Welsh priest led him by the hardest paths he could find and at last stopped to eat grass, saying this was what the people lived on in time of need. The knight told the king the land could not be lived in.[[cite:g04-gerald-dinevor]]",
-    "## The siege of Dryslwyn",
-    "Rhys rose on 8 June 1287, took Is Cennen and drove out the Giffards. The regent, the earl of Cornwall, sent some 11,000 men against Dryslwyn, and it fell about 5 September, after siege engines and sappers had brought down a great stretch of its walls.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn-visit]] A walled town was then added on the lower part of the hill.[[cite:lp-dryslwyn-coflein]]",
-    "## Carreg Cennen and Emlyn",
-    "Carreg Cennen, on its crag above the upper Cennen valley near Trap, was the centre of the commote of Is Cennen, and a vaulted passage runs from it down to a cave beneath the castle.[[cite:g03-cadw-carregcennen,g03-coflein-carregcennen]] Newcastle Emlyn, which came to Rhys with his wife Ada de Hastings in 1285, was his last stronghold, and it held out until 20 January 1288.[[cite:g19-dwb-rhysapm]] A roll of 1319 says that it had been built by his father, Maredudd ap Rhys Gryg.[[cite:g03-gatehouse-emlyn]]",
-    "## The next to rise",
-    "Rhys stayed free for years. In 1289 a royal writ feared that he would escape to Ireland, but he was taken at last and put to death at York in 1292.[[cite:g19-dwb-rhysapm]] The next to lead a rising was Madog ap Llywelyn, at the head of the men of the north in 1294.[[cite:pg-madog-dwb]] In 1403 Owain Glyndŵr took Dryslwyn and held it for some three years.[[cite:g19-cadw-dryslwyn]]",
-], cy=[
-    "## Arglwydd y Cantref Mawr",
-    "Roedd Rhys yn ŵyr i Rys Gryg, a daeth Dryslwyn iddo yn 1271. Yn 1277 cymododd ag Edward, gan ildio castell Dinefwr ond cadw Dryslwyn, ac wedi 1283 fe’i henwyd yn arglwydd Ystrad Tywi, gyda gwrogaeth arglwyddi Cymreig gogledd Sir Gaerfyrddin.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn]]",
-    "## Y Dryslwyn",
-    "Saif Dryslwyn ar fryn unig uwchben Tywi. Fe’i codwyd yn yr 1220au gan Rys Gryg, un o feibion yr Arglwydd Rhys, a daeth i lawr drwy ei fab Maredudd, a ychwanegodd ail neuadd a ward ganol, i’w ŵyr Rhys.[[cite:g19-cadw-dryslwyn,lp-dryslwyn-coflein]] Dyma’r castell mwyaf yng Nghymru a godwyd gan arglwydd Cymreig, ac fe’i cyfrifir ymhlith y cestyll pwysicaf a godwyd erioed i un.[[cite:g19-cadw-dryslwyn]]",
-    "Dan Rys tyfodd y castell eto, efallai wedi rhyfel 1282–83. Ychwanegwyd bloc o ystafelloedd a chapel, ailgodwyd y porthdy a gwnaed ward allanol, a thyfodd anheddiad mawr wrth ymyl y muriau.[[cite:g19-cadw-dryslwyn]]",
-    "## Ildio Dinefwr",
-    "Roedd Rhys wedi ildio Dinefwr yn 1277.[[cite:g19-dwb-rhysapm]] Safai ar gopa uchel uwchben Tywi, sedd frenhinol tywysogion y De. Mae Gerallt Gymro’n adrodd sut, pan anfonodd Harri II farchog i’w ysbïo, yr arweiniodd offeiriad o Gymro ef ar hyd y llwybrau anoddaf y gallai eu cael ac aros o’r diwedd i fwyta glaswellt, gan ddweud mai ar hyn y byw’r bobl mewn angen. Dywedodd y marchog wrth y brenin na ellid byw yn y wlad.[[cite:g04-gerald-dinevor]]",
-    "## Gwarchae’r Dryslwyn",
-    "Cododd Rhys ar 8 Mehefin 1287, cipio Is Cennen a gyrru’r Giffardiaid allan. Anfonodd y rhaglyw, iarll Cernyw, ryw 11,000 o wŷr yn erbyn Dryslwyn, a syrthiodd tua 5 Medi, wedi i beiriannau gwarchae a chloddwyr ddymchwel rhan fawr o’i muriau.[[cite:g19-dwb-rhysapm,g19-cadw-dryslwyn-visit]] Ychwanegwyd tref furiog wedyn ar ran isaf y bryn.[[cite:lp-dryslwyn-coflein]]",
-    "## Carreg Cennen ac Emlyn",
-    "Carreg Cennen, ar ei chraig uwchben dyffryn uchaf y Cennen ger Trap, oedd canolfan cwmwd Is Cennen, ac mae rhodfa fwaog yn rhedeg ohono i lawr i ogof dan y castell.[[cite:g03-cadw-carregcennen,g03-coflein-carregcennen]] Castellnewydd Emlyn, a ddaeth i Rys gyda’i wraig Ada de Hastings yn 1285, oedd ei gadarnle olaf, a daliodd allan hyd 20 Ionawr 1288.[[cite:g19-dwb-rhysapm]] Dywed rhòl o 1319 mai ei dad, Maredudd ap Rhys Gryg, a’i cododd.[[cite:g03-gatehouse-emlyn]]",
-    "## Y nesaf i godi",
-    "Arhosodd Rhys yn rhydd am flynyddoedd. Yn 1289 ofnai gwrit brenhinol y byddai’n dianc i Iwerddon, ond fe’i daliwyd o’r diwedd a’i roi i farwolaeth yng Nghaerefrog yn 1292.[[cite:g19-dwb-rhysapm]] Y nesaf i arwain gwrthryfel oedd Madog ap Llywelyn, ar ben gwŷr y gogledd yn 1294.[[cite:pg-madog-dwb]] Yn 1403 cipiodd Owain Glyndŵr Ddryslwyn a’i dal am ryw dair blynedd.[[cite:g19-cadw-dryslwyn]]",
-])
 
 ADD["Madog ap Llywelyn’s revolt"] = dict(en=[
     "## His father’s son",
