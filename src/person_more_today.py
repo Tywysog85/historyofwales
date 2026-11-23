@@ -390,19 +390,6 @@ CITES["pxd-cma-tr"] = wp("Trefin", "Trefin",
 CITES["pxd-cma-cs"] = wp("Carreg Samson", "Carreg_Samson",
     "Carreg Samson is a Neolithic burial chamber about 5,000 years old, half a mile west of Abercastle near the Pembrokeshire Coast Path; its capstone, 4.7 m by 2.7 m and 1 m thick, rests on three of six stones between 1.1 and 2.2 m high; it is named from the story that Saint Samson of Dol placed the capstone with his little finger; it was once covered by a mound, whose stones were later used to block the gaps in its sides, and it was used to shelter sheep; excavation in 1968 found that it stood over a pit 0.8 m deep, with burnt bone, pottery and flints.",
     "Siambr gladdu Neolithig tua 5,000 o flynyddoedd oed yw Carreg Samson, hanner milltir i’r gorllewin o Abercastell ger Llwybr Arfordir Sir Benfro; mae ei maen capan, 4.7 m wrth 2.7 m ac 1 m o drwch, yn gorffwys ar dri o chwe maen rhwng 1.1 a 2.2 m o uchder; mae’n cael ei henw o’r stori i Sant Samson o Dol osod y maen capan â’i fys bach; bu twmpath drosti unwaith, a defnyddiwyd ei gerrig wedyn i gau’r bylchau yn ei hochrau, a bu’n gysgod i ddefaid; yn y cloddio yn 1968 cafwyd ei bod yn sefyll uwchben pydew 0.8 m o ddyfnder, gydag esgyrn llosg, crochenwaith a fflint.")
-ADD["cerys-matthews"] = dict(en=[
-    "## Trefin",
-    "Trefin, in English Trevine, lies near Fishguard on the north Pembrokeshire coast. Cerys’s parents, Pauline and the former hospital surgeon Phillip, moved there from Swansea and lived in the village for more than a decade. Cerys was married in the village chapel, arriving on a vintage tractor, and in 2003 she came home to Trefin to wait for the birth of her first child.[[cite:g67-bbc-cmat-trevine]]",
-    "## Carreg Samson",
-    "Near Abercastle stands Carreg Samson, a chambered tomb of the New Stone Age and a scheduled monument. Its capstone, 4.7 metres long, 2.7 metres wide and a metre thick, rests on three of six stones between 1.1 and 2.2 metres high.[[cite:lp-carregsamson-coflein]]",
-    "Slight traces of a covering cairn survive to the south. When it was dug in 1968, four more stone-holes were found, pointing to a passage running north-west, and the tomb was found to stand over a pit 0.8 metres deep, filled with clay and stones, with burnt bone, pottery and flints.[[cite:lp-carregsamson-coflein]]",
-], cy=[
-    "## Trefin",
-    "Saif Trefin, Trevine yn Saesneg, ger Abergwaun ar arfordir gogledd Sir Benfro. Symudodd rhieni Cerys, Pauline a’r cyn-lawfeddyg ysbyty Phillip, yno o Abertawe a buont yn byw yn y pentref am fwy na degawd. Priododd Cerys yng nghapel y pentref, gan gyrraedd ar hen dractor, ac yn 2003 daeth adref i Drefin i ddisgwyl genedigaeth ei phlentyn cyntaf.[[cite:g67-bbc-cmat-trevine]]",
-    "## Carreg Samson",
-    "Ger Abercastell saif Carreg Samson, siambr gladdu o Oes Newydd y Cerrig a heneb gofrestredig. Mae ei maen capan, 4.7 metr o hyd, 2.7 metr o led a metr o drwch, yn gorwedd ar dri o chwe maen rhwng 1.1 a 2.2 metr o uchder.[[cite:lp-carregsamson-coflein]]",
-    "Mae olion bach o garnedd a’i gorchuddiai i’w gweld i’r de. Pan gloddiwyd hi yn 1968, cafwyd pedwar twll maen arall, yn awgrymu cyntedd yn rhedeg i’r gogledd-orllewin, a gwelwyd bod y beddrod yn sefyll dros bydew 0.8 metr o ddyfnder, wedi’i lenwi â chlai a cherrig, gydag asgwrn wedi’i losgi, crochenwaith a cherrig fflint.[[cite:lp-carregsamson-coflein]]",
-])
 
 # ---- Catherine Zeta-Jones
 CITES["pxd-czj-tb"] = wp("Treboeth", "Treboeth",
@@ -414,21 +401,6 @@ CITES["pxd-czj-gt"] = wp("Swansea Grand Theatre", "Swansea_Grand_Theatre",
 CITES["pxd-czj-cn"] = wp("Craig-y-Nos Castle", "Craig-y-Nos_Castle",
     "Craig-y-Nos Castle stands in the upper Swansea Valley beside the River Tawe; Adelina Patti bought it in 1878 for £3,500, and added north and south wings, a clock tower, a conservatory, a winter garden and a theatre; the Adelina Patti Theatre opened on 12 July 1891, seating 150, with a floor that could be raised for a ballroom; the castle was probably the first private house in Wales wired for electricity; in 1918 Patti gave her winter garden to the people of Swansea, where it became the Patti Pavilion; the theatre is Grade I listed.",
     "Saif Castell Craig-y-Nos yng Nghwm Tawe uchaf ar lan afon Tawe; prynodd Adelina Patti ef yn 1878 am £3,500, gan ychwanegu adenydd i’r gogledd a’r de, tŵr cloc, tŷ gwydr, gardd aeaf a theatr; agorodd Theatr Adelina Patti ar 12 Gorffennaf 1891, gyda 150 o seddau a llawr y gellid ei godi’n neuadd ddawns; mae’n debyg mai’r castell oedd y tŷ preifat cyntaf yng Nghymru i gael trydan; yn 1918 rhoddodd Patti ei gardd aeaf i bobl Abertawe, lle daeth yn Bafiliwn Patti; mae’r theatr yn rhestredig Gradd I.")
-ADD["catherine-zeta-jones"] = dict(en=[
-    "## Treboeth",
-    "Treboeth gave Wales one of its best-loved songs. Daniel James, Gwyrosydd, was born there on 13 January 1847, the son of a stonemason; his parents belonged to the Independent church of Mynydd-bach, the subject of many of his poems, and he worked as a puddler at the Morriston ironworks and at the Landore tinplate works. His Calon Lân, sung to a tune by his friend John Hughes, began life as a hymn in the 1890s and is now sung before almost every Test match Wales plays, and a school, streets and a park are named after him.[[cite:pi-gwyr-dwb,g49-nation-calonlan,g49-wo-gwyrosydd]]",
-    "## The Grand Theatre",
-    "The Swansea Grand Theatre, where at twelve she made her professional stage debut in the lead of Annie, was opened in 1897 by the world-famous opera singer Dame Adelina Patti, who lived in her own castle in the upper Swansea Valley. Among those who later sang on its stage was Ivor Emanuel, who led Men of Harlech in the film Zulu.[[cite:g67-indy-czj,g02-wo-grandpatti,g20-wo-grand]]",
-    "## Craig-y-Nos",
-    "The Grand Theatre was opened in 1897 by the world-famous opera singer Dame Adelina Patti, who lived in her own castle in the upper Swansea Valley.[[cite:g02-wo-grandpatti]]",
-], cy=[
-    "## Treboeth",
-    "Rhoddodd Treboeth un o’i chaneuon anwylaf i Gymru. Ganed Daniel James, Gwyrosydd, yno ar 13 Ionawr 1847, yn fab i saer maen; roedd ei rieni’n aelodau o eglwys Annibynnol Mynydd-bach, testun llawer o’i gerddi, a bu’n gweithio’n bwdler yng ngwaith haearn Treforys ac yng ngwaith tunplat Glandŵr. Dechreuodd ei Galon Lân, a genir ar dôn gan ei gyfaill John Hughes, fel emyn yn y 1890au, a heddiw fe’i cenir cyn bron pob gêm brawf a chwaraea Cymru, ac mae ysgol, strydoedd a pharc wedi’u henwi ar ei ôl.[[cite:pi-gwyr-dwb,g49-nation-calonlan,g49-wo-gwyrosydd]]",
-    "## Theatr y Grand",
-    "Agorwyd Theatr y Grand Abertawe, lle gwnaeth hi ei hymddangosiad proffesiynol cyntaf ar lwyfan yn ddeuddeg oed ym mhrif ran Annie, yn 1897 gan y gantores opera fyd-enwog y Fonesig Adelina Patti, a oedd yn byw yn ei chastell ei hun yng nghwm Tawe uchaf. Ymhlith y rhai a ganodd ar ei llwyfan wedyn roedd Ivor Emanuel, a arweiniodd Men of Harlech yn y ffilm Zulu.[[cite:g67-indy-czj,g02-wo-grandpatti,g20-wo-grand]]",
-    "## Craig-y-Nos",
-    "Agorwyd y Theatr Fawr yn 1897 gan y gantores opera fyd-enwog y Fonesig Adelina Patti, a oedd yn byw yn ei chastell ei hun ym mlaen Cwm Tawe.[[cite:g02-wo-grandpatti]]",
-])
 
 # ---- Michael Sheen
 CITES["pxd-msh-pt"] = wp("Port Talbot", "Port_Talbot",
