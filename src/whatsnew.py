@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Twelve new pages from the Dictionary of Welsh Biography and Coflein", "Deuddeg tudalen newydd o’r Bywgraffiadur a Coflein",
+     "Eight new lives: Cadwgan ap Bleddyn, king of Powys; Rhys ap Maredudd of Dryslwyn; Sir Gruffudd Llwyd; Gruffudd Young, Owain Glyndŵr’s chancellor; and the poets Gwalchmai ap Meilyr, Dafydd Benfras, Madog Benfras and Siôn Cent. And four new places: Ewenny Priory, St Dogmaels Abbey, Brecon Cathedral and the royal crannog of the kings of Brycheiniog on Llyn Syfaddan.",
+     "Wyth bywyd newydd: Cadwgan ap Bleddyn, brenin Powys; Rhys ap Maredudd o’r Dryslwyn; Syr Gruffudd Llwyd; Gruffudd Young, canghellor Owain Glyndŵr; a’r beirdd Gwalchmai ap Meilyr, Dafydd Benfras, Madog Benfras a Siôn Cent. A phedwar lle newydd: Priordy Ewenni, Abaty Llandudoch, Eglwys Gadeiriol Aberhonddu a chrannog brenhinol brenhinoedd Brycheiniog ar Lyn Syfaddan.",
+     "place-llangorse-crannog.html"),
     ("2026-11-23", "Kidwelly and Carreg Cennen castles, in full", "Cestyll Cydweli a Charreg Cennen, yn llawn",
      "Eight more ten-minute pages: Kidwelly, with Gwenllian ferch Gruffudd, the battle of Maes Gwenllian in 1136, the great Welsh revolt of 1136 and 1137, and Owain Glyndŵr’s attacks of 1403; and Carreg Cennen on its crag, with Rhys Gryg, prince of Deheubarth, and Glyndŵr’s siege of 1403 told from the keeper’s own letter.",
      "Wyth tudalen deng munud arall: Cydweli, gyda Gwenllian ferch Gruffudd, brwydr Maes Gwenllian yn 1136, gwrthryfel mawr y Cymry yn 1136 a 1137, ac ymosodiadau Owain Glyndŵr yn 1403; a Charreg Cennen ar ei chraig, gyda Rhys Gryg, tywysog Deheubarth, a gwarchae Glyndŵr yn 1403 wedi’i adrodd o lythyr y ceidwad ei hun.",

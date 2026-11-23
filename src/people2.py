@@ -50,6 +50,8 @@ import saintpages as _SPG
 ALL = ALL + _SPG.PEOPLE  # every Welsh saint with a page of their own (src/saintpages.py)
 import constantine as _CON
 ALL = ALL + _CON.PEOPLE  # Constantine the Great and Saint Helena (src/constantine.py)
+import people2j as _J
+ALL = ALL + _J.PEOPLE  # rulers and statesmen from the Dictionary research of 23 November 2026 (src/people2j.py)
 import people2k as _K
 ALL = ALL + _K.PEOPLE  # poets from the Dictionary research of 23 November 2026 (src/people2k.py)
 
