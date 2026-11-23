@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Cardiff and Caerphilly castles, in full", "Cestyll Caerdydd a Chaerffili, yn llawn",
+     "Nine more ten-minute pages on two great castles of the south: Cardiff Castle, from its Roman forts to the Butes, with Ifor Bach’s night raid of 1158 and Owain Glyndŵr’s taking of Cardiff in 1404; and Caerphilly, with Llywelyn ap Gruffudd’s fight for the castle in 1270 and 1271, Llywelyn Bren and his rising of 1316, and the siege of 1326 and 1327.",
+     "Naw tudalen deng munud arall ar ddau o gestyll mawr y de: Castell Caerdydd, o’i gaerau Rhufeinig i deulu Bute, gyda chyrch nos Ifor Bach yn 1158 a chipio Caerdydd gan Owain Glyndŵr yn 1404; a Chaerffili, gydag ymdrech Llywelyn ap Gruffudd am y castell yn 1270 a 1271, Llywelyn Bren a’i wrthryfel yn 1316, a gwarchae 1326 a 1327.",
+     "place-caerffili.html"),
     ("2026-11-23", "Aberfan, Pont y Borth, Cilmeri and Llangollen told in full", "Aberfan, Pont y Borth, Cilmeri a Llangollen yn llawn",
      "Ten-minute reads in English and Welsh for more of the places people search for: Aberfan; Porthaethwy and Telford’s bridge over the Menai; Irfon Bridge and Cilmeri, where Llywelyn ap Gruffudd fell in 1282; Llangollen and its International Eisteddfod; Brymbo; and the Book of Taliesin with Cad Goddeu, the Battle of the Trees. The old texts of Maelgwn, Llywelyn Fardd’s song to Cadfan and Bleddyn Fardd now have introductions of their own.",
      "Deng munud o ddarllen yn Saesneg a Chymraeg i ragor o’r lleoedd y mae pobl yn chwilio amdanynt: Aberfan; Porthaethwy a phont Telford dros y Fenai; Pont Irfon a Chilmeri, lle syrthiodd Llywelyn ap Gruffudd yn 1282; Llangollen a’i Heisteddfod Ryngwladol; Brymbo; a Llyfr Taliesin gyda Chad Goddeu. Mae gan hen destunau Maelgwn, canu Llywelyn Fardd i Gadfan a Bleddyn Fardd gyflwyniadau eu hunain bellach.",

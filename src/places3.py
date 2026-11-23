@@ -1650,7 +1650,7 @@ PEOPLE.update({
  "pennal": ["owain-glyndwr"],
  "conwy": ["rhys-ap-tudur", "gwilym-ap-tudur", "owain-glyndwr"],
  "rhuddlan": ["gruffudd-ap-llywelyn"],
- "caerffili": ["llywelyn-ap-gruffudd"],
+ "caerffili": ["llywelyn-ap-gruffudd", "llywelyn-bren"],
  "rhaglan": ["william-herbert", "guto-r-glyn"],
  "penfro": ["harri-tudur", "jasper-tudor"],
  "penmynydd": ["owain-tudur", "harri-tudur", "rhys-ap-tudur", "gwilym-ap-tudur"],

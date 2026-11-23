@@ -223,4 +223,11 @@ PEOPLE = [
     "He came to Wales in 1278, and as Master of the King’s Works in Wales he directed the building of Rhuddlan, Flint, Conwy, Caernarfon, Harlech and Beaumaris. From 1290 to 1293 he was constable of Harlech, living with his wife Ambrosia in its great gatehouse. UNESCO calls him the greatest military architect of the age."],
    ["Dysgodd Meistr James o St George ei grefft yn codi cestyll i Iarllod Safwy yn yr Alpau, a chafodd ei enw o’u palas yn St Georges-d’Espéranche, a gododd rhwng 1268 a 1274.",
     "Daeth i Gymru yn 1278, ac fel Meistr Gwaith y Brenin yng Nghymru cyfarwyddodd y gwaith o godi Rhuddlan, y Fflint, Conwy, Caernarfon, Harlech a Biwmares. O 1290 hyd 1293 bu’n gwnstabl Harlech, yn byw gyda’i wraig Ambrosia yn ei phorthdy mawr. Geilw UNESCO ef yn bensaer milwrol mwyaf yr oes."]),
+ P("ifor-bach", "medieval", "fl. 1158", "Ifor Bach", "Ifor Bach", "Lord of Senghennydd", "Arglwydd Senghennydd", "", "rulers",
+   "The Welsh lord of Senghennydd who climbed the walls of Cardiff Castle by night in 1158 and carried off the earl of Gloucester until he had his land back.",
+   "Arglwydd Cymreig Senghennydd a ddringodd furiau Castell Caerdydd liw nos yn 1158 a chipio iarll Caerloyw nes cael ei dir yn ôl.",
+   ["Ifor ap Meurig, called Ifor Bach for his small stature, held the hills between the Taf and the Rhymney, and his wife Nest was a sister of the Lord Rhys.",
+    "When Earl William tried to take his land, Ifor scaled Cardiff Castle at night with his men, seized the earl, the countess and their son, and held them in his woods until his land was restored. Gerald of Wales called him a man of short stature but great courage."],
+   ["Daliai Ifor ap Meurig, a elwid Ifor Bach am ei fod yn fyr o gorff, y bryniau rhwng Taf a Rhymni, ac roedd ei wraig Nest yn chwaer i’r Arglwydd Rhys.",
+    "Pan geisiodd yr iarll Wiliam ddwyn ei dir, dringodd Ifor Gastell Caerdydd liw nos gyda’i wŷr, cipio’r iarll, yr iarlles a’u mab, a’u cadw yn ei goedydd nes cael ei dir yn ôl. Galwodd Gerallt Gymro ef yn ŵr byr o gorff ond o wroldeb mawr."]),
 ]
