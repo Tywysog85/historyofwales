@@ -608,21 +608,22 @@ def nav(active="", skip="#main", home=False):
     top_cy = {h: (h, a, b) for h, a, b in NAV_TOP}
     main = "".join(li_one(h, a, "en") for h, a, b in NAV_TOP) + "".join(li_one(h, top_cy[h][2], "cy") for h in NAV_TOP_CY)
     # The Menu's big list (what phones see first): Home, then every top-bar link plus Ages, Play and Learn Welsh, A to Z in each language (Ifan, 20 Nov 2026)
-    # On phones Ages and Play are left out of this list (Ages has its own button in the bottom bar; Ifan, 21 Nov 2026): CSS hides .m-desk up to 760 px.
+    # Home, Ages and Timeline first, then the rest A to Z (Ifan, 23 Nov 2026). On phones Play is left out of this list: CSS hides .m-desk up to 760 px.
     def big_one(h, t, lang, n):
-        desk = " m-desk" if h in ("index.html#chapters", "play.html") else ""
+        desk = " m-desk" if h == "play.html" else ""
         return f'<li class="l-{lang}{desk}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}><span class="n">{n:02d}</span>{e(t)}</a></li>'
-    big = li("index.html", "Home", "Hafan", 1) + "".join(big_one(h, a, "en", i + 2) for i, (h, a, b) in enumerate(sorted(NAV_MAIN, key=lambda x: x[1].lower())))
-    big += "".join(big_one(h, b, "cy", i + 2) for i, (h, a, b) in enumerate(sorted(NAV_MAIN, key=lambda x: cy_key(x[2]))))
+    FIRST = {"index.html#chapters": 0, "timeline.html": 1}
+    big = li("index.html", "Home", "Hafan", 1) + "".join(big_one(h, a, "en", i + 2) for i, (h, a, b) in enumerate(sorted(NAV_MAIN, key=lambda x: (FIRST.get(x[0], 9), x[1].lower()))))
+    big += "".join(big_one(h, b, "cy", i + 2) for i, (h, a, b) in enumerate(sorted(NAV_MAIN, key=lambda x: (FIRST.get(x[0], 9), cy_key(x[2])))))
     # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
     # On phones site.js folds all but Explore and Read (Read open so What’s new shows, Ifan 18 Nov 2026), so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
     more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
-    # Phones get a bar along the bottom with the four things people reach for most: Search, Timeline, Ages and Menu (Ifan, 21 Nov 2026).
+    # Phones get a bar along the bottom with the four things people reach for most: Search, Ages, Timeline and Menu (Ifan, 23 Nov 2026).
     def tab(h, a, b, icon):
         return f'<a class="tb" href="{h}"{" aria-current=page" if active == h else ""}>{icon}<span>{bi(a, b)}</span></a>'
     tabbar = ('<nav class="tabbar" aria-label="Quick links‖Dolenni cyflym">'
               f'<button type="button" class="tb" data-search>{SEARCH_SVG}<span>{bi("Search", "Chwilio")}</span></button>'
-              + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) + tab("index.html#chapters", "Ages", "Oesoedd", AGES_SVG) +
+              + tab("index.html#chapters", "Ages", "Oesoedd", AGES_SVG) + tab("timeline.html", "Timeline", "Llinell amser", TIMELINE_SVG) +
               f'<button type="button" class="tb" data-menu aria-controls="menu" aria-expanded="false"><span class="bars" aria-hidden="true"><i></i><i></i></span><span>{bi("Menu", "Dewislen")}</span></button></nav>')
     return (f'<a class="skip" href="{skip}">{bi("Skip to content", "Neidio i’r cynnwys")}</a><div class="progress" aria-hidden="true"><i id="progress"></i></div>'
             f'<nav class="nav" aria-label="Main‖Prif ddewislen"><div class="wrap">' + f'<a class="brand" href="index.html">{BRAND}</a>' +
