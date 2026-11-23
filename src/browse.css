@@ -112,3 +112,9 @@
   /* the subject chips below still swipe, but each stays on one line instead of squashing to three */
   #tl-topic .chip { flex: none; white-space: nowrap }
 }
+
+/* Phones (Ifan, 23 Nov 2026): the search filter chips wrap down the page instead of one swiping row */
+@media (max-width: 860px) {
+  .sf-row { flex-wrap: wrap; overflow-x: visible; -webkit-mask-image: none; mask-image: none; padding-block: 0; margin-block: 0; gap: .4rem }
+  .sf-row .chip:last-child { margin-right: 0 }
+}
