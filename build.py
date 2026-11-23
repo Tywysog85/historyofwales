@@ -469,14 +469,14 @@ PRINT_CSS = """
 
 
 # the row of links in the top bar on wide screens; the rest of the site is in the Menu, in groups
-# The top bar (Ifan, 20 Nov 2026): Ages, Play and Learn Welsh off (all still in the Menu), Library, Literature and Places on, in alphabetical order
-# left to right. Welsh pages sort by the Welsh words (Welsh alphabet: ch after c, ll after l), so each language has its own order.
-NAV_TOP = [("legends.html", "Legends", "Chwedlau"), ("library.html", "Library", "Llyfrgell"), ("literature.html", "Literature", "Llenyddiaeth"),
-           ("stories.html", "Long reads", "Erthyglau"), ("map.html", "Map", "Map"), ("people.html", "People", "Pobl"),
-           ("sites.html", "Places", "Lleoedd"), ("timeline.html", "Timeline", "Llinell amser")]
-NAV_TOP_CY = ["legends.html", "stories.html", "literature.html", "sites.html", "timeline.html", "library.html", "map.html", "people.html"]  # Chwedlau, Erthyglau, Llenyddiaeth, Lleoedd, Llinell, Llyfrgell, Map, Pobl
+# The top bar (Ifan, 23 Nov 2026): Ages, Timeline, Library, Literature, Long reads, People, Map, Places, Legends, left to right,
+# the same order in both languages. Play and Learn Welsh stay in the Menu.
+NAV_TOP = [("index.html#chapters", "Ages", "Oesoedd"), ("timeline.html", "Timeline", "Llinell amser"), ("library.html", "Library", "Llyfrgell"),
+           ("literature.html", "Literature", "Llenyddiaeth"), ("stories.html", "Long reads", "Erthyglau"), ("people.html", "People", "Pobl"),
+           ("map.html", "Map", "Map"), ("sites.html", "Places", "Lleoedd"), ("legends.html", "Legends", "Chwedlau")]
+NAV_TOP_CY = [h for h, a, b in NAV_TOP]  # same order as English (Ifan, 23 Nov 2026)
 # The Menu's big list: the top bar plus Ages, Play and Learn Welsh ("Cymraeg" read as "switch to Welsh", Ifan 19 Nov 2026), sorted per language in nav()
-NAV_MAIN = NAV_TOP + [("index.html#chapters", "Ages", "Oesoedd"), ("play.html", "Play", "Chwarae"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
+NAV_MAIN = NAV_TOP + [("play.html", "Play", "Chwarae"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
 
 
 def cy_key(w):

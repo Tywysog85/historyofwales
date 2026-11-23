@@ -60,9 +60,9 @@ footer nav a:hover { color: var(--ink) }
 
 /* Era pages */
 .era-hero { background: radial-gradient(70% 120% at 85% 0%, color-mix(in srgb, var(--c) 28%, transparent), transparent 60%), var(--night); border-bottom: 1px solid var(--line) }
-.era-hero .wrap { padding-block: clamp(3rem, 8vw, 6rem); display: grid; gap: 1rem }
+.era-hero .wrap { padding-block: clamp(2.5rem, 5vw, 4rem); display: grid; gap: 1rem }
 .era-hero svg.ill { width: clamp(4rem, 9vw, 6rem); height: clamp(4rem, 9vw, 6rem); color: var(--c) }
-.era-hero h1 { font-size: clamp(3.2rem, 10vw, 7rem); line-height: .92 }
+.era-hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: .98 }  /* smaller page heads (Ifan, 23 Nov 2026) */
 .era-hero .span { font-family: var(--f-mono); color: var(--c); letter-spacing: .08em }
 .crumbs { font-size: .9rem; color: var(--muted) }
 .crumbs a { color: var(--muted) }
