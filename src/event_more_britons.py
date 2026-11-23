@@ -81,14 +81,14 @@ ADD["The Caergwrle bowl"] = dict(en=[
     "## A boat of gold",
     "Why make a boat of shale and gold? Amgueddfa Cymru reads the bowl as a sea-going boat: the zigzags round the base are waves, the long triangles are oars, the eyes on the prow and the stern kept the sailors safe, and the circles below the gunwale are the shields of its voyagers, or perhaps discs of the sun.[[cite:g24-museum-caergwrle-bowl]] Its materials speak of far journeys too: shale from Dorset, tin from Cornwall and gold from Ireland or Wales.[[cite:g24-museum-caergwrle-bowl]]",
     "Gold had been worked in Wales long before the bowl was made. One of the earliest gold ornaments from Wales is a lunula, a crescent-shaped collar of the early Bronze Age, and its decoration is like that on a number of the Beaker pots of Wales.[[cite:g40-museum-lunula]]",
-    "The bowl may be small, but it shows that the people of north-east Wales shared in the greatest ideas of the Bronze Age world, and made one of its most beautiful things.",
+    "The bowl may be small, but it shows that the people of north-east Wales (Clwyd) shared in the greatest ideas of the Bronze Age world, and made one of its most beautiful things.",
     "## The castle hill",
     "The castle on the hill above the field was built between 1278 and 1282 by Dafydd ap Gruffudd, on lands given him by Edward I, and its ruins look far out over Cheshire.[[cite:g24-cadw-caergwrle,g24-bbc-caergwrle]] Cadw now uses its Welsh name, Castell Caergwrle, in English too.[[cite:g24-cadw-names]]",
 ], cy=[
     "## Cwch o aur",
     "Pam gwneud cwch o siâl ac aur? Mae Amgueddfa Cymru yn darllen y bowlen fel cwch môr: tonnau yw’r igam-ogamau o gwmpas y gwaelod, rhwyfau yw’r trionglau hir, cadwai’r llygaid ar y blaen a’r starn y morwyr yn ddiogel, a’r cylchoedd dan yr ymyl yw tarianau ei mordeithwyr, neu ddisgiau’r haul efallai.[[cite:g24-museum-caergwrle-bowl]] Mae ei defnyddiau’n sôn am deithiau pell hefyd: siâl o Ddorset, tun o Gernyw ac aur o Iwerddon neu Gymru.[[cite:g24-museum-caergwrle-bowl]]",
     "Roedd aur yn cael ei weithio yng Nghymru ymhell cyn gwneud y bowlen. Un o addurniadau aur cynharaf Cymru yw lunula, coler ar ffurf cilgant o Oes yr Efydd gynnar, ac mae ei haddurn yn debyg i’r addurn ar nifer o botiau Biceri Cymru.[[cite:g40-museum-lunula]]",
-    "Efallai fod y bowlen yn fach, ond mae’n dangos bod pobl gogledd-ddwyrain Cymru yn rhannu syniadau mwyaf byd Oes yr Efydd, ac wedi gwneud un o’i bethau harddaf.",
+    "Efallai fod y bowlen yn fach, ond mae’n dangos bod pobl gogledd-ddwyrain Cymru (Clwyd) yn rhannu syniadau mwyaf byd Oes yr Efydd, ac wedi gwneud un o’i bethau harddaf.",
     "## Bryn y castell",
     "Codwyd y castell ar y bryn uwchben y cae rhwng 1278 a 1282 gan Ddafydd ap Gruffudd, ar diroedd a roddodd Edward I iddo, ac mae ei adfeilion yn edrych ymhell dros Swydd Gaer.[[cite:g24-cadw-caergwrle,g24-bbc-caergwrle]] Erbyn hyn mae Cadw yn defnyddio ei enw Cymraeg, Castell Caergwrle, yn Saesneg hefyd.[[cite:g24-cadw-names]]",
 ])

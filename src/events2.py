@@ -190,7 +190,7 @@ EVENTS2 = [
   "Mae’r Brenin Owain Gwynedd yn marw ar ôl teyrnasiad hir a gogoneddus. Ef oedd y rheolwr cyntaf i’w alw’i hun yn Dywysog y Cymry.", 0, "", "Owain_Gwynedd"),
  ("medieval", 1172, 0, 0, "", "Justice of South Wales", "Ustus De Cymru",
   "Henry II makes peace with the Lord Rhys and names him justice of South Wales, master of the whole south-west.",
-  "Mae Harri II yn cymodi â’r Arglwydd Rhys ac yn ei enwi’n ustus De Cymru, meistr ar y de-orllewin i gyd.", 0, "dinefwr", "Rhys_ap_Gruffydd"),
+  "Mae Harri II yn cymodi â’r Arglwydd Rhys ac yn ei enwi’n ustus De Cymru, meistr ar y de-orllewin (Dyfed) i gyd.", 0, "dinefwr", "Rhys_ap_Gruffydd"),
  ("medieval", 1194, 0, 0, "", "Llywelyn wins at Aberconwy", "Llywelyn yn ennill yn Aberconwy",
   "The young Llywelyn ab Iorwerth defeats his uncle Dafydd at Aberconwy and begins the rise that will make him Llywelyn Fawr.",
   "Mae’r Llywelyn ab Iorwerth ifanc yn trechu ei ewythr Dafydd yn Aberconwy ac yn dechrau’r esgyniad a fydd yn ei wneud yn Llywelyn Fawr.", 0, "conwy", "Llywelyn_the_Great"),
@@ -765,6 +765,6 @@ EVENTS2 = [
   "Thomas Telford’s aqueduct and eleven miles of the Llangollen Canal become a UNESCO World Heritage Site.",
   "Daw traphont ddŵr Thomas Telford ac un filltir ar ddeg o Gamlas Llangollen yn Safle Treftadaeth y Byd UNESCO.", 0, "pontcysyllte", "Pontcysyllte_Aqueduct"),
  ("today", 2021, 0, 0, "07-28", "The slate landscape, World Heritage", "Tirwedd llechi, Treftadaeth y Byd",
-  "The slate landscape of north-west Wales, whose quarries roofed the world, becomes a UNESCO World Heritage Site.",
-  "Daw tirwedd llechi gogledd-orllewin Cymru, y toeodd ei chwareli’r byd, yn Safle Treftadaeth y Byd UNESCO.", 1, "dinorwig", "The_Slate_Landscape_of_Northwest_Wales"),
+  "The slate landscape of north-west Wales (Gwynedd), whose quarries roofed the world, becomes a UNESCO World Heritage Site.",
+  "Daw tirwedd llechi gogledd-orllewin Cymru (Gwynedd), y toeodd ei chwareli’r byd, yn Safle Treftadaeth y Byd UNESCO.", 1, "dinorwig", "The_Slate_Landscape_of_Northwest_Wales"),
 ]

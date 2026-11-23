@@ -15,7 +15,7 @@ P = [
  "Y ddwy gadair hynny yw calon y stori. Yn oes Rhys eisteddai’r rhan fwyaf o bobl ar stolion, ac roedd cadair yn arwydd o anrhydedd; roedd gan feirdd y llys hawl i un bob amser. Canfu’r hanesydd dodrefn Richard Bebb, er bod beirdd yn cyfarfod mewn gornestau ledled Ewrop yr Oesoedd Canol, mai yng Nghymru yn unig y rhoddid cadair yn wobr.[[cite:g07-bbc-chair]] Daeth y gair ei hun yn ddiweddarach: daeth eisteddfod, o eistedd a bod, yn air cyffredin yn y bymthegfed ganrif.[[cite:g07-bbc-chair,g07-bbc-1176]]",
  "## Caerfyrddin, tua 1451",
  "!! gate",
- "Cyfarfu’r eisteddfod fawr nesaf ar gof yng Nghaerfyrddin, dan lygad Gruffudd ap Nicolas, y gŵr grymusaf yn y de-orllewin a thaid Syr Rhys ap Thomas. Dywed y Bywgraffiadur Cymreig fod yr adroddiadau’n amrywio rhwng 1451 a 1453.[[cite:g20-dwb-gapn,tu-rhys-dwb]]",
+ "Cyfarfu’r eisteddfod fawr nesaf ar gof yng Nghaerfyrddin, dan lygad Gruffudd ap Nicolas, y gŵr grymusaf yn y de-orllewin (Dyfed) a thaid Syr Rhys ap Thomas. Dywed y Bywgraffiadur Cymreig fod yr adroddiadau’n amrywio rhwng 1451 a 1453.[[cite:g20-dwb-gapn,tu-rhys-dwb]]",
  "Ei harwr oedd Dafydd ab Edmwnd, uchelwr a bardd o Hanmer ym Maelor. Enillodd y gadair arian am drefnu rheolau cerdd dafod: y pedwar mesur ar hugain, ac ychwanegodd ddau fesur newydd hynod anodd atynt, Gorchest y Beirdd a Chadwynfyr, a rheolau cynghanedd llymach nag o’r blaen. I’r beirdd a ddaeth ar ei ôl ef oedd y gair olaf ar iaith a mesur.[[cite:gl-edmwnd-dwb,g31-dwb-edmwnd]]",
  "!! metres",
  "## Caerwys, 1523 a 1567",

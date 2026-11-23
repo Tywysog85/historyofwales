@@ -572,7 +572,7 @@ LONG["town-manorbier"] = dict(rich=True, en=[
     "## The de Barri castle",
     "William de Barri, Gerald’s father, built the hall of the castle in the 1100s, and Gerald, a grandson of Nest ferch Rhys, was born at Manorbier about 1146.[[cite:g06-castlewales-manorbier,g06-dwb-gerald]]",
     "## St James’s",
-    "St James’s church, on the hill facing the castle, dates from the 1100s, and Gerald tells how he took refuge in it in 1153. It is listed Grade I as one of the most interesting medieval churches in south-west Wales.[[cite:g06-cadw-lb-manorbier]]",
+    "St James’s church, on the hill facing the castle, dates from the 1100s, and Gerald tells how he took refuge in it in 1153. It is listed Grade I as one of the most interesting medieval churches in south-west Wales (Dyfed).[[cite:g06-cadw-lb-manorbier]]",
 ], cy=[
     "Maenorbŷr, maenor Pŷr, yw man geni Gerallt Gymro, a’i galwodd y llecyn hyfrytaf yng Nghymru.[[cite:g06-gerald-manorbier,gerald-itin,g06-castlewales-manorbier]]",
     "|| Geni Gerallt | tua 1146[[cite:g06-dwb-gerald]]",
@@ -582,7 +582,7 @@ LONG["town-manorbier"] = dict(rich=True, en=[
     "## Castell y de Barri",
     "Cododd William de Barri, tad Gerallt, neuadd y castell yn y 1100au, a ganed Gerallt, ŵyr i Nest ferch Rhys, ym Maenorbŷr tua 1146.[[cite:g06-castlewales-manorbier,g06-dwb-gerald]]",
     "## Eglwys Sant Iago",
-    "Mae eglwys Sant Iago, ar y bryn gyferbyn â’r castell, o’r 1100au, ac mae Gerallt yn adrodd sut y llochesodd ynddi yn 1153. Mae’n adeilad rhestredig Gradd I fel un o eglwysi canoloesol mwyaf diddorol de-orllewin Cymru.[[cite:g06-cadw-lb-manorbier]]",
+    "Mae eglwys Sant Iago, ar y bryn gyferbyn â’r castell, o’r 1100au, ac mae Gerallt yn adrodd sut y llochesodd ynddi yn 1153. Mae’n adeilad rhestredig Gradd I fel un o eglwysi canoloesol mwyaf diddorol de-orllewin Cymru (Dyfed).[[cite:g06-cadw-lb-manorbier]]",
 ])
 
 LONG["town-carew"] = dict(rich=True, en=[
