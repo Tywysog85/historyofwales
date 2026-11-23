@@ -111,44 +111,6 @@ _c("f1b-dwb-cynddelw", ("DWB", "Y Bywgraffiadur"), "CYNDDELW BRYDYDD MAWR (fl. 1
 
 # ---------------------------------------------------------------- pages
 _L = "[[cite:f1b-lewis-llangollen]]"
-ADD["place:llangollen"] = dict(
-    en=[
-        "## A market by royal charter",
-        "Long before the holidaymakers came, Llangollen was a market town. A charter of 16 July 1284 granted the manor a weekly market, held on a Sunday, and two fairs a year, each lasting three days." + _L,
-        "By 1849 the market, chiefly for corn, was held on a Saturday, and fairs for horses, cattle, pigs, butter and cheese came five times a year: on the last Friday in January, and on 17 March, 31 May, 21 August and 22 November." + _L,
-        "Up on its hill, Castell Dinas Brân was in 1390 the home of Myfanwy Fychan, of the line of Tudur Trefor, whose beauty was praised in an ode by her poet suitor, named by Lewis as Einion Lygliw, an ode still kept today. In the days of Owain Glyndŵr the castle was fought over again and again, and by the time of Leland, under Henry VIII, it lay in ruins." + _L,
-        "Its ruins fill the whole top of the hill, a four-sided court 190 feet long and 140 feet broad, 1,045 feet above the sea, and the one easy way up was cut off by a deep ditch hewn through the solid rock." + _L,
-        "## The wonder on the Dee",
-        "Bishop John Trevor’s bridge had five pointed arches, the widest 25 feet across, with the two smallest in the middle. Its piers were three-sided and stood on a bed of slippery rock in the river." + _L,
-        "Because the town lay on the road from Shrewsbury to Holyhead, travellers passed through all year round, and in summer many stayed for weeks to enjoy the scenery. Near Chirk the road had been lifted out of the valley floor and carried along the side of the mountain on cuttings and banks." + _L,
-        "Lewis thought that no valley in Wales held, for its size, a greater variety of beauty than the Vale of Llangollen, with the Dee now broad and calm, now rushing over shelves of rock, and the Eglwyseg rocks rising tier upon tier above Valle Crucis to 1,500 feet." + _L,
-        "## Flannel, lime and lead",
-        "Llangollen worked as well as it welcomed. On the banks of the Dee stood a large factory where a Mr Turner made the first attempt to weave fancy cotton goods by power-loom. It later turned to flannel, and with two other flannel factories in the parish it gave work to more than 200 people." + _L,
-        "Limestone was quarried in plenty in the townships of Trefor, there were large lime-works beside the Holyhead road, coal and ironstone lay beneath the ground, and about 26 tons of lead ore were raised near the town in 1846." + _L,
-        "## The church of St Collen",
-        "St Collen’s church had a nave with one aisle and a chancel, under a roof of oak, panelled and richly carved. Its east window showed the figure of Christ in stained glass by Eginton." + _L,
-        "It was a Welsh church at heart: in 1849 a service in English was held only on the second Sunday of each month. Sixteen Sunday schools were kept in the parish, and in June 1845 the first stone was laid of a new church at Pontfadog, with 322 seats, every one of them free." + _L,
-        "From the high churchyard, Lewis wrote, there was a fine view of the town and the bridge, with the hill of Castell Dinas Brân rising above them, the same view that greets the singers and dancers who come to the town from all over the world today." + _L,
-    ],
-    cy=[
-        "## Marchnad drwy siarter frenhinol",
-        "Ymhell cyn i’r ymwelwyr ddod, tref farchnad oedd Llangollen. Rhoddodd siarter ar 16 Gorffennaf 1284 farchnad wythnosol i’r faenor, a gynhelid ar y Sul, a dwy ffair y flwyddyn, pob un yn para tridiau." + _L,
-        "Erbyn 1849 cynhelid y farchnad, ŷd yn bennaf, ar ddydd Sadwrn, a deuai ffeiriau ceffylau, gwartheg, moch, menyn a chaws bum gwaith y flwyddyn: ar ddydd Gwener olaf Ionawr, ac ar 17 Mawrth, 31 Mai, 21 Awst a 22 Tachwedd." + _L,
-        "Ar ei bryn, Castell Dinas Brân oedd cartref Myfanwy Fychan yn 1390, o linach Tudur Trefor. Canmolwyd ei harddwch mewn awdl gan ei bardd o gariad, a enwir gan Lewis yn Einion Lygliw, awdl sy’n dal ar glawr heddiw. Yn nyddiau Owain Glyndŵr ymladdwyd am y castell dro ar ôl tro, ac erbyn amser Leland, dan Harri VIII, roedd yn adfail." + _L,
-        "Mae’r adfeilion yn llenwi copa’r bryn i gyd, cwrt pedair ochr 190 troedfedd o hyd a 140 troedfedd o led, 1,045 troedfedd uwchben y môr, a thorrwyd yr unig ffordd hawdd i fyny gan ffos ddofn a naddwyd drwy’r graig." + _L,
-        "## Y rhyfeddod ar Ddyfrdwy",
-        "Roedd gan bont yr Esgob John Trefor bum bwa pigfain, y lletaf yn 25 troedfedd, a’r ddau leiaf yn y canol. Pileri tair ochr oedd ganddi, yn sefyll ar wely o graig lithrig yn yr afon." + _L,
-        "Gan fod y dref ar y ffordd o Amwythig i Gaergybi, âi teithwyr drwyddi drwy’r flwyddyn, ac yn yr haf arhosai llawer am wythnosau i fwynhau’r golygfeydd. Ger y Waun codwyd y ffordd o lawr y dyffryn a’i chario ar hyd ochr y mynydd ar doriadau a chloddiau." + _L,
-        "Credai Lewis nad oedd un dyffryn yng Nghymru, o ystyried ei faint, â mwy o amrywiaeth o harddwch na Dyffryn Llangollen, â’r Ddyfrdwy weithiau’n llydan a thawel, weithiau’n rhuthro dros silffoedd o graig, a chreigiau Eglwyseg yn codi’n rhes ar res uwchben Glyn y Groes i 1,500 troedfedd." + _L,
-        "## Gwlanen, calch a phlwm",
-        "Roedd Llangollen yn gweithio yn ogystal â chroesawu. Ar lan Dyfrdwy safai ffatri fawr lle gwnaeth rhyw Mr Turner yr ymgais gyntaf i wehyddu nwyddau cotwm addurnol ar wŷdd pŵer. Troes wedyn at wlanen, a chyda dwy ffatri wlanen arall yn y plwyf rhoddai waith i fwy na 200 o bobl." + _L,
-        "Cloddid digonedd o galchfaen yn nhrefgorddau Trefor, roedd gwaith calch mawr wrth ffordd Caergybi, gorweddai glo a mwyn haearn dan y ddaear, a chodwyd tua 26 tunnell o fwyn plwm ger y dref yn 1846." + _L,
-        "## Eglwys Sant Collen",
-        "Roedd gan eglwys Sant Collen gorff ag un ystlys a changell, dan do o dderw, wedi’i baneli a’i gerfio’n gyfoethog. Yn ffenestr y dwyrain roedd llun o Grist mewn gwydr lliw gan Eginton." + _L,
-        "Eglwys Gymraeg oedd hi yn ei chalon: yn 1849 dim ond ar ail Sul pob mis y cynhelid gwasanaeth Saesneg. Cedwid un ar bymtheg o ysgolion Sul yn y plwyf, ac ym Mehefin 1845 gosodwyd carreg gyntaf eglwys newydd ym Mhontfadog, â 322 o seddau, pob un ohonynt yn rhad ac am ddim." + _L,
-        "O’r fynwent uchel, meddai Lewis, roedd golygfa braf o’r dref a’r bont, â bryn Castell Dinas Brân yn codi uwch eu pennau, yr un olygfa sy’n croesawu’r cantorion a’r dawnswyr a ddaw i’r dref o bob rhan o’r byd heddiw." + _L,
-    ],
-)
 
 _B = "[[cite:f1b-bbc-final]]"
 _S = "[[cite:f1b-swans100]]"
@@ -244,26 +206,6 @@ _G = "[[cite:f1b-thomas-grove]]"
 
 _H = "[[cite:f1b-lime-hospitality]]"
 _P = "[[cite:f1b-lime-peace]]"
-ADD["event:The Llangollen International Eisteddfod"] = dict(
-    en=[
-        "## A bed in every village",
-        "From the start Llangollen took its visitors into its homes. In 1947 the organisers gave every competitor free food and lodging, and paid their travel from the moment they landed in Britain. The Hospitality Committee that saw to it all was made up entirely of women." + _H,
-        "About a thousand beds were needed that first year, and by the middle of the 1950s as many as 5,000. Choirs slept in homes, halls and schoolrooms in Llangollen and the villages around, and the search for beds reached beyond Chester and out towards Shrewsbury and Bala. Householders were offered a small payment, and often refused it." + _H,
-        "Friendships grew that have lasted for generations, with letters and gifts going back and forth. Each group from overseas was given a local host to look after it, and the welcome gave the Welsh tourist board its slogan: ‘Llangollen, where Wales welcomes the world’." + _H,
-        "## A message of peace",
-        "Since 1949 the children of the town have sent out a message of peace from the Eisteddfod stage. The idea came from the Reverend Gwilym Davies, whose message from the children of Wales to the children of the world was first given at the Urdd Eisteddfod in 1922." + _P,
-        "The first to give it at Llangollen was Llinos Roberts, a pupil of Ysgol Dinas Brân, who spoke in Welsh costume and in Welsh and English before an audience of 6,000 or more in the great tent. After 1983 whole schools wrote and performed the message, and it is now at the heart of the festival’s Children’s Day." + _P,
-    ],
-    cy=[
-        "## Gwely ym mhob pentref",
-        "O’r dechrau, croesawodd Llangollen ei hymwelwyr i’w chartrefi. Yn 1947 rhoddodd y trefnwyr fwyd a llety am ddim i bob cystadleuydd, a thalu am eu taith o’r funud y glanient ym Mhrydain. Menywod yn unig oedd ar y Pwyllgor Croeso a drefnai’r cyfan." + _H,
-        "Roedd angen tua mil o welyau y flwyddyn gyntaf honno, ac erbyn canol y 1950au hyd at 5,000. Cysgai’r côrau mewn cartrefi, neuaddau ac ystafelloedd ysgol yn Llangollen a’r pentrefi cyfagos, ac âi’r chwilio am welyau y tu hwnt i Gaer ac allan tua’r Amwythig a’r Bala. Cynigid tâl bach i’r teuluoedd, ac yn aml gwrthodent ef." + _H,
-        "Tyfodd cyfeillgarwch sydd wedi para am genedlaethau, â llythyrau ac anrhegion yn mynd yn ôl ac ymlaen. Câi pob grŵp o dramor westeiwr lleol i ofalu amdano, a rhoddodd y croeso ei slogan i fwrdd croeso Cymru: ‘Llangollen, lle mae Cymru’n croesawu’r byd’." + _H,
-        "## Neges heddwch",
-        "Ers 1949 mae plant y dref wedi anfon neges heddwch o lwyfan yr Eisteddfod. Daeth y syniad gan y Parchedig Gwilym Davies, y rhoddwyd ei neges gan blant Cymru i blant y byd gyntaf yn Eisteddfod yr Urdd yn 1922." + _P,
-        "Y gyntaf i’w rhoi yn Llangollen oedd Llinos Roberts, disgybl yn Ysgol Dinas Brân, a lefarodd mewn gwisg Gymreig ac yn Gymraeg a Saesneg o flaen cynulleidfa o 6,000 a mwy yn y babell fawr. Ar ôl 1983 byddai ysgolion cyfan yn llunio ac yn perfformio’r neges, ac mae bellach wrth galon Diwrnod y Plant yr ŵyl." + _P,
-    ],
-)
 
 _O = "[[cite:f1b-dwb-owain]]"
 ADD["event:The king who became prince"] = dict(
