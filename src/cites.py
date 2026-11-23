@@ -1205,6 +1205,8 @@ from celts import CITES as _CELTS  # noqa: E402  (Britons, not Celts, src/celts.
 S.update(_CELTS)
 from wilson_blackett import CITES as _WILSONB  # noqa: E402  (Alan Wilson and Baram Blackett, src/wilson_blackett.py)
 S.update(_WILSONB)
+from coelbren import CITES as _COELBREN  # noqa: E402  (Coelbren y Beirdd, src/coelbren.py)
+S.update(_COELBREN)
 
 
 def _proper():
