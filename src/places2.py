@@ -121,6 +121,12 @@ MORE_PLACES = [
  _p("flint-castle", "Flint Castle", "Castell y Fflint", "medieval", 53.2503, -3.1297, "1277", "castle", "Flint_Castle",
     "Edward I’s first castle of the war of 1277, on its rock by the Dee estuary, with its great tower standing apart in its own moat: attacked in Dafydd ap Gruffudd’s rising of 1282, the place where Richard II was taken in 1399, and slighted after the Civil War.",
     "Castell cyntaf Edward I yn rhyfel 1277, ar ei graig ger aber Dyfrdwy, a’i dŵr mawr yn sefyll ar wahân yn ei ffos ei hun: ymosodwyd arno yng ngwrthryfel Dafydd ap Gruffudd yn 1282, yma y daliwyd Rhisiart II yn 1399, a’i ddatgymalu wedi’r Rhyfel Cartref."),
+ _p("castell-coch", "Castell Coch", "Castell Coch", "medieval", 51.5356, -3.2548, "1200s", "castle", "",
+    "The red castle in the beech woods above the Taff gorge: a de Clare stronghold in Ifor Bach’s old land of Senghennydd, left in ruins after 1316 and raised again in 1875–91 by William Burges for the third Marquess of Bute as a fairy-tale summer house.",
+    "Y castell coch yn y coed ffawydd uwchben ceunant Taf: cadarnle teulu de Clare yn hen wlad Ifor Bach, Senghennydd, a adawyd yn adfail wedi 1316 ac a godwyd eto yn 1875–91 gan William Burges i drydydd Ardalydd Bute yn dŷ haf fel o hen chwedl."),
+ _p("holt-castle", "Holt Castle", "Castell Holt", "medieval", 53.0786, -2.8806, "1282", "castle", "",
+    "John de Warenne’s five-sided castle cut from the red rock beside the Dee, head of the lordship of Bromfield and Yale after 1282, strongroom of Richard II, home of Sir William Stanley, and held for Charles I until 1647.",
+    "Castell pumochrog John de Warenne a naddwyd o’r graig goch wrth Ddyfrdwy, pen arglwyddiaeth Brwmffild ac Iâl wedi 1282, cell drysor Rhisiart II, cartref Syr William Stanley, ac a ddaliwyd dros Siarl I hyd 1647."),
 ]
 
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)
