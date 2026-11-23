@@ -37,6 +37,16 @@ for _x in "abcdefghijklm":
         if _err.name != "battle_long_3min_" + _x:
             raise
 
+importlib = _il
+# The big castles, one file per castle (Ifan, 23 November 2026): battle_long_castle_<castle>.py, same format
+CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint")
+for _c in CASTLES:
+    try:
+        FILES.append(importlib.import_module("battle_long_castle_" + _c))
+    except ModuleNotFoundError as _err:
+        if _err.name != "battle_long_castle_" + _c:
+            raise
+
 LONG, CITES = {}, {}
 for _m in FILES:
     for _k, _v in _m.LONG.items():

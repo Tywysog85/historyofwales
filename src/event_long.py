@@ -46,6 +46,16 @@ import event_long_wladfa as _wladfa  # Y Wladfa, the 10-minute page (23 November
 
 FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _dafydd, _tudor, _tudor_b, _tudor_c, _revival, _revival_b, _industrial_a, _industrial_b, _industrial_c, _industrial_d, _industrial_e, _industrial_f, _industrial_g, _modern_a, _modern_b, _modern_c, _today_a, _today_b, _nz2026, _wladfa]
 
+import importlib  # noqa: E402
+# The big castles, one file per castle (Ifan, 23 November 2026): event_long_castle_<castle>.py, same format
+CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint")
+for _c in CASTLES:
+    try:
+        FILES.append(importlib.import_module("event_long_castle_" + _c))
+    except ModuleNotFoundError as _err:
+        if _err.name != "event_long_castle_" + _c:
+            raise
+
 LONG, CITES = {}, {}
 for _m in FILES:
     for _k, _v in _m.LONG.items():
