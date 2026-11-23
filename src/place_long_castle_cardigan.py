@@ -197,6 +197,13 @@ _ll("ct-lloyd-1226", "A History of Wales, ch. XVIII, pp. 664 and 669",
      "Yn Awst 1226 cymerodd y brenin oddi ar William Marshal ofal cestyll Aberteifi a Chaerfyrddin a’u rhoi i’w swyddogion ei hun; "
      "yn 1229 cafodd yr ustus Hubert de Burgh arglwyddiaethau Aberteifi a Chaerfyrddin, a wnaed yn ddaliad newydd yn y Mers am "
      "wasanaeth pum marchog, a barn Lloyd yw mai ei nod oedd cael yn Neheudir Cymru yr awdurdod a oedd gan Lywelyn yn y Gogledd."))
+_ll("ct-lloyd-1231", "A History of Wales, ch. XVIII, pp. 674–675",
+    ("In 1231 Maelgwn the Younger, with Rhys Gryg and Owain ap Gruffydd, burnt the town of Cardigan up to the castle gates; "
+     "the castle was then battered into surrender within a few days, and Lloyd says the campaign closed with an achievement "
+     "which gave Llywelyn peculiar pleasure.",
+     "Yn 1231 llosgodd Maelgwn Fychan, gyda Rhys Gryg ac Owain ap Gruffudd, dref Aberteifi hyd at byrth y castell; yna "
+     "curwyd y castell i ildio o fewn ychydig ddyddiau, a dywed Lloyd i’r ymgyrch gau â champ a roddodd foddhad arbennig "
+     "i Lywelyn."))
 _ll("ct-lloyd-1240", "A History of Wales, ch. XIX, pp. 695–697 and notes",
     ("After Llywelyn’s death in 1240 Earl Gilbert Marshal claimed Cardigan under a royal grant and sent an army under his "
      "brother Walter to the mouth of the Teifi, ‘where the keep of Cardigan was rebuilt and English ascendancy restored, in "

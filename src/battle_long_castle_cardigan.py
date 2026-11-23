@@ -549,3 +549,249 @@ LONG["cardigan1165"] = dict(
         "-> battle-the-lord-rhys-takes-the-castles.html | Yr Arglwydd Rhys yn cipio’r cestyll",
     ],
 )
+
+
+LONG["marshal1223"] = dict(
+    people=["llywelyn-fawr", "gruffudd-ap-llywelyn-fawr", "rhys-gryg"],
+    refs=REFS + [TURVEY],
+    en=[
+        "In April 1223 William Marshal, Earl of Pembroke, landed from Ireland with an army and in a few days took back Cardigan "
+        "and Carmarthen, the two royal castles that Llywelyn ab Iorwerth had held since 1215. Llywelyn’s son Gruffudd led the "
+        "Welsh against him, and on the banks of the Tywi the two armies fought for most of a day. The castles were lost for a "
+        "time, but within eight years Cardigan was Welsh again.[[cite:b3g-brut-1223,b3g-lloyd-1223,ct-brut-1231]]",
+        "## The key of all Wales",
+        "Cardigan had been the castle of the Lord Rhys, who rebuilt it in stone in 1171 and held the first eisteddfod there at "
+        "Christmas 1176.[[cite:ct-brut-1171,ct-brut-1176]] After his death in 1197 his sons were rivals for his lands, and in "
+        "1199 Maelgwn ap Rhys gave the castle up to King John, in return for a charter to the four cantrefs of Ceredigion and "
+        "Emlyn.[[cite:ct-lloyd-sons,ct-lloyd-1199]] The chronicler, grieving, called it ‘the key of all Wales’.[[cite:ct-brut-1200]]",
+        "## Llywelyn wins the key",
+        "In December 1215, the year of Magna Carta, Llywelyn ab Iorwerth led the princes of Wales south. Lloyd calls it the first "
+        "time he had led the whole chieftaincy of Wales to battle.[[cite:b3g-lloyd-1215]] Carmarthen fell in five days, and then "
+        "Kidwelly, Llansteffan, St Clears, Laugharne and Newport, and on 26 December Cardigan and Cilgerran. The crown was left "
+        "no foothold in the south except around Pembroke and Haverfordwest.[[cite:b3g-lloyd-1215,b3g-brut-1215]]",
+        "-> battle-llywelyns-march-on-the-south.html | Llywelyn’s march on the south, 1215",
+        "Early in 1216 Llywelyn called the princes to Aberdyfi and shared out the lands of the south among them. Lloyd calls it "
+        "‘virtually a Welsh parliament, the first of its kind’, and Llywelyn took no share for himself.[[cite:b3g-lloyd-1215]] "
+        "The castle of Cardigan and the castle of Nant yr Ariant, with three cantrefs of Ceredigion, were given to Rhys Ieuanc and "
+        "Owain, the sons of Gruffudd ap Rhys.[[cite:g04-bj-1216]]",
+        "-> event-the-council-at-aberdyfi.html | The council at Aberdyfi, 1216",
+        "## In Llywelyn’s keeping",
+        "King John died in 1216, and the new king, Henry III, was a boy. At Worcester in March 1218 Llywelyn did homage to him and "
+        "was confirmed in all his conquests. The royal castles of Cardigan and Carmarthen were formally placed in his keeping, to "
+        "be held at his own cost until the king came of age.[[cite:ct-lloyd-1218]] The Brut records it in a line: Carmarthen and "
+        "Aberteifi ‘were put under the custody of Llywelyn, son of Iorwerth’.[[cite:ct-lloyd-1218,g05-dwb-llew1]]",
+        "So for seven years the key of Wales was held by the prince of Gwynedd. In the summer of 1221 Rhys Ieuanc complained that, "
+        "though his uncle Maelgwn had been given Carmarthen under the partition of 1216, he himself had never been given Cardigan. "
+        "At Shrewsbury Llywelyn yielded the point, and Cardigan went to Rhys.[[cite:ct-lloyd-1218]]",
+        "## The earl’s grievance",
+        "The man who came to take it was William Marshal, Earl of Pembroke, whose lands in Pembrokeshire bordered Llywelyn’s "
+        "friends in the south. In 1220 Llywelyn had complained more than once that the earl’s tenants, regardless of the truce, "
+        "raided the Welsh of Dyfed, drove off their cattle, burned their churches and carried off captives.[[cite:b3g-lloyd-1220]]",
+        "That August Llywelyn marched south. In the first days of September he destroyed Narberth and Wiston, set fire to "
+        "Haverford and ravaged Rhos, and from the priory of Pill on Milford Haven he threatened Pembroke itself, whose men bought "
+        "him off with a promise of £100.[[cite:b3g-lloyd-1220]] Rhys Gryg took part, and the poet Prydydd y Moch praised him for "
+        "it.[[cite:b3g-lloyd-1220]] The earl never forgot it.",
+        "## Early 1223",
+        "Early in 1223 Llywelyn crossed the Shropshire border and took the castles of Kinnerley and Whittington.[[cite:b3g-lloyd-1223]] "
+        "The king and his justiciar came to Shrewsbury to make peace, and Earl Ranulf of Chester spoke for his friend Llywelyn, but "
+        "nothing was settled.[[cite:b3g-lloyd-1223]] Meanwhile in Ireland the Earl Marshal was gathering an army.",
+        "## Palm Sunday",
+        "About Palm Sunday the earl came from Ireland with many horsemen and men on foot and a great fleet. Lloyd dates his landing, "
+        "near St Davids, to 15 April.[[cite:b3g-brut-1223,b3g-lloyd-1223]]",
+        "> And on Easter Monday he approached Aberteivi and on that day the castle was delivered to him and on the Wednesday following he drew to Caermarthen, and obtained that castle also. | Brut y Tywysogion, the year 1223",
+        "Lloyd gives the dates as 24 and 26 April, and says that neither castle was defended against him.[[cite:b3g-lloyd-1223]] "
+        "He went on to win back Emlyn and to fortify its castle of Cilgerran.[[cite:b3g-lloyd-1223]]",
+        "## Gruffudd ap Llywelyn",
+        "Llywelyn had held the two castles for the king, and when he heard the news he sent his son Gruffudd with a very large army "
+        "to meet the earl.[[cite:b3g-brut-1223]] Gruffudd learned that the earl meant to come to Kidwelly, and went there with the "
+        "nobles of Wales.[[cite:b3g-brut-1223]]",
+        "Rhys Gryg, the old prince of Deheubarth, knew the country well. He warned them to beware of the townsmen of Kidwelly and "
+        "urged them to keep to the safety of the woods. But they went on into the town and burned the town and church to the "
+        "ground.[[cite:b3g-brut-1223]]",
+        "## The fight on the Tywi",
+        "When the earl heard of it, he crossed the Tywi by the bridge of Carmarthen and boldly waited for Gruffudd.[[cite:b3g-brut-1223]]",
+        "> And after continued fighting for the greater part of the day, each of the two armies separated and returned to their tents, after killing many on both sides, and wounding others. | Brut y Tywysogion, the year 1223, translated by John Williams ab Ithel",
+        "Neither side had won. But Gruffudd’s army was far from home, and for lack of food he led it back to his own country.[[cite:b3g-brut-1223]] "
+        "The earl repaired the castle of Carmarthen and began to build a new castle at Cilgerran.[[cite:b3g-brut-1223]]",
+        "Cadw says that the castle he raised there was ‘an ornate castle of mortar and stones’. Its two great round towers still "
+        "stand high above the gorge of the Teifi, a few miles upstream from Cardigan.[[cite:g04-cadw-cilgerran]]",
+        "-> battle-cilgerran-held-twice.html | Cilgerran held twice, 1166",
+        "## Ludlow and Carnwyllion",
+        "The work had hardly begun when letters came from the king and the archbishop of Canterbury. They called the earl to come "
+        "in person to answer for what he had done, and to receive amends from the prince for any wrong done to him.[[cite:b3g-brut-1223]] "
+        "He sailed for England with a few men and left his army at Cilgerran to carry on the building.[[cite:b3g-brut-1223]]",
+        "The prince and the earl stood together before the king’s council at Ludlow, but they could not be reconciled.[[cite:b3g-brut-1223]] "
+        "When the earl tried to march home across the prince’s lands, Llywelyn sent Gruffudd and Rhys Gryg with a large army to "
+        "Carnwyllion to bar his way, and himself waited with all his power in Mabudryd for news.[[cite:b3g-brut-1223]] The earl "
+        "took the sea route instead, and was in his lordship of Nether Went by the middle of May.[[cite:b3g-lloyd-1223]]",
+        "## Builth and Montgomery",
+        "In September Llywelyn laid siege to the Breos castle of Builth, and now the whole strength of England was called out "
+        "against him. The royal army relieved Builth and marched to Montgomery, where it began the new castle on the crag.[[cite:b3g-lloyd-1223,g02-cadw-montgomery]] "
+        "On 8 October Llywelyn made peace there, with his allies Rhys Gryg, Maelgwn ap Rhys, Maredudd ap Robert and Madog ap "
+        "Gruffudd.[[cite:b3g-lloyd-1223]]",
+        "He gave up Cardigan, Carmarthen and his gains in Shropshire, and his allies in the south were promised the lands the earl "
+        "had taken from them.[[cite:b3g-lloyd-1223,g05-dwb-llew1]] Lloyd calls 1223 the only serious check Llywelyn suffered in "
+        "all the long reign of Henry III. He kept his own lands whole, and five years later, at Ceri, he showed the king again how "
+        "strong they were.[[cite:b3g-lloyd-1223,b3g-lloyd-1228]]",
+        "## The earl loses the castles",
+        "The earl did not keep his prize for long. In August 1226 the king took the custody of Cardigan and Carmarthen from him and "
+        "gave them to his own officers. In 1229 the justiciar Hubert de Burgh was given the two lordships, made into a new "
+        "marcher holding, and Lloyd judges that Hubert meant to hold in the south the power that Llywelyn held in the north.[[cite:ct-lloyd-1226]]",
+        "## 1231: the key won back",
+        "It was the Welsh who had the last word. In 1231 Llywelyn rose again, and burned Montgomery, Radnor, Hay and Brecon.[[cite:g05-lloyd-1220]] "
+        "That year young Maelgwn, son of Maelgwn ap Rhys, burned the town of Cardigan to the gate of the castle and broke down the "
+        "bridge of Aberteifi.[[cite:ct-brut-1231]] Then he came back with his cousin Owain ap Gruffudd and Llywelyn’s men.",
+        "> And before the end of a few days, they broke the castle with engines and the garrison was compelled to quit the walls, and to deliver up the castle. | Brut y Tywysogion, the year 1231",
+        "Lloyd writes that Llywelyn closed the campaign with an achievement which gave him peculiar pleasure.[[cite:g50-lloyd2-rhysgryg,ct-lloyd-1231]] "
+        "By the Pact of Middle in 1234 he kept Cardigan and Builth, and the truce was renewed year after year until his death.[[cite:g05-lloyd-1220]]",
+        "-> battle-llywelyns-campaign-of-1231.html | Llywelyn’s campaign of 1231",
+        "## After Llywelyn",
+        "Llywelyn the Great died at Aberconwy on 11 April 1240.[[cite:g05-dwb-llew1]] That year, the Brut says, ‘the English sent "
+        "Walter Marshall, and an army with him, to fortify Aberteivi’.[[cite:ct-brut-1240]] He was a brother of the earl of 1223, "
+        "and the keep of Cardigan was rebuilt in spite of the resistance of Maelgwn Fychan, the Welsh lord of southern "
+        "Ceredigion.[[cite:ct-lloyd-1240]]",
+        "For twenty-five years, from 1215 to 1240, the key of all Wales had been fought over by the prince of Gwynedd and the "
+        "Marshals of Pembroke, and for most of those years it was in Welsh hands.[[cite:b3g-lloyd-1215,b3g-lloyd-1223,g05-lloyd-1220]] "
+        "The landing of 1223 took it for a while, but it did not take it for good.",
+        "## More on Cardigan",
+        "-> place-cardigan.html | Cardigan Castle",
+        "-> person-llywelyn-fawr.html | Llywelyn Fawr",
+        "-> person-gruffudd-ap-llywelyn-fawr.html | Gruffudd ap Llywelyn",
+        "-> person-rhys-gryg.html | Rhys Gryg",
+    ],
+    cy=[
+        "Yn Ebrill 1223 glaniodd William Marshal, Iarll Penfro, o Iwerddon gyda byddin ac mewn ychydig ddyddiau adennill Aberteifi a "
+        "Chaerfyrddin, y ddau gastell brenhinol a ddaliasai Llywelyn ab Iorwerth ers 1215. Arweiniodd Gruffudd, mab Llywelyn, y Cymry yn "
+        "ei erbyn, ac ar lannau Tywi ymladdodd y ddwy fyddin am y rhan fwyaf o ddiwrnod. Collwyd y cestyll am gyfnod, ond o fewn wyth "
+        "mlynedd roedd Aberteifi’n Gymreig eto.[[cite:b3g-brut-1223,b3g-lloyd-1223,ct-brut-1231]]",
+        "## Allwedd holl Gymry",
+        "Castell yr Arglwydd Rhys fu Aberteifi, a’i hailgododd mewn carreg yn 1171 a chynnal yr eisteddfod gyntaf yno adeg Nadolig 1176.[[cite:ct-brut-1171,ct-brut-1176]] "
+        "Wedi ei farw yn 1197 bu ei feibion yn ymgiprys am ei diroedd, ac yn 1199 ildiodd Maelgwn ap Rhys y castell i’r Brenin John, yn "
+        "gyfnewid am siarter i bedwar cantref Ceredigion ac Emlyn.[[cite:ct-lloyd-sons,ct-lloyd-1199]] Galwodd y croniclwr ef, yn ei "
+        "alar, yn ‘allwed holl Gymry’.[[cite:ct-brut-1200]]",
+        "## Llywelyn yn ennill yr allwedd",
+        "Ym Rhagfyr 1215, blwyddyn y Magna Carta, arweiniodd Llywelyn ab Iorwerth dywysogion Cymru i’r de. Mae Lloyd yn ei alw’r tro "
+        "cyntaf iddo arwain holl benaethiaid Cymru i frwydr.[[cite:b3g-lloyd-1215]] Syrthiodd Caerfyrddin mewn pum niwrnod, ac yna "
+        "Cydweli, Llansteffan, Sanclêr, Talacharn a Threfdraeth, ac ar 26 Rhagfyr Aberteifi a Chilgerran. Ni adawyd troedle i’r goron "
+        "yn y de ond o gwmpas Penfro a Hwlffordd.[[cite:b3g-lloyd-1215,b3g-brut-1215]]",
+        "-> battle-llywelyns-march-on-the-south.html | Ymgyrch Llywelyn yn y de, 1215",
+        "Ddechrau 1216 galwodd Llywelyn y tywysogion i Aberdyfi a rhannu tiroedd y de rhyngddynt. Mae Lloyd yn ei alw bron yn senedd "
+        "Gymreig, y gyntaf o’i bath, ac ni chymerodd Llywelyn ran iddo’i hun.[[cite:b3g-lloyd-1215]] Rhoddwyd castell Aberteifi a "
+        "chastell Nant yr Ariannt, gyda thri chantref o Geredigion, i Rys Ieuanc ac Owain, meibion Gruffudd ap Rhys.[[cite:g04-bj-1216]]",
+        "-> event-the-council-at-aberdyfi.html | Y cyngor yn Aberdyfi, 1216",
+        "## Yng ngofal Llywelyn",
+        "Bu farw’r Brenin John yn 1216, ac roedd y brenin newydd, Harri III, yn fachgen. Yng Nghaerwrangon ym Mawrth 1218 talodd "
+        "Llywelyn wrogaeth iddo a chael ei gadarnhau yn ei holl goncwestau. Rhoddwyd cestyll brenhinol Aberteifi a Chaerfyrddin yn "
+        "ffurfiol yn ei ofal, i’w dal ar ei gost ei hun nes i’r brenin ddod i oed.[[cite:ct-lloyd-1218]] Mae’r Brut yn ei gofnodi mewn "
+        "llinell: rhoddwyd Caerfyrddin ac Aberteifi yng ngofal Llywelyn ab Iorwerth.[[cite:ct-lloyd-1218,g05-dwb-llew1]]",
+        "Felly am saith mlynedd daliwyd allwedd Cymru gan dywysog Gwynedd. Yn haf 1221 cwynodd Rhys Ieuanc, er i’w ewythr Maelgwn gael "
+        "Caerfyrddin yn ôl rhaniad 1216, na chafodd ef ei hun Aberteifi erioed. Yn Amwythig ildiodd Llywelyn y pwynt, ac aeth Aberteifi "
+        "i Rys.[[cite:ct-lloyd-1218]]",
+        "## Cwyn yr iarll",
+        "Y gŵr a ddaeth i’w gipio oedd William Marshal, Iarll Penfro, yr oedd ei diroedd yn Sir Benfro’n ffinio â chyfeillion Llywelyn "
+        "yn y de. Yn 1220 cwynasai Llywelyn fwy nag unwaith fod tenantiaid yr iarll, er gwaethaf y cadoediad, yn ymosod ar Gymry Dyfed, "
+        "yn dwyn eu gwartheg, yn llosgi eu heglwysi ac yn cipio caethion.[[cite:b3g-lloyd-1220]]",
+        "Yr Awst hwnnw gorymdeithiodd Llywelyn i’r de. Ddechrau Medi dinistriodd Arberth a Chas-wis, rhoi Hwlffordd ar dân a "
+        "diffeithio Rhos, ac o briordy Pill ar Aberdaugleddau bygythiodd Benfro ei hun, a phrynodd ei gwŷr ef i ffwrdd ag addewid o "
+        "£100.[[cite:b3g-lloyd-1220]] Cymerodd Rhys Gryg ran, a chanodd y bardd Prydydd y Moch ei glod am hynny.[[cite:b3g-lloyd-1220]] "
+        "Nid anghofiodd yr iarll byth.",
+        "## Dechrau 1223",
+        "Ddechrau 1223 croesodd Llywelyn ffin Sir Amwythig a chipio cestyll Kinnerley a Whittington.[[cite:b3g-lloyd-1223]] Daeth y "
+        "brenin a’i ustus i Amwythig i wneud heddwch, a siaradodd yr Iarll Ranulf o Gaer dros ei gyfaill Llywelyn, ond ni setlwyd dim.[[cite:b3g-lloyd-1223]] "
+        "Yn y cyfamser yn Iwerddon roedd yr Iarll Marshal yn casglu byddin.",
+        "## Sul y Blodau",
+        "Tua Sul y Blodau daeth yr iarll o Iwerddon gyda llawer o farchogion a gwŷr traed a llynges fawr. Mae Lloyd yn dyddio ei "
+        "laniad, ger Tyddewi, i 15 Ebrill.[[cite:b3g-brut-1223,b3g-lloyd-1223]]",
+        "> A dydd Llun y Pasg y nesaodd at Aberteifi, a’r dydd hwnnw yr ildiwyd y castell iddo; a’r dydd Mercher wedyn y tynnodd at Gaerfyrddin, a chael y castell hwnnw hefyd. | Brut y Tywysogion, y flwyddyn 1223",
+        "Mae Lloyd yn rhoi’r dyddiadau fel 24 a 26 Ebrill, ac yn dweud na amddiffynnwyd yr un o’r ddau gastell yn ei erbyn.[[cite:b3g-lloyd-1223]] "
+        "Aeth ymlaen i adennill Emlyn a chadarnhau ei gastell yng Nghilgerran.[[cite:b3g-lloyd-1223]]",
+        "## Gruffudd ap Llywelyn",
+        "Roedd Llywelyn wedi dal y ddau gastell dros y brenin, a phan glywodd y newydd anfonodd ei fab Gruffudd gyda byddin fawr iawn i "
+        "gyfarfod yr iarll.[[cite:b3g-brut-1223]] Clywodd Gruffudd fod yr iarll yn bwriadu dod i Gydweli, ac aeth yno gyda phendefigion "
+        "Cymru.[[cite:b3g-brut-1223]]",
+        "Roedd Rhys Gryg, hen dywysog Deheubarth, yn adnabod y wlad yn dda. Rhybuddiodd hwy i ochel rhag gwŷr tref Cydweli ac anogodd "
+        "hwy i gadw at ddiogelwch y coed. Ond aethant ymlaen i’r dref a llosgi’r dref a’r eglwys i’r llawr.[[cite:b3g-brut-1223]]",
+        "## Yr ymladd ar lan Tywi",
+        "Pan glywodd yr iarll hynny, croesodd Tywi dros bont Caerfyrddin a disgwyl Gruffudd yn hy.[[cite:b3g-brut-1223]]",
+        "> A gwedi ymladd yn hir y rhan fwyaf o’r dydd, ymwahanodd y ddwy fyddin ac ymchwelyd i’w pebyll, gwedi lladd llawer o bob tu, a chlwyfo eraill. | Brut y Tywysogion, y flwyddyn 1223",
+        "Nid enillodd yr un ochr. Ond roedd byddin Gruffudd ymhell o gartref, ac o eisiau bwyd arweiniodd hi’n ôl i’w wlad ei hun.[[cite:b3g-brut-1223]] "
+        "Atgyweiriodd yr iarll gastell Caerfyrddin a dechrau codi castell newydd yng Nghilgerran.[[cite:b3g-brut-1223]]",
+        "Dywed Cadw mai castell addurnedig o forter a cherrig a gododd yno. Mae ei ddau dŵr crwn mawr yn dal i sefyll yn uchel uwchben "
+        "ceunant y Teifi, ychydig filltiroedd i fyny’r afon o Aberteifi.[[cite:g04-cadw-cilgerran]]",
+        "-> battle-cilgerran-held-twice.html | Dal Cilgerran ddwywaith, 1166",
+        "## Llwydlo a Charnwyllion",
+        "Prin y dechreuodd y gwaith pan ddaeth llythyrau gan y brenin ac archesgob Caergaint. Galwasant yr iarll i ddod ei hun i ateb "
+        "am yr hyn a wnaethai, ac i dderbyn iawn gan y tywysog am unrhyw gam a wnaed iddo.[[cite:b3g-brut-1223]] Hwyliodd am Loegr "
+        "gydag ychydig o wŷr a gadael ei fyddin yng Nghilgerran i barhau â’r codi.[[cite:b3g-brut-1223]]",
+        "Safodd y tywysog a’r iarll gyda’i gilydd gerbron cyngor y brenin yn Llwydlo, ond ni ellid eu cymodi.[[cite:b3g-brut-1223]] Pan "
+        "geisiodd yr iarll orymdeithio adref ar draws tiroedd y tywysog, anfonodd Llywelyn Ruffudd a Rhys Gryg gyda byddin fawr i "
+        "Garnwyllion i gau ei ffordd, ac arhosodd ef ei hun gyda’i holl rym ym Mabudryd am newyddion.[[cite:b3g-brut-1223]] Aeth yr "
+        "iarll ar hyd y môr yn lle hynny, ac roedd yn ei arglwyddiaeth yng Ngwent Is Coed erbyn canol Mai.[[cite:b3g-lloyd-1223]]",
+        "## Buellt a Threfaldwyn",
+        "Ym Medi gwarchaeodd Llywelyn ar gastell Breos ym Muellt, ac yn awr galwyd holl nerth Lloegr allan yn ei erbyn. Rhyddhaodd y "
+        "fyddin frenhinol Fuellt a gorymdeithio i Drefaldwyn, lle dechreuodd y castell newydd ar y graig.[[cite:b3g-lloyd-1223,g02-cadw-montgomery]] "
+        "Ar 8 Hydref gwnaeth Llywelyn heddwch yno, gyda’i gynghreiriaid Rhys Gryg, Maelgwn ap Rhys, Maredudd ap Robert a Madog ap Gruffudd.[[cite:b3g-lloyd-1223]]",
+        "Ildiodd Aberteifi, Caerfyrddin a’i enillion yn Sir Amwythig, ac addawyd i’w gynghreiriaid yn y de y tiroedd a gymerasai’r iarll "
+        "oddi arnynt.[[cite:b3g-lloyd-1223,g05-dwb-llew1]] Mae Lloyd yn galw 1223 yr unig rwystr difrifol a gafodd Llywelyn yn holl "
+        "deyrnasiad hir Harri III. Cadwodd ei diroedd ei hun yn gyfan, a phum mlynedd yn ddiweddarach, yng Ngheri, dangosodd i’r brenin "
+        "eto mor gryf oeddynt.[[cite:b3g-lloyd-1223,b3g-lloyd-1228]]",
+        "## Yr iarll yn colli’r cestyll",
+        "Ni chadwodd yr iarll ei wobr yn hir. Yn Awst 1226 cymerodd y brenin ofal Aberteifi a Chaerfyrddin oddi arno a’u rhoi i’w "
+        "swyddogion ei hun. Yn 1229 rhoddwyd y ddwy arglwyddiaeth i’r ustus Hubert de Burgh, wedi’u gwneud yn ddaliad newydd yn y Mers, "
+        "a barn Lloyd yw bod Hubert am ddal yn y de y grym a oedd gan Lywelyn yn y gogledd.[[cite:ct-lloyd-1226]]",
+        "## 1231: ennill yr allwedd yn ôl",
+        "Y Cymry a gafodd y gair olaf. Yn 1231 cododd Llywelyn eto, a llosgi Trefaldwyn, Maesyfed, y Gelli ac Aberhonddu.[[cite:g05-lloyd-1220]] "
+        "Y flwyddyn honno llosgodd Maelgwn ieuanc, mab Maelgwn ap Rhys, dref Aberteifi hyd at borth y castell a thorri pont Aberteifi.[[cite:ct-brut-1231]] "
+        "Yna daeth yn ôl gyda’i gefnder Owain ap Gruffudd a gwŷr Llywelyn.",
+        "> A chyn pen ychydig ddyddiau torasant y castell â pheiriannau, a gorfu i’r garsiwn adael y muriau ac ildio’r castell. | Brut y Tywysogion, y flwyddyn 1231",
+        "Mae Lloyd yn ysgrifennu i Lywelyn gloi’r ymgyrch â champ a roddodd bleser arbennig iddo.[[cite:g50-lloyd2-rhysgryg,ct-lloyd-1231]] "
+        "Drwy Gytundeb Middle yn 1234 cadwodd Aberteifi a Buellt, ac adnewyddwyd y cadoediad flwyddyn ar ôl blwyddyn hyd ei farw.[[cite:g05-lloyd-1220]]",
+        "-> battle-llywelyns-campaign-of-1231.html | Ymgyrch Llywelyn 1231",
+        "## Wedi Llywelyn",
+        "Bu farw Llywelyn Fawr yn Aberconwy ar 11 Ebrill 1240.[[cite:g05-dwb-llew1]] Y flwyddyn honno, medd y Brut, anfonodd y Saeson "
+        "Walter Marshal, a byddin gydag ef, i gadarnhau Aberteifi.[[cite:ct-brut-1240]] Brawd i iarll 1223 oedd ef, ac ailgodwyd gorthwr "
+        "Aberteifi er gwaethaf gwrthwynebiad Maelgwn Fychan, arglwydd Cymreig de Ceredigion.[[cite:ct-lloyd-1240]]",
+        "Am bum mlynedd ar hugain, o 1215 hyd 1240, bu tywysog Gwynedd a Marshaliaid Penfro’n ymladd am allwedd holl Gymry, ac am y "
+        "rhan fwyaf o’r blynyddoedd hynny roedd yn nwylo’r Cymry.[[cite:b3g-lloyd-1215,b3g-lloyd-1223,g05-lloyd-1220]] Cipiodd glaniad "
+        "1223 hi am gyfnod, ond ni chipiodd hi am byth.",
+        "## Rhagor am Aberteifi",
+        "-> place-cardigan.html | Castell Aberteifi",
+        "-> person-llywelyn-fawr.html | Llywelyn Fawr",
+        "-> person-gruffudd-ap-llywelyn-fawr.html | Gruffudd ap Llywelyn",
+        "-> person-rhys-gryg.html | Rhys Gryg",
+    ],
+)
+
+
+# Extra sections for marshal1223 (background before 1223; the key after 1240).
+_M1223_A = {
+  'en': [
+    'The castle had a long Welsh story before 1223. In 1136 the princes of Gwynedd, Owain and Cadwaladr, came south with foot soldiers innumerable and many hundreds of well-armed horsemen, and made straight for Cardigan, the chief castle of the province. Lloyd notes that the Welsh had by then learnt the arts of knighthood. At Crug Mawr they broke the Norman array, and only the castle itself held out, giving refuge to a small company within its walls.[[cite:ct-lloyd-1136]]',
+    '-> battle-crug-mawr.html | The battle of Crug Mawr, 1136',
+    'The way the key passed from Welsh hands is worth telling with care. In 1198 Maelgwn took Cardigan and the castle of Ystrad Meurig while his brother Gruffudd was held in an English prison. When Gruffudd came home he manfully won back his share of their father’s lands, all except those two castles.[[cite:ct-brut-1198]] Maelgwn swore before monks to hand Cardigan to his brother on a fixed day, but he kept it, and on 3 December 1199 King John granted him by charter the four cantrefs of Ceredigion and the cantref of Emlyn, on condition that he gave the crown the castle of Cardigan and the commote of Is Hirwen.[[cite:ct-brut-1198,ct-lloyd-1199]] A few months later it was done. Lloyd’s words are plain: ‘The “Key of Wales”, as it is elsewhere termed, was again placed in English hands’.[[cite:ct-lloyd-1199]] For fifteen years after that the castle was the king’s, until Llywelyn came south.',
+  ],
+  'cy': [
+    'Roedd gan y castell stori Gymreig hir cyn 1223. Yn 1136 daeth tywysogion Gwynedd, Owain a Chadwaladr, i’r de gyda gwŷr traed dirifedi a channoedd lawer o farchogion arfog, a mynd yn syth am Aberteifi, prif gastell y dalaith. Mae Lloyd yn nodi bod y Cymry erbyn hynny wedi dysgu celfyddyd marchogaeth. Yng Nghrug Mawr torasant rengoedd y Normaniaid, a dim ond y castell ei hun a safodd, yn gysgod i gwmni bach o fewn ei furiau.[[cite:ct-lloyd-1136]]',
+    '-> battle-crug-mawr.html | Brwydr Crug Mawr, 1136',
+    'Mae’n werth adrodd yn ofalus sut yr aeth yr allwedd o ddwylo’r Cymry. Yn 1198 cymerodd Maelgwn Aberteifi a chastell Ystrad Meurig tra oedd ei frawd Gruffudd yng ngharchar y Saeson. Pan ddaeth Gruffudd adref enillodd yn wrol ei ran o diroedd eu tad, oll ond y ddau gastell hynny.[[cite:ct-brut-1198]] Tyngodd Maelgwn gerbron mynachod y rhoddai Aberteifi i’w frawd ar ddiwrnod penodol, ond fe’i cadwodd, ac ar 3 Rhagfyr 1199 rhoddodd y Brenin John iddo trwy siarter bedwar cantref Ceredigion a chantref Emlyn, ar yr amod ei fod yn rhoi i’r goron gastell Aberteifi a chwmwd Is Hirwen.[[cite:ct-brut-1198,ct-lloyd-1199]] Ymhen ychydig fisoedd fe’i gwnaed. Mae geiriau Lloyd yn blaen: ‘The “Key of Wales”, as it is elsewhere termed, was again placed in English hands’.[[cite:ct-lloyd-1199]] Am bymtheng mlynedd wedi hynny eiddo’r brenin oedd y castell, nes i Lywelyn ddod i’r de.',
+  ],
+}
+_M1223_B = {
+  'en': [
+    '## The key after the Marshals',
+    'Even after 1240 the story of the key was not done. Earl Gilbert Marshal claimed Cardigan under a royal grant and sent his brother Walter with an army to the mouth of the Teifi, where the keep was rebuilt, though Maelgwn Fychan, the Welsh lord of southern Ceredigion, stood against him.[[cite:ct-lloyd-1240]] When Gilbert died after a tournament in June 1241, Henry III took Cardigan and Carmarthen back into his own hands, and from then on the king’s keepers held them: Nicholas de Meules from August 1245, Robert Waleran from September 1250.[[cite:ct-lloyd-1240]] In 1254 Henry gave his son Edward the lordships of Cardigan, Carmarthen, Montgomery and Builth, and Prince Edward received the castle on 14 February that year.[[cite:ct-lloyd-1240,ct-cc-timeline]] As king he made Cardigan the county town in 1279, and Lewis records that after his conquest he stayed a month in the castle while he settled the affairs of the principality.[[cite:ct-cc-timeline,ct-lewis-later]]',
+    '## Standing on the hill today',
+    'Lewis described the castle as standing on the summit of a rise high above the river, overlooking the town and a large tract of open country, and commanding the way into the west of the principality, ‘of which it was considered the key’.[[cite:ct-lewis-remains]] That is the whole reason the earl sailed from Ireland in 1223, and the reason Llywelyn sent his son to meet him. In the Civil War the castle was besieged and taken again, and in 1645 it was left slighted and burned.[[cite:ct-cc-timeline,ct-lewis-later]] Castle Green House was built on its foundations and a thirteenth-century round tower in 1808.[[cite:ct-cc-explore]] Bought by Ceredigion County Council in 2003, the castle was opened again in 2015 after a restoration costing about £12 million, and today anyone can stand on the walls where the earl and the prince’s men once looked out over the Teifi.[[cite:ct-cc-timeline]]',
+  ],
+  'cy': [
+    '## Yr allwedd wedi’r Marshaliaid',
+    'Hyd yn oed wedi 1240 nid oedd stori’r allwedd ar ben. Hawliodd yr Iarll Gilbert Marshal Aberteifi dan rodd frenhinol ac anfon ei frawd Walter gyda byddin i aber Teifi, lle ailgodwyd y gorthwr, er i Faelgwn Fychan, arglwydd Cymreig de Ceredigion, sefyll yn ei erbyn.[[cite:ct-lloyd-1240]] Pan fu farw Gilbert wedi twrnamaint ym Mehefin 1241, cymerodd Harri III Aberteifi a Chaerfyrddin yn ôl i’w ddwylo ei hun, ac o hynny ymlaen ceidwaid y brenin a’u daliai: Nicholas de Meules o Awst 1245, Robert Waleran o Fedi 1250.[[cite:ct-lloyd-1240]] Yn 1254 rhoddodd Harri i’w fab Edward arglwyddiaethau Aberteifi, Caerfyrddin, Trefaldwyn a Buellt, a derbyniodd y Tywysog Edward y castell ar 14 Chwefror y flwyddyn honno.[[cite:ct-lloyd-1240,ct-cc-timeline]] Yn frenin gwnaeth Aberteifi’n dref sirol yn 1279, a chofnoda Lewis iddo, wedi ei goncwest, aros mis yn y castell tra oedd yn trefnu materion y dywysogaeth.[[cite:ct-cc-timeline,ct-lewis-later]]',
+    '## Sefyll ar y bryn heddiw',
+    'Disgrifiodd Lewis y castell yn sefyll ar gopa codiad tir uwchben yr afon, yn edrych dros y dref a darn mawr o wlad agored, ac yn rheoli’r ffordd i mewn i orllewin y dywysogaeth, ‘of which it was considered the key’.[[cite:ct-lewis-remains]] Dyna’r holl reswm i’r iarll hwylio o Iwerddon yn 1223, a’r rheswm i Lywelyn anfon ei fab i’w gyfarfod. Yn y Rhyfel Cartref gwarchaewyd a chipiwyd y castell eto, ac yn 1645 fe’i gadawyd wedi ei ddifrodi a’i losgi.[[cite:ct-cc-timeline,ct-lewis-later]] Codwyd Castle Green House ar ei sylfeini a thŵr crwn o’r drydedd ganrif ar ddeg yn 1808.[[cite:ct-cc-explore]] Prynwyd y castell gan Gyngor Sir Ceredigion yn 2003, ac fe’i hagorwyd eto yn 2015 wedi adferiad a gostiodd tua £12 miliwn, a heddiw gall unrhyw un sefyll ar y muriau lle bu’r iarll a gwŷr y tywysog unwaith yn edrych allan dros Deifi.[[cite:ct-cc-timeline]]',
+  ],
+}
+for _lang in ("en", "cy"):
+    _l = LONG["marshal1223"][_lang]
+    _l[3:3] = _M1223_A[_lang]
+    _i = max(i for i, x in enumerate(_l) if x.startswith("## "))
+    _l[_i:_i] = _M1223_B[_lang]

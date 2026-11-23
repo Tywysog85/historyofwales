@@ -206,7 +206,7 @@ add("Q3403691", "welsh", "The princes of Deheubarth; rebuilt in stone after 1283
 add("Q3395294", "welsh", "Yr Arglwydd Rhys rebuilt it in stone", "Yr Arglwydd Rhys a’i hailgododd mewn carreg", "1171",
     "At Christmas 1176 the Lord Rhys held the first recorded eisteddfod here, with a chair for the best poet and another for the best musician.",
     "Adeg Nadolig 1176 cynhaliodd yr Arglwydd Rhys yr eisteddfod gyntaf a gofnodwyd yma, gyda chadair i’r bardd gorau ac un arall i’r cerddor gorau.",
-    ["place-cardigan.html", "person-yr-arglwydd-rhys.html"])
+    ["place-cardigan.html", "event-the-first-eisteddfod.html", "battle-hywel-and-cynan-at-cardigan.html", "battle-cardigan-and-cilgerran-taken.html", "battle-william-marshal-retakes-cardigan-and-carmarthen.html", "person-yr-arglwydd-rhys.html"])
 add("Q5049668", "welsh", "Seisyll ap Dyfnwal, lord of Gwent Uwch Coed", "Seisyll ap Dyfnwal, arglwydd Gwent Uwch Coed", "12th century",
     "The moated court of Seisyll ap Dyfnwal near Llanofer. Seisyll and his followers were murdered by William de Braose at Abergavenny at Christmas 1175, and Gwent remembered them.",
     "Llys ffosog Seisyll ap Dyfnwal ger Llanofer. Llofruddiwyd Seisyll a’i ddilynwyr gan William de Braose yn y Fenni adeg Nadolig 1175, a chofiodd Gwent amdanynt.")
