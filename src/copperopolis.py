@@ -34,7 +34,7 @@ FIGS["decay"] = _f("Swansea Scene of industrial decay in Landore Valley geograph
                    "The lower Swansea valley at Landore on 13 April 1962, a year after the Lower Swansea Valley Project began: old works and waste ground beside the Tawe",
                    "Cwm Tawe isaf yng Nglandŵr ar 13 Ebrill 1962, flwyddyn wedi i Brosiect Cwm Tawe Isaf ddechrau: hen weithfeydd a thir diffaith wrth y Tawe", 1024, 582)
 
-STORY = dict(id="copperopolis", era="industrial", art="pit", mins=7, figs=FIGS,
+STORY = dict(id="copperopolis", era="industrial", art="pit", mins=11, figs=FIGS,
   people=["thomas-williams-llanidan", "john-henry-vivian", "edward-hughes-kinmel"],
   places=["hafod", "parys", "waterfront-museum", "greenfield"],
   events=["The first copper works at Swansea", "The Parys Druid pennies", "Copperopolis", "The great copper smoke trial"],
