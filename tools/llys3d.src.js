@@ -350,13 +350,15 @@ export async function start(host, D) {
     arms: std({ map: armsTex, roughness: .9, side: THREE.DoubleSide }),
     red: std({ color: 0x8a201a, roughness: .9 }),
     green: std({ color: 0x2e4d33, roughness: .9 }),
-    iron: std({ color: 0x2b2a28, roughness: .55, metalness: .7 }),
+    iron: std({ color: 0x45403a, roughness: .62, metalness: .35 }),
     gold: std({ color: 0xc89a2a, roughness: .35, metalness: .85 }),
+    coal: std({ color: 0x241a14, emissive: 0xc4400e, emissiveIntensity: 1.3, roughness: 1 }),   // glowing charcoal
     clay: std({ color: 0x9b6a45, roughness: .8 }),
     glaze: std({ color: 0x6f7a35, roughness: .35 }),          // green-glazed jugs
     horn: std({ color: 0xa0844f, roughness: .45 }),
     straw: std({ map: thatchTex, color: 0xd8c08a, roughness: 1 }),
     wattle: std({ map: oakTex, color: 0x9a8a72, roughness: 1 }),
+    oven: std({ map: limeTex, color: 0x9c7a5c, normalMap: stoneN, normalScale: new THREE.Vector2(.6, .6), roughness: .97 }),   // fired clay
     daub: std({ map: limeTex, color: 0xcbbfa6, normalMap: stoneN, normalScale: new THREE.Vector2(.3, .3) }),
     bread: std({ color: 0xa8743a, roughness: .9 }),
     turf: std({ map: grassTex, color: 0xb8c49a, roughness: 1 }),
@@ -402,11 +404,46 @@ export async function start(host, D) {
   }
   const mtx = (x, y, z, ry = 0, rx = 0, rz = 0, s = 1) => new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, rz, "YXZ")), new THREE.Vector3(s, s, s));
   // a box whose texture is laid at true size (ts metres a tile)
-  function box(w, h, d, mat, x, y, z, ry = 0, ts = 2, segs = 1) {
+  function box(w, h, d, mat, x, y, z, ry = 0, ts = 2, segs = 1) { boxIn(mtx(x, y, z, ry), w, h, d, mat, 0, 0, 0, ts, segs); }
+  // the same, placed in the frame of a piece of furniture (m4), at x, y, z within it; a long piece's grain runs along it
+  function boxIn(m4, w, h, d, mat, x, y, z, ts = 2, segs = 1) {
     const g = new THREE.BoxGeometry(w, h, d, 1, segs, 1), uv = g.attributes.uv;
     const faces = [[d, h], [d, h], [w, d], [w, d], [w, h], [w, h]], per = uv.count / 6;
     for (let f = 0; f < 6; f++) for (let i = 0; i < per; i++) { const k = f * per + i; uv.setXY(k, uv.getX(k) * faces[f][0] / ts, uv.getY(k) * faces[f][1] / ts); }
-    add(g, mat, mtx(x, y, z, ry));
+    g.translate(x, y, z); add(g, mat, m4.clone());
+  }
+  // a joined chair, facing +x in its own frame: four legs with stretchers, a seat of boards, back posts rising to a top rail
+  // with a panel, arms if asked, a cushion (Ifan: the old chairs were solid black blocks)
+  function chair(x, z, ry, o = {}) {
+    const { y = 0, sw = .55, sd = .5, sh = .46, bh = 1.15, arms = false, fin = null, cushion = M.red } = o, m = mtx(x, y, z, ry), q = (...a) => boxIn(m, ...a, .7);
+    const fx = sd / 2 - .04, bx = -sd / 2 + .04, sz = sw / 2 - .04, armH = sh + .26;
+    for (const s of [-1, 1]) {
+      q(.055, arms ? armH : sh, .055, M.oak, fx, (arms ? armH : sh) / 2, s * sz);         // front leg (running up to carry the arm)
+      q(.065, bh, .065, M.oak, bx, bh / 2, s * sz);                                       // back leg and post in one
+      q(sd - .1, .04, .035, M.oak, 0, .14, s * sz);                                      // side stretcher
+      q(sd - .1, .06, .03, M.oak, 0, sh - .07, s * sz);                                  // seat rail
+      if (arms) q(sd + .04, .045, .07, M.oak, .02, armH + .02, s * sz);
+      if (fin) add(new THREE.SphereGeometry(.05, 10, 8), fin, m.clone().multiply(mtx(bx, bh + .04, s * sz)));
+    }
+    q(.035, .04, sw - .1, M.oak, fx, .16, 0); q(.03, .06, sw - .1, M.oak, fx, sh - .07, 0);  // front stretcher and rail
+    for (let k = 0; k < 3; k++) q(sd - .02, .028, sw / 3 - .006, M.oak, 0, sh - .014, (k - 1) * sw / 3);   // the seat boards
+    q(.05, .1, sw - .1, M.oak, bx, bh - .07, 0); q(.04, .07, sw - .1, M.oak, bx, sh + .2, 0);              // top and lower back rails
+    q(.025, bh - sh - .37, sw - .14, M.oak, bx, (bh - .12 + sh + .235) / 2, 0);                            // the panel between them
+    if (cushion) q(sd - .08, .06, sw - .1, cushion, .01, sh + .03, 0);
+    posts.push([x, z, Math.max(sw, sd) * .55]);
+  }
+  // a trestle table along its own x: a top of three boards, a trestle at each end (a bearer, splayed legs, a foot) and a
+  // stretcher between them (the old ones stood on solid slabs)
+  function trestle(x, z, L, W, ry, topY = .78) {
+    const m = mtx(x, 0, z, ry), q = (...a) => boxIn(m, ...a, 1.2);
+    for (let k = 0; k < 3; k++) q(L, .055, W / 3 - .006, M.oak, 0, topY - .0275, (k - 1) * W / 3);
+    for (const e of [-1, 1]) {
+      const ex = e * (L / 2 - .3);
+      q(.08, .07, W - .06, M.oak, ex, topY - .09, 0);                                                    // the bearer under the top
+      q(.09, .07, W - .02, M.oak, ex, .035, 0);                                                          // the foot
+      for (const s of [-1, 1]) { const g = new THREE.BoxGeometry(.07, topY - .12, .07); g.rotateX(s * -.12); g.translate(ex, (topY - .12) / 2 + .03, s * (W / 2 - .2)); const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * .1, uv.getY(i) * .6); add(g, M.oak, m.clone()); }
+    }
+    q(L - .6, .06, .06, M.oak, 0, .3, 0);                                                                // the stretcher
   }
   function cyl(r0, r1, h, mat, x, y, z, seg = 8, rx = 0, ry = 0, rz = 0, ts = 1) {
     const g = new THREE.CylinderGeometry(r0, r1, h, seg, 1); const uv = g.attributes.uv;
@@ -460,7 +497,8 @@ export async function start(host, D) {
       put(caps, mat, a); put(sides, reveal, a);
       walls.push([x1 + (x2 - x1) * a / L, z1 + (z2 - z1) * a / L, x1 + (x2 - x1) * b / L, z1 + (z2 - z1) * b / L, t / 2]);
       if (mat !== M.stone) {   // a footing of bare rubble, a little proud of the wash
-        const g = new THREE.BoxGeometry(b - a, .42, t + .14); g.translate((a + b) / 2, .21, 0);
+        const fa = a > 0 ? a + .012 : a, fb = b < L ? b - .012 : b, fh = .42 + (walls.length % 4) * .006;   // short of a doorway's side and a few mm apart at corners, or the faces flicker
+        const g = new THREE.BoxGeometry(fb - fa, fh, t + .14); g.translate((fa + fb) / 2, fh / 2, 0);
         const uv = g.attributes.uv, mx = Math.max(b - a, t) / 2.2; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * mx, uv.getY(i) * .2);
         add(g, M.stone, m.clone());
       }
@@ -473,11 +511,15 @@ export async function start(host, D) {
         const g = new THREE.ExtrudeGeometry(sh, { depth: t, bevelEnabled: false, curveSegments: 12 }); g.translate(0, 0, -t / 2);
         const [c2, s2] = groupsOf(g); for (const q of [c2, s2]) { const uv = q.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) / 2.2, uv.getY(i) / 2.2); }
         put(c2, mat); put(s2, reveal);
-        const v = new THREE.Shape(); v.moveTo(x0 - .3, d.h - rr); v.absarc(d.at, d.h - rr, rr + .3, Math.PI, 0, true); v.lineTo(x1d, d.h - rr); v.absarc(d.at, d.h - rr, rr, 0, Math.PI, false); v.closePath();
-        const vg = new THREE.ExtrudeGeometry(v, { depth: t + .04, bevelEnabled: false, curveSegments: 12 }); vg.translate(0, 0, -t / 2 - .02);
-        const uv = vg.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) / 1.2, uv.getY(i) / 1.2);
-        add(vg, mat === M.lime ? M.ash : M.stone, m.clone());
-      } else {
+        // the ring of voussoirs stands 3 cm inside the opening and 2 cm proud of each face, so its underside is never in the
+        // same place as the wall's (they flickered through each other); the underside's texture follows the curve
+        const ri = rr - .03, v = new THREE.Shape(); v.moveTo(x0 - .3, d.h - rr); v.absarc(d.at, d.h - rr, rr + .3, Math.PI, 0, true); v.lineTo(d.at + ri, d.h - rr); v.absarc(d.at, d.h - rr, ri, 0, Math.PI, false); v.closePath();
+        const vgAll = new THREE.ExtrudeGeometry(v, { depth: t + .04, bevelEnabled: false, curveSegments: 16 }); vgAll.translate(0, 0, -t / 2 - .02);
+        const [vc, vs] = groupsOf(vgAll), rm = mat === M.lime ? M.ash : M.stone;
+        { const uv = vc.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) / 1.2, uv.getY(i) / 1.2); }
+        { const ps = vs.attributes.position, uv = vs.attributes.uv; for (let i = 0; i < uv.count; i++) { const ax = ps.getX(i) - d.at, ay = ps.getY(i) - (d.h - rr), r = Math.hypot(ax, ay); uv.setXY(i, Math.abs(ay) < 1e-3 ? ax / 1.2 : Math.atan2(ay, ax) * (r < rr ? ri : rr + .3) / 1.2, ps.getZ(i) / 1.2); } }
+        add(vc, rm, m.clone()); add(vs, rm, m.clone());
+      } else if (H - d.h > .05) {   // (a gap the full height of the wall, like the court's gate, has no wall or lintel over it)
         const g = new THREE.BoxGeometry(d.w + .02, H - d.h, t); g.translate(d.at, d.h + (H - d.h) / 2, 0); add(g, mat, m.clone());
         const lt = new THREE.BoxGeometry(d.w + .5, .2, t + .06); lt.translate(d.at, d.h + .1, 0); add(lt, M.oak, m.clone());
       }
@@ -590,7 +632,7 @@ export async function start(host, D) {
     const [a, b] = [C[i], C[(i + 1) % 4]];
     const L = Math.hypot(b[0] - a[0], b[1] - a[1]);
     const ops = i === 1 ? [{ at: Math.hypot(42.03 - 41, .45 + 33), w: 3.6, h: 2.2, y: 0, arch: false, leaf: false }] : [];
-    wall(a[0], a[1], b[0], b[1], 2.2, 1.3, M.stone, ops);
+    wall(a[0], a[1], b[0], b[1], 2.2, 1.3, M.stone, ops, null, M.stone);   // bare rubble in the gateway too (it was painted ashlar: Ifan's white panel)
     // a coping of flat stones
     const cg = new THREE.BoxGeometry(L, .14, 1.45); cg.translate(L / 2, 2.27, 0); const cu = cg.attributes.uv; for (let k = 0; k < cu.count; k++) cu.setXY(k, cu.getX(k) * L / 2.2, cu.getY(k) * .66);
     if (!ops.length) add(cg, M.stone, mtx(a[0], 0, a[1], -Math.atan2(b[1] - a[1], b[0] - a[0])));
@@ -600,7 +642,16 @@ export async function start(host, D) {
   const gx = 42.03, gz = .45;
   box(1.6, 3.8, 1.6, M.stone, gx, 1.9, gz - 2.7); box(1.6, 3.8, 1.6, M.stone, gx, 1.9, gz + 2.7);
   roof(gx, gz, 7.2, 3.6, 3.8, 5.6, true);   // (not a room: the gate is open to the sky on both sides)
-  for (const s of [-1, 1]) { const g = new THREE.BoxGeometry(.08, 2.9, 1.75); g.translate(0, 1.45, s * .88); add(g, M.oak, mtx(gx - .6, 0, gz + s * 1.75, s * -1.2)); }
+  // the timber of the gatehouse: wall plates along the tops of the two piers carrying the roof, and a beam across the gateway
+  for (const s of [-1, 1]) box(.24, .22, 7, M.oak, gx + s * .62, 3.91, gz, 0, 1);
+  box(.3, .3, 3.9, M.oak, gx, 3.65, gz, 0, 1);
+  // the two leaves of the gate, of upright oak boards held by ledges and iron straps, swung back against the piers inside
+  for (const s of [-1, 1]) {
+    const hm = mtx(gx - .9, 0, gz + s * 1.78, s * -.12), lw = 1.7, lh = 2.15, put = (g, mm) => add(g, mm, hm.clone());
+    for (let k = 0; k < 6; k++) { const bw = lw / 6, g = new THREE.BoxGeometry(.06, lh - (k % 2) * .03, bw - .008); g.translate(0, (lh - (k % 2) * .03) / 2 + .03, s * (bw * (k + .5))); const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * .3, uv.getY(i) * 1.6); put(g, M.oak); }
+    for (const y of [.35, 1.1, 1.85]) { const g = new THREE.BoxGeometry(.05, .16, lw - .1); g.translate(-.055, y, s * lw / 2); put(g, M.oak); const st = new THREE.BoxGeometry(.012, .07, lw * .8); st.translate(.037, y, s * lw * .4); put(st, M.iron); }
+    solid(gx - .9, gz + s * (1.78 + lw / 2), .2, lw);
+  }
 
   // the great hall (neuadd): 17 by 11 m, its doors facing each other near the lower (east) end, the dais at the west
   const HB = building({ cx: -20, cz: -12, w: 17, d: 11, h: 3.6, ridge: 9.4, louvre: .5,
@@ -662,10 +713,8 @@ export async function start(host, D) {
   box(dW, .32, HB.iz1 - HB.iz0, M.oak, dx0 + dW / 2, .16, hz, 0, 1.6);
   box(.08, .32, HB.iz1 - HB.iz0, M.oak, dx0 + dW, .16, hz, 0, 1);
   const seatX = dx0 + .9;
-  box(.75, .5, .7, M.oak, seatX, .57, hz, 0, 1); box(.12, 1.9, .82, M.oak, seatX - .38, 1.27, hz, 0, 1);                                     // chair, its tall back
-  for (const s of [-1, 1]) { box(.7, .1, .1, M.oak, seatX + .02, 1.1, hz + s * .38, 0, 1); cyl(.06, .06, .9, M.oak, seatX + .35, .77, hz + s * .38, 6); }
-  box(.6, .14, .62, M.red, seatX + .04, .88, hz); box(.06, .9, .6, M.red, seatX - .3, 1.45, hz);
-  for (const s of [-1, 1]) { const g = new THREE.SphereGeometry(.09, 10, 8); add(g, M.gold, mtx(seatX - .38, 2.27, hz + s * .34)); }
+  chair(seatX, hz, 0, { y: .32, sw: .82, sd: .72, sh: .5, bh: 1.95, arms: true, fin: M.gold });                                          // the prince's chair, its tall back
+  box(.03, .95, .6, M.red, seatX - .31, 1.42, hz, 0, 1);                                                                                   // a red cloth over the back
   // the dorsal: an embroidered hanging behind the dais, and the banner of the arms of Gwynedd above the seat
   { const w = HB.iz1 - HB.iz0 - .2, g = folded(w, 2.6, Math.max(1, Math.round(w / 2.4))); g.rotateY(Math.PI / 2); add(g, M.hangR, mtx(dx0 + .04, 1.65, hz)); }
   { const g = new THREE.PlaneGeometry(1.7, 2.1, 6, 6), p = g.attributes.position; for (let i = 0; i < p.count; i++) p.setZ(i, Math.sin(p.getX(i) * 3.4) * .04); g.computeVertexNormals(); g.rotateY(Math.PI / 2); add(g, M.arms, mtx(dx0 + .1, 3.95, hz), true); }
@@ -684,9 +733,8 @@ export async function start(host, D) {
   // the high table, its cloth, and the long tables and benches down the hall
   function table(x, z, L, alongX, cloth) {
     const [w, d] = alongX ? [L, .85] : [.85, L];
-    box(w, .07, d, M.oak, x, .78, z, 0, 1.4);
-    if (cloth) { box(w + .02, .01, d + .2, M.linen, x, .82, z, 0, 1.2); for (const s of [-1, 1]) box(alongX ? w + .02 : .01, .32, alongX ? .01 : d + .02, M.linen, alongX ? x : x + s * .52, .66, alongX ? z + s * .52 : z, 0, 1.2); }
-    for (const t of [-.38, .38]) box(alongX ? .08 : .7, .74, alongX ? .7 : .08, M.oak, alongX ? x + t * L : x, .37, alongX ? z : z + t * L, 0, 1);
+    if (cloth) { box(w + .02, .01, d + .2, M.linen, x, .823, z, 0, 1.2); for (const s of [-1, 1]) box(alongX ? w + .02 : .01, .32, alongX ? .01 : d + .02, M.linen, alongX ? x : x + s * .52, .66, alongX ? z + s * .52 : z, 0, 1.2); }
+    trestle(x, z, L, .8, alongX ? 0 : Math.PI / 2, .815);
     solid(x, z, w, d);
   }
   table(dx0 + 2.35, hz, 6.6, false, true);
@@ -705,20 +753,38 @@ export async function start(host, D) {
   for (let i = 0; i < 5; i++) add(cupG.clone(), M.gold, mtx(dx0 + 2.2, .88, hz - 1.6 + i * .8));
   // the pencerdd's harp by the fire, and a gaming board
   {
-    const hp = mtx(-17.3, 0, -13.6, -.6);
-    const st = new THREE.CylinderGeometry(.2, .22, .45, 8); st.translate(0, .225, 0); add(st, M.oak, hp.clone());
-    // the harp: a soundbox leaning back, a curved neck, a straight pillar in front, and strings of horsehair
-    const bar = (a, b, w, d, mat) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]); const g = new THREE.BoxGeometry(L, w, d); g.rotateZ(Math.atan2(b[1] - a[1], b[0] - a[0])); g.translate((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, 0); add(g, mat, hp.clone()); };
-    bar([0, .47], [.16, 1.4], .13, .12, M.oak); bar([.16, 1.4], [.36, 1.36], .07, .05, M.oak); bar([.36, 1.36], [.6, 1.2], .07, .05, M.oak); bar([.6, 1.2], [.1, .5], .05, .05, M.oak);
-    for (let i = 0; i < 10; i++) { const t = (i + 1) / 11, bx = .02 + t * .14, by = .55 + t * .82, tx = .16 + t * .44, ty = 1.39 - t * .19; const g = new THREE.CylinderGeometry(.003, .003, 1, 3); const L = Math.hypot(tx - bx, ty - by); g.scale(1, L, 1); g.rotateZ(-Math.atan2(tx - bx, ty - by)); g.translate((bx + tx) / 2, (by + ty) / 2, 0); add(g, M.gold, hp.clone(), true); }
+    // the pencerdd's stool: a round seat on three splayed legs
+    const sm = mtx(-16.75, 0, -13.25, .4);
+    { const st = new THREE.CylinderGeometry(.19, .19, .05, 16); st.translate(0, .45, 0); add(st, M.oak, sm.clone());
+      for (let k = 0; k < 3; k++) { const a = k * 2.094, g = new THREE.CylinderGeometry(.025, .03, .47, 6); g.rotateZ(.16); g.rotateY(-a); g.translate(Math.cos(a) * .15, .215, Math.sin(a) * .15); add(g, M.oak, sm.clone()); }
+      posts.push([-16.75, -13.25, .25]); }
+    // the harp, standing on the floor beside it: one frame of a soundbox, a curved neck and a bowed forepillar, made as
+    // smooth members along curves (it was three boxes meeting at angles, with strings that crossed: Ifan's picture)
+    const hp = mtx(-17.3, 0, -13.6, -.6), V3 = (x, y) => new THREE.Vector3(x, y, 0);
+    const member = (curve, w, d, steps) => { const sh = new THREE.Shape(); sh.moveTo(-d / 2, -w / 2); sh.lineTo(d / 2, -w / 2); sh.lineTo(d / 2, w / 2); sh.lineTo(-d / 2, w / 2); sh.closePath();
+      const g = new THREE.ExtrudeGeometry(sh, { steps, bevelEnabled: false, extrudePath: curve }); const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * .5, uv.getY(i) * .5); add(g, M.oak, hp.clone()); };
+    const A = V3(0, .03), B = V3(.2, 1.3), Cn = V3(.68, 1.05), D = V3(.1, .1);
+    const box3 = new THREE.LineCurve3(A, B), neck = new THREE.QuadraticBezierCurve3(B, V3(.42, 1.48), Cn), pillar = new THREE.QuadraticBezierCurve3(Cn, V3(.6, .45), D);
+    { const L = A.distanceTo(B), g = new THREE.CylinderGeometry(.045, .085, L, 4, 1); g.rotateY(Math.PI / 4); g.scale(1, 1, .8); g.rotateZ(-Math.atan2(B.x - A.x, B.y - A.y)); g.translate((A.x + B.x) / 2, (A.y + B.y) / 2, 0); add(g, M.oak, hp.clone()); }   // the soundbox, wider at its foot
+    member(neck, .075, .05, 16); member(pillar, .055, .045, 16);
+    { const f = new THREE.BoxGeometry(.2, .05, .14); f.translate(.05, .025, 0); add(f, M.oak, hp.clone()); }                                        // the foot it stands on
+    for (let i = 0; i < 14; i++) {   // strings of brass wire, from the soundbox up to the neck, shorter toward the top, never crossing
+      const t = i / 13, b = box3.getPoint(.93 - .78 * t).add(V3(.05, 0)), u = neck.getPoint(.06 + .86 * t).add(V3(0, -.035));
+      const L = b.distanceTo(u), g = new THREE.CylinderGeometry(.0035, .0035, L, 3); g.rotateZ(-Math.atan2(u.x - b.x, u.y - b.y)); g.translate((b.x + u.x) / 2, (b.y + u.y) / 2, 0); add(g, M.gold, hp.clone(), true);
+    }
     box(.5, .04, .5, M.oak, -13.4, .55, -12.4, .3, .5); box(.3, .55, .3, M.oak, -13.4, .27, -12.4, .3, .5); posts.push([-13.4, -12.4, .4]);
     // a gwyddbwyll board: squares burnt into the wood, the pegs of a game left as it stood
     for (let i = 0; i < 7; i++) for (let j = 0; j < 7; j++) if ((i + j) % 2) box(.06, .006, .06, M.soot, -13.4 + (i - 3) * .062, .573, -12.4 + (j - 3) * .062, 0, .5);
     for (let k = 0; k < 9; k++) cyl(.014, .014, .05, k ? M.oak : M.gold, -13.4 + (R() - .5) * .38, .6, -12.4 + (R() - .5) * .38, 6);
   }
-  // torches in iron brackets on the posts
-  const torches = [[bays[0], postZ[0] + .25], [bays[0], postZ[1] - .25], [bays[2], postZ[0] + .25], [bays[2], postZ[1] - .25]];
-  for (const [x, z] of torches) { cyl(.025, .02, .5, M.iron, x, 2.75, z, 5); cyl(.04, .03, .45, M.oak, x, 3.05, z, 6); }
+  // torches in iron brackets on the posts: on an arm out to the side, below the shields and clear of the arched braces
+  // (they stood behind the shields and the shields cut through the flames: Ifan's pictures)
+  const torches = [[bays[0] + .44, postZ[0]], [bays[0] + .44, postZ[1]], [bays[2] + .44, postZ[0]], [bays[2] + .44, postZ[1]]];
+  for (const [x, z] of torches) {
+    box(.26, .035, .035, M.iron, x - .15, 1.96, z, 0, 1); box(.035, .2, .035, M.iron, x - .26, 1.88, z, 0, 1);   // the arm, and its strap on the post
+    const ring = new THREE.TorusGeometry(.05, .012, 5, 12); ring.rotateX(Math.PI / 2); add(ring, M.iron, mtx(x, 1.98, z)); add(ring.clone(), M.iron, mtx(x, 2.16, z));
+    cyl(.035, .028, .5, M.oak, x, 1.98, z, 6); cyl(.055, .042, .12, M.soot, x, 2.25, z, 7);                        // the stave, its head of pitch-soaked tow
+  }
 
   // the chamber: a bed with curtains, chests, a chair, a hanging, a brazier
   {
@@ -731,9 +797,25 @@ export async function start(host, D) {
     solid(bx, bz, 2.3, 1.8);
     box(1.1, .6, .6, M.oak, -1.8, .3, CB.iz0 + .4, 0, .8); box(1.12, .06, .62, M.iron, -1.8, .58, CB.iz0 + .4, 0, .8); solid(-1.8, CB.iz0 + .4, 1.1, .6);
     box(.9, .5, .5, M.oak, -6, .25, CB.iz1 - .35, 0, .8); solid(-6, CB.iz1 - .35, .9, .5);
-    box(.55, .45, .5, M.oak, 0, .45, -19.5, 0, .8); box(.08, 1.1, .5, M.oak, -.24, .9, -19.5, 0, .8); box(.5, .1, .5, M.red, .02, .73, -19.5);
+    chair(0, -19.5, Math.PI, { cushion: M.red });   // turned to the brazier
     const g = folded(2.2, 2.0, 1); add(g, M.hangG, mtx(-1.2, 1.95, CB.iz0 + .03));
-    const br = new THREE.CylinderGeometry(.35, .2, .3, 10, 1, true); add(br, M.iron, mtx(-2.4, .55, -19.4)); cyl(.03, .03, .45, M.iron, -2.4, .2, -19.4, 4);
+    // the brazier: a wrought-iron bowl with a rolled rim on three legs bound by a ring, full of glowing charcoal
+    // (it was a black cone on a stick: Ifan's picture)
+    { const bx = -2.4, bz = -19.4, by = .4;
+      const bowl = new THREE.LatheGeometry([[0, 0], [.12, .005], [.25, .09], [.33, .22], [.345, .27], [.325, .27], [.31, .23], [.235, .11], [.11, .035], [0, .03]].map(([a, b]) => new THREE.Vector2(a, b)), 20);
+      add(bowl, M.iron, mtx(bx, by, bz));
+      const rim = new THREE.TorusGeometry(.337, .018, 6, 24); rim.rotateX(Math.PI / 2); add(rim, M.iron, mtx(bx, by + .272, bz));
+      for (let k = 0; k < 3; k++) {
+        const a = k * Math.PI * 2 / 3 + .3, top = [Math.cos(a) * .2, by + .06, Math.sin(a) * .2], foot = [Math.cos(a) * .36, .02, Math.sin(a) * .36];
+        const L = Math.hypot(foot[0] - top[0], foot[1] - top[1], foot[2] - top[2]), g = new THREE.CylinderGeometry(.016, .02, L, 6);
+        g.applyQuaternion(new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(0, 1, 0), new THREE.Vector3(top[0] - foot[0], top[1] - foot[1], top[2] - foot[2]).normalize()));
+        g.translate((top[0] + foot[0]) / 2, (top[1] + foot[1]) / 2, (top[2] + foot[2]) / 2); add(g, M.iron, mtx(bx, 0, bz));
+        const f = new THREE.SphereGeometry(.03, 8, 6); f.scale(1.4, .5, 1.4); add(f, M.iron, mtx(bx + foot[0], .015, bz + foot[2]));
+      }
+      const band = new THREE.TorusGeometry(.29, .012, 5, 20); band.rotateX(Math.PI / 2); add(band, M.iron, mtx(bx, .17, bz));
+      for (let k = 0; k < 16; k++) { const a = R() * Math.PI * 2, r = Math.sqrt(R()) * .24, g = new THREE.DodecahedronGeometry(.035 + R() * .03, 0); add(g, M.coal, mtx(bx + Math.cos(a) * r, by + .17 + (.24 - r) * .25 + R() * .03, bz + Math.sin(a) * r, R() * 3, R() * 3), true); }
+      { const c = new THREE.CircleGeometry(.27, 16); c.rotateX(-Math.PI / 2); add(c, M.coal, mtx(bx, by + .18, bz), true); }
+      posts.push([bx, bz, .4]); }
   }
 
   // the kitchen: an open fire with a cauldron on a chain, a table, barrels, sacks, a quern; the bread oven outside
@@ -741,13 +823,34 @@ export async function start(host, D) {
   for (let i = 0; i < 12; i++) { const a = i / 12 * Math.PI * 2; const g = new THREE.DodecahedronGeometry(.17, 0); add(g, M.stone, mtx(kfx + Math.cos(a) * .7, .08, kfz + Math.sin(a) * .7, R() * 3)); }
   posts.push([kfx, kfz, .9]);
   { const ca = new THREE.SphereGeometry(.38, 14, 8, 0, Math.PI * 2, Math.PI * .35, Math.PI * .65); add(ca, M.iron, mtx(kfx, .95, kfz)); cyl(.012, .012, 1.6, M.iron, kfx, 2.1, kfz, 3); for (const a of [0, 2.1, 4.2]) { const g = new THREE.CylinderGeometry(.04, .05, 3.2, 5); g.rotateZ(.32); g.translate(.5, 1.5, 0); add(g, M.oak, mtx(kfx, 0, kfz, a)); } }
-  box(2.4, .08, .9, M.oak, -23.4, .82, 12.1, 0, 1.2); for (const s of [-1, 1]) box(.08, .78, .7, M.oak, -23.4 + s * 1, .39, 12.1, 0, 1); solid(-23.4, 12.1, 2.4, .9);
+  trestle(-23.4, 12.1, 2.4, .9, 0, .86); solid(-23.4, 12.1, 2.4, .9);
   add(loafG.clone(), M.bread, mtx(-23, .9, 12.1)); add(loafG.clone(), M.bread, mtx(-23.4, .9, 12.2, 1)); add(bowlG.clone(), M.oak, mtx(-24, .97, 12));
   const barrelG = new THREE.LatheGeometry([[0, 0], [.27, 0], [.32, .2], [.34, .4], [.32, .6], [.27, .8], [0, .8]].map(([a, b]) => new THREE.Vector2(a, b)), 14);
   for (let i = 0; i < 3; i++) { add(barrelG.clone(), M.oak, mtx(-20.4 + i * .1, 0, 15.9 - i * .75 - 0, R())); posts.push([-20.4 + i * .1, 15.9 - i * .75, .35]); }
   for (let i = 0; i < 4; i++) { const g = new THREE.SphereGeometry(.3, 10, 8); g.scale(1, 1.25, .9); add(g, M.straw, mtx(-27.5 + i * .55, .35, 15.9, R() * 3)); }
-  box(.9, .5, .7, M.stone, -20.6, .25, 19.4, 0, 1);
-  { const ov = new THREE.SphereGeometry(1.3, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2); const uv = ov.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * 4, uv.getY(i) * 1.2); add(ov, M.daub, mtx(-17, 0, 19.5)); posts.push([-17, 19.5, 1.4]); }
+  // a quern by the kitchen door: two millstones with a handle, on a block of rubble (it was a bare block)
+  { const qx = -20.6, qz = 19.4;
+    const base = new THREE.CylinderGeometry(.42, .48, .42, 9); base.translate(0, .21, 0); const bu = base.attributes.uv; for (let i = 0; i < bu.count; i++) bu.setXY(i, bu.getX(i) * 1.4, bu.getY(i) * .45); add(base, M.stone, mtx(qx, 0, qz, .4));
+    for (const [y, r, h] of [[.47, .3, .1], [.57, .29, .1]]) { const g = new THREE.CylinderGeometry(r, r + .01, h, 18); const u = g.attributes.uv; for (let i = 0; i < u.count; i++) u.setXY(i, u.getX(i) * .9, u.getY(i) * .15); add(g, M.stone, mtx(qx, y, qz)); }
+    const eye = new THREE.CircleGeometry(.05, 10); eye.rotateX(-Math.PI / 2); add(eye, M.soot, mtx(qx, .622, qz), true);
+    cyl(.018, .016, .2, M.oak, qx + .22, .71, qz, 6);
+    posts.push([qx, qz, .5]); }
+  // the bread oven: a dome of clay, scorched round its mouth, on a footing of rubble, its door-stone leaning by it and
+  // faggots of brushwood ready (it was a plain grey half-ball: Ifan's picture)
+  { const ox = -17, oz = 19.5, oy = .45, my = mtx(ox, 0, oz, -2.76);   // its mouth toward the kitchen door
+    const foot = new THREE.CylinderGeometry(1.42, 1.5, oy, 16); foot.translate(0, oy / 2, 0); const fu = foot.attributes.uv; for (let i = 0; i < fu.count; i++) fu.setXY(i, fu.getX(i) * 4.4, fu.getY(i) * .35); add(foot, M.stone, my.clone());
+    const dome = new THREE.SphereGeometry(1.25, 28, 12, 0, Math.PI * 2, 0, Math.PI / 2), dp = dome.attributes.position, du = dome.attributes.uv, tint = [];
+    for (let i = 0; i < dp.count; i++) { const x = dp.getX(i), y = dp.getY(i), z = dp.getZ(i), k = 1 + Math.sin(x * 5.1 + z * 3.3) * .025 + Math.sin(z * 7.7 - y * 4) * .02; dp.setXYZ(i, x * k, y * k * .82, z * k); du.setXY(i, du.getX(i) * 3.4, du.getY(i) * 1.1); }
+    dome.computeVertexNormals(); dome.translate(0, oy, 0); add(dome, M.oven, my.clone());
+    // the mouth: an arched opening framed in stone, dark and sooty inside
+    const mouth = new THREE.Shape(); mouth.moveTo(-.34, 0); mouth.lineTo(-.34, .22); mouth.absarc(0, .22, .34, Math.PI, 0, true); mouth.lineTo(.34, 0); mouth.lineTo(.22, 0); mouth.lineTo(.22, .22); mouth.absarc(0, .22, .22, 0, Math.PI, false); mouth.lineTo(-.22, 0); mouth.closePath();
+    const mg = new THREE.ExtrudeGeometry(mouth, { depth: .3, bevelEnabled: false, curveSegments: 10 }); const mu = mg.attributes.uv; for (let i = 0; i < mu.count; i++) mu.setXY(i, mu.getX(i) * .8, mu.getY(i) * .8);
+    mg.translate(0, oy, 1.02); add(mg, M.stone, my.clone());
+    const hole = new THREE.Shape(); hole.moveTo(-.22, 0); hole.lineTo(-.22, .22); hole.absarc(0, .22, .22, Math.PI, 0, true); hole.lineTo(.22, 0); hole.closePath();
+    const hg = new THREE.ShapeGeometry(hole, 10); hg.translate(0, oy + .002, 1.2); add(hg, M.soot, my.clone(), true);
+    const sl = new THREE.BoxGeometry(.5, .5, .06); sl.translate(.55, .25, 1.3); sl.rotateX(-.08); add(sl, M.stone, my.clone());                   // the door-stone
+    for (let k = 0; k < 7; k++) { const g = new THREE.CylinderGeometry(.03, .035, 1.2, 5); g.rotateZ(Math.PI / 2); g.translate(-.9 + (k % 4) * .07, .05 + (k / 4 | 0) * .07, 1.25 + (k % 3) * .05); add(g, M.oak, my.clone()); }   // brushwood
+    posts.push([ox, oz, 1.55]); }
 
   // the stables inside: stalls and a hay rack; the barn: sheaves of oats and the threshing floor
   for (let x = SB.ix0 + 2.2; x < SB.ix1 - 1; x += 2.2) { box(.1, 1.3, 2.4, M.oak, x, .65, SB.iz1 - 1.2, 0, 1); }
@@ -759,9 +862,11 @@ export async function start(host, D) {
     const bk = new THREE.CylinderGeometry(.16, .13, .3, 10); add(bk, M.oak, mtx(8.6, .65, 3.3)); }
   for (let i = 0; i < 30; i++) { const g = new THREE.CylinderGeometry(.09 + R() * .05, .1 + R() * .05, 1.1, 7); add(g, M.oak, mtx(-9 + (i % 8) * .24, .12 + Math.floor(i / 8) * .2, 5 + (R() - .5) * .1, 0, Math.PI / 2)); } solid(-8.2, 5, 2.2, 1.2);
   { const rk = new THREE.CylinderGeometry(.2, 2.1, 1.8, 14); const uv = rk.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * 5, uv.getY(i)); add(rk, M.straw, mtx(33, 3.2, -6)); const rb = new THREE.CylinderGeometry(2.1, 2.2, 2.3, 14); const ub = rb.attributes.uv; for (let i = 0; i < ub.count; i++) ub.setXY(i, ub.getX(i) * 5, ub.getY(i) * 1.2); add(rb, M.straw, mtx(33, 1.15, -6)); posts.push([33, -6, 2.3]); }
-  { const cm = mtx(20, 0, 6, .5); const bed = new THREE.BoxGeometry(2.6, .1, 1.4); bed.translate(0, .78, 0); add(bed, M.oak, cm.clone()); for (const s of [-1, 1]) { const sd = new THREE.BoxGeometry(2.6, .4, .06); sd.translate(0, 1, s * .7); add(sd, M.oak, cm.clone()); const wh = new THREE.TorusGeometry(.55, .06, 6, 18); wh.translate(-.3, .58, s * .82); add(wh, M.oak, cm.clone()); }
+  // the cart, tipped forward onto its shafts as a cart stands with no horse in them (the shafts floated at knee height)
+  { const cm0 = mtx(20, 0, 6, .5), cm = cm0.clone().multiply(new THREE.Matrix4().makeTranslation(-.3, .58, 0)).multiply(new THREE.Matrix4().makeRotationZ(-.145)).multiply(new THREE.Matrix4().makeTranslation(.3, -.58, 0)); const bed = new THREE.BoxGeometry(2.6, .1, 1.4); bed.translate(0, .78, 0); add(bed, M.oak, cm.clone()); for (const s of [-1, 1]) { const sd = new THREE.BoxGeometry(2.6, .4, .06); sd.translate(0, 1, s * .7); add(sd, M.oak, cm.clone()); const wh = new THREE.TorusGeometry(.55, .06, 6, 18); wh.translate(-.3, .58, s * .82); add(wh, M.oak, cm0.clone()); for (let k = 0; k < 4; k++) { const sp = new THREE.BoxGeometry(1.04, .05, .04); sp.rotateZ(k * Math.PI / 4); sp.translate(-.3, .58, s * .82); add(sp, M.oak, cm0.clone()); } }
+    { const ax = new THREE.CylinderGeometry(.05, .05, 1.8, 6); ax.rotateX(Math.PI / 2); ax.translate(-.3, .58, 0); add(ax, M.oak, cm0.clone()); }   // the axle
     const sh = new THREE.BoxGeometry(2.2, .08, .08); sh.translate(2.3, .55, .35); add(sh, M.oak, cm.clone()); const sh2 = sh.clone(); sh2.translate(0, 0, -.7); add(sh2, M.oak, cm.clone()); posts.push([20, 6, 1.5]); }
-  box(1, .7, 1, M.stone, 37.5, .35, 4.5, .1, 1);
+  for (let k = 0; k < 3; k++) box(1 - k * .3, .24, 1, M.stone, 37.5 + k * .15, .12 + k * .24, 4.5, .1, .8);   // the mounting block by the gate, in three steps (it was a cube)
   function wattle(pts, h = 1.1) { for (let i = 0; i < pts.length - 1; i++) { const [a, b] = [pts[i], pts[i + 1]]; const L = Math.hypot(b[0] - a[0], b[1] - a[1]); const g = new THREE.BoxGeometry(L, h, .08); g.translate(L / 2, h / 2, 0); const uv = g.attributes.uv; for (let k = 0; k < uv.count; k++) uv.setXY(k, uv.getX(k) * L * 2, uv.getY(k) * h); add(g, M.wattle, mtx(a[0], 0, a[1], -Math.atan2(b[1] - a[1], b[0] - a[0]))); walls.push([a[0], a[1], b[0], b[1], .06]); for (let s = 0; s <= L; s += .6) cyl(.035, .035, h + .15, M.oak, a[0] + (b[0] - a[0]) * s / L, (h + .15) / 2, a[1] + (b[1] - a[1]) * s / L, 5); } }
   wattle([[32.5, 22.5], [30.2, 22.5], [30.2, 18]]); wattle([[36, 18.2], [36, 22.5], [33.7, 22.5]]);   // with a gap for the hurdle gate, so you can walk in
   { const g = new THREE.BoxGeometry(1.15, 1.0, .06); g.translate(.58, .5, 0); add(g, M.wattle, mtx(33.7, 0, 22.5, 1.9)); }   // the gate, swung open into the pen
@@ -1150,8 +1255,8 @@ transformed.z += sin(treeT * 1.1 + wph * 1.3) * .02 * wy;`;
   const fire = new THREE.PointLight(0xff8a3c, 60, 0, 2); fire.position.set(hx, 1.0, hz); scene.add(fire);
   if (Q.fireShadow) { fire.castShadow = true; fire.shadow.mapSize.set(512, 512); fire.shadow.bias = -.004; fire.shadow.camera.near = .3; fire.shadow.camera.far = 22; fire.shadow.radius = 4; }
   const dais = new THREE.PointLight(0xffa860, 9, 0, 2); dais.position.set(dx0 + 2.4, 2.4, hz); scene.add(dais);
-  const torchL = new THREE.PointLight(0xff9a4a, 6, 0, 2); torchL.position.set(bays[2], 3.4, hz); scene.add(torchL);
-  const kfire = new THREE.PointLight(0xff8a3c, 22, 0, 2); kfire.position.set(kfx, .9, kfz); scene.add(kfire);
+  const torchL = new THREE.PointLight(0xff9a4a, 6, 0, 2); torchL.position.set(bays[2], 2.7, hz); scene.add(torchL);
+  const kfire = new THREE.PointLight(0xff8a3c, 30, 0, 2); kfire.position.set(kfx, 1.9, kfz); scene.add(kfire);   // high enough to light the table tops (it sat level with them and they were black)
   const brazier = new THREE.PointLight(0xff9446, 9, 0, 2); brazier.position.set(-2.4, 1.1, -19.4); scene.add(brazier);
 
   // ---------- fire, smoke and dust: drawn by shaders on little cards that always face you ----------
@@ -1184,7 +1289,7 @@ vec2 p=vU;float t=time*2.2+vS*31.;
   // the flames, their glow and sparks (tools/flame.js, shared with the courts)
   const FL = flames(THREE, scene, { small });
   FL.add(hx, .02, hz, 1.15); FL.add(kfx, .02, kfz, .7);
-  for (const [x, z] of torches) FL.add(x, 3.25, z, .34);
+  for (const [x, z] of torches) FL.add(x, 2.3, z, .3);
   FL.add(-2.4, .66, -19.4, .36);
   // logs and embers on the hearth
   const emberMat = new THREE.MeshBasicMaterial({ color: 0xff5a1a });
@@ -1583,7 +1688,7 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
     sun.target.position.copy(shadowAt); sun.position.copy(shadowAt).addScaledVector(sunDir, 120); sun.target.updateMatrixWorld();
     // flicker the fires, turn the markers, move the water and clouds
     const flk = 1 + Math.sin(time * 11) * .07 + Math.sin(time * 23.7) * .05 + (Math.random() - .5) * .09;
-    fire.intensity = 60 * flk; kfire.intensity = 22 * flk; torchL.intensity = 6 * (1 + Math.sin(time * 13) * .08); brazier.intensity = 9 * (1 + Math.sin(time * 9.3) * .07);
+    fire.intensity = 60 * flk; kfire.intensity = 34 * flk; torchL.intensity = 6 * (1 + Math.sin(time * 13) * .08); brazier.intensity = 9 * (1 + Math.sin(time * 9.3) * .07);
     fire.position.x = hx + Math.sin(time * 7) * .05; fire.position.z = hz + Math.cos(time * 9) * .05;
     emberMat.color.setRGB(1, .3 + Math.sin(time * 3) * .04, .08);
     fireU.time.value = time; smokeU.time.value = time; seaU.time.value = time; cloudU.time.value = time; windU.time.value = time; shaftU.time.value = time; cloudT.value = time; moveGulls(time); moveWalkers(dt); FOLK.update(dt, camera.position); FL.update(time, renderer);
@@ -1598,7 +1703,11 @@ float n=csN(p)*.55+csN(p*2.07+3.1)*.3+csN(p*4.3+7.7)*.15;return smoothstep(.55,.
   camera.position.y = 0;
   canvas.focus({ preventScroll: true });
   if (soundOn) startSound();
-  const api = { dbg: { walls, posts, bump: (x, z) => bump(x, z), floor: ground, scene, camera }, dem, ground, folk: FOLK, soft, goStop: (i, inst) => goStop(i, inst), renderer, me, view: (x, y, z, lx, ly, lz, fov) => { panel.hidden = true; me.fov = fov || 0; snapF = true; fly = null; me.x = x; me.z = z; me.hy = y; camera.position.y = y; me.yaw = look.yaw = Math.atan2(-(lx - x), -(lz - z)); me.pitch = look.pitch = Math.atan2(ly - y, Math.hypot(lx - x, lz - z)); } };
+  function pick(nx, ny) {   // for testing: what is drawn at this point of the picture (-1..1 across, -1..1 up)
+    const rc = new THREE.Raycaster(); rc.setFromCamera(new THREE.Vector2(nx, ny), camera);
+    return rc.intersectObjects(scene.children, true).slice(0, 3).map((h) => ({ d: +h.distance.toFixed(1), p: [h.point.x, h.point.y, h.point.z].map((v) => +v.toFixed(2)), mat: Object.keys(M).find((k) => M[k] === h.object.material) || (h.object.material && h.object.material.type) }));
+  }
+  const api = { dbg: { walls, posts, bump: (x, z) => bump(x, z), floor: ground, scene, camera }, pick, dem, ground, folk: FOLK, soft, goStop: (i, inst) => goStop(i, inst), renderer, me, view: (x, y, z, lx, ly, lz, fov) => { panel.hidden = true; me.fov = fov || 0; snapF = true; fly = null; me.x = x; me.z = z; me.hy = y; camera.position.y = y; me.yaw = look.yaw = Math.atan2(-(lx - x), -(lz - z)); me.pitch = look.pitch = Math.atan2(ly - y, Math.hypot(lx - x, lz - z)); } };
   requestAnimationFrame(frame); setTimeout(() => goStop(0), 300);
   window.LLYS3D = api;
   return api;
