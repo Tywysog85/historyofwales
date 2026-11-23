@@ -118,6 +118,12 @@ MORE_PLACES = [
  _p("monmouth-castle", "Monmouth Castle", "Castell Trefynwy", "medieval", 51.8128, -2.7167, "1067", "castle", "Monmouth_Castle",
     "William fitz Osbern’s castle where the Wye meets the Monnow: the home of the Breton lords and their priory, where Geoffrey of Monmouth grew up, the scene of the Earl Marshal’s fights of 1233, and the birthplace of Henry V in 1386.",
     "Castell William fitz Osbern lle mae Gwy yn cwrdd â Mynwy: cartref yr arglwyddi o Lydaw a’u priordy, lle magwyd Sieffre o Fynwy, maes brwydrau’r Iarll Marshal yn 1233, a man geni Harri V yn 1386."),
+ _p("castell-coch", "Castell Coch", "Castell Coch", "medieval", 51.5356, -3.2548, "1200s", "castle", "",
+    "The red castle in the beech woods above the Taff gorge: a de Clare stronghold in Ifor Bach’s old land of Senghennydd, left in ruins after 1316 and raised again in 1875–91 by William Burges for the third Marquess of Bute as a fairy-tale summer house.",
+    "Y castell coch yn y coed ffawydd uwchben ceunant Taf: cadarnle teulu de Clare yn hen wlad Ifor Bach, Senghennydd, a adawyd yn adfail wedi 1316 ac a godwyd eto yn 1875–91 gan William Burges i drydydd Ardalydd Bute yn dŷ haf fel o hen chwedl."),
+ _p("holt-castle", "Holt Castle", "Castell Holt", "medieval", 53.0786, -2.8806, "1282", "castle", "",
+    "John de Warenne’s five-sided castle cut from the red rock beside the Dee, head of the lordship of Bromfield and Yale after 1282, strongroom of Richard II, home of Sir William Stanley, and held for Charles I until 1647.",
+    "Castell pumochrog John de Warenne a naddwyd o’r graig goch wrth Ddyfrdwy, pen arglwyddiaeth Brwmffild ac Iâl wedi 1282, cell drysor Rhisiart II, cartref Syr William Stanley, ac a ddaliwyd dros Siarl I hyd 1647."),
 ]
 
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)

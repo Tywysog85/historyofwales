@@ -99,6 +99,8 @@ PLACE_PHOTOS.update({
  "montgomery-castle": ("Ruins of Montgomery Castle, from the Severn.jpeg", "The ruins of Montgomery Castle on their rock, seen from the Severn", "Adfeilion Castell Trefaldwyn ar eu craig, o lannau Hafren", "Frederick Calvert, Public domain"),
  "monmouth-castle": ("Monmouth_Castle_from_above.jpg", "Monmouth Castle from above, on its hill above the Monnow", "Castell Trefynwy oddi uchod, ar ei fryn uwchben afon Mynwy", "Scribwik, CC BY-SA 4.0"),
  "cardiff-castle": ("Cardiff Castle keep 2018.jpg", "The twelve-sided Norman keep of Cardiff Castle on its mound, inside the line of the Roman fort", "Gorthwr Normanaidd deuddeg ochr Castell Caerdydd ar ei fwnt, o fewn llinell y gaer Rufeinig", "DeFacto, CC BY-SA 4.0"),
+ "castell-coch": ("Castell Coch 2018.jpg", "Castell Coch, its round towers and pointed roofs rising from the woods above the Taff", "Castell Coch, ei dyrau crwn a’i doeau pigfain yn codi o’r coed uwchben Taf", "DeFacto, CC BY-SA 4.0"),
+ "holt-castle": ("Holt_Castle_Ruins.jpg", "The ruins of Holt Castle on their rock of red sandstone beside the Dee", "Adfeilion Castell Holt ar eu craig o dywodfaen coch wrth Ddyfrdwy", "Gavin Platt, CC BY-SA 4.0"),
 })
 
 # Four places from the Coflein records (23 November 2026), pictures from _research/day1/pictures.json
