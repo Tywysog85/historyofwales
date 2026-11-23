@@ -1493,3 +1493,15 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
   #chapters .head h2 { font-size: clamp(2.4rem, 3.6vw, 3.4rem) }
   #chapters .head { margin-bottom: 1.2rem }
 }
+/* Phones: the six headings as neat picture cards, two a row, all the same size, with the words in plain ivory on a darkened
+   picture instead of picture-painted letters (Ifan, 23 Nov 2026: "have these set out and organised better") */
+@media (max-width: 700px) {
+  .marquee .track { gap: .55rem; font-size: 1.12rem; line-height: 1.2 }
+  @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .marquee .track a, .marquee .track a:hover, .marquee .track a:focus-visible {
+      color: #f4efe4; -webkit-text-fill-color: #f4efe4; -webkit-background-clip: border-box; background-clip: border-box;
+      background-image: linear-gradient(180deg, rgba(9,12,19,.25), rgba(9,12,19,.85)), var(--mq) }
+  }
+  .marquee .track a { display: flex; align-items: flex-end; min-height: 5.2rem; padding: .7rem .75rem; border: 1px solid var(--line); border-radius: 12px;
+    background-color: var(--slate, #161b27); background-size: cover; background-position: center; font-weight: 600; text-shadow: 0 1px 3px rgba(0,0,0,.7); transform: none }
+}
