@@ -142,22 +142,6 @@ GROW["strataflorida"] = dict(en=[
 ])
 
 
-GROW["ybere"] = dict(en=[
-    "## Edward’s little town",
-    "Llywelyn ab Iorwerth built Castell y Bere in 1221 to guard the southern edge of his lands, and it surrendered to Edward I in April 1283. Its ruins still show two long D-shaped towers of a kind typical of Welsh castles, and a carefully defended entrance with ditches and two gate-towers. Edward set up a small borough beside it, but after the Welsh rising of 1294–5 neither castle nor town was used again.[[cite:lp-ybere-coflein]]",
-    "## Mary Jones of Llanfihangel",
-    "Castell y Bere stands near Llanfihangel-y-pennant, where Mary Jones lived at the foot of Cadair Idris. Born in December 1784 to poor weavers at Ty’n-y-ddôl, she learned to read in the school Thomas Charles’s teacher John Ellis kept at Abergynolwyn, and saved for years to buy a Welsh Bible. In 1800 she walked 26 miles barefoot to Bala, and her journey led to the founding of the British and Foreign Bible Society.[[cite:g13-james-bala,g47-cambrian-mjpc,g13-cadw-maryjones]]",
-    "## Her Bible and her home",
-    "Mary died at Bryn-crug in December 1864 and is buried there. A monument with an open Bible stands in the ruins of her old home at Ty’n-y-ddôl, and her own Bible is kept in the Bible Society’s archives at Cambridge University Library.[[cite:g13-james-bala,g13-cadw-maryjones,g13-cam-maryjones]]",
-], cy=[
-    "## Tref fach Edward",
-    "Cododd Llywelyn ab Iorwerth Gastell y Bere yn 1221 i warchod ffin ddeheuol ei diroedd, ac ildiodd i Edward I ym mis Ebrill 1283. Mae’r adfeilion yn dal i ddangos dau dŵr hir ar ffurf D, o fath sy’n nodweddiadol o gestyll Cymreig, a mynedfa wedi’i hamddiffyn yn ofalus gyda ffosydd a dau dŵr porth. Sefydlodd Edward fwrdeistref fach wrth ei ymyl, ond wedi gwrthryfel y Cymry yn 1294–5 ni ddefnyddiwyd y castell na’r dref byth wedyn.[[cite:lp-ybere-coflein]]",
-    "## Mary Jones o Lanfihangel",
-    "Saif Castell y Bere ger Llanfihangel-y-pennant, lle bu Mary Jones yn byw wrth droed Cadair Idris. Ganed hi ym mis Rhagfyr 1784 i wehyddion tlawd yn Nhy’n-y-ddôl, dysgodd ddarllen yn yr ysgol a gadwai John Ellis, athro Thomas Charles, yn Abergynolwyn, a chynilodd am flynyddoedd i brynu Beibl Cymraeg. Yn 1800 cerddodd 26 milltir yn droednoeth i’r Bala, ac arweiniodd ei thaith at sefydlu’r Feibl Gymdeithas Frutanaidd a Thramor.[[cite:g13-james-bala,g47-cambrian-mjpc,g13-cadw-maryjones]]",
-    "## Ei Beibl a’i chartref",
-    "Bu farw Mary ym Mryn-crug ym mis Rhagfyr 1864 ac fe’i claddwyd yno. Saif cofeb â Beibl agored yn adfeilion ei hen gartref yn Nhy’n-y-ddôl, a chedwir ei Beibl ei hun yn archifau’r Feibl Gymdeithas yn Llyfrgell Prifysgol Caergrawnt.[[cite:g13-james-bala,g13-cadw-maryjones,g13-cam-maryjones]]",
-])
-
 GROW["caerffili"] = dict(en=[
     "## Ffili’s fort",
     "Caerffili is taken to mean the fort of Ffili: by tradition Cenydd founded a school of learning here, and when he moved to Gower he left it to his son Ffili, who built a caer, a defensive wall, around it. Long before, the Roman road from Brecon over Gelligaer Common ran down through Caerffili to Cardiff.[[cite:g09-morgan-handbook,vl-gelligaer-hlc]]",
