@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Five more Welsh boxing champions, in full", "Pum pencampwr bocsio arall o Gymru, yn llawn",
+     "Ten-minute pages for five modern Welsh champions: Colin Jones of Gorseinon, who fought twice for the world title in Nevada in 1983; Steve Robinson of Cardiff, who went from stacking shelves to champion of the world in two days; Robbie Regan of Cefn Fforest, world bantamweight champion in 1996; Enzo Maccarinelli, Swansea’s first world champion; and Nathan Cleverly, twice light-heavyweight champion of the world.",
+     "Tudalennau deng munud ar gyfer pum pencampwr modern o Gymru: Colin Jones o Gorseinon, a ymladdodd ddwywaith am deitl y byd yn Nevada yn 1983; Steve Robinson o Gaerdydd, a aeth o lenwi silffoedd i fod yn bencampwr y byd mewn deuddydd; Robbie Regan o Gefn Fforest, pencampwr pwysau bantam y byd yn 1996; Enzo Maccarinelli, pencampwr byd cyntaf Abertawe; a Nathan Cleverly, pencampwr pwysau trwm ysgafn y byd ddwywaith.",
+     "person-enzo-maccarinelli.html"),
     ("2026-11-23", "Five great Welsh boxers, in full", "Pum bocsiwr mawr o Gymru, yn llawn",
      "Ten-minute pages for the first golden age of Welsh boxing: Freddie Welsh of Pontypridd, lightweight champion of the world in 1914; Peerless Jim Driscoll of Cardiff, who came home from New York to keep a promise to the orphans of Nazareth House; Jimmy Wilde, the Mighty Atom of Tylorstown; Tommy Farr, who went fifteen rounds with Joe Louis; and Howard Winstone of Merthyr, champion of the world in 1968.",
      "Tudalennau deng munud ar gyfer oes aur gyntaf bocsio Cymru: Freddie Welsh o Bontypridd, pencampwr pwysau ysgafn y byd yn 1914; Peerless Jim Driscoll o Gaerdydd, a ddaeth adref o Efrog Newydd i gadw addewid i blant amddifad Cartref Nazareth; Jimmy Wilde, Atom Nerthol Tylorstown; Tommy Farr, a aeth bymtheg rownd gyda Joe Louis; a Howard Winstone o Ferthyr, pencampwr y byd yn 1968.",

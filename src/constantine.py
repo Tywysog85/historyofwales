@@ -188,14 +188,19 @@ SEE = {
     "rowland-jones": ["william-owen-pughe", "theophilus-evans", "edward-lhuyd"],   # src/rowlandjones.py
     "william-owen-pughe": ["rowland-jones"],
     "theophilus-evans": ["rowland-jones"],
-    "joe-calzaghe": ["lauren-price", "johnny-owen", "howard-winstone", "jimmy-wilde", "freddie-welsh"],   # src/person_long_boxers.py
-    "johnny-owen": ["howard-winstone", "joe-calzaghe", "lauren-price", "jimmy-wilde"],
-    "lauren-price": ["joe-calzaghe", "johnny-owen", "howard-winstone", "jimmy-wilde"],
-    "freddie-welsh": ["jim-driscoll", "jimmy-wilde", "tommy-farr", "joe-calzaghe"],   # src/person_long_boxers_b.py
-    "jim-driscoll": ["freddie-welsh", "jimmy-wilde", "tommy-farr", "howard-winstone"],
-    "jimmy-wilde": ["jim-driscoll", "freddie-welsh", "tommy-farr", "howard-winstone", "joe-calzaghe"],
+    "joe-calzaghe": ["lauren-price", "nathan-cleverly", "enzo-maccarinelli", "johnny-owen", "freddie-welsh"],   # src/person_long_boxers.py
+    "johnny-owen": ["howard-winstone", "colin-jones", "robbie-regan", "joe-calzaghe", "jimmy-wilde"],
+    "lauren-price": ["joe-calzaghe", "nathan-cleverly", "colin-jones", "johnny-owen", "howard-winstone"],
+    "freddie-welsh": ["jim-driscoll", "jimmy-wilde", "nathan-cleverly", "enzo-maccarinelli", "tommy-farr"],   # src/person_long_boxers_b.py
+    "jim-driscoll": ["freddie-welsh", "steve-robinson", "jimmy-wilde", "tommy-farr", "howard-winstone"],
+    "jimmy-wilde": ["jim-driscoll", "freddie-welsh", "robbie-regan", "tommy-farr", "howard-winstone"],
     "tommy-farr": ["jimmy-wilde", "jim-driscoll", "howard-winstone", "johnny-owen"],
-    "howard-winstone": ["johnny-owen", "jimmy-wilde", "joe-calzaghe", "tommy-farr", "lauren-price"],
+    "howard-winstone": ["johnny-owen", "colin-jones", "steve-robinson", "jimmy-wilde", "joe-calzaghe"],
+    "colin-jones": ["howard-winstone", "johnny-owen", "enzo-maccarinelli", "steve-robinson", "joe-calzaghe"],   # src/person_long_boxers_c.py, _d.py
+    "steve-robinson": ["robbie-regan", "howard-winstone", "jim-driscoll", "colin-jones", "joe-calzaghe"],
+    "robbie-regan": ["nathan-cleverly", "steve-robinson", "johnny-owen", "jimmy-wilde", "joe-calzaghe"],
+    "enzo-maccarinelli": ["joe-calzaghe", "nathan-cleverly", "colin-jones", "freddie-welsh", "steve-robinson"],
+    "nathan-cleverly": ["joe-calzaghe", "robbie-regan", "enzo-maccarinelli", "freddie-welsh", "lauren-price"],
 }
 # The long read that each person page points to (build.py, in the same line)
 SEE_STORY = {
