@@ -143,6 +143,11 @@ Outside reviews often read the page as plain text, so "54.4%54.4%", "C y m r u" 
 ### Listing a YouTube channel from the cloud, and English/Welsh pairs (Cadw videos, 23 November 2026)
 YouTube now answers from the cloud: `pip install --user yt-dlp`, then `yt-dlp --flat-playlist -J <channel>/videos` gives ids, titles and lengths. Asking for many videos one by one (`-j`) soon hits "Sign in to confirm you're not a bot"; instead take each date from the watch page's `"dateText":{"simpleText":"Feb 19, 2026"}`, one a second. In `src/videos.json` a video can carry `cyId` (its Welsh version, shown on the Welsh page), `tCy` and `lenCy`; `item()` in `videos_page()` writes an `l-en` and an `l-cy` link.
 
+### Renaming an event, a ground with no place page, and events that link as a set (23 November 2026)
+- Rename an event by replacing its English and Welsh title in every `src/` file (`grep -rl`), rename its keys in `src/listen.json` and `src/source_links.json`, and add 301s for `/en/events/<old>` and `/cy/digwyddiadau/<old>` to `src/static/_redirects` (or keep the old address with `KEEP_SLUG` in `src/eventpages.py`). A title with its year in it is not given "(year)" again in the page title.
+- `VENUE` in `src/eventpages.py`: a ground with no place page (e.g. Cardiff Arms Park) shown under "Where it happened" with the towns and map around it. `SET_OF`: events that all link to each other (Wales's wins over the All Blacks).
+- One-off event write-ups can have their own `src/event_long_<name>.py` (e.g. `event_long_nz2026.py`), added to `FILES` in `src/event_long.py`.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.

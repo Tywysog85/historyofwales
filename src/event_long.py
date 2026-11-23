@@ -41,8 +41,9 @@ import event_long_modern_b as _modern_b
 import event_long_modern_c as _modern_c
 import event_long_today_a as _today_a
 import event_long_today_b as _today_b
+import event_long_nz2026 as _nz2026  # Wales beat the All Blacks, 14 November 2026
 
-FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _dafydd, _tudor, _tudor_b, _tudor_c, _revival, _revival_b, _industrial_a, _industrial_b, _industrial_c, _industrial_d, _industrial_e, _industrial_f, _industrial_g, _modern_a, _modern_b, _modern_c, _today_a, _today_b]
+FILES = [_ancient, _britons, _roman, _saints, _kings, _medieval, _glyndwr, _dafydd, _tudor, _tudor_b, _tudor_c, _revival, _revival_b, _industrial_a, _industrial_b, _industrial_c, _industrial_d, _industrial_e, _industrial_f, _industrial_g, _modern_a, _modern_b, _modern_c, _today_a, _today_b, _nz2026]
 
 LONG, CITES = {}, {}
 for _m in FILES:
