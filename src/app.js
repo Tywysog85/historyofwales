@@ -1249,7 +1249,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     browse.textContent = mapEra === "all" ? T("List all " + rows.length + " places", "Rhestr o’r " + rows.length + " lle") : T("List these " + rows.length + " places", "Rhestr o’r " + rows.length + " lle hyn");
     if (!show) { list.innerHTML = ""; more.hidden = hide.hidden = true; return; }
     var shown = rows.slice(0, nearN);
-    msg.textContent = nearAt ? T("Nearest historic places to ", "Y lleoedd hanesyddol agosaf at ") + nearAt.name + (age ? " (" + age + ")" : "") + ":"
+    msg.textContent = nearAt ? (lang === "cy" ? (nearAt.name === "chi" ? "Y lleoedd hanesyddol agosaf atoch chi" : "Y lleoedd hanesyddol agosaf (" + nearAt.name + ")") : "Nearest historic places to " + nearAt.name) + (age ? " (" + age + ")" : "") + ":"
                              : (age ? age + ": " : "") + T(rows.length + " places, oldest first:", rows.length + " lle, yr hynaf yn gyntaf:");
     list.innerHTML = shown.map(function (x) {
       var p = x[1], E = ERA[p.era], d = nearAt ? (x[0] < 1 ? T("under 1 km", "llai nag 1 km") : Math.round(x[0]) + " km") + " · " : "";
@@ -1287,17 +1287,15 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       nearFound({ lat: t[2], lon: t[3], name: T(t[0], t[1]) });
       nearPlan(t[0], T(t[0], t[1]));
     });
-    $("#near-geo").onclick = function () {
+    $("#near-geo").onclick = function () {   /* the device's real location, shared with the day planner and home map (site.js, hwFindMe) */
       var msg = $("#near-msg");
-      if (!navigator.geolocation) { msg.textContent = T("Your browser can’t share your location. Type your town instead.", "Ni all eich porwr rannu’ch lleoliad. Teipiwch eich tref yn lle hynny."); return; }
+      if (!window.hwFindMe) return;
       msg.textContent = T("Finding you…", "Yn chwilio amdanoch…");
-      navigator.geolocation.getCurrentPosition(function (pos) {
-        var la = pos.coords.latitude, lo = pos.coords.longitude, out = la < 51.2 || la > 53.6 || lo < -5.8 || lo > -2.5;
-        if (out) { la = Math.min(53.45, Math.max(51.38, la)); lo = Math.min(-2.75, Math.max(-5.3, lo)); }
-        nearFound({ lat: la, lon: lo, name: T("you", "chi") });
-        nearPlan("@" + la.toFixed(4) + "," + lo.toFixed(4), T("where you are", "eich lleoliad chi"));
-        if (out) msg.textContent = T("You seem to be outside Wales, so here is the nearest corner of it.", "Mae’n ymddangos eich bod y tu allan i Gymru, felly dyma’r gornel agosaf ati.");
-      }, function () { msg.textContent = T("Location wasn’t shared. Type your town instead.", "Ni rannwyd eich lleoliad. Teipiwch eich tref yn lle hynny."); }, { timeout: 10000, maximumAge: 600000 });
+      hwFindMe(TW, function (at) {
+        nearFound({ lat: at.lat, lon: at.lon, name: at.name });
+        nearPlan(at.mine ? "@" + at.lat.toFixed(2) + "," + at.lon.toFixed(2) : at.name, at.mine ? T("where you are", "eich lleoliad chi") : at.name);
+        if (at.note) msg.textContent = at.note;
+      }, function (m) { msg.textContent = m; });
     };
     $("#near-browse").onclick = function () { nearOpen = true; nearN = NEAR_STEP; renderNear(); var f = $("#near-list .near-go"); if (f) f.focus(); };
     $("#near-more").onclick = function () { var n = nearN; nearN += NEAR_STEP * 2; renderNear(); var f = $$("#near-list .near-go")[n]; if (f) f.focus(); };
@@ -1321,7 +1319,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     $$(".map-teaser .pin.hl").forEach(function (g) { g.classList.toggle("hl", false); });
     if (!mhAt) { res.innerHTML = ""; if (you) you.style.display = "none"; return; }
     var near = PLACES.map(function (p) { return [km(mhAt.lat, mhAt.lon, p.lat, p.lon), p]; }).sort(function (a, b) { return a[0] - b[0]; }).slice(0, 3);
-    $("#mh-msg").textContent = T("The nearest historic places to ", "Y lleoedd hanesyddol agosaf at ") + mhAt.name + ":";
+    $("#mh-msg").textContent = lang === "cy" ? (mhAt.name === "chi" ? "Y lleoedd hanesyddol agosaf atoch chi:" : "Y lleoedd hanesyddol agosaf (" + mhAt.name + "):") : "The nearest historic places to " + mhAt.name + ":";   /* "at" would mutate the town name, so brackets */
     res.innerHTML = near.map(function (x) {
       var p = x[1], d = x[0] < 1 ? T("under 1 km", "llai nag 1 km") : Math.round(x[0]) + " km", name = esc(T(p.en, p.cy));
       var pin = document.querySelector('.map-teaser .pin[data-pid="' + p.id + '"]'); if (pin) pin.classList.add("hl");
@@ -1341,16 +1339,14 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
       if (!t) { mhAt = null; renderMh(); $("#mh-msg").textContent = T("Sorry, I don’t know that town yet. Try a nearby larger town.", "Mae’n ddrwg gen i, dw i ddim yn adnabod y dref honno eto. Rhowch gynnig ar dref fwy gerllaw."); return; }
       mhAt = { lat: t[2], lon: t[3], name: T(t[0], t[1]) }; renderMh(); $("#mh-in").blur();
     });
-    $("#mh-geo").onclick = function () {
+    $("#mh-geo").onclick = function () {   /* the device's real location (site.js, hwFindMe) */
       var msg = $("#mh-msg");
-      if (!navigator.geolocation) { msg.textContent = T("Your browser can’t share your location. Type your town instead.", "Ni all eich porwr rannu’ch lleoliad. Teipiwch eich tref yn lle hynny."); return; }
-      msg.textContent = T("Finding you…", "Yn chwilio amdanoch…");
-      navigator.geolocation.getCurrentPosition(function (pos) {
-        var la = pos.coords.latitude, lo = pos.coords.longitude, out = la < 51.2 || la > 53.6 || lo < -5.8 || lo > -2.5;
-        if (out) { la = Math.min(53.45, Math.max(51.38, la)); lo = Math.min(-2.75, Math.max(-5.3, lo)); }
-        mhAt = { lat: la, lon: lo, name: T("you", "chi") }; renderMh();
-        if (out) msg.textContent = T("You seem to be outside Wales, so here is the nearest corner of it:", "Mae’n ymddangos eich bod y tu allan i Gymru, felly dyma’r gornel agosaf ati:");
-      }, function () { msg.textContent = T("Location wasn’t shared. Type your town instead.", "Ni rannwyd eich lleoliad. Teipiwch eich tref yn lle hynny."); }, { timeout: 10000, maximumAge: 600000 });
+      if (!window.hwFindMe) return;
+      msg.textContent = T("Finding you…", "Yn chwilio amdanoch…"); $("#mh-res").innerHTML = "";
+      hwFindMe(TW, function (at) {
+        mhAt = { lat: at.lat, lon: at.lon, name: at.name }; renderMh();
+        if (at.note) msg.textContent = at.note + " " + T("The nearest historic places:", "Y lleoedd hanesyddol agosaf:");
+      }, function (m) { mhAt = null; renderMh(); msg.textContent = m; });
     };
   }
 
