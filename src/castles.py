@@ -91,7 +91,7 @@ add("Q2078555", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Io
 add("Q1139896", "welsh", "Llywelyn ab Iorwerth, enlarged by Llywelyn ap Gruffudd", "Llywelyn ab Iorwerth, a’i helaethwyd gan Llywelyn ap Gruffudd", "c. 1230–1260s",
     "The twin-towered gatehouse on its headland over Tremadog Bay is the princes’ work. Owain Glyndŵr’s men took the castle in 1404.",
     "Gwaith y tywysogion yw’r porthdy dau dŵr ar y penrhyn uwchben Bae Tremadog. Cipiodd gwŷr Owain Glyndŵr y castell yn 1404.",
-    ["person-llywelyn-fawr.html", "person-llywelyn-ap-gruffudd.html"])
+    ["place-cricieth.html", "person-llywelyn-fawr.html", "person-llywelyn-ap-gruffudd.html", "person-hywel-y-fwyall.html"])
 add("Q2969121", "welsh", "The princes of Gwynedd; later rebuilt by Henry III", "Tywysogion Gwynedd; fe’i hailgodwyd wedyn gan Harri III", "6th–13th century",
     "Welsh tradition holds that Maelgwn Gwynedd kept his court on these twin hills by the Conwy in the 500s. Llywelyn ap Gruffudd destroyed Henry III’s castle here in 1263.",
     "Yn ôl traddodiad Cymru cadwai Maelgwn Gwynedd ei lys ar y ddau fryn hyn ger afon Conwy yn y 500au. Dinistriodd Llywelyn ap Gruffudd gastell Harri III yma yn 1263.",

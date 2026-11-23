@@ -89,26 +89,6 @@ GROW["llysrhosyr"] = dict(en=[
     "Mae Cwningar Niwbwrch yn un o’r ardaloedd twyni tywod mwyaf ym Mhrydain, a gwnâi ei moresg fatiau, rhwydi a rhaffau unwaith. Y tu hwnt i Goedwig Niwbwrch mae Ynys Llanddwyn, ag adfeilion eglwys o’r unfed ganrif ar bymtheg er anrhydedd i Ddwynwen, nawddsant cariadon Cymru.[[cite:g73-coflein-newborough,g25-lewis-newborough,g44-coflein-llanddwyn]]",
 ])
 
-GROW["cricieth"] = dict(en=[
-    "## Crug caeth",
-    "The name Cricieth has been read in more ways than one. Pennant spelt it Crickaeth and the Myvyrian Archaiology Cruciaith; some take it from crug, a hillock or mound, for the rock on which the castle stands, and others read it as crug caeth, the narrow hill.[[cite:g23-morgan-placenames,g73-lewis-criccieth]]",
-    "## St Catherine’s and the fairs",
-    "The parish church is dedicated to St Catherine, and in 1849 Samuel Lewis found it a spacious building with old stained glass in its east window, where many of the Ellises of Ystumllyn were buried. The town then held three fairs a year, chiefly for horses and cattle, on 23 May, 29 June and 22 October.[[cite:g73-lewis-criccieth]]",
-    "## Lloyd George’s town",
-    "David Lloyd George began to practise as a solicitor here in 1885, and Bryn Awelon, built in 1908, was the family home until Dame Margaret died in 1941. He was returned for the Caernarfon Boroughs in 1890, the first of fourteen victories in a row in the seat, and he was Prime Minister from December 1916 until October 1922.[[cite:pm-dlg-dwb,g73-dwb-lgfamily,g21-jhl-boroughs]]",
-    "## A town of handsome houses",
-    "By 1849 Cricieth had grown from a small village into a place of handsome houses, though only a few vessels called, bringing limestone and coal. The National Eisteddfod came to the town in 1975, as the Eisteddfod of Bro Dwyfor.[[cite:g73-lewis-criccieth,g73-eisteddfod-places]]",
-], cy=[
-    "## Crug caeth",
-    "Darllenwyd yr enw Cricieth mewn mwy nag un ffordd. Ysgrifennodd Pennant Crickaeth a’r Myvyrian Archaiology Cruciaith; mae rhai’n ei darddu o crug, twmpath neu fryncyn, ar ôl y graig y saif y castell arni, ac eraill yn ei ddarllen fel crug caeth, y bryn cul.[[cite:g23-morgan-placenames,g73-lewis-criccieth]]",
-    "## Eglwys Catrin a’r ffeiriau",
-    "Mae eglwys y plwyf wedi’i chysegru i Santes Catrin, ac yn 1849 cafodd Samuel Lewis hi’n adeilad eang â hen wydr lliw yn ffenestr y dwyrain, lle claddwyd llawer o Ellisiaid Ystumllyn. Bryd hynny cynhaliai’r dref dair ffair y flwyddyn, yn bennaf am geffylau a gwartheg, ar 23 Mai, 29 Mehefin a 22 Hydref.[[cite:g73-lewis-criccieth]]",
-    "## Tref Lloyd George",
-    "Dechreuodd David Lloyd George weithio fel cyfreithiwr yma yn 1885, a Bryn Awelon, a godwyd yn 1908, oedd cartref y teulu nes i’r Fonesig Margaret farw yn 1941. Fe’i hetholwyd dros Fwrdeistrefi Caernarfon yn 1890, y gyntaf o bedair buddugoliaeth ar ddeg yn olynol yn y sedd, a bu’n Brif Weinidog o Ragfyr 1916 hyd Hydref 1922.[[cite:pm-dlg-dwb,g73-dwb-lgfamily,g21-jhl-boroughs]]",
-    "## Tref o dai hardd",
-    "Erbyn 1849 roedd Cricieth wedi tyfu o fod yn bentref bach yn lle â thai hardd, er mai ychydig longau a alwai, yn dod â chalch a glo. Daeth yr Eisteddfod Genedlaethol i’r dref yn 1975, fel Eisteddfod Bro Dwyfor.[[cite:g73-lewis-criccieth,g73-eisteddfod-places]]",
-])
-
 GROW["dolforwyn"] = dict(en=[
     "## Aber-miwl",
     "Below the castle lies Aber-miwl, Abermule, on the Hafren, the borough that Llywelyn founded beside his new castle. Dolforwyn was still unfinished when the English besieged and took it in 1277.[[cite:g05-dwb-llew2,g06-coflein-dolforwyn]]",
