@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Peter Roberts’s Sketch of the Early History of the Cymry, in full", "Sketch of the Early History of the Cymry gan Peter Roberts, yn llawn",
+     "A new book in full in the library: Peter Roberts’s Sketch of the Early History of the Cymry, or Ancient Britons (1803), the first English telling of the story of the Cymry from the Triads and the old poems, from Hu Gadarn and Prydain son of Aedd to Caswallon, Caradog and Arthur, the Cymry ‘not Celts’.",
+     "Llyfr newydd yn llawn yn y llyfrgell: Sketch of the Early History of the Cymry, or Ancient Britons (1803) gan Peter Roberts, yr adroddiad Saesneg cyntaf o hanes y Cymry o’r Trioedd a’r hen gerddi, o Hu Gadarn a Phrydain fab Aedd hyd Caswallon, Caradog ac Arthur, y Cymry ‘nid Celtiaid’.",
+     "library-sketch-of-the-cymry-first-colonies.html"),
     ("2026-11-23", "Dinas Brân and Monmouth castles, in full", "Cestyll Dinas Brân a Threfynwy, yn llawn",
      "Six more ten-minute pages: Dinas Brân above Llangollen, castle of the princes of Powys Fadog, with Madog ap Gruffudd Maelor and Powys Fadog in the wars of 1257 to 1282; and Monmouth, birthplace of Henry V, with the fight at Grosmont in 1233 and Agincourt, where Dafydd Gam and the longbowmen of Gwent fought.",
      "Chwe thudalen deng munud arall: Dinas Brân uwchben Llangollen, castell tywysogion Powys Fadog, gyda Madog ap Gruffudd Maelor a Phowys Fadog yn rhyfeloedd 1257 i 1282; a Threfynwy, man geni Harri V, gyda’r ymladd yn y Grysmwnt yn 1233 ac Agincourt, lle bu Dafydd Gam a saethwyr bwa hir Gwent yn ymladd.",
