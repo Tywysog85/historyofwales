@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Cadw’s videos of the castles and princes of Wales", "Fideos Cadw am gestyll a thywysogion Cymru",
+     "Seventy-four videos from Cadw are now on the Videos page: Castles from the Clouds over Caernarfon, Conwy, Beaumaris and Kidwelly, Bryn Celli Ddu and Neath Abbey rebuilt, Gerald of Wales, the Caerleon baths, and short lives of Hywel Dda, Gruffudd ap Llywelyn, the Lord Rhys, Llywelyn ap Gruffudd, Owain Glyndŵr, Gwenllian and Dwynwen, with the Welsh version of each on the Welsh page.",
+     "Mae saith deg pedwar o fideos Cadw bellach ar y dudalen Fideos: Cestyll o’r Cymylau dros Gaernarfon, Conwy, Biwmares a Chydweli, Bryn Celli Ddu ac Abaty Nedd wedi’u hailgodi, Gerallt Gymro, baddonau Caerllion, a bywydau byr Hywel Dda, Gruffudd ap Llywelyn, yr Arglwydd Rhys, Llywelyn ap Gruffudd, Owain Glyndŵr, Gwenllian a Dwynwen, gyda fersiwn Gymraeg pob un ar y dudalen Gymraeg.",
+     "videos.html#UChaSOVV7bgdKCalTUCBOtKg"),
     ("2026-11-23", "Wales beat the All Blacks, 2026", "Cymru’n curo’r Crysau Duon, 2026",
      "A new page on the afternoon of 14 November 2026, when Wales beat New Zealand 35–28 at the Principality Stadium with five tries, their first win over the All Blacks for seventy-three years; and the 1953 page now has its own title and the right ground, Cardiff Arms Park.",
      "Tudalen newydd ar brynhawn 14 Tachwedd 2026, pan gurodd Cymru Seland Newydd 35–28 yn Stadiwm Principality gyda phum cais, eu buddugoliaeth gyntaf dros y Crysau Duon ers saith deg tair blynedd; ac mae gan dudalen 1953 ei theitl ei hun bellach a’r maes cywir, Parc yr Arfau.",
