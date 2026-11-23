@@ -187,7 +187,6 @@ battles/shrewsbury-1403
 battles/slaughter-in-gwent
 battles/st-davids-burned
 battles/st-davids-raided-by-the-english
-battles/st-fagans
 battles/stalling-down-bryn-owain
 battles/strathcarron
 battles/strathclyde-laid-waste
@@ -254,7 +253,6 @@ books/bible
 books/black
 books/boston
 books/brut-tywysogion
-books/chirk
 books/classbook
 books/computus
 books/cwta-cyfarwydd
@@ -275,7 +273,6 @@ books/martianus
 books/myddfai
 books/myvyrian
 books/peniarth
-books/peniarth-16
 books/peniarth-17
 books/peniarth-28
 books/peniarth-6
@@ -354,7 +351,6 @@ events/cunedda-comes-to-gwynedd
 events/cwmbran
 events/cyfarthfa
 events/cymru-fydd
-events/dafydd-prince-of-wales
 events/death-of-saint-david
 events/deiniol-at-bangor
 events/devolution-rejected
@@ -363,17 +359,14 @@ events/dowlais-biggest-in-the-world
 events/dr-william-price-and-cremation
 events/early-written-welsh
 events/epynt-remembered-85-years-on
-events/escape-from-tenby
 events/euro-2016
 events/fire-at-penyberth
 events/football-association-of-wales
 events/footprints-in-the-severn-mud
 events/frances-hoggan-doctor
 events/freddie-welsh-world-champion
-events/free-prescriptions
 events/frontinus-and-the-silures
 events/geraint-thomas-wins-the-tour
-events/geralds-journey
 events/gildas-writes
 events/glyndwrs-rising
 events/grand-slam
@@ -399,7 +392,6 @@ events/its-not-unusual
 events/jesus-college-oxford
 events/john-daviess-dictionary
 events/john-evans-reaches-the-mandan
-events/john-jenkins-sentenced
 events/julius-and-aaron
 events/justice-of-south-wales
 events/keep-the-home-fires-burning
@@ -438,8 +430,6 @@ events/myfanwy
 events/national-library-and-museum
 events/natural-selection
 events/nest-and-the-night-at-cenarth-bychan
-events/nests-sons-sail-for-ireland
-events/newport-and-rebecca
 events/offas-dyke
 events/offerings-at-llyn-cerrig-bach
 events/one-king-for-all-wales
@@ -454,14 +444,12 @@ events/parliament-at-machynlleth
 events/patrick-goes-to-ireland
 events/patrick-taken-by-irish-raiders
 events/pelagius
-events/pembroke-dock
 events/penrhyn-quarry-opens-at-caebraichycafn
 events/plaid-cymru-founded
 events/plaid-cymru-leads-wales
 events/pontcysyllte-opens
 events/pontcysyllte-world-heritage
 events/poyer-is-shot
-events/prince-of-wales
 events/radio-across-the-sea
 events/radio-comes-to-wales
 events/radio-cymru
@@ -499,7 +487,6 @@ events/tertullian-britons-subject-to-christ
 events/tewdrig-at-tintern
 events/that-try
 events/the-1868-election
-events/the-abbey-works
 events/the-aberfan-tribunal-reports
 events/the-abergele-martyrs
 events/the-alleluia-victory
@@ -564,7 +551,6 @@ events/the-first-welsh-dictionary
 events/the-first-welsh-earl
 events/the-first-welsh-medium-secondary-school
 events/the-fort-of-segontium
-events/the-fortress-at-caerleon
 events/the-four-branches-are-written
 events/the-free-wales-army-at-llyn-celyn
 events/the-free-wales-army-trial-ends
@@ -594,7 +580,6 @@ events/the-lord-rhys-dies
 events/the-mabinogion-in-english
 events/the-march-to-liverpool
 events/the-mckinley-tariff
-events/the-menai-bridge
 events/the-merthyr-rising
 events/the-message-of-peace-and-goodwill
 events/the-methodists-break-away
@@ -625,7 +610,6 @@ events/the-red-book-of-hergest
 events/the-red-dragon-made-official
 events/the-red-lady-is-found
 events/the-red-lady-of-paviland
-events/the-ricemarch-psalter
 events/the-royal-charter-storm
 events/the-ryder-cup-in-wales
 events/the-school-of-illtud
@@ -634,7 +618,6 @@ events/the-silures-defeat-a-legion
 events/the-slate-landscape-world-heritage
 events/the-slate-museum-opens-at-llanberis
 events/the-slate-tax-abolished
-events/the-songs-of-heledd
 events/the-synod-at-llanddewi-brefi
 events/the-taff-vale-railway
 events/the-tournament-at-carew
@@ -697,13 +680,11 @@ kings/ceredigion
 kings/elfed
 kings/glywysing
 kings/gwent
-kings/gwy-a-hafren
 kings/powys
 kings/rheged
 kings/rhos
 kings/ystrad-clud
 legends/arthur
-legends/blodeuwedd
 legends/cadair
 legends/cantre
 legends/culhwch
@@ -828,7 +809,6 @@ people/cynan-meiriadog
 people/cynddelw
 people/cyndeyrn
 people/cynfarch-oer
-people/cynfelyn
 people/cyngar
 people/cyngen
 people/cynhafal
@@ -1250,7 +1230,6 @@ people/thomas-pennant
 people/thomas-williams-llanidan
 people/tom-ellis
 people/tom-jones
-people/tom-parry-jones
 people/tommy-cooper
 people/tori-james
 people/trillo
@@ -1402,7 +1381,6 @@ places/ybala
 places/ygaer
 places/yrysgwrn
 saints/brycheiniog
-saints/ceredigion
 saints/dyfed
 saints/gwent
 saints/llydaw
@@ -1905,7 +1883,6 @@ towns/llanelli
 towns/llanfaches
 towns/llanfairfechan
 towns/llanfairpwllgwyngyll
-towns/llanfihangel-crucorney
 towns/llanfyllin
 towns/llangefni
 towns/llangeitho
@@ -1935,7 +1912,6 @@ towns/mold
 towns/monmouth
 towns/montgomery
 towns/morriston
-towns/mountain-ash
 towns/mumbles
 towns/myddfai
 towns/mynachlog-ddu
@@ -1977,18 +1953,14 @@ towns/raglan
 towns/rhosllannerchrugog
 towns/rhossili
 towns/rhuddlan
-towns/rhyl
 towns/rhymney
 towns/ruabon
 towns/ruthin
 towns/senghenydd
 towns/shotton
 towns/six-bells
-towns/st-asaph
-towns/st-clears
 towns/st-davids
 towns/st-dogmaels
-towns/st-donats
 towns/st-fagans
 towns/swansea
 towns/talgarth
@@ -2023,10 +1995,8 @@ trails/mabinogi
 trails/poets
 trails/rebels
 trails/roman
-trails/saints
 trails/sea
 trails/song
-trails/sport
 trails/tudors
 trails/women
 trails/world
