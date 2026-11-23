@@ -40,6 +40,14 @@ for _s in ("a", "b", "c"):  # the Welsh overseas: Michael D. Jones, Lewis Jones,
         if _err.name != f"person_long_overseas_{_s}":
             raise
 FILES.append(importlib.import_module("person_long_ww2"))  # Lynette Roberts, Wales at War part 3 (src/ww2.py)
+# The big castles, one file per castle (Ifan, 23 November 2026): person_long_castle_<castle>.py, same format
+CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint")
+for _c in CASTLES:
+    try:
+        FILES.append(importlib.import_module("person_long_castle_" + _c))
+    except ModuleNotFoundError as _err:
+        if _err.name != "person_long_castle_" + _c:
+            raise
 FILES.append(importlib.import_module("saintpages"))  # every Welsh saint with a page (src/saintpages.py)
 
 LONG, CITES = {}, {}

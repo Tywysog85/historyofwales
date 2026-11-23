@@ -580,44 +580,6 @@ LONG["redhill1648"] = dict(
 )
 
 # ---------------------------------------------------------------- Harlech, the last castle, 1647
-LONG["harlech1647"] = dict(
-    people=[],
-    refs=REFS,
-    en=[
-        "## A castle of many sieges",
-        "Harlech stands on a rocky crag above the sea, with the mountains of Eryri behind it. Building began in May 1283 and was largely finished by 1289. When it was begun the sea reached the foot of the cliffs, and the castle could be supplied by boat.[[cite:lp-harlech-coflein]]",
-        "It had already stood many sieges. In 1294 the English garrison held out against the Welsh under Madog. In the spring of 1404 Owain Glyndŵr took the castle, and for five years it was his court and capital.[[cite:g31-cadw-harlech-roses]] By 1409 it was besieged by Harry of Monmouth, later Henry V; a huge cannon called ‘the king’s daughter’ burst in the bombardment, and at last, hungry and exhausted, the garrison fell.[[cite:b3i-cadw-harlech]] In the Wars of the Roses Welsh Lancastrians held it against a great Yorkist army under William Herbert of Raglan, whose guns, in the words of the poet Hywel Dafi, ‘shattered’ men with their sound; among the fifty prisoners taken was the Welsh constable Dafydd ab Ieuan ab Einion, who had kept ‘little Harlech for so long, alone faithful to the weak crown’.[[cite:b3i-cadw-harlech]] The song ‘Men of Harlech’ is said to have come from that siege.[[cite:lp-harlech-coflein,g31-cadw-harlech-roses]]",
-        "## Colonel William Owen",
-        "In the Civil War Harlech was held for the King once more. From the spring of 1644 it was defended by its constable, Colonel William Owen.[[cite:b3i-cadw-harlech]]",
-        "Merioneth was loyal country. Rowland Vaughan of Caer-gai, high sheriff of the county in 1642–3, was a staunch Royalist, and his house at Caer-gai was burned in 1645; he was the poet who had given Wales Yr Ymarfer o Dduwioldeb, the Welsh translation of The Practice of Piety.[[cite:g27-dwb-rvaughan,g25-cadw-caergai]]",
-        "## One by one the castles fall",
-        "In 1646, one after another, the King’s castles in Wales gave up. Ruthin surrendered on 12 April.[[cite:b3i-lewis-denbigh]] Raglan fell to General Fairfax in August after a famous siege, which marked ‘the effective end of the first Civil War’.[[cite:g80-cadw-raglan-lb]] Beaumaris was given up to General Mytton on honourable terms that year.[[cite:b3i-lewis-beaumaris]] Denbigh, on the King’s own order, handed its keys to Mytton on 26 October.[[cite:b3i-lewis-denbigh]] Sir John Owen of Clenennau held Conwy Castle until 9 November 1646, and then went home on honourable terms.[[cite:bt4-owen-dwb]] Holt Castle was given up in January 1647.[[cite:b3i-lewis-denbigh]]",
-        "Harlech held on alone.",
-        "## The last garrison",
-        "By the time its garrison surrendered in 1647 there were only sixteen of them left: officers, gentlemen and invalids. Harlech was ‘the very last royalist stronghold to fall’, and its surrender, in Cadw’s words, ‘marked the end of the English Civil War’.[[cite:b3i-cadw-harlech]] Its Royalist garrison was the last on the British mainland to hold out for Charles I.[[cite:g31-cadw-harlech-roses]]",
-        "So the castle that had been Owain Glyndŵr’s court, and the last Lancastrian fortress in the Wars of the Roses, was the last castle of all to hold out for the King. In 1468 Welsh Lancastrians had held it to the end; in 1647 Harlech was again the last to yield.[[cite:b3i-cadw-harlech,g31-cadw-harlech-roses]]",
-        "## Afterwards",
-        "The King’s cause rose again in Wales the next year. In 1648 Sir John Owen’s commission was renewed, and he raised Merioneth for the King, meaning to join Laugharne at Pembroke.[[cite:bt4-owen-dwb]] Rowland Vaughan was imprisoned at Chester in 1650, but he won back his estate and rebuilt his house at Caer-gai.[[cite:t3d-dwb-rvaughan]]",
-        "Harlech still stands on its rock. In 1409, in 1468 and in 1647 its defenders held out until they could hold no more, and Cadw sees in its story ‘heroism in the face of overwhelming odds’.[[cite:b3i-cadw-harlech]]",
-    ],
-    cy=[
-        "## Castell llawer gwarchae",
-        "Saif Harlech ar graig uwchben y môr, a mynyddoedd Eryri y tu ôl iddo. Dechreuwyd ei godi ym mis Mai 1283 ac roedd bron yn orffenedig erbyn 1289. Pan ddechreuwyd ef cyrhaeddai’r môr droed y clogwyni, a gellid dod â chyflenwadau i’r castell mewn cwch.[[cite:lp-harlech-coflein]]",
-        "Roedd eisoes wedi gwrthsefyll llawer gwarchae. Yn 1294 daliodd y gwarchodlu Seisnig allan yn erbyn y Cymry dan Fadog. Yng ngwanwyn 1404 cipiodd Owain Glyndŵr y castell, ac am bum mlynedd bu’n llys ac yn brifddinas iddo.[[cite:g31-cadw-harlech-roses]] Erbyn 1409 roedd Harri o Fynwy, Harri V yn ddiweddarach, yn gwarchae arno; ffrwydrodd canon anferth o’r enw ‘merch y brenin’ yn y peledu, ac o’r diwedd, yn newynog ac yn lluddedig, syrthiodd y gwarchodlu.[[cite:b3i-cadw-harlech]] Yn Rhyfeloedd y Rhos daliodd Lancastriaid Cymreig ef yn erbyn byddin Iorcaidd fawr dan William Herbert o Raglan, y chwalai ei gynnau ddynion â’u sŵn, yn ôl y bardd Hywel Dafi; ymhlith yr hanner cant o garcharorion roedd y cwnstabl Cymreig Dafydd ab Ieuan ab Einion, a gadwodd Harlech fach cyhyd, yn unig ffyddlon i’r goron wan.[[cite:b3i-cadw-harlech]] Dywedir mai o’r gwarchae hwnnw y daeth y gân ‘Gwŷr Harlech’.[[cite:lp-harlech-coflein,g31-cadw-harlech-roses]]",
-        "## Y Cyrnol William Owen",
-        "Yn y Rhyfel Cartref daliwyd Harlech dros y Brenin unwaith eto. O wanwyn 1644 fe’i hamddiffynnwyd gan ei gwnstabl, y Cyrnol William Owen.[[cite:b3i-cadw-harlech]]",
-        "Gwlad deyrngar oedd Meirionnydd. Roedd Rowland Vaughan o Gaer-gai, siryf y sir yn 1642–3, yn Frenhinwr pybyr, a llosgwyd ei dŷ yng Nghaer-gai yn 1645; ef oedd y bardd a roddodd i Gymru Yr Ymarfer o Dduwioldeb, cyfieithiad Cymraeg The Practice of Piety.[[cite:g27-dwb-rvaughan,g25-cadw-caergai]]",
-        "## Y cestyll yn syrthio fesul un",
-        "Yn 1646, y naill ar ôl y llall, ildiodd cestyll y Brenin yng Nghymru. Ildiodd Rhuthun ar 12 Ebrill.[[cite:b3i-lewis-denbigh]] Syrthiodd Rhaglan i’r Cadfridog Fairfax ym mis Awst wedi gwarchae enwog, a nododd hynny ddiwedd y Rhyfel Cartref cyntaf i bob pwrpas.[[cite:g80-cadw-raglan-lb]] Ildiwyd Biwmares i’r Cadfridog Mytton ar delerau anrhydeddus y flwyddyn honno.[[cite:b3i-lewis-beaumaris]] Rhoddodd Dinbych, ar orchymyn y Brenin ei hun, ei hallweddi i Mytton ar 26 Hydref.[[cite:b3i-lewis-denbigh]] Daliodd Syr John Owen o Glenennau Gastell Conwy hyd 9 Tachwedd 1646, ac yna mynd adref ar delerau anrhydeddus.[[cite:bt4-owen-dwb]] Ildiwyd Castell Holt yn Ionawr 1647.[[cite:b3i-lewis-denbigh]]",
-        "Daliodd Harlech ati ar ei phen ei hun.",
-        "## Y gwarchodlu olaf",
-        "Erbyn i’w warchodlu ildio yn 1647 dim ond un ar bymtheg ohonynt oedd ar ôl: swyddogion, boneddigion a chleifion. Harlech oedd ‘y cadarnle brenhinol olaf un i syrthio’, a’i ildio, yng ngeiriau Cadw, a nododd ddiwedd y Rhyfel Cartref.[[cite:b3i-cadw-harlech]] Ei warchodlu brenhinol oedd yr olaf ar dir mawr Prydain i ddal dros Siarl I.[[cite:g31-cadw-harlech-roses]]",
-        "Felly y castell a fu’n llys i Owain Glyndŵr, a chadarnle olaf Lancaster yn Rhyfeloedd y Rhos, oedd y castell olaf oll i ddal dros y Brenin. Yn 1468 daliodd Lancastriaid Cymreig ef hyd y diwedd; yn 1647 Harlech eto oedd yr olaf i ildio.[[cite:b3i-cadw-harlech,g31-cadw-harlech-roses]]",
-        "## Wedi hynny",
-        "Cododd achos y Brenin eto yng Nghymru y flwyddyn ddilynol. Yn 1648 adnewyddwyd comisiwn Syr John Owen, a chododd Feirionnydd dros y Brenin, gan fwriadu ymuno â Laugharne ym Mhenfro.[[cite:bt4-owen-dwb]] Carcharwyd Rowland Vaughan yng Nghaer yn 1650, ond adenillodd ei stad ac ailgodi ei dŷ yng Nghaer-gai.[[cite:t3d-dwb-rvaughan]]",
-        "Mae Harlech yn dal i sefyll ar ei chraig. Yn 1409, yn 1468 ac yn 1647 daliodd ei hamddiffynwyr allan nes na allent ddal rhagor, ac mae Cadw yn gweld yn ei hanes arwriaeth yn wyneb llu llawer mwy.[[cite:b3i-cadw-harlech]]",
-    ],
-)
 
 # ---------------------------------------------------------------- The siege of Raglan, 1646
 LONG["raglan1646"] = dict(

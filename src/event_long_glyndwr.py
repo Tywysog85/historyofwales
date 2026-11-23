@@ -789,41 +789,6 @@ LONG["Glyndŵr’s rising"] = dict(
     refs=[REVOLT, BRADLEY, OGS, LAND_OF_MY_FATHERS],
 )
 
-LONG["Conwy taken on Good Friday"] = dict(
-    top="g:place-conwy",
-    figs={
-        "towers": fig("Conwy Castle (7989).jpg", "Nilfanion", SA4,
-                      "The towers and walls of Conwy Castle",
-                      "Tyrau a muriau castell Conwy", 4288, 2848),
-    },
-    en=[
-        "On 1 April 1401, while the garrison of Conwy were at church, the brothers Rhys and Gwilym ap Tudur took the castle by stealth for Owain.[[cite:gl-ogs-1401,g19-bradley-conwy]]",
-        "|| Date | Good Friday, 1 April 1401",
-        "|| Led by | Rhys and Gwilym ap Tudur",
-        "|| Held | About three months",
-        "## The carpenters",
-        "Rhys and Gwilym ap Tudur, of the Tudors of Penmynydd in Anglesey, were among the most formidable of Owain’s lieutenants. A man disguised as a carpenter got into the castle and let in Gwilym with some forty men, while Rhys waited in the hills. Castle and town alike were taken.[[cite:g19-bradley-conwy,g19-dwb-ednyfed,g19-coflein-conwy]]",
-        "!! towers",
-        "## Terms won",
-        "One of Edward I’s great castles, built between 1283 and 1287, was now in Welsh hands. Hotspur brought five hundred archers and men-at-arms and siege engines, but the brothers held out. Terms were made at last, most of the defenders were given their lives and a free pardon, and on 24 June Hotspur took control of Conwy.[[cite:g19-coflein-conwy,g19-bradley-conwy,gl-ogs-1401]]",
-        "## The Tudors of Penmynydd",
-        "They were sons of Tudur ap Goronwy of Penmynydd. Their brother Maredudd was the father of Owain Tudur, who would marry a queen of England, and Owain’s grandson would become King Harri VII.[[cite:g19-dwb-ednyfed,g20-bbc-royaldynasty]]",
-    ],
-    cy=[
-        "Ar 1 Ebrill 1401, tra oedd gwarchodlu Conwy yn yr eglwys, cipiodd y brodyr Rhys a Gwilym ap Tudur y castell drwy ddichell dros Owain.[[cite:gl-ogs-1401,g19-bradley-conwy]]",
-        "|| Dyddiad | Dydd Gwener y Groglith, 1 Ebrill 1401",
-        "|| Arweinwyr | Rhys a Gwilym ap Tudur",
-        "|| Daliwyd | Tua thri mis",
-        "## Y seiri",
-        "Roedd Rhys a Gwilym ap Tudur, o Duduriaid Penmynydd ym Môn, ymhlith y mwyaf aruthr o raglawiaid Owain. Aeth gŵr wedi’i wisgo fel saer i mewn i’r castell a gadael Gwilym i mewn gyda rhyw ddeugain o wŷr, tra arhosai Rhys yn y bryniau. Cipiwyd y castell a’r dref fel ei gilydd.[[cite:g19-bradley-conwy,g19-dwb-ednyfed,g19-coflein-conwy]]",
-        "!! towers",
-        "## Ennill telerau",
-        "Roedd un o gestyll mawr Edward I, a godwyd rhwng 1283 a 1287, bellach yn nwylo’r Cymry. Daeth Hotspur â phum cant o saethwyr a gwŷr arfog a pheiriannau gwarchae, ond daliodd y brodyr allan. Gwnaed telerau o’r diwedd, cafodd y rhan fwyaf o’r amddiffynwyr eu bywydau a phardwn rhydd, ac ar 24 Mehefin cymerodd Hotspur afael ar Gonwy.[[cite:g19-coflein-conwy,g19-bradley-conwy,gl-ogs-1401]]",
-        "## Tuduriaid Penmynydd",
-        "Meibion Tudur ap Goronwy o Benmynydd oeddent. Eu brawd Maredudd oedd tad Owain Tudur, a fyddai’n priodi brenhines Lloegr, a byddai ŵyr Owain yn dod yn Frenin Harri VII.[[cite:g19-dwb-ednyfed,g20-bbc-royaldynasty]]",
-    ],
-    refs=[REVOLT, GRIFFITHS_TUDOR, OGS],
-)
 
 LONG["Owain writes to Scotland and Ireland"] = dict(
     top="privy",
@@ -1386,6 +1351,7 @@ LONG["The siege of Harlech"] = dict(
         "## A castle of sieges",
         "Harlech had held out against Madog ap Llywelyn, fed by sea up the Way from the Sea, and it had been Owain Glyndŵr’s court and capital. Its stand in the Wars of the Roses became the one the song remembers.[[cite:g20-cadw-harlech-visit,g05-cadw-harlech,g31-cadw-harlech-roses]]",
         "!! shore",
+        "-> battle-the-long-siege-of-harlech.html | The long siege of Harlech, 1461–1468: the full story",
     ],
     cy=[
         "Yn Rhyfeloedd y Rhosynnau, daliwyd castell Harlech dros Lancaster gan y Cymry, dan arweiniad Dafydd ab Ieuan ab Einion, a daliodd allan am flynyddoedd.[[cite:g31-cadw-harlech-roses,g20-bradley-1404,gl-herbert-dwb]]",
@@ -1400,6 +1366,7 @@ LONG["The siege of Harlech"] = dict(
         "## Castell y gwarchaeau",
         "Roedd Harlech wedi dal allan yn erbyn Madog ap Llywelyn, gan gael bwyd o’r môr i fyny’r Ffordd o’r Môr, a bu’n llys ac yn brifddinas i Owain Glyndŵr. Ei safiad yn Rhyfeloedd y Rhosynnau yw’r un a gofia’r gân.[[cite:g20-cadw-harlech-visit,g05-cadw-harlech,g31-cadw-harlech-roses]]",
         "!! shore",
+        "-> battle-the-long-siege-of-harlech.html | Gwarchae hir Harlech, 1461–1468: yr hanes llawn",
     ],
     refs=[CADW, GLANMOR, JOHN_DAVIES],
 )

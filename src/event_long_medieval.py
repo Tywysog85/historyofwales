@@ -1679,41 +1679,6 @@ LONG["Treaty of Montgomery"] = dict(
     refs=[JBS, LITTERE, TURVEY],
 )
 
-LONG["Treaty of Aberconwy"] = dict(
-    top="g:place-conwy",
-    figs={
-        "edward": fig("Edward I - Westminster Abbey Sedilia.jpg", "Unknown medieval painter", PD,
-                      "A painted king on the sedilia of Westminster Abbey, from the time of Edward I.",
-                      "Brenin wedi’i beintio ar y sedilia yn Abaty Westminster, o oes Edward I.", 1000, 1333),
-    },
-    en=[
-        "From 1273 Llywelyn, angered by mounting wrongs along the border, refused again and again to bow to the new king, Edward I. War came in 1277, and at Aberconwy Llywelyn made peace. He kept his title, but lost most of his lands.[[cite:g07-dwb-llywg]]",
-        "|| When | 10 November 1277",
-        "|| Where | Aberconwy",
-        "|| Kept | The title Prince of Wales and Gwynedd west of the Conwy",
-        "## The harvest of Anglesey",
-        "In the summer of 1277 Edward came on Snowdonia by the coast road from Chester, building strongholds at Flint and Rhuddlan. A fleet from the Cinque Ports burned the harvest of Anglesey, threatening Llywelyn with famine.[[cite:g07-lloyd-1277]]",
-        "!! edward",
-        "## The terms",
-        "Llywelyn kept the title of Prince of Wales, with Gwynedd west of the Conwy and the overlordship of five small lordships around Eryri. His brother Dafydd was given lands of the king in the north-east, and his brother Owain Goch was at last set free and made lord of part of Llŷn.[[cite:g07-dwb-llywg,g07-dwb-dafyddg,g07-dwb-owaingoch]]",
-        "## Peace for a while",
-        "The next year, on 13 October 1278, Llywelyn married Eleanor de Montfort at Worcester, with the king there, and he ruled on in Gwynedd as Prince of Wales.[[cite:g07-dwb-llywg]]",
-    ],
-    cy=[
-        "O 1273 ymlaen gwrthododd Llywelyn, yn ddig am y camweddau cynyddol ar y ffin, dro ar ôl tro ymgrymu i’r brenin newydd, Edward I. Daeth rhyfel yn 1277, ac yn Aberconwy gwnaeth Llywelyn heddwch. Cadwodd ei deitl, ond collodd y rhan fwyaf o’i diroedd.[[cite:g07-dwb-llywg]]",
-        "|| Pryd | 10 Tachwedd 1277",
-        "|| Ble | Aberconwy",
-        "|| Cadw | Y teitl Tywysog Cymru a Gwynedd i’r gorllewin o Gonwy",
-        "## Cynhaeaf Môn",
-        "Yn haf 1277 daeth Edward am Eryri ar hyd ffordd yr arfordir o Gaer, gan godi amddiffynfeydd yn y Fflint a Rhuddlan. Llosgodd llynges o’r Pum Porthladd gynhaeaf Môn, gan fygwth Llywelyn â newyn.[[cite:g07-lloyd-1277]]",
-        "!! edward",
-        "## Yr amodau",
-        "Cadwodd Llywelyn y teitl Tywysog Cymru, gyda Gwynedd i’r gorllewin o Gonwy ac arglwyddiaeth ar bum arglwyddiaeth fechan o amgylch Eryri. Cafodd ei frawd Dafydd diroedd y brenin yn y gogledd-ddwyrain (Clwyd), a rhyddhawyd ei frawd Owain Goch o’r diwedd a’i wneud yn arglwydd ar ran o Lŷn.[[cite:g07-dwb-llywg,g07-dwb-dafyddg,g07-dwb-owaingoch]]",
-        "## Heddwch am ychydig",
-        "Y flwyddyn ganlynol, ar 13 Hydref 1278, priododd Llywelyn Elinor de Montfort yng Nghaerwrangon, a’r brenin yno, a theyrnasodd yn ei flaen yng Ngwynedd fel Tywysog Cymru.[[cite:g07-dwb-llywg]]",
-    ],
-    refs=[JBS, TURVEY, R_R_DAVIES_AGE],
-)
 
 LONG["Llywelyn marries Eleanor"] = dict(
     top="slab",
@@ -1920,45 +1885,6 @@ LONG["The elegy for Llywelyn"] = dict(
     refs=[HUNTER, OXF_VERSE, CLANCY],
 )
 
-LONG["Edward’s ring of iron"] = dict(
-    top="g:place-caernarfon",
-    figs={
-        "beaumaris": fig("Castell Beaumaris Castle, Ynys Mon (Anglesey), Wales 01.jpg", "Llywelyn2000", SA4,
-                         "Beaumaris Castle on Anglesey, the last of the four great castles of the World Heritage Site.",
-                         "Castell Biwmares ym Môn, yr olaf o bedwar castell mawr Safle Treftadaeth y Byd.", 4032, 3024),
-    },
-    en=[
-        "To hold Gwynedd, Edward I raised the castles of Conwy, Caernarfon, Harlech and Beaumaris, with walled towns at Conwy and Caernarfon.[[cite:mc-castles-unesco]]",
-        "|| Begun | 1283",
-        "|| Builder | Master James of St George, Master of the King’s Works in Wales",
-        "|| Today | A World Heritage Site since 1986",
-        "## The cost",
-        "They were the work of James of St George, the king’s chief architect.[[cite:mc-castles-unesco]]",
-        "!! place-harlech",
-        "## Caernarfon and Constantinople",
-        "UNESCO counts them among the finest military buildings of their age in Europe.[[cite:mc-castles-unesco]]",
-        "!! beaumaris",
-        "## The Statute of Rhuddlan",
-        "On 3 March 1284 Edward’s Statute of Wales came into force, laying one system of rule on the land. What remained of Welsh law lasted until the Laws in Wales Act of 1536.[[cite:g07-iwa-constitution]]",
-        "!! place-rhuddlan",
-    ],
-    cy=[
-        "I ddal Gwynedd, cododd Edward I gestyll Conwy, Caernarfon, Harlech a Biwmares, gyda threfi caerog yng Nghonwy a Chaernarfon.[[cite:mc-castles-unesco]]",
-        "|| Dechrau | 1283",
-        "|| Adeiladwr | Meistr James o San Siôr, Meistr Gweithfeydd y Brenin yng Nghymru",
-        "|| Heddiw | Safle Treftadaeth y Byd ers 1986",
-        "## Y gost",
-        "Gwaith James o St George, prif bensaer y brenin, oeddent.[[cite:mc-castles-unesco]]",
-        "!! place-harlech",
-        "## Caernarfon a Chaergystennin",
-        "Mae UNESCO yn eu cyfrif ymhlith adeiladau milwrol gorau eu hoes yn Ewrop.[[cite:mc-castles-unesco]]",
-        "!! beaumaris",
-        "## Statud Rhuddlan",
-        "Ar 3 Mawrth 1284 daeth Statud Cymru Edward i rym, gan osod un drefn lywodraethu ar y wlad. Parhaodd yr hyn a oedd yn weddill o gyfraith Cymru hyd Ddeddf Cyfreithiau yng Nghymru 1536.[[cite:g07-iwa-constitution]]",
-        "!! place-rhuddlan",
-    ],
-    refs=[CADW, R_R_DAVIES_AGE, JOHN_DAVIES],
-)
 
 LONG["Dafydd fights on"] = dict(
     top="g:place-ybere",

@@ -23,6 +23,15 @@ for _g in GROUPS:
             if _err.name != f"place_long_{_g}{_s}":
                 raise
 
+# The big castles, one file per castle (Ifan, 23 November 2026): place_long_castle_<castle>.py, same format
+CASTLES = ("caernarfon", "harlech", "conwy", "dinefwr", "beaumaris", "dolwyddelan", "dolbadarn", "criccieth", "bere", "cardiff", "caerphilly", "pembroke", "chepstow", "kidwelly", "carreg_cennen", "raglan", "rhuddlan", "denbigh", "aberystwyth", "cardigan", "montgomery", "dinas_bran", "monmouth", "flint")
+for _c in CASTLES:
+    try:
+        FILES.append(importlib.import_module("place_long_castle_" + _c))
+    except ModuleNotFoundError as _err:
+        if _err.name != "place_long_castle_" + _c:
+            raise
+
 LONG, CITES = {}, {}
 for _m in FILES:
     for _k, _v in _m.LONG.items():
