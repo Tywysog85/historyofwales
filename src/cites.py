@@ -1129,6 +1129,8 @@ from lawsacts import CITES as _LWAC  # noqa: E402  (Law and union: the Laws in W
 S.update(_LWAC)
 from civilwar import CITES as _CWC  # noqa: E402  (The Civil War in Wales, src/civilwar.py)
 S.update(_CWC)
+from christianity import CITES as _CHRC  # noqa: E402  (the long reads in src/christianity.py and src/patrick.py)
+S.update(_CHRC)
 from peace import CITES as _PEACEC  # noqa: E402  (The voice of Wales for peace, src/peace.py)
 S.update(_PEACEC)
 from sunstones import CITES as _SUNSC  # noqa: E402  (Built to the sun, src/sunstones.py)
@@ -1201,6 +1203,12 @@ from welshtexts import CITES as _WTEXTS  # noqa: E402  (the old Welsh texts, src
 S.update(_WTEXTS)
 from battle_long import CITES as _BTLONG  # noqa: E402  (the full battle pages, src/battle_long_*.py)
 S.update(_BTLONG)
+from celts import CITES as _CELTS  # noqa: E402  (Britons, not Celts, src/celts.py)
+S.update(_CELTS)
+from wilson_blackett import CITES as _WILSONB  # noqa: E402  (Alan Wilson and Baram Blackett, src/wilson_blackett.py)
+S.update(_WILSONB)
+from coelbren import CITES as _COELBREN  # noqa: E402  (Coelbren y Beirdd, src/coelbren.py)
+S.update(_COELBREN)
 
 
 def _proper():

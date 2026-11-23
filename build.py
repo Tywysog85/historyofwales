@@ -2489,8 +2489,8 @@ def story_subjects(x):
 
 
 # Reading time on stories.html: (key, English, Welsh, test on the minutes)
-STORY_LENGTHS = [("short", "Under 10 min", "Llai na 10 munud", lambda m: m < 10),
-                 ("mid", "10 to 15 min", "10 i 15 munud", lambda m: 10 <= m <= 15),
+# Every long read is ten minutes or more (Ifan, 23 November 2026), so the old "Under 10 min" chip is gone.
+STORY_LENGTHS = [("mid", "10 to 15 min", "10 i 15 munud", lambda m: m <= 15),
                  ("long", "Over 15 min", "Dros 15 munud", lambda m: m > 15)]
 
 

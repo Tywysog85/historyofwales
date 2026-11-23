@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Forty long reads grow to ten minutes and more", "Deugain erthygl yn tyfu i ddeng munud a mwy",
+     "Every long read on the site is now at least a ten-minute read, told as one connected story with sources beside the claims. Among them: Caswallon against Caesar, with Caswallon’s own letter from Geoffrey’s History; Arthur; Owain Glyndŵr; the longbow; the castles; the drovers; the Croes Naid; the civil wars in Wales; the copper and silver of the hills; the Blitz and the Welsh regiments of 1944; King Lleurwg, Joseph of Arimathea and Brân; Nest and the Lord Rhys.",
+     "Mae pob erthygl ar y wefan bellach yn ddeng munud o ddarllen o leiaf, wedi’i hadrodd fel un stori gysylltiedig gyda ffynonellau wrth ymyl yr honiadau. Yn eu plith: Caswallon yn erbyn Cesar, gyda llythyr Caswallon ei hun o Hanes Sieffre; Arthur; Owain Glyndŵr; y bwa hir; y cestyll; y porthmyn; y Groes Naid; y rhyfeloedd cartref yng Nghymru; copr ac arian y bryniau; y Blitz a chatrodau Cymru yn 1944; y Brenin Lleurwg, Joseff o Arimathea a Brân; Nest a’r Arglwydd Rhys.",
+     "event-caswallon-against-caesar.html"),
     ("2026-11-23", "Five more Welsh boxing champions, in full", "Pum pencampwr bocsio arall o Gymru, yn llawn",
      "Ten-minute pages for five modern Welsh champions: Colin Jones of Gorseinon, who fought twice for the world title in Nevada in 1983; Steve Robinson of Cardiff, who went from stacking shelves to champion of the world in two days; Robbie Regan of Cefn Fforest, world bantamweight champion in 1996; Enzo Maccarinelli, Swansea’s first world champion; and Nathan Cleverly, twice light-heavyweight champion of the world.",
      "Tudalennau deng munud ar gyfer pum pencampwr modern o Gymru: Colin Jones o Gorseinon, a ymladdodd ddwywaith am deitl y byd yn Nevada yn 1983; Steve Robinson o Gaerdydd, a aeth o lenwi silffoedd i fod yn bencampwr y byd mewn deuddydd; Robbie Regan o Gefn Fforest, pencampwr pwysau bantam y byd yn 1996; Enzo Maccarinelli, pencampwr byd cyntaf Abertawe; a Nathan Cleverly, pencampwr pwysau trwm ysgafn y byd ddwywaith.",
