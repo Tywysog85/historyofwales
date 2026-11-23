@@ -1071,3 +1071,20 @@ EXTRA["Jim Driscoll Portrait.jpg"] = ("George Grantham Bain Collection, Library 
     "Peerless Jim Driscoll of Cardiff, featherweight champion of Britain and Europe",
     "Peerless Jim Driscoll o Gaerdydd, pencampwr pwysau plu Prydain ac Ewrop")
 PAGE["person-jim-driscoll.html"] = "c:Jim Driscoll Portrait.jpg@50% 20%"
+
+# The five boxers of batch 2 (src/person_long_boxers_c.py, _d.py, 23 November 2026); load from Commons until
+# tools/fetch_photos.py keeps a copy on the site
+EXTRA["Cardiff Arms Park (25551339775).jpg"] = ("Jeremy Segrott", "CC BY 2.0", _BY + "2.0",
+    "Cardiff Arms Park, where Steve Robinson defended his world title in 1995",
+    "Parc yr Arfau, lle amddiffynnodd Steve Robinson ei deitl byd yn 1995")
+EXTRA["Enzo Maccarinelli.jpg"] = ("Vintagekits", "CC BY 3.0", _BY + "3.0",
+    "Enzo Maccarinelli, Swansea’s first world champion",
+    "Enzo Maccarinelli, pencampwr byd cyntaf Abertawe")
+EXTRA["Nathan Cleverly 2010.jpg"] = ("Jon Candy", "CC BY-SA 2.0", _BYSA + "2.0",
+    "Nathan Cleverly in 2010, the year he became champion of Europe",
+    "Nathan Cleverly yn 2010, y flwyddyn y daeth yn bencampwr Ewrop")
+PAGE["person-colin-jones.html"] = "c:A4240 Alexandra Road, Gorseinon - geograph.org.uk - 1480632.jpg"
+PAGE["person-steve-robinson.html"] = "c:Cardiff Arms Park (25551339775).jpg"
+PAGE["person-robbie-regan.html"] = "c:Blackwood from the air.jpg"
+PAGE["person-enzo-maccarinelli.html"] = "c:Enzo Maccarinelli.jpg@50% 30%"
+PAGE["person-nathan-cleverly.html"] = "c:Nathan Cleverly 2010.jpg@50% 20%"
