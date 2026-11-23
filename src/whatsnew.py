@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Aberfan, Pont y Borth, Cilmeri and Llangollen told in full", "Aberfan, Pont y Borth, Cilmeri a Llangollen yn llawn",
+     "Ten-minute reads in English and Welsh for more of the places people search for: Aberfan; Porthaethwy and Telford’s bridge over the Menai; Irfon Bridge and Cilmeri, where Llywelyn ap Gruffudd fell in 1282; Llangollen and its International Eisteddfod; Brymbo; and the Book of Taliesin with Cad Goddeu, the Battle of the Trees. The old texts of Maelgwn, Llywelyn Fardd’s song to Cadfan and Bleddyn Fardd now have introductions of their own.",
+     "Deng munud o ddarllen yn Saesneg a Chymraeg i ragor o’r lleoedd y mae pobl yn chwilio amdanynt: Aberfan; Porthaethwy a phont Telford dros y Fenai; Pont Irfon a Chilmeri, lle syrthiodd Llywelyn ap Gruffudd yn 1282; Llangollen a’i Heisteddfod Ryngwladol; Brymbo; a Llyfr Taliesin gyda Chad Goddeu. Mae gan hen destunau Maelgwn, canu Llywelyn Fardd i Gadfan a Bleddyn Fardd gyflwyniadau eu hunain bellach.",
+     "battle-irfon-bridge-cilmeri.html"),
     ("2026-11-23", "Criccieth and Castell y Bere, in full", "Cricieth a Chastell y Bere, yn llawn",
      "Five more ten-minute pages on two castles of the princes: Criccieth on its headland, with Gruffudd ap Llywelyn, son of Llywelyn Fawr, and Sir Hywel of the Axe; and Castell y Bere under Cadair Idris, Llywelyn Fawr’s castle in Meirionnydd, with the siege of 1283.",
      "Pum tudalen deng munud arall ar ddau o gestyll y tywysogion: Cricieth ar ei phentir, gyda Gruffudd ap Llywelyn, mab Llywelyn Fawr, a Syr Hywel y Fwyall; a Chastell y Bere dan Gadair Idris, castell Llywelyn Fawr ym Meirionnydd, gyda gwarchae 1283.",
