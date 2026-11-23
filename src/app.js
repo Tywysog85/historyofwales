@@ -668,7 +668,7 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     el.onclick = function (ev) { var b = ev.target.closest(".chip"); if (!b) return; tlTopic = tlTopic === b.dataset.v ? "" : b.dataset.v; renderTimeline(); };
     chipRowKeep(el, sl);
   }
-  /* phones: the stacked list of ages folds behind one "Choose an age" button, which opens it and names the age chosen,
+  /* the list of ages folds behind one "Choose an age" button, which opens it and names the age chosen,
      so the events start near the top of the page (outside review, 19 Nov 2026) */
   var tlPickOn = false;
   function tlPick(tf) {
@@ -676,12 +676,11 @@ var hcGo = function (u) { return window.hcRoute ? window.hcRoute(u) : u; };  /* 
     var E = tlEra === "all" ? null : ERA[tlEra];
     now.textContent = E ? T(E.en, E.cy) : T("All", "Y cyfan");
     if (tlPickOn) return; tlPickOn = true;
-    var mq = window.matchMedia && matchMedia("(max-width: 600px)");
-    var set = function (open) { b.setAttribute("aria-expanded", open); tf.classList.toggle("tl-folded", !open && !!(mq && mq.matches)); };
-    var fit = function () { b.hidden = !(mq && mq.matches); set(false); };
-    fit(); if (mq && mq.addEventListener) mq.addEventListener("change", fit);
+    /* since 23 Nov 2026 on every screen: the "Jump to an age" bar shows the ages, so the filter folds behind this one button (Ifan) */
+    var set = function (open) { b.setAttribute("aria-expanded", open); tf.classList.toggle("tl-folded", !open); };
+    b.hidden = false; set(false);
     b.addEventListener("click", function () { var open = b.getAttribute("aria-expanded") !== "true"; set(open); if (open) { var c = tf.querySelector('[aria-pressed="true"]') || tf.querySelector(".chip"); if (c) c.focus(); } });
-    tf.addEventListener("click", function (e) { if (mq && mq.matches && e.target.closest(".chip")) { set(false); b.focus({ preventScroll: true }); } });
+    tf.addEventListener("click", function (e) { if (e.target.closest(".chip")) { set(false); b.focus({ preventScroll: true }); } });
   }
   function renderTimeline() {
     var counts = {}; EVENTS.forEach(function (e) { counts[e[E_ERA]] = (counts[e[E_ERA]] || 0) + 1; });
