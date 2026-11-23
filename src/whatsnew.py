@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Cadw’s videos of the castles and princes of Wales", "Fideos Cadw am gestyll a thywysogion Cymru",
+     "Seventy-four videos from Cadw are now on the Videos page: Castles from the Clouds over Caernarfon, Conwy, Beaumaris and Kidwelly, Bryn Celli Ddu and Neath Abbey rebuilt, Gerald of Wales, the Caerleon baths, and short lives of Hywel Dda, Gruffudd ap Llywelyn, the Lord Rhys, Llywelyn ap Gruffudd, Owain Glyndŵr, Gwenllian and Dwynwen, with the Welsh version of each on the Welsh page.",
+     "Mae saith deg pedwar o fideos Cadw bellach ar y dudalen Fideos: Cestyll o’r Cymylau dros Gaernarfon, Conwy, Biwmares a Chydweli, Bryn Celli Ddu ac Abaty Nedd wedi’u hailgodi, Gerallt Gymro, baddonau Caerllion, a bywydau byr Hywel Dda, Gruffudd ap Llywelyn, yr Arglwydd Rhys, Llywelyn ap Gruffudd, Owain Glyndŵr, Gwenllian a Dwynwen, gyda fersiwn Gymraeg pob un ar y dudalen Gymraeg.",
+     "videos.html#UChaSOVV7bgdKCalTUCBOtKg"),
     ("2026-11-23", "What the records tell us: the Newport Rising", "Beth mae’r cofnodion yn ei ddweud: Gwrthryfel Casnewydd",
      "The Newport Rising page now follows the paper trail of 1839: the National Petition and the vote of 235 to 46, the letter from Monmouth Gaol, Samuel Shell coming from Bristol to claim his son George, the ten men buried at St Woolos ‘names unknown’, and a six-year-old boy kissed by George Shell as the march went by.",
      "Mae tudalen Gwrthryfel Casnewydd bellach yn dilyn llwybr papurau 1839: y Ddeiseb Genedlaethol a’r bleidlais o 235 i 46, y llythyr o garchar Trefynwy, Samuel Shell yn dod o Fryste i hawlio’i fab George, y deg dyn a gladdwyd yn Sant Gwynllyw ‘names unknown’, a bachgen chwech oed a gusanwyd gan George Shell wrth i’r orymdaith fynd heibio.",

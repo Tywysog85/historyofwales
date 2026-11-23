@@ -143,6 +143,9 @@ Outside reviews often read the page as plain text, so "54.4%54.4%", "C y m r u" 
 - `tools/searchconsole_stats.py` reads Google Search Console (impressions, clicks, place, searches, pages) with a read-only service-account key kept only on the Mini-PC (`%USERPROFILE%\.secrets\historyofwales-searchconsole.json`). It signs Google's token itself, so no pip installs.
 - From the cloud: `tools/pc_jobs.json` job `search` (PC `_work\jobs\pc-fetch.ps1`) returns `notes/searchconsole-latest.json`. Setup and new keys: `notes/searchconsole.md`.
 
+### Listing a YouTube channel from the cloud, and English/Welsh pairs (Cadw videos, 23 November 2026)
+YouTube now answers from the cloud: `pip install --user yt-dlp`, then `yt-dlp --flat-playlist -J <channel>/videos` gives ids, titles and lengths. Asking for many videos one by one (`-j`) soon hits "Sign in to confirm you're not a bot"; instead take each date from the watch page's `"dateText":{"simpleText":"Feb 19, 2026"}`, one a second. In `src/videos.json` a video can carry `cyId` (its Welsh version, shown on the Welsh page), `tCy` and `lenCy`; `item()` in `videos_page()` writes an `l-en` and an `l-cy` link.
+
 ### Renaming an event, a ground with no place page, and events that link as a set (23 November 2026)
 - Rename an event by replacing its English and Welsh title in every `src/` file (`grep -rl`), rename its keys in `src/listen.json` and `src/source_links.json`, and add 301s for `/en/events/<old>` and `/cy/digwyddiadau/<old>` to `src/static/_redirects` (or keep the old address with `KEEP_SLUG` in `src/eventpages.py`). A title with its year in it is not given "(year)" again in the page title.
 - `VENUE` in `src/eventpages.py`: a ground with no place page (e.g. Cardiff Arms Park) shown under "Where it happened" with the towns and map around it. `SET_OF`: events that all link to each other (Wales's wins over the All Blacks).
@@ -421,3 +424,6 @@ Line numbers are fixed: the archive does not change except for entries added at 
 
 ### Phone-only rows in the Menu, numbers without gaps (23 November 2026)
 To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_one()` in `nav()`, build.py); v6.css hides `.menu-big .m-desk` up to 760 px. The row numbers on phones come from a CSS counter (`counter(mb, decimal-leading-zero)`), so hidden rows leave no gap. Bottom bar (`tabbar` in `nav()`) is now Search, Timeline, Ages (`index.html#chapters`, `AGES_SVG`), Menu.
+
+### Ages bar above the timeline; a swipe row that widened the phone page (23 November 2026)
+`<nav class="tl-ages">` in `src/timeline_section.html`, filled by `renderAgesBar()` in app.js ("Timeline: ages bar") from `ERAS`, so it follows ages12.py. Each tile links to `#era-<id>`; `agesJump()` clears a filter that hides that age, then scrolls; `agesMark()` (called from `setActive`) lights the age you are reading. The coloured strip in the year box (`#dial-bar`) jumps too. CSS in `src/browse.css`. Lesson: a `.vh` (position absolute) span inside an `overflow-x: auto` row escapes the row unless the row is `position: relative`, and on phones that silently zooms the whole page out (check `innerWidth` stays 390 on an iPhone 13).
