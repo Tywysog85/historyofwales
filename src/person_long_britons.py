@@ -1120,7 +1120,7 @@ LONG["bran-fendigaid"] = dict(
         "## Bendigaid",
         "Gwnaeth traddodiad diweddarach yng Nghymru Frân yn dad i Garadog, y brenin a ymladdodd yn erbyn Rhufain, a dal iddo fynd i Rufain yn wystl dros ei fab a dod â ffydd Crist adref i’r Cymry. Mae’r triawd a ddyfynnodd yr Arglwyddes Charlotte Guest yn ei alw’r un a ddaeth gyntaf â ffydd Crist i genedl y Cymry o Rufain, lle bu’n wystl am saith mlynedd dros ei fab Caradog, ac yn dweud i hyn ennill i’w deulu’r anrhydedd o gael ei gyfrif yn un o Dri Llwyth Sanctaidd yr ynys, gyda theuluoedd Cunedda Wledig a Brychan. Dyna pam y’i gelwir yn Fendigaid.[[cite:ro-bran-guest]]",
         "## Gwales heddiw",
-        "Uniaethwyd Gwales â’r ynys a elwir heddiw yn Grassholm, ynys fechan oddi ar arfordir de-orllewin Cymru.[[cite:g01-parker-branwen]] Saif chwe milltir oddi ar arfordir Sir Benfro, ac mae tua 39,000 o barau o huganod yn nythu yno; mae’n eiddo i’r RSPB ers 1947.[[cite:g01-pembs-grassholm]]",
+        "Uniaethwyd Gwales â’r ynys a elwir heddiw yn Grassholm, ynys fechan oddi ar arfordir de-orllewin Cymru (Dyfed).[[cite:g01-parker-branwen]] Saif chwe milltir oddi ar arfordir Sir Benfro, ac mae tua 39,000 o barau o huganod yn nythu yno; mae’n eiddo i’r RSPB ers 1947.[[cite:g01-pembs-grassholm]]",
     ],
     refs=FOUR + [SDAVIES_4B, GUEST, GUIDE],
 )

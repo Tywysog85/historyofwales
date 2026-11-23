@@ -346,7 +346,7 @@ LONG["dafydd-wigley"] = dict(
         "O 1999 hyd 2003 roedd hefyd yn Aelod y Cynulliad Cenedlaethol dros Gaernarfon, ac ym mis Mehefin 2001 gadawodd Dŷ’r Cyffredin.[[cite:g58-bangor-wigley,g58-hansard-wigley]]",
         "## Yr Arglwydd Wigley",
         "Wedi ei enwi’n arglwydd am oes yn 2010, cymerodd ei sedd yn Nhŷ’r Arglwyddi ar 24 Ionawr 2011 fel y Barwn Wigley o Gaernarfon yn Sir Gwynedd. Nid oedd ganddo ddiddordeb yn ei rwysg a’i seremoni, meddai, ond roedd am weithio’n galed yno dros Gymru a thros bobl anabl.[[cite:g58-bangor-wigley,g58-peerage-wigley,g58-dp-wigley-lords]]",
-        "O 2007 hyd 2011 bu’n Llywydd Llyfrgell Genedlaethol Cymru, a chadeiriodd Bartneriaeth Llechi Cymru, a enillodd statws Safle Treftadaeth y Byd i dirwedd lechi gogledd-orllewin Cymru yn 2021. Yn 2023 rhoddodd Prifysgol Bangor ddoethuriaeth iddo am ei gyfraniad i ddiwylliant, iaith a threftadaeth Cymru.[[cite:g58-bangor-wigley]]",
+        "O 2007 hyd 2011 bu’n Llywydd Llyfrgell Genedlaethol Cymru, a chadeiriodd Bartneriaeth Llechi Cymru, a enillodd statws Safle Treftadaeth y Byd i dirwedd lechi gogledd-orllewin Cymru (Gwynedd) yn 2021. Yn 2023 rhoddodd Prifysgol Bangor ddoethuriaeth iddo am ei gyfraniad i ddiwylliant, iaith a threftadaeth Cymru.[[cite:g58-bangor-wigley]]",
     ],
     refs=[ENCYC],
 )

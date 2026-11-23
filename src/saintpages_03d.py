@@ -102,7 +102,7 @@ LONG = {
         refs=[BARING]),
     "arwystl": dict(
         en=[
-            "Arwystl, written Arguistil in the old Welsh of the Book of Llandaff, was a disciple of Saint Dyfrig, who consecrated him bishop. He served beside Dyfrig and Teilo in the south-east of Wales, King Idon gave him the church of Lann Coit, and the Book of Llandaff counts him among the bishops of Llandaf.[[cite:sp-arwystl-lbs,sp-arwystl-llandaf5]]",
+            "Arwystl, written Arguistil in the old Welsh of the Book of Llandaff, was a disciple of Saint Dyfrig, who consecrated him bishop. He served beside Dyfrig and Teilo in the south-east of Wales (Gwent and Morgannwg), King Idon gave him the church of Lann Coit, and the Book of Llandaff counts him among the bishops of Llandaf.[[cite:sp-arwystl-lbs,sp-arwystl-llandaf5]]",
             "|| Teacher | Saint Dyfrig (Dubricius)",
             "|| Companion | Saint Teilo",
             "|| Church | Lann Coit, thought to be Lancaut on the Wye",

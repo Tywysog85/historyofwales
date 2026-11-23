@@ -249,7 +249,7 @@ LONG["maredudd-ab-owain"] = (
   "Priododd Angharad, merch Maredudd, â Llywelyn ap Seisyll, a reolodd Wynedd a Deheubarth mewn cyfnod a gofia’r cronicl fel un o lawnder. Eu mab oedd Gruffudd ap Llywelyn, a ddaeth yn 1055 yr unig frenin erioed i reoli Cymru gyfan. Drwy ei ferch, daeth mawredd Maredudd i lawr i’r mwyaf o’r brenhinoedd."])
 
 PEOPLE = [
- P("cadell-ap-rhodri", "kings", "d. 909", "Cadell ap Rhodri", "Cadell ap Rhodri", "King of Seisyllwg, father of Hywel Dda", "Brenin Seisyllwg, tad Hywel Dda", "Cadell_ap_Rhodri", "rulers",
+ P("cadell-ap-rhodri", "kings", "died 909", "Cadell ap Rhodri", "Cadell ap Rhodri", "King of Seisyllwg, father of Hywel Dda", "Brenin Seisyllwg, tad Hywel Dda", "Cadell_ap_Rhodri", "rulers",
    "Son of Rhodri Mawr and Angharad, who ruled Seisyllwg, the land of Ceredigion and Ystrad Tywi. From him came Hywel Dda, the house of Dinefwr and the Lord Rhys.",
    "Mab Rhodri Mawr ac Angharad, a reolodd Seisyllwg, tir Ceredigion ac Ystrad Tywi. Ohono ef y daeth Hywel Dda, tŷ Dinefwr a’r Arglwydd Rhys.",
    ["Cadell ap Rhodri was a son of Rhodri Mawr and of Angharad, the sister of King Gwgon of Ceredigion. When Gwgon was drowned in 871, his kingdom of Seisyllwg, Ceredigion and Ystrad Tywi, passed through Angharad to her husband’s house, and after Rhodri fell in 878 it was Cadell who ruled it. He was king of Seisyllwg until his death in 909.",
@@ -276,7 +276,7 @@ PEOPLE = [
     "Mae Gerallt Gymro, wrth ysgrifennu dri chan mlynedd yn ddiweddarach, yn adrodd bod Rhodri wedi rhannu Cymru rhwng ei feibion, ac mai’r de oedd cyfran Cadell. Mae Gerallt yn enwi Dinefwr fel sedd frenhinol y de. Boed Cadell ei hun yn cynnal llys ar y graig uwchben afon Tywi neu beidio, tŷ Dinefwr oedd y tŷ a ddaeth ohono, ac roedd ei frenhinoedd a’i dywysogion yn falch o’i alw’n gyndad iddynt.[[cite:gerald-desc-2,gerald-desc-4]]",
     "## Tad Hywel Dda",
     "Mae’r Annales Cambriae yn cofnodi marw Cadell yn 909. Cymerodd ei feibion Hywel a Chlydog ei deyrnas gyda’i gilydd, a phan fu farw Clydog, unodd Hywel Seisyllwg â Dyfed a chreu teyrnas Deheubarth. Daeth Hywel yn Hywel Dda, deddfwr Cymru, a thrwy Hywel rhedodd llinach Cadell ymlaen at Faredudd ab Owain, Rhys ap Tewdwr a’r Arglwydd Rhys.[[cite:ac-wales]]"]),
- P("idwal-foel", "kings", "d. 942", "Idwal Foel", "Idwal Foel", "King of Gwynedd who fell fighting the English", "Brenin Gwynedd a syrthiodd yn ymladd y Saeson", "Idwal_Foel", "rulers",
+ P("idwal-foel", "kings", "died 942", "Idwal Foel", "Idwal Foel", "King of Gwynedd who fell fighting the English", "Brenin Gwynedd a syrthiodd yn ymladd y Saeson", "Idwal_Foel", "rulers",
    "Son of Anarawd and grandson of Rhodri Mawr, king of Gwynedd from 916. He fell fighting the English in 942, and from him came Gruffudd ap Cynan, Owain Gwynedd and the two Llywelyns.",
    "Mab Anarawd ac ŵyr Rhodri Mawr, brenin Gwynedd o 916. Syrthiodd yn ymladd y Saeson yn 942, ac ohono ef y daeth Gruffudd ap Cynan, Owain Gwynedd a’r ddau Lywelyn.",
    ["Idwal Foel, Idwal the Bald, was the son of Anarawd ap Rhodri and the grandson of Rhodri Mawr. He followed his father as king of Gwynedd in 916, and ruled from Aberffraw for twenty-six years, in the age when the kings of Wessex were making themselves kings of all England.",

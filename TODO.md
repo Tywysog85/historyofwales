@@ -2,6 +2,8 @@
 
 Open jobs for History of Wales. Tick a job off by deleting it. Keep this list short and current.
 
+**The whole list of everything still to do, by date, is `notes/master-list.md`** (Ifan, 23 November 2026). Start there.
+
 ## Waiting on the owner
 
 - **Photo check.** The photos of places, people and castles were picked by file name and have not been looked at. Any that are wrong should be swapped. The owner's own photos are welcome.
@@ -22,6 +24,8 @@ Open jobs for History of Wales. Tick a job off by deleting it. Keep this list sh
   - Famous facts dropped for want of a page (Bassey's Banana Boat Song, Burton's Tony, Cale's Hallelujah, Samuel Griffith's High Court and others in the list): put each back as soon as a proper page is found.
   - On Ifan's PC, delete the finished work folder `_work\wikifetch` (`git worktree remove --force _work\wikifetch`, then `git worktree prune`, in `D:\Website\historyofwales.cymru`) with Ifan's OK: his PC blocked it as a delete.
   - The unused `wp()` chip definitions (about 3,250) can be deleted, then run `tools/wikipedia_left.py`.
+
+- **Left for later from the site check of 23 November 2026:** copy the 157 pictures that still load from commons.wikimedia.org (202 pages: saints, the people list, the inscribed stones, some home cards) onto the site with `tools/fetch_photos.py`; split or add "show more" to the longest lists (`/en/people/`, `/en/picture-credits`, `/en/onthisday`); trim the home page's picture weight (about 1 MB without the 3D: smaller thumbnails, fewer at first on phones). Also the Harlech 3D viewer has no Welsh version and no site header (its labels are Ifan's, English only).
 
 ## In progress
 

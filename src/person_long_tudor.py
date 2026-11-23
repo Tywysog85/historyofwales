@@ -70,7 +70,7 @@ CITES["pt-rhys-cy"] = src("Wicipedia", "Wicipedia", "Rhys ap Thomas", "Welsh Wik
 
 LONG["rhys-ap-thomas"] = dict(
     en=[
-        "Sir Rhys ap Thomas of Dinefwr and Carew was the chief Welsh supporter of Henry Tudor, a man of great influence in south-west Wales, said to rule that corner of Wales like a king. In August 1485 he brought the men of the Tywi valley to Henry’s side, he led an army of Welshmen to the battle of Bosworth, and Henry knighted him on the field.[[cite:tu-rhys-dwb,g26-bbc-richardpoem,g06-pcnp-carewhistory]]",
+        "Sir Rhys ap Thomas of Dinefwr and Carew was the chief Welsh supporter of Henry Tudor, a man of great influence in south-west Wales (Dyfed), said to rule that corner of Wales like a king. In August 1485 he brought the men of the Tywi valley to Henry’s side, he led an army of Welshmen to the battle of Bosworth, and Henry knighted him on the field.[[cite:tu-rhys-dwb,g26-bbc-richardpoem,g06-pcnp-carewhistory]]",
         "|| Born | 1449",
         "|| Father | Thomas ap Gruffudd ap Nicolas of Llandeilo",
         "|| Grandfather | Gruffudd ap Nicolas, lord of Dinefwr",

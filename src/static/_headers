@@ -4,6 +4,8 @@
 # Pictures, 3D models and word sounds: kept for 30 days. To replace one, give the new file a new name,
 # or returning visitors may see the old one for up to a month.
 # Fonts never change: kept for a year.
+# Styles and scripts whose every link carries a fingerprint (?v= from _static_fp or _fp in build.py) are kept for a year too
+# (site check, 23 Nov 2026): a change gives a new ?v= address. Only add a file here if EVERY link to it has a fingerprint.
 # Only one rule may set Cache-Control for any file (Cloudflare joins two matching values together).
 
 # Security (fourth audit, 19 Nov 2026): browsers always use https here; other sites may not show these pages inside a frame;
@@ -38,4 +40,22 @@
 /*.mp3
   Cache-Control: public, max-age=2592000, stale-while-revalidate=86400
 /fonts/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+/site.css
+  Cache-Control: public, max-age=31536000, immutable
+/app.js
+  Cache-Control: public, max-age=31536000, immutable
+/site.js
+  Cache-Control: public, max-age=31536000, immutable
+/search.js
+  Cache-Control: public, max-age=31536000, immutable
+/listen.js
+  Cache-Control: public, max-age=31536000, immutable
+/weekly.js
+  Cache-Control: public, max-age=31536000, immutable
+/thennow.js
+  Cache-Control: public, max-age=31536000, immutable
+/stories.js
+  Cache-Control: public, max-age=31536000, immutable
+/play.js
   Cache-Control: public, max-age=31536000, immutable

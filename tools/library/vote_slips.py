@@ -252,6 +252,8 @@ def mend_para(text, scans, mode, E, log, where):
                     cand, votes = forms.most_common(1)[0][0], f"{n} of {len(reads)}"
                     if cand[:1].lower() == core[:1].lower():
                         cand = case_like(cand, core)
+        if cand and FREQ is not None and votes != "by hand" and not freq_ok(core, cand):
+            cand = None
         if cand and norm(cand).replace("-", "") != norm(core).replace("-", ""):
             log_ctx = " ".join(t for _, _, t in flat[max(0, j - 4):j + 5])
             if cand[:1].lower() == core[:1].lower() or votes == "long s":
@@ -261,11 +263,31 @@ def mend_para(text, scans, mode, E, log, where):
     return "\n".join(" ".join(l) for l in new)
 
 
+BOOKWORDS_LOW = collections.Counter()
+FREQ = None   # --freq: a Welsh vote stands only where the book and the library's other Welsh back it (scans that share slips)
+
+
+def freq_ok(core, cand):
+    """The new word is used more often than the old one, or the old one is rare and the change adds no li, ie, accent or '."""
+    def f(w):
+        w = w.lower()
+        return BOOKWORDS_LOW.get(w, 0) + 2 * min(FREQ.get(w, 0), 50)
+    o, n = f(core), f(cand)
+    if n > o and n >= 3:
+        return True
+    added = lambda pat: len(re.findall(pat, cand.lower())) > len(re.findall(pat, core.lower()))
+    return o <= 3 and not any(added(p) for p in (r"li", r"ie", r"[^a-zŵŷ]"))
+
+
 def main(argv):
-    global NU_ONLY
+    global NU_ONLY, FREQ
     dry = "--dry" in argv
     NU_ONLY = "--nu" in argv
-    argv = [a for a in argv if a not in ("--dry", "--nu")]
+    if "--freq" in argv:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import make_tysilio
+        FREQ = make_tysilio.lexicon()
+    argv = [a for a in argv if a not in ("--dry", "--nu", "--freq")]
     words = logf = None
     if "--words" in argv:
         i = argv.index("--words"); words = argv[i + 1]; del argv[i:i + 2]
@@ -280,6 +302,7 @@ def main(argv):
     for c in data["chapters"]:
         for p in c.get(key) or []:
             BOOKWORDS.update(m.group(2) for m in map(CORE.match, p.split()) if m)
+            BOOKWORDS_LOW.update(m.group(2).lower() for m in map(CORE.match, p.split()) if m)
     for c in data["chapters"]:
         paras = c.get(key) or []
         for i, p in enumerate(paras):

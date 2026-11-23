@@ -23,7 +23,7 @@ import re
 # prefix of the old name: (English folder, Welsh folder, the list page that is the folder's own page, or None)
 SECTIONS = {
     "person": ("people", "pobl", "people"),
-    "place": ("places", "lleoedd", None),
+    "place": ("places", "lleoedd", "map"),   # the Places and Kingdoms map is the folder's own page: /en/places/ (Ifan, 23 Nov 2026)
     "event": ("events", "digwyddiadau", None),
     "town": ("towns", "trefi", "towns"),
     "book": ("books", "llyfrau", "books"),
@@ -72,6 +72,7 @@ CY_NAMES = {
     "story-glyndwr-war": "rhyfel-annibyniaeth-glyndwr",
     "story-pennal-letter": "llythyr-pennal",
     "story-voice-for-peace": "llais-dros-heddwch",
+    "story-peace-petition-guide": "canllaw-deiseb-heddwch",
     "story-sun-stones": "meini-ar-haul",
     "story-wales-against-rome": "cymru-yn-erbyn-rhufain",
     "story-first-britons": "y-brythoniaid-cyntaf",
@@ -379,6 +380,9 @@ def redirects(names):
             if name in names:
                 rules += [f"{src} {url_for(name)} 302" for src in (f"/{lang}/{folder}/", f"/{lang}/{folder}") if src != url_for(name)]
     rules += ["/en/ / 302", "/en / 302"]
+    # The Places and Kingdoms map moved from /en/map to /en/places/ (Ifan, 23 Nov 2026)
+    if "map.html" in names:
+        rules += ["/en/map /en/places/ 301"]   # /cy/map comes from the old Welsh name, above
     # Library books taken off the site because they call the Welsh Celts (Ifan, 18 November 2026): their pages go to the
     # library's own page. Never add these books back (EDITORIAL.md, "Britons, not Celts").
     if "library.html" in names:
@@ -395,7 +399,7 @@ REMOVED_BOOKS = ("celtic-folklore", "gomer", "church-of-the-cymry", "hanes-cened
 
 
 # The page a folder without its own page sends people to (redirects() above).
-FOLDER_PAGE = {"place": "sites.html", "event": "timeline.html", "era": "timeline.html", "battle": "battles.html"}
+FOLDER_PAGE = {"event": "timeline.html", "era": "timeline.html", "battle": "battles.html"}
 
 
 def _rule_regex(src):

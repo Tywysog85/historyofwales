@@ -20,6 +20,7 @@
 .tl-ages-row a { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .05rem .55rem; align-items: center; height: 100%; padding: .55rem .7rem; border-radius: 12px; border: 1px solid var(--line); border-top: 3px solid var(--c); background: var(--slate); color: var(--ink); text-decoration: none; transition: background .2s, border-color .2s }
 .tl-ages-row a:hover, .tl-ages-row a:focus-visible { background: color-mix(in srgb, var(--c) 14%, var(--slate)) }
 .tl-ages-row a[aria-current="true"] { background: color-mix(in srgb, var(--c) 22%, var(--slate)); border-color: var(--c) }
+.tl-ages-row a[aria-current="true"] small { color: var(--ink) }  /* the chosen age's dates: full contrast on its tinted card (site check, 23 Nov 2026) */
 .tl-ages-row i { grid-row: span 2; font: 600 .75rem var(--f-mono); font-style: normal; width: 1.6rem; height: 1.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--c); color: #141414 }
 .tl-ages-row b { font-weight: 700; font-size: .9rem; line-height: 1.2 }
 .tl-ages-row small { font: .72rem var(--f-mono); color: var(--muted); letter-spacing: .02em; line-height: 1.3 }
