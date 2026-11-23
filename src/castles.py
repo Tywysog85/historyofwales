@@ -289,7 +289,8 @@ add("Q682601", "norman", "Gilbert de Clare, lord of Glamorgan", "Gilbert de Clar
     ["place-caerffili.html", "person-llywelyn-ap-gruffudd.html"])
 add("Q1035742", "norman", "Robert Fitzhamon, inside a Roman fort", "Robert Fitzhamon, o fewn caer Rufeinig", "c. 1081",
     "In 1158 Ifor Bach, Welsh lord of Senghenydd, climbed its walls by night and carried off the Earl of Gloucester and his family until his rights were restored.",
-    "Yn 1158 dringodd Ifor Bach, arglwydd Cymreig Senghenydd, ei furiau liw nos a chipio Iarll Caerloyw a’i deulu nes i’w hawliau gael eu hadfer.")
+    "Yn 1158 dringodd Ifor Bach, arglwydd Cymreig Senghenydd, ei furiau liw nos a chipio Iarll Caerloyw a’i deulu nes i’w hawliau gael eu hadfer.",
+    ["place-cardiff-castle.html", "person-ifor-bach.html", "battle-cardiff.html", "event-a-fort-at-cardiff.html"])
 add("Q1070187", "norman", "William FitzOsbern", "William FitzOsbern", "1067",
     "Begun within a year of the Norman conquest of England, on a cliff over the Wye. It is the oldest surviving stone castle in Britain.",
     "Fe’i dechreuwyd o fewn blwyddyn i goncwest Normanaidd Lloegr, ar glogwyn uwchben afon Gwy. Dyma’r castell carreg hynaf sy’n sefyll ym Mhrydain.",

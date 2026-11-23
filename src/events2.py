@@ -62,7 +62,7 @@ EVENTS2 = [
   "Mae carreg yng Nghaer-went yn anrhydeddu cadlywydd Rhufeinig ‘trwy ddyfarniad cyngor gwladwriaeth y Silwriaid’: prawf eu bod yn llywodraethu eu tref eu hunain.", 0, "caerwent", "Caerwent"),
  ("roman", 280, 1, 0, "", "A fort at Cardiff", "Caer yng Nghaerdydd",
   "Rome builds a stone fort beside the Taf to guard against raiders from the sea. Cardiff Castle stands on it today.",
-  "Mae Rhufain yn codi caer gerrig ger afon Taf i warchod rhag ysbeilwyr o’r môr. Mae Castell Caerdydd yn sefyll arni heddiw.", 0, "", "Cardiff_Castle"),
+  "Mae Rhufain yn codi caer gerrig ger afon Taf i warchod rhag ysbeilwyr o’r môr. Mae Castell Caerdydd yn sefyll arni heddiw.", 0, "cardiff-castle", "Cardiff_Castle"),
  ("roman", 350, 1, 0, "", "Caer Gybi", "Caer Gybi",
   "A small walled fort is built at Holyhead to watch the Irish Sea. Two centuries later Saint Cybi makes his church inside its walls.",
   "Codir caer fechan â muriau yng Nghaergybi i wylio Môr Iwerddon. Ddwy ganrif yn ddiweddarach mae Sant Cybi yn codi ei eglwys o fewn ei muriau.", 0, "", "Holyhead"),

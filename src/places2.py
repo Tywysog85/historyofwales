@@ -93,6 +93,9 @@ MORE_PLACES = [
  _p("stadiwm", "Principality Stadium", "Stadiwm Principality", "today", 51.478, -3.183, "1999", "senedd", "Millennium_Stadium",
     "The national stadium opened in the heart of Cardiff in 1999. When seventy-four thousand voices sing Hen Wlad Fy Nhadau here, the whole city hears it.",
     "Agorodd y stadiwm cenedlaethol yng nghanol Caerdydd yn 1999. Pan fydd saith deg pedair mil o leisiau’n canu Hen Wlad Fy Nhadau yma, mae’r ddinas gyfan yn clywed."),
+ _p("cardiff-castle", "Cardiff Castle", "Castell Caerdydd", "medieval", 51.4822, -3.1812, "1081", "castle", "Cardiff_Castle",
+    "Two thousand years in one place: Roman forts beside the Taf, the Norman keep that Ifor Bach climbed in 1158, the castle Owain Glyndŵr took in 1404, and the Butes’ Gothic palace, given to the people of Cardiff in 1947.",
+    "Dwy fil o flynyddoedd mewn un lle: caerau Rhufeinig ar lan Taf, y gorthwr Normanaidd a ddringodd Ifor Bach yn 1158, y castell a gipiodd Owain Glyndŵr yn 1404, a phalas Gothig teulu Bute, a roddwyd i bobl Caerdydd yn 1947."),
 ]
 
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)

@@ -682,43 +682,6 @@ LONG["campstone"] = dict(
     ],
 )
 
-LONG["cardiff1404"] = dict(
-    people=["owain-glyndwr"],
-    refs=REFS,
-    en=[
-        "At the height of his power Owain Glyndŵr carried the war into the heart of Glamorgan and took Cardiff, the chief town of the lordship, with its castle. The fall of Cardiff showed that no stronghold of the Norman lords in Wales was beyond his reach.[[cite:b3h-brad-cardiff,b3h-brad-glam,g08-visitcardiff]]",
-        "## Fitz Hamon’s town",
-        "The Romans set up a fort on the site of Cardiff Castle about AD 55–60. The medieval castle was begun in 1081, and in 1091 Robert fitz Hamon began work on the keep.[[cite:g08-visitcardiff]] The great castle mound was thrown up inside the walls of the Roman fort, and a shell keep was soon added on top.[[cite:g08-coflein-cdfcastle]]",
-        "A charter of Robert fitz Hamon speaks of the borough at Cardiff. He kept in his own hands the fertile coast from the Rhymney to the Afan, with the plain of Cibwyr around Cardiff and the lands of Llandaff, Llanilltud and Llancarfan.[[cite:b3h-lloyd-glam]]",
-        "The castle had fallen to Welsh daring before. Gerald of Wales, who called it ‘the noble castle of Caerdyf, situated on the banks of the river Taf’, tells how Ifor Bach, ‘a man of short stature, but of great courage’, scaled its high walls in the dead of night, though a hundred and twenty men-at-arms and a strong watch guarded it, and carried off the earl, the countess and their son into the woods until he had won back all that had been taken from him.[[cite:g08-gerald-cardiff]]",
-        "## Pressing Cardiff",
-        "In September 1403 the king came to Carmarthen with an army and then went home.[[cite:k5-ogs-1403]] His tracks, Bradley wrote, were wiped out behind him like footprints on the sand before the tide. Owain and his Welshmen swept through Glamorgan and were pressing Cardiff while the king was still on his way home.[[cite:b3h-brad-cardiff]]",
-        "In October Cardiff castle was known to be in great peril, and on 26 October the Earl of Devon was ordered to gather men and go to its rescue.[[cite:b3h-wylie-kidwelly]] The Courtenays crossed the Severn sea with a force of Devon men, but they failed. Cardiff, Caerphilly, Newport, Caerleon and Usk all fell into Owain’s hands.[[cite:b3h-brad-cardiff]]",
-        "## The fall of the town",
-        "In June 1404 Owain attacked the castles and towns of the Vale of Glamorgan, Cardiff Castle among them.[[cite:k5-ogs-1404]] A writer of the time, in the manuscripts collected by Iolo Morganwg, says that Owain came to Cardiff, ‘destroyed it and won the castle’, and that the country people gathered round him with one accord.[[cite:b3h-brad-glam]] Cardiff’s own history records that in the fifteenth century the town was destroyed by Owain Glyndŵr’s army.[[cite:g08-visitcardiff]]",
-        "Owain’s army in the south was large: nearly ten thousand men by one account, and thirty thousand at Carmarthen by another. His spearmen were his strength. The Welsh spears were exceptionally long, and the men of Merioneth were famed for their use. They were light troops with steel caps, breastplates and often greaves, and in Wales all ranks fought on foot. Gerald of Wales had called the Welsh a people well-nigh impossible to conquer, desperately attached to liberty. He had seen how quickly they recovered from a setback and how stubbornly they came back to the attack, refusing to accept defeat.[[cite:b3h-brad-cardiff]]",
-        "## The friars of Cardiff",
-        "Cardiff had two houses of friars, the friars minor, or Franciscans, and the friars preachers. Adam of Usk, the chronicler of Owain’s war, remembered both in his will, leaving each money for thirty masses for his soul.[[cite:b3h-usk-will]]",
-        "The Franciscans, Bradley wrote, were without doubt the one order of the clergy that favoured Welsh independence. In 1400 the king had driven the Franciscan friars out of Llanfaes in Anglesey because they were friends of Owain.[[cite:b3h-brad-friars]]",
-    ],
-    cy=[
-        "Ar anterth ei rym cludodd Owain Glyndŵr y rhyfel i galon Morgannwg a chipio Caerdydd, prif dref yr arglwyddiaeth, gyda’i chastell. Dangosodd cwymp Caerdydd nad oedd yr un o gadarnleoedd yr arglwyddi Normanaidd yng Nghymru y tu hwnt i’w gyrraedd.[[cite:b3h-brad-cardiff,b3h-brad-glam,g08-visitcardiff]]",
-        "## Tref fitz Hamon",
-        "Cododd y Rhufeiniaid gaer ar safle Castell Caerdydd tua 55–60 OC. Dechreuwyd y castell canoloesol yn 1081, ac yn 1091 dechreuodd Robert fitz Hamon ar y gorthwr.[[cite:g08-visitcardiff]] Codwyd y mwnt mawr y tu mewn i furiau’r gaer Rufeinig, ac ychwanegwyd gorthwr cragen ar ei ben yn fuan.[[cite:g08-coflein-cdfcastle]]",
-        "Mae siarter gan Robert fitz Hamon yn sôn am y fwrdeistref yng Nghaerdydd. Cadwodd yn ei law ei hun yr arfordir ffrwythlon o Rymni i Afan, gyda gwastad Cibwyr o gwmpas Caerdydd a thiroedd Llandaf, Llanilltud a Llancarfan.[[cite:b3h-lloyd-glam]]",
-        "Roedd y castell wedi syrthio i feiddgarwch Cymreig o’r blaen. Mae Gerallt Gymro, a’i galwodd yn ‘gastell urddasol Caerdydd, ar lannau afon Taf’, yn adrodd sut y dringodd Ifor Bach, ‘gŵr byr o gorff ond o wroldeb mawr’, ei furiau uchel yn nhrymder nos, er bod cant ac ugain o wŷr arfog a gwyliadwriaeth gref yn ei warchod, a chludo’r iarll, yr iarlles a’u mab i’r coed nes iddo ennill yn ôl bopeth a gymerwyd oddi arno.[[cite:g08-gerald-cardiff]]",
-        "## Pwyso ar Gaerdydd",
-        "Ym mis Medi 1403 daeth y brenin i Gaerfyrddin gyda byddin ac yna mynd adref.[[cite:k5-ogs-1403]] Diflannodd ei olion y tu ôl iddo, ysgrifennodd Bradley, fel olion traed ar y tywod o flaen y llanw. Ysgubodd Owain a’i Gymry drwy Forgannwg a phwyso ar Gaerdydd tra oedd y brenin yn dal ar ei ffordd adref.[[cite:b3h-brad-cardiff]]",
-        "Ym mis Hydref gwyddid bod castell Caerdydd mewn perygl mawr, ac ar 26 Hydref gorchmynnwyd Iarll Dyfnaint i gasglu gwŷr a mynd i’w achub.[[cite:b3h-wylie-kidwelly]] Croesodd y Courtenays Fôr Hafren gyda llu o wŷr Dyfnaint, ond methasant. Syrthiodd Caerdydd, Caerffili, Casnewydd, Caerllion a Brynbuga oll i ddwylo Owain.[[cite:b3h-brad-cardiff]]",
-        "## Cwymp y dref",
-        "Ym mis Mehefin 1404 ymosododd Owain ar gestyll a threfi Bro Morgannwg, Castell Caerdydd yn eu plith.[[cite:k5-ogs-1404]] Mae awdur o’r cyfnod, yn y llawysgrifau a gasglodd Iolo Morganwg, yn dweud i Owain ddod i Gaerdydd, ‘a’i dinistrio ac ennill y castell’, ac i werin y wlad ymgasglu o’i gwmpas yn unfryd.[[cite:b3h-brad-glam]] Mae hanes Caerdydd ei hun yn cofnodi i’r dref gael ei dinistrio gan fyddin Owain Glyndŵr yn y bymthegfed ganrif.[[cite:g08-visitcardiff]]",
-        "Roedd byddin Owain yn y de yn fawr: bron i ddeng mil o wŷr yn ôl un hanes, a deng mil ar hugain yng Nghaerfyrddin yn ôl un arall. Ei wŷr gwaywffon oedd ei gryfder. Roedd gwaywffyn y Cymry yn eithriadol o hir, ac roedd gwŷr Meirionnydd yn enwog am eu trin. Milwyr ysgafn oeddent gyda chapiau dur, dwyfronneg ac yn aml goesarfau, ac yng Nghymru ymladdai pob gradd ar droed. Roedd Gerallt Gymro wedi galw’r Cymry yn bobl bron yn amhosibl eu gorchfygu, yn glynu’n angerddol wrth ryddid. Gwelsai mor gyflym yr adferent wedi colled ac mor ddygn y deuent yn ôl i ymosod, gan wrthod derbyn eu trechu.[[cite:b3h-brad-cardiff]]",
-        "## Brodyr Caerdydd",
-        "Roedd gan Gaerdydd ddau dŷ o frodyr, y brodyr llwyd, neu’r Ffransisgiaid, a’r brodyr duon. Cofiodd Adda o Frynbuga, croniclwr rhyfel Owain, y ddau yn ei ewyllys, gan adael arian i bob un at ddeg ar hugain o offerennau dros ei enaid.[[cite:b3h-usk-will]]",
-        "Y Ffransisgiaid, ysgrifennodd Bradley, yn ddiau oedd yr unig urdd o’r clerigwyr a ffafriai annibyniaeth Cymru. Yn 1400 roedd y brenin wedi gyrru’r brodyr Ffransisgaidd o Lanfaes ym Môn am eu bod yn gyfeillion i Owain.[[cite:b3h-brad-friars]]",
-    ],
-)
-
 LONG["craigydorth"] = dict(
     people=["owain-glyndwr", "henry-v"],
     refs=REFS,
