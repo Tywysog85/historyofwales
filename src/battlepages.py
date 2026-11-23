@@ -406,6 +406,14 @@ def _steps(prev_b, next_b):
             + one(prev_b, "is-prev", "← Earlier battle", "← Brwydr gynt") + one(next_b, "is-next", "Later battle →", "Brwydr wedyn →") + "</nav>")
 
 
+_CON = {"of", "the", "y", "yr", "de", "la", "ap", "ab", "an", "am", "ar", "yn", "and", "le", "du", "i", "o"}
+
+
+def _plain(n):
+    """A bare place name ("Mortimer’s Cross"), not an event ("The siege of Coity", "Gwynedd takes Meirionnydd")."""
+    return not n.startswith("The ") and all(w[0].isupper() or w.lower() in _CON or w[0] == "(" for w in re.findall(r"[\w’(]+", n))
+
+
 def battle_page(b, have):
     bi_, section, hero, page = g["bi"], g["section"], g["hero"], g["page"]
     ERA, SITE, EVID, WIN = g["ERA"], g["SITE"], g["EVID"], g["RP"].WIN
@@ -468,15 +476,27 @@ def battle_page(b, have):
     main += section(f'<div class="pager">{pager}</div>')
 
     name = b["en"] if b["dEn"].split(" ·")[0] in b["en"] else f'{b["en"]} ({b["dEn"].split(" ·")[0]})'
-    title = f"{name}: battle · History of Wales"
+    # search titles (titles sweep, 23 Nov 2026): the year alone in brackets, and "battle" only after a bare place name
+    yr = str(b.get("year") or "") or re.sub(r"\s*\(.*?\)", "", b["dEn"].split(" ·")[0])
+    tua = b["dCy"].startswith("tua ") or b["dEn"].startswith("c. ")
+    yEn, yCy = (("c. " if tua and not yr.startswith("c.") else "") + yr), (("tua " if tua else "") + yr.replace("c. ", "").replace(" BC", " CC"))
+    plain = _plain(b["en"])
+    d0 = re.sub(r"\s*\(.*?\)", "", b["dEn"].split(" ·")[0])
+    if re.fullmatch(r"(?:c\. )?\d{3,4}–\d{2,4}", d0):   # a war or siege over years: 1951–1952
+        yEn, yCy = d0, d0.replace("c. ", "tua ")
+    tEn = (b["en"] if yr in b["en"] else f'{b["en"]} ({yEn})') + ("" if re.search(r"(?i)\b(?:battle|siege|war)\b", b["en"]) else ": battle")
+    tCy = (b["cy"] if yr in b["cy"] else f'{b["cy"]} ({yCy})') + (": brwydr" if plain and not b["cy"].startswith(("Gwaith", "Brwydr", "Gwarchae", "Cipio")) else "")
+    title = f"{tEn} · History of Wales"
     desc = f'{b["sEn"]}. {b["tEn"]}'
+    descCy = f'{b["sCy"]}. {b["tCy"]}'
     if long:
         desc = next(a for a in long["en"] if not a.startswith(("## ", "!! ", "> ", "|| ")))
+        descCy = next((a for a in long["cy"] if not a.startswith(("## ", "!! ", "> ", "|| "))), descCy)
     ld = {"@context": "https://schema.org", "@type": "Article", "headline": name, "alternativeHeadline": b["cy"], "description": b["tEn"],
           "inLanguage": ["en", "cy"], "about": {"@type": "Thing", "name": b["en"]}}
     if b["geo"]:
         ld["contentLocation"] = {"@type": "Place", "geo": {"@type": "GeoCoordinates", "latitude": b["geo"][0], "longitude": b["geo"][1]}}
-    return page(h, title, desc, main, era=age, ld=ld, active="reference.html", track=f"battle:{b['id']}")
+    return page(h, title, desc, main, era=age, ld=ld, active="reference.html", track=f"battle:{b['id']}", cy=(f"{tCy} · Hanes Cymru", descCy))
 
 
 def pages(have):

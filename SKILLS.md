@@ -476,3 +476,8 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - Structured data: `_ld_lang()` in src/welshpages.py sets inLanguage en-GB / cy and the Welsh headline and description on Welsh pages.
 - Search: results inside a bigger page carry `w` (that page's name), shown instead of "Page" (search_index in build.py).
 - The top bar's "Search" word shows from 470px (from 420px it pushed the page sideways).
+
+### Google titles and descriptions (23 November 2026)
+- `src/seo.py`: `TITLES`/`DESCS` hand-write an English page's search title and description (by page name, e.g. `town-port-eynon.html`); `TITLES_CY` does the Welsh title. Pick pages from `notes/searchconsole-latest.json` (most impressions, few clicks).
+- `page(..., cy=(Welsh title, Welsh description))` gives the cy/ twin its own; without it the Welsh page takes its h1 and first real paragraph (`_lede_cy` in welshpages.py skips crumbs and picture credits).
+- `SEO.with_role(name, tagline, suffix)` makes people's titles "Name: what they were known for". `tidy_desc` now ends on a whole sentence when one of 90+ characters fits.
