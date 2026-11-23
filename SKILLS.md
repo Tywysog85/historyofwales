@@ -84,6 +84,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Famous old poems, one file per poem (23 November 2026)
+- `src/welshtexts_fp.py` loads `src/famous_poems/fp_<id>.py` (dict `P`: titles, book, Skene number, `guideEn`/`guideCy` with `"!!POEM"` where the poem goes, `welsh`, `english`). Page = /en/texts/<id>.
+- Welsh text: Skene 1868 vol. 2, mended by voting five archive.org OCR scans line by line (fuzzy alignment, pick the reading most scans share; Google scans write w as 6, ( or O). Check lost drop caps by hand (Evans 1908 for Aneirin).
+- Then point the item in `src/welshtexts_poems.py` at `T("<id>")`.
+
 ### Ifan's 3D reconstructions (23 November 2026)
 - Ifan makes them on his PC in `C:\Users\ifan_\Documents\ChatGPT\Interactive 3D Reconstructions\<name>\outputs` (one offline `<id>.html` with the model packed inside, plus `<id>-preview.jpg`). Only add one when he says it is finished.
 - Stage `<id>.html` and `<id>-preview.jpg`, then `python3 tools/add_recon.py "<staged outputs folder>" <id>`: it splits the file into pieces under 20 MB (Cloudflare takes no file over 25 MiB) in `src/static/recon/<id>/`, keeps his code word for word in `app.js`, and makes `poster.webp`.
