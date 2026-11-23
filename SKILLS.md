@@ -188,3 +188,7 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.
+
+### Phone screenshots need a local server (23 Nov 2026)
+- Pages start with `<base href="/">`, so opening `_site/*.html` as `file://` loads no CSS (the page lays out 1,400px wide and every size looks wrong). Always serve `_site` with `python3 -m http.server` and screenshot `http://localhost:<port>/`.
+- Home intro text sizes live at the end of `src/v6.css` (`.hero .sub p.intro`): phones .88rem, computers 1.12rem/1.2rem. Change the size only; the words are Ifan's.
