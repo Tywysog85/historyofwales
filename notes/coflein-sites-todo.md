@@ -6,6 +6,8 @@ Ifan asked (20 Nov 2026): pages for the important historic sites recorded on Cof
 
 **Start:** Monday 23 Nov 2026, 10 AM UK, daily, in the same scheduled task as the Dictionary people. Pace: 4 sites a day while the saints run (23–30 Nov), then 10 a day from 1 Dec, so done about mid-December. Tick each off (`- [x]`) with its page address when it is live.
 
+**Castles (23 Nov):** every castle on this list is now in the castles plan (`/mnt/project-files/castles-plan/castles-plan.md`, its own daily thread), so the daily Coflein run SKIPS castles and takes the other sites in order.
+
 **Rules for every page:** at least a 5-minute read, English and Welsh, a real picture (Wikimedia Commons with credit, or Ifan's own), sources beside claims and a reference list, map pin (lat/lon), on the Map and linked from related pages; EDITORIAL.md rules (Arthur and Brutus traditions treated with respect, no "Celts", "I" voice, evidence labels only early chronicle / archaeology / recorded).
 
 
