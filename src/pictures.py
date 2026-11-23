@@ -1048,3 +1048,10 @@ EXTRA["Simon James at Beaumont Hamel 1.jpg"] = ("Simon T. James", "CC BY-SA 4.0"
 PAGE["person-john-collis.html"] = "c:Archæologia Britannica 6.jpg"
 EXTRA["Archæologia Britannica 6.jpg"] = ("Edward Lhuyd, Archaeologia Britannica, 1707 (National Library of Scotland)", "CC BY-SA 2.5", "https://creativecommons.org/licenses/by-sa/2.5/",
     "The title page of Edward Lhuyd’s Archaeologia Britannica (1707), where the name ‘Celtic’ for the island languages began", "Wynebddalen Archaeologia Britannica Edward Lhuyd (1707), lle dechreuodd yr enw ‘Celtaidd’ ar ieithoedd yr ynysoedd")
+
+# Johnny Owen's statue in Merthyr, for his page (src/person_long_boxers.py, 23 November 2026); loads from Commons until
+# tools/fetch_photos.py keeps a copy on the site
+EXTRA["Johnny Owen statue, Merthyr Tydfil.jpg"] = ("14GTR", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0",
+    "The bronze statue of Johnny Owen by James Done in St Tydfil’s Shopping Centre, Merthyr Tydfil, unveiled in 2002",
+    "Cerflun efydd Johnny Owen gan James Done yng Nghanolfan Siopa Tudful Sant, Merthyr Tudful, a ddadorchuddiwyd yn 2002")
+PAGE["person-johnny-owen.html"] = "c:Johnny Owen statue, Merthyr Tydfil.jpg@50% 20%"

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Joe Calzaghe and Johnny Owen, champions of Wales", "Joe Calzaghe a Johnny Owen, pencampwyr Cymru",
+     "Two full pages on Welsh boxing champions. Joe Calzaghe of Newbridge, trained by his father Enzo, held the world title for more than ten years and retired unbeaten in 46 fights. Johnny Owen of Merthyr Tydfil, the Merthyr Matchstick, became champion of Wales, Britain, the Commonwealth and Europe, and his town remembers him with a bronze statue.",
+     "Dwy dudalen lawn ar bencampwyr bocsio Cymru. Daliodd Joe Calzaghe o Drecelyn, a hyfforddwyd gan ei dad Enzo, deitl y byd am dros ddeng mlynedd ac ymddeol yn ddiguro mewn 46 gornest. Daeth Johnny Owen o Ferthyr Tudful, Matsien Merthyr, yn bencampwr Cymru, Prydain, y Gymanwlad ac Ewrop, ac mae ei dref yn ei gofio â cherflun efydd.",
+     "person-johnny-owen.html"),
     ("2026-11-23", "Find the women behind the peace petition", "Dod o hyd i’r menywod y tu ôl i’r ddeiseb heddwch",
      "The voice of Wales for peace now has a full guide to searching the Welsh Women’s Peace Petition of 1923–24: how to find a grandmother or a whole street among the 390,296 names, how to check a match, what a signature can tell us, and a research record to print.",
      "Mae gan Llais Cymru dros heddwch ganllaw llawn bellach i chwilio Deiseb Heddwch Menywod Cymru 1923–24: sut i ddod o hyd i fam-gu neu stryd gyfan ymhlith y 390,296 o enwau, sut i wirio cyfatebiaeth, beth all llofnod ei ddweud wrthym, a chofnod ymchwil i’w argraffu.",

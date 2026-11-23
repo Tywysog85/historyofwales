@@ -590,17 +590,7 @@ CITES["pxd-jca-sh"] = wp("Sheffield Arena", "Sheffield_Arena",
 CITES["pxd-jca-mg"] = wp("Madison Square Garden", "Madison_Square_Garden",
     "The present Madison Square Garden in New York opened on 11 February 1968, built on the site of the old Pennsylvania Station, above the present Penn Station; it seats 20,789 for boxing; earlier Gardens stood at Madison Square from 1879 to 1890 and from 1890 to 1925, and on Eighth Avenue from 1925 to 1968; the first fight between Muhammad Ali and Joe Frazier, the 'Fight of the Century', was held there.",
     "Agorodd Madison Square Garden presennol Efrog Newydd ar 11 Chwefror 1968, ar safle hen Orsaf Pennsylvania, uwchben Gorsaf Penn heddiw; mae’n dal 20,789 ar gyfer bocsio; safai Gerddi cynharach yn Madison Square o 1879 hyd 1890 ac o 1890 hyd 1925, ac ar Eighth Avenue o 1925 hyd 1968; yno y cynhaliwyd yr ornest gyntaf rhwng Muhammad Ali a Joe Frazier, ‘Gornest y Ganrif’.")
-ADD["joe-calzaghe"] = dict(en=[
-    "## Sheffield, 1997",
-    "He won his world title in Sheffield in 1997, beating Chris Eubank for the vacant WBO super-middleweight crown: he knocked Eubank down in the first round and won on points. He then defended the title 21 times over almost eleven years, the longest reign of any champion in boxing.[[cite:g67-bbc-jcal-vacate,g67-bbcw-jcal-jtj]]",
-    "## The Garden",
-    "After beating Bernard Hopkins in Las Vegas, he crossed to New York and beat Roy Jones Jr. at Madison Square Garden on 8 November 2008. It was his last fight: he retired unbeaten, with 46 wins from 46 fights.[[cite:g67-bbc-jcal-retire]]",
-], cy=[
-    "## Sheffield, 1997",
-    "Enillodd ei deitl byd yn Sheffield yn 1997, gan guro Chris Eubank am goron uwch-ganol wag y WBO: fe loriodd Eubank yn y rownd gyntaf ac ennill ar bwyntiau. Amddiffynnodd y teitl 21 o weithiau wedyn dros bron un mlynedd ar ddeg, teyrnasiad hwyaf unrhyw bencampwr ym myd paffio.[[cite:g67-bbc-jcal-vacate,g67-bbcw-jcal-jtj]]",
-    "## Y Garden",
-    "Ar ôl curo Bernard Hopkins yn Las Vegas, croesodd i Efrog Newydd a churo Roy Jones Jr. yn Madison Square Garden ar 8 Tachwedd 2008. Honno oedd ei ornest olaf: ymddeolodd heb ei guro, gyda 46 buddugoliaeth o 46 gornest.[[cite:g67-bbc-jcal-retire]]",
-])
+# Joe Calzaghe: the full ten-minute page lives in src/person_long_boxers.py (Ifan, 20 November 2026).
 
 # ---- Luke Evans
 CITES["pxd-lev-ab"] = wp("Aberbargoed", "Aberbargoed",
