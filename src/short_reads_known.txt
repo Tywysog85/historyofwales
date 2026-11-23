@@ -5,7 +5,6 @@ battles/aber-tywi
 battles/aberafan-castle-stormed
 battles/aberconwy
 battles/aberffraw-laid-waste
-battles/abergavenny
 battles/abergwili
 battles/aberllech
 battles/abermenai-the-dublin-fleet-driven-out
@@ -70,7 +69,6 @@ battles/doiran
 battles/dolforwyn
 battles/driefontein
 battles/dryslwyn
-battles/dyfed-raided
 battles/dyfed-struck-and-st-davids-burned
 battles/dyrham
 battles/edgecote
@@ -239,7 +237,6 @@ battles/the-usk-raid
 battles/the-vale-of-clwyd-maes-maen-cymro
 battles/the-viking-fleet-in-the-severn
 battles/the-vyrnwy
-battles/tonypandy
 battles/tsingtao
 battles/twt-hill
 battles/tywyn-raided
@@ -250,14 +247,12 @@ battles/winwaed-maes-gai
 battles/wiston-castle-stormed
 battles/y-dalar-hir
 battles/ystrad-peithyll
-books/aneirin
 books/annales
 books/bardd-cwsc
 books/basingwerk
 books/bible
 books/black
 books/boston
-books/brut-brenhinedd
 books/brut-tywysogion
 books/chirk
 books/classbook
@@ -495,7 +490,6 @@ events/schools-for-every-county
 events/senedd-cymru
 events/senghenydd
 events/seren-gomer
-events/silex-scintillans
 events/sion-dafydd-rhyss-grammar
 events/sulien-the-wise
 events/sunday-closing-act
@@ -592,7 +586,6 @@ events/the-ice-retreats
 events/the-kings-mint-at-aberystwyth
 events/the-language-petition
 events/the-last-invasion-of-britain
-events/the-laws-in-wales-acts
 events/the-letters-come-to-epynt
 events/the-life-of-saint-david
 events/the-llanelli-riots
@@ -604,7 +597,6 @@ events/the-mckinley-tariff
 events/the-menai-bridge
 events/the-merthyr-rising
 events/the-message-of-peace-and-goodwill
-events/the-methodist-revival
 events/the-methodists-break-away
 events/the-microphone
 events/the-millennium-stadium
@@ -637,21 +629,18 @@ events/the-ricemarch-psalter
 events/the-royal-charter-storm
 events/the-ryder-cup-in-wales
 events/the-school-of-illtud
-events/the-senedd-building-opens
 events/the-siege-of-harlech
 events/the-silures-defeat-a-legion
 events/the-slate-landscape-world-heritage
 events/the-slate-museum-opens-at-llanberis
 events/the-slate-tax-abolished
 events/the-songs-of-heledd
-events/the-swansea-blitz
 events/the-synod-at-llanddewi-brefi
 events/the-taff-vale-railway
 events/the-tournament-at-carew
 events/the-treachery-of-the-blue-books
 events/the-tripartite-indenture
 events/the-tryweryn-act
-events/the-tywyn-stone
 events/the-university-of-wales
 events/the-victory-at-badon
 events/the-vikings-driven-from-mon
@@ -695,7 +684,6 @@ events/wales-and-france-make-a-treaty
 events/wales-at-the-world-cup
 events/wales-beat-the-all-blacks
 events/wales-in-magna-carta
-events/wales-women-at-the-euros
 events/welsh-in-the-courts
 events/welsh-language-act
 events/welsh-language-act-1993
@@ -706,25 +694,20 @@ events/yale
 events/yes-to-devolution
 kings/brycheiniog
 kings/ceredigion
-kings/deheubarth
-kings/efrog
 kings/elfed
 kings/glywysing
 kings/gwent
 kings/gwy-a-hafren
-kings/meirionnydd
 kings/powys
 kings/rheged
 kings/rhos
 kings/ystrad-clud
-legends/afanc
 legends/arthur
 legends/blodeuwedd
 legends/cadair
 legends/cantre
 legends/culhwch
 legends/dwynwen
-legends/gelert
 legends/gwenffrewi
 legends/lludd
 legends/llynyfan
@@ -987,7 +970,6 @@ people/gwydre
 people/gwyn-alf-williams
 people/gwyn-ap-nudd
 people/gwyn-sant
-people/gwyn-thomas
 people/gwyneth-lewis
 people/gwynllyw
 people/gwynog
@@ -1112,7 +1094,6 @@ people/margaret-price
 people/marged-ferch-ifan
 people/mark-drakeford
 people/mark-hughes
-people/mark-williams-snooker
 people/martin-evans
 people/martyn-lloyd-jones
 people/mary-dillwyn
@@ -1185,7 +1166,6 @@ people/r-williams-parry
 people/rachel-barrett
 people/ralph-steadman
 people/ray-gravell
-people/ray-milland
 people/ray-reardon
 people/raymond-williams
 people/red-lady-of-paviland
@@ -1214,7 +1194,6 @@ people/richard-wilson
 people/richey-edwards
 people/riothamus
 people/roald-dahl
-people/rob-brydon
 people/robert-jones-surgeon
 people/robert-owen
 people/robert-recorde
@@ -1257,7 +1236,6 @@ people/tegau-eurfron
 people/tegid
 people/tegla
 people/teilo
-people/terry-matthews
 people/tewdrig
 people/teyrnog
 people/teyrnon
@@ -1347,7 +1325,6 @@ places/eliseg
 places/enlli
 places/epynt
 places/erddig
-places/ewloe
 places/fishguard
 places/garthcelyn
 places/golden-grove
@@ -1833,7 +1810,6 @@ topics/sport
 topics/women
 towns/aberaeron
 towns/abercynon
-towns/aberdaron
 towns/aberdulais
 towns/aberdyfi
 towns/aberfan
@@ -1906,10 +1882,8 @@ towns/haverfordwest
 towns/hawarden
 towns/hay-on-wye
 towns/hirwaun
-towns/holt
 towns/holyhead
 towns/holywell
-towns/kenfig
 towns/kidwelly
 towns/knighton
 towns/lampeter
@@ -2007,7 +1981,6 @@ towns/rhyl
 towns/rhymney
 towns/ruabon
 towns/ruthin
-towns/saundersfoot
 towns/senghenydd
 towns/shotton
 towns/six-bells
@@ -2024,7 +1997,6 @@ towns/tenby
 towns/tintern
 towns/tongwynlais
 towns/tonypandy
-towns/trawsfynydd
 towns/tredegar
 towns/trefriw
 towns/tregaron
@@ -2043,11 +2015,9 @@ towns/wrexham
 towns/ysbyty-ifan
 towns/ystradgynlais
 trails/arthur
-trails/castles
 trails/coal
 trails/first-peoples
 trails/firsts
-trails/kings
 trails/language
 trails/mabinogi
 trails/poets

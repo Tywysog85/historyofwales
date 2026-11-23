@@ -122,7 +122,7 @@ _JD = "[[cite:f1b-dwb-johndavies]]"
 ADD["town:town-llanfihangel-yng-ngwynfa"] = dict(
     en=[
         "## Llanfihangel of the wind",
-        "The parish takes its name from its church of St Michael, and the words ‘yng Ngwynfa’ from Gwynfa, a district of old Powys. Its people often called it Llanfihangel-y-Gwynt, St Michael’s of the wind, because its high ground was so bare and bleak." + _LV,
+        "Ann’s memorial stands in a parish whose very name tells its story. The parish takes its name from its church of St Michael, and the words ‘yng Ngwynfa’ from Gwynfa, a district of old Powys. Its people often called it Llanfihangel-y-Gwynt, St Michael’s of the wind, because its high ground was so bare and bleak." + _LV,
         "In 1849 it held twelve townships across about 10,000 acres of hill farms, pasture and sheep-walk, with views to the heights of Hirnant and the windings of the Llanwddyn river. Peat cut on the hills was the chief fuel of its homes, fairs were held three times a year, and the old Roman road from Caersws to Chester ran through the parish." + _LV,
         "The church stood on the top of a high hill, a plain old building seventy feet long with about 260 seats. Around it the parish had chapels of the Independents, the Calvinistic Methodists and the Wesleyans, and the chapels kept five Sunday schools." + _LV,
         "## The Vaughans of Llwydiarth",
@@ -142,7 +142,7 @@ ADD["town:town-llanfihangel-yng-ngwynfa"] = dict(
     ],
     cy=[
         "## Llanfihangel-y-Gwynt",
-        "Mae’r plwyf yn cael ei enw o’i eglwys i Sant Mihangel, a’r geiriau ‘yng Ngwynfa’ o Wynfa, ardal ym Mhowys gynt. Byddai ei bobl yn aml yn ei alw’n Llanfihangel-y-Gwynt, am fod ei dir uchel mor llwm ac agored." + _LV,
+        "Saif cofeb Ann mewn plwyf y mae ei enw ei hun yn adrodd ei hanes. Mae’r plwyf yn cael ei enw o’i eglwys i Sant Mihangel, a’r geiriau ‘yng Ngwynfa’ o Wynfa, ardal ym Mhowys gynt. Byddai ei bobl yn aml yn ei alw’n Llanfihangel-y-Gwynt, am fod ei dir uchel mor llwm ac agored." + _LV,
         "Yn 1849 roedd ganddo ddeuddeg trefgordd ar draws tua 10,000 erw o ffermydd mynydd, porfa a defaid-dir, â golygfeydd at uchelderau Hirnant a throeon afon Llanwddyn. Mawn o’r bryniau oedd prif danwydd ei gartrefi, cynhelid ffeiriau dair gwaith y flwyddyn, a rhedai’r hen ffordd Rufeinig o Gaersws i Gaer drwy’r plwyf." + _LV,
         "Safai’r eglwys ar ben bryn uchel, adeilad hen a phlaen saith deg troedfedd o hyd â thua 260 o seddau. O’i chwmpas roedd gan y plwyf gapeli’r Annibynwyr, y Methodistiaid Calfinaidd a’r Wesleaid, a chadwai’r capeli bum ysgol Sul." + _LV,
         "## Teulu Fychan, Llwydiarth",
