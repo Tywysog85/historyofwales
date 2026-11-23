@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Dinefwr and Beaumaris castles, in full", "Cestyll Dinefwr a Biwmares, yn llawn",
+     "Nine more ten-minute pages: Dinefwr, chief court of Deheubarth, with the Lord Rhys, Hywel Dda, the great Welsh victory at Coed Llathen and Cymerau in 1257 and the rising of Rhys ap Maredudd in 1287; and Beaumaris, with Siwan, Lady of Wales, the move from Llanfaes to Newborough in 1295 and the battle of Red Hill in 1648.",
+     "Naw tudalen deng munud arall: Dinefwr, prif lys Deheubarth, gyda’r Arglwydd Rhys, Hywel Dda, buddugoliaeth fawr y Cymry yng Nghoed Llathen a Chymerau yn 1257 a gwrthryfel Rhys ap Maredudd yn 1287; a Biwmares, gyda Siwan, Arglwyddes Cymru, y symud o Lanfaes i Niwbwrch yn 1295 a brwydr y Bryn Coch yn 1648.",
+     "place-dinefwr.html"),
     ("2026-11-23", "Caernarfon, Harlech and Conwy castles, in full", "Cestyll Caernarfon, Harlech a Chonwy, yn llawn",
      "Fifteen ten-minute pages on three great castles: Caernarfon, from Segontium and the court of the princes to Madog ap Llywelyn’s capture of 1294, Glyndŵr’s sieges and the investitures; Harlech, Owain Glyndŵr’s court and parliament, the seven-year siege behind Men of Harlech, the last stand of 1647, and Master James of St George, who designed the castles; and Conwy, from Aberconwy Abbey and the treaty of 1277 to the Tudur brothers’ Good Friday capture of 1401.",
      "Pymtheg tudalen deng munud ar dri chastell mawr: Caernarfon, o Segontium a llys y tywysogion i gipio’r castell gan Fadog ap Llywelyn yn 1294, gwarchaeau Glyndŵr a’r arwisgiadau; Harlech, llys a senedd Owain Glyndŵr, y gwarchae saith mlynedd y tu ôl i Wŷr Harlech, y safiad olaf yn 1647, a Meistr James o St George, a gynlluniodd y cestyll; a Chonwy, o Abaty Aberconwy a chytundeb 1277 i gipio’r castell gan y brodyr Tudur ar Ddydd Gwener y Groglith 1401.",
