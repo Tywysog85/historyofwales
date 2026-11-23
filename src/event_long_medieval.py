@@ -1641,47 +1641,6 @@ LONG["The Book of Aneirin"] = dict(
     refs=[GODODDIN, HUWS, PARRY],
 )
 
-LONG["Treaty of Montgomery"] = dict(
-    top="treaty",
-    figs={
-        "treaty": fig("Cytundeb Trefaldwyn, 25 Medi 1267.jpg", "Royal chancery clerk", PD,
-                      "The earliest surviving copy of the Treaty of Montgomery, in the National Archives.",
-                      "Y copi cynharaf sydd ar glawr o Gytundeb Trefaldwyn, yn yr Archifau Gwladol.", 4045, 4961),
-        "ford": fig("Rhyd Chwima 677427.jpg", "John Davies", SA2,
-                    "Rhyd Chwima, the old ford on the Severn near Montgomery.",
-                    "Rhyd Chwima, yr hen ryd ar afon Hafren ger Trefaldwyn.", 640, 480),
-    },
-    en=[
-        "On 29 September 1267, at Rhyd Chwima, the ford of Montgomery, Llywelyn ap Gruffudd did homage to Henry III as Prince of Wales. The treaty was ‘a remarkable triumph’, recognising his claims in full.[[cite:g07-lloyd-montgomery,g07-dwb-llywg]]",
-        "|| When | 29 September 1267",
-        "|| Who | Henry III and Llywelyn ap Gruffudd",
-        "|| Won | The title Prince of Wales and the homage of the Welsh lords",
-        "## Higher than any since the Normans",
-        "Since the coming of the Normans, wrote J. E. Lloyd, ‘no Welsh prince had attained to such a height of authority and landed influence’.[[cite:g07-lloyd-montgomery]]",
-        "!! treaty",
-        "## Lands from the Dee to Brycheiniog",
-        "Llywelyn held the Middle Country between the Conwy and the Dee, and lands along the southern March ‘from Kerry to Crickhowel’.[[cite:g07-lloyd-montgomery]]",
-        "!! ford",
-        "## The high point",
-        "The Dictionary of Welsh Biography calls Llywelyn “the sponsor of the first experiment in Welsh statehood”.[[cite:g07-dwb-llywg]]",
-    ],
-    cy=[
-        "Ar 29 Medi 1267, yn Rhyd Chwima, rhyd Trefaldwyn, talodd Llywelyn ap Gruffudd wrogaeth i Harri III fel Tywysog Cymru. Roedd y cytundeb yn fuddugoliaeth nodedig, gan gydnabod ei hawliau yn llawn.[[cite:g07-lloyd-montgomery,g07-dwb-llywg]]",
-        "|| Pryd | 29 Medi 1267",
-        "|| Pwy | Harri III a Llywelyn ap Gruffudd",
-        "|| Ennill | Y teitl Tywysog Cymru a gwrogaeth arglwyddi Cymru",
-        "## Uwch na neb er y Normaniaid",
-        "Er dyfodiad y Normaniaid, ysgrifennodd J. E. Lloyd, nid oedd yr un tywysog o Gymro wedi cyrraedd y fath uchder o awdurdod a thiroedd.[[cite:g07-lloyd-montgomery]]",
-        "!! treaty",
-        "## Tiroedd o Ddyfrdwy i Frycheiniog",
-        "Daliai Llywelyn y Berfeddwlad rhwng Conwy a Dyfrdwy, a thiroedd ar hyd y gororau deheuol o Geri i Grucywel.[[cite:g07-lloyd-montgomery]]",
-        "!! ford",
-        "## Yr uchafbwynt",
-        "Yn ôl y Bywgraffiadur, Llywelyn oedd noddwr yr arbrawf cyntaf mewn gwladwriaeth Gymreig.[[cite:g07-dwb-llywg]]",
-    ],
-    refs=[JBS, LITTERE, TURVEY],
-)
-
 
 LONG["Llywelyn marries Eleanor"] = dict(
     top="slab",
