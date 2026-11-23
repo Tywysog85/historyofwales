@@ -19,23 +19,7 @@ CITES["t3a-morgan-brymbo"] = dict(short=("Morgan, Place-Names", "Morgan, Enwau L
     note=("Brym is a corruption of bryn, hill; Bo is taken by some for boda, the kite, said to have made the place a refuge in times of peril, by others for baw, giving Brynbaw, ‘hill of dirt’; it was spelt Brinbaw in 1339, and Brenbowe and Brimbo are found in the same year.",
           "Llygriad o bryn yw Brym; mae rhai’n cymryd Bo am boda, y barcud yn ôl Morgan, y dywedir iddo wneud y lle’n lloches ar adegau o berygl, eraill am baw, gan roi Brynbaw; fe’i sillafwyd Brinbaw yn 1339, a cheir Brenbowe a Brimbo yn yr un flwyddyn."),
     url=MORGAN_URL, lang="en")
-ADD["town-brymbo"] = dict(
-    en=["## The name",
-        "Thomas Morgan, in his book on the place-names of Wales, takes Brym to be bryn, a hill. Some read the Bo as boda, the kite, which was said to have made the hill its refuge in times of danger; others read it as baw, giving Brynbaw. The name was written Brinbaw in 1339, and Brenbowe and Brimbo are found in the same year.[[cite:t3a-morgan-brymbo]]",
-        "## Holt’s charter and Wilkinson’s works",
-        "By a charter of 1410, Samuel Lewis records, Thomas, Earl of Arundel, gave the people of Holt leave to dig coal and turf at Brymbo. By 1841 the township had 1,217 people. Wilkinson’s works stood still for a time while they were the subject of a case in Chancery, but by the 1840s they were worked on a larger scale than ever: a great colliery, iron mines, two blast furnaces and foundries. A branch of the Chester and Shrewsbury railway now carried away the coal and iron, and their sale grew greatly.[[cite:t3a-lewis-brymbo]]",
-        "## Church, chapels and schools",
-        "A church was built at Brymbo in 1841, mostly with the help of the Church Commissioners, and the township had several Nonconformist chapels and Sunday schools in different parts of it. A church school for girls opened in 1841 and one for boys in 1843, both held in cottages. In 1845 a new Chancery scheme for the Wrexham charities gave four-tenths of their income to a proper school at Brymbo and three-tenths to one at Minera, with up to £800 to build schoolhouses and homes for the teachers.[[cite:t3a-lewis-brymbo]]",
-        "## Offa’s Dyke",
-        "Offa’s Dyke runs close to Brymbo Hall. Near there it was levelled to make roads and tramways for the ironworks, and as the workmen cut through the old bank they found a great many horse bones, well preserved, together with roughly made horseshoes.[[cite:t3a-lewis-brymbo]]"],
-    cy=["## Yr enw",
-        "Yn ei lyfr ar enwau lleoedd Cymru, mae Thomas Morgan yn cymryd mai bryn yw Brym. Mae rhai’n darllen y Bo fel boda, y barcud yn ei eiriau ef, y dywedid iddo wneud y bryn yn lloches iddo ar adegau o berygl; mae eraill yn ei ddarllen fel baw, gan roi Brynbaw. Ysgrifennwyd yr enw yn Brinbaw yn 1339, a cheir Brenbowe a Brimbo yn yr un flwyddyn.[[cite:t3a-morgan-brymbo]]",
-        "## Siarter Holt a gweithfeydd Wilkinson",
-        "Trwy siarter yn 1410, medd Samuel Lewis, rhoddodd Thomas, Iarll Arundel, ganiatâd i bobl Holt gloddio glo a thyweirch ym Mrymbo. Erbyn 1841 roedd 1,217 o bobl yn y drefgordd. Bu gweithfeydd Wilkinson yn segur am gyfnod tra oeddent yn destun achos yn y Siawnsri, ond erbyn y 1840au roeddent yn gweithio ar raddfa fwy nag erioed: glofa fawr, mwynfeydd haearn, dwy ffwrnais chwyth a ffowndrïau. Cariai cangen o reilffordd Caer ac Amwythig y glo a’r haearn i ffwrdd bellach, a thyfodd eu gwerthiant yn fawr.[[cite:t3a-lewis-brymbo]]",
-        "## Eglwys, capeli ac ysgolion",
-        "Codwyd eglwys ym Mrymbo yn 1841, gyda chymorth Comisiynwyr yr Eglwys gan mwyaf, ac roedd gan y drefgordd sawl capel Anghydffurfiol ac ysgolion Sul mewn gwahanol rannau ohoni. Agorodd ysgol eglwys i ferched yn 1841 ac un i fechgyn yn 1843, y ddwy mewn bythynnod. Yn 1845 rhoddodd cynllun Siawnsri newydd i elusennau Wrecsam bedair rhan o ddeg o’u hincwm i ysgol iawn ym Mrymbo a thair rhan o ddeg i un yn y Mwynglawdd, gyda hyd at £800 i godi ysgoldai a chartrefi i’r athrawon.[[cite:t3a-lewis-brymbo]]",
-        "## Clawdd Offa",
-        "Mae Clawdd Offa yn rhedeg yn agos at Neuadd Brymbo. Gerllaw fe’i lefelwyd i wneud ffyrdd a thramffyrdd i’r gweithfeydd haearn, ac wrth i’r gweithwyr dorri trwy’r hen glawdd daethant o hyd i nifer fawr o esgyrn ceffylau, mewn cyflwr da, ynghyd â phedolau wedi’u gwneud yn arw.[[cite:t3a-lewis-brymbo]]"])
+# ADD["town-brymbo"] was folded into LONG["town-brymbo"] in src/town_rich_north.py (23 November 2026); the cites stay here.
 
 # ---------------------------------------------------------------- Coedpoeth
 CITES["t3a-morgan-coedpoeth"] = dict(short=("Morgan, Place-Names", "Morgan, Enwau Lleoedd"), t="Coedpoeth (pp. 151–2)", by=MORGAN,

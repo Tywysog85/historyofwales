@@ -247,17 +247,7 @@ ADD["laws"] = dict(en=[
     "Roedd un arall o lawysgrifau Owen, o tua chanol y bedwaredd ganrif ar ddeg, wedi’i hysgrifennu mor gain nes i gatalog Hengwrt ei galw’n Llyfr Teg.[[cite:bk3b-owen-mss]]",
 ])
 
-ADD["taliesin"] = dict(en=[
-    "## A small book, nearly whole",
-    "The Book of Taliesin is a small manuscript that has lost its covers, and with them the start of its first poem, though that poem survives whole in the Red Book of Hergest. It keeps fifty-six poems, most of them complete, and the first words of a fifty-seventh, ‘Darogan Katwal’, thought to be the Prophecy of Cadwaladr. J. Gwenogvryn Evans believed that its scribe also worked on parts of the White Book of Rhydderch.[[cite:g10-mj-taliesin]] Its initials are mostly red and green by turns.[[cite:g19-mj-taliesin-contents]]",
-    "## Songs of every kind",
-    "Beside the great poems are songs of every kind: the Song of the Wind, the Song of Mead and the Song of Ale, In Praise of Tenby, the Chair of Taliesin and the Song of the Great World.[[cite:g19-mj-taliesin-contents]] And at their heart are the songs to Urien of Rheged, ‘Urien of the cultivated plain, the most generous man of baptism’, of whom the poet sings: ‘Joyful the bards of baptism whilst thy life continues.’[[cite:g29-mj-urien-rheged]]",
-], cy=[
-    "## Llyfr bach, bron yn gyfan",
-    "Llawysgrif fach yw Llyfr Taliesin sydd wedi colli ei chloriau, a chyda hwy ddechrau ei cherdd gyntaf, er bod y gerdd honno wedi goroesi’n gyfan yn Llyfr Coch Hergest. Mae’n cadw 56 o gerddi, y rhan fwyaf yn gyflawn, a geiriau cyntaf un arall, ‘Darogan Katwal’, y tybir mai Darogan Cadwaladr yw. Credai J. Gwenogvryn Evans fod ei chopïydd hefyd wedi gweithio ar rannau o Lyfr Gwyn Rhydderch.[[cite:g10-mj-taliesin]] Mae ei phriflythrennau gan mwyaf yn goch a gwyrdd bob yn ail.[[cite:g19-mj-taliesin-contents]]",
-    "## Caneuon o bob math",
-    "Wrth ymyl y cerddi mawr mae caneuon o bob math: Cân y Gwynt, Cân y Medd a Chân y Cwrw, Mawl i Ddinbych-y-pysgod, Cadair Taliesin a Chân y Byd Mawr.[[cite:g19-mj-taliesin-contents]] Ac wrth eu calon mae’r caneuon i Urien Rheged, ‘Urien yr Echwydd, haelaf dyn bedydd’, y cân y bardd amdano: ‘Llawen beirdd bedydd tra fo dy fuchedd.’[[cite:g29-mj-urien-rheged]]",
-])
+# ADD["taliesin"] was folded into PAGES["taliesin"] in src/oldbooks_a.py (23 November 2026); its cites stay.
 
 ADD["annales"] = dict(en=[
     "## Phillimore and the oldest text",
