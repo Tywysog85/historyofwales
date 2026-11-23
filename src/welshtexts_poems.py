@@ -500,7 +500,7 @@ POEMS = [
                 ("The dream of Macsen Wledig", "Breuddwyd Macsen", "mabinogi-macsen"),
                 ("Lludd and Llefelys", "Cyfranc Lludd a Llefelys", "mabinogi-lludd"),
                 ("The four branches of the Mabinogi", "Pedair Cainc y Mabinogi", "mabinogi-pwyll"),
-                ("Geraint son of Erbin", "Geraint fab Erbin", T("geraint-fab-erbin")),
+                ("Geraint son of Erbin", "Geraint fab Erbin", "mabinogi-geraint"),
                 ("Culhwch and Olwen", "Culhwch ac Olwen", "mabinogi-culhwch"),
                 ("Bevis of Hampton", "Ystorya Bown de Hamtwn", T("bown")),
                 ("The physicians of Myddfai", "Meddygon Myddfai", "book-myddfai"),
