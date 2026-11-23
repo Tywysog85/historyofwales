@@ -24,6 +24,7 @@ import welshpages as WP  # noqa: E402
 import routes as ROUTES  # noqa: E402  (page addresses like /en/places/caernarfon: src/routes.py)
 import listen as LSN  # noqa: E402  (long reads read aloud: src/listen.py, src/static/listen.js)
 import cites as CITE  # noqa: E402  (sources beside the claims: [[cite:...]] markers, src/cites.py)
+import linkfix as LF  # noqa: E402  (mends broken links to other websites: src/linkfix.py)
 import booklinks as BL  # noqa: E402  (a checked web page for books in the reading lists, src/booklinks.py)
 import llys as LLYS  # noqa: E402  (Llys Rhosyr in 3D: llys-rhosyr.html, src/llys.py, tools/llys3d.src.js -> src/static/llys3d.js)
 import courts as COURTS  # noqa: E402  (more courts in 3D: court-<id>.html, src/courts.py, tools/court-<id>.src.js)
@@ -6349,6 +6350,7 @@ def main():
         print(f"Repeated ids made unique on {len(DUP_IDS)} page(s): " + ", ".join(sorted(DUP_IDS)[:8]) + (" …" if len(DUP_IDS) > 8 else ""))
     pages = {name: CITE.render(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # sources beside the claims
     pages = {name: PCR.add(text, cy=name.startswith("cy/")) for name, text in pages.items()}  # credits for card pictures (src/piccredits.py)
+    pages = {name: LF.fix(text) if isinstance(text, str) else text for name, text in pages.items()}  # broken outside links mended (src/linkfix.py)
     card_jobs = share_cards(pages) if CARDS_ON else {}   # a share picture for every page, in English and Cymraeg
     sm, marks = SEO.sitemap(BASE_URL, pages)   # every page, with the date it last changed and its pictures
     today = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
