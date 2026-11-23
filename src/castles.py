@@ -154,7 +154,9 @@ add("Q1235495", "welsh", "Llywelyn ap Gruffudd, Prince of Wales", "Llywelyn ap G
     ["person-llywelyn-ap-gruffudd.html"])
 add("Q1377263", "welsh", "Gruffudd ap Gwenwynwyn, prince of Powys Wenwynwyn", "Gruffudd ap Gwenwynwyn, tywysog Powys Wenwynwyn", "c. 1280s",
     "Y Castell Coch at Welshpool, the red castle (not Castell Coch near Cardiff), built by a prince of Powys and lived in ever since: more than 700 years a home, with famous terraced gardens.",
-    "Y Castell Coch yn y Trallwng (nid Castell Coch ger Caerdydd), a godwyd gan un o dywysogion Powys ac y bu pobl yn byw ynddo byth ers hynny: yn gartref ers dros 700 mlynedd, gyda gerddi teras enwog.")
+    "Y Castell Coch yn y Trallwng (nid Castell Coch ger Caerdydd), a godwyd gan un o dywysogion Powys ac y bu pobl yn byw ynddo byth ers hynny: yn gartref ers dros 700 mlynedd, gyda gerddi teras enwog.",
+    ["place-powis.html"])
+
 add("Q3399905", "welsh", "The kings and princes of Powys", "Brenhinoedd a thywysogion Powys", "9th–13th century",
     "Mathrafal was the chief royal court of Powys. A motte and a great earthwork enclosure mark the site by the Banwy.",
     "Mathrafal oedd prif lys brenhinol Powys. Mae mwnt a chlostir gwrthglawdd mawr yn nodi’r safle ger afon Banwy.",
@@ -368,13 +370,19 @@ add("Q3403676", "norman", "Begun by Dafydd ap Gruffudd; finished by Reginald de 
     ["person-owain-glyndwr.html"])
 add("Q5884534", "norman", "John de Warenne, Earl of Surrey", "John de Warenne, Iarll Surrey", "after 1282",
     "A five-sided castle on a sandstone rock by the Dee; its stone was later carried off to build Eaton Hall.",
-    "Castell pum ochr ar graig dywodfaen ger afon Dyfrdwy; cariwyd ei gerrig yn ddiweddarach i godi Eaton Hall.")
+    "Castell pum ochr ar graig dywodfaen ger afon Dyfrdwy; cariwyd ei gerrig yn ddiweddarach i godi Eaton Hall.",
+    ["place-holt-castle.html"])
+
 add("Q3306356", "norman", "Roger Mortimer of Chirk", "Roger Mortimer o’r Waun", "1295",
     "Still lived in after more than 700 years, with famous gates of wrought iron.",
-    "Mae pobl yn byw ynddo o hyd ar ôl dros 700 mlynedd, gyda gatiau haearn gyr enwog.")
+    "Mae pobl yn byw ynddo o hyd ar ôl dros 700 mlynedd, gyda gatiau haearn gyr enwog.",
+    ["place-chirk.html"])
+
 add("Q3404121", "norman", "The Normans; rebuilt by Roger de Clifford", "Y Normaniaid; fe’i hailgodwyd gan Roger de Clifford", "after 1282",
     "Dafydd ap Gruffudd’s attack here on Palm Sunday 1282 opened the last war for Welsh independence under the princes.",
-    "Ymosodiad Dafydd ap Gruffudd yma ar Sul y Blodau 1282 a agorodd y rhyfel olaf dros annibyniaeth Cymru dan y tywysogion.")
+    "Ymosodiad Dafydd ap Gruffudd yma ar Sul y Blodau 1282 a agorodd y rhyfel olaf dros annibyniaeth Cymru dan y tywysogion.",
+    ["battle-hawarden.html"])
+
 add("Q6895734", "norman", "Robert de Montalt", "Robert de Montalt", "c. 1140",
     "Owain Gwynedd took it in 1146, and Llywelyn ab Iorwerth in 1199.",
     "Cipiodd Owain Gwynedd ef yn 1146, a Llywelyn ab Iorwerth yn 1199.",
@@ -454,7 +462,9 @@ add("Q2614444", "norman", "Norman lords of Glamorgan", "Arglwyddi Normanaidd Mor
 
 # ---- tower houses and later castles ----
 add("Q2704850", "later", "William Burges for the Marquess of Bute, on medieval ruins", "William Burges i Ardalydd Bute, ar adfeilion canoloesol", "1875–1891",
-    "A fairytale castle in the beech woods above Taff’s Well.", "Castell tylwyth teg yn y coed ffawydd uwchben Ffynnon Taf.")
+    "A fairytale castle in the beech woods above Taff’s Well.", "Castell tylwyth teg yn y coed ffawydd uwchben Ffynnon Taf.",
+    ["place-castell-coch.html"])
+
 add("Q3402621", "later", "Thomas Hopper for George Hay Dawkins-Pennant", "Thomas Hopper i George Hay Dawkins-Pennant", "1820–1837",
     "A neo-Norman castle built on the wealth of the Penrhyn slate quarry. Inside is a bed carved from slate.",
     "Castell neo-Normanaidd a godwyd ar gyfoeth chwarel lechi’r Penrhyn. Y tu mewn mae gwely wedi’i gerfio o lechen.",

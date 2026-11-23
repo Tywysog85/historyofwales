@@ -82,29 +82,6 @@ GROW["cwmhir"] = dict(en=[
     "Cofir y tywysog sy’n gorffwys yma fel Llywelyn ein Llyw Olaf. Yn 1258 cymerodd y teitl Tywysog Cymru, a thrwy Gytundeb Trefaldwyn yn 1267 cydnabu Harri III ef yn Dywysog Cymru. Wedi iddo gael ei ladd ger yr Irfon ar 11 Rhagfyr 1282, claddwyd ei gorff yma yng Nghwm Hir.[[cite:g05-dwb-llew2,g05-lloyd-1256,g05-cadw-cwmhir]]",
 ])
 
-GROW["powis"] = dict(en=[
-    "## Won back by the Welsh",
-    "The castle at Y Trallwng was fought over early in its life. In 1196 the archbishop of Canterbury came against Gwenwynwyn’s castle here with the barons of England and took it by sending miners to dig beneath it, but before the year was out Gwenwynwyn had won it back. Domen Gastell, a motte and bailey by the flood plain of the town, is first named in that same year, though it may go back to 1111.[[cite:g73-brut-1196,g02-cpat-welshpool]]",
-    "## Hawys Gadarn",
-    "Owen de la Pole’s daughter, Hawys Gadarn, became heiress when her only brother, Gruffydd, died in 1309, and in the same year she was given in marriage, with the barony of Powys, to John Charlton, carrying the old lordship of the princes of Powys into a new family.[[cite:g73-dwb-hawys]]",
-    "## Rooms of the Herberts",
-    "William Herbert, first Baron Powis, held the castle for Charles I in the Civil War, but on 2 October 1644 he had to surrender it to Sir Thomas Myddelton, and it was not given back to the family until the Restoration. A Baroque remaking followed: the grand staircase was put in between 1674 and 1685 under William Winde, and the alcove of the State Bedroom was made soon after the Restoration of oak felled in 1663–4. Later the estate passed to Edward Clive, husband of Henrietta Herbert and eldest son of Clive of India, and through that marriage a great Indian collection came to Powis.[[cite:g73-dwb-herbertpowis,g73-cadw-powis,g73-coflein-powis]]",
-    "## Terraces cut from the rock",
-    "The terraces belong to the Baroque remaking of castle and gardens that began after the Restoration, and William, second Marquess of Powis, who had the castle back in 1722, completed them. The formal Baroque garden is one of only a few in Britain still in their original form. George Charles Herbert, fourth Earl of Powis, left the castle to the National Trust when he died in 1952, though the family keeps the right to live there.[[cite:g73-coflein-powis,g73-cadw-powis]]",
-    "## The town below",
-    "The earliest names of the town, in records of 1253–4, are Capella de Trallu’g and the Latin Pola, and Leland first wrote the name Welshpool about 1530. The princes of Powys may have made the borough as early as the 1240s, a market is recorded here in 1252, and Leland called it the best market in Powysland. Today the little Welshpool and Llanfair Light Railway sets off from Raven Square.[[cite:g02-cpat-welshpool,g02-wllr]]",
-], cy=[
-    "## Adenillwyd gan y Cymry",
-    "Bu ymladd am y castell yn y Trallwng yn gynnar yn ei hanes. Yn 1196 daeth archesgob Caergaint yn erbyn castell Gwenwynwyn yma gyda barwniaid Lloegr a’i gipio drwy anfon mwynwyr i gloddio oddi tano, ond cyn diwedd y flwyddyn roedd Gwenwynwyn wedi’i adennill. Enwir Domen Gastell, mwnt a beili ger gorlifdir y dref, gyntaf yn yr un flwyddyn, er y gall fynd yn ôl i 1111.[[cite:g73-brut-1196,g02-cpat-welshpool]]",
-    "## Hawys Gadarn",
-    "Daeth merch Owen de la Pole, Hawys Gadarn, yn aeres pan fu farw ei hunig frawd, Gruffydd, yn 1309, a’r un flwyddyn fe’i rhoddwyd yn wraig, ynghyd â barwniaeth Powys, i John Charlton, gan ddwyn hen arglwyddiaeth tywysogion Powys i deulu newydd.[[cite:g73-dwb-hawys]]",
-    "## Ystafelloedd yr Herbertiaid",
-    "Daliodd William Herbert, barwn cyntaf Powis, y castell dros Siarl I yn y Rhyfel Cartref, ond ar 2 Hydref 1644 bu’n rhaid iddo ei ildio i Syr Thomas Myddelton, ac ni roddwyd ef yn ôl i’r teulu tan yr Adferiad. Dilynodd ailwampio Baróc: gosodwyd y grisiau mawr rhwng 1674 a 1685 dan William Winde, a gwnaed cilfach yr Ystafell Wely Wladol yn fuan wedi’r Adferiad o dderw a gwympwyd yn 1663–4. Yn ddiweddarach aeth yr ystad i Edward Clive, gŵr Henrietta Herbert a mab hynaf Clive o India, a thrwy’r briodas honno daeth casgliad Indiaidd mawr i Bowis.[[cite:g73-dwb-herbertpowis,g73-cadw-powis,g73-coflein-powis]]",
-    "## Terasau wedi’u torri o’r graig",
-    "Mae’r terasau’n perthyn i’r ailwampio Baróc ar y castell a’r gerddi a ddechreuodd wedi’r Adferiad, a gorffennodd William, ail Ardalydd Powis, a gafodd y castell yn ôl yn 1722, hwy. Mae’r ardd Faróc ffurfiol yn un o’r ychydig ym Mhrydain sydd yn eu ffurf wreiddiol o hyd. Gadawodd George Charles Herbert, pedwerydd Iarll Powis, y castell i’r Ymddiriedolaeth Genedlaethol pan fu farw yn 1952, er bod y teulu’n cadw’r hawl i fyw yno.[[cite:g73-coflein-powis,g73-cadw-powis]]",
-    "## Y dref islaw",
-    "Yr enwau cynharaf ar y dref, mewn cofnodion o 1253–4, yw Capella de Trallu’g a’r Lladin Pola, ac ysgrifennodd Leland yr enw Welshpool gyntaf tua 1530. Efallai i dywysogion Powys wneud y fwrdeistref mor gynnar â’r 1240au, cofnodir marchnad yma yn 1252, a galwodd Leland hi’r farchnad orau ym Mhowys. Heddiw mae Rheilffordd Ysgafn fach y Trallwng a Llanfair yn cychwyn o Raven Square.[[cite:g02-cpat-welshpool,g02-wllr]]",
-])
 
 
 GROW["vallecrucis"] = dict(en=[
@@ -251,20 +228,3 @@ GROW["cymer"] = dict(en=[
     "Mae’r hen reilffordd ar hyd glan ddeheuol yr aber bellach yn Llwybr Mawddach, 9.5 milltir o lwybr i gerddwyr a beicwyr o Ddolgellau i’r Bermo, sy’n gorffen dros y bont reilffordd ar draws ceg yr aber.[[cite:g73-mawddachtrail]]",
 ])
 
-# Five-minute read for Powis Castle (Ifan, 19 November 2026: Google quotes this page)
-GROW["powis"]["en"] += [
-    "## Owain Cyfeiliog, prince and poet",
-    "The princes who held this ridge were poets and patrons as well as soldiers. Owain Cyfeiliog, lord of Cyfeiliog from 1149 and later of southern Powys, stood with Owain Gwynedd against Henry II in 1165, and Gerald of Wales named him among the three princes of Wales famed for justice, wisdom and moderation.[[cite:dwb-owain-cyfeiliog]] He was a fine poet too. The Red Book of Hergest heads his great poem ‘Hirlas owein. Owein kyveiliawc ehun ae cant’, ‘the Hirlas of Owain; Owain Cyfeiliog himself sang it’, and each verse begins ‘Dywallaw di’r corn’, pour the horn, as the prince calls for the long blue drinking horn to be carried to his warriors one by one.[[cite:g83-evans-hirlas]]",
-    "## Strata Marcella",
-    "In 1170 Owain founded the Cistercian abbey of Strata Marcella, Ystrad Marchell, near Y Trallwng. About 1195 he handed his lands to his son and retired to the abbey, and he died there in 1197.[[cite:dwb-owain-cyfeiliog]] His son Gwenwynwyn was a generous friend to the monks, and the National Library of Wales still keeps his charters to the abbey, from 1185 to 1207.[[cite:pm-gwenwynwyn-dwb]] Three hundred years later the abbey was still a home of Welsh poetry: twenty-three poems survive to its abbot Dafydd ab Owain, by at least fourteen poets.[[cite:fin3-gutorglyn-dafydd]]",
-    "## Powys Wenwynwyn",
-    "Gwenwynwyn followed his father in 1195, and when he won Arwystli in 1197 almost all the land between the Tanat and the Severn, reaching into the valleys of the Dyfi and the upper Wye, came under his rule. From then on it was called Powys Wenwynwyn, broadly the old county of Montgomery, while the north became Powys Fadog, after Madog ap Gruffudd Maelor. In his early years Gwenwynwyn made the boldest bid for the leadership of Wales ever made by a prince of the royal house of Powys, and his name is still written across the map of mid Wales.[[cite:pm-gwenwynwyn-dwb]]",
-]
-GROW["powis"]["cy"] += [
-    "## Owain Cyfeiliog, tywysog a bardd",
-    "Roedd y tywysogion a ddaliai’r grib hon yn feirdd a noddwyr yn ogystal â milwyr. Safodd Owain Cyfeiliog, arglwydd Cyfeiliog o 1149 ac wedyn de Powys, gydag Owain Gwynedd yn erbyn Harri II yn 1165, ac enwodd Gerallt Gymro ef ymhlith tri thywysog Cymru a oedd yn enwog am gyfiawnder, doethineb a chymedroldeb.[[cite:dwb-owain-cyfeiliog]] Roedd yn fardd gwych hefyd. Mae Llyfr Coch Hergest yn rhoi’r pennawd ‘Hirlas owein. Owein kyveiliawc ehun ae cant’ i’w gerdd fawr, ac mae pob pennill yn dechrau ‘Dywallaw di’r corn’, wrth i’r tywysog alw am gario’r corn yfed hirlas at ei ryfelwyr bob yn un.[[cite:g83-evans-hirlas]]",
-    "## Ystrad Marchell",
-    "Yn 1170 sefydlodd Owain abaty Sistersaidd Ystrad Marchell, ger y Trallwng. Tua 1195 trosglwyddodd ei diroedd i’w fab ac ymneilltuo i’r abaty, a bu farw yno yn 1197.[[cite:dwb-owain-cyfeiliog]] Bu ei fab Gwenwynwyn yn gyfaill hael i’r mynaich, ac mae Llyfrgell Genedlaethol Cymru yn dal i gadw ei siarteri i’r abaty, o 1185 hyd 1207.[[cite:pm-gwenwynwyn-dwb]] Dri chan mlynedd yn ddiweddarach roedd yr abaty’n gartref i farddoniaeth Gymraeg o hyd: mae tair cerdd ar hugain wedi goroesi i’w abad Dafydd ab Owain, gan o leiaf bedwar bardd ar ddeg.[[cite:fin3-gutorglyn-dafydd]]",
-    "## Powys Wenwynwyn",
-    "Dilynodd Gwenwynwyn ei dad yn 1195, a phan enillodd Arwystli yn 1197 daeth bron yr holl dir rhwng Tanat a Hafren, gan ymestyn i ddyffrynnoedd Dyfi a Gwy uchaf, dan ei awdurdod. O hynny ymlaen fe’i gelwid yn Bowys Wenwynwyn, yn fras hen sir Drefaldwyn, a daeth y gogledd yn Bowys Fadog, ar ôl Madog ap Gruffudd Maelor. Yn ei flynyddoedd cynnar gwnaeth Gwenwynwyn y cais mwyaf beiddgar am arweinyddiaeth Cymru a wnaed erioed gan dywysog o dŷ brenhinol Powys, ac mae ei enw wedi’i ysgrifennu ar draws map canolbarth Cymru o hyd.[[cite:pm-gwenwynwyn-dwb]]",
-]
