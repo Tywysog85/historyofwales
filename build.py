@@ -5398,16 +5398,13 @@ AGES_HTML = "".join(
     f'<div class="txt"><span class="span">{bi(x["spanEn"], x["spanCy"])}</span><h3>{bi(x["en"], x["cy"])}</h3><span class="q">{bi(*ERA_Q[x["id"]])}</span><p>{bi(x["blurbEn"], x["blurbCy"])}</p></div></a>'
     for i, x in enumerate(D.ERAS))
 # The scrolling words band under the hero (Ifan, 14 Nov 2026). Each word is a link to its page and is painted with a picture
-# (src/static/mq/<key>.webp, made by tools/make_marquee_pictures.py). The top row drifts one way; the row under it drifts the
-# other way with other words (MARQ2), smaller and gold. Between the words fly a little red dragon and a daffodil,
+# (src/static/mq/<key>.webp, made by tools/make_marquee_pictures.py). It drifts by itself (the gold second row was taken out,
+# Ifan 21 Nov 2026). Between the words fly a little red dragon and a daffodil,
 # turn and turn about, so keep an even number of words or two dragons meet where the band loops.
-MARQ = [("Castles", "Cestyll", "story-castles.html", "castles"), ("Kings", "Brenhinoedd", "kings.html", "kings"),
-        ("Poets", "Beirdd", "trail-poets.html", "poets"), ("Saints", "Seintiau", "saints.html", "saints"),
-        ("Princes", "Tywysogion", "era-medieval.html", "princes"), ("Dragons", "Dreigiau", "legend-dragons.html", "dragons"),
-        ("Coal", "Glo", "story-coal.html", "coal"), ("Slate", "Llechi", "place-dinorwig.html", "slate"),
-        ("Song", "Cân", "trail-song.html", "song"), ("Language", "Iaith", "story-language.html", "language"),
-        ("Rebels", "Gwrthryfelwyr", "story-protest.html", "rebels"),
-        ("Legends", "Chwedlau", "legends.html", "legends")]
+# Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the six headings of the Menu, each painted with one of the pictures.
+MARQ = [("People and history", "Pobl a hanes", "people.html", "people"), ("Places and maps", "Lleoedd a mapiau", "maps.html", "places"),
+        ("Books and sources", "Llyfrau a ffynonellau", "library.html", "books"), ("Family and language", "Teulu ac iaith", "family-history.html", "family"),
+        ("Play and learning", "Chwarae a dysgu", "play.html", "play"), ("Media and site", "Cyfryngau a’r wefan", "videos.html", "media")]
 assert len(MARQ) % 2 == 0, "the words band needs an even number of words (dragon, daffodil, dragon...)"
 _MQ_DAFF = ('<svg class="mq-daff" viewBox="0 0 32 32"><path d="M15 31c.6-6 .8-10 1-14" stroke="#4f9a4a" stroke-width="2" fill="none" stroke-linecap="round"/>'
             '<path d="M16 26c-3-1-6-3-7-6 3 0 6 2 7 5" fill="#4f9a4a"/>'
@@ -5420,22 +5417,9 @@ def _mq_sep(i):
     return f'<i aria-hidden="true">{_MQ_DRAGON if i % 2 == 0 else _MQ_DAFF}</i>'
 
 
-# The gold row under it: more ways in, in the page's own language (English on English pages, Welsh on Welsh pages; Ifan,
-# 17 Nov 2026). It used to show the top row's words in the other language; these are different words so nothing repeats.
-MARQ2 = [("3D tours", "Teithiau 3D", "courts.html"), ("Long reads", "Erthyglau", "stories.html"),
-         ("Battles", "Brwydrau", "battles.html"), ("Laws", "Cyfreithiau", "laws.html"),
-         ("Druids", "Derwyddon", "story-druids.html"), ("Mabinogi", "Mabinogi", "mabinogion.html"),
-         ("Manuscripts", "Llawysgrifau", "manuscripts.html"), ("Symbols", "Symbolau", "symbols.html"),
-         ("Towns", "Trefi", "towns.html"), ("Maps", "Mapiau", "maps.html"), ("Books", "Llyfrau", "books-and-authors.html"),
-         ("Family history", "Hanes teulu", "family-history.html"), ("Quizzes", "Cwisiau", "quiz.html")]
-assert not {a for a, *_ in MARQ2} & {a for a, *_ in MARQ}, "the two rows of the words band must not repeat a word"
-
-
 # two copies of the top row so it can loop for ever; the second copy is hidden from screen readers and the Tab key.
-# The gold row is hidden from screen readers and the Tab key (its pages are all in the menu and on the section pages).
 MARQUEE = "".join(f'<a class="mq-{k}" href="{u}" draggable="false">{bi(a, b)}</a>{_mq_sep(i)}' for i, (a, b, u, k) in enumerate(MARQ)) + \
     "".join(f'<a class="mq-{k}" href="{u}" draggable="false" tabindex="-1" aria-hidden="true">{bi(a, b)}</a>{_mq_sep(i)}' for i, (a, b, u, k) in enumerate(MARQ))
-MARQUEE2 = "".join(f'<a href="{u}" draggable="false" tabindex="-1">{bi(a, b)}</a><i></i>' for a, b, u in MARQ2) * 4
 
 
 # The "History of Wales" / "Hanes Cymru" line above the big Cymru was removed at Ifan's request (14 Nov 2026); the logo and the
@@ -5444,7 +5428,7 @@ HERO_NAME = ""
 
 
 def fill(fragment, active="", skip="#main", home=False):
-    return (fragment.replace("__NAV__", nav(active, skip, home)).replace("__SEARCHFIELD__", search_field()).replace("__HERONAME__", HERO_NAME).replace("__FOOTER__", footer()).replace("__AGES__", AGES_HTML).replace("__MARQUEE__", MARQUEE).replace("__MARQUEE2__", MARQUEE2)
+    return (fragment.replace("__NAV__", nav(active, skip, home)).replace("__SEARCHFIELD__", search_field()).replace("__HERONAME__", HERO_NAME).replace("__FOOTER__", footer()).replace("__AGES__", AGES_HTML).replace("__MARQUEE__", MARQUEE)
             .replace("__STORIES__", "".join(story_card(x, k == 0) for k, x in enumerate(home_stories())))
             .replace("__NSTORIES__", str(len(F.STORIES))).replace("__NPEOPLE__", str(len(D.PEOPLE))).replace("__NPLACES__", str(len(D.PLACES)))
             .replace("__NCASTLES_FMT__", f"{N_CASTLES:,}").replace("__NCASTLES__", str(N_CASTLES))
