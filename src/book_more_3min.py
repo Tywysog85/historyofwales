@@ -615,19 +615,3 @@ ADD["gwyn-hergest"] = dict(en=[
     "## Yn y gyfraith brintiedig",
     "Ni chollwyd ei gyfraith yn llwyr chwaith. Argraffodd Aneurin Owen ddarnau o Lyfr Gwyn Hergest, wedi’u marcio’n D, yn ei argraffiad mawr o gyfreithiau Cymru.[[cite:bk3-owen-laws]]",
 ])
-
-ADD["juvencus"] = dict(en=[
-    "## The first written Welsh",
-    "Daniel Huws set the Juvencus in its place in the story of written Welsh. The earliest Welsh in any manuscript is probably the notes in the margins of the Lichfield Gospels, of about 800. The earliest Welsh poetry in manuscript is here, in the two series of englynion added in the late ninth or early tenth century, and for over three hundred years after them, he wrote, the manuscripts have nothing more substantial to offer.[[cite:bk3-huws-five]]",
-    "## Ifor Williams and the saga englynion",
-    "Sir Ifor Williams, who interpreted the Juvencus englynion, believed that the old saga englynion, like those of Llywarch Hen, are what remain of stories told partly in verse and partly in prose and kept alive by memory. He set out the idea in his John Rhŷs Memorial Lecture to the British Academy in 1933.[[cite:bk3-ifor-dwb]]",
-    "## Learning in the monasteries",
-    "For J. E. Lloyd, books like this showed that learning did not die in the monasteries of Wales. Their Welsh notes on Juvencus, Ovid and Martianus Capella prove that the monks’ studies ranged far beyond the Scriptures.[[cite:bk3-lloyd-glosses]]",
-], cy=[
-    "## Y Gymraeg ysgrifenedig gyntaf",
-    "Gosododd Daniel Huws y Juvencus yn ei le yn hanes y Gymraeg ysgrifenedig. Y Gymraeg gynharaf mewn unrhyw lawysgrif, mae’n debyg, yw’r nodiadau ar ymylon Efengylau Caerlwytgoed, o tua 800. Mae’r farddoniaeth Gymraeg gynharaf mewn llawysgrif yma, yn y ddwy gyfres o englynion a ychwanegwyd ar ddiwedd y nawfed ganrif neu ddechrau’r ddegfed, ac am dros dri chan mlynedd ar eu hôl, meddai, nid oes gan y llawysgrifau ddim mwy sylweddol i’w gynnig.[[cite:bk3-huws-five]]",
-    "## Ifor Williams ac englynion y sagâu",
-    "Credai Syr Ifor Williams, a ddehonglodd englynion y Juvencus, mai’r hyn sy’n weddill o storïau a adroddid rhan ar gân a rhan ar ryddiaith, ac a gadwyd yn fyw ar y cof, yw hen englynion y sagâu, fel rhai Llywarch Hen. Cyflwynodd y syniad yn ei Ddarlith Goffa John Rhŷs i’r Academi Brydeinig yn 1933.[[cite:bk3-ifor-dwb]]",
-    "## Dysg yn y mynachlogydd",
-    "I J. E. Lloyd, dangosai llyfrau fel hwn na bu farw dysg ym mynachlogydd Cymru. Mae eu nodiadau Cymraeg ar Juvencus, Ofydd a Martianus Capella yn profi bod astudiaethau’r mynaich yn crwydro ymhell y tu hwnt i’r Ysgrythur.[[cite:bk3-lloyd-glosses]]",
-])
