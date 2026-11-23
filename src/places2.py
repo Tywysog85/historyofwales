@@ -96,6 +96,9 @@ MORE_PLACES = [
  _p("cardiff-castle", "Cardiff Castle", "Castell Caerdydd", "medieval", 51.4822, -3.1812, "1081", "castle", "Cardiff_Castle",
     "Two thousand years in one place: Roman forts beside the Taf, the Norman keep that Ifor Bach climbed in 1158, the castle Owain Glyndŵr took in 1404, and the Butes’ Gothic palace, given to the people of Cardiff in 1947.",
     "Dwy fil o flynyddoedd mewn un lle: caerau Rhufeinig ar lan Taf, y gorthwr Normanaidd a ddringodd Ifor Bach yn 1158, y castell a gipiodd Owain Glyndŵr yn 1404, a phalas Gothig teulu Bute, a roddwyd i bobl Caerdydd yn 1947."),
+ _p("denbigh-castle", "Denbigh Castle", "Castell Dinbych", "medieval", 53.1797, -3.4207, "1282", "castle", "Denbigh_Castle",
+    "On its rock above the Vale of Clwyd: the court of Dafydd ap Gruffudd, where the war of 1282 began, Henry de Lacy’s castle with its great triple-towered gatehouse, taken by Madog ap Llywelyn in 1294, and held for the king until October 1646.",
+    "Ar ei graig uwch Dyffryn Clwyd: llys Dafydd ap Gruffudd, lle dechreuodd rhyfel 1282, castell Henry de Lacy gyda’i borthdy mawr tri thŵr, a gipiwyd gan Fadog ap Llywelyn yn 1294, ac a ddaliwyd dros y brenin hyd Hydref 1646."),
 ]
 
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)
