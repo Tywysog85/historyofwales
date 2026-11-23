@@ -655,7 +655,7 @@ def pages():
     form = (f'<form class="vp-form" id="vp-form" autocomplete="off"><div class="vp-from"><label for="vp-q">{bi("Where will you start?", "O ble byddwch chi’n cychwyn?")}</label>'
             f'<div class="vp-in"><input id="vp-q" name="from" list="vp-list" type="text" required placeholder="A town, or a historic place" data-ph-cy="Tref, neu le hanesyddol" data-ph-en="A town, or a historic place">'
             f'<button type="button" class="btn" id="vp-loc">{bi("Use my location", "Defnyddio fy lleoliad")}</button></div><datalist id="vp-list">{opts}</datalist>'
-            f'<p class="vp-err" id="vp-err" hidden></p></div>'
+            f'<p class="vp-err" id="vp-err" role="alert" hidden></p><p class="vp-geo" id="vp-geo" role="status" hidden></p></div>'
             f'<fieldset><legend>{bi("How long have you got?", "Faint o amser sydd gennych chi?")}</legend><div class="vp-chips">{lens}</div></fieldset>'
             f'<fieldset><legend>{bi("What would you like to see?", "Beth hoffech chi ei weld?")}</legend><div class="vp-chips"><button type="button" class="vp-kall" aria-pressed="true">{bi("All", "Y cyfan")}</button>{kinds}</div></fieldset>'
             f'<div class="vp-opts"><label><input type="checkbox" name="free"> {bi("Free entry only", "Mynediad am ddim yn unig")}</label>'
@@ -720,6 +720,7 @@ CSS = """
 .vp-in input { flex: 1 1 16rem; min-width: 0; font: inherit; font-size: 1.05rem; padding: .7rem .9rem; border-radius: 10px; border: 1px solid var(--line); background: var(--night); color: var(--ink) }
 .vp-in input:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px }
 .vp-err { color: #f2a19b; margin: .5rem 0 0 }
+.vp-geo { color: var(--muted); margin: .5rem 0 0 }
 .vp-chips { display: flex; flex-wrap: wrap; gap: .5rem }
 .vp-kall { flex: none; min-height: 44px; padding: .45rem 1.1rem; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--muted); font: inherit; font-size: .95rem; cursor: pointer }
 .vp-kall[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--night) }

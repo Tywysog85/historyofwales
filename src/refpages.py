@@ -781,6 +781,11 @@ def sites_page(have):
                           far=["You look to be a long way from Wales. Here are the nearest sites all the same.", "Mae’n ymddangos eich bod ymhell o Gymru. Dyma’r safleoedd agosaf er hynny."]))
     n_all, n_visit = len(rows), sum(r["visit"] for r in rows)
     counts = [sum(1 for r in rows if r["cat"] == c[0]) for c in ST.CATS]
+    n_cas = sum(1 for r in rows if r["cat"] == "castles")
+    try:
+        n_cas_map = len(g["castle_rows"]())
+    except Exception:
+        n_cas_map = 0
     chips = "".join(f'<button type="button" class="cm-chip" data-g="{i}" aria-pressed="false" style="--gc:{c[3]}"><i></i>{bi(c[1], c[2])} <b>{counts[i]:,}</b></button>' for i, c in enumerate(ST.CATS))
     gcss = "".join(f".g{i}{{--gc:{c[3]}}}" for i, c in enumerate(ST.CATS))
     legend = "".join(f'<li style="--gc:{c[3]}"><i></i><span>{bi(c[1], c[2])}</span><small>{bi(c[4], c[5])}</small></li>' for c in ST.CATS)
@@ -807,9 +812,11 @@ def sites_page(have):
             items = "".join(f'<li><button class="cm-show g{ST.CAT_IX[r["cat"]]}" data-q="{r["q"]}"><i></i>{bi(r["en"], r["cy"])}</button></li>' for r in rs)
             lists += f'<details class="cm-la"><summary>{bi(la, la_cy)} <b>{len(rs)}</b></summary><ul>{items}</ul></details>'
     intro_en = ["Wales has one of the richest landscapes of monuments in Europe: burial chambers older than the pyramids, stone circles, more than a thousand hillforts, Roman forts, the carved stones of the early kings and saints, abbeys, castles and the works of the first industrial nation.",
-                f"This map shows all {n_all:,} scheduled monuments, the sites protected by law as the most important in Wales. Filter by kind, zoom in to your own area, or tap “Sites near me” to find what is on your doorstep."]
+                f"This map shows all {n_all:,} scheduled monuments, the sites protected by law as the most important in Wales. Filter by kind, zoom in to your own area, or tap “Sites near me” to find what is on your doorstep.",
+                f"Why this map has {n_cas:,} castles and town walls and the castles map has {n_cas_map:,} castle sites: this map shows only scheduled monuments, the sites the law protects. The castles map shows every castle site in the records, scheduled or not, from great stone castles to grassy mottes in a field and castles that are still lived in."]
     intro_cy = ["Mae gan Gymru un o dirweddau henebion cyfoethocaf Ewrop: siambrau claddu hŷn na’r pyramidiau, cylchoedd cerrig, mwy na mil o fryngaerau, caerau Rhufeinig, cerrig cerfiedig y brenhinoedd a’r seintiau cynnar, abatai, cestyll a gweithfeydd y genedl ddiwydiannol gyntaf.",
-                f"Mae’r map hwn yn dangos pob un o’r {n_all:,} o henebion cofrestredig, y safleoedd a warchodir gan y gyfraith fel y pwysicaf yng Nghymru. Hidlwch yn ôl math, chwyddwch i mewn i’ch ardal chi, neu tapiwch “Safleoedd yn agos ataf” i weld beth sydd ar garreg eich drws."]
+                f"Mae’r map hwn yn dangos pob un o’r {n_all:,} o henebion cofrestredig, y safleoedd a warchodir gan y gyfraith fel y pwysicaf yng Nghymru. Hidlwch yn ôl math, chwyddwch i mewn i’ch ardal chi, neu tapiwch “Safleoedd yn agos ataf” i weld beth sydd ar garreg eich drws.",
+                f"Pam mae gan y map hwn {n_cas:,} o gestyll a muriau trefi a gan fap y cestyll {n_cas_map:,} o safleoedd cestyll: dim ond henebion cofrestredig a ddangosir yma, y safleoedd a warchodir gan y gyfraith. Mae map y cestyll yn dangos pob safle castell yn y cofnodion, wedi’i gofrestru neu beidio, o gestyll mawr o gerrig i fwntiau glaswelltog mewn cae a chestyll y mae pobl yn byw ynddynt o hyd."]
     note = bi("Contains public sector information licensed under the Open Government Licence v3.0: Cadw’s scheduled monuments and guardianship sites, from DataMapWales. The kinds are grouped for this site. Relief from open elevation data (Mapzen Terrarium).",
               "Yn cynnwys gwybodaeth sector cyhoeddus a drwyddedir dan y Drwydded Llywodraeth Agored v3.0: henebion cofrestredig a safleoedd gwarcheidiaeth Cadw, o MapDataCymru. Grwpiwyd y mathau ar gyfer y wefan hon. Tirwedd o ddata uchder agored (Mapzen Terrarium).")
     main = (g["hero"]("ancient", f'<a href="index.html">{g["SITE"]}</a> / <a href="sites.html" aria-current="page">{bi("Places", "Lleoedd")}</a>', "dolmen", f"{n_all:,} sites", f"{n_all:,} o safleoedd", "Historic sites map", "Map safleoedd hanesyddol",

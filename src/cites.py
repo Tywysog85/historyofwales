@@ -276,6 +276,24 @@ S = {
         note=("How Powel prepared Humphrey Llwyd’s translation of the Welsh chronicle and printed it in 1584.",
               "Sut y paratôdd Powel gyfieithiad Humphrey Llwyd o’r cronicl Cymraeg a’i argraffu yn 1584."),
         url="https://biography.wales/article/s-POWE-DAV-1540", url_cy="https://bywgraffiadur.cymru/article/s-POWE-DAV-1540"),
+    "gwaith-maredudd": dict(
+        short=("Gwaith Maredudd ap Rhys, 2003", "Gwaith Maredudd ap Rhys, 2003"),
+        t="Gwaith Maredudd ap Rhys a’i Gyfoedion", by=("edited by Enid Roberts, Centre for Advanced Welsh and Celtic Studies, Aberystwyth, 2003", "golygwyd gan Enid Roberts, Canolfan Uwchefrydiau Cymreig a Cheltaidd, Aberystwyth, 2003"),
+        note=("Maredudd’s cywydd thanking Ifan ap Tudur for a fishing net, with the four lines on Madog, and the editor’s note on the manuscripts and on Willem’s lost Madoc. Free to read online.",
+              "Cywydd Maredudd i ddiolch i Ifan ap Tudur am rwyd bysgota, gyda’r pedair llinell am Fadog, a nodyn y golygydd ar y llawysgrifau ac ar Fadoc coll Willem. Am ddim i’w ddarllen ar-lein."),
+        url="https://repository.uwtsd.ac.uk/id/eprint/2610/", lang="cy"),
+    "dwb-llwyd": dict(
+        short=("Dictionary of Welsh Biography", "Y Bywgraffiadur"),
+        t="Llwyd, Humphrey (c. 1527–1568), antiquary and map-maker", by=("Dictionary of Welsh Biography, National Library of Wales", "Y Bywgraffiadur Cymreig, Llyfrgell Genedlaethol Cymru"),
+        note=("His Cronica Walliae, finished in 1559 with material of his own added, the basis of Powel’s Historie of Cambria of 1584.",
+              "Ei Cronica Walliae, a orffennwyd yn 1559 gyda deunydd o’i waith ei hun wedi’i ychwanegu, sail Historie of Cambria Powel yn 1584."),
+        url="https://biography.wales/article/s12-LLWY-HUM-1527", url_cy="https://bywgraffiadur.cymru/article/s12-LLWY-HUM-1527"),
+    "richmond-dee": dict(
+        short=("Richmond upon Thames local history", "Hanes lleol Richmond upon Thames"),
+        t="Elizabeth I and Dr John Dee", by=("London Borough of Richmond upon Thames, Local Studies", "Bwrdeistref Richmond upon Thames, Astudiaethau Lleol"),
+        note=("How on 3 October 1580 Dee went to the queen at Richmond to set out the lands in the west she could call her own.",
+              "Sut yr aeth Dee at y frenhines yn Richmond ar 3 Hydref 1580 i osod allan y tiroedd yn y gorllewin y gallai eu galw’n eiddo iddi."),
+        url="https://www.richmond.gov.uk/elizabeth_i_and_dr_john_dee", lang="en"),
     "historia-brittonum": dict(
         short=("Historia Brittonum", "Historia Brittonum"),
         t="History of the Britons (Historia Brittonum)", by=("translated by J. A. Giles, Project Gutenberg", "cyfieithiad Saesneg J. A. Giles, Project Gutenberg"),

@@ -223,6 +223,49 @@ def attr_lang(doc, lang=None):
     return _ATTR_BI.sub(pick, doc) if "‖" in doc else doc
 
 
+_LD = re.compile(r'(<script type="application/ld\+json">)(.*?)(</script>)', re.S)
+_PAGE_KINDS = {"Article", "WebPage", "CollectionPage", "ProfilePage", "Map", "AboutPage", "FAQPage", "ItemPage", "Book",
+               "LearningResource", "Course", "Game", "DefinedTermSet", "ScholarlyArticle", "NewsArticle", "BlogPosting"}
+
+
+def _ld_lang(doc, lang, url, title=None, desc=None):
+    """Each page's structured data in its own language (third outside review, 20 Nov 2026): the page's own entry says
+    inLanguage "en-GB" on the English page and "cy" on the Welsh one, and on the Welsh page its headline (or name) and
+    description are the Welsh ones shown in the <title> and description. The site-wide entries stay bilingual."""
+    def fix(m):
+        raw = m.group(2)
+        try:
+            data = json.loads(raw)
+        except ValueError:
+            return m.group(0)
+        nodes = data.get("@graph", [data]) if isinstance(data, dict) else []
+        for n in nodes:
+            if not isinstance(n, dict):
+                continue
+            own = n.get("url") == url or n.get("mainEntityOfPage") == url or str(n.get("@id", "")).split("#")[0] == url
+            kinds = n.get("@type") if isinstance(n.get("@type"), list) else [n.get("@type")]
+            if not own:
+                continue
+            if not any(k in _PAGE_KINDS for k in kinds):   # a Person, a Place...: only say which language the page is in
+                if "inLanguage" in n:
+                    n["inLanguage"] = "en-GB" if lang == "en" else "cy"
+                if lang == "cy" and desc and n.get("description"):
+                    n["description"] = desc
+                continue
+            n["inLanguage"] = "en-GB" if lang == "en" else "cy"
+            if lang == "cy":
+                if title:
+                    key = "headline" if "headline" in n or "Article" in kinds else "name"
+                    if n.get(key) and n.get(key) != title:
+                        n.setdefault("alternativeHeadline" if key == "headline" else "alternateName", n[key])
+                    n[key] = title
+                if desc:
+                    n["description"] = desc
+        out = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        return m.group(1) + out + m.group(3)
+    return _LD.sub(fix, doc)
+
+
 def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
     """Return the pages with Welsh twins added under cy/. `pages` maps file name to finished HTML."""
     out = {}
@@ -250,7 +293,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         en = en.replace(lang_boot, boot_en + (HOME_PREF if name == "index.html" else ""), 1).replace(lang_js, SWITCH_JS, 1)
         en = _with_switch_js(en.replace(SWITCH_BUTTONS, _switch(en_href, cy_href_from_en, "en"), 1))
         en = en.replace('<meta property="og:locale:alternate" content="cy_GB">\n', "", 1)
-        out[name] = en
+        out[name] = _ld_lang(en, "en", en_url)
 
         # Cymraeg
         cy = attr_lang(_strip_lang(doc, "l-en"), "cy")
@@ -286,6 +329,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
             cy = cy.replace('"inLanguage":["en-GB","cy"],"primaryImageOfPage"', '"inLanguage":"cy","primaryImageOfPage"', 1)
             cy = cy.replace('aria-label="Cymru: the history of Wales"><em class="sr-only">The history of Wales: </em>', 'aria-label="Cymru: hanes Cymru"><em class="sr-only">Hanes Cymru: </em>', 1)
         cy = _cy_bread(cy, base_url)
+        cy = _ld_lang(cy, "cy", cy_url, h1 if h1 and name != "index.html" else (title[:-len(_SUFFIX_CY)] if title.endswith(_SUFFIX_CY) else title), desc)
         cy = _cy_links(cy, name)
         cy = _with_switch_js(cy.replace(SWITCH_BUTTONS, _switch(en_href_from_cy, cy_href, "cy"), 1))  # after _cy_links, so EN stays English
         cy = cy.replace("<head>\n", "<head>\n" + CY_HEAD, 1)
