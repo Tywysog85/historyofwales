@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Criccieth and Castell y Bere, in full", "Cricieth a Chastell y Bere, yn llawn",
+     "Five more ten-minute pages on two castles of the princes: Criccieth on its headland, with Gruffudd ap Llywelyn, son of Llywelyn Fawr, and Sir Hywel of the Axe; and Castell y Bere under Cadair Idris, Llywelyn Fawr’s castle in Meirionnydd, with the siege of 1283.",
+     "Pum tudalen deng munud arall ar ddau o gestyll y tywysogion: Cricieth ar ei phentir, gyda Gruffudd ap Llywelyn, mab Llywelyn Fawr, a Syr Hywel y Fwyall; a Chastell y Bere dan Gadair Idris, castell Llywelyn Fawr ym Meirionnydd, gyda gwarchae 1283.",
+     "place-cricieth.html"),
     ("2026-11-23", "Dolwyddelan and Dolbadarn, castles of the princes, in full", "Dolwyddelan a Dolbadarn, cestyll y tywysogion, yn llawn",
      "Nine more ten-minute pages on two castles of the princes of Gwynedd in Eryri: Dolwyddelan, with Llywelyn Fawr, his years as master of Wales, the fall of the castle in 1283 and Dafydd ap Gruffudd’s last fight; and Dolbadarn, with Llywelyn ap Gruffudd, the battle of Bryn Derwin in 1255 and Dafydd ap Gruffudd, Prince of Wales.",
      "Naw tudalen deng munud arall ar ddau o gestyll tywysogion Gwynedd yn Eryri: Dolwyddelan, gyda Llywelyn Fawr, ei flynyddoedd yn feistr ar Gymru, cwymp y castell yn 1283 a brwydr olaf Dafydd ap Gruffudd; a Dolbadarn, gyda Llywelyn ap Gruffudd, brwydr Bryn Derwin yn 1255 a Dafydd ap Gruffudd, Tywysog Cymru.",

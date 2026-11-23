@@ -75,7 +75,7 @@ def add(q, g, ben, bcy, d, nen, ncy, links=()):
 add("Q1048693", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "1221",
     "Built on a rock in the Dysynni valley beneath Cadair Idris to guard the south of Gwynedd. It held out for Dafydd ap Gruffudd until April 1283.",
     "Fe’i codwyd ar graig yn nyffryn Dysynni dan Gadair Idris i warchod de Gwynedd. Daliodd allan dros Ddafydd ap Gruffudd tan Ebrill 1283.",
-    ["place-ybere.html", "person-llywelyn-fawr.html"])
+    ["place-ybere.html", "battle-castell-y-bere.html", "person-llywelyn-fawr.html", "event-dafydd-fights-on.html"])
 add("Q2369922", "welsh", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "Llywelyn ab Iorwerth (Llywelyn Fawr)", "c. 1210–1240",
     "Its square keep guards the old road through Eryri from the Conwy valley. Welsh tradition holds that Llywelyn himself was born close by.",
     "Mae ei orthwr sgwâr yn gwarchod yr hen ffordd drwy Eryri o ddyffryn Conwy. Yn ôl traddodiad Cymru ganed Llywelyn ei hun gerllaw.",
