@@ -195,7 +195,7 @@
     if (!("IntersectionObserver" in window) || reduce) { els.forEach(function (el) { el.classList.add("in"); }); return; }
     var io = new IntersectionObserver(function (es) {
       es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("in"); io.unobserve(en.target); } });
-    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.05 });
+    }, { rootMargin: "0px 0px -4% 0px", threshold: 0 });  /* threshold 0: a tall block (the twelve age cards) shows as soon as its top edge is on screen (Ifan, 23 Nov 2026) */
     els.forEach(function (el, i) { el.style.transitionDelay = (i % 4) * 70 + "ms"; io.observe(el); });
   }
   reveal();

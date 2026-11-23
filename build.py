@@ -501,26 +501,26 @@ NAV_GROUPS = [
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
     # The six headings (Ifan, 21 Nov 2026: every main section page in the Menu, in organised subjects; agreed 23 Nov 2026).
     # The same six words make the band under the home page hero (MARQ). The Welsh overseas page sits under Places and maps (Ifan, 23 Nov 2026).
-    ("People and history", "Pobl a hanes", [("people.html", "People", "Pobl"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"),
+    ("People and History", "Pobl a Hanes", [("people.html", "People", "Pobl"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"),
                          ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"),
                          ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"),
                          ("timeline.html", "Timeline", "Llinell amser"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu"), ("journey.html", "Your journey", "Eich taith"),
                          ("wales-in-10.html", "Wales in 10 minutes", "Cymru mewn 10 munud"), ("topics.html", "Topic guides", "Canllawiau pwnc"), ("stories.html", "Long reads", "Erthyglau"),
                          ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain")]),
-    ("Places and maps", "Lleoedd a mapiau", [("map.html", "Map of Wales", "Map Cymru"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("sites.html", "Historic sites map", "Map safleoedd hanesyddol"),
+    ("Places and Maps", "Lleoedd a Mapiau", [("map.html", "Map of Wales", "Map Cymru"), ("maps.html", "Maps through time", "Mapiau drwy’r oesoedd"), ("sites.html", "Historic sites map", "Map safleoedd hanesyddol"),
                          ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("trails.html", "Themed trails", "Llwybrau thema"),
                          ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("llys-rhosyr.html", "Llys Rhosyr in 3D", "Llys Rhosyr mewn 3D"),
                          ("ride-glyndwr.html", "Ride with Glyndŵr, 1400", "Marchogaeth gyda Glyndŵr, 1400"), ("welsh-overseas.html", "The Welsh overseas", "Y Cymry tramor")]),
-    ("Books and sources", "Llyfrau a ffynonellau", [("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
+    ("Books and Sources", "Llyfrau a Ffynonellau", [("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"),
                          ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("documents.html", "Key documents", "Dogfennau allweddol"),
                          ("further-reading.html", "Further reading", "Darllen pellach"), ("online-sources.html", "The best websites on Welsh history", "Y gwefannau gorau ar hanes Cymru"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("index.html#sources", "Sources", "Ffynonellau"),
                          ("books-and-authors.html", "Books and authors", "Llyfrau ac awduron")] + [(f"books-and-authors-{k}.html", a, b, "sub") for k, a, b in BA_TOPICS]),
-    ("Family and language", "Teulu ac iaith", [("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("names.html", "Welsh surnames", "Cyfenwau Cymreig"),
+    ("Family and Language", "Teulu ac Iaith", [("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("names.html", "Welsh surnames", "Cyfenwau Cymreig"),
                          ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]),
-    ("Play and learning", "Chwarae a dysgu", [("play.html", "All games", "Pob gêm"), ("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quiz", "Cwis"), ("weekly-quiz.html", "The weekly quiz", "Cwis yr wythnos"),
+    ("Play and Learning", "Chwarae a Dysgu", [("play.html", "All games", "Pob gêm"), ("daily.html", "Daily challenge", "Her y dydd"), ("quiz.html", "Quiz", "Cwis"), ("weekly-quiz.html", "The weekly quiz", "Cwis yr wythnos"),
                          ("map-game.html", "Where in Wales?", "Ble yng Nghymru?"), ("pairs.html", "Word pairs", "Parau geiriau"), ("hero.html", "Which figure from history are you?", "Pa ffigwr o hanes ydych chi?"),
                          ("questions.html", "Quick answers", "Atebion cyflym"), ("teachers.html", "For teachers", "I athrawon")]),
-    ("Media and site", "Cyfryngau a’r wefan", [("gallery.html", "Photo gallery", "Oriel luniau"), ("videos.html", "Videos", "Fideos"), ("whatsnew.html", "What’s new", "Beth sy’n newydd"),
+    ("Media and Site", "Cyfryngau a’r Wefan", [("gallery.html", "Photo gallery", "Oriel luniau"), ("videos.html", "Videos", "Fideos"), ("whatsnew.html", "What’s new", "Beth sy’n newydd"),
                          ("browse.html", "Browse everything", "Pori popeth"), ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("about.html", "About this site", "Am y wefan hon"), ("picture-credits.html", "Picture credits", "Cydnabod y lluniau")]),
 ]
 NAV_MORE = [x[:3] for g in NAV_GROUPS for x in g[2] if len(x) != 4]  # the same links as one flat list
@@ -633,13 +633,15 @@ def nav(active="", skip="#main", home=False):
     top_cy = {h: (h, a, b) for h, a, b in NAV_TOP}
     main = "".join(li_one(h, a, "en") for h, a, b in NAV_TOP) + "".join(li_one(h, top_cy[h][2], "cy") for h in NAV_TOP_CY)
     # The Menu's big list (what phones see first): Home, then every top-bar link plus Ages, Play and Learn Welsh, A to Z in each language (Ifan, 20 Nov 2026)
-    # Home, Ages and Timeline first, then the rest A to Z (Ifan, 23 Nov 2026). On phones Play is left out of this list: CSS hides .m-desk up to 760 px.
+    # Home, Ages and Timeline first (Ifan, 23 Nov 2026). On phones Play is left out of this list: CSS hides .m-desk up to 760 px.
     def big_one(h, t, lang, n):
         desk = " m-desk" if h == "play.html" else ""
         return f'<li class="l-{lang}{desk}" lang="{lang}"><a href="{h}"{" class=on aria-current=page" if active == h else ""}><span class="n">{n:02d}</span>{e(t)}</a></li>'
-    FIRST = {"index.html#chapters": 0, "timeline.html": 1}
-    big = li("index.html", "Home", "Hafan", 1) + "".join(big_one(h, a, "en", i + 2) for i, (h, a, b) in enumerate(sorted(NAV_MAIN, key=lambda x: (FIRST.get(x[0], 9), x[1].lower()))))
-    big += "".join(big_one(h, b, "cy", i + 2) for i, (h, a, b) in enumerate(sorted(NAV_MAIN, key=lambda x: (FIRST.get(x[0], 9), cy_key(x[2])))))
+    # A fixed order, the same in both languages (Ifan, 23 Nov 2026): Home, Ages, Timeline, Library, Literature, Long reads, People, Map, Places, Legends, Learn Welsh.
+    ORDER = ["index.html#chapters", "timeline.html", "library.html", "literature.html", "stories.html", "people.html", "map.html", "sites.html", "legends.html", "welsh.html", "play.html"]  # Ifan's own order, 23 Nov 2026 (Play, computers only, last)
+    main_sorted = sorted(NAV_MAIN, key=lambda x: ORDER.index(x[0]) if x[0] in ORDER else 99)
+    big = li("index.html", "Home", "Hafan", 1) + "".join(big_one(h, a, "en", i + 2) for i, (h, a, b) in enumerate(main_sorted))
+    big += "".join(big_one(h, b, "cy", i + 2) for i, (h, a, b) in enumerate(main_sorted))
     # Each group is a <details>, open in the HTML so every link shows on wide screens and without JavaScript.
     # On phones site.js folds all but Explore and Read (Read open so What’s new shows, Ifan 18 Nov 2026), so the twelve ages and the rest are one tap each (Ifan, 17 Nov 2026).
     more = "".join(f'<details class="menu-group{" mg-ages" if links and len(links[0]) == 5 else ""}" open><summary class="eyebrow">{bi(ge, gc)}</summary><ul class="menu-more">' + "".join(li_more(*x) for x in links) + "</ul></details>" for ge, gc, links in NAV_GROUPS)
@@ -5653,9 +5655,9 @@ AGES_HTML = "".join(
 # Ifan 21 Nov 2026). Between the words fly a little red dragon and a daffodil,
 # turn and turn about, so keep an even number of words or two dragons meet where the band loops.
 # Since 23 Nov 2026 (Ifan, 21 Nov) the band shows only the six headings of the Menu, each painted with one of the pictures.
-MARQ = [("People and history", "Pobl a hanes", "people.html", "people"), ("Places and maps", "Lleoedd a mapiau", "maps.html", "places"),
-        ("Books and sources", "Llyfrau a ffynonellau", "library.html", "books"), ("Family and language", "Teulu ac iaith", "family-history.html", "family"),
-        ("Play and learning", "Chwarae a dysgu", "play.html", "play"), ("Media and site", "Cyfryngau a’r wefan", "videos.html", "media")]
+MARQ = [("People and History", "Pobl a Hanes", "people.html", "people"), ("Places and Maps", "Lleoedd a Mapiau", "maps.html", "places"),
+        ("Books and Sources", "Llyfrau a Ffynonellau", "library.html", "books"), ("Family and Language", "Teulu ac Iaith", "family-history.html", "family"),
+        ("Play and Learning", "Chwarae a Dysgu", "play.html", "play"), ("Media and Site", "Cyfryngau a’r Wefan", "videos.html", "media")]
 assert len(MARQ) % 2 == 0, "the words band needs an even number of words (dragon, daffodil, dragon...)"
 _MQ_DAFF = ('<svg class="mq-daff" viewBox="0 0 32 32"><path d="M15 31c.6-6 .8-10 1-14" stroke="#4f9a4a" stroke-width="2" fill="none" stroke-linecap="round"/>'
             '<path d="M16 26c-3-1-6-3-7-6 3 0 6 2 7 5" fill="#4f9a4a"/>'

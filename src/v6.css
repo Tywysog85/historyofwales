@@ -1475,3 +1475,33 @@ p a, li a, figcaption a, .credit a { overflow-wrap: anywhere }
 /* the intro sits straight on the picture, with no dark box behind it (Ifan, 23 Nov 2026); a soft shadow round the letters keeps it easy to read */
 .hero .sub p.intro { background: none; -webkit-backdrop-filter: none; backdrop-filter: none; border: 0; box-shadow: none; padding-inline: 0;
   text-shadow: 0 1px 2px rgba(5,7,12,.95), 0 0 12px rgba(5,7,12,.85), 0 0 28px rgba(5,7,12,.7) }
+/* The twelve ages on computers and tablets: twelve big picture cards, every one open in full, three a row going down the page
+   (two a row on tablets), never folded strips or a row that scrolls sideways (Ifan, 23 Nov 2026). Phones keep their list. */
+@media (min-width: 641px) {
+  .posters, .posters:hover, .posters:focus-within { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; height: auto; overflow: visible; margin-inline: 0; padding-inline: 0; scroll-snap-type: none }
+  .posters .poster, .posters .poster:hover, .posters .poster:focus-visible { flex: none; height: clamp(26rem, 34vw, 31rem); min-width: 0 }
+  .posters .poster h3, .posters .poster:hover h3 { writing-mode: horizontal-tb; rotate: none; white-space: normal; align-self: auto; font-size: clamp(1.45rem, 2.1vw, 1.9rem) }
+  .posters .poster .span, .posters .poster:hover .span { position: static; writing-mode: horizontal-tb; rotate: none; font-size: .78rem }
+  .posters .poster .rn, .posters .poster:hover .rn { left: 1.1rem; font-size: 2.4rem }
+  .posters .poster .txt, .posters .poster:hover .txt { padding-left: 1.1rem }
+  .posters .poster :is(p, .go, .q) { max-height: none; opacity: 1; min-width: 0 }
+}
+@media (min-width: 641px) and (max-width: 900px) { .posters, .posters:hover, .posters:focus-within { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+/* Computers: a slightly shorter ages heading (one line), so the tops of the twelve age cards show sooner (Ifan, 23 Nov 2026: "only tighten it a little") */
+@media (min-width: 1100px) {
+  main.home > #chapters { padding-top: calc(var(--home-gap) * .8) }
+  #chapters .head h2 { font-size: clamp(2.4rem, 3.6vw, 3.4rem) }
+  #chapters .head { margin-bottom: 1.2rem }
+}
+/* Phones: the six headings as neat picture cards, two a row, all the same size, with the words in plain ivory on a darkened
+   picture instead of picture-painted letters (Ifan, 23 Nov 2026: "have these set out and organised better") */
+@media (max-width: 700px) {
+  .marquee .track { gap: .55rem; font-size: 1.12rem; line-height: 1.2 }
+  @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .marquee .track a, .marquee .track a:hover, .marquee .track a:focus-visible {
+      color: #f4efe4; -webkit-text-fill-color: #f4efe4; -webkit-background-clip: border-box; background-clip: border-box;
+      background-image: linear-gradient(180deg, rgba(9,12,19,.25), rgba(9,12,19,.85)), var(--mq) }
+  }
+  .marquee .track a { display: flex; align-items: flex-end; min-height: 5.2rem; padding: .7rem .75rem; border: 1px solid var(--line); border-radius: 12px;
+    background-color: var(--slate, #161b27); background-size: cover; background-position: center; font-weight: 600; text-shadow: 0 1px 3px rgba(0,0,0,.7); transform: none }
+}
