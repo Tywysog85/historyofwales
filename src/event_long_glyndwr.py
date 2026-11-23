@@ -294,46 +294,6 @@ CITES.update({
 
 LONG = {}
 
-LONG["Statute of Rhuddlan"] = dict(
-    top="statute",
-    figs={
-        "statute": fig("Statute of Rhuddlan.jpg", "Unknown medieval scribe", CC0,
-                       "A page of Statud Rhuddlan, the Statute in Welsh, copied by one scribe in the second half of the 15th century",
-                       "Tudalen o Statud Rhuddlan yn Gymraeg, a gopïwyd gan un copïydd yn ail hanner y bymthegfed ganrif", 787, 1092),
-        "plaque": fig("Cofnod o Statud Rhuddlan Stryd Fawr 05.JPG", "Llywelyn2000", SA3,
-                      "The carved stone on the Parliament House in Rhuddlan that remembers the Statute",
-                      "Y garreg gerfiedig ar y Senedd-dy yn Rhuddlan sy’n cofio’r Statud", 3027, 1956),
-    },
-    en=[
-        "In 1284, on the Sunday in Mid-Lent, Edward I enacted the Statute of Rhuddlan, the Statute of Wales, at Rhuddlan. With it he set out how the land of the princes would be ruled after 1282, and it settled the government and law of Wales for nearly three hundred years.[[cite:g05-bowen-statutes,g19-cadw-rhuddlan-2017]]",
-        "|| Made | 3 March 1284",
-        "|| Proclaimed | Rhuddlan Castle, 19 March 1284",
-        "|| Lasted | Until the Laws in Wales Acts, 1535–1542",
-        "## New shires",
-        "The Statute made the shires of Anglesey, Merioneth, Caernarfon and Flint, on the English pattern. By its words the lands were “annexed and united” to the English crown.[[cite:g19-bowen-statute]]",
-        "!! plaque",
-        "## The law of Hywel lives on",
-        "English law came in for crimes, tried before the justice. But Welsh ways held on. Personal actions were still tried by the Welsh laws, as the people were used to, and land was still shared equally among the sons, as it had been from time out of mind.[[cite:g05-bowen-statutes,g19-bowen-statute]]",
-        "The criminal law of Hywel gave way in 1284, but in personal actions Welsh law went on, and the laws of Hywel lasted until the middle of the 1500s, more than 250 years after Rhuddlan.[[cite:g05-bowen-statutes,g31-bbc-hywel]]",
-        "!! place-rhuddlan",
-    ],
-    cy=[
-        "Yn 1284, ar Sul Canol y Grawys, deddfodd Edward I Statud Rhuddlan, Statud Cymru, yn Rhuddlan. Ynddi gosododd sut y byddai tir y tywysogion yn cael ei reoli wedi 1282, a bu’n sail i lywodraeth a chyfraith Cymru am bron dri chan mlynedd.[[cite:g05-bowen-statutes,g19-cadw-rhuddlan-2017]]",
-        "|| Gwnaed | 3 Mawrth 1284",
-        "|| Cyhoeddwyd | Castell Rhuddlan, 19 Mawrth 1284",
-        "|| Parhaodd | Hyd y Deddfau Uno, 1535–1542",
-        "## Siroedd newydd",
-        "Gwnaeth y Statud siroedd Môn, Meirionnydd, Caernarfon a’r Fflint, ar batrwm Lloegr. Yn ei geiriau hi, cysylltwyd y tiroedd a’u huno â choron Lloegr.[[cite:g19-bowen-statute]]",
-        "!! plaque",
-        "## Cyfraith Hywel yn byw",
-        "Daeth cyfraith Lloegr i mewn ar gyfer troseddau, a’u profi gerbron yr ustus. Ond daliodd ffyrdd Cymru eu tir. Câi achosion personol eu barnu yn ôl cyfreithiau Cymru o hyd, fel yr arferai’r bobl, a rhennid tir yn gyfartal rhwng y meibion o hyd, fel er cyn cof.[[cite:g05-bowen-statutes,g19-bowen-statute]]",
-        "Ildiodd cyfraith droseddol Hywel yn 1284, ond mewn achosion personol parhaodd cyfraith Cymru, a pharhaodd cyfreithiau Hywel hyd ganol yr unfed ganrif ar bymtheg, fwy na 250 mlynedd wedi Rhuddlan.[[cite:g05-bowen-statutes,g31-bbc-hywel]]",
-        "!! place-rhuddlan",
-    ],
-    refs=[BOWEN, R_R_DAVIES_AGE, JOHN_DAVIES],
-)
-
-
 LONG["Madog ap Llywelyn’s revolt"] = dict(
     top="g:place-caernarfon",
     figs={},
