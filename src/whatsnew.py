@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Harlech Castle in 3D, my own reconstruction", "Castell Harlech mewn 3D, fy ailgread fy hun",
+     "I have built Harlech in 3D as it stood in about 1325: the great gatehouse, the inner ward, the outer wall round the rock and the steps down to the Water Gate on the sea. Walk round it on the Harlech page, or find it under Map with the princes’ courts in 3D.",
+     "Rwyf wedi adeiladu Harlech mewn 3D fel yr oedd tua 1325: y porthdy mawr, y ward fewnol, y mur allanol o amgylch y graig a’r grisiau i lawr at Borth y Dŵr ar y môr. Crwydrwch o’i amgylch ar dudalen Harlech, neu dewch o hyd iddo dan Map gyda llysoedd y tywysogion mewn 3D.",
+     "place-harlech.html"),
     ("2026-11-23", "Thirty more pages made fuller", "Deg ar hugain o dudalennau eraill yn llawnach",
      "Five-minute reads or more, in English and Welsh: the castles and kings trails; the Book of Aneirin and Brut y Brenhinedd; Gelert and the afanc; the kingdoms of Deheubarth, Meirionnydd and Efrog; Tonypandy, the raid on Dyfed and Abergavenny; Holt, Trawsfynydd, Aberdaron, Kenfig, Saundersfoot and Ewloe; Gwyn Thomas, Ray Milland, Rob Brydon, Terry Matthews and Mark Williams; and the Methodist Revival, Silex Scintillans, the Swansea Blitz, the Tywyn stone, the Laws in Wales Acts, the Senedd building and Wales women at the Euros.",
      "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: llwybrau’r cestyll a’r brenhinoedd; Llyfr Aneirin a Brut y Brenhinedd; Gelert a’r afanc; teyrnasoedd Deheubarth, Meirionnydd ac Efrog; Tonypandy, yr ymosodiad ar Ddyfed a’r Fenni; Holt, Trawsfynydd, Aberdaron, Cynffig, Saundersfoot ac Ewloe; Gwyn Thomas, Ray Milland, Rob Brydon, Terry Matthews a Mark Williams; a’r Diwygiad Methodistaidd, Silex Scintillans, Blitz Abertawe, carreg Tywyn, y Deddfau Uno, adeilad y Senedd a merched Cymru yn yr Ewros.",

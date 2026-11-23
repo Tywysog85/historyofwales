@@ -84,6 +84,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Ifan's 3D reconstructions (23 November 2026)
+- Ifan makes them on his PC in `C:\Users\ifan_\Documents\ChatGPT\Interactive 3D Reconstructions\<name>\outputs` (one offline `<id>.html` with the model packed inside, plus `<id>-preview.jpg`). Only add one when he says it is finished.
+- Stage `<id>.html` and `<id>-preview.jpg`, then `python3 tools/add_recon.py "<staged outputs folder>" <id>`: it splits the file into pieces under 20 MB (Cloudflare takes no file over 25 MiB) in `src/static/recon/<id>/`, keeps his code word for word in `app.js`, and makes `poster.webp`.
+- Add its line to `RECONS` in `src/recon3d.py` (place id, title, card line, two paragraphs in "I", sources from his `website-embed.txt`). It then shows as an "In 3D" box on the place page (loads only on a tap) and a card on courts.html under Map. Add a NEWS line. To update one, run the tool again.
+
 ### Five-minute build check (23 November 2026)
 - `src/short_reads.py` `check()` runs at the end of the build: an English content page under 1,100 words (`short_reads.words`) stops the build, unless it is on `src/short_reads_known.txt` (the 2,083 pages short on 23 Nov), which only warn.
 - The build takes a page off that list by itself once it reaches 1,100 words: commit the changed list. Never add pages to it.
@@ -214,6 +219,14 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - A filter whose results sit far below the buttons looks broken on a phone: after a tap, scroll to the first result (`goTo($("#events li"))` in `topicChips()`, `src/app.js`), and make other counts on screen (the age cards) follow the filter.
 - Order: "All" first, then any special button, then A to Z in the page's language (`localeCompare(.., lang)`, skipping "The"/"Y"/"Yr"; in Welsh "Ch" sorts after "Cy"). One chosen at a time; tapping the chosen one again does nothing.
 - Quick check without a 4-minute rebuild: `git diff src/app.js | patch _site/app.js`, then Playwright on `python3 -m http.server`.
+
+### The mega menu and the new home opening (23 November 2026)
+- Menu headings live in `NAV_GROUPS` (build.py): the twelve ages, then Ifan's six (People and history, Places and maps, Books and sources, Family and language, Play and learning, Media and site), every section page under one. A 4th item `"sub"` sets a link in under the one above, smaller (the Books and authors topics, `BA_TOPICS`). Wide screens: three columns; phones: headings start folded (site.js).
+- Home ways in (`src/head.html`): two pill buttons, search box, three slim cards. The intro has no dark box, just a soft text-shadow.
+- Phones: the words band (`.marquee`) and timeline age chips are grids two a row, never a sideways strip.
+- The words band glides by a GPU transform on `.track` (app.js), never by scrollLeft: scrolling snaps to whole pixels and repaints the picture-painted words, which stuttered (Ifan, 23 Nov).
+- Night grade: castle stone `color` cooled (0.8, 0.85, 1.0), crag and moor colours cooled, moonlight on the castle 2.3 at night, and a third finer rock grain (/115) on the mountain crags for crispness.
+- Castle hill blended into the land: `RIDGE_A` and the long skirt in the crag part of `tools/land3d.src.js`; rebuild hero3d.js (`npx esbuild`, three 0.160), raise `hero3d.js?v=`, retake `hero-land-*.webp`.
 
 ## Older entries
 
