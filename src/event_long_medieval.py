@@ -988,51 +988,6 @@ LONG["Justice of South Wales"] = dict(
     refs=[TURVEY, PRYCE_ACTS, R_R_DAVIES_AGE],
 )
 
-LONG["The first eisteddfod"] = dict(
-    top="g:place-cardigan",
-    figs={
-        "greig": fig("Cardigan Castle (1131029).jpg", "J. Greig", CC0,
-                     "Cardigan Castle in an old engraving, from the collections of the National Library of Wales.",
-                     "Castell Aberteifi mewn hen ysgythriad, o gasgliadau’r Llyfrgell Genedlaethol.", 1000, 728),
-        "puppet": fig("Pyped yr Arglwydd Rhys.jpg", "Els Pam Pels", BY4,
-                      "The giant puppet of the Lord Rhys at the National Eisteddfod of 2026, 850 years after his eisteddfod.",
-                      "Pyped anferth yr Arglwydd Rhys yn Eisteddfod Genedlaethol 2026, 850 mlynedd wedi ei eisteddfod ef.", 3456, 5184),
-    },
-    en=[
-        "At Christmas 1176 the Lord Rhys held a great contest of poets and musicians at his castle in Cardigan. It is the first eisteddfod on record.[[cite:g07-brut-1176,g07-gov-850,g07-lottery-puppet,g07-bbc-chair]]",
-        "|| When | Christmas 1176",
-        "|| Where | Cardigan Castle",
-        "|| Host | The Lord Rhys",
-        "## Called a year ahead",
-        "The festival was proclaimed a year before it was held, “throughout Wales and England and Prydyn and Ireland, and many other countries”.[[cite:g07-brut-1176]]",
-        "!! greig",
-        "## Two chairs",
-        "There were two contests, one between the bards and poets and one between the harpers, fiddlers, pipers and other musicians, and a chair for each winner. The men of Gwynedd won in poetry, and in music a young man of Rhys’s own court, son of Cibon the fiddler.[[cite:g07-brut-1176]]",
-        "## The word and the tradition",
-        "Eisteddfod comes from eistedd, to sit, and bod, to be. The furniture historian Richard Bebb found that the awarding of a chair was unique to Wales.[[cite:g07-bbc-chair]]",
-        "!! puppet",
-        "## 850 years on",
-        "In 2026, 850 years on, the Eisteddfod came to Llantood, less than four miles from the site of 1176, and a five-metre puppet of the Lord Rhys walked from his grave at St Davids to Cardigan Castle.[[cite:g07-gov-850,g07-lottery-puppet]]",
-    ],
-    cy=[
-        "Adeg Nadolig 1176 cynhaliodd yr Arglwydd Rhys ymryson mawr o feirdd a cherddorion yn ei gastell yn Aberteifi. Dyma’r eisteddfod gyntaf a gofnodwyd.[[cite:g07-brut-1176,g07-gov-850,g07-lottery-puppet,g07-bbc-chair]]",
-        "|| Pryd | Nadolig 1176",
-        "|| Ble | Castell Aberteifi",
-        "|| Gwesteiwr | Yr Arglwydd Rhys",
-        "## Galw flwyddyn ymlaen llaw",
-        "Cyhoeddwyd yr ŵyl flwyddyn cyn ei chynnal, drwy Gymru a Lloegr a Phrydyn ac Iwerddon a llawer gwlad arall.[[cite:g07-brut-1176]]",
-        "!! greig",
-        "## Dwy gadair",
-        "Roedd dwy gystadleuaeth, un rhwng y beirdd a’r prydyddion ac un rhwng y telynorion, y crythorion, y pibyddion a cherddorion eraill, a chadair i bob enillydd. Gwŷr Gwynedd a enillodd ar farddoniaeth, ac ar gerdd gŵr ifanc o lys Rhys ei hun, mab Cibon y crythor.[[cite:g07-brut-1176]]",
-        "## Y gair a’r traddodiad",
-        "Daw eisteddfod o eistedd a bod. Yn ôl yr hanesydd dodrefn Richard Bebb, roedd dyfarnu cadair yn unigryw i Gymru.[[cite:g07-bbc-chair]]",
-        "!! puppet",
-        "## 850 mlynedd yn ddiweddarach",
-        "Yn 2026, 850 mlynedd yn ddiweddarach, daeth yr Eisteddfod i Lantwd, lai na phedair milltir o safle 1176, a cherddodd pyped pum metr o’r Arglwydd Rhys o’i fedd yn Nhyddewi i Gastell Aberteifi.[[cite:g07-gov-850,g07-lottery-puppet]]",
-    ],
-    refs=[BRUT_Y_TYWYSOGYON, TURVEY, ENCYC],
-)
-
 LONG["Gerald’s journey"] = dict(
     top="effigy",
     figs={
