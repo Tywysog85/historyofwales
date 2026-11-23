@@ -137,6 +137,12 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Top bar labels longer than 16 letters get `li.two` and fold onto two lines (`src/v6.css`); check 1120, 1280 and 1600 px in both languages, since the bar row is about 1185 px at most.
 - Phone dragon height: `drawDragon()` in `src/app.js` (narrow `sy0`/`ey` and the wingtip clearance).
 
+### Second site check fixes (23 November 2026)
+- Welsh "Cite this page": `_cite_cy()` in `src/welshpages.py` puts the Welsh heading and `/cy/` address into the box when the Welsh twin is made.
+- Ifan's 3D viewers wait for a tap when opened on their own: `tools/add_recon.py` adds a poster screen (`GATE`) and a canonical; inside the place-page box, or with `#go`, they start at once. His model and code are untouched.
+- Year-long cache: add a file to the bottom of `src/static/_headers` only if EVERY link to it carries a `?v=` fingerprint.
+- Search titles that clash: give each its own words in `TITLES` / `TITLES_CY` in `src/seo.py`.
+
 ## Naming the Welsh region for compass areas (23 Nov 2026)
 - Bare "south-east Wales" / "de-ddwyrain Cymru" gets the region in brackets: south-east (Gwent and Morgannwg), south-west (Dyfed; Dyfed and Morgannwg round Swansea), north-west (Gwynedd), north-east (Clwyd).
 - Sweep with a script: match the phrase, skip it if a region name is within 250 characters, and skip URLs, `t=` titles, book titles and official names (UNESCO "Tirwedd Llechi Gogledd-orllewin Cymru"). "The south-east" alone needs a hand-picked list (often Britain or a castle corner).

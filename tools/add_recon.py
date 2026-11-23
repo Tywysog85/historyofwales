@@ -23,22 +23,56 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 LOADER = """<script>
 /* History of Wales: the model and sky come in pieces (Cloudflare takes no file over 25 MiB); put them back, then start
-   the viewer. tools/add_recon.py wrote this. */
-(async function () {
-  var V = "__V__", el = document.querySelectorAll("script[data-parts]");
-  try {
-    await Promise.all([].map.call(el, async function (s) {
-      var n = +s.dataset.parts, bits = [];
-      for (var i = 0; i < n; i++) bits.push(fetch(s.id + "." + i + ".txt?v=" + V).then(function (r) { if (!r.ok) throw r.status; return r.text(); }));
-      s.textContent = (await Promise.all(bits)).join("");
-    }));
-  } catch (err) {
-    var l = document.getElementById("loading"); if (l) l.textContent = "The 3D could not load. Please check your connection and try again.";
-    return;
+   the viewer. tools/add_recon.py wrote this. Opened on its own (not in the place page's box, which already waited for a
+   tap), it shows the picture first and loads nothing big until the reader taps (site check, 23 Nov 2026). */
+(function () {
+  var V = "__V__", el = document.querySelectorAll("script[data-parts]"), gate = document.getElementById("hw-gate");
+  async function go() {
+    if (gate) gate.remove();
+    try {
+      await Promise.all([].map.call(el, async function (s) {
+        var n = +s.dataset.parts, bits = [];
+        for (var i = 0; i < n; i++) bits.push(fetch(s.id + "." + i + ".txt?v=" + V).then(function (r) { if (!r.ok) throw r.status; return r.text(); }));
+        s.textContent = (await Promise.all(bits)).join("");
+      }));
+    } catch (err) {
+      var l = document.getElementById("loading"); if (l) l.textContent = "The 3D could not load. Please check your connection and try again.";
+      return;
+    }
+    var a = document.createElement("script"); a.src = "app.js?v=" + V; document.body.appendChild(a);
   }
-  var a = document.createElement("script"); a.src = "app.js?v=" + V; document.body.appendChild(a);
+  var framed = false; try { framed = window.self !== window.top; } catch (e) { framed = true; }
+  if (!gate || framed || location.hash === "#go") go();
+  else document.getElementById("hw-go").addEventListener("click", go);
 })();
 </script>"""
+
+GATE = """<div id="hw-gate" style="position:fixed;inset:0;z-index:60;display:grid;place-items:center;padding:16px;background:#16221f url(poster.webp) center/cover no-repeat">
+<div style="background:#101b1bed;border:1px solid #d9ccb44b;border-radius:8px;padding:22px 24px;max-width:430px;text-align:center;color:#f1eadb;font-family:system-ui,sans-serif">
+<p style="margin:0 0 4px;color:#f0cf98;font-size:.85rem;letter-spacing:.08em">My own 3D reconstruction · Ifan</p>
+<p style="margin:0 0 14px;font:normal 1.7rem/1.1 Georgia,serif">__TITLE__</p>
+<button type="button" id="hw-go" style="background:#e4c18a;color:#221e17;border:0;border-radius:5px;padding:.7rem 1.3rem;font-size:1rem;font-weight:600;min-height:44px">Explore in 3D</button>
+<p style="margin:10px 0 14px;font-size:.85rem">About __MB__ MB to load: best on Wi-Fi.</p>
+<p style="margin:0;font-size:.9rem"><a href="__BACK__" style="color:#edca90">← __BACKTXT__</a> · <a href="https://historyofwales.cymru/" style="color:#edca90">History of Wales</a></p>
+</div></div>"""
+
+
+def gate(s, rid, mb):
+    """The tap-to-start screen and the site's own head tags. Ifan's model and code are not touched."""
+    sys.path.insert(0, os.path.join(ROOT, "src"))
+    import recon3d
+    import routes
+    r = recon3d.BY_ID.get(rid, {})
+    title = (r.get("title") or (rid.title(), ""))[0]
+    back = "https://historyofwales.cymru" + routes.url_for(f"place-{r.get('place', rid)}.html") + "#in-3d"
+    back_txt = title.split(" in about")[0].split(" in ")[0] + " page"
+    html = (GATE.replace("__TITLE__", title).replace("__MB__", str(mb)).replace("__BACK__", back).replace("__BACKTXT__", back_txt))
+    s = s.replace('<head>\n<base target="_blank">', "<head>", 1)   # every outside link in the notes already opens a new tab
+    if 'rel="canonical"' not in s:
+        s = s.replace("<title>", f'<link rel="canonical" href="https://historyofwales.cymru/recon/{rid}/">\n<title>', 1)
+    if 'id="hw-gate"' not in s:
+        s = s.replace("<body>", "<body>\n" + html, 1)
+    return s
 
 
 def main(outdir, rid):
@@ -66,8 +100,8 @@ def main(outdir, rid):
     with open(os.path.join(dest, "app.js"), "w", encoding="utf-8") as fh:
         fh.write(s[i + 8:j])
     s = s[:i] + LOADER.replace("__V__", V) + s[j + 9:]
-    # links in the notes open outside the frame
-    s = s.replace("<head>", '<head>\n<base target="_blank">', 1)
+    mb = round(sum(os.path.getsize(os.path.join(dest, f)) for f in os.listdir(dest)) / 1e6)
+    s = gate(s, rid, mb)
     with open(os.path.join(dest, "index.html"), "w", encoding="utf-8") as fh:
         fh.write(s)
     pics = [f for f in os.listdir(outdir) if f.endswith("-preview.jpg")] or [f for f in os.listdir(outdir) if f.endswith(".jpg")]

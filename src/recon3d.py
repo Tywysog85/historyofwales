@@ -38,6 +38,7 @@ RECONS = [
                 "https://archaeologydataservice.ac.uk/archiveDS/archiveDownload?t=arch-3493-1%2Fdissemination%2F169-170%2F08-Arch_Camb_170_Ashbee_193-229.pdf")]),
 ]
 BY_PLACE = {r["place"]: r for r in RECONS}
+BY_ID = {r["id"]: r for r in RECONS}
 _STATIC = os.path.join(os.path.dirname(os.path.abspath(__file__)), "static", "recon")
 
 
@@ -66,7 +67,7 @@ def place_block(pid, bi, e):
     return (f'<div class="rc-box" id="in-3d"><h2 class="sub-h">{bi(r["title"][0] + ", in 3D", r["title"][1] + ", mewn 3D")}</h2>'
             f'<div class="rc-stage" data-src="{e(url)}"><img src="recon/{rid}/poster.webp" alt="{e(r["title"][0])}, my 3D reconstruction" width="1200" height="800" loading="lazy" decoding="async">'
             f'<div class="rc-go"><button type="button" class="btn solid">{bi("Explore in 3D", "Crwydro mewn 3D")} →</button>'
-            f'<a class="btn" href="{e(url)}" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
+            f'<a class="btn" href="{e(url)}#go" target="_blank" rel="noopener">{bi("Open full screen", "Agor ar y sgrin gyfan")} ↗</a>'
             f'<small>{bi(f"About {r["mb"]} MB to load: best on Wi-Fi.", f"Tua {r["mb"]} MB i’w lwytho: gorau ar Wi-Fi.")}</small></div></div>'
             f'<p class="muted rc-credit">{bi("My own 3D reconstruction, made by Ifan for this site. The labels inside the 3D are in English.", "Fy ailgread 3D fy hun, a wnaed gan Ifan ar gyfer y wefan hon. Mae’r labeli yn y 3D yn Saesneg.")}</p>'
             f'{about}<p>{bi("What I built it from:", "O beth y’i hadeiladais:")}</p><ul class="rc-srcs">{srcs}</ul></div>')

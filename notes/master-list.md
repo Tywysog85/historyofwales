@@ -57,6 +57,7 @@ Finding things and look of the site:
 - Fix the broken outside links (124 at the 21 Nov count; the weekly PC check fixes them in batches).
 - Ifan's own 3D reconstructions, each one only when he says it is finished.
 - From the 23 Nov outside review, if Ifan wants: split the People and Picture Credits pages; the census table.
+- From the second 23 Nov site check: copy the 157 Wikimedia pictures onto the site (`tools/fetch_photos.py`); split or "show more" on the longest lists (People, Picture credits, On this day); lighter home page pictures (smaller thumbnails, fewer at first on phones). Detail in `TODO.md`.
 
 Checks and tidying:
 - Cysill checks of the Welsh: Eisteddfod, Wales for peace, Changed the world, the day-out planner, the Civil War pages, the inscribed stones.
