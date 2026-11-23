@@ -50,6 +50,8 @@ import saintpages as _SPG
 ALL = ALL + _SPG.PEOPLE  # every Welsh saint with a page of their own (src/saintpages.py)
 import constantine as _CON
 ALL = ALL + _CON.PEOPLE  # Constantine the Great and Saint Helena (src/constantine.py)
+import people2k as _K
+ALL = ALL + _K.PEOPLE  # poets from the Dictionary research of 23 November 2026 (src/people2k.py)
 
 # tuples in the site's people format: (slug, era, dates, nameEn, nameCy, epithetEn, epithetCy, bioEn, bioCy, wikipediaTitle)
 PEOPLE_NEW = [(p["id"], p["era"], p["d"], p["en"], p["cy"], p["eEn"], p["eCy"], p["bEn"], p["bCy"], p["w"]) for p in ALL]

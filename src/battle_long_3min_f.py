@@ -747,7 +747,7 @@ LONG["ewloe"] = dict(
 
 
 LONG["mon1157"] = dict(
-    people=["owain-gwynedd", "nest", "gwalchmai"],
+    people=["owain-gwynedd", "nest", "gwalchmai-ap-meilyr"],
     refs=REFS,
     en=[
         "While Henry II fought his way along the coast of Tegeingl in 1157, his fleet sailed round to Môn. Its men landed, plundered the churches of the island and were beaten the next day by the men of Môn, who rose against them, in Gerald’s words, ‘few against many, unarmed against armed’. A son of King Henry I fell in the fight, and the defeat helped bring the king to make peace with Owain Gwynedd.[[cite:b3f-brut-1157,b3f-gerald-mon,b3f-lloyd-1157]]",

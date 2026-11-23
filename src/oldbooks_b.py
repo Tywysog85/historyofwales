@@ -36,7 +36,7 @@ PAGES["white"] = dict(people=["rhydderch-ab-ieuan-llwyd", "john-davies-mallwyd",
   "Arhosodd y llyfr yng Ngheredigion am gyfnod a daeth yn ddiweddarach i dŷ Rhiwedog, ger y Bala. Erbyn tua 1634 roedd yn eiddo i John Jones o Gellilyfdy, ysgolhaig a chopïydd llawysgrifau diflino, ac erbyn hynny roedd wedi’i rannu’n ddwy gyfrol, fel y mae o hyd: mae Peniarth 4 yn dal y chwedlau a Pheniarth 5 y gweddill. O John Jones aeth i Robert Vaughan o’r Hengwrt, a chyda’i lyfrgell i Beniarth yn 1859. Prynodd Syr John Williams ef yn 1904 a’i roi i’r Llyfrgell Genedlaethol newydd. Fe’i hailrwymwyd yn 1940.",
  ])
 
-PAGES["hendregadredd"] = dict(people=["meilyr-brydydd", "gwalchmai", "cynddelw", "dafydd-ap-gwilym", "gwendoline-margaret-davies"],
+PAGES["hendregadredd"] = dict(people=["meilyr-brydydd", "gwalchmai-ap-meilyr", "cynddelw", "dafydd-ap-gwilym", "gwendoline-margaret-davies"],
  links=[("literature.html#tywysogion", "The Poets of the Princes", "Beirdd y Tywysogion"), ("person-dafydd-ap-gwilym.html", "Dafydd ap Gwilym", "Dafydd ap Gwilym")],
  pEn=[
   "|| Begun | soon after 1282, probably at Strata Florida",
