@@ -258,7 +258,9 @@ def pack_page(i, era):
           "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by-nc/4.0/"}
     return page(f"pack-{eid}.html", f'{era["en"]}: teacher pack, Curriculum for Wales · History of Wales',
                 f'A free printable pack on {era["en"]} ({era["spanEn"]}) for the Curriculum for Wales: enquiry questions, key words, a timeline, people, places, a source and activities for each progression step.',
-                main, era=eid, ld=ld, active="teachers.html", track=f"pack:{eid}")
+                main, era=eid, ld=ld, active="teachers.html", track=f"pack:{eid}",
+                cy=(f'{era["cy"]}: pecyn i athrawon, y Cwricwlwm i Gymru · Hanes Cymru',
+                    f'Pecyn am ddim i’w argraffu ar {era["cy"]} ({era.get("spanCy") or era["spanEn"]}) ar gyfer y Cwricwlwm i Gymru: cwestiynau, geiriau allweddol, llinell amser, pobl, lleoedd, ffynhonnell a gweithgareddau.'))
 
 
 def pages():

@@ -63,7 +63,73 @@ TITLES = {
     "era-industrial.html": "Industrial Wales (1800–1914)",
     "era-modern.html": "Twentieth-century Wales (1914–1997)",
     "era-today.html": "Wales today: devolution and the Senedd (1997–today)",
+    # the pages Google showed most in the week to 22 Nov 2026 (notes/searchconsole-latest.json), in the words people searched
+    "event-tonypandy-riots.html": "Tonypandy riots 1910: Rhondda miners, police and troops",
+    "town-port-eynon.html": "Port Eynon (Porth Einon), Gower: history and name",
+    "town-milford-haven.html": "Milford Haven (Aberdaugleddau): history and name",
+    "event-the-welsh-tract.html": "The Welsh Tract, Pennsylvania (1682): Welsh Quakers in America",
+    "story-longbow.html": "The Welsh longbow: the bow of Gwent that won Crécy and Agincourt",
+    "event-the-britannia-bridge.html": "The Britannia Bridge over the Menai Strait (1850)",
+    "event-owain-gwynedd-dies.html": "Owain Gwynedd dies (1170): king and Prince of the Welsh",
+    "place-chirk.html": "Chirk Castle (Castell y Waun): history of the border castle",
+    "legend-dragons.html": "The red dragon and the white: how Wales got its dragon",
+    "place-stadiwm.html": "Principality Stadium, Cardiff: the national stadium of Wales",
 }
+DESCS = {   # hand-written search descriptions for the same pages (under 160 characters)
+    "event-tonypandy-riots.html": "In November 1910 striking miners of the Rhondda clashed with police at Tonypandy, and troops were sent into the valleys. The story of the riots.",
+    "town-port-eynon.html": "Port Eynon on the south coast of Gower: a village of oyster fishermen, mariners and quarrymen, near Paviland Cave and the Red Lady of Paviland.",
+    "town-bridgend.html": "Bridgend, Pen-y-bont ar Ogwr, the end of the bridge on the Ogmore: a market town since the sixteenth century, between the castles of Newcastle and Coity.",
+    "event-the-britannia-bridge.html": "Robert Stephenson’s tubular iron bridge of 1850 carried the railway across the Menai Strait to Môn. How it was built, and what became of it.",
+    "legend-dragons.html": "Why King Gwrtheyrn’s tower on Dinas Emrys kept falling down, the two dragons found beneath it, and how the red dragon became the dragon of Wales.",
+}
+
+
+# Welsh search titles and descriptions for a page's cy/ twin: page(..., cy=(title, desc)) fills it, welshpages.split() reads it.
+# Without one the Welsh page takes its h1 and its lede (titles sweep, 23 Nov 2026).
+CY = {}
+TITLES_CY = {
+    "castles.html": "Cestyll Cymru: map o bob castell yng Nghymru",
+    "event-owain-gwynedd-dies.html": "Marw Owain Gwynedd (1170): brenin a Thywysog y Cymry",
+    "town-port-eynon.html": "Porth Einon (Port Eynon), Gŵyr: hanes a’r enw",
+    "place-chirk.html": "Castell y Waun (Chirk): hanes y castell ar y ffin",
+    "legend-dragons.html": "Y ddraig goch a’r ddraig wen: sut cafodd Cymru ei draig",
+    "timeline.html": "Llinell amser hanes Cymru: 230,000 CC hyd heddiw",
+    "people.html": "Pobl enwog Cymru o bob oes",
+    "map.html": "Map hanes Cymru: safleoedd hanesyddol a theyrnasoedd",
+    "legends.html": "Chwedlau Cymru: Arthur, y Mabinogi a mwy",
+    "stories.html": "Ysgrifau hir ar hanes Cymru",
+    "quiz.html": "Cwis hanes Cymru",
+    "teachers.html": "Hanes Cymru i athrawon ac ysgolion",
+    "names.html": "Cyfenwau Cymreig a’u hystyr",
+}
+
+
+# First words of a "what they are known for" line that keep their capital after the name and a colon.
+_KEEP_CAP = set("""Alfred’s Arthur’s Augusta British Briton Cadog Cadog’s Cadwaladr Conwy’s Dracula Dracula’r Edward Falklands Germanus Garmon
+Gwerthefyr Hywel I International Jemima Lawrence Llanddowror Llywelyn Lynn MP AS Nobel Nye Olympic Paralympic Oscar Owain Plaid Q Rhodri
+Richard Ryan Sparky Telecoms Tiger Victoria Vortimer Wales’s Welsh Welsh-speaking Woosie Shakespeare Grande Merthyr Total Top Bardd
+King King, Queen Prince Princess Saint Lady Lord Earl Archbishop Emperor Empress Brenin Brenin, Brenhines Tywysog Tywysoges Sant Santes
+Arglwydd Arglwyddes Iarll Archesgob Ymerawdwr Ymerodres Nawddsant Nawddsantes""".split())
+
+
+def with_role(name, role, suffix, limit=65):
+    """'Edward Lhuyd: naturalist and linguist · History of Wales' when it fits, so a search result says who they were.
+    Too long with the ending: without it; too long even then: the name alone, as before (titles sweep, 23 Nov 2026)."""
+    role = re.sub(r"\s+", " ", role or "").strip().rstrip(".")
+    if not role or role.lower().startswith(name.lower()) or len(role) < 4:
+        return name + suffix
+    first = role.split(" ", 1)[0]
+    if first in ("Of", "From", "O", "O’r"):   # "Thomas Charles of Bala"
+        t = f"{name} {role[0].lower()}{role[1:]}"
+        return t + suffix if len(t + suffix) <= limit else (t if len(t) <= limit else name + suffix)
+    if first in ("Who", "To", "Those", "Roeddwn"):
+        return name + suffix
+    if first not in _KEEP_CAP and not (first.isupper() and len(first) > 1):
+        role = role[0].lower() + role[1:]
+    t = f"{name}: {role}"
+    if len(t + suffix) <= limit:
+        return t + suffix
+    return t if len(t) <= limit else name + suffix
 
 
 def title_for(path, title):
@@ -98,6 +164,10 @@ def tidy_desc(desc, limit=160):
     desc = re.sub(r"\s+", " ", desc or "").strip()
     if len(desc) <= limit:
         return desc
+    # whole sentences read better in Google than a line cut off with "…" (titles sweep, 23 Nov 2026)
+    ends = [m.end() for m in re.finditer(r"[.!?’”)](?= [A-ZÀ-ÝŴŶ‘“(0-9])", desc[:limit]) if m.end() >= 90]
+    if ends and desc[ends[-1] - 1] in ".!?’”)" and not re.search(r"\b(?:c|St|Mr|Dr|No|ap|ab)\.$|\b[A-Z]\.$", desc[: ends[-1]]):
+        return desc[: ends[-1]]
     cut = desc[: limit - 1]
     cut = cut[: cut.rfind(" ")] if " " in cut else cut
     return cut.rstrip(" ,;:–—-") + "…"

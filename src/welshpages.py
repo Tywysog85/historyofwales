@@ -74,6 +74,21 @@ def _text(fragment):
     return re.sub(r"\s+", " ", _html.unescape(t)).strip()
 
 
+from seo import CY as SEO_CY, TITLES_CY  # noqa: E402  (Welsh search titles: page(..., cy=...) and hub titles)
+
+
+def _lede_cy(doc):
+    """The first real paragraph of the page (not the crumbs, byline or a button row), for the description."""
+    main = doc.split('<main id="main">', 1)[-1]
+    for m in re.finditer(r'<p\b([^>]*)>(.*?)</p>', main, re.S):
+        if re.search(r'class="(?:crumbs|byline|share|eyebrow|m-dates|visit-small|pager|hero-credit|span)', m.group(1)):
+            continue
+        t = _text(m.group(2))
+        if len(t) >= 60:
+            return t
+    return ""
+
+
 def _first(doc, pattern):
     m = re.search(pattern, doc, re.S)
     return _text(m.group(1)) if m else ""
@@ -299,14 +314,19 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
         cy = attr_lang(_strip_lang(doc, "l-en"), "cy")
         cy = _swap_data_cy(cy)
         h1 = _first(cy, r"<h1\b[^>]*>(.*?)</h1>")
-        lede = _first(cy, r'<p class="lede"[^>]*>(.*?)</p>') or _first(cy, r'<main id="main">.*?<p\b[^>]*>(.{80,}?)</p>')
+        lede = _first(cy, r'<p class="lede"[^>]*>(.*?)</p>') or _lede_cy(cy)
         en_title = _first(doc, r"<title>(.*?)</title>")
         if name == "index.html" or not h1:
             title = en_title.replace("History of Wales", "Hanes Cymru") if name != "index.html" else "Hanes Cymru: o’r bobl gyntaf hyd heddiw"
         else:
             title = h1 if "Hanes Cymru" in h1 else f"{h1} · Hanes Cymru"
+        mine = SEO_CY.get(name) or (None, None)
+        if mine[0]:
+            title = mine[0]
+        if name in TITLES_CY:   # hand-written ones win
+            title = TITLES_CY[name] + _SUFFIX_CY
         title = tidy_title(title)
-        desc = tidy_desc(lede) if lede else None
+        desc = tidy_desc(mine[1] or lede) if (mine[1] or lede) else None
         if name == "index.html":
             desc = ("Hanes Cymru o’r bobl gyntaf hyd y Senedd: brenhinoedd, tywysogion, cestyll, seintiau a beirdd, "
                     "gyda llinell amser, map a gemau. Yn Gymraeg ac yn Saesneg.")  # under 160 characters, so Google shows it all
@@ -344,7 +364,7 @@ def split(pages, base_url, lang_boot, lang_js, tidy_title, tidy_desc):
 # A Welsh title comes from the page's heading, so two pages on one subject shared a title: the person and their event
 # (Owain Gwynedd), the legend and its Mabinogi guide, an age and its teacher pack. The audit of November 2026 found 56.
 # Where titles clash, each page of these kinds says what it is; an event gives its year, as the English title does.
-_KIND_CY = {"pack-": "pecyn i athrawon", "trail-": "llwybr", "story-": "erthygl", "legend-": "y chwedl",
+_KIND_CY = {"battle-": "brwydr", "pack-": "pecyn i athrawon", "trail-": "llwybr", "story-": "erthygl", "legend-": "y chwedl",
             "mabinogi-": "canllaw i’r chwedl", "topic-": "canllaw"}
 _SUFFIX_CY = " · Hanes Cymru"
 
@@ -391,8 +411,14 @@ def _unique_titles(out, tidy_title):
                         continue
                 else:   # still the same: two people with one Welsh name (Caradog) also give their English name
                     en_name = en.split(" · ")[0]
-                    if not en_name or en_name == head:
+                    if page.startswith("person-"):   # "Caradog: king of …": the name only
+                        en_name = en_name.split(": ")[0]
+                    book = re.search(r" o ([^.:]{4,60})\.$", _first(out[name], r'<meta name="description" content="([^"]*)"'))
+                    if page.startswith("library-") and book:   # one chapter in two old histories: say which book
+                        new = f"{head} ({book.group(1)})"
+                    elif not en_name or en_name == head:
                         continue
-                    new = f"{head} ({en_name})"
+                    else:
+                        new = f"{head} ({en_name})"
                 if new != head:
                     out[name] = _set_title(out[name], tidy_title(new + _SUFFIX_CY))

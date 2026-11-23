@@ -219,12 +219,14 @@ def town_page(r, i, rows):
                     + f'<a class="btn solid" href="towns.html#tw-{g["RP"].slug(la)}">{bi(f"More in {la}", f"Mwy {yn_lle(la_cy)}")} →</a></div>')
 
     title = f"{en_name} ({r['cy']}): history and name" if two else f"{en_name}: history and name"
-    desc = f"The history of {en_name}" + (f" ({r['cy']})" if two else "") + f", {la}: what the name means, its story, and the historic places and people nearby. " + r["hEn"]
+    # the town's own story first, so the search result says something only this town can (titles sweep, 23 Nov 2026)
+    desc = r["hEn"].rstrip() + f" The history of {en_name}" + (f" ({r['cy']})" if two else "") + f", {la}: what the name means and the places nearby."
+    tCy = (f"{r['cy']} ({en_name}): hanes a’r enw" if two else f"{r['cy']}: hanes a’r enw") + " · Hanes Cymru"
     ld = {"@context": "https://schema.org", "@type": "Place", "name": en_name, "alternateName": r["cy"], "description": r["hEn"],
           "geo": {"@type": "GeoCoordinates", "latitude": r["lat"], "longitude": r["lon"]},
           "containedInPlace": {"@type": "AdministrativeArea", "name": la}, "sameAs": g["WIKI"] + TWW.wiki(r["en"])}
     return page(href(r), f"{title} · History of Wales", desc, main, era=era, ld=ld, og_type="place", active="reference.html",
-                track=f"town:{tid[5:]}", extra=g["TN_JS"] if then_now else "")
+                track=f"town:{tid[5:]}", extra=g["TN_JS"] if then_now else "", cy=(tCy, None))
 
 
 def _english_only(r):

@@ -407,7 +407,7 @@ def further(key, wiki, place=None):
 # ---------- shared head tags ----------
 def head_tags(title, desc, path, og_type="website", image=None):
     url = BASE_URL + path
-    title, desc = SEO.tidy_title(SEO.title_for(path, title)), SEO.tidy_desc(desc)
+    title, desc = SEO.tidy_title(SEO.title_for(path, title)), SEO.tidy_desc(SEO.DESCS.get(path, desc))
     t = (f'<title>{e(title)}</title>\n<meta name="description" content="{e(desc)}">\n<link rel="canonical" href="{url}">\n'
          '<meta name="theme-color" content="#0e1118">\n<link rel="icon" href="favicon.svg" type="image/svg+xml">\n'
          '<link rel="apple-touch-icon" href="apple-touch-icon.png">\n<link rel="manifest" href="manifest.webmanifest">\n'
@@ -729,14 +729,30 @@ def unique_titles_en(pages):
                 new = base + ", saint"
             elif name.startswith("text-") and any(n.startswith("story-") for n in names):
                 new = base + ": the text"
+            elif h and re.search(r" \(\d+ of \d+\)$", h):   # "Gildas, On the Ruin of Britain (2 of 3)": say which part
+                new = h.replace(" (", ", part ", 1).rstrip(")")
+            elif h and h.lower().startswith(base.lower()) and len(h) > len(base):
+                new = h
             elif h and h.lower() not in base.lower():
-                new = f"{h} · {base}"
-            else:
-                continue
+                new = f"{h} · {base}" if len(f"{h} · {base}") <= 65 else h   # too long: the cut would take the h1 off again
+            else:   # the parts of one library book, or poems in one series: the part number or the poem's first words
+                d = re.search(r'<meta name="description" content="([^"]*)"', pages[name])
+                d = html.unescape(d.group(1)) if d else ""
+                part = re.search(r"\((\d+) of (\d+)\)", d) or re.search(r", part (\d+)\b", d)
+                first = re.match(r"‘([^’]{4,40})’", d)
+                if part:
+                    new = f"{base}, part {part.group(1)}" + (f" of {part.group(2)}" if part.lastindex == 2 else "")
+                elif first:
+                    new = f"{base}: ‘{first.group(1)}’"
+                else:
+                    continue
             pages[name] = set_title(pages[name], SEO.tidy_title(new + (sfx if t.endswith(sfx) else "")))
 
 
-def page(path, title, desc, main_html, era=None, og_type="article", ld=None, active="", track="", extra=""):
+def page(path, title, desc, main_html, era=None, og_type="article", ld=None, active="", track="", extra="", cy=None):
+    """cy=(Welsh title, Welsh description) for the cy/ twin's <title> and description (either may be None)."""
+    if cy:
+        SEO.CY[path] = cy
     main_html = PX.dress(path, era, main_html)
     rf = LIB.top_btn(path)   # the big "Read it in full" button just under the title (src/library.py, Ifan 19 Nov 2026)
     if rf:   # in the title block, under the line that sums the page up, so it shows on the first screen
@@ -1574,7 +1590,8 @@ def person_page(p):
     ld.update(person_ld_dates(slug, p[2]))
     if p[9]:
         ld["sameAs"] = WIKI + p[9]
-    return page(f"person-{slug}.html", f"{p[3]} · History of Wales", p[7], main, era=eid, ld=ld, og_type="profile", track=f"person:{slug}")
+    return page(f"person-{slug}.html", SEO.with_role(p[3], p[5], SEO.SUFFIX), p[7], main, era=eid, ld=ld, og_type="profile", track=f"person:{slug}",
+                cy=(SEO.with_role(p[4], p[6], " · Hanes Cymru"), None))
 
 
 def person_ld_dates(slug, dates):
@@ -1762,7 +1779,8 @@ def trail_page(t, i):
                       + (prose_bi(TRR.ADD[t["id"]]["en"], TRR.ADD[t["id"]]["cy"], "story prose") if t["id"] in TRR.ADD else ""), top=True)
             + section(f'<ol class="era-events trail">{"".join(trail_item(it) for it in trail_stops(t))}</ol>', "Stops on the trail", "Arosfannau ar y llwybr")
             + section(f'<div class="pager"><a class="btn" href="trails.html">← {bi("All trails", "Pob llwybr")}</a><a class="btn solid" href="trail-{nxt["id"]}.html">{bi(nxt["en"], nxt["cy"])} →</a></div>'))
-    return page(f"trail-{t['id']}.html", f'{t["en"]} · History of Wales', t["introEn"][0], main, era="medieval", active="trails.html")
+    return page(f"trail-{t['id']}.html", f'{t["en"]}: a Welsh history trail · History of Wales', t["introEn"][0], main, era="medieval", active="trails.html",
+                cy=(f'{t["cy"]}: llwybr drwy hanes Cymru · Hanes Cymru', t["introCy"][0]))
 
 
 def trails_index():
