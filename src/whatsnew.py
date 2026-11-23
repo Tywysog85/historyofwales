@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Denbigh and Aberystwyth castles, in full", "Cestyll Dinbych ac Aberystwyth, yn llawn",
+     "Six more ten-minute pages: Denbigh, the court of Dafydd ap Gruffudd where the war of 1282 began, with Humphrey Llwyd, the Denbigh map-maker, and the battle of Denbigh Green and the long siege of 1646; and Aberystwyth, with the Welsh capture of the castle in 1282, the war of 1294 and 1295, and Owain Glyndŵr’s years there until 1409.",
+     "Chwe tudalen deng munud arall: Dinbych, llys Dafydd ap Gruffudd lle dechreuodd rhyfel 1282, gyda Humphrey Llwyd, y mapiwr o Ddinbych, a brwydr Lawnt Dinbych a gwarchae hir 1646; ac Aberystwyth, gyda chipio’r castell gan y Cymry yn 1282, rhyfel 1294 a 1295, a blynyddoedd Owain Glyndŵr yno hyd 1409.",
+     "place-denbigh-castle.html"),
     ("2026-11-23", "Fifty-three more saints of Wales", "Hanner cant a thri yn rhagor o saint Cymru",
      "Fifty-three more saints now have pages of their own, in English and Welsh, each with their family, churches, wells and feast days: among them Hywyn of Aberdaron, Trillo of Rhos, Peris of Nant Peris, Cynhafal, Cynwyl, Canna of Llangan, Baruc of Barry, Edern of Bodedern and Meugan.",
      "Mae gan hanner cant a thri yn rhagor o saint eu tudalen eu hunain bellach, yn Saesneg a Chymraeg, pob un gyda’i deulu, ei eglwysi, ei ffynhonnau a’i wyliau: yn eu plith Hywyn o Aberdaron, Trillo o Ros, Peris o Nant Peris, Cynhafal, Cynwyl, Canna o Langan, Baruc o’r Barri, Edern o Fodedern a Meugan.",

@@ -255,9 +255,9 @@ add("Q1428846", "crown", "Edward I", "Edward I", "from 1277",
     "The first of Edward’s castles in Wales, a day’s march from Chester, with a great tower standing apart from the rest.",
     "Y cyntaf o gestyll Edward yng Nghymru, daith diwrnod o Gaer, gyda thŵr mawr yn sefyll ar wahân i’r gweddill.")
 add("Q319745", "crown", "Edward I", "Edward I", "from 1277",
-    "Owain Glyndŵr took it in 1404 and held it until 1408. In the Civil War it housed a royal mint for Welsh silver.",
-    "Cipiodd Owain Glyndŵr ef yn 1404 a’i ddal tan 1408. Yn y Rhyfel Cartref roedd bathdy brenhinol yma ar gyfer arian Cymru.",
-    ["person-owain-glyndwr.html"])
+    "The Welsh took it in 1282, and Owain Glyndŵr held it from 1404 until 1408. From 1637 to 1642 it housed a royal mint for Welsh silver.",
+    "Cipiodd y Cymry ef yn 1282, a daliodd Owain Glyndŵr ef o 1404 tan 1408. O 1637 hyd 1642 roedd bathdy brenhinol yma ar gyfer arian Cymru.",
+    ["place-aberystwyth-castle.html", "battle-aberystwyth-and-the-castles-of-the-south.html", "battle-aberystwyth-and-harlech-retaken.html", "battle-owain-takes-harlech-and-aberystwyth.html", "event-the-kings-mint-at-aberystwyth.html", "person-owain-glyndwr.html"])
 add("Q4986692", "crown", "Edward I, on an earlier Norman motte", "Edward I, ar fwnt Normanaidd cynharach", "1277",
     "Only the great earthworks remain. Llywelyn ap Gruffudd fell at Cilmeri, three miles away, on 11 December 1282.",
     "Dim ond y gwrthgloddiau mawr sy’n aros. Syrthiodd Llywelyn ap Gruffudd yng Nghilmeri, dair milltir i ffwrdd, ar 11 Rhagfyr 1282.",
@@ -359,7 +359,8 @@ add("Q7859519", "norman", "Robert of Rhuddlan", "Robert o Ruddlan", "1073",
     ["person-gruffudd-ap-llywelyn.html"])
 add("Q1186885", "norman", "Henry de Lacy, Earl of Lincoln", "Henry de Lacy, Iarll Lincoln", "from 1282",
     "Built over the court of Dafydd ap Gruffudd, with a triple-towered gatehouse.",
-    "Fe’i codwyd dros lys Dafydd ap Gruffudd, gyda phorthdy tri thŵr.")
+    "Fe’i codwyd dros lys Dafydd ap Gruffudd, gyda phorthdy tri thŵr.",
+    ["place-denbigh-castle.html", "battle-denbigh-green.html", "person-humphrey-llwyd.html", "person-dafydd-ap-gruffudd.html"])
 add("Q3403676", "norman", "Begun by Dafydd ap Gruffudd; finished by Reginald de Grey", "Dechreuwyd gan Ddafydd ap Gruffudd; fe’i gorffennwyd gan Reginald de Grey", "from 1277",
     "Owain Glyndŵr’s rising began with an attack on Ruthin in September 1400.",
     "Dechreuodd gwrthryfel Owain Glyndŵr gydag ymosodiad ar Ruthun ym Medi 1400.",

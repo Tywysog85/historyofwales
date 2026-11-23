@@ -95,5 +95,6 @@ PLACE_PHOTOS.update({
 })
 
 PLACE_PHOTOS.update({
+ "denbigh-castle": ("Castell_Dinbych,_Dinbych,_Sir_Ddinbych_(Denbigh_Castle,_Wales)_-_Grade_1_listed_15.jpg", "Denbigh Castle on its rock above the town and the Vale of Clwyd", "Castell Dinbych ar ei graig uwchben y dref a Dyffryn Clwyd", "Llywelyn2000, CC BY-SA 4.0"),
  "cardiff-castle": ("Cardiff Castle keep 2018.jpg", "The twelve-sided Norman keep of Cardiff Castle on its mound, inside the line of the Roman fort", "Gorthwr Normanaidd deuddeg ochr Castell Caerdydd ar ei fwnt, o fewn llinell y gaer Rufeinig", "DeFacto, CC BY-SA 4.0"),
 })
