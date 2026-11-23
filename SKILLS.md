@@ -189,6 +189,11 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - English: needs a word list (dwyl `words_alpha.txt`, fetched to scratch); long s (f) mended where only the s word is English; line-break hyphens joined. Welsh: two or more other scans must agree; Skene's special w (d, C, O, G, 6) and c/e swaps are left alone; `--nu` for books already made by voting.
 - Other scans: archive.org advancedsearch by title (Google copies `...skengoog`, ECCO `bim_eighteenth-century_...`). Check a doubtful vote on the page picture: `BookReader/BookReaderImages.php?zip=...&file=..._NNNN.jp2&scale=2`, page found by `fulltext/inside.php?item_id=..&q=word`.
 - Re-run it after any make_*.py rebuild of four-ancient-books, iolo-poems-1794 or barddoniaeth-dafydd-ab-gwilym.
+### A chart page drawn from data already on the site (Who ruled Wales when?, 23 November 2026)
+- `chart_page()` in `build.py` reads `src/royal.py` only (REALMS, MOST, PRINCES): no ruler is typed twice. Page `kings-chart.html` = /en/kings/chart.
+- Bars: CSS only, `left`/`width` as % of AD 400 to 1420; an overlay box (`.rc-ov`) starts where the track starts, so a band (1055–1063) lines up on PC and phone.
+- Centuries go down the page, kingdoms are cards in a grid (two a row on phones). Names link to a person page if one has that name, else the ruler's anchor on the kingdom page (`ruler_anchor`).
+- Filter chips hide cards with `hidden`; `.chip` sets `display`, so add `.chip[hidden] { display: none }`.
 
 ## Older entries
 

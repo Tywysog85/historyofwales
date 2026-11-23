@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?",
+     "A new chart sets every Welsh kingdom side by side: Gwynedd, Powys, Deheubarth, Gwent, Glywysing, Brycheiniog and the Old North, each as a bar through time, and then century by century from AD 400 to 1415, who was ruling each of them, with every name linked to its story.",
+     "Mae siart newydd yn gosod pob teyrnas yng Nghymru ochr yn ochr: Gwynedd, Powys, Deheubarth, Gwent, Glywysing, Brycheiniog a’r Hen Ogledd, pob un yn far drwy’r canrifoedd, ac yna ganrif wrth ganrif o 400 OC hyd 1415, pwy oedd yn rheoli pob un, gyda phob enw’n arwain at ei hanes.",
+     "kings-chart.html"),
     ("2026-11-23", "Kidwelly and Carreg Cennen castles, in full", "Cestyll Cydweli a Charreg Cennen, yn llawn",
      "Eight more ten-minute pages: Kidwelly, with Gwenllian ferch Gruffudd, the battle of Maes Gwenllian in 1136, the great Welsh revolt of 1136 and 1137, and Owain Glyndŵr’s attacks of 1403; and Carreg Cennen on its crag, with Rhys Gryg, prince of Deheubarth, and Glyndŵr’s siege of 1403 told from the keeper’s own letter.",
      "Wyth tudalen deng munud arall: Cydweli, gyda Gwenllian ferch Gruffudd, brwydr Maes Gwenllian yn 1136, gwrthryfel mawr y Cymry yn 1136 a 1137, ac ymosodiadau Owain Glyndŵr yn 1403; a Charreg Cennen ar ei chraig, gyda Rhys Gryg, tywysog Deheubarth, a gwarchae Glyndŵr yn 1403 wedi’i adrodd o lythyr y ceidwad ei hun.",

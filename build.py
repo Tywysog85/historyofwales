@@ -493,7 +493,7 @@ def cy_key(w):
 NAV_GROUPS = [
     # the twelve ages, each with its dates, so a newcomer can tell the Age of Kings from the Age of Princes (Ifan, 2026-11-12)
     ("The twelve ages", "Y deuddeg oes", [(f'era-{x["id"]}.html', x["en"], x["cy"], x["spanEn"], x["spanCy"]) for x in D.ERAS]),
-    ("Explore", "Archwilio", [("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("play.html", "Play: games and quizzes", "Chwarae: gemau a chwisiau"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("questions.html", "Quick answers", "Atebion cyflym"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"),
+    ("Explore", "Archwilio", [("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("play.html", "Play: games and quizzes", "Chwarae: gemau a chwisiau"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("a-z.html", "The A to Z of Welsh history", "A i Y hanes Cymru"), ("questions.html", "Quick answers", "Atebion cyflym"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"),
                               ("castles.html", "Castles map", "Map y cestyll"), ("battles.html", "Battles of Wales", "Brwydrau Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"),
                               ("trails.html", "Themed trails", "Llwybrau thema"), ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"),
                               ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("today.html", "Today’s picture to share", "Llun heddiw i’w rannu")]),
@@ -658,7 +658,7 @@ def footer():
     # On phones site.js closes them, so the footer is four tappable headings instead of 1,600 px of links.
     eras_col = (f'<details class="fcol" open><summary class="eyebrow">{bi("The twelve ages", "Y deuddeg oes")}</summary><ul>' + "".join(
         f'<li><a href="era-{x["id"]}.html">{bi(x["en"], x["cy"])} <span class="m-dates">{bi(x["spanEn"], x["spanCy"])}</span></a></li>' for x in D.ERAS) + "</ul></details>")
-    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
+    explore = [("timeline.html", "Timeline", "Llinell amser"), ("map.html", "Map of Wales", "Map Cymru"), ("people.html", "People", "Pobl"), ("firsts.html", "Welsh world firsts", "Cymru oedd y cyntaf"), ("kings.html", "Kings and princes", "Brenhinoedd a thywysogion"), ("kings-chart.html", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?"), ("family-trees.html", "Royal family trees", "Coed teulu brenhinol"), ("family-history.html", "Your Welsh family", "Eich teulu Cymreig"), ("saints.html", "Saints of Wales", "Seintiau Cymru"), ("castles.html", "Castles of Wales", "Cestyll Cymru"), ("visit.html", "Plan a day out", "Cynllunio diwrnod allan"), ("trails.html", "Themed trails", "Llwybrau thema"),
                ("towns.html", "Towns and villages", "Trefi a phentrefi"), ("courts.html", "The princes’ courts in 3D", "Llysoedd y tywysogion mewn 3D"), ("topic-buildings.html", "Houses and buildings", "Tai ac adeiladau"), ("browse.html", "Browse everything, A to Z", "Pori popeth, A i Y"), ("reference.html", "Look it up", "Chwilio’r hanes"), ("topics.html", "Topic guides", "Canllawiau pwnc"),
                ("gallery.html", "Photo gallery", "Oriel luniau"), ("then-and-now.html", "Then and now", "Ddoe a heddiw"), ("onthisday.html", "On this day", "Ar y dydd hwn"), ("index.html#language", "The Welsh language", "Yr iaith Gymraeg"), ("welsh.html", "Learn Welsh", "Dysgu Cymraeg")]
     read = [("whatsnew.html", "What’s new", "Beth sy’n newydd"), ("stories.html", "Long reads", "Erthyglau"), ("legends.html", "Legends", "Chwedlau"), ("mabinogion.html", "The Mabinogion", "Y Mabinogion"), ("laws.html", "The Laws of Hywel Dda", "Cyfreithiau Hywel Dda"), ("literature.html", "Welsh literature", "Llenyddiaeth Gymraeg"), ("books.html", "The great books of Wales", "Llyfrau mawr Cymru"), ("manuscripts.html", "Medieval manuscripts", "Llawysgrifau canoloesol"), ("texts.html", "The old Welsh texts", "Yr hen destunau Cymraeg"), ("library.html", "The old books in full", "Yr hen lyfrau yn llawn"), ("triads.html", "The Welsh Triads", "Trioedd Ynys Prydain"), ("symbols.html", "Symbols and traditions", "Symbolau a thraddodiadau"),
@@ -4231,6 +4231,9 @@ def kings_page():
             + section(one, top=True)
             + section(lst(RY.MOST), "Kings who ruled most or all of Wales", "Brenhinoedd a reolodd y rhan fwyaf o Gymru neu’r cyfan ohoni")
             + section('<span id="princes"></span>' + lst(RY.PRINCES) + f'<p class="lede" style="margin-top:1.5rem">{bi(RY.CODA["en"], RY.CODA["cy"])} <a href="person-harri-tudur.html">{bi("Harri Tudur", "Harri Tudur")} →</a></p>', "Princes of Wales", "Tywysogion Cymru")
+            + section(f'<div class="behind one-king wl-card"><p class="eyebrow">{bi("AD 400 – 1415 · The kingdoms side by side", "400 OC – 1415 · Y teyrnasoedd ochr yn ochr")}</p><h2>{bi("Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?")}</h2>'
+                      f'<p>{bi("See every kingdom at once: a chart of Gwynedd, Powys, Deheubarth, Gwent and the rest through time, and century by century, who was ruling each of them.", "Gwelwch bob teyrnas ar unwaith: siart o Wynedd, Powys, Deheubarth, Gwent a’r lleill drwy’r canrifoedd, a ganrif wrth ganrif, pwy oedd yn rheoli pob un.")}</p>'
+                      f'<a class="wl" href="kings-chart.html">{bi("Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?")}</a></div>')
             + section(f'<div class="behind one-king wl-card"><p class="eyebrow">{bi("Rhodri Mawr to Harri Tudur", "Rhodri Mawr i Harri Tudur")}</p><h2>{bi("Royal family trees", "Coed teulu brenhinol")}</h2>'
                       f'<p>{bi("The royal houses of Wales were one great family. See how Gwynedd, Deheubarth, Powys and Gwent married into one another, and how their blood came to the throne at Bosworth with Harri Tudur. Tap anyone to light up their line.", "Un teulu mawr oedd tai brenhinol Cymru. Gwelwch sut y priododd Gwynedd, Deheubarth, Powys a Gwent â’i gilydd, a sut y daeth eu gwaed i’r orsedd yn Bosworth gyda Harri Tudur. Tapiwch unrhyw un i oleuo’i linach.")}</p>'
                       f'<a class="wl" href="family-trees.html">{bi("Royal family trees", "Coed teulu brenhinol")}</a></div>')
@@ -4254,6 +4257,171 @@ import re as _re
 def _ft_slug(s):
     s = s.lower().replace("ŵ", "w").replace("â", "a").replace("ô", "o").replace("’", "")
     return _re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+# ---------- who ruled Wales when? (kings-chart.html, Ifan 19 Nov 2026) ----------
+# Every kingdom side by side: a bar chart of the kingdoms through time, then the centuries down the page with each
+# kingdom's rulers in that century. All the data is src/royal.py; nothing is typed in twice.
+CHART_TOP = dict(id="wales", en="Over Wales: great kings and Princes of Wales", cy="Dros Gymru: brenhinoedd mawr a Thywysogion Cymru")
+
+
+def _chart_years(dates):
+    """'c. 500–534' -> (500, 534); 'fl. c. 450' -> (450, 450); '1400–c. 1415' -> (1400, 1415)."""
+    n = [int(v) for v in _re.findall(r"\d{3,4}", dates)]
+    return (n[0], n[-1]) if n else (None, None)
+
+
+def chart_page():
+    people = {}
+    for p in D.PEOPLE:
+        people.setdefault(p[3], f"person-{p[0]}.html")
+
+    def href(x, rid, anchor):
+        if (x["link"] or "").startswith("person-"):
+            return x["link"]
+        return people.get(x["name"]) or people.get(x["name"].split(" (")[0]) or f"kings-{rid}.html#{anchor}"
+
+    lanes = [dict(r=CHART_TOP, rulers=[(x, x["link"] or "kings.html") for x in RY.MOST + RY.PRINCES if x["name"] != "The Lord Rhys"])]
+    for r in RY.REALMS:
+        seen, rows = set(), []
+        for x in r["rulers"]:
+            if x["k"] == "r":
+                rows.append((x, href(x, r["id"], ruler_anchor(x["name"], seen))))
+        lanes.append(dict(r=r, rulers=rows))
+    # the bar chart: every kingdom from its first king to its last, AD 400 to 1420
+    lo, hi = 400, 1420
+    def pc(y):
+        return f"{max(0, min(100, (y - lo) * 100 / (hi - lo))):.2f}%"
+    axis = "".join(f'<span style="left:{pc(y)}">{bi(f"AD {y}" if y < 1000 else str(y), f"{y} OC" if y < 1000 else str(y))}</span>' for y in (400, 600, 800, 1000, 1200, 1400))
+    bars, last_grp = "", None
+    for ln in lanes[1:]:
+        r = ln["r"]
+        grp = r.get("group") or "wales"
+        if grp != last_grp and grp == "north":
+            bars += f'<p class="rc-grp">{bi("The Old North: Yr Hen Ogledd", "Yr Hen Ogledd")}</p>'
+        last_grp = grp
+        a, b = _chart_years(r["span"])
+        ticks = "".join(f'<i style="left:{(_chart_years(x["dates"])[0] - a) * 100 / max(1, b - a):.2f}%"></i>' for x, _h in ln["rulers"] if a <= (_chart_years(x["dates"])[0] or a) <= b)
+        bars += (f'<a class="rc-row" href="kings-{r["id"]}.html" data-era="{r["era"]}"><b>{bi(r["en"], r["cy"])} <small>{bi(r["span"], cy_dates(r["span"]))}</small></b>'
+                 f'<span class="rc-track"><span class="rc-bar" style="left:{pc(a)};width:calc({pc(b)} - {pc(a)})">{ticks}</span></span></a>')
+    one = f'<span class="rc-ov" aria-hidden="true"><span class="rc-one" style="left:{pc(1055)};width:calc({pc(1063)} - {pc(1055)})" title="1055–1063"></span></span>'
+    chart = (f'<div class="rc-chart" role="img" aria-label="{e("The kingdoms of Wales through time, AD 400 to 1415")}">'
+             f'<div class="rc-axis" aria-hidden="true">{axis}</div><div class="rc-rows">{one}{bars}</div></div>'
+             f'<p class="rc-key"><span class="rc-k1"></span>{bi("a kingdom, from its first king to its last; each mark is a new reign", "teyrnas, o’i brenin cyntaf i’w olaf; mae pob marc yn deyrnasiad newydd")}'
+             f'<span class="rc-k2"></span>{bi("1055–1063: Gruffudd ap Llywelyn, one king of all Wales", "1055–1063: Gruffudd ap Llywelyn, un brenin ar Gymru gyfan")}</p>')
+    # the centuries, down the page
+    cents = {}
+    for ln in lanes:
+        for x, h in ln["rulers"]:
+            a, b = _chart_years(x["dates"])
+            if a is None:
+                continue
+            if b > a and b % 100 == 0:
+                b -= 1
+            for c in range(a // 100, b // 100 + 1):
+                cents.setdefault(c, {}).setdefault(ln["r"]["id"], []).append((x, h))
+    order = [ln["r"] for ln in lanes]
+    blocks, jump = "", ""
+    for c in sorted(cents):
+        era = AG12.era_of_year(c * 100 + 50)
+        n = c + 1
+        span_en = f"AD {c * 100}–{c * 100 + 99}" if c < 10 else f"{c * 100}–{c * 100 + 99}"
+        span_cy = f"{c * 100}–{c * 100 + 99} OC" if c < 10 else f"{c * 100}–{c * 100 + 99}"
+        cards = ""
+        for r in order:
+            rows = cents[c].get(r["id"])
+            if not rows:
+                continue
+            k = r.get("group") or r["id"]
+            head = (f'<a href="kings-{r["id"]}.html">{bi(r["en"], r["cy"])}</a>' if r["id"] != "wales" else f'<a href="kings.html">{bi("Over Wales", "Dros Gymru")}</a>')
+            lis = "".join(f'<li{" class=key" if x["key"] else ""}><time>{bi(x["dates"], cy_dates(x["dates"]))}</time><a href="{h}">{e(x["name"])}</a></li>' for x, h in sorted(rows, key=lambda v: v[0]["y"]))
+            cards += f'<div class="rc-card" data-k="{k}" data-era="{r.get("era", "kings")}"><h4>{head}</h4><ol>{lis}</ol></div>'
+        blocks += (f'<div class="rc-cent" id="c{n}" data-era="{era}"><h3><span>{bi(span_en, span_cy)} · {bi(ERA[era]["en"], ERA[era]["cy"])}</span>'
+                   f'{bi(f"The {n}th century", f"Y {CY_ORD.get(n, str(n))} ganrif")}</h3><div class="rc-grid">{cards}</div></div>')
+        jump += f'<a class="chip" href="kings-chart.html#c{n}">{bi(span_en if c < 10 else f"{c * 100}s", span_cy)}</a>'
+    chips = (f'<button type="button" class="chip" data-k="" aria-pressed="true">{bi("All", "Y cyfan")}</button>'
+             f'<button type="button" class="chip" data-k="wales" aria-pressed="false">{bi("Over Wales", "Dros Gymru")}</button>'
+             + "".join(f'<button type="button" class="chip" data-k="{r["id"]}" aria-pressed="false">{bi(r["en"], r["cy"])}</button>' for r in RY.REALMS if r.get("group") != "north")
+             + f'<button type="button" class="chip" data-k="north" aria-pressed="false">{bi("The Old North", "Yr Hen Ogledd")}</button>')
+    intro_en = [
+        "For a thousand years Wales was a land of kingdoms. Gwynedd held the north-west, Powys the middle and the east, Dyfed and Ceredigion the south-west, which came together as Deheubarth, and Gwent, Glywysing and Brycheiniog the south-east. Each had kings of its own, and many of them reigned at the same time. Their names come down to us in the old royal genealogies, the charters of the Book of Llandaff and the chronicles, and Peter Bartrum gathered them all into his great work on the families of Wales.[[cite:fam-bartrum]]",
+        "Again and again a great king drew the kingdoms together. Rhodri Mawr held Gwynedd, Powys and Seisyllwg, and the Annals of Ulster called him king of Wales when he killed the Viking leader Horm in 856.[[cite:au-856]] Gerald of Wales wrote that Rhodri’s three sons shared North Wales, Powys and South Wales between them.[[cite:gerald-desc-2]] Hywel Dda joined the south and the north again, and in 1055 Gruffudd ap Llywelyn became master of the whole of Wales.[[cite:b3d-lloyd2-hereford]] After 1100 the rulers of Gwynedd, Powys and Deheubarth were princes, and the Chronicle of the Princes follows them year by year to 1282.[[cite:brut-jones]]",
+        "This page sets all of them side by side, so you can see who was ruling each part of Wales at any time. The first chart shows each kingdom as a bar through the centuries. Below it the centuries run down the page, and in each one every kingdom lists its rulers. Tap a name to read that ruler’s story, or a kingdom to see its whole line in order, and use the buttons to follow one kingdom down the centuries.",
+    ]
+    intro_cy = [
+        "Am fil o flynyddoedd gwlad o deyrnasoedd oedd Cymru. Gwynedd oedd yn y gogledd-orllewin, Powys yn y canol a’r dwyrain, Dyfed a Cheredigion yn y de-orllewin, a ddaeth ynghyd yn Ddeheubarth, a Gwent, Glywysing a Brycheiniog yn y de-ddwyrain. Roedd gan bob un ei brenhinoedd ei hun, a theyrnasai llawer ohonynt yr un pryd. Daw eu henwau atom yn yr hen achau brenhinol, siarteri Llyfr Llandaf a’r croniclau, a chasglodd Peter Bartrum hwy i gyd yn ei waith mawr ar deuluoedd Cymru.[[cite:fam-bartrum]]",
+        "Dro ar ôl tro daeth brenin mawr â’r teyrnasoedd ynghyd. Daliai Rhodri Mawr Wynedd, Powys a Seisyllwg, a galwodd Annalau Ulster ef yn frenin Cymru pan laddodd Horm, arweinydd y Llychlynwyr, yn 856.[[cite:au-856]] Ysgrifennodd Gerallt Gymro i dri mab Rhodri rannu’r Gogledd, Powys a’r De rhyngddynt.[[cite:gerald-desc-2]] Unodd Hywel Dda y de a’r gogledd eto, ac yn 1055 daeth Gruffudd ap Llywelyn yn feistr ar Gymru gyfan.[[cite:b3d-lloyd2-hereford]] Wedi 1100 tywysogion oedd rheolwyr Gwynedd, Powys a Deheubarth, ac mae Brut y Tywysogion yn eu dilyn flwyddyn wrth flwyddyn hyd 1282.[[cite:brut-jones]]",
+        "Mae’r dudalen hon yn eu gosod i gyd ochr yn ochr, fel y gallwch weld pwy oedd yn rheoli pob rhan o Gymru ar unrhyw adeg. Mae’r siart cyntaf yn dangos pob teyrnas fel bar drwy’r canrifoedd. Oddi tano mae’r canrifoedd yn rhedeg i lawr y dudalen, ac ym mhob un mae pob teyrnas yn rhestru ei rheolwyr. Tapiwch enw i ddarllen hanes y rheolwr hwnnw, neu deyrnas i weld ei llinach gyfan yn ei threfn, a defnyddiwch y botymau i ddilyn un deyrnas i lawr y canrifoedd.",
+    ]
+    main = (hero("kings", f'<a href="index.html">{SITE}</a> / <a href="kings.html">{bi("Kings and princes", "Brenhinoedd a thywysogion")}</a>', "crown",
+                 "AD 400 – 1415", "400 OC – 1415", "Who ruled Wales when?", "Pwy oedd yn rheoli Cymru, a phryd?",
+                 "Every Welsh kingdom side by side, century by century: who held Gwynedd, Powys, Deheubarth, Gwent and the rest at the same time.",
+                 "Pob teyrnas yng Nghymru ochr yn ochr, ganrif wrth ganrif: pwy oedd yn dal Gwynedd, Powys, Deheubarth, Gwent a’r lleill yr un pryd.", art="castle")
+            + section(prose_bi(intro_en, intro_cy, "story prose"), top=True)
+            + section(chart, "The kingdoms through time", "Y teyrnasoedd drwy’r canrifoedd")
+            + section(f'<p class="lede">{bi("Pick a century, or follow one kingdom down the page.", "Dewiswch ganrif, neu dilynwch un deyrnas i lawr y dudalen.")}</p>'
+                      f'<nav class="chips rc-jump" aria-label="Centuries‖Canrifoedd">{jump}</nav>'
+                      f'<div class="chips rc-pick" role="group" aria-label="Kingdom‖Teyrnas">{chips}</div><div id="rc-cents">{blocks}</div>'
+                      f'<p class="note-box" style="margin-top:2rem">{ROYAL_NOTE}</p>', "Century by century", "Ganrif wrth ganrif")
+            + section(f'<div class="pager"><a class="btn" href="kings.html">← {bi("Kings and princes of Wales", "Brenhinoedd a thywysogion Cymru")}</a>'
+                      f'<a class="btn" href="map.html#kingdoms">{bi("The kingdoms map", "Map y teyrnasoedd")} →</a>'
+                      f'<a class="btn solid" href="family-trees.html">{bi("Royal family trees", "Coed teulu brenhinol")} →</a></div>'))
+    ld = {"@context": "https://schema.org", "@type": "Article", "headline": "Who ruled Wales when?", "inLanguage": ["en", "cy"], "isPartOf": {"@type": "WebSite", "name": "History of Wales", "url": BASE_URL}}
+    return page("kings-chart.html", "Who ruled Wales when? The kingdoms side by side · History of Wales",
+                "A chart of the Welsh kingdoms and their rulers over time: Gwynedd, Powys, Deheubarth, Gwent, Glywysing, Brycheiniog and the Old North, century by century, AD 400 to 1415.",
+                main, era="kings", ld=ld, og_type="article", active="kings.html", track="kings:chart", extra=RC_JS,
+                cy=("Pwy oedd yn rheoli Cymru, a phryd? · Hanes Cymru", "Siart o deyrnasoedd Cymru a’u rheolwyr drwy’r canrifoedd, o 400 OC hyd 1415."))
+
+
+RC_JS = r"""<script>(function(){var bs=document.querySelectorAll(".rc-pick .chip");bs.forEach(function(b){b.addEventListener("click",function(){var k=b.getAttribute("data-k");
+bs.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+document.querySelectorAll(".rc-card").forEach(function(c){c.hidden=!!k&&c.getAttribute("data-k")!==k});
+document.querySelectorAll(".rc-cent").forEach(function(s){s.hidden=!s.querySelector(".rc-card:not([hidden])");
+var a=document.querySelector('.rc-jump a[href$="#'+s.id+'"]');if(a)a.hidden=s.hidden})})})})();</script>"""
+RC_CSS = """
+.rc-chart { position: relative; margin: 1rem 0 .6rem }
+.rc-axis { position: relative; height: 1.4rem; margin-left: var(--rc-l, 0); font: .72rem var(--f-mono); color: var(--muted) }
+.rc-axis > span { position: absolute; transform: translateX(-50%); white-space: nowrap }
+.rc-axis > span:first-child { transform: none } .rc-axis > span:last-child { transform: translateX(-100%) }
+.rc-rows { position: relative; display: grid; gap: .55rem }
+.rc-row { display: grid; gap: .25rem; text-decoration: none; color: var(--ink) }
+.rc-row b { font-weight: 600; font-size: .92rem } .rc-row small { font: .72rem var(--f-mono); color: var(--muted); margin-left: .35rem }
+.rc-track { position: relative; height: .9rem; border-radius: 99px; background: color-mix(in srgb, var(--ink) 7%, transparent) }
+.rc-bar { position: absolute; top: 0; bottom: 0; border-radius: 99px; background: var(--c, var(--gold, #e8c65a)); opacity: .85; overflow: hidden; min-width: 6px }
+.rc-bar i { position: absolute; top: 0; bottom: 0; width: 1px; background: rgba(0,0,0,.35) }
+.rc-row:hover .rc-bar { opacity: 1 } .rc-row:hover b { text-decoration: underline }
+.rc-ov { position: absolute; top: 0; bottom: 0; left: var(--rc-l, 0); right: 0; pointer-events: none; z-index: 1 }
+.rc-one { position: absolute; top: -.3rem; bottom: -.3rem; background: color-mix(in srgb, var(--gold, #e8c65a) 30%, transparent); border-left: 1px solid var(--gold, #e8c65a); border-right: 1px solid var(--gold, #e8c65a); pointer-events: none; min-width: 3px }
+.rc-grp { font: .78rem var(--f-mono); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 1rem 0 0 }
+.rc-key { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; font-size: .85rem; color: var(--muted) }
+.rc-k1, .rc-k2 { display: inline-block; width: 1.4rem; height: .7rem; border-radius: 99px; background: var(--gold, #e8c65a) }
+.rc-k2 { border-radius: 2px; background: color-mix(in srgb, var(--gold, #e8c65a) 30%, transparent); border: 1px solid var(--gold, #e8c65a); margin-left: .6rem }
+.rc-jump, .rc-pick { display: flex; flex-wrap: wrap; gap: .45rem; margin: .8rem 0 }
+.rc-pick { margin-bottom: 1.6rem } .rc-pick .chip[aria-pressed="true"] { background: var(--gold, #e8c65a); border-color: var(--gold, #e8c65a); color: #1a1a1a }
+.rc-jump .chip { font-size: .8rem; padding: .3rem .75rem } .rc-jump .chip[hidden] { display: none }
+.rc-cent { scroll-margin-top: 5rem; margin-top: 2.2rem }
+.rc-cent h3 { font-family: var(--f-display); font-weight: 400; font-size: 1.6rem; margin: 0 0 .9rem; display: grid; gap: .2rem }
+.rc-cent h3 > span:first-child { font: .75rem var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--c, var(--muted)) }
+.rc-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: .8rem }
+.rc-card { border: 1px solid var(--line); border-top: 3px solid var(--c, var(--gold, #e8c65a)); border-radius: 12px; padding: .75rem .85rem .6rem; background: color-mix(in srgb, var(--ink) 3%, transparent) }
+.rc-card h4 { margin: 0 0 .45rem; font-size: 1rem } .rc-card h4 a { color: var(--ink); text-decoration: none } .rc-card h4 a:hover { text-decoration: underline }
+.rc-card ol { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem }
+.rc-card li { display: grid; gap: .05rem; font-size: .9rem; line-height: 1.3 }
+.rc-card li time { font: .7rem var(--f-mono); color: var(--muted) }
+.rc-card li a { color: var(--ink) } .rc-card li.key a { font-weight: 700 }
+@media (min-width: 760px) {
+  .rc-chart { --rc-l: 15rem }
+  .rc-row { grid-template-columns: 14rem 1fr; gap: 1rem; align-items: center }
+  .rc-row b { text-align: right } .rc-row small { display: block; margin: 0 }
+  .rc-grp { margin-left: 15rem }
+}
+@media (max-width: 759px) {
+  .rc-grid { grid-template-columns: 1fr 1fr; gap: .55rem }
+  .rc-card { padding: .6rem .65rem .5rem } .rc-card li { font-size: .84rem }
+  .rc-jump .chip, .rc-pick .chip { font-size: .78rem; padding: .28rem .7rem }
+}
+"""
+style += RC_CSS
 
 
 FT_IDS = {}       # node id -> node
@@ -5618,6 +5786,7 @@ def search_index():
     items += [dict(k="page", t=g[2], c=g[3], u=g[0], y=["3D tour", "Taith 3D"], b=[g[4], g[5]], e=g[8]) for g in TOURS]
     items.append(dict(k="page", t="Kings and princes of Wales", c="Brenhinoedd a thywysogion Cymru", u="kings.html", y=["Kings", "Brenhinoedd"], b=["Every king and prince of Wales, and Gruffudd ap Llywelyn, king of all Wales", "Pob brenin a thywysog yng Nghymru, a Gruffudd ap Llywelyn, brenin Cymru gyfan"], e="kings"))
     items += [dict(k="page", t=realm_title(r)[0], c=realm_title(r)[1], u=f"kings-{r['id']}.html", y=[r["span"], cy_dates(r["span"])], b=[r["subEn"] + " " + ", ".join(x["name"] for x in r["rulers"] if x["k"] == "r"), r["subCy"]], e=r["era"]) for r in RY.REALMS]
+    items.append(dict(k="page", t="Who ruled Wales when?", c="Pwy oedd yn rheoli Cymru, a phryd?", u="kings-chart.html", y=["Chart", "Siart"], b=["Every Welsh kingdom and its rulers side by side, century by century", "Pob teyrnas yng Nghymru a’i rheolwyr ochr yn ochr, ganrif wrth ganrif"], e="kings"))
     items.append(dict(k="page", t="Royal family trees of Wales", c="Coed teulu brenhinol Cymru", u="family-trees.html", y=["Family trees", "Coed teulu"], b=["From Rhodri Mawr to Harri Tudur: the royal houses of Gwynedd, Deheubarth, Powys and Gwent, the Tudors, and the marriages that joined them. " + ", ".join(n["name"][0] for n in FT_IDS.values() if not n["gap"]), "O Rhodri Mawr i Harri Tudur: tai brenhinol Gwynedd, Deheubarth, Powys a Gwent, y Tuduriaid, a’r priodasau a’u hunodd."], e="kings"))
     items += [dict(k="page", t=t["en"], c=t["cy"], u=f"family-trees.html#tree-{t['id']}", y=["Family tree", "Coeden deulu"], b=[t["introEn"], t["introCy"]], e=t["era"]) for t in TR.TREES]
     items.append(dict(k="page", t="Learn Welsh", c="Dysgu Cymraeg", u="welsh.html", y=["Language", "Iaith"], b=["A Welsh word of the day and beginner’s phrases with sound guides", "Gair Cymraeg y dydd ac ymadroddion i ddechreuwyr gyda chanllawiau sain"], e="modern"))
@@ -6348,6 +6517,7 @@ def main():
     for i, x in enumerate(F.LEGENDS):
         pages[f"legend-{x['id']}.html"] = legend_page(x, i)
     pages["kings.html"] = kings_page()
+    pages["kings-chart.html"] = chart_page()
     pages["castles.html"] = castles_page()
     for i, r in enumerate(RY.REALMS):
         pages[f"kings-{r['id']}.html"] = realm_page(r, i)
