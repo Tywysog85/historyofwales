@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Cadw’s videos of the castles and princes of Wales", "Fideos Cadw am gestyll a thywysogion Cymru",
+     "Seventy-four videos from Cadw are now on the Videos page: Castles from the Clouds over Caernarfon, Conwy, Beaumaris and Kidwelly, Bryn Celli Ddu and Neath Abbey rebuilt, Gerald of Wales, the Caerleon baths, and short lives of Hywel Dda, Gruffudd ap Llywelyn, the Lord Rhys, Llywelyn ap Gruffudd, Owain Glyndŵr, Gwenllian and Dwynwen, with the Welsh version of each on the Welsh page.",
+     "Mae saith deg pedwar o fideos Cadw bellach ar y dudalen Fideos: Cestyll o’r Cymylau dros Gaernarfon, Conwy, Biwmares a Chydweli, Bryn Celli Ddu ac Abaty Nedd wedi’u hailgodi, Gerallt Gymro, baddonau Caerllion, a bywydau byr Hywel Dda, Gruffudd ap Llywelyn, yr Arglwydd Rhys, Llywelyn ap Gruffudd, Owain Glyndŵr, Gwenllian a Dwynwen, gyda fersiwn Gymraeg pob un ar y dudalen Gymraeg.",
+     "videos.html#UChaSOVV7bgdKCalTUCBOtKg"),
     ("2026-11-23", "Lauren Price, undisputed champion of the world", "Lauren Price, pencampwraig ddiamheuol y byd",
      "Lauren Price’s page is now a full ten-minute read: brought up by her grandparents in Ystrad Mynach, world kickboxing champion, footballer for Wales, the first Welsh boxer to win Olympic gold, and on 20 November 2026 in Cardiff, with a 100–90 sweep over Michaela Kotaskova, Wales’ first undisputed world champion, holding all four belts.",
      "Mae tudalen Lauren Price bellach yn ddeg munud llawn o ddarllen: wedi’i magu gan ei thaid a’i nain yn Ystrad Mynach, pencampwraig cic-focsio’r byd, pêl-droedwraig i Gymru, y paffiwr cyntaf o Gymru i ennill aur Olympaidd, ac ar 20 Tachwedd 2026 yng Nghaerdydd, gyda buddugoliaeth 100–90 ar bob cerdyn dros Michaela Kotaskova, pencampwr diamheuol cyntaf Cymru, yn dal y pedwar gwregys.",

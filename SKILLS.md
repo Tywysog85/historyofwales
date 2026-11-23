@@ -140,6 +140,9 @@ Outside reviews often read the page as plain text, so "54.4%54.4%", "C y m r u" 
 - `tools/searchconsole_stats.py` reads Google Search Console (impressions, clicks, place, searches, pages) with a read-only service-account key kept only on the Mini-PC (`%USERPROFILE%\.secrets\historyofwales-searchconsole.json`). It signs Google's token itself, so no pip installs.
 - From the cloud: `tools/pc_jobs.json` job `search` (PC `_work\jobs\pc-fetch.ps1`) returns `notes/searchconsole-latest.json`. Setup and new keys: `notes/searchconsole.md`.
 
+### Listing a YouTube channel from the cloud, and English/Welsh pairs (Cadw videos, 23 November 2026)
+YouTube now answers from the cloud: `pip install --user yt-dlp`, then `yt-dlp --flat-playlist -J <channel>/videos` gives ids, titles and lengths. Asking for many videos one by one (`-j`) soon hits "Sign in to confirm you're not a bot"; instead take each date from the watch page's `"dateText":{"simpleText":"Feb 19, 2026"}`, one a second. In `src/videos.json` a video can carry `cyId` (its Welsh version, shown on the Welsh page), `tCy` and `lenCy`; `item()` in `videos_page()` writes an `l-en` and an `l-cy` link.
+
 ## Index of the archive (`notes/skills-archive.md`)
 
 Line numbers are fixed: the archive does not change except for entries added at its end.

@@ -5195,23 +5195,41 @@ VIDEO_BLURBS = {
                                  "Mae Caleb Howells, awdur dau lyfr hanes, yn mynd i’r afael ag un cwestiwn ar y tro: brenhinoedd Cymru, y Brenin Arthur a’i deulu, y Brytaniaid a diwedd Prydain Rufeinig. Dyma ei fideos ar hanes Cymru a Phrydain."),
     "UC22uGvImj3o7m9Zf11jEDkg": ("A history channel made in Powys: the medieval kingdoms of Wales, lost kings, sunken lands and forgotten corners of the history of Wales.",
                                  "Sianel hanes a wnaed ym Mhowys: teyrnasoedd canoloesol Cymru, brenhinoedd coll, tiroedd a foddwyd a chorneli anghofiedig o hanes Cymru."),
+    "UChaSOVV7bgdKCalTUCBOtKg": ("Cadw is the Welsh Government’s historic environment service, which cares for the castles, abbeys, courts and ancient monuments of Wales. Its videos fly over the great castles, rebuild lost buildings and tell of the princes, saints and women of Welsh history. Cadw makes almost every video in English and in Welsh, and the Welsh pages of this site show the Welsh one.",
+                                 "Cadw yw gwasanaeth amgylchedd hanesyddol Llywodraeth Cymru, sy’n gofalu am gestyll, abatai, llysoedd a henebion hynafol Cymru. Mae ei fideos yn hedfan dros y cestyll mawr, yn ailgodi adeiladau coll ac yn adrodd hanes tywysogion, seintiau a merched hanes Cymru. Mae Cadw yn gwneud bron pob fideo yn Gymraeg ac yn Saesneg, ac ar dudalennau Cymraeg y wefan hon fe welwch y fersiwn Gymraeg."),
 }
 
 
 def videos_page():
-    """videos.html: videos on the history of Wales from four YouTube channels Ifan chose. Each video is a link to YouTube
+    """videos.html: videos on the history of Wales from five YouTube channels Ifan chose (Cadw added 23 Nov 2026). Each video is a link to YouTube
     (nothing is embedded, so no YouTube cookies); the pictures are YouTube's own small stills, loaded only when seen."""
     chans = json.loads(read("videos.json"))
     first = 12   # newest videos shown as pictures; the rest in a plain list under them
 
-    def item(v, card):
-        u = f'https://www.youtube.com/watch?v={v["id"]}'
-        meta = " · ".join(x for x in (v.get("len"), v.get("date", "")[:4]) if x)
+    def link(vid, t, ln, date, card, cls=""):
+        u = f'https://www.youtube.com/watch?v={vid}'
+        meta = " · ".join(x for x in (ln, date[:4]) if x)
+        c = f' class="{cls}" lang="{cls[2:]}"' if cls else ""
         if card:
-            return (f'<li class="vid" data-t="{e(v["t"].lower())}"><a href="{e(u)}" target="_blank" rel="noopener">'
-                    f'<img src="https://i.ytimg.com/vi/{e(v["id"])}/mqdefault.jpg" width="320" height="180" loading="lazy" alt="">'
-                    f'<b>{e(v["t"])}</b><span class="vid-m">{e(meta)}</span></a></li>')
-        return f'<li data-t="{e(v["t"].lower())}"><a href="{e(u)}" target="_blank" rel="noopener">{e(v["t"])}</a> <span class="vid-m">{e(meta)}</span></li>'
+            return (f'<a{c} href="{e(u)}" target="_blank" rel="noopener">'
+                    f'<img src="https://i.ytimg.com/vi/{e(vid)}/mqdefault.jpg" width="320" height="180" loading="lazy" alt="">'
+                    f'<b>{e(t)}</b><span class="vid-m">{e(meta)}</span></a>')
+        return f'<span{c}><a href="{e(u)}" target="_blank" rel="noopener">{e(t)}</a> <span class="vid-m">{e(meta)}</span></span>'
+
+    def item(v, card):
+        """A video. Cadw (23 Nov 2026) makes each video twice, in English and in Welsh: "cyId" is the Welsh one, shown on the
+        Welsh page; "tCy" alone is a Welsh title for a video made in both languages at once."""
+        d = v.get("date", "")
+        tcy = v.get("tCy", v["t"])
+        if v.get("cyId"):
+            a = link(v["id"], v["t"], v.get("len"), d, card, "l-en") + link(v["cyId"], tcy, v.get("lenCy"), d, card, "l-cy")
+        elif tcy != v["t"]:
+            a = link(v["id"], v["t"], v.get("len"), d, card, "l-en") + link(v["id"], tcy, v.get("len"), d, card, "l-cy")
+        else:
+            a = link(v["id"], v["t"], v.get("len"), d, card)
+        words = v["t"] if tcy == v["t"] else f'{v["t"]} {tcy}'
+        cls = ' class="vid"' if card else ""
+        return f'<li{cls} data-t="{e(words.lower())}">{a}</li>'
 
     total = sum(len(c["videos"]) for c in chans)
     body = ""
@@ -5226,7 +5244,7 @@ def videos_page():
                     f'<ul class="vid-list">{"".join(item(v, False) for v in rest)}</ul></details>' if rest else "")
                  + "</section>")
     jump = "".join(f'<a href="#{e(c["id"])}">{e(c["name"])}</a>' for c in chans)
-    intro = (f'<p>{bi("These are videos about the history of Wales and the ancient Britons from four channels on YouTube that I enjoy. Each picture opens the video on YouTube in a new tab. The newest videos come first.", "Dyma fideos am hanes Cymru a’r hen Frytaniaid o bedair sianel ar YouTube rwy’n eu mwynhau. Mae pob llun yn agor y fideo ar YouTube mewn tab newydd. Daw’r fideos mwyaf newydd yn gyntaf.")}</p>'
+    intro = (f'<p>{bi("These are videos about the history of Wales and the ancient Britons from five channels on YouTube that I enjoy, among them Cadw’s own videos of the castles, abbeys and ancient sites of Wales. Each picture opens the video on YouTube in a new tab. The newest videos come first.", "Dyma fideos am hanes Cymru a’r hen Frytaniaid o bum sianel ar YouTube rwy’n eu mwynhau, yn eu plith fideos Cadw ei hun am gestyll, abatai a safleoedd hynafol Cymru. Mae pob llun yn agor y fideo ar YouTube mewn tab newydd. Daw’r fideos mwyaf newydd yn gyntaf.")}</p>'
              f'<p>{bi("The videos are the work of their makers, and the views in them are theirs. For the story told on this site, start with", "Gwaith eu gwneuthurwyr yw’r fideos, a’u barn hwy sydd ynddynt. Am yr hanes a adroddir ar y wefan hon, dechreuwch gyda")} '
              f'<a href="wales-in-10.html">{bi("Wales in 10 minutes", "Cymru mewn 10 munud")}</a>{bi(", the", ", y")} <a href="timeline.html">{bi("Timeline", "Llinell amser")}</a> '
              f'{bi("or", "neu")} <a href="person-arthur.html">{bi("King Arthur", "y Brenin Arthur")}</a>.</p>'
@@ -5237,11 +5255,11 @@ def videos_page():
           'document.querySelectorAll("[data-t]").forEach(function(li){var ok=!w||li.getAttribute("data-t").indexOf(w)>-1;li.hidden=!ok;if(ok)n++});'
           'document.querySelectorAll(".vid-more").forEach(function(d){d.open=!!w});document.querySelector(".vid-none").hidden=n>0})})()</script>')
     main = (hero("today", f'<a href="index.html">{SITE}</a>', "book", "Watch", "Gwylio", "Videos on the history of Wales", "Fideos am hanes Cymru",
-                 f"{total} videos from four YouTube channels: King Arthur, the old kings of Wales, the ancient Britons and the hidden places of Wales.",
-                 f"{total} o fideos o bedair sianel YouTube: y Brenin Arthur, hen frenhinoedd Cymru, yr hen Frytaniaid a lleoedd cudd Cymru.", art="book")
+                 f"{total} videos from five YouTube channels: King Arthur, the old kings of Wales, the ancient Britons, the castles of Wales and its hidden places.",
+                 f"{total} o fideos o bum sianel YouTube: y Brenin Arthur, hen frenhinoedd Cymru, yr hen Frytaniaid, cestyll Cymru a’i lleoedd cudd.", art="book")
             + section(f'<div class="narrow vid-intro">{intro}</div>{body}{js}', top=True))
     return page("videos.html", "Videos on the history of Wales · History of Wales",
-                f"{total} videos on the history of Wales from four YouTube channels: King Arthur, the old kings of Wales, the ancient Britons and the hidden places of Wales.",
+                f"{total} videos on the history of Wales from five YouTube channels, Cadw among them: King Arthur, the old kings of Wales, the ancient Britons, the castles of Wales and its hidden places.",
                 main, era="today", track="videos")
 
 
