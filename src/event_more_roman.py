@@ -356,24 +356,6 @@ ADD["The council of the Silures"] = dict(en=[
     "Mae’r ysgolheigion sy’n cyhoeddi arysgrifau Rhufeinig Prydain yn cyfieithu’r geiriau olaf fel ‘trwy ddyfarniad y cyngor, Canton y Silwriaid’.[[cite:ro-rib311]] Roedd y Silwriaid wedi dod yn un o gantonau hunanlywodraethol Prydain Rufeinig, gyda’u cyngor eu hunain yn cyfarfod yn eu tref eu hunain.",
 ])
 
-ADD["A fort at Cardiff"] = dict(en=[
-    "## Four forts on one spot",
-    "There was not one Roman fort at Cardiff but a whole series of them, built one after another on much the same spot beside the Taf and held from the late 50s AD until the late fourth century.[[cite:g08-coflein-cdfroman]] The first was raised in about AD 55–60, in the years of the long war against the Silures.[[cite:g08-visitcardiff,g08-coflein-cdfroman]]",
-    "The last was the great stone fort built from the middle of the third century. Its stout wall closed in about 3.4 hectares, with fourteen many-sided towers and two gateways each flanked by twin towers, and it was held until late in the fourth century. The outer walls of Cardiff Castle today are largely a rebuilding of that Roman wall, made between 1889 and the early twentieth century.[[cite:g08-coflein-cdfroman]]",
-    "## Built on Roman walls",
-    "When the Normans pushed into south Wales, they often built their castles on old Roman sites, which saved a great deal of labour. The castle at Cardiff was raised inside the Roman walls by William the Conqueror in about 1081, and in 1091 Robert Fitzhamon began work on its keep.[[cite:g08-coflein-cdfcastle,g08-visitcardiff]] The old walls did not keep out the Welsh. Ifor Bach, a man small in stature but great in courage, scaled them by night and carried off the earl of Gloucester, his countess and their son into the woods, and in June 1404 the men of Owain Glyndŵr attacked Cardiff Castle.[[cite:g08-gerald-cardiff,k5-ogs-1404]]",
-    "## Shelter in the walls",
-    "The Roman line still shapes the castle. The Clock Tower that William Burges built for the third Marquess of Bute, begun in 1869, stands on the site of a Roman bastion.[[cite:g43-cardiffcastle-timeline]] Today the castle is in the care of Cardiff City Council, and its Roman, medieval and later remains are open to all in the centre of the capital of Wales.[[cite:g43-ggat-cardiffcastle]]",
-], cy=[
-    "## Pedair caer ar un llecyn",
-    "Nid un gaer Rufeinig oedd yng Nghaerdydd ond cyfres gyfan ohonynt, wedi eu codi y naill ar ôl y llall ar yr un llecyn, fwy neu lai, ar lan Taf, a’u dal o ddiwedd y 50au OC hyd ddiwedd y bedwaredd ganrif.[[cite:g08-coflein-cdfroman]] Codwyd y gyntaf tua 55–60 OC, ym mlynyddoedd y rhyfel hir yn erbyn y Silwriaid.[[cite:g08-visitcardiff,g08-coflein-cdfroman]]",
-    "Yr olaf oedd y gaer gerrig fawr a godwyd o ganol y drydedd ganrif. Caeai ei mur cadarn tua 3.4 hectar, gyda phedwar tŵr ar ddeg amlochrog a dau borth â thyrau deuol, a daliwyd hi hyd ddiwedd y bedwaredd ganrif. Ailgodiad o’r mur Rhufeinig hwnnw yw muriau allanol Castell Caerdydd heddiw gan mwyaf, a wnaed rhwng 1889 a dechrau’r ugeinfed ganrif.[[cite:g08-coflein-cdfroman]]",
-    "## Wedi’i godi ar furiau Rhufeinig",
-    "Pan wthiodd y Normaniaid i dde Cymru, codent eu cestyll yn aml ar hen safleoedd Rhufeinig, a arbedai lawer iawn o lafur. Codwyd y castell yng Nghaerdydd y tu mewn i’r muriau Rhufeinig gan Wiliam Goncwerwr tua 1081, ac yn 1091 dechreuodd Robert Fitzhamon ar ei orthwr.[[cite:g08-coflein-cdfcastle,g08-visitcardiff]] Ni chadwodd yr hen furiau’r Cymry allan. Dringodd Ifor Bach, gŵr bychan o gorff ond mawr ei wroldeb, hwy liw nos a chludo iarll Caerloyw, ei iarlles a’u mab i’r coedydd, ac ym Mehefin 1404 ymosododd gwŷr Owain Glyndŵr ar Gastell Caerdydd.[[cite:g08-gerald-cardiff,k5-ogs-1404]]",
-    "## Lloches yn y muriau",
-    "Mae’r llinell Rufeinig yn dal i lunio’r castell. Saif y Tŵr Cloc a gododd William Burges i drydydd Ardalydd Bute, a ddechreuwyd yn 1869, ar safle cadarnfa Rufeinig.[[cite:g43-cardiffcastle-timeline]] Heddiw mae’r castell dan ofal Cyngor Dinas Caerdydd, a’i olion Rhufeinig, canoloesol a diweddarach yn agored i bawb yng nghanol prifddinas Cymru.[[cite:g43-ggat-cardiffcastle]]",
-])
-
 ADD["Julius and Aaron"] = dict(en=[
     "## Two names",
     "Nothing is known of the two men but their deaths for the faith. Gildas calls them citizens of the City of Legions, and the Book of Llandaf tells that in the persecution of Diocletian and Maximian ‘Julius and Aaron, with a multitude of martyrs, also suffered in the city of the Legions, which is situated on Usk’.[[cite:ro-gildas-10,g37-llandaf-lucius]] Bede too wrote that Aaron and Julius, citizens of the City of Legions, suffered in that time.[[cite:ro-bede]]",
