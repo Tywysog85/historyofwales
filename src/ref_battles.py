@@ -1007,7 +1007,7 @@ BATTLES += [
    "The 3rd Welsh Guards against the German army in Italy", "3ydd Bataliwn y Gwarchodlu Cymreig yn erbyn byddin yr Almaen yn yr Eidal",
    "The 3rd Battalion, Welsh Guards, fought in the cold and the mountains around Monte Cassino in the long struggle to break the German line across Italy.",
    "Ymladdodd 3ydd Bataliwn y Gwarchodlu Cymreig yn yr oerfel a’r mynyddoedd o amgylch Monte Cassino yn y frwydr hir i dorri llinell yr Almaen ar draws yr Eidal.",
-   ["a-z.html#az-welsh-guards"], "o"),
+   ["story-welsh-at-cassino.html", "a-z.html#az-welsh-guards"], "o"),
  B("korea1951", "Korea", "Corea", 1951, "1951–1952 · away", "1951–1952 · dramor", None, "modern",
    "The 1st Battalion, Welch Regiment, against the Chinese and North Korean armies", "Bataliwn 1af y Gatrawd Gymreig yn erbyn byddinoedd Tsieina a Gogledd Corea",
    "The Welch Regiment held positions in the front line in Korea through the bitter winter of 1951–52, under shelling and night attacks.",
