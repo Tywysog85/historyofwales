@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Cardigan and Montgomery castles, in full", "Cestyll Aberteifi a Threfaldwyn, yn llawn",
+     "Nine more ten-minute pages: Cardigan, the Lord Rhys’s castle, with the first eisteddfod at Christmas 1176, Hywel and Cynan’s capture of 1145, the castles taken in 1165 and William Marshal’s war of 1223; and Montgomery, with the Treaty of 1267, when Llywelyn ap Gruffudd was recognised as Prince of Wales, the Welsh capture of 1095 and the battle of 1644.",
+     "Naw tudalen deng munud arall: Aberteifi, castell yr Arglwydd Rhys, gyda’r eisteddfod gyntaf adeg y Nadolig 1176, cipio’r castell gan Hywel a Chynan yn 1145, y cestyll a gipiwyd yn 1165 a rhyfel Wiliam Marshal yn 1223; a Threfaldwyn, gyda Chytundeb 1267, pan gydnabuwyd Llywelyn ap Gruffudd yn Dywysog Cymru, cipio’r castell gan y Cymry yn 1095 a brwydr 1644.",
+     "place-cardigan.html"),
     ("2026-11-23", "Denbigh and Aberystwyth castles, in full", "Cestyll Dinbych ac Aberystwyth, yn llawn",
      "Six more ten-minute pages: Denbigh, the court of Dafydd ap Gruffudd where the war of 1282 began, with Humphrey Llwyd, the Denbigh map-maker, and the battle of Denbigh Green and the long siege of 1646; and Aberystwyth, with the Welsh capture of the castle in 1282, the war of 1294 and 1295, and Owain Glyndŵr’s years there until 1409.",
      "Chwe tudalen deng munud arall: Dinbych, llys Dafydd ap Gruffudd lle dechreuodd rhyfel 1282, gyda Humphrey Llwyd, y mapiwr o Ddinbych, a brwydr Lawnt Dinbych a gwarchae hir 1646; ac Aberystwyth, gyda chipio’r castell gan y Cymry yn 1282, rhyfel 1294 a 1295, a blynyddoedd Owain Glyndŵr yno hyd 1409.",
