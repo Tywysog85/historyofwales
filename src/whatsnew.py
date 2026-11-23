@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Thirty more pages made fuller", "Deg ar hugain o dudalennau eraill yn llawnach",
+     "Five-minute reads or more, in English and Welsh: the castles and kings trails; the Book of Aneirin and Brut y Brenhinedd; Gelert and the afanc; the kingdoms of Deheubarth, Meirionnydd and Efrog; Tonypandy, the raid on Dyfed and Abergavenny; Holt, Trawsfynydd, Aberdaron, Kenfig, Saundersfoot and Ewloe; Gwyn Thomas, Ray Milland, Rob Brydon, Terry Matthews and Mark Williams; and the Methodist Revival, Silex Scintillans, the Swansea Blitz, the Tywyn stone, the Laws in Wales Acts, the Senedd building and Wales women at the Euros.",
+     "Pum munud o ddarllen neu ragor, yn Saesneg a Chymraeg: llwybrau’r cestyll a’r brenhinoedd; Llyfr Aneirin a Brut y Brenhinedd; Gelert a’r afanc; teyrnasoedd Deheubarth, Meirionnydd ac Efrog; Tonypandy, yr ymosodiad ar Ddyfed a’r Fenni; Holt, Trawsfynydd, Aberdaron, Cynffig, Saundersfoot ac Ewloe; Gwyn Thomas, Ray Milland, Rob Brydon, Terry Matthews a Mark Williams; a’r Diwygiad Methodistaidd, Silex Scintillans, Blitz Abertawe, carreg Tywyn, y Deddfau Uno, adeilad y Senedd a merched Cymru yn yr Ewros.",
+     "legend-gelert.html"),
     ("2026-11-23", "Chirk, Powis, Castell Coch and Holt castles, in full", "Cestyll y Waun, Powys, Castell Coch a Holt, yn llawn",
      "Four more castles now have a ten-minute page each: Chirk, Roger Mortimer’s castle on the border, still lived in after 700 years; Powis, the red castle at Welshpool built by the princes of Powys; Castell Coch above Taff’s Well, from its thirteenth-century beginnings to William Burges’s rebuilding; and Holt, the five-sided castle on its rock by the Dee.",
      "Mae gan bedwar castell arall dudalen deng munud yr un bellach: y Waun, castell Roger Mortimer ar y ffin, lle mae pobl yn byw o hyd ar ôl 700 mlynedd; Castell Powys, y castell coch yn y Trallwng a godwyd gan dywysogion Powys; Castell Coch uwchben Ffynnon Taf, o’i ddechreuad yn y drydedd ganrif ar ddeg hyd at ailgodi William Burges; a Holt, y castell pum ochr ar ei graig ger Dyfrdwy.",
