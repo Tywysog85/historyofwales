@@ -65,7 +65,7 @@
 .otd-list h4 a:hover { background-size: 100% 1px }
 
 .otd-jump { padding-block: 1rem 0 !important }
-.otd-chips { display: flex; flex-wrap: nowrap; gap: .4rem; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px }
+.otd-chips { display: flex; flex-wrap: wrap; gap: .4rem; padding-bottom: 2px }
 .otd-chips::-webkit-scrollbar { display: none }
 .otd-chips .chip { text-decoration: none; flex: none }
 .otd-chips .chip.solid { background: var(--ink); color: var(--night); border-color: var(--ink); font-weight: 700 }
