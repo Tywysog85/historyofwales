@@ -58,6 +58,10 @@ for _m in FILES:
             raise SystemExit(f"src/battle_long: source key '{_k}' is used twice")
         CITES[_k] = _v
 
+# Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py: added to the end of the battle's write-up
+import five as _five  # noqa: E402
+_five.append(LONG, "battle", "src/battle_long_*.py")
+
 
 def check(by_id):
     """Stop the build if a write-up names a battle that is not on the list, or its English and Welsh do not pair up."""

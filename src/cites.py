@@ -1222,7 +1222,17 @@ def _proper():
         S.update(new)
 
 
+def _five():
+    """The sources of the five-minute top-ups (src/five_*.py, loaded by src/five.py)."""
+    import five as _f
+    clash = sorted(set(_f.CITES) & set(S))
+    if clash:
+        raise SystemExit(f"cites: src/five_*.py reuses source keys already taken: {clash[:10]}")
+    S.update(_f.CITES)
+
+
 _proper()
+_five()
 
 MARK = re.compile(r"\[\[cite:([a-z0-9,\- ]+)\]\]")
 
