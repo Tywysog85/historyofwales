@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "The princes’ courts as in real life, in 360°", "Llysoedd y tywysogion fel mewn bywyd go iawn, mewn 360°",
+     "Every stop of the seven courts in 3D, Sycharth, Garth Celyn, Dolwyddelan, Dinefwr, Aberffraw, Glyndyfrdwy and Llys Rhosyr, now has a photo-real 360° picture, lit like daylight: press “See it as in real life” and drag to look all round you.",
+     "Mae gan bob arhosfan yn y saith llys mewn 3D, Sycharth, Garth Celyn, Dolwyddelan, Dinefwr, Aberffraw, Glyndyfrdwy a Llys Rhosyr, lun 360° fel ffotograff erbyn hyn, wedi’i oleuo fel golau dydd: pwyswch “Ei weld fel mewn bywyd go iawn” a llusgwch i edrych o’ch cwmpas.",
+     "courts.html"),
     ("2026-11-23", "Kidwelly and Carreg Cennen castles, in full", "Cestyll Cydweli a Charreg Cennen, yn llawn",
      "Eight more ten-minute pages: Kidwelly, with Gwenllian ferch Gruffudd, the battle of Maes Gwenllian in 1136, the great Welsh revolt of 1136 and 1137, and Owain Glyndŵr’s attacks of 1403; and Carreg Cennen on its crag, with Rhys Gryg, prince of Deheubarth, and Glyndŵr’s siege of 1403 told from the keeper’s own letter.",
      "Wyth tudalen deng munud arall: Cydweli, gyda Gwenllian ferch Gruffudd, brwydr Maes Gwenllian yn 1136, gwrthryfel mawr y Cymry yn 1136 a 1137, ac ymosodiadau Owain Glyndŵr yn 1403; a Charreg Cennen ar ei chraig, gyda Rhys Gryg, tywysog Deheubarth, a gwarchae Glyndŵr yn 1403 wedi’i adrodd o lythyr y ceidwad ei hun.",

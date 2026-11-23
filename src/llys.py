@@ -107,20 +107,28 @@ START_JS = (
     'var ok=false;try{var c=document.createElement("canvas");ok=!!(window.WebGLRenderingContext&&(c.getContext("webgl2")||c.getContext("webgl")))}catch(e){}'
     'var nc=navigator.connection||{},slow=!!nc.saveData||/(^|-)2g|3g/.test(nc.effectiveType||"")||(navigator.deviceMemory&&navigator.deviceMemory<=1);'
     'var T=function(p){return cy?p[1]:p[0]},esc=function(t){return String(t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",\'"\':"&quot;"}[c]})};'
-    'var st=s.querySelector(".ll-still"),i=0;'
-    'function show(k){var n=LLYS.stops.length;i=(k+n)%n;var t=LLYS.stops[i],im=st.querySelector("img");im.src="llys-still-"+t.id+".webp?v=@V@";im.alt=T(t.t);'
+    'var st=s.querySelector(".ll-still"),i=0,pv=null,real=false;@PANO@'
+    'function show(k){var n=LLYS.stops.length;i=(k+n)%n;var t=LLYS.stops[i],im=st.querySelector("img");if(real)pv.load("court/pano/llys-"+t.id+".webp?v=@V@");else{im.src="llys-still-"+t.id+".webp?v=@V@";im.alt=T(t.t)}'
     'st.querySelector(".ll-n").textContent=T(LLYS.ui.stop).replace("{n}",i+1).replace("{of}",n);st.querySelector("h2").textContent=T(t.t);'
     'st.querySelector(".ll-txt").innerHTML=T(t.p).map(function(x){return"<p>"+esc(x)+"</p>"}).join("");'
     'st.querySelector(".ll-src").innerHTML=t.src.length?esc(T(LLYS.ui.sources))+": "+t.src.map(function(r){return r.url?\'<a href="\'+esc(r.url)+\'" rel="noopener">\'+esc(T(r.t))+"</a>":esc(T(r.t))}).join(" · "):"";'
-    'if(i+1<n){var pre=new Image();pre.src="llys-still-"+LLYS.stops[i+1].id+".webp?v=@V@"}}'
-    'function pics(){if(!st)return;s.classList.add("pics");st.hidden=false;show(0)}'
+    'if(!real&&i+1<n){var pre=new Image();pre.src="llys-still-"+LLYS.stops[i+1].id+".webp?v=@V@"}}'
+    'function pics(r){if(!st)return;var im=st.querySelector("img"),cv=st.querySelector(".ll-pano");if(r===true&&!cv){cv=document.createElement("canvas");cv.className="ll-pano";im.after(cv);pv=pano(cv)}real=r===true&&!!pv;im.hidden=real;if(cv)cv.hidden=!real;s.classList.add("pics");st.hidden=false;show(0)}'
+    'var rb=document.getElementById("ll-real");if(rb)rb.onclick=function(){pics(true)};'
     'if(st)st.addEventListener("click",function(e){var q=e.target.closest("[data-s]");if(q)show(i+ +q.dataset.s)});'
-    'if(pb)pb.onclick=pics;'
+    'if(pb)pb.onclick=function(){pics(false)};'
     'if(!ok){if(st){s.classList.add("no3d");pics()}else s.classList.add("fail");return}'
     'if(slow&&st)s.classList.add("slow");'
     'b.onclick=function(){b.disabled=true;b.textContent=cy?"Wrthi’n llwytho…":"Loading…";s.classList.remove("pics");if(st)st.hidden=true;s.classList.add("on");'
     'import("./llys3d.js?v=@V@").then(function(m){return m.start(s,LLYS)}).catch(function(){if(st){s.classList.add("no3d");pics()}else s.classList.add("fail")})}})'
 )
+
+
+def _pano_js():
+    """The 360° viewer of the court pages (courts.START_JS), shared so both show the Blender pictures the same way."""
+    import courts
+    j = courts.START_JS
+    return j[j.index("function pano(cv)"):j.index("function pics(real)")]
 
 
 def setup(build_globals):
@@ -141,12 +149,14 @@ def page():
     sm = mb(["llys3d.js", "llys-h.png", "llys-n-m.webp", "llys-c-m.webp", "stone-m.webp", "stone-n-m.webp"])
     size_en, size_cy = f"about {big:.1f} MB, {sm:.1f} MB on a phone", f"tua {big:.1f} MB, {sm:.1f} MB ar ffôn"
     stills = all(os.path.exists(os.path.join(st, f"llys-still-{s['id']}.webp")) for s in STOPS)
+    real = stills and all(os.path.exists(os.path.join(st, "court", "pano", f"llys-{s['id']}.webp")) for s in STOPS)   # 360° pictures rendered in Blender
     poster = (f"llys-poster.webp?v={JS_V}" if os.path.exists(os.path.join(st, "llys-poster.webp")) else "gallery/anci-llys-rhosyr.webp")
     stage = (f'<div class="ll-stage ll-rh" id="ll-stage"><img class="ll-poster" src="{poster}" alt="" width="1600" height="900" loading="lazy" decoding="async">'
              f'<div class="ll-start"><p>{bi(f"The court is drawn on your device, so it takes a moment to load ({size_en}). Sound on.", f"Caiff y llys ei dynnu ar eich dyfais, felly mae’n cymryd eiliad i lwytho ({size_cy}). Gyda sain.")}</p>'
              f'<p class="ll-slow-msg">{bi("Your connection looks slow, so here are pictures of the court instead.", "Mae’ch cysylltiad yn edrych yn araf, felly dyma luniau o’r llys yn lle hynny.")}</p>'
              f'<div class="ll-go-row"><button type="button" class="btn solid ll-go" id="ll-go">{bi("Enter the court", "Mynd i mewn i’r llys")} →</button>'
-             + (f'<button type="button" class="btn ll-pics" id="ll-pics">{bi("See it in pictures", "Gweld y llys mewn lluniau")}</button>' if stills else "") + '</div></div>'
+             + (f'<button type="button" class="btn ll-pics" id="ll-pics">{bi("See it in pictures", "Gweld y llys mewn lluniau")}</button>' if stills else "")
+             + (f'<button type="button" class="btn solid ll-real" id="ll-real">{bi("See it as in real life (360°)", "Ei weld fel mewn bywyd go iawn (360°)")}</button>' if real else "") + '</div></div>'
              f'<div class="ll-still" hidden><img alt="" width="1600" height="900"><div class="ll-panel"><p class="ll-n"></p><h2 tabindex="-1"></h2><div class="ll-txt"></div><p class="ll-src"></p>'
              f'<div class="ll-btns"><button type="button" class="btn" data-s="-1">← {bi("Back", "Yn ôl")}</button><button type="button" class="btn solid" data-s="1">{bi("Next", "Nesaf")} →</button></div></div></div>'
              f'<p class="ll-fail-msg">{bi("Your browser cannot show 3D here. The stops below tell the whole story.", "Ni all eich porwr ddangos 3D yma. Mae’r arosfannau isod yn adrodd yr holl hanes.")}</p></div>'
@@ -162,7 +172,7 @@ def page():
             + section(f'<ol class="ll-stops">{words}</ol>{more}', f"The {nums[0]} stops", f"Y {nums[1]} arhosfan"))
     data = dict(stops=[dict(id=s["id"], t=list(s["t"]), p=[s["p"][0], s["p"][1]], src=[dict(t=list(SRC[k][0]), url=SRC[k][1]) for k in s.get("src", [])]) for s in STOPS],
                 ui={k: list(v) for k, v in UI.items()})
-    extra = (f'<script>var LLYS={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>\n<script>{START_JS.replace("@V@", JS_V)}</script>\n')
+    extra = (f'<script>var LLYS={json.dumps(data, ensure_ascii=False, separators=(",", ":"))};</script>\n<script>{START_JS.replace("@PANO@", _pano_js() if real else "").replace("@V@", JS_V)}</script>\n')
     ld = {"@context": "https://schema.org", "@type": "LandmarksOrHistoricalBuildings", "name": "Llys Rhosyr",
           "description": "A royal court of the princes of Gwynedd at Niwbwrch, Ynys Môn, buried by sand in the 1330s and excavated 1992 to 1996.",
           "geo": {"@type": "GeoCoordinates", "latitude": 53.16, "longitude": -4.37}}
@@ -224,7 +234,9 @@ CSS = """
 .ll-stage.slow .ll-go { background: transparent; color: inherit; border-color: currentColor } .ll-stage.slow .ll-pics { background: var(--gold); color: #14100a; border-color: var(--gold) }
 .ll-rh .ll-still { position: absolute; inset: 0; z-index: 3 }
 .ll-rh .ll-still img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover }
-@media (max-width: 700px) { .ll-rh.pics { aspect-ratio: auto; display: block } .ll-rh.pics .ll-still { position: static } .ll-rh.pics .ll-still img { position: static; display: block; width: 100%; height: auto; aspect-ratio: 16 / 9 }
+.ll-rh .ll-pano { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; background: #10141d }
+.ll-rh .ll-still [hidden] { display: none !important }
+@media (max-width: 700px) { .ll-rh.pics { aspect-ratio: auto; display: block } .ll-rh.pics .ll-still { position: static } .ll-rh.pics .ll-still img, .ll-rh.pics .ll-pano { position: static; display: block; width: 100%; height: auto; aspect-ratio: 16 / 9 }
   .ll-rh.pics .ll-still .ll-panel { position: static; width: auto; max-height: none; border-radius: 0; border: 0 } }
 .ll-stage.pics .ll-start, .ll-stage.pics .ll-poster { display: none }
 .ll-stage.no3d .ll-start { display: none }
