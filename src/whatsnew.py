@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Five great Welsh boxers, in full", "Pum bocsiwr mawr o Gymru, yn llawn",
+     "Ten-minute pages for the first golden age of Welsh boxing: Freddie Welsh of Pontypridd, lightweight champion of the world in 1914; Peerless Jim Driscoll of Cardiff, who came home from New York to keep a promise to the orphans of Nazareth House; Jimmy Wilde, the Mighty Atom of Tylorstown; Tommy Farr, who went fifteen rounds with Joe Louis; and Howard Winstone of Merthyr, champion of the world in 1968.",
+     "Tudalennau deng munud ar gyfer oes aur gyntaf bocsio Cymru: Freddie Welsh o Bontypridd, pencampwr pwysau ysgafn y byd yn 1914; Peerless Jim Driscoll o Gaerdydd, a ddaeth adref o Efrog Newydd i gadw addewid i blant amddifad Cartref Nazareth; Jimmy Wilde, Atom Nerthol Tylorstown; Tommy Farr, a aeth bymtheg rownd gyda Joe Louis; a Howard Winstone o Ferthyr, pencampwr y byd yn 1968.",
+     "person-jim-driscoll.html"),
     ("2026-11-23", "Madog: the poets, Humphrey Llwyd and John Dee", "Madog: y beirdd, Humphrey Llwyd a John Dee",
      "The story of Prince Madog’s voyage now has Maredudd ap Rhys’s own four lines of the 1400s, ‘Madog wych, mwyedig wedd’, the lost Madoc of the Flemish poet Willem, Humphrey Llwyd’s Cronica Walliae of 1559, and John Dee taking his rolls to the queen at Richmond in October 1580.",
      "Mae stori mordaith y Tywysog Madog bellach yn cynnwys pedair llinell Maredudd ap Rhys ei hun o’r 1400au, ‘Madog wych, mwyedig wedd’, Madoc coll y bardd Ffleminaidd Willem, Cronica Walliae Humphrey Llwyd yn 1559, a John Dee yn mynd â’i roliau at y frenhines yn Richmond ym mis Hydref 1580.",
