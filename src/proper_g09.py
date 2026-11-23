@@ -1391,7 +1391,7 @@ CITES["g09-monlife-station"] = dict(
 
 CITES["g09-bbc-llanthonysecunda"] = dict(
     short=_BBC, t="Llanthony Secunda Manor",
-    by=("Ron Lapthorn, BBC South East Wales, 5 December 2005 (archived)", "Ron Lapthorn, BBC De-ddwyrain Cymru, 5 Rhagfyr 2005 (archif)"),
+    by=("Ron Lapthorn, BBC South East Wales (Gwent and Morgannwg), 5 December 2005 (archived)", "Ron Lapthorn, BBC De-ddwyrain Cymru (Gwent a Morgannwg), 5 Rhagfyr 2005 (archif)"),
     note=("Milo FitzWalter, who held the manor of Caldicot in the reign of the Empress Maud, endowed the new priory of Llanthony "
           "at Gloucester with land at Caldicot, where the monks built the first manor house and farmed until 1536. The Royal "
           "Commission called its features ‘almost unparalleled and of great importance architecturally’.",

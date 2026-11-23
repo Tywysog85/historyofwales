@@ -41,7 +41,7 @@ CITES["fin1-nmrs-blaenhirwaun"] = dict(short=("Northern Mine Research Society", 
           "Roedd Glofa Blaenhirwaun, ger Cross Hands, yn cael ei suddo o 1908; yn 1913 hi oedd yr unig bwll dwfn yn gweithio gwythïen glo carreg y Big Vein yng Nghwm Gwendraeth; roedd yn cyflogi 620 o ddynion yn 1927 a bu gan gwmni New Blaenhirwaun Anthracite Collieries hyd at wladoli yn 1947."),
     url="https://nmrs.org.uk/mines-map/coal-mining-in-the-british-isles/swales/llanelli-area/blaenhirwaun-colliery/", lang="en")
 CITES["fin1-bbc-maesygwendraeth"] = dict(short=("BBC News", "BBC News"), t="Official opening for £18m Ysgol Maes y Gwendraeth",
-    by=("BBC News, South West Wales", "BBC News, De-orllewin Cymru"),
+    by=("BBC News, South West Wales (Dyfed and Morgannwg)", "BBC News, De-orllewin Cymru (Dyfed a Morgannwg)"),
     note=("Ysgol Maes y Gwendraeth in Cefneithin, with 1,000 pupils, was officially opened after an £18.4m investment, with new technology and science blocks, a sports hall and a 3G pitch.",
           "Agorwyd Ysgol Maes y Gwendraeth yng Nghefneithin, sydd â 1,000 o ddisgyblion, yn swyddogol ar ôl buddsoddiad o £18.4m, gyda blociau technoleg a gwyddoniaeth newydd, neuadd chwaraeon a chae 3G."),
     url="https://www.bbc.com/news/uk-wales-south-west-wales-38162256", lang="en")
@@ -91,7 +91,7 @@ CITES["fin1-bbc-stradey1879"] = dict(short=("BBC News, 2003", "BBC News, 2003"),
           "Mae Llanelli wedi chwarae ar Barc y Strade er 1879, ac roedd y clwb yn ystyried symud i wella ei gyfleusterau."),
     url="http://news.bbc.co.uk/1/hi/wales/south_west/3023368.stm", lang="en")
 CITES["fin1-bbc-rhylfunfair"] = dict(short=("BBC News, 2007", "BBC News, 2007"), t="End of an era for Rhyl’s funfair (2 September 2007)",
-    by=("BBC News, North East Wales", "BBC News, Gogledd-ddwyrain Cymru"),
+    by=("BBC News, North East Wales (Clwyd)", "BBC News, Gogledd-ddwyrain Cymru (Clwyd)"),
     note=("Rhyl took off as a holiday resort once its railway station opened in 1848, and by the 1890s the Marine Lake fairground was seeing thousands of visitors a year; the funfair moved to the seafront after the Second World War and opened for the last time in 2007.",
           "Daeth y Rhyl yn gyrchfan wyliau wedi i’w gorsaf reilffordd agor yn 1848, ac erbyn yr 1890au roedd miloedd o ymwelwyr y flwyddyn yn dod i ffair y Llyn Morol; symudodd y ffair i lan y môr wedi’r Ail Ryfel Byd ac agorodd am y tro olaf yn 2007."),
     url="http://news.bbc.co.uk/2/hi/uk_news/wales/north_east/6968961.stm", lang="en")

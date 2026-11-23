@@ -47,7 +47,7 @@ LONG["owain-cyfeiliog"] = (
 )
 
 PEOPLE = [
- P("gwenwynwyn", "medieval", "d. 1216", "Gwenwynwyn ab Owain", "Gwenwynwyn ab Owain", "Prince of Powys who hoped to lead all Wales", "Tywysog Powys a obeithiai arwain Cymru gyfan", "Gwenwynwyn_ab_Owain", "rulers",
+ P("gwenwynwyn", "medieval", "died 1216", "Gwenwynwyn ab Owain", "Gwenwynwyn ab Owain", "Prince of Powys who hoped to lead all Wales", "Tywysog Powys a obeithiai arwain Cymru gyfan", "Gwenwynwyn_ab_Owain", "rulers",
    "Son of Owain Cyfeiliog and prince of southern Powys from 1195, which has been called Powys Wenwynwyn after him ever since. In 1198 he raised the Welsh to win back their ancient bounds.",
    "Mab Owain Cyfeiliog a thywysog de Powys o 1195, a elwir yn Bowys Wenwynwyn ar ei ôl byth oddi ar hynny. Yn 1198 cododd y Cymry i ennill eu hen derfynau yn ôl.",
    ["Gwenwynwyn ab Owain was the son of the poet-prince Owain Cyfeiliog, and he ruled southern Powys from 1195 until 1216. His name stayed on the land: southern Powys has been called Powys Wenwynwyn ever since. For a few years at the end of the twelfth century he was the strongest prince in Wales, and he set out to lead the whole nation.",
@@ -74,7 +74,7 @@ PEOPLE = [
     "## Powys Wenwynwyn",
     "Priododd Gwenwynwyn Margaret Corbet. Ond aeth dau ymosodiad ar y gororau rhwng Gwy a Hafren yn ddrwg iddo, ac yn 1208 daliodd y Brenin John ef yn Amwythig a chymryd ei holl diroedd. Rhoddodd John hwy’n ôl iddo yn 1210. O 1212 safodd Gwenwynwyn gyda Llywelyn Fawr drwy flynyddoedd yr argyfwng yn Lloegr, ac yn 1215 tyngodd wrogaeth i Lywelyn.[[cite:g81-dwb-gwenwynwyn,g05-lloyd-john]]",
     "Yn 1216 torrodd Gwenwynwyn y llw hwnnw, a gyrrodd Llywelyn ef yn alltud. Bu farw’n ddiweddarach y flwyddyn honno, gan adael dau fab bychan, Gruffudd a Madog.[[cite:g81-dwb-gwenwynwyn,g05-dwb-llew1]] Daliodd llinach Gwenwynwyn Bowys Wenwynwyn am genedlaethau i ddod: yn 1286 talodd ei ŵyr Owain ap Gruffudd wrogaeth i Edward I fel Barwn de la Pole.[[cite:g02-cadw-powis]]"]),
- P("madog-ap-gruffudd-maelor", "medieval", "d. 1236", "Madog ap Gruffudd Maelor", "Madog ap Gruffudd Maelor", "Prince of northern Powys, founder of Valle Crucis", "Tywysog gogledd Powys, sylfaenydd Glyn y Groes", "Madog_ap_Gruffydd_Maelor", "rulers",
+ P("madog-ap-gruffudd-maelor", "medieval", "died 1236", "Madog ap Gruffudd Maelor", "Madog ap Gruffudd Maelor", "Prince of northern Powys, founder of Valle Crucis", "Tywysog gogledd Powys, sylfaenydd Glyn y Groes", "Madog_ap_Gruffydd_Maelor", "rulers",
    "Prince of northern Powys, Powys Fadog, from 1191 to 1236, grandson of Owain Gwynedd and cousin of Llywelyn Fawr. In 1201 he founded the abbey of Glyn y Groes, Valle Crucis, near Llangollen, where he lies buried.",
    "Tywysog gogledd Powys, Powys Fadog, o 1191 hyd 1236, ŵyr i Owain Gwynedd a chefnder i Lywelyn Fawr. Yn 1201 sefydlodd abaty Glyn y Groes ger Llangollen, lle mae wedi’i gladdu.",
    ["Madog ap Gruffudd Maelor was prince of northern Powys for forty-five years, from 1191 until his death in 1236. The land he ruled, from the Dee valley to Maelor, came to be called Powys Fadog after his line. He was the grandson of Owain Gwynedd on his mother’s side and the cousin of Llywelyn Fawr, and he is remembered above all as the founder of the abbey of Glyn y Groes, Valle Crucis, near Llangollen.",
@@ -132,7 +132,7 @@ PEOPLE = [
     "O 1199 daliodd Maelgwn Geredigion, er i Lywelyn ab Iorwerth gymryd ei chymydau gogleddol oddi arno yn 1207. Ym mis Rhagfyr 1215 ymunodd â Llywelyn ab Iorwerth a’i frawd Rhys Gryg yn yr ymgyrch fawr pan gymerodd tywysogion Cymru gestyll Caerfyrddin, Cydweli, Llansteffan, Aberteifi a Chilgerran mewn un mis. Yng nghyngor Llywelyn yn Aberdyfi yn 1216 rhannwyd tiroedd Deheubarth rhwng etifeddion yr Arglwydd Rhys, a chadwodd Maelgwn Geredigion i’r de o afon Aeron.[[cite:brut-jones,dwb-maelgwn,g50-lloyd2-maelgwn]]",
     "## Ystrad Fflur",
     "Bu farw Maelgwn yn Llannerch Aeron yn hwyr yn 1230 a’i gladdu yn Ystrad Fflur, yr abaty a wnaeth ei dad yn fan claddu tŷ Dinefwr. Daliodd ei fab Maelgwn Fychan Geredigion ar ei ôl.[[cite:dwb-maelgwn,g07-cadw-strata]]"]),
- P("rhys-gryg", "medieval", "d. 1234", "Rhys Gryg", "Rhys Gryg", "Prince of Ystrad Tywi, lord of Dinefwr", "Tywysog Ystrad Tywi, arglwydd Dinefwr", "Rhys_Gryg", "rulers",
+ P("rhys-gryg", "medieval", "died 1234", "Rhys Gryg", "Rhys Gryg", "Prince of Ystrad Tywi, lord of Dinefwr", "Tywysog Ystrad Tywi, arglwydd Dinefwr", "Rhys_Gryg", "rulers",
    "Son of the Lord Rhys, lord of Dinefwr and Ystrad Tywi, who fought beside Llywelyn Fawr from 1215. He fell wounded at Carmarthen in 1234 and lies in St Davids Cathedral.",
    "Mab yr Arglwydd Rhys, arglwydd Dinefwr ac Ystrad Tywi, a ymladdodd ochr yn ochr â Llywelyn Fawr o 1215. Fe’i clwyfwyd yng Nghaerfyrddin yn 1234 ac mae’n gorwedd yn Eglwys Gadeiriol Tyddewi.",
    ["Rhys Gryg, Rhys the Hoarse, also called Rhys Fychan, was the fourth son of the Lord Rhys and of Gwenllian ferch Madog of Powys. He held Dinefwr, the royal seat of Deheubarth, and the lands of Ystrad Tywi, and from 1215 he was one of Llywelyn Fawr’s chief allies in the south. The court poets sang his praise, and he lies in St Davids Cathedral.",

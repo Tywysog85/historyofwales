@@ -1513,10 +1513,6 @@ OTD += [
   "Billy Boston is born in Butetown, Cardiff. One of rugby league’s greatest players, he scored 478 tries for Wigan and became the first rugby league player to be knighted.",
   "Ganed Billy Boston yn Butetown, Caerdydd. Yn un o chwaraewyr mwyaf rygbi’r gynghrair, sgoriodd 478 cais i Wigan a dod y chwaraewr rygbi’r gynghrair cyntaf i’w urddo’n farchog.",
   "", "g84-rfl-boston,g84-guardian-boston"),
- ("04-30", 1839, "ev", "The Chartists of Llanidloes", "Siartwyr Llanidloes",
-  "The Chartists of Llanidloes rise, in the spring when the Chartist Convention had sent its speakers through mid Wales.",
-  "Mae Siartwyr Llanidloes yn codi, yn y gwanwyn pan oedd Confensiwn y Siartwyr wedi anfon ei siaradwyr drwy ganolbarth Cymru.",
-  "", "g84-dwb-llanidloes"),
 ]
 
 CITES.update({

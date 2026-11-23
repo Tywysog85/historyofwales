@@ -90,8 +90,8 @@ CITES = {
         url="https://www.barry.cymru/history/triassic-barry/", lang="en"),
     "t10t3-barry-roman": dict(
         short=("Barry.Cymru", "Barry.Cymru"), t="Roman Barry", by=BARRY,
-        note=("Cold Knap was once a Roman port, and near the shore are the remains of a late third-century mansio, a guest house for travellers, with 22 small rooms around an open courtyard; the few coins found there date to the years of Carausius and Allectus; the Silures of south-east Wales defended their land from AD 49 until the Romans completed their occupation by AD 75.",
-              "Bu Cold Knap unwaith yn borthladd Rhufeinig, a ger y lan mae olion mansio o ddiwedd y drydedd ganrif, tŷ llety i deithwyr, â 22 o ystafelloedd bach o gwmpas cwrt agored; mae’r ychydig ddarnau arian a gafwyd yno yn perthyn i flynyddoedd Carausius ac Allectus; amddiffynnodd Silwriaid y de-ddwyrain eu tir o 49 OC nes i’r Rhufeiniaid gwblhau eu goresgyniad erbyn 75 OC."),
+        note=("Cold Knap was once a Roman port, and near the shore are the remains of a late third-century mansio, a guest house for travellers, with 22 small rooms around an open courtyard; the few coins found there date to the years of Carausius and Allectus; the Silures of south-east Wales (Gwent and Morgannwg) defended their land from AD 49 until the Romans completed their occupation by AD 75.",
+              "Bu Cold Knap unwaith yn borthladd Rhufeinig, a ger y lan mae olion mansio o ddiwedd y drydedd ganrif, tŷ llety i deithwyr, â 22 o ystafelloedd bach o gwmpas cwrt agored; mae’r ychydig ddarnau arian a gafwyd yno yn perthyn i flynyddoedd Carausius ac Allectus; amddiffynnodd Silwriaid y de-ddwyrain (Gwent a Morgannwg) eu tir o 49 OC nes i’r Rhufeiniaid gwblhau eu goresgyniad erbyn 75 OC."),
         url="https://www.barry.cymru/history/roman-barry/", lang="en"),
     "t10t3-barry-cadoxton": dict(
         short=("Barry.Cymru", "Barry.Cymru"), t="Medieval Cadoxton", by=BARRY,

@@ -60,7 +60,7 @@ WORDS = [
  ("llechen", "llechen", "HLEKH-en", "slate (plural llechi)",
   "Roedd llechi Cymru ar doeau ledled y byd.", "Welsh slate was on roofs all over the world.",
   "The slate landscape of north-west Wales became a UNESCO World Heritage Site in 2021. Dinorwig and Penrhyn were once the two largest slate quarries on earth.",
-  "Daeth tirwedd lechi gogledd-orllewin Cymru’n Safle Treftadaeth y Byd UNESCO yn 2021. Dinorwig a’r Penrhyn oedd dwy chwarel lechi fwyaf y byd ar un adeg.",
+  "Daeth tirwedd lechi gogledd-orllewin Cymru (Gwynedd)’n Safle Treftadaeth y Byd UNESCO yn 2021. Dinorwig a’r Penrhyn oedd dwy chwarel lechi fwyaf y byd ar un adeg.",
   "place-dinorwig.html"),
  ("hiraeth", "hiraeth", "HEER-eyeth", "longing for home",
   "Mae hiraeth arna i am Gymru.", "I long for Wales.",

@@ -1,0 +1,339 @@
+"""The Myvyrian Archaiology of Wales (second edition, Denbigh: Thomas Gee, 1870) for the library:
+src/library_texts/myvyrian-archaiology.json (welshOnly=True in src/library.py).
+
+    python3 tools/library/make_myvyrian.py <myvyrianarchaiol00joneuoft_hocr.html | pages.pkl> [--heads]
+
+then mend more slips by asking the other two scans of the same 1870 printing:
+    python3 tools/library/vote_slips.py myvyrian-archaiology welsh poem <myvyrianarchaiol00jone_djvu.txt> <myvyrianarchaio00jone_djvu.txt>
+
+The scan is archive.org's Tesseract hOCR of the Toronto copy (1,302 leaves; leaf = page + 37, + 39 later on). Every
+page has a running head (the title of the piece, set across the middle of the page, with the page number) and two
+columns. The editors' variant readings stand at the foot of the page in small type (x_size about 38 against 50 for the
+text): every line under 42 is dropped, and so are the note marks the scan reads into the text (* " ^ ° and the small
+figures). Verse is set a line to a line; a wider gap between lines is a new stanza. A line in capitals, or set larger,
+is a title ("## "); a line that ends "ai cant" names the poet and is kept as its own short paragraph.
+
+Division I, the poetry (pages 1-383), is cut into the parts in `PARTS` by printed page: a part begins at the first title
+on its page. The scan's slips are mended by make_tysilio's `sure` (the stroked w read as 6 or ó, h as b or li, ll as U)
+and `Mender` (a word changes only when the book, or the library's other Welsh, uses the changed word far more often).
+"""
+import json, os, pickle, re, statistics, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(os.path.dirname(HERE))
+sys.path.insert(0, HERE)
+import make_tysilio as T   # noqa: E402
+
+OUT = os.path.join(ROOT, "src", "library_texts", "myvyrian-archaiology.json")
+
+# (first printed page, id, English title, Welsh title)
+PARTS = [
+    (1, "poems-01", "Aneirin: Y Gododin and the Odes of the Months", "Aneirin: Y Gododin a Gwawdodyn y Misoedd"),
+    (22, "poems-02", "Taliesin I: his birth, the Battle of the Trees and the Spoils of Annwn", "Taliesin I: ei eni, Cad Goddeu a Phreiddeu Annwn"),
+    (44, "poems-03", "Taliesin II: the Prophecy of Britain and the songs to Urien", "Taliesin II: Armes Prydain a’r canu i Urien"),
+    (63, "poems-04", "Taliesin III: the Stanzas of the Graves and the Day of Judgement", "Taliesin III: Englynion y Beddau a Dydd Brawd"),
+    (83, "poems-05", "Llywarch Hen: Geraint, Urien and Cynddylan", "Llywarch Hen: Geraint, Urien a Chynddylan"),
+    (104, "poems-06", "Myrddin, Llefoed, Golyddan and Meigant", "Myrddin, Llefoed, Golyddan a Meigant"),
+    (123, "poems-07", "Elaeth, Tysilio, Cuhelyn, Gwyddno and the old poems of Arthur", "Elaeth, Tysilio, Cuhelyn, Gwyddno a hen gerddi Arthur"),
+    (140, "poems-08", "Meilyr, Gwalchmai and Cynddelw I", "Meilyr, Gwalchmai a Chynddelw I"),
+    (161, "poems-09", "Cynddelw II: the war-band of Owain Gwynedd, the Lord Rhys and Llywelyn", "Cynddelw II: teulu Owain Gwynedd, yr Arglwydd Rhys a Llywelyn"),
+    (177, "poems-10", "Cynddelw III, the Hirlas of Owain Cyfeiliog and Gwynfardd Brycheiniog", "Cynddelw III, Hirlas Owain a Gwynfardd Brycheiniog"),
+    (197, "poems-11", "Hywel ab Owain Gwynedd and Prydydd y Moch", "Hywel ab Owain Gwynedd a Phrydydd y Moch"),
+    (217, "poems-12", "Dafydd Benfras, Einion ap Gwgon and Meilyr ap Gwalchmai", "Dafydd Benfras, Einion ap Gwgon a Meilyr ap Gwalchmai"),
+    (232, "poems-13", "Einion Wan, Llygad Gŵr, Elidir Sais and Llywelyn Fardd", "Einion Wan, Llygad Gŵr, Elidir Sais a Llywelyn Fardd"),
+    (251, "poems-14", "Bleddyn Fardd, Philip Brydydd and the Prydydd Bychan", "Bleddyn Fardd, Phylip Brydydd a’r Prydydd Bychan"),
+    (266, "poems-15", "Gruffudd ab yr Ynad Coch and the poets of the later 1200s", "Gruffudd ab yr Ynad Coch a beirdd diwedd y 1200au"),
+    (283, "poems-16", "Casnodyn, Rhisierdyn and Gruffudd ap Maredudd", "Casnodyn, Rhisierdyn a Gruffudd ap Maredudd"),
+    (301, "poems-17", "The odes of Gruffudd ap Maredudd and Gruffudd ap Dafydd ap Tudur", "Awdlau Gruffudd ap Maredudd a Gruffudd ap Dafydd ap Tudur"),
+    (321, "poems-18", "Madog Dwygraig, Dafydd y Coed and the poets of the 1300s", "Madog Dwygraig, Dafydd y Coed a beirdd y 1300au"),
+    (339, "poems-19", "Hywel ab Einion Lygliw, Llywelyn Goch and the Oracles of Myrddin", "Hywel ab Einion Lygliw, Llywelyn Goch a Gorddodau Myrddin"),
+    (357, "poems-20", "The stanzas of the Snowy Mountain, the prophecies, the Office of Our Lady and the Black Book odes",
+     "Englynion Eiry Mynydd, y daroganau, Officium B. Mariae ac awdlau’r Llyfr Du"),
+]
+LAST_PAGE = 382
+# the site's own pages about a part: (about, also)
+LINKS = {"poems-01": ("person-aneirin.html", ["event-y-gododdin.html"]), "poems-02": ("person-taliesin.html", ["legend-taliesin.html"]),
+         "poems-03": ("person-taliesin.html", ["event-armes-prydein.html", "event-taliesin-sings-for-urien.html"]),
+         "poems-04": ("person-taliesin.html", []), "poems-05": ("person-llywarch-hen.html", []),
+         "poems-06": ("person-myrddin.html", []), "poems-08": ("person-gwalchmai.html", []), "poems-09": ("person-cynddelw.html", []),
+         "poems-10": ("person-owain-cyfeiliog.html", []), "poems-11": ("person-prydydd-y-moch.html", []),
+         "poems-15": ("person-gruffudd-ab-yr-ynad-coch.html", [])}
+SMALL = {"a", "ac", "ab", "ap", "ai", "a’i", "am", "ar", "at", "i", "ir", "i’r", "o", "or", "o’r", "y", "yr", "yn", "yng", "ym",
+         "ae", "a’u", "mab", "uab", "vab", "fab", "ferch", "verch", "and", "the", "of", "to", "on", "in", "with", "ei", "eu", "gan", "dros", "rhwng", "wrth"}
+
+
+def load(path):
+    if path.endswith(".pkl"):
+        return pickle.load(open(path, "rb"))
+    return T.hocr_pages(path)
+
+
+def page_numbers(pages):
+    """Printed page number of each leaf, from the figures in the running head, filled in between."""
+    seen = {}
+    for p in pages:
+        nums = [int(l["text"]) for l in p["lines"] if l["y0"] < 300 and re.fullmatch(r"\d{1,4}", l["text"].strip())]
+        if nums and 0 < p["leaf"] - nums[0] < 60:
+            seen[p["leaf"]] = nums[0]
+    out, keys = {}, sorted(seen)
+    for p in pages:
+        lf = p["leaf"]
+        if lf in seen:
+            out[lf] = seen[lf]
+            continue
+        before = [k for k in keys if k < lf][-1:]
+        after = [k for k in keys if k > lf][:1]
+        cands = [(lf - b, seen[b] + lf - b) for b in before] + [(a - lf, seen[a] - (a - lf)) for a in after]
+        cands = [c for c in sorted(cands) if c[0] <= 8 and c[1] > 0]
+        if cands:
+            out[lf] = cands[0][1]
+    return out
+
+
+def is_caps(t):
+    let = re.sub(r"[^A-Za-zÀ-ÿŵŷ]", "", t)
+    return len(let) >= 3 and sum(c.isupper() for c in let) >= 0.75 * len(let)
+
+
+def page_lines(p):
+    """The page's text lines in reading order, as (text, y, size, column), without head, figures or notes."""
+    W = p["W"]
+    keep = []
+    for l in p["lines"]:
+        t = l["text"].strip()
+        if l["size"] < 42 or not t:
+            continue
+        mid = (l["x0"] + l["x1"]) / 2
+        if l["y0"] < 300 and (re.fullmatch(r"[\d\W]{1,6}", t) or abs(mid - W / 2) < 300 or re.match(r"\d{1,4}\s", t) or re.search(r"\s\d{1,4}$", t)):
+            continue   # running head and page number
+        if re.fullmatch(r"[\W\diIl|!]{0,3}", t):
+            continue
+        if l["x0"] < 40:
+            t = re.sub(r"^[!|I\]\[]\s+", "", t)   # a speck at the edge of the page
+        keep.append(dict(l, text=t))
+    out = []
+    right = lambda l: l["x0"] >= W * 0.42 or (l["x0"] > W * 0.3 and l["x1"] > W * 0.75)   # the right column starts near 0.44 W
+    for c, col in enumerate((sorted([l for l in keep if not right(l)], key=lambda l: l["y0"]),
+                             sorted([l for l in keep if right(l)], key=lambda l: l["y0"]))):
+        for l in col:
+            out.append((l["text"], l["y0"], l["size"], c, l["x0"]))
+    return out
+
+
+def blocks(pages, nums, lo, hi):
+    """Paragraphs of Division I: ('head', text, page), ('poet', text, page) or ('verse', [lines], page)."""
+    out, cur, last_y, last_page = [], None, None, None
+    gaps = []
+    for p in pages:
+        n = nums.get(p["leaf"])
+        if n is None or not lo <= n <= hi:
+            continue
+        lines = page_lines(p)
+        for i in range(1, len(lines)):
+            if lines[i][3] == lines[i - 1][3]:
+                gaps.append(lines[i][1] - lines[i - 1][1])
+    step = statistics.median(gaps) if gaps else 53
+    prev = None
+    for p in pages:
+        n = nums.get(p["leaf"])
+        if n is None or not lo <= n <= hi:
+            continue
+        for text, y, size, col, x in page_lines(p):
+            if re.fullmatch(r"[ivxlcnrmIVXLCNRM]{1,6}[.,»:;]?", text):   # a stanza number (read as n., vn., IIL ...)
+                cur, prev = None, ((n, col), y)
+                continue
+            head = (size >= 55 or is_caps(text)) and len(text) < 70
+            if head:
+                if out and out[-1][0] == "head" and prev and prev[0] == (n, col) and y - prev[1] < 2.2 * step:
+                    a = out[-1][1]
+                    out[-1] = ("head", a[:-1] + text.lower() if a.endswith("-") else a + " " + text, n)
+                else:
+                    out.append(("head", text, n))
+                cur = None
+            elif re.search(r"\b[aá]i?\s*[ck]an[t]?\.?$", text, re.I) and len(text) < 45 and (out and out[-1][0] == "head"):
+                out.append(("poet", text, n))
+                cur = None
+            else:
+                newstanza = cur is None or (prev and prev[0] == (n, col) and y - prev[1] > 1.45 * step)
+                if newstanza:
+                    cur = ("verse", [], n)
+                    out.append(cur)
+                cur[1].append(text)
+            prev = ((n, col), y)
+    return out
+
+
+def title_case(t):
+    t = re.sub(r"\s+", " ", t).strip(" .,:;")
+    words = t.lower().split(" ")
+    return " ".join(w if (i and w in SMALL) else w[:1].upper() + w[1:] for i, w in enumerate(words))
+
+
+MARK = r"[\^\*®°\"“”•■©%£`»«™]"
+
+
+def strip_marks(s):
+    s = re.sub(MARK + r"+\d{0,3}", " ", s)
+    s = re.sub(r"(?<=[A-Za-zÀ-ÿ])\d{1,3}(?=[\s.,;:]|$)", "", s)   # a note figure on a word
+    s = re.sub(r"(?<![A-Za-zÀ-ÿ])['‘’]+(?![A-Za-zÀ-ÿ])|(?<![A-Za-zÀ-ÿ])['‘’]+(?=[A-Za-zÀ-ÿ])|(?<=[A-Za-zÀ-ÿ])['‘’]+(?![A-Za-zÀ-ÿ])", " ", s)
+    s = re.sub(r"(?<!\w)\d{1,3}(?!\w)(?![.)])", " ", s)   # a lone note figure
+    s = re.sub(r"\s+([.,;:!?])", r"\1", s)
+    return re.sub(r"\s{2,}", " ", s).strip()
+
+
+PRE = [(r"<fec\.?|&e\.", "&c."), (r"(?<![^\s])[\\<>|_~/♦]+(?![^\s])", ""), (r"(?<=[a-z])Av(?=[a-z])", "w"), (r"(?<=[a-z])T(?=[a-z]|\b)", "r"),
+       (r"f[lI]F|fF|Ff(?=[a-z])", "ff"), (r"(?<=[a-z])U(?=[a-z]|\b)", "ll"), (r"(?<=[a-z])H(?=[a-z])", "ll"), (r"\biV(?=[a-z])", "N"),
+       (r"(?<=[a-z])\\[v\\]", "w"), (r"\\", "")]
+
+
+def mend_line(s, M):
+    for a, b in PRE:
+        s = re.sub(a, b, s)
+    s = re.sub(r"\s{2,}", " ", s).strip()
+    out = []
+    for tok in s.split(" "):
+        m = re.fullmatch(r"([(\[]?)(.*?)([.,;:!?)\]—-]*)", tok)
+        pre, core, post = m.groups()
+        if core and re.search(r"[A-Za-z]", core) and "'" not in core and "’" not in core:
+            new = M.fix(T.sure(core))
+            if core[:1] in "IU" and new[:1].isupper() and new[:1] not in "IU" and out:
+                new = new.lower()
+            core = new
+        out.append(pre + core + post)
+    return small_caps(" ".join(out).replace("'", "’"))
+
+
+def join_breaks(ls):
+    """A verse line too long for the column runs on to the next line (after a hyphen, or not): put it back together."""
+    out = []
+    for s in ls:
+        if out and out[-1].endswith("-") and s[:1].islower():
+            out[-1] = out[-1][:-1] + s
+        elif out and s[:1].islower():   # every verse line opens with a capital: a line in small letters is the end of the one before
+            out[-1] = out[-1] + " " + s
+        else:
+            out.append(s)
+    return out
+
+
+def small_caps(s):
+    """A word printed in capitals and small capitals (the first word of a poem) that the scan read as MoLAF, EwEiN."""
+    return re.sub(r"\b([A-Z][a-zA-Z]*[a-z][A-Z][A-Za-z]*|[A-Z][a-z][A-Z]{2,}[A-Za-z]*)\b", lambda m: m.group(1)[0] + m.group(1)[1:].lower(), s)
+
+
+# Titles and "... ai cant" lines are set in capitals and small capitals, which the scan reads worst: words put right by hand
+HEAD_WORDS = {"Mamvnad": "Marwnad", "Mabwnad": "Marwnad", "Maewnad": "Marwnad", "Älarwnad": "Marwnad", "Marwxad": "Marwnad",
+              "Maravnad": "Marwnad", "Makwnad": "Marwnad", "Pendragox": "Pendragon", "Casnodyx": "Casnodyn", "Ddarogax": "Ddarogan",
+              "Englyniox": "Englynion", "Knglyn": "Englyn", "Arthex": "Arthen", "Gennilltn": "Gennillyn", "Owatn": "Owain",
+              "Ywatn": "Ywain", "Maeed": "Mared", "Maeedudd": "Maredudd", "Gbuffudd": "Gruffudd", "Gruffüdd": "Gruffudd",
+              "Ruffüdd": "Ruffudd", "Gruffüt": "Gruffut", "Tüdyb": "Tudyr", "Canü": "Canu", "Canüau": "Canuau", "Caííu": "Canu",
+              "Iüruerth": "Iorweth", "Llymá": "Llyma", "Llyaia": "Llyma", "Hanîîer": "Hanner", "Arwyraîn": "Arwyrain",
+              "Maeiie": "Mariae", "Gríffri": "Griffri", "Trahatarn": "Trahaearn", "Santatdd": "Santaidd", "Hopcy": "Hopcyn",
+              "Camt": "Cant", "Aecant": "ae Cant", "Peydyd": "Prydyd", "Prydydjo": "Prydydd", "Breuax": "Breuan", "Ungwk": "Un Gwr",
+              "Rhisserdyk": "Rhisserdyn", "Gaxt": "Gant", "Yavein": "Ywein", "Kyuakch": "Kyuarch", "Hywgsl": "Hywel", "Euq": "Eua",
+              "Aeallenau": "Afallenau", "Myrdddi": "Myrddin", "Artmes": "Armes", "Deheubaeth": "Deheubarth",
+              "Gogynveikdd": "Gogynveirdd", "Cynveiedd": "Cynveirdd", "Dyhtjddiant": "Dyhuddiant", "Gtfarch": "Gyfarch",
+              "Taliesm": "Taliesin", "Yrymes": "Armes", "Dyddbrawd/": "Dyddbrawd", "Gayasgargerd": "Gwasgargerdd", "Yyrdin": "Vyrdin",
+              "Fva": "Fwa", "Ihopcyn": "i Hopcyn", "Iorwth": "Iorwerth", "Aewyrein": "Arwyrein", "Eirid": "Ririd",
+              "Varwtiad": "Varwnad", "Varynat": "Varwnat", "Iton": "Idon", "Dduvv": "Dduw", "Dduv": "Dduw", "Gennilltn": "Gennillyn",
+              "Grufful": "Gruffut", "Marunad": "Marwnad", "Ynglynion": "Englynion", "Ddull": "Dduw", "Ddu'w": "Dduw"}
+HEAD_FIX = {"Waht": None, "Der": None, "Xxru": None, "Viti": None, "Môu": None, "I Anrhyfeddodau Alexan-": "Anrhyfeddodau Alexander",
+            "Khas Wjutuxok Dschrkxt Gwarchan Maelderw": "Gwarchan Maelderw", "Breud D Gwalchmai": "Breuddwyd Gwalchmai",
+            "Canu y y Vein Kyueilyawc": "Canu y Ywein Kyueilyawc", "Ail Vyrein": "Arwyrein", "Aw Dyl": "Awdyl",
+            "Awdl Farwnad Lorw Erth fab Owain": "Awdl Farwnad Iorwerth fab Owain", "Marwnad Oron Yy Fychan a Foddoüd": "Marwnad Oronwy Fychan a Foddodd",
+            "G. M. D. i Wenh ar o Fon. Marwnad. o L. E. D": "G. M. D. i Wenhwyfar o Fon. Marwnad. o L. E. D",
+            "Madawg D Gratg ir Un Gwr. o L. E. D": "Madawg Dwygraig i’r Un Gwr. o L. E. D", "Dr Ndawd": "Drindawd",
+            "O Saith W:eddi y Pader": "O Saith Weddi y Pader", "Attodia.d": "Attodiad", "Gwalch Iai ai Cant i Owain Gwyned": "Gwalchmai ai Cant i Owain Gwyned", "Marwnad y Tri Meib Gruffut uab Ll Velyn": "Marwnad y Tri Meib Gruffut uab Llywelyn"}
+PARA_FIX = {"Lltwakch Hen t ddau hyn.": "Llywarch Hen y ddau hyn.", "Ctitdelw Bbydtd ai Cant.": "Cyndelw Brydydd ai Cant.",
+            "Ctkdslw ax cakt.": "Cyndelw ai Cant.", "Cnrdklw Ai Cant.": "Cyndelw ai Cant.", "Ktsdelw Bbtdtt ai Caht.": "Kyndelw Brydyt ai Cant.",
+            "Ktkdelw ae Ca:;t.": "Kyndelw ae Cant.", "A Gant Kyndelw t Htwel vab yeuaf.": "A Gant Kyndelw y Hywel vab Ieuaf.",
+            "Fktdtt t Moch aje Cast.": "Prydyt y Moch ae Cant.", "A Gant Peydtd t Moch t Euffut ab Howel": "A Gant Prydyd y Moch y Ruffut ab Howel",
+            "A Gant Pbtdyt y Moch t Llyweltn": "A Gant Prydyt y Moch y Llywelyn", "A Gakt Pbydtt y Moch t Ltweltn": "A Gant Prydyt y Moch y Lywelyn",
+            "A Gait Petdtt t Moch t Ltwsltn": "A Gant Prydyt y Moch y Lywelyn", "A Gant Pktdtt t Moch t Ltwelyk vab": "A Gant Prydyt y Moch y Lywelyn vab",
+            "A Gast Pbtdtt t Moch i Ltweltx Mab": "A Gant Prydyt y Moch i Lywelyn Mab", "A Gant Daftod Bextras i Leweltn fab": "A Gant Dafydd Benfras i Lewelyn fab",
+            "Dafydd Bexfras ai Cant.": "Dafydd Benfras ai Cant.", "Dattdtd Bexfeas ai Cant.": "Dafydd Benfras ai Cant.",
+            "Daftdd Bexfras ai Cant.": "Dafydd Benfras ai Cant.", "Dafadd Benfkas ai Cant.": "Dafydd Benfras ai Cant.",
+            "Einiox Wanx ai Cant.": "Einion Wann ai Cant.", "Eisitaw>- Waxx ae Caxt.": "Einyawn Wann ae Cant.",
+            "Seisstll Bktffwkch ai Cant.": "Seisyll Bryffwrch ai Cant.", "A Gajít Lltgad Gwr r Ltweltn vab": "A Gant Llygad Gwr y Lywelyn vab",
+            "A Gaxt Elidib Sais’i Roubi ap Oweis.": "A Gant Elidir Sais i Rodri ap Owain.", "Lltweltn Fardd ai Cant. L. E. D.": "Llywelyn Fardd ai Cant. L. E. D.",
+            "A Gant Lltweltn Vard t Ltweltn vab": "A Gant Llywelyn Vard y Lywelyn vab", "A Gaxt Bledtx Yard y Rts am Maredud": "A Gant Bledyn Vard y Rys ab Maredud",
+            "Y Pbtdtt B. ab Ca>-t.> O L. D. D.": "Y Prydyt B. ae Cant. O L. D. D.", "A Gant t p. B. t Varedot vab Ywein.": "A Gant y P. B. y Varedut vab Ywein.",
+            "T Pbtdtt Btchax ae Caxt. O L. D. D.": "Y Prydyt Bychan ae Cant. O L. D. D.", "Y p. B. AS Cast. O L. D. D.": "Y P. B. ae Cant. O L. D. D.",
+            "A Gaxt t Prtdyt Btchan o Deheubarth t": "A Gant y Prydyt Bychan o Deheubarth y", "Gbuff ap tr Ynad Coch ae Cant.": "Gruff ap yr Ynad Coch ae Cant.",
+            "A Gaxt Gwilym Ddu o Arfox i Syr Grltf-": "A Gant Gwilym Ddu o Arfon i Syr Gruff-", "Gkoffddd ap Maredudd ai Cant.": "Gruffudd ap Maredudd ai Cant.",
+            "I Htwel o Laxddixga tn Ystkad Ttwi": "I Hywel o Landdingad yn Ystrad Tywi", "A Gant Goroxwy Gtrriog. i Wenhwitak": "A Gant Goronwy Gyrriog i Wenhwyfar",
+            "A Gant mab Clochyddtn i Wenhwtfak ech": "A Gant Mab Clochyddyn i Wenhwyfar ech", "Gruffcdd. O L. E. D.": "Gruffudd. O L. E. D.",
+            "Lltweltx Goch AP Meckig hex ai Caxt.": "Llywelyn Goch ap Meurig Hen ai Cant.", "Ctmry. O L. W. M.": "Cymry. O L. W. M.",
+            "A Gant Heixix Fardd i Faelgwx Gwtxedd.": "A Gant Heinin Fardd i Faelgwn Gwynedd.", "A Gant Gwehnec VAB Clyddno. L. D. D.": "A Gant Gwehnec vab Clyddno. L. D. D.",
+            "A Gant Ctndelw t Dedlu Madawc. M. Mae-": "A Gant Cyndelw y Deulu Madawc. M. Mar-", "A Gant Teulu Twein Ktvkiltawc’i": "A Gant Teulu Ywein Kyveilyawc",
+            "Ctndelw a Seistll Brtfwrch, am Benceibd-": "Cyndelw a Seisyll Bryfwrch, am Bencerdd-", "A Gast Kysdklw t Ytnyced Brtf Cbogkn": "A Gant Kyndelw y Ednyved",
+            "A Gaht th Awdtl HOKir th Abglwtt Bts.": "A Gant yr Awdyl Honn yr Arglwyt Rys.", "A Gant Bledtn Heuyt y Owein vab Gruffut": "A Gant Bledyn hevyt y Owein vab Gruffut",
+            "Uot,— a, d, f, g; vot,": None, "geMaid.-LL E. D. Y hummed mvdyl aV": None, "hon yn LL E. D. Wr/ tr F": None,
+            "Q. An addfwtn W. M. q. te un ac Addthtnnb": None}
+IORW = (r"\b[lL](?=or[wu]e?r?th|euan|euaf|ago\b|euanc|eu\b|orwth)", "I")
+
+
+def fix_head(t):
+    t = re.sub(r"(\w)- (\w)", lambda m: m.group(1) + m.group(2).lower(), t)
+    t = " ".join(HEAD_WORDS.get(w, w) for w in t.split(" "))
+    t = re.sub(*IORW, t)
+    return HEAD_FIX.get(t, t)
+
+
+def build(pages):
+    nums = page_numbers(pages)
+    bl = blocks(pages, nums, 1, LAST_PAGE)
+    toks = []
+    for kind, val, n in bl:
+        for s in (val if kind == "verse" else [val]):
+            toks += [T.sure(w) for w in re.findall(r"[^\W\d_]+", strip_marks(s))]
+    M = T.Mender(toks, T.lexicon())
+    starts = [p[0] for p in PARTS]
+    chapters = [dict(id=p[1], en=p[2], cy=p[3], **({"about": LINKS[p[1]][0], "also": LINKS[p[1]][1]} if p[1] in LINKS else {}), welsh=[])
+                for p in PARTS]
+    k = 0
+    for kind, val, n in bl:
+        if kind == "head" and k + 1 < len(PARTS) and n >= starts[k + 1]:
+            k += 1
+        ch = chapters[k]
+        if kind == "head":
+            t = fix_head(title_case(mend_line(strip_marks(val), M)))
+            if t:
+                ch["welsh"].append("## " + t)
+        elif kind == "poet":
+            t = mend_line(strip_marks(val), M)
+            t = PARA_FIX.get(t, t)
+            if t:
+                ch["welsh"].append(re.sub(*IORW, " ".join(HEAD_WORDS.get(w, w) for w in t.split(" "))))
+        else:
+            ls = [mend_line(strip_marks(s), M) for s in val]
+            ls = [s for s in ls if re.search(r"[A-Za-z]{2}", s)]
+            ls = join_breaks(ls)
+            ls = [re.sub(*IORW, x) for x in ls]
+            if len(ls) == 1 and ls[0] in PARA_FIX:
+                ls = [PARA_FIX[ls[0]]] if PARA_FIX[ls[0]] else []
+            if ls:
+                ch["welsh"].append("\n".join(ls))
+    return chapters, bl
+
+
+def main(argv):
+    pages = load(argv[1])
+    if "--heads" in argv:
+        nums = page_numbers(pages)
+        bl = blocks(pages, nums, 1, LAST_PAGE)
+        words = {}
+        for kind, val, n in bl:
+            words[n] = words.get(n, 0) + len(" ".join(val if kind == "verse" else [val]).split())
+            if kind == "head":
+                print(n, val)
+        print("words", sum(words.values()))
+        return
+    chapters, _ = build(pages)
+    for c in chapters:
+        print(c["id"], len(" ".join(c["welsh"]).split()), "words,", sum(p.startswith("## ") for p in c["welsh"]), "titles")
+    json.dump({"chapters": chapters}, open(OUT, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+
+
+if __name__ == "__main__":
+    main(sys.argv)

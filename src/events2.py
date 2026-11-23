@@ -41,8 +41,8 @@ EVENTS2 = [
   "On a summit of Yr Eifl, a stone-walled town of about 150 huts looks out over Llŷn, one of the best-kept hillforts in Europe.",
   "Ar gopa’r Eifl, mae tref â muriau cerrig o tua 150 o gytiau yn edrych dros Lŷn, un o’r bryngaerau sydd wedi’u cadw orau yn Ewrop.", 0, "trerceiri", "Tre%27r_Ceiri"),
  ("ancient", -100, 1, 0, "", "The peoples of Wales", "Pobloedd Cymru",
-  "Wales is home to the Silures of the south-east, the Ordovices of the north-west, the Demetae of the south-west and the Deceangli of the north-east.",
-  "Mae Cymru’n gartref i’r Silwriaid yn y de-ddwyrain, yr Ordoficiaid yn y gogledd-orllewin, y Demetiaid yn y de-orllewin a’r Decangli yn y gogledd-ddwyrain.", 0, "", "Silures"),
+  "Wales is home to the Silures of the south-east (Gwent and Morgannwg), the Ordovices of the north-west, the Demetae of the south-west and the Deceangli of the north-east.",
+  "Mae Cymru’n gartref i’r Silwriaid yn y de-ddwyrain (Gwent a Morgannwg), yr Ordoficiaid yn y gogledd-orllewin, y Demetiaid yn y de-orllewin a’r Decangli yn y gogledd-ddwyrain.", 0, "", "Silures"),
 
  # ---------- Roman Wales ----------
  ("roman", 48, 0, 0, "", "Rome meets the Deceangli", "Rhufain yn cwrdd â’r Decangli",

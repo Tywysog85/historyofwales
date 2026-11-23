@@ -12,7 +12,7 @@ CITES["g74-gatehouse-sdpalace"] = dict(short=("Gatehouse Gazetteer", "Gatehouse 
           "Adeilad rhestredig Gradd I, rhagorol ymhlith plasau esgobion Prydain, a godwyd yn bennaf dan yr Esgob Bek (o 1280) a’r Esgob Gower (1328–47): porthdy, Neuadd yr Esgob a solar diwedd y 13eg ganrif, a neuadd fawr Gower o ganol y 14eg ganrif ar yr ochr ddeheuol â’i drws ogee ar ben grisiau llydan, ffenestri meinion hir a ffenestr rosyn wych yn y pen dwyreiniol, a’r canllaw bwaog."),
     url="https://www.gatehouse-gazetteer.info/Welshsites/951.html", lang="en")
 CITES["g74-bbc-sdpalace"] = dict(short=("BBC, 2010", "BBC, 2010"), t="European conservation award nomination for St Davids",
-    by=("BBC South West Wales, 6 April 2010", "BBC De Orllewin Cymru, 6 Ebrill 2010"),
+    by=("BBC South West Wales (Dyfed and Morgannwg), 6 April 2010", "BBC De Orllewin Cymru (Dyfed a Morgannwg), 6 Ebrill 2010"),
     note=("Cadw’s fifteen-year conservation of the Bishop’s Palace, which consolidated the building, replaced decayed stone, mouldings and missing floors and repaired the statues, was shortlisted for a Europa Nostra Grand Prix; the palace was built by Henry de Gower, bishop 1328–47, and abandoned in the late 17th century; the cathedral precinct is visited by more than 300,000 people a year.",
           "Rhoddwyd gwaith cadwraeth pymtheng mlynedd Cadw ar Blas yr Esgob, a gryfhaodd yr adeilad, a osododd garreg, mowldinau a lloriau newydd ac a adferodd y cerfluniau, ar restr fer Gwobr Fawr Europa Nostra; codwyd y plas gan Henry de Gower, esgob 1328–47, a’i adael ddiwedd yr 17eg ganrif; mae dros 300,000 o bobl y flwyddyn yn ymweld â chlos yr eglwys gadeiriol."),
     url="https://news.bbc.co.uk/local/southwestwales/hi/people_and_places/religion_and_ethics/newsid_8600000/8600163.stm", lang="en")
@@ -111,13 +111,13 @@ CITES["g74-bbc-ucl2017"] = dict(short=("BBC Sport", "BBC Sport"), t="Juventus 1-
     note=("Report from the Principality Stadium in Cardiff of the Champions League final, in which Real Madrid beat Juventus 4–1, Cristiano Ronaldo scoring twice; Gareth Bale, a substitute, lifted the trophy in his home city.",
           "Adroddiad o Stadiwm Principality yng Nghaerdydd ar rownd derfynol Cynghrair y Pencampwyr, pan gurodd Real Madrid Juventus 4–1, gyda Cristiano Ronaldo yn sgorio ddwywaith; cododd Gareth Bale, eilydd, y tlws yn ei ddinas enedigol."),
     url="https://www.bbc.co.uk/sport/football/40123279", lang="en")
-CITES["g74-bbc-wmcguide"] = dict(short=("BBC South East Wales", "BBC De Ddwyrain Cymru"), t="Wales Millennium Centre",
+CITES["g74-bbc-wmcguide"] = dict(short=("BBC South East Wales (Gwent and Morgannwg)", "BBC De Ddwyrain Cymru (Gwent a Morgannwg)"), t="Wales Millennium Centre",
     by=("BBC South East Wales (last updated October 2009), Internet Archive copy", "BBC De Ddwyrain Cymru (diweddarwyd ddiwethaf Hydref 2009), copi'r Internet Archive"),
     note=("A guide to the showpiece arts venue in Cardiff Bay, as seen in the BBC science fiction series Torchwood; the Centre stands alongside the Pierhead in the Oval Basin.",
           "Canllaw i ganolfan gelfyddydau flaenllaw Bae Caerdydd, fel y’i gwelir yng nghyfres ffuglen wyddonol y BBC, Torchwood; saif y Ganolfan wrth ymyl y Pierhead yn y Basn Hirgrwn."),
     url="https://web.archive.org/web/20130103083509/http://www.bbc.co.uk/wales/southeast/sites/wmc/", lang="en")
-CITES["g74-bbc-boomtown"] = dict(short=("BBC South East Wales", "BBC De Ddwyrain Cymru"), t="Boom Town: location guide",
-    by=("BBC South East Wales slideshow (last updated October 2007), Internet Archive copy", "Sioe sleidiau BBC De Ddwyrain Cymru (diweddarwyd ddiwethaf Hydref 2007), copi'r Internet Archive"),
+CITES["g74-bbc-boomtown"] = dict(short=("BBC South East Wales (Gwent and Morgannwg)", "BBC De Ddwyrain Cymru (Gwent a Morgannwg)"), t="Boom Town: location guide",
+    by=("BBC South East Wales (Gwent and Morgannwg) slideshow (last updated October 2007), Internet Archive copy", "Sioe sleidiau BBC De Ddwyrain Cymru (diweddarwyd ddiwethaf Hydref 2007), copi'r Internet Archive"),
     note=("A guide to the places where the Doctor Who episode Boom Town was filmed, among them the middle of Roald Dahl Plass, next to the Wales Millennium Centre on Cardiff Bay.",
           "Canllaw i’r lleoedd lle ffilmiwyd pennod Doctor Who, Boom Town, yn eu plith ganol Roald Dahl Plass, wrth ymyl Canolfan Mileniwm Cymru ym Mae Caerdydd."),
     url="https://web.archive.org/web/20121113221455/http://www.bbc.co.uk/wales/southeast/tours/events/pages/doctorwho_s1e11.shtml?2", lang="en")
