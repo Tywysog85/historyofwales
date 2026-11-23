@@ -142,22 +142,3 @@ GROW["strataflorida"] = dict(en=[
 ])
 
 
-GROW["caerffili"] = dict(en=[
-    "## Ffili’s fort",
-    "Caerffili is taken to mean the fort of Ffili: by tradition Cenydd founded a school of learning here, and when he moved to Gower he left it to his son Ffili, who built a caer, a defensive wall, around it. Long before, the Roman road from Brecon over Gelligaer Common ran down through Caerffili to Cardiff.[[cite:g09-morgan-handbook,vl-gelligaer-hlc]]",
-    "## Ifor Bach’s land",
-    "The castle stands in the old cantref of Senghennydd, the land of Ifor Bach and his line. The lords of Glamorgan took upland Senghennydd in 1267, and in 1268 Gilbert de Clare began the castle in answer to the advance of Llywelyn ap Gruffudd. In 1316 Ifor Bach’s great-grandson Llywelyn Bren rose and laid siege to it.[[cite:lp-caerffili-coflein,g09-cadw-caerphilly-lb,g09-cardiffcastle-bren,g19-dwb-bren]]",
-    "## The Van",
-    "After 1583 Thomas Lewis rebuilt his manor nearby, the Van, and it is said that its stone came from the ruins of the castle. In 1616 his son Sir Edward Lewis bought St Fagans Castle and moved there, and the Van was left to fall into ruin.[[cite:g72-cadw-vangatehouse,g72-coflein-van,g72-dwb-lewisvan]]",
-    "## Caerffili today",
-    "Every summer since 1998 the Big Cheese festival has filled the ground around the castle, with teams carrying a wooden cheese round the walls in the Great Cheese Race. The comedian Tommy Cooper was born in the town in 1921, and in 2008 Sir Anthony Hopkins unveiled a 9 ft bronze of him opposite the castle.[[cite:g09-argus-bigcheese,g56-bbc-cooper-statue]]",
-], cy=[
-    "## Caer Ffili",
-    "Deellir mai caer Ffili yw ystyr Caerffili: yn ôl traddodiad sefydlodd Cenydd ysgol ddysg yma, a phan symudodd i Benrhyn Gŵyr gadawodd hi i’w fab Ffili, a gododd gaer, mur amddiffynnol, o’i chwmpas. Ymhell cyn hynny rhedai’r ffordd Rufeinig o Aberhonddu dros Gomin Gelligaer i lawr drwy Gaerffili i Gaerdydd.[[cite:g09-morgan-handbook,vl-gelligaer-hlc]]",
-    "## Gwlad Ifor Bach",
-    "Saif y castell yn hen gantref Senghennydd, gwlad Ifor Bach a’i linach. Cymerodd arglwyddi Morgannwg Senghennydd uchaf yn 1267, ac yn 1268 dechreuodd Gilbert de Clare godi’r castell yn ateb i ymdaith Llywelyn ap Gruffudd. Yn 1316 cododd Llywelyn Bren, gor-ŵyr Ifor Bach, mewn gwrthryfel a gwarchae arno.[[cite:lp-caerffili-coflein,g09-cadw-caerphilly-lb,g09-cardiffcastle-bren,g19-dwb-bren]]",
-    "## Y Fan",
-    "Wedi 1583 ailgododd Thomas Lewis ei faenordy gerllaw, y Fan, a dywedir mai o adfeilion y castell y daeth ei gerrig. Yn 1616 prynodd ei fab Syr Edward Lewis Gastell Sain Ffagan a symud yno, a gadawyd y Fan i fynd yn adfail.[[cite:g72-cadw-vangatehouse,g72-coflein-van,g72-dwb-lewisvan]]",
-    "## Caerffili heddiw",
-    "Bob haf ers 1998 mae gŵyl y Caws Mawr wedi llenwi’r tir o gwmpas y castell, gyda thimau’n cario caws pren o gwmpas y muriau yn Ras Fawr y Caws. Ganed y digrifwr Tommy Cooper yn y dref yn 1921, ac yn 2008 dadorchuddiodd Syr Anthony Hopkins gerflun efydd 9 troedfedd ohono gyferbyn â’r castell.[[cite:g09-argus-bigcheese,g56-bbc-cooper-statue]]",
-])
