@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Preiddeu Annwfn, Cad Goddau and fourteen more Taliesin poems, each on its own page", "Preiddeu Annwfn, Cad Goddau a phedair ar ddeg yn rhagor o gerddi Taliesin, pob un ar ei dudalen ei hun",
+     "The great poems of the Book of Taliesin now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: Arthur’s voyage in Preiddeu Annwfn, the battle of the trees, Armes Prydein, Taliesin’s first greeting, the chairs of Teyrnon and Ceridwen, the praise of Tenby, the song for Cynan Garwyn, and the death-songs of Cunedda, Uthr Bendragon and Dylan son of the Wave.",
+     "Mae gan gerddi mawr Llyfr Taliesin dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: mordaith Arthur ym Mhreiddeu Annwfn, Cad Goddau, Armes Prydein, Prif Gyfarch Taliesin, cadeiriau Teyrnon a Cheridwen, Edmyg Dinbych, y gân i Gynan Garwyn, a marwnadau Cunedda, Uthr Bendragon a Dylan Eil Ton.",
+     "text-preiddeu-annwfn.html"),
     ("2026-11-23", "The Gododdin and the songs to Urien, each on its own page", "Y Gododdin a’r caneuon i Urien, pob un ar ei dudalen ei hun",
      "The oldest poems in Welsh now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: Y Gododdin, Pais Dinogad and the four gwarchanau from the Book of Aneirin, and Taliesin’s songs to Urien of Rheged and his son Owain, from Gwaith Argoed Llwyfain to the death-song of Owain.",
      "Mae gan y cerddi hynaf yn Gymraeg dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: Y Gododdin, Pais Dinogad a’r pedair gwarchan o Lyfr Aneirin, a chaneuon Taliesin i Urien Rheged a’i fab Owain, o Waith Argoed Llwyfain hyd farwnad Owain.",
