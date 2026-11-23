@@ -532,41 +532,6 @@ ADD["Glyndŵr’s rising"] = dict(en=[
     "Gwelai’r beirdd ynddo gyflawni’r hen broffwydoliaethau y byddai tywysog o Gymro’n gwisgo coron Prydain unwaith eto.[[cite:g19-bradley-1400]] I’r Bywgraffiadur Cymreig ef o hyd yw ffigur amlycaf hanes Cymru cyn y Diwygiad Methodistaidd.[[cite:gl-owain-dwb]]",
 ])
 
-ADD["Conwy taken on Good Friday"] = dict(en=[
-    "## Five brothers",
-    "Tudur ap Goronwy, who died about 1367, had five sons: Goronwy of Penmynydd, Ednyfed of Trecastell, Rhys of Erddreiniog, Gwilym of Clorach and Maredudd. The family came down from Ednyfed Fychan, seneschal to Llywelyn the Great, through his son Goronwy ab Ednyfed, and held Trecastell, Erddreiniog and half of Penmynydd in Anglesey.[[cite:g19-dwb-ednyfed]]",
-    "## Men of standing in Anglesey",
-    "Goronwy, Rhys and Gwilym were in the personal following of Richard II, and Maredudd was escheator of Anglesey before 1392. Maredudd was the father of Owain Tudur and the great-grandfather of Henry VII.[[cite:g19-dwb-ednyfed]]",
-    "## Llanfaes",
-    "When Owain rose, the brothers stood with him, and they proved the most formidable of his captains.[[cite:g19-bradley-conwy]] Henry IV marched into Anglesey and drove the friars out of Llanfaes, where the Tudurs’ forebears lay buried, because they were Owain’s friends.[[cite:g19-bradley-1400,g05-monwales-llanfaes]]",
-    "## Left out of the pardon",
-    "The king offered a general pardon to the Welsh who would come in, but Rhys and Gwilym, like Owain himself, were left out of it.[[cite:g19-bradley-1400,g19-bradley-conwy]]",
-    "## Hotspur and the king",
-    "By the end of April the garrison asked for terms with a full pardon, and Henry ‘Hotspur’ Percy was ready to grant them, but the king and his council at Chester would not allow it. Terms were agreed only at the beginning of July, and the rest of the garrison went free with their lives and a pardon.[[cite:g19-bradley-conwy]]",
-    "## The castle they took",
-    "Conwy had been built for Edward I between 1283 and 1287 by Master James of St George, castle and town walls together.[[cite:g16-cadw-conwy]] In Madog ap Llywelyn’s rising the Welsh had blockaded Edward himself there in January 1295, when water mixed with honey took the place of wine at the king’s table.[[cite:g19-morris-1294,pg-madog-dwb]] In 1399 the castle was a refuge for Richard II.[[cite:g19-coflein-conwy]]",
-    "## The tomb at Penmynydd",
-    "St Gredifael’s Church at Penmynydd was built about 1400, and its north chapel, the Tudor chapel, was added early in the fifteenth century. In it lies the alabaster tomb of Gronw Fychan and his wife, thought to have come from the friary church at Llanfaes, and its window shows a Tudor rose. The fleur-de-lys on the pew ends are thought to recall Katherine de Valois, who married Owain Tudor.[[cite:g19-cadw-penmynydd,lp-penmynydd-coflein]]",
-    "## Mourned in verse",
-    "An elegy for Rhys, ‘cun Môn’, the chief of Anglesey, whom King Richard had honoured and made keeper of the deer of Eryri, is ascribed to the poet Gruffudd Gryg.[[cite:g19-dwb-gryg]]",
-], cy=[
-    "## Pum brawd",
-    "Roedd gan Dudur ap Goronwy, a fu farw tua 1367, bum mab: Goronwy o Benmynydd, Ednyfed o Drecastell, Rhys o Erddreiniog, Gwilym o Glorach a Maredudd. Roedd y teulu’n disgyn o Ednyfed Fychan, distain Llywelyn Fawr, drwy ei fab Goronwy ab Ednyfed, ac yn dal Trecastell, Erddreiniog a hanner Penmynydd ym Môn.[[cite:g19-dwb-ednyfed]]",
-    "## Gwŷr o bwys ym Môn",
-    "Roedd Goronwy, Rhys a Gwilym yng ngosgordd bersonol Rhisiart II, a bu Maredudd yn ddihenydd Môn cyn 1392. Maredudd oedd tad Owain Tudur a hen daid Harri VII.[[cite:g19-dwb-ednyfed]]",
-    "## Llan-faes",
-    "Pan gododd Owain, safodd y brodyr gydag ef, a phrofi’n gapteiniaid mwyaf arswydus iddo.[[cite:g19-bradley-conwy]] Gorymdeithiodd Harri IV i Fôn a gyrru’r brodyr llwyd o Lan-faes, lle gorweddai hynafiaid y Tuduriaid, am eu bod yn gyfeillion i Owain.[[cite:g19-bradley-1400,g05-monwales-llanfaes]]",
-    "## Y tu allan i’r pardwn",
-    "Cynigiodd y brenin bardwn cyffredinol i’r Cymry a ddeuai i mewn, ond gadawyd Rhys a Gwilym, fel Owain ei hun, allan ohono.[[cite:g19-bradley-1400,g19-bradley-conwy]]",
-    "## Hotspur a’r brenin",
-    "Erbyn diwedd Ebrill gofynnodd y garsiwn am delerau â phardwn llawn, ac roedd Henry ‘Hotspur’ Percy yn barod i’w caniatáu, ond ni chaniatâi’r brenin a’i gyngor yng Nghaer hynny. Dim ond ddechrau Gorffennaf y cytunwyd ar delerau, ac aeth gweddill y garsiwn yn rhydd â’u bywydau a phardwn.[[cite:g19-bradley-conwy]]",
-    "## Y castell a gipiwyd",
-    "Codwyd Conwy i Edward I rhwng 1283 a 1287 gan Feistr James o St George, y castell a muriau’r dref ynghyd.[[cite:g16-cadw-conwy]] Yng ngwrthryfel Madog ap Llywelyn roedd y Cymry wedi gwarchae ar Edward ei hun yno ym mis Ionawr 1295, pan oedd dŵr a mêl yn lle gwin ar fwrdd y brenin.[[cite:g19-morris-1294,pg-madog-dwb]] Yn 1399 bu’r castell yn lloches i Risiart II.[[cite:g19-coflein-conwy]]",
-    "## Y beddrod ym Mhenmynydd",
-    "Codwyd Eglwys Sant Gredifael ym Mhenmynydd tua 1400, ac ychwanegwyd ei chapel gogleddol, capel y Tuduriaid, ar ddechrau’r bymthegfed ganrif. Ynddo gorwedd beddrod alabastr Gronw Fychan a’i wraig, y credir iddo ddod o eglwys y brodordy yn Llan-faes, ac mae ei ffenestr yn dangos rhosyn y Tuduriaid. Credir bod y fleur-de-lys ar bennau’r seddau yn cofio Catrin o Valois, a briododd Owain Tudur.[[cite:g19-cadw-penmynydd,lp-penmynydd-coflein]]",
-    "## Ei alaru mewn cerdd",
-    "Priodolir i’r bardd Gruffudd Gryg farwnad i Rys, ‘cun Môn’, pennaeth Môn, a urddwyd gan y Brenin Rhisiart ac a benodwyd yn Geidwad Ceirw Eryri.[[cite:g19-dwb-gryg]]",
-])
 
 def _ogs5(title, path, note_en, note_cy):
     return src("Owain Glyndŵr Society", "Cymdeithas Owain Glyndŵr", title,
