@@ -368,7 +368,7 @@ PEOPLE = {
  "ybere": ["llywelyn-fawr", "llywelyn-ap-gruffudd", "dafydd-ap-gruffudd", "mary-jones"],
  "dolwyddelan": ["llywelyn-fawr", "llywelyn-ap-gruffudd"],
  "dinasemrys": ["emrys-wledig", "myrddin", "nennius"],
- "cricieth": ["llywelyn-fawr", "llywelyn-ap-gruffudd", "owain-glyndwr", "lloyd-george"],
+ "cricieth": ["llywelyn-fawr", "llywelyn-ap-gruffudd", "owain-glyndwr", "lloyd-george", "gruffudd-ap-llywelyn-fawr", "hywel-y-fwyall"],
  "dolforwyn": ["llywelyn-ap-gruffudd"],
  "dryslwyn": ["yr-arglwydd-rhys"],
  "carregcennen": ["owain-glyndwr"],
