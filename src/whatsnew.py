@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "The presidents of America with Welsh roots", "Arlywyddion America o dras Gymreig",
+     "A new long read on the American presidents claimed for Wales: Thomas Jefferson, whose family came ‘from near the mountain of Snowdon’, James Monroe, whose mother was of a Welsh family, and the rest of the list checked one by one, with my honest count.",
+     "Darlleniad hir newydd am arlywyddion America a hawliwyd i Gymru: Thomas Jefferson, y daeth ei deulu ‘o gyffiniau’r Wyddfa’, James Monroe, yr oedd ei fam o deulu Cymreig, a gweddill y rhestr wedi’i gwirio fesul un, gyda’m cyfrif gonest.",
+     "story-welsh-presidents.html"),
     ("2026-11-23", "Five Welsh lives: Lord Davies, Gwilym Davies, Thomas Jones of the Khasi Hills, Geraint H. Jenkins and William Morgan", "Pum bywyd Cymreig: yr Arglwydd Davies, Gwilym Davies, Thomas Jones Bryniau Khasia, Geraint H. Jenkins a William Morgan",
      "New ten-minute lives of Lord Davies, who gave Wales the Temple of Peace; Gwilym Davies, who sent the first Message of Peace and Goodwill from the children of Wales; Thomas Jones, the miller from Montgomeryshire who gave the Khasi people their alphabet; and the historian Geraint H. Jenkins, with a fuller life of Bishop William Morgan and his Bible of 1588.",
      "Hanesion deng munud newydd am yr Arglwydd Davies, a roddodd y Deml Heddwch i Gymru; Gwilym Davies, a anfonodd Neges Heddwch ac Ewyllys Da gyntaf plant Cymru; Thomas Jones, y melinydd o Sir Drefaldwyn a roddodd eu gwyddor i bobl Khasi; a’r hanesydd Geraint H. Jenkins, gyda hanes llawnach yr Esgob William Morgan a’i Feibl yn 1588.",

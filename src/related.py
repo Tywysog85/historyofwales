@@ -107,6 +107,7 @@ RELATED = {
     "rebecca-riots": ["protest", "merthyr-rising", "tryweryn"],
     "eisteddfod": ["iolo", "writers", "language"],
     "world": ["madog", "firsts", "industry"],
+    "welsh-presidents": ["world", "madog", "changed-the-world"],
     # modern Wales
     "aberfan": ["coal", "tryweryn", "industry"],
     "tryweryn": ["drowned-valleys", "mac", "epynt", "revival"],
@@ -230,6 +231,7 @@ STORY_SUBJECTS = {
     "eisteddfod": ["books", "language"],
     "firsts": ["industry"],
     "world": ["overseas", "industry"],
+    "welsh-presidents": ["overseas", "modern"],
     "protest": ["modern"],
     "aberfan": ["modern", "industry"],
     "tryweryn": ["modern"],
