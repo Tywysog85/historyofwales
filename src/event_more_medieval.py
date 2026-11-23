@@ -508,33 +508,6 @@ ADD["Madog sails west"] = dict(en=[
     "Yn 1805 gwnaeth Robert Southey y stori’n gerdd hir mewn dwy ran, Madoc in Wales a Madoc in Aztlan.[[cite:g04-southey-madoc]] Yn 1953 gosododd Daughters of the American Revolution yn Mobile farciwr i laniad Madog yn Fort Morgan ar Fae Mobile. Difrodwyd ef wedyn gan gorwynt a’i roi mewn stôr, ond yn 2007 fe’i rhoddwyd yn ôl iddynt, ac mae bellach yn sefyll ym mhencadlys eu cangen yn Mobile.[[cite:g04-eoa-madoc]] Mae mainc ar ffurf cwch ar lan y môr yn Llandrillo-yn-Rhos yn nodi’r fan lle dywedir i Fadog hwylio, ac mae’r plac wrth ei hochr yn dweud: ‘Prince Madoc sailed from here Aber-Kerrick-Gwynan 1170 AD and landed at Mobile (Bay), Alabama with his ships Gorn Gwynant and Pedr Sant.’[[cite:g04-dp-rhos]]",
 ])
 
-ADD["Owain Gwynedd dies"] = dict(en=[
-    "## The kingdom shared",
-    "After Owain’s death his sons shared Gwynedd: Maelgwn received Anglesey, and Iorwerth Arfon.[[cite:g04-dwb-maelgwnab,g04-dwb-iorwerth]] In 1174 Dafydd drove out all his rivals and for a brief season ruled the whole of Gwynedd, and that summer he married Emma, a half-sister of Henry II, who bore him a son and a daughter. In 1175 his brother Rhodri drove him across the Conwy, and Dafydd settled in the east, with a fine castle at Rhuddlan, where Gerald of Wales spent a night in the spring of 1188.[[cite:g04-dwb-dafyddab]] Rhodri held Anglesey and Arfon until 1190, and he died in 1195. He had married a daughter of the Lord Rhys, and he is said to lie at Holyhead.[[cite:g04-dwb-rhodri]]",
-    "## Hywel the poet",
-    "Within months Hywel the poet fell in battle against his half-brothers near Pentraeth in Anglesey, and he was buried at Bangor.[[cite:pm-hywel-dwb,g04-dwb-dafyddab]]",
-    "## Iorwerth and his son",
-    "Owain’s eldest son by his first wife, Iorwerth Drwyndwn, married Marared, daughter of Madog ap Maredudd of Powys, and their one son was Llywelyn, born in 1173. Iorwerth seems to have died about 1174, soon after his son was born.[[cite:g04-dwb-iorwerth,me-llew-dwb]]",
-    "## Angharad and Powys Fadog",
-    "Owain’s daughter Angharad married Gruffudd Maelor of Powys. Their son Madog ruled Powys north of the Rhaeadr and the Tanat from 1191 until his death in 1236, and the land came to be called Powys Fadog after him. He was buried at his own foundation of Valle Crucis, the last Cistercian abbey to be founded in Wales.[[cite:g04-dwb-madoggm]]",
-    "## The words of Gerald",
-    "Gerald of Wales wrote of Owain that ‘Owen was a man of more fluent speech than his contemporary princes, and was conspicuous for the good management of his territory’.[[cite:gerald-itin-owain]]",
-    "## Bangor",
-    "Bangor takes its name from the wattle fence, the bangor, that ringed Deiniol’s settlement, and it has been a cathedral city since the twelfth century.[[cite:g04-coflein-bangor]] Deiniol’s foundation, made about 525 and dedicated about 546, is the oldest cathedral foundation in Britain. Its present building goes back to the early twelfth century, and Owain’s father, Gruffudd ap Cynan, was buried there in 1137.[[cite:g04-coflein-bangorcath,k3-gcynan-dwb]] Bishop Thomas Skevington, between 1509 and 1533, built its nave and western bell tower, and George Gilbert Scott restored the eastern part from 1868 to 1880.[[cite:g04-coflein-bangorcath]] Owain’s brother Cadwaladr lies there too, and inside is the Mostyn Christ, a wooden figure of the late fifteenth century.[[cite:g04-dwb-cadwaladr,g04-coflein-bangorcath]]",
-], cy=[
-    "## Rhannu’r deyrnas",
-    "Wedi marw Owain rhannodd ei feibion Wynedd: cafodd Maelgwn Fôn, ac Iorwerth Arfon.[[cite:g04-dwb-maelgwnab,g04-dwb-iorwerth]] Yn 1174 gyrrodd Dafydd ei holl wrthwynebwyr allan a bod am gyfnod byr yn rheolwr Gwynedd gyfan, a’r haf hwnnw priododd Emma, hanner chwaer Harri II, a ganodd iddo fab a merch. Yn 1175 gyrrodd ei frawd Rhodri ef dros Gonwy, ac ymsefydlodd Dafydd yn y dwyrain, gyda chastell gwych yn Rhuddlan, lle treuliodd Gerallt Gymro noson yng ngwanwyn 1188.[[cite:g04-dwb-dafyddab]] Daliodd Rhodri Fôn ac Arfon hyd 1190, a bu farw yn 1195. Roedd wedi priodi un o ferched yr Arglwydd Rhys, a dywedir ei fod yn gorwedd yng Nghaergybi.[[cite:g04-dwb-rhodri]]",
-    "## Hywel y bardd",
-    "O fewn misoedd syrthiodd Hywel y bardd mewn brwydr yn erbyn ei hanner brodyr ger Pentraeth ym Môn, a’i gladdu ym Mangor.[[cite:pm-hywel-dwb,g04-dwb-dafyddab]]",
-    "## Iorwerth a’i fab",
-    "Priododd mab hynaf Owain o’i wraig gyntaf, Iorwerth Drwyndwn, â Marared, merch Madog ap Maredudd o Bowys, a’u hunig fab oedd Llywelyn, a anwyd yn 1173. Ymddengys i Iorwerth farw tua 1174, yn fuan wedi geni ei fab.[[cite:g04-dwb-iorwerth,me-llew-dwb]]",
-    "## Angharad a Phowys Fadog",
-    "Priododd Angharad, merch Owain, â Gruffudd Maelor o Bowys. Rheolodd eu mab Madog Bowys i’r gogledd o’r Rhaeadr a Thanat o 1191 hyd ei farw yn 1236, a daeth y wlad i’w galw’n Bowys Fadog ar ei ôl. Fe’i claddwyd yn ei sefydliad ei hun, Glyn y Groes, yr abaty Sistersaidd olaf i’w sefydlu yng Nghymru.[[cite:g04-dwb-madoggm]]",
-    "## Geiriau Gerallt",
-    "Ysgrifennodd Gerallt Gymro am Owain: ‘Roedd Owain yn ŵr huotlach ei ymadrodd na thywysogion ei oes, ac yn amlwg am lywodraethu ei diriogaeth yn dda’.[[cite:gerald-itin-owain]]",
-    "## Bangor",
-    "Daw enw Bangor o’r ffens blethwaith, y bangor, a amgylchynai anheddiad Deiniol, a bu’n ddinas eglwys gadeiriol ers y ddeuddegfed ganrif.[[cite:g04-coflein-bangor]] Sefydliad Deiniol, a wnaed tua 525 ac a gysegrwyd tua 546, yw’r sefydliad eglwys gadeiriol hynaf ym Mhrydain. Mae ei hadeilad presennol yn mynd yn ôl i ddechrau’r ddeuddegfed ganrif, a chladdwyd tad Owain, Gruffudd ap Cynan, yno yn 1137.[[cite:g04-coflein-bangorcath,k3-gcynan-dwb]] Rhwng 1509 a 1533 cododd yr Esgob Thomas Skevington gorff yr eglwys a’r tŵr clychau gorllewinol, ac adferodd George Gilbert Scott y rhan ddwyreiniol o 1868 i 1880.[[cite:g04-coflein-bangorcath]] Gorwedd Cadwaladr, brawd Owain, yno hefyd, ac y tu mewn mae Crist Mostyn, delw bren o ddiwedd y bymthegfed ganrif.[[cite:g04-dwb-cadwaladr,g04-coflein-bangorcath]]",
-])
 
 ADD["Justice of South Wales"] = dict(en=[
     "## Peace with the king",
