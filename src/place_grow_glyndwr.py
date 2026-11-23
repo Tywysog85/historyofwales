@@ -65,19 +65,3 @@ GROW["rhuddlan"] = dict(en=[
     "## Pobl Rhuddlan",
     "Ymhlith pobl Rhuddlan mae’r ffotograffydd Philip Jones Griffiths, a aned yma ar 18 Chwefror 1936, siaradwr Cymraeg a gydiodd yn y camera yn bedair ar ddeg oed ac y newidiodd ei luniau o Ryfel Fietnam ffotonewyddiaduraeth.[[cite:pm-pjg-dwb,g72-indy-pjg]]",
 ])
-
-GROW["penfro"] = dict(en=[
-    "## One street",
-    "The old town runs along its ridge east from the castle. Behind Main Street, at 69a, stands the Old Chapel, a tall stone building over a vaulted basement that is probably late medieval. John Wesley, who came to preach in Pembroke every year from 1763 to 1789, is said to have preached here in 1767.[[cite:g03-cadw-pembroke-castle,g72-cadw-pembrokeoldchapel]]",
-    "## Monkton",
-    "On the hill across the river, Arnulf de Montgomery founded Monkton Priory for the Benedictines in 1098, and the parish church of St Nicholas still keeps much of the priory church. Nearby Monkton Old Hall, perhaps of the thirteenth or fourteenth century, with one hall above another and the lower one partly cut into the rock, may have been the priory’s guesthouse.[[cite:g72-monastic-pembroke,g72-coflein-monktonhall]]",
-    "## The mill pond",
-    "King John, who gave Pembroke a charter, granted Pembroke Mill to the Knights Templar; he came to Pembroke himself in 1210.[[cite:g03-laws-1888]]",
-], cy=[
-    "## Un stryd",
-    "Mae’r hen dref yn rhedeg ar hyd ei chrib i’r dwyrain o’r castell. Y tu ôl i’r Stryd Fawr, yn 69a, saif yr Hen Gapel, adeilad carreg tal dros seler gromennog sydd o ddiwedd yr Oesoedd Canol mae’n debyg. Dywedir i John Wesley, a ddeuai i bregethu ym Mhenfro bob blwyddyn o 1763 hyd 1789, bregethu yma yn 1767.[[cite:g03-cadw-pembroke-castle,g72-cadw-pembrokeoldchapel]]",
-    "## Monkton",
-    "Ar y bryn dros yr afon, sefydlodd Arnulf de Montgomery Briordy Monkton i’r Benedictiaid yn 1098, ac mae eglwys blwyf Sant Nicolas yn dal i gadw llawer o eglwys y priordy. Efallai mai Hen Neuadd Monkton gerllaw, o’r drydedd neu’r bedwaredd ganrif ar ddeg o bosibl, â neuadd y naill uwchben y llall a’r isaf wedi’i thorri’n rhannol yn y graig, oedd tŷ gwesteion y priordy.[[cite:g72-monastic-pembroke,g72-coflein-monktonhall]]",
-    "## Pwll y felin",
-    "Rhoddodd y Brenin John, a roddodd siarter i Benfro, Felin Penfro i Farchogion y Deml; daeth i Benfro ei hun yn 1210.[[cite:g03-laws-1888]]",
-])

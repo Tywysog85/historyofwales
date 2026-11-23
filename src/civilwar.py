@@ -109,7 +109,7 @@ _BATTLES = [("battle-montgomery.html", "Montgomery, 1644", "Trefaldwyn, 1644"),
             ("battle-the-siege-of-raglan.html", "The siege of Raglan, 1646", "Gwarchae Rhaglan, 1646"),
             ("battle-harlech-the-last-castle.html", "Harlech, the last castle, 1647", "Harlech, y castell olaf, 1647"),
             ("battle-st-fagans.html", "St Fagans, 1648", "Sain Ffagan, 1648"),
-            ("battle-the-siege-of-pembroke.html", "The siege of Pembroke, 1648", "Gwarchae Penfro, 1648"),
+            ("battle-the-siege-of-pembroke-1648.html", "The siege of Pembroke, 1648", "Gwarchae Penfro, 1648"),
             ("battle-y-dalar-hir.html", "Y Dalar Hir, 1648", "Y Dalar Hir, 1648"),
             ("battle-red-hill-beaumaris.html", "Red Hill, Beaumaris, 1648", "Red Hill, Biwmares, 1648")]
 _PEOPLE = [("person-rowland-laugharne.html", "Rowland Laugharne", "Rowland Laugharne"),
