@@ -92,6 +92,17 @@ for _m in MORE:
             _at = _hs[-1] if _hs and _p[_hs[-1]][3:] in ("Read more", "Darllen mwy", "Darllen rhagor", "Find out more", "Dysgu rhagor") else len(_p)
             LONG[_k] = dict(LONG[_k], **{_lang: _p[:_at] + list(_a[_lang]) + _p[_at:]})
 
+# Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py, added the same way
+import five as _five  # noqa: E402
+for _k, _a in _five.adds("event").items():
+    if _k not in LONG:
+        raise SystemExit(f"src/five_*.py: event '{_k}' has no write-up to add to")
+    for _lang in ("en", "cy"):
+        _p = list(LONG[_k][_lang])
+        _hs = [i for i, x in enumerate(_p) if x.startswith("## ")]
+        _at = _hs[-1] if _hs and _p[_hs[-1]][3:] in ("Read more", "Darllen mwy", "Darllen rhagor", "Find out more", "Dysgu rhagor") else len(_p)
+        LONG[_k] = dict(LONG[_k], **{_lang: _p[:_at] + list(_a[_lang]) + _p[_at:]})
+
 
 def check(events):
     """Stop the build if a write-up names an event that is not on the timeline (its title changed)."""

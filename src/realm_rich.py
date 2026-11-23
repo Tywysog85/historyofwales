@@ -332,3 +332,7 @@ for _s in ("", "_b", "_c", "_k3"):
         if _k in CITES:
             raise SystemExit(f"src/{_m.__name__}: source key '{_k}' is used twice")
         CITES[_k] = _v
+
+# Five-minute top-ups (Ifan, 23 November 2026), src/five_*.py, added after the text above
+import five as _five  # noqa: E402
+_five.merge(ADD, "realm")
