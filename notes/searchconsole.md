@@ -14,3 +14,4 @@ Dashboard: https://search.google.com/search-console (Ifan's Google account). Sho
 - Google's numbers run about 2 days behind, so "this week" is Google's 7 newest days. `dataState: all` includes fresh (not yet final) days.
 
 API: token from `oauth2.googleapis.com/token` (JWT signed RS256 by the tool itself, standard library only), then `webmasters/v3/sites` and `sites/{site}/searchAnalytics/query`.
+- **Weekly report:** `tools/search_report.py` turns these numbers into Ifan's Monday report (SKILLS.md, "Weekly Monday search report"); reports and weekly copies in the project folder `search-reports/`.

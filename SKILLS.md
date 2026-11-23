@@ -136,6 +136,9 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - No-script fallbacks: put `<noscript>` with `l-en`/`l-cy` spans (not `data-cy`, which only takes plain text). The phone bar's Menu is a link to the A to Z; `site.js` stops the link and opens the menu.
 - Top bar labels longer than 16 letters get `li.two` and fold onto two lines (`src/v6.css`); check 1120, 1280 and 1600 px in both languages, since the bar row is about 1185 px at most.
 - Phone dragon height: `drawDragon()` in `src/app.js` (narrow `sy0`/`ey` and the wingtip clearance).
+- **Weekly Monday search report** (23 Nov 2026): scheduled task "Weekly Monday search report" (Mon 9:35 UK) pushes `tools/pc_jobs.json` `"do": ["stats", "search"]` to a `claude/weekly-search-*` branch, waits for the PC, then `python3 tools/search_report.py --out /mnt/project-files/search-reports/<date>.md --prev <last file in search-reports/data/>`. Plain report: seen/clicks/place vs last week, GoatCounter readers, top searches and pages, biggest changes, pages seen but not clicked or at places 11-20, 3 suggestions. Branch deleted, never merged.
+
+- **Clickable Google titles from Search Console** (23 Nov 2026): `src/seo_gsc.py` holds hand-written titles/descriptions (T, D English; TC, DC Welsh, keyed by the old page name e.g. `town-x.html`) for pages Google shows; seo.py merges them over TITLES/DESCS and welshpages reads DESCS_CY. Name people search first, then the hook; under ~60/160 characters. Batch 1 = pages seen 5+ times.
 
 ### Second site check fixes (23 November 2026)
 - Welsh "Cite this page": `_cite_cy()` in `src/welshpages.py` puts the Welsh heading and `/cy/` address into the box when the Welsh twin is made.
