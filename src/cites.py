@@ -1325,7 +1325,7 @@ CSS = """
   color: var(--muted); font-size: 1.25rem; line-height: 1; cursor: pointer }
 .cite-x:hover { color: var(--ink); background: rgba(255,255,255,.06) }
 @media (max-width: 640px) {
-  .cite { font-size: .75rem; padding: .28em .7em .32em; vertical-align: .1em }
+  .cite { font-size: .75rem; padding: .28em .7em .32em; vertical-align: .1em; max-width: 100%; white-space: normal }  /* a long source name wraps, never pushes the page sideways */
   .cite-pop { position: fixed; left: .75rem; right: .75rem; top: auto; bottom: .75rem; width: auto; max-height: 70vh; overflow: auto }
 }
 @media print { .cite-pop { display: none !important } .cite { border: 0; padding: 0 } }

@@ -16,6 +16,16 @@
 #  - The petition website does not yet have every name typed: volunteers are transcribing them (NLW, 2024).
 #  - "From 1923 every 18 May" is not certain (WCIA has a Goodwill Day in May 1922): the page says it "came to be".
 #  - Jones, Wales and the Quest for Peace: the publisher dates it 1970 (catalogues say 1969).
+#
+# 23 November 2026: "Find them yourself" became "Find the women behind the petition", a research guide (Ifan's brief,
+# /mnt/project-files/briefs/peace-petition-research-guide.md). Checked: DWB (Meg Elis) for the conferences, local
+# organisers, door-to-door collecting, Annie as honorary treasurer and leader of the deputation, the US not joining;
+# the Library's petition site and its help page (search results, the pages themselves block robots) for name and
+# address search, county and community-ward filters, surname-only entries, "Outside of Wales", AND/OR/NOT and
+# "Jane Jones"; Torf help for 7,500-8,000 sheets in 33 boxes, not in order of place; Nation.Cymru, 19 Sep 2024, for
+# the site's launch (240,000 written out, 50,000 checked), Catrin Stevens's 412 organisers, crosses, 'No More War'.
+# The return date differs: the Library gives 5 April 2023, NPR 29 March (both said on the page).
+# The printable research record is record() below, put in at '!! record' by story_page() in build.py.
 
 from peace_en import P as _EN
 from peace_cy import P as _CY
@@ -50,7 +60,7 @@ TOP_CREDIT = ("Ham", "CC BY-SA 3.0", _SA3[1],
               "The Temple of Peace and Health in Cathays Park, Cardiff, built by Lord Davies and opened in 1938",
               "Y Deml Heddwch ac Iechyd ym Mharc Cathays, Caerdydd, a adeiladwyd gan yr Arglwydd Davies ac a agorwyd yn 1938")
 
-STORY = dict(id="voice-for-peace", era="modern", art="book", mins=7, figs=FIGS,
+STORY = dict(id="voice-for-peace", era="modern", art="book", mins=14, figs=FIGS,
   people=["henry-richard", "annie-hughes-griffiths", "gwendoline-margaret-davies", "david-davies-llandinam"],
   places=[],
   events=["The women’s peace petition", "The Urdd is founded"],
@@ -73,8 +83,8 @@ REFS = {
     "Hanes mudiad heddwch Cymru, o Henry Richard i Gynghrair y Cenhedloedd.",
     "https://www.uwp.co.uk/book/wales-and-the-quest-for-peace/"),
    (_W, "National Library of Wales", "The Welsh Women’s Peace Petition", "peacepetition.library.wales",
-    "Pictures of every handwritten page, with the names being written out by volunteers so they can be searched by place.",
-    "Lluniau o bob tudalen mewn llawysgrifen, gyda’r enwau’n cael eu hysgrifennu gan wirfoddolwyr fel y gellir eu chwilio fesul lle.",
+    "Search the names and addresses of the women who signed, by person, address, county and community ward, with pictures of the handwritten sheets (Welsh: deisebheddwch.llyfrgell.cymru).",
+    "Chwilio enwau a chyfeiriadau’r menywod a lofnododd, fesul person, cyfeiriad, sir a ward gymunedol, gyda lluniau o’r dalennau mewn llawysgrifen (Cymraeg: deisebheddwch.llyfrgell.cymru).",
     "https://peacepetition.library.wales"),
    (_W, "Welsh Centre for International Affairs", "#AnniesDiary100: retracing the America Peace Tour of 1924", "wcia.org.uk",
     "The journey of the four women of Wales across America, day by day, from Annie Hughes Griffiths’s diary.",
@@ -83,8 +93,40 @@ REFS = {
    (_W, "Urdd Gobaith Cymru", "Background and history of the Message of Peace and Goodwill", "urdd.cymru",
     "The story of the message and the messages of past years.", "Hanes y neges a negeseuon y blynyddoedd a fu.",
     "https://www.urdd.cymru/en/peace-and-goodwill/archive-message/"),
+   (_W, "Meg Elis", "Hughes Griffiths, Annie Jane (1873–1942), peace campaigner", "Dictionary of Welsh Biography, 2023",
+    "Her life, the conferences of 1923, the local organisers and the deputation to America.",
+    "Ei bywyd, cynadleddau 1923, y trefnwyr lleol a’r ddirprwyaeth i America.",
+    "https://biography.wales/article/s14-ELLI-JAN-1873"),
  ]),
 }
+
+# ---------------------------------------------------------------- the research record ('!! record' in the text)
+RECORD = [("Name as written", "Yr enw fel y’i hysgrifennwyd"), ("Address as written", "Y cyfeiriad fel y’i hysgrifennwyd"),
+          ("Petition sheet or picture reference", "Cyfeirnod y ddalen neu’r llun"), ("Link to the record", "Dolen i’r cofnod"),
+          ("Letters or readings I am unsure of", "Llythrennau neu ddarlleniadau nad wyf yn sicr ohonynt"),
+          ("Possible identification", "Pwy allai hi fod"), ("Other sources that support it", "Ffynonellau eraill sy’n ei gefnogi"),
+          ("What is established", "Yr hyn sy’n sicr"), ("What is still uncertain", "Yr hyn sy’n dal yn ansicr"),
+          ("Date checked", "Dyddiad gwirio")]
+
+
+def record(bi):
+    """The printable research record: a table of blank lines and a print button (on paper it starts a page of its own)."""
+    rows = "".join(f'<tr><th scope="row">{bi(a, b)}</th><td></td></tr>' for a, b in RECORD)
+    return (f'<figure class="pp-record" id="record-sheet"><figcaption>{bi("Research record: the Welsh Women’s Peace Petition, 1923–24", "Cofnod ymchwil: Deiseb Heddwch Menywod Cymru, 1923–24")}</figcaption>'
+            f'<table><tbody>{rows}</tbody></table>'
+            f'<p class="no-print"><button type="button" class="btn" data-print="1">{bi("Print this record or save it as a PDF", "Argraffu’r cofnod neu ei gadw fel PDF")}</button></p></figure>')
+
+
+CSS = """
+.pp-record { margin: 1.4rem 0; background: var(--slate); border: 1px solid var(--line); border-radius: 12px; padding: 1.1rem 1.2rem }
+.pp-record figcaption { font-weight: 600; margin-bottom: .6rem }
+.pp-record table { width: 100%; border-collapse: collapse; table-layout: fixed }
+.pp-record th { text-align: left; font-weight: 500; width: 40%; padding: .7rem .5rem .7rem 0; vertical-align: bottom; overflow-wrap: anywhere }
+.pp-record td { border-bottom: 1px solid var(--muted); height: 2.2rem }
+.pp-record { font-size: 1rem; line-height: 1.45 }
+@media (max-width: 640px) { .pp-record th, .pp-record td { display: block; width: auto } .pp-record th { padding: .8rem 0 0 } .pp-record td { height: 1.8rem } }
+@media print { .pp-record { break-before: page; border: 0; padding: 0 } .pp-record td { height: 1.2cm } }
+"""
 
 # ---------------------------------------------------------------- new sources beside the claims (added to cites.py)
 
@@ -143,4 +185,25 @@ CITES = dict([
          "The Welsh peace movement from the close of the Napoleonic Wars to the outbreak of the Second World War.",
          "Mudiad heddwch Cymru o ddiwedd Rhyfeloedd Napoleon hyd ddechrau’r Ail Ryfel Byd.",
          url="https://www.uwp.co.uk/book/wales-and-the-quest-for-peace/"),
+    _src("pz-pp-site", "National Library", "Y Llyfrgell Genedlaethol", "The Welsh Women’s Peace Petition: search", *_NLW,
+         "Search by person or by address, with County and Community ward fields; some records give only a surname; the address can be outside Wales, for women who were visiting when they signed.",
+         "Chwilio fesul person neu fesul cyfeiriad, gyda meysydd Sir a Ward gymunedol; dim ond cyfenw a geir mewn rhai cofnodion; gall y cyfeiriad fod y tu allan i Gymru, i fenywod a oedd ar ymweliad pan lofnodasant.",
+         url="https://peacepetition.library.wales/"),
+    _src("pz-pp-help", "National Library", "Y Llyfrgell Genedlaethol", "Welsh Women’s Peace Petition website help", *_NLW,
+         "The search supports AND, OR and NOT; names in double quotation marks, such as \"Jane Jones\", find only results with the words in that order; addresses outside Wales are grouped as ‘Outside of Wales’ in the Community Ward and County filters.",
+         "Mae’r chwilio’n derbyn AND, OR a NOT; mae enwau rhwng dyfynodau dwbl, megis \"Jane Jones\", yn canfod dim ond canlyniadau â’r geiriau yn y drefn honno; casglir cyfeiriadau y tu allan i Gymru fel ‘Outside of Wales’ yn hidlwyr y Ward Gymunedol a’r Sir.",
+         url="https://www.library.wales/peacepetition/welsh-womens-peace-petition-website-help"),
+    _src("pz-torf-help", "National Library, Torf", "Y Llyfrgell Genedlaethol, Torf", "The Welsh Women’s Peace Petition: help for transcribers", *_NLW,
+         "About 390,296 names and addresses on about 7,500 to 8,000 sheets in 33 boxes; sheets from one area are generally together, but the petition is not arranged geographically; transcribers tick a box when they are not confident of a reading.",
+         "Tua 390,296 o enwau a chyfeiriadau ar tua 7,500 i 8,000 o ddalennau mewn 33 o focsys; cedwir dalennau o un ardal gyda’i gilydd fel arfer, ond nid yw’r ddeiseb wedi’i threfnu fesul lle; mae trawsgrifwyr yn ticio blwch pan nad ydynt yn sicr o ddarlleniad.",
+         url="https://torf2.llyfrgell.cymru/s/peace-petition/cymorth"),
+    _src("pz-pp-launch", "Nation.Cymru, 2024", "Nation.Cymru, 2024", "Wales Women’s Peace Petition now searchable on new website",
+         "Nation.Cymru, 19 September 2024", "Nation.Cymru, 19 Medi 2024",
+         "The National Library’s new website, for searching names, houses, streets and places; over 240,000 names transcribed and 50,000 verified; Catrin Stevens of Women’s Archive Wales on the 412 local organisers, women who signed with a cross, and a signature from Stanley Street, Senghennydd, followed by ‘No More War’.",
+         "Gwefan newydd y Llyfrgell Genedlaethol, i chwilio enwau, tai, strydoedd a lleoedd; dros 240,000 o enwau wedi’u trawsgrifio a 50,000 wedi’u gwirio; Catrin Stevens o Archif Menywod Cymru am y 412 o drefnwyr lleol, menywod a lofnododd â chroes, a llofnod o Stanley Street, Senghennydd, a ‘No More War’ ar ei ôl.",
+         url="https://nation.cymru/feature/wales-womens-peace-petition-now-searchable-on-new-website"),
+    _src("pz-npr-2023", "NPR, 2023", "NPR, 2023", "A forgotten peace petition started after WWI has resurfaced and is inspiring hope", "NPR, 29 April 2023", "NPR, 29 Ebrill 2023",
+         "“Both arrived at the National Library of Wales on March 29 this year”: the petition and its oak chest, in 2023.",
+         "Yn adrodd i’r ddeiseb a’i chist gyrraedd Llyfrgell Genedlaethol Cymru ar 29 Mawrth 2023.",
+         url="https://www.npr.org/2023/04/29/1171794048/war-peace-petition-wales-women-anniversary"),
 ])

@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Find the women behind the peace petition", "Dod o hyd i’r menywod y tu ôl i’r ddeiseb heddwch",
+     "The voice of Wales for peace now has a full guide to searching the Welsh Women’s Peace Petition of 1923–24: how to find a grandmother or a whole street among the 390,296 names, how to check a match, what a signature can tell us, and a research record to print.",
+     "Mae gan Llais Cymru dros heddwch ganllaw llawn bellach i chwilio Deiseb Heddwch Menywod Cymru 1923–24: sut i ddod o hyd i fam-gu neu stryd gyfan ymhlith y 390,296 o enwau, sut i wirio cyfatebiaeth, beth all llofnod ei ddweud wrthym, a chofnod ymchwil i’w argraffu.",
+     "story-voice-for-peace.html#find-the-women-behind-the-petition"),
     ("2026-11-23", "A nation of readers: how the Welsh Bible taught Wales to read", "Cenedl o ddarllenwyr: sut y dysgodd y Beibl Cymraeg Gymru i ddarllen",
      "A new long read: from William Morgan’s Bible of 1588 and the little Bible of 1630 to Griffith Jones’s circulating schools, Madam Bevan, Thomas Charles, the Sunday schools and Mary Jones, the story of how the Welsh became one of the most literate peoples in Europe.",
      "Erthygl newydd: o Feibl William Morgan yn 1588 a’r Beibl Bach yn 1630 i ysgolion cylchynol Griffith Jones, Madam Bevan, Thomas Charles, yr ysgolion Sul a Mary Jones, hanes sut y daeth y Cymry yn un o bobloedd mwyaf llythrennog Ewrop.",
