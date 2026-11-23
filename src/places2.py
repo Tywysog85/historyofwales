@@ -99,6 +99,9 @@ MORE_PLACES = [
  _p("denbigh-castle", "Denbigh Castle", "Castell Dinbych", "medieval", 53.1797, -3.4207, "1282", "castle", "Denbigh_Castle",
     "On its rock above the Vale of Clwyd: the court of Dafydd ap Gruffudd, where the war of 1282 began, Henry de Lacy’s castle with its great triple-towered gatehouse, taken by Madog ap Llywelyn in 1294, and held for the king until October 1646.",
     "Ar ei graig uwch Dyffryn Clwyd: llys Dafydd ap Gruffudd, lle dechreuodd rhyfel 1282, castell Henry de Lacy gyda’i borthdy mawr tri thŵr, a gipiwyd gan Fadog ap Llywelyn yn 1294, ac a ddaliwyd dros y brenin hyd Hydref 1646."),
+ _p("montgomery-castle", "Montgomery Castle", "Castell Trefaldwyn", "medieval", 52.5630, -3.1502, "1223", "castle", "Montgomery_Castle",
+    "Henry III’s castle on its rock above the Severn: attacked by Llywelyn the Great in 1228 and 1231, the place where a king of England recognised Llywelyn ap Gruffudd as Prince of Wales in 1267, the Herberts’ home, and the field of the battle of 1644.",
+    "Castell Harri III ar ei graig uwchben Hafren: ymosododd Llywelyn Fawr arno yn 1228 ac 1231, yma y cydnabu brenin Lloegr Lywelyn ap Gruffudd yn Dywysog Cymru yn 1267, cartref teulu Herbert, a maes brwydr 1644."),
 ]
 
 # Flemingston, Iolo Morganwg's village (text in src/iolo.py)

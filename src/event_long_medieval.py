@@ -988,51 +988,6 @@ LONG["Justice of South Wales"] = dict(
     refs=[TURVEY, PRYCE_ACTS, R_R_DAVIES_AGE],
 )
 
-LONG["The first eisteddfod"] = dict(
-    top="g:place-cardigan",
-    figs={
-        "greig": fig("Cardigan Castle (1131029).jpg", "J. Greig", CC0,
-                     "Cardigan Castle in an old engraving, from the collections of the National Library of Wales.",
-                     "Castell Aberteifi mewn hen ysgythriad, o gasgliadau’r Llyfrgell Genedlaethol.", 1000, 728),
-        "puppet": fig("Pyped yr Arglwydd Rhys.jpg", "Els Pam Pels", BY4,
-                      "The giant puppet of the Lord Rhys at the National Eisteddfod of 2026, 850 years after his eisteddfod.",
-                      "Pyped anferth yr Arglwydd Rhys yn Eisteddfod Genedlaethol 2026, 850 mlynedd wedi ei eisteddfod ef.", 3456, 5184),
-    },
-    en=[
-        "At Christmas 1176 the Lord Rhys held a great contest of poets and musicians at his castle in Cardigan. It is the first eisteddfod on record.[[cite:g07-brut-1176,g07-gov-850,g07-lottery-puppet,g07-bbc-chair]]",
-        "|| When | Christmas 1176",
-        "|| Where | Cardigan Castle",
-        "|| Host | The Lord Rhys",
-        "## Called a year ahead",
-        "The festival was proclaimed a year before it was held, “throughout Wales and England and Prydyn and Ireland, and many other countries”.[[cite:g07-brut-1176]]",
-        "!! greig",
-        "## Two chairs",
-        "There were two contests, one between the bards and poets and one between the harpers, fiddlers, pipers and other musicians, and a chair for each winner. The men of Gwynedd won in poetry, and in music a young man of Rhys’s own court, son of Cibon the fiddler.[[cite:g07-brut-1176]]",
-        "## The word and the tradition",
-        "Eisteddfod comes from eistedd, to sit, and bod, to be. The furniture historian Richard Bebb found that the awarding of a chair was unique to Wales.[[cite:g07-bbc-chair]]",
-        "!! puppet",
-        "## 850 years on",
-        "In 2026, 850 years on, the Eisteddfod came to Llantood, less than four miles from the site of 1176, and a five-metre puppet of the Lord Rhys walked from his grave at St Davids to Cardigan Castle.[[cite:g07-gov-850,g07-lottery-puppet]]",
-    ],
-    cy=[
-        "Adeg Nadolig 1176 cynhaliodd yr Arglwydd Rhys ymryson mawr o feirdd a cherddorion yn ei gastell yn Aberteifi. Dyma’r eisteddfod gyntaf a gofnodwyd.[[cite:g07-brut-1176,g07-gov-850,g07-lottery-puppet,g07-bbc-chair]]",
-        "|| Pryd | Nadolig 1176",
-        "|| Ble | Castell Aberteifi",
-        "|| Gwesteiwr | Yr Arglwydd Rhys",
-        "## Galw flwyddyn ymlaen llaw",
-        "Cyhoeddwyd yr ŵyl flwyddyn cyn ei chynnal, drwy Gymru a Lloegr a Phrydyn ac Iwerddon a llawer gwlad arall.[[cite:g07-brut-1176]]",
-        "!! greig",
-        "## Dwy gadair",
-        "Roedd dwy gystadleuaeth, un rhwng y beirdd a’r prydyddion ac un rhwng y telynorion, y crythorion, y pibyddion a cherddorion eraill, a chadair i bob enillydd. Gwŷr Gwynedd a enillodd ar farddoniaeth, ac ar gerdd gŵr ifanc o lys Rhys ei hun, mab Cibon y crythor.[[cite:g07-brut-1176]]",
-        "## Y gair a’r traddodiad",
-        "Daw eisteddfod o eistedd a bod. Yn ôl yr hanesydd dodrefn Richard Bebb, roedd dyfarnu cadair yn unigryw i Gymru.[[cite:g07-bbc-chair]]",
-        "!! puppet",
-        "## 850 mlynedd yn ddiweddarach",
-        "Yn 2026, 850 mlynedd yn ddiweddarach, daeth yr Eisteddfod i Lantwd, lai na phedair milltir o safle 1176, a cherddodd pyped pum metr o’r Arglwydd Rhys o’i fedd yn Nhyddewi i Gastell Aberteifi.[[cite:g07-gov-850,g07-lottery-puppet]]",
-    ],
-    refs=[BRUT_Y_TYWYSOGYON, TURVEY, ENCYC],
-)
-
 LONG["Gerald’s journey"] = dict(
     top="effigy",
     figs={
@@ -1684,47 +1639,6 @@ LONG["The Book of Aneirin"] = dict(
         "Fe’i hysgrifennwyd gan ddau ysgrifydd, yn Aberconwy efallai. Bu’n eiddo i’r beirdd Dafydd Nanmor a Gwilym Tew, ac yn ddiweddarach bu yn Hengwrt. Fe’i prynwyd gan Lyfrgell Rydd Caerdydd yn 1896; mae’n eiddo i Gyngor Caerdydd ac yn cael ei chadw yn y Llyfrgell Genedlaethol.[[cite:nlw-aneirin,g07-bbc-aneirin]]",
     ],
     refs=[GODODDIN, HUWS, PARRY],
-)
-
-LONG["Treaty of Montgomery"] = dict(
-    top="treaty",
-    figs={
-        "treaty": fig("Cytundeb Trefaldwyn, 25 Medi 1267.jpg", "Royal chancery clerk", PD,
-                      "The earliest surviving copy of the Treaty of Montgomery, in the National Archives.",
-                      "Y copi cynharaf sydd ar glawr o Gytundeb Trefaldwyn, yn yr Archifau Gwladol.", 4045, 4961),
-        "ford": fig("Rhyd Chwima 677427.jpg", "John Davies", SA2,
-                    "Rhyd Chwima, the old ford on the Severn near Montgomery.",
-                    "Rhyd Chwima, yr hen ryd ar afon Hafren ger Trefaldwyn.", 640, 480),
-    },
-    en=[
-        "On 29 September 1267, at Rhyd Chwima, the ford of Montgomery, Llywelyn ap Gruffudd did homage to Henry III as Prince of Wales. The treaty was ‘a remarkable triumph’, recognising his claims in full.[[cite:g07-lloyd-montgomery,g07-dwb-llywg]]",
-        "|| When | 29 September 1267",
-        "|| Who | Henry III and Llywelyn ap Gruffudd",
-        "|| Won | The title Prince of Wales and the homage of the Welsh lords",
-        "## Higher than any since the Normans",
-        "Since the coming of the Normans, wrote J. E. Lloyd, ‘no Welsh prince had attained to such a height of authority and landed influence’.[[cite:g07-lloyd-montgomery]]",
-        "!! treaty",
-        "## Lands from the Dee to Brycheiniog",
-        "Llywelyn held the Middle Country between the Conwy and the Dee, and lands along the southern March ‘from Kerry to Crickhowel’.[[cite:g07-lloyd-montgomery]]",
-        "!! ford",
-        "## The high point",
-        "The Dictionary of Welsh Biography calls Llywelyn “the sponsor of the first experiment in Welsh statehood”.[[cite:g07-dwb-llywg]]",
-    ],
-    cy=[
-        "Ar 29 Medi 1267, yn Rhyd Chwima, rhyd Trefaldwyn, talodd Llywelyn ap Gruffudd wrogaeth i Harri III fel Tywysog Cymru. Roedd y cytundeb yn fuddugoliaeth nodedig, gan gydnabod ei hawliau yn llawn.[[cite:g07-lloyd-montgomery,g07-dwb-llywg]]",
-        "|| Pryd | 29 Medi 1267",
-        "|| Pwy | Harri III a Llywelyn ap Gruffudd",
-        "|| Ennill | Y teitl Tywysog Cymru a gwrogaeth arglwyddi Cymru",
-        "## Uwch na neb er y Normaniaid",
-        "Er dyfodiad y Normaniaid, ysgrifennodd J. E. Lloyd, nid oedd yr un tywysog o Gymro wedi cyrraedd y fath uchder o awdurdod a thiroedd.[[cite:g07-lloyd-montgomery]]",
-        "!! treaty",
-        "## Tiroedd o Ddyfrdwy i Frycheiniog",
-        "Daliai Llywelyn y Berfeddwlad rhwng Conwy a Dyfrdwy, a thiroedd ar hyd y gororau deheuol o Geri i Grucywel.[[cite:g07-lloyd-montgomery]]",
-        "!! ford",
-        "## Yr uchafbwynt",
-        "Yn ôl y Bywgraffiadur, Llywelyn oedd noddwr yr arbrawf cyntaf mewn gwladwriaeth Gymreig.[[cite:g07-dwb-llywg]]",
-    ],
-    refs=[JBS, LITTERE, TURVEY],
 )
 
 
