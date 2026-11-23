@@ -9,7 +9,7 @@ P = dict(
     sumCy="Deunaw englyn ar hugain o’r gaeaf: gwynt llym ar fryn llwm, eira ar y dyffryn, gwenyn mewn cysgod a nos hir, hen ryfelwr na all fynd i’r gad, y daith gyda Phelis ar ôl Owain, a marw Mechydd fab Llywarch pan ymosodwyd ar Fwg Mawr Drefydd.",
     people=["llywarch-hen", "owain-ab-urien"],
     links=[("person-llywarch-hen.html", "Llywarch Hen", "Llywarch Hen"),
-           ("text-llywarch.html", "The poems of Llywarch Hen", "Canu Llywarch Hen"),
+           ("texts.html#poems-llywarch", "The poems of Llywarch Hen", "Canu Llywarch Hen"),
            ("person-owain-ab-urien.html", "Owain son of Urien", "Owain ab Urien"),
            ("text-geraint-fab-erbin.html", "Geraint son of Erbin, at Llongborth", "Geraint fab Erbin"),
            ("text-cynddylan.html", "The poems of Cynddylan", "Canu Cynddylan")],

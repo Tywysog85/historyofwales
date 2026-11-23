@@ -12,7 +12,7 @@ P = dict(
            ("person-cadwaladr.html", "Cadwaladr", "Cadwaladr"),
            ("text-yr-afallennau.html", "The apple trees", "Yr Afallennau"),
            ("text-yr-oianau.html", "Listen, little pig", "Yr Oianau"),
-           ("text-myrddin.html", "The poems of Myrddin", "Canu Myrddin")],
+           ("texts.html#poems-myrddin", "The poems of Myrddin", "Canu Myrddin")],
     guideEn=[
         "## Three trees that will see",
         "Y Bedwenni, the Birch Trees, is the shortest of the Myrddin poems in the Black Book of Carmarthen, and in some ways the simplest to hear. It has three verses, and each begins with the same blessing: ‘Gwin y bid hi y vedwen’, ‘Blessed is the birch’. Each time the birch stands in a different place in Wales, and each time the poet says what the tree will live to see. The birch is the witness. It will still be standing when the battles come and the kings change, and the prophet, speaking to it, tells what it will see.[[cite:bb-skene1,bb-skene2]]",
