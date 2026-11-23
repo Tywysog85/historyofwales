@@ -84,6 +84,11 @@ GitHub switched Actions off for Ifan's account on 18 Nov 2026 after 2,300+ runs.
 
 Add new entries here (newest at the bottom, at most 6 lines each).
 
+### Five-minute build check (23 November 2026)
+- `src/short_reads.py` `check()` runs at the end of the build: an English content page under 1,100 words (`short_reads.words`) stops the build, unless it is on `src/short_reads_known.txt` (the 2,083 pages short on 23 Nov), which only warn.
+- The build takes a page off that list by itself once it reaches 1,100 words: commit the changed list. Never add pages to it.
+- Pages Ifan allows to be shorter (the ~100 shorter castle pages) go in `SHORT_OK` as "section/page"; they must still be 551+ words (3 min).
+
 ### Keeping an author off the Books and authors shelf (23 November 2026)
 The shelf (books-and-authors*.html) gathers every page's reference list. To keep an author's books off it but still on their own person page, add the name exactly as written in the refs to `OFF_SHELF` in build.py (now: Rowland Jones, who called the Welsh Celts).
 
