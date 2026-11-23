@@ -15,7 +15,7 @@ def _c(key, short, t, by, en, cy, url):
     CITES[key] = dict(short=short, t=t, by=by, note=(en, cy), url=url, lang="en")
 
 
-# ---------------------------------------------------------------- Wales beat the All Blacks again (1953)
+# ---------------------------------------------------------------- Wales beat the All Blacks, 1953 (1953)
 _c("e5-wru-bleddyn", WRU, "Tribute to Bleddyn Williams, 1923–2009", WRU,
    "Bleddyn Williams, born in Taff’s Well, captained both Cardiff and Wales to victory over the 1953 All Blacks.",
    "Arweiniodd Bleddyn Williams, a aned yn Ffynnon Taf, Gaerdydd a Chymru i fuddugoliaeth dros Grysau Duon 1953.",
@@ -41,14 +41,14 @@ _c("e5-wru-funeral", WRU, "Hundreds attend Bleddyn Williams funeral (2009)", WRU
    "Daeth cannoedd o alarwyr, yn eu plith lawer o gyn-chwaraewyr rhyngwladol, i angladd Bleddyn Williams ym mis Gorffennaf 2009.",
    "https://community.wru.wales/2009/07/17/hundreds-attend-bleddyn-williams-funeral/")
 
-ADD["Wales beat the All Blacks again"] = dict(en=[
+ADD["Wales beat the All Blacks, 1953"] = dict(en=[
     "## The captain from Taff’s Well",
     "The captain that day was Bleddyn Williams, born in Taff’s Well in 1923, one of the finest centres Wales has ever had. In the season of 1953–54 he led both Cardiff and Wales against Bob Stuart’s tourists, and he won with both. No other player has captained club and country to victory over the All Blacks in the same season.[[cite:e5-wru-bleddyn,e5-wru-legends]]",
     "## Cardiff first, 21 November",
     "The club match came first. On 21 November 1953 Cardiff met New Zealand at the Arms Park, with Bleddyn Williams named captain for the day, and won by 8 points to 3.[[cite:e5-cardiff-1953]] His younger brother Lloyd, who would one day captain Wales himself, sat among the Cardiff reserves that afternoon.[[cite:e5-wru-lloyd]] Four weeks later, on 19 December, five of those Cardiff backs ran out at the same ground in the red of Wales, and the All Blacks were beaten in Cardiff for the second time in a month.[[cite:mb-1953-wru]]",
     "This was rugby played by men who had come through the war. Ken Jones had found his speed as a soldier in India, Bleddyn Williams had served in the Royal Air Force, and the backs of Cardiff and Newport knew each other’s running by heart. When Clem Thomas sent his cross-kick high over the New Zealand defence, he knew the flying Ken Jones would be under it.[[cite:mb-1953-wru,e5-wru-bleddyn]]",
-    "## The last of its kind",
-    "The win of 1953 still stands as the last time Wales beat New Zealand. By 2005 Wales had met the All Blacks seventeen more times without repeating it, and when the Welsh Rugby Union celebrated its own landmark years that December, the men of 1953 were honoured as the last Welsh side to win.[[cite:e5-wru-legends]] That is why the date is searched for and remembered: for more than seventy years it has been the high-water mark of the oldest rivalry in Welsh rugby.",
+    "## Seventy-three years of waiting",
+    "For seventy-three years the win of 1953 stood as the last time Wales beat New Zealand. By 2005 Wales had met the All Blacks seventeen more times without repeating it, and when the Welsh Rugby Union celebrated its own landmark years that December, the men of 1953 were honoured as the last Welsh side to win.[[cite:e5-wru-legends]] That is why the date was searched for and remembered: for more than seventy years it was the high-water mark of the oldest rivalry in Welsh rugby. The wait ended at last on 14 November 2026, when Dewi Lake’s Wales beat New Zealand 35–28 at the Principality Stadium, after thirty-four defeats in a row. I tell that story on its own page, linked below.[[cite:nz26-sky]]",
     "## Bleddyn remembered",
     "Bleddyn Williams gave his life to the game. In the New Year Honours of 2005 he was made an MBE for his services to rugby, and when he died in July 2009, hundreds came to his funeral, among them many who had worn the red jersey after him.[[cite:e5-wru-mbe,e5-wru-funeral]] The Welsh Rugby Union remembered him as the man who led both club and country to beat the 1953 All Blacks, a record that is his alone.[[cite:e5-wru-bleddyn]]",
 ], cy=[
@@ -57,8 +57,8 @@ ADD["Wales beat the All Blacks again"] = dict(en=[
     "## Caerdydd yn gyntaf, 21 Tachwedd",
     "Gêm y clwb a ddaeth gyntaf. Ar 21 Tachwedd 1953 cyfarfu Caerdydd â Seland Newydd ar Barc yr Arfau, gyda Bleddyn Williams yn gapten am y dydd, ac ennill o 8 pwynt i 3.[[cite:e5-cardiff-1953]] Roedd ei frawd iau Lloyd, a fyddai’n gapten Cymru ei hun ryw ddydd, ymhlith eilyddion Caerdydd y prynhawn hwnnw.[[cite:e5-wru-lloyd]] Bedair wythnos yn ddiweddarach, ar 19 Rhagfyr, rhedodd pump o’r olwyr hynny o Gaerdydd i’r un cae yng nghoch Cymru, a churwyd y Crysau Duon yng Nghaerdydd am yr eildro mewn mis.[[cite:mb-1953-wru]]",
     "Rygbi dynion a ddaethai drwy’r rhyfel oedd hwn. Roedd Ken Jones wedi darganfod ei gyflymder fel milwr yn India, roedd Bleddyn Williams wedi gwasanaethu yn yr Awyrlu, ac roedd olwyr Caerdydd a Chasnewydd yn adnabod rhediad ei gilydd ar eu cof. Pan anfonodd Clem Thomas ei gic uchel ar draws amddiffyn Seland Newydd, fe wyddai y byddai Ken Jones chwim oddi tani.[[cite:mb-1953-wru,e5-wru-bleddyn]]",
-    "## Yr olaf o’i bath",
-    "Buddugoliaeth 1953 o hyd yw’r tro olaf i Gymru guro Seland Newydd. Erbyn 2005 roedd Cymru wedi cwrdd â’r Crysau Duon ddwy ar bymtheg o weithiau eto heb ailadrodd y gamp, a phan ddathlodd Undeb Rygbi Cymru ei garreg filltir ei hun y mis Rhagfyr hwnnw, anrhydeddwyd dynion 1953 fel y tîm Cymreig olaf i ennill.[[cite:e5-wru-legends]] Dyna pam y caiff y dyddiad ei chwilio a’i gofio: am fwy na saith deg mlynedd bu’n binacl yr ymryson hynaf yn rygbi Cymru.",
+    "## Saith deg tair blynedd o aros",
+    "Am saith deg tair blynedd buddugoliaeth 1953 oedd y tro olaf i Gymru guro Seland Newydd. Erbyn 2005 roedd Cymru wedi cwrdd â’r Crysau Duon ddwy ar bymtheg o weithiau eto heb ailadrodd y gamp, a phan ddathlodd Undeb Rygbi Cymru ei garreg filltir ei hun y mis Rhagfyr hwnnw, anrhydeddwyd dynion 1953 fel y tîm Cymreig olaf i ennill.[[cite:e5-wru-legends]] Dyna pam y câi’r dyddiad ei chwilio a’i gofio: am fwy na saith deg mlynedd bu’n binacl yr ymryson hynaf yn rygbi Cymru. Daeth yr aros i ben o’r diwedd ar 14 Tachwedd 2026, pan gurodd Cymru Dewi Lake Seland Newydd 35–28 yn Stadiwm Principality, ar ôl tri deg pedwar o golledion yn olynol. Rwy’n adrodd yr hanes hwnnw ar ei dudalen ei hun, a’r ddolen isod.[[cite:nz26-sky]]",
     "## Cofio Bleddyn",
     "Rhoddodd Bleddyn Williams ei oes i’r gêm. Yn anrhydeddau’r Flwyddyn Newydd 2005 fe’i gwnaed yn MBE am ei wasanaeth i rygbi, a phan fu farw ym mis Gorffennaf 2009 daeth cannoedd i’w angladd, yn eu plith lawer a wisgodd y crys coch ar ei ôl.[[cite:e5-wru-mbe,e5-wru-funeral]] Cofiodd Undeb Rygbi Cymru amdano fel y dyn a arweiniodd glwb a gwlad i guro Crysau Duon 1953, record sy’n eiddo iddo ef yn unig.[[cite:e5-wru-bleddyn]]",
 ])
@@ -306,11 +306,11 @@ _c("e5-uwtsd-austin", ("University of Wales Trinity Saint David", "Prifysgol Cym
    "Uwch Gydymaith Ymchwil a Chyfarwyddwr Prosiect Ystrad Fflur.",
    "https://www.uwtsd.ac.uk/staff/david-austin/")
 
-ADD["Wales beat the All Blacks again"]["en"] += [
+ADD["Wales beat the All Blacks, 1953"]["en"] += [
     "## Forty-eight years on",
     "The men of 1953 knew they were walking in famous footsteps. Forty-eight years earlier, in December 1905, Gwyn Nicholls’s Wales had beaten the first All Blacks on the same ground by a single try, scored by the wing Teddy Morgan after passes from Dicky Owen, Cliff Pritchard and Rhys Gabe.[[cite:g22-bbc-teddytry,g22-wrm-eyewitness]] Both victories came at the Arms Park in December, both before a packed Cardiff crowd, and both are still sung about in the clubs of Wales.",
 ]
-ADD["Wales beat the All Blacks again"]["cy"] += [
+ADD["Wales beat the All Blacks, 1953"]["cy"] += [
     "## Wyth mlynedd a deugain yn ddiweddarach",
     "Gwyddai dynion 1953 eu bod yn cerdded yn ôl traed enwog. Wyth mlynedd a deugain ynghynt, ym mis Rhagfyr 1905, roedd Cymru Gwyn Nicholls wedi curo’r Crysau Duon cyntaf ar yr un cae o un cais, a sgoriwyd gan yr asgellwr Teddy Morgan wedi pasiau gan Dicky Owen, Cliff Pritchard a Rhys Gabe.[[cite:g22-bbc-teddytry,g22-wrm-eyewitness]] Daeth y ddwy fuddugoliaeth ar Barc yr Arfau ym mis Rhagfyr, y ddwy o flaen tyrfa lawn yng Nghaerdydd, a chenir am y ddwy o hyd yng nghlybiau Cymru.",
 ]
