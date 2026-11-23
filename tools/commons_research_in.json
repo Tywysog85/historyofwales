@@ -1,28 +1,23 @@
 {
- "branch": "",
- "out": "_research/buildingpics4",
+ "branch": "claude/project-thread-bx3p0k",
+ "out": "_research/cassinopics",
  "per_search": 10,
  "categories": [
-  "Category:Llangar Church",
-  "Category:Rug Chapel (interior)",
-  "Category:Rug Chapel",
-  "Category:St Melangell's Church, Pennant Melangell (interior)",
-  "Category:St Melangell's Church, Pennant Melangell",
-  "Category:St Issui's Church, Partrishow",
-  "Category:St Teilo's Church, St Fagans"
+  "Category:Cassino War Cemetery",
+  "Category:Welsh Guards in World War II",
+  "Category:Battle of Monte Cassino",
+  "Category:Penrhos Polish Village"
  ],
  "searches": [
-  "St Teilo church St Fagans filetype:bitmap",
-  "St Teilo's Church St Fagans interior filetype:bitmap",
-  "Llandeilo Tal-y-bont church filetype:bitmap",
-  "Partrishow church filetype:bitmap",
-  "Partrishow rood screen filetype:bitmap",
-  "Patricio church filetype:bitmap",
-  "Llangar church filetype:bitmap",
-  "Llangar wall painting filetype:bitmap",
-  "Rug chapel Corwen filetype:bitmap",
-  "Pennant Melangell church filetype:bitmap",
-  "Melangell shrine filetype:bitmap"
- ],
- "max": 300
+  "Welsh Guards Italy 1944 filetype:bitmap",
+  "3rd Battalion Welsh Guards Italy filetype:bitmap",
+  "Welsh Guards Monte Piccolo Arce 1944 filetype:bitmap",
+  "Welsh Guards Cassino filetype:bitmap",
+  "Cassino War Cemetery filetype:bitmap",
+  "Cassino Memorial CWGC filetype:bitmap",
+  "Monte Cassino abbey rebuilt filetype:bitmap",
+  "Monte Cassino ruins May 1944 filetype:bitmap",
+  "Penrhos Polish village Pwllheli filetype:bitmap",
+  "Garigliano Monte Ornito 1944 filetype:bitmap"
+ ]
 }
