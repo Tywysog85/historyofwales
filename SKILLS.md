@@ -131,7 +131,7 @@ Add the address to `src/linkfix.py`: MOVED (new page, or a web.archive.org copy;
 
 ### "Use my location" that finds the real place (23 November 2026)
 - One helper, `hwFindMe(towns, ok, fail)` in `src/static/site.js`, serves the home map, the Map page and the day planner: it watches for up to 8 seconds with `enableHighAccuracy: true, maximumAge: 0` and keeps the closest fix (a quick cached call on a PC often gets an internet-connection guess miles out).
-- Fix rougher than 2 km: still used, with a plain note to type a town instead. Nearest Welsh town over 35 km away: starts from that town and says so. Refused, off or too slow: a message saying how to turn Location on.
+- Fix rougher than 2 km: still used, with a plain note to type a town instead. Nearest Welsh town over 35 km away: if the fix is rough (over 5 km) it is an internet-connection guess, so it asks for a town instead; if precise, it starts from that town and says so. Refused, off or too slow: a message saying how to turn Location on.
 - Test with Playwright `newContext({ geolocation: {latitude, longitude, accuracy}, permissions: ['geolocation'] })`; no permissions = refused.
 
 ### Naming the Welsh region beside a bare area (23 November 2026)
@@ -205,6 +205,11 @@ To hide a Menu row on phones only, give its `<li>` class `m-desk` (set in `big_o
 - Centuries go down the page, kingdoms are cards in a grid (two a row on phones). Names link to a person page if one has that name, else the ruler's anchor on the kingdom page (`ruler_anchor`).
 - Filter chips hide cards with `hidden`; `.chip` sets `display`, so add `.chip[hidden] { display: none }`.
 
+### Poems from a modern (copyright) edition, with permission (23 November 2026)
+- The Centre (CAWCS, Angharad Elias) agreed, 23 Nov 2026, that the site may give the Welsh text of the cywyddau Ifan asked about, if the Welsh editions' authorship is acknowledged.
+- Whole poem = three files in `src/poems_full/` (see `src/welshtexts_full.py`); the `.json` `note` is an [en, cy] pair that names the edition, the editor and the Centre, and `where` names the text's source and the edition.
+- Welsh fetched from cy.wikisource with `index.php?title=...&action=render` (the raw page only transcludes djvu pages), a few seconds apart: the API rate-limits fast (429).
+- maryjones.us has no texts of the cywyddwyr; web.archive.org is blocked from the cloud.
 ### Filter buttons that visibly do something (timeline subjects, 23 November 2026)
 - A filter whose results sit far below the buttons looks broken on a phone: after a tap, scroll to the first result (`goTo($("#events li"))` in `topicChips()`, `src/app.js`), and make other counts on screen (the age cards) follow the filter.
 - Order: "All" first, then any special button, then A to Z in the page's language (`localeCompare(.., lang)`, skipping "The"/"Y"/"Yr"; in Welsh "Ch" sorts after "Cy"). One chosen at a time; tapping the chosen one again does nothing.

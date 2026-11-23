@@ -8,6 +8,14 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Chirk, Powis, Castell Coch and Holt castles, in full", "Cestyll y Waun, Powys, Castell Coch a Holt, yn llawn",
+     "Four more castles now have a ten-minute page each: Chirk, Roger Mortimer’s castle on the border, still lived in after 700 years; Powis, the red castle at Welshpool built by the princes of Powys; Castell Coch above Taff’s Well, from its thirteenth-century beginnings to William Burges’s rebuilding; and Holt, the five-sided castle on its rock by the Dee.",
+     "Mae gan bedwar castell arall dudalen deng munud yr un bellach: y Waun, castell Roger Mortimer ar y ffin, lle mae pobl yn byw o hyd ar ôl 700 mlynedd; Castell Powys, y castell coch yn y Trallwng a godwyd gan dywysogion Powys; Castell Coch uwchben Ffynnon Taf, o’i ddechreuad yn y drydedd ganrif ar ddeg hyd at ailgodi William Burges; a Holt, y castell pum ochr ar ei graig ger Dyfrdwy.",
+     "place-castell-coch.html"),
+    ("2026-11-23", "Six great cywyddau, now in full", "Chwe chywydd mawr, yn llawn bellach",
+     "The whole Welsh text, with my own English beside it, of the elegy for Lleucu Llwyd, Siôn Cent’s two great poems on the vanity of the world, Lewys Glyn Cothi’s lament for his little son Siôn, the elegy for the harpist Siôn Eos and Gruffudd Hiraethog’s song thrush, with the editors of the Welsh editions and the Centre for Advanced Welsh and Celtic Studies thanked on every page.",
+     "Testun Cymraeg cyfan, gyda’m Saesneg i wrth ei ochr, marwnad Lleucu Llwyd, dwy gerdd fawr Siôn Cent ar wagedd y byd, galargerdd Lewys Glyn Cothi i’w fab bach Siôn, marwnad y telynor Siôn Eos a cheiliog bronfraith Gruffudd Hiraethog, gyda diolch ar bob tudalen i olygyddion y golygiadau Cymraeg ac i’r Ganolfan Uwchefrydiau Cymreig a Cheltaidd.",
+     "text-lleucu-llwyd.html"),
     ("2026-11-23", "Flint Castle, in full", "Castell y Fflint, yn llawn",
      "Three more ten-minute pages: Flint, the first of Edward I’s castles in Wales, with its great tower standing apart; Dafydd ap Gruffudd’s rising on Palm Sunday 1282 at Hawarden, Flint and Rhuddlan; and Richard II taken at Flint in 1399, with Owain Glyndŵr’s attack on the town in 1400. All 24 big castles now have their ten-minute pages.",
      "Tair tudalen deng munud arall: y Fflint, y cyntaf o gestyll Edward I yng Nghymru, a’i dŵr mawr yn sefyll ar wahân; gwrthryfel Dafydd ap Gruffudd ar Sul y Blodau 1282 ym Mhenarlâg, y Fflint a Rhuddlan; a dal Rhisiart II yn y Fflint yn 1399, gydag ymosodiad Owain Glyndŵr ar y dref yn 1400. Mae gan bob un o’r 24 castell mawr eu tudalennau deng munud bellach.",
