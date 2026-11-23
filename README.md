@@ -24,7 +24,7 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at [historyofwal
 - `SOURCES.md`: which sources to trust first, and how to check and cite them.
 - `TODO.md`: the open jobs.
 - `CLAUDE.md`: start here: the key rules on one page, and how to save usage.
-- `SKILLS.md`: how things are done, step by step, added to each time something new is learnt. Older, longer notes are in `notes/skills-archive.md` (read only the part you need, through the index in `SKILLS.md`).
+- `SKILLS.md`: how things are done, step by step, added to each time something new is learnt. Older, longer notes are in `notes/skills-archive.md` (read only the part you need, found through `notes/skills-index.md`).
 
 ## How it is built
 
