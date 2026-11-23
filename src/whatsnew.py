@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Find the women behind the peace petition: a guide", "Dod o hyd i’r menywod y tu ôl i’r ddeiseb heddwch: canllaw",
+     "A new page of its own: how to search the 390,296 names of the Welsh Women’s Peace Petition of 1923–24, read the old handwriting, check a match against the census of 1921 and the electoral registers, turn one street into a local history with a school or a chapel, and print a research record.",
+     "Tudalen newydd ar ei phen ei hun: sut i chwilio 390,296 o enwau Deiseb Heddwch Menywod Cymru 1923–24, darllen yr hen lawysgrifen, gwirio cyfatebiaeth yn erbyn cyfrifiad 1921 a’r cofrestri etholwyr, troi un stryd yn hanes lleol gydag ysgol neu gapel, ac argraffu cofnod ymchwil.",
+     "story-peace-petition-guide.html"),
     ("2026-11-23", "Myrddin’s apple trees and six more Black Book poems, each on its own page", "Afallennau Myrddin a chwe cherdd arall o’r Llyfr Du, pob un ar ei thudalen ei hun",
      "Seven poems of the Black Book of Carmarthen now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: the Apple Trees, the Birch Trees and the Oianau of Myrddin, the dialogue of Myrddin and Taliesin, the Tenby poem, Geraint son of Erbin at Llongborth, and Llym awel.",
      "Mae gan saith o gerddi Llyfr Du Caerfyrddin dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: Afallennau, Bedwenni ac Oianau Myrddin, ymddiddan Myrddin a Thaliesin, cerdd Dinbych, Geraint fab Erbin yn Llongborth, a Llym awel.",
@@ -184,10 +188,6 @@ NEWS = [
      "Two full pages on Welsh boxing champions. Joe Calzaghe of Newbridge, trained by his father Enzo, held the world title for more than ten years and retired unbeaten in 46 fights. Johnny Owen of Merthyr Tydfil, the Merthyr Matchstick, became champion of Wales, Britain, the Commonwealth and Europe, and his town remembers him with a bronze statue.",
      "Dwy dudalen lawn ar bencampwyr bocsio Cymru. Daliodd Joe Calzaghe o Drecelyn, a hyfforddwyd gan ei dad Enzo, deitl y byd am dros ddeng mlynedd ac ymddeol yn ddiguro mewn 46 gornest. Daeth Johnny Owen o Ferthyr Tudful, Matsien Merthyr, yn bencampwr Cymru, Prydain, y Gymanwlad ac Ewrop, ac mae ei dref yn ei gofio â cherflun efydd.",
      "person-johnny-owen.html"),
-    ("2026-11-23", "Find the women behind the peace petition", "Dod o hyd i’r menywod y tu ôl i’r ddeiseb heddwch",
-     "The voice of Wales for peace now has a full guide to searching the Welsh Women’s Peace Petition of 1923–24: how to find a grandmother or a whole street among the 390,296 names, how to check a match, what a signature can tell us, and a research record to print.",
-     "Mae gan Llais Cymru dros heddwch ganllaw llawn bellach i chwilio Deiseb Heddwch Menywod Cymru 1923–24: sut i ddod o hyd i fam-gu neu stryd gyfan ymhlith y 390,296 o enwau, sut i wirio cyfatebiaeth, beth all llofnod ei ddweud wrthym, a chofnod ymchwil i’w argraffu.",
-     "story-voice-for-peace.html#find-the-women-behind-the-petition"),
     ("2026-11-23", "A nation of readers: how the Welsh Bible taught Wales to read", "Cenedl o ddarllenwyr: sut y dysgodd y Beibl Cymraeg Gymru i ddarllen",
      "A new long read: from William Morgan’s Bible of 1588 and the little Bible of 1630 to Griffith Jones’s circulating schools, Madam Bevan, Thomas Charles, the Sunday schools and Mary Jones, the story of how the Welsh became one of the most literate peoples in Europe.",
      "Erthygl newydd: o Feibl William Morgan yn 1588 a’r Beibl Bach yn 1630 i ysgolion cylchynol Griffith Jones, Madam Bevan, Thomas Charles, yr ysgolion Sul a Mary Jones, hanes sut y daeth y Cymry yn un o bobloedd mwyaf llythrennog Ewrop.",

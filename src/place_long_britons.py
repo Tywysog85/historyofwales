@@ -194,7 +194,7 @@ LONG["llanmelin"] = dict(
         "Medieval manuscripts place Arthur’s court at Celliwig in Cerniw, and some believe Cerniw to be Coedkernew near Newport and Celliwig to be Llan-y-Gelli, known today as Llanmelin.[[cite:fin2-vw-arthur]]",
     ],
     cy=[
-        "Yng Nghoed Llanmelin, ar fryn uwchben Caer-went, saif cloddiau a ffosydd cadarnle’r Silwriaid, Brythoniaid de-ddwyrain Cymru. Pan gododd y Rhufeiniaid eu tref islaw, ymddengys i bobl Llanmelin ddod i lawr i fyw ynddi.[[cite:pl-cadw-llanmelin,g43-cadw-llanmelin]]",
+        "Yng Nghoed Llanmelin, ar fryn uwchben Caer-went, saif cloddiau a ffosydd cadarnle’r Silwriaid, Brythoniaid de-ddwyrain Cymru (Gwent a Morgannwg). Pan gododd y Rhufeiniaid eu tref islaw, ymddengys i bobl Llanmelin ddod i lawr i fyw ynddi.[[cite:pl-cadw-llanmelin,g43-cadw-llanmelin]]",
         "|| Codwyd | Oes yr Haearn, ailgodwyd y fynedfa tua 50 CC[[cite:lp-llanmelin-cadwdig]]",
         "|| Gadawyd | Tua OC 75[[cite:lp-llanmelin-cadwdig,pl-cadw-llanmelin]]",
         "|| Cynllun | Prif gaer, atodiad a gwylfa yn y coed[[cite:g43-cadw-llanmelin,lp-llanmelin-cadwdig]]",

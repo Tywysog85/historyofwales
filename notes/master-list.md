@@ -1,0 +1,79 @@
+# Master list: everything still to do
+
+Ifan's one list of everything still to do or add to the site (made 23 November 2026, evening). Take a line off when it goes live; add new asks here. Detail for single jobs stays in `TODO.md`, `notes/later-batches.md` and the notes each line names. Usage rule: stay under 90% of the week by Saturday.
+
+## 1. Running now (Monday 23 November, tonight)
+
+- Weekly search report from Search Console, every Monday at 10 AM (Search Console is already linked; only the weekly task is to set up).
+- "South-east" check: every "south-east" (and other bare areas) names its Welsh region (for example north-east = Clwyd).
+- New page: the Welsh Bible and how it made Wales one of the most literate nations (10 minutes, English and Welsh; check the claim against sources; link the Bible and Griffith Jones pages).
+- New page: the peace petition research guide (brief: project file `briefs/peace-petition-research-guide.md`).
+- New page: the Welsh at Monte Cassino.
+- Going live at 10:15 PM: top bar section links removed, Harlech's newest 3D model, the renamed maps (Places and Kingdoms; Scheduled Monuments Map).
+
+## 2. Every day this week
+
+- Every page to at least 5 minutes, reading like a book (146 done, about 1,520 to go, plus the old texts). About 3 to 4% of the week a day.
+- Famous old poems pages (38 of about 70 done), each morning, one helper.
+- Automatic on Ifan's PC: publish every 2 hours (even hours, x:15), 9:30 AM live-site check, picture fetcher every 20 minutes, 6 PM tidy (PC and cloud notes). Monday 7 AM weekly email, Monday 10 AM broken-link check.
+
+## 3. Booked in, by date
+
+- **Wed 25 Nov: Place-name map.** A map of Wales where you tap a town or village to see what its Welsh name means (Aber, Llan, Pen and so on). Uses the place-name decoder words in `src/placenames.py`.
+- **Fri 27 Nov: the remaining five boxers**, 10-minute pages: Gavin Rees, Lee Selby, Jay Harris, Joe Cordina, Liam Williams (next file `src/person_long_boxers_e.py`).
+- **Mon 30 Nov: daily batches start again**: Welsh saints (about 45 a day, all by 1 Dec; `notes/saints-master.md`), Dictionary of Welsh Biography people (8 a day, then 20 a day from 1 Dec; `notes/dwb-people-todo.md`), Coflein sites (4 a day, then 10 a day from 1 Dec; `notes/coflein-sites-todo.md`).
+- **Mon 30 Nov: the other castle pages**: the rest of the 84 one-page castles (group B; 4 done: Chirk, Powis, Castell Coch, Holt; next Laugharne, Carew, Llansteffan, Manorbier), then the ~100 shorter 3 to 5 minute castle pages.
+- **Mon 30 Nov: Listen recording**: re-record the coal long read (Senghenydd fine corrected). Audio at most once a week.
+- **Tue 1 Dec: School trails and quizzes**: ready-made walks through the site for pupils, by age or topic, each ending in a short quiz.
+- **Tue 1 Dec: GitHub support ticket 5022655** (Actions): send a nudge.
+- **Tue 15 Dec (and the 15th of each month)**: check whether the old-address forwarding can be taken out (under 10 a day).
+
+## 4. Later, in batches
+
+Pages:
+- Every page to 8 minutes, then 10 minutes or more.
+- The pages from Ifan's stats to 10 minutes (English and Welsh): Joseph of Arimathea (title "c. AD 63"), Printing comes to Wales, Port Eynon, Talley, Y Felinheli, Milford Haven, Bridgend, Aberdare, Overton-on-Dee, Book of Aneirin, Black Death, Rising of Rhys ap Maredudd, Welsh for every child, Strata Florida, Council at Aberdyfi, Phil Bennett, Waldo Williams, Owain Gwynedd, Gododdin, Tonypandy, Coins, Coal, Gwenffrewi.
+- Every page Google shows (about 314) to 10 minutes, biggest first; with better search titles and descriptions for the pages nearest the top 10 (Tonypandy riots, Welsh Tract, Welsh bow, Britannia Bridge, Owain Gwynedd, Chirk Castle).
+- Physicians of Myddfai companion, with remedies, herbs and pictures (old translation left untouched).
+- Hen Wlad Fy Nhadau (the anthem), Mark Williams, Iestyn ap Gwrgant: 10 minutes each. King Lucius and the Brut kings: 5 minutes.
+- Museums (all in Wales).
+- Musicians and choirs: Katherine Jenkins, Bronwen Lewis, Tom Jones, Shirley Bassey, Bonnie Tyler, Charlotte Church, Bryn Terfel, Shakin' Stevens, Stereophonics, Manic Street Preachers, Duffy, Dafydd Iwan, Max Boyce.
+- Sport bodies and sports people.
+- People still missing: Arthur, Prince of Wales (son of Henry VII); Zephaniah Williams and William Jones (Chartists); Gareth Jones of Barry; Custennin Fendigaid; Paul Robeson and the Welsh miners; Dafydd Gam; Sir Thomas Picton; Gwladus Ddu; Sir John Wynn of Gwydir.
+- Peace timeline events: 1873 arbitration motion, 1938 Temple of Peace opens.
+- Old texts (393), the ~20 permitted poems (editions credited), a check of every poem, the archive.org book hunt, the 3D render.
+- Civil War trail (Raglan, St Fagans, Pembroke, Colby Moor, Conwy, Harlech), with the next set of six trails.
+
+Finding things and look of the site:
+- Links at the top of every age page (and similar topic pages) to the full lists: all kings, princes, saints, battles, castles, people, towns, legends. English and Welsh. (`briefs/site-organisation-21nov.md`)
+- Twelve ages above the timeline, tap to jump (check if fully done).
+- Long pages: "In this chapter" contents and a short summary at the top.
+- Calmer reading surface (dark header, warm ivory page), dark mode optional.
+- Cadw's YouTube videos on the Videos page (English and Welsh).
+- Move the home page daily block (On this day, Did you know?, New on the site, Daily challenge) down to just above Play.
+- Bigger phone buttons, and a font preview (pictures only, for Ifan to choose).
+- Set up IndexNow so Bing finds every page (the site is not in Bing yet).
+- Llys Rhosyr 3D fixes; bug fixes left from the third review.
+- Fix the broken outside links (124 at the 21 Nov count; the weekly PC check fixes them in batches).
+- Ifan's own 3D reconstructions, each one only when he says it is finished.
+- From the 23 Nov outside review, if Ifan wants: split the People and Picture Credits pages; the census table.
+
+Checks and tidying:
+- Cysill checks of the Welsh: Eisteddfod, Wales for peace, Changed the world, the day-out planner, the Civil War pages, the inscribed stones.
+- More photos: inscribed stones (59 of 213), the 55 people pages without their own picture, better pictures for Camber, Edmund Tudor, Tudful. Photo check of place, people and castle photos.
+- Real recordings for the Welsh word buttons.
+- After the Wikipedia swap: replace weak chip links, put back dropped famous facts when a proper page is found, delete the ~3,250 unused `wp()` chip definitions, and delete `_work\wikifetch` on the PC (with Ifan's OK).
+
+## 5. Last
+
+- The Listen audio, once every page is at least 10 minutes (Azure budget $260).
+- Then visit audio guides, days out, Ask a historian, and zoomable maps.
+
+## 6. Waiting on Ifan
+
+- The Myvyrian Archaiology: fetch it via the PC?
+- A Geraint H. Jenkins page?
+- Pages for Thomas Jones of the Khasi Hills, William Morgan (actuary), Gwilym Davies, Lord Davies?
+- The Treasures of Britain: show as the full thirteen?
+- A new home-page 3D model (ruin, realistic mountains)?
+- Photos: Ifan's own photos of graves, plaques and places for the people pages without a picture.

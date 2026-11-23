@@ -143,6 +143,10 @@ Add new entries here (newest at the bottom, at most 6 lines each).
 - Year-long cache: add a file to the bottom of `src/static/_headers` only if EVERY link to it carries a `?v=` fingerprint.
 - Search titles that clash: give each its own words in `TITLES` / `TITLES_CY` in `src/seo.py`.
 
+## Naming the Welsh region for compass areas (23 Nov 2026)
+- Bare "south-east Wales" / "de-ddwyrain Cymru" gets the region in brackets: south-east (Gwent and Morgannwg), south-west (Dyfed; Dyfed and Morgannwg round Swansea), north-west (Gwynedd), north-east (Clwyd).
+- Sweep with a script: match the phrase, skip it if a region name is within 250 characters, and skip URLs, `t=` titles, book titles and official names (UNESCO "Tirwedd Llechi Gogledd-orllewin Cymru"). "The south-east" alone needs a hand-picked list (often Britain or a castle corner).
+
 ## Older entries
 
 Older and longer entries are in `notes/skills-archive.md` (never read it whole). Find an entry and its line numbers in `notes/skills-index.md`, then read only those lines.

@@ -11,7 +11,7 @@ A proud, bilingual (English and Cymraeg) history of Wales, live at https://histo
 | Which sources to trust, how to cite | `SOURCES.md` |
 | How things are done, step by step | `SKILLS.md` (current how-tos); older entries via `notes/skills-index.md` |
 | Which file holds what | the table in `README.md` |
-| Open jobs | `TODO.md` |
+| Open jobs | `notes/master-list.md` (everything, by date), then `TODO.md` |
 
 `notes/skills-archive.md` is about 430 KB. **Never read it whole**: find the entry in `notes/skills-index.md` and read only those lines.
 
