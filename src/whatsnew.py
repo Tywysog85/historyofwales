@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "The poetry of the Myvyrian Archaiology in full, in the library", "Barddoniaeth y Myvyrian Archaiology yn gyfan, yn y llyfrgell",
+     "The Myvyrian Archaiology of Wales, the great treasury of the old literature of Wales printed by Owain Myfyr, Iolo Morganwg and William Owen Pughe in 1801, is now in the library: all its poetry, in twenty parts, from the Gododin of Aneirin and the songs of Taliesin to the Poets of the Princes and the poets of the 1300s, in its own Welsh.",
+     "Mae’r Myvyrian Archaiology of Wales, trysorfa fawr hen lenyddiaeth Cymru a argraffwyd gan Owain Myfyr, Iolo Morganwg a William Owen Pughe yn 1801, yn y llyfrgell bellach: ei barddoniaeth i gyd, mewn ugain rhan, o Gododdin Aneirin a chaneuon Taliesin hyd Feirdd y Tywysogion a beirdd y 1300au, yn ei Chymraeg ei hun.",
+     "library-myvyrian-archaiology.html"),
     ("2026-11-23", "Myrddin’s apple trees and six more Black Book poems, each on its own page", "Afallennau Myrddin a chwe cherdd arall o’r Llyfr Du, pob un ar ei thudalen ei hun",
      "Seven poems of the Black Book of Carmarthen now have pages of their own, with the whole Welsh, the old English translation and a long guide in English and Welsh: the Apple Trees, the Birch Trees and the Oianau of Myrddin, the dialogue of Myrddin and Taliesin, the Tenby poem, Geraint son of Erbin at Llongborth, and Llym awel.",
      "Mae gan saith o gerddi Llyfr Du Caerfyrddin dudalennau eu hunain bellach, gyda’r Gymraeg gyfan, yr hen gyfieithiad Saesneg ac arweiniad hir yn Saesneg a Chymraeg: Afallennau, Bedwenni ac Oianau Myrddin, ymddiddan Myrddin a Thaliesin, cerdd Dinbych, Geraint fab Erbin yn Llongborth, a Llym awel.",
