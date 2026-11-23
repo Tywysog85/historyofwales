@@ -8,6 +8,10 @@ The newest line must come first. The home page shows the first three.
 """
 
 NEWS = [
+    ("2026-11-23", "Madog: the poets, Humphrey Llwyd and John Dee", "Madog: y beirdd, Humphrey Llwyd a John Dee",
+     "The story of Prince Madog’s voyage now has Maredudd ap Rhys’s own four lines of the 1400s, ‘Madog wych, mwyedig wedd’, the lost Madoc of the Flemish poet Willem, Humphrey Llwyd’s Cronica Walliae of 1559, and John Dee taking his rolls to the queen at Richmond in October 1580.",
+     "Mae stori mordaith y Tywysog Madog bellach yn cynnwys pedair llinell Maredudd ap Rhys ei hun o’r 1400au, ‘Madog wych, mwyedig wedd’, Madoc coll y bardd Ffleminaidd Willem, Cronica Walliae Humphrey Llwyd yn 1559, a John Dee yn mynd â’i roliau at y frenhines yn Richmond ym mis Hydref 1580.",
+     "story-madog.html#what-the-old-poets-said"),
     ("2026-11-23", "Y Wladfa: the Welsh in Patagonia", "Y Wladfa: y Cymry ym Mhatagonia",
      "The page on Y Wladfa is now a full story: Michael D. Jones’s dream, the voyage of the Mimosa, Edwyn Cynrig Roberts flying the Red Dragon on the shore, Rachel Jenkins and the water that saved the colony, the ride to Cwm Hyfryd in the Andes and the settlers’ vote at the school in 1902.",
      "Mae’r dudalen ar y Wladfa bellach yn stori lawn: breuddwyd Michael D. Jones, mordaith y Mimosa, Edwyn Cynrig Roberts yn chwifio’r Ddraig Goch ar y traeth, Rachel Jenkins a’r dŵr a achubodd y Wladfa, y daith i Gwm Hyfryd yn yr Andes a phleidlais yr ymsefydlwyr yn yr ysgol yn 1902.",
