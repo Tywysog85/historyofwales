@@ -18,36 +18,6 @@ CITES["p5-nation-giant"] = dict(short=("Nation.Cymru", "Nation.Cymru"),
           "Teyrnged i faswr Felinfoel: ei faint, ei ochrgamu, ei ffyddlondeb i Lanelli a’r balchder a gymerai yn chwarae dros Gymru."),
     url="https://nation.cymru/sport/phil-bennett-the-little-man-who-became-a-giant-of-welsh-rugby", lang="en")
 
-ADD["phil-bennett"] = dict(en=[
-    "## The team talk of 1977",
-    "Phil Bennett was a quiet man, but before the match against England at Cardiff Arms Park on 5 March 1977 he gave his team a talk that is still remembered. As captain he reminded his men of what had been taken from Wales, its coal, its water and its steel, and of the Welsh homes bought up and lived in for a fortnight a year. Wales went out and won 14–9.[[cite:p5-nation-pbennett]]",
-    "He said afterwards that he had been reading about a Welsh village drowned to give water to a city in England. The words came from the heart of a boy from a steel and coal village who knew what his country had given, and they showed the steel behind the gentle manner.[[cite:p5-nation-pbennett]]",
-    "## The little man with the side-step",
-    "He was small for a rugby player, and he made a weapon of it. His side-step, off either foot, left the biggest forwards in the world clutching at air, and his kicking, long and true from hand or from the ground, won match after match for Llanelli, Wales and the Lions.[[cite:p5-nation-giant]] The writers who knew him called him the little man who became a giant of Welsh rugby.",
-    "## Llanelli’s own",
-    "He never left home. He stayed with Llanelli from his first game at 18 to his last in 1981, and lived his whole life in Felinfoel.[[cite:p5-nation-giant]] That loyalty is part of why the Scarlets made him their president, and why the village raised his statue while he was still alive to see it.",
-    "## The Arms Park and the 1977 try",
-    "His try against Scotland at Murrayfield in 1977 began deep in Welsh territory. The ball went through several pairs of Welsh hands up the field, and came at last to Bennett, who side-stepped past the Scottish defence and went over under the posts. It sealed the Triple Crown, and in a poll of Welsh fans it was voted the greatest Wales try of all time.[[cite:p5-nation-pbennett]]",
-    "## The greatest try",
-    "The try of 27 January 1973 is still the most famous in the game, and it began with Bennett. Fielding a kick near his own line, he side-stepped past the All Blacks closing in on him before passing out of trouble. Cliff Morgan, the Welsh fly-half of an earlier day, was commentating, and his words are known by heart in Wales: ‘This is great stuff. Phil Bennett covering, chased by Alistair Scown. Brilliant, oh, that’s brilliant!’ Moments later, at the end of a move that ran the length of the field, Gareth Edwards dived over in the corner.[[cite:p5-nation-giant]]",
-    "## Farewell",
-    "When he died at home in Felinfoel on 12 June 2022, at the age of 73, tributes came from across the rugby world.[[cite:p5-nation-pbennett]] Wales remembered him as one of the greatest players ever to wear the red shirt, and as a man who never forgot the village where he had spent all his days.",
-], cy=[
-    "## Araith 1977",
-    "Gŵr tawel oedd Phil Bennett, ond cyn y gêm yn erbyn Lloegr ym Mharc yr Arfau ar 5 Mawrth 1977 rhoddodd araith i’w dîm a gofir o hyd. Fel capten atgoffodd ei ddynion o’r hyn a gymerwyd oddi ar Gymru, ei glo, ei dŵr a’i dur, ac o’r cartrefi Cymreig a brynwyd ac y trigid ynddynt am bythefnos y flwyddyn. Aeth Cymru allan ac ennill 14–9.[[cite:p5-nation-pbennett]]",
-    "Dywedodd wedyn ei fod wedi bod yn darllen am bentref yng Nghymru a foddwyd i roi dŵr i ddinas yn Lloegr. Daeth y geiriau o galon bachgen o bentref dur a glo a wyddai beth a roddodd ei wlad, a dangosent y dur y tu ôl i’r dull tyner.[[cite:p5-nation-pbennett]]",
-    "## Y dyn bach a’r ochrgam",
-    "Roedd yn fach i chwaraewr rygbi, a gwnaeth arf o hynny. Gadawai ei ochrgam, oddi ar y naill droed neu’r llall, flaenwyr mwyaf y byd yn crafangu’r awyr, a’i gicio, yn hir ac yn gywir o’r llaw neu o’r llawr, a enillodd gêm ar ôl gêm i Lanelli, Cymru a’r Llewod.[[cite:p5-nation-giant]] Galwodd yr ysgrifenwyr a’i hadwaenai ef y dyn bach a ddaeth yn gawr rygbi Cymru.",
-    "## Un o fechgyn Llanelli",
-    "Ni adawodd gartref erioed. Arhosodd gyda Llanelli o’i gêm gyntaf yn 18 oed hyd ei olaf yn 1981, a bu’n byw ei oes gyfan yn Felinfoel.[[cite:p5-nation-giant]] Mae’r ffyddlondeb hwnnw’n rhan o’r rheswm i’r Scarlets ei wneud yn llywydd arnynt, ac i’r pentref godi ei gerflun tra oedd ef yn fyw i’w weld.",
-    "## Parc yr Arfau a chais 1977",
-    "Dechreuodd ei gais yn erbyn yr Alban ym Murrayfield yn 1977 yn ddwfn yn hanner Cymru. Aeth y bêl drwy sawl pâr o ddwylo Cymreig i fyny’r cae, a dod o’r diwedd at Bennett, a ochrgamodd heibio i amddiffyn yr Alban a mynd drosodd o dan y pyst. Sicrhaodd y Goron Driphlyg, ac mewn pleidlais gan gefnogwyr Cymru fe’i dewiswyd yn gais gorau Cymru erioed.[[cite:p5-nation-pbennett]]",
-    "## Y cais gorau",
-    "Cais 27 Ionawr 1973 yw’r enwocaf yn y gêm o hyd, a dechreuodd gyda Bennett. Gan ddal cic ger ei linell ei hun, ochrgamodd heibio i’r Crysau Duon a gaeai amdano cyn pasio allan o drwbl. Cliff Morgan, maswr Cymru mewn oes gynt, oedd yn sylwebu, ac mae ei eiriau ar gof yng Nghymru: ‘This is great stuff. Phil Bennett covering, chased by Alistair Scown. Brilliant, oh, that’s brilliant!’ Eiliadau wedyn, ar ddiwedd symudiad a redodd hyd y cae, plymiodd Gareth Edwards drosodd yn y gornel.[[cite:p5-nation-giant]]",
-    "## Ffarwél",
-    "Pan fu farw gartref yn Felinfoel ar 12 Mehefin 2022, yn 73 oed, daeth teyrngedau o bob rhan o fyd rygbi.[[cite:p5-nation-pbennett]] Cofiodd Cymru ef fel un o’r chwaraewyr mwyaf a wisgodd y crys coch erioed, ac fel gŵr na anghofiodd erioed y pentref lle treuliodd ei holl ddyddiau.",
-])
-
 # ---------------------------------------------------------------- Waldo Williams
 CITES["p5-waldo-stone"] = dict(short=("Cymdeithas Waldo", "Cymdeithas Waldo"),
     t="Waldo’s Memorial Stone",

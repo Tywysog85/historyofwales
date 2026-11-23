@@ -152,44 +152,6 @@ ADD["place:llangollen"] = dict(
 
 _B = "[[cite:f1b-bbc-final]]"
 _S = "[[cite:f1b-swans100]]"
-ADD["event:Swansea lift the League Cup"] = dict(
-    en=[
-        "## The afternoon at Wembley",
-        "Wembley was bright with colour before the kick-off, much of it the claret and amber of the Bradford supporters, who had come to enjoy a day few of them could have dreamed of at the start of the season." + _B,
-        "Swansea soon took hold of the game with their patient passing. Just after a quarter of an hour the Bradford goalkeeper, Matt Duke, could only push out a shot from Michu, and Nathan Dyer reacted first to score from a tight angle." + _B,
-        "Before half-time Pablo Hernández, one of the finest players on the field, sent Michu through, and the Spaniard used a defender as a shield before slipping the ball between his legs and past Duke." + _B,
-        "Two minutes after the restart Dyer played the ball to Wayne Routledge, took the return and struck it home. Even Michael Laudrup, usually so calm, punched the air in delight." + _B,
-        "On the hour Duke brought down Jonathan de Guzmán as he went round him, and was sent off. De Guzmán scored from the spot past the substitute goalkeeper, Jon McLaughlin, and added the fifth himself in stoppage time." + _B,
-        "At the final whistle Ashley Williams, captain on the day, and Garry Monk, the club captain, lifted the cup together. The Bradford supporters rose to cheer their own team as they went up for their medals, for they had given their city much to be proud of." + _B,
-        "## Home to Swansea",
-        "That week the team brought the cup home. An open-top bus set out from the Dragon Hotel and made its way through streets lined with the Jack Army to the Guildhall, where the city council gave the players a civic reception, and thousands turned out to share the day.[[cite:f1b-swanscity-parade,g39-c4-swansea]]",
-        "It was a fitting homecoming for a club that had so nearly fallen out of the Football League only ten years before, and the club thanked the Jack Army for a fantastic turnout.[[cite:f1b-swanscity-parade]]",
-        "## Cups before the cup",
-        "The League Cup was the first major honour, but the Swans had known proud days before. Their first title came in 1925, when they won the Third Division (South) and rose to the Second Division. The next season they ran all the way to the semi-final of the FA Cup, beating Arsenal 2–1 at the Vetch on the way, before losing to Bolton at White Hart Lane." + _S,
-        "Later a local boy, Ivor Allchurch, the ‘Golden Boy’, led a golden age at the Vetch, when the bond between town and team was as close as it could be. In one season three pairs of brothers played for the club: Ivor and Len Allchurch, Gilbert and Cyril Beech, and Cliff and Brin Jones." + _S,
-        "In 1961 the Swans won the Welsh Cup and so became the first Welsh club to enter any European competition, the new Cup Winners’ Cup. They went out in the first round to Motor Jena of East Germany, but they had opened a door for Wales." + _S,
-        "Welsh Cup wins took them back into Europe again and again. On one campaign they beat Braga and then Sliema Wanderers of Malta 12–0 at the Vetch, still the club’s biggest win in a competitive match, before Paris Saint-Germain ended the run. Prince Rainier of Monaco came to watch his team at the Vetch, the first royal head of state ever to visit the ground, and the Welsh Cup came home again in 1989 and in 1991." + _S,
-        "So the League Cup of 2013 crowned a long story, and it was only fitting that it carried the Swans back into Europe once more.[[cite:g17-bbc-lc-final]]",
-    ],
-    cy=[
-        "## Y prynhawn yn Wembley",
-        "Roedd Wembley’n llawn lliw cyn y gic gyntaf, llawer ohono’n farŵn ac ambr cefnogwyr Bradford, a oedd wedi dod i fwynhau diwrnod na allai llawer ohonynt fod wedi breuddwydio amdano ar ddechrau’r tymor." + _B,
-        "Cyn hir roedd Abertawe’n rheoli’r gêm â’u pasio amyneddgar. Ychydig wedi chwarter awr, dim ond gwthio ergyd Michu allan y gallodd gôl-geidwad Bradford, Matt Duke, ac ymatebodd Nathan Dyer gyntaf i sgorio o ongl gul." + _B,
-        "Cyn yr egwyl rhyddhaodd Pablo Hernández, un o chwaraewyr gorau’r maes, Michu, a defnyddiodd y Sbaenwr amddiffynnwr fel tarian cyn llithro’r bêl rhwng ei goesau a heibio i Duke." + _B,
-        "Ddau funud wedi’r ailddechrau pasiodd Dyer y bêl i Wayne Routledge, cael y bêl yn ôl a’i tharo i’r rhwyd. Bu hyd yn oed Michael Laudrup, mor bwyllog fel arfer, yn dyrnu’r awyr yn ei lawenydd." + _B,
-        "Ar yr awr baglodd Duke Jonathan de Guzmán wrth iddo fynd heibio iddo, ac fe’i hanfonwyd o’r maes. Sgoriodd De Guzmán o’r smotyn heibio i’r gôl-geidwad eilydd, Jon McLaughlin, ac ychwanegodd y bumed ei hun yn yr amser a ganiateir am anafiadau." + _B,
-        "Ar y chwiban olaf cododd Ashley Williams, capten y dydd, a Garry Monk, capten y clwb, y cwpan gyda’i gilydd. Cododd cefnogwyr Bradford i gymeradwyo eu tîm eu hunain wrth iddynt fynd i nôl eu medalau, oherwydd roedden nhw wedi rhoi llawer i’w dinas ymfalchïo ynddo." + _B,
-        "## Adref i Abertawe",
-        "Yr wythnos honno daeth y tîm â’r cwpan adref. Cychwynnodd bws to agored o Westy’r Ddraig a theithio drwy strydoedd yn llawn o’r Jack Army i Neuadd y Ddinas, lle rhoddodd y cyngor dderbyniad dinesig i’r chwaraewyr, a daeth miloedd allan i rannu’r diwrnod.[[cite:f1b-swanscity-parade,g39-c4-swansea]]",
-        "Roedd yn groeso adref teilwng i glwb a fu mor agos at syrthio allan o’r Gynghrair Bêl-droed ddeng mlynedd ynghynt, a diolchodd y clwb i’r Jack Army am ddod allan yn eu miloedd.[[cite:f1b-swanscity-parade]]",
-        "## Cwpanau cyn y cwpan",
-        "Cwpan y Gynghrair oedd yr anrhydedd fawr gyntaf, ond roedd yr Elyrch wedi gweld dyddiau balch o’r blaen. Daeth eu teitl cyntaf yn 1925, pan enillon nhw’r Drydedd Adran (De) a chodi i’r Ail Adran. Y tymor wedyn aethon nhw’r holl ffordd i rownd gynderfynol Cwpan FA Lloegr, gan guro Arsenal 2–1 ar y Vetch ar y ffordd, cyn colli i Bolton yn White Hart Lane." + _S,
-        "Yn ddiweddarach arweiniodd bachgen lleol, Ivor Allchurch, y ‘Bachgen Euraid’, oes aur ar y Vetch, pan oedd y cwlwm rhwng tref a thîm mor glòs ag y gallai fod. Mewn un tymor chwaraeodd tri phâr o frodyr i’r clwb: Ivor a Len Allchurch, Gilbert a Cyril Beech, a Cliff a Brin Jones." + _S,
-        "Yn 1961 enillodd yr Elyrch Gwpan Cymru, a dod felly y clwb Cymreig cyntaf i gystadlu mewn unrhyw gystadleuaeth Ewropeaidd, sef Cwpan Enillwyr y Cwpanau newydd. Aethon nhw allan yn y rownd gyntaf i Motor Jena o Ddwyrain yr Almaen, ond roedden nhw wedi agor drws i Gymru." + _S,
-        "Aeth buddugoliaethau yng Nghwpan Cymru â hwy’n ôl i Ewrop dro ar ôl tro. Ar un ymgyrch curon nhw Braga ac yna Sliema Wanderers o Malta 12–0 ar y Vetch, buddugoliaeth fwyaf y clwb mewn gêm gystadleuol hyd heddiw, cyn i Paris Saint-Germain ddod â’r rhediad i ben. Daeth y Tywysog Rainier o Monaco i wylio ei dîm ar y Vetch, y pennaeth gwladwriaeth brenhinol cyntaf erioed i ymweld â’r maes, a daeth Cwpan Cymru adref eto yn 1989 ac yn 1991." + _S,
-        "Felly coronodd Cwpan y Gynghrair 2013 stori hir, ac roedd yn gwbl addas iddo fynd â’r Elyrch yn ôl i Ewrop unwaith eto.[[cite:g17-bbc-lc-final]]",
-    ],
-)
 
 _LV = "[[cite:f1b-lewis-llanfihangel]]"
 _VA = "[[cite:f1b-dwb-vaughan]]"
@@ -279,34 +241,6 @@ _T = "[[cite:f1b-lewis-llantrisant]]"
 _J = "[[cite:f1b-dwb-leoline]]"
 
 _G = "[[cite:f1b-thomas-grove]]"
-ADD["event:The fuel cell"] = dict(
-    en=[
-        "## How the gas battery worked",
-        "Grove’s letter to Faraday told of ‘a curious voltaic pile’. It was made of tubes of oxygen and hydrogen side by side, each with a strip of platinum foil running through it and dipping into water sharpened with sulphuric acid." + _G,
-        "When hydrogen and oxygen meet beside powdered platinum they join with explosive force. Grove’s cell made them join quietly, in separate compartments, with the platinum helping each step, and the work they did flowed away as an electric current. He showed that other fuels would serve as well, among them carbon monoxide, ethylene and ethane, and even sulphur and phosphorus." + _G,
-        "His invention was given the name it bears today in 1889, when Ludwig Mond and Langer called it a fuel cell, and in 1894 the German chemist Ostwald foresaw that it would one day take the place of the engines that burn their fuel." + _G,
-        "## From Grove to the hydrogen age",
-        "In the twentieth century the American space programme chose the hydrogen and oxygen cell, which gave both power and drinking water to the astronauts, and the Gemini and Apollo craft relied on cells grown from Grove’s idea." + _G,
-        "Today fuel cells drive cars, buses, boats, forklift trucks and submarines. In Japan, units the size of a fridge-freezer make power for homes, and one kind of breath-test for alcohol works on the same principle. Hydrogen made from water with the power of the sun and the wind could feed them without making carbon dioxide." + _G,
-        "Grove himself once remarked that science generally ceased to interest him as it became useful. The world has found his idea very useful indeed." + _G,
-        "## Swansea remembers",
-        "Grove was taught first at home by private tutors, chief among them the Reverend Eli Griffiths. The Swansea Literary and Philosophical Society, which he helped to found, grew into the Royal Institution of South Wales, a body still alive today, and a statue and a plaque now honour him in his home town." + _G,
-        "When the chemist Sir John Meurig Thomas wrote of him for the Cymmrodorion, he called Grove one of the very few Welshmen who made major and everlasting contributions to the physical sciences, and said that, like Grove, he too had begun his own life in science in Swansea." + _G,
-    ],
-    cy=[
-        "## Sut roedd y batri nwy’n gweithio",
-        "Soniai llythyr Grove at Faraday am ‘bentwr foltaidd chwilfrydig’. Fe’i gwnaed o diwbiau o ocsigen a hydrogen ochr yn ochr, pob un â llain o ffoil platinwm yn rhedeg drwyddo ac yn trochi i ddŵr wedi’i fileinio ag asid sylffwrig." + _G,
-        "Pan fydd hydrogen ac ocsigen yn cyfarfod wrth ymyl platinwm mân maent yn uno â grym ffrwydrol. Gwnâi cell Grove iddynt uno’n dawel, mewn adrannau ar wahân, â’r platinwm yn helpu pob cam, a llifai’r gwaith a wnaent i ffwrdd fel cerrynt trydan. Dangosodd y byddai tanwyddau eraill yn gwneud y tro hefyd, yn eu plith carbon monocsid, ethylen ac ethan, a hyd yn oed sylffwr a ffosfforws." + _G,
-        "Cafodd ei ddyfais yr enw sydd arni heddiw yn 1889, pan alwodd Ludwig Mond a Langer hi’n fuel cell, sef cell danwydd, ac yn 1894 rhagwelodd y cemegydd Almaenig Ostwald y byddai un dydd yn cymryd lle’r peiriannau sy’n llosgi eu tanwydd." + _G,
-        "## O Grove i oes yr hydrogen",
-        "Yn yr ugeinfed ganrif dewisodd rhaglen ofod America y gell hydrogen ac ocsigen, a roddai bŵer a dŵr yfed i’r gofodwyr, ac roedd llongau Gemini ac Apollo yn dibynnu ar gelloedd a dyfodd o syniad Grove." + _G,
-        "Heddiw mae celloedd tanwydd yn gyrru ceir, bysiau, cychod, wagenni fforch godi a llongau tanfor. Yn Japan mae unedau maint oergell-rewgell yn gwneud pŵer i gartrefi, ac mae un math o brawf anadl am alcohol yn gweithio ar yr un egwyddor. Gallai hydrogen a wneir o ddŵr â phŵer yr haul a’r gwynt eu bwydo heb greu carbon deuocsid." + _G,
-        "Dywedodd Grove ei hun unwaith fod gwyddoniaeth fel arfer yn peidio â’i ddiddori wrth iddi ddod yn ddefnyddiol. Mae’r byd wedi cael ei syniad yn ddefnyddiol dros ben." + _G,
-        "## Abertawe’n cofio",
-        "Cafodd Grove ei addysg gyntaf gartref gan diwtoriaid preifat, yn bennaf y Parchedig Eli Griffiths. Tyfodd Cymdeithas Lenyddol ac Athronyddol Abertawe, y bu’n helpu i’w sefydlu, yn Sefydliad Brenhinol De Cymru, corff sy’n dal yn fyw heddiw, ac mae cerflun a phlac yn ei anrhydeddu yn ei dref enedigol." + _G,
-        "Pan ysgrifennodd y cemegydd Syr John Meurig Thomas amdano i’r Cymmrodorion, galwodd Grove yn un o’r ychydig iawn o Gymry a wnaeth gyfraniadau mawr a pharhaol i’r gwyddorau ffisegol, a dywedodd ei fod yntau, fel Grove, wedi dechrau ei fywyd mewn gwyddoniaeth yn Abertawe." + _G,
-    ],
-)
 
 _H = "[[cite:f1b-lime-hospitality]]"
 _P = "[[cite:f1b-lime-peace]]"
