@@ -154,18 +154,6 @@ ADD["llandeilo"] = dict(en=[
     "Cafodd ei dudalennau eu gwastatáu, eu trin a’u hailrwymo yn 1962, ac fel arfer mae i’w weld yn Nhŷ’r Cabidwl yn Eglwys Gadeiriol Caerlwytgoed. Yn 2010 tynnodd Bill Endres o Brifysgol Kentucky lun o bob tudalen, ac yn 2014 daeth yn ôl i ddal yr ysgrifen wan a grafwyd yn y memrwn â phin heb inc.[[cite:g10-uky-chad,g10-lichfieldlive-chad]]",
 ])
 
-ADD["juvencus"] = dict(en=[
-    "## The scribes",
-    "More than ten scribes worked on the book in Wales in the late ninth century and the century after. The main scribe had the Irish name Núadu, and another hid a Welsh name, Cymelliauc, in a code written in Greek letters.[[cite:g30-cul-juvencus]]",
-    "## Ifor Williams and the englynion",
-    "The two poems are known as the Juvencus Three and the Juvencus Nine, ‘Tri Englyn y Juvencus’ and ‘Naw Englyn y Juvencus’, the earliest pieces of verse in Old Welsh. Edward Lhuyd once cut the three from the margins, but they were found among his papers and put back, and since 2015 the whole book can be seen online in the Cambridge Digital Library.[[cite:g30-cul-juvencus]]",
-], cy=[
-    "## Y copïwyr",
-    "Bu mwy na deg copïydd yn gweithio ar y llyfr yng Nghymru ddiwedd y nawfed ganrif a’r ganrif wedyn. Roedd gan y prif gopïydd yr enw Gwyddeleg Núadu, a chuddiodd un arall enw Cymraeg, Cymelliauc, mewn cod wedi’i ysgrifennu mewn llythrennau Groeg.[[cite:g30-cul-juvencus]]",
-    "## Ifor Williams a’r englynion",
-    "Gelwir y ddwy gerdd yn ‘Tri Englyn y Juvencus’ a ‘Naw Englyn y Juvencus’, y darnau cynharaf o farddoniaeth yn yr Hen Gymraeg. Torrodd Edward Lhuyd y tri englyn o’r ymylon unwaith, ond cafwyd hwy ymhlith ei bapurau a’u rhoi’n ôl, ac er 2015 gellir gweld y llyfr cyfan ar-lein yn Llyfrgell Ddigidol Caergrawnt.[[cite:g30-cul-juvencus]]",
-])
-
 ADD["laws"] = dict(en=[
     "## The law of the wife",
     "The law of Hywel looked after women. The first seven years of a marriage were counted a trial. After seven years a couple could part, and all they owned was split half and half, with the law laying down who got what, so that a wife would not be left with nothing.[[cite:g30-bbc-hywel2012]]",
